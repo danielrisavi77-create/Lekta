@@ -118,6 +118,18 @@ create table public.checkout_consents (
   product_id text, consent_text text, terms_version text,
   consented_at timestamptz not null default now(), created_at timestamptz not null default now()
 );
+create table public.admin_users (user_id uuid primary key references auth.users(id) on delete cascade);
+create table public.partner_accounts (user_id uuid primary key references auth.users(id) on delete cascade, oib text);
+create table public.guarantee_claims (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references auth.users(id) on delete cascade,
+  slot_id uuid, rule_key text, evidence_path text,
+  status text not null default 'pending', resolution text,
+  created_at timestamptz not null default now(), resolved_at timestamptz
+);
+-- Lektine tablice BEZ FK na auth.users (0094, 0209): kaskada ih ne bi obrisala.
+create table public.repair_inflight (id uuid primary key default gen_random_uuid(), user_id uuid, started_at timestamptz not null default now());
+create table public.repair_attempt_log (id uuid primary key default gen_random_uuid(), user_id uuid not null, outcome text not null default 'pending');
 -- Lekta tablica izvan Academic Suitea s on delete set null: ne smije blokirati complete.
 create table public.referral_signups (
   id uuid primary key default gen_random_uuid(),
@@ -140,7 +152,9 @@ create table public.academic_extra_notes (
 insert into auth.users values
   ('aaaaaaaa-0000-0000-0000-000000000001'),
   ('bbbbbbbb-0000-0000-0000-000000000002'),
-  ('cccccccc-0000-0000-0000-000000000003');
+  ('cccccccc-0000-0000-0000-000000000003'),
+  ('dddddddd-0000-0000-0000-000000000004');
+insert into public.admin_users values ('dddddddd-0000-0000-0000-000000000004');
 
 insert into public.academic_projects (id, user_id, title, topic) values
   ('aaaaaaaa-1111-0000-0000-000000000001', 'aaaaaaaa-0000-0000-0000-000000000001', 'Tajni naslov A', 'Tajna tema A'),
@@ -167,7 +181,9 @@ insert into storage.objects values
   ('katedra-temporary-materials', 'aaaaaaaa-0000-0000-0000-000000000001/p/ctx.manifest.json'),
   ('academic-project-files', 'aaaaaaaa-0000-0000-0000-000000000001/doc.docx'),
   ('academic-project-files', 'bbbbbbbb-0000-0000-0000-000000000002/doc.docx'),
-  ('repair', 'aaaaaaaa-0000-0000-0000-000000000001/izvan-obuhvata.docx');
+  ('repair', 'aaaaaaaa-0000-0000-0000-000000000001/job/original.docx'),
+  ('guarantee-evidence', 'aaaaaaaa-0000-0000-0000-000000000001/ev.png'),
+  ('corpus', '2026-11/izvan-obuhvata.docx');
 insert into public.katedra_project_locks (user_id, project_id, topic, work_type, product_key, payment_id) values
   ('aaaaaaaa-0000-0000-0000-000000000001', 'aaaaaaaa-1111-0000-0000-000000000001', 'Tajna tema A', 'zavrsni', 'zavrsni', 'pay_A');
 insert into public.katedra_billing_attempts (request_id, user_id, project_id, model, input_tokens, output_tokens, charged, status, settled_at) values
@@ -186,6 +202,10 @@ insert into public.manual_orders (user_id, product_id, order_id, provider, statu
   ('aaaaaaaa-0000-0000-0000-000000000001', 'lekta_x', 'ord_A2', 'manual', 'paid');
 insert into public.checkout_consents (user_id, product_id, consent_text, terms_version) values
   ('aaaaaaaa-0000-0000-0000-000000000001', 'katedra_pass_zavrsni', 'Pristajem', 'v3');
+insert into public.guarantee_claims (user_id, rule_key, evidence_path, status, resolution, resolved_at) values
+  ('aaaaaaaa-0000-0000-0000-000000000001', 'margine', 'aaaaaaaa-0000-0000-0000-000000000001/ev.png', 'approved', 'refund', now());
+insert into public.repair_inflight (user_id) values ('aaaaaaaa-0000-0000-0000-000000000001');
+insert into public.repair_attempt_log (user_id) values ('aaaaaaaa-0000-0000-0000-000000000001'), ('bbbbbbbb-0000-0000-0000-000000000002');
 insert into public.referral_signups (referred_user_id) values ('aaaaaaaa-0000-0000-0000-000000000001');
 insert into public.academic_extra_notes (user_id, note) values ('cccccccc-0000-0000-0000-000000000003', 'ostatak');
 
@@ -207,6 +227,9 @@ select pg_temp.assert_eq(
 -- B: neporavnana naplata blokira (fail-closed), nista se ne mijenja
 -- ---------------------------------------------------------------------------
 select pg_temp.assert_eq(public.academic_account_deletion_begin('bbbbbbbb-0000-0000-0000-000000000002')->>'reason', 'billing_unreconciled', 'neporavnana naplata blokira begin');
+select pg_temp.assert_eq((select (j->>'status') || ':' || (j->>'reason') || ':' || (j->'tables')::text
+    from (select public.academic_account_deletion_begin('dddddddd-0000-0000-0000-000000000004') as j) x),
+  'blocked:manual_review_required:["admin_users"]', 'admin racun blokira begin');
 select pg_temp.assert_eq((select count(*)::text from public.academic_account_deletions), '0', 'blokirani begin ne stvara zapis');
 select pg_temp.assert_eq((select status from public.agent_runs where run_id = 'bbbbbbbb-2222-0000-0000-000000000002'), 'running', 'blokirani begin ne dira runove');
 
@@ -219,7 +242,7 @@ set local role service_role;
 insert into r values ('begin1', public.academic_account_deletion_begin('aaaaaaaa-0000-0000-0000-000000000001'));
 reset role;
 select pg_temp.assert_eq((select v->>'status' from r where k = 'begin1'), 'storage_pending', 'service_role poziva begin');
-select pg_temp.assert_eq((select jsonb_array_length(v->'storage_objects')::text from r where k = 'begin1'), '3', 'begin vraca tocno 3 objekta korisnika A (bez B i bez bucketa izvan obuhvata)');
+select pg_temp.assert_eq((select jsonb_array_length(v->'storage_objects')::text from r where k = 'begin1'), '5', 'begin vraca tocno 5 objekata korisnika A (manifesti, projekt, repair, garancija; bez B i bez corpusa)');
 select pg_temp.assert_eq((select status from public.agent_runs where run_id = 'aaaaaaaa-2222-0000-0000-000000000001'), 'cancelled', 'begin otkazuje aktivni run');
 select pg_temp.assert_eq((select count(*)::text from public.agent_payload_manifests where user_id = 'aaaaaaaa-0000-0000-0000-000000000001' and deleted_at is null), '0', 'begin tombstonea manifeste');
 select pg_temp.assert_eq((select (deleted_at is not null)::text from public.academic_projects where id = 'aaaaaaaa-1111-0000-0000-000000000001'), 'true', 'begin meko brise projekt');
@@ -233,17 +256,17 @@ select pg_temp.assert_eq((select v->>'replayed' from r where k = 'begin2'), 'tru
 -- A: finalize odbija dok Storage nije prazan
 -- ---------------------------------------------------------------------------
 insert into r values ('fin1', public.academic_account_deletion_finalize('aaaaaaaa-0000-0000-0000-000000000001'));
-select pg_temp.assert_eq((select v->>'status' || '/' || (v->>'remaining_objects') from r where k = 'fin1'), 'storage_pending/3', 'finalize odbija dok ima objekata');
+select pg_temp.assert_eq((select v->>'status' || '/' || (v->>'remaining_objects') from r where k = 'fin1'), 'storage_pending/5', 'finalize odbija dok ima objekata');
 select pg_temp.assert_eq((select count(*)::text from public.academic_projects where user_id = 'aaaaaaaa-0000-0000-0000-000000000001'), '1', 'odbijeni finalize ne brise nista');
 select pg_temp.assert_eq((select count(*)::text from public.billing_retention_archive), '0', 'odbijeni finalize ne arhivira');
 
 -- Djelomicno brisanje Storagea (pao jedan delete) i dalje nije uspjeh.
 delete from storage.objects where name = 'aaaaaaaa-0000-0000-0000-000000000001/doc.docx';
 insert into r values ('fin2', public.academic_account_deletion_finalize('aaaaaaaa-0000-0000-0000-000000000001'));
-select pg_temp.assert_eq((select v->>'remaining_objects' from r where k = 'fin2'), '2', 'djelomicno obrisan Storage i dalje odbijen');
+select pg_temp.assert_eq((select v->>'remaining_objects' from r where k = 'fin2'), '4', 'djelomicno obrisan Storage i dalje odbijen');
 
 -- Ostatak (Storage API) obrisan.
-delete from storage.objects where bucket_id = 'katedra-temporary-materials' and name like 'aaaaaaaa-0000-0000-0000-000000000001/%';
+delete from storage.objects where name like 'aaaaaaaa-0000-0000-0000-000000000001/%';
 insert into r values ('fin3', public.academic_account_deletion_finalize('aaaaaaaa-0000-0000-0000-000000000001'));
 select pg_temp.assert_eq((select v->>'status' from r where k = 'fin3'), 'ready_for_identity_deletion', 'finalize uspijeva kad je Storage prazan');
 select pg_temp.assert_eq((select count(*)::text from public.academic_projects where user_id = 'aaaaaaaa-0000-0000-0000-000000000001'), '0', 'projekti A obrisani');
@@ -255,8 +278,8 @@ select pg_temp.assert_eq((select count(*)::text from public.katedra_project_stat
   '00000', 'stanje, predaje, katedra_projects, manifesti i novcanik A obrisani');
 select pg_temp.assert_eq(
   (select string_agg(source_table, ',' order by source_table) from public.billing_retention_archive),
-  'checkout_consents,entitlements,katedra_billing_attempts,katedra_project_locks,katedra_topups,katedra_usage,katedra_wallets,manual_orders',
-  'arhiva ima 8 zapisa naplate (samo settled pokusaj)');
+  'checkout_consents,entitlements,guarantee_claims,katedra_billing_attempts,katedra_project_locks,katedra_topups,katedra_usage,katedra_wallets,manual_orders',
+  'arhiva ima 9 zapisa naplate (samo settled pokusaj)');
 select pg_temp.assert_eq(
   (select count(*)::text from public.billing_retention_archive
     where payload::text like '%aaaaaaaa-0000-0000-0000-000000000001%' or payload::text like '%Tajn%'
@@ -269,9 +292,12 @@ select pg_temp.assert_eq((select count(*)::text from public.academic_projects wh
   || (select balance::text from public.katedra_wallets where user_id = 'bbbbbbbb-0000-0000-0000-000000000002'),
   '117', 'podaci korisnika B netaknuti');
 
+select pg_temp.assert_eq((select count(*)::text from public.repair_inflight where user_id = 'aaaaaaaa-0000-0000-0000-000000000001')
+  || (select count(*)::text from public.repair_attempt_log where user_id = 'aaaaaaaa-0000-0000-0000-000000000001')
+  || (select count(*)::text from public.repair_attempt_log), '001', 'repair_inflight i repair_attempt_log A obrisani (bez FK), B ostaje');
 insert into r values ('fin4', public.academic_account_deletion_finalize('aaaaaaaa-0000-0000-0000-000000000001'));
 select pg_temp.assert_eq((select v->>'replayed' from r where k = 'fin4'), 'true', 'ponovljeni finalize je replay');
-select pg_temp.assert_eq((select count(*)::text from public.billing_retention_archive), '8', 'ponovljeni finalize ne duplicira arhivu');
+select pg_temp.assert_eq((select count(*)::text from public.billing_retention_archive), '9', 'ponovljeni finalize ne duplicira arhivu');
 
 -- ---------------------------------------------------------------------------
 -- A: complete tek nakon brisanja identiteta
@@ -282,7 +308,7 @@ select pg_temp.assert_eq((select v->>'status' from r where k = 'c1'), 'identity_
 delete from auth.users where id = 'aaaaaaaa-0000-0000-0000-000000000001';  -- auth.admin.deleteUser
 insert into r values ('c2', public.academic_account_deletion_complete('aaaaaaaa-0000-0000-0000-000000000001'));
 select pg_temp.assert_eq((select v->>'status' from r where k = 'c2'), 'completed', 'complete nakon brisanja identiteta');
-select pg_temp.assert_eq((select count(*)::text from public.billing_retention_archive), '8', 'arhiva prezivi brisanje identiteta');
+select pg_temp.assert_eq((select count(*)::text from public.billing_retention_archive), '9', 'arhiva prezivi brisanje identiteta');
 select pg_temp.assert_eq((select status from public.academic_account_deletions), 'completed', 'revizijski zapis completed');
 select pg_temp.assert_eq((select (to_jsonb(d)::text like '%aaaaaaaa-0000%')::text from public.academic_account_deletions d), 'false', 'revizijski zapis nema user_id');
 

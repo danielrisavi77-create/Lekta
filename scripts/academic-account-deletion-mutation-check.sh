@@ -45,7 +45,7 @@ mutate 'finalize bez dokaza Storagea' 'finalize odbija dok ima objekata' \
   $'  select count(*) into v_remaining from public.academic_account_storage_objects(p_user_id);\n  if v_remaining > 0 then\n    update' \
   $'  v_remaining := 0; -- MUTACIJA\n  if v_remaining > 0 then\n    update'
 
-mutate 'entitlements se ne arhiviraju' 'arhiva ima 8 zapisa' \
+mutate 'entitlements se ne arhiviraju' 'arhiva ima 9 zapisa' \
   'from public.entitlements e where e.user_id = p_user_id) s' \
   'from public.entitlements e where false) s'
 
@@ -60,5 +60,17 @@ mutate 'pending_reconciliation ne blokira' 'neporavnana naplata blokira begin' \
 mutate 'bez izricitog prava service_role na begin' 'permission denied for function academic_account_deletion_begin' \
   $'grant execute on function public.academic_account_deletion_begin(uuid) to service_role;\n' \
   $'-- MUTACIJA: bez granta\n'
+
+mutate 'admin racun se brise automatski' 'admin racun blokira begin' \
+  "if v_hit then v_found := v_found || 'admin_users'::text; end if;" \
+  "-- MUTACIJA: admin se ne provjerava"
+
+mutate 'repair_attempt_log (bez FK) ostaje' 'repair_inflight i repair_attempt_log A obrisani' \
+  "'academic_demo_usage', 'repair_inflight', 'repair_attempt_log'" \
+  "'academic_demo_usage'"
+
+mutate 'Lektini bucketi izvan obuhvata Storage dokaza' 'begin vraca tocno 5 objekata' \
+  "'academic-project-files', 'repair', 'guarantee-evidence')" \
+  "'academic-project-files')"
 
 echo "OK: sve mutacije 0210 uhvacene."

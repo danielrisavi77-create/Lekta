@@ -103,7 +103,9 @@ revoke all on function public.academic_account_subject_ref(uuid) from public, an
 alter function public.academic_account_subject_ref(uuid) owner to postgres;
 
 -- Istina o Storageu je storage.objects, ne tvrdnja pozivatelja. Obuhvat: sve pod prefiksom
--- korisnika u Academic Suite bucketima, plus svaka putanja iz korisnikovih manifesta.
+-- korisnika (`<uid>/...`) u Academic Suite bucketima i u Lektinim bucketima `repair` i
+-- `guarantee-evidence` (redci repair_jobs i guarantee_claims nestaju kaskadom iz auth.users, pa
+-- bi njihovi objekti inace ostali bez vlasnika), plus svaka putanja iz korisnikovih manifesta.
 create or replace function public.academic_account_storage_objects(p_user_id uuid)
 returns table (bucket_id text, object_name text)
 language sql
@@ -115,7 +117,7 @@ as $$
   from storage.objects o
   where p_user_id is not null
     and (
-      (o.bucket_id in ('katedra-temporary-materials', 'academic-project-files')
+      (o.bucket_id in ('katedra-temporary-materials', 'academic-project-files', 'repair', 'guarantee-evidence')
         and o.name like p_user_id::text || '/%')
       or exists (
         select 1 from public.agent_payload_manifests m
@@ -147,6 +149,39 @@ $$;
 
 revoke all on function public.academic_account_unreconciled_billing(uuid) from public, anon, authenticated;
 alter function public.academic_account_unreconciled_billing(uuid) owner to postgres;
+
+-- Racuni koje se ne smije brisati automatski (odluka vlasnika): administrator, partner (poslovni
+-- subjekt s OIB-om) i otvoren garancijski zahtjev (moguc povrat novca). Brisanje tada staje s
+-- razlogom manual_review_required. to_regclass: tablica koje nema u nekoj bazi ne rusi provjeru.
+create or replace function public.academic_account_manual_review(p_user_id uuid)
+returns text[]
+language plpgsql
+stable
+security definer
+set search_path = public, pg_temp
+as $$
+declare
+  v_found text[] := array[]::text[];
+  v_hit boolean;
+begin
+  if to_regclass('public.admin_users') is not null then
+    execute 'select exists (select 1 from public.admin_users t where t.user_id = $1)' into v_hit using p_user_id;
+    if v_hit then v_found := v_found || 'admin_users'::text; end if;
+  end if;
+  if to_regclass('public.partner_accounts') is not null then
+    execute 'select exists (select 1 from public.partner_accounts t where t.user_id = $1)' into v_hit using p_user_id;
+    if v_hit then v_found := v_found || 'partner_accounts'::text; end if;
+  end if;
+  if to_regclass('public.guarantee_claims') is not null then
+    execute 'select exists (select 1 from public.guarantee_claims t where t.user_id = $1 and t.status = ''pending'')'
+      into v_hit using p_user_id;
+    if v_hit then v_found := v_found || 'guarantee_claims:pending'::text; end if;
+  end if;
+  return v_found;
+end $$;
+
+revoke all on function public.academic_account_manual_review(uuid) from public, anon, authenticated;
+alter function public.academic_account_manual_review(uuid) owner to postgres;
 
 -- Popis "tablica.stupac" u kojima korisnik jos ima redak. Citano iz zivog kataloga pri svakom
 -- pozivu (isti razlog kao 0099): nova tablica, ukljucujuci Katedrine iz raspona 0104 do 0199
@@ -228,6 +263,7 @@ declare
   v_manifests bigint;
   v_projects bigint;
   v_objects jsonb;
+  v_review text[];
   v_now timestamptz := now();
 begin
   if p_user_id is null then
@@ -255,6 +291,13 @@ begin
     return jsonb_build_object(
       'deletion_id', v_row.deletion_id, 'status', 'blocked',
       'reason', 'billing_unreconciled', 'unreconciled', v_unreconciled);
+  end if;
+
+  v_review := public.academic_account_manual_review(p_user_id);
+  if cardinality(v_review) > 0 then
+    return jsonb_build_object(
+      'deletion_id', v_row.deletion_id, 'status', 'blocked',
+      'reason', 'manual_review_required', 'tables', to_jsonb(v_review));
   end if;
 
   update public.agent_runs r
@@ -314,6 +357,8 @@ declare
   v_n bigint;
   v_projects bigint;
   v_residual text[];
+  v_review text[];
+  v_tbl text;
   v_now timestamptz := now();
 begin
   if p_user_id is null then
@@ -347,6 +392,13 @@ begin
     return jsonb_build_object(
       'deletion_id', v_row.deletion_id, 'status', 'blocked',
       'reason', 'billing_unreconciled', 'unreconciled', v_unreconciled);
+  end if;
+
+  v_review := public.academic_account_manual_review(p_user_id);
+  if cardinality(v_review) > 0 then
+    return jsonb_build_object(
+      'deletion_id', v_row.deletion_id, 'status', 'blocked',
+      'reason', 'manual_review_required', 'tables', to_jsonb(v_review));
   end if;
 
   -- ARHIVA NAPLATE. to_jsonb(redak) i izricit popis kljuceva: stupac koji ne postoji daje NULL
@@ -429,6 +481,17 @@ begin
   on conflict (source_table, source_key) do nothing;
   get diagnostics v_n = row_count; v_archived := v_archived + v_n;
 
+  -- Garancijski zahtjevi s ishodom (povrat novca): bez evidence_path i slobodnog teksta.
+  insert into public.billing_retention_archive (deletion_id, source_table, source_key, occurred_at, retain_until, payload)
+  select v_row.deletion_id, 'guarantee_claims', s.j->>'id', (s.j->>'created_at')::timestamptz,
+         ((s.j->>'created_at')::timestamptz + interval '11 years')::date,
+         jsonb_strip_nulls(jsonb_build_object(
+           'slot_id', s.j->'slot_id', 'rule_key', s.j->'rule_key', 'status', s.j->'status',
+           'resolution', s.j->'resolution', 'created_at', s.j->'created_at', 'resolved_at', s.j->'resolved_at'))
+  from (select to_jsonb(g) as j from public.guarantee_claims g where g.user_id = p_user_id) s
+  on conflict (source_table, source_key) do nothing;
+  get diagnostics v_n = row_count; v_archived := v_archived + v_n;
+
   -- Novcanik: kljuc je user_id, pa source_key ide po brisanju (nikad po korisniku).
   insert into public.billing_retention_archive (deletion_id, source_table, source_key, occurred_at, retain_until, payload)
   select v_row.deletion_id, 'katedra_wallets', v_row.deletion_id::text, v_now,
@@ -444,14 +507,24 @@ begin
   delete from public.katedra_projects k where k.user_id = p_user_id;
   delete from public.academic_projects p where p.user_id = p_user_id;
   get diagnostics v_projects = row_count;
-  delete from public.agent_payload_manifests m where m.user_id = p_user_id;
-  delete from public.agent_runs r where r.user_id = p_user_id;
-  delete from public.katedra_project_locks l where l.user_id = p_user_id;
-  delete from public.katedra_billing_attempts a where a.user_id = p_user_id;
-  delete from public.katedra_request_reservations r where r.user_id = p_user_id;
-  delete from public.katedra_usage u where u.user_id = p_user_id;
-  delete from public.katedra_topups t where t.user_id = p_user_id;
-  delete from public.katedra_wallets w where w.user_id = p_user_id;
+  -- Sigurnosna mreza: svaka Academic Suite tablica s user_id brise se i izravno (redak bez projekta
+  -- ili s projektom drugog vlasnika ne smije ostati). Roditelji prije djece; to_regclass preskace
+  -- tablicu koje u nekoj bazi nema. repair_inflight i repair_attempt_log NEMAJU FK na auth.users,
+  -- pa ih kaskada u koraku d) ne bi obrisala.
+  foreach v_tbl in array array[
+    'agent_payload_manifests', 'agent_runs', 'katedra_project_locks', 'katedra_billing_attempts',
+    'katedra_request_reservations', 'katedra_usage', 'katedra_topups', 'katedra_wallets',
+    'lekta_checks', 'completion_ai_usage', 'completion_lekta_handoff_tokens',
+    'academic_documents', 'academic_document_sections', 'academic_section_revisions',
+    'academic_sources', 'academic_source_chunks', 'academic_section_sources',
+    'academic_ruleset_snapshots', 'academic_generation_runs', 'academic_audit_findings',
+    'academic_audit_runs', 'academic_policy_attestations', 'academic_deletion_queue',
+    'academic_demo_usage', 'repair_inflight', 'repair_attempt_log'
+  ] loop
+    if to_regclass('public.' || v_tbl) is not null then
+      execute format('delete from public.%I where user_id = $1', v_tbl) using p_user_id;
+    end if;
+  end loop;
 
   -- DOKAZ IZ KATALOGA: ostatak u bilo kojoj Academic Suite tablici rusi cijelu transakciju.
   v_residual := public.academic_account_residual_tables(p_user_id, 'academic');

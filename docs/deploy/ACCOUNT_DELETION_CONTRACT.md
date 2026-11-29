@@ -32,11 +32,33 @@ uspjeha vraca pohranjeni ishod (`replayed: true`). Pozivi istog korisnika serija
   `retain_until` = dogadaj + 11 godina (pretpostavka).
 - Tablice izvan Academic Suitea brise kaskada iz `auth.users` u koraku 4.
 
+## Klasifikacija tablica s user_id (produkcija, 48)
+
+| Tablica | 0210 |
+|---|---|
+| academic_projects | obrisano u finalize (+ meko brisanje u begin) |
+| academic_ruleset_snapshots, academic_documents, academic_document_sections, academic_generation_runs, academic_section_revisions, academic_sources, academic_source_chunks, academic_section_sources, academic_audit_runs, academic_audit_findings, academic_policy_attestations, academic_demo_usage | kaskada iz academic_projects + izravno brisanje po user_id (sigurnosna mreza) |
+| academic_deletion_queue | kaskada iz academic_projects + izravno brisanje; vidi napomenu |
+| lekta_checks, completion_ai_usage, completion_lekta_handoff_tokens | kaskada iz academic_projects + izravno brisanje |
+| agent_runs, agent_payload_manifests | begin: otkazano / tombstone; finalize: obrisano (Storage objekti moraju biti obrisani prije) |
+| katedra_projects, katedra_request_reservations | obrisano u finalize |
+| katedra_project_locks, katedra_billing_attempts (settled), katedra_topups, katedra_usage, katedra_wallets (stanje) | arhivirano, pa obrisano u finalize |
+| entitlements, manual_orders, checkout_consents | arhivirano u finalize; redak brise kaskada iz auth.users u koraku d) |
+| guarantee_claims | arhivirano (bez evidence_path); otvoren (pending) zahtjev blokira brisanje; redak brise kaskada iz auth.users |
+| admin_users, partner_accounts | blokira (manual_review_required): ODLUKA VLASNIKA |
+| repair_inflight, repair_attempt_log | bili MISSING (nemaju FK na auth.users): sada izravno brisanje u finalize |
+| document_slots, report_generations, coupon_grants, rulebook_submissions, referral_codes, preflight_checks, repair_jobs, repair_local_jobs, integrity_checks, bonus_outbox, corpus_contributions, deadline_subscriptions, user_notification_preferences | kaskada iz auth.users (on delete cascade) u koraku d); complete provjerava iz kataloga da nista ne ostane |
+| faculty_requests | on delete set null (anonimizira se, redak ostaje) |
+
+Napomene:
+- academic_deletion_queue (0053) je red za MEKO brisanje jednog projekta s rokom povrata od 30 dana. 0210 ga ne koristi jer je brisanje racuna konacno i odmah; redci nestaju kaskadom s projektom, pa sukoba nema. begin postavlja purge_after = now(), sto je dopusteno CHECK-om iz 0053.
+- Storage dokaz sada obuhvaca i Lektine buckete `repair` i `guarantee-evidence` (prefiks `<uid>/`), jer repair_jobs i guarantee_claims nestaju kaskadom pa bi objekti ostali bez vlasnika. `corpus` putanje nemaju user_id (doprinos uz privolu) i nisu obuhvacene.
+- Otvoreno za vlasnika: admin_users i partner_accounts (OIB poslovnog subjekta) trenutno blokiraju; corpus_contributions brise kaskada, objekt ostaje; rok cuvanja 11 godina je pretpostavka.
+
 ## Otvorena pitanja za vlasnika
 
 - Rok i popis zakonski cuvanih zapisa (11 godina je pretpostavka); smije li `consent_text` ostati.
 - `webhook_events.raw_payload` nema FK na korisnika i moze sadrzavati osobne podatke; nije obuhvaceno.
-- Bucketi `repair` i `guarantee-evidence` su Lektini tokovi i nisu u ovom obuhvatu.
 - Katedrine tablice iz raspona 0104 do 0199 s `user_id` i prefiksom iz koraka 3 koje ova migracija ne brise
   izricito srusit ce finalize (fail-closed) dok se ne dodaju u brisanje ili ne dobiju kaskadu.
 - Pretpostavka: vlasnik `postgres` cita `storage.objects` mimo RLS-a (Supabase zadano).
