@@ -47,9 +47,9 @@ async function part(bytes: Uint8Array, name: string): Promise<string> {
   return entry ? new TextDecoder().decode(entry.data) : '';
 }
 
-/** Spojeni tekst svakog odlomka fusnota (vidljivi tekst, ne sirovi XML). */
-async function footnoteTexts(bytes: Uint8Array): Promise<string[]> {
-  const xml = await part(bytes, 'word/footnotes.xml');
+/** Spojeni tekst svakog odlomka dijela paketa (vidljivi tekst, ne sirovi XML). */
+async function paragraphTexts(bytes: Uint8Array, name: string): Promise<string[]> {
+  const xml = await part(bytes, name);
   return (xml.match(/<w:p(?:\s[^>]*[^/>])?>[\s\S]*?<\/w:p>/g) ?? [])
     .map((p) => (p.match(/<w:t\b[^>]*>([\s\S]*?)<\/w:t>/g) ?? []).map((t) => t.replace(/<[^>]+>/g, '')).join(''));
 }
@@ -69,9 +69,11 @@ async function repairTwice(
   const out = await deps.applyFixers(input, [request]);
   if ((out.integrityFailure ?? null) !== null) { problems.push(`${id}: vrata integriteta odbila isporuku`); return null; }
   if (!out.changelog.some((c) => c.fixerId === FIXER)) problems.push(`${id}: ${FIXER} nije nista promijenio`);
-  const prije = await footnoteTexts(input);
-  const poslije = await footnoteTexts(out.docxBytes);
-  if (JSON.stringify(prije) !== JSON.stringify(poslije)) problems.push(`${id}: vidljivi tekst fusnota se promijenio`);
+  for (const [name, label] of [['word/footnotes.xml', 'fusnota'], ['word/document.xml', 'dokumenta']] as const) {
+    const prije = await paragraphTexts(input, name);
+    const poslije = await paragraphTexts(out.docxBytes, name);
+    if (!prije.length || JSON.stringify(prije) !== JSON.stringify(poslije)) problems.push(`${id}: vidljivi tekst ${label} se promijenio`);
+  }
   const second = await deps.applyFixers(out.docxBytes, [request]);
   if (second.changelog.length || second.docxBytes !== out.docxBytes) problems.push(`${id}: drugi prolaz nije no-op`);
   return out.docxBytes;
@@ -105,14 +107,17 @@ function bodyTextFootnoteDoc(): Uint8Array {
 }
 
 const FOOTNOTE_STYLES =
-  '<w:style w:type="paragraph" w:styleId="BodyText"><w:name w:val="Body Text"/><w:rPr><w:rFonts w:ascii="Arial" w:hAnsi="Arial"/><w:sz w:val="24"/></w:rPr></w:style>' +
+  '<w:style w:type="paragraph" w:styleId="BodyText"><w:name w:val="Body Text"/><w:pPr><w:spacing w:line="360" w:lineRule="auto"/><w:jc w:val="left"/></w:pPr><w:rPr><w:rFonts w:ascii="Arial" w:hAnsi="Arial"/><w:sz w:val="24"/></w:rPr></w:style>' +
   '<w:style w:type="paragraph" w:styleId="FootnoteText"><w:name w:val="footnote text"/><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="20"/></w:rPr></w:style>' +
   '<w:style w:type="character" w:styleId="FootnoteReference"><w:name w:val="footnote reference"/><w:rPr><w:vertAlign w:val="superscript"/></w:rPr></w:style>';
 
+const SEPARATORS =
+  '<w:footnote w:type="separator" w:id="-1"><w:p><w:r><w:separator/></w:r></w:p></w:footnote>' +
+  '<w:footnote w:type="continuationSeparator" w:id="0"><w:p><w:r><w:continuationSeparator/></w:r></w:p></w:footnote>';
+
 const FOOTNOTES_XML =
   `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:footnotes ${W_NS}>` +
-  '<w:footnote w:type="separator" w:id="-1"><w:p><w:r><w:separator/></w:r></w:p></w:footnote>' +
-  '<w:footnote w:type="continuationSeparator" w:id="0"><w:p><w:r><w:continuationSeparator/></w:r></w:p></w:footnote>' +
+  SEPARATORS +
   [1, 2, 3].map((id) =>
     `<w:footnote w:id="${id}"><w:p><w:pPr><w:pStyle w:val="BodyText"/></w:pPr>` +
     '<w:r><w:rPr><w:rStyle w:val="FootnoteReference"/></w:rPr><w:footnoteRef/></w:r>' +
@@ -137,7 +142,8 @@ async function syntheticInput(): Promise<Uint8Array> {
 interface SyntheticScenario {
   id: string;
   profilePatch: Record<string, unknown>;
-  expect: { size: number; font: string };
+  /** `spacing` i `formatPass` samo gdje pravilo propisuje prored i poravnanje. */
+  expect: { size: number; font: string; spacing?: number; formatPass?: true };
 }
 
 export const SYNTHETIC_SCENARIOS: SyntheticScenario[] = [
@@ -145,6 +151,8 @@ export const SYNTHETIC_SCENARIOS: SyntheticScenario[] = [
   { id: 'BodyText 12 pt Arial pod 11 ili 12, Times New Roman', profilePatch: { footnoteSize: [11, 12], footnoteFont: ['Times New Roman'] }, expect: { size: 12, font: 'Times New Roman' } },
   // 12 pt iz BodyText pravilo NE prihvaca: najbliza dopustena je 11.
   { id: 'BodyText 12 pt pod 10 ili 11', profilePatch: { footnoteSize: [10, 11], footnoteFont: ['Arial'] }, expect: { size: 11, font: 'Arial' } },
+  // Prored 1,5 i lijevo poravnanje iz BodyText pod pravilom 1,0 i obostrano: obje grane upisa u odlomak.
+  { id: 'BodyText prored 1,5 lijevo pod 1,0 obostrano', profilePatch: { footnoteSize: [12], footnoteFont: ['Arial'], footnoteSpacing: 1, footnoteJustify: true }, expect: { size: 12, font: 'Arial', spacing: 1, formatPass: true } },
 ];
 
 async function syntheticProblems(s: SyntheticScenario, deps: ForeignFootnoteDeps, problems: string[]): Promise<void> {
@@ -155,20 +163,24 @@ async function syntheticProblems(s: SyntheticScenario, deps: ForeignFootnoteDeps
   const input = await syntheticInput();
   // Anti-vakuum: prije popravka analiza mora mjeriti BodyText (12 pt, Arial), ne FootnoteText (10 pt).
   const pre = (await analyze(input, profileId, profile)).stats ?? {};
-  if (sizeOf(pre.dominantFootnoteSize) !== 12 || pre.dominantFootnoteFont !== 'Arial') {
-    problems.push(`${s.id}: ulaz ne mjeri BodyText fusnote (${String(pre.dominantFootnoteSize)} pt, ${String(pre.dominantFootnoteFont)})`);
+  if (sizeOf(pre.dominantFootnoteSize) !== 12 || pre.dominantFootnoteFont !== 'Arial' || sizeOf(pre.dominantFootnoteSpacing) !== 1.5) {
+    problems.push(`${s.id}: ulaz ne mjeri BodyText fusnote (${String(pre.dominantFootnoteSize)} pt, ${String(pre.dominantFootnoteFont)}, prored ${String(pre.dominantFootnoteSpacing)})`);
     return;
   }
   const request: FixerRequest = { fixerId: item.fixerId as FixerRequest['fixerId'], ruleId: item.ruleId, params: item.params };
   const repaired = await repairTwice(s.id, input, request, deps, problems);
   if (!repaired) return;
-  const stats = (await analyze(repaired, profileId, profile)).stats ?? {};
+  const after = await analyze(repaired, profileId, profile);
+  const stats = after.stats ?? {};
+  if (s.expect.spacing !== undefined && sizeOf(stats.dominantFootnoteSpacing) !== s.expect.spacing) problems.push(`${s.id}: prored ocekivano ${s.expect.spacing}, dobiveno ${String(stats.dominantFootnoteSpacing)}`);
+  if (s.expect.formatPass && footnoteCheck(after)?.status !== 'pass') problems.push(`${s.id}: footnote.format nakon popravka ${String(footnoteCheck(after)?.status)} (${String(footnoteCheck(after)?.detail)})`);
   const size = sizeOf(stats.dominantFootnoteSize);
   const font = stats.dominantFootnoteFont ?? null;
   if (size !== s.expect.size) problems.push(`${s.id}: velicina ocekivano ${s.expect.size}, dobiveno ${String(size)}`);
   if (font !== s.expect.font) problems.push(`${s.id}: font ocekivano ${s.expect.font}, dobiveno ${String(font)}`);
   const reference = (await part(repaired, 'word/footnotes.xml')).match(/<w:r><w:rPr><w:rStyle w:val="FootnoteReference"\/><\/w:rPr><w:footnoteRef\/><\/w:r>/g) ?? [];
   if (reference.length !== 3) problems.push(`${s.id}: oznaka fusnote (znakovni stil) je dirnuta`);
+  if (!(await part(repaired, 'word/footnotes.xml')).includes(SEPARATORS)) problems.push(`${s.id}: separator fusnota je dirnut`);
 }
 
 export async function foreignFootnoteProblems(deps: ForeignFootnoteDeps): Promise<string[]> {
