@@ -194,7 +194,8 @@ body{background:var(--desk);color:var(--desk-ink);font:15px/1.6 var(--sans);over
      koji se puni tintom; copy je doslovno iz predloska `design/templates/chrome/Chrome.dc.html`
      (prizor 05). ISTI blok stoji na `/saznaj-vise/` (koji nosi i cjenik) i na `/alati.html`
      (Pribor); jednakost mjeri `tests/site-chrome.test.ts`. `/fakulteti/` pece
-     `scripts/generate-faculty-pages.mjs` bez bundlea, pa po odluci F9 ostaje na brend retku (F24).
+     `scripts/generate-faculty-pages.mjs` i od 2026-11-29 (vlasnik ukida F9) preuzima ovo zaglavlje i
+     podnozje iz izgradjenog `dist/alati.html` (`scripts/lib/site-chrome-shell.mjs`).
      "Stanje stola" je skriveno dok ga `src/shared/site-footer-full.ts` ne upise iz pecenog
      `data/coverage/site-stats.json` i lokalne povijesti provjera: bez JavaScripta stranica te
      tvrdnje ne moze procitati, pa ih ni ne ispisuje. Kontakt nema vlastitu stranicu, pa je
