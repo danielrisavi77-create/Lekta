@@ -22,30 +22,33 @@ function akcijaMarkup(): string {
 }
 
 export async function provjeriZamjenuNatpisa(css: string): Promise<string[]> {
-  const preglednik = await chromium.launch();
   const problemi: string[] = [];
-  try {
-    const stanja = [
-      { ime: 'dodir', opcije: { hasTouch: true, isMobile: true }, hint: false, dodir: true },
-      { ime: 'mis', opcije: {}, hint: true, dodir: false },
-    ];
-    for (const s of stanja) {
-      const ctx = await preglednik.newContext({ viewport: { width: 390, height: 844 }, ...s.opcije });
-      const page = await ctx.newPage();
+  /* Vrsta pokazivaca se namece argumentima Blinka (primaryPointerType: 2 = coarse, 4 = fine), ne
+     ovisi o uredjajima stroja: CI Linux i lokalni Windows inace javljaju razlicito. */
+  const stanja = [
+    { ime: 'dodir', pokazivac: 2, lebdenje: 1, hint: false, dodir: true },
+    { ime: 'mis', pokazivac: 4, lebdenje: 4, hint: true, dodir: false },
+  ];
+  for (const s of stanja) {
+    const preglednik = await chromium.launch({
+      args: [`--blink-settings=primaryPointerType=${s.pokazivac},availablePointerTypes=${s.pokazivac},primaryHoverType=${s.lebdenje},availableHoverTypes=${s.lebdenje}`],
+    });
+    try {
+      const page = await preglednik.newPage({ viewport: { width: 390, height: 844 } });
       await page.setContent(`<style>${css}</style><div>${akcijaMarkup()}</div>`);
       const vidljivo = await page.evaluate(() => {
         const v = (q: string): boolean => {
           const el = document.querySelector<HTMLElement>(q);
           return !!el && getComputedStyle(el).display !== 'none';
         };
-        return { hint: v('.intake-hint'), dodir: v('.intake-hint-dodir') };
+        return { hint: v('.intake-hint'), dodir: v('.intake-hint-dodir'), coarse: matchMedia('(pointer: coarse)').matches };
       });
+      if (vidljivo.coarse !== (s.pokazivac === 2)) problemi.push(`${s.ime}: preglednik nije prihvatio vrstu pokazivaca`);
       if (vidljivo.hint !== s.hint) problemi.push(`${s.ime}: .intake-hint vidljiv=${vidljivo.hint}, ocekivano ${s.hint}`);
       if (vidljivo.dodir !== s.dodir) problemi.push(`${s.ime}: .intake-hint-dodir vidljiv=${vidljivo.dodir}, ocekivano ${s.dodir}`);
-      await ctx.close();
+    } finally {
+      await preglednik.close();
     }
-  } finally {
-    await preglednik.close();
   }
   return problemi;
 }
