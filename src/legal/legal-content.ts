@@ -127,8 +127,8 @@ export const BETA_FOOTER_NOTE = 'Tijekom besplatne bete ništa se ne naplaćuje'
  * uvozi, a jednakost cuva `tests/legal-content.test.ts`.
  */
 export const LOCAL_DOCUMENT_HOURS = 24;
-const sat = LOCAL_DOCUMENT_HOURS % 10;
-export const LOCAL_DOCUMENT_HOURS_TEXT = `${LOCAL_DOCUMENT_HOURS} ${sat >= 2 && sat <= 4 && (LOCAL_DOCUMENT_HOURS % 100 < 12 || LOCAL_DOCUMENT_HOURS % 100 > 14) ? 'sata' : 'sati'}`;
+/** Padez "sata" vrijedi uz 24; test pinira 24, pa promjena roka traži i promjenu padeža. */
+export const LOCAL_DOCUMENT_HOURS_TEXT = `${LOCAL_DOCUMENT_HOURS} sata`;
 
 const JAMSTVO_BETE = 'Tijekom besplatne bete usluga se pruža bez naknade i bez jamstva za rezultate. Pružatelj ne jamči da će provjera pronaći svaki nedostatak forme, da neće označiti ispravan element, da će automatski popravak ispraviti svaki nalaz ni da će rad biti prihvaćen. Svaki nalaz i svaki popravljeni dokument provjeri sam prije predaje. Garancija točnosti i jamstvo za automatski popravak iz <a class="legal-open" data-legal="guarantee" href="/garancija.html">Garancijskih uvjeta</a> odnose se na plaćene usluge i ne vrijede za besplatnu betu. Pružatelj ne odgovara za štetu nastalu korištenjem besplatne bete, osim za štetu prouzročenu namjerno ili krajnjom nepažnjom i osim kad bi takvo ograničenje bilo protivno prisilnim propisima, uključujući propise o zaštiti potrošača.';
 
