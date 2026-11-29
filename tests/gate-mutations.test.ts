@@ -157,6 +157,7 @@ import { auditReleaseLaunchers as auditReleaseLaunchersRaw } from './helpers/rel
 import { mobileDocMetaProblems, mobileTapeProblems } from './helpers/mobile-tape-guard';
 import { mentorCollapseProblems, mentorModuleFromSource, mentorResizeProblems, mobileTiltProblems } from './helpers/mobile-result-guards';
 import { mobileFieldsProblems } from './helpers/mobile-fields-guard';
+import { uskaTrakaProblemi } from './helpers/site-chrome-compact';
 import { consentRevealFromSource, consentRevealProblems, consentThresholdProblems, mobileConsentProblems } from './helpers/mobile-consent-guard';
 import { extractFingerprintInputFromDocx } from '../src/fingerprint/extract-from-docx';
 import { linearnostProblemi, mutiraniSkener } from './helpers/fingerprint-legacy';
@@ -12518,6 +12519,32 @@ describe('mutacije: ID zadatka u validateQueue prima T100 do T999 (T100, nalog v
   });
 });
 
+describe('uska traka u tri stupnja (revizija D-02, Codex na PR-u 395)', () => {
+  const CHROME = readFileSync(resolve(process.cwd(), 'src/shared/site-chrome.css'), 'utf8').replace(/\r/g, '');
+
+  it('baseline: na svakoj provjerenoj sirini ispod mjere vrijedi uski oblik, na 390 px puni', () => {
+    expect(uskaTrakaProblemi(CHROME)).toEqual([]);
+  });
+
+  it('mutant: prag kompaktnog pecata vracen na 340 px se hvata na 341, 350 i 371 px', () => {
+    const m = CHROME.replace('@media (max-width: 374px)', '@media (max-width: 340px)');
+    expect(m).not.toBe(CHROME);
+    expect(uskaTrakaProblemi(m)).toEqual([341, 350, 371].map((w) => `alati.html na ${w} px: pecat zadrzava strelicu, a puni pecat treba 372 px`));
+  });
+
+  it('mutant: prag rijeci logotipa vracen na 340 px se hvata na 341 i 350 px', () => {
+    const m = CHROME.replace('@media (max-width: 353px)', '@media (max-width: 340px)');
+    expect(m).not.toBe(CHROME);
+    expect(uskaTrakaProblemi(m)).toEqual([341, 350].map((w) => `alati.html na ${w} px: rijec "Lekta" vidljiva, a uz kompaktni pecat treba 351 px`));
+  });
+
+  it('mutant: prag skracenog natpisa ploce vracen na 340 px se hvata na 341, 350 i 364 px', () => {
+    const m = CHROME.replace('@media (max-width: 367px)', '@media (max-width: 340px)');
+    expect(m).not.toBe(CHROME);
+    expect(uskaTrakaProblemi(m)).toEqual([341, 350, 364].map((w) => `index.html na ${w} px: natpis ploce nije skracen, a puni natpis treba 365 px`));
+  });
+});
+
 describe('mobilna polja i mete alata (mobilni audit 2026-09-28, PR 4)', () => {
   const lf = (p: string) => readFileSync(resolve(process.cwd(), p), 'utf8').replace(/\r/g, '');
   const TOOL = 'src/shared/tool-page.css';
@@ -12546,7 +12573,8 @@ describe('mobilna polja i mete alata (mobilni audit 2026-09-28, PR 4)', () => {
   });
 
   it('mutant: pravne poveznice bez najmanje sirine se hvata (Codex 310-2)', () => {
-    const m = lf(CHROME).replace(' min-width: 44px;', '');
+    // Sidro je pravilo podnozja, ne prvi " min-width: 44px;" u listu: mete zaglavlja (revizija D-01) stoje ranije.
+    const m = lf(CHROME).replace('.site-footer__pravno a { min-height: 44px; min-width: 44px;', '.site-footer__pravno a { min-height: 44px;');
     expect(m).not.toBe(lf(CHROME));
     expect(mobileFieldsProblems(lf(TOOL), m)).toEqual(['pravne poveznice u podnozju su uze od 44 px na uskom ekranu']);
   });
