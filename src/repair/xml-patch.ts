@@ -715,13 +715,11 @@ export function resolveBodyParagraphStyleId(documentXml: string, stylesXml: stri
 }
 
 /**
- * Vrijednost svojstva runa (velicina u half-pointima ili latinicni font) koju stil `styleId` STVARNO
- * daje tekstu: vlastiti `w:rPr` stila, zatim lanac `w:basedOn`, zatim `docDefaults`. `null` kad
- * nigdje nije zapisano (tada vrijednost nije poznata i popravak ne smije pretpostaviti da je ispravna).
- *
- * Koristi je popravak da vrijednost koju pravilo vec prihvaca ne dira (vidi `target-constraint.ts`).
+ * Prva ne-null vrijednost `read` nad stilom `styleId` i njegovim lancem `w:basedOn`; `read` dobiva
+ * blok stila s maskiranim `maskTag`. Zadani odlomni stil nalazi se i po imenu. `null` kad lanac
+ * nista ne daje (pozivatelj tada cita `docDefaults`).
  */
-export function styleRunProperty(stylesXml: string, styleId: string, property: 'size' | 'font'): string | null {
+function walkStyleChain(stylesXml: string, styleId: string, maskTag: string, read: (own: string) => string | null): string | null {
   const defaultId = resolveDefaultParagraphStyleId(stylesXml);
   const seen = new Set<string>();
   let id: string | null = styleId;
@@ -730,13 +728,28 @@ export function styleRunProperty(stylesXml: string, styleId: string, property: '
     seen.add(id);
     const style = findStyleBlock(stylesXml, id) ?? (id === defaultId ? findStyleByIdOrName(stylesXml, id, DEFAULT_PARAGRAPH_NAME_RE) : null);
     if (!style) break;
-    // rPr paragraph-marka ugnjezden u pPr nije svojstvo teksta stila.
-    const own = maskElement(style.block, 'w:pPr');
-    const rPr = /<w:rPr\b[^>]*>[\s\S]*?<\/w:rPr>/.exec(own)?.[0];
-    const value = rPr ? readRunProperty(rPr, property) : null;
+    const own = maskElement(style.block, maskTag);
+    const value = read(own);
     if (value !== null) return value;
     id = /<w:basedOn\b[^>]*w:val="([^"]*)"/.exec(own)?.[1] ?? null;
   }
+  return null;
+}
+
+/**
+ * Vrijednost svojstva runa (velicina u half-pointima ili latinicni font) koju stil `styleId` STVARNO
+ * daje tekstu: vlastiti `w:rPr` stila, zatim lanac `w:basedOn`, zatim `docDefaults`. `null` kad
+ * nigdje nije zapisano (tada vrijednost nije poznata i popravak ne smije pretpostaviti da je ispravna).
+ *
+ * Koristi je popravak da vrijednost koju pravilo vec prihvaca ne dira (vidi `target-constraint.ts`).
+ */
+export function styleRunProperty(stylesXml: string, styleId: string, property: 'size' | 'font'): string | null {
+  // rPr paragraph-marka ugnjezden u pPr nije svojstvo teksta stila, pa se pPr maskira.
+  const fromChain = walkStyleChain(stylesXml, styleId, 'w:pPr', (own) => {
+    const rPr = /<w:rPr\b[^>]*>[\s\S]*?<\/w:rPr>/.exec(own)?.[0];
+    return rPr ? readRunProperty(rPr, property) : null;
+  });
+  if (fromChain !== null) return fromChain;
   const docDefaults = /<w:docDefaults>[\s\S]*?<\/w:docDefaults>/.exec(stylesXml)?.[0];
   const rPrDefault = docDefaults ? /<w:rPrDefault\b[^>]*>[\s\S]*?<\/w:rPrDefault>/.exec(docDefaults)?.[0] : undefined;
   return rPrDefault ? readRunProperty(rPrDefault, property) : null;
@@ -1532,32 +1545,19 @@ export function dominantFootnoteRunProperty(
       weights.set(value, (weights.get(value) ?? 0) + weight);
     }
   }
-  let best: string | null = null;
-  let bestWeight = 0;
-  for (const [value, weight] of weights) {
-    if (weight > bestWeight) {
-      best = value;
-      bestWeight = weight;
-    }
-  }
-  return best;
+  // Prvi najtezi pobjeduje (stroga usporedba), kao i dominanta u analizi.
+  let best: [string | null, number] = [null, 0];
+  for (const entry of weights) if (entry[1] > best[1]) best = entry;
+  return best[0];
 }
 
 /** Izravno dijete `child` u `w:pPr` stila, kroz lanac `w:basedOn`, pa `docDefaults`. */
 function styleParagraphChild(stylesXml: string, styleId: string, child: string): string | null {
-  const defaultId = resolveDefaultParagraphStyleId(stylesXml);
-  const seen = new Set<string>();
-  let id: string | null = styleId;
-  while (id && !seen.has(id) && seen.size < 16) {
-    seen.add(id);
-    const style = findStyleBlock(stylesXml, id) ?? (id === defaultId ? findStyleByIdOrName(stylesXml, id, DEFAULT_PARAGRAPH_NAME_RE) : null);
-    if (!style) break;
-    const own = maskElement(style.block, 'w:rPr');
+  const fromChain = walkStyleChain(stylesXml, styleId, 'w:rPr', (own) => {
     const pPr = /<w:pPr\b[^>]*>([\s\S]*?)<\/w:pPr>/.exec(own)?.[1];
-    const found = pPr ? findDirectChild(pPr, child, ['w:rPr', 'w:pPrChange']) : null;
-    if (found) return found.tag;
-    id = /<w:basedOn\b[^>]*w:val="([^"]*)"/.exec(own)?.[1] ?? null;
-  }
+    return pPr ? findDirectChild(pPr, child, ['w:rPr', 'w:pPrChange'])?.tag ?? null : null;
+  });
+  if (fromChain !== null) return fromChain;
   const docDefaults = /<w:docDefaults>[\s\S]*?<\/w:docDefaults>/.exec(stylesXml)?.[0];
   const pPrDefault = docDefaults ? /<w:pPrDefault\b[^>]*>([\s\S]*?)<\/w:pPrDefault>/.exec(docDefaults)?.[1] : undefined;
   return pPrDefault ? findDirectChild(pPrDefault, child, ['w:rPr'])?.tag ?? null : null;
