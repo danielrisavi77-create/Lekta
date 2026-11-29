@@ -55,7 +55,7 @@ describe('landing usporedba, benchmark i 404: mutacije izvrsenog garda (B-03, B-
       landingUxProblems(mutate('usporedba', (s) => swap(s, '<a class="btn" data-analyzer-cta href="/#top">', '<a class="btn" href="/#top">'))),
     ).toEqual(['B-11 usporedba: CTA "Provjeri rad →" (/#top) nije "Provjeri rad" na /#top s data-analyzer-cta']);
     expect(
-      landingUxProblems(mutate('usporedba', (s) => swap(s, 'href="/landing_benchmark.html">Pogledaj dokaz', 'href="citat.html">Pogledaj dokaz'))),
+      landingUxProblems(mutate('usporedba', (s) => swap(s, 'href="/landing_benchmark.html">Pogledaj primjer provjere', 'href="citat.html">Pogledaj primjer provjere'))),
     ).toEqual(['B-11 usporedba: sekundarni CTA ne vodi na benchmark']);
   });
 

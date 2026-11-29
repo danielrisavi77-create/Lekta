@@ -14,7 +14,9 @@ import 'open-props/easings'; // samo easing krivulje (bez boja/sjena, da topla p
 import './design-system.css'; // JEDINI izvor tokena (boje/tipografija/radius/sjene/fokus) za sve stranice
 import './tool-page.css'; // dijeljeni chrome (topbar/nav/gumbi/hero/card/footer/KS tema) za alat-stranice
 import './motion.css'; // dijeljeni sloj gibanja: tokeni gibanja, tekstura papira, View Transitions, tipografija
-import './premium.css'; // Korektorski stol+: dubina, vizualizacije i lagani 3D slojevi
+// premium.css (Korektorski stol+: dubina, vizualizacije, 3D slojevi) se NE ucitava ovdje: trebaju ga samo
+// alat-stranice (`page-boot.ts`) `src/tools/*-page.ts` i `/rad/` (`routes/workspace/main.ts`); `/`, `/saznaj-vise/` i
+// `/moji-radovi/` nemaju nijedan `.premium-*` ni `[data-premium-surface]`.
 import './skip-link.css'; // pristupacni "Preskoci na sadrzaj" (BL-P1-01)
 import './a11y.css'; // dijeljeni a11y sloj: forced-colors fokus fallback (BL-P2-02)
 // UCINAK POSTAVKI PRIKAZA (Z6) IDE OVDJE, NE UZ PANEL. Pre-paint skripta u <head> upisuje

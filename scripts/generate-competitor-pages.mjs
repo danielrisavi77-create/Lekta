@@ -175,7 +175,7 @@ function buildCompetitorPage(entry) {
   <p class="priv">Besplatna automatska provjera: dokument ostaje na tvom uređaju.</p>
 </div>
 
-<div class="lekta-links"><a href="/landing_usporedba.html">&larr; Puna usporedba pristupa</a><a href="/landing_benchmark.html">Javni benchmark</a></div>
+<div class="lekta-links"><a href="/landing_usporedba.html">&larr; Puna usporedba pristupa</a><a href="/landing_benchmark.html">Primjer provjere</a></div>
 <p class="lekta-disclaimer">Lekta radi pomoćnu tehničku provjeru prema odabranom profilu i ne zamjenjuje službene upute ustanove, studija, kolegija ni mentora. Tvrdnje o ${escapeHtml(entry.productName)} temelje se isključivo na izvorima navedenima gore.</p>
 `;
 
