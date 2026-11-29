@@ -1472,11 +1472,11 @@
     },
     {
       "profileId": "fpzg-politologija-diplomski",
-      "scoredMachineCheckable": 14,
-      "scoredTotal": 14,
-      "machineCheckable": 14,
-      "advisory": 0,
-      "ratio": 1,
+      "scoredMachineCheckable": 13,
+      "scoredTotal": 13,
+      "machineCheckable": 15,
+      "advisory": 2,
+      "ratio": 0.8666666666666667,
       "state": "scored",
       "lastVerified": "2026-08-02"
     },
@@ -4261,8 +4261,8 @@
       "lastVerified": "2026-07-02"
     }
   ],
-  "scoredMachineCheckable": 2145,
-  "scoredTotal": 2218,
+  "scoredMachineCheckable": 2144,
+  "scoredTotal": 2217,
   "scoredNonMachineCheckable": 73,
   "nonMachineCheckableByCheckId": {
     "citation-style": 49,
