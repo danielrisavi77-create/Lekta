@@ -87,44 +87,6 @@ jobs:
       - name: Klasifikacijski sken dist artefakata
         run: node scripts/verify-dist-classification.mjs
 
-  # UX Playwright podijeljen na 4 sharda (2026-11-29): jedan job je trajao ~14 min i bio najsporiji
-  # obvezni put. Obvezna provjera ostaje `ux-gate` (agregat ispod), ne pojedini shard.
-  ux-shard:
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    strategy:
-      fail-fast: false
-      matrix:
-        shard: [1, 2, 3, 4]
-    steps:
-      - name: Checkout
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-
-      - name: Ovisnosti (kesirano)
-        uses: ./.github/actions/setup-deps
-        with:
-          node-version: 24
-
-      - name: Instaliraj Chromium
-        run: npx playwright install --with-deps chromium
-
-      - name: UX viewport gate shard ${{ matrix.shard }}/4
-        run: npm run test:ux -- --shard=${{ matrix.shard }}/4
-
-  # Jedina obvezna UX provjera; isti obrazac kao vitest-gate: preskocen, otkazan ili pao shard ne prolazi.
-  ux-gate:
-    if: always()
-    needs: ux-shard
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - name: Svi UX shardovi uspjesni
-        env:
-          SHARD_RESULT: ${{ needs.ux-shard.result }}
-        run: |
-          echo "ux-shard: $SHARD_RESULT"
-          test "$SHARD_RESULT" = "success"
-
   # KRITICNI PUT NAD PRODUKCIJSKIM ARTEFAKTOM (vanjski audit 2026-09-08, nalaz 3).
   #
   # `ux-gate` iznad vrti Playwright protiv `npm run dev`; `post-deploy-smoke` nad zivom stranicom nikad
@@ -242,4 +204,42 @@ jobs:
           SHARD_RESULT: ${{ needs.vitest-shard.result }}
         run: |
           echo "vitest-shard: $SHARD_RESULT"
+          test "$SHARD_RESULT" = "success"
+
+  # UX Playwright podijeljen na 4 sharda (2026-11-29): jedan job je trajao ~14 min i bio najsporiji
+  # obvezni put. Obvezna provjera ostaje `ux-gate` (agregat ispod), ne pojedini shard.
+  ux-shard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Ovisnosti (kesirano)
+        uses: ./.github/actions/setup-deps
+        with:
+          node-version: 24
+
+      - name: Instaliraj Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: UX viewport gate shard ${{ matrix.shard }}/4
+        run: npm run test:ux -- --shard=${{ matrix.shard }}/4
+
+  # Jedina obvezna UX provjera; isti obrazac kao vitest-gate: preskocen, otkazan ili pao shard ne prolazi.
+  ux-gate:
+    if: always()
+    needs: ux-shard
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Svi UX shardovi uspjesni
+        env:
+          SHARD_RESULT: ${{ needs.ux-shard.result }}
+        run: |
+          echo "ux-shard: $SHARD_RESULT"
           test "$SHARD_RESULT" = "success"
