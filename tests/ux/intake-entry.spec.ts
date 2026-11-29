@@ -653,10 +653,14 @@ test.describe('A-09: natpis uploada prema vrsti pokazivaca', () => {
 
 test.describe('A-09: gard zamjene natpisa i njegove mutacije izvora stila', () => {
   test.setTimeout(120_000);
-  test('baseline je cist', async () => {
+  /* Gard vrti vlastiti Chromium neovisno o projektu (projekt mobile-chromium mu namece coarse), pa se mjeri samo u projektu `chromium`. */
+  const samoDesktop = (info: { project: { name: string } }): boolean => info.project.name === 'chromium';
+  test('baseline je cist', async ({}, info) => {
+    if (!samoDesktop(info)) return;
     expect(await provjeriZamjenuNatpisa(ULAZ_CSS())).toEqual([]);
   });
-  test('MUTACIJA: pravila izvan @media (pointer:coarse)', async () => {
+  test('MUTACIJA: pravila izvan @media (pointer:coarse)', async ({}, info) => {
+    if (!samoDesktop(info)) return;
     const css = ULAZ_CSS();
     const mutant = css.replace('@media (pointer:coarse){', '@media all{');
     expect(mutant).not.toBe(css);
@@ -665,7 +669,8 @@ test.describe('A-09: gard zamjene natpisa i njegove mutacije izvora stila', () =
       'mis: .intake-hint-dodir vidljiv=true, ocekivano false',
     ]);
   });
-  test('MUTACIJA: kasnije pravilo nadjacava skrivanje na dodiru', async () => {
+  test('MUTACIJA: kasnije pravilo nadjacava skrivanje na dodiru', async ({}, info) => {
+    if (!samoDesktop(info)) return;
     expect(await provjeriZamjenuNatpisa(ULAZ_CSS() + '\n.intake-hint{display:block}\n')).toEqual([
       'dodir: .intake-hint vidljiv=true, ocekivano false',
     ]);
