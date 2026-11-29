@@ -1615,7 +1615,6 @@ a.mw-item-name:hover{text-decoration:underline}
   .ks-ink-btn{min-height:44px;display:inline-flex;align-items:center}
   #faq .faq summary{min-height:44px}
 }
-@media(max-width:720px){.consent-banner .consent-actions .btn{min-height:44px}}
 /* A-12: dva gumba privole imaju istu tezinu (oba obrubljena), da pristanak ne bude gurnut ispunjenim gumbom. */
 .consent-banner .consent-actions .btn{background:transparent;color:var(--paper-ink);border:1.5px solid var(--paper-ink);box-shadow:none;transform:none}
 .consent-banner .consent-actions .btn:hover{background:var(--paper-ink);color:var(--paper);box-shadow:none;transform:none}
