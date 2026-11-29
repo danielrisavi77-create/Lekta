@@ -174,3 +174,28 @@ describe('zajednicko zaglavlje i podnozje na fakultetskim stranicama', () => {
     expect(() => extractSiteChromeShell('<html><head><link rel="stylesheet" href="/a.css"><script type="module" src="/a.js"></script></head><body></body></html>', 'faculties')).toThrow(/header/);
   });
 });
+
+describe('kontrast crvenih kontrola', () => {
+  // WCAG relativna svjetlina i omjer kontrasta.
+  const lum = (hex: string) => {
+    const c = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255)
+      .map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4));
+    return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
+  };
+  const ratio = (a: string, b: string) => {
+    const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p);
+    return (x + 0.05) / (y + 0.05);
+  };
+
+  it('svaka kontrola s pozadinom --red-deep ima svijetli --on-red u svom opsegu (AA)', () => {
+    const html = pageShell({ title: 't', description: 'd', canonical: 'https://lekta.hr/x', bodyHtml: '', jsonLd: {}, shell: { headAssets: '', header: '', footer: '', bootScripts: '' } });
+    const css = html.slice(html.indexOf('<style>') + 7, html.indexOf('</style>')).replace(/\/\*[\s\S]*?\*\//g, '');
+    const scope = /([^{}]+)\{\s*--on-red:\s*(#[0-9A-Fa-f]{6});\s*\}/.exec(css);
+    expect(scope).not.toBeNull();
+    const scoped = scope![1].split(',').map((s) => s.trim());
+    expect(ratio(scope![2], '#C4372E')).toBeGreaterThanOrEqual(4.5);
+    const users = [...css.matchAll(/([^{}]+)\{[^}]*background:\s*var\(--red-deep\)[^}]*color:\s*var\(--on-red\)/g)].map((m) => m[1].trim());
+    expect(users.length).toBeGreaterThan(0);
+    for (const sel of users) expect(scoped.some((s) => sel.startsWith(s + ' ')), sel).toBe(true);
+  });
+});

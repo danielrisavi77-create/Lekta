@@ -393,6 +393,9 @@ const PAGE_STYLE = `
   }
   :root[data-theme="light"] { --sheet:#FFFFFF; }
   @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --sheet:#FFFFFF; } }
+  /* Crvene kontrole ovih stranica imaju pozadinu --red-deep; zajednicki tamni --on-red (#1A1512) na
+     njoj daje 3.4:1, ispod AA. Svijetli tekst daje 5:1 u obje teme. */
+  .lekta-cta-box, .worktype-nav, .lekta-consent-actions { --on-red:#FFF6EF; }
   * { box-sizing: border-box; }
   /* Zaglavlje, podnozje, boje stola i tipografija dolaze iz zajednickog bundlea (site-chrome); ovdje
      je samo papirna kartica sadrzaja. Pravila su vezana uz .fk-main da ne diraju traku. */
