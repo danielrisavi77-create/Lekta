@@ -178,6 +178,11 @@ jobs:
           node-version: ${{ matrix.node }}
           npm-version: 11.11.0
 
+      # Gard UX vala 1 (tests/helpers/saznaj-mobile.ts) i njegove mutacije mjere izracunati stil u
+      # Chromiumu; bez preglednika bi shard koji ih dobije pao na `browserType.launch`.
+      - name: Instaliraj Chromium (mjerenje stila u vitestu)
+        run: npx playwright install --with-deps chromium
+
       - name: Vitest shard ${{ matrix.shard }}/4 (Node ${{ matrix.node }})
         run: |
           node scripts/clean-vitest-tmp.mjs
