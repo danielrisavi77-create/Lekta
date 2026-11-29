@@ -2,6 +2,7 @@
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
+import { freeToolsProblems } from './helpers/free-tools-consistency';
 
 /**
  * Besplatni alati: dosljednost, kanon i istinite tvrdnje (revizija UX, nalazi C-01, C-02, C-03,
@@ -11,6 +12,10 @@ import { describe, expect, it } from 'vitest';
 const read = (f: string): string => readFileSync(path.join(process.cwd(), f), 'utf8').replace(/\r\n/g, '\n');
 const ALATI = ['citat.html', 'literatura.html', 'naslovnica.html', 'izjava.html', 'kartice.html'] as const;
 const CSS = read('src/shared/tool-page.css');
+
+it('gard (helper) nad stvarnim izvorom je cist; mutacije su u gate-mutations-free-tools.test.ts', () => {
+  expect(freeToolsProblems(read)).toEqual([]);
+});
 
 function jsonLd(html: string, type: string): any {
   const blocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
