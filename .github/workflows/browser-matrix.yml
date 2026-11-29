@@ -58,7 +58,8 @@ on:
   push:
     branches: [master]
   # Na PR-u (2026-11-29) ne vrti se kad PR dira samo ono sto preglednik nikad ne izvrsava:
-  # dokumentaciju, agentska pravila, Supabase, testove izvan tests/ux i CI izvan ovog workflowa.
+  # dokumentaciju, agentska pravila, Supabase, testove izvan tests/ux (fixture i helperi koje
+  # specovi ucitavaju ostaju ukljuceni) i CI izvan ovog workflowa.
   # Sve ostalo (src/**, data/**, scripts/** koje grade stranice, HTML, CSS, ovisnosti) ga pokrece,
   # jer kriticni put (upload .docx-a, Worker, blob download) ide kroz gotovo cijeli src. Posao
   # traje ~15,5 min i nije obavezan; na master pushu, nocu i rucno vrti se uvijek.
@@ -72,6 +73,8 @@ on:
       - '!supabase/**'
       - '!tests/**'
       - 'tests/ux/**'
+      - 'tests/fixtures/**'
+      - 'tests/helpers/**'
       - '!.github/**'
       - '.github/workflows/browser-matrix.yml'
       - '.github/actions/**'
