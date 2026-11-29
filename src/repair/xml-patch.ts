@@ -1459,6 +1459,238 @@ export function patchFootnoteTypography(
   return { xml: stylesXml.slice(0, found.start) + block + stylesXml.slice(found.end), applied: true, before, after, found: foundAttrs };
 }
 
+// === Fusnote u stilu koji nije FootnoteText ===
+//
+// `patchFootnoteTypography` pise stil `FootnoteText`, a duboko ciscenje (`stripDirectFormatting` uz
+// `allowedStyleId: 'FootnoteText'`) preskace svaki odlomak s DRUGIM `w:pStyle`. Fusnote iz
+// LibreOfficea i predlozaka cesto nose `BodyText` (izmjereno na 14 `docx-authored` radova), pa im
+// velicina dolazi iz tog stila: popravak je javljao `already-ok` ili mijenjao stil koji te fusnote ne
+// citaju, a `footnote.format` je ostajao crven (repair-net, 2026-11-29: `footnote-typography-fixer`
+// trazen 2 puta, promijenio 0).
+//
+// Stil takvog odlomka se NE mijenja: `BodyText` dijeli tijelo rada, a prebacivanje na `FootnoteText`
+// bi uz trazenu dimenziju povuklo i sve ostale (uvlaku, velicinu koju pravilo vec prihvaca). Umjesto
+// toga se upisuje IZRAVNO, i to samo trazena dimenzija i samo gdje se djelotvorna vrijednost razlikuje.
+// Tekst, runovi sa znakovnim stilom (`w:rStyle`, npr. oznaka fusnote) i separatori ostaju netaknuti.
+
+const SEPARATOR_FOOTNOTE_RE = /\bw:type="(?:separator|continuationSeparator|continuationNotice)"/;
+const NOTE_PARAGRAPH_RE = /<w:p(?:\s[^>]*[^/>])?>[\s\S]*?<\/w:p>/g;
+const NOTE_RUN_RE = /<w:r(?:\s[^>]*)?>[\s\S]*?<\/w:r>/g;
+
+interface NoteParagraph {
+  start: number;
+  end: number;
+  xml: string;
+  /** Izravni `w:pStyle` odlomka; `null` kad ga nema. */
+  styleId: string | null;
+  /** Fusnota s tekstualnim okvirom ili `w:sdt`: regex granice odlomka tu nisu pouzdane. */
+  guarded: boolean;
+}
+
+/** Odlomci SADRZAJA fusnota (separatori su izostavljeni), s pozicijom u `footnotesXml`. */
+function footnoteContentParagraphs(footnotesXml: string): NoteParagraph[] {
+  const out: NoteParagraph[] = [];
+  for (const note of footnotesXml.matchAll(/<w:footnote\b([^>]*)>([\s\S]*?)<\/w:footnote>/g)) {
+    if (SEPARATOR_FOOTNOTE_RE.test(note[1])) continue;
+    const bodyStart = (note.index ?? 0) + note[0].indexOf('>') + 1;
+    const guarded = /<w:txbxContent\b|<w:sdt\b/.test(note[2]);
+    for (const p of note[2].matchAll(NOTE_PARAGRAPH_RE)) {
+      const start = bodyStart + (p.index ?? 0);
+      const styleId = /^<w:p\b[^>]*>\s*<w:pPr\b[^>]*>\s*<w:pStyle\b[^>]*w:val="([^"]*)"/.exec(p[0])?.[1] ?? null;
+      out.push({ start, end: start + p[0].length, xml: p[0], styleId, guarded });
+    }
+  }
+  return out;
+}
+
+function noteRunTextWeight(run: string): number {
+  return [...run.matchAll(/<w:t\b[^>]*>([\s\S]*?)<\/w:t>/g)].map((t) => t[1]).join('').trim().length;
+}
+
+/**
+ * Dominantna DJELOTVORNA vrijednost teksta fusnota (velicina u half-pointima ili font), tezinom
+ * duljine teksta kao analiza (`footnoteSizeMap`). Tekst bez izravne vrijednosti dobiva vrijednost
+ * stila SVOG odlomka; odlomak bez `w:pStyle` cita `FootnoteText`, kao i dosadasnje mjerenje.
+ * `null` kad vrijednost nigdje nije zapisana.
+ */
+export function dominantFootnoteRunProperty(
+  footnotesXml: string,
+  stylesXml: string,
+  property: 'size' | 'font',
+): string | null {
+  const inherited = new Map<string, string | null>();
+  const fromStyle = (id: string): string | null => {
+    if (!inherited.has(id)) inherited.set(id, styleRunProperty(stylesXml, id, property));
+    return inherited.get(id) ?? null;
+  };
+  const weights = new Map<string | null, number>();
+  for (const p of footnoteContentParagraphs(footnotesXml)) {
+    for (const run of p.xml.matchAll(NOTE_RUN_RE)) {
+      const weight = noteRunTextWeight(run[0]);
+      if (!weight) continue;
+      const value = readRunProperty(run[0], property) ?? fromStyle(p.styleId ?? 'FootnoteText');
+      weights.set(value, (weights.get(value) ?? 0) + weight);
+    }
+  }
+  let best: string | null = null;
+  let bestWeight = 0;
+  for (const [value, weight] of weights) {
+    if (weight > bestWeight) {
+      best = value;
+      bestWeight = weight;
+    }
+  }
+  return best;
+}
+
+/** Izravno dijete `child` u `w:pPr` stila, kroz lanac `w:basedOn`, pa `docDefaults`. */
+function styleParagraphChild(stylesXml: string, styleId: string, child: string): string | null {
+  const defaultId = resolveDefaultParagraphStyleId(stylesXml);
+  const seen = new Set<string>();
+  let id: string | null = styleId;
+  while (id && !seen.has(id) && seen.size < 16) {
+    seen.add(id);
+    const style = findStyleBlock(stylesXml, id) ?? (id === defaultId ? findStyleByIdOrName(stylesXml, id, DEFAULT_PARAGRAPH_NAME_RE) : null);
+    if (!style) break;
+    const own = maskElement(style.block, 'w:rPr');
+    const pPr = /<w:pPr\b[^>]*>([\s\S]*?)<\/w:pPr>/.exec(own)?.[1];
+    const found = pPr ? findDirectChild(pPr, child, ['w:rPr', 'w:pPrChange']) : null;
+    if (found) return found.tag;
+    id = /<w:basedOn\b[^>]*w:val="([^"]*)"/.exec(own)?.[1] ?? null;
+  }
+  const docDefaults = /<w:docDefaults>[\s\S]*?<\/w:docDefaults>/.exec(stylesXml)?.[0];
+  const pPrDefault = docDefaults ? /<w:pPrDefault\b[^>]*>([\s\S]*?)<\/w:pPrDefault>/.exec(docDefaults)?.[1] : undefined;
+  return pPrDefault ? findDirectChild(pPrDefault, child, ['w:rPr'])?.tag ?? null : null;
+}
+
+/** Izravno dijete `child` u ZIVOM `w:pPr` odlomka (stari snimak iz `w:pPrChange` se ne cita). */
+function directParagraphChild(paragraph: string, child: string): string | null {
+  const probe = maskAll(paragraph, ['w:pPrChange']);
+  const m = /^<w:p\b[^>]*>\s*<w:pPr\b[^>]*>([\s\S]*?)<\/w:pPr>/.exec(probe);
+  if (!m) return null;
+  const innerStart = m[0].length - m[1].length - '</w:pPr>'.length;
+  return findDirectChild(paragraph.slice(innerStart, innerStart + m[1].length), child, ['w:rPr', 'w:pPrChange'])?.tag ?? null;
+}
+
+function attrOf(tag: string | null, name: string): string | null {
+  return tag ? new RegExp(`\\s${escapeRegex(name)}="([^"]*)"`).exec(tag)?.[1] ?? null : null;
+}
+
+export interface ForeignFootnoteTarget {
+  fontName?: string;
+  sizeHalfPoints?: number;
+  /** Prored u dvjestocetrdesetinama uz `w:lineRule="auto"`. */
+  lineTwips?: number;
+  alignJustify?: boolean;
+}
+
+export interface ForeignFootnoteResult {
+  xml: string;
+  applied: boolean;
+  paragraphsTouched: number;
+  runsTouched: number;
+  /** Stilovi tako popravljenih odlomaka, za changelog. */
+  styleIds: string[];
+  before: Record<string, string>;
+  after: Record<string, string>;
+}
+
+/**
+ * Upisi trazene dimenzije IZRAVNO u odlomke fusnota ciji `w:pStyle` nije `FootnoteText` (vidi
+ * obrazlozenje iznad). Djelotvorna vrijednost racuna se iz `stylesXml` (pozivatelj salje VEC
+ * popravljene stilove), pa drugi prolaz ne nalazi razliku i ne mijenja nista.
+ */
+export function patchForeignStyledFootnotes(
+  footnotesXml: string,
+  stylesXml: string,
+  target: ForeignFootnoteTarget,
+): ForeignFootnoteResult {
+  const before: Record<string, string> = {};
+  const after: Record<string, string> = {};
+  const styleIds = new Set<string>();
+  let paragraphsTouched = 0;
+  let runsTouched = 0;
+  const lower = (s: string) => s.trim().toLowerCase();
+  const edits: Array<{ start: number; end: number; xml: string }> = [];
+
+  for (const p of footnoteContentParagraphs(footnotesXml)) {
+    if (p.styleId === null || p.styleId === 'FootnoteText' || p.guarded) continue;
+    const styleId = p.styleId;
+    let xml = p.xml;
+
+    if (target.lineTwips !== undefined) {
+      const direct = directParagraphChild(xml, 'w:spacing');
+      const tag = attrOf(direct, 'w:line') !== null ? direct : styleParagraphChild(stylesXml, styleId, 'w:spacing');
+      const line = attrOf(tag, 'w:line');
+      const rule = attrOf(tag, 'w:lineRule') ?? 'auto';
+      if (line !== String(target.lineTwips) || rule !== 'auto') {
+        const res = withContainer(xml, 'w:pPr', ['w:pPr'], [], (inner) =>
+          upsertChild(inner, 'w:spacing', { 'w:line': String(target.lineTwips), 'w:lineRule': 'auto' }, CT_PPR_ORDER, ['w:rPr']));
+        if (res.changed) {
+          xml = res.inner;
+          before['w:line'] ??= line ?? '';
+          after['w:line'] = String(target.lineTwips);
+        }
+      }
+    }
+
+    if (target.alignJustify) {
+      const jc = attrOf(directParagraphChild(xml, 'w:jc') ?? styleParagraphChild(stylesXml, styleId, 'w:jc'), 'w:val');
+      if (jc !== 'both') {
+        const res = withContainer(xml, 'w:pPr', ['w:pPr'], [], (inner) =>
+          upsertChild(inner, 'w:jc', { 'w:val': 'both' }, CT_PPR_ORDER, ['w:rPr']));
+        if (res.changed) {
+          xml = res.inner;
+          before['poravnanje'] ??= jc ?? '';
+          after['poravnanje'] = 'both';
+        }
+      }
+    }
+
+    let runs = 0;
+    if (target.fontName !== undefined || target.sizeHalfPoints !== undefined) {
+      const styleFont = styleRunProperty(stylesXml, styleId, 'font');
+      const styleSize = styleRunProperty(stylesXml, styleId, 'size');
+      xml = xml.replace(NOTE_RUN_RE, (run) => {
+        if (/<w:rStyle\b/.test(run) || !noteRunTextWeight(run)) return run;
+        const font = readRunProperty(run, 'font') ?? styleFont;
+        const size = readRunProperty(run, 'size') ?? styleSize;
+        const fixFont = target.fontName !== undefined && (font === null || lower(font) !== lower(target.fontName));
+        const fixSize = target.sizeHalfPoints !== undefined && size !== String(target.sizeHalfPoints);
+        if (!fixFont && !fixSize) return run;
+        const res = withContainer(run, 'w:rPr', ['w:rPr'], [], (inner) => {
+          let cur = inner;
+          let changed = false;
+          if (fixFont && target.fontName !== undefined) {
+            const r = upsertChild(cur, 'w:rFonts', { 'w:ascii': target.fontName, 'w:hAnsi': target.fontName },
+              CT_RPR_ORDER, [], ['w:asciiTheme', 'w:hAnsiTheme']);
+            if (r.changed) { cur = r.inner; changed = true; before['font'] ??= font ?? ''; after['font'] = target.fontName; }
+          }
+          if (fixSize && target.sizeHalfPoints !== undefined) {
+            const r = upsertChild(cur, 'w:sz', { 'w:val': String(target.sizeHalfPoints) }, CT_RPR_ORDER, []);
+            if (r.changed) { cur = r.inner; changed = true; before['velicina'] ??= size ?? ''; after['velicina'] = String(target.sizeHalfPoints); }
+          }
+          return { inner: cur, changed, before: {}, after: {} };
+        });
+        if (!res.changed) return run;
+        runs += 1;
+        return res.inner;
+      });
+    }
+
+    if (xml !== p.xml) {
+      edits.push({ start: p.start, end: p.end, xml });
+      paragraphsTouched += 1;
+      runsTouched += runs;
+      styleIds.add(styleId);
+    }
+  }
+
+  let xml = footnotesXml;
+  for (let i = edits.length - 1; i >= 0; i -= 1) xml = xml.slice(0, edits[i].start) + edits[i].xml + xml.slice(edits[i].end);
+  return { xml, applied: edits.length > 0, paragraphsTouched, runsTouched, styleIds: [...styleIds], before, after };
+}
+
 export function patchDefaultAlignment(stylesXml: string, val: string, bodyStyleId?: string | null): PatchResult {
   // Word izostavlja w:jc kad je poravnanje lijevo (zadano), pa je ovo najcesci slucaj u kojem se
   // element mora STVORITI, a ne samo promijeniti.
