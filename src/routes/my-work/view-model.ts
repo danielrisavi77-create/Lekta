@@ -79,10 +79,11 @@ export interface SignInPrompt {
 
 export function signInPrompt(kind: 'signed-out' | 'expired'): SignInPrompt {
   return {
-    // Istekla prijava NE spominje gumb "Prijava": analizator tada u traci pokazuje "Odjava", jer
-    // sesiju s e-mailom smatra aktivnom i kad je pristupni token istekao.
+    // Istekla prijava NE obecaje gumb "Prijava": analizator sesiju s e-mailom smatra aktivnom i kad
+    // je pristupni token istekao, pa u traci pokazuje "Odjava" (izmjereno Playwrightom 2026-11-29:
+    // tek nakon Odjave traka nudi Prijavu i otvara modal). Uputa zato imenuje oba koraka.
     text: kind === 'expired'
-      ? 'Prijava je istekla. Prijavi se ponovno na stranici Provjera rada; dokument ne treba učitati.'
+      ? 'Prijava je istekla. Otvori Provjeru rada i prijavi se ponovno; ako gornja traka pokazuje Odjava, klikni je, pa Prijava. Dokument ne treba učitati.'
       : 'Nisi prijavljen. Prijava je na stranici Provjera rada, gumb Prijava u gornjoj traci; dokument ne treba učitati.',
     href: SIGN_IN_HREF,
     label: 'Otvori Provjeru rada',

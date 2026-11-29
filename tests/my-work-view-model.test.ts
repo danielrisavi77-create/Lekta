@@ -115,13 +115,15 @@ describe('put do prijave (A-01)', () => {
     for (const kind of ['signed-out', 'expired'] as const) {
       const p = signInPrompt(kind);
       expect(p.href, kind).toBe('/rad/');
-      expect(p.text, kind).toContain('Provjera rada');
+      expect(p.text, kind).toMatch(/Provjer[au] rada/);
       expect(p.text, kind).not.toContain('iz alata');
     }
   });
 
   it('istekla prijava NE obecaje gumb "Prijava", jer analizator tada pokazuje "Odjava"', () => {
     expect(signInPrompt('expired').text).not.toContain('gumb Prijava');
+    // Put koji stvarno radi: Odjava u traci, pa Prijava.
+    expect(signInPrompt('expired').text).toContain('ako gornja traka pokazuje Odjava, klikni je, pa Prijava');
     expect(signInPrompt('signed-out').text).toContain('gumb Prijava');
   });
 });
