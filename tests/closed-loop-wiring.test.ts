@@ -4,7 +4,7 @@
  *
  * Gard je stajao kao kod na vrhu `scripts/run-closed-loop.mts`, pa se izvodio samo kad covjek
  * rucno pokrene `npm run closed-loop`. CI posao koji se ZOVE `closed-loop`
- * (`.github/workflows/repair-slow.yml`) pokrece `npm run test:slow`, a `vitest.slow.config.ts`
+ * (danas u `.github/workflows/check.yml`, ranije repair-slow.yml) pokrece `npm run test:slow`, a `vitest.slow.config.ts`
  * ukljucuje iskljucivo `tests/repair-closed-loop*.test.ts`. Skripta se u CI-ju nikad ne izvodi.
  *
  * Ovaj test ga pokrece nad STVARNIM mapama, pa od sada pada u brzom `npm run check`. Da grize
