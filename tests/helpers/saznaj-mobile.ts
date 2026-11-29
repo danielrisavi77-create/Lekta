@@ -103,7 +103,8 @@ export async function measureSaznajMobile(cssDir = resolve(ROOT, 'src', 'shared'
         for (const v of raw.vals) {
           const w = sc.want;
           const ok = typeof w === 'string' ? v === w : 'min' in w ? Number(v) >= w.min : v !== w.not;
-          if (!ok) { problems.push(id + ': ' + v); break; }
+          // Visina ovisi o metrici fonta (OS), pa se prijavljuje presuda, ne izmjereni broj.
+          if (!ok) { problems.push(id + ': ' + (sc.prop === 'height' ? 'ispod ' + (w as { min: number }).min + ' px' : v)); break; }
         }
       } finally { await page.close(); }
     }

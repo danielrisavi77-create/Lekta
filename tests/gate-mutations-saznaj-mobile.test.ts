@@ -35,12 +35,12 @@ describe('mutacije: izvrseni gard stila UX vala 1', () => {
       const j = css.indexOf('\n}\n', i) + 3;
       return css.slice(0, i) + '/*' + css.slice(i, j) + '*/' + css.slice(j);
     });
-    expect(p).toEqual(['saznaj-vise@390 .ks-priv-btn height: 39','saznaj-vise@390 .ks-ink-btn height: 39.1240234375','saznaj-vise@390 #faq .faq summary height: 37','saznaj-vise@390 .ks-alati flexDirection: row','saznaj-vise@390 .ks-priv-glabel top: 22px']);
+    expect(p).toEqual(['saznaj-vise@390 .ks-priv-btn height: ispod 44 px','saznaj-vise@390 .ks-ink-btn height: ispod 44 px','saznaj-vise@390 #faq .faq summary height: ispod 44 px','saznaj-vise@390 .ks-alati flexDirection: row','saznaj-vise@390 .ks-priv-glabel top: 22px']);
   }, 120000);
 
   it('pomaknut prag mobilnog bloka (600 -> 300) obara mjerenje na 390', async () => {
     const p = await mutiraj((css) => css.replace(MOBILE_START, '@media(max-width:300px){\n  .ks-priv-glabel'));
-    expect(p).toEqual(['saznaj-vise@390 .ks-priv-btn height: 39','saznaj-vise@390 .ks-ink-btn height: 39.1240234375','saznaj-vise@390 #faq .faq summary height: 37','saznaj-vise@390 .ks-alati flexDirection: row','saznaj-vise@390 .ks-priv-glabel top: 22px']);
+    expect(p).toEqual(['saznaj-vise@390 .ks-priv-btn height: ispod 44 px','saznaj-vise@390 .ks-ink-btn height: ispod 44 px','saznaj-vise@390 #faq .faq summary height: ispod 44 px','saznaj-vise@390 .ks-alati flexDirection: row','saznaj-vise@390 .ks-priv-glabel top: 22px']);
   }, 120000);
 
   it('prag mobilnog bloka proširen (600 -> 900) obara mjerenje tocno iznad granice (601)', async () => {
@@ -50,12 +50,12 @@ describe('mutacije: izvrseni gard stila UX vala 1', () => {
 
   it('meta prebacivaca 43 px umjesto 44 obara mjerenje', async () => {
     const p = await mutiraj((css) => css.replace('  .ks-priv-btn{min-height:44px}', '  .ks-priv-btn{min-height:43px}'));
-    expect(p).toEqual(['saznaj-vise@390 .ks-priv-btn height: 43']);
+    expect(p).toEqual(['saznaj-vise@390 .ks-priv-btn height: ispod 44 px']);
   }, 120000);
 
   it('privola: uklonjena meta 44 px (pravilo @media 720) obara mjerenje na 720', async () => {
     const p = await mutiraj((css) => css.replace('box-shadow:none}.consent-actions .btn{min-height:44px}}', 'box-shadow:none}}'));
-    expect(p).toEqual(['rad@720 .consent-banner .consent-actions .btn height: 40.796875']);
+    expect(p).toEqual(['rad@720 .consent-banner .consent-actions .btn height: ispod 44 px']);
   }, 120000);
 
   it('gumb privole opet ispunjen (A-12) obara jednaku tezinu', async () => {
