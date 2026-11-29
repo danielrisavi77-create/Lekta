@@ -1,0 +1,665 @@
+diff --git a/scripts/npm-audit-ratchet.mjs b/scripts/npm-audit-ratchet.mjs
+index 530eaf2f..9ebaf22e 100644
+--- a/scripts/npm-audit-ratchet.mjs
++++ b/scripts/npm-audit-ratchet.mjs
+@@ -4,9 +4,11 @@
+ // sa stropom u `data/security/npm-audit-ratchet.json`. Iznad stropa je pad; ispod stropa je poziv
+ // da se strop spusti (`::notice`); jednako je tiho OK. Logika je u `npm-audit-ratchet-core.mjs`.
+ //
+-// SELFTEST (`--selftest`) je dokaz da gard grize: podmece izlaz s brojem iznad stropa i trazi pad,
+-// pa podmece jednak broj i trazi prolaz. Vrti se u CI-ju PRIJE stvarnog mjerenja (isti obrazac kao
+-// `check-edge-lock.mjs --selftest` i `post-deploy-smoke.mjs --self-test`).
++// SELFTEST (`--selftest`) je dokaz da gard grize: podmece izlaz s novim identitetom paketa i trazi
++// pad, podmece novi GHSA advisory na vec prihvacenom paketu i trazi pad (T93: iznimka pokriva samo
++// advisoryje iz svog `advisories`), pa podmece tocno prihvacene parove (paket, GHSA) i trazi prolaz.
++// Vrti se u CI-ju PRIJE stvarnog mjerenja (isti obrazac kao `check-edge-lock.mjs --selftest` i
++// `post-deploy-smoke.mjs --self-test`).
+ //
+ // Izlaz ide preko `process.exitCode`, ne `process.exit()`: uz zivu child-process uticnicu
+ // `process.exit()` na Windowsu zna vratiti 127 (vidi master-ci u CLAUDE.md).
+@@ -14,7 +16,14 @@ import { spawnSync } from 'node:child_process';
+ import { readFileSync, appendFileSync } from 'node:fs';
+ import { fileURLToPath, pathToFileURL } from 'node:url';
+ import path from 'node:path';
+-import { compareAuditToRatchet, formatVerdict, parseAuditResponse, validateRatchet } from './npm-audit-ratchet-core.mjs';
++import {
++  acceptedAdvisoryPairs,
++  compareAuditToRatchet,
++  formatVerdict,
++  parseAuditResponse,
++  syntheticAudit,
++  validateRatchet,
++} from './npm-audit-ratchet-core.mjs';
+ 
+ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+ const RATCHET_PATH = path.join(ROOT, 'data', 'security', 'npm-audit-ratchet.json');
+@@ -50,16 +59,29 @@ function selftest() {
+     console.error('[audit-ratchet] FAIL selftest: strop nije broj, mutacija nema sto prekoraciti.');
+     return 1;
+   }
+-  const fake = (names) => ({ vulnerabilities: Object.fromEntries(names.map((name, i) => [name, { severity: i % 2 ? 'high' : 'critical' }])) });
+-  const accepted = ratchet.fullGraphHighCriticalPackages;
+-  const above = compareAuditToRatchet(fake([...accepted.slice(0, -1), '__novi-ranjivi-paket__']), ratchet);
++  // Novi identitet: zadnji prihvaceni paket zamijenjen nepoznatim imenom (uz strop 0 samo dodan).
++  const accepted = acceptedAdvisoryPairs(ratchet);
++  const lastPackage = ratchet.fullGraphHighCriticalPackages.at(-1);
++  const newIdentity = { package: '__novi-ranjivi-paket__', advisory: accepted.at(-1)?.advisory ?? 'GHSA-2222-3333-4444' };
++  const above = compareAuditToRatchet(syntheticAudit([...accepted.filter((pair) => pair.package !== lastPackage), newIdentity]), ratchet);
+   if (above.verdict !== 'above') {
+     console.error('[audit-ratchet] FAIL selftest: podmetnut novi identitet NIJE prijavljen. Gard ne grize.');
+     return 1;
+   }
+-  const equal = compareAuditToRatchet(fake(accepted), ratchet);
++  // Novi GHSA na vec prihvacenom paketu; uz strop 0 nema prihvacenog paketa pa provjera ne postoji.
++  if (accepted.length > 0) {
++    const newAdvisory = { package: accepted[0].package, advisory: 'GHSA-2222-3333-4444' };
++    const advisoryAbove = compareAuditToRatchet(syntheticAudit([...accepted, newAdvisory]), ratchet);
++    const named = advisoryAbove.uncoveredPairs.some((pair) => pair.package === newAdvisory.package && pair.advisory === newAdvisory.advisory);
++    const message = formatVerdict(advisoryAbove);
++    if (advisoryAbove.verdict !== 'above' || !named || !message.includes(newAdvisory.package) || !message.includes(newAdvisory.advisory)) {
++      console.error('[audit-ratchet] FAIL selftest: novi GHSA na prihvacenom paketu NIJE prijavljen s imenom paketa i advisoryja. Gard ne grize.');
++      return 1;
++    }
++  }
++  const equal = compareAuditToRatchet(syntheticAudit(accepted), ratchet);
+   if (equal.verdict !== 'equal') {
+-    console.error('[audit-ratchet] FAIL selftest: jednak broj nije prosao kao jednak.');
++    console.error('[audit-ratchet] FAIL selftest: tocno prihvaceni parovi paket/advisory nisu prosli kao jednaki.');
+     return 1;
+   }
+   let rejected = false;
+@@ -72,7 +94,7 @@ function selftest() {
+     console.error('[audit-ratchet] FAIL selftest: nevaljan audit odgovor NIJE odbijen.');
+     return 1;
+   }
+-  console.log(`[audit-ratchet] SELF-TEST OK: strop ${ceiling}, novi identitet se hvata, jednakost prolazi, nevaljan odgovor pada.`);
++  console.log(`[audit-ratchet] SELF-TEST OK: strop ${ceiling}, ${accepted.length} prihvacenih parova paket/advisory; novi identitet i novi GHSA na prihvacenom paketu se hvataju, jednakost prolazi, nevaljan odgovor pada.`);
+   return 0;
+ }
+ 
+@@ -84,7 +106,7 @@ function main() {
+   const status = compareAuditToRatchet(runAudit(), ratchet);
+   const msg = formatVerdict(status);
+   console.log(`[audit-ratchet] ${msg}`);
+-  summary(`### Supply chain: ${status.count} high/critical u punom grafu (strop ${status.ceiling}, ${status.verdict})`);
++  summary(`### Supply chain: ${status.count} high/critical u punom grafu (strop ${status.ceiling}, ${status.verdict}), ${status.advisoryPairs.length} parova paket/advisory, ${status.uncoveredPairs.length} bez iznimke`);
+   summary('Produkcijski graf (ono sto ide u bundle) je zaseban korak i JEST blokirajuc.');
+   if (status.verdict === 'above') return 1;
+   if (status.verdict === 'below') console.log(`::notice::${msg}`);
+diff --git a/tests/fixtures/npm-audit/full-graph-2026-10-03.json b/tests/fixtures/npm-audit/full-graph-2026-10-03.json
+new file mode 100644
+index 00000000..f93feafe
+--- /dev/null
++++ b/tests/fixtures/npm-audit/full-graph-2026-10-03.json
+@@ -0,0 +1,393 @@
++{
++  "auditReportVersion": 2,
++  "vulnerabilities": {
++    "@netlify/build": {
++      "name": "@netlify/build",
++      "severity": "high",
++      "isDirect": false,
++      "via": [
++        "@netlify/functions-utils",
++        "@netlify/git-utils",
++        "@netlify/zip-it-and-ship-it"
++      ],
++      "effects": [
++        "netlify-cli"
++      ],
++      "range": "0.0.24 - 0.0.26 || >=0.1.35",
++      "nodes": [
++        "node_modules/@netlify/build"
++      ],
++      "fixAvailable": {
++        "name": "netlify-cli",
++        "version": "2.13.1",
++        "isSemVerMajor": true
++      }
++    },
++    "@netlify/dev": {
++      "name": "@netlify/dev",
++      "severity": "high",
++      "isDirect": false,
++      "via": [
++        "@netlify/functions-dev",
++        "@netlify/images"
++      ],
++      "effects": [
++        "netlify-cli"
++      ],
++      "range": ">=4.2.0",
++      "nodes": [
++        "node_modules/@netlify/dev"
++      ],
++      "fixAvailable": {
++        "name": "netlify-cli",
++        "version": "2.13.1",
++        "isSemVerMajor": true
++      }
++    },
++    "@netlify/functions-dev": {
++      "name": "@netlify/functions-dev",
++      "severity": "high",
++      "isDirect": false,
++      "via": [
++        "@netlify/zip-it-and-ship-it"
++      ],
++      "effects": [
++        "@netlify/dev"
++      ],
++      "range": "*",
++      "nodes": [
++        "node_modules/@netlify/functions-dev"
++      ],
++      "fixAvailable": {
++        "name": "netlify-cli",
++        "version": "2.13.1",
++        "isSemVerMajor": true
++      }
++    },
++    "@netlify/functions-utils": {
++      "name": "@netlify/functions-utils",
++      "severity": "high",
++      "isDirect": false,
++      "via": [
++        "@netlify/zip-it-and-ship-it"
++      ],
++      "effects": [
++        "@netlify/build"
++      ],
++      "range": ">=5.2.45",
++      "nodes": [
++        "node_modules/@netlify/functions-utils"
++      ],
++      "fixAvailable": {
++        "name": "netlify-cli",
++        "version": "2.13.1",
++        "isSemVerMajor": true
++      }
++    },
++    "@netlify/git-utils": {
++      "name": "@netlify/git-utils",
++      "severity": "high",
++      "isDirect": false,
++      "via": [
++        "micromatch"
++      ],
++      "effects": [
++        "@netlify/build"
++      ],
++      "range": "*",
++      "nodes": [
++        "node_modules/@netlify/git-utils"
++      ],
++      "fixAvailable": {
++        "name": "netlify-cli",
++        "version": "2.13.1",
++        "isSemVerMajor": true
++      }
++    },
++    "@netlify/images": {
++      "name": "@netlify/images",
++      "severity": "high",
++      "isDirect": false,
++      "via": [
++        "ipx"
++      ],
++      "effects": [
++        "@netlify/dev",
++        "netlify-cli"
++      ],
++      "range": "*",
++      "nodes": [
++        "node_modules/@netlify/images"
++      ],
++      "fixAvailable": {
++        "name": "netlify-cli",
++        "version": "2.13.1",
++        "isSemVerMajor": true
++      }
++    },
++    "@netlify/zip-it-and-ship-it": {
++      "name": "@netlify/zip-it-and-ship-it",
++      "severity": "high",
++      "isDirect": false,
++      "via": [
++        "fast-glob"
++      ],
++      "effects": [
++        "@netlify/build",
++        "@netlify/functions-dev",
++        "@netlify/functions-utils",
++        "netlify-cli"
++      ],
++      "range": ">=9.28.1",
++      "nodes": [
++        "node_modules/@netlify/zip-it-and-ship-it"
++      ],
++      "fixAvailable": {
++        "name": "netlify-cli",
++        "version": "2.13.1",
++        "isSemVerMajor": true
++      }
++    },
++    "braces": {
++      "name": "braces",
++      "severity": "high",
++      "isDirect": false,
++      "via": [
++        {
++          "source": 1240992,
++          "name": "braces",
++          "dependency": "braces",
++          "title": "braces vulnerable to stack-exhaustion denial of service through deeply nested patterns",
++          "url": "https://github.com/advisories/GHSA-vfj7-8cjw-p6xm",
++          "severity": "high",
++          "cwe": [
++            "CWE-674"
++          ],
++          "cvss": {
++            "score": 7.5,
++            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
++          },
++          "range": "<=3.0.3"
++        }
++      ],
++      "effects": [
++        "micromatch"
++      ],
++      "range": "*",
++      "nodes": [
++        "node_modules/braces"
++      ],
++      "fixAvailable": {
++        "name": "netlify-cli",
++        "version": "2.13.1",
++        "isSemVerMajor": true
++      }
++    },
++    "fast-glob": {
++      "name": "fast-glob",
++      "severity": "high",
++      "isDirect": false,
++      "via": [
++        "micromatch"
++      ],
++      "effects": [
++        "@netlify/zip-it-and-ship-it"
++      ],
++      "range": "*",
++      "nodes": [
++        "node_modules/fast-glob"
++      ],
++      "fixAvailable": {
++        "name": "netlify-cli",
++        "version": "2.13.1",
++        "isSemVerMajor": true
++      }
++    },
++    "fastify": {
++      "name": "fastify",
++      "severity": "moderate",
++      "isDirect": false,
++      "via": [
++        {
++          "source": 1240639,
++          "name": "fastify",
++          "dependency": "fastify",
++          "title": "fastify vulnerable to Denial of Service via unhandled exception on HTTP/2 trailer responses",
++          "url": "https://github.com/advisories/GHSA-4mh8-r7rc-xpvc",
++          "severity": "moderate",
++          "cwe": [
++            "CWE-248"
++          ],
++          "cvss": {
++            "score": 5.9,
++            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
++          },
++          "range": "<5.12.5"
++        }
++      ],
++      "effects": [],
++      "range": "<5.12.5",
++      "nodes": [
++        "node_modules/fastify"
++      ],
++      "fixAvailable": true
++    },
++    "http-proxy-middleware": {
++      "name": "http-proxy-middleware",
++      "severity": "high",
++      "isDirect": false,
++      "via": [
++        "micromatch"
++      ],
++      "effects": [
++        "netlify-cli"
++      ],
++      "range": ">=0.3.0",
++      "nodes": [
++        "node_modules/http-proxy-middleware"
++      ],
++      "fixAvailable": {
++        "name": "netlify-cli",
++        "version": "2.13.1",
++        "isSemVerMajor": true
++      }
++    },
++    "ipx": {
++      "name": "ipx",
++      "severity": "high",
++      "isDirect": false,
++      "via": [
++        "listhen"
++      ],
++      "effects": [
++        "@netlify/images"
++      ],
++      "range": "1.0.0-0 - 3.1.1",
++      "nodes": [
++        "node_modules/ipx"
++      ],
++      "fixAvailable": {
++        "name": "netlify-cli",
++        "version": "2.13.1",
++        "isSemVerMajor": true
++      }
++    },
++    "listhen": {
++      "name": "listhen",
++      "severity": "high",
++      "isDirect": false,
++      "via": [
++        "node-forge"
++      ],
++      "effects": [
++        "ipx"
++      ],
++      "range": ">=0.3.0",
++      "nodes": [
++        "node_modules/listhen"
++      ],
++      "fixAvailable": {
++        "name": "netlify-cli",
++        "version": "2.13.1",
++        "isSemVerMajor": true
++      }
++    },
++    "micromatch": {
++      "name": "micromatch",
++      "severity": "high",
++      "isDirect": false,
++      "via": [
++        "braces"
++      ],
++      "effects": [
++        "@netlify/git-utils",
++        "fast-glob",
++        "http-proxy-middleware"
++      ],
++      "range": ">=0.2.0",
++      "nodes": [
++        "node_modules/micromatch"
++      ],
++      "fixAvailable": {
++        "name": "netlify-cli",
++        "version": "2.13.1",
++        "isSemVerMajor": true
++      }
++    },
++    "netlify-cli": {
++      "name": "netlify-cli",
++      "severity": "high",
++      "isDirect": true,
++      "via": [
++        "@netlify/build",
++        "@netlify/dev",
++        "@netlify/images",
++        "@netlify/zip-it-and-ship-it",
++        "http-proxy-middleware"
++      ],
++      "effects": [],
++      "range": ">=2.14.0",
++      "nodes": [
++        "node_modules/netlify-cli"
++      ],
++      "fixAvailable": {
++        "name": "netlify-cli",
++        "version": "2.13.1",
++        "isSemVerMajor": true
++      }
++    },
++    "node-forge": {
++      "name": "node-forge",
++      "severity": "high",
++      "isDirect": false,
++      "via": [
++        {
++          "source": 1240912,
++          "name": "node-forge",
++          "dependency": "node-forge",
++          "title": "node-forge RSA PKCS#1 v1.5 signature verification accepts extra nested DigestAlgorithm elements",
++          "url": "https://github.com/advisories/GHSA-86w9-cpqp-85rv",
++          "severity": "high",
++          "cwe": [
++            "CWE-347"
++          ],
++          "cvss": {
++            "score": 7.5,
++            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
++          },
++          "range": "<=1.4.0"
++        }
++      ],
++      "effects": [
++        "listhen"
++      ],
++      "range": "*",
++      "nodes": [
++        "node_modules/node-forge"
++      ],
++      "fixAvailable": {
++        "name": "netlify-cli",
++        "version": "2.13.1",
++        "isSemVerMajor": true
++      }
++    }
++  },
++  "metadata": {
++    "vulnerabilities": {
++      "info": 0,
++      "low": 0,
++      "moderate": 1,
++      "high": 15,
++      "critical": 0,
++      "total": 16
++    },
++    "dependencies": {
++      "prod": 23,
++      "dev": 1373,
++      "optional": 270,
++      "peer": 0,
++      "peerOptional": 0,
++      "total": 1395
++    }
++  }
++}
+diff --git a/tests/gate-mutations.test.ts b/tests/gate-mutations.test.ts
+index 30cbf4ea..dcc0f6bf 100644
+--- a/tests/gate-mutations.test.ts
++++ b/tests/gate-mutations.test.ts
+@@ -117,7 +117,7 @@ import { auditReleaseLaunchers as auditReleaseLaunchersRaw } from './helpers/rel
+ import { extractFingerprintInputFromDocx } from '../src/fingerprint/extract-from-docx';
+ import { linearnostProblemi, mutiraniSkener } from './helpers/fingerprint-legacy';
+ import { metaWithinBudget } from '../supabase/functions/_shared/read-body';
+-import { compareAuditToRatchet } from '../scripts/npm-audit-ratchet-core.mjs';
++import { acceptedAdvisoryPairs, compareAuditToRatchet, syntheticAudit } from '../scripts/npm-audit-ratchet-core.mjs';
+ import auditRatchet from '../data/security/npm-audit-ratchet.json';
+ import { proofStaleness, treeDigestFromLsTree } from '../scripts/release-proof-core.mjs';
+ import { buildInfoVerdict, gateSummaryLine, releaseProofVerdict, workingTreeVerdict } from '../scripts/release-gate-core.mjs';
+@@ -2950,7 +2950,8 @@ const MUTATIONS: Mutation[] = [
+    * Vanjski audit 2026-09-08, nalaz 6. Broj high/critical u punom grafu `npm audit` samo se ispisivao
+    * u koraku s `continue-on-error`, pa je s 21 (komentar, 2026-08-24) narastao na 23 a da CI to nije
+    * mogao pokazati. Ratchet cita STVARNU commitanu datoteku stropa: podmetnut porast za jedan mora
+-   * biti `above`, jednak broj `equal`.
++   * biti `above`, jednak broj `equal`. Od T93 sinteticki izlaz nosi i GHSA advisory po paketu, jer
++   * paket bez razrijesivog advisoryja vise ne prolazi; datum je zapisani `measuredAt`, ne sat.
+    */
+   {
+     id: 'supply-chain/porast-nalaza-nevidljiv',
+@@ -2958,19 +2959,14 @@ const MUTATIONS: Mutation[] = [
+       'zeleni security workflow koji broj high/critical nalaza u punom grafu samo ispise (continue-on-error), ' +
+       'pa porast s 21 na 23 prodje neopazeno jer nista ne tvrdi strop',
+     caught: () => {
+-      const packages = auditRatchet.fullGraphHighCriticalPackages;
+-      const mutated = [...packages.slice(0, -1), '__novi-ranjivi-paket__'];
+-      const audit = { vulnerabilities: Object.fromEntries(mutated.map((name) => [name, { severity: 'high' }])) };
+-      return compareAuditToRatchet(audit, auditRatchet).verdict === 'above';
+-    },
+-    cleanBefore: () => {
+-      const audit = {
+-        vulnerabilities: Object.fromEntries(
+-          auditRatchet.fullGraphHighCriticalPackages.map((name) => [name, { severity: 'high' }]),
+-        ),
+-      };
+-      return compareAuditToRatchet(audit, auditRatchet).verdict === 'equal';
++      const last = auditRatchet.fullGraphHighCriticalPackages.at(-1);
++      const pairs = acceptedAdvisoryPairs(auditRatchet);
++      const mutated = pairs.map((pair) => (pair.package === last ? { ...pair, package: '__novi-ranjivi-paket__' } : pair));
++      return compareAuditToRatchet(syntheticAudit(mutated), auditRatchet, { today: auditRatchet.measuredAt }).verdict === 'above';
+     },
++    cleanBefore: () =>
++      compareAuditToRatchet(syntheticAudit(acceptedAdvisoryPairs(auditRatchet)), auditRatchet, { today: auditRatchet.measuredAt })
++        .verdict === 'equal',
+   },
+   /**
+    * Vanjski audit 2026-09-08, nalaz 1. Gate dokaza izdanja je zastarjelost mjerio `git diff`-om medju
+@@ -9153,3 +9149,86 @@ describe('mutacije: T64 census inspectionCoverage (Codex M4 na #165)', () => {
+     ]);
+   });
+ });
++
++/**
++ * T93 (Codex nalaz na #246): `advisories` iznimke u data/security/npm-audit-ratchet.json bio je samo
++ * metadata. Validator je usporedjivao imena paketa i broj, pa je iznimka po imenu paketa pokrivala i
++ * svaki BUDUCI advisory na tom paketu. Mutanti se izvode iz STVARNOG izvora
++ * scripts/npm-audit-ratchet-core.mjs; tvrdnje citaju commitani zapis i stvaran `npm audit --json`
++ * od 2026-10-03 (tests/fixtures/npm-audit), s datumom `measuredAt`, ne satom.
++ */
++describe('mutacije: npm audit ratchet veze iznimku na GHSA advisory ID (T93)', () => {
++  const src = readFileSync(resolve(process.cwd(), 'scripts/npm-audit-ratchet-core.mjs'), 'utf8').replace(/\r/g, '');
++  type Pair = { package: string; advisory: string };
++  type Status = { verdict: string; uncoveredPairs: Pair[] };
++  type Core = {
++    compareAuditToRatchet: (audit: unknown, ratchet: unknown, options?: { today?: string }) => Status;
++    acceptedAdvisoryPairs: (ratchet: unknown) => Pair[];
++    syntheticAudit: (pairs: Pair[]) => unknown;
++  };
++  const izvedi = (code: string): Core =>
++    new Function(`${code.replace(/^export /gm, '')}\nreturn { compareAuditToRatchet, acceptedAdvisoryPairs, syntheticAudit };`)() as Core;
++  const mutiraj = (staro: string, novo: string): Core => {
++    if (!src.includes(staro)) throw new Error(`mutacija ne pogadja izvor: ${staro}`);
++    return izvedi(src.replace(staro, novo));
++  };
++  const today = auditRatchet.measuredAt;
++  const stvarniIzlaz = JSON.parse(readFileSync(resolve(process.cwd(), 'tests/fixtures/npm-audit/full-graph-2026-10-03.json'), 'utf8'));
++  const gardStart = src.indexOf('  // >>> GARD:advisoryId');
++  const gardEnd = src.indexOf('  // <<< GARD:advisoryId');
++  const provjeraIsteka = '  if (!isoDate(exception?.expiresOn) || exception.expiresOn < today) return false;\n';
++  const provjeraAdvisoryja = 'if (!exceptionAdvisories(exception).includes(pair.advisory)) return false;';
++
++  /** Tvrdnja A: novi GHSA na SVAKOM prihvacenom paketu je pad koji imenuje bas taj paket i advisory. */
++  const hvataNoviAdvisory = (core: Core): boolean => {
++    const accepted = core.acceptedAdvisoryPairs(auditRatchet);
++    const paketi = [...new Set(accepted.map((pair) => pair.package))];
++    return paketi.length > 0 && paketi.every((name) => {
++      const novi = { package: name, advisory: 'GHSA-2222-3333-4444' };
++      const s = core.compareAuditToRatchet(core.syntheticAudit([...accepted, novi]), auditRatchet, { today });
++      return s.verdict === 'above' && s.uncoveredPairs.length === 1 &&
++        s.uncoveredPairs[0].package === name && s.uncoveredPairs[0].advisory === novi.advisory;
++    });
++  };
++  /** Tvrdnja B: nakon isteka svih iznimki stvaran izlaz ne prolazi. */
++  const isteklaNePokriva = (core: Core): boolean =>
++    core.compareAuditToRatchet(stvarniIzlaz, auditRatchet, { today: '9999-12-31' }).verdict === 'above';
++  /** Tvrdnja C: iznimka bez advisories ili s praznim poljem ne pokriva nijedan od 17 stvarnih parova. */
++  const bezAdvisoryjaNePokriva = (core: Core): boolean => [undefined, []].every((advisories) => {
++    const ratchet = JSON.parse(JSON.stringify(auditRatchet));
++    for (const exception of ratchet.exceptions) {
++      if (advisories === undefined) delete exception.advisories;
++      else exception.advisories = advisories;
++    }
++    const s = core.compareAuditToRatchet(stvarniIzlaz, ratchet, { today });
++    return s.verdict === 'above' && s.uncoveredPairs.length === 17;
++  });
++
++  it('baseline: stvarni izvor prolazi stvaran izlaz i drzi tvrdnje A, B i C', () => {
++    expect(gardStart).toBeGreaterThan(0);
++    expect(gardEnd).toBeGreaterThan(gardStart);
++    const core = izvedi(src);
++    expect(core.compareAuditToRatchet(stvarniIzlaz, auditRatchet, { today }).verdict).toBe('equal');
++    expect(hvataNoviAdvisory(core)).toBe(true);
++    expect(isteklaNePokriva(core)).toBe(true);
++    expect(bezAdvisoryjaNePokriva(core)).toBe(true);
++  });
++
++  it('mutant bez bloka GARD:advisoryId (iznimka pokriva paket po imenu) obara tvrdnju A', () => {
++    const mutant = src.slice(0, gardStart) + src.slice(gardEnd);
++    expect(mutant).not.toBe(src);
++    const core = izvedi(mutant);
++    // Mutant i dalje prolazi stvaran izlaz: kvar je nevidljiv dok ne stigne novi advisory.
++    expect(core.compareAuditToRatchet(stvarniIzlaz, auditRatchet, { today }).verdict).toBe('equal');
++    expect(hvataNoviAdvisory(core)).toBe(false);
++  });
++
++  it('mutant u kojem istekla iznimka i dalje pokriva obara tvrdnju B', () => {
++    expect(isteklaNePokriva(mutiraj(provjeraIsteka, ''))).toBe(false);
++  });
++
++  it('mutant u kojem iznimka bez advisoryja pokriva sve advisoryje paketa obara tvrdnju C', () => {
++    const core = mutiraj(provjeraAdvisoryja, `if (exceptionAdvisories(exception).length > 0 && !exceptionAdvisories(exception).includes(pair.advisory)) return false;`);
++    expect(bezAdvisoryjaNePokriva(core)).toBe(false);
++  });
++});
+diff --git a/tests/npm-audit-ratchet.test.ts b/tests/npm-audit-ratchet.test.ts
+index 05f12182..5975e76f 100644
+--- a/tests/npm-audit-ratchet.test.ts
++++ b/tests/npm-audit-ratchet.test.ts
+@@ -17,6 +17,7 @@ import {
+   validateRatchet,
+ } from '../scripts/npm-audit-ratchet-core.mjs';
+ import ratchet from '../data/security/npm-audit-ratchet.json';
++import realAudit20261003 from './fixtures/npm-audit/full-graph-2026-10-03.json';
+ 
+ const fixture = {
+   vulnerabilities: {
+@@ -106,6 +107,28 @@ describe('npm audit ratchet: jezgra', () => {
+   });
+ });
+ 
++/**
++ * GOLDEN: stvaran `npm audit --json` (auditReportVersion 2) nad package-lock.json origin/master
++ * 6a8be012, snimljen 2026-10-03 bez ikakve obrade. Biljezi zateceno ponasanje PRIJE vezanja iznimki
++ * na advisory ID (T93): 15 high identiteta, jedan moderate, presuda `equal` uz commitani strop.
++ */
++describe('npm audit ratchet: golden stvarnog izlaza 2026-10-03', () => {
++  it('stvaran izlaz daje tocno 15 high identiteta i moderate ne broji', () => {
++    expect(realAudit20261003.auditReportVersion).toBe(2);
++    expect(realAudit20261003.metadata.vulnerabilities.high).toBe(15);
++    expect(highCriticalPackageNames(realAudit20261003)).toEqual(ratchet.fullGraphHighCriticalPackages);
++    expect(highCriticalPackageNames(realAudit20261003)).not.toContain('fastify');
++  });
++
++  it('stvaran izlaz uz commitani zapis prolazi kao jednak stropu', () => {
++    const s = compareAuditToRatchet(realAudit20261003, ratchet);
++    expect(s.verdict).toBe('equal');
++    expect(s.count).toBe(15);
++    expect(s.unexpectedPackages).toEqual([]);
++    expect(s.resolvedPackages).toEqual([]);
++  });
++});
++
+ describe('npm audit ratchet: commitani zapis', () => {
+   it('strop je konacan nenegativan cijeli broj s datumom i obrazlozenjem', () => {
+     expect(Number.isInteger(ratchet.fullGraphHighCritical)).toBe(true);

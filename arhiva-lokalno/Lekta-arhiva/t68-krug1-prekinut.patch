@@ -1,0 +1,1037 @@
+diff --git a/docs/REAL_CORPUS_TESTING.md b/docs/REAL_CORPUS_TESTING.md
+index 7eb8d9e8..ee399a7a 100644
+--- a/docs/REAL_CORPUS_TESTING.md
++++ b/docs/REAL_CORPUS_TESTING.md
+@@ -466,3 +466,46 @@ npm run verify:word:worst   # dokument najgoreg slučaja (naslovnica, tablica, s
+ `check.ps1` mjeri **drugi odlomak** kao tijelo teksta, pa vrijedi samo za dokumente oblika
+ naslov + tijelo. Dokument najgoreg slučaja počinje naslovnicom čiji je drugi odlomak namjerno
+ centriran, pa ga `check.ps1` izričito preskače; njega provjerava `check-worst-case.ps1`.
++
++## Witness skup
++
++Svjedok je Word-autorski `.docx` s izmisljenim akademskim tekstom koji NAMJERNO krsi svako
++verificirano bodovano pravilo jednog profila (font, velicina, prored, margine, format papira,
++obostrano poravnanje; samo `status: verified` iz `data/profiles/repair-map.json`). Sidecar nosi
++`track: "witness"`, `synthetic: true` i popis namjernih prekrsaja (`checkId`, ocekivano, postavljeno).
++
++**Zasto odvojen skup.** Svjedok je napravljen da padne i da ga popravak rijesi. Sinteticke fixture
++rjesavaju 84,6 % ciljanih provjera, a stvarni radovi 39,8 % (izmjereno 2026-09-05), pa bi svjedok
++u `results` proizvod prikazao boljim nego jest i usao u matricu kao dokaz profila koji nije
++studentski rad. Zato `corpusSetOf` (`tests/real-corpus/corpus-track.ts`) traku `witness`
++razvrstava u treci skup: `witnessResults` i `witnessSummary` u
++`docs/generated/repair-real-corpus.json`, kljucevi na kraju izvjestaja. Nijedan potrosac tvrdnji
++ih ne cita, a postojeca polja ostaju bajt-identicna dok svjedoka nema.
++
++`witnessSummary` broji `documents`, `targetedCheckCount`, `resolved`, `needsAssistance`,
++`regressions`, `secondPassNoOp` (broj dokumenata ciji je drugi prolaz no-op), `unexplainedUnresolved`
++i `intendedUntargeted`. Svaki ciljani check svjedoka mora zavrsiti `pass` ili izricito
++`needsAssistance` s razlogom; automatski ciljan check koji i dalje pada je jaz motora i obara test.
++Namjerni prekrsaj koji popravak uopce ne cilja imenuje se u `intendedUntargeted`.
++Prvi Word-free svjedok odmah je nasao jedan takav: format papira. `paper-size-fixer` Letter
++ispravlja u A4, ali stavka nema `matchKeys` (naslov provjere je dinamican), pa ga ishod popravka ne
++broji kao ciljanog. Jaz je imenovan u `POZNATI_NECILJANI_PREKRSAJI` i ispravlja se zasebno.
++
++**Generiranje (samo radna stanica s Wordom).**
++
++```powershell
++powershell -NoProfile -ExecutionPolicy Bypass -File scripts/corpus-gen/word/make-violation-witnesses.ps1 `
++  -Profiles apuri-zavrsni,hks-diplomski,effectus-diplomski,efri-diplomski,grf-zavrsni -OutDir tests/fixtures/docx
++npm run repair-real-corpus
++```
++
++Bez Worda skripta ispisuje `NEPOKRIVEN: Word nije dostupan` i izlazi s kodom 2. `-PlanOnly` ispisuje
++plan prekrsaja bez Worda i nista ne generira. Preporuceni profili i razlog izbora stoje u zaglavlju
++skripte. Margine se krse za 1 cm, ne postavljanjem na 2,54 cm: analiza dopusta 0,36 cm odstupanja,
++pa 2,54 cm prema propisanih 2,5 cm nije prekrsaj.
++
++**Ratchet.** `WITNESS_CILJANIH_RATCHET` u `tests/real-corpus-vacuity.test.ts` je zbroj ciljanih
++provjera nad svjedocima i smije samo rasti. Dok svjedoka nema, iznosi 0; radna stanica ga dize u
++ISTOM commitu u kojem svjedoci i regenerirani artefakt ulaze u stablo. Gard izolacije
++(`witnessIsolationProblems`) ima mutacije u `tests/gate-mutations.test.ts`
++(`korpus/witness-traka-ulazi-u-results`, `korpus/witness-traka-pada-u-synthetic`).
+diff --git a/docs/generated/repair-real-corpus.json b/docs/generated/repair-real-corpus.json
+index 78370fab..078df702 100644
+--- a/docs/generated/repair-real-corpus.json
++++ b/docs/generated/repair-real-corpus.json
+@@ -1551,5 +1551,16 @@
+     "manualOnlyCount": 69,
+     "holdoutCount": 3,
+     "independentlyConfirmedCount": 0
++  },
++  "witnessResults": [],
++  "witnessSummary": {
++    "documents": 0,
++    "targetedCheckCount": 0,
++    "resolved": 0,
++    "needsAssistance": 0,
++    "regressions": 0,
++    "secondPassNoOp": 0,
++    "unexplainedUnresolved": 0,
++    "intendedUntargeted": 0
+   }
+ }
+diff --git a/scripts/corpus-gen/word/make-violation-witnesses.ps1 b/scripts/corpus-gen/word/make-violation-witnesses.ps1
+new file mode 100644
+index 00000000..9efa12d3
+--- /dev/null
++++ b/scripts/corpus-gen/word/make-violation-witnesses.ps1
+@@ -0,0 +1,227 @@
++# scripts/corpus-gen/word/make-violation-witnesses.ps1
++#
++# SVJEDOCI S NAMJERNIM PREKRSAJIMA (T68, traka `witness`).
++#
++# Za svaki zadani profil PRAVIM Wordom napravi .docx s izmisljenim akademskim tekstom (nijedna recenica
++# nije iz studentskog rada) koji namjerno krsi SVAKO verificirano bodovano pravilo tog profila iz
++# data/profiles/repair-map.json (checkId font, font-size, line-spacing, margins, paper-size, justify;
++# samo status `verified`). Uz svaki .docx pise sidecar .json: profileId, track `witness`, synthetic true
++# i popis namjernih prekrsaja (checkId -> ocekivano / postavljeno).
++#
++# Harness (tests/real-corpus/harness.ts) svjedoke mjeri u ZASEBNOM skupu `witnessResults`, nikad u
++# `results`; ratchet je `WITNESS_CILJANIH_RATCHET` u tests/real-corpus-vacuity.test.ts i dize se u ISTOM
++# commitu sa svjedocima.
++#
++#   powershell -NoProfile -ExecutionPolicy Bypass -File scripts/corpus-gen/word/make-violation-witnesses.ps1 `
++#     -Profiles apuri-zavrsni,hks-diplomski -OutDir tests/fixtures/docx
++#
++# BEZ WORDA: ispisuje `NEPOKRIVEN: Word nije dostupan` i izlazi s kodom 2, nikad tiho s 0. `-WordProgId`
++# postoji samo da se ta grana moze dokazati i na stroju koji Word ima (test daje nepostojeci ProgID).
++#
++# `-PlanOnly`: bez Worda ispise PLAN (JSON: profil i namjerni prekrsaji koje bi svjedok nosio) i nista ne
++# generira. Sluzi Word-free testu izbora krsecih vrijednosti; plan NIJE svjedok i ne ulazi u mjerenje.
++#
++# PREPORUCENI PROFILI (izracunato 2026-10-03 iz data/profiles/repair-map.json): 72 profila imaju svih
++# sest verificiranih bodovanih pravila (6/6), 158 ih ima 5, 61 ih ima 4. Medju onima sa 6/6 odabrani su
++# oni s NAJRAZLICITIJIM ocekivanim vrijednostima, da svjedoci ne vjezbaju pet puta isti par:
++#   apuri-zavrsni        6/6  Times New Roman 12, prored 1,5, margine 2,5   (jedini 6/6 profil sa statusom verified)
++#   hks-diplomski        6/6  Book Antiqua 11, prored 1,5, margine 2,5      (drugi font i velicina)
++#   effectus-diplomski   6/6  Times New Roman 12, prored 1,15               (drugi prored)
++#   efri-diplomski       6/6  Times New Roman 12, prored 1,5, margine 3     (sire margine)
++#   grf-zavrsni          6/6  Times New Roman 12, margine 2 / 2,5 / 2 / 3,5 (nesimetricne margine)
++#
++# IZBOR KRSECE VRIJEDNOSTI. repair-map nosi popis pravila, ne vrijednosti, pa se ocekivane vrijednosti
++# citaju iz data/profiles/verified-profiles.json (lokalna datoteka, nikad u pregledniku). Krseca vrijednost
++# mora biti IZVAN tolerancije analize, inace svjedok nista ne krsi:
++#   margine     ocekivano - 1 cm (najmanje 1 cm). NE 2,54 cm: analiza dopusta 0,36 cm odstupanja
++#               (src/scoring/evaluate/formatting.ts), pa je 2,54 prema 2,5 ISPRAVNO, ne prekrsaj.
++#               Uze, a ne sire, jer profil s "najmanje 2,5 cm" siru marginu ne kaznjava.
++#   font        prvi od Courier New / Comic Sans MS / Verdana koji profil ne dopusta.
++#   velicina    prva od 9 / 16 pt koja je barem 2 pt daleko od svake dopustene.
++#   prored      jednostruki (1,0), osim kad profil dopusta prored ispod 1,3; tada dvostruki (2,0).
++#   papir       Letter umjesto A4.
++#   poravnanje  lijevo umjesto obostranog.
++param(
++  [Parameter(Mandatory = $true)][string[]]$Profiles,
++  [Parameter(Mandatory = $true)][string]$OutDir,
++  [string]$WordProgId = 'Word.Application',
++  [switch]$PlanOnly
++)
++$ErrorActionPreference = 'Stop'
++
++# Popis profila smije doci i kao jedan niz `a,b,c` (powershell -File ne razlaze zarez u polje).
++$Profiles = @($Profiles | ForEach-Object { $_ -split ',' } | ForEach-Object { $_.Trim() } | Where-Object { $_ })
++if ($Profiles.Count -eq 0) { throw 'Nije zadan nijedan profil (-Profiles).' }
++
++# --- 1. WORD PRVO: bez njega nema svjedoka, i to se kaze glasno -----------------------------------------
++function Write-Nepokriven([string]$razlog) {
++  Write-Output "NEPOKRIVEN: Word nije dostupan ($razlog). Svjedoci nisu generirani; ovo NIJE prolaz."
++  exit 2
++}
++if (-not $PlanOnly) {
++  $wordType = $null
++  try { $wordType = [type]::GetTypeFromProgID($WordProgId) } catch { $wordType = $null }
++  if ($null -eq $wordType) { Write-Nepokriven "ProgID $WordProgId nije registriran" }
++}
++
++# --- 2. PRAVILA PROFILA ---------------------------------------------------------------------------------
++$repoRoot = (Resolve-Path (Join-Path $PSScriptRoot '../../..')).Path
++$repairMap = Get-Content -Raw -Encoding UTF8 (Join-Path $repoRoot 'data/profiles/repair-map.json') | ConvertFrom-Json
++$verifiedPath = Join-Path $repoRoot 'data/profiles/verified-profiles.json'
++if (-not (Test-Path $verifiedPath)) { throw "Nema $verifiedPath; ocekivane vrijednosti se ne mogu procitati." }
++$verified = Get-Content -Raw -Encoding UTF8 $verifiedPath | ConvertFrom-Json
++$SCORED = @('font', 'font-size', 'line-spacing', 'margins', 'paper-size', 'justify')
++
++function Get-ScoredRules([string]$profileId) {
++  $entries = $repairMap.$profileId
++  if ($null -eq $entries) { throw "Profil $profileId nema zapis u repair-map.json." }
++  return @($entries | Where-Object { $SCORED -contains $_.checkId -and $_.status -eq 'verified' })
++}
++
++function Get-ProfileRules([string]$profileId) {
++  $p = $verified | Where-Object { $_.id -eq $profileId } | Select-Object -First 1
++  if ($null -eq $p) { throw "Profil $profileId ne postoji u verified-profiles.json." }
++  return $p.rules
++}
++
++function Pick-Violation([string]$checkId, $rules) {
++  switch ($checkId) {
++    'font' {
++      $allowed = @($rules.font | Where-Object { $null -ne $_ })
++      $set = @('Courier New', 'Comic Sans MS', 'Verdana') | Where-Object { $allowed -notcontains $_ } | Select-Object -First 1
++      return @{ expected = $allowed; set = $set }
++    }
++    'font-size' {
++      $allowed = @($rules.size | Where-Object { $null -ne $_ } | ForEach-Object { [double]$_ })
++      $set = @(9, 16) | Where-Object { $c = $_; -not ($allowed | Where-Object { [Math]::Abs($_ - $c) -lt 2 }) } | Select-Object -First 1
++      return @{ expected = $allowed; set = $set }
++    }
++    'line-spacing' {
++      $allowed = @($rules.spacing | Where-Object { $null -ne $_ } | ForEach-Object { [double]$_ })
++      $set = if ($allowed | Where-Object { $_ -lt 1.3 }) { 2.0 } else { 1.0 }
++      return @{ expected = $allowed; set = $set }
++    }
++    'margins' {
++      $m = $rules.margins
++      $set = [ordered]@{}
++      foreach ($side in 'top', 'right', 'bottom', 'left') {
++        $want = if ($null -ne $m -and $null -ne $m.$side) { [double]$m.$side } else { 2.5 }
++        $set[$side] = [Math]::Max(1.0, $want - 1.0)
++      }
++      return @{ expected = $m; set = $set }
++    }
++    'paper-size' { return @{ expected = 'A4'; set = 'Letter' } }
++    'justify' { return @{ expected = 'obostrano'; set = 'lijevo' } }
++  }
++  throw "Nepoznat checkId $checkId."
++}
++
++# --- 3. IZMISLJEN AKADEMSKI TEKST (nijedna recenica nije iz studentskog rada) ---------------------------
++$naslovi = @('Uvod', 'Teorijski okvir', 'Metodologija', 'Rasprava', 'Zakljucak')
++$odlomci = @(
++  'Ovaj rad razmatra opce nacelo prema kojem se formalna pravila pisanja provjeravaju neovisno o sadrzaju, pa se ista provjera moze primijeniti na razlicita podrucja.',
++  'Polaziste je pretpostavka da ujednacen izgled teksta olaksava citanje i ocjenjivanje, a da odstupanja od propisanog oblika ne govore nista o kvaliteti argumentacije.',
++  'Izmisljeni primjer opisuje istrazivanje provedeno na zamisljenom uzorku, pri cemu su svi podaci i imena izmisljeni iskljucivo za potrebe ovog ogleda.',
++  'Rezultati zamisljenog istrazivanja prikazani su opisno, bez tablica i slika, kako bi se pazljivo odvojilo ono sto se mjeri od onoga sto se tek pretpostavlja.',
++  'U raspravi se zakljucuje da je dosljedan oblik preduvjet za postenu usporedbu radova, ali da sam po sebi ne jamci nijednu tvrdnju o njihovu sadrzaju.'
++)
++
++function New-Witness($word, [string]$profileId, [string]$outFile, $violations) {
++  $doc = $word.Documents.Add()
++  try {
++    $sel = $word.Selection
++    $sel.Style = $doc.Styles.Item('Normal')
++    $sel.ParagraphFormat.Alignment = 1   # naslovnica centrirano
++    $sel.TypeText('SVJEDOK NAMJERNIH PREKRSAJA'); $sel.TypeParagraph()
++    $sel.TypeText("Profil: $profileId"); $sel.TypeParagraph()
++    $sel.TypeText('Izmisljeni rad za mjerenje popravka oblika'); $sel.TypeParagraph()
++    $sel.InsertBreak([int]7)             # wdPageBreak
++    foreach ($naslov in $naslovi) {
++      $sel.Style = $doc.Styles.Item('Heading 1')
++      $sel.TypeText($naslov); $sel.TypeParagraph()
++      $sel.Style = $doc.Styles.Item('Normal')
++      foreach ($o in $odlomci) { $sel.TypeText($o); $sel.TypeParagraph() }
++    }
++
++    # Namjerni prekrsaji: izravno oblikovanje preko cijelog dokumenta, kao kod make-worst-case.ps1.
++    $all = $doc.Content
++    foreach ($v in $violations) {
++      switch ($v.checkId) {
++        'font' { $all.Font.Name = [string]$v.set }
++        'font-size' { $all.Font.Size = [double]$v.set }
++        'line-spacing' {
++          # wdLineSpaceSingle = 0, wdLineSpaceDouble = 2
++          $all.ParagraphFormat.LineSpacingRule = $(if ([double]$v.set -ge 2) { 2 } else { 0 })
++        }
++        'justify' {
++          foreach ($p in $doc.Paragraphs) { if ($p.Range.Start -gt 200) { $p.Alignment = 0 } }  # wdAlignParagraphLeft
++        }
++        'margins' {
++          foreach ($s in $doc.Sections) {
++            $s.PageSetup.TopMargin = $word.CentimetersToPoints([double]$v.set.top)
++            $s.PageSetup.RightMargin = $word.CentimetersToPoints([double]$v.set.right)
++            $s.PageSetup.BottomMargin = $word.CentimetersToPoints([double]$v.set.bottom)
++            $s.PageSetup.LeftMargin = $word.CentimetersToPoints([double]$v.set.left)
++          }
++        }
++        'paper-size' { foreach ($s in $doc.Sections) { $s.PageSetup.PaperSize = 2 } }  # wdPaperLetter
++      }
++    }
++    $doc.SaveAs2([string]$outFile, [int]16)  # wdFormatXMLDocument
++  } finally {
++    $doc.Close([int]0)
++  }
++}
++
++function Get-Plan([string]$profileId) {
++  $rules = Get-ProfileRules $profileId
++  $scored = Get-ScoredRules $profileId
++  if ($scored.Count -eq 0) { throw "Profil $profileId nema nijedno verificirano bodovano pravilo; svjedok bi bio prazan." }
++  return @($scored | ForEach-Object {
++    $pick = Pick-Violation $_.checkId $rules
++    [ordered]@{ ruleId = $_.ruleId; checkId = $_.checkId; expected = $pick.expected; set = $pick.set }
++  })
++}
++
++if ($PlanOnly) {
++  $plan = @($Profiles | ForEach-Object { [ordered]@{ profileId = $_; track = 'witness'; violations = @(Get-Plan $_) } })
++  Write-Output (ConvertTo-Json -InputObject $plan -Depth 6)
++  exit 0
++}
++
++# --- 4. GENERIRANJE -------------------------------------------------------------------------------------
++if (-not (Test-Path $OutDir)) { New-Item -ItemType Directory -Path $OutDir -Force | Out-Null }
++$OutDir = (Resolve-Path $OutDir).Path
++
++$zaostali = @(Get-Process WINWORD -ErrorAction SilentlyContinue)
++if ($zaostali.Count -gt 0) { throw "Zaostalo $($zaostali.Count) WINWORD procesa; zatvori ih prije generiranja." }
++
++$word = $null
++try { $word = New-Object -ComObject $WordProgId } catch { Write-Nepokriven $_.Exception.Message }
++$utf8 = New-Object System.Text.UTF8Encoding $false
++try {
++  $word.Visible = $false
++  $word.DisplayAlerts = 0
++  foreach ($profileId in $Profiles) {
++    $violations = @(Get-Plan $profileId)
++    $base = "svjedok-$profileId"
++    $docxPath = Join-Path $OutDir "$base.docx"
++    if (Test-Path $docxPath) { Remove-Item $docxPath -Force }
++    New-Witness $word $profileId $docxPath $violations
++    $sidecar = [ordered]@{
++      profileId = $profileId
++      track = 'witness'
++      synthetic = $true
++      generator = 'scripts/corpus-gen/word/make-violation-witnesses.ps1'
++      wordVersion = [string]$word.Version
++      violations = $violations
++    }
++    [System.IO.File]::WriteAllText((Join-Path $OutDir "$base.json"), (($sidecar | ConvertTo-Json -Depth 6) + "`n"), $utf8)
++    Write-Output "svjedok: $docxPath ($($violations.Count) namjernih prekrsaja)"
++  }
++} finally {
++  if ($null -ne $word) {
++    $word.Quit()
++    [System.Runtime.InteropServices.Marshal]::ReleaseComObject($word) | Out-Null
++  }
++}
+diff --git a/scripts/repair-real-corpus.mts b/scripts/repair-real-corpus.mts
+index 62bc7541..afcc61f7 100644
+--- a/scripts/repair-real-corpus.mts
++++ b/scripts/repair-real-corpus.mts
+@@ -52,4 +52,9 @@ console.log(`dokumen: ${report.summary.documentCount}, promijenjeno: ${report.su
+ console.log(`no-op: ${report.summary.noOpCount}, za pregled: ${report.summary.reviewCount}, pad: ${report.summary.failCount}`);
+ console.log(`zapisano: docs/generated/${reportPath}`);
+ if (outputDir) console.log(`paket za ručni pregled: ${outputDir}`);
+-if (report.summary.failCount > 0) process.exitCode = 1;
++// Svjedoci (T68) su ZASEBAN skup (`witnessResults`, `witnessSummary`): JSON ih upisuje kao nova polja na
++// kraju izvjestaja, a ovdje se samo ispisuju. Pad svjedoka obara izlazni kod kao i pad stvarnog rada.
++const w = report.witnessSummary;
++console.log(`svjedoci: ${w.documents}, ciljano: ${w.targetedCheckCount}, rijeseno: ${w.resolved}, trazi korisnika: ${w.needsAssistance}, bez razloga: ${w.unexplainedUnresolved}, regresija: ${w.regressions}`);
++const witnessFailed = report.witnessResults.some((r) => r.outcome === 'fail');
++if (report.summary.failCount > 0 || witnessFailed) process.exitCode = 1;
+diff --git a/tests/gate-mutations.test.ts b/tests/gate-mutations.test.ts
+index 80ea7972..2a107401 100644
+--- a/tests/gate-mutations.test.ts
++++ b/tests/gate-mutations.test.ts
+@@ -208,7 +208,7 @@ import {
+   auditClaudeContext,
+ } from '../scripts/verify-claude-context-core.mjs';
+ import type { ThesisProfile, SourceEntry, RuleEntry } from '../src/profiles/profile-schema';
+-import { sidecarAdmitted } from './real-corpus/corpus-track';
++import { corpusSetOf, sidecarAdmitted, witnessIsolationProblems, type CorpusSidecar } from './real-corpus/corpus-track';
+ import { assertAxisEvidenceWiring, AXIS_SIGNAL } from './helpers/closed-loop-wiring';
+ import { buildHandoffQuery } from '../src/routes/intake/handoff-query';
+ import { handoffQueryProblems, intakeHandoffWiringProblems } from './helpers/handoff-query-contract';
+@@ -2457,6 +2457,30 @@ const MUTATIONS: Mutation[] = [
+     // svi postojeci sidecari nastali prije uvodjenja trake.
+     cleanBefore: () => sidecarAdmitted({ profileId: 'fpzg-politologija-zavrsni', track: undefined }),
+   },
++  // --- svjedoci (T68): traka `witness` ide u zaseban skup, nikad u `results` -------------------
++  {
++    id: 'korpus/witness-traka-ulazi-u-results',
++    imitates:
++      'svjedok s NAMJERNIM prekrsajima (traka `witness`) udje u `results`: napravljen je da padne i da ' +
++      'ga popravak rijesi, pa bi napuhao stopu rjesavanja (sinteticki 84,6 posto naspram stvarnih 39,8 ' +
++      'posto) i usao u matricu kao dokaz profila koji nije studentski rad',
++    caught: () =>
++      witnessIsolationProblems((m: CorpusSidecar) => (m.track === 'witness' ? 'results' : corpusSetOf(m))).length > 0,
++    // Baseline: pravi razvrstavac nema nijedan problem, ukljucujuci kontrolne trake.
++    cleanBefore: () => witnessIsolationProblems(corpusSetOf).length === 0,
++  },
++  {
++    id: 'korpus/witness-traka-pada-u-synthetic',
++    imitates:
++      'zateceno ponasanje prije T68: `discoverExcludedCorpus` uzima sve sto `sidecarAdmitted` odbije, pa ' +
++      'svjedok zavrsi u `syntheticResults` i izgubi izravni signal (koji je namjerni prekrsaj ciljan, ' +
++      'razrijesen ili ostavljen korisniku); isto vrijedi za svjedoka s krivom zastavicom `synthetic: false`',
++    caught: () =>
++      witnessIsolationProblems((m: CorpusSidecar) =>
++        typeof m.profileId === 'string' && m.profileId.length > 0 ? (sidecarAdmitted(m) ? 'results' : 'synthetic') : null,
++      ).length > 0,
++    cleanBefore: () => witnessIsolationProblems(corpusSetOf).length === 0,
++  },
+   {
+     // Namjerno BEZ `axis`: ta tvrdnja vjezba `readAxis` nad BODOVANIM osima, a citatni stil se ne
+     // boduje. Upravo zato ga nijedan postojeci gard nije vidio.
+diff --git a/tests/real-corpus-vacuity.test.ts b/tests/real-corpus-vacuity.test.ts
+index c3d9bc52..fd2c8ee1 100644
+--- a/tests/real-corpus-vacuity.test.ts
++++ b/tests/real-corpus-vacuity.test.ts
+@@ -17,8 +17,24 @@
+  * uciniti prazninu GLASNOM umjesto tihom, i sprijeciti da netko ukloni tu oznaku ne primijetivsi
+  * sto ona znaci.
+  */
+-import { describe, it, expect } from 'vitest';
++import { describe, it, expect, afterEach } from 'vitest';
++import { spawnSync } from 'node:child_process';
++import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
++import { tmpdir } from 'node:os';
++import { join, resolve } from 'node:path';
+ import baked from '../docs/generated/repair-real-corpus.json';
++import repairMap from '../data/profiles/repair-map.json';
++import { buildDocx, type DocSpec, type ParaSpec } from './helpers/docx-builder';
++import {
++  REAL_CORPUS_ROOT,
++  WITNESS_TRACK,
++  discoverExcludedCorpus,
++  discoverRealCorpus,
++  discoverWitnessCorpus,
++  runRealCorpus,
++  witnessIsolationProblems,
++  type RealCorpusReport,
++} from './real-corpus/harness';
+ 
+ type Scope = { targetedCheckCount: number; measuresRepairEffectiveness: boolean };
+ type Report = { scope: Scope; results: Array<{ targetedCheckCount: number }> };
+@@ -75,3 +91,301 @@ describe('commitani korpus: praznina mora biti glasna', () => {
+     expect(lazan.measuresRepairEffectiveness === (lazan.targetedCheckCount > 0)).toBe(false);
+   });
+ });
++
++// ============================================================================================
++// SVJEDOCI (T68): zaseban skup s vlastitim ratchetom
++// ============================================================================================
++
++/**
++ * Zbroj ciljanih provjera nad SVJEDOCIMA u commitanom artefaktu. Smije samo RASTI.
++ *
++ * Zasto 0: svjedoke generira radna stanica s Wordom (`scripts/corpus-gen/word/make-violation-witnesses.ps1`),
++ * a laptop koji je uveo skup Word dokument ne pise u commit. Ratchet se dize u ISTOM commitu u kojem
++ * svjedoci i regenerirani `docs/generated/repair-real-corpus.json` ulaze u stablo.
++ */
++const WITNESS_CILJANIH_RATCHET = 0;
++
++const izvjestajSvjedoka = baked as unknown as RealCorpusReport;
++
++/**
++ * POZNATI JAZ MJERENJA, imenovan umjesto prikriven. Izmjereno 2026-10-04 prvim Word-free svjedokom
++ * (dolje): Letter umjesto A4 analiza vidi kao pad i `paper-size-fixer` ga popravlja (`statusChanges`
++ * nosi `page.size.a4:warn->pass`), ali stavka formata papira nema `matchKeys`, jer `CHECK_TITLES` u
++ * `src/analysis/check-fixer-map.ts` nema kljuc `paper-size` (naslov je dinamican). Zato je
++ * `summarizeRepairOutcome` nikad ne broji kao ciljanu provjeru, ni ovdje ni u sucelju. Isto se vidi na
++ * postojecim sintetickim fixturama (`lo-fpzg-zavrsni-neuskladjen`: format papira prelazi u `pass`, a
++ * ciljane su samo cetiri druge osi). Ispravak je u kodu popravka i zaseban je zadatak; kad bude gotov,
++ * ovaj popis se prazni i test dolje pada dok se to ne ucini.
++ */
++const POZNATI_NECILJANI_PREKRSAJI: readonly string[] = ['paper-size'];
++
++/**
++ * Invarijante skupa svjedoka, kao imenovani problemi. Isti izracun vrijedi za commitani artefakt i za
++ * Word-free mjerenje dolje, pa test ne moze biti zelen nad jednim, a slijep nad drugim.
++ */
++function witnessProblems(report: RealCorpusReport): string[] {
++  const out: string[] = [];
++  const w = report.witnessResults;
++  const s = report.witnessSummary;
++  if (!Array.isArray(w) || !s) return ['izvjestaj nema witnessResults ili witnessSummary'];
++  const zbroj = w.reduce((n, r) => n + r.targetedCheckCount, 0);
++  if (s.targetedCheckCount !== zbroj) out.push(`witnessSummary.targetedCheckCount ${s.targetedCheckCount} != zbroj po dokumentu ${zbroj}`);
++  if (s.documents !== w.length) out.push(`witnessSummary.documents ${s.documents} != ${w.length}`);
++  if (s.secondPassNoOp !== s.documents) out.push(`drugi prolaz nije no-op na ${s.documents - s.secondPassNoOp} svjedoka`);
++  if (s.regressions !== 0) out.push(`popravak je regresirao ${s.regressions} provjera na svjedocima`);
++  const real = new Set([...report.results, ...report.syntheticResults].map((r) => r.documentId));
++  const manifest = new Set(report.manifest.map((m) => m.documentId));
++  for (const r of w) {
++    if (real.has(r.documentId)) out.push(`${r.documentId}: svjedok je i u results ili syntheticResults`);
++    if (manifest.has(r.documentId)) out.push(`${r.documentId}: svjedok je u manifestu realnog skupa`);
++    if (r.error !== null) out.push(`${r.documentId}: ${r.error}`);
++    if (r.outcome === 'fail') out.push(`${r.documentId}: ishod fail`);
++    if (r.intendedChecks.length === 0) out.push(`${r.documentId}: sidecar ne imenuje nijedan namjerni prekrsaj`);
++    const neocekivano = r.intendedUntargeted.filter((c) => !POZNATI_NECILJANI_PREKRSAJI.includes(c));
++    if (neocekivano.length > 0) out.push(`${r.documentId}: namjerni prekrsaj bez cilja popravka: ${neocekivano.join(', ')}`);
++    // Svaka ciljana provjera zavrsi `pass` ili izricito trazi korisnika; treceg ishoda nema.
++    if (r.targetedResolvedCount + r.assistedUnresolvedCount + r.autoUnresolvedCount !== r.targetedCheckCount) {
++      out.push(`${r.documentId}: ciljane provjere se ne razlazu na rijesene, asistirane i nerijesene`);
++    }
++    if (r.unexplainedUnresolved.length > 0) out.push(`${r.documentId}: ciljano automatski, i dalje pada bez razloga: ${r.unexplainedUnresolved.join(', ')}`);
++    for (const n of r.needsAssistance) {
++      if (!n.reason) out.push(`${r.documentId}: ${n.checkId} trazi korisnika bez razloga`);
++    }
++    const asistiranih = r.needsAssistance.filter((n) => n.reason === 'asistirana-stavka-trazi-rucnu-potvrdu').map((n) => n.checkId);
++    if (asistiranih.join(',') !== r.assistedUnresolvedChecks.join(',')) out.push(`${r.documentId}: needsAssistance ne imenuje sve asistirane nerijesene provjere`);
++  }
++  return out;
++}
++
++describe('svjedoci (T68): commitani artefakt', () => {
++  it('gard izolacije: svjedok ide samo u witness skup, kontrolne trake ostaju gdje su bile', () => {
++    expect(witnessIsolationProblems()).toEqual([]);
++  });
++
++  it('witnessSummary postoji, zbroj se slaze i ne pada ispod ratcheta', () => {
++    expect(izvjestajSvjedoka.witnessSummary, 'artefakt nema witnessSummary; regeneriraj ga').toBeDefined();
++    const zbroj = izvjestajSvjedoka.witnessResults.reduce((n, r) => n + r.targetedCheckCount, 0);
++    expect(izvjestajSvjedoka.witnessSummary.targetedCheckCount).toBe(zbroj);
++    expect(
++      izvjestajSvjedoka.witnessSummary.targetedCheckCount,
++      'pokrivenost svjedoka je pala ispod ratcheta',
++    ).toBeGreaterThanOrEqual(WITNESS_CILJANIH_RATCHET);
++  });
++
++  it('svaki ciljani check svjedoka zavrsi pass ili izricito needsAssistance, drugi prolaz je no-op', () => {
++    expect(witnessProblems(izvjestajSvjedoka)).toEqual([]);
++  });
++
++  it('realni results ne sadrzi nijedan svjedok, ni po izvjestaju ni po sidecaru na disku', () => {
++    const svjedoci = new Set(izvjestajSvjedoka.witnessResults.map((r) => r.documentId));
++    expect(izvjestajSvjedoka.results.filter((r) => svjedoci.has(r.documentId))).toEqual([]);
++    // Neovisno o skupu svjedoka: sidecar svakog dokumenta u `results` ne smije nositi traku `witness`.
++    const procurjeli = izvjestajSvjedoka.results.filter((r) => {
++      const sidecar = JSON.parse(readFileSync(join(REAL_CORPUS_ROOT, r.fileName.replace(/\.docx$/i, '.json')), 'utf8')) as { track?: unknown };
++      return sidecar.track === WITNESS_TRACK;
++    });
++    expect(procurjeli.map((r) => r.documentId)).toEqual([]);
++  });
++
++  /** NEGATIVNA KONTROLA: invarijante moraju vidjeti svjedoka koji je procurio ili ostao bez razloga. */
++  it('invarijante hvataju procurjelog svjedoka i nerijesen ciljani check bez razloga', () => {
++    const lazan = structuredClone(izvjestajSvjedoka);
++    lazan.witnessResults = [{
++      ...structuredClone(izvjestajSvjedoka.results[0]),
++      targetedCheckCount: 1,
++      autoUnresolvedCount: 1,
++      autoUnresolvedChecks: ['format.font.dominant'],
++      intendedChecks: ['font'],
++      intendedUntargeted: [],
++      needsAssistance: [],
++      unexplainedUnresolved: ['format.font.dominant'],
++    }];
++    lazan.witnessSummary = { ...lazan.witnessSummary, documents: 1, targetedCheckCount: 1, secondPassNoOp: 1, regressions: 0 };
++    const problemi = witnessProblems(lazan);
++    expect(problemi.some((p) => p.includes('svjedok je i u results'))).toBe(true);
++    expect(problemi.some((p) => p.includes('i dalje pada bez razloga'))).toBe(true);
++  });
++});
++
++// --- Word-free generator testa: sinteticki svjedok mora proizvesti CILJANU klasu ulaza --------------
++
++const PROFIL_SVJEDOKA = 'apuri-zavrsni';
++const SCORED = ['font', 'font-size', 'line-spacing', 'margins', 'paper-size', 'justify'];
++
++/** Verificirana bodovana pravila profila iz repair-mapa, isti filtar kao generator `.ps1`. */
++function verificiranaBodovana(profileId: string): string[] {
++  const entries = (repairMap as unknown as Record<string, Array<{ checkId: string; status: string }>>)[profileId] ?? [];
++  return [...new Set(entries.filter((e) => SCORED.includes(e.checkId) && e.status === 'verified').map((e) => e.checkId))].sort();
++}
++
++/** Izmisljen akademski tekst; nijedna recenica nije iz studentskog rada. */
++const ODLOMCI = [
++  'Ovaj rad razmatra opce nacelo prema kojem se formalna pravila pisanja provjeravaju neovisno o sadrzaju, pa se ista provjera moze primijeniti na razlicita podrucja.',
++  'Polaziste je pretpostavka da ujednacen izgled teksta olaksava citanje i ocjenjivanje, a da odstupanja od propisanog oblika ne govore nista o kvaliteti argumentacije.',
++  'Izmisljeni primjer opisuje istrazivanje provedeno na zamisljenom uzorku, pri cemu su svi podaci i imena izmisljeni iskljucivo za potrebe ovog ogleda.',
++  'Rezultati zamisljenog istrazivanja prikazani su opisno, bez tablica i slika, kako bi se pazljivo odvojilo ono sto se mjeri od onoga sto se tek pretpostavlja.',
++  'U raspravi se zakljucuje da je dosljedan oblik preduvjet za postenu usporedbu radova, ali da sam po sebi ne jamci nijednu tvrdnju o njihovu sadrzaju.',
++];
++
++/** Svjedok: krsi SVIH sest bodovanih osi profila (Times New Roman 12, prored 1,5, obostrano, A4, 2,5 cm). */
++function svjedokSpec(): DocSpec {
++  const para = (text: string): ParaSpec => ({ text, font: 'Courier New', sizePt: 9, jc: 'left', spacingLine: 240 });
++  return {
++    paragraphs: [...ODLOMCI, ...ODLOMCI, ...ODLOMCI].map((t, i) => para(`${i + 1}. ${t}`)),
++    pageCm: { w: 21.59, h: 27.94 },
++    marginsCm: { top: 1.5, right: 1.5, bottom: 1.5, left: 1.5 },
++    settings: true,
++  };
++}
++
++/** Kontrola: uskladjen oblik; razlicit tekst po oznaci, da bajtovi ne budu isti (dedupe bi odbio). */
++function kontrolaSpec(oznaka: string): DocSpec {
++  return {
++    paragraphs: ODLOMCI.map((t) => ({ text: `${oznaka}: ${t}`, font: 'Times New Roman', sizePt: 12, jc: 'both', spacing15: true })),
++    marginsCm: { top: 2.5, right: 2.5, bottom: 2.5, left: 2.5 },
++    settings: true,
++  };
++}
++
++/**
++ * WORD-AUTORSKI SVJEDOK ZA MJERENJE. `word-veliki-neuredan.docx` je napravljen PRAVIM Wordom nad
++ * izmisljenim tekstom (`scripts/word-verify/make-large-messy.ps1`) i krsi svih pet verificiranih
++ * bodovanih pravila profila `fpzg-politologija-diplomski` (font, velicina, prored, obostrano, A4; profil
++ * nema verificiran zapis o marginama). Dakle je tocno ono sto generator svjedoka proizvodi, samo bez
++ * Worda na ovom stroju. Graditelj iz `tests/helpers/docx-builder.ts` sluzi samo razvrstavanju: njegov
++ * paket nema `word/_rels/document.xml.rels`, pa ishod popravka nad njim ne bi bio reprezentativan.
++ */
++const WORD_SVJEDOK = 'word-veliki-neuredan';
++const WORD_SVJEDOK_PROFIL = 'fpzg-politologija-diplomski';
++
++function napraviKorpus(svjedok: 'graditelj' | 'word'): string {
++  const root = mkdtempSync(join(tmpdir(), 'lekta-t68-svjedok-'));
++  const pisi = (id: string, bytes: Uint8Array, sidecar: Record<string, unknown>) => {
++    writeFileSync(join(root, `${id}.docx`), bytes);
++    writeFileSync(join(root, `${id}.json`), JSON.stringify(sidecar, null, 2));
++  };
++  const profil = svjedok === 'word' ? WORD_SVJEDOK_PROFIL : PROFIL_SVJEDOKA;
++  const bajtovi = svjedok === 'word'
++    ? new Uint8Array(readFileSync(join(REAL_CORPUS_ROOT, `${WORD_SVJEDOK}.docx`)))
++    : buildDocx(svjedokSpec());
++  pisi(`svjedok-${profil}`, bajtovi, {
++    profileId: profil,
++    track: WITNESS_TRACK,
++    synthetic: true,
++    violations: verificiranaBodovana(profil).map((checkId) => ({ checkId, expected: 'profil', set: 'namjerno krivo' })),
++  });
++  pisi('kontrola-real', buildDocx(kontrolaSpec('stvarni')), { profileId: profil });
++  pisi('kontrola-synthetic', buildDocx(kontrolaSpec('sinteticki')), { profileId: profil, synthetic: true });
++  return root;
++}
++
++describe('svjedoci (T68): Word-free mjerenje sintetickog svjedoka', () => {
++  const dirs: string[] = [];
++  afterEach(() => {
++    for (const d of dirs.splice(0)) rmSync(d, { recursive: true, force: true });
++  });
++
++  it('profil svjedoka ima svih sest verificiranih bodovanih pravila', () => {
++    expect(verificiranaBodovana(PROFIL_SVJEDOKA)).toEqual([...SCORED].sort());
++  });
++
++  it('otkrivanje: svjedok samo u witness skupu, kontrole u svojim skupovima', () => {
++    const root = napraviKorpus('graditelj');
++    dirs.push(root);
++    expect(discoverRealCorpus(root).map((e) => e.documentId)).toEqual(['kontrola-real']);
++    expect(discoverExcludedCorpus(root).map((e) => e.documentId)).toEqual(['kontrola-synthetic']);
++    const svjedoci = discoverWitnessCorpus(root);
++    expect(svjedoci.map((e) => e.documentId)).toEqual([`svjedok-${PROFIL_SVJEDOKA}`]);
++    expect(svjedoci[0].intendedChecks).toEqual([...SCORED].sort());
++  });
++
++  it('mjerenje: svjedok ide u witnessResults, nikad u results, i stvarno nosi ciljane prekrsaje', async () => {
++    const root = napraviKorpus('word');
++    dirs.push(root);
++    const ocekivani = verificiranaBodovana(WORD_SVJEDOK_PROFIL);
++    expect(ocekivani).toEqual(['font', 'font-size', 'justify', 'line-spacing', 'paper-size']);
++    const report = await runRealCorpus(root, { externalRoot: null });
++    expect(report.results.map((r) => r.documentId)).toEqual(['kontrola-real']);
++    expect(report.manifest.map((m) => m.documentId)).toEqual(['kontrola-real']);
++    expect(report.syntheticResults.map((r) => r.documentId)).toEqual(['kontrola-synthetic']);
++    expect(report.witnessResults.map((r) => r.documentId)).toEqual([`svjedok-${WORD_SVJEDOK_PROFIL}`]);
++
++    // Ciljana klasa ulaza: svaki namjerni prekrsaj analiza vidi kao pad i popravak ga cilja.
++    const [w] = report.witnessResults;
++    expect(w.error).toBeNull();
++    expect(w.intendedChecks).toEqual(ocekivani);
++    // Format papira je poznati jaz mjerenja (POZNATI_NECILJANI_PREKRSAJI): fixer ga popravlja, ali ishod
++    // ga ne broji. Oba dijela se tvrde, da jaz ne nestane ni ne naraste tiho.
++    expect(w.intendedUntargeted).toEqual([...POZNATI_NECILJANI_PREKRSAJI]);
++    expect(w.statusChanges.some((c) => /^page\.size\.[^:]+:\w+->pass$/.test(c)), w.statusChanges.join(' ')).toBe(true);
++    expect(w.targetedCheckCount).toBeGreaterThanOrEqual(ocekivani.length - POZNATI_NECILJANI_PREKRSAJI.length);
++    expect(w.targetedResolvedCount).toBeGreaterThan(0);
++    expect(report.witnessSummary.targetedCheckCount).toBe(w.targetedCheckCount);
++    expect(report.witnessSummary.resolved).toBe(w.targetedResolvedCount);
++    expect(report.witnessSummary.documents).toBe(1);
++    // Sve sto nije rijeseno izricito trazi korisnika, s imenovanim razlogom.
++    expect(report.witnessSummary.needsAssistance).toBe(w.needsAssistance.length);
++    expect(w.targetedCheckCount - w.targetedResolvedCount).toBe(w.assistedUnresolvedCount);
++    // Idempotencija dvama prolazima: drugi prolaz popravka je no-op.
++    expect(w.secondPassNoOp).toBe(true);
++    expect(report.witnessSummary.secondPassNoOp).toBe(1);
++    expect(witnessProblems(report)).toEqual([]);
++    // Svjedok ne dira zbrojeve realnog skupa.
++    expect(report.summary.documentCount).toBe(1);
++    expect(report.scope.targetedCheckCount).toBe(report.results.reduce((n, r) => n + r.targetedCheckCount, 0));
++  }, 180_000);
++});
++
++// --- Generator .ps1: bez Worda NEPOKRIVEN i kod 2; plan krsi tocno verificirana bodovana pravila ------
++
++const GENERATOR = 'scripts/corpus-gen/word/make-violation-witnesses.ps1';
++
++describe('svjedoci (T68): generator make-violation-witnesses.ps1', () => {
++  it('UTF-8 bez BOM-a, samo ASCII, bez em i en crtica', () => {
++    const bytes = readFileSync(resolve(process.cwd(), GENERATOR));
++    expect([...bytes.subarray(0, 3)]).not.toEqual([0xef, 0xbb, 0xbf]);
++    expect(bytes.every((b) => b < 0x80), 'skripta mora biti cisti ASCII (PowerShell 5.1 bez BOM-a cita ANSI)').toBe(true);
++  });
++
++  const onWindows = process.platform === 'win32';
++  const ps = (...args: string[]) =>
++    spawnSync('powershell', ['-NoProfile', '-NonInteractive', '-ExecutionPolicy', 'Bypass', '-File', resolve(process.cwd(), GENERATOR), ...args], {
++      encoding: 'utf8',
++      timeout: 120_000,
++      windowsHide: true,
++    });
++
++  it.skipIf(!onWindows)('bez Worda ispisuje NEPOKRIVEN i izlazi s kodom 2, bez ijedne datoteke', () => {
++    const out = mkdtempSync(join(tmpdir(), 'lekta-t68-bez-worda-'));
++    try {
++      const r = ps('-Profiles', PROFIL_SVJEDOKA, '-OutDir', join(out, 'izlaz'), '-WordProgId', 'Lekta.NePostoji.Word');
++      expect(r.status, r.stderr).toBe(2);
++      expect(r.stdout).toContain('NEPOKRIVEN: Word nije dostupan');
++      expect(() => readFileSync(join(out, 'izlaz', `svjedok-${PROFIL_SVJEDOKA}.docx`))).toThrow();
++    } finally {
++      rmSync(out, { recursive: true, force: true });
++    }
++  }, 120_000);
++
++  it.skipIf(!onWindows)('plan krsi tocno verificirana bodovana pravila, izvan tolerancije analize', () => {
++    const r = ps('-Profiles', `${PROFIL_SVJEDOKA},hks-diplomski`, '-OutDir', tmpdir(), '-PlanOnly');
++    expect(r.status, r.stderr).toBe(0);
++    type Prekrsaj = { checkId: string; expected: unknown; set: unknown };
++    const plan = JSON.parse(r.stdout) as Array<{ profileId: string; track: string; violations: Prekrsaj[] }>;
++    expect(plan.map((p) => p.profileId)).toEqual([PROFIL_SVJEDOKA, 'hks-diplomski']);
++    for (const p of plan) {
++      expect(p.track).toBe(WITNESS_TRACK);
++      expect(p.violations.map((v) => v.checkId).sort(), p.profileId).toEqual(verificiranaBodovana(p.profileId));
++      const by = Object.fromEntries(p.violations.map((v) => [v.checkId, v]));
++      expect((by.font.expected as string[]).includes(by.font.set as string)).toBe(false);
++      for (const want of by['font-size'].expected as number[]) expect(Math.abs(want - (by['font-size'].set as number))).toBeGreaterThanOrEqual(2);
++      for (const want of by['line-spacing'].expected as number[]) expect(Math.abs(want - (by['line-spacing'].set as number))).toBeGreaterThan(0.2);
++      // Tolerancija margina u analizi je 0,36 cm (2,54 prema 2,5 NIJE prekrsaj); svjedok je uzi za 1 cm.
++      const exp = by.margins.expected as Record<string, number>;
++      const set = by.margins.set as Record<string, number>;
++      for (const side of ['top', 'right', 'bottom', 'left']) expect(exp[side] - set[side], side).toBeGreaterThan(0.36);
++      expect(by['paper-size'].set).toBe('Letter');
++      expect(by.justify.set).toBe('lijevo');
++    }
++  }, 120_000);
++});
+diff --git a/tests/real-corpus/corpus-track.ts b/tests/real-corpus/corpus-track.ts
+index 0108ec26..22ac34d6 100644
+--- a/tests/real-corpus/corpus-track.ts
++++ b/tests/real-corpus/corpus-track.ts
+@@ -29,7 +29,20 @@
+  * stvarni radovi 39,8 posto, pa bi ulazak u `results` proizvod prikazao dvostruko boljim nego jest.
+  * Mjeri se odvojeno (`docs/generated/synthetic-corpus.json`), nikad kroz `results`.
+  */
+-export type CorpusTrack = 'real' | 'generated' | 'authored' | 'converted';
++export type CorpusTrack = 'real' | 'generated' | 'authored' | 'converted' | 'witness';
++
++/**
++ * - `witness`   Word-autorski SVJEDOK (T68): izmisljen akademski tekst s NAMJERNIM prekrsajem svakog
++ *               verificiranog bodovanog pravila profila (`scripts/corpus-gen/word/make-violation-witnesses.ps1`).
++ *
++ * Zasto zaseban skup, a ne `results` ni `syntheticResults`: svjedok je napravljen da padne, pa bi u
++ * `results` napuhao stopu rjesavanja (sinteticki 84,6 posto naspram stvarnih 39,8 posto, vidi `authored`)
++ * i usao u matricu kao dokaz profila koji nije studentski rad. U `syntheticResults` bi se izgubio njegov
++ * izravni signal: sidecar svjedoka IMENUJE koje je pravilo prekrseno, pa se po dokumentu moze reci je li
++ * svaki namjerni prekrsaj ciljan, razrijesen ili izricito ostavljen korisniku. Zato ide u `witnessResults`
++ * s vlastitim sazetkom i ratchetom (`tests/real-corpus-vacuity.test.ts`).
++ */
++export const WITNESS_TRACK = 'witness';
+ 
+ /** Trake koje smiju u mjerenje. Popis je BIJEL: nepoznata traka je odbijena, ne propustena. */
+ export const ADMITTED_TRACKS: readonly string[] = ['real', 'generated'];
+@@ -44,6 +57,8 @@ export interface CorpusSidecar {
+   /** Tko je i kada zapisao ocekivanja PRIJE popravka (T06, protokol 2.3). Bez toga je ocekivanje `derived`. */
+   expectedBy?: unknown;
+   expectedAt?: unknown;
++  /** Samo svjedok: popis namjernih prekrsaja `{ checkId, expected, set }` koji je zapisao generator. */
++  violations?: unknown;
+ }
+ 
+ /**
+@@ -106,3 +121,52 @@ export function sidecarAdmitted(metadata: CorpusSidecar): boolean {
+   if (metadata.track !== undefined && !ADMITTED_TRACKS.includes(metadata.track as string)) return false;
+   return typeof metadata.profileId === 'string' && metadata.profileId.length > 0;
+ }
++
++/**
++ * SKUP u koji dokument ulazi. Jedina odluka o razvrstavanju; sva tri otkrivanja u
++ * `tests/real-corpus/harness.ts` je citaju, pa se svjedok ne moze naci u dva skupa ni u krivom.
++ *
++ * - `results`   dopusteno mjerenje (`sidecarAdmitted`), puni matricu i ovjeru.
++ * - `synthetic` iskljuceno iz dokaza, mjeri se samo za detekciju regresije (`syntheticResults`).
++ * - `witness`   svjedok s namjernim prekrsajima (`witnessResults`); nikad `results`.
++ * - `null`      bez profila, ne mjeri se nigdje.
++ *
++ * Traka `witness` se provjerava PRIJE dopustenosti i neovisno o zastavici `synthetic`: svjedok s krivom
++ * zastavicom (`synthetic: false`) i dalje je svjedok, a ne stvaran rad.
++ */
++export type CorpusSet = 'results' | 'synthetic' | 'witness';
++
++export function corpusSetOf(metadata: CorpusSidecar): CorpusSet | null {
++  if (typeof metadata.profileId !== 'string' || metadata.profileId.length === 0) return null;
++  if (metadata.track === WITNESS_TRACK) return 'witness';
++  return sidecarAdmitted(metadata) ? 'results' : 'synthetic';
++}
++
++/**
++ * GARD IZOLACIJE SVJEDOKA: vraca imenovane probleme kad razvrstavanje pusti svjedoka izvan
++ * `witness` skupa ili pomakne kontrolne trake. Prazan popis znaci zdrav zid. Prima razvrstavac kao
++ * argument da mutacijski test (`tests/gate-mutations.test.ts`) moze dokazati da gard pada.
++ */
++export function witnessIsolationProblems(
++  classify: (metadata: CorpusSidecar) => CorpusSet | null = corpusSetOf,
++): string[] {
++  const p = 'apuri-zavrsni';
++  const cases: Array<[string, CorpusSidecar, CorpusSet | null]> = [
++    ['svjedok', { profileId: p, track: WITNESS_TRACK }, 'witness'],
++    ['svjedok sa synthetic: true', { profileId: p, track: WITNESS_TRACK, synthetic: true }, 'witness'],
++    ['svjedok sa synthetic: false', { profileId: p, track: WITNESS_TRACK, synthetic: false }, 'witness'],
++    ['svjedok bez profila', { track: WITNESS_TRACK }, null],
++    // Kontrole: zid ne smije "hvatati" tako da sve odbije ili sve proglasi svjedokom.
++    ['sidecar bez trake', { profileId: p }, 'results'],
++    ['traka real', { profileId: p, track: 'real' }, 'results'],
++    ['traka generated', { profileId: p, track: 'generated' }, 'results'],
++    ['synthetic: true', { profileId: p, synthetic: true }, 'synthetic'],
++    ['traka authored', { profileId: p, track: 'authored' }, 'synthetic'],
++  ];
++  const out: string[] = [];
++  for (const [name, metadata, want] of cases) {
++    const got = classify(metadata);
++    if (got !== want) out.push(`${name}: ocekivan skup ${String(want)}, dobiven ${String(got)}`);
++  }
++  return out;
++}
+diff --git a/tests/real-corpus/harness.ts b/tests/real-corpus/harness.ts
+index 05dd7983..1ac669f6 100644
+--- a/tests/real-corpus/harness.ts
++++ b/tests/real-corpus/harness.ts
+@@ -9,12 +9,23 @@ import { applyFixers, type FixerRequest } from '../../src/repair/apply-fixers';
+ import { detectPassRegressions, dropStaleFieldRegressions } from '../../src/analysis/repair-regression';
+ import { buildDefaultRepairRequests, defaultSelectedItems } from '../../src/repair/default-selection';
+ import { summarizeRepairOutcome } from '../../src/repair/repair-outcome';
++import { CHECK_TITLES } from '../../src/analysis/check-fixer-map';
++import { isPaperSizeCheckId, stableCheckId } from '../../src/scoring/check-id-registry';
+ import { inspectDocxParts } from '../../src/repair/package-integrity';
+ import { readZip } from '../../src/repair/zip-codec';
+ import { buildAllRepairableItems } from '../../src/ui/repair-item-assembly';
+-import { expectationProvenance, isHoldout, sidecarAdmitted, type CorpusSidecar, type ExpectationProvenance } from './corpus-track';
++import { corpusSetOf, expectationProvenance, isHoldout, type CorpusSidecar, type ExpectationProvenance } from './corpus-track';
+ 
+-export { sidecarAdmitted, ADMITTED_TRACKS, type CorpusTrack, type CorpusSidecar } from './corpus-track';
++export {
++  sidecarAdmitted,
++  corpusSetOf,
++  witnessIsolationProblems,
++  ADMITTED_TRACKS,
++  WITNESS_TRACK,
++  type CorpusTrack,
++  type CorpusSidecar,
++  type CorpusSet,
++} from './corpus-track';
+ 
+ const HERE = dirname(fileURLToPath(import.meta.url));
+ export const REAL_CORPUS_ROOT = join(HERE, '..', 'fixtures', 'docx');
+@@ -198,6 +209,14 @@ export interface RealCorpusReport {
+    */
+   syntheticResults: RealCorpusResult[];
+   syntheticSummary: RealCorpusReport['summary'];
++  /**
++   * SVJEDOCI (T68): Word-autorski dokumenti s namjernim prekrsajima, traka `witness`. Zaseban skup s
++   * vlastitim sazetkom i ratchetom; NIJEDAN potrosac tvrdnji ga ne cita, a `results` ga nikad ne sadrzi
++   * (gard: `witnessIsolationProblems`, `tests/real-corpus-vacuity.test.ts`). Kljucevi stoje NA KRAJU
++   * izvjestaja, pa su postojeca polja artefakta bajt-identicna dok nema nijednog svjedoka.
++   */
++  witnessResults: WitnessResult[];
++  witnessSummary: WitnessSummary;
+   summary: {
+     documentCount: number;
+     passCount: number;
+@@ -226,6 +245,62 @@ export interface RealCorpusReport {
+   };
+ }
+ 
++/** Razlog zbog kojeg ciljana provjera svjedoka smije ostati crvena; bez razloga je jaz motora. */
++export type WitnessAssistanceReason =
++  /** Stavka trazi potvrdu, harness ju je primijenio, a provjera i dalje pada: korisnik mora pregledati. */
++  | 'asistirana-stavka-trazi-rucnu-potvrdu'
++  /** Stavka trazi korisnikov odabir, a zadani odabir je prazan, pa fixer nije imao sto primijeniti. */
++  | 'ceka-odabir-korisnika';
++
++export interface WitnessResult extends RealCorpusResult {
++  /** `checkId`-evi (repair-map) koje je generator NAMJERNO prekrsio, iz sidecara svjedoka. */
++  intendedChecks: string[];
++  /**
++   * Namjerni prekrsaji koje popravak NIJE ciljao: analiza ih nije vidjela kao pad ili ih nijedna stavka
++   * ne gadja. Izravan signal da svjedok stvarno vjezba pravilo; prazno je zdravo.
++   */
++  intendedUntargeted: string[];
++  /** Provjere koje ostaju korisniku, svaka s imenovanim razlogom. */
++  needsAssistance: Array<{ checkId: string; reason: WitnessAssistanceReason }>;
++  /** Ciljano AUTOMATSKIM fixerom i dalje pada, bez ikakvog razloga: jaz motora (mora biti prazno). */
++  unexplainedUnresolved: string[];
++}
++
++export interface WitnessSummary {
++  documents: number;
++  targetedCheckCount: number;
++  resolved: number;
++  needsAssistance: number;
++  regressions: number;
++  /** BROJ dokumenata ciji je drugi prolaz popravka no-op, ne zastavica: prazan skup ne smije dati `true`. */
++  secondPassNoOp: number;
++  unexplainedUnresolved: number;
++  intendedUntargeted: number;
++}
++
++export interface WitnessManifestEntry extends RealCorpusManifestEntry {
++  intendedChecks: string[];
++}
++
++/** `violations[].checkId` iz sidecara svjedoka, jedinstveni i sortirani; nevaljani zapisi se ignoriraju. */
++export function witnessIntendedChecks(metadata: CorpusSidecar): string[] {
++  if (!Array.isArray(metadata.violations)) return [];
++  const ids = (metadata.violations as unknown[])
++    .map((v) => (v && typeof v === 'object' ? (v as { checkId?: unknown }).checkId : undefined))
++    .filter((id): id is string => typeof id === 'string' && id.length > 0);
++  return [...new Set(ids)].sort();
++}
++
++/**
++ * Pogadja li stabilni id provjere namjerni prekrsaj `checkId` iz repair-mapa. Format papira ima
++ * dinamican naslov (`Format stranice A4`, `Format stranice (A4/A3)`), pa se prepoznaje po prefiksu id-a.
++ */
++export function witnessCheckMatches(checkId: string, stableId: string): boolean {
++  if (checkId === 'paper-size') return isPaperSizeCheckId(stableId);
++  const title = CHECK_TITLES[checkId];
++  return title !== undefined && stableCheckId(title) === stableId;
++}
++
+ function sidecarPath(root: string, fileName: string): string {
+   return join(root, fileName.replace(/\.docx$/i, '.json'));
+ }
+@@ -274,11 +349,38 @@ export function discoverExcludedCorpus(root = REAL_CORPUS_ROOT): RealCorpusManif
+       } catch {
+         return [];
+       }
+-      if (sidecarAdmitted(metadata) || !metadata.profileId) return [];
++      // Odluka je `corpusSetOf`, ista za sva tri otkrivanja: svjedok (T68) vise ne pada ovamo.
++      if (corpusSetOf(metadata) !== 'synthetic') return [];
+       return [manifestEntry(fileName, metadata, root)];
+     });
+ }
+ 
++/**
++ * SVJEDOCI (T68): dokumenti s trakom `witness`. Isti korijeni kao ostala dva otkrivanja, ista odluka
++ * (`corpusSetOf`), pa svjedok ne moze zavrsiti ni u `results` ni u `syntheticResults`.
++ */
++export function discoverWitnessCorpus(root = REAL_CORPUS_ROOT): WitnessManifestEntry[] {
++  let files: string[];
++  try {
++    files = readdirSync(root);
++  } catch {
++    return [];
++  }
++  return files
++    .filter((f) => f.toLowerCase().endsWith('.docx'))
++    .sort()
++    .flatMap((fileName) => {
++      let metadata: CorpusSidecar = {};
++      try {
++        metadata = JSON.parse(readFileSync(sidecarPath(root, fileName), 'utf8')) as CorpusSidecar;
++      } catch {
++        return [];
++      }
++      if (corpusSetOf(metadata) !== 'witness') return [];
++      return [{ ...manifestEntry(fileName, metadata, root), intendedChecks: witnessIntendedChecks(metadata) }];
++    });
++}
++
+ export function discoverRealCorpus(root = REAL_CORPUS_ROOT): RealCorpusManifestEntry[] {
+   let files: string[];
+   try {
+@@ -297,7 +399,7 @@ export function discoverRealCorpus(root = REAL_CORPUS_ROOT): RealCorpusManifestE
+       } catch {
+         return [];
+       }
+-      if (!sidecarAdmitted(metadata)) return [];
++      if (corpusSetOf(metadata) !== 'results') return [];
+       return [manifestEntry(fileName, metadata, root)];
+     });
+ }
+@@ -358,7 +460,18 @@ export function classifyMissingEntries(
+   };
+ }
+ 
++/** Ishod jednog dokumenta plus imena koja `RealCorpusResult` ne serijalizira (treba ih samo skup svjedoka). */
++interface RunDetail {
++  result: RealCorpusResult;
++  targeted: string[];
++  awaitingConfirmation: string[];
++}
++
+ async function runOne(entry: RealCorpusManifestEntry, root: string, outputDir?: string): Promise<RealCorpusResult> {
++  return (await runOneDetailed(entry, root, outputDir)).result;
++}
++
++async function runOneDetailed(entry: RealCorpusManifestEntry, root: string, outputDir?: string): Promise<RunDetail> {
+   const base = {
+     documentId: entry.documentId,
+     fileName: entry.fileName,
+@@ -550,12 +663,48 @@ async function runOne(entry: RealCorpusManifestEntry, root: string, outputDir?:
+     if (outputDir && finalResult.manualReviewRequired && changed) {
+       writeFileSync(join(outputDir, `${entry.documentId}__repaired.docx`), applied.docxBytes);
+     }
+-    return finalResult;
++    return { result: finalResult, targeted: outcome.targeted, awaitingConfirmation: outcome.awaitingConfirmation };
+   } catch (error) {
+-    return { ...base, error: error instanceof Error ? error.message : String(error) };
++    return {
++      result: { ...base, error: error instanceof Error ? error.message : String(error) },
++      targeted: [],
++      awaitingConfirmation: [],
++    };
+   }
+ }
+ 
++/**
++ * Svjedok se mjeri ISTIM `runOneDetailed` kao stvarni rad; dodaje se samo ono sto zna sidecar
++ * svjedoka, a obican rad ne: koja su pravila namjerno prekrsena.
++ */
++async function runWitness(entry: WitnessManifestEntry, root: string): Promise<WitnessResult> {
++  const { result, targeted, awaitingConfirmation } = await runOneDetailed(entry, root);
++  return {
++    ...result,
++    intendedChecks: entry.intendedChecks,
++    intendedUntargeted: entry.intendedChecks.filter((checkId) => !targeted.some((id) => witnessCheckMatches(checkId, id))),
++    needsAssistance: [
++      ...result.assistedUnresolvedChecks.map((checkId) => ({ checkId, reason: 'asistirana-stavka-trazi-rucnu-potvrdu' as const })),
++      ...awaitingConfirmation.map((checkId) => ({ checkId, reason: 'ceka-odabir-korisnika' as const })),
++    ],
++    unexplainedUnresolved: [...result.autoUnresolvedChecks],
++  };
++}
++
++/** Sazetak skupa svjedoka: isti zbrojevi istih polja koje `summarizeResults` racuna za realni skup. */
++export function summarizeWitnesses(results: readonly WitnessResult[]): WitnessSummary {
++  return {
++    documents: results.length,
++    targetedCheckCount: results.reduce((n, r) => n + r.targetedCheckCount, 0),
++    resolved: results.reduce((n, r) => n + r.targetedResolvedCount, 0),
++    needsAssistance: results.reduce((n, r) => n + r.needsAssistance.length, 0),
++    regressions: results.reduce((n, r) => n + r.passRegressionCount, 0),
++    secondPassNoOp: results.filter((r) => r.secondPassNoOp).length,
++    unexplainedUnresolved: results.reduce((n, r) => n + r.unexplainedUnresolved.length, 0),
++    intendedUntargeted: results.reduce((n, r) => n + r.intendedUntargeted.length, 0),
++  };
++}
++
+ /**
+  * Putanja relativna korijenu repozitorija, s kosim crtama, za SERIJALIZIRANI izvjestaj.
+  *
+@@ -715,6 +864,17 @@ export async function runRealCorpus(
+     ...(options.includeLocal ? discoverExcludedCorpus(localRoot) : []),
+   ]);
+   const syntheticResults = await mapLimited(excluded, (entry) => runOne(entry, entry.root ?? root));
++  // Svjedoci (T68) idu u TRECI skup, takodjer bez `outputDir`: nikad u `results`, nikad u matricu.
++  const witnessManifest = [
++    ...discoverWitnessCorpus(root),
++    ...(options.includeLocal ? discoverWitnessCorpus(localRoot) : []),
++  ];
++  const { entries: witnessEntries } = dedupeManifest(witnessManifest);
++  // Prva pojava vrijedi, kao u `dedupeManifest` (otuda obrnuti redoslijed pri gradnji mape).
++  const intendedById = new Map([...witnessManifest].reverse().map((entry) => [entry.documentId, entry.intendedChecks]));
++  const witnessResults = await mapLimited(witnessEntries, (entry) =>
++    runWitness({ ...entry, intendedChecks: intendedById.get(entry.documentId) ?? [] }, entry.root ?? root),
++  );
+   const localCount = options.includeLocal
+     ? manifest.filter((entry) => entry.root !== undefined && resolve(entry.root) !== resolve(root)).length
+     : 0;
+@@ -747,5 +907,7 @@ export async function runRealCorpus(
+     summary: summarizeResults(results),
+     syntheticResults,
+     syntheticSummary: summarizeResults(syntheticResults),
++    witnessResults,
++    witnessSummary: summarizeWitnesses(witnessResults),
+   };
+ }
