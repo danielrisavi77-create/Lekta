@@ -38,6 +38,10 @@ jobs:
         with:
           deno-version: v2.x
 
+      # Puni `npm run check` vrti i gard UX vala 1 koji mjeri izracunati stil u Chromiumu.
+      - name: Instaliraj Chromium (mjerenje stila u vitestu)
+        run: npx playwright install --with-deps chromium
+
       - run: npm run check
 
   # Provjera opisa PR-a (T58) zivi u zasebnom pr-opis.yml jer mora reagirati na `edited`, a ovaj
