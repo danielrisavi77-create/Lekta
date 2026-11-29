@@ -20,7 +20,9 @@ import {
   citationCoverage,
   titlePageCoverage,
   sourceLinkHtml,
+  pageShell,
 } from '../scripts/generate-faculty-pages.mjs';
+import { extractSiteChromeShell } from '../scripts/lib/site-chrome-shell.mjs';
 
 describe('sourceLinkHtml', () => {
   it('keeps a valid document URL and escapes its query string', () => {
@@ -125,5 +127,75 @@ describe('titlePageCoverage (Coverage Card: Naslovnica)', () => {
 
   it('predlozak postoji ali SAMO za drugu vrstu rada -> partial (levelReused slucaj)', () => {
     expect(titlePageCoverage('fpzg', 'seminar', [{ unitId: 'fpzg', level: 'graduate' }])).toBe('partial');
+  });
+});
+
+describe('zajednicko zaglavlje i podnozje na fakultetskim stranicama', () => {
+  const alati = [
+    '<!doctype html><html><head>',
+    '<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/f.woff2">',
+    '<script type="module" crossorigin src="/assets/ui-boot-abc.js"></script>',
+    '<link rel="stylesheet" crossorigin href="/assets/ui-boot-abc.css">',
+    '</head><body>',
+    '<header class="topbar site-chrome" data-site-chrome="marketing" data-site-chrome-active="tools">',
+    '<a class="logo site-chrome__logo" href="/#top">Lekta</a>',
+    '<a class="site-chrome__stamp" href="/">Provjeri rad</a></header>',
+    '<main>sadrzaj alata</main>',
+    '<footer class="site-footer site-footer--full" data-site-footer="full">podnozje</footer>',
+    '</body></html>',
+  ].join('\n');
+  const shell = extractSiteChromeShell(alati, 'faculties');
+  const html = pageShell({
+    title: 'Fakultet: diplomski rad | Lekta',
+    description: 'Opis',
+    canonical: 'https://example.test/x/',
+    bodyHtml: '<h1>Fakultet: diplomski rad</h1>',
+    jsonLd: {},
+    shell,
+  });
+
+  it('nosi traku s poveznicom na naslovnicu i CTA Provjeri rad, aktivno odrediste je fakulteti', () => {
+    expect(html).toContain('<header class="topbar site-chrome"');
+    expect(html).toContain('data-site-chrome-active="faculties"');
+    expect(html).toContain('href="/#top"');
+    expect(html).toContain('Provjeri rad');
+    expect(html).toContain('data-site-footer="full"');
+    expect(html).toContain('href="/assets/ui-boot-abc.css"');
+    expect(html).toContain('src="/assets/ui-boot-abc.js"');
+  });
+
+  it('nema starog brend retka pa se Lekta ne ponavlja u zasebnoj gornjoj traci', () => {
+    expect(html).not.toContain('lekta-brand');
+    expect(html).not.toContain('Besplatna tehnička provjera</span>');
+    expect(html).not.toContain('<div class="lekta-kicker">Lekta</div>');
+  });
+
+  it('izvlacenje trake baca kad izgradjena stranica nema zaglavlje', () => {
+    expect(() => extractSiteChromeShell('<html><head><link rel="stylesheet" href="/a.css"><script type="module" src="/a.js"></script></head><body></body></html>', 'faculties')).toThrow(/header/);
+  });
+});
+
+describe('kontrast crvenih kontrola', () => {
+  // WCAG relativna svjetlina i omjer kontrasta.
+  const lum = (hex: string) => {
+    const c = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255)
+      .map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4));
+    return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
+  };
+  const ratio = (a: string, b: string) => {
+    const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p);
+    return (x + 0.05) / (y + 0.05);
+  };
+
+  it('svaka kontrola s pozadinom --red-deep ima svijetli --on-red u svom opsegu (AA)', () => {
+    const html = pageShell({ title: 't', description: 'd', canonical: 'https://lekta.hr/x', bodyHtml: '', jsonLd: {}, shell: { headAssets: '', header: '', footer: '', bootScripts: '' } });
+    const css = html.slice(html.indexOf('<style>') + 7, html.indexOf('</style>')).replace(/\/\*[\s\S]*?\*\//g, '');
+    const scope = /([^{}]+)\{\s*--on-red:\s*(#[0-9A-Fa-f]{6});\s*\}/.exec(css);
+    expect(scope).not.toBeNull();
+    const scoped = scope![1].split(',').map((s) => s.trim());
+    expect(ratio(scope![2], '#C4372E')).toBeGreaterThanOrEqual(4.5);
+    const users = [...css.matchAll(/([^{}]+)\{[^}]*background:\s*var\(--red-deep\)[^}]*color:\s*var\(--on-red\)/g)].map((m) => m[1].trim());
+    expect(users.length).toBeGreaterThan(0);
+    for (const sel of users) expect(scoped.some((s) => sel.startsWith(s + ' ')), sel).toBe(true);
   });
 });

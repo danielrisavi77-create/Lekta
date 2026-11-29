@@ -100,7 +100,8 @@ const STRANICE = [
 /**
  * STRANICE S PUNIM PODNOZJEM (Z15 drugi krug): "saznaj vise, cjenik, pribor, po fakultetu".
  * Cjenik je odjeljak `/saznaj-vise/#cjenik`, ne vlastita stranica; `/fakulteti/` pece
- * `scripts/generate-faculty-pages.mjs` bez bundlea i po F9 ostaje na brend retku (F24). Sve
+ * `scripts/generate-faculty-pages.mjs` iz izgradjenog `dist/alati.html` (F9 ukinut 2026-11-29),
+ * pa ga mjeri `tests/generate-faculty-pages.test.ts`, ne ova datoteka. Sve
  * ostale stranice s trakom (ulaz, `/rad/`, pojedinacni alati, usporedba, benchmark, moji radovi)
  * ostaju s pravnim minimumom.
  */
