@@ -201,7 +201,8 @@ export function siteChromeWorkNote(): string | null {
  * promjena cjenika ili registra ucinila traku lazljivom. Iznosi se ovdje uz to NE SMIJU navesti ni
  * u komentaru: `tests/pricing-receipt.test.ts` trazi da nijedan iznos iz `WORK_TYPE_TIERS` ne stoji
  * nigdje u `src/` osim u `src/report/pricing.ts`, i pao je na ovom komentaru. Copy bez izvora
- * ("besplatno", "3 min") ostaje doslovan.
+ * (trajanje uz "Kako radi", "besplatno" uz "Provjeri rad") se NE prikazuje: `dropUnsourcedNotes`
+ * skida svaku bilješku bez `data-site-chrome-note`.
  */
 export function siteChromeNote(kind: string): string | null {
   if (kind === 'price') return siteChromeLowestPrice();
@@ -223,7 +224,17 @@ function fillPlate(root: ParentNode): void {
   slot.closest<HTMLElement>('[data-site-chrome-profile]')?.toggleAttribute('data-profile-selected', label !== SITE_CHROME_PLATE_EMPTY);
 }
 
+/**
+ * Bilješka bez `data-site-chrome-note` nema izvor u podacima (staticki markup nosi "3 min" i
+ * "besplatno"; trajanje nitko nije mjerio, a "besplatno" vrijedi samo za betu i nema pokazatelja
+ * koji bi ga racunao). Takva se bilješka skida, a ostaje samo naziv odredista (D-09).
+ */
+export function dropUnsourcedNotes(root: ParentNode): void {
+  for (const note of root.querySelectorAll<HTMLElement>('.site-chrome__sheet-note:not([data-site-chrome-note])')) note.remove();
+}
+
 function fillNotes(root: ParentNode): void {
+  dropUnsourcedNotes(root);
   for (const slot of root.querySelectorAll<HTMLElement>('[data-site-chrome-note]')) {
     const text = siteChromeNote(slot.dataset.siteChromeNote ?? '');
     if (text === null) { slot.hidden = true; slot.textContent = ''; continue; }

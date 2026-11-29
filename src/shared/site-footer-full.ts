@@ -55,10 +55,22 @@ export function deskLastWork(zapis: unknown): string {
   return typeof score === 'number' && Number.isFinite(score) ? `${fileName} · ${Math.round(score)}` : fileName;
 }
 
-/** "v8ce3bee · 407 profila"; bez verzije samo broj profila, bez izmisljene verzije. */
+/**
+ * "407 profila". Interni hash gradnje studentu ne znaci nista, pa NIJE u vidljivom tekstu; vraca ga
+ * `deskRulesVersion` u `title` i `data-verzija` retka.
+ */
 export function deskRules(stats: DeskStats): string {
-  const profili = `${stats.profiles.toLocaleString('hr-HR')} ${hrPlural(stats.profiles, 'profil', 'profila', 'profila')}`;
-  return stats.rulesVersion ? `v${stats.rulesVersion} · ${profili}` : profili;
+  return `${stats.profiles.toLocaleString('hr-HR')} ${hrPlural(stats.profiles, 'profil', 'profila', 'profila')}`;
+}
+
+/** Verzija pravila za `title`/`data-verzija` (ne za oko); bez verzije null. */
+export function deskRulesVersion(stats: DeskStats): string | null {
+  return stats.rulesVersion ? `v${stats.rulesVersion}` : null;
+}
+
+/** Oznake "Stanja stola" su bez dvotocke kao ostale; markup je staticki, pa se ujednacuje ovdje. */
+export function deskLabel(tekst: string): string {
+  return tekst.replace(/\s*:\s*$/, '');
 }
 
 /**
@@ -81,7 +93,11 @@ export function fillDeskState(footer: HTMLElement, zapisPovijesti: unknown, stat
   if (!blok || !rad || !pravila || !izvori) return;
   rad.textContent = deskLastWork(zapisPovijesti);
   pravila.textContent = deskRules(stats);
+  const verzija = deskRulesVersion(stats);
+  if (verzija) { pravila.title = `Verzija pravila ${verzija}`; pravila.dataset.verzija = verzija; }
+  else { pravila.removeAttribute('title'); delete pravila.dataset.verzija; }
   izvori.textContent = deskSources(stats);
+  for (const dt of footer.querySelectorAll<HTMLElement>('[data-site-footer-stanje] dt')) dt.textContent = deskLabel(dt.textContent ?? '');
   blok.hidden = false;
 }
 
