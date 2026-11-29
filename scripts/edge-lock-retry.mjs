@@ -24,16 +24,27 @@ export function jeEsmShOtisak(poruka) {
   return Boolean(m) && m[1].startsWith('https://esm.sh/');
 }
 
+/** Sinkrono cekanje bez petlje: skripta je sinkrona (execFileSync), pa nema event loopa za setTimeout. */
+function spavaj(ms) {
+  Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
+}
+
 /**
  * Pokrece `pokreni(reload)` dok ne uspije ili dok greska nije esm.sh otisak, najvise `pokusaji` puta.
- * Prvi poziv je bez reloada; svaki ponovni s reloadom. Vraca zadnji rezultat i broj pokusaja.
+ * Prvi poziv je bez reloada; svaki ponovni s reloadom, nakon stanke iz `razmaci`. Vraca zadnji
+ * rezultat i broj pokusaja.
+ *
+ * STANKA JE IZMJERENA POTREBA, ne ukras: na #406 (2026-11-29) tri pokusaja bez stanke pala su unutar
+ * 0,6 s, jer isti CDN cvor u toj sekundi vraca istu varijantu. Rucni rerun minutama kasnije prolazi.
  * @param {(reload: boolean) => { ok: boolean, izlaz: number, poruka: string }} pokreni
  */
-export function provjeriSPonavljanjem(pokreni, { pokusaji = 3, javi = () => {} } = {}) {
+export function provjeriSPonavljanjem(pokreni, { pokusaji = 3, razmaci = [15000, 45000], cekaj = spavaj, javi = () => {} } = {}) {
   let rezultat = pokreni(false);
   let n = 1;
   while (!rezultat.ok && n < pokusaji && jeEsmShOtisak(rezultat.poruka)) {
-    javi(`[edge-lock] esm.sh je posluzio sadrzaj s drugim otiskom; ponovni pokusaj ${n + 1}/${pokusaji} s --reload.`);
+    const ms = razmaci[Math.min(n - 1, razmaci.length - 1)] ?? 0;
+    javi(`[edge-lock] esm.sh je posluzio sadrzaj s drugim otiskom; ponovni pokusaj ${n + 1}/${pokusaji} s --reload za ${ms / 1000} s.`);
+    cekaj(ms);
     rezultat = pokreni(true);
     n += 1;
   }
