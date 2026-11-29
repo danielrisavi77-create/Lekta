@@ -5072,8 +5072,8 @@
         "declaration": "exact-official"
       },
       "evidence": {
-        "scoredMachineCheckable": 14,
-        "scoredTotal": 14,
+        "scoredMachineCheckable": 13,
+        "scoredTotal": 13,
         "bulkPending": 0,
         "offeredRepairOptions": 5,
         "facultySpecificRepairOptions": 5,
