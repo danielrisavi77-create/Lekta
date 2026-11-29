@@ -1,6 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
+import { ULAZ_CSS, provjeriZamjenuNatpisa } from '../helpers/intake-touch-hint-guard';
 import { expect, test, type Locator, type Page } from '@playwright/test';
 
 /**
@@ -628,4 +629,50 @@ test('T89: bez site keyja Turnstile se ne ucitava i ne blokira ulaz', async ({ p
   await page.waitForURL(/\/rad\/#session=/);
   await expect(page.locator('[data-lekta-captcha]')).toHaveCount(0);
   expect(cloudflare, 'build bez kljuca je zvao Turnstile').toEqual([]);
+});
+
+test.describe('A-09: natpis uploada prema vrsti pokazivaca', () => {
+  test.describe('dodir', () => {
+    test.use({ hasTouch: true, isMobile: true });
+    test('(pointer: coarse): opis uredjaja umjesto "ili ispusti"', async ({ page }) => {
+      await page.goto('/');
+      await expect(page.locator('#intakeHint')).toBeHidden();
+      await expect(page.locator('.intake-hint-dodir')).toBeVisible();
+      await expect(page.locator('.intake-hint-dodir')).toHaveText('Word dokument (.docx) s ovog uređaja');
+    });
+  });
+  test.describe('mis', () => {
+    test.use({ hasTouch: false, isMobile: false });
+    test('(pointer: fine): "ili ispusti" ostaje, opis za dodir skriven', async ({ page }) => {
+      await page.goto('/');
+      await expect(page.locator('#intakeHint')).toBeVisible();
+      await expect(page.locator('.intake-hint-dodir')).toBeHidden();
+    });
+  });
+});
+
+test.describe('A-09: gard zamjene natpisa i njegove mutacije izvora stila', () => {
+  test.setTimeout(120_000);
+  /* Gard vrti vlastiti Chromium neovisno o projektu (projekt mobile-chromium mu namece coarse), pa se mjeri samo u projektu `chromium`. */
+  const samoDesktop = (): boolean => test.info().project.name === 'chromium';
+  test('baseline je cist', async () => {
+    if (!samoDesktop()) return;
+    expect(await provjeriZamjenuNatpisa(ULAZ_CSS())).toEqual([]);
+  });
+  test('MUTACIJA: pravila izvan @media (pointer:coarse)', async () => {
+    if (!samoDesktop()) return;
+    const css = ULAZ_CSS();
+    const mutant = css.replace('@media (pointer:coarse){', '@media all{');
+    expect(mutant).not.toBe(css);
+    expect(await provjeriZamjenuNatpisa(mutant)).toEqual([
+      'mis: .intake-hint vidljiv=false, ocekivano true',
+      'mis: .intake-hint-dodir vidljiv=true, ocekivano false',
+    ]);
+  });
+  test('MUTACIJA: kasnije pravilo nadjacava skrivanje na dodiru', async () => {
+    if (!samoDesktop()) return;
+    expect(await provjeriZamjenuNatpisa(ULAZ_CSS() + '\n.intake-hint{display:block}\n')).toEqual([
+      'dodir: .intake-hint vidljiv=true, ocekivano false',
+    ]);
+  });
 });

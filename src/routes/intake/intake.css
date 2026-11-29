@@ -118,6 +118,13 @@
   transform:translateY(-2px);box-shadow:0 14px 30px color-mix(in srgb,var(--brand) 34%,transparent);
 }
 .intake-hint{color:color-mix(in srgb,var(--paper-ink) 72%,var(--paper));font-family:var(--ui);font-size:var(--fs-ui-sm);font-weight:550}
+/* DODIR: na uredjaju bez misa povlacenje datoteke na list ne postoji, pa "ili ispusti dokument ovdje"
+   ustupa mjesto opisu onoga sto gumb otvara. Tekst u `#intakeHint` ostaje u DOM-u (JS ga upisuje). */
+.intake-hint-dodir{display:none}
+@media (pointer:coarse){
+  .intake-hint{display:none}
+  .intake-hint-dodir{display:block;color:color-mix(in srgb,var(--paper-ink) 72%,var(--paper));font-family:var(--ui);font-size:var(--fs-ui-sm);font-weight:550}
+}
 .intake-file-input{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
 /* --- ispod papira ------------------------------------------------------------------------- */

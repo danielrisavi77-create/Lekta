@@ -772,3 +772,18 @@ describe('intake-motion.ts ne referencira klasu koja ne postoji u index.html', (
     expect(nedostaje, 'gard ne vidi podmetnutu mrtvu klasu').toContain('intake-links');
   });
 });
+
+describe('A-08 i A-09: istinit promo i upload na dodir', () => {
+  it('A-08: oznaka videa ne obecava popravak ni ocjenu 100, nego popis nalaza i placeni popravak', () => {
+    const oznaka = ulaz().querySelector('[data-promo-video]')?.getAttribute('aria-label') ?? '';
+    expect(oznaka).toContain('pokaže popis nalaza');
+    expect(oznaka).toContain('popravak je zasebna, plaćena usluga');
+    expect(oznaka).not.toMatch(/ocjene 100|popravi formu/);
+  });
+
+  it('A-09: opis za dodir postoji uz sakriveni natpis za ispustanje, a ponasanje mjeri gate-mutations-intake-touch', () => {
+    const dodir = ulaz().querySelector('.intake-hint-dodir');
+    expect(tekst(dodir)).toBe('Word dokument (.docx) s ovog uređaja');
+    expect(dodir!.getAttribute('aria-hidden')).toBe('true');
+  });
+});
