@@ -3188,9 +3188,13 @@
         "fixerId": "font-fixer",
         "label": "Font",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial"
+          ]
         },
         "source": {
           "id": "biolos-pravilnik-diplomski-2023",
@@ -3314,9 +3318,13 @@
         "fixerId": "font-fixer",
         "label": "Font",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial"
+          ]
         },
         "source": {
           "id": "biolos-pravilnik-zavrsni-2023",
@@ -5426,9 +5434,13 @@
         "fixerId": "font-fixer",
         "label": "Font",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial"
+          ]
         },
         "source": {
           "id": "efzg-pravilnik-diplomski-2012",
@@ -5798,9 +5810,13 @@
         "fixerId": "font-fixer",
         "label": "Font",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Calibri",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Calibri"
+          ]
         },
         "source": {
           "id": "efzg-upute-specijalisticki-2021",
@@ -6096,9 +6112,13 @@
         "fixerId": "font-fixer",
         "label": "Font",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial"
+          ]
         },
         "source": {
           "id": "efzg-postupak-zavrsni",
@@ -7174,9 +7194,14 @@
         "fixerId": "font-fixer",
         "label": "Velicina slova",
         "scope": "profil",
-        "target": "10 pt",
+        "target": "10 ili 11 ili 12 pt",
         "params": {
-          "fontSizePt": 10
+          "fontSizePt": 10,
+          "fontSizeAllowedPt": [
+            10,
+            11,
+            12
+          ]
         },
         "source": {
           "id": "fbf-upute-spec-2014",
@@ -8270,9 +8295,14 @@
         "fixerId": "font-fixer",
         "label": "Font (preporuka)",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial ili Calibri",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial",
+            "Calibri"
+          ]
         },
         "recommended": true,
         "source": {
@@ -8289,9 +8319,13 @@
         "fixerId": "font-fixer",
         "label": "Velicina slova (preporuka)",
         "scope": "profil",
-        "target": "12 pt",
+        "target": "12 ili 11 pt",
         "params": {
-          "fontSizePt": 12
+          "fontSizePt": 12,
+          "fontSizeAllowedPt": [
+            12,
+            11
+          ]
         },
         "recommended": true,
         "source": {
@@ -8400,9 +8434,14 @@
         "fixerId": "font-fixer",
         "label": "Font (preporuka)",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial ili Calibri",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial",
+            "Calibri"
+          ]
         },
         "recommended": true,
         "source": {
@@ -8419,9 +8458,13 @@
         "fixerId": "font-fixer",
         "label": "Velicina slova (preporuka)",
         "scope": "profil",
-        "target": "12 pt",
+        "target": "12 ili 11 pt",
         "params": {
-          "fontSizePt": 12
+          "fontSizePt": 12,
+          "fontSizeAllowedPt": [
+            12,
+            11
+          ]
         },
         "recommended": true,
         "source": {
@@ -8908,9 +8951,14 @@
         "fixerId": "font-fixer",
         "label": "Font (tri opcije)",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Calibri ili Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Calibri",
+            "Arial"
+          ]
         },
         "source": {
           "id": "ffos-germanistika-upute-diplomski-2025",
@@ -9015,9 +9063,14 @@
         "fixerId": "font-fixer",
         "label": "Font (tri opcije)",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Calibri ili Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Calibri",
+            "Arial"
+          ]
         },
         "source": {
           "id": "ffos-germanistika-upute-2025",
@@ -12596,9 +12649,13 @@
         "fixerId": "font-fixer",
         "label": "Font",
         "scope": "profil",
-        "target": "Arial",
+        "target": "Arial ili Times New Roman",
         "params": {
-          "fontName": "Arial"
+          "fontName": "Arial",
+          "fontNameAllowed": [
+            "Arial",
+            "Times New Roman"
+          ]
         },
         "recommended": true,
         "source": {
@@ -15904,12 +15961,13 @@
         "fixerId": "margins-fixer",
         "label": "Margine",
         "scope": "profil",
-        "target": "2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo)",
+        "target": "najmanje 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo)",
         "params": {
           "top": 2.5,
           "right": 2.5,
           "bottom": 2.5,
-          "left": 2.5
+          "left": 2.5,
+          "minimum": true
         },
         "source": {
           "id": "forenzika-pravilnik-diplomski",
@@ -18047,9 +18105,13 @@
         "fixerId": "font-fixer",
         "label": "Vrsta slova",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial"
+          ]
         },
         "recommended": true,
         "source": {
@@ -18267,9 +18329,13 @@
         "fixerId": "font-fixer",
         "label": "Font (preporuka)",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial"
+          ]
         },
         "recommended": true,
         "source": {
@@ -18416,9 +18482,13 @@
         "fixerId": "font-fixer",
         "label": "Vrsta slova",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial"
+          ]
         },
         "recommended": true,
         "source": {
@@ -18854,9 +18924,14 @@
         "fixerId": "font-fixer",
         "label": "Vrsta slova (Calibri/TNR/Arial)",
         "scope": "profil",
-        "target": "Calibri",
+        "target": "Calibri ili Times New Roman ili Arial",
         "params": {
-          "fontName": "Calibri"
+          "fontName": "Calibri",
+          "fontNameAllowed": [
+            "Calibri",
+            "Times New Roman",
+            "Arial"
+          ]
         },
         "source": {
           "id": "fzsri-upute-radovi-2022",
@@ -18998,9 +19073,14 @@
         "fixerId": "font-fixer",
         "label": "Vrsta slova (Calibri/TNR/Arial)",
         "scope": "profil",
-        "target": "Calibri",
+        "target": "Calibri ili Times New Roman ili Arial",
         "params": {
-          "fontName": "Calibri"
+          "fontName": "Calibri",
+          "fontNameAllowed": [
+            "Calibri",
+            "Times New Roman",
+            "Arial"
+          ]
         },
         "source": {
           "id": "fzsri-upute-radovi-2022",
@@ -19817,9 +19897,14 @@
         "fixerId": "font-fixer",
         "label": "Vrsta slova",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial ili Arial Narrow",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial",
+            "Arial Narrow"
+          ]
         },
         "source": {
           "id": "grafos-smjernice-2022",
@@ -19961,9 +20046,14 @@
         "fixerId": "font-fixer",
         "label": "Vrsta slova",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial ili Arial Narrow",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial",
+            "Arial Narrow"
+          ]
         },
         "source": {
           "id": "grafos-smjernice-2022",
@@ -20086,9 +20176,13 @@
         "fixerId": "font-fixer",
         "label": "Pismo (font)",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial"
+          ]
         },
         "source": {
           "id": "grf-uputa-diplomski-prilog3",
@@ -21583,9 +21677,13 @@
         "fixerId": "font-fixer",
         "label": "Velicina slova (12 ili 13)",
         "scope": "profil",
-        "target": "12 pt",
+        "target": "12 ili 13 pt",
         "params": {
-          "fontSizePt": 12
+          "fontSizePt": 12,
+          "fontSizeAllowedPt": [
+            12,
+            13
+          ]
         },
         "source": {
           "id": "kbfst-tehnicke-postavke",
@@ -22727,9 +22825,13 @@
         "fixerId": "font-fixer",
         "label": "Vrsta slova (TNR ili Arial)",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial"
+          ]
         },
         "source": {
           "id": "ktf-prilog4-diplomski",
@@ -22871,9 +22973,13 @@
         "fixerId": "font-fixer",
         "label": "Vrsta slova (TNR ili Arial)",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial"
+          ]
         },
         "source": {
           "id": "ktf-prilog3-zavrsni",
@@ -23437,9 +23543,14 @@
         "fixerId": "font-fixer",
         "label": "Vrsta slova",
         "scope": "profil",
-        "target": "Arial",
+        "target": "Arial ili Calibri ili Times New Roman",
         "params": {
-          "fontName": "Arial"
+          "fontName": "Arial",
+          "fontNameAllowed": [
+            "Arial",
+            "Calibri",
+            "Times New Roman"
+          ]
         },
         "recommended": true,
         "source": {
@@ -24515,9 +24626,13 @@
         "fixerId": "font-fixer",
         "label": "Font",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial"
+          ]
         },
         "source": {
           "id": "mef-pravilnik-diplomski-2023",
@@ -24533,9 +24648,13 @@
         "fixerId": "font-fixer",
         "label": "Velicina slova",
         "scope": "profil",
-        "target": "11 pt",
+        "target": "11 ili 12 pt",
         "params": {
-          "fontSizePt": 11
+          "fontSizePt": 11,
+          "fontSizeAllowedPt": [
+            11,
+            12
+          ]
         },
         "source": {
           "id": "mef-pravilnik-diplomski-2023",
@@ -27331,9 +27450,13 @@
         "fixerId": "font-fixer",
         "label": "Vrsta slova (TNR ili Arial)",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial"
+          ]
         },
         "source": {
           "id": "pfst-upute-ocjenski-2022",
@@ -27435,9 +27558,13 @@
         "fixerId": "font-fixer",
         "label": "Vrsta slova (TNR ili Arial)",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial"
+          ]
         },
         "source": {
           "id": "pfst-upute-ocjenski-2022",
@@ -27597,9 +27724,13 @@
         "fixerId": "font-fixer",
         "label": "Velicina slova",
         "scope": "profil",
-        "target": "11 pt",
+        "target": "11 ili 12 pt",
         "params": {
-          "fontSizePt": 11
+          "fontSizePt": 11,
+          "fontSizeAllowedPt": [
+            11,
+            12
+          ]
         },
         "source": {
           "id": "pmf-biol-upute-diplomski-2026",
@@ -29891,9 +30022,13 @@
         "fixerId": "font-fixer",
         "label": "Font glavnog teksta",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial"
+          ]
         },
         "source": {
           "id": "pravo-scsr-upute-poslijediplomski",
@@ -30007,9 +30142,13 @@
         "fixerId": "font-fixer",
         "label": "Font glavnog teksta",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial"
+          ]
         },
         "source": {
           "id": "pravo-scsr-upute-poslijediplomski",
@@ -31658,9 +31797,13 @@
         "fixerId": "font-fixer",
         "label": "Vrsta slova (Arial ili Calibri)",
         "scope": "profil",
-        "target": "Arial",
+        "target": "Arial ili Calibri",
         "params": {
-          "fontName": "Arial"
+          "fontName": "Arial",
+          "fontNameAllowed": [
+            "Arial",
+            "Calibri"
+          ]
         },
         "source": {
           "id": "ptfos-upute-diplomski-2020",
@@ -31676,9 +31819,13 @@
         "fixerId": "font-fixer",
         "label": "Velicina slova (Arial 11 / Calibri 12)",
         "scope": "profil",
-        "target": "11 pt",
+        "target": "11 ili 12 pt",
         "params": {
-          "fontSizePt": 11
+          "fontSizePt": 11,
+          "fontSizeAllowedPt": [
+            11,
+            12
+          ]
         },
         "source": {
           "id": "ptfos-upute-diplomski-2020",
@@ -33905,9 +34052,14 @@
         "fixerId": "font-fixer",
         "label": "Font",
         "scope": "profil",
-        "target": "Arial",
+        "target": "Arial ili Times New Roman ili Calibri",
         "params": {
-          "fontName": "Arial"
+          "fontName": "Arial",
+          "fontNameAllowed": [
+            "Arial",
+            "Times New Roman",
+            "Calibri"
+          ]
         },
         "recommended": true,
         "source": {
@@ -33924,9 +34076,13 @@
         "fixerId": "font-fixer",
         "label": "Velicina slova",
         "scope": "profil",
-        "target": "12 pt",
+        "target": "11 ili 12 pt",
         "params": {
-          "fontSizePt": 12
+          "fontSizePt": 12,
+          "fontSizeAllowedPt": [
+            11,
+            12
+          ]
         },
         "recommended": true,
         "source": {
@@ -34064,9 +34220,14 @@
         "fixerId": "font-fixer",
         "label": "Font",
         "scope": "profil",
-        "target": "Arial",
+        "target": "Arial ili Times New Roman ili Calibri",
         "params": {
-          "fontName": "Arial"
+          "fontName": "Arial",
+          "fontNameAllowed": [
+            "Arial",
+            "Times New Roman",
+            "Calibri"
+          ]
         },
         "recommended": true,
         "source": {
@@ -34083,9 +34244,13 @@
         "fixerId": "font-fixer",
         "label": "Velicina slova",
         "scope": "profil",
-        "target": "12 pt",
+        "target": "11 ili 12 pt",
         "params": {
-          "fontSizePt": 12
+          "fontSizePt": 12,
+          "fontSizeAllowedPt": [
+            11,
+            12
+          ]
         },
         "recommended": true,
         "source": {
@@ -36323,9 +36488,13 @@
         "fixerId": "font-fixer",
         "label": "Vrsta slova (TNR ili Arial)",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial"
+          ]
         },
         "source": {
           "id": "unidu-komunikologija-upute-2025",
@@ -36448,9 +36617,13 @@
         "fixerId": "font-fixer",
         "label": "Font",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial"
+          ]
         },
         "source": {
           "id": "unidu-komunikologija-upute-zavrsni",
@@ -36592,9 +36765,13 @@
         "fixerId": "font-fixer",
         "label": "Font",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial"
+          ]
         },
         "source": {
           "id": "unidu-marikultura-upute-diplomski",
@@ -36821,9 +36998,13 @@
         "fixerId": "font-fixer",
         "label": "Font (preporuka)",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial"
+          ]
         },
         "recommended": true,
         "source": {
@@ -37009,9 +37190,13 @@
         "fixerId": "font-fixer",
         "label": "Vrsta slova (TNR ili Arial)",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial"
+          ]
         },
         "source": {
           "id": "unidu-umjetnost-naputak",
@@ -37153,9 +37338,13 @@
         "fixerId": "font-fixer",
         "label": "Font",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial"
+          ]
         },
         "source": {
           "id": "unidu-umjetnost-naputak-zavrsni",
@@ -38967,9 +39156,14 @@
         "fixerId": "font-fixer",
         "label": "Font (preporuka)",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Times New Roman ili Arial ili Calibri",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial",
+            "Calibri"
+          ]
         },
         "recommended": true,
         "source": {
@@ -38986,9 +39180,13 @@
         "fixerId": "font-fixer",
         "label": "Velicina slova (preporuka)",
         "scope": "profil",
-        "target": "12 pt",
+        "target": "12 ili 11 pt",
         "params": {
-          "fontSizePt": 12
+          "fontSizePt": 12,
+          "fontSizeAllowedPt": [
+            12,
+            11
+          ]
         },
         "recommended": true,
         "source": {
@@ -41859,9 +42057,13 @@
         "fixerId": "font-fixer",
         "label": "Velicina slova (preporuka)",
         "scope": "profil",
-        "target": "12 pt",
+        "target": "12 ili 11 pt",
         "params": {
-          "fontSizePt": 12
+          "fontSizePt": 12,
+          "fontSizeAllowedPt": [
+            12,
+            11
+          ]
         },
         "recommended": true,
         "source": {
@@ -46345,9 +46547,13 @@
         "fixerId": "font-fixer",
         "label": "Font (preporuka)",
         "scope": "profil",
-        "target": "Arial",
+        "target": "Arial ili Times New Roman",
         "params": {
-          "fontName": "Arial"
+          "fontName": "Arial",
+          "fontNameAllowed": [
+            "Arial",
+            "Times New Roman"
+          ]
         },
         "recommended": true,
         "source": {
@@ -46788,9 +46994,13 @@
         "fixerId": "font-fixer",
         "label": "Font (preporuka)",
         "scope": "profil",
-        "target": "Arial",
+        "target": "Arial ili Times New Roman",
         "params": {
-          "fontName": "Arial"
+          "fontName": "Arial",
+          "fontNameAllowed": [
+            "Arial",
+            "Times New Roman"
+          ]
         },
         "recommended": true,
         "source": {
@@ -46839,9 +47049,13 @@
         "fixerId": "font-fixer",
         "label": "Font (preporuka)",
         "scope": "profil",
-        "target": "Arial",
+        "target": "Arial ili Times New Roman",
         "params": {
-          "fontName": "Arial"
+          "fontName": "Arial",
+          "fontNameAllowed": [
+            "Arial",
+            "Times New Roman"
+          ]
         },
         "recommended": true,
         "source": {
@@ -46928,9 +47142,13 @@
         "fixerId": "font-fixer",
         "label": "Font (preporuka)",
         "scope": "profil",
-        "target": "Arial",
+        "target": "Arial ili Times New Roman",
         "params": {
-          "fontName": "Arial"
+          "fontName": "Arial",
+          "fontNameAllowed": [
+            "Arial",
+            "Times New Roman"
+          ]
         },
         "recommended": true,
         "source": {
