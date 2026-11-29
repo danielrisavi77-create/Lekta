@@ -70,7 +70,7 @@ describe('gate-mutations: ocjena ne boduje neizmjereno', () => {
   });
 
   it('bez praga pokrivenosti (zatecen kvar 3)', async () => {
-    expect(await problemsWith('dominant-coverage.ts', 'export const MIN_DOMINANT_COVERAGE = 0.5;', 'export const MIN_DOMINANT_COVERAGE = 0;')).toEqual(['D1: mala pokrivenost prolazi']);
+    expect(await problemsWith('dominant-coverage.ts', 'const MIN_DOMINANT_COVERAGE = 0.5;', 'const MIN_DOMINANT_COVERAGE = 0;')).toEqual(['D1: mala pokrivenost prolazi']);
   });
 
   it('uskladjena manjina kao prolaz', async () => {

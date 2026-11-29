@@ -18,9 +18,9 @@
  */
 
 /** Najmanji udio teksta kojemu je vrijednost zapisana da bi dominanta predstavljala rad. */
-export const MIN_DOMINANT_COVERAGE = 0.5;
+const MIN_DOMINANT_COVERAGE = 0.5;
 /** Udio izmjerenog teksta koji uskladjena dominanta mora PREMASITI da bi bila dokaz prolaza. */
-export const MIN_DOMINANT_SHARE = 0.5;
+const MIN_DOMINANT_SHARE = 0.5;
 
 /** Rezultat modeWeighted, prosiren pokrivenoscu. */
 export interface CoverageMode {
