@@ -1,6 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
+import { ULAZ_CSS, provjeriZamjenuNatpisa } from '../helpers/intake-touch-hint-guard';
 import { expect, test, type Locator, type Page } from '@playwright/test';
 
 /**
@@ -641,10 +642,32 @@ test.describe('A-09: natpis uploada prema vrsti pokazivaca', () => {
     });
   });
   test.describe('mis', () => {
+    test.use({ hasTouch: false, isMobile: false });
     test('(pointer: fine): "ili ispusti" ostaje, opis za dodir skriven', async ({ page }) => {
       await page.goto('/');
       await expect(page.locator('#intakeHint')).toBeVisible();
       await expect(page.locator('.intake-hint-dodir')).toBeHidden();
     });
+  });
+});
+
+test.describe('A-09: gard zamjene natpisa i njegove mutacije izvora stila', () => {
+  test.setTimeout(120_000);
+  test('baseline je cist', async () => {
+    expect(await provjeriZamjenuNatpisa(ULAZ_CSS())).toEqual([]);
+  });
+  test('MUTACIJA: pravila izvan @media (pointer:coarse)', async () => {
+    const css = ULAZ_CSS();
+    const mutant = css.replace('@media (pointer:coarse){', '@media all{');
+    expect(mutant).not.toBe(css);
+    expect(await provjeriZamjenuNatpisa(mutant)).toEqual([
+      'mis: .intake-hint vidljiv=false, ocekivano true',
+      'mis: .intake-hint-dodir vidljiv=true, ocekivano false',
+    ]);
+  });
+  test('MUTACIJA: kasnije pravilo nadjacava skrivanje na dodiru', async () => {
+    expect(await provjeriZamjenuNatpisa(ULAZ_CSS() + '\n.intake-hint{display:block}\n')).toEqual([
+      'dodir: .intake-hint vidljiv=true, ocekivano false',
+    ]);
   });
 });
