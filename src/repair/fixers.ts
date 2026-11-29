@@ -290,8 +290,9 @@ function deepAllowedStyles(stylesXml: string, bodyStyleId: string | null): reado
 const SIZE_MATCH_TOLERANCE_PT = 0.1;
 
 /**
- * Zatecena vrijednost svojstva teksta: dominantna izravna vrijednost (ista podobnost i tezina kao
- * duboko ciscenje), inace ono sto daje stil kojim je tekst oblikovan. `null` kad nije poznata.
+ * Zatecena DJELOTVORNA vrijednost svojstva teksta: tekst bez izravne vrijednosti broji se pod
+ * vrijednost stila kojim je oblikovan, pa se zbraja s istom izravnom vrijednoscu (ista podobnost i
+ * tezina kao duboko ciscenje). `null` kad nije poznata.
  */
 function measureRunProperty(
   xml: string,
@@ -300,7 +301,8 @@ function measureRunProperty(
   styleId: string,
   property: 'size' | 'font',
 ): string | null {
-  return dominantBodyRunProperty(xml, allowedStyleId, property) ?? styleRunProperty(stylesXml, styleId, property);
+  const inherited = styleRunProperty(stylesXml, styleId, property);
+  return dominantBodyRunProperty(xml, allowedStyleId, property, inherited) ?? inherited;
 }
 
 /**

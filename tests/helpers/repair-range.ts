@@ -97,6 +97,9 @@ export const RANGE_SCENARIOS: RangeScenario[] = [
   // Popis kojem prva vrijednost NIJE najmanja (fesb "12 ili 11"): 11 je dopusten i ostaje.
   { id: 'fesb 11 pt pod 12 ili 11', profileId: 'fesb-zavrsni', checkId: 'font-size', doc: { paragraphs: body({ sizePt: 11 }) }, measure: 'size', expect: { untouched: true } },
   { id: 'fesb 10 pt pod 12 ili 11', profileId: 'fesb-zavrsni', checkId: 'font-size', doc: { paragraphs: body({ sizePt: 10 }) }, measure: 'size', expect: { value: 11 } },
+  // Mijesano tijelo (nalaz pregleda PR-a #403): 14 pt iz stila (3 odlomka) + 14 pt izravno (3) + 11 pt
+  // izravno (4). Analiza mjeri djelotvornih 14 pt (60 posto), pa 11 pt NIJE dominanta i popravak mora raditi.
+  { id: 'fesb mijesano 14 iz stila i izravno, 11 izravno pod 12 ili 11', profileId: 'fesb-zavrsni', checkId: 'font-size', doc: { paragraphs: [...body({}).slice(0, 3), ...body({ sizePt: 14 }).slice(0, 3), ...body({ sizePt: 11 }).slice(0, 4)], stylesXml: stylesWithDefaultSize(28) }, measure: 'size', expect: { value: 12 } },
   // Tocno pravilo ostaje tocno.
   { id: 'forenzika 14 pt pod tocno 12', profileId: 'forenzika-diplomski', checkId: 'font-size', doc: { paragraphs: body({ sizePt: 14 }) }, measure: 'size', expect: { value: 12 } },
   // Tocno pravilo zadrzava dosadasnje ponasanje (uskladjuje stil i izravne runove), a vrijednost ostaje ista.

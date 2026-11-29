@@ -79,7 +79,7 @@ describe('zahtjev popravka nosi cijelo pravilo, ne samo prvu vrijednost', () => 
 
 describe('popravak nad stvarnim dokumentom: stvarna analiza mjeri ishod', () => {
   it('tablica scenarija pokriva raspon, popis, minimum, tocno i netaknuto (gard nije vakuumski)', () => {
-    expect(RANGE_SCENARIOS.length).toBe(15);
+    expect(RANGE_SCENARIOS.length).toBe(16);
     expect(RANGE_SCENARIOS.filter((s) => 'untouched' in s.expect).length).toBe(6);
     expect(new Set(RANGE_SCENARIOS.map((s) => s.checkId))).toEqual(new Set(['font-size', 'font', 'margins', 'footnote-size']));
   });

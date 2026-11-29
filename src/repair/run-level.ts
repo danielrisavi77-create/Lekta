@@ -454,13 +454,20 @@ function paragraphSkipper(
  *
  * `null` znaci da tekst bez izravne vrijednosti pretezi, pa vrijedi stil; pozivatelj tada cita stil.
  * Koristi je popravak da vrijednost koju pravilo vec prihvaca NE dira (vidi `target-constraint.ts`).
+ *
+ * `inherited` je vrijednost koju tekst bez izravnog svojstva dobiva iz stila. Kad je poznata, takav
+ * tekst se pribraja ISTOJ vrijednosti, kao sto analiza mjeri djelotvornu velicinu. Bez toga je
+ * tijelo s 14 pt iz stila (30 posto), 14 pt izravno (30 posto) i 11 pt izravno (40 posto) mjereno
+ * kao 11 pt, pa je popravak pod "12 ili 11" javljao `already-ok` dok analiza mjeri 14 pt
+ * (nalaz pregleda PR-a #403, 2026-11-29).
  */
 export function dominantBodyRunProperty(
   documentXml: string,
   allowedStyleId: string | readonly string[],
   property: 'size' | 'font',
+  inherited: string | null = null,
 ): string | null {
-  return dominantDirectRunValue(documentXml, paragraphSkipper(documentXml, allowedStyleId), (run) => readRunProperty(run, property));
+  return dominantDirectRunValue(documentXml, paragraphSkipper(documentXml, allowedStyleId), (run) => readRunProperty(run, property) ?? inherited);
 }
 
 export function stripDirectFormatting(documentXml: string, opts: RunLevelOptions): RunLevelResult {

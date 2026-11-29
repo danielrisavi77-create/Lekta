@@ -19,6 +19,7 @@ async function realDeps(): Promise<RangeRepairDeps> {
 afterEach(() => {
   vi.doUnmock('../src/repair/target-constraint');
   vi.doUnmock('../src/ui/repair-accepted-values');
+  vi.doUnmock('../src/repair/run-level');
   vi.doUnmock('../src/ui/repair-items');
   vi.resetModules();
 });
@@ -92,6 +93,22 @@ describe('mutacije: popravak raspona, popisa i minimuma', () => {
     expect(await rangeRepairProblems(await realDeps())).toEqual([
       'fesb 11 pt pod 12 ili 11: dokument koji analiza prihvaca je promijenjen (11 -> 12)',
       'fesb 10 pt pod 12 ili 11: ocekivano 11, dobiveno 12',
+    ]);
+  }, 180_000);
+
+  it('MUTANT "naslijedjeno se ne zbraja": mjerenje zatecene velicine broji tekst iz stila odvojeno', async () => {
+    vi.resetModules();
+    // Stvaran kvar koji imitira: dominantBodyRunProperty do nalaza pregleda PR-a #403 nije primao
+    // vrijednost stila, pa je manjinska izravna velicina pobjedjivala djelotvornu dominantu.
+    vi.doMock('../src/repair/run-level', async (importOriginal) => {
+      const orig = await importOriginal<typeof import('../src/repair/run-level')>();
+      return {
+        ...orig,
+        dominantBodyRunProperty: (xml: string, allowed: string | readonly string[], property: 'size' | 'font') => orig.dominantBodyRunProperty(xml, allowed, property),
+      };
+    });
+    expect(await rangeRepairProblems(await realDeps())).toEqual([
+      'fesb mijesano 14 iz stila i izravno, 11 izravno pod 12 ili 11: ocekivano 12, dobiveno 14',
     ]);
   }, 180_000);
 });
