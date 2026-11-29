@@ -2,9 +2,8 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { Window } from 'happy-dom';
 import { LOCAL_DOCUMENT_TTL_MS } from '../src/session/local-document-session';
-import { localRetentionText } from '../src/routes/my-work/view-model';
+import { myWorkProblems } from './helpers/my-work-guards';
 
 /**
  * RUTA `/moji-radovi/`: osobni prostor (lokalni rad + popravci na racunu).
@@ -110,21 +109,12 @@ describe('ruta /moji-radovi/', () => {
   });
 });
 
-describe('ruta /moji-radovi/: staticni tekst i trajno skriveni gumbi (A-01, A-18)', () => {
-  const stranica = (): Document => {
-    const win = new Window();
-    win.document.write(STRANICA);
-    return win.document as unknown as Document;
-  };
-
-  it('NEMA trajno skrivenog gumba prijave: [data-auth-entry] veze samo analizator, koji ruta ne uvozi', () => {
-    // Do A-01 je gumb stajao u traci s klasom `hidden` i nitko ga nije otkrivao, pa je bio mrtav.
-    expect(stranica().querySelector('[data-auth-entry]')).toBeNull();
-  });
-
-  it('staticni opis pohrane je JEDNAK onome sto ruta izvodi iz LOCAL_DOCUMENT_TTL_MS', () => {
-    // Prikaz bez JavaScripta ne smije tvrditi drugi rok od onoga koji pohrana provodi.
-    const tekst = stranica().getElementById('localRetention')?.textContent ?? '';
-    expect(tekst).toBe(localRetentionText(LOCAL_DOCUMENT_TTL_MS));
+describe('ruta /moji-radovi/: put do prijave i opis pohrane (A-01, A-18)', () => {
+  it('stranica u DOM-u i izvrsen model prikaza nemaju nijedan problem', () => {
+    // Gard parsira stranicu i izvrsava model prikaza (`tests/helpers/my-work-guards.ts`): nema
+    // mrtvog `[data-auth-entry]`, prijava vodi na `/rad/`, a staticni opis pohrane jednak je
+    // onome sto se izvodi iz LOCAL_DOCUMENT_TTL_MS. Mutacije: `tests/gate-mutations-moji-radovi.test.ts`.
+    const viewModel = readFileSync(resolve(ROOT, 'src', 'routes', 'my-work', 'view-model.ts'), 'utf8');
+    expect(myWorkProblems({ page: STRANICA, viewModel }, LOCAL_DOCUMENT_TTL_MS)).toEqual([]);
   });
 });
