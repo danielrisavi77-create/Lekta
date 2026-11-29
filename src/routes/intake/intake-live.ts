@@ -117,6 +117,8 @@ export function mountIntakeLive(doc: Document, options: IntakeLiveOptions): Inta
   }
   zapisiRok(rok);
   let odabir: ((file: File) => void) | null = null;
+  // Student je izricito skinuo potvrdu (drugi klik na "Potvrdi"): ulaz je tada ne smije vratiti sam.
+  let potvrdaSkinuta = false;
   // Zadnja spremljena sesija: rok zadan NAKON spremanja (promjena u debounce prozoru ili dok se
   // cita) mora ici i u mapu `rokSesije` te sesije, ne samo u globalni slot.
   let spremljenaSesija: string | null = null;
@@ -181,6 +183,7 @@ export function mountIntakeLive(doc: Document, options: IntakeLiveOptions): Inta
   const onPotvrdi = (): void => {
     if (!predodabir) return;
     potvrden = !potvrden;
+    potvrdaSkinuta = !potvrden;
     zapisiPotvrdu(potvrden ? {
       unit: predodabir.unit, program: predodabir.program, workType: predodabir.workType, sesija: null, at: Date.now(),
     } : null);
@@ -358,6 +361,13 @@ export function mountIntakeLive(doc: Document, options: IntakeLiveOptions): Inta
       // Rok se veze za sesiju i kad je prazan: Z34/Z36 tako znaju da korisnik nije dao rok,
       // bez izmisljanja datuma. Potvrda fakulteta se veze samo ako je dana.
       spremljenaSesija = sessionId;
+      // A-10: fakultet koji je student donio izricitom poveznicom (`?unit=`) vrijedi kao odabran, pa ga
+      // `/rad/` ne pita ponovo. Fakultet iz zapamcenih postavki ostaje prijedlog koji se potvrduje.
+      if (!potvrden && !potvrdaSkinuta && predodabir?.izvor === 'url') {
+        potvrden = true;
+        zapisiPotvrdu({ unit: predodabir.unit, program: predodabir.program, workType: predodabir.workType, sesija: null, at: Date.now() });
+        osvjeziFakultet();
+      }
       veziRokZaSesiju(sessionId, rok);
       if (potvrden) veziPotvrduZaSesiju(sessionId);
     },
