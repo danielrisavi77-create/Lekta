@@ -507,6 +507,20 @@ body:has(.site-command-dialog[open]) { overflow: hidden; }
   .site-chrome__plate,
   .site-chrome__stamp,
   .site-chrome #displayBtn { display: none; }
+  /* METE ZAGLAVLJA SU 44 x 44 PX NA MOBITELU (revizija D-01). Bazni sloj gore drzi 24 px (logo bez
+     najmanje visine, ploca i pecat 24 px, lampa i hamburger 36 px), a pravilo
+     `.icon-btn,.lampa-btn{min-height:44px}` iz `tool-page.css` je (0,1,0) i gubi od
+     `.site-chrome .lampa-btn` (0,2,0), pa na mobitelu nije vrijedilo nigdje. Zato je ovdje svaka meta
+     (0,2,0) i stoji iza baznog sloja: pobjeduje po specificnosti zaostala pravila `.logo` i
+     `.lampa-btn` iz listova koji se ucitavaju poslije, a po redoslijedu bazni sloj ovog lista.
+     `min-height` je jaci od `height: 36px` lampe i hamburgera. Traka ima `min-height: 60px`
+     (46 px nakon skrola), pa prvi red zaglavlja ne raste. Racunatu vrijednost mjeri
+     `tests/site-chrome-mobile-targets.test.ts`. */
+  .site-chrome .site-chrome__logo,
+  .site-chrome .site-chrome__plate,
+  .site-chrome .site-chrome__stamp,
+  .site-chrome .lampa-btn,
+  .site-chrome .site-chrome__burger { min-width: 44px; min-height: 44px; }
   /* SREDINA NA `/rad/` OSTAJE I NA MOBITELU, i to nije odstupanje od Z15 nego Z16.
      Pravilo "logo, lampa, hamburger" opisuje MARKETINSKU traku; mobilni prolaz (Z16) za `/rad/`
      izricito kaze da "stepper prelama u dva reda", dakle da sredina ostaje. Identitet dokumenta je
@@ -549,16 +563,25 @@ body:has(.site-command-dialog[open]) { overflow: hidden; }
     white-space: nowrap;
     border: 0;
   }
-  .site-chrome__burger { display: inline-flex; min-width: 36px; }
+  .site-chrome__burger { display: inline-flex; }
   .site-chrome__burger-label { display: none; }
   .site-chrome__command { min-width: 0; min-height: 34px; padding: 2px 8px; font-size: 19px; }
-  .site-chrome[data-site-chrome="marketing"] .site-chrome__plate,
+  /* NA MOBITELU MARKETINSKA TRAKA NOSI PECAT, NE PLOCU PROFILA (revizija D-02). Pecat "Provjeri rad"
+     je jedina crvena radnja stranice; bez njega alat-stranica u prvom ekranu nije imala put prema
+     analizi osim sitne poveznice "Natrag na Lektu", a ploca profila je tu sporedna. Pecat vodi na
+     ulaz `/`, gdje ploca profila ostaje, pa je izbor profila jedan dodir dalje. Na sirokom zaslonu
+     marketinska traka i dalje nosi oboje. */
   .site-chrome[data-site-chrome="intake"] .site-chrome__plate { display: inline-flex; }
+  .site-chrome[data-site-chrome="marketing"] .site-chrome__stamp { display: inline-flex; justify-content: center; padding-block: 0; }
   /* TANKO STANJE NE SMIJE BITI DEBLJE OD DEBELOG. Na mobitelu zaglavlje ima dva reda, pa je
      `padding-block: 8px` iz stanja nakon skrola dodavao 16 px, a prvi red se stisnuo samo 11 px:
      izmjereno na 390 px, 122 px nakon skrola naspram 113 px prije njega. Proracun mjeri
      `tests/ux/workspace-viewports.spec.ts`, i u skrolanom stanju. */
   header.site-chrome--scrolled { padding-block: 2px; }
+  /* Mete od 44 px drze prvi red na 44 px i u tankom stanju (prije se logo stiskao i red je padao
+     ispod 44 px), pa bi `padding-block: 2px` gore tanko stanje `/rad/` cinio 4 px DEBLJIM od debelog
+     (izmjereno 84,6 naspram 80,6 px na 390 px). Manji razmak redova to vraca. */
+  .site-chrome--scrolled .site-chrome__bar { row-gap: 2px; }
   .site-chrome__sheet.open { width: min(420px, 100vw); }
 }
 .site-chrome__sheet-close { display: none; }
@@ -587,6 +610,23 @@ body:has(.site-command-dialog[open]) { overflow: hidden; }
     max-width: 9ch;
     overflow: hidden;
     text-overflow: ellipsis;
+  }
+  /* PECAT NA 320 PX (revizija D-02): pecat sa strelicom je 127 px, pa uz lampu i hamburger od 44 px
+     desna skupina ima 227 px i preklapala je rijec "Lekta" (izmjereno u Chromiumu na alati.html).
+     Ovdje pecat gubi ukrasnu strelicu i dio unutarnjeg razmaka, a rijec logotipa se skriva samo
+     vizualno: znak "L" ostaje meta od 44 px, a ime poveznice "Lekta" ostaje citacu ekrana. */
+  .site-chrome[data-site-chrome="marketing"] .site-chrome__stamp { padding-inline: 10px; }
+  .site-chrome[data-site-chrome="marketing"] .site-chrome__stamp > [aria-hidden="true"] { display: none; }
+  .site-chrome[data-site-chrome="marketing"] .logo-word {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
   }
 }
 /* KRATKI OBLIK KORAKA (samo brojevi) NA `/rad/`, IZMJEREN, NE POGODJEN (Z15 drugi krug, stavka 4).

@@ -12546,7 +12546,8 @@ describe('mobilna polja i mete alata (mobilni audit 2026-09-28, PR 4)', () => {
   });
 
   it('mutant: pravne poveznice bez najmanje sirine se hvata (Codex 310-2)', () => {
-    const m = lf(CHROME).replace(' min-width: 44px;', '');
+    // Sidro je pravilo podnozja, ne prvi " min-width: 44px;" u listu: mete zaglavlja (revizija D-01) stoje ranije.
+    const m = lf(CHROME).replace('.site-footer__pravno a { min-height: 44px; min-width: 44px;', '.site-footer__pravno a { min-height: 44px;');
     expect(m).not.toBe(lf(CHROME));
     expect(mobileFieldsProblems(lf(TOOL), m)).toEqual(['pravne poveznice u podnozju su uze od 44 px na uskom ekranu']);
   });
