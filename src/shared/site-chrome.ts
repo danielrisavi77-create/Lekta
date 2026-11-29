@@ -421,6 +421,16 @@ export function wireSiteMenu(doc: Document, signal: AbortSignal): void {
   doc.querySelector<HTMLElement>('[data-site-chrome]')?.setAttribute('data-site-menu-wired', '');
   btn.setAttribute('aria-expanded', 'false');
   btn.setAttribute('aria-controls', 'mobileNav');
+  // Na <=420 px list prekriva hamburger, pa list nosi vlastitu kontrolu za zatvaranje (vidljiva samo tamo, CSS).
+  if (!sheet.querySelector('[data-site-menu-close]')) {
+    const close = doc.createElement('button');
+    close.type = 'button';
+    close.className = 'site-chrome__sheet-close';
+    close.setAttribute('data-site-menu-close', '');
+    close.setAttribute('aria-label', 'Zatvori izbornik');
+    close.textContent = '×';
+    sheet.prepend(close);
+  }
   const zatvori = (vratiFokus: boolean): void => {
     if (!sheet.classList.contains('open')) return;
     sheet.classList.remove('open');
@@ -437,7 +447,9 @@ export function wireSiteMenu(doc: Document, signal: AbortSignal): void {
     if (sheet.classList.contains('open')) zatvori(true); else otvori();
   }, { signal });
   sheet.addEventListener('click', (event) => {
-    const meta = (event.target as HTMLElement | null)?.closest('a, [data-display-open], [data-site-command]');
+    const target = event.target as HTMLElement | null;
+    if (target?.closest('[data-site-menu-close]')) { zatvori(true); return; }
+    const meta = target?.closest('a, [data-display-open], [data-site-command]');
     if (meta) zatvori(false);
   }, { signal });
   doc.addEventListener('keydown', (event) => {

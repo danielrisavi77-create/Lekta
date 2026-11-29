@@ -7602,7 +7602,7 @@ const MUTATIONS: Mutation[] = [
       const bezRetka = stvarni.replace(/^.*handoffSearch\s*:.*$/m, '');
       // MUTACIJA 2: redak ostaje, ali je izvor zamijenjen praznim nizom. To je podmukliji oblik,
       // jer ovisnost je i dalje ondje pa povrsan pregled diffa ne vidi da je prijenos mrtav.
-      const prazanIzvor = stvarni.replace(/handoffSearch\s*:\s*window\.location\.search/, "handoffSearch: ''");
+      const prazanIzvor = stvarni.replace(/handoffSearch\s*:\s*\(\)\s*=>\s*window\.location\.search/, "handoffSearch: () => ''");
       return intakeHandoffWiringProblems(bezRetka).length > 0
         && intakeHandoffWiringProblems(prazanIzvor).length > 0;
     },

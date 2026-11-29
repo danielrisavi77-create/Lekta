@@ -55,7 +55,12 @@ export function openSiteCommandDialog(doc: Document, trigger: HTMLButtonElement)
   };
   query.addEventListener('input', render);
   dialog.querySelector<HTMLButtonElement>('[data-command-close]')!.addEventListener('click', () => dialog.close());
-  dialog.addEventListener('click', (event) => { if (event.target === dialog) dialog.close(); });
+  dialog.addEventListener('click', (event) => {
+    if (event.target === dialog) { dialog.close(); return; }
+    // Odredište na istoj stranici (#hash) ne napušta dokument, pa bi modal ostao otvoren; izbor ga zatvara.
+    const link = (event.target as Element | null)?.closest('a');
+    if (link && !event.defaultPrevented && event.button === 0 && !(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)) dialog.close();
+  });
   dialog.addEventListener('keydown', (event) => {
     if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return;
     const links = [...results.querySelectorAll<HTMLAnchorElement>('a')];

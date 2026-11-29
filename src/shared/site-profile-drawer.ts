@@ -132,8 +132,11 @@ export function openSiteProfileDrawer(
   };
 
   const fillWorkTypes = (preferred = workType.value || text(saved.workType)): void => {
-    const current = defaultWorkTypeForProgram(program.value, new Set(), preferred || 'graduate');
     const all = Object.entries(WORK_TYPE_LABELS).sort((a, b) => a[1].localeCompare(b[1], 'hr'));
+    // Izričito spremljena (valjana) vrsta rada ima prednost; razinski default tek bez nje ili pri promjeni studija.
+    const current = all.some(([key]) => key === preferred)
+      ? preferred
+      : defaultWorkTypeForProgram(program.value, new Set(), preferred || 'graduate');
     workType.replaceChildren(...all.map(([key, label]) => option(workType, key, label)));
     workType.value = all.some(([key]) => key === current) ? current : all[0]?.[0] ?? '';
     workType.disabled = all.length === 0;

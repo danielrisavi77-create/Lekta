@@ -561,6 +561,22 @@ body:has(.site-command-dialog[open]) { overflow: hidden; }
   header.site-chrome--scrolled { padding-block: 2px; }
   .site-chrome__sheet.open { width: min(420px, 100vw); }
 }
+.site-chrome__sheet-close { display: none; }
+@media (max-width: 420px) {
+  .site-chrome__sheet.open .site-chrome__sheet-close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    justify-self: end;
+    inline-size: 2.75rem;
+    block-size: 2.75rem;
+    border: 1px solid var(--paper-line);
+    background: transparent;
+    color: var(--paper-ink);
+    font: 400 24px/1 var(--ui);
+    cursor: pointer;
+  }
+}
 /* Na 320 px dugi natpis profila širio je desnu skupinu preko logotipa. Suzi samo vidljivi natpis;
    puno ime ostaje u stablu pristupačnosti, a klik i profil ne nestaju s uskog zaglavlja. */
 @media (max-width: 340px) {
