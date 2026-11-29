@@ -43,6 +43,10 @@ a{color:inherit}:focus-visible{outline:none;box-shadow:var(--focus);border-radiu
 .hero h1 .ink{font-style:italic;font-weight:480;color:var(--brand)}
 .hero p.lead{font-size:18px;color:var(--muted);max-width:640px;margin:0 0 22px}
 .hero-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+/* B-10: sav sadrzaj hero papira poravnat uz crtu margine (tool-page.css .hero centrira) */
+.hero .paper{text-align:left}
+.hero .paper .backlink{display:flex;width:fit-content;align-items:center;min-height:44px}
+@media(max-width:720px){.hero .paper .folio{position:static;display:block;margin:0 0 6px}}
 
 .section{padding:34px 0}
 .section-head{max-width:720px;margin:0 auto 22px;text-align:center}
@@ -107,6 +111,9 @@ footer .ks-tick{width:11px;height:11px}
 .paper .eyebrow{color:var(--red-deep)}
 .cta{background:var(--paper)}
 .cta p{color:var(--paper-muted)}
+/* B-09: isti pecat kao na /landing_usporedba.html (tamna ploha, crvena sjena) */
+.paper .btn-primary,.card .btn-primary,.cta .btn{background:var(--paper-ink);color:var(--paper);box-shadow:3px 3px 0 var(--red-deep)}
+.paper .btn-primary:hover,.card .btn-primary:hover,.cta .btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--red-deep);background:var(--paper-ink);color:var(--paper)}
 table.bench .yes{color:var(--pass)}
 table.bench .no{color:var(--red-deep)}
 table.bench .mid{color:#8A570E}
@@ -168,7 +175,7 @@ table.bench .mid{color:#8A570E}
       <h1>Koliko toga Lekta stvarno pronađe? <span class="ink">Provjerili smo je javno.</span></h1>
       <p class="lead">Sastavili smo testni Word dokument sa 7 namjerno ubačenih, poznatih grešaka prema stvarnim, izvorenim pravilima FPZG profila. Ispod je stvaran rezultat pokretanja Lektinog analizatora, preuzimljiv dokument i puna metodologija.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="/">Provjeri svoj rad &rarr;</a>
+        <a class="btn btn-primary" data-analyzer-cta href="/#top">Provjeri rad &rarr;</a>
         <a class="btn btn-ghost" href="/benchmark/lekta-benchmark-v1.docx">Preuzmi testni dokument</a>
       </div>
     </div>
@@ -279,7 +286,7 @@ table.bench .mid{color:#8A570E}
     <div class="cta">
       <h2>Isprobaj na vlastitom radu.</h2>
       <p>Besplatna automatska provjera, bez registracije: dokument ostaje na tvom uređaju.</p>
-      <a class="btn" href="/">Besplatno provjeri rad &rarr;</a>
+      <a class="btn" data-analyzer-cta href="/#top">Provjeri rad &rarr;</a>
     </div>
   </div>
 </section>
