@@ -3,6 +3,7 @@ import { renderSiteStats } from '../shared/site-stats-strip';
 import { renderPricingReceipt } from '../../shared/pricing-receipt';
 import { renderPricingLetter } from '../../shared/pricing-letter';
 import { loadProductionConfig, paidOffersLive } from '../../config/production-config';
+import { bindSectionScenes } from '../../shared/section-scenes';
 import '../../shared/ui-boot';
 import '../../shared/page-chrome.css';
 import '../../shared/page-app.css';
@@ -55,6 +56,8 @@ function start(): void {
 
   const checks = document.getElementById('checkGrid');
   if (checks) renderChecks(checks);
+
+  bindSectionScenes(document);
 
   // Konfiguracija se cita JEDNOM i prosljedjuje: funkcije je primaju kao argument bas zato da
   // dvije strane ne mogu vidjeti razlicito stanje.
