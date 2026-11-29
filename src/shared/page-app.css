@@ -1615,6 +1615,27 @@ a.mw-item-name:hover{text-decoration:underline}
   .ks-ink-btn{min-height:44px;display:inline-flex;align-items:center}
   #faq .faq summary{min-height:44px}
 }
+/* UX-W3 /rad/: primjer izvjestaja u desnom stupcu, ulaz u profil na mobitelu, 44 px dodir, traka isteka prijave. */
+#authEntry{min-width:44px;min-height:44px}
+.wizard-col-example{align-self:stretch}
+.rad-example{border:1px dashed var(--line);border-radius:var(--radius-xl);padding:20px 22px;display:grid;gap:12px;background:color-mix(in srgb,var(--panel) 70%,transparent)}
+.rad-example h2{font-family:var(--display-serif);font-weight:400;font-size:20px;margin:0}
+.rad-example-tag{margin:0;justify-self:start;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:3px 9px;border:1px solid currentColor;border-radius:999px;opacity:.8}
+.rad-example-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.rad-example-list li{display:grid;gap:2px;padding:10px 12px;border-left:3px solid var(--line);background:color-mix(in srgb,var(--panel) 85%,transparent)}
+.rad-example-list li[data-tone="warn"]{border-left-color:var(--warn,#b7791f)}
+.rad-example-list li[data-tone="pass"]{border-left-color:var(--ok,#2f855a)}
+.rad-example-list span{font-size:14px;line-height:1.45;font-family:var(--display-serif);--emph-weight:400;--emph-style:italic}
+.rad-example-note{margin:0;font-size:13px;line-height:1.5;opacity:.8;font-family:var(--display-serif);--emph-weight:400;--emph-style:italic}
+.rad-hint-dodir{display:none;font-size:13px;opacity:.8}
+@media(pointer:coarse){.rad-hint-dodir{display:block}}
+.rad-profil-mobile{display:none;min-height:44px}
+@media(max-width:819px){.rad-profil-mobile{display:inline-flex;align-items:center}.wizard-col-example{display:none}}
+#wizardView:is([data-step="2"],[data-step="3"]) .wizard-col-example{display:none}
+.session-expired{background:var(--panel);border-block:1px solid var(--line)}
+.session-expired__in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-block:12px}
+.session-expired__msg{margin:0;display:grid;gap:2px}
+.session-expired .btn{min-height:44px}
 /* A-12: dva gumba privole imaju istu tezinu (oba obrubljena), da pristanak ne bude gurnut ispunjenim gumbom. */
 .consent-banner .consent-actions .btn{background:transparent;color:var(--paper-ink);border:1.5px solid var(--paper-ink);box-shadow:none;transform:none}
 .consent-banner .consent-actions .btn:hover{background:var(--paper-ink);color:var(--paper);box-shadow:none;transform:none}
