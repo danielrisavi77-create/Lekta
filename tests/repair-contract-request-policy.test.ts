@@ -187,6 +187,20 @@ describe('Repair Contract request policy', () => {
     ]);
   });
 
+  it('prihvaca popis dopustenih vrijednosti i minimum margina, a neispravan popis odbija (2026-11-29)', () => {
+    const ok = (fixerId: Exclude<FixerId, 'footer-page-fixer'>, params: Record<string, unknown>) => parseContractRequests([request(fixerId, params)]).ok;
+    expect(ok('font-fixer', { fontSizePt: 10, fontSizeAllowedPt: [10, 11, 12], deep: true })).toBe(true);
+    expect(ok('font-fixer', { fontName: 'Times New Roman', fontNameAllowed: ['Times New Roman', 'Arial'] })).toBe(true);
+    expect(ok('margins-fixer', { top: 2.5, right: 2.5, bottom: 2.5, left: 2.5, minimum: true })).toBe(true);
+    expect(ok('footnote-typography-fixer', { fontSizePt: 10, fontSizeAllowedPt: [10, 12] })).toBe(true);
+    // Negativne kontrole: prazan popis, velicina izvan 6 do 72, font koji nije niz znakova, minimum koji nije boolean.
+    expect(ok('font-fixer', { fontSizePt: 10, fontSizeAllowedPt: [] })).toBe(false);
+    expect(ok('font-fixer', { fontSizePt: 10, fontSizeAllowedPt: [10, 500] })).toBe(false);
+    expect(ok('font-fixer', { fontName: 'Arial', fontNameAllowed: ['Arial', 7] })).toBe(false);
+    expect(ok('margins-fixer', { top: 2.5, minimum: 'da' })).toBe(false);
+    expect(ok('margins-fixer', { minimum: true })).toBe(false);
+  });
+
   it('odbija nepoznati fixer, samostalni footer i izvrsivi payload', () => {
     expect(parseContractRequests([{ ...request('empty-paragraph-fixer'), fixerId: 'powershell-fixer' }]))
       .toMatchObject({ ok: false, issues: [{ code: 'unknown-fixer' }] });
