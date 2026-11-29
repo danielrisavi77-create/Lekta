@@ -86,8 +86,8 @@
 /* Rucna podcrta ispod zadnje rijeci: istu putanju ispisuje hero-depth.ts (`--crta-len`). */
 .intake-em{position:relative;font-style:normal;white-space:nowrap}
 .intake-em svg{
-  position:absolute;left:0;right:0;bottom:-.16em;width:100%;height:.34em;overflow:visible;
-  fill:none;stroke:var(--brand);stroke-width:7;stroke-linecap:round;vector-effect:non-scaling-stroke;
+  position:absolute;left:0;right:0;bottom:.02em;width:100%;height:.14em;overflow:visible;
+  fill:none;stroke:var(--brand);stroke-width:4;stroke-linecap:round;vector-effect:non-scaling-stroke;
 }
 .intake-lead{
   margin:18px 0 0;max-width:44ch;color:var(--paper-muted);
