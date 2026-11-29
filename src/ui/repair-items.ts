@@ -6,6 +6,7 @@
 // stanja -> testabilno; app.ts ga samo poziva i mountira rezultat (uz paywall gating).
 
 import type { RepairableItem } from './repair-panel';
+import { fontParams, sizeParams, withAnalysisAccepted } from './repair-accepted-values';
 import type { ElementCaptionFormDefinition, BibliographyFormDefinition, CitationBibliographySyncFormDefinition, LegalFootnoteRepairFormDefinition, FinalDocumentInspectorFormDefinition, TableFigureRescueFormDefinition, SectionSurgeryFormDefinition, CroatianTypographyFormDefinition, ConsistencyFormDefinition, RequiredSectionsFormDefinition, CrossFileSubmissionFormDefinition } from './repair-panel';
 import type { RuleEntry } from '../profiles/profile-schema';
 import type { Issue } from '../scoring/checks';
@@ -58,11 +59,13 @@ const A_SERIES: Record<string, [number, number]> = {
 export function paramsForCheck(checkId: string, profile: any): Record<string, unknown> | null {
   switch (checkId) {
     case 'margins':
-      return profile?.margins ? { ...profile.margins } : null;
+      // `marginsMinimum` (izvor kaze "NAJMANJE X cm") putuje uz margine, inace bi popravak sire
+      // rubove koje analiza prihvaca spustio na najmanju vrijednost.
+      return profile?.margins ? { ...profile.margins, ...(profile.marginsMinimum === true ? { minimum: true } : {}) } : null;
     case 'font':
-      return profile?.font?.[0] ? { fontName: profile.font[0] } : null;
+      return profile?.font?.[0] ? fontParams(profile.font) : null;
     case 'font-size':
-      return profile?.size?.[0] != null ? { fontSizePt: profile.size[0] } : null;
+      return profile?.size?.[0] != null ? sizeParams(profile.size) : null;
     case 'line-spacing':
       return profile?.spacing != null ? { multiplier: profile.spacing } : null;
     case 'justify':
@@ -93,16 +96,16 @@ function paramsFromValue(checkId: string, value: unknown): Record<string, unknow
     case 'margins':
       return value && typeof value === 'object' ? { ...(value as Record<string, unknown>) } : null;
     case 'font':
-      return Array.isArray(value) && value[0] ? { fontName: value[0] } : null;
+      return Array.isArray(value) && value[0] ? fontParams(value) : null;
     case 'font-size':
-      return Array.isArray(value) && value[0] != null ? { fontSizePt: value[0] } : null;
+      return Array.isArray(value) && value[0] != null ? sizeParams(value) : null;
     case 'line-spacing':
       return typeof value === 'number' ? { multiplier: value } : null;
     case 'footnote-size': {
       // Vrijednost dolazi u DVA oblika: `[10]` na 46 tvrdnji i goli `10` na njih 9. Oba su valjana
       // zapisa iste odredbe, pa se oba prihvacaju umjesto da se jedan tiho ignorira.
       const n = Array.isArray(value) ? value[0] : value;
-      return typeof n === 'number' && n > 0 ? { fontSizePt: n } : null;
+      return typeof n === 'number' && n > 0 ? { ...sizeParams(Array.isArray(value) ? value : [value]), fontSizePt: n } : null;
     }
     case 'justify':
       return value === true ? { val: 'both' } : value === false ? { val: 'left' } : null;
@@ -186,7 +189,7 @@ export function buildRepairableItems(
     if (isRecommended) {
       // Vrijednost dolazi IZ ZAPISA (pecena projekcija nosi e.value), ne iz `profile`:
       // effectiveRules iz ruleEntries nije zivo wiran u definition.rules (vidi paramsFromValue).
-      const params = paramsFromValue(e.checkId, e.value);
+      const params = withAnalysisAccepted(e.checkId, paramsFromValue(e.checkId, e.value), profile);
       if (!params) continue;
       out.push({
         ruleId: e.ruleId,
@@ -206,7 +209,7 @@ export function buildRepairableItems(
     // Prvo pokusaj vlastitu (verificiranu) vrijednost pravila - Option A izvor istine; legacy
     // profile.rules mirror je fallback SAMO za checkId-jeve koje paramsFromValue ne pokriva.
     // Prije ovoga bi neodrzan mirror tiho preskocio vec verificirano, autoFixable pravilo.
-    const params = paramsFromValue(e.checkId, e.value) ?? paramsForCheck(e.checkId, profile);
+    const params = withAnalysisAccepted(e.checkId, paramsFromValue(e.checkId, e.value), profile) ?? paramsForCheck(e.checkId, profile);
     if (!params) continue; // ni pravilo ni profil nemaju ciljanu vrijednost -> ne nudi popravak
     const violated = isViolated(e.checkId, checks);
     if (!violated && !opts?.includeNonViolated) continue; // A: samo prekrseno
@@ -1382,9 +1385,14 @@ export function headingCaseRepairableItem(checks: AnalyzedCheck[], profile: any)
  */
 export function footnoteTypographyRepairableItem(checks: AnalyzedCheck[], profile: any): RepairableItem[] {
   const fonts: unknown = profile?.footnoteFont;
-  const size = Number(profile?.footnoteSize);
+  // `footnoteSize` je popis (`[10]`) ili goli broj. `Number([10, 12])` je NaN, pa bi pravilo s vise
+  // velicina tiho izgubilo velicinu; zato se citaju svi clanovi, a prvi ostaje zamjena kad se zatecena
+  // velicina fusnota ne da izmjeriti (vidi sizeParams).
+  const sizes = (Array.isArray(profile?.footnoteSize) ? profile.footnoteSize : [profile?.footnoteSize])
+    .map((v: unknown) => Number(v))
+    .filter((v: number) => Number.isFinite(v) && v > 0);
   const fontName = Array.isArray(fonts) && typeof fonts[0] === 'string' ? String(fonts[0]) : undefined;
-  const fontSizePt = Number.isFinite(size) && size > 0 ? size : undefined;
+  const fontSizePt: number | undefined = sizes[0];
   /**
    * PROROD FUSNOTA je cetvrta grana iste provjere, i do 2026-09-01 se nije slao nikome.
    *
@@ -1401,6 +1409,7 @@ export function footnoteTypographyRepairableItem(checks: AnalyzedCheck[], profil
   const params: Record<string, unknown> = {};
   if (fontName !== undefined) params.fontName = fontName;
   if (fontSizePt !== undefined) params.fontSizePt = fontSizePt;
+  if (sizes.length > 1) params.fontSizeAllowedPt = sizes;
   if (lineSpacing !== undefined) params.lineSpacing = lineSpacing;
   if (profile?.footnoteJustify === true) params.alignJustify = true;
   // Bez `deep` popravak samo patcha stil `FootnoteText`, a izravni `w:rFonts`/`w:sz` u runovima

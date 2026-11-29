@@ -17,6 +17,14 @@
  * klijentovu ignorira; kad zapisa nema (univerzalna higijena bez profila, npr. prazni odlomci ili
  * hrvatska tipografija), ostaje dosadasnji sanirani put, ali se to izricito oznaci u odgovoru.
  *
+ * OPSEG NIJE VRIJEDNOST (2026-11-29): `deep` ne bira font ni prored, nego hoce li se profilna
+ * vrijednost primijeniti i na izravno (rucno) oblikovanje u odlomcima, a ne samo na stil. Zamjena
+ * klijentovih parametara pecenima brisala je i tu zastavicu, pa serverski popravak u 342 od 449
+ * sintetskih slucajeva nije primao font, velicinu, prored ni poravnanje. Zato se iz zahtjeva cita
+ * TOCNO jedna booleova opcija (`deep === true`), samo za fixere koji je razumiju; vrijednosti i
+ * dalje dolaze iskljucivo iz profila. Server je NE ukljucuje sam: korisnik je u sucelju moze
+ * iskljuciti (RE-35: serverski put je jednom prisilno ukljucivao deep bez ijedne rijeci u copyju).
+ *
  * Bez tezih ovisnosti (samo JSON), da se moze uvesti i u Deno Edge funkciju.
  */
 import authorityRaw from '../../data/generated/repair-params-by-profile.json' with { type: 'json' };
@@ -33,6 +41,19 @@ export interface AuthoritativeParams {
 export type ParamAuthorityMap = Record<string, Record<string, AuthoritativeParams>>;
 
 export const PARAM_AUTHORITY = authorityRaw as unknown as ParamAuthorityMap;
+
+/**
+ * Fixeri kojima `params.deep` siri OPSEG primjene na izravno oblikovanje. Mora biti jednak
+ * `DEEP_CAPABLE` iz `default-selection.ts` (gard u tests/repair-server-deep.test.ts); ovdje je
+ * zasebna kopija jer `default-selection.ts` uvozi bez `.ts` nastavka, pa ga Deno ne bi ucitao.
+ */
+export const DEEP_SCOPE_FIXERS: ReadonlySet<string> = new Set([
+  'font-fixer',
+  'line-spacing-fixer',
+  'alignment-fixer',
+  'paragraph-spacing-fixer',
+  'footnote-spacing-fixer',
+]);
 
 /** Odakle je stvarno dosla vrijednost primijenjenog popravka. */
 export type ParamSource = 'profile' | 'client';
@@ -59,7 +80,11 @@ export function resolveParams(
   if (!entry || entry.f !== fixerId) return { params: clientParams, source: 'client' };
   // Klijentovi parametri se NE spajaju preko profilnih: spajanje bi vratilo upravo rupu koju ovo
   // zatvara (klijent bi dopisao kljuc koji profil ne propisuje).
-  return { params: { ...entry.p }, source: 'profile' };
+  const params: Record<string, unknown> = { ...entry.p };
+  // Jedina iznimka je opseg: stroga istina (ne 'true' ni 1), samo za fixer koji je cita, i nikad
+  // preko pecenog `deep` (footnote-typography ga nosi sam, klijent ga ne moze ni ukloniti).
+  if (clientParams.deep === true && DEEP_SCOPE_FIXERS.has(fixerId) && !('deep' in params)) params.deep = true;
+  return { params, source: 'profile' };
 }
 
 /** Ima li ovaj profil ijedno pravilo s pecenom vrijednoscu (za dijagnostiku i testove). */

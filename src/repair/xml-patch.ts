@@ -21,6 +21,9 @@
 // pa je rizik realno ogranicen na rucno/adversarijalno sastavljen docx, ne na prave studentske
 // radove. Puno rjesenje (kontekst navodnika kroz cijelu datoteku) je izvan opsega Faze 2.
 
+import { resolveTarget } from './target-constraint.ts';
+import { readRunProperty } from './run-level.ts';
+
 export interface PatchResult {
   xml: string;
   applied: boolean;
@@ -101,13 +104,31 @@ function escapeXmlAttr(s: string): string {
 export function patchMargins(
   documentXml: string,
   marginsTwips: Partial<Record<'top' | 'right' | 'bottom' | 'left', number>>,
+  opts: { minimum?: boolean } = {},
 ): PatchResult {
   const attrUpdates: Record<string, string> = {};
   if (marginsTwips.top !== undefined) attrUpdates['w:top'] = String(marginsTwips.top);
   if (marginsTwips.right !== undefined) attrUpdates['w:right'] = String(marginsTwips.right);
   if (marginsTwips.bottom !== undefined) attrUpdates['w:bottom'] = String(marginsTwips.bottom);
   if (marginsTwips.left !== undefined) attrUpdates['w:left'] = String(marginsTwips.left);
-  return patchTagAttributes(documentXml, /<w:pgMar\b[^>]*\/?>/, attrUpdates);
+  if (!opts.minimum) return patchTagAttributes(documentXml, /<w:pgMar\b[^>]*\/?>/, attrUpdates);
+  /**
+   * Propis "NAJMANJE X cm" (`marginsMinimum`): svaka strana SVAKE sekcije dize se samo ako je ispod
+   * najmanje vrijednosti. Do 2026-11-29 su se propisane margine upisivale kao tocne, pa je lijeva
+   * margina od 3,5 cm (prihvacena u analizi) spustana na 2,5, a polozena ili naslovna sekcija sa
+   * sirim rubovima gubila ih je.
+   */
+  return patchTagAttributes(documentXml, /<w:pgMar\b[^>]*\/?>/, (tag) => {
+    const updates: Record<string, string> = {};
+    for (const [attr, value] of Object.entries(attrUpdates)) {
+      const current = new RegExp(`${escapeRegex(attr)}="(-?\\d+)"`).exec(tag)?.[1];
+      // Nepoznata ili nebrojcana zatecena vrijednost: isti ishod kao tocno pravilo (upisi najmanju).
+      if (current === undefined || resolveTarget(Number(current), { kind: 'min', value: Number(value) }) !== null) {
+        updates[attr] = value;
+      }
+    }
+    return Object.keys(updates).length ? updates : null;
+  });
 }
 
 // Tolerancija za prepoznavanje "ista stranica, druga orijentacija" (~0,7 cm u twipsima). Namjerno
@@ -691,6 +712,34 @@ export function resolveBodyParagraphStyleId(documentXml: string, stylesXml: stri
     }
   }
   return best && bestWeight / total >= BODY_STYLE_MIN_SHARE ? best : null;
+}
+
+/**
+ * Vrijednost svojstva runa (velicina u half-pointima ili latinicni font) koju stil `styleId` STVARNO
+ * daje tekstu: vlastiti `w:rPr` stila, zatim lanac `w:basedOn`, zatim `docDefaults`. `null` kad
+ * nigdje nije zapisano (tada vrijednost nije poznata i popravak ne smije pretpostaviti da je ispravna).
+ *
+ * Koristi je popravak da vrijednost koju pravilo vec prihvaca ne dira (vidi `target-constraint.ts`).
+ */
+export function styleRunProperty(stylesXml: string, styleId: string, property: 'size' | 'font'): string | null {
+  const defaultId = resolveDefaultParagraphStyleId(stylesXml);
+  const seen = new Set<string>();
+  let id: string | null = styleId;
+  // Lanac je u praksi kratak; ogranicenje stiti od ciklusa `basedOn` u pokvarenom dokumentu.
+  while (id && !seen.has(id) && seen.size < 16) {
+    seen.add(id);
+    const style = findStyleBlock(stylesXml, id) ?? (id === defaultId ? findStyleByIdOrName(stylesXml, id, DEFAULT_PARAGRAPH_NAME_RE) : null);
+    if (!style) break;
+    // rPr paragraph-marka ugnjezden u pPr nije svojstvo teksta stila.
+    const own = maskElement(style.block, 'w:pPr');
+    const rPr = /<w:rPr\b[^>]*>[\s\S]*?<\/w:rPr>/.exec(own)?.[0];
+    const value = rPr ? readRunProperty(rPr, property) : null;
+    if (value !== null) return value;
+    id = /<w:basedOn\b[^>]*w:val="([^"]*)"/.exec(own)?.[1] ?? null;
+  }
+  const docDefaults = /<w:docDefaults>[\s\S]*?<\/w:docDefaults>/.exec(stylesXml)?.[0];
+  const rPrDefault = docDefaults ? /<w:rPrDefault\b[^>]*>[\s\S]*?<\/w:rPrDefault>/.exec(docDefaults)?.[0] : undefined;
+  return rPrDefault ? readRunProperty(rPrDefault, property) : null;
 }
 
 export function patchDefaultSpacing(
