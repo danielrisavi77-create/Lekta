@@ -62,6 +62,59 @@ const STAGE_LABELS: Record<string, string> = {
   submission: 'predajni paket',
 };
 
+/**
+ * KAMO VODI PRIJAVA S OVE RUTE (A-01, revizija 2026-11-29).
+ *
+ * Tok prijave (OTP modal) zivi u analizatoru na `/rad/`, a ova ruta ga namjerno ne uvozi (vidi
+ * `main.ts`). Do A-01 je poveznica vodila na `/`, gdje prijave nema, pa je student sa spremljenim
+ * popravcima ostajao bez puta do racuna. `/rad/` nosi gumb Prijava u traci i bez ucitanog dokumenta.
+ */
+export const SIGN_IN_HREF = '/rad/';
+
+export interface SignInPrompt {
+  text: string;
+  href: string;
+  label: string;
+}
+
+export function signInPrompt(kind: 'signed-out' | 'expired'): SignInPrompt {
+  return {
+    // Istekla prijava NE spominje gumb "Prijava": analizator tada u traci pokazuje "Odjava", jer
+    // sesiju s e-mailom smatra aktivnom i kad je pristupni token istekao.
+    text: kind === 'expired'
+      ? 'Prijava je istekla. Prijavi se ponovno na stranici Provjera rada; dokument ne treba učitati.'
+      : 'Nisi prijavljen. Prijava je na stranici Provjera rada, gumb Prijava u gornjoj traci; dokument ne treba učitati.',
+    href: SIGN_IN_HREF,
+    label: 'Otvori Provjeru rada',
+  };
+}
+
+const SAT_MS = 3_600_000;
+
+/** Hrvatski oblik imenice uz broj sati: 1 sat, 2 sata, 5 sati, 21 sat. */
+function satiRijecju(n: number): string {
+  const d = n % 10;
+  const s = n % 100;
+  if (d === 1 && s !== 11) return 'sat';
+  if (d >= 2 && d <= 4 && (s < 12 || s > 14)) return 'sata';
+  return 'sati';
+}
+
+/**
+ * OPIS LOKALNE POHRANE (A-18). Rok se IZVODI iz `LOCAL_DOCUMENT_TTL_MS`, ne pise rucno: brojka u
+ * HTML-u bez veze s konstantom razisla bi se tiho cim se rok promijeni. Rok koji nije cijeli broj
+ * sati opisuje se bez broja, umjesto da se zaokruzi u tvrdnju koja ne stoji.
+ *
+ * Iznimka slanja je tu jer analiza jest lokalna, ali automatski popravak (i ostale usluge uz
+ * izricitu privolu) dokument salje; recenica "ne salju se nikamo" bez nje ne bi bila tocna.
+ */
+export function localRetentionText(ttlMs: number): string {
+  const sati = ttlMs / SAT_MS;
+  const rok = Number.isInteger(sati) && sati > 0 ? `najdulje ${sati} ${satiRijecju(sati)}` : 'do isteka lokalnog roka';
+  return `Dokumenti koje si otvorio ostaju u pregledniku, na ovom uređaju, ${rok}. `
+    + 'Ne šalju se nikamo, osim kad izričito pokreneš uslugu koja to traži, poput automatskog popravka.';
+}
+
 /** Rok se izrazava u punim satima; minute ovdje nikoga ne zanimaju, a lazna preciznost smeta. */
 export function expiryLabel(expiresAt: number, now: number): string {
   const ms = expiresAt - now;

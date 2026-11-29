@@ -2,6 +2,9 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { Window } from 'happy-dom';
+import { LOCAL_DOCUMENT_TTL_MS } from '../src/session/local-document-session';
+import { localRetentionText } from '../src/routes/my-work/view-model';
 
 /**
  * RUTA `/moji-radovi/`: osobni prostor (lokalni rad + popravci na racunu).
@@ -104,5 +107,24 @@ describe('ruta /moji-radovi/', () => {
     for (const token of new Set(Array.from(pravila.matchAll(/var\((--[a-z0-9-]+)\)/g), (m) => m[1]))) {
       expect(definirani.has(token), `token ${token} nije definiran`).toBe(true);
     }
+  });
+});
+
+describe('ruta /moji-radovi/: staticni tekst i trajno skriveni gumbi (A-01, A-18)', () => {
+  const stranica = (): Document => {
+    const win = new Window();
+    win.document.write(STRANICA);
+    return win.document as unknown as Document;
+  };
+
+  it('NEMA trajno skrivenog gumba prijave: [data-auth-entry] veze samo analizator, koji ruta ne uvozi', () => {
+    // Do A-01 je gumb stajao u traci s klasom `hidden` i nitko ga nije otkrivao, pa je bio mrtav.
+    expect(stranica().querySelector('[data-auth-entry]')).toBeNull();
+  });
+
+  it('staticni opis pohrane je JEDNAK onome sto ruta izvodi iz LOCAL_DOCUMENT_TTL_MS', () => {
+    // Prikaz bez JavaScripta ne smije tvrditi drugi rok od onoga koji pohrana provodi.
+    const tekst = stranica().getElementById('localRetention')?.textContent ?? '';
+    expect(tekst).toBe(localRetentionText(LOCAL_DOCUMENT_TTL_MS));
   });
 });
