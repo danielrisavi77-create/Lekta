@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { hideSessionExpired, showSessionExpired, SESSION_EXPIRED_MESSAGE } from '../src/ui/rad-entry';
+import { expire, hideSessionExpired, showSessionExpired, SESSION_EXPIRED_MESSAGE } from '../src/ui/rad-entry';
 
 const ROOT = resolve(__dirname, '..');
 const RAD = readFileSync(resolve(ROOT, 'rad', 'index.html'), 'utf8');
@@ -41,6 +41,24 @@ describe('/rad/: istekla prijava', () => {
 
     hideSessionExpired(document);
     expect(document.querySelector('#sessionExpired')!.classList.contains('hidden')).toBe(true);
+  });
+
+  it('expire: traka je vidljiva, prijava se odmah otvara, a nakon prijave nastavlja radnju i skriva traku', () => {
+    mount();
+    let after: (() => void) | undefined;
+    const openAuth = vi.fn((cb?: () => void) => { after = cb; });
+    const retry = vi.fn();
+    expire(openAuth, retry);
+    expect(document.querySelector('#sessionExpired')!.classList.contains('hidden')).toBe(false);
+    expect(openAuth).toHaveBeenCalledTimes(1);
+    expect(retry).not.toHaveBeenCalled();
+    after?.();
+    expect(retry).toHaveBeenCalledTimes(1);
+    expect(document.querySelector('#sessionExpired')!.classList.contains('hidden')).toBe(true);
+    // zatvorena prijava: gumb na traci je povratni put
+    expire(openAuth, retry);
+    (document.querySelector('#sessionExpiredBtn') as HTMLButtonElement).click();
+    expect(openAuth).toHaveBeenCalledTimes(3);
   });
 
   it('bez trake na stranici vraca false (pozivatelj otvara obicnu prijavu)', () => {

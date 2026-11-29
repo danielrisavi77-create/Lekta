@@ -22,8 +22,9 @@ export function hideSessionExpired(doc: Document): void {
   doc.querySelector<HTMLElement>('#sessionExpired')?.classList.add('hidden');
 }
 
-/** 401 s poziva: traka s porukom umjesto golog modala; bez trake (npr. na \`/\`) pada na obicnu prijavu. */
+/** 401 s poziva: traka s porukom uz odmah otvorenu prijavu (gumb je povratni put ako je korisnik zatvori). */
 export function expire(openAuth: (after?: () => void) => void, retry?: () => void): void {
   const resume = (): void => openAuth(() => { hideSessionExpired(document); retry?.(); });
-  if (!showSessionExpired(document, resume)) openAuth(retry);
+  showSessionExpired(document, resume);
+  resume();
 }
