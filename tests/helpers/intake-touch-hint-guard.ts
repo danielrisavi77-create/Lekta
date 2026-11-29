@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
-import { resolve } from 'node:path';
+import { dirname, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { chromium } from '@playwright/test';
 
 /**
@@ -8,7 +9,7 @@ import { chromium } from '@playwright/test';
  * Vraca popis problema; prazan je cisto. Kontekst s dodirom (`hasTouch` + `isMobile`) daje
  * `(pointer: coarse)`, obican kontekst `(pointer: fine)`.
  */
-const ROOT = resolve(__dirname, '..', '..');
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 
 export const ULAZ_CSS = (): string => readFileSync(resolve(ROOT, 'src/routes/intake/intake.css'), 'utf8').replace(/\r/g, '');
 
