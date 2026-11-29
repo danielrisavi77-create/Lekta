@@ -7,7 +7,7 @@
  * popis problema koji mutant izaziva.
  */
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { foreignFootnoteProblems, type ForeignFootnoteDeps } from './helpers/footnote-foreign-style';
+import { foreignFootnoteProblems, foreignRunEdgeProblems, type ForeignFootnoteDeps } from './helpers/footnote-foreign-style';
 
 async function realDeps(): Promise<ForeignFootnoteDeps> {
   const { applyFixers } = await import('../src/repair/apply-fixers');
@@ -19,6 +19,7 @@ async function realDeps(): Promise<ForeignFootnoteDeps> {
 
 afterEach(() => {
   vi.doUnmock('../src/repair/xml-patch');
+  vi.doUnmock('../src/repair/footnote-run');
   vi.resetModules();
 });
 
@@ -67,4 +68,35 @@ describe('mutacije: popravak fusnota u stranom stilu', () => {
       'BodyText 12 pt pod 10 ili 11: velicina ocekivano 11, dobiveno 12',
     ]);
   }, 180_000);
+
+  it('MUTANT "doslovni font bez teme": w:ascii se cita i kad w:asciiTheme ima prednost', async () => {
+    vi.resetModules();
+    // Stvaran kvar koji imitira: readRunProperty vraca doslovni w:ascii, pa je run s temom izgledao
+    // kao vec Times New Roman i ostajao Calibri u Wordu (Codex, PR #405).
+    vi.doMock('../src/repair/footnote-run', async (importOriginal) => {
+      const orig = await importOriginal<typeof import('../src/repair/footnote-run')>();
+      const { readRunProperty } = await import('../src/repair/run-level');
+      return { ...orig, displayedLatinFont: (xml: string) => readRunProperty(xml, 'font') };
+    });
+    const { patchForeignStyledFootnotes } = await import('../src/repair/xml-patch');
+    const tnrThemed = '<w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:asciiTheme="minorHAnsi" w:hAnsiTheme="minorHAnsi"/></w:rPr><w:t>Fusnota</w:t></w:r>';
+    expect(foreignRunEdgeProblems(patchForeignStyledFootnotes)).toEqual([
+      `tema na runu uz doslovni Times New Roman: ocekivano <w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/></w:rPr><w:t>Fusnota</w:t></w:r>, dobiveno ${tnrThemed}`,
+      'tema naslijedjena iz stila BodyText: ocekivano <w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/></w:rPr><w:t>Fusnota</w:t></w:r>, dobiveno <w:r><w:t>Fusnota</w:t></w:r>',
+    ]);
+  });
+
+  it('MUTANT "samozatvoreni run kao pocetak": regex runa prihvaca <w:r .../>', async () => {
+    vi.resetModules();
+    // Stvaran kvar koji imitira: /<w:r(?:\s[^>]*)?>/ prihvaca i <w:r w:rsidR="..."/>, pa se novi
+    // w:rPr umetao izravno pod w:p (Codex, PR #405).
+    vi.doMock('../src/repair/footnote-run', async (importOriginal) => {
+      const orig = await importOriginal<typeof import('../src/repair/footnote-run')>();
+      return { ...orig, footnoteRunPattern: () => /<w:r(?:\s[^>]*)?>[\s\S]*?<\/w:r>/g };
+    });
+    const { patchForeignStyledFootnotes } = await import('../src/repair/xml-patch');
+    expect(foreignRunEdgeProblems(patchForeignStyledFootnotes)).toEqual([
+      'samozatvoreni run ispred tekstnog: ocekivano <w:r w:rsidR="00112233"/><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Fusnota</w:t></w:r>, dobiveno <w:r w:rsidR="00112233"/><w:rPr><w:sz w:val="20"/></w:rPr><w:r><w:t>Fusnota</w:t></w:r>',
+    ]);
+  });
 });

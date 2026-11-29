@@ -23,6 +23,7 @@
 
 import { resolveTarget } from './target-constraint.ts';
 import { readRunProperty } from './run-level.ts';
+import { displayedLatinFont, footnoteRunPattern } from './footnote-run.ts';
 
 export interface PatchResult {
   xml: string;
@@ -744,15 +745,20 @@ function walkStyleChain(stylesXml: string, styleId: string, maskTag: string, rea
  * Koristi je popravak da vrijednost koju pravilo vec prihvaca ne dira (vidi `target-constraint.ts`).
  */
 export function styleRunProperty(stylesXml: string, styleId: string, property: 'size' | 'font'): string | null {
+  return styleRunValue(stylesXml, styleId, (rPr) => readRunProperty(rPr, property));
+}
+
+/** Kao `styleRunProperty`, ali s vlastitim citacem `w:rPr` bloka (npr. font uz prednost teme). */
+function styleRunValue(stylesXml: string, styleId: string, read: (rPr: string) => string | null): string | null {
   // rPr paragraph-marka ugnjezden u pPr nije svojstvo teksta stila, pa se pPr maskira.
   const fromChain = walkStyleChain(stylesXml, styleId, 'w:pPr', (own) => {
     const rPr = /<w:rPr\b[^>]*>[\s\S]*?<\/w:rPr>/.exec(own)?.[0];
-    return rPr ? readRunProperty(rPr, property) : null;
+    return rPr ? read(rPr) : null;
   });
   if (fromChain !== null) return fromChain;
   const docDefaults = /<w:docDefaults>[\s\S]*?<\/w:docDefaults>/.exec(stylesXml)?.[0];
   const rPrDefault = docDefaults ? /<w:rPrDefault\b[^>]*>[\s\S]*?<\/w:rPrDefault>/.exec(docDefaults)?.[0] : undefined;
-  return rPrDefault ? readRunProperty(rPrDefault, property) : null;
+  return rPrDefault ? read(rPrDefault) : null;
 }
 
 export function patchDefaultSpacing(
@@ -1488,7 +1494,6 @@ export function patchFootnoteTypography(
 
 const SEPARATOR_FOOTNOTE_RE = /\bw:type="(?:separator|continuationSeparator|continuationNotice)"/;
 const NOTE_PARAGRAPH_RE = /<w:p(?:\s[^>]*[^/>])?>[\s\S]*?<\/w:p>/g;
-const NOTE_RUN_RE = /<w:r(?:\s[^>]*)?>[\s\S]*?<\/w:r>/g;
 
 interface NoteParagraph {
   start: number;
@@ -1538,7 +1543,7 @@ export function dominantFootnoteRunProperty(
   };
   const weights = new Map<string | null, number>();
   for (const p of footnoteContentParagraphs(footnotesXml)) {
-    for (const run of p.xml.matchAll(NOTE_RUN_RE)) {
+    for (const run of p.xml.matchAll(footnoteRunPattern())) {
       const weight = noteRunTextWeight(run[0]);
       if (!weight) continue;
       const value = readRunProperty(run[0], property) ?? fromStyle(p.styleId ?? 'FootnoteText');
@@ -1649,11 +1654,12 @@ export function patchForeignStyledFootnotes(
 
     let runs = 0;
     if (target.fontName !== undefined || target.sizeHalfPoints !== undefined) {
-      const styleFont = styleRunProperty(stylesXml, styleId, 'font');
+      const styleFont = styleRunValue(stylesXml, styleId, displayedLatinFont);
       const styleSize = styleRunProperty(stylesXml, styleId, 'size');
-      xml = xml.replace(NOTE_RUN_RE, (run) => {
+      xml = xml.replace(footnoteRunPattern(), (run) => {
         if (/<w:rStyle\b/.test(run) || !noteRunTextWeight(run)) return run;
-        const font = readRunProperty(run, 'font') ?? styleFont;
+        // Tema (na runu ili naslijedjena) pobjeduje doslovno ime, pa "isti font" uz temu nije isti.
+        const font = displayedLatinFont(run) ?? styleFont;
         const size = readRunProperty(run, 'size') ?? styleSize;
         const fixFont = target.fontName !== undefined && (font === null || lower(font) !== lower(target.fontName));
         const fixSize = target.sizeHalfPoints !== undefined && size !== String(target.sizeHalfPoints);

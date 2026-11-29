@@ -190,3 +190,68 @@ export async function foreignFootnoteProblems(deps: ForeignFootnoteDeps): Promis
   for (const s of SYNTHETIC_SCENARIOS) await syntheticProblems(s, deps, problems);
   return problems;
 }
+
+
+// === Rubni runovi (Codex, PR #405) ===
+//
+// Izravno nad `patchForeignStyledFootnotes`, bez analize: (1) tema na runu ili u stilu pobjeduje
+// doslovno ime, pa "vec Times New Roman" uz `w:asciiTheme` nije ispravno; (2) samozatvoreni
+// `<w:r .../>` ne smije progutati sljedeci run (novi `w:rPr` bi zavrsio pod `w:p`).
+
+type ForeignPatch = (
+  footnotesXml: string,
+  stylesXml: string,
+  target: { fontName?: string; sizeHalfPoints?: number },
+) => { xml: string; applied: boolean };
+
+const EDGE_STYLE_PLAIN = `<w:styles ${W_NS}><w:style w:type="paragraph" w:styleId="BodyText"><w:name w:val="Body Text"/>` +
+  '<w:rPr><w:sz w:val="24"/></w:rPr></w:style></w:styles>';
+const EDGE_STYLE_THEMED = `<w:styles ${W_NS}><w:style w:type="paragraph" w:styleId="BodyText"><w:name w:val="Body Text"/>` +
+  '<w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:asciiTheme="minorHAnsi" w:hAnsiTheme="minorHAnsi"/></w:rPr></w:style></w:styles>';
+const edgeNotes = (body: string) =>
+  `<w:footnotes ${W_NS}><w:footnote w:id="1"><w:p><w:pPr><w:pStyle w:val="BodyText"/></w:pPr>${body}</w:p></w:footnote></w:footnotes>`;
+
+interface EdgeCase {
+  name: string;
+  footnotesXml: string;
+  stylesXml: string;
+  target: { fontName?: string; sizeHalfPoints?: number };
+  /** Tocan ocekivani sadrzaj odlomka nakon popravka. */
+  expectedBody: string;
+}
+
+const TNR = '<w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>';
+export const EDGE_CASES: EdgeCase[] = [
+  {
+    name: 'tema na runu uz doslovni Times New Roman',
+    footnotesXml: edgeNotes('<w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:asciiTheme="minorHAnsi" w:hAnsiTheme="minorHAnsi"/></w:rPr><w:t>Fusnota</w:t></w:r>'),
+    stylesXml: EDGE_STYLE_PLAIN,
+    target: { fontName: 'Times New Roman' },
+    expectedBody: `<w:r><w:rPr>${TNR}</w:rPr><w:t>Fusnota</w:t></w:r>`,
+  },
+  {
+    name: 'tema naslijedjena iz stila BodyText',
+    footnotesXml: edgeNotes('<w:r><w:t>Fusnota</w:t></w:r>'),
+    stylesXml: EDGE_STYLE_THEMED,
+    target: { fontName: 'Times New Roman' },
+    expectedBody: `<w:r><w:rPr>${TNR}</w:rPr><w:t>Fusnota</w:t></w:r>`,
+  },
+  {
+    name: 'samozatvoreni run ispred tekstnog',
+    footnotesXml: edgeNotes('<w:r w:rsidR="00112233"/><w:r><w:t>Fusnota</w:t></w:r>'),
+    stylesXml: EDGE_STYLE_PLAIN,
+    target: { sizeHalfPoints: 20 },
+    expectedBody: '<w:r w:rsidR="00112233"/><w:r><w:rPr><w:sz w:val="20"/></w:rPr><w:t>Fusnota</w:t></w:r>',
+  },
+];
+
+export function foreignRunEdgeProblems(patch: ForeignPatch): string[] {
+  const problems: string[] = [];
+  for (const c of EDGE_CASES) {
+    const first = patch(c.footnotesXml, c.stylesXml, c.target);
+    const body = /<w:pPr>[\s\S]*?<\/w:pPr>([\s\S]*)<\/w:p>/.exec(first.xml)?.[1] ?? '';
+    if (body !== c.expectedBody) problems.push(`${c.name}: ocekivano ${c.expectedBody}, dobiveno ${body}`);
+    if (patch(first.xml, c.stylesXml, c.target).applied) problems.push(`${c.name}: drugi prolaz nije no-op`);
+  }
+  return problems;
+}
