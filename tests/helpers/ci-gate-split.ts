@@ -51,5 +51,24 @@ export function findGateSplitProblems(pkgScripts: Record<string, string>, checkY
     const gateRun = (gate.steps ?? []).map((s) => s.run ?? '').join('\n');
     if (!/test "\$SHARD_RESULT" = "success"/.test(gateRun)) problems.push('vitest-gate ne trazi rezultat success');
   }
+
+  // UX Playwright (2026-11-29): isti obrazac shard + agregat; obvezna provjera je `ux-gate`.
+  const uxShard = jobs['ux-shard'];
+  const uxShards = uxShard?.strategy?.matrix?.shard ?? [];
+  if (uxShards.length < 2) problems.push('ux-shard nema vise shardova');
+  const uxRun = (uxShard?.steps ?? []).map((s) => s.run ?? '').join('\n');
+  if (!uxRun.includes(`npm run test:ux -- --shard=\${{ matrix.shard }}/${uxShards.length}`)) {
+    problems.push('ux-shard: nazivnik --shard=i/N ne odgovara broju shardova u matrici');
+  }
+  if (uxShard?.if) problems.push('ux-shard ima if uvjet (mora raditi i na push i na merge_group)');
+  const uxGate = jobs['ux-gate'];
+  if (!uxGate) problems.push('nema ux-gate agregata');
+  else {
+    if (uxGate.if !== 'always()') problems.push('ux-gate nema if: always() (preskocen shard bi prosao)');
+    const needs = Array.isArray(uxGate.needs) ? uxGate.needs : [uxGate.needs];
+    if (!needs.includes('ux-shard')) problems.push('ux-gate ne ovisi o ux-shard');
+    const gateRun = (uxGate.steps ?? []).map((s) => s.run ?? '').join('\n');
+    if (!/test "\$SHARD_RESULT" = "success"/.test(gateRun)) problems.push('ux-gate ne trazi rezultat success');
+  }
   return problems;
 }
