@@ -235,6 +235,25 @@ jobs:
       - name: UX viewport gate shard ${{ matrix.shard }}/4
         run: npm run test:ux -- --shard=${{ matrix.shard }}/4
 
+  # Closed-loop repair matrica (`npm run test:slow`, ~3,4 min). Do 2026-11-29 je zivjela u
+  # repair-slow.yml, izvan obveznih provjera, a ista 189 s datoteka (tests/repair-closed-loop.test.ts)
+  # vrtjela se jos jednom u vitest shardu 1 na obje Node verzije, jer je vitest.config.ts nije
+  # iskljucivao. Sada se vrti TOCNO jednom i obvezna je kroz agregat `check` ispod.
+  closed-loop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Ovisnosti (kesirano)
+        uses: ./.github/actions/setup-deps
+        with:
+          node-version: 24
+
+      - name: Closed-loop repair matrica
+        run: npm run test:slow
+
   # Jedina obvezna UX provjera; isti obrazac kao vitest-gate: preskocen, otkazan ili pao shard ne prolazi.
   ux-gate:
     if: always()
@@ -248,3 +267,30 @@ jobs:
         run: |
           echo "ux-shard: $SHARD_RESULT"
           test "$SHARD_RESULT" = "success"
+
+  # Obvezni kontekst `check` (2026-11-29). Do sada ga je davao foundation-check.yml, koji je na
+  # svakom PR-u vrtio PUNI `npm run check` na Node 22 (~9,5 min, najdulji obvezni put), iako isti
+  # posao (oxlint, tsc, edge, vitest, vite build) vec rade build-gate (20, 24) i vitest shardovi.
+  # Sada je agregat: prolazi SAMO kad je svaki posao ispod `success`; preskocen, otkazan ili pao
+  # posao ga obara (isti obrazac kao vitest-gate i ux-gate). Ime ostaje `check` jer ga traze
+  # postavke repozitorija.
+  check:
+    if: always()
+    needs: [build-gate, dist-gate, vitest-gate, ux-gate, closed-loop]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Svi poslovi gatea uspjesni
+        env:
+          BUILD_GATE: ${{ needs.build-gate.result }}
+          DIST_GATE: ${{ needs.dist-gate.result }}
+          VITEST_GATE: ${{ needs.vitest-gate.result }}
+          UX_GATE: ${{ needs.ux-gate.result }}
+          CLOSED_LOOP: ${{ needs.closed-loop.result }}
+        run: |
+          echo "build-gate: $BUILD_GATE, dist-gate: $DIST_GATE, vitest-gate: $VITEST_GATE, ux-gate: $UX_GATE, closed-loop: $CLOSED_LOOP"
+          test "$BUILD_GATE" = "success"
+          test "$DIST_GATE" = "success"
+          test "$VITEST_GATE" = "success"
+          test "$UX_GATE" = "success"
+          test "$CLOSED_LOOP" = "success"

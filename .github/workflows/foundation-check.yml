@@ -4,9 +4,9 @@ on:
   push:
     branches:
       - architecture/lekta-katedra-foundation-v0.1
-  pull_request:
-    branches:
-      - master
+  # BEZ pull_request od 2026-11-29: obvezni kontekst `check` na PR-u daje agregat u check.yml.
+  # Ovdje je bio puni `npm run check` (Node 22, ~9,5 min) koji je duplicirao build-gate i shardove.
+  workflow_dispatch:
 
 # Jedan aktivan run po grani (audit TEST-18). Bez ovoga vise pusheva u nizu vrti stare i nove
 # buildove istovremeno nad istom granom: trose CI minute i, sto je gore, zeleni status starijeg
