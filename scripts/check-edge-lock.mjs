@@ -26,6 +26,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { provjeriSPonavljanjem } from './edge-lock-retry.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const LOCK = path.join(ROOT, "supabase", "functions", "deno.lock");
@@ -47,9 +48,10 @@ if (entries.length === 0) {
   process.exit(1);
 }
 
-function provjeri(lockPath) {
+function provjeri(lockPath, reload = false) {
   try {
-    execFileSync('deno', ['install', '--entrypoint', '--frozen', `--lock=${lockPath}`, ...entries], {
+    const args = ['install', '--entrypoint', '--frozen', `--lock=${lockPath}`, ...(reload ? ['--reload'] : []), ...entries];
+    execFileSync('deno', args, {
       cwd: ROOT, stdio: 'pipe', encoding: 'utf8',
     });
     return { ok: true, izlaz: 0, poruka: '' };
@@ -80,7 +82,10 @@ if (process.argv.includes('--selftest')) {
   console.log(`[edge-lock] selftest OK: podmetnut otisak prijavljen (izlaz ${mutiran.izlaz}).`);
 }
 
-const stvarni = provjeri(LOCK);
+// Selftest iznad NAMJERNO nema ponovni pokusaj: pokvaren otisak mora pasti iz prve. Stvarna provjera
+// ponavlja SAMO esm.sh integrity gresku (vidi edge-lock-retry.mjs), jer esm.sh za isti URL zna
+// posluziti drugu varijantu; prolaz i dalje trazi sadrzaj jednak zakljucanom.
+const stvarni = provjeriSPonavljanjem((reload) => provjeri(LOCK, reload), { javi: (m) => console.error(m) });
 if (!stvarni.ok) {
   console.error('[edge-lock] FAIL: tranzitivni graf se ne slaze s `deno.lock`.');
   console.error(stvarni.poruka.slice(0, 800));

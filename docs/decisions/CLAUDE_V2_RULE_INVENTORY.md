@@ -16,7 +16,7 @@ dokaz i ne smije se tumaciti kao drugi aktivni skup uputa.
 | Option A, `ruleEntries`, hijerarhija i `sourcePage` | `docs/decisions/SOURCE_OF_TRUTH.md` |
 | Privatni sloj ne ide u javni bundle | `CLAUDE.md`, Privatnost i klasifikacija |
 | Mjera koja se popravi ne dokazuje mehanizam | `scripts/autonomy/CLAUDE.md` |
-| Gard bez mutacije ne racuna se | `CLAUDE.md`, Verifikacijska disciplina |
+| Gard bez negativne kontrole ne racuna se; mutacija u gate-mutations samo za bodovanje, repair, privatnost, naplatu i sigurnost (2026-11-29) | `CLAUDE.md`, Verifikacijska disciplina |
 | Parser i golden test | `src/docx/CLAUDE.md` i `src/citations/CLAUDE.md`, svaki za svoju domenu |
 | Deterministicki repair i autoritet parametara | `src/repair/CLAUDE.md` |
 | Tier 0, Tier 1, Tier 2 i Word oracle | `src/repair/CLAUDE.md` i `src/docx/CLAUDE.md` |

@@ -65,7 +65,7 @@ const expectedDirectory = {
       id: 'proof-help', label: 'Dokazi i pomoć',
       destinations: [
         { id: 'comparison', label: 'Usporedba', href: '/landing_usporedba.html', description: 'Usporedi Lektu s drugim načinima provjere rada.', release: 'core' },
-        { id: 'benchmark', label: 'Benchmark', href: '/landing_benchmark.html', description: 'Pogledaj mjerljive rezultate javnog benchmarka.', release: 'core' },
+        { id: 'benchmark', label: 'Primjer provjere', href: '/landing_benchmark.html', description: 'Pogledaj primjer provjere na testnom dokumentu.', release: 'core' },
         { id: 'pricing', label: 'Paketi', href: '/saznaj-vise/#pricing', description: 'Pregledaj dostupne pakete i što svaki uključuje.', release: 'core' },
         { id: 'faq', label: 'Česta pitanja', href: '/saznaj-vise/#faq', description: 'Pronađi kratke odgovore na česta pitanja.', release: 'core' },
         { id: 'guarantee', label: 'Garancija', href: '/garancija.html', description: 'Pročitaj uvjete garancije i granice pokrivenosti.', release: 'core' },
