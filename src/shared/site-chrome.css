@@ -600,23 +600,39 @@ body:has(.site-command-dialog[open]) { overflow: hidden; }
     cursor: pointer;
   }
 }
-/* Na 320 px dugi natpis profila širio je desnu skupinu preko logotipa. Suzi samo vidljivi natpis;
-   puno ime ostaje u stablu pristupačnosti, a klik i profil ne nestaju s uskog zaglavlja. */
-@media (max-width: 340px) {
+/* USKA TRAKA U TRI STUPNJA, PRAGOVI IZMJERENI U CHROMIUMU (revizija D-02, Codex na PR-u 395).
+   Mjera je razmak izmedju sadrzaja logotipa (znak i rijec "Lekta") i prve kontrole desne skupine;
+   traka je grid s razmakom stupaca od 16 px i ispod toga logo vise ne stane nego se stisne, a
+   rijec prelazi preko kontrola. Najuza sirina na kojoj stane puni oblik, nad stranicama s
+   ljuskom od 20 px (alati, citat, usporedba; saznaj-vise i moji-radovi imaju 12 px i stanu ranije):
+   - marketinska traka s punim pecatom (127 px, sa strelicom): 372 px;
+   - ista traka s kompaktnim pecatom (106 px, bez strelice): 351 px;
+   - ulaz `/` s punim natpisom ploce "Odaberi profil": 365 px.
+   Svaki prag ispod stoji 2 do 3 px iznad svoje mjere, kao rezerva za razliku u iscrtavanju pisma.
+   Prijasnji jedinstveni prag od 340 px ostavljao je preklapanje na 341 do 355 px (marketing) i
+   341 do 348 px (ulaz). Gard: `tests/ux/site-chrome-fit.spec.ts` (geometrija na svakoj sirini od
+   320 do 480 px) i `tests/helpers/site-chrome-compact.ts` s mutacijom u
+   `tests/gate-mutations.test.ts`. */
+@media (max-width: 374px) {
+  .site-chrome[data-site-chrome="marketing"] .site-chrome__stamp { padding-inline: 10px; }
+  .site-chrome[data-site-chrome="marketing"] .site-chrome__stamp > [aria-hidden="true"] { display: none; }
+}
+/* Dugi natpis profila sirio je desnu skupinu ulaza preko logotipa. Suzi samo vidljivi natpis;
+   puno ime ostaje u stablu pristupacnosti, a klik i profil ne nestaju s uskog zaglavlja. Natpis je
+   8ch, ne 9ch: uz hamburger od 44 px (D-01) 9ch je na 320 px ostavljao 15 px razmaka umjesto 16. */
+@media (max-width: 367px) {
   .site-chrome__plate { min-width: 0; gap: 6px; padding-inline: 8px; }
   .site-chrome__plate [data-site-chrome-profile-label] {
     display: block;
     min-width: 0;
-    max-width: 9ch;
+    max-width: 8ch;
     overflow: hidden;
     text-overflow: ellipsis;
   }
-  /* PECAT NA 320 PX (revizija D-02): pecat sa strelicom je 127 px, pa uz lampu i hamburger od 44 px
-     desna skupina ima 227 px i preklapala je rijec "Lekta" (izmjereno u Chromiumu na alati.html).
-     Ovdje pecat gubi ukrasnu strelicu i dio unutarnjeg razmaka, a rijec logotipa se skriva samo
-     vizualno: znak "L" ostaje meta od 44 px, a ime poveznice "Lekta" ostaje citacu ekrana. */
-  .site-chrome[data-site-chrome="marketing"] .site-chrome__stamp { padding-inline: 10px; }
-  .site-chrome[data-site-chrome="marketing"] .site-chrome__stamp > [aria-hidden="true"] { display: none; }
+}
+/* Ispod 354 px ni kompaktni pecat ne ostavlja mjesta rijeci logotipa: ona se skriva samo vizualno,
+   znak "L" ostaje meta od 44 px, a ime poveznice "Lekta" ostaje citacu ekrana. */
+@media (max-width: 353px) {
   .site-chrome[data-site-chrome="marketing"] .logo-word {
     position: absolute;
     width: 1px;
