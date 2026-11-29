@@ -6,8 +6,10 @@ na koje pada test ili gard (4. 10. 2026: 8 od 10 PR-ova palo je u prvoj rundi pr
 
 ## Gard i njegova mutacija
 
-- Svaki novi gard ima cisti baseline i mutaciju u `tests/gate-mutations.test.ts` ili domenskoj
-  datoteci `tests/gate-mutations-<domena>.test.ts`. Obrazac je helper u
+- Svaki novi gard ima cisti baseline i negativnu kontrolu koja ga obara. Gard nad bodovanjem,
+  popravkom (repair), privatnoscu, naplatom ili sigurnoscu uz to ima mutaciju u
+  `tests/gate-mutations.test.ts` ili domenskoj datoteci `tests/gate-mutations-<domena>.test.ts`;
+  ostalima je dovoljna negativna kontrola u istoj testnoj datoteci. Obrazac je helper u
   `tests/helpers/<ime>.ts` koji vraca popis problema (prazan je cisto) nad tablicom scenarija; test
   tvrdi `toEqual([])`, a mutacija tvrdi tocan popis problema koji mutant izaziva (primjeri:
   `weak-machine.ts`, `supabase-mcp-guard.ts`).
@@ -39,7 +41,8 @@ na koje pada test ili gard (4. 10. 2026: 8 od 10 PR-ova palo je u prvoj rundi pr
 ## Pokretanje
 
 - Vitest samo kroz `node scripts/with-gate-lock.mjs <oznaka> -- npx vitest run <datoteke>` (hook
-  `cpu-discipline` odbija ostalo). Puni gate je `npm run check`.
+  `cpu-discipline` odbija ostalo). Lokalno samo datoteke koje je promjena dirnula; puni gate je CI
+  (obvezni `check` u `check.yml`), a puni lokalni `npm run check` samo za `release:check`.
 - Zeleni izlazni kod bez retka `Test Files` nije dokaz.
 - `tests/conformance/**`, `tests/ux/**` i `tests/ux-dist/**` nisu u `npm run check`; imaju vlastite
   konfiguracije i workflowove.
