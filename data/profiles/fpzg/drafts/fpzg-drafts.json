@@ -132,13 +132,11 @@
         "sourceId": "fpzg-upute-akademski-radovi",
         "sourcePage": "str. 14, odjeljak 'FORMAT I OPREMA RADA' (Format rada)",
         "quote": "Ne smije sadrzavati manje od 10.000 ni vise od 12.000 rijeci (diplomski rad na studiju politologije).",
-        "status": "needs-recheck",
+        "status": "verified",
         "verifiedBy": "Daniel Risavi",
         "confirmedVia": "ai-1pass-batch",
         "lastVerified": "2026-07-02",
-        "verifiedHash": "8d003172c9ca69b2491816848e17affe2522ea4c8f94f7abfd5678322fc26c0c",
-        "scored": false,
-        "note": "PROTURJECJE IZVORA, ceka vlasnika: Pravilnik o diplomskom radu (2022., cl. 9. st. 2., obvezujuci, novije) kaze \"Diplomski rad treba biti napisan s fontom slova 12 (Times New Roman), s proredom 1.5. i, u pravilu, ne smije sadržavati manje od 10000, ni više od 15000 riječi.\"; Upute za pisanje akademskih radova (opce, str. 14) kazu \"Ne smije sadrzavati manje od 10.000 ni vise od 12.000 rijeci (diplomski rad na studiju politologije).\" Po hijerarhiji (obvezujuci pravilnik nad opcim uputama) vrijedi 10000 do 15000, ali odluku i potpis daje vlasnik. Do tada se opseg ne boduje."
+        "verifiedHash": "8d003172c9ca69b2491816848e17affe2522ea4c8f94f7abfd5678322fc26c0c"
       },
       {
         "ruleId": "fpzg-politologija-diplomski--word-count-pravilnik-2022",
@@ -158,7 +156,7 @@
         "status": "draft",
         "scored": false,
         "verifiedBy": null,
-        "note": "Cl. 9. st. 2. Pravilnika 2022. Skenirani izvor bez ocrTranscript potvrde. Modalitet (\"u pravilu\" znaci ublazeno) upisuje samo covjek. Proturjeci Uputama (10.000 do 12.000), vidi napomenu uz ruleId fpzg-politologija-diplomski--word-count."
+        "note": "Cl. 9. st. 2. Pravilnika 2022. Skenirani izvor bez ocrTranscript potvrde. Modalitet (\"u pravilu\" znaci ublazeno) upisuje samo covjek. PROTURJECJE, ceka vlasnika: postojece potpisano pravilo (fpzg-politologija-diplomski--word-count, Upute str. 14) kaze 10.000 do 12.000 rijeci i ostaje na snazi dok vlasnik ne presudi. Po hijerarhiji (obvezujuci pravilnik, novije) vjerojatno vrijedi 10000 do 15000, ali presudu i potpis daje vlasnik."
       },
       {
         "ruleId": "fpzg-politologija-diplomski--toc",

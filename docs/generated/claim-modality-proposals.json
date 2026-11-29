@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "rules": 2217,
+  "rules": 2218,
   "units": 1401,
   "proposals": [
     {
@@ -18266,12 +18266,14 @@
         "max": 12000
       },
       "quote": "Ne smije sadrzavati manje od 10.000 ni vise od 12.000 rijeci (diplomski rad na studiju politologije).",
-      "ruleCount": 1,
+      "ruleCount": 2,
       "profileIds": [
-        "fpzg-nacionalna-sigurnost-diplomski"
+        "fpzg-nacionalna-sigurnost-diplomski",
+        "fpzg-politologija-diplomski"
       ],
       "ruleIds": [
-        "fpzg-nacionalna-sigurnost-diplomski--word-count"
+        "fpzg-nacionalna-sigurnost-diplomski--word-count",
+        "fpzg-politologija-diplomski--word-count"
       ],
       "proposedModality": "prohibition",
       "proposedScope": "whole",
@@ -18280,7 +18282,7 @@
       ],
       "namedScopes": [],
       "writtenModality": {
-        "count": 1,
+        "count": 2,
         "sources": [
           "human"
         ]
