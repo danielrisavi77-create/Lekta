@@ -224,15 +224,6 @@ function fillPlate(root: ParentNode): void {
   slot.closest<HTMLElement>('[data-site-chrome-profile]')?.toggleAttribute('data-profile-selected', label !== SITE_CHROME_PLATE_EMPTY);
 }
 
-/**
- * Bilješka bez `data-site-chrome-note` nema izvor u podacima (staticki markup nosi "3 min" i
- * "besplatno"; trajanje nitko nije mjerio, a "besplatno" vrijedi samo za betu i nema pokazatelja
- * koji bi ga racunao). Takva se bilješka skida, a ostaje samo naziv odredista (D-09).
- */
-export function dropUnsourcedNotes(root: ParentNode): void {
-  for (const note of root.querySelectorAll<HTMLElement>('.site-chrome__sheet-note:not([data-site-chrome-note])')) note.remove();
-}
-
 function fillNotes(root: ParentNode): void {
   dropUnsourcedNotes(root);
   for (const slot of root.querySelectorAll<HTMLElement>('[data-site-chrome-note]')) {
@@ -241,6 +232,15 @@ function fillNotes(root: ParentNode): void {
     slot.hidden = false;
     slot.textContent = text;
   }
+}
+
+/**
+ * Bilješka bez `data-site-chrome-note` nema izvor u podacima (staticki markup nosi "3 min" i
+ * "besplatno"; trajanje nitko nije mjerio, a "besplatno" vrijedi samo za betu i nema pokazatelja
+ * koji bi ga racunao). Takva se bilješka skida, a ostaje samo naziv odredista (D-09).
+ */
+export function dropUnsourcedNotes(root: ParentNode): void {
+  for (const note of root.querySelectorAll<HTMLElement>('.site-chrome__sheet-note:not([data-site-chrome-note])')) note.remove();
 }
 
 /**
