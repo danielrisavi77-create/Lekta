@@ -90,19 +90,13 @@ vlastiti generirani artefakt, ne korisnicki ulaz) je info, ne major; recenzent t
 - Dokaz iz ove sesije ako push nije moguć: isporuči patch (`git format-patch --keep-cr`) i točne naredbe, nikad ne javljaj "pushano" bez dokaza.
 
 ## Gate prije tvrdnje da je gotovo
-```bash
-npm run check
-npm run orphan-scan
-```
-`npm run check` traži Deno, `check:edge` se ne preskoči. Zeleni izlazni kod bez retka `Test Files` nije dokaz (može biti prekid zbog RAM-a). Stanje mastera je zasebno: `npm run master-ci` (zeleno, CRVENO ili NE ZNAM, nepoznato nije zeleno). Teški poslovi samo kroz `node scripts/with-gate-lock.mjs`. Parser, audit ili citations: prvo golden koji biljezi zatečeno ponašanje. Adversarijalni pregled DRUGOG providera za repair, citations, docx ili security kod je opcionalan (odluka vlasnika 2026-11-21). Nalaz je advisory i re-verificira se.
 
-## Razine testiranja: unutarnja petlja nije gate
-Puni gate se ne vrti nakon svake male izmjene, ali se nikad ne zamjenjuje djelomičnim. Izmjereno 2026-10-08 (cloud s 4 jezgre, gdje `with-gate-lock` postavlja `VITEST_MAX_THREADS=1`): puni `vitest run` traje oko 1230 s, pa ga ponavljati nakon svakog popravka znači sat čekanja po zadatku.
-1. Unutarnja petlja, dok se popravlja: samo pogođeni testovi, i dalje kroz lock. `node scripts/with-gate-lock.mjs <oznaka> -- npx vitest run <datoteke>` ili `npx vitest related <promijenjene datoteke>`; nakon pada samo taj test (`-t "<ime>"`), uz `tsc --noEmit` ako je dirnut tip. Ovo je međusignal, nikad dokaz u izvještaju.
-2. Prije commita: jedan svjež puni `npm run check` nad konačnim stanjem stabla, plus `npm run orphan-scan`. Ne mijenjaj stablo dok gate radi, jer mjerenje tada ne odgovara nijednom stanju koda.
-3. CI: sve na čistom checkoutu, uključujući korake koje lokalna okolina ne može (npr. `check:edge` bez pristupa `esm.sh`). Takav korak se u izvještaju navodi kao neprovjeren, ne zelen.
+Tri razine, svaka jednom (kanon: `CLAUDE.md`, "Gate"):
+1. Dok radis: `node scripts/with-gate-lock.mjs ciljano -- npx vitest related <datoteke> --run`. Medusignal, ne dokaz.
+2. Prije commita: `npm run orphan-scan`, ciljani testovi dirnutih domena, tsc kroz lock ako je dirnut tip.
+3. Prije spajanja: obvezne CI provjere zelene na zadnjem commitu PR-a. Korak koji lokalno nije izveden navodi se kao neprovjeren, ne zelen.
 
-"Ponovi samo dio koji je pao" nije dopušten kao završni dokaz: popravak jednog dijela zna slomiti drugi, a to hvata samo puni prolaz.
+Puni lokalni `npm run check` (trazi Deno) samo za `release:check` i kad CI nije dostupan. Zeleni izlazni kod bez retka `Test Files` nije dokaz (moze biti prekid zbog RAM-a). Stanje mastera: `npm run master-ci` (zeleno, CRVENO ili NE ZNAM). Teski poslovi samo kroz `node scripts/with-gate-lock.mjs`. Parser, audit ili citations: prvo golden koji biljezi zateceno ponasanje. Pregled drugog providera je opcionalan (odluka vlasnika 2026-11-21); nalaz je advisory i re-verificira se.
 
 ## Popravni krug nakon pregleda
 Razmjeran dosegu nalaza (odluka vlasnika 2026-09-27): mali lokalni nalaz mjeri doseg, regenerira samo pogođene artefakte u dva prolaza. Novi dizajn (nov zapis, ožičenje, mutacija) nije mehanički. Širenje izvan izvornih stavki staje i postaje zaseban zadatak.
