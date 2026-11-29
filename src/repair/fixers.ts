@@ -38,6 +38,8 @@ import {
   markTocFieldsDirty,
   patchFootnoteTypography,
   patchFootnoteTextLineSpacing,
+  dominantFootnoteRunProperty,
+  patchForeignStyledFootnotes,
   type HeadingFormatSpec,
   type HeadingParagraphTarget,
   ensureHeadingNumbering,
@@ -825,8 +827,11 @@ export function footnoteTypographyFixer(
   // Bez fusnota u dokumentu nema sto oblikovati (isti gard kao footnoteSpacingFixer).
   if (parts.footnotesXml === undefined) return NO_OP(parts, 'unsupported-structure');
   const footnotesXml = parts.footnotesXml;
+  // Mjeri SVE fusnote, i one u drugom stilu (npr. `BodyText`), svaku po njezinom stilu. Dok se
+  // mjerilo samo `FootnoteText`, fusnote od 12 pt iz `BodyText` mjerene su kao 10 pt iz
+  // `FootnoteText`, pa je popravak javljao `already-ok` dok je analiza mjerila 12 pt.
   const fontSizePt = sizeWithinAllowed(update.fontSizePt, update.fontSizeAllowedPt, () =>
-    measureRunProperty(footnotesXml, parts.stylesXml, 'FootnoteText', 'FootnoteText', 'size'));
+    dominantFootnoteRunProperty(footnotesXml, parts.stylesXml, 'size'));
   if (
     update.fontSizePt !== undefined && fontSizePt === undefined &&
     update.fontName === undefined && update.alignJustify === undefined && update.lineSpacing === undefined
@@ -920,15 +925,39 @@ export function footnoteTypographyFixer(
         })
       : null;
 
+  /**
+   * Fusnote u DRUGOM stilu (npr. `BodyText`) ne citaju `FootnoteText`, a duboko ciscenje ih
+   * preskace. Bez ovoga je `footnote.format` na takvom radu ostajao crven, a popravak javljao
+   * `already-ok` (repair-net, 2026-11-29). Upisuje se samo trazena dimenzija i samo gdje se
+   * djelotvorna vrijednost razlikuje, mjereno nad VEC popravljenim stilovima.
+   */
+  const deepXml = deepResult?.applied ? deepResult.xml : footnotesXml;
+  const foreign = update.deep
+    ? patchForeignStyledFootnotes(deepXml, patchedStyles, {
+        fontName: update.fontName,
+        sizeHalfPoints: sizeTarget,
+        lineTwips: update.lineSpacing !== undefined ? multiplierToTwips(update.lineSpacing) : undefined,
+        alignJustify: update.alignJustify,
+      })
+    : null;
+
   // Isti rucni spoj kao u footnoteSpacingFixer: `combineDeep` spaja u documentXml, a ovdje se cisti
   // zaseban zip dio (`footnotesXml`).
-  if (!deepResult || !deepResult.applied) return base;
-  const mergedParts: DocxXmlParts = { ...(base.applied ? base.parts : parts), footnotesXml: deepResult.xml };
-  const deepNote = `izravno formatiranje uklonjeno u ${deepResult.paragraphsTouched} odlomaka (fusnote)`;
-  if (!base.applied) {
-    return { parts: mergedParts, applied: true, beforeLabel: 'Izravno formatiranje u fusnotama', afterLabel: deepNote };
+  const notes: string[] = [];
+  if (deepResult?.applied) notes.push(`izravno formatiranje uklonjeno u ${deepResult.paragraphsTouched} odlomaka (fusnote)`);
+  if (foreign?.applied) {
+    notes.push(`${label(foreign.after, foreign.after)} upisano u ${foreign.paragraphsTouched} odlomaka fusnota u stilu ${foreign.styleIds.join(', ')}`);
   }
-  return { parts: mergedParts, applied: true, beforeLabel: base.beforeLabel, afterLabel: `${base.afterLabel}; ${deepNote}` };
+  if (!notes.length) return base;
+  const mergedParts: DocxXmlParts = { ...(base.applied ? base.parts : parts), footnotesXml: foreign?.applied ? foreign.xml : deepXml };
+  const note = notes.join('; ');
+  if (!base.applied) {
+    const beforeLabel = foreign?.applied
+      ? `Fusnote u stilu ${foreign.styleIds.join(', ')}: ${label(foreign.before, foreign.before)}`
+      : 'Izravno formatiranje u fusnotama';
+    return { parts: mergedParts, applied: true, beforeLabel, afterLabel: note };
+  }
+  return { parts: mergedParts, applied: true, beforeLabel: base.beforeLabel, afterLabel: `${base.afterLabel}; ${note}` };
 }
 
 // Numeriranje stranica po sekcijama: rimski na prednjim listovima, arapski od Uvoda

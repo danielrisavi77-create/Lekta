@@ -3,7 +3,7 @@
   "note": "Mreza nad fixerima: koji je fixer zatrazen, koji je nesto promijenio, i zasto nije kad nije. Ulaz su `authored` fixture (synthetic: true), pa ovaj artefakt NE dira ljestvicu dokaza.",
   "summary": {
     "documentCount": 24,
-    "fixerCount": 14,
+    "fixerCount": 15,
     "deadCount": 2,
     "dead": [
       "citation-bibliography-sync-fixer",
@@ -102,7 +102,37 @@
     {
       "fixerId": "final-document-inspector-fixer",
       "requested": 24,
-      "changed": 24,
+      "changed": 4,
+      "reasons": {
+        "no-target": 20
+      },
+      "deadOn": [
+        "adu--seminar--diplomski--neuredan.docx",
+        "adu--seminar--diplomski--uskladjen.docx",
+        "algebra--specialist--poslijediplomski--neuredan.docx",
+        "algebra--specialist--poslijediplomski--uskladjen.docx",
+        "apuri--final--prijediplomski--neuredan.docx",
+        "apuri--final--prijediplomski--uskladjen.docx",
+        "arh--doctoral--poslijediplomski--neuredan.docx",
+        "arh--doctoral--poslijediplomski--uskladjen.docx",
+        "effectus--seminar--diplomski--neuredan.docx",
+        "effectus--seminar--diplomski--uskladjen.docx",
+        "ffzg--graduate--diplomski--neuredan.docx",
+        "ffzg--graduate--diplomski--uskladjen.docx",
+        "fpzg--final--prijediplomski--neuredan.docx",
+        "fpzg--final--prijediplomski--uskladjen.docx",
+        "fpzg--project--diplomski--neuredan.docx",
+        "fpzg--project--diplomski--uskladjen.docx",
+        "fsb--article--diplomski--neuredan.docx",
+        "fsb--article--diplomski--uskladjen.docx",
+        "fzsri--final--prijediplomski--neuredan.docx",
+        "fzsri--final--prijediplomski--uskladjen.docx"
+      ]
+    },
+    {
+      "fixerId": "footnote-typography-fixer",
+      "requested": 2,
+      "changed": 2,
       "reasons": {},
       "deadOn": []
     },
@@ -194,12 +224,15 @@
         "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "field-integrity-fixer",
-        "final-document-inspector-fixer",
         "link-doi-fixer"
       ],
       "bezUcinka": [
         {
           "fixerId": "consistency-fixer",
+          "reason": "no-target"
+        },
+        {
+          "fixerId": "final-document-inspector-fixer",
           "reason": "no-target"
         }
       ],
@@ -223,7 +256,6 @@
       "paloPrije": [
         "reference.uncited",
         "scope.words",
-        "structure.heading.word-styles",
         "structure.sections.profile",
         "title.elements",
         "toc.present"
@@ -236,12 +268,15 @@
       ],
       "promijenili": [
         "field-integrity-fixer",
-        "final-document-inspector-fixer",
         "link-doi-fixer"
       ],
       "bezUcinka": [
         {
           "fixerId": "consistency-fixer",
+          "reason": "no-target"
+        },
+        {
+          "fixerId": "final-document-inspector-fixer",
           "reason": "no-target"
         }
       ],
@@ -249,7 +284,6 @@
       "nerijeseno": [
         "reference.uncited",
         "scope.words",
-        "structure.heading.word-styles",
         "structure.sections.profile",
         "title.elements",
         "toc.present"
@@ -273,7 +307,6 @@
       ],
       "promijenili": [
         "croatian-typography-fixer",
-        "final-document-inspector-fixer",
         "link-doi-fixer"
       ],
       "bezUcinka": [
@@ -284,6 +317,10 @@
         {
           "fixerId": "field-integrity-fixer",
           "reason": "already-ok"
+        },
+        {
+          "fixerId": "final-document-inspector-fixer",
+          "reason": "no-target"
         }
       ],
       "rijeseno": [],
@@ -297,28 +334,27 @@
     {
       "dokument": "algebra--specialist--poslijediplomski--uskladjen.docx",
       "profileId": "algebra-specijalisticki",
-      "paloPrije": [
-        "structure.heading.word-styles"
-      ],
+      "paloPrije": [],
       "zatrazeno": [
         "consistency-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer"
       ],
       "promijenili": [
-        "final-document-inspector-fixer",
         "link-doi-fixer"
       ],
       "bezUcinka": [
         {
           "fixerId": "consistency-fixer",
           "reason": "no-target"
+        },
+        {
+          "fixerId": "final-document-inspector-fixer",
+          "reason": "no-target"
         }
       ],
       "rijeseno": [],
-      "nerijeseno": [
-        "structure.heading.word-styles"
-      ],
+      "nerijeseno": [],
       "regresije": [],
       "integrityFailure": null
     },
@@ -326,6 +362,7 @@
       "dokument": "apuri--final--prijediplomski--neuredan.docx",
       "profileId": "apuri-zavrsni",
       "paloPrije": [
+        "footnote.format",
         "page.margins",
         "structure.heading.hierarchy",
         "structure.heading.word-styles"
@@ -336,6 +373,7 @@
         "empty-paragraph-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
+        "footnote-typography-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
@@ -343,7 +381,7 @@
         "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "field-integrity-fixer",
-        "final-document-inspector-fixer",
+        "footnote-typography-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
@@ -351,9 +389,14 @@
         {
           "fixerId": "consistency-fixer",
           "reason": "no-target"
+        },
+        {
+          "fixerId": "final-document-inspector-fixer",
+          "reason": "no-target"
         }
       ],
       "rijeseno": [
+        "footnote.format",
         "page.margins"
       ],
       "nerijeseno": [
@@ -367,19 +410,20 @@
       "dokument": "apuri--final--prijediplomski--uskladjen.docx",
       "profileId": "apuri-zavrsni",
       "paloPrije": [
-        "page.margins",
-        "structure.heading.word-styles"
+        "footnote.format",
+        "page.margins"
       ],
       "zatrazeno": [
         "consistency-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
+        "footnote-typography-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
       "promijenili": [
         "field-integrity-fixer",
-        "final-document-inspector-fixer",
+        "footnote-typography-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
@@ -387,14 +431,17 @@
         {
           "fixerId": "consistency-fixer",
           "reason": "no-target"
+        },
+        {
+          "fixerId": "final-document-inspector-fixer",
+          "reason": "no-target"
         }
       ],
       "rijeseno": [
+        "footnote.format",
         "page.margins"
       ],
-      "nerijeseno": [
-        "structure.heading.word-styles"
-      ],
+      "nerijeseno": [],
       "regresije": [],
       "integrityFailure": null
     },
@@ -417,13 +464,16 @@
       "promijenili": [
         "croatian-typography-fixer",
         "field-integrity-fixer",
-        "final-document-inspector-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
       "bezUcinka": [
         {
           "fixerId": "consistency-fixer",
+          "reason": "no-target"
+        },
+        {
+          "fixerId": "final-document-inspector-fixer",
           "reason": "no-target"
         }
       ],
@@ -441,8 +491,7 @@
       "dokument": "arh--doctoral--poslijediplomski--uskladjen.docx",
       "profileId": "arh-doktorski",
       "paloPrije": [
-        "page.margins",
-        "structure.heading.word-styles"
+        "page.margins"
       ],
       "zatrazeno": [
         "consistency-fixer",
@@ -453,7 +502,6 @@
       ],
       "promijenili": [
         "field-integrity-fixer",
-        "final-document-inspector-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
@@ -461,14 +509,16 @@
         {
           "fixerId": "consistency-fixer",
           "reason": "no-target"
+        },
+        {
+          "fixerId": "final-document-inspector-fixer",
+          "reason": "no-target"
         }
       ],
       "rijeseno": [
         "page.margins"
       ],
-      "nerijeseno": [
-        "structure.heading.word-styles"
-      ],
+      "nerijeseno": [],
       "regresije": [],
       "integrityFailure": null
     },
@@ -493,7 +543,6 @@
       "promijenili": [
         "croatian-typography-fixer",
         "empty-paragraph-fixer",
-        "final-document-inspector-fixer",
         "heading-style-fixer",
         "link-doi-fixer",
         "margins-fixer"
@@ -506,6 +555,10 @@
         {
           "fixerId": "field-integrity-fixer",
           "reason": "already-ok"
+        },
+        {
+          "fixerId": "final-document-inspector-fixer",
+          "reason": "no-target"
         }
       ],
       "rijeseno": [
@@ -524,8 +577,7 @@
       "dokument": "effectus--seminar--diplomski--uskladjen.docx",
       "profileId": "effectus-seminarski",
       "paloPrije": [
-        "page.margins",
-        "structure.heading.word-styles"
+        "page.margins"
       ],
       "zatrazeno": [
         "consistency-fixer",
@@ -536,7 +588,6 @@
         "margins-fixer"
       ],
       "promijenili": [
-        "final-document-inspector-fixer",
         "heading-style-fixer",
         "link-doi-fixer",
         "margins-fixer"
@@ -549,15 +600,18 @@
         {
           "fixerId": "field-integrity-fixer",
           "reason": "stale-anchor"
+        },
+        {
+          "fixerId": "final-document-inspector-fixer",
+          "reason": "no-target"
         }
       ],
       "rijeseno": [
         "page.margins"
       ],
-      "nerijeseno": [
-        "structure.heading.word-styles"
-      ],
+      "nerijeseno": [],
       "regresije": [
+        "{\"id\":\"structure.heading.word-styles\",\"title\":\"Uporaba Word stilova naslova\",\"category\":\"structure\",\"after\":\"warn\",\"lostPoints\":2}",
         "{\"id\":\"reference.min-count\",\"title\":\"Minimalan broj izvora profila\",\"category\":\"citations\",\"after\":\"warn\",\"lostPoints\":0.7999999999999998}"
       ],
       "integrityFailure": null
@@ -567,7 +621,6 @@
       "profileId": "effectus-seminarski",
       "paloPrije": [
         "format.spacing.body",
-        "structure.heading.word-styles",
         "structure.sections.profile"
       ],
       "zatrazeno": [
@@ -601,10 +654,10 @@
         "format.spacing.body"
       ],
       "nerijeseno": [
-        "structure.heading.word-styles",
         "structure.sections.profile"
       ],
       "regresije": [
+        "{\"id\":\"structure.heading.word-styles\",\"title\":\"Uporaba Word stilova naslova\",\"category\":\"structure\",\"after\":\"warn\",\"lostPoints\":2}",
         "{\"id\":\"reference.min-count\",\"title\":\"Minimalan broj izvora profila\",\"category\":\"citations\",\"after\":\"warn\",\"lostPoints\":0.7999999999999998}"
       ],
       "integrityFailure": null
@@ -630,12 +683,15 @@
       "promijenili": [
         "croatian-typography-fixer",
         "field-integrity-fixer",
-        "final-document-inspector-fixer",
         "link-doi-fixer"
       ],
       "bezUcinka": [
         {
           "fixerId": "consistency-fixer",
+          "reason": "no-target"
+        },
+        {
+          "fixerId": "final-document-inspector-fixer",
           "reason": "no-target"
         }
       ],
@@ -659,7 +715,6 @@
       "paloPrije": [
         "reference.uncited",
         "scope.words",
-        "structure.heading.word-styles",
         "title.elements"
       ],
       "zatrazeno": [
@@ -670,12 +725,15 @@
       ],
       "promijenili": [
         "field-integrity-fixer",
-        "final-document-inspector-fixer",
         "link-doi-fixer"
       ],
       "bezUcinka": [
         {
           "fixerId": "consistency-fixer",
+          "reason": "no-target"
+        },
+        {
+          "fixerId": "final-document-inspector-fixer",
           "reason": "no-target"
         }
       ],
@@ -683,7 +741,6 @@
       "nerijeseno": [
         "reference.uncited",
         "scope.words",
-        "structure.heading.word-styles",
         "title.elements"
       ],
       "regresije": [],
@@ -695,7 +752,6 @@
       "paloPrije": [
         "reference.uncited",
         "scope.words",
-        "structure.heading.word-styles",
         "title.elements"
       ],
       "zatrazeno": [
@@ -719,7 +775,6 @@
       "nerijeseno": [
         "reference.uncited",
         "scope.words",
-        "structure.heading.word-styles",
         "title.elements"
       ],
       "regresije": [],
@@ -752,7 +807,6 @@
         "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "field-integrity-fixer",
-        "final-document-inspector-fixer",
         "required-section-fixer",
         "section-surgery-fixer",
         "toc-field-fixer"
@@ -764,6 +818,10 @@
         },
         {
           "fixerId": "consistency-fixer",
+          "reason": "no-target"
+        },
+        {
+          "fixerId": "final-document-inspector-fixer",
           "reason": "no-target"
         },
         {
@@ -785,9 +843,7 @@
     {
       "dokument": "fpzg--final--prijediplomski--uskladjen.docx",
       "profileId": "fpzg-novinarstvo-zavrsni-tekst",
-      "paloPrije": [
-        "structure.heading.word-styles"
-      ],
+      "paloPrije": [],
       "zatrazeno": [
         "bibliography-repair-fixer",
         "citation-bibliography-sync-fixer",
@@ -801,7 +857,6 @@
       "promijenili": [
         "bibliography-repair-fixer",
         "field-integrity-fixer",
-        "final-document-inspector-fixer",
         "required-section-fixer",
         "section-surgery-fixer"
       ],
@@ -815,23 +870,23 @@
           "reason": "no-target"
         },
         {
+          "fixerId": "final-document-inspector-fixer",
+          "reason": "no-target"
+        },
+        {
           "fixerId": "link-doi-fixer",
           "reason": "no-target"
         }
       ],
       "rijeseno": [],
-      "nerijeseno": [
-        "structure.heading.word-styles"
-      ],
+      "nerijeseno": [],
       "regresije": [],
       "integrityFailure": null
     },
     {
       "dokument": "fpzg--final--prijediplomski--word.docx",
       "profileId": "fpzg-novinarstvo-zavrsni-tekst",
-      "paloPrije": [
-        "structure.heading.word-styles"
-      ],
+      "paloPrije": [],
       "zatrazeno": [
         "bibliography-repair-fixer",
         "citation-bibliography-sync-fixer",
@@ -867,9 +922,7 @@
         }
       ],
       "rijeseno": [],
-      "nerijeseno": [
-        "structure.heading.word-styles"
-      ],
+      "nerijeseno": [],
       "regresije": [],
       "integrityFailure": null
     },
@@ -894,7 +947,6 @@
         "bibliography-repair-fixer",
         "croatian-typography-fixer",
         "field-integrity-fixer",
-        "final-document-inspector-fixer",
         "section-surgery-fixer"
       ],
       "bezUcinka": [
@@ -904,6 +956,10 @@
         },
         {
           "fixerId": "consistency-fixer",
+          "reason": "no-target"
+        },
+        {
+          "fixerId": "final-document-inspector-fixer",
           "reason": "no-target"
         },
         {
@@ -938,7 +994,6 @@
         "bibliography-repair-fixer",
         "croatian-typography-fixer",
         "field-integrity-fixer",
-        "final-document-inspector-fixer",
         "section-surgery-fixer"
       ],
       "bezUcinka": [
@@ -948,6 +1003,10 @@
         },
         {
           "fixerId": "consistency-fixer",
+          "reason": "no-target"
+        },
+        {
+          "fixerId": "final-document-inspector-fixer",
           "reason": "no-target"
         },
         {
@@ -977,7 +1036,6 @@
       "promijenili": [
         "croatian-typography-fixer",
         "empty-paragraph-fixer",
-        "final-document-inspector-fixer",
         "link-doi-fixer"
       ],
       "bezUcinka": [
@@ -988,6 +1046,10 @@
         {
           "fixerId": "field-integrity-fixer",
           "reason": "already-ok"
+        },
+        {
+          "fixerId": "final-document-inspector-fixer",
+          "reason": "no-target"
         }
       ],
       "rijeseno": [],
@@ -1009,12 +1071,15 @@
         "link-doi-fixer"
       ],
       "promijenili": [
-        "final-document-inspector-fixer",
         "link-doi-fixer"
       ],
       "bezUcinka": [
         {
           "fixerId": "consistency-fixer",
+          "reason": "no-target"
+        },
+        {
+          "fixerId": "final-document-inspector-fixer",
           "reason": "no-target"
         }
       ],
@@ -1045,7 +1110,6 @@
       "promijenili": [
         "croatian-typography-fixer",
         "empty-paragraph-fixer",
-        "final-document-inspector-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
@@ -1057,6 +1121,10 @@
         {
           "fixerId": "field-integrity-fixer",
           "reason": "already-ok"
+        },
+        {
+          "fixerId": "final-document-inspector-fixer",
+          "reason": "no-target"
         }
       ],
       "rijeseno": [
@@ -1073,8 +1141,7 @@
       "dokument": "fzsri--final--prijediplomski--uskladjen.docx",
       "profileId": "fzsri-zavrsni",
       "paloPrije": [
-        "page.margins",
-        "structure.heading.word-styles"
+        "page.margins"
       ],
       "zatrazeno": [
         "consistency-fixer",
@@ -1085,7 +1152,6 @@
       ],
       "promijenili": [
         "croatian-typography-fixer",
-        "final-document-inspector-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
@@ -1093,23 +1159,23 @@
         {
           "fixerId": "consistency-fixer",
           "reason": "no-target"
+        },
+        {
+          "fixerId": "final-document-inspector-fixer",
+          "reason": "no-target"
         }
       ],
       "rijeseno": [
         "page.margins"
       ],
-      "nerijeseno": [
-        "structure.heading.word-styles"
-      ],
+      "nerijeseno": [],
       "regresije": [],
       "integrityFailure": null
     },
     {
       "dokument": "fzsri--final--prijediplomski--word.docx",
       "profileId": "fzsri-zavrsni",
-      "paloPrije": [
-        "structure.heading.word-styles"
-      ],
+      "paloPrije": [],
       "zatrazeno": [
         "consistency-fixer",
         "croatian-typography-fixer",
@@ -1133,14 +1199,12 @@
         }
       ],
       "rijeseno": [],
-      "nerijeseno": [
-        "structure.heading.word-styles"
-      ],
+      "nerijeseno": [],
       "regresije": [],
       "integrityFailure": null
     }
   ],
-  "generatedAt": "2026-09-26T22:18:53.051Z",
-  "generatedFromCommit": "59cc82e212d6015ac8ee14a6c782e6a355fea5ba",
+  "generatedAt": "2026-11-29T13:01:56.217Z",
+  "generatedFromCommit": "2c999d11f568b4927db7420dced07918810f56ef",
   "generator": "npm run repair-net -- --write"
 }
