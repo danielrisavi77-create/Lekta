@@ -781,14 +781,9 @@ describe('A-08 i A-09: istinit promo i upload na dodir', () => {
     expect(oznaka).not.toMatch(/ocjene 100|popravi formu/);
   });
 
-  it('A-09: opis za dodir postoji uz sakriveni natpis za ispustanje, a @media (pointer:coarse) ih zamjenjuje', () => {
+  it('A-09: opis za dodir postoji uz sakriveni natpis za ispustanje, a ponasanje mjeri gate-mutations-intake-touch', () => {
     const dodir = ulaz().querySelector('.intake-hint-dodir');
     expect(tekst(dodir)).toBe('Word dokument (.docx) s ovog uređaja');
     expect(dodir!.getAttribute('aria-hidden')).toBe('true');
-    const css = bezCssKomentara(CSS).replace(/\s+/g, '');
-    expect(css).toContain('.intake-hint-dodir{display:none}');
-    const blok = css.slice(css.indexOf('@media(pointer:coarse){'));
-    expect(blok).toContain('.intake-hint{display:none}');
-    expect(blok).toMatch(/\.intake-hint-dodir\{display:block;/);
   });
 });

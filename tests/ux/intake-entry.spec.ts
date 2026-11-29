@@ -629,3 +629,22 @@ test('T89: bez site keyja Turnstile se ne ucitava i ne blokira ulaz', async ({ p
   await expect(page.locator('[data-lekta-captcha]')).toHaveCount(0);
   expect(cloudflare, 'build bez kljuca je zvao Turnstile').toEqual([]);
 });
+
+test.describe('A-09: natpis uploada prema vrsti pokazivaca', () => {
+  test.describe('dodir', () => {
+    test.use({ hasTouch: true, isMobile: true });
+    test('(pointer: coarse): opis uredjaja umjesto "ili ispusti"', async ({ page }) => {
+      await page.goto('/');
+      await expect(page.locator('#intakeHint')).toBeHidden();
+      await expect(page.locator('.intake-hint-dodir')).toBeVisible();
+      await expect(page.locator('.intake-hint-dodir')).toHaveText('Word dokument (.docx) s ovog uređaja');
+    });
+  });
+  test.describe('mis', () => {
+    test('(pointer: fine): "ili ispusti" ostaje, opis za dodir skriven', async ({ page }) => {
+      await page.goto('/');
+      await expect(page.locator('#intakeHint')).toBeVisible();
+      await expect(page.locator('.intake-hint-dodir')).toBeHidden();
+    });
+  });
+});
