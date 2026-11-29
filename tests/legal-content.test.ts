@@ -6,7 +6,8 @@
  * placeholder stringova, te determinizam (modal === stranica po konstrukciji).
  */
 import { describe, it, expect } from 'vitest';
-import { BETA_FOOTER_NOTE, legalDocuments, TERMS_VERSION, type LegalDocKind } from '../src/legal/legal-content';
+import { BETA_FOOTER_NOTE, LOCAL_DOCUMENT_HOURS, LOCAL_DOCUMENT_HOURS_TEXT, legalDocuments, TERMS_VERSION, type LegalDocKind } from '../src/legal/legal-content';
+import { LOCAL_DOCUMENT_TTL_MS } from '../src/session/local-document-session';
 import { findLegalPlaceholders } from '../scripts/lib/legal-placeholders.mjs';
 
 const KINDS: LegalDocKind[] = ['privacy', 'terms', 'disclaimer', 'purchase', 'processing', 'cookies', 'guarantee'];
@@ -37,6 +38,16 @@ describe('legal-content', () => {
   // K5: provjera izvora u korpusu je nova svrha obrade uz placeni popravak. Dvije stvari moraju
   // ostati napisane: da nikakav podatak ne izlazi iz Lekte (korpus je nasa baza, ne vanjski servis)
   // i da promasaj NIJE dokaz nepostojanja. Bez drugoga bi pravni tekst obecavao vise nego alat moze.
+  it('D-10 rok lokalne pohrane u pravnom tekstu je jednak stvarnom roku (LOCAL_DOCUMENT_TTL_MS)', () => {
+    expect(LOCAL_DOCUMENT_HOURS * 60 * 60 * 1000).toBe(LOCAL_DOCUMENT_TTL_MS);
+    expect(LOCAL_DOCUMENT_HOURS_TEXT).toBe('24 sata');
+    for (const kind of ['privacy', 'cookies'] as LegalDocKind[]) {
+      const html = docs[kind].html;
+      if (kind === 'privacy' && !html.includes('IndexedDB')) continue;
+      expect(html, kind).toContain(`najdulje ${LOCAL_DOCUMENT_HOURS_TEXT}`);
+    }
+  });
+
   it('K5: privacy i processing opisuju provjeru izvora bez slanja trecim stranama', () => {
     for (const kind of ['privacy', 'processing'] as LegalDocKind[]) {
       const html = docs[kind].html;
