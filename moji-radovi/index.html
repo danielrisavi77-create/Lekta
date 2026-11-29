@@ -34,7 +34,6 @@
         <a class="site-chrome__work" data-site-chrome-dest="my-work" href="/moji-radovi/">Moji radovi</a>
 
         <button class="site-chrome__plate" type="button" data-site-chrome-profile aria-haspopup="dialog" aria-expanded="false"><span class="site-chrome__plate-dot" aria-hidden="true"></span><span data-site-chrome-profile-label>Odaberi profil</span></button>
-        <button class="btn btn-ghost btn-sm hidden" id="authEntry" data-auth-entry type="button">Prijava</button>
         <button class="lampa-btn" id="displayBtn" type="button" aria-label="Prilagodi prikaz" aria-expanded="false" aria-controls="lektaPrikazPanel" title="Prilagodi prikaz"><i data-lucide="sliders-horizontal"></i></button>
         <button class="lampa-btn" id="themeBtn" type="button" aria-label="Lampa: promijeni osvjetljenje" title="Radna lampa / danje svjetlo"><i data-lucide="lamp"></i></button>
         <a class="site-chrome__stamp" href="/">Provjeri rad <span aria-hidden="true">&darr;</span></a>
@@ -63,7 +62,7 @@
     <div class="ks-sec-head">
       <div class="ks-sec-k">na ovom uređaju</div>
       <h1>Moji radovi</h1>
-      <p class="ks-sec-sub">Dokumenti koje si otvorio ostaju u pregledniku, na ovom uređaju. Ne šalju se nikamo i nestaju sami nakon 24 sata.</p>
+      <p class="ks-sec-sub" id="localRetention">Dokumenti koje si otvorio ostaju u pregledniku, na ovom uređaju, najdulje 24 sata. Ne šalju se nikamo, osim kad izričito pokreneš uslugu koja to traži, poput automatskog popravka.</p>
     </div>
     <div id="localWork" class="mw-list" aria-live="polite" aria-busy="true">
       <p class="mw-note">Čitam lokalnu pohranu&hellip;</p>
