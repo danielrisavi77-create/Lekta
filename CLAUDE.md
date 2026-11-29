@@ -37,17 +37,24 @@ Ugovor: isti vidljivi autorski tekst prije i poslije Word `Fields.Update()`; izn
 2. **Prije commita:** `npm run orphan-scan`, ciljani testovi dirnutih domena i
    `node scripts/with-gate-lock.mjs tsc -- npx tsc --noEmit` ako je dirnut tip. Domenski gate
    ispod vrijedi samo kad diras tu domenu.
-3. **Prije spajanja:** CI na zadnjem commitu PR-a, obvezne provjere zelene (`build-gate` 20 i 24,
-   `vitest-gate`, `ux-gate`, `dist-gate`, `conformance-matrix`, `unittest (3.12)`, `pr-opis`).
+3. **Prije spajanja:** CI na zadnjem commitu PR-a, obvezne provjere zelene (`check`, `build-gate`
+   20 i 24, `vitest-gate`, `ux-gate`, `dist-gate`, `conformance-matrix`, `unittest (3.12)`,
+   `pr-opis`). `check` je agregat poslova u `check.yml` i ukljucuje zatvoreni krug (`closed-loop`).
    Zeleni izlaz bez Vitest retka `Test Files` nije dokaz.
 
-Puni lokalni `npm run check` (trazi Deno) treba samo za `release:check` i kad CI nije dostupan.
+Spajanje: tko spaja, ukljuci `gh pr merge <broj> --auto --merge` cim je opis valjan; GitHub spaja
+sam kad su obvezne provjere zelene, pa CI ne treba cekati u petlji. Puni lokalni `npm run check`
+(trazi Deno) treba samo za `release:check` i kad CI nije dostupan; lokalno se vrti samo ono sto
+je promjena dirnula.
 Stanje mastera: `npm run master-ci` (zeleno, CRVENO ili NE ZNAM; nepoznato nije zeleno).
 
 ## Verifikacija
 
-- Novi gard: cisti baseline i mutacija u `tests/gate-mutations*.test.ts`; novi mehanizam ima vlastiti
-  izravni signal, a generator testa dokazuje da proizvodi ciljanu klasu ulaza.
+- Novi gard ima cisti baseline i negativnu kontrolu koja ga obara. Zasebna mutacija u
+  `tests/gate-mutations*.test.ts` obvezna je samo za gard nad bodovanjem, popravkom (repair),
+  privatnoscu, naplatom ili sigurnoscu; ostalima je dovoljna negativna kontrola u istoj datoteci.
+  Novi mehanizam ima vlastiti izravni signal, a generator testa dokazuje ciljanu klasu ulaza.
+- Test dokazuje jedno ponasanje jednom: ne dupliciraj tvrdnju koju drugi test vec dokazuje.
 - Idempotencija dvama prolazima (drugi je no-op). Djelomican pad pipelinea obara mjerenje.
 - Tekst normalizira CR, binarne fixture sirovi bajtovi. `git status`, izlazni kod ili zbroj nisu
   odgovor na drugo pitanje.
