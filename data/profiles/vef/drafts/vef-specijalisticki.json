@@ -7,7 +7,9 @@
       "scope": "body",
       "modalitySource": "mechanical",
       "checkId": "font",
-      "value": ["Times New Roman"],
+      "value": [
+        "Times New Roman"
+      ],
       "category": "format",
       "label": "Font",
       "machineCheckable": true,
@@ -15,9 +17,12 @@
       "sourceId": "vef-specijalisticki-oblikovanje-2018",
       "sourcePage": "PDF, str. 1, uvodni odlomak",
       "quote": "pismo veličine 12 tipografskih točaka tipa Times New Roman s obvezatnom potporom svih hrvatskih znakova",
-      "status": "draft",
-      "scored": false,
-      "note": "Nacrt je doslovno izvučen iz snapshotiranih službenih uputa i čeka ljudsku potvrdu prije objave ili bodovanja."
+      "status": "verified",
+      "scored": true,
+      "note": "Nacrt je doslovno izvučen iz snapshotiranih službenih uputa i čeka ljudsku potvrdu prije objave ili bodovanja. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-09",
+      "verifiedHash": "beade216bc460543083c30262355e52503a09335366acc3b2b08593a7c3ece5d"
     },
     {
       "ruleId": "vef-specijalisticki--font-size",
@@ -25,7 +30,9 @@
       "scope": "body",
       "modalitySource": "mechanical",
       "checkId": "font-size",
-      "value": [12],
+      "value": [
+        12
+      ],
       "category": "format",
       "label": "Veličina slova",
       "machineCheckable": true,
@@ -33,9 +40,12 @@
       "sourceId": "vef-specijalisticki-oblikovanje-2018",
       "sourcePage": "PDF, str. 1, uvodni odlomak",
       "quote": "pismo veličine 12 tipografskih točaka",
-      "status": "draft",
-      "scored": false,
-      "note": "Nacrt je doslovno izvučen iz snapshotiranih službenih uputa i čeka ljudsku potvrdu prije objave ili bodovanja."
+      "status": "verified",
+      "scored": true,
+      "note": "Nacrt je doslovno izvučen iz snapshotiranih službenih uputa i čeka ljudsku potvrdu prije objave ili bodovanja. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-09",
+      "verifiedHash": "beade216bc460543083c30262355e52503a09335366acc3b2b08593a7c3ece5d"
     },
     {
       "ruleId": "vef-specijalisticki--lines-per-page",
@@ -54,8 +64,12 @@
       "sourceId": "vef-specijalisticki-oblikovanje-2018",
       "sourcePage": "PDF, str. 1, uvodni odlomak",
       "quote": "u dvostrukom proredu (28-32 retka po stranici; pismo veličine 12 tipografskih točaka tipa Times New Roman",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-09",
+      "verifiedHash": "beade216bc460543083c30262355e52503a09335366acc3b2b08593a7c3ece5d",
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     },
     {
       "ruleId": "vef-specijalisticki--line-spacing",
@@ -71,9 +85,12 @@
       "sourceId": "vef-specijalisticki-oblikovanje-2018",
       "sourcePage": "PDF, str. 1, uvodni odlomak",
       "quote": "u dvostrukom proredu",
-      "status": "draft",
-      "scored": false,
-      "note": "Nacrt ostaje nebodovan. Formulacija 28-32 retka po stranici ne dokazuje jednoznačno brojčani prored 2; presudu donosi vlasnik."
+      "status": "verified",
+      "scored": true,
+      "note": "Nacrt ostaje nebodovan. Formulacija 28-32 retka po stranici ne dokazuje jednoznačno brojčani prored 2; presudu donosi vlasnik. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-09",
+      "verifiedHash": "beade216bc460543083c30262355e52503a09335366acc3b2b08593a7c3ece5d"
     },
     {
       "ruleId": "vef-specijalisticki--margins",
@@ -81,7 +98,12 @@
       "scope": "whole",
       "modalitySource": "mechanical",
       "checkId": "margins",
-      "value": {"top": 2.5, "right": 2.5, "bottom": 2.5, "left": 2.5},
+      "value": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
       "category": "format",
       "label": "Margine",
       "machineCheckable": true,
@@ -89,9 +111,12 @@
       "sourceId": "vef-specijalisticki-oblikovanje-2018",
       "sourcePage": "PDF, str. 1, uvodni odlomak",
       "quote": "sa slobodnim rubnicima od 2,5 cm",
-      "status": "draft",
-      "scored": false,
-      "note": "Nacrt je doslovno izvučen iz snapshotiranih službenih uputa i čeka ljudsku potvrdu prije objave ili bodovanja."
+      "status": "verified",
+      "scored": true,
+      "note": "Nacrt je doslovno izvučen iz snapshotiranih službenih uputa i čeka ljudsku potvrdu prije objave ili bodovanja. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-09",
+      "verifiedHash": "beade216bc460543083c30262355e52503a09335366acc3b2b08593a7c3ece5d"
     },
     {
       "ruleId": "vef-specijalisticki--paper-size",
@@ -107,9 +132,12 @@
       "sourceId": "vef-specijalisticki-oblikovanje-2018",
       "sourcePage": "PDF, str. 1, uvodni odlomak",
       "quote": "papiru standardne veličine (A4, 210x297 mm)",
-      "status": "draft",
-      "scored": false,
-      "note": "Nacrt je doslovno izvučen iz snapshotiranih službenih uputa i čeka ljudsku potvrdu prije objave ili bodovanja."
+      "status": "verified",
+      "scored": true,
+      "note": "Nacrt je doslovno izvučen iz snapshotiranih službenih uputa i čeka ljudsku potvrdu prije objave ili bodovanja. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-09",
+      "verifiedHash": "beade216bc460543083c30262355e52503a09335366acc3b2b08593a7c3ece5d"
     },
     {
       "ruleId": "vef-specijalisticki--page-numbers",
@@ -125,9 +153,12 @@
       "sourceId": "vef-specijalisticki-oblikovanje-2018",
       "sourcePage": "PDF, str. 1, uvodni odlomak",
       "quote": "Sve stranice osim naslovnice moraju biti numerirane",
-      "status": "draft",
-      "scored": false,
-      "note": "Nacrt zahtijeva provjeru ponašanja postojećeg page-numbers checka za naslovnicu prije ljudske potvrde."
+      "status": "verified",
+      "scored": true,
+      "note": "Nacrt zahtijeva provjeru ponašanja postojećeg page-numbers checka za naslovnicu prije ljudske potvrde. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-09",
+      "verifiedHash": "beade216bc460543083c30262355e52503a09335366acc3b2b08593a7c3ece5d"
     },
     {
       "ruleId": "vef-specijalisticki--toc",
@@ -143,9 +174,12 @@
       "sourceId": "vef-specijalisticki-oblikovanje-2018",
       "sourcePage": "PDF, str. 2, odjeljak 4. Sadržaj specijalističkog rada",
       "quote": "Sadržaj specijalističkog rada navodi poglavlja i brojeve stranica na kojima poglavlja započinju",
-      "status": "draft",
-      "scored": false,
-      "note": "Nacrt je doslovno izvučen iz snapshotiranih službenih uputa i čeka ljudsku potvrdu prije objave ili bodovanja."
+      "status": "verified",
+      "scored": true,
+      "note": "Nacrt je doslovno izvučen iz snapshotiranih službenih uputa i čeka ljudsku potvrdu prije objave ili bodovanja. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-09",
+      "verifiedHash": "beade216bc460543083c30262355e52503a09335366acc3b2b08593a7c3ece5d"
     }
   ],
   "generatedAt": "2026-09-25",
