@@ -68,6 +68,18 @@ describe('razvojni CI i release gate su dvije razlicite strogosti', () => {
     expect(CHECK_YML).not.toContain('LEKTA_REQUIRE_RELEASE_PROOF');
   });
 
+  it('deploy preview i branch deploy su meki, produkcija ostaje tvrda', () => {
+    // Preview ne objavljuje nista, a dokaz je vezan uz otisak stabla pa pada na svakom PR-u (pad 2026-10 do 2026-12).
+    const kontekst = (ime: string) => new RegExp(`\\[context\\.${ime}\\.environment\\]([\\s\\S]*?)(?=\\n\\[|$)`).exec(NETLIFY)?.[1] ?? '';
+    for (const ime of ['deploy-preview', 'branch-deploy']) {
+      expect(kontekst(ime), `${ime} mora iskljuciti tvrdi dokaz`).toMatch(/LEKTA_REQUIRE_RELEASE_PROOF\s*=\s*"0"/);
+    }
+    // Negativna kontrola: produkcijski kontekst ne smije dobiti vlastito ublazavanje.
+    expect(NETLIFY).not.toMatch(/\[context\.production\.environment\]/);
+    const baza = /\[build\.environment\]([\s\S]*?)(?=\n\[|$)/.exec(NETLIFY)?.[1] ?? '';
+    expect(baza).toMatch(/LEKTA_REQUIRE_RELEASE_PROOF\s*=\s*"1"/);
+  });
+
   it('periodicki nadzor ostaje blag: cron ne smije dobiti --strict-commit', () => {
     // Zakljucana objava namjerno zaostaje za masterom (vlasnik, 2026-09-09). Strogi mod ondje bi bio
     // stalna crvena koju svi nauce ignorirati, i time bi se izgubio i signal koji nadzor daje.
