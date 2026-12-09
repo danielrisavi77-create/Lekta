@@ -1,0 +1,314 @@
+[
+  {
+    "naziv": "font bez oznake",
+    "source": "profile",
+    "params": {
+      "fontName": "Times New Roman"
+    }
+  },
+  {
+    "naziv": "font oznaka false",
+    "source": "profile",
+    "params": {
+      "fontName": "Times New Roman"
+    }
+  },
+  {
+    "naziv": "font oznaka kao string",
+    "source": "profile",
+    "params": {
+      "fontName": "Times New Roman"
+    }
+  },
+  {
+    "naziv": "font oznaka kao broj",
+    "source": "profile",
+    "params": {
+      "fontName": "Times New Roman"
+    }
+  },
+  {
+    "naziv": "font mentor Arial",
+    "source": "profile",
+    "params": {
+      "fontName": "Times New Roman"
+    }
+  },
+  {
+    "naziv": "font mentor malim slovima i razmacima",
+    "source": "profile",
+    "params": {
+      "fontName": "Times New Roman"
+    }
+  },
+  {
+    "naziv": "font mentor izvan dopustenog skupa",
+    "source": "profile",
+    "params": {
+      "fontName": "Times New Roman"
+    }
+  },
+  {
+    "naziv": "font mentor prazan",
+    "source": "profile",
+    "params": {
+      "fontName": "Times New Roman"
+    }
+  },
+  {
+    "naziv": "font mentor bez vrijednosti",
+    "source": "profile",
+    "params": {
+      "fontName": "Times New Roman"
+    }
+  },
+  {
+    "naziv": "font mentor s podmetnutom velicinom",
+    "source": "profile",
+    "params": {
+      "fontName": "Times New Roman"
+    }
+  },
+  {
+    "naziv": "font mentor uz deep",
+    "source": "profile",
+    "params": {
+      "fontName": "Times New Roman",
+      "deep": true
+    }
+  },
+  {
+    "naziv": "velicina mentor 11",
+    "source": "profile",
+    "params": {
+      "fontSizePt": 12
+    }
+  },
+  {
+    "naziv": "velicina mentor donja granica 8",
+    "source": "profile",
+    "params": {
+      "fontSizePt": 12
+    }
+  },
+  {
+    "naziv": "velicina mentor gornja granica 16",
+    "source": "profile",
+    "params": {
+      "fontSizePt": 12
+    }
+  },
+  {
+    "naziv": "velicina mentor ispod granice",
+    "source": "profile",
+    "params": {
+      "fontSizePt": 12
+    }
+  },
+  {
+    "naziv": "velicina mentor iznad granice",
+    "source": "profile",
+    "params": {
+      "fontSizePt": 12
+    }
+  },
+  {
+    "naziv": "velicina mentor kao string",
+    "source": "profile",
+    "params": {
+      "fontSizePt": 12
+    }
+  },
+  {
+    "naziv": "velicina mentor NaN",
+    "source": "profile",
+    "params": {
+      "fontSizePt": 12
+    }
+  },
+  {
+    "naziv": "velicina mentor s podmetnutim fontom",
+    "source": "profile",
+    "params": {
+      "fontSizePt": 12
+    }
+  },
+  {
+    "naziv": "velicina bez oznake",
+    "source": "profile",
+    "params": {
+      "fontSizePt": 12
+    }
+  },
+  {
+    "naziv": "velicina mentor preko dopustenog popisa fakulteta",
+    "source": "profile",
+    "params": {
+      "fontSizePt": 12,
+      "fontSizeAllowedPt": [
+        12,
+        11
+      ]
+    }
+  },
+  {
+    "naziv": "prored mentor 1",
+    "source": "profile",
+    "params": {
+      "multiplier": 1.5
+    }
+  },
+  {
+    "naziv": "prored mentor gornja granica 3",
+    "source": "profile",
+    "params": {
+      "multiplier": 1.5
+    }
+  },
+  {
+    "naziv": "prored mentor iznad granice",
+    "source": "profile",
+    "params": {
+      "multiplier": 1.5
+    }
+  },
+  {
+    "naziv": "prored mentor ispod granice",
+    "source": "profile",
+    "params": {
+      "multiplier": 1.5
+    }
+  },
+  {
+    "naziv": "prored mentor beskonacan",
+    "source": "profile",
+    "params": {
+      "multiplier": 1.5
+    }
+  },
+  {
+    "naziv": "prored mentor uz deep",
+    "source": "profile",
+    "params": {
+      "multiplier": 1.5,
+      "deep": true
+    }
+  },
+  {
+    "naziv": "margine mentor 3",
+    "source": "profile",
+    "params": {
+      "top": 2.5,
+      "right": 2.5,
+      "bottom": 2.5,
+      "left": 2.5
+    }
+  },
+  {
+    "naziv": "margine mentor granice 1 i 5",
+    "source": "profile",
+    "params": {
+      "top": 2.5,
+      "right": 2.5,
+      "bottom": 2.5,
+      "left": 2.5
+    }
+  },
+  {
+    "naziv": "margine mentor jedna iznad granice",
+    "source": "profile",
+    "params": {
+      "top": 2.5,
+      "right": 2.5,
+      "bottom": 2.5,
+      "left": 2.5
+    }
+  },
+  {
+    "naziv": "margine mentor jedna ispod granice",
+    "source": "profile",
+    "params": {
+      "top": 2.5,
+      "right": 2.5,
+      "bottom": 2.5,
+      "left": 2.5
+    }
+  },
+  {
+    "naziv": "margine mentor bez donje",
+    "source": "profile",
+    "params": {
+      "top": 2.5,
+      "right": 2.5,
+      "bottom": 2.5,
+      "left": 2.5
+    }
+  },
+  {
+    "naziv": "margine mentor s podmetnutim minimumom",
+    "source": "profile",
+    "params": {
+      "top": 2.5,
+      "right": 2.5,
+      "bottom": 2.5,
+      "left": 2.5
+    }
+  },
+  {
+    "naziv": "margine mentor preko fakultetskog minimuma",
+    "source": "profile",
+    "params": {
+      "top": 2.5,
+      "right": 2.5,
+      "bottom": 2.5,
+      "left": 2.5,
+      "minimum": true
+    }
+  },
+  {
+    "naziv": "margine mentor gdje fakultet propisuje samo bocne",
+    "source": "profile",
+    "params": {
+      "left": 2.5,
+      "right": 2.5
+    }
+  },
+  {
+    "naziv": "margine bez oznake",
+    "source": "profile",
+    "params": {
+      "top": 2.5,
+      "right": 2.5,
+      "bottom": 2.5,
+      "left": 2.5
+    }
+  },
+  {
+    "naziv": "poravnanje s oznakom nije mentorova dimenzija",
+    "source": "profile",
+    "params": {
+      "val": "both"
+    }
+  },
+  {
+    "naziv": "pravilo bez fakultetskog zapisa s oznakom",
+    "source": "client",
+    "params": {
+      "fontName": "Arial"
+    }
+  },
+  {
+    "naziv": "tudji fixer za fakultetsko pravilo s oznakom",
+    "source": "client",
+    "params": {
+      "multiplier": 2
+    }
+  },
+  {
+    "naziv": "bez profila s oznakom",
+    "source": "client",
+    "params": {
+      "fontName": "Arial"
+    }
+  }
+]
