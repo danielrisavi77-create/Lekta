@@ -7,8 +7,9 @@
  */
 
 import type { OverviewStats } from './admin-types';
+import { paymentInboxView } from './payment-inbox-alarm';
 import {
-  el, heroCard, statTile, funnel, computeDelta, seriesColors,
+  el, icon, heroCard, statTile, funnel, computeDelta, seriesColors,
   fmtCount, fmtEur, type GoodDirection, type IconName,
 } from './admin-charts';
 
@@ -43,6 +44,18 @@ export function renderOverviewSection(container: HTMLElement, stats: OverviewSta
   const s = seriesColors();
   const bento = el('div', 'bento');
   container.appendChild(bento);
+
+  // Alarm naplate (audit M3) ide PRVI i preko cijele sirine: placena uplata bez prava je jedini
+  // broj na ovoj stranici koji trazi radnju isti dan. Boja uvijek uz ikonu i tekst.
+  const inbox = paymentInboxView(stats.paymentInbox, Date.parse(stats.generatedAt) || Date.now());
+  const alarmWrap = el('div', 'c12');
+  alarmWrap.dataset.paymentInbox = inbox.level;
+  const banner = el('div', `banner ${inbox.level === 'ok' ? 'ok' : inbox.level === 'alarm' ? 'danger' : 'none'}`);
+  banner.appendChild(icon(inbox.level === 'ok' ? 'check' : 'warn'));
+  banner.appendChild(el('strong', undefined, inbox.title));
+  for (const line of inbox.lines) banner.appendChild(el('span', undefined, ` · ${line}`));
+  alarmWrap.appendChild(banner);
+  bento.appendChild(alarmWrap);
 
   const revDelta = computeDelta(stats.current.grossRevenueEur, stats.previous.grossRevenueEur, 'up');
   const hero = heroCard({

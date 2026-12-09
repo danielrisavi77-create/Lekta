@@ -2798,7 +2798,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
           "before": "2 operacija nad sekcijama nije primijenjeno",
         },
         {
-          "after": "bibliografija usklađena prema potvrđenom planu",
+          "after": "bibliografija usklađena prema potvrđenom planu; oznaka a/b nije dodana uz 4 zapisa (citat u tekstu, jedan zapis iste godine ili složen zapis)",
           "before": "5 bibliografskih zapisa",
         },
         {
@@ -2990,7 +2990,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "applied": true,
       "changelog": [
         {
-          "after": "bibliografija usklađena prema potvrđenom planu",
+          "after": "bibliografija usklađena prema potvrđenom planu; oznaka a/b nije dodana uz 4 zapisa (citat u tekstu, jedan zapis iste godine ili složen zapis)",
           "before": "5 bibliografskih zapisa",
         },
       ],

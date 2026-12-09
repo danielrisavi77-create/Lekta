@@ -41,7 +41,7 @@ import { pokretPrigusen, suprotnaTema, tamnoNaEkranu } from './display-prefs';
 export const SITE_CHROME_DESTINATIONS: ReadonlyArray<{ readonly id: string; readonly label: string; readonly href: string }> = [
   { id: 'how', label: 'Kako radi', href: '/saznaj-vise/#how' },
   { id: 'pricing', label: 'Cjenik', href: '/saznaj-vise/#cjenik' },
-  { id: 'tools', label: 'Pribor', href: '/alati.html' },
+  { id: 'tools', label: 'Alati', href: '/alati.html' },
   { id: 'faculties', label: 'Po fakultetu', href: '/fakulteti/' },
 ];
 

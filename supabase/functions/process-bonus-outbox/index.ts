@@ -21,7 +21,7 @@
 // (Bearer, NIKAD service role), fail-closed kao send-reminders i cleanup-orphan-repairs.
 //
 // deno-lint-ignore-file no-explicit-any
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.110.2';
+import { createClient } from 'npm:@supabase/supabase-js@2.110.2';
 import { isCronAuthorized } from '../_shared/cron-auth.ts';
 import { runReferrerRewardObligation, type ReferrerRewardDb } from './referrer-reward.ts';
 

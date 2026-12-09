@@ -13,7 +13,7 @@
 // skenira: esm.sh import mora biti EKSAKTNO pinan).
 //
 // deno-lint-ignore-file no-explicit-any
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.110.2';
+import { createClient } from 'npm:@supabase/supabase-js@2.110.2';
 import { INTEGRITY_RETENTION_DAYS } from '../../../src/integrity/integrity-consent.ts';
 import { corsHeadersFor } from '../_shared/cors.ts';
 import { hashClientIpSalted, requireTrustedClientIp } from '../_shared/hash-ip.ts';

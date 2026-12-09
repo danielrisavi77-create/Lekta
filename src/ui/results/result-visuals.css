@@ -1196,3 +1196,8 @@ summary.mt-kicker:focus-visible { outline: 2px solid var(--ck-accent, #c8102e); 
 .rs--pitanje p b,
 .outlook__manual li strong,
 .outlook__manual li b{font-weight:400;font-style:italic}
+
+/* Napomena o jedinici uz sazetak nalaza i popis izvora u odjeljku "Pravila i granice". */
+.fsum-jedinica { margin: 4px 0 0; color: var(--paper-muted, #6E6558) }
+.fsum-jedinica small { font-size: 12px; line-height: 1.4 }
+.result-trust__sources { margin: 4px 0 8px; padding-left: 18px }
