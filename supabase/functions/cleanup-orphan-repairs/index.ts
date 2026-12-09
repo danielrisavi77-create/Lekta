@@ -13,7 +13,7 @@
 // Brisanje ide Storage APIjem (ne SQL) jer SQL delete storage.objects retka NE uklanja fizicki objekt.
 //
 // deno-lint-ignore-file no-explicit-any
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.110.2';
+import { createClient } from 'npm:@supabase/supabase-js@2.110.2';
 import { isCronAuthorized } from '../_shared/cron-auth.ts';
 
 const SUPABASE_URL = Deno.env.get('SUPABASE_URL')!;

@@ -12,6 +12,7 @@
  */
 
 import { toReportWorkType } from '../report/report-work-type';
+import type { ReportWorkType } from '../report/pricing';
 import type { WaitlistCell } from './waitlist-detect';
 
 export interface WaitlistConfig {
@@ -26,7 +27,7 @@ export interface FacultyRequestBody {
   facultyId: string | null;
   facultyName: string | null;
   programId: string | null;
-  workType: 'seminarski' | 'zavrsni' | 'diplomski' | 'doktorski';
+  workType: ReportWorkType;
   email: string | null;
   source: string;
 }

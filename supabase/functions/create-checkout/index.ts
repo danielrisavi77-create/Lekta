@@ -13,7 +13,7 @@
 // nosi `automatic_payment_methods[allow_redirects]=never` (buildStripePaymentIntentParams): Stripe
 // tada ne nudi nijedan nacin placanja koji vodi na bankovnu ili vanjsku stranicu, a kartica s
 // 3D Secureom, Apple Pay i Google Pay (Z36) dovrsavaju se u okviru na stranici.
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.110.2';
+import { createClient } from 'npm:@supabase/supabase-js@2.110.2';
 import { createCheckoutHandler } from './handler.ts';
 
 // Obrada zahtjeva zivi u ./handler.ts; ovdje su samo okolina i Supabase klijenti.

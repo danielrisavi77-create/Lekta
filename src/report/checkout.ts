@@ -14,7 +14,7 @@
 
 import { isSoldByLektaCheckout, type Product } from '../catalog/products-catalog.ts';
 import { estimateWorkType, type WorkTypeSignals } from './work-type-estimate.ts';
-import { billableMismatch, isBillableWorkType, SPECIALIST_TIER_ENABLED, type BillableWorkType } from './billable-work-type.ts';
+import { billableMismatch, isBillableWorkType, type BillableWorkType } from './billable-work-type.ts';
 
 /** Ishod serverske provjere prava na checkout za dani proizvod i kontekst korisnika. */
 export type CheckoutResolution =
@@ -68,18 +68,16 @@ export function checkoutMismatch(
   selectedWorkType: string | null | undefined,
   signals: CheckoutMismatchSignals | null | undefined,
   confirmed: boolean,
-  specialistTier: boolean = SPECIALIST_TIER_ENABLED,
 ): CheckoutMismatchDecision {
   if (confirmed || !signals) return { block: false };
   // Prodajne vrste rada ukljucuju specijalisticki (0207): odluka je ista kao u repair-docx
-  // (billableMismatch). Uz prekidac M3 (SPECIALIST_TIER_ENABLED) specijalisticka naslovnica ne kupuje
-  // diplomski slot (odjeljak 18); do M3 vrijedi ponasanje prije M2.
+  // (billableMismatch). Od M3 specijalisticka naslovnica ne kupuje diplomski slot (odjeljak 18).
   if (!selectedWorkType || !isBillableWorkType(selectedWorkType)) return { block: false };
   const sig: WorkTypeSignals = {
     words: signals.words,
     titleMarker: (signals.titleMarker ?? null) as WorkTypeSignals['titleMarker'],
   };
-  const mm = billableMismatch(selectedWorkType, sig, (s) => estimateWorkType(s).workType, specialistTier);
+  const mm = billableMismatch(selectedWorkType, sig, (s) => estimateWorkType(s).workType);
   return mm.block && mm.suggestedWorkType ? { block: true, suggestedWorkType: mm.suggestedWorkType } : { block: false };
 }
 
@@ -194,6 +192,8 @@ export type CreateCheckoutOutcome =
     }
   | { kind: 'unauthorized' }
   | { kind: 'forbidden' }
+  /** Audit naplate M2: sesija je anonimna ili racun nema e-mail; placanje trazi povezan e-mail. */
+  | { kind: 'email_required' }
   | { kind: 'not_found' }
   | { kind: 'tier_mismatch'; suggestedWorkType: string }
   | { kind: 'error'; status?: number; message: string };
@@ -264,7 +264,10 @@ export async function createCheckout(
     return { kind: 'error', status: 200, message: 'nedostaje clientSecret' };
   }
   if (res.status === 401) return { kind: 'unauthorized' };
-  if (res.status === 403) return { kind: 'forbidden' };
+  if (res.status === 403) {
+    const data = (await res.json().catch(() => ({}))) as { error?: string };
+    return data?.error === 'email_required' ? { kind: 'email_required' } : { kind: 'forbidden' };
+  }
   if (res.status === 404) return { kind: 'not_found' };
   // 409: nedvosmislen nesklad vrste rada (tier_mismatch). Razlikuje se po error polju; klijent
   // na tier_mismatch ponudi predlozeni tier ili potvrdu.

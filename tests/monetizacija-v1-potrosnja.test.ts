@@ -1,26 +1,20 @@
 // @vitest-environment node
 /**
- * Monetizacija V1 (M2), krug 2: kupljeno pravo se mora moci POTROSITI, i to pod uvjetima pod kojima je
- * kupljeno. Tri nalaza pregleda, svaki s vlastitim izravnim signalom:
+ * Monetizacija V1 (M2 i M3): kupljeno pravo se mora moci POTROSITI, i to pod uvjetima pod kojima je
+ * kupljeno. Tri nalaza pregleda M2 i ukljucenje razine M3, svaki s vlastitim izravnim signalom:
  *
  *  1. Drugi FK entitlements -> products (upgraded_from_product_id) bi ugradnju `products(...)` u
  *     generate-report i repair-docx ucinio dvosmislenom (PGRST201), a greska se gutala pa bi placeni
  *     korisnik dobio 402. Signal: jedan FK kroz sve migracije (tests/monetizacija-v1-migracija.test.ts),
  *     eksplicitan hint u zajednickom upitu i provjera greske u oba potrosaca (ovdje).
- *  2. "specijalisticki prolazi kroz cijeli pricing/catalog/checkout/entitlement tok" (odjeljak 29),
- *     SERVERSKI dio: potrosaci su vrstu rada provjeravali klijentskim popisom (isReportWorkType) i
- *     odbijali je s 400. Signal: cijeli serverski tok od resolveCheckout do vezanog slota, s vrstom
- *     rada provjerenom ISTIM validatorom kao handler (isBillableWorkType), bez casta. Krug 3: server
- *     vise ne dopusta fallback specijalisticki -> diplomski (odjeljak 18) ni na kupnji ni na popravku,
- *     ALI tek uz prekidac M3 (krug 4, SPECIALIST_TIER_ENABLED): do M3 klijent specijalisticki ne nudi,
- *     pa server prema njemu ni ne predlaze ni ne blokira. KRITERIJ JE DJELOMICAN DO M3: klijentski dio
- *     (pricing selector, WORK_TYPE_TIERS/ORDER, picker) i blokada fallbacka nisu ukljuceni u M2, pa je
- *     kriterij u izvjestaju "djelomicno, ceka M3", ne "ispunjeno". Testovi ispod to stanje ZAKLJUCAVAJU.
+ *  2. "specijalisticki prolazi kroz cijeli pricing/catalog/checkout/entitlement tok" (odjeljak 29).
+ *     Signal: cijeli serverski tok od resolveCheckout do vezanog slota, s vrstom rada provjerenom ISTIM
+ *     validatorom kao handler (isBillableWorkType), bez casta. M3 (odluka vlasnika 2026-12-09) je
+ *     ukljucio i klijentski dio: izbornik, cjenik (16,99 EUR, prozor 21 dan kao slot_specijalisticki u
+ *     0207) i checkout. Prekidac SPECIALIST_TIER_ENABLED je uklonjen; fallback specijalisticki ->
+ *     diplomski (odjeljak 18) ne postoji ni na kupnji ni na popravku ni u klijentskom mapiranju.
  *  3. "promjena buduceg kataloga ne oduzima staro pravo": prozor slota se citao iz zivog products.
  *     Signal: odluka o pristupu nad retkom sa snapshotom 180 i katalogom 90 veze slot na 180.
- *
- * Granica M3: klijentski izbornik i cjenik (src/report/pricing.ts) se NE mijenjaju; to se ovdje
- * izricito provjerava, da serverska vrsta rada ne procuri u klijent s cijenom.
  */
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
@@ -32,7 +26,8 @@ import {
   entitlementAccessProblems,
   entitlementConsumerProblems,
   specialistFallbackProblems,
-  specialistTierGateProblems,
+  specialistTierLiveInput,
+  specialistTierProblems,
 } from './helpers/monetizacija-v1-guards';
 import { mapProductRow } from '../src/catalog/products-catalog';
 import { resolveCheckout } from '../src/report/checkout';
@@ -40,7 +35,7 @@ import { buildEntitlementInsert } from '../src/report/webhook';
 import { decideReportAccess } from '../src/report/slot-logic';
 import { computeFingerprint } from '../src/fingerprint/fingerprint';
 import { WORK_TYPE_ORDER, WORK_TYPE_TIERS, isReportWorkType } from '../src/report/pricing';
-import { BILLABLE_WORK_TYPES, SPECIALIST_TIER_ENABLED, billableMismatch, isBillableWorkType } from '../src/report/billable-work-type';
+import { BILLABLE_WORK_TYPES, billableMismatch, isBillableWorkType } from '../src/report/billable-work-type';
 import { ENTITLEMENT_ACCESS_SELECT, entitlementRowFromDb, entitlementRowsFromDb, readAccessRows } from '../src/report/entitlement-access';
 import { checkoutMismatch } from '../src/report/checkout';
 import { estimateWorkType } from '../src/report/work-type-estimate';
@@ -84,21 +79,41 @@ describe('nalaz 1: ugradnja proizvoda je jednoznacna i greska upita nije "nema p
   });
 });
 
-describe('nalaz 2, kriterij DJELOMICAN do M3: "specijalisticki prolazi kroz cijeli pricing/catalog/checkout/entitlement tok"', () => {
+describe('nalaz 2, kriterij ISPUNJEN od M3: "specijalisticki prolazi kroz cijeli pricing/catalog/checkout/entitlement tok"', () => {
   const products = new Map(seededProducts().map((s) => [String(s.row.id), s]));
 
-  it('kriterij je DJELOMICAN do M3: serverski dio (katalog, checkout, pravo, potrosnja) prihvaca specijalisticki, klijentski izbornik i cjenik ga ne nude, a prekidac M3 je iskljucen', () => {
-    // Ovaj test NE tvrdi da je kriterij ispunjen. Tvrdi tocno stanje prije M3; M3 ga mora promijeniti.
-    expect(SPECIALIST_TIER_ENABLED).toBe(false);
+  it('M3: klijent i server nude istu naplatnu razinu specijalisticki, izmedju diplomskog i doktorskog', () => {
     expect(BILLABLE_WORK_TYPES).toEqual(['seminarski', 'zavrsni', 'diplomski', 'specijalisticki', 'doktorski']);
+    expect(WORK_TYPE_ORDER).toEqual(BILLABLE_WORK_TYPES);
     expect(isBillableWorkType('specijalisticki')).toBe(true);
+    expect(isReportWorkType('specijalisticki')).toBe(true);
     expect(isBillableWorkType('specialist')).toBe(false);
     expect(isBillableWorkType('diplomski ')).toBe(false);
-    expect(isReportWorkType('specijalisticki')).toBe(false);
-    expect(WORK_TYPE_ORDER).toEqual(['seminarski', 'zavrsni', 'diplomski', 'doktorski']);
-    expect(Object.keys(WORK_TYPE_TIERS)).not.toContain('specijalisticki');
     // Nijedna cijena ni prozor u serverskom modulu vrste rada.
     expect(read('src', 'report', 'billable-work-type.ts').replace(/\/\*[\s\S]*?\*\/|\/\/[^\n]*/g, '')).not.toMatch(/\d+\.\d{2}/);
+  });
+
+  it('M3: klijentski cjenik = baza (16,99 EUR, 21 dan), specialist se svuda naplacuje kao specijalisticki', () => {
+    expect(specialistTierProblems(specialistTierLiveInput())).toEqual([]);
+    expect(WORK_TYPE_TIERS.specijalisticki).toMatchObject({ priceEur: 16.99, windowDays: 21, label: 'Specijalistički rad' });
+  });
+
+  it('negativna kontrola: povratak na stanje prije M3 (specialist -> diplomski, bez razine u cjeniku) obara gard', () => {
+    const ziv = specialistTierLiveInput();
+    const { specijalisticki: _ukloni, ...bezSpec } = ziv.tiers;
+    const prijeM3 = {
+      ...ziv,
+      order: ['seminarski', 'zavrsni', 'diplomski', 'doktorski'],
+      tiers: bezSpec,
+      toReport: (wt: string) => (wt === 'specialist' ? 'diplomski' : ziv.toReport(wt)),
+      scopeMap: { ...ziv.scopeMap, specialist: 'diplomski' },
+    };
+    expect(specialistTierProblems(prijeM3)).toEqual([
+      'klijentski izbornik (WORK_TYPE_ORDER) ne nudi specijalisticki',
+      'WORK_TYPE_TIERS nema specijalisticki (nema cijene ni prozora u klijentu)',
+      'toReportWorkType (klijent): specialist -> diplomski (fallback umjesto naplate specijalistickog)',
+      'data/work-type-scope.json reportWorkTypeMap: specialist -> diplomski (fallback umjesto naplate specijalistickog)',
+    ]);
   });
 
   it.each([
@@ -152,51 +167,31 @@ describe('nalaz 2, kriterij DJELOMICAN do M3: "specijalisticki prolazi kroz cije
     expect(entitlementRowFromDb(redak)).toBeNull();
   });
 
-  it('blokada jeftinije vrste: specijalisticki blokira samo doktorska naslovnica; ostale vrste doslovno kao prije', () => {
+  it('blokada jeftinije vrste: specijalisticku razinu blokira samo doktorska naslovnica; nize vrste blokira specijalisticka naslovnica', () => {
     const suggest = (s: Parameters<typeof estimateWorkType>[0]) => estimateWorkType(s).workType;
     expect(billableMismatch('specijalisticki', { words: 40_000, titleMarker: 'doctoral' }, suggest)).toEqual({ block: true, suggestedWorkType: 'doktorski' });
     expect(billableMismatch('specijalisticki', { words: 40_000, titleMarker: 'specialist' }, suggest)).toEqual({ block: false });
-    // Krug 3 (odjeljak 18) UZ prekidac M3: specijalisticka naslovnica na diplomskom slotu se blokira.
-    expect(billableMismatch('diplomski', { words: 20_000, titleMarker: 'specialist' }, suggest, true)).toEqual({ block: true, suggestedWorkType: 'specijalisticki' });
-    // Krug 4, prije M3 (zadano): isto kao prije M2.
-    expect(billableMismatch('diplomski', { words: 20_000, titleMarker: 'specialist' }, suggest)).toEqual({ block: false });
+    expect(billableMismatch('diplomski', { words: 20_000, titleMarker: 'specialist' }, suggest)).toEqual({ block: true, suggestedWorkType: 'specijalisticki' });
+    // Specijalisticki nema sidro opsega: volumen ga ne blokira (fail-open).
     expect(billableMismatch('specijalisticki', { words: 500_000, titleMarker: null }, suggest)).toEqual({ block: false });
     expect(billableMismatch('seminarski', { words: 5000, titleMarker: 'doctoral' }, suggest)).toEqual({ block: true, suggestedWorkType: 'doktorski' });
     expect(billableMismatch('doktorski', { words: 5000, titleMarker: 'seminar' }, suggest)).toEqual({ block: false });
+    expect(billableMismatch('doktorski', { words: 20_000, titleMarker: 'specialist' }, suggest)).toEqual({ block: false });
   });
 });
 
-describe('krug 4: prekidac M3 (SPECIALIST_TIER_ENABLED), oba stanja', () => {
-  it('ISKLJUCEN (zadano, prije M3): server ni ne predlaze ni ne blokira prema specijalistickom; odluka kao prije M2', () => {
-    expect(specialistTierGateProblems(billableMismatch, checkoutMismatch, SPECIALIST_TIER_ENABLED)).toEqual([]);
-  });
-
-  it('ISKLJUCEN: specijalisticka naslovnica na seminarskom daje prijedlog iz klijentske procjene, nikad specijalisticki', () => {
-    const suggest = (s: Parameters<typeof estimateWorkType>[0]) => estimateWorkType(s).workType;
-    for (const nize of ['seminarski', 'zavrsni', 'diplomski'] as const) {
-      const d = billableMismatch(nize, { words: 25_000, titleMarker: 'specialist' }, suggest);
-      expect(d.suggestedWorkType, nize).not.toBe('specijalisticki');
-    }
-    expect(checkoutMismatch('diplomski', { words: 25_000, titleMarker: 'specialist' }, false)).toEqual({ block: false });
-  });
-
-  it('prekidac i klijent su uskladjeni: server predlaze specijalisticki tocno onda kad ga klijent nudi', () => {
-    expect(SPECIALIST_TIER_ENABLED).toBe(isReportWorkType('specijalisticki'));
-    expect(SPECIALIST_TIER_ENABLED).toBe((WORK_TYPE_ORDER as readonly string[]).includes('specijalisticki'));
-  });
-
-  it('UKLJUCEN (M3): bez fallbacka specijalisticki -> nize na kupnji i popravku (odjeljak 18)', () => {
+describe('M3: bez fallbacka specijalisticki -> nize na kupnji i popravku (odjeljak 18)', () => {
+  it('kupnja (create-checkout) i potrosnja (repair-docx) ne propustaju specijalisticki rad na nizoj razini', () => {
     expect(specialistFallbackProblems(billableMismatch, checkoutMismatch)).toEqual([]);
   });
 
-  it('UKLJUCEN (M3), scenarij iz pregleda kruga 3: specijalisticki rad + odabran diplomski -> 409 s prijedlogom specijalisticki, potvrda prolazi', () => {
-    expect(checkoutMismatch('diplomski', { words: 25_000, titleMarker: 'specialist' }, false, true)).toEqual({ block: true, suggestedWorkType: 'specijalisticki' });
-    expect(checkoutMismatch('diplomski', { words: 25_000, titleMarker: 'specialist' }, true, true)).toEqual({ block: false });
-    // Ostale vrste doslovno kao prije kruga 3, u oba stanja.
-    for (const tier of [false, true]) {
-      expect(checkoutMismatch('diplomski', { words: 20_000, titleMarker: 'graduate' }, false, tier)).toEqual({ block: false });
-      expect(checkoutMismatch('seminarski', { words: 2000, titleMarker: 'graduate' }, false, tier)).toMatchObject({ block: true });
-    }
+  it('scenarij iz pregleda kruga 3: specijalisticki rad + odabran diplomski -> 409 s prijedlogom specijalisticki, potvrda prolazi', () => {
+    expect(checkoutMismatch('diplomski', { words: 25_000, titleMarker: 'specialist' }, false)).toEqual({ block: true, suggestedWorkType: 'specijalisticki' });
+    expect(checkoutMismatch('diplomski', { words: 25_000, titleMarker: 'specialist' }, true)).toEqual({ block: false });
+    expect(checkoutMismatch('specijalisticki', { words: 25_000, titleMarker: 'specialist' }, false)).toEqual({ block: false });
+    // Ostale vrste doslovno kao prije.
+    expect(checkoutMismatch('diplomski', { words: 20_000, titleMarker: 'graduate' }, false)).toEqual({ block: false });
+    expect(checkoutMismatch('seminarski', { words: 2000, titleMarker: 'graduate' }, false)).toMatchObject({ block: true });
   });
 });
 

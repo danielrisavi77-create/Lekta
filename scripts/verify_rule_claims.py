@@ -37,13 +37,9 @@ import re
 import sys
 import unicodedata
 
-try:
-    import fitz  # PyMuPDF
-except ImportError:  # pragma: no cover
-    print("PyMuPDF nije instaliran: pip install pymupdf", file=sys.stderr)
-    raise SystemExit(1)
-
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "lib"))
+from pdf_text import open_pdf  # noqa: E402  (pdfplumber, MIT; vidi scripts/lib/pdf_text.py)
 
 # Rijeci koje mijenjaju status tvrdnje iz obveze u nesto slabije ili uvjetovano.
 #
@@ -98,7 +94,7 @@ def page_text(rel_path: str, page: int) -> str:
     text = ""
     if os.path.exists(path):
         try:
-            doc = fitz.open(path)
+            doc = open_pdf(path)
             if 1 <= page <= doc.page_count:
                 text = doc[page - 1].get_text()
             doc.close()
@@ -171,7 +167,7 @@ def document_disclaimer(rel_path: str):
     path = os.path.join(ROOT, rel_path.replace("/", os.sep))
     if os.path.exists(path):
         try:
-            doc = fitz.open(path)
+            doc = open_pdf(path)
         except Exception:
             doc = None
         if doc is not None:

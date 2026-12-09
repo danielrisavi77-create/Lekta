@@ -91,6 +91,13 @@ export function findingSummary(
   };
 }
 
+/**
+ * Jedinice se razlikuju i to treba reci: "stvari" su nalazi u dokumentu, "mogu popraviti
+ * automatski" su nalazi koje stroj rjesava sam, a plan popravka broji pojedinacne zahvate (jedan
+ * nalaz moze imati vise zahvata, a neki traze tvoju potvrdu), pa su im brojke razlicite.
+ */
+const JEDINICA_POPRAVKA = 'Plan popravka broji pojedinačne zahvate, pa se njegov broj može razlikovati od broja nalaza.';
+
 /** Naslov sazetka. Jednina i mnozina se razlikuju, jer "1 stvari" izgleda kao kvar. */
 export function summaryNaslov(ukupno: number): string {
   if (ukupno === 0) return 'Nema otvorenih nalaza';
@@ -139,7 +146,8 @@ export function findingSummaryHtml(
       ? '<p class="fsum-auto">Automatski popravci nalaza nisu potvrđeni. Dodatna usklađivanja pregledaj u planu.</p>'
     // "mogu popraviti" je PRVO LICE (ja, Lekta), pa se ne mijenja po broju: "1 mogu popraviti"
     // i "3 mogu popraviti" su oba ispravna. Vlasnikova skica je vec tako napisana.
-    : `<p class="fsum-auto"><span>od toga</span> <b>${s.automatski}</b> mogu popraviti automatski${strop}</p>`;
+    : `<p class="fsum-auto"><span>od toga</span> <b>${s.automatski}</b> mogu popraviti automatski${strop}</p>`
+      + `<p class="fsum-jedinica"><small>${esc(JEDINICA_POPRAVKA)}</small></p>`;
   const ocjenaTile = s.ocjena === null
     ? `<div class="fsum-ocjena fsum-ocjena--nema" data-cockpit-score="none"><b>${s.provjerenoPravila}</b>`
       + `<span>Provjereno ${s.provjerenoPravila} ${pluralHr(s.provjerenoPravila, ['pravilo', 'pravila', 'pravila'])}</span>`
