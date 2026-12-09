@@ -1,6 +1,9 @@
 import { extractBodyParagraphs } from './typography-structure.ts';
 import { anchorTextOfXml } from '../repair/anchor-text.ts';
-import { TOC_ENTRY_TAIL } from './heading-structure.ts';
+
+// Lokalna kopija iz heading-structure.ts: taj modul uvozi bez .ts nastavka pa ga Edge (Deno)
+// funkcija repair-docx ne moze ucitati (build-gate check:edge, TS2307).
+const TOC_ENTRY_TAIL = /\t[.\s…]*\d+\s*$/;
 
 export type RequiredSectionKind =
   | 'summary-hr'
