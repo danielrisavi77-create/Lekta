@@ -263,7 +263,7 @@
       "finding": "citat odsjecen, recenica se nastavlja",
       "evidence": "sumfak-upute-zavrsni-diplomski-2024.docx, odjeljak \"Preporuke za tehničko oblikovanje rada\": citat \"rad se piše veličinom slova 11 ili 12 pt, prored 1,15\" je CIJELI odlomak (natuknica, word/document.xml). \"Nastavak\" je sljedeca natuknica bez zavrsne interpunkcije: \"preporučuju se fontovi Arial, Times New Roman, Calibri\", koja je zasebno bodovano pravilo osi font.",
       "decision": "left-scored",
-      "decidedBy": "Claude Opus 5.5 (agent, 2026-12-09)",
+      "decidedBy": "agent (nalog vlasnika 2026-12-09, odluka 2)",
       "decidedAt": "2026-12-09",
       "rationale": "Nema sto ispraviti: citat nije odsjecen nego je granica natuknice, a rep pripada drugoj osi i ne mijenja vrijednost [11, 12]. Biljezi se da ga sljedeca revizija ne prijavi kao nov."
     }
