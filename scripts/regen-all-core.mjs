@@ -27,8 +27,8 @@ import { classifyArtifact } from './projection-verify-core.mjs';
  * Razina: `fast` ide u rani CI posao (sekunde do par minuta), `heavy` samo u punom `regen:all`
  * i `regen:all --check` bez `--fast`. Razina je izmjerena (vidi docs/agents/REGEN_ALL.md), ne procijenjena.
  */
-export const FAST = 'fast';
-export const HEAVY = 'heavy';
+const FAST = 'fast';
+const HEAVY = 'heavy';
 
 /**
  * Poredak je topoloski po stvarnim ulazima generatora. Svaki korak: `id`, `cmd`, `outputs`
