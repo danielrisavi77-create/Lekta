@@ -1,0 +1,92 @@
+{
+  "profileId": "vuka-lovstvo-seminarski",
+  "entries": [
+    {
+      "ruleId": "vuka-lovstvo-seminarski--font-size",
+      "modality": "obligation",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "font-size",
+      "value": [
+        12
+      ],
+      "category": "format",
+      "label": "Velicina slova",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vuka-lovstvo-upute-2022",
+      "sourcePage": null,
+      "quote": "Visina teksta mora biti 12 točaka razumljivog fonta (Arial ili Times New Roman).",
+      "status": "draft",
+      "scored": false,
+      "autoFixable": true,
+      "fixerId": "font-fixer",
+      "lastVerified": null,
+      "reviewedBy": null
+    },
+    {
+      "ruleId": "vuka-lovstvo-seminarski--line-spacing",
+      "modality": "obligation",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "line-spacing",
+      "value": 1.5,
+      "category": "format",
+      "label": "Prored",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vuka-lovstvo-upute-2022",
+      "sourcePage": null,
+      "quote": "Prored među redovima mora biti 1.5.",
+      "status": "draft",
+      "scored": false,
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer",
+      "lastVerified": null,
+      "reviewedBy": null
+    },
+    {
+      "ruleId": "vuka-lovstvo-seminarski--page-count",
+      "modality": "recommendation",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "page-count",
+      "value": {
+        "min": 5,
+        "max": 10
+      },
+      "category": "scope",
+      "label": "Opseg rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vuka-lovstvo-upute-2022",
+      "sourcePage": null,
+      "quote": "Uobičajeni opseg seminarskog rada je između 5 i 10 stranica.",
+      "status": "draft",
+      "scored": false,
+      "autoFixable": false,
+      "lastVerified": null,
+      "reviewedBy": null
+    },
+    {
+      "ruleId": "vuka-lovstvo-seminarski--page-numbers",
+      "modality": "obligation",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "page-numbers",
+      "value": true,
+      "category": "format",
+      "label": "Numeracija stranica",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vuka-lovstvo-upute-2022",
+      "sourcePage": null,
+      "quote": "Stranice u radu moraju biti obrojčane počevši od UVODA. Brojevi stranica nalaze se u donjem desnom uglu",
+      "status": "draft",
+      "scored": false,
+      "autoFixable": false,
+      "lastVerified": null,
+      "reviewedBy": null
+    }
+  ]
+}

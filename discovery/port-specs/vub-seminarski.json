@@ -1,0 +1,111 @@
+{
+  "faculty": "vub",
+  "institution": "vub",
+  "catalogPrograms": [],
+  "sources": [
+    {
+      "id": "vub-sestrinstvo-upute-seminarski-2022",
+      "kind": "guidelines",
+      "title": "Upute za izradu seminarskog rada, strucni prijediplomski studij Sestrinstvo (Veleuciliste u Bjelovaru, 2022.)",
+      "url": "https://vub.hr/wp-content/uploads/2022/01/Upute-za-pisanje-seminarskog-rada.doc",
+      "publisher": "Veleuciliste u Bjelovaru, Studij sestrinstva",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/vub/vub-upute-seminarski-2022.doc",
+      "snapshotHash": "153ebd3a4ca91368779de04f2c583c0facb08ef141c4f25587aef3ecfb517def",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Autoritet: program-page (upute studija sestrinstva, prijediplomski). Word .doc, URL datiran 2022/01. Isti tekst kao diplomska inacica uz razliku u uglatim/okruglim zagradama pozivanja."
+    },
+    {
+      "id": "vub-sestrinstvo-diplomski-upute-seminarski-2024",
+      "kind": "guidelines",
+      "title": "Upute za izradu seminarskog rada, strucni diplomski studij Sestrinstvo (Veleuciliste u Bjelovaru, 2024.)",
+      "url": "https://vub.hr/wp-content/uploads/2024/12/Upute-za-pisanje-seminarskog-rada-diplomski-sestrinstvo.doc",
+      "publisher": "Veleuciliste u Bjelovaru, Studij sestrinstva",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/vub/vub-upute-seminarski-diplomski-sestrinstvo-2024.doc",
+      "snapshotHash": "433158752390621de450b0526f1de65f1d7bf4441edd61a9c13e31116efc6bd3",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Autoritet: program-page (upute studija sestrinstva, diplomski). Word .doc, URL datiran 2024/12. Ista pravila oblikovanja kao prijediplomska inacica."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "vub-sestrinstvo-seminarski",
+      "unitId": "vub",
+      "programs": [
+        "Stručni prijediplomski studij Sestrinstvo (seminarski rad)"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "Veleuciliste u Bjelovaru, seminarski rad (Sestrinstvo, prijediplomski)",
+      "verifiedAt": null,
+      "documentDate": "2022-01-01",
+      "rules": {},
+      "facts": [],
+      "note": "NACRT, bez bodovanja. Opseg: samo Studij sestrinstva (prijediplomski), naslovnica izvora. Margine: izvor navodi samo gornju, donju i desnu (25 mm); lijeva je u Word predlosku, pa margins nije draftan. Doc (Word 97-2003) snimka: tekst provjeren konverzijom u PDF (privremeno, nije u commitu). Opseg je u rijecima (2000 do 3500) kao preporuka.",
+      "sources": [
+        {
+          "title": "Upute za izradu seminarskog rada, strucni prijediplomski studij Sestrinstvo (Veleuciliste u Bjelovaru, 2022.)",
+          "url": "https://vub.hr/wp-content/uploads/2022/01/Upute-za-pisanje-seminarskog-rada.doc"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za izradu seminarskog rada, strucni prijediplomski studij Sestrinstvo (Veleuciliste u Bjelovaru, 2022.)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [],
+      "advisoryScope": [
+        "Format papira",
+        "Vrsta slova",
+        "Velicina slova",
+        "Obostrano poravnanje",
+        "Prored",
+        "Numeracija stranica",
+        "Opseg rada",
+        "Nacin citiranja"
+      ]
+    },
+    {
+      "id": "vub-sestrinstvo-diplomski-seminarski",
+      "unitId": "vub",
+      "programs": [
+        "Stručni diplomski studij Sestrinstvo (seminarski rad)"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "Veleuciliste u Bjelovaru, seminarski rad (Sestrinstvo, diplomski)",
+      "verifiedAt": null,
+      "documentDate": "2024-12-01",
+      "rules": {},
+      "facts": [],
+      "note": "NACRT, bez bodovanja. Opseg: samo Studij sestrinstva (diplomski), naslovnica izvora. Margine: izvor navodi samo gornju, donju i desnu (25 mm); lijeva je u Word predlosku, pa margins nije draftan. Doc (Word 97-2003) snimka: tekst provjeren konverzijom u PDF (privremeno, nije u commitu). Opseg je u rijecima (2000 do 3500) kao preporuka.",
+      "sources": [
+        {
+          "title": "Upute za izradu seminarskog rada, strucni diplomski studij Sestrinstvo (Veleuciliste u Bjelovaru, 2024.)",
+          "url": "https://vub.hr/wp-content/uploads/2024/12/Upute-za-pisanje-seminarskog-rada-diplomski-sestrinstvo.doc"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za izradu seminarskog rada, strucni diplomski studij Sestrinstvo (Veleuciliste u Bjelovaru, 2024.)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [],
+      "advisoryScope": [
+        "Format papira",
+        "Vrsta slova",
+        "Velicina slova",
+        "Obostrano poravnanje",
+        "Prored",
+        "Numeracija stranica",
+        "Opseg rada",
+        "Nacin citiranja"
+      ]
+    }
+  ]
+}
