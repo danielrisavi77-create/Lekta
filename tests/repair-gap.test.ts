@@ -102,12 +102,24 @@ describe('commitani izvjestaj', () => {
    * agromed-zavrsni, efri-specijalisticki, ffzg-svedski-zavrsni, geoteh-diplomski, geoteh-doktorski, geoteh-zavrsni, hig-zavrsni, medri-doktorski, medri-sanitarno-diplomski, mefst-doktorski, mefst-tribe-doktorski, mvi-diplomski, mvi-prijediplomski, pmf-biologija-zavrsni, pmf-geologija-zavrsni, vef-specijalisticki. Ostalih 6 je rupa u mjerenju, 5 je ispravna nula, a stvarni
    * P2-4 backlog je pet podatkovnih prijevoda.
    */
+  /*
+   * 2026-12-09, integracija profila (val 1 do 3): snimka 56 -> 50 (master -> grana). Nijedan profil
+   * s mastera nije presao u losiju klasu. Iz no-scored-rules (40) je po odluci vlasnika 2026-12-09
+   * (boduj nacrte vala 1) 16 profila izaslo iz izvjestaja jer su im bodovane formatne osi sada
+   * popravljive, a 3 su presla u drugu klasu (adu-kazalisna-rezija-diplomski i
+   * alu-novi-mediji-diplomski u not-repairable-by-nature, unidu-elektro-zavrsni u
+   * assisted-profile-gated). Od 77 novih profila u izvjestaju je 10: 7 no-scored-rules (ebus x2,
+   * fer, pfri, pravos-radno-pravo, ufri, vevu-fizioterapija), 1 assisted-profile-gated
+   * (unidu-fepr), 1 not-repairable-by-nature (uaos-odnosi-s-javnoscu), 1 rule-shape-unusable
+   * (ffri-pedagogija). Medusnimka 124 bila je artefakt bodovanih formatnih unosa bez autoFixable i
+   * fixerId; uzrok je popravljen u nacrtima. Jednakost ostaje.
+   */
   it('zatecena podjela ostaje vidljiva', () => {
-    expect(baked.summary.total).toBe(56);
-    expect(baked.summary['no-scored-rules']).toBe(40);
-    expect(baked.summary['assisted-profile-gated']).toBe(6);
-    expect(baked.summary['not-repairable-by-nature']).toBe(5);
-    expect(baked.summary['rule-shape-unusable']).toBe(5);
+    expect(baked.summary.total).toBe(50);
+    expect(baked.summary['no-scored-rules']).toBe(28);
+    expect(baked.summary['assisted-profile-gated']).toBe(8);
+    expect(baked.summary['not-repairable-by-nature']).toBe(8);
+    expect(baked.summary['rule-shape-unusable']).toBe(6);
   });
 
   it('profilna grana pokriva tocno sest osi, i to se ne smije tiho prosiriti', () => {

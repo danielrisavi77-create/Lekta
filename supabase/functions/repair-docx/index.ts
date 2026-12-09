@@ -41,7 +41,7 @@ import {
   REPAIR_BINARY_REQUEST_HEADER,
   REPAIR_BINARY_REQUEST_VALUE,
 } from '../../../src/report/repair-framing.ts';
-import { resolveParams, type ParamSource } from '../../../src/repair/param-authority.ts';
+import { resolveRequestParams, type ParamSource } from '../../../src/repair/param-authority.ts';
 import { isBillableWorkType, billableMismatch } from '../../../src/report/billable-work-type.ts';
 import { readAccessRows, type AccessDb } from '../../../src/report/entitlement-access.ts';
 import { decideReportAccess, REPAIR_RECHECK_SLOT_DAILY_CAP } from '../../../src/report/slot-logic.ts';
@@ -442,7 +442,9 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
       // 64 zahtjeva. Prekoracenje se ODBIJA glasno, ne preskace tiho.
       const budget = paramsWithinBudget(clientParams, r.fixerId);
       if (!budget.ok) return rejectBeforeWork({ error: 'bad_request', reason: budget.reason, fixerId: r.fixerId }, 400);
-      const resolved = resolveParams(profileRefForParams, ruleId, r.fixerId, clientParams);
+      // Mentorova iznimka: samo uz izricitu oznaku zahtjeva i vrijednost unutar granica
+      // (param-authority.ts, resolveRequestParams); paramSources je tada 'mentor-override'.
+      const resolved = resolveRequestParams(profileRefForParams, ruleId, r.fixerId, clientParams, r.mentorOverride);
       paramSources[ruleId] = resolved.source;
       requests.push({ fixerId: r.fixerId, ruleId, params: resolved.params });
     }
@@ -834,8 +836,9 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
       // Kanal A: 'pending' znaci da pohrana JOS traje i sucelje ne smije tvrditi da je kopija pohranjena.
       corpusContribution: corpusDecision === 'accepted' ? 'pending' : corpusDecision,
       localRepair: handoff.localRepair,
-      // ruleId -> je li ciljanu vrijednost izveo SERVER iz profila ('profile') ili je preuzeta od
-      // klijenta jer za to pravilo nema fakultetskog zapisa ('client'). Bez ovoga sucelje ne moze
+      // ruleId -> je li ciljanu vrijednost izveo SERVER iz profila ('profile'), je li preuzeta od
+      // klijenta jer za to pravilo nema fakultetskog zapisa ('client') ili je to mentorova iznimka
+      // koja je prosla granice ('mentor-override'). Bez ovoga sucelje ne moze
       // posteno razlikovati "popravljeno prema pravilu tvog fakulteta" od "popravljeno prema
       // opcoj preporuci", a upravo je ta razlika ono sto Lekta prodaje.
       paramSources,

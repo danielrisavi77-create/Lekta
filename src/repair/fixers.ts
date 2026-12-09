@@ -53,6 +53,8 @@ import { upperCaseHeadings } from './heading-case.ts';
 import { dominantBodyRunProperty, stripDirectFormatting, type RunLevelResult } from './run-level.ts';
 import { resolveTarget } from './target-constraint.ts';
 import { stripOrphanedEmptyParagraphs } from './paragraph-cleanup.ts';
+import { freezeFixedBoxParagraphs } from './fixed-box-guard.ts';
+import { insertChildInSchemaOrder } from './ooxml-child-order.ts';
 import { normalize, sectionName } from '../utils/helpers.ts';
 import { type ElementCaptionFixParams } from './element-caption-fixer.ts';
 import { type BibliographyRepairParams } from './bibliography-repair-fixer.ts';
@@ -236,6 +238,21 @@ function combineDeep(base: FixerOutput, parts: DocxXmlParts, deep: RunLevelResul
     beforeLabel: base.beforeLabel,
     afterLabel: `${base.afterLabel}; ${deepNote}`,
   };
+}
+
+/**
+ * Promjena stila Normal, stila tijela ili docDefaults ne smije stici do odlomaka u okvirima fiksne
+ * velicine (`w:txbxContent`, `w:framePr` s `w:hRule="exact"`): naslovnica se tada prelije i odreze.
+ * Vidi `fixed-box-guard.ts`. Vraca dijelove s novim stilovima i dokumentom u kojem takvi odlomci
+ * izravno cuvaju zatecene vrijednosti.
+ */
+function withFixedBoxesFrozen(parts: DocxXmlParts, stylesAfter: string): DocxXmlParts {
+  return { ...parts, stylesXml: stylesAfter, documentXml: frozenDocument(parts, stylesAfter) };
+}
+
+/** Jedino mjesto zamrzavanja (sidro mutacije u `tests/gate-mutations-repair-poredak.test.ts`). */
+function frozenDocument(parts: DocxXmlParts, stylesAfter: string): string {
+  return freezeFixedBoxParagraphs(parts.documentXml, parts.stylesXml, stylesAfter).xml;
 }
 
 // === Normal stil: provjera nadjacava li cilj (za sigurnost deep ciscenja) ===
@@ -431,7 +448,7 @@ export function fontFixer(
       afterParts.push(`Veličina: ${halfPointsToPtLabel(result.after.sizeHalfPoints)}`);
     }
     base = {
-      parts: { ...parts, stylesXml: result.xml },
+      parts: withFixedBoxesFrozen(parts, result.xml),
       applied: true,
       beforeLabel: beforeParts.join(', '),
       afterLabel: afterParts.join(', '),
@@ -470,7 +487,7 @@ export function fontFixer(
     : null;
   const deep =
     deepOpts && (deepOpts.stripFontName || deepOpts.stripFontSizeNearHalfPoints !== undefined)
-      ? stripDirectFormatting(parts.documentXml, deepOpts)
+      ? stripDirectFormatting(base.parts.documentXml, deepOpts)
       : null;
   return combineDeep(base, parts, deep);
 }
@@ -482,7 +499,7 @@ export function lineSpacingFixer(parts: DocxXmlParts, multiplier: number, deep =
   const base: FixerOutput = !result.applied
     ? NO_OP(parts, reasonFromPatch(result))
     : {
-        parts: { ...parts, stylesXml: result.xml },
+        parts: withFixedBoxesFrozen(parts, result.xml),
         applied: true,
         beforeLabel: `Prored: ${twipsToMultiplierLabel(result.before['w:line'])}`,
         afterLabel: `Prored: ${twipsToMultiplierLabel(result.after['w:line'])}`,
@@ -492,7 +509,7 @@ export function lineSpacingFixer(parts: DocxXmlParts, multiplier: number, deep =
   // bi skidanje direct proreda vratilo dokument na Word default, ne na cilj.
   const deepResult =
     deep && result.found['w:line'] === true
-      ? stripDirectFormatting(parts.documentXml, { stripLineSpacing: true, allowedStyleId })
+      ? stripDirectFormatting(base.parts.documentXml, { stripLineSpacing: true, allowedStyleId })
       : null;
   return combineDeep(base, parts, deepResult);
 }
@@ -515,7 +532,7 @@ export function alignmentFixer(
   const base: FixerOutput = !result.applied
     ? NO_OP(parts, reasonFromPatch(result))
     : {
-        parts: { ...parts, stylesXml: result.xml },
+        parts: withFixedBoxesFrozen(parts, result.xml),
         applied: true,
         beforeLabel: `Poravnanje: ${ALIGNMENT_LABELS[result.before['w:val']] ?? result.before['w:val']}`,
         afterLabel: `Poravnanje: ${ALIGNMENT_LABELS[result.after['w:val']] ?? result.after['w:val']}`,
@@ -526,7 +543,7 @@ export function alignmentFixer(
   // stil ima w:jc (result.found), inace nema jamstva ciljanog poravnanja.
   const deepResult =
     deep && val === 'both' && result.found['w:val'] === true
-      ? stripDirectFormatting(parts.documentXml, { stripLeftJustify: true, allowedStyleId })
+      ? stripDirectFormatting(base.parts.documentXml, { stripLeftJustify: true, allowedStyleId })
       : null;
   return combineDeep(base, parts, deepResult);
 }
@@ -546,7 +563,7 @@ export function paragraphSpacingFixer(parts: DocxXmlParts, deepOrOptions: boolea
   const base: FixerOutput = !stylesApplied && !targetResult.applied
     ? NO_OP(parts, reasonFromPatch(result))
     : {
-        parts: { ...parts, stylesXml: styleResult.applied ? styleResult.xml : result.xml, documentXml: targetResult.applied ? targetResult.xml : parts.documentXml },
+        parts: withFixedBoxesFrozen({ ...parts, documentXml: targetResult.applied ? targetResult.xml : parts.documentXml }, styleResult.xml),
         applied: true,
         beforeLabel: result.applied ? `Razmak prije/poslije: ${twentiethsToPtLabel(result.before['w:before'] ?? '0')} / ${twentiethsToPtLabel(result.before['w:after'] ?? '0')}` : 'Postavke odlomaka',
         afterLabel: options.styleRules?.length || options.targets?.length ? 'Uvlake i kontrola prijeloma stranice usklađeni' : `Razmak prije/poslije: ${twentiethsToPtLabel(result.after['w:before'] ?? '0')} / ${twentiethsToPtLabel(result.after['w:after'] ?? '0')}`,
@@ -762,10 +779,9 @@ function patchTitlePageSection(section: string, margins?: TitlePageRepairTarget[
     }
   }
   if (!addTitlePg || /<w:titlePg\b/.test(out)) return out;
-  const marker = '<w:titlePg/>';
-  const close = out.lastIndexOf('</w:sectPr>');
-  if (close >= 0) return `${out.slice(0, close)}${marker}${out.slice(close)}`;
-  return out.replace(/\/>$/, `>${marker}</w:sectPr>`);
+  // `w:titlePg` ide na mjesto iz CT_SectPr (ispred textDirection, bidi, rtlGutter, docGrid), ne
+  // ispred </w:sectPr>: Wordova sekcija gotovo uvijek zavrsava s `w:docGrid`.
+  return insertChildInSchemaOrder(out, 'sectPr', '<w:titlePg/>', 'titlePg') ?? out;
 }
 
 /** Kontrolirano regenerira samo prvu stranicu po strukturiranom profilu. */

@@ -5,7 +5,7 @@
   "counts": {
     "citation:not-applied": 10,
     "citation:non-canonical-token": 2,
-    "citation:unbacked": 95,
+    "citation:unbacked": 93,
     "profilesDemoted": 0
   },
   "demotedByProfile": {},
@@ -887,26 +887,6 @@
       "kind": "unbacked",
       "claimValue": null,
       "liveValue": "chicago-notes",
-      "scored": false,
-      "sourceId": null,
-      "sourcePage": null
-    },
-    {
-      "profileId": "vuka-strojarski-zavrsni",
-      "ruleId": null,
-      "kind": "unbacked",
-      "claimValue": null,
-      "liveValue": "custom",
-      "scored": false,
-      "sourceId": null,
-      "sourcePage": null
-    },
-    {
-      "profileId": "vuka-strojarski-diplomski",
-      "ruleId": null,
-      "kind": "unbacked",
-      "claimValue": null,
-      "liveValue": "custom",
       "scored": false,
       "sourceId": null,
       "sourcePage": null

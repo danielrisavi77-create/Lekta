@@ -48,11 +48,26 @@ const art = artifact as unknown as {
  * Prag se dize IMENOVANO da se tocno ti profili mogu zatvoriti; svako sljedece dizanje trazi isti
  * obrazac (tko, kojim commitom, koji profili).
  *
+ * 162 -> 181 (odobrio vlasnik 2026-12-09, PR #434): integracija profila dodaje 19 novih profila
+ * s citatnim tokenom i bez ijedne tvrdnje; nijedan postojeci profil nije presao u `none`:
+ * algebra-bernays-seminarski, alu-konzerviranje-seminarski, efos-seminarski, efst-specijalisticki,
+ * fazos-doktorski, ffos-informatologija-seminarski, ffri-pedagogija-seminarski,
+ * ffzg-etnologija-seminarski, fhs-povijest-seminarski, foozos-doktorski,
+ * foozos-vuoou-specijalisticki, ftrr-seminarski, logri-seminarski, mvi-diplomski,
+ * mvi-prijediplomski, mvi-seminarski, uaos-kmm-seminarski, vub-sestrinstvo-diplomski-seminarski,
+ * vub-sestrinstvo-seminarski.
+ *
+ * Ispravak generatora (PR #439, pragove odobrio vlasnik 2026-12-09): generator je ranije citao
+ * samo agregirani oblik nacrta i preskakao fan-out { profileId, entries }, pa su profili s
+ * tvrdnjom u fan-out nacrtu ispadali kao `none`. Ispravno mjerenje nad 244 profila: verified 103, advisory 48, none 93. Pragovi su
+ * postavljeni na izmjereno: `none` i `verified` se time strozu, `advisory` raste 23 -> 48 jer su
+ * to isti profili koji su prije bili krivo brojani kao `none`, ne nove tvrdnje.
+ *
  * `contradicted` je s 3 spusten na 0 nakon normalizacije u kanonski token i vise se ne vraca.
  */
-const MIN_VERIFIED = 40;
-const MAX_ADVISORY = 23;
-const MAX_NONE = 162;
+const MIN_VERIFIED = 103;
+const MAX_ADVISORY = 48;
+const MAX_NONE = 93;
 const MAX_CONTRADICTED = 0;
 
 /**
@@ -83,8 +98,11 @@ const MAX_UNKNOWN_TOKEN = 0;
  *
  * Ne mijenja se bodovanje niti se tvrdnje diraju: presuda po tvrdnji je vlasnikova. Ovdje se samo
  * drzi da broj ne raste.
+ *
+ * 13 -> 32 (PR #439, odobrio vlasnik 2026-12-09): ispravljeni generator vidi tvrdnje koje je prije
+ * preskakao; razred je isti, samo je sad cijelo izmjeren.
  */
-const MAX_STYLE_NOT_IN_QUOTE = 13;
+const MAX_STYLE_NOT_IN_QUOTE = 32;
 
 describe('citatni token: koliko ih tvrdnja potkrepljuje', () => {
   it('artefakt pokriva svaki profil koji postavlja citatni token', () => {

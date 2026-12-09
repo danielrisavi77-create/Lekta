@@ -280,6 +280,12 @@ export interface RepairableItem {
    */
   authority?: 'faculty-rule' | 'faculty-recommendation' | 'lekta-recommendation';
   /**
+   * `params` nose MENTOROVU vrijednost umjesto fakultetske (src/ui/mentor-override.ts). Putuje u
+   * zahtjev popravka kao `mentorOverride: true`; server je prihvaca samo unutar granica
+   * (src/repair/param-authority.ts, `resolveRequestParams`), inace primjenjuje fakultetsku.
+   */
+  mentorOverride?: true;
+  /**
    * DOKAZ uz tvrdnju: stranica sluzbene upute i datum zadnje provjere.
    *
    * Bez ovoga "Pravilo fakulteta" je tvrdnja koju korisnik ne moze provjeriti. Polja dolaze iz

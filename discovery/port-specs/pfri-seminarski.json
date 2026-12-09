@@ -1,0 +1,64 @@
+{
+  "faculty": "pfri",
+  "institution": "uniri",
+  "catalogPrograms": [],
+  "sources": [
+    {
+      "id": "pfri-upute-seminarski-2013",
+      "kind": "guidelines",
+      "title": "Izrada seminarskog rada (upute uz kolegij, Pomorski fakultet u Rijeci, primjer naslovnice 2013.)",
+      "url": "https://www.pfri.uniri.hr/web/dokumenti/uploads_nastava/20190321_100758_francic_4._Upute_za_pisanje_seminarskog_rada.pdf",
+      "publisher": "Pomorski fakultet u Rijeci (nastavni materijal kolegija)",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/pfri/pfri-upute-seminarski-2013.pdf",
+      "snapshotHash": "9d80e93394020e8d8acc1c55c523d23ced66a4506f63a298b2ffd2c0f1daad2f",
+      "validityClass": "volatile",
+      "lastChecked": "2026-12-09",
+      "note": "Tekstualni PDF od 2 stranice (PDF stvoren 2013., objavljen 2019. u uploads_nastava). Nastavni materijal pojedinog kolegija, najniži autoritet (mentor-or-course); fakultetske upute za seminarski rad nisu pronađene. Raspon proreda i desne margine u izvoru su raspon pa nisu draftani."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "pfri-seminarski",
+      "unitId": "pfri",
+      "programs": [
+        "Prijediplomski studij Nautika i tehnologija pomorskog prometa",
+        "Prijediplomski studij Brodostrojarstvo",
+        "Prijediplomski studij Elektroničke i informatičke tehnologije u pomorstvu",
+        "Prijediplomski studij Logistika i menadžment u pomorstvu i prometu",
+        "Prijediplomski studij Promet i mobilnost"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "PFRI, seminarski rad (nastavni materijal)",
+      "verifiedAt": null,
+      "documentDate": "2013",
+      "rules": {
+        "size": [
+          12
+        ],
+        "pageMax": 20
+      },
+      "facts": [],
+      "note": "Nacrt, najnizi autoritet (mentor-or-course): dvostranicni nastavni materijal kolegija na stranici fakulteta (primjer naslovnice iz 2013.), a ne fakultetska uputa. Fakultetske upute za seminarski rad nisu pronadjene (postoje samo za zavrsni i diplomski, 26.3.2025.). Prored (1 - 1.2) i desna margina (2 - 2.5 cm) su rasponi pa nisu draftani. Bez sourcePage.",
+      "sources": [
+        {
+          "title": "Izrada seminarskog rada (upute uz kolegij, Pomorski fakultet u Rijeci, primjer naslovnice 2013.)",
+          "url": "https://www.pfri.uniri.hr/web/dokumenti/uploads_nastava/20190321_100758_francic_4._Upute_za_pisanje_seminarskog_rada.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Izrada seminarskog rada (upute uz kolegij, Pomorski fakultet u Rijeci, primjer naslovnice 2013.)"
+      ],
+      "ruleAuthority": "mentor-or-course",
+      "normativeScope": [
+        "Numeriranje od uvoda do zaključka",
+        "Opseg (do 20 stranica)",
+        "Velicina slova"
+      ],
+      "advisoryScope": []
+    }
+  ]
+}

@@ -3,7 +3,7 @@
   "note": "Mreza nad fixerima: koji je fixer zatrazen, koji je nesto promijenio, i zasto nije kad nije. Ulaz su `authored` fixture (synthetic: true), pa ovaj artefakt NE dira ljestvicu dokaza.",
   "summary": {
     "documentCount": 24,
-    "fixerCount": 14,
+    "fixerCount": 13,
     "deadCount": 2,
     "dead": [
       "citation-bibliography-sync-fixer",
@@ -66,13 +66,6 @@
         "fzsri--final--prijediplomski--uskladjen.docx",
         "fzsri--final--prijediplomski--word.docx"
       ]
-    },
-    {
-      "fixerId": "croatian-typography-fixer",
-      "requested": 13,
-      "changed": 13,
-      "reasons": {},
-      "deadOn": []
     },
     {
       "fixerId": "empty-paragraph-fixer",
@@ -207,14 +200,12 @@
       ],
       "zatrazeno": [
         "consistency-fixer",
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer"
       ],
       "promijenili": [
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "field-integrity-fixer",
         "link-doi-fixer"
@@ -238,9 +229,7 @@
         "structure.heading.word-styles",
         "title.elements"
       ],
-      "regresije": [
-        "{\"id\":\"toc.present\",\"title\":\"Sadržaj dokumenta\",\"category\":\"structure\",\"after\":\"fail\",\"lostPoints\":5}"
-      ],
+      "regresije": [],
       "integrityFailure": null
     },
     {
@@ -293,13 +282,11 @@
       ],
       "zatrazeno": [
         "consistency-fixer",
-        "croatian-typography-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer"
       ],
       "promijenili": [
-        "croatian-typography-fixer",
         "link-doi-fixer"
       ],
       "bezUcinka": [
@@ -362,7 +349,6 @@
       ],
       "zatrazeno": [
         "consistency-fixer",
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
@@ -371,7 +357,6 @@
         "margins-fixer"
       ],
       "promijenili": [
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "field-integrity-fixer",
         "footnote-typography-fixer",
@@ -448,14 +433,12 @@
       ],
       "zatrazeno": [
         "consistency-fixer",
-        "croatian-typography-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
       "promijenili": [
-        "croatian-typography-fixer",
         "field-integrity-fixer",
         "link-doi-fixer",
         "margins-fixer"
@@ -525,7 +508,6 @@
       ],
       "zatrazeno": [
         "consistency-fixer",
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
@@ -533,7 +515,6 @@
         "margins-fixer"
       ],
       "promijenili": [
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "link-doi-fixer",
         "margins-fixer"
@@ -654,13 +635,11 @@
       ],
       "zatrazeno": [
         "consistency-fixer",
-        "croatian-typography-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer"
       ],
       "promijenili": [
-        "croatian-typography-fixer",
         "field-integrity-fixer",
         "link-doi-fixer"
       ],
@@ -683,9 +662,7 @@
         "structure.heading.word-styles",
         "title.elements"
       ],
-      "regresije": [
-        "{\"id\":\"toc.present\",\"title\":\"Sadržaj dokumenta\",\"category\":\"structure\",\"after\":\"fail\",\"lostPoints\":5}"
-      ],
+      "regresije": [],
       "integrityFailure": null
     },
     {
@@ -772,7 +749,6 @@
         "bibliography-repair-fixer",
         "citation-bibliography-sync-fixer",
         "consistency-fixer",
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
@@ -783,7 +759,6 @@
       ],
       "promijenili": [
         "bibliography-repair-fixer",
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "field-integrity-fixer",
         "required-section-fixer",
@@ -916,7 +891,6 @@
         "bibliography-repair-fixer",
         "citation-bibliography-sync-fixer",
         "consistency-fixer",
-        "croatian-typography-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer",
@@ -924,7 +898,6 @@
       ],
       "promijenili": [
         "bibliography-repair-fixer",
-        "croatian-typography-fixer",
         "field-integrity-fixer",
         "section-surgery-fixer"
       ],
@@ -963,7 +936,6 @@
         "bibliography-repair-fixer",
         "citation-bibliography-sync-fixer",
         "consistency-fixer",
-        "croatian-typography-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer",
@@ -971,7 +943,6 @@
       ],
       "promijenili": [
         "bibliography-repair-fixer",
-        "croatian-typography-fixer",
         "field-integrity-fixer",
         "section-surgery-fixer"
       ],
@@ -1006,14 +977,12 @@
       ],
       "zatrazeno": [
         "consistency-fixer",
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer"
       ],
       "promijenili": [
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "link-doi-fixer"
       ],
@@ -1079,7 +1048,6 @@
       ],
       "zatrazeno": [
         "consistency-fixer",
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
@@ -1087,7 +1055,6 @@
         "margins-fixer"
       ],
       "promijenili": [
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "link-doi-fixer",
         "margins-fixer"
@@ -1124,13 +1091,11 @@
       ],
       "zatrazeno": [
         "consistency-fixer",
-        "croatian-typography-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
       "promijenili": [
-        "croatian-typography-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
@@ -1157,13 +1122,11 @@
       "paloPrije": [],
       "zatrazeno": [
         "consistency-fixer",
-        "croatian-typography-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer"
       ],
       "promijenili": [
-        "croatian-typography-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer"
       ],
@@ -1183,7 +1146,7 @@
       "integrityFailure": null
     }
   ],
-  "generatedAt": "2026-12-09T04:52:42.368Z",
-  "generatedFromCommit": "dee53d0b02c28ba54320514a929bc5743e19647b",
+  "generatedAt": "2026-12-09T05:38:43.039Z",
+  "generatedFromCommit": "f0579e5f269d4838214ade8b6ded206d10c7e5b3",
   "generator": "npm run repair-net -- --write"
 }

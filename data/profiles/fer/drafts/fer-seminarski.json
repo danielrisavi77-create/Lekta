@@ -1,0 +1,79 @@
+{
+  "profileId": "fer-seminarski",
+  "generatedAt": "2026-12-09",
+  "note": "Opseg: kolegij Seminar (stranica kolegija na fer.unizg.hr), ne faculty-wide pravilnik; razina studija nije potvrdjena stranicom (postoji i seminar_dipl, nedostupan). Oblikovanje (font, margine, prored) nije propisano jer se rad pise \"prema zadanom predlosku\" koji stranica ne sadrzi. Stil citiranja (autor, godina u zagradi) nije kodiran jer nema odgovarajuceg checkId stila.",
+  "entries": [
+    {
+      "ruleId": "fer-seminarski--page-count",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "page-count",
+      "value": {
+        "min": 10,
+        "max": 15
+      },
+      "category": "scope",
+      "label": "Opseg seminara",
+      "machineCheckable": true,
+      "authority": "mentor-or-course",
+      "sourceId": "fer-seminar-upute",
+      "sourcePage": null,
+      "quote": "prikaz rezultata istraživanja pisanim materijalom na hrvatskom jeziku (10-15 stranica prema zadanom predlošku)",
+      "status": "draft",
+      "scored": false,
+      "reviewedBy": null,
+      "note": "Ostaje draft: izvor je razina kolegija (authority mentor-or-course), a odlukom vlasnika 2026-12-09 boduju se samo program-page i general izvori."
+    },
+    {
+      "ruleId": "fer-seminarski--required-sections",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "required-sections",
+      "value": [
+        {
+          "key": "uvod",
+          "label": "uvod",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "zaključak",
+          "terms": [
+            "zaključak",
+            "zakljucak"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "literatura",
+          "terms": [
+            "literatura"
+          ]
+        },
+        {
+          "key": "sazetak",
+          "label": "sažetak",
+          "terms": [
+            "sažetak",
+            "sazetak"
+          ]
+        }
+      ],
+      "category": "structure",
+      "label": "Poglavlja seminara",
+      "machineCheckable": true,
+      "authority": "mentor-or-course",
+      "sourceId": "fer-seminar-upute",
+      "sourcePage": null,
+      "quote": "Nakon naslovnice i sadržaja, seminar treba sadržavati sljedeća poglavlja: Uvod Jedno ili više poglavlja vezanih uz temu seminara. U vezi naslova tih poglavlja potrebno je dogovoriti se s voditeljem seminara. Zaključak Literatura Sažetak",
+      "status": "draft",
+      "scored": false,
+      "reviewedBy": null,
+      "note": "Ostaje draft: izvor je razina kolegija (authority mentor-or-course), a odlukom vlasnika 2026-12-09 boduju se samo program-page i general izvori."
+    }
+  ]
+}
