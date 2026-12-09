@@ -75,6 +75,7 @@ async function errorOf(res: Response): Promise<string> {
 export async function repairBudgetProblems(h: BudgetHarness): Promise<string[]> {
   const problems: string[] = [];
   const docx = await tinyDocx();
+  // Handler gradi novog klijenta po zahtjevu, pa `calls()` nakon poziva vidi samo TAJ zahtjev.
   const attemptDeletes = () => h.calls().filter((c) => c.table === 'repair_attempt_log' && writeOp(c) === 'delete').length;
 
   // 1. Dugi rad: tipografski recept oblika i velicine efosa prolazi granice i stize do popravka.
@@ -90,31 +91,27 @@ export async function repairBudgetProblems(h: BudgetHarness): Promise<string[]> 
   else if (h.applyCount() !== applyBefore + 1) problems.push('dugi rad (efos oblik): applyFixers nije pozvan');
 
   // 2. NEGATIVNA KONTROLA: ostali fixeri zadrzavaju 16 KB (DOCX-14 nije oslabljen).
-  let deletes = attemptDeletes();
   const fatFont = meta([{ fixerId: 'font-fixer', ruleId: 'font', params: { fontName: 'x'.repeat(OLD_FLAT_PARAMS_BYTES + 1) } }]);
   const fontRes = await h.post(fatFont, docx);
   if ((await errorOf(fontRes)) !== '400 bad_request/params-too-large') problems.push(`font-fixer 17 KB: ocekivano 400 params-too-large, dobiveno ${await errorOf(fontRes)}`);
-  if (attemptDeletes() !== deletes + 1) problems.push('font-fixer 17 KB: odbijen recept ne vraca rezervaciju pokusaja');
+  if (attemptDeletes() !== 1) problems.push('font-fixer 17 KB: odbijen recept ne vraca rezervaciju pokusaja');
 
   // 3. Broj operacija ostaje omedjen i za tipografiju.
-  deletes = attemptDeletes();
   const tooMany = meta([{ fixerId: 'croatian-typography-fixer', ruleId: 'croatian-typography', params: typographyParams(2001) }]);
   const manyRes = await h.post(tooMany, docx);
   if ((await errorOf(manyRes)) !== '400 bad_request/params-array-too-long') problems.push(`tipografija 2001 operacija: ocekivano 400 params-array-too-long, dobiveno ${await errorOf(manyRes)}`);
-  if (attemptDeletes() !== deletes + 1) problems.push('tipografija 2001 operacija: odbijen recept ne vraca rezervaciju pokusaja');
+  if (attemptDeletes() !== 1) problems.push('tipografija 2001 operacija: odbijen recept ne vraca rezervaciju pokusaja');
 
   // 4. Meta preko granice: 413 s razlogom recepta i povrat rezervacije.
-  deletes = attemptDeletes();
   const hugeMeta = meta([{ fixerId: 'croatian-typography-fixer', ruleId: 'croatian-typography', params: typographyParams(1450) }, { fixerId: 'link-doi-fixer', ruleId: 'link-doi', params: { version: 1, operations: [], pad: 'x'.repeat(900 * 1024) } }]);
   const hugeRes = await h.post(hugeMeta, docx);
   if ((await errorOf(hugeRes)) !== '413 payload_too_large/meta_too_large') problems.push(`meta preko 1 MB: ocekivano 413 meta_too_large, dobiveno ${await errorOf(hugeRes)}`);
-  if (attemptDeletes() !== deletes + 1) problems.push('meta preko 1 MB: odbijen recept ne vraca rezervaciju pokusaja');
+  if (attemptDeletes() !== 1) problems.push('meta preko 1 MB: odbijen recept ne vraca rezervaciju pokusaja');
 
   // 5. NEGATIVNA KONTROLA: odbijanje TIJELA (nije zip) zadrzava rezervaciju (Codex R3 na #294).
-  deletes = attemptDeletes();
   const notZip = await h.post(meta([{ fixerId: 'font-fixer', ruleId: 'font', params: {} }]), new TextEncoder().encode('nije zip datoteka'));
   if (notZip.status !== 415) problems.push(`tijelo koje nije zip: ocekivano 415, dobiveno ${notZip.status}`);
-  if (attemptDeletes() !== deletes) problems.push('tijelo koje nije zip: rezervacija pokusaja je obrisana');
+  if (attemptDeletes() !== 0) problems.push('tijelo koje nije zip: rezervacija pokusaja je obrisana');
 
   return problems;
 }

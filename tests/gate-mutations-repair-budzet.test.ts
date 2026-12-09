@@ -80,6 +80,8 @@ describe('mutacije: granice recepta i povrat pokusaja u repair-docx', () => {
     });
     expect(await repairBudgetProblems(await freshHarness())).toEqual([
       'dugi rad (efos oblik): odbijen 400 bad_request/params-too-large',
+      // 2001 operacija tada pada na bajtnoj granici prije granice broja.
+      'tipografija 2001 operacija: ocekivano 400 params-array-too-long, dobiveno 400 bad_request/params-too-large',
     ]);
   }, 30_000);
 
@@ -90,6 +92,7 @@ describe('mutacije: granice recepta i povrat pokusaja u repair-docx', () => {
     }));
     expect(await repairBudgetProblems(await freshHarness())).toEqual([
       'dugi rad (efos oblik): odbijen 413 payload_too_large/meta_too_large',
+      'tipografija 2001 operacija: ocekivano 400 params-array-too-long, dobiveno 413 payload_too_large/meta_too_large',
     ]);
   }, 30_000);
 
