@@ -16,6 +16,7 @@ import { croatianTypographyRepairableItem } from '../src/ui/repair-items';
 import { mentorOverrideProblems, typographyContractProblems, typographyPreselectionProblems, type TypographyContractDeps } from './helpers/typography-contract';
 import { visibleTextScenarioProblems, type VisibleTextCheck } from './helpers/visible-text-scenarios';
 import { visibleTextContractProblems } from './helpers/visible-text-contract';
+import { withMutants } from './helpers/source-mutant';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const ANALIZA = readFileSync(join(root, 'src/analysis/typography-structure.ts'), 'utf8').replace(/\r\n/g, '\n');
@@ -44,9 +45,21 @@ async function analysisMutant(mutate: (src: string) => string): Promise<string[]
   return typographyContractProblems({ ...real, analyzeTypographyStructure: modul.analyzeTypographyStructure });
 }
 
+/**
+ * Od 2026-12-09 isti kvar brani i fixer (`joinsFollowingToken`), pa mutant analize sam vise ne
+ * mijenja vidljivi tekst. Mutant ugovora zato gasi OBJE brane; svaku zasebno obara
+ * `tests/gate-mutations-repair-dorada2.test.ts`.
+ */
+async function tokenStartMutant(): Promise<string[]> {
+  const modul = await importCopy<{ analyzeTypographyStructure: TypographyContractDeps['analyzeTypographyStructure'] }>('typography-structure.ts', replaceOnce(ANALIZA, TOKEN_START_GUARD, ''));
+  return withMutants([{ relative: 'src/repair/croatian-typography-fixer.ts', mutate: (src: string) => replaceOnce(src, FIXER_TOKEN_GUARD, '    return true;') }],
+    (m) => typographyContractProblems({ ...real, analyzeTypographyStructure: modul.analyzeTypographyStructure, croatianTypographyFixer: m.croatianTypographyFixer }));
+}
+
+const FIXER_TOKEN_GUARD = '    return !paragraph || !joinsFollowingToken(paragraph.xml, operation);';
 const DECIMAL_GUARD = "    if ((match[1] === ',' || match[1] === ';') && /\\d/.test(previous) && /\\d/.test(text[index + 1] ?? '')) continue;\n";
 const SENTENCE_GUARD = '    if (!sentenceBoundaryDot(text, match.index ?? 0)) continue;\n';
-const TOKEN_START_GUARD = '(?![\\p{L}\\p{N}])/gu)) add(\'punctuation-spacing\'';
+const TOKEN_START_GUARD = '    if (/^[\\p{L}\\p{N}]/u.test(text.slice(end) + following)) continue;\n';
 const ELLIPSIS_BOUNDARY = '/(?<!\\.)\\.\\.\\.(?!\\.)/g';
 const LAYOUT_GUARD = 'if (!layout && !alignment) {';
 const CONFIDENCE_GUARD = "candidate.confidence === 'high' && !WHITESPACE_ONLY_CATEGORIES.has(candidate.category) ? 'medium' : candidate.confidence";
@@ -89,8 +102,8 @@ describe('mutacije: tipografski cistac i ugovor vidljivog teksta', () => {
     ]);
   });
 
-  it('razmak ispred interpunkcije koja pocinje token se opet brise', async () => {
-    expect(await analysisMutant((s) => replaceOnce(s, TOKEN_START_GUARD, "/gu)) add('punctuation-spacing'"))).toEqual([
+  it('razmak ispred interpunkcije koja pocinje token se opet brise (analiza i brana fixera)', async () => {
+    expect(await tokenStartMutant()).toEqual([
       'razmak ispred ekstenzije (zadano): ocekivano ["Spremi rad u .doc ili .pdf formatu."], dobiveno ["Spremi rad u.doc ili.pdf formatu."]',
       'razmak ispred ekstenzije (sve): ocekivano ["Spremi rad u .doc ili .pdf formatu."], dobiveno ["Spremi rad u.doc ili.pdf formatu."]',
     ]);

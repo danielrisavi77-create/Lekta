@@ -157,3 +157,15 @@ export function upsertChildInSchemaOrder(parentXml: string, parentLocal: 'sectPr
   }
   return insertChildInSchemaOrder(parentXml, parentLocal, childXml, childLocal);
 }
+
+/**
+ * Otvarajuci tag IZRAVNOG djeteta `w:<childLocal>` (prvog), ili `null`. Ugnijezdeni istoimeni
+ * element (npr. `w:spacing` u `w:rPr` unutar `w:pPr`) se ne gleda.
+ */
+export function directChildOpeningTag(parentXml: string, childLocal: string): string | null {
+  const target = `w:${childLocal}`;
+  for (const token of elementTokens(parentXml)) {
+    if (!token.closing && token.depth === 1 && token.name === target) return parentXml.slice(token.index, token.end);
+  }
+  return null;
+}

@@ -275,10 +275,17 @@ function sentenceBoundaryDot(text: string, dot: number): boolean {
   return /^\p{L}\p{Ll}{2,}\.\p{Lu}\p{Ll}{2,}$/u.test(token);
 }
 
-function categoryForSafe(text: string, add: (category: TypographyCategory, start: number, end: number, proposed: string, confidence: TypographyConfidence, evidence: string[]) => void): void {
+function categoryForSafe(text: string, add: (category: TypographyCategory, start: number, end: number, proposed: string, confidence: TypographyConfidence, evidence: string[]) => void, following = ''): void {
   for (const match of text.matchAll(/ {2,}/g)) add('multiple-spaces', match.index ?? 0, (match.index ?? 0) + match[0].length, ' ', 'high', ['više uzastopnih unutarnjih razmaka']);
   // Interpunkcija koja POCINJE token (`.doc`, `.pdf`, `,5`) nije greskom odvojena od prethodne rijeci.
-  for (const match of text.matchAll(/\s+([,.;:!?])(?![\p{L}\p{N}])/gu)) add('punctuation-spacing', match.index ?? 0, (match.index ?? 0) + match[0].length, match[1], 'high', ['razmak neposredno prije interpunkcije']);
+  // Desni kontekst ide i preko granice cvora: Word cesto razbije `u .pdf` na runove `u .` i `pdf`
+  // (provjera pravopisa, rsid), pa je `.` na kraju cvora izgledao kao zavrsna tocka (vub, 2026-12-09:
+  // "u .pdf formatu" je postajalo "u.pdf formatu").
+  for (const match of text.matchAll(/\s+([,.;:!?])/gu)) {
+    const end = (match.index ?? 0) + match[0].length;
+    if (/^[\p{L}\p{N}]/u.test(text.slice(end) + following)) continue;
+    add('punctuation-spacing', match.index ?? 0, end, match[1], 'high', ['razmak neposredno prije interpunkcije']);
+  }
   for (const match of text.matchAll(/([,;!?])(?=[\p{L}\p{N}])/gu)) {
     const index = match.index ?? 0;
     const previous = index > 0 ? text[index - 1] : '';
@@ -356,7 +363,7 @@ export function analyzeTypographyStructure(documentXml: string, options: Typogra
       const text = node.text ?? '';
       if (riskyText(text)) { nodeIndex++; continue; }
       const candidates: Array<{ category: TypographyCategory; start: number; end: number; proposed: string; confidence: TypographyConfidence; evidence: string[] }> = [];
-      categoryForSafe(text, (category, start, end, proposed, confidence, evidence) => candidates.push({ category, start, end, proposed, confidence, evidence }));
+      categoryForSafe(text, (category, start, end, proposed, confidence, evidence) => candidates.push({ category, start, end, proposed, confidence, evidence }), pieces.slice(nodeIndex + 1).join(''));
       if (options.profileRulesVerified && options.rules) profileOccurrences(text, options.rules, (category, start, end, proposed, confidence, evidence) => candidates.push({ category, start, end, proposed, confidence, evidence }));
       candidates.sort((a, b) => a.start - b.start || a.end - b.end);
       let lastEnd = -1;

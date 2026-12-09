@@ -18,6 +18,7 @@
  * hijerarhiji svojstava koju ovaj modul ne modelira, pa se njihova svojstva odlomka ne zamrzavaju.
  */
 import { insertChildInSchemaOrder } from './ooxml-child-order.ts';
+import { floatingLayoutRanges, insideFloatingLayout } from './floating-layout-zone.ts';
 
 const ATTRS = String.raw`(?:\s+[^\s=/>]+\s*=\s*(?:"[^"]*"|'[^']*'))*`;
 const TOKEN_RE_SRC = String.raw`<!--[\s\S]*?-->|<!\[CDATA\[[\s\S]*?\]\]>|<\?[\s\S]*?\?>|<(\/?)([A-Za-z_][\w:.-]*)(${ATTRS})\s*(\/?)>`;
@@ -169,15 +170,22 @@ function insideTextBox(p: Node): boolean {
   return false;
 }
 
-/** Odlomci okvira: najdublji `w:p` (bez ugnijezdenog odlomka) u `w:txbxContent` ili u fiksnom `w:framePr`. */
-function fixedBoxParagraphs(xml: string, tree: Node): Node[] {
-  const out: Node[] = [];
+/**
+ * Odlomci okvira: najdublji `w:p` (bez ugnijezdenog odlomka) u `w:txbxContent` ili u fiksnom
+ * `w:framePr`, te odlomci tijela u zoni plutajucih okvira (`floating-layout-zone.ts`): o njihovoj
+ * visini ovisi gdje okvir vezan uz odlomak pada na stranici. Sidro s ugnijezdenim odlomcima
+ * (okvir u `w:txbxContent`) zamrzava samo vlastiti `w:pPr` (`ownOnly`), jer odlomke okvira
+ * zamrzava vec prva grana.
+ */
+function fixedBoxParagraphs(xml: string, tree: Node): Array<{ p: Node; ownOnly: boolean }> {
+  const out: Array<{ p: Node; ownOnly: boolean }> = [];
+  const floating = floatingLayoutRanges(xml);
   walk(tree, (n) => {
     if (n.name !== 'w:p' || n.selfClosing) return;
     let nested = false;
     walk(n, (d) => { if (d.name === 'w:p') nested = true; });
-    if (nested) return;
-    if (insideTextBox(n) || isFixedFrame(xml, n)) out.push(n);
+    if (insideFloatingLayout(n.start, floating)) out.push({ p: n, ownOnly: nested });
+    else if (!nested && (insideTextBox(n) || isFixedFrame(xml, n))) out.push({ p: n, ownOnly: false });
   });
   return out;
 }
@@ -233,7 +241,7 @@ export interface FixedBoxFreezeResult {
  * u `stylesAfter` promijenila. Bez promjene stilova ili bez okvira vraca ISTI niz.
  */
 export function freezeFixedBoxParagraphs(documentXml: string, stylesBefore: string, stylesAfter: string): FixedBoxFreezeResult {
-  if (stylesBefore === stylesAfter || !/<w:txbxContent\b|<w:framePr\b/.test(documentXml)) return { xml: documentXml, frozenParagraphs: 0 };
+  if (stylesBefore === stylesAfter || !/<w:txbxContent\b|<w:framePr\b|<wp:anchor\b|position\s*:\s*absolute/i.test(documentXml)) return { xml: documentXml, frozenParagraphs: 0 };
   const tree = parseTree(documentXml);
   const paragraphs = fixedBoxParagraphs(documentXml, tree);
   if (!paragraphs.length) return { xml: documentXml, frozenParagraphs: 0 };
@@ -242,7 +250,7 @@ export function freezeFixedBoxParagraphs(documentXml: string, stylesBefore: stri
   const edits: Edit[] = [];
   let frozen = 0;
 
-  for (const p of paragraphs) {
+  for (const { p, ownOnly } of paragraphs) {
     const pPr = child(p, 'w:pPr');
     const ownStyle = attr(documentXml, child(pPr, 'w:pStyle'), 'w:val');
     const styleBefore = ownStyle ?? before.defaultParagraphId;
@@ -289,7 +297,7 @@ export function freezeFixedBoxParagraphs(documentXml: string, stylesBefore: stri
 
     // Runovi odlomka (i oni u hipervezama, poljima i ugnijezdenim kontrolama). `w:rPr` je po shemi
     // prvo dijete `w:r`, pa novi ide odmah iza otvarajuceg taga.
-    walk(p, (r) => {
+    if (!ownOnly) walk(p, (r) => {
       if (r.name !== 'w:r' || r.selfClosing) return;
       const rPr = child(r, 'w:rPr');
       const runStyle = attr(documentXml, child(rPr, 'w:rStyle'), 'w:val');

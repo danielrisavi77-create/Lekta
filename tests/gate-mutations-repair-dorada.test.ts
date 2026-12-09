@@ -19,9 +19,9 @@ const SECTIONS = 'src/analysis/required-sections-structure.ts';
 const TAB_TOKEN = 'const HEADING_TEXT_TOKEN = /<w:t\\b([^>]*)>([\\s\\S]*?)<\\/w:t>|<w:tab\\s*\\/>/g;';
 const SKIP_BOX = '    if (insideTextBox(range.start)) { inTextBox += 1; continue; }\n';
 const MASK_BOX = '    nested.forEach((box, index) => { block = block.replace(box, `<lekta-okvir-${index}/>`); });\n';
-const UPSERT_IND = "    if (ind) next = upsertChildInSchemaOrder(next, 'pPr', ind, 'ind') ?? next;";
-const UPSERT_SPACING = "    if (spacing) next = upsertChildInSchemaOrder(next, 'pPr', spacing, 'spacing') ?? next;";
-const NEW_PPR = '  const pPr = `<w:pPr>${spacing}${ind}</w:pPr>`;';
+const UPSERT_IND = "    if (indSet.length) next = upsertChildInSchemaOrder(next, 'pPr', ind(next), 'ind') ?? next;";
+const UPSERT_SPACING = "    if (spacingSet.length) next = upsertChildInSchemaOrder(next, 'pPr', spacing(next), 'spacing') ?? next;";
+const NEW_PPR = "  const pPr = `<w:pPr>${spacing('')}${ind('')}</w:pPr>`;";
 const NEIGHBOR = "  if (kind === 'appendices') return undefined;\n  const at";
 const AT_END = 'const forward = atEnd ? undefined : paragraphs.find(';
 const CAMEL = ".replace(/(\\p{Ll})(\\p{Lu})/gu, '$1 $2')";
@@ -68,9 +68,9 @@ describe('mutacija: bibliography-repair-fixer poredak w:pPr', () => {
 
   it('w:ind i w:spacing ispred </w:pPr> krse CT_PPr', async () => {
     const mutant = (s: string) => once(once(once(s,
-      UPSERT_IND, "    if (ind) next = next.replace(/<w:ind\\b[^>]*\\/?>/, '').replace(/<\\/w:pPr>/, `${ind}</w:pPr>`);"),
-      UPSERT_SPACING, "    if (spacing) next = next.replace(/<w:spacing\\b[^>]*\\/?>/, '').replace(/<\\/w:pPr>/, `${spacing}</w:pPr>`);"),
-      NEW_PPR, '  const pPr = `<w:pPr>${ind}${spacing}</w:pPr>`;');
+      UPSERT_IND, "    if (indSet.length) next = next.replace(/<w:ind\\b[^>]*\\/?>/, '').replace(/<\\/w:pPr>/, `${ind(next)}</w:pPr>`);"),
+      UPSERT_SPACING, "    if (spacingSet.length) next = next.replace(/<w:spacing\\b[^>]*\\/?>/, '').replace(/<\\/w:pPr>/, `${spacing(next)}</w:pPr>`);"),
+      NEW_PPR, "  const pPr = `<w:pPr>${ind('')}${spacing('')}</w:pPr>`;");
     expect(await bibliography(mutant)).toEqual([
       'bibliography: zapis bez w:pPr: <w:pPr> <w:spacing> iza <w:ind>',
       'bibliography: zapis s jc i oznakom odlomka: <w:pPr> <w:ind> iza <w:rPr>',

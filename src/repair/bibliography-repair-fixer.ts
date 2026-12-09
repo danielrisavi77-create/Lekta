@@ -1,7 +1,7 @@
 import { bibliographyAnchorFingerprint } from '../analysis/bibliography-structure.ts';
 import { parseReference } from '../citations/parse-reference.ts';
 import type { DocxXmlParts, FixerOutput } from './fixers.ts';
-import { upsertChildInSchemaOrder } from './ooxml-child-order.ts';
+import { directChildOpeningTag, upsertChildInSchemaOrder } from './ooxml-child-order.ts';
 
 export interface BibliographyRepairEntryTarget {
   id: string;
@@ -77,17 +77,37 @@ function isInsideExcludedContainer(xml: string, range: Range): boolean {
   return openTable > closeTable || openTextBox > closeTextBox;
 }
 
+/**
+ * Samozatvarajuci `w:<local>` koji ZADRZAVA atribute postojeceg izravnog djeteta i postavlja samo
+ * trazene. Do 2026-12-09 je novi element zamjenjivao cijeli postojeci, pa su nestajali `w:line`,
+ * `w:lineRule`, `w:left`, `w:right` i ostalo sto zapis literature vec ima. Uklanjaju se samo
+ * atributi koji bi trazenu vrijednost nadjacali (`w:hangingChars` nad `w:hanging`, `w:firstLine`
+ * koji s `w:hanging` ne smije stajati, `w:beforeLines` i `w:beforeAutospacing` nad `w:before`).
+ */
+function mergedChild(pPr: string, local: 'ind' | 'spacing', set: Array<[string, string]>, drop: readonly string[]): string {
+  const existing = directChildOpeningTag(pPr, local) ?? '';
+  const attrs: Array<[string, string]> = [...existing.matchAll(/\s([^\s=/>]+)\s*=\s*(?:"([^"]*)"|'([^']*)')/g)]
+    .map((m): [string, string] => [m[1], m[2] ?? m[3] ?? ''])
+    .filter(([name]) => !drop.includes(name));
+  for (const [name, value] of set) {
+    const at = attrs.findIndex(([n]) => n === name);
+    if (at >= 0) attrs[at] = [name, value]; else attrs.push([name, value]);
+  }
+  return `<w:${local}${attrs.map(([n, v]) => ` ${n}="${v}"`).join('')}/>`;
+}
+
 function setPPr(block: string, options: BibliographyRepairParams['options']): string {
   if (!options) return block;
-  const values: string[] = [];
-  if (options.hangingIndentTwips !== undefined) values.push(`w:hanging="${Math.trunc(options.hangingIndentTwips)}"`);
-  if (options.beforeTwentieths !== undefined) values.push(`w:before="${Math.trunc(options.beforeTwentieths)}"`);
-  if (options.afterTwentieths !== undefined) values.push(`w:after="${Math.trunc(options.afterTwentieths)}"`);
-  if (!values.length) return block;
-  let out = block;
-  const ind = options.hangingIndentTwips !== undefined ? `<w:ind ${values.filter((value) => value.startsWith('w:hanging')).join(' ')}/>` : '';
-  const spacingValues = values.filter((value) => value.startsWith('w:before') || value.startsWith('w:after'));
-  const spacing = spacingValues.length ? `<w:spacing ${spacingValues.join(' ')}/>` : '';
+  const indSet: Array<[string, string]> = options.hangingIndentTwips !== undefined ? [['w:hanging', String(Math.trunc(options.hangingIndentTwips))]] : [];
+  const spacingSet: Array<[string, string]> = [];
+  if (options.beforeTwentieths !== undefined) spacingSet.push(['w:before', String(Math.trunc(options.beforeTwentieths))]);
+  if (options.afterTwentieths !== undefined) spacingSet.push(['w:after', String(Math.trunc(options.afterTwentieths))]);
+  if (!indSet.length && !spacingSet.length) return block;
+  const out = block;
+  const spacingDrop = spacingSet.flatMap(([name]) => (name === 'w:before' ? ['w:beforeLines', 'w:beforeAutospacing'] : ['w:afterLines', 'w:afterAutospacing']));
+  const indDrop = ['w:hangingChars', 'w:firstLine', 'w:firstLineChars'];
+  const ind = (pPr: string) => (indSet.length ? mergedChild(pPr, 'ind', indSet, indDrop) : '');
+  const spacing = (pPr: string) => (spacingSet.length ? mergedChild(pPr, 'spacing', spacingSet, spacingDrop) : '');
   /**
    * Mjesto iz sheme CT_PPr (`w:spacing` ispred `w:ind`, oba ispred `w:jc` i `w:rPr`), ne ispred
    * `</w:pPr>`. Do 2026-12-09 su oba isla na kraj, pa je novi `w:pPr` imao `w:ind` ispred
@@ -95,12 +115,12 @@ function setPPr(block: string, options: BibliographyRepairParams['options']): st
    */
   const patchPPr = (pPr: string) => {
     let next = pPr;
-    if (ind) next = upsertChildInSchemaOrder(next, 'pPr', ind, 'ind') ?? next;
-    if (spacing) next = upsertChildInSchemaOrder(next, 'pPr', spacing, 'spacing') ?? next;
+    if (indSet.length) next = upsertChildInSchemaOrder(next, 'pPr', ind(next), 'ind') ?? next;
+    if (spacingSet.length) next = upsertChildInSchemaOrder(next, 'pPr', spacing(next), 'spacing') ?? next;
     return next;
   };
   if (/<w:pPr\b[^>]*>[\s\S]*?<\/w:pPr>/.test(out)) return out.replace(/<w:pPr\b[^>]*>[\s\S]*?<\/w:pPr>/, patchPPr);
-  const pPr = `<w:pPr>${spacing}${ind}</w:pPr>`;
+  const pPr = `<w:pPr>${spacing('')}${ind('')}</w:pPr>`;
   return out.replace(/(<w:p(?:\s[^>]*)?>)/, `$1${pPr}`);
 }
 
