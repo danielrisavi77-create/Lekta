@@ -128,6 +128,17 @@ prethodno sprema `git diff` i provjere u datoteke navedene u zadatku. Nalaze uvi
 Sazetak PR-a za koordinatora (najvise 20 redaka, dohvat kroz `gh api`): `npm run pr-intake -- <broj PR-a>`.
 Isto kao jedan JSON objekt: `npm run pr-intake -- <broj PR-a> --json` (logika u `scripts/agents/pr-intake-core.mjs`).
 
+### Pecene artefakte regeneriraj jednom naredbom
+
+```bash
+node scripts/with-gate-lock.mjs regen -- npm run regen:all            # sve, redom, do prolaza koji je no-op
+node scripts/with-gate-lock.mjs regen -- npm run regen:all -- --fast  # bez teske razine (zatvoreni krug i python mjerila)
+npm run regen:all -- --check --fast                                   # ne dira stablo: javlja koje su datoteke zastarjele
+```
+
+Isti `--check --fast` vrti rani CI posao `regen-check` (obvezan kroz `check`), pa zastarjeli artefakt
+pukne za par minuta, ne nakon punog vitesta. Popis koraka, razine i ponasanje: `docs/agents/REGEN_ALL.md`.
+
 ## Poruke izmedu neovisnih Claude Code sesija
 
 Provjereno prema aktualnoj Claude Code dokumentaciji 2026-10-02:
