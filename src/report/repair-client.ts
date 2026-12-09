@@ -492,3 +492,23 @@ export async function uploadRepair(
   }
   return { kind: 'error', status: res.status, message: `neocekivani odgovor ${res.status}` };
 }
+
+/**
+ * Istinit tekst o pohrani nakon uspjesnog popravka na serveru (HTML, bez korisnickog sadrzaja).
+ *
+ * Pohrana je fail-open: server vraca 200 s `jobId: null` i kad Storage ili baza zakazu. Kad je
+ * popravak potrosio ili obnovio placeni slot (`slotId` postoji), korisnik mora znati da ponovni
+ * popravak ISTOG rada nije novi trosak (audit naplate M4), inace preuzimanje izgleda kao jedina
+ * prilika za placeni rezultat. Odgovor repair-docx ne nosi datum isteka slota, pa tekst ne
+ * navodi datum nego prozor paketa.
+ */
+export function repairStorageNoteHtml(out: { storagePending: boolean; jobId?: string | null; slotId?: string | null }): string {
+  if (out.storagePending) {
+    return `<p>Kopija se sprema u <strong>Moji popravci</strong> (bit će ondje za koji trenutak). Preuzmi datoteku odmah, to je primjerak koji sigurno imaš.</p>`;
+  }
+  if (out.jobId) return `<p>Datoteka je spremljena u <strong>Moji popravci</strong>, možeš je preuzeti i kasnije.</p>`;
+  if (out.slotId) {
+    return `<p><strong>Popravak nije spremljen u Moji popravci</strong> (privremena greška na serveru). Preuzmi sada; ponovni popravak istog rada je besplatan dok traje prozor ponovnih provjera tvog paketa.</p>`;
+  }
+  return `<p><strong>Popravak nije spremljen u Moji popravci</strong> (privremena greška na serveru). Preuzmi datoteku i sačuvaj je, ovdje je više neće biti.</p>`;
+}

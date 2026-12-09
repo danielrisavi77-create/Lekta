@@ -129,3 +129,15 @@ export async function resolveAccessTokenOrAnonymous(
   const current = load();
   return latest || (session && current?.userId === session.userId ? session.accessToken : null);
 }
+
+/**
+ * Smije li ova sesija na placanje (audit naplate M2). Anonimna sesija i sesija bez e-maila ne smiju:
+ * create-checkout ih odbija s 403 `email_required`, a pravo bi ostalo na racunu bez kontakta. Sucelje
+ * tada otvara postojeci tok prijave, koji anonimnu sesiju povezuje s e-mailom uz isti user_id.
+ * Fail-closed: sesija bez polja `isAnonymous` ali i bez e-maila nije spremna.
+ */
+export const CHECKOUT_EMAIL_REQUIRED_MSG = 'Za plaćanje potreban je račun s e-mailom. Upiši e-mail i potvrdi kod; tvoji popravci ostaju na istom računu.';
+
+export function sessionCanCheckout(session: Pick<Session, 'email' | 'isAnonymous'> | null): boolean {
+  return !!session && session.isAnonymous !== true && typeof session.email === 'string' && session.email.trim() !== '';
+}
