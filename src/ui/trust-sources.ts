@@ -124,3 +124,26 @@ export function trustSourcesHtml(
   const datumRedak = datum ? `<p>${esc(datum.charAt(0).toUpperCase() + datum.slice(1))}.</p>` : '';
   return `<p><strong>${naslov}</strong></p><ul class="result-trust__sources">${stavke}</ul>${datumRedak}`;
 }
+
+/**
+ * Redak "Provjereno prema" u izvozu izvjestaja (`buildStandaloneReport`). Isti izbor izvora i isti
+ * datum kao u odjeljku "Pravila i granice": izvori uz bodovana pravila, inace popis profilnih
+ * izvora (ne samo prvi), a datum je ISO `documentDate`, inace ISO `verifiedAt`, inace izostavljen.
+ * Prazan niz znakova kad profil nema nijedan izvor s URL-om.
+ */
+export function reportSourceLine(
+  input: TrustSourcesInput,
+  esc: (v: string) => string,
+  href: (v: string) => string,
+): string {
+  const scored = scoredRuleSources(input.checks, input.entries);
+  const profil: TrustSource[] = (input.profileSources ?? [])
+    .map((s) => ({ title: text(s?.title), url: text(s?.url) }))
+    .filter((s) => s.title && s.url);
+  const popis = scored.length ? scored : profil;
+  if (!popis.length) return '';
+  const veze = popis.map((s) => `<a href="${esc(href(s.url))}">${esc(s.title)}</a>`).join(', ');
+  const datum = datumIzvora(input.documentDate, input.verifiedAt);
+  const napomena = scored.length ? '' : ' (nije utvrđeno koji izvor stoji uz koje pravilo)';
+  return `<p class="muted"><strong>Provjereno prema:</strong> ${veze}${napomena}${datum ? ` (${esc(datum)})` : ''}</p>`;
+}
