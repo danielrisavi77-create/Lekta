@@ -1,0 +1,72 @@
+{
+  "faculty": "ferit",
+  "unit": null,
+  "catalogPrograms": [],
+  "sources": [
+    {
+      "id": "ferit-upute-doktorski",
+      "kind": "guidelines",
+      "title": "Upute za izradu doktorskog rada (FERIT Osijek)",
+      "url": "https://www.ferit.unios.hr/2021/./dokumenti/158/Upute%20za%20izradu%20doktorskog%20rada.pdf",
+      "publisher": "Fakultet elektrotehnike, racunarstva i informacijskih tehnologija Osijek",
+      "snapshotPath": "data/sources/ferit/ferit-upute-doktorski.pdf",
+      "fetchedAt": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "validityClass": "stable",
+      "snapshotHash": "3380f8a4b0641cc2673ab76a2d4ff1a4efdaa3a37c4021d7b3dff9e35aea2df4",
+      "note": "Fakultetske upute bez datuma (naslovna stranica jos nosi naziv \"Elektrotehnicki fakultet\"). Obrada teksta: A4, numeracija uz desnu marginu od prvog poglavlja, prored \"1,5 pt\" (sic), font \"Times Roman 12 pt\", margine lijeva 25 mm, desna 20 mm, gornja i donja 25 mm. Naziv fonta \"Times Roman\" ne mapira se na instalirani font pa je checkId font izostavljen; prored je u izvoru napisan s mjernom jedinicom \"pt\" (vjerojatno redak). Provjeriti postoji li novija verzija (Pravilnik o poslijediplomskim studijima 2023 nije mijenjao ove upute)."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "ferit-doktorski",
+      "unitId": "ferit",
+      "programs": [
+        "Poslijediplomski sveucilisni doktorski studij FERIT"
+      ],
+      "workTypes": [
+        "doctoral"
+      ],
+      "status": "partial",
+      "profileLabel": "FERIT Osijek, doktorski rad",
+      "verifiedAt": null,
+      "documentDate": null,
+      "rules": {
+        "requireA4": true,
+        "requirePageNumbers": true,
+        "margins": {
+          "top": 2.5,
+          "bottom": 2.5,
+          "left": 2.5,
+          "right": 2.0
+        },
+        "spacing": 1.5,
+        "size": [
+          12
+        ],
+        "requireToc": true
+      },
+      "facts": [],
+      "note": "Fakultetske upute bez datuma (naslovna stranica jos nosi naziv \"Elektrotehnicki fakultet\"). Obrada teksta: A4, numeracija uz desnu marginu od prvog poglavlja, prored \"1,5 pt\" (sic), font \"Times Roman 12 pt\", margine lijeva 25 mm, desna 20 mm, gornja i donja 25 mm. Naziv fonta \"Times Roman\" ne mapira se na instalirani font pa je checkId font izostavljen; prored je u izvoru napisan s mjernom jedinicom \"pt\" (vjerojatno redak). Provjeriti postoji li novija verzija (Pravilnik o poslijediplomskim studijima 2023 nije mijenjao ove upute). Nacrt: status draft, scored false; modalitet strojno iz formulacije izvora.",
+      "sources": [
+        {
+          "title": "Upute za izradu doktorskog rada (FERIT Osijek)",
+          "url": "https://www.ferit.unios.hr/2021/./dokumenti/158/Upute%20za%20izradu%20doktorskog%20rada.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za izradu doktorskog rada (FERIT Osijek)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Format papira",
+        "Numeracija stranica",
+        "Margine",
+        "Prored",
+        "Velicina slova",
+        "Sadrzaj"
+      ],
+      "advisoryScope": []
+    }
+  ]
+}

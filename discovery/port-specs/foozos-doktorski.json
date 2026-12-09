@@ -1,0 +1,79 @@
+{
+  "faculty": "foozos",
+  "unit": null,
+  "catalogPrograms": [],
+  "sources": [
+    {
+      "id": "foozos-upute-doktorski-2026",
+      "kind": "guidelines",
+      "title": "Upute za pisanje doktorskog rada - monografija (FOOZOS Osijek)",
+      "url": "https://www.foozos.hr/wp-content/uploads/2026/04/Upute-za-pisanje-doktorskog-rada.pdf",
+      "publisher": "Fakultet za odgojne i obrazovne znanosti Osijek",
+      "snapshotPath": "data/sources/foozos/foozos-upute-doktorski-2026.pdf",
+      "fetchedAt": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "validityClass": "stable",
+      "snapshotHash": "3fa6c5a79be1337500fe42e07c95bb3bc831f56852ef888155339d51cc0f5994",
+      "note": "Upute za doktorski rad kao monografiju (objavljeno 2026-04 prema putanji datoteke). Postavke stranica: Times New Roman (preporuka), 12 tocaka, prored 1,5, margine 2,5 cm; stranice numerirane; literatura prema APA; obavezni elementi (sadrzaj, uvod, rezultati, rasprava, zakljucak, literatura...). Naslovnica na koricama ima margine 3 cm (izuzeta). Opseg: doktorski rad kao monografija; oblik na temelju objavljenih radova nije u ovom dokumentu."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "foozos-doktorski",
+      "unitId": "foozos",
+      "programs": [
+        "Poslijediplomski doktorski studij Obrazovne znanosti i perspektive obrazovanja"
+      ],
+      "workTypes": [
+        "doctoral"
+      ],
+      "status": "partial",
+      "profileLabel": "FOOZOS Osijek, doktorski rad (monografija)",
+      "verifiedAt": null,
+      "documentDate": "2026-04",
+      "rules": {
+        "font": [
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "margins": {
+          "top": 2.5,
+          "bottom": 2.5,
+          "left": 2.5,
+          "right": 2.5
+        },
+        "requireA4": true,
+        "requirePageNumbers": true,
+        "requireToc": true,
+        "recommendedCitation": "apa"
+      },
+      "facts": [],
+      "note": "Upute za doktorski rad kao monografiju (objavljeno 2026-04 prema putanji datoteke). Postavke stranica: Times New Roman (preporuka), 12 tocaka, prored 1,5, margine 2,5 cm; stranice numerirane; literatura prema APA; obavezni elementi (sadrzaj, uvod, rezultati, rasprava, zakljucak, literatura...). Naslovnica na koricama ima margine 3 cm (izuzeta). Opseg: doktorski rad kao monografija; oblik na temelju objavljenih radova nije u ovom dokumentu. Nacrt: status draft, scored false; modalitet strojno iz formulacije izvora.",
+      "sources": [
+        {
+          "title": "Upute za pisanje doktorskog rada - monografija (FOOZOS Osijek)",
+          "url": "https://www.foozos.hr/wp-content/uploads/2026/04/Upute-za-pisanje-doktorskog-rada.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za pisanje doktorskog rada - monografija (FOOZOS Osijek)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Velicina slova",
+        "Prored",
+        "Margine",
+        "Format papira",
+        "Numeracija stranica",
+        "Sadrzaj",
+        "Stil citiranja"
+      ],
+      "advisoryScope": [
+        "Font"
+      ]
+    }
+  ]
+}
