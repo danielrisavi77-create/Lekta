@@ -1,4 +1,4 @@
-import { fingerprintMatch, type DocumentFingerprint } from '../fingerprint/fingerprint.ts';
+import { fingerprintMatch, repairFingerprintMatch, type DocumentFingerprint } from '../fingerprint/fingerprint.ts';
 import { windowDaysFor } from './pricing.ts';
 import type { BillableWorkType } from './billable-work-type.ts';
 
@@ -42,6 +42,11 @@ export interface AccessContext {
   entitlements: EntitlementRow[];
   /** Broj generacija korisnika u zadnjih 24h (za rate limit). */
   recentGenerationCount: number;
+  /**
+   * Besplatni ponovni pristupi ('recheck') po slotu u zadnjih 24h (samo `match: 'repair'`). Bez
+   * mape (citanje nije uspjelo ili ga pozivatelj nije napravio) nijedan slot ne daje ponovni popravak.
+   */
+  recheckCountBySlot?: Readonly<Record<string, number>>;
 }
 
 export interface AccessOptions {
@@ -49,7 +54,18 @@ export interface AccessOptions {
   dailyCap?: number;
   /** Prag podudaranja otiska (proslijedjuje se fingerprintMatch; default labav). */
   threshold?: number;
+  /**
+   * 'report' (zadano): labavo podudaranje izvjestaja (fingerprintMatch, dizajn za 3 EUR).
+   * 'repair': strogo podudaranje popravka (repairFingerprintMatch, otisak sadrzaja) i dnevni strop
+   * ponovnih popravaka po slotu (H1 2026-12).
+   */
+  match?: 'report' | 'repair';
+  /** Najvise besplatnih ponovnih pristupa po slotu u 24h za `match: 'repair'` (zadano REPAIR_RECHECK_SLOT_DAILY_CAP). */
+  recheckDailyCap?: number;
 }
+
+/** Zadani dnevni strop ponovnih popravaka po slotu (H1 2026-12). */
+export const REPAIR_RECHECK_SLOT_DAILY_CAP = 10;
 
 /** Slot koji treba kreirati kad se trosi entitlement (caller upisuje transakcijski). */
 export interface NewSlotPlan {
@@ -60,8 +76,12 @@ export interface NewSlotPlan {
 }
 
 export type AccessDecision =
-  | { decision: 'rate_limited'; http: 429 }
-  | { decision: 'recheck'; http: 200; slotId: string }
+  | { decision: 'rate_limited'; http: 429; reason?: 'recheck_slot' }
+  /**
+   * `bindContent`: slot nema otisak sadrzaja (naslijedjen), a zahtjev ga ima; pozivatelj ga veze na
+   * slot da sljedeci ponovni popravak presudi sadrzaj (samo `match: 'repair'`).
+   */
+  | { decision: 'recheck'; http: 200; slotId: string; bindContent?: boolean }
   | { decision: 'new_slot'; http: 200; entitlementId: string; newSlot: NewSlotPlan }
   | { decision: 'payment_required'; http: 402; workType: BillableWorkType };
 
@@ -88,13 +108,32 @@ export function decideReportAccess(ctx: AccessContext, options: AccessOptions = 
   }
 
   // 4. aktivan slot za isti (work_type, otisak) -> re-check, besplatno
-  const slot = ctx.activeSlots.find(
-    (s) =>
-      s.workType === ctx.workType &&
-      notExpired(s.slotExpiresAt, ctx.now) &&
-      fingerprintMatch(s.fingerprint, ctx.fingerprint, { threshold: options.threshold }),
-  );
-  if (slot) return { decision: 'recheck', http: 200, slotId: slot.id };
+  if (options.match === 'repair') {
+    // Popravak: strogo podudaranje (otisak sadrzaja) i strop ponovnih popravaka po slotu. Slot koji
+    // je dosegao strop ne pada na trosenje novog prava (korisnik bi nesvjesno platio isti rad).
+    const cap = options.recheckDailyCap ?? REPAIR_RECHECK_SLOT_DAILY_CAP;
+    const matching = ctx.activeSlots.filter(
+      (s) =>
+        s.workType === ctx.workType &&
+        notExpired(s.slotExpiresAt, ctx.now) &&
+        repairFingerprintMatch(s.fingerprint, ctx.fingerprint, { threshold: options.threshold }),
+    );
+    if (matching.length > 0) {
+      const counts = ctx.recheckCountBySlot;
+      const free = counts ? matching.find((s) => (counts[s.id] ?? 0) < cap) : undefined;
+      if (!free) return { decision: 'rate_limited', http: 429, reason: 'recheck_slot' };
+      const bindContent = !free.fingerprint.content && !!ctx.fingerprint.content;
+      return { decision: 'recheck', http: 200, slotId: free.id, bindContent };
+    }
+  } else {
+    const slot = ctx.activeSlots.find(
+      (s) =>
+        s.workType === ctx.workType &&
+        notExpired(s.slotExpiresAt, ctx.now) &&
+        fingerprintMatch(s.fingerprint, ctx.fingerprint, { threshold: options.threshold }),
+    );
+    if (slot) return { decision: 'recheck', http: 200, slotId: slot.id };
+  }
 
   // 5. potrosi entitlement -> novi slot. Kandidati se biraju deterministicki: najprije
   // najveci prozor slota (Do obrane SKU se primijeni na rad koji korisnik sada otkljucava),

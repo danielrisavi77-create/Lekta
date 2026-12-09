@@ -3,7 +3,7 @@
  * trose kvotu (bez izmjena, vrata integriteta), provjeren PRIJE citanja tijela. Gard cita izvor
  * index.ts; baseline je u tests/repair-global-slot.test.ts, mutacije u tests/gate-mutations.test.ts.
  * Moduli global-slot.ts i attempt-cap.ts izvrsavaju se u tests/repair-global-slot.test.ts, a sam handler
- * (uz lazni esm.sh klijent) u tests/repair-docx-attempt-cap-handler.test.ts.
+ * (uz lazni supabase-js klijent) u tests/repair-docx-attempt-cap-handler.test.ts.
  */
 export function repairCostGuardProblems(src: string): string[] {
   const out: string[] = [];
