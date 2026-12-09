@@ -164,57 +164,82 @@
   },
   "svjedok-apuri-zavrsni.docx": {
     "version": 1,
-    "status": "no-known-limits",
+    "status": "partial",
     "items": [],
-    "analyzerSkips": [],
+    "analyzerSkips": [
+      {
+        "analyzer": "typography",
+        "count": 35
+      }
+    ],
     "summary": {
       "limitedKinds": 0,
       "limitedOccurrences": 0,
-      "analyzerSkips": 0
+      "analyzerSkips": 35
     }
   },
   "svjedok-effectus-diplomski.docx": {
     "version": 1,
-    "status": "no-known-limits",
+    "status": "partial",
     "items": [],
-    "analyzerSkips": [],
+    "analyzerSkips": [
+      {
+        "analyzer": "typography",
+        "count": 35
+      }
+    ],
     "summary": {
       "limitedKinds": 0,
       "limitedOccurrences": 0,
-      "analyzerSkips": 0
+      "analyzerSkips": 35
     }
   },
   "svjedok-efri-diplomski.docx": {
     "version": 1,
-    "status": "no-known-limits",
+    "status": "partial",
     "items": [],
-    "analyzerSkips": [],
+    "analyzerSkips": [
+      {
+        "analyzer": "typography",
+        "count": 35
+      }
+    ],
     "summary": {
       "limitedKinds": 0,
       "limitedOccurrences": 0,
-      "analyzerSkips": 0
+      "analyzerSkips": 35
     }
   },
   "svjedok-grf-zavrsni.docx": {
     "version": 1,
-    "status": "no-known-limits",
+    "status": "partial",
     "items": [],
-    "analyzerSkips": [],
+    "analyzerSkips": [
+      {
+        "analyzer": "typography",
+        "count": 35
+      }
+    ],
     "summary": {
       "limitedKinds": 0,
       "limitedOccurrences": 0,
-      "analyzerSkips": 0
+      "analyzerSkips": 35
     }
   },
   "svjedok-hks-diplomski.docx": {
     "version": 1,
-    "status": "no-known-limits",
+    "status": "partial",
     "items": [],
-    "analyzerSkips": [],
+    "analyzerSkips": [
+      {
+        "analyzer": "typography",
+        "count": 35
+      }
+    ],
     "summary": {
       "limitedKinds": 0,
       "limitedOccurrences": 0,
-      "analyzerSkips": 0
+      "analyzerSkips": 35
     }
   },
   "synthetic-formula-omath.docx": {

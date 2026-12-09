@@ -1,0 +1,83 @@
+{
+  "faculty": "ftrr",
+  "institution": "unios",
+  "catalogPrograms": [
+    "Studiji Fakulteta turizma i ruralnog razvoja u Požegi (seminarski rad)"
+  ],
+  "sources": [
+    {
+      "id": "ftrr-pravilnik-seminarski-2022",
+      "kind": "regulation",
+      "title": "Pravilnik o seminarskom radu (Fakultet turizma i ruralnog razvoja u Pozegi, Sveuciliste J. J. Strossmayera u Osijeku, listopad 2022.)",
+      "url": "https://www.ftrr.hr/images/Dokumenti/2023/pravilnici/pravilnik-o-seminarskom-radu/pravilnik-o-seminarskom-radu--2-.pdf",
+      "publisher": "Fakultet turizma i ruralnog razvoja u Pozegi",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/ftrr/ftrr-pravilnik-seminarski-2022.pdf",
+      "snapshotHash": "968a21f3de4d26f686b035219ce55a7f894bc39fad5475c6b3eb2c59bd65a370",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Autoritet: binding (pravilnik koji je donijelo Fakultetsko vijece 14.10.2022., na snazi od 26.10.2022.). Tekstualni PDF s OCR-nesavrsenostima u tekstu (npr. 've1Lije'); citati su prepisani iz tekstualnog sloja. Cl. 12 st. 5: opseg 'bi trebao' (preporuka)."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "ftrr-seminarski",
+      "unitId": "ftrr",
+      "programs": [
+        "Studiji Fakulteta turizma i ruralnog razvoja u Požegi (seminarski rad)"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "FTRR Pozega, seminarski rad",
+      "verifiedAt": "2026-12-09",
+      "documentDate": "2022-10-14",
+      "rules": {
+        "font": [
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "margins": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 2.5
+        },
+        "paperSizes": [
+          "A4"
+        ],
+        "requireToc": true,
+        "recommendedCitation": "harvard",
+        "pageMin": 8,
+        "pageMax": 12
+      },
+      "facts": [],
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Pravilnik o seminarskom radu vrijedi za studije Fakulteta (cl. 1). Opseg 8-12 stranica od Uvoda do Zakljucka 'bi trebao' biti, dakle preporuka. Margine 25 mm = 2,5 cm. Fakultetski pravilnik o zavrsnom i diplomskom radu je drugi dokument (vec u registru).",
+      "sources": [
+        {
+          "title": "Pravilnik o seminarskom radu (Fakultet turizma i ruralnog razvoja u Pozegi, Sveuciliste J. J. Strossmayera u Osijeku, listopad 2022.)",
+          "url": "https://www.ftrr.hr/images/Dokumenti/2023/pravilnici/pravilnik-o-seminarskom-radu/pravilnik-o-seminarskom-radu--2-.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Pravilnik o seminarskom radu (Fakultet turizma i ruralnog razvoja u Pozegi, Sveuciliste J. J. Strossmayera u Osijeku, listopad 2022.)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [],
+      "advisoryScope": [
+        "Format papira",
+        "Vrsta slova",
+        "Velicina slova",
+        "Prored",
+        "Margine",
+        "Opseg rada",
+        "Sadrzaj",
+        "Nacin citiranja"
+      ]
+    }
+  ]
+}

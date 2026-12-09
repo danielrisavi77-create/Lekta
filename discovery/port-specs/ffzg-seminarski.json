@@ -1,0 +1,218 @@
+{
+  "faculty": "ffzg",
+  "institution": "unizg",
+  "catalogPrograms": [
+    "Skandinavistika"
+  ],
+  "sources": [
+    {
+      "id": "ffzg-etnologija-upute-seminarski",
+      "kind": "guidelines",
+      "title": "Upute za pisanje seminarskog rada (Filozofski fakultet, Odsjek za etnologiju i kulturnu antropologiju)",
+      "url": "https://etno.ffzg.unizg.hr/wp-content/uploads/2013/10/UPUTE-SEMINARSKI-RAD-EKA.pdf",
+      "publisher": "Filozofski fakultet Sveucilista u Zagrebu, Odsjek za etnologiju i kulturnu antropologiju",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/ffzg/ffzg-etnologija-upute-seminarski.pdf",
+      "snapshotHash": "241a79fcb1c0b27a1f291a37cdfb94348cc46e096010e9302767f3edade42683",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Sluzbene upute Odsjeka za seminarski rad (preddiplomska i diplomska razina). Dokument je nedatiran; primjer citata iz 2014. pa je nastao najranije 2014. iako URL nosi 2013/10. Tekstualni sloj PDF-a mijenja slovo c s kvacicom u znak \"ĉ\" (npr. \"veliĉina\", \"toĉaka\"); citati su doslovni prema sloju. Opseg se izrazava u karticama (7 do 16), ne u stranicama pa nije upisan kao page-count."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "ffzg-skandinavistika-seminarski",
+      "unitId": "ffzg",
+      "programs": [
+        "Skandinavistika"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "Filozofski fakultet (Odsjek za skandinavistiku), seminarski rad",
+      "verifiedAt": "2026-12-09",
+      "documentDate": null,
+      "rules": {
+        "font": [
+          "Arial",
+          "Calibri",
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "margins": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 2.5
+        }
+      },
+      "facts": [],
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 3 od 4 pravila. Ostaje draft: font (razlog u noti pravila). Opseg: Odsjek za skandinavistiku (ne cijeli FFZG). Izvor su opce smjernice odsjeka \"Upute za pisanje seminarskih radova\" (2023.), vec u registru; novija odsjecna verzija iz 2017. (skandi.ffzg.unizg.hr/.../Upute-za-pisanje-seminarskih-radova2017.pdf) je starija pa ne vrijedi. Font je preporuka (preporucuju se npr.). Sve ostaje draft, scored false.",
+      "sources": [
+        {
+          "title": "Upute za pisanje seminarskih radova, općenita pravila za akademske radove (Odsjek za skandinavistiku, 2023)",
+          "url": "https://skandi.ffzg.unizg.hr/wp-content/uploads/2023/04/Upute-za-pisanje-radova-21-4-2023.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za pisanje seminarskih radova, općenita pravila za akademske radove (Odsjek za skandinavistiku, 2023)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Veličina slova",
+        "Prored",
+        "Margine"
+      ],
+      "advisoryScope": [
+        "Vrsta slova (preporuka)"
+      ]
+    },
+    {
+      "id": "ffzg-arheologija-seminarski",
+      "unitId": "ffzg",
+      "programs": [
+        "Arheologija"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "Filozofski fakultet (Odsjek za arheologiju, Katedra za antičku provincijalnu i ranokršćansku arheologiju), seminarski rad",
+      "verifiedAt": "2026-12-09",
+      "documentDate": null,
+      "rules": {
+        "font": [
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "margins": {
+          "top": 3,
+          "right": 3,
+          "bottom": 3,
+          "left": 3
+        },
+        "pageMin": 20,
+        "pageMax": 40,
+        "requiredSections": [
+          {
+            "key": "sadrzaj",
+            "label": "sadržaj",
+            "terms": [
+              "sadržaj",
+              "sadrzaj"
+            ]
+          },
+          {
+            "key": "uvod",
+            "label": "uvod",
+            "terms": [
+              "uvod"
+            ]
+          },
+          {
+            "key": "zakljucak",
+            "label": "zaključak",
+            "terms": [
+              "zaključak",
+              "zakljucak"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "popis literature",
+            "terms": [
+              "literatura",
+              "popis literature"
+            ]
+          },
+          {
+            "key": "sazetak",
+            "label": "sažetak i ključne riječi",
+            "terms": [
+              "sažetak",
+              "sazetak"
+            ]
+          }
+        ],
+        "requireToc": true,
+        "footnoteSize": 10
+      },
+      "facts": [],
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Opseg: Katedra za anticku provincijalnu i ranokrscansku arheologiju (diplomski studij arheologije; \"Seminarski rad studenti pišu na diplomskome studiju arheologije\"). Isti izvor vec drzi profil ffzg-arheologija-graduate (magistarski rad); ovaj profil dodaje seminarski opseg (preporuceno 20-40 stranica). Ne prenositi na druge katedre odsjeka bez provjere.",
+      "sources": [
+        {
+          "title": "Upute za izradu pisanih radova (Filozofski fakultet, Odsjek za arheologiju, Katedra za anticku provincijalnu i ranokrsansku arheologiju)",
+          "url": "https://arheo.ffzg.unizg.hr/provincijalna/wp-content/uploads/2014/04/Upute-za-izradu-pisanih-radova.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za izradu pisanih radova (Filozofski fakultet, Odsjek za arheologiju, Katedra za anticku provincijalnu i ranokrsansku arheologiju)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Vrsta slova",
+        "Veličina slova",
+        "Veličina slova bilješki",
+        "Prored",
+        "Margine",
+        "Sadržaj s naslovima svih poglavlja",
+        "Obavezni dijelovi rada"
+      ],
+      "advisoryScope": [
+        "Opseg seminarskog rada (preporuka)"
+      ]
+    },
+    {
+      "id": "ffzg-etnologija-seminarski",
+      "unitId": "ffzg",
+      "programs": [
+        "Etnologija i kulturna antropologija"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "Filozofski fakultet (Odsjek za etnologiju i kulturnu antropologiju), seminarski rad",
+      "verifiedAt": "2026-12-09",
+      "documentDate": null,
+      "rules": {
+        "font": [
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "justify": true,
+        "recommendedCitation": "chicago-author"
+      },
+      "facts": [],
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 5 od 5 pravila. Opseg: Odsjek za etnologiju i kulturnu antropologiju, preddiplomska i diplomska razina. Dokument je nedatiran (najranije 2014.). Tekstualni sloj izvora mijenja slovo c s kvacicom u znak \"ĉ\"; citati su doslovni prema sloju, vrijednosti su procitane s kontekstom. Opseg 7 do 16 kartica (1800 znakova) nije upisan kao page-count jer je u karticama, ne stranicama. Nastavnik smije odrediti duljinu unutar tog raspona. Margine nisu propisane.",
+      "sources": [
+        {
+          "title": "Upute za pisanje seminarskog rada (Filozofski fakultet, Odsjek za etnologiju i kulturnu antropologiju)",
+          "url": "https://etno.ffzg.unizg.hr/wp-content/uploads/2013/10/UPUTE-SEMINARSKI-RAD-EKA.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za pisanje seminarskog rada (Filozofski fakultet, Odsjek za etnologiju i kulturnu antropologiju)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Vrsta slova",
+        "Veličina slova",
+        "Prored",
+        "Obostrano poravnanje",
+        "Način citiranja (Chicago, autor-godina)"
+      ],
+      "advisoryScope": []
+    }
+  ]
+}

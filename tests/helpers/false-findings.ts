@@ -40,6 +40,7 @@ export const ALLOWED_FINDINGS: readonly AllowedFinding[] = [
   { doc: 'fzsri--final--prijediplomski--uskladjen', checkId: 'page.margins', reason: 'LibreOffice izvoz upisuje w:bottom="1993" (3,51 cm) uz w:footer="1417"; paket stvarno nosi 3,51 cm', evidence: { part: 'word/document.xml', contains: 'w:footer="1417" w:bottom="1993"' } },
   { doc: 'effectus--seminar--diplomski--word', checkId: 'format.spacing.body', reason: 'Word varijanta: stil Normal ima w:line="360" (1,5), izravni prored 276 ostao je na jednom odlomku; profil trazi 1,15', evidence: { part: 'word/styles.xml', contains: 'w:spacing w:line="360" w:lineRule="auto"/>' } },
   { doc: 'effectus--seminar--diplomski--word', checkId: 'structure.sections.profile', reason: 'Word varijanta nema odlomak "Sadržaj" (uskladjena LibreOffice varijanta ga ima)', evidence: { part: 'word/document.xml', lacks: 'Sadržaj' } },
+  { doc: 'apuri--final--prijediplomski--uskladjen', checkId: 'footnote.format', reason: 'Fusnote nose stil BodyText (w:sz 24, 12 pt), ne FootnoteText (10 pt); profil trazi 10 pt. Do 2026-11-29 oblik fusnota nepravnih profila nije se mjerio, pa nalaz nije nastajao', evidence: { part: 'word/footnotes.xml', contains: '<w:footnote w:id="2"><w:p><w:pPr><w:pStyle w:val="BodyText"/>' } },
   { doc: 'fsb--article--diplomski--uskladjen', checkId: 'page.numbers.present', reason: 'word/footer1.xml je prazan odlomak bez PAGE polja', evidence: { part: 'word/footer1.xml', lacks: 'PAGE' } },
 ];
 

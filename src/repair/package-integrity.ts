@@ -11,9 +11,11 @@
  * `parseXml` kao gatea dalo bi lazno zeleno tocno na klasi greske zbog koje gate postoji.
  *
  * Zato je ovo rucni tokenizer BEZ ijedne ovisnosti: bez DOMParsera, bez `node:*`, bez uvoza iz
- * ostatka aplikacije. Time smije zivjeti i u Deno Edge Functionu (supabase/functions/repair-docx),
- * gdje moze posluziti kao zadnji gate prije nego se popravljeni dokument posalje korisniku.
+ * ostatka aplikacije (jedina iznimka je `ooxml-child-order.ts`, koji je i sam bez ovisnosti). Time
+ * smije zivjeti i u Deno Edge Functionu (supabase/functions/repair-docx), gdje moze posluziti kao
+ * zadnji gate prije nego se popravljeni dokument posalje korisniku.
  */
+import { childOrderViolations } from './ooxml-child-order.ts';
 
 /** Nalaz o jednom XML dijelu paketa. */
 export interface XmlScanResult {
@@ -356,7 +358,7 @@ export function comparePackages(before: readonly PackageEntryLike[], after: read
  * dijelova), a upravo tu XML skener ne pomaze jer je svaki pojedini dio ispravan.
  */
 export interface PackageStructureIssue {
-  kind: 'content-type-missing' | 'dangling-relationship' | 'schema-invalid-content';
+  kind: 'content-type-missing' | 'dangling-relationship' | 'schema-invalid-content' | 'schema-child-order';
   part: string;
   detail: string;
 }
@@ -498,7 +500,39 @@ export function checkSchemaInvalidContent(entries: readonly PackageEntryLike[]):
   return issues;
 }
 
+/**
+ * CETVRTA KLASA: poredak djece `w:sectPr`, `w:pPr` i `w:rPr` (xsd:sequence). Izmjereno 2026-12-09:
+ * `section-surgery-fixer` je `w:titlePg` i `w:pgNumType` dodavao iza `w:docGrid` u 18 izlaza audita;
+ * XML je dobro oblikovan i paket je ispravan OPC, pa ga nijedna druga provjera ne vidi. Vidi
+ * `ooxml-child-order.ts`.
+ *
+ * Svako krsenje je zaseban nalaz s rednim brojem POJAVE istog para (`titlePg iza docGrid, pojava 2`),
+ * pa usporedba SKUPOVA ulaza i izlaza u vratima integriteta (`apply-fixers`) hvata i NOVU pojavu
+ * para koji je ulaz vec imao, a ulaz koji je stigao s krsenjem ne blokira popravak. Pozicija nije dio
+ * opisa jer se pomice cim popravak igdje ispred umetne tekst.
+ */
+const ORDER_SCANNED_PARTS = /^word\/(document\d*\.xml|footnotes\.xml|endnotes\.xml|header\d*\.xml|footer\d*\.xml|styles\.xml|numbering\.xml)$/i;
+
+export function checkSchemaChildOrder(entries: readonly PackageEntryLike[]): PackageStructureIssue[] {
+  const issues: PackageStructureIssue[] = [];
+  for (const entry of entries) {
+    if (!ORDER_SCANNED_PARTS.test(normalizePart(entry.name))) continue;
+    const seen = new Map<string, number>();
+    for (const v of childOrderViolations(partText(entry))) {
+      const pair = `<w:${v.parent}>: <w:${v.child}> iza <w:${v.after}>`;
+      const n = (seen.get(pair) ?? 0) + 1;
+      seen.set(pair, n);
+      issues.push({
+        kind: 'schema-child-order',
+        part: entry.name,
+        detail: `${pair} krsi poredak iz sheme, pojava ${n} (Word smije prijaviti dokument kao ostecen)`,
+      });
+    }
+  }
+  return issues;
+}
+
 /** Sve strukturne provjere odjednom. */
 export function checkPackageStructure(entries: readonly PackageEntryLike[]): PackageStructureIssue[] {
-  return [...checkContentTypes(entries), ...checkRelationshipTargets(entries), ...checkSchemaInvalidContent(entries)];
+  return [...checkContentTypes(entries), ...checkRelationshipTargets(entries), ...checkSchemaInvalidContent(entries), ...checkSchemaChildOrder(entries)];
 }

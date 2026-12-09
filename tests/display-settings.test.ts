@@ -23,6 +23,7 @@ import { disposeSiteChrome, mountSiteChrome } from '../src/shared/site-chrome';
 import { pokretPrigusen, suprotnaTema, tamnoNaEkranu } from '../src/shared/display-prefs';
 import { playIntakeEntry } from '../src/routes/intake/intake-motion';
 import { initAnalyzerApp } from '../src/ui/app';
+import { razrijesiDanje } from './helpers/theme-palette';
 
 const ROOT = resolve(__dirname, '..');
 /** Citanje s diska normalizira CR: repo ima `core.autocrlf` (CLAUDE.md). */
@@ -819,7 +820,9 @@ describe('Z6 ugovor s pre-paint skriptom i CSS-om', () => {
     const selektor = grana![1].trim();
     expect(selektor).toBe('html:root:not([data-theme])');
     // Grana mora nositi vrijednosti danjeg svjetla, ne biti prazna ljuska.
-    const blok = SUSTAV.slice(SUSTAV.indexOf(selektor));
+    // Od 2026-11-29 grana preusmjerava na `--day-*`; razrijesena mora dati danje vrijednosti.
+    const razrijesen = razrijesiDanje(SUSTAV);
+    const blok = razrijesen.slice(razrijesen.indexOf(selektor));
     expect(blok).toContain('--paper: #FDFBF3');
     expect(blok).toContain('--desk: #DFD8C6');
   });
@@ -904,7 +907,8 @@ describe('Z6 ugovor s pre-paint skriptom i CSS-om', () => {
   it('SPECIFICNOST: kontrastna grana strogo tuce i sustavnu i svijetlu granu teme', () => {
     const kontrast = specificnost(selektorBloka(CSS, '--paper-muted: #4A4438'));
     const sustav = specificnost(doslovanSelektor(SUSTAV, 'html:root:not([data-theme]) {'));
-    const svijetlo = specificnost(doslovanSelektor(CHROME, 'html:root[data-theme="light"]{'));
+    // Svijetla paleta od 2026-11-29 zivi samo u design-system.css (page-chrome.css je vise ne kopira).
+    const svijetlo = specificnost(doslovanSelektor(SUSTAV, 'html:root[data-theme="light"] {'));
     expect(kontrast, 'kontrastna grana').toEqual([0, 3, 1]);
     expect(sustav, 'sustavna grana').toEqual([0, 2, 1]);
     expect(strogoVeca(kontrast, sustav), '"kao sustav" + svijetao OS + pojacan kontrast').toBe(true);
@@ -1220,9 +1224,9 @@ function tokeni(blok: string): Map<string, string> {
 }
 
 /** Vraca IMENOVANE razlike, nikad samo broj: 2026-08-31 je bas broj sakrio zamjenu jedne stavke. */
-function razlikeSvijetlihGrana(css: string): string[] {
-  const izricito = blokIza(css, 'html:root[data-theme="light"]{');
-  const sustav = blokIza(css, 'html:root:not([data-theme]){');
+function razlikeSvijetlihGrana(css: string, razmak = ''): string[] {
+  const izricito = blokIza(css, `html:root[data-theme="light"]${razmak}{`);
+  const sustav = blokIza(css, `html:root:not([data-theme])${razmak}{`);
   if (izricito === null) return ['nema bloka html:root[data-theme="light"]'];
   if (sustav === null) return ['nema bloka html:root:not([data-theme])'];
   const a = tokeni(izricito);
@@ -1237,13 +1241,18 @@ function razlikeSvijetlihGrana(css: string): string[] {
 }
 
 describe('Z6 `system` daje ISTI izgled kao izricito danje svjetlo', () => {
-  it('page-chrome.css: svaki token izricite svijetle teme postoji i u sustavnoj grani', () => {
-    const css = read('src/shared/page-chrome.css');
-    expect(css).toContain('@media (prefers-color-scheme:light){html:root:not([data-theme]){');
-    const razlike = razlikeSvijetlihGrana(css);
+  it('page-chrome.css vise ne nosi svijetlu paletu; obje grane design-system.css nose isti skup', () => {
+    // Do 2026-11-29 je page-chrome.css drzao vlastite dvije kopije (i jedna se razisla na
+    // `--pass-soft`). Sada su obje grane samo u design-system.css; gard protiv povratka kopije je
+    // tests/gate-mutations-tokeni.test.ts, ovdje ostaje paritet grana nad razrijesenim vrijednostima.
+    const chrome = read('src/shared/page-chrome.css');
+    expect(chrome).not.toContain('html:root[data-theme="light"]{');
+    expect(chrome).not.toContain('html:root:not([data-theme]){');
+    const css = razrijesiDanje(read('src/shared/design-system.css'));
+    const razlike = razlikeSvijetlihGrana(css, ' ');
     expect(razlike, razlike.join('\n')).toEqual([]);
-    // Prirodni kanarinac: token koji NE postoji u design-system.css, pa ga je uzorak i propustio.
-    expect(blokIza(css, 'html:root:not([data-theme]){')).toContain('--red-on-desk:#A62B23');
+    // Prirodni kanarinac: token koji je do 2026-11-29 zivio samo u page-chrome.css.
+    expect(blokIza(css, 'html:root:not([data-theme]) {')).toContain('--red-on-desk: #A62B23');
   });
 
   it('page-chrome.css: i komponentne korekcije svijetle teme imaju sustavni par', () => {

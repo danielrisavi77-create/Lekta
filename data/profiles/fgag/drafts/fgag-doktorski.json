@@ -1,0 +1,55 @@
+{
+  "profileId": "fgag-doktorski",
+  "entries": [
+    {
+      "ruleId": "fgag-doktorski--font-size",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "mechanical",
+      "checkId": "font-size",
+      "value": [
+        12
+      ],
+      "category": "format",
+      "label": "Velicina slova",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fgag-obrazac1-tehnicka-obrada-doktorski-2016",
+      "sourcePage": "predlozak, poglavlje 1 Uvodni dio (uputa o velicini pisma i proredu)",
+      "quote": "a za tekst 12 tipografskih točaka",
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "3575e753f953003fab6655fcc274b4b2b3e5c50f2c321bb1452b321fb0150e7c",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash.",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
+    },
+    {
+      "ruleId": "fgag-doktorski--line-spacing",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "mechanical",
+      "checkId": "line-spacing",
+      "value": 1.5,
+      "category": "format",
+      "label": "Prored",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fgag-obrazac1-tehnicka-obrada-doktorski-2016",
+      "sourcePage": "predlozak, poglavlje 1 Uvodni dio (uputa o velicini pisma i proredu)",
+      "quote": "Veličina proreda u tekstu treba biti 1.5 redak.",
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "3575e753f953003fab6655fcc274b4b2b3e5c50f2c321bb1452b321fb0150e7c",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash.",
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer"
+    }
+  ]
+}

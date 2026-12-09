@@ -75,7 +75,7 @@ a{color:inherit}:focus-visible{outline:2px solid var(--brand);outline-offset:2px
 .btn-secondary{background:var(--panel);border:1px solid var(--line-strong);color:var(--text)}
 .btn-sm{padding:9px 13px;font-size:13px}
 .btn-ghost{background:transparent;color:var(--brand);text-decoration:underline;text-underline-offset:3px;padding:9px 4px}
-.backlink{display:inline-flex;align-items:center;gap:7px;color:var(--muted);text-decoration:none;font-size:13px;font-weight:650}
+.backlink{display:inline-flex;align-items:center;gap:7px;min-height:44px;color:var(--muted);text-decoration:none;font-size:13px;font-weight:650}
 .backlink:hover{color:var(--brand)}
 .tp-toolbar{display:flex;gap:9px;flex-wrap:wrap;margin-top:6px}
 .hero-back{margin-bottom:14px}
@@ -93,7 +93,13 @@ a{color:inherit}:focus-visible{outline:2px solid var(--brand);outline-offset:2px
 .cta p{color:var(--muted);margin:0 auto 18px;max-width:560px}
 .cta-upsell{margin:16px auto 0;font-size:13px;color:var(--muted)}
 .field label{display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:5px;text-transform:uppercase;letter-spacing:.05em}
-.note{margin-top:18px;padding:2px 0 2px 14px;border-left:2px solid var(--line-strong);font-size:12.5px;color:var(--muted);line-height:1.55}
+/* Napomena je blok s tankom crtom IZNAD, nikad bocni akcent (border-left je zabranjen kanonom) i nikad crvena:
+   crvena je rezervirana za brend akciju. Oznaka "Napomena" je mono (Geist Mono oznacava). */
+.note{margin-top:18px;padding:10px 0 0;border-top:1px solid var(--paper-line,var(--line));font-size:12.5px;color:var(--muted);line-height:1.55}
+.note .note-label{display:block;margin-bottom:4px;font-family:var(--mono);font-size:10.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.field select{max-width:100%;text-overflow:ellipsis}
+/* Mobitel: poveznice u retku "sibling" imaju metu od najmanje 44 px (13px tekst bez ovoga mjeri ~21 px). */
+@media(max-width:640px){.hero .sibling a{display:inline-block;padding:12px 6px}}
 .fact-list{margin:18px 0 0;padding:0;border-top:1px solid var(--line)}
 .faq{margin-top:14px;border-top:1px solid var(--line)}
 .faq details{border-bottom:1px solid var(--line)}

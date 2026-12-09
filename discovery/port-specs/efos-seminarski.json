@@ -1,0 +1,73 @@
+{
+  "faculty": "efos",
+  "institution": "unios",
+  "catalogPrograms": [
+    "Preddiplomski i diplomski studiji EFOS (seminarski rad)"
+  ],
+  "sources": [],
+  "profiles": [
+    {
+      "id": "efos-seminarski",
+      "unitId": "efos",
+      "programs": [
+        "Preddiplomski i diplomski studiji EFOS (seminarski rad)"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "EFOS, seminarski rad",
+      "verifiedAt": "2026-12-09",
+      "documentDate": null,
+      "rules": {
+        "font": [
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "paperSizes": [
+          "A4"
+        ],
+        "margins": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 2.5
+        },
+        "pageMin": 10,
+        "pageMax": 20,
+        "recommendedCitation": "harvard",
+        "requirePageNumbers": true,
+        "footnoteSize": 10
+      },
+      "facts": [],
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 9 od 10 pravila. Ostaje draft: required-sections (razlog u noti pravila). Isti dokument \"Upute za pisanje studentskih radova\" (EFOS, 2023) kao efos-zavrsni, poglavlje o seminarskom radu. Obujam je preporuka; harvardski stil je preporuka; velicina bilježaka \"uobicajeno\".",
+      "sources": [
+        {
+          "title": "Upute za pisanje studentskih radova (EFOS, 2023)",
+          "url": "https://www.efos.unios.hr/wp-content/uploads/2024/01/Upute_za_pisanje_studentskih_radova_travanj-2023_lekt.docx"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za pisanje studentskih radova (EFOS, 2023)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Format papira",
+        "Margine",
+        "Vrsta slova",
+        "Velicina slova",
+        "Prored",
+        "Numeriranje stranica",
+        "Obvezni dijelovi seminarskog rada"
+      ],
+      "advisoryScope": [
+        "Opseg 10-20 stranica",
+        "Harvardski stil",
+        "Velicina bilježaka"
+      ]
+    }
+  ]
+}
