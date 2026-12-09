@@ -29,4 +29,6 @@ export function closeProfileSheet(): void {
 /** Spaja okidac lista profila iz zajednicke navigacije; poziva se jednom pri pokretanju app.ts. */
 export function wireProfileTrigger(): void {
   profileTrigger()?.addEventListener('click', openProfileSheet);
+  // Mobilna navigacija skriva plocicu, pa tijelo /rad/ nosi vlastiti gumb za isti list.
+  document.querySelector('#radProfilBtn')?.addEventListener('click', openProfileSheet);
 }

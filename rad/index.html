@@ -88,6 +88,12 @@
   <input type="file" id="radDocNewVersionInput" accept=".docx" class="sr-only" tabindex="-1" aria-hidden="true">
 </div>
 <p id="workspace-status" role="status" aria-live="polite" hidden></p>
+<div class="session-expired hidden" id="sessionExpired" role="alert" data-testid="session-expired">
+  <div class="shell session-expired__in">
+    <p class="session-expired__msg"><strong>Prijava je istekla, prijavi se ponovno</strong><span>Dokument i rezultat provjere ostaju otvoreni na ovoj stranici.</span></p>
+    <button type="button" class="btn btn-primary btn-sm" id="sessionExpiredBtn">Prijavi se ponovno</button>
+  </div>
+</div>
 <section class="section section-soft" id="analyzer">
   <div class="shell">
     <!-- MARKETINSKI HERO JE UKLONJEN 2026-09-07, odlukom vlasnika.
@@ -108,14 +114,28 @@
       <div class="wizard-rail" role="group" aria-label="Faze provjere"><span class="rail-form-title">Obrazac LK-01 · Tehnička provjera rada</span><span class="rail-step" data-rail="dokument" data-state="aktivan" aria-current="step"><b>1</b> <span class="rail-lbl">Dokument</span><span class="sr-only" data-rail-state>trenutačno</span></span><span class="rail-step" data-rail="provjera" data-state="slijedi"><b>2</b> <span class="rail-lbl">Provjera</span><span class="sr-only" data-rail-state>slijedi</span></span><span class="rail-step" data-rail="popravak" data-state="slijedi"><b>3</b> <span class="rail-lbl">Popravak</span><span class="sr-only" data-rail-state>slijedi</span></span></div>
       <div class="analyzer-body wizard-view" id="wizardView" data-step="1">
         <div class="wizard-grid">
-          <section class="wizard-col wizard-col-upload"><div class="wstep"><span class="wstep-no">I.</span>Dokument</div><div class="dropzone" id="dropzone" tabindex="-1" role="group" aria-label="Učitaj Word dokument"><input class="sr-only" type="file" id="fileInput" aria-label="Odaberi Word dokument" accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document"><div id="dropEmpty"><div class="upload-icon"><i data-lucide="upload"></i></div><h2 id="wordUploadTitle">Učitaj rad u Wordu</h2><p id="wordUploadDescription">Glavna analiza dokumenta · ostaje na tvom uređaju</p><button class="btn btn-primary btn-sm" type="button" id="browseBtn">Odaberi .docx</button></div><div class="selected-file hidden" id="selectedFile"><div class="file-icon">W</div><div class="meta"><strong id="selectedName"></strong><small id="selectedMeta"></small></div><button class="remove-file" id="removeFile" type="button" aria-label="Ukloni dokument"><i data-lucide="x"></i></button></div></div><div class="drop-error hidden" id="dropError" role="alert" aria-live="assertive"></div></section>
+          <section class="wizard-col wizard-col-upload"><div class="wstep"><span class="wstep-no">1.</span>Dokument</div><div class="dropzone" id="dropzone" tabindex="-1" role="group" aria-label="Učitaj Word dokument"><input class="sr-only" type="file" id="fileInput" aria-label="Odaberi Word dokument" accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document"><div id="dropEmpty"><div class="upload-icon"><i data-lucide="upload"></i></div><h2 id="wordUploadTitle">Učitaj rad u Wordu</h2><p id="wordUploadDescription">Glavna analiza dokumenta · ostaje na tvom uređaju</p><span class="rad-hint-dodir" id="radTouchHint">Word dokument (.docx) s ovog uređaja</span><button class="btn btn-primary btn-sm" type="button" id="browseBtn" aria-describedby="wordUploadDescription radTouchHint">Odaberi .docx</button></div><div class="selected-file hidden" id="selectedFile"><div class="file-icon">W</div><div class="meta"><strong id="selectedName"></strong><small id="selectedMeta"></small></div><button class="remove-file" id="removeFile" type="button" aria-label="Ukloni dokument"><i data-lucide="x"></i></button></div></div><div class="drop-error hidden" id="dropError" role="alert" aria-live="assertive"></div></section>
+          <aside class="wizard-col wizard-col-example" aria-labelledby="radExampleTitle" data-testid="report-example">
+            <div class="wstep">Primjer izvještaja</div>
+            <div class="rad-example">
+              <p class="rad-example-tag">Primjer · nije tvoj rad</p>
+              <h2 id="radExampleTitle">Ovako izgleda izvještaj</h2>
+              <ul class="rad-example-list">
+                <li data-tone="warn"><b>Margine</b><span>Lijeva margina je 2,5 cm, a profil traži 3,0 cm</span></li>
+                <li data-tone="warn"><b>Prored</b><span>Prored 1,15 u odlomcima, a profil traži 1,5</span></li>
+                <li data-tone="warn"><b>Citatnice</b><span>Citatnica (Horvat, 2019) nema odgovarajući unos u popisu literature</span></li>
+                <li data-tone="pass"><b>Font</b><span>Times New Roman, 12 pt u cijelom tekstu</span></li>
+              </ul>
+              <p class="rad-example-note">Podaci su izmišljeni, samo radi prikaza izgleda. Lekta provjerava oblik rada (margine, fontove, naslove, citatnice), ne sadržaj ni kvalitetu teksta.</p>
+            </div>
+          </aside>
         </div>
         <div class="lek-stepnav lek-stepnav-1"><button class="btn btn-primary btn-sm" id="stepToProfile" type="button">Nastavi na profil →</button></div>
         <div class="lek-stepnav lek-stepnav-2"><div class="lek-stepnav-back"><button class="btn btn-ghost btn-sm" id="stepBackDoc" type="button">← Dokument</button><span class="lek-stepfile" id="stepFileName"></span></div><button class="btn btn-primary btn-sm" id="stepToAnalyze" type="button">Nastavi na provjeru →</button></div>
         <div class="lek-stepnav lek-stepnav-3"><button class="btn btn-ghost btn-sm" id="stepBackProfile" type="button">← Profil fakulteta</button></div>
-        <div class="hidden" id="fpzgPhaseHint"><div class="subtle-help">Za godišnji rok obrane i kohortu odaberi „Fazu provjere" pod <button type="button" class="linklike" id="openPhaseFromHint">III. Preciznija provjera</button>.</div></div>
+        <div class="hidden" id="fpzgPhaseHint"><div class="subtle-help">Za godišnji rok obrane i kohortu odaberi „Fazu provjere" pod <button type="button" class="linklike" id="openPhaseFromHint">Preciznija provjera</button>.</div></div>
         <details class="advanced-options">
-          <summary class="advanced-summary"><span class="adv-label">III. Preciznija provjera</span><span class="adv-hint">PDF, stil citiranja, jezik, strogost i faza provjere</span></summary>
+          <summary class="advanced-summary"><span class="adv-label">Preciznija provjera</span><span class="adv-hint">PDF, stil citiranja, jezik, strogost i faza provjere</span></summary>
           <div class="advanced-body">
             <div class="panel-title">Dodatne datoteke (opcionalno)</div>
             <div class="package-files"><article class="package-file"><input class="sr-only" type="file" id="pdfInput" accept=".pdf,application/pdf"><div class="package-file-head"><div><strong>Konačni PDF / PDF-A</strong><small id="pdfMeta">Dodaj za provjeru predajnog paketa.</small></div><span class="file-state" id="pdfState">nije odabran</span></div><div class="package-file-actions"><button class="btn btn-secondary btn-sm" type="button" id="browsePdf">Odaberi PDF</button><button class="btn btn-ghost btn-sm hidden" type="button" id="removePdf">Ukloni</button></div></article><article class="package-file" id="metadataFileCard"><input class="sr-only" type="file" id="metadataInput" accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document"><div class="package-file-head"><div><strong>Zasebni Word s metapodatcima</strong><small id="metadataMeta">Za profile i faze koji ga zahtijevaju.</small></div><span class="file-state" id="metadataState">nije odabran</span></div><div class="package-file-actions"><button class="btn btn-secondary btn-sm" type="button" id="browseMetadata">Odaberi .docx</button><button class="btn btn-ghost btn-sm hidden" type="button" id="removeMetadata">Ukloni</button></div></article><article class="package-file hidden" id="avFileCard"><input class="sr-only" type="file" id="avInput" accept="video/*,audio/*,.zip,.7z,.rar"><div class="package-file-head"><div><strong>Audiovizualni prilog / produkcijski paket</strong><small id="avMeta">Za audiovizualni završni rad Novinarstva. Datoteka se samo lokalno evidentira.</small></div><span class="file-state" id="avState">nije odabran</span></div><div class="package-file-actions"><button class="btn btn-secondary btn-sm" type="button" id="browseAv">Odaberi AV datoteku</button><button class="btn btn-ghost btn-sm hidden" type="button" id="removeAv">Ukloni</button></div><div class="av-package-note">Javno dostupna odluka ne propisuje jedinstveni format, trajanje ni kanal predaje audiovizualne datoteke. To se potvrđuje s mentorom i administratorom aplikacije.</div></article></div>
@@ -138,7 +158,7 @@
             </div>
           </div>
         </details>
-        <div class="analyze-row"><div class="faculty-conflict" id="facultyConflict" role="status" aria-live="polite" data-testid="faculty-conflict"></div><div class="analyze-profile" id="analyzeProfile" aria-live="polite" data-testid="document-profile"></div><div class="analyze-actions"><button class="btn btn-primary btn-lg" id="analyzeBtn" type="button" disabled>Analiziraj dokument →</button></div><small class="analyze-note">Heuristička pomoć, ne službena potvrda ustanove.</small></div>
+        <div class="analyze-row"><div class="faculty-conflict" id="facultyConflict" role="status" aria-live="polite" data-testid="faculty-conflict"></div><div class="analyze-profile" id="analyzeProfile" aria-live="polite" data-testid="document-profile"></div><div class="analyze-actions"><button class="btn btn-primary btn-lg" id="analyzeBtn" type="button" disabled>Provjeri dokument →</button></div><small class="analyze-note">Heuristička pomoć, ne službena potvrda ustanove.</small></div>
       </div>
       <div class="progress-view hidden" id="progressView" role="status" aria-live="polite">
   <!-- PROVJERA, NE UCITAVANJE. Do 2026-09-07 su ovdje bili spinner, "Analiziram dokument...",
@@ -223,7 +243,7 @@
         <div id="repairPanelMount"></div>
       </div>
     </div>
-    <div class="analyzer-header"><div class="launch-actions"><button class="btn btn-secondary btn-sm" id="historyBtn" type="button">Povijest <span id="historyCount"></span></button><button class="btn btn-secondary btn-sm hidden" id="repairHistoryBtn" type="button">Moji popravci</button><!-- dev-only:start --><button class="btn btn-secondary btn-sm hidden" id="qaBtn" type="button">QA konzola</button><!-- dev-only:end --><span class="privacy-pill" data-privacy-badge><i data-lucide="lock"></i> Lokalno na ovom uređaju</span></div></div>
+    <div class="analyzer-header"><div class="launch-actions"><button class="btn btn-secondary btn-sm rad-profil-mobile" id="radProfilBtn" type="button" aria-haspopup="dialog">Profil</button><button class="btn btn-secondary btn-sm" id="historyBtn" type="button">Povijest <span id="historyCount"></span></button><button class="btn btn-secondary btn-sm hidden" id="repairHistoryBtn" type="button">Moji popravci</button><!-- dev-only:start --><button class="btn btn-secondary btn-sm hidden" id="qaBtn" type="button">QA konzola</button><!-- dev-only:end --><span class="privacy-pill" data-privacy-badge><i data-lucide="lock"></i> Lokalno na ovom uređaju</span></div></div>
   </div>
 </section>
 </main>
