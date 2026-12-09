@@ -39,13 +39,14 @@ describe('section surgery fixer', () => {
   });
 });
 
-// GOLDEN (zateceno ponasanje prije popravka poretka, 2026-12-09): Wordova zavrsna sekcija nosi
-// w:cols i w:docGrid, a fixer w:pgNumType i w:titlePg dodaje ispred </w:sectPr>.
+// GOLDEN poretka djece w:sectPr (2026-12-09). Prije popravka (commit golden testa) fixer je
+// w:titlePg i w:pgNumType dodavao ispred </w:sectPr>, dakle iza w:cols i w:docGrid; sada idu na
+// mjesto iz CT_SectPr: pgNumType ispred cols, titlePg ispred docGrid.
 const wordSectPr = '<w:sectPr><w:footerReference w:type="default" r:id="rId9"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1417" w:right="1417" w:bottom="1417" w:left="1417" w:header="708" w:footer="708" w:gutter="0"/><w:cols w:space="708"/><w:docGrid w:linePitch="360"/></w:sectPr>';
 const wordDocumentXml = `<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><w:body><w:p><w:r><w:t>Uvod</w:t></w:r></w:p>${wordSectPr}</w:body></w:document>`;
 
 describe('section surgery fixer: poredak djece w:sectPr (golden)', () => {
-  it('zateceni izlaz za naslovnicu i rimsko numeriranje nad Wordovom sekcijom', () => {
+  it('naslovnica i rimsko numeriranje nad Wordovom sekcijom idu na mjesto iz sheme', () => {
     const anchor = sectionAnchorFingerprint('', 1);
     const result = sectionSurgeryFixer({ documentXml: wordDocumentXml, stylesXml: '' }, { version: 1, operations: [
       { id: 'title', kind: 'set-title-page', sectionOrdinal: 0, anchorFingerprint: anchor, enabled: true, confirmed: true },
@@ -53,7 +54,7 @@ describe('section surgery fixer: poredak djece w:sectPr (golden)', () => {
     ] });
     expect(result.applied).toBe(true);
     expect(result.parts.documentXml.match(/<w:sectPr>[\s\S]*<\/w:sectPr>/)?.[0]).toBe(
-      '<w:sectPr><w:footerReference w:type="default" r:id="rId9"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1417" w:right="1417" w:bottom="1417" w:left="1417" w:header="708" w:footer="708" w:gutter="0"/><w:cols w:space="708"/><w:docGrid w:linePitch="360"/><w:titlePg/><w:pgNumType w:fmt="lowerRoman" w:start="1"/></w:sectPr>',
+      '<w:sectPr><w:footerReference w:type="default" r:id="rId9"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1417" w:right="1417" w:bottom="1417" w:left="1417" w:header="708" w:footer="708" w:gutter="0"/><w:pgNumType w:fmt="lowerRoman" w:start="1"/><w:cols w:space="708"/><w:titlePg/><w:docGrid w:linePitch="360"/></w:sectPr>',
     );
   });
 });
