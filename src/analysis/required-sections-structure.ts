@@ -1,6 +1,10 @@
 import { extractBodyParagraphs } from './typography-structure.ts';
 import { anchorTextOfXml } from '../repair/anchor-text.ts';
 
+// Lokalna kopija iz heading-structure.ts: taj modul uvozi bez .ts nastavka pa ga Edge (Deno)
+// funkcija repair-docx ne moze ucitati (build-gate check:edge, TS2307).
+const TOC_ENTRY_TAIL = /\t[.\s…]*\d+\s*$/;
+
 export type RequiredSectionKind =
   | 'summary-hr'
   | 'abstract'
@@ -243,7 +247,51 @@ export function rangesByParagraphIndex(
   return byIndex;
 }
 
-function findAnchor(index: number, paragraphs: ParagraphLike[], byIndex: Map<number, ReturnType<typeof extractBodyParagraphs>[number]>, existing: number[]): RequiredSectionCandidate['insertionAnchor'] | undefined {
+/** Vodilica sadrzaja: tri ili vise tocaka ili trotocki, pa najvise broj stranice do kraja. */
+const TOC_LEADER = /[.…]{3,}[\s.…]*\d{0,4}\s*$/u;
+/** "Naslov 3": tekst sa slovom, razmak i broj stranice na kraju (oblik nakon zamjene tabulatora). */
+const TOC_PAGE_TAIL = /^(.*\p{L}.*?)\s+\d{1,4}\s*$/u;
+
+/**
+ * Indeksi odlomaka koji su STAVKE SADRZAJA, rucnog ili Wordova polja. Takav odlomak nije naslov
+ * dijela, nije trazeni "Uvod" i nikad nije sidro za umetanje.
+ *
+ * IZMJERENO 2026-12-09 (audit placenog popravka): na `fpzg--final--prijediplomski--neuredan` i
+ * `manual-toc` sidro obveznog dijela bilo je stavka rucnog sadrzaja ("1 uvod 3", "1 uvod 1").
+ * Trazenje uvoda uzimalo je PRVI odlomak s rijeci "uvod", a u radu s rucnim sadrzajem to je
+ * njegova stavka, ne naslov; zadnja mogucnost u `findAnchor` je zatim potvrdila bas taj odlomak.
+ * `required-section-fixer` bi naslov umetnuo usred sadrzaja.
+ *
+ * Razredi:
+ *   - Wordov stil stavke sadrzaja (`TOC1` ... `TOC9`);
+ *   - tabulator pa broj stranice (`TOC_ENTRY_TAIL`; parser emitira `\t` za `<w:tab/>`);
+ *   - vodilica od tocaka;
+ *   - "Naslov 3" kad isti naslov (bez vodece numeracije) postoji kao zaseban odlomak. To je oblik
+ *     nakon sto `croatian-typography-fixer` tabulator pretvori u razmak, pa bez ovoga drugi prolaz
+ *     popravka opet sidri na stavku. Naslov koji sam zavrsava brojem ("Agenda 2030") ostaje, jer
+ *     u dokumentu nema odlomka "Agenda".
+ *
+ * Namjerno lokalno u analizi: istu klasu za `heading-style-fixer` drzi zaseban modul popravka
+ * (jedan vlasnik po datoteci). Kljuc usporedbe je `normalizedWithoutLeadingNumber`, isti kojim
+ * analiza prepoznaje naslove.
+ */
+export function tocEntryParagraphIndices(paragraphs: readonly ParagraphLike[], xmlOf: (index: number) => string): Set<number> {
+  const keys = new Set(paragraphs.map((p) => normalizedWithoutLeadingNumber(p.text)).filter((key) => /\p{L}/u.test(key)));
+  const out = new Set<number>();
+  for (const paragraph of paragraphs) {
+    const text = paragraph.text;
+    if (/<w:pStyle\b[^>]*w:val=["']TOC[1-9]["']/i.test(xmlOf(paragraph.index)) || TOC_ENTRY_TAIL.test(text) || TOC_LEADER.test(text)) { out.add(paragraph.index); continue; }
+    // Odlomak s razinom ili stilom naslova je naslov, ne stavka: "Sažetak" i "Sažetak 3" kao dva
+    // naslova moraju ostati DVOJBA (test "pregazena oznaka ne smije ugasiti zastitu ...").
+    if (typeof paragraph.headingLevel === 'number' && paragraph.headingLevel >= 1) continue;
+    if (/<w:pStyle\b[^>]*w:val=["'](?:Heading|Naslov)[1-9]["']/i.test(xmlOf(paragraph.index))) continue;
+    const tail = text.match(TOC_PAGE_TAIL);
+    if (tail && keys.has(normalizedWithoutLeadingNumber(tail[1]))) out.add(paragraph.index);
+  }
+  return out;
+}
+
+function findAnchor(index: number, paragraphs: ParagraphLike[], byIndex: Map<number, ReturnType<typeof extractBodyParagraphs>[number]>, existing: number[], tocEntries: ReadonlySet<number>): RequiredSectionCandidate['insertionAnchor'] | undefined {
   const next = existing.find((x) => x > index);
   const nextRange = next === undefined ? undefined : byIndex.get(next);
   if (next !== undefined && nextRange) return { paragraphIndex: next, anchorFingerprint: nextRange.fingerprint, anchorText: anchorTextOfXml(nextRange.xml), position: 'before' };
@@ -262,7 +310,8 @@ function findAnchor(index: number, paragraphs: ParagraphLike[], byIndex: Map<num
    * IZMJERENO 2026-08-31 na dvije Wordove fixture: sidro `paragraphIndex 11` odnosno `10`, u oba
    * slucaja `anchorText: ""`.
    */
-  const hasText = (candidate: ParagraphLike): boolean => anchorTextOfXml(byIndex.get(candidate.index)?.xml ?? '').length > 0;
+  // Stavka sadrzaja nije sidro ni kao zadnja mogucnost (vidi `tocEntryParagraphIndices`).
+  const hasText = (candidate: ParagraphLike): boolean => !tocEntries.has(candidate.index) && anchorTextOfXml(byIndex.get(candidate.index)?.xml ?? '').length > 0;
   const forward = paragraphs.find((p) => p.index >= index && hasText(p));
   const backward = [...paragraphs].reverse().find((p) => hasText(p));
   const fallback = forward ?? backward;
@@ -316,7 +365,8 @@ export function analyzeRequiredSectionsStructure(input: {
   const profileMap = new Map((input.profileRequiredSections ?? []).map((x) => [kindForKey(x.key ?? x.label) ?? kindForKey(x.label), x]));
   const order = input.rules?.order?.length ? input.rules.order : defaultOrder(input.profileRequiredSections);
   const byIndex = rangesByParagraphIndex(input.documentXml, ranges);
-  const headings = paragraphs.filter((p) => isHeading(byIndex.get(p.index)?.xml ?? '', p));
+  const tocEntries = tocEntryParagraphIndices(paragraphs, (index) => byIndex.get(index)?.xml ?? '');
+  const headings = paragraphs.filter((p) => !tocEntries.has(p.index) && isHeading(byIndex.get(p.index)?.xml ?? '', p));
   const foundKinds = new Map<RequiredSectionKind, number>();
   const warnings: string[] = [];
   const skipped: RequiredSectionsStructure['skipped'] = [];
@@ -345,8 +395,8 @@ export function analyzeRequiredSectionsStructure(input: {
     const evidence: string[] = present ? ['pronađen je jedinstveni naslov ili postojeća struktura'] : ['dio nije pronađen među body-level naslovima'];
     const candidateWarnings: string[] = [];
     if (!present) {
-      const anchorIndex = kind === 'appendices' ? (paragraphs.at(-1)?.index ?? 1) : (foundKinds.get(order.find((x) => order.indexOf(x) > order.indexOf(kind)) ?? kind) ?? paragraphs.find((p) => /\b(?:uvod|introduction)\b/i.test(normalize(p.text)))?.index ?? paragraphs.at(-1)?.index ?? 1);
-      insertionAnchor = findAnchor(anchorIndex, paragraphs, byIndex, existingIndices);
+      const anchorIndex = kind === 'appendices' ? (paragraphs.at(-1)?.index ?? 1) : (foundKinds.get(order.find((x) => order.indexOf(x) > order.indexOf(kind)) ?? kind) ?? paragraphs.find((p) => !tocEntries.has(p.index) && /\b(?:uvod|introduction)\b/i.test(normalize(p.text)))?.index ?? paragraphs.at(-1)?.index ?? 1);
+      insertionAnchor = findAnchor(anchorIndex, paragraphs, byIndex, existingIndices, tocEntries);
       if (!insertionAnchor) { confidence = 'low'; candidateWarnings.push('nije pronađeno sigurno body-level sidro za umetanje'); }
       /**
        * Upozorenje se pise UGRADJENOM oznakom (`BUILTIN[kind].label`), a ovdje je `label`
