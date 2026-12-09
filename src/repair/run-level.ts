@@ -99,7 +99,7 @@ const SIZE_TOLERANCE_HALF_POINTS = 3;
  * Rasponi indeksa BALANSIRANIH blokova zadanog taga (podnosi ugnjezdenje:
  * okvir u okviru, tablica u tablici). Vraca raspone vanjskih blokova.
  */
-function balancedRanges(xml: string, tagName: string): Array<[number, number]> {
+export function balancedRanges(xml: string, tagName: string): Array<[number, number]> {
   const ranges: Array<[number, number]> = [];
   const token = new RegExp(`<${tagName}\\b[^>]*?(\\/?)>|</${tagName}>`, 'g');
   let depth = 0;

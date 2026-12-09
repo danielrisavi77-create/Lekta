@@ -16,6 +16,8 @@ import { sectionSurgeryFixer as realSectionSurgery } from '../../src/repair/sect
 import { titlePageFixer as realTitlePage } from '../../src/repair/fixers';
 import { tableFigureRescueFixer as realTableRescue } from '../../src/repair/table-figure-rescue-fixer';
 import { elementCaptionFixer as realElementCaption } from '../../src/repair/element-caption-fixer';
+import { bibliographyRepairFixer as realBibliography } from '../../src/repair/bibliography-repair-fixer';
+import { bibliographyAnchorFingerprint } from '../../src/analysis/bibliography-structure';
 import type { DocxXmlParts, FixerOutput } from '../../src/repair/fixers';
 
 export interface OrderFixers {
@@ -23,6 +25,7 @@ export interface OrderFixers {
   titlePageFixer: typeof realTitlePage;
   tableFigureRescueFixer: typeof realTableRescue;
   elementCaptionFixer: typeof realElementCaption;
+  bibliographyRepairFixer: typeof realBibliography;
 }
 
 export const REAL_ORDER_FIXERS: OrderFixers = {
@@ -30,6 +33,7 @@ export const REAL_ORDER_FIXERS: OrderFixers = {
   titlePageFixer: realTitlePage,
   tableFigureRescueFixer: realTableRescue,
   elementCaptionFixer: realElementCaption,
+  bibliographyRepairFixer: realBibliography,
 };
 
 const NS = 'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"';
@@ -46,6 +50,12 @@ const surgeryOps = (anchor: string) => [
 ];
 
 const TABLE = `<w:tbl><w:tblPr><w:tblW w:w="9000" w:type="dxa"/></w:tblPr><w:tblGrid><w:gridCol w:w="9000"/></w:tblGrid><w:tr><w:tc><w:tcPr><w:tcW w:w="9000"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/><w:rPr><w:b/></w:rPr></w:pPr><w:r><w:rPr><w:rStyle w:val="Jako"/><w:b/><w:i/></w:rPr><w:t>X</w:t></w:r></w:p></w:tc></w:tr></w:tbl>`;
+/** Zapis literature (drugi odlomak) bez w:pPr ili s postojecom. */
+const ENTRY = 'Horvat, I. (2020). Naslov.';
+const bibliography = (f: OrderFixers, pPr: string) => f.bibliographyRepairFixer(
+  { documentXml: doc(`<w:p><w:r><w:t>Literatura</w:t></w:r></w:p><w:p>${pPr}<w:r><w:t>${ENTRY}</w:t></w:r></w:p><w:sectPr/>`), stylesXml: '' },
+  { version: 1, entries: [{ id: 'x', paragraphIndices: [2], anchorFingerprint: bibliographyAnchorFingerprint([2], ENTRY), normalizeText: true }], options: { hangingIndentTwips: 709, beforeTwentieths: 0, afterTwentieths: 120 } },
+);
 const CAPTION_TABLE = '<w:tbl><w:tr><w:tc><w:p><w:r><w:t>Podatak</w:t></w:r></w:p></w:tc></w:tr></w:tbl>';
 
 export const ORDER_SCENARIOS: readonly Scenario[] = [
@@ -81,6 +91,9 @@ export const ORDER_SCENARIOS: readonly Scenario[] = [
       captionStyle: { sizePt: 11, bold: true, italic: true },
     }),
   },
+  // Nalaz 2026-12-09: w:ind i w:spacing su isli ispred </w:pPr>, pa iza w:jc i w:rPr, a u novoj w:pPr w:ind ispred w:spacing.
+  { id: 'bibliography: zapis bez w:pPr', run: (f) => bibliography(f, '') },
+  { id: 'bibliography: zapis s jc i oznakom odlomka', run: (f) => bibliography(f, '<w:pPr><w:jc w:val="both"/><w:rPr><w:b/></w:rPr></w:pPr>') },
 ];
 
 /** Problemi: neprimijenjen scenarij ili svako krsenje poretka u izlaznom document.xml. */

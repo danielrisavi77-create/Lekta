@@ -676,6 +676,8 @@ export function headingStyleFixer(
     }));
   }
   const paragraphs = patchHeadingParagraphs(parts.documentXml, numberedTargets);
+  // Sve mete u tekstualnim okvirima: nista za popraviti, pa ni stil ni numeracija ne ulaze u paket.
+  if (!paragraphs.applied && paragraphs.inTextBox === unique.length) return NO_OP(parts, 'unsupported-structure');
   if (!paragraphs.applied && !styles.applied && !numbering.applied) return NO_OP(parts, 'already-ok');
   const dirty = paragraphs.applied ? markTocFieldsDirty(paragraphs.xml) : { xml: paragraphs.xml, applied: false };
   const changedTargets = paragraphs.changed;

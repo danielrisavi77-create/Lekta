@@ -1,6 +1,7 @@
 import { bibliographyAnchorFingerprint } from '../analysis/bibliography-structure.ts';
 import { parseReference } from '../citations/parse-reference.ts';
 import type { DocxXmlParts, FixerOutput } from './fixers.ts';
+import { upsertChildInSchemaOrder } from './ooxml-child-order.ts';
 
 export interface BibliographyRepairEntryTarget {
   id: string;
@@ -87,14 +88,19 @@ function setPPr(block: string, options: BibliographyRepairParams['options']): st
   const ind = options.hangingIndentTwips !== undefined ? `<w:ind ${values.filter((value) => value.startsWith('w:hanging')).join(' ')}/>` : '';
   const spacingValues = values.filter((value) => value.startsWith('w:before') || value.startsWith('w:after'));
   const spacing = spacingValues.length ? `<w:spacing ${spacingValues.join(' ')}/>` : '';
+  /**
+   * Mjesto iz sheme CT_PPr (`w:spacing` ispred `w:ind`, oba ispred `w:jc` i `w:rPr`), ne ispred
+   * `</w:pPr>`. Do 2026-12-09 su oba isla na kraj, pa je novi `w:pPr` imao `w:ind` ispred
+   * `w:spacing`, a postojeci ih je dobivao iza `w:jc` i `w:rPr`; Word sekvencu provjerava strogo.
+   */
   const patchPPr = (pPr: string) => {
     let next = pPr;
-    if (ind) next = next.replace(/<w:ind\b[^>]*\/?>/, '').replace(/<\/w:pPr>/, `${ind}</w:pPr>`);
-    if (spacing) next = next.replace(/<w:spacing\b[^>]*\/?>/, '').replace(/<\/w:pPr>/, `${spacing}</w:pPr>`);
+    if (ind) next = upsertChildInSchemaOrder(next, 'pPr', ind, 'ind') ?? next;
+    if (spacing) next = upsertChildInSchemaOrder(next, 'pPr', spacing, 'spacing') ?? next;
     return next;
   };
   if (/<w:pPr\b[^>]*>[\s\S]*?<\/w:pPr>/.test(out)) return out.replace(/<w:pPr\b[^>]*>[\s\S]*?<\/w:pPr>/, patchPPr);
-  const pPr = `<w:pPr>${ind}${spacing}</w:pPr>`;
+  const pPr = `<w:pPr>${spacing}${ind}</w:pPr>`;
   return out.replace(/(<w:p(?:\s[^>]*)?>)/, `$1${pPr}`);
 }
 
