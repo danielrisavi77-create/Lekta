@@ -117,8 +117,8 @@ describe('drift: peceni artefakt odgovara zivom receptu', () => {
 
 describe('Edge funkcija stvarno koristi autoritet', () => {
   it('repair-docx razrjesava parametre kroz resolveParams, ne izravno iz meta.requests', () => {
-    expect(SERVER).toContain("import { resolveParams");
-    expect(SERVER).toContain('const resolved = resolveParams(profileRefForParams, ruleId, r.fixerId, clientParams);');
+    expect(SERVER).toContain("import { resolveRequestParams");
+    expect(SERVER).toContain("const resolved = resolveRequestParams(profileRefForParams, ruleId, r.fixerId, clientParams, r.mentorOverride);");
     expect(SERVER).toContain('params: resolved.params');
     // Stara grana koja je klijentov params gurala ravno u zahtjev vise ne smije postojati.
     expect(SERVER).not.toContain("params: (r.params && typeof r.params === 'object') ? r.params : {}");

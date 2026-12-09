@@ -36,6 +36,8 @@ export interface RepairFixerRequest {
   fixerId: string;
   ruleId: string;
   params: Record<string, unknown>;
+  /** `params` nose mentorovu iznimku; server je prihvaca samo unutar granica (param-authority.ts). */
+  mentorOverride?: true;
 }
 
 /**

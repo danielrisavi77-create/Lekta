@@ -221,6 +221,7 @@ export function buildRepairableItems(
         // Fakultet ovo PREPORUCUJE (advisory), ne propisuje: dokazni cip to mora reci, inace
         // korisnik ne razlikuje fakultetsku preporuku od nase opce higijene.
         authority: 'faculty-recommendation',
+        ...(mentor ? { mentorOverride: true as const } : {}),
         ...provenanceOf(e),
         ...(CHECK_TITLE[e.checkId] ? { matchKeys: [CHECK_TITLE[e.checkId]] } : {}),
       });
@@ -241,6 +242,7 @@ export function buildRepairableItems(
       violated,
       // Verificirano pravilo fakulteta: jedina kategorija koja ulazi u ocjenu.
       authority: 'faculty-rule',
+      ...(mentor ? { mentorOverride: true as const } : {}),
       ...provenanceOf(e),
       ...(CHECK_TITLE[e.checkId] ? { matchKeys: [CHECK_TITLE[e.checkId]] } : {}),
     });

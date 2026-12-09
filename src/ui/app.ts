@@ -47,6 +47,7 @@ import { renderDeadlineReminderToggleIfAvailable } from './deadline-reminder-tog
 import { readFacultyContext } from '../tools/faculty-context';
 import { findUpcomingDeadline } from '../submission/deadline-registry';
 import { renderRepairPanel, advancedFormFor, DEEP_TOGGLE_HTML, DEEP_CAPABLE, buildRepairItemList, buildRepairPanelHandle, type RepairPanelHandle } from './repair-panel';
+import { serverRepairRequest } from './server-repair-request';
 import { trackProfileUpdate } from './profile-update-signal';
 import { bindRepairWorkflow } from './repair-workflow-binding';
 import { recoveryFor } from '../repair/recovery-policy';
@@ -2051,7 +2052,8 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
    const okTextIds=new Set(Array.from(wrap.querySelectorAll('[data-text-apply]')).filter((c: any)=>c.checked).map((c: any)=>c.value));
    const deep=deepToggle?.checked===true;
    const chosen=[...chosenItems,...textItems.filter((it: any)=>okTextIds.has(it.ruleId))];
-   const requests=chosen.map((it: any)=>({fixerId:it.fixerId,ruleId:it.ruleId,params:(deep&&DEEP_CAPABLE.has(it.fixerId))?{...it.params,deep:true}:it.params}));
+   // Mentorova iznimka putuje kao oznaka zahtjeva (server-repair-request.ts).
+   const requests=chosen.map((it: any)=>serverRepairRequest(it,deep));
    const refsForCorpus=await repairReferencesFrom(r);
    const {buildRepairMeta}=await loadRepairClient();
    const {collectLocalRepairConfirmationReceipts}=await import('./local-repair-confirmation-flow');

@@ -29,16 +29,16 @@
   },
   {
     "naziv": "font mentor Arial",
-    "source": "profile",
+    "source": "mentor-override",
     "params": {
-      "fontName": "Times New Roman"
+      "fontName": "Arial"
     }
   },
   {
     "naziv": "font mentor malim slovima i razmacima",
-    "source": "profile",
+    "source": "mentor-override",
     "params": {
-      "fontName": "Times New Roman"
+      "fontName": "Arial"
     }
   },
   {
@@ -64,38 +64,38 @@
   },
   {
     "naziv": "font mentor s podmetnutom velicinom",
-    "source": "profile",
+    "source": "mentor-override",
     "params": {
-      "fontName": "Times New Roman"
+      "fontName": "Arial"
     }
   },
   {
     "naziv": "font mentor uz deep",
-    "source": "profile",
+    "source": "mentor-override",
     "params": {
-      "fontName": "Times New Roman",
+      "fontName": "Arial",
       "deep": true
     }
   },
   {
     "naziv": "velicina mentor 11",
-    "source": "profile",
+    "source": "mentor-override",
     "params": {
-      "fontSizePt": 12
+      "fontSizePt": 11
     }
   },
   {
     "naziv": "velicina mentor donja granica 8",
-    "source": "profile",
+    "source": "mentor-override",
     "params": {
-      "fontSizePt": 12
+      "fontSizePt": 8
     }
   },
   {
     "naziv": "velicina mentor gornja granica 16",
-    "source": "profile",
+    "source": "mentor-override",
     "params": {
-      "fontSizePt": 12
+      "fontSizePt": 16
     }
   },
   {
@@ -128,9 +128,9 @@
   },
   {
     "naziv": "velicina mentor s podmetnutim fontom",
-    "source": "profile",
+    "source": "mentor-override",
     "params": {
-      "fontSizePt": 12
+      "fontSizePt": 11
     }
   },
   {
@@ -142,27 +142,23 @@
   },
   {
     "naziv": "velicina mentor preko dopustenog popisa fakulteta",
-    "source": "profile",
+    "source": "mentor-override",
     "params": {
-      "fontSizePt": 12,
-      "fontSizeAllowedPt": [
-        12,
-        11
-      ]
+      "fontSizePt": 14
     }
   },
   {
     "naziv": "prored mentor 1",
-    "source": "profile",
+    "source": "mentor-override",
     "params": {
-      "multiplier": 1.5
+      "multiplier": 1
     }
   },
   {
     "naziv": "prored mentor gornja granica 3",
-    "source": "profile",
+    "source": "mentor-override",
     "params": {
-      "multiplier": 1.5
+      "multiplier": 3
     }
   },
   {
@@ -188,30 +184,30 @@
   },
   {
     "naziv": "prored mentor uz deep",
-    "source": "profile",
+    "source": "mentor-override",
     "params": {
-      "multiplier": 1.5,
+      "multiplier": 2,
       "deep": true
     }
   },
   {
     "naziv": "margine mentor 3",
-    "source": "profile",
+    "source": "mentor-override",
     "params": {
-      "top": 2.5,
-      "right": 2.5,
-      "bottom": 2.5,
-      "left": 2.5
+      "top": 3,
+      "right": 3,
+      "bottom": 3,
+      "left": 3
     }
   },
   {
     "naziv": "margine mentor granice 1 i 5",
-    "source": "profile",
+    "source": "mentor-override",
     "params": {
-      "top": 2.5,
-      "right": 2.5,
-      "bottom": 2.5,
-      "left": 2.5
+      "top": 1,
+      "right": 5,
+      "bottom": 1,
+      "left": 5
     }
   },
   {
@@ -246,31 +242,32 @@
   },
   {
     "naziv": "margine mentor s podmetnutim minimumom",
-    "source": "profile",
+    "source": "mentor-override",
     "params": {
-      "top": 2.5,
-      "right": 2.5,
-      "bottom": 2.5,
-      "left": 2.5
+      "top": 3,
+      "right": 3,
+      "bottom": 3,
+      "left": 3
     }
   },
   {
     "naziv": "margine mentor preko fakultetskog minimuma",
-    "source": "profile",
+    "source": "mentor-override",
     "params": {
-      "top": 2.5,
-      "right": 2.5,
-      "bottom": 2.5,
-      "left": 2.5,
-      "minimum": true
+      "top": 3,
+      "right": 3,
+      "bottom": 3,
+      "left": 3
     }
   },
   {
     "naziv": "margine mentor gdje fakultet propisuje samo bocne",
-    "source": "profile",
+    "source": "mentor-override",
     "params": {
-      "left": 2.5,
-      "right": 2.5
+      "top": 3,
+      "right": 3,
+      "bottom": 3,
+      "left": 3
     }
   },
   {
