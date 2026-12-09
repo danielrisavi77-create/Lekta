@@ -97,10 +97,9 @@
   --emph-style: italic;
 }
 /* TRI TOCKE: sto student dobiva (A-06). Kratki redovi, bez ikona, lijevo poravnati u uskom bloku. */
-.intake-tocke{list-style:none;margin:10px auto 0;padding:0;display:grid;gap:4px;width:fit-content;max-width:100%;text-align:left;color:var(--paper-ink);font-family:var(--display-serif);font-size:clamp(16px,1.5vw,19px);line-height:1.35}
+.intake-tocke{list-style:none;margin:10px auto 0;padding:0;display:grid;gap:4px;width:fit-content;max-width:100%;text-align:left;color:var(--paper-ink);font-family:var(--display-serif);font-size:clamp(16px,1.5vw,19px);line-height:1.35;--emph-weight:400;--emph-style:italic}
 .intake-tocke li{position:relative;padding-left:18px}
 .intake-tocke li::before{content:"";position:absolute;left:0;top:.55em;width:7px;height:7px;background:var(--red-on-soft,#A62B23)}
-.intake-tocke b{font-weight:600}
 /* RED RADNJE: gumb i uputa za ispustanje stoje JEDAN UZ DRUGI (Z7), jer su ista radnja izvedena
    na dva nacina. Na uskom ekranu red se lomi i uputa pada ispod gumba. */
 .intake-akcija{
