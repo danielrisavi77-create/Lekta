@@ -3,34 +3,30 @@
     "ulaz": [
       "Vrijednost je porasla za 1,5 posto."
     ],
-    "prijedlozi": [
-      "missing-space-after-punctuation high \",\" -> \", \""
-    ],
+    "prijedlozi": [],
     "zadano": [
-      "Vrijednost je porasla za 1, 5 posto."
+      "Vrijednost je porasla za 1,5 posto."
     ],
     "sve": [
-      "Vrijednost je porasla za 1, 5 posto."
+      "Vrijednost je porasla za 1,5 posto."
     ],
     "sveDrugiProlaz": [
-      "Vrijednost je porasla za 1, 5 posto."
+      "Vrijednost je porasla za 1,5 posto."
     ]
   },
   "Vancouver zapis": {
     "ulaz": [
       "Horvat A. Naslov. Lijec Vjesn. 2019;24(2):100-5."
     ],
-    "prijedlozi": [
-      "missing-space-after-punctuation high \";\" -> \"; \""
-    ],
+    "prijedlozi": [],
     "zadano": [
-      "Horvat A. Naslov. Lijec Vjesn. 2019; 24(2):100-5."
+      "Horvat A. Naslov. Lijec Vjesn. 2019;24(2):100-5."
     ],
     "sve": [
-      "Horvat A. Naslov. Lijec Vjesn. 2019; 24(2):100-5."
+      "Horvat A. Naslov. Lijec Vjesn. 2019;24(2):100-5."
     ],
     "sveDrugiProlaz": [
-      "Horvat A. Naslov. Lijec Vjesn. 2019; 24(2):100-5."
+      "Horvat A. Naslov. Lijec Vjesn. 2019;24(2):100-5."
     ]
   },
   "decimalna tocka u zarez bez razbijanja": {
@@ -47,162 +43,142 @@
       "Vrijednost je porasla za 1,5 posto."
     ],
     "sveDrugiProlaz": [
-      "Vrijednost je porasla za 1, 5 posto."
+      "Vrijednost je porasla za 1,5 posto."
     ]
   },
   "kratica d.o.o.": {
     "ulaz": [
       "Tvrtka Primjer d.o.o. posluje u Zagrebu."
     ],
-    "prijedlozi": [
-      "missing-space-after-punctuation high \".\" -> \". \"",
-      "missing-space-after-punctuation high \".\" -> \". \""
-    ],
+    "prijedlozi": [],
     "zadano": [
-      "Tvrtka Primjer d. o. o. posluje u Zagrebu."
+      "Tvrtka Primjer d.o.o. posluje u Zagrebu."
     ],
     "sve": [
-      "Tvrtka Primjer d. o. o. posluje u Zagrebu."
+      "Tvrtka Primjer d.o.o. posluje u Zagrebu."
     ],
     "sveDrugiProlaz": [
-      "Tvrtka Primjer d. o. o. posluje u Zagrebu."
+      "Tvrtka Primjer d.o.o. posluje u Zagrebu."
     ]
   },
   "kratica n.d.": {
     "ulaz": [
       "Navedeno prema (Horvat, n.d.) i drugima."
     ],
-    "prijedlozi": [
-      "missing-space-after-punctuation high \".\" -> \". \""
-    ],
+    "prijedlozi": [],
     "zadano": [
-      "Navedeno prema (Horvat, n. d.) i drugima."
+      "Navedeno prema (Horvat, n.d.) i drugima."
     ],
     "sve": [
-      "Navedeno prema (Horvat, n. d.) i drugima."
+      "Navedeno prema (Horvat, n.d.) i drugima."
     ],
     "sveDrugiProlaz": [
-      "Navedeno prema (Horvat, n. d.) i drugima."
+      "Navedeno prema (Horvat, n.d.) i drugima."
     ]
   },
   "inicijali": {
     "ulaz": [
       "Autor je I.B. Horvat iz Splita."
     ],
-    "prijedlozi": [
-      "missing-space-after-punctuation high \".\" -> \". \""
-    ],
+    "prijedlozi": [],
     "zadano": [
-      "Autor je I. B. Horvat iz Splita."
+      "Autor je I.B. Horvat iz Splita."
     ],
     "sve": [
-      "Autor je I. B. Horvat iz Splita."
+      "Autor je I.B. Horvat iz Splita."
     ],
     "sveDrugiProlaz": [
-      "Autor je I. B. Horvat iz Splita."
+      "Autor je I.B. Horvat iz Splita."
     ]
   },
   "domena": {
     "ulaz": [
       "Podaci su sa stranice Cancer-Pain.org i drugih."
     ],
-    "prijedlozi": [
-      "missing-space-after-punctuation high \".\" -> \". \""
-    ],
+    "prijedlozi": [],
     "zadano": [
-      "Podaci su sa stranice Cancer-Pain. org i drugih."
+      "Podaci su sa stranice Cancer-Pain.org i drugih."
     ],
     "sve": [
-      "Podaci su sa stranice Cancer-Pain. org i drugih."
+      "Podaci su sa stranice Cancer-Pain.org i drugih."
     ],
     "sveDrugiProlaz": [
-      "Podaci su sa stranice Cancer-Pain. org i drugih."
+      "Podaci su sa stranice Cancer-Pain.org i drugih."
     ]
   },
   "ekstenzija": {
     "ulaz": [
       "Datoteku rad.docx predaj na vrijeme."
     ],
-    "prijedlozi": [
-      "missing-space-after-punctuation high \".\" -> \". \""
-    ],
+    "prijedlozi": [],
     "zadano": [
-      "Datoteku rad. docx predaj na vrijeme."
+      "Datoteku rad.docx predaj na vrijeme."
     ],
     "sve": [
-      "Datoteku rad. docx predaj na vrijeme."
+      "Datoteku rad.docx predaj na vrijeme."
     ],
     "sveDrugiProlaz": [
-      "Datoteku rad. docx predaj na vrijeme."
+      "Datoteku rad.docx predaj na vrijeme."
     ]
   },
   "oznaka DOCTYPE": {
     "ulaz": [
       "Datoteka pocinje s <!DOCTYPE html> zaglavljem."
     ],
-    "prijedlozi": [
-      "missing-space-after-punctuation high \"!\" -> \"! \""
-    ],
+    "prijedlozi": [],
     "zadano": [
-      "Datoteka pocinje s <! DOCTYPE html> zaglavljem."
+      "Datoteka pocinje s <!DOCTYPE html> zaglavljem."
     ],
     "sve": [
-      "Datoteka pocinje s <! DOCTYPE html> zaglavljem."
+      "Datoteka pocinje s <!DOCTYPE html> zaglavljem."
     ],
     "sveDrugiProlaz": [
-      "Datoteka pocinje s <! DOCTYPE html> zaglavljem."
+      "Datoteka pocinje s <!DOCTYPE html> zaglavljem."
     ]
   },
   "razmak ispred ekstenzije": {
     "ulaz": [
       "Spremi rad u .doc ili .pdf formatu."
     ],
-    "prijedlozi": [
-      "punctuation-spacing high \" .\" -> \".\"",
-      "punctuation-spacing high \" .\" -> \".\""
-    ],
+    "prijedlozi": [],
     "zadano": [
-      "Spremi rad u.doc ili.pdf formatu."
+      "Spremi rad u .doc ili .pdf formatu."
     ],
     "sve": [
-      "Spremi rad u.doc ili.pdf formatu."
+      "Spremi rad u .doc ili .pdf formatu."
     ],
     "sveDrugiProlaz": [
-      "Spremi rad u. doc ili. pdf formatu."
+      "Spremi rad u .doc ili .pdf formatu."
     ]
   },
   "niz od pet tocaka": {
     "ulaz": [
       "Popuni crtu..... i potpisi."
     ],
-    "prijedlozi": [
-      "ellipsis high \"...\" -> \"…\""
-    ],
+    "prijedlozi": [],
     "zadano": [
-      "Popuni crtu….. i potpisi."
+      "Popuni crtu..... i potpisi."
     ],
     "sve": [
-      "Popuni crtu….. i potpisi."
+      "Popuni crtu..... i potpisi."
     ],
     "sveDrugiProlaz": [
-      "Popuni crtu….. i potpisi."
+      "Popuni crtu..... i potpisi."
     ]
   },
   "tabulator u stilu sadrzaja": {
     "ulaz": [
       "Uvod\t3"
     ],
-    "prijedlozi": [
-      "text-tabs high \"\\\\t\" -> \" \""
-    ],
+    "prijedlozi": [],
     "zadano": [
-      "Uvod 3"
+      "Uvod\t3"
     ],
     "sve": [
-      "Uvod 3"
+      "Uvod\t3"
     ],
     "sveDrugiProlaz": [
-      "Uvod 3"
+      "Uvod\t3"
     ]
   },
   "tabulator u rucnom sadrzaju": {
@@ -211,58 +187,51 @@
       "1. Uvod\t3",
       "2. Metode\t7"
     ],
-    "prijedlozi": [
-      "text-tabs high \"\\\\t\" -> \" \"",
-      "text-tabs high \"\\\\t\" -> \" \""
-    ],
+    "prijedlozi": [],
     "zadano": [
       "Sadržaj",
-      "1. Uvod 3",
-      "2. Metode 7"
+      "1. Uvod\t3",
+      "2. Metode\t7"
     ],
     "sve": [
       "Sadržaj",
-      "1. Uvod 3",
-      "2. Metode 7"
+      "1. Uvod\t3",
+      "2. Metode\t7"
     ],
     "sveDrugiProlaz": [
       "Sadržaj",
-      "1. Uvod 3",
-      "2. Metode 7"
+      "1. Uvod\t3",
+      "2. Metode\t7"
     ]
   },
   "tabulator u numeriranom naslovu": {
     "ulaz": [
       "1.\tUvod"
     ],
-    "prijedlozi": [
-      "text-tabs high \"\\\\t\" -> \" \""
-    ],
+    "prijedlozi": [],
     "zadano": [
-      "1. Uvod"
+      "1.\tUvod"
     ],
     "sve": [
-      "1. Uvod"
+      "1.\tUvod"
     ],
     "sveDrugiProlaz": [
-      "1. Uvod"
+      "1.\tUvod"
     ]
   },
   "tabulator uz tab-stop": {
     "ulaz": [
       "Mentor:\tStudent:"
     ],
-    "prijedlozi": [
-      "text-tabs high \"\\\\t\" -> \" \""
-    ],
+    "prijedlozi": [],
     "zadano": [
-      "Mentor: Student:"
+      "Mentor:\tStudent:"
     ],
     "sve": [
-      "Mentor: Student:"
+      "Mentor:\tStudent:"
     ],
     "sveDrugiProlaz": [
-      "Mentor: Student:"
+      "Mentor:\tStudent:"
     ]
   },
   "prijelom na naslovnici": {
@@ -272,25 +241,22 @@
       "\n",
       "Uvod u rad koji slijedi."
     ],
-    "prijedlozi": [
-      "manual-line-breaks high \"\\\\n\" -> \" \"",
-      "manual-line-breaks high \"\\\\n\" -> \" \""
-    ],
+    "prijedlozi": [],
     "zadano": [
-      "Sveučilište u Zagrebu Fakultet političkih znanosti",
-      "Ime Prezime Završni rad",
+      "Sveučilište u Zagrebu\nFakultet političkih znanosti",
+      "Ime Prezime\nZavršni rad",
       "\n",
       "Uvod u rad koji slijedi."
     ],
     "sve": [
-      "Sveučilište u Zagrebu Fakultet političkih znanosti",
-      "Ime Prezime Završni rad",
+      "Sveučilište u Zagrebu\nFakultet političkih znanosti",
+      "Ime Prezime\nZavršni rad",
       "\n",
       "Uvod u rad koji slijedi."
     ],
     "sveDrugiProlaz": [
-      "Sveučilište u Zagrebu Fakultet političkih znanosti",
-      "Ime Prezime Završni rad",
+      "Sveučilište u Zagrebu\nFakultet političkih znanosti",
+      "Ime Prezime\nZavršni rad",
       "\n",
       "Uvod u rad koji slijedi."
     ]
@@ -299,38 +265,30 @@
     "ulaz": [
       "int a,b;\tif(x.Count)return;"
     ],
-    "prijedlozi": [
-      "missing-space-after-punctuation high \",\" -> \", \"",
-      "text-tabs high \"\\\\t\" -> \" \"",
-      "missing-space-after-punctuation high \".\" -> \". \""
-    ],
+    "prijedlozi": [],
     "zadano": [
-      "int a, b; if(x. Count)return;"
+      "int a,b;\tif(x.Count)return;"
     ],
     "sve": [
-      "int a, b; if(x. Count)return;"
+      "int a,b;\tif(x.Count)return;"
     ],
     "sveDrugiProlaz": [
-      "int a, b; if(x. Count)return;"
+      "int a,b;\tif(x.Count)return;"
     ]
   },
   "kod u monospace fontu": {
     "ulaz": [
       "var x=a,b;\tcall(y.Value);"
     ],
-    "prijedlozi": [
-      "missing-space-after-punctuation high \",\" -> \", \"",
-      "text-tabs high \"\\\\t\" -> \" \"",
-      "missing-space-after-punctuation high \".\" -> \". \""
-    ],
+    "prijedlozi": [],
     "zadano": [
-      "var x=a, b; call(y. Value);"
+      "var x=a,b;\tcall(y.Value);"
     ],
     "sve": [
-      "var x=a, b; call(y. Value);"
+      "var x=a,b;\tcall(y.Value);"
     ],
     "sveDrugiProlaz": [
-      "var x=a, b; call(y. Value);"
+      "var x=a,b;\tcall(y.Value);"
     ]
   },
   "razmaci se popravljaju po zadanom": {
@@ -358,11 +316,11 @@
       "Čekaj... Zašto??"
     ],
     "prijedlozi": [
-      "ellipsis high \"...\" -> \"…\"",
-      "repeated-punctuation high \"??\" -> \"?\""
+      "ellipsis medium \"...\" -> \"…\"",
+      "repeated-punctuation medium \"??\" -> \"?\""
     ],
     "zadano": [
-      "Čekaj… Zašto?"
+      "Čekaj... Zašto??"
     ],
     "sve": [
       "Čekaj… Zašto?"
@@ -376,10 +334,10 @@
       "Prva riječ\tdruga riječ u rečenici."
     ],
     "prijedlozi": [
-      "text-tabs high \"\\\\t\" -> \" \""
+      "text-tabs medium \"\\\\t\" -> \" \""
     ],
     "zadano": [
-      "Prva riječ druga riječ u rečenici."
+      "Prva riječ\tdruga riječ u rečenici."
     ],
     "sve": [
       "Prva riječ druga riječ u rečenici."

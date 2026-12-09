@@ -150,6 +150,11 @@ export function typographyContractProblems(deps: TypographyContractDeps, scenari
   for (const scenario of scenarios) {
     const xml = docXml(scenario.paragraphs);
     const original = visibleBodyTexts(xml);
+    // Izravan signal analize, neovisan o drugoj brani u graditelju stavke: `high` samo za razmak.
+    const highCharacter = deps.analyzeTypographyStructure(xml, scenario.options).occurrences
+      .filter((occurrence) => occurrence.confidence === 'high' && !['multiple-spaces', 'punctuation-spacing', 'missing-space-after-punctuation'].includes(occurrence.category))
+      .map((occurrence) => occurrence.category);
+    if (highCharacter.length) problems.push(`${scenario.name}: high za kategoriju koja mijenja znakove (${[...new Set(highCharacter)].join(', ')})`);
     for (const selection of ['zadano', 'sve'] as const) {
       const expected = scenario[selection] ?? original;
       const first = applyOnce(deps, xml, selection, scenario.options);
