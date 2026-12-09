@@ -22,11 +22,8 @@ import sys
 import unicodedata
 from pathlib import Path
 
-try:
-    import fitz  # pymupdf
-except ImportError:
-    print("NEDOSTAJE OVISNOST: pip install pymupdf", file=sys.stderr)
-    raise SystemExit(2)
+sys.path.insert(0, str(Path(__file__).resolve().parent / "lib"))
+from pdf_text import open_pdf  # noqa: E402  (pdfplumber, MIT; vidi scripts/lib/pdf_text.py)
 
 PUNCT = re.compile(r"[^\w\s]", re.UNICODE)
 
@@ -106,7 +103,7 @@ def source_text(path: Path) -> str | None:
     if not path.exists() or path.suffix.lower() != ".pdf":
         return None
     try:
-        with fitz.open(path) as document:
+        with open_pdf(path) as document:
             text = normalize("\n".join(page.get_text() for page in document))
     except Exception:
         return None

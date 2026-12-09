@@ -5,6 +5,7 @@ import {
   decodeBase64,
   buildRepairMeta,
   uploadRepair,
+  repairStorageNoteHtml,
   REPAIR_MAX_REFERENCES,
   type RepairMeta,
 } from '../src/report/repair-client';
@@ -413,5 +414,31 @@ describe('uploadRepair prihvaca binarni I JSON oblik', () => {
       })) as unknown as typeof fetch;
     const out = await uploadRepair(config, 't', docx, meta, fetchImpl);
     expect(out.kind).toBe('error');
+  });
+});
+
+describe('repairStorageNoteHtml (audit naplate M4)', () => {
+  const BESPLATNO = 'ponovni popravak istog rada je besplatan';
+  async function ishod(body: Record<string, unknown>) {
+    const out = await uploadRepair(config, 'jwt', new Uint8Array([0x50, 0x4b]), meta(), async () =>
+      res(200, { docxBase64: b64([0x50, 0x4b, 0x03, 0x04]), changelog: [], skipped: [], ...body }),
+    );
+    if (out.kind !== 'ok') throw new Error(`ocekivan ok, dobiven ${out.kind}`);
+    return out;
+  }
+
+  it('placeni slot bez pohrane (jobId null, slotId postoji): preuzmi sada i besplatan ponovni popravak', async () => {
+    const html = repairStorageNoteHtml(await ishod({ slotId: 's1', jobId: null, storagePending: false }));
+    expect(html).toContain('Popravak nije spremljen u Moji popravci');
+    expect(html).toContain(`Preuzmi sada; ${BESPLATNO}`);
+  });
+
+  it('negativne kontrole: bez slota, spremljeno i pohrana u tijeku ne obecavaju besplatan ponovni popravak', async () => {
+    const bezSlota = repairStorageNoteHtml(await ishod({ jobId: null }));
+    expect(bezSlota).toContain('ovdje je više neće biti');
+    expect(bezSlota).not.toContain(BESPLATNO);
+    expect(repairStorageNoteHtml(await ishod({ slotId: 's1', jobId: 'j1' }))).toContain('Datoteka je spremljena');
+    expect(repairStorageNoteHtml(await ishod({ slotId: 's1', jobId: 'j1', storagePending: true }))).toContain('Kopija se sprema');
+    expect(repairStorageNoteHtml(await ishod({ slotId: 's1', jobId: 'j1' }))).not.toContain(BESPLATNO);
   });
 });

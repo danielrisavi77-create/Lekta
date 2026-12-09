@@ -28,7 +28,9 @@ export const WORK_TYPE_TIERS: Record<ReportWorkType, WorkTypeTier> = {
   // supabase/migrations/0207_monetizacija_v1.sql (16.99, slot_window_days 21). Bez fallbacka na
   // diplomski: specijalisticki rad kupuje i trosi samo specijalisticki slot.
   specijalisticki: { workType: 'specijalisticki', label: 'Specijalistički rad', priceEur: 16.99, windowDays: 21 },
-  doktorski: { workType: 'doktorski', label: 'Doktorski rad', priceEur: 24.99, windowDays: 14 },
+  // windowDays je ZALIHA za prikaz kad zivi katalog nije dostupan; mora biti jednak
+  // products.slot_window_days (0207: slot_doktorski 30, audit naplate L1). Mjeri tests/pricing-window-sync.test.ts.
+  doktorski: { workType: 'doktorski', label: 'Doktorski rad', priceEur: 24.99, windowDays: 30 },
 };
 
 /** Vrste rada u redoslijedu cjenika (rastuca cijena); izbornik i testovi ih citaju odavde. */

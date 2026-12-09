@@ -284,6 +284,33 @@ pokušan i doslovna poruka providera**, da se "nisam prijavljen" ne pomiješa s 
 
 ### 5.1 Ishodi u `webhook_events` (tko ih gleda i kako)
 
+**Alarm u Control Centeru (audit naplate M3).** Pregled (`admin.html`, kartica Pregled) prvim
+bannerom pokazuje broj nerazriješenih plaćenih događaja po ishodu i vrijeme najstarijeg. Broj računa
+Edge funkcija `admin-stats` (pogled `overview`, polje `stats.paymentInbox`, modul
+`src/admin/payment-inbox-alarm.ts`) nad `webhook_events`:
+
+- ubrajaju se ishodi `needs_manual_link`, `needs_manual_review`, `conflict_other_user`,
+  `unknown_product` i `failed`, te obrada bez ishoda starija od 15 minuta (`refund_pending` ako je
+  zapela oznaka povrata, inače `u_obradi_zastalo`);
+- događaj se ne broji kad je kasnija dostava ISTOG događaja (isti `order_id` i `event_name`)
+  završila kao `processed` (uspješan Stripeov retry);
+- crveni banner znači radnju isti dan (tablica niže); siv banner "NE ZNAM" znači da čitanje nije
+  uspjelo ili da `admin-stats` nije deployan s ovom verzijom, i to nije nula.
+
+Nakon ručno riješenog događaja (vezivanje, povrat, ispravak kataloga pa replay) zatvori ga, inače
+ostaje u alarmu:
+
+```sql
+update webhook_events
+   set outcome = 'resolved_manual',
+       -- izvorni ishod ostaje zapisan u outcome_detail, uz kratku biljesku sto je napravljeno
+       outcome_detail = outcome || ': ' || coalesce(outcome_detail, '') || ' | <što je napravljeno, tko, datum>'
+ where id = '<id događaja>';
+```
+
+Dnevna automatska obavijest (cron + e-mail vlasniku) još ne postoji: do tada se Pregled otvara barem
+jednom dnevno, a u tjednu lansiranja i upiti niže.
+
 Svaki potpisan događaj upisuje se u `webhook_events` PRIJE obrade, a ishod se upiše u `outcome`.
 Djelomični indeks `webhook_events_unresolved` (migracija 0092) pokriva samo
 `outcome is null or outcome in ('failed','unknown_product')`, pa **ishodi `ignored`, `refused`,

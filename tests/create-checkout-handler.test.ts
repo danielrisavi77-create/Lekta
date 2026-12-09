@@ -64,6 +64,8 @@ async function run(
     resolve?: (c: FakeCall) => FakeResult | undefined;
     stripe?: { status: number; json: unknown };
     keys?: { secret: string; publishable: string };
+    /** Auth korisnik; zadano prijavljen korisnik s e-mailom. */
+    user?: Record<string, unknown>;
   } = {},
 ) {
   const db = fakeAdmin((c) => {
@@ -75,7 +77,7 @@ async function run(
   });
   const stripeCalls: StripeSeen[] = [];
   const handler = createCheckoutHandler({
-    asUser: () => ({ auth: { getUser: async () => ({ data: { user: { id: 'user-1', email: 'kupac@example.com' } } }) } }),
+    asUser: () => ({ auth: { getUser: async () => ({ data: { user: opts.user ?? { id: 'user-1', email: 'kupac@example.com' } } }) } }),
     admin: () => db.admin,
     stripeSecretKey: opts.keys?.secret ?? FAKE_SK,
     stripePublishableKey: opts.keys?.publishable ?? FAKE_PK,
@@ -139,6 +141,30 @@ describe('create-checkout handler', () => {
       product_id: 'slot_diplomski',
       consented_at: new Date(NOW_MS).toISOString(),
     });
+  });
+
+  // Audit naplate M2: anonimna sesija ima valjan JWT, ali ne smije platiti. Odbija se PRIJE
+  // upisa pristanka i Stripe poziva; prijavljen korisnik s e-mailom (gore) prolazi.
+  it.each([
+    ['is_anonymous true', { id: 'anon-1', is_anonymous: true, email: '' }],
+    ['is_anonymous true uz e-mail (nepotvrdjena promjena)', { id: 'anon-1', is_anonymous: true, email: 'x@example.com' }],
+    ['bez e-maila i bez is_anonymous (fail-closed)', { id: 'anon-1' }],
+    ['e-mail samo razmaci', { id: 'anon-1', is_anonymous: false, email: '  ' }],
+  ])('anonimni ili racun bez e-maila: 403 email_required bez pristanka i PaymentIntenta (%s)', async (_ime, user) => {
+    const { res, out, stripeCalls, calls } = await run({ productId: 'slot_diplomski', consent: CONSENT }, { user });
+    expect(res.status).toBe(403);
+    expect(out).toEqual({ error: 'email_required' });
+    expect(stripeCalls).toHaveLength(0);
+    expect(calls.filter((c) => c.table === 'checkout_consents')).toEqual([]);
+  });
+
+  it('prijavljen korisnik s is_anonymous false i e-mailom prolazi do PaymentIntenta', async () => {
+    const { res, stripeCalls } = await run(
+      { productId: 'slot_diplomski', consent: CONSENT },
+      { user: { id: 'user-1', is_anonymous: false, email: 'kupac@example.com' } },
+    );
+    expect(res.status).toBe(200);
+    expect(stripeCalls).toHaveLength(1);
   });
 
   it('proizvod bez mor_product_id NIJE 409 product_not_mapped (uvjet je uklonjen)', async () => {
