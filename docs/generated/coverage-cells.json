@@ -12,10 +12,10 @@
     "uncoveredCount": 10633,
     "resolvedCount": 1874,
     "byReason": {
-      "profil-ne-propisuje-os": 7760,
+      "profil-ne-propisuje-os": 7685,
       "univerzalna-higijena-bez-dokaza": 693,
       "closed-loop-nije-rijesio": 0,
-      "nema-dokaza": 180,
+      "nema-dokaza": 255,
       "ceka-ljudski-odabir": 1000,
       "trazi-ulaz-izvan-dokumenta": 1000
     }
@@ -76715,19 +76715,19 @@
       "profileId": "vuka-strojarski-zavrsni",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "vuka-strojarski-zavrsni",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "vuka-strojarski-zavrsni",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "vuka-strojarski-zavrsni",
@@ -76941,19 +76941,19 @@
       "profileId": "vuka-strojarski-diplomski",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "vuka-strojarski-diplomski",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "vuka-strojarski-diplomski",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "vuka-strojarski-diplomski",
@@ -102289,19 +102289,19 @@
       "profileId": "geoteh-diplomski",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "geoteh-diplomski",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "geoteh-diplomski",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "geoteh-diplomski",
@@ -102515,19 +102515,19 @@
       "profileId": "geoteh-doktorski",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "geoteh-doktorski",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "geoteh-doktorski",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "geoteh-doktorski",
@@ -102741,19 +102741,19 @@
       "profileId": "geoteh-zavrsni",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "geoteh-zavrsni",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "geoteh-zavrsni",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "geoteh-zavrsni",
@@ -103871,19 +103871,19 @@
       "profileId": "pmf-biologija-zavrsni",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "pmf-biologija-zavrsni",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "pmf-biologija-zavrsni",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "pmf-biologija-zavrsni",
@@ -107099,19 +107099,19 @@
       "profileId": "fetpu-seminarski",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fetpu-seminarski",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fetpu-seminarski",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fetpu-seminarski",
@@ -107141,7 +107141,7 @@
       "profileId": "fetpu-seminarski",
       "fixerId": "heading-format-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fetpu-seminarski",
@@ -111935,19 +111935,19 @@
       "profileId": "unizd-francuski-seminarski",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "unizd-francuski-seminarski",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "unizd-francuski-seminarski",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "unizd-francuski-seminarski",
@@ -114209,7 +114209,7 @@
       "profileId": "vuka-poslovni-specijalisticki",
       "fixerId": "heading-format-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "vuka-poslovni-specijalisticki",
@@ -114233,7 +114233,7 @@
       "profileId": "vuka-poslovni-specijalisticki",
       "fixerId": "heading-case-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "vuka-poslovni-specijalisticki",
@@ -114911,19 +114911,19 @@
       "profileId": "biotech-doktorski",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "biotech-doktorski",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "biotech-doktorski",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "biotech-doktorski",
@@ -115097,19 +115097,19 @@
       "profileId": "efri-doktorski",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "efri-doktorski",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "efri-doktorski",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "efri-doktorski",
@@ -116213,19 +116213,19 @@
       "profileId": "ffri-doktorski",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "ffri-doktorski",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "ffri-doktorski",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "ffri-doktorski",
@@ -116399,19 +116399,19 @@
       "profileId": "ffzg-doktorski",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "ffzg-doktorski",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "ffzg-doktorski",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "ffzg-doktorski",
@@ -116771,19 +116771,19 @@
       "profileId": "fizri-doktorski",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fizri-doktorski",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fizri-doktorski",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fizri-doktorski",
@@ -116957,19 +116957,19 @@
       "profileId": "fmtu-doktorski",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fmtu-doktorski",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fmtu-doktorski",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fmtu-doktorski",
@@ -117329,19 +117329,19 @@
       "profileId": "fpz-doktorski",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fpz-doktorski",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fpz-doktorski",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fpz-doktorski",
@@ -117515,19 +117515,19 @@
       "profileId": "gradri-doktorski",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "gradri-doktorski",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "gradri-doktorski",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "gradri-doktorski",
@@ -117701,19 +117701,19 @@
       "profileId": "inf-doktorski",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "inf-doktorski",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "inf-doktorski",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "inf-doktorski",
@@ -118259,19 +118259,19 @@
       "profileId": "ktfst-doktorski",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "ktfst-doktorski",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "ktfst-doktorski",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "ktfst-doktorski",
@@ -118631,19 +118631,19 @@
       "profileId": "pfri-doktorski",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "pfri-doktorski",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "pfri-doktorski",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "pfri-doktorski",
@@ -118817,19 +118817,19 @@
       "profileId": "pmf-doktorski",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "pmf-doktorski",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "pmf-doktorski",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "pmf-doktorski",
@@ -119189,19 +119189,19 @@
       "profileId": "pravri-doktorski",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "pravri-doktorski",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "pravri-doktorski",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "pravri-doktorski",
@@ -119375,19 +119375,19 @@
       "profileId": "rgnf-doktorski",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "rgnf-doktorski",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "rgnf-doktorski",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "rgnf-doktorski",
@@ -119561,19 +119561,19 @@
       "profileId": "riteh-doktorski",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "riteh-doktorski",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "riteh-doktorski",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "riteh-doktorski",
@@ -119747,19 +119747,19 @@
       "profileId": "sumfak-doktorski",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "sumfak-doktorski",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "sumfak-doktorski",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "sumfak-doktorski",

@@ -1,7 +1,9 @@
 {
   "faculty": "pravos",
-  "unit": null,
-  "catalogPrograms": [],
+  "institution": "unios",
+  "catalogPrograms": [
+    "Poslijediplomski sveucilisni (doktorski) studij Pravo"
+  ],
   "sources": [
     {
       "id": "pravos-upute-doktorski",

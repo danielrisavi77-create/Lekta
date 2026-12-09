@@ -4,14 +4,14 @@
   "summary": {
     "rowCount": 790,
     "unitCount": 140,
-    "withoutFacultyProfile": 493,
-    "defaultWordTarget": 786,
-    "substituteProgram": 192,
-    "totalWords": 4935550,
+    "withoutFacultyProfile": 485,
+    "defaultWordTarget": 785,
+    "substituteProgram": 179,
+    "totalWords": 4934650,
     "byWorkTypeLevel": {
       "final/prijediplomski": {
         "ukupno": 140,
-        "bezProfila": 50
+        "bezProfila": 55
       },
       "graduate/diplomski": {
         "ukupno": 140,
@@ -19,23 +19,23 @@
       },
       "seminar/diplomski": {
         "ukupno": 140,
-        "bezProfila": 131
+        "bezProfila": 129
       },
       "seminar/poslijediplomski": {
         "ukupno": 140,
-        "bezProfila": 135
+        "bezProfila": 134
       },
       "seminar/prijediplomski": {
         "ukupno": 140,
-        "bezProfila": 127
+        "bezProfila": 122
       },
       "doctoral/poslijediplomski": {
         "ukupno": 54,
-        "bezProfila": 7
+        "bezProfila": 1
       },
       "specialist/poslijediplomski": {
         "ukupno": 20,
-        "bezProfila": 12
+        "bezProfila": 13
       },
       "article/diplomski": {
         "ukupno": 8,
@@ -3369,19 +3369,22 @@
       "family": "social",
       "workType": "final",
       "level": "prijediplomski",
-      "program": "Prijediplomski/strucni studiji EFOS (zavrsni rad)",
+      "program": "Preddiplomski i diplomski studiji EFOS (seminarski rad)",
       "programSource": "level-match",
-      "routedProfileId": "efos-zavrsni",
+      "routedProfileId": null,
       "variant": null,
-      "fallbackFamily": null,
+      "fallbackFamily": "social",
       "wordTarget": 5500,
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman"
+          "Times New Roman",
+          "Arial",
+          "Calibri"
         ],
         "size": [
-          12
+          12,
+          11
         ],
         "spacing": 1.5,
         "margins": {
@@ -3390,13 +3393,10 @@
           "bottom": 2.5,
           "left": 2.5
         },
-        "paperSizes": [
-          "A4"
-        ],
-        "requireA4": true,
-        "requireToc": false,
-        "requirePageNumbers": false,
-        "recommendedCitation": "harvard"
+        "requireA4": false,
+        "justify": true,
+        "requireToc": true,
+        "requirePageNumbers": true
       }
     },
     {
@@ -3550,9 +3550,9 @@
       "family": "social",
       "workType": "seminar",
       "level": "prijediplomski",
-      "program": "Prijediplomski/strucni studiji EFOS (zavrsni rad)",
+      "program": "Preddiplomski i diplomski studiji EFOS (seminarski rad)",
       "programSource": "level-match",
-      "routedProfileId": "efos-opci-akademski-rad",
+      "routedProfileId": "efos-seminarski",
       "variant": null,
       "fallbackFamily": null,
       "wordTarget": 3000,
@@ -3571,10 +3571,12 @@
           "bottom": 2.5,
           "left": 2.5
         },
-        "requireA4": true,
+        "paperSizes": [
+          "A4"
+        ],
+        "requireA4": false,
         "requireToc": false,
-        "requirePageNumbers": false,
-        "requiredSections": [],
+        "requirePageNumbers": true,
         "recommendedCitation": "harvard"
       }
     },
@@ -4984,34 +4986,22 @@
       "family": "stem",
       "workType": "doctoral",
       "level": "poslijediplomski",
-      "program": "Diplomski studiji FAZOS",
-      "programSource": "fallback",
-      "routedProfileId": null,
+      "program": "Doktorski studij Poljoprivredne znanosti",
+      "programSource": "level-match",
+      "routedProfileId": "fazos-doktorski",
       "variant": null,
-      "fallbackFamily": "stem",
+      "fallbackFamily": null,
       "wordTarget": 20000,
       "wordTargetSource": "default",
       "rules": {
-        "font": [
-          "Times New Roman",
-          "Arial",
-          "Calibri"
-        ],
         "size": [
-          12,
-          11
+          12
         ],
         "spacing": 1.5,
-        "margins": {
-          "top": 2.5,
-          "right": 2.5,
-          "bottom": 2.5,
-          "left": 2.5
-        },
-        "requireA4": false,
-        "justify": true,
-        "requireToc": true,
-        "requirePageNumbers": true
+        "requireA4": true,
+        "requireToc": false,
+        "requirePageNumbers": false,
+        "recommendedCitation": "apa7"
       }
     },
     {
@@ -5134,8 +5124,8 @@
       "family": "stem",
       "workType": "seminar",
       "level": "poslijediplomski",
-      "program": "Diplomski studiji FAZOS",
-      "programSource": "fallback",
+      "program": "Doktorski studij Poljoprivredne znanosti",
+      "programSource": "level-match",
       "routedProfileId": null,
       "variant": null,
       "fallbackFamily": "stem",
@@ -5998,32 +5988,47 @@
       "level": "diplomski",
       "program": "Diplomski studiji Fakulteta elektrotehnike i racunarstva",
       "programSource": "level-match",
-      "routedProfileId": null,
+      "routedProfileId": "fer-seminarski",
       "variant": null,
-      "fallbackFamily": "stem",
+      "fallbackFamily": null,
       "wordTarget": 3000,
       "wordTargetSource": "default",
       "rules": {
-        "font": [
-          "Times New Roman",
-          "Arial",
-          "Calibri"
-        ],
-        "size": [
-          12,
-          11
-        ],
-        "spacing": 1.5,
-        "margins": {
-          "top": 2.5,
-          "right": 2.5,
-          "bottom": 2.5,
-          "left": 2.5
-        },
         "requireA4": false,
-        "justify": true,
         "requireToc": false,
-        "requirePageNumbers": true
+        "requirePageNumbers": false,
+        "requiredSections": [
+          {
+            "key": "uvod",
+            "label": "uvod",
+            "terms": [
+              "uvod"
+            ]
+          },
+          {
+            "key": "zakljucak",
+            "label": "zaključak",
+            "terms": [
+              "zaključak",
+              "zakljucak"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "literatura",
+            "terms": [
+              "literatura"
+            ]
+          },
+          {
+            "key": "sazetak",
+            "label": "sažetak",
+            "terms": [
+              "sažetak",
+              "sazetak"
+            ]
+          }
+        ]
       }
     },
     {
@@ -6072,32 +6077,47 @@
       "level": "prijediplomski",
       "program": "Prijediplomski studiji Fakulteta elektrotehnike i racunarstva (zavrsni rad)",
       "programSource": "level-match",
-      "routedProfileId": null,
+      "routedProfileId": "fer-seminarski",
       "variant": null,
-      "fallbackFamily": "stem",
+      "fallbackFamily": null,
       "wordTarget": 3000,
       "wordTargetSource": "default",
       "rules": {
-        "font": [
-          "Times New Roman",
-          "Arial",
-          "Calibri"
-        ],
-        "size": [
-          12,
-          11
-        ],
-        "spacing": 1.5,
-        "margins": {
-          "top": 2.5,
-          "right": 2.5,
-          "bottom": 2.5,
-          "left": 2.5
-        },
         "requireA4": false,
-        "justify": true,
         "requireToc": false,
-        "requirePageNumbers": true
+        "requirePageNumbers": false,
+        "requiredSections": [
+          {
+            "key": "uvod",
+            "label": "uvod",
+            "terms": [
+              "uvod"
+            ]
+          },
+          {
+            "key": "zakljucak",
+            "label": "zaključak",
+            "terms": [
+              "zaključak",
+              "zakljucak"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "literatura",
+            "terms": [
+              "literatura"
+            ]
+          },
+          {
+            "key": "sazetak",
+            "label": "sažetak",
+            "terms": [
+              "sažetak",
+              "sazetak"
+            ]
+          }
+        ]
       }
     },
     {
@@ -6107,32 +6127,25 @@
       "family": "stem",
       "workType": "doctoral",
       "level": "poslijediplomski",
-      "program": "Diplomski studiji FERIT",
-      "programSource": "fallback",
-      "routedProfileId": null,
+      "program": "Poslijediplomski sveucilisni doktorski studij FERIT",
+      "programSource": "level-match",
+      "routedProfileId": "ferit-doktorski",
       "variant": null,
-      "fallbackFamily": "stem",
+      "fallbackFamily": null,
       "wordTarget": 20000,
       "wordTargetSource": "default",
       "rules": {
-        "font": [
-          "Times New Roman",
-          "Arial",
-          "Calibri"
-        ],
         "size": [
-          12,
-          11
+          12
         ],
         "spacing": 1.5,
         "margins": {
           "top": 2.5,
-          "right": 2.5,
           "bottom": 2.5,
-          "left": 2.5
+          "left": 2.5,
+          "right": 2
         },
-        "requireA4": false,
-        "justify": true,
+        "requireA4": true,
         "requireToc": true,
         "requirePageNumbers": true
       }
@@ -6255,8 +6268,8 @@
       "family": "stem",
       "workType": "seminar",
       "level": "poslijediplomski",
-      "program": "Diplomski studiji FERIT",
-      "programSource": "fallback",
+      "program": "Poslijediplomski sveucilisni doktorski studij FERIT",
+      "programSource": "level-match",
       "routedProfileId": null,
       "variant": null,
       "fallbackFamily": "stem",
@@ -6701,34 +6714,31 @@
       "family": "social",
       "workType": "doctoral",
       "level": "poslijediplomski",
-      "program": "Diplomski studij Informatologija",
-      "programSource": "fallback",
-      "routedProfileId": null,
+      "program": "Poslijediplomski sveucilisni studij Jezikoslovlje",
+      "programSource": "level-match",
+      "routedProfileId": "ffos-jezikoslovlje-doktorski",
       "variant": null,
-      "fallbackFamily": "social",
+      "fallbackFamily": null,
       "wordTarget": 20000,
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman",
-          "Arial",
-          "Calibri"
+          "Times New Roman"
         ],
         "size": [
-          12,
-          11
+          12
         ],
         "spacing": 1.5,
         "margins": {
           "top": 2.5,
-          "right": 2.5,
           "bottom": 2.5,
-          "left": 2.5
+          "left": 2.5,
+          "right": 2.5
         },
         "requireA4": false,
         "justify": true,
-        "requireToc": true,
-        "requirePageNumbers": true
+        "requireToc": false,
+        "requirePageNumbers": false
       }
     },
     {
@@ -6853,8 +6863,8 @@
       "family": "social",
       "workType": "seminar",
       "level": "poslijediplomski",
-      "program": "Diplomski studij Informatologija",
-      "programSource": "fallback",
+      "program": "Poslijediplomski sveucilisni studij Jezikoslovlje",
+      "programSource": "level-match",
       "routedProfileId": null,
       "variant": null,
       "fallbackFamily": "social",
@@ -10009,34 +10019,31 @@
       "family": "social",
       "workType": "doctoral",
       "level": "poslijediplomski",
-      "program": "Sveučilišni specijalistički studij Vođenje i upravljanje odgojno-obrazovnim ustanovama",
+      "program": "Poslijediplomski doktorski studij Obrazovne znanosti i perspektive obrazovanja",
       "programSource": "level-match",
-      "routedProfileId": null,
+      "routedProfileId": "foozos-doktorski",
       "variant": null,
-      "fallbackFamily": "social",
+      "fallbackFamily": null,
       "wordTarget": 20000,
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman",
-          "Arial",
-          "Calibri"
+          "Times New Roman"
         ],
         "size": [
-          12,
-          11
+          12
         ],
         "spacing": 1.5,
         "margins": {
           "top": 2.5,
-          "right": 2.5,
           "bottom": 2.5,
-          "left": 2.5
+          "left": 2.5,
+          "right": 2.5
         },
-        "requireA4": false,
-        "justify": true,
+        "requireA4": true,
         "requireToc": true,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "recommendedCitation": "apa7"
       }
     },
     {
@@ -10149,7 +10156,7 @@
       "family": "social",
       "workType": "seminar",
       "level": "poslijediplomski",
-      "program": "Sveučilišni specijalistički studij Vođenje i upravljanje odgojno-obrazovnim ustanovama",
+      "program": "Poslijediplomski doktorski studij Obrazovne znanosti i perspektive obrazovanja",
       "programSource": "level-match",
       "routedProfileId": null,
       "variant": null,
@@ -10223,29 +10230,34 @@
       "family": "social",
       "workType": "specialist",
       "level": "poslijediplomski",
-      "program": "Sveučilišni specijalistički studij Vođenje i upravljanje odgojno-obrazovnim ustanovama",
+      "program": "Poslijediplomski doktorski studij Obrazovne znanosti i perspektive obrazovanja",
       "programSource": "level-match",
-      "routedProfileId": "foozos-vuoou-specijalisticki",
+      "routedProfileId": null,
       "variant": null,
-      "fallbackFamily": null,
+      "fallbackFamily": "social",
       "wordTarget": 10000,
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman"
+          "Times New Roman",
+          "Arial",
+          "Calibri"
         ],
         "size": [
-          12
+          12,
+          11
         ],
         "spacing": 1.5,
-        "paperSizes": [
-          "A4"
-        ],
+        "margins": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 2.5
+        },
         "requireA4": false,
         "justify": true,
-        "requireToc": false,
-        "requirePageNumbers": true,
-        "recommendedCitation": "apa7"
+        "requireToc": true,
+        "requirePageNumbers": true
       }
     },
     {
@@ -11817,6 +11829,78 @@
         "requireA4": false,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [
+          {
+            "key": "tekst zadatka",
+            "label": "tekst zadatka",
+            "terms": [
+              "tekst zadatka"
+            ]
+          },
+          {
+            "key": "sadrzaj",
+            "label": "sadrzaj",
+            "terms": [
+              "sadrzaj"
+            ]
+          },
+          {
+            "key": "popis slika",
+            "label": "popis slika",
+            "terms": [
+              "popis slika"
+            ]
+          },
+          {
+            "key": "popis tablica",
+            "label": "popis tablica",
+            "terms": [
+              "popis tablica"
+            ]
+          },
+          {
+            "key": "popis tehnicke dokumentacije",
+            "label": "popis tehnicke dokumentacije",
+            "terms": [
+              "popis tehnicke dokumentacije"
+            ]
+          },
+          {
+            "key": "popis oznaka i mjernih jedinica",
+            "label": "popis oznaka i mjernih jedinica",
+            "terms": [
+              "popis oznaka i mjernih jedinica"
+            ]
+          },
+          {
+            "key": "sazetak",
+            "label": "sazetak",
+            "terms": [
+              "sazetak"
+            ]
+          },
+          {
+            "key": "izjava studenta o samostalnosti",
+            "label": "izjava studenta o samostalnosti",
+            "terms": [
+              "izjava studenta o samostalnosti"
+            ]
+          },
+          {
+            "key": "zakljucak",
+            "label": "zakljucak",
+            "terms": [
+              "zakljucak"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "literatura",
+            "terms": [
+              "literatura"
+            ]
+          }
+        ],
         "recommendedCitation": "custom"
       }
     },
@@ -11852,6 +11936,78 @@
         "requireA4": false,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [
+          {
+            "key": "tekst zadatka",
+            "label": "tekst zadatka",
+            "terms": [
+              "tekst zadatka"
+            ]
+          },
+          {
+            "key": "sadrzaj",
+            "label": "sadrzaj",
+            "terms": [
+              "sadrzaj"
+            ]
+          },
+          {
+            "key": "popis slika",
+            "label": "popis slika",
+            "terms": [
+              "popis slika"
+            ]
+          },
+          {
+            "key": "popis tablica",
+            "label": "popis tablica",
+            "terms": [
+              "popis tablica"
+            ]
+          },
+          {
+            "key": "popis tehnicke dokumentacije",
+            "label": "popis tehnicke dokumentacije",
+            "terms": [
+              "popis tehnicke dokumentacije"
+            ]
+          },
+          {
+            "key": "popis oznaka i mjernih jedinica",
+            "label": "popis oznaka i mjernih jedinica",
+            "terms": [
+              "popis oznaka i mjernih jedinica"
+            ]
+          },
+          {
+            "key": "sazetak",
+            "label": "sazetak",
+            "terms": [
+              "sazetak"
+            ]
+          },
+          {
+            "key": "izjava studenta o samostalnosti",
+            "label": "izjava studenta o samostalnosti",
+            "terms": [
+              "izjava studenta o samostalnosti"
+            ]
+          },
+          {
+            "key": "zakljucak",
+            "label": "zakljucak",
+            "terms": [
+              "zakljucak"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "literatura",
+            "terms": [
+              "literatura"
+            ]
+          }
+        ],
         "recommendedCitation": "custom"
       }
     },
@@ -12658,7 +12814,23 @@
         },
         "requireA4": true,
         "requireToc": false,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "requiredSections": [
+          {
+            "key": "sazetak",
+            "label": "sazetak",
+            "terms": [
+              "sazetak"
+            ]
+          },
+          {
+            "key": "kljucne rijeci",
+            "label": "kljucne rijeci",
+            "terms": [
+              "kljucne rijeci"
+            ]
+          }
+        ]
       }
     },
     {
@@ -12692,7 +12864,23 @@
         },
         "requireA4": true,
         "requireToc": false,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "requiredSections": [
+          {
+            "key": "sazetak",
+            "label": "sazetak",
+            "terms": [
+              "sazetak"
+            ]
+          },
+          {
+            "key": "kljucne rijeci",
+            "label": "kljucne rijeci",
+            "terms": [
+              "kljucne rijeci"
+            ]
+          }
+        ]
       }
     },
     {
@@ -16335,7 +16523,51 @@
         },
         "requireA4": true,
         "requireToc": false,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "requiredSections": [
+          {
+            "key": "uvod",
+            "label": "uvod",
+            "terms": [
+              "uvod"
+            ]
+          },
+          {
+            "key": "opći dio",
+            "label": "opći dio",
+            "terms": [
+              "opći dio"
+            ]
+          },
+          {
+            "key": "metodika",
+            "label": "metodika",
+            "terms": [
+              "metodika"
+            ]
+          },
+          {
+            "key": "rezultati i rasprava",
+            "label": "rezultati i rasprava",
+            "terms": [
+              "rezultati i rasprava"
+            ]
+          },
+          {
+            "key": "zaključak",
+            "label": "zaključak",
+            "terms": [
+              "zaključak"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "literatura",
+            "terms": [
+              "literatura"
+            ]
+          }
+        ]
       }
     },
     {
@@ -22274,33 +22506,29 @@
       "family": "social",
       "workType": "doctoral",
       "level": "poslijediplomski",
-      "program": "Diplomski/integrirani studij Pravo (Osijek)",
-      "programSource": "fallback",
-      "routedProfileId": null,
+      "program": "Poslijediplomski sveucilisni (doktorski) studij Pravo",
+      "programSource": "level-match",
+      "routedProfileId": "pravos-doktorski",
       "variant": null,
-      "fallbackFamily": "social",
+      "fallbackFamily": null,
       "wordTarget": 20000,
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman",
-          "Arial",
-          "Calibri"
+          "Times New Roman"
         ],
         "size": [
-          12,
-          11
+          12
         ],
         "spacing": 1.5,
         "margins": {
           "top": 2.5,
-          "right": 2.5,
           "bottom": 2.5,
-          "left": 2.5
+          "left": 2.5,
+          "right": 2.5
         },
-        "requireA4": false,
-        "justify": true,
-        "requireToc": true,
+        "requireA4": true,
+        "requireToc": false,
         "requirePageNumbers": true
       }
     },
@@ -22420,8 +22648,8 @@
       "family": "social",
       "workType": "seminar",
       "level": "poslijediplomski",
-      "program": "Diplomski/integrirani studij Pravo (Osijek)",
-      "programSource": "fallback",
+      "program": "Poslijediplomski sveucilisni (doktorski) studij Pravo",
+      "programSource": "level-match",
       "routedProfileId": null,
       "variant": null,
       "fallbackFamily": "social",
@@ -23950,34 +24178,34 @@
       "family": "social",
       "workType": "final",
       "level": "prijediplomski",
-      "program": "Prijediplomski strucni studij RRiF (zavrsni rad)",
+      "program": "Preddiplomski stručni studij Računovodstvo i financije (seminarski rad)",
       "programSource": "level-match",
-      "routedProfileId": "rrif-zavrsni",
+      "routedProfileId": null,
       "variant": null,
-      "fallbackFamily": null,
+      "fallbackFamily": "social",
       "wordTarget": 5500,
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman"
+          "Times New Roman",
+          "Arial",
+          "Calibri"
         ],
         "size": [
-          12
+          12,
+          11
         ],
         "spacing": 1.5,
         "margins": {
           "top": 2.5,
           "right": 2.5,
           "bottom": 2.5,
-          "left": 3
+          "left": 2.5
         },
-        "paperSizes": [
-          "A4"
-        ],
-        "requireA4": true,
+        "requireA4": false,
         "justify": true,
-        "requireToc": false,
-        "requirePageNumbers": false
+        "requireToc": true,
+        "requirePageNumbers": true
       }
     },
     {
@@ -23987,8 +24215,8 @@
       "family": "social",
       "workType": "graduate",
       "level": "diplomski",
-      "program": "Poduzetništvo",
-      "programSource": "fallback",
+      "program": "Specijalistički diplomski stručni studij Korporativne financije (seminarski rad)",
+      "programSource": "level-match",
       "routedProfileId": null,
       "variant": null,
       "fallbackFamily": "social",
@@ -24024,33 +24252,30 @@
       "family": "social",
       "workType": "seminar",
       "level": "diplomski",
-      "program": "Poduzetništvo",
-      "programSource": "fallback",
-      "routedProfileId": null,
+      "program": "Specijalistički diplomski stručni studij Korporativne financije (seminarski rad)",
+      "programSource": "level-match",
+      "routedProfileId": "rrif-specijalisticki-seminarski",
       "variant": null,
-      "fallbackFamily": "social",
+      "fallbackFamily": null,
       "wordTarget": 3000,
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman",
-          "Arial",
-          "Calibri"
+          "Times New Roman"
         ],
         "size": [
-          12,
-          11
+          12
         ],
         "spacing": 1.5,
         "margins": {
           "top": 2.5,
           "right": 2.5,
           "bottom": 2.5,
-          "left": 2.5
+          "left": 3
         },
         "requireA4": false,
         "justify": true,
-        "requireToc": false,
+        "requireToc": true,
         "requirePageNumbers": true
       }
     },
@@ -24061,33 +24286,30 @@
       "family": "social",
       "workType": "seminar",
       "level": "poslijediplomski",
-      "program": "Poduzetništvo",
-      "programSource": "fallback",
-      "routedProfileId": null,
+      "program": "Specijalistički diplomski stručni studij Korporativne financije (seminarski rad)",
+      "programSource": "level-match",
+      "routedProfileId": "rrif-specijalisticki-seminarski",
       "variant": null,
-      "fallbackFamily": "social",
+      "fallbackFamily": null,
       "wordTarget": 3000,
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman",
-          "Arial",
-          "Calibri"
+          "Times New Roman"
         ],
         "size": [
-          12,
-          11
+          12
         ],
         "spacing": 1.5,
         "margins": {
           "top": 2.5,
           "right": 2.5,
           "bottom": 2.5,
-          "left": 2.5
+          "left": 3
         },
         "requireA4": false,
         "justify": true,
-        "requireToc": false,
+        "requireToc": true,
         "requirePageNumbers": true
       }
     },
@@ -24098,33 +24320,30 @@
       "family": "social",
       "workType": "seminar",
       "level": "prijediplomski",
-      "program": "Prijediplomski strucni studij RRiF (zavrsni rad)",
+      "program": "Preddiplomski stručni studij Računovodstvo i financije (seminarski rad)",
       "programSource": "level-match",
-      "routedProfileId": null,
+      "routedProfileId": "rrif-seminarski",
       "variant": null,
-      "fallbackFamily": "social",
+      "fallbackFamily": null,
       "wordTarget": 3000,
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman",
-          "Arial",
-          "Calibri"
+          "Times New Roman"
         ],
         "size": [
-          12,
-          11
+          12
         ],
         "spacing": 1.5,
         "margins": {
           "top": 2.5,
           "right": 2.5,
           "bottom": 2.5,
-          "left": 2.5
+          "left": 3
         },
         "requireA4": false,
         "justify": true,
-        "requireToc": false,
+        "requireToc": true,
         "requirePageNumbers": true
       }
     },
@@ -27365,32 +27584,28 @@
       "family": "mixed",
       "workType": "doctoral",
       "level": "poslijediplomski",
-      "program": "Odjel za biomedicinske znanosti (diplomski rad, Sveučilište Sjever)",
-      "programSource": "fallback",
-      "routedProfileId": null,
+      "program": "Poslijediplomski sveucilisni doktorski studij Mediji i komunikacija",
+      "programSource": "level-match",
+      "routedProfileId": "unin-doktorski",
       "variant": null,
-      "fallbackFamily": "mixed",
+      "fallbackFamily": null,
       "wordTarget": 20000,
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman",
-          "Arial",
-          "Calibri"
+          "Times New Roman"
         ],
         "size": [
-          12,
-          11
+          12
         ],
         "spacing": 1.5,
         "margins": {
           "top": 2.5,
-          "right": 2.5,
           "bottom": 2.5,
-          "left": 2.5
+          "left": 2.5,
+          "right": 2.5
         },
-        "requireA4": false,
-        "justify": true,
+        "requireA4": true,
         "requireToc": true,
         "requirePageNumbers": true
       }
@@ -27511,8 +27726,8 @@
       "family": "mixed",
       "workType": "seminar",
       "level": "poslijediplomski",
-      "program": "Odjel za biomedicinske znanosti (diplomski rad, Sveučilište Sjever)",
-      "programSource": "fallback",
+      "program": "Poslijediplomski sveucilisni doktorski studij Mediji i komunikacija",
+      "programSource": "level-match",
       "routedProfileId": null,
       "variant": null,
       "fallbackFamily": "mixed",
@@ -29099,35 +29314,34 @@
       "family": "social",
       "workType": "final",
       "level": "prijediplomski",
-      "program": "Prijediplomski strucni studij VKJS (zavrsni rad)",
+      "program": "Prijediplomski strucni studij VKJS (seminarski rad)",
       "programSource": "level-match",
-      "routedProfileId": "vkjs-zavrsni",
+      "routedProfileId": null,
       "variant": null,
-      "fallbackFamily": null,
+      "fallbackFamily": "social",
       "wordTarget": 5500,
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman"
+          "Times New Roman",
+          "Arial",
+          "Calibri"
         ],
         "size": [
-          12
+          12,
+          11
         ],
         "spacing": 1.5,
         "margins": {
           "top": 2.5,
-          "right": 2,
+          "right": 2.5,
           "bottom": 2.5,
           "left": 2.5
         },
-        "paperSizes": [
-          "A4"
-        ],
-        "requireA4": true,
+        "requireA4": false,
         "justify": true,
-        "requireToc": false,
-        "requirePageNumbers": false,
-        "recommendedCitation": "apa7"
+        "requireToc": true,
+        "requirePageNumbers": true
       }
     },
     {
@@ -29249,12 +29463,49 @@
       "family": "social",
       "workType": "seminar",
       "level": "prijediplomski",
-      "program": "Prijediplomski strucni studij VKJS (zavrsni rad)",
+      "program": "Prijediplomski strucni studij VKJS (seminarski rad)",
+      "programSource": "level-match",
+      "routedProfileId": "vkjs-seminarski",
+      "variant": null,
+      "fallbackFamily": null,
+      "wordTarget": 3000,
+      "wordTargetSource": "default",
+      "rules": {
+        "font": [
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "margins": {
+          "top": 2.5,
+          "right": 2,
+          "bottom": 2.5,
+          "left": 2.5
+        },
+        "paperSizes": [
+          "A4"
+        ],
+        "requireA4": true,
+        "justify": true,
+        "requireToc": false,
+        "requirePageNumbers": false
+      }
+    },
+    {
+      "id": "vnt--final--prijediplomski",
+      "unitId": "vnt",
+      "unitName": "Veleučilište Nikola Tesla u Gospiću",
+      "family": "mixed",
+      "workType": "final",
+      "level": "prijediplomski",
+      "program": "Stručni prijediplomski studij (Veleučilište „Nikola Tesla” u Gospiću, seminarski rad)",
       "programSource": "level-match",
       "routedProfileId": null,
       "variant": null,
-      "fallbackFamily": "social",
-      "wordTarget": 3000,
+      "fallbackFamily": "mixed",
+      "wordTarget": 5500,
       "wordTargetSource": "default",
       "rules": {
         "font": [
@@ -29275,95 +29526,8 @@
         },
         "requireA4": false,
         "justify": true,
-        "requireToc": false,
+        "requireToc": true,
         "requirePageNumbers": true
-      }
-    },
-    {
-      "id": "vnt--final--prijediplomski",
-      "unitId": "vnt",
-      "unitName": "Veleučilište Nikola Tesla u Gospiću",
-      "family": "mixed",
-      "workType": "final",
-      "level": "prijediplomski",
-      "program": "Stručni prijediplomski studij (Veleučilište „Nikola Tesla” u Gospiću)",
-      "programSource": "level-match",
-      "routedProfileId": "vnt-zavrsni",
-      "variant": null,
-      "fallbackFamily": null,
-      "wordTarget": 5500,
-      "wordTargetSource": "default",
-      "rules": {
-        "font": [
-          "Times New Roman"
-        ],
-        "size": [
-          12
-        ],
-        "spacing": 1.5,
-        "margins": {
-          "top": 2.5,
-          "right": 2.5,
-          "bottom": 2.5,
-          "left": 3
-        },
-        "requireA4": true,
-        "requireToc": false,
-        "requirePageNumbers": true,
-        "requiredSections": [
-          {
-            "key": "sazetak",
-            "label": "Sažetak",
-            "terms": [
-              "sažetak",
-              "sazetak",
-              "summary"
-            ]
-          },
-          {
-            "key": "abstract",
-            "label": "Abstract (sažetak na engleskom)",
-            "terms": [
-              "abstract"
-            ]
-          },
-          {
-            "key": "sadrzaj",
-            "label": "Sadržaj",
-            "terms": [
-              "sadržaj",
-              "sadrzaj",
-              "table of contents"
-            ]
-          },
-          {
-            "key": "uvod",
-            "label": "Uvod",
-            "terms": [
-              "uvod",
-              "introduction"
-            ]
-          },
-          {
-            "key": "zakljucak",
-            "label": "Zaključak",
-            "terms": [
-              "zaključak",
-              "zakljucak",
-              "conclusion"
-            ]
-          },
-          {
-            "key": "literatura",
-            "label": "Popis literature",
-            "terms": [
-              "literatura",
-              "popis literature",
-              "references",
-              "bibliografija"
-            ]
-          }
-        ]
       }
     },
     {
@@ -29534,34 +29698,25 @@
       "family": "mixed",
       "workType": "seminar",
       "level": "prijediplomski",
-      "program": "Stručni prijediplomski studij (Veleučilište „Nikola Tesla” u Gospiću)",
+      "program": "Stručni prijediplomski studij (Veleučilište „Nikola Tesla” u Gospiću, seminarski rad)",
       "programSource": "level-match",
-      "routedProfileId": null,
+      "routedProfileId": "vnt-seminarski",
       "variant": null,
-      "fallbackFamily": "mixed",
+      "fallbackFamily": null,
       "wordTarget": 3000,
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman",
-          "Arial",
-          "Calibri"
+          "Times New Roman"
         ],
         "size": [
-          12,
-          11
+          12
         ],
         "spacing": 1.5,
-        "margins": {
-          "top": 2.5,
-          "right": 2.5,
-          "bottom": 2.5,
-          "left": 2.5
-        },
         "requireA4": false,
         "justify": true,
         "requireToc": false,
-        "requirePageNumbers": true
+        "requirePageNumbers": false
       }
     },
     {
@@ -30082,32 +30237,34 @@
       "family": "biomed",
       "workType": "final",
       "level": "prijediplomski",
-      "program": "Stručni prijediplomski studij Sestrinstvo (završni rad, Veleučilište u Bjelovaru)",
+      "program": "Stručni prijediplomski studij Sestrinstvo (seminarski rad)",
       "programSource": "level-match",
-      "routedProfileId": "vub-zavrsni-sestrinstvo",
+      "routedProfileId": null,
       "variant": null,
-      "fallbackFamily": null,
+      "fallbackFamily": "biomed",
       "wordTarget": 5500,
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman"
+          "Times New Roman",
+          "Arial",
+          "Calibri"
         ],
         "size": [
-          12
+          12,
+          11
         ],
         "spacing": 1.5,
         "margins": {
           "top": 2.5,
           "right": 2.5,
           "bottom": 2.5,
-          "left": 3
+          "left": 2.5
         },
-        "requireA4": true,
+        "requireA4": false,
         "justify": true,
-        "requireToc": false,
-        "requirePageNumbers": false,
-        "recommendedCitation": "vancouver"
+        "requireToc": true,
+        "requirePageNumbers": true
       }
     },
     {
@@ -30229,34 +30386,29 @@
       "family": "biomed",
       "workType": "seminar",
       "level": "prijediplomski",
-      "program": "Stručni prijediplomski studij Sestrinstvo (završni rad, Veleučilište u Bjelovaru)",
+      "program": "Stručni prijediplomski studij Sestrinstvo (seminarski rad)",
       "programSource": "level-match",
-      "routedProfileId": null,
+      "routedProfileId": "vub-sestrinstvo-seminarski",
       "variant": null,
-      "fallbackFamily": "biomed",
-      "wordTarget": 3000,
-      "wordTargetSource": "default",
+      "fallbackFamily": null,
+      "wordTarget": 2100,
+      "wordTargetSource": "rule",
       "rules": {
         "font": [
-          "Times New Roman",
-          "Arial",
-          "Calibri"
+          "Times New Roman"
         ],
         "size": [
-          12,
-          11
+          12
         ],
         "spacing": 1.5,
-        "margins": {
-          "top": 2.5,
-          "right": 2.5,
-          "bottom": 2.5,
-          "left": 2.5
-        },
+        "paperSizes": [
+          "A4"
+        ],
         "requireA4": false,
         "justify": true,
         "requireToc": false,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "recommendedCitation": "vancouver"
       }
     },
     {
@@ -30350,6 +30502,15 @@
         "requireA4": false,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [
+          {
+            "key": "predgovor",
+            "label": "predgovor",
+            "terms": [
+              "predgovor"
+            ]
+          }
+        ],
         "recommendedCitation": "custom"
       }
     },
@@ -31410,7 +31571,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-09T04:05:00.589Z",
-  "generatedFromCommit": "0b13088c17b10be60d734f25c25730322e2eaa54",
+  "generatedAt": "2026-12-09T05:01:34.586Z",
+  "generatedFromCommit": "950c71be551395c62ba47234a61fb51f294219af",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

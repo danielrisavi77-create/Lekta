@@ -52,7 +52,9 @@
           "A4"
         ],
         "requirePageNumbers": true,
-        "recommendedCitation": "apa7"
+        "recommendedCitation": "apa7",
+        "pageMin": 70,
+        "pageMax": 90
       },
       "facts": [],
       "note": "Opseg: specijalistički radovi Centra za poslijediplomske studije EFST-a. Tehničko uređenje (poglavlje 4) fakultet izrijekom propisuje za sve pisane studentske radove; opseg 70 do 90 stranica je preporučeni obujam. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",

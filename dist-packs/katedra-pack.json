@@ -1532,6 +1532,7 @@
     "graduate"
    ],
    "verifiedAt": "2026-07-05",
+   "pageMin": 25,
    "sources": [
     {
      "t": "Pravilnik o studiranju (Akademija dramske umjetnosti)",
@@ -1619,6 +1620,7 @@
     "graduate"
    ],
    "verifiedAt": "2026-07-05",
+   "pageMin": 30,
    "font": "Times New Roman",
    "size": 12,
    "spacing": 1.5,
@@ -1735,6 +1737,8 @@
    ],
    "verifiedAt": "2026-12-09",
    "citation": "harvard",
+   "pageMin": 15,
+   "pageMax": 20,
    "size": 12,
    "spacing": 1.5,
    "sources": [
@@ -2043,6 +2047,8 @@
     "graduate"
    ],
    "verifiedAt": "2026-07-05",
+   "pageMin": 10,
+   "pageMax": 17,
    "facts": [
     "Pismeni dio (smjer Novi mediji): 18.000 do 30.000 slovnih znakova (do 7.000 riječi, 10 do 17 kartica) (čl. 77).",
     "Diplomski rad ima praktični i pismeni dio; smjer Animirani film je filmski rad (bez propisanog opsega u karticama)."
@@ -2135,6 +2141,7 @@
     "seminar"
    ],
    "verifiedAt": "2026-12-09",
+   "minReferences": 5,
    "font": "Times New Roman",
    "size": 12,
    "spacing": 1.5,
@@ -2446,6 +2453,7 @@
     "specialist"
    ],
    "verifiedAt": "2026-12-09",
+   "pageMin": 20,
    "sources": [
     {
      "t": "Završni rad na specijalističkom studiju (Sveučilišni interdisciplinarni poslijediplomski specijalistički studij Ekoinženjerstvo, Centar za poslijediplomske studije Sveučilišta u Zagrebu)",
@@ -2850,6 +2858,8 @@
    ],
    "verifiedAt": "2026-12-09",
    "citation": "apa7",
+   "pageMin": 70,
+   "pageMax": 90,
    "font": "Calibri",
    "size": 11,
    "spacing": 1.5,
@@ -2945,6 +2955,7 @@
     "seminar"
    ],
    "verifiedAt": "2026-08-01",
+   "minReferences": 7,
    "size": 12,
    "spacing": 1.5,
    "facts": [
@@ -3614,9 +3625,15 @@
     "seminar"
    ],
    "verifiedAt": "2026-12-09",
+   "pageMin": 10,
+   "pageMax": 15,
    "font": "Arial",
    "size": 12,
    "spacing": 1.5,
+   "sections": [
+    "Uvod",
+    "Literatura"
+   ],
    "sources": [
     {
      "t": "Naputak o izradi seminarskog rada (Fakultet ekonomije i turizma Dr. Mijo Mirkovic, Pula)",
@@ -4899,6 +4916,10 @@
    "font": "Arial",
    "size": 12,
    "spacing": 1.5,
+   "sections": [
+    "sažetak na hrvatskom",
+    "sažetak na engleskom"
+   ],
    "facts": [
     "Godišnje upute 2025./26. opisuju završni rad kao pregledni akademski rad i traže da se piše na švedskom jeziku.",
     "Opseg: očekivano 20.000 do 27.000 znakova bez popisa literature; dopušteni minimum 18.000 i maksimum 30.000 znakova. Nema odgovarajuće aktivne provjere broja znakova.",
@@ -5456,6 +5477,7 @@
    ],
    "verifiedAt": "2026-12-09",
    "citation": "apa7",
+   "pageMax": 150,
    "font": "Times New Roman",
    "size": 12,
    "spacing": 1.5,
@@ -5495,9 +5517,17 @@
     "seminar"
    ],
    "verifiedAt": "2026-12-09",
+   "pageMin": 12,
+   "pageMax": 15,
+   "minReferences": 3,
    "font": "Arial",
    "size": 12,
    "spacing": 1.5,
+   "sections": [
+    "Uvod",
+    "Zaključak",
+    "Popis literature"
+   ],
    "sources": [
     {
      "t": "Upute za pisanje seminarskih, zavrsnih i diplomskih radova za studentice i studente Fakulteta za odgojne i obrazovne znanosti (Pula, rujan 2023.)",
@@ -6545,9 +6575,22 @@
    ],
    "verifiedAt": "2026-07-02",
    "citation": "custom",
+   "pageMin": 50,
    "font": "Times New Roman",
    "size": 12,
    "spacing": 1.5,
+   "sections": [
+    "tekst zadatka",
+    "sadrzaj",
+    "popis slika",
+    "popis tablica",
+    "popis tehnicke dokumentacije",
+    "popis oznaka i mjernih jedinica",
+    "sazetak",
+    "izjava studenta o samostalnosti",
+    "zakljucak",
+    "literatura"
+   ],
    "facts": [
     "Font Times New Roman ili Arial veličine 12, prored 1,5 i poravnanje justified navedeni su kao specifikacija oblikovanja (advisory).",
     "Margine: lijeva 2,5 cm, ostale 2 cm (advisory).",
@@ -6654,6 +6697,18 @@
    "font": "Times New Roman",
    "size": 12,
    "spacing": 1.5,
+   "sections": [
+    "tekst zadatka",
+    "sadrzaj",
+    "popis slika",
+    "popis tablica",
+    "popis tehnicke dokumentacije",
+    "popis oznaka i mjernih jedinica",
+    "sazetak",
+    "izjava studenta o samostalnosti",
+    "zakljucak",
+    "literatura"
+   ],
    "facts": [
     "Font Times New Roman ili Arial veličine 12, prored 1,5 i poravnanje justified navedeni su kao specifikacija oblikovanja (advisory).",
     "Margine: lijeva 2,5 cm, ostale 2 cm (advisory).",
@@ -6702,6 +6757,8 @@
    ],
    "verifiedAt": "2026-12-09",
    "citation": "harvard",
+   "pageMin": 8,
+   "pageMax": 12,
    "font": "Times New Roman",
    "size": 12,
    "spacing": 1.5,
@@ -6857,9 +6914,14 @@
    "workTypes": [
     "graduate"
    ],
+   "pageMin": 30,
    "font": "Arial",
    "size": 12,
    "spacing": 1.15,
+   "sections": [
+    "sazetak",
+    "kljucne rijeci"
+   ],
    "sources": [
     {
      "t": "O diplomskom studiju Inženjerstvo okoliša",
@@ -6900,9 +6962,14 @@
    "workTypes": [
     "final"
    ],
+   "pageMin": 20,
    "font": "Arial",
    "size": 12,
    "spacing": 1.15,
+   "sections": [
+    "sazetak",
+    "kljucne rijeci"
+   ],
    "sources": [
     {
      "t": "Upute za pisanje završnog rada na prijediplomskom studiju Geotehničkog fakulteta (2026)",
@@ -7763,6 +7830,14 @@
    "font": "Times New Roman",
    "size": 12,
    "spacing": 1.5,
+   "sections": [
+    "uvod",
+    "opći dio",
+    "metodika",
+    "rezultati i rasprava",
+    "zaključak",
+    "literatura"
+   ],
    "sources": [
     {
      "t": "Upute o formalnom oblikovanju doktorskog rada (KTF Split)",
@@ -8249,6 +8324,8 @@
    "workTypes": [
     "graduate"
    ],
+   "pageMin": 40,
+   "pageMax": 90,
    "font": "Times New Roman",
    "size": 12,
    "spacing": 1.5,
@@ -8706,6 +8783,8 @@
     "specialist"
    ],
    "verifiedAt": "2026-12-09",
+   "pageMin": 40,
+   "pageMax": 50,
    "size": 12,
    "spacing": 1.5,
    "sources": [
@@ -9060,6 +9139,8 @@
    "workTypes": [
     "final"
    ],
+   "pageMin": 15,
+   "pageMax": 35,
    "size": 11,
    "spacing": 1.5,
    "sources": [
@@ -11064,6 +11145,8 @@
     "specialist"
    ],
    "verifiedAt": "2026-12-09",
+   "pageMin": 30,
+   "pageMax": 60,
    "sources": [
     {
      "t": "Završni specijalistički rad, izvadak iz elaborata studijskog programa Poslijediplomski specijalistički studij Odnosi s javnošću i komunikologija (Sveučilište J. J. Strossmayera u Osijeku, rujan 2022.)",
@@ -13128,6 +13211,8 @@
     "seminar"
    ],
    "verifiedAt": "2026-12-09",
+   "pageMin": 15,
+   "pageMax": 20,
    "font": "Times New Roman",
    "size": 12,
    "spacing": 1.5,
@@ -13312,6 +13397,8 @@
    ],
    "verifiedAt": "2026-12-09",
    "citation": "vancouver",
+   "wordMin": 2000,
+   "wordMax": 3500,
    "font": "Times New Roman",
    "size": 12,
    "spacing": 1.5,
@@ -13332,6 +13419,8 @@
    ],
    "verifiedAt": "2026-12-09",
    "citation": "vancouver",
+   "wordMin": 2000,
+   "wordMax": 3500,
    "font": "Times New Roman",
    "size": 12,
    "spacing": 1.5,
@@ -13400,6 +13489,8 @@
     "seminar"
    ],
    "verifiedAt": "2026-12-09",
+   "pageMin": 5,
+   "pageMax": 10,
    "size": 12,
    "spacing": 1.5,
    "sources": [
@@ -13479,6 +13570,7 @@
     "specialist"
    ],
    "verifiedAt": "2026-12-09",
+   "pageMin": 60,
    "size": 12,
    "spacing": 1.5,
    "sources": [
@@ -13541,6 +13633,9 @@
    "font": "Arial",
    "size": 12,
    "spacing": 1.5,
+   "sections": [
+    "predgovor"
+   ],
    "sources": [
     {
      "t": "Upute za zavrsni/diplomski rad, Odjel sigurnosti i zastite (Veleuciliste u Karlovcu, 2026)",
@@ -13561,6 +13656,9 @@
    "font": "Arial",
    "size": 12,
    "spacing": 1.5,
+   "sections": [
+    "predgovor"
+   ],
    "sources": [
     {
      "t": "Upute za zavrsni/diplomski rad, Odjel sigurnosti i zastite (Veleuciliste u Karlovcu, 2026)",
@@ -13578,6 +13676,7 @@
    ],
    "verifiedAt": "2026-07-04",
    "citation": "custom",
+   "pageMin": 50,
    "font": "Arial",
    "size": 12,
    "spacing": 1.5,
@@ -13598,6 +13697,7 @@
    ],
    "verifiedAt": "2026-07-04",
    "citation": "custom",
+   "pageMin": 40,
    "font": "Arial",
    "size": 12,
    "spacing": 1.5,
@@ -13687,6 +13787,8 @@
     "seminar"
    ],
    "verifiedAt": "2026-12-09",
+   "pageMin": 10,
+   "pageMax": 20,
    "font": "Times New Roman",
    "size": 12,
    "spacing": 1.5,

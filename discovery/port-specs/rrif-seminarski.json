@@ -1,7 +1,10 @@
 {
   "faculty": "rrif",
   "institution": "rrif",
-  "catalogPrograms": [],
+  "catalogPrograms": [
+    "Preddiplomski stručni studij Računovodstvo i financije (seminarski rad)",
+    "Specijalistički diplomski stručni studij Korporativne financije (seminarski rad)"
+  ],
   "sources": [
     {
       "id": "rrif-upute-seminarski-2017-11",
@@ -73,7 +76,10 @@
         },
         "justify": true,
         "requireToc": true,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "footnoteSize": [
+          10
+        ]
       },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Opseg: preddiplomski strucni studij Racunovodstvo i financije (naslovnica izvora). Proturjecje rijeseno po odluci vlasnika (najnoviji vrijedi): inacica 2017-11 nadmasuje 2014 (desna margina 2 cm) i ima desnu marginu 2,5 cm. Opseg rada (broj stranica) odredjuje predmetni nastavnik, pa page-count nije draftan. Required-sections nije draftan (dijelovi nabrojani u zasebnim odlomcima). Ostala pravila (fusnote 10, margine) citirana iz iste inacice.",
@@ -128,7 +134,10 @@
         },
         "justify": true,
         "requireToc": true,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "footnoteSize": [
+          10
+        ]
       },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Opseg: izvor 2017-09 na naslovnici navodi i specijalisticki diplomski strucni studij Korporativne financije; vrijednosti formatiranja identicne inacici 2017-11 za preddiplomski. Opseg rada odredjuje predmetni nastavnik, page-count nije draftan.",

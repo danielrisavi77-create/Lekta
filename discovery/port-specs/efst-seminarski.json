@@ -1,7 +1,12 @@
 {
   "faculty": "efst-seminarski",
   "institution": "unist",
-  "catalogPrograms": [],
+  "unit": {
+    "id": "efst"
+  },
+  "catalogPrograms": [
+    "Studiji EFST (seminarski rad)"
+  ],
   "sources": [],
   "profiles": [
     {

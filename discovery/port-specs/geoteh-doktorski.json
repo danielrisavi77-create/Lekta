@@ -86,7 +86,8 @@
         "paperSizes": [
           "A4"
         ],
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "checkPageNumberStartAtIntro": true
       },
       "facts": [],
       "note": "Fakultetski pravilnik (2021) je skeniran s losim tekstnim slojem: treba OCR; iz njega nema nacrta. Citati dolaze iz DR.08 (2025). Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",

@@ -1,7 +1,9 @@
 {
   "faculty": "arca",
   "institution": "arca",
-  "catalogPrograms": [],
+  "catalogPrograms": [
+    "Prijediplomski stručni studij Inspekcijskog i kadrovskog menadžmenta u pomorstvu (seminarski rad)"
+  ],
   "sources": [
     {
       "id": "arca-seminarski-upute-2025",
@@ -47,7 +49,11 @@
         },
         "justify": true,
         "requireToc": true,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "footnoteSize": [
+          10
+        ],
+        "minReferences": 5
       },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 9 od 9 pravila. Opseg: samo prijediplomski strucni studij Inspekcijskog i kadrovskog menadzmenta u pomorstvu (naslovnica izvora); ne prosiruje se na ostale Arcine studije bez ljudske potvrde. Datum dokumenta: na naslovnici stoji 'Split, 2024.', tocan dan nepoznat (zato je documentDate samo godina). Opseg rada odredjuje predmetni nastavnik (nije draftan). Kriterij 'najmanje 5' izvora izreceni je u tablici ocjenjivanja, ne kao propis pa je modalitet directive uz ljudsku provjeru.",

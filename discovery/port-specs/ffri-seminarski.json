@@ -50,7 +50,10 @@
           "bottom": 2,
           "left": 3
         },
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "footnoteSize": [
+          10
+        ]
       },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Izvor je vec snimljen (ffri-germanistika-leitfaden-2018, Leitfaden 5. verzija, studeni 2018., samo njemacki). Odjeljak 3.7 \"Formale Gestaltung von Seminar-, Bachelor- und Master-Arbeiten\" izricito vrijedi za seminarske radove (\"gelten verbindlich\"); u ostatku dokumenta se od str. 5 samoproglasava obvezujucim. Opseg (3.1) ovisi o godini studija (1. god. 5-10, 2. god. 10-15, 3.-5. god. 15-20 stranica) pa nije draftan kao jedinstven page-count. Opseg: odsjek germanistike, ne cijeli FFRI. Bez sourcePage, ceka covjeka.",

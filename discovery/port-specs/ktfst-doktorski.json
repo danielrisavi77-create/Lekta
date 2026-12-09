@@ -50,7 +50,52 @@
           "bottom": 2.5,
           "left": 3
         },
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "checkPageNumberStartAtIntro": true,
+        "requiredSections": [
+          {
+            "key": "uvod",
+            "label": "uvod",
+            "terms": [
+              "uvod"
+            ]
+          },
+          {
+            "key": "opći dio",
+            "label": "opći dio",
+            "terms": [
+              "opći dio"
+            ]
+          },
+          {
+            "key": "metodika",
+            "label": "metodika",
+            "terms": [
+              "metodika"
+            ]
+          },
+          {
+            "key": "rezultati i rasprava",
+            "label": "rezultati i rasprava",
+            "terms": [
+              "rezultati i rasprava"
+            ]
+          },
+          {
+            "key": "zaključak",
+            "label": "zaključak",
+            "terms": [
+              "zaključak"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "literatura",
+            "terms": [
+              "literatura"
+            ]
+          }
+        ]
       },
       "facts": [],
       "note": "Fakultetske upute za doktorski rad objavljene na stranici doktorskog studija KTF (Upute za pisanje doktorskog rada). Pravilnik o doktorskom studiju (studeni 2023.) izrijekom upucuje na \"javno objavljene upute Fakulteta o formalnom oblikovanju doktorskog rada\". Datum je iz metapodataka docx datoteke (20.12.2023.), dokument sam datum ne navodi. Naslovnica ima sve margine 3,0 cm (izuzeto). Nacrt: bodovanje nije odobreno.",

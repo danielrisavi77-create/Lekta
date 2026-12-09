@@ -226,7 +226,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "bez izvora"
+          "mechanical"
         ]
       },
       "resolved": true,
@@ -297,7 +297,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "bez izvora"
+          "mechanical"
         ]
       },
       "resolved": true,
@@ -333,7 +333,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "bez izvora"
+          "mechanical"
         ]
       },
       "resolved": true,
@@ -367,7 +367,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "bez izvora"
+          "mechanical"
         ]
       },
       "resolved": true,
@@ -436,7 +436,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "bez izvora"
+          "mechanical"
         ]
       },
       "resolved": true,
@@ -472,7 +472,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "bez izvora"
+          "mechanical"
         ]
       },
       "resolved": true,
@@ -504,7 +504,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "bez izvora"
+          "human"
         ]
       },
       "resolved": true,
@@ -538,7 +538,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "bez izvora"
+          "mechanical"
         ]
       },
       "resolved": true,
@@ -569,7 +569,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "bez izvora"
+          "human"
         ]
       },
       "resolved": true,
@@ -601,7 +601,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "bez izvora"
+          "mechanical"
         ]
       },
       "resolved": true,
@@ -634,7 +634,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "bez izvora"
+          "mechanical"
         ]
       },
       "resolved": true,
@@ -2102,7 +2102,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "bez izvora"
+          "human"
         ]
       },
       "resolved": true,
@@ -7258,10 +7258,12 @@
       ],
       "namedScopes": [],
       "writtenModality": {
-        "count": 0,
-        "sources": []
+        "count": 1,
+        "sources": [
+          "human"
+        ]
       },
-      "resolved": false,
+      "resolved": true,
       "needsHuman": false,
       "reasons": []
     },
@@ -7285,10 +7287,12 @@
       ],
       "namedScopes": [],
       "writtenModality": {
-        "count": 0,
-        "sources": []
+        "count": 1,
+        "sources": [
+          "human"
+        ]
       },
-      "resolved": false,
+      "resolved": true,
       "needsHuman": false,
       "reasons": []
     },
@@ -7317,10 +7321,12 @@
       ],
       "namedScopes": [],
       "writtenModality": {
-        "count": 0,
-        "sources": []
+        "count": 1,
+        "sources": [
+          "human"
+        ]
       },
-      "resolved": false,
+      "resolved": true,
       "needsHuman": false,
       "reasons": []
     },
@@ -7344,10 +7350,12 @@
       ],
       "namedScopes": [],
       "writtenModality": {
-        "count": 0,
-        "sources": []
+        "count": 1,
+        "sources": [
+          "human"
+        ]
       },
-      "resolved": false,
+      "resolved": true,
       "needsHuman": false,
       "reasons": []
     },
@@ -7373,10 +7381,12 @@
         "bibliography"
       ],
       "writtenModality": {
-        "count": 0,
-        "sources": []
+        "count": 1,
+        "sources": [
+          "human"
+        ]
       },
-      "resolved": false,
+      "resolved": true,
       "needsHuman": false,
       "reasons": []
     },
@@ -7402,10 +7412,12 @@
         "heading"
       ],
       "writtenModality": {
-        "count": 0,
-        "sources": []
+        "count": 1,
+        "sources": [
+          "human"
+        ]
       },
-      "resolved": false,
+      "resolved": true,
       "needsHuman": true,
       "reasons": [
         "recenica imenuje 'heading', a os po naravi mjeri 'whole'"

@@ -1,7 +1,9 @@
 {
   "faculty": "vevu",
   "institution": "vevu",
-  "catalogPrograms": [],
+  "catalogPrograms": [
+    "Studij fizioterapije (seminarski rad)"
+  ],
   "sources": [
     {
       "id": "vevu-fizioterapija-upute-seminarski-2012",

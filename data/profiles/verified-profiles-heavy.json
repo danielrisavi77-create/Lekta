@@ -6045,7 +6045,80 @@
         "left": 2.5
       },
       "checkJustify": true,
-      "recommendedCitation": "custom"
+      "recommendedCitation": "custom",
+      "requiredSections": [
+        {
+          "key": "tekst zadatka",
+          "label": "tekst zadatka",
+          "terms": [
+            "tekst zadatka"
+          ]
+        },
+        {
+          "key": "sadrzaj",
+          "label": "sadrzaj",
+          "terms": [
+            "sadrzaj"
+          ]
+        },
+        {
+          "key": "popis slika",
+          "label": "popis slika",
+          "terms": [
+            "popis slika"
+          ]
+        },
+        {
+          "key": "popis tablica",
+          "label": "popis tablica",
+          "terms": [
+            "popis tablica"
+          ]
+        },
+        {
+          "key": "popis tehnicke dokumentacije",
+          "label": "popis tehnicke dokumentacije",
+          "terms": [
+            "popis tehnicke dokumentacije"
+          ]
+        },
+        {
+          "key": "popis oznaka i mjernih jedinica",
+          "label": "popis oznaka i mjernih jedinica",
+          "terms": [
+            "popis oznaka i mjernih jedinica"
+          ]
+        },
+        {
+          "key": "sazetak",
+          "label": "sazetak",
+          "terms": [
+            "sazetak"
+          ]
+        },
+        {
+          "key": "izjava studenta o samostalnosti",
+          "label": "izjava studenta o samostalnosti",
+          "terms": [
+            "izjava studenta o samostalnosti"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "zakljucak",
+          "terms": [
+            "zakljucak"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "literatura",
+          "terms": [
+            "literatura"
+          ]
+        }
+      ],
+      "pageMin": 50
     },
     "facts": [
       "Font Times New Roman ili Arial veličine 12, prored 1,5 i poravnanje justified navedeni su kao specifikacija oblikovanja (advisory).",
@@ -6130,7 +6203,79 @@
         "left": 2.5
       },
       "checkJustify": true,
-      "recommendedCitation": "custom"
+      "recommendedCitation": "custom",
+      "requiredSections": [
+        {
+          "key": "tekst zadatka",
+          "label": "tekst zadatka",
+          "terms": [
+            "tekst zadatka"
+          ]
+        },
+        {
+          "key": "sadrzaj",
+          "label": "sadrzaj",
+          "terms": [
+            "sadrzaj"
+          ]
+        },
+        {
+          "key": "popis slika",
+          "label": "popis slika",
+          "terms": [
+            "popis slika"
+          ]
+        },
+        {
+          "key": "popis tablica",
+          "label": "popis tablica",
+          "terms": [
+            "popis tablica"
+          ]
+        },
+        {
+          "key": "popis tehnicke dokumentacije",
+          "label": "popis tehnicke dokumentacije",
+          "terms": [
+            "popis tehnicke dokumentacije"
+          ]
+        },
+        {
+          "key": "popis oznaka i mjernih jedinica",
+          "label": "popis oznaka i mjernih jedinica",
+          "terms": [
+            "popis oznaka i mjernih jedinica"
+          ]
+        },
+        {
+          "key": "sazetak",
+          "label": "sazetak",
+          "terms": [
+            "sazetak"
+          ]
+        },
+        {
+          "key": "izjava studenta o samostalnosti",
+          "label": "izjava studenta o samostalnosti",
+          "terms": [
+            "izjava studenta o samostalnosti"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "zakljucak",
+          "terms": [
+            "zakljucak"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "literatura",
+          "terms": [
+            "literatura"
+          ]
+        }
+      ]
     },
     "facts": [
       "Font Times New Roman ili Arial veličine 12, prored 1,5 i poravnanje justified navedeni su kao specifikacija oblikovanja (advisory).",
@@ -19011,7 +19156,9 @@
       "paperSizes": [
         "A4"
       ],
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "pageMin": 40,
+      "pageMax": 90
     },
     "facts": [],
     "note": "Djelomični profil s aktualnim pravilima iz službenih uputa. RuleEntries su izravno izvučeni i čekaju odobrenje; nema aktivnih bodovanih pravila niti validacije na stvarnom radu.",
@@ -28172,7 +28319,9 @@
         "bottom": 2,
         "left": 2.5
       },
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true,
+      "pageMin": 40
     },
     "facts": [],
     "note": "Citat NUMERICKI MANDIRAN: odjelne Upute 'Za citiranje literature u tekstu koriste se uglate zagrade i brojevi [1], [2]... redom kojim se navodi u tekstu' (byte-level verificirano) -> token ieee (numerički mod). Format: Arial/TNR 12, prored 1,5, obostrano, margine 2,0 (lijevo 2,5).",
@@ -28246,7 +28395,9 @@
         "bottom": 2,
         "left": 2.5
       },
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true,
+      "pageMin": 50
     },
     "facts": [],
     "note": "Citat NUMERICKI MANDIRAN: odjelne Upute 'Za citiranje literature u tekstu koriste se uglate zagrade i brojevi [1], [2]... redom kojim se navodi u tekstu' (byte-level verificirano) -> token ieee (numerički mod). Format: Arial/TNR 12, prored 1,5, obostrano, margine 2,0 (lijevo 2,5).",
@@ -28312,7 +28463,16 @@
         12
       ],
       "spacing": 1.5,
-      "requireA4": true
+      "requireA4": true,
+      "requiredSections": [
+        {
+          "key": "predgovor",
+          "label": "predgovor",
+          "terms": [
+            "predgovor"
+          ]
+        }
+      ]
     },
     "facts": [],
     "note": "Citat NUMERICKI MANDIRAN: odjelne Upute 'obavezno citiranje literature prema redoslijedu pojavljivanja, literatura se označava uglatim zagradama' (byte-level verificirano) -> token ieee. Format: Arial/TNR 12, prored 1,5; margine u rasponu 2,5-3,0 pa se ne boduju.",
@@ -28376,7 +28536,16 @@
         12
       ],
       "spacing": 1.5,
-      "requireA4": true
+      "requireA4": true,
+      "requiredSections": [
+        {
+          "key": "predgovor",
+          "label": "predgovor",
+          "terms": [
+            "predgovor"
+          ]
+        }
+      ]
     },
     "facts": [],
     "note": "Citat NUMERICKI MANDIRAN: odjelne Upute 'obavezno citiranje literature prema redoslijedu pojavljivanja, literatura se označava uglatim zagradama' (byte-level verificirano) -> token ieee. Format: Arial/TNR 12, prored 1,5; margine u rasponu 2,5-3,0 pa se ne boduju.",
@@ -29394,7 +29563,13 @@
       "justify": true,
       "requireA4": true,
       "requireToc": true,
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "pageMin": 30,
+      "footnoteSize": [
+        10
+      ],
+      "footnoteSpacing": 1,
+      "checkTitlePageNumberSuppression": true
     },
     "facts": [],
     "note": "Odsjek snimanja ADU: pisani diplomski rad postoji i javno je dostupan u repozitoriju ADU (Dabar), no javno dohvatljiv tehnički pravilnik s propisanom tipografijom za ovaj odsjek nije potvrđen u izradi profila. Poznati primjer unutar ADU (Odsjek montaže, Pravilnik o diplomskim radovima 2018) propisuje Times New Roman 12, prored 1,5 i format A4; taj standard NE pretpostavljamo za ovaj odsjek bez izvora za sam odsjek. Tipografija i citatni stil (upute mentora/kolegija) provjeravaju se savjetodavno. Uzorci su 3 stvarna javna diplomska rada iz repozitorija ADU, A4 preflight.",
@@ -29667,7 +29842,8 @@
       "checkSize": false,
       "checkSpacing": false,
       "checkMargins": false,
-      "checkJustify": false
+      "checkJustify": false,
+      "pageMin": 25
     },
     "facts": [],
     "note": "Odsjek kazališne režije i radiofonije ADU: pisani diplomski rad postoji i javno je dostupan u repozitoriju ADU (Dabar), no javno dohvatljiv tehnički pravilnik s propisanom tipografijom za ovaj odsjek nije potvrđen u izradi profila. Poznati primjer unutar ADU (Odsjek montaže, Pravilnik o diplomskim radovima 2018) propisuje Times New Roman 12, prored 1,5 i format A4; taj standard NE pretpostavljamo za ovaj odsjek bez izvora za sam odsjek. Tipografija i citatni stil (upute mentora/kolegija) provjeravaju se savjetodavno. Uzorci su 3 stvarna javna diplomska rada iz repozitorija ADU, A4 preflight.",
@@ -30022,7 +30198,9 @@
       "checkSize": false,
       "checkSpacing": false,
       "checkMargins": false,
-      "checkJustify": false
+      "checkJustify": false,
+      "pageMin": 10,
+      "pageMax": 17
     },
     "facts": [
       "Pismeni dio (smjer Novi mediji): 18.000 do 30.000 slovnih znakova (do 7.000 riječi, 10 do 17 kartica) (čl. 77).",
@@ -36058,7 +36236,8 @@
       "paperSizes": [
         "A4"
       ],
-      "requireToc": true
+      "requireToc": true,
+      "minReferences": 7
     },
     "facts": [
       "Cijela tehnicka uputa je preporucna (\"preporucuje se sljedece\"), ne imperativna - font nije ni imenovan.",
@@ -36351,7 +36530,35 @@
         "left": 3.5
       },
       "requireA4": true,
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true,
+      "pageMin": 30,
+      "elementCaptionRules": {
+        "labels": {
+          "table": "Tablica",
+          "figure": "Slika"
+        },
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requiredSections": [
+        {
+          "key": "sazetak",
+          "label": "sazetak",
+          "terms": [
+            "sazetak"
+          ]
+        },
+        {
+          "key": "kljucne rijeci",
+          "label": "kljucne rijeci",
+          "terms": [
+            "kljucne rijeci"
+          ]
+        }
+      ]
     },
     "sources": [
       {
@@ -36393,7 +36600,8 @@
       "paperSizes": [
         "A4"
       ],
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true
     },
     "sources": [
       {
@@ -36437,7 +36645,35 @@
         "left": 3.5
       },
       "requireA4": true,
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true,
+      "pageMin": 20,
+      "elementCaptionRules": {
+        "labels": {
+          "table": "Tablica",
+          "figure": "Slika"
+        },
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requiredSections": [
+        {
+          "key": "sazetak",
+          "label": "sazetak",
+          "terms": [
+            "sazetak"
+          ]
+        },
+        {
+          "key": "kljucne rijeci",
+          "label": "kljucne rijeci",
+          "terms": [
+            "kljucne rijeci"
+          ]
+        }
+      ]
     },
     "sources": [
       {
@@ -36630,7 +36866,11 @@
         "A4"
       ],
       "requireToc": true,
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "linesPerPage": {
+        "min": 28,
+        "max": 32
+      }
     },
     "sources": [
       {
@@ -36646,7 +36886,7 @@
       "Aktualni natječaj VEF-a za 2026./2027. godinu utvrđuje 13 programa uključenih u ovaj profil.",
       "Smjernice za oblikovanje završnog specijalističkog rada daju tehničke i strukturne zahtjeve; ruleEntries su zasad samo nacrti i ne boduju se."
     ],
-    "note": "Profil pokriva samo 13 naziva koji se točno pojavljuju u aktualnom službenom natječaju VEF-a za 2026./2027. Pravila iz službenih smjernica evidentirana su u data/profiles/vef/drafts/vef-specijalisticki.json kao draft, bez bodovanja i bez uključivanja u rules, dok ih čovjek ne potvrdi i dok se ne provjeri ponašanje pojedinog checkId-ja. Povijesni programi 791 i 800, program 792 s različitim nazivom te engleski zapisi 2692 do 2708 i 4820 namjerno nisu u ovom profilu."
+    "note": "Profil pokriva samo 13 naziva koji se točno pojavljuju u aktualnom službenom natječaju VEF-a za 2026./2027. Pravila iz službenih smjernica evidentirana su u data/profiles/vef/drafts/vef-specijalisticki.json i boduju se po odluci vlasnika 2026-12-09 (val 1). Povijesni programi 791 i 800, program 792 s različitim nazivom te engleski zapisi 2692 do 2708 i 4820 namjerno nisu u ovom profilu."
   },
   "pmf-biologija-zavrsni": {
     "id": "pmf-biologija-zavrsni",
@@ -36679,7 +36919,10 @@
       "requireA4": true,
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "checkPageNumberStartAtIntro": true,
+      "pageMin": 15,
+      "pageMax": 35
     },
     "sources": [
       "pmf-biol-upute-zavrsni-2024"
@@ -36741,7 +36984,23 @@
         "right": 2.5,
         "bottom": 2.5,
         "left": 2.5
-      }
+      },
+      "requiredSections": [
+        {
+          "key": "sažetak na hrvatskom",
+          "label": "sažetak na hrvatskom",
+          "terms": [
+            "sažetak na hrvatskom"
+          ]
+        },
+        {
+          "key": "sažetak na engleskom",
+          "label": "sažetak na engleskom",
+          "terms": [
+            "sažetak na engleskom"
+          ]
+        }
+      ]
     },
     "facts": [
       "Godišnje upute 2025./26. opisuju završni rad kao pregledni akademski rad i traže da se piše na švedskom jeziku.",
@@ -36749,7 +37008,7 @@
       "Nakon popisa literature prilažu se sažeci na hrvatskom i engleskom, oko 1.000 znakova svaki; sažeci se ne ubrajaju u opseg.",
       "Oblikovanje se u načelu veže uz opća pravila pisanja seminarskih radova; stil citiranja treba odgovarati znanstvenom području i preporučuje se savjetovanje s mentorom."
     ],
-    "note": "Djelomični profil za prijediplomski rad na studiju švedskog jezika i kulture. Najnoviji pronađeni službeni godišnji izvor odnosi se na ak. god. 2025./26.; stranica Katedre još ga povezuje, ali ovo nije dokaz za 2026./27. Oblikovna pravila općih smjernica (2023) ostaju nacrti i neocijenjena jer ih godišnja uputa preuzima samo načelno. Ne postoji aktivno bodovanje.",
+    "note": "Djelomični profil za prijediplomski rad na studiju švedskog jezika i kulture. Najnoviji pronađeni službeni godišnji izvor odnosi se na ak. god. 2025./26.; stranica Katedre još ga povezuje, ali ovo nije dokaz za 2026./27. Oblikovna pravila općih smjernica (2023) boduju se po odluci vlasnika 2026-12-09 (val 1), iako ih godišnja uputa preuzima samo načelno.",
     "sources": [
       "ffzg-skandi-general-writing-2023",
       "ffzg-skandi-final-work-2024-25",
@@ -36796,7 +37055,7 @@
       "requirePageNumbers": true
     },
     "facts": [],
-    "note": "Djelomični profil s nacrtom uputa za doktorske radove. Nacrt nije aktivan niti bodovan; pravila čekaju ljudsku potvrdu.",
+    "note": "Djelomični profil s nacrtom uputa za doktorske radove. Pravila nacrta boduju se po odluci vlasnika 2026-12-09 (val 1).",
     "sources": [
       "medri-doktorski-2026"
     ]
@@ -37376,7 +37635,10 @@
         "A4"
       ],
       "requirePageNumbers": true,
-      "recommendedCitation": "harvard"
+      "recommendedCitation": "harvard",
+      "footnoteSpacing": 1,
+      "pageMin": 15,
+      "pageMax": 20
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 9 od 10 pravila. Ostaje draft: font (razlog u noti pravila). Opseg: upute Edward Bernays Visoke skole za komunikacijski menadzment (rujan 2015., v1.0), preteche Sveucilista Algebra Bernays; vrijede za seminarske radove na svim godinama preddiplomskog i diplomskog studija te skole. Programi su pretpostavka po nazivu skole (komunikacijski menadzment, odnosi s javnoscu) i trebaju ljudsku potvrdu. Odluku vlasnika o seminarskom za Algebru nisam pronasao u data/profiles/no-rules-reasons.json (nema zapisa za algebra ni za seminarski rad), pa je ovaj nacrt izradjen bez nje. Font je dopustenje ('moze biti Times New Roman'), opseg 15-20 stranica je preporuka. Required-sections nije draftan jer su dijelovi rada nabrojani u zasebnim odlomcima.",
@@ -37437,7 +37699,9 @@
       "justify": true,
       "pageMin": 10,
       "pageMax": 20,
-      "recommendedCitation": "custom"
+      "recommendedCitation": "custom",
+      "footnoteSize": 10,
+      "footnoteSpacing": 1
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 9 od 10 pravila. Ostaje draft: citation-style (razlog u noti pravila). Opseg: Odsjek za konzerviranje i restauriranje umjetnina (OKIRU), ne cijela Akademija. Uputa (2012., izmjene 2025.) formate A4, margine 2,5, prored 1,5, TNR 12 navodi kao normativ \"kartice teksta\", tj. uvjet da se stranica broji kao kartica; ne izrice izricito da je rad dužan tako izgledati pa je modalitet directive predlozen mehanicki i trazi rucnu odluku. Opseg 10-20 stranica i obostrano poravnanje imaju kvalifikator \"u pravilu\" (recommendation).",
@@ -37495,7 +37759,11 @@
       },
       "justify": true,
       "requireToc": true,
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "footnoteSize": [
+        10
+      ],
+      "minReferences": 5
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 9 od 9 pravila. Opseg: samo prijediplomski strucni studij Inspekcijskog i kadrovskog menadzmenta u pomorstvu (naslovnica izvora); ne prosiruje se na ostale Arcine studije bez ljudske potvrde. Datum dokumenta: na naslovnici stoji 'Split, 2024.', tocan dan nepoznat (zato je documentDate samo godina). Opseg rada odredjuje predmetni nastavnik (nije draftan). Kriterij 'najmanje 5' izvora izreceni je u tablici ocjenjivanja, ne kao propis pa je modalitet directive uz ljudsku provjeru.",
@@ -37555,7 +37823,8 @@
       "pageMin": 10,
       "pageMax": 20,
       "recommendedCitation": "harvard",
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "footnoteSize": 10
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 9 od 10 pravila. Ostaje draft: required-sections (razlog u noti pravila). Isti dokument \"Upute za pisanje studentskih radova\" (EFOS, 2023) kao efos-zavrsni, poglavlje o seminarskom radu. Obujam je preporuka; harvardski stil je preporuka; velicina bilježaka \"uobicajeno\".",
@@ -37640,7 +37909,12 @@
   "fer-seminarski": {
     "id": "fer-seminarski",
     "unitId": "fer",
-    "programs": [],
+    "programs": [
+      "Elektrotehnika i informacijska tehnologija",
+      "Računarstvo",
+      "Diplomski studiji Fakulteta elektrotehnike i racunarstva",
+      "Prijediplomski studiji Fakulteta elektrotehnike i racunarstva (zavrsni rad)"
+    ],
     "workTypes": [
       "seminar"
     ],
@@ -37731,7 +38005,38 @@
       },
       "justify": true,
       "requireToc": true,
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true,
+      "pageMin": 10,
+      "pageMax": 15,
+      "requiredSections": [
+        {
+          "key": "intro",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "references",
+          "label": "Literatura",
+          "terms": [
+            "Literatura",
+            "Popis literature"
+          ]
+        }
+      ],
+      "headingRules": {
+        "maxLevel": 3
+      },
+      "elementCaptionRules": {
+        "labels": {
+          "table": "Tablica",
+          "chart": "Grafikon",
+          "figure": "Slika"
+        },
+        "sourceRequired": true
+      }
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 14 od 14 pravila. Izvor je sluzbeni Naputak o izradi seminarskog rada fakulteta (2016.), noviji od uputa iz 2014. s drugim fontom.",
@@ -37839,7 +38144,10 @@
         "bottom": 2,
         "left": 3
       },
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "footnoteSize": [
+        10
+      ]
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Izvor je vec snimljen (ffri-germanistika-leitfaden-2018, Leitfaden 5. verzija, studeni 2018., samo njemacki). Odjeljak 3.7 \"Formale Gestaltung von Seminar-, Bachelor- und Master-Arbeiten\" izricito vrijedi za seminarske radove (\"gelten verbindlich\"); u ostatku dokumenta se od str. 5 samoproglasava obvezujucim. Opseg (3.1) ovisi o godini studija (1. god. 5-10, 2. god. 10-15, 3.-5. god. 15-20 stranica) pa nije draftan kao jedinstven page-count. Opseg: odsjek germanistike, ne cijeli FFRI. Bez sourcePage, ceka covjeka.",
@@ -38041,7 +38349,8 @@
           ]
         }
       ],
-      "requireToc": true
+      "requireToc": true,
+      "footnoteSize": 10
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Opseg: Katedra za anticku provincijalnu i ranokrscansku arheologiju (diplomski studij arheologije; \"Seminarski rad studenti pišu na diplomskome studiju arheologije\"). Isti izvor vec drzi profil ffzg-arheologija-graduate (magistarski rad); ovaj profil dodaje seminarski opseg (preporuceno 20-40 stranica). Ne prenositi na druge katedre odsjeka bez provjere.",
@@ -38144,7 +38453,9 @@
       "pageMin": 15,
       "pageMax": 20,
       "recommendedCitation": "chicago-notes",
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "footnoteSize": 10,
+      "footnoteSpacing": 1
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 10 od 10 pravila. Opseg: Odjel za povijest FHS-a, seminarski rad iz podrucja stare i moderne povijesti (dokument iz 2013.). Novije fakultetske upute FHS-a (2021.-2026.) odnose se na zavrsni i diplomski rad, ne na seminarski, pa ne nadjacavaju ovaj izvor. Margine imaju kvalifikator \"uglavnom\" u citatu; opseg 15-20 stranica odnosi se samo na pisani tekst (bez sadrzaja, priloga i literature). Dokument jednom spominje diplomski rad (kopirani predlozak).",
@@ -38201,7 +38512,37 @@
       },
       "justify": true,
       "requireToc": true,
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "footnoteSize": 10,
+      "footnoteSpacing": 1,
+      "pageMin": 12,
+      "pageMax": 15,
+      "minReferences": 3,
+      "requiredSections": [
+        {
+          "key": "intro",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "conclusion",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak",
+            "Zakljucak"
+          ]
+        },
+        {
+          "key": "references",
+          "label": "Popis literature",
+          "terms": [
+            "Popis literature",
+            "Literatura"
+          ]
+        }
+      ]
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 14 od 14 pravila. Izvor je fakultetska uputa (Fakultet za odgojne i obrazovne znanosti), odjeljak o seminarskom radu.",
@@ -38311,7 +38652,9 @@
         "A4"
       ],
       "requireToc": true,
-      "recommendedCitation": "harvard"
+      "recommendedCitation": "harvard",
+      "pageMin": 8,
+      "pageMax": 12
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Pravilnik o seminarskom radu vrijedi za studije Fakulteta (cl. 1). Opseg 8-12 stranica od Uvoda do Zakljucka 'bi trebao' biti, dakle preporuka. Margine 25 mm = 2,5 cm. Fakultetski pravilnik o zavrsnom i diplomskom radu je drugi dokument (vec u registru).",
@@ -38357,7 +38700,8 @@
       "size": [
         12
       ],
-      "spacing": 1.5
+      "spacing": 1.5,
+      "pageTarget": 15
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 4 od 5 pravila. Ostaje draft: citation-style (razlog u noti pravila). Pravilnik o seminarskom radu (cl. 1: strucni i sveucilisni studiji Sveucilista; cl. 5: izgled vrijedi za sve vrste seminarskih radova). Opseg 15 stranica je izricito preporuka (modalitet recommendation, vrijednost kao target). Citiranje je prijedlog po uzoru na Harvard uz dopustenje drugog standardnog stila (APA), zato je citation-style recommendation i ne boduje se. Required-sections (Sastojci: naslovnica, sadrzaj, uvod, razrada teme, zakljucak, literatura, popis tablica, slika i grafikona) nije draftan jer su stavke nabrojane kao natuknice s oznakama koje razbijaju doslovan citat.",
@@ -38634,7 +38978,10 @@
       },
       "justify": true,
       "requireToc": true,
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "footnoteSize": [
+        10
+      ]
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Opseg: preddiplomski strucni studij Racunovodstvo i financije (naslovnica izvora). Proturjecje rijeseno po odluci vlasnika (najnoviji vrijedi): inacica 2017-11 nadmasuje 2014 (desna margina 2 cm) i ima desnu marginu 2,5 cm. Opseg rada (broj stranica) odredjuje predmetni nastavnik, pa page-count nije draftan. Required-sections nije draftan (dijelovi nabrojani u zasebnim odlomcima). Ostala pravila (fusnote 10, margine) citirana iz iste inacice.",
@@ -38689,7 +39036,10 @@
       },
       "justify": true,
       "requireToc": true,
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "footnoteSize": [
+        10
+      ]
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Opseg: izvor 2017-09 na naslovnici navodi i specijalisticki diplomski strucni studij Korporativne financije; vrijednosti formatiranja identicne inacici 2017-11 za preddiplomski. Opseg rada odredjuje predmetni nastavnik, page-count nije draftan.",
@@ -38746,7 +39096,8 @@
         "left": 2.5
       },
       "recommendedCitation": "harvard",
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "footnoteSize": 10
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Opseg: SAMO Odsjek za kulturu, medije i menadzment (dokument \"Upute za pisanje studentskih radova (seminarski, zavrsni i diplomski radovi) na Odsjeku za kulturu, medije i menadzment\", objavljen 2019-10-27 na stranici Akademije). Ne vrijedi automatski za druge odsjeke AUK. Isti dokument vrijedi za zavrsni i diplomski.",
@@ -38911,7 +39262,9 @@
         12
       ],
       "spacing": 1.5,
-      "justify": true
+      "justify": true,
+      "pageMin": 15,
+      "pageMax": 20
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 5 od 5 pravila. Dokument je iz 2012. i ne nosi izricit opseg po odjelu (primjeri naslovnice navode Poslovni odjel), pa je opseg ljudska potvrda. Font, velicina, prored i poravnanje su PREPORUKA (modalitet recommendation, ne autoFixable). Margine nisu propisane u dokumentu. Ne proturjeci Pravilniku o zavrsnom radu 2025 (taj ne spominje seminarski rad).",
@@ -38960,7 +39313,9 @@
         "A4"
       ],
       "requirePageNumbers": true,
-      "recommendedCitation": "vancouver"
+      "recommendedCitation": "vancouver",
+      "wordMin": 2000,
+      "wordMax": 3500
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Opseg: samo Studij sestrinstva (prijediplomski), naslovnica izvora. Margine: izvor navodi samo gornju, donju i desnu (25 mm); lijeva je u Word predlosku, pa margins nije draftan. Doc (Word 97-2003) snimka: tekst provjeren konverzijom u PDF (privremeno, nije u commitu). Opseg je u rijecima (2000 do 3500) kao preporuka.",
@@ -39012,7 +39367,9 @@
         "A4"
       ],
       "requirePageNumbers": true,
-      "recommendedCitation": "vancouver"
+      "recommendedCitation": "vancouver",
+      "wordMin": 2000,
+      "wordMax": 3500
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Opseg: samo Studij sestrinstva (diplomski), naslovnica izvora. Margine: izvor navodi samo gornju, donju i desnu (25 mm); lijeva je u Word predlosku, pa margins nije draftan. Doc (Word 97-2003) snimka: tekst provjeren konverzijom u PDF (privremeno, nije u commitu). Opseg je u rijecima (2000 do 3500) kao preporuka.",
@@ -39056,7 +39413,9 @@
         12
       ],
       "spacing": 1.5,
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "pageMin": 5,
+      "pageMax": 10
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 4 od 4 pravila. Izvor vuka-lovstvo-upute-2022 vec je u registru (zavrsni profil vuka-lovstvo-zavrsni); ovdje se cita ODJELJAK 'Seminarski rad' istog dokumenta. Opseg: samo Odjel lovstva i zastite prirode. Font je 'Arial ili Times New Roman' (izbor), pa font nije draftan. Opseg 5-10 stranica je 'uobicajeni' (preporuka). Poslovni odjel istog veleucilista ima vlastite upute (vuka-poslovni-upute) vec pokrivene profilom vuka-poslovni-opci-akademski-rad (workTypes seminar), pa za njega novi profil nije izradjen.",
@@ -39109,7 +39468,13 @@
       "paperSizes": [
         "A4"
       ],
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "footnoteSpacing": 1,
+      "footnoteSize": [
+        10
+      ],
+      "pageMin": 10,
+      "pageMax": 20
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 10 od 10 pravila. Opseg: 'Osnovni parametri za pisanje seminarskog rada' (t. 2.1) za stručni prijediplomski i stručni diplomski studij. Proturjecje s inacicom 2022/23 nema u vrijednostima, vrijedi 2025 (novija). Citiranje (autor-godina:stranica, APA za nepokrivene primjere) nije draftano kao citation-style. Required-sections nije draftan (struktura je numerirani popis).",
@@ -39165,7 +39530,10 @@
         "left": 2.54
       },
       "justify": true,
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "footnoteSize": 10,
+      "footnoteSpacing": 1,
+      "checkPageNumberStartAtIntro": true
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 9 od 9 pravila. Upute Odjela za francuske i frankofonske studije za seminarski rad (tehnicke upute, str. 5 PDF-a, izricito preporuka). Citiranje: bilo koji dosljedan sustav (izostavljeno); opseg u karticama, ne u stranicama (izostavljeno).",
@@ -39205,7 +39573,8 @@
     "rules": {
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "pageMin": 20
     },
     "facts": [],
     "note": "Opseg: samo studij Ekoinženjerstvo. Dokument je star (naslovnica 2005., PDF 2009.) i propisuje samo A4 i najmanji opseg; \"poželjno\" najviše 50 stranica nije uzeto. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
@@ -39257,7 +39626,9 @@
         "A4"
       ],
       "requirePageNumbers": true,
-      "recommendedCitation": "apa7"
+      "recommendedCitation": "apa7",
+      "pageMin": 70,
+      "pageMax": 90
     },
     "facts": [],
     "note": "Opseg: specijalistički radovi Centra za poslijediplomske studije EFST-a. Tehničko uređenje (poglavlje 4) fakultet izrijekom propisuje za sve pisane studentske radove; opseg 70 do 90 stranica je preporučeni obujam. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
@@ -39304,7 +39675,8 @@
         "A4"
       ],
       "requirePageNumbers": true,
-      "recommendedCitation": "apa7"
+      "recommendedCitation": "apa7",
+      "pageMax": 150
     },
     "facts": [],
     "note": "Opseg: studij Vođenje i upravljanje odgojno-obrazovnim ustanovama. Upute 2026. zamjenjuju 2023. (isti odjeljak o tehničkoj obradi). Unutarnje proturječje u izvoru: \"u pravilu sto do sto pedeset stranica\" i \"broj stranica nije zadan, okvirno do 150\"; u nacrt je uzeta samo gornja okvirna granica. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
@@ -39632,7 +40004,9 @@
       "justify": true,
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "pageMin": 40,
+      "pageMax": 50
     },
     "facts": [],
     "note": "Opseg: odsjeci za elektrotehniku, strojarstvo i informacijske tehnologije. Izrijekom za specijalističke diplomske stručne studije stoji samo opseg 40 do 50 stranica; ostale postavke vrijede za završni rad na stručnim studijima općenito (izvor ih ne razlikuje po razini). Font je \"Times New Roman ili neki sličan\" i margine su zrcalne (25/30/30/25 mm), pa nisu u nacrtu. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
@@ -39665,7 +40039,10 @@
     "profileLabel": "UAOS · Odnosi s javnošću i komunikologija · završni specijalistički rad",
     "verifiedAt": "2026-12-09",
     "documentDate": "Elaborat, rujan 2022.",
-    "rules": {},
+    "rules": {
+      "pageMin": 30,
+      "pageMax": 60
+    },
     "facts": [],
     "note": "Opseg: samo taj studij; izvor propisuje samo opseg pisanog dijela. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
     "sources": [
@@ -39704,7 +40081,30 @@
       "spacing": 1.5,
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "pageMin": 60,
+      "footnoteSize": [
+        10
+      ],
+      "headingRules": {
+        "levels": {
+          "1": {
+            "size": 16,
+            "bold": true,
+            "uppercase": true
+          },
+          "2": {
+            "size": 14,
+            "bold": true,
+            "uppercase": false
+          },
+          "3": {
+            "size": 12,
+            "bold": true,
+            "uppercase": false
+          }
+        }
+      }
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (9). Izvor 'Upute za pisanje seminarskih i zavrsnih radova, Poslovni odjel' izrijekom imenuje specijalisticki diplomski strucni studij Poslovno upravljanje (opseg 60 do 80 stranica kao PREPORUKA, naslovna stranica zavrsnog rada specijalistickog studija). Opseg: samo Poslovni odjel; Strojarski odjel i Odjel sigurnosti i zastite u svojim uputama govore samo o 'diplomskom' studiju pa ih ovaj profil ne pokriva (T76).",
@@ -39865,7 +40265,8 @@
         "bottom": 3,
         "left": 3
       },
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true
     },
     "facts": [],
     "note": "Iz sveucilisnih Uputa za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024). Fakultet nije provjeren za vlastitu strozu uputu; pravilnici RITEH, PFRI i fizike izrijekom delegiraju oblik disertacije na te Upute. Font je preporuka (\"preporucuje se ... ili sl.\"), ostale postavke stranice su propisane. A4 nije naveden pa nema paper-size pravila. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -39914,7 +40315,8 @@
         "bottom": 3,
         "left": 3
       },
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true
     },
     "facts": [],
     "note": "Iz sveucilisnih Uputa za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024). Fakultet nije provjeren za vlastitu strozu uputu; pravilnici RITEH, PFRI i fizike izrijekom delegiraju oblik disertacije na te Upute. Font je preporuka (\"preporucuje se ... ili sl.\"), ostale postavke stranice su propisane. A4 nije naveden pa nema paper-size pravila. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -40216,7 +40618,8 @@
         "bottom": 3,
         "left": 3
       },
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true
     },
     "facts": [],
     "note": "Iz sveucilisnih Uputa za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024). Fakultet nije provjeren za vlastitu strozu uputu; pravilnici RITEH, PFRI i fizike izrijekom delegiraju oblik disertacije na te Upute. Font je preporuka (\"preporucuje se ... ili sl.\"), ostale postavke stranice su propisane. A4 nije naveden pa nema paper-size pravila. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -40280,7 +40683,8 @@
       "paperSizes": [
         "A4"
       ],
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true
     },
     "facts": [],
     "note": "Fakultetske Upute za predaju doktorskoga rada izrijekom delegiraju oblikovanje na DR.SC.-08; vrijednosti dolaze iz najnovije verzije DR.08 (2025-02-06). Odsjecke upute za doktorande (DSS sociologija 2025: Times New Roman 12, prored 1,5) odnose se na seminarske radove, ne na disertaciju, i nisu izvor. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -40372,7 +40776,8 @@
         "bottom": 3,
         "left": 3
       },
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true
     },
     "facts": [],
     "note": "Iz sveucilisnih Uputa za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024). Fakultet nije provjeren za vlastitu strozu uputu; pravilnici RITEH, PFRI i fizike izrijekom delegiraju oblik disertacije na te Upute. Font je preporuka (\"preporucuje se ... ili sl.\"), ostale postavke stranice su propisane. A4 nije naveden pa nema paper-size pravila. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -40422,7 +40827,8 @@
         "bottom": 3,
         "left": 3
       },
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true
     },
     "facts": [],
     "note": "Iz sveucilisnih Uputa za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024). Fakultet nije provjeren za vlastitu strozu uputu; pravilnici RITEH, PFRI i fizike izrijekom delegiraju oblik disertacije na te Upute. Font je preporuka (\"preporucuje se ... ili sl.\"), ostale postavke stranice su propisane. A4 nije naveden pa nema paper-size pravila. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -40531,7 +40937,8 @@
       "paperSizes": [
         "A4"
       ],
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true
     },
     "facts": [],
     "note": "Fakultetski Pravilnik o doktorskom studiju (www25.fpz.hr, 2026-04) nije dohvatljiv (HTTP 403 za automatizirani pristup), pa nije snimljen. Profil se oslanja na sveucilisni Pravilnik (cl. 15. st. 3.) i obrazac DR.08. Treba rucno provjeriti ima li FPZ vlastite strozje upute. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -40581,7 +40988,8 @@
         "bottom": 3,
         "left": 3
       },
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true
     },
     "facts": [],
     "note": "Iz sveucilisnih Uputa za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024). Fakultet nije provjeren za vlastitu strozu uputu; pravilnici RITEH, PFRI i fizike izrijekom delegiraju oblik disertacije na te Upute. Font je preporuka (\"preporucuje se ... ili sl.\"), ostale postavke stranice su propisane. A4 nije naveden pa nema paper-size pravila. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -40630,7 +41038,8 @@
         "bottom": 3,
         "left": 3
       },
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true
     },
     "facts": [],
     "note": "Iz sveucilisnih Uputa za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024). Fakultet nije provjeren za vlastitu strozu uputu; pravilnici RITEH, PFRI i fizike izrijekom delegiraju oblik disertacije na te Upute. Font je preporuka (\"preporucuje se ... ili sl.\"), ostale postavke stranice su propisane. A4 nije naveden pa nema paper-size pravila. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -40776,7 +41185,52 @@
         "bottom": 2.5,
         "left": 3
       },
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true,
+      "requiredSections": [
+        {
+          "key": "uvod",
+          "label": "uvod",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "opći dio",
+          "label": "opći dio",
+          "terms": [
+            "opći dio"
+          ]
+        },
+        {
+          "key": "metodika",
+          "label": "metodika",
+          "terms": [
+            "metodika"
+          ]
+        },
+        {
+          "key": "rezultati i rasprava",
+          "label": "rezultati i rasprava",
+          "terms": [
+            "rezultati i rasprava"
+          ]
+        },
+        {
+          "key": "zaključak",
+          "label": "zaključak",
+          "terms": [
+            "zaključak"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "literatura",
+          "terms": [
+            "literatura"
+          ]
+        }
+      ]
     },
     "facts": [],
     "note": "Fakultetske upute za doktorski rad objavljene na stranici doktorskog studija KTF (Upute za pisanje doktorskog rada). Pravilnik o doktorskom studiju (studeni 2023.) izrijekom upucuje na \"javno objavljene upute Fakulteta o formalnom oblikovanju doktorskog rada\". Datum je iz metapodataka docx datoteke (20.12.2023.), dokument sam datum ne navodi. Naslovnica ima sve margine 3,0 cm (izuzeto). Nacrt: bodovanje nije odobreno.",
@@ -40885,7 +41339,8 @@
         "bottom": 3,
         "left": 3
       },
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true
     },
     "facts": [],
     "note": "Iz sveucilisnih Uputa za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024). Fakultet nije provjeren za vlastitu strozu uputu; pravilnici RITEH, PFRI i fizike izrijekom delegiraju oblik disertacije na te Upute. Font je preporuka (\"preporucuje se ... ili sl.\"), ostale postavke stranice su propisane. A4 nije naveden pa nema paper-size pravila. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -40943,7 +41398,8 @@
       "paperSizes": [
         "A4"
       ],
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true
     },
     "facts": [],
     "note": "Opseg: sveucilisni DR.08 za sve PMF doktorske studije. Odsjeci imaju vlastite dokumente (Biologija: Naputak za pisanje doktorskog rada, srpanj 2016, chem.pmf.hr, HTTP 403; Kemija: predlozak naslovnice docx; Geologija: postupak prijave), koji nisu snimljeni; treba rucno provjeriti jesu li strozi od DR.08 pa ih dodati kao pmf-<odsjek>-doktorski. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -41046,7 +41502,8 @@
         "bottom": 3,
         "left": 3
       },
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true
     },
     "facts": [],
     "note": "Iz sveucilisnih Uputa za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024). Fakultet nije provjeren za vlastitu strozu uputu; pravilnici RITEH, PFRI i fizike izrijekom delegiraju oblik disertacije na te Upute. Font je preporuka (\"preporucuje se ... ili sl.\"), ostale postavke stranice su propisane. A4 nije naveden pa nema paper-size pravila. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -41098,7 +41555,8 @@
       "paperSizes": [
         "A4"
       ],
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true
     },
     "facts": [],
     "note": "Fakultetske Upute za izradu doktorskoga rada (2025.) delegiraju graficki izgled na DR.08; sadrzaj i obvezne cjeline iz njih, format iz DR.08. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -41153,7 +41611,8 @@
         "bottom": 3,
         "left": 3
       },
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true
     },
     "facts": [],
     "note": "Iz sveucilisnih Uputa za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024). Fakultet nije provjeren za vlastitu strozu uputu; pravilnici RITEH, PFRI i fizike izrijekom delegiraju oblik disertacije na te Upute. Font je preporuka (\"preporucuje se ... ili sl.\"), ostale postavke stranice su propisane. A4 nije naveden pa nema paper-size pravila. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -41205,7 +41664,8 @@
       "paperSizes": [
         "A4"
       ],
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true
     },
     "facts": [],
     "note": "Fakultetski pravilnik (2016) delegira na DR.SC.-08 (privitak je stara verzija); mjerodavna je DR.08 iz 2025. Stranica nastavnika ~pilan (Arial, lijeva margina 3 cm) je mentor-or-course, zastarjela, nije snimljena. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",

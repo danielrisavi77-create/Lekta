@@ -1,7 +1,9 @@
 {
   "faculty": "ftrr",
   "institution": "unios",
-  "catalogPrograms": [],
+  "catalogPrograms": [
+    "Studiji Fakulteta turizma i ruralnog razvoja u Požegi (seminarski rad)"
+  ],
   "sources": [
     {
       "id": "ftrr-pravilnik-seminarski-2022",
@@ -49,7 +51,9 @@
           "A4"
         ],
         "requireToc": true,
-        "recommendedCitation": "harvard"
+        "recommendedCitation": "harvard",
+        "pageMin": 8,
+        "pageMax": 12
       },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Pravilnik o seminarskom radu vrijedi za studije Fakulteta (cl. 1). Opseg 8-12 stranica od Uvoda do Zakljucka 'bi trebao' biti, dakle preporuka. Margine 25 mm = 2,5 cm. Fakultetski pravilnik o zavrsnom i diplomskom radu je drugi dokument (vec u registru).",

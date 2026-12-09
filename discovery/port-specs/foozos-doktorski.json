@@ -1,7 +1,9 @@
 {
   "faculty": "foozos",
-  "unit": null,
-  "catalogPrograms": [],
+  "institution": "unios",
+  "catalogPrograms": [
+    "Poslijediplomski doktorski studij Obrazovne znanosti i perspektive obrazovanja"
+  ],
   "sources": [
     {
       "id": "foozos-upute-doktorski-2026",

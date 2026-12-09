@@ -1,7 +1,11 @@
 {
   "faculty": "ffos",
-  "unit": null,
-  "catalogPrograms": [],
+  "institution": "unios",
+  "catalogPrograms": [
+    "Poslijediplomski sveucilisni studij Jezikoslovlje",
+    "Poslijediplomski sveucilisni studij Knjizevnost i kulturni identitet",
+    "Poslijediplomski sveucilisni studij Pedagogija i kultura suvremene skole"
+  ],
   "sources": [
     {
       "id": "ffos-jezikoslovlje-upute-doktorski-2021",

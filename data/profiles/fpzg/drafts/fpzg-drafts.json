@@ -2788,7 +2788,7 @@
         "confirmedVia": "ai-1pass-batch",
         "lastVerified": "2026-07-02",
         "verifiedHash": "a38f06f9e72255ade0010197674965fae0715f1f476044ba29a53886151f069c",
-        "autoFixable": true,
+        "autoFixable": false,
         "fixerId": "font-fixer",
         "scored": false,
         "note": "odluka vlasnika 2026-12-09: novi DR.08, TNR samo primjer. Unos citira stariju kopiju DR.SC.-08 (a38f06...) koju zamjenjuje DR.08 25-02-06 (odluka 1); vise ne boduje."

@@ -35,7 +35,8 @@
       "rules": {
         "paperSizes": [
           "A4"
-        ]
+        ],
+        "pageMin": 20
       },
       "facts": [],
       "note": "Opseg: samo studij Ekoinženjerstvo. Dokument je star (naslovnica 2005., PDF 2009.) i propisuje samo A4 i najmanji opseg; \"poželjno\" najviše 50 stranica nije uzeto. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",

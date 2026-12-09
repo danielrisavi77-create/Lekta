@@ -1,7 +1,9 @@
 {
   "faculty": "fetpu",
   "institution": "unipu",
-  "catalogPrograms": [],
+  "catalogPrograms": [
+    "Studiji FET Pula (seminarski rad)"
+  ],
   "sources": [
     {
       "id": "fet-naputak-seminarski-2016",
@@ -47,7 +49,38 @@
         },
         "justify": true,
         "requireToc": true,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "checkPageNumberStartAtIntro": true,
+        "pageMin": 10,
+        "pageMax": 15,
+        "requiredSections": [
+          {
+            "key": "intro",
+            "label": "Uvod",
+            "terms": [
+              "Uvod"
+            ]
+          },
+          {
+            "key": "references",
+            "label": "Literatura",
+            "terms": [
+              "Literatura",
+              "Popis literature"
+            ]
+          }
+        ],
+        "headingRules": {
+          "maxLevel": 3
+        },
+        "elementCaptionRules": {
+          "labels": {
+            "table": "Tablica",
+            "chart": "Grafikon",
+            "figure": "Slika"
+          },
+          "sourceRequired": true
+        }
       },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 14 od 14 pravila. Izvor je sluzbeni Naputak o izradi seminarskog rada fakulteta (2016.), noviji od uputa iz 2014. s drugim fontom.",

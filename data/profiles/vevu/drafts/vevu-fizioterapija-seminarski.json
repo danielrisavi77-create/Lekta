@@ -19,7 +19,7 @@
       "quote": "Font rada je Times New Roman.",
       "status": "draft",
       "scored": false,
-      "autoFixable": true,
+      "autoFixable": false,
       "fixerId": "font-fixer",
       "reviewedBy": null,
       "note": "Ostaje draft: izvor je razina kolegija (authority mentor-or-course), a odlukom vlasnika 2026-12-09 boduju se samo program-page i general izvori."
@@ -45,7 +45,7 @@
       "quote": "Margine 25 mm.",
       "status": "draft",
       "scored": false,
-      "autoFixable": true,
+      "autoFixable": false,
       "fixerId": "margins-fixer",
       "reviewedBy": null,
       "note": "Ostaje draft: izvor je razina kolegija (authority mentor-or-course), a odlukom vlasnika 2026-12-09 boduju se samo program-page i general izvori."
@@ -68,7 +68,7 @@
       "quote": "Tekst se piše veličinom slova 12, prored 1,5.",
       "status": "draft",
       "scored": false,
-      "autoFixable": true,
+      "autoFixable": false,
       "fixerId": "font-fixer",
       "reviewedBy": null,
       "note": "Ostaje draft: izvor je razina kolegija (authority mentor-or-course), a odlukom vlasnika 2026-12-09 boduju se samo program-page i general izvori."
@@ -89,7 +89,7 @@
       "quote": "Tekst se piše veličinom slova 12, prored 1,5.",
       "status": "draft",
       "scored": false,
-      "autoFixable": true,
+      "autoFixable": false,
       "fixerId": "line-spacing-fixer",
       "reviewedBy": null,
       "note": "Ostaje draft: izvor je razina kolegija (authority mentor-or-course), a odlukom vlasnika 2026-12-09 boduju se samo program-page i general izvori."

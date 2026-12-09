@@ -1,7 +1,9 @@
 {
   "faculty": "unin",
-  "unit": null,
-  "catalogPrograms": [],
+  "institution": "unin",
+  "catalogPrograms": [
+    "Poslijediplomski sveucilisni doktorski studij Mediji i komunikacija"
+  ],
   "sources": [
     {
       "id": "unin-upute-doktorski-obrazac12",

@@ -86,7 +86,8 @@
         "paperSizes": [
           "A4"
         ],
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "checkPageNumberStartAtIntro": true
       },
       "facts": [],
       "note": "Fakultetski pravilnik (2016) delegira na DR.SC.-08 (privitak je stara verzija); mjerodavna je DR.08 iz 2025. Stranica nastavnika ~pilan (Arial, lijeva margina 3 cm) je mentor-or-course, zastarjela, nije snimljena. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",

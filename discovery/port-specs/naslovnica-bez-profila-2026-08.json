@@ -73,7 +73,7 @@
       "profileLabel": "Ekonomski fakultet u Zagrebu, seminarski rad",
       "verifiedAt": "2026-08-01",
       "documentDate": null,
-      "rules": { "size": [12], "spacing": 1.5, "margins": { "top": 2.5, "right": 2.5, "bottom": 2.5, "left": 2.5 }, "paperSizes": ["A4"], "requireToc": true },
+      "rules": { "size": [12], "spacing": 1.5, "margins": { "top": 2.5, "right": 2.5, "bottom": 2.5, "left": 2.5 }, "paperSizes": ["A4"], "requireToc": true, "minReferences": 7 },
       "facts": [
         "Cijela tehnicka uputa je preporucna (\"preporucuje se sljedece\"), ne imperativna - font nije ni imenovan.",
         "Preporucljiv opseg seminarskoga rada je 10-15 stranica (savjet, ne bodovano).",

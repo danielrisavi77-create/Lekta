@@ -1,7 +1,10 @@
 {
   "faculty": "vkjs",
   "institution": "vkjs",
-  "catalogPrograms": [],
+  "catalogPrograms": [
+    "Prijediplomski strucni studij VKJS (seminarski rad)",
+    "Specijalisticki diplomski strucni studij VKJS (seminarski rad)"
+  ],
   "sources": [
     {
       "id": "vkjs-pravilnik-zavrsni-radovi-2019",

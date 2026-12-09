@@ -8996,7 +8996,12 @@
   {
     "id": "fer-seminarski",
     "unitId": "fer",
-    "programs": [],
+    "programs": [
+      "Elektrotehnika i informacijska tehnologija",
+      "Računarstvo",
+      "Diplomski studiji Fakulteta elektrotehnike i racunarstva",
+      "Prijediplomski studiji Fakulteta elektrotehnike i racunarstva (zavrsni rad)"
+    ],
     "workTypes": [
       "seminar"
     ],

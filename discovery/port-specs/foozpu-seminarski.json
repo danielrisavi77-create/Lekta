@@ -1,7 +1,9 @@
 {
   "faculty": "foozpu",
   "institution": "unipu",
-  "catalogPrograms": [],
+  "catalogPrograms": [
+    "Studiji FOOZ Pula (seminarski rad)"
+  ],
   "sources": [
     {
       "id": "fooz-upute-seminarski-2023",
@@ -47,7 +49,37 @@
         },
         "justify": true,
         "requireToc": true,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "footnoteSize": 10,
+        "footnoteSpacing": 1,
+        "pageMin": 12,
+        "pageMax": 15,
+        "minReferences": 3,
+        "requiredSections": [
+          {
+            "key": "intro",
+            "label": "Uvod",
+            "terms": [
+              "Uvod"
+            ]
+          },
+          {
+            "key": "conclusion",
+            "label": "Zaključak",
+            "terms": [
+              "Zaključak",
+              "Zakljucak"
+            ]
+          },
+          {
+            "key": "references",
+            "label": "Popis literature",
+            "terms": [
+              "Popis literature",
+              "Literatura"
+            ]
+          }
+        ]
       },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 14 od 14 pravila. Izvor je fakultetska uputa (Fakultet za odgojne i obrazovne znanosti), odjeljak o seminarskom radu.",

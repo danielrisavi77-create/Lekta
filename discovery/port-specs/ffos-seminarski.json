@@ -1,7 +1,9 @@
 {
   "faculty": "ffos",
   "institution": "unios",
-  "catalogPrograms": [],
+  "catalogPrograms": [
+    "Odsjek za informacijske znanosti (Informatologija), seminarski radovi"
+  ],
   "sources": [],
   "profiles": [
     {

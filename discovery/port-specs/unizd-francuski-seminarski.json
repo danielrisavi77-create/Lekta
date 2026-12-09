@@ -1,7 +1,12 @@
 {
   "faculty": "unizd-francuski-seminarski",
   "institution": "unizd",
-  "catalogPrograms": [],
+  "unit": {
+    "id": "unizd"
+  },
+  "catalogPrograms": [
+    "Odjel za francuske i frankofonske studije (seminarski rad, Zadar)"
+  ],
   "sources": [],
   "profiles": [
     {
@@ -32,7 +37,10 @@
           "left": 2.54
         },
         "justify": true,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "footnoteSize": 10,
+        "footnoteSpacing": 1,
+        "checkPageNumberStartAtIntro": true
       },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 9 od 9 pravila. Upute Odjela za francuske i frankofonske studije za seminarski rad (tehnicke upute, str. 5 PDF-a, izricito preporuka). Citiranje: bilo koji dosljedan sustav (izostavljeno); opseg u karticama, ne u stranicama (izostavljeno).",

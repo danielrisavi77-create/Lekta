@@ -1,7 +1,9 @@
 {
   "faculty": "vuka",
   "institution": "vuka",
-  "catalogPrograms": [],
+  "catalogPrograms": [
+    "Studij lovstva i zaštite prirode (seminarski rad)"
+  ],
   "sources": [],
   "profiles": [
     {
@@ -22,7 +24,9 @@
           12
         ],
         "spacing": 1.5,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "pageMin": 5,
+        "pageMax": 10
       },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 4 od 4 pravila. Izvor vuka-lovstvo-upute-2022 vec je u registru (zavrsni profil vuka-lovstvo-zavrsni); ovdje se cita ODJELJAK 'Seminarski rad' istog dokumenta. Opseg: samo Odjel lovstva i zastite prirode. Font je 'Arial ili Times New Roman' (izbor), pa font nije draftan. Opseg 5-10 stranica je 'uobicajeni' (preporuka). Poslovni odjel istog veleucilista ima vlastite upute (vuka-poslovni-upute) vec pokrivene profilom vuka-poslovni-opci-akademski-rad (workTypes seminar), pa za njega novi profil nije izradjen.",

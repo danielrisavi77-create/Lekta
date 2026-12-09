@@ -110,7 +110,8 @@
         "paperSizes": [
           "A4"
         ],
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "checkPageNumberStartAtIntro": true
       },
       "facts": [],
       "note": "Fakultetske Upute za predaju doktorskoga rada izrijekom delegiraju oblikovanje na DR.SC.-08; vrijednosti dolaze iz najnovije verzije DR.08 (2025-02-06). Odsjecke upute za doktorande (DSS sociologija 2025: Times New Roman 12, prored 1,5) odnose se na seminarske radove, ne na disertaciju, i nisu izvor. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",

@@ -6889,8 +6889,8 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 2,
-        "scoredTotal": 4,
+        "scoredMachineCheckable": 1,
+        "scoredTotal": 2,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
@@ -6922,8 +6922,8 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 2,
-        "scoredTotal": 4,
+        "scoredMachineCheckable": 1,
+        "scoredTotal": 2,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,

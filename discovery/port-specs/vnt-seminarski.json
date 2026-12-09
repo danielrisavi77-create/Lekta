@@ -1,7 +1,9 @@
 {
   "faculty": "vnt",
   "institution": "vnt",
-  "catalogPrograms": [],
+  "catalogPrograms": [
+    "Stručni prijediplomski studij (Veleučilište „Nikola Tesla” u Gospiću, seminarski rad)"
+  ],
   "sources": [
     {
       "id": "vnt-upute-seminarski-2012",
@@ -39,7 +41,9 @@
           12
         ],
         "spacing": 1.5,
-        "justify": true
+        "justify": true,
+        "pageMin": 15,
+        "pageMax": 20
       },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 5 od 5 pravila. Dokument je iz 2012. i ne nosi izricit opseg po odjelu (primjeri naslovnice navode Poslovni odjel), pa je opseg ljudska potvrda. Font, velicina, prored i poravnanje su PREPORUKA (modalitet recommendation, ne autoFixable). Margine nisu propisane u dokumentu. Ne proturjeci Pravilniku o zavrsnom radu 2025 (taj ne spominje seminarski rad).",

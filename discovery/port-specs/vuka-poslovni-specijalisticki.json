@@ -42,7 +42,30 @@
         "spacing": 1.5,
         "paperSizes": [
           "A4"
-        ]
+        ],
+        "pageMin": 60,
+        "footnoteSize": [
+          10
+        ],
+        "headingRules": {
+          "levels": {
+            "1": {
+              "size": 16,
+              "bold": true,
+              "uppercase": true
+            },
+            "2": {
+              "size": 14,
+              "bold": true,
+              "uppercase": false
+            },
+            "3": {
+              "size": 12,
+              "bold": true,
+              "uppercase": false
+            }
+          }
+        }
       },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (9). Izvor 'Upute za pisanje seminarskih i zavrsnih radova, Poslovni odjel' izrijekom imenuje specijalisticki diplomski strucni studij Poslovno upravljanje (opseg 60 do 80 stranica kao PREPORUKA, naslovna stranica zavrsnog rada specijalistickog studija). Opseg: samo Poslovni odjel; Strojarski odjel i Odjel sigurnosti i zastite u svojim uputama govore samo o 'diplomskom' studiju pa ih ovaj profil ne pokriva (T76).",

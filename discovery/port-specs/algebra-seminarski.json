@@ -48,7 +48,10 @@
           "A4"
         ],
         "requirePageNumbers": true,
-        "recommendedCitation": "harvard"
+        "recommendedCitation": "harvard",
+        "footnoteSpacing": 1,
+        "pageMin": 15,
+        "pageMax": 20
       },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 9 od 10 pravila. Ostaje draft: font (razlog u noti pravila). Opseg: upute Edward Bernays Visoke skole za komunikacijski menadzment (rujan 2015., v1.0), preteche Sveucilista Algebra Bernays; vrijede za seminarske radove na svim godinama preddiplomskog i diplomskog studija te skole. Programi su pretpostavka po nazivu skole (komunikacijski menadzment, odnosi s javnoscu) i trebaju ljudsku potvrdu. Odluku vlasnika o seminarskom za Algebru nisam pronasao u data/profiles/no-rules-reasons.json (nema zapisa za algebra ni za seminarski rad), pa je ovaj nacrt izradjen bez nje. Font je dopustenje ('moze biti Times New Roman'), opseg 15-20 stranica je preporuka. Required-sections nije draftan jer su dijelovi rada nabrojani u zasebnim odlomcima.",

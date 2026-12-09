@@ -1,7 +1,9 @@
 {
   "faculty": "pravos",
   "institution": "unios",
-  "catalogPrograms": [],
+  "catalogPrograms": [
+    "Seminar iz kolegija Radno i socijalno pravo te Osnove radnog i socijalnog prava (Katedra radnopravnih i socijalnih znanosti i socijalnog rada)"
+  ],
   "sources": [
     {
       "id": "pravos-radno-pravo-seminar-2025",

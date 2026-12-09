@@ -1,7 +1,9 @@
 {
   "faculty": "unidu",
   "institution": "unidu",
-  "catalogPrograms": [],
+  "catalogPrograms": [
+    "Fakultet elektrotehnike i primijenjenog racunarstva (seminarski rad, Dubrovnik)"
+  ],
   "sources": [],
   "profiles": [
     {

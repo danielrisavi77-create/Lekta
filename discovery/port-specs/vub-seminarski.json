@@ -1,7 +1,10 @@
 {
   "faculty": "vub",
   "institution": "vub",
-  "catalogPrograms": [],
+  "catalogPrograms": [
+    "Stručni prijediplomski studij Sestrinstvo (seminarski rad)",
+    "Stručni diplomski studij Sestrinstvo (seminarski rad)"
+  ],
   "sources": [
     {
       "id": "vub-sestrinstvo-upute-seminarski-2022",
@@ -57,7 +60,9 @@
           "A4"
         ],
         "requirePageNumbers": true,
-        "recommendedCitation": "vancouver"
+        "recommendedCitation": "vancouver",
+        "wordMin": 2000,
+        "wordMax": 3500
       },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Opseg: samo Studij sestrinstva (prijediplomski), naslovnica izvora. Margine: izvor navodi samo gornju, donju i desnu (25 mm); lijeva je u Word predlosku, pa margins nije draftan. Doc (Word 97-2003) snimka: tekst provjeren konverzijom u PDF (privremeno, nije u commitu). Opseg je u rijecima (2000 do 3500) kao preporuka.",
@@ -109,7 +114,9 @@
           "A4"
         ],
         "requirePageNumbers": true,
-        "recommendedCitation": "vancouver"
+        "recommendedCitation": "vancouver",
+        "wordMin": 2000,
+        "wordMax": 3500
       },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Opseg: samo Studij sestrinstva (diplomski), naslovnica izvora. Margine: izvor navodi samo gornju, donju i desnu (25 mm); lijeva je u Word predlosku, pa margins nije draftan. Doc (Word 97-2003) snimka: tekst provjeren konverzijom u PDF (privremeno, nije u commitu). Opseg je u rijecima (2000 do 3500) kao preporuka.",

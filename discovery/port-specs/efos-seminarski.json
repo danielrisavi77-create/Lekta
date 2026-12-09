@@ -1,7 +1,9 @@
 {
   "faculty": "efos",
   "institution": "unios",
-  "catalogPrograms": [],
+  "catalogPrograms": [
+    "Preddiplomski i diplomski studiji EFOS (seminarski rad)"
+  ],
   "sources": [],
   "profiles": [
     {
@@ -37,7 +39,8 @@
         "pageMin": 10,
         "pageMax": 20,
         "recommendedCitation": "harvard",
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "footnoteSize": 10
       },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 9 od 10 pravila. Ostaje draft: required-sections (razlog u noti pravila). Isti dokument \"Upute za pisanje studentskih radova\" (EFOS, 2023) kao efos-zavrsni, poglavlje o seminarskom radu. Obujam je preporuka; harvardski stil je preporuka; velicina bilježaka \"uobicajeno\".",

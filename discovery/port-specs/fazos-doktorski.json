@@ -1,7 +1,9 @@
 {
   "faculty": "fazos",
-  "unit": null,
-  "catalogPrograms": [],
+  "institution": "unios",
+  "catalogPrograms": [
+    "Doktorski studij Poljoprivredne znanosti"
+  ],
   "sources": [
     {
       "id": "fazos-obrazac13-doktorski-2024",

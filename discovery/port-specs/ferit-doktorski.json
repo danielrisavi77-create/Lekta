@@ -1,7 +1,9 @@
 {
   "faculty": "ferit",
-  "unit": null,
-  "catalogPrograms": [],
+  "institution": "unios",
+  "catalogPrograms": [
+    "Poslijediplomski sveucilisni doktorski studij FERIT"
+  ],
   "sources": [
     {
       "id": "ferit-upute-doktorski",

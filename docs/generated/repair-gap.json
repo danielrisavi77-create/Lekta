@@ -55,6 +55,7 @@
         "toc"
       ],
       "gates": [
+        "headingRules",
         "requireToc"
       ]
     },
@@ -1382,7 +1383,7 @@
     "rule-shape-unusable": 67,
     "total": 124
   },
-  "generatedAt": "2026-12-09T04:04:53.627Z",
-  "generatedFromCommit": "0b13088c17b10be60d734f25c25730322e2eaa54",
+  "generatedAt": "2026-12-09T05:01:22.030Z",
+  "generatedFromCommit": "950c71be551395c62ba47234a61fb51f294219af",
   "generator": "npm run repair-gap"
 }

@@ -1,7 +1,9 @@
 {
   "faculty": "vuv",
   "institution": "vuv",
-  "catalogPrograms": [],
+  "catalogPrograms": [
+    "Stručni prijediplomski i stručni diplomski studiji (Veleučilište u Virovitici, seminarski rad)"
+  ],
   "sources": [
     {
       "id": "vuv-upute-seminarski-2025",
@@ -49,7 +51,13 @@
         "paperSizes": [
           "A4"
         ],
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "footnoteSpacing": 1,
+        "footnoteSize": [
+          10
+        ],
+        "pageMin": 10,
+        "pageMax": 20
       },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 10 od 10 pravila. Opseg: 'Osnovni parametri za pisanje seminarskog rada' (t. 2.1) za stručni prijediplomski i stručni diplomski studij. Proturjecje s inacicom 2022/23 nema u vrijednostima, vrijedi 2025 (novija). Citiranje (autor-godina:stranica, APA za nepokrivene primjere) nije draftano kao citation-style. Required-sections nije draftan (struktura je numerirani popis).",
