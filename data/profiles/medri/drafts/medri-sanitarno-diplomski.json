@@ -16,10 +16,14 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "medri-sanitarno-diplomski-2025-26",
-      "sourcePage": "str. 1, opće upute",
+      "sourcePage": "PDF str. 1, opće upute",
       "quote": "na stranici standardne veličine (A4, 210x297 mm)",
-      "status": "needs-recheck",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-09",
+      "verifiedHash": "b9463695ff4eb36af2400a80fc37d6ad41801e21f0c992dd404b9648b572c61c",
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     },
     {
       "ruleId": "medri-sanitarno-diplomski--margins",
@@ -38,10 +42,14 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "medri-sanitarno-diplomski-2025-26",
-      "sourcePage": "str. 1, opće upute",
+      "sourcePage": "PDF str. 1, opće upute",
       "quote": "sa slobodnim rubnicima od 2,5 cm",
-      "status": "needs-recheck",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-09",
+      "verifiedHash": "b9463695ff4eb36af2400a80fc37d6ad41801e21f0c992dd404b9648b572c61c",
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     },
     {
       "ruleId": "medri-sanitarno-diplomski--line-spacing",
@@ -55,10 +63,14 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "medri-sanitarno-diplomski-2025-26",
-      "sourcePage": "str. 1, opće upute",
+      "sourcePage": "PDF str. 1, opće upute",
       "quote": "i s proredom 1,5",
-      "status": "needs-recheck",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-09",
+      "verifiedHash": "b9463695ff4eb36af2400a80fc37d6ad41801e21f0c992dd404b9648b572c61c",
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     },
     {
       "ruleId": "medri-sanitarno-diplomski--font-size",
@@ -74,10 +86,14 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "medri-sanitarno-diplomski-2025-26",
-      "sourcePage": "str. 1, opće upute",
+      "sourcePage": "PDF str. 1, opće upute",
       "quote": "pismo veličine 12 tipografskih točaka",
-      "status": "needs-recheck",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-09",
+      "verifiedHash": "b9463695ff4eb36af2400a80fc37d6ad41801e21f0c992dd404b9648b572c61c",
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     },
     {
       "ruleId": "medri-sanitarno-diplomski--font",
@@ -93,10 +109,14 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "medri-sanitarno-diplomski-2025-26",
-      "sourcePage": "str. 1, opće upute",
+      "sourcePage": "PDF str. 1, opće upute",
       "quote": "Potrebno je rabiti Times New Roman pismo veličine 12 tipografskih točaka",
-      "status": "needs-recheck",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-09",
+      "verifiedHash": "b9463695ff4eb36af2400a80fc37d6ad41801e21f0c992dd404b9648b572c61c",
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     },
     {
       "ruleId": "medri-sanitarno-diplomski--page-numbers",
@@ -110,10 +130,14 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "medri-sanitarno-diplomski-2025-26",
-      "sourcePage": "str. 1, opće upute",
+      "sourcePage": "PDF str. 1, opće upute",
       "quote": "Sve stranice moraju biti numerirane",
-      "status": "needs-recheck",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-09",
+      "verifiedHash": "b9463695ff4eb36af2400a80fc37d6ad41801e21f0c992dd404b9648b572c61c",
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     },
     {
       "ruleId": "medri-sanitarno-diplomski--page-count",
@@ -130,10 +154,14 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "medri-sanitarno-diplomski-2025-26",
-      "sourcePage": "str. 1, opseg rada",
+      "sourcePage": "PDF str. 1, opseg rada",
       "quote": "Diplomski rad ne može sadržavati manje od 40 niti više od 90 stranica.",
-      "status": "needs-recheck",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-09",
+      "verifiedHash": "b9463695ff4eb36af2400a80fc37d6ad41801e21f0c992dd404b9648b572c61c",
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     }
   ]
 }

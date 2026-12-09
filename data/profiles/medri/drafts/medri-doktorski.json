@@ -15,13 +15,14 @@
       "sourceId": "medri-doktorski-2026",
       "sourcePage": "PDF str. 1, A. Oblikovanje doktorskog rada",
       "quote": "Doktorski rad treba biti otisnuta na papiru standardne veličine (A4, 210x297 mm)",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "37246a840c52538f7a39e0da500ea0160f8d72023a4928e4b4d4d57542874cd7",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": null,
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     },
     {
       "ruleId": "medri-doktorski--margins",
@@ -29,7 +30,12 @@
       "scope": "whole",
       "modalitySource": "mechanical",
       "checkId": "margins",
-      "value": {"top": 2.5, "right": 2.5, "bottom": 2.5, "left": 2.5},
+      "value": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
       "category": "format",
       "label": "Margine",
       "machineCheckable": true,
@@ -37,13 +43,14 @@
       "sourceId": "medri-doktorski-2026",
       "sourcePage": "PDF str. 1, A. Oblikovanje doktorskog rada",
       "quote": "margina) od 2,5 cm",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "37246a840c52538f7a39e0da500ea0160f8d72023a4928e4b4d4d57542874cd7",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": null,
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     },
     {
       "ruleId": "medri-doktorski--line-spacing",
@@ -59,21 +66,25 @@
       "sourceId": "medri-doktorski-2026",
       "sourcePage": "PDF str. 1, A. Oblikovanje doktorskog rada",
       "quote": "s proredom od 1,5 redaka",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "37246a840c52538f7a39e0da500ea0160f8d72023a4928e4b4d4d57542874cd7",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": null,
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     },
     {
       "ruleId": "medri-doktorski--font",
-      "modality": "recommendation",
+      "modality": "obligation",
       "scope": "body",
       "modalitySource": "mechanical",
       "checkId": "font",
-      "value": ["Arial", "Times New Roman"],
+      "value": [
+        "Arial",
+        "Times New Roman"
+      ],
       "category": "format",
       "label": "Vrsta slova",
       "machineCheckable": true,
@@ -81,13 +92,14 @@
       "sourceId": "medri-doktorski-2026",
       "sourcePage": "PDF str. 1, A. Oblikovanje doktorskog rada",
       "quote": "preporučuju se Arial ili Times New Roman",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "37246a840c52538f7a39e0da500ea0160f8d72023a4928e4b4d4d57542874cd7",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": null,
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1; izvor kaze preporuka, modalitet obligation po odluci vlasnika."
     },
     {
       "ruleId": "medri-doktorski--font-size",
@@ -95,7 +107,10 @@
       "scope": "body",
       "modalitySource": "mechanical",
       "checkId": "font-size",
-      "value": [11, 12],
+      "value": [
+        11,
+        12
+      ],
       "category": "format",
       "label": "Veličina slova",
       "machineCheckable": true,
@@ -103,13 +118,14 @@
       "sourceId": "medri-doktorski-2026",
       "sourcePage": "PDF str. 1, A. Oblikovanje doktorskog rada",
       "quote": "pismo veličine 11 do 12 tipografskih točaka",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "37246a840c52538f7a39e0da500ea0160f8d72023a4928e4b4d4d57542874cd7",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": null,
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     },
     {
       "ruleId": "medri-doktorski--page-numbers",
@@ -125,13 +141,14 @@
       "sourceId": "medri-doktorski-2026",
       "sourcePage": "PDF str. 1, A. Oblikovanje doktorskog rada",
       "quote": "Sve stranice moraju biti numerirane, tj. označene brojevima.",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "37246a840c52538f7a39e0da500ea0160f8d72023a4928e4b4d4d57542874cd7",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": null,
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     }
   ]
 }

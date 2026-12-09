@@ -13,10 +13,14 @@
       "machineCheckable": true,
       "authority": "general",
       "sourceId": "mefst-naputak-doktorski",
-      "sourcePage": "str. 1, prva natuknica pod naslovom Naputak za izradu doktorskog rada",
+      "sourcePage": "PDF str. 1, prva natuknica pod naslovom Naputak za izradu doktorskog rada",
       "quote": "Format radova je A4",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-09",
+      "verifiedHash": "930d1e86e82a924fcbaeb3fb9971f6757da8b161d544379688bc69623adf59dc",
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     },
     {
       "ruleId": "mefst-doktorski--page-numbers",
@@ -30,14 +34,18 @@
       "machineCheckable": true,
       "authority": "general",
       "sourceId": "mefst-naputak-doktorski",
-      "sourcePage": "str. 1, natuknica o stranicama",
+      "sourcePage": "PDF str. 1, natuknica o stranicama",
       "quote": "Stranice označiti brojevima",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-09",
+      "verifiedHash": "930d1e86e82a924fcbaeb3fb9971f6757da8b161d544379688bc69623adf59dc",
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     },
     {
       "ruleId": "mefst-doktorski--font",
-      "modality": "recommendation",
+      "modality": "obligation",
       "scope": "body",
       "modalitySource": "mechanical",
       "checkId": "font",
@@ -49,14 +57,18 @@
       "machineCheckable": true,
       "authority": "general",
       "sourceId": "mefst-naputak-doktorski",
-      "sourcePage": "str. 1, završne natuknice",
+      "sourcePage": "PDF str. 1, završne natuknice",
       "quote": "Preporuča se koristiti prored 1.5, Times New Roman font veličine 12.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-09",
+      "verifiedHash": "930d1e86e82a924fcbaeb3fb9971f6757da8b161d544379688bc69623adf59dc",
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1; izvor kaze preporuka, modalitet obligation po odluci vlasnika."
     },
     {
       "ruleId": "mefst-doktorski--font-size",
-      "modality": "recommendation",
+      "modality": "obligation",
       "scope": "body",
       "modalitySource": "mechanical",
       "checkId": "font-size",
@@ -68,14 +80,18 @@
       "machineCheckable": true,
       "authority": "general",
       "sourceId": "mefst-naputak-doktorski",
-      "sourcePage": "str. 1, završne natuknice",
+      "sourcePage": "PDF str. 1, završne natuknice",
       "quote": "Preporuča se koristiti prored 1.5, Times New Roman font veličine 12.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-09",
+      "verifiedHash": "930d1e86e82a924fcbaeb3fb9971f6757da8b161d544379688bc69623adf59dc",
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1; izvor kaze preporuka, modalitet obligation po odluci vlasnika."
     },
     {
       "ruleId": "mefst-doktorski--line-spacing",
-      "modality": "recommendation",
+      "modality": "obligation",
       "scope": "body",
       "modalitySource": "mechanical",
       "checkId": "line-spacing",
@@ -85,10 +101,14 @@
       "machineCheckable": true,
       "authority": "general",
       "sourceId": "mefst-naputak-doktorski",
-      "sourcePage": "str. 1, završne natuknice",
+      "sourcePage": "PDF str. 1, završne natuknice",
       "quote": "Preporuča se koristiti prored 1.5, Times New Roman font veličine 12.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-09",
+      "verifiedHash": "930d1e86e82a924fcbaeb3fb9971f6757da8b161d544379688bc69623adf59dc",
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1; izvor kaze preporuka, modalitet obligation po odluci vlasnika."
     }
   ]
 }
