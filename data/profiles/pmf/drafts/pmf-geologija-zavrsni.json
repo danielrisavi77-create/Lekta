@@ -83,7 +83,7 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "pmf-geol-seminar-iii-2024",
-      "sourcePage": "PDF str. 5, odjeljak Sadržaj",
+      "sourcePage": "PDF str. 5, odjeljak Uvod",
       "quote": "Prva stranica Uvoda numerira se arapskim bojem 1.",
       "status": "draft",
       "scored": false,
@@ -115,5 +115,6 @@
       "confirmedVia": null,
       "verifiedHash": "cc43ac08aa0d46a195af63c1dfaeb7faa1ac7c64d63508fa8e973a920e9527a1"
     }
-  ]
+  ],
+  "note": "Opseg vrste rada: predlozak Seminar III vrijedi za zavrsni rad jer sluzbene Upute za prijavu i izradu zavrsnog rada (pmf-geol-upute-zavrsni-2025, naslov '... ZAVRSNOG RADA (SEMINAR III) NA GEOLOSKOM ODSJEKU') izjednacuju zavrsni rad sa Seminarom III i upucuju na formu u repozitoriju (predlozak Seminar 3). Predlozak ne navodi margine ni format papira. Ispravljen sourcePage za page-number-start-at-intro (citat je na PDF str. 5, odjeljak Uvod). Sva pravila ostaju nacrti; potpis daje vlasnik."
 }
