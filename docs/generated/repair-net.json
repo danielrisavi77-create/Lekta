@@ -3,7 +3,7 @@
   "note": "Mreza nad fixerima: koji je fixer zatrazen, koji je nesto promijenio, i zasto nije kad nije. Ulaz su `authored` fixture (synthetic: true), pa ovaj artefakt NE dira ljestvicu dokaza.",
   "summary": {
     "documentCount": 24,
-    "fixerCount": 15,
+    "fixerCount": 14,
     "deadCount": 2,
     "dead": [
       "citation-bibliography-sync-fixer",
@@ -133,13 +133,6 @@
       "fixerId": "footnote-typography-fixer",
       "requested": 2,
       "changed": 2,
-      "reasons": {},
-      "deadOn": []
-    },
-    {
-      "fixerId": "heading-style-fixer",
-      "requested": 3,
-      "changed": 3,
       "reasons": {},
       "deadOn": []
     },
@@ -536,14 +529,12 @@
         "empty-paragraph-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
-        "heading-style-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
       "promijenili": [
         "croatian-typography-fixer",
         "empty-paragraph-fixer",
-        "heading-style-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
@@ -568,9 +559,7 @@
         "structure.heading.hierarchy",
         "structure.heading.word-styles"
       ],
-      "regresije": [
-        "{\"id\":\"reference.min-count\",\"title\":\"Minimalan broj izvora profila\",\"category\":\"citations\",\"after\":\"warn\",\"lostPoints\":0.7999999999999998}"
-      ],
+      "regresije": [],
       "integrityFailure": null
     },
     {
@@ -583,12 +572,10 @@
         "consistency-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
-        "heading-style-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
       "promijenili": [
-        "heading-style-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
@@ -610,10 +597,7 @@
         "page.margins"
       ],
       "nerijeseno": [],
-      "regresije": [
-        "{\"id\":\"structure.heading.word-styles\",\"title\":\"Uporaba Word stilova naslova\",\"category\":\"structure\",\"after\":\"warn\",\"lostPoints\":2}",
-        "{\"id\":\"reference.min-count\",\"title\":\"Minimalan broj izvora profila\",\"category\":\"citations\",\"after\":\"warn\",\"lostPoints\":0.7999999999999998}"
-      ],
+      "regresije": [],
       "integrityFailure": null
     },
     {
@@ -627,13 +611,11 @@
         "consistency-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
-        "heading-style-fixer",
         "line-spacing-fixer",
         "link-doi-fixer"
       ],
       "promijenili": [
         "final-document-inspector-fixer",
-        "heading-style-fixer",
         "line-spacing-fixer"
       ],
       "bezUcinka": [
@@ -656,10 +638,7 @@
       "nerijeseno": [
         "structure.sections.profile"
       ],
-      "regresije": [
-        "{\"id\":\"structure.heading.word-styles\",\"title\":\"Uporaba Word stilova naslova\",\"category\":\"structure\",\"after\":\"warn\",\"lostPoints\":2}",
-        "{\"id\":\"reference.min-count\",\"title\":\"Minimalan broj izvora profila\",\"category\":\"citations\",\"after\":\"warn\",\"lostPoints\":0.7999999999999998}"
-      ],
+      "regresije": [],
       "integrityFailure": null
     },
     {
@@ -1204,7 +1183,7 @@
       "integrityFailure": null
     }
   ],
-  "generatedAt": "2026-11-29T13:01:56.217Z",
-  "generatedFromCommit": "2c999d11f568b4927db7420dced07918810f56ef",
+  "generatedAt": "2026-12-09T04:52:42.368Z",
+  "generatedFromCommit": "dee53d0b02c28ba54320514a929bc5743e19647b",
   "generator": "npm run repair-net -- --write"
 }
