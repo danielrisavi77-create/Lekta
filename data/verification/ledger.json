@@ -43559,5 +43559,29 @@
     "sourcePage": "PDF str. 12, Prilog 3, II. Izgled diplomskog rada",
     "quote": "Rad treba pisati fontom Times New Roman, ili fontom Calibri, ili fontom Arial veličine 12 točaka uz prored 1,5.",
     "note": "Nalog vlasnika u sesiji 2026-12-09 (odluka 4): \"Boduj i FFOS po novom pravilniku\"; odluka 1: vrijedi najnoviji izvor jednakog ili viseg autoriteta. Pravilnik je fakultetski akt i vrijedi za sve zavrsne i diplomske radove FFOS-a; cl. 8(1): \"Završni i diplomski rad potrebno je pisati prema uputama na kraju ovoga Pravilnika i prema uputama mentora.\" OCR prijepis snimke pripremio je i vizualno provjerio agent po nalogu vlasnika od 2026-12-09 (odluka 4): svaka citirana recenica usporedjena je s renderom stranice PDF-a.  Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba, \"ti si dovoljan\"). Citat je doslovan podniz jednog odlomka OCR prijepisa (ocrTranscript u registru); vlasnik potvrdjuje pri spajanju."
+  },
+  {
+    "id": "led-effectus-zavrsni--citation-style-verified-2026-07-03",
+    "ruleId": "effectus-zavrsni--citation-style",
+    "profileId": "effectus-zavrsni",
+    "action": "verified",
+    "actor": "owner-bulk-approval",
+    "timestamp": "2026-07-03",
+    "sourceId": "effectus-pravilnik-2023",
+    "sourcePage": "Upute (Prilog 1), tč. 5.8.1 Citiranje literature (str. 9-10)",
+    "quote": "Korišteni izvori podataka, tj. citati se pišu u „fusnoti“, odnosno u dnu stranice. U MS Word dokumentu to se radi na način da se u izborniku odabere segment „References“, zatim „Insert Footnote“, nakon čega se upisuju informacije o citatu. U tekstu rada “fusnote“ se označavaju brojčanim redoslijedom.",
+    "note": "Cross-institution port (EFFECTUS veleuciliste): direktno citanje izvora."
+  },
+  {
+    "id": "led-effectus-diplomski--citation-style-verified-2026-07-03",
+    "ruleId": "effectus-diplomski--citation-style",
+    "profileId": "effectus-diplomski",
+    "action": "verified",
+    "actor": "owner-bulk-approval",
+    "timestamp": "2026-07-03",
+    "sourceId": "effectus-pravilnik-2023",
+    "sourcePage": "Upute (Prilog 1), tč. 5.8.1 Citiranje literature (str. 9-10)",
+    "quote": "Korišteni izvori podataka, tj. citati se pišu u „fusnoti“, odnosno u dnu stranice. U MS Word dokumentu to se radi na način da se u izborniku odabere segment „References“, zatim „Insert Footnote“, nakon čega se upisuju informacije o citatu. U tekstu rada “fusnote“ se označavaju brojčanim redoslijedom.",
+    "note": "Cross-institution port (EFFECTUS veleuciliste): direktno citanje izvora."
   }
 ]

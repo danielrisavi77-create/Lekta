@@ -43,11 +43,15 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "grad-predlozak-specijalisticki",
-      "sourcePage": null,
-      "quote": "Lijeva i desna margina: 2,5 cm",
-      "status": "draft",
-      "scored": false,
-      "note": "Ostaje draft: citat obuhvaca samo lijevu i desnu marginu; gornja i donja su u susjednom odlomku, pa vrijednost sa sve cetiri strane nije podniz jednog odlomka."
+      "sourcePage": "poglavlje Tehnicke upute, odjeljak Upute za oblikovanje izgleda rada",
+      "quote": "Lijeva i desna margina: 2,5 cm Gornja i donja margina: 2,5 cm",
+      "status": "verified",
+      "scored": true,
+      "note": "Odluka vlasnika 2026-12-09 (odluka 9): specijalisticki radovi po uvjetima odluke 6. Odluka vlasnika 2026-12-09 (odluka 20, \"Boduj margine svugdje\"): margine su u izvoru razdvojene u 2 susjedna odlomka iste stavke popisa (poglavlje Tehnicke upute, odjeljak Upute za oblikovanje izgleda rada), pa se boduju. Citat spaja te odlomke redom; svaki je doslovan podniz svog odlomka snimke: \"Lijeva i desna margina: 2,5 cm\"; \"Gornja i donja margina: 2,5 cm\". Mjerna mjesta: snimka data/sources/grad/grad-predlozak-specijalisticki.docx, verifiedHash = snapshotHash. Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba); verifiedBy po nalogu vlasnika.",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": null,
+      "verifiedHash": "72aa174ed1ab95c542351c92281fe51f85f52be413846371f15815461a190e0e"
     },
     {
       "ruleId": "grad-specijalisticki--font",

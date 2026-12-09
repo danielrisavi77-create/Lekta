@@ -17172,7 +17172,7 @@
     ],
     "status": "partial",
     "profileLabel": "VSITE, završni rad",
-    "verifiedAt": "2026-07-02",
+    "verifiedAt": "2026-12-09",
     "documentDate": null,
     "rules": {
       "requireToc": true,
@@ -17183,12 +17183,12 @@
     "note": "Tehničko uređenje rada iz službenog izvora (Veleučilište suvremenih informacijskih tehnologija), čitano izravno.",
     "sources": [
       {
-        "title": "Pravilnik o izradi i obrani zavrsnog i diplomskog rada (VSITE, 2014)",
-        "url": "https://www.vsite.hr/sites/default/files/Vsite-Pravilnik_za_zavrsni_rad140923-reg.pdf"
+        "title": "Pravilnik o izradi i obrani zavrsnog i diplomskog rada (VSITE, PR-09, 2023)",
+        "url": "https://www.vsite.hr/sites/default/files/2023-10/PR-09%20Pravilnik%20o%20izradi%20i%20obrani%20zavrsnog%20i%20diplomskog%20rada%2020231016.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Pravilnik o izradi i obrani zavrsnog i diplomskog rada (VSITE, 2014)"
+      "Pravilnik o izradi i obrani zavrsnog i diplomskog rada (VSITE, PR-09, 2023)"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
@@ -17209,7 +17209,7 @@
     ],
     "status": "partial",
     "profileLabel": "VSITE, diplomski rad",
-    "verifiedAt": "2026-07-02",
+    "verifiedAt": "2026-12-09",
     "documentDate": null,
     "rules": {
       "requireToc": true,
@@ -17220,12 +17220,12 @@
     "note": "Tehničko uređenje rada iz službenog izvora (Veleučilište suvremenih informacijskih tehnologija), čitano izravno.",
     "sources": [
       {
-        "title": "Pravilnik o izradi i obrani zavrsnog i diplomskog rada (VSITE, 2014)",
-        "url": "https://www.vsite.hr/sites/default/files/Vsite-Pravilnik_za_zavrsni_rad140923-reg.pdf"
+        "title": "Pravilnik o izradi i obrani zavrsnog i diplomskog rada (VSITE, PR-09, 2023)",
+        "url": "https://www.vsite.hr/sites/default/files/2023-10/PR-09%20Pravilnik%20o%20izradi%20i%20obrani%20zavrsnog%20i%20diplomskog%20rada%2020231016.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Pravilnik o izradi i obrani zavrsnog i diplomskog rada (VSITE, 2014)"
+      "Pravilnik o izradi i obrani zavrsnog i diplomskog rada (VSITE, PR-09, 2023)"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
@@ -47172,6 +47172,1932 @@
       "Margine",
       "Obostrano poravnanje",
       "Numeriranje stranica"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "cps-ekoinzenjerstvo-specijalisticki",
+    "unitId": "cps",
+    "programs": [
+      "Sveučilišni interdisciplinarni poslijediplomski specijalistički studij Ekoinženjerstvo"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "CPS · Ekoinženjerstvo · završni rad",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "Zagreb, 2005. (metapodaci 2009.)",
+    "rules": {},
+    "facts": [],
+    "note": "Opseg: samo studij Ekoinženjerstvo. Dokument je star (naslovnica 2005., PDF 2009.) i propisuje samo A4 i najmanji opseg; \"poželjno\" najviše 50 stranica nije uzeto. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+    "sources": [
+      {
+        "title": "Završni rad na specijalističkom studiju (Sveučilišni interdisciplinarni poslijediplomski specijalistički studij Ekoinženjerstvo, Centar za poslijediplomske studije Sveučilišta u Zagrebu)",
+        "url": "https://www.fkit.unizg.hr/_download/repository/Upute_za_izradu_i_prijavu_zavrsnog_rada_na_specijalistickom.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Završni rad na specijalističkom studiju (Sveučilišni interdisciplinarni poslijediplomski specijalistički studij Ekoinženjerstvo, Centar za poslijediplomske studije Sveučilišta u Zagrebu)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "A4",
+      "Najmanje 20 stranica"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "efst-specijalisticki",
+    "unitId": "efst",
+    "programs": [
+      "Sveučilišni specijalistički studiji Ekonomskog fakulteta u Splitu"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "EFST · sveučilišni specijalistički rad",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "Split, travanj 2024.",
+    "rules": {},
+    "facts": [],
+    "note": "Opseg: specijalistički radovi Centra za poslijediplomske studije EFST-a. Tehničko uređenje (poglavlje 4) fakultet izrijekom propisuje za sve pisane studentske radove; opseg 70 do 90 stranica je preporučeni obujam. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+    "sources": [
+      {
+        "title": "Upute za izradu specijalističkog rada (Ekonomski fakultet u Splitu, Centar za poslijediplomske studije, travanj 2024.)",
+        "url": "https://www.efst.unist.hr/Portals/0/Docs/pds/PDS_Upute-specijalisticki%20rad.pdf?ver=VYgqXxFrE-IgDyKG5PAZlw%3D%3D"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za izradu specijalističkog rada (Ekonomski fakultet u Splitu, Centar za poslijediplomske studije, travanj 2024.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "A4, margine 2,5 cm, Calibri 11, prored 1,5, obostrano",
+      "Opseg 70 do 90 stranica (preporuka)",
+      "APA"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "foozos-vuoou-specijalisticki",
+    "unitId": "foozos",
+    "programs": [
+      "Sveučilišni specijalistički studij Vođenje i upravljanje odgojno-obrazovnim ustanovama"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "FOOZOS · Vođenje i upravljanje odgojno-obrazovnim ustanovama · specijalistički rad",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "Upute iz travnja 2026.",
+    "rules": {},
+    "facts": [],
+    "note": "Opseg: studij Vođenje i upravljanje odgojno-obrazovnim ustanovama. Upute 2026. zamjenjuju 2023. (isti odjeljak o tehničkoj obradi). Unutarnje proturječje u izvoru: \"u pravilu sto do sto pedeset stranica\" i \"broj stranica nije zadan, okvirno do 150\"; u nacrt je uzeta samo gornja okvirna granica. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+    "sources": [
+      {
+        "title": "Upute za pisanje specijalističkoga rada na sveučilišnom specijalističkom studiju Vođenje i upravljanje odgojno-obrazovnim ustanovama (Fakultet za odgojne i obrazovne znanosti Osijek, 2026.)",
+        "url": "https://www.foozos.hr/wp-content/uploads/2026/04/UPUTE-za-pisanje-specijalistickog-rada.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za pisanje specijalističkoga rada na sveučilišnom specijalističkom studiju Vođenje i upravljanje odgojno-obrazovnim ustanovama (Fakultet za odgojne i obrazovne znanosti Osijek, 2026.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "A4, Times New Roman 12, prored 1,5, obostrano",
+      "Numeracija: rimski brojevi do Uvoda",
+      "Okvirni opseg do 150 stranica",
+      "APA za literaturu"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "fsb-specijalisticki",
+    "unitId": "fsb",
+    "programs": [
+      "Poslijediplomski specijalistički studij FSB-a"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "FSB · završni rad poslijediplomskog specijalističkog studija",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "Mrežna stranica, snimljeno 2026-12-09.",
+    "rules": {},
+    "facts": [],
+    "note": "Opseg: poslijediplomski specijalistički studij FSB-a (mrežna stranica Obveze studenata). Izvor je HTML snimka pa sourcePage ostaje null; Pravilnik iz 2011. ne propisuje oblik. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+    "sources": [
+      {
+        "title": "Obveze studenata na specijalističkom studiju (Fakultet strojarstva i brodogradnje, mrežna stranica)",
+        "url": "https://www.fsb.unizg.hr/index.php?fsbonline=&obveze_studenata_specst="
+      }
+    ],
+    "sourceHierarchy": [
+      "Obveze studenata na specijalističkom studiju (Fakultet strojarstva i brodogradnje, mrežna stranica)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "A4, font 12 pt, prored 1,5 (jednostrano)"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "grad-specijalisticki",
+    "unitId": "grad",
+    "programs": [
+      "Sveučilišni specijalistički studiji Građevinskog fakulteta"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "GRAD · sveučilišni specijalistički rad",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "Datum predloška nije naveden.",
+    "rules": {},
+    "facts": [],
+    "note": "Opseg: specijalistički radovi Građevinskog fakulteta (službeni Word predložak). Margine: predložak navodi lijevu i desnu 2,5 cm i gornju i donju 2,5 cm u dva odvojena odlomka; citat uz margins pokriva lijevu i desnu. Naslovnice imaju drugačije margine. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+    "sources": [
+      {
+        "title": "Predložak za formalno oblikovanje specijalističkog rada (Građevinski fakultet Sveučilišta u Zagrebu)",
+        "url": "https://www.grad.unizg.hr/images/50016282/Predlozak%20za%20formalno%20oblikovanje%20specijalistickog%20rada.docx"
+      }
+    ],
+    "sourceHierarchy": [
+      "Predložak za formalno oblikovanje specijalističkog rada (Građevinski fakultet Sveučilišta u Zagrebu)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "A4, Titillium 12, prored 1,15",
+      "Numeracija arapskim brojevima od 1. poglavlja"
+    ],
+    "advisoryScope": [
+      "Margine 2,5 cm (citat obuhvaca samo lijevu i desnu marginu)"
+    ]
+  },
+  {
+    "id": "hks-medicinski-specijalisticki",
+    "unitId": "hks",
+    "programs": [
+      "Sveučilišni specijalistički studiji Medicinskog fakulteta HKS"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "HKS Medicinski fakultet · sveučilišni specijalistički rad",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "Zagreb, 2025.",
+    "rules": {},
+    "facts": [],
+    "note": "Opseg: samo sveučilišni specijalistički studiji Medicinskog fakulteta HKS. Pravila uz tekst rada; prva stranica (naslovnica) piše se fontom Arial, ostatak Book Antiqua. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+    "sources": [
+      {
+        "title": "Upute za tehničko oblikovanje i opremu specijalističkog rada (Hrvatsko katoličko sveučilište, Medicinski fakultet, Sveučilišni specijalistički studiji, Zagreb 2025.)",
+        "url": "https://www.unicath.hr/sites/default/files/2025-11/Upute%20za%20tehni%C4%8Dko%20oblikovanje%20specijalisti%C4%8Dkog%20rada.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za tehničko oblikovanje i opremu specijalističkog rada (Hrvatsko katoličko sveučilište, Medicinski fakultet, Sveučilišni specijalistički studiji, Zagreb 2025.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Font, veličina, prored, poravnanje i margine teksta rada",
+      "Numeracija stranica od Uvoda"
+    ],
+    "advisoryScope": [
+      "Zaglavlje i podnožje, ilustracije, skraćenice, uvodne stranice (nisu pravila nacrta)"
+    ]
+  },
+  {
+    "id": "medri-promocija-zdravlja-specijalisticki",
+    "unitId": "medri",
+    "programs": [
+      "Poslijediplomski specijalistički studij Promocija zdravlja i prevencija ovisnosti"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "MEDRI · PSS Promocija zdravlja i prevencija ovisnosti · završni rad",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "Naputak 2021.",
+    "rules": {},
+    "facts": [],
+    "note": "Opseg: samo poslijediplomski specijalistički studij Promocija zdravlja i prevencija ovisnosti. Veličina pisma je raspon 10 do 12 točaka (izbor, ne jedna vrijednost); prored \"dvostruki\" zapisan kao 2. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+    "sources": [
+      {
+        "title": "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Promocija zdravlja i prevencija ovisnosti (Medicinski fakultet Sveučilišta u Rijeci, 2021.)",
+        "url": "https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Naputak_za_izradu_zavrsnog_rada_Promocija_zdravlja_i_prevencija_ovisnosti_2021.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Promocija zdravlja i prevencija ovisnosti (Medicinski fakultet Sveučilišta u Rijeci, 2021.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "A4, rubnice 2,5 cm, dvostruki prored, pismo 10 do 12 točaka"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "medri-menadzment-zdravstvo-specijalisticki",
+    "unitId": "medri",
+    "programs": [
+      "Poslijediplomski specijalistički studij Menadžment u zdravstvu"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "MEDRI · PSS Menadžment u zdravstvu · završni rad",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "Naputak 2021.",
+    "rules": {},
+    "facts": [],
+    "note": "Opseg: samo poslijediplomski specijalistički studij Menadžment u zdravstvu. Veličina pisma je raspon 10 do 12 točaka (izbor, ne jedna vrijednost); prored \"dvostruki\" zapisan kao 2. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+    "sources": [
+      {
+        "title": "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Menadžment u zdravstvu (Medicinski fakultet Sveučilišta u Rijeci, 2021.)",
+        "url": "https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Menadmet%20u%20zdravstvu_Naputak%20za%20izradu%20%20zavrsnog%20rada_2021.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Menadžment u zdravstvu (Medicinski fakultet Sveučilišta u Rijeci, 2021.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "A4, rubnice 2,5 cm, dvostruki prored, pismo 10 do 12 točaka"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "medri-psihijatrija-specijalisticki",
+    "unitId": "medri",
+    "programs": [
+      "Poslijediplomski specijalistički studij Psihijatrija"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "MEDRI · PSS Psihijatrija · završni rad",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "Naputak 2021.",
+    "rules": {},
+    "facts": [],
+    "note": "Opseg: samo poslijediplomski specijalistički studij Psihijatrija. Veličina pisma je raspon 10 do 12 točaka (izbor, ne jedna vrijednost); prored \"dvostruki\" zapisan kao 2. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+    "sources": [
+      {
+        "title": "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Psihijatrija (Medicinski fakultet Sveučilišta u Rijeci, 2021.)",
+        "url": "https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Psihijatrija_Naputak%20za%20izradu%20%20zavrsnog%20rada_2021.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Psihijatrija (Medicinski fakultet Sveučilišta u Rijeci, 2021.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "A4, rubnice 2,5 cm, dvostruki prored, pismo 10 do 12 točaka"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "oss-specijalisticki",
+    "unitId": "oss",
+    "programs": [
+      "Specijalistički diplomski stručni studiji OSS-a (odsjeci ELEN, STR, IT)"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "OSS · završni rad specijalističkog diplomskog stručnog studija",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "Split, studeni 2018.",
+    "rules": {},
+    "facts": [],
+    "note": "Opseg: odsjeci za elektrotehniku, strojarstvo i informacijske tehnologije. Izrijekom za specijalističke diplomske stručne studije stoji samo opseg 40 do 50 stranica; ostale postavke vrijede za završni rad na stručnim studijima općenito (izvor ih ne razlikuje po razini). Font je \"Times New Roman ili neki sličan\" i margine su zrcalne (25/30/30/25 mm), pa nisu u nacrtu. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+    "sources": [
+      {
+        "title": "Upute za izradu završnog rada (Sveučilišni odjel za stručne studije Sveučilišta u Splitu, odsjeci za elektrotehniku, strojarstvo i informacijske tehnologije, studeni 2018.)",
+        "url": "https://www.oss.unist.hr/sites/default/files/dokumenti/o-odjelu/propisi-i-dokumenti/strucni_studiji/ELEN%20-%20Upute%20za%20izradu%20zavrsnog%20rada.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za izradu završnog rada (Sveučilišni odjel za stručne studije Sveučilišta u Splitu, odsjeci za elektrotehniku, strojarstvo i informacijske tehnologije, studeni 2018.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Opseg 40 do 50 stranica (u pravilu)",
+      "A4, 12 pt, prored 1,5, obostrano"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "uaos-odnosi-s-javnoscu-specijalisticki",
+    "unitId": "uaos",
+    "programs": [
+      "Poslijediplomski specijalistički studij Odnosi s javnošću i komunikologija"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "UAOS · Odnosi s javnošću i komunikologija · završni specijalistički rad",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "Elaborat, rujan 2022.",
+    "rules": {},
+    "facts": [],
+    "note": "Opseg: samo taj studij; izvor propisuje samo opseg pisanog dijela. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+    "sources": [
+      {
+        "title": "Završni specijalistički rad, izvadak iz elaborata studijskog programa Poslijediplomski specijalistički studij Odnosi s javnošću i komunikologija (Sveučilište J. J. Strossmayera u Osijeku, rujan 2022.)",
+        "url": "https://www.uaos.unios.hr/wp-content/uploads/2024/07/00-Izvadak-iz-studijskog-programa-1.doc"
+      }
+    ],
+    "sourceHierarchy": [
+      "Završni specijalistički rad, izvadak iz elaborata studijskog programa Poslijediplomski specijalistički studij Odnosi s javnošću i komunikologija (Sveučilište J. J. Strossmayera u Osijeku, rujan 2022.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Opseg 30 do 60 stranica"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "vuka-poslovni-specijalisticki",
+    "unitId": "vuka",
+    "programs": [
+      "Poslovni odjel (specijalisticki diplomski rad, Karlovac)",
+      "Specijalisticki diplomski strucni studij Poslovno upravljanje (Karlovac)"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "Veleučilište u Karlovcu - Poslovni odjel, specijalistički rad",
+    "verifiedAt": "2026-12-09",
+    "documentDate": null,
+    "rules": {},
+    "facts": [],
+    "note": "Bodovano po odluci vlasnika 2026-12-09 (9). Izvor 'Upute za pisanje seminarskih i zavrsnih radova, Poslovni odjel' izrijekom imenuje specijalisticki diplomski strucni studij Poslovno upravljanje (opseg 60 do 80 stranica kao PREPORUKA, naslovna stranica zavrsnog rada specijalistickog studija). Opseg: samo Poslovni odjel; Strojarski odjel i Odjel sigurnosti i zastite u svojim uputama govore samo o 'diplomskom' studiju pa ih ovaj profil ne pokriva (T76).",
+    "sources": [
+      {
+        "title": "Upute za pisanje seminarskih i zavrsnih radova - Poslovni odjel (Veleuciliste u Karlovcu)",
+        "url": "https://www.vuka.hr/_download/repository/Upute_za_pisanje_seminarskih_i_zavrsnih_radova_PO.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za pisanje seminarskih i zavrsnih radova - Poslovni odjel (Veleuciliste u Karlovcu)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Opseg (preporuka 60-80 str.)"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "ebus-zavrsni",
+    "unitId": "ebus",
+    "workTypes": [
+      "final"
+    ],
+    "status": "research",
+    "verifiedAt": null,
+    "documentDate": null,
+    "rules": {},
+    "facts": [],
+    "sources": [
+      {
+        "title": "Pravilnik o izradi i obrani zavrsnog rada na strucnom i specijalistickom studiju (22.02.2016.)",
+        "url": "http://ebus.hr/wp-content/uploads/2020/01/pravilnik_o_izradi_i_obrani_zavr%e7nog_rada_lsPF4C8.pdf"
+      },
+      {
+        "title": "Pravilnik o izradi i obrani zavrsnog rada i diplomskog specijalistickog rada (sken, treba OCR)",
+        "url": "http://ebus.hr/wp-content/uploads/2020/01/pravilnik_o_izradi_i_obrani_zavr%e7nog_rada_i_diplomskog_specijalisti%9fkog_rada.pdf"
+      }
+    ],
+    "sourceHierarchy": [],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [],
+    "advisoryScope": [],
+    "programs": [
+      "Prijediplomski strucni studij Ekonomija poduzetnistva (zavrsni rad)"
+    ],
+    "profileLabel": "Europska poslovna skola Zagreb, zavrsni rad",
+    "note": "Pretrazeno 2026-12-09: ebus.hr/dokumenti (WordPress trenutno vraca HTTP 500, pa su dokumenti nadjeni kroz javni direktorij wp-content/uploads), pravilnici iz 2020. do 2022. (studiranje, online studiranje, kvaliteta, strucna praksa), vanjska pretraga. Javni Pravilnik (2016.) delegira oblikovanje na Upute dostupne samo kroz Zstudent, a novija inacica Pravilnika (4.10.2017., sken bez teksta, procitan vizualno) takoder delegira oblikovanje na Upute i stavlja van snage izdanje iz 2016.. Nijedan javni dokument ne propisuje font, velicinu, prored, margine, opseg ni citatni stil, pa nema nacrta. Studentski zavrsni radovi na ebus.hr nisu izvor pravila."
+  },
+  {
+    "id": "ebus-diplomski",
+    "unitId": "ebus",
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "research",
+    "verifiedAt": null,
+    "documentDate": null,
+    "rules": {},
+    "facts": [],
+    "sources": [
+      {
+        "title": "Pravilnik o izradi i obrani zavrsnog rada na strucnom i specijalistickom studiju (22.02.2016.)",
+        "url": "http://ebus.hr/wp-content/uploads/2020/01/pravilnik_o_izradi_i_obrani_zavr%e7nog_rada_lsPF4C8.pdf"
+      },
+      {
+        "title": "Pravilnik o izradi i obrani zavrsnog rada i diplomskog specijalistickog rada (sken, treba OCR)",
+        "url": "http://ebus.hr/wp-content/uploads/2020/01/pravilnik_o_izradi_i_obrani_zavr%e7nog_rada_i_diplomskog_specijalisti%9fkog_rada.pdf"
+      }
+    ],
+    "sourceHierarchy": [],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [],
+    "advisoryScope": [],
+    "programs": [
+      "Specijalisticki diplomski strucni studij Management malih i srednjih poduzeca"
+    ],
+    "profileLabel": "Europska poslovna skola Zagreb, diplomski (specijalisticki) rad",
+    "note": "Pretrazeno 2026-12-09: ebus.hr/dokumenti (WordPress trenutno vraca HTTP 500, pa su dokumenti nadjeni kroz javni direktorij wp-content/uploads), pravilnici iz 2020. do 2022. (studiranje, online studiranje, kvaliteta, strucna praksa), vanjska pretraga. Javni Pravilnik (2016.) delegira oblikovanje na Upute dostupne samo kroz Zstudent, a novija inacica Pravilnika (4.10.2017., sken bez teksta, procitan vizualno) takoder delegira oblikovanje na Upute i stavlja van snage izdanje iz 2016.. Nijedan javni dokument ne propisuje font, velicinu, prored, margine, opseg ni citatni stil, pa nema nacrta. Studentski zavrsni radovi na ebus.hr nisu izvor pravila."
+  },
+  {
+    "id": "vkjs-seminarski",
+    "unitId": "vkjs",
+    "programs": [
+      "Prijediplomski strucni studij VKJS (seminarski rad)",
+      "Specijalisticki diplomski strucni studij VKJS (seminarski rad)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "VKJS, seminarski rad",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "2019-09-27",
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "justify": true,
+      "requireA4": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "paperSizes": [
+        "A4"
+      ]
+    },
+    "facts": [],
+    "note": "Seminarski rad prema Prilogu 6 Pravilnika o zavrsnim radovima (2019.). Bodovano po nalogu vlasnika 2026-12-09.",
+    "sources": [
+      {
+        "title": "Pravilnik o zavrsnim radovima, Prilog 6 (VPS, 2019.)",
+        "url": "https://policijska-akademija.gov.hr/UserDocsImages/04_vps/2019/pravilnici/Pravilnik%20o%20zavr%C5%A1nim%20radovima%20-%20pro%C4%8Di%C5%A1%C4%87eni%20tekst%20-%202019.%20.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Pravilnik o zavrsnim radovima, Prilog 6 (VPS, 2019.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Format papira",
+      "Margine",
+      "Vrsta slova",
+      "Velicina slova",
+      "Prored",
+      "Obostrano poravnanje"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "biotech-doktorski",
+    "unitId": "biotech",
+    "programs": [
+      "Doktorski studij Medicinska kemija"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultet biotehnologije i razvoja lijekova, Rijeka, doktorski rad",
+    "verifiedAt": null,
+    "documentDate": "2024-03",
+    "rules": {
+      "size": [
+        12
+      ],
+      "spacing": 1.15,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "requirePageNumbers": true
+    },
+    "facts": [],
+    "note": "Iz sveucilisnih Uputa za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024). Fakultet nije provjeren za vlastitu strozu uputu; pravilnici RITEH, PFRI i fizike izrijekom delegiraju oblik disertacije na te Upute. Font je preporuka (\"preporucuje se ... ili sl.\"), ostale postavke stranice su propisane. A4 nije naveden pa nema paper-size pravila. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "sources": [
+      {
+        "title": "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)",
+        "url": "https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Margine",
+      "Numeracija od Uvoda",
+      "Numeriranje stranica",
+      "Prored",
+      "Velicina slova"
+    ],
+    "advisoryScope": [
+      "Preporuceni font"
+    ]
+  },
+  {
+    "id": "efri-doktorski",
+    "unitId": "efri",
+    "programs": [
+      "Doktorski studij Ekonomija i poslovna ekonomija"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Ekonomski fakultet u Rijeci, doktorski rad",
+    "verifiedAt": null,
+    "documentDate": "2024-03",
+    "rules": {
+      "size": [
+        12
+      ],
+      "spacing": 1.15,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "requirePageNumbers": true
+    },
+    "facts": [],
+    "note": "Iz sveucilisnih Uputa za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024). Fakultet nije provjeren za vlastitu strozu uputu; pravilnici RITEH, PFRI i fizike izrijekom delegiraju oblik disertacije na te Upute. Font je preporuka (\"preporucuje se ... ili sl.\"), ostale postavke stranice su propisane. A4 nije naveden pa nema paper-size pravila. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "sources": [
+      {
+        "title": "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)",
+        "url": "https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Margine",
+      "Numeracija od Uvoda",
+      "Numeriranje stranica",
+      "Prored",
+      "Velicina slova"
+    ],
+    "advisoryScope": [
+      "Preporuceni font"
+    ]
+  },
+  {
+    "id": "fazos-doktorski",
+    "unitId": "fazos",
+    "programs": [
+      "Doktorski studij Poljoprivredne znanosti"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "FAZOS Osijek, doktorski rad (monografija)",
+    "verifiedAt": null,
+    "documentDate": "2024",
+    "rules": {
+      "spacing": 1.5,
+      "size": [
+        12
+      ],
+      "requireA4": true,
+      "recommendedCitation": "apa"
+    },
+    "facts": [],
+    "note": "Obrazac 13 doktorskog studija Poljoprivredne znanosti (mapa obrasci2024). Opseg ne propisuje se precizno, ali \"u pravilu\" uz prored 1,5, A4 i font 12 (ublazeno, pa su prored, A4 i velicina slova preporuka); literatura prema APA (\"koristi se APA standard\"). Naslovi i kazalo su prijedlog strukture (\"moze biti i ponesto izmijenjena\"). Margine i naziv fonta nisu propisani. Isti iznos nalazi se u Pravilima doktorskog studija (clanak 34. st. 5., 2019.; nepotpisana verzija iz 2025. isti tekst). Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "sources": [
+      {
+        "title": "Obrazac 13: Tehnicki opis i struktura doktorskog rada kao monografije (FAZOS, 2024)",
+        "url": "https://www.fazos.unios.hr/storage/Dokumenti/opci%20akti/doktorski/obrasci2024/13.%20Doktorski%20rad%20kao%20monografija.docx"
+      },
+      {
+        "title": "Pravila o poslijediplomskom sveucilisnom (doktorskom) studiju Poljoprivredne znanosti (FAZOS, 25.9.2019.)",
+        "url": "https://www.fazos.unios.hr/media/Dokumenti/opci%20akti/znanost/Pravila%20poslijediplomskog%20sveu%C4%8Dili%C5%A1nog%20(doktorski)%20studija%20Poljoprivredne%20znanosti.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Obrazac 13: Tehnicki opis i struktura doktorskog rada kao monografije (FAZOS, 2024)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Stil citiranja"
+    ],
+    "advisoryScope": [
+      "Prored",
+      "Velicina slova",
+      "Format papira"
+    ]
+  },
+  {
+    "id": "ferit-doktorski",
+    "unitId": "ferit",
+    "programs": [
+      "Poslijediplomski sveucilisni doktorski studij FERIT"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "FERIT Osijek, doktorski rad",
+    "verifiedAt": null,
+    "documentDate": null,
+    "rules": {
+      "requireA4": true,
+      "requirePageNumbers": true,
+      "margins": {
+        "top": 2.5,
+        "bottom": 2.5,
+        "left": 2.5,
+        "right": 2
+      },
+      "spacing": 1.5,
+      "size": [
+        12
+      ],
+      "requireToc": true
+    },
+    "facts": [],
+    "note": "Fakultetske upute bez datuma (naslovna stranica jos nosi naziv \"Elektrotehnicki fakultet\"). Obrada teksta: A4, numeracija uz desnu marginu od prvog poglavlja, prored \"1,5 pt\" (sic), font \"Times Roman 12 pt\", margine lijeva 25 mm, desna 20 mm, gornja i donja 25 mm. Naziv fonta \"Times Roman\" ne mapira se na instalirani font pa je checkId font izostavljen; prored je u izvoru napisan s mjernom jedinicom \"pt\" (vjerojatno redak). Provjeriti postoji li novija verzija (Pravilnik o poslijediplomskim studijima 2023 nije mijenjao ove upute). Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "sources": [
+      {
+        "title": "Upute za izradu doktorskog rada (FERIT Osijek)",
+        "url": "https://www.ferit.unios.hr/2021/./dokumenti/158/Upute%20za%20izradu%20doktorskog%20rada.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za izradu doktorskog rada (FERIT Osijek)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Format papira",
+      "Numeracija stranica",
+      "Margine",
+      "Prored",
+      "Velicina slova",
+      "Sadrzaj"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "ffos-jezikoslovlje-doktorski",
+    "unitId": "ffos",
+    "programs": [
+      "Poslijediplomski sveucilisni studij Jezikoslovlje"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Filozofski fakultet Osijek (doktorski studij Jezikoslovlje), doktorski rad",
+    "verifiedAt": null,
+    "documentDate": "2021-06",
+    "rules": {
+      "margins": {
+        "top": 2.5,
+        "bottom": 2.5,
+        "left": 2.5,
+        "right": 2.5
+      },
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5
+    },
+    "facts": [],
+    "note": "Upute doktorskog studija Jezikoslovlje (dokument nosi datum lipanj 2021., datoteka objavljena 2022-02). Opseg: samo taj doktorski studij FFOS-a. Parametri Worda (margine 2,5 cm, Times New Roman 12, prored 1,5, obostrano) su imperativni; font vrijedi osim gdje je drugacije navedeno (naslovi 14). A4 i numeracija stranica nisu izrijekom u ovom dokumentu. Stil citiranja prepusten dogovoru s mentorom (APA je samo primjer). Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "sources": [
+      {
+        "title": "Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Jezikoslovlje (FFOS, lipanj 2021.)",
+        "url": "https://www.ffos.unios.hr/wp-content/uploads/2022/02/NOVO_5.2._Upute-za-izradu-i-oblikovanje-doktorskoga-rada-tekst-1.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Jezikoslovlje (FFOS, lipanj 2021.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Margine",
+      "Font",
+      "Velicina slova",
+      "Prored",
+      "Obostrano poravnanje"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "ffos-knjizevnost-doktorski",
+    "unitId": "ffos",
+    "programs": [
+      "Poslijediplomski sveucilisni studij Knjizevnost i kulturni identitet"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Filozofski fakultet Osijek (doktorski studij Knjizevnost i kulturni identitet), doktorski rad",
+    "verifiedAt": null,
+    "documentDate": "2022-04",
+    "rules": {
+      "margins": {
+        "top": 2.5,
+        "bottom": 2.5,
+        "left": 2.5,
+        "right": 2.5
+      },
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireA4": true,
+      "requirePageNumbers": true
+    },
+    "facts": [],
+    "note": "Upute doktorskog studija Knjizevnost i kulturni identitet (travanj 2022.). Opseg: samo taj doktorski studij FFOS-a. Imperativi: A4, margine 2,5 cm, Times New Roman 12 (osim gdje je drugacije navedeno), prored 1,5, obostrano; stranice moraju biti numerirane od uvoda. Stil citiranja prepusten dogovoru s mentorom. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "sources": [
+      {
+        "title": "Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Knjizevnost i kulturni identitet (FFOS, travanj 2022.)",
+        "url": "https://www.ffos.unios.hr/wp-content/uploads/2022/05/Upute-za-izradu-i-oblikovanje-doktorske-disertacije.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Knjizevnost i kulturni identitet (FFOS, travanj 2022.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Margine",
+      "Font",
+      "Velicina slova",
+      "Prored",
+      "Obostrano poravnanje",
+      "Format papira",
+      "Numeracija stranica"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "ffos-pedagogija-doktorski",
+    "unitId": "ffos",
+    "programs": [
+      "Poslijediplomski sveucilisni studij Pedagogija i kultura suvremene skole"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Filozofski fakultet Osijek (doktorski studij Pedagogija i kultura suvremene skole), doktorski rad",
+    "verifiedAt": null,
+    "documentDate": "2022-02",
+    "rules": {
+      "margins": {
+        "top": 2.5,
+        "bottom": 2.5,
+        "left": 2.5,
+        "right": 2.5
+      },
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5
+    },
+    "facts": [],
+    "note": "Upute doktorskog studija Pedagogija i kultura suvremene skole (veljaca 2022., docx objavljen 2022-07). Opseg: samo taj doktorski studij FFOS-a. Parametri Worda kao u ostalim FFOS doktorskim uputama (margine 2,5 cm, Times New Roman 12 osim gdje je drugacije navedeno, prored 1,5, obostrano). A4 i obveza numeracije nisu izrijekom navedeni. Stil citiranja: APA se navodi kao najcesci u polju pedagogije (\"koji doktorand treba dosljedno primjenjivati\"), izostavljen iz nacrta jer nije izrijecna obveza oblikovanja rada. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "sources": [
+      {
+        "title": "Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Pedagogija i kultura suvremene skole (FFOS, veljaca 2022.)",
+        "url": "https://www.ffos.unios.hr/wp-content/uploads/2022/07/Upute-za-oblikovanje-doktorskoga-rada-2022-Pedagogija-ozujak-1.docx"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Pedagogija i kultura suvremene skole (FFOS, veljaca 2022.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Margine",
+      "Font",
+      "Velicina slova",
+      "Prored",
+      "Obostrano poravnanje"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "ffri-doktorski",
+    "unitId": "ffri",
+    "programs": [
+      "Doktorski studij Filozofija i suvremenost",
+      "Doktorski studij Povijest i dijalektologija hrvatskoga jezika",
+      "Doktorski studij Pedagogija",
+      "Doktorski studij Psihologija"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Filozofski fakultet u Rijeci, doktorski rad",
+    "verifiedAt": null,
+    "documentDate": "2024-03",
+    "rules": {
+      "size": [
+        12
+      ],
+      "spacing": 1.15,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "requirePageNumbers": true
+    },
+    "facts": [],
+    "note": "Iz sveucilisnih Uputa za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024). Fakultet nije provjeren za vlastitu strozu uputu; pravilnici RITEH, PFRI i fizike izrijekom delegiraju oblik disertacije na te Upute. Font je preporuka (\"preporucuje se ... ili sl.\"), ostale postavke stranice su propisane. A4 nije naveden pa nema paper-size pravila. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "sources": [
+      {
+        "title": "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)",
+        "url": "https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Margine",
+      "Numeracija od Uvoda",
+      "Numeriranje stranica",
+      "Prored",
+      "Velicina slova"
+    ],
+    "advisoryScope": [
+      "Preporuceni font"
+    ]
+  },
+  {
+    "id": "ffzg-doktorski",
+    "unitId": "ffzg",
+    "programs": [
+      "Doktorski studij Arheologija",
+      "Doktorski studij Etnologija i kulturna antropologija",
+      "Doktorski studij Filozofija",
+      "Doktorski studij Glotodidaktika",
+      "Doktorski studij Hrvatska filologija u interkulturnom kontekstu",
+      "Doktorski studij Informacijske i komunikacijske znanosti",
+      "Doktorski studij Lingvistika",
+      "Doktorski studij Moderna i suvremena hrvatska povijest u europskom i svjetskom kontekstu",
+      "Doktorski studij Pedagogija",
+      "Doktorski studij Povijest umjetnosti, kulturna baština i vizualna kultura",
+      "Doktorski studij Predmoderna povijest",
+      "Doktorski studij Psihologija",
+      "Doktorski studij Sociologija"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Filozofski fakultet, doktorski rad / disertacija",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "2025-02-06",
+    "rules": {},
+    "facts": [],
+    "note": "Fakultetske Upute za predaju doktorskoga rada izrijekom delegiraju oblikovanje na DR.SC.-08; vrijednosti dolaze iz najnovije verzije DR.08 (2025-02-06). Odsjecke upute za doktorande (DSS sociologija 2025: Times New Roman 12, prored 1,5) odnose se na seminarske radove, ne na disertaciju, i nisu izvor. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "sources": [
+      {
+        "title": "Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)",
+        "url": "https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/"
+      },
+      {
+        "title": "Pravilnik o doktorskim studijima na Sveucilistu u Zagrebu (24. 9. 2024.)",
+        "url": "https://www.unizg.hr/fileadmin/rektorat/Istrazivanja/Poslijediplomski/Ured_za_doktorske_studije_i_programe/Pravilnici_Odluke_Preporuke/Pravilnik_o_doktorskim_studijima_2024_za_web.pdf"
+      },
+      {
+        "title": "Doktorski studiji Sveucilista u Zagrebu: popis akreditiranih programa po sastavnicama",
+        "url": "https://www.unizg.hr/istrazivanje/doktorski-studiji/doktorski-studiji-suz/"
+      },
+      {
+        "title": "Upute za predaju doktorskoga rada (Filozofski fakultet, Poslijediplomska referada)",
+        "url": "https://web2020.ffzg.unizg.hr/pds/wp-content/uploads/sites/12/2022/09/Upute-za-predaju-doktorskog-rada-02.doc"
+      }
+    ],
+    "sourceHierarchy": [
+      "Pravilnik o doktorskim studijima SuZ (2024)",
+      "Obrazac DR.08 (2025-02-06)",
+      "Upute za predaju doktorskoga rada (Filozofski fakultet, Poslijediplomska referada)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [],
+    "advisoryScope": []
+  },
+  {
+    "id": "fgag-doktorski",
+    "unitId": "fgag",
+    "programs": [
+      "Doktorski studij Gradjevinarstvo"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultet gradevinarstva, arhitekture i geodezije u Splitu, doktorski rad",
+    "verifiedAt": null,
+    "documentDate": "2016-04-22",
+    "rules": {
+      "size": [
+        12
+      ],
+      "spacing": 1.5
+    },
+    "facts": [],
+    "note": "Predlozak izvadjen iz ZIP datoteke \"Protokol o izradi i obrani doktorskog rada\" s fakultetske stranice doktorskog studija (zip sadrzi OBRAZAC 1 do 4 i Protokol). Pravila su u tijelu predloska (\"Velicina pisma ... Velicina proreda u tekstu treba biti 1.5 redak\"). Datum je iz datoteke u ZIP-u (22.4.2016.). Pravilnik o doktorskom studiju Gradjevinarstvo 2024. je skeniran PDF (treba OCR) i nije citan; moze sadrzavati novija pravila. Format .doc: nema A4 ni margina u tekstu. Nacrt: bodovanje nije odobreno.",
+    "sources": [
+      {
+        "title": "Obrazac 1 Tehnicka obrada doktorskog rada (disertacije), Protokol o izradi i obrani doktorskog rada (FGAG Split)",
+        "url": "https://gradst.unist.hr/LinkClick.aspx?fileticket=QWnMWNdOx4E%3d&tabid=736&portalid=9&mid=6642"
+      }
+    ],
+    "sourceHierarchy": [
+      "Obrazac 1 Tehnicka obrada doktorskog rada (disertacije), Protokol o izradi i obrani doktorskog rada (FGAG Split)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Prored",
+      "Velicina slova"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "fizri-doktorski",
+    "unitId": "fizri",
+    "programs": [
+      "Doktorski studij Fizika"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultet za fiziku u Rijeci, doktorski rad",
+    "verifiedAt": null,
+    "documentDate": "2024-03",
+    "rules": {
+      "size": [
+        12
+      ],
+      "spacing": 1.15,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "requirePageNumbers": true
+    },
+    "facts": [],
+    "note": "Iz sveucilisnih Uputa za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024). Fakultet nije provjeren za vlastitu strozu uputu; pravilnici RITEH, PFRI i fizike izrijekom delegiraju oblik disertacije na te Upute. Font je preporuka (\"preporucuje se ... ili sl.\"), ostale postavke stranice su propisane. A4 nije naveden pa nema paper-size pravila. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "sources": [
+      {
+        "title": "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)",
+        "url": "https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Margine",
+      "Numeracija od Uvoda",
+      "Numeriranje stranica",
+      "Prored",
+      "Velicina slova"
+    ],
+    "advisoryScope": [
+      "Preporuceni font"
+    ]
+  },
+  {
+    "id": "fmtu-doktorski",
+    "unitId": "fmtu",
+    "programs": [
+      "Doktorski studij Menadzment odrzivog razvoja",
+      "Doktorski studij Poslovna ekonomija u turizmu i ugostiteljstvu"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultet za menadzment u turizmu i ugostiteljstvu, Opatija, doktorski rad",
+    "verifiedAt": null,
+    "documentDate": "2024-03",
+    "rules": {
+      "size": [
+        12
+      ],
+      "spacing": 1.15,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "requirePageNumbers": true
+    },
+    "facts": [],
+    "note": "Iz sveucilisnih Uputa za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024). Fakultet nije provjeren za vlastitu strozu uputu; pravilnici RITEH, PFRI i fizike izrijekom delegiraju oblik disertacije na te Upute. Font je preporuka (\"preporucuje se ... ili sl.\"), ostale postavke stranice su propisane. A4 nije naveden pa nema paper-size pravila. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "sources": [
+      {
+        "title": "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)",
+        "url": "https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Margine",
+      "Numeracija od Uvoda",
+      "Numeriranje stranica",
+      "Prored",
+      "Velicina slova"
+    ],
+    "advisoryScope": [
+      "Preporuceni font"
+    ]
+  },
+  {
+    "id": "foozos-doktorski",
+    "unitId": "foozos",
+    "programs": [
+      "Poslijediplomski doktorski studij Obrazovne znanosti i perspektive obrazovanja"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "FOOZOS Osijek, doktorski rad (monografija)",
+    "verifiedAt": null,
+    "documentDate": "2026-04",
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "bottom": 2.5,
+        "left": 2.5,
+        "right": 2.5
+      },
+      "requireA4": true,
+      "requirePageNumbers": true,
+      "requireToc": true,
+      "recommendedCitation": "apa"
+    },
+    "facts": [],
+    "note": "Upute za doktorski rad kao monografiju (objavljeno 2026-04 prema putanji datoteke). Postavke stranica: Times New Roman (preporuka), 12 tocaka, prored 1,5, margine 2,5 cm; stranice numerirane; literatura prema APA; obavezni elementi (sadrzaj, uvod, rezultati, rasprava, zakljucak, literatura...). Naslovnica na koricama ima margine 3 cm (izuzeta). Opseg: doktorski rad kao monografija; oblik na temelju objavljenih radova nije u ovom dokumentu. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "sources": [
+      {
+        "title": "Upute za pisanje doktorskog rada - monografija (FOOZOS Osijek)",
+        "url": "https://www.foozos.hr/wp-content/uploads/2026/04/Upute-za-pisanje-doktorskog-rada.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za pisanje doktorskog rada - monografija (FOOZOS Osijek)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Velicina slova",
+      "Prored",
+      "Margine",
+      "Format papira",
+      "Numeracija stranica",
+      "Sadrzaj",
+      "Stil citiranja"
+    ],
+    "advisoryScope": [
+      "Font"
+    ]
+  },
+  {
+    "id": "fpz-doktorski",
+    "unitId": "fpz",
+    "programs": [
+      "Doktorski studij Promet"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultet prometnih znanosti, doktorski rad / disertacija",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "2025-02-06",
+    "rules": {},
+    "facts": [],
+    "note": "Fakultetski Pravilnik o doktorskom studiju (www25.fpz.hr, 2026-04) nije dohvatljiv (HTTP 403 za automatizirani pristup), pa nije snimljen. Profil se oslanja na sveucilisni Pravilnik (cl. 15. st. 3.) i obrazac DR.08. Treba rucno provjeriti ima li FPZ vlastite strozje upute. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "sources": [
+      {
+        "title": "Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)",
+        "url": "https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/"
+      },
+      {
+        "title": "Pravilnik o doktorskim studijima na Sveucilistu u Zagrebu (24. 9. 2024.)",
+        "url": "https://www.unizg.hr/fileadmin/rektorat/Istrazivanja/Poslijediplomski/Ured_za_doktorske_studije_i_programe/Pravilnici_Odluke_Preporuke/Pravilnik_o_doktorskim_studijima_2024_za_web.pdf"
+      },
+      {
+        "title": "Doktorski studiji Sveucilista u Zagrebu: popis akreditiranih programa po sastavnicama",
+        "url": "https://www.unizg.hr/istrazivanje/doktorski-studiji/doktorski-studiji-suz/"
+      }
+    ],
+    "sourceHierarchy": [
+      "Pravilnik o doktorskim studijima SuZ (2024)",
+      "Obrazac DR.08 (2025-02-06)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [],
+    "advisoryScope": []
+  },
+  {
+    "id": "gradri-doktorski",
+    "unitId": "gradri",
+    "programs": [
+      "Doktorski studij Gradjevinarstvo"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Gradjevinski fakultet u Rijeci, doktorski rad",
+    "verifiedAt": null,
+    "documentDate": "2024-03",
+    "rules": {
+      "size": [
+        12
+      ],
+      "spacing": 1.15,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "requirePageNumbers": true
+    },
+    "facts": [],
+    "note": "Iz sveucilisnih Uputa za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024). Fakultet nije provjeren za vlastitu strozu uputu; pravilnici RITEH, PFRI i fizike izrijekom delegiraju oblik disertacije na te Upute. Font je preporuka (\"preporucuje se ... ili sl.\"), ostale postavke stranice su propisane. A4 nije naveden pa nema paper-size pravila. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "sources": [
+      {
+        "title": "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)",
+        "url": "https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Margine",
+      "Numeracija od Uvoda",
+      "Numeriranje stranica",
+      "Prored",
+      "Velicina slova"
+    ],
+    "advisoryScope": [
+      "Preporuceni font"
+    ]
+  },
+  {
+    "id": "inf-doktorski",
+    "unitId": "inf",
+    "programs": [
+      "Doktorski studij Informatika"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultet informatike i digitalnih tehnologija, Rijeka, doktorski rad",
+    "verifiedAt": null,
+    "documentDate": "2024-03",
+    "rules": {
+      "size": [
+        12
+      ],
+      "spacing": 1.15,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "requirePageNumbers": true
+    },
+    "facts": [],
+    "note": "Iz sveucilisnih Uputa za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024). Fakultet nije provjeren za vlastitu strozu uputu; pravilnici RITEH, PFRI i fizike izrijekom delegiraju oblik disertacije na te Upute. Font je preporuka (\"preporucuje se ... ili sl.\"), ostale postavke stranice su propisane. A4 nije naveden pa nema paper-size pravila. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "sources": [
+      {
+        "title": "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)",
+        "url": "https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Margine",
+      "Numeracija od Uvoda",
+      "Numeriranje stranica",
+      "Prored",
+      "Velicina slova"
+    ],
+    "advisoryScope": [
+      "Preporuceni font"
+    ]
+  },
+  {
+    "id": "kbfst-doktorski",
+    "unitId": "kbfst",
+    "programs": [
+      "Doktorski studij Krscanstvo i suvremena kultura",
+      "Doktorski studij Povijest teologije i krscanskih institucija"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Katolicki bogoslovni fakultet u Splitu, doktorski rad",
+    "verifiedAt": null,
+    "documentDate": "2022-04-07",
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireToc": true
+    },
+    "facts": [],
+    "note": "Pravilnik s izmjenama (Fakultetsko vijece 7.4.2022., Veliki kancelar 14.4.2022.). Prilog \"Pojedinosti o tehnickim postavkama pisanoga licencijatskog/doktorskog rada\" (PDF str. 19) cini sastavni dio Pravilnika. Tekstualni sloj ima mjestimicne OCR pogreske (npr. \"nasłovna\"); citirani retci su ispravni. Starija inacica (Pravilnik_PDS_19_01_2016) ima iste vrijednosti. Margine su od ruba lista do teksta; korice i hrbat imaju vlastite obrasce. Nacrt: bodovanje nije odobreno.",
+    "sources": [
+      {
+        "title": "Izmjene i dopune Pravilnika o poslijediplomskom sveucilisnom studiju KBF-a (7.4.2022.), Pojedinosti o tehnickim postavkama licencijatskog/doktorskog rada",
+        "url": "https://www.kbf.unist.hr/images/dok/pravilnici/KBFST-2022-DOK-Izmjene_i_dopune_pravilnika_o_poslijediplomskom_sveucilisnom_studiju_KBF-a.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Izmjene i dopune Pravilnika o poslijediplomskom sveucilisnom studiju KBF-a (7.4.2022.), Pojedinosti o tehnickim postavkama licencijatskog/doktorskog rada"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Font",
+      "Paginirani sadrzaj",
+      "Prored",
+      "Velicina slova"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "kifst-doktorski",
+    "unitId": "kifst",
+    "programs": [
+      "Doktorski studij Kineziologija"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Kineziolosi fakultet u Splitu, doktorski rad",
+    "verifiedAt": null,
+    "documentDate": "2020-09-17",
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      }
+    },
+    "facts": [],
+    "note": "Dostupno na stranici doktorskog studija pod \"Obrasci (stari DSK)\"; fakultet je 2025. donio novi Pravilnik o doktorskom studiju kineziologije (skenirani PDF, treba OCR) koji nije provjeren i moze imati noviju uputu. Datum je iz metapodataka docx (zadnja izmjena 17.9.2020.). Naslovnica ima vlastite fontove. Nacrt: bodovanje nije odobreno.",
+    "sources": [
+      {
+        "title": "Upute za izradu doktorske disertacije (Kineziolosi fakultet Split)",
+        "url": "http://web.kifst.unist.hr/wp-content/uploads/2020/09/Upute.docx"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za izradu doktorske disertacije (Kineziolosi fakultet Split)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Font",
+      "Margine",
+      "Prored",
+      "Velicina slova"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "ktfst-doktorski",
+    "unitId": "ktfst",
+    "programs": [
+      "Doktorski studij Kemijsko inzenjerstvo",
+      "Doktorski studij Kemija"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Kemijsko-tehnoloski fakultet u Splitu, doktorski rad",
+    "verifiedAt": null,
+    "documentDate": "2023-12-20",
+    "rules": {
+      "requireA4": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "requirePageNumbers": true
+    },
+    "facts": [],
+    "note": "Fakultetske upute za doktorski rad objavljene na stranici doktorskog studija KTF (Upute za pisanje doktorskog rada). Pravilnik o doktorskom studiju (studeni 2023.) izrijekom upucuje na \"javno objavljene upute Fakulteta o formalnom oblikovanju doktorskog rada\". Datum je iz metapodataka docx datoteke (20.12.2023.), dokument sam datum ne navodi. Naslovnica ima sve margine 3,0 cm (izuzeto). Nacrt: bodovanje nije odobreno.",
+    "sources": [
+      {
+        "title": "Upute o formalnom oblikovanju doktorskog rada (KTF Split)",
+        "url": "https://www.ktf.unist.hr/images/stories/repozitorij/Formalno_oblikovanje_rada.docx"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute o formalnom oblikovanju doktorskog rada (KTF Split)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Font",
+      "Format papira",
+      "Margine",
+      "Numeracija od Uvoda",
+      "Numeriranje stranica",
+      "Poglavlja teksta rada",
+      "Prored",
+      "Velicina slova"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "mvi-seminarski",
+    "unitId": "mvi",
+    "programs": [
+      "Protestantska teologija"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "Teoloski fakultet Matija Vlacic Ilirik, seminarski rad (pismeni rad)",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "2025",
+    "rules": {
+      "paperSizes": [
+        "A4"
+      ],
+      "justify": true,
+      "font": [
+        "Calibri",
+        "Times New Roman",
+        "Courier New",
+        "Arial",
+        "Bookman Old Style"
+      ],
+      "size": [
+        12
+      ],
+      "footnoteSize": 10,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "marginsMinimum": true,
+      "requirePageNumbers": true,
+      "recommendedCitation": "chicago-notes"
+    },
+    "facts": [],
+    "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Izvor mvi-upute-pismeni-radovi-2025 vrijedi za SVE pismene radove Centra, pa i seminarske (\"obvezujuće za sve pismene radove koje će studenti Centra ubuduće predavati\"); dokument ne imenuje vrstu rada. Izvor je u registru od integracije grane val 1 st-du. Font, velicina i citatni stil su u izvoru preporuka; po odluci vlasnika boduju se kao obveza (nota pravila). Margine 2,5 do 3,5 cm: bodovana je donja granica (marginsMinimum), kao kod mvi-diplomski.",
+    "sources": [],
+    "sourceHierarchy": [
+      "Upute za izradu pismenih radova (Prototip pismenog rada, MVI, 2025)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Format papira",
+      "Obostrano poravnanje",
+      "Velicina slova u fusnotama",
+      "Margine",
+      "Numeriranje stranica"
+    ],
+    "advisoryScope": [
+      "Vrsta slova",
+      "Velicina slova",
+      "Nacin citiranja (Chicago)"
+    ]
+  },
+  {
+    "id": "pfri-doktorski",
+    "unitId": "pfri",
+    "programs": [
+      "Doktorski studij Pomorstvo"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Pomorski fakultet u Rijeci, doktorski rad",
+    "verifiedAt": null,
+    "documentDate": "2024-03",
+    "rules": {
+      "size": [
+        12
+      ],
+      "spacing": 1.15,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "requirePageNumbers": true
+    },
+    "facts": [],
+    "note": "Iz sveucilisnih Uputa za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024). Fakultet nije provjeren za vlastitu strozu uputu; pravilnici RITEH, PFRI i fizike izrijekom delegiraju oblik disertacije na te Upute. Font je preporuka (\"preporucuje se ... ili sl.\"), ostale postavke stranice su propisane. A4 nije naveden pa nema paper-size pravila. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "sources": [
+      {
+        "title": "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)",
+        "url": "https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Margine",
+      "Numeracija od Uvoda",
+      "Numeriranje stranica",
+      "Prored",
+      "Velicina slova"
+    ],
+    "advisoryScope": [
+      "Preporuceni font"
+    ]
+  },
+  {
+    "id": "pmf-doktorski",
+    "unitId": "pmf",
+    "programs": [
+      "Doktorski studij Biologija",
+      "Doktorski studij Kemija",
+      "Doktorski studij Matematika",
+      "Doktorski studij Fizika",
+      "Doktorski studij Geologija",
+      "Doktorski studij Geografija: prostor, regija, okoliš, pejzaž",
+      "Doktorski studij Oceanologija"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Prirodoslovno-matematički fakultet, doktorski rad / disertacija",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "2025-02-06",
+    "rules": {},
+    "facts": [],
+    "note": "Opseg: sveucilisni DR.08 za sve PMF doktorske studije. Odsjeci imaju vlastite dokumente (Biologija: Naputak za pisanje doktorskog rada, srpanj 2016, chem.pmf.hr, HTTP 403; Kemija: predlozak naslovnice docx; Geologija: postupak prijave), koji nisu snimljeni; treba rucno provjeriti jesu li strozi od DR.08 pa ih dodati kao pmf-<odsjek>-doktorski. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "sources": [
+      {
+        "title": "Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)",
+        "url": "https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/"
+      },
+      {
+        "title": "Pravilnik o doktorskim studijima na Sveucilistu u Zagrebu (24. 9. 2024.)",
+        "url": "https://www.unizg.hr/fileadmin/rektorat/Istrazivanja/Poslijediplomski/Ured_za_doktorske_studije_i_programe/Pravilnici_Odluke_Preporuke/Pravilnik_o_doktorskim_studijima_2024_za_web.pdf"
+      },
+      {
+        "title": "Doktorski studiji Sveucilista u Zagrebu: popis akreditiranih programa po sastavnicama",
+        "url": "https://www.unizg.hr/istrazivanje/doktorski-studiji/doktorski-studiji-suz/"
+      }
+    ],
+    "sourceHierarchy": [
+      "Pravilnik o doktorskim studijima SuZ (2024)",
+      "Obrazac DR.08 (2025-02-06)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [],
+    "advisoryScope": []
+  },
+  {
+    "id": "pravos-doktorski",
+    "unitId": "pravos",
+    "programs": [
+      "Poslijediplomski sveucilisni (doktorski) studij Pravo"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Pravni fakultet Osijek, doktorska disertacija",
+    "verifiedAt": null,
+    "documentDate": null,
+    "rules": {
+      "requireA4": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "bottom": 2.5,
+        "left": 2.5,
+        "right": 2.5
+      },
+      "requirePageNumbers": true
+    },
+    "facts": [],
+    "note": "Upute doktorskog studija Pravo (bez datuma). Postavke stranice: A4, font Times New Roman (preporuceno, obavezna samo potpora hrvatskih znakova), 12 tocaka, prored 1,5, margine 2,5 cm; stranice se numeriraju arapskim brojkama od Uvoda (donji desni kut je preporuka, naslovna se ne numerira). Uz upute postoji Hodogram predaje i ocjene disertacije (file=5236), procesni dokument bez format-pravila, nije snimljen. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "sources": [
+      {
+        "title": "Upute za oblikovanje doktorske disertacije, Poslijediplomski sveucilisni (doktorski) studij Pravo (Pravni fakultet Osijek)",
+        "url": "https://www.pravos.unios.hr/wp-content/plugins/ciceroscope/download.php?file=5235"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za oblikovanje doktorske disertacije, Poslijediplomski sveucilisni (doktorski) studij Pravo (Pravni fakultet Osijek)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Format papira",
+      "Velicina slova",
+      "Prored",
+      "Margine",
+      "Numeracija stranica"
+    ],
+    "advisoryScope": [
+      "Font"
+    ]
+  },
+  {
+    "id": "pravri-doktorski",
+    "unitId": "pravri",
+    "programs": [
+      "Doktorski studij Pravo"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Pravni fakultet u Rijeci, doktorski rad",
+    "verifiedAt": null,
+    "documentDate": "2024-03",
+    "rules": {
+      "size": [
+        12
+      ],
+      "spacing": 1.15,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "requirePageNumbers": true
+    },
+    "facts": [],
+    "note": "Iz sveucilisnih Uputa za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024). Fakultet nije provjeren za vlastitu strozu uputu; pravilnici RITEH, PFRI i fizike izrijekom delegiraju oblik disertacije na te Upute. Font je preporuka (\"preporucuje se ... ili sl.\"), ostale postavke stranice su propisane. A4 nije naveden pa nema paper-size pravila. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "sources": [
+      {
+        "title": "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)",
+        "url": "https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Margine",
+      "Numeracija od Uvoda",
+      "Numeriranje stranica",
+      "Prored",
+      "Velicina slova"
+    ],
+    "advisoryScope": [
+      "Preporuceni font"
+    ]
+  },
+  {
+    "id": "rgnf-doktorski",
+    "unitId": "rgnf",
+    "programs": [
+      "Doktorski studij Primijenjene geoznanosti, rudarsko i naftno inženjerstvo"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Rudarsko-geološko-naftni fakultet, doktorski rad / disertacija",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "2025-02-06",
+    "rules": {},
+    "facts": [],
+    "note": "Fakultetske Upute za izradu doktorskoga rada (2025.) delegiraju graficki izgled na DR.08; sadrzaj i obvezne cjeline iz njih, format iz DR.08. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "sources": [
+      {
+        "title": "Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)",
+        "url": "https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/"
+      },
+      {
+        "title": "Pravilnik o doktorskim studijima na Sveucilistu u Zagrebu (24. 9. 2024.)",
+        "url": "https://www.unizg.hr/fileadmin/rektorat/Istrazivanja/Poslijediplomski/Ured_za_doktorske_studije_i_programe/Pravilnici_Odluke_Preporuke/Pravilnik_o_doktorskim_studijima_2024_za_web.pdf"
+      },
+      {
+        "title": "Doktorski studiji Sveucilista u Zagrebu: popis akreditiranih programa po sastavnicama",
+        "url": "https://www.unizg.hr/istrazivanje/doktorski-studiji/doktorski-studiji-suz/"
+      },
+      {
+        "title": "Upute za izradu doktorskoga rada na RGN fakultetu (2025.)",
+        "url": "https://www.rgn.hr/images/poslijediplomski/upute/Upute_za_izradu_doktorskoga_rada.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Pravilnik o doktorskim studijima SuZ (2024)",
+      "Obrazac DR.08 (2025-02-06)",
+      "Upute za izradu doktorskoga rada na RGN fakultetu (2025.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [],
+    "advisoryScope": []
+  },
+  {
+    "id": "riteh-doktorski",
+    "unitId": "riteh",
+    "programs": [
+      "Doktorski studij Tehnicke znanosti"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Tehnicki fakultet u Rijeci, doktorski rad",
+    "verifiedAt": null,
+    "documentDate": "2024-03",
+    "rules": {
+      "size": [
+        12
+      ],
+      "spacing": 1.15,
+      "margins": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "requirePageNumbers": true
+    },
+    "facts": [],
+    "note": "Iz sveucilisnih Uputa za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024). Fakultet nije provjeren za vlastitu strozu uputu; pravilnici RITEH, PFRI i fizike izrijekom delegiraju oblik disertacije na te Upute. Font je preporuka (\"preporucuje se ... ili sl.\"), ostale postavke stranice su propisane. A4 nije naveden pa nema paper-size pravila. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "sources": [
+      {
+        "title": "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)",
+        "url": "https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Margine",
+      "Numeracija od Uvoda",
+      "Numeriranje stranica",
+      "Prored",
+      "Velicina slova"
+    ],
+    "advisoryScope": [
+      "Preporuceni font"
+    ]
+  },
+  {
+    "id": "sumfak-doktorski",
+    "unitId": "sumfak",
+    "programs": [
+      "Doktorski studij Šumarstvo i drvna tehnologija"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultet šumarstva i drvne tehnologije, doktorski rad / disertacija",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "2025-02-06",
+    "rules": {},
+    "facts": [],
+    "note": "Fakultetski pravilnik (2016) delegira na DR.SC.-08 (privitak je stara verzija); mjerodavna je DR.08 iz 2025. Stranica nastavnika ~pilan (Arial, lijeva margina 3 cm) je mentor-or-course, zastarjela, nije snimljena. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "sources": [
+      {
+        "title": "Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)",
+        "url": "https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/"
+      },
+      {
+        "title": "Pravilnik o doktorskim studijima na Sveucilistu u Zagrebu (24. 9. 2024.)",
+        "url": "https://www.unizg.hr/fileadmin/rektorat/Istrazivanja/Poslijediplomski/Ured_za_doktorske_studije_i_programe/Pravilnici_Odluke_Preporuke/Pravilnik_o_doktorskim_studijima_2024_za_web.pdf"
+      },
+      {
+        "title": "Doktorski studiji Sveucilista u Zagrebu: popis akreditiranih programa po sastavnicama",
+        "url": "https://www.unizg.hr/istrazivanje/doktorski-studiji/doktorski-studiji-suz/"
+      },
+      {
+        "title": "Pravilnik o doktorskom studiju na Sveucilistu u Zagrebu Sumarskom fakultetu (studeni 2016.)",
+        "url": "https://www.sumfak.unizg.hr/site/assets/files/3555/pravilnik_o_doktorskom_studiju_na_suzg_sf_2016_19.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Pravilnik o doktorskim studijima SuZ (2024)",
+      "Obrazac DR.08 (2025-02-06)",
+      "Pravilnik o doktorskom studiju na Sveucilistu u Zagrebu Sumarskom fakultetu (studeni 2016.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [],
+    "advisoryScope": []
+  },
+  {
+    "id": "unidu-fepr-seminarski",
+    "unitId": "unidu",
+    "programs": [
+      "Fakultet elektrotehnike i primijenjenog racunarstva (seminarski rad, Dubrovnik)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "Sveuciliste u Dubrovniku, FEPR, seminarski rad",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "2024-10-01",
+    "rules": {
+      "checkFont": false,
+      "checkSize": false,
+      "checkSpacing": false,
+      "checkMargins": false,
+      "checkJustify": false,
+      "requireToc": true,
+      "requirePageNumbers": true,
+      "requiredSections": [
+        {
+          "key": "intro",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        }
+      ]
+    },
+    "facts": [],
+    "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 3 od 5 pravila (sadrzaj, numeracija stranica, Uvod). Ostaju draft: natpisi tablica i slika (dva unosa element-caption-rules, kompajler zamjenjuje vrijednost; razlog u noti pravila). Opseg: samo Fakultet elektrotehnike i primijenjenog racunarstva (predlozak za ocjenske radove 2024-10, izricito imenuje seminarski rad). Izvor unidu-fepr-predlozak-ocjenski-2024 je u registru od integracije grane val 1 st-du. Predlozak ne propisuje font, velicinu, prored ni margine, pa se te osi ne provjeravaju.",
+    "sources": [
+      {
+        "title": "Predlozak za ocjenske radove (seminarski, zavrsni, diplomski), FEPR, 2024-10",
+        "url": "https://www.unidu.hr/wp-content/plugins/quarascope/download.php?file=25910"
+      }
+    ],
+    "sourceHierarchy": [
+      "Predlozak za ocjenske radove (seminarski, zavrsni, diplomski), FEPR, 2024-10"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Automatski sadrzaj",
+      "Numeriranje stranica",
+      "Uvod",
+      "Natpis tablice iznad, slike ispod"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "unin-doktorski",
+    "unitId": "unin",
+    "programs": [
+      "Poslijediplomski sveucilisni doktorski studij Mediji i komunikacija"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "Sveuciliste Sjever, doktorski rad",
+    "verifiedAt": null,
+    "documentDate": null,
+    "rules": {
+      "requireA4": true,
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "bottom": 2.5,
+        "left": 2.5,
+        "right": 2.5
+      },
+      "requirePageNumbers": true,
+      "requireToc": true
+    },
+    "facts": [],
+    "note": "Sveucilisni obrazac 12 (bez datuma). Tehnicka obrada: A4, Times New Roman 12, prored 1,5, margine 2,5 cm, sve stranice numerirane u donjem desnom kutu (predtekst rimski, tekst arapski). Korice imaju drugacije postavke (Arial 16, margine 3 cm), izuzete. Vrijedi za monografiju i skandinavski model. Citiranje prepusteno literaturi struke. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "sources": [
+      {
+        "title": "Upute o izradi i opremanju doktorskih radova Sveucilista Sjever (Obrazac 12)",
+        "url": "https://www.unin.hr/wp-content/uploads/Obrazac-12-Upute-za-oblikovanje-doktorske-disertacije-3-1.docx"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute o izradi i opremanju doktorskih radova Sveucilista Sjever (Obrazac 12)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Format papira",
+      "Font",
+      "Velicina slova",
+      "Prored",
+      "Margine",
+      "Numeracija stranica",
+      "Sadrzaj"
     ],
     "advisoryScope": []
   }

@@ -112,11 +112,13 @@
       "sourceId": "ktfst-upute-formalno-oblikovanje-doktorski",
       "sourcePage": "odjeljak 'Postavke stranice' (Upute o formalnom oblikovanju doktorskog rada)",
       "quote": "Lijeva margina: 3,0 cm Desna margina: 2,5 cm Gornja i donja margina: 2,5 cm",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "e62f0db1dd7fb80294aa3dd55514b5e3541aecf3c7fa7a6b7d3ec7b173d5c11b",
-      "lastVerified": null,
-      "note": "Nije bodovano: citat spaja tri stavke popisa (lijeva, desna, gornja i donja margina), nije doslovan podniz jednog odlomka (odluka koordinatora 2026-12-09)."
+      "lastVerified": "2026-12-09",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 20, \"Boduj margine svugdje\"): margine su u izvoru razdvojene u 3 susjedna odlomka iste stavke popisa (odjeljak 'Postavke stranice' (Upute o formalnom oblikovanju doktorskog rada)), pa se boduju. Citat spaja te odlomke redom; svaki je doslovan podniz svog odlomka snimke: \"Lijeva margina: 3,0 cm\"; \"Desna margina: 2,5 cm\"; \"Gornja i donja margina: 2,5 cm\". Mjerna mjesta: snimka data/sources/ktfst/ktfst-upute-formalno-oblikovanje-doktorski.docx, verifiedHash = snapshotHash. Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba); verifiedBy po nalogu vlasnika.",
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": null
     },
     {
       "ruleId": "ktfst-doktorski--page-numbers",

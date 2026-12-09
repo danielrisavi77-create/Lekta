@@ -96,7 +96,7 @@
     {
       "ruleId": "unin-doktorski--margins",
       "sourceId": "unin-upute-doktorski-obrazac12",
-      "sourcePage": null,
+      "sourcePage": "odjeljak 8. Tehnicka obrada doktorskog rada, Postavke stranice (Obrazac 12)",
       "quote": "Lijeva i desna margina: 2,5 cm Gornja i donja margina: 2,5 cm",
       "modality": "directive",
       "scope": "whole",
@@ -112,9 +112,13 @@
       "label": "Margine",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false,
-      "note": "Nije bodovano: citat spaja vise stavki popisa (odvojeni odlomci snimke), nije doslovan podniz jednog odlomka."
+      "status": "verified",
+      "scored": true,
+      "note": "Odluka vlasnika 2026-12-09 (odluka 20, \"Boduj margine svugdje\"): margine su u izvoru razdvojene u 2 susjedna odlomka iste stavke popisa (odjeljak 8. Tehnicka obrada doktorskog rada, Postavke stranice (Obrazac 12)), pa se boduju. Citat spaja te odlomke redom; svaki je doslovan podniz svog odlomka snimke: \"Lijeva i desna margina: 2,5 cm\"; \"Gornja i donja margina: 2,5 cm\". Mjerna mjesta: snimka data/sources/unin/unin-upute-doktorski-obrazac12.docx, verifiedHash = snapshotHash. Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba); verifiedBy po nalogu vlasnika.",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": null,
+      "verifiedHash": "e0e48490642c613ac0f498cf691219db052123d08c9b1d3ac05f20fc0ad78079"
     },
     {
       "ruleId": "unin-doktorski--page-numbers",

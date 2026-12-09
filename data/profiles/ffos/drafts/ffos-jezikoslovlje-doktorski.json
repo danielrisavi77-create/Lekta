@@ -4,7 +4,7 @@
     {
       "ruleId": "ffos-jezikoslovlje-doktorski--margins",
       "sourceId": "ffos-jezikoslovlje-upute-doktorski-2021",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 2",
       "quote": "Lijeva i desna margina: 2,5 cm Gornja i donja margina: 2,5 cm",
       "modality": "directive",
       "scope": "whole",
@@ -20,9 +20,13 @@
       "label": "Margine",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false,
-      "note": "Nije bodovano: citat spaja vise stavki popisa (odvojeni odlomci snimke), nije doslovan podniz jednog odlomka."
+      "status": "verified",
+      "scored": true,
+      "note": "Odluka vlasnika 2026-12-09 (odluka 20, \"Boduj margine svugdje\"): margine su u izvoru razdvojene u 2 susjedna odlomka iste stavke popisa (PDF str. 2), pa se boduju. Citat spaja te odlomke redom; svaki je doslovan podniz svog odlomka snimke: \"Lijeva i desna margina: 2,5 cm\"; \"Gornja i donja margina: 2,5 cm\". Mjerna mjesta: snimka data/sources/ffos/ffos-jezikoslovlje-upute-doktorski-2021.pdf, verifiedHash = snapshotHash. Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba); verifiedBy po nalogu vlasnika.",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": null,
+      "verifiedHash": "4110c85c5185dcfd885801439403a187e4cd7ae20539c96552c4624f6794ac1f"
     },
     {
       "ruleId": "ffos-jezikoslovlje-doktorski--font",
