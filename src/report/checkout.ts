@@ -194,6 +194,8 @@ export type CreateCheckoutOutcome =
     }
   | { kind: 'unauthorized' }
   | { kind: 'forbidden' }
+  /** Audit naplate M2: sesija je anonimna ili racun nema e-mail; placanje trazi povezan e-mail. */
+  | { kind: 'email_required' }
   | { kind: 'not_found' }
   | { kind: 'tier_mismatch'; suggestedWorkType: string }
   | { kind: 'error'; status?: number; message: string };
@@ -264,7 +266,10 @@ export async function createCheckout(
     return { kind: 'error', status: 200, message: 'nedostaje clientSecret' };
   }
   if (res.status === 401) return { kind: 'unauthorized' };
-  if (res.status === 403) return { kind: 'forbidden' };
+  if (res.status === 403) {
+    const data = (await res.json().catch(() => ({}))) as { error?: string };
+    return data?.error === 'email_required' ? { kind: 'email_required' } : { kind: 'forbidden' };
+  }
   if (res.status === 404) return { kind: 'not_found' };
   // 409: nedvosmislen nesklad vrste rada (tier_mismatch). Razlikuje se po error polju; klijent
   // na tier_mismatch ponudi predlozeni tier ili potvrdu.

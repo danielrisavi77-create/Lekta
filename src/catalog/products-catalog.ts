@@ -140,3 +140,21 @@ export async function fetchRetailCatalog(
 export function formatPriceEur(priceEur: number): string {
   return `${priceEur.toFixed(2).replace('.', ',')} EUR`;
 }
+
+/**
+ * Osnovni retail slot za vrstu rada iz zivog kataloga (paywall: cijena i prozor ponovnih provjera).
+ * Prvo tocan id `slot_<vrsta>`, jer ista vrsta ima i `slot_<vrsta>_do_obrane` s duljim prozorom;
+ * inace prvi aktivni retail slot te vrste (raniji put `livePriceEur`). Cijena i prozor u istoj
+ * ponudi uvijek dolaze iz ISTOG retka. Bez kataloga null: sucelje pada na `WORK_TYPE_TIERS`.
+ */
+export function liveRetailSlot(catalog: readonly Product[] | null, workType: string): Product | null {
+  if (!catalog) return null;
+  const eligible = (p: Product) => p.kind === 'slot' && p.audience === 'retail' && p.active && p.workType === workType;
+  return catalog.find((p) => eligible(p) && p.id === `slot_${workType}`) ?? catalog.find(eligible) ?? null;
+}
+
+/** Prozor ponovnih provjera (dani) iz zivog kataloga; null kad ga nema ili nije cijeli pozitivan broj. */
+export function liveSlotWindowDays(catalog: readonly Product[] | null, workType: string): number | null {
+  const days = liveRetailSlot(catalog, workType)?.slotWindowDays;
+  return typeof days === 'number' && Number.isInteger(days) && days > 0 ? days : null;
+}

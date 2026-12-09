@@ -18,6 +18,7 @@
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.110.2';
 import { corsHeadersFor } from '../_shared/cors.ts';
 import { buildAdminRpcCall } from '../../../src/admin/admin-dispatch.ts';
+import { readPaymentInboxAlarm } from '../../../src/admin/payment-inbox-alarm.ts';
 
 const SUPABASE_URL = Deno.env.get('SUPABASE_URL')!;
 const SERVICE_ROLE = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!;
@@ -60,6 +61,13 @@ Deno.serve(async (req) => {
     if (statsErr || !stats) {
       console.error('[admin-stats] rpc', call.rpcName, statsErr);
       return json({ error: 'stats_failed' }, 500);
+    }
+
+    // Alarm naplate (audit M3): nerijeseni placeni dogadjaji iz webhook_events, po ishodu i s
+    // najstarijim vremenom. Samo uz pregled (overview), koji Control Center otvara prvi. Pad
+    // citanja ne rusi pregled: alarm je tada { ok: false } i sucelje pokazuje NE ZNAM, ne nulu.
+    if (call.view === 'overview' && typeof stats === 'object' && !Array.isArray(stats)) {
+      (stats as Record<string, unknown>).paymentInbox = await readPaymentInboxAlarm(admin, Date.now());
     }
 
     // Legacy put (call.view undefined): oblik ostaje BAJT-IDENTICAN dosadasnjem {ok,stats} da

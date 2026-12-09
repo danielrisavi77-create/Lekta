@@ -125,12 +125,12 @@ describe('cjenovni tierovi i prozori', () => {
     expect(WORK_TYPE_TIERS.zavrsni.priceEur).toBe(5.99);
     expect(WORK_TYPE_TIERS.diplomski.priceEur).toBe(9.99);
     expect(WORK_TYPE_TIERS.doktorski.priceEur).toBe(24.99);
-    expect(WORK_TYPE_TIERS.doktorski.windowDays).toBe(14);
+    expect(WORK_TYPE_TIERS.doktorski.windowDays).toBe(30);
   });
   it('windowDaysFor i tierFor', () => {
     // diplomski 14: usklađeno s products katalogom (0002 slot_diplomski slot_window_days=14)
     expect(windowDaysFor('diplomski')).toBe(14);
-    expect(windowDaysFor('doktorski')).toBe(14);
+    expect(windowDaysFor('doktorski')).toBe(30);
     expect(windowDaysFor('nepoznato')).toBe(7);
     expect(tierFor('zavrsni')?.priceEur).toBe(5.99);
     expect(isReportWorkType('diplomski')).toBe(true);
