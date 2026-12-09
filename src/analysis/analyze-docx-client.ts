@@ -47,7 +47,19 @@ class AnalysisSupersededError extends AnalysisCancelledError {
   }
 }
 
-import { attachHeadingStructure } from './heading-structure';
+/**
+ * Struktura naslova se uvozi LIJENO: trci tek nakon sto analiza vrati rezultat, pa ne treba pri
+ * prvom crtanju. Staticki uvoz je vukao heading-structure i heading-style-fixer-guard u pocetni
+ * graf ulaza rad (budzet 960 KB, vidi vite.config.ts).
+ */
+type HeadingStructureModule = typeof import('./heading-structure');
+async function attachHeadingStructureLazy(
+  result: Parameters<HeadingStructureModule['attachHeadingStructure']>[0],
+  rules: Parameters<HeadingStructureModule['attachHeadingStructure']>[1],
+) {
+  const { attachHeadingStructure } = await import('./heading-structure');
+  return attachHeadingStructure(result, rules);
+}
 
 /** Je li greska posljedica korisnickog prekida (pa je pozivatelj tiho proguta, bez toast greske). */
 export function isAnalysisCancelled(e: unknown): boolean {
@@ -206,7 +218,7 @@ export async function analyzeDocxOffThread(file: File, profile: any, settings: a
       // master ga hvata za povratak u Katedru. Redoslijed je bitan, ne proizvoljan: Katedra
       // mora vidjeti KONACAN rezultat, pa obogacivanje ide prvo.
       markAnalysisPath('worker');
-      return finalizeAnalysisForIntegrations(attachHeadingStructure(result, profile?.headingRules || {}), profile, settings);
+      return finalizeAnalysisForIntegrations(await attachHeadingStructureLazy(result, profile?.headingRules || {}), profile, settings);
     } catch (e) {
       if (!(e instanceof WorkerInfraError)) throw e;
       workerBroken = true;
@@ -221,5 +233,5 @@ export async function analyzeDocxOffThread(file: File, profile: any, settings: a
   markAnalysisPath('inline');
   const { analyzeDocx } = await import('./analyze-docx');
   const result = await analyzeDocx(file, profile, settings, onProgress, options);
-  return finalizeAnalysisForIntegrations(attachHeadingStructure(result, profile?.headingRules || {}), profile, settings);
+  return finalizeAnalysisForIntegrations(await attachHeadingStructureLazy(result, profile?.headingRules || {}), profile, settings);
 }

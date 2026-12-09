@@ -1,6 +1,6 @@
 import { extractBodyParagraphs, xmlEncode } from '../analysis/typography-structure.ts';
 import { anchorTextOfXml as anchorTextOf, normalizeAnchorText } from './anchor-text.ts';
-import { rangesByParagraphIndex } from '../analysis/required-sections-structure.ts';
+import { isHeadingParagraph, rangesByParagraphIndex } from '../analysis/required-sections-structure.ts';
 import type { RequiredSectionKind } from '../analysis/required-sections-structure.ts';
 import {
   ensureHeadingNumbering,
@@ -78,6 +78,36 @@ function hasExistingLabel(documentXml: string, label: string): boolean {
     const text = [...range.xml.matchAll(/<w:t\b[^>]*>([\s\S]*?)<\/w:t>/gi)].map((m) => m[1]).join('').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').trim().toLocaleLowerCase('hr-HR');
     return text === wanted;
   });
+}
+
+function plainText(xml: string): string {
+  return [...xml.matchAll(/<w:t\b[^>]*>([\s\S]*?)<\/w:t>/gi)].map((m) => m[1]).join('')
+    .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, '&');
+}
+
+/** Isti kriterij naslova kao analiza (`isHeadingParagraph`): razina, stil naslova ili oblik teksta. */
+function isHeadingRange(xml: string): boolean {
+  const styleId = xml.match(/<w:pStyle\b[^>]*w:val=["']([^"']+)["']/i)?.[1];
+  return isHeadingParagraph({ text: plainText(xml), styleId });
+}
+
+/**
+ * Pomak umetanja "iza naslova" na kraj njegova odjeljka.
+ *
+ * Audit placenog popravka (2026-12-09): kad je sidro bio NASLOV ("Sazetak") s polozajem `after`,
+ * novi dio ("Kljucne rijeci") umetao se izmedju naslova i njegova tijela, pa je tijelo sazetka
+ * zavrsilo pod pogresnim naslovom. Umetanje neposredno iza naslova nikad nije ispravno: odjeljak
+ * zavrsava ispred sljedeceg naslova, a bez njega na kraju tijela dokumenta (ispred zavrsnog
+ * `w:sectPr`). Sidro se pritom ne trazi drugdje: identitet sidrenog odlomka je vec potvrdjen, mijenja
+ * se samo tocka umetanja unutar ISTOG odjeljka.
+ */
+function endOfSectionOffset(documentXml: string, ranges: ReturnType<typeof extractBodyParagraphs>, anchor: ReturnType<typeof extractBodyParagraphs>[number]): number {
+  const next = ranges.find((range) => range.start > anchor.start && plainText(range.xml).trim() !== '' && isHeadingRange(range.xml));
+  if (next) return next.start;
+  const bodyClose = documentXml.lastIndexOf('</w:body>');
+  const lastEnd = ranges.at(-1)?.end ?? anchor.end;
+  const finalSectPr = documentXml.lastIndexOf('<w:sectPr', bodyClose);
+  return finalSectPr >= lastEnd ? finalSectPr : bodyClose >= lastEnd ? bodyClose : anchor.end;
 }
 
 export function requiredSectionFixer(parts: DocxXmlParts, params: RequiredSectionFixParams): FixerOutput {
@@ -161,7 +191,24 @@ export function requiredSectionFixer(parts: DocxXmlParts, params: RequiredSectio
   let documentXml = parts.documentXml;
   let commentId = maxCommentId(parts.packageXmlParts?.['word/comments.xml'] ?? '');
   const commentNodes: string[] = [];
-  for (const target of [...targets].sort((a, b) => b.range.start - a.range.start)) {
+  /**
+   * Tocke umetanja racunaju se nad IZVORNIM XML-om, prije ijednog umetanja, a umece se od kraja
+   * prema pocetku. Pomak na kraj odjeljka (`endOfSectionOffset`) moze pasti iza sidra drugog dijela,
+   * pa bi racun nad vec izmijenjenim XML-om koristio zastarjele pomake.
+   */
+  /**
+   * Vise dijelova na ISTOJ tocki umetanja mora zavrsiti redom iz zahtjeva (redom profila). Umece se
+   * od kraja, pa se kod jednake tocke prvo umece onaj koji u zahtjevu stoji kasnije. Do 2026-12-09
+   * je redoslijed bio obrnut: "kljucne rijeci / keywords" zavrsavao je ispred "sazetak / abstract".
+   */
+  const placed = targets.map((target, order) => ({
+    target,
+    order,
+    offset: target.section.insertionAnchor.position === 'before'
+      ? target.range.start
+      : isHeadingRange(target.range.xml) ? endOfSectionOffset(parts.documentXml, ranges, target.range) : target.range.end,
+  }));
+  for (const { target, offset } of placed.sort((a, b) => b.offset - a.offset || b.order - a.order)) {
     const s = target.section;
     if (s.commentText) { commentId += 1; commentNodes.push(commentXml(commentId, s.commentText)); }
     let title = s.commentText ? commentRange(s.label, commentId, s.styleId ?? `Heading${s.headingLevel}`, true) : paragraph(s.label, s.styleId ?? `Heading${s.headingLevel}`, true);
@@ -170,7 +217,6 @@ export function requiredSectionFixer(parts: DocxXmlParts, params: RequiredSectio
     if (s.statementText) blocks.push(paragraph(s.statementText));
     else if (s.placeholderText) blocks.push(paragraph(s.placeholderText));
     const inserted = blocks.join('');
-    const offset = s.insertionAnchor.position === 'before' ? target.range.start : target.range.end;
     documentXml = documentXml.slice(0, offset) + inserted + documentXml.slice(offset);
   }
   const dirty = markTocFieldsDirty(documentXml);

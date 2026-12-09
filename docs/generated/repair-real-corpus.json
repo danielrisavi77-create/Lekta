@@ -579,8 +579,8 @@
       },
       "after": {
         "checkCount": 35,
-        "passCount": 21,
-        "score": 88
+        "passCount": 20,
+        "score": 86
       },
       "beforeEntryCount": 8,
       "afterEntryCount": 8,
@@ -619,7 +619,7 @@
         "reference.uncited",
         "structure.sections.profile"
       ],
-      "awaitingConfirmationCount": 0,
+      "awaitingConfirmationCount": 1,
       "manualOnlyCount": 4,
       "unmappedMatchKeys": [
         "Consistency Engine",
@@ -645,7 +645,6 @@
       ],
       "error": null,
       "statusChanges": [
-        "citation.author-year.suffix:warn->pass",
         "format.font.dominant:fail->pass",
         "format.justify.body:warn->pass",
         "format.size.body:fail->pass",
@@ -1545,7 +1544,7 @@
     "autoUnresolvedCount": 0,
     "autoUnresolvedChecks": [],
     "assistedUnresolvedCount": 7,
-    "awaitingConfirmationCount": 0,
+    "awaitingConfirmationCount": 1,
     "manualOnlyCount": 69,
     "holdoutCount": 3,
     "independentlyConfirmedCount": 0

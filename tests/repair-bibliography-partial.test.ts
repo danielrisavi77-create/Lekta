@@ -76,10 +76,13 @@ describe('bibliographyRepairFixer: jedan neobradiv zapis ne smije oboriti sve', 
     expect(out.reason, `fixer je odustao: ${out.reason}`).toBeUndefined();
     expect(out.applied).toBe(true);
 
-    // Zapis koji se DAO preoblikovati je dobio sufiks uz godinu.
-    expect(out.parts.documentXml).toContain('2011a');
+    // Ostale izmjene se svejedno primijene: oba zapisa dobivaju viseci uvlak.
+    expect(out.parts.documentXml.match(/w:hanging="709"/g)?.length).toBe(2);
     // Zapis s vise <w:t> cvorova ostaje BEZ izmisljenog sufiksa: sadrzaj se ne pogadja.
     expect(out.parts.documentXml).toContain('Drugi naslov');
     expect(out.parts.documentXml).not.toContain('2011b');
+    // Od 2026-12-09 sufiks dobiva cijela grupa ili nitko: "2011a" bez "2011b" bio bi nesklad,
+    // pa ga ne dobiva ni zapis koji se dao preoblikovati (vidi bibliography-repair-fixer.suffix.test.ts).
+    expect(out.parts.documentXml).not.toContain('2011a');
   });
 });

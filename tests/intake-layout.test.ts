@@ -104,11 +104,10 @@ describe('Z7 papir ulaza: sedam elemenata predloska', () => {
   it('naslov je i dalje jedan H1, s lokalnim Z7 predefiniranjem velicine', () => {
     const naslovi = [...doc.querySelectorAll('h1')];
     expect(naslovi).toHaveLength(1);
-    expect(tekst(naslovi[0])).toBe('Lekta: ubaci rad.');
-    expect(tekst(naslovi[0])).toContain('Lekta');
+    expect(tekst(naslovi[0])).toBe('Provjeri formu rada prema pravilima svog fakulteta');
     expect(naslovi[0].id).toBe('intakeTitle');
-    expect(CSS).toMatch(/\.intake-title\{[^}]*font-size:clamp\(40px,7vw,120px\)/);
-    expect(CSS).toMatch(/\.intake-title\{[^}]*line-height:\.92/);
+    expect(CSS).toMatch(/\.intake-title\{[^}]*font-size:clamp\(32px,5vw,68px\)/);
+    expect(CSS).toMatch(/\.intake-title\{[^}]*line-height:1/);
     expect(CSS).toMatch(/\.intake-title\{[^}]*letter-spacing:-\.02em/);
     // Z5 token se NE dira: mijenjao bi svaku drugu rutu.
     expect(CSS, 'ljestvica se ne smije redefinirati u pilot listu').not.toMatch(/--fs-display\s*:/);
@@ -644,8 +643,8 @@ describe('Z7 a11y: zaglavlje, kicker, naslov, uvod i podnozje nisu u gumbu', () 
   }
 
   const TEKSTOVI = [
-    'Lekta: ubaci rad.',
-    'Učitaj rad u Lektu',
+    'Provjeri formu rada prema pravilima svog fakulteta',
+    'Učitaj .docx i dobit ćeš',
     'Nepregledano',
     'Ulazni list',
     // Z32: tri recenice koraka su otisle s koracima (vidi prvi describe); pribor uz list je nova
