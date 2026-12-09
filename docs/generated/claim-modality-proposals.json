@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "rules": 2218,
-  "units": 1401,
+  "rules": 2236,
+  "units": 1411,
   "proposals": [
     {
       "sourceId": "adu-montaza-diplomski",
@@ -26292,6 +26292,281 @@
       ]
     },
     {
+      "sourceId": "mvi-upute-pismeni-radovi-2025",
+      "checkId": "citation-style",
+      "sourcePage": "uvodni odlomak",
+      "value": "chicago-notes",
+      "quote": "oslanja se na Čikaški stil citiranja, 17. izdanje priručnika (The Chicago Manual of Style",
+      "ruleCount": 2,
+      "profileIds": [
+        "mvi-diplomski",
+        "mvi-prijediplomski"
+      ],
+      "ruleIds": [
+        "mvi-diplomski--citation-style",
+        "mvi-prijediplomski--citation-style"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "mvi-upute-pismeni-radovi-2025",
+      "checkId": "font",
+      "sourcePage": "odjeljak Format",
+      "value": [
+        "Calibri",
+        "Times New Roman",
+        "Courier New",
+        "Arial",
+        "Bookman Old Style"
+      ],
+      "quote": "Preporučeni fontovi su Calibri, Times New Roman, Courier New, Arial i Bookman Old Style.",
+      "ruleCount": 2,
+      "profileIds": [
+        "mvi-diplomski",
+        "mvi-prijediplomski"
+      ],
+      "ruleIds": [
+        "mvi-diplomski--font",
+        "mvi-prijediplomski--font"
+      ],
+      "proposedModality": "recommendation",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "recommendation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak"
+      ]
+    },
+    {
+      "sourceId": "mvi-upute-pismeni-radovi-2025",
+      "checkId": "font-size",
+      "sourcePage": "odjeljak Format",
+      "value": [
+        12
+      ],
+      "quote": "Preporučena veličina fonta je 12 točaka (osim kod fusnota gdje je propisana veličina od 10 točaka).",
+      "ruleCount": 2,
+      "profileIds": [
+        "mvi-diplomski",
+        "mvi-prijediplomski"
+      ],
+      "ruleIds": [
+        "mvi-diplomski--font-size",
+        "mvi-prijediplomski--font-size"
+      ],
+      "proposedModality": "recommendation",
+      "proposedScope": "footnote",
+      "modalityMarks": [
+        "recommendation"
+      ],
+      "namedScopes": [
+        "footnote"
+      ],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak",
+        "recenica imenuje 'footnote', a os po naravi mjeri 'body'"
+      ]
+    },
+    {
+      "sourceId": "mvi-upute-pismeni-radovi-2025",
+      "checkId": "footnote-size",
+      "sourcePage": "odjeljak Format",
+      "value": 10,
+      "quote": "osim kod fusnota gdje je propisana veličina od 10 točaka",
+      "ruleCount": 2,
+      "profileIds": [
+        "mvi-diplomski",
+        "mvi-prijediplomski"
+      ],
+      "ruleIds": [
+        "mvi-diplomski--footnote-size",
+        "mvi-prijediplomski--footnote-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "footnote",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "footnote"
+      ],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "mvi-upute-pismeni-radovi-2025",
+      "checkId": "justify",
+      "sourcePage": "odjeljak Format",
+      "value": true,
+      "quote": "Tekst treba imati obostrano poravnanje.",
+      "ruleCount": 2,
+      "profileIds": [
+        "mvi-diplomski",
+        "mvi-prijediplomski"
+      ],
+      "ruleIds": [
+        "mvi-diplomski--justify",
+        "mvi-prijediplomski--justify"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "mvi-upute-pismeni-radovi-2025",
+      "checkId": "margins",
+      "sourcePage": "odjeljak Format",
+      "value": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5,
+        "minimum": true
+      },
+      "quote": "Margine na sve četiri strane trebaju biti minimalno 2.5 cm, a maksimalno 3.5 cm.",
+      "ruleCount": 2,
+      "profileIds": [
+        "mvi-diplomski",
+        "mvi-prijediplomski"
+      ],
+      "ruleIds": [
+        "mvi-diplomski--margins",
+        "mvi-prijediplomski--margins"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "mvi-upute-pismeni-radovi-2025",
+      "checkId": "page-numbers",
+      "sourcePage": "odjeljak Numeriranje",
+      "value": true,
+      "quote": "Stranice trebaju biti numerirane arapskim brojčanim sustavom",
+      "ruleCount": 2,
+      "profileIds": [
+        "mvi-diplomski",
+        "mvi-prijediplomski"
+      ],
+      "ruleIds": [
+        "mvi-diplomski--page-numbers",
+        "mvi-prijediplomski--page-numbers"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "mvi-upute-pismeni-radovi-2025",
+      "checkId": "paper-size",
+      "sourcePage": "odjeljak Format",
+      "value": "A4",
+      "quote": "Tekst rada treba biti otisnut jednostrano tamnom tintom, na bijelom papiru formata A4.",
+      "ruleCount": 2,
+      "profileIds": [
+        "mvi-diplomski",
+        "mvi-prijediplomski"
+      ],
+      "ruleIds": [
+        "mvi-diplomski--paper-size",
+        "mvi-prijediplomski--paper-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [
+        "body"
+      ],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'body', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
       "sourceId": "oss-upute-drustveni",
       "checkId": "font",
       "sourcePage": "PDF str. 3 (tiskana str. 1), odjeljak '1. UVOD'",
@@ -36041,6 +36316,72 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "unidu-fepr-predlozak-ocjenski-2024",
+      "checkId": "page-numbers",
+      "sourcePage": "PDF str. 6, Napomene uz sadrzaj",
+      "value": true,
+      "quote": "Ostatak teksta (osim izjave) u donjem desnom kutu podnožja svake stranice treba imati redni broj stranice.",
+      "ruleCount": 1,
+      "profileIds": [
+        "unidu-elektro-zavrsni"
+      ],
+      "ruleIds": [
+        "unidu-elektro-zavrsni--page-numbers"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "footnote",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [
+        "footnote"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'footnote', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "unidu-fepr-predlozak-ocjenski-2024",
+      "checkId": "toc",
+      "sourcePage": "PDF str. 6, Napomene uz sadrzaj",
+      "value": true,
+      "quote": "Po završetku rada treba automatski stvoriti tablicu sadržaja.",
+      "ruleCount": 1,
+      "profileIds": [
+        "unidu-elektro-zavrsni"
+      ],
+      "ruleIds": [
+        "unidu-elektro-zavrsni--toc"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "table",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [
+        "table"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'table', a os po naravi mjeri 'whole'"
+      ]
     },
     {
       "sourceId": "unidu-komunikologija-upute-2025",

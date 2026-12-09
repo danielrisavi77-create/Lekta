@@ -26356,6 +26356,17 @@
     ],
     "items": [
       {
+        "ruleId": "footnote-typography-universal",
+        "fixerId": "footnote-typography-fixer",
+        "label": "Font i veličina fusnota",
+        "scope": "profil",
+        "target": "10 pt",
+        "params": {
+          "fontSizePt": 10,
+          "deep": true
+        }
+      },
+      {
         "ruleId": "cross-file-submission-consistency-assisted",
         "fixerId": "submission-metadata-fixer",
         "label": "Usklađivanje predajnog paketa",
@@ -26387,6 +26398,17 @@
       "final"
     ],
     "items": [
+      {
+        "ruleId": "footnote-typography-universal",
+        "fixerId": "footnote-typography-fixer",
+        "label": "Font i veličina fusnota",
+        "scope": "profil",
+        "target": "10 pt",
+        "params": {
+          "fontSizePt": 10,
+          "deep": true
+        }
+      },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
         "fixerId": "submission-metadata-fixer",
@@ -36443,6 +36465,15 @@
           "fields": []
         },
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "toc-field-universal",
+        "fixerId": "toc-field-fixer",
+        "label": "Sadrzaj kao zivo TOC polje",
+        "scope": "profil",
+        "target": "Word sam azurira sadrzaj",
+        "params": {},
+        "condition": "Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu."
       },
       {
         "ruleId": "empty-paragraphs-universal",

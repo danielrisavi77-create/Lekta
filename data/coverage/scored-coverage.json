@@ -2312,23 +2312,23 @@
     },
     {
       "profileId": "mvi-diplomski",
-      "scoredMachineCheckable": 0,
-      "scoredTotal": 0,
-      "machineCheckable": 0,
+      "scoredMachineCheckable": 8,
+      "scoredTotal": 8,
+      "machineCheckable": 8,
       "advisory": 0,
-      "ratio": null,
-      "state": "no-rules-sourced",
-      "lastVerified": null
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-09"
     },
     {
       "profileId": "mvi-prijediplomski",
-      "scoredMachineCheckable": 0,
-      "scoredTotal": 0,
-      "machineCheckable": 0,
+      "scoredMachineCheckable": 8,
+      "scoredTotal": 8,
+      "machineCheckable": 8,
       "advisory": 0,
-      "ratio": null,
-      "state": "no-rules-sourced",
-      "lastVerified": null
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-09"
     },
     {
       "profileId": "oss-diplomski",
@@ -3162,13 +3162,13 @@
     },
     {
       "profileId": "unidu-elektro-zavrsni",
-      "scoredMachineCheckable": 0,
-      "scoredTotal": 0,
-      "machineCheckable": 0,
-      "advisory": 0,
-      "ratio": null,
-      "state": "no-rules-sourced",
-      "lastVerified": null
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 6,
+      "advisory": 4,
+      "ratio": 0.3333333333333333,
+      "state": "scored",
+      "lastVerified": "2026-12-09"
     },
     {
       "profileId": "unidu-komunikologija-diplomski",
@@ -4261,8 +4261,8 @@
       "lastVerified": "2026-07-02"
     }
   ],
-  "scoredMachineCheckable": 2145,
-  "scoredTotal": 2218,
+  "scoredMachineCheckable": 2163,
+  "scoredTotal": 2236,
   "scoredNonMachineCheckable": 73,
   "nonMachineCheckableByCheckId": {
     "citation-style": 49,

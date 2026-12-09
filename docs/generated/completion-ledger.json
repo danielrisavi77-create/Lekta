@@ -7978,29 +7978,28 @@
       "workType": "graduate",
       "programIds": [],
       "program": "missing",
-      "rules": "none",
+      "rules": "verified",
       "repair": "manual-only",
       "proof": "not-run",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
       "assetDetail": {
         "titlePage": "generic",
         "citation": "generic",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 8,
+        "scoredTotal": 8,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "nema staging pravila za profil"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -8012,29 +8011,28 @@
       "workType": "final",
       "programIds": [],
       "program": "missing",
-      "rules": "none",
+      "rules": "verified",
       "repair": "manual-only",
       "proof": "not-run",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
       "assetDetail": {
         "titlePage": "generic",
         "citation": "generic",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 8,
+        "scoredTotal": 8,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "nema staging pravila za profil"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -11265,29 +11263,28 @@
       "workType": "final",
       "programIds": [],
       "program": "missing",
-      "rules": "none",
+      "rules": "verified",
       "repair": "manual-only",
       "proof": "not-run",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
       "assetDetail": {
         "titlePage": "exact-official",
         "citation": "exact-official",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 2,
+        "scoredTotal": 2,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "nema staging pravila za profil"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -14983,10 +14980,10 @@
       "unsupported": 3
     },
     "byRules": {
-      "verified": 380,
+      "verified": 383,
       "bulk-pending": 8,
       "advisory-only": 28,
-      "none": 36
+      "none": 33
     },
     "byRepair": {
       "faculty-specific": 346,
@@ -15036,8 +15033,8 @@
       "A": 38,
       "B": 300,
       "C": 8,
-      "D": 42,
-      "E": 64
+      "D": 45,
+      "E": 61
     },
     "byPdfClaim": {
       "A-pdf": 0

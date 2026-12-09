@@ -9,16 +9,16 @@
     "E": "nema bodovanih pravila iz sluzbenog izvora"
   },
   "counts": {
-    "E": 57,
+    "E": 54,
     "B": 292,
-    "D": 37,
+    "D": 40,
     "C": 8,
     "A": 32
   },
   "countsByRegistry": {
-    "E": 57,
+    "E": 54,
     "B": 292,
-    "D": 34,
+    "D": 37,
     "C": 8,
     "A": 32
   },
@@ -341,8 +341,8 @@
     "more-zavrsni": "B",
     "muza-diplomski": "E",
     "muza-doktorski": "B",
-    "mvi-diplomski": "E",
-    "mvi-prijediplomski": "E",
+    "mvi-diplomski": "D",
+    "mvi-prijediplomski": "D",
     "oss-diplomski": "B",
     "oss-zavrsni": "B",
     "ozs-diplomski": "B",
@@ -426,7 +426,7 @@
     "unidu-ekonomija-diplomski": "B",
     "unidu-ekonomija-zavrsni": "B",
     "unidu-elektro-diplomski": "D",
-    "unidu-elektro-zavrsni": "E",
+    "unidu-elektro-zavrsni": "D",
     "unidu-komunikologija-diplomski": "B",
     "unidu-komunikologija-zavrsni": "B",
     "unidu-marikultura-diplomski": "B",

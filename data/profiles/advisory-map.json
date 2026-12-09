@@ -1178,6 +1178,14 @@
     "justify",
     "toc"
   ],
+  "mvi-diplomski": [
+    "line-spacing",
+    "toc"
+  ],
+  "mvi-prijediplomski": [
+    "line-spacing",
+    "toc"
+  ],
   "oss-diplomski": [
     "margins",
     "justify",
@@ -1608,6 +1616,14 @@
     "paper-size",
     "toc",
     "page-numbers"
+  ],
+  "unidu-elektro-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size"
   ],
   "unidu-komunikologija-diplomski": [
     "toc",

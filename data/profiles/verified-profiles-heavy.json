@@ -26404,7 +26404,9 @@
       "checkSize": false,
       "checkSpacing": false,
       "checkMargins": false,
-      "checkJustify": false
+      "checkJustify": false,
+      "requireToc": true,
+      "requirePageNumbers": true
     },
     "note": "Predlozak za ocjenske radove (FEPR, vrijedi za seminarski/zavrsni/diplomski): 'Biljeske u radu trebate oznacavati sustavom brojcanih biljeski koristenjem IEEE sustava referenciranja' -> ieee. Tipografija NIJE prozno propisana (utjelovljena u Word predlošku, necitabilan imperativ) pa se ne boduje (posten strop bez teh. pravila).",
     "sources": [
@@ -26414,7 +26416,9 @@
       }
     ],
     "normativeScope": [
-      "Stil citiranja (IEEE, numerički)"
+      "Stil citiranja (IEEE, numerički)",
+      "automatski sadržaj",
+      "numeracija stranica"
     ],
     "unitId": "unidu",
     "status": "partial",
@@ -36252,7 +36256,32 @@
     ],
     "status": "partial",
     "profileLabel": "TFMVI, diplomski rad",
-    "rules": {},
+    "rules": {
+      "paperSizes": [
+        "A4"
+      ],
+      "justify": true,
+      "font": [
+        "Calibri",
+        "Times New Roman",
+        "Courier New",
+        "Arial",
+        "Bookman Old Style"
+      ],
+      "size": [
+        12
+      ],
+      "footnoteSize": 10,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "marginsMinimum": true,
+      "requirePageNumbers": true,
+      "recommendedCitation": "chicago-notes"
+    },
     "sources": [
       {
         "title": "Diplomski sveučilišni studij Protestantska teologija",
@@ -36262,7 +36291,17 @@
     "sourceHierarchy": [
       "Diplomski sveučilišni studij Protestantska teologija"
     ],
-    "note": "Službena stranica potvrđuje diplomski studij Protestantska teologija i diplomski rad. Zbog nesklada o opsegu između trenutačne stranice i starijih uputa nema bodovanih pravila."
+    "note": "Službena stranica potvrđuje diplomski studij Protestantska teologija i diplomski rad. Zbog nesklada o opsegu između trenutačne stranice i starijih uputa nema bodovanih pravila.",
+    "normativeScope": [
+      "format papira A4",
+      "obostrano poravnanje",
+      "font (Calibri, Times New Roman, Courier New, Arial ili Bookman Old Style)",
+      "veličina slova 12",
+      "fusnote 10 pt",
+      "margine najmanje 2,5 cm",
+      "numeriranje stranica",
+      "stil citiranja (Chicago, bilješke)"
+    ]
   },
   "mvi-prijediplomski": {
     "id": "mvi-prijediplomski",
@@ -36275,7 +36314,32 @@
     ],
     "status": "partial",
     "profileLabel": "TFMVI, prijediplomski bakalaurski rad",
-    "rules": {},
+    "rules": {
+      "paperSizes": [
+        "A4"
+      ],
+      "justify": true,
+      "font": [
+        "Calibri",
+        "Times New Roman",
+        "Courier New",
+        "Arial",
+        "Bookman Old Style"
+      ],
+      "size": [
+        12
+      ],
+      "footnoteSize": 10,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "marginsMinimum": true,
+      "requirePageNumbers": true,
+      "recommendedCitation": "chicago-notes"
+    },
     "sources": [
       {
         "title": "Prijediplomski sveučilišni studij Protestantska teologija",
@@ -36285,7 +36349,17 @@
     "sourceHierarchy": [
       "Prijediplomski sveučilišni studij Protestantska teologija"
     ],
-    "note": "Službena stranica potvrđuje prijediplomski studij Protestantska teologija i bakalaurski rad. Ovaj unos povezuje program i vrstu rada; nema bodovanih pravila."
+    "note": "Službena stranica potvrđuje prijediplomski studij Protestantska teologija i bakalaurski rad. Ovaj unos povezuje program i vrstu rada; nema bodovanih pravila.",
+    "normativeScope": [
+      "format papira A4",
+      "obostrano poravnanje",
+      "font (Calibri, Times New Roman, Courier New, Arial ili Bookman Old Style)",
+      "veličina slova 12",
+      "fusnote 10 pt",
+      "margine najmanje 2,5 cm",
+      "numeriranje stranica",
+      "stil citiranja (Chicago, bilješke)"
+    ]
   },
   "vef-specijalisticki": {
     "id": "vef-specijalisticki",

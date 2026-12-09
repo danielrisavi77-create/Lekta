@@ -26,9 +26,9 @@ pravilo nije vezano uz potvrdjen izvor - ne nagadja se.
 ## Opseg
 
 - profila: **423**
-- s popravkom po UPUTI FAKULTETA: **374**
-- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **49**
-- ukupno stavki recepta: **2770**
+- s popravkom po UPUTI FAKULTETA: **377**
+- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **46**
+- ukupno stavki recepta: **2773**
 
 Sto se NE popravlja automatski: sadrzaj, argument, citati i literatura (osim provjere
 postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
@@ -3118,6 +3118,28 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
+### mvi
+
+#### TFMVI, diplomski rad
+
+`mvi-diplomski` · status: partial · vrste rada: graduate
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### TFMVI, prijediplomski bakalaurski rad
+
+`mvi-prijediplomski` · status: partial · vrste rada: final
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
 ### odhz
 
 #### Slavonski Brod - Drustveno-humanisticke znanosti, diplomski rad
@@ -4315,6 +4337,16 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Velicina slova | `font-fixer` | 12 pt | [Prirucnik za izradu i obranu zavrsnog/diplomskog rada (Odjel za ekonomiju, Dubrovnik, 2024)](https://www.unidu.hr/wp-content/plugins/quarascope/download.php?file=26922) | Prirucnik, oblikovanje teksta (str. 13) |
 | Obostrano poravnanje | `alignment-fixer` | obostrano | [Prirucnik za izradu i obranu zavrsnog/diplomskog rada (Odjel za ekonomiju, Dubrovnik, 2024)](https://www.unidu.hr/wp-content/plugins/quarascope/download.php?file=26922) | Prirucnik, oblikovanje teksta (str. 13) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### Dubrovnik - Elektrotehnika i primijenjeno racunarstvo, završni rad
+
+`unidu-elektro-zavrsni` · status: partial · vrste rada: final
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### Dubrovnik - Komunikologija, diplomski rad
@@ -5613,8 +5645,6 @@ nametali vrijednost koju fakultet nije propisao.
 - `medri-sanitarno-diplomski` (MEDRI, Sanitarno inženjerstvo, diplomski rad)
 - `mefst-doktorski` (MEFST, doktorski rad)
 - `mefst-tribe-doktorski` (MEFST, TRIBE, doktorska disertacija)
-- `mvi-diplomski` (TFMVI, diplomski rad)
-- `mvi-prijediplomski` (TFMVI, prijediplomski bakalaurski rad)
 - `par-diplomski` (Veleučilište PAR, diplomski rad)
 - `par-zavrsni` (Veleučilište PAR, završni rad)
 - `pmf-biologija-zavrsni` (Prirodoslovno-matematički fakultet (Biološki odsjek), prijediplomski završni rad)
@@ -5623,7 +5653,6 @@ nametali vrijednost koju fakultet nije propisao.
 - `umas-diplomski` (Umjetnicka akademija u Splitu, diplomski rad)
 - `umas-zavrsni` (Umjetnicka akademija u Splitu, zavrsni rad)
 - `unidu-elektro-diplomski` (Dubrovnik - Elektrotehnika i primijenjeno racunarstvo, diplomski rad)
-- `unidu-elektro-zavrsni` (Dubrovnik - Elektrotehnika i primijenjeno racunarstvo, završni rad)
 - `unizd-anglistika-diplomski` (Zadar - Anglistika, diplomski rad)
 - `unizd-anglistika-zavrsni` (Zadar - Anglistika, završni rad)
 - `unizd-ekonomija-diplomski` (Zadar - Ekonomija, diplomski rad)

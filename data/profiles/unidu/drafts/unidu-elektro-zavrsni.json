@@ -3,9 +3,9 @@
   "entries": [
     {
       "ruleId": "unidu-elektro-zavrsni--toc",
-      "modality": "directive",
+      "modality": "obligation",
       "scope": "whole",
-      "modalitySource": "mechanical",
+      "modalitySource": "human",
       "checkId": "toc",
       "value": true,
       "category": "structure",
@@ -15,18 +15,19 @@
       "sourceId": "unidu-fepr-predlozak-ocjenski-2024",
       "sourcePage": "PDF str. 6, Napomene uz sadrzaj",
       "quote": "Po završetku rada treba automatski stvoriti tablicu sadržaja.",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "b92cf07e281f7aea71cfdcb93b5b9b44d755fd61143ea5f64a8d489cf5b3f203"
+      "verifiedHash": "b92cf07e281f7aea71cfdcb93b5b9b44d755fd61143ea5f64a8d489cf5b3f203",
+      "note": "Odluka vlasnika u sesiji 2026-12-09 (ODLUKE tocka 7): boduj sve nacrte vala 1 koji zadovoljavaju uvjete garda. Sluzbeni predlozak FEPR 2024-10 imenuje seminarski, zavrsni i diplomski rad; citat je imperativ (\"treba\", \"potrebno je\", \"obvezan\"). Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba). Doslovan citat i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju."
     },
     {
       "ruleId": "unidu-elektro-zavrsni--page-numbers",
-      "modality": "directive",
+      "modality": "obligation",
       "scope": "body",
-      "modalitySource": "mechanical",
+      "modalitySource": "human",
       "checkId": "page-numbers",
       "value": true,
       "category": "format",
@@ -36,12 +37,13 @@
       "sourceId": "unidu-fepr-predlozak-ocjenski-2024",
       "sourcePage": "PDF str. 6, Napomene uz sadrzaj",
       "quote": "Ostatak teksta (osim izjave) u donjem desnom kutu podnožja svake stranice treba imati redni broj stranice.",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "b92cf07e281f7aea71cfdcb93b5b9b44d755fd61143ea5f64a8d489cf5b3f203"
+      "verifiedHash": "b92cf07e281f7aea71cfdcb93b5b9b44d755fd61143ea5f64a8d489cf5b3f203",
+      "note": "Odluka vlasnika u sesiji 2026-12-09 (ODLUKE tocka 7): boduj sve nacrte vala 1 koji zadovoljavaju uvjete garda. Sluzbeni predlozak FEPR 2024-10 imenuje seminarski, zavrsni i diplomski rad; citat je imperativ (\"treba\", \"potrebno je\", \"obvezan\"). Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba). Doslovan citat i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju."
     },
     {
       "ruleId": "unidu-elektro-zavrsni--required-sections-abstract",
@@ -78,7 +80,8 @@
       "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "verifiedHash": "b92cf07e281f7aea71cfdcb93b5b9b44d755fd61143ea5f64a8d489cf5b3f203"
+      "verifiedHash": "b92cf07e281f7aea71cfdcb93b5b9b44d755fd61143ea5f64a8d489cf5b3f203",
+      "note": "Nije bodovano 2026-12-09 iako citat i stranica stoje: profil ima dva unosa required-sections, a rule-compiler vrijednost zamjenjuje (eff.requiredSections = ...), pa bi zadnji unos ponistio prethodni i bodovano pravilo ne bi bilo primijenjeno. Treba jedan spojeni unos ili spajanje u kompajleru (zaseban zadatak)."
     },
     {
       "ruleId": "unidu-elektro-zavrsni--required-sections-intro",
@@ -107,7 +110,8 @@
       "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "verifiedHash": "b92cf07e281f7aea71cfdcb93b5b9b44d755fd61143ea5f64a8d489cf5b3f203"
+      "verifiedHash": "b92cf07e281f7aea71cfdcb93b5b9b44d755fd61143ea5f64a8d489cf5b3f203",
+      "note": "Nije bodovano 2026-12-09 iako citat i stranica stoje: profil ima dva unosa required-sections, a rule-compiler vrijednost zamjenjuje (eff.requiredSections = ...), pa bi zadnji unos ponistio prethodni i bodovano pravilo ne bi bilo primijenjeno. Treba jedan spojeni unos ili spajanje u kompajleru (zaseban zadatak)."
     },
     {
       "ruleId": "unidu-elektro-zavrsni--element-caption-table",
@@ -135,7 +139,8 @@
       "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "verifiedHash": "b92cf07e281f7aea71cfdcb93b5b9b44d755fd61143ea5f64a8d489cf5b3f203"
+      "verifiedHash": "b92cf07e281f7aea71cfdcb93b5b9b44d755fd61143ea5f64a8d489cf5b3f203",
+      "note": "Nije bodovano 2026-12-09 iako citat i stranica stoje: rule-compiler za element-caption-rules zamjenjuje vrijednost (eff.elementCaptionRules = value), pa bi drugi unos (slika) ponistio prvi (tablica) i bodovano pravilo ne bi bilo primijenjeno. Treba jedan spojeni unos ili spajanje u kompajleru (zaseban zadatak)."
     },
     {
       "ruleId": "unidu-elektro-zavrsni--element-caption-figure",
@@ -163,7 +168,8 @@
       "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "verifiedHash": "b92cf07e281f7aea71cfdcb93b5b9b44d755fd61143ea5f64a8d489cf5b3f203"
+      "verifiedHash": "b92cf07e281f7aea71cfdcb93b5b9b44d755fd61143ea5f64a8d489cf5b3f203",
+      "note": "Nije bodovano 2026-12-09 iako citat i stranica stoje: rule-compiler za element-caption-rules zamjenjuje vrijednost (eff.elementCaptionRules = value), pa bi drugi unos (slika) ponistio prvi (tablica) i bodovano pravilo ne bi bilo primijenjeno. Treba jedan spojeni unos ili spajanje u kompajleru (zaseban zadatak)."
     }
   ]
 }
