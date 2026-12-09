@@ -1,0 +1,61 @@
+{
+  "faculty": "arca",
+  "institution": "arca",
+  "catalogPrograms": [],
+  "sources": [
+    {
+      "id": "arca-seminarski-upute-2025",
+      "kind": "guidelines",
+      "title": "Upute za izradu seminarskih radova, prijediplomski strucni studij Inspekcijskog i kadrovskog menadzmenta u pomorstvu (Veleuciliste Arca, Split, 2024., s kriterijima ocjenjivanja)",
+      "url": "https://api.velarca.hr/wp-content/uploads/2025/06/seminarski-rad-upute-veleuciliste-arca-s-kriterijima-ocjenjivanja.pdf",
+      "publisher": "Veleuciliste Arca (Split)",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/arca/arca-seminarski-upute-2025.pdf",
+      "snapshotHash": "d7b4aaedae2744ff0c0441bf6591abb603aee87ead6a8d7df738ab2451276d31",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Autoritet: program-page (upute studija, naslovnica: Prijediplomski strucni studij Inspekcijskog i kadrovskog menadzmenta u pomorstvu). Tekstualni PDF, 23 stranice; tekst istovjetan RRiF uputama 2017 uz dodane kriterije ocjenjivanja. 'Najmanje 5' izvora stoji u kriterijima ocjenjivanja."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "arca-ikmp-seminarski",
+      "unitId": "arca",
+      "programs": [
+        "Prijediplomski stručni studij Inspekcijskog i kadrovskog menadžmenta u pomorstvu (seminarski rad)"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "Veleuciliste Arca, seminarski rad (Inspekcijski i kadrovski menadzment u pomorstvu)",
+      "verifiedAt": "2026-12-09",
+      "documentDate": "2024-01-01",
+      "rules": {},
+      "facts": [],
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 9 od 9 pravila. Opseg: samo prijediplomski strucni studij Inspekcijskog i kadrovskog menadzmenta u pomorstvu (naslovnica izvora); ne prosiruje se na ostale Arcine studije bez ljudske potvrde. Datum dokumenta: na naslovnici stoji 'Split, 2024.', tocan dan nepoznat (zato je documentDate samo godina). Opseg rada odredjuje predmetni nastavnik (nije draftan). Kriterij 'najmanje 5' izvora izreceni je u tablici ocjenjivanja, ne kao propis pa je modalitet directive uz ljudsku provjeru.",
+      "sources": [
+        {
+          "title": "Upute za izradu seminarskih radova, prijediplomski strucni studij Inspekcijskog i kadrovskog menadzmenta u pomorstvu (Veleuciliste Arca, Split, 2024., s kriterijima ocjenjivanja)",
+          "url": "https://api.velarca.hr/wp-content/uploads/2025/06/seminarski-rad-upute-veleuciliste-arca-s-kriterijima-ocjenjivanja.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za izradu seminarskih radova, prijediplomski strucni studij Inspekcijskog i kadrovskog menadzmenta u pomorstvu (Veleuciliste Arca, Split, 2024., s kriterijima ocjenjivanja)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [],
+      "advisoryScope": [
+        "Vrsta slova",
+        "Velicina slova",
+        "Prored",
+        "Obostrano poravnanje",
+        "Velicina slova fusnote",
+        "Margine",
+        "Numeracija stranica",
+        "Sadrzaj",
+        "Najmanji broj izvora"
+      ]
+    }
+  ]
+}

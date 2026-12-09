@@ -1,0 +1,241 @@
+{
+  "profileId": "ffzg-arheologija-seminarski",
+  "generatedAt": "2026-12-09",
+  "note": "Opseg: Katedra za anticku provincijalnu i ranokrscansku arheologiju (diplomski studij arheologije; \"Seminarski rad studenti pišu na diplomskome studiju arheologije\"). Isti izvor vec drzi profil ffzg-arheologija-graduate (magistarski rad); ovaj profil dodaje seminarski opseg (preporuceno 20-40 stranica). Ne prenositi na druge katedre odsjeka bez provjere.",
+  "entries": [
+    {
+      "ruleId": "ffzg-arheologija-seminarski--font",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "mechanical",
+      "checkId": "font",
+      "value": [
+        "Times New Roman"
+      ],
+      "category": "format",
+      "label": "Vrsta slova",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffzg-arheologija-pisani-radovi-2014",
+      "sourcePage": "PDF str. 3",
+      "quote": "Pismeni rad piše se računalnim slogom Times New Roman 12 za tekst i 10 za bilješke.",
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "007ac625ba065042ecbb3b1f2c1b40b0f20a00b9f23e139f6340e1eb9ddef32e",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": null,
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+    },
+    {
+      "ruleId": "ffzg-arheologija-seminarski--font-size",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "mechanical",
+      "checkId": "font-size",
+      "value": 12,
+      "category": "format",
+      "label": "Veličina slova",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffzg-arheologija-pisani-radovi-2014",
+      "sourcePage": "PDF str. 3",
+      "quote": "Pismeni rad piše se računalnim slogom Times New Roman 12 za tekst i 10 za bilješke.",
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "007ac625ba065042ecbb3b1f2c1b40b0f20a00b9f23e139f6340e1eb9ddef32e",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": null,
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+    },
+    {
+      "ruleId": "ffzg-arheologija-seminarski--footnote-size",
+      "modality": "directive",
+      "scope": "footnote",
+      "modalitySource": "mechanical",
+      "checkId": "footnote-size",
+      "value": 10,
+      "category": "format",
+      "label": "Veličina slova bilješki",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffzg-arheologija-pisani-radovi-2014",
+      "sourcePage": "PDF str. 3",
+      "quote": "Pismeni rad piše se računalnim slogom Times New Roman 12 za tekst i 10 za bilješke.",
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "007ac625ba065042ecbb3b1f2c1b40b0f20a00b9f23e139f6340e1eb9ddef32e",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": null,
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+    },
+    {
+      "ruleId": "ffzg-arheologija-seminarski--line-spacing",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "mechanical",
+      "checkId": "line-spacing",
+      "value": 1.5,
+      "category": "format",
+      "label": "Prored",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffzg-arheologija-pisani-radovi-2014",
+      "sourcePage": "PDF str. 3",
+      "quote": "Prored teksta i bilješki treba biti 1.5, a rub na svim stranama 3 cm.",
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "007ac625ba065042ecbb3b1f2c1b40b0f20a00b9f23e139f6340e1eb9ddef32e",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": null,
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+    },
+    {
+      "ruleId": "ffzg-arheologija-seminarski--margins",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "margins",
+      "value": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      },
+      "category": "format",
+      "label": "Margine",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffzg-arheologija-pisani-radovi-2014",
+      "sourcePage": "PDF str. 3",
+      "quote": "Prored teksta i bilješki treba biti 1.5, a rub na svim stranama 3 cm.",
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "007ac625ba065042ecbb3b1f2c1b40b0f20a00b9f23e139f6340e1eb9ddef32e",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": null,
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+    },
+    {
+      "ruleId": "ffzg-arheologija-seminarski--toc",
+      "modality": "obligation",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "toc",
+      "value": true,
+      "category": "structure",
+      "label": "Sadržaj s naslovima svih poglavlja",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffzg-arheologija-pisani-radovi-2014",
+      "sourcePage": "PDF str. 6",
+      "quote": "sadržaj mora sadržavati naslove svih poglavlja u seminarskom radu i stranice na kojima poglavlje počinje.",
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "007ac625ba065042ecbb3b1f2c1b40b0f20a00b9f23e139f6340e1eb9ddef32e",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": null,
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+    },
+    {
+      "ruleId": "ffzg-arheologija-seminarski--page-count",
+      "modality": "obligation",
+      "scope": "whole",
+      "modalitySource": "human",
+      "checkId": "page-count",
+      "value": {
+        "min": 20,
+        "max": 40
+      },
+      "category": "scope",
+      "label": "Opseg seminarskog rada (preporuka)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffzg-arheologija-pisani-radovi-2014",
+      "sourcePage": "PDF str. 1",
+      "quote": "Preporučeni je opseg seminarskog rada 20-40 stranica teksta (uključujući likovne priloge i popise kratica, izvora i literature).",
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "007ac625ba065042ecbb3b1f2c1b40b0f20a00b9f23e139f6340e1eb9ddef32e",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": null,
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6)."
+    },
+    {
+      "ruleId": "ffzg-arheologija-seminarski--required-sections",
+      "modality": "obligation",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "required-sections",
+      "value": [
+        {
+          "key": "sadrzaj",
+          "label": "sadržaj",
+          "terms": [
+            "sadržaj",
+            "sadrzaj"
+          ]
+        },
+        {
+          "key": "uvod",
+          "label": "uvod",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "zaključak",
+          "terms": [
+            "zaključak",
+            "zakljucak"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "popis literature",
+          "terms": [
+            "literatura",
+            "popis literature"
+          ]
+        },
+        {
+          "key": "sazetak",
+          "label": "sažetak i ključne riječi",
+          "terms": [
+            "sažetak",
+            "sazetak"
+          ]
+        }
+      ],
+      "category": "structure",
+      "label": "Obavezni dijelovi rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffzg-arheologija-pisani-radovi-2014",
+      "sourcePage": "PDF str. 4",
+      "quote": "Obavezni dijelovi svakog pisanog rada Naslovna stranica Sadržaj Uvod Naslovi i podnaslovi odnosno poglavlja vezana uz temu rada Zaključak Popis slika Popis kratica (ako ste koristili kratice u tekstu rada) Popis izvora (ako ste koristili antičke izvore) Popis literature Sažetak i ključne riječi",
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "007ac625ba065042ecbb3b1f2c1b40b0f20a00b9f23e139f6340e1eb9ddef32e",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": null,
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+    }
+  ]
+}

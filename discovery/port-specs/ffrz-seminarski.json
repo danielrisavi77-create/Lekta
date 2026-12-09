@@ -1,0 +1,21 @@
+{
+  "faculty": "ffrz",
+  "institution": "unizg",
+  "catalogPrograms": [],
+  "sources": [
+    {
+      "id": "ffrz-upute-seminarski-semestralni-2022",
+      "kind": "guidelines",
+      "title": "Upute za pisanje seminarskih i semestralnih radova (Fakultet filozofije i religijskih znanosti, 2022.)",
+      "url": "https://www.ffrz.unizg.hr/wp-content/uploads/2022/09/Upute-za-pisanje-seminarskih-i-semestralnih-radova.pdf",
+      "publisher": "Fakultet filozofije i religijskih znanosti Sveucilista u Zagrebu",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/ffrz/ffrz-upute-seminarski-semestralni-2022.pdf",
+      "snapshotHash": "f953210c5b5ea5165ce10c66ec2eb4885be796c9df4358cbc8252ea8a7483a31",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "TREBA OCR: 8 stranica, skeniran PDF bez tekstualnog sloja (pdftotext i PyMuPDF vracaju prazno). Fakultetske upute za seminarske i semestralne radove, objavljene na stranicama preddiplomskog i diplomskog studija. Nacrt nije izradjen dok vlasnik ne upise ocrTranscript."
+    }
+  ],
+  "profiles": []
+}

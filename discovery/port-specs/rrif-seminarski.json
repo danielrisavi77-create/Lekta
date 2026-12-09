@@ -1,0 +1,124 @@
+{
+  "faculty": "rrif",
+  "institution": "rrif",
+  "catalogPrograms": [],
+  "sources": [
+    {
+      "id": "rrif-upute-seminarski-2017-11",
+      "kind": "guidelines",
+      "title": "Upute za izradu seminarskih radova, preddiplomski strucni studij Racunovodstvo i financije (RRiF Visoka skola za financijski menadzment u Zagrebu, 2017.)",
+      "url": "https://rvs.hr/content/uploads/2014/11/SEMINARSKI-RADOVI4.pdf",
+      "publisher": "RRiF Visoka skola za financijski menadzment u Zagrebu (Veleuciliste RRiF)",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/rrif/rrif-upute-seminarski-2017-11.pdf",
+      "snapshotHash": "1376f58c657d9700555a8cddca488a500dd59d2962458d7231a588fada71c5d0",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Autoritet: program-page (upute studija, priredile dr.sc. Djurdjica Juric i knjiznicarka). PDF datiran 2017-11-09, preddiplomski strucni studij Racunovodstvo i financije. Najnovija inacica (nadmasuje rrif-upute-seminarski-2014 i vrijednosti iz 2017-09 su iste). Tekstualni PDF."
+    },
+    {
+      "id": "rrif-upute-seminarski-2017-09",
+      "kind": "guidelines",
+      "title": "Upute za izradu seminarskih radova, preddiplomski strucni studij Racunovodstvo i financije i specijalisticki diplomski strucni studij Korporativne financije (RRiF, 2017.)",
+      "url": "https://rvs.hr/content/uploads/2014/11/SEMINARSKI-RADOVI.pdf",
+      "publisher": "RRiF Visoka skola za financijski menadzment u Zagrebu (Veleuciliste RRiF)",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/rrif/rrif-upute-seminarski-2017-09.pdf",
+      "snapshotHash": "990e4558ec13237a4cc9fe2fc55879834725351498fa56b69b730403bcdee611",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Autoritet: program-page. PDF datiran 2017-09-29; naslovnica navodi i preddiplomski i specijalisticki diplomski studij (Korporativne financije). Za preddiplomski nadmasuje ga inacica 2017-11; za specijalisticki je jedini izvor. Tekstualni PDF."
+    },
+    {
+      "id": "rrif-upute-seminarski-2014",
+      "kind": "guidelines",
+      "title": "Upute za izradu seminarskog rada (Knjiznica RRiF Visoke skole, uredila R. Velaj, 2014.)",
+      "url": "https://rvs.hr/content/uploads/2014/11/UPUTE-SEMINARSKI-2014.pdf",
+      "publisher": "RRiF Visoka skola za financijski menadzment u Zagrebu (Veleuciliste RRiF)",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/rrif/rrif-upute-seminarski-2014.pdf",
+      "snapshotHash": "af55fd48d814d41816600a5a8b3223bd113ca1e31d8463116cca241a2c7e9348",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Autoritet: program-page, NADMASENO novijim inacicama 2017 (iste ustanove i vrste rada). Proturjecje: desna margina 2 cm (2014) naspram 2,5 cm (2017); vrijedi najnovije. Snimljeno samo radi dokaza proturjecja; iz njega nema nacrta."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "rrif-seminarski",
+      "unitId": "rrif",
+      "programs": [
+        "Preddiplomski stručni studij Računovodstvo i financije (seminarski rad)"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "RRiF, seminarski rad (preddiplomski)",
+      "verifiedAt": "2026-12-09",
+      "documentDate": "2017-11-09",
+      "rules": {},
+      "facts": [],
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Opseg: preddiplomski strucni studij Racunovodstvo i financije (naslovnica izvora). Proturjecje rijeseno po odluci vlasnika (najnoviji vrijedi): inacica 2017-11 nadmasuje 2014 (desna margina 2 cm) i ima desnu marginu 2,5 cm. Opseg rada (broj stranica) odredjuje predmetni nastavnik, pa page-count nije draftan. Required-sections nije draftan (dijelovi nabrojani u zasebnim odlomcima). Ostala pravila (fusnote 10, margine) citirana iz iste inacice.",
+      "sources": [
+        {
+          "title": "Upute za izradu seminarskih radova, preddiplomski strucni studij Racunovodstvo i financije (RRiF Visoka skola za financijski menadzment u Zagrebu, 2017.)",
+          "url": "https://rvs.hr/content/uploads/2014/11/SEMINARSKI-RADOVI4.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za izradu seminarskih radova, preddiplomski strucni studij Racunovodstvo i financije (RRiF Visoka skola za financijski menadzment u Zagrebu, 2017.)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [],
+      "advisoryScope": [
+        "Vrsta slova",
+        "Velicina slova",
+        "Prored",
+        "Obostrano poravnanje",
+        "Velicina slova fusnote",
+        "Margine",
+        "Numeracija stranica",
+        "Sadrzaj"
+      ]
+    },
+    {
+      "id": "rrif-specijalisticki-seminarski",
+      "unitId": "rrif",
+      "programs": [
+        "Specijalistički diplomski stručni studij Korporativne financije (seminarski rad)"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "RRiF, seminarski rad (specijalisticki diplomski)",
+      "verifiedAt": "2026-12-09",
+      "documentDate": "2017-09-29",
+      "rules": {},
+      "facts": [],
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Opseg: izvor 2017-09 na naslovnici navodi i specijalisticki diplomski strucni studij Korporativne financije; vrijednosti formatiranja identicne inacici 2017-11 za preddiplomski. Opseg rada odredjuje predmetni nastavnik, page-count nije draftan.",
+      "sources": [
+        {
+          "title": "Upute za izradu seminarskih radova, preddiplomski strucni studij Racunovodstvo i financije i specijalisticki diplomski strucni studij Korporativne financije (RRiF, 2017.)",
+          "url": "https://rvs.hr/content/uploads/2014/11/SEMINARSKI-RADOVI.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za izradu seminarskih radova, preddiplomski strucni studij Racunovodstvo i financije i specijalisticki diplomski strucni studij Korporativne financije (RRiF, 2017.)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [],
+      "advisoryScope": [
+        "Vrsta slova",
+        "Velicina slova",
+        "Prored",
+        "Obostrano poravnanje",
+        "Velicina slova fusnote",
+        "Margine",
+        "Numeracija stranica",
+        "Sadrzaj"
+      ]
+    }
+  ]
+}

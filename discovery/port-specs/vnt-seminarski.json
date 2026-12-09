@@ -1,0 +1,57 @@
+{
+  "faculty": "vnt",
+  "institution": "vnt",
+  "catalogPrograms": [],
+  "sources": [
+    {
+      "id": "vnt-upute-seminarski-2012",
+      "kind": "guidelines",
+      "title": "Upute za izradu seminarskog rada (Veleuciliste Nikola Tesla u Gospicu, 2012.)",
+      "url": "https://www.velegs-nikolatesla.hr/pravilnici/Upute%20za%20izradu%20seminarskih%20i%20zavr%C5%A1nih%20radova.pdf",
+      "publisher": "Veleuciliste Nikola Tesla u Gospicu",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/vnt/vnt-upute-seminarski-2012.pdf",
+      "snapshotHash": "72622b33e82f94a5ff5cde7de741c56abfb1d0eeed6d4acaafb7e43c48880f9b",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Autoritet: program-page (upute veleucilista; primjeri naslovnice navode Poslovni odjel). Tekstualni PDF, 6 stranica, 2012. Font, velicina, prored i poravnanje izreceni su kao preporuka ('Preporucuje se'); opseg 15 do 20 stranica izreceni je indikativom. URL nosi naziv 'seminarskih i zavrsnih radova', sadrzaj je samo seminarski rad."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "vnt-seminarski",
+      "unitId": "vnt",
+      "programs": [
+        "Stručni prijediplomski studij (Veleučilište „Nikola Tesla” u Gospiću, seminarski rad)"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "Veleuciliste Nikola Tesla u Gospicu, seminarski rad",
+      "verifiedAt": "2026-12-09",
+      "documentDate": "2012-01-01",
+      "rules": {},
+      "facts": [],
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 5 od 5 pravila. Dokument je iz 2012. i ne nosi izricit opseg po odjelu (primjeri naslovnice navode Poslovni odjel), pa je opseg ljudska potvrda. Font, velicina, prored i poravnanje su PREPORUKA (modalitet recommendation, ne autoFixable). Margine nisu propisane u dokumentu. Ne proturjeci Pravilniku o zavrsnom radu 2025 (taj ne spominje seminarski rad).",
+      "sources": [
+        {
+          "title": "Upute za izradu seminarskog rada (Veleuciliste Nikola Tesla u Gospicu, 2012.)",
+          "url": "https://www.velegs-nikolatesla.hr/pravilnici/Upute%20za%20izradu%20seminarskih%20i%20zavr%C5%A1nih%20radova.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za izradu seminarskog rada (Veleuciliste Nikola Tesla u Gospicu, 2012.)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [],
+      "advisoryScope": [
+        "Velicina slova",
+        "Vrsta slova",
+        "Prored",
+        "Obostrano poravnanje",
+        "Opseg rada"
+      ]
+    }
+  ]
+}

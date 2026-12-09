@@ -1,0 +1,57 @@
+{
+  "faculty": "libertas",
+  "institution": "libertas",
+  "catalogPrograms": [],
+  "sources": [
+    {
+      "id": "libertas-pravilnik-seminarski-2016",
+      "kind": "regulation",
+      "title": "Pravilnik o seminarskom radu (Libertas medunarodno sveuciliste, Upravno vijece, 9. svibnja 2016.)",
+      "url": "https://www.libertas.hr/wp-content/uploads/2025/01/Pravilnik-o-seminarskom-radu-1.pdf",
+      "publisher": "Libertas medunarodno sveuciliste",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/libertas/libertas-pravilnik-seminarski-2016.pdf",
+      "snapshotHash": "21db8e08439680e7ad51dd69676f166f104e243344680a10df5e44c73555803e",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Autoritet: binding (pravilnik Upravnog vijeca, cl. 5: odredbe o izgledu primjenjuju se na sve vrste seminarskih radova). Tekstualni PDF. Cl. 4: opseg je 'preporucljiv' (15 stranica), citiranje 'prijedlog' (Harvard, dopusten i APA). Prored/font/velicina su izreceni indikativom."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "libertas-seminarski",
+      "unitId": "libertas",
+      "programs": [
+        "Stručni i sveučilišni studiji Libertas (seminarski rad)"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "Libertas, seminarski rad",
+      "verifiedAt": "2026-12-09",
+      "documentDate": "2016-05-09",
+      "rules": {},
+      "facts": [],
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 4 od 5 pravila. Ostaje draft: citation-style (razlog u noti pravila). Pravilnik o seminarskom radu (cl. 1: strucni i sveucilisni studiji Sveucilista; cl. 5: izgled vrijedi za sve vrste seminarskih radova). Opseg 15 stranica je izricito preporuka (modalitet recommendation, vrijednost kao target). Citiranje je prijedlog po uzoru na Harvard uz dopustenje drugog standardnog stila (APA), zato je citation-style recommendation i ne boduje se. Required-sections (Sastojci: naslovnica, sadrzaj, uvod, razrada teme, zakljucak, literatura, popis tablica, slika i grafikona) nije draftan jer su stavke nabrojane kao natuknice s oznakama koje razbijaju doslovan citat.",
+      "sources": [
+        {
+          "title": "Pravilnik o seminarskom radu (Libertas medunarodno sveuciliste, Upravno vijece, 9. svibnja 2016.)",
+          "url": "https://www.libertas.hr/wp-content/uploads/2025/01/Pravilnik-o-seminarskom-radu-1.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Pravilnik o seminarskom radu (Libertas medunarodno sveuciliste, Upravno vijece, 9. svibnja 2016.)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [],
+      "advisoryScope": [
+        "Prored",
+        "Velicina slova",
+        "Vrsta slova",
+        "Opseg rada",
+        "Nacin citiranja"
+      ]
+    }
+  ]
+}
