@@ -1,0 +1,119 @@
+{
+  "profileId": "hks-medicinski-specijalisticki",
+  "generatedAt": "2026-12-09",
+  "source": "Upute za tehničko oblikovanje i opremu specijalističkog rada (Hrvatsko katoličko sveučilište, Medicinski fakultet, Sveučilišni specijalistički studiji, Zagreb 2025.)",
+  "note": "Opseg: samo sveučilišni specijalistički studiji Medicinskog fakulteta HKS. Pravila uz tekst rada; prva stranica (naslovnica) piše se fontom Arial, ostatak Book Antiqua. Nacrt, scored=false.",
+  "entries": [
+    {
+      "ruleId": "hks-medicinski-specijalisticki--font",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "font",
+      "value": [
+        "Book Antiqua"
+      ],
+      "category": "format",
+      "label": "Vrsta slova",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "hks-upute-oblikovanje-specijalisticki-2025",
+      "sourcePage": "str. 4",
+      "quote": "Tip pisma (Font): Book Antiqua",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "hks-medicinski-specijalisticki--font-size",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "font-size",
+      "value": [
+        11
+      ],
+      "category": "format",
+      "label": "Veličina slova",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "hks-upute-oblikovanje-specijalisticki-2025",
+      "sourcePage": "str. 4",
+      "quote": "Veličina pisma (Font size): 11",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "hks-medicinski-specijalisticki--line-spacing",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "line-spacing",
+      "value": 1.5,
+      "category": "format",
+      "label": "Prored",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "hks-upute-oblikovanje-specijalisticki-2025",
+      "sourcePage": "str. 4",
+      "quote": "Prored (Line spacing): 1,5 redak (1,5 lines)",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "hks-medicinski-specijalisticki--justify",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "justify",
+      "value": true,
+      "category": "format",
+      "label": "Obostrano poravnanje",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "hks-upute-oblikovanje-specijalisticki-2025",
+      "sourcePage": "str. 4",
+      "quote": "Poravnanje (Alignment): obostrano (Justified)",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "hks-medicinski-specijalisticki--margins",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "margins",
+      "value": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "category": "format",
+      "label": "Margine",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "hks-upute-oblikovanje-specijalisticki-2025",
+      "sourcePage": "str. 4",
+      "quote": "Lijevi rub (Margin – left): 2,5 cm • Desni rub (Margin – right): 2,5 cm • Gornji rub (Margin – top): 2,5 cm (do teksta, zaglavlje unutar 2,5 cm) • Donji rub (Margin – bottom): 2,5 cm",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "hks-medicinski-specijalisticki--page-numbers",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "page-numbers",
+      "value": true,
+      "category": "format",
+      "label": "Numeracija stranica",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "hks-upute-oblikovanje-specijalisticki-2025",
+      "sourcePage": "str. 4",
+      "quote": "U radu se broje (numeriraju) sve stranice počevši od Uvoda do kraja rada. Uvezani privici se ne broje. Broj stranice se piše u donjem desnom kutu stranice, Slika 8.",
+      "status": "draft",
+      "scored": false
+    }
+  ]
+}

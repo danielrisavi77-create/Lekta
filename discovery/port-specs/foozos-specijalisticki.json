@@ -1,0 +1,55 @@
+{
+  "faculty": "foozos",
+  "institution": "unios",
+  "sources": [
+    {
+      "id": "foozos-upute-specijalisticki-2026",
+      "kind": "guidelines",
+      "title": "Upute za pisanje specijalističkoga rada na sveučilišnom specijalističkom studiju Vođenje i upravljanje odgojno-obrazovnim ustanovama (Fakultet za odgojne i obrazovne znanosti Osijek, 2026.)",
+      "url": "https://www.foozos.hr/wp-content/uploads/2026/04/UPUTE-za-pisanje-specijalistickog-rada.pdf",
+      "publisher": "Fakultet za odgojne i obrazovne znanosti Osijek",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/foozos/foozos-upute-specijalisticki-2026.pdf",
+      "snapshotHash": "97c237b564c36cbeebee97d4cdc3d8c91b839aeb54df506793a28fc6dced7c1f",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Novija inačica (datoteka od travnja 2026.) uputa iz 2023. (https://www.foozos.hr/wp-content/uploads/2023/08/Upute-za-pisanje-specijalistickoga-rada.pdf); po odluci vlasnika vrijedi najnovija. Odjeljak Tehnička obrada teksta isti je u obje inačice. Opseg: studij Vođenje i upravljanje odgojno-obrazovnim ustanovama."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "foozos-vuoou-specijalisticki",
+      "unitId": "foozos",
+      "programs": [
+        "Sveučilišni specijalistički studij Vođenje i upravljanje odgojno-obrazovnim ustanovama"
+      ],
+      "workTypes": [
+        "specialist"
+      ],
+      "status": "partial",
+      "profileLabel": "FOOZOS · Vođenje i upravljanje odgojno-obrazovnim ustanovama · specijalistički rad",
+      "verifiedAt": null,
+      "documentDate": "Upute iz travnja 2026.",
+      "rules": {},
+      "facts": [],
+      "note": "Opseg: studij Vođenje i upravljanje odgojno-obrazovnim ustanovama. Upute 2026. zamjenjuju 2023. (isti odjeljak o tehničkoj obradi). Unutarnje proturječje u izvoru: \"u pravilu sto do sto pedeset stranica\" i \"broj stranica nije zadan, okvirno do 150\"; u nacrt je uzeta samo gornja okvirna granica. Nacrt, scored=false.",
+      "sources": [
+        {
+          "title": "Upute za pisanje specijalističkoga rada na sveučilišnom specijalističkom studiju Vođenje i upravljanje odgojno-obrazovnim ustanovama (Fakultet za odgojne i obrazovne znanosti Osijek, 2026.)",
+          "url": "https://www.foozos.hr/wp-content/uploads/2026/04/UPUTE-za-pisanje-specijalistickog-rada.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za pisanje specijalističkoga rada na sveučilišnom specijalističkom studiju Vođenje i upravljanje odgojno-obrazovnim ustanovama (Fakultet za odgojne i obrazovne znanosti Osijek, 2026.)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [],
+      "advisoryScope": [
+        "A4, Times New Roman 12, prored 1,5, obostrano",
+        "Numeracija: rimski brojevi do Uvoda",
+        "Okvirni opseg do 150 stranica",
+        "APA za literaturu"
+      ]
+    }
+  ]
+}
