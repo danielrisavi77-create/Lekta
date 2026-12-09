@@ -118,7 +118,7 @@ export function hasParamAuthority(profileRef: string | null | undefined): boolea
  * podmetnuti proizvoljan font. Mentorova vrijednost je TOCNA: fakultetski dopusteni popisi
  * (`fontNameAllowed`, `fontSizeAllowedPt`) i `minimum` margina ne putuju uz nju.
  */
-export const MENTOR_OVERRIDE_BOUNDS = {
+const MENTOR_OVERRIDE_BOUNDS = {
   fontSizePt: { min: 8, max: 16 },
   multiplier: { min: 1, max: 3 },
   marginCm: { min: 1, max: 5 },
@@ -149,7 +149,7 @@ function collectProfileFonts(): Map<string, string> {
   return fonts;
 }
 
-export const MENTOR_ALLOWED_FONTS: ReadonlyMap<string, string> = collectProfileFonts();
+const MENTOR_ALLOWED_FONTS: ReadonlyMap<string, string> = collectProfileFonts();
 
 const inRange = (value: unknown, range: { min: number; max: number }): value is number =>
   typeof value === 'number' && Number.isFinite(value) && value >= range.min && value <= range.max;

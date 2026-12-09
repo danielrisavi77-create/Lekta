@@ -179,6 +179,11 @@ function mentorOverrideParams(checkId: string, profile: any): Record<string, unk
   return paramsForCheck(checkId, profile);
 }
 
+/** Stavka s mentorovom vrijednoscu nosi oznaku koju server trazi (src/ui/server-repair-request.ts). */
+function withMentorMark(mentor: Record<string, unknown> | null, item: RepairableItem): RepairableItem {
+  return mentor ? { ...item, mentorOverride: true } : item;
+}
+
 /**
  * Za svako pravilo koje je autoFixable + status:'verified' + ima fixerId i checkId,
  * izgradi RepairableItem s params IZ PROFILA i oznakom je li dimenzija prekrsena.
@@ -211,7 +216,7 @@ export function buildRepairableItems(
       // effectiveRules iz ruleEntries nije zivo wiran u definition.rules (vidi paramsFromValue).
       const params = mentor ?? withAnalysisAccepted(e.checkId, paramsFromValue(e.checkId, e.value), profile);
       if (!params) continue;
-      out.push({
+      out.push(withMentorMark(mentor, {
         ruleId: e.ruleId,
         fixerId: e.fixerId as RepairableItem['fixerId'],
         label: e.label || CHECK_TITLE[e.checkId] || e.ruleId,
@@ -221,10 +226,9 @@ export function buildRepairableItems(
         // Fakultet ovo PREPORUCUJE (advisory), ne propisuje: dokazni cip to mora reci, inace
         // korisnik ne razlikuje fakultetsku preporuku od nase opce higijene.
         authority: 'faculty-recommendation',
-        ...(mentor ? { mentorOverride: true as const } : {}),
         ...provenanceOf(e),
         ...(CHECK_TITLE[e.checkId] ? { matchKeys: [CHECK_TITLE[e.checkId]] } : {}),
-      });
+      }));
       continue;
     }
     // Prvo pokusaj vlastitu (verificiranu) vrijednost pravila - Option A izvor istine; legacy
@@ -234,7 +238,7 @@ export function buildRepairableItems(
     if (!params) continue; // ni pravilo ni profil nemaju ciljanu vrijednost -> ne nudi popravak
     const violated = isViolated(e.checkId, checks);
     if (!violated && !opts?.includeNonViolated) continue; // A: samo prekrseno
-    out.push({
+    out.push(withMentorMark(mentor, {
       ruleId: e.ruleId,
       fixerId: e.fixerId as RepairableItem['fixerId'],
       label: e.label || CHECK_TITLE[e.checkId] || e.ruleId,
@@ -242,10 +246,9 @@ export function buildRepairableItems(
       violated,
       // Verificirano pravilo fakulteta: jedina kategorija koja ulazi u ocjenu.
       authority: 'faculty-rule',
-      ...(mentor ? { mentorOverride: true as const } : {}),
       ...provenanceOf(e),
       ...(CHECK_TITLE[e.checkId] ? { matchKeys: [CHECK_TITLE[e.checkId]] } : {}),
-    });
+    }));
   }
   return out;
 }
