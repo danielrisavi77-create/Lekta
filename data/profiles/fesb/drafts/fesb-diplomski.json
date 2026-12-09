@@ -143,6 +143,30 @@
       "lastVerified": "2026-07-30",
       "confirmedVia": "ai-1pass-batch",
       "verifiedHash": "643ce92660cc024a58671ee7c52a9d6a2945d5fe8b92f5efa91c27b33d643b92"
+    },
+    {
+      "ruleId": "fesb-diplomski--heading-rules-upute-2017",
+      "scope": "heading",
+      "checkId": "heading-rules",
+      "value": {
+        "numberRequired": true,
+        "levels": {
+          "1": {
+            "uppercase": true
+          }
+        }
+      },
+      "category": "structure",
+      "label": "Pravila naslova (numerirano, razina 1 velika slova)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fesb-upute-diplomski-2017",
+      "sourcePage": null,
+      "quote": "Poglavlja moraju biti numerirana i svakom poglavlju treba pridjeliti odgovarajući naslov. Naslov poglavlja piše se velikim slovima veličine 14 pt. bold.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "Modalitet upisuje samo covjek. \"Moraju biti numerirana\" i \"piše se\" nisu pod uvodom \"preporuca se\" (taj stoji tek u sljedecem odjeljku o fontu, proredu i marginama), pa je ocekivani modalitet obveza. Isti tekst ima RiTeh (riteh-upute-radovi-2025) gdje je heading-rules vec potpisan. Doc nema stranica (sourcePage null); citat je potvrden dekodiranjem UTF-16 toka .doc snimke, alat verify-draft-quotes.py .doc ne cita. Izvor: Upute za pisanje, odjeljak Tehnicke upute za izradu pisanog dijela rada. Vrijednost 14 pt bold za razinu 1 takodjer izvedivo iz citata, namjerno nije upisano (usklađeno s RiTeh zapisom). Authority program-page jer je veza Upute-Pravilnik u registru oznacena kao zakljucena, ne izricita. Cekanje potpisa vlasnika."
     }
   ]
 }

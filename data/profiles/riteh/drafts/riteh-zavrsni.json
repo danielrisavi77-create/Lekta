@@ -153,6 +153,26 @@
       "reviewedBy": null,
       "recommendedFixerId": "alignment-fixer",
       "verifiedHash": "017dda8a9896c3a7e61d4d44b00c9a209640e79eb5716742590b3a6167f8f2db"
+    },
+    {
+      "ruleId": "riteh-zavrsni--page-count-pravilnik-2025",
+      "scope": "whole",
+      "checkId": "page-count",
+      "value": {
+        "min": 40,
+        "max": 70
+      },
+      "category": "scope",
+      "label": "Opseg stranica (preporuka)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "riteh-pravilnik-zavrsni-sveucilisni-2025",
+      "sourcePage": null,
+      "quote": "Preporuča se da završni rad bude obima od 40 do 70 stranica, a zajedno s prilozima do 120 stranica ili sadrži najmanje 3500 riječi ako je napisan na engleskom jeziku u formatu nekog od znanstvenih izdavača.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "Modalitet ne pojacavati i upisuje ga samo covjek. Cl. 9(3) Pravilnika za sveucilisne prijediplomske studije (studeni 2025.); isti tekst ima i pravilnik za strucne prijediplomske studije (riteh-pravilnik-zavrsni-strucni-2025), pa vrijedi za sve programe profila. Formulacija je PREPORUKA (\"Preporuca se\"). Gornja granica 70 odnosi se na rad bez priloga (s prilozima do 120); za rad na engleskom u formatu znanstvenog izdavaca kriterij je najmanje 3500 rijeci. Cl. 9(2): \"Rad mora biti formatiran prema Uputama\" (riteh-upute-radovi-2025). Ceka potpis vlasnika."
     }
   ],
   "generatedAt": "2026-07-03"

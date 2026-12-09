@@ -153,6 +153,26 @@
       "reviewedBy": null,
       "recommendedFixerId": "alignment-fixer",
       "verifiedHash": "017dda8a9896c3a7e61d4d44b00c9a209640e79eb5716742590b3a6167f8f2db"
+    },
+    {
+      "ruleId": "riteh-diplomski--page-count-pravilnik-2025",
+      "scope": "whole",
+      "checkId": "page-count",
+      "value": {
+        "min": 50,
+        "max": 100
+      },
+      "category": "scope",
+      "label": "Opseg stranica (preporuka)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "riteh-pravilnik-diplomski-2025",
+      "sourcePage": null,
+      "quote": "Preporuča se da diplomski rad bude obima od 50 do 100 stranica, a zajedno s prilozima do 150 stranica ili sadrži najmanje 4000 riječi ako je napisan na engleskom jeziku u formatu nekog od znanstvenih izdavača.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "Modalitet ne pojacavati i upisuje ga samo covjek. Cl. 9(3) Pravilnika (studeni 2025.), obvezujuci akt ali formulacija je PREPORUKA (\"Preporuca se\"), pa je ocekivani modalitet recommendation. Gornja granica 100 odnosi se na rad bez priloga (s prilozima do 150); izuzetak: rad na engleskom u formatu znanstvenog izdavaca ima kriterij najmanje 4000 rijeci, pa se stranicni opseg tada ne primjenjuje. Cl. 9(2) istog pravilnika kaze \"Rad mora biti formatiran prema Uputama\" (riteh-upute-radovi-2025), sto je dokaz za presudu o autoritetu Uputa, ne za modalitet njihovih preporuka. Ceka potpis vlasnika."
     }
   ],
   "generatedAt": "2026-07-03"

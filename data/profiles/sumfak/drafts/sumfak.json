@@ -420,6 +420,25 @@
         "reviewedBy": "Daniel Risavi",
         "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
         "confirmedVia": "human-audit"
+      },
+      {
+        "ruleId": "sumfak-zavrsni--page-count-pravilnik-2024",
+        "scope": "whole",
+        "checkId": "page-count",
+        "value": {
+          "min": 20
+        },
+        "category": "scope",
+        "label": "Opseg zavrsnog rada (stranice, bez priloga)",
+        "machineCheckable": true,
+        "authority": "binding",
+        "sourceId": "sumfak-pravilnik-zavrsni-2024",
+        "sourcePage": null,
+        "quote": "Opseg završnog rada mora biti najmanje 20 stranica bez priloga.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "Modalitet ne pojacavati i upisuje ga samo covjek. Cl. 3 Pravilnika o izradi i obrani zavrsnoga rada (28.11.2024.), \"mora\" = obveza, binding akt. Isti pravilnik kaze da su Upute (sumfak-upute-zavrsni-diplomski-2024) \"sastavni dio ovoga Pravilnika\", sto je dokaz za presudu o autoritetu Uputa, ne za modalitet njihovih \"Preporuka za tehnicko oblikovanje\". \"bez priloga\": brojanje stranica mora izuzeti priloge (profil sumfak-diplomski ima isto brojanje u Uputama: bez naslovnice, sadrzaja, popisa literature i priloga). Diplomski pravilnik nema opseg. Ceka potpis vlasnika."
       }
     ]
   }

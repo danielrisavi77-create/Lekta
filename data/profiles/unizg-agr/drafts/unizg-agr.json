@@ -195,6 +195,23 @@
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit",
       "verifiedHash": "1d09e18e819b157f83479f5a035c1c3868fecc04a0144aa36c4dec091600c778"
+    },
+    {
+      "ruleId": "agr-diplomski--justify-predlozak-2026",
+      "scope": "whole",
+      "checkId": "justify",
+      "value": true,
+      "category": "format",
+      "label": "Obostrano poravnanje (justify)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "agr-predlozak-diplomski-2026",
+      "sourcePage": null,
+      "quote": "Potrebno je koristiti obostrano poravnanje teksta (Justify).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "Imperativ \"Potrebno je\" u sluzbenom predlosku 2026. (docx, nema stranica), u istom odlomku kao PREPORUCENI fontovi. Odluku o modalitetu i autoritetu predloska (predlozak, ne upute) daje vlasnik. Upute 2019. (agr-upute-diplomski-2019) justify ne propisuju kao checkId."
     }
   ]
 }
