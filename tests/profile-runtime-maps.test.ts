@@ -135,8 +135,11 @@ describe('pecene runtime mape: drift i faithfulness', () => {
   /**
    * Do 2026-12-09 ovaj test je drzao oba PMF profila informativnima "dok nacrti ne budu odobreni".
    * Vlasnik ih je odobrio u sesiji 2026-12-09 (val 1, "boduj nacrte vala 1"), pa test sada tvrdi
-   * stanje POSLIJE odobrenja: bodovane osi su u zivom profilu i vise nisu u savjetodavnoj mapi, a
-   * repair mapa ih i dalje ne nosi (popravak ne slijedi automatski iz bodovanja).
+   * stanje POSLIJE odobrenja: bodovane osi su u zivom profilu i vise nisu u savjetodavnoj mapi.
+   * Formatne osi s fixerom (font, font-size, line-spacing, margins, paper-size) nose autoFixable
+   * kao svaki drugi bodovani verificirani unos, pa ih repair mapa nosi; page-numbers nema fixer
+   * i ostaje izvan nje. Bodovana os bez popravka spustila bi profil iz pass u partial u
+   * zatvorenom krugu (tako su riteh i sumfak pali u medukoraku integracije).
    */
   it('PMF profili nose odobrena bodovana pravila (odluka vlasnika 2026-12-09)', () => {
     const definitions = verifiedProfiles as Array<{ id: string; rules: Record<string, unknown> }>;
@@ -155,7 +158,8 @@ describe('pecene runtime mape: drift i faithfulness', () => {
       expect(entries.every((entry) => entry.scored === true && entry.status === 'verified')).toBe(true);
       const advisory = (bakedAdvisory as Record<string, string[]>)[id] ?? [];
       for (const axis of axes) expect(advisory, `${id}: bodovana os ${axis} ne smije biti savjetodavna`).not.toContain(axis);
-      expect((bakedRepair as Record<string, unknown[]>)[id]).toBeUndefined();
+      const repairAxes = ((bakedRepair as Record<string, Array<{ checkId: string }>>)[id] ?? []).map((e) => e.checkId).sort();
+      expect(repairAxes, `${id}: repair mapa nosi tocno bodovane osi s fixerom`).toEqual(axes.filter((axis) => axis !== 'page-numbers').sort());
     }
   });
 
