@@ -195,6 +195,28 @@
       "quote": "naslov / sazetak (do 1000 znakova, 3-5 kljucnih rijeci) / sadrzaj / uvod / ... / zakljucak / popis literature",
       "confirmedVia": "human-audit",
       "verifiedHash": "b3ec76035faeedb729c41a046bb522e2b86dbe9f7ebdebee3ecfe7640a323781"
+    },
+    {
+      "ruleId": "agr-zavrsni--justify-predlozak-2026",
+      "scope": "whole",
+      "checkId": "justify",
+      "value": true,
+      "category": "format",
+      "label": "Obostrano poravnanje (justify)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "agr-predlozak-zavrsni-2026",
+      "sourcePage": "poglavlje Uvod predloska (docx bez stranica)",
+      "quote": "Potrebno je koristiti obostrano poravnanje teksta (Justify).",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "odluka vlasnika u sesiji 2026-12-09 (ODLUKE tocke 6 i 7): boduj sve nacrte vala 1 koji zadovoljavaju uvjete garda. Imperativ \"Potrebno je\" u sluzbenom predlosku 2026. (program-page), doslovan podniz odlomka \"U Završnom radu preporučeni fontovi su: Calibri, Arial i Times New Roman. Potrebno je koristiti obostrano poravnanje teksta (Justify). Iza svake riječi stavlja se jedan razmak.\" Starije Upute justify ne propisuju, pa nema proturjecja; font u istom odlomku ostaje preporuka (advisory odlukom vlasnika). reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba). Doslovan citat i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju.",
+      "modality": "obligation",
+      "modalitySource": "human",
+      "lastVerified": "2026-12-09",
+      "reviewedBy": null,
+      "verifiedHash": "51afbe2f3c6be8d5513c976d800699175e5c035e1e18fe47393d61563214febd"
     }
   ]
 }

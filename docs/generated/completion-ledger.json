@@ -290,8 +290,8 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 2,
-        "scoredTotal": 2,
+        "scoredMachineCheckable": 3,
+        "scoredTotal": 3,
         "bulkPending": 0,
         "offeredRepairOptions": 4,
         "facultySpecificRepairOptions": 0,
@@ -356,8 +356,8 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 2,
-        "scoredTotal": 2,
+        "scoredMachineCheckable": 3,
+        "scoredTotal": 3,
         "bulkPending": 0,
         "offeredRepairOptions": 4,
         "facultySpecificRepairOptions": 0,
@@ -2677,8 +2677,8 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 2,
-        "scoredTotal": 2,
+        "scoredMachineCheckable": 3,
+        "scoredTotal": 3,
         "bulkPending": 0,
         "offeredRepairOptions": 5,
         "facultySpecificRepairOptions": 0,
@@ -2710,8 +2710,8 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 2,
-        "scoredTotal": 2,
+        "scoredMachineCheckable": 3,
+        "scoredTotal": 3,
         "bulkPending": 0,
         "offeredRepairOptions": 5,
         "facultySpecificRepairOptions": 0,
@@ -10051,8 +10051,8 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 1,
-        "scoredTotal": 2,
+        "scoredMachineCheckable": 7,
+        "scoredTotal": 8,
         "bulkPending": 0,
         "offeredRepairOptions": 5,
         "facultySpecificRepairOptions": 0,
@@ -10084,8 +10084,8 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 1,
-        "scoredTotal": 2,
+        "scoredMachineCheckable": 7,
+        "scoredTotal": 8,
         "bulkPending": 0,
         "offeredRepairOptions": 5,
         "facultySpecificRepairOptions": 0,
@@ -10552,8 +10552,8 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 2,
-        "scoredTotal": 2,
+        "scoredMachineCheckable": 8,
+        "scoredTotal": 8,
         "bulkPending": 0,
         "offeredRepairOptions": 6,
         "facultySpecificRepairOptions": 0,
@@ -10585,8 +10585,8 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 2,
-        "scoredTotal": 2,
+        "scoredMachineCheckable": 8,
+        "scoredTotal": 8,
         "bulkPending": 0,
         "offeredRepairOptions": 5,
         "facultySpecificRepairOptions": 0,

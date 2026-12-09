@@ -18,7 +18,6 @@
     "font-size",
     "line-spacing",
     "margins",
-    "justify",
     "paper-size"
   ],
   "agr-doktorski": [
@@ -30,7 +29,6 @@
     "font-size",
     "line-spacing",
     "margins",
-    "justify",
     "paper-size"
   ],
   "algebra-diplomski": [
@@ -1433,21 +1431,11 @@
     "page-numbers"
   ],
   "riteh-diplomski": [
-    "font",
-    "font-size",
-    "line-spacing",
-    "margins",
-    "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
   "riteh-zavrsni": [
-    "font",
-    "font-size",
-    "line-spacing",
-    "margins",
-    "justify",
     "paper-size",
     "toc",
     "page-numbers"
@@ -1499,19 +1487,9 @@
     "page-numbers"
   ],
   "sumfak-diplomski": [
-    "font",
-    "font-size",
-    "line-spacing",
-    "margins",
-    "justify",
     "paper-size"
   ],
   "sumfak-zavrsni": [
-    "font",
-    "font-size",
-    "line-spacing",
-    "margins",
-    "justify",
     "paper-size"
   ],
   "tfpu-diplomski": [

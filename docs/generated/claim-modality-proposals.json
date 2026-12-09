@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "rules": 2218,
-  "units": 1401,
+  "rules": 2246,
+  "units": 1419,
   "proposals": [
     {
       "sourceId": "adu-montaza-diplomski",
@@ -228,6 +228,64 @@
         "count": 1,
         "sources": [
           "mechanical"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "agr-predlozak-diplomski-2026",
+      "checkId": "justify",
+      "sourcePage": "poglavlje Uvod predloska (docx bez stranica)",
+      "value": true,
+      "quote": "Potrebno je koristiti obostrano poravnanje teksta (Justify).",
+      "ruleCount": 1,
+      "profileIds": [
+        "agr-diplomski"
+      ],
+      "ruleIds": [
+        "agr-diplomski--justify-predlozak-2026"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "agr-predlozak-zavrsni-2026",
+      "checkId": "justify",
+      "sourcePage": "poglavlje Uvod predloska (docx bez stranica)",
+      "value": true,
+      "quote": "Potrebno je koristiti obostrano poravnanje teksta (Justify).",
+      "ruleCount": 1,
+      "profileIds": [
+        "agr-zavrsni"
+      ],
+      "ruleIds": [
+        "agr-zavrsni--justify-predlozak-2026"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
         ]
       },
       "resolved": true,
@@ -8109,6 +8167,47 @@
     },
     {
       "sourceId": "fesb-upute-diplomski-2017",
+      "checkId": "heading-rules",
+      "sourcePage": "odjeljak TEHNIČKE UPUTE ZA IZRADU PISANOG DIJELA RADA (.doc bez stranica)",
+      "value": {
+        "numberRequired": true,
+        "levels": {
+          "1": {
+            "uppercase": true
+          }
+        }
+      },
+      "quote": "Poglavlja moraju biti numerirana i svakom poglavlju treba pridjeliti odgovarajući naslov. Naslov poglavlja piše se velikim slovima veličine 14 pt. bold.",
+      "ruleCount": 1,
+      "profileIds": [
+        "fesb-diplomski"
+      ],
+      "ruleIds": [
+        "fesb-diplomski--heading-rules-upute-2017"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "obligation",
+        "directive"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "vise modalnih biljega u istoj recenici: obligation, directive"
+      ]
+    },
+    {
+      "sourceId": "fesb-upute-diplomski-2017",
       "checkId": "page-numbers",
       "sourcePage": "Tehnicke upute za izradu pisanog dijela rada",
       "value": true,
@@ -8169,6 +8268,47 @@
       "needsHuman": true,
       "reasons": [
         "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak"
+      ]
+    },
+    {
+      "sourceId": "fesb-upute-zavrsni-2017",
+      "checkId": "heading-rules",
+      "sourcePage": "odjeljak TEHNIČKE UPUTE ZA IZRADU PISANOG DIJELA RADA (.doc bez stranica)",
+      "value": {
+        "numberRequired": true,
+        "levels": {
+          "1": {
+            "uppercase": true
+          }
+        }
+      },
+      "quote": "Poglavlja moraju biti numerirana i svakom poglavlju treba pridijeliti odgovarajući naslov. Naslov poglavlja piše se velikim slovima veličine 14 pt. bold.",
+      "ruleCount": 1,
+      "profileIds": [
+        "fesb-zavrsni"
+      ],
+      "ruleIds": [
+        "fesb-zavrsni--heading-rules-upute-2017"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "obligation",
+        "directive"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "vise modalnih biljega u istoj recenici: obligation, directive"
       ]
     },
     {
@@ -32890,11 +33030,79 @@
       ]
     },
     {
+      "sourceId": "riteh-pravilnik-diplomski-2025",
+      "checkId": "page-count",
+      "sourcePage": "PDF str. 4, cl. 9(3)",
+      "value": {
+        "min": 50,
+        "max": 150
+      },
+      "quote": "Preporuča se da diplomski rad bude obima od 50 do 100 stranica, a zajedno s prilozima do 150 stranica",
+      "ruleCount": 1,
+      "profileIds": [
+        "riteh-diplomski"
+      ],
+      "ruleIds": [
+        "riteh-diplomski--page-count-pravilnik-2025"
+      ],
+      "proposedModality": "recommendation",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "recommendation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak"
+      ]
+    },
+    {
+      "sourceId": "riteh-pravilnik-zavrsni-sveucilisni-2025",
+      "checkId": "page-count",
+      "sourcePage": "PDF str. 4, cl. 9(3)",
+      "value": {
+        "min": 40,
+        "max": 120
+      },
+      "quote": "Preporuča se da završni rad bude obima od 40 do 70 stranica, a zajedno s prilozima do 120 stranica",
+      "ruleCount": 1,
+      "profileIds": [
+        "riteh-zavrsni"
+      ],
+      "ruleIds": [
+        "riteh-zavrsni--page-count-pravilnik-2025"
+      ],
+      "proposedModality": "recommendation",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "recommendation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak"
+      ]
+    },
+    {
       "sourceId": "riteh-upute-radovi-2025",
       "checkId": "citation-style",
-      "sourcePage": "Upute, literatura",
+      "sourcePage": "PDF str. 6 (tiskani broj 5), odjeljak LITERATURA",
       "value": "custom",
-      "quote": "U tekstu se literatura navodi unutar pravokutnih zagrada [1]. Reference se navode pod rednim brojem pod kojim se pojavljuju u popisu, u uglatim zagradama (npr. [1] ili [1, 2, 3, 5]).",
+      "quote": "Reference se navode pod rednim brojem pod kojim se pojavljuju u popisu, u uglatim zagradama (npr. [1] ili [1, 2, 3, 5]).",
       "ruleCount": 2,
       "profileIds": [
         "riteh-diplomski",
@@ -32905,13 +33113,11 @@
         "riteh-zavrsni--citation-style"
       ],
       "proposedModality": "recommendation",
-      "proposedScope": "bibliography",
+      "proposedScope": "whole",
       "modalityMarks": [
         "recommendation"
       ],
-      "namedScopes": [
-        "bibliography"
-      ],
+      "namedScopes": [],
       "writtenModality": {
         "count": 2,
         "sources": [
@@ -32921,14 +33127,81 @@
       "resolved": true,
       "needsHuman": true,
       "reasons": [
-        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak",
-        "recenica imenuje 'bibliography', a os po naravi mjeri 'whole'"
+        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak"
       ]
     },
     {
       "sourceId": "riteh-upute-radovi-2025",
+      "checkId": "font",
+      "sourcePage": "PDF str. 4 (tiskani broj 3), pogl. 2. Tehnicke upute za izradu pisanog dijela rada",
+      "value": [
+        "Times New Roman"
+      ],
+      "quote": "odabrati veličinu slova 12 i prored 1,5; preporuča se font Times New Roman",
+      "ruleCount": 2,
+      "profileIds": [
+        "riteh-diplomski",
+        "riteh-zavrsni"
+      ],
+      "ruleIds": [
+        "riteh-diplomski--font",
+        "riteh-zavrsni--font"
+      ],
+      "proposedModality": "recommendation",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "recommendation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak"
+      ]
+    },
+    {
+      "sourceId": "riteh-upute-radovi-2025",
+      "checkId": "font-size",
+      "sourcePage": "PDF str. 4 (tiskani broj 3), pogl. 2. Tehnicke upute za izradu pisanog dijela rada",
+      "value": [
+        12
+      ],
+      "quote": "odabrati veličinu slova 12 i prored 1,5; preporuča se font Times New Roman",
+      "ruleCount": 2,
+      "profileIds": [
+        "riteh-diplomski",
+        "riteh-zavrsni"
+      ],
+      "ruleIds": [
+        "riteh-diplomski--font-size",
+        "riteh-zavrsni--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "riteh-upute-radovi-2025",
       "checkId": "heading-rules",
-      "sourcePage": "Upute, tehnicko oblikovanje",
+      "sourcePage": "PDF str. 3 (tiskani broj 2), pogl. 2. Tehnicke upute za izradu pisanog dijela rada",
       "value": {
         "numberRequired": true,
         "romanLevelOneAllowed": false,
@@ -32939,7 +33212,7 @@
           }
         }
       },
-      "quote": "Poglavlja moraju biti numerirana i svakom poglavlju treba pridijeliti odgovarajući naslov. Naslov poglavlja piše se velikim slovima veličine 14 pt. bold. Prva razina potpoglavlja piše se malim slovima veličine 12 pt. bold, a druga razina potpoglavlja veličinom slova 12 pt.",
+      "quote": "Poglavlja moraju biti numerirana i svakom poglavlju treba pridijeliti odgovarajući naslov. Naslov poglavlja piše se velikim slovima veličine 14 pt. bold.",
       "ruleCount": 2,
       "profileIds": [
         "riteh-diplomski",
@@ -32969,6 +33242,104 @@
       "reasons": [
         "vise modalnih biljega u istoj recenici: obligation, directive"
       ]
+    },
+    {
+      "sourceId": "riteh-upute-radovi-2025",
+      "checkId": "justify",
+      "sourcePage": "PDF str. 4 (tiskani broj 3), pogl. 2. Tehnicke upute za izradu pisanog dijela rada",
+      "value": true,
+      "quote": "odabrati poravnavanje na obje strane",
+      "ruleCount": 2,
+      "profileIds": [
+        "riteh-diplomski",
+        "riteh-zavrsni"
+      ],
+      "ruleIds": [
+        "riteh-diplomski--justify",
+        "riteh-zavrsni--justify"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "riteh-upute-radovi-2025",
+      "checkId": "line-spacing",
+      "sourcePage": "PDF str. 4 (tiskani broj 3), pogl. 2. Tehnicke upute za izradu pisanog dijela rada",
+      "value": 1.5,
+      "quote": "odabrati veličinu slova 12 i prored 1,5; preporuča se font Times New Roman",
+      "ruleCount": 2,
+      "profileIds": [
+        "riteh-diplomski",
+        "riteh-zavrsni"
+      ],
+      "ruleIds": [
+        "riteh-diplomski--line-spacing",
+        "riteh-zavrsni--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "riteh-upute-radovi-2025",
+      "checkId": "margins",
+      "sourcePage": "PDF str. 4 (tiskani broj 3), pogl. 2. Tehnicke upute za izradu pisanog dijela rada",
+      "value": {
+        "top": 2,
+        "right": 2,
+        "bottom": 2,
+        "left": 2.5
+      },
+      "quote": "margine dolje, gore i desno po 2 cm, margina lijevo 2,5 cm",
+      "ruleCount": 2,
+      "profileIds": [
+        "riteh-diplomski",
+        "riteh-zavrsni"
+      ],
+      "ruleIds": [
+        "riteh-diplomski--margins",
+        "riteh-zavrsni--margins"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
     },
     {
       "sourceId": "rrif-upute-zavrsni",
@@ -34218,6 +34589,245 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "sumfak-pravilnik-zavrsni-2024",
+      "checkId": "page-count",
+      "sourcePage": "PDF str. 2, cl. 7",
+      "value": {
+        "min": 20
+      },
+      "quote": "Opseg završnog rada mora biti najmanje 20 stranica bez priloga.",
+      "ruleCount": 1,
+      "profileIds": [
+        "sumfak-zavrsni"
+      ],
+      "ruleIds": [
+        "sumfak-zavrsni--page-count-pravilnik-2024"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "sumfak-upute-zavrsni-diplomski-2024",
+      "checkId": "font",
+      "sourcePage": "odjeljak Preporuke za tehnicko oblikovanje rada (docx bez stranica)",
+      "value": [
+        "Arial",
+        "Times New Roman",
+        "Calibri"
+      ],
+      "quote": "preporučuju se fontovi Arial, Times New Roman, Calibri",
+      "ruleCount": 2,
+      "profileIds": [
+        "sumfak-diplomski",
+        "sumfak-zavrsni"
+      ],
+      "ruleIds": [
+        "sumfak-diplomski--font",
+        "sumfak-zavrsni--font"
+      ],
+      "proposedModality": "recommendation",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "recommendation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak"
+      ]
+    },
+    {
+      "sourceId": "sumfak-upute-zavrsni-diplomski-2024",
+      "checkId": "font-size",
+      "sourcePage": "odjeljak Preporuke za tehnicko oblikovanje rada (docx bez stranica)",
+      "value": [
+        11,
+        12
+      ],
+      "quote": "rad se piše veličinom slova 11 ili 12 pt, prored 1,15",
+      "ruleCount": 2,
+      "profileIds": [
+        "sumfak-diplomski",
+        "sumfak-zavrsni"
+      ],
+      "ruleIds": [
+        "sumfak-diplomski--font-size",
+        "sumfak-zavrsni--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "sumfak-upute-zavrsni-diplomski-2024",
+      "checkId": "justify",
+      "sourcePage": "odjeljak Preporuke za tehnicko oblikovanje rada (docx bez stranica)",
+      "value": true,
+      "quote": "treba obostrano poravnati tekst (justify)",
+      "ruleCount": 2,
+      "profileIds": [
+        "sumfak-diplomski",
+        "sumfak-zavrsni"
+      ],
+      "ruleIds": [
+        "sumfak-diplomski--justify",
+        "sumfak-zavrsni--justify"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "sumfak-upute-zavrsni-diplomski-2024",
+      "checkId": "line-spacing",
+      "sourcePage": "odjeljak Preporuke za tehnicko oblikovanje rada (docx bez stranica)",
+      "value": 1.15,
+      "quote": "rad se piše veličinom slova 11 ili 12 pt, prored 1,15",
+      "ruleCount": 2,
+      "profileIds": [
+        "sumfak-diplomski",
+        "sumfak-zavrsni"
+      ],
+      "ruleIds": [
+        "sumfak-diplomski--line-spacing",
+        "sumfak-zavrsni--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "sumfak-upute-zavrsni-diplomski-2024",
+      "checkId": "margins",
+      "sourcePage": "odjeljak Preporuke za tehnicko oblikovanje rada (docx bez stranica)",
+      "value": {
+        "top": 2.5,
+        "bottom": 2.5,
+        "left": 2.5,
+        "right": 2.5
+      },
+      "quote": "margine rada trebaju iznositi 2,5 cm",
+      "ruleCount": 2,
+      "profileIds": [
+        "sumfak-diplomski",
+        "sumfak-zavrsni"
+      ],
+      "ruleIds": [
+        "sumfak-diplomski--margins",
+        "sumfak-zavrsni--margins"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "sumfak-upute-zavrsni-diplomski-2024",
+      "checkId": "page-count",
+      "sourcePage": "odjeljak Diplomski rad (docx bez stranica)",
+      "value": {
+        "min": 30
+      },
+      "quote": "Preporuka je da diplomski rad bude opsega najmanje 30 stranica osnovnoga teksta na papiru formata A4 bez naslovnice, sadržaja, popisa literature i priloga.",
+      "ruleCount": 1,
+      "profileIds": [
+        "sumfak-diplomski"
+      ],
+      "ruleIds": [
+        "sumfak-diplomski--page-count"
+      ],
+      "proposedModality": "recommendation",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "recommendation"
+      ],
+      "namedScopes": [
+        "title-page",
+        "bibliography",
+        "heading",
+        "body"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak",
+        "recenica imenuje vise dijelova rada: title-page, bibliography, heading, body"
+      ]
     },
     {
       "sourceId": "sumfak-upute-zavrsni-diplomski-2024",

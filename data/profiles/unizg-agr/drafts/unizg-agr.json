@@ -195,6 +195,28 @@
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit",
       "verifiedHash": "1d09e18e819b157f83479f5a035c1c3868fecc04a0144aa36c4dec091600c778"
+    },
+    {
+      "ruleId": "agr-diplomski--justify-predlozak-2026",
+      "scope": "whole",
+      "checkId": "justify",
+      "value": true,
+      "category": "format",
+      "label": "Obostrano poravnanje (justify)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "agr-predlozak-diplomski-2026",
+      "sourcePage": "poglavlje Uvod predloska (docx bez stranica)",
+      "quote": "Potrebno je koristiti obostrano poravnanje teksta (Justify).",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "odluka vlasnika u sesiji 2026-12-09 (ODLUKE tocke 6 i 7): boduj sve nacrte vala 1 koji zadovoljavaju uvjete garda. Imperativ \"Potrebno je\" u sluzbenom predlosku 2026. (program-page), doslovan podniz odlomka \"U diplomskom radu preporučeni fontovi su: Calibri, Arial i Times New Roman. Potrebno je koristiti obostrano poravnanje teksta (Justify). Iza svake riječi stavlja se jedan razmak.\" Starije Upute justify ne propisuju, pa nema proturjecja; font u istom odlomku ostaje preporuka (advisory odlukom vlasnika). reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba). Doslovan citat i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju.",
+      "modality": "obligation",
+      "modalitySource": "human",
+      "lastVerified": "2026-12-09",
+      "reviewedBy": null,
+      "verifiedHash": "063ac1590d83a26cc5330392bd822dae0833596401a4c3ca548b8537f6c4c7a9"
     }
   ]
 }
