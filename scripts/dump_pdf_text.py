@@ -3,11 +3,12 @@ import io
 import os
 import sys
 
-import fitz
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "lib"))
+from pdf_text import open_pdf  # noqa: E402  (pdfplumber, MIT; vidi scripts/lib/pdf_text.py)
 
 src = sys.argv[1]
 out = sys.argv[2]
-doc = fitz.open(src)
+doc = open_pdf(src)
 parts = []
 for index, page in enumerate(doc):
     text = page.get_text().strip()
