@@ -58,8 +58,15 @@ Cijene su ISKLJUČIVO u tablici `products` (jedina istina, kriterij 14.2). Nakon
    `upgraded_from_product_id` je namjerno bez ključa, jer bi drugi ključ ugradnju `products(...)`
    učinio dvosmislenom (PostgREST PGRST201). Gard: `tests/monetizacija-v1-migracija.test.ts`.
    `specijalisticki` je od 0207 prodajna vrsta rada i serverski je prihvaćaju i potrošači prava
-   (`src/report/billable-work-type.ts`); klijentski izbornik i cjenik (`src/report/pricing.ts`) su
-   M3 i ovdje se ne mijenjaju.
+   (`src/report/billable-work-type.ts`). Od M3 (odluka vlasnika 2026-12-09,
+   `docs/decisions/MONETIZACIJA_V1_ODLUKA.md` odjeljak 6) nudi ga i klijent: izbornik, cjenik
+   (`src/report/pricing.ts`, 16,99 € / 21 dan, isto kao `slot_specijalisticki`) i checkout, a
+   specijalistička naslovnica ne kupuje ni ne troši diplomski slot. Za to ne treba nova migracija;
+   treba deploy `create-checkout` i `repair-docx` iz istog izdanja (dijele odluku o vrsti rada iz
+   `src/report`). Stripe zrcalo (`scripts/stripe-sync-products.mjs`) nije izvor iznosa; ako se vodi,
+   `slot_specijalisticki` i `pass_specijalisticki` ulaze u njega kao i ostali SKU-ovi.
+   **Provjera izvora ostaje besplatna**, a **puni povrat ne povlači već isporučen popravljen
+   dokument** (gasi pravo, ne dira "Moji popravci"); obje odluke su u istom odjeljku 6.
    **Neočekivan CHECK ruši 0207** (Codex pregled PR #217 runda 2, M3). Prije zamjene `work_type` i
    `bonus_outbox.status` CHECK-ova migracija uspoređuje CIJELI `pg_get_constraintdef` s točnim
    oblicima iz 0001/0002/0011/0026/0054/0102/0100 i iz same 0207, deparsiranima istim serverom

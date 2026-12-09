@@ -12,7 +12,6 @@ import { describe, it, expect, vi } from 'vitest';
 
 import { createCheckoutHandler } from '../supabase/functions/create-checkout/handler';
 import { CHECKOUT_CONSENT_TEXTS } from '../src/legal/consent-text';
-import { SPECIALIST_TIER_ENABLED } from '../src/report/billable-work-type';
 import { fakeAdmin, argOf, eqs, writeOp, type FakeCall, type FakeResult } from './helpers/fake-supabase';
 
 const NOW_MS = Date.UTC(2026, 8, 26, 10, 0, 0);
@@ -473,18 +472,17 @@ describe('create-checkout handler: nadogradnja Repair -> Final Pass', () => {
 });
 
 describe('create-checkout handler: katalog V1', () => {
-  it('prije M3 (SPECIALIST_TIER_ENABLED iskljucen): specijalisticka naslovnica na diplomskom slotu prolazi kao prije M2, bez tier_mismatch prema specijalistickom', async () => {
-    // Blokada iz odjeljka 18 (409 s prijedlogom specijalisticki) ukljucuje se tek s M3, kad klijent
-    // specijalisticki nudi; oba stanja prekidaca mjeri tests/monetizacija-v1-potrosnja.test.ts.
-    expect(SPECIALIST_TIER_ENABLED).toBe(false);
-    const { res, out, stripeCalls } = await run({
+  it('M3: specijalisticka naslovnica na diplomskom slotu je 409 tier_mismatch s prijedlogom specijalisticki, bez pristanka i Stripe poziva', async () => {
+    // Odjeljak 18 (bez fallbacka specijalisticki -> diplomski) vrijedi od M3 bez prekidaca.
+    const { res, out, calls, stripeCalls } = await run({
       productId: 'slot_diplomski',
       consent: CONSENT,
       signals: { words: 25_000, titleMarker: 'specialist' },
     });
-    expect(res.status, JSON.stringify(out)).toBe(200);
-    expect(out).not.toMatchObject({ suggestedWorkType: 'specijalisticki' });
-    expect(stripeCalls[0].body.get('amount')).toBe('999');
+    expect(res.status, JSON.stringify(out)).toBe(409);
+    expect(out).toEqual({ error: 'tier_mismatch', suggestedWorkType: 'specijalisticki' });
+    expect(calls.some((c) => c.table === 'checkout_consents' && writeOp(c) === 'insert')).toBe(false);
+    expect(stripeCalls).toHaveLength(0);
   });
 
   it('svjesna potvrda nize vrste (confirmedMismatch) i dalje prolazi, kao za ostale vrste', async () => {

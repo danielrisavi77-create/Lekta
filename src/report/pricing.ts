@@ -8,7 +8,7 @@
  */
 
 /** Naplatne vrste rada (cjenovni tierovi). Razliciti od profilskih WorkType oznaka. */
-export type ReportWorkType = 'seminarski' | 'zavrsni' | 'diplomski' | 'doktorski';
+export type ReportWorkType = 'seminarski' | 'zavrsni' | 'diplomski' | 'specijalisticki' | 'doktorski';
 
 export interface WorkTypeTier {
   workType: ReportWorkType;
@@ -24,11 +24,15 @@ export const WORK_TYPE_TIERS: Record<ReportWorkType, WorkTypeTier> = {
   seminarski: { workType: 'seminarski', label: 'Seminarski rad', priceEur: 3.99, windowDays: 7 },
   zavrsni: { workType: 'zavrsni', label: 'Završni rad', priceEur: 5.99, windowDays: 7 },
   diplomski: { workType: 'diplomski', label: 'Diplomski rad', priceEur: 9.99, windowDays: 14 },
+  // M3 (odluka vlasnika 2026-12-09): zasebna razina, uskladjena sa slot_specijalisticki iz
+  // supabase/migrations/0207_monetizacija_v1.sql (16.99, slot_window_days 21). Bez fallbacka na
+  // diplomski: specijalisticki rad kupuje i trosi samo specijalisticki slot.
+  specijalisticki: { workType: 'specijalisticki', label: 'Specijalistički rad', priceEur: 16.99, windowDays: 21 },
   doktorski: { workType: 'doktorski', label: 'Doktorski rad', priceEur: 24.99, windowDays: 14 },
 };
 
 /** Vrste rada u redoslijedu cjenika (rastuca cijena); izbornik i testovi ih citaju odavde. */
-export const WORK_TYPE_ORDER: readonly ReportWorkType[] = ['seminarski', 'zavrsni', 'diplomski', 'doktorski'];
+export const WORK_TYPE_ORDER: readonly ReportWorkType[] = ['seminarski', 'zavrsni', 'diplomski', 'specijalisticki', 'doktorski'];
 
 export function isReportWorkType(value: unknown): value is ReportWorkType {
   return typeof value === 'string' && value in WORK_TYPE_TIERS;
