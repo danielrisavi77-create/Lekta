@@ -113,8 +113,8 @@ if(out.localRepair){`,
     expect(localRepairOfferProblems(inComment)).toEqual([]);
 
     const inString = appSource().replace(
-      "'Ipak preuzmi popravljeni dokument'",
-      "'Ipak preuzmi popravljeni dokument renderLocalRepairRunnerOffer'",
+      "'Popravak gotov ✓'",
+      "'Popravak gotov ✓ renderLocalRepairRunnerOffer'",
     );
     expect(inString).not.toEqual(appSource());
     expect(localRepairOfferProblems(inString)).toEqual([]);
@@ -155,7 +155,7 @@ if(out.localRepair){`,
 
     /** Lazno crveno: tekst sucelja smije spominjati ime modula. */
     it('tekst koji spominje ime modula NE rusi gard', () => {
-      const mutated = appSource().replace("'Ipak preuzmi popravljeni dokument'", '`Preuzmi: local-repair-runner-download`');
+      const mutated = appSource().replace("'Popravak gotov ✓'", '`Preuzmi: local-repair-runner-download`');
       expect(mutated).not.toEqual(appSource());
       expect(localRepairOfferProblems(mutated)).toEqual([]);
     });

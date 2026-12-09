@@ -35,7 +35,7 @@ describe('UX shard + agregat: mutacije obaraju gard', () => {
   });
 
   it('ux shard izbacen iz matrice (nazivnik vise ne odgovara)', () => {
-    const m = mutateLast('shard: [1, 2, 3, 4]', 'shard: [1, 2, 3]');
+    const m = mutateLast('shard: [1, 2, 3, 4, 5, 6]', 'shard: [1, 2, 3, 4, 5]');
     expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['ux-shard: nazivnik --shard=i/N ne odgovara broju shardova u matrici']);
   });
 
@@ -62,8 +62,30 @@ describe('check agregat i closed-loop: mutacije obaraju gard', () => {
   });
 
   it('closed-loop izbacen iz needs', () => {
-    const m = mutateAgg(', closed-loop]', ']');
+    const m = mutateAgg(', closed-loop, regen-check]', ', regen-check]');
     expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['check ne ovisi o closed-loop']);
+  });
+
+  it('regen-check izbacen iz needs', () => {
+    const m = mutateAgg(', regen-check]', ']');
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['check ne ovisi o regen-check']);
+  });
+
+  it('regen-check se vise ne trazi success', () => {
+    const m = mutateAgg('test "$REGEN_CHECK" = "success"', 'true');
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['check ne trazi success za regen-check']);
+  });
+
+  it('regen-check dobio if uvjet', () => {
+    const m = checkYml.replace('  regen-check:\n    runs-on:', "  regen-check:\n    if: github.event_name == 'pull_request'\n    runs-on:");
+    expect(m).not.toBe(checkYml);
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['regen-check ima if uvjet (mora raditi na svakom PR-u)']);
+  });
+
+  it('regen-check vise ne pokrece provjeru svjezine', () => {
+    const m = checkYml.replace('run: node scripts/regen-all.mjs --check --fast', 'run: node scripts/regen-all.mjs --list');
+    expect(m).not.toBe(checkYml);
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['regen-check ne pokrece regen-all --check --fast']);
   });
 
   it('jedan rezultat se vise ne trazi success', () => {
@@ -111,7 +133,7 @@ describe('podjela gatea: mutacije obaraju gard', () => {
   });
 
   it('shard izbačen iz matrice (nazivnik više ne odgovara)', () => {
-    const m = mutateYml('shard: [1, 2, 3, 4]', 'shard: [1, 2, 3]');
+    const m = mutateYml('shard: [1, 2, 3, 4, 5, 6]', 'shard: [1, 2, 3, 4, 5]');
     expect(findGateSplitProblems(pkg.scripts, m)).toContain('nazivnik --shard=i/N ne odgovara broju shardova u matrici');
   });
 
