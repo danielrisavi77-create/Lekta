@@ -18,7 +18,7 @@ const state = vi.hoisted(() => ({
   result: null as null | Record<string, unknown>,
 }));
 
-vi.mock('https://esm.sh/@supabase/supabase-js@2.110.2', () => ({
+vi.mock('npm:@supabase/supabase-js@2.110.2', () => ({
   createClient: () => {
     const { admin, calls } = fakeAdmin((c: FakeCall): FakeResult | undefined => {
       if (c.table === 'rpc:try_acquire_repair_slot_for_user') return { data: [{ slot_id: 's-1', reason: 'ok' }] };
