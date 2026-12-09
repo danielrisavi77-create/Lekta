@@ -4066,5 +4066,44 @@
     "validityClass": "stable",
     "lastChecked": "2026-12-09",
     "note": "TREBA OCR: 8 stranica, skeniran PDF bez tekstualnog sloja (pdftotext i PyMuPDF vracaju prazno). Fakultetske upute za seminarske i semestralne radove, objavljene na stranicama preddiplomskog i diplomskog studija. Nacrt nije izradjen dok vlasnik ne upise ocrTranscript."
+  },
+  {
+    "id": "ufri-seminarski-katedra-dz-2006",
+    "kind": "guidelines",
+    "title": "Upute za izradu seminarskog rada (Katedra društvenih znanosti, Učiteljski fakultet u Rijeci, ak. god. 2006/7.)",
+    "url": "https://www.ufri.uniri.hr/files/fakultet/statut_i_opci_akti/seminarski_radovi.pdf",
+    "publisher": "Učiteljski fakultet u Rijeci, Katedra društvenih znanosti",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/ufri/ufri-seminarski-katedra-dz-2006.pdf",
+    "snapshotHash": "39fd795d9feab1aa89feb8458da90489a4685d7dc45ccb98487c391c53842a34",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "Tekstualni PDF od 5 stranica, ak. god. 2006/7. Odnosi se samo na kolegije Katedre (Pedagogija, Teorije odgoja, Predškolska pedagogija, Obiteljska pedagogija, Razvojna psihologija, Edukacijska psihologija, Didaktika, Odgoj djece s posebnim potrebama, Sociologija, Sociologija odgoja, Kineziologija). Prored je u izvoru napisan kao \"1,5 cm\" (nejasna jedinica). Veza na dokument je na stranici Nastava fakulteta."
+  },
+  {
+    "id": "pfri-upute-seminarski-2013",
+    "kind": "guidelines",
+    "title": "Izrada seminarskog rada (upute uz kolegij, Pomorski fakultet u Rijeci, primjer naslovnice 2013.)",
+    "url": "https://www.pfri.uniri.hr/web/dokumenti/uploads_nastava/20190321_100758_francic_4._Upute_za_pisanje_seminarskog_rada.pdf",
+    "publisher": "Pomorski fakultet u Rijeci (nastavni materijal kolegija)",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/pfri/pfri-upute-seminarski-2013.pdf",
+    "snapshotHash": "9d80e93394020e8d8acc1c55c523d23ced66a4506f63a298b2ffd2c0f1daad2f",
+    "validityClass": "volatile",
+    "lastChecked": "2026-12-09",
+    "note": "Tekstualni PDF od 2 stranice (PDF stvoren 2013., objavljen 2019. u uploads_nastava). Nastavni materijal pojedinog kolegija, najniži autoritet (mentor-or-course); fakultetske upute za seminarski rad nisu pronađene. Raspon proreda i desne margine u izvoru su raspon pa nisu draftani."
+  },
+  {
+    "id": "ffri-ped-upute-pisani-radovi-2017",
+    "kind": "guidelines",
+    "title": "Upute za izradu pisanih studentskih radova (Odsjek za pedagogiju, FFRI, 2017.)",
+    "url": "https://stara-arhiva.ffri.uniri.hr/files/dokumentiodsjeka/PED/PED-Upute_za_izradu_pisanih_studentskih_radova.pdf",
+    "publisher": "Filozofski fakultet Sveučilišta u Rijeci, Odsjek za pedagogiju",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/ffri/ffri-ped-upute-pisani-radovi-2017.pdf",
+    "snapshotHash": "fec9bb08da9ab8bcd178196f45be4aaebae24ee43ff1c5e0c6dc4af436ff6b18",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "Tekstualni PDF od 9 stranica, Rijeka 2017. Javni URL je na arhivi starog sjedišta FFRI (stara-arhiva); novija inačica nije pronađena. Opća uputa za pisane studentske radove, seminarski se izričito navodi (str. 2)."
   }
 ]
