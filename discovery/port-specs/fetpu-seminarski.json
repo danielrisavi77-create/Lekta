@@ -31,7 +31,24 @@
       "profileLabel": "FET Pula, seminarski rad",
       "verifiedAt": "2026-12-09",
       "documentDate": null,
-      "rules": {},
+      "rules": {
+        "font": [
+          "Arial"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "margins": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 2.5
+        },
+        "justify": true,
+        "requireToc": true,
+        "requirePageNumbers": true
+      },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 14 od 14 pravila. Izvor je sluzbeni Naputak o izradi seminarskog rada fakulteta (2016.), noviji od uputa iz 2014. s drugim fontom.",
       "sources": [

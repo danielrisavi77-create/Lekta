@@ -1,6 +1,6 @@
 {
-  "profiles": 423,
-  "institutions": 41,
+  "profiles": 500,
+  "institutions": 42,
   "works": 526370,
   "units": {
     "adu": {
@@ -58,6 +58,10 @@
     "cps": {
       "kratica": "CPS",
       "naziv": "Centar za poslijediplomske studije"
+    },
+    "ebus": {
+      "kratica": "EBUS",
+      "naziv": "Europska poslovna skola Zagreb"
     },
     "effectus": {
       "kratica": "Effectus",
@@ -567,6 +571,6 @@
     "specialist": "Spec.",
     "doctoral": "Dokt."
   },
-  "rulesVersion": "8c58d17",
+  "rulesVersion": "478fb28",
   "sourcesCheckedAt": "2026-12-09"
 }

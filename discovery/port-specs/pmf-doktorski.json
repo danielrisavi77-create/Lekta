@@ -71,7 +71,22 @@
       "profileLabel": "Prirodoslovno-matematički fakultet, doktorski rad / disertacija",
       "verifiedAt": "2026-12-09",
       "documentDate": "2025-02-06",
-      "rules": {},
+      "rules": {
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "margins": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 2.5
+        },
+        "paperSizes": [
+          "A4"
+        ],
+        "requirePageNumbers": true
+      },
       "facts": [],
       "note": "Opseg: sveucilisni DR.08 za sve PMF doktorske studije. Odsjeci imaju vlastite dokumente (Biologija: Naputak za pisanje doktorskog rada, srpanj 2016, chem.pmf.hr, HTTP 403; Kemija: predlozak naslovnice docx; Geologija: postupak prijave), koji nisu snimljeni; treba rucno provjeriti jesu li strozi od DR.08 pa ih dodati kao pmf-<odsjek>-doktorski. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
       "sources": [

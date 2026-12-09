@@ -1892,13 +1892,13 @@
     },
     {
       "profileId": "fsb-diplomski",
-      "scoredMachineCheckable": 0,
-      "scoredTotal": 0,
-      "machineCheckable": 5,
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 3,
+      "machineCheckable": 6,
       "advisory": 7,
-      "ratio": 0,
-      "state": "advisory-only",
-      "lastVerified": null
+      "ratio": 0.16666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-09"
     },
     {
       "profileId": "fsb-doktorski",
@@ -1943,12 +1943,12 @@
     {
       "profileId": "fsb-zavrsni",
       "scoredMachineCheckable": 0,
-      "scoredTotal": 0,
+      "scoredTotal": 2,
       "machineCheckable": 5,
       "advisory": 7,
       "ratio": 0,
-      "state": "advisory-only",
-      "lastVerified": null
+      "state": "scored",
+      "lastVerified": "2026-12-09"
     },
     {
       "profileId": "ftrr-diplomski",
@@ -2002,23 +2002,23 @@
     },
     {
       "profileId": "geof-diplomski",
-      "scoredMachineCheckable": 1,
-      "scoredTotal": 2,
-      "machineCheckable": 1,
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 4,
+      "machineCheckable": 2,
       "advisory": 1,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-07-02"
+      "lastVerified": "2026-12-09"
     },
     {
       "profileId": "geof-doktorski",
-      "scoredMachineCheckable": 1,
-      "scoredTotal": 2,
-      "machineCheckable": 1,
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 4,
+      "machineCheckable": 2,
       "advisory": 1,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-07-02"
+      "lastVerified": "2026-12-09"
     },
     {
       "profileId": "geof-opci-akademski-rad",
@@ -2032,13 +2032,13 @@
     },
     {
       "profileId": "geoteh-diplomski",
-      "scoredMachineCheckable": 0,
-      "scoredTotal": 0,
-      "machineCheckable": 0,
+      "scoredMachineCheckable": 9,
+      "scoredTotal": 10,
+      "machineCheckable": 9,
       "advisory": 0,
-      "ratio": null,
-      "state": "no-rules-sourced",
-      "lastVerified": null
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-09"
     },
     {
       "profileId": "geoteh-doktorski",
@@ -2052,13 +2052,13 @@
     },
     {
       "profileId": "geoteh-zavrsni",
-      "scoredMachineCheckable": 0,
-      "scoredTotal": 0,
-      "machineCheckable": 0,
+      "scoredMachineCheckable": 9,
+      "scoredTotal": 10,
+      "machineCheckable": 9,
       "advisory": 0,
-      "ratio": null,
-      "state": "no-rules-sourced",
-      "lastVerified": null
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-09"
     },
     {
       "profileId": "grad-diplomski",
@@ -4873,42 +4873,42 @@
     {
       "profileId": "vuka-sigurnost-diplomski",
       "scoredMachineCheckable": 1,
-      "scoredTotal": 1,
+      "scoredTotal": 2,
       "machineCheckable": 4,
       "advisory": 3,
       "ratio": 0.25,
       "state": "scored",
-      "lastVerified": "2026-07-28"
+      "lastVerified": "2026-12-09"
     },
     {
       "profileId": "vuka-sigurnost-zavrsni",
       "scoredMachineCheckable": 1,
-      "scoredTotal": 1,
+      "scoredTotal": 2,
       "machineCheckable": 4,
       "advisory": 3,
       "ratio": 0.25,
       "state": "scored",
-      "lastVerified": "2026-07-28"
+      "lastVerified": "2026-12-09"
     },
     {
       "profileId": "vuka-strojarski-diplomski",
-      "scoredMachineCheckable": 0,
-      "scoredTotal": 0,
-      "machineCheckable": 1,
+      "scoredMachineCheckable": 8,
+      "scoredTotal": 9,
+      "machineCheckable": 9,
       "advisory": 1,
-      "ratio": 0,
-      "state": "advisory-only",
-      "lastVerified": null
+      "ratio": 0.8888888888888888,
+      "state": "scored",
+      "lastVerified": "2026-12-09"
     },
     {
       "profileId": "vuka-strojarski-zavrsni",
-      "scoredMachineCheckable": 0,
-      "scoredTotal": 0,
-      "machineCheckable": 1,
+      "scoredMachineCheckable": 8,
+      "scoredTotal": 9,
+      "machineCheckable": 9,
       "advisory": 1,
-      "ratio": 0,
-      "state": "advisory-only",
-      "lastVerified": null
+      "ratio": 0.8888888888888888,
+      "state": "scored",
+      "lastVerified": "2026-12-09"
     },
     {
       "profileId": "vus-diplomski",
@@ -5031,12 +5031,12 @@
       "lastVerified": "2026-07-02"
     }
   ],
-  "scoredMachineCheckable": 2673,
-  "scoredTotal": 2759,
-  "scoredNonMachineCheckable": 86,
+  "scoredMachineCheckable": 2710,
+  "scoredTotal": 2808,
+  "scoredNonMachineCheckable": 98,
   "nonMachineCheckableByCheckId": {
-    "citation-style": 61,
+    "citation-style": 67,
     "reference-count": 1,
-    "required-sections": 24
+    "required-sections": 30
   }
 }

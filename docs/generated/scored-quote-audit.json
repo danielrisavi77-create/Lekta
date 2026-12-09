@@ -1,7 +1,514 @@
 {
   "schemaVersion": 2,
-  "audited": 1971,
-  "unreadable": 0,
-  "findings": [],
+  "audited": 2496,
+  "unreadable": 34,
+  "findings": [
+    {
+      "profileId": "adu-snimanje-diplomski",
+      "ruleId": "adu-snimanje-diplomski--justify",
+      "checkId": "justify",
+      "sourceId": "adu-pravilnik-snimanje-2024",
+      "snapshot": "data/sources/adu/adu-pravilnik-snimanje-2024.docx",
+      "quote": "Preporučeno je obostrano poravnanje teksta, te korištenje fonta Times New Roman za glavni tekst, a Arial za tekst u tabelama.",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'preporuceno'"
+      ]
+    },
+    {
+      "profileId": "algebra-bernays-seminarski",
+      "ruleId": "algebra-bernays-seminarski--font-size",
+      "checkId": "font-size",
+      "sourceId": "algebra-bernays-upute-seminarski-2015",
+      "snapshot": "data/sources/algebra/algebra-bernays-upute-seminarski-2015.pdf",
+      "quote": "veličina slova u tekstu (font size) treba biti 12 točaka",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja: , a naslovi i podnaslovi trebaju biti nešto veći (14 ili 16 točaka); 2."
+      ]
+    },
+    {
+      "profileId": "algebra-bernays-seminarski",
+      "ruleId": "algebra-bernays-seminarski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "algebra-bernays-upute-seminarski-2015",
+      "snapshot": "data/sources/algebra/algebra-bernays-upute-seminarski-2015.pdf",
+      "quote": "prored (line spacing) treba biti 1,5 u glavnom tekstu rada",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja: , jednostruki (1) u bilješkama (fusnotama); 3."
+      ]
+    },
+    {
+      "profileId": "algebra-bernays-seminarski",
+      "ruleId": "algebra-bernays-seminarski--page-numbers",
+      "checkId": "page-numbers",
+      "sourceId": "algebra-bernays-upute-seminarski-2015",
+      "snapshot": "data/sources/algebra/algebra-bernays-upute-seminarski-2015.pdf",
+      "quote": "stranice u radu treba označiti rednim (arapskim) brojevima. Preporučuje se da se brojevi stranica stavljaju u donji desni kut.",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'preporucuje'"
+      ]
+    },
+    {
+      "profileId": "efst-specijalisticki",
+      "ruleId": "efst-specijalisticki--page-numbers",
+      "checkId": "page-numbers",
+      "sourceId": "efst-upute-specijalisticki-2024",
+      "snapshot": "data/sources/efst/efst-upute-specijalisticki-2024.pdf",
+      "quote": "numeriranje stranica rada arapskim brojevima u donjem desnom uglu stranice počevši od stranice s uvodom nadalje",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja: (ne numerira se naslovnica, sažetak, stranica sa Izjavom o akademskoj čestitosti i sadržaj rada),  kod naslov"
+      ]
+    },
+    {
+      "profileId": "fetpu-seminarski",
+      "ruleId": "fetpu-seminarski--font",
+      "checkId": "font",
+      "sourceId": "fet-naputak-seminarski-2016",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "quote": "Glavni dio teksta rada treba pisati fontom Arial, veličine slova 12 uz prored 1,5 i normalne margine (sve po 2,5 cm).",
+      "problems": [
+        "dokument se odrice (str. 2: 'Preporučuje')"
+      ]
+    },
+    {
+      "profileId": "fetpu-seminarski",
+      "ruleId": "fetpu-seminarski--font-size",
+      "checkId": "font-size",
+      "sourceId": "fet-naputak-seminarski-2016",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "quote": "Glavni dio teksta rada treba pisati fontom Arial, veličine slova 12 uz prored 1,5 i normalne margine (sve po 2,5 cm).",
+      "problems": [
+        "dokument se odrice (str. 2: 'Preporučuje')"
+      ]
+    },
+    {
+      "profileId": "fetpu-seminarski",
+      "ruleId": "fetpu-seminarski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "fet-naputak-seminarski-2016",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "quote": "Glavni dio teksta rada treba pisati fontom Arial, veličine slova 12 uz prored 1,5 i normalne margine (sve po 2,5 cm).",
+      "problems": [
+        "dokument se odrice (str. 2: 'Preporučuje')"
+      ]
+    },
+    {
+      "profileId": "fetpu-seminarski",
+      "ruleId": "fetpu-seminarski--margins",
+      "checkId": "margins",
+      "sourceId": "fet-naputak-seminarski-2016",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "quote": "Glavni dio teksta rada treba pisati fontom Arial, veličine slova 12 uz prored 1,5 i normalne margine (sve po 2,5 cm).",
+      "problems": [
+        "dokument se odrice (str. 2: 'Preporučuje')"
+      ]
+    },
+    {
+      "profileId": "fetpu-seminarski",
+      "ruleId": "fetpu-seminarski--justify",
+      "checkId": "justify",
+      "sourceId": "fet-naputak-seminarski-2016",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "quote": "Rad treba pisati s obostranim poravnanjem",
+      "problems": [
+        "dokument se odrice (str. 2: 'Preporučuje')"
+      ]
+    },
+    {
+      "profileId": "fetpu-seminarski",
+      "ruleId": "fetpu-seminarski--page-numbers",
+      "checkId": "page-numbers",
+      "sourceId": "fet-naputak-seminarski-2016",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "quote": "stranice numerirati u donjem desnom uglu počevši od poglavlja Uvod.",
+      "problems": [
+        "dokument se odrice (str. 2: 'Preporučuje')"
+      ]
+    },
+    {
+      "profileId": "fetpu-seminarski",
+      "ruleId": "fetpu-seminarski--page-number-start-at-intro",
+      "checkId": "page-number-start-at-intro",
+      "sourceId": "fet-naputak-seminarski-2016",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "quote": "stranice numerirati u donjem desnom uglu počevši od poglavlja Uvod.",
+      "problems": [
+        "dokument se odrice (str. 2: 'Preporučuje')"
+      ]
+    },
+    {
+      "profileId": "fetpu-seminarski",
+      "ruleId": "fetpu-seminarski--page-count",
+      "checkId": "page-count",
+      "sourceId": "fet-naputak-seminarski-2016",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "quote": "Preporučljiv opseg seminarskog rada je 10 – 15 stranica računajući od početka Uvoda do kraja Zaključka.",
+      "problems": [
+        "dokument se odrice (str. 2: 'Preporučuje')"
+      ]
+    },
+    {
+      "profileId": "fetpu-seminarski",
+      "ruleId": "fetpu-seminarski--toc",
+      "checkId": "toc",
+      "sourceId": "fet-naputak-seminarski-2016",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "quote": "Na posebnoj stranici naslovljenoj Sadržaj se navodi popis naslova svih poglavlja i podpoglavlja u radu",
+      "problems": [
+        "dokument se odrice (str. 2: 'Preporučuje')"
+      ]
+    },
+    {
+      "profileId": "fetpu-seminarski",
+      "ruleId": "fetpu-seminarski--required-sections-intro",
+      "checkId": "required-sections",
+      "sourceId": "fet-naputak-seminarski-2016",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "quote": "Uvodom započinje svaki seminarski rad i on se smatra prvim poglavljem rada te sukladno tome i započinje numeracija stranica, kao i numeracija naslova poglavlja (uvijek započinje sa 1. Uvod).",
+      "problems": [
+        "dokument se odrice (str. 2: 'Preporučuje')"
+      ]
+    },
+    {
+      "profileId": "fetpu-seminarski",
+      "ruleId": "fetpu-seminarski--required-sections-references",
+      "checkId": "required-sections",
+      "sourceId": "fet-naputak-seminarski-2016",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "quote": "U popisu korištene literature navode se bibliografski izvori korišteni pri izradi",
+      "problems": [
+        "dokument se odrice (str. 2: 'Preporučuje')"
+      ]
+    },
+    {
+      "profileId": "fetpu-seminarski",
+      "ruleId": "fetpu-seminarski--heading-rules",
+      "checkId": "heading-rules",
+      "sourceId": "fet-naputak-seminarski-2016",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "quote": "Treba izbjegavati pisanje seminarskih radova na više od tri naslovne razine.",
+      "problems": [
+        "dokument se odrice (str. 2: 'Preporučuje')"
+      ]
+    },
+    {
+      "profileId": "fetpu-seminarski",
+      "ruleId": "fetpu-seminarski--element-caption-labels",
+      "checkId": "element-caption-rules",
+      "sourceId": "fet-naputak-seminarski-2016",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "quote": "Svaka grupacija prikaza mora biti označena svojom naznakom (Tablica, Grafikon, Slika) i rednim brojem",
+      "problems": [
+        "dokument se odrice (str. 2: 'Preporučuje')"
+      ]
+    },
+    {
+      "profileId": "fetpu-seminarski",
+      "ruleId": "fetpu-seminarski--element-caption-source",
+      "checkId": "element-caption-rules",
+      "sourceId": "fet-naputak-seminarski-2016",
+      "snapshot": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "quote": "Ispod svakog prikaza mora se neizostavno označiti izvor podataka.",
+      "problems": [
+        "dokument se odrice (str. 2: 'Preporučuje')"
+      ]
+    },
+    {
+      "profileId": "ffos-informatologija-seminarski",
+      "ruleId": "ffos-informatologija-seminarski--font",
+      "checkId": "font",
+      "sourceId": "ffos-informatologija-upute",
+      "snapshot": "data/sources/ffos/ffos-informatologija-page.html",
+      "quote": "Za tekst se preporuča koristiti font Times New Roman, veličine 12 točaka, prored 1,5 i obostrano poravnanje.",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'preporuca'"
+      ]
+    },
+    {
+      "profileId": "ffri-pedagogija-seminarski",
+      "ruleId": "ffri-pedagogija-seminarski--citation-style",
+      "checkId": "citation-style",
+      "sourceId": "ffri-ped-upute-pisani-radovi-2017",
+      "snapshot": "data/sources/ffri/ffri-ped-upute-pisani-radovi-2017.pdf",
+      "quote": "prilikom navođenja literature koristi se APA standard",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja: 3 Upute za navođenje literature prema APA standardu  Popis literature na kraju svakog rada dokumentira taj ra"
+      ]
+    },
+    {
+      "profileId": "fhs-povijest-seminarski",
+      "ruleId": "fhs-povijest-seminarski--citation-style",
+      "checkId": "citation-style",
+      "sourceId": "fhs-povijest-upute-seminarski-2013",
+      "snapshot": "data/sources/fhs/fhs-povijest-upute-seminarski-2013.doc",
+      "quote": "Bilješke moraju biti ujednačene i pisane znanstvenim oblikom Chicago stila",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja: koji se danas najčešće upotrebljava u radovima stare povijesti (detaljnije vidi na: http://www.chicagomanualof"
+      ]
+    },
+    {
+      "profileId": "foozos-doktorski",
+      "ruleId": "foozos-doktorski--font",
+      "checkId": "font",
+      "sourceId": "foozos-upute-doktorski-2026",
+      "snapshot": "data/sources/foozos/foozos-upute-doktorski-2026.pdf",
+      "quote": "Tip pisma (font): obavezna potpora svih hrvatskih znakova – preporučuje se Times New Roman",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'preporucuje'"
+      ]
+    },
+    {
+      "profileId": "foozpu-seminarski",
+      "ruleId": "foozpu-seminarski--footnote-size",
+      "checkId": "footnote-size",
+      "sourceId": "fooz-upute-seminarski-2023",
+      "snapshot": "data/sources/foozpu/fooz-upute-seminarski-2023.pdf",
+      "quote": "veličina slova u tekstu (font size) treba biti 12 točaka, podrubne bilješke (fusnote) trebaju biti 10 točaka, a naslovi i podnaslovi 14 točaka;",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja: - prored treba biti 1,5 u glavnom tekstu rada, a jednostruki (1) u podrubnim bilješkama (fusnotama); - tekst t"
+      ]
+    },
+    {
+      "profileId": "kbfst-doktorski",
+      "ruleId": "kbfst-doktorski--font-size",
+      "checkId": "font-size",
+      "sourceId": "kbfst-pravilnik-pds-izmjene-2022",
+      "snapshot": "data/sources/kbfst/kbfst-pravilnik-pds-izmjene-2022.pdf",
+      "quote": "Times New Roman, 12",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja:  poravnanje teksta obostrano  prored: 1,5  uvlaka prvog retka u odlomku: 1,25 cm Vrsta i veličina slova u b"
+      ]
+    },
+    {
+      "profileId": "kbfst-doktorski",
+      "ruleId": "kbfst-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "kbfst-pravilnik-pds-izmjene-2022",
+      "snapshot": "data/sources/kbfst/kbfst-pravilnik-pds-izmjene-2022.pdf",
+      "quote": "prored: 1,5",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja:  uvlaka prvog retka u odlomku: 1,25 cm Vrsta i veličina slova u bilješkama:  Times New Roman, 10  poravnanj"
+      ]
+    },
+    {
+      "profileId": "kifst-doktorski",
+      "ruleId": "kifst-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "kifst-upute-doktorska-disertacija",
+      "snapshot": "data/sources/kifst/kifst-upute-doktorska-disertacija.docx",
+      "quote": "Oblikovanje teksta - koristiti prored 1,5",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja: Font- tekst : Times New Roman 12 pt Font – naslovi: Times New Roman 14pt BOLD Font – podnaslovi: Times New Rom"
+      ]
+    },
+    {
+      "profileId": "ktfst-doktorski",
+      "ruleId": "ktfst-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "ktfst-upute-formalno-oblikovanje-doktorski",
+      "snapshot": "data/sources/ktfst/ktfst-upute-formalno-oblikovanje-doktorski.docx",
+      "quote": "Lijeva margina: 3,0 cm Desna margina: 2,5 cm Gornja i donja margina: 2,5 cm",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja: Naslovnica ima sve margine od 3,0 cm Ilustracije (Tablice i slike) Sve tablice i slike (grafovi, fotografije, "
+      ]
+    },
+    {
+      "profileId": "logri-seminarski",
+      "ruleId": "logri-seminarski--required-sections",
+      "checkId": "required-sections",
+      "sourceId": "logri-smjernice-radovi",
+      "snapshot": "data/sources/logri/logri-smjernice-studentski-radovi.pdf",
+      "quote": "studentski seminarski radovi u pravilu se sastoje od: Uvoda, Razrade teme (nekoliko potpoglavlja), Zaključka i Literature",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'u pravilu'"
+      ]
+    },
+    {
+      "profileId": "medri-menadzment-zdravstvo-specijalisticki",
+      "ruleId": "medri-menadzment-zdravstvo-specijalisticki--font-size",
+      "checkId": "font-size",
+      "sourceId": "medri-naputak-menadzment-zdravstvo-2021",
+      "snapshot": "data/sources/medri/medri-naputak-menadzment-zdravstvo-2021.pdf",
+      "quote": "Za ispis treba rabiti pismo veličine 10 do 12 tipografskih točaka čitljive vrste s obvezatnom potporom svih hrvatskih znakova.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 11)"
+      ]
+    },
+    {
+      "profileId": "medri-promocija-zdravlja-specijalisticki",
+      "ruleId": "medri-promocija-zdravlja-specijalisticki--font-size",
+      "checkId": "font-size",
+      "sourceId": "medri-naputak-promocija-zdravlja-2021",
+      "snapshot": "data/sources/medri/medri-naputak-promocija-zdravlja-2021.pdf",
+      "quote": "Za ispis treba rabiti pismo veličine 10 do 12 tipografskih točaka čitljive vrste s obvezatnom potporom svih hrvatskih znakova.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 11)"
+      ]
+    },
+    {
+      "profileId": "medri-psihijatrija-specijalisticki",
+      "ruleId": "medri-psihijatrija-specijalisticki--font-size",
+      "checkId": "font-size",
+      "sourceId": "medri-naputak-psihijatrija-2021",
+      "snapshot": "data/sources/medri/medri-naputak-psihijatrija-2021.pdf",
+      "quote": "Za ispis treba rabiti pismo veličine 10 do 12 tipografskih točaka čitljive vrste s obvezatnom potporom svih hrvatskih znakova.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 11)"
+      ]
+    },
+    {
+      "profileId": "mefst-doktorski",
+      "ruleId": "mefst-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "mefst-naputak-doktorski",
+      "snapshot": "data/sources/mefst/mefst-naputak-za-izradu-doktorskog-rada.pdf",
+      "quote": "Preporuča se koristiti prored 1.5, Times New Roman font veličine 12.",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'preporuca'"
+      ]
+    },
+    {
+      "profileId": "uaos-kmm-seminarski",
+      "ruleId": "uaos-kmm-seminarski--citation-style",
+      "checkId": "citation-style",
+      "sourceId": "uaos-kmm-upute-studentski-radovi-2019",
+      "snapshot": "data/sources/uaos/uaos-kmm-upute-studentski-radovi-2019.docx",
+      "quote": "Kao preporučeni se način navođenja preporuča harvardski sustav.",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'preporuca'"
+      ]
+    },
+    {
+      "profileId": "unin-doktorski",
+      "ruleId": "unin-doktorski--font",
+      "checkId": "font",
+      "sourceId": "unin-upute-doktorski-obrazac12",
+      "snapshot": "data/sources/unin/unin-upute-doktorski-obrazac12.docx",
+      "quote": "Font (tip pisma): obavezna potpora svih hrvatskih znakova – Times New Roman",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja: Veličina pisma: 12 tipografskih točaka Prored: 1,5 redak Lijeva i desna margina: 2,5 cm Gornja i donja margina"
+      ]
+    },
+    {
+      "profileId": "unin-doktorski",
+      "ruleId": "unin-doktorski--font-size",
+      "checkId": "font-size",
+      "sourceId": "unin-upute-doktorski-obrazac12",
+      "snapshot": "data/sources/unin/unin-upute-doktorski-obrazac12.docx",
+      "quote": "Veličina pisma: 12 tipografskih točaka",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja: Prored: 1,5 redak Lijeva i desna margina: 2,5 cm Gornja i donja margina: 2,5 cm Rubovi korica (margine): Font "
+      ]
+    },
+    {
+      "profileId": "unin-doktorski",
+      "ruleId": "unin-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "unin-upute-doktorski-obrazac12",
+      "snapshot": "data/sources/unin/unin-upute-doktorski-obrazac12.docx",
+      "quote": "Lijeva i desna margina: 2,5 cm Gornja i donja margina: 2,5 cm",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja: Rubovi korica (margine): Font (tip pisma): obavezna potpora svih hrvatskih znakova – Arial Veličina pisma: 16 "
+      ]
+    },
+    {
+      "profileId": "vef-specijalisticki",
+      "ruleId": "vef-specijalisticki--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "vef-specijalisticki-oblikovanje-2018",
+      "snapshot": "data/sources/vef/vef-specijalisticki-2018.pdf",
+      "quote": "u dvostrukom proredu",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "vnt-seminarski",
+      "ruleId": "vnt-seminarski--font-size",
+      "checkId": "font-size",
+      "sourceId": "vnt-upute-seminarski-2012",
+      "snapshot": "data/sources/vnt/vnt-upute-seminarski-2012.pdf",
+      "quote": "Preporučuje se veličina slova 12, font Times New Roman, prored 1,5 te poravnanje uz oba ruba stranice.",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'preporucuje'"
+      ]
+    },
+    {
+      "profileId": "vuka-poslovni-specijalisticki",
+      "ruleId": "vuka-poslovni-specijalisticki--font-size",
+      "checkId": "font-size",
+      "sourceId": "vuka-poslovni-upute",
+      "snapshot": "data/sources/vuka/vuka-poslovni-upute.pdf",
+      "quote": "odabrati veličinu slova teksta 12 (Arial ili Times New Roman)",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja:  za bilješke (“fusnote“ ) odabrati veličinu slova 10,  za naslove glava 16 bold te ih je potrebno pisati šta"
+      ]
+    },
+    {
+      "profileId": "vuka-strojarski-diplomski",
+      "ruleId": "vuka-strojarski-diplomski--paper-size",
+      "checkId": "paper-size",
+      "sourceId": "vuka-strojarski-upute-2025",
+      "snapshot": "data/sources/vuka/vuka-strojarski-upute-2025.pdf",
+      "quote": "Format rada je A4, a iznimno se pojedini prilozi mogu iz većeg formata presaviti na format A4.",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'iznimno'"
+      ]
+    },
+    {
+      "profileId": "vuka-strojarski-zavrsni",
+      "ruleId": "vuka-strojarski-zavrsni--paper-size",
+      "checkId": "paper-size",
+      "sourceId": "vuka-strojarski-upute-2025",
+      "snapshot": "data/sources/vuka/vuka-strojarski-upute-2025.pdf",
+      "quote": "Format rada je A4, a iznimno se pojedini prilozi mogu iz većeg formata presaviti na format A4.",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'iznimno'"
+      ]
+    },
+    {
+      "profileId": "vuv-seminarski",
+      "ruleId": "vuv-seminarski--margins",
+      "checkId": "margins",
+      "sourceId": "vuv-upute-seminarski-2025",
+      "snapshot": "data/sources/vuv/vuv-upute-seminarski-2025.pdf",
+      "quote": "margine: - 2,5 cm s gornje i donje strane - 2 cm s desne i 3 cm s lijeve strane",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja: • prored: - 1,5 u glavnom dijelu teksta - 1 u pozivnim bilješkama (fusnotama) • vrsta slova: Times New Roman •"
+      ]
+    },
+    {
+      "profileId": "vuv-seminarski",
+      "ruleId": "vuv-seminarski--font-size",
+      "checkId": "font-size",
+      "sourceId": "vuv-upute-seminarski-2025",
+      "snapshot": "data/sources/vuv/vuv-upute-seminarski-2025.pdf",
+      "quote": "font 12 u tekstu",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja: - font 10 u fusnotama (pozivnim bilješkama) - font 10 u endnotama (krajnjim bilješkama) • poravnanje reda (mar"
+      ]
+    },
+    {
+      "profileId": "vuv-seminarski",
+      "ruleId": "vuv-seminarski--footnote-size",
+      "checkId": "footnote-size",
+      "sourceId": "vuv-upute-seminarski-2025",
+      "snapshot": "data/sources/vuv/vuv-upute-seminarski-2025.pdf",
+      "quote": "font 10 u fusnotama (pozivnim bilješkama)",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja: - font 10 u endnotama (krajnjim bilješkama) • poravnanje reda (margine): obostrano • uvlaka odlomka: 10 mm • r"
+      ]
+    },
+    {
+      "profileId": "vuv-seminarski",
+      "ruleId": "vuv-seminarski--page-numbers",
+      "checkId": "page-numbers",
+      "sourceId": "vuv-upute-seminarski-2025",
+      "snapshot": "data/sources/vuv/vuv-upute-seminarski-2025.pdf",
+      "quote": "numeracija stranica: na desnoj strani podnožja stranice",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja: (u istom tipu i veličini slova) • numeracija se ne stavlja: - na naslovnu stranicu - na stranicu sa sadržajem "
+      ]
+    }
+  ],
   "unverifiable": []
 }

@@ -3,9 +3,9 @@
   "kanarinac": "LEKTA-KANARINAC-PROPRIETARY-DATA-43381f0d95ad",
   "schemaVersion": 1,
   "counts": {
-    "citation:not-applied": 10,
+    "citation:not-applied": 11,
     "citation:non-canonical-token": 2,
-    "citation:unbacked": 95,
+    "citation:unbacked": 93,
     "profilesDemoted": 0
   },
   "demotedByProfile": {},
@@ -892,26 +892,6 @@
       "sourcePage": null
     },
     {
-      "profileId": "vuka-strojarski-zavrsni",
-      "ruleId": null,
-      "kind": "unbacked",
-      "claimValue": null,
-      "liveValue": "custom",
-      "scored": false,
-      "sourceId": null,
-      "sourcePage": null
-    },
-    {
-      "profileId": "vuka-strojarski-diplomski",
-      "ruleId": null,
-      "kind": "unbacked",
-      "claimValue": null,
-      "liveValue": "custom",
-      "scored": false,
-      "sourceId": null,
-      "sourcePage": null
-    },
-    {
       "profileId": "vuka-prehrambena-zavrsni",
       "ruleId": null,
       "kind": "unbacked",
@@ -1083,6 +1063,16 @@
       "scored": false,
       "sourceId": "unizd-tko-upute-diplomski",
       "sourcePage": "str. 6, odjeljak 1.3.6. Literatura",
+      "kind": "not-applied"
+    },
+    {
+      "profileId": "libertas-seminarski",
+      "ruleId": "libertas-seminarski--citation-style",
+      "claimValue": "harvard",
+      "liveValue": null,
+      "scored": false,
+      "sourceId": "libertas-pravilnik-seminarski-2016",
+      "sourcePage": null,
       "kind": "not-applied"
     }
   ]

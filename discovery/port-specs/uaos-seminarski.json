@@ -48,7 +48,8 @@
           "bottom": 2.5,
           "left": 2.5
         },
-        "recommendedCitation": "harvard"
+        "recommendedCitation": "harvard",
+        "requirePageNumbers": true
       },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Opseg: SAMO Odsjek za kulturu, medije i menadzment (dokument \"Upute za pisanje studentskih radova (seminarski, zavrsni i diplomski radovi) na Odsjeku za kulturu, medije i menadzment\", objavljen 2019-10-27 na stranici Akademije). Ne vrijedi automatski za druge odsjeke AUK. Isti dokument vrijedi za zavrsni i diplomski.",

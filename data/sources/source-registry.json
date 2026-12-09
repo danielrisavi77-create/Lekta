@@ -641,7 +641,7 @@
     "snapshotHash": "c68ba17ed2595d7b6686e66d9be59d4c576d01c9012f41bf1316df398c4f0be6",
     "validityClass": "stable",
     "lastChecked": "2026-07-02",
-    "note": "Faculty-wide naputak za sve ocjenske radove (diplomski, magistarski, doktorska disertacija). Kompozicija je 'Preporucena' i 'rad ne mora nuzno sadrzavati sve nabrojene dijelove' -> required-sections advisory. Sadrzaj je oznacen zvjezdicom kao obvezatan -> toc scored. In-text citiranje autor-godina (Lovri 1988) -> harvard, scored. Nema odredbi o fontu, velicini slova, proredu, marginama, formatu papira, numeraciji stranica ni obostranom poravnanju."
+    "note": "Faculty-wide naputak za sve ocjenske radove (diplomski, magistarski, doktorska disertacija). Kompozicija je 'Preporucena' i 'rad ne mora nuzno sadrzavati sve nabrojene dijelove' -> required-sections advisory. Sadrzaj je oznacen zvjezdicom kao obvezatan -> toc scored. In-text citiranje autor-godina (Lovri 1988) -> harvard, scored. Nema odredbi o fontu, velicini slova, proredu, marginama, formatu papira, numeraciji stranica ni obostranom poravnanju. ZAMIJENJEN izvorom geof-naputak-ocjenski-2026 (odluka vlasnika 22, 2026-12-09); pravila iz ovog izvora su povucena (retired)."
   },
   {
     "id": "grf-upute-zavrsni",

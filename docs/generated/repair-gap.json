@@ -1,6 +1,135 @@
 {
   "rows": [
     {
+      "profileId": "adu-snimanje-diplomski",
+      "kind": "assisted-profile-gated",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "footnote-size",
+        "footnote-spacing",
+        "justify",
+        "line-spacing",
+        "margins",
+        "page-count",
+        "page-number-title-suppression",
+        "page-numbers",
+        "paper-size",
+        "toc"
+      ],
+      "gates": [
+        "requireToc"
+      ]
+    },
+    {
+      "profileId": "ferit-doktorski",
+      "kind": "assisted-profile-gated",
+      "scoredCheckIds": [
+        "font-size",
+        "margins",
+        "page-numbers",
+        "paper-size",
+        "toc"
+      ],
+      "gates": [
+        "requireToc"
+      ]
+    },
+    {
+      "profileId": "fetpu-seminarski",
+      "kind": "assisted-profile-gated",
+      "scoredCheckIds": [
+        "element-caption-rules",
+        "element-caption-rules",
+        "font",
+        "font-size",
+        "heading-rules",
+        "justify",
+        "line-spacing",
+        "margins",
+        "page-count",
+        "page-number-start-at-intro",
+        "page-numbers",
+        "required-sections",
+        "required-sections",
+        "toc"
+      ],
+      "gates": [
+        "requireToc"
+      ]
+    },
+    {
+      "profileId": "ffos-informatologija-seminarski",
+      "kind": "assisted-profile-gated",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "justify",
+        "line-spacing",
+        "page-numbers",
+        "toc"
+      ],
+      "gates": [
+        "requireToc"
+      ]
+    },
+    {
+      "profileId": "ffzg-arheologija-seminarski",
+      "kind": "assisted-profile-gated",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "footnote-size",
+        "line-spacing",
+        "margins",
+        "page-count",
+        "required-sections",
+        "toc"
+      ],
+      "gates": [
+        "requireToc"
+      ]
+    },
+    {
+      "profileId": "foozos-doktorski",
+      "kind": "assisted-profile-gated",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-numbers",
+        "paper-size",
+        "toc"
+      ],
+      "gates": [
+        "requireToc"
+      ]
+    },
+    {
+      "profileId": "foozpu-seminarski",
+      "kind": "assisted-profile-gated",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "footnote-size",
+        "footnote-spacing",
+        "justify",
+        "line-spacing",
+        "margins",
+        "page-count",
+        "page-numbers",
+        "reference-count",
+        "required-sections",
+        "required-sections",
+        "required-sections",
+        "toc"
+      ],
+      "gates": [
+        "requireToc"
+      ]
+    },
+    {
       "profileId": "geof-diplomski",
       "kind": "assisted-profile-gated",
       "scoredCheckIds": [
@@ -38,6 +167,124 @@
       ],
       "gates": [
         "headingRules"
+      ]
+    },
+    {
+      "profileId": "kbfst-doktorski",
+      "kind": "assisted-profile-gated",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "toc"
+      ],
+      "gates": [
+        "requireToc"
+      ]
+    },
+    {
+      "profileId": "riteh-diplomski",
+      "kind": "assisted-profile-gated",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "heading-rules",
+        "justify",
+        "line-spacing",
+        "margins",
+        "page-count"
+      ],
+      "gates": [
+        "headingRules"
+      ]
+    },
+    {
+      "profileId": "riteh-zavrsni",
+      "kind": "assisted-profile-gated",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "heading-rules",
+        "justify",
+        "line-spacing",
+        "margins",
+        "page-count"
+      ],
+      "gates": [
+        "headingRules"
+      ]
+    },
+    {
+      "profileId": "sumfak-zavrsni",
+      "kind": "assisted-profile-gated",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "justify",
+        "line-spacing",
+        "margins",
+        "page-count",
+        "page-numbers",
+        "toc"
+      ],
+      "gates": [
+        "requireToc"
+      ]
+    },
+    {
+      "profileId": "unidu-elektro-zavrsni",
+      "kind": "assisted-profile-gated",
+      "scoredCheckIds": [
+        "page-numbers",
+        "toc"
+      ],
+      "gates": [
+        "requireToc"
+      ]
+    },
+    {
+      "profileId": "unidu-fepr-seminarski",
+      "kind": "assisted-profile-gated",
+      "scoredCheckIds": [
+        "page-numbers",
+        "required-sections",
+        "toc"
+      ],
+      "gates": [
+        "requireToc"
+      ]
+    },
+    {
+      "profileId": "unin-doktorski",
+      "kind": "assisted-profile-gated",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-numbers",
+        "paper-size",
+        "toc"
+      ],
+      "gates": [
+        "requireToc"
+      ]
+    },
+    {
+      "profileId": "vef-specijalisticki",
+      "kind": "assisted-profile-gated",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "lines-per-page",
+        "margins",
+        "page-numbers",
+        "paper-size",
+        "toc"
+      ],
+      "gates": [
+        "requireToc"
       ]
     },
     {
@@ -81,19 +328,7 @@
       "gates": []
     },
     {
-      "profileId": "adu-kazalisna-rezija-diplomski",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
       "profileId": "adu-opci-diplomski",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
-      "profileId": "adu-snimanje-diplomski",
       "kind": "no-scored-rules",
       "scoredCheckIds": [],
       "gates": []
@@ -111,7 +346,13 @@
       "gates": []
     },
     {
-      "profileId": "alu-novi-mediji-diplomski",
+      "profileId": "ebus-diplomski",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
+      "profileId": "ebus-zavrsni",
       "kind": "no-scored-rules",
       "scoredCheckIds": [],
       "gates": []
@@ -123,7 +364,7 @@
       "gates": []
     },
     {
-      "profileId": "ffzg-svedski-zavrsni",
+      "profileId": "fer-seminarski",
       "kind": "no-scored-rules",
       "scoredCheckIds": [],
       "gates": []
@@ -135,73 +376,19 @@
       "gates": []
     },
     {
-      "profileId": "geoteh-diplomski",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
-      "profileId": "geoteh-doktorski",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
-      "profileId": "geoteh-zavrsni",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
       "profileId": "hig-zavrsni",
       "kind": "no-scored-rules",
       "scoredCheckIds": [],
       "gates": []
     },
     {
-      "profileId": "medri-doktorski",
+      "profileId": "pfri-seminarski",
       "kind": "no-scored-rules",
       "scoredCheckIds": [],
       "gates": []
     },
     {
-      "profileId": "medri-sanitarno-diplomski",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
-      "profileId": "mefst-doktorski",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
-      "profileId": "mefst-tribe-doktorski",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
-      "profileId": "mvi-diplomski",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
-      "profileId": "mvi-prijediplomski",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
-      "profileId": "pmf-biologija-zavrsni",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
-      "profileId": "pmf-geologija-zavrsni",
+      "profileId": "pravos-radno-pravo-seminarski",
       "kind": "no-scored-rules",
       "scoredCheckIds": [],
       "gates": []
@@ -219,7 +406,7 @@
       "gates": []
     },
     {
-      "profileId": "unidu-elektro-zavrsni",
+      "profileId": "ufri-katedra-druzstvenih-seminarski",
       "kind": "no-scored-rules",
       "scoredCheckIds": [],
       "gates": []
@@ -285,21 +472,17 @@
       "gates": []
     },
     {
-      "profileId": "vef-specijalisticki",
+      "profileId": "vevu-fizioterapija-seminarski",
       "kind": "no-scored-rules",
       "scoredCheckIds": [],
       "gates": []
     },
     {
-      "profileId": "vuka-strojarski-diplomski",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
-      "profileId": "vuka-strojarski-zavrsni",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
+      "profileId": "adu-kazalisna-rezija-diplomski",
+      "kind": "not-repairable-by-nature",
+      "scoredCheckIds": [
+        "page-count"
+      ],
       "gates": []
     },
     {
@@ -327,10 +510,26 @@
       "gates": []
     },
     {
+      "profileId": "alu-novi-mediji-diplomski",
+      "kind": "not-repairable-by-nature",
+      "scoredCheckIds": [
+        "page-count"
+      ],
+      "gates": []
+    },
+    {
       "profileId": "fpzg-novinarstvo-zavrsni-av",
       "kind": "not-repairable-by-nature",
       "scoredCheckIds": [
         "citation-style"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "uaos-odnosi-s-javnoscu-specijalisticki",
+      "kind": "not-repairable-by-nature",
+      "scoredCheckIds": [
+        "page-count"
       ],
       "gates": []
     },
@@ -343,10 +542,605 @@
       "gates": []
     },
     {
+      "profileId": "alu-konzerviranje-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "footnote-size",
+        "footnote-spacing",
+        "justify",
+        "line-spacing",
+        "margins",
+        "page-count",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "biotech-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-number-start-at-intro",
+        "page-numbers"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "cps-ekoinzenjerstvo-specijalisticki",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "page-count",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
       "profileId": "dizajn-diplomski",
       "kind": "rule-shape-unusable",
       "scoredCheckIds": [
         "required-sections"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "efos-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "footnote-size",
+        "line-spacing",
+        "margins",
+        "page-count",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "efri-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-number-start-at-intro",
+        "page-numbers"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "efst-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "justify",
+        "line-spacing",
+        "margins",
+        "page-count"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "efst-specijalisticki",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "justify",
+        "line-spacing",
+        "margins",
+        "page-count",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "fazos-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ffos-jezikoslovlje-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "justify",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ffos-knjizevnost-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "justify",
+        "line-spacing",
+        "margins",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ffos-pedagogija-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "justify",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ffri-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-number-start-at-intro",
+        "page-numbers"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ffri-germanistika-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "footnote-size",
+        "justify",
+        "line-spacing",
+        "margins",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ffri-pedagogija-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "citation-style",
+        "page-numbers"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ffzg-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-number-start-at-intro",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ffzg-etnologija-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "justify",
+        "line-spacing"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ffzg-skandinavistika-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ffzg-svedski-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "fgag-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "fhs-povijest-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "footnote-size",
+        "footnote-spacing",
+        "justify",
+        "line-spacing",
+        "margins",
+        "page-count",
+        "page-numbers"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "fizri-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-number-start-at-intro",
+        "page-numbers"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "fmtu-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-number-start-at-intro",
+        "page-numbers"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "foozos-vuoou-specijalisticki",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "justify",
+        "line-spacing",
+        "page-count",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "fpz-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-number-start-at-intro",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "fsb-polimeri-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "justify",
+        "line-spacing",
+        "margins",
+        "reference-count"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "fsb-specijalisticki",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "geoteh-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "element-caption-rules",
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-count",
+        "page-number-start-at-intro",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "geoteh-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-number-start-at-intro",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "geoteh-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "element-caption-rules",
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-count",
+        "page-number-start-at-intro",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "grad-specijalisticki",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "gradri-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-number-start-at-intro",
+        "page-numbers"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "hks-medicinski-specijalisticki",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "justify",
+        "line-spacing",
+        "margins",
+        "page-numbers"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "inf-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-number-start-at-intro",
+        "page-numbers"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "kifst-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ktfst-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-number-start-at-intro",
+        "page-numbers",
+        "paper-size",
+        "required-sections"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "logri-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "citation-style",
+        "font-size",
+        "justify",
+        "line-spacing",
+        "margins",
+        "page-numbers",
+        "required-sections"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "medri-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "medri-menadzment-zdravstvo-specijalisticki",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "medri-promocija-zdravlja-specijalisticki",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "medri-psihijatrija-specijalisticki",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "medri-sanitarno-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-count",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "mefst-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "mefst-tribe-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "mvi-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "citation-style",
+        "font",
+        "font-size",
+        "footnote-size",
+        "justify",
+        "margins",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "mvi-prijediplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "citation-style",
+        "font",
+        "font-size",
+        "footnote-size",
+        "justify",
+        "margins",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "mvi-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "citation-style",
+        "font",
+        "font-size",
+        "footnote-size",
+        "justify",
+        "margins",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "oss-specijalisticki",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "justify",
+        "line-spacing",
+        "page-count",
+        "paper-size"
       ],
       "gates": []
     },
@@ -367,6 +1161,146 @@
       "gates": []
     },
     {
+      "profileId": "pfri-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-number-start-at-intro",
+        "page-numbers"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "pmf-biologija-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-count",
+        "page-number-start-at-intro",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "pmf-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-number-start-at-intro",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "pmf-geologija-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "page-number-start-at-intro",
+        "page-numbers"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "pmf-geologija-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "page-number-start-at-intro",
+        "page-numbers"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "pravos-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "pravri-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-number-start-at-intro",
+        "page-numbers"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "rgnf-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-number-start-at-intro",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "riteh-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-number-start-at-intro",
+        "page-numbers"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "sumfak-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins",
+        "page-number-start-at-intro",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "uaos-kmm-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "footnote-size",
+        "line-spacing",
+        "margins",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
       "profileId": "umas-diplomski",
       "kind": "rule-shape-unusable",
       "scoredCheckIds": [
@@ -381,16 +1315,74 @@
         "required-sections"
       ],
       "gates": []
+    },
+    {
+      "profileId": "unizd-francuski-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "footnote-size",
+        "footnote-spacing",
+        "justify",
+        "line-spacing",
+        "margins",
+        "page-number-start-at-intro",
+        "page-numbers"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "vnt-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "justify",
+        "line-spacing",
+        "page-count"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "vuka-strojarski-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "justify",
+        "line-spacing",
+        "page-count",
+        "page-number-start-at-intro",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "vuka-strojarski-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "justify",
+        "line-spacing",
+        "page-count",
+        "page-number-start-at-intro",
+        "page-numbers",
+        "paper-size"
+      ],
+      "gates": []
     }
   ],
   "summary": {
-    "no-scored-rules": 40,
-    "assisted-profile-gated": 6,
-    "not-repairable-by-nature": 5,
-    "rule-shape-unusable": 5,
-    "total": 56
+    "no-scored-rules": 28,
+    "assisted-profile-gated": 21,
+    "not-repairable-by-nature": 8,
+    "rule-shape-unusable": 67,
+    "total": 124
   },
-  "generatedAt": "2026-09-26T22:24:24.104Z",
-  "generatedFromCommit": "59cc82e212d6015ac8ee14a6c782e6a355fea5ba",
+  "generatedAt": "2026-12-09T04:02:36.339Z",
+  "generatedFromCommit": "313d622a736f052cdb17d92b4668efb283356bca",
   "generator": "npm run repair-gap"
 }

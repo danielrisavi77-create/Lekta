@@ -15,13 +15,14 @@
         "sourceId": "geof-naputak-ocjenski-2000",
         "sourcePage": "odjeljak 1. Ustroj (kompozicija)",
         "quote": "Obvezatni dijelovi oznaceni su zvjezdicom ( * )",
-        "status": "verified",
-        "scored": true,
+        "status": "retired",
+        "scored": false,
         "lastVerified": "2026-07-02",
         "verifiedBy": "Daniel Risavi",
         "reviewedBy": "Daniel Risavi",
         "verifiedHash": "c68ba17ed2595d7b6686e66d9be59d4c576d01c9012f41bf1316df398c4f0be6",
-        "confirmedVia": "human-audit"
+        "confirmedVia": "human-audit",
+        "note": "Zamijenjen naputkom 2026, odluka vlasnika 2026-12-09 (odluka 22: GEOF naputak 2026 zamjenjuje naputak 2000; odluka 1: vrijedi najnoviji izvor). Za ovu os vrijedi unos geof-diplomski--toc-naputak-2026."
       },
       {
         "ruleId": "geof-diplomski--citation-style",
@@ -37,13 +38,14 @@
         "sourceId": "geof-naputak-ocjenski-2000",
         "sourcePage": "odjeljak 1. Ustroj (kompozicija), Literatura",
         "quote": "Literatura se u tekstu citira navodenjem u zagradi prezimena autora i godine",
-        "status": "verified",
-        "scored": true,
+        "status": "retired",
+        "scored": false,
         "lastVerified": "2026-07-02",
         "verifiedBy": "Daniel Risavi",
         "reviewedBy": "Daniel Risavi",
         "verifiedHash": "c68ba17ed2595d7b6686e66d9be59d4c576d01c9012f41bf1316df398c4f0be6",
-        "confirmedVia": "human-audit"
+        "confirmedVia": "human-audit",
+        "note": "Zamijenjen naputkom 2026, odluka vlasnika 2026-12-09 (odluka 22: GEOF naputak 2026 zamjenjuje naputak 2000; odluka 1: vrijedi najnoviji izvor). Za ovu os vrijedi unos geof-diplomski--citation-style-naputak-2026."
       },
       {
         "ruleId": "geof-diplomski--required-sections",
@@ -69,11 +71,13 @@
         "sourceId": "geof-naputak-ocjenski-2000",
         "sourcePage": "odjeljak 1. Ustroj (kompozicija)",
         "quote": "Rad ne mora nuzno",
-        "status": "advisory",
+        "status": "retired",
         "lastVerified": "2026-07-02",
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
-        "verifiedHash": "c68ba17ed2595d7b6686e66d9be59d4c576d01c9012f41bf1316df398c4f0be6"
+        "verifiedHash": "c68ba17ed2595d7b6686e66d9be59d4c576d01c9012f41bf1316df398c4f0be6",
+        "scored": false,
+        "note": "Zamijenjen naputkom 2026, odluka vlasnika 2026-12-09 (odluka 22: GEOF naputak 2026 zamjenjuje naputak 2000; odluka 1: vrijedi najnoviji izvor). Naputak 2026 ovu os ne propisuje kao zasebno pravilo, pa se pravilo povlaci kao pravilo zamijenjenog izvora."
       },
       {
         "ruleId": "geof-diplomski--toc-naputak-2026",
@@ -92,7 +96,7 @@
         "status": "verified",
         "scored": true,
         "verifiedBy": "Daniel Risavi",
-        "note": "Draft. Novija verzija naputka (13.7.2026.) uz postojecu snimku geof-naputak-ocjenski-2000 koju koristi potpisano pravilo; ISTA tvrdnja, drugi izvor. Potpisano pravilo se NE mijenja; vlasnik odlucuje o prijelazu na novu snimku. Obuhvaca diplomski, magistarski i doktorski rad. Sadrzaj je u popisu oznacen zvjezdicom ('* Sadržaj'); preporuka decimalnog oznacavanja poglavlja nije obveza. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+        "note": "Naputak 13.7.2026. zamjenjuje naputak 2000 (odluka vlasnika 22, 2026-12-09); stari unos iste osi je povucen (retired). Obuhvaca diplomski, magistarski i doktorski rad. Sadrzaj je u popisu oznacen zvjezdicom ('* Sadržaj'); preporuka decimalnog oznacavanja poglavlja nije obveza. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
         "lastVerified": "2026-12-09",
         "verifiedHash": "9dc111f480a11830d9f72e3abc9c39ff7ea9d1a41412feaa6615f9777f997441"
       },
@@ -113,7 +117,7 @@
         "status": "verified",
         "scored": true,
         "verifiedBy": "Daniel Risavi",
-        "note": "Draft. Novija verzija naputka (13.7.2026.) uz postojecu snimku geof-naputak-ocjenski-2000 koju koristi potpisano pravilo; ISTA tvrdnja, drugi izvor. Potpisano pravilo se NE mijenja; vlasnik odlucuje o prijelazu na novu snimku. Obuhvaca diplomski, magistarski i doktorski rad. Autor-godina i abecedni popis (Harvard-tip), ali naputak ne imenuje stil. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+        "note": "Naputak 13.7.2026. zamjenjuje naputak 2000 (odluka vlasnika 22, 2026-12-09); stari unos iste osi je povucen (retired). Obuhvaca diplomski, magistarski i doktorski rad. Autor-godina i abecedni popis (Harvard-tip), ali naputak ne imenuje stil. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
         "lastVerified": "2026-12-09",
         "verifiedHash": "9dc111f480a11830d9f72e3abc9c39ff7ea9d1a41412feaa6615f9777f997441"
       }
@@ -133,13 +137,14 @@
         "sourceId": "geof-naputak-ocjenski-2000",
         "sourcePage": "odjeljak 1. Ustroj (kompozicija)",
         "quote": "Obvezatni dijelovi oznaceni su zvjezdicom ( * )",
-        "status": "verified",
-        "scored": true,
+        "status": "retired",
+        "scored": false,
         "lastVerified": "2026-07-02",
         "verifiedBy": "Daniel Risavi",
         "reviewedBy": "Daniel Risavi",
         "verifiedHash": "c68ba17ed2595d7b6686e66d9be59d4c576d01c9012f41bf1316df398c4f0be6",
-        "confirmedVia": "human-audit"
+        "confirmedVia": "human-audit",
+        "note": "Zamijenjen naputkom 2026, odluka vlasnika 2026-12-09 (odluka 22: GEOF naputak 2026 zamjenjuje naputak 2000; odluka 1: vrijedi najnoviji izvor). Za ovu os vrijedi unos geof-doktorski--toc-naputak-2026."
       },
       {
         "ruleId": "geof-doktorski--citation-style",
@@ -155,13 +160,14 @@
         "sourceId": "geof-naputak-ocjenski-2000",
         "sourcePage": "odjeljak 1. Ustroj (kompozicija), Literatura",
         "quote": "Literatura se u tekstu citira navodenjem u zagradi prezimena autora i godine",
-        "status": "verified",
-        "scored": true,
+        "status": "retired",
+        "scored": false,
         "lastVerified": "2026-07-02",
         "verifiedBy": "Daniel Risavi",
         "reviewedBy": "Daniel Risavi",
         "verifiedHash": "c68ba17ed2595d7b6686e66d9be59d4c576d01c9012f41bf1316df398c4f0be6",
-        "confirmedVia": "human-audit"
+        "confirmedVia": "human-audit",
+        "note": "Zamijenjen naputkom 2026, odluka vlasnika 2026-12-09 (odluka 22: GEOF naputak 2026 zamjenjuje naputak 2000; odluka 1: vrijedi najnoviji izvor). Za ovu os vrijedi unos geof-doktorski--citation-style-naputak-2026."
       },
       {
         "ruleId": "geof-doktorski--required-sections",
@@ -188,11 +194,13 @@
         "sourceId": "geof-naputak-ocjenski-2000",
         "sourcePage": "odjeljak 1. Ustroj (kompozicija)",
         "quote": "Rad ne mora nuzno",
-        "status": "advisory",
+        "status": "retired",
         "lastVerified": "2026-07-02",
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
-        "verifiedHash": "c68ba17ed2595d7b6686e66d9be59d4c576d01c9012f41bf1316df398c4f0be6"
+        "verifiedHash": "c68ba17ed2595d7b6686e66d9be59d4c576d01c9012f41bf1316df398c4f0be6",
+        "scored": false,
+        "note": "Zamijenjen naputkom 2026, odluka vlasnika 2026-12-09 (odluka 22: GEOF naputak 2026 zamjenjuje naputak 2000; odluka 1: vrijedi najnoviji izvor). Naputak 2026 ovu os ne propisuje kao zasebno pravilo, pa se pravilo povlaci kao pravilo zamijenjenog izvora."
       },
       {
         "ruleId": "geof-doktorski--toc-naputak-2026",
@@ -211,7 +219,7 @@
         "status": "verified",
         "scored": true,
         "verifiedBy": "Daniel Risavi",
-        "note": "Draft. Novija verzija naputka (13.7.2026.) uz postojecu snimku geof-naputak-ocjenski-2000 koju koristi potpisano pravilo; ISTA tvrdnja, drugi izvor. Potpisano pravilo se NE mijenja; vlasnik odlucuje o prijelazu na novu snimku. Obuhvaca diplomski, magistarski i doktorski rad. Sadrzaj je u popisu oznacen zvjezdicom ('* Sadržaj'); preporuka decimalnog oznacavanja poglavlja nije obveza. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+        "note": "Naputak 13.7.2026. zamjenjuje naputak 2000 (odluka vlasnika 22, 2026-12-09); stari unos iste osi je povucen (retired). Obuhvaca diplomski, magistarski i doktorski rad. Sadrzaj je u popisu oznacen zvjezdicom ('* Sadržaj'); preporuka decimalnog oznacavanja poglavlja nije obveza. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
         "lastVerified": "2026-12-09",
         "verifiedHash": "9dc111f480a11830d9f72e3abc9c39ff7ea9d1a41412feaa6615f9777f997441"
       },
@@ -232,7 +240,7 @@
         "status": "verified",
         "scored": true,
         "verifiedBy": "Daniel Risavi",
-        "note": "Draft. Novija verzija naputka (13.7.2026.) uz postojecu snimku geof-naputak-ocjenski-2000 koju koristi potpisano pravilo; ISTA tvrdnja, drugi izvor. Potpisano pravilo se NE mijenja; vlasnik odlucuje o prijelazu na novu snimku. Obuhvaca diplomski, magistarski i doktorski rad. Autor-godina i abecedni popis (Harvard-tip), ali naputak ne imenuje stil. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+        "note": "Naputak 13.7.2026. zamjenjuje naputak 2000 (odluka vlasnika 22, 2026-12-09); stari unos iste osi je povucen (retired). Obuhvaca diplomski, magistarski i doktorski rad. Autor-godina i abecedni popis (Harvard-tip), ali naputak ne imenuje stil. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
         "lastVerified": "2026-12-09",
         "verifiedHash": "9dc111f480a11830d9f72e3abc9c39ff7ea9d1a41412feaa6615f9777f997441"
       }

@@ -35,7 +35,15 @@
       "profileLabel": "Veleučilište u Karlovcu - Poslovni odjel, specijalistički rad",
       "verifiedAt": "2026-12-09",
       "documentDate": null,
-      "rules": {},
+      "rules": {
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "paperSizes": [
+          "A4"
+        ]
+      },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (9). Izvor 'Upute za pisanje seminarskih i zavrsnih radova, Poslovni odjel' izrijekom imenuje specijalisticki diplomski strucni studij Poslovno upravljanje (opseg 60 do 80 stranica kao PREPORUKA, naslovna stranica zavrsnog rada specijalistickog studija). Opseg: samo Poslovni odjel; Strojarski odjel i Odjel sigurnosti i zastite u svojim uputama govore samo o 'diplomskom' studiju pa ih ovaj profil ne pokriva (T76).",
       "sources": [

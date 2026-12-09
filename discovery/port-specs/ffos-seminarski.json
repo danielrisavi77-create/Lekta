@@ -26,7 +26,9 @@
         ],
         "spacing": 1.5,
         "justify": true,
-        "recommendedCitation": "apa7"
+        "recommendedCitation": "apa7",
+        "requireToc": true,
+        "requirePageNumbers": true
       },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 6 od 8 pravila. Ostaje draft: citation-style, required-sections (razlog u noti pravila). Opseg: samo Odsjek za informacijske znanosti FFOS, stranica \"Upute za pisanje seminarskih radova\" (isti izvor kao ffos-informatologija-*). Oblikovanje je izricito PREPORUKA (\"preporuca se\"), nema A4 ni margina. Opseg u karticama i broj izvora ovise o godini studija (\"ili prema uputama predmetnog nastavnika\") pa page-count i reference-count nisu zapisani. Citiranje APA 7 u tekstu.",

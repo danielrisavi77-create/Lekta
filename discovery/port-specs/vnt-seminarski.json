@@ -31,7 +31,16 @@
       "profileLabel": "Veleuciliste Nikola Tesla u Gospicu, seminarski rad",
       "verifiedAt": "2026-12-09",
       "documentDate": "2012-01-01",
-      "rules": {},
+      "rules": {
+        "font": [
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "justify": true
+      },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 5 od 5 pravila. Dokument je iz 2012. i ne nosi izricit opseg po odjelu (primjeri naslovnice navode Poslovni odjel), pa je opseg ljudska potvrda. Font, velicina, prored i poravnanje su PREPORUKA (modalitet recommendation, ne autoFixable). Margine nisu propisane u dokumentu. Ne proturjeci Pravilniku o zavrsnom radu 2025 (taj ne spominje seminarski rad).",
       "sources": [

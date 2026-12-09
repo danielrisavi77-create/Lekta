@@ -32,7 +32,25 @@
       "profileLabel": "GRAD · sveučilišni specijalistički rad",
       "verifiedAt": "2026-12-09",
       "documentDate": "Datum predloška nije naveden.",
-      "rules": {},
+      "rules": {
+        "font": [
+          "Titillium"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.15,
+        "margins": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 2.5
+        },
+        "paperSizes": [
+          "A4"
+        ],
+        "requirePageNumbers": true
+      },
       "facts": [],
       "note": "Opseg: specijalistički radovi Građevinskog fakulteta (službeni Word predložak). Margine: predložak navodi lijevu i desnu 2,5 cm i gornju i donju 2,5 cm u dva odvojena odlomka; citat uz margins pokriva lijevu i desnu. Naslovnice imaju drugačije margine. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
       "sources": [

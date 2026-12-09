@@ -36,7 +36,8 @@
         },
         "pageMin": 10,
         "pageMax": 20,
-        "recommendedCitation": "harvard"
+        "recommendedCitation": "harvard",
+        "requirePageNumbers": true
       },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 9 od 10 pravila. Ostaje draft: required-sections (razlog u noti pravila). Isti dokument \"Upute za pisanje studentskih radova\" (EFOS, 2023) kao efos-zavrsni, poglavlje o seminarskom radu. Obujam je preporuka; harvardski stil je preporuka; velicina bilježaka \"uobicajeno\".",

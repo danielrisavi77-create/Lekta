@@ -31,7 +31,26 @@
       "profileLabel": "Veleuciliste u Virovitici, seminarski rad",
       "verifiedAt": "2026-12-09",
       "documentDate": "2025-03-13",
-      "rules": {},
+      "rules": {
+        "font": [
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "margins": {
+          "top": 2.5,
+          "right": 2,
+          "bottom": 2.5,
+          "left": 3
+        },
+        "justify": true,
+        "paperSizes": [
+          "A4"
+        ],
+        "requirePageNumbers": true
+      },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 10 od 10 pravila. Opseg: 'Osnovni parametri za pisanje seminarskog rada' (t. 2.1) za stručni prijediplomski i stručni diplomski studij. Proturjecje s inacicom 2022/23 nema u vrijednostima, vrijedi 2025 (novija). Citiranje (autor-godina:stranica, APA za nepokrivene primjere) nije draftano kao citation-style. Required-sections nije draftan (struktura je numerirani popis).",
       "sources": [

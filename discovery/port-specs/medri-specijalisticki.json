@@ -61,7 +61,24 @@
       "profileLabel": "MEDRI · PSS Promocija zdravlja i prevencija ovisnosti · završni rad",
       "verifiedAt": "2026-12-09",
       "documentDate": "Naputak 2021.",
-      "rules": {},
+      "rules": {
+        "size": [
+          10,
+          11,
+          12
+        ],
+        "spacing": 2,
+        "margins": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 2.5
+        },
+        "paperSizes": [
+          "A4"
+        ],
+        "requirePageNumbers": true
+      },
       "facts": [],
       "note": "Opseg: samo poslijediplomski specijalistički studij Promocija zdravlja i prevencija ovisnosti. Veličina pisma je raspon 10 do 12 točaka (izbor, ne jedna vrijednost); prored \"dvostruki\" zapisan kao 2. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
       "sources": [
@@ -92,7 +109,24 @@
       "profileLabel": "MEDRI · PSS Menadžment u zdravstvu · završni rad",
       "verifiedAt": "2026-12-09",
       "documentDate": "Naputak 2021.",
-      "rules": {},
+      "rules": {
+        "size": [
+          10,
+          11,
+          12
+        ],
+        "spacing": 2,
+        "margins": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 2.5
+        },
+        "paperSizes": [
+          "A4"
+        ],
+        "requirePageNumbers": true
+      },
       "facts": [],
       "note": "Opseg: samo poslijediplomski specijalistički studij Menadžment u zdravstvu. Veličina pisma je raspon 10 do 12 točaka (izbor, ne jedna vrijednost); prored \"dvostruki\" zapisan kao 2. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
       "sources": [
@@ -123,7 +157,24 @@
       "profileLabel": "MEDRI · PSS Psihijatrija · završni rad",
       "verifiedAt": "2026-12-09",
       "documentDate": "Naputak 2021.",
-      "rules": {},
+      "rules": {
+        "size": [
+          10,
+          11,
+          12
+        ],
+        "spacing": 2,
+        "margins": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 2.5
+        },
+        "paperSizes": [
+          "A4"
+        ],
+        "requirePageNumbers": true
+      },
       "facts": [],
       "note": "Opseg: samo poslijediplomski specijalistički studij Psihijatrija. Veličina pisma je raspon 10 do 12 točaka (izbor, ne jedna vrijednost); prored \"dvostruki\" zapisan kao 2. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
       "sources": [

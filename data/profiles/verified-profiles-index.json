@@ -8927,5 +8927,934 @@
       "specialist"
     ],
     "status": "partial"
+  },
+  {
+    "id": "algebra-bernays-seminarski",
+    "unitId": "algebra",
+    "programs": [
+      "Stručni prijediplomski studij Komunikacijski menadžment",
+      "Sveučilišni diplomski studij Odnosi s javnošću"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "harvard"
+    }
+  },
+  {
+    "id": "alu-konzerviranje-seminarski",
+    "unitId": "alu",
+    "programs": [
+      "Konzerviranje i restauriranje"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "custom"
+    }
+  },
+  {
+    "id": "arca-ikmp-seminarski",
+    "unitId": "arca",
+    "programs": [
+      "Prijediplomski stručni studij Inspekcijskog i kadrovskog menadžmenta u pomorstvu (seminarski rad)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "efos-seminarski",
+    "unitId": "efos",
+    "programs": [
+      "Preddiplomski i diplomski studiji EFOS (seminarski rad)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "harvard"
+    }
+  },
+  {
+    "id": "efst-seminarski",
+    "unitId": "efst",
+    "programs": [
+      "Studiji EFST (seminarski rad)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fer-seminarski",
+    "unitId": "fer",
+    "programs": [],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fetpu-seminarski",
+    "unitId": "fetpu",
+    "programs": [
+      "Studiji FET Pula (seminarski rad)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ffos-informatologija-seminarski",
+    "unitId": "ffos",
+    "programs": [
+      "Odsjek za informacijske znanosti (Informatologija), seminarski radovi"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "apa7"
+    }
+  },
+  {
+    "id": "ffri-germanistika-seminarski",
+    "unitId": "ffri",
+    "programs": [
+      "Prijediplomski studij Njemački jezik i književnost",
+      "Diplomski studij Njemački jezik i književnost"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ffri-pedagogija-seminarski",
+    "unitId": "ffri",
+    "programs": [
+      "Prijediplomski studij Pedagogija",
+      "Diplomski studij Pedagogija"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "apa7"
+    }
+  },
+  {
+    "id": "ffzg-skandinavistika-seminarski",
+    "unitId": "ffzg",
+    "programs": [
+      "Skandinavistika"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ffzg-arheologija-seminarski",
+    "unitId": "ffzg",
+    "programs": [
+      "Arheologija"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ffzg-etnologija-seminarski",
+    "unitId": "ffzg",
+    "programs": [
+      "Etnologija i kulturna antropologija"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "chicago-author"
+    }
+  },
+  {
+    "id": "fhs-povijest-seminarski",
+    "unitId": "fhs",
+    "programs": [
+      "Povijest"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "chicago-notes"
+    }
+  },
+  {
+    "id": "foozpu-seminarski",
+    "unitId": "foozpu",
+    "programs": [
+      "Studiji FOOZ Pula (seminarski rad)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fsb-polimeri-seminarski",
+    "unitId": "fsb",
+    "programs": [],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ftrr-seminarski",
+    "unitId": "ftrr",
+    "programs": [
+      "Studiji Fakulteta turizma i ruralnog razvoja u Požegi (seminarski rad)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "harvard"
+    }
+  },
+  {
+    "id": "libertas-seminarski",
+    "unitId": "libertas",
+    "programs": [
+      "Stručni i sveučilišni studiji Libertas (seminarski rad)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "logri-seminarski",
+    "unitId": "logri",
+    "programs": [
+      "Preddiplomski studij Logopedija (Fakultet za logopediju Rijeka)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "apa7"
+    }
+  },
+  {
+    "id": "pfri-seminarski",
+    "unitId": "pfri",
+    "programs": [
+      "Prijediplomski studij Nautika i tehnologija pomorskog prometa",
+      "Prijediplomski studij Brodostrojarstvo",
+      "Prijediplomski studij Elektroničke i informatičke tehnologije u pomorstvu",
+      "Prijediplomski studij Logistika i menadžment u pomorstvu i prometu",
+      "Prijediplomski studij Promet i mobilnost"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pmf-geologija-seminarski",
+    "unitId": "pmf",
+    "programs": [
+      "Geologija"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pravos-radno-pravo-seminarski",
+    "unitId": "pravos",
+    "programs": [
+      "Seminar iz kolegija Radno i socijalno pravo te Osnove radnog i socijalnog prava (Katedra radnopravnih i socijalnih znanosti i socijalnog rada)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "rrif-seminarski",
+    "unitId": "rrif",
+    "programs": [
+      "Preddiplomski stručni studij Računovodstvo i financije (seminarski rad)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "rrif-specijalisticki-seminarski",
+    "unitId": "rrif",
+    "programs": [
+      "Specijalistički diplomski stručni studij Korporativne financije (seminarski rad)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "uaos-kmm-seminarski",
+    "unitId": "uaos",
+    "programs": [
+      "Odsjek za kulturu, medije i menadžment AUK (seminarski radovi)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "harvard"
+    }
+  },
+  {
+    "id": "ufri-katedra-druzstvenih-seminarski",
+    "unitId": "ufri",
+    "programs": [
+      "Sveučilišni integrirani prijediplomski i diplomski Učiteljski studij",
+      "Sveučilišni prijediplomski studij Rani i predškolski odgoj i obrazovanje",
+      "Sveučilišni diplomski studij Rani i predškolski odgoj i obrazovanje"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "vevu-fizioterapija-seminarski",
+    "unitId": "vevu",
+    "programs": [
+      "Studij fizioterapije (seminarski rad)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "vnt-seminarski",
+    "unitId": "vnt",
+    "programs": [
+      "Stručni prijediplomski studij (Veleučilište „Nikola Tesla” u Gospiću, seminarski rad)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "vub-sestrinstvo-seminarski",
+    "unitId": "vub",
+    "programs": [
+      "Stručni prijediplomski studij Sestrinstvo (seminarski rad)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "vancouver"
+    }
+  },
+  {
+    "id": "vub-sestrinstvo-diplomski-seminarski",
+    "unitId": "vub",
+    "programs": [
+      "Stručni diplomski studij Sestrinstvo (seminarski rad)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "vancouver"
+    }
+  },
+  {
+    "id": "vuka-lovstvo-seminarski",
+    "unitId": "vuka",
+    "programs": [
+      "Studij lovstva i zaštite prirode (seminarski rad)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "vuv-seminarski",
+    "unitId": "vuv",
+    "programs": [
+      "Stručni prijediplomski i stručni diplomski studiji (Veleučilište u Virovitici, seminarski rad)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "unizd-francuski-seminarski",
+    "unitId": "unizd",
+    "programs": [
+      "Odjel za francuske i frankofonske studije (seminarski rad, Zadar)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "cps-ekoinzenjerstvo-specijalisticki",
+    "unitId": "cps",
+    "programs": [
+      "Sveučilišni interdisciplinarni poslijediplomski specijalistički studij Ekoinženjerstvo"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "efst-specijalisticki",
+    "unitId": "efst",
+    "programs": [
+      "Sveučilišni specijalistički studiji Ekonomskog fakulteta u Splitu"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "apa7"
+    }
+  },
+  {
+    "id": "foozos-vuoou-specijalisticki",
+    "unitId": "foozos",
+    "programs": [
+      "Sveučilišni specijalistički studij Vođenje i upravljanje odgojno-obrazovnim ustanovama"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "apa7"
+    }
+  },
+  {
+    "id": "fsb-specijalisticki",
+    "unitId": "fsb",
+    "programs": [
+      "Poslijediplomski specijalistički studij FSB-a"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "grad-specijalisticki",
+    "unitId": "grad",
+    "programs": [
+      "Sveučilišni specijalistički studiji Građevinskog fakulteta"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "hks-medicinski-specijalisticki",
+    "unitId": "hks",
+    "programs": [
+      "Sveučilišni specijalistički studiji Medicinskog fakulteta HKS"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "medri-promocija-zdravlja-specijalisticki",
+    "unitId": "medri",
+    "programs": [
+      "Poslijediplomski specijalistički studij Promocija zdravlja i prevencija ovisnosti"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "medri-menadzment-zdravstvo-specijalisticki",
+    "unitId": "medri",
+    "programs": [
+      "Poslijediplomski specijalistički studij Menadžment u zdravstvu"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "medri-psihijatrija-specijalisticki",
+    "unitId": "medri",
+    "programs": [
+      "Poslijediplomski specijalistički studij Psihijatrija"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "oss-specijalisticki",
+    "unitId": "oss",
+    "programs": [
+      "Specijalistički diplomski stručni studiji OSS-a (odsjeci ELEN, STR, IT)"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "uaos-odnosi-s-javnoscu-specijalisticki",
+    "unitId": "uaos",
+    "programs": [
+      "Poslijediplomski specijalistički studij Odnosi s javnošću i komunikologija"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "vuka-poslovni-specijalisticki",
+    "unitId": "vuka",
+    "programs": [
+      "Poslovni odjel (specijalisticki diplomski rad, Karlovac)",
+      "Specijalisticki diplomski strucni studij Poslovno upravljanje (Karlovac)"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ebus-zavrsni",
+    "unitId": "ebus",
+    "programs": [
+      "Prijediplomski strucni studij Ekonomija poduzetnistva (zavrsni rad)"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "research"
+  },
+  {
+    "id": "ebus-diplomski",
+    "unitId": "ebus",
+    "programs": [
+      "Specijalisticki diplomski strucni studij Management malih i srednjih poduzeca"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "research"
+  },
+  {
+    "id": "vkjs-seminarski",
+    "unitId": "vkjs",
+    "programs": [
+      "Prijediplomski strucni studij VKJS (seminarski rad)",
+      "Specijalisticki diplomski strucni studij VKJS (seminarski rad)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "biotech-doktorski",
+    "unitId": "biotech",
+    "programs": [
+      "Doktorski studij Medicinska kemija"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "efri-doktorski",
+    "unitId": "efri",
+    "programs": [
+      "Doktorski studij Ekonomija i poslovna ekonomija"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fazos-doktorski",
+    "unitId": "fazos",
+    "programs": [
+      "Doktorski studij Poljoprivredne znanosti"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "apa7"
+    }
+  },
+  {
+    "id": "ferit-doktorski",
+    "unitId": "ferit",
+    "programs": [
+      "Poslijediplomski sveucilisni doktorski studij FERIT"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ffos-jezikoslovlje-doktorski",
+    "unitId": "ffos",
+    "programs": [
+      "Poslijediplomski sveucilisni studij Jezikoslovlje"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ffos-knjizevnost-doktorski",
+    "unitId": "ffos",
+    "programs": [
+      "Poslijediplomski sveucilisni studij Knjizevnost i kulturni identitet"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ffos-pedagogija-doktorski",
+    "unitId": "ffos",
+    "programs": [
+      "Poslijediplomski sveucilisni studij Pedagogija i kultura suvremene skole"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ffri-doktorski",
+    "unitId": "ffri",
+    "programs": [
+      "Doktorski studij Filozofija i suvremenost",
+      "Doktorski studij Povijest i dijalektologija hrvatskoga jezika",
+      "Doktorski studij Pedagogija",
+      "Doktorski studij Psihologija"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ffzg-doktorski",
+    "unitId": "ffzg",
+    "programs": [
+      "Doktorski studij Arheologija",
+      "Doktorski studij Etnologija i kulturna antropologija",
+      "Doktorski studij Filozofija",
+      "Doktorski studij Glotodidaktika",
+      "Doktorski studij Hrvatska filologija u interkulturnom kontekstu",
+      "Doktorski studij Informacijske i komunikacijske znanosti",
+      "Doktorski studij Lingvistika",
+      "Doktorski studij Moderna i suvremena hrvatska povijest u europskom i svjetskom kontekstu",
+      "Doktorski studij Pedagogija",
+      "Doktorski studij Povijest umjetnosti, kulturna baština i vizualna kultura",
+      "Doktorski studij Predmoderna povijest",
+      "Doktorski studij Psihologija",
+      "Doktorski studij Sociologija"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fgag-doktorski",
+    "unitId": "fgag",
+    "programs": [
+      "Doktorski studij Gradjevinarstvo"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fizri-doktorski",
+    "unitId": "fizri",
+    "programs": [
+      "Doktorski studij Fizika"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fmtu-doktorski",
+    "unitId": "fmtu",
+    "programs": [
+      "Doktorski studij Menadzment odrzivog razvoja",
+      "Doktorski studij Poslovna ekonomija u turizmu i ugostiteljstvu"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "foozos-doktorski",
+    "unitId": "foozos",
+    "programs": [
+      "Poslijediplomski doktorski studij Obrazovne znanosti i perspektive obrazovanja"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "apa7"
+    }
+  },
+  {
+    "id": "fpz-doktorski",
+    "unitId": "fpz",
+    "programs": [
+      "Doktorski studij Promet"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "gradri-doktorski",
+    "unitId": "gradri",
+    "programs": [
+      "Doktorski studij Gradjevinarstvo"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "inf-doktorski",
+    "unitId": "inf",
+    "programs": [
+      "Doktorski studij Informatika"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "kbfst-doktorski",
+    "unitId": "kbfst",
+    "programs": [
+      "Doktorski studij Krscanstvo i suvremena kultura",
+      "Doktorski studij Povijest teologije i krscanskih institucija"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "kifst-doktorski",
+    "unitId": "kifst",
+    "programs": [
+      "Doktorski studij Kineziologija"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ktfst-doktorski",
+    "unitId": "ktfst",
+    "programs": [
+      "Doktorski studij Kemijsko inzenjerstvo",
+      "Doktorski studij Kemija"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "mvi-seminarski",
+    "unitId": "mvi",
+    "programs": [
+      "Protestantska teologija"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "chicago-notes"
+    }
+  },
+  {
+    "id": "pfri-doktorski",
+    "unitId": "pfri",
+    "programs": [
+      "Doktorski studij Pomorstvo"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pmf-doktorski",
+    "unitId": "pmf",
+    "programs": [
+      "Doktorski studij Biologija",
+      "Doktorski studij Kemija",
+      "Doktorski studij Matematika",
+      "Doktorski studij Fizika",
+      "Doktorski studij Geologija",
+      "Doktorski studij Geografija: prostor, regija, okoliš, pejzaž",
+      "Doktorski studij Oceanologija"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pravos-doktorski",
+    "unitId": "pravos",
+    "programs": [
+      "Poslijediplomski sveucilisni (doktorski) studij Pravo"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "pravri-doktorski",
+    "unitId": "pravri",
+    "programs": [
+      "Doktorski studij Pravo"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "rgnf-doktorski",
+    "unitId": "rgnf",
+    "programs": [
+      "Doktorski studij Primijenjene geoznanosti, rudarsko i naftno inženjerstvo"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "riteh-doktorski",
+    "unitId": "riteh",
+    "programs": [
+      "Doktorski studij Tehnicke znanosti"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "sumfak-doktorski",
+    "unitId": "sumfak",
+    "programs": [
+      "Doktorski studij Šumarstvo i drvna tehnologija"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "unidu-fepr-seminarski",
+    "unitId": "unidu",
+    "programs": [
+      "Fakultet elektrotehnike i primijenjenog racunarstva (seminarski rad, Dubrovnik)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "unin-doktorski",
+    "unitId": "unin",
+    "programs": [
+      "Poslijediplomski sveucilisni doktorski studij Mediji i komunikacija"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
   }
 ]

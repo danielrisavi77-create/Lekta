@@ -31,7 +31,26 @@
       "profileLabel": "FTRR Pozega, seminarski rad",
       "verifiedAt": "2026-12-09",
       "documentDate": "2022-10-14",
-      "rules": {},
+      "rules": {
+        "font": [
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "margins": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 2.5
+        },
+        "paperSizes": [
+          "A4"
+        ],
+        "requireToc": true,
+        "recommendedCitation": "harvard"
+      },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Pravilnik o seminarskom radu vrijedi za studije Fakulteta (cl. 1). Opseg 8-12 stranica od Uvoda do Zakljucka 'bi trebao' biti, dakle preporuka. Margine 25 mm = 2,5 cm. Fakultetski pravilnik o zavrsnom i diplomskom radu je drugi dokument (vec u registru).",
       "sources": [

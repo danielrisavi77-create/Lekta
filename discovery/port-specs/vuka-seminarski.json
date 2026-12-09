@@ -17,7 +17,13 @@
       "profileLabel": "Veleuciliste u Karlovcu, Odjel lovstva i zastite prirode, seminarski rad",
       "verifiedAt": "2026-12-09",
       "documentDate": "2022-01-01",
-      "rules": {},
+      "rules": {
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "requirePageNumbers": true
+      },
       "facts": [],
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 4 od 4 pravila. Izvor vuka-lovstvo-upute-2022 vec je u registru (zavrsni profil vuka-lovstvo-zavrsni); ovdje se cita ODJELJAK 'Seminarski rad' istog dokumenta. Opseg: samo Odjel lovstva i zastite prirode. Font je 'Arial ili Times New Roman' (izbor), pa font nije draftan. Opseg 5-10 stranica je 'uobicajeni' (preporuka). Poslovni odjel istog veleucilista ima vlastite upute (vuka-poslovni-upute) vec pokrivene profilom vuka-poslovni-opci-akademski-rad (workTypes seminar), pa za njega novi profil nije izradjen.",
       "sources": [

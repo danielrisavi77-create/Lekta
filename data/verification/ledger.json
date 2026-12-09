@@ -43583,5 +43583,77 @@
     "sourcePage": "Upute (Prilog 1), tč. 5.8.1 Citiranje literature (str. 9-10)",
     "quote": "Korišteni izvori podataka, tj. citati se pišu u „fusnoti“, odnosno u dnu stranice. U MS Word dokumentu to se radi na način da se u izborniku odabere segment „References“, zatim „Insert Footnote“, nakon čega se upisuju informacije o citatu. U tekstu rada “fusnote“ se označavaju brojčanim redoslijedom.",
     "note": "Cross-institution port (EFFECTUS veleuciliste): direktno citanje izvora."
+  },
+  {
+    "id": "led-geof-diplomski--toc-retired-2026-12-09",
+    "ruleId": "geof-diplomski--toc",
+    "profileId": "geof-diplomski",
+    "action": "retired",
+    "actor": "Daniel Risavi",
+    "timestamp": "2026-12-09",
+    "sourceId": "geof-naputak-ocjenski-2000",
+    "sourcePage": "odjeljak 1. Ustroj (kompozicija)",
+    "quote": "Obvezatni dijelovi oznaceni su zvjezdicom ( * )",
+    "note": "Zamijenjen naputkom 2026, odluka vlasnika 2026-12-09 (odluka 22: GEOF naputak 2026 zamjenjuje naputak 2000; odluka 1: vrijedi najnoviji izvor)."
+  },
+  {
+    "id": "led-geof-diplomski--citation-style-retired-2026-12-09",
+    "ruleId": "geof-diplomski--citation-style",
+    "profileId": "geof-diplomski",
+    "action": "retired",
+    "actor": "Daniel Risavi",
+    "timestamp": "2026-12-09",
+    "sourceId": "geof-naputak-ocjenski-2000",
+    "sourcePage": "odjeljak 1. Ustroj (kompozicija), Literatura",
+    "quote": "Literatura se u tekstu citira navodenjem u zagradi prezimena autora i godine",
+    "note": "Zamijenjen naputkom 2026, odluka vlasnika 2026-12-09 (odluka 22: GEOF naputak 2026 zamjenjuje naputak 2000; odluka 1: vrijedi najnoviji izvor)."
+  },
+  {
+    "id": "led-geof-diplomski--required-sections-retired-2026-12-09",
+    "ruleId": "geof-diplomski--required-sections",
+    "profileId": "geof-diplomski",
+    "action": "retired",
+    "actor": "Daniel Risavi",
+    "timestamp": "2026-12-09",
+    "sourceId": "geof-naputak-ocjenski-2000",
+    "sourcePage": "odjeljak 1. Ustroj (kompozicija)",
+    "quote": "Rad ne mora nuzno",
+    "note": "Zamijenjen naputkom 2026, odluka vlasnika 2026-12-09 (odluka 22: GEOF naputak 2026 zamjenjuje naputak 2000; odluka 1: vrijedi najnoviji izvor)."
+  },
+  {
+    "id": "led-geof-doktorski--toc-retired-2026-12-09",
+    "ruleId": "geof-doktorski--toc",
+    "profileId": "geof-doktorski",
+    "action": "retired",
+    "actor": "Daniel Risavi",
+    "timestamp": "2026-12-09",
+    "sourceId": "geof-naputak-ocjenski-2000",
+    "sourcePage": "odjeljak 1. Ustroj (kompozicija)",
+    "quote": "Obvezatni dijelovi oznaceni su zvjezdicom ( * )",
+    "note": "Zamijenjen naputkom 2026, odluka vlasnika 2026-12-09 (odluka 22: GEOF naputak 2026 zamjenjuje naputak 2000; odluka 1: vrijedi najnoviji izvor)."
+  },
+  {
+    "id": "led-geof-doktorski--citation-style-retired-2026-12-09",
+    "ruleId": "geof-doktorski--citation-style",
+    "profileId": "geof-doktorski",
+    "action": "retired",
+    "actor": "Daniel Risavi",
+    "timestamp": "2026-12-09",
+    "sourceId": "geof-naputak-ocjenski-2000",
+    "sourcePage": "odjeljak 1. Ustroj (kompozicija), Literatura",
+    "quote": "Literatura se u tekstu citira navodenjem u zagradi prezimena autora i godine",
+    "note": "Zamijenjen naputkom 2026, odluka vlasnika 2026-12-09 (odluka 22: GEOF naputak 2026 zamjenjuje naputak 2000; odluka 1: vrijedi najnoviji izvor)."
+  },
+  {
+    "id": "led-geof-doktorski--required-sections-retired-2026-12-09",
+    "ruleId": "geof-doktorski--required-sections",
+    "profileId": "geof-doktorski",
+    "action": "retired",
+    "actor": "Daniel Risavi",
+    "timestamp": "2026-12-09",
+    "sourceId": "geof-naputak-ocjenski-2000",
+    "sourcePage": "odjeljak 1. Ustroj (kompozicija)",
+    "quote": "Rad ne mora nuzno",
+    "note": "Zamijenjen naputkom 2026, odluka vlasnika 2026-12-09 (odluka 22: GEOF naputak 2026 zamjenjuje naputak 2000; odluka 1: vrijedi najnoviji izvor)."
   }
 ]

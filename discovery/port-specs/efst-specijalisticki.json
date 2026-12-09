@@ -33,7 +33,27 @@
       "profileLabel": "EFST · sveučilišni specijalistički rad",
       "verifiedAt": "2026-12-09",
       "documentDate": "Split, travanj 2024.",
-      "rules": {},
+      "rules": {
+        "font": [
+          "Calibri"
+        ],
+        "size": [
+          11
+        ],
+        "spacing": 1.5,
+        "margins": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 2.5
+        },
+        "justify": true,
+        "paperSizes": [
+          "A4"
+        ],
+        "requirePageNumbers": true,
+        "recommendedCitation": "apa7"
+      },
       "facts": [],
       "note": "Opseg: specijalistički radovi Centra za poslijediplomske studije EFST-a. Tehničko uređenje (poglavlje 4) fakultet izrijekom propisuje za sve pisane studentske radove; opseg 70 do 90 stranica je preporučeni obujam. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
       "sources": [

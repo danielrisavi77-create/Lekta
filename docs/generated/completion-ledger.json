@@ -7,7 +7,7 @@
       "workType": "graduate",
       "programIds": [],
       "program": "missing",
-      "rules": "none",
+      "rules": "advisory-only",
       "repair": "manual-only",
       "proof": "not-run",
       "proofSource": null,
@@ -29,7 +29,7 @@
       },
       "blockedReasons": [
         "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "nema staging pravila za profil"
+        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -109,29 +109,28 @@
       "workType": "graduate",
       "programIds": [],
       "program": "missing",
-      "rules": "none",
+      "rules": "verified",
       "repair": "manual-only",
       "proof": "not-run",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
       "assetDetail": {
         "titlePage": "exact-derived",
         "citation": "generic",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 1,
+        "scoredTotal": 1,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "nema staging pravila za profil"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -243,29 +242,28 @@
       "workType": "graduate",
       "programIds": [],
       "program": "missing",
-      "rules": "none",
+      "rules": "verified",
       "repair": "manual-only",
       "proof": "not-run",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
       "assetDetail": {
         "titlePage": "exact-derived",
         "citation": "generic",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 12,
+        "scoredTotal": 12,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "nema staging pravila za profil"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -399,6 +397,39 @@
       "blockedReasons": [
         "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
         "nema staging pravila za profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "algebra-bernays-seminarski",
+      "unitId": "algebra",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "faculty-specific",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "C",
+      "claimLabel": "ima sluzbena pravila i automatski popravak, ali popravak jos nije dokazan na dokumentu",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 8,
+        "scoredTotal": 9,
+        "bulkPending": 0,
+        "offeredRepairOptions": 5,
+        "facultySpecificRepairOptions": 5,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "popravak nije izveden ni na jednom dokumentu (ni sintetickom)"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -703,6 +734,39 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "alu-konzerviranje-seminarski",
+      "unitId": "alu",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "exact-official"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 9,
+        "scoredTotal": 9,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "alu-nastavnicki-diplomski",
       "unitId": "alu",
       "workType": "graduate",
@@ -742,29 +806,28 @@
       "workType": "graduate",
       "programIds": [],
       "program": "missing",
-      "rules": "none",
+      "rules": "verified",
       "repair": "manual-only",
       "proof": "not-run",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
       "assetDetail": {
         "titlePage": "exact-derived",
         "citation": "generic",
         "declaration": "exact-official"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 1,
+        "scoredTotal": 1,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "nema staging pravila za profil"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -870,6 +933,39 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "arca-ikmp-seminarski",
+      "unitId": "arca",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "faculty-specific",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "C",
+      "claimLabel": "ima sluzbena pravila i automatski popravak, ali popravak jos nije dokazan na dokumentu",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 9,
+        "scoredTotal": 9,
+        "bulkPending": 0,
+        "offeredRepairOptions": 5,
+        "facultySpecificRepairOptions": 5,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "popravak nije izveden ni na jednom dokumentu (ni sintetickom)"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "arca-zavrsni",
       "unitId": "arca",
       "workType": "final",
@@ -954,11 +1050,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 6,
-        "scoredTotal": 6,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -1266,6 +1362,39 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "biotech-doktorski",
+      "unitId": "biotech",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "biotech-zavrsni",
       "unitId": "biotech",
       "workType": "final",
@@ -1299,6 +1428,39 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "cps-ekoinzenjerstvo-specijalisticki",
+      "unitId": "cps",
+      "workType": "specialist",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 2,
+        "scoredTotal": 2,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "dizajn-diplomski",
       "unitId": "arh",
       "workType": "graduate",
@@ -1326,6 +1488,74 @@
       },
       "blockedReasons": [
         "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "ebus-diplomski",
+      "unitId": "ebus",
+      "workType": "graduate",
+      "programIds": [],
+      "program": "missing",
+      "rules": "none",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "E",
+      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 0,
+        "scoredTotal": 0,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
+        "nema staging pravila za profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "ebus-zavrsni",
+      "unitId": "ebus",
+      "workType": "final",
+      "programIds": [],
+      "program": "missing",
+      "rules": "none",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "E",
+      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 0,
+        "scoredTotal": 0,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
+        "nema staging pravila za profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -1600,6 +1830,39 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "efos-seminarski",
+      "unitId": "efos",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "exact-official",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 8,
+        "scoredTotal": 9,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "efos-specijalisticki",
       "unitId": "efos",
       "workType": "specialist",
@@ -1694,6 +1957,39 @@
       },
       "blockedReasons": [
         "nema dokaza na stvarnom studentskom radu"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "efri-doktorski",
+      "unitId": "efri",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -1899,6 +2195,72 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "efst-seminarski",
+      "unitId": "efst",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "exact-official",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 6,
+        "scoredTotal": 6,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "efst-specijalisticki",
+      "unitId": "efst",
+      "workType": "specialist",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "exact-official",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 8,
+        "scoredTotal": 9,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "efst-zavrsni",
       "unitId": "efst",
       "workType": "final",
@@ -1983,11 +2345,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 6,
-        "scoredTotal": 6,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -2003,29 +2365,28 @@
       "workType": "seminar",
       "programIds": [],
       "program": "missing",
-      "rules": "advisory-only",
+      "rules": "verified",
       "repair": "universal-hygiene",
       "proof": "real-docx-pass",
       "proofSource": "profile",
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
       "assetDetail": {
         "titlePage": "exact-official",
         "citation": "exact-official",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 6,
+        "scoredTotal": 6,
         "bulkPending": 0,
-        "offeredRepairOptions": 3,
+        "offeredRepairOptions": 2,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+        "ponudjen je samo popravak opce higijene, bez fakultetskog zahtjeva"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -2180,11 +2541,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 6,
-        "scoredTotal": 6,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -2294,6 +2655,39 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "fazos-doktorski",
+      "unitId": "fazos",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 3,
+        "scoredTotal": 4,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "fazos-zavrsni",
       "unitId": "fazos",
       "workType": "final",
@@ -2345,11 +2739,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 6,
-        "scoredTotal": 6,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -2559,6 +2953,40 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "fer-seminarski",
+      "unitId": "fer",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "advisory-only",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "E",
+      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 0,
+        "scoredTotal": 0,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
+        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "fer-zavrsni",
       "unitId": "fer",
       "workType": "final",
@@ -2620,6 +3048,39 @@
       },
       "blockedReasons": [
         "nema dokaza na stvarnom studentskom radu"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "ferit-doktorski",
+      "unitId": "ferit",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -2758,6 +3219,39 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "fetpu-seminarski",
+      "unitId": "fetpu",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 14,
+        "scoredTotal": 14,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "fetpu-zavrsni",
       "unitId": "fetpu",
       "workType": "final",
@@ -2809,11 +3303,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 6,
-        "scoredTotal": 6,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -2895,29 +3389,61 @@
       "workType": "graduate",
       "programIds": [],
       "program": "missing",
-      "rules": "advisory-only",
-      "repair": "universal-hygiene",
+      "rules": "verified",
+      "repair": "faculty-specific",
       "proof": "synthetic-pass",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "B",
+      "claimLabel": "provjerava i popravlja prema sluzbenim uputama (dokazano na generiranom dokumentu)",
       "assetDetail": {
         "titlePage": "exact-official",
         "citation": "generic",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 4,
+        "offeredRepairOptions": 5,
+        "facultySpecificRepairOptions": 4,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nema dokaza na stvarnom studentskom radu"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "ffos-informatologija-seminarski",
+      "unitId": "ffos",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 6,
+        "scoredTotal": 6,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -2929,29 +3455,127 @@
       "workType": "final",
       "programIds": [],
       "program": "missing",
-      "rules": "advisory-only",
-      "repair": "universal-hygiene",
+      "rules": "verified",
+      "repair": "faculty-specific",
       "proof": "synthetic-pass",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "B",
+      "claimLabel": "provjerava i popravlja prema sluzbenim uputama (dokazano na generiranom dokumentu)",
       "assetDetail": {
         "titlePage": "exact-derived",
         "citation": "generic",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 4,
+        "offeredRepairOptions": 5,
+        "facultySpecificRepairOptions": 4,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nema dokaza na stvarnom studentskom radu"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "ffos-jezikoslovlje-doktorski",
+      "unitId": "ffos",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "ffos-knjizevnost-doktorski",
+      "unitId": "ffos",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 7,
+        "scoredTotal": 7,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "ffos-pedagogija-doktorski",
+      "unitId": "ffos",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -2979,8 +3603,8 @@
         "scoredMachineCheckable": 5,
         "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -3012,8 +3636,8 @@
         "scoredMachineCheckable": 5,
         "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -3108,11 +3732,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 6,
-        "scoredTotal": 6,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -3222,6 +3846,39 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "ffri-doktorski",
+      "unitId": "ffri",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "ffri-germanistika-diplomski",
       "unitId": "ffri",
       "workType": "graduate",
@@ -3249,6 +3906,39 @@
       },
       "blockedReasons": [
         "nema dokaza na stvarnom studentskom radu"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "ffri-germanistika-seminarski",
+      "unitId": "ffri",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 8,
+        "scoredTotal": 8,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -3348,6 +4038,39 @@
       },
       "blockedReasons": [
         "nema dokaza na stvarnom studentskom radu"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "ffri-pedagogija-seminarski",
+      "unitId": "ffri",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 2,
+        "scoredTotal": 2,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -3570,11 +4293,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 6,
-        "scoredTotal": 6,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -3682,6 +4405,72 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "ffzg-arheologija-seminarski",
+      "unitId": "ffzg",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 8,
+        "scoredTotal": 8,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "ffzg-doktorski",
+      "unitId": "ffzg",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 6,
+        "scoredTotal": 6,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "ffzg-etnologija-graduate",
       "unitId": "ffzg",
       "workType": "graduate",
@@ -3708,6 +4497,39 @@
         "realDocxSamples": 0
       },
       "blockedReasons": [],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "ffzg-etnologija-seminarski",
+      "unitId": "ffzg",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 4,
+        "scoredTotal": 5,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
       "pdfProof": null,
       "pdfClaim": null,
       "pdfClaimLabel": null
@@ -3932,6 +4754,39 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "ffzg-skandinavistika-seminarski",
+      "unitId": "ffzg",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 3,
+        "scoredTotal": 3,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "ffzg-sociologija-diplomski",
       "unitId": "ffzg",
       "workType": "graduate",
@@ -3968,29 +4823,28 @@
       "workType": "final",
       "programIds": [],
       "program": "missing",
-      "rules": "advisory-only",
+      "rules": "verified",
       "repair": "manual-only",
       "proof": "not-run",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
       "assetDetail": {
         "titlePage": "exact-derived",
         "citation": "exact-official",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 4,
+        "scoredTotal": 5,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -4024,6 +4878,39 @@
       },
       "blockedReasons": [
         "nema dokaza na stvarnom studentskom radu"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "fgag-doktorski",
+      "unitId": "fgag",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 2,
+        "scoredTotal": 2,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -4114,15 +5001,48 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 6,
-        "scoredTotal": 6,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
         "nema dokaza na stvarnom studentskom radu"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "fhs-povijest-seminarski",
+      "unitId": "fhs",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 9,
+        "scoredTotal": 10,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -4294,6 +5214,39 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "fizri-doktorski",
+      "unitId": "fizri",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "fizri-zavrsni",
       "unitId": "fizri",
       "workType": "final",
@@ -4378,11 +5331,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 6,
-        "scoredTotal": 6,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -4453,6 +5406,39 @@
       },
       "blockedReasons": [
         "nema dokaza na stvarnom studentskom radu"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "fmtu-doktorski",
+      "unitId": "fmtu",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -4563,29 +5549,94 @@
       "workType": "graduate",
       "programIds": [],
       "program": "missing",
-      "rules": "advisory-only",
+      "rules": "verified",
       "repair": "universal-hygiene",
       "proof": "synthetic-pass",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
       "assetDetail": {
         "titlePage": "exact-derived",
         "citation": "generic",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 2,
+        "scoredTotal": 2,
         "bulkPending": 0,
         "offeredRepairOptions": 4,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+        "ponudjen je samo popravak opce higijene, bez fakultetskog zahtjeva"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "foozos-doktorski",
+      "unitId": "foozos",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 7,
+        "scoredTotal": 8,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "foozos-vuoou-specijalisticki",
+      "unitId": "foozos",
+      "workType": "specialist",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 7,
+        "scoredTotal": 8,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -4619,6 +5670,39 @@
       },
       "blockedReasons": [
         "nema dokaza na stvarnom studentskom radu"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "foozpu-seminarski",
+      "unitId": "foozpu",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 14,
+        "scoredTotal": 14,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -4724,6 +5808,39 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "fpz-doktorski",
+      "unitId": "fpz",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 6,
+        "scoredTotal": 6,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "fpz-zavrsni",
       "unitId": "fpz",
       "workType": "final",
@@ -4777,11 +5894,11 @@
         "declaration": "exact-official"
       },
       "evidence": {
-        "scoredMachineCheckable": 7,
-        "scoredTotal": 7,
+        "scoredMachineCheckable": 6,
+        "scoredTotal": 6,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -5329,29 +6446,28 @@
       "workType": "graduate",
       "programIds": [],
       "program": "missing",
-      "rules": "advisory-only",
+      "rules": "verified",
       "repair": "universal-hygiene",
       "proof": "synthetic-pass",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
       "assetDetail": {
         "titlePage": "exact-derived",
         "citation": "generic",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 1,
+        "scoredTotal": 3,
         "bulkPending": 0,
         "offeredRepairOptions": 4,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+        "ponudjen je samo popravak opce higijene, bez fakultetskog zahtjeva"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -5376,11 +6492,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 6,
-        "scoredTotal": 6,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -5493,18 +6609,84 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "fsb-polimeri-seminarski",
+      "unitId": "fsb",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "fsb-specijalisticki",
+      "unitId": "fsb",
+      "workType": "specialist",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 3,
+        "scoredTotal": 3,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "fsb-zavrsni",
       "unitId": "fsb",
       "workType": "final",
       "programIds": [],
       "program": "missing",
-      "rules": "advisory-only",
+      "rules": "verified",
       "repair": "universal-hygiene",
       "proof": "synthetic-pass",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
       "assetDetail": {
         "titlePage": "exact-derived",
         "citation": "generic",
@@ -5512,15 +6694,14 @@
       },
       "evidence": {
         "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredTotal": 2,
         "bulkPending": 0,
         "offeredRepairOptions": 4,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+        "ponudjen je samo popravak opce higijene, bez fakultetskog zahtjeva"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -5554,6 +6735,39 @@
       },
       "blockedReasons": [
         "nema dokaza na stvarnom studentskom radu"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "ftrr-seminarski",
+      "unitId": "ftrr",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "faculty-specific",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "C",
+      "claimLabel": "ima sluzbena pravila i automatski popravak, ali popravak jos nije dokazan na dokumentu",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "exact-official"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 7,
+        "scoredTotal": 8,
+        "bulkPending": 0,
+        "offeredRepairOptions": 5,
+        "facultySpecificRepairOptions": 5,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "popravak nije izveden ni na jednom dokumentu (ni sintetickom)"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -5675,8 +6889,8 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 1,
-        "scoredTotal": 2,
+        "scoredMachineCheckable": 2,
+        "scoredTotal": 4,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
@@ -5708,8 +6922,8 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 1,
-        "scoredTotal": 2,
+        "scoredMachineCheckable": 2,
+        "scoredTotal": 4,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
@@ -5830,29 +7044,28 @@
       "workType": "graduate",
       "programIds": [],
       "program": "missing",
-      "rules": "none",
+      "rules": "verified",
       "repair": "manual-only",
       "proof": "not-run",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
       "assetDetail": {
         "titlePage": "generic",
         "citation": "generic",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 9,
+        "scoredTotal": 10,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "nema staging pravila za profil"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -5864,29 +7077,28 @@
       "workType": "doctoral",
       "programIds": [],
       "program": "missing",
-      "rules": "none",
+      "rules": "verified",
       "repair": "manual-only",
       "proof": "not-run",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
       "assetDetail": {
         "titlePage": "generic",
         "citation": "generic",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 6,
+        "scoredTotal": 6,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "nema staging pravila za profil"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -5898,29 +7110,28 @@
       "workType": "final",
       "programIds": [],
       "program": "missing",
-      "rules": "none",
+      "rules": "verified",
       "repair": "manual-only",
       "proof": "not-run",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
       "assetDetail": {
         "titlePage": "generic",
         "citation": "generic",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 9,
+        "scoredTotal": 10,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "nema staging pravila za profil"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -5978,15 +7189,48 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 6,
-        "scoredTotal": 6,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
         "nema dokaza na stvarnom studentskom radu"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "grad-specijalisticki",
+      "unitId": "grad",
+      "workType": "specialist",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 6,
+        "scoredTotal": 6,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -6046,6 +7290,39 @@
       "evidence": {
         "scoredMachineCheckable": 1,
         "scoredTotal": 1,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "gradri-doktorski",
+      "unitId": "gradri",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
@@ -6209,11 +7486,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 6,
-        "scoredTotal": 6,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -6322,6 +7599,39 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "hks-medicinski-specijalisticki",
+      "unitId": "hks",
+      "workType": "specialist",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "exact-official"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 6,
+        "scoredTotal": 6,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "inf-diplomski",
       "unitId": "inf",
       "workType": "graduate",
@@ -6349,6 +7659,39 @@
       },
       "blockedReasons": [
         "nema dokaza na stvarnom studentskom radu"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "inf-doktorski",
+      "unitId": "inf",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -6505,11 +7848,11 @@
         "declaration": "exact-official"
       },
       "evidence": {
-        "scoredMachineCheckable": 6,
-        "scoredTotal": 6,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -6613,6 +7956,39 @@
       },
       "blockedReasons": [
         "nema dokaza na stvarnom studentskom radu"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "kbfst-doktorski",
+      "unitId": "kbfst",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 4,
+        "scoredTotal": 4,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -6885,6 +8261,39 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "kifst-doktorski",
+      "unitId": "kifst",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 4,
+        "scoredTotal": 4,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "ktfst-diplomski",
       "unitId": "ktfst",
       "workType": "graduate",
@@ -6912,6 +8321,39 @@
       },
       "blockedReasons": [
         "nema dokaza na stvarnom studentskom radu"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "ktfst-doktorski",
+      "unitId": "ktfst",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 8,
+        "scoredTotal": 8,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -7013,6 +8455,39 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "libertas-seminarski",
+      "unitId": "libertas",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "faculty-specific",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "C",
+      "claimLabel": "ima sluzbena pravila i automatski popravak, ali popravak jos nije dokazan na dokumentu",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 4,
+        "scoredTotal": 4,
+        "bulkPending": 0,
+        "offeredRepairOptions": 3,
+        "facultySpecificRepairOptions": 3,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "popravak nije izveden ni na jednom dokumentu (ni sintetickom)"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "libertas-zavrsni",
       "unitId": "libertas",
       "workType": "final",
@@ -7106,6 +8581,39 @@
       },
       "blockedReasons": [
         "nema dokaza na stvarnom studentskom radu"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "logri-seminarski",
+      "unitId": "logri",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 7,
+        "scoredTotal": 7,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -7348,29 +8856,28 @@
       "workType": "doctoral",
       "programIds": [],
       "program": "missing",
-      "rules": "advisory-only",
+      "rules": "verified",
       "repair": "manual-only",
       "proof": "not-run",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
       "assetDetail": {
         "titlePage": "reused",
         "citation": "exact-official",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 6,
+        "scoredTotal": 6,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -7443,34 +8950,132 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "medri-sanitarno-diplomski",
+      "profileId": "medri-menadzment-zdravstvo-specijalisticki",
       "unitId": "medri",
-      "workType": "graduate",
+      "workType": "specialist",
       "programIds": [],
       "program": "missing",
-      "rules": "advisory-only",
+      "rules": "verified",
       "repair": "manual-only",
       "proof": "not-run",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
       "assetDetail": {
-        "titlePage": "exact-derived",
+        "titlePage": "reused",
         "citation": "exact-official",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "medri-promocija-zdravlja-specijalisticki",
+      "unitId": "medri",
+      "workType": "specialist",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "medri-psihijatrija-specijalisticki",
+      "unitId": "medri",
+      "workType": "specialist",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "medri-sanitarno-diplomski",
+      "unitId": "medri",
+      "workType": "graduate",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "exact-derived",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 7,
+        "scoredTotal": 7,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -7645,29 +9250,28 @@
       "workType": "doctoral",
       "programIds": [],
       "program": "missing",
-      "rules": "advisory-only",
+      "rules": "verified",
       "repair": "manual-only",
       "proof": "not-run",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
       "assetDetail": {
         "titlePage": "reused",
         "citation": "exact-official",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -7679,29 +9283,28 @@
       "workType": "doctoral",
       "programIds": [],
       "program": "missing",
-      "rules": "advisory-only",
+      "rules": "verified",
       "repair": "manual-only",
       "proof": "not-run",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
       "assetDetail": {
         "titlePage": "reused",
         "citation": "exact-official",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 2,
+        "scoredTotal": 2,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -7958,11 +9561,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 6,
-        "scoredTotal": 6,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -8009,6 +9612,39 @@
       "profileId": "mvi-prijediplomski",
       "unitId": "mvi",
       "workType": "final",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 8,
+        "scoredTotal": 8,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "mvi-seminarski",
+      "unitId": "mvi",
+      "workType": "seminar",
       "programIds": [],
       "program": "missing",
       "rules": "verified",
@@ -8171,6 +9807,39 @@
       },
       "blockedReasons": [
         "nema dokaza na stvarnom studentskom radu"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "oss-specijalisticki",
+      "unitId": "oss",
+      "workType": "specialist",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -8393,11 +10062,11 @@
         "declaration": "exact-official"
       },
       "evidence": {
-        "scoredMachineCheckable": 6,
-        "scoredTotal": 6,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -8435,6 +10104,73 @@
       },
       "blockedReasons": [
         "nema dokaza na stvarnom studentskom radu"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "pfri-doktorski",
+      "unitId": "pfri",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "pfri-seminarski",
+      "unitId": "pfri",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "advisory-only",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "E",
+      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 0,
+        "scoredTotal": 0,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
+        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -8576,29 +10312,61 @@
       "workType": "final",
       "programIds": [],
       "program": "missing",
-      "rules": "advisory-only",
+      "rules": "verified",
       "repair": "manual-only",
       "proof": "synthetic-pass",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
       "assetDetail": {
         "titlePage": "reused",
         "citation": "exact-official",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 7,
+        "scoredTotal": 7,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "pmf-doktorski",
+      "unitId": "pmf",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 6,
+        "scoredTotal": 6,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -8732,34 +10500,66 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "pmf-geologija-zavrsni",
+      "profileId": "pmf-geologija-seminarski",
       "unitId": "pmf",
-      "workType": null,
+      "workType": "seminar",
       "programIds": [],
       "program": "missing",
-      "rules": "advisory-only",
+      "rules": "verified",
       "repair": "manual-only",
-      "proof": "synthetic-pass",
+      "proof": "not-run",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
       "assetDetail": {
         "titlePage": "reused",
         "citation": "exact-official",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "pmf-geologija-zavrsni",
+      "unitId": "pmf",
+      "workType": null,
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "synthetic-pass",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -9461,6 +11261,73 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "pravos-doktorski",
+      "unitId": "pravos",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 6,
+        "scoredTotal": 6,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "pravos-radno-pravo-seminarski",
+      "unitId": "pravos",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "advisory-only",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "E",
+      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 0,
+        "scoredTotal": 0,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
+        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "pravos-zavrsni",
       "unitId": "pravos",
       "workType": "final",
@@ -9521,6 +11388,39 @@
       },
       "blockedReasons": [
         "nema dokaza na stvarnom studentskom radu"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "pravri-doktorski",
+      "unitId": "pravri",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -9998,6 +11898,39 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "rgnf-doktorski",
+      "unitId": "rgnf",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 6,
+        "scoredTotal": 6,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "rgnf-zavrsni",
       "unitId": "rgnf",
       "workType": "final",
@@ -10037,7 +11970,7 @@
       "programIds": [],
       "program": "missing",
       "rules": "verified",
-      "repair": "universal-hygiene",
+      "repair": "manual-only",
       "proof": "synthetic-pass",
       "proofSource": null,
       "assets": "generic",
@@ -10052,12 +11985,45 @@
         "scoredMachineCheckable": 7,
         "scoredTotal": 8,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
+        "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "ponudjen je samo popravak opce higijene, bez fakultetskog zahtjeva"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "riteh-doktorski",
+      "unitId": "riteh",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -10070,7 +12036,7 @@
       "programIds": [],
       "program": "missing",
       "rules": "verified",
-      "repair": "universal-hygiene",
+      "repair": "manual-only",
       "proof": "synthetic-pass",
       "proofSource": null,
       "assets": "generic",
@@ -10085,12 +12051,78 @@
         "scoredMachineCheckable": 7,
         "scoredTotal": 8,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
+        "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "ponudjen je samo popravak opce higijene, bez fakultetskog zahtjeva"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "rrif-seminarski",
+      "unitId": "rrif",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "faculty-specific",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "C",
+      "claimLabel": "ima sluzbena pravila i automatski popravak, ali popravak jos nije dokazan na dokumentu",
+      "assetDetail": {
+        "titlePage": "exact-official",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 8,
+        "scoredTotal": 8,
+        "bulkPending": 0,
+        "offeredRepairOptions": 5,
+        "facultySpecificRepairOptions": 5,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "popravak nije izveden ni na jednom dokumentu (ni sintetickom)"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "rrif-specijalisticki-seminarski",
+      "unitId": "rrif",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "faculty-specific",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "C",
+      "claimLabel": "ima sluzbena pravila i automatski popravak, ali popravak jos nije dokazan na dokumentu",
+      "assetDetail": {
+        "titlePage": "exact-official",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 8,
+        "scoredTotal": 8,
+        "bulkPending": 0,
+        "offeredRepairOptions": 5,
+        "facultySpecificRepairOptions": 5,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "popravak nije izveden ni na jednom dokumentu (ni sintetickom)"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -10214,11 +12246,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 6,
-        "scoredTotal": 6,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -10553,12 +12585,45 @@
         "scoredMachineCheckable": 8,
         "scoredTotal": 8,
         "bulkPending": 0,
-        "offeredRepairOptions": 6,
+        "offeredRepairOptions": 1,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
         "ponudjen je samo popravak opce higijene, bez fakultetskog zahtjeva"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "sumfak-doktorski",
+      "unitId": "sumfak",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 6,
+        "scoredTotal": 6,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -10571,7 +12636,7 @@
       "programIds": [],
       "program": "missing",
       "rules": "verified",
-      "repair": "universal-hygiene",
+      "repair": "manual-only",
       "proof": "synthetic-pass",
       "proofSource": null,
       "assets": "generic",
@@ -10586,12 +12651,12 @@
         "scoredMachineCheckable": 8,
         "scoredTotal": 8,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
+        "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "ponudjen je samo popravak opce higijene, bez fakultetskog zahtjeva"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -10847,11 +12912,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 6,
-        "scoredTotal": 6,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -10928,6 +12993,72 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "uaos-kmm-seminarski",
+      "unitId": "uaos",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 7,
+        "scoredTotal": 8,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "uaos-odnosi-s-javnoscu-specijalisticki",
+      "unitId": "uaos",
+      "workType": "specialist",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 1,
+        "scoredTotal": 1,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "uaos-zavrsni",
       "unitId": "uaos",
       "workType": "final",
@@ -10994,6 +13125,40 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "ufri-katedra-druzstvenih-seminarski",
+      "unitId": "ufri",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "advisory-only",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "E",
+      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 0,
+        "scoredTotal": 0,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
+        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "ufzg-diplomski",
       "unitId": "ufzg",
       "workType": "graduate",
@@ -11045,11 +13210,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 6,
-        "scoredTotal": 6,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -11278,6 +13443,39 @@
       "evidence": {
         "scoredMachineCheckable": 2,
         "scoredTotal": 2,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "unidu-fepr-seminarski",
+      "unitId": "unidu",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 3,
+        "scoredTotal": 3,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
@@ -11583,6 +13781,39 @@
       },
       "blockedReasons": [
         "nema dokaza na stvarnom studentskom radu"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "unin-doktorski",
+      "unitId": "unin",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 7,
+        "scoredTotal": 7,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -12382,6 +14613,39 @@
       "blockedReasons": [
         "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
         "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "unizd-francuski-seminarski",
+      "unitId": "unizd",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 9,
+        "scoredTotal": 9,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -13469,11 +15733,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 6,
-        "scoredTotal": 6,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -13489,29 +15753,28 @@
       "workType": "specialist",
       "programIds": [],
       "program": "missing",
-      "rules": "advisory-only",
+      "rules": "verified",
       "repair": "manual-only",
       "proof": "not-run",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
       "assetDetail": {
         "titlePage": "reused",
         "citation": "exact-official",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 8,
+        "scoredTotal": 8,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -13683,6 +15946,40 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "vevu-fizioterapija-seminarski",
+      "unitId": "vevu",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "advisory-only",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "E",
+      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 0,
+        "scoredTotal": 0,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
+        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "vevu-zavrsni",
       "unitId": "vevu",
       "workType": "final",
@@ -13848,6 +16145,39 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "vkjs-seminarski",
+      "unitId": "vkjs",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "faculty-specific",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "C",
+      "claimLabel": "ima sluzbena pravila i automatski popravak, ali popravak jos nije dokazan na dokumentu",
+      "assetDetail": {
+        "titlePage": "exact-official",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 6,
+        "scoredTotal": 6,
+        "bulkPending": 0,
+        "offeredRepairOptions": 6,
+        "facultySpecificRepairOptions": 6,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "popravak nije izveden ni na jednom dokumentu (ni sintetickom)"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "vkjs-zavrsni",
       "unitId": "vkjs",
       "workType": "final",
@@ -13908,6 +16238,39 @@
       },
       "blockedReasons": [
         "nema dokaza na stvarnom studentskom radu"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "vnt-seminarski",
+      "unitId": "vnt",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "generic",
+        "declaration": "exact-official"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -14178,6 +16541,72 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "vub-sestrinstvo-diplomski-seminarski",
+      "unitId": "vub",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "faculty-specific",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "C",
+      "claimLabel": "ima sluzbena pravila i automatski popravak, ali popravak jos nije dokazan na dokumentu",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 7,
+        "scoredTotal": 8,
+        "bulkPending": 0,
+        "offeredRepairOptions": 5,
+        "facultySpecificRepairOptions": 5,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "popravak nije izveden ni na jednom dokumentu (ni sintetickom)"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "vub-sestrinstvo-seminarski",
+      "unitId": "vub",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "faculty-specific",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "C",
+      "claimLabel": "ima sluzbena pravila i automatski popravak, ali popravak jos nije dokazan na dokumentu",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 7,
+        "scoredTotal": 8,
+        "bulkPending": 0,
+        "offeredRepairOptions": 5,
+        "facultySpecificRepairOptions": 5,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "popravak nije izveden ni na jednom dokumentu (ni sintetickom)"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "vub-zavrsni-sestrinstvo",
       "unitId": "vub",
       "workType": "final",
@@ -14238,6 +16667,39 @@
       },
       "blockedReasons": [
         "nema dokaza na stvarnom studentskom radu"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "vuka-lovstvo-seminarski",
+      "unitId": "vuka",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "faculty-specific",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "C",
+      "claimLabel": "ima sluzbena pravila i automatski popravak, ali popravak jos nije dokazan na dokumentu",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 4,
+        "scoredTotal": 4,
+        "bulkPending": 0,
+        "offeredRepairOptions": 2,
+        "facultySpecificRepairOptions": 2,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "popravak nije izveden ni na jednom dokumentu (ni sintetickom)"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -14409,6 +16871,39 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "vuka-poslovni-specijalisticki",
+      "unitId": "vuka",
+      "workType": "specialist",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "faculty-specific",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "C",
+      "claimLabel": "ima sluzbena pravila i automatski popravak, ali popravak jos nije dokazan na dokumentu",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 6,
+        "scoredTotal": 6,
+        "bulkPending": 0,
+        "offeredRepairOptions": 3,
+        "facultySpecificRepairOptions": 3,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "popravak nije izveden ni na jednom dokumentu (ni sintetickom)"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "vuka-poslovni-zavrsni",
       "unitId": "vuka",
       "workType": "final",
@@ -14494,7 +16989,7 @@
       },
       "evidence": {
         "scoredMachineCheckable": 1,
-        "scoredTotal": 1,
+        "scoredTotal": 2,
         "bulkPending": 0,
         "offeredRepairOptions": 3,
         "facultySpecificRepairOptions": 0,
@@ -14527,7 +17022,7 @@
       },
       "evidence": {
         "scoredMachineCheckable": 1,
-        "scoredTotal": 1,
+        "scoredTotal": 2,
         "bulkPending": 0,
         "offeredRepairOptions": 3,
         "facultySpecificRepairOptions": 0,
@@ -14546,29 +17041,28 @@
       "workType": "graduate",
       "programIds": [],
       "program": "missing",
-      "rules": "advisory-only",
+      "rules": "verified",
       "repair": "manual-only",
       "proof": "synthetic-pass",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
       "assetDetail": {
         "titlePage": "exact-derived",
         "citation": "generic",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 8,
+        "scoredTotal": 9,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -14580,29 +17074,28 @@
       "workType": "final",
       "programIds": [],
       "program": "missing",
-      "rules": "advisory-only",
+      "rules": "verified",
       "repair": "manual-only",
       "proof": "synthetic-pass",
       "proofSource": null,
       "assets": "generic",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz sluzbenog izvora",
+      "claim": "D",
+      "claimLabel": "provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta",
       "assetDetail": {
         "titlePage": "exact-derived",
         "citation": "generic",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
+        "scoredMachineCheckable": 8,
+        "scoredTotal": 9,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
-        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -14702,6 +17195,39 @@
       },
       "blockedReasons": [
         "nema dokaza na stvarnom studentskom radu"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "vuv-seminarski",
+      "unitId": "vuv",
+      "workType": "seminar",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "faculty-specific",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "C",
+      "claimLabel": "ima sluzbena pravila i automatski popravak, ali popravak jos nije dokazan na dokumentu",
+      "assetDetail": {
+        "titlePage": "reused",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 10,
+        "scoredTotal": 10,
+        "bulkPending": 0,
+        "offeredRepairOptions": 6,
+        "facultySpecificRepairOptions": 6,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "popravak nije izveden ni na jednom dokumentu (ni sintetickom)"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -14971,84 +17497,84 @@
     }
   ],
   "summary": {
-    "rowCount": 452,
-    "profileCount": 426,
+    "rowCount": 529,
+    "profileCount": 503,
     "byProgram": {
       "official": 0,
       "derived": 20,
-      "missing": 429,
+      "missing": 506,
       "unsupported": 3
     },
     "byRules": {
-      "verified": 383,
+      "verified": 475,
       "bulk-pending": 8,
-      "advisory-only": 28,
-      "none": 33
+      "advisory-only": 18,
+      "none": 28
     },
     "byRepair": {
-      "faculty-specific": 346,
-      "universal-hygiene": 37,
-      "manual-only": 69
+      "faculty-specific": 360,
+      "universal-hygiene": 32,
+      "manual-only": 137
     },
     "byProof": {
       "real-docx-pass": 42,
       "synthetic-pass": 348,
       "review": 0,
-      "not-run": 62
+      "not-run": 139
     },
     "byProofSource": {
       "profile": 19,
       "unit-work-type": 23,
-      "none": 410
+      "none": 487
     },
     "byAssets": {
       "exact-official": 13,
       "exact-derived": 6,
       "reused": 4,
-      "generic": 426,
+      "generic": 503,
       "unknown": 3
     },
     "byTitlePage": {
-      "exact-official": 209,
+      "exact-official": 215,
       "exact-derived": 133,
-      "reused": 40,
-      "generic": 67,
+      "reused": 101,
+      "generic": 77,
       "unknown": 3
     },
     "byCitation": {
-      "exact-official": 255,
+      "exact-official": 294,
       "exact-derived": 0,
       "reused": 0,
-      "generic": 194,
+      "generic": 232,
       "unknown": 3
     },
     "byDeclaration": {
-      "exact-official": 48,
+      "exact-official": 52,
       "exact-derived": 0,
       "reused": 0,
-      "generic": 401,
+      "generic": 474,
       "unknown": 3
     },
     "byClaim": {
       "A": 38,
-      "B": 300,
-      "C": 8,
-      "D": 45,
-      "E": 61
+      "B": 302,
+      "C": 20,
+      "D": 123,
+      "E": 46
     },
     "byPdfClaim": {
       "A-pdf": 0
     },
-    "programGaps": 429,
+    "programGaps": 506,
     "programsWithoutProfile": [
       "fpzg: Sveučilišni prijediplomski studij Vojno vođenje i upravljanje",
       "fpzg: Združeni interdisciplinarni diplomski studij o jugoistočnoj Europi",
       "pravo: Erasmus Mundus Joint Master – Redesigning the Post-Industrial City (MSc RePIC)"
     ],
     "nationalClaimBlockers": [
-      "429 redaka nema evidentiran studijski program (sluzbeni Upisnik jos nije sinkroniziran)",
+      "506 redaka nema evidentiran studijski program (sluzbeni Upisnik jos nije sinkroniziran)",
       "3 evidentiranih programa nema nijedan profil: fpzg: Sveučilišni prijediplomski studij Vojno vođenje i upravljanje; fpzg: Združeni interdisciplinarni diplomski studij o jugoistočnoj Europi; pravo: Erasmus Mundus Joint Master – Redesigning the Post-Industrial City (MSc RePIC)",
-      "114 redaka nije na razini A ili B (popravak nije dokazan na dokumentu)"
+      "189 redaka nije na razini A ili B (popravak nije dokazan na dokumentu)"
     ]
   }
 }
