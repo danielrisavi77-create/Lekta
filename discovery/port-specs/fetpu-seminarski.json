@@ -1,0 +1,63 @@
+{
+  "faculty": "fetpu",
+  "institution": "unipu",
+  "catalogPrograms": [],
+  "sources": [
+    {
+      "id": "fet-naputak-seminarski-2016",
+      "kind": "guidelines",
+      "title": "Naputak o izradi seminarskog rada (Fakultet ekonomije i turizma Dr. Mijo Mirkovic, Pula)",
+      "url": "https://fet.unipu.hr/_download/repository/studosi-dokumenti/Naputak_o_seminarskom_radu.pdf",
+      "publisher": "Fakultet ekonomije i turizma Dr. Mijo Mirkovic, Pula, Sveuciliste Jurja Dobrile u Puli",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+      "snapshotHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "8 str., tekstni sloj, metapodaci 2016-04-25. Naputak je Prilog dokumenta Studosi (naziv datoteke 2.3.Naputak o seminarskom radu). Starije uputstvo istog odjela (Upute za pisanje seminara final, 2014-10, Times New Roman 12) razilazi se u fontu; vrijedi novije (Arial). Citiranje: Chicago ILI Harvard po izboru studenta, pa citation-style nije u nacrtu. Opseg 10 do 15 str. je preporuka. Dokument oznacava samo obrasce naslovnica kao preporuku (Prilog 1 i 2), ne tehnicko uredjenje."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "fetpu-seminarski",
+      "unitId": "fetpu",
+      "programs": [
+        "Studiji FET Pula (seminarski rad)"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "FET Pula, seminarski rad",
+      "verifiedAt": null,
+      "documentDate": null,
+      "rules": {},
+      "facts": [],
+      "note": "NACRT (val 2): ruleEntries su u data/profiles/fetpu/drafts/fetpu-seminarski.json, status draft, scored false; \"rules\" je namjerno prazno do odluke vlasnika o bodovanju. Izvor je sluzbeni Naputak o izradi seminarskog rada fakulteta (2016.), noviji od uputa iz 2014. s drugim fontom.",
+      "sources": [
+        {
+          "title": "Naputak o izradi seminarskog rada (Fakultet ekonomije i turizma Dr. Mijo Mirkovic, Pula)",
+          "url": "https://fet.unipu.hr/_download/repository/studosi-dokumenti/Naputak_o_seminarskom_radu.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Naputak o izradi seminarskog rada (Fakultet ekonomije i turizma Dr. Mijo Mirkovic, Pula)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Vrsta slova",
+        "Velicina slova",
+        "Prored",
+        "Obostrano poravnanje",
+        "Margine",
+        "Numeriranje stranica od Uvoda",
+        "Opseg (preporuka 10 do 15 str.)",
+        "Sadrzaj, Uvod, Literatura",
+        "Najvise tri naslovne razine (preporuka)",
+        "Naznaka, redni broj i izvor prikaza"
+      ],
+      "advisoryScope": []
+    }
+  ],
+  "ledger": []
+}
