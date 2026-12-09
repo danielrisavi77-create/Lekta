@@ -1,0 +1,78 @@
+{
+  "faculty": "uaos",
+  "institution": "unios",
+  "catalogPrograms": [],
+  "sources": [
+    {
+      "id": "uaos-kmm-upute-studentski-radovi-2019",
+      "kind": "guidelines",
+      "title": "Upute za pisanje studentskih radova (seminarski, završni i diplomski) na Odsjeku za kulturu, medije i menadžment (AUK Osijek)",
+      "url": "http://www.uaos.unios.hr/wp-content/uploads/2019/10/Upute-za-pisanje-studentskih-radova.docx",
+      "publisher": "Akademija za umjetnost i kulturu u Osijeku, Odsjek za kulturu, medije i menadžment",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/uaos/uaos-kmm-upute-studentski-radovi-2019.docx",
+      "snapshotHash": "29c9464a04f8529a418f040756b541f688efaa16e8d5ef422e2ddfc04e6067f1",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": ".docx objavljen 2019-10-27 na stranici Akademije (Upute za pisanje studentskih radova). Opseg: samo Odsjek za kulturu, medije i menadžment; izričito navodi seminarske, završne i diplomske radove. Harvardski sustav je preporuka."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "uaos-kmm-seminarski",
+      "unitId": "uaos",
+      "programs": [
+        "Odsjek za kulturu, medije i menadžment AUK (seminarski radovi)"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "AUK Osijek, Odsjek za kulturu, medije i menadzment, seminarski rad",
+      "verifiedAt": "2026-12-09",
+      "documentDate": null,
+      "rules": {
+        "font": [
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "paperSizes": [
+          "A4"
+        ],
+        "margins": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 2.5
+        },
+        "recommendedCitation": "harvard"
+      },
+      "facts": [],
+      "note": "Nacrt (draft, ne boduje se). Opseg: SAMO Odsjek za kulturu, medije i menadzment (dokument \"Upute za pisanje studentskih radova (seminarski, zavrsni i diplomski radovi) na Odsjeku za kulturu, medije i menadzment\", objavljen 2019-10-27 na stranici Akademije). Ne vrijedi automatski za druge odsjeke AUK. Isti dokument vrijedi za zavrsni i diplomski.",
+      "sources": [
+        {
+          "title": "Upute za pisanje studentskih radova na Odsjeku za kulturu, medije i menadžment (AUK Osijek)",
+          "url": "http://www.uaos.unios.hr/wp-content/uploads/2019/10/Upute-za-pisanje-studentskih-radova.docx"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za pisanje studentskih radova na Odsjeku za kulturu, medije i menadžment (AUK Osijek)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Format papira",
+        "Margine",
+        "Vrsta slova",
+        "Velicina slova",
+        "Prored",
+        "Numeriranje stranica"
+      ],
+      "advisoryScope": [
+        "Harvardski sustav (preporuka)"
+      ]
+    }
+  ]
+}
