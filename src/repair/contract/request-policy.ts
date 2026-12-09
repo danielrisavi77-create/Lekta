@@ -75,9 +75,9 @@ export const TEXT_MUTATING_FIXERS = new Set<FixerId>([
 const TEXT_MUTATING_FIXER_SET = new Set(TEXT_MUTATING_FIXERS);
 
 const ALLOWED_PARAM_KEYS: Record<ContractFixerId, readonly string[]> = {
-  'margins-fixer': ['top', 'right', 'bottom', 'left'],
+  'margins-fixer': ['top', 'right', 'bottom', 'left', 'minimum'],
   'paper-size-fixer': ['w', 'h'],
-  'font-fixer': ['fontName', 'fontSizePt', 'deep'],
+  'font-fixer': ['fontName', 'fontSizePt', 'fontNameAllowed', 'fontSizeAllowedPt', 'deep'],
   'line-spacing-fixer': ['multiplier', 'deep'],
   'alignment-fixer': ['val', 'deep'],
   'paragraph-spacing-fixer': ['deep', 'styleRules', 'targets'],
@@ -90,7 +90,7 @@ const ALLOWED_PARAM_KEYS: Record<ContractFixerId, readonly string[]> = {
   'heading-format-fixer': ['targets'],
   'heading-style-fixer': ['targets', 'options'],
   'title-page-fixer': ['paragraphCount', 'lines', 'ensureTitlePageNoNumber', 'marginsCm'],
-  'footnote-typography-fixer': ['fontName', 'fontSizePt', 'alignJustify', 'lineSpacing', 'deep'],
+  'footnote-typography-fixer': ['fontName', 'fontSizePt', 'fontSizeAllowedPt', 'alignJustify', 'lineSpacing', 'deep'],
   'heading-case-fixer': ['levels'],
   'element-caption-fixer': ['version', 'elements', 'labels', 'numbering', 'captionStyle', 'lists', 'references'],
   'bibliography-repair-fixer': ['version', 'profileFingerprint', 'entries', 'order', 'options', 'suffixes'],
@@ -189,6 +189,11 @@ function optionalFont(value: unknown): boolean {
 
 function optionalFontSize(value: unknown): boolean {
   return value === undefined || finiteIn(value, 6, 72);
+}
+
+/** Popis dopustenih vrijednosti pravila (npr. "10, 11 ili 12 pt"): 1 do 20 clanova, svaki valjan. */
+function optionalList(value: unknown, member: (v: unknown) => boolean): boolean {
+  return value === undefined || (Array.isArray(value) && value.length >= 1 && value.length <= 20 && value.every((v) => v !== undefined && member(v)));
 }
 
 function inspectJson(
@@ -373,12 +378,16 @@ function titlePageMargins(value: unknown): boolean {
 
 function validateSimpleParams(fixerId: ContractFixerId, params: DataObject): RequestPolicyIssueCode | null {
   switch (fixerId) {
-    case 'margins-fixer':
-      return Object.keys(params).length > 0 && Object.values(params).every((value) => finiteIn(value, 0, 10)) ? null : 'invalid-param';
+    case 'margins-fixer': {
+      // `minimum`: propis "najmanje X cm" (dize samo strane ispod), jedini ne-brojcani kljuc.
+      const sides = Object.entries(params).filter(([key]) => key !== 'minimum');
+      return sides.length > 0 && sides.every(([, value]) => finiteIn(value, 0, 10)) && optionalBoolean(params.minimum) ? null : 'invalid-param';
+    }
     case 'paper-size-fixer':
       return finiteIn(params.w, 1, 100_000) && finiteIn(params.h, 1, 100_000) ? null : 'invalid-param';
     case 'font-fixer':
       return optionalFont(params.fontName) && optionalFontSize(params.fontSizePt) && optionalBoolean(params.deep)
+        && optionalList(params.fontNameAllowed, optionalFont) && optionalList(params.fontSizeAllowedPt, optionalFontSize)
         && (params.fontName !== undefined || params.fontSizePt !== undefined) ? null : 'invalid-param';
     case 'line-spacing-fixer':
       return finiteIn(params.multiplier, 0.5, 4) && optionalBoolean(params.deep) ? null : 'invalid-param';
@@ -421,6 +430,7 @@ function validateSimpleParams(fixerId: ContractFixerId, params: DataObject): Req
     case 'footnote-typography-fixer':
       return optionalFont(params.fontName)
         && optionalFontSize(params.fontSizePt)
+        && optionalList(params.fontSizeAllowedPt, optionalFontSize)
         && optionalBoolean(params.alignJustify)
         && (params.lineSpacing === undefined || finiteIn(params.lineSpacing, Number.MIN_VALUE, 5))
         && optionalBoolean(params.deep)

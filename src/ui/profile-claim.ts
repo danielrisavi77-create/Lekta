@@ -15,7 +15,8 @@
  * Ledger sam (`docs/generated/completion-ledger.json`) NE smije u preglednicki bundle
  * (`data/generated/**` je forbidden u klasifikacijskom manifestu), pa se cita pecena projekcija.
  */
-import claims from '../../data/profiles/profile-claims.json';
+// Dinamicki uvoz (top-level await): claims ostaju izvan pocetnog statickog grafa ulaza `rad`.
+const { default: claims } = await import('../../data/profiles/profile-claims.json');
 
 export type ClaimLetter = 'A' | 'B' | 'C' | 'D' | 'E';
 

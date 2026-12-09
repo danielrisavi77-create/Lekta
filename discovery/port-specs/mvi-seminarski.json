@@ -1,0 +1,67 @@
+{
+  "faculty": "mvi",
+  "institution": "unizg",
+  "catalogPrograms": [],
+  "sources": [],
+  "profiles": [
+    {
+      "id": "mvi-seminarski",
+      "unitId": "mvi",
+      "programs": [
+        "Protestantska teologija"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "Teoloski fakultet Matija Vlacic Ilirik, seminarski rad (pismeni rad)",
+      "verifiedAt": "2026-12-09",
+      "documentDate": "2025",
+      "rules": {
+        "paperSizes": [
+          "A4"
+        ],
+        "justify": true,
+        "font": [
+          "Calibri",
+          "Times New Roman",
+          "Courier New",
+          "Arial",
+          "Bookman Old Style"
+        ],
+        "size": [
+          12
+        ],
+        "footnoteSize": 10,
+        "margins": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 2.5
+        },
+        "marginsMinimum": true,
+        "requirePageNumbers": true,
+        "recommendedCitation": "chicago-notes"
+      },
+      "facts": [],
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Izvor mvi-upute-pismeni-radovi-2025 vrijedi za SVE pismene radove Centra, pa i seminarske (\"obvezujuće za sve pismene radove koje će studenti Centra ubuduće predavati\"); dokument ne imenuje vrstu rada. Izvor je u registru od integracije grane val 1 st-du. Font, velicina i citatni stil su u izvoru preporuka; po odluci vlasnika boduju se kao obveza (nota pravila). Margine 2,5 do 3,5 cm: bodovana je donja granica (marginsMinimum), kao kod mvi-diplomski.",
+      "sources": [],
+      "sourceHierarchy": [
+        "Upute za izradu pismenih radova (Prototip pismenog rada, MVI, 2025)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Format papira",
+        "Obostrano poravnanje",
+        "Velicina slova u fusnotama",
+        "Margine",
+        "Numeriranje stranica"
+      ],
+      "advisoryScope": [
+        "Vrsta slova",
+        "Velicina slova",
+        "Nacin citiranja (Chicago)"
+      ]
+    }
+  ]
+}

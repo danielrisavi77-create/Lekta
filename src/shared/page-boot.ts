@@ -15,3 +15,4 @@
  * Ulaz `/` NAMJERNO ne prolazi ovuda, nego zove `ui-boot` izravno preko svoje rute.
  */
 import './ui-boot';
+import './premium.css'; // samo rute s premium vizualizacijama (vidi ui-boot.ts)

@@ -22,9 +22,13 @@ function collectTsFiles(dir: string): string[] {
   return out;
 }
 
-// Uhvati verzijski specifikator iz esm.sh URL-a bilo kojeg paketa.
-const ESM_IMPORT = /esm\.sh\/(@[^/'"\s]+\/[^@'"\s]+|[^@/'"\s]+)@([^'"\s?]+)/g;
+// Uhvati verzijski specifikator iz esm.sh URL-a ili `npm:` specifikatora bilo kojeg paketa.
+const ESM_IMPORT = /(?:esm\.sh\/|npm:)(@[^/'"\s]+\/[^@'"\s]+|[^@/'"\s]+)@([^'"\s?]+)/g;
 const EXACT_SEMVER = /^\d+\.\d+\.\d+$/;
+// esm.sh je za isti URL s razlicitih CDN rubova posluzivao razlicit build (tslib@2.8.1: otisci
+// c38da5dd... i ebce3cd5...), pa je `scripts/check-edge-lock.mjs` padao bez promjene u repou.
+// Edge funkcije zato uvoze `npm:` (nepromjenjiv tarball, sha512 u locku); povratak na esm.sh pada ovdje.
+const ESM_SH_SPECIFIER = /['"]https:\/\/esm\.sh\//;
 
 describe('supabase Edge importi su eksaktno pinani (dependencies-01)', () => {
   const files = collectTsFiles(FUNCTIONS_DIR);
@@ -33,7 +37,16 @@ describe('supabase Edge importi su eksaktno pinani (dependencies-01)', () => {
     expect(files.length).toBeGreaterThan(5);
   });
 
-  it('svaki esm.sh import ima eksaktnu verziju (x.y.z), nijedan goli major', () => {
+  it('nijedan Edge import ne ide na esm.sh', () => {
+    // Negativna kontrola: uzorak lovi upravo import koji je ovdje stajao do 2026-12-09.
+    expect(ESM_SH_SPECIFIER.test("import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.110.2';")).toBe(true);
+    const offenders = files
+      .filter((file) => ESM_SH_SPECIFIER.test(readFileSync(file, 'utf8')))
+      .map((file) => file.replace(FUNCTIONS_DIR, 'supabase/functions').replace(/\\/g, '/'));
+    expect(offenders, `esm.sh import(i):\n${offenders.join('\n')}`).toEqual([]);
+  });
+
+  it('svaki esm.sh ili npm: import ima eksaktnu verziju (x.y.z), nijedan goli major', () => {
     const offenders: string[] = [];
     let importCount = 0;
     for (const file of files) {
@@ -49,6 +62,6 @@ describe('supabase Edge importi su eksaktno pinani (dependencies-01)', () => {
     }
     // Barem supabase-js importi moraju postojati; ako je 0, glob je puknuo.
     expect(importCount).toBeGreaterThan(0);
-    expect(offenders, `Nepinan(i) esm.sh import(i):\n${offenders.join('\n')}`).toEqual([]);
+    expect(offenders, `Nepinan(i) Edge import(i):\n${offenders.join('\n')}`).toEqual([]);
   });
 });

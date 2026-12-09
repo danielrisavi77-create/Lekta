@@ -534,9 +534,7 @@ def document_text(rel_path: str) -> str:
         text = docx_text(path)
     elif os.path.exists(path) and path.lower().endswith(".pdf"):
         try:
-            import fitz
-
-            doc = fitz.open(path)
+            doc = vrc.open_pdf(path)
             try:
                 text = squash(" ".join(doc[i].get_text() for i in range(doc.page_count)))
             finally:
@@ -607,13 +605,11 @@ def has_scanned_pages(rel_path: str) -> bool:
     path = os.path.join(ROOT, rel_path.replace("/", os.sep))
     if os.path.exists(path) and path.lower().endswith(".pdf"):
         try:
-            import fitz
-
-            doc = fitz.open(path)
+            doc = vrc.open_pdf(path)
             try:
                 for i in range(doc.page_count):
                     page = doc[i]
-                    if not page.get_text().strip() and page.get_images():
+                    if not page.get_text().strip() and page.has_images():
                         result = True
                         break
             finally:

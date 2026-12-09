@@ -18,6 +18,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { detectPassRegressions, dropStaleFieldRegressions } from '../src/analysis/repair-regression';
 import type { Check } from '../src/scoring/checks';
+import { SERVER_DELIVERY_PENDING_HTML } from '../src/ui/server-repair-delivery';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const PANEL = readFileSync(join(root, 'src/ui/repair-panel.ts'), 'utf8');
@@ -58,14 +59,26 @@ describe('lokalni panel: re-check prije isporuke', () => {
   });
 });
 
-describe('serverski put: regresija demotira popravljeni dokument', () => {
-  it('izvorni dokument postaje glavni gumb kad je regresija dokazana', () => {
-    expect(APP).toContain('class="btn btn-primary" data-repair-original');
+describe('serverski put: isporuka tek nakon provjere regresija', () => {
+  // Izvrsni dokaz izgleda isporuke je tests/server-repair-delivery.test.ts; ovdje se cuva samo
+  // REDOSLIJED u toku panela, jer je vezan uz DOM, mrezu i ponovnu analizu.
+  it('gumb za preuzimanje popravljenog nastaje tek NAKON detectPassRegressions', () => {
+    const regressionAt = APP.search(/detectPassRegressions\(r\.checks,res\.checks\)/);
+    const deliveryAt = APP.search(/renderServerRepairDelivery\(summary,verdict,/);
+    expect(regressionAt, 'provjera regresija mora postojati u serverskom toku').toBeGreaterThan(-1);
+    expect(deliveryAt, 'isporuka mora postojati u serverskom toku').toBeGreaterThan(-1);
+    expect(deliveryAt).toBeGreaterThan(regressionAt);
   });
 
-  it('popravljeni gumb ostaje dostupan, ali kao sporedan izbor', () => {
-    expect(APP).toContain("fixedBtn.textContent='Ipak preuzmi popravljeni dokument'");
-    expect(APP).toContain("fixedBtn.className='btn btn-secondary btn-sm'");
+  it('prvi sazetak ne nosi gumb za preuzimanje, nego mjesto koje isporuka kasnije popuni', () => {
+    expect(APP).toMatch(/Popravljeno na serveru[^\n]*\$\{SERVER_DELIVERY_PENDING_HTML\}/);
+    expect(SERVER_DELIVERY_PENDING_HTML).toContain('data-repair-delivery');
+    expect(SERVER_DELIVERY_PENDING_HTML).not.toContain('data-repair-download');
+  });
+
+  it('pad ponovne analize ne tvrdi da je dokument preuzet', () => {
+    expect(APP).not.toContain('Popravljeni dokument je preuzet.');
+    expect(APP).toContain("class=\"btn btn-primary\" data-repair-original");
   });
 
   it('Z36 krug 4: regresije prolaze kroz isto izdvajanje predloska kao lokalni panel', () => {

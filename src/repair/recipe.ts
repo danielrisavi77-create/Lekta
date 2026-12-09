@@ -144,7 +144,8 @@ function describeTarget(fixerId: string, params: Record<string, unknown>): strin
   if (fixerId === 'margins-fixer') {
     const m = params as Record<string, unknown>;
     const parts = ['top', 'right', 'bottom', 'left'].map((k) => (m[k] == null ? '?' : num(m[k])));
-    return `${parts.join(' / ')} cm (gore/desno/dolje/lijevo)`;
+    // Propis "najmanje X cm": strane iznad najmanje vrijednosti se ne diraju.
+    return `${m.minimum === true ? 'najmanje ' : ''}${parts.join(' / ')} cm (gore/desno/dolje/lijevo)`;
   }
   if (fixerId === 'paper-size-fixer') return `${num(params.w)} x ${num(params.h)} cm`;
   if (fixerId === 'line-spacing-fixer') return `prored ${num(params.multiplier)}`;
@@ -163,8 +164,13 @@ function describeTarget(fixerId: string, params: Record<string, unknown>): strin
     }).join('; ');
   }
   const bits: string[] = [];
-  if (params.fontName) bits.push(String(params.fontName));
-  if (params.fontSizePt != null) bits.push(`${num(params.fontSizePt)} pt`);
+  // Pravilo s vise dopustenih vrijednosti: vrijednost s popisa ostaje, ostale idu na najblizu.
+  const fontList = Array.isArray(params.fontNameAllowed) ? params.fontNameAllowed.map(String) : null;
+  const sizeList = Array.isArray(params.fontSizeAllowedPt) ? params.fontSizeAllowedPt.map(num) : null;
+  if (fontList?.length) bits.push(fontList.join(' ili '));
+  else if (params.fontName) bits.push(String(params.fontName));
+  if (sizeList?.length) bits.push(`${sizeList.join(' ili ')} pt`);
+  else if (params.fontSizePt != null) bits.push(`${num(params.fontSizePt)} pt`);
   if (bits.length) return bits.join(', ');
   return Object.keys(params).length ? JSON.stringify(params) : 'bez parametara';
 }

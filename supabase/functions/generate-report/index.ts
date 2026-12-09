@@ -8,7 +8,7 @@
 // Logika je verificirana preko cistih modula; ovdje je samo glue (HTTP, JWT, SQL).
 //
 // deno-lint-ignore-file no-explicit-any
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.110.2';
+import { createClient } from 'npm:@supabase/supabase-js@2.110.2';
 
 import { corsHeadersFor } from '../_shared/cors.ts';
 import { computeFingerprint } from '../../../src/fingerprint/fingerprint.ts';

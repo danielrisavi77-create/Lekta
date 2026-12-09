@@ -19,6 +19,11 @@
  *                               umetne "sazetak / abstract" i "kljucne rijeci / keywords".
  *   manual-toc                  `heading-style-fixer` dovrsi naslove tek u 2. krugu, jer se
  *                               detekcija naslova racuna nad dokumentom koji je 1. krug promijenio.
+ *                               Od 2026-12-09 konvergira u jednom kliku: zadnja razlika bila je
+ *                               `w:updateFields` uz TOC polje iz `toc-field-fixer`, koju je upisivao
+ *                               tek `field-integrity-fixer` u 2. krugu (`tests/repair-dorada2.test.ts`).
+ *                               Zato ga vise nema na popisu, a mutacija `heading-style-fixer` ->
+ *                               tihi no-op ispod na ovom uzorku vise nije dokazano griziva.
  *
  * To NIJE ostecenje, nego NEPOTPUNOST jednog klika, i tvrdnje nize su pisane da tu razliku cuvaju:
  * duplikat teksta i nekonvergencija su kvar, a "treba drugi krug" je zabiljezeno stanje koje se ne
@@ -65,7 +70,7 @@ const UZORAK: Array<[string, string]> = [
 ];
 
 /** Zabiljezeno stanje: ove fixture trebaju DRUGI krug. Popis smije samo padati. */
-const TRAZE_DRUGI_KRUG = new Set(['manual-toc.docx', 'grf-diplomski-neuskladjen.docx']);
+const TRAZE_DRUGI_KRUG = new Set(['grf-diplomski-neuskladjen.docx']);
 
 const MAX_KRUGOVA = 4;
 
@@ -130,7 +135,7 @@ describe('drugi klik na Popravi: petlja se zatvara i tekst se ne umnaza', () => 
   it('popis fixtura koje trebaju drugi krug ne raste', () => {
     // Imenovan popis, ne brojka: 2026-08-31 je broj blokatora ostao isti dok se SADRZAJ promijenio,
     // i samo je imenovani popis to uhvatio (CLAUDE.md).
-    expect([...TRAZE_DRUGI_KRUG].sort()).toEqual(['grf-diplomski-neuskladjen.docx', 'manual-toc.docx']);
-    expect(TRAZE_DRUGI_KRUG.size).toBeLessThanOrEqual(2);
+    expect([...TRAZE_DRUGI_KRUG].sort()).toEqual(['grf-diplomski-neuskladjen.docx']);
+    expect(TRAZE_DRUGI_KRUG.size).toBeLessThanOrEqual(1);
   });
 });

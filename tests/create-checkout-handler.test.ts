@@ -12,7 +12,6 @@ import { describe, it, expect, vi } from 'vitest';
 
 import { createCheckoutHandler } from '../supabase/functions/create-checkout/handler';
 import { CHECKOUT_CONSENT_TEXTS } from '../src/legal/consent-text';
-import { SPECIALIST_TIER_ENABLED } from '../src/report/billable-work-type';
 import { fakeAdmin, argOf, eqs, writeOp, type FakeCall, type FakeResult } from './helpers/fake-supabase';
 
 const NOW_MS = Date.UTC(2026, 8, 26, 10, 0, 0);
@@ -65,6 +64,8 @@ async function run(
     resolve?: (c: FakeCall) => FakeResult | undefined;
     stripe?: { status: number; json: unknown };
     keys?: { secret: string; publishable: string };
+    /** Auth korisnik; zadano prijavljen korisnik s e-mailom. */
+    user?: Record<string, unknown>;
   } = {},
 ) {
   const db = fakeAdmin((c) => {
@@ -76,7 +77,7 @@ async function run(
   });
   const stripeCalls: StripeSeen[] = [];
   const handler = createCheckoutHandler({
-    asUser: () => ({ auth: { getUser: async () => ({ data: { user: { id: 'user-1', email: 'kupac@example.com' } } }) } }),
+    asUser: () => ({ auth: { getUser: async () => ({ data: { user: opts.user ?? { id: 'user-1', email: 'kupac@example.com' } } }) } }),
     admin: () => db.admin,
     stripeSecretKey: opts.keys?.secret ?? FAKE_SK,
     stripePublishableKey: opts.keys?.publishable ?? FAKE_PK,
@@ -140,6 +141,30 @@ describe('create-checkout handler', () => {
       product_id: 'slot_diplomski',
       consented_at: new Date(NOW_MS).toISOString(),
     });
+  });
+
+  // Audit naplate M2: anonimna sesija ima valjan JWT, ali ne smije platiti. Odbija se PRIJE
+  // upisa pristanka i Stripe poziva; prijavljen korisnik s e-mailom (gore) prolazi.
+  it.each([
+    ['is_anonymous true', { id: 'anon-1', is_anonymous: true, email: '' }],
+    ['is_anonymous true uz e-mail (nepotvrdjena promjena)', { id: 'anon-1', is_anonymous: true, email: 'x@example.com' }],
+    ['bez e-maila i bez is_anonymous (fail-closed)', { id: 'anon-1' }],
+    ['e-mail samo razmaci', { id: 'anon-1', is_anonymous: false, email: '  ' }],
+  ])('anonimni ili racun bez e-maila: 403 email_required bez pristanka i PaymentIntenta (%s)', async (_ime, user) => {
+    const { res, out, stripeCalls, calls } = await run({ productId: 'slot_diplomski', consent: CONSENT }, { user });
+    expect(res.status).toBe(403);
+    expect(out).toEqual({ error: 'email_required' });
+    expect(stripeCalls).toHaveLength(0);
+    expect(calls.filter((c) => c.table === 'checkout_consents')).toEqual([]);
+  });
+
+  it('prijavljen korisnik s is_anonymous false i e-mailom prolazi do PaymentIntenta', async () => {
+    const { res, stripeCalls } = await run(
+      { productId: 'slot_diplomski', consent: CONSENT },
+      { user: { id: 'user-1', is_anonymous: false, email: 'kupac@example.com' } },
+    );
+    expect(res.status).toBe(200);
+    expect(stripeCalls).toHaveLength(1);
   });
 
   it('proizvod bez mor_product_id NIJE 409 product_not_mapped (uvjet je uklonjen)', async () => {
@@ -473,18 +498,17 @@ describe('create-checkout handler: nadogradnja Repair -> Final Pass', () => {
 });
 
 describe('create-checkout handler: katalog V1', () => {
-  it('prije M3 (SPECIALIST_TIER_ENABLED iskljucen): specijalisticka naslovnica na diplomskom slotu prolazi kao prije M2, bez tier_mismatch prema specijalistickom', async () => {
-    // Blokada iz odjeljka 18 (409 s prijedlogom specijalisticki) ukljucuje se tek s M3, kad klijent
-    // specijalisticki nudi; oba stanja prekidaca mjeri tests/monetizacija-v1-potrosnja.test.ts.
-    expect(SPECIALIST_TIER_ENABLED).toBe(false);
-    const { res, out, stripeCalls } = await run({
+  it('M3: specijalisticka naslovnica na diplomskom slotu je 409 tier_mismatch s prijedlogom specijalisticki, bez pristanka i Stripe poziva', async () => {
+    // Odjeljak 18 (bez fallbacka specijalisticki -> diplomski) vrijedi od M3 bez prekidaca.
+    const { res, out, calls, stripeCalls } = await run({
       productId: 'slot_diplomski',
       consent: CONSENT,
       signals: { words: 25_000, titleMarker: 'specialist' },
     });
-    expect(res.status, JSON.stringify(out)).toBe(200);
-    expect(out).not.toMatchObject({ suggestedWorkType: 'specijalisticki' });
-    expect(stripeCalls[0].body.get('amount')).toBe('999');
+    expect(res.status, JSON.stringify(out)).toBe(409);
+    expect(out).toEqual({ error: 'tier_mismatch', suggestedWorkType: 'specijalisticki' });
+    expect(calls.some((c) => c.table === 'checkout_consents' && writeOp(c) === 'insert')).toBe(false);
+    expect(stripeCalls).toHaveLength(0);
   });
 
   it('svjesna potvrda nize vrste (confirmedMismatch) i dalje prolazi, kao za ostale vrste', async () => {

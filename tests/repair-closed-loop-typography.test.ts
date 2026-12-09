@@ -18,15 +18,15 @@ const WORD_NS = 'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/200
 const stylesXml = `<w:styles ${WORD_NS}><w:style w:type="paragraph" w:styleId="Normal"><w:name w:val="Normal"/></w:style></w:styles>`;
 
 describe('Repair Engine closed-loop: croatian-typography-fixer', () => {
-  it('fer-diplomski: dvostruki razmak i tri tocke umjesto trotocke', async () => {
+  it('fer-diplomski: dvostruki razmak i razmak iza zareza (zadani odabir mijenja samo razmake)', async () => {
     const profileId = 'fer-diplomski';
-    const body = documentXml(`<w:p><w:r><w:t>Ovo  je tekst koji nastavlja dalje...</w:t></w:r></w:p>`);
+    const body = documentXml(`<w:p><w:r><w:t>Ovo  je tekst,koji nastavlja dalje.</w:t></w:r></w:p>`);
     await runClosedLoopCase({
       label: `croatian-typography/${profileId}`,
       profileId,
       buildBrokenDocx: () => packageDoc({ documentXml: body, stylesXml }),
       buildItems: (before) => croatianTypographyRepairableItem(before),
-      allowTextChange: true, // ispravlja vidljivi tekst (dvostruki razmak, trotocka), namjerno
+      allowTextChange: true, // ispravlja razmake u vidljivom tekstu, namjerno; znakove zadani odabir ne dira
       isResolved: (after) => {
         const structure = after?.details?.typographyStructure;
         return structure?.summary?.total === 0 || structure?.summary?.safe === structure?.summary?.total;

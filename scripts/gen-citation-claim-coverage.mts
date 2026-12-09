@@ -20,6 +20,7 @@
 import { readFileSync, readdirSync, existsSync, writeFileSync } from 'node:fs';
 import { withProvenance } from './lib/provenance.mjs';
 import { CITATION_TOKENS } from '../src/citations/citation-meta';
+import { mergeDraftSources, type AggregatedDraftFile, type FanoutDraftFile } from '../src/profiles/drafts-merge';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
@@ -49,27 +50,42 @@ const NAMED_STYLE_ROOT: Record<string, string> = {
   mla9: 'mla',
 };
 
-/** profileId -> citation-style tvrdnje iz autorskih draftova (izvor istine). */
+/**
+ * profileId -> citation-style tvrdnje iz autorskih draftova (izvor istine).
+ *
+ * Cita OBA oblika staging datoteka istom gap-fill semantikom kao runtime
+ * (`src/profiles/drafts-merge.ts`): agregirani `{ profiles }` je autoritativan, fan-out
+ * `{ profileId, entries }` popunjava samo profile bez agregiranog staginga. Do 2026-12-09
+ * generator je citao samo agregirani oblik, pa je svaki profil ciji je nacrt u fan-out obliku
+ * izlazio kao `none` iako nosi verificiranu citatnu tvrdnju.
+ */
 function citationClaims(): Record<string, DraftEntry[]> {
-  const out: Record<string, DraftEntry[]> = {};
+  const aggregated: AggregatedDraftFile[] = [];
+  const fanout: FanoutDraftFile[] = [];
   const profilesDir = join(root, 'data/profiles');
   for (const unit of readdirSync(profilesDir)) {
     const dir = join(profilesDir, unit, 'drafts');
     if (!existsSync(dir)) continue;
     for (const file of readdirSync(dir).filter((f) => f.endsWith('.json'))) {
-      let parsed: { profiles?: Record<string, DraftEntry[]> };
+      let parsed: { profiles?: unknown; profileId?: unknown; entries?: unknown };
       try {
         parsed = JSON.parse(readFileSync(join(dir, file), 'utf8'));
       } catch {
         continue;
       }
-      for (const [profileId, entries] of Object.entries(parsed.profiles ?? {})) {
-        if (!Array.isArray(entries)) continue;
-        for (const entry of entries) {
-          if (entry.checkId !== 'citation-style') continue;
-          (out[profileId] ??= []).push(entry);
-        }
+      if (parsed.profiles && typeof parsed.profiles === 'object') {
+        aggregated.push(parsed as unknown as AggregatedDraftFile);
+      } else if (typeof parsed.profileId === 'string' && Array.isArray(parsed.entries)) {
+        fanout.push(parsed as unknown as FanoutDraftFile);
       }
+    }
+  }
+  const out: Record<string, DraftEntry[]> = {};
+  for (const [profileId, entries] of Object.entries(mergeDraftSources(aggregated, fanout).profiles)) {
+    if (!Array.isArray(entries)) continue;
+    for (const entry of entries as DraftEntry[]) {
+      if (entry.checkId !== 'citation-style') continue;
+      (out[profileId] ??= []).push(entry);
     }
   }
   return out;

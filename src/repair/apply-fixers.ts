@@ -370,6 +370,23 @@ function isFiniteNumber(v: unknown): v is number {
   return typeof v === 'number' && Number.isFinite(v);
 }
 
+/**
+ * Popis dopustenih velicina (pt) iz pravila s vise vrijednosti. Svaki clan mora biti konacan pozitivan
+ * broj; nevaljan clan se odbacuje, a prazan popis znaci "nema ogranicenja" (dosadasnje tocno pravilo).
+ */
+function allowedSizesPt(value: unknown): number[] | undefined {
+  if (!Array.isArray(value)) return undefined;
+  const sizes = value.filter((v): v is number => isFiniteNumber(v) && v > 0 && v <= 100);
+  return sizes.length ? sizes : undefined;
+}
+
+/** Popis dopustenih fontova; isto pravilo kao `allowedSizesPt`. */
+function allowedFontNames(value: unknown): string[] | undefined {
+  if (!Array.isArray(value)) return undefined;
+  const names = value.filter((v): v is string => typeof v === 'string' && v.trim() !== '');
+  return names.length ? names : undefined;
+}
+
 const ALIGNMENT_VAL_VALUES = new Set(['left', 'right', 'center', 'both']);
 const PAGE_ALIGN_VALUES = new Set(['left', 'center', 'right']);
 
@@ -386,7 +403,8 @@ function runFixer(fixerId: FixerId, parts: DocxXmlParts, rawParams: Record<strin
       for (const key of ['top', 'right', 'bottom', 'left'] as const) {
         if (isFiniteNumber(p[key])) marginsCm[key] = p[key];
       }
-      return marginsFixer(parts, marginsCm);
+      // `minimum` (propis "najmanje X cm"): samo izricit `true`, sve ostalo je dosadasnje tocno pravilo.
+      return marginsFixer(parts, marginsCm, { minimum: (params as { minimum?: unknown }).minimum === true });
     }
     case 'paper-size-fixer': {
       const p = params as { w?: unknown; h?: unknown };
@@ -395,11 +413,19 @@ function runFixer(fixerId: FixerId, parts: DocxXmlParts, rawParams: Record<strin
         : { parts, applied: false, beforeLabel: '', afterLabel: '', reason: 'invalid-params' as const };
     }
     case 'font-fixer': {
-      const p = params as { fontName?: unknown; fontSizePt?: unknown; deep?: boolean };
+      const p = params as { fontName?: unknown; fontSizePt?: unknown; fontNameAllowed?: unknown; fontSizeAllowedPt?: unknown; deep?: boolean };
       const fontName = typeof p.fontName === 'string' && p.fontName.trim() !== '' ? p.fontName : undefined;
       const fontSizePt = isFiniteNumber(p.fontSizePt) ? p.fontSizePt : undefined;
+      const fontNameAllowed = allowedFontNames(p.fontNameAllowed);
+      const fontSizeAllowedPt = allowedSizesPt(p.fontSizeAllowedPt);
       return fontName !== undefined || fontSizePt !== undefined
-        ? fontFixer(parts, { fontName, fontSizePt, deep: p.deep === true })
+        ? fontFixer(parts, {
+            fontName,
+            fontSizePt,
+            ...(fontNameAllowed ? { fontNameAllowed } : {}),
+            ...(fontSizeAllowedPt ? { fontSizeAllowedPt } : {}),
+            deep: p.deep === true,
+          })
         : { parts, applied: false, beforeLabel: '', afterLabel: '', reason: 'invalid-params' as const };
     }
     case 'line-spacing-fixer': {
@@ -650,7 +676,7 @@ function runFixer(fixerId: FixerId, parts: DocxXmlParts, rawParams: Record<strin
         : { parts, applied: false, beforeLabel: '', afterLabel: '', reason: 'invalid-params' as const };
     }
     case 'footnote-typography-fixer': {
-      const p = params as { fontName?: unknown; fontSizePt?: unknown; alignJustify?: unknown; lineSpacing?: unknown; deep?: unknown };
+      const p = params as { fontName?: unknown; fontSizePt?: unknown; fontSizeAllowedPt?: unknown; alignJustify?: unknown; lineSpacing?: unknown; deep?: unknown };
       const fontName = typeof p.fontName === 'string' && p.fontName.trim() !== '' ? p.fontName : undefined;
       const fontSizePt = isFiniteNumber(p.fontSizePt) ? p.fontSizePt : undefined;
       const alignJustify = typeof p.alignJustify === 'boolean' ? p.alignJustify : undefined;
@@ -660,8 +686,9 @@ function runFixer(fixerId: FixerId, parts: DocxXmlParts, rawParams: Record<strin
       const lineSpacing = isFiniteNumber(p.lineSpacing) && p.lineSpacing > 0 && p.lineSpacing <= 5 ? p.lineSpacing : undefined;
       // `deep` je neobavezan: stariji klijenti i pecene projekcije bez njega rade kao prije.
       const deep = p.deep === true;
+      const fontSizeAllowedPt = allowedSizesPt(p.fontSizeAllowedPt);
       return fontName !== undefined || fontSizePt !== undefined || alignJustify !== undefined || lineSpacing !== undefined
-        ? footnoteTypographyFixer(parts, { fontName, fontSizePt, alignJustify, lineSpacing, deep })
+        ? footnoteTypographyFixer(parts, { fontName, fontSizePt, ...(fontSizeAllowedPt ? { fontSizeAllowedPt } : {}), alignJustify, lineSpacing, deep })
         : { parts, applied: false, beforeLabel: '', afterLabel: '', reason: 'invalid-params' as const };
     }
     case 'heading-case-fixer': {

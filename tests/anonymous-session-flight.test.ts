@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
 import type { Session, SessionResult } from '../src/auth/session';
-import { createAnonymousSessionFlight, resolveAccessTokenOrAnonymous } from '../src/auth/anonymous-session-flight';
+import { createAnonymousSessionFlight, resolveAccessTokenOrAnonymous, sessionCanCheckout } from '../src/auth/anonymous-session-flight';
 
 const session: Session = {
   accessToken: 'anon-access', refreshToken: 'anon-refresh', expiresAt: 10_000,
@@ -194,5 +194,21 @@ describe('resolveAccessTokenOrAnonymous', () => {
     await expect(resolveAccessTokenOrAnonymous(true, resolve, load, runAnonymous)).resolves.toBe(emailSession.accessToken);
     expect(resolve).toHaveBeenCalledTimes(2);
     expect(runAnonymous).not.toHaveBeenCalled();
+  });
+});
+
+describe('sessionCanCheckout (audit naplate M2)', () => {
+  it('samo sesija s e-mailom koja nije anonimna smije na placanje', () => {
+    expect(sessionCanCheckout(emailSession)).toBe(true);
+    // Starija spremljena sesija bez polja isAnonymous, ali s e-mailom: prijavljen korisnik.
+    expect(sessionCanCheckout({ email: 'a@example.test' })).toBe(true);
+  });
+
+  it('anonimna, bez e-maila ili bez sesije nije spremna (fail-closed)', () => {
+    expect(sessionCanCheckout(session)).toBe(false);
+    expect(sessionCanCheckout({ ...emailSession, isAnonymous: true })).toBe(false);
+    expect(sessionCanCheckout({ email: '' })).toBe(false);
+    expect(sessionCanCheckout({ email: '   ', isAnonymous: false })).toBe(false);
+    expect(sessionCanCheckout(null)).toBe(false);
   });
 });

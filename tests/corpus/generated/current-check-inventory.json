@@ -13,7 +13,6 @@
       "pravo-specijalisticki-pravni-opci",
       "pravo-socijalne-djelatnosti-specijalisticki",
       "agr-diplomski",
-      "agr-zavrsni",
       "agr-doktorski",
       "efzg-zavrsni",
       "efzg-specijalisticki",
@@ -29,7 +28,6 @@
       "ffzg-informacijske-zavrsni",
       "pmf-geografija-diplomski",
       "fbf-specijalisticki",
-      "sfzg-diplomski",
       "fpz-zavrsni",
       "geof-diplomski",
       "grf-zavrsni",
@@ -40,6 +38,7 @@
       "pbf-diplomski",
       "ffrz-diplomski",
       "alu-diplomski",
+      "ffzg-psihologija-diplomski",
       "ffzg-sociologija-diplomski",
       "pmf-biologija-graduate",
       "pmf-fizika-graduate",
@@ -62,6 +61,7 @@
       "inf-zavrsni",
       "fgag-zavrsni",
       "unidu-ekonomija-zavrsni",
+      "medri-sanitarno-diplomski",
       "biotech-zavrsni",
       "vvg-zavrsni",
       "vhzk-zavrsni",
@@ -70,11 +70,13 @@
       "fpzpu-zavrsni",
       "ffst-zavrsni",
       "foozos-diplomski",
+      "unizd-ekologija-diplomski",
       "unizd-geografija-diplomski",
       "unizd-zdravstvo-zavrsni",
       "unizd-povijest-diplomski",
-      "aspira-zavrsni",
+      "unidu-elektro-zavrsni",
       "par-zavrsni",
+      "vuka-sigurnost-zavrsni",
       "alu-slikarstvo-diplomski",
       "alu-kiparstvo-diplomski",
       "fsb-opci-akademski-rad",
@@ -104,9 +106,28 @@
       "aspira-zavrsni-en",
       "libertas-zavrsni-en",
       "libertas-diplomski-en",
+      "efzg-seminarski",
       "kif-specijalisticki",
+      "mvi-diplomski",
       "pmf-geologija-zavrsni",
-      "fpzg-mes-master-thesis"
+      "mefst-doktorski",
+      "mefst-tribe-doktorski",
+      "fpzg-mes-master-thesis",
+      "algebra-bernays-seminarski",
+      "ffos-informatologija-seminarski",
+      "ffzg-skandinavistika-seminarski",
+      "ftrr-seminarski",
+      "ufri-katedra-druzstvenih-seminarski",
+      "vub-sestrinstvo-seminarski",
+      "vuka-lovstvo-seminarski",
+      "foozos-vuoou-specijalisticki",
+      "oss-specijalisticki",
+      "biotech-doktorski",
+      "fazos-doktorski",
+      "ferit-doktorski",
+      "fgag-doktorski",
+      "foozos-doktorski",
+      "kbfst-doktorski"
     ],
     "scannedSourceFiles": [
       "src/analysis/analyze-docx.ts",
@@ -117,7 +138,7 @@
     "dynamicEmitters": [
       {
         "file": "src/analysis/analyze-docx.ts",
-        "line": 282
+        "line": 286
       },
       {
         "file": "src/audits/structure.ts",
@@ -134,10 +155,10 @@
     "scoredChecks": 47,
     "informativeChecks": 17,
     "dynamicScoredChecks": 9,
-    "uniqueIssueTitles": 87,
+    "uniqueIssueTitles": 89,
     "intakeRejectCodes": 6,
-    "compiledCheckIds": 31,
-    "profiles": 423,
+    "compiledCheckIds": 32,
+    "profiles": 500,
     "checksWithoutSource": 24,
     "checksWithStableId": 0
   },
@@ -153,7 +174,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 302,
+          "line": 307,
           "provenance": "emitter",
           "titleLiteral": "Abecedni poredak literature"
         }
@@ -183,7 +204,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 290,
+          "line": 295,
           "provenance": "emitter",
           "titleLiteral": "Citirano → literatura"
         }
@@ -195,13 +216,15 @@
       "category": "citations",
       "scored": true,
       "statuses": [
-        "pass"
+        "pass",
+        "unmeasurable",
+        "informational"
       ],
       "observedAtRuntime": true,
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 305,
+          "line": 310,
           "provenance": "emitter",
           "titleLiteral": "Datumi pristupa mrežnim izvorima"
         }
@@ -219,7 +242,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 301,
+          "line": 306,
           "provenance": "emitter",
           "titleLiteral": "Dosljednost interpunkcije citatnica"
         }
@@ -255,7 +278,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 303,
+          "line": 308,
           "provenance": "emitter",
           "titleLiteral": "Isti autor i godina (a/b/c)"
         }
@@ -309,7 +332,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 290,
+          "line": 295,
           "provenance": "emitter",
           "titleLiteral": "Literatura → citirano"
         }
@@ -327,7 +350,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 300,
+          "line": 305,
           "provenance": "emitter",
           "titleLiteral": "Lokator uz izravne citate"
         }
@@ -345,7 +368,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 304,
+          "line": 309,
           "provenance": "emitter",
           "titleLiteral": "Minimalan broj izvora profila"
         }
@@ -375,13 +398,14 @@
       "category": "citations",
       "scored": true,
       "statuses": [
-        "pass"
+        "pass",
+        "unmeasurable"
       ],
       "observedAtRuntime": true,
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 295,
+          "line": 300,
           "provenance": "emitter",
           "titleLiteral": "Potpunost bibliografskih zapisa"
         }
@@ -436,7 +460,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 290,
+          "line": 295,
           "provenance": "emitter",
           "titleLiteral": "Prepoznate citatnice"
         }
@@ -508,7 +532,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 308,
+          "line": 313,
           "provenance": "emitter",
           "titleLiteral": "Izvori ispod slika i tablica"
         }
@@ -527,7 +551,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 307,
+          "line": 312,
           "provenance": "emitter",
           "titleLiteral": "Naslovi slika i grafikona"
         }
@@ -546,7 +570,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 306,
+          "line": 311,
           "provenance": "emitter",
           "titleLiteral": "Naslovi tablica"
         }
@@ -565,7 +589,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 310,
+          "line": 315,
           "provenance": "emitter",
           "titleLiteral": "Oblik poveznica"
         }
@@ -583,7 +607,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 309,
+          "line": 314,
           "provenance": "emitter",
           "titleLiteral": "Popisi slika i tablica"
         }
@@ -685,7 +709,7 @@
       ],
       "observedAtRuntime": true,
       "sources": [],
-      "exampleDetail": "font Times New Roman · 12 pt · prored ? · poravnanje default"
+      "exampleDetail": "font Times New Roman · 12 pt · prored ? · poravnanje default · nije izmjereno: prored"
     },
     {
       "title": "Položaj i stil oznaka fusnota",
@@ -769,7 +793,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 267,
+          "line": 271,
           "provenance": "emitter",
           "titleLiteral": "Broj glavnih poglavlja"
         }
@@ -798,7 +822,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 78,
+          "line": 82,
           "provenance": "emitter",
           "titleLiteral": "Brojevi stranica u sadržaju"
         }
@@ -814,7 +838,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 78,
+          "line": 82,
           "provenance": "emitter",
           "titleLiteral": "Detalji automatskog sadržaja"
         }
@@ -833,7 +857,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 262,
+          "line": 266,
           "provenance": "emitter",
           "titleLiteral": "Dijelovi verificiranog profila"
         }
@@ -864,7 +888,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 282,
+          "line": 286,
           "provenance": "emitter",
           "titleLiteral": "Elementi naslovne stranice"
         }
@@ -880,7 +904,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 263,
+          "line": 267,
           "provenance": "emitter",
           "titleLiteral": "Etički aspekti empirijskog istraživanja"
         }
@@ -896,7 +920,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 78,
+          "line": 82,
           "provenance": "emitter",
           "titleLiteral": "Font i veličina sadržaja"
         }
@@ -927,7 +951,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 269,
+          "line": 273,
           "provenance": "emitter",
           "titleLiteral": "Ključne riječi u samom radu"
         }
@@ -943,7 +967,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 263,
+          "line": 267,
           "provenance": "emitter",
           "titleLiteral": "Metodološka varijanta rada"
         }
@@ -959,7 +983,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 78,
+          "line": 82,
           "provenance": "emitter",
           "titleLiteral": "Naslovi dokumenta ↔ sadržaj"
         }
@@ -1036,7 +1060,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 277,
+          "line": 281,
           "provenance": "emitter",
           "titleLiteral": "Omjer Uvoda i Zaključka"
         }
@@ -1052,7 +1076,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 266,
+          "line": 270,
           "provenance": "emitter",
           "titleLiteral": "Opseg u autorskim karticama"
         }
@@ -1083,7 +1107,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 261,
+          "line": 265,
           "provenance": "emitter",
           "titleLiteral": "Osnovni dijelovi rada"
         }
@@ -1124,13 +1148,14 @@
       "category": "structure",
       "scored": true,
       "statuses": [
-        "warn"
+        "warn",
+        "pass"
       ],
       "observedAtRuntime": true,
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 276,
+          "line": 280,
           "provenance": "emitter",
           "titleLiteral": "Profilni opseg riječi"
         }
@@ -1148,7 +1173,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 80,
+          "line": 84,
           "provenance": "emitter",
           "titleLiteral": "Raspored naslovne stranice"
         }
@@ -1166,7 +1191,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 282,
+          "line": 286,
           "provenance": "emitter",
           "titleLiteral": "Redoslijed elemenata naslovnice"
         }
@@ -1197,7 +1222,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 268,
+          "line": 272,
           "provenance": "emitter",
           "titleLiteral": "Sažeci u samom radu"
         }
@@ -1215,7 +1240,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 260,
+          "line": 264,
           "provenance": "emitter",
           "titleLiteral": "Shema numeriranja stranica"
         }
@@ -1231,7 +1256,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 263,
+          "line": 267,
           "provenance": "emitter",
           "titleLiteral": "Struktura metodološkog profila"
         }
@@ -1249,7 +1274,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 80,
+          "line": 84,
           "provenance": "emitter",
           "titleLiteral": "Tipografija korica i naslovnice"
         }
@@ -1268,7 +1293,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 288,
+          "line": 293,
           "provenance": "emitter",
           "titleLiteral": "Uporaba Word stilova naslova"
         }
@@ -1297,13 +1322,13 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 321,
+          "line": 326,
           "provenance": "emitter",
           "titleLiteral": "Tehničko-tipografska dosljednost"
         },
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 325,
+          "line": 330,
           "provenance": "emitter",
           "titleLiteral": "Tehničko-tipografska dosljednost"
         }
@@ -1312,22 +1337,6 @@
     }
   ],
   "issues": [
-    {
-      "title": "Citatnice koriste nedosljednu interpunkciju",
-      "category": "citations",
-      "severities": [
-        "warning"
-      ],
-      "observedAtRuntime": false,
-      "sources": [
-        {
-          "file": "src/analysis/analyze-docx.ts",
-          "line": 301,
-          "provenance": "emitter",
-          "titleLiteral": "Citatnice koriste nedosljednu interpunkciju"
-        }
-      ]
-    },
     {
       "title": "Četiri Ibid. bilješke nemaju jasnu prethodnu bilješku",
       "category": "citations",
@@ -1338,9 +1347,25 @@
       "sources": [
         {
           "file": "src/ui/app.ts",
-          "line": 1044,
+          "line": 1041,
           "provenance": "demo",
           "titleLiteral": "Četiri Ibid. bilješke nemaju jasnu prethodnu bilješku"
+        }
+      ]
+    },
+    {
+      "title": "Citatnice koriste nedosljednu interpunkciju",
+      "category": "citations",
+      "severities": [
+        "warning"
+      ],
+      "observedAtRuntime": false,
+      "sources": [
+        {
+          "file": "src/analysis/analyze-docx.ts",
+          "line": 306,
+          "provenance": "emitter",
+          "titleLiteral": "Citatnice koriste nedosljednu interpunkciju"
         }
       ]
     },
@@ -1354,7 +1379,7 @@
       "sources": [
         {
           "file": "src/ui/app.ts",
-          "line": 1044,
+          "line": 1041,
           "provenance": "demo",
           "titleLiteral": "Dva propisa navedena su bez broja Narodnih novina"
         }
@@ -1402,7 +1427,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 303,
+          "line": 308,
           "provenance": "emitter",
           "titleLiteral": "Isti autor i godina možda nisu razlučeni slovima"
         }
@@ -1418,7 +1443,7 @@
       "sources": [
         {
           "file": "src/ui/app.ts",
-          "line": 1048,
+          "line": 1045,
           "provenance": "demo",
           "titleLiteral": "Jedna citatnica nije pronađena u literaturi"
         }
@@ -1466,7 +1491,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 304,
+          "line": 309,
           "provenance": "emitter",
           "titleLiteral": "Moguće premalo izvora prema verificiranom profilu"
         }
@@ -1482,7 +1507,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 300,
+          "line": 305,
           "provenance": "emitter",
           "titleLiteral": "Mogući izravni citati bez broja stranice"
         }
@@ -1498,7 +1523,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 295,
+          "line": 300,
           "provenance": "emitter",
           "titleLiteral": "Mogući nepotpuni izvori u literaturi"
         }
@@ -1546,7 +1571,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 305,
+          "line": 310,
           "provenance": "emitter",
           "titleLiteral": "Mrežni izvori bez datuma pristupa"
         }
@@ -1578,7 +1603,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 290,
+          "line": 295,
           "provenance": "emitter",
           "titleLiteral": "Neke citatnice nisu pronađene u literaturi"
         }
@@ -1594,7 +1619,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 290,
+          "line": 295,
           "provenance": "emitter",
           "titleLiteral": "Neki izvori iz literature nisu pronađeni u tekstu"
         }
@@ -1626,7 +1651,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 290,
+          "line": 295,
           "provenance": "emitter",
           "titleLiteral": "Nisu prepoznate autor-godina citatnice"
         }
@@ -1651,7 +1676,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 294,
+          "line": 299,
           "provenance": "emitter",
           "titleLiteral": "Odabrani citatni stil nije u potpunosti automatiziran"
         }
@@ -1667,7 +1692,7 @@
       "sources": [
         {
           "file": "src/ui/app.ts",
-          "line": 1038,
+          "line": 1035,
           "provenance": "demo",
           "titleLiteral": "Pet citatnica nije pronađeno u literaturi"
         }
@@ -1683,7 +1708,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 302,
+          "line": 307,
           "provenance": "emitter",
           "titleLiteral": "Popis literature možda nije abecedno poredan"
         }
@@ -1713,7 +1738,7 @@
       "sources": [
         {
           "file": "src/ui/app.ts",
-          "line": 1044,
+          "line": 1041,
           "provenance": "demo",
           "titleLiteral": "Tri izvora iz fusnota nisu u popisu literature"
         }
@@ -1729,7 +1754,7 @@
       "sources": [
         {
           "file": "src/ui/app.ts",
-          "line": 1038,
+          "line": 1035,
           "provenance": "demo",
           "titleLiteral": "Tri mrežna izvora nemaju datum pristupa"
         }
@@ -1745,7 +1770,7 @@
       "sources": [
         {
           "file": "src/ui/app.ts",
-          "line": 1048,
+          "line": 1045,
           "provenance": "demo",
           "titleLiteral": "Dvije gole poveznice"
         }
@@ -1761,7 +1786,7 @@
       "sources": [
         {
           "file": "src/ui/app.ts",
-          "line": 1038,
+          "line": 1035,
           "provenance": "demo",
           "titleLiteral": "Dvije tablice nemaju prepoznat naslov"
         }
@@ -1777,7 +1802,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 308,
+          "line": 313,
           "provenance": "emitter",
           "titleLiteral": "Mogu nedostajati izvori uz grafičke elemente"
         }
@@ -1793,7 +1818,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 309,
+          "line": 314,
           "provenance": "emitter",
           "titleLiteral": "Mogu nedostajati popisi ilustracija"
         }
@@ -1809,7 +1834,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 310,
+          "line": 315,
           "provenance": "emitter",
           "titleLiteral": "Moguće neispravno zapisane poveznice"
         }
@@ -1825,7 +1850,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 306,
+          "line": 311,
           "provenance": "emitter",
           "titleLiteral": "Neke tablice nemaju prepoznat naslov"
         }
@@ -1841,7 +1866,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 307,
+          "line": 312,
           "provenance": "emitter",
           "titleLiteral": "Neki grafički elementi nemaju prepoznat naslov"
         }
@@ -1857,7 +1882,7 @@
       "sources": [
         {
           "file": "src/ui/app.ts",
-          "line": 1044,
+          "line": 1041,
           "provenance": "demo",
           "titleLiteral": "Povećan udio praznih odlomaka"
         }
@@ -1873,7 +1898,7 @@
       "sources": [
         {
           "file": "src/ui/app.ts",
-          "line": 1038,
+          "line": 1035,
           "provenance": "demo",
           "titleLiteral": "Desna margina odstupa od profila"
         }
@@ -1898,7 +1923,7 @@
       "sources": [
         {
           "file": "src/ui/app.ts",
-          "line": 1048,
+          "line": 1045,
           "provenance": "demo",
           "titleLiteral": "Font nije ujednačen kroz dokument"
         }
@@ -1924,6 +1949,15 @@
     },
     {
       "title": "Fusnote odstupaju od pravnog profila",
+      "category": "formatting",
+      "severities": [
+        "warning"
+      ],
+      "observedAtRuntime": true,
+      "sources": []
+    },
+    {
+      "title": "Fusnote odstupaju od profila",
       "category": "formatting",
       "severities": [
         "warning"
@@ -1977,7 +2011,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 276,
+          "line": 280,
           "provenance": "emitter",
           "titleLiteral": "Broj riječi je izvan raspona odabranog profila (uz ±10% toleranciju)"
         }
@@ -1993,7 +2027,7 @@
       "sources": [
         {
           "file": "src/ui/app.ts",
-          "line": 1026,
+          "line": 1023,
           "provenance": "demo",
           "titleLiteral": "Dokument ne izgleda kao završni ili diplomski rad"
         }
@@ -2009,7 +2043,7 @@
       "sources": [
         {
           "file": "src/ui/app.ts",
-          "line": 1048,
+          "line": 1045,
           "provenance": "demo",
           "titleLiteral": "Dokument nema automatske brojeve stranica"
         }
@@ -2025,7 +2059,7 @@
       "sources": [
         {
           "file": "src/ui/app.ts",
-          "line": 1038,
+          "line": 1035,
           "provenance": "demo",
           "titleLiteral": "Dva naslova možda su ručno oblikovana"
         }
@@ -2041,7 +2075,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 80,
+          "line": 84,
           "provenance": "emitter",
           "titleLiteral": "Elementi naslovnice nisu centrirani"
         }
@@ -2111,7 +2145,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 80,
+          "line": 84,
           "provenance": "emitter",
           "titleLiteral": "Korice ili naslovnica odstupaju od predloška"
         }
@@ -2127,7 +2161,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 263,
+          "line": 267,
           "provenance": "emitter",
           "titleLiteral": "Metodološku varijantu nije moguće pouzdano prepoznati"
         }
@@ -2166,6 +2200,22 @@
       ]
     },
     {
+      "title": "Naslovi sadrže samo skriveni tekst",
+      "category": "structure",
+      "severities": [
+        "warning"
+      ],
+      "observedAtRuntime": false,
+      "sources": [
+        {
+          "file": "src/audits/structure.ts",
+          "line": 23,
+          "provenance": "emitter",
+          "titleLiteral": "Naslovi sadrže samo skriveni tekst"
+        }
+      ]
+    },
+    {
       "title": "Naslovna stranica možda nije potpuna",
       "category": "structure",
       "severities": [
@@ -2175,7 +2225,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 282,
+          "line": 286,
           "provenance": "emitter",
           "titleLiteral": "Naslovna stranica možda nije potpuna"
         }
@@ -2191,7 +2241,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 263,
+          "line": 267,
           "provenance": "emitter",
           "titleLiteral": "Nedostaju dijelovi odabranog metodološkog profila"
         }
@@ -2207,7 +2257,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 262,
+          "line": 266,
           "provenance": "emitter",
           "titleLiteral": "Nedostaju mogući obvezni dijelovi verificiranog profila"
         }
@@ -2223,7 +2273,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 78,
+          "line": 82,
           "provenance": "emitter",
           "titleLiteral": "Neke stavke sadržaja nemaju broj stranice"
         }
@@ -2239,7 +2289,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 288,
+          "line": 293,
           "provenance": "emitter",
           "titleLiteral": "Neki naslovi možda nisu označeni Word stilom"
         }
@@ -2255,7 +2305,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 263,
+          "line": 267,
           "provenance": "emitter",
           "titleLiteral": "Nije prepoznat osvrt na etičke aspekte"
         }
@@ -2280,7 +2330,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 261,
+          "line": 265,
           "provenance": "emitter",
           "titleLiteral": "Nisu prepoznati svi osnovni dijelovi rada"
         }
@@ -2321,7 +2371,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 263,
+          "line": 267,
           "provenance": "emitter",
           "titleLiteral": "Odabrana metodološka varijanta možda ne odgovara dokumentu"
         }
@@ -2337,7 +2387,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 277,
+          "line": 281,
           "provenance": "emitter",
           "titleLiteral": "Omjer Uvoda ili Zaključka odstupa od FPZG smjernice"
         }
@@ -2351,7 +2401,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 266,
+          "line": 270,
           "provenance": "emitter",
           "titleLiteral": "Opseg je izvan katedarskog raspona"
         }
@@ -2367,7 +2417,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 232,
+          "line": 236,
           "provenance": "emitter",
           "titleLiteral": "Profil ograničeno terenski testiran"
         }
@@ -2383,7 +2433,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 269,
+          "line": 273,
           "provenance": "emitter",
           "titleLiteral": "Provjeri ključne riječi u samom radu"
         }
@@ -2399,7 +2449,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 260,
+          "line": 264,
           "provenance": "emitter",
           "titleLiteral": "Provjeri rimsku i arapsku numeraciju"
         }
@@ -2415,7 +2465,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 268,
+          "line": 272,
           "provenance": "emitter",
           "titleLiteral": "Provjeri sažetke u samom radu"
         }
@@ -2431,7 +2481,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 267,
+          "line": 271,
           "provenance": "emitter",
           "titleLiteral": "Rad ima više glavnih poglavlja od katedarske preporuke"
         }
@@ -2447,7 +2497,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 282,
+          "line": 286,
           "provenance": "emitter",
           "titleLiteral": "Redoslijed naslovne stranice nije očekivan"
         }
@@ -2463,7 +2513,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 287,
+          "line": 291,
           "provenance": "emitter",
           "titleLiteral": "Ručna završna provjera verificiranog profila"
         }
@@ -2479,7 +2529,7 @@
       "sources": [
         {
           "file": "src/ui/app.ts",
-          "line": 1048,
+          "line": 1045,
           "provenance": "demo",
           "titleLiteral": "Sadržaj (tablica sadržaja) nije pronađen"
         }
@@ -2495,7 +2545,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 78,
+          "line": 82,
           "provenance": "emitter",
           "titleLiteral": "Sadržaj možda nije ažuriran"
         }
@@ -2511,7 +2561,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 78,
+          "line": 82,
           "provenance": "emitter",
           "titleLiteral": "Sadržaj nije oblikovan kao glavni tekst"
         }
@@ -2536,7 +2586,7 @@
       "sources": [
         {
           "file": "src/ui/app.ts",
-          "line": 1044,
+          "line": 1041,
           "provenance": "demo",
           "titleLiteral": "Tri naslova možda su ručno oblikovana"
         }
@@ -2552,7 +2602,7 @@
       "sources": [
         {
           "file": "src/ui/app.ts",
-          "line": 1038,
+          "line": 1035,
           "provenance": "demo",
           "titleLiteral": "Tri naslova preskaču razinu hijerarhije"
         }
@@ -2568,13 +2618,13 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 321,
+          "line": 326,
           "provenance": "emitter",
           "titleLiteral": "Pronađene su tehničko-tipografske nedosljednosti"
         },
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 325,
+          "line": 330,
           "provenance": "emitter",
           "titleLiteral": "Pronađene su tehničko-tipografske nedosljednosti"
         }
@@ -2622,6 +2672,7 @@
     "font",
     "font-size",
     "line-spacing",
+    "lines-per-page",
     "margins",
     "citation-style",
     "required-sections",
@@ -3157,7 +3208,7 @@
         "spacing": 1,
         "margins": 1,
         "paper": 1,
-        "justify": 0,
+        "justify": 1,
         "toc": 1,
         "pagenums": 1,
         "sections": 0,
@@ -3300,7 +3351,7 @@
         "justify": 0,
         "toc": 0,
         "pagenums": 0,
-        "sections": 0,
+        "sections": 1,
         "words": 0,
         "struktura": 1,
         "fusnote": 0
@@ -3320,7 +3371,7 @@
         "justify": 0,
         "toc": 0,
         "pagenums": 0,
-        "sections": 0,
+        "sections": 1,
         "words": 0,
         "struktura": 1,
         "fusnote": 0
@@ -3437,7 +3488,7 @@
         "spacing": 1,
         "margins": 1,
         "paper": 1,
-        "justify": 0,
+        "justify": 1,
         "toc": 1,
         "pagenums": 1,
         "sections": 0,
@@ -3457,7 +3508,7 @@
         "spacing": 1,
         "margins": 1,
         "paper": 0,
-        "justify": 0,
+        "justify": 1,
         "toc": 1,
         "pagenums": 1,
         "sections": 0,
@@ -6252,14 +6303,14 @@
       "status": "partial",
       "workType": "graduate",
       "dims": {
-        "font": 0,
-        "size": 0,
-        "spacing": 0,
-        "margins": 0,
-        "paper": 0,
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
         "justify": 0,
         "toc": 0,
-        "pagenums": 0,
+        "pagenums": 1,
         "sections": 0,
         "words": 0,
         "struktura": 1,
@@ -6412,12 +6463,12 @@
       "status": "partial",
       "workType": "final",
       "dims": {
-        "font": 0,
-        "size": 0,
-        "spacing": 0,
-        "margins": 0,
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
         "paper": 0,
-        "justify": 0,
+        "justify": 1,
         "toc": 0,
         "pagenums": 0,
         "sections": 0,
@@ -6432,12 +6483,12 @@
       "status": "partial",
       "workType": "graduate",
       "dims": {
-        "font": 0,
-        "size": 0,
-        "spacing": 0,
-        "margins": 0,
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
         "paper": 0,
-        "justify": 0,
+        "justify": 1,
         "toc": 0,
         "pagenums": 0,
         "sections": 0,
@@ -7399,7 +7450,7 @@
         "paper": 1,
         "justify": 1,
         "toc": 0,
-        "pagenums": 0,
+        "pagenums": 1,
         "sections": 0,
         "words": 0,
         "struktura": 1,
@@ -8318,8 +8369,8 @@
         "margins": 0,
         "paper": 0,
         "justify": 0,
-        "toc": 0,
-        "pagenums": 0,
+        "toc": 1,
+        "pagenums": 1,
         "sections": 0,
         "words": 0,
         "struktura": 1,
@@ -8759,7 +8810,7 @@
         "paper": 1,
         "justify": 1,
         "toc": 0,
-        "pagenums": 0,
+        "pagenums": 1,
         "sections": 0,
         "words": 0,
         "struktura": 1,
@@ -8779,7 +8830,7 @@
         "paper": 1,
         "justify": 1,
         "toc": 0,
-        "pagenums": 0,
+        "pagenums": 1,
         "sections": 0,
         "words": 0,
         "struktura": 1,
@@ -8800,7 +8851,7 @@
         "justify": 0,
         "toc": 0,
         "pagenums": 0,
-        "sections": 0,
+        "sections": 1,
         "words": 0,
         "struktura": 1,
         "fusnote": 0
@@ -8820,7 +8871,7 @@
         "justify": 0,
         "toc": 0,
         "pagenums": 0,
-        "sections": 0,
+        "sections": 1,
         "words": 0,
         "struktura": 1,
         "fusnote": 0
@@ -9112,14 +9163,14 @@
       "status": "partial",
       "workType": "graduate",
       "dims": {
-        "font": 0,
-        "size": 0,
-        "spacing": 0,
-        "margins": 0,
-        "paper": 0,
-        "justify": 0,
-        "toc": 0,
-        "pagenums": 0,
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 1,
+        "toc": 1,
+        "pagenums": 1,
         "sections": 0,
         "words": 0,
         "struktura": 1,
@@ -10713,12 +10764,12 @@
       "workType": "seminar",
       "dims": {
         "font": 0,
-        "size": 0,
-        "spacing": 0,
-        "margins": 0,
-        "paper": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
         "justify": 0,
-        "toc": 0,
+        "toc": 1,
         "pagenums": 0,
         "sections": 0,
         "words": 0,
@@ -10812,15 +10863,15 @@
       "status": "partial",
       "workType": "graduate",
       "dims": {
-        "font": 0,
-        "size": 0,
-        "spacing": 0,
-        "margins": 0,
-        "paper": 0,
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
         "justify": 0,
         "toc": 0,
-        "pagenums": 0,
-        "sections": 0,
+        "pagenums": 1,
+        "sections": 1,
         "words": 0,
         "struktura": 1,
         "fusnote": 0
@@ -10833,13 +10884,13 @@
       "workType": "doctoral",
       "dims": {
         "font": 0,
-        "size": 0,
-        "spacing": 0,
-        "margins": 0,
-        "paper": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
         "justify": 0,
         "toc": 0,
-        "pagenums": 0,
+        "pagenums": 1,
         "sections": 0,
         "words": 0,
         "struktura": 1,
@@ -10852,15 +10903,15 @@
       "status": "partial",
       "workType": "final",
       "dims": {
-        "font": 0,
-        "size": 0,
-        "spacing": 0,
-        "margins": 0,
-        "paper": 0,
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
         "justify": 0,
         "toc": 0,
-        "pagenums": 0,
-        "sections": 0,
+        "pagenums": 1,
+        "sections": 1,
         "words": 0,
         "struktura": 1,
         "fusnote": 0
@@ -10892,14 +10943,14 @@
       "status": "partial",
       "workType": "graduate",
       "dims": {
-        "font": 0,
-        "size": 0,
+        "font": 1,
+        "size": 1,
         "spacing": 0,
-        "margins": 0,
-        "paper": 0,
-        "justify": 0,
+        "margins": 1,
+        "paper": 1,
+        "justify": 1,
         "toc": 0,
-        "pagenums": 0,
+        "pagenums": 1,
         "sections": 0,
         "words": 0,
         "struktura": 1,
@@ -10912,14 +10963,14 @@
       "status": "partial",
       "workType": "final",
       "dims": {
-        "font": 0,
-        "size": 0,
+        "font": 1,
+        "size": 1,
         "spacing": 0,
-        "margins": 0,
-        "paper": 0,
-        "justify": 0,
+        "margins": 1,
+        "paper": 1,
+        "justify": 1,
         "toc": 0,
-        "pagenums": 0,
+        "pagenums": 1,
         "sections": 0,
         "words": 0,
         "struktura": 1,
@@ -10932,14 +10983,14 @@
       "status": "partial",
       "workType": "specialist",
       "dims": {
-        "font": 0,
-        "size": 0,
-        "spacing": 0,
-        "margins": 0,
-        "paper": 0,
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
         "justify": 0,
-        "toc": 0,
-        "pagenums": 0,
+        "toc": 1,
+        "pagenums": 1,
         "sections": 0,
         "words": 0,
         "struktura": 1,
@@ -10992,15 +11043,15 @@
       "status": "partial",
       "workType": "final",
       "dims": {
-        "font": 0,
-        "size": 0,
-        "spacing": 0,
-        "margins": 0,
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
         "paper": 0,
         "justify": 0,
         "toc": 0,
         "pagenums": 0,
-        "sections": 0,
+        "sections": 1,
         "words": 0,
         "struktura": 1,
         "fusnote": 0
@@ -11012,14 +11063,14 @@
       "status": "partial",
       "workType": "doctoral",
       "dims": {
-        "font": 0,
-        "size": 0,
-        "spacing": 0,
-        "margins": 0,
-        "paper": 0,
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
         "justify": 0,
         "toc": 0,
-        "pagenums": 0,
+        "pagenums": 1,
         "sections": 0,
         "words": 0,
         "struktura": 1,
@@ -11032,14 +11083,14 @@
       "status": "partial",
       "workType": "doctoral",
       "dims": {
-        "font": 0,
-        "size": 0,
-        "spacing": 0,
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
         "margins": 0,
-        "paper": 0,
+        "paper": 1,
         "justify": 0,
         "toc": 0,
-        "pagenums": 0,
+        "pagenums": 1,
         "sections": 0,
         "words": 0,
         "struktura": 1,
@@ -11056,10 +11107,10 @@
         "size": 0,
         "spacing": 0,
         "margins": 0,
-        "paper": 0,
+        "paper": 1,
         "justify": 0,
         "toc": 0,
-        "pagenums": 0,
+        "pagenums": 1,
         "sections": 0,
         "words": 0,
         "struktura": 1,
@@ -11120,6 +11171,1546 @@
         "justify": 0,
         "toc": 0,
         "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "algebra-bernays-seminarski",
+      "unitId": "algebra",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "alu-konzerviranje-seminarski",
+      "unitId": "alu",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "arca-ikmp-seminarski",
+      "unitId": "arca",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 1,
+        "toc": 1,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "efos-seminarski",
+      "unitId": "efos",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "efst-seminarski",
+      "unitId": "efst",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "fer-seminarski",
+      "unitId": "fer",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 1,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "fetpu-seminarski",
+      "unitId": "fetpu",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 1,
+        "toc": 1,
+        "pagenums": 1,
+        "sections": 1,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ffos-informatologija-seminarski",
+      "unitId": "ffos",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 1,
+        "toc": 1,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ffri-germanistika-seminarski",
+      "unitId": "ffri",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ffri-pedagogija-seminarski",
+      "unitId": "ffri",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ffzg-skandinavistika-seminarski",
+      "unitId": "ffzg",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ffzg-arheologija-seminarski",
+      "unitId": "ffzg",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 1,
+        "pagenums": 0,
+        "sections": 1,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ffzg-etnologija-seminarski",
+      "unitId": "ffzg",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "fhs-povijest-seminarski",
+      "unitId": "fhs",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "foozpu-seminarski",
+      "unitId": "foozpu",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 1,
+        "toc": 1,
+        "pagenums": 1,
+        "sections": 1,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "fsb-polimeri-seminarski",
+      "unitId": "fsb",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ftrr-seminarski",
+      "unitId": "ftrr",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 0,
+        "toc": 1,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "libertas-seminarski",
+      "unitId": "libertas",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "logri-seminarski",
+      "unitId": "logri",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 1,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pfri-seminarski",
+      "unitId": "pfri",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pmf-geologija-seminarski",
+      "unitId": "pmf",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pravos-radno-pravo-seminarski",
+      "unitId": "pravos",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "rrif-seminarski",
+      "unitId": "rrif",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 1,
+        "toc": 1,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "rrif-specijalisticki-seminarski",
+      "unitId": "rrif",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 1,
+        "toc": 1,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "uaos-kmm-seminarski",
+      "unitId": "uaos",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ufri-katedra-druzstvenih-seminarski",
+      "unitId": "ufri",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 1,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "vevu-fizioterapija-seminarski",
+      "unitId": "vevu",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "vnt-seminarski",
+      "unitId": "vnt",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "vub-sestrinstvo-seminarski",
+      "unitId": "vub",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 1,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 1,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "vub-sestrinstvo-diplomski-seminarski",
+      "unitId": "vub",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 1,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 1,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "vuka-lovstvo-seminarski",
+      "unitId": "vuka",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "vuv-seminarski",
+      "unitId": "vuv",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "unizd-francuski-seminarski",
+      "unitId": "unizd",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "cps-ekoinzenjerstvo-specijalisticki",
+      "unitId": "cps",
+      "status": "partial",
+      "workType": "specialist",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 1,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "efst-specijalisticki",
+      "unitId": "efst",
+      "status": "partial",
+      "workType": "specialist",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "foozos-vuoou-specijalisticki",
+      "unitId": "foozos",
+      "status": "partial",
+      "workType": "specialist",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 1,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "fsb-specijalisticki",
+      "unitId": "fsb",
+      "status": "partial",
+      "workType": "specialist",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 1,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "grad-specijalisticki",
+      "unitId": "grad",
+      "status": "partial",
+      "workType": "specialist",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "hks-medicinski-specijalisticki",
+      "unitId": "hks",
+      "status": "partial",
+      "workType": "specialist",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "medri-promocija-zdravlja-specijalisticki",
+      "unitId": "medri",
+      "status": "partial",
+      "workType": "specialist",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "medri-menadzment-zdravstvo-specijalisticki",
+      "unitId": "medri",
+      "status": "partial",
+      "workType": "specialist",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "medri-psihijatrija-specijalisticki",
+      "unitId": "medri",
+      "status": "partial",
+      "workType": "specialist",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "oss-specijalisticki",
+      "unitId": "oss",
+      "status": "partial",
+      "workType": "specialist",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 1,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "uaos-odnosi-s-javnoscu-specijalisticki",
+      "unitId": "uaos",
+      "status": "partial",
+      "workType": "specialist",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "vuka-poslovni-specijalisticki",
+      "unitId": "vuka",
+      "status": "partial",
+      "workType": "specialist",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 1,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ebus-zavrsni",
+      "unitId": "ebus",
+      "status": "research",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ebus-diplomski",
+      "unitId": "ebus",
+      "status": "research",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "vkjs-seminarski",
+      "unitId": "vkjs",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "biotech-doktorski",
+      "unitId": "biotech",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "efri-doktorski",
+      "unitId": "efri",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "fazos-doktorski",
+      "unitId": "fazos",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 1,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ferit-doktorski",
+      "unitId": "ferit",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 0,
+        "toc": 1,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ffos-jezikoslovlje-doktorski",
+      "unitId": "ffos",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ffos-knjizevnost-doktorski",
+      "unitId": "ffos",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ffos-pedagogija-doktorski",
+      "unitId": "ffos",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ffri-doktorski",
+      "unitId": "ffri",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ffzg-doktorski",
+      "unitId": "ffzg",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "fgag-doktorski",
+      "unitId": "fgag",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "fizri-doktorski",
+      "unitId": "fizri",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "fmtu-doktorski",
+      "unitId": "fmtu",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "foozos-doktorski",
+      "unitId": "foozos",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 0,
+        "toc": 1,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "fpz-doktorski",
+      "unitId": "fpz",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "gradri-doktorski",
+      "unitId": "gradri",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "inf-doktorski",
+      "unitId": "inf",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "kbfst-doktorski",
+      "unitId": "kbfst",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 1,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "kifst-doktorski",
+      "unitId": "kifst",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ktfst-doktorski",
+      "unitId": "ktfst",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 1,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "mvi-seminarski",
+      "unitId": "mvi",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 1,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pfri-doktorski",
+      "unitId": "pfri",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pmf-doktorski",
+      "unitId": "pmf",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pravos-doktorski",
+      "unitId": "pravos",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pravri-doktorski",
+      "unitId": "pravri",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "rgnf-doktorski",
+      "unitId": "rgnf",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "riteh-doktorski",
+      "unitId": "riteh",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "sumfak-doktorski",
+      "unitId": "sumfak",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "unidu-fepr-seminarski",
+      "unitId": "unidu",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 1,
+        "pagenums": 1,
+        "sections": 1,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "unin-doktorski",
+      "unitId": "unin",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 0,
+        "toc": 1,
+        "pagenums": 1,
         "sections": 0,
         "words": 0,
         "struktura": 1,

@@ -17,15 +17,16 @@
       "sourceId": "ffos-psihologija-zavrsni-2014",
       "sourcePage": "cijeli dokument",
       "quote": "Velicina je stranice A4. Rubnice trebaju biti sljedece velicine: lijeva 25mm, desna 20mm, gornja i donja po 25mm. Rad treba pisati fontom Times New Roman, velicine 12pt uz prored 1,5.",
-      "status": "verified",
-      "scored": true,
+      "status": "retired",
+      "scored": false,
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": "Daniel Risavi",
       "lastVerified": "2026-07-28",
       "confirmedVia": "ai-1pass-batch",
       "verifiedHash": "58baf673687f9a6b99bb83b2de4a045789c2e33cd5dee1ff847ddf8e9dd105f7",
-      "autoFixable": true,
-      "fixerId": "font-fixer"
+      "autoFixable": false,
+      "fixerId": "font-fixer",
+      "note": "POVUCENO 2026-12-09 (odluka vlasnika 1 i 4): zamijenjeno Pravilnikom FFOS-a, procisceni tekst srpanj 2025. (ffos-pravilnik-radovi-2025), novijim izvorom jednakog ili viseg autoriteta; nova vrijednost je u unosu s nastavkom -pravilnik-2025."
     },
     {
       "ruleId": "ffos-psihologija-zavrsni--font-size",
@@ -129,6 +130,34 @@
       "verifiedHash": "58baf673687f9a6b99bb83b2de4a045789c2e33cd5dee1ff847ddf8e9dd105f7",
       "autoFixable": true,
       "fixerId": "paper-size-fixer"
+    },
+    {
+      "ruleId": "ffos-psihologija-zavrsni--font-pravilnik-2025",
+      "modality": "obligation",
+      "scope": "body",
+      "modalitySource": "human",
+      "checkId": "font",
+      "value": [
+        "Times New Roman",
+        "Calibri",
+        "Arial"
+      ],
+      "category": "format",
+      "label": "Vrsta slova",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffos-pravilnik-radovi-2025",
+      "sourcePage": "PDF str. 10, Prilog 1, II. Izgled završnog rada",
+      "quote": "Rad treba pisati fontom Times New Roman, ili fontom Calibri, ili fontom Arial veličine 12 točaka uz prored 1,5.",
+      "status": "verified",
+      "scored": true,
+      "autoFixable": true,
+      "fixerId": "font-fixer",
+      "verifiedHash": "eeb985fe742f0ffff2e2e9a3421515737c09f79a63bcccf31206b097a56b327a",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": null,
+      "note": "Nalog vlasnika u sesiji 2026-12-09 (odluka 4): \"Boduj i FFOS po novom pravilniku\"; odluka 1: vrijedi najnoviji izvor jednakog ili viseg autoriteta. Pravilnik je fakultetski akt i vrijedi za sve zavrsne i diplomske radove FFOS-a; cl. 8(1): \"Završni i diplomski rad potrebno je pisati prema uputama na kraju ovoga Pravilnika i prema uputama mentora.\" Vrijednost je popis sva tri dopustena fonta (izvor: \"Times New Roman, ili fontom Calibri, ili fontom Arial\"). OCR prijepis snimke pripremio je i vizualno provjerio agent po nalogu vlasnika od 2026-12-09 (odluka 4): svaka citirana recenica usporedjena je s renderom stranice PDF-a.  Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba, \"ti si dovoljan\"). Citat je doslovan podniz jednog odlomka OCR prijepisa (ocrTranscript u registru); vlasnik potvrdjuje pri spajanju."
     }
   ]
 }

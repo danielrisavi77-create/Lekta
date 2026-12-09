@@ -22,7 +22,7 @@ pregledava. Tamna radna ploha ("radna lampa") je zadano stanje; svjetla tema ("d
 svjetlo") je alternativa koju korisnik uključi ručno. Sadržaj uvijek živi na "papiru"
 (svijetla ploha u OBJE teme), stol je okvir oko njega.
 
-Dva glasa i jedan gost, strogo po funkciji (odluka 2026-09-19, zamjenjuje prijašnja četiri:
+Dva glasa i jedan gost, strogo po funkciji (odluka vlasnika 2026-09-26, zamjenjuje prijašnja četiri:
 Newsreader, Inter Tight, IBM Plex Mono, Source Serif; vidi handoff Z7, opcija a):
 
 - **Instrument Serif** (display serif, samo 400 + kurziv) GOVORI: naslovi, presuda, dugi
@@ -76,7 +76,7 @@ biti vidljivo i u dizajnu komponenti:
 
 Korisnik može prilagoditi PRIKAZ, ne RASPORED. Panel "Prilagodi prikaz" (kartica
 `state-display-settings.html`) nudi: osvjetljenje (lampa / dan / kao sustav), pismo za čitanje
-(Newsreader, sistemski serif, sistemski sans, pismo za disleksiju), veličinu teksta (3 koraka),
+(Instrument Serif kao zadano, sistemski serif, sistemski sans, pismo za disleksiju), veličinu teksta (3 koraka),
 gustoću (3 koraka), pojačan kontrast i manje pokreta. Sprema se u pregledniku (`localStorage`),
 nikad u dokument. Ne postoji pomicanje elemenata ni slobodan izbor boja: crvena ostaje jedini
 akcent u svakoj kombinaciji, a raspored je isti za sve korisnike da novi korisnik odmah zna što
@@ -107,9 +107,11 @@ preko teksta. Bilješke na faksimilu stoje u žlijebu izvan stranice i pokazuju 
 
 ## Struktura ovog paketa
 
-- `tokens.json` — primitivni → semantički → komponentni tokeni, s vrijednostima doslovno
+- `tokens.json`: primitivni → semantički → komponentni tokeni, s vrijednostima doslovno
   prepisanim iz `src/shared/design-system.css` (dark + light tema) i `result-visuals.css`.
-  Sadrži i popis pretpostavljenih/nepotvrđenih vrijednosti na kraju datoteke.
+  Sadrži i popis pretpostavljenih/nepotvrđenih vrijednosti na kraju datoteke. Boje, sjene,
+  fontovi, radiusi, krivulje i fokusni prsten se uspoređuju s kodom u
+  `tests/gate-mutations-tokeni.test.ts`, pa razilaženje obara test.
 - 17 samostalnih HTML kartica (svaka s `@dsCard` komentarom kao prvim retkom), grupirane u:
   **Tokeni** (boje, tipografija, razmaci/radiusi), **Osnove** (gumbi, papir, traka
   povjerenja, navigacija, podnožje), **Rezultat** (prsten ocjene, kartica nalaza, grupa
@@ -118,18 +120,17 @@ preko teksta. Bilješke na faksimilu stoje u žlijebu izvan stranice i pokazuju 
 
 ## Izvori (za buduće ažuriranje ovog paketa)
 
-- `src/shared/design-system.css` — primitivni tokeni, obje teme (redci ~20–147).
-- `src/ui/results/result-visuals.css` — `--ck-*` komponentni tokeni, prsten ocjene, kartica
+- `src/shared/design-system.css`: primitivni tokeni. Tamna tema stoji u `:root`; svijetla
+  paleta stoji JEDNOM, pod imenima `--day-*`, a obje svijetle grane (izričito danje svjetlo i
+  "kao sustav" pod `prefers-color-scheme`) samo preusmjeravaju na nju. Nijedan drugi list ne
+  kopira svijetle vrijednosti.
+- `src/ui/results/result-visuals.css`: `--ck-*` komponentni tokeni, prsten ocjene, kartica
   nalaza, sažetak kategorija, presuda, kartica popravka/izgleda ("outlook").
-- `src/routes/shared/route-shell.css` — header/footer/topbar NOVIJIH ruta. **Napomena:**
-  ova datoteka definira vlastitu, odvojenu paletu (`--route-*`) koja se ne poklapa nužno s
-  `design-system.css` (npr. `--route-red` #9d2f29/#e36a60 nasuprot `--red` #C4372E/#E4573D).
-  Ovaj paket koristi `design-system.css` kao izvor istine jer je tako izričito zadano;
-  razilaženje dviju paleta nije riješeno ovim paketom i vrijedi ga naknadno uskladiti u kodu.
-- `src/routes/intake/intake.css` — papir na ulaznom ekranu (`/`), trake povjerenja.
-- `src/shared/page-chrome.css` i `src/shared/page-app.css` — gumbi, navigacija, footer,
-  cjenik (`.price-card`), banner privole (`.consent-banner`), toast.
-- `index.html`, `rad/index.html` — stvarni markup loga, navigacije i podnožja.
+- `src/routes/intake/intake.css`: papir na ulaznom ekranu (`/`), trake povjerenja.
+- `src/shared/page-chrome.css` i `src/shared/page-app.css`: gumbi, navigacija, footer,
+  cjenik (`.price-card`), banner privole (`.consent-banner`), toast. `page-chrome.css` zrcali
+  tamne primitive pod `html:root` istim vrijednostima kao `design-system.css`.
+- `index.html`, `rad/index.html`: stvarni markup loga, navigacije i podnožja.
 
 ## Vrijednosti koje NISU nađene u CSS-u pa su pretpostavljene
 
@@ -142,13 +143,5 @@ Popisano i u `tokens.json` pod `unresolved_or_assumed`, sažeto:
 2. **Tipografska ljestvica veličina** nije jedan token-set nego zbir vrijednosti po
    komponenti (uglavnom `clamp()` i `rem`); ljestvica prikazana u kartici "Tipografija" je
    sastavljena ručno iz stvarno korištenih vrijednosti, ne iz jedne skale u kodu.
-3. **Pravilo "8–10px na gumbima"** je eksplicitna norma iz ovog zadatka, ne opis postojećeg
-   stanja: proizvodni kod ima gumbe s radius 2px (`page-chrome.css` KS override), 8px, 9px
-   (`intake-cta`), 12px (`page-chrome.css` osnovni `.btn`) i 13px, ovisno o datoteci.
-4. **`border-left` na karticama** (kritično/nalaz) je u repozitoriju TRENUTNO prisutan u
-   kodu (`.cockpit-finding`, `.cockpit-hero__copy`, `.outlook__tile`); ovaj paket ga
-   namjerno NE preslikava jer je zadatak izričito tražio da se ta praksa ne ponavlja u
-   novom dizajn-sustavu. Ako se dizajn-sustav ikad koristi za retroaktivno usklađivanje
-   koda, to je poznata razlika koju treba svjesno riješiti, ne previd.
-5. **`--route-*` paleta** u `route-shell.css` nije uključena u `tokens.json` jer se ne
-   poklapa s `design-system.css`; navedena je samo kao napomena za buduće usklađivanje.
+3. **`border-left` na karticama** paket namjerno NE preslikava: kanon kaže nikad border-left
+   akcent. Ako se u kodu nađe, to je razlika koju treba svjesno riješiti, ne previd.

@@ -1,0 +1,58 @@
+{
+  "faculty": "ffos",
+  "institution": "unios",
+  "catalogPrograms": [
+    "Odsjek za informacijske znanosti (Informatologija), seminarski radovi"
+  ],
+  "sources": [],
+  "profiles": [
+    {
+      "id": "ffos-informatologija-seminarski",
+      "unitId": "ffos",
+      "programs": [
+        "Odsjek za informacijske znanosti (Informatologija), seminarski radovi"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "FFOS Informatologija, seminarski rad",
+      "verifiedAt": "2026-12-09",
+      "documentDate": null,
+      "rules": {
+        "font": [
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "justify": true,
+        "recommendedCitation": "apa7",
+        "requireToc": true,
+        "requirePageNumbers": true
+      },
+      "facts": [],
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 6 od 8 pravila. Ostaje draft: citation-style, required-sections (razlog u noti pravila). Opseg: samo Odsjek za informacijske znanosti FFOS, stranica \"Upute za pisanje seminarskih radova\" (isti izvor kao ffos-informatologija-*). Oblikovanje je izricito PREPORUKA (\"preporuca se\"), nema A4 ni margina. Opseg u karticama i broj izvora ovise o godini studija (\"ili prema uputama predmetnog nastavnika\") pa page-count i reference-count nisu zapisani. Citiranje APA 7 u tekstu.",
+      "sources": [
+        {
+          "title": "Upute za pisanje seminarskih radova (Odsjek za informacijske znanosti, FFOS)",
+          "url": "https://www.ffos.unios.hr/odsjek-za-informacijske-znanosti/studenti/upute-za-pisanje-seminarskih-radova/"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za pisanje seminarskih radova (Odsjek za informacijske znanosti, FFOS)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Obvezni dijelovi (Uvod, Zakljucak, Popis literature)",
+        "Sadrzaj",
+        "Numeriranje stranica"
+      ],
+      "advisoryScope": [
+        "Font, velicina slova, prored, poravnanje (preporuka)",
+        "Citiranje APA 7"
+      ]
+    }
+  ]
+}

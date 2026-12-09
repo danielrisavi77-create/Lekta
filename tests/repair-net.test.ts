@@ -178,7 +178,7 @@ describe('agregacija po fixeru: mehanizam se dokazuje nad podmetnutim ulazom', (
 });
 
 /**
- * Ugovor CI posla, po uzoru na `tests/repair-slow-workflow.test.ts`.
+ * Ugovor CI posla, po uzoru na `tests/closed-loop-job.test.ts` (ranije repair-slow-workflow.test.ts).
  *
  * Bez ovoga bi uvjet "svaki put provjeri radi li fixer" ovisio o tome sjeti li se netko pokrenuti
  * mrezu. Posao mora postojati, biti read-only i zvati BAS mrezu; ime naredbe je jedini dio koji

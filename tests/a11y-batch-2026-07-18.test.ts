@@ -8,6 +8,7 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { pageStyles } from './helpers/page-styles';
+import { danjeVrijednosti, razrijesiDanje } from './helpers/theme-palette';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
@@ -72,7 +73,8 @@ const LIGHT = { desk: hexToRgb('#DFD8C6'), paper: hexToRgb('#FDFBF3') };
  * razred kao "gard bez dokaza da grize" iz CLAUDE.md, samo tise, jer nista ne pada.
  */
 function token(ime: string, tema: 'dark' | 'light'): string {
-  const css = read('src/shared/design-system.css');
+  // Svijetle grane su od 2026-11-29 preusmjeravanja na `--day-*`; cita se razrijesena vrijednost.
+  const css = razrijesiDanje(read('src/shared/design-system.css'));
   const granica = css.indexOf('[data-theme="light"]');
   if (granica < 0) throw new Error('design-system.css nema [data-theme="light"] blok');
   const blok = tema === 'dark' ? css.slice(0, granica) : css.slice(granica);
@@ -420,16 +422,24 @@ describe('izjava: #st-hint debounce (AUD a11y #Izjava-hint)', () => {
  * Nalaz zato NIKAD ne ulazi u zbroj koji `free-tools-audit.spec.ts` provjerava, i "nula krsenja" je
  * u svijetloj temi djelomicno vakuumska. Kontrast se ovdje zato RACUNA, a ne trazi od axea.
  *
- * Tokeni se citaju iz `index.html`, jer stol ondje ima vlastiti inline blok (`html:root` za tamnu,
- * `html:root[data-theme="light"]` za svijetlu), odvojen od `design-system.css`.
+ * Tamni tokeni se citaju iz stila koji `/` isporucuje (zrcalo `html:root` u page-chrome.css).
+ * Svijetla paleta od 2026-11-29 zivi samo u `design-system.css` (jednom, pod `--day-*`), pa se
+ * svijetla vrijednost cita ondje; zrcalo je s izvorom izjednaceno gardom gate-mutations-tokeni.
  */
 describe('korektorski stol: odabrano stanje prolazi AA u obje teme', () => {
   const html = pageStyles();
 
+  const dan = danjeVrijednosti(read('src/shared/design-system.css')).vrijednosti;
+
   function inlineToken(ime: string, tema: 'dark' | 'light'): string {
+    if (tema === 'light') {
+      const v = dan.get(ime);
+      expect(v, `token --day-${ime} nije nadjen u design-system.css`).toBeTruthy();
+      return v!;
+    }
     const granica = html.indexOf('html:root[data-theme="light"]');
-    expect(granica, 'isporuceni stil mora imati svijetli blok tokena').toBeGreaterThan(0);
-    const blok = tema === 'dark' ? html.slice(0, granica) : html.slice(granica);
+    expect(granica, 'isporuceni stil mora imati svijetle korekcije komponenti').toBeGreaterThan(0);
+    const blok = html.slice(0, granica);
     const svi = [...blok.matchAll(new RegExp(`--${ime}\s*:\s*([^;]+);`, 'g'))];
     expect(svi.length, `token --${ime} (${tema}) nije nadjen`).toBeGreaterThan(0);
     return svi[svi.length - 1][1].trim();

@@ -6,6 +6,7 @@
 // stanja -> testabilno; app.ts ga samo poziva i mountira rezultat (uz paywall gating).
 
 import type { RepairableItem } from './repair-panel';
+import { fontParams, sizeParams, withAnalysisAccepted } from './repair-accepted-values';
 import type { ElementCaptionFormDefinition, BibliographyFormDefinition, CitationBibliographySyncFormDefinition, LegalFootnoteRepairFormDefinition, FinalDocumentInspectorFormDefinition, TableFigureRescueFormDefinition, SectionSurgeryFormDefinition, CroatianTypographyFormDefinition, ConsistencyFormDefinition, RequiredSectionsFormDefinition, CrossFileSubmissionFormDefinition } from './repair-panel';
 import type { RuleEntry } from '../profiles/profile-schema';
 import type { Issue } from '../scoring/checks';
@@ -23,6 +24,8 @@ import type { BibliographyEnrichmentCandidate } from '../citations/bibliography-
 import { canonicalizeLinkForRepair } from '../analysis/link-doi-structure';
 import { submissionMetadataFingerprint } from '../analysis/cross-file-submission-consistency';
 import { entryTemplateSource } from '../analysis/citation-bibliography-sync';
+import { WHITESPACE_ONLY_CATEGORIES } from '../analysis/typography-structure';
+import { mentorOverrideApplies } from './mentor-override';
 
 /** Minimalni oblik provjere iz analyzeDocx rezultata (result.checks[]). */
 export interface AnalyzedCheck {
@@ -59,11 +62,13 @@ const A_SERIES: Record<string, [number, number]> = {
 export function paramsForCheck(checkId: string, profile: any): Record<string, unknown> | null {
   switch (checkId) {
     case 'margins':
-      return profile?.margins ? { ...profile.margins } : null;
+      // `marginsMinimum` (izvor kaze "NAJMANJE X cm") putuje uz margine, inace bi popravak sire
+      // rubove koje analiza prihvaca spustio na najmanju vrijednost.
+      return profile?.margins ? { ...profile.margins, ...(profile.marginsMinimum === true ? { minimum: true } : {}) } : null;
     case 'font':
-      return profile?.font?.[0] ? { fontName: profile.font[0] } : null;
+      return profile?.font?.[0] ? fontParams(profile.font) : null;
     case 'font-size':
-      return profile?.size?.[0] != null ? { fontSizePt: profile.size[0] } : null;
+      return profile?.size?.[0] != null ? sizeParams(profile.size) : null;
     case 'line-spacing':
       return profile?.spacing != null ? { multiplier: profile.spacing } : null;
     case 'justify':
@@ -94,16 +99,16 @@ function paramsFromValue(checkId: string, value: unknown): Record<string, unknow
     case 'margins':
       return value && typeof value === 'object' ? { ...(value as Record<string, unknown>) } : null;
     case 'font':
-      return Array.isArray(value) && value[0] ? { fontName: value[0] } : null;
+      return Array.isArray(value) && value[0] ? fontParams(value) : null;
     case 'font-size':
-      return Array.isArray(value) && value[0] != null ? { fontSizePt: value[0] } : null;
+      return Array.isArray(value) && value[0] != null ? sizeParams(value) : null;
     case 'line-spacing':
       return typeof value === 'number' ? { multiplier: value } : null;
     case 'footnote-size': {
       // Vrijednost dolazi u DVA oblika: `[10]` na 46 tvrdnji i goli `10` na njih 9. Oba su valjana
       // zapisa iste odredbe, pa se oba prihvacaju umjesto da se jedan tiho ignorira.
       const n = Array.isArray(value) ? value[0] : value;
-      return typeof n === 'number' && n > 0 ? { fontSizePt: n } : null;
+      return typeof n === 'number' && n > 0 ? { ...sizeParams(Array.isArray(value) ? value : [value]), fontSizePt: n } : null;
     }
     case 'justify':
       return value === true ? { val: 'both' } : value === false ? { val: 'left' } : null;
@@ -160,6 +165,27 @@ function isViolated(dimension: string, checks: AnalyzedCheck[]): boolean {
 }
 
 /**
+ * MENTOROVA IZNIMKA (audit placenog popravka, 2026-12-09).
+ *
+ * `composeAnalysisProfile` upisuje mentorove vrijednosti (font, velicina, prored, margine) u slozeni
+ * profil i analiza boduje prema njima; odabir nosi `selection.mentorOverride === true` (src/ui/app.ts).
+ * Graditelj stavki je ipak uzimao `e.value`, dakle vrijednost FAKULTETA, pa bi popravak vratio
+ * dokument na fakultetsku vrijednost koju je mentor izricito zamijenio, i analiza poslije popravka
+ * bi ga proglasila prekrsenim. Margine idu kao tocna vrijednost: fakultetski `marginsMinimum` ne
+ * vrijedi za mentorov propis.
+ */
+function mentorOverrideParams(checkId: string, profile: any): Record<string, unknown> | null {
+  if (!mentorOverrideApplies(checkId, profile)) return null;
+  if (checkId === 'margins') return profile?.margins && typeof profile.margins === 'object' ? { ...profile.margins } : null;
+  return paramsForCheck(checkId, profile);
+}
+
+/** Stavka s mentorovom vrijednoscu nosi oznaku koju server trazi (src/ui/server-repair-request.ts). */
+function withMentorMark(mentor: Record<string, unknown> | null, item: RepairableItem): RepairableItem {
+  return mentor ? { ...item, mentorOverride: true } : item;
+}
+
+/**
  * Za svako pravilo koje je autoFixable + status:'verified' + ima fixerId i checkId,
  * izgradi RepairableItem s params IZ PROFILA i oznakom je li dimenzija prekrsena.
  * Default (Opcija A, besplatni teaser): vraca SAMO prekrsene dimenzije. S
@@ -184,12 +210,14 @@ export function buildRepairableItems(
     const isRecommended = e.recommended === true && e.status === 'advisory';
     const isRequired = e.autoFixable === true && e.status === 'verified';
     if ((!isRecommended && !isRequired) || !e.fixerId || !e.checkId) continue;
+    // Mentorova iznimka ima prednost pred vrijednoscu fakulteta, isto kao u analizi.
+    const mentor = mentorOverrideParams(e.checkId, profile);
     if (isRecommended) {
       // Vrijednost dolazi IZ ZAPISA (pecena projekcija nosi e.value), ne iz `profile`:
       // effectiveRules iz ruleEntries nije zivo wiran u definition.rules (vidi paramsFromValue).
-      const params = paramsFromValue(e.checkId, e.value);
+      const params = mentor ?? withAnalysisAccepted(e.checkId, paramsFromValue(e.checkId, e.value), profile);
       if (!params) continue;
-      out.push({
+      out.push(withMentorMark(mentor, {
         ruleId: e.ruleId,
         fixerId: e.fixerId as RepairableItem['fixerId'],
         label: e.label || CHECK_TITLE[e.checkId] || e.ruleId,
@@ -201,17 +229,17 @@ export function buildRepairableItems(
         authority: 'faculty-recommendation',
         ...provenanceOf(e),
         ...(CHECK_TITLE[e.checkId] ? { matchKeys: [CHECK_TITLE[e.checkId]] } : {}),
-      });
+      }));
       continue;
     }
     // Prvo pokusaj vlastitu (verificiranu) vrijednost pravila - Option A izvor istine; legacy
     // profile.rules mirror je fallback SAMO za checkId-jeve koje paramsFromValue ne pokriva.
     // Prije ovoga bi neodrzan mirror tiho preskocio vec verificirano, autoFixable pravilo.
-    const params = paramsFromValue(e.checkId, e.value) ?? paramsForCheck(e.checkId, profile);
+    const params = mentor ?? withAnalysisAccepted(e.checkId, paramsFromValue(e.checkId, e.value), profile) ?? paramsForCheck(e.checkId, profile);
     if (!params) continue; // ni pravilo ni profil nemaju ciljanu vrijednost -> ne nudi popravak
     const violated = isViolated(e.checkId, checks);
     if (!violated && !opts?.includeNonViolated) continue; // A: samo prekrseno
-    out.push({
+    out.push(withMentorMark(mentor, {
       ruleId: e.ruleId,
       fixerId: e.fixerId as RepairableItem['fixerId'],
       label: e.label || CHECK_TITLE[e.checkId] || e.ruleId,
@@ -221,7 +249,7 @@ export function buildRepairableItems(
       authority: 'faculty-rule',
       ...provenanceOf(e),
       ...(CHECK_TITLE[e.checkId] ? { matchKeys: [CHECK_TITLE[e.checkId]] } : {}),
-    });
+    }));
   }
   return out;
 }
@@ -330,10 +358,17 @@ export function croatianTypographyRepairableItem(result: any): RepairableItem[] 
   const occurrences = Array.isArray(structure?.occurrences) ? structure.occurrences : [];
   if (!occurrences.length) return [];
   const categoryNames: string[] = [...new Set<string>(occurrences.map((x: any) => String(x.category)))];
+  /**
+   * ZADANI ODABIR: samo `high` I samo kategorija koja mijenja iskljucivo razmak (audit placenog
+   * popravka, 2026-12-09). Analiza vec spusta znakovne kategorije na `medium`; ovo je druga brana za
+   * rezultat iz starije verzije workera ili predmemorije, gdje su trotocka, ponovljeni znakovi,
+   * tabulator i prijelom bili `high` i tiho mijenjali znakove kupcu.
+   */
+  const preselected = (occurrence: any) => occurrence.confidence === 'high' && WHITESPACE_ONLY_CATEGORIES.has(String(occurrence.category) as never);
   const form: CroatianTypographyFormDefinition = {
-    categories: categoryNames.map((category) => ({ category, count: occurrences.filter((x: any) => String(x.category) === category).length, selected: occurrences.some((x: any) => String(x.category) === category && x.confidence === 'high') })),
+    categories: categoryNames.map((category) => ({ category, count: occurrences.filter((x: any) => String(x.category) === category).length, selected: occurrences.some((x: any) => String(x.category) === category && preselected(x)) })),
     occurrences: occurrences.map((occurrence: any) => ({
-      id: String(occurrence.id), category: String(occurrence.category), before: String(occurrence.rawText), after: String(occurrence.proposedText), confidence: String(occurrence.confidence), evidence: Array.isArray(occurrence.evidence) ? occurrence.evidence.map(String) : [], selected: occurrence.confidence === 'high',
+      id: String(occurrence.id), category: String(occurrence.category), before: String(occurrence.rawText), after: String(occurrence.proposedText), confidence: String(occurrence.confidence), evidence: Array.isArray(occurrence.evidence) ? occurrence.evidence.map(String) : [], selected: preselected(occurrence),
       operation: { id: String(occurrence.id), category: String(occurrence.category), paragraphIndex: Number(occurrence.paragraphIndex), ...(occurrence.textNodeIndex != null ? { textNodeIndex: Number(occurrence.textNodeIndex) } : {}), nodeKind: occurrence.category === 'text-tabs' ? 'tab' : occurrence.category === 'manual-line-breaks' ? 'line-break' : 'text', ...(occurrence.category !== 'text-tabs' && occurrence.category !== 'manual-line-breaks' ? { start: Number(occurrence.start), end: Number(occurrence.end) } : {}), before: String(occurrence.rawText), replacementText: String(occurrence.proposedText), anchorFingerprint: String(occurrence.anchorFingerprint), confirmed: true },
     })),
     summary: String(structure.summary?.text || `${occurrences.length} tipografskih nalaza`),
@@ -344,7 +379,7 @@ export function croatianTypographyRepairableItem(result: any): RepairableItem[] 
     const selected = new Set(selectedCategories.map((category) => category.category));
     return { version: 1, categories: selectedCategories, operations: current.occurrences.filter((occurrence) => occurrence.selected && selected.has(occurrence.category)).map((occurrence) => occurrence.operation) };
   };
-  return [{ ruleId: 'croatian-typography-universal', fixerId: 'croatian-typography-fixer', label: 'Hrvatski tehničko-tipografski čistač', params: form.buildParams(form), violated: true, requiresConfirmation: true, confirmationText: 'Potvrdi samo odabrane tehničko-tipografske izmjene. Akademski sadržaj i složene Word strukture ostaju nepromijenjeni.', croatianTypographyForm: form, matchKeys: ['Tehničko-tipografska dosljednost'] }];
+  return [{ ruleId: 'croatian-typography-universal', fixerId: 'croatian-typography-fixer', label: 'Hrvatski tehničko-tipografski čistač', params: form.buildParams(form), violated: true, requiresConfirmation: true, confirmationText: 'Po zadanom su odabrani samo razmaci (višestruki razmak, razmak ispred i iza interpunkcije). Izmjene koje mijenjaju znakove (trotočka, ponovljeni znakovi, tabulator i ručni prijelom u razmak, navodnici, crtice, decimalni zarez) primjenjuju se samo ako ih izričito odabereš. Brojevi, kratice, inicijali, domene, sadržaj, naslovnica i kod se ne diraju.', croatianTypographyForm: form, matchKeys: ['Tehničko-tipografska dosljednost'] }];
 }
 
 export function consistencyRepairableItem(result: any): RepairableItem[] {
@@ -700,7 +735,8 @@ export function headingStructureRepairableItem(result: any, profile: any): Repai
     headingCandidates: candidates,
     headingNumberingPlan: numberingPlan,
     headingWarnings: Array.isArray(structure?.warnings) ? structure.warnings : [],
-    requiresConfirmation: assistedNumbering || candidates.some((candidate) => candidate.confidence !== 'high'),
+    // Uklanjanje rucnog broja iz naslova mijenja vidljivi tekst: uvijek trazi potvrdu, i kad je svaki kandidat 'high'.
+    requiresConfirmation: assistedNumbering || targets.some((target) => 'removeManualNumbering' in target && target.removeManualNumbering === true) || candidates.some((candidate) => candidate.confidence !== 'high'),
     confirmationText: assistedNumbering
       ? `Potvrdi plan numeriranja: ${numberingPlan.summary.numbered} numeriranih i ${numberingPlan.summary.unnumbered} nenumeriranih naslova, ${numberingPlan.summary.removeManualPrefixes} ručnih prefiksa bit će uklonjeno iz teksta naslova. Word će generirati brojeve kroz numbering.xml.`
       : 'Odabrani odlomci dobit će Word Heading stilove. Tekst se ne mijenja, ali se mogu ukloniti direktni font, veličina ili poravnanje koji nadjačavaju stil.',
@@ -1426,9 +1462,14 @@ export function headingCaseRepairableItem(checks: AnalyzedCheck[], profile: any)
  */
 export function footnoteTypographyRepairableItem(checks: AnalyzedCheck[], profile: any): RepairableItem[] {
   const fonts: unknown = profile?.footnoteFont;
-  const size = Number(profile?.footnoteSize);
+  // `footnoteSize` je popis (`[10]`) ili goli broj. `Number([10, 12])` je NaN, pa bi pravilo s vise
+  // velicina tiho izgubilo velicinu; zato se citaju svi clanovi, a prvi ostaje zamjena kad se zatecena
+  // velicina fusnota ne da izmjeriti (vidi sizeParams).
+  const sizes = (Array.isArray(profile?.footnoteSize) ? profile.footnoteSize : [profile?.footnoteSize])
+    .map((v: unknown) => Number(v))
+    .filter((v: number) => Number.isFinite(v) && v > 0);
   const fontName = Array.isArray(fonts) && typeof fonts[0] === 'string' ? String(fonts[0]) : undefined;
-  const fontSizePt = Number.isFinite(size) && size > 0 ? size : undefined;
+  const fontSizePt: number | undefined = sizes[0];
   /**
    * PROROD FUSNOTA je cetvrta grana iste provjere, i do 2026-09-01 se nije slao nikome.
    *
@@ -1445,6 +1486,7 @@ export function footnoteTypographyRepairableItem(checks: AnalyzedCheck[], profil
   const params: Record<string, unknown> = {};
   if (fontName !== undefined) params.fontName = fontName;
   if (fontSizePt !== undefined) params.fontSizePt = fontSizePt;
+  if (sizes.length > 1) params.fontSizeAllowedPt = sizes;
   if (lineSpacing !== undefined) params.lineSpacing = lineSpacing;
   if (profile?.footnoteJustify === true) params.alignJustify = true;
   // Bez `deep` popravak samo patcha stil `FootnoteText`, a izravni `w:rFonts`/`w:sz` u runovima

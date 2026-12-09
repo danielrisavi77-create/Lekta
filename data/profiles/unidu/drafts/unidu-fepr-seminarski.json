@@ -1,0 +1,137 @@
+{
+  "profileId": "unidu-fepr-seminarski",
+  "entries": [
+    {
+      "ruleId": "unidu-fepr-seminarski--toc",
+      "modality": "obligation",
+      "scope": "whole",
+      "modalitySource": "human",
+      "checkId": "toc",
+      "value": true,
+      "category": "structure",
+      "label": "Sadrzaj (automatska tablica)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-fepr-predlozak-ocjenski-2024",
+      "sourcePage": "PDF str. 6, Napomene uz sadrzaj",
+      "quote": "Po završetku rada treba automatski stvoriti tablicu sadržaja.",
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": null,
+      "verifiedHash": "b92cf07e281f7aea71cfdcb93b5b9b44d755fd61143ea5f64a8d489cf5b3f203",
+      "note": "Odluka vlasnika u sesiji 2026-12-09 (ODLUKE tocka 6): \"Boduj sve nacrte iz vala 2\". Sluzbeni predlozak FEPR 2024-10 izricito imenuje seminarski, zavrsni i diplomski rad; citat je imperativ. Doslovan citat i lokator kao bodovani unidu-elektro-zavrsni (isti izvor i hash). Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba)."
+    },
+    {
+      "ruleId": "unidu-fepr-seminarski--page-numbers",
+      "modality": "obligation",
+      "scope": "body",
+      "modalitySource": "human",
+      "checkId": "page-numbers",
+      "value": true,
+      "category": "format",
+      "label": "Numeriranje stranica",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-fepr-predlozak-ocjenski-2024",
+      "sourcePage": "PDF str. 6, Napomene uz sadrzaj",
+      "quote": "Ostatak teksta (osim izjave) u donjem desnom kutu podnožja svake stranice treba imati redni broj stranice.",
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": null,
+      "verifiedHash": "b92cf07e281f7aea71cfdcb93b5b9b44d755fd61143ea5f64a8d489cf5b3f203",
+      "note": "Odluka vlasnika u sesiji 2026-12-09 (ODLUKE tocka 6): \"Boduj sve nacrte iz vala 2\". Sluzbeni predlozak FEPR 2024-10 izricito imenuje seminarski, zavrsni i diplomski rad; citat je imperativ. Doslovan citat i lokator kao bodovani unidu-elektro-zavrsni (isti izvor i hash). Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba)."
+    },
+    {
+      "ruleId": "unidu-fepr-seminarski--required-sections-intro",
+      "modality": "obligation",
+      "scope": "whole",
+      "modalitySource": "human",
+      "checkId": "required-sections",
+      "value": [
+        {
+          "key": "intro",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        }
+      ],
+      "category": "structure",
+      "label": "Uvod",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-fepr-predlozak-ocjenski-2024",
+      "sourcePage": "PDF str. 7, poglavlje 1 Uvod",
+      "quote": "Uvod je obvezan dio studentskih radova.",
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": null,
+      "verifiedHash": "b92cf07e281f7aea71cfdcb93b5b9b44d755fd61143ea5f64a8d489cf5b3f203",
+      "note": "Odluka vlasnika u sesiji 2026-12-09 (ODLUKE tocka 6): \"Boduj sve nacrte iz vala 2\". Sluzbeni predlozak FEPR 2024-10 izricito imenuje seminarski, zavrsni i diplomski rad; citat je imperativ. Doslovan citat i lokator kao bodovani unidu-elektro-zavrsni (isti izvor i hash). Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba). Profil ima jedan unos required-sections, pa nema zamjene vrijednosti u kompajleru (za razliku od unidu-elektro-zavrsni, gdje su dva unosa)."
+    },
+    {
+      "ruleId": "unidu-fepr-seminarski--element-caption-table",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "element-caption-rules",
+      "value": {
+        "labels": {
+          "table": "Tablica"
+        },
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Natpis tablice iznad tablice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-fepr-predlozak-ocjenski-2024",
+      "sourcePage": "PDF str. 11, odjeljak 3.3.1 Oblikovanje tablica",
+      "quote": "Svaku tablicu treba označiti labelom „Tablica“, rednim brojem (prema njezinom pojavljivanju u tekstu) i naslovom iznad tablice.",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "verifiedHash": "b92cf07e281f7aea71cfdcb93b5b9b44d755fd61143ea5f64a8d489cf5b3f203",
+      "note": "Nije bodovano 2026-12-09 iako citat i stranica stoje: rule-compiler za element-caption-rules zamjenjuje vrijednost (eff.elementCaptionRules = value), pa bi drugi unos (slika) ponistio prvi (tablica) i bodovano pravilo ne bi bilo primijenjeno. Treba jedan spojeni unos ili spajanje u kompajleru (zaseban zadatak)."
+    },
+    {
+      "ruleId": "unidu-fepr-seminarski--element-caption-figure",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "element-caption-rules",
+      "value": {
+        "labels": {
+          "figure": "Slika"
+        },
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpis slike ispod slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-fepr-predlozak-ocjenski-2024",
+      "sourcePage": "PDF str. 12, odjeljak 3.3.2 Oblikovanje slika",
+      "quote": "Svaku sliku treba označiti labelom „Slika“, rednim brojem (prema njezinom pojavljivanju u tekstu) i opisom ispod slike.",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "verifiedHash": "b92cf07e281f7aea71cfdcb93b5b9b44d755fd61143ea5f64a8d489cf5b3f203",
+      "note": "Nije bodovano 2026-12-09 iako citat i stranica stoje: rule-compiler za element-caption-rules zamjenjuje vrijednost (eff.elementCaptionRules = value), pa bi drugi unos (slika) ponistio prvi (tablica) i bodovano pravilo ne bi bilo primijenjeno. Treba jedan spojeni unos ili spajanje u kompajleru (zaseban zadatak)."
+    }
+  ]
+}
