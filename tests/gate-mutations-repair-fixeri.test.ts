@@ -103,6 +103,12 @@ describe('mutacije: brana kandidata naslova (heading-style-fixer-guard)', () => 
       'vodilice od tocaka i godina kao broj: ocekivano ["4 2. Agenda 2030"], dobiveno ["3 1995. Acta Theriologica, 44, 67-75.","4 2. Agenda 2030"]',
     ]);
   }, 60_000);
+
+  it('MUTANT "sadrzaj bez istoimenog naslova": stavka iza naslova Sadrzaj prolazi', async () => {
+    expect(await heading((s) => once(s, '    if (inToc && tail) { out.add(paragraph.index); continue; }\n', ''))).toEqual([
+      'rucni sadrzaj ciji naslovi u tijelu glase drukcije: ocekivano ["8 2. Agenda 2030"], dobiveno ["3 2. Pregled literature 3","4 2.1. Metode 7","5 3. Zakljucak 21","8 2. Agenda 2030"]',
+    ]);
+  }, 60_000);
 });
 
 describe('mutacije: polozaj umetnutog obveznog dijela (required-section-fixer)', () => {

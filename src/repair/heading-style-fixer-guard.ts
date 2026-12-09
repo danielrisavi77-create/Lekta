@@ -82,20 +82,34 @@ export function bibliographySectionIndices(paragraphs: readonly GuardParagraph[]
   return inside;
 }
 
+/** Naslov rucnog sadrzaja, nakon skidanja numeracije i zavrsne interpunkcije. */
+const TOC_HEADING = /^(?:sadrzaj|sadrzaj rada|kazalo sadrzaja|contents|table of contents)$/;
+
+/** "Naslov 3": tekst sa slovom, razmak (ili tabulator) i broj stranice na kraju. */
+const PAGE_TAIL = /^(.*\p{L}.*?)\s+\d{1,4}\s*$/u;
+
 /**
- * Stavka rucnog sadrzaja (razred 2): vodilica od tocaka, ili "Naslov 3" kad isti "Naslov" postoji
- * kao zaseban odlomak u dokumentu. Drugi uvjet ne odbacuje naslov koji sam zavrsava brojem
- * ("Agenda 2030"), jer tada u dokumentu nema odlomka "Agenda".
+ * Stavka rucnog sadrzaja (razred 2):
+ *   - vodilica od tocaka;
+ *   - "Naslov 3" u nizu odlomaka odmah iza naslova "Sadrzaj" (niz zavrsava prvim odlomkom bez
+ *     broja stranice na kraju);
+ *   - "Naslov 3" kad isti "Naslov" postoji kao zaseban odlomak u dokumentu.
+ * Naslov koji sam zavrsava brojem ("Agenda 2030") izvan sadrzaja ostaje, jer u dokumentu nema
+ * odlomka "Agenda".
  */
 export function tocEntryIndices(paragraphs: readonly GuardParagraph[]): Set<number> {
   // Usporedba bez vodece numeracije: prvi prolaz skida rucni broj s naslova ("2. Razrada" postaje
   // "Razrada" s Word numeracijom), a stavka sadrzaja ga zadrzava ("2. Razrada 7").
   const texts = new Set(paragraphs.map((paragraph) => headingKey(String(paragraph.text ?? ''))).filter((key) => /\p{L}/u.test(key)));
   const out = new Set<number>();
-  for (const paragraph of paragraphs) {
+  let inToc = false;
+  for (const paragraph of [...paragraphs].sort((a, b) => a.index - b.index)) {
     const text = String(paragraph.text ?? '');
+    if (TOC_HEADING.test(headingKey(text))) { inToc = true; continue; }
     if (TOC_LEADER.test(text)) { out.add(paragraph.index); continue; }
-    const tail = text.match(/^(.*\S)\s+\d{1,4}\s*$/);
+    const tail = text.match(PAGE_TAIL);
+    if (inToc && tail) { out.add(paragraph.index); continue; }
+    inToc = false;
     if (tail && texts.has(headingKey(tail[1]))) out.add(paragraph.index);
   }
   return out;

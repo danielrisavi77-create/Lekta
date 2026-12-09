@@ -59,7 +59,8 @@ export const HEADING_GUARD_SCENARIOS: GuardScenario[] = [
   {
     name: 'rucni sadrzaj nakon prvog prolaza (tabulator je razmak)',
     paragraphs: [
-      bold(1, 'Sadržaj'),
+      // Naslov sadrzaja koji brana ne prepoznaje: odbacuje samo pravilo istoimenog naslova.
+      bold(1, 'Pregled poglavlja'),
       body(2, '1. Uvod 3'),
       body(3, '2. Razrada 7'),
       body(4, '2.1. Pojmovni okvir 9'),
@@ -80,6 +81,21 @@ export const HEADING_GUARD_SCENARIOS: GuardScenario[] = [
       body(5, 'Odlomak tijela koji je dovoljno dug da ne bude kandidat za naslov ni po jednom kriteriju.'),
     ],
     selected: ['4 2. Agenda 2030'],
+  },
+  {
+    // adu, algebra, manual-toc: stavka sadrzaja nema istoimeni naslov u tijelu.
+    name: 'rucni sadrzaj ciji naslovi u tijelu glase drukcije',
+    paragraphs: [
+      bold(1, 'Sadržaj'),
+      body(2, '1. Uvod 1'),
+      body(3, '2. Pregled literature 3'),
+      body(4, '2.1. Metode 7'),
+      body(5, '3. Zakljucak 21'),
+      heading(6, '1. Uvod', 1),
+      body(7, 'Tijelo rada ispod rucnog sadrzaja, dovoljne duljine da ne prodje kao naslov poglavlja.'),
+      bold(8, '2. Agenda 2030'),
+    ],
+    selected: ['8 2. Agenda 2030'],
   },
 ];
 
