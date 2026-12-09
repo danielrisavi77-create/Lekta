@@ -4039,7 +4039,12 @@
     "snapshotHash": "e6a27b0d4bb801c459f88ea8bc729e2843714ac9e5424368f22213493ec7d240",
     "validityClass": "stable",
     "lastChecked": "2026-12-09",
-    "note": "SKENIRANI PDF bez tekstnog sloja; citati zahtijevaju ocrTranscript (upisuje vlasnik). Poglavlje IX (Pisani diplomski rad), cl. 9.3.1: min. 25 kartica (1500 znakova s prazninama). PROTURJECJE: novija verzija iz 2025 (adu-pravilnik-krr-2025) u snimci ne sadrzi cl. 9.1.5 do 9.3.3."
+    "note": "SKENIRANI PDF bez tekstnog sloja; citati zahtijevaju ocrTranscript (upisuje vlasnik). Poglavlje IX (Pisani diplomski rad), cl. 9.3.1: min. 25 kartica (1500 znakova s prazninama). Odluka vlasnika 2026-12-09: vrijedi Pravilnik 2023, snimka 2025 nepotpuna. Prijepis (.snapshot-ocr.txt) obuhvaca SAMO PDF str. 10 (cl. 9.1.5 do 9.3.3), strojni OCR usporedjen sa slikom stranice (nema odstupanja u citiranim odlomcima); ostale stranice nisu prepisane pa se iz njih ne smije citirati.",
+    "ocrTranscript": {
+      "textHash": "c01c80ba57bdb429f51cad076f5af210c6f85c53cee3d978f07d3318aadd17aa",
+      "verifiedBy": "Daniel Risavi",
+      "verifiedAt": "2026-12-09"
+    }
   },
   {
     "id": "adu-pravilnik-krr-2025",
@@ -4052,7 +4057,7 @@
     "snapshotHash": "95e56e073372ab0fe8ad37d1ba3894cb736059f0676c65c66de6ea2fd005bbec",
     "validityClass": "stable",
     "lastChecked": "2026-12-09",
-    "note": "SKENIRANI PDF od 6 stranica bez tekstnog sloja. Poglavlje IX u ovoj snimci prelazi s cl. 9.1.4 izravno na cl. 9.3.4: odredbe 9.1.5 do 9.3.3 (struktura rada, min. 25 kartica, lektura, uvez) nisu u snimci. Je li ih Akademijsko vijece izbacilo ili je objavljena datoteka nepotpuna, ne moze se zakljuciti iz izvora; odluka vlasnika."
+    "note": "SKENIRANI PDF od 6 stranica bez tekstnog sloja. Poglavlje IX u ovoj snimci prelazi s cl. 9.1.4 izravno na cl. 9.3.4: odredbe 9.1.5 do 9.3.3 (struktura rada, min. 25 kartica, lektura, uvez) nisu u snimci. Je li ih Akademijsko vijece izbacilo ili je objavljena datoteka nepotpuna, ne moze se zakljuciti iz izvora; odluka vlasnika. Odluka vlasnika 2026-12-09: za Kazalisnu reziju vrijedi Pravilnik 2023 (adu-pravilnik-krr-2023); ova snimka je nepotpuna i ostaje samo kao evidencija."
   },
   {
     "id": "adu-pravilnik-gluma-2025",

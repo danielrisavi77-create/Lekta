@@ -11,17 +11,19 @@
       },
       "category": "scope",
       "label": "Opseg pismenog dijela (10 do 17 kartica)",
-      "machineCheckable": false,
-      "authority": "binding",
+      "machineCheckable": true,
+      "authority": "program-page",
       "sourceId": "alu-pravilnik-diplomski-2014",
       "sourcePage": "Članak 77. (Odsjek za animirani film i nove medije, smjer Novi mediji)",
       "quote": "Pismeni dio iz područja Novih medija sastoji se od najmanje 18000 a najviše 30000 slovnih znakova (do 7000 riječi, odnosno najmanje 10, a najviše 17 kartica).",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
       "verifiedHash": "add03721e40b03cc2d3b688a5dd7fb4f7b714a0eff47d786396bd891a550892b",
       "modality": "obligation",
-      "note": "Izvor daje tri mjere za isti opseg: 18000 do 30000 slovnih znakova, \"do 7000 rijeci\" i 10 do 17 kartica. Mjere nisu medusobno uskladene (30000 znakova je oko 4500 rijeci, ne 7000), a kartica nije definirana. Vlasnik bira koja mjera boduje. Pismeni dio je samo jedan od dva dijela rada (uz prakticni)."
+      "note": "Odluka vlasnika 2026-12-09: boduje se mjera u karticama (10 do 17, cl. 77); mjere u znakovima (18000 do 30000) i rijecima (do 7000) se ne boduju. Kartica nije definirana u izvoru. Potvrdio Daniel Risavi.",
+      "lastVerified": "2026-12-09",
+      "confirmedVia": "human"
     },
     {
       "ruleId": "alu-novi-mediji-diplomski--word-count",
@@ -42,7 +44,7 @@
       "verifiedBy": null,
       "verifiedHash": "add03721e40b03cc2d3b688a5dd7fb4f7b714a0eff47d786396bd891a550892b",
       "modality": "obligation",
-      "note": "Samo gornja granica \"do 7000 rijeci\"; donje granice u rijecima izvor ne daje. Vidi napomenu o nesuglasnim mjerama uz page-count."
+      "note": "Samo gornja granica \"do 7000 rijeci\"; donje granice u rijecima izvor ne daje. Vidi napomenu o nesuglasnim mjerama uz page-count. NEBODOVANO: vlasnik je odlukom 2026-12-09 izabrao mjeru u karticama (page-count)."
     },
     {
       "ruleId": "alu-novi-mediji-diplomski--required-sections",
@@ -64,7 +66,7 @@
       "verifiedBy": null,
       "verifiedHash": "add03721e40b03cc2d3b688a5dd7fb4f7b714a0eff47d786396bd891a550892b",
       "modality": "obligation",
-      "note": "Praktican dio (izlozba, akcija, publikacija, projekcija i sl.) nije dokument koji Lekta analizira; strojno se provjerava samo pismeni dio."
+      "note": "Praktican dio (izlozba, akcija, publikacija, projekcija i sl.) nije dokument koji Lekta analizira; strojno se provjerava samo pismeni dio. NEBODOVANO: pravilo ne mjeri pismeni dio nego sastav rada; nije obuhvaceno odlukom o bodovanju."
     }
   ]
 }
