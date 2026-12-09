@@ -195,7 +195,7 @@ import { coarsePointer, deviceMemoryGb, effectiveUploadCap, isLikelyMobile, moti
 import { deskItems } from './results/desk-model';
 import { privacyPrijelazHtml } from './privacy-state';
 import { repairDoneHtml, repairDoneModel } from './results/repair-done';
-import { SERVER_DELIVERY_PENDING_HTML, labelLookup, renderServerRepairDelivery, serverRepairReportHtml, type ServerDeliveryVerdict } from './server-repair-delivery';
+import { SERVER_DELIVERY_PENDING_HTML, labelLookup, renderServerRepairDelivery, serverNoChangeSummaryHtml, serverRepairReportHtml, type ServerDeliveryVerdict } from './server-repair-delivery';
 import { enterRepairPhase, wireRepairPhase } from './repair-phase';
 import { repairRateLimitMessage } from '../report/repair-rate-limit-message';
 
@@ -2090,7 +2090,8 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
     // RE-32: server namjerno NIJE trosio slot/kvotu ni pohranio posao kad nema stvarnih izmjena
     // (vidi repair-docx/index.ts korak 7a); gumb NIJE zakljucan (lockButton ostaje false) jer
     // korisnik moze smisleno pokusati ponovno s drugim odabirom stavki.
-    setSummary(`<strong>Nije bilo potrebnih izmjena.</strong> Odabrane stavke su već usklađene ili ih nismo mogli automatski primijeniti na ovom dokumentu.${serverRepairReportHtml(out,labelLookup([...items,...textItems]),escapeHtml)}${unknownFixerNote(out)}`);
+    // T69: naslov kao na lokalnom putu; uz namjerno preskocenu akciju ne tvrdi "nije bilo potrebnih izmjena".
+    setSummary(`${serverNoChangeSummaryHtml(out,labelLookup([...items,...textItems]),escapeHtml)}${unknownFixerNote(out)}`);
    } else if(out.kind==='ok'){
     lockButton=true;
     // Preuzimanje NE krece automatski: a.click() nakon await-a preglednik cesto blokira (nema

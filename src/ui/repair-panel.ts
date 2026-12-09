@@ -2141,17 +2141,22 @@ function renderIntegrityFailure(
   `;
 }
 
+/**
+ * Naslov izvjestaja kad nijedna izmjena nije primijenjena; isti za lokalni i serverski put (T69).
+ * RE-36: kad je SVE odabrano vec uskladjeno, "nista nije primijenjeno" izgleda kao kvar iako je
+ * rad uredan; naslov se preokrene u pozitivnu poruku samo u tom slucaju. T65 krug 3: ako je neka
+ * odabrana akcija namjerno preskocena, ni "sve je vec uskladjeno" ni "nista nije trebalo
+ * mijenjati" nije istina.
+ */
+export function nothingAppliedHeadline(alreadyOk: readonly string[], cannotFix: readonly string[], skippedNotes: readonly string[]): string {
+  if (cannotFix.length === 0 && skippedNotes.length > 0) return 'Nijedna izmjena nije primijenjena, a dio odabranog nije proveden.';
+  if (alreadyOk.length > 0 && cannotFix.length === 0) return 'Odabrano je već usklađeno, nije bilo potrebno ništa mijenjati.';
+  return 'Nijedan odabrani popravak nije bilo moguće automatski primijeniti.';
+}
+
 function renderNothingApplied(el: HTMLElement, alreadyOk: string[], cannotFix: string[], skippedNotes: string[]): void {
   el.hidden = false;
-  // RE-36: kad je SVE odabrano vec uskladjeno, "nista nije primijenjeno" izgleda kao kvar iako je
-  // rad uredan; naslov se preokrene u pozitivnu poruku samo u tom slucaju. T65 krug 3: ako je neka
-  // odabrana akcija namjerno preskocena, ni "sve je vec uskladjeno" ni "nista nije trebalo
-  // mijenjati" nije istina.
-  const headline = cannotFix.length === 0 && skippedNotes.length > 0
-    ? 'Nijedna izmjena nije primijenjena, a dio odabranog nije proveden.'
-    : alreadyOk.length > 0 && cannotFix.length === 0
-      ? 'Odabrano je već usklađeno, nije bilo potrebno ništa mijenjati.'
-      : 'Nijedan odabrani popravak nije bilo moguće automatski primijeniti.';
+  const headline = nothingAppliedHeadline(alreadyOk, cannotFix, skippedNotes);
   el.innerHTML = `
     <strong>${headline}</strong>
     ${alreadyOk.length ? `<p>Već usklađeno: ${alreadyOk.map(escapeHtml).join(', ')}.</p>` : ''}

@@ -477,3 +477,30 @@ describe('repairStorageNoteHtml (audit naplate M4)', () => {
     expect(repairStorageNoteHtml(await ishod({ slotId: 's1', jobId: 'j1' }))).not.toContain(BESPLATNO);
   });
 });
+
+describe('T69: repair-client validira skippedActions i removedPackageParts iz odgovora', () => {
+  async function ishod(body: Record<string, unknown>) {
+    const out = await uploadRepair(config, 'jwt', new Uint8Array([0x50, 0x4b]), meta(), async () =>
+      res(200, { docxBase64: b64([0x50, 0x4b, 0x03, 0x04]), changelog: [], skipped: [], ...body }),
+    );
+    if (out.kind !== 'ok') throw new Error(`ocekivan ok, dobiven ${out.kind}`);
+    return out;
+  }
+
+  it('neispravni unosi se odbacuju po stavci, ispravni ostaju, ishod se ne rusi', async () => {
+    const out = await ishod({
+      skippedActions: { a: ['dobro', 7, '', 'x'.repeat(201)], b: 'nije niz', c: [null] },
+      removedPackageParts: ['word/comments.xml', 3, ''],
+    });
+    expect(out.skippedActions).toEqual({ a: ['dobro'] });
+    expect(out.removedPackageParts).toEqual(['word/comments.xml']);
+  });
+
+  it('NEGATIVNA KONTROLA: stari server bez polja, smece umjesto objekta i prazno ne daju polje', async () => {
+    for (const body of [{}, { skippedActions: ['niz'], removedPackageParts: 'word/comments.xml' }, { skippedActions: { a: [] }, removedPackageParts: [] }]) {
+      const out = await ishod(body);
+      expect('skippedActions' in out).toBe(false);
+      expect('removedPackageParts' in out).toBe(false);
+    }
+  });
+});
