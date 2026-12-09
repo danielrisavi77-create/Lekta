@@ -48,11 +48,20 @@ const art = artifact as unknown as {
  * Prag se dize IMENOVANO da se tocno ti profili mogu zatvoriti; svako sljedece dizanje trazi isti
  * obrazac (tko, kojim commitom, koji profili).
  *
+ * 162 -> 181 (odobrio vlasnik 2026-12-09, PR #434): integracija profila dodaje 19 novih profila
+ * s citatnim tokenom i bez ijedne tvrdnje; nijedan postojeci profil nije presao u `none`:
+ * algebra-bernays-seminarski, alu-konzerviranje-seminarski, efos-seminarski, efst-specijalisticki,
+ * fazos-doktorski, ffos-informatologija-seminarski, ffri-pedagogija-seminarski,
+ * ffzg-etnologija-seminarski, fhs-povijest-seminarski, foozos-doktorski,
+ * foozos-vuoou-specijalisticki, ftrr-seminarski, logri-seminarski, mvi-diplomski,
+ * mvi-prijediplomski, mvi-seminarski, uaos-kmm-seminarski, vub-sestrinstvo-diplomski-seminarski,
+ * vub-sestrinstvo-seminarski.
+ *
  * `contradicted` je s 3 spusten na 0 nakon normalizacije u kanonski token i vise se ne vraca.
  */
 const MIN_VERIFIED = 40;
 const MAX_ADVISORY = 23;
-const MAX_NONE = 162;
+const MAX_NONE = 181;
 const MAX_CONTRADICTED = 0;
 
 /**
