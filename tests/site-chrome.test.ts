@@ -190,6 +190,12 @@ describe('Z15 traka: ISTI markup na svim stranicama', () => {
     expect(odredista).toEqual(SITE_CHROME_DESTINATIONS.map((d) => ({ id: d.id, href: d.href, label: d.label })));
   });
 
+  it('D-05: odrediste alata se zove "Alati", ne "Pribor", u traci i mobilnom listu', () => {
+    const header = zaglavlje(read('index.html'));
+    expect(header).not.toContain('>Pribor<');
+    expect((header.match(/data-site-chrome-dest="tools" href="\/alati\.html">Alati</g) ?? []).length).toBe(2);
+  });
+
   it('MUTACIJA: izbaceno, preimenovano i prerasporedjeno odrediste svi padaju', () => {
     const header = zaglavlje(read('alati.html'));
     const osnovica = odredistaIzTrake(header);
@@ -200,7 +206,7 @@ describe('Z15 traka: ISTI markup na svim stranicama', () => {
     expect(bezCjenika, 'podmetanje se nije primilo; provjeri oznaku odredista').not.toBe(header);
     expect(odredistaIzTrake(bezCjenika)).toHaveLength(3);
 
-    const preimenovan = header.replace('>Pribor<', '>Alati<');
+    const preimenovan = header.replace('>Kako radi<', '>Kako to radi<');
     expect(preimenovan).not.toBe(header);
     expect(odredistaIzTrake(preimenovan).map((d) => d.label)).not.toEqual(osnovica.map((d) => d.label));
 
@@ -325,9 +331,9 @@ describe('D-09: bilješke izbornika bez izvora se ne prikazuju', () => {
   it('"3 min" i "besplatno" nestaju, bilješke s izvorom ostaju', () => {
     const doc = dom(zaglavlje(read('alati.html')), kanonskaOd('alati.html'));
     const prije = doc.body.textContent ?? '';
-    // BASELINE: staticki markup doista nosi obje tvrdnje.
-    expect(prije).toContain('3 min');
-    expect(prije).toContain('besplatno');
+    // Staticki markup vise ne nosi nijednu od tvrdnji (A-06/D-09), pa ne mogu zastarjeti.
+    expect(prije).not.toContain('3 min');
+    expect(prije).not.toContain('besplatno');
     mountSiteChrome(doc);
     const poslije = doc.body.textContent ?? '';
     expect(poslije).not.toContain('3 min');
@@ -778,6 +784,15 @@ describe('Z15 stanje nakon skrola', () => {
     const bezPravila = css.replace(/\.site-chrome\[data-site-chrome="workspace"\] \.site-chrome__dests,\r?\n\.site-chrome\[data-site-chrome="workspace"\] \.site-chrome__hairline \{ display: none; \}\r?\n/, '');
     expect(bezPravila, 'podmetanje se nije primilo; provjeri tocan tekst pravila').not.toBe(css);
     expect(bezPravila).not.toContain('.site-chrome[data-site-chrome="workspace"] .site-chrome__dests');
+  });
+
+  it('PR #410 review: workspace pokazuje gumb izbornika i na desktopu (odredista su skrivena)', () => {
+    const css = bezKomentara(read('src/shared/site-chrome.css'));
+    const bazniSloj = css.slice(0, css.indexOf('@media'));
+    const pravilo = /\.site-chrome\[data-site-chrome="workspace"\]\[data-site-menu-wired\] \.site-chrome__burger\s*\{[^}]*display:\s*inline-flex[^}]*\}/;
+    expect(bazniSloj).toMatch(pravilo);
+    // NEGATIVNA KONTROLA: bez pravila u baznom sloju desktop workspace nema puta do navigacije.
+    expect(bazniSloj.replace(pravilo, '')).not.toMatch(/\[data-site-menu-wired\] \.site-chrome__burger/);
   });
 
   it('KRUG POPRAVKA: pilula `/rad/` NE sadrzi vise znacku, spremanje ni gumb nove verzije', () => {

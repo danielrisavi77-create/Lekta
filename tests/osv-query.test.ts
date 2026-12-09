@@ -52,13 +52,14 @@ describe('T99 OSV: citanje ulaza', () => {
 
   it('deno.lock: nativni npm graf se cita, JSR i nepoznata sekcija padaju (Codex R1)', () => {
     const real = JSON.parse(read('supabase', 'functions', 'deno.lock'));
-    const mixed = denoLockPackages({ ...real, specifiers: { 'npm:lodash@4': '4.17.20' }, npm: { 'lodash@4.17.20': {}, '@a/b@1.2.3_react@18.0.0': {} } }, 'e');
+    // Stvarni Edge lock je od 2026-12-09 sam nativni npm graf (9 paketa), pa se umetnuti zapisi DODAJU.
+    const mixed = denoLockPackages({ ...real, specifiers: { ...real.specifiers, 'npm:lodash@4': '4.17.20' }, npm: { ...real.npm, 'lodash@4.17.20': {}, '@a/b@1.2.3_react@18.0.0': {} } }, 'e');
     expect(mixed.problems).toEqual([]);
     expect(mixed.packages.map((p: { name: string; version: string }) => `${p.name}@${p.version}`)).toEqual(expect.arrayContaining(['lodash@4.17.20', '@a/b@1.2.3']));
     expect(mixed.packages).toHaveLength(11);
     expect(denoLockPackages({ ...real, jsr: { '@std/path@1.0.0': {} } }, 'e').problems).toHaveLength(1);
     expect(denoLockPackages({ ...real, buducaSekcija: {} }, 'e').problems).toEqual(['e: nepoznata sekcija `buducaSekcija`']);
-    expect(denoLockPackages({ ...real, npm: { 'lodash@^4': {} } }, 'e').problems).toHaveLength(1);
+    expect(denoLockPackages({ ...real, npm: { ...real.npm, 'lodash@^4': {} } }, 'e').problems).toHaveLength(1);
     expect(denoLockPackages({ version: '5', workspace: { packageJson: { dependencies: ['jsr:@std/path@1'] } } }, 'e').problems).toHaveLength(1);
   });
 

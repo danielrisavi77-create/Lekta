@@ -315,3 +315,22 @@ export function extractFingerprintInputFromDocx(
     brojac = null;
   }
 }
+
+/**
+ * Vidljivi tekst SVIH odlomaka redom (H1 2026-12): ulaz za otisak sadrzaja popravka
+ * (`computeFingerprint({ ...input, bodyParagraphs })`). Isti linearni skener i ista semantika teksta
+ * odlomka kao za naslove; prazni odlomci se preskacu.
+ */
+export function extractParagraphTextsFromDocx(documentXml: string, mjera?: { znakova: number }): string[] {
+  brojac = mjera ?? null;
+  try {
+    const out: string[] = [];
+    for (const { start, end } of elementBlocks(documentXml, 'w:p', plainTag(documentXml, 'w:p'))) {
+      const text = paragraphText(isjecak(documentXml, start, end));
+      if (text) out.push(text);
+    }
+    return out;
+  } finally {
+    brojac = null;
+  }
+}

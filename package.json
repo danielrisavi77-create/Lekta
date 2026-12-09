@@ -208,6 +208,7 @@
     ],
     "ignoreDependencies": [
       "jsr",
+      "npm",
       "postgres",
       "word-extractor"
     ]
