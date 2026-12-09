@@ -24,6 +24,18 @@ export function jeEsmShOtisak(poruka) {
   return Boolean(m) && m[1].startsWith('https://esm.sh/');
 }
 
+/** Poruka Dena bez ANSI i bez `Download` redaka (oni potisnu stvarnu gresku izvan reza ispisa). */
+export function ocistiPoruku(poruka) {
+  return String(poruka ?? '').replace(ANSI, '').split('\n').filter((r) => !/^\s*Download\s/.test(r)).join('\n').trim();
+}
+
+/** Specifier, stvarni i ocekivani otisak iz Denove integrity poruke (prazno kad ih nema). */
+export function izvuciOtiske(poruka) {
+  const cisto = String(poruka ?? '').replace(ANSI, '');
+  const uzmi = (ime) => cisto.match(new RegExp(`${ime}:\\s*(\\S+)`, 'i'))?.[1] ?? '';
+  return { specifier: uzmi('Specifier'), actual: uzmi('Actual'), expected: uzmi('Expected') };
+}
+
 /** Sinkrono cekanje bez petlje: skripta je sinkrona (execFileSync), pa nema event loopa za setTimeout. */
 function spavaj(ms) {
   Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
