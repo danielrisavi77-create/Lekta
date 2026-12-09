@@ -1,0 +1,94 @@
+/**
+ * Gard `heading-style-fixer`a nad laznim kandidatima (audit placenog popravka, 2026-12-09).
+ *
+ * Tablica scenarija nad `detectHeadingStructure`: zapisi literature, stavke rucnog sadrzaja nakon
+ * sto je tabulator postao razmak, vodilice od tocaka i nastavak zapisa koji pocinje godinom ne
+ * smiju biti predodabrani, a stvarni naslovi uz njih moraju ostati. Vraca popis problema; prazan
+ * je cisto. Mutacije su u `tests/gate-mutations-repair-fixeri.test.ts`.
+ */
+import type { HeadingStructureParagraph, HeadingStructureResult } from '../../src/analysis/heading-structure';
+
+export type DetectHeadingStructure = (paragraphs: HeadingStructureParagraph[], rules?: { maxLevel?: number }) => HeadingStructureResult;
+
+const body = (index: number, text: string): HeadingStructureParagraph => ({ index, text, runs: [{ text, size: 12 }] });
+const bold = (index: number, text: string): HeadingStructureParagraph => ({ index, text, runs: [{ text, size: 14, bold: true }] });
+const heading = (index: number, text: string, level: number): HeadingStructureParagraph => ({ index, text, headingLevel: level, runs: [{ text, size: 14, bold: true }] });
+
+export interface GuardScenario { name: string; paragraphs: HeadingStructureParagraph[]; selected: string[] }
+
+/** Tekstovi su prepisani iz fixtura na kojima je audit izmjerio kvar. */
+export const HEADING_GUARD_SCENARIOS: GuardScenario[] = [
+  {
+    name: 'effectus: literatura s Heading stilom',
+    paragraphs: [
+      heading(1, '1. Uvod', 1),
+      body(2, 'Rad ispituje financijsku transparentnost malih drustava i njezine granice u praksi izvjestavanja.'),
+      heading(3, 'Literatura', 1),
+      body(4, '1. Akerlof, George A. „The Market for »Lemons«: Quality Uncertainty and the Market Mechanism”. The Quarterly Journal of Economics 84, br. 3 (1970): 488-500.'),
+      body(5, '2. Bariše, Nikola. Financijsko izvješćivanje i povjerenje tržišta. Zagreb: Naklada Kolarić, 2019.'),
+      body(6, '5. Freeman, R. Edward. Strategic Management: A Stakeholder Approach. Boston: Pitman, 1984.'),
+      body(7, '6. Grgić, Luka. Financijska analiza za pravnike. Zagreb: Naklada Kolarić, 2023.'),
+      // Zapis bez oblika "Prezime, Ime.": odbacuje ga samo polozaj u odjeljku literature.
+      bold(8, '7. Hrvatska enciklopedija mrezno izdanje'),
+    ],
+    selected: [],
+  },
+  {
+    name: 'zapis "Prezime, Ime." pod naslovom koji nije prepoznat kao literatura',
+    paragraphs: [
+      bold(1, '1. Uvod'),
+      body(2, 'Rad ispituje financijsku transparentnost malih drustava i njezine granice u praksi izvjestavanja.'),
+      bold(3, 'Korištena djela'),
+      body(4, '2. Bariše, Nikola. Financijsko izvješćivanje i povjerenje tržišta. Zagreb: Naklada Kolarić, 2019.'),
+    ],
+    selected: ['1 1. Uvod'],
+  },
+  {
+    name: 'effectus: rucna literatura bez stila',
+    paragraphs: [
+      bold(1, '1. Uvod'),
+      body(2, 'Rad ispituje financijsku transparentnost malih drustava i njezine granice u praksi izvjestavanja.'),
+      bold(3, '2. Teorijski okvir'),
+      body(4, 'Teorija agencije objasnjava zasto uprava ima poticaj objavljivati vise od propisanog minimuma.'),
+      bold(5, 'Literatura'),
+      body(6, '2. Bariše, Nikola. Financijsko izvješćivanje i povjerenje tržišta. Zagreb: Naklada Kolarić, 2019.'),
+      body(7, '6. Grgić, Luka. Financijska analiza za pravnike. Zagreb: Naklada Kolarić, 2023.'),
+    ],
+    selected: ['1 1. Uvod', '3 2. Teorijski okvir'],
+  },
+  {
+    name: 'rucni sadrzaj nakon prvog prolaza (tabulator je razmak)',
+    paragraphs: [
+      bold(1, 'Sadržaj'),
+      body(2, '1. Uvod 3'),
+      body(3, '2. Razrada 7'),
+      body(4, '2.1. Pojmovni okvir 9'),
+      heading(5, '1. Uvod', 1),
+      body(6, 'Uvodni odlomak rada koji je dovoljno dug da bude tijelo teksta, a ne naslov poglavlja.'),
+      heading(7, '2. Razrada', 1),
+      heading(8, '2.1. Pojmovni okvir', 2),
+    ],
+    selected: [],
+  },
+  {
+    name: 'vodilice od tocaka i godina kao broj',
+    paragraphs: [
+      bold(1, '1. UVOD..............................................................'),
+      bold(2, '2.1. Naslov ……………………………………………..3'),
+      body(3, '1995. Acta Theriologica, 44, 67-75.'),
+      bold(4, '2. Agenda 2030'),
+      body(5, 'Odlomak tijela koji je dovoljno dug da ne bude kandidat za naslov ni po jednom kriteriju.'),
+    ],
+    selected: ['4 2. Agenda 2030'],
+  },
+];
+
+export const selectedOf = (detect: DetectHeadingStructure, paragraphs: HeadingStructureParagraph[]): string[] =>
+  detect(paragraphs, { maxLevel: 3 }).candidates.filter((c) => c.selectedByDefault).map((c) => `${c.paragraphIndex} ${c.text}`);
+
+export function headingGuardProblems(detect: DetectHeadingStructure): string[] {
+  return HEADING_GUARD_SCENARIOS.flatMap((s) => {
+    const got = selectedOf(detect, s.paragraphs);
+    return JSON.stringify(got) === JSON.stringify(s.selected) ? [] : [`${s.name}: ocekivano ${JSON.stringify(s.selected)}, dobiveno ${JSON.stringify(got)}`];
+  });
+}

@@ -1,0 +1,126 @@
+// @vitest-environment node
+/**
+ * Mutacije gardova iz audita placenog popravka (2026-12-09): sufiksi literature, brana naslova nad
+ * literaturom i sadrzajem, polozaj umetnutog obveznog dijela.
+ *
+ * Kopija izvora s jednom izmjenom zivi u privremenom direktoriju (`tests/helpers/source-mutant.ts`);
+ * helper vrti stvarne scenarije nad kopijom. Svaki mutant vraca jedan uvjet u stanje prije
+ * popravka i mora proizvesti TOCAN popis problema.
+ */
+import { describe, expect, it } from 'vitest';
+import { detectHeadingStructure } from '../src/analysis/heading-structure';
+import { bibliographyRepairFixer } from '../src/repair/bibliography-repair-fixer';
+import { requiredSectionFixer } from '../src/repair/required-section-fixer';
+import { bibliographySuffixProblems } from './helpers/repair-bibliography-suffix';
+import { headingGuardProblems } from './helpers/repair-heading-guard';
+import { requiredSectionOrderProblems } from './helpers/repair-required-section-order';
+import { once, withMutants } from './helpers/source-mutant';
+
+type Mutate = (src: string) => string;
+const same: Mutate = (s) => s;
+
+const BIB = 'src/repair/bibliography-repair-fixer.ts';
+const HS = 'src/analysis/heading-structure.ts';
+const GUARD = 'src/repair/heading-style-fixer-guard.ts';
+const RS = 'src/repair/required-section-fixer.ts';
+
+const bib = (mutate: Mutate) =>
+  withMutants([{ relative: BIB, mutate }], (mod) => bibliographySuffixProblems(mod.bibliographyRepairFixer));
+const heading = (mutate: Mutate) =>
+  withMutants([{ relative: HS }, { relative: GUARD, mutate }], (mod) => headingGuardProblems(mod.detectHeadingStructure));
+const order = (mutate: Mutate) =>
+  withMutants([{ relative: RS, mutate }], (mod) => requiredSectionOrderProblems(mod.requiredSectionFixer));
+
+describe('mutacije: sufiksi a/b/c u bibliography-repair-fixer', () => {
+  it('baseline: stvarni izvor i nemutirana kopija su cisti', async () => {
+    expect(bibliographySuffixProblems(bibliographyRepairFixer)).toEqual([]);
+    expect(await bib(same)).toEqual([]);
+  }, 60_000);
+
+  it('MUTANT "samotni zapis": sufiks i kad u grupi ostane jedan zapis', async () => {
+    expect(await bib((s) => once(s, 'members.length < 2 || ', ''))).toEqual([
+      'S7 duplikat uklonjen, ostaje jedan zapis, bez citata: ocekivano ["Uvod bez citata.","Literatura","Antić, A. (2020). Naslov."], dobiveno ["Uvod bez citata.","Literatura","Antić, A. (2020a). Naslov."]',
+    ]);
+  }, 60_000);
+
+  it('MUTANT "citat se ne gleda": sufiks i kad tekst citira autora i godinu', async () => {
+    expect(await bib((s) => once(s, ' || citedOutsideBibliography(outsideTexts, surname, year)', ''))).toEqual([
+      'S2 dva zapisa, citat u tekstu: ocekivano ["Kako navodi (Antić, 2021), tako je.","Literatura","Antić, A. (2021). Prvi naslov.","Antić, A. (2021). Drugi naslov."], dobiveno ["Kako navodi (Antić, 2021), tako je.","Literatura","Antić, A. (2021a). Prvi naslov.","Antić, A. (2021b). Drugi naslov."]',
+    ]);
+  }, 60_000);
+
+  it('MUTANT "prva godina": sufiks uz prvu godinu u odlomku, ne uz godinu izdanja', async () => {
+    expect(await bib((s) => once(s, '  const at = publicationYearOffset(text);\n', '  const at = text.search(/\\b(?:18|19|20)\\d{2}(?![a-z])/i); if (at < 0) return text;\n'))).toEqual([
+      'S3 godina iz naslova ispred godine izdanja, bez citata: ocekivano ["Uvod bez citata.","Literatura","Antić, Ana. Rat 1991. Zagreb: Školska knjiga, 2021a.","Antić, Ana. Mir. Zagreb: Školska knjiga, 2021b."], dobiveno ["Uvod bez citata.","Literatura","Antić, Ana. Rat 1991a. Zagreb: Školska knjiga, 2021.","Antić, Ana. Mir. Zagreb: Školska knjiga, 2021b."]',
+    ]);
+  }, 60_000);
+
+  it('MUTANT "slovo iz zahtjeva": uklonjeni duplikat ostavlja rupu u slovima', async () => {
+    expect(await bib((s) => once(s, 'const suffix = plan.letters.get(id);', 'const suffix = plan.letters.has(id) ? params.suffixes?.find((x) => x.entryId === id)?.suffix : undefined;'))).toEqual([
+      'S4 tri zapisa, srednji je duplikat, bez citata: ocekivano ["Uvod bez citata.","Literatura","Babić, B. (2019a). Alfa.","Babić, B. (2019b). Beta."], dobiveno ["Uvod bez citata.","Literatura","Babić, B. (2019a). Alfa.","Babić, B. (2019c). Beta."]',
+    ]);
+  }, 60_000);
+
+  it('MUTANT "djelomicna grupa": clan bez sigurnog bloka ne obara grupu', async () => {
+    expect(await bib((s) => once(s, ' || members.some((member) => !member.ok)', ''))).toEqual([
+      'S5 jedan clan grupe ima dva <w:t>, bez citata: ocekivano ["Uvod bez citata.","Literatura","Bagić, Dragan (2011) Prvi naslov. Zagreb: FPZG.","Bagić, Dragan (2011) Drugi naslov. Zagreb: FPZG."], dobiveno ["Uvod bez citata.","Literatura","Bagić, Dragan (2011a) Prvi naslov. Zagreb: FPZG.","Bagić, Dragan (2011) Drugi naslov. Zagreb: FPZG."]',
+    ]);
+  }, 60_000);
+});
+
+describe('mutacije: brana kandidata naslova (heading-style-fixer-guard)', () => {
+  it('baseline: stvarni izvor i nemutirana kopija su cisti', async () => {
+    expect(headingGuardProblems(detectHeadingStructure)).toEqual([]);
+    expect(await heading(same)).toEqual([]);
+  }, 60_000);
+
+  it('MUTANT "odjeljak literature": brana ne prepoznaje odjeljak literature', async () => {
+    expect(await heading((s) => once(s, '  const rejected = bibliographySectionIndices(paragraphs);\n', '  const rejected = new Set<number>();\n'))).toEqual([
+      'effectus: literatura s Heading stilom: ocekivano [], dobiveno ["8 7. Hrvatska enciklopedija mrezno izdanje"]',
+    ]);
+  }, 60_000);
+
+  it('MUTANT "oblik zapisa": zapis "N. Prezime, Ime." izvan literature prolazi', async () => {
+    expect(await heading((s) => once(s, 'if (looksLikeAuthorFirstEntry(text) || YEAR_PREFIX.test(text))', 'if (YEAR_PREFIX.test(text))'))).toEqual([
+      'zapis "Prezime, Ime." pod naslovom koji nije prepoznat kao literatura: ocekivano ["1 1. Uvod"], dobiveno ["1 1. Uvod","4 2. Bariše, Nikola. Financijsko izvješćivanje i povjerenje tržišta. Zagreb: Naklada Kolarić, 2019."]',
+    ]);
+  }, 60_000);
+
+  it('MUTANT "rucni sadrzaj": stavka sadrzaja s brojem stranice prolazi', async () => {
+    expect(await heading((s) => once(s, '    if (tail && texts.has(textKey(tail[1]))) out.add(paragraph.index);\n', ''))).toEqual([
+      'rucni sadrzaj nakon prvog prolaza (tabulator je razmak): ocekivano [], dobiveno ["2 1. Uvod 3","3 2. Razrada 7","4 2.1. Pojmovni okvir 9"]',
+    ]);
+  }, 60_000);
+
+  it('MUTANT "vodilica": stavka s vodilicom od tocaka prolazi', async () => {
+    expect(await heading((s) => once(s, '    if (TOC_LEADER.test(text)) { out.add(paragraph.index); continue; }\n', ''))).toEqual([
+      'vodilice od tocaka i godina kao broj: ocekivano ["4 2. Agenda 2030"], dobiveno ["1 1. UVOD..............................................................","2 2.1. Naslov ……………………………………………..3","4 2. Agenda 2030"]',
+    ]);
+  }, 60_000);
+
+  it('MUTANT "godina kao broj": odlomak koji pocinje godinom prolazi', async () => {
+    expect(await heading((s) => once(s, 'if (looksLikeAuthorFirstEntry(text) || YEAR_PREFIX.test(text))', 'if (looksLikeAuthorFirstEntry(text))'))).toEqual([
+      'vodilice od tocaka i godina kao broj: ocekivano ["4 2. Agenda 2030"], dobiveno ["3 1995. Acta Theriologica, 44, 67-75.","4 2. Agenda 2030"]',
+    ]);
+  }, 60_000);
+});
+
+describe('mutacije: polozaj umetnutog obveznog dijela (required-section-fixer)', () => {
+  it('baseline: stvarni izvor i nemutirana kopija su cisti', async () => {
+    expect(requiredSectionOrderProblems(requiredSectionFixer)).toEqual([]);
+    expect(await order(same)).toEqual([]);
+  }, 60_000);
+
+  it('MUTANT "odmah iza naslova": sidro naslov umece izmedu naslova i tijela', async () => {
+    expect(await order((s) => once(s, ': isHeadingRange(target.range.xml) ? endOfSectionOffset(parts.documentXml, ranges, target.range) : target.range.end,', ': target.range.end,'))).toEqual([
+      'sidro je naslov sazetka, polozaj after: ocekivano ["Sazetak","Tijelo sazetka.","Ključne riječi","1. Uvod","Tijelo uvoda."], dobiveno ["Sazetak","Ključne riječi","Tijelo sazetka.","1. Uvod","Tijelo uvoda."]',
+      'sidro je zadnji naslov, polozaj after: ocekivano ["1. Uvod","Tijelo uvoda.","Abstract","Abstract body.","Keywords"], dobiveno ["1. Uvod","Tijelo uvoda.","Abstract","Keywords","Abstract body."]',
+    ]);
+  }, 60_000);
+
+  it('MUTANT "obrnut redoslijed": dva dijela na istom sidru zamijene mjesta', async () => {
+    expect(await order((s) => once(s, 'b.offset - a.offset || b.order - a.order', 'b.offset - a.offset || a.order - b.order'))).toEqual([
+      'dva dijela na istom sidru before: ocekivano ["sažetak / abstract","ključne riječi / keywords","Uvod","Tijelo uvoda."], dobiveno ["ključne riječi / keywords","sažetak / abstract","Uvod","Tijelo uvoda."]',
+    ]);
+  }, 60_000);
+});

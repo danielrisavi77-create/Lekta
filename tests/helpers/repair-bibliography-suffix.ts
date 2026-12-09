@@ -85,6 +85,14 @@ export const SUFFIX_SCENARIOS: SuffixScenario[] = [
     suffixes: [{ entryId: 'f1', suffix: 'a' }, { entryId: 'f2', suffix: 'b' }],
     expected: ['Kako navodi (Antić, 2018), tako je.', 'Literatura', 'Antić, A. (2021a). Prvi naslov.', 'Antić, A. (2021b). Drugi naslov.'],
   },
+  {
+    // Kao S1, ali bez citata: jedini razlog da sufiksa nema je samotni zapis.
+    name: 'S7 duplikat uklonjen, ostaje jedan zapis, bez citata',
+    body: ['Uvod bez citata.', 'Literatura', 'Antić, A. (2020). Naslov.', 'Antić, A. (2020). Naslov.'],
+    entries: [{ index: 3, id: 'g1' }, { index: 4, id: 'g2', remove: true }],
+    suffixes: [{ entryId: 'g1', suffix: 'a' }, { entryId: 'g2', suffix: 'b' }],
+    expected: ['Uvod bez citata.', 'Literatura', 'Antić, A. (2020). Naslov.'],
+  },
 ];
 
 export function runSuffixScenario(fixer: BibliographyFixer, s: SuffixScenario) {
