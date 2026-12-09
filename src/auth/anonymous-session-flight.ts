@@ -136,6 +136,8 @@ export async function resolveAccessTokenOrAnonymous(
  * tada otvara postojeci tok prijave, koji anonimnu sesiju povezuje s e-mailom uz isti user_id.
  * Fail-closed: sesija bez polja `isAnonymous` ali i bez e-maila nije spremna.
  */
+export const CHECKOUT_EMAIL_REQUIRED_MSG = 'Za plaćanje potreban je račun s e-mailom. Upiši e-mail i potvrdi kod; tvoji popravci ostaju na istom računu.';
+
 export function sessionCanCheckout(session: Pick<Session, 'email' | 'isAnonymous'> | null): boolean {
   return !!session && session.isAnonymous !== true && typeof session.email === 'string' && session.email.trim() !== '';
 }

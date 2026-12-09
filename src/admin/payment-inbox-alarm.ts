@@ -18,7 +18,7 @@
  */
 
 /** Ishodi koji cekaju covjeka. Redoslijed je redoslijed prikaza. */
-export const PAYMENT_INBOX_UNRESOLVED_OUTCOMES = [
+const PAYMENT_INBOX_UNRESOLVED_OUTCOMES = [
   'needs_manual_link',
   'needs_manual_review',
   'conflict_other_user',
@@ -27,7 +27,7 @@ export const PAYMENT_INBOX_UNRESOLVED_OUTCOMES = [
 ] as const;
 
 /** Obrada bez ishoda starija od ovoga je zastala (handler zavrsava u sekundama). */
-export const PAYMENT_INBOX_STALE_MS = 15 * 60 * 1000;
+const PAYMENT_INBOX_STALE_MS = 15 * 60 * 1000;
 
 /** Najvise redaka po citanju; vise od toga oznacava `truncated` (broj je donja granica). */
 export const PAYMENT_INBOX_LIMIT = 500;
@@ -44,7 +44,7 @@ export type PaymentInboxAlarm =
     }
   | { ok: false; error: 'lookup_failed' };
 
-export interface InboxRow {
+interface InboxRow {
   outcome: string | null;
   outcome_detail?: string | null;
   order_id?: string | null;
@@ -61,7 +61,7 @@ function bucketFor(row: InboxRow): string {
  * Cista odluka: kandidati (vec filtrirani upitom) minus oni koje je kasnija uspjesna dostava
  * istog dogadjaja zatvorila.
  */
-export function summarizePaymentInbox(candidates: readonly InboxRow[], processed: readonly InboxRow[], truncated: boolean): PaymentInboxAlarm {
+function summarizePaymentInbox(candidates: readonly InboxRow[], processed: readonly InboxRow[], truncated: boolean): PaymentInboxAlarm {
   const byOutcome: Record<string, number> = {};
   let total = 0;
   let oldest: string | null = null;
@@ -135,7 +135,7 @@ const LABELS: Record<string, string> = {
   u_obradi_zastalo: 'obrada zastala',
 };
 
-export interface PaymentInboxView {
+interface PaymentInboxView {
   level: 'ok' | 'alarm' | 'unknown';
   title: string;
   lines: string[];

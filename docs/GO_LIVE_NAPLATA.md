@@ -296,7 +296,8 @@ ostaje u alarmu:
 ```sql
 update webhook_events
    set outcome = 'resolved_manual',
-       outcome_note = concat_ws(' | ', outcome_note, 'bilo: ' || outcome || ' / ' || coalesce(outcome_detail, ''), '<što je napravljeno, tko, datum>')
+       -- izvorni ishod ostaje zapisan u outcome_detail, uz kratku biljesku sto je napravljeno
+       outcome_detail = outcome || ': ' || coalesce(outcome_detail, '') || ' | <što je napravljeno, tko, datum>'
  where id = '<id događaja>';
 ```
 
