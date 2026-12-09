@@ -1788,6 +1788,24 @@
     "note": "Tekstualni PDF; sadrzi Upute za zavrsni rad (isti format, opseg 15-20)."
   },
   {
+    "id": "ffos-pravilnik-radovi-2025",
+    "kind": "pravilnik",
+    "title": "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)",
+    "url": "https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf",
+    "publisher": "Filozofski fakultet Osijek, Sveuciliste Josipa Jurja Strossmayera u Osijeku",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/ffos/ffos-pravilnik-radovi-2025-procisceni.pdf",
+    "snapshotHash": "eeb985fe742f0ffff2e2e9a3421515737c09f79a63bcccf31206b097a56b327a",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "Skenirani PDF, 15 str., bez tekstnog sloja. OCR pratitelj (scripts/ocr-snapshot.mjs) i ocrTranscript: OCR prijepis snimke pripremio je i vizualno provjerio agent po nalogu vlasnika od 2026-12-09 (odluka 4): svaka citirana recenica usporedjena je s renderom stranice PDF-a. Upis ocrTranscript s imenom vlasnika je nalog vlasnika u toj odluci (\"OCR prijepis uz vizualnu provjeru agenta\"). Faculty-wide (ne samo jedan odsjek), vrijedi za sve FFOS zavrsne i diplomske radove. Cl. 8(1): rad se pise prema uputama na kraju Pravilnika i prema uputama mentora. Prilog 1 (zavrsni, PDF str. 10) i Prilog 3 (diplomski, PDF str. 12): A4, rubnice lijeva 25 mm, desna 20 mm, gornja i donja 25 mm; Times New Roman ILI Calibri ILI Arial 12 tocaka, prored 1,5; opseg zavrsnog 30 000 do 40 000 znakova s prazninama, diplomskog 60 000 do 100 000 znakova s prazninama (bez sazetka, sadrzaja, literature, priloga); pohrana u PDF/A. Zamjenjuje stariju snimku ffos-pravilnik-radovi (sijecanj 2019.: samo Times New Roman i opseg zavrsnog 15 do 20 stranica).",
+    "ocrTranscript": {
+      "textHash": "531df183b9f5ae56d8fc18d1d3422502665026e462f97186154f240665d95579",
+      "verifiedBy": "Daniel Risavi",
+      "verifiedAt": "2026-12-09"
+    }
+  },
+  {
     "id": "fazos-upute-zavrsni-2024",
     "kind": "guidelines",
     "title": "Upute za izradu zavrsnog rada (FAZOS, 2024)",
