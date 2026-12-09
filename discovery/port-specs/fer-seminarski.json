@@ -1,0 +1,87 @@
+{
+  "faculty": "fer",
+  "institution": "unizg",
+  "catalogPrograms": [],
+  "sources": [
+    {
+      "id": "fer-seminar-upute",
+      "kind": "program-page",
+      "title": "Upute za pisanje seminara (FER, kolegij Seminar)",
+      "url": "https://www.fer.unizg.hr/predmet/seminar/upute",
+      "publisher": "Fakultet elektrotehnike i racunarstva Sveucilista u Zagrebu",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/fer/fer-seminar-upute.html",
+      "snapshotHash": "b17762314ba94f11003e994eb68ffd94b2facaaa38d93e34831c20ea25b9da15",
+      "validityClass": "volatile",
+      "lastChecked": "2026-12-09",
+      "note": "Sluzbena stranica kolegija Seminar na fer.unizg.hr (Upute za pisanje seminara). Sadrzaj stranice ekstrahiran u fer-seminar-upute.txt uz snimku; citati se provjeravaju nad tim tekstom. Razina je kolegij, ne faculty-wide pravilnik: authority mentor-or-course. Pisani seminar se pise \"prema zadanom predlosku\" koji nije dio ove stranice pa oblikovanje (font, margine, prored) nije propisano ovdje. Savjeti_za_oblikovanje_studentskih_radova_20170312.pdf na fer.unizg.hr vraca 401 (zasticeno), nije dohvaceno."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "fer-seminarski",
+      "unitId": "fer",
+      "programs": [],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "Fakultet elektrotehnike i računarstva (kolegij Seminar), seminarski rad",
+      "verifiedAt": null,
+      "documentDate": null,
+      "rules": {
+        "pageMin": 10,
+        "pageMax": 15,
+        "requiredSections": [
+          {
+            "key": "uvod",
+            "label": "uvod",
+            "terms": [
+              "uvod"
+            ]
+          },
+          {
+            "key": "zakljucak",
+            "label": "zaključak",
+            "terms": [
+              "zaključak",
+              "zakljucak"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "literatura",
+            "terms": [
+              "literatura"
+            ]
+          },
+          {
+            "key": "sazetak",
+            "label": "sažetak",
+            "terms": [
+              "sažetak",
+              "sazetak"
+            ]
+          }
+        ]
+      },
+      "facts": [],
+      "note": "Opseg: kolegij Seminar (stranica kolegija na fer.unizg.hr), ne faculty-wide pravilnik; razina studija nije potvrdjena stranicom (postoji i seminar_dipl, nedostupan). Oblikovanje (font, margine, prored) nije propisano jer se rad pise \"prema zadanom predlosku\" koji stranica ne sadrzi. Stil citiranja (autor, godina u zagradi) nije kodiran jer nema odgovarajuceg checkId stila.",
+      "sources": [
+        {
+          "title": "Upute za pisanje seminara (FER, kolegij Seminar)",
+          "url": "https://www.fer.unizg.hr/predmet/seminar/upute"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za pisanje seminara (FER, kolegij Seminar)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Opseg seminara",
+        "Poglavlja seminara"
+      ],
+      "advisoryScope": []
+    }
+  ]
+}
