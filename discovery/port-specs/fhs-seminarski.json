@@ -1,0 +1,80 @@
+{
+  "faculty": "fhs",
+  "institution": "unizg",
+  "catalogPrograms": [],
+  "sources": [
+    {
+      "id": "fhs-povijest-upute-seminarski-2013",
+      "kind": "guidelines",
+      "title": "Upute za izradu seminarskog rada iz podrucja stare i moderne povijesti (Hrvatski studiji, Odjel za povijest, 2013.)",
+      "url": "https://www.fhs.unizg.hr/_download/repository/Upute_za_pisanje_radova_iz_stare_i_srednjovjekovne_povijesti.doc",
+      "publisher": "Fakultet hrvatskih studija Sveucilista u Zagrebu, Odjel za povijest",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/fhs/fhs-povijest-upute-seminarski-2013.doc",
+      "snapshotHash": "c34f54d8b00c3ace098c28f6bc4b0c45c0711d45d436fb2e7f0718d536d42c85",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Sluzbene upute Odjela za povijest FHS-a (Word dokument iz 2013., naslov u dokumentu: seminarski rad iz podrucja stare i moderne povijesti). Tekst ekstrahiran LibreOfficeom u UTF-8 i pohranjen uz snimku kao fhs-povijest-upute-seminarski-2013.txt; citati se provjeravaju nad tim tekstom. Opseg: Odjel za povijest (stara i moderna povijest), ne cijeli fakultet. Dokument na jednom mjestu govori i o diplomskom radu (kopirani predlozak)."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "fhs-povijest-seminarski",
+      "unitId": "fhs",
+      "programs": [
+        "Povijest"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "Fakultet hrvatskih studija (Odjel za povijest), seminarski rad",
+      "verifiedAt": null,
+      "documentDate": null,
+      "rules": {
+        "font": [
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "margins": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 2.5
+        },
+        "justify": true,
+        "pageMin": 15,
+        "pageMax": 20,
+        "recommendedCitation": "chicago-notes"
+      },
+      "facts": [],
+      "note": "Opseg: Odjel za povijest FHS-a, seminarski rad iz podrucja stare i moderne povijesti (dokument iz 2013.). Novije fakultetske upute FHS-a (2021.-2026.) odnose se na zavrsni i diplomski rad, ne na seminarski, pa ne nadjacavaju ovaj izvor. Margine imaju kvalifikator \"uglavnom\" u citatu; opseg 15-20 stranica odnosi se samo na pisani tekst (bez sadrzaja, priloga i literature). Dokument jednom spominje diplomski rad (kopirani predlozak).",
+      "sources": [
+        {
+          "title": "Upute za izradu seminarskog rada iz podrucja stare i moderne povijesti (Hrvatski studiji, Odjel za povijest, 2013.)",
+          "url": "https://www.fhs.unizg.hr/_download/repository/Upute_za_pisanje_radova_iz_stare_i_srednjovjekovne_povijesti.doc"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za izradu seminarskog rada iz podrucja stare i moderne povijesti (Hrvatski studiji, Odjel za povijest, 2013.)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Vrsta slova",
+        "Veličina slova",
+        "Veličina slova bilješki",
+        "Prored",
+        "Prored bilješki",
+        "Margine",
+        "Obostrano poravnanje",
+        "Numeracija stranica",
+        "Opseg seminarskog rada",
+        "Bilješke prema Chicago stilu"
+      ],
+      "advisoryScope": []
+    }
+  ]
+}

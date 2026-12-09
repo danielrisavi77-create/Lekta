@@ -3988,5 +3988,83 @@
     "validityClass": "volatile",
     "lastChecked": "2026-10-05",
     "note": "Snimka identitetskog dokaza Upisnika (workflow lekta-upisnik-identitet). Point-in-time; citat provjerava gard citata u snimci."
+  },
+  {
+    "id": "alu-okiru-upute-seminarski-2025",
+    "kind": "guidelines",
+    "title": "Upute za izradu seminarskog rada (ALU, Odsjek za konzerviranje i restauriranje umjetnina, 2012., izmjene 2025.)",
+    "url": "https://www.alu.hr/alu/cms/upload/okiru/strucni_tekstovi/OKIRU_upute_seminarski_NPoloski_BHKavazovic_izmjena_2025.pdf",
+    "publisher": "Akademija likovnih umjetnosti Sveucilista u Zagrebu, Odsjek za konzerviranje i restauriranje umjetnina",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/alu/alu-okiru-upute-seminarski-2025.pdf",
+    "snapshotHash": "fd2b0a520f3af4d7c5de0e1a2ffb641e18a5638c1fc08ebde8ca884b7dc6a177",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "Sluzbene upute Odsjeka (OKIRU) za seminarski rad, izmjene kolovoz 2025. Tekstualni sloj, citano izravno. Normativ stranice (\"kartica teksta\") definira A4, margine 2,5, prored 1,5, TNR 12; to je definicija kartice za brojanje opsega, ne izricita obveza oblikovanja pa modalitet ostaje za rucnu odluku. Opseg odsjecni (odsjek, ne cijela Akademija)."
+  },
+  {
+    "id": "fhs-povijest-upute-seminarski-2013",
+    "kind": "guidelines",
+    "title": "Upute za izradu seminarskog rada iz podrucja stare i moderne povijesti (Hrvatski studiji, Odjel za povijest, 2013.)",
+    "url": "https://www.fhs.unizg.hr/_download/repository/Upute_za_pisanje_radova_iz_stare_i_srednjovjekovne_povijesti.doc",
+    "publisher": "Fakultet hrvatskih studija Sveucilista u Zagrebu, Odjel za povijest",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/fhs/fhs-povijest-upute-seminarski-2013.doc",
+    "snapshotHash": "c34f54d8b00c3ace098c28f6bc4b0c45c0711d45d436fb2e7f0718d536d42c85",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "Sluzbene upute Odjela za povijest FHS-a (Word dokument iz 2013., naslov u dokumentu: seminarski rad iz podrucja stare i moderne povijesti). Tekst ekstrahiran LibreOfficeom u UTF-8 i pohranjen uz snimku kao fhs-povijest-upute-seminarski-2013.txt; citati se provjeravaju nad tim tekstom. Opseg: Odjel za povijest (stara i moderna povijest), ne cijeli fakultet. Dokument na jednom mjestu govori i o diplomskom radu (kopirani predlozak)."
+  },
+  {
+    "id": "fsb-upute-radovi-2021",
+    "kind": "guidelines",
+    "title": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2021.)",
+    "url": "https://www.fsb.unizg.hr/index.php?dir=atlantis%2Fweb%2Fsites%2Ffsbonline%2Fnewsboard%2F334%2F34260%2F&file=upute_za_pisanje_radova_2021.pdf",
+    "publisher": "Katedra za preradu polimera, Fakultet strojarstva i brodogradnje Sveucilista u Zagrebu",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/fsb/fsb-upute-radovi-2021.pdf",
+    "snapshotHash": "a7845943261f7f6fbc9d303c6da0ded25e8b3599ff1e06ff99e7c5b126fda4a7",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "Novija verzija dokumenta koji registar vec drzi kao fsb-upute-radovi-2020 (oblikovna pravila ista, 2021. izostavlja dio o CD-u). Autorski dokument jedne Katedre, ne faculty-wide pravilnik: authority general. Najnoviji vrijedi. Tekstualni sloj, citano izravno."
+  },
+  {
+    "id": "fer-seminar-upute",
+    "kind": "program-page",
+    "title": "Upute za pisanje seminara (FER, kolegij Seminar)",
+    "url": "https://www.fer.unizg.hr/predmet/seminar/upute",
+    "publisher": "Fakultet elektrotehnike i racunarstva Sveucilista u Zagrebu",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/fer/fer-seminar-upute.html",
+    "snapshotHash": "b17762314ba94f11003e994eb68ffd94b2facaaa38d93e34831c20ea25b9da15",
+    "validityClass": "volatile",
+    "lastChecked": "2026-12-09",
+    "note": "Sluzbena stranica kolegija Seminar na fer.unizg.hr (Upute za pisanje seminara). Sadrzaj stranice ekstrahiran u fer-seminar-upute.txt uz snimku; citati se provjeravaju nad tim tekstom. Razina je kolegij, ne faculty-wide pravilnik: authority mentor-or-course. Pisani seminar se pise \"prema zadanom predlosku\" koji nije dio ove stranice pa oblikovanje (font, margine, prored) nije propisano ovdje. Savjeti_za_oblikovanje_studentskih_radova_20170312.pdf na fer.unizg.hr vraca 401 (zasticeno), nije dohvaceno."
+  },
+  {
+    "id": "ffzg-etnologija-upute-seminarski",
+    "kind": "guidelines",
+    "title": "Upute za pisanje seminarskog rada (Filozofski fakultet, Odsjek za etnologiju i kulturnu antropologiju)",
+    "url": "https://etno.ffzg.unizg.hr/wp-content/uploads/2013/10/UPUTE-SEMINARSKI-RAD-EKA.pdf",
+    "publisher": "Filozofski fakultet Sveucilista u Zagrebu, Odsjek za etnologiju i kulturnu antropologiju",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/ffzg/ffzg-etnologija-upute-seminarski.pdf",
+    "snapshotHash": "241a79fcb1c0b27a1f291a37cdfb94348cc46e096010e9302767f3edade42683",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "Sluzbene upute Odsjeka za seminarski rad (preddiplomska i diplomska razina). Dokument je nedatiran; primjer citata iz 2014. pa je nastao najranije 2014. iako URL nosi 2013/10. Tekstualni sloj PDF-a mijenja slovo c s kvacicom u znak \"ĉ\" (npr. \"veliĉina\", \"toĉaka\"); citati su doslovni prema sloju. Opseg se izrazava u karticama (7 do 16), ne u stranicama pa nije upisan kao page-count."
+  },
+  {
+    "id": "ffrz-upute-seminarski-semestralni-2022",
+    "kind": "guidelines",
+    "title": "Upute za pisanje seminarskih i semestralnih radova (Fakultet filozofije i religijskih znanosti, 2022.)",
+    "url": "https://www.ffrz.unizg.hr/wp-content/uploads/2022/09/Upute-za-pisanje-seminarskih-i-semestralnih-radova.pdf",
+    "publisher": "Fakultet filozofije i religijskih znanosti Sveucilista u Zagrebu",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/ffrz/ffrz-upute-seminarski-semestralni-2022.pdf",
+    "snapshotHash": "f953210c5b5ea5165ce10c66ec2eb4885be796c9df4358cbc8252ea8a7483a31",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "TREBA OCR: 8 stranica, skeniran PDF bez tekstualnog sloja (pdftotext i PyMuPDF vracaju prazno). Fakultetske upute za seminarske i semestralne radove, objavljene na stranicama preddiplomskog i diplomskog studija. Nacrt nije izradjen dok vlasnik ne upise ocrTranscript."
   }
 ]

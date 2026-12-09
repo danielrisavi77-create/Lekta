@@ -1,0 +1,74 @@
+{
+  "faculty": "fsb",
+  "institution": "unizg",
+  "catalogPrograms": [],
+  "sources": [
+    {
+      "id": "fsb-upute-radovi-2021",
+      "kind": "guidelines",
+      "title": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2021.)",
+      "url": "https://www.fsb.unizg.hr/index.php?dir=atlantis%2Fweb%2Fsites%2Ffsbonline%2Fnewsboard%2F334%2F34260%2F&file=upute_za_pisanje_radova_2021.pdf",
+      "publisher": "Katedra za preradu polimera, Fakultet strojarstva i brodogradnje Sveucilista u Zagrebu",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/fsb/fsb-upute-radovi-2021.pdf",
+      "snapshotHash": "a7845943261f7f6fbc9d303c6da0ded25e8b3599ff1e06ff99e7c5b126fda4a7",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Novija verzija dokumenta koji registar vec drzi kao fsb-upute-radovi-2020 (oblikovna pravila ista, 2021. izostavlja dio o CD-u). Autorski dokument jedne Katedre, ne faculty-wide pravilnik: authority general. Najnoviji vrijedi. Tekstualni sloj, citano izravno."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "fsb-polimeri-seminarski",
+      "unitId": "fsb",
+      "programs": [],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "Fakultet strojarstva i brodogradnje (Katedra za preradu polimera), seminarski rad",
+      "verifiedAt": null,
+      "documentDate": null,
+      "rules": {
+        "font": [
+          "Times New Roman",
+          "Arial"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "justify": true,
+        "margins": {
+          "top": 2,
+          "right": 2,
+          "bottom": 2,
+          "left": 2.5
+        },
+        "minReferences": 5
+      },
+      "facts": [],
+      "note": "Opseg: Katedra za preradu polimera (autorski dokument jedne Katedre objavljen na fsb.unizg.hr), ne faculty-wide pravilnik: authority general. Isti sadrzaj oblikovanja vec pokriva profil fsb-opci-akademski-rad na izvoru 2020.; ovaj profil veze seminarski rad na novije izdanje (2021.), najnoviji vrijedi. Font je \"Times New Roman, Arial ili sl.\" (izbor). Margine: lijeva 2,5 cm, ostale 2 cm. Minimalno 5 izvora vrijedi za izvore na stranim jezicima.",
+      "sources": [
+        {
+          "title": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2021.)",
+          "url": "https://www.fsb.unizg.hr/index.php?dir=atlantis%2Fweb%2Fsites%2Ffsbonline%2Fnewsboard%2F334%2F34260%2F&file=upute_za_pisanje_radova_2021.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2021.)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Veličina slova",
+        "Prored",
+        "Obostrano poravnanje",
+        "Margine",
+        "Najmanji broj literaturnih izvora"
+      ],
+      "advisoryScope": [
+        "Vrsta slova (izbor)"
+      ]
+    }
+  ]
+}
