@@ -58,14 +58,26 @@ describe('lokalni panel: re-check prije isporuke', () => {
   });
 });
 
-describe('serverski put: regresija demotira popravljeni dokument', () => {
-  it('izvorni dokument postaje glavni gumb kad je regresija dokazana', () => {
-    expect(APP).toContain('class="btn btn-primary" data-repair-original');
+describe('serverski put: isporuka tek nakon provjere regresija', () => {
+  // Izvrsni dokaz izgleda isporuke je tests/server-repair-delivery.test.ts; ovdje se cuva samo
+  // REDOSLIJED u toku panela, jer je vezan uz DOM, mrezu i ponovnu analizu.
+  it('gumb za preuzimanje popravljenog nastaje tek NAKON detectPassRegressions', () => {
+    const regressionAt = APP.search(/detectPassRegressions\(r\.checks,res\.checks\)/);
+    const deliveryAt = APP.search(/deliveryBox\.innerHTML=serverRepairDeliveryHtml\(verdict\)/);
+    expect(regressionAt, 'provjera regresija mora postojati u serverskom toku').toBeGreaterThan(-1);
+    expect(deliveryAt, 'isporuka mora postojati u serverskom toku').toBeGreaterThan(-1);
+    expect(deliveryAt).toBeGreaterThan(regressionAt);
   });
 
-  it('popravljeni gumb ostaje dostupan, ali kao sporedan izbor', () => {
-    expect(APP).toContain("fixedBtn.textContent='Ipak preuzmi popravljeni dokument'");
-    expect(APP).toContain("fixedBtn.className='btn btn-secondary btn-sm'");
+  it('prvi sazetak ne nosi gumb za preuzimanje', () => {
+    const dl = APP.match(/const dl=`([^`]*)`;/)?.[1] ?? null;
+    expect(dl).not.toBeNull();
+    expect(dl).not.toContain('data-repair-download');
+  });
+
+  it('pad ponovne analize ne tvrdi da je dokument preuzet', () => {
+    expect(APP).not.toContain('Popravljeni dokument je preuzet.');
+    expect(APP).toContain("class=\"btn btn-primary\" data-repair-original");
   });
 });
 
