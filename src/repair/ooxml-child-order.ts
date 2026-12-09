@@ -12,14 +12,14 @@
  */
 
 /** CT_SectPr. `headerReference` i `footerReference` su xsd:choice, pa dijele isto mjesto. */
-export const SECT_PR_ORDER: readonly string[] = [
+const SECT_PR_ORDER: readonly string[] = [
   'headerReference|footerReference', 'footnotePr', 'endnotePr', 'type', 'pgSz', 'pgMar', 'paperSrc',
   'pgBorders', 'lnNumType', 'pgNumType', 'cols', 'formProt', 'vAlign', 'noEndnote', 'titlePg',
   'textDirection', 'bidi', 'rtlGutter', 'docGrid', 'printerSettings', 'sectPrChange',
 ];
 
 /** CT_PPr (nadskup CT_PPrBase i CT_PPrGeneral, koji dijele isti poredak). */
-export const P_PR_ORDER: readonly string[] = [
+const P_PR_ORDER: readonly string[] = [
   'pStyle', 'keepNext', 'keepLines', 'pageBreakBefore', 'framePr', 'widowControl', 'numPr',
   'suppressLineNumbers', 'pBdr', 'shd', 'tabs', 'suppressAutoHyphens', 'kinsoku', 'wordWrap',
   'overflowPunct', 'topLinePunct', 'autoSpaceDE', 'autoSpaceDN', 'bidi', 'adjustRightInd',
@@ -33,7 +33,7 @@ export const P_PR_ORDER: readonly string[] = [
  * CT_ParaRPr (svojstva oznake odlomka) i ondje stoje NA POCETKU; u CT_RPr ih nema, pa jedan
  * poredak vrijedi za oba.
  */
-export const R_PR_ORDER: readonly string[] = [
+const R_PR_ORDER: readonly string[] = [
   'ins', 'del', 'moveFrom', 'moveTo',
   'rStyle', 'rFonts', 'b', 'bCs', 'i', 'iCs', 'caps', 'smallCaps', 'strike', 'dstrike', 'outline',
   'shadow', 'emboss', 'imprint', 'noProof', 'snapToGrid', 'vanish', 'webHidden', 'color', 'spacing',
@@ -99,6 +99,27 @@ export function childOrderViolations(xml: string): ChildOrderViolation[] {
 const TOKEN_SRC = String.raw`<!--[\s\S]*?-->|<!\[CDATA\[[\s\S]*?\]\]>|<\?[\s\S]*?\?>|<(\/?)([A-Za-z_][\w:.-]*)((?:\s+[^\s=/>]+\s*=\s*(?:"[^"]*"|'[^']*'))*)\s*(\/?)>`;
 
 /**
+ * Elementi kontejnera s dubinom: otvarajuci tag nosi dubinu PRIJE ulaska (izravna djeca korijena
+ * imaju 1), zatvarajuci dubinu NAKON izlaska (zatvaranje korijena ima 0).
+ */
+interface ElementToken { name: string; closing: boolean; selfClosing: boolean; index: number; end: number; depth: number }
+
+function* elementTokens(xml: string): Generator<ElementToken> {
+  const tokenRe = new RegExp(TOKEN_SRC, 'g');
+  let depth = 0;
+  let match: RegExpExecArray | null;
+  while ((match = tokenRe.exec(xml)) !== null) {
+    const name = match[2];
+    if (!name) continue;
+    const closing = match[1] === '/';
+    const selfClosing = !closing && match[4] === '/';
+    if (closing) depth -= 1;
+    yield { name, closing, selfClosing, index: match.index, end: tokenRe.lastIndex, depth };
+    if (!closing && !selfClosing) depth += 1;
+  }
+}
+
+/**
  * Umetni `childXml` (element `w:<childLocal>`) u cijeli element `parentXml` (`w:sectPr`, `w:pPr`
  * ili `w:rPr`, upareni ili samozatvarajuci oblik) na mjesto koje propisuje shema: ispred prvog
  * IZRAVNOG djeteta koje po poretku dolazi iza njega, inace ispred zatvarajuceg taga. Ugnijezdena
@@ -111,22 +132,11 @@ export function insertChildInSchemaOrder(parentXml: string, parentLocal: 'sectPr
   if (childPos === undefined) return null;
   const selfClosing = new RegExp(`^<w:${parentLocal}\\b((?:\\s+[^\\s=/>]+\\s*=\\s*(?:"[^"]*"|'[^']*'))*)\\s*/>$`).exec(parentXml);
   if (selfClosing) return `<w:${parentLocal}${selfClosing[1]}>${childXml}</w:${parentLocal}>`;
-  const tokenRe = new RegExp(TOKEN_SRC, 'g');
-  let depth = 0;
-  let match: RegExpExecArray | null;
-  while ((match = tokenRe.exec(parentXml)) !== null) {
-    const name = match[2];
-    if (!name) continue;
-    if (match[1] === '/') {
-      depth -= 1;
-      if (depth === 0) return parentXml.slice(0, match.index) + childXml + parentXml.slice(match.index);
-      continue;
+  for (const token of elementTokens(parentXml)) {
+    const pos = !token.closing && token.depth === 1 && token.name.startsWith('w:') ? order.get(token.name.slice(2)) : undefined;
+    if ((token.closing && token.depth === 0) || (pos !== undefined && pos > childPos)) {
+      return parentXml.slice(0, token.index) + childXml + parentXml.slice(token.index);
     }
-    if (depth === 1 && name.startsWith('w:')) {
-      const pos = order.get(name.slice(2));
-      if (pos !== undefined && pos > childPos) return parentXml.slice(0, match.index) + childXml + parentXml.slice(match.index);
-    }
-    if (match[4] !== '/') depth += 1;
   }
   return null;
 }
@@ -136,25 +146,14 @@ export function insertChildInSchemaOrder(parentXml: string, parentLocal: 'sectPr
  * Ugnijezdeni istoimeni element (npr. `w:spacing` u `w:rPr` unutar `w:pPr`) se ne dira.
  */
 export function upsertChildInSchemaOrder(parentXml: string, parentLocal: 'sectPr' | 'pPr' | 'rPr', childXml: string, childLocal: string): string | null {
-  const tokenRe = new RegExp(TOKEN_SRC, 'g');
-  let depth = 0;
+  const target = `w:${childLocal}`;
   let start = -1;
-  let match: RegExpExecArray | null;
-  while ((match = tokenRe.exec(parentXml)) !== null) {
-    const name = match[2];
-    if (!name) continue;
-    if (match[1] === '/') {
-      depth -= 1;
-      if (start >= 0 && depth === 1 && name === `w:${childLocal}`) {
-        return parentXml.slice(0, start) + childXml + parentXml.slice(tokenRe.lastIndex);
-      }
-      continue;
+  for (const token of elementTokens(parentXml)) {
+    if (token.depth !== 1 || token.name !== target) continue;
+    if (token.closing ? start >= 0 : token.selfClosing && start < 0) {
+      return parentXml.slice(0, token.closing ? start : token.index) + childXml + parentXml.slice(token.end);
     }
-    if (depth === 1 && start < 0 && name === `w:${childLocal}`) {
-      if (match[4] === '/') return parentXml.slice(0, match.index) + childXml + parentXml.slice(tokenRe.lastIndex);
-      start = match.index;
-    }
-    if (match[4] !== '/') depth += 1;
+    if (!token.closing && start < 0) start = token.index;
   }
   return insertChildInSchemaOrder(parentXml, parentLocal, childXml, childLocal);
 }

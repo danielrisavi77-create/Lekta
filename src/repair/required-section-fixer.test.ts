@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { extractBodyParagraphs } from '../analysis/typography-structure';
 import { requiredSectionFixer, type RequiredSectionFixParams } from './required-section-fixer';
+import { childOrderViolations } from './ooxml-child-order';
 
 const body = '<w:p><w:pPr><w:pStyle w:val="Heading1"/></w:pPr><w:r><w:t>Uvod</w:t></w:r></w:p><w:sectPr/>';
 const documentXml = `<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>${body}</w:body></w:document>`;
@@ -17,6 +18,9 @@ describe('required section fixer', () => {
     expect(result.parts.documentXml).toContain('commentRangeStart');
     expect(result.parts.addedPackageParts?.[0].name).toBe('word/comments.xml');
     expect(result.parts.contentTypesXml).toContain('/word/comments.xml');
+    // CT_PPr je xsd:sequence: `w:numPr` ide iza `w:pStyle` i `w:keepNext`, inace vrata integriteta
+    // (`checkSchemaChildOrder`) odbiju cijeli popravak i vrate ulazne bajtove.
+    expect(childOrderViolations(result.parts.documentXml)).toEqual([]);
   });
 
 
