@@ -18,7 +18,8 @@
       "sourcePage": null,
       "quote": "Page setup - Paper size: Top: 3,5 Bottom: 3 Left: 3 Right: 3 Gutter: 0,5 Header: 2 Footer: 2 Prored: 1,5 cm Slova u tekstu: Times new roman 12, justify (obostrano poravnato)",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Ostaje draft: dokument vrijedi samo za kolegije Katedre drustvenih znanosti (razina kolegija, authority general nije potvrdjen), a izvor je iz 2006/07; prored u izvoru je \"1,5 cm\" (jedinica nejasna)."
     },
     {
       "ruleId": "ufri-katedra-druzstvenih-seminarski--font-size",
@@ -37,7 +38,8 @@
       "sourcePage": null,
       "quote": "Page setup - Paper size: Top: 3,5 Bottom: 3 Left: 3 Right: 3 Gutter: 0,5 Header: 2 Footer: 2 Prored: 1,5 cm Slova u tekstu: Times new roman 12, justify (obostrano poravnato)",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Ostaje draft: dokument vrijedi samo za kolegije Katedre drustvenih znanosti (razina kolegija, authority general nije potvrdjen), a izvor je iz 2006/07; prored u izvoru je \"1,5 cm\" (jedinica nejasna)."
     },
     {
       "ruleId": "ufri-katedra-druzstvenih-seminarski--justify",
@@ -54,7 +56,8 @@
       "sourcePage": null,
       "quote": "Page setup - Paper size: Top: 3,5 Bottom: 3 Left: 3 Right: 3 Gutter: 0,5 Header: 2 Footer: 2 Prored: 1,5 cm Slova u tekstu: Times new roman 12, justify (obostrano poravnato)",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Ostaje draft: dokument vrijedi samo za kolegije Katedre drustvenih znanosti (razina kolegija, authority general nije potvrdjen), a izvor je iz 2006/07; prored u izvoru je \"1,5 cm\" (jedinica nejasna)."
     },
     {
       "ruleId": "ufri-katedra-druzstvenih-seminarski--line-spacing",
@@ -71,7 +74,8 @@
       "sourcePage": null,
       "quote": "Page setup - Paper size: Top: 3,5 Bottom: 3 Left: 3 Right: 3 Gutter: 0,5 Header: 2 Footer: 2 Prored: 1,5 cm Slova u tekstu: Times new roman 12, justify (obostrano poravnato)",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Ostaje draft: dokument vrijedi samo za kolegije Katedre drustvenih znanosti (razina kolegija, authority general nije potvrdjen), a izvor je iz 2006/07; prored u izvoru je \"1,5 cm\" (jedinica nejasna)."
     },
     {
       "ruleId": "ufri-katedra-druzstvenih-seminarski--margins",
@@ -93,7 +97,8 @@
       "sourcePage": null,
       "quote": "Page setup - Paper size: Top: 3,5 Bottom: 3 Left: 3 Right: 3 Gutter: 0,5 Header: 2 Footer: 2 Prored: 1,5 cm Slova u tekstu: Times new roman 12, justify (obostrano poravnato)",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Ostaje draft: dokument vrijedi samo za kolegije Katedre drustvenih znanosti (razina kolegija, authority general nije potvrdjen), a izvor je iz 2006/07; prored u izvoru je \"1,5 cm\" (jedinica nejasna)."
     },
     {
       "ruleId": "ufri-katedra-druzstvenih-seminarski--required-sections",
@@ -140,7 +145,8 @@
       "sourcePage": null,
       "quote": "2. DIJELOVI SEMINARSKOG RADA I. Uvod - Jasna i precizna odredba teme - Način na koji će se tema obrađivati (pr. teorijski pristup, metode …) - Razlozi odabira teme II. Razrada (diskusija) - Formulacija teze, argumentiranje teze i protuargumenti III. Zaključak - Kritička (pro-)ocjena rada IV. Literatura",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Ostaje draft: dokument vrijedi samo za kolegije Katedre drustvenih znanosti (razina kolegija, authority general nije potvrdjen), a izvor je iz 2006/07; prored u izvoru je \"1,5 cm\" (jedinica nejasna)."
     }
   ],
   "generatedAt": "2026-12-09",

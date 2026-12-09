@@ -17,12 +17,14 @@
       "sourceId": "fet-naputak-seminarski-2016",
       "sourcePage": "PDF str. 1",
       "quote": "Glavni dio teksta rada treba pisati fontom Arial, veličine slova 12 uz prored 1,5 i normalne margine (sve po 2,5 cm).",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e"
+      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "fetpu-seminarski--font-size",
@@ -38,12 +40,14 @@
       "sourceId": "fet-naputak-seminarski-2016",
       "sourcePage": "PDF str. 1",
       "quote": "Glavni dio teksta rada treba pisati fontom Arial, veličine slova 12 uz prored 1,5 i normalne margine (sve po 2,5 cm).",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e"
+      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "fetpu-seminarski--line-spacing",
@@ -59,12 +63,14 @@
       "sourceId": "fet-naputak-seminarski-2016",
       "sourcePage": "PDF str. 1",
       "quote": "Glavni dio teksta rada treba pisati fontom Arial, veličine slova 12 uz prored 1,5 i normalne margine (sve po 2,5 cm).",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e"
+      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "fetpu-seminarski--margins",
@@ -85,12 +91,14 @@
       "sourceId": "fet-naputak-seminarski-2016",
       "sourcePage": "PDF str. 1",
       "quote": "Glavni dio teksta rada treba pisati fontom Arial, veličine slova 12 uz prored 1,5 i normalne margine (sve po 2,5 cm).",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e"
+      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "fetpu-seminarski--justify",
@@ -106,12 +114,14 @@
       "sourceId": "fet-naputak-seminarski-2016",
       "sourcePage": "PDF str. 1",
       "quote": "Rad treba pisati s obostranim poravnanjem",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e"
+      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "fetpu-seminarski--page-numbers",
@@ -127,12 +137,14 @@
       "sourceId": "fet-naputak-seminarski-2016",
       "sourcePage": "PDF str. 1",
       "quote": "stranice numerirati u donjem desnom uglu počevši od poglavlja Uvod.",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e"
+      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "fetpu-seminarski--page-number-start-at-intro",
@@ -148,18 +160,20 @@
       "sourceId": "fet-naputak-seminarski-2016",
       "sourcePage": "PDF str. 1",
       "quote": "stranice numerirati u donjem desnom uglu počevši od poglavlja Uvod.",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e"
+      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "fetpu-seminarski--page-count",
-      "modality": "recommendation",
+      "modality": "obligation",
       "scope": "whole",
-      "modalitySource": "mechanical",
+      "modalitySource": "human",
       "checkId": "page-count",
       "value": {
         "min": 10,
@@ -172,12 +186,14 @@
       "sourceId": "fet-naputak-seminarski-2016",
       "sourcePage": "PDF str. 1",
       "quote": "Preporučljiv opseg seminarskog rada je 10 – 15 stranica računajući od početka Uvoda do kraja Zaključka.",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e"
+      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6)."
     },
     {
       "ruleId": "fetpu-seminarski--toc",
@@ -193,12 +209,14 @@
       "sourceId": "fet-naputak-seminarski-2016",
       "sourcePage": "PDF str. 2",
       "quote": "Na posebnoj stranici naslovljenoj Sadržaj se navodi popis naslova svih poglavlja i podpoglavlja u radu",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e"
+      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "fetpu-seminarski--required-sections-intro",
@@ -222,12 +240,14 @@
       "sourceId": "fet-naputak-seminarski-2016",
       "sourcePage": "PDF str. 2",
       "quote": "Uvodom započinje svaki seminarski rad i on se smatra prvim poglavljem rada te sukladno tome i započinje numeracija stranica, kao i numeracija naslova poglavlja (uvijek započinje sa 1. Uvod).",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e"
+      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "fetpu-seminarski--required-sections-references",
@@ -252,18 +272,20 @@
       "sourceId": "fet-naputak-seminarski-2016",
       "sourcePage": "PDF str. 3",
       "quote": "U popisu korištene literature navode se bibliografski izvori korišteni pri izradi",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e"
+      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "fetpu-seminarski--heading-rules",
-      "modality": "recommendation",
+      "modality": "obligation",
       "scope": "heading",
-      "modalitySource": "mechanical",
+      "modalitySource": "human",
       "checkId": "heading-rules",
       "value": {
         "maxLevel": 3
@@ -275,12 +297,14 @@
       "sourceId": "fet-naputak-seminarski-2016",
       "sourcePage": "PDF str. 3",
       "quote": "Treba izbjegavati pisanje seminarskih radova na više od tri naslovne razine.",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e"
+      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6)."
     },
     {
       "ruleId": "fetpu-seminarski--element-caption-labels",
@@ -302,12 +326,14 @@
       "sourceId": "fet-naputak-seminarski-2016",
       "sourcePage": "PDF str. 4",
       "quote": "Svaka grupacija prikaza mora biti označena svojom naznakom (Tablica, Grafikon, Slika) i rednim brojem",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e"
+      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "fetpu-seminarski--element-caption-source",
@@ -325,12 +351,14 @@
       "sourceId": "fet-naputak-seminarski-2016",
       "sourcePage": "PDF str. 4",
       "quote": "Ispod svakog prikaza mora se neizostavno označiti izvor podataka.",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e"
+      "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     }
   ]
 }

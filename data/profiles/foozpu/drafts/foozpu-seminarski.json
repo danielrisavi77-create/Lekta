@@ -17,12 +17,14 @@
       "sourceId": "fooz-upute-seminarski-2023",
       "sourcePage": "PDF str. 4",
       "quote": "vrsta slova (font) treba biti Arial;",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920"
+      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "foozpu-seminarski--font-size",
@@ -38,12 +40,14 @@
       "sourceId": "fooz-upute-seminarski-2023",
       "sourcePage": "PDF str. 4",
       "quote": "veličina slova u tekstu (font size) treba biti 12 točaka, podrubne bilješke (fusnote) trebaju biti 10 točaka, a naslovi i podnaslovi 14 točaka;",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920"
+      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "foozpu-seminarski--footnote-size",
@@ -59,12 +63,14 @@
       "sourceId": "fooz-upute-seminarski-2023",
       "sourcePage": "PDF str. 4",
       "quote": "veličina slova u tekstu (font size) treba biti 12 točaka, podrubne bilješke (fusnote) trebaju biti 10 točaka, a naslovi i podnaslovi 14 točaka;",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920"
+      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "foozpu-seminarski--line-spacing",
@@ -80,12 +86,14 @@
       "sourceId": "fooz-upute-seminarski-2023",
       "sourcePage": "PDF str. 4",
       "quote": "prored treba biti 1,5 u glavnom tekstu rada, a jednostruki (1) u podrubnim bilješkama (fusnotama);",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920"
+      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "foozpu-seminarski--footnote-spacing",
@@ -101,12 +109,14 @@
       "sourceId": "fooz-upute-seminarski-2023",
       "sourcePage": "PDF str. 4",
       "quote": "prored treba biti 1,5 u glavnom tekstu rada, a jednostruki (1) u podrubnim bilješkama (fusnotama);",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920"
+      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "foozpu-seminarski--justify",
@@ -122,12 +132,14 @@
       "sourceId": "fooz-upute-seminarski-2023",
       "sourcePage": "PDF str. 4",
       "quote": "tekst treba biti obostrano poravnan (justify) s uvučenim prvim retkom odlomka (1 centimetar);",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920"
+      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "foozpu-seminarski--margins",
@@ -148,12 +160,14 @@
       "sourceId": "fooz-upute-seminarski-2023",
       "sourcePage": "PDF str. 4",
       "quote": "margine trebaju biti po 2,5 centimetara sa svake strane (gore/dolje, lijevo/ desno);",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920"
+      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "foozpu-seminarski--page-numbers",
@@ -169,18 +183,20 @@
       "sourceId": "fooz-upute-seminarski-2023",
       "sourcePage": "PDF str. 4",
       "quote": "stranice u radu trebaju se označiti rednim (arapskim) brojevima u donjem desnom kutu.",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920"
+      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2). Citat kaze \"paginiran/oznaciti brojevima\" (leksicki jaz verifikatora, ne izvora)."
     },
     {
       "ruleId": "foozpu-seminarski--page-count",
-      "modality": "recommendation",
+      "modality": "obligation",
       "scope": "whole",
-      "modalitySource": "mechanical",
+      "modalitySource": "human",
       "checkId": "page-count",
       "value": {
         "min": 12,
@@ -193,12 +209,14 @@
       "sourceId": "fooz-upute-seminarski-2023",
       "sourcePage": "PDF str. 4",
       "quote": "Ovisno o temi, preporučuje se opseg rada od 12 do 15 stranica, odnosno 21.600 do 27.000 slovnih mjesta uključujući razmake.",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920"
+      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6)."
     },
     {
       "ruleId": "foozpu-seminarski--reference-count",
@@ -214,12 +232,14 @@
       "sourceId": "fooz-upute-seminarski-2023",
       "sourcePage": "PDF str. 4",
       "quote": "Za izradu seminara student je obvezan koristiti najmanje 3 različita izvora literature.",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920"
+      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "foozpu-seminarski--toc",
@@ -235,12 +255,14 @@
       "sourceId": "fooz-upute-seminarski-2023",
       "sourcePage": "PDF str. 6",
       "quote": "Sadržaj koji odražava strukturu seminarskog rada tako što prikazuje tematske dijelove rada (poglavlja)",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920"
+      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "foozpu-seminarski--required-sections-intro",
@@ -264,12 +286,14 @@
       "sourceId": "fooz-upute-seminarski-2023",
       "sourcePage": "PDF str. 6",
       "quote": "Uvod u kojem su navedene osnovne naznake teme koja se obrađuje u radu",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920"
+      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "foozpu-seminarski--required-sections-conclusion",
@@ -294,12 +318,14 @@
       "sourceId": "fooz-upute-seminarski-2023",
       "sourcePage": "PDF str. 6",
       "quote": "Zaključak koji je završni dio teksta u kojem se na temelju prethodne rasprave",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920"
+      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "foozpu-seminarski--required-sections-references",
@@ -324,12 +350,14 @@
       "sourceId": "fooz-upute-seminarski-2023",
       "sourcePage": "PDF str. 6",
       "quote": "Popis literature koji sadrži bibliografske podatke o djelima i izvorima korištenim",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920"
+      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     }
   ]
 }

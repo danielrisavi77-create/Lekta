@@ -16,8 +16,13 @@
       "sourceId": "uaos-kmm-upute-studentski-radovi-2019",
       "sourcePage": "1. Opće upute, Format",
       "quote": "Rad treba biti ispisan na papiru formata A4 (210x297)",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "29c9464a04f8529a418f040756b541f688efaa16e8d5ef422e2ddfc04e6067f1",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "uaos-kmm-seminarski--margins",
@@ -38,8 +43,13 @@
       "sourceId": "uaos-kmm-upute-studentski-radovi-2019",
       "sourcePage": "1. Opće upute, Format",
       "quote": "Sve margine teksta iznose 2,5 cm (osim na naslovnoj stranici rada).",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "29c9464a04f8529a418f040756b541f688efaa16e8d5ef422e2ddfc04e6067f1",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "uaos-kmm-seminarski--font",
@@ -57,8 +67,13 @@
       "sourceId": "uaos-kmm-upute-studentski-radovi-2019",
       "sourcePage": "1. Opće upute, Format",
       "quote": "Koristiti se treba slovima Times New Roman.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "29c9464a04f8529a418f040756b541f688efaa16e8d5ef422e2ddfc04e6067f1",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "uaos-kmm-seminarski--font-size",
@@ -74,8 +89,13 @@
       "sourceId": "uaos-kmm-upute-studentski-radovi-2019",
       "sourcePage": "1. Opće upute, Format",
       "quote": "Veličina je slova za naslove 14, za tekst 12, a za fusnote 10.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "29c9464a04f8529a418f040756b541f688efaa16e8d5ef422e2ddfc04e6067f1",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "uaos-kmm-seminarski--footnote-size",
@@ -91,8 +111,13 @@
       "sourceId": "uaos-kmm-upute-studentski-radovi-2019",
       "sourcePage": "1. Opće upute, Format",
       "quote": "Veličina je slova za naslove 14, za tekst 12, a za fusnote 10.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "29c9464a04f8529a418f040756b541f688efaa16e8d5ef422e2ddfc04e6067f1",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "uaos-kmm-seminarski--line-spacing",
@@ -108,8 +133,13 @@
       "sourceId": "uaos-kmm-upute-studentski-radovi-2019",
       "sourcePage": "1. Opće upute, Format",
       "quote": "Treba koristiti prored 1,5.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "29c9464a04f8529a418f040756b541f688efaa16e8d5ef422e2ddfc04e6067f1",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "uaos-kmm-seminarski--page-numbers",
@@ -125,14 +155,19 @@
       "sourceId": "uaos-kmm-upute-studentski-radovi-2019",
       "sourcePage": "1. Opće upute, Jezik",
       "quote": "stranice trebaju biti numerirane, pri čemu se broje sve stranice od uvoda do kraja rada (bez priloga). Numeracija se piše u donjem desnom kutu.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "29c9464a04f8529a418f040756b541f688efaa16e8d5ef422e2ddfc04e6067f1",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "uaos-kmm-seminarski--citation-style",
-      "modality": "recommendation",
+      "modality": "obligation",
       "scope": "whole",
-      "modalitySource": "agent-read",
+      "modalitySource": "human",
       "checkId": "citation-style",
       "value": "harvard",
       "category": "citation",
@@ -142,8 +177,13 @@
       "sourceId": "uaos-kmm-upute-studentski-radovi-2019",
       "sourcePage": "2. Navođenje izvora",
       "quote": "Kao preporučeni se način navođenja preporuča harvardski sustav.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "29c9464a04f8529a418f040756b541f688efaa16e8d5ef422e2ddfc04e6067f1",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6)."
     }
   ]
 }

@@ -18,7 +18,8 @@
       "sourcePage": null,
       "quote": "vrsta pisma po želji, veličina 12",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Ostaje draft: izvor je razina kolegija (authority mentor-or-course), a odlukom vlasnika 2026-12-09 boduju se samo program-page i general izvori."
     },
     {
       "ruleId": "pfri-seminarski--page-count",
@@ -37,7 +38,8 @@
       "sourcePage": null,
       "quote": "do 20 stranica (uobičajeno između 10 i 20 stranica)",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Ostaje draft: izvor je razina kolegija (authority mentor-or-course), a odlukom vlasnika 2026-12-09 boduju se samo program-page i general izvori."
     },
     {
       "ruleId": "pfri-seminarski--page-number-start-at-intro",
@@ -54,7 +56,8 @@
       "sourcePage": null,
       "quote": "seminarski rad numerira se od uvoda do zaključka",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Ostaje draft: izvor je razina kolegija (authority mentor-or-course), a odlukom vlasnika 2026-12-09 boduju se samo program-page i general izvori."
     }
   ],
   "generatedAt": "2026-12-09",

@@ -27,7 +27,7 @@
       ],
       "status": "partial",
       "profileLabel": "Fakultet strojarstva i brodogradnje (Katedra za preradu polimera), seminarski rad",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": null,
       "rules": {
         "font": [
@@ -48,7 +48,7 @@
         "minReferences": 5
       },
       "facts": [],
-      "note": "Opseg: Katedra za preradu polimera (autorski dokument jedne Katedre objavljen na fsb.unizg.hr), ne faculty-wide pravilnik: authority general. Isti sadrzaj oblikovanja vec pokriva profil fsb-opci-akademski-rad na izvoru 2020.; ovaj profil veze seminarski rad na novije izdanje (2021.), najnoviji vrijedi. Font je \"Times New Roman, Arial ili sl.\" (izbor). Margine: lijeva 2,5 cm, ostale 2 cm. Minimalno 5 izvora vrijedi za izvore na stranim jezicima.",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 5 od 6 pravila. Ostaje draft: font (razlog u noti pravila). Opseg: Katedra za preradu polimera (autorski dokument jedne Katedre objavljen na fsb.unizg.hr), ne faculty-wide pravilnik: authority general. Isti sadrzaj oblikovanja vec pokriva profil fsb-opci-akademski-rad na izvoru 2020.; ovaj profil veze seminarski rad na novije izdanje (2021.), najnoviji vrijedi. Font je \"Times New Roman, Arial ili sl.\" (izbor). Margine: lijeva 2,5 cm, ostale 2 cm. Minimalno 5 izvora vrijedi za izvore na stranim jezicima.",
       "sources": [
         {
           "title": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2021.)",

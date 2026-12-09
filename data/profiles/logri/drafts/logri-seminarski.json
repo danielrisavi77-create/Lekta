@@ -20,7 +20,8 @@
       "sourcePage": null,
       "quote": "FONT: preporuča se upotreba fonta koji podržava znakove hrvatske latinice (npr. Arial, Calibri, Times New Roman)",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Ostaje draft: izvor nabraja primjere (\"npr. Arial, Calibri, Times New Roman\"), ne zatvoren skup fontova."
     },
     {
       "ruleId": "logri-seminarski--font-size",
@@ -36,10 +37,15 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "logri-smjernice-radovi",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 2",
       "quote": "VELIČINA FONTA: 12",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "bc87c88089a2b3c0a1f687ef9f6c56e9685a3c1225a82f44d29c730547f099a0",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "logri-seminarski--line-spacing",
@@ -53,10 +59,15 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "logri-smjernice-radovi",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 2",
       "quote": "PRORED: 1,5 pt",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "bc87c88089a2b3c0a1f687ef9f6c56e9685a3c1225a82f44d29c730547f099a0",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "logri-seminarski--margins",
@@ -75,10 +86,15 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "logri-smjernice-radovi",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 2",
       "quote": "MARGINE: Normalne (2.5 cm vrh, 2.5 cm dno, 2.5 cm lijevo i 2.5 cm desno)",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "bc87c88089a2b3c0a1f687ef9f6c56e9685a3c1225a82f44d29c730547f099a0",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "logri-seminarski--justify",
@@ -92,10 +108,15 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "logri-smjernice-radovi",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 2",
       "quote": "PORAVNANJE TEKSTA: obostrano",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "bc87c88089a2b3c0a1f687ef9f6c56e9685a3c1225a82f44d29c730547f099a0",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "logri-seminarski--page-numbers",
@@ -109,16 +130,21 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "logri-smjernice-radovi",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 2",
       "quote": "NUMERIRANJE: dolje desno (naslovna stranica se ne numerira)",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "bc87c88089a2b3c0a1f687ef9f6c56e9685a3c1225a82f44d29c730547f099a0",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "logri-seminarski--required-sections",
-      "modality": "recommendation",
+      "modality": "obligation",
       "scope": "whole",
-      "modalitySource": "agent-read",
+      "modalitySource": "human",
       "checkId": "required-sections",
       "value": [
         {
@@ -157,16 +183,21 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "logri-smjernice-radovi",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 2",
       "quote": "studentski seminarski radovi u pravilu se sastoje od: Uvoda, Razrade teme (nekoliko potpoglavlja), Zaključka i Literature",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "bc87c88089a2b3c0a1f687ef9f6c56e9685a3c1225a82f44d29c730547f099a0",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6)."
     },
     {
       "ruleId": "logri-seminarski--citation-style",
-      "modality": "recommendation",
+      "modality": "obligation",
       "scope": "whole",
-      "modalitySource": "agent-read",
+      "modalitySource": "human",
       "checkId": "citation-style",
       "value": "apa7",
       "category": "citation",
@@ -174,10 +205,15 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "logri-smjernice-radovi",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 3",
       "quote": "Prilikom navođenja literature preporuča se koristiti APA standard/stil za citiranje, parafraziranje i popisivanje literature i izvora",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "bc87c88089a2b3c0a1f687ef9f6c56e9685a3c1225a82f44d29c730547f099a0",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6)."
     }
   ],
   "generatedAt": "2026-12-09",

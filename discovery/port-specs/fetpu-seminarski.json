@@ -29,11 +29,11 @@
       ],
       "status": "partial",
       "profileLabel": "FET Pula, seminarski rad",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": null,
       "rules": {},
       "facts": [],
-      "note": "NACRT (val 2): ruleEntries su u data/profiles/fetpu/drafts/fetpu-seminarski.json, status draft, scored false; \"rules\" je namjerno prazno do odluke vlasnika o bodovanju. Izvor je sluzbeni Naputak o izradi seminarskog rada fakulteta (2016.), noviji od uputa iz 2014. s drugim fontom.",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 14 od 14 pravila. Izvor je sluzbeni Naputak o izradi seminarskog rada fakulteta (2016.), noviji od uputa iz 2014. s drugim fontom.",
       "sources": [
         {
           "title": "Naputak o izradi seminarskog rada (Fakultet ekonomije i turizma Dr. Mijo Mirkovic, Pula)",

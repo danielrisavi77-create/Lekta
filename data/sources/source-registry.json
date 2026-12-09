@@ -3150,7 +3150,7 @@
     "publisher": "Filozofski fakultet Osijek, Odsjek za informacijske znanosti",
     "fetchedAt": "2026-07-28",
     "snapshotPath": "data/sources/ffos/ffos-informatologija-page.html",
-    "snapshotHash": null,
+    "snapshotHash": "5829761a5561d3e710e98eaa174b119aaf7c7b91855e505685979ba04e25f747",
     "validityClass": "unstable",
     "lastChecked": "2026-07-28",
     "note": "EKSPLICITNO \"preporuca\": \"Za tekst se preporuca koristiti font Times New Roman, velicine 12 tocaka, prored 1,5 i obostrano poravnanje\" - ADVISORY, ne scored, unatoc tome sto je legacy baza to tretirala kao obavezno. Nema A4/margine u izvoru. Napomena: izvor je za \"seminarski rad\" ne eksplicitno zavrsni/diplomski."
@@ -4313,5 +4313,57 @@
     "validityClass": "stable",
     "lastChecked": "2026-12-09",
     "note": "Autoritet: program-page (upute za strucni prijediplomski i strucni diplomski studij). Tekstualni PDF, 22 stranice, datiran 2025-03-13; nadmasuje inacicu 2022/23 istog dokumenta (ista pravila, 2025 dodaje endnote i popis alata umjetne inteligencije). Citiranje: autor-godina:str uz APA kao zamjenu, zato citation-style nije draftan."
+  },
+  {
+    "id": "unizd-francuski-upute-seminarski-2023",
+    "kind": "guidelines",
+    "title": "Upute za izradu seminarskog rada (Odjel za francuske i frankofonske studije, Zadar)",
+    "url": "https://ffs.unizd.hr/Portals/16/Upute_za_izradu_seminarskog_rada-2023.pdf",
+    "publisher": "Sveuciliste u Zadru",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/unizd/unizd-francuski-upute-seminarski-2023.pdf",
+    "snapshotHash": "f7ea1f7ae3fc00c6a98865669a833b11ba4a58d21723891f72abc6227ac8f15a",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "Tekstualni PDF (7 str.), seminarski rad. U tekstu \"Zadar, rujan 2017.\", oznaka u URL-u 2023. Tehnicke upute (str. 5) su izricito \"preporucuje se\"; citiranje: bilo koji dosljedan sustav (nije u nacrtu); opseg je u karticama (10-15), ne u stranicama (nije u nacrtu). Dohvaceno rucno s radne stanice vlasnika, unizd.hr nedostupan iz clouda."
+  },
+  {
+    "id": "unizd-etnologija-humanistika",
+    "kind": "guidelines",
+    "title": "Poslijediplomski doktorski studij Humanisticke znanosti, Vodic kroz studij (Sveuciliste u Zadru)",
+    "url": "https://etnologijaiantropologija.unizd.hr/Portals/5/HUMANISTIKA_HR.pdf",
+    "publisher": "Sveuciliste u Zadru",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/unizd/unizd-etnologija-humanistika.pdf",
+    "snapshotHash": "dc1fe9b4f72ccd2ed41905d8c603b97e1d256f1a0ff5c4015c3efac2d4300b66",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "Vodic kroz poslijediplomski doktorski studij (20 str.), nije seminarski izvor; registrirano bez nacrta pravila. Dohvaceno rucno s radne stanice vlasnika, unizd.hr nedostupan iz clouda."
+  },
+  {
+    "id": "unizd-humdoktorski-upute-iip-2023",
+    "kind": "guidelines",
+    "title": "Upute za ispunjavanje individualnih izvedbenih planova nastave (IIP) i izradu mentorskih izvjesca, Doktorski studij Humanisticke znanosti (Sveuciliste u Zadru, 2023.)",
+    "url": "https://humdoktorski.unizd.hr/Portals/48/UPUTE%20ZA%20IIP%20I%20IZVJESCE%20-%20listopad%202023.pdf",
+    "publisher": "Sveuciliste u Zadru",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/unizd/unizd-humdoktorski-upute-iip-2023.pdf",
+    "snapshotHash": "c7716a1ba1471c3324f7fc98f51b352c2de125022019caa6adb056dbb574b311",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "Upute za IIP i mentorska izvjesca (7 str.), nije seminarski izvor niti propis oblikovanja rada; registrirano bez nacrta pravila. Dohvaceno rucno s radne stanice vlasnika, unizd.hr nedostupan iz clouda."
+  },
+  {
+    "id": "unizd-pravilnik-diplomski-novi",
+    "kind": "pravilnik",
+    "title": "Pravilnik o diplomskom radu na sveucilisnom diplomskom studiju Menadzmenta (Odjel za ekonomiju, Sveuciliste u Zadru, nacrt/predlozak)",
+    "url": "https://www.unizd.hr/portals/4/Obrasci_pravilnici/Pravilnik%20o%20diplomskom%20radu_novi.pdf",
+    "publisher": "Sveuciliste u Zadru",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/unizd/unizd-pravilnik-diplomski-novi.pdf",
+    "snapshotHash": "bc0ca10e9e20ee4b60694e2e5c38655d3603f731fbd797d4cecd39411f306cf5",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "Pravilnik o diplomskom radu (9 str.), nije seminarski izvor; registrirano bez nacrta pravila. Tekst ima rezervirana mjesta (sjednica \"nn.\", \"dd. Mjesec 20nn.\"), pa je moguce da je predlozak, a ne donesen akt. Dohvaceno rucno s radne stanice vlasnika, unizd.hr nedostupan iz clouda."
   }
 ]

@@ -1,6 +1,6 @@
 {
   "faculty": "ftrr",
-  "institution": "ftrr",
+  "institution": "unios",
   "catalogPrograms": [],
   "sources": [
     {
@@ -29,11 +29,11 @@
       ],
       "status": "partial",
       "profileLabel": "FTRR Pozega, seminarski rad",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": "2022-10-14",
       "rules": {},
       "facts": [],
-      "note": "NACRT, bez bodovanja. Pravilnik o seminarskom radu vrijedi za studije Fakulteta (cl. 1). Opseg 8-12 stranica od Uvoda do Zakljucka 'bi trebao' biti, dakle preporuka. Margine 25 mm = 2,5 cm. Fakultetski pravilnik o zavrsnom i diplomskom radu je drugi dokument (vec u registru).",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Pravilnik o seminarskom radu vrijedi za studije Fakulteta (cl. 1). Opseg 8-12 stranica od Uvoda do Zakljucka 'bi trebao' biti, dakle preporuka. Margine 25 mm = 2,5 cm. Fakultetski pravilnik o zavrsnom i diplomskom radu je drugi dokument (vec u registru).",
       "sources": [
         {
           "title": "Pravilnik o seminarskom radu (Fakultet turizma i ruralnog razvoja u Pozegi, Sveuciliste J. J. Strossmayera u Osijeku, listopad 2022.)",

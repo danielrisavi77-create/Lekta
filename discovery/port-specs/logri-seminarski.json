@@ -17,7 +17,7 @@
       ],
       "status": "partial",
       "profileLabel": "LOGRI, studentski seminarski radovi",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": "2020-11",
       "rules": {
         "font": [
@@ -71,7 +71,7 @@
         "recommendedCitation": "apa7"
       },
       "facts": [],
-      "note": "Nacrt. Izvor je vec snimljen (logri-smjernice-radovi, Smjernice za izradu pisanih studentskih radova, studeni 2020.). Naslovnica izvora glasi \"Preddiplomski studij Logopedija\", a seminarski rad se izricito spominje samo u dijelovima rada (\"u pravilu\"); oblikovanje je dano opcenito za pisane studentske radove. Catalog ima samo diplomski program pa je preddiplomski dodan kao catalogPrograms. Provjeriti vrijedi li ista smjernica i za diplomski studij (postojeci logri-diplomski je koristi bez te napomene). Bez sourcePage.",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 7 od 8 pravila. Ostaje draft: font (razlog u noti pravila). Izvor je vec snimljen (logri-smjernice-radovi, Smjernice za izradu pisanih studentskih radova, studeni 2020.). Naslovnica izvora glasi \"Preddiplomski studij Logopedija\", a seminarski rad se izricito spominje samo u dijelovima rada (\"u pravilu\"); oblikovanje je dano opcenito za pisane studentske radove. Catalog ima samo diplomski program pa je preddiplomski dodan kao catalogPrograms. Provjeriti vrijedi li ista smjernica i za diplomski studij (postojeci logri-diplomski je koristi bez te napomene). Bez sourcePage.",
       "sources": [
         {
           "title": "Smjernice za pisanje i oblikovanje studentskih radova (Fakultet za logopediju Rijeka)",

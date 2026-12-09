@@ -29,7 +29,7 @@
       ],
       "status": "partial",
       "profileLabel": "Filozofski fakultet (Odsjek za skandinavistiku), seminarski rad",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": null,
       "rules": {
         "font": [
@@ -49,7 +49,7 @@
         }
       },
       "facts": [],
-      "note": "Opseg: Odsjek za skandinavistiku (ne cijeli FFZG). Izvor su opce smjernice odsjeka \"Upute za pisanje seminarskih radova\" (2023.), vec u registru; novija odsjecna verzija iz 2017. (skandi.ffzg.unizg.hr/.../Upute-za-pisanje-seminarskih-radova2017.pdf) je starija pa ne vrijedi. Font je preporuka (preporucuju se npr.). Sve ostaje draft, scored false.",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 3 od 4 pravila. Ostaje draft: font (razlog u noti pravila). Opseg: Odsjek za skandinavistiku (ne cijeli FFZG). Izvor su opce smjernice odsjeka \"Upute za pisanje seminarskih radova\" (2023.), vec u registru; novija odsjecna verzija iz 2017. (skandi.ffzg.unizg.hr/.../Upute-za-pisanje-seminarskih-radova2017.pdf) je starija pa ne vrijedi. Font je preporuka (preporucuju se npr.). Sve ostaje draft, scored false.",
       "sources": [
         {
           "title": "Upute za pisanje seminarskih radova, općenita pravila za akademske radove (Odsjek za skandinavistiku, 2023)",
@@ -80,7 +80,7 @@
       ],
       "status": "partial",
       "profileLabel": "Filozofski fakultet (Odsjek za arheologiju, Katedra za antičku provincijalnu i ranokršćansku arheologiju), seminarski rad",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": null,
       "rules": {
         "font": [
@@ -141,7 +141,7 @@
         ]
       },
       "facts": [],
-      "note": "Opseg: Katedra za anticku provincijalnu i ranokrscansku arheologiju (diplomski studij arheologije; \"Seminarski rad studenti pišu na diplomskome studiju arheologije\"). Isti izvor vec drzi profil ffzg-arheologija-graduate (magistarski rad); ovaj profil dodaje seminarski opseg (preporuceno 20-40 stranica). Ne prenositi na druge katedre odsjeka bez provjere.",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Opseg: Katedra za anticku provincijalnu i ranokrscansku arheologiju (diplomski studij arheologije; \"Seminarski rad studenti pišu na diplomskome studiju arheologije\"). Isti izvor vec drzi profil ffzg-arheologija-graduate (magistarski rad); ovaj profil dodaje seminarski opseg (preporuceno 20-40 stranica). Ne prenositi na druge katedre odsjeka bez provjere.",
       "sources": [
         {
           "title": "Upute za izradu pisanih radova (Filozofski fakultet, Odsjek za arheologiju, Katedra za anticku provincijalnu i ranokrsansku arheologiju)",
@@ -176,7 +176,7 @@
       ],
       "status": "partial",
       "profileLabel": "Filozofski fakultet (Odsjek za etnologiju i kulturnu antropologiju), seminarski rad",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": null,
       "rules": {
         "font": [
@@ -190,7 +190,7 @@
         "recommendedCitation": "chicago-author"
       },
       "facts": [],
-      "note": "Opseg: Odsjek za etnologiju i kulturnu antropologiju, preddiplomska i diplomska razina. Dokument je nedatiran (najranije 2014.). Tekstualni sloj izvora mijenja slovo c s kvacicom u znak \"ĉ\"; citati su doslovni prema sloju, vrijednosti su procitane s kontekstom. Opseg 7 do 16 kartica (1800 znakova) nije upisan kao page-count jer je u karticama, ne stranicama. Nastavnik smije odrediti duljinu unutar tog raspona. Margine nisu propisane.",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 5 od 5 pravila. Opseg: Odsjek za etnologiju i kulturnu antropologiju, preddiplomska i diplomska razina. Dokument je nedatiran (najranije 2014.). Tekstualni sloj izvora mijenja slovo c s kvacicom u znak \"ĉ\"; citati su doslovni prema sloju, vrijednosti su procitane s kontekstom. Opseg 7 do 16 kartica (1800 znakova) nije upisan kao page-count jer je u karticama, ne stranicama. Nastavnik smije odrediti duljinu unutar tog raspona. Margine nisu propisane.",
       "sources": [
         {
           "title": "Upute za pisanje seminarskog rada (Filozofski fakultet, Odsjek za etnologiju i kulturnu antropologiju)",

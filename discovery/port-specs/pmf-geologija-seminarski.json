@@ -15,7 +15,7 @@
       ],
       "status": "partial",
       "profileLabel": "Prirodoslovno-matematicki fakultet (Geoloski odsjek), prijediplomski Seminar III (seminarski rad)",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": "2024",
       "rules": {
         "font": [
@@ -29,7 +29,7 @@
         "checkPageNumberStartAtIntro": true
       },
       "facts": [],
-      "note": "Opseg: samo Geoloski odsjek PMF-a, prijediplomski studij Geologija, kolegij Seminar III (Upute i predlozak, azurirano 2024). Isti izvor vec hrani nacrt pmf-geologija-zavrsni (workTypes prazan, ne rutira se na final); ovaj profil ga usmjerava na vrstu rada seminar jer dokument izrijekom nosi naslov Seminar III. Drugi odsjeci PMF-a nemaju zajednicke upute za seminar. Nacrt: status draft, scored false; modalitet 'Koristiti' preuzet strojno.",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 5 od 5 pravila. Opseg: samo Geoloski odsjek PMF-a, prijediplomski studij Geologija, kolegij Seminar III (Upute i predlozak, azurirano 2024). Isti izvor vec hrani nacrt pmf-geologija-zavrsni (workTypes prazan, ne rutira se na final); ovaj profil ga usmjerava na vrstu rada seminar jer dokument izrijekom nosi naslov Seminar III. Drugi odsjeci PMF-a nemaju zajednicke upute za seminar. Nacrt: status draft, scored false; modalitet 'Koristiti' preuzet strojno.",
       "sources": [
         {
           "title": "Upute i predlozak za pisanje i opremu Seminara III (Geoloski odsjek PMF-a, azurirano 2024)",

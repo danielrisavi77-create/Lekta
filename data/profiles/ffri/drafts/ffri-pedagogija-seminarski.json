@@ -20,7 +20,8 @@
       "sourcePage": null,
       "quote": "jasan, čitljiv, podržava HR znakove (Calibri, Times New Roman, Arial)",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Ostaje draft: izvor nabraja primjere u zagradi (Calibri, Times New Roman, Arial) uz kriterij \"jasan, citljiv\", ne zatvoren skup."
     },
     {
       "ruleId": "ffri-pedagogija-seminarski--font-size",
@@ -39,7 +40,8 @@
       "sourcePage": null,
       "quote": "12 pt",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Ostaje draft: citat (\"12 pt\") je celija popisa bez oznake osi u istom odlomku, pa ne nosi vlastito znacenje."
     },
     {
       "ruleId": "ffri-pedagogija-seminarski--line-spacing",
@@ -56,7 +58,8 @@
       "sourcePage": null,
       "quote": "1,5 pt",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Ostaje draft: citat (\"1,5 pt\") je celija popisa bez oznake osi u istom odlomku, uz nejasnu jedinicu."
     },
     {
       "ruleId": "ffri-pedagogija-seminarski--margins",
@@ -78,7 +81,8 @@
       "sourcePage": null,
       "quote": "2,5 cm",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Ostaje draft: citat (\"2,5 cm\") je celija popisa bez oznake osi u istom odlomku, pa ne nosi vlastito znacenje."
     },
     {
       "ruleId": "ffri-pedagogija-seminarski--page-numbers",
@@ -92,10 +96,15 @@
       "machineCheckable": true,
       "authority": "general",
       "sourceId": "ffri-ped-upute-pisani-radovi-2017",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 2",
       "quote": "numeriranje stranica u dokumentu započinje nakon naslovne stranice (stranica br. 2)",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "fec9bb08da9ab8bcd178196f45be4aaebae24ee43ff1c5e0c6dc4af436ff6b18",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "ffri-pedagogija-seminarski--citation-style",
@@ -109,10 +118,15 @@
       "machineCheckable": true,
       "authority": "general",
       "sourceId": "ffri-ped-upute-pisani-radovi-2017",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 2",
       "quote": "prilikom navođenja literature koristi se APA standard",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "fec9bb08da9ab8bcd178196f45be4aaebae24ee43ff1c5e0c6dc4af436ff6b18",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     }
   ],
   "generatedAt": "2026-12-09",

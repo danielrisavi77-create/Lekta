@@ -17,13 +17,14 @@
       "sourceId": "alu-okiru-upute-seminarski-2025",
       "sourcePage": "PDF str. 5",
       "quote": "Format papira: A4 (21,0 cm x 29,7 cm)",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "fd2b0a520f3af4d7c5de0e1a2ffb641e18a5638c1fc08ebde8ca884b7dc6a177",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "alu-konzerviranje-seminarski--margins",
@@ -44,13 +45,14 @@
       "sourceId": "alu-okiru-upute-seminarski-2025",
       "sourcePage": "PDF str. 5",
       "quote": "Margine (praznine od tekstualnog sloga do ruba papira): 2,5 cm sa svih strana papira",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "fd2b0a520f3af4d7c5de0e1a2ffb641e18a5638c1fc08ebde8ca884b7dc6a177",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "alu-konzerviranje-seminarski--line-spacing",
@@ -66,13 +68,14 @@
       "sourceId": "alu-okiru-upute-seminarski-2025",
       "sourcePage": "PDF str. 5",
       "quote": "Prored teksta: 1,5 redak",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "fd2b0a520f3af4d7c5de0e1a2ffb641e18a5638c1fc08ebde8ca884b7dc6a177",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "alu-konzerviranje-seminarski--font",
@@ -90,13 +93,14 @@
       "sourceId": "alu-okiru-upute-seminarski-2025",
       "sourcePage": "PDF str. 5",
       "quote": "Vrsta slova: Times New Roman",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "fd2b0a520f3af4d7c5de0e1a2ffb641e18a5638c1fc08ebde8ca884b7dc6a177",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "alu-konzerviranje-seminarski--font-size",
@@ -112,13 +116,14 @@
       "sourceId": "alu-okiru-upute-seminarski-2025",
       "sourcePage": "PDF str. 5",
       "quote": "Veličina slova: 12 točaka",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "fd2b0a520f3af4d7c5de0e1a2ffb641e18a5638c1fc08ebde8ca884b7dc6a177",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "alu-konzerviranje-seminarski--footnote-size",
@@ -134,13 +139,14 @@
       "sourceId": "alu-okiru-upute-seminarski-2025",
       "sourcePage": "PDF str. 8",
       "quote": "Fusnote se pišu veličinom od 10 točaka uz jednostruki prored teksta.",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "fd2b0a520f3af4d7c5de0e1a2ffb641e18a5638c1fc08ebde8ca884b7dc6a177",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "alu-konzerviranje-seminarski--footnote-spacing",
@@ -156,19 +162,20 @@
       "sourceId": "alu-okiru-upute-seminarski-2025",
       "sourcePage": "PDF str. 8",
       "quote": "Fusnote se pišu veličinom od 10 točaka uz jednostruki prored teksta.",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "fd2b0a520f3af4d7c5de0e1a2ffb641e18a5638c1fc08ebde8ca884b7dc6a177",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "alu-konzerviranje-seminarski--justify",
-      "modality": "recommendation",
+      "modality": "obligation",
       "scope": "body",
-      "modalitySource": "mechanical",
+      "modalitySource": "human",
       "checkId": "justify",
       "value": true,
       "category": "format",
@@ -178,19 +185,20 @@
       "sourceId": "alu-okiru-upute-seminarski-2025",
       "sourcePage": "PDF str. 7",
       "quote": "Tekst znanstvenog odnosno stručnog rada se u pravilu piše samo na desnoj stranici lista, poravnava obostrano",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "fd2b0a520f3af4d7c5de0e1a2ffb641e18a5638c1fc08ebde8ca884b7dc6a177",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6)."
     },
     {
       "ruleId": "alu-konzerviranje-seminarski--page-count",
-      "modality": "recommendation",
+      "modality": "obligation",
       "scope": "whole",
-      "modalitySource": "mechanical",
+      "modalitySource": "human",
       "checkId": "page-count",
       "value": {
         "min": 10,
@@ -203,13 +211,14 @@
       "sourceId": "alu-okiru-upute-seminarski-2025",
       "sourcePage": "PDF str. 4",
       "quote": "U pravilu je minimalan broj stranica seminarskog rada 10, a maksimalan 20.",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "fd2b0a520f3af4d7c5de0e1a2ffb641e18a5638c1fc08ebde8ca884b7dc6a177",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6)."
     },
     {
       "ruleId": "alu-konzerviranje-seminarski--citation-style",
@@ -227,11 +236,8 @@
       "quote": "Pri izradi seminarskih radova koristi se sustav navođenja literature korištenjem fusnota (engl. footnotes referencing system).",
       "status": "draft",
       "scored": false,
-      "verifiedHash": "fd2b0a520f3af4d7c5de0e1a2ffb641e18a5638c1fc08ebde8ca884b7dc6a177",
-      "lastVerified": null,
-      "verifiedBy": null,
       "reviewedBy": null,
-      "confirmedVia": null
+      "note": "Ostaje draft: citat opisuje sustav fusnota bez imenovanog stila, vrijednost \"custom\" nije kanonski token citatnog motora."
     }
   ]
 }

@@ -30,7 +30,7 @@
       ],
       "status": "partial",
       "profileLabel": "FFRI, Odsjek za germanistiku, seminarski rad",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": "2018-11",
       "rules": {
         "paperSizes": [
@@ -52,7 +52,7 @@
         }
       },
       "facts": [],
-      "note": "Nacrt. Izvor je vec snimljen (ffri-germanistika-leitfaden-2018, Leitfaden 5. verzija, studeni 2018., samo njemacki). Odjeljak 3.7 \"Formale Gestaltung von Seminar-, Bachelor- und Master-Arbeiten\" izricito vrijedi za seminarske radove (\"gelten verbindlich\"); u ostatku dokumenta se od str. 5 samoproglasava obvezujucim. Opseg (3.1) ovisi o godini studija (1. god. 5-10, 2. god. 10-15, 3.-5. god. 15-20 stranica) pa nije draftan kao jedinstven page-count. Opseg: odsjek germanistike, ne cijeli FFRI. Bez sourcePage, ceka covjeka.",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Izvor je vec snimljen (ffri-germanistika-leitfaden-2018, Leitfaden 5. verzija, studeni 2018., samo njemacki). Odjeljak 3.7 \"Formale Gestaltung von Seminar-, Bachelor- und Master-Arbeiten\" izricito vrijedi za seminarske radove (\"gelten verbindlich\"); u ostatku dokumenta se od str. 5 samoproglasava obvezujucim. Opseg (3.1) ovisi o godini studija (1. god. 5-10, 2. god. 10-15, 3.-5. god. 15-20 stranica) pa nije draftan kao jedinstven page-count. Opseg: odsjek germanistike, ne cijeli FFRI. Bez sourcePage, ceka covjeka.",
       "sources": [
         {
           "title": "Leitfaden: Standards des wissenschaftlichen Arbeitens, 5. Version (Odsjek za germanistiku, FFRI)",
@@ -87,7 +87,7 @@
       ],
       "status": "partial",
       "profileLabel": "FFRI, Odsjek za pedagogiju, seminarski rad",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": "2017",
       "rules": {
         "font": [
@@ -108,7 +108,7 @@
         "recommendedCitation": "apa7"
       },
       "facts": [],
-      "note": "Nacrt. Izvor (Odsjek za pedagogiju, 2017.) opca je uputa za pisane studentske radove koja izricito navodi seminarske (\"Prilikom pisanja seminarskih i drugih pisanih radova\"). Citati su celije tablice na str. 2 (oznake FONT SLOVA, VELICINA FONTA, PRORED, MARGINE stoje ispred citirane vrijednosti). Font je skup dopustenih vrijednosti; poravnanje (\"obostrano ili po lijevoj margini\") nije draftano jer je izbor. Opseg: odsjek pedagogije, ne cijeli FFRI. Bez sourcePage, ceka covjeka.",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 2 od 6 pravila. Ostaje draft: font, font-size, line-spacing, margins (razlog u noti pravila). Izvor (Odsjek za pedagogiju, 2017.) opca je uputa za pisane studentske radove koja izricito navodi seminarske (\"Prilikom pisanja seminarskih i drugih pisanih radova\"). Citati su celije tablice na str. 2 (oznake FONT SLOVA, VELICINA FONTA, PRORED, MARGINE stoje ispred citirane vrijednosti). Font je skup dopustenih vrijednosti; poravnanje (\"obostrano ili po lijevoj margini\") nije draftano jer je izbor. Opseg: odsjek pedagogije, ne cijeli FFRI. Bez sourcePage, ceka covjeka.",
       "sources": [
         {
           "title": "Upute za izradu pisanih studentskih radova (Odsjek za pedagogiju, FFRI, 2017.)",

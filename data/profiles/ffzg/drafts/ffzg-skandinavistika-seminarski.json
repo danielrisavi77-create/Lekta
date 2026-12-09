@@ -23,11 +23,8 @@
       "quote": "font: preporučuju se npr. Arial, Calibri ili Times New Roman",
       "status": "draft",
       "scored": false,
-      "verifiedHash": "6f559e2705b7ea57b410f99641355a68b68137f0bbe8e19e4dd95106974e6a58",
-      "lastVerified": null,
-      "verifiedBy": null,
       "reviewedBy": null,
-      "confirmedVia": null
+      "note": "Ostaje draft: izvor nabraja primjere (\"npr. Arial, Calibri ili Times New Roman\"), ne zatvoren skup fontova."
     },
     {
       "ruleId": "ffzg-skandinavistika-seminarski--font-size",
@@ -43,13 +40,14 @@
       "sourceId": "ffzg-skandi-general-writing-2023",
       "sourcePage": "PDF str. 18",
       "quote": "veličina fonta: 12",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "6f559e2705b7ea57b410f99641355a68b68137f0bbe8e19e4dd95106974e6a58",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "ffzg-skandinavistika-seminarski--line-spacing",
@@ -65,13 +63,14 @@
       "sourceId": "ffzg-skandi-general-writing-2023",
       "sourcePage": "PDF str. 18",
       "quote": "prored među redovima treba biti 1,5",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "6f559e2705b7ea57b410f99641355a68b68137f0bbe8e19e4dd95106974e6a58",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "ffzg-skandinavistika-seminarski--margins",
@@ -92,13 +91,14 @@
       "sourceId": "ffzg-skandi-general-writing-2023",
       "sourcePage": "PDF str. 18",
       "quote": "širina svih margina: 2,5 cm",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "6f559e2705b7ea57b410f99641355a68b68137f0bbe8e19e4dd95106974e6a58",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     }
   ]
 }

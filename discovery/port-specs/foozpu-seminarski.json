@@ -29,11 +29,11 @@
       ],
       "status": "partial",
       "profileLabel": "FOOZ Pula, seminarski rad",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": "2023-09-01",
       "rules": {},
       "facts": [],
-      "note": "NACRT (val 2): ruleEntries su u data/profiles/foozpu/drafts/foozpu-seminarski.json, status draft, scored false; \"rules\" je namjerno prazno do odluke vlasnika o bodovanju. Izvor je fakultetska uputa (Fakultet za odgojne i obrazovne znanosti), odjeljak o seminarskom radu.",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 14 od 14 pravila. Izvor je fakultetska uputa (Fakultet za odgojne i obrazovne znanosti), odjeljak o seminarskom radu.",
       "sources": [
         {
           "title": "Upute za pisanje seminarskih, zavrsnih i diplomskih radova za studentice i studente Fakulteta za odgojne i obrazovne znanosti (Pula, rujan 2023.)",

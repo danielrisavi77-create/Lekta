@@ -19,13 +19,14 @@
       "sourceId": "ffzg-arheologija-pisani-radovi-2014",
       "sourcePage": "PDF str. 3",
       "quote": "Pismeni rad piše se računalnim slogom Times New Roman 12 za tekst i 10 za bilješke.",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "007ac625ba065042ecbb3b1f2c1b40b0f20a00b9f23e139f6340e1eb9ddef32e",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "ffzg-arheologija-seminarski--font-size",
@@ -41,13 +42,14 @@
       "sourceId": "ffzg-arheologija-pisani-radovi-2014",
       "sourcePage": "PDF str. 3",
       "quote": "Pismeni rad piše se računalnim slogom Times New Roman 12 za tekst i 10 za bilješke.",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "007ac625ba065042ecbb3b1f2c1b40b0f20a00b9f23e139f6340e1eb9ddef32e",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "ffzg-arheologija-seminarski--footnote-size",
@@ -63,13 +65,14 @@
       "sourceId": "ffzg-arheologija-pisani-radovi-2014",
       "sourcePage": "PDF str. 3",
       "quote": "Pismeni rad piše se računalnim slogom Times New Roman 12 za tekst i 10 za bilješke.",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "007ac625ba065042ecbb3b1f2c1b40b0f20a00b9f23e139f6340e1eb9ddef32e",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "ffzg-arheologija-seminarski--line-spacing",
@@ -85,13 +88,14 @@
       "sourceId": "ffzg-arheologija-pisani-radovi-2014",
       "sourcePage": "PDF str. 3",
       "quote": "Prored teksta i bilješki treba biti 1.5, a rub na svim stranama 3 cm.",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "007ac625ba065042ecbb3b1f2c1b40b0f20a00b9f23e139f6340e1eb9ddef32e",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "ffzg-arheologija-seminarski--margins",
@@ -112,13 +116,14 @@
       "sourceId": "ffzg-arheologija-pisani-radovi-2014",
       "sourcePage": "PDF str. 3",
       "quote": "Prored teksta i bilješki treba biti 1.5, a rub na svim stranama 3 cm.",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "007ac625ba065042ecbb3b1f2c1b40b0f20a00b9f23e139f6340e1eb9ddef32e",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "ffzg-arheologija-seminarski--toc",
@@ -134,19 +139,20 @@
       "sourceId": "ffzg-arheologija-pisani-radovi-2014",
       "sourcePage": "PDF str. 6",
       "quote": "sadržaj mora sadržavati naslove svih poglavlja u seminarskom radu i stranice na kojima poglavlje počinje.",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "007ac625ba065042ecbb3b1f2c1b40b0f20a00b9f23e139f6340e1eb9ddef32e",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "ffzg-arheologija-seminarski--page-count",
-      "modality": "recommendation",
+      "modality": "obligation",
       "scope": "whole",
-      "modalitySource": "mechanical",
+      "modalitySource": "human",
       "checkId": "page-count",
       "value": {
         "min": 20,
@@ -159,13 +165,14 @@
       "sourceId": "ffzg-arheologija-pisani-radovi-2014",
       "sourcePage": "PDF str. 1",
       "quote": "Preporučeni je opseg seminarskog rada 20-40 stranica teksta (uključujući likovne priloge i popise kratica, izvora i literature).",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "007ac625ba065042ecbb3b1f2c1b40b0f20a00b9f23e139f6340e1eb9ddef32e",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6)."
     },
     {
       "ruleId": "ffzg-arheologija-seminarski--required-sections",
@@ -221,13 +228,14 @@
       "sourceId": "ffzg-arheologija-pisani-radovi-2014",
       "sourcePage": "PDF str. 4",
       "quote": "Obavezni dijelovi svakog pisanog rada Naslovna stranica Sadržaj Uvod Naslovi i podnaslovi odnosno poglavlja vezana uz temu rada Zaključak Popis slika Popis kratica (ako ste koristili kratice u tekstu rada) Popis izvora (ako ste koristili antičke izvore) Popis literature Sažetak i ključne riječi",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "007ac625ba065042ecbb3b1f2c1b40b0f20a00b9f23e139f6340e1eb9ddef32e",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     }
   ]
 }

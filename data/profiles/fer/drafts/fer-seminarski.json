@@ -22,11 +22,8 @@
       "quote": "prikaz rezultata istraživanja pisanim materijalom na hrvatskom jeziku (10-15 stranica prema zadanom predlošku)",
       "status": "draft",
       "scored": false,
-      "verifiedHash": "b17762314ba94f11003e994eb68ffd94b2facaaa38d93e34831c20ea25b9da15",
-      "lastVerified": null,
-      "verifiedBy": null,
       "reviewedBy": null,
-      "confirmedVia": null
+      "note": "Ostaje draft: izvor je razina kolegija (authority mentor-or-course), a odlukom vlasnika 2026-12-09 boduju se samo program-page i general izvori."
     },
     {
       "ruleId": "fer-seminarski--required-sections",
@@ -75,11 +72,8 @@
       "quote": "Nakon naslovnice i sadržaja, seminar treba sadržavati sljedeća poglavlja: Uvod Jedno ili više poglavlja vezanih uz temu seminara. U vezi naslova tih poglavlja potrebno je dogovoriti se s voditeljem seminara. Zaključak Literatura Sažetak",
       "status": "draft",
       "scored": false,
-      "verifiedHash": "b17762314ba94f11003e994eb68ffd94b2facaaa38d93e34831c20ea25b9da15",
-      "lastVerified": null,
-      "verifiedBy": null,
       "reviewedBy": null,
-      "confirmedVia": null
+      "note": "Ostaje draft: izvor je razina kolegija (authority mentor-or-course), a odlukom vlasnika 2026-12-09 boduju se samo program-page i general izvori."
     }
   ]
 }

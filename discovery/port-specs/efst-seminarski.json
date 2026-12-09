@@ -15,7 +15,7 @@
       ],
       "status": "partial",
       "profileLabel": "EFST, seminarski rad",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": null,
       "rules": {
         "font": [
@@ -36,7 +36,7 @@
         "pageMax": 20
       },
       "facts": [],
-      "note": "Nacrt (draft, scored false). Isti sluzbeni dokument kao efst-zavrsni (vec u registru, hash jednak zivoj verziji na dan 2026-12-09); uputa se izrijekom odnosi i na 'Seminarski rad', a opseg 10-20 str. propisuje posebno za tu vrstu. Opseg sa znakom ',' na kraju citata jer je stavka popisa. Citiranje: stil bira student s mentorom (advisory), nije u nacrtu. Naslovnica i sazetak nisu obvezni elementi ovog profila.",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 6 od 6 pravila. Isti sluzbeni dokument kao efst-zavrsni (vec u registru, hash jednak zivoj verziji na dan 2026-12-09); uputa se izrijekom odnosi i na 'Seminarski rad', a opseg 10-20 str. propisuje posebno za tu vrstu. Opseg sa znakom ',' na kraju citata jer je stavka popisa. Citiranje: stil bira student s mentorom (advisory), nije u nacrtu. Naslovnica i sazetak nisu obvezni elementi ovog profila.",
       "sources": [
         {
           "title": "Uputa za izradu studentskih radova (EFST, 2013)",

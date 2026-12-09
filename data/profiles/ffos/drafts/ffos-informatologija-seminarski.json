@@ -4,9 +4,9 @@
   "entries": [
     {
       "ruleId": "ffos-informatologija-seminarski--font",
-      "modality": "recommendation",
+      "modality": "obligation",
       "scope": "body",
-      "modalitySource": "agent-read",
+      "modalitySource": "human",
       "checkId": "font",
       "value": [
         "Times New Roman"
@@ -18,14 +18,19 @@
       "sourceId": "ffos-informatologija-upute",
       "sourcePage": "I. dio, 4. Tekst seminarskog rada, uređivanje teksta",
       "quote": "Za tekst se preporuča koristiti font Times New Roman, veličine 12 točaka, prored 1,5 i obostrano poravnanje.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "5829761a5561d3e710e98eaa174b119aaf7c7b91855e505685979ba04e25f747",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6)."
     },
     {
       "ruleId": "ffos-informatologija-seminarski--font-size",
-      "modality": "recommendation",
+      "modality": "obligation",
       "scope": "body",
-      "modalitySource": "agent-read",
+      "modalitySource": "human",
       "checkId": "font-size",
       "value": 12,
       "category": "format",
@@ -35,14 +40,19 @@
       "sourceId": "ffos-informatologija-upute",
       "sourcePage": "I. dio, 4. Tekst seminarskog rada, uređivanje teksta",
       "quote": "Za tekst se preporuča koristiti font Times New Roman, veličine 12 točaka, prored 1,5 i obostrano poravnanje.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "5829761a5561d3e710e98eaa174b119aaf7c7b91855e505685979ba04e25f747",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6)."
     },
     {
       "ruleId": "ffos-informatologija-seminarski--line-spacing",
-      "modality": "recommendation",
+      "modality": "obligation",
       "scope": "body",
-      "modalitySource": "agent-read",
+      "modalitySource": "human",
       "checkId": "line-spacing",
       "value": 1.5,
       "category": "format",
@@ -52,14 +62,19 @@
       "sourceId": "ffos-informatologija-upute",
       "sourcePage": "I. dio, 4. Tekst seminarskog rada, uređivanje teksta",
       "quote": "Za tekst se preporuča koristiti font Times New Roman, veličine 12 točaka, prored 1,5 i obostrano poravnanje.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "5829761a5561d3e710e98eaa174b119aaf7c7b91855e505685979ba04e25f747",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6)."
     },
     {
       "ruleId": "ffos-informatologija-seminarski--justify",
-      "modality": "recommendation",
+      "modality": "obligation",
       "scope": "body",
-      "modalitySource": "agent-read",
+      "modalitySource": "human",
       "checkId": "justify",
       "value": true,
       "category": "format",
@@ -69,8 +84,13 @@
       "sourceId": "ffos-informatologija-upute",
       "sourcePage": "I. dio, 4. Tekst seminarskog rada, uređivanje teksta",
       "quote": "Za tekst se preporuča koristiti font Times New Roman, veličine 12 točaka, prored 1,5 i obostrano poravnanje.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "5829761a5561d3e710e98eaa174b119aaf7c7b91855e505685979ba04e25f747",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6)."
     },
     {
       "ruleId": "ffos-informatologija-seminarski--page-numbers",
@@ -86,8 +106,13 @@
       "sourceId": "ffos-informatologija-upute",
       "sourcePage": "I. dio, 4. Tekst seminarskog rada, uređivanje teksta",
       "quote": "Tekst seminarskog rada treba biti paginiran.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "5829761a5561d3e710e98eaa174b119aaf7c7b91855e505685979ba04e25f747",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2). Citat kaze \"paginiran/oznaciti brojevima\" (leksicki jaz verifikatora, ne izvora)."
     },
     {
       "ruleId": "ffos-informatologija-seminarski--toc",
@@ -103,8 +128,13 @@
       "sourceId": "ffos-informatologija-upute",
       "sourcePage": "I. dio, 2. Sadržaj",
       "quote": "Na posebnoj stranici naslovljenoj ‘Sadržaj’ potrebno je navesti popis naslova svih poglavlja i potpoglavlja u radu, kao i brojeve početnih stranica svakog poglavlja, slovima veličine 12 točaka.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "5829761a5561d3e710e98eaa174b119aaf7c7b91855e505685979ba04e25f747",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "ffos-informatologija-seminarski--required-sections",
@@ -145,13 +175,14 @@
       "sourcePage": "I. dio, 4. Tekst seminarskog rada, struktura teksta",
       "quote": "Rad mora sadržavati sve elemente znanstvenog i stručnog rada:",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Ostaje draft: citat je uvodna recenica popisa (\"Rad mora sadrzavati sve elemente znanstvenog i strucnog rada:\"), stavke su zasebni odlomci pa citat ne sadrzi vrijednost."
     },
     {
       "ruleId": "ffos-informatologija-seminarski--citation-style",
       "modality": "recommendation",
       "scope": "whole",
-      "modalitySource": "agent-read",
+      "modalitySource": "mechanical",
       "checkId": "citation-style",
       "value": "apa7",
       "category": "citation",
@@ -162,7 +193,8 @@
       "sourcePage": "II. dio, Upute za citiranje",
       "quote": "Razvijeno je stotinjak stilova referenciranja, a ovdje se prikazuje APA stil (7. izd.).",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Ostaje draft: izvor samo prikazuje APA kao primjer (\"ovdje se prikazuje APA stil\"), uz napomenu da postoji stotinjak stilova; to nije ni propis ni preporuka stila."
     }
   ]
 }

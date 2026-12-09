@@ -22,11 +22,8 @@
       "quote": "Vrsta fonta: Times New Roman, Arial ili sl.",
       "status": "draft",
       "scored": false,
-      "verifiedHash": "a7845943261f7f6fbc9d303c6da0ded25e8b3599ff1e06ff99e7c5b126fda4a7",
-      "lastVerified": null,
-      "verifiedBy": null,
       "reviewedBy": null,
-      "confirmedVia": null
+      "note": "Ostaje draft: izvor kaze \"Times New Roman, Arial ili sl.\", otvoren skup fontova."
     },
     {
       "ruleId": "fsb-polimeri-seminarski--font-size",
@@ -42,13 +39,14 @@
       "sourceId": "fsb-upute-radovi-2021",
       "sourcePage": "PDF str. 1",
       "quote": "Veličina fonta: 12 pt",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "a7845943261f7f6fbc9d303c6da0ded25e8b3599ff1e06ff99e7c5b126fda4a7",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "fsb-polimeri-seminarski--line-spacing",
@@ -64,13 +62,14 @@
       "sourceId": "fsb-upute-radovi-2021",
       "sourcePage": "PDF str. 1",
       "quote": "Prored (Line spacing): 1,5 lines",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "a7845943261f7f6fbc9d303c6da0ded25e8b3599ff1e06ff99e7c5b126fda4a7",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "fsb-polimeri-seminarski--justify",
@@ -86,13 +85,14 @@
       "sourceId": "fsb-upute-radovi-2021",
       "sourcePage": "PDF str. 1",
       "quote": "Poravnanje (Alingment): Justified",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "a7845943261f7f6fbc9d303c6da0ded25e8b3599ff1e06ff99e7c5b126fda4a7",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "fsb-polimeri-seminarski--margins",
@@ -113,13 +113,14 @@
       "sourceId": "fsb-upute-radovi-2021",
       "sourcePage": "PDF str. 2",
       "quote": "Margine: lijeva 2,5 cm, ostale 2 cm.",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "a7845943261f7f6fbc9d303c6da0ded25e8b3599ff1e06ff99e7c5b126fda4a7",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     },
     {
       "ruleId": "fsb-polimeri-seminarski--reference-count",
@@ -135,13 +136,14 @@
       "sourceId": "fsb-upute-radovi-2021",
       "sourcePage": "PDF str. 3",
       "quote": "(minimalno 5 literaturnih izvora za seminarski rad, za završni i diplomski i više)",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "a7845943261f7f6fbc9d303c6da0ded25e8b3599ff1e06ff99e7c5b126fda4a7",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
     }
   ]
 }
