@@ -38,19 +38,12 @@
       </div>
       <div class="site-chrome__right">
         <a class="site-chrome__work" data-site-chrome-dest="my-work" href="/moji-radovi/">Moji radovi</a>
-        <!-- MJEDENA PLOCICA PROFILA. Ladica profila (Z13) jos ne postoji, pa gumb NOSI "Uskoro"
-             i aria-disabled, umjesto da se ponasanje izmislja unaprijed (odluka F8).
-             NATPIS JE OD F8 "FPZG · Dipl." IZ PREDLOSKA, i ne dolazi iz registra profila (194 KB
-             lazy chunk koji traka ne smije ucitati na svakoj stranici) nego iz pecenog indeksa
-             `data/coverage/site-stats.json` (`units[unitId].kratica`, `workTypes[workType]`) i
-             odabira u `lekta.preferences.v2`. Staticki natpis je "Odaberi profil", jer stranica bez
-             JavaScripta pohranu ne moze procitati i ne smije tvrditi profil; `site-chrome.ts` ga
-             zamijeni kraticom. -->
-        <button class="site-chrome__plate" type="button" data-site-chrome-profile aria-disabled="true" title="Uskoro"><span class="site-chrome__plate-dot" aria-hidden="true"></span><span data-site-chrome-profile-label>Odaberi profil</span></button>
+
+        <button class="site-chrome__plate" type="button" data-site-chrome-profile aria-haspopup="dialog" aria-expanded="false"><span class="site-chrome__plate-dot" aria-hidden="true"></span><span data-site-chrome-profile-label>Odaberi profil</span></button>
         <button class="btn btn-ghost btn-sm hidden" id="authEntry" data-auth-entry type="button">Prijava</button>
         <button class="lampa-btn" id="displayBtn" type="button" aria-label="Prilagodi prikaz" aria-expanded="false" aria-controls="lektaPrikazPanel" title="Prilagodi prikaz"><i data-lucide="sliders-horizontal"></i><span class="lampa-txt">Prikaz</span></button>
         <button class="lampa-btn" id="themeBtn" type="button" aria-label="Lampa: promijeni osvjetljenje" title="Radna lampa / danje svjetlo"><i data-lucide="lamp"></i><span class="lampa-txt">Lampa</span></button>
-        <button class="site-chrome__burger" id="mobileMenuBtn" type="button" data-site-chrome-menu aria-label="Otvori izbornik" aria-expanded="false" aria-controls="mobileNav"><span class="site-chrome__burger-glif" aria-hidden="true"><i></i><i></i></span></button>
+        <button class="site-chrome__burger" id="mobileMenuBtn" type="button" aria-label="Izbornik" aria-expanded="false" aria-controls="mobileNav"><span class="site-chrome__burger-glif" aria-hidden="true"><i></i><i></i></span><span class="site-chrome__burger-label">Izbornik</span></button>
       </div>
   </div>
   <nav class="site-chrome__sheet" id="mobileNav" aria-label="Mobilna navigacija">
@@ -64,6 +57,7 @@
     <a class="site-chrome__sheet-item" data-site-chrome-dest="tools" href="/alati.html">Pribor<small class="site-chrome__sheet-note" data-site-chrome-note="tools"></small></a>
     <a class="site-chrome__sheet-item" data-site-chrome-dest="faculties" href="/fakulteti/">Po fakultetu<small class="site-chrome__sheet-note" data-site-chrome-note="profiles"></small></a>
     <a class="site-chrome__sheet-item" data-site-chrome-dest="my-work" href="/moji-radovi/">Moji radovi<small class="site-chrome__sheet-note" data-site-chrome-note="work"></small></a>
+    <button class="site-chrome__sheet-item site-chrome__sheet-command" type="button" data-site-command>Kazalo<span aria-hidden="true">Ctrl / ⌘ K</span></button>
     <div class="site-chrome__sheet-foot">
       <span><a href="/privatnost.html">Privatnost</a> &middot; <a href="/uvjeti-koristenja.html">Uvjeti</a> &middot; <a href="/obrada-dokumenata.html">Obrada</a></span>
       <button class="site-chrome__sheet-aa" type="button" data-display-open>Aa &middot; Prikaz</button>
@@ -306,7 +300,7 @@
 </div>
 <div class="modal-backdrop hidden" id="guaranteeModal" role="dialog" aria-modal="true" aria-labelledby="guaranteeTitle"><div class="modal"><div class="modal-head"><h3 id="guaranteeTitle">Garancijski zahtjev (T2/T3)</h3><button class="modal-close" id="closeGuarantee" aria-label="Zatvori"><i data-lucide="x"></i></button></div><div class="modal-body"><p class="history-privacy"><strong>Što garancija pokriva:</strong> točnost verificiranih, bodovanih pravila. Ako je referada vratila rad zbog pravila koje je puni izvještaj označio prolaznim, vrijedi povrat i besplatan ručni popravak. Garancija se ne odnosi na prihvaćanje rada, ocjenu ni sadržaj; Lekta nije službena potvrda fakulteta. Zahtjev se podnosi unutar 30 dana od vezivanja izvještaja, a odluku donosi čovjek nakon pregleda, s odgovorom u roku od 5 radnih dana. Detalji su u <a class="legal-open" data-legal="guarantee" href="/garancija.html">garancijskim uvjetima</a>.</p><div class="field"><label for="guaranteeRule">Sporno pravilo (označeno prolaznim)</label><select class="input" id="guaranteeRule"></select></div><div class="field"><label for="guaranteeEvidence">Dokaz (opis povrata i poveznica na dopis ili e-mail referade)</label><textarea class="input" id="guaranteeEvidence" rows="4" maxlength="1500" placeholder="Npr. referada je 12. 7. vratila rad uz obrazloženje da margine nisu 2,5 cm; poveznica na sken dopisa."></textarea></div><div class="order-status hidden" id="guaranteeStatus" role="status" aria-live="polite"></div><div class="modal-actions"><button class="btn btn-primary" id="guaranteeSubmit" type="button">Pošalji zahtjev</button></div></div></div></div>
 <form name="lekta-orders" method="POST" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" class="hidden" aria-hidden="true"><input type="hidden" name="form-name" value="lekta-orders"><p class="honeypot"><label>Ne ispunjavaj: <input name="bot-field"></label></p><input name="order_id"><input name="name"><input name="email"><input name="package"><input name="deadline"><input name="notes"><input name="profile"><input name="fingerprint"><input name="marketing_consent"><input name="terms_version"><input name="document" type="file"></form>
-<div class="consent-banner hidden" id="consentBanner" role="region" aria-label="Postavke privole za analitiku"><p><strong>Dobrovoljna anonimna analitika.</strong> Osnovne funkcije i lokalna analiza rade bez marketinških kolačića. Možeš dopustiti slanje anonimnih događaja korištenja kada je takav endpoint konfiguriran.</p><div class="consent-actions"><button class="btn btn-secondary btn-sm" id="analyticsDecline">Samo nužno</button><button class="btn btn-primary btn-sm" id="analyticsAccept">Dopusti analitiku</button></div></div>
+<div class="consent-banner hidden" id="consentBanner" role="region" aria-label="Postavke privole za analitiku"><p><strong>Dobrovoljna anonimna analitika.</strong> Osnovne funkcije i lokalna analiza rade bez marketinških kolačića. Možeš dopustiti anonimnu statistiku korištenja. Rad ostaje na uređaju.</p><div class="consent-actions"><button class="btn btn-secondary btn-sm" id="analyticsDecline">Samo nužno</button><button class="btn btn-primary btn-sm" id="analyticsAccept">Dopusti analitiku</button></div></div>
 <div class="toast-wrap" id="toastWrap" role="status" aria-live="polite" aria-atomic="false"></div>
 <script type="module" src="/src/routes/workspace/main.ts"></script>
 </body>

@@ -43,7 +43,7 @@ export interface IntakeControllerDependencies {
    * na `/?unit=...` a odrediste te kljuceve vec cita (`src/ui/selection-entry.ts`). Izostavljeno
    * ili prazno znaci: nema sto prenijeti, odrediste ostaje tocno kakvo je i prije bilo.
    */
-  handoffSearch?: string;
+  handoffSearch?: string | (() => string);
   /** Koliko se ceka izmedju "spremno" i navigacije, da prijelaz bude vidljiv; testovi daju 0. */
   transitionDelayMs?: number;
   /**
@@ -124,10 +124,14 @@ export function mountIntakeController(
   const elements = intakeElements(doc);
   let selectionToken = 0;
   let storageRefused = false;
-  // Racuna se JEDNOM, pri montazi: `location.search` se na ulazu ne mijenja, a fiksna vrijednost
-  // znaci da oba odredista (sesija i rad bez pohrane) nose ISTI kontekst. Prazan query ostavlja
+  // Racuna se pri navigaciji: izbor profila u traci (spremanje ili uklanjanje) mijenja
+  // `location.search` (uklanja unit i work), pa montazna kopija bi vratila uklonjeni profil.
+  // Oba odredista (sesija i rad bez pohrane) i dalje nose ISTI kontekst. Prazan query ostavlja
   // putanje bajt u bajt onakvima kakve su bile prije prijenosa.
-  const handoffQuery = buildHandoffQuery(dependencies.handoffSearch);
+  const handoffQuery = (): string => {
+    const search = dependencies.handoffSearch;
+    return buildHandoffQuery(typeof search === 'function' ? search() : search);
+  };
 
   const setState = (state: string, statusText: string): void => {
     elements.stage.dataset.intakeState = state;
@@ -247,7 +251,7 @@ export function mountIntakeController(
       }
       return;
     }
-    dependencies.navigate(`${WORKSPACE_WITHOUT_SESSION}${handoffQuery}${sessionFragment(session.id)}`);
+    dependencies.navigate(`${WORKSPACE_WITHOUT_SESSION}${handoffQuery()}${sessionFragment(session.id)}`);
   };
 
   const accepts = (): boolean => {
@@ -296,7 +300,7 @@ export function mountIntakeController(
     if (!storageRefused) return;
     elements.memoryAction.disabled = true;
     setState('memory-only', 'Otvaram korektorski stol bez spremanja. Ubaci dokument ondje; radi u ovoj kartici.');
-    dependencies.navigate(`${WORKSPACE_WITHOUT_SESSION}${handoffQuery}`);
+    dependencies.navigate(`${WORKSPACE_WITHOUT_SESSION}${handoffQuery()}`);
   };
 
   elements.dropzone.addEventListener('click', openPicker);

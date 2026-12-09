@@ -153,22 +153,15 @@
         <a class="site-chrome__dest" data-site-chrome-dest="faculties" href="/fakulteti/">Po fakultetu</a>
       </nav>
     </div>
-      <div class="site-chrome__mid" data-site-chrome-mid></div>
+      <div class="site-chrome__mid" data-site-chrome-mid><button class="site-chrome__command" type="button" data-site-command title="Otvori Kazalo (Ctrl+K)"><span>Kazalo</span></button></div>
       <div class="site-chrome__right">
         <a class="site-chrome__work" data-site-chrome-dest="my-work" href="/moji-radovi/">Moji radovi</a>
-        <!-- MJEDENA PLOCICA PROFILA. Ladica profila (Z13) jos ne postoji, pa gumb NOSI "Uskoro"
-             i aria-disabled, umjesto da se ponasanje izmislja unaprijed (odluka F8).
-             NATPIS JE OD F8 "FPZG · Dipl." IZ PREDLOSKA, i ne dolazi iz registra profila (194 KB
-             lazy chunk koji traka ne smije ucitati na svakoj stranici) nego iz pecenog indeksa
-             `data/coverage/site-stats.json` (`units[unitId].kratica`, `workTypes[workType]`) i
-             odabira u `lekta.preferences.v2`. Staticki natpis je "Odaberi profil", jer stranica bez
-             JavaScripta pohranu ne moze procitati i ne smije tvrditi profil; `site-chrome.ts` ga
-             zamijeni kraticom. -->
-        <button class="site-chrome__plate" type="button" data-site-chrome-profile aria-disabled="true" title="Uskoro"><span class="site-chrome__plate-dot" aria-hidden="true"></span><span data-site-chrome-profile-label>Odaberi profil</span></button>
+
+        <button class="site-chrome__plate" type="button" data-site-chrome-profile aria-haspopup="dialog" aria-expanded="false"><span class="site-chrome__plate-dot" aria-hidden="true"></span><span data-site-chrome-profile-label>Odaberi profil</span></button>
         <button class="lampa-btn" id="displayBtn" type="button" aria-label="Prilagodi prikaz" aria-expanded="false" aria-controls="lektaPrikazPanel" title="Prilagodi prikaz"><i data-lucide="sliders-horizontal"></i></button>
         <button class="lampa-btn" id="themeBtn" type="button" aria-label="Lampa: promijeni osvjetljenje" title="Radna lampa / danje svjetlo"><i data-lucide="lamp"></i></button>
         <a class="site-chrome__stamp" href="/">Provjeri rad <span aria-hidden="true">&darr;</span></a>
-        <button class="site-chrome__burger" id="mobileMenuBtn" type="button" aria-label="Otvori izbornik" aria-expanded="false" aria-controls="mobileNav"><span class="site-chrome__burger-glif" aria-hidden="true"><i></i><i></i></span></button>
+        <button class="site-chrome__burger" id="mobileMenuBtn" type="button" aria-label="Izbornik" aria-expanded="false" aria-controls="mobileNav"><span class="site-chrome__burger-glif" aria-hidden="true"><i></i><i></i></span><span class="site-chrome__burger-label">Izbornik</span></button>
       </div>
   </div>
   <nav class="site-chrome__sheet" id="mobileNav" aria-label="Mobilna navigacija">
@@ -180,6 +173,7 @@
     <a class="site-chrome__sheet-item" data-site-chrome-dest="tools" href="/alati.html">Pribor<small class="site-chrome__sheet-note" data-site-chrome-note="tools"></small></a>
     <a class="site-chrome__sheet-item" data-site-chrome-dest="faculties" href="/fakulteti/">Po fakultetu<small class="site-chrome__sheet-note" data-site-chrome-note="profiles"></small></a>
     <a class="site-chrome__sheet-item" data-site-chrome-dest="my-work" href="/moji-radovi/">Moji radovi<small class="site-chrome__sheet-note" data-site-chrome-note="work"></small></a>
+    <button class="site-chrome__sheet-item site-chrome__sheet-command" type="button" data-site-command>Kazalo<span aria-hidden="true">Ctrl / ⌘ K</span></button>
     <div class="site-chrome__sheet-foot">
       <span><a href="/privatnost.html">Privatnost</a> &middot; <a href="/uvjeti-koristenja.html">Uvjeti</a> &middot; <a href="/obrada-dokumenata.html">Obrada</a></span>
       <button class="site-chrome__sheet-aa" type="button" data-display-open>Aa &middot; Prikaz</button>
@@ -191,10 +185,10 @@
 <noscript><div class="shell"><div class="note">Ovaj alat zahtijeva JavaScript za generiranje citata. Uključi JavaScript u pregledniku pa osvježi stranicu.</div></div></noscript>
 <section class="hero">
   <div class="shell">
-    <div class="hero-back"><a class="backlink" href="/#top">&larr; Natrag na Lektu</a></div>
+    <div class="hero-back"><a class="backlink" href="/alati.html">&larr; Svi alati</a></div>
     <span class="eyebrow">Besplatan alat, bez registracije</span>
     <h1>Hrvatski <span class="ink">generator citata</span></h1>
-    <p class="lead">Oblikuj citat u zadanom stilu (autor-godina, fusnota) ili prema stilu tvog fakulteta, pojedinačno ili cijelu literaturu odjednom. Za knjigu, poglavlje, članak, mrežni izvor, završni rad ili propis. Sve lokalno; jedina iznimka je opcionalno popunjavanje iz DOI-ja, koje šalje sam DOI javnom Crossref servisu.</p>
+    <p class="lead">Oblikuj citat u zadanom stilu ili prema stilu svog fakulteta, pojedinačno ili cijelu literaturu odjednom.</p>
     <p class="sibling">Već imaš gotov popis? Posloži ga i izvezi u <a href="literatura.html">Sređivanju literature</a>. Za opseg: <a href="kartice.html">brojač kartica</a>, za izjavu o izvornosti: <a href="izjava.html">generator izjave</a>.</p>
   </div>
 </section>
@@ -303,6 +297,7 @@
           <input id="f-doi" type="text" placeholder="10.1234/primjer ili https://doi.org/...">
           <button class="btn btn-secondary btn-sm" id="f-doi-fill" type="button">Popuni iz DOI-ja</button>
         </div>
+        <p class="sub" id="f-doi-note">Popunjavanje iz DOI-ja šalje samo taj DOI javnom Crossref servisu, ništa iz tvog rada.</p>
         <p class="sub" id="f-doi-status" aria-live="polite"></p>
       </div>
       <div class="field" data-field="accessed" style="display:none">
@@ -328,7 +323,7 @@
         </div>
         <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
         <p class="out-hint" id="out-hint" aria-live="polite"></p>
-        <div class="note"><b>Napomena:</b> generator daje okvirni oblik citata prema uobičajenim hrvatskim akademskim stilovima, kao čist tekst bez oblikovanja (nema kurziva). Naslove knjiga i časopisa nakon lijepljenja ručno kurziviraj gdje to stil traži. Točan stil i interpunkciju uvijek provjeri prema uputama svog fakulteta, studija ili mentora.</div>
+        <div class="note"><b class="note-label">Napomena</b>generator daje okvirni oblik citata prema uobičajenim hrvatskim akademskim stilovima, kao čist tekst bez oblikovanja (nema kurziva). Naslove knjiga i časopisa nakon lijepljenja ručno kurziviraj gdje to stil traži. Točan stil i interpunkciju uvijek provjeri prema uputama svog fakulteta, studija ili mentora.</div>
         <p class="success-cta" id="c-success-cta">✓ Unesena su sva preporučena polja.&nbsp;<a href="/" id="c-success-cta-link">Provjeri jesu li svi citati usklađeni s literaturom →</a></p>
       </div>
     </div>
@@ -365,7 +360,7 @@
         <p class="sub" id="bulk-verify-note" style="margin-top:6px">Provjera postojanja šalje autora, naslov, DOI i godinu tvojih referenci javnom servisu CrossRef; naslov i tijelo tvog rada se <b>ne</b> šalju. Ishod je okvirni: za domaće izvore (Hrčak, Dabar) CrossRef često nema zapis, pa „nije pronađeno” ne znači da izvor ne postoji.</p>
         <div id="bulk-output"></div>
         <div class="tp-toolbar"><button class="btn btn-secondary btn-sm" id="bulk-copy" type="button" hidden>Kopiraj literaturu</button></div>
-        <div class="note"><b>Napomena:</b> automatsko prepoznavanje polja je okvirno; provjeri svaku referencu prije korištenja. Redoslijed je abecedni, osim kad fakultetski stil propisuje redoslijed pojavljivanja. Ovaj alat oblikuje citate u stil; za uklanjanje duplikata, oznaku nedostajućih godina i datuma pristupa i izvoz u .docx bez mijenjanja stila otvori <a href="literatura.html" style="color:var(--brand);font-weight:650">Sređivanje literature</a>.</div>
+        <div class="note"><b class="note-label">Napomena</b>automatsko prepoznavanje polja je okvirno; provjeri svaku referencu prije korištenja. Redoslijed je abecedni, osim kad fakultetski stil propisuje redoslijed pojavljivanja. Ovaj alat oblikuje citate u stil; za uklanjanje duplikata, oznaku nedostajućih godina i datuma pristupa i izvoz u .docx bez mijenjanja stila otvori <a href="literatura.html" style="color:var(--brand);font-weight:650">Sređivanje literature</a>.</div>
       </div>
     </div>
   </div>

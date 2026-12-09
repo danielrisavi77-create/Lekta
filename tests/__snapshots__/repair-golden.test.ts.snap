@@ -4294,6 +4294,10 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "noOpBitIdentican": true,
       "params": {
         "fontName": "Times New Roman",
+        "fontNameAllowed": [
+          "Times New Roman",
+          "Arial",
+        ],
         "fontSizePt": 12,
       },
       "skipped": [
@@ -4350,6 +4354,10 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "params": {
         "deep": true,
         "fontName": "Times New Roman",
+        "fontNameAllowed": [
+          "Times New Roman",
+          "Arial",
+        ],
         "fontSizePt": 12,
       },
       "skipped": [],

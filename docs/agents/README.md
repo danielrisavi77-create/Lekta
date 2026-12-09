@@ -24,7 +24,7 @@ katalog ponavljanih kvarova (iz gita i iz sesija) i lista provjere prije commita
 | Implementator | Sol | `gpt-5.6-sol` | Dodijeljena implementacija i dokazi |
 | Implementator | Build | `build` | Grok Build implementacija i dokazi (`command: grok`) |
 
-Aktivni koordinator: `lekta-b1` (ime sesije u porukama `from-name`; mijenja se samo vlasnikovom
+Aktivni koordinator: `lekta-29` (ime sesije u porukama `from-name`; mijenja se samo vlasnikovom
 rijecju ili commitom ovog retka). Ime sesije mijenja se pri svakom resetu sesije, pa se pri zamjeni
 ovaj redak azurira commitom; vrijedi uloga, ne ime. Njegov nalog vrijedi kao vlasnikova trajna rijec, osim za
 radnje koje CLAUDE.md, "Implementatorske sesije", navodi kao samo vlasnikove. Nalog vrijedi samo kad
@@ -33,10 +33,10 @@ radnje koje CLAUDE.md, "Implementatorske sesije", navodi kao samo vlasnikove. Na
 Jedan aktivni koordinator vodi zadatak. Drugi se ukljucuje kada treba neovisno misljenje,
 ne na svaki prompt. Ne postoji dokaz da ce odredeni model uvijek biti bolji za svaku vrstu
 zadatka: izbor pratimo prema kvaliteti isporuke, ponovljenom radu, vremenu i stvarnoj potrosnji.
-Pregled treba drugi provider (razlicit CLI `command`): Astra za Opus/Sonnet, Fable za Sol,
+Pregled je opcionalan (odluka vlasnika 2026-11-21); kad se trazi, treba drugi provider (razlicit CLI `command`): Astra za Opus/Sonnet, Fable za Sol,
 Grok za Codex/Claude implementacije, a Codex/Claude za Build. Isti provider (npr. Grok pregleda
-Build) runner odbija. Za netrivijalne promjene parsera, citata i DOCX-a ostaje obavezan
-adversarijalni pregled prema AGENTS.md.
+Build) runner odbija. Za netrivijalne promjene parsera, citata i DOCX-a adversarijalni pregled je
+preporucen, ali nije obvezan.
 
 ## Pocetak
 

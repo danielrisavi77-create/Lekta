@@ -35,10 +35,8 @@
      `.72` je izabran umjesto `.82` jer `.82` digne sekundarni tekst pretjerano: omjer prema
      `--desk-ink` padne s 2,82:1 na 1,45:1, dakle hijerarhija se spljosti. `.72` prolazi
      (7,83:1 sam, 5,98:1 kroz prigusenje `.85`) i cuva razliku.
-
-     PAR S `index.html` NIJE AUTOMATSKI: prvi pokusaj je spustio samo `index.html` na `.72` i
-     ostavio ovdje `.82`, pa su se razisli DRUGI PUT u istom danu. Kad mijenjas ovaj token,
-     mijenjaj obje datoteke u istom potezu. */
+     Zrcalo u page-chrome.css mora nositi istu vrijednost; razilazenje obara
+     tests/gate-mutations-tokeni.test.ts. */
   --desk-muted: rgba(237, 231, 220, .72);
   --desk-faint: rgba(237, 231, 220, .60);
   --desk-line: rgba(237, 231, 220, .14);
@@ -51,6 +49,9 @@
   --red-deep: #C4372E;
   --red-soft: rgba(196, 55, 46, .12);
   --on-red: #1A1512;
+  /* Crvena kao TEKST na tamnom stolu; svijetla vrijednost je `--day-red-on-desk`. Do 2026-11-29 je
+     token zivio samo u page-chrome.css, pa ga rute bez tog lista nisu imale. */
+  --red-on-desk: #FF7A5C;
   /* Posvijetljeno s #2E8B5F: na tamnom stolu je davalo 4,30:1, a 20 px normalne tezine NIJE
      "veliki tekst" (prag je 24 px), pa je trazeno 4,5. Sada 5,11:1. */
   --pass: #34996A;
@@ -117,9 +118,9 @@
   font-synthesis: none;
 
   /* Tipografska ljestvica (Z5, design/handoff/ALIGNMENT.md). Imenovani koraci su IZVEDENI iz vec
-     postojecih velicina u `intake.css`, `route-shell.css` i `result-visuals.css`, ne izmisljeni:
-     dodavanje tokena ne mijenja nijednu izracunatu vrijednost. Pilot migracije je namjerno uzak
-     (`intake.css` + `route-shell.css`); `page-app.css` se u ovom prolazu ne dira.
+     postojecih velicina u `intake.css`, `route-shell.css` (od Z15 uklonjen) i `result-visuals.css`, ne
+     izmisljeni: dodavanje tokena ne mijenja nijednu izracunatu vrijednost. Pilot migracije je bio
+     namjerno uzak (`intake.css` + `route-shell.css`); `page-app.css` se u tom prolazu nije dirao.
      Literal koji NE odgovara TOCNO nekom koraku ostaje literal: novi korak se ne izmislja da bi se
      zamjena poklopila, jer bi time tokenizacija tiho promijenila izgled. */
   --fs-display: clamp(1.95rem,5.6vw,3.25rem);
@@ -207,94 +208,128 @@ blockquote:where(:not([class])) {
   --emph-style: italic;
 }
 
-[data-theme="light"] {
-  /* Danje svjetlo: isti stol na dnevnom svjetlu */
-  --desk: #DFD8C6;
-  --desk-2: #D6CEB9;
-  --desk-ink: #26221B;
+/* ==========================================================================
+   DANJE SVJETLO: VRIJEDNOSTI STOJE JEDNOM, OVDJE, POD IMENIMA `--day-*`.
+
+   Svijetla tema ima dva ulaza i oba moraju dati isti izgled: izricit izbor "danje svjetlo"
+   (atribut `data-theme` s vrijednoscu light) i izbor "kao sustav" (atribut se UKLANJA, pa
+   odlucuje `prefers-color-scheme`, i to bez JS-a). Jedno pravilo ne moze pokriti i atribut i
+   medijski upit, pa postoje dvije grane, ali obje su SAMO popis preusmjeravanja
+   `--x: var(--day-x)`, bez ijednog literala. Do 2026-11-29 je ista paleta stajala u cetiri
+   doslovna bloka (dva ovdje, dva u page-chrome.css) i jedan se vec razisao (`--pass-soft`).
+   Gard: tests/gate-mutations-tokeni.test.ts (helper tests/helpers/theme-palette.ts) obara
+   literal u grani, granu bez para i svijetlu paletu u bilo kojem drugom listu.
+   ========================================================================== */
+:root {
+  --day-desk: #DFD8C6;
+  --day-desk-2: #D6CEB9;
+  --day-desk-ink: #26221B;
   /* Zatamnjen s #655C4B 2026-08-31: prema `--desk-2` (#D6CEB9) je davao 4,20:1, ispod praga 4,5.
-     Prema svjetlijem `--desk` je prolazio (4,64:1), pa je bas tamnija podloga bila mjerodavna.
-     Ista vrijednost stoji i u inline tokenima `index.html`; drze se u paru. */
-  --desk-muted: #5F5645;
+     Prema svjetlijem `--desk` je prolazio (4,64:1), pa je bas tamnija podloga bila mjerodavna. */
+  --day-desk-muted: #5F5645;
   /* Zatamnjen s #98917E 2026-09-01: na svijetlom stolu je davao 2,2:1 pri 10-11 px. Na svijetloj
      podlozi svaka boja koja prolazi AA mora biti tamna, pa se "faint" i "muted" nuzno priblize
-     (4,61 naspram 4,62); to je posljedica kontrasta, ne propust. Ista vrijednost stoji u inline
-     tokenima `index.html`; TREĆI put danas su se razisle, pa: mijenjaj obje u istom potezu. */
-  --desk-faint: #5F5645;
-  --desk-line: rgba(38, 34, 27, .16);
-  --paper: #FDFBF3;
-  --paper-2: #F3EEDF;
-  --paper-line: #E0D9C6;
-  --red: #C4372E;
-  --red-deep: #A62B23;
-  --red-soft: rgba(196, 55, 46, .1);
-  --on-red: #F7F3E8;
+     (4,61 naspram 4,62); to je posljedica kontrasta, ne propust. */
+  --day-desk-faint: #5F5645;
+  --day-desk-line: rgba(38, 34, 27, .16);
+  --day-paper: #FDFBF3;
+  --day-paper-2: #F3EEDF;
+  --day-paper-line: #E0D9C6;
+  --day-red: #C4372E;
+  --day-red-deep: #A62B23;
+  --day-red-soft: rgba(196, 55, 46, .1);
+  --day-on-red: #F7F3E8;
+  /* Crvena kao TEKST na stolu (npr. `.footer-col-h`): tamni #FF7A5C bi na svijetlom stolu dao
+     1,80:1, pa svijetla tema uzima `--red-deep` (4,94:1). */
+  --day-red-on-desk: #A62B23;
   /* Zatamnjena s #1E7F4F 2026-09-01: na svijetlom stolu 3,51:1 pri 20 px, a 20 px normalne
-     tezine NIJE "veliki tekst" (prag je 24 px). Sada 4,91:1. Par s `index.html`. */
-  --pass: #17663F;
-  --pass-soft: rgba(30, 127, 79, .12);
-  --warn: #B77416;
-  --warn-soft: rgba(183, 116, 22, .14);
-  --warn-strong: #8A570E;
-  --scan: #1D3FBF;
-  --lamp: rgba(255, 255, 255, .25);
-  --paper-sh: 0 2px 5px rgba(60, 50, 30, .18), 0 18px 44px rgba(60, 50, 30, .25);
-  --paper-sh-sm: 0 1px 4px rgba(60, 50, 30, .15), 0 8px 22px rgba(60, 50, 30, .18);
+     tezine NIJE "veliki tekst" (prag je 24 px). Sada 4,91:1. */
+  --day-pass: #17663F;
+  /* `--pass` na 12 posto. Ovaj list je do 2026-11-29 nosio staru bazu 30,127,79 (`#1E7F4F`, prije
+     zatamnjenja iznad), a page-chrome.css i tokens.json vec 23,102,63; sada je jedna vrijednost. */
+  --day-pass-soft: rgba(23, 102, 63, .12);
+  --day-warn: #B77416;
+  --day-warn-soft: rgba(183, 116, 22, .14);
+  --day-warn-strong: #8A570E;
+  --day-scan: #1D3FBF;
+  --day-lamp: rgba(255, 255, 255, .25);
+  --day-paper-sh: 0 2px 5px rgba(60, 50, 30, .18), 0 18px 44px rgba(60, 50, 30, .25);
+  --day-paper-sh-sm: 0 1px 4px rgba(60, 50, 30, .15), 0 8px 22px rgba(60, 50, 30, .18);
+}
+
+/* Izricito danje svjetlo. Goli selektor pogadja i unutarnji element s vlastitim atributom
+   (lampin overlay u site-chrome.css), a `html:root[...]` (0,2,1) tuce zrcalo tamnih primitiva
+   u page-chrome.css (`html:root`, (0,1,1)) bez obzira na redoslijed ucitavanja. */
+[data-theme="light"],
+html:root[data-theme="light"] {
+  --desk: var(--day-desk);
+  --desk-2: var(--day-desk-2);
+  --desk-ink: var(--day-desk-ink);
+  --desk-muted: var(--day-desk-muted);
+  --desk-faint: var(--day-desk-faint);
+  --desk-line: var(--day-desk-line);
+  --paper: var(--day-paper);
+  --paper-2: var(--day-paper-2);
+  --paper-line: var(--day-paper-line);
+  --red: var(--day-red);
+  --red-deep: var(--day-red-deep);
+  --red-soft: var(--day-red-soft);
+  --on-red: var(--day-on-red);
+  --red-on-desk: var(--day-red-on-desk);
+  --pass: var(--day-pass);
+  --pass-soft: var(--day-pass-soft);
+  --warn: var(--day-warn);
+  --warn-soft: var(--day-warn-soft);
+  --warn-strong: var(--day-warn-strong);
+  --scan: var(--day-scan);
+  --lamp: var(--day-lamp);
+  --paper-sh: var(--day-paper-sh);
+  --paper-sh-sm: var(--day-paper-sh-sm);
 }
 
 /*
  * "KAO SUSTAV" (Z6, panel "Prilagodi prikaz"). Kad korisnik izabere `system`, `data-theme` se s
- * `<html>` UKLANJA, pa tek ovdje `prefers-color-scheme` moze doci do rijeci. Vrijednosti su
- * DOSLOVNA kopija bloka iznad: nijedan primitiv se ne mijenja, dodaje se samo jos jedan put do
- * istih vrijednosti.
+ * `<html>` UKLANJA, pa tek ovdje `prefers-color-scheme` moze doci do rijeci. Grana je isti popis
+ * preusmjeravanja kao izricita grana iznad: nijedan primitiv se ne mijenja, dodaje se samo jos
+ * jedan put do istih vrijednosti.
  *
  * SELEKTOR JE `html:root:not([data-theme])`, ne goli `:root:not([data-theme])`, i to je izmjereno:
- * `src/shared/page-chrome.css` DUPLICIRA sve primitive pod `html:root`, namjerno, da tuce bundle
- * `:root`, a ucitava se POSLIJE ovog lista. Triple je (id, klasa/atribut/pseudo-klasa, element):
+ * `src/shared/page-chrome.css` zrcali TAMNE primitive pod `html:root`. Triple je (id,
+ * klasa/atribut/pseudo-klasa, element):
  *
  *     :root                        (0,1,0)   bundle
- *     html:root                    (0,1,1)   page-chrome.css, duplicirani primitivi
+ *     html:root                    (0,1,1)   page-chrome.css, zrcalo tamnih primitiva
  *     :root:not([data-theme])      (0,2,0)   goli oblik
  *     html:root:not([data-theme])  (0,2,1)   <- ovdje
  *
- * Goli oblik bi duplicirani `html:root` jos i pobijedio, ali bi se izjednacio sa svakim pravilom
- * oblika `:root[...]`, a u izjednacenju odlucuje redoslijed ucitavanja, koji ovaj list gubi.
- * Zadrzan element daje (0,2,1) i uklanja tu ovisnost. Triple se RACUNA u testu, ne procjenjuje
- * (tests/display-settings.test.ts); komentari su ga prije tvrdili rijecima i bili krivi.
+ * Goli oblik bi zrcalo jos i pobijedio, ali bi se izjednacio sa svakim pravilom oblika
+ * `:root[...]`, a u izjednacenju odlucuje redoslijed ucitavanja. Zadrzan element daje (0,2,1) i
+ * uklanja tu ovisnost. Triple se RACUNA u testu, ne procjenjuje (tests/display-settings.test.ts).
  */
 @media (prefers-color-scheme: light) {
   html:root:not([data-theme]) {
-    /* Danje svjetlo: isti stol na dnevnom svjetlu */
-    --desk: #DFD8C6;
-    --desk-2: #D6CEB9;
-    --desk-ink: #26221B;
-    /* Zatamnjen s #655C4B 2026-08-31: prema `--desk-2` (#D6CEB9) je davao 4,20:1, ispod praga 4,5.
-       Prema svjetlijem `--desk` je prolazio (4,64:1), pa je bas tamnija podloga bila mjerodavna.
-       Ista vrijednost stoji i u inline tokenima `index.html`; drze se u paru. */
-    --desk-muted: #5F5645;
-    /* Zatamnjen s #98917E 2026-09-01: na svijetlom stolu je davao 2,2:1 pri 10-11 px. Na svijetloj
-       podlozi svaka boja koja prolazi AA mora biti tamna, pa se "faint" i "muted" nuzno priblize
-       (4,61 naspram 4,62); to je posljedica kontrasta, ne propust. Ista vrijednost stoji u inline
-       tokenima `index.html`; TREĆI put danas su se razisle, pa: mijenjaj obje u istom potezu. */
-    --desk-faint: #5F5645;
-    --desk-line: rgba(38, 34, 27, .16);
-    --paper: #FDFBF3;
-    --paper-2: #F3EEDF;
-    --paper-line: #E0D9C6;
-    --red: #C4372E;
-    --red-deep: #A62B23;
-    --red-soft: rgba(196, 55, 46, .1);
-    --on-red: #F7F3E8;
-    /* Zatamnjena s #1E7F4F 2026-09-01: na svijetlom stolu 3,51:1 pri 20 px, a 20 px normalne
-       tezine NIJE "veliki tekst" (prag je 24 px). Sada 4,91:1. Par s `index.html`. */
-    --pass: #17663F;
-    --pass-soft: rgba(30, 127, 79, .12);
-    --warn: #B77416;
-    --warn-soft: rgba(183, 116, 22, .14);
-    --warn-strong: #8A570E;
-    --scan: #1D3FBF;
-    --lamp: rgba(255, 255, 255, .25);
-    --paper-sh: 0 2px 5px rgba(60, 50, 30, .18), 0 18px 44px rgba(60, 50, 30, .25);
-    --paper-sh-sm: 0 1px 4px rgba(60, 50, 30, .15), 0 8px 22px rgba(60, 50, 30, .18);
+    --desk: var(--day-desk);
+    --desk-2: var(--day-desk-2);
+    --desk-ink: var(--day-desk-ink);
+    --desk-muted: var(--day-desk-muted);
+    --desk-faint: var(--day-desk-faint);
+    --desk-line: var(--day-desk-line);
+    --paper: var(--day-paper);
+    --paper-2: var(--day-paper-2);
+    --paper-line: var(--day-paper-line);
+    --red: var(--day-red);
+    --red-deep: var(--day-red-deep);
+    --red-soft: var(--day-red-soft);
+    --on-red: var(--day-on-red);
+    --red-on-desk: var(--day-red-on-desk);
+    --pass: var(--day-pass);
+    --pass-soft: var(--day-pass-soft);
+    --warn: var(--day-warn);
+    --warn-soft: var(--day-warn-soft);
+    --warn-strong: var(--day-warn-strong);
+    --scan: var(--day-scan);
+    --lamp: var(--day-lamp);
+    --paper-sh: var(--day-paper-sh);
+    --paper-sh-sm: var(--day-paper-sh-sm);
   }
 }

@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Javni testni Word dokument sa 7 namjerno ubačenih, poznatih grešaka protiv verificiranog FPZG profila. Metodologija, katalog grešaka i preuzimanje dokumenta su objavljeni.">
+<meta name="description" content="Primjer provjere na testnom Word dokumentu sa 7 namjerno ubačenih grešaka. Primjer je sastavio Lekta tim, pa nije neovisno mjerenje točnosti. Katalog grešaka i dokument su objavljeni.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lekta">
 <meta property="og:locale" content="hr_HR">
-<meta property="og:title" content="Lekta javni benchmark: 7/7 poznatih grešaka pronađeno | Lekta">
-<meta property="og:description" content="Javni testni Word dokument sa 7 namjerno ubačenih, poznatih grešaka protiv verificiranog FPZG profila. Metodologija, katalog grešaka i preuzimanje dokumenta su objavljeni.">
+<meta property="og:title" content="Primjer provjere: Lekta na dokumentu sa 7 namjernih grešaka | Lekta">
+<meta property="og:description" content="Primjer provjere na testnom Word dokumentu sa 7 namjerno ubačenih grešaka. Primjer je sastavio Lekta tim, pa nije neovisno mjerenje točnosti. Katalog grešaka i dokument su objavljeni.">
 <link rel="canonical" href="https://lektahr.netlify.app/landing_benchmark.html">
 <meta property="og:url" content="https://lektahr.netlify.app/landing_benchmark.html">
 <meta property="og:image" content="https://lektahr.netlify.app/og-image.png">
@@ -16,14 +16,14 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Lekta: provjeri rad prije nego što ga predaš.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Lekta javni benchmark: 7/7 poznatih grešaka pronađeno | Lekta">
-<meta name="twitter:description" content="Javni testni Word dokument sa 7 namjerno ubačenih, poznatih grešaka protiv verificiranog FPZG profila. Metodologija, katalog grešaka i preuzimanje dokumenta su objavljeni.">
+<meta name="twitter:title" content="Primjer provjere: Lekta na dokumentu sa 7 namjernih grešaka | Lekta">
+<meta name="twitter:description" content="Primjer provjere na testnom Word dokumentu sa 7 namjerno ubačenih grešaka. Primjer je sastavio Lekta tim, pa nije neovisno mjerenje točnosti. Katalog grešaka i dokument su objavljeni.">
 <meta name="twitter:image" content="https://lektahr.netlify.app/og-image.png">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="color-scheme" content="light dark">
-<title>Lekta javni benchmark: 7/7 poznatih grešaka pronađeno | Lekta</title>
+<title>Primjer provjere: Lekta na dokumentu sa 7 namjernih grešaka | Lekta</title>
 <script>try{var _e=document.documentElement,_t=localStorage.getItem('lekta.theme')||'dark';if(_t!=='system')_e.dataset.theme=_t;var _d=JSON.parse(localStorage.getItem('lekta.display')||'{}')||{};if(_d.readingFont&&_d.readingFont!=='default')_e.dataset.readingFont=_d.readingFont;if(_d.contrast==='high')_e.dataset.contrast='high';if(_d.motion==='reduce')_e.dataset.motion='reduce';}catch(e){}</script>
 <style>
 *{box-sizing:border-box}
@@ -43,6 +43,10 @@ a{color:inherit}:focus-visible{outline:none;box-shadow:var(--focus);border-radiu
 .hero h1 .ink{font-style:italic;font-weight:480;color:var(--brand)}
 .hero p.lead{font-size:18px;color:var(--muted);max-width:640px;margin:0 0 22px}
 .hero-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+/* B-10: sav sadrzaj hero papira poravnat uz crtu margine (tool-page.css .hero centrira) */
+.hero .paper{text-align:left}
+.hero .paper .backlink{display:flex;width:fit-content;align-items:center;min-height:44px}
+@media(max-width:720px){.hero .paper .folio{position:static;display:block;margin:0 0 6px}}
 
 .section{padding:34px 0}
 .section-head{max-width:720px;margin:0 auto 22px;text-align:center}
@@ -107,6 +111,9 @@ footer .ks-tick{width:11px;height:11px}
 .paper .eyebrow{color:var(--red-deep)}
 .cta{background:var(--paper)}
 .cta p{color:var(--paper-muted)}
+/* B-09: isti pecat kao na /landing_usporedba.html (tamna ploha, crvena sjena) */
+.paper .btn-primary,.card .btn-primary,.cta .btn{background:var(--paper-ink);color:var(--paper);box-shadow:3px 3px 0 var(--red-deep)}
+.paper .btn-primary:hover,.card .btn-primary:hover,.cta .btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--red-deep);background:var(--paper-ink);color:var(--paper)}
 table.bench .yes{color:var(--pass)}
 table.bench .no{color:var(--red-deep)}
 table.bench .mid{color:#8A570E}
@@ -131,22 +138,15 @@ table.bench .mid{color:#8A570E}
         <a class="site-chrome__dest" data-site-chrome-dest="faculties" href="/fakulteti/">Po fakultetu</a>
       </nav>
     </div>
-      <div class="site-chrome__mid" data-site-chrome-mid></div>
+      <div class="site-chrome__mid" data-site-chrome-mid><button class="site-chrome__command" type="button" data-site-command title="Otvori Kazalo (Ctrl+K)"><span>Kazalo</span></button></div>
       <div class="site-chrome__right">
         <a class="site-chrome__work" data-site-chrome-dest="my-work" href="/moji-radovi/">Moji radovi</a>
-        <!-- MJEDENA PLOCICA PROFILA. Ladica profila (Z13) jos ne postoji, pa gumb NOSI "Uskoro"
-             i aria-disabled, umjesto da se ponasanje izmislja unaprijed (odluka F8).
-             NATPIS JE OD F8 "FPZG · Dipl." IZ PREDLOSKA, i ne dolazi iz registra profila (194 KB
-             lazy chunk koji traka ne smije ucitati na svakoj stranici) nego iz pecenog indeksa
-             `data/coverage/site-stats.json` (`units[unitId].kratica`, `workTypes[workType]`) i
-             odabira u `lekta.preferences.v2`. Staticki natpis je "Odaberi profil", jer stranica bez
-             JavaScripta pohranu ne moze procitati i ne smije tvrditi profil; `site-chrome.ts` ga
-             zamijeni kraticom. -->
-        <button class="site-chrome__plate" type="button" data-site-chrome-profile aria-disabled="true" title="Uskoro"><span class="site-chrome__plate-dot" aria-hidden="true"></span><span data-site-chrome-profile-label>Odaberi profil</span></button>
+
+        <button class="site-chrome__plate" type="button" data-site-chrome-profile aria-haspopup="dialog" aria-expanded="false"><span class="site-chrome__plate-dot" aria-hidden="true"></span><span data-site-chrome-profile-label>Odaberi profil</span></button>
         <button class="lampa-btn" id="displayBtn" type="button" aria-label="Prilagodi prikaz" aria-expanded="false" aria-controls="lektaPrikazPanel" title="Prilagodi prikaz"><i data-lucide="sliders-horizontal"></i></button>
         <button class="lampa-btn" id="themeBtn" type="button" aria-label="Lampa: promijeni osvjetljenje" title="Radna lampa / danje svjetlo"><i data-lucide="lamp"></i></button>
         <a class="site-chrome__stamp" href="/">Provjeri rad <span aria-hidden="true">&darr;</span></a>
-        <button class="site-chrome__burger" id="mobileMenuBtn" type="button" aria-label="Otvori izbornik" aria-expanded="false" aria-controls="mobileNav"><span class="site-chrome__burger-glif" aria-hidden="true"><i></i><i></i></span></button>
+        <button class="site-chrome__burger" id="mobileMenuBtn" type="button" aria-label="Izbornik" aria-expanded="false" aria-controls="mobileNav"><span class="site-chrome__burger-glif" aria-hidden="true"><i></i><i></i></span><span class="site-chrome__burger-label">Izbornik</span></button>
       </div>
   </div>
   <nav class="site-chrome__sheet" id="mobileNav" aria-label="Mobilna navigacija">
@@ -158,6 +158,7 @@ table.bench .mid{color:#8A570E}
     <a class="site-chrome__sheet-item" data-site-chrome-dest="tools" href="/alati.html">Pribor<small class="site-chrome__sheet-note" data-site-chrome-note="tools"></small></a>
     <a class="site-chrome__sheet-item" data-site-chrome-dest="faculties" href="/fakulteti/">Po fakultetu<small class="site-chrome__sheet-note" data-site-chrome-note="profiles"></small></a>
     <a class="site-chrome__sheet-item" data-site-chrome-dest="my-work" href="/moji-radovi/">Moji radovi<small class="site-chrome__sheet-note" data-site-chrome-note="work"></small></a>
+    <button class="site-chrome__sheet-item site-chrome__sheet-command" type="button" data-site-command>Kazalo<span aria-hidden="true">Ctrl / ⌘ K</span></button>
     <div class="site-chrome__sheet-foot">
       <span><a href="/privatnost.html">Privatnost</a> &middot; <a href="/uvjeti-koristenja.html">Uvjeti</a> &middot; <a href="/obrada-dokumenata.html">Obrada</a></span>
       <button class="site-chrome__sheet-aa" type="button" data-display-open>Aa &middot; Prikaz</button>
@@ -170,11 +171,11 @@ table.bench .mid{color:#8A570E}
   <div class="shell">
     <div class="paper">
       <a class="backlink" href="landing_usporedba.html">&larr; Natrag na usporedbu</a>
-      <span class="eyebrow">Javni benchmark &middot; v1</span>
-      <h1>Koliko toga Lekta stvarno pronađe? <span class="ink">Provjerili smo je javno.</span></h1>
-      <p class="lead">Sastavili smo testni Word dokument sa 7 namjerno ubačenih, poznatih grešaka prema stvarnim, izvorenim pravilima FPZG profila. Ispod je stvaran rezultat pokretanja Lektinog analizatora, preuzimljiv dokument i puna metodologija.</p>
+      <span class="eyebrow">Primjer provjere &middot; v1</span>
+      <h1>Što Lekta pronađe na jednom primjeru? <span class="ink">Pogledaj sam.</span></h1>
+      <p class="lead">Tim koji razvija Lektu sastavio je testni Word dokument sa 7 namjerno ubačenih grešaka prema pravilima FPZG profila. Ovo je primjer kako izgleda provjera, a ne neovisno mjerenje: dokument i analizator potječu od istog tima. Ispod su rezultat pokretanja analizatora, dokument za preuzimanje i metodologija.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="/">Provjeri svoj rad &rarr;</a>
+        <a class="btn btn-primary" data-analyzer-cta href="/#top">Provjeri rad &rarr;</a>
         <a class="btn btn-ghost" href="/benchmark/lekta-benchmark-v1.docx">Preuzmi testni dokument</a>
       </div>
     </div>
@@ -184,26 +185,17 @@ table.bench .mid{color:#8A570E}
 <section class="section">
   <div class="shell card scoreband">
     <div class="big">7/7</div>
-    <div class="txt"><b>Lekta je pronašla svih 7 namjerno ubačenih grešaka</b> na testnom dokumentu, protiv verificiranog profila fpzg-politologija-diplomski. Rezultat dolazi izravno iz pokretanja analizatora (scripts/generate-benchmark-fixture.mts), nije procijenjen ni zaokružen.</div>
+    <div class="txt"><b>Lekta je prepoznala svih 7 namjerno ubačenih grešaka</b> u ovom primjeru, prema profilu fpzg-politologija-diplomski. Greške je ubacio isti tim koji je napisao analizator, pa 7/7 pokazuje da provjera radi na ovom primjeru, a ne koliko je točna na tvojem radu. Brojka dolazi izravno iz pokretanja analizatora (scripts/generate-benchmark-fixture.mts).</div>
   </div>
 </section>
 
 <section class="section">
-  <div class="shell premium-viz-grid" id="benchmarkProofChart" aria-label="Vizualni rezultat javnog benchmarka">
+  <div class="shell premium-viz-grid" id="benchmarkProofChart" aria-label="Vizualni prikaz rezultata primjera provjere">
     <article class="premium-viz-card premium-paper-stack" data-premium-tilt>
-      <span class="premium-eyebrow">Dokaz, ne dojam</span>
-      <div class="premium-ring" style="--viz-value:100;--ring-color:var(--premium-viz-pass)" role="img" aria-label="Lekta je pronašla 7 od 7 poznatih grešaka"><span>7/7</span><small>pronađeno</small></div>
-      <h2>Svih sedam poznatih grešaka</h2>
-      <p>Rezultat je preuzet iz reproducibilnog benchmark pokretanja.</p>
-    </article>
-    <article class="premium-viz-card">
-      <span class="premium-eyebrow">Isti dokument</span>
-      <h2>Rezultat po pristupu</h2>
-      <p>Objavljene vrijednosti iz usporednog testa, bez procjene netestiranih pristupa.</p>
-      <div class="premium-bars">
-        <div class="premium-bar" data-tone="pass"><span>Lekta</span><b>7/7</b><div class="premium-bar-track"><i style="--viz-value:100"></i></div></div>
-        <div class="premium-bar" data-tone="danger"><span>AI chat</span><b>0/7</b><div class="premium-bar-track"><i style="--viz-value:0"></i></div></div>
-      </div>
+      <span class="premium-eyebrow">Primjer, ne mjerenje</span>
+      <div class="premium-ring" style="--viz-value:100;--ring-color:var(--premium-viz-pass)" role="img" aria-label="Lekta je prepoznala 7 od 7 namjerno ubačenih grešaka u primjeru"><span>7/7</span><small>prepoznato</small></div>
+      <h2>Sedam namjerno ubačenih grešaka</h2>
+      <p>Rezultat je preuzet iz ponovljivog pokretanja analizatora na ovom primjeru.</p>
     </article>
   </div>
 </section>
@@ -213,7 +205,7 @@ table.bench .mid{color:#8A570E}
     <div class="section-head"><span class="kicker">Katalog grešaka</span><h2>Sedam namjerno ubačenih grešaka</h2></div>
     <div class="card tbl-wrap" tabindex="0" role="region" aria-label="Katalog namjerno ubačenih grešaka">
       <table class="bench">
-        <caption style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Katalog namjerno ubačenih grešaka u benchmark dokumentu, s izvorom pravila i rezultatom.</caption>
+        <caption style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Katalog namjerno ubačenih grešaka u primjeru provjere, s izvorom pravila i rezultatom.</caption>
         <thead>
           <tr>
             <th scope="col">Greška</th>
@@ -232,37 +224,36 @@ table.bench .mid{color:#8A570E}
         </tbody>
       </table>
     </div>
-    <p class="method" style="margin-top:14px">Dokument je namjerno minimalan (kratka literatura, bez stvarnih citatnica), pa Lektin puni izvještaj prijavljuje i dodatne nalaze izvan ovog popisa od 7. Ti dodatni nalazi nisu dio ovog benchmarka jer nisu namjerno, kontrolirano ubačeni, pa se njihov broj ne tvrdi kao "poznat".</p>
+    <p class="method" style="margin-top:14px">Dokument je namjerno minimalan (kratka literatura, bez stvarnih citatnica), pa Lektin puni izvještaj prijavljuje i dodatne nalaze izvan ovog popisa od 7. Ti dodatni nalazi nisu dio ovog primjera jer nisu namjerno ubačeni, pa se o njima ništa ne tvrdi.</p>
   </div>
 </section>
 
 <section class="section">
   <div class="shell">
-    <div class="section-head"><span class="kicker">Isti dokument, druge metode</span><h2>Konkurencija: djelomično testirano</h2></div>
+    <div class="section-head"><span class="kicker">Napomena o usporedbi</span><h2>Drugi načini provjere: nije mjerenje</h2></div>
     <div class="card tbl-wrap" tabindex="0" role="region" aria-label="Usporedba metoda provjere">
       <table class="pending">
         <thead>
           <tr>
             <th scope="col">Pristup</th>
-            <th scope="col">Rezultat na ovom dokumentu</th>
+            <th scope="col">Što smo promatrali na ovom dokumentu</th>
           </tr>
         </thead>
         <tbody>
-          <tr><th scope="row">AI chat i savjet</th><td>0/7 formalnih pravila (testirano s Claude, 3. 8. 2026.; ne ChatGPT, vidi objašnjenje ispod)</td></tr>
-          <tr><th scope="row">Alati "uploadaj svoje upute"</th><td>Nije još testirano. Zadnja provjera: 3. 8. 2026. Testiramo i objavljujemo čim imamo rezultat.</td></tr>
-          <tr><th scope="row">Ljudsko lektoriranje</th><td>Nije još testirano. Zadnja provjera: 3. 8. 2026. Testiramo i objavljujemo čim imamo rezultat.</td></tr>
-          <tr><th scope="row" class="lekta">Lekta</th><td class="lekta"><span class="yes">7/7</span></td></tr>
+          <tr><th scope="row">AI chat i savjet</th><td>Jedno pokretanje, 0/7 formalnih pravila (Claude, 3. 8. 2026.; ne ChatGPT). Nije usporedba točnosti, vidi objašnjenje ispod.</td></tr>
+          <tr><th scope="row">Alati "uploadaj svoje upute"</th><td>Nije još testirano. Zadnja provjera: 3. 8. 2026. Ništa o tome ne tvrdimo.</td></tr>
+          <tr><th scope="row">Ljudsko lektoriranje</th><td>Nije još testirano. Zadnja provjera: 3. 8. 2026. Ništa o tome ne tvrdimo.</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="method" style="margin-top:14px">PaperCheck i ljudsko lektoriranje zahtijevaju čovjeka koji ručno koristi tuđi plaćeni proizvod i unosi stvaran izlaz; to nije automatizirano, pa te ćelije ostaju otvoreno označene kao netestirane dok se stvarno ne odrade. Nećemo tvrditi rezultat koji sami nismo promatrali.</p>
+    <p class="method" style="margin-top:14px">PaperCheck i ljudsko lektoriranje zahtijevaju čovjeka koji ručno koristi tuđi plaćeni proizvod i unosi stvaran izlaz; to nije automatizirano, pa te ćelije ostaju otvoreno označene kao netestirane dok se stvarno ne odrade. Ne tvrdimo rezultat koji sami nismo promatrali.</p>
 
-    <div class="section-head" style="margin-top:30px"><span class="kicker">AI chat test, detaljno</span><h2>Zašto 0/7, i što je Claude umjesto toga rekao</h2></div>
+    <div class="section-head" style="margin-top:30px"><span class="kicker">AI chat, detaljno</span><h2>Što je Claude rekao u jednom pokretanju</h2></div>
     <div class="method">
       <p><b>Metoda:</b> tekst benchmark dokumenta izvučen je kao obični tekst (isto što se dogodi kad se ne-PDF dokument uploada u AI chat<sup>1</sup>) i zalijepljen uz generičan, realističan upit: "pregledaj moj nacrt diplomskog rada prije predaje". Model NIJE dobio popis od 7 namjerno ubačenih grešaka ni profil pravila (slijepo testiranje).</p>
       <p><b>Model:</b> Claude (Sonnet 5), ne ChatGPT: nemamo ChatGPT račun za ovaj test. Claude je isto AI chat asistent, pa je ovo stvaran, ne izmišljen rezultat za tu kategoriju, samo za drugi konkretan proizvod.</p>
       <p><b>Rezultat:</b> 0 od 7 formalnih, strojno provjerljivih pravila koje Lekta provjerava. Model je ispravno i eksplicitno naveo da ne može provjeriti font, veličinu, prored, margine ni numeraciju iz zalijepljenog teksta, i uputio na ručnu provjeru prema uputama fakulteta. Umjesto toga dao je opsežnu sadržajnu i strukturnu povratnu informaciju izvan opsega ovih 7 pravila: nedostaje naslovnica, nedostaje izjava o samostalnosti, sažetak je nepotpun, nema in-text citata unatoč popisu literature, premalo izvora, zaključak ne sintetizira nalaze.</p>
-      <p style="background:var(--panel-2);border-left:3px solid var(--ok);border-radius:0 8px 8px 0;padding:10px 14px;margin:10px 0;font-size:14.5px;color:var(--muted)">Ovo je pošten, očekivan ishod, ne poraz jedne ili druge strane: AI chat i Lekta rješavaju različite probleme. AI chat daje sadržajnu prosudbu koju Lekta namjerno ne daje (Lekta nikad ne piše, ne prepravlja i ne ocjenjuje rečenice, argumentaciju ni sadržaj rada). Lekta provjerava formu koju AI chat strukturno ne može vidjeti iz zalijepljenog teksta.</p>
+      <p style="background:var(--panel-2);border-left:3px solid var(--ok);border-radius:0 8px 8px 0;padding:10px 14px;margin:10px 0;font-size:14.5px;color:var(--muted)">Ovo nije usporedba točnosti: jedno pokretanje, jedan model i jedan upit ne dokazuju ništa općenito. AI chat i Lekta rješavaju različite probleme. AI chat daje sadržajnu prosudbu koju Lekta namjerno ne daje (Lekta nikad ne piše, ne prepravlja i ne ocjenjuje rečenice, argumentaciju ni sadržaj rada). Lekta provjerava formu koju AI chat strukturno ne može vidjeti iz zalijepljenog teksta.</p>
       <p style="font-size:12px;color:var(--muted)">1. Claude Platform Docs, <a href="https://platform.claude.com/docs/en/build-with-claude/files">platform.claude.com/docs/en/build-with-claude/files</a> (provjereno 3. 8. 2026.). Puni zapis testa (upit, odgovor, bodovanje): <a href="/benchmark/ai-chat-test-2026-08-03.json">ai-chat-test-2026-08-03.json</a>.</p>
     </div>
   </div>
@@ -270,12 +261,13 @@ table.bench .mid{color:#8A570E}
 
 <section class="section">
   <div class="shell">
-    <div class="section-head"><span class="kicker">Metodologija</span><h2>Kako je benchmark napravljen</h2></div>
+    <div class="section-head"><span class="kicker">Metodologija</span><h2>Kako je primjer napravljen</h2></div>
     <div class="method">
       <p><b>Profil:</b> fpzg-politologija-diplomski (verificiran, izvor: Upute za pisanje akademskih radova na Fakultetu političkih znanosti, provjereno 2. 7. 2026.).</p>
       <p><b>Generiranje:</b> dokument je sastavljen kodom (scripts/generate-benchmark-fixture.mts), deterministički i reproducibilno; nije ručno uređivan u Wordu. Isti kod ispisuje stvaran rezultat pokretanja analizatora, koji se ovdje prikazuje bez izmjene.</p>
+      <p><b>Tko je sastavio primjer:</b> tim koji razvija Lektu. Greške je odabrao isti tim koji piše analizator, pa ovo nije neovisno mjerenje, ne govori o točnosti na drugim radovima i ne zamjenjuje provjeru koju radi netko izvan tima.</p>
       <p><b>Verzija:</b> v1, generirano 3. 8. 2026.</p>
-      <p><b>Ograničenje mjeri se namjerno usko:</b> Lekta provjerava formu (font, margine, prored, numeracija, format citata i slično) prema pravilima fakulteta. Lekta nikad ne piše, ne prepravlja i ne ocjenjuje rečenice, argumentaciju ni sadržaj rada. Ovaj benchmark testira isključivo tehničke, formalne provjere, ne kvalitetu pisanja.</p>
+      <p><b>Opseg je namjerno uzak:</b> Lekta provjerava formu (font, margine, prored, numeracija, format citata i slično) prema pravilima fakulteta. Lekta nikad ne piše, ne prepravlja i ne ocjenjuje rečenice, argumentaciju ni sadržaj rada. Ovaj primjer prikazuje isključivo tehničke, formalne provjere, ne kvalitetu pisanja.</p>
     </div>
   </div>
 </section>
@@ -285,7 +277,7 @@ table.bench .mid{color:#8A570E}
     <div class="cta">
       <h2>Isprobaj na vlastitom radu.</h2>
       <p>Besplatna automatska provjera, bez registracije: dokument ostaje na tvom uređaju.</p>
-      <a class="btn" href="/">Besplatno provjeri rad &rarr;</a>
+      <a class="btn" data-analyzer-cta href="/#top">Provjeri rad &rarr;</a>
     </div>
   </div>
 </section>

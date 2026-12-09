@@ -9,8 +9,14 @@ const read = (file: string) => fs.readFileSync(path.join(root, file), 'utf8');
 describe('Lekta premium visual system', () => {
   it('loads the shared premium layer through the public UI boot', () => {
     const boot = read('src/shared/ui-boot.ts');
-    expect(boot).toContain("import './premium.css';");
     expect(boot).toContain("from './premium-visuals'");
+    // premium.css ide samo na rute koje ga koriste, ne kroz dijeljeni boot.
+    expect(boot).not.toContain("import './premium.css';");
+    expect(read('src/shared/page-boot.ts')).toContain("import './premium.css';");
+    for (const t of ['citat', 'izjava', 'kartice', 'literatura', 'naslovnica']) {
+      expect(read(`src/tools/${t}-page.ts`), t).toContain("import '../shared/premium.css';");
+    }
+    expect(read('src/routes/workspace/main.ts')).toContain("import '../../shared/premium.css';");
   });
 
   it('exposes real-data visualization surfaces on the analyzer result', () => {

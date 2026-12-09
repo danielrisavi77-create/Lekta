@@ -90,8 +90,8 @@ function stageRail(): string {
 
 function deskHeader(): string {
   return `<header class="demo-header">
-    <a class="demo-brand" href="/" aria-label="Lekta, natrag na glavnu stranicu"><span class="brand-mark">L</span><span>Lekta</span><em>demo</em></a>
-    <div class="header-note"><span class="status-dot"></span> Lokalna provjera · podaci ostaju na uređaju</div>
+    <a class="demo-brand" href="/" aria-label="Lekta, natrag na glavnu stranicu"><span class="brand-mark" aria-hidden="true">L<span class="brand-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 13l5 5L20 6"/></svg></span></span><span>Lekta</span><em>demo</em></a>
+    <div class="header-note"><span class="status-dot"></span> Demo · izmišljeni podaci, ništa se ne šalje</div>
     <button class="restart-button" type="button" data-action="reset">Počni ispočetka</button>
   </header>`;
 }
@@ -100,7 +100,7 @@ function uploadView(): string {
   return `<section class="demo-view upload-view" aria-labelledby="uploadTitle">
     <div class="view-intro">
       <p class="eyebrow">Korak 01 · dokument na stolu</p>
-      <h1 id="uploadTitle">Stavi rad na stol.<br><em>Mi ćemo ga pažljivo pregledati.</em></h1>
+      <h1 id="uploadTitle">Stavi rad na stol.<br><em>Lekta provjerava formu.</em></h1>
       <p class="lede">Ovo je interaktivni prikaz Lektine provjere forme rada. Ne čitamo tvoje rečenice, nego tražimo ono što treba biti tehnički usklađeno.</p>
     </div>
     <div class="upload-layout">
@@ -114,7 +114,7 @@ function uploadView(): string {
         <div class="file-badge"><span class="file-icon">DOCX</span><span><strong>seminarski-rad.docx</strong><small>2,4 MB · spreman za provjeru</small></span><b>✓</b></div>
         <div class="privacy-seal"><span>LOKALNO</span><strong>Dokument ne napušta uređaj</strong><small>Analiza radi u pregledniku. Ovo je demo s izmišljenim podacima.</small></div>
         <button class="primary-action" type="button" data-action="start"><span>Pokreni demo provjeru</span><b>→</b></button>
-        <p class="action-hint">Trajanje prikaza: oko 5 sekundi</p>
+        <p class="action-hint">Trajanje prikaza: oko 3 sekunde</p>
       </aside>
     </div>
   </section>`;
@@ -139,7 +139,7 @@ function analyzingView(): string {
 function findingCard(finding: Finding): string {
   const selected = state.selectedFindingId === finding.id;
   return `<button class="finding-card ${selected ? 'is-selected' : ''} finding-${finding.severity}" type="button" data-finding="${finding.id}" aria-pressed="${selected}">
-    <span class="finding-number">${findings.indexOf(finding) + 1}</span><span class="finding-card-body"><small>${finding.label} · ${finding.where}</small><strong>${finding.title}</strong><em>${finding.action}</em></span><span class="finding-arrow">${selected ? '↓' : '↗'}</span>
+    <span class="finding-number">${findings.indexOf(finding) + 1}</span><span class="finding-card-body"><small><span class="severity-dot dot-${finding.severity}" aria-hidden="true"></span>${finding.label} · ${finding.where}</small><strong>${finding.title}</strong><em>${finding.action}</em></span><span class="finding-arrow">${selected ? '↓' : '↗'}</span>
   </button>`;
 }
 
@@ -163,11 +163,11 @@ function documentMarkup(selected: Finding): string {
 function resultView(): string {
   const selected = findingById(state.selectedFindingId);
   return `<section class="demo-view result-view" aria-labelledby="resultTitle">
-    <div class="result-heading"><div><p class="eyebrow">Korak 03 · nalaz koji možeš provjeriti</p><h1 id="resultTitle">Tvoj rad nije izgubljen.<br><em>Sada znaš što treba popraviti.</em></h1></div><div class="trust-result"><span class="trust-stamp">PROVJERENO</span><small>3 važna mjesta<br>jasno objašnjena</small></div></div>
+    <div class="result-heading"><div><p class="eyebrow">Korak 03 · nalaz koji možeš provjeriti</p><h1 id="resultTitle">Tri mjesta za ispravak.<br><em>Evo što bi Lekta označila.</em></h1></div><div class="trust-result"><span class="trust-stamp">DEMO PRIMJER</span><small>3 nalaza<br>izmišljeni podaci</small></div></div>
     <div class="result-layout">${documentMarkup(selected)}<aside class="findings-panel"><div class="panel-top"><div><span class="section-label">Otvoreni nalazi</span><h2>Što prvo provjeriti</h2></div><span class="finding-count">03</span></div><p class="panel-intro">Klikni oznaku na dokumentu ili nalaz s popisa. Svaki rezultat ima objašnjenje i dokaz.</p><div class="finding-list">${findings.map(findingCard).join('')}</div><div class="selected-explanation"><div class="selected-head"><span class="severity-dot dot-${selected.severity}"></span><span>${selected.label}</span></div><h3>${selected.title}</h3><p>${selected.why}</p><div class="next-action"><small>ŠTO SADA?</small><strong>${selected.action}</strong></div></div></aside></div>
     ${evidenceMarkup(selected)}
-    <div class="result-footer-actions"><button class="secondary-action" type="button" data-action="toggle-advanced">${state.advancedOpen ? 'Sakrij napredne detalje' : 'Otvori napredne detalje'} <span>${state.advancedOpen ? '↑' : '↓'}</span></button><button class="primary-action small" type="button" data-action="reset"><span>Ponovi demo</span><b>↻</b></button></div>
-    ${state.advancedOpen ? `<section class="advanced-drawer"><div><span class="section-label">Detalji provjere</span><h2>Detalji za one koji žele znati više</h2></div><div class="advanced-grid"><div><small>TEHNIČKA OCJENA</small><strong>87<span>/100</span></strong><p>Ocjena forme, odvojena od spremnosti za predaju.</p></div><div><small>KATEGORIJE</small><strong>3 / 4</strong><p>Oblikovanje, struktura i citati imaju dostupne nalaze.</p></div><div><small>METODOLOGIJA</small><strong>Lokalna provjera</strong><p>Dokument se analizira u pregledniku prema odabranom profilu.</p></div></div></section>` : ''}
+    <div class="result-footer-actions"><button class="secondary-action" type="button" data-action="toggle-advanced">${state.advancedOpen ? 'Sakrij napredne detalje' : 'Otvori napredne detalje'} <span>${state.advancedOpen ? '↑' : '↓'}</span></button><button class="secondary-action" type="button" data-action="reset">Ponovi demo <span>↻</span></button><a class="primary-action small cta-check" data-analyzer-cta href="/#top"><span>Provjeri svoj rad</span><b>→</b></a></div>
+    ${state.advancedOpen ? `<section class="advanced-drawer"><div><span class="section-label">Detalji provjere</span><h2>Detalji za one koji žele znati više</h2></div><div class="advanced-grid"><div><small>PRIMJER OCJENE</small><strong>87<span>/100</span></strong><p>Izmišljen broj za demo, ne mjeri nikakav stvarni rad.</p></div><div><small>KATEGORIJE</small><strong>3 / 4</strong><p>Oblikovanje, struktura i citati imaju dostupne nalaze.</p></div><div><small>METODOLOGIJA</small><strong>Lokalna provjera</strong><p>Dokument se analizira u pregledniku prema odabranom profilu.</p></div></div></section>` : ''}
   </section>`;
 }
 

@@ -113,7 +113,7 @@ function start(): void {
     persistentStore: store ?? refusingStore,
     // Kontekst sa SEO stranice fakulteta (`/?unit=...&utm_source=...`) putuje dalje na `/rad/`,
     // gdje ga `urlSelection` vec zna procitati. Bijelu listu i granice drzi `handoff-query.ts`.
-    handoffSearch: window.location.search,
+    handoffSearch: () => window.location.search,
     navigate(path) { window.location.assign(path); },
     canAccept: live.canAccept,
     onBlocked: live.onBlocked,

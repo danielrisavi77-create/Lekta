@@ -3,7 +3,7 @@
  *
  * Razlog seljenja je izmjeren, nije stilski. Gard nize je stajao kao kod na vrhu skripte, pa
  * se izvodio SAMO kad covjek rucno pokrene `npm run closed-loop`. CI posao koji se ZOVE
- * `closed-loop` (`.github/workflows/repair-slow.yml`) pokrece `npm run test:slow`, a taj
+ * `closed-loop` (danas u `.github/workflows/check.yml`, ranije repair-slow.yml) pokrece `npm run test:slow`, a taj
  * config (`vitest.slow.config.ts`) ukljucuje iskljucivo `tests/repair-closed-loop*.test.ts`
  * i skriptu nikad ne dotakne. Gard dakle nije bio u nijednom gateu, i uz to nije imao
  * mutaciju, sto ga po tvrdom pravilu ovog repozitorija ne cini gardom.

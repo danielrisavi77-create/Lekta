@@ -10,6 +10,9 @@ interface Job {
   steps?: Step[];
 }
 
+/** Poslovi koje obvezni `check` agregat mora traziti zelene; drugi skup je greska u oba smjera. */
+export const CHECK_NEEDS = ['build-gate', 'dist-gate', 'vitest-gate', 'ux-gate', 'closed-loop'];
+
 export function findGateSplitProblems(pkgScripts: Record<string, string>, checkYml: string): string[] {
   const problems: string[] = [];
   const inner = pkgScripts['check:inner'] ?? '';
@@ -50,6 +53,61 @@ export function findGateSplitProblems(pkgScripts: Record<string, string>, checkY
     if (!needs.includes('vitest-shard')) problems.push('vitest-gate ne ovisi o vitest-shard');
     const gateRun = (gate.steps ?? []).map((s) => s.run ?? '').join('\n');
     if (!/test "\$SHARD_RESULT" = "success"/.test(gateRun)) problems.push('vitest-gate ne trazi rezultat success');
+  }
+
+  // UX Playwright (2026-11-29): isti obrazac shard + agregat; obvezna provjera je `ux-gate`.
+  const uxShard = jobs['ux-shard'];
+  const uxShards = uxShard?.strategy?.matrix?.shard ?? [];
+  if (uxShards.length < 2) problems.push('ux-shard nema vise shardova');
+  const uxRun = (uxShard?.steps ?? []).map((s) => s.run ?? '').join('\n');
+  if (!uxRun.includes(`npm run test:ux -- --shard=\${{ matrix.shard }}/${uxShards.length}`)) {
+    problems.push('ux-shard: nazivnik --shard=i/N ne odgovara broju shardova u matrici');
+  }
+  if (uxShard?.if) problems.push('ux-shard ima if uvjet (mora raditi i na push i na merge_group)');
+  const uxGate = jobs['ux-gate'];
+  if (!uxGate) problems.push('nema ux-gate agregata');
+  else {
+    if (uxGate.if !== 'always()') problems.push('ux-gate nema if: always() (preskocen shard bi prosao)');
+    const needs = Array.isArray(uxGate.needs) ? uxGate.needs : [uxGate.needs];
+    if (!needs.includes('ux-shard')) problems.push('ux-gate ne ovisi o ux-shard');
+    const gateRun = (uxGate.steps ?? []).map((s) => s.run ?? '').join('\n');
+    if (!/test "\$SHARD_RESULT" = "success"/.test(gateRun)) problems.push('ux-gate ne trazi rezultat success');
+  }
+
+  // Obvezni kontekst `check` (2026-11-29): agregat svih poslova gatea, umjesto dupliciranog punog
+  // `npm run check` u foundation-check.yml. Zatvoreni krug je sad posao ovdje, ne zaseban workflow.
+  // Agregat pada kad je bilo koji posao preskocen, pa nijedan od njih ne smije imati if uvjet.
+  for (const job of ['build-gate', 'dist-gate']) {
+    if ((jobs[job] as Job | undefined)?.if) problems.push(`${job} ima if uvjet (check bi pao kad je preskocen)`);
+  }
+  const closedLoop = jobs['closed-loop'];
+  if (!closedLoop) problems.push('nema closed-loop posla');
+  else {
+    if (closedLoop.if) problems.push('closed-loop ima if uvjet (mora raditi na svakom PR-u)');
+    if (!(closedLoop.steps ?? []).some((s) => s.run === 'npm run test:slow')) {
+      problems.push('closed-loop ne pokrece npm run test:slow');
+    }
+  }
+  const check = jobs['check'];
+  if (!check) problems.push('nema check agregata');
+  else {
+    if (check.if !== 'always()') problems.push('check nema if: always() (preskocen posao bi prosao)');
+    const needs = (Array.isArray(check.needs) ? check.needs : [check.needs]).filter(Boolean) as string[];
+    for (const job of CHECK_NEEDS) {
+      if (!needs.includes(job)) problems.push(`check ne ovisi o ${job}`);
+    }
+    for (const job of needs) {
+      if (!CHECK_NEEDS.includes(job)) problems.push(`check ovisi o neocekivanom poslu ${job}`);
+    }
+    const step = (check.steps ?? []).find((s) => s.run);
+    const env = (step as { env?: Record<string, string> } | undefined)?.env ?? {};
+    const run = step?.run ?? '';
+    for (const job of needs) {
+      const name = Object.keys(env).find((k) => env[k].replace(/\s+/g, '') === `${'$'}{{needs.${job}.result}}`);
+      if (!name || !run.split('\n').some((l) => l.trim() === `test "${'$'}${name}" = "success"`)) {
+        problems.push(`check ne trazi success za ${job}`);
+      }
+    }
   }
   return problems;
 }
