@@ -1,0 +1,72 @@
+{
+  "faculty": "kifst",
+  "institution": "unist",
+  "catalogPrograms": [
+    "Doktorski studij Kineziologija"
+  ],
+  "sources": [
+    {
+      "id": "kifst-upute-doktorska-disertacija",
+      "kind": "guidelines",
+      "title": "Upute za izradu doktorske disertacije (Kineziolosi fakultet Split)",
+      "url": "http://web.kifst.unist.hr/wp-content/uploads/2020/09/Upute.docx",
+      "publisher": "Kineziolosi fakultet Sveucilista u Splitu",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/kifst/kifst-upute-doktorska-disertacija.docx",
+      "snapshotHash": "65e640df80fb6ad26b39ffe7ab89e04f263f08aede48b2ad07dd88cdd03f73a9",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Dostupno na stranici doktorskog studija pod \"Obrasci (stari DSK)\"; fakultet je 2025. donio novi Pravilnik o doktorskom studiju kineziologije (skenirani PDF, treba OCR) koji nije provjeren i moze imati noviju uputu. Datum je iz metapodataka docx (zadnja izmjena 17.9.2020.). Naslovnica ima vlastite fontove."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "kifst-doktorski",
+      "unitId": "kifst",
+      "programs": [
+        "Doktorski studij Kineziologija"
+      ],
+      "workTypes": [
+        "doctoral"
+      ],
+      "status": "partial",
+      "profileLabel": "Kineziolosi fakultet u Splitu, doktorski rad",
+      "verifiedAt": null,
+      "documentDate": "2020-09-17",
+      "rules": {
+        "font": [
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "margins": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 3.5
+        }
+      },
+      "facts": [],
+      "note": "Dostupno na stranici doktorskog studija pod \"Obrasci (stari DSK)\"; fakultet je 2025. donio novi Pravilnik o doktorskom studiju kineziologije (skenirani PDF, treba OCR) koji nije provjeren i moze imati noviju uputu. Datum je iz metapodataka docx (zadnja izmjena 17.9.2020.). Naslovnica ima vlastite fontove. Nacrt: bodovanje nije odobreno.",
+      "sources": [
+        {
+          "title": "Upute za izradu doktorske disertacije (Kineziolosi fakultet Split)",
+          "url": "http://web.kifst.unist.hr/wp-content/uploads/2020/09/Upute.docx"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za izradu doktorske disertacije (Kineziolosi fakultet Split)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Font",
+        "Margine",
+        "Prored",
+        "Velicina slova"
+      ],
+      "advisoryScope": []
+    }
+  ]
+}

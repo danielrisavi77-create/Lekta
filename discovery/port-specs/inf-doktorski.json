@@ -1,0 +1,73 @@
+{
+  "faculty": "inf",
+  "institution": "uniri",
+  "catalogPrograms": [
+    "Doktorski studij Informatika"
+  ],
+  "sources": [
+    {
+      "id": "uniri-upute-doktorski-2024",
+      "kind": "guidelines",
+      "title": "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)",
+      "url": "https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf",
+      "publisher": "Sveuciliste u Rijeci, Doktorska skola",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/uniri/uniri-upute-doktorski-2024.pdf",
+      "snapshotHash": "ec78e920d90d13e7adb0ca0babc897d17ad2cd14457c3af5dd5384436912c4be",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Sveucilisne Upute (2024) objavljene na stranici Dokumenti Doktorske skole UNIRI uz Pravilnik o doktorskim studijima; fakulteti ih navode kao jedini izvor oblika disertacije (RITEH, PFRI i fizika izrijekom delegiraju). Tekstualni PDF, 16 str. Postavke stranica (str. 10): font preporuka Arial/Times New Roman/Calibri, 12 tt, prored 1,15, margine 3 cm; numeracija obvezna. Ova verzija zamjenjuje Upute iz 2013. (font 12, prored 1,5, margine 2,5) po odluci \"najnoviji vrijedi\". Naslovnica ima drugacije margine (3 cm, izuzeto). Medicinski fakultet ima vlastitu strozu uputu (profil medri-doktorski)."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "inf-doktorski",
+      "unitId": "inf",
+      "programs": [
+        "Doktorski studij Informatika"
+      ],
+      "workTypes": [
+        "doctoral"
+      ],
+      "status": "partial",
+      "profileLabel": "Fakultet informatike i digitalnih tehnologija, Rijeka, doktorski rad",
+      "verifiedAt": null,
+      "documentDate": "2024-03",
+      "rules": {
+        "size": [
+          12
+        ],
+        "spacing": 1.15,
+        "margins": {
+          "top": 3,
+          "right": 3,
+          "bottom": 3,
+          "left": 3
+        },
+        "requirePageNumbers": true
+      },
+      "facts": [],
+      "note": "Iz sveucilisnih Uputa za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024). Fakultet nije provjeren za vlastitu strozu uputu; pravilnici RITEH, PFRI i fizike izrijekom delegiraju oblik disertacije na te Upute. Font je preporuka (\"preporucuje se ... ili sl.\"), ostale postavke stranice su propisane. A4 nije naveden pa nema paper-size pravila. Nacrt, scored false. Nacrt: bodovanje nije odobreno.",
+      "sources": [
+        {
+          "title": "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)",
+          "url": "https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Margine",
+        "Numeracija od Uvoda",
+        "Numeriranje stranica",
+        "Prored",
+        "Velicina slova"
+      ],
+      "advisoryScope": [
+        "Preporuceni font"
+      ]
+    }
+  ]
+}
