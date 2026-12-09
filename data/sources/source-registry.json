@@ -5124,5 +5124,83 @@
     "validityClass": "stable",
     "lastChecked": "2026-12-09",
     "note": "Tekstualni PDF, 20 str. Prilog 6 (str. 12 do 13 PDF-a) jedini je javni izvor oblikovanja SEMINARSKOG rada (t. 1.1. do 1.17.). Upute 2024 (vkjs-upute-zavrsni-diplomski-2024) izrijekom uredjuju samo zavrsni/diplomski rad pa ne zamjenjuju Prilog 6 za seminarski; vrijednosti su iste. Novije javno izdanje Pravilnika nije nadjeno (pretrazeno 2026-12-09). Ne koristiti Stilske smjernice srednje Policijske skole (smjernice_s_rokovima.pdf)."
+  },
+  {
+    "id": "ffos-pravilnik-radovi-2025",
+    "kind": "pravilnik",
+    "title": "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)",
+    "url": "https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf",
+    "publisher": "Filozofski fakultet Osijek, Sveuciliste Josipa Jurja Strossmayera u Osijeku",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/ffos/ffos-pravilnik-radovi-2025-procisceni.pdf",
+    "snapshotHash": "eeb985fe742f0ffff2e2e9a3421515737c09f79a63bcccf31206b097a56b327a",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "Skenirani PDF, 15 str., bez tekstnog sloja i bez ocrTranscript potvrde; citati se ne mogu strojno provjeriti, pa pravila iz njega ostaju bez nacrta dok vlasnik ne potvrdi OCR. Faculty-wide (ne samo jedan odsjek), vrijedi za sve FFOS zavrsne i diplomske radove. Cl. 8(1): rad se pise prema uputama na kraju Pravilnika i prema uputama mentora. Prilog 1 (zavrsni, str. 10) i Prilog 3 (diplomski, str. 12): A4, rubnice lijeva 25 mm, desna 20 mm, gornja i donja 25 mm; Times New Roman ILI Calibri ILI Arial 12 tocaka, prored 1,5; opseg zavrsnog 30 000 do 40 000 znakova s prazninama, diplomskog 60 000 do 100 000 znakova s prazninama (bez sazetka, sadrzaja, literature, priloga); pohrana u PDF/A. PROTURJECJE sa starijom snimkom ffos-pravilnik-radovi (siječanj 2019.): ta kaze samo Times New Roman i opseg zavrsnog 15 do 20 stranica."
+  },
+  {
+    "id": "pmf-geol-upute-zavrsni-2025",
+    "kind": "guidelines",
+    "title": "Upute za prijavu i izradu zavrsnog rada (Seminar III) na Geoloskom odsjeku (PMF, srpanj 2025.)",
+    "url": "https://www.pmf.unizg.hr/_download/repository/Upute%20za%20prijavu%20i%20izradu%20zavr%C5%A1nog%20rada.pdf",
+    "publisher": "Prirodoslovno-matematicki fakultet, Geolosko odsjek",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/pmf/pmf-geol-upute-zavrsni-2025.pdf",
+    "snapshotHash": "9d940dffe2c091a1cd738a0388fc6c0eb5511926753a7ff86045f1a02f3ecc11",
+    "validityClass": "volatile",
+    "lastChecked": "2026-12-09",
+    "note": "4 str., tekstni sloj. Naslov izrijekom izjednacuje zavrsni rad sa Seminarom III ('UPUTE ZA PRIJAVU I IZRADU ZAVRSNOG RADA (SEMINAR III) NA GEOLOSKOM ODSJEKU'), pa premoscuje opseg za predlozak pmf-geol-seminar-iii-2024. Odlomak 3: 'Forma pisanja zavrsnog rada objavljena je u repozitoriju.' (poveznica vodi na predlozak Seminar 3). Sam ne propisuje font, prored ni margine. Datum nastanka PDF-a 3.7.2025.; spominje prijedlog Vijeca od 17.1.2025."
+  },
+  {
+    "id": "pmf-biol-pravilnik-zavrsni-2022",
+    "kind": "pravilnik",
+    "title": "Pravilnik o zavrsnom radu na Bioloskom odsjeku PMF-a (Vijece Bioloskog odsjeka, 9.2.2022.)",
+    "url": "https://www.pmf.unizg.hr/_download/repository/Pravilnik%20o%20zavrs%CC%8Cnom%20radu%20na%20Biolos%CC%8Ckom%20odsjeku%20PMF-a%5B2%5D.pdf",
+    "publisher": "Prirodoslovno-matematicki fakultet, Biolosko odsjek",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/pmf/pmf-biol-pravilnik-zavrsni-2022.pdf",
+    "snapshotHash": "ddf6df126ea88a3dd6b0083ff568154d8ea1c5fa7ee19d72c66d954ec72f812b",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "Skenirani PDF, 2 str., bez tekstnog sloja i bez ocrTranscript potvrde. Obvezujuci pravilnik odsjeka. Cl. 3(5) (citano sa slike): 'Oblik zavrsnog rada definiran je Uputama za prijavu i izradu zavrsnog rada. Upute predlaze Povjerenstvo za diplomske radove Bioloskog odsjeka, a potvrdjuje ih Vijece Bioloskog odsjeka.' To Upute (pmf-biol-upute-zavrsni-2024) cini delegiranim aktom pravilnika. Pregledane izmjene (6.12.2023. i 9.10.2024.) ne diraju oblik rada; izmjene od 7.4.2022. nisu pregledane."
+  },
+  {
+    "id": "pmf-geof-pravilnik-2026",
+    "kind": "pravilnik",
+    "title": "Pravilnik o zavrsnom radu, diplomskom radu i diplomskom ispitu na Geofizickom odsjeku PMF-a (Fakultetsko vijece, 16.8.2026.)",
+    "url": "https://www.pmf.unizg.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20radu%20diplomskom%20radu%20i%20diplomskom%20ispitu%20na%20Geofizi%C4%8Dkom%20odsjeku%20PMF-a.pdf",
+    "publisher": "Prirodoslovno-matematicki fakultet, Geofizicko odsjek",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/pmf/pmf-geof-pravilnik-2026.pdf",
+    "snapshotHash": "ba0b7e4b3bc749da30ba7eac9019f5edd226b1dc1e13ebf6c28f0b1d61909f37",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "Skenirani PDF, 6 str., bez tekstnog sloja i bez ocrTranscript potvrde. Novi pravilnik koji obuhvaca zavrsni i diplomski rad. Procitano sa slika str. 1 do 4 (cl. 1 do 14; str. 5 i 6 nisu pregledane): nema nijedne odredbe o oblikovanju (font, prored, margine, format); cl. 6(1) i cl. 11(1) govore samo o programu i opsegu u ECTS-u, cl. 10 o jeziku rada. Potvrduje da nema binding izvora za oblik, pa pmf-geofizika-graduate ostaje na predlosku. Starija generacija (Pravilnik 2021., 7 str.) takoder bez oblikovanja."
+  },
+  {
+    "id": "foozos-smjernice-s-empirijskim",
+    "kind": "guidelines",
+    "title": "Smjernice za pisanje zavrsnoga/diplomskoga rada koji ima empirijsko istrazivanje (FOOZOS)",
+    "url": "https://www.foozos.hr/wp-content/uploads/2024/11/12_2_Smjernice-za-pisanje-zavrsnoga_diplomskoga-rada-koji-ima-empirijsko-istrazivanje.pdf",
+    "publisher": "Fakultet za odgojne i obrazovne znanosti Osijek, Sveuciliste Josipa Jurja Strossmayera u Osijeku",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/foozos/foozos-smjernice-s-empirijskim.pdf",
+    "snapshotHash": "4807bc1444338745744004dc0411fd34e9010c0e1333e7d4ba24fe5f7ac343a3",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "Tekstni sloj. Prilog 1 Pravilniku o zavrsnim i diplomskim radovima (preciscen tekst, sijecanj 2026.). Odjeljak Tehnicka obrada teksta: A4, Times New Roman, obican, 12, prored 1,5, obostrano; numeracija rimska do Uvoda, arapska od Uvoda. Pravilnik cl. 4(2) (citano sa slike): 'Formalni oblik zavrsnog/diplomskog rada preporucen je u Smjernicama ... (Prilog 1.) i ... (Prilog 2.) koje su sastavni dio ovog Pravilnika.' Rec 'preporucen' u istoj recenici sa 'sastavni dio' ostavlja modalitet otvoren; odluka je vlasnikova. Snimka je ista (hash) kao ranije pohranjena; unos u registru nedostajao pa je sourceId bio siroce."
+  },
+  {
+    "id": "foozos-smjernice-bez-empirijskog",
+    "kind": "guidelines",
+    "title": "Smjernice za pisanje zavrsnoga/diplomskoga rada koji nema empirijsko istrazivanje (FOOZOS)",
+    "url": "https://www.foozos.hr/wp-content/uploads/2024/11/12_2_Smjernice-za-pisanje-zavrsnoga_diplomskoga-rada-koji-nema-empirijsko-istrazivanje.pdf",
+    "publisher": "Fakultet za odgojne i obrazovne znanosti Osijek, Sveuciliste Josipa Jurja Strossmayera u Osijeku",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/foozos/foozos-smjernice-bez-empirijskog.pdf",
+    "snapshotHash": "e8bd6ef9743a37832449c2df48412741611a7aa0beeeca27225d0bc760959fb6",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "Tekstni sloj. Prilog 2 Pravilniku. Odjeljak Tehnicka obrada teksta isti kao u inacici s empirijskim istrazivanjem (A4, Times New Roman 12, prored 1,5, obostrano; rimska/arapska numeracija). Isti modalitetni raskorak (cl. 4(2) 'preporucen' naspram 'sastavni dio')."
   }
 ]

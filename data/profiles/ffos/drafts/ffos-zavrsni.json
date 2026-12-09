@@ -70,15 +70,16 @@
       "sourceId": "ffos-pravilnik-radovi",
       "sourcePage": "Upute za zavrsni rad (dio II)",
       "quote": "Veličina je stranice A4 (210x297 mm). Rubnice trebaju biti sljedeće veličine: lijeva 25 mm, desna 20 mm, gornja i donja po 25 mm. Rad treba pisati fontom Times New Roman veličine 12 točaka uz prored 1,5.",
-      "status": "verified",
-      "scored": true,
+      "status": "needs-recheck",
+      "scored": false,
       "autoFixable": true,
       "fixerId": "font-fixer",
       "verifiedHash": "a90110ee6f7882e7f0cd75b60fb40a85365eb53a5029c2f4a3fe11d34deeffc3",
       "lastVerified": "2026-07-02",
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": "Daniel Risavi",
-      "confirmedVia": "human-audit"
+      "confirmedVia": "human-audit",
+      "note": "Zamijenjeno izvorom ffos-pravilnik-radovi-2025 (srpanj 2025.), odluka vlasnika 2026-12-09 (vrijede samo najnovija pravila). Noviji Pravilnik (Prilog 1/3) dopusta Times New Roman, Calibri ili Arial 12 i propisuje opseg u znakovima (zavrsni 30 000 do 40 000, diplomski 60 000 do 100 000 s prazninama), a ne u stranicama. Izvor je skeniran bez ocrTranscript potvrde, pa nova pravila nisu nacrtana; stara su demotirana jer je noviji izvor dokazano drukciji."
     },
     {
       "ruleId": "ffos-zavrsni--font-size",
@@ -145,13 +146,14 @@
       "sourceId": "ffos-pravilnik-radovi",
       "sourcePage": "Upute za zavrsni rad",
       "quote": "Završni rad treba imati između 15 i 20 stranica ne računajući sažetak, sadržaj, popis literature i priloge.",
-      "status": "verified",
-      "scored": true,
+      "status": "needs-recheck",
+      "scored": false,
       "verifiedHash": "a90110ee6f7882e7f0cd75b60fb40a85365eb53a5029c2f4a3fe11d34deeffc3",
       "lastVerified": "2026-07-02",
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": "Daniel Risavi",
-      "confirmedVia": "human-audit"
+      "confirmedVia": "human-audit",
+      "note": "Zamijenjeno izvorom ffos-pravilnik-radovi-2025 (srpanj 2025.), odluka vlasnika 2026-12-09 (vrijede samo najnovija pravila). Noviji Pravilnik (Prilog 1/3) dopusta Times New Roman, Calibri ili Arial 12 i propisuje opseg u znakovima (zavrsni 30 000 do 40 000, diplomski 60 000 do 100 000 s prazninama), a ne u stranicama. Izvor je skeniran bez ocrTranscript potvrde, pa nova pravila nisu nacrtana; stara su demotirana jer je noviji izvor dokazano drukciji."
     }
   ],
   "generatedAt": "2026-07-02"

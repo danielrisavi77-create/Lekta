@@ -15,13 +15,14 @@
       "sourceId": "pmf-biol-upute-zavrsni-2024",
       "sourcePage": "PDF str. 2, odjeljak 2. Izrada završnog rada",
       "quote": "Format tiska završnih radova je A4 (210 X 297 mm), uz prored 1,5 te veličinu slova u tekstu 11 ili 12 pt",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "confirmedVia": null,
-      "verifiedHash": "a2ce39b5218e4b1d4c8575b47bd059a15734db3122f6cca7cee91b4fd5b51885"
+      "verifiedHash": "a2ce39b5218e4b1d4c8575b47bd059a15734db3122f6cca7cee91b4fd5b51885",
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     },
     {
       "ruleId": "pmf-biologija-zavrsni--line-spacing",
@@ -37,13 +38,14 @@
       "sourceId": "pmf-biol-upute-zavrsni-2024",
       "sourcePage": "PDF str. 2, odjeljak 2. Izrada završnog rada",
       "quote": "Format tiska završnih radova je A4 (210 X 297 mm), uz prored 1,5 te veličinu slova u tekstu 11 ili 12 pt",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "confirmedVia": null,
-      "verifiedHash": "a2ce39b5218e4b1d4c8575b47bd059a15734db3122f6cca7cee91b4fd5b51885"
+      "verifiedHash": "a2ce39b5218e4b1d4c8575b47bd059a15734db3122f6cca7cee91b4fd5b51885",
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     },
     {
       "ruleId": "pmf-biologija-zavrsni--font-size",
@@ -62,13 +64,14 @@
       "sourceId": "pmf-biol-upute-zavrsni-2024",
       "sourcePage": "PDF str. 2, odjeljak 2. Izrada završnog rada",
       "quote": "Format tiska završnih radova je A4 (210 X 297 mm), uz prored 1,5 te veličinu slova u tekstu 11 ili 12 pt",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "confirmedVia": null,
-      "verifiedHash": "a2ce39b5218e4b1d4c8575b47bd059a15734db3122f6cca7cee91b4fd5b51885"
+      "verifiedHash": "a2ce39b5218e4b1d4c8575b47bd059a15734db3122f6cca7cee91b4fd5b51885",
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     },
     {
       "ruleId": "pmf-biologija-zavrsni--margins",
@@ -89,13 +92,14 @@
       "sourceId": "pmf-biol-upute-zavrsni-2024",
       "sourcePage": "PDF str. 2, odjeljak 2. Izrada završnog rada",
       "quote": "Margine trebaju biti 2,5 cm sa svake strane.",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "confirmedVia": null,
-      "verifiedHash": "a2ce39b5218e4b1d4c8575b47bd059a15734db3122f6cca7cee91b4fd5b51885"
+      "verifiedHash": "a2ce39b5218e4b1d4c8575b47bd059a15734db3122f6cca7cee91b4fd5b51885",
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     },
     {
       "ruleId": "pmf-biologija-zavrsni--page-numbers",
@@ -111,13 +115,14 @@
       "sourceId": "pmf-biol-upute-zavrsni-2024",
       "sourcePage": "PDF str. 2, odjeljak 2. Izrada završnog rada",
       "quote": "Stranice trebaju biti numerirane u donjem desnom kutu.",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "confirmedVia": null,
-      "verifiedHash": "a2ce39b5218e4b1d4c8575b47bd059a15734db3122f6cca7cee91b4fd5b51885"
+      "verifiedHash": "a2ce39b5218e4b1d4c8575b47bd059a15734db3122f6cca7cee91b4fd5b51885",
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     },
     {
       "ruleId": "pmf-biologija-zavrsni--page-number-start-at-intro",
@@ -133,13 +138,14 @@
       "sourceId": "pmf-biol-upute-zavrsni-2024",
       "sourcePage": "PDF str. 2, odjeljak 2. Izrada završnog rada",
       "quote": "Numeriranje stranica započinje na prvoj stranici Uvoda završnog rada, a numeriraju se sve stranice (s tekstom, slikama, tablicama).",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "confirmedVia": null,
-      "verifiedHash": "a2ce39b5218e4b1d4c8575b47bd059a15734db3122f6cca7cee91b4fd5b51885"
+      "verifiedHash": "a2ce39b5218e4b1d4c8575b47bd059a15734db3122f6cca7cee91b4fd5b51885",
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     },
     {
       "ruleId": "pmf-biologija-zavrsni--page-count",
@@ -158,13 +164,14 @@
       "sourceId": "pmf-biol-upute-zavrsni-2024",
       "sourcePage": "PDF str. 2, odjeljak 2. Izrada završnog rada",
       "quote": "Završni rad mora imati najmanje 15, a najviše 35 numeriranih stranica.",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "confirmedVia": null,
-      "verifiedHash": "a2ce39b5218e4b1d4c8575b47bd059a15734db3122f6cca7cee91b4fd5b51885"
+      "verifiedHash": "a2ce39b5218e4b1d4c8575b47bd059a15734db3122f6cca7cee91b4fd5b51885",
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     }
   ]
 }
