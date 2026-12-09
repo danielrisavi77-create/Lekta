@@ -1,0 +1,67 @@
+{
+  "faculty": "oss",
+  "institution": "unist",
+  "catalogPrograms": [
+    "Specijalistički diplomski stručni studiji OSS-a (odsjeci ELEN, STR, IT)"
+  ],
+  "sources": [
+    {
+      "id": "oss-upute-zavrsni-strucni-2018",
+      "kind": "guidelines",
+      "title": "Upute za izradu završnog rada (Sveučilišni odjel za stručne studije Sveučilišta u Splitu, odsjeci za elektrotehniku, strojarstvo i informacijske tehnologije, studeni 2018.)",
+      "url": "https://www.oss.unist.hr/sites/default/files/dokumenti/o-odjelu/propisi-i-dokumenti/strucni_studiji/ELEN%20-%20Upute%20za%20izradu%20zavrsnog%20rada.pdf",
+      "publisher": "Sveučilište u Splitu, Sveučilišni odjel za stručne studije",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/oss/oss-upute-zavrsni-strucni-2018.pdf",
+      "snapshotHash": "635ec8844eb2626d745706d6f4169519b4d931685b01504bc61dbe8a9ae09e46",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Upute za završni rad na stručnim studijima odsjeka ELEN, STR i IT. Samo opseg izrijekom razlikuje specijalističke diplomske stručne studije (40 do 50 stranica); ostale postavke stranice vrijede za tekstualni dio završnog rada bez razlikovanja razine. Postojeći oss-diplomski/oss-zavrsni koriste drugi izvor (oss-upute-drustveni)."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "oss-specijalisticki",
+      "unitId": "oss",
+      "programs": [
+        "Specijalistički diplomski stručni studiji OSS-a (odsjeci ELEN, STR, IT)"
+      ],
+      "workTypes": [
+        "specialist"
+      ],
+      "status": "partial",
+      "profileLabel": "OSS · završni rad specijalističkog diplomskog stručnog studija",
+      "verifiedAt": "2026-12-09",
+      "documentDate": "Split, studeni 2018.",
+      "rules": {
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "justify": true,
+        "paperSizes": [
+          "A4"
+        ],
+        "pageMin": 40,
+        "pageMax": 50
+      },
+      "facts": [],
+      "note": "Opseg: odsjeci za elektrotehniku, strojarstvo i informacijske tehnologije. Izrijekom za specijalističke diplomske stručne studije stoji samo opseg 40 do 50 stranica; ostale postavke vrijede za završni rad na stručnim studijima općenito (izvor ih ne razlikuje po razini). Font je \"Times New Roman ili neki sličan\" i margine su zrcalne (25/30/30/25 mm), pa nisu u nacrtu. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+      "sources": [
+        {
+          "title": "Upute za izradu završnog rada (Sveučilišni odjel za stručne studije Sveučilišta u Splitu, odsjeci za elektrotehniku, strojarstvo i informacijske tehnologije, studeni 2018.)",
+          "url": "https://www.oss.unist.hr/sites/default/files/dokumenti/o-odjelu/propisi-i-dokumenti/strucni_studiji/ELEN%20-%20Upute%20za%20izradu%20zavrsnog%20rada.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za izradu završnog rada (Sveučilišni odjel za stručne studije Sveučilišta u Splitu, odsjeci za elektrotehniku, strojarstvo i informacijske tehnologije, studeni 2018.)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Opseg 40 do 50 stranica (u pravilu)",
+        "A4, 12 pt, prored 1,5, obostrano"
+      ],
+      "advisoryScope": []
+    }
+  ]
+}

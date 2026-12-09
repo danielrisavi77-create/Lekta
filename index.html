@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Lekta lokalno provjerava oblikovanje, strukturu i citate akademskog .docx rada. Učitaj rad besplatno; datoteka ostaje na tvom uređaju.">
+<meta name="description" content="Lekta lokalno provjerava oblikovanje, strukturu i citate akademskog .docx rada. Učitaj rad; datoteka ostaje na tvom uređaju.">
 <meta name="color-scheme" content="light dark">
 <script>try{var _e=document.documentElement,_t=localStorage.getItem('lekta.theme')||'dark';if(_t!=='system')_e.dataset.theme=_t;var _d=JSON.parse(localStorage.getItem('lekta.display')||'{}')||{};if(_d.readingFont&&_d.readingFont!=='default')_e.dataset.readingFont=_d.readingFont;if(_d.contrast==='high')_e.dataset.contrast='high';if(_d.motion==='reduce')_e.dataset.motion='reduce';}catch(e){}</script>
 <title>Lekta: Učitaj rad za lokalnu provjeru</title>
@@ -45,7 +45,7 @@
         <span class="site-chrome__marker" data-site-chrome-marker aria-hidden="true"></span>
         <a class="site-chrome__dest" data-site-chrome-dest="how" href="/saznaj-vise/#how">Kako radi</a>
         <a class="site-chrome__dest" data-site-chrome-dest="pricing" href="/saznaj-vise/#cjenik">Cjenik</a>
-        <a class="site-chrome__dest" data-site-chrome-dest="tools" href="/alati.html">Pribor</a>
+        <a class="site-chrome__dest" data-site-chrome-dest="tools" href="/alati.html">Alati</a>
         <a class="site-chrome__dest" data-site-chrome-dest="faculties" href="/fakulteti/">Po fakultetu</a>
       </nav>
     </div>
@@ -64,9 +64,9 @@
     <!-- "Provjeri rad" NE STOJI U LISTU NA OVOJ RUTI. Na ulazu bi vodio na sam sebe, a na
          radnoj povrsini je marketing zavrsio u trenutku kad je student ubacio rad (odluka
          2026-09-07); gard: tests/ux/workspace-entry.spec.ts. -->
-    <a class="site-chrome__sheet-item" data-site-chrome-dest="how" href="/saznaj-vise/#how">Kako radi<small class="site-chrome__sheet-note">3 min</small></a>
+    <a class="site-chrome__sheet-item" data-site-chrome-dest="how" href="/saznaj-vise/#how">Kako radi</a>
     <a class="site-chrome__sheet-item" data-site-chrome-dest="pricing" href="/saznaj-vise/#cjenik">Cjenik<small class="site-chrome__sheet-note" data-site-chrome-note="price"></small></a>
-    <a class="site-chrome__sheet-item" data-site-chrome-dest="tools" href="/alati.html">Pribor<small class="site-chrome__sheet-note" data-site-chrome-note="tools"></small></a>
+    <a class="site-chrome__sheet-item" data-site-chrome-dest="tools" href="/alati.html">Alati<small class="site-chrome__sheet-note" data-site-chrome-note="tools"></small></a>
     <a class="site-chrome__sheet-item" data-site-chrome-dest="faculties" href="/fakulteti/">Po fakultetu<small class="site-chrome__sheet-note" data-site-chrome-note="profiles"></small></a>
     <a class="site-chrome__sheet-item" data-site-chrome-dest="my-work" href="/moji-radovi/">Moji radovi<small class="site-chrome__sheet-note" data-site-chrome-note="work"></small></a>
     <button class="site-chrome__sheet-item site-chrome__sheet-command" type="button" data-site-command>Kazalo<span aria-hidden="true">Ctrl / ⌘ K</span></button>
@@ -102,9 +102,14 @@
                primopredaja nastavlja kao i dosad; broj se ovdje nikad ne izmislja. Dekoracija:
                isto stanje nosi `#intakeStatus`. -->
           <span class="intake-pecat" aria-hidden="true" data-intake-pecat>Čeka provjeru</span>
-          <span class="intake-kicker">Besplatna provjera · lokalno na uređaju</span>
-          <h1 class="intake-title" id="intakeTitle">Lekta: ubaci rad.</h1>
-          <p class="intake-lead">Učitaj rad u Lektu za besplatnu lokalnu provjeru <em class="intake-em">forme<svg viewBox="0 0 300 12" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M3 7 Q 30 2, 60 7 T 118 7 T 176 7 T 234 7 T 295 7"/></svg></em> — oblikovanja, strukture i citata prema pravilima tvog fakulteta. Datoteka ostaje na tvom uređaju.</p>
+          <span class="intake-kicker">Provjera forme · lokalno na uređaju</span>
+          <h1 class="intake-title" id="intakeTitle">Provjeri <em class="intake-em">formu<svg viewBox="0 0 300 12" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M3 7 Q 30 2, 60 7 T 118 7 T 176 7 T 234 7 T 295 7"/></svg></em> rada prema pravilima svog fakulteta</h1>
+          <p class="intake-lead">Učitaj .docx i dobit ćeš:</p>
+          <ul class="intake-tocke">
+            <li><b>Nalaze</b> o oblikovanju, strukturi i citatima</li>
+            <li><b>Ocjenu forme</b>, ne sadržaja</li>
+            <li><b>Popravak forme jednim klikom</b> (zasebna usluga)</li>
+          </ul>
           <!-- LINIJA SKENIRANJA: vidljiva samo dok ulaz cita dokument; pomice se `transform`om,
                konacan broj ponavljanja, i staje izvan pogleda (`data-motion-offscreen`, ui-boot). -->
           <div class="intake-sken" aria-hidden="true" data-motion-offscreen><i></i></div>
@@ -234,7 +239,7 @@
     <div class="intake-seo__privacy">
       <div>
         <span class="intake-seo__eyebrow">Privatnost</span>
-        <h2>Dokument pri besplatnoj automatskoj provjeri ostaje na tvom uređaju.</h2>
+        <h2>Dokument pri automatskoj provjeri ostaje na tvom uređaju.</h2>
       </div>
       <p>Word dokument se za ovu provjeru obrađuje lokalno u pregledniku i ne šalje se modelu umjetne inteligencije na čitanje ili učenje. Slanje na poslužitelj postoji samo za zasebne usluge koje ga stvarno trebaju i tek nakon jasne potvrde korisnika. <a href="/saznaj-vise/#privatnost">Pogledaj kako obrada radi →</a></p>
     </div>
@@ -245,7 +250,7 @@
       </details>
       <details>
         <summary>Trebam li račun ili prijavu?</summary>
-        <p>Ne za besplatnu lokalnu provjeru. Odaberi .docx i kreni; dokument se analizira u pregledniku.</p>
+        <p>Ne za lokalnu provjeru. Odaberi .docx i kreni; dokument se analizira u pregledniku.</p>
       </details>
       <details>
         <summary>Provjerava li Lekta plagijat ili kvalitetu teksta?</summary>
@@ -256,7 +261,7 @@
         <p>Nakon učitavanja pokušat će prepoznati profil iz dokumenta, a ti ga možeš potvrditi ili promijeniti. Ako za ustanovu još nema potvrđenih posebnih pravila, i dalje je dostupna opća tehnička provjera bez izmišljanja fakultetskih zahtjeva.</p>
       </details>
     </div>
-    <p class="intake-seo__links"><a href="/fakulteti/">Pronađi pravila svog fakulteta</a><span aria-hidden="true">·</span><a href="/alati">Otvori besplatni pribor za akademski rad</a></p>
+    <p class="intake-seo__links"><a href="/fakulteti/">Pronađi pravila svog fakulteta</a><span aria-hidden="true">·</span><a href="/alati">Otvori alate za akademski rad</a></p>
   </div>
 </section>
 </main>

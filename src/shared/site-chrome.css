@@ -71,7 +71,6 @@ header.site-chrome--scrolled {
 .site-chrome__hairline { width: 1px; height: 18px; background: var(--desk-line); flex: none; }
 
 .site-chrome__dests { position: relative; display: flex; align-items: center; gap: 2px; }
-.site-chrome[data-site-menu-wired] .site-chrome__dests { display: none; }
 .site-chrome__marker {
   position: absolute;
   top: 50%;
@@ -117,6 +116,10 @@ header.site-chrome--scrolled {
    pilula dokumenta na 1180px sudarala s "Po fakultetu" i drugim odredistima. */
 .site-chrome[data-site-chrome="workspace"] .site-chrome__dests,
 .site-chrome[data-site-chrome="workspace"] .site-chrome__hairline { display: none; }
+/* IZBORNIK OSTAJE NA RADNOJ POVRSINI I NA DESKTOPU (PR #410, review): odredista su tu skrivena na
+   SVIM sirinama, a hamburger je opcenito samo ispod 820 px, pa misem iz `/rad/` nije bilo puta do
+   navigacije ni Kazala. List (`#mobileNav`) se otvara na svakoj sirini, pa je dovoljno pokazati gumb. */
+.site-chrome[data-site-chrome="workspace"][data-site-menu-wired] .site-chrome__burger { display: inline-flex; }
 
 .site-chrome__mid { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; min-width: 0; }
 /* SREDINA NA RADNOJ POVRSINI JE DVOREDNA (Z15, krug popravka): PRVI red pilula dokumenta (tocka +
@@ -305,7 +308,6 @@ header.site-chrome--scrolled {
   background: transparent;
   color: var(--desk-ink);
 }
-.site-chrome[data-site-menu-wired] .site-chrome__burger { display: inline-flex; }
 .site-chrome__burger-label { color: var(--desk-ink); font: 500 var(--fs-mono-label)/1.2 var(--mono); letter-spacing: .06em; }
 .site-chrome__burger-glif { display: grid; gap: 5px; width: 16px; }
 .site-chrome__burger-glif i { display: block; height: 1.5px; background: currentColor; }
@@ -507,6 +509,7 @@ body:has(.site-command-dialog[open]) { overflow: hidden; }
   .site-chrome__plate,
   .site-chrome__stamp,
   .site-chrome #displayBtn { display: none; }
+  .site-chrome[data-site-menu-wired] .site-chrome__burger { display: inline-flex; }
   /* METE ZAGLAVLJA SU 44 x 44 PX NA MOBITELU (revizija D-01). Bazni sloj gore drzi 24 px (logo bez
      najmanje visine, ploca i pecat 24 px, lampa i hamburger 36 px), a pravilo
      `.icon-btn,.lampa-btn{min-height:44px}` iz `tool-page.css` je (0,1,0) i gubi od

@@ -233,6 +233,11 @@ describe('createCheckout (klijent, injektabilan fetch)', () => {
     expect((await createCheckout(config, 'j', 'p', null, async () => res(403, {}))).kind).toBe('forbidden');
     expect((await createCheckout(config, 'j', 'p', null, async () => res(404, {}))).kind).toBe('not_found');
   });
+  it('403 email_required (anonimna sesija, audit naplate M2) se razlikuje od opceg forbidden', async () => {
+    expect((await createCheckout(config, 'j', 'p', null, async () => res(403, { error: 'email_required' }))).kind).toBe('email_required');
+    // Negativna kontrola: drugi 403 ostaje forbidden.
+    expect((await createCheckout(config, 'j', 'p', null, async () => res(403, { error: 'partner_only' }))).kind).toBe('forbidden');
+  });
   it('200 bez clientSecret ili bez publishableKey -> error', async () => {
     expect((await createCheckout(config, 'j', 'p', null, async () => res(200, {}))).kind).toBe('error');
     const bezKljuca = await createCheckout(config, 'j', 'p', null, async () =>

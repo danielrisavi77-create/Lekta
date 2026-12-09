@@ -13,11 +13,11 @@ const freshBase = () => ({
 } as Record<string, any>);
 
 describe('applyScoredAdvisory: boduje samo verificirani scored skup', () => {
-  it('AGR diplomski (scored = toc, page-numbers): sve ostale dimenzije demotirane u informativne', () => {
+  it('AGR diplomski (scored = toc, page-numbers, justify iz predloska 2026): ostale dimenzije demotirane u informativne', () => {
     const base = freshBase();
     const demoted = applyScoredAdvisory(base, { id: 'agr-diplomski' }, draftRuleEntriesFor('agr-diplomski'), SOURCES);
     // toc i page-numbers ostaju tvrdo bodovani; ostalo demotirano.
-    expect([...demoted].sort()).toEqual(['font', 'font-size', 'justify', 'line-spacing', 'margins', 'paper-size']);
+    expect([...demoted].sort()).toEqual(['font', 'font-size', 'line-spacing', 'margins', 'paper-size']);
     expect(base.requireToc).toBe(true);
     expect(base.requirePageNumbers).toBe(true);
     // Demotirane dimenzije: flag ugasen -> analyzeDocx ih renderira kao informativne (max 0).

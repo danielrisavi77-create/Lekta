@@ -97,3 +97,32 @@ V1 nije spreman dok nije dokazano:
 - Ne mijenja kod, bazu ni Stripe; to su M2 i M3 (T77) i M4 (T78).
 - Ne otvara zadatke za M5 i M6; oni idu uz P-A u `docs/roadmap/PRODUCTION_BACKLOG.md`.
 - Ne mijenja `MONETIZACIJA_V1.md`.
+
+## 6. Odluke vlasnika 2026-12-09
+
+Vlasnik je u sesiji odlucio (prenio koordinator; izvrsenje u PR-u grane
+`claude/naplata-specijalisticka-razina`):
+
+1. **M3 je ukljucen: specijalisticki je zasebna naplatna razina i u klijentu.** `ReportWorkType`,
+   `WORK_TYPE_ORDER` i `WORK_TYPE_TIERS` (`src/report/pricing.ts`) dobivaju `specijalisticki`
+   (16,99 EUR, prozor 21 dan, isto kao `slot_specijalisticki` u `0207_monetizacija_v1.sql`; zadani
+   iznos u `pricing.ts` je natpis, a ziva cijena na checkoutu i dalje dolazi iz `products.price_eur`
+   preko `livePriceEur`). Profilska oznaka `specialist` se svuda mapira na `specijalisticki`
+   (`report-work-type.ts`, `work-type-estimate.ts`, `data/work-type-scope.json`), nikad na
+   diplomski. Prekidac `SPECIALIST_TIER_ENABLED` je uklonjen: blokada iz odjeljka 18 (specijalisticka
+   naslovnica ne kupuje ni ne trosi nizu razinu) vrijedi bez uvjeta na kupnji (create-checkout) i
+   popravku (repair-docx). Proizvodi `slot_specijalisticki` i `pass_specijalisticki` vec postoje od
+   0207, pa nova migracija nije potrebna. Gard: `tests/monetizacija-v1-potrosnja.test.ts`, mutacije
+   `naplata/m3-*` u `tests/gate-mutations.test.ts`.
+2. **Provjera izvora ostaje besplatna.** Provjera postojanja navedenih izvora (uz popravak i Edge
+   funkcija `source-check`) nije zaseban SKU ni uvjet placene razine. Danas je i nije: `source-check`
+   ne cita pravo (entitlement) ni ne vraca 402. Buduci Citation Audit Pro (M5) to ne mijenja bez nove
+   vlasnikove odluke.
+3. **Kod punog povrata kupac zadrzava vec isporucen popravljen dokument.** Puni povrat
+   (`charge.refunded`) gasi pravo i njegove referral i bonus posljedice (kriterij 11), ali ne brise ni
+   ne povlaci vec isporucenu ispravljenu datoteku ni zapis u "Moji popravci"; ti dokumenti i dalje
+   zive po pravilima cuvanja iz Obavijesti o privatnosti (do brisanja, anonimni racun 30 dana).
+   Webhook (`supabase/functions/webhook-mor/handler.ts`) danas ne dira `repair_jobs` ni pohranu, pa
+   je ovo zapis postojeceg ponasanja kao namjere, ne promjena koda. Pravni tekst (`Pravila kupnje,
+   isporuke i povrata`, odjeljak 4, `src/legal/legal-content.ts`) to izricito ne navodi; dopuna je
+   pravni tekst uz `TERMS_VERSION` i ceka vlasnikov pravni pregled.

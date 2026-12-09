@@ -26,25 +26,25 @@
 // dokument nijednim stvarnim uredivacem.
 //
 // deno-lint-ignore-file no-explicit-any
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.110.2';
+import { createClient } from 'npm:@supabase/supabase-js@2.110.2';
 
 import { corsHeadersFor } from '../_shared/cors.ts';
 import { hashClientIpSalted, requireTrustedClientIp } from '../_shared/hash-ip.ts';
 import { readFormDataBounded, metaWithinBudget } from '../_shared/read-body.ts';
 import { computeFingerprint } from '../../../src/fingerprint/fingerprint.ts';
-import { extractFingerprintInputFromDocx } from '../../../src/fingerprint/extract-from-docx.ts';
+import { extractFingerprintInputFromDocx, extractParagraphTextsFromDocx } from '../../../src/fingerprint/extract-from-docx.ts';
 import { readZip } from '../../../src/repair/zip-codec.ts';
-import { DOCX_MAX_UPLOAD_BYTES, REPAIR_MAX_REQUESTS, paramsWithinBudget } from '../../../src/repair/docx-budget.ts';
+import { DOCX_MAX_UPLOAD_BYTES, REPAIR_MAX_REQUESTS, REPAIR_META_MAX_BYTES, paramsWithinBudget } from '../../../src/repair/docx-budget.ts';
 import {
   encodeRepairFrame,
   REPAIR_BINARY_CONTENT_TYPE,
   REPAIR_BINARY_REQUEST_HEADER,
   REPAIR_BINARY_REQUEST_VALUE,
 } from '../../../src/report/repair-framing.ts';
-import { resolveParams, type ParamSource } from '../../../src/repair/param-authority.ts';
+import { resolveRequestParams, type ParamSource } from '../../../src/repair/param-authority.ts';
 import { isBillableWorkType, billableMismatch } from '../../../src/report/billable-work-type.ts';
 import { readAccessRows, type AccessDb } from '../../../src/report/entitlement-access.ts';
-import { decideReportAccess } from '../../../src/report/slot-logic.ts';
+import { decideReportAccess, REPAIR_RECHECK_SLOT_DAILY_CAP } from '../../../src/report/slot-logic.ts';
 import { coverageTierForStatus } from '../../../src/report/guarantee.ts';
 import { resolveDailyCap } from '../../../src/report/partner.ts';
 import { estimateWorkType } from '../../../src/report/work-type-estimate.ts';
@@ -62,10 +62,14 @@ import { settleRepairStorageHandoff, type RepairStorageResult } from '../../../s
 import { localRepairFlagEnabled } from '../../../src/repair/local-runner/feature-flag.ts';
 import { acquireRepairSlot } from './global-slot.ts';
 import { attemptCapStatus, dropAttempt, finishAttempt, reserveAttempt } from './attempt-cap.ts';
+import { repairReportExtras } from './report-extras.ts';
 
 const SUPABASE_URL = Deno.env.get('SUPABASE_URL')!;
 const SERVICE_ROLE = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!;
 const DAILY_CAP = Number(Deno.env.get('DAILY_CAP') ?? '30');
+// H1 (2026-12): strop besplatnih ponovnih popravaka po slotu u 24h. Broji sve 'recheck' zapise
+// slota u report_generations (i ponovne izvjestaje istog slota), jer oba su besplatna upotreba slota.
+const RECHECK_SLOT_DAILY_CAP = Number(Deno.env.get('REPAIR_RECHECK_SLOT_DAILY_CAP') ?? String(REPAIR_RECHECK_SLOT_DAILY_CAP));
 const IP_HASH_SALT = Deno.env.get('IP_HASH_SALT') ?? '';
 const ALLOWED_ORIGINS = (Deno.env.get('ALLOWED_ORIGIN') ?? 'https://lektahr.netlify.app')
   .split(',').map((s) => s.trim()).filter(Boolean);
@@ -100,8 +104,8 @@ const REPAIR_STORAGE_DAILY_CAP = Number(Deno.env.get('REPAIR_STORAGE_DAILY_CAP')
 // vlastiti `20 * 1024 * 1024` uz komentar "Uskladi s klijentskim uploadMaxBytes", dakle uskladjenost
 // je ovisila o tome da se netko sjeti promijeniti dva mjesta. Env override ostaje za hitne zahvate.
 const MAX_DOCX_BYTES = Number(Deno.env.get('REPAIR_MAX_DOCX_BYTES') ?? String(DOCX_MAX_UPLOAD_BYTES));
-/** Granica `meta` dijela multiparta (JSON bez teksta rada). 256 KB je red velicine iznad stvarnog. */
-const META_MAX_BYTES = 256 * 1024;
+/** Granica `meta` dijela multiparta; zajednicka s klijentom i obrazlozena u docx-budget.ts (REPAIR_META_MAX_BYTES). */
+const META_MAX_BYTES = REPAIR_META_MAX_BYTES;
 
 // Provjera postojanja domacih izvora u M4 korpusu (plan docs/PLAN_KORPUS_PROVJERA_IZVORA.md, K3).
 // Placeni dodatak uz popravak; besplatni sloj se NE mijenja i ostaje 100% lokalan. Konfiguracija i
@@ -325,6 +329,22 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
     // pa ni neuspjelo dopisivanje ishoda na kraju ne ostavlja ga nezabiljezenog.
     const attempt = await reserveAttempt(admin, user.id, REPAIR_UNCOUNTED_DAILY_CAP);
     if (!attempt) return json({ error: 'unavailable' }, 503);
+    /**
+     * Odbijanje RECEPTA prije rada (readZip, applyFixers) vraca rezervaciju pokusaja.
+     *
+     * Do sada je i 400/413/409 zbog `meta` (prevelik recept, granica stavke, privola, nesklad vrste
+     * rada) ostavljao `pending` redak, pa je korisnik trosio dnevni strop pokusaja bez ijednog
+     * popravka, a ponovni pokusaj nakon ispravka mogao je udariti u 429.
+     *
+     * Odbijanja na razini TIJELA (prevelik ili neispravan multipart, nedostaje dio, docx preko
+     * granice, nije zip) namjerno ZADRZAVAJU rezervaciju (Codex R3 na #294): ondje je procitano do
+     * 28 MB, a ispravan klijent velicinu provjerava prije slanja, pa ih strop pogadja samo kad netko
+     * namjerno salje prevelika tijela.
+     */
+    const rejectBeforeWork = async (body: unknown, status: number): Promise<Response> => {
+      await dropAttempt(admin, attempt);
+      return json(body, status);
+    };
 
     // 2. multipart: 'file' (.docx binarno) + 'meta' (JSON: workType, signals, requests,
     //    profileStatus, profileRef, confirmedMismatch, references).
@@ -337,15 +357,15 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
     //    provjere velicine; `meta` se nije mjerio nikad. Sada se cijelo tijelo omedjuje streamom (`readFormDataBounded`), a
     //    `meta` ima vlastitu granicu prije `JSON.parse`. Isti obrazac vec koriste client-error,
     //    file-guarantee-claim, source-check i webhook-mor; ova je bila jedina s binarnim tijelom.
-    //    Faktor 1.4 je rezerva za multipart okvir; `META_MAX_BYTES` je red velicine iznad
-    //    stvarnog `meta` (brojevi, enumi, naslovi i godine iz literature).
+    //    Faktor 1.4 je rezerva za multipart okvir; `META_MAX_BYTES` mora primiti i popis
+    //    tipografskih zahvata duljeg rada (izmjereno do 331 KB, vidi REPAIR_META_MAX_BYTES).
     const bounded = await readFormDataBounded(req, Math.floor(MAX_DOCX_BYTES * 1.4) + META_MAX_BYTES);
     if (!bounded.ok) return json({ error: bounded.reason === 'too_large' ? 'payload_too_large' : 'bad_request' }, bounded.reason === 'too_large' ? 413 : 400);
     const form = bounded.form;
     const filePart = form.get('file');
     const metaRaw = form.get('meta');
     if (!(filePart instanceof File) || typeof metaRaw !== 'string') return json({ error: 'bad_request' }, 400);
-    if (!metaWithinBudget(metaRaw, META_MAX_BYTES)) return json({ error: 'payload_too_large' }, 413);
+    if (!metaWithinBudget(metaRaw, META_MAX_BYTES)) return rejectBeforeWork({ error: 'payload_too_large', reason: 'meta_too_large' }, 413);
 
     const docxBytes = new Uint8Array(await filePart.arrayBuffer());
     if (docxBytes.length === 0 || docxBytes.length > MAX_DOCX_BYTES) return json({ error: 'payload_too_large' }, 413);
@@ -368,7 +388,7 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
     //
     // Stariji klijenti iz predmemorije ga jos salju; polje se jednostavno ignorira, pa nema
     // prijelaznog razdoblja u kojem bi im popravak pukao.
-    if (!meta || !isBillableWorkType(meta.workType)) return json({ error: 'bad_request' }, 400);
+    if (!meta || !isBillableWorkType(meta.workType)) return rejectBeforeWork({ error: 'bad_request' }, 400);
     const workType = meta.workType;
     const now = new Date().toISOString();
 
@@ -377,7 +397,7 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
     //     nedostaje ili je za zastarjelu verziju (korisnik mora ponovno pristati). Isti obrazac kao
     //     create-checkout (consent_required 400). Gate je PRIJE entitlementa pa slot ne trosimo uzalud.
     if (meta.consentVersion !== TERMS_VERSION) {
-      return json({ error: 'consent_required', termsVersion: TERMS_VERSION }, 400);
+      return rejectBeforeWork({ error: 'consent_required', termsVersion: TERMS_VERSION }, 400);
     }
 
     // 3. WS-2 enforcement: nedvosmislen nesklad vrste rada -> 409 (osim ako je korisnik potvrdio).
@@ -387,7 +407,7 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
     // (billable-work-type.ts); za ostale vrste odluka je doslovno unambiguousMismatch.
     const mismatch = billableMismatch(workType, signals, (s) => estimateWorkType(s).workType);
     if (meta.confirmedMismatch !== true && mismatch.block) {
-      return json({ error: 'tier_mismatch', workType, suggestedWorkType: mismatch.suggestedWorkType }, 409);
+      return rejectBeforeWork({ error: 'tier_mismatch', workType, suggestedWorkType: mismatch.suggestedWorkType }, 409);
     }
 
     // 4. validacija fixer-zahtjeva: samo poznati I ZIVI fixeri (K5/K6/K7 tamni dok WS-4 ne prodje).
@@ -398,7 +418,7 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
     // ih je samo tipski sanirao i primijenio. Klijentov `params` sada vrijedi SAMO tamo gdje
     // fakultetskog pravila nema (univerzalna higijena), i to se izricito biljezi u odgovoru.
     const rawReqs: any[] = Array.isArray(meta.requests) ? meta.requests : [];
-    if (!rawReqs.length || rawReqs.length > REPAIR_MAX_REQUESTS) return json({ error: 'bad_request' }, 400);
+    if (!rawReqs.length || rawReqs.length > REPAIR_MAX_REQUESTS) return rejectBeforeWork({ error: 'bad_request' }, 400);
     const profileRefForParams: string | null = typeof meta.profileRef === 'string' ? meta.profileRef : null;
     const requests: FixerRequest[] = [];
     const paramSources: Record<string, ParamSource> = {};
@@ -420,9 +440,11 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
       // Broj zahtjeva je bio ogranicen, ali NJIHOV SADRZAJ nije (audit DOCX-14): jedan zahtjev
       // mogao je nositi niz od desetaka tisuca indeksa i time napuhati obradu unutar dopustenih
       // 64 zahtjeva. Prekoracenje se ODBIJA glasno, ne preskace tiho.
-      const budget = paramsWithinBudget(clientParams);
-      if (!budget.ok) return json({ error: 'bad_request', reason: budget.reason }, 400);
-      const resolved = resolveParams(profileRefForParams, ruleId, r.fixerId, clientParams);
+      const budget = paramsWithinBudget(clientParams, r.fixerId);
+      if (!budget.ok) return rejectBeforeWork({ error: 'bad_request', reason: budget.reason, fixerId: r.fixerId }, 400);
+      // Mentorova iznimka: samo uz izricitu oznaku zahtjeva i vrijednost unutar granica
+      // (param-authority.ts, resolveRequestParams); paramSources je tada 'mentor-override'.
+      const resolved = resolveRequestParams(profileRefForParams, ruleId, r.fixerId, clientParams, r.mentorOverride);
       paramSources[ruleId] = resolved.source;
       requests.push({ fixerId: r.fixerId, ruleId, params: resolved.params });
     }
@@ -433,6 +455,9 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
     //    klijentskog JSON-a pa je jedan potroseni slot mogao "posuditi" identitet za popravak
     //    BILO KOJEG drugog dokumenta iste vrste rada (isti meta, zamijenjen file). title/author
     //    se namjerno ne pokusavaju izvuci (naslovnica varijante); computeFingerprint pada na prvi H1.
+    //    H1 (2026-12): naslov i nazivi poglavlja nisu identitet rada (drugi rad istog naslova, dva
+    //    rada koja pocinju s "Uvod"), pa otisak popravka nosi i otisak SADRZAJA iz istih bajtova;
+    //    ponovni popravak presudjuje repairFingerprintMatch (decideReportAccess, match: 'repair').
     let fingerprint: ReturnType<typeof computeFingerprint>;
     try {
       const entries = await readZip(docxBytes);
@@ -440,10 +465,11 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
       const documentEntry = entries.find((e) => e.name === 'word/document.xml');
       const stylesEntry = entries.find((e) => e.name === 'word/styles.xml');
       if (!documentEntry) return json({ error: 'invalid_docx' }, 422);
-      fingerprint = computeFingerprint(extractFingerprintInputFromDocx(
-        decoder.decode(documentEntry.data),
-        stylesEntry ? decoder.decode(stylesEntry.data) : '',
-      ));
+      const documentXml = decoder.decode(documentEntry.data);
+      fingerprint = computeFingerprint({
+        ...extractFingerprintInputFromDocx(documentXml, stylesEntry ? decoder.decode(stylesEntry.data) : ''),
+        bodyParagraphs: extractParagraphTextsFromDocx(documentXml),
+      });
     } catch (_e) {
       return json({ error: 'invalid_docx' }, 422);
     }
@@ -499,12 +525,16 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
         partner ? { status: (partner as any).status, dailyCap: (partner as any).daily_cap } : null, DAILY_CAP);
 
       // Slotovi i prava zajednickim citanjem (entitlement-access.ts, snapshot prozora s prava).
-      const [access, { count: recent }] = await Promise.all([
+      const since24h = new Date(Date.now() - 24 * 3600 * 1000).toISOString();
+      const [access, { count: recent }, rechecks] = await Promise.all([
         // supabase-js klijent je strukturni nadskup AccessDb, ali je njegov tip predubok za izravnu
         // usporedbu (TS2589), pa ide kroz unknown.
         readAccessRows(admin as unknown as AccessDb, user.id, workType, now),
         admin.from('report_generations').select('id', { count: 'exact', head: true })
-          .eq('user_id', user.id).gt('created_at', new Date(Date.now() - 24 * 3600 * 1000).toISOString()),
+          .eq('user_id', user.id).gt('created_at', since24h),
+        // H1: ponovni pristupi po slotu u 24h, za strop ponovnih popravaka po slotu.
+        admin.from('report_generations').select('slot_id')
+          .eq('user_id', user.id).eq('status', 'recheck').gt('created_at', since24h),
       ]);
 
       // Greska upita NIJE "nema prava" (inace bi npr. PGRST201 placenom korisniku vratio 402).
@@ -513,20 +543,42 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
         console.error('[repair-docx] entitlement_lookup_failed', access.error);
         return json({ error: 'internal' }, 500);
       }
+      // Nepoznat broj ponovnih popravaka nije nula (fail-closed): bez njega se strop ne moze primijeniti.
+      if (rechecks.error || !Array.isArray(rechecks.data)) {
+        console.error('[repair-docx] recheck_count_failed', rechecks.error);
+        return json({ error: 'internal' }, 500);
+      }
+      const recheckCountBySlot: Record<string, number> = {};
+      for (const r of rechecks.data as { slot_id: string | null }[]) {
+        if (r.slot_id) recheckCountBySlot[r.slot_id] = (recheckCountBySlot[r.slot_id] ?? 0) + 1;
+      }
 
       const decision = decideReportAccess({
         now, workType, fingerprint,
         activeSlots: access.activeSlots,
         entitlements: access.entitlements,
         recentGenerationCount: recent ?? 0,
-      }, { dailyCap });
+        recheckCountBySlot,
+      }, { dailyCap, match: 'repair', recheckDailyCap: RECHECK_SLOT_DAILY_CAP });
 
-      if (decision.decision === 'rate_limited') { await log('rate_limited', null); return json({ error: 'rate_limited', reason: 'paid_daily' }, 429); }
+      if (decision.decision === 'rate_limited') { await log('rate_limited', null); return json({ error: 'rate_limited', reason: decision.reason ?? 'paid_daily' }, 429); }
       if (decision.decision === 'payment_required') { await log('denied', null); return json({ error: 'payment_required', workType: decision.workType }, 402); }
 
       if (decision.decision === 'recheck') {
         const slotId = decision.slotId;
-        commit = async () => { await log('recheck', slotId); return { slotId }; };
+        const bindContent = decision.bindContent === true;
+        commit = async () => {
+          // Naslijedjeni slot bez otiska sadrzaja: nakon prvog ponovnog popravka veze se sadrzaj, pa
+          // svaki sljedeci presudjuje sadrzaj (repairFingerprintMatch). Uvjet `fingerprint->content
+          // is null` cini vezanje jednokratnim i pri utrci dvaju zahtjeva.
+          if (bindContent) {
+            const bound = await admin.from('document_slots').update({ fingerprint })
+              .eq('id', slotId).eq('user_id', user.id).is('fingerprint->content', null);
+            if (bound.error) console.error('[repair-docx] slot_content_bind_failed', bound.error);
+          }
+          await log('recheck', slotId);
+          return { slotId };
+        };
       } else {
         const label = (fingerprint.titleNorm || 'rad').slice(0, 60);
         const coverageTier = coverageTierForStatus(meta.profileStatus);
@@ -596,6 +648,7 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
       return docxResponse(result.docxBytes, {
         fileName: (meta.fileName ? String(meta.fileName).replace(/\.docx$/i, '') : 'rad') + '-popravljeno.docx',
         changelog: [], skipped: result.skipped, skippedReasons: result.skippedReasons,
+        ...repairReportExtras(result),
         slotId: null, jobId: null, fingerprint, sourceCheck,
       });
     }
@@ -775,6 +828,7 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
       changelog: result.changelog,
       skipped: result.skipped,
       skippedReasons: result.skippedReasons,
+      ...repairReportExtras(result),
       // storagePending: pohrana jos traje u pozadini, pa jobId JEST rezerviran ali posao mozda jos
       // nije vidljiv u "Moji popravci". Klijent zato ne smije tvrditi da je spremljeno. Kad je
       // jobId null (storage-kvota dosegnuta), pending je uvijek false: pohrana nije ni pokusana.
@@ -782,8 +836,9 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
       // Kanal A: 'pending' znaci da pohrana JOS traje i sucelje ne smije tvrditi da je kopija pohranjena.
       corpusContribution: corpusDecision === 'accepted' ? 'pending' : corpusDecision,
       localRepair: handoff.localRepair,
-      // ruleId -> je li ciljanu vrijednost izveo SERVER iz profila ('profile') ili je preuzeta od
-      // klijenta jer za to pravilo nema fakultetskog zapisa ('client'). Bez ovoga sucelje ne moze
+      // ruleId -> je li ciljanu vrijednost izveo SERVER iz profila ('profile'), je li preuzeta od
+      // klijenta jer za to pravilo nema fakultetskog zapisa ('client') ili je to mentorova iznimka
+      // koja je prosla granice ('mentor-override'). Bez ovoga sucelje ne moze
       // posteno razlikovati "popravljeno prema pravilu tvog fakulteta" od "popravljeno prema
       // opcoj preporuci", a upravo je ta razlika ono sto Lekta prodaje.
       paramSources,

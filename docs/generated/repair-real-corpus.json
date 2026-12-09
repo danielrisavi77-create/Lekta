@@ -120,6 +120,7 @@
       "manualReviewReasons": [
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": []
     },
@@ -176,6 +177,7 @@
       "manualReviewReasons": [
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": []
     },
@@ -232,6 +234,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "toc.present:fail->pass"
@@ -292,6 +295,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "toc.present:fail->pass"
@@ -352,6 +356,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "toc.present:fail->pass"
@@ -413,6 +418,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "toc.present:fail->pass"
@@ -471,6 +477,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "toc.present:fail->pass"
@@ -562,6 +569,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": []
     },
@@ -579,8 +587,8 @@
       },
       "after": {
         "checkCount": 35,
-        "passCount": 21,
-        "score": 88
+        "passCount": 20,
+        "score": 86
       },
       "beforeEntryCount": 8,
       "afterEntryCount": 8,
@@ -619,7 +627,7 @@
         "reference.uncited",
         "structure.sections.profile"
       ],
-      "awaitingConfirmationCount": 0,
+      "awaitingConfirmationCount": 1,
       "manualOnlyCount": 4,
       "unmappedMatchKeys": [
         "Consistency Engine",
@@ -643,9 +651,9 @@
         "ciljani-check-nije-u-potpunosti-riješen",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
-        "citation.author-year.suffix:warn->pass",
         "format.font.dominant:fail->pass",
         "format.justify.body:warn->pass",
         "format.size.body:fail->pass",
@@ -706,6 +714,7 @@
       "manualReviewReasons": [
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",
@@ -784,6 +793,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",
@@ -855,6 +865,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": []
     },
@@ -934,6 +945,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "footnote.format:warn->pass",
@@ -1019,6 +1031,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "footnote.format:warn->pass",
@@ -1078,6 +1091,7 @@
       "integrityFailure": null,
       "manualReviewRequired": false,
       "manualReviewReasons": [],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": []
     },
@@ -1142,6 +1156,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": []
     },
@@ -1169,11 +1184,9 @@
       "offeredFixerIds": [
         "margins-fixer",
         "heading-format-fixer",
-        "heading-case-fixer",
-        "croatian-typography-fixer"
+        "heading-case-fixer"
       ],
       "changedFixerIds": [
-        "croatian-typography-fixer",
         "heading-format-fixer",
         "heading-case-fixer"
       ],
@@ -1199,6 +1212,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "structure.heading.format:warn->pass"
@@ -1264,6 +1278,7 @@
         "ciljani-check-nije-u-potpunosti-riješen",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",
@@ -1342,6 +1357,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",
@@ -1431,6 +1447,7 @@
         "ciljani-check-nije-u-potpunosti-riješen",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",
@@ -1518,6 +1535,7 @@
         "ciljani-check-nije-u-potpunosti-riješen",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",
@@ -1545,7 +1563,7 @@
     "autoUnresolvedCount": 0,
     "autoUnresolvedChecks": [],
     "assistedUnresolvedCount": 7,
-    "awaitingConfirmationCount": 0,
+    "awaitingConfirmationCount": 1,
     "manualOnlyCount": 69,
     "holdoutCount": 3,
     "independentlyConfirmedCount": 0
@@ -1620,6 +1638,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",
@@ -1720,6 +1739,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",
@@ -1820,6 +1840,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",
@@ -1920,6 +1941,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",
@@ -2020,6 +2042,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",

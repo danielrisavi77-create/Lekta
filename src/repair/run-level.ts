@@ -45,6 +45,8 @@
 // Sve izvan ciljanih atributa ostaje bajt-identicno (isti regex-patch pristup
 // kao xml-patch.ts, bez DOM round-tripa).
 
+import { floatingLayoutRanges, insideFloatingLayout } from './floating-layout-zone.ts';
+
 export interface RunLevelOptions {
   /** Ukloni w:ascii/w:hAnsi(+Theme) override-e fonta u runovima. */
   stripFontName?: boolean;
@@ -99,7 +101,7 @@ const SIZE_TOLERANCE_HALF_POINTS = 3;
  * Rasponi indeksa BALANSIRANIH blokova zadanog taga (podnosi ugnjezdenje:
  * okvir u okviru, tablica u tablici). Vraca raspone vanjskih blokova.
  */
-function balancedRanges(xml: string, tagName: string): Array<[number, number]> {
+export function balancedRanges(xml: string, tagName: string): Array<[number, number]> {
   const ranges: Array<[number, number]> = [];
   const token = new RegExp(`<${tagName}\\b[^>]*?(\\/?)>|</${tagName}>`, 'g');
   let depth = 0;
@@ -428,6 +430,16 @@ function dominantDirectRunSize(documentXml: string, skip: (paragraph: string, of
  * i samo ciscenje NE mogu racunati razlicito. Dva mjesta koja isto pravilo pisu dvaput su u ovom
  * repozitoriju vec proizvela tihi raskorak (golden naspram panela), pa ovdje postoji jedan izvor.
  */
+/**
+ * Odlomak okvira fiksne visine (`w:framePr` s `w:hRule="exact"`): kao tekstualni okvir, svaka
+ * promjena proreda, razmaka ili velicine ga prelije i odreze. Vidi `fixed-box-guard.ts`, koji
+ * istim odlomcima cuva zatecene vrijednosti kad se mijenja stil.
+ */
+function inFixedFrame(paragraph: string): boolean {
+  const pPr = /^<w:p\b[^>]*>\s*(<w:pPr\b[^>]*>[\s\S]*?<\/w:pPr>)/.exec(paragraph)?.[1] ?? '';
+  return /<w:framePr\b[^>]*\bw:hRule="exact"/.test(pPr);
+}
+
 function paragraphSkipper(
   documentXml: string,
   allowedStyleId: string | readonly string[] | undefined,
@@ -437,10 +449,13 @@ function paragraphSkipper(
   // namjerno dizajniranu tipografiju u odlomcima BEZ pStyle-a; da ih se cisti
   // kao tijelo, splostila bi se najvidljivija stranica rada. Preskacu se cijeli.
   const sdt = balancedRanges(documentXml, 'w:sdt');
+  const floating = floatingLayoutRanges(documentXml);
   return (paragraph: string, offset: number): boolean => {
     if (insideRanges(offset, txbx)) return true; // tekstualni okvir
+    if (insideFloatingLayout(offset, floating)) return true; // zona plutajucih okvira (floating-layout-zone.ts)
     if (insideRanges(offset, sdt)) return true; // sdt (naslovnica/kontrola)
     if (paragraph.includes('<w:txbxContent')) return true;
+    if (inFixedFrame(paragraph)) return true; // okvir fiksne visine
     const open = (paragraph.match(/<w:sdt\b/g) || []).length;
     const close = (paragraph.match(/<\/w:sdt>/g) || []).length;
     if (open !== close) return true;
@@ -477,6 +492,8 @@ export function stripDirectFormatting(documentXml: string, opts: RunLevelOptions
   // namjerno dizajniranu tipografiju u odlomcima BEZ pStyle-a; da ih se cisti
   // kao tijelo, splostila bi se najvidljivija stranica rada. Preskacu se cijeli.
   const sdt = balancedRanges(documentXml, 'w:sdt');
+  // Prazni odlomci i sidra izmedju plutajucih okvira drze okvire na mjestu (vub, 2026-12-09).
+  const floating = floatingLayoutRanges(documentXml);
   let paragraphsTouched = 0;
   let runsTouched = 0;
 
@@ -501,12 +518,14 @@ export function stripDirectFormatting(documentXml: string, opts: RunLevelOptions
   // jedan. Zadnji znak prije ">" zato ne smije biti "/".
   const newXml = documentXml.replace(/<w:p(?:\s[^>]*[^/>])?>[\s\S]*?<\/w:p>/g, (paragraph, offset: number) => {
     if (insideRanges(offset, txbx)) return paragraph; // tekstualni okvir: preskoci
+    if (insideFloatingLayout(offset, floating)) return paragraph; // zona plutajucih okvira: preskoci
     if (insideRanges(offset, sdt)) return paragraph; // sdt (naslovnica/kontrola): preskoci
     // Odlomak koji SADRZI tekstualni okvir: moze nositi VLASTITE ugnjezdene
     // odlomke (tekstualni okvir NIJE run-razine po shemi), pa bi non-greedy
     // match ovog odlomka vec bio odrezan na krivom mjestu (na UNUTARNJEM
     // </w:p>, ne na stvarnom kraju ovog odlomka) prije nego stignemo ovdje.
     if (paragraph.includes('<w:txbxContent')) return paragraph;
+    if (inFixedFrame(paragraph)) return paragraph; // okvir fiksne visine: preskoci
     // RE-16: inline sdt (npr. Zotero/Mendeley citatna kontrola) vise NE preskace
     // cijeli odlomak; maskira se u maskProtectedBlocks nize kao m:oMath, pa se
     // ostatak odlomka ipak cisti. Sigurnosna provjera prije toga: sdt ugnjezden

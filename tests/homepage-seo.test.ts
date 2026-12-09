@@ -8,11 +8,12 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const html = readFileSync(path.join(ROOT, 'index.html'), 'utf8');
 
 describe('homepage SEO basics', () => {
-  it('has one branded title and one branded H1', () => {
+  it('has one branded title and one H1 that names the task', () => {
     expect(html).toMatch(/<title>Lekta: Učitaj rad za lokalnu provjeru<\/title>/);
     const headings = [...html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi)];
     expect(headings).toHaveLength(1);
-    expect(headings[0][1]).toContain('Lekta');
+    // Naslovnica A-06: H1 govori sto student dobiva; marka stoji u <title>, og:title i zaglavlju.
+    expect(headings[0][1].replace(/<[^>]+>/g, '')).toContain('Provjeri formu rada');
   });
 
   it('describes the local DOCX check and invites the user to upload a file', () => {

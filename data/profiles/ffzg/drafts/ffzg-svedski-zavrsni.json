@@ -3,7 +3,7 @@
   "entries": [
     {
       "ruleId": "ffzg-svedski-zavrsni--font",
-      "modality": "recommendation",
+      "modality": "obligation",
       "scope": "body",
       "modalitySource": "mechanical",
       "checkId": "font",
@@ -19,13 +19,16 @@
       "sourceId": "ffzg-skandi-general-writing-2023",
       "sourcePage": "PDF str. 18, Formatiranje rada",
       "quote": "font: preporučuju se npr. Arial, Calibri ili Times New Roman",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "6f559e2705b7ea57b410f99641355a68b68137f0bbe8e19e4dd95106974e6a58",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": null,
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1; izvor kaze preporuka, modalitet obligation po odluci vlasnika.",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "ffzg-svedski-zavrsni--font-size",
@@ -43,13 +46,16 @@
       "sourceId": "ffzg-skandi-general-writing-2023",
       "sourcePage": "PDF str. 18, Formatiranje rada",
       "quote": "veličina fonta: 12",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "6f559e2705b7ea57b410f99641355a68b68137f0bbe8e19e4dd95106974e6a58",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": null,
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "ffzg-svedski-zavrsni--line-spacing",
@@ -65,13 +71,16 @@
       "sourceId": "ffzg-skandi-general-writing-2023",
       "sourcePage": "PDF str. 18, Formatiranje rada",
       "quote": "prored među redovima treba biti 1,5",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "6f559e2705b7ea57b410f99641355a68b68137f0bbe8e19e4dd95106974e6a58",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": null,
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer"
     },
     {
       "ruleId": "ffzg-svedski-zavrsni--margins",
@@ -92,13 +101,16 @@
       "sourceId": "ffzg-skandi-general-writing-2023",
       "sourcePage": "PDF str. 18, Formatiranje rada",
       "quote": "širina svih margina: 2,5 cm",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "6f559e2705b7ea57b410f99641355a68b68137f0bbe8e19e4dd95106974e6a58",
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": null,
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "margins-fixer"
     },
     {
       "ruleId": "ffzg-svedski-zavrsni--required-abstracts",
@@ -117,12 +129,14 @@
       "sourceId": "ffzg-skandi-final-work-2025-26",
       "sourcePage": "PDF str. 1",
       "quote": "Na kraju dokumenta s radom, nakon popisa literature, treba priložiti sažetak na hrvatskom i engleskom (oko 1000 znakova svaki, s naslovom rada na odgovarajućem jeziku). Sažeci se ne ubrajaju u opseg rada.",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "confirmedVia": null
+      "confirmedVia": null,
+      "verifiedHash": "edcf94bf223c36e253b3d7588d58c10e0eb8c41e7bcb03d590056e01cfab1c18",
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     }
   ],
   "source": "Godišnje upute 2025./26. (str. 1), uz opće smjernice za oblikovanje 2023. za neobvezujuće/draft bilješke.",

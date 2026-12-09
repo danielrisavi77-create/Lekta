@@ -11,7 +11,7 @@ interface Job {
 }
 
 /** Poslovi koje obvezni `check` agregat mora traziti zelene; drugi skup je greska u oba smjera. */
-export const CHECK_NEEDS = ['build-gate', 'dist-gate', 'vitest-gate', 'ux-gate', 'closed-loop'];
+export const CHECK_NEEDS = ['build-gate', 'dist-gate', 'vitest-gate', 'ux-gate', 'closed-loop', 'regen-check'];
 
 export function findGateSplitProblems(pkgScripts: Record<string, string>, checkYml: string): string[] {
   const problems: string[] = [];
@@ -86,6 +86,15 @@ export function findGateSplitProblems(pkgScripts: Record<string, string>, checkY
     if (closedLoop.if) problems.push('closed-loop ima if uvjet (mora raditi na svakom PR-u)');
     if (!(closedLoop.steps ?? []).some((s) => s.run === 'npm run test:slow')) {
       problems.push('closed-loop ne pokrece npm run test:slow');
+    }
+  }
+  // Rani posao svjezine pecenih artefakata (2026-12-09): `regen:all --check` mora stvarno provjeravati.
+  const regenCheck = jobs['regen-check'];
+  if (!regenCheck) problems.push('nema regen-check posla');
+  else {
+    if (regenCheck.if) problems.push('regen-check ima if uvjet (mora raditi na svakom PR-u)');
+    if (!(regenCheck.steps ?? []).some((s) => s.run === 'node scripts/regen-all.mjs --check --fast')) {
+      problems.push('regen-check ne pokrece regen-all --check --fast');
     }
   }
   const check = jobs['check'];

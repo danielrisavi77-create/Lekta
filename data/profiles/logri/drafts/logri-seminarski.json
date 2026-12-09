@@ -1,0 +1,230 @@
+{
+  "profileId": "logri-seminarski",
+  "entries": [
+    {
+      "ruleId": "logri-seminarski--font",
+      "modality": "recommendation",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "font",
+      "value": [
+        "Arial",
+        "Calibri",
+        "Times New Roman"
+      ],
+      "category": "format",
+      "label": "Vrsta slova (preporuka, primjeri)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "logri-smjernice-radovi",
+      "sourcePage": null,
+      "quote": "FONT: preporuča se upotreba fonta koji podržava znakove hrvatske latinice (npr. Arial, Calibri, Times New Roman)",
+      "status": "draft",
+      "scored": false,
+      "note": "Ostaje draft: izvor nabraja primjere (\"npr. Arial, Calibri, Times New Roman\"), ne zatvoren skup fontova."
+    },
+    {
+      "ruleId": "logri-seminarski--font-size",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "font-size",
+      "value": [
+        12
+      ],
+      "category": "format",
+      "label": "Velicina slova",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "logri-smjernice-radovi",
+      "sourcePage": "PDF str. 2",
+      "quote": "VELIČINA FONTA: 12",
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "bc87c88089a2b3c0a1f687ef9f6c56e9685a3c1225a82f44d29c730547f099a0",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2).",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
+    },
+    {
+      "ruleId": "logri-seminarski--line-spacing",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "line-spacing",
+      "value": 1.5,
+      "category": "format",
+      "label": "Prored",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "logri-smjernice-radovi",
+      "sourcePage": "PDF str. 2",
+      "quote": "PRORED: 1,5 pt",
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "bc87c88089a2b3c0a1f687ef9f6c56e9685a3c1225a82f44d29c730547f099a0",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2).",
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer"
+    },
+    {
+      "ruleId": "logri-seminarski--margins",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "margins",
+      "value": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "category": "format",
+      "label": "Margine",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "logri-smjernice-radovi",
+      "sourcePage": "PDF str. 2",
+      "quote": "MARGINE: Normalne (2.5 cm vrh, 2.5 cm dno, 2.5 cm lijevo i 2.5 cm desno)",
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "bc87c88089a2b3c0a1f687ef9f6c56e9685a3c1225a82f44d29c730547f099a0",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2).",
+      "autoFixable": true,
+      "fixerId": "margins-fixer"
+    },
+    {
+      "ruleId": "logri-seminarski--justify",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "justify",
+      "value": true,
+      "category": "format",
+      "label": "Obostrano poravnanje",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "logri-smjernice-radovi",
+      "sourcePage": "PDF str. 2",
+      "quote": "PORAVNANJE TEKSTA: obostrano",
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "bc87c88089a2b3c0a1f687ef9f6c56e9685a3c1225a82f44d29c730547f099a0",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2).",
+      "autoFixable": true,
+      "fixerId": "alignment-fixer"
+    },
+    {
+      "ruleId": "logri-seminarski--page-numbers",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "page-numbers",
+      "value": true,
+      "category": "format",
+      "label": "Numeriranje stranica (dolje desno)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "logri-smjernice-radovi",
+      "sourcePage": "PDF str. 2",
+      "quote": "NUMERIRANJE: dolje desno (naslovna stranica se ne numerira)",
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "bc87c88089a2b3c0a1f687ef9f6c56e9685a3c1225a82f44d29c730547f099a0",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+    },
+    {
+      "ruleId": "logri-seminarski--required-sections",
+      "modality": "obligation",
+      "scope": "whole",
+      "modalitySource": "human",
+      "checkId": "required-sections",
+      "value": [
+        {
+          "key": "intro",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "razrada",
+          "label": "Razrada teme",
+          "terms": [
+            "Razrada teme",
+            "Razrada"
+          ]
+        },
+        {
+          "key": "conclusion",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak",
+            "Zaključci"
+          ]
+        },
+        {
+          "key": "refs",
+          "label": "Literatura",
+          "terms": [
+            "Literatura"
+          ]
+        }
+      ],
+      "category": "structure",
+      "label": "Dijelovi seminarskog rada (u pravilu)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "logri-smjernice-radovi",
+      "sourcePage": "PDF str. 2",
+      "quote": "studentski seminarski radovi u pravilu se sastoje od: Uvoda, Razrade teme (nekoliko potpoglavlja), Zaključka i Literature",
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "bc87c88089a2b3c0a1f687ef9f6c56e9685a3c1225a82f44d29c730547f099a0",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6)."
+    },
+    {
+      "ruleId": "logri-seminarski--citation-style",
+      "modality": "obligation",
+      "scope": "whole",
+      "modalitySource": "human",
+      "checkId": "citation-style",
+      "value": "apa7",
+      "category": "citation",
+      "label": "Stil citiranja (APA, preporuka)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "logri-smjernice-radovi",
+      "sourcePage": "PDF str. 3",
+      "quote": "Prilikom navođenja literature preporuča se koristiti APA standard/stil za citiranje, parafraziranje i popisivanje literature i izvora",
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "bc87c88089a2b3c0a1f687ef9f6c56e9685a3c1225a82f44d29c730547f099a0",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6)."
+    }
+  ],
+  "generatedAt": "2026-12-09",
+  "source": "Smjernice za pisanje i oblikovanje studentskih radova (Fakultet za logopediju Rijeka)",
+  "note": "Nacrt. Izvor je vec snimljen (logri-smjernice-radovi, Smjernice za izradu pisanih studentskih radova, studeni 2020.). Naslovnica izvora glasi \"Preddiplomski studij Logopedija\", a seminarski rad se izricito spominje samo u dijelovima rada (\"u pravilu\"); oblikovanje je dano opcenito za pisane studentske radove. Catalog ima samo diplomski program pa je preddiplomski dodan kao catalogPrograms. Provjeriti vrijedi li ista smjernica i za diplomski studij (postojeci logri-diplomski je koristi bez te napomene). Bez sourcePage."
+}

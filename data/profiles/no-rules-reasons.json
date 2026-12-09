@@ -112,6 +112,50 @@
       "evidence": "Stranica dokumentacije Pravnog fakulteta u Splitu nosi samo proceduralne akte (Pravilnik o pohrani i objavi ocjenskih radova, Izjava o pohrani, Obrazac prijave teme). Nijedan dokument ne propisuje oblikovanje teksta. Potragu je proveo agent po uputi vlasnika; odluku o prestanku bodovanja donio je vlasnik.",
       "harmIfScored": "Vrijednosti koje su se bodovale nisu bile pravilo fakulteta nego OPCI BASELINE: font [Times New Roman, Arial, Calibri], velicina [12, 11], prored 1,5, margine 2,5 cm sa svih strana - isti skup na svih dvanaest profila. Rad koji slijedi neku drugu, jednako valjanu praksu svoga odsjeka gubio je bodove na standardu koji mu nitko nije propisao, a sucelje je to prikazivalo kao provjeru njegova fakulteta.",
       "note": "Reverzibilno: cim se nadje objavljen izvor, tvrdnje se upisu i bodovanje se vraca. Ovo NIJE tvrdnja da fakultet nema pravila, nego da ih za tu vrstu rada nije javno objavio."
+    },
+    "adu-gluma-diplomski": {
+      "state": "no-technical-rules",
+      "decidedBy": "Daniel Risavi",
+      "decidedAt": "2026-12-09",
+      "evidence": "Izvor adu-pravilnik-gluma-2025 (Pravilnik o studiranju Odsjeka glume, Drive URL u registru), cl. 68(2): pisani diplomski rad je samostalan rad s usmenom obranom i citiranjem po uzoru na znanstvene radove, bez propisanog opsega, fonta, margina, proreda ni strukture.",
+      "note": "Odluka vlasnika 2026-12-09. Dokaz je nepostojanje formatnih odredbi u pravilniku odsjeka."
+    },
+    "adu-ftv-rezija-diplomski": {
+      "state": "no-technical-rules",
+      "decidedBy": "Daniel Risavi",
+      "decidedAt": "2026-12-09",
+      "evidence": "Izvor adu-pravilnik-ftv-rezija-2026 (Pravilnik Filmske i televizijske rezije, AV 24.4.2026.), cl. 16: diplomski studij zavrsava umjetnickim filmskim projektom i pisanim diplomskim radom, bez propisanog oblika ili opsega pisanog rada.",
+      "note": "Odluka vlasnika 2026-12-09. Izvor je skeniran PDF bez tekstnog sloja i bez ocrTranscripta; zakljucak o odsutnosti pravila temelji se na citanju skena."
+    },
+    "adu-opci-diplomski": {
+      "state": "no-technical-rules",
+      "decidedBy": "Daniel Risavi",
+      "decidedAt": "2026-12-09",
+      "evidence": "Izvor adu-pravilnik-studiranje-2024 (Pravilnik o studiranju na prijediplomskim i diplomskim studijima ADU, AV 7.11.2024.), cl. 67 i 68: sadrzaj i program diplomskog ispita odreduje pravilnik o ispitima svakog studijskog programa; krovni pravilnik nema opcih pravila oblikovanja pisanog rada.",
+      "note": "Odluka vlasnika 2026-12-09. Odsjeci s vlastitim pravilima (snimanje, produkcija, montaza, dramaturgija) imaju svoje profile."
+    },
+    "alu-nastavnicki-diplomski": {
+      "state": "no-technical-rules",
+      "decidedBy": "Daniel Risavi",
+      "decidedAt": "2026-12-09",
+      "evidence": "Izvor alu-pravilnik-diplomski-2014 (Pravilnik o diplomskom radu i diplomskom ispitu ALU, 2014.), Nastavnicki odsjek, cl. 61 do 67: diplomski rad cine likovni rad s pisanom radnjom i rad iz Metodike nastave; clanci opisuju sastav, mentore, povjerenstvo, prijavu i predaju, ali ne propisuju opseg, font, prored, margine ni strukturu pisane radnje.",
+      "note": "Odluka vlasnika 2026-12-09."
+    },
+    "ebus-zavrsni": {
+      "state": "source-not-found",
+      "decidedBy": "Daniel Risavi",
+      "decidedAt": "2026-12-09",
+      "evidence": "Pravilnik o izradi i obrani zavrsnog rada i diplomskog specijalistickog rada (Upravno vijece, 4.10.2017., najnoviji; cl. 23 stavlja van snage Pravilnik od 22.02.2016.) ne propisuje oblikovanje: cl. 2, 8 i 13 upucuju na Upute za izradu zavrsnih radova koje su objavljene samo na platformi Zstudent (nejavno). Sken (9 str.) procitan vizualno, sve stranice. Ostali javni pravilnici ebus.hr (2020. do 2022.) ne sadrze font, velicinu, prored, margine ni opseg. Studentski radovi nisu izvor.",
+      "harmIfScored": "Bez javnog izvora svaka bi vrijednost bila opci baseline, ne pravilo ustanove.",
+      "note": "Reverzibilno: cim Upute budu javno dostupne, upisu se tvrdnje i bodovanje se vraca. Nije tvrdnja da ustanova nema pravila, nego da ih nije javno objavila. Stanje source-not-found potvrdio vlasnik 2026-12-09 (odluka 21)."
+    },
+    "ebus-diplomski": {
+      "state": "source-not-found",
+      "decidedBy": "Daniel Risavi",
+      "decidedAt": "2026-12-09",
+      "evidence": "Pravilnik o izradi i obrani zavrsnog rada i diplomskog specijalistickog rada (Upravno vijece, 4.10.2017., najnoviji; cl. 23 stavlja van snage Pravilnik od 22.02.2016.) ne propisuje oblikovanje: cl. 2, 8 i 13 upucuju na Upute za izradu zavrsnih radova koje su objavljene samo na platformi Zstudent (nejavno). Sken (9 str.) procitan vizualno, sve stranice. Ostali javni pravilnici ebus.hr (2020. do 2022.) ne sadrze font, velicinu, prored, margine ni opseg. Studentski radovi nisu izvor.",
+      "harmIfScored": "Bez javnog izvora svaka bi vrijednost bila opci baseline, ne pravilo ustanove.",
+      "note": "Reverzibilno: cim Upute budu javno dostupne, upisu se tvrdnje i bodovanje se vraca. Nije tvrdnja da ustanova nema pravila, nego da ih nije javno objavila. Stanje source-not-found potvrdio vlasnik 2026-12-09 (odluka 21)."
     }
   }
 }

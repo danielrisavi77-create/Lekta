@@ -1,6 +1,7 @@
 import { anchorFingerprintForXml } from '../analysis/element-structure.ts';
 import { hasMergedCellsXml } from '../analysis/merged-cells.ts';
 import type { DocxXmlParts, FixerOutput } from './fixers.ts';
+import { insertChildInSchemaOrder, upsertChildInSchemaOrder } from './ooxml-child-order.ts';
 
 export interface TableFigureRescueTable {
   id: string;
@@ -165,23 +166,27 @@ function patchTable(xml: string, table: TableFigureRescueTable): string {
     const typography = table.typography || {};
     const before = Number.isFinite(typography.beforePt) ? Math.max(0, Math.min(14400, Math.round(typography.beforePt! * 20))) : 0;
     const after = Number.isFinite(typography.afterPt) ? Math.max(0, Math.min(14400, Math.round(typography.afterPt! * 20))) : 0;
-    result = result.replace(/<w:pPr\b([^>]*)>([\s\S]*?)<\/w:pPr>/gi, (_match, attrs, inner) => {
+    // Elementi idu na mjesto iz sheme (CT_PPr i CT_RPr su xsd:sequence): dopisivanje na kraj ili
+    // pocetak kontejnera daje `w:spacing` iza `w:jc` i `w:sz` ispred `w:b`, sto Word smije
+    // prijaviti kao ostecen dokument. Vidi `ooxml-child-order.ts`.
+    result = result.replace(/<w:pPr\b([^>]*)>([\s\S]*?)<\/w:pPr>/gi, (match) => {
       const spacing = `<w:spacing w:before="${before}" w:after="${after}"/>`;
-      return `<w:pPr${attrs}>${inner.match(/<w:spacing\b[^>]*\/>/i) ? inner.replace(/<w:spacing\b[^>]*\/>/i, spacing) : inner + spacing}</w:pPr>`;
+      return upsertChildInSchemaOrder(match, 'pPr', spacing, 'spacing') ?? match;
     });
     result = result.replace(/<w:p\b[^>]*>(?!\s*<w:pPr\b)/gi, (tag) => `${tag}<w:pPr><w:spacing w:before="${before}" w:after="${after}"/></w:pPr>`);
     if (typography.font || Number.isFinite(typography.sizePt)) {
-      result = result.replace(/<w:rPr\b([^>]*)>([\s\S]*?)<\/w:rPr>/gi, (_match, attrs, inner) => {
-        let next = inner;
+      result = result.replace(/<w:rPr\b([^>]*)>([\s\S]*?)<\/w:rPr>/gi, (match) => {
+        let next = match;
         if (typography.font) {
           const fontXml = `<w:rFonts w:ascii="${escapeXml(typography.font)}" w:hAnsi="${escapeXml(typography.font)}" w:cs="${escapeXml(typography.font)}"/>`;
-          next = next.match(/<w:rFonts\b[^>]*\/>/i) ? next.replace(/<w:rFonts\b[^>]*\/>/i, fontXml) : fontXml + next;
+          next = upsertChildInSchemaOrder(next, 'rPr', fontXml, 'rFonts') ?? next;
         }
         if (Number.isFinite(typography.sizePt)) {
-          const sizeXml = `<w:sz w:val="${Math.max(2, Math.min(144, Math.round(typography.sizePt! * 2)))}"/><w:szCs w:val="${Math.max(2, Math.min(144, Math.round(typography.sizePt! * 2)))}"/>`;
-          next = next.match(/<w:sz\b[^>]*\/>/i) ? next.replace(/<w:sz\b[^>]*\/>/i, sizeXml) : sizeXml + next;
+          const halfPoints = Math.max(2, Math.min(144, Math.round(typography.sizePt! * 2)));
+          next = upsertChildInSchemaOrder(next, 'rPr', `<w:sz w:val="${halfPoints}"/>`, 'sz') ?? next;
+          next = upsertChildInSchemaOrder(next, 'rPr', `<w:szCs w:val="${halfPoints}"/>`, 'szCs') ?? next;
         }
-        return `<w:rPr${attrs}>${next}</w:rPr>`;
+        return next;
       });
       result = result.replace(/<w:r\b[^>]*>(?!\s*<w:rPr\b)/gi, (tag) => {
         const font = typography.font ? `<w:rFonts w:ascii="${escapeXml(typography.font)}" w:hAnsi="${escapeXml(typography.font)}" w:cs="${escapeXml(typography.font)}"/>` : '';
@@ -198,16 +203,16 @@ function patchSourceParagraph(xml: string): string {
   const pPr = result.match(/<w:pPr\b[^>]*>[\s\S]*?<\/w:pPr>/i)?.[0];
   if (!pPr) return result;
   const spacing = '<w:spacing w:before="0" w:after="0"/>';
-  result = result.replace(pPr, pPr.match(/<w:spacing\b[^>]*\/>/i) ? pPr.replace(/<w:spacing\b[^>]*\/>/i, spacing) : pPr.replace('</w:pPr>', spacing + '</w:pPr>'));
-  return result;
+  const patched = upsertChildInSchemaOrder(pPr, 'pPr', spacing, 'spacing') ?? pPr;
+  return result.replace(pPr, () => patched);
 }
 
 function patchParagraph(xml: string, align: 'left' | 'center' | 'right' = 'center', keepNext = false): string {
   let result = xml;
   const pPr = result.match(/<w:pPr\b[^>]*>[\s\S]*?<\/w:pPr>/i)?.[0] || `<w:pPr ${W_NS}></w:pPr>`;
-  let next = pPr.replace(/<w:jc\b[^>]*\/>/i, `<w:jc w:val="${align}"/>`);
-  if (!/<w:jc\b/i.test(next)) next = next.replace('</w:pPr>', `<w:jc w:val="${align}"/></w:pPr>`);
-  if (keepNext && !/<w:keepNext\b/i.test(next)) next = next.replace('</w:pPr>', '<w:keepNext/></w:pPr>');
+  // Mjesta iz sheme (CT_PPr): `w:keepNext` je drugi, `w:jc` ide iza `w:spacing` i `w:ind`.
+  let next = upsertChildInSchemaOrder(pPr, 'pPr', `<w:jc w:val="${align}"/>`, 'jc') ?? pPr;
+  if (keepNext && !/<w:keepNext\b/i.test(next)) next = insertChildInSchemaOrder(next, 'pPr', '<w:keepNext/>', 'keepNext') ?? next;
   return result.includes('<w:pPr') ? result.replace(pPr, next) : result.replace(/(<w:p\b[^>]*>)/i, `$1${next}`);
 }
 

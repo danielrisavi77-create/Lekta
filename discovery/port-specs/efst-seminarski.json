@@ -1,0 +1,66 @@
+{
+  "faculty": "efst-seminarski",
+  "institution": "unist",
+  "unit": {
+    "id": "efst"
+  },
+  "catalogPrograms": [
+    "Studiji EFST (seminarski rad)"
+  ],
+  "sources": [],
+  "profiles": [
+    {
+      "id": "efst-seminarski",
+      "unitId": "efst",
+      "programs": [
+        "Studiji EFST (seminarski rad)"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "EFST, seminarski rad",
+      "verifiedAt": "2026-12-09",
+      "documentDate": null,
+      "rules": {
+        "font": [
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "justify": true,
+        "margins": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 2.5
+        },
+        "pageMin": 10,
+        "pageMax": 20
+      },
+      "facts": [],
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 6 od 6 pravila. Isti sluzbeni dokument kao efst-zavrsni (vec u registru, hash jednak zivoj verziji na dan 2026-12-09); uputa se izrijekom odnosi i na 'Seminarski rad', a opseg 10-20 str. propisuje posebno za tu vrstu. Opseg sa znakom ',' na kraju citata jer je stavka popisa. Citiranje: stil bira student s mentorom (advisory), nije u nacrtu. Naslovnica i sazetak nisu obvezni elementi ovog profila.",
+      "sources": [
+        {
+          "title": "Uputa za izradu studentskih radova (EFST, 2013)",
+          "url": "http://www.efst.unist.hr/portals/0/upute_za_izradu_studentskih_radova.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Uputa za izradu studentskih radova (EFST, 2013)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Vrsta slova",
+        "Velicina slova",
+        "Prored",
+        "Obostrano poravnanje",
+        "Margine",
+        "Opseg (10-20 str.)"
+      ],
+      "advisoryScope": []
+    }
+  ]
+}
