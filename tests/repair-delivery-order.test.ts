@@ -18,6 +18,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { detectPassRegressions, dropStaleFieldRegressions } from '../src/analysis/repair-regression';
 import type { Check } from '../src/scoring/checks';
+import { SERVER_DELIVERY_PENDING_HTML } from '../src/ui/server-repair-delivery';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const PANEL = readFileSync(join(root, 'src/ui/repair-panel.ts'), 'utf8');
@@ -63,16 +64,16 @@ describe('serverski put: isporuka tek nakon provjere regresija', () => {
   // REDOSLIJED u toku panela, jer je vezan uz DOM, mrezu i ponovnu analizu.
   it('gumb za preuzimanje popravljenog nastaje tek NAKON detectPassRegressions', () => {
     const regressionAt = APP.search(/detectPassRegressions\(r\.checks,res\.checks\)/);
-    const deliveryAt = APP.search(/deliveryBox\.innerHTML=serverRepairDeliveryHtml\(verdict\)/);
+    const deliveryAt = APP.search(/renderServerRepairDelivery\(summary,verdict,/);
     expect(regressionAt, 'provjera regresija mora postojati u serverskom toku').toBeGreaterThan(-1);
     expect(deliveryAt, 'isporuka mora postojati u serverskom toku').toBeGreaterThan(-1);
     expect(deliveryAt).toBeGreaterThan(regressionAt);
   });
 
-  it('prvi sazetak ne nosi gumb za preuzimanje', () => {
-    const dl = APP.match(/const dl=`([^`]*)`;/)?.[1] ?? null;
-    expect(dl).not.toBeNull();
-    expect(dl).not.toContain('data-repair-download');
+  it('prvi sazetak ne nosi gumb za preuzimanje, nego mjesto koje isporuka kasnije popuni', () => {
+    expect(APP).toMatch(/Popravljeno na serveru[^\n]*\$\{SERVER_DELIVERY_PENDING_HTML\}/);
+    expect(SERVER_DELIVERY_PENDING_HTML).toContain('data-repair-delivery');
+    expect(SERVER_DELIVERY_PENDING_HTML).not.toContain('data-repair-download');
   });
 
   it('pad ponovne analize ne tvrdi da je dokument preuzet', () => {

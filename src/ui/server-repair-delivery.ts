@@ -77,3 +77,30 @@ export function serverRepairDeliveryHtml(verdict: ServerDeliveryVerdict): string
   }
   return '<p><button type="button" class="btn btn-primary" data-repair-download>Preuzmi popravljeni dokument</button></p>';
 }
+
+/** Mjesto isporuke u prvom sazetku: gumb se pojavljuje tek nakon provjere (renderServerRepairDelivery). */
+export const SERVER_DELIVERY_PENDING_HTML = '<div data-repair-delivery><p class="muted">Preuzimanje će biti ponuđeno čim provjera popravljenog dokumenta završi.</p></div>';
+
+/** ruleId -> citljiva oznaka stavke (RE-31); sirovi slug kad stavke nema. */
+export function labelLookup(items: readonly { ruleId?: string; label?: string }[]): (ruleId: string) => string {
+  return (ruleId) => items.find((i) => i.ruleId === ruleId)?.label || ruleId;
+}
+
+/**
+ * Isporuka NAKON provjere: upise gumbe prema presudi u mjesto iz SERVER_DELIVERY_PENDING_HTML i
+ * ozici ih. Gumbi za izvornik (i oni iz bloka regresije) zicu se ovdje, nakon zadnjeg innerHTML
+ * pisanja, inace bi se handler izgubio.
+ */
+export function renderServerRepairDelivery(
+  summary: HTMLElement,
+  verdict: ServerDeliveryVerdict,
+  download: { fixed: () => void; original: () => void },
+): void {
+  const box = summary.querySelector<HTMLElement>('[data-repair-delivery]');
+  if (box) {
+    box.innerHTML = serverRepairDeliveryHtml(verdict);
+    const fixed = box.querySelector<HTMLButtonElement>('[data-repair-download]');
+    if (fixed) fixed.onclick = download.fixed;
+  }
+  for (const btn of Array.from(summary.querySelectorAll<HTMLButtonElement>('[data-repair-original]'))) btn.onclick = download.original;
+}

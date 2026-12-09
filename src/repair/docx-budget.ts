@@ -186,7 +186,7 @@ export const REPAIR_MAX_PARAM_ARRAY_LENGTH = 2000;
  * vuka-lovstvo 159 KB, vuka-sigurnost 63 KB, pravst 19,7 KB (link-doi), rgnf 17,5 KB. Ravna granica
  * od 16 KB zato je odbijala placeni popravak svakog duljeg rada, cijelog, s 400.
  */
-export const REPAIR_OPERATION_LIST_FIXERS: ReadonlySet<string> = new Set(['croatian-typography-fixer', 'link-doi-fixer']);
+const REPAIR_OPERATION_LIST_FIXERS: ReadonlySet<string> = new Set(['croatian-typography-fixer', 'link-doi-fixer']);
 
 /**
  * Bajtna granica `params` za fixere iz `REPAIR_OPERATION_LIST_FIXERS`.
@@ -201,7 +201,7 @@ export const REPAIR_OPERATION_LIST_FIXERS: ReadonlySet<string> = new Set(['croat
  * granici broja operacija pri realnoj velicini operacije (2000 x oko 250 B = oko 500 KB).
  * Svi ostali fixeri zadrzavaju 16 KB.
  */
-export const REPAIR_MAX_OPERATION_PARAMS_BYTES = 768 * 1024;
+const REPAIR_MAX_OPERATION_PARAMS_BYTES = 768 * 1024;
 
 /**
  * Granica cijelog `meta` dijela zahtjeva za popravak (JSON bez teksta rada, osim operacija iznad i
@@ -212,7 +212,7 @@ export const REPAIR_MAX_OPERATION_PARAMS_BYTES = 768 * 1024;
 export const REPAIR_META_MAX_BYTES = 1024 * 1024;
 
 /** Bajtna granica `params` za zadani fixer. */
-export function paramsByteLimitFor(fixerId: string | null | undefined): number {
+function paramsByteLimitFor(fixerId: string | null | undefined): number {
   return fixerId && REPAIR_OPERATION_LIST_FIXERS.has(fixerId) ? REPAIR_MAX_OPERATION_PARAMS_BYTES : REPAIR_MAX_PARAMS_BYTES;
 }
 

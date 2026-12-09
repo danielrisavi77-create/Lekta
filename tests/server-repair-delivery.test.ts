@@ -5,7 +5,7 @@
  * tests/repair-delivery-order.test.ts; ovdje se izvrsava sto sucelje u kojem stanju nudi.
  */
 import { describe, expect, it } from 'vitest';
-import { serverRepairDeliveryHtml, serverRepairReportHtml } from '../src/ui/server-repair-delivery';
+import { SERVER_DELIVERY_PENDING_HTML, renderServerRepairDelivery, serverRepairDeliveryHtml, serverRepairReportHtml } from '../src/ui/server-repair-delivery';
 
 const esc = (v: string) => v.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
@@ -74,5 +74,35 @@ describe('serverRepairReportHtml (T69)', () => {
   it('preskoceno bez razloga ide u "nije primijenjeno"', () => {
     const el = render(serverRepairReportHtml({ changelog: [], skipped: ['margins'] }, labelOf, esc));
     expect(el.textContent).toBe('Nije primijenjeno: Margine.');
+  });
+});
+
+describe('renderServerRepairDelivery', () => {
+  function summaryWith(extra: string): HTMLElement {
+    const el = document.createElement('div');
+    el.innerHTML = `<strong>Popravljeno</strong>${SERVER_DELIVERY_PENDING_HTML}${extra}`;
+    return el;
+  }
+
+  it('prije isporuke u sazetku nema gumba za preuzimanje', () => {
+    expect(summaryWith('').querySelector('[data-repair-download]')).toBeNull();
+  });
+
+  it('uz regresiju zice sporedni popravljeni i izvornik iz bloka regresije', () => {
+    const el = summaryWith('<div><button data-repair-original>Preuzmi izvorni dokument</button></div>');
+    const calls: string[] = [];
+    renderServerRepairDelivery(el, { kind: 'verified', regressions: 1 }, { fixed: () => calls.push('fixed'), original: () => calls.push('original') });
+    el.querySelector<HTMLButtonElement>('[data-repair-download]')!.click();
+    el.querySelector<HTMLButtonElement>('[data-repair-original]')!.click();
+    expect(calls).toEqual(['fixed', 'original']);
+    expect(el.textContent).not.toContain('Preuzimanje će biti ponuđeno');
+  });
+
+  it('pad provjere: oba gumba su ozicena', () => {
+    const el = summaryWith('');
+    const calls: string[] = [];
+    renderServerRepairDelivery(el, { kind: 'unverified' }, { fixed: () => calls.push('fixed'), original: () => calls.push('original') });
+    for (const b of Array.from(el.querySelectorAll<HTMLButtonElement>('button'))) b.click();
+    expect(calls).toEqual(['fixed', 'original']);
   });
 });
