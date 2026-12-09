@@ -1,0 +1,223 @@
+{
+  "profileId": "efos-seminarski",
+  "generatedAt": "2026-12-09",
+  "entries": [
+    {
+      "ruleId": "efos-seminarski--paper-size",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "paper-size",
+      "value": "A4",
+      "category": "format",
+      "label": "Format papira",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "efos-upute-studentski-2023",
+      "sourcePage": "Opće upute za oblikovanje rada",
+      "quote": "veličina je stranice A4 (210x297 mm), a rubnice trebaju biti sljedeće veličine: lijeva 25 mm, desna 25 mm, gornja i donja po 25 mm",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "efos-seminarski--margins",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "margins",
+      "value": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "category": "format",
+      "label": "Margine (25 mm sa svih strana)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "efos-upute-studentski-2023",
+      "sourcePage": "Opće upute za oblikovanje rada",
+      "quote": "veličina je stranice A4 (210x297 mm), a rubnice trebaju biti sljedeće veličine: lijeva 25 mm, desna 25 mm, gornja i donja po 25 mm",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "efos-seminarski--font",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "font",
+      "value": [
+        "Times New Roman"
+      ],
+      "category": "format",
+      "label": "Vrsta slova",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "efos-upute-studentski-2023",
+      "sourcePage": "Opće upute za oblikovanje rada",
+      "quote": "rad treba pisati fontom Times New Roman veličine 12 točaka uz prored 1,5",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "efos-seminarski--font-size",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "font-size",
+      "value": 12,
+      "category": "format",
+      "label": "Velicina slova",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "efos-upute-studentski-2023",
+      "sourcePage": "Opće upute za oblikovanje rada",
+      "quote": "rad treba pisati fontom Times New Roman veličine 12 točaka uz prored 1,5",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "efos-seminarski--line-spacing",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "line-spacing",
+      "value": 1.5,
+      "category": "format",
+      "label": "Prored",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "efos-upute-studentski-2023",
+      "sourcePage": "Opće upute za oblikovanje rada",
+      "quote": "rad treba pisati fontom Times New Roman veličine 12 točaka uz prored 1,5",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "efos-seminarski--page-numbers",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "page-numbers",
+      "value": true,
+      "category": "format",
+      "label": "Numeriranje stranica (osim naslovne)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "efos-upute-studentski-2023",
+      "sourcePage": "Opće upute za oblikovanje rada",
+      "quote": "stranice rada (osim naslovne stranice) potrebno je brojčano označiti (numerirati)",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "efos-seminarski--page-count",
+      "modality": "recommendation",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "page-count",
+      "value": {
+        "min": 10,
+        "max": 20
+      },
+      "category": "scope",
+      "label": "Opseg (preporuka 10-20 stranica, ili po dogovoru s mentorom)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "efos-upute-studentski-2023",
+      "sourcePage": "Seminarski rad",
+      "quote": "Obujam rada nije strogo definiran. Preporučuje se obujam od 10 do 20 stranica (ili u dogovoru s mentorom).",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "efos-seminarski--required-sections",
+      "modality": "obligation",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "required-sections",
+      "value": [
+        {
+          "key": "sazetak",
+          "label": "Sažetak",
+          "terms": [
+            "Sažetak"
+          ]
+        },
+        {
+          "key": "sadrzaj",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj",
+            "Kazalo"
+          ]
+        },
+        {
+          "key": "uvod",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "Literatura",
+          "terms": [
+            "Literatura"
+          ]
+        }
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi seminarskog rada (opci dijelovi; istrazivacka poglavlja ovise o vrsti rada i nisu ukljucena)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "efos-upute-studentski-2023",
+      "sourcePage": "Seminarski rad",
+      "quote": "Dijelovi koje seminarski rad OBVEZNO treba sadržavati:",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "efos-seminarski--citation-style",
+      "modality": "recommendation",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "citation-style",
+      "value": "harvard",
+      "category": "citation",
+      "label": "Nacin citiranja (harvardski stil, preporuka)",
+      "machineCheckable": false,
+      "authority": "program-page",
+      "sourceId": "efos-upute-studentski-2023",
+      "sourcePage": "Uvodni dio uputa",
+      "quote": "preporučujemo za studentske radove na Ekonomskom fakultetu u Osijeku koristiti harvardski stil navođenja literature",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "efos-seminarski--footnote-size",
+      "modality": "recommendation",
+      "scope": "footnote",
+      "modalitySource": "agent-read",
+      "checkId": "footnote-size",
+      "value": 10,
+      "category": "format",
+      "label": "Velicina slova u biljeskama (uobicajeno 10 pt)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "efos-upute-studentski-2023",
+      "sourcePage": "Uporaba pozivne bilješke",
+      "quote": "Uobičajeno se veličina slova stavlja na Times New Roman 10 pt.",
+      "status": "draft",
+      "scored": false
+    }
+  ]
+}
