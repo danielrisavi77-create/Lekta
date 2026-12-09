@@ -3988,5 +3988,18 @@
     "validityClass": "volatile",
     "lastChecked": "2026-10-05",
     "note": "Snimka identitetskog dokaza Upisnika (workflow lekta-upisnik-identitet). Point-in-time; citat provjerava gard citata u snimci."
+  },
+  {
+    "id": "efzg-pravilnik-zavrsni-seminarski-2011",
+    "kind": "regulation",
+    "title": "Pravilnik o zavrsnim i seminarskim radovima na preddiplomskim sveucilisnim studijima Poslovna ekonomija i Ekonomija (Ekonomski fakultet u Zagrebu, 26.04.2011.)",
+    "url": "https://www.efzg.unizg.hr/UserDocsImages//pravni_okvir/Pravilnik%20o%20zavrsnim%20i%20seminarskim%20radovima.pdf?vel=327014",
+    "publisher": "Ekonomski fakultet Sveucilista u Zagrebu",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/efzg/efzg-pravilnik-zavrsni-seminarski-2011.pdf",
+    "snapshotHash": "87142ff678165e2b9e42dbc36b7dceed0025f91d0da242859e11d5397f2ae044",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "Pravilnik Fakultetskog vijeca (11. sjednica, 26.04.2011.), tekstualni PDF. Obuhvaca SAMO preddiplomske studije Poslovna ekonomija i Ekonomija; seminarski rad je cl. 23. do 30. (cl. 26. opseg i oblikovanje s 'u pravilu ... oko 15 stranica', cl. 30. st. 6. 'minimalno 7 izvora ... manje ako to mentor izricito predlozi'). Ne pokriva diplomski, specijalisticki ni doktorski rad. Fakultet na stranici Upute za pisanje navodi i 'procisceni tekst' iz ozujka 2012. (pravilnik_preddiplomski2012.pdf, skenirano, bez tekstnog sloja; cl. 26. na str. 8 vizualno istovjetan) pa vlasnik presuduje koji je tekst mjerodavan. Dohvaceno alatom WebFetch (curl do efzg.unizg.hr puca na proxyju); bajtovi su izvorni PDF."
   }
 ]
