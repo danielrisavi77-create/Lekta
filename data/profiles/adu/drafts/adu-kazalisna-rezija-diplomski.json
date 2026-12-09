@@ -22,7 +22,8 @@
       "modality": "directive",
       "note": "Odluka vlasnika 2026-12-09: vrijedi Pravilnik 2023 (AV 17.11.2023.), snimka 2025 je nepotpuna; bodovano po uvjetima odluke 6, potvrdio Daniel Risavi. Citat iz skeniranog izvora uz ocrTranscript (prijepis str. 10 usporedjen sa slikom). Kartica = 1500 znakova s prazninama (min. 37500, bez sadrzaja, popisa literature i priloga); kartice se zapisuju kao page-count po konvenciji adu-produkcija i ALU profila.",
       "lastVerified": "2026-12-09",
-      "confirmedVia": "human"
+      "confirmedVia": "human",
+      "modalitySource": "mechanical"
     },
     {
       "ruleId": "adu-kazalisna-rezija-diplomski--required-sections",

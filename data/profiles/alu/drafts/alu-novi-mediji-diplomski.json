@@ -23,7 +23,8 @@
       "modality": "obligation",
       "note": "Odluka vlasnika 2026-12-09: boduje se mjera u karticama (10 do 17, cl. 77); mjere u znakovima (18000 do 30000) i rijecima (do 7000) se ne boduju. Kartica nije definirana u izvoru. Potvrdio Daniel Risavi.",
       "lastVerified": "2026-12-09",
-      "confirmedVia": "human"
+      "confirmedVia": "human",
+      "modalitySource": "human"
     },
     {
       "ruleId": "alu-novi-mediji-diplomski--word-count",

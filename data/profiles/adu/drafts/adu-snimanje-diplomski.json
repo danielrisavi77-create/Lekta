@@ -22,7 +22,8 @@
       "modality": "obligation",
       "note": "Kartica = 1800 znakova (54000 znakova s razmacima). Izvor iskljucuje naslovne stranice, bilješke, popis literature, ilustracije i priloge, pa broj stranica dokumenta nije isto sto i broj kartica glavnog teksta; strojna provjera trazi brojanje znakova glavnog teksta. Projektna konvencija (adu-produkcija) kartice zapisuje kao page-count. Modalitet \"mora ... najmanje\": obveza. Odluka vlasnika 2026-12-09: bodovati nacrte vala 1 po uvjetima odluke 6 (doslovan citat, potvrdjen lokator, hash snimke); potvrdio Daniel Risavi. Kartice se zapisuju kao page-count po konvenciji adu-produkcija i ALU profila.",
       "lastVerified": "2026-12-09",
-      "confirmedVia": "human"
+      "confirmedVia": "human",
+      "modalitySource": "human"
     },
     {
       "ruleId": "adu-snimanje-diplomski--paper-size",
@@ -44,7 +45,8 @@
       "recommendedFixerId": "paper-size-fixer",
       "note": "Izvor kaze \"otisnut na papiru A4 formata\". Isti citat nosi font-size, footnote-size, line-spacing i footnote-spacing. Odluka vlasnika 2026-12-09: bodovati nacrte vala 1 po uvjetima odluke 6 (doslovan citat, potvrdjen lokator, hash snimke); potvrdio Daniel Risavi.",
       "lastVerified": "2026-12-09",
-      "confirmedVia": "human"
+      "confirmedVia": "human",
+      "modalitySource": "mechanical"
     },
     {
       "ruleId": "adu-snimanje-diplomski--font-size",
@@ -68,7 +70,8 @@
       "recommendedFixerId": "font-fixer",
       "note": "12 tocaka za glavni tekst. Odluka vlasnika 2026-12-09: bodovati nacrte vala 1 po uvjetima odluke 6 (doslovan citat, potvrdjen lokator, hash snimke); potvrdio Daniel Risavi.",
       "lastVerified": "2026-12-09",
-      "confirmedVia": "human"
+      "confirmedVia": "human",
+      "modalitySource": "mechanical"
     },
     {
       "ruleId": "adu-snimanje-diplomski--footnote-size",
@@ -92,7 +95,8 @@
       "recommendedFixerId": "font-fixer",
       "note": "10 tocaka za bilješke. Odluka vlasnika 2026-12-09: bodovati nacrte vala 1 po uvjetima odluke 6 (doslovan citat, potvrdjen lokator, hash snimke); potvrdio Daniel Risavi.",
       "lastVerified": "2026-12-09",
-      "confirmedVia": "human"
+      "confirmedVia": "human",
+      "modalitySource": "mechanical"
     },
     {
       "ruleId": "adu-snimanje-diplomski--line-spacing",
@@ -114,7 +118,8 @@
       "recommendedFixerId": "line-spacing-fixer",
       "note": "Prored 1,5 u glavnom dijelu teksta. Odluka vlasnika 2026-12-09: bodovati nacrte vala 1 po uvjetima odluke 6 (doslovan citat, potvrdjen lokator, hash snimke); potvrdio Daniel Risavi.",
       "lastVerified": "2026-12-09",
-      "confirmedVia": "human"
+      "confirmedVia": "human",
+      "modalitySource": "mechanical"
     },
     {
       "ruleId": "adu-snimanje-diplomski--footnote-spacing",
@@ -136,7 +141,8 @@
       "recommendedFixerId": "line-spacing-fixer",
       "note": "Jednostruki prored (1) u bilješkama. Odluka vlasnika 2026-12-09: bodovati nacrte vala 1 po uvjetima odluke 6 (doslovan citat, potvrdjen lokator, hash snimke); potvrdio Daniel Risavi.",
       "lastVerified": "2026-12-09",
-      "confirmedVia": "human"
+      "confirmedVia": "human",
+      "modalitySource": "mechanical"
     },
     {
       "ruleId": "adu-snimanje-diplomski--margins",
@@ -163,7 +169,8 @@
       "recommendedFixerId": "margins-fixer",
       "note": "Gornja, donja i desna 2 cm, lijeva 3 cm. Odluka vlasnika 2026-12-09: bodovati nacrte vala 1 po uvjetima odluke 6 (doslovan citat, potvrdjen lokator, hash snimke); potvrdio Daniel Risavi.",
       "lastVerified": "2026-12-09",
-      "confirmedVia": "human"
+      "confirmedVia": "human",
+      "modalitySource": "mechanical"
     },
     {
       "ruleId": "adu-snimanje-diplomski--page-numbers",
@@ -184,7 +191,8 @@
       "modality": "obligation",
       "note": "Pun citat: \"Stranice je obavezno numerirati arapskim brojevima, preporučeno na sredini stranice gore, u istom tipu i veličini slova.\" Obveza je numeriranje; polozaj je samo preporuka i ne zapisuje se. Odluka vlasnika 2026-12-09: bodovati nacrte vala 1 po uvjetima odluke 6 (doslovan citat, potvrdjen lokator, hash snimke); potvrdio Daniel Risavi.",
       "lastVerified": "2026-12-09",
-      "confirmedVia": "human"
+      "confirmedVia": "human",
+      "modalitySource": "human"
     },
     {
       "ruleId": "adu-snimanje-diplomski--page-number-title-suppression",
@@ -205,7 +213,8 @@
       "modality": "directive",
       "note": "Izvor: numeracija se ne stavlja na naslovnu, unutarnju naslovnu stranicu ni stranicu sa sadrzajem. Strojna provjera pokriva naslovnicu; sadrzaj provjeriti pri pregledu. Odluka vlasnika 2026-12-09: bodovati nacrte vala 1 po uvjetima odluke 6 (doslovan citat, potvrdjen lokator, hash snimke); potvrdio Daniel Risavi.",
       "lastVerified": "2026-12-09",
-      "confirmedVia": "human"
+      "confirmedVia": "human",
+      "modalitySource": "mechanical"
     },
     {
       "ruleId": "adu-snimanje-diplomski--font",
@@ -272,7 +281,8 @@
       "modality": "directive",
       "note": "Cl. 4: \"Pisani dio diplomskog rada treba sadržavati:\" i nabraja sadrzaj, uvod, glavni dio, zakljucak, popis literature, sazetak (hr i en), priloge ukoliko ih ima. Odluka vlasnika 2026-12-09: bodovati nacrte vala 1 po uvjetima odluke 6 (doslovan citat, potvrdjen lokator, hash snimke); potvrdio Daniel Risavi.",
       "lastVerified": "2026-12-09",
-      "confirmedVia": "human"
+      "confirmedVia": "human",
+      "modalitySource": "mechanical"
     },
     {
       "ruleId": "adu-snimanje-diplomski--required-sections",
