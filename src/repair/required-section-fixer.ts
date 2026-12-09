@@ -8,6 +8,7 @@ import {
   markTocFieldsDirty,
 } from './xml-patch.ts';
 import type { DocxXmlParts, FixerOutput } from './fixers.ts';
+import { insertChildInSchemaOrder } from './ooxml-child-order.ts';
 
 export interface RequiredSectionFixParams {
   version: 1;
@@ -45,7 +46,16 @@ function commentRange(text: string, id: number, styleId?: string, keepNext = fal
 }
 function withNumbering(xml: string, level: number, numId: number | null): string {
   if (!numId) return xml;
-  return xml.replace('<w:pPr>', `<w:pPr><w:numPr><w:ilvl w:val="${level - 1}"/><w:numId w:val="${numId}"/></w:numPr>`);
+  // CT_PPr je xsd:sequence: `w:numPr` ide iza `w:pStyle` i `w:keepNext`, ne na pocetak `w:pPr`
+  // (inace `checkSchemaChildOrder` odbije cijeli popravak). `w:pPr` ovdje gradi `paragraph` ili
+  // `commentRange`, pa nema ugnijezdenog `w:pPr`.
+  const start = xml.indexOf('<w:pPr>');
+  const end = start < 0 ? -1 : xml.indexOf('</w:pPr>', start);
+  if (end < 0) return xml;
+  const pPr = xml.slice(start, end + '</w:pPr>'.length);
+  const numPr = `<w:numPr><w:ilvl w:val="${level - 1}"/><w:numId w:val="${numId}"/></w:numPr>`;
+  const patched = insertChildInSchemaOrder(pPr, 'pPr', numPr, 'numPr');
+  return patched === null ? xml : xml.slice(0, start) + patched + xml.slice(start + pPr.length);
 }
 function maxCommentId(xml: string): number {
   const ids = [...xml.matchAll(/w:id="(-?\d+)"/g)].map((m) => Number(m[1])).filter((x) => x >= 0);
