@@ -56,7 +56,7 @@ export function looksLikeAuthorFirstEntry(text: string): boolean {
   return AUTHOR_FIRST_ENTRY.test(text) && YEAR.test(text);
 }
 
-export interface GuardParagraph {
+interface GuardParagraph {
   index: number;
   text: string;
   headingLevel?: number | null;
@@ -69,7 +69,7 @@ export interface GuardParagraph {
  * zavrsava na sljedecem odlomku s Word Heading stilom ili na naslovu zavrsnih dijelova (prilozi,
  * popisi, sazetak). Sam naslov literature nije u skupu: on smije biti naslov.
  */
-export function bibliographySectionIndices(paragraphs: readonly GuardParagraph[]): Set<number> {
+function bibliographySectionIndices(paragraphs: readonly GuardParagraph[]): Set<number> {
   const inside = new Set<number>();
   let open = false;
   for (const paragraph of [...paragraphs].sort((a, b) => a.index - b.index)) {
@@ -95,7 +95,7 @@ const PAGE_TAIL = /^(.*\p{L}.*?)\s+\d{1,4}\s*$/u;
  * Naslov koji sam zavrsava brojem ("Agenda 2030") izvan sadrzaja ostaje, jer u dokumentu nema
  * odlomka "Agenda", a godina nije broj stranice.
  */
-export function tocEntryIndices(paragraphs: readonly GuardParagraph[]): Set<number> {
+function tocEntryIndices(paragraphs: readonly GuardParagraph[]): Set<number> {
   // Usporedba bez vodece numeracije: prvi prolaz skida rucni broj s naslova ("2. Razrada" postaje
   // "Razrada" s Word numeracijom), a stavka sadrzaja ga zadrzava ("2. Razrada 7").
   const texts = new Set(paragraphs.map((paragraph) => headingKey(String(paragraph.text ?? ''))).filter((key) => /\p{L}/u.test(key)));
