@@ -16,10 +16,15 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "grad-predlozak-specijalisticki",
-      "sourcePage": null,
+      "sourcePage": "poglavlje Tehnicke upute, odjeljak Upute za oblikovanje izgleda rada",
       "quote": "Veličina i oblik papira je A4",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "72aa174ed1ab95c542351c92281fe51f85f52be413846371f15815461a190e0e",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Izvor nije PDF: sourcePage je lokator odjeljka, citat je podniz jednog odlomka teksta snimke. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "grad-specijalisticki--margins",
@@ -41,7 +46,8 @@
       "sourcePage": null,
       "quote": "Lijeva i desna margina: 2,5 cm",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Ostaje draft: citat obuhvaca samo lijevu i desnu marginu; gornja i donja su u susjednom odlomku, pa vrijednost sa sve cetiri strane nije podniz jednog odlomka."
     },
     {
       "ruleId": "grad-specijalisticki--font",
@@ -57,10 +63,15 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "grad-predlozak-specijalisticki",
-      "sourcePage": null,
+      "sourcePage": "poglavlje Tehnicke upute, odjeljak Upute za oblikovanje izgleda rada",
       "quote": "U pisanju teksta koristite font Titillium 12 pt, s proredom 1,15 te razmakom 0 pt prije i razmakom 6 pt poslije odlomka.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "72aa174ed1ab95c542351c92281fe51f85f52be413846371f15815461a190e0e",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Izvor nije PDF: sourcePage je lokator odjeljka, citat je podniz jednog odlomka teksta snimke. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "grad-specijalisticki--font-size",
@@ -76,10 +87,15 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "grad-predlozak-specijalisticki",
-      "sourcePage": null,
+      "sourcePage": "poglavlje Tehnicke upute, odjeljak Upute za oblikovanje izgleda rada",
       "quote": "U pisanju teksta koristite font Titillium 12 pt, s proredom 1,15 te razmakom 0 pt prije i razmakom 6 pt poslije odlomka.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "72aa174ed1ab95c542351c92281fe51f85f52be413846371f15815461a190e0e",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Izvor nije PDF: sourcePage je lokator odjeljka, citat je podniz jednog odlomka teksta snimke. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "grad-specijalisticki--line-spacing",
@@ -93,10 +109,15 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "grad-predlozak-specijalisticki",
-      "sourcePage": null,
+      "sourcePage": "poglavlje Tehnicke upute, odjeljak Upute za oblikovanje izgleda rada",
       "quote": "U pisanju teksta koristite font Titillium 12 pt, s proredom 1,15 te razmakom 0 pt prije i razmakom 6 pt poslije odlomka.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "72aa174ed1ab95c542351c92281fe51f85f52be413846371f15815461a190e0e",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Izvor nije PDF: sourcePage je lokator odjeljka, citat je podniz jednog odlomka teksta snimke. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "grad-specijalisticki--page-numbers",
@@ -110,10 +131,15 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "grad-predlozak-specijalisticki",
-      "sourcePage": null,
+      "sourcePage": "poglavlje Tehnicke upute, odjeljak Upute za oblikovanje izgleda rada",
       "quote": "Od 1. poglavlja nadalje, stranice se numeriraju arapskim brojevima.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "72aa174ed1ab95c542351c92281fe51f85f52be413846371f15815461a190e0e",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Izvor nije PDF: sourcePage je lokator odjeljka, citat je podniz jednog odlomka teksta snimke. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     }
   ]
 }

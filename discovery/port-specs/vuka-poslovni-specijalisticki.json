@@ -1,6 +1,10 @@
 {
   "faculty": "vuka",
   "institution": "vuka",
+  "catalogPrograms": [
+    "Poslovni odjel (specijalisticki diplomski rad, Karlovac)",
+    "Specijalisticki diplomski strucni studij Poslovno upravljanje (Karlovac)"
+  ],
   "sources": [
     {
       "id": "vuka-poslovni-upute",
@@ -29,11 +33,11 @@
       ],
       "status": "partial",
       "profileLabel": "Veleučilište u Karlovcu - Poslovni odjel, specijalistički rad",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": null,
       "rules": {},
       "facts": [],
-      "note": "NACRT (status draft, scored false): bodovanje odobrava vlasnik/koordinator. Izvor 'Upute za pisanje seminarskih i zavrsnih radova, Poslovni odjel' izrijekom imenuje specijalisticki diplomski strucni studij Poslovno upravljanje (opseg 60 do 80 stranica kao PREPORUKA, naslovna stranica zavrsnog rada specijalistickog studija). Opseg: samo Poslovni odjel; Strojarski odjel i Odjel sigurnosti i zastite u svojim uputama govore samo o 'diplomskom' studiju pa ih ovaj profil ne pokriva (T76).",
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (9). Izvor 'Upute za pisanje seminarskih i zavrsnih radova, Poslovni odjel' izrijekom imenuje specijalisticki diplomski strucni studij Poslovno upravljanje (opseg 60 do 80 stranica kao PREPORUKA, naslovna stranica zavrsnog rada specijalistickog studija). Opseg: samo Poslovni odjel; Strojarski odjel i Odjel sigurnosti i zastite u svojim uputama govore samo o 'diplomskom' studiju pa ih ovaj profil ne pokriva (T76).",
       "sources": [
         {
           "title": "Upute za pisanje seminarskih i zavrsnih radova - Poslovni odjel (Veleuciliste u Karlovcu)",
@@ -44,10 +48,10 @@
         "Upute za pisanje seminarskih i zavrsnih radova - Poslovni odjel (Veleuciliste u Karlovcu)"
       ],
       "ruleAuthority": "official-program-guidelines",
-      "normativeScope": [],
-      "advisoryScope": [
+      "normativeScope": [
         "Opseg (preporuka 60-80 str.)"
-      ]
+      ],
+      "advisoryScope": []
     }
   ]
 }

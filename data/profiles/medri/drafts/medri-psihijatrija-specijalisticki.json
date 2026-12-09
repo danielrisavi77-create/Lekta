@@ -18,8 +18,13 @@
       "sourceId": "medri-naputak-psihijatrija-2021",
       "sourcePage": "str. 1",
       "quote": "Završni rad treba biti otisnut pisaćim strojem ili pisačem na papiru standardne veličine (A4, 210x297 mm), sa slobodnim rubnicima od 2,5 cm i u dvostrukom proredu.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "1d09be4d6e0b5127db5a354590225be959ed45d3f7f01c2a668796cd81f1aafc",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "medri-psihijatrija-specijalisticki--margins",
@@ -40,8 +45,13 @@
       "sourceId": "medri-naputak-psihijatrija-2021",
       "sourcePage": "str. 1",
       "quote": "Završni rad treba biti otisnut pisaćim strojem ili pisačem na papiru standardne veličine (A4, 210x297 mm), sa slobodnim rubnicima od 2,5 cm i u dvostrukom proredu.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "1d09be4d6e0b5127db5a354590225be959ed45d3f7f01c2a668796cd81f1aafc",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "medri-psihijatrija-specijalisticki--line-spacing",
@@ -57,8 +67,13 @@
       "sourceId": "medri-naputak-psihijatrija-2021",
       "sourcePage": "str. 1",
       "quote": "Završni rad treba biti otisnut pisaćim strojem ili pisačem na papiru standardne veličine (A4, 210x297 mm), sa slobodnim rubnicima od 2,5 cm i u dvostrukom proredu.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "1d09be4d6e0b5127db5a354590225be959ed45d3f7f01c2a668796cd81f1aafc",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "medri-psihijatrija-specijalisticki--font-size",
@@ -78,8 +93,13 @@
       "sourceId": "medri-naputak-psihijatrija-2021",
       "sourcePage": "str. 1",
       "quote": "Za ispis treba rabiti pismo veličine 10 do 12 tipografskih točaka čitljive vrste s obvezatnom potporom svih hrvatskih znakova.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "1d09be4d6e0b5127db5a354590225be959ed45d3f7f01c2a668796cd81f1aafc",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "medri-psihijatrija-specijalisticki--page-numbers",
@@ -95,8 +115,13 @@
       "sourceId": "medri-naputak-psihijatrija-2021",
       "sourcePage": "str. 1",
       "quote": "Sve stranice moraju biti numerirane, tj. označene brojevima.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "1d09be4d6e0b5127db5a354590225be959ed45d3f7f01c2a668796cd81f1aafc",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     }
   ]
 }

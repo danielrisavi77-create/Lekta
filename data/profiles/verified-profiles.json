@@ -17166,7 +17166,7 @@
     ],
     "status": "partial",
     "profileLabel": "VSITE, završni rad",
-    "verifiedAt": "2026-07-02",
+    "verifiedAt": "2026-12-09",
     "documentDate": null,
     "rules": {
       "requireToc": true,
@@ -17177,12 +17177,12 @@
     "note": "Tehničko uređenje rada iz službenog izvora (Veleučilište suvremenih informacijskih tehnologija), čitano izravno.",
     "sources": [
       {
-        "title": "Pravilnik o izradi i obrani zavrsnog i diplomskog rada (VSITE, 2014)",
-        "url": "https://www.vsite.hr/sites/default/files/Vsite-Pravilnik_za_zavrsni_rad140923-reg.pdf"
+        "title": "Pravilnik o izradi i obrani zavrsnog i diplomskog rada (VSITE, PR-09, 2023)",
+        "url": "https://www.vsite.hr/sites/default/files/2023-10/PR-09%20Pravilnik%20o%20izradi%20i%20obrani%20zavrsnog%20i%20diplomskog%20rada%2020231016.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Pravilnik o izradi i obrani zavrsnog i diplomskog rada (VSITE, 2014)"
+      "Pravilnik o izradi i obrani zavrsnog i diplomskog rada (VSITE, PR-09, 2023)"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
@@ -17203,7 +17203,7 @@
     ],
     "status": "partial",
     "profileLabel": "VSITE, diplomski rad",
-    "verifiedAt": "2026-07-02",
+    "verifiedAt": "2026-12-09",
     "documentDate": null,
     "rules": {
       "requireToc": true,
@@ -17214,12 +17214,12 @@
     "note": "Tehničko uređenje rada iz službenog izvora (Veleučilište suvremenih informacijskih tehnologija), čitano izravno.",
     "sources": [
       {
-        "title": "Pravilnik o izradi i obrani zavrsnog i diplomskog rada (VSITE, 2014)",
-        "url": "https://www.vsite.hr/sites/default/files/Vsite-Pravilnik_za_zavrsni_rad140923-reg.pdf"
+        "title": "Pravilnik o izradi i obrani zavrsnog i diplomskog rada (VSITE, PR-09, 2023)",
+        "url": "https://www.vsite.hr/sites/default/files/2023-10/PR-09%20Pravilnik%20o%20izradi%20i%20obrani%20zavrsnog%20i%20diplomskog%20rada%2020231016.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Pravilnik o izradi i obrani zavrsnog i diplomskog rada (VSITE, 2014)"
+      "Pravilnik o izradi i obrani zavrsnog i diplomskog rada (VSITE, PR-09, 2023)"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
@@ -45347,5 +45347,391 @@
       "Harvard sustav citiranja",
       "Obvezni dijelovi iz čl. 3"
     ]
+  },
+  {
+    "id": "cps-ekoinzenjerstvo-specijalisticki",
+    "unitId": "cps",
+    "programs": [
+      "Sveučilišni interdisciplinarni poslijediplomski specijalistički studij Ekoinženjerstvo"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "CPS · Ekoinženjerstvo · završni rad",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "Zagreb, 2005. (metapodaci 2009.)",
+    "rules": {},
+    "facts": [],
+    "note": "Opseg: samo studij Ekoinženjerstvo. Dokument je star (naslovnica 2005., PDF 2009.) i propisuje samo A4 i najmanji opseg; \"poželjno\" najviše 50 stranica nije uzeto. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+    "sources": [
+      {
+        "title": "Završni rad na specijalističkom studiju (Sveučilišni interdisciplinarni poslijediplomski specijalistički studij Ekoinženjerstvo, Centar za poslijediplomske studije Sveučilišta u Zagrebu)",
+        "url": "https://www.fkit.unizg.hr/_download/repository/Upute_za_izradu_i_prijavu_zavrsnog_rada_na_specijalistickom.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Završni rad na specijalističkom studiju (Sveučilišni interdisciplinarni poslijediplomski specijalistički studij Ekoinženjerstvo, Centar za poslijediplomske studije Sveučilišta u Zagrebu)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "A4",
+      "Najmanje 20 stranica"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "efst-specijalisticki",
+    "unitId": "efst",
+    "programs": [
+      "Sveučilišni specijalistički studiji Ekonomskog fakulteta u Splitu"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "EFST · sveučilišni specijalistički rad",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "Split, travanj 2024.",
+    "rules": {},
+    "facts": [],
+    "note": "Opseg: specijalistički radovi Centra za poslijediplomske studije EFST-a. Tehničko uređenje (poglavlje 4) fakultet izrijekom propisuje za sve pisane studentske radove; opseg 70 do 90 stranica je preporučeni obujam. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+    "sources": [
+      {
+        "title": "Upute za izradu specijalističkog rada (Ekonomski fakultet u Splitu, Centar za poslijediplomske studije, travanj 2024.)",
+        "url": "https://www.efst.unist.hr/Portals/0/Docs/pds/PDS_Upute-specijalisticki%20rad.pdf?ver=VYgqXxFrE-IgDyKG5PAZlw%3D%3D"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za izradu specijalističkog rada (Ekonomski fakultet u Splitu, Centar za poslijediplomske studije, travanj 2024.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "A4, margine 2,5 cm, Calibri 11, prored 1,5, obostrano",
+      "Opseg 70 do 90 stranica (preporuka)",
+      "APA"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "foozos-vuoou-specijalisticki",
+    "unitId": "foozos",
+    "programs": [
+      "Sveučilišni specijalistički studij Vođenje i upravljanje odgojno-obrazovnim ustanovama"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "FOOZOS · Vođenje i upravljanje odgojno-obrazovnim ustanovama · specijalistički rad",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "Upute iz travnja 2026.",
+    "rules": {},
+    "facts": [],
+    "note": "Opseg: studij Vođenje i upravljanje odgojno-obrazovnim ustanovama. Upute 2026. zamjenjuju 2023. (isti odjeljak o tehničkoj obradi). Unutarnje proturječje u izvoru: \"u pravilu sto do sto pedeset stranica\" i \"broj stranica nije zadan, okvirno do 150\"; u nacrt je uzeta samo gornja okvirna granica. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+    "sources": [
+      {
+        "title": "Upute za pisanje specijalističkoga rada na sveučilišnom specijalističkom studiju Vođenje i upravljanje odgojno-obrazovnim ustanovama (Fakultet za odgojne i obrazovne znanosti Osijek, 2026.)",
+        "url": "https://www.foozos.hr/wp-content/uploads/2026/04/UPUTE-za-pisanje-specijalistickog-rada.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za pisanje specijalističkoga rada na sveučilišnom specijalističkom studiju Vođenje i upravljanje odgojno-obrazovnim ustanovama (Fakultet za odgojne i obrazovne znanosti Osijek, 2026.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "A4, Times New Roman 12, prored 1,5, obostrano",
+      "Numeracija: rimski brojevi do Uvoda",
+      "Okvirni opseg do 150 stranica",
+      "APA za literaturu"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "fsb-specijalisticki",
+    "unitId": "fsb",
+    "programs": [
+      "Poslijediplomski specijalistički studij FSB-a"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "FSB · završni rad poslijediplomskog specijalističkog studija",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "Mrežna stranica, snimljeno 2026-12-09.",
+    "rules": {},
+    "facts": [],
+    "note": "Opseg: poslijediplomski specijalistički studij FSB-a (mrežna stranica Obveze studenata). Izvor je HTML snimka pa sourcePage ostaje null; Pravilnik iz 2011. ne propisuje oblik. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+    "sources": [
+      {
+        "title": "Obveze studenata na specijalističkom studiju (Fakultet strojarstva i brodogradnje, mrežna stranica)",
+        "url": "https://www.fsb.unizg.hr/index.php?fsbonline=&obveze_studenata_specst="
+      }
+    ],
+    "sourceHierarchy": [
+      "Obveze studenata na specijalističkom studiju (Fakultet strojarstva i brodogradnje, mrežna stranica)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "A4, font 12 pt, prored 1,5 (jednostrano)"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "grad-specijalisticki",
+    "unitId": "grad",
+    "programs": [
+      "Sveučilišni specijalistički studiji Građevinskog fakulteta"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "GRAD · sveučilišni specijalistički rad",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "Datum predloška nije naveden.",
+    "rules": {},
+    "facts": [],
+    "note": "Opseg: specijalistički radovi Građevinskog fakulteta (službeni Word predložak). Margine: predložak navodi lijevu i desnu 2,5 cm i gornju i donju 2,5 cm u dva odvojena odlomka; citat uz margins pokriva lijevu i desnu. Naslovnice imaju drugačije margine. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+    "sources": [
+      {
+        "title": "Predložak za formalno oblikovanje specijalističkog rada (Građevinski fakultet Sveučilišta u Zagrebu)",
+        "url": "https://www.grad.unizg.hr/images/50016282/Predlozak%20za%20formalno%20oblikovanje%20specijalistickog%20rada.docx"
+      }
+    ],
+    "sourceHierarchy": [
+      "Predložak za formalno oblikovanje specijalističkog rada (Građevinski fakultet Sveučilišta u Zagrebu)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "A4, Titillium 12, prored 1,15",
+      "Numeracija arapskim brojevima od 1. poglavlja"
+    ],
+    "advisoryScope": [
+      "Margine 2,5 cm (citat obuhvaca samo lijevu i desnu marginu)"
+    ]
+  },
+  {
+    "id": "hks-medicinski-specijalisticki",
+    "unitId": "hks",
+    "programs": [
+      "Sveučilišni specijalistički studiji Medicinskog fakulteta HKS"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "HKS Medicinski fakultet · sveučilišni specijalistički rad",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "Zagreb, 2025.",
+    "rules": {},
+    "facts": [],
+    "note": "Opseg: samo sveučilišni specijalistički studiji Medicinskog fakulteta HKS. Pravila uz tekst rada; prva stranica (naslovnica) piše se fontom Arial, ostatak Book Antiqua. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+    "sources": [
+      {
+        "title": "Upute za tehničko oblikovanje i opremu specijalističkog rada (Hrvatsko katoličko sveučilište, Medicinski fakultet, Sveučilišni specijalistički studiji, Zagreb 2025.)",
+        "url": "https://www.unicath.hr/sites/default/files/2025-11/Upute%20za%20tehni%C4%8Dko%20oblikovanje%20specijalisti%C4%8Dkog%20rada.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za tehničko oblikovanje i opremu specijalističkog rada (Hrvatsko katoličko sveučilište, Medicinski fakultet, Sveučilišni specijalistički studiji, Zagreb 2025.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Font, veličina, prored, poravnanje i margine teksta rada",
+      "Numeracija stranica od Uvoda"
+    ],
+    "advisoryScope": [
+      "Zaglavlje i podnožje, ilustracije, skraćenice, uvodne stranice (nisu pravila nacrta)"
+    ]
+  },
+  {
+    "id": "medri-promocija-zdravlja-specijalisticki",
+    "unitId": "medri",
+    "programs": [
+      "Poslijediplomski specijalistički studij Promocija zdravlja i prevencija ovisnosti"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "MEDRI · PSS Promocija zdravlja i prevencija ovisnosti · završni rad",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "Naputak 2021.",
+    "rules": {},
+    "facts": [],
+    "note": "Opseg: samo poslijediplomski specijalistički studij Promocija zdravlja i prevencija ovisnosti. Veličina pisma je raspon 10 do 12 točaka (izbor, ne jedna vrijednost); prored \"dvostruki\" zapisan kao 2. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+    "sources": [
+      {
+        "title": "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Promocija zdravlja i prevencija ovisnosti (Medicinski fakultet Sveučilišta u Rijeci, 2021.)",
+        "url": "https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Naputak_za_izradu_zavrsnog_rada_Promocija_zdravlja_i_prevencija_ovisnosti_2021.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Promocija zdravlja i prevencija ovisnosti (Medicinski fakultet Sveučilišta u Rijeci, 2021.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "A4, rubnice 2,5 cm, dvostruki prored, pismo 10 do 12 točaka"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "medri-menadzment-zdravstvo-specijalisticki",
+    "unitId": "medri",
+    "programs": [
+      "Poslijediplomski specijalistički studij Menadžment u zdravstvu"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "MEDRI · PSS Menadžment u zdravstvu · završni rad",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "Naputak 2021.",
+    "rules": {},
+    "facts": [],
+    "note": "Opseg: samo poslijediplomski specijalistički studij Menadžment u zdravstvu. Veličina pisma je raspon 10 do 12 točaka (izbor, ne jedna vrijednost); prored \"dvostruki\" zapisan kao 2. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+    "sources": [
+      {
+        "title": "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Menadžment u zdravstvu (Medicinski fakultet Sveučilišta u Rijeci, 2021.)",
+        "url": "https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Menadmet%20u%20zdravstvu_Naputak%20za%20izradu%20%20zavrsnog%20rada_2021.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Menadžment u zdravstvu (Medicinski fakultet Sveučilišta u Rijeci, 2021.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "A4, rubnice 2,5 cm, dvostruki prored, pismo 10 do 12 točaka"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "medri-psihijatrija-specijalisticki",
+    "unitId": "medri",
+    "programs": [
+      "Poslijediplomski specijalistički studij Psihijatrija"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "MEDRI · PSS Psihijatrija · završni rad",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "Naputak 2021.",
+    "rules": {},
+    "facts": [],
+    "note": "Opseg: samo poslijediplomski specijalistički studij Psihijatrija. Veličina pisma je raspon 10 do 12 točaka (izbor, ne jedna vrijednost); prored \"dvostruki\" zapisan kao 2. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+    "sources": [
+      {
+        "title": "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Psihijatrija (Medicinski fakultet Sveučilišta u Rijeci, 2021.)",
+        "url": "https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Psihijatrija_Naputak%20za%20izradu%20%20zavrsnog%20rada_2021.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Psihijatrija (Medicinski fakultet Sveučilišta u Rijeci, 2021.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "A4, rubnice 2,5 cm, dvostruki prored, pismo 10 do 12 točaka"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "oss-specijalisticki",
+    "unitId": "oss",
+    "programs": [
+      "Specijalistički diplomski stručni studiji OSS-a (odsjeci ELEN, STR, IT)"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "OSS · završni rad specijalističkog diplomskog stručnog studija",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "Split, studeni 2018.",
+    "rules": {},
+    "facts": [],
+    "note": "Opseg: odsjeci za elektrotehniku, strojarstvo i informacijske tehnologije. Izrijekom za specijalističke diplomske stručne studije stoji samo opseg 40 do 50 stranica; ostale postavke vrijede za završni rad na stručnim studijima općenito (izvor ih ne razlikuje po razini). Font je \"Times New Roman ili neki sličan\" i margine su zrcalne (25/30/30/25 mm), pa nisu u nacrtu. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+    "sources": [
+      {
+        "title": "Upute za izradu završnog rada (Sveučilišni odjel za stručne studije Sveučilišta u Splitu, odsjeci za elektrotehniku, strojarstvo i informacijske tehnologije, studeni 2018.)",
+        "url": "https://www.oss.unist.hr/sites/default/files/dokumenti/o-odjelu/propisi-i-dokumenti/strucni_studiji/ELEN%20-%20Upute%20za%20izradu%20zavrsnog%20rada.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za izradu završnog rada (Sveučilišni odjel za stručne studije Sveučilišta u Splitu, odsjeci za elektrotehniku, strojarstvo i informacijske tehnologije, studeni 2018.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Opseg 40 do 50 stranica (u pravilu)",
+      "A4, 12 pt, prored 1,5, obostrano"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "uaos-odnosi-s-javnoscu-specijalisticki",
+    "unitId": "uaos",
+    "programs": [
+      "Poslijediplomski specijalistički studij Odnosi s javnošću i komunikologija"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "UAOS · Odnosi s javnošću i komunikologija · završni specijalistički rad",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "Elaborat, rujan 2022.",
+    "rules": {},
+    "facts": [],
+    "note": "Opseg: samo taj studij; izvor propisuje samo opseg pisanog dijela. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+    "sources": [
+      {
+        "title": "Završni specijalistički rad, izvadak iz elaborata studijskog programa Poslijediplomski specijalistički studij Odnosi s javnošću i komunikologija (Sveučilište J. J. Strossmayera u Osijeku, rujan 2022.)",
+        "url": "https://www.uaos.unios.hr/wp-content/uploads/2024/07/00-Izvadak-iz-studijskog-programa-1.doc"
+      }
+    ],
+    "sourceHierarchy": [
+      "Završni specijalistički rad, izvadak iz elaborata studijskog programa Poslijediplomski specijalistički studij Odnosi s javnošću i komunikologija (Sveučilište J. J. Strossmayera u Osijeku, rujan 2022.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Opseg 30 do 60 stranica"
+    ],
+    "advisoryScope": []
+  },
+  {
+    "id": "vuka-poslovni-specijalisticki",
+    "unitId": "vuka",
+    "programs": [
+      "Poslovni odjel (specijalisticki diplomski rad, Karlovac)",
+      "Specijalisticki diplomski strucni studij Poslovno upravljanje (Karlovac)"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "status": "partial",
+    "profileLabel": "Veleučilište u Karlovcu - Poslovni odjel, specijalistički rad",
+    "verifiedAt": "2026-12-09",
+    "documentDate": null,
+    "rules": {},
+    "facts": [],
+    "note": "Bodovano po odluci vlasnika 2026-12-09 (9). Izvor 'Upute za pisanje seminarskih i zavrsnih radova, Poslovni odjel' izrijekom imenuje specijalisticki diplomski strucni studij Poslovno upravljanje (opseg 60 do 80 stranica kao PREPORUKA, naslovna stranica zavrsnog rada specijalistickog studija). Opseg: samo Poslovni odjel; Strojarski odjel i Odjel sigurnosti i zastite u svojim uputama govore samo o 'diplomskom' studiju pa ih ovaj profil ne pokriva (T76).",
+    "sources": [
+      {
+        "title": "Upute za pisanje seminarskih i zavrsnih radova - Poslovni odjel (Veleuciliste u Karlovcu)",
+        "url": "https://www.vuka.hr/_download/repository/Upute_za_pisanje_seminarskih_i_zavrsnih_radova_PO.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za pisanje seminarskih i zavrsnih radova - Poslovni odjel (Veleuciliste u Karlovcu)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Opseg (preporuka 60-80 str.)"
+    ],
+    "advisoryScope": []
   }
 ]

@@ -20,8 +20,13 @@
       "sourceId": "hks-upute-oblikovanje-specijalisticki-2025",
       "sourcePage": "str. 4",
       "quote": "Tip pisma (Font): Book Antiqua",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "22fdb1fa4a4373a5f35a5937b98a1c77217d4134496a663b13d57d995efc8e7a",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "hks-medicinski-specijalisticki--font-size",
@@ -39,8 +44,13 @@
       "sourceId": "hks-upute-oblikovanje-specijalisticki-2025",
       "sourcePage": "str. 4",
       "quote": "Veličina pisma (Font size): 11",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "22fdb1fa4a4373a5f35a5937b98a1c77217d4134496a663b13d57d995efc8e7a",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "hks-medicinski-specijalisticki--line-spacing",
@@ -56,8 +66,13 @@
       "sourceId": "hks-upute-oblikovanje-specijalisticki-2025",
       "sourcePage": "str. 4",
       "quote": "Prored (Line spacing): 1,5 redak (1,5 lines)",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "22fdb1fa4a4373a5f35a5937b98a1c77217d4134496a663b13d57d995efc8e7a",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "hks-medicinski-specijalisticki--justify",
@@ -73,8 +88,13 @@
       "sourceId": "hks-upute-oblikovanje-specijalisticki-2025",
       "sourcePage": "str. 4",
       "quote": "Poravnanje (Alignment): obostrano (Justified)",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "22fdb1fa4a4373a5f35a5937b98a1c77217d4134496a663b13d57d995efc8e7a",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "hks-medicinski-specijalisticki--margins",
@@ -95,8 +115,13 @@
       "sourceId": "hks-upute-oblikovanje-specijalisticki-2025",
       "sourcePage": "str. 4",
       "quote": "Lijevi rub (Margin – left): 2,5 cm • Desni rub (Margin – right): 2,5 cm • Gornji rub (Margin – top): 2,5 cm (do teksta, zaglavlje unutar 2,5 cm) • Donji rub (Margin – bottom): 2,5 cm",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "22fdb1fa4a4373a5f35a5937b98a1c77217d4134496a663b13d57d995efc8e7a",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "hks-medicinski-specijalisticki--page-numbers",
@@ -112,8 +137,13 @@
       "sourceId": "hks-upute-oblikovanje-specijalisticki-2025",
       "sourcePage": "str. 4",
       "quote": "U radu se broje (numeriraju) sve stranice počevši od Uvoda do kraja rada. Uvezani privici se ne broje. Broj stranice se piše u donjem desnom kutu stranice, Slika 8.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "22fdb1fa4a4373a5f35a5937b98a1c77217d4134496a663b13d57d995efc8e7a",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     }
   ]
 }

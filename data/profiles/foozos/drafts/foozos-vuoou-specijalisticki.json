@@ -18,8 +18,13 @@
       "sourceId": "foozos-upute-specijalisticki-2026",
       "sourcePage": "str. 9",
       "quote": "Rad se piše kompjutorskim pisačem na formatu papira A4 i uvezuje.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "97c237b564c36cbeebee97d4cdc3d8c91b839aeb54df506793a28fc6dced7c1f",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "foozos-vuoou-specijalisticki--font",
@@ -37,8 +42,13 @@
       "sourceId": "foozos-upute-specijalisticki-2026",
       "sourcePage": "str. 9",
       "quote": "Tekst se piše računalom u slovopisu „Times New Roman“, stil slovopisa „običan“, veličine 12., proreda 1,5 retka, poravnanje „obostrano“.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "97c237b564c36cbeebee97d4cdc3d8c91b839aeb54df506793a28fc6dced7c1f",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "foozos-vuoou-specijalisticki--font-size",
@@ -56,8 +66,13 @@
       "sourceId": "foozos-upute-specijalisticki-2026",
       "sourcePage": "str. 9",
       "quote": "Tekst se piše računalom u slovopisu „Times New Roman“, stil slovopisa „običan“, veličine 12., proreda 1,5 retka, poravnanje „obostrano“.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "97c237b564c36cbeebee97d4cdc3d8c91b839aeb54df506793a28fc6dced7c1f",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "foozos-vuoou-specijalisticki--line-spacing",
@@ -73,8 +88,13 @@
       "sourceId": "foozos-upute-specijalisticki-2026",
       "sourcePage": "str. 9",
       "quote": "Tekst se piše računalom u slovopisu „Times New Roman“, stil slovopisa „običan“, veličine 12., proreda 1,5 retka, poravnanje „obostrano“.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "97c237b564c36cbeebee97d4cdc3d8c91b839aeb54df506793a28fc6dced7c1f",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "foozos-vuoou-specijalisticki--justify",
@@ -90,8 +110,13 @@
       "sourceId": "foozos-upute-specijalisticki-2026",
       "sourcePage": "str. 9",
       "quote": "Tekst se piše računalom u slovopisu „Times New Roman“, stil slovopisa „običan“, veličine 12., proreda 1,5 retka, poravnanje „obostrano“.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "97c237b564c36cbeebee97d4cdc3d8c91b839aeb54df506793a28fc6dced7c1f",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "foozos-vuoou-specijalisticki--page-numbers",
@@ -107,14 +132,19 @@
       "sourceId": "foozos-upute-specijalisticki-2026",
       "sourcePage": "str. 9",
       "quote": "Svaku stranicu treba numerirati na način da se stranice do Uvoda numeriraju rimskim brojevima, a stranice od Uvoda pa nadalje arapskim brojevima.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "97c237b564c36cbeebee97d4cdc3d8c91b839aeb54df506793a28fc6dced7c1f",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "foozos-vuoou-specijalisticki--page-count",
-      "modality": "recommendation",
+      "modality": "obligation",
       "scope": "whole",
-      "modalitySource": "agent-read",
+      "modalitySource": "human",
       "checkId": "page-count",
       "value": {
         "max": 150
@@ -126,8 +156,13 @@
       "sourceId": "foozos-upute-specijalisticki-2026",
       "sourcePage": "str. 9",
       "quote": "Okvirno, ne bi trebao prelaziti 150 stranica.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "97c237b564c36cbeebee97d4cdc3d8c91b839aeb54df506793a28fc6dced7c1f",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Izvor kaze \"okvirno\" i u istom dokumentu proturjeci sam sebi (100-150 vs. okvirno do 150); boduje se samo gornja granica 150 koju oba mjesta dijele; modalitet obligation po odluci vlasnika 9. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "foozos-vuoou-specijalisticki--citation-style",
@@ -143,8 +178,13 @@
       "sourceId": "foozos-upute-specijalisticki-2026",
       "sourcePage": "str. 7",
       "quote": "Literatura se navodi koristeći se APA stilom navođenja koji je dostupan i na sljedećoj poveznici:",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "97c237b564c36cbeebee97d4cdc3d8c91b839aeb54df506793a28fc6dced7c1f",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     }
   ]
 }

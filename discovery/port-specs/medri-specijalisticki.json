@@ -1,6 +1,11 @@
 {
   "faculty": "medri",
   "institution": "uniri",
+  "catalogPrograms": [
+    "Poslijediplomski specijalistički studij Promocija zdravlja i prevencija ovisnosti",
+    "Poslijediplomski specijalistički studij Menadžment u zdravstvu",
+    "Poslijediplomski specijalistički studij Psihijatrija"
+  ],
   "sources": [
     {
       "id": "medri-naputak-menadzment-zdravstvo-2021",
@@ -54,11 +59,11 @@
       ],
       "status": "partial",
       "profileLabel": "MEDRI · PSS Promocija zdravlja i prevencija ovisnosti · završni rad",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": "Naputak 2021.",
       "rules": {},
       "facts": [],
-      "note": "Opseg: samo poslijediplomski specijalistički studij Promocija zdravlja i prevencija ovisnosti. Veličina pisma je raspon 10 do 12 točaka (izbor, ne jedna vrijednost); prored \"dvostruki\" zapisan kao 2. Nacrt, scored=false.",
+      "note": "Opseg: samo poslijediplomski specijalistički studij Promocija zdravlja i prevencija ovisnosti. Veličina pisma je raspon 10 do 12 točaka (izbor, ne jedna vrijednost); prored \"dvostruki\" zapisan kao 2. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
       "sources": [
         {
           "title": "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Promocija zdravlja i prevencija ovisnosti (Medicinski fakultet Sveučilišta u Rijeci, 2021.)",
@@ -69,10 +74,10 @@
         "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Promocija zdravlja i prevencija ovisnosti (Medicinski fakultet Sveučilišta u Rijeci, 2021.)"
       ],
       "ruleAuthority": "official-program-guidelines",
-      "normativeScope": [],
-      "advisoryScope": [
+      "normativeScope": [
         "A4, rubnice 2,5 cm, dvostruki prored, pismo 10 do 12 točaka"
-      ]
+      ],
+      "advisoryScope": []
     },
     {
       "id": "medri-menadzment-zdravstvo-specijalisticki",
@@ -85,11 +90,11 @@
       ],
       "status": "partial",
       "profileLabel": "MEDRI · PSS Menadžment u zdravstvu · završni rad",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": "Naputak 2021.",
       "rules": {},
       "facts": [],
-      "note": "Opseg: samo poslijediplomski specijalistički studij Menadžment u zdravstvu. Veličina pisma je raspon 10 do 12 točaka (izbor, ne jedna vrijednost); prored \"dvostruki\" zapisan kao 2. Nacrt, scored=false.",
+      "note": "Opseg: samo poslijediplomski specijalistički studij Menadžment u zdravstvu. Veličina pisma je raspon 10 do 12 točaka (izbor, ne jedna vrijednost); prored \"dvostruki\" zapisan kao 2. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
       "sources": [
         {
           "title": "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Menadžment u zdravstvu (Medicinski fakultet Sveučilišta u Rijeci, 2021.)",
@@ -100,10 +105,10 @@
         "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Menadžment u zdravstvu (Medicinski fakultet Sveučilišta u Rijeci, 2021.)"
       ],
       "ruleAuthority": "official-program-guidelines",
-      "normativeScope": [],
-      "advisoryScope": [
+      "normativeScope": [
         "A4, rubnice 2,5 cm, dvostruki prored, pismo 10 do 12 točaka"
-      ]
+      ],
+      "advisoryScope": []
     },
     {
       "id": "medri-psihijatrija-specijalisticki",
@@ -116,11 +121,11 @@
       ],
       "status": "partial",
       "profileLabel": "MEDRI · PSS Psihijatrija · završni rad",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": "Naputak 2021.",
       "rules": {},
       "facts": [],
-      "note": "Opseg: samo poslijediplomski specijalistički studij Psihijatrija. Veličina pisma je raspon 10 do 12 točaka (izbor, ne jedna vrijednost); prored \"dvostruki\" zapisan kao 2. Nacrt, scored=false.",
+      "note": "Opseg: samo poslijediplomski specijalistički studij Psihijatrija. Veličina pisma je raspon 10 do 12 točaka (izbor, ne jedna vrijednost); prored \"dvostruki\" zapisan kao 2. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
       "sources": [
         {
           "title": "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Psihijatrija (Medicinski fakultet Sveučilišta u Rijeci, 2021.)",
@@ -131,10 +136,10 @@
         "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Psihijatrija (Medicinski fakultet Sveučilišta u Rijeci, 2021.)"
       ],
       "ruleAuthority": "official-program-guidelines",
-      "normativeScope": [],
-      "advisoryScope": [
+      "normativeScope": [
         "A4, rubnice 2,5 cm, dvostruki prored, pismo 10 do 12 točaka"
-      ]
+      ],
+      "advisoryScope": []
     }
   ]
 }

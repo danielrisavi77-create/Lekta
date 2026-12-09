@@ -1,5 +1,8 @@
 {
   "faculty": "fsb",
+  "catalogPrograms": [
+    "Poslijediplomski specijalistički studij FSB-a"
+  ],
   "sources": [
     {
       "id": "fsb-obveze-specijalisticki-web",
@@ -27,11 +30,11 @@
       ],
       "status": "partial",
       "profileLabel": "FSB · završni rad poslijediplomskog specijalističkog studija",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": "Mrežna stranica, snimljeno 2026-12-09.",
       "rules": {},
       "facts": [],
-      "note": "Opseg: poslijediplomski specijalistički studij FSB-a (mrežna stranica Obveze studenata). Izvor je HTML snimka pa sourcePage ostaje null; Pravilnik iz 2011. ne propisuje oblik. Nacrt, scored=false.",
+      "note": "Opseg: poslijediplomski specijalistički studij FSB-a (mrežna stranica Obveze studenata). Izvor je HTML snimka pa sourcePage ostaje null; Pravilnik iz 2011. ne propisuje oblik. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
       "sources": [
         {
           "title": "Obveze studenata na specijalističkom studiju (Fakultet strojarstva i brodogradnje, mrežna stranica)",
@@ -42,10 +45,10 @@
         "Obveze studenata na specijalističkom studiju (Fakultet strojarstva i brodogradnje, mrežna stranica)"
       ],
       "ruleAuthority": "official-program-guidelines",
-      "normativeScope": [],
-      "advisoryScope": [
+      "normativeScope": [
         "A4, font 12 pt, prored 1,5 (jednostrano)"
-      ]
+      ],
+      "advisoryScope": []
     }
   ]
 }

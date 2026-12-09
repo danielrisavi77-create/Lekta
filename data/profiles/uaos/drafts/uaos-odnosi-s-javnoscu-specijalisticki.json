@@ -19,10 +19,15 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "uaos-izvadak-specijalisticki-opr-2024",
-      "sourcePage": null,
+      "sourcePage": "izvadak iz studijskog programa, odjeljak o zavrsnom specijalistickom radu (opseg pisanog dijela)",
       "quote": "Opseg pisanog dijela završnog specijalističkog rada je od 30 do 60 stranica teksta",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "d4b7f0dc5adbafb27c14a2068364f9d4df3b6d8718e4af861c6ea41172a7988d",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Izvor nije PDF: sourcePage je lokator odjeljka, citat je podniz jednog odlomka teksta snimke. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     }
   ]
 }

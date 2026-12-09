@@ -1,5 +1,8 @@
 {
   "faculty": "cps",
+  "catalogPrograms": [
+    "Sveučilišni interdisciplinarni poslijediplomski specijalistički studij Ekoinženjerstvo"
+  ],
   "sources": [
     {
       "id": "cps-ekoinzenjerstvo-upute-zavrsni-2009",
@@ -27,11 +30,11 @@
       ],
       "status": "partial",
       "profileLabel": "CPS · Ekoinženjerstvo · završni rad",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": "Zagreb, 2005. (metapodaci 2009.)",
       "rules": {},
       "facts": [],
-      "note": "Opseg: samo studij Ekoinženjerstvo. Dokument je star (naslovnica 2005., PDF 2009.) i propisuje samo A4 i najmanji opseg; \"poželjno\" najviše 50 stranica nije uzeto. Nacrt, scored=false.",
+      "note": "Opseg: samo studij Ekoinženjerstvo. Dokument je star (naslovnica 2005., PDF 2009.) i propisuje samo A4 i najmanji opseg; \"poželjno\" najviše 50 stranica nije uzeto. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
       "sources": [
         {
           "title": "Završni rad na specijalističkom studiju (Sveučilišni interdisciplinarni poslijediplomski specijalistički studij Ekoinženjerstvo, Centar za poslijediplomske studije Sveučilišta u Zagrebu)",
@@ -42,11 +45,11 @@
         "Završni rad na specijalističkom studiju (Sveučilišni interdisciplinarni poslijediplomski specijalistički studij Ekoinženjerstvo, Centar za poslijediplomske studije Sveučilišta u Zagrebu)"
       ],
       "ruleAuthority": "official-program-guidelines",
-      "normativeScope": [],
-      "advisoryScope": [
+      "normativeScope": [
         "A4",
         "Najmanje 20 stranica"
-      ]
+      ],
+      "advisoryScope": []
     }
   ]
 }

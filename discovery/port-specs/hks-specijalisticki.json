@@ -1,6 +1,9 @@
 {
   "faculty": "hks",
   "institution": "hks",
+  "catalogPrograms": [
+    "Sveučilišni specijalistički studiji Medicinskog fakulteta HKS"
+  ],
   "sources": [
     {
       "id": "hks-upute-oblikovanje-specijalisticki-2025",
@@ -28,11 +31,11 @@
       ],
       "status": "partial",
       "profileLabel": "HKS Medicinski fakultet · sveučilišni specijalistički rad",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": "Zagreb, 2025.",
       "rules": {},
       "facts": [],
-      "note": "Opseg: samo sveučilišni specijalistički studiji Medicinskog fakulteta HKS. Pravila uz tekst rada; prva stranica (naslovnica) piše se fontom Arial, ostatak Book Antiqua. Nacrt, scored=false.",
+      "note": "Opseg: samo sveučilišni specijalistički studiji Medicinskog fakulteta HKS. Pravila uz tekst rada; prva stranica (naslovnica) piše se fontom Arial, ostatak Book Antiqua. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
       "sources": [
         {
           "title": "Upute za tehničko oblikovanje i opremu specijalističkog rada (Hrvatsko katoličko sveučilište, Medicinski fakultet, Sveučilišni specijalistički studiji, Zagreb 2025.)",
@@ -43,10 +46,11 @@
         "Upute za tehničko oblikovanje i opremu specijalističkog rada (Hrvatsko katoličko sveučilište, Medicinski fakultet, Sveučilišni specijalistički studiji, Zagreb 2025.)"
       ],
       "ruleAuthority": "official-program-guidelines",
-      "normativeScope": [],
-      "advisoryScope": [
+      "normativeScope": [
         "Font, veličina, prored, poravnanje i margine teksta rada",
-        "Numeracija stranica od Uvoda",
+        "Numeracija stranica od Uvoda"
+      ],
+      "advisoryScope": [
         "Zaglavlje i podnožje, ilustracije, skraćenice, uvodne stranice (nisu pravila nacrta)"
       ]
     }

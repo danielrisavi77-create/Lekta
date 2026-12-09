@@ -1,6 +1,9 @@
 {
   "faculty": "oss",
   "institution": "unist",
+  "catalogPrograms": [
+    "Specijalistički diplomski stručni studiji OSS-a (odsjeci ELEN, STR, IT)"
+  ],
   "sources": [
     {
       "id": "oss-upute-zavrsni-strucni-2018",
@@ -28,11 +31,11 @@
       ],
       "status": "partial",
       "profileLabel": "OSS · završni rad specijalističkog diplomskog stručnog studija",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": "Split, studeni 2018.",
       "rules": {},
       "facts": [],
-      "note": "Opseg: odsjeci za elektrotehniku, strojarstvo i informacijske tehnologije. Izrijekom za specijalističke diplomske stručne studije stoji samo opseg 40 do 50 stranica; ostale postavke vrijede za završni rad na stručnim studijima općenito (izvor ih ne razlikuje po razini). Font je \"Times New Roman ili neki sličan\" i margine su zrcalne (25/30/30/25 mm), pa nisu u nacrtu. Nacrt, scored=false.",
+      "note": "Opseg: odsjeci za elektrotehniku, strojarstvo i informacijske tehnologije. Izrijekom za specijalističke diplomske stručne studije stoji samo opseg 40 do 50 stranica; ostale postavke vrijede za završni rad na stručnim studijima općenito (izvor ih ne razlikuje po razini). Font je \"Times New Roman ili neki sličan\" i margine su zrcalne (25/30/30/25 mm), pa nisu u nacrtu. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
       "sources": [
         {
           "title": "Upute za izradu završnog rada (Sveučilišni odjel za stručne studije Sveučilišta u Splitu, odsjeci za elektrotehniku, strojarstvo i informacijske tehnologije, studeni 2018.)",
@@ -43,11 +46,11 @@
         "Upute za izradu završnog rada (Sveučilišni odjel za stručne studije Sveučilišta u Splitu, odsjeci za elektrotehniku, strojarstvo i informacijske tehnologije, studeni 2018.)"
       ],
       "ruleAuthority": "official-program-guidelines",
-      "normativeScope": [],
-      "advisoryScope": [
+      "normativeScope": [
         "Opseg 40 do 50 stranica (u pravilu)",
         "A4, 12 pt, prored 1,5, obostrano"
-      ]
+      ],
+      "advisoryScope": []
     }
   ]
 }

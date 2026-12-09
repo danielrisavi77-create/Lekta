@@ -1,6 +1,9 @@
 {
   "faculty": "uaos",
   "institution": "unios",
+  "catalogPrograms": [
+    "Poslijediplomski specijalistički studij Odnosi s javnošću i komunikologija"
+  ],
   "sources": [
     {
       "id": "uaos-izvadak-specijalisticki-opr-2024",
@@ -28,11 +31,11 @@
       ],
       "status": "partial",
       "profileLabel": "UAOS · Odnosi s javnošću i komunikologija · završni specijalistički rad",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": "Elaborat, rujan 2022.",
       "rules": {},
       "facts": [],
-      "note": "Opseg: samo taj studij; izvor propisuje samo opseg pisanog dijela. Nacrt, scored=false.",
+      "note": "Opseg: samo taj studij; izvor propisuje samo opseg pisanog dijela. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
       "sources": [
         {
           "title": "Završni specijalistički rad, izvadak iz elaborata studijskog programa Poslijediplomski specijalistički studij Odnosi s javnošću i komunikologija (Sveučilište J. J. Strossmayera u Osijeku, rujan 2022.)",
@@ -43,10 +46,10 @@
         "Završni specijalistički rad, izvadak iz elaborata studijskog programa Poslijediplomski specijalistički studij Odnosi s javnošću i komunikologija (Sveučilište J. J. Strossmayera u Osijeku, rujan 2022.)"
       ],
       "ruleAuthority": "official-program-guidelines",
-      "normativeScope": [],
-      "advisoryScope": [
+      "normativeScope": [
         "Opseg 30 do 60 stranica"
-      ]
+      ],
+      "advisoryScope": []
     }
   ]
 }

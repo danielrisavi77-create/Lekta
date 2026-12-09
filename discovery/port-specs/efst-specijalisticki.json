@@ -1,6 +1,9 @@
 {
   "faculty": "efst",
   "institution": "unist",
+  "catalogPrograms": [
+    "Sveučilišni specijalistički studiji Ekonomskog fakulteta u Splitu"
+  ],
   "sources": [
     {
       "id": "efst-upute-specijalisticki-2024",
@@ -28,11 +31,11 @@
       ],
       "status": "partial",
       "profileLabel": "EFST · sveučilišni specijalistički rad",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": "Split, travanj 2024.",
       "rules": {},
       "facts": [],
-      "note": "Opseg: specijalistički radovi Centra za poslijediplomske studije EFST-a. Tehničko uređenje (poglavlje 4) fakultet izrijekom propisuje za sve pisane studentske radove; opseg 70 do 90 stranica je preporučeni obujam. Nacrt, scored=false.",
+      "note": "Opseg: specijalistički radovi Centra za poslijediplomske studije EFST-a. Tehničko uređenje (poglavlje 4) fakultet izrijekom propisuje za sve pisane studentske radove; opseg 70 do 90 stranica je preporučeni obujam. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
       "sources": [
         {
           "title": "Upute za izradu specijalističkog rada (Ekonomski fakultet u Splitu, Centar za poslijediplomske studije, travanj 2024.)",
@@ -43,12 +46,12 @@
         "Upute za izradu specijalističkog rada (Ekonomski fakultet u Splitu, Centar za poslijediplomske studije, travanj 2024.)"
       ],
       "ruleAuthority": "official-program-guidelines",
-      "normativeScope": [],
-      "advisoryScope": [
+      "normativeScope": [
         "A4, margine 2,5 cm, Calibri 11, prored 1,5, obostrano",
         "Opseg 70 do 90 stranica (preporuka)",
         "APA"
-      ]
+      ],
+      "advisoryScope": []
     }
   ]
 }

@@ -18,8 +18,13 @@
       "sourceId": "efst-upute-specijalisticki-2024",
       "sourcePage": "str. 15",
       "quote": "veličina stranice: A4 (210 x 297 mm)",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "88ae66d743d9334770b2e140e75b44022502246b63312d37c8d0896af086c13e",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "efst-specijalisticki--margins",
@@ -40,8 +45,13 @@
       "sourceId": "efst-upute-specijalisticki-2024",
       "sourcePage": "str. 15",
       "quote": "margine: 2,5 cm",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "88ae66d743d9334770b2e140e75b44022502246b63312d37c8d0896af086c13e",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "efst-specijalisticki--font",
@@ -59,8 +69,13 @@
       "sourceId": "efst-upute-specijalisticki-2024",
       "sourcePage": "str. 15",
       "quote": "font slova Calibri, veličina 11",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "88ae66d743d9334770b2e140e75b44022502246b63312d37c8d0896af086c13e",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "efst-specijalisticki--font-size",
@@ -78,8 +93,13 @@
       "sourceId": "efst-upute-specijalisticki-2024",
       "sourcePage": "str. 15",
       "quote": "font slova Calibri, veličina 11",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "88ae66d743d9334770b2e140e75b44022502246b63312d37c8d0896af086c13e",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "efst-specijalisticki--line-spacing",
@@ -95,8 +115,13 @@
       "sourceId": "efst-upute-specijalisticki-2024",
       "sourcePage": "str. 15",
       "quote": "prored (razmak među redovima): 1,5",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "88ae66d743d9334770b2e140e75b44022502246b63312d37c8d0896af086c13e",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "efst-specijalisticki--justify",
@@ -112,8 +137,13 @@
       "sourceId": "efst-upute-specijalisticki-2024",
       "sourcePage": "str. 15",
       "quote": "obostrano poravnat tekst",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "88ae66d743d9334770b2e140e75b44022502246b63312d37c8d0896af086c13e",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "efst-specijalisticki--page-numbers",
@@ -129,14 +159,19 @@
       "sourceId": "efst-upute-specijalisticki-2024",
       "sourcePage": "str. 15",
       "quote": "numeriranje stranica rada arapskim brojevima u donjem desnom uglu stranice počevši od stranice s uvodom nadalje",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "88ae66d743d9334770b2e140e75b44022502246b63312d37c8d0896af086c13e",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "efst-specijalisticki--page-count",
-      "modality": "recommendation",
+      "modality": "obligation",
       "scope": "whole",
-      "modalitySource": "agent-read",
+      "modalitySource": "human",
       "checkId": "page-count",
       "value": {
         "min": 70,
@@ -149,8 +184,13 @@
       "sourceId": "efst-upute-specijalisticki-2024",
       "sourcePage": "str. 17",
       "quote": "opsega od 70 do 90 stranica. Preporučeni obujam odnosi se na tekst rada, bez naslovnice, sadržaja, literature i priloga.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "88ae66d743d9334770b2e140e75b44022502246b63312d37c8d0896af086c13e",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Izvor kaze \"preporuceni\" opseg; modalitet obligation po odluci vlasnika 9. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "efst-specijalisticki--citation-style",
@@ -166,8 +206,13 @@
       "sourceId": "efst-upute-specijalisticki-2024",
       "sourcePage": "str. 17",
       "quote": "U radovima se treba primjenjivati stil American Psychological Association (APA)",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "88ae66d743d9334770b2e140e75b44022502246b63312d37c8d0896af086c13e",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     }
   ]
 }

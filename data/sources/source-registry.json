@@ -4131,5 +4131,18 @@
     "validityClass": "stable",
     "lastChecked": "2026-12-09",
     "note": "Izvadak iz elaborata studija, datoteka postavljena 2024-07; ranija inačica (2020-04) ima isti odlomak o opsegu. Propisuje samo opseg; oblik teksta upućuje na Pravilnik o poslijediplomskim studijima Sveučilišta (čl. 53: oblik propisuje obrazac nositelja studija). Opseg: samo taj studij."
+  },
+  {
+    "id": "vsite-pravilnik-2023",
+    "kind": "regulation",
+    "title": "Pravilnik o izradi i obrani zavrsnog i diplomskog rada Veleucilista suvremenih informacijskih tehnologija (PR-09, 16.10.2023.)",
+    "url": "https://www.vsite.hr/sites/default/files/2023-10/PR-09%20Pravilnik%20o%20izradi%20i%20obrani%20zavrsnog%20i%20diplomskog%20rada%2020231016.pdf",
+    "publisher": "Veleuciliste suvremenih informacijskih tehnologija",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/vsite/vsite-pr09-pravilnik-zavrsni-diplomski-2023.pdf",
+    "snapshotHash": "4523f350c793035ba86a01c216e0c7321377b4e8b57e6bc83af6b59f84ff75ff",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "dohvaceno rucno s radne stanice vlasnika. Zamjenjuje vsite-pravilnik-2014 (odluka vlasnika 2026-12-09 (1): vrijedi najnoviji izvor). Cl. 7 st. 2: zavrsni rad u pravilu 30-40 stranica, diplomski 50-60 stranica, sadrzaj; st. 5 delegira tipografiju na Predlozak koji nije javno dohvatljiv. Dokument NE spominje specijalisticki rad (cl. 1 st. 4: strucni diplomski studij, 120 ECTS), pa nije izvor za specijalisticki profil (T76)."
   }
 ]

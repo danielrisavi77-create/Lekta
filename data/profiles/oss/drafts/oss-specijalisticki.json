@@ -18,8 +18,13 @@
       "sourceId": "oss-upute-zavrsni-strucni-2018",
       "sourcePage": "str. 3",
       "quote": "Format papira A4.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "635ec8844eb2626d745706d6f4169519b4d931685b01504bc61dbe8a9ae09e46",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Izvor je dokument za zavrsne radove strucnih studija odsjeka ELEN, STR i IT; samo opseg izrijekom imenuje specijalisticke diplomske strucne studije, a ostale odredbe jedinstvene su za dokument bez razlikovanja razine. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "oss-specijalisticki--font-size",
@@ -37,8 +42,13 @@
       "sourceId": "oss-upute-zavrsni-strucni-2018",
       "sourcePage": "str. 3",
       "quote": "Font Times New Roman ili neki sličan, veličina 12pt.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "635ec8844eb2626d745706d6f4169519b4d931685b01504bc61dbe8a9ae09e46",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Izvor je dokument za zavrsne radove strucnih studija odsjeka ELEN, STR i IT; samo opseg izrijekom imenuje specijalisticke diplomske strucne studije, a ostale odredbe jedinstvene su za dokument bez razlikovanja razine. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "oss-specijalisticki--line-spacing",
@@ -54,8 +64,13 @@
       "sourceId": "oss-upute-zavrsni-strucni-2018",
       "sourcePage": "str. 3",
       "quote": "Prored teksta 1.5 (engl. line spacing).",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "635ec8844eb2626d745706d6f4169519b4d931685b01504bc61dbe8a9ae09e46",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Izvor je dokument za zavrsne radove strucnih studija odsjeka ELEN, STR i IT; samo opseg izrijekom imenuje specijalisticke diplomske strucne studije, a ostale odredbe jedinstvene su za dokument bez razlikovanja razine. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "oss-specijalisticki--justify",
@@ -71,14 +86,19 @@
       "sourceId": "oss-upute-zavrsni-strucni-2018",
       "sourcePage": "str. 3",
       "quote": "Obostrano poravnanje.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "635ec8844eb2626d745706d6f4169519b4d931685b01504bc61dbe8a9ae09e46",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Izvor je dokument za zavrsne radove strucnih studija odsjeka ELEN, STR i IT; samo opseg izrijekom imenuje specijalisticke diplomske strucne studije, a ostale odredbe jedinstvene su za dokument bez razlikovanja razine. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "oss-specijalisticki--page-count",
-      "modality": "recommendation",
+      "modality": "obligation",
       "scope": "whole",
-      "modalitySource": "agent-read",
+      "modalitySource": "human",
       "checkId": "page-count",
       "value": {
         "min": 40,
@@ -91,8 +111,13 @@
       "sourceId": "oss-upute-zavrsni-strucni-2018",
       "sourcePage": "str. 2",
       "quote": "odnosno između 40 i 50 stranica (na specijalističkim diplomskim stručnim studijima) osnovnog teksta rada na papiru A4 formata",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "635ec8844eb2626d745706d6f4169519b4d931685b01504bc61dbe8a9ae09e46",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Izvor kaze \"u pravilu\" 40 do 50 stranica; modalitet obligation po odluci vlasnika 9. Izvor je dokument za zavrsne radove strucnih studija odsjeka ELEN, STR i IT; samo opseg izrijekom imenuje specijalisticke diplomske strucne studije, a ostale odredbe jedinstvene su za dokument bez razlikovanja razine. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     }
   ]
 }

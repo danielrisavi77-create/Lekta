@@ -1,6 +1,9 @@
 {
   "faculty": "foozos",
   "institution": "unios",
+  "catalogPrograms": [
+    "Sveučilišni specijalistički studij Vođenje i upravljanje odgojno-obrazovnim ustanovama"
+  ],
   "sources": [
     {
       "id": "foozos-upute-specijalisticki-2026",
@@ -28,11 +31,11 @@
       ],
       "status": "partial",
       "profileLabel": "FOOZOS · Vođenje i upravljanje odgojno-obrazovnim ustanovama · specijalistički rad",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": "Upute iz travnja 2026.",
       "rules": {},
       "facts": [],
-      "note": "Opseg: studij Vođenje i upravljanje odgojno-obrazovnim ustanovama. Upute 2026. zamjenjuju 2023. (isti odjeljak o tehničkoj obradi). Unutarnje proturječje u izvoru: \"u pravilu sto do sto pedeset stranica\" i \"broj stranica nije zadan, okvirno do 150\"; u nacrt je uzeta samo gornja okvirna granica. Nacrt, scored=false.",
+      "note": "Opseg: studij Vođenje i upravljanje odgojno-obrazovnim ustanovama. Upute 2026. zamjenjuju 2023. (isti odjeljak o tehničkoj obradi). Unutarnje proturječje u izvoru: \"u pravilu sto do sto pedeset stranica\" i \"broj stranica nije zadan, okvirno do 150\"; u nacrt je uzeta samo gornja okvirna granica. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
       "sources": [
         {
           "title": "Upute za pisanje specijalističkoga rada na sveučilišnom specijalističkom studiju Vođenje i upravljanje odgojno-obrazovnim ustanovama (Fakultet za odgojne i obrazovne znanosti Osijek, 2026.)",
@@ -43,13 +46,13 @@
         "Upute za pisanje specijalističkoga rada na sveučilišnom specijalističkom studiju Vođenje i upravljanje odgojno-obrazovnim ustanovama (Fakultet za odgojne i obrazovne znanosti Osijek, 2026.)"
       ],
       "ruleAuthority": "official-program-guidelines",
-      "normativeScope": [],
-      "advisoryScope": [
+      "normativeScope": [
         "A4, Times New Roman 12, prored 1,5, obostrano",
         "Numeracija: rimski brojevi do Uvoda",
         "Okvirni opseg do 150 stranica",
         "APA za literaturu"
-      ]
+      ],
+      "advisoryScope": []
     }
   ]
 }

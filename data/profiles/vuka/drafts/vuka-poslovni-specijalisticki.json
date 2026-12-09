@@ -3,9 +3,9 @@
   "entries": [
     {
       "ruleId": "vuka-poslovni-specijalisticki--page-count",
-      "modality": "recommendation",
+      "modality": "obligation",
       "scope": "whole",
-      "modalitySource": "mechanical",
+      "modalitySource": "human",
       "checkId": "page-count",
       "value": {
         "min": 60
@@ -15,12 +15,15 @@
       "machineCheckable": true,
       "authority": "general",
       "sourceId": "vuka-poslovni-upute",
-      "sourcePage": null,
+      "sourcePage": "str. 27",
       "quote": "Preporučljivi opseg završnog rada stručnog studija jest 40 do 50 stranica, a specijalističkog diplomskog studija 60 do 80 stranica iako on ovisi o samoj temi, ciljevima koji se žele postići i području iz kojeg se piše završni rad pa opseg može biti i veći, ali nikako manji.",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "cdd389a04f661585bb47dd26b7d36bb2c4ff3fce7a00ddf87091a9a485fbd64f",
-      "note": "Izvor imenuje specijalisticki diplomski strucni studij Poslovno upravljanje (Primjer 22, naslovna stranica zavrsnog rada specijalistickog studija); upute se odnose na Poslovni odjel Veleucilista u Karlovcu. Opseg: samo Poslovni odjel. Izvor kaze 'preporucljivi opseg 60 do 80 stranica ... opseg moze biti i veci, ali nikako manji': preporuka, ne obveza; donja granica 60, gornja nije granica."
+      "note": "Izvor imenuje specijalisticki diplomski strucni studij Poslovno upravljanje (Primjer 22, naslovna stranica zavrsnog rada specijalistickog studija); upute se odnose na Poslovni odjel Veleucilista u Karlovcu. Opseg: samo Poslovni odjel. Izvor kaze 'preporucljivi opseg 60 do 80 stranica ... opseg moze biti i veci, ali nikako manji': preporuka, ne obveza; donja granica 60, gornja nije granica. Izvor kaze \"preporucljivi\" opseg; modalitet obligation po odluci vlasnika 9. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika.",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human"
     },
     {
       "ruleId": "vuka-poslovni-specijalisticki--font-size",
@@ -36,13 +39,17 @@
       "machineCheckable": true,
       "authority": "general",
       "sourceId": "vuka-poslovni-upute",
-      "sourcePage": null,
+      "sourcePage": "str. 27",
       "quote": "odabrati veličinu slova teksta 12 (Arial ili Times New Roman)",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "cdd389a04f661585bb47dd26b7d36bb2c4ff3fce7a00ddf87091a9a485fbd64f",
-      "recommendedFixerId": "font-fixer",
-      "note": "Izvor imenuje specijalisticki diplomski strucni studij Poslovno upravljanje (Primjer 22, naslovna stranica zavrsnog rada specijalistickog studija); upute se odnose na Poslovni odjel Veleucilista u Karlovcu. Opseg: samo Poslovni odjel."
+      "note": "Izvor imenuje specijalisticki diplomski strucni studij Poslovno upravljanje (Primjer 22, naslovna stranica zavrsnog rada specijalistickog studija); upute se odnose na Poslovni odjel Veleucilista u Karlovcu. Opseg: samo Poslovni odjel. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika.",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "fixerId": "font-fixer",
+      "autoFixable": true
     },
     {
       "ruleId": "vuka-poslovni-specijalisticki--line-spacing",
@@ -56,13 +63,17 @@
       "machineCheckable": true,
       "authority": "general",
       "sourceId": "vuka-poslovni-upute",
-      "sourcePage": null,
+      "sourcePage": "str. 27",
       "quote": "Završni radovi pišu se računalom na papiru formata A4 (210 x 297 mm) s proredom 1,5.",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "cdd389a04f661585bb47dd26b7d36bb2c4ff3fce7a00ddf87091a9a485fbd64f",
-      "recommendedFixerId": "line-spacing-fixer",
-      "note": "Izvor imenuje specijalisticki diplomski strucni studij Poslovno upravljanje (Primjer 22, naslovna stranica zavrsnog rada specijalistickog studija); upute se odnose na Poslovni odjel Veleucilista u Karlovcu. Opseg: samo Poslovni odjel."
+      "note": "Izvor imenuje specijalisticki diplomski strucni studij Poslovno upravljanje (Primjer 22, naslovna stranica zavrsnog rada specijalistickog studija); upute se odnose na Poslovni odjel Veleucilista u Karlovcu. Opseg: samo Poslovni odjel. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika.",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "fixerId": "line-spacing-fixer",
+      "autoFixable": true
     },
     {
       "ruleId": "vuka-poslovni-specijalisticki--paper-size",
@@ -76,13 +87,17 @@
       "machineCheckable": true,
       "authority": "general",
       "sourceId": "vuka-poslovni-upute",
-      "sourcePage": null,
+      "sourcePage": "str. 27",
       "quote": "Završni radovi pišu se računalom na papiru formata A4 (210 x 297 mm) s proredom 1,5.",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "cdd389a04f661585bb47dd26b7d36bb2c4ff3fce7a00ddf87091a9a485fbd64f",
-      "recommendedFixerId": "paper-size-fixer",
-      "note": "Izvor imenuje specijalisticki diplomski strucni studij Poslovno upravljanje (Primjer 22, naslovna stranica zavrsnog rada specijalistickog studija); upute se odnose na Poslovni odjel Veleucilista u Karlovcu. Opseg: samo Poslovni odjel."
+      "note": "Izvor imenuje specijalisticki diplomski strucni studij Poslovno upravljanje (Primjer 22, naslovna stranica zavrsnog rada specijalistickog studija); upute se odnose na Poslovni odjel Veleucilista u Karlovcu. Opseg: samo Poslovni odjel. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika.",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "fixerId": "paper-size-fixer",
+      "autoFixable": true
     },
     {
       "ruleId": "vuka-poslovni-specijalisticki--footnote-size",
@@ -98,12 +113,15 @@
       "machineCheckable": true,
       "authority": "general",
       "sourceId": "vuka-poslovni-upute",
-      "sourcePage": null,
+      "sourcePage": "str. 27",
       "quote": "za bilješke (“fusnote“ ) odabrati veličinu slova 10",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "cdd389a04f661585bb47dd26b7d36bb2c4ff3fce7a00ddf87091a9a485fbd64f",
-      "note": "Izvor imenuje specijalisticki diplomski strucni studij Poslovno upravljanje (Primjer 22, naslovna stranica zavrsnog rada specijalistickog studija); upute se odnose na Poslovni odjel Veleucilista u Karlovcu. Opseg: samo Poslovni odjel."
+      "note": "Izvor imenuje specijalisticki diplomski strucni studij Poslovno upravljanje (Primjer 22, naslovna stranica zavrsnog rada specijalistickog studija); upute se odnose na Poslovni odjel Veleucilista u Karlovcu. Opseg: samo Poslovni odjel. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika.",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human"
     },
     {
       "ruleId": "vuka-poslovni-specijalisticki--heading-rules",
@@ -135,12 +153,15 @@
       "machineCheckable": true,
       "authority": "general",
       "sourceId": "vuka-poslovni-upute",
-      "sourcePage": null,
+      "sourcePage": "str. 27",
       "quote": "za naslove glava 16 bold te ih je potrebno pisati štampano, velikim slovima, a naslove poglavlja potrebno je pisati malim, pisanim slovima veličinom 14 bold, a potpoglavlja veličinom slova 12 bold također malim, pisanim slovima",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "cdd389a04f661585bb47dd26b7d36bb2c4ff3fce7a00ddf87091a9a485fbd64f",
-      "note": "Izvor imenuje specijalisticki diplomski strucni studij Poslovno upravljanje (Primjer 22, naslovna stranica zavrsnog rada specijalistickog studija); upute se odnose na Poslovni odjel Veleucilista u Karlovcu. Opseg: samo Poslovni odjel. Izvor imenuje dijelove rada rijecima (glave / poglavlja / potpoglavlja); vezanje na Wordove razine naslova 1/2/3 je citanje, ne prijepis."
+      "note": "Izvor imenuje specijalisticki diplomski strucni studij Poslovno upravljanje (Primjer 22, naslovna stranica zavrsnog rada specijalistickog studija); upute se odnose na Poslovni odjel Veleucilista u Karlovcu. Opseg: samo Poslovni odjel. Izvor imenuje dijelove rada rijecima (glave / poglavlja / potpoglavlja); vezanje na Wordove razine naslova 1/2/3 je citanje, ne prijepis. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika.",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human"
     }
   ]
 }

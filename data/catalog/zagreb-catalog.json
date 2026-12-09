@@ -248,6 +248,7 @@
           "Diplomski studiji Fakulteta strojarstva i brodogradnje",
           "Prijediplomski studiji Fakulteta strojarstva i brodogradnje (zavrsni rad)",
           "Doktorski studij Fakulteta strojarstva i brodogradnje",
+          "Poslijediplomski specijalistički studij FSB-a",
           "Opći profil fakulteta"
         ],
         "status": "partial"
@@ -273,6 +274,7 @@
           "Diplomski studiji Građevinskog fakulteta",
           "Prijediplomski studiji Građevinskog fakulteta (zavrsni rad)",
           "Doktorski studij Građevinskog fakulteta",
+          "Sveučilišni specijalistički studiji Građevinskog fakulteta",
           "Opći profil fakulteta"
         ],
         "status": "generic"
@@ -537,7 +539,8 @@
         "id": "cps",
         "programs": [
           "Konferencijsko prevođenje",
-          "Upravljanje krizama"
+          "Upravljanje krizama",
+          "Sveučilišni interdisciplinarni poslijediplomski specijalistički studij Ekoinženjerstvo"
         ],
         "name": "Centar za poslijediplomske studije",
         "status": "partial",
@@ -579,6 +582,7 @@
           "Sestrinstvo",
           "Medicina",
           "Diplomski sveucilisni studiji HKS",
+          "Sveučilišni specijalistički studiji Medicinskog fakulteta HKS",
           "Opći profil ustanove"
         ],
         "status": "research"
@@ -1053,7 +1057,10 @@
           "Dentalna medicina",
           "Javno zdravstvo",
           "Klinička medicina",
-          "Zdravstveno i ekološko inženjerstvo"
+          "Zdravstveno i ekološko inženjerstvo",
+          "Poslijediplomski specijalistički studij Promocija zdravlja i prevencija ovisnosti",
+          "Poslijediplomski specijalistički studij Menadžment u zdravstvu",
+          "Poslijediplomski specijalistički studij Psihijatrija"
         ]
       },
       {
@@ -1141,7 +1148,8 @@
         "status": "partial",
         "programs": [
           "Prijediplomski studiji EFST (zavrsni rad)",
-          "Diplomski studiji EFST"
+          "Diplomski studiji EFST",
+          "Sveučilišni specijalistički studiji Ekonomskog fakulteta u Splitu"
         ]
       },
       {
@@ -1243,6 +1251,7 @@
         "programs": [
           "Preddiplomski stručni studij (Sveučilišni odjel za stručne studije, Sveučilište u Splitu)",
           "Specijalistički diplomski stručni studij (Sveučilišni odjel za stručne studije, Sveučilište u Splitu)",
+          "Specijalistički diplomski stručni studiji OSS-a (odsjeci ELEN, STR, IT)",
           "Opći profil fakulteta"
         ]
       },
@@ -1406,7 +1415,8 @@
         "family": "social",
         "status": "partial",
         "programs": [
-          "Diplomski/integrirani studiji FOOZOS"
+          "Diplomski/integrirani studiji FOOZOS",
+          "Sveučilišni specijalistički studij Vođenje i upravljanje odgojno-obrazovnim ustanovama"
         ]
       },
       {
@@ -1508,7 +1518,8 @@
         "status": "partial",
         "programs": [
           "Prijediplomski studiji AUK Osijek (zavrsni rad)",
-          "Diplomski studiji AUK Osijek"
+          "Diplomski studiji AUK Osijek",
+          "Poslijediplomski specijalistički studij Odnosi s javnošću i komunikologija"
         ]
       }
     ]
@@ -1903,7 +1914,9 @@
           "Odjel sigurnosti i zastite (zavrsni rad, Karlovac)",
           "Odjel sigurnosti i zastite (diplomski rad, Karlovac)",
           "Odjel prehrambene tehnologije (zavrsni rad, Karlovac)",
-          "Odjel lovstva i zastite prirode (zavrsni rad, Karlovac)"
+          "Odjel lovstva i zastite prirode (zavrsni rad, Karlovac)",
+          "Poslovni odjel (specijalisticki diplomski rad, Karlovac)",
+          "Specijalisticki diplomski strucni studij Poslovno upravljanje (Karlovac)"
         ]
       }
     ]

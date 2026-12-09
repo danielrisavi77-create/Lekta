@@ -16,10 +16,15 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "fsb-obveze-specijalisticki-web",
-      "sourcePage": null,
+      "sourcePage": "odjeljak Predaja zavrsnog rada (mrezna stranica)",
       "quote": "Rad mora biti u jednostranom A4 formatu s normalnim fontom 12 pt, s 1,5 rednim proredom.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "6c80b15e3a1b54dbec29ed9f0896a72ad8aa0fa0bb8cbd767198eacf0b9c7548",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Izvor nije PDF: sourcePage je lokator odjeljka, citat je podniz jednog odlomka teksta snimke. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "fsb-specijalisticki--font-size",
@@ -35,10 +40,15 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "fsb-obveze-specijalisticki-web",
-      "sourcePage": null,
+      "sourcePage": "odjeljak Predaja zavrsnog rada (mrezna stranica)",
       "quote": "Rad mora biti u jednostranom A4 formatu s normalnim fontom 12 pt, s 1,5 rednim proredom.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "6c80b15e3a1b54dbec29ed9f0896a72ad8aa0fa0bb8cbd767198eacf0b9c7548",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Izvor nije PDF: sourcePage je lokator odjeljka, citat je podniz jednog odlomka teksta snimke. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     },
     {
       "ruleId": "fsb-specijalisticki--line-spacing",
@@ -52,10 +62,15 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "fsb-obveze-specijalisticki-web",
-      "sourcePage": null,
+      "sourcePage": "odjeljak Predaja zavrsnog rada (mrezna stranica)",
       "quote": "Rad mora biti u jednostranom A4 formatu s normalnim fontom 12 pt, s 1,5 rednim proredom.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "6c80b15e3a1b54dbec29ed9f0896a72ad8aa0fa0bb8cbd767198eacf0b9c7548",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Izvor nije PDF: sourcePage je lokator odjeljka, citat je podniz jednog odlomka teksta snimke. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
     }
   ]
 }

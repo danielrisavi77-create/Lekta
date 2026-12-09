@@ -1,5 +1,8 @@
 {
   "faculty": "grad",
+  "catalogPrograms": [
+    "Sveučilišni specijalistički studiji Građevinskog fakulteta"
+  ],
   "sources": [
     {
       "id": "grad-predlozak-specijalisticki",
@@ -27,11 +30,11 @@
       ],
       "status": "partial",
       "profileLabel": "GRAD · sveučilišni specijalistički rad",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-09",
       "documentDate": "Datum predloška nije naveden.",
       "rules": {},
       "facts": [],
-      "note": "Opseg: specijalistički radovi Građevinskog fakulteta (službeni Word predložak). Margine: predložak navodi lijevu i desnu 2,5 cm i gornju i donju 2,5 cm u dva odvojena odlomka; citat uz margins pokriva lijevu i desnu. Naslovnice imaju drugačije margine. Nacrt, scored=false.",
+      "note": "Opseg: specijalistički radovi Građevinskog fakulteta (službeni Word predložak). Margine: predložak navodi lijevu i desnu 2,5 cm i gornju i donju 2,5 cm u dva odvojena odlomka; citat uz margins pokriva lijevu i desnu. Naslovnice imaju drugačije margine. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
       "sources": [
         {
           "title": "Predložak za formalno oblikovanje specijalističkog rada (Građevinski fakultet Sveučilišta u Zagrebu)",
@@ -42,10 +45,12 @@
         "Predložak za formalno oblikovanje specijalističkog rada (Građevinski fakultet Sveučilišta u Zagrebu)"
       ],
       "ruleAuthority": "official-program-guidelines",
-      "normativeScope": [],
-      "advisoryScope": [
-        "A4, Titillium 12, prored 1,15, margine 2,5 cm",
+      "normativeScope": [
+        "A4, Titillium 12, prored 1,15",
         "Numeracija arapskim brojevima od 1. poglavlja"
+      ],
+      "advisoryScope": [
+        "Margine 2,5 cm (citat obuhvaca samo lijevu i desnu marginu)"
       ]
     }
   ]
