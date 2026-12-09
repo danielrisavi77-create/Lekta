@@ -1,0 +1,62 @@
+{
+  "faculty": "vuv",
+  "institution": "vuv",
+  "catalogPrograms": [],
+  "sources": [
+    {
+      "id": "vuv-upute-seminarski-2025",
+      "kind": "guidelines",
+      "title": "Upute za pripremu i pisanje seminarskog rada, strucni prijediplomski i strucni diplomski studij (Veleuciliste u Virovitici, 2025.)",
+      "url": "https://vuv.hr/wp-content/uploads/2025/03/UPUTE-ZA-PRIPREMU-I-PISANJE-SEMINARSKOG-RADA-2025-final-1.pdf",
+      "publisher": "Veleuciliste u Virovitici",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/vuv/vuv-upute-seminarski-2025.pdf",
+      "snapshotHash": "45c25ab80cef759e43a0d9c90329565a6c4b39443b82f921d151fa509ecd8cd7",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Autoritet: program-page (upute za strucni prijediplomski i strucni diplomski studij). Tekstualni PDF, 22 stranice, datiran 2025-03-13; nadmasuje inacicu 2022/23 istog dokumenta (ista pravila, 2025 dodaje endnote i popis alata umjetne inteligencije). Citiranje: autor-godina:str uz APA kao zamjenu, zato citation-style nije draftan."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "vuv-seminarski",
+      "unitId": "vuv",
+      "programs": [
+        "Stručni prijediplomski i stručni diplomski studiji (Veleučilište u Virovitici, seminarski rad)"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "Veleuciliste u Virovitici, seminarski rad",
+      "verifiedAt": null,
+      "documentDate": "2025-03-13",
+      "rules": {},
+      "facts": [],
+      "note": "NACRT, bez bodovanja. Opseg: 'Osnovni parametri za pisanje seminarskog rada' (t. 2.1) za stručni prijediplomski i stručni diplomski studij. Proturjecje s inacicom 2022/23 nema u vrijednostima, vrijedi 2025 (novija). Citiranje (autor-godina:stranica, APA za nepokrivene primjere) nije draftano kao citation-style. Required-sections nije draftan (struktura je numerirani popis).",
+      "sources": [
+        {
+          "title": "Upute za pripremu i pisanje seminarskog rada, strucni prijediplomski i strucni diplomski studij (Veleuciliste u Virovitici, 2025.)",
+          "url": "https://vuv.hr/wp-content/uploads/2025/03/UPUTE-ZA-PRIPREMU-I-PISANJE-SEMINARSKOG-RADA-2025-final-1.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za pripremu i pisanje seminarskog rada, strucni prijediplomski i strucni diplomski studij (Veleuciliste u Virovitici, 2025.)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [],
+      "advisoryScope": [
+        "Format papira",
+        "Margine",
+        "Prored",
+        "Prored fusnota",
+        "Vrsta slova",
+        "Velicina slova",
+        "Velicina slova fusnote",
+        "Obostrano poravnanje",
+        "Numeracija stranica",
+        "Opseg rada"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "profileId": "vnt-seminarski",
+  "entries": [
+    {
+      "ruleId": "vnt-seminarski--font-size",
+      "modality": "recommendation",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "font-size",
+      "value": [
+        12
+      ],
+      "category": "format",
+      "label": "Velicina slova",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vnt-upute-seminarski-2012",
+      "sourcePage": null,
+      "quote": "Preporučuje se veličina slova 12, font Times New Roman, prored 1,5 te poravnanje uz oba ruba stranice.",
+      "status": "draft",
+      "scored": false,
+      "autoFixable": false,
+      "lastVerified": null,
+      "reviewedBy": null
+    },
+    {
+      "ruleId": "vnt-seminarski--font",
+      "modality": "recommendation",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "font",
+      "value": [
+        "Times New Roman"
+      ],
+      "category": "format",
+      "label": "Vrsta slova",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vnt-upute-seminarski-2012",
+      "sourcePage": null,
+      "quote": "Preporučuje se veličina slova 12, font Times New Roman, prored 1,5 te poravnanje uz oba ruba stranice.",
+      "status": "draft",
+      "scored": false,
+      "autoFixable": false,
+      "lastVerified": null,
+      "reviewedBy": null
+    },
+    {
+      "ruleId": "vnt-seminarski--line-spacing",
+      "modality": "recommendation",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "line-spacing",
+      "value": 1.5,
+      "category": "format",
+      "label": "Prored",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vnt-upute-seminarski-2012",
+      "sourcePage": null,
+      "quote": "Preporučuje se veličina slova 12, font Times New Roman, prored 1,5 te poravnanje uz oba ruba stranice.",
+      "status": "draft",
+      "scored": false,
+      "autoFixable": false,
+      "lastVerified": null,
+      "reviewedBy": null
+    },
+    {
+      "ruleId": "vnt-seminarski--justify",
+      "modality": "recommendation",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "justify",
+      "value": true,
+      "category": "format",
+      "label": "Obostrano poravnanje",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vnt-upute-seminarski-2012",
+      "sourcePage": null,
+      "quote": "Preporučuje se veličina slova 12, font Times New Roman, prored 1,5 te poravnanje uz oba ruba stranice.",
+      "status": "draft",
+      "scored": false,
+      "autoFixable": false,
+      "lastVerified": null,
+      "reviewedBy": null
+    },
+    {
+      "ruleId": "vnt-seminarski--page-count",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "page-count",
+      "value": {
+        "min": 15,
+        "max": 20
+      },
+      "category": "scope",
+      "label": "Opseg rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vnt-upute-seminarski-2012",
+      "sourcePage": null,
+      "quote": "Opseg seminarskog rada obuhvaća 15 do 20 stranica.",
+      "status": "draft",
+      "scored": false,
+      "autoFixable": false,
+      "lastVerified": null,
+      "reviewedBy": null
+    }
+  ]
+}
