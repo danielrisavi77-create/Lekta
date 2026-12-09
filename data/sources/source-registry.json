@@ -3988,5 +3988,31 @@
     "validityClass": "volatile",
     "lastChecked": "2026-10-05",
     "note": "Snimka identitetskog dokaza Upisnika (workflow lekta-upisnik-identitet). Point-in-time; citat provjerava gard citata u snimci."
+  },
+  {
+    "id": "fooz-upute-seminarski-2023",
+    "kind": "guidelines",
+    "title": "Upute za pisanje seminarskih, zavrsnih i diplomskih radova za studentice i studente Fakulteta za odgojne i obrazovne znanosti (Pula, rujan 2023.)",
+    "url": "https://fooz.unipu.hr/_download/repository/Upute%20za%20pisanje%20seminarskih%2C%20zavr%C5%A1nih%20i%20diplomskih%20radova.pdf",
+    "publisher": "Fakultet za odgojne i obrazovne znanosti, Pula, Sveuciliste Jurja Dobrile u Puli",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/foozpu/fooz-upute-seminarski-2023.pdf",
+    "snapshotHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "27 str., tekstni sloj. Fakultetske upute; odjeljak SEMINARSKI RADOVI (PDF str. 3 do 5) propisuje oblikovanje izricito za seminarski rad. Novije od fooz-upute-radovi (.doc, zavrsni/diplomski); vrijednosti (Arial 12, prored 1,5, margine 2,5) se ne razilaze. APA stil je u uputama naveden izricito samo za zavrsne i diplomske radove, pa citation-style nije u nacrtu. Uvlaka prvog retka 1 cm nema checkId."
+  },
+  {
+    "id": "fet-naputak-seminarski-2016",
+    "kind": "guidelines",
+    "title": "Naputak o izradi seminarskog rada (Fakultet ekonomije i turizma Dr. Mijo Mirkovic, Pula)",
+    "url": "https://fet.unipu.hr/_download/repository/studosi-dokumenti/Naputak_o_seminarskom_radu.pdf",
+    "publisher": "Fakultet ekonomije i turizma Dr. Mijo Mirkovic, Pula, Sveuciliste Jurja Dobrile u Puli",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/fetpu/fet-naputak-seminarski-2016.pdf",
+    "snapshotHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "8 str., tekstni sloj, metapodaci 2016-04-25. Naslov dokumenta u metapodacima: 2.3.Naputak o seminarskom radu. Starije uputstvo istog odjela (Upute za pisanje seminara final, 2014-10, Times New Roman 12) razilazi se u fontu; vrijedi novije (Arial). Citiranje: Chicago ILI Harvard po izboru studenta, pa citation-style nije u nacrtu. Opseg 10 do 15 str. je preporuka. Dokument oznacava samo obrasce naslovnica kao preporuku (Prilog 1 i 2), ne tehnicko uredjenje."
   }
 ]

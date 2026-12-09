@@ -1,0 +1,43 @@
+{
+  "faculty": "unidu",
+  "institution": "unidu",
+  "catalogPrograms": [],
+  "sources": [],
+  "profiles": [
+    {
+      "id": "unidu-fepr-seminarski",
+      "unitId": "unidu",
+      "programs": [
+        "Fakultet elektrotehnike i primijenjenog racunarstva (seminarski rad, Dubrovnik)"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "Sveuciliste u Dubrovniku, FEPR, seminarski rad",
+      "verifiedAt": null,
+      "documentDate": "2024-10-01",
+      "rules": {},
+      "facts": [],
+      "note": "NACRT (val 2), opseg: samo Fakultet elektrotehnike i primijenjenog racunarstva (predlozak za ocjenske radove). OVISNOST: izvor unidu-fepr-predlozak-ocjenski-2024 dodaje grana wave1/st-du (registar + snimka); ovaj spec ga namjerno ne duplicira, spojiti nakon nje. Predlozak izricito imenuje seminarski rad ali NE propisuje font, velicinu, prored ni margine, pa nacrt ima samo strukturne i prikazne tvrdnje. \"rules\" je namjerno prazno do odluke vlasnika.",
+      "sources": [
+        {
+          "title": "Predlozak za ocjenske radove (seminarski, zavrsni, diplomski), FEPR, 2024-10",
+          "url": "https://www.unidu.hr/wp-content/plugins/quarascope/download.php?file=25910"
+        }
+      ],
+      "sourceHierarchy": [
+        "Predlozak za ocjenske radove (seminarski, zavrsni, diplomski), FEPR, 2024-10"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Automatski sadrzaj",
+        "Numeriranje stranica",
+        "Uvod",
+        "Natpis tablice iznad, slike ispod"
+      ],
+      "advisoryScope": []
+    }
+  ],
+  "ledger": []
+}
