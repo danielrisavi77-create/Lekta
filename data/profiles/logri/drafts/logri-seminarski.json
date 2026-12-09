@@ -1,0 +1,186 @@
+{
+  "profileId": "logri-seminarski",
+  "entries": [
+    {
+      "ruleId": "logri-seminarski--font",
+      "modality": "recommendation",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "font",
+      "value": [
+        "Arial",
+        "Calibri",
+        "Times New Roman"
+      ],
+      "category": "format",
+      "label": "Vrsta slova (preporuka, primjeri)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "logri-smjernice-radovi",
+      "sourcePage": null,
+      "quote": "FONT: preporuča se upotreba fonta koji podržava znakove hrvatske latinice (npr. Arial, Calibri, Times New Roman)",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "logri-seminarski--font-size",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "font-size",
+      "value": [
+        12
+      ],
+      "category": "format",
+      "label": "Velicina slova",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "logri-smjernice-radovi",
+      "sourcePage": null,
+      "quote": "VELIČINA FONTA: 12",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "logri-seminarski--line-spacing",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "line-spacing",
+      "value": 1.5,
+      "category": "format",
+      "label": "Prored",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "logri-smjernice-radovi",
+      "sourcePage": null,
+      "quote": "PRORED: 1,5 pt",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "logri-seminarski--margins",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "margins",
+      "value": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "category": "format",
+      "label": "Margine",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "logri-smjernice-radovi",
+      "sourcePage": null,
+      "quote": "MARGINE: Normalne (2.5 cm vrh, 2.5 cm dno, 2.5 cm lijevo i 2.5 cm desno)",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "logri-seminarski--justify",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "justify",
+      "value": true,
+      "category": "format",
+      "label": "Obostrano poravnanje",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "logri-smjernice-radovi",
+      "sourcePage": null,
+      "quote": "PORAVNANJE TEKSTA: obostrano",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "logri-seminarski--page-numbers",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "page-numbers",
+      "value": true,
+      "category": "format",
+      "label": "Numeriranje stranica (dolje desno)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "logri-smjernice-radovi",
+      "sourcePage": null,
+      "quote": "NUMERIRANJE: dolje desno (naslovna stranica se ne numerira)",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "logri-seminarski--required-sections",
+      "modality": "recommendation",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "required-sections",
+      "value": [
+        {
+          "key": "intro",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "razrada",
+          "label": "Razrada teme",
+          "terms": [
+            "Razrada teme",
+            "Razrada"
+          ]
+        },
+        {
+          "key": "conclusion",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak",
+            "Zaključci"
+          ]
+        },
+        {
+          "key": "refs",
+          "label": "Literatura",
+          "terms": [
+            "Literatura"
+          ]
+        }
+      ],
+      "category": "structure",
+      "label": "Dijelovi seminarskog rada (u pravilu)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "logri-smjernice-radovi",
+      "sourcePage": null,
+      "quote": "studentski seminarski radovi u pravilu se sastoje od: Uvoda, Razrade teme (nekoliko potpoglavlja), Zaključka i Literature",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "logri-seminarski--citation-style",
+      "modality": "recommendation",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "citation-style",
+      "value": "apa7",
+      "category": "citation",
+      "label": "Stil citiranja (APA, preporuka)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "logri-smjernice-radovi",
+      "sourcePage": null,
+      "quote": "Prilikom navođenja literature preporuča se koristiti APA standard/stil za citiranje, parafraziranje i popisivanje literature i izvora",
+      "status": "draft",
+      "scored": false
+    }
+  ],
+  "generatedAt": "2026-12-09",
+  "source": "Smjernice za pisanje i oblikovanje studentskih radova (Fakultet za logopediju Rijeka)",
+  "note": "Nacrt. Izvor je vec snimljen (logri-smjernice-radovi, Smjernice za izradu pisanih studentskih radova, studeni 2020.). Naslovnica izvora glasi \"Preddiplomski studij Logopedija\", a seminarski rad se izricito spominje samo u dijelovima rada (\"u pravilu\"); oblikovanje je dano opcenito za pisane studentske radove. Catalog ima samo diplomski program pa je preddiplomski dodan kao catalogPrograms. Provjeriti vrijedi li ista smjernica i za diplomski studij (postojeci logri-diplomski je koristi bez te napomene). Bez sourcePage."
+}

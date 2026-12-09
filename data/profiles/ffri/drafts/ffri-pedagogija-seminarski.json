@@ -1,0 +1,121 @@
+{
+  "profileId": "ffri-pedagogija-seminarski",
+  "entries": [
+    {
+      "ruleId": "ffri-pedagogija-seminarski--font",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "font",
+      "value": [
+        "Calibri",
+        "Times New Roman",
+        "Arial"
+      ],
+      "category": "format",
+      "label": "Vrsta slova (dopušten skup)",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "ffri-ped-upute-pisani-radovi-2017",
+      "sourcePage": null,
+      "quote": "jasan, čitljiv, podržava HR znakove (Calibri, Times New Roman, Arial)",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "ffri-pedagogija-seminarski--font-size",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "font-size",
+      "value": [
+        12
+      ],
+      "category": "format",
+      "label": "Velicina slova",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "ffri-ped-upute-pisani-radovi-2017",
+      "sourcePage": null,
+      "quote": "12 pt",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "ffri-pedagogija-seminarski--line-spacing",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "line-spacing",
+      "value": 1.5,
+      "category": "format",
+      "label": "Prored",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "ffri-ped-upute-pisani-radovi-2017",
+      "sourcePage": null,
+      "quote": "1,5 pt",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "ffri-pedagogija-seminarski--margins",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "margins",
+      "value": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "category": "format",
+      "label": "Margine",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "ffri-ped-upute-pisani-radovi-2017",
+      "sourcePage": null,
+      "quote": "2,5 cm",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "ffri-pedagogija-seminarski--page-numbers",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "page-numbers",
+      "value": true,
+      "category": "format",
+      "label": "Numeriranje stranica (od stranice 2)",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "ffri-ped-upute-pisani-radovi-2017",
+      "sourcePage": null,
+      "quote": "numeriranje stranica u dokumentu započinje nakon naslovne stranice (stranica br. 2)",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "ffri-pedagogija-seminarski--citation-style",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "citation-style",
+      "value": "apa7",
+      "category": "citation",
+      "label": "Stil citiranja (APA)",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "ffri-ped-upute-pisani-radovi-2017",
+      "sourcePage": null,
+      "quote": "prilikom navođenja literature koristi se APA standard",
+      "status": "draft",
+      "scored": false
+    }
+  ],
+  "generatedAt": "2026-12-09",
+  "source": "Upute za izradu pisanih studentskih radova (Odsjek za pedagogiju, FFRI, 2017.)",
+  "note": "Nacrt. Izvor (Odsjek za pedagogiju, 2017.) opca je uputa za pisane studentske radove koja izricito navodi seminarske (\"Prilikom pisanja seminarskih i drugih pisanih radova\"). Citati su celije tablice na str. 2 (oznake FONT SLOVA, VELICINA FONTA, PRORED, MARGINE stoje ispred citirane vrijednosti). Font je skup dopustenih vrijednosti; poravnanje (\"obostrano ili po lijevoj margini\") nije draftano jer je izbor. Opseg: odsjek pedagogije, ne cijeli FFRI. Bez sourcePage, ceka covjeka."
+}
