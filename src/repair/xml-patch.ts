@@ -2190,6 +2190,21 @@ export function withAddedAttribute(openingTag: string, attribute: string): strin
     : openingTag.replace(/>$/, ` ${attribute}>`);
 }
 
+/**
+ * `word/settings.xml` s `<w:updateFields w:val="true"/>`: Word pri otvaranju osvjezi polja oznacena
+ * s `w:dirty`. Vraca ISTI niz kad je postavka vec ukljucena, `null` kad korijen `w:settings` nije
+ * prepoznat. Dijele ga `field-integrity-fixer` i `toc-field-fixer`.
+ */
+export function withUpdateFieldsOnOpen(settings: string): string | null {
+  if (/<w:updateFields\b/i.test(settings)) {
+    return /<w:updateFields\b[^>]*w:val=["']true["']/i.test(settings) ? settings : settings.replace(/<w:updateFields\b[^>]*>/i, '<w:updateFields w:val="true"/>');
+  }
+  const close = settings.lastIndexOf('</w:settings>');
+  if (close >= 0) return `${settings.slice(0, close)}<w:updateFields w:val="true"/>${settings.slice(close)}`;
+  if (!/<w:settings\b[^>]*\/>/i.test(settings)) return null;
+  return settings.replace(/<w:settings\b([^>]*)\/>/i, '<w:settings$1><w:updateFields w:val="true"/></w:settings>');
+}
+
 /** Označi postojeće TOC polje za osvježavanje nakon promjene Heading stilova. */
 export function markTocFieldsDirty(documentXml: string): { xml: string; applied: boolean } {
   const regions = documentXml.match(

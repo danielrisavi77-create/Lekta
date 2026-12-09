@@ -45,6 +45,8 @@
 // Sve izvan ciljanih atributa ostaje bajt-identicno (isti regex-patch pristup
 // kao xml-patch.ts, bez DOM round-tripa).
 
+import { floatingLayoutRanges, insideFloatingLayout } from './floating-layout-zone.ts';
+
 export interface RunLevelOptions {
   /** Ukloni w:ascii/w:hAnsi(+Theme) override-e fonta u runovima. */
   stripFontName?: boolean;
@@ -447,8 +449,10 @@ function paragraphSkipper(
   // namjerno dizajniranu tipografiju u odlomcima BEZ pStyle-a; da ih se cisti
   // kao tijelo, splostila bi se najvidljivija stranica rada. Preskacu se cijeli.
   const sdt = balancedRanges(documentXml, 'w:sdt');
+  const floating = floatingLayoutRanges(documentXml);
   return (paragraph: string, offset: number): boolean => {
     if (insideRanges(offset, txbx)) return true; // tekstualni okvir
+    if (insideFloatingLayout(offset, floating)) return true; // zona plutajucih okvira (floating-layout-zone.ts)
     if (insideRanges(offset, sdt)) return true; // sdt (naslovnica/kontrola)
     if (paragraph.includes('<w:txbxContent')) return true;
     if (inFixedFrame(paragraph)) return true; // okvir fiksne visine
@@ -488,6 +492,8 @@ export function stripDirectFormatting(documentXml: string, opts: RunLevelOptions
   // namjerno dizajniranu tipografiju u odlomcima BEZ pStyle-a; da ih se cisti
   // kao tijelo, splostila bi se najvidljivija stranica rada. Preskacu se cijeli.
   const sdt = balancedRanges(documentXml, 'w:sdt');
+  // Prazni odlomci i sidra izmedju plutajucih okvira drze okvire na mjestu (vub, 2026-12-09).
+  const floating = floatingLayoutRanges(documentXml);
   let paragraphsTouched = 0;
   let runsTouched = 0;
 
@@ -512,6 +518,7 @@ export function stripDirectFormatting(documentXml: string, opts: RunLevelOptions
   // jedan. Zadnji znak prije ">" zato ne smije biti "/".
   const newXml = documentXml.replace(/<w:p(?:\s[^>]*[^/>])?>[\s\S]*?<\/w:p>/g, (paragraph, offset: number) => {
     if (insideRanges(offset, txbx)) return paragraph; // tekstualni okvir: preskoci
+    if (insideFloatingLayout(offset, floating)) return paragraph; // zona plutajucih okvira: preskoci
     if (insideRanges(offset, sdt)) return paragraph; // sdt (naslovnica/kontrola): preskoci
     // Odlomak koji SADRZI tekstualni okvir: moze nositi VLASTITE ugnjezdene
     // odlomke (tekstualni okvir NIJE run-razine po shemi), pa bi non-greedy
