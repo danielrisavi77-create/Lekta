@@ -1,8 +1,8 @@
 {
-  "note": "Zatecene brojke uskladjivanja programa i profila (P1-4). Test trazi JEDNAKOST, ne samo gornju granicu: regresija pada, ali i napredak mora biti upisan ovdje, pa se promjena ne moze dogoditi tiho. Katalog je prosiren za pet sastavnica (cps, mvi, geoteh, agromed, hig), a devet novih parcijalnih profila ukljuceno je u kanonski izvor. Programski registar tih sastavnica jos nije prosiren. profilesUnitNotInRegistry smanjen je za jedan jer je uklonjen mef-specijalisticki bez izvora i drafta.",
-  "measuredAt": "2026-09-25",
-  "unitsWithoutPrograms": 137,
-  "profilesUnitNotInRegistry": 400,
+  "note": "Zatecene brojke uskladjivanja programa i profila (P1-4). Test trazi JEDNAKOST, ne samo gornju granicu: regresija pada, ali i napredak mora biti upisan ovdje, pa se promjena ne moze dogoditi tiho. Katalog je prosiren za pet sastavnica (cps, mvi, geoteh, agromed, hig), a devet novih parcijalnih profila ukljuceno je u kanonski izvor. Programski registar tih sastavnica jos nije prosiren. profilesUnitNotInRegistry smanjen je za jedan jer je uklonjen mef-specijalisticki bez izvora i drafta. 2026-12-09 (integracija profila, val 1 do 3): katalog je dobio instituciju ebus (138. jedinica bez programa u registru), a 77 novih profila u jedinicama izvan programskog registra podiglo je profilesUnitNotInRegistry s 400 na 477. Jednakost ostaje.",
+  "measuredAt": "2026-12-09",
+  "unitsWithoutPrograms": 138,
+  "profilesUnitNotInRegistry": 477,
   "profilesUnclaimedInCoveredUnits": 6,
   "programsPendingPort": 0,
   "upisnikSynced": false

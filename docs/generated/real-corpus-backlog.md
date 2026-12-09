@@ -2,7 +2,18 @@
 
 > Profili bez ijednog stvarnog DOCX uzorka za real-corpus testiranje, rangirani silazno po broju ponudjenih repair opcija (offeredOptionCount) - gdje bi sljedeci stvarni uzorak najvise vrijedio. Izvor: docs/generated/faculty-matrix.json (`npm run repair-faculty-matrix`).
 
-Ukupno profila bez uzorka: **418/423**.
+Ukupno profila bez uzorka: **495/500**.
+
+## Akademija dramske umjetnosti (adu)
+
+- **adu-snimanje-diplomski** — 6 ponudjenih opcija
+- **adu-montaza-diplomski** — 5 ponudjenih opcija
+- **adu-dramaturgija-diplomski** — 0 ponudjenih opcija
+- **adu-ftv-rezija-diplomski** — 0 ponudjenih opcija
+- **adu-gluma-diplomski** — 0 ponudjenih opcija
+- **adu-kazalisna-rezija-diplomski** — 0 ponudjenih opcija
+- **adu-opci-diplomski** — 0 ponudjenih opcija
+- **adu-produkcija-diplomski** — 0 ponudjenih opcija
 
 ## Sveučilište Algebra Bernays (algebra)
 
@@ -10,10 +21,12 @@ Ukupno profila bez uzorka: **418/423**.
 - **algebra-diplomski-odnosi-s-javnoscu** — 6 ponudjenih opcija
 - **algebra-specijalisticki** — 6 ponudjenih opcija
 - **algebra-zavrsni** — 6 ponudjenih opcija
+- **algebra-bernays-seminarski** — 5 ponudjenih opcija
 
 ## Akademija likovnih umjetnosti (alu)
 
 - **alu-konzerviranje-diplomski** — 6 ponudjenih opcija
+- **alu-konzerviranje-seminarski** — 6 ponudjenih opcija
 - **alu-diplomski** — 2 ponudjenih opcija
 - **alu-kiparstvo-diplomski** — 2 ponudjenih opcija
 - **alu-slikarstvo-diplomski** — 1 ponudjenih opcija
@@ -42,21 +55,31 @@ Ukupno profila bez uzorka: **418/423**.
 
 - **efri-diplomski** — 6 ponudjenih opcija
 - **efri-zavrsni** — 6 ponudjenih opcija
+- **efri-doktorski** — 3 ponudjenih opcija
 - **efri-specijalisticki** — 0 ponudjenih opcija
+
+## Ekonomski fakultet u Splitu (efst)
+
+- **efst-specijalisticki** — 6 ponudjenih opcija
+- **efst-diplomski** — 5 ponudjenih opcija
+- **efst-opci-akademski-rad** — 5 ponudjenih opcija
+- **efst-seminarski** — 5 ponudjenih opcija
+- **efst-zavrsni** — 5 ponudjenih opcija
 
 ## Ekonomski fakultet (efzg)
 
 - **efzg-diplomski** — 6 ponudjenih opcija
+- **efzg-seminarski** — 6 ponudjenih opcija
 - **efzg-specijalisticki** — 6 ponudjenih opcija
 - **efzg-strucni-racunovodstvo** — 6 ponudjenih opcija
 - **efzg-zavrsni** — 6 ponudjenih opcija
-- **efzg-doktorski** — 5 ponudjenih opcija
-- **efzg-seminarski** — 3 ponudjenih opcija
+- **efzg-doktorski** — 4 ponudjenih opcija
 
 ## Fakultet agrobiotehničkih znanosti Osijek (fazos)
 
 - **fazos-diplomski** — 6 ponudjenih opcija
 - **fazos-zavrsni** — 6 ponudjenih opcija
+- **fazos-doktorski** — 3 ponudjenih opcija
 
 ## Fakultet za dentalnu medicinu i zdravstvo Osijek (fdmz)
 
@@ -64,21 +87,26 @@ Ukupno profila bez uzorka: **418/423**.
 
 ## Filozofski fakultet Osijek (ffos)
 
+- **ffos-informatologija-diplomski** — 6 ponudjenih opcija
+- **ffos-informatologija-zavrsni** — 6 ponudjenih opcija
+- **ffos-knjizevnost-doktorski** — 6 ponudjenih opcija
 - **ffos-psihologija-diplomski** — 6 ponudjenih opcija
 - **ffos-diplomski** — 5 ponudjenih opcija
+- **ffos-jezikoslovlje-doktorski** — 5 ponudjenih opcija
+- **ffos-pedagogija-doktorski** — 5 ponudjenih opcija
 - **ffos-povijest-diplomski** — 5 ponudjenih opcija
 - **ffos-povijest-zavrsni** — 5 ponudjenih opcija
 - **ffos-psihologija-zavrsni** — 5 ponudjenih opcija
 - **ffos-zavrsni** — 5 ponudjenih opcija
 - **ffos-germanistika-diplomski** — 4 ponudjenih opcija
 - **ffos-germanistika-zavrsni** — 4 ponudjenih opcija
-- **ffos-informatologija-diplomski** — 4 ponudjenih opcija
-- **ffos-informatologija-zavrsni** — 4 ponudjenih opcija
+- **ffos-informatologija-seminarski** — 4 ponudjenih opcija
 
 ## Filozofski fakultet u Rijeci (ffri)
 
 - **ffri-diplomski** — 6 ponudjenih opcija
 - **ffri-germanistika-diplomski** — 6 ponudjenih opcija
+- **ffri-germanistika-seminarski** — 6 ponudjenih opcija
 - **ffri-germanistika-zavrsni** — 6 ponudjenih opcija
 - **ffri-kroatistika-zavrsni** — 6 ponudjenih opcija
 - **ffri-kulturalni-diplomski** — 6 ponudjenih opcija
@@ -86,6 +114,8 @@ Ukupno profila bez uzorka: **418/423**.
 - **ffri-povum-diplomski** — 5 ponudjenih opcija
 - **ffri-povum-zavrsni** — 5 ponudjenih opcija
 - **ffri-psihologija-diplomski** — 5 ponudjenih opcija
+- **ffri-doktorski** — 3 ponudjenih opcija
+- **ffri-pedagogija-seminarski** — 0 ponudjenih opcija
 
 ## Filozofski fakultet (ffzg)
 
@@ -97,13 +127,18 @@ Ukupno profila bez uzorka: **418/423**.
 - **ffzg-psihologija-diplomski** — 5 ponudjenih opcija
 - **ffzg-sociologija-diplomski** — 5 ponudjenih opcija
 - **ffzg-arheologija-graduate** — 4 ponudjenih opcija
+- **ffzg-arheologija-seminarski** — 4 ponudjenih opcija
+- **ffzg-doktorski** — 4 ponudjenih opcija
+- **ffzg-etnologija-seminarski** — 4 ponudjenih opcija
+- **ffzg-svedski-zavrsni** — 4 ponudjenih opcija
+- **ffzg-skandinavistika-seminarski** — 3 ponudjenih opcija
 - **ffzg-informacijske-zavrsni** — 1 ponudjenih opcija
-- **ffzg-svedski-zavrsni** — 0 ponudjenih opcija
 
 ## Fakultet za menadžment u turizmu i ugostiteljstvu, Opatija (fmtu)
 
 - **fmtu-diplomski** — 6 ponudjenih opcija
 - **fmtu-zavrsni** — 6 ponudjenih opcija
+- **fmtu-doktorski** — 3 ponudjenih opcija
 
 ## Fakultet zdravstvenih studija u Rijeci (fzsri)
 
@@ -119,16 +154,18 @@ Ukupno profila bez uzorka: **418/423**.
 
 - **grf-zavrsni** — 6 ponudjenih opcija
 - **grf-diplomski** — 5 ponudjenih opcija
-- **grf-doktorski** — 5 ponudjenih opcija
+- **grf-doktorski** — 4 ponudjenih opcija
 
 ## Hrvatsko katoličko sveučilište (hks)
 
 - **hks-diplomski** — 6 ponudjenih opcija
+- **hks-medicinski-specijalisticki** — 5 ponudjenih opcija
 
 ## Kemijsko-tehnološki fakultet u Splitu (ktfst)
 
 - **ktfst-diplomski** — 6 ponudjenih opcija
 - **ktfst-zavrsni** — 6 ponudjenih opcija
+- **ktfst-doktorski** — 5 ponudjenih opcija
 
 ## Medicinski fakultet Osijek (mefos)
 
@@ -138,8 +175,8 @@ Ukupno profila bez uzorka: **418/423**.
 ## Medicinski fakultet u Splitu (mefst)
 
 - **mefst-diplomski** — 6 ponudjenih opcija
-- **mefst-doktorski** — 0 ponudjenih opcija
-- **mefst-tribe-doktorski** — 0 ponudjenih opcija
+- **mefst-doktorski** — 4 ponudjenih opcija
+- **mefst-tribe-doktorski** — 1 ponudjenih opcija
 
 ## Međimursko veleučilište u Čakovcu (mev)
 
@@ -153,9 +190,11 @@ Ukupno profila bez uzorka: **418/423**.
 - **pmf-fizika-graduate** — 5 ponudjenih opcija
 - **pmf-geografija-diplomski** — 5 ponudjenih opcija
 - **pmf-biologija-graduate** — 4 ponudjenih opcija
+- **pmf-biologija-zavrsni** — 4 ponudjenih opcija
+- **pmf-doktorski** — 4 ponudjenih opcija
 - **pmf-geologija-graduate** — 3 ponudjenih opcija
-- **pmf-biologija-zavrsni** — 0 ponudjenih opcija
-- **pmf-geologija-zavrsni** — 0 ponudjenih opcija
+- **pmf-geologija-seminarski** — 3 ponudjenih opcija
+- **pmf-geologija-zavrsni** — 3 ponudjenih opcija
 
 ## Pravni fakultet (pravo)
 
@@ -185,6 +224,8 @@ Ukupno profila bez uzorka: **418/423**.
 ## Veleučilište RRiF (rrif)
 
 - **rrif-zavrsni** — 6 ponudjenih opcija
+- **rrif-seminarski** — 5 ponudjenih opcija
+- **rrif-specijalisticki-seminarski** — 5 ponudjenih opcija
 
 ## Sveuciliste obrane i sigurnosti "Dr. Franjo Tudjman" (sois-ft)
 
@@ -198,12 +239,13 @@ Ukupno profila bez uzorka: **418/423**.
 
 - **sumfak-diplomski** — 6 ponudjenih opcija
 - **sumfak-zavrsni** — 5 ponudjenih opcija
+- **sumfak-doktorski** — 4 ponudjenih opcija
 
 ## Učiteljski fakultet (ufzg)
 
 - **ufzg-diplomski** — 6 ponudjenih opcija
 - **ufzg-zavrsni** — 6 ponudjenih opcija
-- **ufzg-doktorski** — 5 ponudjenih opcija
+- **ufzg-doktorski** — 4 ponudjenih opcija
 
 ## Sveučilište u Dubrovniku (unidu)
 
@@ -218,6 +260,7 @@ Ukupno profila bez uzorka: **418/423**.
 - **unidu-marikultura-diplomski** — 4 ponudjenih opcija
 - **unidu-elektro-diplomski** — 0 ponudjenih opcija
 - **unidu-elektro-zavrsni** — 0 ponudjenih opcija
+- **unidu-fepr-seminarski** — 0 ponudjenih opcija
 
 ## Sveučilište u Zadru (unizd)
 
@@ -232,6 +275,7 @@ Ukupno profila bez uzorka: **418/423**.
 - **unizd-ucitelji-diplomski** — 6 ponudjenih opcija
 - **unizd-ekologija-diplomski** — 5 ponudjenih opcija
 - **unizd-ekologija-zavrsni** — 5 ponudjenih opcija
+- **unizd-francuski-seminarski** — 5 ponudjenih opcija
 - **unizd-germanistika-diplomski** — 5 ponudjenih opcija
 - **unizd-germanistika-zavrsni** — 5 ponudjenih opcija
 - **unizd-hispanistika-diplomski** — 5 ponudjenih opcija
@@ -279,10 +323,12 @@ Ukupno profila bez uzorka: **418/423**.
 
 - **vevu-diplomski** — 6 ponudjenih opcija
 - **vevu-zavrsni** — 6 ponudjenih opcija
+- **vevu-fizioterapija-seminarski** — 0 ponudjenih opcija
 
 ## Veleučilište kriminalistike i javne sigurnosti (vkjs)
 
 - **vkjs-diplomski** — 6 ponudjenih opcija
+- **vkjs-seminarski** — 6 ponudjenih opcija
 - **vkjs-zavrsni** — 6 ponudjenih opcija
 
 ## Veleučilište studija sigurnosti (vss)
@@ -295,28 +341,25 @@ Ukupno profila bez uzorka: **418/423**.
 - **vub-diplomski** — 6 ponudjenih opcija
 - **vub-zavrsni-sestrinstvo** — 6 ponudjenih opcija
 - **vub-zavrsni-tehnicki** — 6 ponudjenih opcija
+- **vub-sestrinstvo-diplomski-seminarski** — 5 ponudjenih opcija
+- **vub-sestrinstvo-seminarski** — 5 ponudjenih opcija
 
 ## Veleučilište u Virovitici (vuv)
 
 - **vuv-diplomski** — 6 ponudjenih opcija
+- **vuv-seminarski** — 6 ponudjenih opcija
 - **vuv-zavrsni** — 6 ponudjenih opcija
 
-## Akademija dramske umjetnosti (adu)
+## Agronomski fakultet (agr)
 
-- **adu-montaza-diplomski** — 5 ponudjenih opcija
-- **adu-dramaturgija-diplomski** — 0 ponudjenih opcija
-- **adu-ftv-rezija-diplomski** — 0 ponudjenih opcija
-- **adu-gluma-diplomski** — 0 ponudjenih opcija
-- **adu-kazalisna-rezija-diplomski** — 0 ponudjenih opcija
-- **adu-opci-diplomski** — 0 ponudjenih opcija
-- **adu-produkcija-diplomski** — 0 ponudjenih opcija
-- **adu-snimanje-diplomski** — 0 ponudjenih opcija
+- **agr-diplomski** — 5 ponudjenih opcija
+- **agr-zavrsni** — 5 ponudjenih opcija
+- **agr-doktorski** — 4 ponudjenih opcija
 
-## Arhitektonski fakultet (arh)
+## Veleučilište Arca (Split) (arca)
 
-- **arh-doktorski** — 5 ponudjenih opcija
-- **arh-diplomski** — 1 ponudjenih opcija
-- **dizajn-diplomski** — 0 ponudjenih opcija
+- **arca-ikmp-seminarski** — 5 ponudjenih opcija
+- **arca-zavrsni** — 2 ponudjenih opcija
 
 ## Veleučilište Aspira (aspira)
 
@@ -335,29 +378,14 @@ Ukupno profila bez uzorka: **418/423**.
 - **efos-diplomski** — 5 ponudjenih opcija
 - **efos-doktorski** — 5 ponudjenih opcija
 - **efos-opci-akademski-rad** — 5 ponudjenih opcija
+- **efos-seminarski** — 5 ponudjenih opcija
 - **efos-specijalisticki** — 5 ponudjenih opcija
 - **efos-zavrsni** — 5 ponudjenih opcija
-
-## Ekonomski fakultet u Splitu (efst)
-
-- **efst-diplomski** — 5 ponudjenih opcija
-- **efst-opci-akademski-rad** — 5 ponudjenih opcija
-- **efst-zavrsni** — 5 ponudjenih opcija
-
-## Edukacijsko-rehabilitacijski fakultet (erf)
-
-- **erf-doktorski** — 5 ponudjenih opcija
-- **erf-diplomski** — 3 ponudjenih opcija
 
 ## Evanđeosko teološko veleučilište (Osijek) (evtos)
 
 - **evtos-diplomski** — 5 ponudjenih opcija
 - **evtos-zavrsni** — 5 ponudjenih opcija
-
-## Farmaceutsko-biokemijski fakultet (fbf)
-
-- **fbf-doktorski** — 5 ponudjenih opcija
-- **fbf-specijalisticki** — 4 ponudjenih opcija
 
 ## Fakultet dentalne medicine Rijeka (fdmri)
 
@@ -368,11 +396,13 @@ Ukupno profila bez uzorka: **418/423**.
 
 - **fer-doktorski** — 5 ponudjenih opcija
 - **fer-zavrsni** — 5 ponudjenih opcija
+- **fer-seminarski** — 0 ponudjenih opcija
 
 ## Fakultet elektrotehnike, računarstva i informacijskih tehnologija Osijek (ferit)
 
 - **ferit-diplomski** — 5 ponudjenih opcija
 - **ferit-zavrsni** — 5 ponudjenih opcija
+- **ferit-doktorski** — 3 ponudjenih opcija
 
 ## Fakultet elektrotehnike, strojarstva i brodogradnje (FESB) (fesb)
 
@@ -382,6 +412,7 @@ Ukupno profila bez uzorka: **418/423**.
 ## Fakultet ekonomije i turizma Dr. Mijo Mirković, Pula (fetpu)
 
 - **fetpu-diplomski** — 5 ponudjenih opcija
+- **fetpu-seminarski** — 5 ponudjenih opcija
 - **fetpu-zavrsni** — 5 ponudjenih opcija
 
 ## Filozofski fakultet u Puli (ffpu)
@@ -393,7 +424,7 @@ Ukupno profila bez uzorka: **418/423**.
 
 - **ffrz-bakalaureatski** — 5 ponudjenih opcija
 - **ffrz-diplomski** — 5 ponudjenih opcija
-- **ffrz-doktorski** — 5 ponudjenih opcija
+- **ffrz-doktorski** — 4 ponudjenih opcija
 
 ## Filozofski fakultet u Splitu (ffst)
 
@@ -403,8 +434,9 @@ Ukupno profila bez uzorka: **418/423**.
 ## Fakultet hrvatskih studija (fhs)
 
 - **fhs-diplomski** — 5 ponudjenih opcija
-- **fhs-doktorski** — 5 ponudjenih opcija
+- **fhs-povijest-seminarski** — 5 ponudjenih opcija
 - **fhs-zavrsni** — 5 ponudjenih opcija
+- **fhs-doktorski** — 4 ponudjenih opcija
 
 ## Fakultet informatike u Puli (fipu)
 
@@ -415,15 +447,16 @@ Ukupno profila bez uzorka: **418/423**.
 
 - **fizos-diplomski** — 5 ponudjenih opcija
 
-## Fakultet kemijskog inženjerstva i tehnologije (fkit)
+## Fakultet za odgojne i obrazovne znanosti Osijek (foozos)
 
-- **fkit-doktorski** — 5 ponudjenih opcija
-- **fkit-diplomski** — 3 ponudjenih opcija
-- **fkit-zavrsni** — 3 ponudjenih opcija
+- **foozos-diplomski** — 5 ponudjenih opcija
+- **foozos-doktorski** — 5 ponudjenih opcija
+- **foozos-vuoou-specijalisticki** — 5 ponudjenih opcija
 
 ## Fakultet za odgojne i obrazovne znanosti, Pula (foozpu)
 
 - **foozpu-diplomski** — 5 ponudjenih opcija
+- **foozpu-seminarski** — 5 ponudjenih opcija
 - **foozpu-zavrsni** — 5 ponudjenih opcija
 
 ## Fakultet za forenzicke znanosti (forenzika)
@@ -432,7 +465,6 @@ Ukupno profila bez uzorka: **418/423**.
 
 ## Fakultet političkih znanosti (fpzg)
 
-- **fpzg-doktorski-politologija** — 5 ponudjenih opcija
 - **fpzg-mes-master-thesis** — 5 ponudjenih opcija
 - **fpzg-nacionalna-sigurnost-diplomski** — 5 ponudjenih opcija
 - **fpzg-novinarstvo-diplomski** — 5 ponudjenih opcija
@@ -443,6 +475,7 @@ Ukupno profila bez uzorka: **418/423**.
 - **fpzg-specijalisticki-prilagodba-eu** — 5 ponudjenih opcija
 - **fpzg-specijalisticki-sigurnosna-politika-rh** — 5 ponudjenih opcija
 - **fpzg-specijalisticki-vanjska-politika-diplomacija** — 5 ponudjenih opcija
+- **fpzg-doktorski-politologija** — 4 ponudjenih opcija
 - **fpzg-opci-akademski-rad** — 4 ponudjenih opcija
 - **fpzg-novinarstvo-zavrsni-av** — 0 ponudjenih opcija
 
@@ -453,21 +486,31 @@ Ukupno profila bez uzorka: **418/423**.
 
 ## Fakultet strojarstva i brodogradnje (fsb)
 
-- **fsb-doktorski** — 5 ponudjenih opcija
 - **fsb-opci-akademski-rad** — 5 ponudjenih opcija
 - **fsb-diplomski** — 4 ponudjenih opcija
+- **fsb-doktorski** — 4 ponudjenih opcija
+- **fsb-polimeri-seminarski** — 4 ponudjenih opcija
 - **fsb-zavrsni** — 4 ponudjenih opcija
+- **fsb-specijalisticki** — 3 ponudjenih opcija
 
 ## Fakultet turizma i ruralnog razvoja u Pozegi (ftrr)
 
 - **ftrr-diplomski** — 5 ponudjenih opcija
+- **ftrr-seminarski** — 5 ponudjenih opcija
 - **ftrr-zavrsni** — 5 ponudjenih opcija
+
+## Geotehnički fakultet (geoteh)
+
+- **geoteh-diplomski** — 5 ponudjenih opcija
+- **geoteh-zavrsni** — 5 ponudjenih opcija
+- **geoteh-doktorski** — 4 ponudjenih opcija
 
 ## Građevinski fakultet (grad)
 
 - **grad-diplomski** — 5 ponudjenih opcija
-- **grad-doktorski** — 5 ponudjenih opcija
+- **grad-specijalisticki** — 5 ponudjenih opcija
 - **grad-zavrsni** — 5 ponudjenih opcija
+- **grad-doktorski** — 4 ponudjenih opcija
 
 ## Istarsko veleučilište (Universita Istriana), Pula (iv)
 
@@ -477,8 +520,8 @@ Ukupno profila bez uzorka: **418/423**.
 ## Katolički bogoslovni fakultet (kbf)
 
 - **kbf-diplomski** — 5 ponudjenih opcija
-- **kbf-doktorski** — 5 ponudjenih opcija
 - **kbf-zavrsni** — 5 ponudjenih opcija
+- **kbf-doktorski** — 4 ponudjenih opcija
 
 ## Katolicki bogoslovni fakultet u Djakovu (kbfdj)
 
@@ -503,6 +546,7 @@ Ukupno profila bez uzorka: **418/423**.
 ## Kineziološki fakultet u Splitu (kifst)
 
 - **kifst-diplomski** — 5 ponudjenih opcija
+- **kifst-doktorski** — 4 ponudjenih opcija
 
 ## Sveučilište Libertas (libertas)
 
@@ -510,15 +554,27 @@ Ukupno profila bez uzorka: **418/423**.
 - **libertas-diplomski-en** — 5 ponudjenih opcija
 - **libertas-zavrsni** — 4 ponudjenih opcija
 - **libertas-zavrsni-en** — 4 ponudjenih opcija
+- **libertas-seminarski** — 3 ponudjenih opcija
 
 ## Fakultet za logopediju Rijeka (logri)
 
 - **logri-diplomski** — 5 ponudjenih opcija
+- **logri-seminarski** — 4 ponudjenih opcija
 
 ## Muzička akademija u Puli (mapu)
 
 - **mapu-glazbena-pedagogija-diplomski** — 5 ponudjenih opcija
 - **mapu-glazbena-pedagogija-zavrsni** — 5 ponudjenih opcija
+
+## Medicinski fakultet u Rijeci (medri)
+
+- **medri-doktorski** — 5 ponudjenih opcija
+- **medri-sanitarno-diplomski** — 5 ponudjenih opcija
+- **medri-farmacija-diplomski** — 4 ponudjenih opcija
+- **medri-medicina-diplomski** — 4 ponudjenih opcija
+- **medri-menadzment-zdravstvo-specijalisticki** — 4 ponudjenih opcija
+- **medri-promocija-zdravlja-specijalisticki** — 4 ponudjenih opcija
+- **medri-psihijatrija-specijalisticki** — 4 ponudjenih opcija
 
 ## Medicinski fakultet (mef)
 
@@ -533,25 +589,24 @@ Ukupno profila bez uzorka: **418/423**.
 - **more-diplomski** — 5 ponudjenih opcija
 - **more-zavrsni** — 5 ponudjenih opcija
 
-## Muzička akademija (muza)
+## Teološki fakultet Matija Vlačić Ilirik (mvi)
 
-- **muza-doktorski** — 5 ponudjenih opcija
-- **muza-diplomski** — 1 ponudjenih opcija
+- **mvi-diplomski** — 5 ponudjenih opcija
+- **mvi-prijediplomski** — 5 ponudjenih opcija
+- **mvi-seminarski** — 5 ponudjenih opcija
 
 ## Sveucilisni odjel za strucne studije (Split) (oss)
 
 - **oss-diplomski** — 5 ponudjenih opcija
 - **oss-zavrsni** — 5 ponudjenih opcija
-
-## Prehrambeno-biotehnološki fakultet (pbf)
-
-- **pbf-doktorski** — 5 ponudjenih opcija
-- **pbf-diplomski** — 4 ponudjenih opcija
+- **oss-specijalisticki** — 4 ponudjenih opcija
 
 ## Pomorski fakultet u Rijeci (pfri)
 
 - **pfri-diplomski** — 5 ponudjenih opcija
 - **pfri-zavrsni** — 5 ponudjenih opcija
+- **pfri-doktorski** — 3 ponudjenih opcija
+- **pfri-seminarski** — 0 ponudjenih opcija
 
 ## Prirodoslovno-matematicki fakultet u Splitu (pmfst)
 
@@ -561,7 +616,9 @@ Ukupno profila bez uzorka: **418/423**.
 ## Pravni fakultet Osijek (pravos)
 
 - **pravos-diplomski** — 5 ponudjenih opcija
+- **pravos-doktorski** — 5 ponudjenih opcija
 - **pravos-zavrsni** — 5 ponudjenih opcija
+- **pravos-radno-pravo-seminarski** — 0 ponudjenih opcija
 
 ## Pravni fakultet u Rijeci (pravri)
 
@@ -569,16 +626,18 @@ Ukupno profila bez uzorka: **418/423**.
 - **pravri-opci-akademski-rad** — 5 ponudjenih opcija
 - **pravri-specijalisticki** — 5 ponudjenih opcija
 - **pravri-zavrsni** — 5 ponudjenih opcija
+- **pravri-doktorski** — 3 ponudjenih opcija
 
 ## Tehnički fakultet u Rijeci (riteh)
 
 - **riteh-diplomski** — 5 ponudjenih opcija
 - **riteh-zavrsni** — 5 ponudjenih opcija
+- **riteh-doktorski** — 3 ponudjenih opcija
 
 ## Stomatološki fakultet (sfzg)
 
 - **sfzg-diplomski** — 5 ponudjenih opcija
-- **sfzg-doktorski** — 5 ponudjenih opcija
+- **sfzg-doktorski** — 4 ponudjenih opcija
 
 ## Tehnicki fakultet u Puli (tfpu)
 
@@ -589,22 +648,26 @@ Ukupno profila bez uzorka: **418/423**.
 
 - **ttf-dizajn-diplomski** — 5 ponudjenih opcija
 - **ttf-dizajn-zavrsni** — 5 ponudjenih opcija
-- **ttf-doktorski** — 5 ponudjenih opcija
 - **ttf-zavrsni** — 5 ponudjenih opcija
+- **ttf-doktorski** — 4 ponudjenih opcija
 
 ## Akademija za umjetnost i kulturu u Osijeku (uaos)
 
 - **uaos-diplomski** — 5 ponudjenih opcija
+- **uaos-kmm-seminarski** — 5 ponudjenih opcija
 - **uaos-zavrsni** — 5 ponudjenih opcija
+- **uaos-odnosi-s-javnoscu-specijalisticki** — 0 ponudjenih opcija
 
 ## Učiteljski fakultet u Rijeci (ufri)
 
 - **ufri-diplomski** — 5 ponudjenih opcija
+- **ufri-katedra-druzstvenih-seminarski** — 0 ponudjenih opcija
 
 ## Sveučilište Sjever (unin)
 
 - **unin-biomedicina-diplomski** — 5 ponudjenih opcija
 - **unin-biomedicina-zavrsni** — 5 ponudjenih opcija
+- **unin-doktorski** — 5 ponudjenih opcija
 - **unin-drustveni-diplomski** — 5 ponudjenih opcija
 - **unin-drustveni-zavrsni** — 5 ponudjenih opcija
 - **unin-tehnicki-diplomski** — 5 ponudjenih opcija
@@ -613,8 +676,8 @@ Ukupno profila bez uzorka: **418/423**.
 ## Veterinarski fakultet (vef)
 
 - **vef-diplomski** — 5 ponudjenih opcija
-- **vef-doktorski** — 5 ponudjenih opcija
-- **vef-specijalisticki** — 0 ponudjenih opcija
+- **vef-specijalisticki** — 5 ponudjenih opcija
+- **vef-doktorski** — 4 ponudjenih opcija
 
 ## Veleučilište u Križevcima (vguk)
 
@@ -625,6 +688,21 @@ Ukupno profila bez uzorka: **418/423**.
 
 - **vnt-diplomski** — 5 ponudjenih opcija
 - **vnt-zavrsni** — 5 ponudjenih opcija
+- **vnt-seminarski** — 4 ponudjenih opcija
+
+## Veleučilište u Karlovcu (vuka)
+
+- **vuka-strojarski-diplomski** — 5 ponudjenih opcija
+- **vuka-strojarski-zavrsni** — 5 ponudjenih opcija
+- **vuka-lovstvo-zavrsni** — 3 ponudjenih opcija
+- **vuka-poslovni-specijalisticki** — 3 ponudjenih opcija
+- **vuka-prehrambena-zavrsni** — 3 ponudjenih opcija
+- **vuka-sigurnost-diplomski** — 3 ponudjenih opcija
+- **vuka-sigurnost-zavrsni** — 3 ponudjenih opcija
+- **vuka-lovstvo-seminarski** — 2 ponudjenih opcija
+- **vuka-poslovni-diplomski** — 2 ponudjenih opcija
+- **vuka-poslovni-opci-akademski-rad** — 2 ponudjenih opcija
+- **vuka-poslovni-zavrsni** — 2 ponudjenih opcija
 
 ## Zagrebačka škola ekonomije i managementa (zsem)
 
@@ -632,37 +710,59 @@ Ukupno profila bez uzorka: **418/423**.
 - **zsem-zavrsni-en** — 5 ponudjenih opcija
 - **zsem-diplomski** — 4 ponudjenih opcija
 
-## Agronomski fakultet (agr)
+## Arhitektonski fakultet (arh)
 
-- **agr-diplomski** — 4 ponudjenih opcija
-- **agr-doktorski** — 4 ponudjenih opcija
-- **agr-zavrsni** — 4 ponudjenih opcija
+- **arh-doktorski** — 4 ponudjenih opcija
+- **arh-diplomski** — 1 ponudjenih opcija
+- **dizajn-diplomski** — 0 ponudjenih opcija
+
+## Edukacijsko-rehabilitacijski fakultet (erf)
+
+- **erf-doktorski** — 4 ponudjenih opcija
+- **erf-diplomski** — 3 ponudjenih opcija
+
+## Farmaceutsko-biokemijski fakultet (fbf)
+
+- **fbf-doktorski** — 4 ponudjenih opcija
+- **fbf-specijalisticki** — 4 ponudjenih opcija
 
 ## Fakultet gradevinarstva, arhitekture i geodezije u Splitu (fgag)
 
 - **fgag-diplomski** — 4 ponudjenih opcija
 - **fgag-zavrsni** — 4 ponudjenih opcija
+- **fgag-doktorski** — 2 ponudjenih opcija
+
+## Fakultet kemijskog inženjerstva i tehnologije (fkit)
+
+- **fkit-doktorski** — 4 ponudjenih opcija
+- **fkit-diplomski** — 3 ponudjenih opcija
+- **fkit-zavrsni** — 3 ponudjenih opcija
 
 ## Fakultet organizacije i informatike (foi)
 
 - **foi-diplomski** — 4 ponudjenih opcija
 - **foi-zavrsni** — 4 ponudjenih opcija
 
-## Fakultet za odgojne i obrazovne znanosti Osijek (foozos)
+## Fakultet prometnih znanosti (fpz)
 
-- **foozos-diplomski** — 4 ponudjenih opcija
+- **fpz-doktorski** — 4 ponudjenih opcija
+- **fpz-diplomski** — 3 ponudjenih opcija
+- **fpz-zavrsni** — 3 ponudjenih opcija
 
-## Medicinski fakultet u Rijeci (medri)
+## Muzička akademija (muza)
 
-- **medri-farmacija-diplomski** — 4 ponudjenih opcija
-- **medri-medicina-diplomski** — 4 ponudjenih opcija
-- **medri-doktorski** — 0 ponudjenih opcija
-- **medri-sanitarno-diplomski** — 0 ponudjenih opcija
+- **muza-doktorski** — 4 ponudjenih opcija
+- **muza-diplomski** — 1 ponudjenih opcija
 
 ## Fakultet zdravstvenih znanosti (Split) (ozs)
 
 - **ozs-diplomski** — 4 ponudjenih opcija
 - **ozs-zavrsni** — 4 ponudjenih opcija
+
+## Prehrambeno-biotehnološki fakultet (pbf)
+
+- **pbf-diplomski** — 4 ponudjenih opcija
+- **pbf-doktorski** — 4 ponudjenih opcija
 
 ## Pomorski fakultet u Splitu (pfst)
 
@@ -672,6 +772,7 @@ Ukupno profila bez uzorka: **418/423**.
 ## Rudarsko-geološko-naftni fakultet (rgnf)
 
 - **rgnf-diplomski** — 4 ponudjenih opcija
+- **rgnf-doktorski** — 4 ponudjenih opcija
 - **rgnf-zavrsni** — 4 ponudjenih opcija
 
 ## Veleučilište menadžmenta i sigurnosti Securus (Pula) (securus)
@@ -724,52 +825,45 @@ Ukupno profila bez uzorka: **418/423**.
 ## Fakultet biotehnologije i razvoja lijekova, Rijeka (biotech)
 
 - **biotech-diplomski** — 3 ponudjenih opcija
+- **biotech-doktorski** — 3 ponudjenih opcija
 - **biotech-zavrsni** — 3 ponudjenih opcija
 
 ## Fakultet za fiziku u Rijeci (fizri)
 
 - **fizri-diplomski** — 3 ponudjenih opcija
+- **fizri-doktorski** — 3 ponudjenih opcija
 - **fizri-zavrsni** — 3 ponudjenih opcija
 
-## Fakultet prometnih znanosti (fpz)
+## Građevinski fakultet u Rijeci (gradri)
 
-- **fpz-diplomski** — 3 ponudjenih opcija
-- **fpz-zavrsni** — 3 ponudjenih opcija
+- **gradri-doktorski** — 3 ponudjenih opcija
+- **gradri-diplomski** — 0 ponudjenih opcija
+- **gradri-zavrsni** — 0 ponudjenih opcija
+
+## Fakultet informatike i digitalnih tehnologija, Rijeka (inf)
+
+- **inf-doktorski** — 3 ponudjenih opcija
+- **inf-diplomski** — 1 ponudjenih opcija
+- **inf-zavrsni** — 1 ponudjenih opcija
 
 ## Katolički bogoslovni fakultet u Splitu (kbfst)
 
 - **kbfst-diplomski** — 3 ponudjenih opcija
+- **kbfst-doktorski** — 3 ponudjenih opcija
 
 ## Fakultet primijenjene matematike i informatike (Osijek) (mathos)
 
 - **mathos-diplomski** — 3 ponudjenih opcija
 - **mathos-zavrsni** — 3 ponudjenih opcija
 
-## Veleučilište u Karlovcu (vuka)
-
-- **vuka-lovstvo-zavrsni** — 3 ponudjenih opcija
-- **vuka-prehrambena-zavrsni** — 3 ponudjenih opcija
-- **vuka-sigurnost-diplomski** — 3 ponudjenih opcija
-- **vuka-sigurnost-zavrsni** — 3 ponudjenih opcija
-- **vuka-poslovni-diplomski** — 2 ponudjenih opcija
-- **vuka-poslovni-opci-akademski-rad** — 2 ponudjenih opcija
-- **vuka-poslovni-zavrsni** — 2 ponudjenih opcija
-- **vuka-strojarski-diplomski** — 0 ponudjenih opcija
-- **vuka-strojarski-zavrsni** — 0 ponudjenih opcija
-
-## Veleučilište Arca (Split) (arca)
-
-- **arca-zavrsni** — 2 ponudjenih opcija
-
 ## Veleučilište Velika Gorica (vvg)
 
 - **vvg-diplomski** — 2 ponudjenih opcija
 - **vvg-zavrsni** — 2 ponudjenih opcija
 
-## Fakultet informatike i digitalnih tehnologija, Rijeka (inf)
+## Centar za poslijediplomske studije (cps)
 
-- **inf-diplomski** — 1 ponudjenih opcija
-- **inf-zavrsni** — 1 ponudjenih opcija
+- **cps-ekoinzenjerstvo-specijalisticki** — 1 ponudjenih opcija
 
 ## Fakultet za matematiku u Rijeci (matematika)
 
@@ -781,31 +875,20 @@ Ukupno profila bez uzorka: **418/423**.
 
 - **agromed-zavrsni** — 0 ponudjenih opcija
 
+## Europska poslovna skola Zagreb (ebus)
+
+- **ebus-diplomski** — 0 ponudjenih opcija
+- **ebus-zavrsni** — 0 ponudjenih opcija
+
 ## Geodetski fakultet (geof)
 
 - **geof-diplomski** — 0 ponudjenih opcija
 - **geof-doktorski** — 0 ponudjenih opcija
 - **geof-opci-akademski-rad** — 0 ponudjenih opcija
 
-## Geotehnički fakultet (geoteh)
-
-- **geoteh-diplomski** — 0 ponudjenih opcija
-- **geoteh-doktorski** — 0 ponudjenih opcija
-- **geoteh-zavrsni** — 0 ponudjenih opcija
-
-## Građevinski fakultet u Rijeci (gradri)
-
-- **gradri-diplomski** — 0 ponudjenih opcija
-- **gradri-zavrsni** — 0 ponudjenih opcija
-
 ## Samostalni sveučilišni studij Hotelijerstvo i gastronomija (hig)
 
 - **hig-zavrsni** — 0 ponudjenih opcija
-
-## Teološki fakultet Matija Vlačić Ilirik (mvi)
-
-- **mvi-diplomski** — 0 ponudjenih opcija
-- **mvi-prijediplomski** — 0 ponudjenih opcija
 
 ## Veleučilište PAR (par)
 

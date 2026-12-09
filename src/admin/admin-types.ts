@@ -70,6 +70,8 @@ export interface OverviewStats {
   current: OverviewBucket;
   previous: OverviewBucket;
   retention: RetentionNote[];
+  /** Alarm naplate (audit M3); dodaje ga Edge admin-stats, izostaje na starom serveru. */
+  paymentInbox?: import('./payment-inbox-alarm').PaymentInboxAlarm;
 }
 
 export interface FunnelStats {

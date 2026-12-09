@@ -1,5 +1,6 @@
 import { sectionAnchorFingerprint } from '../analysis/section-structure.ts';
 import type { DocxXmlParts, FixerOutput } from './fixers.ts';
+import { insertChildInSchemaOrder } from './ooxml-child-order.ts';
 
 export type SectionSurgeryOperationKind =
   | 'set-geometry'
@@ -147,9 +148,12 @@ function patchChild(xml: string, name: string, attributes: string, enabled = tru
   const pattern = new RegExp(`<w:${name}\\b[^>]*(?:\\/>|>[\\s\\S]*?<\\/w:${name}>)`, 'i');
   if (!enabled) return xml.replace(pattern, '');
   const replacement = `<w:${name}${attributes ? ` ${attributes}` : ''}/>`;
-  if (pattern.test(xml)) return xml.replace(pattern, replacement);
-  if (/<w:sectPr\b[^>]*\/>/i.test(xml)) return xml.replace(/<w:sectPr\b[^>]*\/>/i, `<w:sectPr>${replacement}</w:sectPr>`);
-  return xml.replace(/<\/w:sectPr>|\/>$/i, (close) => replacement + close);
+  if (pattern.test(xml)) return xml.replace(pattern, () => replacement);
+  // Novo dijete ide na mjesto koje propisuje CT_SectPr (xsd:sequence), ne ispred </w:sectPr>:
+  // `w:titlePg` i `w:pgNumType` iza `w:docGrid`/`w:cols` Word smije prijaviti kao ostecen dokument.
+  const inserted = insertChildInSchemaOrder(xml, 'sectPr', replacement, name);
+  if (inserted === null) throw new Error(`section-surgery: nepoznato dijete w:sectPr (${name})`);
+  return inserted;
 }
 
 function setAttr(attributes: string, name: string, value: string): string {
@@ -257,10 +261,16 @@ function insertSectionAfter(xml: string, bodyChildIndex: number, anchorFingerpri
   const orientation = operation.orientation ? ` w:orient="${operation.orientation}"` : '';
   const number = operation.numbering ? `<w:pgNumType w:fmt="${operation.numbering.format}"${operation.numbering.start ? ` w:start="${operation.numbering.start}"` : ''}/>` : '';
   const sectPr = `<w:sectPr><w:pgSz w:w="${width}" w:h="${height}"${orientation}/>${number}</w:sectPr>`;
-  const pPr = anchor.xml.match(/<w:pPr\b[\s\S]*?<\/w:pPr>/i);
-  const paragraph = pPr
-    ? anchor.xml.replace(pPr[0], pPr[0].replace(/<\/w:pPr>/i, `${sectPr}</w:pPr>`))
-    : anchor.xml.replace(/(<w:p\b[^>]*>)/i, `$1<w:pPr>${sectPr}</w:pPr>`);
+  // `w:pPr` je prvo dijete odlomka; kraj se trazi brojanjem dubine, jer `w:pPrChange` nosi vlastiti
+  // ugnijezdeni `w:pPr`. Sekcija ide na mjesto iz sheme (ispred `w:pPrChange`), ne ispred </w:pPr>.
+  const pPrStart = anchor.xml.search(/<w:pPr\b/i);
+  const pPrEnd = pPrStart < 0 ? -1 : matchingTag(anchor.xml, pPrStart);
+  if (pPrStart >= 0 && pPrEnd < 0) return null;
+  const patchedPPr = pPrStart < 0 ? null : insertChildInSchemaOrder(anchor.xml.slice(pPrStart, pPrEnd), 'pPr', sectPr, 'sectPr');
+  if (pPrStart >= 0 && patchedPPr === null) return null;
+  const paragraph = pPrStart >= 0
+    ? anchor.xml.slice(0, pPrStart) + patchedPPr + anchor.xml.slice(pPrEnd)
+    : anchor.xml.replace(/(<w:p\b[^>]*>)/i, (open) => `${open}<w:pPr>${sectPr}</w:pPr>`);
   return xml.slice(0, anchor.start) + paragraph + xml.slice(anchor.end);
 }
 

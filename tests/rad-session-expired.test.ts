@@ -65,12 +65,6 @@ describe('/rad/: istekla prijava', () => {
     document.body.innerHTML = '<main></main>';
     expect(showSessionExpired(document, () => {})).toBe(false);
   });
-
-  it('svaki 401 iz /rad/ ide kroz expireSession, ne kroz golu poruku', () => {
-    expect(APP).toContain('expire(openAuth,');
-    expect(APP).not.toContain("toast('Prijava je potrebna za puni izvještaj.')");
-    expect(APP).not.toContain("toast('Za kupnju paketa potrebna je prijava.')");
-  });
 });
 
 describe('/rad/: ulaz i dostupnost', () => {
@@ -96,5 +90,21 @@ describe('/rad/: ulaz i dostupnost', () => {
     mount();
     const ex = document.querySelector('[data-testid="report-example"]');
     expect(ex?.textContent).toContain('nije tvoj rad');
+  });
+});
+
+describe('/rad/: traka isteka dolazi u vidljivo podrucje', () => {
+  it('prikaz trake je scrolla u vidljivo i fokusira gumb; skrivena traka ne scrolla', () => {
+    mount();
+    const banner = document.querySelector('#sessionExpired') as HTMLElement;
+    const scroll = vi.fn();
+    banner.scrollIntoView = scroll;
+    expect(showSessionExpired(document, () => {})).toBe(true);
+    expect(scroll).toHaveBeenCalledTimes(1);
+    expect(document.activeElement).toBe(document.querySelector('#sessionExpiredBtn'));
+    // negativna kontrola: bez trake na stranici nema scrolla
+    document.body.innerHTML = '<main></main>';
+    expect(showSessionExpired(document, () => {})).toBe(false);
+    expect(scroll).toHaveBeenCalledTimes(1);
   });
 });

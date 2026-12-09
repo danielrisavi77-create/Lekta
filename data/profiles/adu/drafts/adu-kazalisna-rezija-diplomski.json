@@ -1,0 +1,56 @@
+{
+  "profileId": "adu-kazalisna-rezija-diplomski",
+  "entries": [
+    {
+      "ruleId": "adu-kazalisna-rezija-diplomski--page-count",
+      "scope": "whole",
+      "checkId": "page-count",
+      "value": {
+        "min": 25
+      },
+      "category": "scope",
+      "label": "Opseg pisanog diplomskog rada (min. 25 kartica)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "adu-pravilnik-krr-2023",
+      "sourcePage": "PDF str. 10, cl. 9.3.1",
+      "quote": "Diplomski rad treba imati minimalno 25 kartica. Kartica teksta sadrži 1500 znakova sa prazninama, što odgovara zbroju od minimalno 37500 znakova sa prazninama, ne računajući sadržaj, popis literature i priloge.",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "verifiedHash": "e6a27b0d4bb801c459f88ea8bc729e2843714ac9e5424368f22213493ec7d240",
+      "modality": "directive",
+      "note": "Odluka vlasnika 2026-12-09: vrijedi Pravilnik 2023 (AV 17.11.2023.), snimka 2025 je nepotpuna; bodovano po uvjetima odluke 6, potvrdio Daniel Risavi. Citat iz skeniranog izvora uz ocrTranscript (prijepis str. 10 usporedjen sa slikom). Kartica = 1500 znakova s prazninama (min. 37500, bez sadrzaja, popisa literature i priloga); kartice se zapisuju kao page-count po konvenciji adu-produkcija i ALU profila.",
+      "lastVerified": "2026-12-09",
+      "confirmedVia": "human",
+      "modalitySource": "mechanical"
+    },
+    {
+      "ruleId": "adu-kazalisna-rezija-diplomski--required-sections",
+      "scope": "whole",
+      "checkId": "required-sections",
+      "value": [
+        "naslovni list",
+        "sadrzaj",
+        "uvod",
+        "razrada teme",
+        "zakljucak",
+        "zivotopis",
+        "popis literature"
+      ],
+      "category": "structure",
+      "label": "Dijelovi pisanog diplomskog rada",
+      "machineCheckable": false,
+      "authority": "binding",
+      "sourceId": "adu-pravilnik-krr-2023",
+      "sourcePage": "PDF str. 10, cl. 9.2",
+      "quote": "Diplomski rad treba sadržavati sljedeće dijelove:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "verifiedHash": "e6a27b0d4bb801c459f88ea8bc729e2843714ac9e5424368f22213493ec7d240",
+      "modality": "directive",
+      "note": "NEBODOVANO (odluka 6): citat je samo uvodna recenica cl. 9.2 i ne nosi vrijednost; stavke popisa (naslovni list, sadrzaj, uvod, razrada teme, zakljucak, prilozi ako ih ima, zivotopis do 100 rijeci ili CV, popis literature) su u zasebnim odlomcima. Vrijedi Pravilnik 2023 (odluka vlasnika 2026-12-09)."
+    }
+  ]
+}

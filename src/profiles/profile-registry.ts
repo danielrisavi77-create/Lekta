@@ -4,7 +4,6 @@
  * po obitelji studija. Tanak prolaz: import + tipiziranje, bez logike. Rewiring
  * src/main.ts da cita odavde je zaseban korak (uz faithfulness test).
  */
-import rawIndex from '../../data/profiles/verified-profiles-index.json';
 import { primeRepairEntries, primeEvidenceEntries } from './profile-runtime-maps';
 import rawLegal from '../../data/profiles/legal-departments.json';
 import rawAuthority from '../../data/profiles/profile-authority.json';
@@ -30,6 +29,11 @@ import type {
  * `definition` referenci vide pravila). Izvor: scripts/gen-verified-split.mjs;
  * drift hvata tests/verified-split.test.ts.
  */
+// Indeks se ucitava dinamickim uvozom na vrhu modula (top-level await): ostaje izvan pocetnog
+// statickog grafa ulaza `rad` (bundle-guard), a svaki uvoznik i dalje dobiva vec napunjen registar,
+// pa nijedan potrosac nikad ne vidi prazan ni djelomican popis. Kvar dohvata rusi ucitavanje
+// modula (otvoren kvar), nikad ne daje prazan registar.
+const { default: rawIndex } = await import('../../data/profiles/verified-profiles-index.json');
 export const VERIFIED_PROFILE_REGISTRY = rawIndex as unknown as VerifiedProfile[];
 
 /**

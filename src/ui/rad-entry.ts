@@ -15,6 +15,10 @@ export function showSessionExpired(doc: Document, onSignIn: () => void): boolean
   if (!banner || !button) return false;
   button.onclick = onSignIn;
   banner.classList.remove('hidden');
+  // Korisnik moze biti nisko na stranici (npr. uz panel popravka): traka mora doci u vidljivo
+  // podrucje, a gumb dobiva fokus. Prijava se odmah otvara, pa fokus modala poslije preuzima.
+  banner.scrollIntoView?.({ block: 'center', behavior: 'smooth' });
+  button.focus({ preventScroll: true });
   return true;
 }
 

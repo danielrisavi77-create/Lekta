@@ -1,0 +1,62 @@
+{
+  "faculty": "fsb",
+  "catalogPrograms": [
+    "Poslijediplomski specijalistički studij FSB-a"
+  ],
+  "sources": [
+    {
+      "id": "fsb-obveze-specijalisticki-web",
+      "kind": "program-page",
+      "title": "Obveze studenata na specijalističkom studiju (Fakultet strojarstva i brodogradnje, mrežna stranica)",
+      "url": "https://www.fsb.unizg.hr/index.php?fsbonline=&obveze_studenata_specst=",
+      "publisher": "Fakultet strojarstva i brodogradnje Sveučilišta u Zagrebu",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/fsb/fsb-obveze-specijalisticki-web.html",
+      "snapshotHash": "6c80b15e3a1b54dbec29ed9f0896a72ad8aa0fa0bb8cbd767198eacf0b9c7548",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Službena mrežna stranica poslijediplomskog specijalističkog studija; odjeljak Predaja završnog rada propisuje A4, font 12 pt i prored 1,5, a odjeljak Oblik završnog rada sadržaj i redoslijed dijelova. Točka-u-vremenu snimka stranice, ne PDF; sourcePage ostaje null."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "fsb-specijalisticki",
+      "unitId": "fsb",
+      "programs": [
+        "Poslijediplomski specijalistički studij FSB-a"
+      ],
+      "workTypes": [
+        "specialist"
+      ],
+      "status": "partial",
+      "profileLabel": "FSB · završni rad poslijediplomskog specijalističkog studija",
+      "verifiedAt": "2026-12-09",
+      "documentDate": "Mrežna stranica, snimljeno 2026-12-09.",
+      "rules": {
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "paperSizes": [
+          "A4"
+        ]
+      },
+      "facts": [],
+      "note": "Opseg: poslijediplomski specijalistički studij FSB-a (mrežna stranica Obveze studenata). Izvor je HTML snimka pa sourcePage ostaje null; Pravilnik iz 2011. ne propisuje oblik. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+      "sources": [
+        {
+          "title": "Obveze studenata na specijalističkom studiju (Fakultet strojarstva i brodogradnje, mrežna stranica)",
+          "url": "https://www.fsb.unizg.hr/index.php?fsbonline=&obveze_studenata_specst="
+        }
+      ],
+      "sourceHierarchy": [
+        "Obveze studenata na specijalističkom studiju (Fakultet strojarstva i brodogradnje, mrežna stranica)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "A4, font 12 pt, prored 1,5 (jednostrano)"
+      ],
+      "advisoryScope": []
+    }
+  ]
+}

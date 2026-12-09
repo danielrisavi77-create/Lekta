@@ -456,6 +456,12 @@
       "programIds": []
     },
     {
+      "profileId": "algebra-bernays-seminarski",
+      "unitId": "algebra",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "algebra-diplomski",
       "unitId": "algebra",
       "state": "unit-not-in-registry",
@@ -510,6 +516,12 @@
       "programIds": []
     },
     {
+      "profileId": "alu-konzerviranje-seminarski",
+      "unitId": "alu",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "alu-nastavnicki-diplomski",
       "unitId": "alu",
       "state": "unit-not-in-registry",
@@ -536,6 +548,12 @@
     {
       "profileId": "apuri-zavrsni",
       "unitId": "apuri",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "arca-ikmp-seminarski",
+      "unitId": "arca",
       "state": "unit-not-in-registry",
       "programIds": []
     },
@@ -612,14 +630,38 @@
       "programIds": []
     },
     {
+      "profileId": "biotech-doktorski",
+      "unitId": "biotech",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "biotech-zavrsni",
       "unitId": "biotech",
       "state": "unit-not-in-registry",
       "programIds": []
     },
     {
+      "profileId": "cps-ekoinzenjerstvo-specijalisticki",
+      "unitId": "cps",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "dizajn-diplomski",
       "unitId": "arh",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ebus-diplomski",
+      "unitId": "ebus",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ebus-zavrsni",
+      "unitId": "ebus",
       "state": "unit-not-in-registry",
       "programIds": []
     },
@@ -660,6 +702,12 @@
       "programIds": []
     },
     {
+      "profileId": "efos-seminarski",
+      "unitId": "efos",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "efos-specijalisticki",
       "unitId": "efos",
       "state": "unit-not-in-registry",
@@ -673,6 +721,12 @@
     },
     {
       "profileId": "efri-diplomski",
+      "unitId": "efri",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "efri-doktorski",
       "unitId": "efri",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -697,6 +751,18 @@
     },
     {
       "profileId": "efst-opci-akademski-rad",
+      "unitId": "efst",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "efst-seminarski",
+      "unitId": "efst",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "efst-specijalisticki",
       "unitId": "efst",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -774,6 +840,12 @@
       "programIds": []
     },
     {
+      "profileId": "fazos-doktorski",
+      "unitId": "fazos",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "fazos-zavrsni",
       "unitId": "fazos",
       "state": "unit-not-in-registry",
@@ -822,6 +894,12 @@
       "programIds": []
     },
     {
+      "profileId": "fer-seminarski",
+      "unitId": "fer",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "fer-zavrsni",
       "unitId": "fer",
       "state": "unit-not-in-registry",
@@ -829,6 +907,12 @@
     },
     {
       "profileId": "ferit-diplomski",
+      "unitId": "ferit",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ferit-doktorski",
       "unitId": "ferit",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -853,6 +937,12 @@
     },
     {
       "profileId": "fetpu-diplomski",
+      "unitId": "fetpu",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "fetpu-seminarski",
       "unitId": "fetpu",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -888,7 +978,31 @@
       "programIds": []
     },
     {
+      "profileId": "ffos-informatologija-seminarski",
+      "unitId": "ffos",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "ffos-informatologija-zavrsni",
+      "unitId": "ffos",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ffos-jezikoslovlje-doktorski",
+      "unitId": "ffos",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ffos-knjizevnost-doktorski",
+      "unitId": "ffos",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ffos-pedagogija-doktorski",
       "unitId": "ffos",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -942,7 +1056,19 @@
       "programIds": []
     },
     {
+      "profileId": "ffri-doktorski",
+      "unitId": "ffri",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "ffri-germanistika-diplomski",
+      "unitId": "ffri",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ffri-germanistika-seminarski",
       "unitId": "ffri",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -961,6 +1087,12 @@
     },
     {
       "profileId": "ffri-kulturalni-diplomski",
+      "unitId": "ffri",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ffri-pedagogija-seminarski",
       "unitId": "ffri",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -1026,7 +1158,25 @@
       "programIds": []
     },
     {
+      "profileId": "ffzg-arheologija-seminarski",
+      "unitId": "ffzg",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ffzg-doktorski",
+      "unitId": "ffzg",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "ffzg-etnologija-graduate",
+      "unitId": "ffzg",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ffzg-etnologija-seminarski",
       "unitId": "ffzg",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -1074,6 +1224,12 @@
       "programIds": []
     },
     {
+      "profileId": "ffzg-skandinavistika-seminarski",
+      "unitId": "ffzg",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "ffzg-sociologija-diplomski",
       "unitId": "ffzg",
       "state": "unit-not-in-registry",
@@ -1092,6 +1248,12 @@
       "programIds": []
     },
     {
+      "profileId": "fgag-doktorski",
+      "unitId": "fgag",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "fgag-zavrsni",
       "unitId": "fgag",
       "state": "unit-not-in-registry",
@@ -1105,6 +1267,12 @@
     },
     {
       "profileId": "fhs-doktorski",
+      "unitId": "fhs",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "fhs-povijest-seminarski",
       "unitId": "fhs",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -1140,6 +1308,12 @@
       "programIds": []
     },
     {
+      "profileId": "fizri-doktorski",
+      "unitId": "fizri",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "fizri-zavrsni",
       "unitId": "fizri",
       "state": "unit-not-in-registry",
@@ -1170,6 +1344,12 @@
       "programIds": []
     },
     {
+      "profileId": "fmtu-doktorski",
+      "unitId": "fmtu",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "fmtu-zavrsni",
       "unitId": "fmtu",
       "state": "unit-not-in-registry",
@@ -1194,7 +1374,25 @@
       "programIds": []
     },
     {
+      "profileId": "foozos-doktorski",
+      "unitId": "foozos",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "foozos-vuoou-specijalisticki",
+      "unitId": "foozos",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "foozpu-diplomski",
+      "unitId": "foozpu",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "foozpu-seminarski",
       "unitId": "foozpu",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -1213,6 +1411,12 @@
     },
     {
       "profileId": "fpz-diplomski",
+      "unitId": "fpz",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "fpz-doktorski",
       "unitId": "fpz",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -1356,6 +1560,18 @@
       "programIds": []
     },
     {
+      "profileId": "fsb-polimeri-seminarski",
+      "unitId": "fsb",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "fsb-specijalisticki",
+      "unitId": "fsb",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "fsb-zavrsni",
       "unitId": "fsb",
       "state": "unit-not-in-registry",
@@ -1363,6 +1579,12 @@
     },
     {
       "profileId": "ftrr-diplomski",
+      "unitId": "ftrr",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ftrr-seminarski",
       "unitId": "ftrr",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -1434,6 +1656,12 @@
       "programIds": []
     },
     {
+      "profileId": "grad-specijalisticki",
+      "unitId": "grad",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "grad-zavrsni",
       "unitId": "grad",
       "state": "unit-not-in-registry",
@@ -1441,6 +1669,12 @@
     },
     {
       "profileId": "gradri-diplomski",
+      "unitId": "gradri",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "gradri-doktorski",
       "unitId": "gradri",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -1494,7 +1728,19 @@
       "programIds": []
     },
     {
+      "profileId": "hks-medicinski-specijalisticki",
+      "unitId": "hks",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "inf-diplomski",
+      "unitId": "inf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "inf-doktorski",
       "unitId": "inf",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -1548,6 +1794,12 @@
       "programIds": []
     },
     {
+      "profileId": "kbfst-doktorski",
+      "unitId": "kbfst",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "kemos-diplomski",
       "unitId": "kemos",
       "state": "unit-not-in-registry",
@@ -1596,7 +1848,19 @@
       "programIds": []
     },
     {
+      "profileId": "kifst-doktorski",
+      "unitId": "kifst",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "ktfst-diplomski",
+      "unitId": "ktfst",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ktfst-doktorski",
       "unitId": "ktfst",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -1620,6 +1884,12 @@
       "programIds": []
     },
     {
+      "profileId": "libertas-seminarski",
+      "unitId": "libertas",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "libertas-zavrsni",
       "unitId": "libertas",
       "state": "unit-not-in-registry",
@@ -1633,6 +1903,12 @@
     },
     {
       "profileId": "logri-diplomski",
+      "unitId": "logri",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "logri-seminarski",
       "unitId": "logri",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -1693,6 +1969,24 @@
     },
     {
       "profileId": "medri-medicina-diplomski",
+      "unitId": "medri",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "medri-menadzment-zdravstvo-specijalisticki",
+      "unitId": "medri",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "medri-promocija-zdravlja-specijalisticki",
+      "unitId": "medri",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "medri-psihijatrija-specijalisticki",
       "unitId": "medri",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -1806,7 +2100,19 @@
       "programIds": []
     },
     {
+      "profileId": "mvi-seminarski",
+      "unitId": "mvi",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "oss-diplomski",
+      "unitId": "oss",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "oss-specijalisticki",
       "unitId": "oss",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -1860,6 +2166,18 @@
       "programIds": []
     },
     {
+      "profileId": "pfri-doktorski",
+      "unitId": "pfri",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "pfri-seminarski",
+      "unitId": "pfri",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "pfri-zavrsni",
       "unitId": "pfri",
       "state": "unit-not-in-registry",
@@ -1890,6 +2208,12 @@
       "programIds": []
     },
     {
+      "profileId": "pmf-doktorski",
+      "unitId": "pmf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "pmf-fizika-graduate",
       "unitId": "pmf",
       "state": "unit-not-in-registry",
@@ -1909,6 +2233,12 @@
     },
     {
       "profileId": "pmf-geologija-graduate",
+      "unitId": "pmf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "pmf-geologija-seminarski",
       "unitId": "pmf",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -2038,6 +2368,18 @@
       "programIds": []
     },
     {
+      "profileId": "pravos-doktorski",
+      "unitId": "pravos",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "pravos-radno-pravo-seminarski",
+      "unitId": "pravos",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "pravos-zavrsni",
       "unitId": "pravos",
       "state": "unit-not-in-registry",
@@ -2045,6 +2387,12 @@
     },
     {
       "profileId": "pravri-diplomski",
+      "unitId": "pravri",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "pravri-doktorski",
       "unitId": "pravri",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -2110,6 +2458,12 @@
       "programIds": []
     },
     {
+      "profileId": "rgnf-doktorski",
+      "unitId": "rgnf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "rgnf-zavrsni",
       "unitId": "rgnf",
       "state": "unit-not-in-registry",
@@ -2122,8 +2476,26 @@
       "programIds": []
     },
     {
+      "profileId": "riteh-doktorski",
+      "unitId": "riteh",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "riteh-zavrsni",
       "unitId": "riteh",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "rrif-seminarski",
+      "unitId": "rrif",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "rrif-specijalisticki-seminarski",
+      "unitId": "rrif",
       "state": "unit-not-in-registry",
       "programIds": []
     },
@@ -2200,6 +2572,12 @@
       "programIds": []
     },
     {
+      "profileId": "sumfak-doktorski",
+      "unitId": "sumfak",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "sumfak-zavrsni",
       "unitId": "sumfak",
       "state": "unit-not-in-registry",
@@ -2260,6 +2638,18 @@
       "programIds": []
     },
     {
+      "profileId": "uaos-kmm-seminarski",
+      "unitId": "uaos",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "uaos-odnosi-s-javnoscu-specijalisticki",
+      "unitId": "uaos",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "uaos-zavrsni",
       "unitId": "uaos",
       "state": "unit-not-in-registry",
@@ -2267,6 +2657,12 @@
     },
     {
       "profileId": "ufri-diplomski",
+      "unitId": "ufri",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ufri-katedra-druzstvenih-seminarski",
       "unitId": "ufri",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -2326,6 +2722,12 @@
       "programIds": []
     },
     {
+      "profileId": "unidu-fepr-seminarski",
+      "unitId": "unidu",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "unidu-komunikologija-diplomski",
       "unitId": "unidu",
       "state": "unit-not-in-registry",
@@ -2375,6 +2777,12 @@
     },
     {
       "profileId": "unin-biomedicina-zavrsni",
+      "unitId": "unin",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "unin-doktorski",
       "unitId": "unin",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -2519,6 +2927,12 @@
     },
     {
       "profileId": "unizd-francuski-diplomski",
+      "unitId": "unizd",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "unizd-francuski-seminarski",
       "unitId": "unizd",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -2758,6 +3172,12 @@
       "programIds": []
     },
     {
+      "profileId": "vevu-fizioterapija-seminarski",
+      "unitId": "vevu",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "vevu-zavrsni",
       "unitId": "vevu",
       "state": "unit-not-in-registry",
@@ -2788,6 +3208,12 @@
       "programIds": []
     },
     {
+      "profileId": "vkjs-seminarski",
+      "unitId": "vkjs",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "vkjs-zavrsni",
       "unitId": "vkjs",
       "state": "unit-not-in-registry",
@@ -2795,6 +3221,12 @@
     },
     {
       "profileId": "vnt-diplomski",
+      "unitId": "vnt",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "vnt-seminarski",
       "unitId": "vnt",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -2848,6 +3280,18 @@
       "programIds": []
     },
     {
+      "profileId": "vub-sestrinstvo-diplomski-seminarski",
+      "unitId": "vub",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "vub-sestrinstvo-seminarski",
+      "unitId": "vub",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "vub-zavrsni-sestrinstvo",
       "unitId": "vub",
       "state": "unit-not-in-registry",
@@ -2856,6 +3300,12 @@
     {
       "profileId": "vub-zavrsni-tehnicki",
       "unitId": "vub",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "vuka-lovstvo-seminarski",
+      "unitId": "vuka",
       "state": "unit-not-in-registry",
       "programIds": []
     },
@@ -2873,6 +3323,12 @@
     },
     {
       "profileId": "vuka-poslovni-opci-akademski-rad",
+      "unitId": "vuka",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "vuka-poslovni-specijalisticki",
       "unitId": "vuka",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -2927,6 +3383,12 @@
     },
     {
       "profileId": "vuv-diplomski",
+      "unitId": "vuv",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "vuv-seminarski",
       "unitId": "vuv",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -2995,6 +3457,7 @@
     "biotech",
     "btho",
     "cps",
+    "ebus",
     "effectus",
     "efos",
     "efri",
@@ -3121,9 +3584,9 @@
   ],
   "summary": {
     "programCount": 35,
-    "profileCount": 426,
-    "unitCount": 139,
-    "unitsWithoutPrograms": 137,
+    "profileCount": 503,
+    "unitCount": 140,
+    "unitsWithoutPrograms": 138,
     "profilesUnclaimedInCoveredUnits": 6,
     "programsPendingPort": 0,
     "byProgramState": {
@@ -3133,12 +3596,12 @@
     },
     "byProfileState": {
       "linked": 20,
-      "unit-not-in-registry": 400,
+      "unit-not-in-registry": 477,
       "unclaimed-by-program": 6
     },
     "upisnikSynced": false
   },
-  "generatedAt": "2026-09-26T22:21:19.653Z",
-  "generatedFromCommit": "59cc82e212d6015ac8ee14a6c782e6a355fea5ba",
+  "generatedAt": "2026-12-09T05:01:17.456Z",
+  "generatedFromCommit": "950c71be551395c62ba47234a61fb51f294219af",
   "generator": "npm run reconcile-programs"
 }

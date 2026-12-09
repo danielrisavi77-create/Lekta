@@ -132,7 +132,9 @@ import {
   entitlementProductFkCount,
   entitlementSnapshotProblems,
   specialistFallbackProblems,
-  specialistTierGateProblems,
+  specialistTierLiveInput,
+  specialistTierMutatedInput,
+  specialistTierProblems,
   stripeSyncSafetyProblems,
   upgradeQuoteProblems,
   upgradeRefundTraceProblems,
@@ -140,11 +142,9 @@ import {
 } from './helpers/monetizacija-v1-guards';
 import { bonusOutboxModuleSource } from './helpers/bonus-outbox-source';
 import { ENTITLEMENT_ACCESS_SELECT, entitlementRowFromDb } from '../src/report/entitlement-access';
-import { billableMismatch, SPECIALIST_TIER_ENABLED } from '../src/report/billable-work-type';
+import { billableMismatch } from '../src/report/billable-work-type';
 import { applyGuard as stripeSyncApplyGuard, parseArgs as stripeSyncParseArgs } from '../scripts/stripe-sync-products.mjs';
 import { checkoutMismatch } from '../src/report/checkout';
-import { estimateWorkType, unambiguousMismatch } from '../src/report/work-type-estimate';
-import { isReportWorkType } from '../src/report/pricing';
 import { findBotsImplementingProtected, findImplementEffortDrift, findSameProviderWithoutFallback, findUnverifiedModelUsages, type BotSpec } from './helpers/agent-routing-checks';
 import { botPathViolations } from '../scripts/agents/grok-bots.mjs';
 import { FIXTURE_FILES, gradeTests, probeModel } from '../scripts/agents/model-probe.mjs';
@@ -7150,24 +7150,32 @@ const MUTATIONS: Mutation[] = [
     cleanBefore: () => upgradeQuoteProblems(quoteUpgrade).length === 0,
   },
   {
-    id: 'naplata/m3-prekidac-specijalisticki-ukljucen-prije-m3',
-    imitates: 'krug 4: SPECIALIST_TIER_ENABLED zadano true prije M3, pa server specijalisticku naslovnicu na seminarskom, zavrsnom i diplomskom blokira s prijedlogom specijalisticki koji klijent ne nudi',
-    caught: () => {
-      const b: typeof billableMismatch = (sel, sig, sug, tier = true) => billableMismatch(sel, sig, sug, tier);
-      const c: typeof checkoutMismatch = (sel, sig, conf, tier = true) => checkoutMismatch(sel, sig, conf, tier);
-      const p = specialistTierGateProblems(b, c, true);
-      return p.some((x) => x.includes('ukljucen prije M3')) && p.some((x) => x.includes('predlaze specijalisticki'));
-    },
-    cleanBefore: () => specialistTierGateProblems(billableMismatch, checkoutMismatch, SPECIALIST_TIER_ENABLED).length === 0,
+    id: 'naplata/m3-klijentska-cijena-specijalistickog-nije-baza',
+    imitates: 'M3: klijentski cjenik nudi specijalisticki po cijeni diplomskog (9,99), a create-checkout naplati 16,99 iz products (slot_specijalisticki, 0207); racun prije kupnje laze o iznosu',
+    caught: () => specialistTierProblems(specialistTierMutatedInput('pricing.ts', (s) => s.replace('priceEur: 16.99, windowDays: 21', 'priceEur: 9.99, windowDays: 21')))
+      .includes('klijentska cijena 9.99 razlikuje se od baze 16.99'),
+    cleanBefore: () => specialistTierProblems(specialistTierLiveInput()).length === 0,
   },
   {
-    id: 'naplata/m3-prekidac-ignoriran-u-billable',
-    imitates: 'pola prekidaca: konstanta je false, ali billableMismatch granu specijalisticke naslovnice i dalje primjenjuje bezuvjetno (stanje kruga 3)',
-    caught: () => {
-      const b: typeof billableMismatch = (sel, sig, sug) => billableMismatch(sel, sig, sug, true);
-      return specialistTierGateProblems(b, checkoutMismatch, SPECIALIST_TIER_ENABLED).some((x) => x.includes('ne odlucuje kao prije M2'));
-    },
-    cleanBefore: () => specialistTierGateProblems(billableMismatch, checkoutMismatch, SPECIALIST_TIER_ENABLED).length === 0,
+    id: 'naplata/m3-klijentski-prozor-specijalistickog-nije-baza',
+    imitates: 'M3: klijent obecava 14 dana besplatnih ponovnih provjera za specijalisticki, a kupljeno pravo nosi 21 dan iz products (slot_window_days); korisnik vidi kraci prozor od kupljenog',
+    caught: () => specialistTierProblems(specialistTierMutatedInput('pricing.ts', (s) => s.replace('priceEur: 16.99, windowDays: 21', 'priceEur: 16.99, windowDays: 14')))
+      .includes('klijentski prozor 14 razlikuje se od baze 21'),
+    cleanBefore: () => specialistTierProblems(specialistTierLiveInput()).length === 0,
+  },
+  {
+    id: 'naplata/m3-klijent-specialist-na-diplomski',
+    imitates: 'stanje prije M3 u klijentu: toReportWorkType mapira specialist na diplomski, pa paywall specijalistickog rada nudi i kupuje slot_diplomski (9,99) umjesto specijalistickog (16,99)',
+    caught: () => specialistTierProblems(specialistTierMutatedInput('report-work-type.ts', (s) => s.replace("specialist: 'specijalisticki'", "specialist: 'diplomski'")))
+      .includes('toReportWorkType (klijent): specialist -> diplomski (fallback umjesto naplate specijalistickog)'),
+    cleanBefore: () => specialistTierProblems(specialistTierLiveInput()).length === 0,
+  },
+  {
+    id: 'naplata/m3-checkout-bez-proizvoda-specijalisticki',
+    imitates: 'M3 napola: cjenik nudi specijalisticki, ali slotProductForWorkType ga ne poznaje, pa klik na kupnju javlja "checkout nije dostupan" umjesto slot_specijalisticki',
+    caught: () => specialistTierProblems(specialistTierMutatedInput('rulebook.ts', (s) => s.replace("'diplomski', 'specijalisticki', 'doktorski'", "'diplomski', 'doktorski'")))
+      .includes('klijentski checkout nema proizvod za specijalisticki (slotProductForWorkType)'),
+    cleanBefore: () => specialistTierProblems(specialistTierLiveInput()).length === 0,
   },
   {
     id: 'naplata/stripe-sync-apply-zadano',
@@ -7349,13 +7357,10 @@ const MUTATIONS: Mutation[] = [
   },
   {
     id: 'naplata/specijalisticki-fallback-na-diplomski-kupnja',
-    imitates: 'krug 2: checkoutMismatch provjerava samo klijentske vrste (isReportWorkType + unambiguousMismatch), pa se slot_diplomski prodaje za specijalisticki rad',
+    imitates: 'krug 2 i stanje prije M3: kupnja odlucuje po mapiranju u kojem je specijalisticka naslovnica diplomska (specialist -> graduate), pa se slot_diplomski (9,99) prodaje za specijalisticki rad (16,99)',
     caught: () => {
-      const stari: typeof checkoutMismatch = (sel, sig, confirmed) => {
-        if (confirmed || !sig || !sel || !isReportWorkType(sel)) return { block: false };
-        const signals = { words: sig.words, titleMarker: (sig.titleMarker ?? null) as Parameters<typeof unambiguousMismatch>[1]['titleMarker'] };
-        return unambiguousMismatch(sel, signals) ? { block: true, suggestedWorkType: estimateWorkType(signals).workType } : { block: false };
-      };
+      const stari: typeof checkoutMismatch = (sel, sig, confirmed) =>
+        checkoutMismatch(sel, sig && sig.titleMarker === 'specialist' ? { ...sig, titleMarker: 'graduate' } : sig, confirmed);
       return specialistFallbackProblems(billableMismatch, stari).some((p) => p.includes('create-checkout: specijalisticka naslovnica kupuje diplomski'));
     },
     cleanBefore: () => specialistFallbackProblems(billableMismatch, checkoutMismatch).length === 0,

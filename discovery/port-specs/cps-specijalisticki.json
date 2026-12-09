@@ -1,0 +1,60 @@
+{
+  "faculty": "cps",
+  "catalogPrograms": [
+    "Sveučilišni interdisciplinarni poslijediplomski specijalistički studij Ekoinženjerstvo"
+  ],
+  "sources": [
+    {
+      "id": "cps-ekoinzenjerstvo-upute-zavrsni-2009",
+      "kind": "guidelines",
+      "title": "Završni rad na specijalističkom studiju (Sveučilišni interdisciplinarni poslijediplomski specijalistički studij Ekoinženjerstvo, Centar za poslijediplomske studije Sveučilišta u Zagrebu)",
+      "url": "https://www.fkit.unizg.hr/_download/repository/Upute_za_izradu_i_prijavu_zavrsnog_rada_na_specijalistickom.pdf",
+      "publisher": "Sveučilište u Zagrebu, Centar za poslijediplomske studije (objavljeno na stranici FKIT-a)",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/cps/cps-ekoinzenjerstvo-upute-zavrsni-2009.pdf",
+      "snapshotHash": "87d832686662d46cedbf0e41de33bbd7ece267b33cdb64d336d00666c1140fdb",
+      "validityClass": "volatile",
+      "lastChecked": "2026-12-09",
+      "note": "Zastarjelo moguće: naslovnica nosi 2005., metapodaci PDF-a 2009. Samo studij Ekoinženjerstvo. Propisuje A4 i najmanji opseg; font i margine nisu navedeni. Druga inačica s FKIT-a (Upute_za_izradu_i_prijavu_zavrsog_rada_spec_studij.pdf) vraća 403 pa nije snimljena."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "cps-ekoinzenjerstvo-specijalisticki",
+      "unitId": "cps",
+      "programs": [
+        "Sveučilišni interdisciplinarni poslijediplomski specijalistički studij Ekoinženjerstvo"
+      ],
+      "workTypes": [
+        "specialist"
+      ],
+      "status": "partial",
+      "profileLabel": "CPS · Ekoinženjerstvo · završni rad",
+      "verifiedAt": "2026-12-09",
+      "documentDate": "Zagreb, 2005. (metapodaci 2009.)",
+      "rules": {
+        "paperSizes": [
+          "A4"
+        ],
+        "pageMin": 20
+      },
+      "facts": [],
+      "note": "Opseg: samo studij Ekoinženjerstvo. Dokument je star (naslovnica 2005., PDF 2009.) i propisuje samo A4 i najmanji opseg; \"poželjno\" najviše 50 stranica nije uzeto. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+      "sources": [
+        {
+          "title": "Završni rad na specijalističkom studiju (Sveučilišni interdisciplinarni poslijediplomski specijalistički studij Ekoinženjerstvo, Centar za poslijediplomske studije Sveučilišta u Zagrebu)",
+          "url": "https://www.fkit.unizg.hr/_download/repository/Upute_za_izradu_i_prijavu_zavrsnog_rada_na_specijalistickom.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Završni rad na specijalističkom studiju (Sveučilišni interdisciplinarni poslijediplomski specijalistički studij Ekoinženjerstvo, Centar za poslijediplomske studije Sveučilišta u Zagrebu)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "A4",
+        "Najmanje 20 stranica"
+      ],
+      "advisoryScope": []
+    }
+  ]
+}

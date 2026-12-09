@@ -743,3 +743,10 @@
 .lekta-repair-text > p b,
 .lekta-repair-text__preview li strong,
 .lekta-repair-text__preview li b{font-weight:400;font-style:italic}
+
+/* Uski ekran (390 px): "Sto to znaci" je bio treci flex element uz kvacicu i tekst pa se lomio u tri
+   retka. Detalji idu u vlastiti redak, a natpis se ne lomi. */
+.lekta-repair-panel__deep { flex-wrap: wrap; }
+.lekta-repair-panel__deep > span:first-of-type { flex: 1 1 0; min-width: 0; }
+.lekta-repair-panel__deep-more { flex: 1 0 100%; }
+.lekta-repair-panel__deep-more > summary { white-space: nowrap; cursor: pointer; }

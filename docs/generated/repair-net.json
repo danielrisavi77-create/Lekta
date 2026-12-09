@@ -3,7 +3,7 @@
   "note": "Mreza nad fixerima: koji je fixer zatrazen, koji je nesto promijenio, i zasto nije kad nije. Ulaz su `authored` fixture (synthetic: true), pa ovaj artefakt NE dira ljestvicu dokaza.",
   "summary": {
     "documentCount": 24,
-    "fixerCount": 15,
+    "fixerCount": 13,
     "deadCount": 2,
     "dead": [
       "citation-bibliography-sync-fixer",
@@ -68,13 +68,6 @@
       ]
     },
     {
-      "fixerId": "croatian-typography-fixer",
-      "requested": 13,
-      "changed": 13,
-      "reasons": {},
-      "deadOn": []
-    },
-    {
       "fixerId": "empty-paragraph-fixer",
       "requested": 6,
       "changed": 6,
@@ -133,13 +126,6 @@
       "fixerId": "footnote-typography-fixer",
       "requested": 2,
       "changed": 2,
-      "reasons": {},
-      "deadOn": []
-    },
-    {
-      "fixerId": "heading-style-fixer",
-      "requested": 3,
-      "changed": 3,
       "reasons": {},
       "deadOn": []
     },
@@ -214,14 +200,12 @@
       ],
       "zatrazeno": [
         "consistency-fixer",
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer"
       ],
       "promijenili": [
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "field-integrity-fixer",
         "link-doi-fixer"
@@ -245,9 +229,7 @@
         "structure.heading.word-styles",
         "title.elements"
       ],
-      "regresije": [
-        "{\"id\":\"toc.present\",\"title\":\"Sadržaj dokumenta\",\"category\":\"structure\",\"after\":\"fail\",\"lostPoints\":5}"
-      ],
+      "regresije": [],
       "integrityFailure": null
     },
     {
@@ -300,13 +282,11 @@
       ],
       "zatrazeno": [
         "consistency-fixer",
-        "croatian-typography-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer"
       ],
       "promijenili": [
-        "croatian-typography-fixer",
         "link-doi-fixer"
       ],
       "bezUcinka": [
@@ -369,7 +349,6 @@
       ],
       "zatrazeno": [
         "consistency-fixer",
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
@@ -378,7 +357,6 @@
         "margins-fixer"
       ],
       "promijenili": [
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "field-integrity-fixer",
         "footnote-typography-fixer",
@@ -455,14 +433,12 @@
       ],
       "zatrazeno": [
         "consistency-fixer",
-        "croatian-typography-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
       "promijenili": [
-        "croatian-typography-fixer",
         "field-integrity-fixer",
         "link-doi-fixer",
         "margins-fixer"
@@ -532,18 +508,14 @@
       ],
       "zatrazeno": [
         "consistency-fixer",
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
-        "heading-style-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
       "promijenili": [
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
-        "heading-style-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
@@ -568,9 +540,7 @@
         "structure.heading.hierarchy",
         "structure.heading.word-styles"
       ],
-      "regresije": [
-        "{\"id\":\"reference.min-count\",\"title\":\"Minimalan broj izvora profila\",\"category\":\"citations\",\"after\":\"warn\",\"lostPoints\":0.7999999999999998}"
-      ],
+      "regresije": [],
       "integrityFailure": null
     },
     {
@@ -583,12 +553,10 @@
         "consistency-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
-        "heading-style-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
       "promijenili": [
-        "heading-style-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
@@ -610,10 +578,7 @@
         "page.margins"
       ],
       "nerijeseno": [],
-      "regresije": [
-        "{\"id\":\"structure.heading.word-styles\",\"title\":\"Uporaba Word stilova naslova\",\"category\":\"structure\",\"after\":\"warn\",\"lostPoints\":2}",
-        "{\"id\":\"reference.min-count\",\"title\":\"Minimalan broj izvora profila\",\"category\":\"citations\",\"after\":\"warn\",\"lostPoints\":0.7999999999999998}"
-      ],
+      "regresije": [],
       "integrityFailure": null
     },
     {
@@ -627,13 +592,11 @@
         "consistency-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
-        "heading-style-fixer",
         "line-spacing-fixer",
         "link-doi-fixer"
       ],
       "promijenili": [
         "final-document-inspector-fixer",
-        "heading-style-fixer",
         "line-spacing-fixer"
       ],
       "bezUcinka": [
@@ -656,10 +619,7 @@
       "nerijeseno": [
         "structure.sections.profile"
       ],
-      "regresije": [
-        "{\"id\":\"structure.heading.word-styles\",\"title\":\"Uporaba Word stilova naslova\",\"category\":\"structure\",\"after\":\"warn\",\"lostPoints\":2}",
-        "{\"id\":\"reference.min-count\",\"title\":\"Minimalan broj izvora profila\",\"category\":\"citations\",\"after\":\"warn\",\"lostPoints\":0.7999999999999998}"
-      ],
+      "regresije": [],
       "integrityFailure": null
     },
     {
@@ -675,13 +635,11 @@
       ],
       "zatrazeno": [
         "consistency-fixer",
-        "croatian-typography-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer"
       ],
       "promijenili": [
-        "croatian-typography-fixer",
         "field-integrity-fixer",
         "link-doi-fixer"
       ],
@@ -704,9 +662,7 @@
         "structure.heading.word-styles",
         "title.elements"
       ],
-      "regresije": [
-        "{\"id\":\"toc.present\",\"title\":\"Sadržaj dokumenta\",\"category\":\"structure\",\"after\":\"fail\",\"lostPoints\":5}"
-      ],
+      "regresije": [],
       "integrityFailure": null
     },
     {
@@ -793,7 +749,6 @@
         "bibliography-repair-fixer",
         "citation-bibliography-sync-fixer",
         "consistency-fixer",
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
@@ -804,7 +759,6 @@
       ],
       "promijenili": [
         "bibliography-repair-fixer",
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "field-integrity-fixer",
         "required-section-fixer",
@@ -937,7 +891,6 @@
         "bibliography-repair-fixer",
         "citation-bibliography-sync-fixer",
         "consistency-fixer",
-        "croatian-typography-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer",
@@ -945,7 +898,6 @@
       ],
       "promijenili": [
         "bibliography-repair-fixer",
-        "croatian-typography-fixer",
         "field-integrity-fixer",
         "section-surgery-fixer"
       ],
@@ -984,7 +936,6 @@
         "bibliography-repair-fixer",
         "citation-bibliography-sync-fixer",
         "consistency-fixer",
-        "croatian-typography-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer",
@@ -992,7 +943,6 @@
       ],
       "promijenili": [
         "bibliography-repair-fixer",
-        "croatian-typography-fixer",
         "field-integrity-fixer",
         "section-surgery-fixer"
       ],
@@ -1027,14 +977,12 @@
       ],
       "zatrazeno": [
         "consistency-fixer",
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer"
       ],
       "promijenili": [
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "link-doi-fixer"
       ],
@@ -1100,7 +1048,6 @@
       ],
       "zatrazeno": [
         "consistency-fixer",
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
@@ -1108,7 +1055,6 @@
         "margins-fixer"
       ],
       "promijenili": [
-        "croatian-typography-fixer",
         "empty-paragraph-fixer",
         "link-doi-fixer",
         "margins-fixer"
@@ -1145,13 +1091,11 @@
       ],
       "zatrazeno": [
         "consistency-fixer",
-        "croatian-typography-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
       "promijenili": [
-        "croatian-typography-fixer",
         "link-doi-fixer",
         "margins-fixer"
       ],
@@ -1178,13 +1122,11 @@
       "paloPrije": [],
       "zatrazeno": [
         "consistency-fixer",
-        "croatian-typography-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer"
       ],
       "promijenili": [
-        "croatian-typography-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer"
       ],
@@ -1204,7 +1146,7 @@
       "integrityFailure": null
     }
   ],
-  "generatedAt": "2026-11-29T13:01:56.217Z",
-  "generatedFromCommit": "2c999d11f568b4927db7420dced07918810f56ef",
+  "generatedAt": "2026-12-09T05:38:43.039Z",
+  "generatedFromCommit": "f0579e5f269d4838214ade8b6ded206d10c7e5b3",
   "generator": "npm run repair-net -- --write"
 }
