@@ -1,7 +1,7 @@
 // @vitest-environment node
 /**
  * Mutacije gardova iz audita placenog popravka (2026-12-09): sufiksi literature, brana naslova nad
- * literaturom i sadrzajem, polozaj umetnutog obveznog dijela.
+ * literaturom i sadrzajem, polozaj umetnutog obveznog dijela, red w:pPr u odlomku naslova.
  *
  * Kopija izvora s jednom izmjenom zivi u privremenom direktoriju (`tests/helpers/source-mutant.ts`);
  * helper vrti stvarne scenarije nad kopijom. Svaki mutant vraca jedan uvjet u stanje prije
@@ -88,7 +88,7 @@ describe('mutacije: brana kandidata naslova (heading-style-fixer-guard)', () => 
 
   it('MUTANT "rucni sadrzaj": stavka sadrzaja s brojem stranice prolazi', async () => {
     expect(await heading((s) => once(s, '    if (tail && texts.has(headingKey(tail[1]))) out.add(paragraph.index);\n', ''))).toEqual([
-      'rucni sadrzaj nakon prvog prolaza (tabulator je razmak): ocekivano [], dobiveno ["2 1. Uvod 3","3 2. Razrada 7","4 2.1. Pojmovni okvir 9"]',
+      'rucni sadrzaj nakon prvog prolaza (tabulator je razmak): ocekivano [], dobiveno ["2 1. Uvod 3","4 2. Razrada 7","6 2.1. Pojmovni okvir 9"]',
     ]);
   }, 60_000);
 
@@ -104,9 +104,9 @@ describe('mutacije: brana kandidata naslova (heading-style-fixer-guard)', () => 
     ]);
   }, 60_000);
 
-  it('MUTANT "sadrzaj bez istoimenog naslova": stavka iza naslova Sadrzaj prolazi', async () => {
-    expect(await heading((s) => once(s, '    if (inToc && tail) { out.add(paragraph.index); continue; }\n', ''))).toEqual([
-      'rucni sadrzaj ciji naslovi u tijelu glase drukcije: ocekivano ["8 2. Agenda 2030"], dobiveno ["3 2. Pregled literature 3","4 2.1. Metode 7","5 3. Zakljucak 21","8 2. Agenda 2030"]',
+  it('MUTANT "niz stavki": rucni sadrzaj odvojen od naslova Sadrzaj prolazi', async () => {
+    expect(await heading((s) => once(s, '  for (const index of tocRunIndices(paragraphs)) out.add(index);\n', ''))).toEqual([
+      'rucni sadrzaj odvojen od naslova Sadrzaj: ocekivano ["11 2. Agenda 2030","13 3. Strategija 2050"], dobiveno ["6 2. Pregled literature 3","7 2.1. Metode 7","8 3. Zakljucak 21","11 2. Agenda 2030","13 3. Strategija 2050"]',
     ]);
   }, 60_000);
 });
@@ -128,5 +128,19 @@ describe('mutacije: polozaj umetnutog obveznog dijela (required-section-fixer)',
     expect(await order((s) => once(s, 'b.offset - a.offset || b.order - a.order', 'b.offset - a.offset || a.order - b.order'))).toEqual([
       'dva dijela na istom sidru before: ocekivano ["sažetak / abstract","ključne riječi / keywords","Uvod","Tijelo uvoda."], dobiveno ["ključne riječi / keywords","sažetak / abstract","Uvod","Tijelo uvoda."]',
     ]);
+  }, 60_000);
+});
+
+describe('mutacije: w:pPr kao prvo dijete odlomka (heading-style-fixer, xml-patch)', () => {
+  const DOC = '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body><w:p><w:r><w:t>Uvod</w:t></w:r></w:p></w:body></w:document>';
+  const patched = (mutate: Mutate) =>
+    withMutants([{ relative: 'src/repair/xml-patch.ts', mutate }], (mod) => mod.patchHeadingParagraphs(DOC, [{ paragraphIndex: 1, level: 1 }]).xml as string);
+
+  it('baseline: nemutirana kopija stavlja w:pPr ispred runa', async () => {
+    expect(await patched(same)).toContain('<w:p><w:pPr><w:pStyle w:val="Heading1"/></w:pPr><w:r>');
+  }, 60_000);
+
+  it('MUTANT "red svojstava": s CT_PPR_ORDER w:pPr zavrsava iza runa', async () => {
+    expect(await patched((s) => once(s, "    ['w:pPr'],\n    ['w:rPr'],\n", '    CT_PPR_ORDER,\n    [\'w:rPr\'],\n'))).toContain('</w:r><w:pPr><w:pStyle w:val="Heading1"/></w:pPr></w:p>');
   }, 60_000);
 });

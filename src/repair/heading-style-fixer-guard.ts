@@ -82,36 +82,58 @@ export function bibliographySectionIndices(paragraphs: readonly GuardParagraph[]
   return inside;
 }
 
-/** Naslov rucnog sadrzaja, nakon skidanja numeracije i zavrsne interpunkcije. */
-const TOC_HEADING = /^(?:sadrzaj|sadrzaj rada|kazalo sadrzaja|contents|table of contents)$/;
-
 /** "Naslov 3": tekst sa slovom, razmak (ili tabulator) i broj stranice na kraju. */
 const PAGE_TAIL = /^(.*\p{L}.*?)\s+\d{1,4}\s*$/u;
 
 /**
  * Stavka rucnog sadrzaja (razred 2):
  *   - vodilica od tocaka;
- *   - "Naslov 3" u nizu odlomaka odmah iza naslova "Sadrzaj" (niz zavrsava prvim odlomkom bez
- *     broja stranice na kraju);
- *   - "Naslov 3" kad isti "Naslov" postoji kao zaseban odlomak u dokumentu.
+ *   - niz uzastopnih "Naslov 3" s brojevima stranica koji ne padaju (`tocRunIndices`), i kad ga
+ *     od naslova "Sadrzaj" dijele TOC polje ili obvezni dijelovi umetnuti u prvom prolazu;
+ *   - "Naslov 3" kad isti "Naslov" postoji kao zaseban odlomak u dokumentu (stavke razdvojene
+ *     praznim odlomcima).
  * Naslov koji sam zavrsava brojem ("Agenda 2030") izvan sadrzaja ostaje, jer u dokumentu nema
- * odlomka "Agenda".
+ * odlomka "Agenda", a godina nije broj stranice.
  */
 export function tocEntryIndices(paragraphs: readonly GuardParagraph[]): Set<number> {
   // Usporedba bez vodece numeracije: prvi prolaz skida rucni broj s naslova ("2. Razrada" postaje
   // "Razrada" s Word numeracijom), a stavka sadrzaja ga zadrzava ("2. Razrada 7").
   const texts = new Set(paragraphs.map((paragraph) => headingKey(String(paragraph.text ?? ''))).filter((key) => /\p{L}/u.test(key)));
   const out = new Set<number>();
-  let inToc = false;
-  for (const paragraph of [...paragraphs].sort((a, b) => a.index - b.index)) {
+  for (const paragraph of paragraphs) {
     const text = String(paragraph.text ?? '');
-    if (TOC_HEADING.test(headingKey(text))) { inToc = true; continue; }
     if (TOC_LEADER.test(text)) { out.add(paragraph.index); continue; }
     const tail = text.match(PAGE_TAIL);
-    if (inToc && tail) { out.add(paragraph.index); continue; }
-    inToc = false;
     if (tail && texts.has(headingKey(tail[1]))) out.add(paragraph.index);
   }
+  for (const index of tocRunIndices(paragraphs)) out.add(index);
+  return out;
+}
+
+/** "Naslov 3" s brojem stranice do 999 (godina "2030" nije broj stranice). */
+const RUN_PAGE_TAIL = /\p{L}.*?\s+(\d{1,3})\s*$/u;
+
+/**
+ * Niz od barem dva UZASTOPNA odlomka koji zavrsavaju brojem stranice, s brojevima koji ne padaju:
+ * oblik rucnog sadrzaja i kad ga od naslova "Sadrzaj" dijele umetnuti odlomci (TOC polje, obvezni
+ * dijelovi iz prvog prolaza popravka).
+ */
+function tocRunIndices(paragraphs: readonly GuardParagraph[]): number[] {
+  const sorted = [...paragraphs].sort((a, b) => a.index - b.index);
+  const out: number[] = [];
+  let run: Array<{ index: number; page: number }> = [];
+  const flush = () => { if (run.length >= 2) out.push(...run.map((r) => r.index)); run = []; };
+  for (const paragraph of sorted) {
+    const page = String(paragraph.text ?? '').match(RUN_PAGE_TAIL);
+    const last = run[run.length - 1];
+    if (page && (!last || (paragraph.index === last.index + 1 && Number(page[1]) >= last.page))) {
+      run.push({ index: paragraph.index, page: Number(page[1]) });
+      continue;
+    }
+    flush();
+    if (page) run.push({ index: paragraph.index, page: Number(page[1]) });
+  }
+  flush();
   return out;
 }
 

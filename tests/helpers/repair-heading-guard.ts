@@ -59,15 +59,17 @@ export const HEADING_GUARD_SCENARIOS: GuardScenario[] = [
   {
     name: 'rucni sadrzaj nakon prvog prolaza (tabulator je razmak)',
     paragraphs: [
-      // Naslov sadrzaja koji brana ne prepoznaje: odbacuje samo pravilo istoimenog naslova.
+      // Prazni odlomci prekidaju niz stavki: odbacuje samo pravilo istoimenog naslova.
       bold(1, 'Pregled poglavlja'),
       body(2, '1. Uvod 3'),
-      body(3, '2. Razrada 7'),
-      body(4, '2.1. Pojmovni okvir 9'),
-      heading(5, '1. Uvod', 1),
-      body(6, 'Uvodni odlomak rada koji je dovoljno dug da bude tijelo teksta, a ne naslov poglavlja.'),
-      heading(7, 'Razrada', 1),
-      heading(8, 'Pojmovni okvir', 2),
+      body(3, ''),
+      body(4, '2. Razrada 7'),
+      body(5, ''),
+      body(6, '2.1. Pojmovni okvir 9'),
+      heading(7, '1. Uvod', 1),
+      body(8, 'Uvodni odlomak rada koji je dovoljno dug da bude tijelo teksta, a ne naslov poglavlja.'),
+      heading(9, 'Razrada', 1),
+      heading(10, 'Pojmovni okvir', 2),
     ],
     selected: [],
   },
@@ -83,19 +85,25 @@ export const HEADING_GUARD_SCENARIOS: GuardScenario[] = [
     selected: ['4 2. Agenda 2030'],
   },
   {
-    // adu, algebra, manual-toc: stavka sadrzaja nema istoimeni naslov u tijelu.
-    name: 'rucni sadrzaj ciji naslovi u tijelu glase drukcije',
+    // manual-toc nakon prvog prolaza: izmedu "Sadrzaj" i stavki stoje TOC polje i umetnuti
+    // obvezni dijelovi, pa stavke prepoznaje samo niz s rastucim brojevima stranica.
+    name: 'rucni sadrzaj odvojen od naslova Sadrzaj',
     paragraphs: [
-      bold(1, 'Sadržaj'),
-      body(2, '1. Uvod 1'),
-      body(3, '2. Pregled literature 3'),
-      body(4, '2.1. Metode 7'),
-      body(5, '3. Zakljucak 21'),
-      heading(6, '1. Uvod', 1),
-      body(7, 'Tijelo rada ispod rucnog sadrzaja, dovoljne duljine da ne prodje kao naslov poglavlja.'),
-      bold(8, '2. Agenda 2030'),
+      bold(1, 'Sadrzaj'),
+      body(2, 'Sadrzaj se azurira u Wordu: kartica Reference > Azuriraj tablicu.'),
+      heading(3, 'sažetak / abstract', 1),
+      heading(4, 'ključne riječi / keywords', 1),
+      body(5, '1. Uvod 1'),
+      body(6, '2. Pregled literature 3'),
+      body(7, '2.1. Metode 7'),
+      body(8, '3. Zakljucak 21'),
+      heading(9, '1. Uvod', 1),
+      body(10, 'Tijelo rada ispod rucnog sadrzaja, dovoljne duljine da ne prodje kao naslov poglavlja.'),
+      bold(11, '2. Agenda 2030'),
+      body(12, 'Drugi odlomak tijela, takodjer dovoljno dug da ne bude kandidat za naslov poglavlja.'),
+      bold(13, '3. Strategija 2050'),
     ],
-    selected: ['8 2. Agenda 2030'],
+    selected: ['11 2. Agenda 2030', '13 3. Strategija 2050'],
   },
 ];
 
