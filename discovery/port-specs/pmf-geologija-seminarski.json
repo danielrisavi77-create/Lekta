@@ -1,0 +1,52 @@
+{
+  "faculty": "pmf",
+  "institution": "unizg",
+  "catalogPrograms": [],
+  "sources": [],
+  "profiles": [
+    {
+      "id": "pmf-geologija-seminarski",
+      "unitId": "pmf",
+      "programs": [
+        "Geologija"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "Prirodoslovno-matematicki fakultet (Geoloski odsjek), prijediplomski Seminar III (seminarski rad)",
+      "verifiedAt": null,
+      "documentDate": "2024",
+      "rules": {
+        "font": [
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "requirePageNumbers": true,
+        "checkPageNumberStartAtIntro": true
+      },
+      "facts": [],
+      "note": "Opseg: samo Geoloski odsjek PMF-a, prijediplomski studij Geologija, kolegij Seminar III (Upute i predlozak, azurirano 2024). Isti izvor vec hrani nacrt pmf-geologija-zavrsni (workTypes prazan, ne rutira se na final); ovaj profil ga usmjerava na vrstu rada seminar jer dokument izrijekom nosi naslov Seminar III. Drugi odsjeci PMF-a nemaju zajednicke upute za seminar. Nacrt: status draft, scored false; modalitet 'Koristiti' preuzet strojno.",
+      "sources": [
+        {
+          "title": "Upute i predlozak za pisanje i opremu Seminara III (Geoloski odsjek PMF-a, azurirano 2024)",
+          "url": "https://www.pmf.unizg.hr/_download/repository/PMF-GO2023_Upute_i_predlozak-Seminar_3.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute i predlozak za pisanje i opremu Seminara III (Geoloski odsjek PMF-a, azurirano 2024)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Vrsta slova",
+        "Velicina slova",
+        "Prored",
+        "Numeriranje stranica"
+      ],
+      "advisoryScope": []
+    }
+  ]
+}
