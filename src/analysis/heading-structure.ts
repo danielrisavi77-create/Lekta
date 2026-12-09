@@ -2,6 +2,7 @@ import { buildHeadingNumberingPlan } from './heading-numbering';
 import type { HeadingNumberingPlan } from './heading-numbering';
 import { analyzeParagraphFormatting } from './paragraph-structure';
 import { normalizeAnchorText } from '../repair/anchor-text';
+import { headingStyleRejects } from '../repair/heading-style-fixer-guard';
 
 /**
  * Lokalna, deterministička procjena naslova koji nemaju Word Heading stil.
@@ -463,7 +464,14 @@ export function detectHeadingStructure(
       numbered: paragraph.pProps?.num === true || headingNumberPrefix(paragraph.text) != null,
       numberPrefix: headingNumberPrefix(paragraph.text),
     }));
+  /**
+   * Zapis literature, stavka rucnog sadrzaja i godina na mjestu broja nisu kandidati
+   * (src/repair/heading-style-fixer-guard.ts, audit 2026-12-09). Brana stoji ovdje, a ne u
+   * `isExcluded`, da ne pomakne `bodySize` iznad: mijenja se samo skup kandidata.
+   */
+  const styleRejects = headingStyleRejects(paragraphs);
   const candidates = paragraphs
+    .filter((paragraph) => !styleRejects.has(paragraph.index))
     .map((paragraph) => candidateFor(paragraph, { ...rules, maxLevel }, bodySize))
     .filter((candidate): candidate is HeadingCandidate => candidate != null);
   inferUnnumberedLevels(candidates, paragraphs, maxLevel);

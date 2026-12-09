@@ -76,15 +76,6 @@ describe('bibliographyRepairFixer', () => {
     expect(second.reason).toBe('already-ok');
   });
 
-  it('dodaje potvrđenu a/b/c oznaku uz godinu', () => {
-    const text = 'Horvat, I. (2020). Naslov.';
-    const parts = { documentXml: `<w:document><w:body>${paragraph('Literatura')}${paragraph(text)}</w:body></w:document>`, stylesXml: '' };
-    const result = bibliographyRepairFixer(parts, {
-      version: 1,
-      entries: [{ id: 'x', paragraphIndices: [2], anchorFingerprint: bibliographyAnchorFingerprint([2], text) }],
-      suffixes: [{ entryId: 'x', suffix: 'a' }],
-    });
-    expect(result.applied).toBe(true);
-    expect(result.parts.documentXml).toContain('2020a');
-  });
+  // Sufiksi a/b/c (kada se dodaju, uz koju godinu i kada se uskracuju) dokazuje
+  // `bibliography-repair-fixer.suffix.test.ts`; samotni zapis od 2026-12-09 ne dobiva "2020a".
 });
