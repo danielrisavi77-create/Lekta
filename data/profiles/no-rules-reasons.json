@@ -140,6 +140,22 @@
       "decidedAt": "2026-12-09",
       "evidence": "Izvor alu-pravilnik-diplomski-2014 (Pravilnik o diplomskom radu i diplomskom ispitu ALU, 2014.), Nastavnicki odsjek, cl. 61 do 67: diplomski rad cine likovni rad s pisanom radnjom i rad iz Metodike nastave; clanci opisuju sastav, mentore, povjerenstvo, prijavu i predaju, ali ne propisuju opseg, font, prored, margine ni strukturu pisane radnje.",
       "note": "Odluka vlasnika 2026-12-09."
+    },
+    "ebus-zavrsni": {
+      "state": "source-not-found",
+      "decidedBy": "Daniel Risavi",
+      "decidedAt": "2026-12-09",
+      "evidence": "Pravilnik o izradi i obrani zavrsnog rada i diplomskog specijalistickog rada (Upravno vijece, 4.10.2017., najnoviji; cl. 23 stavlja van snage Pravilnik od 22.02.2016.) ne propisuje oblikovanje: cl. 2, 8 i 13 upucuju na Upute za izradu zavrsnih radova koje su objavljene samo na platformi Zstudent (nejavno). Sken (9 str.) procitan vizualno, sve stranice. Ostali javni pravilnici ebus.hr (2020. do 2022.) ne sadrze font, velicinu, prored, margine ni opseg. Studentski radovi nisu izvor.",
+      "harmIfScored": "Bez javnog izvora svaka bi vrijednost bila opci baseline, ne pravilo ustanove.",
+      "note": "Reverzibilno: cim Upute budu javno dostupne, upisu se tvrdnje i bodovanje se vraca. Nije tvrdnja da ustanova nema pravila, nego da ih nije javno objavila. Stanje source-not-found potvrdio vlasnik 2026-12-09 (odluka 21)."
+    },
+    "ebus-diplomski": {
+      "state": "source-not-found",
+      "decidedBy": "Daniel Risavi",
+      "decidedAt": "2026-12-09",
+      "evidence": "Pravilnik o izradi i obrani zavrsnog rada i diplomskog specijalistickog rada (Upravno vijece, 4.10.2017., najnoviji; cl. 23 stavlja van snage Pravilnik od 22.02.2016.) ne propisuje oblikovanje: cl. 2, 8 i 13 upucuju na Upute za izradu zavrsnih radova koje su objavljene samo na platformi Zstudent (nejavno). Sken (9 str.) procitan vizualno, sve stranice. Ostali javni pravilnici ebus.hr (2020. do 2022.) ne sadrze font, velicinu, prored, margine ni opseg. Studentski radovi nisu izvor.",
+      "harmIfScored": "Bez javnog izvora svaka bi vrijednost bila opci baseline, ne pravilo ustanove.",
+      "note": "Reverzibilno: cim Upute budu javno dostupne, upisu se tvrdnje i bodovanje se vraca. Nije tvrdnja da ustanova nema pravila, nego da ih nije javno objavila. Stanje source-not-found potvrdio vlasnik 2026-12-09 (odluka 21)."
     }
   }
 }

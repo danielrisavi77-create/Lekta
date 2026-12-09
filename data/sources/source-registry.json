@@ -5085,5 +5085,44 @@
     "validityClass": "stable",
     "lastChecked": "2026-12-09",
     "note": "dohvaceno rucno s radne stanice vlasnika. Zamjenjuje vsite-pravilnik-2014 (odluka vlasnika 2026-12-09 (1): vrijedi najnoviji izvor). Cl. 7 st. 2: zavrsni rad u pravilu 30-40 stranica, diplomski 50-60 stranica, sadrzaj; st. 5 delegira tipografiju na Predlozak koji nije javno dohvatljiv. Dokument NE spominje specijalisticki rad (cl. 1 st. 4: strucni diplomski studij, 120 ECTS), pa nije izvor za specijalisticki profil (T76)."
+  },
+  {
+    "id": "ebus-pravilnik-zavrsni-2016",
+    "kind": "pravilnik",
+    "title": "Pravilnik o izradi i obrani zavrsnog rada na strucnom i specijalistickom studiju (Visoka skola Nikola Subic Zrinski, danas Europska poslovna skola Zagreb, 22.02.2016.)",
+    "url": "http://ebus.hr/wp-content/uploads/2020/01/pravilnik_o_izradi_i_obrani_zavr%e7nog_rada_lsPF4C8.pdf",
+    "publisher": "Europska poslovna skola Zagreb",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/ebus/ebus-pravilnik-zavrsni-2016.pdf",
+    "snapshotHash": "53b6998ed2c0851472eb6094af1da183a7d2f762f26f8c737f0007b7c1b89399",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "Tekstualni PDF, 8 str., KLASA 602-04/16-11/01 (22.02.2016.). Proceduralni (mentor, prijava teme, obrana, ocjena). Cl. 3 delegira formalne zahtjeve (jezik, stil, pozivanje na izvore, tablice) na zasebne Upute dostupne elektronski putem Zstudenta, tj. nisu javne; pravilnik sam ne propisuje font, velicinu, prored, margine, opseg ni citatni stil. Nema bodovanu vrijednost. ZAMIJENJEN: cl. 23. Pravilnika od 4.10.2017. (ebus-pravilnik-zavrsni-specijalisticki-sken) izrijekom stavlja van snage Pravilnik od 22.02.2016. (odluka 1, najnoviji izvor vrijedi)."
+  },
+  {
+    "id": "ebus-pravilnik-zavrsni-specijalisticki-sken",
+    "kind": "pravilnik",
+    "title": "Pravilnik o izradi i obrani zavrsnog rada i diplomskog specijalistickog rada (Europska poslovna skola Zagreb, stranica Dokumenti)",
+    "url": "http://ebus.hr/wp-content/uploads/2020/01/pravilnik_o_izradi_i_obrani_zavr%e7nog_rada_i_diplomskog_specijalisti%9fkog_rada.pdf",
+    "publisher": "Europska poslovna skola Zagreb",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/ebus/ebus-pravilnik-zavrsni-specijalisticki-sken.pdf",
+    "snapshotHash": "7f45bbdc992a26fed1088046b199b5443aba965eec70792435ab31a777484cf0",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "Skenirani PDF, 9 str. (bizhub C35, 2018), bez tekstnog sloja, bez ocrTranscript potvrde. Procitan vizualno (sve 9 stranica, 2026-12-09; OCR-snapshot pokrenut ali prekinut zbog zasicenja stroja): Pravilnik o izradi i obrani zavrsnog rada i diplomskog specijalistickog rada, Upravno vijece, KLASA 602-04/17-11/03 od 4.10.2017., cl. 23 stavlja van snage Pravilnik od 22.02.2016. NAJNOVIJI izvor ustanove. Proceduralan; cl. 2, 8 i 13 delegiraju oblikovanje, jezik, stil i citiranje na Upute objavljene samo na platformi Zstudent (nejavno). Ne propisuje font, velicinu, prored, margine ni opseg, pa nema nacrta ni bodovane vrijednosti."
+  },
+  {
+    "id": "vkjs-pravilnik-zavrsni-radovi-2019",
+    "kind": "pravilnik",
+    "title": "Pravilnik o zavrsnim radovima, Prilog 6 Upute za izradu seminarskog i zavrsnog rada (Visoka policijska skola, procisceni tekst, rujan 2019.)",
+    "url": "https://policijska-akademija.gov.hr/UserDocsImages/04_vps/2019/pravilnici/Pravilnik%20o%20zavr%C5%A1nim%20radovima%20-%20pro%C4%8Di%C5%A1%C4%87eni%20tekst%20-%202019.%20.pdf",
+    "publisher": "Veleuciliste kriminalistike i javne sigurnosti (MUP, Policijska akademija)",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/vkjs/vkjs-pravilnik-zavrsni-radovi-2019.pdf",
+    "snapshotHash": "dc70b004c0cd39251e645fdfe99c6e47924043eda26994aace9cf330f4250208",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "Tekstualni PDF, 20 str. Prilog 6 (str. 12 do 13 PDF-a) jedini je javni izvor oblikovanja SEMINARSKOG rada (t. 1.1. do 1.17.). Upute 2024 (vkjs-upute-zavrsni-diplomski-2024) izrijekom uredjuju samo zavrsni/diplomski rad pa ne zamjenjuju Prilog 6 za seminarski; vrijednosti su iste. Novije javno izdanje Pravilnika nije nadjeno (pretrazeno 2026-12-09). Ne koristiti Stilske smjernice srednje Policijske skole (smjernice_s_rokovima.pdf)."
   }
 ]

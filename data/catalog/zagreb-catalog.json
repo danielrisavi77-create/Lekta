@@ -2170,5 +2170,21 @@
         "status": "partial"
       }
     ]
+  },
+  {
+    "id": "ebus",
+    "name": "Europska poslovna skola Zagreb",
+    "units": [
+      {
+        "id": "ebus",
+        "name": "Europska poslovna skola Zagreb",
+        "family": "mixed",
+        "status": "research",
+        "programs": [
+          "Prijediplomski strucni studij Ekonomija poduzetnistva (zavrsni rad)",
+          "Specijalisticki diplomski strucni studij Management malih i srednjih poduzeca"
+        ]
+      }
+    ]
   }
 ]
