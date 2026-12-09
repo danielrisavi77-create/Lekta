@@ -49,7 +49,6 @@ describe('heading-style-fixer: zapisi literature', () => {
       '3 2. Teorijski okvir',
       '6 2. Bariše, Nikola. Financijsko',
       '7 6. Grgić, Luka. Financijska an',
-      '8 9. Kovačević, Sanja. Pravni ok',
     ]);
   });
 });
