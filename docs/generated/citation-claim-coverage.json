@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "napomena": "GENERIRANO (npm run citation-claim-coverage). Ne uredjuj rucno. Mjeri je li citatni token profila potkrijepljen tvrdnjom; NE mijenja bodovanje.",
   "counts": {
-    "none": 162,
-    "advisory": 23,
-    "verified": 40
+    "none": 181,
+    "advisory": 21,
+    "verified": 42
   },
   "contradictedCount": 0,
   "unknownTokenCount": 0,
@@ -52,8 +52,8 @@
       "token": "harvard",
       "claim": "verified",
       "claimedValue": "harvard",
-      "authority": "program-page",
-      "sourceId": "geof-naputak-ocjenski-2000",
+      "authority": "general",
+      "sourceId": "geof-naputak-ocjenski-2026",
       "quoteNamesStyle": false
     },
     {
@@ -61,8 +61,8 @@
       "token": "harvard",
       "claim": "verified",
       "claimedValue": "harvard",
-      "authority": "program-page",
-      "sourceId": "geof-naputak-ocjenski-2000",
+      "authority": "general",
+      "sourceId": "geof-naputak-ocjenski-2026",
       "quoteNamesStyle": false
     },
     {
@@ -130,12 +130,12 @@
     }
   ],
   "byToken": {
-    "harvard": 74,
-    "custom": 37,
-    "apa7": 34,
-    "vancouver": 25,
-    "chicago-notes": 20,
-    "chicago-author": 6,
+    "harvard": 78,
+    "custom": 38,
+    "apa7": 41,
+    "vancouver": 27,
+    "chicago-notes": 24,
+    "chicago-author": 7,
     "fpzg": 13,
     "pravo-fusnote": 10,
     "pravo-social-author": 6
@@ -170,7 +170,25 @@
       "quoteNamesStyle": true
     },
     {
+      "profileId": "algebra-bernays-seminarski",
+      "token": "harvard",
+      "claim": "none",
+      "claimedValue": null,
+      "authority": null,
+      "sourceId": null,
+      "quoteNamesStyle": true
+    },
+    {
       "profileId": "alu-doktorski",
+      "token": "custom",
+      "claim": "none",
+      "claimedValue": null,
+      "authority": null,
+      "sourceId": null,
+      "quoteNamesStyle": true
+    },
+    {
+      "profileId": "alu-konzerviranje-seminarski",
       "token": "custom",
       "claim": "none",
       "claimedValue": null,
@@ -278,6 +296,15 @@
       "quoteNamesStyle": true
     },
     {
+      "profileId": "efos-seminarski",
+      "token": "harvard",
+      "claim": "none",
+      "claimedValue": null,
+      "authority": null,
+      "sourceId": null,
+      "quoteNamesStyle": true
+    },
+    {
       "profileId": "efos-zavrsni",
       "token": "harvard",
       "claim": "none",
@@ -298,6 +325,15 @@
     {
       "profileId": "efri-zavrsni",
       "token": "harvard",
+      "claim": "none",
+      "claimedValue": null,
+      "authority": null,
+      "sourceId": null,
+      "quoteNamesStyle": true
+    },
+    {
+      "profileId": "efst-specijalisticki",
+      "token": "apa7",
       "claim": "none",
       "claimedValue": null,
       "authority": null,
@@ -351,6 +387,15 @@
     },
     {
       "profileId": "fazos-diplomski",
+      "token": "apa7",
+      "claim": "none",
+      "claimedValue": null,
+      "authority": null,
+      "sourceId": null,
+      "quoteNamesStyle": true
+    },
+    {
+      "profileId": "fazos-doktorski",
       "token": "apa7",
       "claim": "none",
       "claimedValue": null,
@@ -476,6 +521,15 @@
       "quoteNamesStyle": true
     },
     {
+      "profileId": "ffos-informatologija-seminarski",
+      "token": "apa7",
+      "claim": "none",
+      "claimedValue": null,
+      "authority": null,
+      "sourceId": null,
+      "quoteNamesStyle": true
+    },
+    {
       "profileId": "ffos-informatologija-zavrsni",
       "token": "apa7",
       "claim": "none",
@@ -548,6 +602,15 @@
       "quoteNamesStyle": true
     },
     {
+      "profileId": "ffri-pedagogija-seminarski",
+      "token": "apa7",
+      "claim": "none",
+      "claimedValue": null,
+      "authority": null,
+      "sourceId": null,
+      "quoteNamesStyle": true
+    },
+    {
       "profileId": "ffri-povum-diplomski",
       "token": "chicago-notes",
       "claim": "none",
@@ -603,6 +666,15 @@
     },
     {
       "profileId": "ffzg-etnologija-graduate",
+      "token": "chicago-author",
+      "claim": "none",
+      "claimedValue": null,
+      "authority": null,
+      "sourceId": null,
+      "quoteNamesStyle": true
+    },
+    {
+      "profileId": "ffzg-etnologija-seminarski",
       "token": "chicago-author",
       "claim": "none",
       "claimedValue": null,
@@ -692,6 +764,15 @@
       "quoteNamesStyle": true
     },
     {
+      "profileId": "fhs-povijest-seminarski",
+      "token": "chicago-notes",
+      "claim": "none",
+      "claimedValue": null,
+      "authority": null,
+      "sourceId": null,
+      "quoteNamesStyle": true
+    },
+    {
       "profileId": "fmtu-diplomski",
       "token": "chicago-author",
       "claim": "none",
@@ -711,6 +792,24 @@
     },
     {
       "profileId": "foozos-diplomski",
+      "token": "apa7",
+      "claim": "none",
+      "claimedValue": null,
+      "authority": null,
+      "sourceId": null,
+      "quoteNamesStyle": true
+    },
+    {
+      "profileId": "foozos-doktorski",
+      "token": "apa7",
+      "claim": "none",
+      "claimedValue": null,
+      "authority": null,
+      "sourceId": null,
+      "quoteNamesStyle": true
+    },
+    {
+      "profileId": "foozos-vuoou-specijalisticki",
       "token": "apa7",
       "claim": "none",
       "claimedValue": null,
@@ -874,10 +973,10 @@
     {
       "profileId": "fsb-diplomski",
       "token": "custom",
-      "claim": "advisory",
+      "claim": "verified",
       "claimedValue": "custom",
       "authority": "general",
-      "sourceId": "fsb-upute-radovi-2020",
+      "sourceId": "fsb-upute-izrada-diplomskog",
       "quoteNamesStyle": true
     },
     {
@@ -892,14 +991,23 @@
     {
       "profileId": "fsb-zavrsni",
       "token": "custom",
-      "claim": "advisory",
+      "claim": "verified",
       "claimedValue": "custom",
       "authority": "general",
-      "sourceId": "fsb-upute-radovi-2020",
+      "sourceId": "fsb-upute-izrada-zavrsnog",
       "quoteNamesStyle": true
     },
     {
       "profileId": "ftrr-diplomski",
+      "token": "harvard",
+      "claim": "none",
+      "claimedValue": null,
+      "authority": null,
+      "sourceId": null,
+      "quoteNamesStyle": true
+    },
+    {
+      "profileId": "ftrr-seminarski",
       "token": "harvard",
       "claim": "none",
       "claimedValue": null,
@@ -939,8 +1047,8 @@
       "token": "harvard",
       "claim": "verified",
       "claimedValue": "harvard",
-      "authority": "program-page",
-      "sourceId": "geof-naputak-ocjenski-2000",
+      "authority": "general",
+      "sourceId": "geof-naputak-ocjenski-2026",
       "quoteNamesStyle": false
     },
     {
@@ -948,8 +1056,8 @@
       "token": "harvard",
       "claim": "verified",
       "claimedValue": "harvard",
-      "authority": "program-page",
-      "sourceId": "geof-naputak-ocjenski-2000",
+      "authority": "general",
+      "sourceId": "geof-naputak-ocjenski-2026",
       "quoteNamesStyle": false
     },
     {
@@ -1106,6 +1214,15 @@
       "quoteNamesStyle": true
     },
     {
+      "profileId": "logri-seminarski",
+      "token": "apa7",
+      "claim": "none",
+      "claimedValue": null,
+      "authority": null,
+      "sourceId": null,
+      "quoteNamesStyle": true
+    },
+    {
       "profileId": "medri-farmacija-diplomski",
       "token": "vancouver",
       "claim": "none",
@@ -1184,6 +1301,33 @@
       "claimedValue": "custom",
       "authority": "program-page",
       "sourceId": "muza-pravilnik-zavrsetak-2025",
+      "quoteNamesStyle": true
+    },
+    {
+      "profileId": "mvi-diplomski",
+      "token": "chicago-notes",
+      "claim": "none",
+      "claimedValue": null,
+      "authority": null,
+      "sourceId": null,
+      "quoteNamesStyle": true
+    },
+    {
+      "profileId": "mvi-prijediplomski",
+      "token": "chicago-notes",
+      "claim": "none",
+      "claimedValue": null,
+      "authority": null,
+      "sourceId": null,
+      "quoteNamesStyle": true
+    },
+    {
+      "profileId": "mvi-seminarski",
+      "token": "chicago-notes",
+      "claim": "none",
+      "claimedValue": null,
+      "authority": null,
+      "sourceId": null,
       "quoteNamesStyle": true
     },
     {
@@ -1562,6 +1706,15 @@
       "claimedValue": "vancouver",
       "authority": "program-page",
       "sourceId": "ttf-upute-zavrsni-diplomski",
+      "quoteNamesStyle": true
+    },
+    {
+      "profileId": "uaos-kmm-seminarski",
+      "token": "harvard",
+      "claim": "none",
+      "claimedValue": null,
+      "authority": null,
+      "sourceId": null,
       "quoteNamesStyle": true
     },
     {
@@ -2015,6 +2168,24 @@
       "quoteNamesStyle": true
     },
     {
+      "profileId": "vub-sestrinstvo-diplomski-seminarski",
+      "token": "vancouver",
+      "claim": "none",
+      "claimedValue": null,
+      "authority": null,
+      "sourceId": null,
+      "quoteNamesStyle": true
+    },
+    {
+      "profileId": "vub-sestrinstvo-seminarski",
+      "token": "vancouver",
+      "claim": "none",
+      "claimedValue": null,
+      "authority": null,
+      "sourceId": null,
+      "quoteNamesStyle": true
+    },
+    {
       "profileId": "vub-zavrsni-sestrinstvo",
       "token": "vancouver",
       "claim": "none",
@@ -2168,7 +2339,7 @@
       "quoteNamesStyle": true
     }
   ],
-  "generatedAt": "2026-09-25T22:34:42.993Z",
-  "generatedFromCommit": "29d9275b5ba4b60d857bc4c040aacba800fbcb2a",
+  "generatedAt": "2026-12-09T05:01:47.488Z",
+  "generatedFromCommit": "950c71be551395c62ba47234a61fb51f294219af",
   "generator": "npm run citation-claim-coverage"
 }

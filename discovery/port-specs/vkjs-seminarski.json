@@ -1,0 +1,82 @@
+{
+  "faculty": "vkjs",
+  "institution": "vkjs",
+  "catalogPrograms": [
+    "Prijediplomski strucni studij VKJS (seminarski rad)",
+    "Specijalisticki diplomski strucni studij VKJS (seminarski rad)"
+  ],
+  "sources": [
+    {
+      "id": "vkjs-pravilnik-zavrsni-radovi-2019",
+      "kind": "pravilnik",
+      "title": "Pravilnik o zavrsnim radovima, Prilog 6 Upute za izradu seminarskog i zavrsnog rada (Visoka policijska skola, procisceni tekst, rujan 2019.)",
+      "url": "https://policijska-akademija.gov.hr/UserDocsImages/04_vps/2019/pravilnici/Pravilnik%20o%20zavr%C5%A1nim%20radovima%20-%20pro%C4%8Di%C5%A1%C4%87eni%20tekst%20-%202019.%20.pdf",
+      "publisher": "Veleuciliste kriminalistike i javne sigurnosti (MUP, Policijska akademija)",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/vkjs/vkjs-pravilnik-zavrsni-radovi-2019.pdf",
+      "snapshotHash": "dc70b004c0cd39251e645fdfe99c6e47924043eda26994aace9cf330f4250208",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Tekstualni PDF, 20 str. Prilog 6 (str. 12 do 13 PDF-a) jedini je javni izvor oblikovanja SEMINARSKOG rada (t. 1.1. do 1.17.). Upute 2024 (vkjs-upute-zavrsni-diplomski-2024) izrijekom uredjuju samo zavrsni/diplomski rad pa ne zamjenjuju Prilog 6 za seminarski; vrijednosti su iste. Novije javno izdanje Pravilnika nije nadjeno (pretrazeno 2026-12-09). Ne koristiti Stilske smjernice srednje Policijske skole (smjernice_s_rokovima.pdf)."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "vkjs-seminarski",
+      "unitId": "vkjs",
+      "programs": [
+        "Prijediplomski strucni studij VKJS (seminarski rad)",
+        "Specijalisticki diplomski strucni studij VKJS (seminarski rad)"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "VKJS, seminarski rad",
+      "verifiedAt": "2026-12-09",
+      "documentDate": "2019-09-27",
+      "rules": {
+        "font": [
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "justify": true,
+        "requireA4": true,
+        "margins": {
+          "top": 2.5,
+          "right": 2,
+          "bottom": 2.5,
+          "left": 2.5
+        },
+        "paperSizes": [
+          "A4"
+        ]
+      },
+      "facts": [],
+      "note": "Seminarski rad prema Prilogu 6 Pravilnika o zavrsnim radovima (2019.). Bodovano po nalogu vlasnika 2026-12-09.",
+      "sources": [
+        {
+          "title": "Pravilnik o zavrsnim radovima, Prilog 6 (VPS, 2019.)",
+          "url": "https://policijska-akademija.gov.hr/UserDocsImages/04_vps/2019/pravilnici/Pravilnik%20o%20zavr%C5%A1nim%20radovima%20-%20pro%C4%8Di%C5%A1%C4%87eni%20tekst%20-%202019.%20.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Pravilnik o zavrsnim radovima, Prilog 6 (VPS, 2019.)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Format papira",
+        "Margine",
+        "Vrsta slova",
+        "Velicina slova",
+        "Prored",
+        "Obostrano poravnanje"
+      ],
+      "advisoryScope": []
+    }
+  ],
+  "ledger": []
+}

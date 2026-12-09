@@ -1,0 +1,68 @@
+{
+  "faculty": "unizd-francuski-seminarski",
+  "institution": "unizd",
+  "unit": {
+    "id": "unizd"
+  },
+  "catalogPrograms": [
+    "Odjel za francuske i frankofonske studije (seminarski rad, Zadar)"
+  ],
+  "sources": [],
+  "profiles": [
+    {
+      "id": "unizd-francuski-seminarski",
+      "unitId": "unizd",
+      "programs": [
+        "Odjel za francuske i frankofonske studije (seminarski rad, Zadar)"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "Zadar - Francuski jezik i knjizevnost, seminarski rad",
+      "verifiedAt": "2026-12-09",
+      "documentDate": null,
+      "rules": {
+        "font": [
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "margins": {
+          "top": 2.54,
+          "right": 2.54,
+          "bottom": 2.54,
+          "left": 2.54
+        },
+        "justify": true,
+        "requirePageNumbers": true,
+        "footnoteSize": 10,
+        "footnoteSpacing": 1,
+        "checkPageNumberStartAtIntro": true
+      },
+      "facts": [],
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 9 od 9 pravila. Upute Odjela za francuske i frankofonske studije za seminarski rad (tehnicke upute, str. 5 PDF-a, izricito preporuka). Citiranje: bilo koji dosljedan sustav (izostavljeno); opseg u karticama, ne u stranicama (izostavljeno).",
+      "sources": [
+        {
+          "title": "Upute za izradu seminarskog rada (Odjel za francuske i frankofonske studije, Zadar)",
+          "url": "https://ffs.unizd.hr/Portals/16/Upute_za_izradu_seminarskog_rada-2023.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za izradu seminarskog rada (Odjel za francuske i frankofonske studije, Zadar)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Vrsta slova",
+        "Velicina slova",
+        "Prored",
+        "Margine",
+        "Obostrano poravnanje",
+        "Numeriranje stranica"
+      ],
+      "advisoryScope": []
+    }
+  ]
+}

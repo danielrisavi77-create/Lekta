@@ -14,9 +14,9 @@
     "coverageByStatus": {
       "verified": 374,
       "component-unresolved": 0,
-      "profile-missing-for-component-level": 329,
+      "profile-missing-for-component-level": 271,
       "exact-name-candidate-needs-evidence": 22,
-      "identity-evidence-needed": 557,
+      "identity-evidence-needed": 615,
       "not-applicable": 28,
       "evidence-conflict": 2
     }
@@ -10530,13 +10530,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "pmf-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu pmf nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 669 kandidat pmf-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 669 i potvrđuje primjenu uputa profila pmf-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -10552,13 +10554,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "pmf-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu pmf nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 670 kandidat pmf-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 670 i potvrđuje primjenu uputa profila pmf-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -10574,13 +10578,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "pmf-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu pmf nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 671 kandidat pmf-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 671 i potvrđuje primjenu uputa profila pmf-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -10596,13 +10602,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "pmf-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu pmf nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 672 kandidat pmf-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 672 i potvrđuje primjenu uputa profila pmf-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -10618,13 +10626,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "pmf-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu pmf nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 673 kandidat pmf-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 673 i potvrđuje primjenu uputa profila pmf-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -10714,13 +10724,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "pmf-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu pmf nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 678 kandidat pmf-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 678 i potvrđuje primjenu uputa profila pmf-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -10880,13 +10892,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "ferit-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu ferit nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 692 kandidat ferit-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 692 i potvrđuje primjenu uputa profila ferit-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -10902,13 +10916,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "ffzg-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu ffzg nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 696 kandidat ffzg-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 696 i potvrđuje primjenu uputa profila ffzg-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -10924,13 +10940,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "ffzg-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu ffzg nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 700 kandidat ffzg-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 700 i potvrđuje primjenu uputa profila ffzg-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -10970,13 +10988,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "ffzg-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu ffzg nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 704 kandidat ffzg-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 704 i potvrđuje primjenu uputa profila ffzg-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -10992,13 +11012,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "ffzg-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu ffzg nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 705 kandidat ffzg-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 705 i potvrđuje primjenu uputa profila ffzg-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -11014,13 +11036,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "kifst-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu kifst nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 707 kandidat kifst-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 707 i potvrđuje primjenu uputa profila kifst-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -11036,13 +11060,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "fgag-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu fgag nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 708 kandidat fgag-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 708 i potvrđuje primjenu uputa profila fgag-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -11080,13 +11106,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "pfri-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu pfri nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 710 kandidat pfri-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 710 i potvrđuje primjenu uputa profila pfri-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -11102,13 +11130,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "ffzg-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu ffzg nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 713 kandidat ffzg-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 713 i potvrđuje primjenu uputa profila ffzg-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -11168,13 +11198,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "fazos-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu fazos nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 718 kandidat fazos-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 718 i potvrđuje primjenu uputa profila fazos-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -11236,13 +11268,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "ffri-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu ffri nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 721 kandidat ffri-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 721 i potvrđuje primjenu uputa profila ffri-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -11335,13 +11369,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "cps-ekoinzenjerstvo-specijalisticki"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu cps nije pronađen profil za vrstu rada specialist.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 730 kandidat cps-ekoinzenjerstvo-specijalisticki odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 730 i potvrđuje primjenu uputa profila cps-ekoinzenjerstvo-specijalisticki te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -12289,10 +12325,14 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "medri-menadzment-zdravstvo-specijalisticki",
+        "medri-promocija-zdravlja-specijalisticki",
+        "medri-psihijatrija-specijalisticki"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
+        "code": "program-profile-identity-needed",
         "reason": "Aktualna stranica potvrđuje specijalistički završni rad, ali jedina pronađena oblikovna uputa je iz 2021.; aktualna valjanost nije potvrđena.",
         "missingEvidence": [
           "Potvrditi da se oblikovna uputa iz 2021. još primjenjuje te izraditi zaseban specijalistički profil."
@@ -12840,13 +12880,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "efst-specijalisticki"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu efst nije pronađen profil za vrstu rada specialist.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 813 kandidat efst-specijalisticki odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 813 i potvrđuje primjenu uputa profila efst-specijalisticki te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -12862,13 +12904,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "efst-specijalisticki"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu efst nije pronađen profil za vrstu rada specialist.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 814 kandidat efst-specijalisticki odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 814 i potvrđuje primjenu uputa profila efst-specijalisticki te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -13126,10 +13170,14 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "medri-menadzment-zdravstvo-specijalisticki",
+        "medri-promocija-zdravlja-specijalisticki",
+        "medri-psihijatrija-specijalisticki"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
+        "code": "program-profile-identity-needed",
         "reason": "MEDRI izvor navodi da Obiteljska medicina ovisno o pojedinom studiju završava završnim ispitom ili završnim stručnim radom; zahtjev za pisanim radom nije potvrđen za ovaj program.",
         "missingEvidence": [
           "Aktualni program ili studijski pravilnik koji određuje završni ispit ili pisani rad i pripadajuće upute."
@@ -18181,13 +18229,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "ktfst-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu ktfst nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 1648 kandidat ktfst-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 1648 i potvrđuje primjenu uputa profila ktfst-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -18225,13 +18275,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "efri-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu efri nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 1651 kandidat efri-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 1651 i potvrđuje primjenu uputa profila efri-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -18553,13 +18605,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "ffzg-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu ffzg nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 1717 kandidat ffzg-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 1717 i potvrđuje primjenu uputa profila ffzg-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -19585,13 +19639,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "kbfst-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu kbfst nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 1826 kandidat kbfst-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 1826 i potvrđuje primjenu uputa profila kbfst-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -19607,13 +19663,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "kbfst-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu kbfst nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 1827 kandidat kbfst-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 1827 i potvrđuje primjenu uputa profila kbfst-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -20554,13 +20612,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "ktfst-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu ktfst nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 1902 kandidat ktfst-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 1902 i potvrđuje primjenu uputa profila ktfst-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -20682,13 +20742,17 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "medri-menadzment-zdravstvo-specijalisticki",
+        "medri-promocija-zdravlja-specijalisticki",
+        "medri-psihijatrija-specijalisticki"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu ffri, medri nije pronađen profil za vrstu rada specialist.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 1911 na sastavnici ffri, medri nema točnog naziva kandidatskog profila ni službenog preslikavanja.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor za identitet programa i sastavnicu, uz dokaz obvezne vrste rada i veze s odgovarajućim profilom."
         ],
         "sources": []
       }
@@ -20760,13 +20824,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "pravri-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu pravri nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 1916 kandidat pravri-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 1916 i potvrđuje primjenu uputa profila pravri-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -21112,13 +21178,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "fmtu-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu fmtu nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 1955 kandidat fmtu-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 1955 i potvrđuje primjenu uputa profila fmtu-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -21193,13 +21261,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "fmtu-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu fmtu nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 1959 kandidat fmtu-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 1959 i potvrđuje primjenu uputa profila fmtu-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -21305,10 +21375,14 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "medri-menadzment-zdravstvo-specijalisticki",
+        "medri-promocija-zdravlja-specijalisticki",
+        "medri-psihijatrija-specijalisticki"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
+        "code": "program-profile-identity-needed",
         "reason": "MEDRI izvor navodi da Ortopedija i traumatologija ovisno o pojedinom studiju završava završnim ispitom ili završnim stručnim radom; zahtjev za pisanim radom nije potvrđen za ovaj program.",
         "missingEvidence": [
           "Aktualni program ili studijski pravilnik koji određuje završni ispit ili pisani rad i pripadajuće upute."
@@ -21555,10 +21629,14 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "medri-menadzment-zdravstvo-specijalisticki",
+        "medri-promocija-zdravlja-specijalisticki",
+        "medri-psihijatrija-specijalisticki"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
+        "code": "program-profile-identity-needed",
         "reason": "MEDRI izvor navodi da Ginekologija i opstetricija ovisno o pojedinom studiju završava završnim ispitom ili završnim stručnim radom; zahtjev za pisanim radom nije potvrđen za ovaj program.",
         "missingEvidence": [
           "Aktualni program ili studijski pravilnik koji određuje završni ispit ili pisani rad i pripadajuće upute."
@@ -21583,13 +21661,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "cps-ekoinzenjerstvo-specijalisticki"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu cps nije pronađen profil za vrstu rada specialist.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 1999 kandidat cps-ekoinzenjerstvo-specijalisticki odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 1999 i potvrđuje primjenu uputa profila cps-ekoinzenjerstvo-specijalisticki te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -22395,13 +22475,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "pravos-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu pravos nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 2068 kandidat pravos-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 2068 i potvrđuje primjenu uputa profila pravos-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -25322,10 +25404,14 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "medri-menadzment-zdravstvo-specijalisticki",
+        "medri-promocija-zdravlja-specijalisticki",
+        "medri-psihijatrija-specijalisticki"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
+        "code": "program-profile-identity-needed",
         "reason": "MEDRI izvor navodi da Psihijatrija ovisno o pojedinom studiju završava završnim ispitom ili završnim stručnim radom; zahtjev za pisanim radom nije potvrđen za ovaj program.",
         "missingEvidence": [
           "Aktualni program ili studijski pravilnik koji određuje završni ispit ili pisani rad i pripadajuće upute."
@@ -25675,10 +25761,14 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "medri-menadzment-zdravstvo-specijalisticki",
+        "medri-promocija-zdravlja-specijalisticki",
+        "medri-psihijatrija-specijalisticki"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
+        "code": "program-profile-identity-needed",
         "reason": "MEDRI izvor navodi da Oftalmologija ovisno o pojedinom studiju završava završnim ispitom ili završnim stručnim radom; zahtjev za pisanim radom nije potvrđen za ovaj program.",
         "missingEvidence": [
           "Aktualni program ili studijski pravilnik koji određuje završni ispit ili pisani rad i pripadajuće upute."
@@ -25767,10 +25857,14 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "medri-menadzment-zdravstvo-specijalisticki",
+        "medri-promocija-zdravlja-specijalisticki",
+        "medri-psihijatrija-specijalisticki"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
+        "code": "program-profile-identity-needed",
         "reason": "Upisnik redak agregira MEDRI i Libertas. Arhivirani MEDRI program navodi završni ispit bez završnog rada, ali pravilo je arhivsko i ne razrješuje važeći Libertas program.",
         "missingEvidence": [
           "Aktualna potvrda statusa MedRi pravila i aktualni Libertas izvor za način završetka zajedničkog zapisa."
@@ -25875,10 +25969,14 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "medri-menadzment-zdravstvo-specijalisticki",
+        "medri-promocija-zdravlja-specijalisticki",
+        "medri-psihijatrija-specijalisticki"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
+        "code": "program-profile-identity-needed",
         "reason": "MEDRI izvor navodi da Ultrazvuk u ginekologiji i opstetriciji ovisno o pojedinom studiju završava završnim ispitom ili završnim stručnim radom; zahtjev za pisanim radom nije potvrđen za ovaj program.",
         "missingEvidence": [
           "Aktualni program ili studijski pravilnik koji određuje završni ispit ili pisani rad i pripadajuće upute."
@@ -26522,13 +26620,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "sumfak-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu sumfak nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 2269 kandidat sumfak-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 2269 i potvrđuje primjenu uputa profila sumfak-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -26783,13 +26883,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "unin-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu fetpu, unin nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 2282 kandidat unin-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 2282 i potvrđuje primjenu uputa profila unin-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -27309,10 +27411,14 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "medri-menadzment-zdravstvo-specijalisticki",
+        "medri-promocija-zdravlja-specijalisticki",
+        "medri-psihijatrija-specijalisticki"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
+        "code": "program-profile-identity-needed",
         "reason": "MEDRI izvor navodi da Klinička radiologija ovisno o pojedinom studiju završava završnim ispitom ili završnim stručnim radom; zahtjev za pisanim radom nije potvrđen za ovaj program.",
         "missingEvidence": [
           "Aktualni program ili studijski pravilnik koji određuje završni ispit ili pisani rad i pripadajuće upute."
@@ -27941,13 +28047,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "efri-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu efri nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 2357 kandidat efri-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 2357 i potvrđuje primjenu uputa profila efri-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -28347,13 +28455,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "fizri-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu fizri nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 2386 kandidat fizri-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 2386 i potvrđuje primjenu uputa profila fizri-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -28543,13 +28653,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "ffzg-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu ffzg nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 2398 kandidat ffzg-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 2398 i potvrđuje primjenu uputa profila ffzg-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -29212,13 +29324,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "ffzg-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu ffzg nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 2436 kandidat ffzg-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 2436 i potvrđuje primjenu uputa profila ffzg-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -29237,13 +29351,17 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "medri-menadzment-zdravstvo-specijalisticki",
+        "medri-promocija-zdravlja-specijalisticki",
+        "medri-psihijatrija-specijalisticki"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu medri, mef, mefos, mefst nije pronađen profil za vrstu rada specialist.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 2437 na sastavnici medri, mef, mefos, mefst nema točnog naziva kandidatskog profila ni službenog preslikavanja.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor za identitet programa i sastavnicu, uz dokaz obvezne vrste rada i veze s odgovarajućim profilom."
         ],
         "sources": []
       }
@@ -29883,13 +30001,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "fpz-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu fpz nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 2465 kandidat fpz-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 2465 i potvrđuje primjenu uputa profila fpz-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -31938,10 +32058,14 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "medri-menadzment-zdravstvo-specijalisticki",
+        "medri-promocija-zdravlja-specijalisticki",
+        "medri-psihijatrija-specijalisticki"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
+        "code": "program-profile-identity-needed",
         "reason": "MEDRI izvor navodi da Sportska i rehabilitacijska medicina ovisno o pojedinom studiju završava završnim ispitom ili završnim stručnim radom; zahtjev za pisanim radom nije potvrđen za ovaj program.",
         "missingEvidence": [
           "Aktualni program ili studijski pravilnik koji određuje završni ispit ili pisani rad i pripadajuće upute."
@@ -33713,13 +33837,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "efst-specijalisticki"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu efst, mefst nije pronađen profil za vrstu rada specialist.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 2801 kandidat efst-specijalisticki odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 2801 i potvrđuje primjenu uputa profila efst-specijalisticki te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -33735,13 +33861,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "ffzg-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu ffzg nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 2803 kandidat ffzg-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 2803 i potvrđuje primjenu uputa profila ffzg-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -33898,13 +34026,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "foozos-vuoou-specijalisticki"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu foozos, ptfos nije pronađen profil za vrstu rada specialist.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 2833 kandidat foozos-vuoou-specijalisticki odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 2833 i potvrđuje primjenu uputa profila foozos-vuoou-specijalisticki te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -34025,13 +34155,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "ffzg-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu ffzg nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 2844 kandidat ffzg-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 2844 i potvrđuje primjenu uputa profila ffzg-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -34280,13 +34412,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "grad-specijalisticki"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu grad nije pronađen profil za vrstu rada specialist.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 2908 kandidat grad-specijalisticki odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 2908 i potvrđuje primjenu uputa profila grad-specijalisticki te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -34302,13 +34436,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "hks-medicinski-specijalisticki"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu hks nije pronađen profil za vrstu rada specialist.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 2912 kandidat hks-medicinski-specijalisticki odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 2912 i potvrđuje primjenu uputa profila hks-medicinski-specijalisticki te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -35556,13 +35692,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "ffzg-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu ffzg nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 4818 kandidat ffzg-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 4818 i potvrđuje primjenu uputa profila ffzg-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -36168,19 +36306,21 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "efst-specijalisticki"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu efst, mefst nije pronađen profil za vrstu rada specialist.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 5027 kandidat efst-specijalisticki odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 5027 i potvrđuje primjenu uputa profila efst-specijalisticki te obveznu vrstu rada."
         ],
         "sources": []
       }
     }
   ],
-  "generatedAt": "2026-10-05T11:57:13.332Z",
-  "generatedFromCommit": "513bbbb17abd8cadee09a377ce69b9949833efc4",
+  "generatedAt": "2026-12-09T05:01:51.482Z",
+  "generatedFromCommit": "950c71be551395c62ba47234a61fb51f294219af",
   "generator": "npm run match-upisnik-program-components"
 }

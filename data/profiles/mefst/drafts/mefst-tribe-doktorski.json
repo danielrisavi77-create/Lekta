@@ -16,10 +16,16 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "mefst-tribe-tehnicka-obrada",
-      "sourcePage": "str. 1, točka 1.",
+      "sourcePage": "PDF str. 1, točka 1.",
       "quote": "Format radova je A4 (21 x 29.7 cm)",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-09",
+      "verifiedHash": "cac6d3a4f75fc3e1c51c0810664ecef6df693076689f424e4c1db4b004cca359",
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "paper-size-fixer"
     },
     {
       "ruleId": "mefst-tribe-doktorski--page-numbers",
@@ -33,10 +39,14 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "mefst-tribe-tehnicka-obrada",
-      "sourcePage": "str. 1, točka 6.",
+      "sourcePage": "PDF str. 1, točka 6.",
       "quote": "Stranice označiti brojevima",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-09",
+      "verifiedHash": "cac6d3a4f75fc3e1c51c0810664ecef6df693076689f424e4c1db4b004cca359",
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
     }
   ]
 }

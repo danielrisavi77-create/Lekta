@@ -15,16 +15,16 @@
       "label": "Opseg (50-60 str.)",
       "machineCheckable": true,
       "authority": "program-page",
-      "sourceId": "vsite-pravilnik-2014",
-      "sourcePage": "Članak 7. st. 2",
+      "sourceId": "vsite-pravilnik-2023",
+      "sourcePage": "str. 2 (Članak 7. st. 2)",
       "quote": "Završni rad studenta u pravilu ima 30-40 stranica, a diplomski rad 50-60 stranica. Rad je opremljen naslovnom stranicom, stranicom zadatka, sadržajem, zaključkom, popisom literature, sažetkom na hrvatskom i engleskom jeziku, te ključnim riječima na hrvatskom i engleskom jeziku.",
       "status": "verified",
       "scored": true,
-      "verifiedHash": "aef4be0c09dbc8046fea31e2b76ea8c4a6c2435dc5a6c3b918aa96edcd3540a5",
-      "lastVerified": "2026-07-02",
+      "verifiedHash": "4523f350c793035ba86a01c216e0c7321377b4e8b57e6bc83af6b59f84ff75ff",
+      "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
-      "reviewedBy": "Daniel Risavi",
-      "confirmedVia": "human-audit"
+      "confirmedVia": "human",
+      "note": "Izvor zamijenjen novijim Pravilnikom PR-09 (16.10.2023.) umjesto Pravilnika 2014 (odluka vlasnika 2026-12-09 (1): vrijedi najnoviji izvor); citat i vrijednost nepromijenjeni. Bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika. Pravilnik 2023 ne spominje specijalisticki rad."
     },
     {
       "ruleId": "vsite-diplomski--toc",
@@ -37,16 +37,16 @@
       "label": "Sadrzaj",
       "machineCheckable": true,
       "authority": "program-page",
-      "sourceId": "vsite-pravilnik-2014",
-      "sourcePage": "Članak 7. st. 2",
+      "sourceId": "vsite-pravilnik-2023",
+      "sourcePage": "str. 2 (Članak 7. st. 2)",
       "quote": "Završni rad studenta u pravilu ima 30-40 stranica, a diplomski rad 50-60 stranica. Rad je opremljen naslovnom stranicom, stranicom zadatka, sadržajem, zaključkom, popisom literature, sažetkom na hrvatskom i engleskom jeziku, te ključnim riječima na hrvatskom i engleskom jeziku.",
       "status": "verified",
       "scored": true,
-      "verifiedHash": "aef4be0c09dbc8046fea31e2b76ea8c4a6c2435dc5a6c3b918aa96edcd3540a5",
-      "lastVerified": "2026-07-02",
+      "verifiedHash": "4523f350c793035ba86a01c216e0c7321377b4e8b57e6bc83af6b59f84ff75ff",
+      "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
-      "reviewedBy": "Daniel Risavi",
-      "confirmedVia": "human-audit"
+      "confirmedVia": "human",
+      "note": "Izvor zamijenjen novijim Pravilnikom PR-09 (16.10.2023.) umjesto Pravilnika 2014 (odluka vlasnika 2026-12-09 (1): vrijedi najnoviji izvor); citat i vrijednost nepromijenjeni. Bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika. Pravilnik 2023 ne spominje specijalisticki rad."
     }
   ],
   "generatedAt": "2026-07-02"
