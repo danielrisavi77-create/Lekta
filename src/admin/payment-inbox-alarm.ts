@@ -95,7 +95,10 @@ interface InboxQuery extends PromiseLike<{ data: unknown; error: unknown }> {
 }
 
 /** Citanje preko service role klijenta (Edge `admin-stats`). Svaka greska je `lookup_failed`. */
-export async function readPaymentInboxAlarm(admin: { from(table: 'webhook_events'): InboxQuery }, nowMs: number): Promise<PaymentInboxAlarm> {
+export async function readPaymentInboxAlarm(client: { from(table: string): unknown }, nowMs: number): Promise<PaymentInboxAlarm> {
+  // supabase-js graditelj je genericki tipiziran i nije strukturno dodjeljiv uskom sucelju (Deno
+  // typecheck), pa se granica suzava ovdje, jednom; testovi mjere stvarno poslan lanac.
+  const admin = client as { from(table: 'webhook_events'): InboxQuery };
   try {
     const { data: rows, error } = await admin
       .from('webhook_events')

@@ -22,7 +22,7 @@ const iso = (minAgo: number) => new Date(NOW - minAgo * 60_000).toISOString();
 
 async function procitaj(resolve: (c: FakeCall) => FakeResult | undefined) {
   const db = fakeAdmin(resolve);
-  const alarm = await readPaymentInboxAlarm(db.admin as Parameters<typeof readPaymentInboxAlarm>[0], NOW);
+  const alarm = await readPaymentInboxAlarm(db.admin, NOW);
   return { alarm, calls: db.calls };
 }
 
