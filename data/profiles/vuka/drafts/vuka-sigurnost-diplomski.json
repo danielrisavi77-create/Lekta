@@ -97,12 +97,14 @@
       "machineCheckable": false,
       "authority": "general",
       "sourceId": "vuka-sigurnost-upute-2026",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 10",
       "quote": "Završni/diplomski rad mora imati predgovor pri čemu je potrebno imati sljedeće:",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "Draft. Jedina dodatna odredba bez kvalifikatora koja nije vec draftana. Font, velicina i prored ostaju 'preporuca se' (advisory), margine su raspon 2,5-3,0 cm. Postojeci unosi se ne mijenjaju."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "Draft. Jedina dodatna odredba bez kvalifikatora koja nije vec draftana. Font, velicina i prored ostaju 'preporuca se' (advisory), margine su raspon 2,5-3,0 cm. Postojeci unosi se ne mijenjaju. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "lastVerified": "2026-12-09",
+      "verifiedHash": "53f81d674eab02246a2fdca11e8c440fe55b3713de085b3a4910793a96608245"
     }
   ]
 }

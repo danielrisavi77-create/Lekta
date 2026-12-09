@@ -87,12 +87,14 @@
         "machineCheckable": true,
         "authority": "general",
         "sourceId": "geof-naputak-ocjenski-2026",
-        "sourcePage": null,
+        "sourcePage": "PDF str. 1",
         "quote": "Obvezatni dijelovi označeni su zvjezdicom ( * )",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "Draft. Novija verzija naputka (13.7.2026.) uz postojecu snimku geof-naputak-ocjenski-2000 koju koristi potpisano pravilo; ISTA tvrdnja, drugi izvor. Potpisano pravilo se NE mijenja; vlasnik odlucuje o prijelazu na novu snimku. Obuhvaca diplomski, magistarski i doktorski rad. Sadrzaj je u popisu oznacen zvjezdicom ('* Sadržaj'); preporuka decimalnog oznacavanja poglavlja nije obveza."
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "Draft. Novija verzija naputka (13.7.2026.) uz postojecu snimku geof-naputak-ocjenski-2000 koju koristi potpisano pravilo; ISTA tvrdnja, drugi izvor. Potpisano pravilo se NE mijenja; vlasnik odlucuje o prijelazu na novu snimku. Obuhvaca diplomski, magistarski i doktorski rad. Sadrzaj je u popisu oznacen zvjezdicom ('* Sadržaj'); preporuka decimalnog oznacavanja poglavlja nije obveza. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+        "lastVerified": "2026-12-09",
+        "verifiedHash": "9dc111f480a11830d9f72e3abc9c39ff7ea9d1a41412feaa6615f9777f997441"
       },
       {
         "ruleId": "geof-diplomski--citation-style-naputak-2026",
@@ -106,12 +108,14 @@
         "machineCheckable": false,
         "authority": "general",
         "sourceId": "geof-naputak-ocjenski-2026",
-        "sourcePage": null,
+        "sourcePage": "PDF str. 2",
         "quote": "Literatura se u tekstu citira navođenjem u zagradi prezimena autora i godine izdanja, npr.: (Lovrić 1988)",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "Draft. Novija verzija naputka (13.7.2026.) uz postojecu snimku geof-naputak-ocjenski-2000 koju koristi potpisano pravilo; ISTA tvrdnja, drugi izvor. Potpisano pravilo se NE mijenja; vlasnik odlucuje o prijelazu na novu snimku. Obuhvaca diplomski, magistarski i doktorski rad. Autor-godina i abecedni popis (Harvard-tip), ali naputak ne imenuje stil."
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "Draft. Novija verzija naputka (13.7.2026.) uz postojecu snimku geof-naputak-ocjenski-2000 koju koristi potpisano pravilo; ISTA tvrdnja, drugi izvor. Potpisano pravilo se NE mijenja; vlasnik odlucuje o prijelazu na novu snimku. Obuhvaca diplomski, magistarski i doktorski rad. Autor-godina i abecedni popis (Harvard-tip), ali naputak ne imenuje stil. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+        "lastVerified": "2026-12-09",
+        "verifiedHash": "9dc111f480a11830d9f72e3abc9c39ff7ea9d1a41412feaa6615f9777f997441"
       }
     ],
     "geof-doktorski": [
@@ -202,12 +206,14 @@
         "machineCheckable": true,
         "authority": "general",
         "sourceId": "geof-naputak-ocjenski-2026",
-        "sourcePage": null,
+        "sourcePage": "PDF str. 1",
         "quote": "Obvezatni dijelovi označeni su zvjezdicom ( * )",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "Draft. Novija verzija naputka (13.7.2026.) uz postojecu snimku geof-naputak-ocjenski-2000 koju koristi potpisano pravilo; ISTA tvrdnja, drugi izvor. Potpisano pravilo se NE mijenja; vlasnik odlucuje o prijelazu na novu snimku. Obuhvaca diplomski, magistarski i doktorski rad. Sadrzaj je u popisu oznacen zvjezdicom ('* Sadržaj'); preporuka decimalnog oznacavanja poglavlja nije obveza."
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "Draft. Novija verzija naputka (13.7.2026.) uz postojecu snimku geof-naputak-ocjenski-2000 koju koristi potpisano pravilo; ISTA tvrdnja, drugi izvor. Potpisano pravilo se NE mijenja; vlasnik odlucuje o prijelazu na novu snimku. Obuhvaca diplomski, magistarski i doktorski rad. Sadrzaj je u popisu oznacen zvjezdicom ('* Sadržaj'); preporuka decimalnog oznacavanja poglavlja nije obveza. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+        "lastVerified": "2026-12-09",
+        "verifiedHash": "9dc111f480a11830d9f72e3abc9c39ff7ea9d1a41412feaa6615f9777f997441"
       },
       {
         "ruleId": "geof-doktorski--citation-style-naputak-2026",
@@ -221,12 +227,14 @@
         "machineCheckable": false,
         "authority": "general",
         "sourceId": "geof-naputak-ocjenski-2026",
-        "sourcePage": null,
+        "sourcePage": "PDF str. 2",
         "quote": "Literatura se u tekstu citira navođenjem u zagradi prezimena autora i godine izdanja, npr.: (Lovrić 1988)",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "Draft. Novija verzija naputka (13.7.2026.) uz postojecu snimku geof-naputak-ocjenski-2000 koju koristi potpisano pravilo; ISTA tvrdnja, drugi izvor. Potpisano pravilo se NE mijenja; vlasnik odlucuje o prijelazu na novu snimku. Obuhvaca diplomski, magistarski i doktorski rad. Autor-godina i abecedni popis (Harvard-tip), ali naputak ne imenuje stil."
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "Draft. Novija verzija naputka (13.7.2026.) uz postojecu snimku geof-naputak-ocjenski-2000 koju koristi potpisano pravilo; ISTA tvrdnja, drugi izvor. Potpisano pravilo se NE mijenja; vlasnik odlucuje o prijelazu na novu snimku. Obuhvaca diplomski, magistarski i doktorski rad. Autor-godina i abecedni popis (Harvard-tip), ali naputak ne imenuje stil. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+        "lastVerified": "2026-12-09",
+        "verifiedHash": "9dc111f480a11830d9f72e3abc9c39ff7ea9d1a41412feaa6615f9777f997441"
       }
     ]
   },

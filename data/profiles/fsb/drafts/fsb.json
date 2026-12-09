@@ -164,12 +164,14 @@
         "machineCheckable": false,
         "authority": "general",
         "sourceId": "fsb-upute-izrada-diplomskog",
-        "sourcePage": null,
+        "sourcePage": "PDF str. 1",
         "quote": "Rad treba sadržavati: — tekst zadatka rada (originalni zadatak mora biti uvezan u jednom primjerku rada), — sadržaj po poglavljima, — popis slika, — popis tablica, — popis tehničke dokumentacije, — popis oznaka i mjernih jedinica fizikalnih veličina, — sažetak rada, — razrada rada po poglavljima,",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "Draft. Fakultetske upute (FSB, uz Pravilnik o zavrsnim i diplomskim radovima 2018.), nedatirane; authority general. Postojece advisory unose iz katedarskih uputa (fsb-upute-radovi-2020) ne mijenjam. Citat je odrezan (popis se nastavlja: izjava studenta, zakljucak, literatura, na istoj stranici); 'treba' je direktiva, ne apsolutna obveza."
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "Draft. Fakultetske upute (FSB, uz Pravilnik o zavrsnim i diplomskim radovima 2018.), nedatirane; authority general. Postojece advisory unose iz katedarskih uputa (fsb-upute-radovi-2020) ne mijenjam. Citat je odrezan (popis se nastavlja: izjava studenta, zakljucak, literatura, na istoj stranici); 'treba' je direktiva, ne apsolutna obveza. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+        "lastVerified": "2026-12-09",
+        "verifiedHash": "a380abb3ecfb332ef0ed1b964a5eabdfd1c2a3056a2b9a9dfbf51c7698b2412b"
       },
       {
         "ruleId": "fsb-diplomski--citation-style-upute-2026",
@@ -183,12 +185,14 @@
         "machineCheckable": false,
         "authority": "general",
         "sourceId": "fsb-upute-izrada-diplomskog",
-        "sourcePage": null,
+        "sourcePage": "PDF str. 2",
         "quote": "Literatura se navodi po redu pojavljivanja u radu.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "Draft. Fakultetske upute (FSB, uz Pravilnik o zavrsnim i diplomskim radovima 2018.), nedatirane; authority general. Postojece advisory unose iz katedarskih uputa (fsb-upute-radovi-2020) ne mijenjam. Numericko citiranje u uglatim zagradama po redu pojavljivanja (u uputama: 'redni broj literature u uglatoj zagradi'); stil nije imenovan pa 'custom'."
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "Draft. Fakultetske upute (FSB, uz Pravilnik o zavrsnim i diplomskim radovima 2018.), nedatirane; authority general. Postojece advisory unose iz katedarskih uputa (fsb-upute-radovi-2020) ne mijenjam. Numericko citiranje u uglatim zagradama po redu pojavljivanja (u uputama: 'redni broj literature u uglatoj zagradi'); stil nije imenovan pa 'custom'. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+        "lastVerified": "2026-12-09",
+        "verifiedHash": "a380abb3ecfb332ef0ed1b964a5eabdfd1c2a3056a2b9a9dfbf51c7698b2412b"
       },
       {
         "ruleId": "fsb-diplomski--page-count-upute-2026",
@@ -204,12 +208,14 @@
         "machineCheckable": true,
         "authority": "general",
         "sourceId": "fsb-upute-izrada-diplomskog",
-        "sourcePage": null,
+        "sourcePage": "PDF str. 1",
         "quote": "Diplomski rad mora sadržavati najmanje 50 stranica.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "Draft. Fakultetske upute (FSB, uz Pravilnik o zavrsnim i diplomskim radovima 2018.), nedatirane; authority general. Postojece advisory unose iz katedarskih uputa (fsb-upute-radovi-2020) ne mijenjam. Ukupan broj stranica rada (ne samo tekstualni dio); nije naveden nacin brojenja."
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "Draft. Fakultetske upute (FSB, uz Pravilnik o zavrsnim i diplomskim radovima 2018.), nedatirane; authority general. Postojece advisory unose iz katedarskih uputa (fsb-upute-radovi-2020) ne mijenjam. Ukupan broj stranica rada (ne samo tekstualni dio); nije naveden nacin brojenja. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+        "lastVerified": "2026-12-09",
+        "verifiedHash": "a380abb3ecfb332ef0ed1b964a5eabdfd1c2a3056a2b9a9dfbf51c7698b2412b"
       }
     ],
     "fsb-zavrsni": [
@@ -376,12 +382,14 @@
         "machineCheckable": false,
         "authority": "general",
         "sourceId": "fsb-upute-izrada-zavrsnog",
-        "sourcePage": null,
+        "sourcePage": "PDF str. 1",
         "quote": "Rad treba sadržavati: — tekst zadatka rada (originalni zadatak mora biti uvezan u jednom primjerku rada), — sadržaj po poglavljima, — popis slika, — popis tablica, — popis tehničke dokumentacije, — popis oznaka i mjernih jedinica fizikalnih veličina, — sažetak rada, — razrada rada po poglavljima,",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "Draft. Fakultetske upute (FSB, uz Pravilnik o zavrsnim i diplomskim radovima 2018.), nedatirane; authority general. Postojece advisory unose iz katedarskih uputa (fsb-upute-radovi-2020) ne mijenjam. Citat je odrezan (popis se nastavlja: izjava studenta, zakljucak, literatura, na istoj stranici); 'treba' je direktiva, ne apsolutna obveza."
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "Draft. Fakultetske upute (FSB, uz Pravilnik o zavrsnim i diplomskim radovima 2018.), nedatirane; authority general. Postojece advisory unose iz katedarskih uputa (fsb-upute-radovi-2020) ne mijenjam. Citat je odrezan (popis se nastavlja: izjava studenta, zakljucak, literatura, na istoj stranici); 'treba' je direktiva, ne apsolutna obveza. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+        "lastVerified": "2026-12-09",
+        "verifiedHash": "9365480ef655570a5f884051c3c5579adf7275d8b8e015de938b1472cfad40f6"
       },
       {
         "ruleId": "fsb-zavrsni--citation-style-upute-2026",
@@ -395,12 +403,14 @@
         "machineCheckable": false,
         "authority": "general",
         "sourceId": "fsb-upute-izrada-zavrsnog",
-        "sourcePage": null,
+        "sourcePage": "PDF str. 2",
         "quote": "Literatura se navodi po redu pojavljivanja u radu.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "Draft. Fakultetske upute (FSB, uz Pravilnik o zavrsnim i diplomskim radovima 2018.), nedatirane; authority general. Postojece advisory unose iz katedarskih uputa (fsb-upute-radovi-2020) ne mijenjam. Numericko citiranje u uglatim zagradama po redu pojavljivanja (u uputama: 'redni broj literature u uglatoj zagradi'); stil nije imenovan pa 'custom'."
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "Draft. Fakultetske upute (FSB, uz Pravilnik o zavrsnim i diplomskim radovima 2018.), nedatirane; authority general. Postojece advisory unose iz katedarskih uputa (fsb-upute-radovi-2020) ne mijenjam. Numericko citiranje u uglatim zagradama po redu pojavljivanja (u uputama: 'redni broj literature u uglatoj zagradi'); stil nije imenovan pa 'custom'. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+        "lastVerified": "2026-12-09",
+        "verifiedHash": "9365480ef655570a5f884051c3c5579adf7275d8b8e015de938b1472cfad40f6"
       }
     ]
   },
