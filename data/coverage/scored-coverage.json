@@ -2002,21 +2002,21 @@
     },
     {
       "profileId": "geof-diplomski",
-      "scoredMachineCheckable": 2,
-      "scoredTotal": 4,
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 2,
       "machineCheckable": 2,
-      "advisory": 1,
-      "ratio": 1,
+      "advisory": 3,
+      "ratio": 0.5,
       "state": "scored",
       "lastVerified": "2026-12-09"
     },
     {
       "profileId": "geof-doktorski",
-      "scoredMachineCheckable": 2,
-      "scoredTotal": 4,
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 2,
       "machineCheckable": 2,
-      "advisory": 1,
-      "ratio": 1,
+      "advisory": 3,
+      "ratio": 0.5,
       "state": "scored",
       "lastVerified": "2026-12-09"
     },
@@ -5031,11 +5031,11 @@
       "lastVerified": "2026-07-02"
     }
   ],
-  "scoredMachineCheckable": 2710,
-  "scoredTotal": 2808,
-  "scoredNonMachineCheckable": 98,
+  "scoredMachineCheckable": 2708,
+  "scoredTotal": 2804,
+  "scoredNonMachineCheckable": 96,
   "nonMachineCheckableByCheckId": {
-    "citation-style": 67,
+    "citation-style": 65,
     "reference-count": 1,
     "required-sections": 30
   }
