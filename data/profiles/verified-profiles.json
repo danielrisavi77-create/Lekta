@@ -20700,7 +20700,9 @@
     "documentDate": null,
     "rules": {
       "font": [
-        "Times New Roman"
+        "Times New Roman",
+        "Calibri",
+        "Arial"
       ],
       "size": [
         12
@@ -20715,19 +20717,22 @@
       },
       "paperSizes": [
         "A4"
-      ],
-      "pageMin": 15,
-      "pageMax": 20
+      ]
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Filozofski fakultet Osijek, Sveučilište Josipa Jurja Strossmayera u Osijeku), čitano izravno. Field-sampled 3 stvarna javna završna rada iz FFOS repozitorija. Citatni stil NIJE fiksiran: Pravilnik propisuje 'stil citiranja u struci, odnosno prema uputama mentora' (bez imenovanog stila) pa ostaje neodredjen (posten strop, ne izmišljam stil). Field-sampled 3 rada. Citatni stil NEODREDJEN: Pravilnik deferira na 'stil u struci / prema uputama mentora' (bez imenovanog stila).",
     "sources": [
+      {
+        "title": "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
+        "url": "https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf"
+      },
       {
         "title": "Pravilnik o zavrsnim i diplomskim radovima i ispitu (FFOS)",
         "url": "https://www.ffos.unios.hr/wp-content/uploads/2022/03/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitu.pdf"
       }
     ],
     "sourceHierarchy": [
+      "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
       "Pravilnik o zavrsnim i diplomskim radovima i ispitu (FFOS)"
     ],
     "ruleAuthority": "official-program-guidelines",
@@ -20736,8 +20741,7 @@
       "Margine",
       "Vrsta slova",
       "Veličina slova",
-      "Prored",
-      "Opseg (15-20 str.)"
+      "Prored"
     ],
     "advisoryScope": [],
     "fieldValidation": {
@@ -20801,7 +20805,9 @@
     "documentDate": null,
     "rules": {
       "font": [
-        "Times New Roman"
+        "Times New Roman",
+        "Calibri",
+        "Arial"
       ],
       "size": [
         12
@@ -20816,19 +20822,22 @@
       },
       "paperSizes": [
         "A4"
-      ],
-      "pageMin": 30,
-      "pageMax": 50
+      ]
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Filozofski fakultet Osijek, Sveučilište Josipa Jurja Strossmayera u Osijeku), čitano izravno. Field-sampled 3 stvarna javna diplomska rada iz FFOS repozitorija. Citatni stil nije imenovan u izvoru (Pravilnik deferira na struku/mentora) pa ostaje neodredjen. Field-sampled 3 rada. Citatni stil neodredjen (Pravilnik deferira na struku/mentora).",
     "sources": [
+      {
+        "title": "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
+        "url": "https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf"
+      },
       {
         "title": "Upute za izradu diplomskoga rada (FFOS)",
         "url": "https://www.ffos.unios.hr/download/upute-za-izradu-diplomskoga-rada.docx"
       }
     ],
     "sourceHierarchy": [
+      "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
       "Upute za izradu diplomskoga rada (FFOS)"
     ],
     "ruleAuthority": "official-program-guidelines",
@@ -20837,8 +20846,7 @@
       "Margine",
       "Vrsta slova",
       "Veličina slova",
-      "Prored",
-      "Opseg (30-50 str.)"
+      "Prored"
     ],
     "advisoryScope": [],
     "fieldValidation": {
@@ -27922,7 +27930,9 @@
     "documentDate": null,
     "rules": {
       "font": [
-        "Times New Roman"
+        "Times New Roman",
+        "Calibri",
+        "Arial"
       ],
       "size": [
         12
@@ -27941,6 +27951,10 @@
     "note": "Fakultetska tipografija (FFOS: Times New Roman 12, prored 1,5, margine 2,5/2/2,5/2,5 cm) uz odsjecki citatni stil: fusnote/podrubne bilješke po uputama Hrvatskog instituta za povijest (cikaski stil prilagoden hrvatskom; 'Navedenih se uputa trebaju pridržavati svi studenti Odsjeka za povijest') -> chicago-notes. Odsjecke upute citane izravno.",
     "sources": [
       {
+        "title": "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
+        "url": "https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf"
+      },
+      {
         "title": "Upute za oblikovanje biljezaka te popisa izvora i literature u studentskim radovima (Odsjek za povijest FFOS, po uputama Hrvatskog instituta za povijest, odluka 8.2.2019)",
         "url": "https://www.ffos.unios.hr/odsjek-za-povijest/studenti/upute-za-navodenje-izvora-i-literature-pri-izradi-studentskih-radova/"
       },
@@ -27950,6 +27964,7 @@
       }
     ],
     "sourceHierarchy": [
+      "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
       "Upute za oblikovanje biljezaka te popisa izvora i literature u studentskim radovima (Odsjek za povijest FFOS, po uputama Hrvatskog instituta za povijest, odluka 8.2.2019)",
       "Pravilnik o zavrsnim i diplomskim radovima i ispitu (FFOS)"
     ],
@@ -28035,7 +28050,9 @@
     "documentDate": null,
     "rules": {
       "font": [
-        "Times New Roman"
+        "Times New Roman",
+        "Calibri",
+        "Arial"
       ],
       "size": [
         12
@@ -28054,6 +28071,10 @@
     "note": "Fakultetska tipografija (FFOS: Times New Roman 12, prored 1,5, margine 2,5/2/2,5/2,5 cm) uz odsjecki citatni stil: fusnote/podrubne bilješke po uputama Hrvatskog instituta za povijest (cikaski stil prilagoden hrvatskom; 'Navedenih se uputa trebaju pridržavati svi studenti Odsjeka za povijest') -> chicago-notes. Odsjecke upute citane izravno.",
     "sources": [
       {
+        "title": "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
+        "url": "https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf"
+      },
+      {
         "title": "Upute za oblikovanje biljezaka te popisa izvora i literature u studentskim radovima (Odsjek za povijest FFOS, po uputama Hrvatskog instituta za povijest, odluka 8.2.2019)",
         "url": "https://www.ffos.unios.hr/odsjek-za-povijest/studenti/upute-za-navodenje-izvora-i-literature-pri-izradi-studentskih-radova/"
       },
@@ -28063,6 +28084,7 @@
       }
     ],
     "sourceHierarchy": [
+      "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
       "Upute za oblikovanje biljezaka te popisa izvora i literature u studentskim radovima (Odsjek za povijest FFOS, po uputama Hrvatskog instituta za povijest, odluka 8.2.2019)",
       "Upute za izradu diplomskoga rada (FFOS)"
     ],
@@ -28148,7 +28170,9 @@
     "documentDate": null,
     "rules": {
       "font": [
-        "Times New Roman"
+        "Times New Roman",
+        "Calibri",
+        "Arial"
       ],
       "size": [
         12
@@ -28167,6 +28191,10 @@
     "note": "Fakultetska tipografija (FFOS: Times New Roman 12, prored 1,5, margine 2,5/2/2,5/2,5 cm) uz odsjecki citatni stil: APA standard obvezan ('Formalno uređenje teksta treba biti sukladno APA standardima'); izvor formalno navodi 6. izdanje, mod je isti autor-godina pa je kanonski token apa7. Odsjecke upute citane izravno.",
     "sources": [
       {
+        "title": "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
+        "url": "https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf"
+      },
+      {
         "title": "Upute za izradu zavrsnog rada (Odsjek za psihologiju FFOS, 2014)",
         "url": "https://www.ffos.unios.hr/wp-content/uploads/2021/03/Psihologija_upute-za-izradu-zavrsnog-rada-2014.pdf"
       },
@@ -28176,6 +28204,7 @@
       }
     ],
     "sourceHierarchy": [
+      "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
       "Upute za izradu zavrsnog rada (Odsjek za psihologiju FFOS, 2014)",
       "Pravilnik o zavrsnim i diplomskim radovima i ispitu (FFOS)"
     ],
@@ -28260,7 +28289,9 @@
     "documentDate": null,
     "rules": {
       "font": [
-        "Times New Roman"
+        "Times New Roman",
+        "Calibri",
+        "Arial"
       ],
       "size": [
         12
@@ -28269,7 +28300,7 @@
       "requireA4": true,
       "margins": {
         "top": 2.5,
-        "right": 2.5,
+        "right": 2,
         "bottom": 2.5,
         "left": 2.5
       },
@@ -28280,6 +28311,10 @@
     "note": "Fakultetska tipografija (FFOS: Times New Roman 12, prored 1,5, margine 2,5/2/2,5/2,5 cm) uz odsjecki citatni stil: APA standard obvezan ('Formalno uređenje teksta treba biti sukladno APA standardima'); izvor formalno navodi 6. izdanje, mod je isti autor-godina pa je kanonski token apa7. Odsjecke upute citane izravno.",
     "sources": [
       {
+        "title": "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
+        "url": "https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf"
+      },
+      {
         "title": "Upute za oblikovanje diplomskog rada (Odsjek za psihologiju FFOS, 2015)",
         "url": "https://www.ffos.unios.hr/wp-content/uploads/2021/03/Psihologija_upute-za-oblikovanje-diplomskog-rada-2015.pdf"
       },
@@ -28289,6 +28324,7 @@
       }
     ],
     "sourceHierarchy": [
+      "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
       "Upute za oblikovanje diplomskog rada (Odsjek za psihologiju FFOS, 2015)",
       "Upute za izradu diplomskoga rada (FFOS)"
     ],
@@ -28374,7 +28410,9 @@
     "documentDate": null,
     "rules": {
       "font": [
-        "Times New Roman"
+        "Times New Roman",
+        "Calibri",
+        "Arial"
       ],
       "size": [
         12
@@ -28387,11 +28425,18 @@
         "bottom": 2.5,
         "left": 2.5
       },
-      "recommendedCitation": "apa7"
+      "recommendedCitation": "apa7",
+      "paperSizes": [
+        "A4"
+      ]
     },
     "facts": [],
     "note": "Fakultetska tipografija (FFOS: Times New Roman 12, prored 1,5, margine 2,5/2/2,5/2,5 cm) uz odsjecki citatni stil: APA stil (7. izd.), 'Sve reference se navode u tekstu, a ne u fusnotama' (odsječke Upute za citiranje, II. dio; vrijedi za završne i diplomske radove). Odsjecke upute citane izravno.",
     "sources": [
+      {
+        "title": "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
+        "url": "https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf"
+      },
       {
         "title": "Upute za pisanje seminarskih radova, II. dio: Upute za citiranje (Odsjek za informacijske znanosti FFOS)",
         "url": "https://www.ffos.unios.hr/odsjek-za-informacijske-znanosti/studenti/upute-za-pisanje-seminarskih-radova/"
@@ -28402,6 +28447,7 @@
       }
     ],
     "sourceHierarchy": [
+      "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
       "Upute za pisanje seminarskih radova, II. dio: Upute za citiranje (Odsjek za informacijske znanosti FFOS)",
       "Pravilnik o zavrsnim i diplomskim radovima i ispitu (FFOS)"
     ],
@@ -28487,7 +28533,9 @@
     "documentDate": null,
     "rules": {
       "font": [
-        "Times New Roman"
+        "Times New Roman",
+        "Calibri",
+        "Arial"
       ],
       "size": [
         12
@@ -28500,11 +28548,18 @@
         "bottom": 2.5,
         "left": 2.5
       },
-      "recommendedCitation": "apa7"
+      "recommendedCitation": "apa7",
+      "paperSizes": [
+        "A4"
+      ]
     },
     "facts": [],
     "note": "Fakultetska tipografija (FFOS: Times New Roman 12, prored 1,5, margine 2,5/2/2,5/2,5 cm) uz odsjecki citatni stil: APA stil (7. izd.), 'Sve reference se navode u tekstu, a ne u fusnotama' (odsječke Upute za citiranje, II. dio; vrijedi za završne i diplomske radove). Odsjecke upute citane izravno.",
     "sources": [
+      {
+        "title": "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
+        "url": "https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf"
+      },
       {
         "title": "Upute za pisanje seminarskih radova, II. dio: Upute za citiranje (Odsjek za informacijske znanosti FFOS)",
         "url": "https://www.ffos.unios.hr/odsjek-za-informacijske-znanosti/studenti/upute-za-pisanje-seminarskih-radova/"
@@ -28515,6 +28570,7 @@
       }
     ],
     "sourceHierarchy": [
+      "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
       "Upute za pisanje seminarskih radova, II. dio: Upute za citiranje (Odsjek za informacijske znanosti FFOS)",
       "Upute za izradu diplomskoga rada (FFOS)"
     ],
