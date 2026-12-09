@@ -51,10 +51,6 @@ function headingKey(text: string): string {
     .trim();
 }
 
-function textKey(text: string): string {
-  return fold(text).replace(/\s+/g, ' ').trim();
-}
-
 /** Oblik zapisa literature "N. Prezime, Ime. ... godina" (razred 1). */
 export function looksLikeAuthorFirstEntry(text: string): boolean {
   return AUTHOR_FIRST_ENTRY.test(text) && YEAR.test(text);
@@ -92,13 +88,15 @@ export function bibliographySectionIndices(paragraphs: readonly GuardParagraph[]
  * ("Agenda 2030"), jer tada u dokumentu nema odlomka "Agenda".
  */
 export function tocEntryIndices(paragraphs: readonly GuardParagraph[]): Set<number> {
-  const texts = new Set(paragraphs.map((paragraph) => textKey(String(paragraph.text ?? ''))).filter(Boolean));
+  // Usporedba bez vodece numeracije: prvi prolaz skida rucni broj s naslova ("2. Razrada" postaje
+  // "Razrada" s Word numeracijom), a stavka sadrzaja ga zadrzava ("2. Razrada 7").
+  const texts = new Set(paragraphs.map((paragraph) => headingKey(String(paragraph.text ?? ''))).filter((key) => /\p{L}/u.test(key)));
   const out = new Set<number>();
   for (const paragraph of paragraphs) {
     const text = String(paragraph.text ?? '');
     if (TOC_LEADER.test(text)) { out.add(paragraph.index); continue; }
     const tail = text.match(/^(.*\S)\s+\d{1,4}\s*$/);
-    if (tail && texts.has(textKey(tail[1]))) out.add(paragraph.index);
+    if (tail && texts.has(headingKey(tail[1]))) out.add(paragraph.index);
   }
   return out;
 }

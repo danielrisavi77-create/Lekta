@@ -87,7 +87,7 @@ describe('mutacije: brana kandidata naslova (heading-style-fixer-guard)', () => 
   }, 60_000);
 
   it('MUTANT "rucni sadrzaj": stavka sadrzaja s brojem stranice prolazi', async () => {
-    expect(await heading((s) => once(s, '    if (tail && texts.has(textKey(tail[1]))) out.add(paragraph.index);\n', ''))).toEqual([
+    expect(await heading((s) => once(s, '    if (tail && texts.has(headingKey(tail[1]))) out.add(paragraph.index);\n', ''))).toEqual([
       'rucni sadrzaj nakon prvog prolaza (tabulator je razmak): ocekivano [], dobiveno ["2 1. Uvod 3","3 2. Razrada 7","4 2.1. Pojmovni okvir 9"]',
     ]);
   }, 60_000);
