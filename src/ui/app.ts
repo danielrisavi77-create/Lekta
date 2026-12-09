@@ -194,6 +194,7 @@ import { coarsePointer, deviceMemoryGb, effectiveUploadCap, isLikelyMobile, moti
 import { deskItems } from './results/desk-model';
 import { privacyPrijelazHtml } from './privacy-state';
 import { repairDoneHtml, repairDoneModel } from './results/repair-done';
+import { SERVER_DELIVERY_PENDING_HTML, labelLookup, renderServerRepairDelivery, serverRepairReportHtml, type ServerDeliveryVerdict } from './server-repair-delivery';
 import { enterRepairPhase, wireRepairPhase } from './repair-phase';
 import { repairRateLimitMessage } from '../report/repair-rate-limit-message';
 
@@ -2087,14 +2088,12 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
     // RE-32: server namjerno NIJE trosio slot/kvotu ni pohranio posao kad nema stvarnih izmjena
     // (vidi repair-docx/index.ts korak 7a); gumb NIJE zakljucan (lockButton ostaje false) jer
     // korisnik moze smisleno pokusati ponovno s drugim odabirom stavki.
-    const skippedLabels=out.skipped.map((s: string)=>[...items,...textItems].find((i: any)=>i.ruleId===s)?.label||s);
-    setSummary(`<strong>Nije bilo potrebnih izmjena.</strong> Odabrane stavke su već usklađene ili ih nismo mogli automatski primijeniti na ovom dokumentu.${skippedLabels.length?` <p>Nije primijenjeno: ${skippedLabels.map(escapeHtml).join(', ')}.</p>`:''}${unknownFixerNote(out)}`);
+    setSummary(`<strong>Nije bilo potrebnih izmjena.</strong> Odabrane stavke su već usklađene ili ih nismo mogli automatski primijeniti na ovom dokumentu.${serverRepairReportHtml(out,labelLookup([...items,...textItems]),escapeHtml)}${unknownFixerNote(out)}`);
    } else if(out.kind==='ok'){
     lockButton=true;
     // Preuzimanje NE krece automatski: a.click() nakon await-a preglednik cesto blokira (nema
     // korisnicke geste iza sebe), pa je preuzimanje IZRICIT gumb; klik je gesta koju preglednik postuje.
     const DOCX_MIME='application/vnd.openxmlformats-officedocument.wordprocessingml.document';
-    const dl=`<p><button type="button" class="btn btn-primary" data-repair-download>Preuzmi popravljeni dokument</button></p>`;
     // Pohrana je fail-open: server vraca 200 s jobId:null i kad Storage ili baza zakazu. Panel je
     // obecao "Moji popravci", pa se ta razlika MORA reci, inace korisnik izgubi jedini primjerak.
     //
@@ -2103,11 +2102,9 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
     // tvrdnja "nije spremljeno" bila bi lazna uzbuna. Zato treci, istinit tekst: sprema se, a
     // preuzimanje je ono sto sigurno imas. Tekstovi (i M4) zive u repairStorageNoteHtml.
     const stored=(await loadRepairClient()).repairStorageNoteHtml(out);
-    // RE-31: skipped nosi sirove ruleId slugove; mapiraj na citljivu labelu (isto kao lokalni panel).
-    const skippedLabels=out.skipped.map((s: string)=>[...items,...textItems].find((i: any)=>i.ruleId===s)?.label||s);
-    setSummary(`<strong>Popravljeno na serveru (${_plIzmjena(out.changelog.length)}).</strong>${dl}${stored}${skippedLabels.length?`<p>Nije primijenjeno: ${skippedLabels.map(escapeHtml).join(', ')}.</p>`:''}${unknownFixerNote(out)}`);
-    const dlBtn: any=summary.querySelector('[data-repair-download]');
-    if(dlBtn)dlBtn.onclick=()=>{void trackEvent('repair_download_started',{kind:'server'});downloadBlob(out.docxBytes,DOCX_MIME,out.fileName)};
+    // Gumb za preuzimanje dolazi tek nakon provjere (server-repair-delivery.ts); dotad vrijedi "nije provjereno".
+    setSummary(`<strong>Popravljeno na serveru (${_plIzmjena(out.changelog.length)}).</strong>${SERVER_DELIVERY_PENDING_HTML}${stored}${serverRepairReportHtml(out,labelLookup([...items,...textItems]),escapeHtml)}${unknownFixerNote(out)}`);
+    let verdict: ServerDeliveryVerdict={kind:'unverified'};
     if(out.localRepair){
      const {renderLocalRepairRunnerOffer,localRepairRunnerConfig}=await import('../report/local-repair-runner-download');
      renderLocalRepairRunnerOffer(summary,out.localRepair,localRepairRunnerConfig());
@@ -2156,7 +2153,8 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
       // na sporedni (zicanje odmah ispod). Prije je popravljeni ostajao vizualno glavni CTA i kad
       // je ponovna analiza upravo dokazala da je nesto srusio.
       // Ustajalo TOC polje nije steta: Word ga regenerira pri otvaranju (dropStaleFieldRegressions).
-      const regressions=(r.checks&&res.checks)?dropStaleFieldRegressions(detectPassRegressions(r.checks,res.checks),res):[];
+      const regressions=(r.checks&&res.checks)?dropStaleFieldRegressions(detectPassRegressions(r.checks,res.checks),res):null;
+      if(regressions)verdict={kind:'verified',regressions:regressions.length};
       // ISHOD: koliko je od CILJANOG stvarno razrijeseno. Isti izracun koji koristi lokalni panel
       // (src/repair/repair-outcome.ts); prije je serverski put znao samo broj izmjena i deltu
       // ocjene, pa je dokument s dvije od sest razrijesenih ciljanih provjera izgledao dovrseno.
@@ -2166,21 +2164,12 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
       const titles=new Map<string,string>();for(const c of [...(r.checks||[]),...(res.checks||[])])if(c.id&&c.title&&!titles.has(c.id))titles.set(c.id,c.title);
       if(verified)void trackEvent('repair_completed',{count:verified.resolvedIds.length,total:verified.resolvedIds.length+verified.unresolvedIds.length+verified.skippedIds.length,changes:out.changelog.length,kind:verified.recommendRepairedCopy?'recommended':'demoted'});
       const outcomeHtml=outcomeSentenceHtml(outcome,escapeHtml)+(verified?repairOutcomeHtml({outcome:verified,titleOf:(id)=>titles.get(id)??id,manualOnlyIds:outcome?.manualOnly??[],appliedChangeCount:out.changelog.length},escapeHtml):'');
-      const regressionHtml=regressions.length?`<div class="lekta-repair-panel__regression"><p><strong>Pozor: ${regressions.length===1?'jedna provjera koja je prije prolazila sada ne prolazi':`${regressions.length} provjere koje su prije prolazile sada ne prolaze`}.</strong></p><ul>${regressions.map((x: any)=>`<li>${escapeHtml(x.title)}${x.after?` (sada: ${escapeHtml(x.after)})`:' (provjere više nema u rezultatu)'}</li>`).join('')}</ul><p>Preporučujemo izvorni dokument dok to ne razriješiš.</p><button type="button" class="btn btn-primary" data-repair-original>Preuzmi izvorni dokument</button></div>`:'';
+      const regressionHtml=regressions?.length?`<div class="lekta-repair-panel__regression"><p><strong>Pozor: ${regressions.length===1?'jedna provjera koja je prije prolazila sada ne prolazi':`${regressions.length} provjere koje su prije prolazile sada ne prolaze`}.</strong></p><ul>${regressions.map((x: any)=>`<li>${escapeHtml(x.title)}${x.after?` (sada: ${escapeHtml(x.after)})`:' (provjere više nema u rezultatu)'}</li>`).join('')}</ul><p>Preporučujemo izvorni dokument dok to ne razriješiš.</p><button type="button" class="btn btn-primary" data-repair-original>Preuzmi izvorni dokument</button></div>`:'';
       // Strop: isti izracun i isti uvjeti kao lokalni panel (buildRepairCeilingNote). Do sada je
       // objasnjenje "zasto 97 nije nedovrsen posao" postojalo SAMO na besplatnom putu.
       const ceiling=res.checks?repairCeiling(res.checks):null;
       const ceilingHtml=(res.score<100&&ceiling&&ceiling.hasManualGap&&res.score===ceiling.maxScore)?`<div class="lekta-repair-panel__ceiling"><p><strong>${res.score}/100 je maksimalna ocjena koju automatski popravak može jamčiti</strong> za ovaj profil. Preostale stavke traže tvoju sadržajnu provjeru - alat ih namjerno ne smije mijenjati bez tebe:</p><ul>${ceiling.items.map((x: any)=>`<li>${escapeHtml(x.title)} (−${x.lostPoints})</li>`).join('')}</ul></div>`:'';
       recheck.innerHTML=repairDoneHtml(repairDoneModel({outcome,regresije:regressions,changelog:out.changelog}),escapeHtml)+scoreLine+outcomeHtml+regressionHtml+ceilingHtml+flatNote;
-      // Zicanje TEK nakon zadnjeg innerHTML pisanja u ovaj element (inace se handler izgubi).
-      const origBtn=recheck.querySelector<HTMLButtonElement>('[data-repair-original]');
-      if(origBtn)origBtn.onclick=()=>downloadBlob(bytes,DOCX_MIME,r.file?.name||file.name||'rad.docx');
-      // Demotiraj popravljeni na sporedni izbor cim je regresija dokazana. Gumb OSTAJE (dokument
-      // se nikad ne zarobljava), ali prestaje biti ono sto sucelje preporucuje.
-      if(regressions.length){
-       const fixedBtn=summary.querySelector<HTMLButtonElement>('[data-repair-download]');
-       if(fixedBtn){fixedBtn.className='btn btn-secondary btn-sm';fixedBtn.textContent='Ipak preuzmi popravljeni dokument';}
-      }
      }else{recheck.remove()}
      /* "Pokaži što je popravljeno": faksimil prije/poslije. Radi SAMO kad oba modela postoje;
         inace se gumb ne prikazuje umjesto da otvori prazan prozor. Wordove revizije namjerno NE
@@ -2191,15 +2180,17 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
       summary.appendChild(b);
      }}catch(e: any){console.error('Provjera popravljenog dokumenta:',e);
      // `regresije:null` je NE ZNAM, ne nula.
-     recheck.innerHTML=repairDoneHtml(repairDoneModel({outcome:null,regresije:null,changelog:out.changelog}),escapeHtml)
-      +'<p class="muted">Popravljeni dokument je preuzet.</p>'}
+     verdict={kind:'unverified'};
+     recheck.innerHTML=repairDoneHtml(repairDoneModel({outcome:null,regresije:null,changelog:out.changelog}),escapeHtml)}
+    // ISPORUKA tek sada, nakon ponovne analize i provjere regresija (ili njihova pada).
+    renderServerRepairDelivery(summary,verdict,{fixed:()=>{void trackEvent('repair_download_started',{kind:'server'});downloadBlob(out.docxBytes,DOCX_MIME,out.fileName)},original:()=>downloadBlob(bytes,DOCX_MIME,r.file?.name||file.name||'rad.docx')});
     // RE-37 razlog ostaje, ali ovo je IZLAZ (rusi ekran s tablicom prije/poslije), ne druga radnja.
     const reloadBtn=document.createElement('button');
     reloadBtn.type='button';reloadBtn.className='lekta-repair-panel__izlaz';
     reloadBtn.textContent='Prikaži novi izvještaj kao glavni';
     reloadBtn.onclick=()=>{const f=new File([out.docxBytes as Uint8Array<ArrayBuffer>],out.fileName,{type:DOCX_MIME});resetAnalyzer();setFile(f)};
     summary.appendChild(reloadBtn);
-    btn.textContent='Popravak preuzet ✓';
+    btn.textContent='Popravak gotov ✓';
    } else if(out.kind==='tier_mismatch'){
     const sug=out.suggestedWorkType,lbl=(tierFor(sug)?.label||sug);
     setSummary(`<strong>Dokument izgleda kao ${escapeHtml(String(lbl))}.</strong> Odabrana vrsta rada je niža od stvarne. Kupi ispravnu vrstu rada, ili nastavi svejedno ovim popravkom.<div style="margin-top:8px"><button type="button" class="btn btn-secondary btn-sm" data-repair-confirm>Nastavi svejedno</button></div>`);
@@ -2214,6 +2205,8 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
    // kvote (po korisniku ili po dijeljenom IP-u, gdje korisnik OSOBNO nije nuzno nista potrosio).
    else if(out.kind==='rate_limited'){setSummary(repairRateLimitMessage(out.reason))}
    else if(out.kind==='too_large'){setSummary(`<strong>Dokument je prevelik za automatski popravak na serveru.</strong> Granica je ${Math.round(REPAIR_MAX_UPLOAD_BYTES/1024/1024)} MB. Najčešći razlog su slike u punoj rezoluciji; smanji ih u Wordu pa pokušaj ponovno.`)}
+   // Prevelik RECEPT, ne dokument (repair-client.requestTooLargeOutcome).
+   else if(out.kind==='request_too_large'){setSummary(`<strong>Popravak nije poslan.</strong><p>${escapeHtml(out.message)}</p>`)}
    // Ova dva ishoda su RAZLICITA: invalid_docx govori o dokumentu, no_live_fixers o serverskoj
    // konfiguraciji. Spojeni su krivo optuzivali korisnikov rad za nase gasenje fixera.
    else if(out.kind==='invalid_docx'){setSummary('Automatski popravak nije uspio na ovom dokumentu. Ručne upute iznad i dalje vrijede.')}

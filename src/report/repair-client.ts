@@ -17,6 +17,7 @@ import { CORPUS_CONSENT_VERSION } from '../legal/corpus-consent';
 import { parseSourceCheck, type RepairSourceCheck } from './source-check-parse';
 export { REPAIR_MAX_REFERENCES } from './repair-contract';
 import { REPAIR_MAX_REFERENCES } from './repair-contract';
+import { REPAIR_MAX_REQUESTS, REPAIR_META_MAX_BYTES, paramsWithinBudget } from '../repair/docx-budget.ts';
 
 const DOCX_MIME = 'application/vnd.openxmlformats-officedocument.wordprocessingml.document';
 
@@ -149,7 +150,9 @@ export interface RepairChange { ruleId: string; beforeLabel: string; afterLabel:
 export type RepairOutcome =
   // storagePending: pohrana ("Moji popravci") se dovrsava u pozadini nakon odgovora, pa jobId JEST
   // dodijeljen, ali posao jos ne mora biti vidljiv. Sucelje tada ne smije tvrditi da je spremljeno.
-  | { kind: 'ok'; docxBytes: Uint8Array; fileName: string; changelog: RepairChange[]; skipped: string[]; skippedReasons?: Record<string, string>; unknownFixers: string[]; slotId?: string; jobId?: string | null; storagePending: boolean; sourceCheck: RepairSourceCheck | null; localRepair: LocalRepairLaunchV1 | null }
+  // T69: skippedActions (namjerno nije provedeno) i removedPackageParts (namjerno uklonjeni dijelovi
+  // paketa) izostaju kad ih server ne posalje ili su prazni.
+  | { kind: 'ok'; docxBytes: Uint8Array; fileName: string; changelog: RepairChange[]; skipped: string[]; skippedReasons?: Record<string, string>; skippedActions?: Record<string, string[]>; removedPackageParts?: string[]; unknownFixers: string[]; slotId?: string; jobId?: string | null; storagePending: boolean; sourceCheck: RepairSourceCheck | null; localRepair: LocalRepairLaunchV1 | null }
   | { kind: 'tier_mismatch'; suggestedWorkType: string }
   | { kind: 'paywall'; workType: ReportWorkType }
   // RE-33: reason razlikuje placeni dnevni strop od besplatne kvote (po korisniku ili po IP-u),
@@ -161,6 +164,12 @@ export type RepairOutcome =
   | { kind: 'unauthorized' }
   | { kind: 'too_large' }
   | { kind: 'no_live_fixers' }
+  /**
+   * Zahtjev (recept, ne dokument) premasuje granicu popravka. Klijent ga odbija PRIJE slanja, a isti
+   * ishod daje i serverski 400/413 s razlogom granice. Nista nije poslano ni potroseno; `ruleId`
+   * imenuje stavku koja je prevelika kad je poznata.
+   */
+  | { kind: 'request_too_large'; ruleId: string | null; message: string }
   /** Popravak NIJE isporucen jer bi izlazni paket bio neispravan (vrata integriteta u
    *  applyFixers). Izvorni dokument je netaknut i nista nije naplaceno. Mora se razlikovati od
    *  'ok' s praznim changelogom ("nema se sto popraviti"), inace UI tvrdi neistinu. */
@@ -261,12 +270,34 @@ function parseSkippedReasons(value: unknown): Record<string, string> | undefined
   return Object.keys(out).length ? out : undefined;
 }
 
+/** T69: ruleId -> napomene; obrambeno, jer odgovor je ulaz izvana i ide u izvjestaj. */
+function parseSkippedActions(value: unknown): Record<string, string[]> | undefined {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) return undefined;
+  const out: Record<string, string[]> = {};
+  for (const [ruleId, notes] of Object.entries(value as Record<string, unknown>)) {
+    if (!Array.isArray(notes)) continue;
+    const clean = notes.filter((n): n is string => typeof n === 'string' && n.length > 0 && n.length <= 200).slice(0, 20);
+    if (clean.length) out[ruleId] = clean;
+  }
+  return Object.keys(out).length ? out : undefined;
+}
+
+/** T69: putanje namjerno uklonjenih dijelova paketa (npr. `word/comments.xml`). */
+function parseRemovedPackageParts(value: unknown): string[] | undefined {
+  if (!Array.isArray(value)) return undefined;
+  const clean = value.filter((p): p is string => typeof p === 'string' && p.length > 0 && p.length <= 200).slice(0, 100);
+  return clean.length ? clean : undefined;
+}
+
 function okFromMeta(meta: Record<string, unknown>, docxBytes: Uint8Array): RepairOutcome {
   const m = meta as {
     fileName?: string; changelog?: RepairChange[]; skipped?: string[]; skippedReasons?: unknown; unknownFixers?: unknown[];
+    skippedActions?: unknown; removedPackageParts?: unknown;
     slotId?: string; jobId?: string | null; storagePending?: boolean; sourceCheck?: unknown; localRepair?: unknown;
   };
   const skippedReasons = parseSkippedReasons(m.skippedReasons);
+  const skippedActions = parseSkippedActions(m.skippedActions);
+  const removedPackageParts = parseRemovedPackageParts(m.removedPackageParts);
   return {
     kind: 'ok',
     docxBytes,
@@ -274,6 +305,8 @@ function okFromMeta(meta: Record<string, unknown>, docxBytes: Uint8Array): Repai
     changelog: Array.isArray(m.changelog) ? m.changelog : [],
     skipped: Array.isArray(m.skipped) ? m.skipped : [],
     ...(skippedReasons ? { skippedReasons } : {}),
+    ...(skippedActions ? { skippedActions } : {}),
+    ...(removedPackageParts ? { removedPackageParts } : {}),
     // Stavke koje server nije prepoznao kao zive (audit DOCX-13). Prije su se tiho gubile, pa je
     // korisnik dobivao dokument uvjeren da su primijenjene.
     unknownFixers: Array.isArray(m.unknownFixers) ? m.unknownFixers.map(String) : [],
@@ -287,6 +320,50 @@ function okFromMeta(meta: Record<string, unknown>, docxBytes: Uint8Array): Repai
   };
 }
 
+/** Zasto zahtjev ne prolazi granice popravka (null kad prolazi). */
+export type RepairRequestBudgetProblem =
+  | { kind: 'params'; fixerId: string; ruleId: string; reason: 'params-too-large' | 'params-array-too-long' }
+  | { kind: 'count'; count: number }
+  | { kind: 'meta'; bytes: number };
+
+/**
+ * Iste granice koje provjerava repair-docx (docx-budget.ts), izracunate nad meta koji bi se poslao.
+ * Bez ovoga korisnik potvrdi privolu, cijeli se dokument prenese, i tek server vrati 400 ili 413.
+ */
+export function repairRequestBudgetProblem(meta: RepairMeta): RepairRequestBudgetProblem | null {
+  // Meta bez niza zahtjeva nije problem granice: takav oblik odbija posluzitelj svojom porukom,
+  // a predprovjera ne smije pasti prije slanja (T87 salje meta bez requests).
+  const requests = Array.isArray(meta.requests) ? meta.requests : [];
+  if (requests.length > REPAIR_MAX_REQUESTS) return { kind: 'count', count: requests.length };
+  for (const r of requests) {
+    const budget = paramsWithinBudget(r.params ?? {}, r.fixerId);
+    if (!budget.ok) return { kind: 'params', fixerId: r.fixerId, ruleId: r.ruleId, reason: budget.reason };
+  }
+  const bytes = new TextEncoder().encode(JSON.stringify(meta)).byteLength;
+  if (bytes > REPAIR_META_MAX_BYTES) return { kind: 'meta', bytes };
+  return null;
+}
+
+const TYPOGRAPHY_FIXER = 'croatian-typography-fixer';
+
+/** Razumljiva poruka za prekoracenje granice zahtjeva (hrvatski, bez internih naziva). */
+export function requestTooLargeOutcome(problem: RepairRequestBudgetProblem, sent = false): RepairOutcome {
+  // Kad je server odbio, dokument JEST poslan; potroseno nije nista jer je odbijen prije rada.
+  const tail = sent ? 'Ništa nije potrošeno.' : 'Dokument nije poslan i ništa nije potrošeno.';
+  if (problem.kind === 'params') {
+    const what = problem.fixerId === TYPOGRAPHY_FIXER
+      ? 'Odabrano je previše tipografskih zahvata za jedan popravak.'
+      : problem.fixerId === 'link-doi-fixer'
+        ? 'Odabrano je previše zahvata u poveznicama i DOI oznakama za jedan popravak.'
+        : 'Jedna od odabranih stavki traži prevelik zahvat za jedan popravak.';
+    return { kind: 'request_too_large', ruleId: problem.ruleId, message: `${what} Odznači dio tih zahvata (ostatak možeš ispraviti ručno ili u drugom popravku) pa pokušaj ponovno. ${tail}` };
+  }
+  if (problem.kind === 'count') {
+    return { kind: 'request_too_large', ruleId: null, message: `Odabrano je ${problem.count} stavki, a jedan popravak može primiti najviše ${REPAIR_MAX_REQUESTS}. Odznači dio stavki pa pokušaj ponovno. ${tail}` };
+  }
+  return { kind: 'request_too_large', ruleId: null, message: `Odabrani popravci zajedno su preveliki za jedan zahtjev. Odznači dio tipografskih zahvata pa pokušaj ponovno. ${tail}` };
+}
+
 export async function uploadRepair(
   config: RepairClientConfig,
   accessToken: string,
@@ -296,6 +373,9 @@ export async function uploadRepair(
   options?: { signal?: AbortSignal },
 ): Promise<RepairOutcome> {
   if (!config.endpoint) return { kind: 'error', message: 'repairEndpoint nije konfiguriran' };
+  // Granice zahtjeva PRIJE slanja: isti izracun kao na serveru, pa se prevelik recept ne salje uzalud.
+  const budgetProblem = repairRequestBudgetProblem(meta);
+  if (budgetProblem) return requestTooLargeOutcome(budgetProblem);
 
   const form = new FormData();
   const blob = new Blob([fileBytes as Uint8Array<ArrayBuffer>], { type: DOCX_MIME });
@@ -375,7 +455,13 @@ export async function uploadRepair(
     return { kind: 'rate_limited', reason };
   }
   if (res.status === 401) return { kind: 'unauthorized' };
-  if (res.status === 413) return { kind: 'too_large' };
+  if (res.status === 413) {
+    // 413 s razlogom `meta_too_large` govori o RECEPTU, ne o dokumentu: poruka "dokument je prevelik"
+    // bi korisnika poslala smanjivati slike koje nisu problem.
+    const data = (await res.json().catch(() => ({}))) as { reason?: string };
+    if (data?.reason === 'meta_too_large') return requestTooLargeOutcome({ kind: 'meta', bytes: 0 }, true);
+    return { kind: 'too_large' };
+  }
   if (res.status === 415) return { kind: 'invalid_docx' };
   if (res.status === 422) {
     const data = (await res.json().catch(() => ({}))) as { error?: string };
@@ -384,10 +470,17 @@ export async function uploadRepair(
   if (res.status === 400) {
     // WS-6.3: server odbija upload bez privole na TEKUCE uvjete (consent_required). U praksi rijetko
     // (klijent zigose tekuci TERMS_VERSION); dogodi se ako su uvjeti bumpani, a stranica nije osvjezena.
-    const data = (await res.json().catch(() => ({}))) as { error?: string };
-    return data?.error === 'consent_required'
-      ? { kind: 'error', status: 400, message: 'Uvjeti su azurirani. Osvjezi stranicu i ponovno potvrdi privolu prije popravka.' }
-      : { kind: 'error', status: 400, message: 'neispravan zahtjev' };
+    const data = (await res.json().catch(() => ({}))) as { error?: string; reason?: string; fixerId?: string };
+    if (data?.error === 'consent_required') {
+      return { kind: 'error', status: 400, message: 'Uvjeti su azurirani. Osvjezi stranicu i ponovno potvrdi privolu prije popravka.' };
+    }
+    // Granica stavke (docx-budget.paramsWithinBudget) na serveru: ista poruka kao provjera prije slanja.
+    if (data?.reason === 'params-too-large' || data?.reason === 'params-array-too-long') {
+      const fixerId = typeof data.fixerId === 'string' ? data.fixerId : '';
+      const ruleId = meta.requests.find((r) => r.fixerId === fixerId)?.ruleId ?? fixerId;
+      return requestTooLargeOutcome({ kind: 'params', fixerId, ruleId, reason: data.reason }, true);
+    }
+    return { kind: 'error', status: 400, message: 'neispravan zahtjev' };
   }
   if (res.status === 503) {
     // T87: do tada je i kill switch padao na "neocekivani odgovor 503" uz gumb za ponovni pokusaj koji ne
