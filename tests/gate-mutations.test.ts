@@ -231,7 +231,7 @@ import { verifiedOutcomeFrom } from '../src/repair/repair-outcome-verified';
 import { PARAM_AUTHORITY, type resolveParams } from '../src/repair/param-authority';
 import type { citationBibliographySyncFixer } from '../src/repair/citation-bibliography-sync-fixer';
 import type { validateAssistedParams } from '../src/repair/contract/assisted-request-policy';
-import { brTabPotvrdeProblemi, nepopunjenPredlozakProblemi, planZapisaProblemi, predlozakNaPlociProblemi, serverDozvolaProblemi, serverZapisaProblemi, zapisLiteratureProblemi } from './helpers/zapis-literature-guard';
+import { brTabPotvrdeProblemi, jednaAnalizaPopisaProblemi, nepopunjenPredlozakProblemi, planZapisaProblemi, predlozakNaPlociProblemi, serverDozvolaProblemi, serverZapisaProblemi, zapisLiteratureProblemi } from './helpers/zapis-literature-guard';
 import { bindRepairWorkflow } from '../src/ui/repair-workflow-binding';
 import { detectIntegrityFailure } from '../src/repair/apply-fixers';
 import {
@@ -1248,6 +1248,19 @@ const z36Fixer = (od?: string, u?: string, analiza: Record<string, unknown> = ci
   '../analysis/bibliography-structure.ts': bibliographyStructureModul,
   '../citations/author-year.ts': authorYearModul,
 }, od, u).citationBibliographySyncFixer as typeof citationBibliographySyncFixer;
+
+/** Fixer s brojacem poziva `analyzeBibliographyStructure` (pregled drugog providera: popis jednom po sidru). */
+function z36FixerSBrojacem(od?: string, u?: string): { fixer: typeof citationBibliographySyncFixer; calls: () => number } {
+  let count = 0;
+  const analyze = bibliographyStructureModul.analyzeBibliographyStructure;
+  const counted = { ...bibliographyStructureModul, analyzeBibliographyStructure: (...args: Parameters<typeof analyze>) => { count += 1; return analyze(...args); } };
+  const fixer = z36Izvrsi('src/repair/citation-bibliography-sync-fixer.ts', {
+    '../analysis/citation-bibliography-sync.ts': citationSyncModul,
+    '../analysis/bibliography-structure.ts': counted,
+    '../citations/author-year.ts': authorYearModul,
+  }, od, u).citationBibliographySyncFixer as typeof citationBibliographySyncFixer;
+  return { fixer, calls: () => count };
+}
 
 /** Fixer s mutiranim uvjetom izvora predloska (`entryTemplateSource` u analizi sinkronizacije). */
 const z36FixerSAnalizom = (od: string, u = '') => z36Fixer(undefined, undefined, z36Izvrsi('src/analysis/citation-bibliography-sync.ts', {
@@ -8425,9 +8438,38 @@ const MUTATIONS: Mutation[] = [
     id: 'z36/drugi-prolaz-duplicira-zapis',
     imitates: 'drugi prolaz istog recepta ponovno umetne zapis jer sidro (zadnji zapis literature) i dalje '
       + 'odgovara otisku; bez provjere "zapis vec postoji" svaki ponovljeni popravak dodaje jos jedan isti zapis',
-    caught: () => zapisLiteratureProblemi(z36Fixer('if ([...blocks.values()].some((block) => sameEntryText(paragraphText(block), text))) { alreadyApplied += 1; continue; }', ''))
+    caught: () => zapisLiteratureProblemi(z36Fixer('if ([...blocks].some(([index, block]) => (!region || region.has(index)) && sameEntryText(paragraphText(block), text))) { alreadyApplied += 1; continue; }', ''))
       .some((p) => p.startsWith('idempotencija')),
     cleanBefore: z36FixerCist,
+  },
+  {
+    id: 'z36/duplikat-bilo-gdje-u-dokumentu',
+    imitates: '"zapis vec postoji" trazi jednak odlomak u cijelom dokumentu (stanje prije pregleda drugog providera): '
+      + 'isti tekst u tekstu rada ili prilogu vrati already-ok, a citat ostane bez zapisa u popisu',
+    caught: () => zapisLiteratureProblemi(z36Fixer('(!region || region.has(index)) && ', ''))
+      .some((p) => p.startsWith('duplikat:tekst-rada:') || p.startsWith('duplikat:prilog:')),
+    cleanBefore: z36FixerCist,
+  },
+  {
+    id: 'z36/predlozak-u-proizvoljnu-podsekciju',
+    imitates: 'popis s podnaslovima (knjige, internetski, pravni izvori) se ne prepoznaje, pa predlozak po globalnom '
+      + 'abecednom poretku zavrsi u podsekciji koju citat ne odredjuje',
+    caught: () => zapisLiteratureProblemi(z36Fixer('  if (list.subsections) return SKIPPED_SUBSECTIONS;\n', ''))
+      .some((p) => p.startsWith('podsekcije:predlozak:')),
+    cleanBefore: z36FixerCist,
+  },
+  {
+    id: 'z36/popis-analiziran-za-svaki-predlozak',
+    imitates: 'popis do sidra analizira se iznova za svaki predlozak (stanje prije pregleda drugog providera), pa '
+      + 'stotine nedostajucih zapisa u jednom zahtjevu daju stotine punih analiza citata i literature',
+    caught: () => {
+      const { fixer, calls } = z36FixerSBrojacem('if (!lists.has(anchor.paragraphIndex)) lists.set(', 'lists.set(');
+      return jednaAnalizaPopisaProblemi(fixer, calls).some((p) => p.startsWith('analiza:jednom:'));
+    },
+    cleanBefore: () => {
+      const { fixer, calls } = z36FixerSBrojacem();
+      return jednaAnalizaPopisaProblemi(fixer, calls).length === 0;
+    },
   },
   {
     id: 'z36/kolacija-po-kodnim-tockama',
@@ -8506,8 +8548,23 @@ const MUTATIONS: Mutation[] = [
     id: 'z36/uvod-velikim-slovom-kao-prezime',
     imitates: 'uvod u citat napisan velikim slovom ("See Novak", "Usporedi Novak") izgleda kao dvorijecno '
       + 'prezime i ulazi u zapis literature',
-    caught: () => zapisLiteratureProblemi(z36FixerSAnalizom("if (NOT_SURNAME.has(words[0].toLocaleLowerCase('hr'))) return null;"))
+    caught: () => zapisLiteratureProblemi(z36FixerSAnalizom('if (words.length !== 1) return null;'))
       .some((p) => p.startsWith('uvod:See') || p.startsWith('uvod:Usporedi')),
+    cleanBefore: z36FixerCist,
+  },
+  {
+    id: 'z36/ustanova-kao-prezime',
+    imitates: 'izvor predloska prihvaca autora od do tri rijeci (stanje prije pregleda drugog providera), pa '
+      + '"(European Commission, 2022)" daje zapis "European Commission, [ime]." i ustanovu proglasi osobom',
+    caught: () => zapisLiteratureProblemi(z36FixerSAnalizom('if (words.length !== 1) return null;', 'if (words.length > 3) return null;'))
+      .some((p) => p.startsWith('ustanova:European Commission') || p.startsWith('ustanova:Hrvatska Narodna Banka')),
+    cleanBefore: z36FixerCist,
+  },
+  {
+    id: 'z36/kratica-kao-prezime',
+    imitates: 'kratica od samih velikih slova ("UNESCO") prolazi kao prezime, pa predlozak trazi ime ustanove',
+    caught: () => zapisLiteratureProblemi(z36FixerSAnalizom("if (!/\\p{Ll}/u.test(author)) return null;"))
+      .some((p) => p.startsWith('ustanova:kratica')),
     cleanBefore: z36FixerCist,
   },
   {
@@ -8780,8 +8837,16 @@ const MUTATIONS: Mutation[] = [
     id: 'z36/samozatvoreni-rpr-prvog-runa',
     imitates: 'svojstva prvog runa citaju se nepohlepnim regexom bez alternative za samozatvoreni <w:rPr/> (zadnji pregled): '
       + 'regex ih cita do </w:rPr> sljedeceg runa, pa novi zapis kopira tekst sidra i vidljivi tekst se mijenja',
-    caught: () => zapisLiteratureProblemi(z36Fixer('/<w:r\\b[^>]*>\\s*(<w:rPr\\b[^>]*\\/>|<w:rPr\\b(?:[^>]*[^/>])?>[\\s\\S]*?<\\/w:rPr>)?/i', '/<w:r\\b[^>]*>\\s*(<w:rPr\\b[\\s\\S]*?<\\/w:rPr>)?/i'))
+    caught: () => zapisLiteratureProblemi(z36Fixer('/<w:r\\b[^>]*>\\s*(<w:rPr\\b[^>]*\\/>|<w:rPr\\b(?:[^>]*[^/>])?>(?:(?!<\\/?w:r\\b)[\\s\\S])*?<\\/w:rPr\\s*>)?/i', '/<w:r\\b[^>]*>\\s*(<w:rPr\\b[\\s\\S]*?<\\/w:rPr>)?/i'))
       .some((p) => p.startsWith('rpr:predlozak:') || p.startsWith('rpr:korisnikov-zapis:')),
+    cleanBefore: z36FixerCist,
+  },
+  {
+    id: 'z36/rpr-zavrsna-oznaka-s-razmakom',
+    imitates: 'svojstva prvog runa citaju se do tocno </w:rPr> bez granice runa (stanje F47): valjana zavrsna oznaka s razmakom '
+      + '(</w:rPr >) se ne prepozna, regex prijede u sljedeci run i novi zapis kopira tekst sidra',
+    caught: () => zapisLiteratureProblemi(z36Fixer('(?:(?!<\\/?w:r\\b)[\\s\\S])*?<\\/w:rPr\\s*>', '[\\s\\S]*?<\\/w:rPr>'))
+      .some((p) => p.startsWith('rpr-razmak:predlozak:') || p.startsWith('rpr-razmak:korisnikov-zapis:')),
     cleanBefore: z36FixerCist,
   },
   {

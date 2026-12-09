@@ -48,6 +48,9 @@ const SKIPPED_NO_LIST = 'zapis literature nije umetnut: popis literature nije pr
 const SKIPPED_BLOCKED_SOURCE = 'zapis literature nije umetnut ni citat izmijenjen: citat iz kojeg se cita zapis ne moze ostati nepromijenjen, a odlomak s formulom, okvirom ili poljem se ne pise';
 const SKIPPED_IN_FIELD = 'zapis literature nije umetnut: mjesto umetanja je unutar Wordova polja (npr. BIBLIOGRAPHY) ili kontrole sadrzaja';
 
+/** Pregled drugog providera: citat ne kaze u koju podsekciju popisa (knjige, mrezni, pravni izvori) zapis ide. */
+const SKIPPED_SUBSECTIONS = 'zapis literature nije umetnut: popis literature ima podnaslove, a citat ne kaze u koju podsekciju zapis pripada';
+
 /** Samo za predlozak (krug 5): korisnikov doslovni zapis uz okvir umece se kao na masteru. */
 const SKIPPED_IN_FRAME = 'zapis literature nije umetnut: popis literature je u okviru (w:framePr), a novi odlomak bi promijenio okvir';
 
@@ -174,7 +177,8 @@ function replaceParagraphText(block: string, replacement: string): string | null
   return replaceTextRange(block, 0, text.length, replacement);
 }
 
-const SECTION_PROPERTIES = /<w:sectPr\b(?:[^>]*\/>|[\s\S]*?<\/w:sectPr>)/i;
+// F47 (pregled drugog providera): zavrsna oznaka smije imati razmak prije `>` (`</w:sectPr >`, valjan XML).
+const SECTION_PROPERTIES = /<w:sectPr\b(?:[^>]*\/>|[\s\S]*?<\/w:sectPr\s*>)/i;
 /** Revizije (Track Changes) u svojstvima: novi odlomak ne smije nositi tudju reviziju. */
 const PROPERTY_REVISION = /<w:(?:pPrChange|rPrChange|sectPrChange|ins|del|moveFrom|moveTo)\b/i;
 
@@ -185,7 +189,7 @@ const PROPERTY_HISTORY = /<w:pPrChange\b[\s\S]*?<\/w:pPrChange>/gi;
  * Vlastita svojstva odlomka: w:pPr kao prvo dijete w:p, procitana bez komentara, CDATA i PI. Lazni pPr
  * u komentaru i pPr ugnijezdenog odlomka (tekstni okvir) nisu svojstva ovog odlomka.
  */
-const OWN_PARAGRAPH_PROPERTIES = /^<w:p\b[^>]*>\s*(<w:pPr\b[^>]*\/>|<w:pPr\b[^>]*>[\s\S]*?<\/w:pPr>)/i;
+const OWN_PARAGRAPH_PROPERTIES = /^<w:p\b[^>]*>\s*(<w:pPr\b[^>]*\/>|<w:pPr\b[^>]*>[\s\S]*?<\/w:pPr\s*>)/i;
 
 /**
  * Vlastita svojstva odlomka i njihov pomak u bloku, iz bloka bez komentara (ili s komentarima maskiranim
@@ -286,11 +290,13 @@ function paragraphTemplate(block: string, replacement: string, sectPr = ''): str
   // rPr se cita samo kao prvo dijete prvog runa, nikad preko granice runa (zadnji pregled): samozatvoreni
   // `<w:rPr/>` nema svojstava (kao pPr u ownProperties), a puni par ne prihvaca samozatvorenu oznaku, pa ne
   // moze nepohlepno citati do `</w:rPr>` sljedeceg runa i kopirati tekst sidra u novi zapis.
-  const firstRunPr = plain.match(/<w:r\b[^>]*>\s*(<w:rPr\b[^>]*\/>|<w:rPr\b(?:[^>]*[^/>])?>[\s\S]*?<\/w:rPr>)?/i)?.[1] || '';
+  // F47 (pregled drugog providera): zavrsna oznaka s razmakom (`</w:rPr >`) je valjan XML, a svojstva nikad ne
+  // prelaze granicu runa (`<w:r>` ili `</w:r>`), pa ni tada ne citaju tekst sidra iz sljedeceg runa.
+  const firstRunPr = plain.match(/<w:r\b[^>]*>\s*(<w:rPr\b[^>]*\/>|<w:rPr\b(?:[^>]*[^/>])?>(?:(?!<\/?w:r\b)[\s\S])*?<\/w:rPr\s*>)?/i)?.[1] || '';
   const rPr = /\/>$/.test(firstRunPr) ? '' : firstRunPr;
   if (PROPERTY_REVISION.test(pPr) || PROPERTY_REVISION.test(rPr)) return null;
   const own = pPr.replace(SECTION_PROPERTIES, '');
-  const properties = !sectPr ? own : own ? own.replace(/<\/w:pPr>$/i, `${sectPr}</w:pPr>`) : `<w:pPr>${sectPr}</w:pPr>`;
+  const properties = !sectPr ? own : own ? own.replace(/<\/w:pPr\s*>$/i,`${sectPr}</w:pPr>`) : `<w:pPr>${sectPr}</w:pPr>`;
   return `<w:p>${properties}<w:r>${rPr}<w:t xml:space="preserve">${encodeXml(replacement)}</w:t></w:r></w:p>`;
 }
 
@@ -403,41 +409,86 @@ const structureSorted = (entries: ListEntry[], language: 'hr' | 'en') => sortedB
  * nijedna provjera nije bila zelena, popis se ne preslaguje: zapis ide ispred prvog zapisa s vecim
  * kljucem po bodovanoj kolaciji, inace iza sidra.
  */
-function alphabeticalPosition(
-  xml: string,
-  ranges: ParagraphRange[],
-  paragraphs: Array<{ index: number; text: string }>,
-  anchorIndex: number,
-  template: string,
-): ListPosition | null {
+/**
+ * Popis do sidra, kako ga vidi analiza poretka: jezik cija analiza zavrsava zapisom sidra, njegovi zapisi i
+ * zatecene provjere poretka. Pregled drugog providera: racuna se JEDNOM po sidru u istom popravku (plan
+ * salje isto sidro za sve zapise), ne za svaki predlozak; zahtjev smije nositi do 500 zapisa.
+ */
+interface ListUpToAnchor {
+  language: 'hr' | 'en';
+  entries: ListEntry[];
+  scoredBefore: boolean;
+  structureBefore: boolean;
+  /** Popis ima podnaslove (npr. "Knjige", "Internetski izvori", "Pravni izvori") izmedju zapisa. */
+  subsections: boolean;
+}
+
+function listUpToAnchor(paragraphs: Array<{ index: number; text: string }>, anchorIndex: number): ListUpToAnchor | null {
   const upToAnchor = paragraphs.filter((paragraph) => paragraph.index <= anchorIndex);
   for (const language of ['hr', 'en'] as const) {
     const entries = analyzeBibliographyStructure(upToAnchor, language).entries;
     if (!entries.at(-1)?.paragraphIndices.includes(anchorIndex)) continue;
-    const heading = language === 'en' ? 'References' : 'Literatura';
-    const probe = analyzeBibliographyStructure([{ index: 1, text: heading }, { index: 2, text: template }], language).entries[0];
-    const probeKey = probe?.sortKey;
-    if (!probe || !probeKey) return null;
-    const withProbe = (position: number) => [...entries.slice(0, position), probe, ...entries.slice(position)];
-    const scoredBefore = scoredSorted(entries);
-    const structureBefore = structureSorted(entries, language);
-    const positions = entries.map((_entry, position) => position).concat(entries.length);
-    let chosen: number | undefined;
-    if (scoredBefore || structureBefore) {
-      const keepsScored = positions.filter((position) => !scoredBefore || scoredSorted(withProbe(position)));
-      const keepsBoth = keepsScored.filter((position) => !structureBefore || structureSorted(withProbe(position), language));
-      chosen = (keepsBoth.length ? keepsBoth : keepsScored).at(-1);
-    } else {
-      const next = entries.findIndex((entry) => !!entry.sortKey && entry.sortKey.localeCompare(probeKey, SCORED_COLLATION) > 0);
-      chosen = next < 0 ? entries.length : next;
-    }
-    if (chosen === undefined) return null;
-    // Iza zadnjeg zapisa do sidra; zbog reza na sidru to je sam odlomak sidra.
-    const target = chosen < entries.length ? ranges[entries[chosen].paragraphIndices[0] - 1] : ranges[(entries.at(-1)?.paragraphIndices.at(-1) ?? 0) - 1];
-    if (!target || excludedContainer(xml, target)) return null;
-    return { offset: chosen < entries.length ? target.start : target.end, key: probeKey };
+    // Pregled drugog providera: analiza podnaslove popisa preskace, pa bi globalni abecedni poredak predlozak
+    // stavio u proizvoljnu podsekciju, a citat ne kaze kojoj vrsti izvora zapis pripada. Svaki neprazan
+    // odlomak izmedju prvog zapisa i sidra koji nije dio zapisa je takva granica.
+    const covered = new Set(entries.flatMap((entry) => entry.paragraphIndices));
+    const subsections = upToAnchor.some((paragraph) => paragraph.index > entries[0].paragraphIndices[0] && !covered.has(paragraph.index) && paragraph.text.trim() !== '');
+    return { language, entries, scoredBefore: scoredSorted(entries), structureBefore: structureSorted(entries, language), subsections };
   }
   return null;
+}
+
+/**
+ * Pregled drugog providera: gdje jednak odlomak znaci da je zapis vec umetnut. Samo popis literature (od
+ * naslova do zadnjeg zapisa koji analiza prepozna) i mjesta koja ovaj recept sam puni: najvise `adds`
+ * odlomaka iza zadnjeg zapisa i iza svakog sidra, pa drugi prolaz ostaje no-op i kad analiza umetnuti
+ * odlomak ne prepozna kao zapis. Jednak odlomak u tekstu rada ili dalje u prilogu ne gasi umetanje.
+ * Bez prepoznatog naslova popisa vraca null: tada vrijedi cijeli dokument, kao prije.
+ */
+function insertionRegion(paragraphs: Array<{ index: number; text: string }>, anchors: number[], adds: number): Set<number> | null {
+  const region = new Set<number>();
+  let found = false;
+  for (const language of ['hr', 'en'] as const) {
+    const structure = analyzeBibliographyStructure(paragraphs, language);
+    if (structure.startParagraphIndex === null) continue;
+    found = true;
+    const end = Math.max(structure.startParagraphIndex, structure.endParagraphIndex ?? 0) + adds;
+    for (let index = structure.startParagraphIndex; index <= end; index++) region.add(index);
+  }
+  if (!found) return null;
+  for (const anchor of anchors) for (let index = anchor + 1; index <= anchor + adds; index++) region.add(index);
+  return region;
+}
+
+function alphabeticalPosition(
+  xml: string,
+  ranges: ParagraphRange[],
+  list: ListUpToAnchor | null,
+  template: string,
+): ListPosition | string {
+  if (!list) return SKIPPED_NO_LIST;
+  if (list.subsections) return SKIPPED_SUBSECTIONS;
+  const { language, entries, scoredBefore, structureBefore } = list;
+  const heading = language === 'en' ? 'References' : 'Literatura';
+  const probe = analyzeBibliographyStructure([{ index: 1, text: heading }, { index: 2, text: template }], language).entries[0];
+  const probeKey = probe?.sortKey;
+  if (!probe || !probeKey) return SKIPPED_NO_LIST;
+  const withProbe = (position: number) => [...entries.slice(0, position), probe, ...entries.slice(position)];
+  const positions = entries.map((_entry, position) => position).concat(entries.length);
+  let chosen: number | undefined;
+  if (scoredBefore || structureBefore) {
+    const keepsScored = positions.filter((position) => !scoredBefore || scoredSorted(withProbe(position)));
+    const keepsBoth = keepsScored.filter((position) => !structureBefore || structureSorted(withProbe(position), language));
+    chosen = (keepsBoth.length ? keepsBoth : keepsScored).at(-1);
+  } else {
+    const next = entries.findIndex((entry) => !!entry.sortKey && entry.sortKey.localeCompare(probeKey, SCORED_COLLATION) > 0);
+    chosen = next < 0 ? entries.length : next;
+  }
+  if (chosen === undefined) return SKIPPED_NO_LIST;
+  // Iza zadnjeg zapisa do sidra; zbog reza na sidru to je sam odlomak sidra.
+  const target = chosen < entries.length ? ranges[entries[chosen].paragraphIndices[0] - 1] : ranges[(entries.at(-1)?.paragraphIndices.at(-1) ?? 0) - 1];
+  if (!target || excludedContainer(xml, target)) return SKIPPED_NO_LIST;
+  return { offset: chosen < entries.length ? target.start : target.end, key: probeKey };
 }
 
 export function citationBibliographySyncFixer(parts: DocxXmlParts, params: CitationBibliographySyncParams): FixerOutput {
@@ -537,6 +588,10 @@ export function citationBibliographySyncFixer(parts: DocxXmlParts, params: Citat
   // Z36: sidro s prijelomom sekcije, po pomaku iza sidra: umetnuti zapis iza njega preuzima prijelom.
   const anchorSections = new Map<number, { xml: string; start: number; end: number; anchorIndex: number }>();
   const replacedParagraphs = new Set<number>();
+  // Popis do sidra, jednom po sidru (pregled drugog providera: ne za svaki predlozak iznova).
+  const lists = new Map<number, ListUpToAnchor | null>();
+  const adds = params.entries.filter((entry) => entry.action === 'add');
+  const region = adds.length ? insertionRegion(paragraphs, adds.map((entry) => entry.insertionAnchor!.paragraphIndex), adds.length) : null;
   for (const entry of params.entries) {
     if (entry.action === 'add') {
       const literal = entry.replacementText?.trim() ? entry.replacementText : null;
@@ -560,8 +615,9 @@ export function citationBibliographySyncFixer(parts: DocxXmlParts, params: Citat
         insertionText = entryTemplate(source.author, source.year);
       }
       const text = insertionText!;
-      // Idempotencija: zapis koji u dokumentu vec postoji, ili ga ovaj recept vec umece, ne umece se ponovno.
-      if ([...blocks.values()].some((block) => sameEntryText(paragraphText(block), text))) { alreadyApplied += 1; continue; }
+      // Idempotencija: zapis koji u popisu vec postoji, ili ga ovaj recept vec umece, ne umece se ponovno.
+      // Jednak odlomak u tekstu rada ili prilogu nije zapis literature (pregled drugog providera).
+      if ([...blocks].some(([index, block]) => (!region || region.has(index)) && sameEntryText(paragraphText(block), text))) { alreadyApplied += 1; continue; }
       if (plannedTexts.some((planned) => sameEntryText(planned, text))) continue;
       const anchor = entry.insertionAnchor!;
       const range = ranges[anchor.paragraphIndex - 1];
@@ -581,8 +637,9 @@ export function citationBibliographySyncFixer(parts: DocxXmlParts, params: Citat
         // Krug 5: okvir ne odbija korisnikov zapis; on se umece kao na masteru, sa svojstvima sidra.
         literalInsertions.push({ offset, text, source });
       } else {
-        const position = alphabeticalPosition(parts.documentXml, ranges, paragraphs, anchor.paragraphIndex, text);
-        if (!position) { skippedActions.push(SKIPPED_NO_LIST); continue; }
+        if (!lists.has(anchor.paragraphIndex)) lists.set(anchor.paragraphIndex, listUpToAnchor(paragraphs, anchor.paragraphIndex));
+        const position = alphabeticalPosition(parts.documentXml, ranges, lists.get(anchor.paragraphIndex) ?? null, text);
+        if (typeof position === 'string') { skippedActions.push(position); continue; }
         offset = position.offset;
         if (insideFieldOrControl(parts.documentXml, offset)) { skippedActions.push(SKIPPED_IN_FIELD); continue; }
         if (framedAt(parts.documentXml, ranges, offset, source)) { skippedActions.push(SKIPPED_IN_FRAME); continue; }

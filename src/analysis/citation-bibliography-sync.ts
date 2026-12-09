@@ -76,19 +76,12 @@ export function citationAnchorFingerprint(paragraphIndex: number, text: string):
 }
 
 /**
- * Z36: prve rijeci koje uvode citat, a nisu prezime ("See Novak", "Usporedi Novak", "Also Novak").
- * Parser (`citationAuthor`) skida samo "vidi", "usp.", "prema" i "navedeno u"; ostalo ostaje u autoru.
- * Uvode koje parser skine hvata provjera da citat pocinje prezimenom (`entryTemplateSource`).
- */
-const NOT_SURNAME = new Set(['vidi', 'usp', 'usporedi', 'prema', 'navedeno', 'npr', 'primjerice', 'see', 'cf', 'compare', 'also', 'eg', 'ie', 'according']);
-
-/**
  * Z36: prezime i godina za predlozak zapisa literature, ili null kad ih citat ne nosi sigurno.
  *
  * Isti uvjet cita i plan (smije li ponuditi zapis bez upisanog teksta) i fixer (sto umece), pa plan
  * ne nudi predlozak koji bi fixer preskocio. Samo zagradni oblik: u narativnom ("prema Novaku (2022)")
- * prezime moze biti sklonjeno. Autor mora biti jedna do tri rijeci s velikim pocetnim slovom i bez
- * tocke, pa uvodi poput "e.g.", "see", "npr." ili "Usporedi" daju null. Citat mora POCINJATI tim
+ * prezime moze biti sklonjeno. Autor mora biti JEDNA rijec s velikim pocetnim slovom, bez tocke i s barem
+ * jednim malim slovom, pa uvodi poput "e.g.", "see Novak", "npr." ili "Usporedi Novak" daju null. Citat mora POCINJATI tim
  * prezimenom: parser iz "(prema Novaku, 2022)", "(usp. Horvata, 2020)" ili "(navedeno u Kovaču, 2019)"
  * skida uvod i kao autora ostavlja oblik koji je uz uvod u padezu. Nista se ne pogadja ni ne dopunjava.
  */
@@ -101,8 +94,14 @@ export function entryTemplateSource(citation: { author?: unknown; year?: unknown
   // Uvod koji je parser skinuo ostaje u izvornom tekstu citata; bez njega citat pocinje prezimenom.
   if (!author || !String(citation.rawText ?? '').trimStart().startsWith(author)) return null;
   const words = author.split(/\s+/);
-  if (!author || words.length > 3 || !words.every((word) => /^\p{Lu}[\p{L}'’-]+$/u.test(word))) return null;
-  if (NOT_SURNAME.has(words[0].toLocaleLowerCase('hr'))) return null;
+  // Pregled drugog providera: autor od vise rijeci moze biti ustanova ("European Commission", "Hrvatska
+  // Narodna Banka"), pa bi predlozak s "[ime]" ustanovu proglasio osobom. Predlozak dobiva samo jedna rijec
+  // (crtica dopustena: "Kovač-Horvat"); viserjecno prezime ("Van Dijk"), ustanova i uvod ("See Novak") traze
+  // korisnikov upisani zapis.
+  if (words.length !== 1) return null;
+  if (!words.every((word) => /^\p{Lu}[\p{L}'’-]+$/u.test(word))) return null;
+  // Kratica od samih velikih slova (UNESCO, HZZO) je ustanova, ne prezime.
+  if (!/\p{Ll}/u.test(author)) return null;
   return { author, year };
 }
 

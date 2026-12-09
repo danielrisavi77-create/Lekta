@@ -118,6 +118,16 @@ const INTRO_CASES: Array<[string, string]> = [
 ];
 
 /**
+ * Pregled drugog providera: ustanova kao autor zagradnog citata. Parser je vraca kao autora, a predlozak
+ * "Ustanova, [ime]." bi je proglasio osobom; predlozak se ne umece (korisnik upisuje puni zapis).
+ */
+const ORGANIZATION_CASES: Array<[string, string, string]> = [
+  ['ustanova:European Commission', 'European Commission, 2022', 'European Commission'],
+  ['ustanova:Hrvatska Narodna Banka', 'Hrvatska Narodna Banka, 2022', 'Hrvatska Narodna Banka'],
+  ['ustanova:kratica', 'UNESCO, 2022', 'UNESCO'],
+];
+
+/**
  * Gard granica popisa: zapis bez autora, en popis s dijakritikom, naslov iza popisa, uvodi u citat
  * i citat u odlomku s oznakom. Svaki generator najprije dokazuje da proizvodi ciljanu klasu ulaza.
  */
@@ -158,6 +168,19 @@ function granicePopisaProblemi(fixer: SyncFixer, problems: string[]): void {
     const result = fixer(intro.parts, intro.params);
     if (result.applied || paragraphTexts(result.parts.documentXml).some((text) => text.includes('[ime]'))) problems.push(`${tag}: uvod u citat usao je u zapis kao prezime`);
   }
+  for (const [tag, raw, author] of ORGANIZATION_CASES) {
+    const text = `Tekst rada (${raw}).`;
+    // Generator: parser stvarno cita ustanovu kao autora zagradnog citata (ciljana klasa ulaza).
+    const parsed = extractCitationOccurrences([{ index: 1, text }]);
+    if (parsed.length !== 1 || parsed[0].author !== author || parsed[0].form !== 'parenthetical') problems.push(`${tag}: ulaz nije zagradni citat s ustanovom kao autorom (${JSON.stringify(parsed.map((c) => c.author))})`);
+    const organization = syncCase(text, raw, BASE);
+    const result = fixer(organization.parts, organization.params);
+    if (result.applied || paragraphTexts(result.parts.documentXml).some((value) => value.includes('[ime]'))) problems.push(`${tag}: ustanova je usla u predlozak kao prezime`);
+  }
+  // Pozitivna kontrola: prezime s crticom je jedna rijec i dobiva predlozak.
+  const hyphen = syncCase('Tekst rada (Kovač-Horvat, 2022).', 'Kovač-Horvat, 2022', BASE);
+  const viaHyphen = fixer(hyphen.parts, hyphen.params);
+  if (!viaHyphen.applied || !paragraphTexts(viaHyphen.parts.documentXml).includes(template('Kovač-Horvat', '2022'))) problems.push(`ustanova:prezime-s-crticom: predlozak nije umetnut (${viaHyphen.reason})`);
 
   // Citat u odlomku s Wordovom oznakom (_GoBack): odlomak se samo cita, pa i predlozak i korisnikov
   // zapis moraju proci, a odlomak citata ostaje bajt-isti.
@@ -383,36 +406,45 @@ function masterLiteralInsertion(xml: string, anchorText: string, anchorPPr: stri
  * `<w:rPr/>` cita ih do `</w:rPr>` drugog runa, pa novi odlomak kopira tekst sidra. Predlozak i korisnikov
  * zapis: tocno jedan novi odlomak, cijim je tekstom (parser analize) samo novi zapis, ostali tekst isti,
  * drugi prolaz no-op.
+ *
+ * F47 (pregled drugog providera): ista klasa kvara uz zavrsnu oznaku s razmakom (`</w:rPr >`, valjan XML).
+ * Regex koji trazi tocno `</w:rPr>` tada prelazi u sljedeci run; slucaj `rpr-razmak` to obara.
  */
 function samozatvoreniRprProblemi(fixer: SyncFixer, problems: string[]): void {
   const texts = [['Cvitan', '2015'], ['Horvat', '2020'], ['Zubak', '2019']].map(([surname, year]) => entryText(surname, year));
   const cut = texts[2].indexOf('(');
-  const anchorXml = `<w:p><w:r><w:rPr/><w:t xml:space="preserve">${texts[2].slice(0, cut)}</w:t></w:r><w:r><w:rPr><w:i/></w:rPr><w:t>${texts[2].slice(cut)}</w:t></w:r></w:p>`;
-  const built = syncCase('Tekst rada (Novak, 2022).', 'Novak, 2022', [], { rawEntries: texts, entryXml: (text, index) => (index === 2 ? anchorXml : `<w:p>${LIST_PPR}${run(text)}</w:p>`) });
-  const seenAll = (xml: string) => bodyParagraphs(parseXml(xml.replace('<w:document>', `<w:document ${WORD_NS}>`), 'test')).map((p) => parserParagraphText(p).trim());
-  const seen = seenAll(built.parts.documentXml);
-  // Generator: sidro je zadnji zapis s `<w:rPr/>` kao prvim djetetom prvog runa, analiza vidi njegov cijeli
-  // tekst, a stari regex nad njim stvarno hvata tekst sidra (ciljana klasa ulaza).
-  const oldRPr = anchorXml.match(/<w:r\b[^>]*>\s*(<w:rPr\b[\s\S]*?<\/w:rPr>)?/i)?.[1] ?? '';
-  if (!built.parts.documentXml.includes(`${anchorXml}<w:sectPr/>`) || seen.at(-1) !== texts[2] || !oldRPr.includes(texts[2].slice(0, cut))) problems.push(`rpr:ulaz: sidro nema samozatvoreni rPr koji stari regex cita preko granice runa (${JSON.stringify(seen)})`);
-  const literalText = 'Novak, N. (2022). Pravi naslov. Zagreb: Izdavač.';
-  const variants = [
-    ['rpr:predlozak', built.params, template('Novak', '2022')],
-    ['rpr:korisnikov-zapis', { ...built.params, entries: [{ ...built.params.entries[0], citationId: undefined, replacementText: literalText }] }, literalText],
+  const anchors = [
+    ['rpr', '<w:rPr/>'],
+    ['rpr-razmak', '<w:rPr><w:b/></w:rPr >'],
   ] as const;
-  for (const [tag, params, expected] of variants) {
-    const first = fixer(built.parts, params);
-    let after: string[] = [];
-    try {
-      after = seenAll(first.parts.documentXml);
-    } catch {
-      problems.push(`${tag}: rezultat nije dobro oblikovan XML`);
+  for (const [prefix, firstRunPr] of anchors) {
+    const anchorXml = `<w:p><w:r>${firstRunPr}<w:t xml:space="preserve">${texts[2].slice(0, cut)}</w:t></w:r><w:r><w:rPr><w:i/></w:rPr><w:t>${texts[2].slice(cut)}</w:t></w:r></w:p>`;
+    const built = syncCase('Tekst rada (Novak, 2022).', 'Novak, 2022', [], { rawEntries: texts, entryXml: (text, index) => (index === 2 ? anchorXml : `<w:p>${LIST_PPR}${run(text)}</w:p>`) });
+    const seenAll = (xml: string) => bodyParagraphs(parseXml(xml.replace('<w:document>', `<w:document ${WORD_NS}>`), 'test')).map((p) => parserParagraphText(p).trim());
+    const seen = seenAll(built.parts.documentXml);
+    // Generator: sidro je zadnji zapis, analiza vidi njegov cijeli tekst, a regex koji svojstva cita do
+    // prvog `</w:rPr>` nad njim stvarno hvata tekst sidra (ciljana klasa ulaza).
+    const oldRPr = anchorXml.match(/<w:r\b[^>]*>\s*(<w:rPr\b[\s\S]*?<\/w:rPr>)?/i)?.[1] ?? '';
+    if (!built.parts.documentXml.includes(`${anchorXml}<w:sectPr/>`) || seen.at(-1) !== texts[2] || !oldRPr.includes(texts[2].slice(0, cut))) problems.push(`${prefix}:ulaz: sidro nema svojstva runa koja stari regex cita preko granice runa (${JSON.stringify(seen)})`);
+    const literalText = 'Novak, N. (2022). Pravi naslov. Zagreb: Izdavač.';
+    const variants = [
+      [`${prefix}:predlozak`, built.params, template('Novak', '2022')],
+      [`${prefix}:korisnikov-zapis`, { ...built.params, entries: [{ ...built.params.entries[0], citationId: undefined, replacementText: literalText }] }, literalText],
+    ] as const;
+    for (const [tag, params, expected] of variants) {
+      const first = fixer(built.parts, params);
+      let after: string[] = [];
+      try {
+        after = seenAll(first.parts.documentXml);
+      } catch {
+        problems.push(`${tag}: rezultat nije dobro oblikovan XML`);
+      }
+      const at = after.indexOf(expected);
+      if (!first.applied || after.length !== seen.length + 1 || at < 0) problems.push(`${tag}: nije umetnut tocno jedan odlomak s novim zapisom (${first.reason}, ${JSON.stringify(after)})`);
+      else if (JSON.stringify(after.filter((_text, index) => index !== at)) !== JSON.stringify(seen)) problems.push(`${tag}: promijenjen postojeci tekst`);
+      const second = fixer(first.parts, params);
+      if (second.applied || second.parts.documentXml !== first.parts.documentXml) problems.push(`${tag}: drugi prolaz nije no-op (${second.reason})`);
     }
-    const at = after.indexOf(expected);
-    if (!first.applied || after.length !== seen.length + 1 || at < 0) problems.push(`${tag}: nije umetnut tocno jedan odlomak s novim zapisom (${first.reason}, ${JSON.stringify(after)})`);
-    else if (JSON.stringify(after.filter((_text, index) => index !== at)) !== JSON.stringify(seen)) problems.push(`${tag}: promijenjen postojeci tekst`);
-    const second = fixer(first.parts, params);
-    if (second.applied || second.parts.documentXml !== first.parts.documentXml) problems.push(`${tag}: drugi prolaz nije no-op (${second.reason})`);
   }
 }
 
@@ -647,6 +679,92 @@ export function zapisLiteratureProblemi(fixer: SyncFixer): string[] {
   if (narrativeResult.applied || paragraphTexts(narrativeResult.parts.documentXml).some((text) => text.includes('[ime]'))) problems.push('padez: narativni citat dao je zapis');
 
   granicePopisaProblemi(fixer, problems);
+  duplikatIPodsekcijeProblemi(fixer, problems);
+  return problems;
+}
+
+/**
+ * Pregled drugog providera (PR #373):
+ * (1) Jednak odlomak u tekstu rada ili dalje u prilogu nije zapis literature: predlozak se ipak umece u
+ *     popis, a drugi prolaz je no-op. Bez toga fixer vraca 'already-ok', a citat ostaje bez zapisa.
+ * (2) Popis s podnaslovima ("Internetski izvori"): citat ne kaze u koju podsekciju zapis ide, pa se predlozak
+ *     ne umece (razlog u skippedActions, dokument bajt-isti); korisnikov doslovni zapis ide iza sidra kao prije.
+ * Generator za svaki ulaz dokazuje ciljanu klasu (gdje je jednak odlomak, da analiza preskace podnaslov).
+ */
+function duplikatIPodsekcijeProblemi(fixer: SyncFixer, problems: string[]): void {
+  const expected = template('Novak', '2022');
+  const raw = 'Novak, 2022';
+  const citationText = `Tekst rada (${raw}).`;
+  const listSlice = (texts: string[]) => texts.slice(texts.indexOf('Literatura') + 1, texts.indexOf('Literatura') + 2 + BASE.length);
+  const checkInserted = (tag: string, parts: { documentXml: string; stylesXml: string }, params: Parameters<SyncFixer>[1], outside: number) => {
+    const before = paragraphTexts(parts.documentXml);
+    if (before.filter((text) => text === expected).length !== outside || listSlice(before).includes(expected)) problems.push(`${tag}: ulaz nema jednak odlomak samo izvan popisa (${JSON.stringify(before)})`);
+    const first = fixer(parts, params);
+    const after = paragraphTexts(first.parts.documentXml);
+    const list = listSlice(after);
+    const at = list.indexOf(expected);
+    if (!first.applied || at < 0 || !list[at - 1]?.startsWith('Horvat,') || !list[at + 1]?.startsWith('Sušić,')) problems.push(`${tag}: predlozak nije umetnut u popis (${first.reason}, ${JSON.stringify(list)})`);
+    else if (JSON.stringify(after.filter((_text, index) => index !== after.indexOf('Literatura') + 1 + at)) !== JSON.stringify(before)) problems.push(`${tag}: promijenjen postojeci tekst`);
+    const second = fixer(first.parts, params);
+    if (second.applied || second.parts.documentXml !== first.parts.documentXml) problems.push(`${tag}: drugi prolaz nije no-op (${second.reason})`);
+  };
+
+  // Tekst rada: jednak odlomak ispred naslova popisa (sidro se pomice za jedan odlomak).
+  const base = syncCase(citationText, raw, BASE);
+  const shifted = base.parts.documentXml.replace(/(<w:body>[\s\S]*?<\/w:p>)/, `$1${paragraph(expected)}`);
+  const anchorIndex = base.params.entries[0].insertionAnchor!.paragraphIndex + 1;
+  const shiftedParams = { ...base.params, entries: [{ ...base.params.entries[0], insertionAnchor: { paragraphIndex: anchorIndex, anchorFingerprint: bibliographyAnchorFingerprint([anchorIndex], entryText(...BASE.at(-1)!)) } }] };
+  checkInserted('duplikat:tekst-rada', { ...base.parts, documentXml: shifted }, shiftedParams, 1);
+
+  // Prilog: jednak odlomak iza naslova "Prilozi" i jednog odlomka priloga.
+  const appendix = syncCase(citationText, raw, BASE, { after: ['Prilozi', 'Uvodni tekst priloga s opisom upitnika.', expected] });
+  checkInserted('duplikat:prilog', appendix.parts, appendix.params, 1);
+
+  // Podnaslovi u popisu: analiza preskace "Internetski izvori", pa globalni poredak ne zna podsekciju.
+  const sectioned = [entryText('Cvitan', '2015'), entryText('Horvat', '2020'), 'Internetski izvori', entryText('Sušić', '2018'), entryText('Zubak', '2019')];
+  const sub = syncCase(citationText, raw, [], { rawEntries: sectioned });
+  const seen = paragraphTexts(sub.parts.documentXml);
+  const structure = analyzeBibliographyStructure(seen.map((text, i) => ({ index: i + 1, text })), 'hr');
+  if (structure.entries.length !== 4 || structure.entries.some((entry) => entry.rawText === 'Internetski izvori')) problems.push(`podsekcije:ulaz: analiza ne preskace podnaslov (${JSON.stringify(structure.entries.map((entry) => entry.rawText))})`);
+  const viaTemplate = fixer(sub.parts, sub.params);
+  if (viaTemplate.applied || viaTemplate.parts.documentXml !== sub.parts.documentXml || paragraphTexts(viaTemplate.parts.documentXml).includes(expected)) problems.push(`podsekcije:predlozak: predlozak je umetnut u popis s podnaslovima (${viaTemplate.reason})`);
+  if (!viaTemplate.skippedActions?.some((note) => note.includes('podnaslove'))) problems.push(`podsekcije:predlozak: preskok nema razlog (${JSON.stringify(viaTemplate.skippedActions)})`);
+  const literalText = 'Novak, N. (2022). Pravi naslov. Zagreb: Izdavač.';
+  const literalParams = { ...sub.params, entries: [{ ...sub.params.entries[0], citationId: undefined, replacementText: literalText }] };
+  const viaLiteral = fixer(sub.parts, literalParams);
+  const literalAfter = paragraphTexts(viaLiteral.parts.documentXml);
+  if (!viaLiteral.applied || literalAfter.at(-1) !== literalText || literalAfter.at(-2) !== sectioned.at(-1)) problems.push(`podsekcije:korisnikov-zapis: doslovni zapis nije iza sidra (${viaLiteral.reason}, ${JSON.stringify(literalAfter.slice(-2))})`);
+}
+
+/**
+ * Pregled drugog providera (PR #373): popis do sidra analizira se jednom po sidru u istom popravku, ne za
+ * svaki predlozak (zahtjev smije nositi do 500 zapisa, a analiza ponovno cita sve citate ispred popisa).
+ * `calls` broji pozive `analyzeBibliographyStructure` u fixeru; dopusteno je po jedan za svaki predlozak
+ * (dvoodlomacna proba kljuca) i najvise cetiri za cijeli popravak (popis do sidra i mjesta umetanja, hr i en).
+ */
+export function jednaAnalizaPopisaProblemi(fixer: SyncFixer, calls: () => number): string[] {
+  const problems: string[] = [];
+  const surnames = Array.from({ length: 30 }, (_value, index) => `Ka${String.fromCharCode(97 + Math.floor(index / 26))}${String.fromCharCode(97 + (index % 26))}`);
+  const citationText = `Tekst rada ${surnames.map((surname) => `(${surname}, 2001)`).join(' i ')}.`;
+  const occurrences = extractCitationOccurrences([{ index: 1, text: citationText }]);
+  // Generator: svaki citat je zagradni citat s jednorijecnim prezimenom (svaki dobiva predlozak).
+  if (occurrences.length !== surnames.length || occurrences.some((occurrence, index) => occurrence.author !== surnames[index])) problems.push(`analiza:ulaz: parser ne vidi ${surnames.length} citata (${occurrences.length})`);
+  const base = syncCase(citationText, `${surnames[0]}, 2001`, BASE);
+  const anchor = base.params.entries[0].insertionAnchor!;
+  const params: Parameters<SyncFixer>[1] = {
+    version: 1,
+    citations: occurrences.map((occurrence, index) => ({ id: `c${index}`, paragraphIndex: 1, start: occurrence.start, end: occurrence.end, anchorFingerprint: citationAnchorFingerprint(1, citationText), replacementText: occurrence.rawText, reason: 'citat uz dodani zapis literature' })),
+    entries: occurrences.map((_occurrence, index) => ({ id: `e${index}`, paragraphIndices: [], anchorFingerprint: '', action: 'add' as const, citationId: `c${index}`, insertionAnchor: anchor })),
+    mappings: occurrences.map((_occurrence, index) => ({ citationId: `c${index}`, bibliographyEntryId: `e${index}`, confirmed: true as const })),
+  };
+  const before = calls();
+  const first = fixer(base.parts, params);
+  const used = calls() - before;
+  const inserted = paragraphTexts(first.parts.documentXml).filter((text) => text.includes('[ime]')).length;
+  if (!first.applied || inserted !== surnames.length) problems.push(`analiza:predlosci: umetnuto ${inserted} od ${surnames.length} predlozaka (${first.reason})`);
+  if (used > surnames.length + 4) problems.push(`analiza:jednom: ${used} analiza popisa za ${surnames.length} predlozaka (dopusteno ${surnames.length + 4})`);
+  const second = fixer(first.parts, params);
+  if (second.applied || second.parts.documentXml !== first.parts.documentXml) problems.push(`analiza:idempotencija: drugi prolaz nije no-op (${second.reason})`);
   return problems;
 }
 
