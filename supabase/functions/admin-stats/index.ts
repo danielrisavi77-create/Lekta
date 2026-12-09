@@ -15,7 +15,7 @@
 // KOJU rpc pozvati - sve su security definer, grant samo service_role (0031/0038), pa nijedan
 // redak ne napusta bazu i odgovor je uvijek {generatedAt, current, previous, retention}.
 
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.110.2';
+import { createClient } from 'npm:@supabase/supabase-js@2.110.2';
 import { corsHeadersFor } from '../_shared/cors.ts';
 import { buildAdminRpcCall } from '../../../src/admin/admin-dispatch.ts';
 import { readPaymentInboxAlarm } from '../../../src/admin/payment-inbox-alarm.ts';

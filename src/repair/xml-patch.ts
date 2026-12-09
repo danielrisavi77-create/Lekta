@@ -1187,7 +1187,9 @@ function patchHeadingParagraph(
   const pPr = withContainer(
     paragraphXml,
     'w:pPr',
-    CT_PPR_ORDER,
+    // Red djece ODLOMKA (CT_P), ne svojstava: w:pPr je prvo dijete. S CT_PPR_ORDER novi w:pPr
+    // zavrsavao je iza runova (audit 2026-12-09, manual-toc.docx).
+    ['w:pPr'],
     ['w:rPr'],
     (inner) => upsertChild(inner, 'w:pStyle', { 'w:val': pStyle }, CT_PPR_ORDER, ['w:rPr']),
   );

@@ -25,7 +25,7 @@ export type ProfileWorkType =
 
 /** Profilska -> naplatna vrsta (sinkronizirano s REPORT_WORK_TYPE u report-client.ts i generatoru). */
 const PROFILE_TO_REPORT: Record<ProfileWorkType, ReportWorkType> = {
-  seminar: 'seminarski', final: 'zavrsni', graduate: 'diplomski', specialist: 'diplomski',
+  seminar: 'seminarski', final: 'zavrsni', graduate: 'diplomski', specialist: 'specijalisticki',
   doctoral: 'doktorski', article: 'zavrsni', project: 'zavrsni',
 };
 export function profileToReportWorkType(wt: string): ReportWorkType {
@@ -39,9 +39,20 @@ export interface WorkTypeScope { karticaChars: number; tiers: Record<string, Sco
 
 const SCOPE = scopeJson as unknown as WorkTypeScope;
 
-/** Rang po cijeni/razini (seminarski < zavrsni < diplomski < doktorski). */
-export const TIER_RANK: Record<ReportWorkType, number> = { seminarski: 0, zavrsni: 1, diplomski: 2, doktorski: 3 };
-const TIERS: ReportWorkType[] = ['seminarski', 'zavrsni', 'diplomski', 'doktorski'];
+/** Rang po cijeni/razini (seminarski < zavrsni < diplomski < specijalisticki < doktorski). */
+export const TIER_RANK: Record<ReportWorkType, number> = { seminarski: 0, zavrsni: 1, diplomski: 2, specijalisticki: 3, doktorski: 4 };
+
+/**
+ * Vrste rada koje se smiju procjenjivati IZ OPSEGA TEKSTA. Specijalisticki je izostavljen namjerno:
+ * data/work-type-scope.json za njega nema nijedno fakultetsko sidro (opseg je u praksi isti kao kod
+ * diplomskog), pa bi svaki raspon bio izmisljen. Specijalisticki se prepoznaje SAMO naslovnicom
+ * (`specialist`), a odabran specijalisticki se volumenom ne blokira (fail-open).
+ */
+type VolumeTier = Exclude<ReportWorkType, 'specijalisticki'>;
+const TIERS: VolumeTier[] = ['seminarski', 'zavrsni', 'diplomski', 'doktorski'];
+function isVolumeTier(wt: ReportWorkType): wt is VolumeTier {
+  return (TIERS as readonly string[]).includes(wt);
+}
 
 /** Prosjecno znakova po rijeci (hrv., s razmakom) za pretvorbu char-pragova u rijeci. Konzervativno. */
 const CHARS_PER_WORD = 6.5;
@@ -54,7 +65,7 @@ const WARN_FACTOR = 1.25;
  * Genericki "zdravorazumski" raspon rijeci po vrsti (advisory fallback za vrste bez fakultetskog
  * sidra ili kao velikodusna gornja/donja ograda). NIJE bodovano pravilo.
  */
-const FALLBACK_WORDS: Record<ReportWorkType, [number, number]> = {
+const FALLBACK_WORDS: Record<VolumeTier, [number, number]> = {
   seminarski: [1500, 9000], zavrsni: [3000, 18000], diplomski: [6000, 30000], doktorski: [25000, 150000],
 };
 
@@ -63,7 +74,7 @@ function charsToWords(chars: number | null | undefined): number | null {
 }
 
 /** Velikodusan gornji strop rijeci za vrstu: max(izvedeno-rijeci, izvedeno-znakovi/cpw, fallback). */
-function upperWords(tier: ReportWorkType): number {
+function upperWords(tier: VolumeTier): number {
   const t = SCOPE.tiers[tier];
   const cands = [t?.words?.max ?? null, charsToWords(t?.chars?.max), FALLBACK_WORDS[tier][1]]
     .filter((x): x is number => typeof x === 'number');
@@ -71,7 +82,7 @@ function upperWords(tier: ReportWorkType): number {
 }
 
 /** Reprezentativan donji prag rijeci za vrstu: min(izvedeno-rijeci, izvedeno-znakovi/cpw, fallback). */
-function lowerWords(tier: ReportWorkType): number {
+function lowerWords(tier: VolumeTier): number {
   const t = SCOPE.tiers[tier];
   const cands = [t?.words?.min ?? null, charsToWords(t?.chars?.min), FALLBACK_WORDS[tier][0]]
     .filter((x): x is number => typeof x === 'number');
@@ -107,7 +118,7 @@ export function estimateWorkType(signals: WorkTypeSignals): WorkTypeEstimate {
     return { workType: 'zavrsni', confidence: 'low', reasons: ['nema pouzdanog broja rijeci'] };
   }
   // Najvisa vrsta ciji je donji prag dosegnut.
-  let pick: ReportWorkType = 'seminarski';
+  let pick: VolumeTier = 'seminarski';
   for (const t of TIERS) if (words >= lowerWords(t)) pick = t;
   reasons.push(`opseg ~${Math.round(words)} rijeci`);
   const anchored = !!SCOPE.tiers[pick]?.anchored;
@@ -133,7 +144,8 @@ export function workTypeMismatchLevel(selected: string, signals: WorkTypeSignals
     if (TIER_RANK[mk] > selRank) return 'block';
   }
   const words = signals.words;
-  if (typeof words === 'number' && isFinite(words) && words > 0) {
+  // Specijalisticki nema izvedeni raspon opsega (v. TIERS), pa ga volumen nikad ne blokira.
+  if (isVolumeTier(selected) && typeof words === 'number' && isFinite(words) && words > 0) {
     const up = upperWords(selected);
     const higher = TIER_RANK[estimateWorkType({ words }).workType] > selRank;
     if (higher && words > up * OVERSIZE_FACTOR) return 'block';
