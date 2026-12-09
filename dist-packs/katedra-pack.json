@@ -7574,6 +7574,9 @@
    "workTypes": [
     "graduate"
    ],
+   "citation": "chicago-notes",
+   "font": "Calibri",
+   "size": 12,
    "sources": [
     {
      "t": "Diplomski sveučilišni studij Protestantska teologija",
@@ -7589,6 +7592,9 @@
    "workTypes": [
     "final"
    ],
+   "citation": "chicago-notes",
+   "font": "Calibri",
+   "size": 12,
    "sources": [
     {
      "t": "Prijediplomski sveučilišni studij Protestantska teologija",

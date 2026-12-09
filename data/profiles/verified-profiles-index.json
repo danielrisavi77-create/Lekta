@@ -8741,7 +8741,10 @@
     "workTypes": [
       "graduate"
     ],
-    "status": "partial"
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "chicago-notes"
+    }
   },
   {
     "id": "mvi-prijediplomski",
@@ -8752,7 +8755,10 @@
     "workTypes": [
       "final"
     ],
-    "status": "partial"
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "chicago-notes"
+    }
   },
   {
     "id": "vef-specijalisticki",
