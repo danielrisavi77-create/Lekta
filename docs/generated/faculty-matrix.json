@@ -56,15 +56,15 @@
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
         "syntheticClosedLoopPassCount": 1,
-        "syntheticClosedLoopNotRunCount": 0
+        "syntheticClosedLoopNotRunCount": 1
       },
       "cellSummary": {
         "cellCount": 248,
-        "coveredCount": 68,
-        "uncoveredCount": 180,
-        "resolvedCount": 12,
+        "coveredCount": 69,
+        "uncoveredCount": 179,
+        "resolvedCount": 13,
         "byReason": {
-          "profil-ne-propisuje-os": 148,
+          "profil-ne-propisuje-os": 147,
           "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
@@ -174,16 +174,23 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "no-rules"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "font-size",
+            "justify",
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 8,
-            "uncoveredCount": 23,
-            "resolvedCount": 1,
+            "coveredCount": 9,
+            "uncoveredCount": 22,
+            "resolvedCount": 2,
             "byReason": {
-              "profil-ne-propisuje-os": 19,
+              "profil-ne-propisuje-os": 18,
               "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
@@ -456,8 +463,8 @@
         "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
-        "syntheticClosedLoopPassCount": 3,
-        "syntheticClosedLoopNotRunCount": 0
+        "syntheticClosedLoopPassCount": 1,
+        "syntheticClosedLoopNotRunCount": 2
       },
       "cellSummary": {
         "cellCount": 93,
@@ -467,8 +474,8 @@
         "byReason": {
           "profil-ne-propisuje-os": 42,
           "univerzalna-higijena-bez-dokaza": 0,
-          "closed-loop-nije-rijesio": 0,
-          "nema-dokaza": 3,
+          "closed-loop-nije-rijesio": 2,
+          "nema-dokaza": 1,
           "ceka-ljudski-odabir": 6,
           "trazi-ulaz-izvan-dokumenta": 6
         }
@@ -507,9 +514,11 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "pass"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "justify"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 12,
@@ -518,8 +527,8 @@
             "byReason": {
               "profil-ne-propisuje-os": 14,
               "univerzalna-higijena-bez-dokaza": 0,
-              "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 1,
+              "closed-loop-nije-rijesio": 1,
+              "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -559,9 +568,11 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "pass"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "justify"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 12,
@@ -570,8 +581,8 @@
             "byReason": {
               "profil-ne-propisuje-os": 14,
               "univerzalna-higijena-bez-dokaza": 0,
-              "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 1,
+              "closed-loop-nije-rijesio": 1,
+              "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -788,19 +799,19 @@
         "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
-        "syntheticClosedLoopPassCount": 4,
-        "syntheticClosedLoopNotRunCount": 1
+        "syntheticClosedLoopPassCount": 5,
+        "syntheticClosedLoopNotRunCount": 0
       },
       "cellSummary": {
         "cellCount": 155,
-        "coveredCount": 48,
-        "uncoveredCount": 107,
-        "resolvedCount": 20,
+        "coveredCount": 61,
+        "uncoveredCount": 94,
+        "resolvedCount": 26,
         "byReason": {
-          "profil-ne-propisuje-os": 69,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 70,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
-          "nema-dokaza": 9,
+          "nema-dokaza": 4,
           "ceka-ljudski-odabir": 10,
           "trazi-ulaz-izvan-dokumenta": 10
         }
@@ -1077,19 +1088,19 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "not-run"
+            "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 13,
+            "uncoveredCount": 18,
+            "resolvedCount": 6,
             "byReason": {
-              "profil-ne-propisuje-os": 13,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 14,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 5,
+              "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -1163,12 +1174,12 @@
       },
       "cellSummary": {
         "cellCount": 279,
-        "coveredCount": 73,
-        "uncoveredCount": 206,
-        "resolvedCount": 17,
+        "coveredCount": 81,
+        "uncoveredCount": 198,
+        "resolvedCount": 18,
         "byReason": {
-          "profil-ne-propisuje-os": 160,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 161,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 1,
           "ceka-ljudski-odabir": 18,
@@ -1556,15 +1567,21 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "justify",
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -1792,19 +1809,19 @@
         "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
-        "syntheticClosedLoopPassCount": 1,
-        "syntheticClosedLoopNotRunCount": 1
+        "syntheticClosedLoopPassCount": 2,
+        "syntheticClosedLoopNotRunCount": 0
       },
       "cellSummary": {
         "cellCount": 62,
-        "coveredCount": 10,
-        "uncoveredCount": 52,
-        "resolvedCount": 3,
+        "coveredCount": 23,
+        "uncoveredCount": 39,
+        "resolvedCount": 9,
         "byReason": {
           "profil-ne-propisuje-os": 31,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
-          "nema-dokaza": 4,
+          "nema-dokaza": 0,
           "ceka-ljudski-odabir": 4,
           "trazi-ulaz-izvan-dokumenta": 4
         }
@@ -1892,19 +1909,19 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "not-run"
+            "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 13,
+            "uncoveredCount": 18,
+            "resolvedCount": 6,
             "byReason": {
               "profil-ne-propisuje-os": 14,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 4,
+              "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -2798,12 +2815,12 @@
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 20,
-        "uncoveredCount": 73,
-        "resolvedCount": 6,
+        "coveredCount": 28,
+        "uncoveredCount": 65,
+        "resolvedCount": 7,
         "byReason": {
-          "profil-ne-propisuje-os": 49,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 50,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 3,
           "ceka-ljudski-odabir": 6,
@@ -2935,15 +2952,19 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 16,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 3,
               "ceka-ljudski-odabir": 2,
@@ -3148,12 +3169,12 @@
       },
       "cellSummary": {
         "cellCount": 31,
-        "coveredCount": 0,
-        "uncoveredCount": 31,
-        "resolvedCount": 0,
+        "coveredCount": 8,
+        "uncoveredCount": 23,
+        "resolvedCount": 1,
         "byReason": {
-          "profil-ne-propisuje-os": 18,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 19,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 2,
@@ -3184,15 +3205,17 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -3232,16 +3255,16 @@
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
         "syntheticClosedLoopPassCount": 0,
-        "syntheticClosedLoopNotRunCount": 2
+        "syntheticClosedLoopNotRunCount": 0
       },
       "cellSummary": {
         "cellCount": 62,
-        "coveredCount": 0,
-        "uncoveredCount": 62,
-        "resolvedCount": 0,
+        "coveredCount": 16,
+        "uncoveredCount": 46,
+        "resolvedCount": 2,
         "byReason": {
-          "profil-ne-propisuje-os": 36,
-          "univerzalna-higijena-bez-dokaza": 18,
+          "profil-ne-propisuje-os": 38,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 4,
@@ -3270,17 +3293,17 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "not-run"
+            "syntheticClosedLoop": "no-rules"
           },
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -3310,17 +3333,17 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "not-run"
+            "syntheticClosedLoop": "no-rules"
           },
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -3654,12 +3677,12 @@
       },
       "cellSummary": {
         "cellCount": 186,
-        "coveredCount": 60,
-        "uncoveredCount": 126,
-        "resolvedCount": 25,
+        "coveredCount": 68,
+        "uncoveredCount": 118,
+        "resolvedCount": 26,
         "byReason": {
-          "profil-ne-propisuje-os": 93,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 94,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 12,
@@ -3958,15 +3981,20 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -4033,12 +4061,12 @@
       },
       "cellSummary": {
         "cellCount": 124,
-        "coveredCount": 34,
-        "uncoveredCount": 90,
-        "resolvedCount": 13,
+        "coveredCount": 42,
+        "uncoveredCount": 82,
+        "resolvedCount": 14,
         "byReason": {
-          "profil-ne-propisuje-os": 62,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 63,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 3,
           "ceka-ljudski-odabir": 8,
@@ -4238,15 +4266,19 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 16,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 3,
               "ceka-ljudski-odabir": 2,
@@ -4317,12 +4349,12 @@
       },
       "cellSummary": {
         "cellCount": 155,
-        "coveredCount": 36,
-        "uncoveredCount": 119,
-        "resolvedCount": 15,
+        "coveredCount": 52,
+        "uncoveredCount": 103,
+        "resolvedCount": 17,
         "byReason": {
-          "profil-ne-propisuje-os": 81,
-          "univerzalna-higijena-bez-dokaza": 18,
+          "profil-ne-propisuje-os": 83,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 10,
@@ -4515,15 +4547,20 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "justify",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -4555,15 +4592,22 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "font-size",
+            "justify",
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -4648,8 +4692,8 @@
         "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
-        "syntheticClosedLoopPassCount": 6,
-        "syntheticClosedLoopNotRunCount": 0
+        "syntheticClosedLoopPassCount": 5,
+        "syntheticClosedLoopNotRunCount": 1
       },
       "cellSummary": {
         "cellCount": 186,
@@ -4657,9 +4701,9 @@
         "uncoveredCount": 113,
         "resolvedCount": 31,
         "byReason": {
-          "profil-ne-propisuje-os": 86,
+          "profil-ne-propisuje-os": 85,
           "univerzalna-higijena-bez-dokaza": 0,
-          "closed-loop-nije-rijesio": 0,
+          "closed-loop-nije-rijesio": 1,
           "nema-dokaza": 3,
           "ceka-ljudski-odabir": 12,
           "trazi-ulaz-izvan-dokumenta": 12
@@ -4975,18 +5019,23 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "pass"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 9,
             "uncoveredCount": 22,
             "resolvedCount": 2,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
+              "profil-ne-propisuje-os": 17,
               "univerzalna-higijena-bez-dokaza": 0,
-              "closed-loop-nije-rijesio": 0,
+              "closed-loop-nije-rijesio": 1,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
@@ -5385,12 +5434,12 @@
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 26,
-        "uncoveredCount": 67,
-        "resolvedCount": 12,
+        "coveredCount": 34,
+        "uncoveredCount": 59,
+        "resolvedCount": 13,
         "byReason": {
-          "profil-ne-propisuje-os": 46,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 47,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 6,
@@ -5531,15 +5580,19 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "line-spacing",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -6053,16 +6106,16 @@
         "realCorpusNoOpCount": 2,
         "realCorpusFailCount": 0,
         "syntheticClosedLoopPassCount": 3,
-        "syntheticClosedLoopNotRunCount": 1
+        "syntheticClosedLoopNotRunCount": 0
       },
       "cellSummary": {
         "cellCount": 124,
-        "coveredCount": 35,
-        "uncoveredCount": 89,
-        "resolvedCount": 14,
+        "coveredCount": 43,
+        "uncoveredCount": 81,
+        "resolvedCount": 15,
         "byReason": {
-          "profil-ne-propisuje-os": 62,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 63,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 2,
           "ceka-ljudski-odabir": 8,
@@ -6256,17 +6309,17 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "not-run"
+            "syntheticClosedLoop": "no-rules"
           },
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -6328,12 +6381,12 @@
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 24,
-        "uncoveredCount": 69,
-        "resolvedCount": 10,
+        "coveredCount": 33,
+        "uncoveredCount": 60,
+        "resolvedCount": 12,
         "byReason": {
           "profil-ne-propisuje-os": 48,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 6,
@@ -6470,15 +6523,19 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 9,
+            "uncoveredCount": 22,
+            "resolvedCount": 2,
             "byReason": {
               "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -6710,12 +6767,12 @@
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 24,
-        "uncoveredCount": 69,
-        "resolvedCount": 10,
+        "coveredCount": 33,
+        "uncoveredCount": 60,
+        "resolvedCount": 12,
         "byReason": {
           "profil-ne-propisuje-os": 44,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 4,
           "ceka-ljudski-odabir": 6,
@@ -6866,15 +6923,20 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "justify",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 9,
+            "uncoveredCount": 22,
+            "resolvedCount": 2,
             "byReason": {
               "profil-ne-propisuje-os": 14,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 4,
               "ceka-ljudski-odabir": 2,
@@ -6989,17 +7051,17 @@
         "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
-        "syntheticClosedLoopPassCount": 10,
-        "syntheticClosedLoopNotRunCount": 4
+        "syntheticClosedLoopPassCount": 4,
+        "syntheticClosedLoopNotRunCount": 10
       },
       "cellSummary": {
         "cellCount": 434,
-        "coveredCount": 115,
-        "uncoveredCount": 319,
-        "resolvedCount": 45,
+        "coveredCount": 148,
+        "uncoveredCount": 286,
+        "resolvedCount": 50,
         "byReason": {
-          "profil-ne-propisuje-os": 227,
-          "univerzalna-higijena-bez-dokaza": 36,
+          "profil-ne-propisuje-os": 230,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 28,
@@ -7039,9 +7101,11 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "pass"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 11,
@@ -7090,9 +7154,11 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "pass"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 11,
@@ -7141,9 +7207,11 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "pass"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 11,
@@ -7192,9 +7260,11 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "pass"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 11,
@@ -7353,9 +7423,11 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "pass"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 12,
@@ -7406,9 +7478,11 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "pass"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 12,
@@ -7550,15 +7624,19 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "justify",
+            "line-spacing"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 9,
+            "uncoveredCount": 22,
+            "resolvedCount": 2,
             "byReason": {
               "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -7590,15 +7668,21 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "font-size",
+            "justify",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -7630,15 +7714,22 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "font-size",
+            "justify",
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -7670,15 +7761,21 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "font-size",
+            "justify",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -7975,17 +8072,17 @@
         "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
-        "syntheticClosedLoopPassCount": 9,
-        "syntheticClosedLoopNotRunCount": 3
+        "syntheticClosedLoopPassCount": 10,
+        "syntheticClosedLoopNotRunCount": 2
       },
       "cellSummary": {
         "cellCount": 372,
-        "coveredCount": 118,
-        "uncoveredCount": 254,
-        "resolvedCount": 51,
+        "coveredCount": 142,
+        "uncoveredCount": 230,
+        "resolvedCount": 54,
         "byReason": {
-          "profil-ne-propisuje-os": 175,
-          "univerzalna-higijena-bez-dokaza": 27,
+          "profil-ne-propisuje-os": 178,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 4,
           "ceka-ljudski-odabir": 24,
@@ -8518,15 +8615,22 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "font-size",
+            "justify",
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -8557,17 +8661,17 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "not-run"
+            "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -8602,15 +8706,19 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 16,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 3,
               "ceka-ljudski-odabir": 2,
@@ -9130,16 +9238,16 @@
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
         "syntheticClosedLoopPassCount": 10,
-        "syntheticClosedLoopNotRunCount": 4
+        "syntheticClosedLoopNotRunCount": 5
       },
       "cellSummary": {
         "cellCount": 465,
-        "coveredCount": 135,
-        "uncoveredCount": 330,
-        "resolvedCount": 54,
+        "coveredCount": 168,
+        "uncoveredCount": 297,
+        "resolvedCount": 59,
         "byReason": {
-          "profil-ne-propisuje-os": 230,
-          "univerzalna-higijena-bez-dokaza": 36,
+          "profil-ne-propisuje-os": 233,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 4,
           "ceka-ljudski-odabir": 30,
@@ -9694,9 +9802,13 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "no-rules"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 8,
@@ -9736,15 +9848,18 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -9776,15 +9891,19 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 9,
+            "uncoveredCount": 22,
+            "resolvedCount": 2,
             "byReason": {
               "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -9816,15 +9935,19 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "justify",
+            "line-spacing"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -9868,15 +9991,20 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 16,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 3,
               "ceka-ljudski-odabir": 2,
@@ -9935,12 +10063,12 @@
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 22,
-        "uncoveredCount": 71,
-        "resolvedCount": 8,
+        "coveredCount": 30,
+        "uncoveredCount": 63,
+        "resolvedCount": 9,
         "byReason": {
-          "profil-ne-propisuje-os": 50,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 51,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 6,
@@ -10073,15 +10201,18 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "line-spacing"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -10150,12 +10281,12 @@
       },
       "cellSummary": {
         "cellCount": 124,
-        "coveredCount": 38,
-        "uncoveredCount": 86,
-        "resolvedCount": 17,
+        "coveredCount": 46,
+        "uncoveredCount": 78,
+        "resolvedCount": 18,
         "byReason": {
-          "profil-ne-propisuje-os": 61,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 62,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 8,
@@ -10354,15 +10485,20 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "justify",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -10700,12 +10836,12 @@
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 20,
-        "uncoveredCount": 73,
-        "resolvedCount": 6,
+        "coveredCount": 28,
+        "uncoveredCount": 65,
+        "resolvedCount": 7,
         "byReason": {
-          "profil-ne-propisuje-os": 47,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 48,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 5,
           "ceka-ljudski-odabir": 6,
@@ -10840,15 +10976,19 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 16,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 3,
               "ceka-ljudski-odabir": 2,
@@ -11137,12 +11277,12 @@
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 26,
-        "uncoveredCount": 67,
-        "resolvedCount": 12,
+        "coveredCount": 34,
+        "uncoveredCount": 59,
+        "resolvedCount": 13,
         "byReason": {
-          "profil-ne-propisuje-os": 43,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 44,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 3,
           "ceka-ljudski-odabir": 6,
@@ -11288,15 +11428,19 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 16,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 3,
               "ceka-ljudski-odabir": 2,
@@ -11509,17 +11653,17 @@
         "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
-        "syntheticClosedLoopPassCount": 1,
-        "syntheticClosedLoopNotRunCount": 2
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 3
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 11,
-        "uncoveredCount": 82,
-        "resolvedCount": 4,
+        "coveredCount": 28,
+        "uncoveredCount": 65,
+        "resolvedCount": 7,
         "byReason": {
-          "profil-ne-propisuje-os": 52,
-          "univerzalna-higijena-bez-dokaza": 18,
+          "profil-ne-propisuje-os": 53,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 6,
@@ -11559,9 +11703,11 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "pass"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 11,
@@ -11601,15 +11747,21 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "font-size",
+            "justify",
+            "line-spacing",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -11641,15 +11793,21 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "font-size",
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 9,
+            "uncoveredCount": 22,
+            "resolvedCount": 2,
             "byReason": {
               "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -11711,12 +11869,12 @@
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 24,
-        "uncoveredCount": 69,
-        "resolvedCount": 10,
+        "coveredCount": 33,
+        "uncoveredCount": 60,
+        "resolvedCount": 12,
         "byReason": {
           "profil-ne-propisuje-os": 48,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 6,
@@ -11857,15 +12015,20 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "justify",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 9,
+            "uncoveredCount": 22,
+            "resolvedCount": 2,
             "byReason": {
               "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -12032,12 +12195,12 @@
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 24,
-        "uncoveredCount": 69,
-        "resolvedCount": 10,
+        "coveredCount": 32,
+        "uncoveredCount": 61,
+        "resolvedCount": 11,
         "byReason": {
-          "profil-ne-propisuje-os": 45,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 46,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 3,
           "ceka-ljudski-odabir": 6,
@@ -12174,15 +12337,20 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 16,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 3,
               "ceka-ljudski-odabir": 2,
@@ -13249,12 +13417,12 @@
       },
       "cellSummary": {
         "cellCount": 186,
-        "coveredCount": 46,
-        "uncoveredCount": 140,
-        "resolvedCount": 18,
+        "coveredCount": 62,
+        "uncoveredCount": 124,
+        "resolvedCount": 20,
         "byReason": {
-          "profil-ne-propisuje-os": 98,
-          "univerzalna-higijena-bez-dokaza": 18,
+          "profil-ne-propisuje-os": 100,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 12,
@@ -13498,15 +13666,19 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "justify",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -13538,15 +13710,19 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "line-spacing",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -13608,19 +13784,19 @@
         "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
-        "syntheticClosedLoopPassCount": 2,
-        "syntheticClosedLoopNotRunCount": 1
+        "syntheticClosedLoopPassCount": 3,
+        "syntheticClosedLoopNotRunCount": 0
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 24,
-        "uncoveredCount": 69,
-        "resolvedCount": 10,
+        "coveredCount": 37,
+        "uncoveredCount": 56,
+        "resolvedCount": 16,
         "byReason": {
           "profil-ne-propisuje-os": 44,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
-          "nema-dokaza": 4,
+          "nema-dokaza": 0,
           "ceka-ljudski-odabir": 6,
           "trazi-ulaz-izvan-dokumenta": 6
         }
@@ -13766,19 +13942,19 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "not-run"
+            "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 13,
+            "uncoveredCount": 18,
+            "resolvedCount": 6,
             "byReason": {
               "profil-ne-propisuje-os": 14,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 4,
+              "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -14180,7 +14356,7 @@
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
         "syntheticClosedLoopPassCount": 0,
-        "syntheticClosedLoopNotRunCount": 0
+        "syntheticClosedLoopNotRunCount": 3
       },
       "cellSummary": {
         "cellCount": 93,
@@ -14218,9 +14394,14 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "no-rules"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 8,
@@ -14258,9 +14439,14 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "no-rules"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 8,
@@ -14298,9 +14484,14 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "no-rules"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 8,
@@ -14376,12 +14567,12 @@
       },
       "cellSummary": {
         "cellCount": 124,
-        "coveredCount": 36,
-        "uncoveredCount": 88,
-        "resolvedCount": 15,
+        "coveredCount": 44,
+        "uncoveredCount": 80,
+        "resolvedCount": 16,
         "byReason": {
-          "profil-ne-propisuje-os": 61,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 62,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 2,
           "ceka-ljudski-odabir": 8,
@@ -14572,15 +14763,21 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "font-size",
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -14626,12 +14823,12 @@
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 16,
-        "uncoveredCount": 77,
-        "resolvedCount": 2,
+        "coveredCount": 24,
+        "uncoveredCount": 69,
+        "resolvedCount": 3,
         "byReason": {
-          "profil-ne-propisuje-os": 49,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 50,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 7,
           "ceka-ljudski-odabir": 6,
@@ -14748,15 +14945,19 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 16,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 3,
               "ceka-ljudski-odabir": 2,
@@ -15312,12 +15513,12 @@
       },
       "cellSummary": {
         "cellCount": 62,
-        "coveredCount": 13,
-        "uncoveredCount": 49,
-        "resolvedCount": 6,
+        "coveredCount": 21,
+        "uncoveredCount": 41,
+        "resolvedCount": 7,
         "byReason": {
-          "profil-ne-propisuje-os": 32,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 33,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 4,
@@ -15409,15 +15610,21 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "font-size",
+            "justify",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -15468,12 +15675,12 @@
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 18,
-        "uncoveredCount": 75,
-        "resolvedCount": 4,
+        "coveredCount": 26,
+        "uncoveredCount": 67,
+        "resolvedCount": 5,
         "byReason": {
-          "profil-ne-propisuje-os": 51,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 52,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 3,
           "ceka-ljudski-odabir": 6,
@@ -15600,15 +15807,19 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 16,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 3,
               "ceka-ljudski-odabir": 2,
@@ -16172,12 +16383,12 @@
       },
       "cellSummary": {
         "cellCount": 62,
-        "coveredCount": 10,
-        "uncoveredCount": 52,
-        "resolvedCount": 3,
+        "coveredCount": 19,
+        "uncoveredCount": 43,
+        "resolvedCount": 5,
         "byReason": {
           "profil-ne-propisuje-os": 35,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 4,
@@ -16258,15 +16469,19 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "font-size",
+            "line-spacing"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 9,
+            "uncoveredCount": 22,
+            "resolvedCount": 2,
             "byReason": {
               "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -16894,12 +17109,12 @@
       },
       "cellSummary": {
         "cellCount": 62,
-        "coveredCount": 12,
-        "uncoveredCount": 50,
-        "resolvedCount": 5,
+        "coveredCount": 20,
+        "uncoveredCount": 42,
+        "resolvedCount": 6,
         "byReason": {
-          "profil-ne-propisuje-os": 33,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 34,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 4,
@@ -16983,15 +17198,20 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "font-size",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -17056,12 +17276,12 @@
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 26,
-        "uncoveredCount": 67,
-        "resolvedCount": 12,
+        "coveredCount": 34,
+        "uncoveredCount": 59,
+        "resolvedCount": 13,
         "byReason": {
-          "profil-ne-propisuje-os": 43,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 44,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 3,
           "ceka-ljudski-odabir": 6,
@@ -17203,15 +17423,21 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "font-size",
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 16,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 3,
               "ceka-ljudski-odabir": 2,
@@ -17283,19 +17509,19 @@
         "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
-        "syntheticClosedLoopPassCount": 4,
-        "syntheticClosedLoopNotRunCount": 1
+        "syntheticClosedLoopPassCount": 5,
+        "syntheticClosedLoopNotRunCount": 0
       },
       "cellSummary": {
         "cellCount": 155,
-        "coveredCount": 46,
-        "uncoveredCount": 109,
-        "resolvedCount": 18,
+        "coveredCount": 56,
+        "uncoveredCount": 99,
+        "resolvedCount": 21,
         "byReason": {
-          "profil-ne-propisuje-os": 78,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 79,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
-          "nema-dokaza": 2,
+          "nema-dokaza": 0,
           "ceka-ljudski-odabir": 10,
           "trazi-ulaz-izvan-dokumenta": 10
         }
@@ -17545,19 +17771,19 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "not-run"
+            "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 10,
+            "uncoveredCount": 21,
+            "resolvedCount": 3,
             "byReason": {
-              "profil-ne-propisuje-os": 16,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 17,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 2,
+              "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -17610,12 +17836,12 @@
       },
       "cellSummary": {
         "cellCount": 62,
-        "coveredCount": 12,
-        "uncoveredCount": 50,
-        "resolvedCount": 5,
+        "coveredCount": 20,
+        "uncoveredCount": 42,
+        "resolvedCount": 6,
         "byReason": {
-          "profil-ne-propisuje-os": 33,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 34,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 4,
@@ -17699,15 +17925,20 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "justify",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -18302,16 +18533,16 @@
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
         "syntheticClosedLoopPassCount": 2,
-        "syntheticClosedLoopNotRunCount": 3
+        "syntheticClosedLoopNotRunCount": 5
       },
       "cellSummary": {
         "cellCount": 217,
-        "coveredCount": 38,
-        "uncoveredCount": 179,
-        "resolvedCount": 10,
+        "coveredCount": 62,
+        "uncoveredCount": 155,
+        "resolvedCount": 13,
         "byReason": {
-          "profil-ne-propisuje-os": 122,
-          "univerzalna-higijena-bez-dokaza": 27,
+          "profil-ne-propisuje-os": 125,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 2,
           "ceka-ljudski-odabir": 14,
@@ -18444,9 +18675,15 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "no-rules"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "font-size",
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 8,
@@ -18488,9 +18725,13 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "no-rules"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 8,
@@ -18530,15 +18771,19 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -18570,15 +18815,19 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -18610,15 +18859,19 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -19013,7 +19266,7 @@
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
         "syntheticClosedLoopPassCount": 1,
-        "syntheticClosedLoopNotRunCount": 0
+        "syntheticClosedLoopNotRunCount": 2
       },
       "cellSummary": {
         "cellCount": 93,
@@ -19107,9 +19360,14 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "no-rules"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "font-size",
+            "line-spacing",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 8,
@@ -19147,9 +19405,11 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "no-rules"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 8,
@@ -19880,16 +20140,16 @@
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
         "syntheticClosedLoopPassCount": 0,
-        "syntheticClosedLoopNotRunCount": 1
+        "syntheticClosedLoopNotRunCount": 3
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 16,
-        "uncoveredCount": 77,
-        "resolvedCount": 2,
+        "coveredCount": 24,
+        "uncoveredCount": 69,
+        "resolvedCount": 3,
         "byReason": {
-          "profil-ne-propisuje-os": 56,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 57,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 6,
@@ -19918,9 +20178,13 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "no-rules"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "justify",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 8,
@@ -19958,9 +20222,13 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "no-rules"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "justify",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 8,
@@ -20000,15 +20268,19 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "justify",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -20233,12 +20505,12 @@
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 24,
-        "uncoveredCount": 69,
-        "resolvedCount": 10,
+        "coveredCount": 32,
+        "uncoveredCount": 61,
+        "resolvedCount": 11,
         "byReason": {
-          "profil-ne-propisuje-os": 48,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 49,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 6,
@@ -20375,15 +20647,20 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "justify",
+            "line-spacing",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -20901,17 +21178,17 @@
         "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
-        "syntheticClosedLoopPassCount": 2,
-        "syntheticClosedLoopNotRunCount": 2
+        "syntheticClosedLoopPassCount": 3,
+        "syntheticClosedLoopNotRunCount": 1
       },
       "cellSummary": {
         "cellCount": 124,
-        "coveredCount": 24,
-        "uncoveredCount": 100,
-        "resolvedCount": 10,
+        "coveredCount": 40,
+        "uncoveredCount": 84,
+        "resolvedCount": 12,
         "byReason": {
-          "profil-ne-propisuje-os": 63,
-          "univerzalna-higijena-bez-dokaza": 18,
+          "profil-ne-propisuje-os": 65,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 3,
           "ceka-ljudski-odabir": 8,
@@ -21058,17 +21335,17 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "not-run"
+            "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -21100,15 +21377,19 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 16,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 3,
               "ceka-ljudski-odabir": 2,
@@ -21359,17 +21640,17 @@
         "realCorpusReviewCount": 2,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
-        "syntheticClosedLoopPassCount": 8,
-        "syntheticClosedLoopNotRunCount": 2
+        "syntheticClosedLoopPassCount": 6,
+        "syntheticClosedLoopNotRunCount": 4
       },
       "cellSummary": {
         "cellCount": 310,
-        "coveredCount": 87,
-        "uncoveredCount": 223,
-        "resolvedCount": 31,
+        "coveredCount": 103,
+        "uncoveredCount": 207,
+        "resolvedCount": 33,
         "byReason": {
-          "profil-ne-propisuje-os": 151,
-          "univerzalna-higijena-bez-dokaza": 18,
+          "profil-ne-propisuje-os": 153,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 14,
           "ceka-ljudski-odabir": 20,
@@ -21716,9 +21997,13 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "pass"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 8,
@@ -21754,9 +22039,13 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "pass"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "font-size",
+            "line-spacing"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 8,
@@ -21796,15 +22085,19 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "font-size",
+            "line-spacing"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 16,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 3,
               "ceka-ljudski-odabir": 2,
@@ -21842,15 +22135,20 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 16,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 3,
               "ceka-ljudski-odabir": 2,
@@ -22929,17 +23227,17 @@
         "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
-        "syntheticClosedLoopPassCount": 2,
-        "syntheticClosedLoopNotRunCount": 2
+        "syntheticClosedLoopPassCount": 3,
+        "syntheticClosedLoopNotRunCount": 1
       },
       "cellSummary": {
         "cellCount": 124,
-        "coveredCount": 24,
-        "uncoveredCount": 100,
-        "resolvedCount": 10,
+        "coveredCount": 40,
+        "uncoveredCount": 84,
+        "resolvedCount": 12,
         "byReason": {
-          "profil-ne-propisuje-os": 66,
-          "univerzalna-higijena-bez-dokaza": 18,
+          "profil-ne-propisuje-os": 68,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 8,
@@ -23074,17 +23372,17 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "not-run"
+            "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -23116,15 +23414,21 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "font-size",
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -23200,12 +23504,12 @@
       },
       "cellSummary": {
         "cellCount": 155,
-        "coveredCount": 48,
-        "uncoveredCount": 107,
-        "resolvedCount": 20,
+        "coveredCount": 56,
+        "uncoveredCount": 99,
+        "resolvedCount": 21,
         "byReason": {
-          "profil-ne-propisuje-os": 75,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 76,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 3,
           "ceka-ljudski-odabir": 10,
@@ -23455,15 +23759,19 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 16,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 3,
               "ceka-ljudski-odabir": 2,
@@ -23945,12 +24253,12 @@
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 24,
-        "uncoveredCount": 69,
-        "resolvedCount": 10,
+        "coveredCount": 32,
+        "uncoveredCount": 61,
+        "resolvedCount": 11,
         "byReason": {
-          "profil-ne-propisuje-os": 45,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 46,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 3,
           "ceka-ljudski-odabir": 6,
@@ -24089,15 +24397,20 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 16,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 3,
               "ceka-ljudski-odabir": 2,
@@ -24138,17 +24451,17 @@
         "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
-        "syntheticClosedLoopPassCount": 2,
-        "syntheticClosedLoopNotRunCount": 1
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 3
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 16,
-        "uncoveredCount": 77,
-        "resolvedCount": 2,
+        "coveredCount": 24,
+        "uncoveredCount": 69,
+        "resolvedCount": 3,
         "byReason": {
-          "profil-ne-propisuje-os": 49,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 50,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 7,
           "ceka-ljudski-odabir": 6,
@@ -24184,9 +24497,15 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "pass"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "font-size",
+            "justify",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 8,
@@ -24236,9 +24555,15 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "pass"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "font-size",
+            "justify",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 8,
@@ -24278,15 +24603,19 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 16,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 3,
               "ceka-ljudski-odabir": 2,
@@ -24350,19 +24679,19 @@
         "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
-        "syntheticClosedLoopPassCount": 1,
-        "syntheticClosedLoopNotRunCount": 2
+        "syntheticClosedLoopPassCount": 3,
+        "syntheticClosedLoopNotRunCount": 0
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 13,
-        "uncoveredCount": 80,
-        "resolvedCount": 6,
+        "coveredCount": 39,
+        "uncoveredCount": 54,
+        "resolvedCount": 18,
         "byReason": {
           "profil-ne-propisuje-os": 42,
-          "univerzalna-higijena-bez-dokaza": 18,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
-          "nema-dokaza": 8,
+          "nema-dokaza": 0,
           "ceka-ljudski-odabir": 6,
           "trazi-ulaz-izvan-dokumenta": 6
         }
@@ -24459,19 +24788,19 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "not-run"
+            "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 13,
+            "uncoveredCount": 18,
+            "resolvedCount": 6,
             "byReason": {
               "profil-ne-propisuje-os": 14,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 4,
+              "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -24512,19 +24841,19 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "not-run"
+            "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 13,
+            "uncoveredCount": 18,
+            "resolvedCount": 6,
             "byReason": {
               "profil-ne-propisuje-os": 14,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 4,
+              "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -25478,19 +25807,19 @@
         "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
-        "syntheticClosedLoopPassCount": 2,
-        "syntheticClosedLoopNotRunCount": 1
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 3
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 18,
-        "uncoveredCount": 75,
-        "resolvedCount": 4,
+        "coveredCount": 26,
+        "uncoveredCount": 67,
+        "resolvedCount": 5,
         "byReason": {
-          "profil-ne-propisuje-os": 50,
-          "univerzalna-higijena-bez-dokaza": 9,
-          "closed-loop-nije-rijesio": 0,
-          "nema-dokaza": 4,
+          "profil-ne-propisuje-os": 51,
+          "univerzalna-higijena-bez-dokaza": 0,
+          "closed-loop-nije-rijesio": 1,
+          "nema-dokaza": 3,
           "ceka-ljudski-odabir": 6,
           "trazi-ulaz-izvan-dokumenta": 6
         }
@@ -25525,9 +25854,13 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "pass"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "justify",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 9,
@@ -25536,8 +25869,8 @@
             "byReason": {
               "profil-ne-propisuje-os": 17,
               "univerzalna-higijena-bez-dokaza": 0,
-              "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 1,
+              "closed-loop-nije-rijesio": 1,
+              "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -25567,9 +25900,13 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "pass"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "justify",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 9,
@@ -25609,15 +25946,20 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 16,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 3,
               "ceka-ljudski-odabir": 2,
@@ -26365,16 +26707,16 @@
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
         "syntheticClosedLoopPassCount": 2,
-        "syntheticClosedLoopNotRunCount": 2
+        "syntheticClosedLoopNotRunCount": 1
       },
       "cellSummary": {
         "cellCount": 124,
-        "coveredCount": 24,
-        "uncoveredCount": 100,
-        "resolvedCount": 10,
+        "coveredCount": 40,
+        "uncoveredCount": 84,
+        "resolvedCount": 12,
         "byReason": {
-          "profil-ne-propisuje-os": 66,
-          "univerzalna-higijena-bez-dokaza": 18,
+          "profil-ne-propisuje-os": 68,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 8,
@@ -26511,15 +26853,20 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -26549,17 +26896,17 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "not-run"
+            "syntheticClosedLoop": "no-rules"
           },
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -26609,17 +26956,17 @@
         "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
-        "syntheticClosedLoopPassCount": 1,
-        "syntheticClosedLoopNotRunCount": 1
+        "syntheticClosedLoopPassCount": 2,
+        "syntheticClosedLoopNotRunCount": 0
       },
       "cellSummary": {
         "cellCount": 62,
-        "coveredCount": 12,
-        "uncoveredCount": 50,
-        "resolvedCount": 5,
+        "coveredCount": 20,
+        "uncoveredCount": 42,
+        "resolvedCount": 6,
         "byReason": {
-          "profil-ne-propisuje-os": 33,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 34,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 4,
@@ -26704,17 +27051,17 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "not-run"
+            "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -27196,16 +27543,16 @@
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
         "syntheticClosedLoopPassCount": 9,
-        "syntheticClosedLoopNotRunCount": 1
+        "syntheticClosedLoopNotRunCount": 0
       },
       "cellSummary": {
         "cellCount": 372,
-        "coveredCount": 127,
-        "uncoveredCount": 245,
-        "resolvedCount": 50,
+        "coveredCount": 137,
+        "uncoveredCount": 235,
+        "resolvedCount": 53,
         "byReason": {
-          "profil-ne-propisuje-os": 188,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 187,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 24,
@@ -27722,11 +28069,11 @@
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 8,
-            "uncoveredCount": 23,
-            "resolvedCount": 1,
+            "coveredCount": 9,
+            "uncoveredCount": 22,
+            "resolvedCount": 2,
             "byReason": {
-              "profil-ne-propisuje-os": 19,
+              "profil-ne-propisuje-os": 18,
               "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
@@ -27797,17 +28144,17 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "not-run"
+            "syntheticClosedLoop": "no-rules"
           },
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 9,
+            "uncoveredCount": 22,
+            "resolvedCount": 2,
             "byReason": {
               "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -27897,12 +28244,12 @@
       },
       "cellSummary": {
         "cellCount": 217,
-        "coveredCount": 72,
-        "uncoveredCount": 145,
-        "resolvedCount": 30,
+        "coveredCount": 81,
+        "uncoveredCount": 136,
+        "resolvedCount": 32,
         "byReason": {
           "profil-ne-propisuje-os": 102,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 6,
           "ceka-ljudski-odabir": 14,
@@ -28251,15 +28598,21 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "font-size",
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 9,
+            "uncoveredCount": 22,
+            "resolvedCount": 2,
             "byReason": {
               "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -28551,12 +28904,12 @@
       },
       "cellSummary": {
         "cellCount": 1364,
-        "coveredCount": 483,
-        "uncoveredCount": 881,
-        "resolvedCount": 169,
+        "coveredCount": 491,
+        "uncoveredCount": 873,
+        "resolvedCount": 170,
         "byReason": {
-          "profil-ne-propisuje-os": 684,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 685,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 12,
           "ceka-ljudski-odabir": 88,
@@ -30722,15 +31075,20 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "justify",
+            "line-spacing",
+            "margins"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 16,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 3,
               "ceka-ljudski-odabir": 2,
@@ -30787,15 +31145,15 @@
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
         "syntheticClosedLoopPassCount": 2,
-        "syntheticClosedLoopNotRunCount": 0
+        "syntheticClosedLoopNotRunCount": 1
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 33,
-        "uncoveredCount": 60,
-        "resolvedCount": 12,
+        "coveredCount": 34,
+        "uncoveredCount": 59,
+        "resolvedCount": 13,
         "byReason": {
-          "profil-ne-propisuje-os": 48,
+          "profil-ne-propisuje-os": 47,
           "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
@@ -30943,16 +31301,22 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "no-rules"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "font-size",
+            "line-spacing",
+            "margins",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 8,
-            "uncoveredCount": 23,
-            "resolvedCount": 1,
+            "coveredCount": 9,
+            "uncoveredCount": 22,
+            "resolvedCount": 2,
             "byReason": {
-              "profil-ne-propisuje-os": 19,
+              "profil-ne-propisuje-os": 18,
               "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
@@ -31365,16 +31729,16 @@
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
         "syntheticClosedLoopPassCount": 2,
-        "syntheticClosedLoopNotRunCount": 1
+        "syntheticClosedLoopNotRunCount": 0
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 26,
-        "uncoveredCount": 67,
-        "resolvedCount": 12,
+        "coveredCount": 34,
+        "uncoveredCount": 59,
+        "resolvedCount": 13,
         "byReason": {
-          "profil-ne-propisuje-os": 46,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 47,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 6,
@@ -31513,17 +31877,17 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "not-run"
+            "syntheticClosedLoop": "no-rules"
           },
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -31867,19 +32231,19 @@
         "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
-        "syntheticClosedLoopPassCount": 2,
-        "syntheticClosedLoopNotRunCount": 1
+        "syntheticClosedLoopPassCount": 3,
+        "syntheticClosedLoopNotRunCount": 0
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 26,
-        "uncoveredCount": 67,
-        "resolvedCount": 12,
+        "coveredCount": 39,
+        "uncoveredCount": 54,
+        "resolvedCount": 18,
         "byReason": {
-          "profil-ne-propisuje-os": 41,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 42,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
-          "nema-dokaza": 5,
+          "nema-dokaza": 0,
           "ceka-ljudski-odabir": 6,
           "trazi-ulaz-izvan-dokumenta": 6
         }
@@ -32036,19 +32400,19 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "not-run"
+            "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 13,
+            "uncoveredCount": 18,
+            "resolvedCount": 6,
             "byReason": {
-              "profil-ne-propisuje-os": 13,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 14,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 5,
+              "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -32108,12 +32472,12 @@
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 24,
-        "uncoveredCount": 69,
-        "resolvedCount": 10,
+        "coveredCount": 32,
+        "uncoveredCount": 61,
+        "resolvedCount": 11,
         "byReason": {
-          "profil-ne-propisuje-os": 48,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 49,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 0,
           "ceka-ljudski-odabir": 6,
@@ -32250,15 +32614,20 @@
             "realCorpus": "not-run",
             "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font",
+            "font-size",
+            "justify",
+            "line-spacing"
+          ],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 19,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
@@ -32808,19 +33177,19 @@
         "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
-        "syntheticClosedLoopPassCount": 3,
-        "syntheticClosedLoopNotRunCount": 2
+        "syntheticClosedLoopPassCount": 5,
+        "syntheticClosedLoopNotRunCount": 0
       },
       "cellSummary": {
         "cellCount": 155,
-        "coveredCount": 39,
-        "uncoveredCount": 116,
-        "resolvedCount": 18,
+        "coveredCount": 63,
+        "uncoveredCount": 92,
+        "resolvedCount": 28,
         "byReason": {
-          "profil-ne-propisuje-os": 70,
-          "univerzalna-higijena-bez-dokaza": 18,
+          "profil-ne-propisuje-os": 72,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
-          "nema-dokaza": 8,
+          "nema-dokaza": 0,
           "ceka-ljudski-odabir": 10,
           "trazi-ulaz-izvan-dokumenta": 10
         }
@@ -33025,19 +33394,19 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "not-run"
+            "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 12,
+            "uncoveredCount": 19,
+            "resolvedCount": 5,
             "byReason": {
-              "profil-ne-propisuje-os": 14,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 15,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 4,
+              "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -33078,19 +33447,19 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "not-run"
+            "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 12,
+            "uncoveredCount": 19,
+            "resolvedCount": 5,
             "byReason": {
-              "profil-ne-propisuje-os": 14,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 15,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 4,
+              "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -33178,14 +33547,14 @@
       },
       "cellSummary": {
         "cellCount": 341,
-        "coveredCount": 86,
-        "uncoveredCount": 255,
-        "resolvedCount": 23,
+        "coveredCount": 107,
+        "uncoveredCount": 234,
+        "resolvedCount": 30,
         "byReason": {
-          "profil-ne-propisuje-os": 174,
-          "univerzalna-higijena-bez-dokaza": 18,
+          "profil-ne-propisuje-os": 176,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
-          "nema-dokaza": 19,
+          "nema-dokaza": 14,
           "ceka-ljudski-odabir": 22,
           "trazi-ulaz-izvan-dokumenta": 22
         }
@@ -33308,9 +33677,14 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "pass"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "justify",
+            "line-spacing",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 8,
@@ -33348,9 +33722,14 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "pass"
+            "syntheticClosedLoop": "not-run"
           },
-          "closedLoopAxesRemaining": [],
+          "closedLoopAxesRemaining": [
+            "font-size",
+            "justify",
+            "line-spacing",
+            "paper-size"
+          ],
           "cellSummary": {
             "cellCount": 31,
             "coveredCount": 8,
@@ -33643,19 +34022,19 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "not-run"
+            "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 10,
+            "uncoveredCount": 21,
+            "resolvedCount": 3,
             "byReason": {
-              "profil-ne-propisuje-os": 16,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 17,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 2,
+              "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -33694,19 +34073,19 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "not-run"
+            "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 11,
+            "uncoveredCount": 20,
+            "resolvedCount": 4,
             "byReason": {
-              "profil-ne-propisuje-os": 13,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 14,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 5,
+              "nema-dokaza": 2,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -33933,19 +34312,19 @@
         "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
-        "syntheticClosedLoopPassCount": 2,
-        "syntheticClosedLoopNotRunCount": 1
+        "syntheticClosedLoopPassCount": 3,
+        "syntheticClosedLoopNotRunCount": 0
       },
       "cellSummary": {
         "cellCount": 93,
-        "coveredCount": 26,
-        "uncoveredCount": 67,
-        "resolvedCount": 12,
+        "coveredCount": 39,
+        "uncoveredCount": 54,
+        "resolvedCount": 18,
         "byReason": {
-          "profil-ne-propisuje-os": 41,
-          "univerzalna-higijena-bez-dokaza": 9,
+          "profil-ne-propisuje-os": 42,
+          "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
-          "nema-dokaza": 5,
+          "nema-dokaza": 0,
           "ceka-ljudski-odabir": 6,
           "trazi-ulaz-izvan-dokumenta": 6
         }
@@ -34097,19 +34476,19 @@
           "automaticTests": {
             "profileCoverage": "pass",
             "realCorpus": "not-run",
-            "syntheticClosedLoop": "not-run"
+            "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
+            "coveredCount": 13,
+            "uncoveredCount": 18,
+            "resolvedCount": 6,
             "byReason": {
-              "profil-ne-propisuje-os": 13,
-              "univerzalna-higijena-bez-dokaza": 9,
+              "profil-ne-propisuje-os": 14,
+              "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 5,
+              "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -34693,23 +35072,23 @@
     "realCorpusReviewCount": 5,
     "realCorpusNoOpCount": 2,
     "realCorpusFailCount": 0,
-    "syntheticClosedLoopPassCount": 374,
-    "syntheticClosedLoopNotRunCount": 77,
+    "syntheticClosedLoopPassCount": 372,
+    "syntheticClosedLoopNotRunCount": 85,
     "cellCount": 15500,
-    "coveredCellCount": 4867,
-    "uncoveredCellCount": 10633,
-    "resolvedCellCount": 1874
+    "coveredCellCount": 5545,
+    "uncoveredCellCount": 9955,
+    "resolvedCellCount": 2013
   },
   "cellSummary": {
     "cellCount": 15500,
-    "coveredCount": 4867,
-    "uncoveredCount": 10633,
-    "resolvedCount": 1874,
+    "coveredCount": 5545,
+    "uncoveredCount": 9955,
+    "resolvedCount": 2013,
     "byReason": {
-      "profil-ne-propisuje-os": 7685,
-      "univerzalna-higijena-bez-dokaza": 693,
-      "closed-loop-nije-rijesio": 0,
-      "nema-dokaza": 255,
+      "profil-ne-propisuje-os": 7745,
+      "univerzalna-higijena-bez-dokaza": 0,
+      "closed-loop-nije-rijesio": 4,
+      "nema-dokaza": 206,
       "ceka-ljudski-odabir": 1000,
       "trazi-ulaz-izvan-dokumenta": 1000
     }
