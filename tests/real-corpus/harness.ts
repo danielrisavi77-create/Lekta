@@ -14,6 +14,7 @@ import { isPaperSizeCheckId, stableCheckId } from '../../src/scoring/check-id-re
 import { inspectDocxParts } from '../../src/repair/package-integrity';
 import { readZip } from '../../src/repair/zip-codec';
 import { buildAllRepairableItems } from '../../src/ui/repair-item-assembly';
+import { CONTRACT_TEXT_FIXERS, EXEMPT_TEXT_FIXERS, visibleTextContractProblems } from '../helpers/visible-text-contract';
 import { corpusSetOf, expectationProvenance, isHoldout, type CorpusSidecar, type ExpectationProvenance } from './corpus-track';
 
 export {
@@ -166,6 +167,11 @@ export interface RealCorpusResult {
   integrityFailure: string | null;
   manualReviewRequired: boolean;
   manualReviewReasons: string[];
+  /**
+   * Krsenja ugovora vidljivog teksta po dopustenom skupu promjena (tests/helpers/visible-text-contract.ts).
+   * Imenovana, ne prebrojana; neprazan popis obara dokument na `fail`.
+   */
+  visibleTextProblems: string[];
   error: string | null;
 }
 
@@ -579,6 +585,7 @@ async function runOneDetailed(entry: RealCorpusManifestEntry, root: string, outp
     integrityFailure: null as string | null,
     manualReviewRequired: false,
     manualReviewReasons: [] as string[],
+    visibleTextProblems: [] as string[],
     error: null as string | null,
   };
 
@@ -676,9 +683,28 @@ async function runOneDetailed(entry: RealCorpusManifestEntry, root: string, outp
      *
      * Granica ostaje ista: umece se natpis koji je fakultet sam propisao, nikad recenica rada.
      */
-    const TEXT_CHANGING_BY_DESIGN = new Set(['heading-case-fixer', 'croatian-typography-fixer', 'link-doi-fixer', 'bibliography-repair-fixer', 'toc-field-fixer', 'required-section-fixer']);
-    const textChangeAllowed = changedFixerIds.some((id) => TEXT_CHANGING_BY_DESIGN.has(id));
-    const unexpectedTextChange = beforeText !== afterText && !textChangeAllowed;
+    /**
+     * `croatian-typography-fixer` i `bibliography-repair-fixer` vise NISU izuzeti za cijeli dokument
+     * (audit placenog popravka, 2026-12-09): izuzece je skrivalo "1,5" -> "1, 5", "d.o.o." ->
+     * "d. o. o." i "u .doc" -> "u.doc". Njihova promjena se provjerava po dopustenom skupu
+     * (`visibleTextContractProblems`); izuzeti ostaju samo fixeri s vlastitom semantikom teksta.
+     */
+    const textChangeAllowed = changedFixerIds.some((id) => EXEMPT_TEXT_FIXERS.has(id) || CONTRACT_TEXT_FIXERS.has(id));
+    const documentXmlOf = (entries: Array<{ name: string; data: Uint8Array }>) =>
+      new TextDecoder().decode(entries.find((item) => item.name === 'word/document.xml')?.data ?? new Uint8Array());
+    const typographyParams = requests.find((request) => request.fixerId === 'croatian-typography-fixer')?.params as { categories?: Array<{ category?: unknown }> } | undefined;
+    const bibliographyParams = requests.find((request) => request.fixerId === 'bibliography-repair-fixer')?.params as { entries?: Array<{ paragraphIndices?: unknown }>; suffixes?: Array<{ citationParagraphIndices?: unknown }> } | undefined;
+    const visibleTextProblems = visibleTextContractProblems({
+      beforeXml: documentXmlOf(beforeEntries),
+      afterXml: documentXmlOf(afterEntries),
+      changedFixerIds,
+      typographyCategories: (typographyParams?.categories ?? []).map((category) => String(category.category)),
+      bibliographyParagraphs: [
+        ...(bibliographyParams?.entries ?? []).flatMap((entry) => (Array.isArray(entry.paragraphIndices) ? entry.paragraphIndices.map(Number) : [])),
+        ...(bibliographyParams?.suffixes ?? []).flatMap((suffix) => (Array.isArray(suffix.citationParagraphIndices) ? suffix.citationParagraphIndices.map(Number) : [])),
+      ],
+    });
+    const unexpectedTextChange = (beforeText !== afterText && !textChangeAllowed) || visibleTextProblems.length > 0;
     const finalResult: RealCorpusResult = {
       ...base,
       /**
@@ -731,6 +757,7 @@ async function runOneDetailed(entry: RealCorpusManifestEntry, root: string, outp
       integrityFailure,
       manualReviewRequired: manualReviewReasons.length > 0,
       manualReviewReasons,
+      visibleTextProblems,
       error: null,
     };
     if (outputDir && finalResult.manualReviewRequired && changed) {

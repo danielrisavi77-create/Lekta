@@ -23,6 +23,8 @@ import { formatCitation, type CitationStyle } from '../tools/citation';
 import type { BibliographyEnrichmentCandidate } from '../citations/bibliography-enrichment';
 import { canonicalizeLinkForRepair } from '../analysis/link-doi-structure';
 import { submissionMetadataFingerprint } from '../analysis/cross-file-submission-consistency';
+import { WHITESPACE_ONLY_CATEGORIES } from '../analysis/typography-structure';
+import { mentorOverrideApplies } from './mentor-override';
 
 /** Minimalni oblik provjere iz analyzeDocx rezultata (result.checks[]). */
 export interface AnalyzedCheck {
@@ -162,6 +164,22 @@ function isViolated(dimension: string, checks: AnalyzedCheck[]): boolean {
 }
 
 /**
+ * MENTOROVA IZNIMKA (audit placenog popravka, 2026-12-09).
+ *
+ * `composeAnalysisProfile` upisuje mentorove vrijednosti (font, velicina, prored, margine) u slozeni
+ * profil i analiza boduje prema njima; odabir nosi `selection.mentorOverride === true` (src/ui/app.ts).
+ * Graditelj stavki je ipak uzimao `e.value`, dakle vrijednost FAKULTETA, pa bi popravak vratio
+ * dokument na fakultetsku vrijednost koju je mentor izricito zamijenio, i analiza poslije popravka
+ * bi ga proglasila prekrsenim. Margine idu kao tocna vrijednost: fakultetski `marginsMinimum` ne
+ * vrijedi za mentorov propis.
+ */
+function mentorOverrideParams(checkId: string, profile: any): Record<string, unknown> | null {
+  if (!mentorOverrideApplies(checkId, profile)) return null;
+  if (checkId === 'margins') return profile?.margins && typeof profile.margins === 'object' ? { ...profile.margins } : null;
+  return paramsForCheck(checkId, profile);
+}
+
+/**
  * Za svako pravilo koje je autoFixable + status:'verified' + ima fixerId i checkId,
  * izgradi RepairableItem s params IZ PROFILA i oznakom je li dimenzija prekrsena.
  * Default (Opcija A, besplatni teaser): vraca SAMO prekrsene dimenzije. S
@@ -186,10 +204,12 @@ export function buildRepairableItems(
     const isRecommended = e.recommended === true && e.status === 'advisory';
     const isRequired = e.autoFixable === true && e.status === 'verified';
     if ((!isRecommended && !isRequired) || !e.fixerId || !e.checkId) continue;
+    // Mentorova iznimka ima prednost pred vrijednoscu fakulteta, isto kao u analizi.
+    const mentor = mentorOverrideParams(e.checkId, profile);
     if (isRecommended) {
       // Vrijednost dolazi IZ ZAPISA (pecena projekcija nosi e.value), ne iz `profile`:
       // effectiveRules iz ruleEntries nije zivo wiran u definition.rules (vidi paramsFromValue).
-      const params = withAnalysisAccepted(e.checkId, paramsFromValue(e.checkId, e.value), profile);
+      const params = mentor ?? withAnalysisAccepted(e.checkId, paramsFromValue(e.checkId, e.value), profile);
       if (!params) continue;
       out.push({
         ruleId: e.ruleId,
@@ -209,7 +229,7 @@ export function buildRepairableItems(
     // Prvo pokusaj vlastitu (verificiranu) vrijednost pravila - Option A izvor istine; legacy
     // profile.rules mirror je fallback SAMO za checkId-jeve koje paramsFromValue ne pokriva.
     // Prije ovoga bi neodrzan mirror tiho preskocio vec verificirano, autoFixable pravilo.
-    const params = withAnalysisAccepted(e.checkId, paramsFromValue(e.checkId, e.value), profile) ?? paramsForCheck(e.checkId, profile);
+    const params = mentor ?? withAnalysisAccepted(e.checkId, paramsFromValue(e.checkId, e.value), profile) ?? paramsForCheck(e.checkId, profile);
     if (!params) continue; // ni pravilo ni profil nemaju ciljanu vrijednost -> ne nudi popravak
     const violated = isViolated(e.checkId, checks);
     if (!violated && !opts?.includeNonViolated) continue; // A: samo prekrseno
@@ -332,10 +352,17 @@ export function croatianTypographyRepairableItem(result: any): RepairableItem[] 
   const occurrences = Array.isArray(structure?.occurrences) ? structure.occurrences : [];
   if (!occurrences.length) return [];
   const categoryNames: string[] = [...new Set<string>(occurrences.map((x: any) => String(x.category)))];
+  /**
+   * ZADANI ODABIR: samo `high` I samo kategorija koja mijenja iskljucivo razmak (audit placenog
+   * popravka, 2026-12-09). Analiza vec spusta znakovne kategorije na `medium`; ovo je druga brana za
+   * rezultat iz starije verzije workera ili predmemorije, gdje su trotocka, ponovljeni znakovi,
+   * tabulator i prijelom bili `high` i tiho mijenjali znakove kupcu.
+   */
+  const preselected = (occurrence: any) => occurrence.confidence === 'high' && WHITESPACE_ONLY_CATEGORIES.has(String(occurrence.category) as never);
   const form: CroatianTypographyFormDefinition = {
-    categories: categoryNames.map((category) => ({ category, count: occurrences.filter((x: any) => String(x.category) === category).length, selected: occurrences.some((x: any) => String(x.category) === category && x.confidence === 'high') })),
+    categories: categoryNames.map((category) => ({ category, count: occurrences.filter((x: any) => String(x.category) === category).length, selected: occurrences.some((x: any) => String(x.category) === category && preselected(x)) })),
     occurrences: occurrences.map((occurrence: any) => ({
-      id: String(occurrence.id), category: String(occurrence.category), before: String(occurrence.rawText), after: String(occurrence.proposedText), confidence: String(occurrence.confidence), evidence: Array.isArray(occurrence.evidence) ? occurrence.evidence.map(String) : [], selected: occurrence.confidence === 'high',
+      id: String(occurrence.id), category: String(occurrence.category), before: String(occurrence.rawText), after: String(occurrence.proposedText), confidence: String(occurrence.confidence), evidence: Array.isArray(occurrence.evidence) ? occurrence.evidence.map(String) : [], selected: preselected(occurrence),
       operation: { id: String(occurrence.id), category: String(occurrence.category), paragraphIndex: Number(occurrence.paragraphIndex), ...(occurrence.textNodeIndex != null ? { textNodeIndex: Number(occurrence.textNodeIndex) } : {}), nodeKind: occurrence.category === 'text-tabs' ? 'tab' : occurrence.category === 'manual-line-breaks' ? 'line-break' : 'text', ...(occurrence.category !== 'text-tabs' && occurrence.category !== 'manual-line-breaks' ? { start: Number(occurrence.start), end: Number(occurrence.end) } : {}), before: String(occurrence.rawText), replacementText: String(occurrence.proposedText), anchorFingerprint: String(occurrence.anchorFingerprint), confirmed: true },
     })),
     summary: String(structure.summary?.text || `${occurrences.length} tipografskih nalaza`),
@@ -346,7 +373,7 @@ export function croatianTypographyRepairableItem(result: any): RepairableItem[] 
     const selected = new Set(selectedCategories.map((category) => category.category));
     return { version: 1, categories: selectedCategories, operations: current.occurrences.filter((occurrence) => occurrence.selected && selected.has(occurrence.category)).map((occurrence) => occurrence.operation) };
   };
-  return [{ ruleId: 'croatian-typography-universal', fixerId: 'croatian-typography-fixer', label: 'Hrvatski tehničko-tipografski čistač', params: form.buildParams(form), violated: true, requiresConfirmation: true, confirmationText: 'Potvrdi samo odabrane tehničko-tipografske izmjene. Akademski sadržaj i složene Word strukture ostaju nepromijenjeni.', croatianTypographyForm: form, matchKeys: ['Tehničko-tipografska dosljednost'] }];
+  return [{ ruleId: 'croatian-typography-universal', fixerId: 'croatian-typography-fixer', label: 'Hrvatski tehničko-tipografski čistač', params: form.buildParams(form), violated: true, requiresConfirmation: true, confirmationText: 'Po zadanom su odabrani samo razmaci (višestruki razmak, razmak ispred i iza interpunkcije). Izmjene koje mijenjaju znakove (trotočka, ponovljeni znakovi, tabulator i ručni prijelom u razmak, navodnici, crtice, decimalni zarez) primjenjuju se samo ako ih izričito odabereš. Brojevi, kratice, inicijali, domene, sadržaj, naslovnica i kod se ne diraju.', croatianTypographyForm: form, matchKeys: ['Tehničko-tipografska dosljednost'] }];
 }
 
 export function consistencyRepairableItem(result: any): RepairableItem[] {
@@ -702,7 +729,8 @@ export function headingStructureRepairableItem(result: any, profile: any): Repai
     headingCandidates: candidates,
     headingNumberingPlan: numberingPlan,
     headingWarnings: Array.isArray(structure?.warnings) ? structure.warnings : [],
-    requiresConfirmation: assistedNumbering || candidates.some((candidate) => candidate.confidence !== 'high'),
+    // Uklanjanje rucnog broja iz naslova mijenja vidljivi tekst: uvijek trazi potvrdu, i kad je svaki kandidat 'high'.
+    requiresConfirmation: assistedNumbering || targets.some((target) => 'removeManualNumbering' in target && target.removeManualNumbering === true) || candidates.some((candidate) => candidate.confidence !== 'high'),
     confirmationText: assistedNumbering
       ? `Potvrdi plan numeriranja: ${numberingPlan.summary.numbered} numeriranih i ${numberingPlan.summary.unnumbered} nenumeriranih naslova, ${numberingPlan.summary.removeManualPrefixes} ručnih prefiksa bit će uklonjeno iz teksta naslova. Word će generirati brojeve kroz numbering.xml.`
       : 'Odabrani odlomci dobit će Word Heading stilove. Tekst se ne mijenja, ali se mogu ukloniti direktni font, veličina ili poravnanje koji nadjačavaju stil.',

@@ -85,6 +85,19 @@ const CATEGORIES: TypographyCategory[] = [
   'repeated-punctuation', 'text-tabs', 'manual-line-breaks',
 ];
 
+/**
+ * KATEGORIJE KOJE MIJENJAJU SAMO RAZMAK (audit placenog popravka, 2026-12-09).
+ *
+ * Ugovor (CLAUDE.md): popravak ne dira autorski tekst; tipografski cistac je iznimka samo za FORMU.
+ * Zato pouzdanost `high` (i time zadani odabir u sucelju) smiju imati SAMO ove tri kategorije: one
+ * dodaju ili uklanjaju obican razmak. Sve sto mijenja znak (trotocka, ponovljeni znakovi, tabulator
+ * i rucni prijelom u razmak, profilne kategorije) je `medium`: ponudeno, ali primijenjeno tek uz
+ * izricit odabir korisnika.
+ */
+export const WHITESPACE_ONLY_CATEGORIES: ReadonlySet<TypographyCategory> = new Set<TypographyCategory>([
+  'multiple-spaces', 'punctuation-spacing', 'missing-space-after-punctuation',
+]);
+
 function hash(value: string): string {
   let h = 2166136261;
   for (let i = 0; i < value.length; i++) { h ^= value.charCodeAt(i); h = Math.imul(h, 16777619); }
@@ -196,16 +209,94 @@ function protectedParagraph(xml: string): string | null {
 }
 
 function riskyText(text: string): boolean {
-  return /(?:https?:\/\/|www\.|doi\.org|\bdoi:\s*10\.|[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}|```|<\/?[A-Za-z])/i.test(text);
+  return /(?:https?:\/\/|www\.|doi\.org|\bdoi:\s*10\.|[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}|```|<[!?/]?[A-Za-z])/i.test(text);
+}
+
+/**
+ * Programski kod (stil ili jednoznacan font): u njemu su zarez, tocka, tabulator i razmak sintaksa,
+ * ne tipografija. `int a,b;` je postajao `int a, b;`, a uvlaka tabulatorom razmak.
+ */
+function codeParagraph(xml: string): boolean {
+  if (/<w:pStyle\b[^>]*w:val="[^"]*(?:code|kod|source|html|preformat|listing|programsk|verbatim)[^"]*"/i.test(xml)) return true;
+  return /<w:rFonts\b[^>]*w:(?:ascii|hAnsi)="(?:Courier|Courier New|Consolas|Monaco|Menlo|Lucida Console|Source Code Pro|Fira Code|Inconsolata|Cascadia (?:Code|Mono)|DejaVu Sans Mono|Liberation Mono)"/i.test(xml);
+}
+
+/**
+ * Indeks zadnjeg odlomka naslovnice: prvi odlomak s prijelomom stranice ili krajem sekcije, ili
+ * onaj ispred odlomka s `pageBreakBefore`, ako je medu prvih 60. Inace naslovnica nije prepoznata (0).
+ */
+function titlePageEnd(paragraphs: BodyParagraphRange[]): number {
+  const limit = Math.min(paragraphs.length, 60);
+  for (let i = 0; i < limit; i++) {
+    const xml = paragraphs[i].xml;
+    if (/<w:br\b[^>]*w:type="page"/.test(xml) || /<w:pPr\b[^>]*>(?:(?!<\/w:pPr>)[\s\S])*<w:sectPr\b/.test(xml)) return paragraphs[i].index;
+    if (i > 0 && /<w:pageBreakBefore\b(?![^>]*w:val="(?:0|false)")/.test(xml)) return paragraphs[i - 1].index;
+  }
+  return 0;
+}
+
+/**
+ * Odlomak u kojem su tabulator i rucni prijelom RASPORED, ne greska: sadrzaj (stil ili redak koji
+ * zavrsava brojem stranice), naslov i natpis, poravnanje sredina ili desno, vlastiti tab-stopovi.
+ * Audit nad d340aca9: 418 zamjena u 31 radu, vecinom upravo ovdje.
+ */
+function layoutParagraph(xml: string, text: string): boolean {
+  if (/<w:pStyle\b[^>]*w:val="(?:toc|sadr|contents|heading|naslov|title|subtitle|caption|opis|natpis)[^"]*"/i.test(xml)) return true;
+  if (/<w:outlineLvl\b/.test(xml) || /<w:tabs\b/.test(xml)) return true;
+  if (/<w:jc\b[^>]*w:val="(?:center|right|end)"/.test(xml)) return true;
+  return /\t\s*[\dIVXLivxl]+\s*$/.test(text) || /[.·…]{2,}\s*\d+\s*$/.test(text);
+}
+
+/** Tabulator iza oznake popisa ili broja (`1.`, `a)`, `•`), na rubu odlomka ili ispred broja poravnava, ne razdvaja rijeci. */
+function alignmentTab(before: string, after: string): boolean {
+  const left = before.split(/[\t\n]/).pop()?.trim() ?? '';
+  const right = after.split(/[\t\n]/)[0]?.trim() ?? '';
+  if (!left || !right || /^\d+$/.test(right)) return true;
+  return /^(?:(?:\d+|[IVXLivxl]+)[.)]?)+$|^[a-zA-Z][.)]$|^[•·▪◦\-\u2013*]$/.test(left);
+}
+
+/** Cijeli razmakom omeden token oko pozicije. */
+function tokenAt(text: string, index: number): string {
+  let start = index;
+  while (start > 0 && !/\s/.test(text[start - 1])) start--;
+  let end = index;
+  while (end < text.length && !/\s/.test(text[end])) end++;
+  return text.slice(start, end);
+}
+
+/**
+ * Tocka ispred slova dobiva razmak SAMO kad je cijeli token "rijec.Rijec": prethodna rijec ima
+ * barem tri slova (nije inicijal ni kratica kao `d.o.o.`, `n.d.`, `I.B.`), sljedeca pocinje velikim
+ * pa malim slovima (nije domena `Cancer-Pain.org` ni nastavak `.docx`) i token nema drugih znakova
+ * (crtica, kosa crta, znamenka, druga tocka).
+ */
+function sentenceBoundaryDot(text: string, dot: number): boolean {
+  const token = tokenAt(text, dot).replace(/^[(\[„"“'«]+/, '').replace(/[,;:!?)\]”"“'»]+$/, '').replace(/\.$/, '');
+  return /^\p{L}\p{Ll}{2,}\.\p{Lu}\p{Ll}{2,}$/u.test(token);
 }
 
 function categoryForSafe(text: string, add: (category: TypographyCategory, start: number, end: number, proposed: string, confidence: TypographyConfidence, evidence: string[]) => void): void {
   for (const match of text.matchAll(/ {2,}/g)) add('multiple-spaces', match.index ?? 0, (match.index ?? 0) + match[0].length, ' ', 'high', ['više uzastopnih unutarnjih razmaka']);
-  for (const match of text.matchAll(/\s+([,.;:!?])/g)) add('punctuation-spacing', match.index ?? 0, (match.index ?? 0) + match[0].length, match[1], 'high', ['razmak neposredno prije interpunkcije']);
-  for (const match of text.matchAll(/([,;!?])(?=[\p{L}\p{N}])/gu)) add('missing-space-after-punctuation', (match.index ?? 0), (match.index ?? 0) + match[0].length, `${match[1]} `, 'high', ['nedostaje razmak nakon interpunkcije']);
-  for (const match of text.matchAll(/(?<![\d.])\.(?=[\p{L}])/gu)) add('missing-space-after-punctuation', match.index ?? 0, (match.index ?? 0) + 1, '. ', 'high', ['nedostaje razmak nakon točke']);
-  for (const match of text.matchAll(/([!?])\1+/g)) add('repeated-punctuation', match.index ?? 0, (match.index ?? 0) + match[0].length, match[1], 'high', ['ponovljen je isti interpunkcijski znak']);
-  for (const match of text.matchAll(/\.\.\./g)) add('ellipsis', match.index ?? 0, (match.index ?? 0) + 3, '…', 'high', ['tri točke mogu se zapisati jednim znakom trotočke']);
+  // Interpunkcija koja POCINJE token (`.doc`, `.pdf`, `,5`) nije greskom odvojena od prethodne rijeci.
+  for (const match of text.matchAll(/\s+([,.;:!?])(?![\p{L}\p{N}])/gu)) add('punctuation-spacing', match.index ?? 0, (match.index ?? 0) + match[0].length, match[1], 'high', ['razmak neposredno prije interpunkcije']);
+  for (const match of text.matchAll(/([,;!?])(?=[\p{L}\p{N}])/gu)) {
+    const index = match.index ?? 0;
+    const previous = index > 0 ? text[index - 1] : '';
+    // Na pocetku cvora ili tokena lijevi kontekst nije poznat, ili je interpunkcija dio tokena.
+    if (!previous || /\s/.test(previous)) continue;
+    // Decimalni zarez i Vancouver zapis (`1,5`, `2019;24(2)`): zarez i tocka-zarez izmedu znamenki.
+    if ((match[1] === ',' || match[1] === ';') && /\d/.test(previous) && /\d/.test(text[index + 1] ?? '')) continue;
+    // Oznaka (`<!DOCTYPE`, `<?xml`).
+    if (previous === '<') continue;
+    add('missing-space-after-punctuation', index, index + 1, `${match[1]} `, 'high', ['nedostaje razmak nakon interpunkcije']);
+  }
+  for (const match of text.matchAll(/(?<![\d.])\.(?=[\p{L}])/gu)) {
+    if (!sentenceBoundaryDot(text, match.index ?? 0)) continue;
+    add('missing-space-after-punctuation', match.index ?? 0, (match.index ?? 0) + 1, '. ', 'high', ['nedostaje razmak nakon točke']);
+  }
+  for (const match of text.matchAll(/([!?])\1+/g)) add('repeated-punctuation', match.index ?? 0, (match.index ?? 0) + match[0].length, match[1], 'medium', ['ponovljen je isti interpunkcijski znak; mijenja znakove, pa traži izričit odabir']);
+  // Tocno tri tocke: niz od cetiri i vise (crta za popunjavanje, izostavak) nije trotocka.
+  for (const match of text.matchAll(/(?<!\.)\.\.\.(?!\.)/g)) add('ellipsis', match.index ?? 0, (match.index ?? 0) + 3, '…', 'medium', ['tri točke mogu se zapisati jednim znakom trotočke; mijenja znakove, pa traži izričit odabir']);
 }
 
 function profileOccurrences(text: string, rules: CroatianTypographyRules, add: (category: TypographyCategory, start: number, end: number, proposed: string, confidence: TypographyConfidence, evidence: string[]) => void): void {
@@ -243,14 +334,22 @@ export interface TypographyAnalysisOptions { rules?: CroatianTypographyRules; pr
 export function analyzeTypographyStructure(documentXml: string, options: TypographyAnalysisOptions = {}): TypographyStructure {
   const occurrences: TypographyOccurrence[] = [];
   const skipped: Array<{ paragraphIndex: number; reason: string }> = [];
-  for (const paragraph of extractBodyParagraphs(documentXml)) {
-    const skip = protectedParagraph(paragraph.xml);
+  const paragraphs = extractBodyParagraphs(documentXml);
+  const lastTitlePageParagraph = titlePageEnd(paragraphs);
+  for (const paragraph of paragraphs) {
+    const skip = protectedParagraph(paragraph.xml) ?? (codeParagraph(paragraph.xml) ? 'programski kod (stil ili jednoznačan font)' : null);
     if (skip) { skipped.push({ paragraphIndex: paragraph.index, reason: skip }); continue; }
     const nodes = editableNodes(paragraph.xml);
+    const pieces = nodes.map((node) => (node.kind === 'tab' ? '\t' : node.kind === 'line-break' ? '\n' : node.text ?? ''));
+    // Tabulator i rucni prijelom su raspored, ne tipografska greska, na naslovnici i u odlomcima rasporeda.
+    const layout = paragraph.index <= lastTitlePageParagraph || layoutParagraph(paragraph.xml, pieces.join(''));
     let nodeIndex = 0;
     for (const node of nodes) {
       if (node.kind === 'tab' || node.kind === 'line-break') {
-        occurrences.push({ id: hash(`${paragraph.fingerprint}:${nodeIndex}:${node.kind}`), category: node.kind === 'tab' ? 'text-tabs' : 'manual-line-breaks', paragraphIndex: paragraph.index, textNodeIndex: nodeIndex, start: 0, end: 1, rawText: node.kind === 'tab' ? '\\t' : '\\n', proposedText: ' ', confidence: 'high', evidence: [node.kind === 'tab' ? 'tabulator unutar jednostavnog teksta' : 'ručni prijelom retka u jednostavnom odlomku'], anchorFingerprint: paragraph.fingerprint, safe: true });
+        const alignment = node.kind === 'tab' && alignmentTab(pieces.slice(0, nodeIndex).join(''), pieces.slice(nodeIndex + 1).join(''));
+        if (!layout && !alignment) {
+          occurrences.push({ id: hash(`${paragraph.fingerprint}:${nodeIndex}:${node.kind}`), category: node.kind === 'tab' ? 'text-tabs' : 'manual-line-breaks', paragraphIndex: paragraph.index, textNodeIndex: nodeIndex, start: 0, end: 1, rawText: node.kind === 'tab' ? '\\t' : '\\n', proposedText: ' ', confidence: 'medium', evidence: [node.kind === 'tab' ? 'tabulator unutar jednostavnog teksta; zamjena razmakom mijenja raspored, pa traži izričit odabir' : 'ručni prijelom retka u jednostavnom odlomku; zamjena razmakom spaja retke, pa traži izričit odabir'], anchorFingerprint: paragraph.fingerprint, safe: false });
+        }
         nodeIndex++;
         continue;
       }
@@ -264,7 +363,9 @@ export function analyzeTypographyStructure(documentXml: string, options: Typogra
       for (const candidate of candidates) {
         if (candidate.start < lastEnd) continue;
         lastEnd = candidate.end;
-        occurrences.push({ id: hash(`${paragraph.fingerprint}:${nodeIndex}:${candidate.category}:${candidate.start}:${candidate.end}:${candidate.proposed}`), category: candidate.category, paragraphIndex: paragraph.index, textNodeIndex: nodeIndex, start: candidate.start, end: candidate.end, rawText: text.slice(candidate.start, candidate.end), proposedText: candidate.proposed, confidence: candidate.confidence, evidence: candidate.evidence, anchorFingerprint: paragraph.fingerprint, safe: candidate.confidence === 'high' });
+        // Gard: `high` (i time `safe` i zadani odabir) samo za kategoriju koja mijenja iskljucivo razmak.
+        const confidence: TypographyConfidence = candidate.confidence === 'high' && !WHITESPACE_ONLY_CATEGORIES.has(candidate.category) ? 'medium' : candidate.confidence;
+        occurrences.push({ id: hash(`${paragraph.fingerprint}:${nodeIndex}:${candidate.category}:${candidate.start}:${candidate.end}:${candidate.proposed}`), category: candidate.category, paragraphIndex: paragraph.index, textNodeIndex: nodeIndex, start: candidate.start, end: candidate.end, rawText: text.slice(candidate.start, candidate.end), proposedText: candidate.proposed, confidence, evidence: candidate.evidence, anchorFingerprint: paragraph.fingerprint, safe: confidence === 'high' });
       }
       nodeIndex++;
     }
