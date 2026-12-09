@@ -1,5 +1,5 @@
 /**
- * Gardovi Monetizacije V1 (M2), u obliku koji tests/gate-mutations.test.ts moze mutirati.
+ * Gardovi Monetizacije V1 (M2 i M3), u obliku koji tests/gate-mutations.test.ts moze mutirati.
  *
  * Dva ponasajna garda nad cistim funkcijama (snapshot prava pri kupnji, izracun nadogradnje) i
  * jedan staticki nad izvorom dviju Edge funkcija (da se odluka stvarno koristi tamo gdje se naplacuje
@@ -9,13 +9,21 @@
 import type { buildEntitlementInsert } from '../../src/report/webhook';
 import type { quoteUpgrade, readBoundSlotIntact, UpgradeSource, UpgradeTarget } from '../../src/report/upgrade';
 import type { billableMismatch } from '../../src/report/billable-work-type';
-import { unambiguousMismatch } from '../../src/report/work-type-estimate';
 import type { checkoutMismatch } from '../../src/report/checkout';
 import type { entitlementRowFromDb, readAccessRows } from '../../src/report/entitlement-access';
 import { decideReportAccess } from '../../src/report/slot-logic';
 import type { ReferrerRewardDb, runReferrerRewardObligation } from '../../supabase/functions/process-bonus-outbox/referrer-reward';
 import type { referrerRewardSettlement, tryGrantReferrerReward } from '../../supabase/functions/_shared/grant-referrer-reward';
 import { argOf, fakeAdmin, writeOp, type FakeCall } from './fake-supabase';
+import { seededProducts } from './product-seeds';
+import { WORK_TYPE_ORDER, WORK_TYPE_TIERS } from '../../src/report/pricing';
+import { toReportWorkType } from '../../src/report/report-work-type';
+import { profileToReportWorkType } from '../../src/report/work-type-estimate';
+import { slotProductForWorkType } from '../../src/report/rulebook';
+import workTypeScope from '../../data/work-type-scope.json';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { stripTypes } from './reference-parser-guard';
 
 type BuildFn = typeof buildEntitlementInsert;
 type QuoteFn = typeof quoteUpgrade;
@@ -446,26 +454,29 @@ export function entitlementProductFkCount(migrations: readonly { name: string; s
  */
 export function specialistFallbackProblems(billable: typeof billableMismatch, checkout: typeof checkoutMismatch): string[] {
   const problems: string[] = [];
+  // Namjerno pogresan prijedlog: pravilo specijalisticke naslovnice ne smije ovisiti o ubacenoj procjeni.
   const suggest = () => 'diplomski' as const;
-  // Ponasanje UZ prekidac M3 (SPECIALIST_TIER_ENABLED = true), izricito ukljucen.
   for (const nize of ['seminarski', 'zavrsni', 'diplomski'] as const) {
-    const d = billable(nize, { words: 20_000, titleMarker: 'specialist' }, suggest, true);
+    const d = billable(nize, { words: 20_000, titleMarker: 'specialist' }, suggest);
     if (!d.block || d.suggestedWorkType !== 'specijalisticki') {
       problems.push(`repair-docx: specijalisticka naslovnica trosi ${nize} slot (fallback specijalisticki -> nize)`);
     }
   }
-  if (billable('specijalisticki', { words: 20_000, titleMarker: 'specialist' }, suggest, true).block) {
+  if (billable('specijalisticki', { words: 20_000, titleMarker: 'specialist' }, suggest).block) {
     problems.push('specijalisticki rad na specijalistickom pravu je blokiran');
   }
-  if (billable('doktorski', { words: 20_000, titleMarker: 'specialist' }, suggest, true).block) {
+  if (billable('doktorski', { words: 20_000, titleMarker: 'specialist' }, suggest).block) {
     problems.push('visa vrsta rada (doktorski) je blokirana za specijalisticku naslovnicu');
   }
-  const kupnja = checkout('diplomski', { words: 20_000, titleMarker: 'specialist' }, false, true);
+  const kupnja = checkout('diplomski', { words: 20_000, titleMarker: 'specialist' }, false);
   if (!kupnja.block || kupnja.suggestedWorkType !== 'specijalisticki') {
     problems.push('create-checkout: specijalisticka naslovnica kupuje diplomski slot (fallback specijalisticki -> diplomski)');
   }
-  if (checkout('diplomski', { words: 20_000, titleMarker: 'specialist' }, true, true).block) {
+  if (checkout('diplomski', { words: 20_000, titleMarker: 'specialist' }, true).block) {
     problems.push('create-checkout: svjesna potvrda nize vrste vise ne prolazi');
+  }
+  if (checkout('specijalisticki', { words: 20_000, titleMarker: 'specialist' }, false).block) {
+    problems.push('create-checkout: specijalisticki proizvod za specijalisticki rad je blokiran');
   }
   const specKupnja = checkout('specijalisticki', { words: 40_000, titleMarker: 'doctoral' }, false);
   if (!specKupnja.block || specKupnja.suggestedWorkType !== 'doktorski') {
@@ -474,35 +485,113 @@ export function specialistFallbackProblems(billable: typeof billableMismatch, ch
   return problems;
 }
 
+/** Ulaz garda M3: klijentski cjenik i mapiranja kakva ih izvoze produkcijski moduli. */
+interface SpecialistTierInput {
+  order: readonly string[];
+  tiers: Record<string, { workType: string; priceEur: number; windowDays: number } | undefined>;
+  /** `toReportWorkType` iz src/report/report-work-type.ts (klijentsko mapiranje profila). */
+  toReport: (workType: string) => string;
+  /** `profileToReportWorkType` iz src/report/work-type-estimate.ts (procjena na serveru). */
+  estimateMap: (workType: string) => string;
+  /** `reportWorkTypeMap` i `billingTiers` iz data/work-type-scope.json. */
+  scopeMap: Record<string, string>;
+  scopeTiers: readonly string[];
+  /** `slotProductForWorkType` iz src/report/rulebook.ts (proizvod za klijentski checkout). */
+  slotProductFor: (workType: string) => string | null;
+  /** Proizvodi kako ih siju migracije (tests/helpers/product-seeds). */
+  seeds: readonly { row: Record<string, unknown> }[];
+}
+
+/** Tocne vrijednosti iz supabase/migrations/0207_monetizacija_v1.sql (slot_specijalisticki). */
+const SPECIJALISTICKI_SLOT = { id: 'slot_specijalisticki', priceEur: 16.99, windowDays: 21 } as const;
+
+/** Stvarni ulaz garda M3: produkcijski moduli, generirani scope i katalog iz migracija. */
+export function specialistTierLiveInput(): SpecialistTierInput {
+  return {
+    order: WORK_TYPE_ORDER,
+    tiers: WORK_TYPE_TIERS,
+    toReport: toReportWorkType,
+    estimateMap: profileToReportWorkType,
+    scopeMap: workTypeScope.reportWorkTypeMap as Record<string, string>,
+    scopeTiers: workTypeScope.billingTiers,
+    slotProductFor: slotProductForWorkType,
+    seeds: seededProducts(),
+  };
+}
+
 /**
- * PRIJE M3 (krug 4): klijent jos ne nudi `specijalisticki`, pa server po ZADANOM prekidacu ne smije
- * ni predlagati ni blokirati prema toj vrsti. Za cetiri klijentske vrste odluka je doslovno ona
- * prije M2 (unambiguousMismatch uz prijedlog iz klijentske procjene). `enabled` je izvezena
- * vrijednost SPECIALIST_TIER_ENABLED; M3 je mijenja zajedno s klijentom.
+ * Izvrsi STVARNI izvor modula iz src/report, po zelji mutiran u memoriji, pa mutacija mijenja izvor,
+ * a ne rezultat. Uvozi se zamjenjuju predanim `deps` (ime -> vrijednost); vraca izvezene vrijednosti.
  */
-export function specialistTierGateProblems(
-  billable: typeof billableMismatch,
-  checkout: typeof checkoutMismatch,
-  enabled: boolean,
-): string[] {
-  const problems: string[] = [];
-  if (enabled !== false) problems.push('SPECIALIST_TIER_ENABLED je ukljucen prije M3 (klijent specijalisticki jos ne nudi)');
-  const suggest = () => 'diplomski' as const;
-  for (const nize of ['seminarski', 'zavrsni', 'diplomski'] as const) {
-    for (const words of [2_000, 12_000, 20_000]) {
-      const sig = { words, titleMarker: 'specialist' as const };
-      const d = billable(nize, sig, suggest);
-      if (d.suggestedWorkType === 'specijalisticki') {
-        problems.push(`prije M3 server predlaze specijalisticki za ${nize} (prijedlog koji klijent ne moze odabrati)`);
-      }
-      const prije = unambiguousMismatch(nize, sig) ? { block: true, suggestedWorkType: 'diplomski' } : { block: false };
-      if (JSON.stringify(d) !== JSON.stringify(prije)) {
-        problems.push(`prije M3 ${nize} (${words} rijeci, specijalisticka naslovnica) ne odlucuje kao prije M2`);
-      }
-    }
+function loadReportModule(file: string, mutate: (src: string) => string, deps: Record<string, unknown> = {}): Record<string, unknown> {
+  const original = readFileSync(resolve(process.cwd(), 'src', 'report', file), 'utf8').replace(/\r\n/g, '\n');
+  const src = mutate(original);
+  if (src === original) throw new Error(`mutacija nije promijenila src/report/${file}`);
+  // Uvijek esbuild (strip null): isti put na Node 20 i 24. esbuild izvoze skuplja u zavrsni `export { ... };`.
+  const js = stripTypes(src, null).replace(/^import [^;]*;$/gm, '');
+  const lista = /^export \{([^}]*)\};?\s*$/m.exec(js);
+  const exported = lista
+    ? lista[1].split(',').map((x) => x.trim()).filter(Boolean)
+    : [...js.matchAll(/^export (?:const|function) ([A-Za-z_]\w*)/gm)].map((m) => m[1]);
+  const tijelo = lista ? js.replace(lista[0], '') : js;
+  const body = `${tijelo.replace(/^export /gm, '')}\nreturn { ${exported.join(', ')} };`;
+  return new Function(...Object.keys(deps), body)(...Object.values(deps)) as Record<string, unknown>;
+}
+
+/** Ulaz garda M3 u kojem je jedan produkcijski modul (pricing, report-work-type ili rulebook) mutiran. */
+export function specialistTierMutatedInput(file: 'pricing.ts' | 'report-work-type.ts' | 'rulebook.ts', mutate: (src: string) => string): SpecialistTierInput {
+  const ziv = specialistTierLiveInput();
+  if (file === 'pricing.ts') {
+    const m = loadReportModule(file, mutate);
+    return { ...ziv, order: m.WORK_TYPE_ORDER as SpecialistTierInput['order'], tiers: m.WORK_TYPE_TIERS as SpecialistTierInput['tiers'] };
   }
-  const kupnja = checkout('diplomski', { words: 20_000, titleMarker: 'specialist' }, false);
-  if (kupnja.block) problems.push('prije M3 create-checkout blokira diplomski zbog specijalisticke naslovnice');
+  if (file === 'report-work-type.ts') {
+    const m = loadReportModule(file, mutate, { isReportWorkType: (v: unknown) => typeof v === 'string' && v in WORK_TYPE_TIERS });
+    return { ...ziv, toReport: m.toReportWorkType as SpecialistTierInput['toReport'] };
+  }
+  const m = loadReportModule(file, mutate);
+  return { ...ziv, slotProductFor: m.slotProductForWorkType as SpecialistTierInput['slotProductFor'] };
+}
+
+/**
+ * M3 (odluka vlasnika 2026-12-09): specijalisticki je zasebna NAPLACENA razina i u klijentu. Klijent i
+ * baza moraju se slagati u cijeni i prozoru, svako mapiranje profila `specialist` vodi na
+ * `specijalisticki` (nikad na diplomski), a checkout iz klijenta nalazi slot_specijalisticki.
+ */
+export function specialistTierProblems(input: SpecialistTierInput): string[] {
+  const problems: string[] = [];
+  const iDipl = input.order.indexOf('diplomski');
+  const iSpec = input.order.indexOf('specijalisticki');
+  const iDok = input.order.indexOf('doktorski');
+  if (iSpec < 0) problems.push('klijentski izbornik (WORK_TYPE_ORDER) ne nudi specijalisticki');
+  else if (!(iDipl < iSpec && iSpec < iDok)) problems.push('specijalisticki nije izmedju diplomskog i doktorskog u WORK_TYPE_ORDER');
+
+  const tier = input.tiers.specijalisticki;
+  const seed = input.seeds.find((s) => s.row.id === SPECIJALISTICKI_SLOT.id)?.row;
+  if (!seed) problems.push(`${SPECIJALISTICKI_SLOT.id} nije sijan ni u jednoj migraciji`);
+  if (!tier) {
+    problems.push('WORK_TYPE_TIERS nema specijalisticki (nema cijene ni prozora u klijentu)');
+  } else {
+    if (tier.workType !== 'specijalisticki') problems.push(`WORK_TYPE_TIERS.specijalisticki.workType je ${tier.workType}`);
+    if (tier.priceEur !== SPECIJALISTICKI_SLOT.priceEur) problems.push(`klijentska cijena specijalistickog ${tier.priceEur} nije ${SPECIJALISTICKI_SLOT.priceEur}`);
+    if (tier.windowDays !== SPECIJALISTICKI_SLOT.windowDays) problems.push(`klijentski prozor specijalistickog ${tier.windowDays} nije ${SPECIJALISTICKI_SLOT.windowDays} dana`);
+    if (seed && tier.priceEur !== seed.price_eur) problems.push(`klijentska cijena ${tier.priceEur} razlikuje se od baze ${String(seed.price_eur)}`);
+    if (seed && tier.windowDays !== seed.slot_window_days) problems.push(`klijentski prozor ${tier.windowDays} razlikuje se od baze ${String(seed.slot_window_days)}`);
+  }
+  if (seed && seed.work_type !== 'specijalisticki') problems.push(`${SPECIJALISTICKI_SLOT.id} u bazi nosi work_type ${String(seed.work_type)}`);
+
+  const kanali: [string, string][] = [
+    ['toReportWorkType (klijent)', input.toReport('specialist')],
+    ['profileToReportWorkType (procjena)', input.estimateMap('specialist')],
+    ['data/work-type-scope.json reportWorkTypeMap', input.scopeMap.specialist],
+  ];
+  for (const [ime, v] of kanali) {
+    if (v !== 'specijalisticki') problems.push(`${ime}: specialist -> ${String(v)} (fallback umjesto naplate specijalistickog)`);
+  }
+  if (!input.scopeTiers.includes('specijalisticki')) problems.push('data/work-type-scope.json billingTiers nema specijalisticki');
+  if (input.slotProductFor('specijalisticki') !== SPECIJALISTICKI_SLOT.id) {
+    problems.push('klijentski checkout nema proizvod za specijalisticki (slotProductForWorkType)');
+  }
   return problems;
 }
 

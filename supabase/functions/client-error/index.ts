@@ -21,7 +21,7 @@
 // a upravo su te greske najzanimljivije.
 //
 // deno-lint-ignore-file no-explicit-any
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.110.2';
+import { createClient } from 'npm:@supabase/supabase-js@2.110.2';
 import { corsHeadersFor } from '../_shared/cors.ts';
 import { hashClientIpSalted, requireTrustedClientIp } from '../_shared/hash-ip.ts';
 import { readTextBounded } from '../_shared/read-body.ts';

@@ -7,7 +7,7 @@
 // Redoslijed je namjeran: prvo se brise DATOTEKA, pa se oznacava redak. Kad bi bilo obrnuto, pad brisanja bi ostavio
 // kopiju na disku uz redak koji tvrdi da je povucena. Ako brisanje datoteke padne, vracamo 502 i redak ostaje
 // nepovucen, pa korisnik moze ponoviti; nikad ne tvrdimo povlacenje koje se nije dogodilo.
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.110.2';
+import { createClient } from 'npm:@supabase/supabase-js@2.110.2';
 import { corsHeadersFor } from '../_shared/cors.ts';
 
 const SUPABASE_URL = Deno.env.get('SUPABASE_URL')!;
