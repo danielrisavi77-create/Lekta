@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 
-import { jeEsmShOtisak, provjeriSPonavljanjem } from '../scripts/edge-lock-retry.mjs';
+import { izvuciOtiske, jeEsmShOtisak, ocistiPoruku, provjeriSPonavljanjem } from '../scripts/edge-lock-retry.mjs';
 
 // Stvarna poruka iz build-gate (24) loga na #391 (2026-11-29), s ANSI bojama kakve Deno ispisuje u CI-ju.
 const ESC = String.fromCharCode(27);
@@ -66,8 +66,26 @@ describe('edge lock: ponovni pokusaj samo za esm.sh otisak', () => {
 
   it('check-edge-lock.mjs stvarnu provjeru vodi kroz ponavljanje, a selftest ne', () => {
     const izvor = readFileSync(join(import.meta.dirname, '..', 'scripts', 'check-edge-lock.mjs'), 'utf8').replace(/\r/g, '');
-    expect(izvor).toMatch(/^import \{ provjeriSPonavljanjem \} from '\.\/edge-lock-retry\.mjs';$/m);
+    expect(izvor).toMatch(/^import \{ provjeriSPonavljanjem, ocistiPoruku, izvuciOtiske \} from '\.\/edge-lock-retry\.mjs';$/m);
     expect(izvor).toMatch(/^const stvarni = provjeriSPonavljanjem\(\(reload\) => provjeri\(LOCK, reload\)/m);
     expect(izvor).toMatch(/^  const mutiran = provjeri\(kopija\);$/m);
+  });
+});
+
+describe('edge lock: dijagnostika neuspjeha', () => {
+  // CI #415/#416: 800 znakova ispisa pojeli su Download retci, pa se nije vidio ni Specifier.
+  const downloadi = Array.from({ length: 12 }, (_, i) => `${ESC}[0m${ESC}[32mDownload${ESC}[0m https://esm.sh/@supabase/pkg${i}@2.110.2/denonext/pkg.mjs`).join('\n');
+  const PUNA = `${downloadi}\n${ESM_SH}\n  Actual: ${'a'.repeat(64)}\n  Expected: ${'b'.repeat(64)}`;
+
+  it('ocistiPoruku izbacuje Download retke i ANSI, a gresku ostavlja', () => {
+    const cisto = ocistiPoruku(PUNA);
+    expect(cisto).not.toMatch(/Download/);
+    expect(cisto).toMatch(/Specifier: https:\/\/esm\.sh\/tslib@2\.8\.1/);
+    expect(cisto.length).toBeLessThan(800);
+  });
+
+  it('izvuciOtiske cita specifier, stvarni i ocekivani otisak', () => {
+    expect(izvuciOtiske(PUNA)).toEqual({ specifier: 'https://esm.sh/tslib@2.8.1/denonext/tslib.mjs', actual: 'a'.repeat(64), expected: 'b'.repeat(64) });
+    expect(izvuciOtiske(ZASTARIO)).toEqual({ specifier: '', actual: '', expected: '' });
   });
 });

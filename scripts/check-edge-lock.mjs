@@ -22,11 +22,12 @@
 // SELFTEST (`--selftest`) je dokaz da gard grize: nad KOPIJOM locka pokvari jedan otisak i tvrdi
 // da provjera padne. Bez njega bi ovo bio gard koji nitko nije vidio kako reagira.
 import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { provjeriSPonavljanjem } from './edge-lock-retry.mjs';
+import { provjeriSPonavljanjem, ocistiPoruku, izvuciOtiske } from './edge-lock-retry.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const LOCK = path.join(ROOT, "supabase", "functions", "deno.lock");
@@ -85,10 +86,32 @@ if (process.argv.includes('--selftest')) {
 // Selftest iznad NAMJERNO nema ponovni pokusaj: pokvaren otisak mora pasti iz prve. Stvarna provjera
 // ponavlja SAMO esm.sh integrity gresku (vidi edge-lock-retry.mjs), jer esm.sh za isti URL zna
 // posluziti drugu varijantu; prolaz i dalje trazi sadrzaj jednak zakljucanom.
+/** Na esm.sh otisku ispisuje sto esm.sh SADA posluzuje za pogodjeni URL; samo dijagnostika, ne mijenja ishod. */
+async function dijagnostika(poruka, deno) {
+  const { specifier, actual, expected } = izvuciOtiske(poruka);
+  if (!specifier.startsWith('https://esm.sh/')) return;
+  console.error(`[edge-lock] specifier: ${specifier}\n  actual:   ${actual}\n  expected: ${expected}`);
+  try {
+    const ua = `Deno/${deno.match(/deno (\S+)/)?.[1] ?? '2'}`;
+    const r = await fetch(specifier, { headers: { 'user-agent': ua } });
+    const tijelo = Buffer.from(await r.arrayBuffer());
+    const sha = createHash('sha256').update(tijelo).digest('hex');
+    const zaglavlja = ['cf-ray', 'cf-cache-status', 'age', 'last-modified', 'etag', 'x-esm-id', 'x-esm-path', 'content-length']
+      .map((h) => `${h}=${r.headers.get(h) ?? '-'}`).join(' ');
+    console.error(`  svjez dohvat (${ua}): status ${r.status}, ${tijelo.length} B, sha256 ${sha} (${sha === expected ? 'jednak zakljucanom' : 'RAZLICIT od zakljucanog'})\n  ${zaglavlja}`);
+    console.error(`  pocetak: ${JSON.stringify(tijelo.subarray(0, 200).toString('utf8'))}`);
+  } catch (e) {
+    console.error(`  svjez dohvat nije uspio: ${e.message}`);
+  }
+}
+
 const stvarni = provjeriSPonavljanjem((reload) => provjeri(LOCK, reload), { javi: (m) => console.error(m) });
 if (!stvarni.ok) {
   console.error('[edge-lock] FAIL: tranzitivni graf se ne slaze s `deno.lock`.');
-  console.error(stvarni.poruka.slice(0, 800));
+  // `deno install` ispisuje `Download` redak za svaki modul PRIJE greske, pa je rez na 800 znakova
+  // (CI #415, #416) odrezao bas redak sa Specifierom. Downloadi se izbacuju, greska ostaje.
+  console.error(ocistiPoruku(stvarni.poruka).slice(0, 1600));
+  await dijagnostika(stvarni.poruka, probe);
   console.error('  Ako je promjena namjerna: `deno install --entrypoint supabase/functions/*/index.ts --lock=deno.lock` pa commitaj lock.');
   process.exit(1);
 }
