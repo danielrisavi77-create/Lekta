@@ -37,6 +37,7 @@
     "gen:worktype-scope": "node scripts/generate-work-type-scope.mjs",
     "docx-smoke": "vite-node scripts/docx-smoke.mts",
     "measure:false-findings": "vite-node scripts/false-findings-corpus.mts",
+    "measure:analysis-speed": "vite-node scripts/measure-analysis-speed.mts",
     "corpus:inventory": "vite-node tests/corpus/cli/inventory.ts",
     "corpus:coverage": "vite-node tests/corpus/cli/coverage.ts",
     "corpus:export": "vite-node tests/corpus/cli/export.ts",
