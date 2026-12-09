@@ -21,12 +21,13 @@
       "machineCheckable": true,
       "authority": "program-page",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Nije bodovano: citat spaja vise stavki popisa (odvojeni odlomci snimke), nije doslovan podniz jednog odlomka."
     },
     {
       "ruleId": "ffos-knjizevnost-doktorski--font",
       "sourceId": "ffos-knjizevnost-upute-doktorski-2022",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 2",
       "quote": "osim gdje je drugačije navedeno, upotrebljava se Times New Roman 12",
       "modality": "directive",
       "scope": "body",
@@ -39,30 +40,42 @@
       "label": "Font",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "0939805ada78a2a585b8256f745296b9099260460f50e4dede11b3135a766237",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "ffos-knjizevnost-doktorski--font-size",
       "sourceId": "ffos-knjizevnost-upute-doktorski-2022",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 2",
       "quote": "osim gdje je drugačije navedeno, upotrebljava se Times New Roman 12",
       "modality": "directive",
       "scope": "body",
       "modalitySource": "mechanical",
       "checkId": "font-size",
-      "value": 12,
+      "value": [
+        12
+      ],
       "category": "format",
       "label": "Velicina slova",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "0939805ada78a2a585b8256f745296b9099260460f50e4dede11b3135a766237",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "ffos-knjizevnost-doktorski--line-spacing",
       "sourceId": "ffos-knjizevnost-upute-doktorski-2022",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 2",
       "quote": "Prored: 1,5 redak",
       "modality": "directive",
       "scope": "body",
@@ -73,13 +86,18 @@
       "label": "Prored",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "0939805ada78a2a585b8256f745296b9099260460f50e4dede11b3135a766237",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "ffos-knjizevnost-doktorski--justify",
       "sourceId": "ffos-knjizevnost-upute-doktorski-2022",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 3",
       "quote": "Poravnanje: obostrano.",
       "modality": "directive",
       "scope": "body",
@@ -90,13 +108,18 @@
       "label": "Obostrano poravnanje",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "0939805ada78a2a585b8256f745296b9099260460f50e4dede11b3135a766237",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "ffos-knjizevnost-doktorski--paper-size",
       "sourceId": "ffos-knjizevnost-upute-doktorski-2022",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 2",
       "quote": "Disertacija treba biti ispisana na papiru formata A4 (210x297).",
       "modality": "obligation",
       "scope": "whole",
@@ -107,13 +130,18 @@
       "label": "Format papira",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "0939805ada78a2a585b8256f745296b9099260460f50e4dede11b3135a766237",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "ffos-knjizevnost-doktorski--page-numbers",
       "sourceId": "ffos-knjizevnost-upute-doktorski-2022",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 4",
       "quote": "Stranice moraju biti numerirane. Broje se stranice od uvoda do kraja rada.",
       "modality": "obligation",
       "scope": "whole",
@@ -124,8 +152,13 @@
       "label": "Numeracija stranica",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "0939805ada78a2a585b8256f745296b9099260460f50e4dede11b3135a766237",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     }
   ]
 }

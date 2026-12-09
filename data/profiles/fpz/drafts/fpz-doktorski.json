@@ -10,16 +10,23 @@
       "scope": "body",
       "modalitySource": "agent-read",
       "checkId": "font-size",
-      "value": 12,
+      "value": [
+        12
+      ],
       "category": "format",
       "label": "Veličina slova",
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "unizg-dr08-doktorski-2025",
-      "sourcePage": null,
+      "sourcePage": "odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06)",
       "quote": "Veličina pisma: 12 tipografskih točaka",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "2bbd3be0b660b49e4dfd5ef35a2438b338c4708b395946a8934cff9c4f8344a0",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 8): bodovano po novom DR.08 (25-02-06); citat doslovno potvrdjen u snimci."
     },
     {
       "ruleId": "fpz-doktorski--line-spacing",
@@ -33,10 +40,15 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "unizg-dr08-doktorski-2025",
-      "sourcePage": null,
+      "sourcePage": "odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06)",
       "quote": "Prored: 1,5 redak",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "2bbd3be0b660b49e4dfd5ef35a2438b338c4708b395946a8934cff9c4f8344a0",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 8): bodovano po novom DR.08 (25-02-06); citat doslovno potvrdjen u snimci."
     },
     {
       "ruleId": "fpz-doktorski--margins",
@@ -55,10 +67,15 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "unizg-dr08-doktorski-2025",
-      "sourcePage": null,
-      "quote": "Lijeva i desna margina: 2,5 cm",
-      "status": "draft",
-      "scored": false
+      "sourcePage": "odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06)",
+      "quote": "Lijeva i desna margina: 2,5 cm Gornja i donja margina: 2,5 cm",
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "2bbd3be0b660b49e4dfd5ef35a2438b338c4708b395946a8934cff9c4f8344a0",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 8): bodovano po novom DR.08 (25-02-06); citat doslovno potvrdjen u snimci. Citat obuhvaca dvije susjedne stavke popisa 'Postavke stranice' (lijeva/desna i gornja/donja); u tekstu koji gate cita za .doc je neprekinut podniz. Margine izrijekom bodovane odlukom 8."
     },
     {
       "ruleId": "fpz-doktorski--paper-size",
@@ -72,10 +89,15 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "unizg-dr08-doktorski-2025",
-      "sourcePage": null,
+      "sourcePage": "uvodni dio, prije odjeljka 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06)",
       "quote": "Rad treba biti ispisan na papiru formata A4 (210 mm x 297 mm).",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "2bbd3be0b660b49e4dfd5ef35a2438b338c4708b395946a8934cff9c4f8344a0",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 8): bodovano po novom DR.08 (25-02-06); citat doslovno potvrdjen u snimci."
     },
     {
       "ruleId": "fpz-doktorski--page-numbers",
@@ -89,10 +111,15 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "unizg-dr08-doktorski-2025",
-      "sourcePage": null,
+      "sourcePage": "uvodni dio, prije odjeljka 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06)",
       "quote": "Stranice trebaju biti numerirane.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "2bbd3be0b660b49e4dfd5ef35a2438b338c4708b395946a8934cff9c4f8344a0",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 8): bodovano po novom DR.08 (25-02-06); citat doslovno potvrdjen u snimci."
     },
     {
       "ruleId": "fpz-doktorski--page-number-start-at-intro",
@@ -106,10 +133,15 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "unizg-dr08-doktorski-2025",
-      "sourcePage": null,
+      "sourcePage": "uvodni dio, prije odjeljka 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06)",
       "quote": "Broje se sve stranice od Uvoda do kraja rada.",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "2bbd3be0b660b49e4dfd5ef35a2438b338c4708b395946a8934cff9c4f8344a0",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 8): bodovano po novom DR.08 (25-02-06); citat doslovno potvrdjen u snimci."
     },
     {
       "ruleId": "fpz-doktorski--font",
@@ -128,7 +160,8 @@
       "sourcePage": null,
       "quote": "Font (tip pisma): obavezna potpora svih hrvatskih znakova (npr. Times New Roman)",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Nije bodovano: novi DR.08 navodi Times New Roman samo kao primjer ('npr.'), odluka vlasnika 2026-12-09 (odluka 8)."
     },
     {
       "ruleId": "fpz-doktorski--toc",
@@ -145,7 +178,8 @@
       "sourcePage": null,
       "quote": "Rad mora sadržavati:",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Nije bodovano: citat je samo naslov popisa ('... sadrzavati:'), sam popis nije u citatu."
     },
     {
       "ruleId": "fpz-doktorski--required-sections",
@@ -173,7 +207,8 @@
       "sourcePage": null,
       "quote": "Rad mora sadržavati:",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Nije bodovano: citat je samo naslov popisa ('... sadrzavati:'), sam popis nije u citatu."
     }
   ]
 }

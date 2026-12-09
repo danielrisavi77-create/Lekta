@@ -21,12 +21,13 @@
       "machineCheckable": true,
       "authority": "program-page",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Nije bodovano: citat spaja vise stavki popisa (odvojeni odlomci snimke), nije doslovan podniz jednog odlomka."
     },
     {
       "ruleId": "ffos-pedagogija-doktorski--font",
       "sourceId": "ffos-pedagogija-upute-doktorski-2022",
-      "sourcePage": null,
+      "sourcePage": "odjeljak o parametrima oblika dokumenta u Wordu (Upute za oblikovanje doktorskoga rada, Pedagogija 2022)",
       "quote": "osim gdje je drugačije navedeno, upotrebljava se Times New Roman 12",
       "modality": "directive",
       "scope": "body",
@@ -39,30 +40,42 @@
       "label": "Font",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "30ff44a6c1e1a7dfdec5600ab084ab15e1fefb495cbdb6d91d59e9158f9ea4f7",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "ffos-pedagogija-doktorski--font-size",
       "sourceId": "ffos-pedagogija-upute-doktorski-2022",
-      "sourcePage": null,
+      "sourcePage": "odjeljak o parametrima oblika dokumenta u Wordu (Upute za oblikovanje doktorskoga rada, Pedagogija 2022)",
       "quote": "osim gdje je drugačije navedeno, upotrebljava se Times New Roman 12",
       "modality": "directive",
       "scope": "body",
       "modalitySource": "mechanical",
       "checkId": "font-size",
-      "value": 12,
+      "value": [
+        12
+      ],
       "category": "format",
       "label": "Velicina slova",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "30ff44a6c1e1a7dfdec5600ab084ab15e1fefb495cbdb6d91d59e9158f9ea4f7",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "ffos-pedagogija-doktorski--line-spacing",
       "sourceId": "ffos-pedagogija-upute-doktorski-2022",
-      "sourcePage": null,
+      "sourcePage": "odjeljak o parametrima oblika dokumenta u Wordu (Upute za oblikovanje doktorskoga rada, Pedagogija 2022)",
       "quote": "Prored: 1,5 redak",
       "modality": "directive",
       "scope": "body",
@@ -73,13 +86,18 @@
       "label": "Prored",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "30ff44a6c1e1a7dfdec5600ab084ab15e1fefb495cbdb6d91d59e9158f9ea4f7",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "ffos-pedagogija-doktorski--justify",
       "sourceId": "ffos-pedagogija-upute-doktorski-2022",
-      "sourcePage": null,
+      "sourcePage": "odjeljak o parametrima oblika dokumenta u Wordu (Upute za oblikovanje doktorskoga rada, Pedagogija 2022)",
       "quote": "Poravnanje: obostrano.",
       "modality": "directive",
       "scope": "body",
@@ -90,8 +108,13 @@
       "label": "Obostrano poravnanje",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "30ff44a6c1e1a7dfdec5600ab084ab15e1fefb495cbdb6d91d59e9158f9ea4f7",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     }
   ]
 }

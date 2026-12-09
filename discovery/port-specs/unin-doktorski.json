@@ -50,7 +50,7 @@
         "requireToc": true
       },
       "facts": [],
-      "note": "Sveucilisni obrazac 12 (bez datuma). Tehnicka obrada: A4, Times New Roman 12, prored 1,5, margine 2,5 cm, sve stranice numerirane u donjem desnom kutu (predtekst rimski, tekst arapski). Korice imaju drugacije postavke (Arial 16, margine 3 cm), izuzete. Vrijedi za monografiju i skandinavski model. Citiranje prepusteno literaturi struke. Nacrt: status draft, scored false; modalitet strojno iz formulacije izvora.",
+      "note": "Sveucilisni obrazac 12 (bez datuma). Tehnicka obrada: A4, Times New Roman 12, prored 1,5, margine 2,5 cm, sve stranice numerirane u donjem desnom kutu (predtekst rimski, tekst arapski). Korice imaju drugacije postavke (Arial 16, margine 3 cm), izuzete. Vrijedi za monografiju i skandinavski model. Citiranje prepusteno literaturi struke. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
       "sources": [
         {
           "title": "Upute o izradi i opremanju doktorskih radova Sveucilista Sjever (Obrazac 12)",

@@ -17,10 +17,13 @@
       "sourceId": "kbfst-pravilnik-pds-izmjene-2022",
       "sourcePage": "PDF str. 19, Pojedinosti o tehnickim postavkama pisanoga licencijatskog/doktorskog rada",
       "quote": "Times New Roman, 12",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "034da6709d5d00cb5ee819a2ada03269f895df5079fe99ed463f2e640f05001c",
-      "lastVerified": null
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "kbfst-doktorski--font-size",
@@ -38,10 +41,13 @@
       "sourceId": "kbfst-pravilnik-pds-izmjene-2022",
       "sourcePage": "PDF str. 19, Pojedinosti o tehnickim postavkama pisanoga licencijatskog/doktorskog rada",
       "quote": "Times New Roman, 12",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "034da6709d5d00cb5ee819a2ada03269f895df5079fe99ed463f2e640f05001c",
-      "lastVerified": null
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "kbfst-doktorski--line-spacing",
@@ -57,10 +63,13 @@
       "sourceId": "kbfst-pravilnik-pds-izmjene-2022",
       "sourcePage": "PDF str. 19, Pojedinosti o tehnickim postavkama pisanoga licencijatskog/doktorskog rada",
       "quote": "prored: 1,5",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "034da6709d5d00cb5ee819a2ada03269f895df5079fe99ed463f2e640f05001c",
-      "lastVerified": null
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "kbfst-doktorski--toc",
@@ -76,10 +85,13 @@
       "sourceId": "kbfst-pravilnik-pds-izmjene-2022",
       "sourcePage": "PDF str. 19, Pojedinosti o tehnickim postavkama pisanoga licencijatskog/doktorskog rada",
       "quote": "paginirani sadržaj",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "034da6709d5d00cb5ee819a2ada03269f895df5079fe99ed463f2e640f05001c",
-      "lastVerified": null
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     }
   ]
 }

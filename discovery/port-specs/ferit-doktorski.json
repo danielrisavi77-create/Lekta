@@ -47,7 +47,7 @@
         "requireToc": true
       },
       "facts": [],
-      "note": "Fakultetske upute bez datuma (naslovna stranica jos nosi naziv \"Elektrotehnicki fakultet\"). Obrada teksta: A4, numeracija uz desnu marginu od prvog poglavlja, prored \"1,5 pt\" (sic), font \"Times Roman 12 pt\", margine lijeva 25 mm, desna 20 mm, gornja i donja 25 mm. Naziv fonta \"Times Roman\" ne mapira se na instalirani font pa je checkId font izostavljen; prored je u izvoru napisan s mjernom jedinicom \"pt\" (vjerojatno redak). Provjeriti postoji li novija verzija (Pravilnik o poslijediplomskim studijima 2023 nije mijenjao ove upute). Nacrt: status draft, scored false; modalitet strojno iz formulacije izvora.",
+      "note": "Fakultetske upute bez datuma (naslovna stranica jos nosi naziv \"Elektrotehnicki fakultet\"). Obrada teksta: A4, numeracija uz desnu marginu od prvog poglavlja, prored \"1,5 pt\" (sic), font \"Times Roman 12 pt\", margine lijeva 25 mm, desna 20 mm, gornja i donja 25 mm. Naziv fonta \"Times Roman\" ne mapira se na instalirani font pa je checkId font izostavljen; prored je u izvoru napisan s mjernom jedinicom \"pt\" (vjerojatno redak). Provjeriti postoji li novija verzija (Pravilnik o poslijediplomskim studijima 2023 nije mijenjao ove upute). Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
       "sources": [
         {
           "title": "Upute za izradu doktorskog rada (FERIT Osijek)",

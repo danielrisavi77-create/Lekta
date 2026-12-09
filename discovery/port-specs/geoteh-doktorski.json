@@ -2,7 +2,7 @@
   "faculty": "geoteh",
   "unit": null,
   "catalogPrograms": [
-    "Doktorski studij Inženjerstvo okoliša"
+    "Inženjerstvo okoliša"
   ],
   "sources": [
     {
@@ -63,7 +63,7 @@
       "id": "geoteh-doktorski",
       "unitId": "geoteh",
       "programs": [
-        "Doktorski studij Inženjerstvo okoliša"
+        "Inženjerstvo okoliša"
       ],
       "workTypes": [
         "doctoral"
@@ -74,7 +74,7 @@
       "documentDate": "2025-02-06",
       "rules": {},
       "facts": [],
-      "note": "NACRT (draft, scored false). Fakultetski pravilnik (2021) je skeniran s losim tekstnim slojem: treba OCR; iz njega nema nacrta. Citati dolaze iz DR.08 (2025).",
+      "note": "Fakultetski pravilnik (2021) je skeniran s losim tekstnim slojem: treba OCR; iz njega nema nacrta. Citati dolaze iz DR.08 (2025). Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
       "sources": [
         {
           "title": "Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)",

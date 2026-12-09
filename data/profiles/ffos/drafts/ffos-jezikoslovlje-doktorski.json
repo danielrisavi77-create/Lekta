@@ -21,12 +21,13 @@
       "machineCheckable": true,
       "authority": "program-page",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Nije bodovano: citat spaja vise stavki popisa (odvojeni odlomci snimke), nije doslovan podniz jednog odlomka."
     },
     {
       "ruleId": "ffos-jezikoslovlje-doktorski--font",
       "sourceId": "ffos-jezikoslovlje-upute-doktorski-2021",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 2",
       "quote": "osim gdje je drugačije navedeno, upotrebljava se Times New Roman 12",
       "modality": "directive",
       "scope": "body",
@@ -39,30 +40,42 @@
       "label": "Font",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "4110c85c5185dcfd885801439403a187e4cd7ae20539c96552c4624f6794ac1f",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "ffos-jezikoslovlje-doktorski--font-size",
       "sourceId": "ffos-jezikoslovlje-upute-doktorski-2021",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 2",
       "quote": "osim gdje je drugačije navedeno, upotrebljava se Times New Roman 12",
       "modality": "directive",
       "scope": "body",
       "modalitySource": "mechanical",
       "checkId": "font-size",
-      "value": 12,
+      "value": [
+        12
+      ],
       "category": "format",
       "label": "Velicina slova",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "4110c85c5185dcfd885801439403a187e4cd7ae20539c96552c4624f6794ac1f",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "ffos-jezikoslovlje-doktorski--line-spacing",
       "sourceId": "ffos-jezikoslovlje-upute-doktorski-2021",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 2",
       "quote": "Prored: 1,5 redak",
       "modality": "directive",
       "scope": "body",
@@ -73,13 +86,18 @@
       "label": "Prored",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "4110c85c5185dcfd885801439403a187e4cd7ae20539c96552c4624f6794ac1f",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "ffos-jezikoslovlje-doktorski--justify",
       "sourceId": "ffos-jezikoslovlje-upute-doktorski-2021",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 2",
       "quote": "Poravnanje: obostrano.",
       "modality": "directive",
       "scope": "body",
@@ -90,8 +108,13 @@
       "label": "Obostrano poravnanje",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "4110c85c5185dcfd885801439403a187e4cd7ae20539c96552c4624f6794ac1f",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     }
   ]
 }

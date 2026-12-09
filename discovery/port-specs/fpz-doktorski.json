@@ -61,7 +61,7 @@
       "documentDate": "2025-02-06",
       "rules": {},
       "facts": [],
-      "note": "NACRT (draft, scored false). Fakultetski Pravilnik o doktorskom studiju (www25.fpz.hr, 2026-04) nije dohvatljiv (HTTP 403 za automatizirani pristup), pa nije snimljen. Profil se oslanja na sveucilisni Pravilnik (cl. 15. st. 3.) i obrazac DR.08. Treba rucno provjeriti ima li FPZ vlastite strozje upute.",
+      "note": "Fakultetski Pravilnik o doktorskom studiju (www25.fpz.hr, 2026-04) nije dohvatljiv (HTTP 403 za automatizirani pristup), pa nije snimljen. Profil se oslanja na sveucilisni Pravilnik (cl. 15. st. 3.) i obrazac DR.08. Treba rucno provjeriti ima li FPZ vlastite strozje upute. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
       "sources": [
         {
           "title": "Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)",

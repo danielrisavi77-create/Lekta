@@ -17,10 +17,13 @@
       "sourceId": "fgag-obrazac1-tehnicka-obrada-doktorski-2016",
       "sourcePage": "predlozak, poglavlje 1 Uvodni dio (uputa o velicini pisma i proredu)",
       "quote": "a za tekst 12 tipografskih točaka",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "3575e753f953003fab6655fcc274b4b2b3e5c50f2c321bb1452b321fb0150e7c",
-      "lastVerified": null
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "fgag-doktorski--line-spacing",
@@ -36,10 +39,13 @@
       "sourceId": "fgag-obrazac1-tehnicka-obrada-doktorski-2016",
       "sourcePage": "predlozak, poglavlje 1 Uvodni dio (uputa o velicini pisma i proredu)",
       "quote": "Veličina proreda u tekstu treba biti 1.5 redak.",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "3575e753f953003fab6655fcc274b4b2b3e5c50f2c321bb1452b321fb0150e7c",
-      "lastVerified": null
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     }
   ]
 }

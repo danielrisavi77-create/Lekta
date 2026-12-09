@@ -4,9 +4,9 @@
     {
       "ruleId": "foozos-doktorski--font",
       "sourceId": "foozos-upute-doktorski-2026",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 1",
       "quote": "Tip pisma (font): obavezna potpora svih hrvatskih znakova – preporučuje se Times New Roman",
-      "modality": "recommendation",
+      "modality": "obligation",
       "scope": "body",
       "modalitySource": "mechanical",
       "checkId": "font",
@@ -17,30 +17,42 @@
       "label": "Font",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "3fa6c5a79be1337500fe42e07c95bb3bc831f56852ef888155339d51cc0f5994",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash. Izvor kaze preporuka (preporučuje se); po odluci vlasnika 6 bodovano s modalitetom obligation."
     },
     {
       "ruleId": "foozos-doktorski--font-size",
       "sourceId": "foozos-upute-doktorski-2026",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 1",
       "quote": "Veličina pisma: 12 tipografskih točaka",
       "modality": "directive",
       "scope": "body",
       "modalitySource": "mechanical",
       "checkId": "font-size",
-      "value": 12,
+      "value": [
+        12
+      ],
       "category": "format",
       "label": "Velicina slova",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "3fa6c5a79be1337500fe42e07c95bb3bc831f56852ef888155339d51cc0f5994",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "foozos-doktorski--line-spacing",
       "sourceId": "foozos-upute-doktorski-2026",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 1",
       "quote": "Prored: 1,5 redak",
       "modality": "directive",
       "scope": "body",
@@ -51,13 +63,18 @@
       "label": "Prored",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "3fa6c5a79be1337500fe42e07c95bb3bc831f56852ef888155339d51cc0f5994",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "foozos-doktorski--margins",
       "sourceId": "foozos-upute-doktorski-2026",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 1",
       "quote": "Lijeva i desna margina: 2,5 cm Gornja i donja margina: 2,5 cm",
       "modality": "directive",
       "scope": "whole",
@@ -73,13 +90,18 @@
       "label": "Margine",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "3fa6c5a79be1337500fe42e07c95bb3bc831f56852ef888155339d51cc0f5994",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "foozos-doktorski--paper-size",
       "sourceId": "foozos-upute-doktorski-2026",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 3",
       "quote": "tiskan kompjuterskim pisačem na papiru formata A-4 (21x29,7 cm)",
       "modality": "directive",
       "scope": "whole",
@@ -90,13 +112,18 @@
       "label": "Format papira",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "3fa6c5a79be1337500fe42e07c95bb3bc831f56852ef888155339d51cc0f5994",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "foozos-doktorski--page-numbers",
       "sourceId": "foozos-upute-doktorski-2026",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 1",
       "quote": "Tekst se tiska jednostrano ili obostrano, a stranice trebaju biti numerirane.",
       "modality": "obligation",
       "scope": "whole",
@@ -107,13 +134,18 @@
       "label": "Numeracija stranica",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "3fa6c5a79be1337500fe42e07c95bb3bc831f56852ef888155339d51cc0f5994",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "foozos-doktorski--toc",
       "sourceId": "foozos-upute-doktorski-2026",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 1",
       "quote": "Sadržaj (predstavlja brojčano-tekstualni pregled poglavlja i potpoglavlja doktorskog rada)",
       "modality": "obligation",
       "scope": "whole",
@@ -124,13 +156,18 @@
       "label": "Sadrzaj",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "3fa6c5a79be1337500fe42e07c95bb3bc831f56852ef888155339d51cc0f5994",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "foozos-doktorski--citation-style",
       "sourceId": "foozos-upute-doktorski-2026",
-      "sourcePage": null,
+      "sourcePage": "PDF str. 2",
       "quote": "Literatura (APA)",
       "modality": "obligation",
       "scope": "whole",
@@ -141,8 +178,13 @@
       "label": "Stil citiranja",
       "machineCheckable": false,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "3fa6c5a79be1337500fe42e07c95bb3bc831f56852ef888155339d51cc0f5994",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     }
   ]
 }

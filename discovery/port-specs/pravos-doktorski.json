@@ -49,7 +49,7 @@
         "requirePageNumbers": true
       },
       "facts": [],
-      "note": "Upute doktorskog studija Pravo (bez datuma). Postavke stranice: A4, font Times New Roman (preporuceno, obavezna samo potpora hrvatskih znakova), 12 tocaka, prored 1,5, margine 2,5 cm; stranice se numeriraju arapskim brojkama od Uvoda (donji desni kut je preporuka, naslovna se ne numerira). Uz upute postoji Hodogram predaje i ocjene disertacije (file=5236), procesni dokument bez format-pravila, nije snimljen. Nacrt: status draft, scored false; modalitet strojno iz formulacije izvora.",
+      "note": "Upute doktorskog studija Pravo (bez datuma). Postavke stranice: A4, font Times New Roman (preporuceno, obavezna samo potpora hrvatskih znakova), 12 tocaka, prored 1,5, margine 2,5 cm; stranice se numeriraju arapskim brojkama od Uvoda (donji desni kut je preporuka, naslovna se ne numerira). Uz upute postoji Hodogram predaje i ocjene disertacije (file=5236), procesni dokument bez format-pravila, nije snimljen. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
       "sources": [
         {
           "title": "Upute za oblikovanje doktorske disertacije, Poslijediplomski sveucilisni (doktorski) studij Pravo (Pravni fakultet Osijek)",

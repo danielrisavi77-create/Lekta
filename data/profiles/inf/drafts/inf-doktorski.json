@@ -22,7 +22,8 @@
       "status": "draft",
       "scored": false,
       "verifiedHash": "ec78e920d90d13e7adb0ca0babc897d17ad2cd14457c3af5dd5384436912c4be",
-      "lastVerified": null
+      "lastVerified": null,
+      "note": "Nije bodovano: izvor ne propisuje font nego otvoren izbor ('preporučuje se Arial, Times New Roman, Calibri ili sl.')."
     },
     {
       "ruleId": "inf-doktorski--font-size",
@@ -40,10 +41,13 @@
       "sourceId": "uniri-upute-doktorski-2024",
       "sourcePage": "PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica",
       "quote": "Veličina pisma: 12 tipografskih točaka s proredom od 1,15 retka",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "ec78e920d90d13e7adb0ca0babc897d17ad2cd14457c3af5dd5384436912c4be",
-      "lastVerified": null
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "inf-doktorski--line-spacing",
@@ -59,10 +63,13 @@
       "sourceId": "uniri-upute-doktorski-2024",
       "sourcePage": "PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica",
       "quote": "Veličina pisma: 12 tipografskih točaka s proredom od 1,15 retka",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "ec78e920d90d13e7adb0ca0babc897d17ad2cd14457c3af5dd5384436912c4be",
-      "lastVerified": null
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "inf-doktorski--margins",
@@ -83,10 +90,13 @@
       "sourceId": "uniri-upute-doktorski-2024",
       "sourcePage": "PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica",
       "quote": "Lijeva i desna margina: 3 cm. Gornja i donja margina: 3 cm.",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "ec78e920d90d13e7adb0ca0babc897d17ad2cd14457c3af5dd5384436912c4be",
-      "lastVerified": null
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "inf-doktorski--page-numbers",
@@ -102,10 +112,13 @@
       "sourceId": "uniri-upute-doktorski-2024",
       "sourcePage": "PDF str. 10, odjeljak 2.3 Tehnicka obrada",
       "quote": "a stranice moraju biti numerirane",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "ec78e920d90d13e7adb0ca0babc897d17ad2cd14457c3af5dd5384436912c4be",
-      "lastVerified": null
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "inf-doktorski--page-number-start-at-intro",
@@ -121,10 +134,13 @@
       "sourceId": "uniri-upute-doktorski-2024",
       "sourcePage": "PDF str. 10, odjeljak 2.3 Tehnicka obrada",
       "quote": "Arapskim brojevima numeriraju se sve stranice od Uvoda do kraja rada",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "ec78e920d90d13e7adb0ca0babc897d17ad2cd14457c3af5dd5384436912c4be",
-      "lastVerified": null
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     }
   ]
 }

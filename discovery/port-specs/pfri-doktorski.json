@@ -47,7 +47,7 @@
         "requirePageNumbers": true
       },
       "facts": [],
-      "note": "Iz sveucilisnih Uputa za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024). Fakultet nije provjeren za vlastitu strozu uputu; pravilnici RITEH, PFRI i fizike izrijekom delegiraju oblik disertacije na te Upute. Font je preporuka (\"preporucuje se ... ili sl.\"), ostale postavke stranice su propisane. A4 nije naveden pa nema paper-size pravila. Nacrt, scored false. Nacrt: bodovanje nije odobreno.",
+      "note": "Iz sveucilisnih Uputa za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024). Fakultet nije provjeren za vlastitu strozu uputu; pravilnici RITEH, PFRI i fizike izrijekom delegiraju oblik disertacije na te Upute. Font je preporuka (\"preporucuje se ... ili sl.\"), ostale postavke stranice su propisane. A4 nije naveden pa nema paper-size pravila. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
       "sources": [
         {
           "title": "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)",

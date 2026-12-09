@@ -4,7 +4,7 @@
     {
       "ruleId": "unin-doktorski--paper-size",
       "sourceId": "unin-upute-doktorski-obrazac12",
-      "sourcePage": null,
+      "sourcePage": "odjeljak 4. Graficko opremanje doktorskog rada - monografija (Obrazac 12)",
       "quote": "Doktorski rad tiska se računalnim pisačem na papiru formata A4 (21x29,7 cm) i uvezuje.",
       "modality": "directive",
       "scope": "whole",
@@ -15,13 +15,18 @@
       "label": "Format papira",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "e0e48490642c613ac0f498cf691219db052123d08c9b1d3ac05f20fc0ad78079",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "unin-doktorski--font",
       "sourceId": "unin-upute-doktorski-obrazac12",
-      "sourcePage": null,
+      "sourcePage": "odjeljak 8. Tehnicka obrada doktorskog rada, Postavke stranice (Obrazac 12)",
       "quote": "Font (tip pisma): obavezna potpora svih hrvatskih znakova – Times New Roman",
       "modality": "directive",
       "scope": "body",
@@ -34,30 +39,42 @@
       "label": "Font",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "e0e48490642c613ac0f498cf691219db052123d08c9b1d3ac05f20fc0ad78079",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "unin-doktorski--font-size",
       "sourceId": "unin-upute-doktorski-obrazac12",
-      "sourcePage": null,
+      "sourcePage": "odjeljak 8. Tehnicka obrada doktorskog rada, Postavke stranice (Obrazac 12)",
       "quote": "Veličina pisma: 12 tipografskih točaka",
       "modality": "directive",
       "scope": "body",
       "modalitySource": "mechanical",
       "checkId": "font-size",
-      "value": 12,
+      "value": [
+        12
+      ],
       "category": "format",
       "label": "Velicina slova",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "e0e48490642c613ac0f498cf691219db052123d08c9b1d3ac05f20fc0ad78079",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "unin-doktorski--line-spacing",
       "sourceId": "unin-upute-doktorski-obrazac12",
-      "sourcePage": null,
+      "sourcePage": "odjeljak 8. Tehnicka obrada doktorskog rada, Postavke stranice (Obrazac 12)",
       "quote": "Prored: 1,5 redak",
       "modality": "directive",
       "scope": "body",
@@ -68,8 +85,13 @@
       "label": "Prored",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "e0e48490642c613ac0f498cf691219db052123d08c9b1d3ac05f20fc0ad78079",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "unin-doktorski--margins",
@@ -91,12 +113,13 @@
       "machineCheckable": true,
       "authority": "program-page",
       "status": "draft",
-      "scored": false
+      "scored": false,
+      "note": "Nije bodovano: citat spaja vise stavki popisa (odvojeni odlomci snimke), nije doslovan podniz jednog odlomka."
     },
     {
       "ruleId": "unin-doktorski--page-numbers",
       "sourceId": "unin-upute-doktorski-obrazac12",
-      "sourcePage": null,
+      "sourcePage": "odjeljak 8. Tehnicka obrada doktorskog rada (Obrazac 12)",
       "quote": "Sve stranice trebaju biti numerirane, a numeracija se piše u donjem desnom kutu stranice.",
       "modality": "obligation",
       "scope": "whole",
@@ -107,13 +130,18 @@
       "label": "Numeracija stranica",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "e0e48490642c613ac0f498cf691219db052123d08c9b1d3ac05f20fc0ad78079",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "unin-doktorski--toc",
       "sourceId": "unin-upute-doktorski-obrazac12",
-      "sourcePage": null,
+      "sourcePage": "odjeljak 4. Graficko opremanje doktorskog rada - monografija, redoslijed listova (Obrazac 12)",
       "quote": "Na prvoj stranici slijedećeg lista piše se sadržaj doktorskog rada.",
       "modality": "directive",
       "scope": "whole",
@@ -124,8 +152,13 @@
       "label": "Sadrzaj",
       "machineCheckable": true,
       "authority": "program-page",
-      "status": "draft",
-      "scored": false
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "e0e48490642c613ac0f498cf691219db052123d08c9b1d3ac05f20fc0ad78079",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     }
   ]
 }

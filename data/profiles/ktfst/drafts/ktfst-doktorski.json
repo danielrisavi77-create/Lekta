@@ -15,10 +15,13 @@
       "sourceId": "ktfst-upute-formalno-oblikovanje-doktorski",
       "sourcePage": "odjeljak 'Upute o formalnom oblikovanju' (uvodni dio)",
       "quote": "Rad treba biti ispisan na papiru formata A4 (210×297).",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "e62f0db1dd7fb80294aa3dd55514b5e3541aecf3c7fa7a6b7d3ec7b173d5c11b",
-      "lastVerified": null
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "ktfst-doktorski--font",
@@ -36,10 +39,13 @@
       "sourceId": "ktfst-upute-formalno-oblikovanje-doktorski",
       "sourcePage": "odjeljak 'Postavke stranice' (Upute o formalnom oblikovanju doktorskog rada)",
       "quote": "Font (tip pisma): obavezna potpora svih hrvatskih znakova – Times New Roman",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "e62f0db1dd7fb80294aa3dd55514b5e3541aecf3c7fa7a6b7d3ec7b173d5c11b",
-      "lastVerified": null
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "ktfst-doktorski--font-size",
@@ -57,10 +63,13 @@
       "sourceId": "ktfst-upute-formalno-oblikovanje-doktorski",
       "sourcePage": "odjeljak 'Postavke stranice' (Upute o formalnom oblikovanju doktorskog rada)",
       "quote": "Veličina pisma: 12 tipografskih točaka",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "e62f0db1dd7fb80294aa3dd55514b5e3541aecf3c7fa7a6b7d3ec7b173d5c11b",
-      "lastVerified": null
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "ktfst-doktorski--line-spacing",
@@ -76,10 +85,13 @@
       "sourceId": "ktfst-upute-formalno-oblikovanje-doktorski",
       "sourcePage": "odjeljak 'Postavke stranice' (Upute o formalnom oblikovanju doktorskog rada)",
       "quote": "Prored: 1,5 redak",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "e62f0db1dd7fb80294aa3dd55514b5e3541aecf3c7fa7a6b7d3ec7b173d5c11b",
-      "lastVerified": null
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "ktfst-doktorski--margins",
@@ -103,7 +115,8 @@
       "status": "draft",
       "scored": false,
       "verifiedHash": "e62f0db1dd7fb80294aa3dd55514b5e3541aecf3c7fa7a6b7d3ec7b173d5c11b",
-      "lastVerified": null
+      "lastVerified": null,
+      "note": "Nije bodovano: citat spaja tri stavke popisa (lijeva, desna, gornja i donja margina), nije doslovan podniz jednog odlomka (odluka koordinatora 2026-12-09)."
     },
     {
       "ruleId": "ktfst-doktorski--page-numbers",
@@ -119,10 +132,13 @@
       "sourceId": "ktfst-upute-formalno-oblikovanje-doktorski",
       "sourcePage": "odjeljak 'Upute o formalnom oblikovanju' (uvodni dio)",
       "quote": "Stranice trebaju biti numerirane.",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "e62f0db1dd7fb80294aa3dd55514b5e3541aecf3c7fa7a6b7d3ec7b173d5c11b",
-      "lastVerified": null
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "ktfst-doktorski--page-number-start-at-intro",
@@ -138,10 +154,13 @@
       "sourceId": "ktfst-upute-formalno-oblikovanje-doktorski",
       "sourcePage": "odjeljak 'Upute o formalnom oblikovanju' (uvodni dio)",
       "quote": "Broje se sve stranice od Uvoda do kraja rada.",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "e62f0db1dd7fb80294aa3dd55514b5e3541aecf3c7fa7a6b7d3ec7b173d5c11b",
-      "lastVerified": null
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "ktfst-doktorski--required-sections",
@@ -164,10 +183,13 @@
       "sourceId": "ktfst-upute-formalno-oblikovanje-doktorski",
       "sourcePage": "odjeljak 'Rad mora sadrzavati'",
       "quote": "Tekst rada koji sadrži sljedeća poglavlja: Uvod, Opći dio, Metodika, Rezultati i Rasprava, Zaključak, Literatura, Prilozi (neobvezno).",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "e62f0db1dd7fb80294aa3dd55514b5e3541aecf3c7fa7a6b7d3ec7b173d5c11b",
-      "lastVerified": null
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     }
   ]
 }

@@ -17,10 +17,13 @@
       "sourceId": "kifst-upute-doktorska-disertacija",
       "sourcePage": "odjeljak 'Izgled doktorske disertacije' (Upute za izradu doktorske disertacije)",
       "quote": "Font- tekst : Times New Roman 12 pt",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "65e640df80fb6ad26b39ffe7ab89e04f263f08aede48b2ad07dd88cdd03f73a9",
-      "lastVerified": null
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "kifst-doktorski--font-size",
@@ -38,10 +41,13 @@
       "sourceId": "kifst-upute-doktorska-disertacija",
       "sourcePage": "odjeljak 'Izgled doktorske disertacije' (Upute za izradu doktorske disertacije)",
       "quote": "Font- tekst : Times New Roman 12 pt",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "65e640df80fb6ad26b39ffe7ab89e04f263f08aede48b2ad07dd88cdd03f73a9",
-      "lastVerified": null
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "kifst-doktorski--line-spacing",
@@ -57,10 +63,13 @@
       "sourceId": "kifst-upute-doktorska-disertacija",
       "sourcePage": "odjeljak 'Izgled doktorske disertacije' (Upute za izradu doktorske disertacije)",
       "quote": "Oblikovanje teksta - koristiti prored 1,5",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "65e640df80fb6ad26b39ffe7ab89e04f263f08aede48b2ad07dd88cdd03f73a9",
-      "lastVerified": null
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
     {
       "ruleId": "kifst-doktorski--margins",
@@ -81,10 +90,13 @@
       "sourceId": "kifst-upute-doktorska-disertacija",
       "sourcePage": "odjeljak 'Izgled doktorske disertacije' (Upute za izradu doktorske disertacije)",
       "quote": "Margine stranice postaviti na 2,5 cm, osim lijeve strane na 3,5 cm",
-      "status": "draft",
-      "scored": false,
+      "status": "verified",
+      "scored": true,
       "verifiedHash": "65e640df80fb6ad26b39ffe7ab89e04f263f08aede48b2ad07dd88cdd03f73a9",
-      "lastVerified": null
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     }
   ]
 }
