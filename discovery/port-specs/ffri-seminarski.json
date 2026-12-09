@@ -1,0 +1,138 @@
+{
+  "faculty": "ffri",
+  "institution": "uniri",
+  "catalogPrograms": [],
+  "sources": [
+    {
+      "id": "ffri-ped-upute-pisani-radovi-2017",
+      "kind": "guidelines",
+      "title": "Upute za izradu pisanih studentskih radova (Odsjek za pedagogiju, FFRI, 2017.)",
+      "url": "https://stara-arhiva.ffri.uniri.hr/files/dokumentiodsjeka/PED/PED-Upute_za_izradu_pisanih_studentskih_radova.pdf",
+      "publisher": "Filozofski fakultet Sveučilišta u Rijeci, Odsjek za pedagogiju",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/ffri/ffri-ped-upute-pisani-radovi-2017.pdf",
+      "snapshotHash": "fec9bb08da9ab8bcd178196f45be4aaebae24ee43ff1c5e0c6dc4af436ff6b18",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Tekstualni PDF od 9 stranica, Rijeka 2017. Javni URL je na arhivi starog sjedišta FFRI (stara-arhiva); novija inačica nije pronađena. Opća uputa za pisane studentske radove, seminarski se izričito navodi (str. 2)."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "ffri-germanistika-seminarski",
+      "unitId": "ffri",
+      "programs": [
+        "Prijediplomski studij Njemački jezik i književnost",
+        "Diplomski studij Njemački jezik i književnost"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "FFRI, Odsjek za germanistiku, seminarski rad",
+      "verifiedAt": "2026-12-09",
+      "documentDate": "2018-11",
+      "rules": {
+        "paperSizes": [
+          "A4"
+        ],
+        "font": [
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "justify": true,
+        "spacing": 1.5,
+        "margins": {
+          "top": 2,
+          "right": 3,
+          "bottom": 2,
+          "left": 3
+        },
+        "requirePageNumbers": true,
+        "footnoteSize": [
+          10
+        ]
+      },
+      "facts": [],
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Izvor je vec snimljen (ffri-germanistika-leitfaden-2018, Leitfaden 5. verzija, studeni 2018., samo njemacki). Odjeljak 3.7 \"Formale Gestaltung von Seminar-, Bachelor- und Master-Arbeiten\" izricito vrijedi za seminarske radove (\"gelten verbindlich\"); u ostatku dokumenta se od str. 5 samoproglasava obvezujucim. Opseg (3.1) ovisi o godini studija (1. god. 5-10, 2. god. 10-15, 3.-5. god. 15-20 stranica) pa nije draftan kao jedinstven page-count. Opseg: odsjek germanistike, ne cijeli FFRI. Bez sourcePage, ceka covjeka.",
+      "sources": [
+        {
+          "title": "Leitfaden: Standards des wissenschaftlichen Arbeitens, 5. Version (Odsjek za germanistiku, FFRI)",
+          "url": "https://www.ffri.uniri.hr/files/dokumentiodsjeka/GER/Leitfaden-November_2018.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Leitfaden: Standards des wissenschaftlichen Arbeitens, 5. Version (Odsjek za germanistiku, FFRI)"
+      ],
+      "ruleAuthority": "binding",
+      "normativeScope": [
+        "Format papira",
+        "Margine",
+        "Numeriranje stranica (dolje desno)",
+        "Obostrano poravnanje",
+        "Prored",
+        "Velicina slova",
+        "Velicina slova u bilješkama",
+        "Vrsta slova"
+      ],
+      "advisoryScope": []
+    },
+    {
+      "id": "ffri-pedagogija-seminarski",
+      "unitId": "ffri",
+      "programs": [
+        "Prijediplomski studij Pedagogija",
+        "Diplomski studij Pedagogija"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "FFRI, Odsjek za pedagogiju, seminarski rad",
+      "verifiedAt": "2026-12-09",
+      "documentDate": "2017",
+      "rules": {
+        "font": [
+          "Calibri",
+          "Times New Roman",
+          "Arial"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "margins": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 2.5
+        },
+        "recommendedCitation": "apa7",
+        "requirePageNumbers": true
+      },
+      "facts": [],
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 2 od 6 pravila. Ostaje draft: font, font-size, line-spacing, margins (razlog u noti pravila). Izvor (Odsjek za pedagogiju, 2017.) opca je uputa za pisane studentske radove koja izricito navodi seminarske (\"Prilikom pisanja seminarskih i drugih pisanih radova\"). Citati su celije tablice na str. 2 (oznake FONT SLOVA, VELICINA FONTA, PRORED, MARGINE stoje ispred citirane vrijednosti). Font je skup dopustenih vrijednosti; poravnanje (\"obostrano ili po lijevoj margini\") nije draftano jer je izbor. Opseg: odsjek pedagogije, ne cijeli FFRI. Bez sourcePage, ceka covjeka.",
+      "sources": [
+        {
+          "title": "Upute za izradu pisanih studentskih radova (Odsjek za pedagogiju, FFRI, 2017.)",
+          "url": "https://stara-arhiva.ffri.uniri.hr/files/dokumentiodsjeka/PED/PED-Upute_za_izradu_pisanih_studentskih_radova.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za izradu pisanih studentskih radova (Odsjek za pedagogiju, FFRI, 2017.)"
+      ],
+      "ruleAuthority": "general",
+      "normativeScope": [
+        "Margine",
+        "Numeriranje stranica (od stranice 2)",
+        "Prored",
+        "Stil citiranja (APA)",
+        "Velicina slova",
+        "Vrsta slova (dopušten skup)"
+      ],
+      "advisoryScope": []
+    }
+  ]
+}

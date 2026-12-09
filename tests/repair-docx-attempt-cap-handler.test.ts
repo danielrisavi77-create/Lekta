@@ -2,7 +2,7 @@
 /**
  * T84 RD-2 i RD-3 (Codex R7 i R1 na #294): HANDLER repair-docx, ne samo pomocni moduli.
  *
- * Handler se ucitava stvaran, uz lazni esm.sh klijent i lazni `Deno` (env i `serve`). Citac tijela
+ * Handler se ucitava stvaran, uz lazni supabase-js klijent i lazni `Deno` (env i `serve`). Citac tijela
  * (`readFormDataBounded`) i `readZip` su spijuni: test tvrdi da strop pokusaja, neuspjela rezervacija i
  * greska slota odbiju zahtjev PRIJE skupog rada, a pozitivna kontrola da spijuni stvarno vide citanje.
  */
@@ -16,7 +16,7 @@ const state = vi.hoisted(() => ({
   readZip: 0,
 }));
 
-vi.mock('https://esm.sh/@supabase/supabase-js@2.110.2', () => ({
+vi.mock('npm:@supabase/supabase-js@2.110.2', () => ({
   createClient: () => {
     const { admin, calls } = fakeAdmin((c: FakeCall) => state.resolve(c) as FakeResult | undefined);
     state.calls = calls;

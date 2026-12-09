@@ -21,12 +21,12 @@ const REPORT_WORK_TYPE = {
   seminar: 'seminarski',
   final: 'zavrsni',
   graduate: 'diplomski',
-  specialist: 'diplomski',
+  specialist: 'specijalisticki',
   doctoral: 'doktorski',
   article: 'zavrsni',
   project: 'zavrsni',
 };
-const BILLING_TIERS = ['seminarski', 'zavrsni', 'diplomski', 'doktorski'];
+const BILLING_TIERS = ['seminarski', 'zavrsni', 'diplomski', 'specijalisticki', 'doktorski'];
 
 function loadJson(rel) {
   const p = join(ROOT, rel);

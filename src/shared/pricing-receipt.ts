@@ -27,6 +27,7 @@ import {
   WORK_TYPE_TIERS,
   formatEurAmount,
   formatEurPrice,
+  isReportWorkType,
   type PricingScopeRow,
   type ReportWorkType,
 } from '../report/pricing';
@@ -345,7 +346,7 @@ export function renderPricingReceipt(
   });
   izbornik?.addEventListener('change', () => {
     const odabir = izbornik.value;
-    if (odabir === 'seminarski' || odabir === 'zavrsni' || odabir === 'diplomski' || odabir === 'doktorski') {
+    if (isReportWorkType(odabir)) {
       vrstaRada = odabir;
       osvjezi();
     }

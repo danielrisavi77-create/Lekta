@@ -24,7 +24,7 @@
 // Racun se NE konfigurira (nema `STRIPE_ACCOUNT_ID`): create-checkout PaymentIntent uvijek stvara
 // na vlastitom racunu kljuca, pa je svaki dogadjaj s poljem `account` tudji (acceptEvent).
 // Odluke (potpis, parsiranje, klasifikacija, rok, kupon) su u testiranom coreu src/report/webhook.ts.
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.110.2';
+import { createClient } from 'npm:@supabase/supabase-js@2.110.2';
 import { createWebhookHandler } from './handler.ts';
 
 // Obrada dogadjaja zivi u ./handler.ts; ovdje su samo okolina i Supabase klijent.

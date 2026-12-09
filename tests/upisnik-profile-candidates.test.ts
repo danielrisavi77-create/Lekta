@@ -824,7 +824,9 @@ describe('committed Upisnik profile decisions', () => {
     const profile = verifiedProfiles['ffzg-svedski-zavrsni'];
 
     expect(profile?.status).toBe('partial');
-    expect(profile?.rules).toEqual({});
+    // Do 2026-12-09 profil nije nosio pravila. Vlasnik je u sesiji 2026-12-09 odobrio bodovanje
+    // nacrta vala 1, pa zivi profil nosi upravo osi iz verificiranih unosa nacrta, ni jednu vise.
+    expect(Object.keys(profile?.rules ?? {}).sort()).toEqual(['font', 'margins', 'requiredSections', 'size', 'spacing']);
     expect(profile?.sources).toContain('ffzg-skandi-final-work-2025-26');
   });
 
@@ -2079,9 +2081,10 @@ describe('doktorski program VEF-a', () => {
 });
 
 describe('zajednički profil specijalističkih radova VEF-a', () => {
-  it('uključuje samo 13 aktualno raspisanih naziva u djelomični profil bez bodovanja nacrta pravila', () => {
+  it('uključuje samo 13 aktualno raspisanih naziva u djelomični profil s bodovanjem odobrenim 2026-12-09', () => {
     expect(vefSpecialistDraft.entries).toHaveLength(8);
-    expect(vefSpecialistDraft.entries.every((entry) => entry.status === 'draft' && entry.scored === false)).toBe(true);
+    // Do 2026-12-09 nacrt je bio nebodovan; vlasnik je u sesiji 2026-12-09 odobrio bodovanje nacrta vala 1.
+    expect(vefSpecialistDraft.entries.every((entry) => entry.status === 'verified' && entry.scored === true)).toBe(true);
     const specialistProfile = Object.values(verifiedProfiles).find((profile) => profile.id === 'vef-specijalisticki');
     expect(specialistProfile).toEqual(expect.objectContaining({
       id: 'vef-specijalisticki',
@@ -2094,7 +2097,9 @@ describe('zajednički profil specijalističkih radova VEF-a', () => {
       Object.values(verifiedProfiles) as ProfileCandidateInput[], profileDecisions.decisions,
       profileDecisions.exclusions, profileDecisions.blockers,
     );
-    expect(specialistProfile?.rules).toEqual({});
+    expect(Object.keys(specialistProfile?.rules ?? {}).sort()).toEqual([
+      'font', 'linesPerPage', 'margins', 'paperSizes', 'requirePageNumbers', 'requireToc', 'size', 'spacing',
+    ]);
     const coveredCodes = ['793', '794', '795', '796', '797', '801', '802', '803', '1979', '2062', '2272', '2273', '2274'];
     for (const programCode of coveredCodes) {
       const program = report.programs.find((row) => row.programCode === programCode);
@@ -2231,8 +2236,11 @@ describe('zajednički doktorski profil MEDRI-ja', () => {
       unitId: 'medri',
       workTypes: ['doctoral'],
       status: 'partial',
-      rules: {},
     }));
+    // Do 2026-12-09 `rules: {}`; vlasnik je u sesiji 2026-12-09 odobrio bodovanje nacrta vala 1.
+    expect(Object.keys((doctoralProfile as { rules?: Record<string, unknown> } | undefined)?.rules ?? {}).sort()).toEqual([
+      'font', 'margins', 'paperSizes', 'requirePageNumbers', 'size', 'spacing',
+    ]);
     const report = buildUpisnikProfileCandidates(
       upisnik.rows, programComponents.decisions, profiles, profileDecisions.decisions,
       profileDecisions.exclusions,

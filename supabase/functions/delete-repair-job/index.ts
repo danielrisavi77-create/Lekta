@@ -7,7 +7,7 @@
 // za pisanje. Vlasnistvo se provjerava dvostruko: SELECT po (id, user_id) i DELETE po (id, user_id).
 //
 // deno-lint-ignore-file no-explicit-any
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.110.2';
+import { createClient } from 'npm:@supabase/supabase-js@2.110.2';
 import { corsHeadersFor } from '../_shared/cors.ts';
 
 const SUPABASE_URL = Deno.env.get('SUPABASE_URL')!;

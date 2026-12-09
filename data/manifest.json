@@ -2,7 +2,7 @@
   {
     "name": "VERIFIED_PROFILE_REGISTRY",
     "file": "data/profiles/verified-profiles.json",
-    "entries": 423
+    "entries": 500
   },
   {
     "name": "LEGAL_DEPARTMENT_REGISTRY",
@@ -32,7 +32,7 @@
   {
     "name": "ZAGREB_CATALOG",
     "file": "data/catalog/zagreb-catalog.json",
-    "entries": 44
+    "entries": 45
   },
   {
     "name": "INSTITUTIONAL_COVERAGE_MATRIX",
@@ -72,12 +72,12 @@
   {
     "name": "SOURCE_REGISTRY",
     "file": "data/sources/source-registry.json",
-    "entries": 305
+    "entries": 411
   },
   {
     "name": "VERIFICATION_LEDGER",
     "file": "data/verification/ledger.json",
-    "entries": 3516
+    "entries": 3638
   },
   {
     "name": "LAW_DRAFTS",
@@ -87,7 +87,7 @@
   {
     "name": "SCORED_COVERAGE",
     "file": "data/coverage/scored-coverage.json",
-    "entries": 426
+    "entries": 503
   },
   {
     "name": "TITLE_PAGE_TEMPLATES",

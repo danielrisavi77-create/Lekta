@@ -78,7 +78,7 @@ describe('unambiguousMismatch', () => {
 describe('profileToReportWorkType', () => {
   it('mapira profilske u naplatne vrste', () => {
     expect(profileToReportWorkType('graduate')).toBe('diplomski');
-    expect(profileToReportWorkType('specialist')).toBe('diplomski');
+    expect(profileToReportWorkType('specialist')).toBe('specijalisticki'); // M3: zasebna razina, bez fallbacka
     expect(profileToReportWorkType('final')).toBe('zavrsni');
     expect(profileToReportWorkType('seminarski')).toBe('seminarski'); // vec naplatna
     expect(profileToReportWorkType('nepoznato')).toBe('zavrsni');

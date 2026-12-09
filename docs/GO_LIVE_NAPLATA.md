@@ -58,8 +58,15 @@ Cijene su ISKLJUČIVO u tablici `products` (jedina istina, kriterij 14.2). Nakon
    `upgraded_from_product_id` je namjerno bez ključa, jer bi drugi ključ ugradnju `products(...)`
    učinio dvosmislenom (PostgREST PGRST201). Gard: `tests/monetizacija-v1-migracija.test.ts`.
    `specijalisticki` je od 0207 prodajna vrsta rada i serverski je prihvaćaju i potrošači prava
-   (`src/report/billable-work-type.ts`); klijentski izbornik i cjenik (`src/report/pricing.ts`) su
-   M3 i ovdje se ne mijenjaju.
+   (`src/report/billable-work-type.ts`). Od M3 (odluka vlasnika 2026-12-09,
+   `docs/decisions/MONETIZACIJA_V1_ODLUKA.md` odjeljak 6) nudi ga i klijent: izbornik, cjenik
+   (`src/report/pricing.ts`, 16,99 € / 21 dan, isto kao `slot_specijalisticki`) i checkout, a
+   specijalistička naslovnica ne kupuje ni ne troši diplomski slot. Za to ne treba nova migracija;
+   treba deploy `create-checkout` i `repair-docx` iz istog izdanja (dijele odluku o vrsti rada iz
+   `src/report`). Stripe zrcalo (`scripts/stripe-sync-products.mjs`) nije izvor iznosa; ako se vodi,
+   `slot_specijalisticki` i `pass_specijalisticki` ulaze u njega kao i ostali SKU-ovi.
+   **Provjera izvora ostaje besplatna**, a **puni povrat ne povlači već isporučen popravljen
+   dokument** (gasi pravo, ne dira "Moji popravci"); obje odluke su u istom odjeljku 6.
    **Neočekivan CHECK ruši 0207** (Codex pregled PR #217 runda 2, M3). Prije zamjene `work_type` i
    `bonus_outbox.status` CHECK-ova migracija uspoređuje CIJELI `pg_get_constraintdef` s točnim
    oblicima iz 0001/0002/0011/0026/0054/0102/0100 i iz same 0207, deparsiranima istim serverom
@@ -276,6 +283,33 @@ o globalnoj instalaciji. Ako se popis ipak ne može pročitati, ispiše se **i p
 pokušan i doslovna poruka providera**, da se "nisam prijavljen" ne pomiješa s "tajna je prazna".
 
 ### 5.1 Ishodi u `webhook_events` (tko ih gleda i kako)
+
+**Alarm u Control Centeru (audit naplate M3).** Pregled (`admin.html`, kartica Pregled) prvim
+bannerom pokazuje broj nerazriješenih plaćenih događaja po ishodu i vrijeme najstarijeg. Broj računa
+Edge funkcija `admin-stats` (pogled `overview`, polje `stats.paymentInbox`, modul
+`src/admin/payment-inbox-alarm.ts`) nad `webhook_events`:
+
+- ubrajaju se ishodi `needs_manual_link`, `needs_manual_review`, `conflict_other_user`,
+  `unknown_product` i `failed`, te obrada bez ishoda starija od 15 minuta (`refund_pending` ako je
+  zapela oznaka povrata, inače `u_obradi_zastalo`);
+- događaj se ne broji kad je kasnija dostava ISTOG događaja (isti `order_id` i `event_name`)
+  završila kao `processed` (uspješan Stripeov retry);
+- crveni banner znači radnju isti dan (tablica niže); siv banner "NE ZNAM" znači da čitanje nije
+  uspjelo ili da `admin-stats` nije deployan s ovom verzijom, i to nije nula.
+
+Nakon ručno riješenog događaja (vezivanje, povrat, ispravak kataloga pa replay) zatvori ga, inače
+ostaje u alarmu:
+
+```sql
+update webhook_events
+   set outcome = 'resolved_manual',
+       -- izvorni ishod ostaje zapisan u outcome_detail, uz kratku biljesku sto je napravljeno
+       outcome_detail = outcome || ': ' || coalesce(outcome_detail, '') || ' | <što je napravljeno, tko, datum>'
+ where id = '<id događaja>';
+```
+
+Dnevna automatska obavijest (cron + e-mail vlasniku) još ne postoji: do tada se Pregled otvara barem
+jednom dnevno, a u tjednu lansiranja i upiti niže.
 
 Svaki potpisan događaj upisuje se u `webhook_events` PRIJE obrade, a ishod se upiše u `outcome`.
 Djelomični indeks `webhook_events_unresolved` (migracija 0092) pokriva samo

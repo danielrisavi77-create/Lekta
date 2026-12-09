@@ -12,6 +12,12 @@ describe('repairRateLimitMessage', () => {
     expect(msg).toContain('24 sata');
   });
 
+  it('recheck_slot kaze da je dosegnut strop ponovnih popravaka rada i da novo pravo nije potroseno (H1)', () => {
+    const msg = repairRateLimitMessage('recheck_slot');
+    expect(msg).toContain('ponovnih popravaka ovog rada');
+    expect(msg).toContain('Novo pravo nije potrošeno');
+  });
+
   it('ostali razlozi zadrzavaju dosadasnje poruke', () => {
     expect(repairRateLimitMessage('paid_daily')).toContain('Dnevni limit zahtjeva');
     expect(repairRateLimitMessage('free_ip')).toContain('mrežu/uređaj');

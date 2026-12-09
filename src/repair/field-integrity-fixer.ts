@@ -1,4 +1,4 @@
-import { buildTocFieldXml, documentHasTocField, withAddedAttribute } from './xml-patch.ts';
+import { buildTocFieldXml, documentHasTocField, withAddedAttribute, withUpdateFieldsOnOpen } from './xml-patch.ts';
 import { analyzeFieldIntegrity, fieldAnchorFingerprint, manualTocAnchorFingerprint, paragraphAnchorFingerprint, type FieldIntegrity } from '../analysis/field-integrity.ts';
 import type { DocxXmlParts, FixerOutput } from './fixers.ts';
 
@@ -285,18 +285,10 @@ export function fieldIntegrityFixer(parts: DocxXmlParts, params: FieldIntegrityP
   if (params.settings?.updateFieldsOnOpen === true) {
     const settings = working['word/settings.xml'];
     if (!settings) return NO_OP(parts, 'no-target');
-    if (!/<w:updateFields\b/i.test(settings)) {
-      const close = settings.lastIndexOf('</w:settings>');
-      if (close < 0) {
-        if (!/<w:settings\b[^>]*\/>/i.test(settings)) return NO_OP(parts, 'unsupported-structure');
-        working['word/settings.xml'] = settings.replace(/<w:settings\b([^>]*)\/>/i, '<w:settings$1><w:updateFields w:val="true"/></w:settings>');
-      } else {
-        working['word/settings.xml'] = `${settings.slice(0, close)}<w:updateFields w:val="true"/>${settings.slice(close)}`;
-      }
-      changed = true;
-      otherChanges = true;
-    } else if (!/<w:updateFields\b[^>]*w:val=["']true["']/i.test(settings)) {
-      working['word/settings.xml'] = settings.replace(/<w:updateFields\b[^>]*>/i, '<w:updateFields w:val="true"/>');
+    const next = withUpdateFieldsOnOpen(settings);
+    if (next === null) return NO_OP(parts, 'unsupported-structure');
+    if (next !== settings) {
+      working['word/settings.xml'] = next;
       changed = true;
       otherChanges = true;
     }

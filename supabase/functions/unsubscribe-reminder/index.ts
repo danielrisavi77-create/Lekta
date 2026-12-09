@@ -18,7 +18,7 @@
 // Sada: GET samo PRIKAZUJE potvrdu, promjenu radi POST. Bot koji dohvati URL ne mijenja nista.
 // Nakon odjave nudi se povrat (UX-14), a greska upisa se prijavljuje posteno (OPS-16).
 
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.110.2';
+import { createClient } from 'npm:@supabase/supabase-js@2.110.2';
 import { verifyUnsubscribeToken } from '../_shared/reminder-token.ts';
 import { readFormDataBounded } from '../_shared/read-body.ts';
 

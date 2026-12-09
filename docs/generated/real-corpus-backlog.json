@@ -1,8 +1,14 @@
 {
   "generatedFrom": "docs/generated/faculty-matrix.json",
-  "totalProfiles": 423,
-  "profilesWithoutSample": 418,
+  "totalProfiles": 500,
+  "profilesWithoutSample": 495,
   "entries": [
+    {
+      "profileId": "adu-snimanje-diplomski",
+      "unitId": "adu",
+      "facultyLabel": "Akademija dramske umjetnosti",
+      "offeredOptionCount": 6
+    },
     {
       "profileId": "algebra-diplomski",
       "unitId": "algebra",
@@ -29,6 +35,12 @@
     },
     {
       "profileId": "alu-konzerviranje-diplomski",
+      "unitId": "alu",
+      "facultyLabel": "Akademija likovnih umjetnosti",
+      "offeredOptionCount": 6
+    },
+    {
+      "profileId": "alu-konzerviranje-seminarski",
       "unitId": "alu",
       "facultyLabel": "Akademija likovnih umjetnosti",
       "offeredOptionCount": 6
@@ -82,7 +94,19 @@
       "offeredOptionCount": 6
     },
     {
+      "profileId": "efst-specijalisticki",
+      "unitId": "efst",
+      "facultyLabel": "Ekonomski fakultet u Splitu",
+      "offeredOptionCount": 6
+    },
+    {
       "profileId": "efzg-diplomski",
+      "unitId": "efzg",
+      "facultyLabel": "Ekonomski fakultet",
+      "offeredOptionCount": 6
+    },
+    {
+      "profileId": "efzg-seminarski",
       "unitId": "efzg",
       "facultyLabel": "Ekonomski fakultet",
       "offeredOptionCount": 6
@@ -124,6 +148,24 @@
       "offeredOptionCount": 6
     },
     {
+      "profileId": "ffos-informatologija-diplomski",
+      "unitId": "ffos",
+      "facultyLabel": "Filozofski fakultet Osijek",
+      "offeredOptionCount": 6
+    },
+    {
+      "profileId": "ffos-informatologija-zavrsni",
+      "unitId": "ffos",
+      "facultyLabel": "Filozofski fakultet Osijek",
+      "offeredOptionCount": 6
+    },
+    {
+      "profileId": "ffos-knjizevnost-doktorski",
+      "unitId": "ffos",
+      "facultyLabel": "Filozofski fakultet Osijek",
+      "offeredOptionCount": 6
+    },
+    {
       "profileId": "ffos-psihologija-diplomski",
       "unitId": "ffos",
       "facultyLabel": "Filozofski fakultet Osijek",
@@ -137,6 +179,12 @@
     },
     {
       "profileId": "ffri-germanistika-diplomski",
+      "unitId": "ffri",
+      "facultyLabel": "Filozofski fakultet u Rijeci",
+      "offeredOptionCount": 6
+    },
+    {
+      "profileId": "ffri-germanistika-seminarski",
       "unitId": "ffri",
       "facultyLabel": "Filozofski fakultet u Rijeci",
       "offeredOptionCount": 6
@@ -466,6 +514,12 @@
       "offeredOptionCount": 6
     },
     {
+      "profileId": "vkjs-seminarski",
+      "unitId": "vkjs",
+      "facultyLabel": "Veleučilište kriminalistike i javne sigurnosti",
+      "offeredOptionCount": 6
+    },
+    {
       "profileId": "vkjs-zavrsni",
       "unitId": "vkjs",
       "facultyLabel": "Veleučilište kriminalistike i javne sigurnosti",
@@ -508,6 +562,12 @@
       "offeredOptionCount": 6
     },
     {
+      "profileId": "vuv-seminarski",
+      "unitId": "vuv",
+      "facultyLabel": "Veleučilište u Virovitici",
+      "offeredOptionCount": 6
+    },
+    {
       "profileId": "vuv-zavrsni",
       "unitId": "vuv",
       "facultyLabel": "Veleučilište u Virovitici",
@@ -520,9 +580,27 @@
       "offeredOptionCount": 5
     },
     {
-      "profileId": "arh-doktorski",
-      "unitId": "arh",
-      "facultyLabel": "Arhitektonski fakultet",
+      "profileId": "agr-diplomski",
+      "unitId": "agr",
+      "facultyLabel": "Agronomski fakultet",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "agr-zavrsni",
+      "unitId": "agr",
+      "facultyLabel": "Agronomski fakultet",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "algebra-bernays-seminarski",
+      "unitId": "algebra",
+      "facultyLabel": "Sveučilište Algebra Bernays",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "arca-ikmp-seminarski",
+      "unitId": "arca",
+      "facultyLabel": "Veleučilište Arca (Split)",
       "offeredOptionCount": 5
     },
     {
@@ -580,6 +658,12 @@
       "offeredOptionCount": 5
     },
     {
+      "profileId": "efos-seminarski",
+      "unitId": "efos",
+      "facultyLabel": "Ekonomski fakultet u Osijeku",
+      "offeredOptionCount": 5
+    },
+    {
       "profileId": "efos-specijalisticki",
       "unitId": "efos",
       "facultyLabel": "Ekonomski fakultet u Osijeku",
@@ -604,21 +688,15 @@
       "offeredOptionCount": 5
     },
     {
-      "profileId": "efst-zavrsni",
+      "profileId": "efst-seminarski",
       "unitId": "efst",
       "facultyLabel": "Ekonomski fakultet u Splitu",
       "offeredOptionCount": 5
     },
     {
-      "profileId": "efzg-doktorski",
-      "unitId": "efzg",
-      "facultyLabel": "Ekonomski fakultet",
-      "offeredOptionCount": 5
-    },
-    {
-      "profileId": "erf-doktorski",
-      "unitId": "erf",
-      "facultyLabel": "Edukacijsko-rehabilitacijski fakultet",
+      "profileId": "efst-zavrsni",
+      "unitId": "efst",
+      "facultyLabel": "Ekonomski fakultet u Splitu",
       "offeredOptionCount": 5
     },
     {
@@ -631,12 +709,6 @@
       "profileId": "evtos-zavrsni",
       "unitId": "evtos",
       "facultyLabel": "Evanđeosko teološko veleučilište (Osijek)",
-      "offeredOptionCount": 5
-    },
-    {
-      "profileId": "fbf-doktorski",
-      "unitId": "fbf",
-      "facultyLabel": "Farmaceutsko-biokemijski fakultet",
       "offeredOptionCount": 5
     },
     {
@@ -694,6 +766,12 @@
       "offeredOptionCount": 5
     },
     {
+      "profileId": "fetpu-seminarski",
+      "unitId": "fetpu",
+      "facultyLabel": "Fakultet ekonomije i turizma Dr. Mijo Mirković, Pula",
+      "offeredOptionCount": 5
+    },
+    {
       "profileId": "fetpu-zavrsni",
       "unitId": "fetpu",
       "facultyLabel": "Fakultet ekonomije i turizma Dr. Mijo Mirković, Pula",
@@ -701,6 +779,18 @@
     },
     {
       "profileId": "ffos-diplomski",
+      "unitId": "ffos",
+      "facultyLabel": "Filozofski fakultet Osijek",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "ffos-jezikoslovlje-doktorski",
+      "unitId": "ffos",
+      "facultyLabel": "Filozofski fakultet Osijek",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "ffos-pedagogija-doktorski",
       "unitId": "ffos",
       "facultyLabel": "Filozofski fakultet Osijek",
       "offeredOptionCount": 5
@@ -772,12 +862,6 @@
       "offeredOptionCount": 5
     },
     {
-      "profileId": "ffrz-doktorski",
-      "unitId": "ffrz",
-      "facultyLabel": "Fakultet filozofije i religijskih znanosti",
-      "offeredOptionCount": 5
-    },
-    {
       "profileId": "ffst-diplomski",
       "unitId": "ffst",
       "facultyLabel": "Filozofski fakultet u Splitu",
@@ -832,7 +916,7 @@
       "offeredOptionCount": 5
     },
     {
-      "profileId": "fhs-doktorski",
+      "profileId": "fhs-povijest-seminarski",
       "unitId": "fhs",
       "facultyLabel": "Fakultet hrvatskih studija",
       "offeredOptionCount": 5
@@ -862,13 +946,31 @@
       "offeredOptionCount": 5
     },
     {
-      "profileId": "fkit-doktorski",
-      "unitId": "fkit",
-      "facultyLabel": "Fakultet kemijskog inženjerstva i tehnologije",
+      "profileId": "foozos-diplomski",
+      "unitId": "foozos",
+      "facultyLabel": "Fakultet za odgojne i obrazovne znanosti Osijek",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "foozos-doktorski",
+      "unitId": "foozos",
+      "facultyLabel": "Fakultet za odgojne i obrazovne znanosti Osijek",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "foozos-vuoou-specijalisticki",
+      "unitId": "foozos",
+      "facultyLabel": "Fakultet za odgojne i obrazovne znanosti Osijek",
       "offeredOptionCount": 5
     },
     {
       "profileId": "foozpu-diplomski",
+      "unitId": "foozpu",
+      "facultyLabel": "Fakultet za odgojne i obrazovne znanosti, Pula",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "foozpu-seminarski",
       "unitId": "foozpu",
       "facultyLabel": "Fakultet za odgojne i obrazovne znanosti, Pula",
       "offeredOptionCount": 5
@@ -883,12 +985,6 @@
       "profileId": "forenzika-diplomski",
       "unitId": "forenzika",
       "facultyLabel": "Fakultet za forenzicke znanosti",
-      "offeredOptionCount": 5
-    },
-    {
-      "profileId": "fpzg-doktorski-politologija",
-      "unitId": "fpzg",
-      "facultyLabel": "Fakultet političkih znanosti",
       "offeredOptionCount": 5
     },
     {
@@ -964,12 +1060,6 @@
       "offeredOptionCount": 5
     },
     {
-      "profileId": "fsb-doktorski",
-      "unitId": "fsb",
-      "facultyLabel": "Fakultet strojarstva i brodogradnje",
-      "offeredOptionCount": 5
-    },
-    {
       "profileId": "fsb-opci-akademski-rad",
       "unitId": "fsb",
       "facultyLabel": "Fakultet strojarstva i brodogradnje",
@@ -982,9 +1072,27 @@
       "offeredOptionCount": 5
     },
     {
+      "profileId": "ftrr-seminarski",
+      "unitId": "ftrr",
+      "facultyLabel": "Fakultet turizma i ruralnog razvoja u Pozegi",
+      "offeredOptionCount": 5
+    },
+    {
       "profileId": "ftrr-zavrsni",
       "unitId": "ftrr",
       "facultyLabel": "Fakultet turizma i ruralnog razvoja u Pozegi",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "geoteh-diplomski",
+      "unitId": "geoteh",
+      "facultyLabel": "Geotehnički fakultet",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "geoteh-zavrsni",
+      "unitId": "geoteh",
+      "facultyLabel": "Geotehnički fakultet",
       "offeredOptionCount": 5
     },
     {
@@ -994,7 +1102,7 @@
       "offeredOptionCount": 5
     },
     {
-      "profileId": "grad-doktorski",
+      "profileId": "grad-specijalisticki",
       "unitId": "grad",
       "facultyLabel": "Građevinski fakultet",
       "offeredOptionCount": 5
@@ -1012,9 +1120,9 @@
       "offeredOptionCount": 5
     },
     {
-      "profileId": "grf-doktorski",
-      "unitId": "grf",
-      "facultyLabel": "Grafički fakultet",
+      "profileId": "hks-medicinski-specijalisticki",
+      "unitId": "hks",
+      "facultyLabel": "Hrvatsko katoličko sveučilište",
       "offeredOptionCount": 5
     },
     {
@@ -1031,12 +1139,6 @@
     },
     {
       "profileId": "kbf-diplomski",
-      "unitId": "kbf",
-      "facultyLabel": "Katolički bogoslovni fakultet",
-      "offeredOptionCount": 5
-    },
-    {
-      "profileId": "kbf-doktorski",
       "unitId": "kbf",
       "facultyLabel": "Katolički bogoslovni fakultet",
       "offeredOptionCount": 5
@@ -1102,6 +1204,12 @@
       "offeredOptionCount": 5
     },
     {
+      "profileId": "ktfst-doktorski",
+      "unitId": "ktfst",
+      "facultyLabel": "Kemijsko-tehnološki fakultet u Splitu",
+      "offeredOptionCount": 5
+    },
+    {
       "profileId": "libertas-diplomski",
       "unitId": "libertas",
       "facultyLabel": "Sveučilište Libertas",
@@ -1129,6 +1237,18 @@
       "profileId": "mapu-glazbena-pedagogija-zavrsni",
       "unitId": "mapu",
       "facultyLabel": "Muzička akademija u Puli",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "medri-doktorski",
+      "unitId": "medri",
+      "facultyLabel": "Medicinski fakultet u Rijeci",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "medri-sanitarno-diplomski",
+      "unitId": "medri",
+      "facultyLabel": "Medicinski fakultet u Rijeci",
       "offeredOptionCount": 5
     },
     {
@@ -1162,9 +1282,21 @@
       "offeredOptionCount": 5
     },
     {
-      "profileId": "muza-doktorski",
-      "unitId": "muza",
-      "facultyLabel": "Muzička akademija",
+      "profileId": "mvi-diplomski",
+      "unitId": "mvi",
+      "facultyLabel": "Teološki fakultet Matija Vlačić Ilirik",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "mvi-prijediplomski",
+      "unitId": "mvi",
+      "facultyLabel": "Teološki fakultet Matija Vlačić Ilirik",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "mvi-seminarski",
+      "unitId": "mvi",
+      "facultyLabel": "Teološki fakultet Matija Vlačić Ilirik",
       "offeredOptionCount": 5
     },
     {
@@ -1177,12 +1309,6 @@
       "profileId": "oss-zavrsni",
       "unitId": "oss",
       "facultyLabel": "Sveucilisni odjel za strucne studije (Split)",
-      "offeredOptionCount": 5
-    },
-    {
-      "profileId": "pbf-doktorski",
-      "unitId": "pbf",
-      "facultyLabel": "Prehrambeno-biotehnološki fakultet",
       "offeredOptionCount": 5
     },
     {
@@ -1282,6 +1408,12 @@
       "offeredOptionCount": 5
     },
     {
+      "profileId": "pravos-doktorski",
+      "unitId": "pravos",
+      "facultyLabel": "Pravni fakultet Osijek",
+      "offeredOptionCount": 5
+    },
+    {
       "profileId": "pravos-zavrsni",
       "unitId": "pravos",
       "facultyLabel": "Pravni fakultet Osijek",
@@ -1324,13 +1456,19 @@
       "offeredOptionCount": 5
     },
     {
-      "profileId": "sfzg-diplomski",
-      "unitId": "sfzg",
-      "facultyLabel": "Stomatološki fakultet",
+      "profileId": "rrif-seminarski",
+      "unitId": "rrif",
+      "facultyLabel": "Veleučilište RRiF",
       "offeredOptionCount": 5
     },
     {
-      "profileId": "sfzg-doktorski",
+      "profileId": "rrif-specijalisticki-seminarski",
+      "unitId": "rrif",
+      "facultyLabel": "Veleučilište RRiF",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "sfzg-diplomski",
       "unitId": "sfzg",
       "facultyLabel": "Stomatološki fakultet",
       "offeredOptionCount": 5
@@ -1366,12 +1504,6 @@
       "offeredOptionCount": 5
     },
     {
-      "profileId": "ttf-doktorski",
-      "unitId": "ttf",
-      "facultyLabel": "Tekstilno-tehnološki fakultet",
-      "offeredOptionCount": 5
-    },
-    {
       "profileId": "ttf-zavrsni",
       "unitId": "ttf",
       "facultyLabel": "Tekstilno-tehnološki fakultet",
@@ -1379,6 +1511,12 @@
     },
     {
       "profileId": "uaos-diplomski",
+      "unitId": "uaos",
+      "facultyLabel": "Akademija za umjetnost i kulturu u Osijeku",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "uaos-kmm-seminarski",
       "unitId": "uaos",
       "facultyLabel": "Akademija za umjetnost i kulturu u Osijeku",
       "offeredOptionCount": 5
@@ -1393,12 +1531,6 @@
       "profileId": "ufri-diplomski",
       "unitId": "ufri",
       "facultyLabel": "Učiteljski fakultet u Rijeci",
-      "offeredOptionCount": 5
-    },
-    {
-      "profileId": "ufzg-doktorski",
-      "unitId": "ufzg",
-      "facultyLabel": "Učiteljski fakultet",
       "offeredOptionCount": 5
     },
     {
@@ -1438,6 +1570,12 @@
       "offeredOptionCount": 5
     },
     {
+      "profileId": "unin-doktorski",
+      "unitId": "unin",
+      "facultyLabel": "Sveučilište Sjever",
+      "offeredOptionCount": 5
+    },
+    {
       "profileId": "unin-drustveni-diplomski",
       "unitId": "unin",
       "facultyLabel": "Sveučilište Sjever",
@@ -1469,6 +1607,12 @@
     },
     {
       "profileId": "unizd-ekologija-zavrsni",
+      "unitId": "unizd",
+      "facultyLabel": "Sveučilište u Zadru",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "unizd-francuski-seminarski",
       "unitId": "unizd",
       "facultyLabel": "Sveučilište u Zadru",
       "offeredOptionCount": 5
@@ -1546,7 +1690,7 @@
       "offeredOptionCount": 5
     },
     {
-      "profileId": "vef-doktorski",
+      "profileId": "vef-specijalisticki",
       "unitId": "vef",
       "facultyLabel": "Veterinarski fakultet",
       "offeredOptionCount": 5
@@ -1582,6 +1726,30 @@
       "offeredOptionCount": 5
     },
     {
+      "profileId": "vub-sestrinstvo-diplomski-seminarski",
+      "unitId": "vub",
+      "facultyLabel": "Veleučilište u Bjelovaru",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "vub-sestrinstvo-seminarski",
+      "unitId": "vub",
+      "facultyLabel": "Veleučilište u Bjelovaru",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "vuka-strojarski-diplomski",
+      "unitId": "vuka",
+      "facultyLabel": "Veleučilište u Karlovcu",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "vuka-strojarski-zavrsni",
+      "unitId": "vuka",
+      "facultyLabel": "Veleučilište u Karlovcu",
+      "offeredOptionCount": 5
+    },
+    {
       "profileId": "zsem-zavrsni",
       "unitId": "zsem",
       "facultyLabel": "Zagrebačka škola ekonomije i managementa",
@@ -1594,19 +1762,7 @@
       "offeredOptionCount": 5
     },
     {
-      "profileId": "agr-diplomski",
-      "unitId": "agr",
-      "facultyLabel": "Agronomski fakultet",
-      "offeredOptionCount": 4
-    },
-    {
       "profileId": "agr-doktorski",
-      "unitId": "agr",
-      "facultyLabel": "Agronomski fakultet",
-      "offeredOptionCount": 4
-    },
-    {
-      "profileId": "agr-zavrsni",
       "unitId": "agr",
       "facultyLabel": "Agronomski fakultet",
       "offeredOptionCount": 4
@@ -1615,6 +1771,30 @@
       "profileId": "apuri-diplomski",
       "unitId": "apuri",
       "facultyLabel": "Akademija primijenjenih umjetnosti u Rijeci",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "arh-doktorski",
+      "unitId": "arh",
+      "facultyLabel": "Arhitektonski fakultet",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "efzg-doktorski",
+      "unitId": "efzg",
+      "facultyLabel": "Ekonomski fakultet",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "erf-doktorski",
+      "unitId": "erf",
+      "facultyLabel": "Edukacijsko-rehabilitacijski fakultet",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "fbf-doktorski",
+      "unitId": "fbf",
+      "facultyLabel": "Farmaceutsko-biokemijski fakultet",
       "offeredOptionCount": 4
     },
     {
@@ -1636,19 +1816,43 @@
       "offeredOptionCount": 4
     },
     {
-      "profileId": "ffos-informatologija-diplomski",
+      "profileId": "ffos-informatologija-seminarski",
       "unitId": "ffos",
       "facultyLabel": "Filozofski fakultet Osijek",
       "offeredOptionCount": 4
     },
     {
-      "profileId": "ffos-informatologija-zavrsni",
-      "unitId": "ffos",
-      "facultyLabel": "Filozofski fakultet Osijek",
+      "profileId": "ffrz-doktorski",
+      "unitId": "ffrz",
+      "facultyLabel": "Fakultet filozofije i religijskih znanosti",
       "offeredOptionCount": 4
     },
     {
       "profileId": "ffzg-arheologija-graduate",
+      "unitId": "ffzg",
+      "facultyLabel": "Filozofski fakultet",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "ffzg-arheologija-seminarski",
+      "unitId": "ffzg",
+      "facultyLabel": "Filozofski fakultet",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "ffzg-doktorski",
+      "unitId": "ffzg",
+      "facultyLabel": "Filozofski fakultet",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "ffzg-etnologija-seminarski",
+      "unitId": "ffzg",
+      "facultyLabel": "Filozofski fakultet",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "ffzg-svedski-zavrsni",
       "unitId": "ffzg",
       "facultyLabel": "Filozofski fakultet",
       "offeredOptionCount": 4
@@ -1666,6 +1870,18 @@
       "offeredOptionCount": 4
     },
     {
+      "profileId": "fhs-doktorski",
+      "unitId": "fhs",
+      "facultyLabel": "Fakultet hrvatskih studija",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "fkit-doktorski",
+      "unitId": "fkit",
+      "facultyLabel": "Fakultet kemijskog inženjerstva i tehnologije",
+      "offeredOptionCount": 4
+    },
+    {
       "profileId": "foi-diplomski",
       "unitId": "foi",
       "facultyLabel": "Fakultet organizacije i informatike",
@@ -1678,9 +1894,15 @@
       "offeredOptionCount": 4
     },
     {
-      "profileId": "foozos-diplomski",
-      "unitId": "foozos",
-      "facultyLabel": "Fakultet za odgojne i obrazovne znanosti Osijek",
+      "profileId": "fpz-doktorski",
+      "unitId": "fpz",
+      "facultyLabel": "Fakultet prometnih znanosti",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "fpzg-doktorski-politologija",
+      "unitId": "fpzg",
+      "facultyLabel": "Fakultet političkih znanosti",
       "offeredOptionCount": 4
     },
     {
@@ -1696,9 +1918,51 @@
       "offeredOptionCount": 4
     },
     {
+      "profileId": "fsb-doktorski",
+      "unitId": "fsb",
+      "facultyLabel": "Fakultet strojarstva i brodogradnje",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "fsb-polimeri-seminarski",
+      "unitId": "fsb",
+      "facultyLabel": "Fakultet strojarstva i brodogradnje",
+      "offeredOptionCount": 4
+    },
+    {
       "profileId": "fsb-zavrsni",
       "unitId": "fsb",
       "facultyLabel": "Fakultet strojarstva i brodogradnje",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "geoteh-doktorski",
+      "unitId": "geoteh",
+      "facultyLabel": "Geotehnički fakultet",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "grad-doktorski",
+      "unitId": "grad",
+      "facultyLabel": "Građevinski fakultet",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "grf-doktorski",
+      "unitId": "grf",
+      "facultyLabel": "Grafički fakultet",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "kbf-doktorski",
+      "unitId": "kbf",
+      "facultyLabel": "Katolički bogoslovni fakultet",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "kifst-doktorski",
+      "unitId": "kifst",
+      "facultyLabel": "Kineziološki fakultet u Splitu",
       "offeredOptionCount": 4
     },
     {
@@ -1714,6 +1978,12 @@
       "offeredOptionCount": 4
     },
     {
+      "profileId": "logri-seminarski",
+      "unitId": "logri",
+      "facultyLabel": "Fakultet za logopediju Rijeka",
+      "offeredOptionCount": 4
+    },
+    {
       "profileId": "medri-farmacija-diplomski",
       "unitId": "medri",
       "facultyLabel": "Medicinski fakultet u Rijeci",
@@ -1723,6 +1993,42 @@
       "profileId": "medri-medicina-diplomski",
       "unitId": "medri",
       "facultyLabel": "Medicinski fakultet u Rijeci",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "medri-menadzment-zdravstvo-specijalisticki",
+      "unitId": "medri",
+      "facultyLabel": "Medicinski fakultet u Rijeci",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "medri-promocija-zdravlja-specijalisticki",
+      "unitId": "medri",
+      "facultyLabel": "Medicinski fakultet u Rijeci",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "medri-psihijatrija-specijalisticki",
+      "unitId": "medri",
+      "facultyLabel": "Medicinski fakultet u Rijeci",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "mefst-doktorski",
+      "unitId": "mefst",
+      "facultyLabel": "Medicinski fakultet u Splitu",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "muza-doktorski",
+      "unitId": "muza",
+      "facultyLabel": "Muzička akademija",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "oss-specijalisticki",
+      "unitId": "oss",
+      "facultyLabel": "Sveucilisni odjel za strucne studije (Split)",
       "offeredOptionCount": 4
     },
     {
@@ -1739,6 +2045,12 @@
     },
     {
       "profileId": "pbf-diplomski",
+      "unitId": "pbf",
+      "facultyLabel": "Prehrambeno-biotehnološki fakultet",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "pbf-doktorski",
       "unitId": "pbf",
       "facultyLabel": "Prehrambeno-biotehnološki fakultet",
       "offeredOptionCount": 4
@@ -1762,6 +2074,18 @@
       "offeredOptionCount": 4
     },
     {
+      "profileId": "pmf-biologija-zavrsni",
+      "unitId": "pmf",
+      "facultyLabel": "Prirodoslovno-matematički fakultet",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "pmf-doktorski",
+      "unitId": "pmf",
+      "facultyLabel": "Prirodoslovno-matematički fakultet",
+      "offeredOptionCount": 4
+    },
+    {
       "profileId": "pravo-socijalne-djelatnosti-doktorski",
       "unitId": "pravo",
       "facultyLabel": "Pravni fakultet",
@@ -1780,6 +2104,12 @@
       "offeredOptionCount": 4
     },
     {
+      "profileId": "rgnf-doktorski",
+      "unitId": "rgnf",
+      "facultyLabel": "Rudarsko-geološko-naftni fakultet",
+      "offeredOptionCount": 4
+    },
+    {
       "profileId": "rgnf-zavrsni",
       "unitId": "rgnf",
       "facultyLabel": "Rudarsko-geološko-naftni fakultet",
@@ -1792,9 +2122,33 @@
       "offeredOptionCount": 4
     },
     {
+      "profileId": "sfzg-doktorski",
+      "unitId": "sfzg",
+      "facultyLabel": "Stomatološki fakultet",
+      "offeredOptionCount": 4
+    },
+    {
       "profileId": "simet-zavrsni",
       "unitId": "simet",
       "facultyLabel": "Metalurski fakultet",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "sumfak-doktorski",
+      "unitId": "sumfak",
+      "facultyLabel": "Fakultet šumarstva i drvne tehnologije",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "ttf-doktorski",
+      "unitId": "ttf",
+      "facultyLabel": "Tekstilno-tehnološki fakultet",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "ufzg-doktorski",
+      "unitId": "ufzg",
+      "facultyLabel": "Učiteljski fakultet",
       "offeredOptionCount": 4
     },
     {
@@ -1882,9 +2236,21 @@
       "offeredOptionCount": 4
     },
     {
+      "profileId": "vef-doktorski",
+      "unitId": "vef",
+      "facultyLabel": "Veterinarski fakultet",
+      "offeredOptionCount": 4
+    },
+    {
       "profileId": "vhzk-zavrsni",
       "unitId": "vhzk",
       "facultyLabel": "Veleučilište Hrvatsko zagorje Krapina",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "vnt-seminarski",
+      "unitId": "vnt",
+      "facultyLabel": "Veleučilište Nikola Tesla u Gospiću",
       "offeredOptionCount": 4
     },
     {
@@ -1936,15 +2302,21 @@
       "offeredOptionCount": 3
     },
     {
+      "profileId": "biotech-doktorski",
+      "unitId": "biotech",
+      "facultyLabel": "Fakultet biotehnologije i razvoja lijekova, Rijeka",
+      "offeredOptionCount": 3
+    },
+    {
       "profileId": "biotech-zavrsni",
       "unitId": "biotech",
       "facultyLabel": "Fakultet biotehnologije i razvoja lijekova, Rijeka",
       "offeredOptionCount": 3
     },
     {
-      "profileId": "efzg-seminarski",
-      "unitId": "efzg",
-      "facultyLabel": "Ekonomski fakultet",
+      "profileId": "efri-doktorski",
+      "unitId": "efri",
+      "facultyLabel": "Ekonomski fakultet u Rijeci",
       "offeredOptionCount": 3
     },
     {
@@ -1954,7 +2326,37 @@
       "offeredOptionCount": 3
     },
     {
+      "profileId": "fazos-doktorski",
+      "unitId": "fazos",
+      "facultyLabel": "Fakultet agrobiotehničkih znanosti Osijek",
+      "offeredOptionCount": 3
+    },
+    {
+      "profileId": "ferit-doktorski",
+      "unitId": "ferit",
+      "facultyLabel": "Fakultet elektrotehnike, računarstva i informacijskih tehnologija Osijek",
+      "offeredOptionCount": 3
+    },
+    {
+      "profileId": "ffri-doktorski",
+      "unitId": "ffri",
+      "facultyLabel": "Filozofski fakultet u Rijeci",
+      "offeredOptionCount": 3
+    },
+    {
+      "profileId": "ffzg-skandinavistika-seminarski",
+      "unitId": "ffzg",
+      "facultyLabel": "Filozofski fakultet",
+      "offeredOptionCount": 3
+    },
+    {
       "profileId": "fizri-diplomski",
+      "unitId": "fizri",
+      "facultyLabel": "Fakultet za fiziku u Rijeci",
+      "offeredOptionCount": 3
+    },
+    {
+      "profileId": "fizri-doktorski",
       "unitId": "fizri",
       "facultyLabel": "Fakultet za fiziku u Rijeci",
       "offeredOptionCount": 3
@@ -1978,6 +2380,12 @@
       "offeredOptionCount": 3
     },
     {
+      "profileId": "fmtu-doktorski",
+      "unitId": "fmtu",
+      "facultyLabel": "Fakultet za menadžment u turizmu i ugostiteljstvu, Opatija",
+      "offeredOptionCount": 3
+    },
+    {
       "profileId": "fpz-diplomski",
       "unitId": "fpz",
       "facultyLabel": "Fakultet prometnih znanosti",
@@ -1990,9 +2398,39 @@
       "offeredOptionCount": 3
     },
     {
+      "profileId": "fsb-specijalisticki",
+      "unitId": "fsb",
+      "facultyLabel": "Fakultet strojarstva i brodogradnje",
+      "offeredOptionCount": 3
+    },
+    {
+      "profileId": "gradri-doktorski",
+      "unitId": "gradri",
+      "facultyLabel": "Građevinski fakultet u Rijeci",
+      "offeredOptionCount": 3
+    },
+    {
+      "profileId": "inf-doktorski",
+      "unitId": "inf",
+      "facultyLabel": "Fakultet informatike i digitalnih tehnologija, Rijeka",
+      "offeredOptionCount": 3
+    },
+    {
       "profileId": "kbfst-diplomski",
       "unitId": "kbfst",
       "facultyLabel": "Katolički bogoslovni fakultet u Splitu",
+      "offeredOptionCount": 3
+    },
+    {
+      "profileId": "kbfst-doktorski",
+      "unitId": "kbfst",
+      "facultyLabel": "Katolički bogoslovni fakultet u Splitu",
+      "offeredOptionCount": 3
+    },
+    {
+      "profileId": "libertas-seminarski",
+      "unitId": "libertas",
+      "facultyLabel": "Sveučilište Libertas",
       "offeredOptionCount": 3
     },
     {
@@ -2008,9 +2446,39 @@
       "offeredOptionCount": 3
     },
     {
+      "profileId": "pfri-doktorski",
+      "unitId": "pfri",
+      "facultyLabel": "Pomorski fakultet u Rijeci",
+      "offeredOptionCount": 3
+    },
+    {
       "profileId": "pmf-geologija-graduate",
       "unitId": "pmf",
       "facultyLabel": "Prirodoslovno-matematički fakultet",
+      "offeredOptionCount": 3
+    },
+    {
+      "profileId": "pmf-geologija-seminarski",
+      "unitId": "pmf",
+      "facultyLabel": "Prirodoslovno-matematički fakultet",
+      "offeredOptionCount": 3
+    },
+    {
+      "profileId": "pmf-geologija-zavrsni",
+      "unitId": "pmf",
+      "facultyLabel": "Prirodoslovno-matematički fakultet",
+      "offeredOptionCount": 3
+    },
+    {
+      "profileId": "pravri-doktorski",
+      "unitId": "pravri",
+      "facultyLabel": "Pravni fakultet u Rijeci",
+      "offeredOptionCount": 3
+    },
+    {
+      "profileId": "riteh-doktorski",
+      "unitId": "riteh",
+      "facultyLabel": "Tehnički fakultet u Rijeci",
       "offeredOptionCount": 3
     },
     {
@@ -2056,6 +2524,12 @@
       "offeredOptionCount": 3
     },
     {
+      "profileId": "vuka-poslovni-specijalisticki",
+      "unitId": "vuka",
+      "facultyLabel": "Veleučilište u Karlovcu",
+      "offeredOptionCount": 3
+    },
+    {
       "profileId": "vuka-prehrambena-zavrsni",
       "unitId": "vuka",
       "facultyLabel": "Veleučilište u Karlovcu",
@@ -2089,6 +2563,18 @@
       "profileId": "arca-zavrsni",
       "unitId": "arca",
       "facultyLabel": "Veleučilište Arca (Split)",
+      "offeredOptionCount": 2
+    },
+    {
+      "profileId": "fgag-doktorski",
+      "unitId": "fgag",
+      "facultyLabel": "Fakultet gradevinarstva, arhitekture i geodezije u Splitu",
+      "offeredOptionCount": 2
+    },
+    {
+      "profileId": "vuka-lovstvo-seminarski",
+      "unitId": "vuka",
+      "facultyLabel": "Veleučilište u Karlovcu",
       "offeredOptionCount": 2
     },
     {
@@ -2134,6 +2620,12 @@
       "offeredOptionCount": 1
     },
     {
+      "profileId": "cps-ekoinzenjerstvo-specijalisticki",
+      "unitId": "cps",
+      "facultyLabel": "Centar za poslijediplomske studije",
+      "offeredOptionCount": 1
+    },
+    {
       "profileId": "ffzg-informacijske-zavrsni",
       "unitId": "ffzg",
       "facultyLabel": "Filozofski fakultet",
@@ -2167,6 +2659,12 @@
       "profileId": "math-uniri-zavrsni",
       "unitId": "matematika",
       "facultyLabel": "Fakultet za matematiku u Rijeci",
+      "offeredOptionCount": 1
+    },
+    {
+      "profileId": "mefst-tribe-doktorski",
+      "unitId": "mefst",
+      "facultyLabel": "Medicinski fakultet u Splitu",
       "offeredOptionCount": 1
     },
     {
@@ -2212,12 +2710,6 @@
       "offeredOptionCount": 0
     },
     {
-      "profileId": "adu-snimanje-diplomski",
-      "unitId": "adu",
-      "facultyLabel": "Akademija dramske umjetnosti",
-      "offeredOptionCount": 0
-    },
-    {
       "profileId": "agromed-zavrsni",
       "unitId": "agromed",
       "facultyLabel": "Agromediteranski fakultet",
@@ -2254,15 +2746,33 @@
       "offeredOptionCount": 0
     },
     {
+      "profileId": "ebus-diplomski",
+      "unitId": "ebus",
+      "facultyLabel": "Europska poslovna skola Zagreb",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ebus-zavrsni",
+      "unitId": "ebus",
+      "facultyLabel": "Europska poslovna skola Zagreb",
+      "offeredOptionCount": 0
+    },
+    {
       "profileId": "efri-specijalisticki",
       "unitId": "efri",
       "facultyLabel": "Ekonomski fakultet u Rijeci",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "ffzg-svedski-zavrsni",
-      "unitId": "ffzg",
-      "facultyLabel": "Filozofski fakultet",
+      "profileId": "fer-seminarski",
+      "unitId": "fer",
+      "facultyLabel": "Fakultet elektrotehnike i računarstva",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ffri-pedagogija-seminarski",
+      "unitId": "ffri",
+      "facultyLabel": "Filozofski fakultet u Rijeci",
       "offeredOptionCount": 0
     },
     {
@@ -2290,24 +2800,6 @@
       "offeredOptionCount": 0
     },
     {
-      "profileId": "geoteh-diplomski",
-      "unitId": "geoteh",
-      "facultyLabel": "Geotehnički fakultet",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "geoteh-doktorski",
-      "unitId": "geoteh",
-      "facultyLabel": "Geotehnički fakultet",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "geoteh-zavrsni",
-      "unitId": "geoteh",
-      "facultyLabel": "Geotehnički fakultet",
-      "offeredOptionCount": 0
-    },
-    {
       "profileId": "gradri-diplomski",
       "unitId": "gradri",
       "facultyLabel": "Građevinski fakultet u Rijeci",
@@ -2326,42 +2818,6 @@
       "offeredOptionCount": 0
     },
     {
-      "profileId": "medri-doktorski",
-      "unitId": "medri",
-      "facultyLabel": "Medicinski fakultet u Rijeci",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "medri-sanitarno-diplomski",
-      "unitId": "medri",
-      "facultyLabel": "Medicinski fakultet u Rijeci",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "mefst-doktorski",
-      "unitId": "mefst",
-      "facultyLabel": "Medicinski fakultet u Splitu",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "mefst-tribe-doktorski",
-      "unitId": "mefst",
-      "facultyLabel": "Medicinski fakultet u Splitu",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "mvi-diplomski",
-      "unitId": "mvi",
-      "facultyLabel": "Teološki fakultet Matija Vlačić Ilirik",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "mvi-prijediplomski",
-      "unitId": "mvi",
-      "facultyLabel": "Teološki fakultet Matija Vlačić Ilirik",
-      "offeredOptionCount": 0
-    },
-    {
       "profileId": "par-diplomski",
       "unitId": "par",
       "facultyLabel": "Veleučilište PAR",
@@ -2374,15 +2830,15 @@
       "offeredOptionCount": 0
     },
     {
-      "profileId": "pmf-biologija-zavrsni",
-      "unitId": "pmf",
-      "facultyLabel": "Prirodoslovno-matematički fakultet",
+      "profileId": "pfri-seminarski",
+      "unitId": "pfri",
+      "facultyLabel": "Pomorski fakultet u Rijeci",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "pmf-geologija-zavrsni",
-      "unitId": "pmf",
-      "facultyLabel": "Prirodoslovno-matematički fakultet",
+      "profileId": "pravos-radno-pravo-seminarski",
+      "unitId": "pravos",
+      "facultyLabel": "Pravni fakultet Osijek",
       "offeredOptionCount": 0
     },
     {
@@ -2395,6 +2851,18 @@
       "profileId": "pravst-zavrsni",
       "unitId": "pravst",
       "facultyLabel": "Pravni fakultet u Splitu",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "uaos-odnosi-s-javnoscu-specijalisticki",
+      "unitId": "uaos",
+      "facultyLabel": "Akademija za umjetnost i kulturu u Osijeku",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ufri-katedra-druzstvenih-seminarski",
+      "unitId": "ufri",
+      "facultyLabel": "Učiteljski fakultet u Rijeci",
       "offeredOptionCount": 0
     },
     {
@@ -2417,6 +2885,12 @@
     },
     {
       "profileId": "unidu-elektro-zavrsni",
+      "unitId": "unidu",
+      "facultyLabel": "Sveučilište u Dubrovniku",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "unidu-fepr-seminarski",
       "unitId": "unidu",
       "facultyLabel": "Sveučilište u Dubrovniku",
       "offeredOptionCount": 0
@@ -2482,9 +2956,9 @@
       "offeredOptionCount": 0
     },
     {
-      "profileId": "vef-specijalisticki",
-      "unitId": "vef",
-      "facultyLabel": "Veterinarski fakultet",
+      "profileId": "vevu-fizioterapija-seminarski",
+      "unitId": "vevu",
+      "facultyLabel": "Veleučilište Lavoslav Ružička u Vukovaru",
       "offeredOptionCount": 0
     },
     {
@@ -2497,18 +2971,6 @@
       "profileId": "vsite-zavrsni",
       "unitId": "vsite",
       "facultyLabel": "Veleučilište suvremenih informacijskih tehnologija",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "vuka-strojarski-diplomski",
-      "unitId": "vuka",
-      "facultyLabel": "Veleučilište u Karlovcu",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "vuka-strojarski-zavrsni",
-      "unitId": "vuka",
-      "facultyLabel": "Veleučilište u Karlovcu",
       "offeredOptionCount": 0
     }
   ]

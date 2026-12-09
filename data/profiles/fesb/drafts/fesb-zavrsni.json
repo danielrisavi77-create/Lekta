@@ -143,6 +143,35 @@
       "lastVerified": "2026-07-30",
       "confirmedVia": "ai-1pass-batch",
       "verifiedHash": "cfef01ffbe0f720267f27717b54cd67f7f81d8d61b71cc9b2071d286369c42f6"
+    },
+    {
+      "ruleId": "fesb-zavrsni--heading-rules-upute-2017",
+      "scope": "heading",
+      "checkId": "heading-rules",
+      "value": {
+        "numberRequired": true,
+        "levels": {
+          "1": {
+            "uppercase": true
+          }
+        }
+      },
+      "category": "structure",
+      "label": "Pravila naslova (numerirano, razina 1 velika slova)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fesb-upute-zavrsni-2017",
+      "sourcePage": "odjeljak TEHNIČKE UPUTE ZA IZRADU PISANOG DIJELA RADA (.doc bez stranica)",
+      "quote": "Poglavlja moraju biti numerirana i svakom poglavlju treba pridijeliti odgovarajući naslov. Naslov poglavlja piše se velikim slovima veličine 14 pt. bold.",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "odluka vlasnika u sesiji 2026-12-09 (ODLUKE tocke 6 i 7): boduj sve nacrte vala 1 koji zadovoljavaju uvjete garda. \"Moraju biti numerirana\" i \"piše se\" su obveza i ne stoje pod uvodom \"preporučuje se\". Citat je doslovan podniz jednog odlomka teksta .doc snimke (word-extractor; diplomske Upute pisu \"pridjeliti\", zavrsne \"pridijeliti\", oboje doslovno). Isti tekst ima RiTeh (riteh-upute-radovi-2025). Novijeg FESB izvora o oblikovanju u registru nema. reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba). Doslovan citat i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju.",
+      "modality": "obligation",
+      "modalitySource": "human",
+      "lastVerified": "2026-12-09",
+      "reviewedBy": null,
+      "verifiedHash": "cfef01ffbe0f720267f27717b54cd67f7f81d8d61b71cc9b2071d286369c42f6"
     }
   ]
 }

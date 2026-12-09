@@ -39,11 +39,6 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 DRIFT = os.path.join(ROOT, "data", "verification", "scored-value-drift.json")
 REGISTRY = os.path.join(ROOT, "data", "sources", "source-registry.json")
 
-try:
-    import fitz  # PyMuPDF
-except ImportError:  # pragma: no cover
-    print("PyMuPDF nije instaliran: pip install pymupdf", file=sys.stderr)
-    raise SystemExit(1)
 
 
 def fold(text: str) -> str:

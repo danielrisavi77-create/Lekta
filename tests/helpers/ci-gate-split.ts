@@ -10,6 +10,9 @@ interface Job {
   steps?: Step[];
 }
 
+/** Poslovi koje obvezni `check` agregat mora traziti zelene; drugi skup je greska u oba smjera. */
+export const CHECK_NEEDS = ['build-gate', 'dist-gate', 'vitest-gate', 'ux-gate', 'closed-loop', 'regen-check'];
+
 export function findGateSplitProblems(pkgScripts: Record<string, string>, checkYml: string): string[] {
   const problems: string[] = [];
   const inner = pkgScripts['check:inner'] ?? '';
@@ -69,6 +72,51 @@ export function findGateSplitProblems(pkgScripts: Record<string, string>, checkY
     if (!needs.includes('ux-shard')) problems.push('ux-gate ne ovisi o ux-shard');
     const gateRun = (uxGate.steps ?? []).map((s) => s.run ?? '').join('\n');
     if (!/test "\$SHARD_RESULT" = "success"/.test(gateRun)) problems.push('ux-gate ne trazi rezultat success');
+  }
+
+  // Obvezni kontekst `check` (2026-11-29): agregat svih poslova gatea, umjesto dupliciranog punog
+  // `npm run check` u foundation-check.yml. Zatvoreni krug je sad posao ovdje, ne zaseban workflow.
+  // Agregat pada kad je bilo koji posao preskocen, pa nijedan od njih ne smije imati if uvjet.
+  for (const job of ['build-gate', 'dist-gate']) {
+    if ((jobs[job] as Job | undefined)?.if) problems.push(`${job} ima if uvjet (check bi pao kad je preskocen)`);
+  }
+  const closedLoop = jobs['closed-loop'];
+  if (!closedLoop) problems.push('nema closed-loop posla');
+  else {
+    if (closedLoop.if) problems.push('closed-loop ima if uvjet (mora raditi na svakom PR-u)');
+    if (!(closedLoop.steps ?? []).some((s) => s.run === 'npm run test:slow')) {
+      problems.push('closed-loop ne pokrece npm run test:slow');
+    }
+  }
+  // Rani posao svjezine pecenih artefakata (2026-12-09): `regen:all --check` mora stvarno provjeravati.
+  const regenCheck = jobs['regen-check'];
+  if (!regenCheck) problems.push('nema regen-check posla');
+  else {
+    if (regenCheck.if) problems.push('regen-check ima if uvjet (mora raditi na svakom PR-u)');
+    if (!(regenCheck.steps ?? []).some((s) => s.run === 'node scripts/regen-all.mjs --check --fast')) {
+      problems.push('regen-check ne pokrece regen-all --check --fast');
+    }
+  }
+  const check = jobs['check'];
+  if (!check) problems.push('nema check agregata');
+  else {
+    if (check.if !== 'always()') problems.push('check nema if: always() (preskocen posao bi prosao)');
+    const needs = (Array.isArray(check.needs) ? check.needs : [check.needs]).filter(Boolean) as string[];
+    for (const job of CHECK_NEEDS) {
+      if (!needs.includes(job)) problems.push(`check ne ovisi o ${job}`);
+    }
+    for (const job of needs) {
+      if (!CHECK_NEEDS.includes(job)) problems.push(`check ovisi o neocekivanom poslu ${job}`);
+    }
+    const step = (check.steps ?? []).find((s) => s.run);
+    const env = (step as { env?: Record<string, string> } | undefined)?.env ?? {};
+    const run = step?.run ?? '';
+    for (const job of needs) {
+      const name = Object.keys(env).find((k) => env[k].replace(/\s+/g, '') === `${'$'}{{needs.${job}.result}}`);
+      if (!name || !run.split('\n').some((l) => l.trim() === `test "${'$'}${name}" = "success"`)) {
+        problems.push(`check ne trazi success za ${job}`);
+      }
+    }
   }
   return problems;
 }

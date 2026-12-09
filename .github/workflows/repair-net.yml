@@ -3,7 +3,7 @@
 # Zasto ZASEBAN posao, a ne dio `npm run check`: mreza STVARNO vrti popravak (analiza -> applyFixers
 # -> ponovna analiza) nad svakim commitanim `authored` dokumentom, sto je desetak sekundi po
 # dokumentu. `check` mora ostati brz jer se vrti pri svakoj izmjeni; ovo je mjerenje motora, isti
-# razred kao `conformance.yml` i `repair-slow.yml`.
+# razred kao `conformance.yml` i posao `closed-loop` u `check.yml`.
 #
 # Zasto uopce moze u CI: dokumenti su VEC napravljeni pravim alatima i commitani. LibreOffice i Word
 # na ubuntu runneru ne postoje, ali ovdje ni ne trebaju; generiranje je rucni korak na Windowsu.
