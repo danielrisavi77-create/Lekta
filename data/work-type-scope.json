@@ -6,13 +6,14 @@
     "seminarski",
     "zavrsni",
     "diplomski",
+    "specijalisticki",
     "doktorski"
   ],
   "reportWorkTypeMap": {
     "seminar": "seminarski",
     "final": "zavrsni",
     "graduate": "diplomski",
-    "specialist": "diplomski",
+    "specialist": "specijalisticki",
     "doctoral": "doktorski",
     "article": "zavrsni",
     "project": "zavrsni"
@@ -66,9 +67,9 @@
     },
     "diplomski": {
       "words": {
-        "min": 8000,
+        "min": 4000,
         "max": 25000,
-        "sampleCount": 11,
+        "sampleCount": 6,
         "samples": [
           {
             "id": "algebra-diplomski",
@@ -78,12 +79,6 @@
           },
           {
             "id": "algebra-diplomski-odnosi-s-javnoscu",
-            "min": 20000,
-            "max": 25000,
-            "mode": null
-          },
-          {
-            "id": "algebra-specijalisticki",
             "min": 20000,
             "max": 25000,
             "mode": null
@@ -105,6 +100,41 @@
             "min": 10000,
             "max": 12000,
             "mode": "fpzg-main-plus-footnotes"
+          },
+          {
+            "id": "kif-diplomski",
+            "min": 4000,
+            "max": null,
+            "mode": null
+          }
+        ]
+      },
+      "chars": {
+        "min": 36000,
+        "max": 72000,
+        "sampleCount": 1,
+        "samples": [
+          {
+            "id": "trgovacko-pravo",
+            "min": 36000,
+            "max": 72000,
+            "mode": "main-text-excluding-front-refs"
+          }
+        ]
+      },
+      "anchored": true
+    },
+    "specijalisticki": {
+      "words": {
+        "min": 6000,
+        "max": 25000,
+        "sampleCount": 7,
+        "samples": [
+          {
+            "id": "algebra-specijalisticki",
+            "min": 20000,
+            "max": 25000,
+            "mode": null
           },
           {
             "id": "fpzg-specijalisticki-odnosi-s-javnoscu",
@@ -131,6 +161,12 @@
             "mode": "fpzg-main-plus-footnotes"
           },
           {
+            "id": "kif-specijalisticki",
+            "min": 6000,
+            "max": null,
+            "mode": null
+          },
+          {
             "id": "pravo-socijalne-djelatnosti-specijalisticki",
             "min": 20000,
             "max": 25000,
@@ -138,19 +174,7 @@
           }
         ]
       },
-      "chars": {
-        "min": 36000,
-        "max": 72000,
-        "sampleCount": 1,
-        "samples": [
-          {
-            "id": "trgovacko-pravo",
-            "min": 36000,
-            "max": 72000,
-            "mode": "main-text-excluding-front-refs"
-          }
-        ]
-      },
+      "chars": null,
       "anchored": true
     },
     "doktorski": {
@@ -174,6 +198,7 @@
   "gaps": [
     "seminarski: nema rasponā u rijecima (samo znakovi, 1 uzor.).",
     "zavrsni: nema rasponā u znakovima (samo rijeci, 3 uzor.).",
+    "specijalisticki: nema rasponā u znakovima (samo rijeci, 7 uzor.).",
     "doktorski: nema rasponā u znakovima (samo rijeci, 1 uzor.).",
     "doktorski: samo 1 uzorak/uzoraka za rijeci; raspon je statisticki tanak."
   ]
