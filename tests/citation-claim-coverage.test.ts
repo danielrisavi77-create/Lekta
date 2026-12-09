@@ -57,11 +57,17 @@ const art = artifact as unknown as {
  * mvi-prijediplomski, mvi-seminarski, uaos-kmm-seminarski, vub-sestrinstvo-diplomski-seminarski,
  * vub-sestrinstvo-seminarski.
  *
+ * Ispravak generatora (PR #439, pragove odobrio vlasnik 2026-12-09): generator je ranije citao
+ * samo agregirani oblik nacrta i preskakao fan-out { profileId, entries }, pa su profili s
+ * tvrdnjom u fan-out nacrtu ispadali kao `none`. Ispravno mjerenje nad 244 profila: verified 103, advisory 48, none 93. Pragovi su
+ * postavljeni na izmjereno: `none` i `verified` se time strozu, `advisory` raste 23 -> 48 jer su
+ * to isti profili koji su prije bili krivo brojani kao `none`, ne nove tvrdnje.
+ *
  * `contradicted` je s 3 spusten na 0 nakon normalizacije u kanonski token i vise se ne vraca.
  */
-const MIN_VERIFIED = 40;
-const MAX_ADVISORY = 23;
-const MAX_NONE = 181;
+const MIN_VERIFIED = 103;
+const MAX_ADVISORY = 48;
+const MAX_NONE = 93;
 const MAX_CONTRADICTED = 0;
 
 /**
@@ -92,8 +98,11 @@ const MAX_UNKNOWN_TOKEN = 0;
  *
  * Ne mijenja se bodovanje niti se tvrdnje diraju: presuda po tvrdnji je vlasnikova. Ovdje se samo
  * drzi da broj ne raste.
+ *
+ * 13 -> 32 (PR #439, odobrio vlasnik 2026-12-09): ispravljeni generator vidi tvrdnje koje je prije
+ * preskakao; razred je isti, samo je sad cijelo izmjeren.
  */
-const MAX_STYLE_NOT_IN_QUOTE = 13;
+const MAX_STYLE_NOT_IN_QUOTE = 32;
 
 describe('citatni token: koliko ih tvrdnja potkrepljuje', () => {
   it('artefakt pokriva svaki profil koji postavlja citatni token', () => {
@@ -160,15 +169,21 @@ describe('citatni token: koliko ih tvrdnja potkrepljuje', () => {
     const brojNepotkrijepljenih = (rows: Row[]) => rows.filter((r) => r.claim === 'none').length;
     expect(brojNepotkrijepljenih(art.rows), 'baseline je izmjeren, ne pretpostavljen').toBe(art.counts.none ?? 0);
 
+    // Mutacija prelazi prag NEOVISNO o izmjerenom baselineu: podmece onoliko nepotkrijepljenih
+    // profila koliko treba da se prijede MAX_NONE (barem jedan). Do 2026-12-09 podmetao se tocno
+    // jedan, sto je grizlo samo dok je baseline bio jednak pragu.
+    const baseline = art.counts.none ?? 0;
+    const potrebno = Math.max(1, MAX_NONE - baseline + 1);
+    const podmetnuti = Array.from({ length: potrebno }, (_, i) => `izmisljen-profil-${i}`);
     const mutiran: Row[] = [
       ...art.rows,
-      { profileId: 'izmisljen-profil', token: 'ieee', claim: 'none', claimedValue: null, authority: null },
+      ...podmetnuti.map((profileId) => ({ profileId, token: 'ieee', claim: 'none' as const, claimedValue: null, authority: null })),
     ];
-    expect(brojNepotkrijepljenih(mutiran)).toBe((art.counts.none ?? 0) + 1);
+    expect(brojNepotkrijepljenih(mutiran)).toBe(baseline + potrebno);
     expect(brojNepotkrijepljenih(mutiran)).toBeGreaterThan(MAX_NONE);
 
     // Ista mutacija mora pasti i na presudi o imenovanom stilu, ne samo na brojacu.
     const vraceniIeee = mutiran.filter((r) => r.token === 'ieee' && r.claim !== 'verified');
-    expect(vraceniIeee.map((r) => r.profileId)).toEqual(['izmisljen-profil']);
+    expect(vraceniIeee.map((r) => r.profileId)).toEqual(podmetnuti);
   });
 });
