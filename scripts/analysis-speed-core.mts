@@ -29,7 +29,7 @@ export interface SpeedOptions {
   only?: readonly string[];
 }
 
-export interface DocStats { id: string; samples: number; p50: number; p95: number; max: number; ratioP95: number }
+interface DocStats { id: string; samples: number; p50: number; p95: number; max: number; ratioP95: number }
 export interface SpeedReport {
   runs: number;
   calibrationMs: number;
@@ -47,7 +47,7 @@ export function percentile(values: readonly number[], p: number): number {
 const round = (n: number) => Math.round(n * 1000) / 1000;
 
 /** Kalibracija: fiksni deterministicki CPU posao, najmanje od devet mjerenja (otpornost na buku). */
-export function calibrate(): number {
+function calibrate(): number {
   let best = Infinity;
   for (let k = 0; k < 9; k++) {
     const t0 = performance.now();
