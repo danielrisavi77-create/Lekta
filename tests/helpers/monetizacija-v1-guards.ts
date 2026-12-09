@@ -527,9 +527,14 @@ function loadReportModule(file: string, mutate: (src: string) => string, deps: R
   const original = readFileSync(resolve(process.cwd(), 'src', 'report', file), 'utf8').replace(/\r\n/g, '\n');
   const src = mutate(original);
   if (src === original) throw new Error(`mutacija nije promijenila src/report/${file}`);
-  const js = stripTypes(src).replace(/^import [^;]*;$/gm, '');
-  const exported = [...js.matchAll(/^export (?:const|function) ([A-Za-z_]\w*)/gm)].map((m) => m[1]);
-  const body = `${js.replace(/^export /gm, '')}\nreturn { ${exported.join(', ')} };`;
+  // Uvijek esbuild (strip null): isti put na Node 20 i 24. esbuild izvoze skuplja u zavrsni `export { ... };`.
+  const js = stripTypes(src, null).replace(/^import [^;]*;$/gm, '');
+  const lista = /^export \{([^}]*)\};?\s*$/m.exec(js);
+  const exported = lista
+    ? lista[1].split(',').map((x) => x.trim()).filter(Boolean)
+    : [...js.matchAll(/^export (?:const|function) ([A-Za-z_]\w*)/gm)].map((m) => m[1]);
+  const tijelo = lista ? js.replace(lista[0], '') : js;
+  const body = `${tijelo.replace(/^export /gm, '')}\nreturn { ${exported.join(', ')} };`;
   return new Function(...Object.keys(deps), body)(...Object.values(deps)) as Record<string, unknown>;
 }
 
