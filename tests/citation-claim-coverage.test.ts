@@ -151,15 +151,21 @@ describe('citatni token: koliko ih tvrdnja potkrepljuje', () => {
     const brojNepotkrijepljenih = (rows: Row[]) => rows.filter((r) => r.claim === 'none').length;
     expect(brojNepotkrijepljenih(art.rows), 'baseline je izmjeren, ne pretpostavljen').toBe(art.counts.none ?? 0);
 
+    // Mutacija prelazi prag NEOVISNO o izmjerenom baselineu: podmece onoliko nepotkrijepljenih
+    // profila koliko treba da se prijede MAX_NONE (barem jedan). Do 2026-12-09 podmetao se tocno
+    // jedan, sto je grizlo samo dok je baseline bio jednak pragu.
+    const baseline = art.counts.none ?? 0;
+    const potrebno = Math.max(1, MAX_NONE - baseline + 1);
+    const podmetnuti = Array.from({ length: potrebno }, (_, i) => `izmisljen-profil-${i}`);
     const mutiran: Row[] = [
       ...art.rows,
-      { profileId: 'izmisljen-profil', token: 'ieee', claim: 'none', claimedValue: null, authority: null },
+      ...podmetnuti.map((profileId) => ({ profileId, token: 'ieee', claim: 'none' as const, claimedValue: null, authority: null })),
     ];
-    expect(brojNepotkrijepljenih(mutiran)).toBe((art.counts.none ?? 0) + 1);
+    expect(brojNepotkrijepljenih(mutiran)).toBe(baseline + potrebno);
     expect(brojNepotkrijepljenih(mutiran)).toBeGreaterThan(MAX_NONE);
 
     // Ista mutacija mora pasti i na presudi o imenovanom stilu, ne samo na brojacu.
     const vraceniIeee = mutiran.filter((r) => r.token === 'ieee' && r.claim !== 'verified');
-    expect(vraceniIeee.map((r) => r.profileId)).toEqual(['izmisljen-profil']);
+    expect(vraceniIeee.map((r) => r.profileId)).toEqual(podmetnuti);
   });
 });
