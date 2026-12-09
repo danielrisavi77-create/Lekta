@@ -206,12 +206,17 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "agr-predlozak-zavrsni-2026",
-      "sourcePage": null,
+      "sourcePage": "poglavlje Uvod predloska (docx bez stranica)",
       "quote": "Potrebno je koristiti obostrano poravnanje teksta (Justify).",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "Imperativ \"Potrebno je\" u sluzbenom predlosku 2026. (docx, nema stranica), u istom odlomku kao PREPORUCENI fontovi. \"Potrebno je/treba\" je najjaci oblik u uputama ove vrste, ali odluku o modalitetu i autoritetu predloska (predlozak, ne upute) daje vlasnik. Upute 2017. (agr-upute-zavrsni-2017) justify ne propisuju kao checkId."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "odluka vlasnika u sesiji 2026-12-09 (ODLUKE tocke 6 i 7): boduj sve nacrte vala 1 koji zadovoljavaju uvjete garda. Imperativ \"Potrebno je\" u sluzbenom predlosku 2026. (program-page), doslovan podniz odlomka \"U Završnom radu preporučeni fontovi su: Calibri, Arial i Times New Roman. Potrebno je koristiti obostrano poravnanje teksta (Justify). Iza svake riječi stavlja se jedan razmak.\" Starije Upute justify ne propisuju, pa nema proturjecja; font u istom odlomku ostaje preporuka (advisory odlukom vlasnika). reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba). Doslovan citat i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju.",
+      "modality": "obligation",
+      "modalitySource": "human",
+      "lastVerified": "2026-12-09",
+      "reviewedBy": null,
+      "verifiedHash": "51afbe2f3c6be8d5513c976d800699175e5c035e1e18fe47393d61563214febd"
     }
   ]
 }

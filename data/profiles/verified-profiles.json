@@ -5856,12 +5856,13 @@
         "bottom": 2.5,
         "left": 2.5
       },
-      "checkJustify": false,
+      "checkJustify": true,
       "requireToc": true,
       "requirePageNumbers": true,
       "requireA4": true,
       "recommendedCitation": "harvard",
-      "accessDate": true
+      "accessDate": true,
+      "justify": true
     },
     "facts": [
       "Numeracija stranica ide od sažetka do kraja teksta, u donjem desnom kutu (imperativ).",
@@ -7632,7 +7633,9 @@
       "requirePageNumbers": true,
       "requireA4": true,
       "checkJustify": true,
-      "recommendedCitation": "harvard"
+      "recommendedCitation": "harvard",
+      "justify": true,
+      "pageMin": 30
     },
     "facts": [
       "Numeracija stranica ide od sažetka do kraja teksta, u donji desni kut (imperativ -> scored).",
@@ -7641,7 +7644,7 @@
       "Opseg diplomskoga rada najmanje 30 stranica osnovnoga teksta na papiru A4 formuliran je kao 'Preporuka je da...' (advisory).",
       "Citiranje je autor-godina uz izrijek 'Preporučuje se neizravno citiranje' (advisory, mapirano na harvard)."
     ],
-    "note": "Iz službenih Uputa za izradu završnoga i diplomskoga rada (FSDT, 2024). Tehničko oblikovanje i opseg su formulirani kao Preporuke pa su advisory; scored su samo imperativna pravila (numeracija stranica, obvezan Sadržaj). Doktorski nije pokriven ovim izvorom (poseban pravilnik doktorskoga studija nije dohvacen kao dostupan tekst).",
+    "note": "Iz službenih Uputa za izradu završnoga i diplomskoga rada (FSDT, 2024). Pravilnici o izradi završnoga i diplomskoga rada (2024.) određuju da su sadržaj i izgled rada određeni Uputama, pa se tehničko oblikovanje iz Uputa boduje kao obveza (odluka vlasnika 2026-12-09), iako ga Upute navode pod \"Preporuke\". Doktorski nije pokriven ovim izvorom.",
     "sources": [
       {
         "title": "Upute za izradu zavrsnoga i diplomskoga rada (FSDT, 2024)",
@@ -7654,16 +7657,16 @@
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
       "numeracija stranica",
-      "sadržaj (obvezna cjelina)"
+      "sadržaj (obvezna cjelina)",
+      "font (Arial, Times New Roman ili Calibri)",
+      "veličina slova 11 ili 12 pt",
+      "prored 1,15",
+      "margine 2,5 cm",
+      "poravnanje (justify)",
+      "opseg najmanje 30 stranica"
     ],
     "advisoryScope": [
-      "font",
-      "veličina slova",
-      "prored",
-      "margine",
-      "poravnanje (justify)",
       "format papira",
-      "opseg u stranicama",
       "stil citiranja (autor-godina)",
       "obvezne cjeline rada"
     ]
@@ -7761,7 +7764,9 @@
       "requireToc": true,
       "requirePageNumbers": true,
       "checkJustify": true,
-      "recommendedCitation": "harvard"
+      "recommendedCitation": "harvard",
+      "justify": true,
+      "pageMin": 20
     },
     "facts": [
       "Iste Upute (FSDT, 2024) izrijekom vrijede i za završni (prijediplomski) rad.",
@@ -7770,7 +7775,7 @@
       "Font (Arial, Times New Roman, Calibri), veličina 11 ili 12 pt, prored 1,15, margine 2,5 cm i obostrano poravnanje navedeni su pod 'Preporuke za tehničko oblikovanje rada' (advisory).",
       "Citiranje je autor-godina uz izrijek 'Preporučuje se neizravno citiranje' (advisory, mapirano na harvard)."
     ],
-    "note": "Iste službene Upute (FSDT, 2024) vrijede za završni i diplomski rad. Tehničko oblikovanje je pod Preporukama pa je advisory; scored su samo numeracija stranica i obvezan Sadržaj. Opseg (>=30 str) vrijedi samo za diplomski pa nije u ovom profilu.",
+    "note": "Iz službenih Uputa za izradu završnoga i diplomskoga rada (FSDT, 2024). Pravilnici o izradi završnoga i diplomskoga rada (2024.) određuju da su sadržaj i izgled rada određeni Uputama, pa se tehničko oblikovanje iz Uputa boduje kao obveza (odluka vlasnika 2026-12-09), iako ga Upute navode pod \"Preporuke\".",
     "sources": [
       {
         "title": "Upute za izradu zavrsnoga i diplomskoga rada (FSDT, 2024)",
@@ -7783,14 +7788,15 @@
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
       "numeracija stranica",
-      "sadržaj (obvezna cjelina)"
+      "sadržaj (obvezna cjelina)",
+      "font (Arial, Times New Roman ili Calibri)",
+      "veličina slova 11 ili 12 pt",
+      "prored 1,15",
+      "margine 2,5 cm",
+      "poravnanje (justify)",
+      "opseg najmanje 20 stranica"
     ],
     "advisoryScope": [
-      "font",
-      "veličina slova",
-      "prored",
-      "margine",
-      "poravnanje (justify)",
       "stil citiranja (autor-godina)",
       "obvezne cjeline rada"
     ]
@@ -23855,10 +23861,26 @@
           }
         }
       },
-      "recommendedCitation": "custom"
+      "recommendedCitation": "custom",
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2,
+        "right": 2,
+        "bottom": 2,
+        "left": 2.5
+      },
+      "justify": true,
+      "pageMin": 40,
+      "pageMax": 120
     },
     "facts": [],
-    "note": "Tehničko uređenje rada iz službenog izvora (Tehnički fakultet u Rijeci), čitano izravno.",
+    "note": "Tehničko uređenje rada iz službenih Uputa (Tehnički fakultet u Rijeci, 2025.). Pravilnik iz studenoga 2025. (čl. 9. st. 2.) propisuje da rad mora biti formatiran prema Uputama, pa se tipografija iz Uputa boduje kao obveza (odluka vlasnika 2026-12-09), iako Upute same kažu \"preporučuje se\". Iznimka: rad na engleskom jeziku predan uz suglasnost mentora u formatu znanstvenog izdavača.",
     "sources": [
       {
         "title": "Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)",
@@ -23871,9 +23893,17 @@
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
       "Pravila naslova (numerirano, razina 1 velika slova)",
-      "Stil citiranja (numerički, uglate zagrade)"
+      "Stil citiranja (numerički, uglate zagrade)",
+      "font Times New Roman",
+      "veličina slova 12",
+      "prored 1,5",
+      "margine 2 cm, lijeva 2,5 cm",
+      "poravnanje na obje strane",
+      "opseg stranica (ukupno s prilozima)"
     ],
-    "advisoryScope": [],
+    "advisoryScope": [
+      "rad na engleskom u formatu znanstvenog izdavača (čl. 9. st. 2. Pravilnika) nije oblikovan prema Uputama"
+    ],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-03",
@@ -23960,10 +23990,26 @@
           }
         }
       },
-      "recommendedCitation": "custom"
+      "recommendedCitation": "custom",
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2,
+        "right": 2,
+        "bottom": 2,
+        "left": 2.5
+      },
+      "justify": true,
+      "pageMin": 50,
+      "pageMax": 150
     },
     "facts": [],
-    "note": "Tehničko uređenje rada iz službenog izvora (Tehnički fakultet u Rijeci), čitano izravno.",
+    "note": "Tehničko uređenje rada iz službenih Uputa (Tehnički fakultet u Rijeci, 2025.). Pravilnik iz studenoga 2025. (čl. 9. st. 2.) propisuje da rad mora biti formatiran prema Uputama, pa se tipografija iz Uputa boduje kao obveza (odluka vlasnika 2026-12-09), iako Upute same kažu \"preporučuje se\". Iznimka: rad na engleskom jeziku predan uz suglasnost mentora u formatu znanstvenog izdavača.",
     "sources": [
       {
         "title": "Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)",
@@ -23976,9 +24022,17 @@
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
       "Pravila naslova (numerirano, razina 1 velika slova)",
-      "Stil citiranja (numerički, uglate zagrade)"
+      "Stil citiranja (numerički, uglate zagrade)",
+      "font Times New Roman",
+      "veličina slova 12",
+      "prored 1,5",
+      "margine 2 cm, lijeva 2,5 cm",
+      "poravnanje na obje strane",
+      "opseg stranica (ukupno s prilozima)"
     ],
-    "advisoryScope": [],
+    "advisoryScope": [
+      "rad na engleskom u formatu znanstvenog izdavača (čl. 9. st. 2. Pravilnika) nije oblikovan prema Uputama"
+    ],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-03",
@@ -27610,7 +27664,15 @@
         "left": 2.5
       },
       "requirePageNumbers": true,
-      "recommendedCitation": "custom"
+      "recommendedCitation": "custom",
+      "headingRules": {
+        "numberRequired": true,
+        "levels": {
+          "1": {
+            "uppercase": true
+          }
+        }
+      }
     },
     "facts": [],
     "note": "FESB u javnim službenim pravilnicima (završni 2019, diplomski 2013) NE propisuje ni citatni stil ni oblikovanje (oba su cisto proceduralna; konkretno oblikovanje je u neobjavljenom 'obrascu za pisanje rada', Čl.17). Prikazana format-pravila su OPĆI baseline, NISU fakultetski propis. Citatni stil CUSTOM (IEEE bi bio tipican ali nije u nijednom službenom FESB dokumentu). Validacija podatkovno blokirana: repozitorij nema otvorenih završnih radova (embargo).",
@@ -27671,7 +27733,15 @@
         "left": 2.5
       },
       "requirePageNumbers": true,
-      "recommendedCitation": "custom"
+      "recommendedCitation": "custom",
+      "headingRules": {
+        "numberRequired": true,
+        "levels": {
+          "1": {
+            "uppercase": true
+          }
+        }
+      }
     },
     "facts": [],
     "note": "FESB u javnim službenim pravilnicima (završni 2019, diplomski 2013) NE propisuje ni citatni stil ni oblikovanje (oba su cisto proceduralna; konkretno oblikovanje je u neobjavljenom 'obrascu za pisanje rada', Čl.17). Prikazana format-pravila su OPĆI baseline, NISU fakultetski propis. Citatni stil CUSTOM (IEEE bi bio tipican ali nije u nijednom službenom FESB dokumentu).",

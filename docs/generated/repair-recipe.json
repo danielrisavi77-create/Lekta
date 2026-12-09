@@ -8398,6 +8398,19 @@
         "lastVerified": "2026-07-30"
       },
       {
+        "ruleId": "heading-case-universal",
+        "fixerId": "heading-case-fixer",
+        "label": "Velika slova naslova",
+        "scope": "profil",
+        "target": "velika slova, razine 1",
+        "params": {
+          "levels": [
+            1
+          ]
+        },
+        "condition": "Trazi izricitu privolu (mijenja autorov tekst ili strukturu)."
+      },
+      {
         "ruleId": "cross-file-submission-consistency-assisted",
         "fixerId": "submission-metadata-fixer",
         "label": "Usklađivanje predajnog paketa",
@@ -8535,6 +8548,19 @@
         "sourcePage": "Tehnicke upute za izradu pisanog dijela rada",
         "authority": "program-page",
         "lastVerified": "2026-07-30"
+      },
+      {
+        "ruleId": "heading-case-universal",
+        "fixerId": "heading-case-fixer",
+        "label": "Velika slova naslova",
+        "scope": "profil",
+        "target": "velika slova, razine 1",
+        "params": {
+          "levels": [
+            1
+          ]
+        },
+        "condition": "Trazi izricitu privolu (mijenja autorov tekst ili strukturu)."
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -32425,104 +32451,6 @@
     ],
     "items": [
       {
-        "ruleId": "riteh-diplomski--font",
-        "fixerId": "font-fixer",
-        "label": "Font (preporuka)",
-        "scope": "profil",
-        "target": "Times New Roman",
-        "params": {
-          "fontName": "Times New Roman"
-        },
-        "recommended": true,
-        "source": {
-          "id": "riteh-upute-radovi-2025",
-          "title": "Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)",
-          "url": "https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf"
-        },
-        "sourcePage": "Tehnicke upute za izradu pisanog dijela rada, str. 2",
-        "authority": "program-page",
-        "lastVerified": "2026-07-27"
-      },
-      {
-        "ruleId": "riteh-diplomski--font-size",
-        "fixerId": "font-fixer",
-        "label": "Velicina slova (preporuka)",
-        "scope": "profil",
-        "target": "12 pt",
-        "params": {
-          "fontSizePt": 12
-        },
-        "recommended": true,
-        "source": {
-          "id": "riteh-upute-radovi-2025",
-          "title": "Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)",
-          "url": "https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf"
-        },
-        "sourcePage": "Tehnicke upute za izradu pisanog dijela rada, str. 2",
-        "authority": "program-page",
-        "lastVerified": "2026-07-27"
-      },
-      {
-        "ruleId": "riteh-diplomski--line-spacing",
-        "fixerId": "line-spacing-fixer",
-        "label": "Prored (preporuka)",
-        "scope": "profil",
-        "target": "prored 1,5",
-        "params": {
-          "multiplier": 1.5
-        },
-        "recommended": true,
-        "source": {
-          "id": "riteh-upute-radovi-2025",
-          "title": "Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)",
-          "url": "https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf"
-        },
-        "sourcePage": "Tehnicke upute za izradu pisanog dijela rada, str. 2",
-        "authority": "program-page",
-        "lastVerified": "2026-07-27"
-      },
-      {
-        "ruleId": "riteh-diplomski--margins",
-        "fixerId": "margins-fixer",
-        "label": "Margine (preporuka, lijeva asimetricna)",
-        "scope": "profil",
-        "target": "2 / 2 / 2 / 2,5 cm (gore/desno/dolje/lijevo)",
-        "params": {
-          "top": 2,
-          "right": 2,
-          "bottom": 2,
-          "left": 2.5
-        },
-        "recommended": true,
-        "source": {
-          "id": "riteh-upute-radovi-2025",
-          "title": "Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)",
-          "url": "https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf"
-        },
-        "sourcePage": "Tehnicke upute za izradu pisanog dijela rada, str. 2",
-        "authority": "program-page",
-        "lastVerified": "2026-07-27"
-      },
-      {
-        "ruleId": "riteh-diplomski--justify",
-        "fixerId": "alignment-fixer",
-        "label": "Poravnanje (preporuka)",
-        "scope": "profil",
-        "target": "obostrano",
-        "params": {
-          "val": "both"
-        },
-        "recommended": true,
-        "source": {
-          "id": "riteh-upute-radovi-2025",
-          "title": "Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)",
-          "url": "https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf"
-        },
-        "sourcePage": "Tehnicke upute za izradu pisanog dijela rada, str. 2",
-        "authority": "program-page",
-        "lastVerified": "2026-07-27"
-      },
-      {
         "ruleId": "heading-case-universal",
         "fixerId": "heading-case-fixer",
         "label": "Velika slova naslova",
@@ -32567,104 +32495,6 @@
       "final"
     ],
     "items": [
-      {
-        "ruleId": "riteh-zavrsni--font",
-        "fixerId": "font-fixer",
-        "label": "Font (preporuka)",
-        "scope": "profil",
-        "target": "Times New Roman",
-        "params": {
-          "fontName": "Times New Roman"
-        },
-        "recommended": true,
-        "source": {
-          "id": "riteh-upute-radovi-2025",
-          "title": "Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)",
-          "url": "https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf"
-        },
-        "sourcePage": "Tehnicke upute za izradu pisanog dijela rada, str. 2",
-        "authority": "program-page",
-        "lastVerified": "2026-07-27"
-      },
-      {
-        "ruleId": "riteh-zavrsni--font-size",
-        "fixerId": "font-fixer",
-        "label": "Velicina slova (preporuka)",
-        "scope": "profil",
-        "target": "12 pt",
-        "params": {
-          "fontSizePt": 12
-        },
-        "recommended": true,
-        "source": {
-          "id": "riteh-upute-radovi-2025",
-          "title": "Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)",
-          "url": "https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf"
-        },
-        "sourcePage": "Tehnicke upute za izradu pisanog dijela rada, str. 2",
-        "authority": "program-page",
-        "lastVerified": "2026-07-27"
-      },
-      {
-        "ruleId": "riteh-zavrsni--line-spacing",
-        "fixerId": "line-spacing-fixer",
-        "label": "Prored (preporuka)",
-        "scope": "profil",
-        "target": "prored 1,5",
-        "params": {
-          "multiplier": 1.5
-        },
-        "recommended": true,
-        "source": {
-          "id": "riteh-upute-radovi-2025",
-          "title": "Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)",
-          "url": "https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf"
-        },
-        "sourcePage": "Tehnicke upute za izradu pisanog dijela rada, str. 2",
-        "authority": "program-page",
-        "lastVerified": "2026-07-27"
-      },
-      {
-        "ruleId": "riteh-zavrsni--margins",
-        "fixerId": "margins-fixer",
-        "label": "Margine (preporuka, lijeva asimetricna)",
-        "scope": "profil",
-        "target": "2 / 2 / 2 / 2,5 cm (gore/desno/dolje/lijevo)",
-        "params": {
-          "top": 2,
-          "right": 2,
-          "bottom": 2,
-          "left": 2.5
-        },
-        "recommended": true,
-        "source": {
-          "id": "riteh-upute-radovi-2025",
-          "title": "Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)",
-          "url": "https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf"
-        },
-        "sourcePage": "Tehnicke upute za izradu pisanog dijela rada, str. 2",
-        "authority": "program-page",
-        "lastVerified": "2026-07-27"
-      },
-      {
-        "ruleId": "riteh-zavrsni--justify",
-        "fixerId": "alignment-fixer",
-        "label": "Poravnanje (preporuka)",
-        "scope": "profil",
-        "target": "obostrano",
-        "params": {
-          "val": "both"
-        },
-        "recommended": true,
-        "source": {
-          "id": "riteh-upute-radovi-2025",
-          "title": "Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)",
-          "url": "https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf"
-        },
-        "sourcePage": "Tehnicke upute za izradu pisanog dijela rada, str. 2",
-        "authority": "program-page",
-        "lastVerified": "2026-07-27"
-      },
       {
         "ruleId": "heading-case-universal",
         "fixerId": "heading-case-fixer",
@@ -34048,113 +33878,6 @@
     ],
     "items": [
       {
-        "ruleId": "sumfak-diplomski--font",
-        "fixerId": "font-fixer",
-        "label": "Font",
-        "scope": "profil",
-        "target": "Arial ili Times New Roman ili Calibri",
-        "params": {
-          "fontName": "Arial",
-          "fontNameAllowed": [
-            "Arial",
-            "Times New Roman",
-            "Calibri"
-          ]
-        },
-        "recommended": true,
-        "source": {
-          "id": "sumfak-upute-zavrsni-diplomski-2024",
-          "title": "Upute za izradu zavrsnoga i diplomskoga rada (Fakultet sumarstva i drvne tehnologije, 2024)",
-          "url": "https://www.sumfak.unizg.hr/site/assets/files/3498/upute_za_izradu_zavrsnoga_i_diplomskoga_rada.docx"
-        },
-        "sourcePage": "odjeljak Preporuke za tehnicko oblikovanje rada",
-        "authority": "program-page",
-        "lastVerified": "2026-07-02"
-      },
-      {
-        "ruleId": "sumfak-diplomski--font-size",
-        "fixerId": "font-fixer",
-        "label": "Velicina slova",
-        "scope": "profil",
-        "target": "11 ili 12 pt",
-        "params": {
-          "fontSizePt": 12,
-          "fontSizeAllowedPt": [
-            11,
-            12
-          ]
-        },
-        "recommended": true,
-        "source": {
-          "id": "sumfak-upute-zavrsni-diplomski-2024",
-          "title": "Upute za izradu zavrsnoga i diplomskoga rada (Fakultet sumarstva i drvne tehnologije, 2024)",
-          "url": "https://www.sumfak.unizg.hr/site/assets/files/3498/upute_za_izradu_zavrsnoga_i_diplomskoga_rada.docx"
-        },
-        "sourcePage": "odjeljak Preporuke za tehnicko oblikovanje rada",
-        "authority": "program-page",
-        "lastVerified": "2026-07-02"
-      },
-      {
-        "ruleId": "sumfak-diplomski--line-spacing",
-        "fixerId": "line-spacing-fixer",
-        "label": "Prored",
-        "scope": "profil",
-        "target": "prored 1,15",
-        "params": {
-          "multiplier": 1.15
-        },
-        "recommended": true,
-        "source": {
-          "id": "sumfak-upute-zavrsni-diplomski-2024",
-          "title": "Upute za izradu zavrsnoga i diplomskoga rada (Fakultet sumarstva i drvne tehnologije, 2024)",
-          "url": "https://www.sumfak.unizg.hr/site/assets/files/3498/upute_za_izradu_zavrsnoga_i_diplomskoga_rada.docx"
-        },
-        "sourcePage": "odjeljak Preporuke za tehnicko oblikovanje rada",
-        "authority": "program-page",
-        "lastVerified": "2026-07-02"
-      },
-      {
-        "ruleId": "sumfak-diplomski--margins",
-        "fixerId": "margins-fixer",
-        "label": "Margine",
-        "scope": "profil",
-        "target": "2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo)",
-        "params": {
-          "top": 2.5,
-          "bottom": 2.5,
-          "left": 2.5,
-          "right": 2.5
-        },
-        "recommended": true,
-        "source": {
-          "id": "sumfak-upute-zavrsni-diplomski-2024",
-          "title": "Upute za izradu zavrsnoga i diplomskoga rada (Fakultet sumarstva i drvne tehnologije, 2024)",
-          "url": "https://www.sumfak.unizg.hr/site/assets/files/3498/upute_za_izradu_zavrsnoga_i_diplomskoga_rada.docx"
-        },
-        "sourcePage": "odjeljak Preporuke za tehnicko oblikovanje rada",
-        "authority": "program-page",
-        "lastVerified": "2026-07-02"
-      },
-      {
-        "ruleId": "sumfak-diplomski--justify",
-        "fixerId": "alignment-fixer",
-        "label": "Obostrano poravnanje (justify)",
-        "scope": "profil",
-        "target": "obostrano",
-        "params": {
-          "val": "both"
-        },
-        "recommended": true,
-        "source": {
-          "id": "sumfak-upute-zavrsni-diplomski-2024",
-          "title": "Upute za izradu zavrsnoga i diplomskoga rada (Fakultet sumarstva i drvne tehnologije, 2024)",
-          "url": "https://www.sumfak.unizg.hr/site/assets/files/3498/upute_za_izradu_zavrsnoga_i_diplomskoga_rada.docx"
-        },
-        "sourcePage": "odjeljak Preporuke za tehnicko oblikovanje rada",
-        "authority": "program-page",
-        "lastVerified": "2026-07-02"
-      },
-      {
         "ruleId": "sumfak-diplomski--paper-size",
         "fixerId": "paper-size-fixer",
         "label": "Format papira",
@@ -34215,113 +33938,6 @@
       "final"
     ],
     "items": [
-      {
-        "ruleId": "sumfak-zavrsni--font",
-        "fixerId": "font-fixer",
-        "label": "Font",
-        "scope": "profil",
-        "target": "Arial ili Times New Roman ili Calibri",
-        "params": {
-          "fontName": "Arial",
-          "fontNameAllowed": [
-            "Arial",
-            "Times New Roman",
-            "Calibri"
-          ]
-        },
-        "recommended": true,
-        "source": {
-          "id": "sumfak-upute-zavrsni-diplomski-2024",
-          "title": "Upute za izradu zavrsnoga i diplomskoga rada (Fakultet sumarstva i drvne tehnologije, 2024)",
-          "url": "https://www.sumfak.unizg.hr/site/assets/files/3498/upute_za_izradu_zavrsnoga_i_diplomskoga_rada.docx"
-        },
-        "sourcePage": "odjeljak Preporuke za tehnicko oblikovanje rada",
-        "authority": "program-page",
-        "lastVerified": "2026-07-02"
-      },
-      {
-        "ruleId": "sumfak-zavrsni--font-size",
-        "fixerId": "font-fixer",
-        "label": "Velicina slova",
-        "scope": "profil",
-        "target": "11 ili 12 pt",
-        "params": {
-          "fontSizePt": 12,
-          "fontSizeAllowedPt": [
-            11,
-            12
-          ]
-        },
-        "recommended": true,
-        "source": {
-          "id": "sumfak-upute-zavrsni-diplomski-2024",
-          "title": "Upute za izradu zavrsnoga i diplomskoga rada (Fakultet sumarstva i drvne tehnologije, 2024)",
-          "url": "https://www.sumfak.unizg.hr/site/assets/files/3498/upute_za_izradu_zavrsnoga_i_diplomskoga_rada.docx"
-        },
-        "sourcePage": "odjeljak Preporuke za tehnicko oblikovanje rada",
-        "authority": "program-page",
-        "lastVerified": "2026-07-02"
-      },
-      {
-        "ruleId": "sumfak-zavrsni--line-spacing",
-        "fixerId": "line-spacing-fixer",
-        "label": "Prored",
-        "scope": "profil",
-        "target": "prored 1,15",
-        "params": {
-          "multiplier": 1.15
-        },
-        "recommended": true,
-        "source": {
-          "id": "sumfak-upute-zavrsni-diplomski-2024",
-          "title": "Upute za izradu zavrsnoga i diplomskoga rada (Fakultet sumarstva i drvne tehnologije, 2024)",
-          "url": "https://www.sumfak.unizg.hr/site/assets/files/3498/upute_za_izradu_zavrsnoga_i_diplomskoga_rada.docx"
-        },
-        "sourcePage": "odjeljak Preporuke za tehnicko oblikovanje rada",
-        "authority": "program-page",
-        "lastVerified": "2026-07-02"
-      },
-      {
-        "ruleId": "sumfak-zavrsni--margins",
-        "fixerId": "margins-fixer",
-        "label": "Margine",
-        "scope": "profil",
-        "target": "2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo)",
-        "params": {
-          "top": 2.5,
-          "bottom": 2.5,
-          "left": 2.5,
-          "right": 2.5
-        },
-        "recommended": true,
-        "source": {
-          "id": "sumfak-upute-zavrsni-diplomski-2024",
-          "title": "Upute za izradu zavrsnoga i diplomskoga rada (Fakultet sumarstva i drvne tehnologije, 2024)",
-          "url": "https://www.sumfak.unizg.hr/site/assets/files/3498/upute_za_izradu_zavrsnoga_i_diplomskoga_rada.docx"
-        },
-        "sourcePage": "odjeljak Preporuke za tehnicko oblikovanje rada",
-        "authority": "program-page",
-        "lastVerified": "2026-07-02"
-      },
-      {
-        "ruleId": "sumfak-zavrsni--justify",
-        "fixerId": "alignment-fixer",
-        "label": "Obostrano poravnanje (justify)",
-        "scope": "profil",
-        "target": "obostrano",
-        "params": {
-          "val": "both"
-        },
-        "recommended": true,
-        "source": {
-          "id": "sumfak-upute-zavrsni-diplomski-2024",
-          "title": "Upute za izradu zavrsnoga i diplomskoga rada (Fakultet sumarstva i drvne tehnologije, 2024)",
-          "url": "https://www.sumfak.unizg.hr/site/assets/files/3498/upute_za_izradu_zavrsnoga_i_diplomskoga_rada.docx"
-        },
-        "sourcePage": "odjeljak Preporuke za tehnicko oblikovanje rada",
-        "authority": "program-page",
-        "lastVerified": "2026-07-02"
-      },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
         "fixerId": "submission-metadata-fixer",

@@ -9137,6 +9137,11 @@
    ],
    "verifiedAt": "2026-07-03",
    "citation": "custom",
+   "pageMin": 50,
+   "pageMax": 150,
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
    "sources": [
     {
      "t": "Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)",
@@ -9154,6 +9159,11 @@
    ],
    "verifiedAt": "2026-07-03",
    "citation": "custom",
+   "pageMin": 40,
+   "pageMax": 120,
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
    "sources": [
     {
      "t": "Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)",
@@ -9424,6 +9434,7 @@
    ],
    "verifiedAt": "2026-07-02",
    "citation": "harvard",
+   "pageMin": 30,
    "font": "Arial",
    "size": 11,
    "spacing": 1.15,
@@ -9451,6 +9462,7 @@
    ],
    "verifiedAt": "2026-07-02",
    "citation": "harvard",
+   "pageMin": 20,
    "font": "Arial",
    "size": 11,
    "spacing": 1.15,
