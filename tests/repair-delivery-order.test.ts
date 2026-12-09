@@ -80,6 +80,16 @@ describe('serverski put: isporuka tek nakon provjere regresija', () => {
     expect(APP).not.toContain('Popravljeni dokument je preuzet.');
     expect(APP).toContain("class=\"btn btn-primary\" data-repair-original");
   });
+
+  it('Z36 krug 4: regresije prolaze kroz isto izdvajanje predloska kao lokalni panel', () => {
+    // Isti izracun (splitTemplateFillRegressions) i na serverskom putu, inace bi se panel i app razisli:
+    // jedan bi za predlozak istog popravka preporucio izvornik, a drugi ne.
+    // Spajanje s masterom (T72 isporuka nakon provjere): bez obje analize regresije su null (NE ZNAM), ne prazan popis.
+    expect(APP).toContain('const fillSplit=(r.checks&&res.checks)?splitTemplateFillRegressions(dropStaleFieldRegressions(detectPassRegressions(r.checks,res.checks),res),res.checks):null;');
+    expect(APP).toContain('const regressions=fillSplit?fillSplit.regressions:null;');
+    expect(APP).toContain('+outcomeHtml+fillHtml+regressionHtml+');
+    expect(PANEL).toContain('const split = splitTemplateFillRegressions(');
+  });
 });
 
 describe('detectPassRegressions: uparuje po stabilnom ID-u, ne po naslovu', () => {

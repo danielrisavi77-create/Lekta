@@ -16,6 +16,8 @@ export interface CitationOccurrence {
   suffix?: string;
   locator?: { label: string; value: string };
   directQuote: boolean;
+  /** Z36: zagradni ili narativni oblik; plan po njemu zna smije li ponuditi predlozak zapisa. */
+  form: CitationOccurrenceDetail['form'];
   anchorFingerprint: string;
   confidence: SyncConfidence;
   evidence: string[];
@@ -73,6 +75,36 @@ export function citationAnchorFingerprint(paragraphIndex: number, text: string):
   return `citation-${hash(`${paragraphIndex}|${normalize(text)}`)}`;
 }
 
+/**
+ * Z36: prezime i godina za predlozak zapisa literature, ili null kad ih citat ne nosi sigurno.
+ *
+ * Isti uvjet cita i plan (smije li ponuditi zapis bez upisanog teksta) i fixer (sto umece), pa plan
+ * ne nudi predlozak koji bi fixer preskocio. Samo zagradni oblik: u narativnom ("prema Novaku (2022)")
+ * prezime moze biti sklonjeno. Autor mora biti JEDNA rijec s velikim pocetnim slovom, bez tocke i s barem
+ * jednim malim slovom, pa uvodi poput "e.g.", "see Novak", "npr." ili "Usporedi Novak" daju null. Citat mora POCINJATI tim
+ * prezimenom: parser iz "(prema Novaku, 2022)", "(usp. Horvata, 2020)" ili "(navedeno u Kovaču, 2019)"
+ * skida uvod i kao autora ostavlja oblik koji je uz uvod u padezu. Nista se ne pogadja ni ne dopunjava.
+ */
+export function entryTemplateSource(citation: { author?: unknown; year?: unknown; form?: unknown; rawText?: unknown }): { author: string; year: string } | null {
+  if (citation.form !== 'parenthetical') return null;
+  // Parser ostavlja trag skracenice ("Kovač et al." daje "Kovač ."); zapis nosi samo prezime.
+  const author = String(citation.author || '').replace(/[\s.,;:]+$/u, '');
+  const year = String(citation.year || '');
+  if (!/^(?:18|19|20)\d{2}[a-z]?$/.test(year)) return null;
+  // Uvod koji je parser skinuo ostaje u izvornom tekstu citata; bez njega citat pocinje prezimenom.
+  if (!author || !String(citation.rawText ?? '').trimStart().startsWith(author)) return null;
+  const words = author.split(/\s+/);
+  // Pregled drugog providera: autor od vise rijeci moze biti ustanova ("European Commission", "Hrvatska
+  // Narodna Banka"), pa bi predlozak s "[ime]" ustanovu proglasio osobom. Predlozak dobiva samo jedna rijec
+  // (crtica dopustena: "Kovač-Horvat"); viserjecno prezime ("Van Dijk"), ustanova i uvod ("See Novak") traze
+  // korisnikov upisani zapis.
+  if (words.length !== 1) return null;
+  if (!words.every((word) => /^\p{Lu}[\p{L}'’-]+$/u.test(word))) return null;
+  // Kratica od samih velikih slova (UNESCO, HZZO) je ustanova, ne prezime.
+  if (!/\p{Ll}/u.test(author)) return null;
+  return { author, year };
+}
+
 function authorKey(value: unknown): string {
   const raw = String(value || '').replace(/\bet\s+al\.?\b|\bi\s+dr\.?\b/gi, '').trim();
   const first = raw.split(/[;,]/)[0].split(/\s+(?:i|and|&)\s+/i)[0].trim();
@@ -111,6 +143,7 @@ function detailToOccurrence(detail: CitationOccurrenceDetail, paragraphText: str
     ...(detail.suffix ? { suffix: detail.suffix } : {}),
     ...(detail.locator ? { locator: detail.locator } : {}),
     directQuote: detail.directQuote,
+    form: detail.form,
     anchorFingerprint: citationAnchorFingerprint(detail.paragraphIndex, paragraphText),
     confidence: detail.author && detail.year ? 'high' : 'medium',
     evidence,
