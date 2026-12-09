@@ -106,6 +106,12 @@ jobs:
         with:
           node-version: 24
 
+      - name: Kes Playwright preglednika
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+
       - name: Instaliraj Chromium
         run: npx playwright install --with-deps chromium
 
@@ -157,7 +163,7 @@ jobs:
           path: docs/generated/LEAN_REPORT.md
           if-no-files-found: ignore
 
-  # DAN-80: vitest podijeljen na 4 shardova po Node verziji (isti skup kao nekadasnji `vitest run`
+  # DAN-80: vitest podijeljen na 6 shardova po Node verziji (isti skup kao nekadasnji `vitest run`
   # unutar build-gatea). Obvezna provjera je agregat `vitest-gate` ispod, ne pojedini shard.
   # Bez `if` uvjeta na dogadjaj: treba i na push na master i na merge_group (merge queue).
   vitest-shard:
@@ -167,7 +173,7 @@ jobs:
       fail-fast: false
       matrix:
         node: [20, 24]
-        shard: [1, 2, 3, 4]
+        shard: [1, 2, 3, 4, 5, 6]
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -180,20 +186,26 @@ jobs:
 
       # Gard UX vala 1 (tests/helpers/saznaj-mobile.ts) i njegove mutacije mjere izracunati stil u
       # Chromiumu; bez preglednika bi shard koji ih dobije pao na `browserType.launch`.
+      - name: Kes Playwright preglednika
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+
       - name: Instaliraj Chromium (mjerenje stila u vitestu)
         run: npx playwright install --with-deps chromium
 
-      - name: Vitest shard ${{ matrix.shard }}/4 (Node ${{ matrix.node }})
+      - name: Vitest shard ${{ matrix.shard }}/6 (Node ${{ matrix.node }})
         run: |
           node scripts/clean-vitest-tmp.mjs
-          npx vitest run --shard=${{ matrix.shard }}/4 --reporter=default --reporter=json --outputFile.json=shard.json
+          npx vitest run --shard=${{ matrix.shard }}/6 --reporter=default --reporter=json --outputFile.json=shard.json
 
       # `vitest list --shard` IGNORIRA shard, pa se particija dokazuje brojem iz runa: zbroj preko
-      # 4 shardova mora biti jednak punom popisu (719 na 2026-10-08, izmjereno u #336).
+      # 6 shardova mora biti jednak punom popisu (719 na 2026-10-08, izmjereno u #336).
       - name: Broj datoteka u shardu
         if: always()
         run: |
-          node -e "const r=JSON.parse(require('fs').readFileSync('shard.json','utf8'));console.log('node ${{ matrix.node }} shard ${{ matrix.shard }}/4 datoteka: '+r.testResults.length)" | tee -a "$GITHUB_STEP_SUMMARY"
+          node -e "const r=JSON.parse(require('fs').readFileSync('shard.json','utf8'));console.log('node ${{ matrix.node }} shard ${{ matrix.shard }}/6 datoteka: '+r.testResults.length)" | tee -a "$GITHUB_STEP_SUMMARY"
 
   # Jedina obvezna provjera za vitest. `always()` + izricita provjera rezultata: preskocen,
   # otkazan ili pao shard NE smije proci kao zeleno (needs bez always() bi se preskocio i GitHub bi
@@ -211,15 +223,15 @@ jobs:
           echo "vitest-shard: $SHARD_RESULT"
           test "$SHARD_RESULT" = "success"
 
-  # UX Playwright podijeljen na 4 sharda (2026-11-29): jedan job je trajao ~14 min i bio najsporiji
-  # obvezni put. Obvezna provjera ostaje `ux-gate` (agregat ispod), ne pojedini shard.
+  # UX Playwright podijeljen na shardove (2026-11-29: 4, 2026-12-09: 6): jedan job je trajao ~14 min, a 4 sharda su
+  # bila najsporiji obvezni put (~4,5 min po shardu). Obvezna provjera ostaje `ux-gate` (agregat ispod), ne pojedini shard.
   ux-shard:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3, 4]
+        shard: [1, 2, 3, 4, 5, 6]
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -229,11 +241,17 @@ jobs:
         with:
           node-version: 24
 
+      - name: Kes Playwright preglednika
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+
       - name: Instaliraj Chromium
         run: npx playwright install --with-deps chromium
 
-      - name: UX viewport gate shard ${{ matrix.shard }}/4
-        run: npm run test:ux -- --shard=${{ matrix.shard }}/4
+      - name: UX viewport gate shard ${{ matrix.shard }}/6
+        run: npm run test:ux -- --shard=${{ matrix.shard }}/6
 
   # Closed-loop repair matrica (`npm run test:slow`, ~3,4 min). Do 2026-11-29 je zivjela u
   # repair-slow.yml, izvan obveznih provjera, a ista 189 s datoteka (tests/repair-closed-loop.test.ts)
@@ -253,6 +271,26 @@ jobs:
 
       - name: Closed-loop repair matrica
         run: npm run test:slow
+
+  # Rani, brzi posao: jesu li PECENI artefakti svjezi. Isti `regen:all` koji popravlja, samo `--check`
+  # (privatna kopija stabla, radno stablo se ne dira) i samo brza razina. Zastarjeli artefakt tako
+  # puca za 1 do 2 minute, a ne tek nakon punog vitesta, i poruka kaze TOCNO koje datoteke i jednu naredbu.
+  # Tezu razinu (zatvoreni krug, real-corpus, repair-net, python mjerila) pokrece `projection-verify` ili lokalni
+  # `regen:all`; ovdje nije jer traje desetke minuta. Obvezan je kroz agregat `check` (ime ostaje isto).
+  regen-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Ovisnosti (kesirano)
+        uses: ./.github/actions/setup-deps
+        with:
+          node-version: 24
+
+      - name: Pecenje u privatnoj kopiji i usporedba (zastarjeli artefakti)
+        run: node scripts/regen-all.mjs --check --fast
 
   # Jedina obvezna UX provjera; isti obrazac kao vitest-gate: preskocen, otkazan ili pao shard ne prolazi.
   ux-gate:
@@ -276,7 +314,7 @@ jobs:
   # postavke repozitorija.
   check:
     if: always()
-    needs: [build-gate, dist-gate, vitest-gate, ux-gate, closed-loop]
+    needs: [build-gate, dist-gate, vitest-gate, ux-gate, closed-loop, regen-check]
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -287,10 +325,12 @@ jobs:
           VITEST_GATE: ${{ needs.vitest-gate.result }}
           UX_GATE: ${{ needs.ux-gate.result }}
           CLOSED_LOOP: ${{ needs.closed-loop.result }}
+          REGEN_CHECK: ${{ needs.regen-check.result }}
         run: |
-          echo "build-gate: $BUILD_GATE, dist-gate: $DIST_GATE, vitest-gate: $VITEST_GATE, ux-gate: $UX_GATE, closed-loop: $CLOSED_LOOP"
+          echo "build-gate: $BUILD_GATE, dist-gate: $DIST_GATE, vitest-gate: $VITEST_GATE, ux-gate: $UX_GATE, closed-loop: $CLOSED_LOOP, regen-check: $REGEN_CHECK"
           test "$BUILD_GATE" = "success"
           test "$DIST_GATE" = "success"
           test "$VITEST_GATE" = "success"
           test "$UX_GATE" = "success"
           test "$CLOSED_LOOP" = "success"
+          test "$REGEN_CHECK" = "success"

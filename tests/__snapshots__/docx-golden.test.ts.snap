@@ -6118,7 +6118,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "typography",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. 1 nalaza, 1 sigurnih, 0 traže potvrdu",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. 0 nalaza, 0 sigurnih, 0 traže potvrdu",
         "earned": 0,
         "max": 0,
         "status": "informational",
@@ -6202,13 +6202,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "warning",
         "title": "Mnogo fusnota nije klasificirano",
         "where": "Legal Citation Engine",
-      },
-      {
-        "category": "typography",
-        "detail": "Odaberi kategorije koje želiš popraviti. Akademski sadržaj se ne mijenja.",
-        "severity": "info",
-        "title": "Informativno: Pronađene su tehničko-tipografske nedosljednosti",
-        "where": "Tehničko-tipografska dosljednost",
       },
     ],
     "profile": "Pravni fakultet · integrirani studij Pravo · diplomski rad",
@@ -7518,7 +7511,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "typography",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. 3 nalaza, 3 sigurnih, 0 traže potvrdu",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. 3 nalaza, 2 sigurnih, 1 traže potvrdu",
         "earned": 0,
         "max": 0,
         "status": "informational",

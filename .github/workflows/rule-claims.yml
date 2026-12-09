@@ -1,7 +1,7 @@
 # Verifikacijski lanac za BODOVANA PRAVILA: mehanicka provjera tvrdnji protiv sluzbenih izvora.
 #
 # Zaseban od check.yml namjerno, iz dva razloga. Prvi je isti kao kod docx-strict-open: python +
-# PyMuPDF ne smiju uci u tvrdi build gate (`npm run check` ostaje cisti Node lanac). Drugi je cijena:
+# pdfplumber ne smiju uci u tvrdi build gate (`npm run check` ostaje cisti Node lanac). Drugi je cijena:
 # revizija cita 255 PDF snapshota, sto je predugo za gate koji se vrti pri svakoj izmjeni.
 #
 # Brzi sloj te provjere JEST u `npm run check`, i to bez PDF-ova:
@@ -51,10 +51,13 @@ jobs:
         # od toga: ispadnu i CETIRI stvarna nalaza (148 -> 144), a razlog se prijavi kao
         # "skeniran izvor bez tekstualnog sloja (treba OCR)", sto salje u posve krivu dijagnozu.
         # Bez ovoga drift gard ispod NE MOZE proci ni na ispravnom artefaktu.
-        run: pip install pymupdf==1.28.2 olefile==0.47
+        run: pip install pdfplumber==0.11.10 pdfminer.six==20260107 olefile==0.47
 
       # Prvo se dokazuje da provjera GRIZE, pa tek onda da podaci prolaze. Obrnut redoslijed daje
       # zeleno i kad je izvod prazan: tada svaka tvrdnja "prolazi" jer se nista ne trazi.
+      - name: Samoprovjera ekstraktora teksta (pdfplumber grize u oba smjera)
+        run: python scripts/lib/pdf_text.py --selftest
+
       - name: Negativne kontrole (izvod stvarno grize)
         run: npm run verify:claims:selftest
 

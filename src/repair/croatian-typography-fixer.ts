@@ -39,6 +39,24 @@ function protectedXml(xml: string): boolean {
   return /<w:(?:tbl|hyperlink|fldChar|fldSimple|instrText|sdt|ins|del|moveFrom|moveTo|txbxContent)\b|<(?:m:oMath|w:customXml)\b/i.test(xml);
 }
 
+/**
+ * Brana ugovora vidljivog teksta na strani popravka (2026-12-09): `punctuation-spacing` uklanja
+ * razmak ispred interpunkcije samo kad interpunkcija ZAVRSAVA token. Ako odmah iza nje (i preko
+ * granice runa) slijedi slovo ili znamenka, interpunkcija pocinje token (`u .pdf formatu`, `,5`) i
+ * zahvat bi spojio dvije rijeci. Takva operacija se preskace, bez obzira na to tko ju je izveo.
+ */
+function joinsFollowingToken(paragraphXml: string, operation: CroatianTypographyParams['operations'][number]): boolean {
+  if (operation.category !== 'punctuation-spacing' || operation.nodeKind !== 'text') return false;
+  const nodes = editableNodes(paragraphXml);
+  const index = operation.textNodeIndex ?? -1;
+  const node = nodes[index];
+  if (!node || node.kind !== 'text' || operation.start == null || operation.end == null) return false;
+  const source = node.text ?? '';
+  if (source.slice(operation.start, operation.end) !== operation.before) return false;
+  const rest = source.slice(operation.end) + nodes.slice(index + 1).map((n) => (n.kind === 'text' ? n.text ?? '' : n.kind === 'tab' ? '\t' : '\n')).join('');
+  return /^[\p{L}\p{N}]/u.test(rest);
+}
+
 function applyTextOperations(original: string, operations: CroatianTypographyParams['operations']): string | null {
   const paragraphs = extractBodyParagraphs(original);
   const byParagraph = new Map<number, CroatianTypographyParams['operations']>();
@@ -112,6 +130,12 @@ export function croatianTypographyFixer(parts: DocxXmlParts, params: CroatianTyp
   }
   if (!params.operations.length) return NO_OP(parts, 'no-target');
   const paragraphs = extractBodyParagraphs(parts.documentXml);
+  const operations = params.operations.filter((operation) => {
+    const paragraph = paragraphs.find((item) => item.index === operation.paragraphIndex);
+    return !paragraph || !joinsFollowingToken(paragraph.xml, operation);
+  });
+  if (!operations.length) return NO_OP(parts, 'unsupported-structure');
+  params = { ...params, operations };
   for (const operation of params.operations) {
     const paragraph = paragraphs.find((item) => item.index === operation.paragraphIndex);
     if (!paragraph) return NO_OP(parts, 'no-target');

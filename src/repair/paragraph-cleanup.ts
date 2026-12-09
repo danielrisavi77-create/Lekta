@@ -48,6 +48,7 @@
 // a Deno uvoz bez nastavka odbija. `tsc` to ne vidi (`include: ["src"]` ne pokriva `supabase/`), pa
 // bi bez `npm run check:edge` greska izasla tek na deployu.
 import { resolveBodyParagraphStyleId } from './xml-patch.ts';
+import { floatingLayoutRanges } from './floating-layout-zone.ts';
 
 export interface ParagraphCleanupResult {
   xml: string;
@@ -295,6 +296,9 @@ export function stripOrphanedEmptyParagraphs(
     // je zbijalo u hrpu. Front matter se zato tretira kao zasticena zona (vlasnikova prijava
     // 2026-07-20: "mora vratiti naslovnicu kako je bila").
     ...frontMatterRange(documentXml),
+    // Prazni odlomci izmedju plutajucih okvira drze okvire na zasebnim stranicama; brisanje ih
+    // preklapa (vub, 2026-12-09: -50 rijeci u PDF-u). Vidi `floating-layout-zone.ts`.
+    ...floatingLayoutRanges(documentXml),
   ];
 
   const matches: ParagraphMatch[] = [];

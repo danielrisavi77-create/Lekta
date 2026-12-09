@@ -493,7 +493,7 @@
         "unitId": "ftrr",
         "confidence": "exact"
       },
-      "note": "Skupna potvrda samo prijedloga confidence=exact. Puna vrijednost executor u ovoj odluci doslovno je iz službenog Upisnika snapshot data/programs/drafts/upisnik.json (SHA-256 e06cecbcb1cac157c9713c8b00a020a1e5c41751dd1c9ed960dc64955bae83f4); predložena jedinica i razlog pohranjeni su u poljima proposed. Exact kriterij znači da se poklapaju i naziv ustanove i sastavnice ili da ustanova u katalogu ima točno jednu jedinicu istog naziva. Svaka je odluka označena bulk=true radi vidljivosti skupnog pregleda. Pregled 2026-09-24."
+      "note": "Skupna potvrda samo prijedloga confidence=exact. Puna vrijednost executor u ovoj odluci doslovno je iz službenog Upisnika snapshot data/programs/drafts/upisnik.json (SHA-256 e06cecbcb1cac157c9713c8b00a020a1e5c41751dd1c9ed960dc64955bae83f4); predložena jedinica i razlog pohranjeni su u poljima proposed. Exact kriterij znači da se poklapaju i naziv ustanove i sastavnice ili da ustanova u katalogu ima točno jednu jedinicu istog naziva. Svaka je odluka označena bulk=true radi vidljivosti skupnog pregleda. Pregled 2026-09-24. Vlasnik je 2026-12-09 potvrdio (odluka 21) da Veleučilište u Požegi u Upisniku odgovara jedinici ftrr."
     },
     {
       "executor": "Sveučilište Josipa Jurja Strossmayera u Osijeku, Fakultet za dentalnu medicinu i zdravstvo",

@@ -1,5 +1,7 @@
 import { bibliographyAnchorFingerprint } from '../analysis/bibliography-structure.ts';
+import { parseReference } from '../citations/parse-reference.ts';
 import type { DocxXmlParts, FixerOutput } from './fixers.ts';
+import { directChildOpeningTag, upsertChildInSchemaOrder } from './ooxml-child-order.ts';
 
 export interface BibliographyRepairEntryTarget {
   id: string;
@@ -75,25 +77,50 @@ function isInsideExcludedContainer(xml: string, range: Range): boolean {
   return openTable > closeTable || openTextBox > closeTextBox;
 }
 
+/**
+ * Samozatvarajuci `w:<local>` koji ZADRZAVA atribute postojeceg izravnog djeteta i postavlja samo
+ * trazene. Do 2026-12-09 je novi element zamjenjivao cijeli postojeci, pa su nestajali `w:line`,
+ * `w:lineRule`, `w:left`, `w:right` i ostalo sto zapis literature vec ima. Uklanjaju se samo
+ * atributi koji bi trazenu vrijednost nadjacali (`w:hangingChars` nad `w:hanging`, `w:firstLine`
+ * koji s `w:hanging` ne smije stajati, `w:beforeLines` i `w:beforeAutospacing` nad `w:before`).
+ */
+function mergedChild(pPr: string, local: 'ind' | 'spacing', set: Array<[string, string]>, drop: readonly string[]): string {
+  const existing = directChildOpeningTag(pPr, local) ?? '';
+  const attrs: Array<[string, string]> = [...existing.matchAll(/\s([^\s=/>]+)\s*=\s*(?:"([^"]*)"|'([^']*)')/g)]
+    .map((m): [string, string] => [m[1], m[2] ?? m[3] ?? ''])
+    .filter(([name]) => !drop.includes(name));
+  for (const [name, value] of set) {
+    const at = attrs.findIndex(([n]) => n === name);
+    if (at >= 0) attrs[at] = [name, value]; else attrs.push([name, value]);
+  }
+  return `<w:${local}${attrs.map(([n, v]) => ` ${n}="${v}"`).join('')}/>`;
+}
+
 function setPPr(block: string, options: BibliographyRepairParams['options']): string {
   if (!options) return block;
-  const values: string[] = [];
-  if (options.hangingIndentTwips !== undefined) values.push(`w:hanging="${Math.trunc(options.hangingIndentTwips)}"`);
-  if (options.beforeTwentieths !== undefined) values.push(`w:before="${Math.trunc(options.beforeTwentieths)}"`);
-  if (options.afterTwentieths !== undefined) values.push(`w:after="${Math.trunc(options.afterTwentieths)}"`);
-  if (!values.length) return block;
-  let out = block;
-  const ind = options.hangingIndentTwips !== undefined ? `<w:ind ${values.filter((value) => value.startsWith('w:hanging')).join(' ')}/>` : '';
-  const spacingValues = values.filter((value) => value.startsWith('w:before') || value.startsWith('w:after'));
-  const spacing = spacingValues.length ? `<w:spacing ${spacingValues.join(' ')}/>` : '';
+  const indSet: Array<[string, string]> = options.hangingIndentTwips !== undefined ? [['w:hanging', String(Math.trunc(options.hangingIndentTwips))]] : [];
+  const spacingSet: Array<[string, string]> = [];
+  if (options.beforeTwentieths !== undefined) spacingSet.push(['w:before', String(Math.trunc(options.beforeTwentieths))]);
+  if (options.afterTwentieths !== undefined) spacingSet.push(['w:after', String(Math.trunc(options.afterTwentieths))]);
+  if (!indSet.length && !spacingSet.length) return block;
+  const out = block;
+  const spacingDrop = spacingSet.flatMap(([name]) => (name === 'w:before' ? ['w:beforeLines', 'w:beforeAutospacing'] : ['w:afterLines', 'w:afterAutospacing']));
+  const indDrop = ['w:hangingChars', 'w:firstLine', 'w:firstLineChars'];
+  const ind = (pPr: string) => (indSet.length ? mergedChild(pPr, 'ind', indSet, indDrop) : '');
+  const spacing = (pPr: string) => (spacingSet.length ? mergedChild(pPr, 'spacing', spacingSet, spacingDrop) : '');
+  /**
+   * Mjesto iz sheme CT_PPr (`w:spacing` ispred `w:ind`, oba ispred `w:jc` i `w:rPr`), ne ispred
+   * `</w:pPr>`. Do 2026-12-09 su oba isla na kraj, pa je novi `w:pPr` imao `w:ind` ispred
+   * `w:spacing`, a postojeci ih je dobivao iza `w:jc` i `w:rPr`; Word sekvencu provjerava strogo.
+   */
   const patchPPr = (pPr: string) => {
     let next = pPr;
-    if (ind) next = next.replace(/<w:ind\b[^>]*\/?>/, '').replace(/<\/w:pPr>/, `${ind}</w:pPr>`);
-    if (spacing) next = next.replace(/<w:spacing\b[^>]*\/?>/, '').replace(/<\/w:pPr>/, `${spacing}</w:pPr>`);
+    if (indSet.length) next = upsertChildInSchemaOrder(next, 'pPr', ind(next), 'ind') ?? next;
+    if (spacingSet.length) next = upsertChildInSchemaOrder(next, 'pPr', spacing(next), 'spacing') ?? next;
     return next;
   };
   if (/<w:pPr\b[^>]*>[\s\S]*?<\/w:pPr>/.test(out)) return out.replace(/<w:pPr\b[^>]*>[\s\S]*?<\/w:pPr>/, patchPPr);
-  const pPr = `<w:pPr>${ind}${spacing}</w:pPr>`;
+  const pPr = `<w:pPr>${spacing('')}${ind('')}</w:pPr>`;
   return out.replace(/(<w:p(?:\s[^>]*)?>)/, `$1${pPr}`);
 }
 
@@ -111,9 +138,119 @@ function replaceSingleTextNode(block: string, replacement: string): string | nul
   return block.slice(0, match.index) + `<w:t${match[1]}>${encodeXml(replacement)}</w:t>` + block.slice((match.index ?? 0) + match[0].length);
 }
 
+/**
+ * Godina izdanja iz PARSIRANOG zapisa, ne prva godina u tekstu.
+ *
+ * Do 2026-12-09 je sufiks isao na prvu godinu 18xx do 20xx u odlomku, pa je zapis
+ * "Antic, Ana. Rat 1991. Zagreb, 2021." dobivao "1991a": godinu iz naslova, ne godinu izdanja.
+ */
+function publicationYear(text: string): string | null {
+  return String(parseReference(text, 'auto').fields.year ?? '').match(/^((?:18|19|20)\d{2})$/)?.[1] ?? null;
+}
+
+/** Presavija dijakritiku i velika slova, a cuva razmake i interpunkciju (za trazenje citata). */
+function foldText(value: string): string {
+  return value.replace(/[đĐ]/g, 'd').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+}
+
+/** Prezime prvog autora iz parsiranog zapisa, presavijeno; `null` kad ga parser ne nadje. */
+function firstAuthorSurname(text: string): string | null {
+  const authors = String(parseReference(text, 'auto').fields.authors ?? '');
+  const surname = foldText((authors.split(/[;\n]/)[0] ?? '').split(',')[0] ?? '').trim();
+  return /\p{L}/u.test(surname) ? surname : null;
+}
+
+/**
+ * Polozaj godine izdanja u tekstu zapisa, ili `null` kad nije jednoznacan.
+ *
+ * Godina se trazi kao samostalan broj bez slova iza, pa zapis s vec dodanim slovom ("2021a") nema
+ * pogodak i druga primjena ne dodaje drugo slovo. Kad se godina javlja vise puta, prednost ima
+ * jedina pojava u zagradi ("(2021)"); inace se ne pogadja i sufiks se ne dodaje.
+ */
+function publicationYearOffset(text: string): number | null {
+  const year = publicationYear(text);
+  if (!year) return null;
+  const hits = [...text.matchAll(new RegExp(`(?<!\\d)${year}(?![\\da-z])`, 'gi'))].map((match) => match.index ?? 0);
+  if (hits.length === 1) return hits[0];
+  const inParens = hits.filter((index) => text[index - 1] === '(');
+  return inParens.length === 1 ? inParens[0] : null;
+}
+
 function withSuffix(text: string, suffix: string | undefined): string {
   if (!suffix || !/^[a-z]$/i.test(suffix)) return text;
-  return text.replace(/\b((?:18|19|20)\d{2})(?![a-z])/i, `$1${suffix.toLowerCase()}`);
+  const at = publicationYearOffset(text);
+  if (at === null) return text;
+  return text.slice(0, at + 4) + suffix.toLowerCase() + text.slice(at + 4);
+}
+
+/**
+ * Spominje li ijedan odlomak izvan popisa literature prezime i godinu zapisa.
+ *
+ * Fixer ne zna kojem od dvaju zapisa istog autora i godine pripada "(Antic, 2021)" u tekstu, pa
+ * takav citat ne moze azurirati zajedno sa zapisom. Sufiks samo u literaturi stvorio bi nesklad
+ * ("2021a" u literaturi, "2021" u tekstu), sto je gore od nedodanog sufiksa.
+ */
+function citedOutsideBibliography(texts: readonly string[], surname: string, year: string): boolean {
+  const escaped = surname.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const pattern = new RegExp(`(?<!\\p{L})${escaped}(?!\\p{L})[^\\n]{0,80}?(?<!\\d)${year}(?!\\d)`, 'u');
+  return texts.some((text) => pattern.test(foldText(text)));
+}
+
+type EntryMap = Map<string, { target: BibliographyRepairEntryTarget; range: Range; block: string }>;
+
+interface SuffixPlan {
+  letters: Map<string, string>;
+  /** Zatrazeni sufiksi koji NISU dodani (samotni zapis, slozen blok, citat u tekstu). */
+  withheld: number;
+}
+
+/**
+ * Sufiks a/b/c dodjeljuje se po GRUPI, i to samo kad je cijela grupa sigurna.
+ *
+ * Uvjeti (svi moraju vrijediti):
+ * 1. nakon uklanjanja duplikata u grupi istog prvog autora i godine izdanja ostaju barem dva zapisa;
+ *    do 2026-12-09 je jedini preostali zapis dobivao "2020a" bez ikakvog "2020b";
+ * 2. svaki clan grupe ima jedan `<w:t>` i jednoznacnu godinu izdanja, pa sufiks dobivaju svi ili nitko;
+ * 3. nijedan odlomak izvan literature ne spominje to prezime i godinu (`citedOutsideBibliography`).
+ *
+ * Slova se dodjeljuju redom kojim zapisi stoje nakon popravka (`order`, inace polozaj u dokumentu),
+ * pa uklonjeni duplikat ne ostavlja rupu ("a" i "c" bez "b").
+ */
+function planSuffixes(params: BibliographyRepairParams, byId: EntryMap, outsideTexts: readonly string[]): SuffixPlan {
+  const letters = new Map<string, string>();
+  const requested = (params.suffixes ?? []).filter((item) => !byId.get(item.entryId)?.target.remove);
+  let withheld = (params.suffixes ?? []).length - requested.length;
+  const groups = new Map<string, Array<{ id: string; ok: boolean }>>();
+  for (const { entryId } of requested) {
+    const item = byId.get(entryId);
+    if (!item) { withheld++; continue; }
+    const text = item.target.replacementText ?? paragraphText(item.block);
+    const surname = firstAuthorSurname(text);
+    const year = publicationYear(text);
+    if (!surname || !year) { withheld++; continue; }
+    const ok = !isUnsupported(item.block)
+      && (item.block.match(/<w:t\b[^>]*>/g) ?? []).length === 1
+      && withSuffix(text, 'a') !== text;
+    const key = `${surname}|${year}`;
+    const group = groups.get(key) ?? [];
+    group.push({ id: entryId, ok });
+    groups.set(key, group);
+  }
+  const position = (id: string): number => {
+    const ordered = params.order?.indexOf(id) ?? -1;
+    return ordered >= 0 ? ordered : byId.get(id)?.range.index ?? 0;
+  };
+  for (const [key, members] of groups) {
+    const separator = key.lastIndexOf('|');
+    const surname = key.slice(0, separator);
+    const year = key.slice(separator + 1);
+    if (members.length < 2 || members.some((member) => !member.ok) || citedOutsideBibliography(outsideTexts, surname, year)) {
+      withheld += members.length;
+      continue;
+    }
+    [...members].sort((a, b) => position(a.id) - position(b.id)).forEach((member, index) => letters.set(member.id, String.fromCharCode(97 + index)));
+  }
+  return { letters, withheld };
 }
 
 function nextRelationshipId(xml: string): string {
@@ -175,7 +312,9 @@ export function bibliographyRepairFixer(parts: DocxXmlParts, params: Bibliograph
     // tekst zapisa. Prihvaćamo samo točno potvrđeni završni tekst, nikada samo
     // sličan sadržaj, kako bi druga primjena vratila `already-ok` bez slabljenja
     // zaštite od zastarjelog anchora.
-    const alreadyReplaced = !target.remove && target.replacementText !== undefined && currentText === expectedText;
+    // Sufiks se smije i uskratiti (vidi `planSuffixes`), pa je potvrdjen i zavrsni tekst bez njega.
+    const alreadyReplaced = !target.remove && target.replacementText !== undefined
+      && (currentText === expectedText || currentText === target.replacementText);
     /**
      * `stale-anchor`, ne `invalid-params`.
      *
@@ -200,9 +339,16 @@ export function bibliographyRepairFixer(parts: DocxXmlParts, params: Bibliograph
     if (new Set(suffixIds).size !== suffixIds.length || params.suffixes.some((suffix) => !byId.has(suffix.entryId) || !/^[a-z]$/i.test(suffix.suffix))) return NO_OP(parts, 'invalid-params');
   }
 
+  const targetIndices = new Set([...byId.values()].map((item) => item.range.index));
+  const footnoteXml = parts.footnotesXml ?? '';
+  const outsideTexts = [
+    ...ranges.filter((range) => !targetIndices.has(range.index)).map((range) => paragraphText(parts.documentXml.slice(range.start, range.end))),
+    ...paragraphRanges(footnoteXml).map((range) => paragraphText(footnoteXml.slice(range.start, range.end))),
+  ];
+  const plan = planSuffixes(params, byId, outsideTexts);
+
   const transformed = new Map<string, string>();
   let rels = parts.documentRelsXml;
-  const suffixes = new Map((params.suffixes || []).map((suffix) => [suffix.entryId, suffix.suffix]));
   // RE-48: zapis koji se ne da SIGURNO preoblikovati preskace se pojedinacno i ostaje netaknut;
   // prije se radio `return NO_OP(...)` pa je jedan takav zapis obarao cijeli popravak literature
   // (na stvarnom radu: 31 zapis, nijedan obradjen zbog jednog naslova u kurzivu). Sadrzaj se
@@ -211,7 +357,8 @@ export function bibliographyRepairFixer(parts: DocxXmlParts, params: Bibliograph
   for (const [id, item] of byId) {
     if (item.target.remove) continue;
     const result = transformBlock(item.block, item.target, params.options);
-    const expectedText = withSuffix(item.target.replacementText ?? '', suffixes.get(id));
+    const suffix = plan.letters.get(id);
+    const expectedText = withSuffix(item.target.replacementText ?? '', suffix);
     if (!result.changed && item.target.replacementText !== undefined && paragraphText(item.block) !== expectedText) {
       // Trazena zamjena teksta se ne moze primijeniti na ovaj blok: ostavi ga kakav jest.
       transformed.set(id, item.block);
@@ -219,8 +366,7 @@ export function bibliographyRepairFixer(parts: DocxXmlParts, params: Bibliograph
       continue;
     }
     let block = result.block;
-    const suffix = suffixes.get(id);
-    if (suffix && /^[a-z]$/i.test(suffix)) {
+    if (suffix) {
       const text = paragraphText(block);
       const suffixedText = withSuffix(text, suffix);
       if (suffixedText !== text) {
@@ -269,8 +415,10 @@ export function bibliographyRepairFixer(parts: DocxXmlParts, params: Bibliograph
     beforeLabel: `${byId.size} bibliografskih zapisa`,
     // Posteno: kad neki zapis nije bilo moguce sigurno preoblikovati (vise <w:t> cvorova, npr.
     // naslov u kurzivu), to se KAZE umjesto da "uskladjeno" pokrije i njega.
-    afterLabel: skippedEntries
-      ? `bibliografija usklađena prema potvrđenom planu; ${skippedEntries} ${skippedEntries === 1 ? 'zapis ostao' : 'zapisa ostalo'} netaknuto (složeno oblikovanje)`
-      : 'bibliografija usklađena prema potvrđenom planu',
+    afterLabel: `bibliografija usklađena prema potvrđenom planu${skippedEntries
+      ? `; ${skippedEntries} ${skippedEntries === 1 ? 'zapis ostao' : 'zapisa ostalo'} netaknuto (složeno oblikovanje)`
+      : ''}${plan.withheld
+      ? `; oznaka a/b nije dodana uz ${plan.withheld} ${plan.withheld === 1 ? 'zapis' : 'zapisa'} (citat u tekstu, jedan zapis iste godine ili složen zapis)`
+      : ''}`,
   };
 }

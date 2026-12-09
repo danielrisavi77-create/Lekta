@@ -1,0 +1,111 @@
+{
+  "faculty": "foozpu",
+  "institution": "unipu",
+  "catalogPrograms": [
+    "Studiji FOOZ Pula (seminarski rad)"
+  ],
+  "sources": [
+    {
+      "id": "fooz-upute-seminarski-2023",
+      "kind": "guidelines",
+      "title": "Upute za pisanje seminarskih, zavrsnih i diplomskih radova za studentice i studente Fakulteta za odgojne i obrazovne znanosti (Pula, rujan 2023.)",
+      "url": "https://fooz.unipu.hr/_download/repository/Upute%20za%20pisanje%20seminarskih%2C%20zavr%C5%A1nih%20i%20diplomskih%20radova.pdf",
+      "publisher": "Fakultet za odgojne i obrazovne znanosti, Pula, Sveuciliste Jurja Dobrile u Puli",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/foozpu/fooz-upute-seminarski-2023.pdf",
+      "snapshotHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "27 str., tekstni sloj. Fakultetske upute; odjeljak SEMINARSKI RADOVI (PDF str. 3 do 5) propisuje oblikovanje izricito za seminarski rad. Novije od fooz-upute-radovi (.doc, zavrsni/diplomski); vrijednosti (Arial 12, prored 1,5, margine 2,5) se ne razilaze. APA stil je u uputama naveden izricito samo za zavrsne i diplomske radove, pa citation-style nije u nacrtu. Uvlaka prvog retka 1 cm nema checkId."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "foozpu-seminarski",
+      "unitId": "foozpu",
+      "programs": [
+        "Studiji FOOZ Pula (seminarski rad)"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "FOOZ Pula, seminarski rad",
+      "verifiedAt": "2026-12-09",
+      "documentDate": "2023-09-01",
+      "rules": {
+        "font": [
+          "Arial"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "margins": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 2.5
+        },
+        "justify": true,
+        "requireToc": true,
+        "requirePageNumbers": true,
+        "footnoteSize": 10,
+        "footnoteSpacing": 1,
+        "pageMin": 12,
+        "pageMax": 15,
+        "minReferences": 3,
+        "requiredSections": [
+          {
+            "key": "intro",
+            "label": "Uvod",
+            "terms": [
+              "Uvod"
+            ]
+          },
+          {
+            "key": "conclusion",
+            "label": "Zaključak",
+            "terms": [
+              "Zaključak",
+              "Zakljucak"
+            ]
+          },
+          {
+            "key": "references",
+            "label": "Popis literature",
+            "terms": [
+              "Popis literature",
+              "Literatura"
+            ]
+          }
+        ]
+      },
+      "facts": [],
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 14 od 14 pravila. Izvor je fakultetska uputa (Fakultet za odgojne i obrazovne znanosti), odjeljak o seminarskom radu.",
+      "sources": [
+        {
+          "title": "Upute za pisanje seminarskih, zavrsnih i diplomskih radova za studentice i studente Fakulteta za odgojne i obrazovne znanosti (Pula, rujan 2023.)",
+          "url": "https://fooz.unipu.hr/_download/repository/Upute%20za%20pisanje%20seminarskih%2C%20zavr%C5%A1nih%20i%20diplomskih%20radova.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za pisanje seminarskih, zavrsnih i diplomskih radova za studentice i studente Fakulteta za odgojne i obrazovne znanosti (Pula, rujan 2023.)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Vrsta slova",
+        "Velicina slova",
+        "Prored",
+        "Obostrano poravnanje",
+        "Margine",
+        "Numeriranje stranica",
+        "Opseg (preporuka 12 do 15 str.)",
+        "Najmanje 3 izvora literature",
+        "Sadrzaj, Uvod, Zakljucak, Popis literature"
+      ],
+      "advisoryScope": []
+    }
+  ],
+  "ledger": []
+}

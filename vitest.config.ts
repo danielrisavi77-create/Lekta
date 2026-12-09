@@ -29,7 +29,7 @@ export default defineConfig({
     // toolchain regresija koja tiho kolektira 0): inace `npm run check` laže zeleno. Vidi AUD-46.
     passWithNoTests: false,
     ...(progressEnabled ? { reporters: ['default', './scripts/vitest-progress-reporter.mjs'] } : {}),
-    setupFiles: ['./tests/setup/xml-dom.ts'],
+    setupFiles: ['./tests/setup/xml-dom.ts', './tests/setup/web-storage.ts'],
     // Ovaj paket istodobno drži stvarne DOCX ZIP-ove, happy-dom i esbuild procese. Broj radnika
     // je zadano 2 (vidi `resolvedMaxWorkers` iznad), s nadjacavanjem kroz `VITEST_MAX_THREADS`
     // kad je stroj uzak (npr. `VITEST_MAX_THREADS=1`).

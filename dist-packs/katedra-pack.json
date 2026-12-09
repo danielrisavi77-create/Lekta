@@ -3,8 +3,8 @@
   "schemaVersion": 1,
   "source": "lekta data/profiles/verified-profiles.json",
   "counts": {
-   "units": 135,
-   "profiles": 423
+   "units": 136,
+   "profiles": 498
   },
   "statusLabels": {
    "verified": "Pravila potvrđena",
@@ -53,6 +53,7 @@
    "name": "Sveučilište Algebra Bernays",
    "inst": "Sveučilište Algebra Bernays",
    "profiles": [
+    "algebra-bernays-seminarski",
     "algebra-diplomski",
     "algebra-diplomski-odnosi-s-javnoscu",
     "algebra-specijalisticki",
@@ -69,6 +70,7 @@
     "alu-grafika-diplomski",
     "alu-kiparstvo-diplomski",
     "alu-konzerviranje-diplomski",
+    "alu-konzerviranje-seminarski",
     "alu-nastavnicki-diplomski",
     "alu-novi-mediji-diplomski",
     "alu-slikarstvo-diplomski"
@@ -88,6 +90,7 @@
    "name": "Veleučilište Arca (Split)",
    "inst": "Veleučilište Arca (Split)",
    "profiles": [
+    "arca-ikmp-seminarski",
     "arca-zavrsni"
    ]
   },
@@ -136,6 +139,7 @@
    "inst": "Sveučilište u Rijeci",
    "profiles": [
     "biotech-diplomski",
+    "biotech-doktorski",
     "biotech-zavrsni"
    ]
   },
@@ -146,6 +150,14 @@
    "profiles": [
     "unisb-btho-diplomski",
     "unisb-btho-zavrsni"
+   ]
+  },
+  {
+   "id": "cps",
+   "name": "Centar za poslijediplomske studije",
+   "inst": "Sveučilište u Zagrebu",
+   "profiles": [
+    "cps-ekoinzenjerstvo-specijalisticki"
    ]
   },
   {
@@ -166,6 +178,7 @@
     "efos-diplomski",
     "efos-doktorski",
     "efos-opci-akademski-rad",
+    "efos-seminarski",
     "efos-specijalisticki",
     "efos-zavrsni"
    ]
@@ -176,6 +189,7 @@
    "inst": "Sveučilište u Rijeci",
    "profiles": [
     "efri-diplomski",
+    "efri-doktorski",
     "efri-specijalisticki",
     "efri-zavrsni"
    ]
@@ -187,6 +201,8 @@
    "profiles": [
     "efst-diplomski",
     "efst-opci-akademski-rad",
+    "efst-seminarski",
+    "efst-specijalisticki",
     "efst-zavrsni"
    ]
   },
@@ -227,6 +243,7 @@
    "inst": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
    "profiles": [
     "fazos-diplomski",
+    "fazos-doktorski",
     "fazos-zavrsni"
    ]
   },
@@ -263,6 +280,7 @@
    "profiles": [
     "fer-diplomski",
     "fer-doktorski",
+    "fer-seminarski",
     "fer-zavrsni"
    ]
   },
@@ -272,6 +290,7 @@
    "inst": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
    "profiles": [
     "ferit-diplomski",
+    "ferit-doktorski",
     "ferit-zavrsni"
    ]
   },
@@ -290,6 +309,7 @@
    "inst": "Sveučilište Jurja Dobrile u Puli",
    "profiles": [
     "fetpu-diplomski",
+    "fetpu-seminarski",
     "fetpu-zavrsni"
    ]
   },
@@ -302,7 +322,11 @@
     "ffos-germanistika-diplomski",
     "ffos-germanistika-zavrsni",
     "ffos-informatologija-diplomski",
+    "ffos-informatologija-seminarski",
     "ffos-informatologija-zavrsni",
+    "ffos-jezikoslovlje-doktorski",
+    "ffos-knjizevnost-doktorski",
+    "ffos-pedagogija-doktorski",
     "ffos-povijest-diplomski",
     "ffos-povijest-zavrsni",
     "ffos-psihologija-diplomski",
@@ -325,10 +349,13 @@
    "inst": "Sveučilište u Rijeci",
    "profiles": [
     "ffri-diplomski",
+    "ffri-doktorski",
     "ffri-germanistika-diplomski",
+    "ffri-germanistika-seminarski",
     "ffri-germanistika-zavrsni",
     "ffri-kroatistika-zavrsni",
     "ffri-kulturalni-diplomski",
+    "ffri-pedagogija-seminarski",
     "ffri-povum-diplomski",
     "ffri-povum-zavrsni",
     "ffri-psihologija-diplomski",
@@ -360,7 +387,10 @@
    "inst": "Sveučilište u Zagrebu",
    "profiles": [
     "ffzg-arheologija-graduate",
+    "ffzg-arheologija-seminarski",
+    "ffzg-doktorski",
     "ffzg-etnologija-graduate",
+    "ffzg-etnologija-seminarski",
     "ffzg-filozofija-diplomski",
     "ffzg-informacijske-zavrsni",
     "ffzg-kroatistika-graduate",
@@ -368,6 +398,7 @@
     "ffzg-pedagogija-graduate",
     "ffzg-povijest-umjetnosti-diplomski",
     "ffzg-psihologija-diplomski",
+    "ffzg-skandinavistika-seminarski",
     "ffzg-sociologija-diplomski",
     "ffzg-svedski-zavrsni"
    ]
@@ -378,6 +409,7 @@
    "inst": "Sveučilište u Splitu",
    "profiles": [
     "fgag-diplomski",
+    "fgag-doktorski",
     "fgag-zavrsni"
    ]
   },
@@ -388,6 +420,7 @@
    "profiles": [
     "fhs-diplomski",
     "fhs-doktorski",
+    "fhs-povijest-seminarski",
     "fhs-zavrsni"
    ]
   },
@@ -414,6 +447,7 @@
    "inst": "Sveučilište u Rijeci",
    "profiles": [
     "fizri-diplomski",
+    "fizri-doktorski",
     "fizri-zavrsni"
    ]
   },
@@ -433,6 +467,7 @@
    "inst": "Sveučilište u Rijeci",
    "profiles": [
     "fmtu-diplomski",
+    "fmtu-doktorski",
     "fmtu-zavrsni"
    ]
   },
@@ -450,7 +485,9 @@
    "name": "Fakultet za odgojne i obrazovne znanosti Osijek",
    "inst": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
    "profiles": [
-    "foozos-diplomski"
+    "foozos-diplomski",
+    "foozos-doktorski",
+    "foozos-vuoou-specijalisticki"
    ]
   },
   {
@@ -459,6 +496,7 @@
    "inst": "Sveučilište Jurja Dobrile u Puli",
    "profiles": [
     "foozpu-diplomski",
+    "foozpu-seminarski",
     "foozpu-zavrsni"
    ]
   },
@@ -476,6 +514,7 @@
    "inst": "Sveučilište u Zagrebu",
    "profiles": [
     "fpz-diplomski",
+    "fpz-doktorski",
     "fpz-zavrsni"
    ]
   },
@@ -516,6 +555,8 @@
     "fsb-diplomski",
     "fsb-doktorski",
     "fsb-opci-akademski-rad",
+    "fsb-polimeri-seminarski",
+    "fsb-specijalisticki",
     "fsb-zavrsni"
    ]
   },
@@ -525,6 +566,7 @@
    "inst": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
    "profiles": [
     "ftrr-diplomski",
+    "ftrr-seminarski",
     "ftrr-zavrsni"
    ]
   },
@@ -564,6 +606,7 @@
    "profiles": [
     "grad-diplomski",
     "grad-doktorski",
+    "grad-specijalisticki",
     "grad-zavrsni"
    ]
   },
@@ -573,6 +616,7 @@
    "inst": "Sveučilište u Rijeci",
    "profiles": [
     "gradri-diplomski",
+    "gradri-doktorski",
     "gradri-zavrsni"
    ]
   },
@@ -608,7 +652,8 @@
    "name": "Hrvatsko katoličko sveučilište",
    "inst": "Hrvatsko katoličko sveučilište",
    "profiles": [
-    "hks-diplomski"
+    "hks-diplomski",
+    "hks-medicinski-specijalisticki"
    ]
   },
   {
@@ -617,6 +662,7 @@
    "inst": "Sveučilište u Rijeci",
    "profiles": [
     "inf-diplomski",
+    "inf-doktorski",
     "inf-zavrsni"
    ]
   },
@@ -652,7 +698,8 @@
    "name": "Katolički bogoslovni fakultet u Splitu",
    "inst": "Sveučilište u Splitu",
    "profiles": [
-    "kbfst-diplomski"
+    "kbfst-diplomski",
+    "kbfst-doktorski"
    ]
   },
   {
@@ -688,7 +735,8 @@
    "name": "Kineziološki fakultet u Splitu",
    "inst": "Sveučilište u Splitu",
    "profiles": [
-    "kifst-diplomski"
+    "kifst-diplomski",
+    "kifst-doktorski"
    ]
   },
   {
@@ -697,6 +745,7 @@
    "inst": "Sveučilište u Splitu",
    "profiles": [
     "ktfst-diplomski",
+    "ktfst-doktorski",
     "ktfst-zavrsni"
    ]
   },
@@ -707,6 +756,7 @@
    "profiles": [
     "libertas-diplomski",
     "libertas-diplomski-en",
+    "libertas-seminarski",
     "libertas-zavrsni",
     "libertas-zavrsni-en"
    ]
@@ -716,7 +766,8 @@
    "name": "Fakultet za logopediju Rijeka",
    "inst": "Sveučilište u Rijeci",
    "profiles": [
-    "logri-diplomski"
+    "logri-diplomski",
+    "logri-seminarski"
    ]
   },
   {
@@ -755,6 +806,9 @@
     "medri-doktorski",
     "medri-farmacija-diplomski",
     "medri-medicina-diplomski",
+    "medri-menadzment-zdravstvo-specijalisticki",
+    "medri-promocija-zdravlja-specijalisticki",
+    "medri-psihijatrija-specijalisticki",
     "medri-sanitarno-diplomski"
    ]
   },
@@ -828,7 +882,8 @@
    "inst": "Sveučilište u Zagrebu",
    "profiles": [
     "mvi-diplomski",
-    "mvi-prijediplomski"
+    "mvi-prijediplomski",
+    "mvi-seminarski"
    ]
   },
   {
@@ -846,6 +901,7 @@
    "inst": "Sveučilište u Splitu",
    "profiles": [
     "oss-diplomski",
+    "oss-specijalisticki",
     "oss-zavrsni"
    ]
   },
@@ -882,6 +938,8 @@
    "inst": "Sveučilište u Rijeci",
    "profiles": [
     "pfri-diplomski",
+    "pfri-doktorski",
+    "pfri-seminarski",
     "pfri-zavrsni"
    ]
   },
@@ -901,10 +959,12 @@
    "profiles": [
     "pmf-biologija-graduate",
     "pmf-biologija-zavrsni",
+    "pmf-doktorski",
     "pmf-fizika-graduate",
     "pmf-geofizika-graduate",
     "pmf-geografija-diplomski",
     "pmf-geologija-graduate",
+    "pmf-geologija-seminarski",
     "pmf-geologija-zavrsni",
     "pmf-matematika-graduate"
    ]
@@ -944,6 +1004,8 @@
    "inst": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
    "profiles": [
     "pravos-diplomski",
+    "pravos-doktorski",
+    "pravos-radno-pravo-seminarski",
     "pravos-zavrsni"
    ]
   },
@@ -953,6 +1015,7 @@
    "inst": "Sveučilište u Rijeci",
    "profiles": [
     "pravri-diplomski",
+    "pravri-doktorski",
     "pravri-opci-akademski-rad",
     "pravri-specijalisticki",
     "pravri-zavrsni"
@@ -990,6 +1053,7 @@
    "inst": "Sveučilište u Zagrebu",
    "profiles": [
     "rgnf-diplomski",
+    "rgnf-doktorski",
     "rgnf-zavrsni"
    ]
   },
@@ -999,6 +1063,7 @@
    "inst": "Sveučilište u Rijeci",
    "profiles": [
     "riteh-diplomski",
+    "riteh-doktorski",
     "riteh-zavrsni"
    ]
   },
@@ -1007,6 +1072,8 @@
    "name": "Veleučilište RRiF",
    "inst": "Veleučilište RRiF",
    "profiles": [
+    "rrif-seminarski",
+    "rrif-specijalisticki-seminarski",
     "rrif-zavrsni"
    ]
   },
@@ -1062,6 +1129,7 @@
    "inst": "Sveučilište u Zagrebu",
    "profiles": [
     "sumfak-diplomski",
+    "sumfak-doktorski",
     "sumfak-zavrsni"
    ]
   },
@@ -1101,6 +1169,8 @@
    "inst": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
    "profiles": [
     "uaos-diplomski",
+    "uaos-kmm-seminarski",
+    "uaos-odnosi-s-javnoscu-specijalisticki",
     "uaos-zavrsni"
    ]
   },
@@ -1109,7 +1179,8 @@
    "name": "Učiteljski fakultet u Rijeci",
    "inst": "Sveučilište u Rijeci",
    "profiles": [
-    "ufri-diplomski"
+    "ufri-diplomski",
+    "ufri-katedra-druzstvenih-seminarski"
    ]
   },
   {
@@ -1140,6 +1211,7 @@
     "unidu-ekonomija-zavrsni",
     "unidu-elektro-diplomski",
     "unidu-elektro-zavrsni",
+    "unidu-fepr-seminarski",
     "unidu-komunikologija-diplomski",
     "unidu-komunikologija-zavrsni",
     "unidu-marikultura-diplomski",
@@ -1156,6 +1228,7 @@
    "profiles": [
     "unin-biomedicina-diplomski",
     "unin-biomedicina-zavrsni",
+    "unin-doktorski",
     "unin-drustveni-diplomski",
     "unin-drustveni-zavrsni",
     "unin-tehnicki-diplomski",
@@ -1179,6 +1252,7 @@
     "unizd-filozofija-diplomski",
     "unizd-filozofija-zavrsni",
     "unizd-francuski-diplomski",
+    "unizd-francuski-seminarski",
     "unizd-geografija-diplomski",
     "unizd-germanistika-diplomski",
     "unizd-germanistika-zavrsni",
@@ -1246,6 +1320,7 @@
    "inst": "Veleučilište Lavoslav Ružička u Vukovaru",
    "profiles": [
     "vevu-diplomski",
+    "vevu-fizioterapija-seminarski",
     "vevu-zavrsni"
    ]
   },
@@ -1272,6 +1347,7 @@
    "inst": "Veleučilište kriminalistike i javne sigurnosti",
    "profiles": [
     "vkjs-diplomski",
+    "vkjs-seminarski",
     "vkjs-zavrsni"
    ]
   },
@@ -1281,6 +1357,7 @@
    "inst": "Veleučilište Nikola Tesla u Gospiću",
    "profiles": [
     "vnt-diplomski",
+    "vnt-seminarski",
     "vnt-zavrsni"
    ]
   },
@@ -1317,6 +1394,8 @@
    "inst": "Veleučilište u Bjelovaru",
    "profiles": [
     "vub-diplomski",
+    "vub-sestrinstvo-diplomski-seminarski",
+    "vub-sestrinstvo-seminarski",
     "vub-zavrsni-sestrinstvo",
     "vub-zavrsni-tehnicki"
    ]
@@ -1326,9 +1405,11 @@
    "name": "Veleučilište u Karlovcu",
    "inst": "Veleučilište u Karlovcu",
    "profiles": [
+    "vuka-lovstvo-seminarski",
     "vuka-lovstvo-zavrsni",
     "vuka-poslovni-diplomski",
     "vuka-poslovni-opci-akademski-rad",
+    "vuka-poslovni-specijalisticki",
     "vuka-poslovni-zavrsni",
     "vuka-prehrambena-zavrsni",
     "vuka-sigurnost-diplomski",
@@ -1352,6 +1433,7 @@
    "inst": "Veleučilište u Virovitici",
    "profiles": [
     "vuv-diplomski",
+    "vuv-seminarski",
     "vuv-zavrsni"
    ]
   },
@@ -1450,6 +1532,7 @@
     "graduate"
    ],
    "verifiedAt": "2026-07-05",
+   "pageMin": 25,
    "sources": [
     {
      "t": "Pravilnik o studiranju (Akademija dramske umjetnosti)",
@@ -1537,6 +1620,10 @@
     "graduate"
    ],
    "verifiedAt": "2026-07-05",
+   "pageMin": 30,
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
    "sources": [
     {
      "t": "Pravilnik o studiranju (Akademija dramske umjetnosti)",
@@ -1637,6 +1724,27 @@
     {
      "t": "Završni rad, Mediteranska poljoprivreda 2025./2026.",
      "u": "https://mp.unist.hr/zavrsni-rad/120"
+    }
+   ]
+  },
+  {
+   "id": "algebra-bernays-seminarski",
+   "unitId": "algebra",
+   "label": "Algebra (Edward Bernays, komunikacijski menadzment), seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "citation": "harvard",
+   "pageMin": 15,
+   "pageMax": 20,
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za izradu seminarskoga rada, Vodic za studente (Edward Bernays Visoka skola za komunikacijski menadzment, rujan 2015., verzija 1.0)",
+     "u": "https://appycore.blob.core.windows.net/bernays/Dokumenti/b7493853-128b-4841-9f09-6883d017eda8_115-upute-za-pisanje-seminarskog-rada.pdf"
     }
    ]
   },
@@ -1890,6 +1998,28 @@
    ]
   },
   {
+   "id": "alu-konzerviranje-seminarski",
+   "unitId": "alu",
+   "label": "Akademija likovnih umjetnosti (Odsjek za konzerviranje i restauriranje umjetnina), seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "citation": "custom",
+   "pageMin": 10,
+   "pageMax": 20,
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za izradu seminarskog rada (ALU, Odsjek za konzerviranje i restauriranje umjetnina, 2012., izmjene 2025.)",
+     "u": "https://www.alu.hr/alu/cms/upload/okiru/strucni_tekstovi/OKIRU_upute_seminarski_NPoloski_BHKavazovic_izmjena_2025.pdf"
+    }
+   ]
+  },
+  {
    "id": "alu-nastavnicki-diplomski",
    "unitId": "alu",
    "label": "Akademija likovnih umjetnosti, Nastavnički odsjek, diplomski rad",
@@ -1917,6 +2047,8 @@
     "graduate"
    ],
    "verifiedAt": "2026-07-05",
+   "pageMin": 10,
+   "pageMax": 17,
    "facts": [
     "Pismeni dio (smjer Novi mediji): 18.000 do 30.000 slovnih znakova (do 7.000 riječi, 10 do 17 kartica) (čl. 77).",
     "Diplomski rad ima praktični i pismeni dio; smjer Animirani film je filmski rad (bez propisanog opsega u karticama)."
@@ -1997,6 +2129,26 @@
     {
      "t": "Pravilnik o zavrsnom radu na sveucilisnim prijediplomskim studijima (APURI, 27.03.2025.)",
      "u": "https://apuri.uniri.hr/wp-content/uploads/2025/04/Pravilnik-o-zavrsnom-radu-na-sveucilisnim-prijediplomskim-studijima.pdf"
+    }
+   ]
+  },
+  {
+   "id": "arca-ikmp-seminarski",
+   "unitId": "arca",
+   "label": "Veleuciliste Arca, seminarski rad (Inspekcijski i kadrovski menadzment u pomorstvu)",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "minReferences": 5,
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za izradu seminarskih radova, prijediplomski strucni studij Inspekcijskog i kadrovskog menadzmenta u pomorstvu (Veleuciliste Arca, Split, 2024., s kriterijima ocjenjivanja)",
+     "u": "https://api.velarca.hr/wp-content/uploads/2025/06/seminarski-rad-upute-veleuciliste-arca-s-kriterijima-ocjenjivanja.pdf"
     }
    ]
   },
@@ -2256,6 +2408,23 @@
    ]
   },
   {
+   "id": "biotech-doktorski",
+   "unitId": "biotech",
+   "label": "Fakultet biotehnologije i razvoja lijekova, Rijeka, doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "size": 12,
+   "spacing": 1.15,
+   "sources": [
+    {
+     "t": "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)",
+     "u": "https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf"
+    }
+   ]
+  },
+  {
    "id": "biotech-zavrsni",
    "unitId": "biotech",
    "label": "Rijeka - Biotehnologija, završni rad",
@@ -2272,6 +2441,23 @@
     {
      "t": "Postupak za prijavu, oblikovanje i obranu završnog i diplomskog rada (Biotehnologija, Rijeka)",
      "u": "https://biotech.uniri.hr/files/Studenti/Upute_Zavrsni_Diplomski_10_04.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cps-ekoinzenjerstvo-specijalisticki",
+   "unitId": "cps",
+   "label": "CPS · Ekoinženjerstvo · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "specialist"
+   ],
+   "verifiedAt": "2026-12-09",
+   "pageMin": 20,
+   "sources": [
+    {
+     "t": "Završni rad na specijalističkom studiju (Sveučilišni interdisciplinarni poslijediplomski specijalistički studij Ekoinženjerstvo, Centar za poslijediplomske studije Sveučilišta u Zagrebu)",
+     "u": "https://www.fkit.unizg.hr/_download/repository/Upute_za_izradu_i_prijavu_zavrsnog_rada_na_specijalistickom.pdf"
     }
    ]
   },
@@ -2462,6 +2648,28 @@
    ]
   },
   {
+   "id": "efos-seminarski",
+   "unitId": "efos",
+   "label": "EFOS, seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "citation": "harvard",
+   "pageMin": 10,
+   "pageMax": 20,
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za pisanje studentskih radova (EFOS, 2023)",
+     "u": "https://www.efos.unios.hr/wp-content/uploads/2024/01/Upute_za_pisanje_studentskih_radova_travanj-2023_lekt.docx"
+    }
+   ]
+  },
+  {
    "id": "efos-specijalisticki",
    "unitId": "efos",
    "label": "EFOS, specijalistički rad",
@@ -2521,6 +2729,23 @@
     {
      "t": "Pravilnik o diplomskom radu na sveucilisnom diplomskom i integriranom studiju (EFRI)",
      "u": "https://arhiva.efri.uniri.hr/upload/Pravilnik_o_diplomskom_radu_na_sveucili%C5%A1nom_diplomskom_i_integriranom_studiju_Ekonomskog_fakulteta_Sveucili%C5%A1ta_u_Rijeci.pdf"
+    }
+   ]
+  },
+  {
+   "id": "efri-doktorski",
+   "unitId": "efri",
+   "label": "Ekonomski fakultet u Rijeci, doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "size": 12,
+   "spacing": 1.15,
+   "sources": [
+    {
+     "t": "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)",
+     "u": "https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf"
     }
    ]
   },
@@ -2599,6 +2824,49 @@
     {
      "t": "Uputa za izradu studentskih radova (EFST, 2013)",
      "u": "http://www.efst.unist.hr/portals/0/upute_za_izradu_studentskih_radova.pdf"
+    }
+   ]
+  },
+  {
+   "id": "efst-seminarski",
+   "unitId": "efst",
+   "label": "EFST, seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "pageMin": 10,
+   "pageMax": 20,
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Uputa za izradu studentskih radova (EFST, 2013)",
+     "u": "http://www.efst.unist.hr/portals/0/upute_za_izradu_studentskih_radova.pdf"
+    }
+   ]
+  },
+  {
+   "id": "efst-specijalisticki",
+   "unitId": "efst",
+   "label": "EFST · sveučilišni specijalistički rad",
+   "status": "partial",
+   "workTypes": [
+    "specialist"
+   ],
+   "verifiedAt": "2026-12-09",
+   "citation": "apa7",
+   "pageMin": 70,
+   "pageMax": 90,
+   "font": "Calibri",
+   "size": 11,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za izradu specijalističkog rada (Ekonomski fakultet u Splitu, Centar za poslijediplomske studije, travanj 2024.)",
+     "u": "https://www.efst.unist.hr/Portals/0/Docs/pds/PDS_Upute-specijalisticki%20rad.pdf?ver=VYgqXxFrE-IgDyKG5PAZlw%3D%3D"
     }
    ]
   },
@@ -2687,6 +2955,9 @@
     "seminar"
    ],
    "verifiedAt": "2026-08-01",
+   "minReferences": 7,
+   "size": 12,
+   "spacing": 1.5,
    "facts": [
     "Cijela tehnicka uputa je preporucna (\"preporucuje se sljedece\"), ne imperativna - font nije ni imenovan.",
     "Preporucljiv opseg seminarskoga rada je 10-15 stranica (savjet, ne bodovano).",
@@ -2929,6 +3200,28 @@
    ]
   },
   {
+   "id": "fazos-doktorski",
+   "unitId": "fazos",
+   "label": "FAZOS Osijek, doktorski rad (monografija)",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "citation": "apa7",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Obrazac 13: Tehnicki opis i struktura doktorskog rada kao monografije (FAZOS, 2024)",
+     "u": "https://www.fazos.unios.hr/storage/Dokumenti/opci%20akti/doktorski/obrasci2024/13.%20Doktorski%20rad%20kao%20monografija.docx"
+    },
+    {
+     "t": "Pravila o poslijediplomskom sveucilisnom (doktorskom) studiju Poljoprivredne znanosti (FAZOS, 25.9.2019.)",
+     "u": "https://www.fazos.unios.hr/media/Dokumenti/opci%20akti/znanost/Pravila%20poslijediplomskog%20sveu%C4%8Dili%C5%A1nog%20(doktorski)%20studija%20Poljoprivredne%20znanosti.pdf"
+    }
+   ]
+  },
+  {
    "id": "fazos-zavrsni",
    "unitId": "fazos",
    "label": "FAZOS, završni rad",
@@ -3150,6 +3443,29 @@
    ]
   },
   {
+   "id": "fer-seminarski",
+   "unitId": "fer",
+   "label": "Fakultet elektrotehnike i računarstva (kolegij Seminar), seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "pageMin": 10,
+   "pageMax": 15,
+   "sections": [
+    "uvod",
+    "zaključak",
+    "literatura",
+    "sažetak"
+   ],
+   "sources": [
+    {
+     "t": "Upute za pisanje seminara (FER, kolegij Seminar)",
+     "u": "https://www.fer.unizg.hr/predmet/seminar/upute"
+    }
+   ]
+  },
+  {
    "id": "fer-zavrsni",
    "unitId": "fer",
    "label": "Fakultet elektrotehnike i racunarstva, završni rad",
@@ -3192,6 +3508,23 @@
     {
      "t": "Upute za izradu diplomskog rada (FERIT)",
      "u": "https://www.ferit.unios.hr/dokumenti/dodiplomski/upute_za_izradu_diplomskog_rada.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ferit-doktorski",
+   "unitId": "ferit",
+   "label": "FERIT Osijek, doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za izradu doktorskog rada (FERIT Osijek)",
+     "u": "https://www.ferit.unios.hr/2021/./dokumenti/158/Upute%20za%20izradu%20doktorskog%20rada.pdf"
     }
    ]
   },
@@ -3284,6 +3617,31 @@
    ]
   },
   {
+   "id": "fetpu-seminarski",
+   "unitId": "fetpu",
+   "label": "FET Pula, seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "pageMin": 10,
+   "pageMax": 15,
+   "font": "Arial",
+   "size": 12,
+   "spacing": 1.5,
+   "sections": [
+    "Uvod",
+    "Literatura"
+   ],
+   "sources": [
+    {
+     "t": "Naputak o izradi seminarskog rada (Fakultet ekonomije i turizma Dr. Mijo Mirkovic, Pula)",
+     "u": "https://fet.unipu.hr/_download/repository/studosi-dokumenti/Naputak_o_seminarskom_radu.pdf"
+    }
+   ]
+  },
+  {
    "id": "fetpu-zavrsni",
    "unitId": "fetpu",
    "label": "FET Pula, završni rad",
@@ -3312,12 +3670,14 @@
     "graduate"
    ],
    "verifiedAt": "2026-07-02",
-   "pageMin": 30,
-   "pageMax": 50,
    "font": "Times New Roman",
    "size": 12,
    "spacing": 1.5,
    "sources": [
+    {
+     "t": "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
+     "u": "https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf"
+    },
     {
      "t": "Upute za izradu diplomskoga rada (FFOS)",
      "u": "https://www.ffos.unios.hr/download/upute-za-izradu-diplomskoga-rada.docx"
@@ -3395,12 +3755,36 @@
    "spacing": 1.5,
    "sources": [
     {
+     "t": "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
+     "u": "https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf"
+    },
+    {
      "t": "Upute za pisanje seminarskih radova, II. dio: Upute za citiranje (Odsjek za informacijske znanosti FFOS)",
      "u": "https://www.ffos.unios.hr/odsjek-za-informacijske-znanosti/studenti/upute-za-pisanje-seminarskih-radova/"
     },
     {
      "t": "Upute za izradu diplomskoga rada (FFOS)",
      "u": "https://www.ffos.unios.hr/download/upute-za-izradu-diplomskoga-rada.docx"
+    }
+   ]
+  },
+  {
+   "id": "ffos-informatologija-seminarski",
+   "unitId": "ffos",
+   "label": "FFOS Informatologija, seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "citation": "apa7",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za pisanje seminarskih radova (Odsjek za informacijske znanosti, FFOS)",
+     "u": "https://www.ffos.unios.hr/odsjek-za-informacijske-znanosti/studenti/upute-za-pisanje-seminarskih-radova/"
     }
    ]
   },
@@ -3419,12 +3803,70 @@
    "spacing": 1.5,
    "sources": [
     {
+     "t": "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
+     "u": "https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf"
+    },
+    {
      "t": "Upute za pisanje seminarskih radova, II. dio: Upute za citiranje (Odsjek za informacijske znanosti FFOS)",
      "u": "https://www.ffos.unios.hr/odsjek-za-informacijske-znanosti/studenti/upute-za-pisanje-seminarskih-radova/"
     },
     {
      "t": "Pravilnik o zavrsnim i diplomskim radovima i ispitu (FFOS)",
      "u": "https://www.ffos.unios.hr/wp-content/uploads/2022/03/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitu.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ffos-jezikoslovlje-doktorski",
+   "unitId": "ffos",
+   "label": "Filozofski fakultet Osijek (doktorski studij Jezikoslovlje), doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Jezikoslovlje (FFOS, lipanj 2021.)",
+     "u": "https://www.ffos.unios.hr/wp-content/uploads/2022/02/NOVO_5.2._Upute-za-izradu-i-oblikovanje-doktorskoga-rada-tekst-1.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ffos-knjizevnost-doktorski",
+   "unitId": "ffos",
+   "label": "Filozofski fakultet Osijek (doktorski studij Knjizevnost i kulturni identitet), doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Knjizevnost i kulturni identitet (FFOS, travanj 2022.)",
+     "u": "https://www.ffos.unios.hr/wp-content/uploads/2022/05/Upute-za-izradu-i-oblikovanje-doktorske-disertacije.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ffos-pedagogija-doktorski",
+   "unitId": "ffos",
+   "label": "Filozofski fakultet Osijek (doktorski studij Pedagogija i kultura suvremene skole), doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Pedagogija i kultura suvremene skole (FFOS, veljaca 2022.)",
+     "u": "https://www.ffos.unios.hr/wp-content/uploads/2022/07/Upute-za-oblikovanje-doktorskoga-rada-2022-Pedagogija-ozujak-1.docx"
     }
    ]
   },
@@ -3442,6 +3884,10 @@
    "size": 12,
    "spacing": 1.5,
    "sources": [
+    {
+     "t": "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
+     "u": "https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf"
+    },
     {
      "t": "Upute za oblikovanje biljezaka te popisa izvora i literature u studentskim radovima (Odsjek za povijest FFOS, po uputama Hrvatskog instituta za povijest, odluka 8.2.2019)",
      "u": "https://www.ffos.unios.hr/odsjek-za-povijest/studenti/upute-za-navodenje-izvora-i-literature-pri-izradi-studentskih-radova/"
@@ -3467,6 +3913,10 @@
    "spacing": 1.5,
    "sources": [
     {
+     "t": "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
+     "u": "https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf"
+    },
+    {
      "t": "Upute za oblikovanje biljezaka te popisa izvora i literature u studentskim radovima (Odsjek za povijest FFOS, po uputama Hrvatskog instituta za povijest, odluka 8.2.2019)",
      "u": "https://www.ffos.unios.hr/odsjek-za-povijest/studenti/upute-za-navodenje-izvora-i-literature-pri-izradi-studentskih-radova/"
     },
@@ -3490,6 +3940,10 @@
    "size": 12,
    "spacing": 1.5,
    "sources": [
+    {
+     "t": "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
+     "u": "https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf"
+    },
     {
      "t": "Upute za oblikovanje diplomskog rada (Odsjek za psihologiju FFOS, 2015)",
      "u": "https://www.ffos.unios.hr/wp-content/uploads/2021/03/Psihologija_upute-za-oblikovanje-diplomskog-rada-2015.pdf"
@@ -3515,6 +3969,10 @@
    "spacing": 1.5,
    "sources": [
     {
+     "t": "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
+     "u": "https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf"
+    },
+    {
      "t": "Upute za izradu zavrsnog rada (Odsjek za psihologiju FFOS, 2014)",
      "u": "https://www.ffos.unios.hr/wp-content/uploads/2021/03/Psihologija_upute-za-izradu-zavrsnog-rada-2014.pdf"
     },
@@ -3533,12 +3991,14 @@
     "final"
    ],
    "verifiedAt": "2026-07-02",
-   "pageMin": 15,
-   "pageMax": 20,
    "font": "Times New Roman",
    "size": 12,
    "spacing": 1.5,
    "sources": [
+    {
+     "t": "Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (procisceni tekst, srpanj 2025.)",
+     "u": "https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf"
+    },
     {
      "t": "Pravilnik o zavrsnim i diplomskim radovima i ispitu (FFOS)",
      "u": "https://www.ffos.unios.hr/wp-content/uploads/2022/03/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitu.pdf"
@@ -3621,6 +4081,23 @@
    ]
   },
   {
+   "id": "ffri-doktorski",
+   "unitId": "ffri",
+   "label": "Filozofski fakultet u Rijeci, doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "size": 12,
+   "spacing": 1.15,
+   "sources": [
+    {
+     "t": "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)",
+     "u": "https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf"
+    }
+   ]
+  },
+  {
    "id": "ffri-germanistika-diplomski",
    "unitId": "ffri",
    "label": "FFRI Germanistika, diplomski rad",
@@ -3641,6 +4118,25 @@
     {
      "t": "Pravilnik o diplomskom radu (FFRI, 2023)",
      "u": "https://ffri.uniri.hr/wp-content/uploads/Pravilnik_o_diplomskom_radu-2023.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ffri-germanistika-seminarski",
+   "unitId": "ffri",
+   "label": "FFRI, Odsjek za germanistiku, seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Leitfaden: Standards des wissenschaftlichen Arbeitens, 5. Version (Odsjek za germanistiku, FFRI)",
+     "u": "https://www.ffri.uniri.hr/files/dokumentiodsjeka/GER/Leitfaden-November_2018.pdf"
     }
    ]
   },
@@ -3712,6 +4208,26 @@
     {
      "t": "Pravilnik o diplomskom radu (FFRI, 2023)",
      "u": "https://ffri.uniri.hr/wp-content/uploads/Pravilnik_o_diplomskom_radu-2023.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ffri-pedagogija-seminarski",
+   "unitId": "ffri",
+   "label": "FFRI, Odsjek za pedagogiju, seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "citation": "apa7",
+   "font": "Calibri",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za izradu pisanih studentskih radova (Odsjek za pedagogiju, FFRI, 2017.)",
+     "u": "https://stara-arhiva.ffri.uniri.hr/files/dokumentiodsjeka/PED/PED-Upute_za_izradu_pisanih_studentskih_radova.pdf"
     }
    ]
   },
@@ -4006,6 +4522,64 @@
    ]
   },
   {
+   "id": "ffzg-arheologija-seminarski",
+   "unitId": "ffzg",
+   "label": "Filozofski fakultet (Odsjek za arheologiju, Katedra za antičku provincijalnu i ranokršćansku arheologiju), seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "pageMin": 20,
+   "pageMax": 40,
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sections": [
+    "sadržaj",
+    "uvod",
+    "zaključak",
+    "popis literature",
+    "sažetak i ključne riječi"
+   ],
+   "sources": [
+    {
+     "t": "Upute za izradu pisanih radova (Filozofski fakultet, Odsjek za arheologiju, Katedra za anticku provincijalnu i ranokrsansku arheologiju)",
+     "u": "https://arheo.ffzg.unizg.hr/provincijalna/wp-content/uploads/2014/04/Upute-za-izradu-pisanih-radova.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ffzg-doktorski",
+   "unitId": "ffzg",
+   "label": "Filozofski fakultet, doktorski rad / disertacija",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-09",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)",
+     "u": "https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/"
+    },
+    {
+     "t": "Pravilnik o doktorskim studijima na Sveucilistu u Zagrebu (24. 9. 2024.)",
+     "u": "https://www.unizg.hr/fileadmin/rektorat/Istrazivanja/Poslijediplomski/Ured_za_doktorske_studije_i_programe/Pravilnici_Odluke_Preporuke/Pravilnik_o_doktorskim_studijima_2024_za_web.pdf"
+    },
+    {
+     "t": "Doktorski studiji Sveucilista u Zagrebu: popis akreditiranih programa po sastavnicama",
+     "u": "https://www.unizg.hr/istrazivanje/doktorski-studiji/doktorski-studiji-suz/"
+    },
+    {
+     "t": "Upute za predaju doktorskoga rada (Filozofski fakultet, Poslijediplomska referada)",
+     "u": "https://web2020.ffzg.unizg.hr/pds/wp-content/uploads/sites/12/2022/09/Upute-za-predaju-doktorskog-rada-02.doc"
+    }
+   ]
+  },
+  {
    "id": "ffzg-etnologija-graduate",
    "unitId": "ffzg",
    "label": "Filozofski fakultet (Odsjek za etnologiju i kulturnu antropologiju), diplomski rad",
@@ -4027,6 +4601,26 @@
     {
      "t": "Upute za prijavu, izradu i obranu diplomskog rada (FFZG, Odsjek za etnologiju i kulturnu antropologiju)",
      "u": "https://etno.ffzg.unizg.hr/wp-content/uploads/2019/08/UPUTE-DIPLOMSKI-RAD-EKA.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ffzg-etnologija-seminarski",
+   "unitId": "ffzg",
+   "label": "Filozofski fakultet (Odsjek za etnologiju i kulturnu antropologiju), seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "citation": "chicago-author",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za pisanje seminarskog rada (Filozofski fakultet, Odsjek za etnologiju i kulturnu antropologiju)",
+     "u": "https://etno.ffzg.unizg.hr/wp-content/uploads/2013/10/UPUTE-SEMINARSKI-RAD-EKA.pdf"
     }
    ]
   },
@@ -4256,6 +4850,25 @@
    ]
   },
   {
+   "id": "ffzg-skandinavistika-seminarski",
+   "unitId": "ffzg",
+   "label": "Filozofski fakultet (Odsjek za skandinavistiku), seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "font": "Arial",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za pisanje seminarskih radova, općenita pravila za akademske radove (Odsjek za skandinavistiku, 2023)",
+     "u": "https://skandi.ffzg.unizg.hr/wp-content/uploads/2023/04/Upute-za-pisanje-radova-21-4-2023.pdf"
+    }
+   ]
+  },
+  {
    "id": "ffzg-sociologija-diplomski",
    "unitId": "ffzg",
    "label": "Filozofski fakultet (Odsjek za sociologiju), diplomski rad",
@@ -4300,6 +4913,13 @@
    "workTypes": [
     "final"
    ],
+   "font": "Arial",
+   "size": 12,
+   "spacing": 1.5,
+   "sections": [
+    "sažetak na hrvatskom",
+    "sažetak na engleskom"
+   ],
    "facts": [
     "Godišnje upute 2025./26. opisuju završni rad kao pregledni akademski rad i traže da se piše na švedskom jeziku.",
     "Opseg: očekivano 20.000 do 27.000 znakova bez popisa literature; dopušteni minimum 18.000 i maksimum 30.000 znakova. Nema odgovarajuće aktivne provjere broja znakova.",
@@ -4328,6 +4948,23 @@
     {
      "t": "Predlozak diplomskog rada (FGAG, 2026)",
      "u": "https://gradst.unist.hr/Portals/9/docs/Referada/Obavijesti/Predlozak%20diplomskog%20rada%20NOVO%20SP%202026.docx"
+    }
+   ]
+  },
+  {
+   "id": "fgag-doktorski",
+   "unitId": "fgag",
+   "label": "Fakultet gradevinarstva, arhitekture i geodezije u Splitu, doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Obrazac 1 Tehnicka obrada doktorskog rada (disertacije), Protokol o izradi i obrani doktorskog rada (FGAG Split)",
+     "u": "https://gradst.unist.hr/LinkClick.aspx?fileticket=QWnMWNdOx4E%3d&tabid=736&portalid=9&mid=6642"
     }
    ]
   },
@@ -4401,6 +5038,28 @@
     {
      "t": "Upute za oblikovanje doktorskog rada (Obrazac DR.SC.-08)",
      "u": "https://www.unizg.hr/nc/vijest/article/obrasci-za-doktorski-studij/"
+    }
+   ]
+  },
+  {
+   "id": "fhs-povijest-seminarski",
+   "unitId": "fhs",
+   "label": "Fakultet hrvatskih studija (Odjel za povijest), seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "citation": "chicago-notes",
+   "pageMin": 15,
+   "pageMax": 20,
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za izradu seminarskog rada iz podrucja stare i moderne povijesti (Hrvatski studiji, Odjel za povijest, 2013.)",
+     "u": "https://www.fhs.unizg.hr/_download/repository/Upute_za_pisanje_radova_iz_stare_i_srednjovjekovne_povijesti.doc"
     }
    ]
   },
@@ -4533,6 +5192,23 @@
    ]
   },
   {
+   "id": "fizri-doktorski",
+   "unitId": "fizri",
+   "label": "Fakultet za fiziku u Rijeci, doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "size": 12,
+   "spacing": 1.15,
+   "sources": [
+    {
+     "t": "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)",
+     "u": "https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf"
+    }
+   ]
+  },
+  {
    "id": "fizri-zavrsni",
    "unitId": "fizri",
    "label": "Rijeka - Fizika, završni rad",
@@ -4642,6 +5318,23 @@
     {
      "t": "Upute za izradu diplomskog rada (FMTU, 2025)",
      "u": "https://fthm.uniri.hr/wp-content/uploads/2025/11/5-Upute-za-diplomski-rad-2025-1.pdf"
+    }
+   ]
+  },
+  {
+   "id": "fmtu-doktorski",
+   "unitId": "fmtu",
+   "label": "Fakultet za menadzment u turizmu i ugostiteljstvu, Opatija, doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "size": 12,
+   "spacing": 1.15,
+   "sources": [
+    {
+     "t": "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)",
+     "u": "https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf"
     }
    ]
   },
@@ -4756,6 +5449,46 @@
    ]
   },
   {
+   "id": "foozos-doktorski",
+   "unitId": "foozos",
+   "label": "FOOZOS Osijek, doktorski rad (monografija)",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "citation": "apa7",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za pisanje doktorskog rada - monografija (FOOZOS Osijek)",
+     "u": "https://www.foozos.hr/wp-content/uploads/2026/04/Upute-za-pisanje-doktorskog-rada.pdf"
+    }
+   ]
+  },
+  {
+   "id": "foozos-vuoou-specijalisticki",
+   "unitId": "foozos",
+   "label": "FOOZOS · Vođenje i upravljanje odgojno-obrazovnim ustanovama · specijalistički rad",
+   "status": "partial",
+   "workTypes": [
+    "specialist"
+   ],
+   "verifiedAt": "2026-12-09",
+   "citation": "apa7",
+   "pageMax": 150,
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za pisanje specijalističkoga rada na sveučilišnom specijalističkom studiju Vođenje i upravljanje odgojno-obrazovnim ustanovama (Fakultet za odgojne i obrazovne znanosti Osijek, 2026.)",
+     "u": "https://www.foozos.hr/wp-content/uploads/2026/04/UPUTE-za-pisanje-specijalistickog-rada.pdf"
+    }
+   ]
+  },
+  {
    "id": "foozpu-diplomski",
    "unitId": "foozpu",
    "label": "FOOZ Pula, diplomski rad",
@@ -4772,6 +5505,33 @@
     {
      "t": "Upute za pisanje zavrsnih i diplomskih radova (FOOZ, Pula)",
      "u": "https://fooz.unipu.hr/_download/repository/Upute_za_pisanje_zavrsnih_i_diplomskih_radova_FOOZ.doc"
+    }
+   ]
+  },
+  {
+   "id": "foozpu-seminarski",
+   "unitId": "foozpu",
+   "label": "FOOZ Pula, seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "pageMin": 12,
+   "pageMax": 15,
+   "minReferences": 3,
+   "font": "Arial",
+   "size": 12,
+   "spacing": 1.5,
+   "sections": [
+    "Uvod",
+    "Zaključak",
+    "Popis literature"
+   ],
+   "sources": [
+    {
+     "t": "Upute za pisanje seminarskih, zavrsnih i diplomskih radova za studentice i studente Fakulteta za odgojne i obrazovne znanosti (Pula, rujan 2023.)",
+     "u": "https://fooz.unipu.hr/_download/repository/Upute%20za%20pisanje%20seminarskih%2C%20zavr%C5%A1nih%20i%20diplomskih%20radova.pdf"
     }
    ]
   },
@@ -4863,6 +5623,32 @@
     {
      "t": "Upute za prijavu, izradu i obranu zavrsnog i diplomskog rada (Fakultet prometnih znanosti, 2026, azurirano 5.3.2026)",
      "u": "https://www.fpz.unizg.hr/file/688510c810f19a8a9eead0c69e01a3c7.pdf"
+    }
+   ]
+  },
+  {
+   "id": "fpz-doktorski",
+   "unitId": "fpz",
+   "label": "Fakultet prometnih znanosti, doktorski rad / disertacija",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-09",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)",
+     "u": "https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/"
+    },
+    {
+     "t": "Pravilnik o doktorskim studijima na Sveucilistu u Zagrebu (24. 9. 2024.)",
+     "u": "https://www.unizg.hr/fileadmin/rektorat/Istrazivanja/Poslijediplomski/Ured_za_doktorske_studije_i_programe/Pravilnici_Odluke_Preporuke/Pravilnik_o_doktorskim_studijima_2024_za_web.pdf"
+    },
+    {
+     "t": "Doktorski studiji Sveucilista u Zagrebu: popis akreditiranih programa po sastavnicama",
+     "u": "https://www.unizg.hr/istrazivanje/doktorski-studiji/doktorski-studiji-suz/"
     }
    ]
   },
@@ -5789,9 +6575,22 @@
    ],
    "verifiedAt": "2026-07-02",
    "citation": "custom",
+   "pageMin": 50,
    "font": "Times New Roman",
    "size": 12,
    "spacing": 1.5,
+   "sections": [
+    "tekst zadatka",
+    "sadrzaj",
+    "popis slika",
+    "popis tablica",
+    "popis tehnicke dokumentacije",
+    "popis oznaka i mjernih jedinica",
+    "sazetak",
+    "izjava studenta o samostalnosti",
+    "zakljucak",
+    "literatura"
+   ],
    "facts": [
     "Font Times New Roman ili Arial veličine 12, prored 1,5 i poravnanje justified navedeni su kao specifikacija oblikovanja (advisory).",
     "Margine: lijeva 2,5 cm, ostale 2 cm (advisory).",
@@ -5848,6 +6647,44 @@
    ]
   },
   {
+   "id": "fsb-polimeri-seminarski",
+   "unitId": "fsb",
+   "label": "Fakultet strojarstva i brodogradnje (Katedra za preradu polimera), seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "minReferences": 5,
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2021.)",
+     "u": "https://www.fsb.unizg.hr/index.php?dir=atlantis%2Fweb%2Fsites%2Ffsbonline%2Fnewsboard%2F334%2F34260%2F&file=upute_za_pisanje_radova_2021.pdf"
+    }
+   ]
+  },
+  {
+   "id": "fsb-specijalisticki",
+   "unitId": "fsb",
+   "label": "FSB · završni rad poslijediplomskog specijalističkog studija",
+   "status": "partial",
+   "workTypes": [
+    "specialist"
+   ],
+   "verifiedAt": "2026-12-09",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Obveze studenata na specijalističkom studiju (Fakultet strojarstva i brodogradnje, mrežna stranica)",
+     "u": "https://www.fsb.unizg.hr/index.php?fsbonline=&obveze_studenata_specst="
+    }
+   ]
+  },
+  {
    "id": "fsb-zavrsni",
    "unitId": "fsb",
    "label": "Fakultet strojarstva i brodogradnje, završni rad",
@@ -5860,6 +6697,18 @@
    "font": "Times New Roman",
    "size": 12,
    "spacing": 1.5,
+   "sections": [
+    "tekst zadatka",
+    "sadrzaj",
+    "popis slika",
+    "popis tablica",
+    "popis tehnicke dokumentacije",
+    "popis oznaka i mjernih jedinica",
+    "sazetak",
+    "izjava studenta o samostalnosti",
+    "zakljucak",
+    "literatura"
+   ],
    "facts": [
     "Font Times New Roman ili Arial veličine 12, prored 1,5 i poravnanje justified navedeni su kao specifikacija oblikovanja (advisory).",
     "Margine: lijeva 2,5 cm, ostale 2 cm (advisory).",
@@ -5895,6 +6744,28 @@
     {
      "t": "Pravilnik o zavrsnom i diplomskom radu, prociscen tekst 2024 (FTRR Pozega)",
      "u": "https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ftrr-seminarski",
+   "unitId": "ftrr",
+   "label": "FTRR Pozega, seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "citation": "harvard",
+   "pageMin": 8,
+   "pageMax": 12,
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Pravilnik o seminarskom radu (Fakultet turizma i ruralnog razvoja u Pozegi, Sveuciliste J. J. Strossmayera u Osijeku, listopad 2022.)",
+     "u": "https://www.ftrr.hr/images/Dokumenti/2023/pravilnici/pravilnik-o-seminarskom-radu/pravilnik-o-seminarskom-radu--2-.pdf"
     }
    ]
   },
@@ -6043,6 +6914,14 @@
    "workTypes": [
     "graduate"
    ],
+   "pageMin": 30,
+   "font": "Arial",
+   "size": 12,
+   "spacing": 1.15,
+   "sections": [
+    "sazetak",
+    "kljucne rijeci"
+   ],
    "sources": [
     {
      "t": "O diplomskom studiju Inženjerstvo okoliša",
@@ -6062,6 +6941,8 @@
    "workTypes": [
     "doctoral"
    ],
+   "size": 12,
+   "spacing": 1.5,
    "sources": [
     {
      "t": "Doktorski studij Inženjerstvo okoliša",
@@ -6080,6 +6961,14 @@
    "status": "partial",
    "workTypes": [
     "final"
+   ],
+   "pageMin": 20,
+   "font": "Arial",
+   "size": 12,
+   "spacing": 1.15,
+   "sections": [
+    "sazetak",
+    "kljucne rijeci"
    ],
    "sources": [
     {
@@ -6145,6 +7034,25 @@
    ]
   },
   {
+   "id": "grad-specijalisticki",
+   "unitId": "grad",
+   "label": "GRAD · sveučilišni specijalistički rad",
+   "status": "partial",
+   "workTypes": [
+    "specialist"
+   ],
+   "verifiedAt": "2026-12-09",
+   "font": "Titillium",
+   "size": 12,
+   "spacing": 1.15,
+   "sources": [
+    {
+     "t": "Predložak za formalno oblikovanje specijalističkog rada (Građevinski fakultet Sveučilišta u Zagrebu)",
+     "u": "https://www.grad.unizg.hr/images/50016282/Predlozak%20za%20formalno%20oblikovanje%20specijalistickog%20rada.docx"
+    }
+   ]
+  },
+  {
    "id": "grad-zavrsni",
    "unitId": "grad",
    "label": "Građevinski fakultet, završni rad",
@@ -6196,6 +7104,23 @@
     {
      "t": "Upute za pisanje, prezentaciju i obranu zavrsnog i diplomskog rada (Gradjevinski fakultet u Rijeci, lipanj 2022.)",
      "u": "https://gradri.uniri.hr/wp-content/uploads/2022/06/GF-Zavrsni-i-Diplomski-rad-upute-2022.pdf"
+    }
+   ]
+  },
+  {
+   "id": "gradri-doktorski",
+   "unitId": "gradri",
+   "label": "Gradjevinski fakultet u Rijeci, doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "size": 12,
+   "spacing": 1.15,
+   "sources": [
+    {
+     "t": "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)",
+     "u": "https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf"
     }
    ]
   },
@@ -6367,6 +7292,25 @@
    ]
   },
   {
+   "id": "hks-medicinski-specijalisticki",
+   "unitId": "hks",
+   "label": "HKS Medicinski fakultet · sveučilišni specijalistički rad",
+   "status": "partial",
+   "workTypes": [
+    "specialist"
+   ],
+   "verifiedAt": "2026-12-09",
+   "font": "Book Antiqua",
+   "size": 11,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za tehničko oblikovanje i opremu specijalističkog rada (Hrvatsko katoličko sveučilište, Medicinski fakultet, Sveučilišni specijalistički studiji, Zagreb 2025.)",
+     "u": "https://www.unicath.hr/sites/default/files/2025-11/Upute%20za%20tehni%C4%8Dko%20oblikovanje%20specijalisti%C4%8Dkog%20rada.pdf"
+    }
+   ]
+  },
+  {
    "id": "inf-diplomski",
    "unitId": "inf",
    "label": "INF, diplomski rad",
@@ -6380,6 +7324,23 @@
     {
      "t": "Pravilnik o diplomskom radu (INF, 2024)",
      "u": "https://www.inf.uniri.hr/images/dokumenti/pravilnici/Pravilnik_o_diplomskom_radu_INF_2024.pdf"
+    }
+   ]
+  },
+  {
+   "id": "inf-doktorski",
+   "unitId": "inf",
+   "label": "Fakultet informatike i digitalnih tehnologija, Rijeka, doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "size": 12,
+   "spacing": 1.15,
+   "sources": [
+    {
+     "t": "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)",
+     "u": "https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf"
     }
    ]
   },
@@ -6594,6 +7555,24 @@
    ]
   },
   {
+   "id": "kbfst-doktorski",
+   "unitId": "kbfst",
+   "label": "Katolicki bogoslovni fakultet u Splitu, doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Izmjene i dopune Pravilnika o poslijediplomskom sveucilisnom studiju KBF-a (7.4.2022.), Pojedinosti o tehnickim postavkama licencijatskog/doktorskog rada",
+     "u": "https://www.kbf.unist.hr/images/dok/pravilnici/KBFST-2022-DOK-Izmjene_i_dopune_pravilnika_o_poslijediplomskom_sveucilisnom_studiju_KBF-a.pdf"
+    }
+   ]
+  },
+  {
    "id": "kemos-diplomski",
    "unitId": "kemos",
    "label": "Odjel za kemiju Osijek, diplomski rad",
@@ -6804,6 +7783,24 @@
    ]
   },
   {
+   "id": "kifst-doktorski",
+   "unitId": "kifst",
+   "label": "Kineziolosi fakultet u Splitu, doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za izradu doktorske disertacije (Kineziolosi fakultet Split)",
+     "u": "http://web.kifst.unist.hr/wp-content/uploads/2020/09/Upute.docx"
+    }
+   ]
+  },
+  {
    "id": "ktfst-diplomski",
    "unitId": "ktfst",
    "label": "KTF Split, diplomski rad",
@@ -6819,6 +7816,32 @@
     {
      "t": "Prilog 4 - Izgled obveznih stranica diplomskog rada (KTF Split)",
      "u": "https://www.ktf.unist.hr/images/stories/repozitorij/Dekanat/Prilog_4_Izgled_obveznih_stranica_diplomskog_rada.docx"
+    }
+   ]
+  },
+  {
+   "id": "ktfst-doktorski",
+   "unitId": "ktfst",
+   "label": "Kemijsko-tehnoloski fakultet u Splitu, doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sections": [
+    "uvod",
+    "opći dio",
+    "metodika",
+    "rezultati i rasprava",
+    "zaključak",
+    "literatura"
+   ],
+   "sources": [
+    {
+     "t": "Upute o formalnom oblikovanju doktorskog rada (KTF Split)",
+     "u": "https://www.ktf.unist.hr/images/stories/repozitorij/Formalno_oblikovanje_rada.docx"
     }
    ]
   },
@@ -6888,6 +7911,25 @@
    ]
   },
   {
+   "id": "libertas-seminarski",
+   "unitId": "libertas",
+   "label": "Libertas, seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Pravilnik o seminarskom radu (Libertas medunarodno sveuciliste, Upravno vijece, 9. svibnja 2016.)",
+     "u": "https://www.libertas.hr/wp-content/uploads/2025/01/Pravilnik-o-seminarskom-radu-1.pdf"
+    }
+   ]
+  },
+  {
    "id": "libertas-zavrsni",
    "unitId": "libertas",
    "label": "Libertas, završni rad",
@@ -6948,6 +7990,32 @@
     {
      "t": "Smjernice za pisanje i oblikovanje studentskih radova (Fakultet za logopediju Rijeka)",
      "u": "https://logri.uniri.hr/"
+    }
+   ]
+  },
+  {
+   "id": "logri-seminarski",
+   "unitId": "logri",
+   "label": "LOGRI, studentski seminarski radovi",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "citation": "apa7",
+   "font": "Arial",
+   "size": 12,
+   "spacing": 1.5,
+   "sections": [
+    "Uvod",
+    "Razrada teme",
+    "Zaključak",
+    "Literatura"
+   ],
+   "sources": [
+    {
+     "t": "Smjernice za pisanje i oblikovanje studentskih radova (Fakultet za logopediju Rijeka)",
+     "u": "https://logri.uniri.hr/wp-content/uploads/2021/10/Smjernice-za-izradu-studentskih-radova_Logopedija.pdf"
     }
    ]
   },
@@ -7145,6 +8213,9 @@
    "workTypes": [
     "doctoral"
    ],
+   "font": "Arial",
+   "size": 11,
+   "spacing": 1.5,
    "sources": [
     {}
    ]
@@ -7192,6 +8263,60 @@
    ]
   },
   {
+   "id": "medri-menadzment-zdravstvo-specijalisticki",
+   "unitId": "medri",
+   "label": "MEDRI · PSS Menadžment u zdravstvu · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "specialist"
+   ],
+   "verifiedAt": "2026-12-09",
+   "size": 10,
+   "spacing": 2,
+   "sources": [
+    {
+     "t": "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Menadžment u zdravstvu (Medicinski fakultet Sveučilišta u Rijeci, 2021.)",
+     "u": "https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Menadmet%20u%20zdravstvu_Naputak%20za%20izradu%20%20zavrsnog%20rada_2021.pdf"
+    }
+   ]
+  },
+  {
+   "id": "medri-promocija-zdravlja-specijalisticki",
+   "unitId": "medri",
+   "label": "MEDRI · PSS Promocija zdravlja i prevencija ovisnosti · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "specialist"
+   ],
+   "verifiedAt": "2026-12-09",
+   "size": 10,
+   "spacing": 2,
+   "sources": [
+    {
+     "t": "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Promocija zdravlja i prevencija ovisnosti (Medicinski fakultet Sveučilišta u Rijeci, 2021.)",
+     "u": "https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Naputak_za_izradu_zavrsnog_rada_Promocija_zdravlja_i_prevencija_ovisnosti_2021.pdf"
+    }
+   ]
+  },
+  {
+   "id": "medri-psihijatrija-specijalisticki",
+   "unitId": "medri",
+   "label": "MEDRI · PSS Psihijatrija · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "specialist"
+   ],
+   "verifiedAt": "2026-12-09",
+   "size": 10,
+   "spacing": 2,
+   "sources": [
+    {
+     "t": "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Psihijatrija (Medicinski fakultet Sveučilišta u Rijeci, 2021.)",
+     "u": "https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Psihijatrija_Naputak%20za%20izradu%20%20zavrsnog%20rada_2021.pdf"
+    }
+   ]
+  },
+  {
    "id": "medri-sanitarno-diplomski",
    "unitId": "medri",
    "label": "MEDRI, Sanitarno inženjerstvo, diplomski rad",
@@ -7199,6 +8324,11 @@
    "workTypes": [
     "graduate"
    ],
+   "pageMin": 40,
+   "pageMax": 90,
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
    "sources": [
     {},
     {}
@@ -7337,6 +8467,9 @@
    "workTypes": [
     "doctoral"
    ],
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
    "sources": [
     {
      "t": "Naputak za izradu doktorskog rada (MEFST, Doktorska škola)",
@@ -7574,6 +8707,9 @@
    "workTypes": [
     "graduate"
    ],
+   "citation": "chicago-notes",
+   "font": "Calibri",
+   "size": 12,
    "sources": [
     {
      "t": "Diplomski sveučilišni studij Protestantska teologija",
@@ -7589,12 +8725,28 @@
    "workTypes": [
     "final"
    ],
+   "citation": "chicago-notes",
+   "font": "Calibri",
+   "size": 12,
    "sources": [
     {
      "t": "Prijediplomski sveučilišni studij Protestantska teologija",
      "u": "https://mvi.unizg.hr/studiji/prijediplomski-sveucilisni-studij-protestantska-teologija/"
     }
    ]
+  },
+  {
+   "id": "mvi-seminarski",
+   "unitId": "mvi",
+   "label": "Teoloski fakultet Matija Vlacic Ilirik, seminarski rad (pismeni rad)",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "citation": "chicago-notes",
+   "font": "Calibri",
+   "size": 12
   },
   {
    "id": "oss-diplomski",
@@ -7619,6 +8771,26 @@
     {
      "t": "Upute za izradu završnog rada na društvenim studijima",
      "u": "https://www.oss.unist.hr/sites/default/files/dokumenti/o-odjelu/propisi-i-dokumenti/strucni_studiji/Upute_za_izradu_zavrsnog_rada_drustveni_studiji.pdf"
+    }
+   ]
+  },
+  {
+   "id": "oss-specijalisticki",
+   "unitId": "oss",
+   "label": "OSS · završni rad specijalističkog diplomskog stručnog studija",
+   "status": "partial",
+   "workTypes": [
+    "specialist"
+   ],
+   "verifiedAt": "2026-12-09",
+   "pageMin": 40,
+   "pageMax": 50,
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za izradu završnog rada (Sveučilišni odjel za stručne studije Sveučilišta u Splitu, odsjeci za elektrotehniku, strojarstvo i informacijske tehnologije, studeni 2018.)",
+     "u": "https://www.oss.unist.hr/sites/default/files/dokumenti/o-odjelu/propisi-i-dokumenti/strucni_studiji/ELEN%20-%20Upute%20za%20izradu%20zavrsnog%20rada.pdf"
     }
    ]
   },
@@ -7835,6 +9007,40 @@
    ]
   },
   {
+   "id": "pfri-doktorski",
+   "unitId": "pfri",
+   "label": "Pomorski fakultet u Rijeci, doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "size": 12,
+   "spacing": 1.15,
+   "sources": [
+    {
+     "t": "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)",
+     "u": "https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf"
+    }
+   ]
+  },
+  {
+   "id": "pfri-seminarski",
+   "unitId": "pfri",
+   "label": "PFRI, seminarski rad (nastavni materijal)",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "pageMax": 20,
+   "size": 12,
+   "sources": [
+    {
+     "t": "Izrada seminarskog rada (upute uz kolegij, Pomorski fakultet u Rijeci, primjer naslovnice 2013.)",
+     "u": "https://www.pfri.uniri.hr/web/dokumenti/uploads_nastava/20190321_100758_francic_4._Upute_za_pisanje_seminarskog_rada.pdf"
+    }
+   ]
+  },
+  {
    "id": "pfri-zavrsni",
    "unitId": "pfri",
    "label": "PFRI, završni rad",
@@ -7933,10 +9139,38 @@
    "workTypes": [
     "final"
    ],
+   "pageMin": 15,
+   "pageMax": 35,
    "size": 11,
    "spacing": 1.5,
    "sources": [
     {}
+   ]
+  },
+  {
+   "id": "pmf-doktorski",
+   "unitId": "pmf",
+   "label": "Prirodoslovno-matematički fakultet, doktorski rad / disertacija",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-09",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)",
+     "u": "https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/"
+    },
+    {
+     "t": "Pravilnik o doktorskim studijima na Sveucilistu u Zagrebu (24. 9. 2024.)",
+     "u": "https://www.unizg.hr/fileadmin/rektorat/Istrazivanja/Poslijediplomski/Ured_za_doktorske_studije_i_programe/Pravilnici_Odluke_Preporuke/Pravilnik_o_doktorskim_studijima_2024_za_web.pdf"
+    },
+    {
+     "t": "Doktorski studiji Sveucilista u Zagrebu: popis akreditiranih programa po sastavnicama",
+     "u": "https://www.unizg.hr/istrazivanje/doktorski-studiji/doktorski-studiji-suz/"
+    }
    ]
   },
   {
@@ -8068,6 +9302,25 @@
     {
      "t": "Pravilnik o zavrsnom i diplomskom radu i zavrsnom i diplomskom ispitu (PMF, Geoloski odsjek, 2021)",
      "u": "https://www.pmf.unizg.hr/_download/repository/Pravilnik_o_zavrsnom_i_diplomskom_radu_GO.pdf"
+    }
+   ]
+  },
+  {
+   "id": "pmf-geologija-seminarski",
+   "unitId": "pmf",
+   "label": "Prirodoslovno-matematicki fakultet (Geoloski odsjek), prijediplomski Seminar III (seminarski rad)",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute i predlozak za pisanje i opremu Seminara III (Geoloski odsjek PMF-a, azurirano 2024)",
+     "u": "https://www.pmf.unizg.hr/_download/repository/PMF-GO2023_Upute_i_predlozak-Seminar_3.pdf"
     }
    ]
   },
@@ -8863,6 +10116,45 @@
    ]
   },
   {
+   "id": "pravos-doktorski",
+   "unitId": "pravos",
+   "label": "Pravni fakultet Osijek, doktorska disertacija",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za oblikovanje doktorske disertacije, Poslijediplomski sveucilisni (doktorski) studij Pravo (Pravni fakultet Osijek)",
+     "u": "https://www.pravos.unios.hr/wp-content/plugins/ciceroscope/download.php?file=5235"
+    }
+   ]
+  },
+  {
+   "id": "pravos-radno-pravo-seminarski",
+   "unitId": "pravos",
+   "label": "Pravni fakultet Osijek, seminar iz radnog i socijalnog prava (kolegij)",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "pageMin": 13,
+   "pageMax": 20,
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Smjernice i silabus za seminar iz kolegija Radno i socijalno pravo te Osnove radnog i socijalnog prava, 2025./2026. (Pravni fakultet Osijek)",
+     "u": "https://www.pravos.unios.hr/wp-content/plugins/ciceroscope/download.php?file=24890"
+    }
+   ]
+  },
+  {
    "id": "pravos-zavrsni",
    "unitId": "pravos",
    "label": "Pravni fakultet Osijek, završni rad",
@@ -8899,6 +10191,23 @@
     {
      "t": "Upute za izradu studentskih pisanih radova (PRAVRI, rev. 2023)",
      "u": "https://pravri.uniri.hr/files/Dokumenti/Pravilnici/uputeradovi.pdf"
+    }
+   ]
+  },
+  {
+   "id": "pravri-doktorski",
+   "unitId": "pravri",
+   "label": "Pravni fakultet u Rijeci, doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "size": 12,
+   "spacing": 1.15,
+   "sources": [
+    {
+     "t": "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)",
+     "u": "https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf"
     }
    ]
   },
@@ -9096,6 +10405,36 @@
    ]
   },
   {
+   "id": "rgnf-doktorski",
+   "unitId": "rgnf",
+   "label": "Rudarsko-geološko-naftni fakultet, doktorski rad / disertacija",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-09",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)",
+     "u": "https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/"
+    },
+    {
+     "t": "Pravilnik o doktorskim studijima na Sveucilistu u Zagrebu (24. 9. 2024.)",
+     "u": "https://www.unizg.hr/fileadmin/rektorat/Istrazivanja/Poslijediplomski/Ured_za_doktorske_studije_i_programe/Pravilnici_Odluke_Preporuke/Pravilnik_o_doktorskim_studijima_2024_za_web.pdf"
+    },
+    {
+     "t": "Doktorski studiji Sveucilista u Zagrebu: popis akreditiranih programa po sastavnicama",
+     "u": "https://www.unizg.hr/istrazivanje/doktorski-studiji/doktorski-studiji-suz/"
+    },
+    {
+     "t": "Upute za izradu doktorskoga rada na RGN fakultetu (2025.)",
+     "u": "https://www.rgn.hr/images/poslijediplomski/upute/Upute_za_izradu_doktorskoga_rada.pdf"
+    }
+   ]
+  },
+  {
    "id": "rgnf-zavrsni",
    "unitId": "rgnf",
    "label": "Rudarsko-geolosko-naftni fakultet, završni rad",
@@ -9137,10 +10476,32 @@
    ],
    "verifiedAt": "2026-07-03",
    "citation": "custom",
+   "pageMin": 50,
+   "pageMax": 150,
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
    "sources": [
     {
      "t": "Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)",
      "u": "https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf"
+    }
+   ]
+  },
+  {
+   "id": "riteh-doktorski",
+   "unitId": "riteh",
+   "label": "Tehnicki fakultet u Rijeci, doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "size": 12,
+   "spacing": 1.15,
+   "sources": [
+    {
+     "t": "Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)",
+     "u": "https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf"
     }
    ]
   },
@@ -9154,10 +10515,53 @@
    ],
    "verifiedAt": "2026-07-03",
    "citation": "custom",
+   "pageMin": 40,
+   "pageMax": 120,
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
    "sources": [
     {
      "t": "Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)",
      "u": "https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf"
+    }
+   ]
+  },
+  {
+   "id": "rrif-seminarski",
+   "unitId": "rrif",
+   "label": "RRiF, seminarski rad (preddiplomski)",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za izradu seminarskih radova, preddiplomski strucni studij Racunovodstvo i financije (RRiF Visoka skola za financijski menadzment u Zagrebu, 2017.)",
+     "u": "https://rvs.hr/content/uploads/2014/11/SEMINARSKI-RADOVI4.pdf"
+    }
+   ]
+  },
+  {
+   "id": "rrif-specijalisticki-seminarski",
+   "unitId": "rrif",
+   "label": "RRiF, seminarski rad (specijalisticki diplomski)",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za izradu seminarskih radova, preddiplomski strucni studij Racunovodstvo i financije i specijalisticki diplomski strucni studij Korporativne financije (RRiF, 2017.)",
+     "u": "https://rvs.hr/content/uploads/2014/11/SEMINARSKI-RADOVI.pdf"
     }
    ]
   },
@@ -9424,6 +10828,7 @@
    ],
    "verifiedAt": "2026-07-02",
    "citation": "harvard",
+   "pageMin": 30,
    "font": "Arial",
    "size": 11,
    "spacing": 1.15,
@@ -9442,6 +10847,36 @@
    ]
   },
   {
+   "id": "sumfak-doktorski",
+   "unitId": "sumfak",
+   "label": "Fakultet šumarstva i drvne tehnologije, doktorski rad / disertacija",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-09",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)",
+     "u": "https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/"
+    },
+    {
+     "t": "Pravilnik o doktorskim studijima na Sveucilistu u Zagrebu (24. 9. 2024.)",
+     "u": "https://www.unizg.hr/fileadmin/rektorat/Istrazivanja/Poslijediplomski/Ured_za_doktorske_studije_i_programe/Pravilnici_Odluke_Preporuke/Pravilnik_o_doktorskim_studijima_2024_za_web.pdf"
+    },
+    {
+     "t": "Doktorski studiji Sveucilista u Zagrebu: popis akreditiranih programa po sastavnicama",
+     "u": "https://www.unizg.hr/istrazivanje/doktorski-studiji/doktorski-studiji-suz/"
+    },
+    {
+     "t": "Pravilnik o doktorskom studiju na Sveucilistu u Zagrebu Sumarskom fakultetu (studeni 2016.)",
+     "u": "https://www.sumfak.unizg.hr/site/assets/files/3555/pravilnik_o_doktorskom_studiju_na_suzg_sf_2016_19.pdf"
+    }
+   ]
+  },
+  {
    "id": "sumfak-zavrsni",
    "unitId": "sumfak",
    "label": "Fakultet šumarstva i drvne tehnologije, završni rad",
@@ -9451,6 +10886,7 @@
    ],
    "verifiedAt": "2026-07-02",
    "citation": "harvard",
+   "pageMin": 20,
    "font": "Arial",
    "size": 11,
    "spacing": 1.15,
@@ -9681,6 +11117,44 @@
    ]
   },
   {
+   "id": "uaos-kmm-seminarski",
+   "unitId": "uaos",
+   "label": "AUK Osijek, Odsjek za kulturu, medije i menadzment, seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "citation": "harvard",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za pisanje studentskih radova na Odsjeku za kulturu, medije i menadžment (AUK Osijek)",
+     "u": "http://www.uaos.unios.hr/wp-content/uploads/2019/10/Upute-za-pisanje-studentskih-radova.docx"
+    }
+   ]
+  },
+  {
+   "id": "uaos-odnosi-s-javnoscu-specijalisticki",
+   "unitId": "uaos",
+   "label": "UAOS · Odnosi s javnošću i komunikologija · završni specijalistički rad",
+   "status": "partial",
+   "workTypes": [
+    "specialist"
+   ],
+   "verifiedAt": "2026-12-09",
+   "pageMin": 30,
+   "pageMax": 60,
+   "sources": [
+    {
+     "t": "Završni specijalistički rad, izvadak iz elaborata studijskog programa Poslijediplomski specijalistički studij Odnosi s javnošću i komunikologija (Sveučilište J. J. Strossmayera u Osijeku, rujan 2022.)",
+     "u": "https://www.uaos.unios.hr/wp-content/uploads/2024/07/00-Izvadak-iz-studijskog-programa-1.doc"
+    }
+   ]
+  },
+  {
    "id": "uaos-zavrsni",
    "unitId": "uaos",
    "label": "Akademija za umjetnost i kulturu Osijek, završni rad",
@@ -9720,6 +11194,30 @@
     {
      "t": "Upute za izradu diplomskog rada (Učiteljski fakultet u Rijeci, 2024)",
      "u": "https://www.ufri.uniri.hr/files/nastava/Upute_za_izradu_rada/240417_Upute_za_izradu_dipl_rada.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ufri-katedra-druzstvenih-seminarski",
+   "unitId": "ufri",
+   "label": "UFRI, Katedra društvenih znanosti, seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sections": [
+    "Uvod",
+    "Razrada (diskusija)",
+    "Zaključak",
+    "Literatura"
+   ],
+   "sources": [
+    {
+     "t": "Upute za izradu seminarskog rada (Katedra društvenih znanosti, Učiteljski fakultet u Rijeci, ak. god. 2006/7.)",
+     "u": "https://www.ufri.uniri.hr/files/fakultet/statut_i_opci_akti/seminarski_radovi.pdf"
     }
    ]
   },
@@ -9944,6 +11442,25 @@
    ]
   },
   {
+   "id": "unidu-fepr-seminarski",
+   "unitId": "unidu",
+   "label": "Sveuciliste u Dubrovniku, FEPR, seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "sections": [
+    "Uvod"
+   ],
+   "sources": [
+    {
+     "t": "Predlozak za ocjenske radove (seminarski, zavrsni, diplomski), FEPR, 2024-10",
+     "u": "https://www.unidu.hr/wp-content/plugins/quarascope/download.php?file=25910"
+    }
+   ]
+  },
+  {
    "id": "unidu-komunikologija-diplomski",
    "unitId": "unidu",
    "label": "Dubrovnik - Komunikologija, diplomski rad",
@@ -10139,6 +11656,24 @@
     {
      "t": "Upute za oblikovanje završnog i diplomskog rada (Sveučilište Sjever, sijecanj 2026)",
      "u": "https://www.unin.hr/wp-content/uploads/Upute-za-oblikovanje-zavr%C5%A1nog-i-diplomskog-rada_22.1.1.docx"
+    }
+   ]
+  },
+  {
+   "id": "unin-doktorski",
+   "unitId": "unin",
+   "label": "Sveuciliste Sjever, doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute o izradi i opremanju doktorskih radova Sveucilista Sjever (Obrazac 12)",
+     "u": "https://www.unin.hr/wp-content/uploads/Obrazac-12-Upute-za-oblikovanje-doktorske-disertacije-3-1.docx"
     }
    ]
   },
@@ -10631,6 +12166,25 @@
     {
      "t": "Upute za izradu diplomskog rada, prevoditeljstvo (Odjel za francuske i frankofonske studije)",
      "u": "https://ffs.unizd.hr/Portals/16/francuski/UPUTE_ZA_IZRADU_DIPLOMSKOG_RADA_-__prevoditeljstvo_NOVI.pdf"
+    }
+   ]
+  },
+  {
+   "id": "unizd-francuski-seminarski",
+   "unitId": "unizd",
+   "label": "Zadar - Francuski jezik i knjizevnost, seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za izradu seminarskog rada (Odjel za francuske i frankofonske studije, Zadar)",
+     "u": "https://ffs.unizd.hr/Portals/16/Upute_za_izradu_seminarskog_rada-2023.pdf"
     }
    ]
   },
@@ -11317,6 +12871,9 @@
    "workTypes": [
     "specialist"
    ],
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 2,
    "sources": [
     {
      "t": "Natječaj za upis na sveučilišni specijalistički studij u ak. god. 2026./2027.",
@@ -11460,6 +13017,21 @@
    ]
   },
   {
+   "id": "vevu-fizioterapija-seminarski",
+   "unitId": "vevu",
+   "label": "Veleuciliste u Vukovaru, seminarski rad (Fizioterapija)",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "sources": [
+    {
+     "t": "Upute za izradu seminarskog rada, Odjel za studij fizioterapije (Veleuciliste Lavoslav Ruzicka u Vukovaru, 2012.)",
+     "u": "https://www.vevu.hr/upload/kol_50/48Upute%20za%20izradu%20seminarskog%20rada.doc"
+    }
+   ]
+  },
+  {
    "id": "vevu-zavrsni",
    "unitId": "vevu",
    "label": "Veleučilište Vukovar, završni rad",
@@ -11564,6 +13136,25 @@
    ]
   },
   {
+   "id": "vkjs-seminarski",
+   "unitId": "vkjs",
+   "label": "VKJS, seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Pravilnik o zavrsnim radovima, Prilog 6 (VPS, 2019.)",
+     "u": "https://policijska-akademija.gov.hr/UserDocsImages/04_vps/2019/pravilnici/Pravilnik%20o%20zavr%C5%A1nim%20radovima%20-%20pro%C4%8Di%C5%A1%C4%87eni%20tekst%20-%202019.%20.pdf"
+    }
+   ]
+  },
+  {
    "id": "vkjs-zavrsni",
    "unitId": "vkjs",
    "label": "VKJS, završni rad",
@@ -11608,6 +13199,27 @@
     {
      "t": "Pravilnik o završnom radu i diplomskom radu (Veleučilište „Nikola Tesla” u Gospiću, veljača 2025.)",
      "u": "https://velegs-nikolatesla.hr/pravilnici/Pravilnik%20o%20zavrsnom%20radu%202025.pdf"
+    }
+   ]
+  },
+  {
+   "id": "vnt-seminarski",
+   "unitId": "vnt",
+   "label": "Veleuciliste Nikola Tesla u Gospicu, seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "pageMin": 15,
+   "pageMax": 20,
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za izradu seminarskog rada (Veleuciliste Nikola Tesla u Gospicu, 2012.)",
+     "u": "https://www.velegs-nikolatesla.hr/pravilnici/Upute%20za%20izradu%20seminarskih%20i%20zavr%C5%A1nih%20radova.pdf"
     }
    ]
   },
@@ -11687,13 +13299,13 @@
    "workTypes": [
     "graduate"
    ],
-   "verifiedAt": "2026-07-02",
+   "verifiedAt": "2026-12-09",
    "pageMin": 50,
    "pageMax": 60,
    "sources": [
     {
-     "t": "Pravilnik o izradi i obrani zavrsnog i diplomskog rada (VSITE, 2014)",
-     "u": "https://www.vsite.hr/sites/default/files/Vsite-Pravilnik_za_zavrsni_rad140923-reg.pdf"
+     "t": "Pravilnik o izradi i obrani zavrsnog i diplomskog rada (VSITE, PR-09, 2023)",
+     "u": "https://www.vsite.hr/sites/default/files/2023-10/PR-09%20Pravilnik%20o%20izradi%20i%20obrani%20zavrsnog%20i%20diplomskog%20rada%2020231016.pdf"
     }
    ]
   },
@@ -11705,13 +13317,13 @@
    "workTypes": [
     "final"
    ],
-   "verifiedAt": "2026-07-02",
+   "verifiedAt": "2026-12-09",
    "pageMin": 30,
    "pageMax": 40,
    "sources": [
     {
-     "t": "Pravilnik o izradi i obrani zavrsnog i diplomskog rada (VSITE, 2014)",
-     "u": "https://www.vsite.hr/sites/default/files/Vsite-Pravilnik_za_zavrsni_rad140923-reg.pdf"
+     "t": "Pravilnik o izradi i obrani zavrsnog i diplomskog rada (VSITE, PR-09, 2023)",
+     "u": "https://www.vsite.hr/sites/default/files/2023-10/PR-09%20Pravilnik%20o%20izradi%20i%20obrani%20zavrsnog%20i%20diplomskog%20rada%2020231016.pdf"
     }
    ]
   },
@@ -11776,6 +13388,50 @@
    ]
   },
   {
+   "id": "vub-sestrinstvo-diplomski-seminarski",
+   "unitId": "vub",
+   "label": "Veleuciliste u Bjelovaru, seminarski rad (Sestrinstvo, diplomski)",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "citation": "vancouver",
+   "wordMin": 2000,
+   "wordMax": 3500,
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za izradu seminarskog rada, strucni diplomski studij Sestrinstvo (Veleuciliste u Bjelovaru, 2024.)",
+     "u": "https://vub.hr/wp-content/uploads/2024/12/Upute-za-pisanje-seminarskog-rada-diplomski-sestrinstvo.doc"
+    }
+   ]
+  },
+  {
+   "id": "vub-sestrinstvo-seminarski",
+   "unitId": "vub",
+   "label": "Veleuciliste u Bjelovaru, seminarski rad (Sestrinstvo, prijediplomski)",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "citation": "vancouver",
+   "wordMin": 2000,
+   "wordMax": 3500,
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za izradu seminarskog rada, strucni prijediplomski studij Sestrinstvo (Veleuciliste u Bjelovaru, 2022.)",
+     "u": "https://vub.hr/wp-content/uploads/2022/01/Upute-za-pisanje-seminarskog-rada.doc"
+    }
+   ]
+  },
+  {
    "id": "vub-zavrsni-sestrinstvo",
    "unitId": "vub",
    "label": "VUB Sestrinstvo, završni rad",
@@ -11821,6 +13477,26 @@
     {
      "t": "Upute za izradu zavrsnog rada (Mehatronika / Racunarstvo)",
      "u": "https://vub.hr/wp-content/uploads/2025/07/upute_za_pisanje_zavrsnog_rada-meh_rac_072025.docx"
+    }
+   ]
+  },
+  {
+   "id": "vuka-lovstvo-seminarski",
+   "unitId": "vuka",
+   "label": "Veleuciliste u Karlovcu, Odjel lovstva i zastite prirode, seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "pageMin": 5,
+   "pageMax": 10,
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za seminarski/zavrsni rad (Lovstvo i zastita prirode)",
+     "u": "https://www.vuka.hr/_download/repository/UPUTE_seminarski_zavrsni_rad%282%29.docx"
     }
    ]
   },
@@ -11886,6 +13562,25 @@
    ]
   },
   {
+   "id": "vuka-poslovni-specijalisticki",
+   "unitId": "vuka",
+   "label": "Veleučilište u Karlovcu - Poslovni odjel, specijalistički rad",
+   "status": "partial",
+   "workTypes": [
+    "specialist"
+   ],
+   "verifiedAt": "2026-12-09",
+   "pageMin": 60,
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za pisanje seminarskih i zavrsnih radova - Poslovni odjel (Veleuciliste u Karlovcu)",
+     "u": "https://www.vuka.hr/_download/repository/Upute_za_pisanje_seminarskih_i_zavrsnih_radova_PO.pdf"
+    }
+   ]
+  },
+  {
    "id": "vuka-poslovni-zavrsni",
    "unitId": "vuka",
    "label": "Veleučilište Karlovac - Poslovni odjel, završni rad",
@@ -11938,6 +13633,9 @@
    "font": "Arial",
    "size": 12,
    "spacing": 1.5,
+   "sections": [
+    "predgovor"
+   ],
    "sources": [
     {
      "t": "Upute za zavrsni/diplomski rad, Odjel sigurnosti i zastite (Veleuciliste u Karlovcu, 2026)",
@@ -11958,6 +13656,9 @@
    "font": "Arial",
    "size": 12,
    "spacing": 1.5,
+   "sections": [
+    "predgovor"
+   ],
    "sources": [
     {
      "t": "Upute za zavrsni/diplomski rad, Odjel sigurnosti i zastite (Veleuciliste u Karlovcu, 2026)",
@@ -11975,6 +13676,7 @@
    ],
    "verifiedAt": "2026-07-04",
    "citation": "custom",
+   "pageMin": 50,
    "font": "Arial",
    "size": 12,
    "spacing": 1.5,
@@ -11995,6 +13697,7 @@
    ],
    "verifiedAt": "2026-07-04",
    "citation": "custom",
+   "pageMin": 40,
    "font": "Arial",
    "size": 12,
    "spacing": 1.5,
@@ -12072,6 +13775,27 @@
     {
      "t": "Upute za pripremu i pisanje završnog i diplomskog rada (Veleučilište u Virovitici, 2025)",
      "u": "https://vuv.hr/wp-content/uploads/2025/04/UPUTE-ZA-PRIPREMU-I-PISANJE-ZAVR%C5%A0NOG-RADA-2025-final-korekcija.pdf"
+    }
+   ]
+  },
+  {
+   "id": "vuv-seminarski",
+   "unitId": "vuv",
+   "label": "Veleuciliste u Virovitici, seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-09",
+   "pageMin": 10,
+   "pageMax": 20,
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "sources": [
+    {
+     "t": "Upute za pripremu i pisanje seminarskog rada, strucni prijediplomski i strucni diplomski studij (Veleuciliste u Virovitici, 2025.)",
+     "u": "https://vuv.hr/wp-content/uploads/2025/03/UPUTE-ZA-PRIPREMU-I-PISANJE-SEMINARSKOG-RADA-2025-final-1.pdf"
     }
    ]
   },

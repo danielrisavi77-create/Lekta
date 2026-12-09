@@ -22,7 +22,7 @@
 // radove. Puno rjesenje (kontekst navodnika kroz cijelu datoteku) je izvan opsega Faze 2.
 
 import { resolveTarget } from './target-constraint.ts';
-import { readRunProperty } from './run-level.ts';
+import { balancedRanges, readRunProperty } from './run-level.ts';
 import { displayedLatinFont, footnoteRunPattern } from './footnote-run.ts';
 
 export interface PatchResult {
@@ -1157,16 +1157,36 @@ function removeDecodedPrefix(raw: string, count: number): string {
   return raw.slice(offset);
 }
 
+/**
+ * Tekst runa i tabulator runa (`<w:tab/>` bez atributa). Tab-stop u `w:pPr/w:tabs` uvijek nosi
+ * `w:val` i `w:pos`, pa ga ovaj izraz ne hvata.
+ */
+const HEADING_TEXT_TOKEN = /<w:t\b([^>]*)>([\s\S]*?)<\/w:t>|<w:tab\s*\/>/g;
+
+/**
+ * Skida rucni broj s pocetka naslova.
+ *
+ * `<w:tab/>` je dio vidljivog teksta: Wordov standardni rucno numerirani naslov je `1.<w:tab/>Uvod`.
+ * Do 2026-12-09 se citao samo `<w:t>`, pa je prefiks izgledao kao "1.Uvod" bez razmaka i nije se
+ * skidao, a Word numeracija je ipak dodana: naslov je nakon popravka glasio "1. 1.<tab>Uvod".
+ * Analiza za isti odlomak vidi "1.\tUvod" i trazi uklanjanje, pa tabulator iz prefiksa odlazi
+ * zajedno s brojem.
+ */
 function stripManualHeadingNumbering(paragraphXml: string): { xml: string; applied: boolean } {
-  const textNodes = [...paragraphXml.matchAll(/<w:t\b[^>]*>([\s\S]*?)<\/w:t>/g)];
-  if (!textNodes.length) return { xml: paragraphXml, applied: false };
-  const visible = textNodes.map((match) => decodeXmlText(match[1])).join('');
+  const tokens = [...paragraphXml.matchAll(HEADING_TEXT_TOKEN)];
+  if (!tokens.some((match) => match[2] !== undefined)) return { xml: paragraphXml, applied: false };
+  const visible = tokens.map((match) => (match[2] === undefined ? '\t' : decodeXmlText(match[2]))).join('');
   const prefix = visible.match(/^\s*((?:(?:\d+\.){1,8}\d*|[IVXLCDM]+)(?:[.)])?)\s+/i);
   if (!prefix) return { xml: paragraphXml, applied: false };
   let remaining = prefix[0].length;
   let applied = false;
-  const xml = paragraphXml.replace(/<w:t\b([^>]*)>([\s\S]*?)<\/w:t>/g, (node, attributes: string, raw: string) => {
+  const xml = paragraphXml.replace(HEADING_TEXT_TOKEN, (node, attributes: string | undefined, raw: string | undefined) => {
     if (remaining <= 0) return node;
+    if (raw === undefined) {
+      remaining -= 1;
+      applied = true;
+      return '';
+    }
     const decodedLength = Array.from(decodeXmlText(raw)).length;
     const remove = Math.min(remaining, decodedLength);
     remaining -= remove;
@@ -1187,7 +1207,9 @@ function patchHeadingParagraph(
   const pPr = withContainer(
     paragraphXml,
     'w:pPr',
-    CT_PPR_ORDER,
+    // Red djece ODLOMKA (CT_P), ne svojstava: w:pPr je prvo dijete. S CT_PPR_ORDER novi w:pPr
+    // zavrsavao je iza runova (audit 2026-12-09, manual-toc.docx).
+    ['w:pPr'],
     ['w:rPr'],
     (inner) => upsertChild(inner, 'w:pStyle', { 'w:val': pStyle }, CT_PPR_ORDER, ['w:rPr']),
   );
@@ -1347,29 +1369,45 @@ export function ensureHeadingNumbering(
 export function patchHeadingParagraphs(
   documentXml: string,
   targets: HeadingParagraphTarget[],
-): { xml: string; applied: boolean; changed: number } {
-  if (!targets.length) return { xml: documentXml, applied: false, changed: 0 };
+): { xml: string; applied: boolean; changed: number; inTextBox: number } {
+  if (!targets.length) return { xml: documentXml, applied: false, changed: 0, inTextBox: 0 };
   const ranges = paragraphRanges(documentXml);
+  /**
+   * Tekstualni okvir (`w:txbxContent`) nije naslov poglavlja i popravak naslova ga ne dira.
+   *
+   * Do 2026-12-09 je meta unutar okvira dobivala `HeadingN` (i ulazila u sadrzaj), a meta u
+   * odlomku koji SIDRI okvir mijenjala je i runove okvira: brisanje izravnog fonta i velicine te
+   * skidanje rucnog broja islo je regexom preko cijelog bloka, ukljucujuci ugnijezdeni okvir.
+   * Zato se meta u okviru preskace, a okviri unutar ciljanog odlomka se za vrijeme izmjene
+   * zamjenjuju zamjenskim oznakama i vracaju netaknuti.
+   */
+  const textBoxes = balancedRanges(documentXml, 'w:txbxContent');
+  const insideTextBox = (start: number) => textBoxes.some(([open, close]) => start > open && start < close);
   let xml = documentXml;
   let changed = 0;
+  let inTextBox = 0;
   // Apply from the end so earlier offsets remain valid.
   for (const target of [...targets].sort((a, b) => b.paragraphIndex - a.paragraphIndex)) {
     if (!Number.isInteger(target.paragraphIndex) || target.paragraphIndex < 1) continue;
     const range = ranges[target.paragraphIndex - 1];
     if (!range) continue;
-    const block = documentXml.slice(range.start, range.end);
+    if (insideTextBox(range.start)) { inTextBox += 1; continue; }
+    const original = documentXml.slice(range.start, range.end);
+    const nested = balancedRanges(original, 'w:txbxContent').map(([open, close]) => original.slice(open, close));
+    let block = original;
+    nested.forEach((box, index) => { block = block.replace(box, `<lekta-okvir-${index}/>`); });
     const result = patchHeadingParagraph(block, target);
     const numbered = addHeadingNumbering(result.xml, target);
     if (!result.applied && !numbered.applied) continue;
-    const nextXml = numbered.xml;
-    const delta = nextXml.length - block.length;
+    const nextXml = numbered.xml.replace(/<lekta-okvir-(\d+)\/>/g, (_m, index: string) => nested[Number(index)]);
+    const delta = nextXml.length - original.length;
     xml = xml.slice(0, range.start) + nextXml + xml.slice(range.end);
     if (delta !== 0) {
       // Ranges are based on the original XML and are processed backwards, so no offset update is needed.
     }
     changed += 1;
   }
-  return { xml, applied: changed > 0, changed };
+  return { xml, applied: changed > 0, changed, inTextBox };
 }
 
 /**
@@ -2150,6 +2188,21 @@ export function withAddedAttribute(openingTag: string, attribute: string): strin
   return /\/>$/.test(openingTag)
     ? openingTag.replace(/\s*\/>$/, ` ${attribute}/>`)
     : openingTag.replace(/>$/, ` ${attribute}>`);
+}
+
+/**
+ * `word/settings.xml` s `<w:updateFields w:val="true"/>`: Word pri otvaranju osvjezi polja oznacena
+ * s `w:dirty`. Vraca ISTI niz kad je postavka vec ukljucena, `null` kad korijen `w:settings` nije
+ * prepoznat. Dijele ga `field-integrity-fixer` i `toc-field-fixer`.
+ */
+export function withUpdateFieldsOnOpen(settings: string): string | null {
+  if (/<w:updateFields\b/i.test(settings)) {
+    return /<w:updateFields\b[^>]*w:val=["']true["']/i.test(settings) ? settings : settings.replace(/<w:updateFields\b[^>]*>/i, '<w:updateFields w:val="true"/>');
+  }
+  const close = settings.lastIndexOf('</w:settings>');
+  if (close >= 0) return `${settings.slice(0, close)}<w:updateFields w:val="true"/>${settings.slice(close)}`;
+  if (!/<w:settings\b[^>]*\/>/i.test(settings)) return null;
+  return settings.replace(/<w:settings\b([^>]*)\/>/i, '<w:settings$1><w:updateFields w:val="true"/></w:settings>');
 }
 
 /** Označi postojeće TOC polje za osvježavanje nakon promjene Heading stilova. */

@@ -1,0 +1,74 @@
+{
+  "faculty": "pravos",
+  "institution": "unios",
+  "catalogPrograms": [
+    "Seminar iz kolegija Radno i socijalno pravo te Osnove radnog i socijalnog prava (Katedra radnopravnih i socijalnih znanosti i socijalnog rada)"
+  ],
+  "sources": [
+    {
+      "id": "pravos-radno-pravo-seminar-2025",
+      "kind": "guidelines",
+      "title": "Smjernice i silabus za seminar iz kolegija Radno i socijalno pravo te Osnove radnog i socijalnog prava, 2025./2026. (Pravni fakultet Osijek)",
+      "url": "https://www.pravos.unios.hr/wp-content/plugins/ciceroscope/download.php?file=24890",
+      "publisher": "Pravni fakultet Osijek, Katedra radnopravnih i socijalnih znanosti i socijalnog rada",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/pravos/pravos-radno-pravo-seminar-smjernice-2025.pdf",
+      "snapshotHash": "6216cd491e9565281162372f95e3cc07efaa00ff801da819dd17f6c142186cac",
+      "validityClass": "volatile",
+      "lastChecked": "2026-12-09",
+      "note": "Tekstualni PDF. AUTORITET: mentor-or-course (smjernice jednog kolegija, ak. god. 2025./2026.); snimljeno jer fakultet nema opće upute za seminarski rad. Tehničke upute: 3.5 (str. 12), opseg: 3.2 (str. 10)."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "pravos-radno-pravo-seminarski",
+      "unitId": "pravos",
+      "programs": [
+        "Seminar iz kolegija Radno i socijalno pravo te Osnove radnog i socijalnog prava (Katedra radnopravnih i socijalnih znanosti i socijalnog rada)"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "Pravni fakultet Osijek, seminar iz radnog i socijalnog prava (kolegij)",
+      "verifiedAt": "2026-12-09",
+      "documentDate": null,
+      "rules": {
+        "font": [
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "paperSizes": [
+          "A4"
+        ],
+        "margins": {
+          "top": 2.5,
+          "right": 2,
+          "bottom": 2.5,
+          "left": 2.5
+        },
+        "pageMin": 13,
+        "pageMax": 20
+      },
+      "facts": [],
+      "note": "Nacrt (draft, ne boduje se). NAJNIZI AUTORITET (mentor-or-course): smjernice i silabus seminara jednog kolegija (ak. god. 2025./2026.), nema fakultetskih ni odsjecnih uputa za seminarski rad. Ne vrijedi za druge kolegije ni katedre. Sazetak \"do 1800 znakova\"; citiranje fusnotama (stil nije imenovan).",
+      "sources": [
+        {
+          "title": "Smjernice i silabus za seminar iz kolegija Radno i socijalno pravo te Osnove radnog i socijalnog prava, 2025./2026. (Pravni fakultet Osijek)",
+          "url": "https://www.pravos.unios.hr/wp-content/plugins/ciceroscope/download.php?file=24890"
+        }
+      ],
+      "sourceHierarchy": [
+        "Smjernice i silabus za seminar iz kolegija Radno i socijalno pravo te Osnove radnog i socijalnog prava, 2025./2026. (Pravni fakultet Osijek)"
+      ],
+      "ruleAuthority": "official-recommended-mentor-priority",
+      "normativeScope": [],
+      "advisoryScope": [
+        "Sve je kolegijska uputa (mentor-or-course)"
+      ]
+    }
+  ]
+}

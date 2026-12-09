@@ -12,7 +12,7 @@ export default defineConfig({
     // Isti AUD-46 razlog kao glavni config: 0 kolektiranih testova = crveno, ne tiho zeleno.
     passWithNoTests: false,
     // xmldom kao globalni DOMParser: happy-dom ne radi XML namespace (ista putanja kao worker).
-    setupFiles: ['./tests/setup/xml-dom.ts'],
+    setupFiles: ['./tests/setup/xml-dom.ts', './tests/setup/web-storage.ts'],
     // repair-closed-loop.test.ts (5 osnovnih fixera x 367 profila) + repair-closed-loop-*.test.ts
     // (prosirenje na preostalih 26 fixera, batch po batch - vidi docs/FACULTY_MATRIX.md susjedni rad).
     include: ['tests/repair-closed-loop.test.ts', 'tests/repair-closed-loop-*.test.ts'],

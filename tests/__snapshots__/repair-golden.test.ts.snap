@@ -2798,7 +2798,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
           "before": "2 operacija nad sekcijama nije primijenjeno",
         },
         {
-          "after": "bibliografija usklađena prema potvrđenom planu",
+          "after": "bibliografija usklađena prema potvrđenom planu; oznaka a/b nije dodana uz 4 zapisa (citat u tekstu, jedan zapis iste godine ili složen zapis)",
           "before": "5 bibliografskih zapisa",
         },
         {
@@ -2990,7 +2990,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "applied": true,
       "changelog": [
         {
-          "after": "bibliografija usklađena prema potvrđenom planu",
+          "after": "bibliografija usklađena prema potvrđenom planu; oznaka a/b nije dodana uz 4 zapisa (citat u tekstu, jedan zapis iste godine ili složen zapis)",
           "before": "5 bibliografskih zapisa",
         },
       ],
@@ -15173,12 +15173,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
   },
   "synthetic-hrvatski-naslov1-heading.docx": {
     "__kombinirano": {
-      "applied": 4,
+      "applied": 3,
       "changelog": [
-        {
-          "after": "Primijenjene potvrđene hrvatske tehničko-tipografske izmjene",
-          "before": "1 tipografskih zahvata",
-        },
         {
           "after": "Razmak prije/poslije: 0 pt / 0 pt",
           "before": "Razmak prije/poslije: nije bilo postavljeno / nije bilo postavljeno",
@@ -15275,77 +15271,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "params": "nema-stavke-za-ovaj-dokument",
     },
     "croatian-typography-fixer": {
-      "applied": true,
-      "changelog": [
-        {
-          "after": "Primijenjene potvrđene hrvatske tehničko-tipografske izmjene",
-          "before": "1 tipografskih zahvata",
-        },
-      ],
-      "markers": {
-        "directFormatting": {
-          "directLeftJc": 0,
-          "directLine": 0,
-          "runFonts": 0,
-          "runSz": 0,
-        },
-        "docDefaults": {
-          "ascii": "Times New Roman",
-          "hAnsi": "Times New Roman",
-          "sz": "24",
-        },
-        "footer": {
-          "footerRefs": 0,
-          "parts": [],
-        },
-        "normal": {
-          "jc": "both",
-          "line": "360",
-          "lineRule": "auto",
-        },
-        "sectPr": [
-          {
-            "pgMar": {
-              "bottom": "1417",
-              "left": "1417",
-              "right": "1417",
-              "top": "1417",
-            },
-            "pgNumType": null,
-            "pgSz": {
-              "h": "16838",
-              "w": "11906",
-            },
-            "titlePg": false,
-          },
-        ],
-      },
-      "noOpBitIdentican": false,
-      "params": {
-        "categories": [
-          {
-            "category": "missing-space-after-punctuation",
-            "consent": true,
-          },
-        ],
-        "operations": [
-          {
-            "anchorFingerprint": "typo-2abc18c8",
-            "before": ",",
-            "category": "missing-space-after-punctuation",
-            "confirmed": true,
-            "end": 85,
-            "id": "typo-5eb3873a",
-            "nodeKind": "text",
-            "paragraphIndex": 2,
-            "replacementText": ", ",
-            "start": 84,
-            "textNodeIndex": 0,
-          },
-        ],
-        "version": 1,
-      },
-      "skipped": [],
+      "params": "nema-stavke-za-ovaj-dokument",
     },
     "element-caption-fixer": {
       "params": "nema-stavke-za-ovaj-dokument",
@@ -20104,7 +20030,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "changelog": [
         {
           "after": "Primijenjene potvrđene hrvatske tehničko-tipografske izmjene",
-          "before": "3 tipografskih zahvata",
+          "before": "2 tipografskih zahvata",
         },
         {
           "after": "Margine: gornja 2,50 cm, desna 2,50 cm, donja 2,50 cm, lijeva 2,50 cm",
@@ -20438,6 +20364,92 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       ],
     },
     "croatian-typography-fixer": {
+      "applied": true,
+      "changelog": [
+        {
+          "after": "Primijenjene potvrđene hrvatske tehničko-tipografske izmjene",
+          "before": "2 tipografskih zahvata",
+        },
+      ],
+      "markers": {
+        "directFormatting": {
+          "directLeftJc": 0,
+          "directLine": 0,
+          "runFonts": 0,
+          "runSz": 0,
+        },
+        "docDefaults": {
+          "ascii": null,
+          "hAnsi": null,
+          "sz": "22",
+        },
+        "footer": {
+          "footerRefs": 0,
+          "parts": [],
+        },
+        "normal": {
+          "jc": null,
+          "line": null,
+          "lineRule": null,
+        },
+        "sectPr": [
+          {
+            "pgMar": {
+              "bottom": "1440",
+              "left": "1440",
+              "right": "1440",
+              "top": "1440",
+            },
+            "pgNumType": null,
+            "pgSz": {
+              "h": "15840",
+              "w": "12240",
+            },
+            "titlePg": false,
+          },
+        ],
+      },
+      "noOpBitIdentican": false,
+      "params": {
+        "categories": [
+          {
+            "category": "multiple-spaces",
+            "consent": true,
+          },
+        ],
+        "operations": [
+          {
+            "anchorFingerprint": "typo-88ce4838",
+            "before": "  ",
+            "category": "multiple-spaces",
+            "confirmed": true,
+            "end": 10,
+            "id": "typo-d18c7bb8",
+            "nodeKind": "text",
+            "paragraphIndex": 2,
+            "replacementText": " ",
+            "start": 8,
+            "textNodeIndex": 0,
+          },
+          {
+            "anchorFingerprint": "typo-88ce4838",
+            "before": "  ",
+            "category": "multiple-spaces",
+            "confirmed": true,
+            "end": 25,
+            "id": "typo-f53166cf",
+            "nodeKind": "text",
+            "paragraphIndex": 2,
+            "replacementText": " ",
+            "start": 23,
+            "textNodeIndex": 0,
+          },
+        ],
+        "version": 1,
+      },
+      "skipped": [],
+    },
+    "croatian-typography-fixer(potvrdjeno)": {
       "applied": true,
       "changelog": [
         {

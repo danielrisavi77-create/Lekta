@@ -1,7 +1,7 @@
 // Jednokratni, javno dohvatljiv runner endpoint. Supabase JWT se namjerno ne
 // koristi: autentikacija je 256-bitni claim token koji baza atomski trosi i
 // odmah veze uz P-256 kljuc uredjaja. Token i dokumentarni tekst se ne logiraju.
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.110.2';
+import { createClient } from 'npm:@supabase/supabase-js@2.110.2';
 
 import { handleLocalRepairClaimHttp } from '../../../src/repair/local-runner/claim-http.ts';
 import { claimLocalRepairJob } from '../../../src/repair/local-runner/claim-service.ts';
