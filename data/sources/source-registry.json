@@ -3988,5 +3988,44 @@
     "validityClass": "volatile",
     "lastChecked": "2026-10-05",
     "note": "Snimka identitetskog dokaza Upisnika (workflow lekta-upisnik-identitet). Point-in-time; citat provjerava gard citata u snimci."
+  },
+  {
+    "id": "unidu-fepr-predlozak-ocjenski-2024",
+    "kind": "template",
+    "title": "Predlozak za ocjenske radove (seminarski, zavrsni, diplomski), Fakultet elektrotehnike i primijenjenog racunarstva, 2024-10",
+    "url": "https://www.unidu.hr/wp-content/plugins/quarascope/download.php?file=25910",
+    "publisher": "Sveuciliste u Dubrovniku, Fakultet elektrotehnike i primijenjenog racunarstva",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/unidu/unidu-fepr-predlozak-ocjenski-2024.pdf",
+    "snapshotHash": "b92cf07e281f7aea71cfdcb93b5b9b44d755fd61143ea5f64a8d489cf5b3f203",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "24 str., tekstni sloj. Sluzbeni predlozak s uputama na oglasnim plocama studija EKTP (preddiplomski i diplomski), datoteka Predlozak_za_ocjenske_radove_fepr-novo-2024-10.pdf. Imenuje seminarski, zavrsni i diplomski rad pa pokriva zavrsni. NE propisuje font, velicinu slova, prored ni margine rijecima (vrijednosti postoje samo kao tipografija predloska, nisu citljiva tvrdnja); u tekstu su samo preporuke za tablice (font 10, prored 1) i kod. Citira se IEEE sustav referenciranja, koji motor citation-style jos ne podrzava. Sazetak 100 do 300 rijeci i zakljucak najvise jedna stranica (preporuceni opseg) nemaju odgovarajucu provjeru."
+  },
+  {
+    "id": "mvi-upute-pismeni-radovi-2025",
+    "kind": "guidelines",
+    "title": "Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)",
+    "url": "https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx",
+    "publisher": "Sveucilisni centar za protestantsku teologiju Matija Vlacic Ilirik, Sveuciliste u Zagrebu",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/mvi/mvi-upute-pismeni-radovi-2025.docx",
+    "snapshotHash": "9a00bf590aa0e183368391942bf51d6433f9cf57a0a58387ad1d72af17b1a61e",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "docx, 28 str. Objavljeno na stranici Za studente, Dokumenti (https://mvi.unizg.hr/za-studente/dokumenti/). Uvodni odlomak: nedovrsena verzija, ali 'njezine odredbe su obvezujuce za sve pismene radove' koje studenti Centra predaju u sklopu akademskih obveza. OPSEG: dokument NE imenuje zavrsni ni diplomski rad (govori o 'pismenim radovima'); vrijedi za oba profila samo ako vlasnik presudi da pismeni rad obuhvaca zavrsni i diplomski. Margine: 'minimalno 2.5 cm, a maksimalno 3.5 cm' (gornja granica se ne moze izraziti u vrijednosti). Prored 1.5 do 2 (raspon) nije drafan. Font i velicina su PREPORUKA; fusnote 10 tocaka je propisano. Stil citiranja: 'oslanja se na Cikaski stil' (modalitet blag). Naslovna stranica po primjeru na zadnjoj stranici (nije prozno pravilo)."
+  },
+  {
+    "id": "agromed-pravilnik-zavrsni-rad-2026",
+    "kind": "regulation",
+    "title": "Pravilnik o prijavi, izradi i obrani zavrsnog rada (prijediplomski sveucilisni studij Mediteranska poljoprivreda), Agromediteranski fakultet",
+    "url": "https://marjan.unist.hr/mp/datoteke/Mediteranska/Pravilnik%20o%20prijavi,%20izradi%20i%20obrani%20zavr%C5%A1nog%20rada.docx",
+    "publisher": "Agromediteranski fakultet Sveucilista u Splitu, Strucno vijece (10. sjednica, 4. svibnja 2026.)",
+    "fetchedAt": "2026-12-09",
+    "snapshotPath": "data/sources/agromed/agromed-pravilnik-zavrsni-rad-2026.docx",
+    "snapshotHash": "a05718238105066dfddcbb486e559d0f3c25d3fc14dc06a1255321a66af4d547",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-09",
+    "note": "docx, 14 clanaka, tekstni sloj. Cisto PROCEDURALNI akt (prijava teme, rokovi, povjerenstvo, obrana, predaja pdf-a i uvezanog primjerka). NE sadrzi nijedno pravilo oblikovanja (font, prored, margine, opseg, obvezni dijelovi): nijedna strojno provjerljiva tvrdnja pa nema nacrta pravila. Objavljen na https://mp.unist.hr/zavrsni-rad/120. Dokaz za prijedlog no-technical-rules za agromed-zavrsni, koji potpisuje vlasnik."
   }
 ]
