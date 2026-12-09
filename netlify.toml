@@ -62,3 +62,22 @@
   # To je namjera gatea, ne nuspojava: zastario dokaz je opasniji od nikakvog jer izgleda kao
   # potvrda za kod koji nitko nije provjerio.
   LEKTA_REQUIRE_RELEASE_PROOF = "1"
+
+# DEPLOY PREVIEW I BRANCH DEPLOY NISU OBJAVA (popravak 2026-12-09).
+#
+# `[build.environment]` vrijedi za SVE Netlify kontekste, pa je i "Deploy Preview" na svakom PR-u
+# trazio tvrd dokaz izdanja. Dokaz (`docs/generated/RELEASE_PROOF.json`) se pece rucno uz pravi Word i
+# vezan je uz otisak stabla, pa vec prvi PR nakon njega (svaki koji dira bilo sto osim samog dokaza)
+# pada na "izvor promijenjen nakon ovjere", a nakon 14 dana i na starost. Zadnji zeleni preview bio je
+# PR #360, upravo commit koji je dokaz ispekao; svi ostali (#354 do #415) pali su, i na PR-ovima koji
+# mijenjaju samo test ili package-lock.
+#
+# Preview ne objavljuje nista na lekta.hr, pa tvrdi gate dokaza ondje nema sto stititi; i dalje se
+# izvode SVE ostale provjere dist/ (identitet builda, CSP, pravni tekst, _headers, _redirects) i
+# dokaz se ispisuje kao upozorenje. Produkcijski kontekst NIJE dirnut i ostaje tvrd (vidi gore).
+# tests/deploy-runtime-parity.test.ts i tests/release-gate-wiring.test.ts cuvaju ovo razdvajanje.
+[context.deploy-preview.environment]
+  LEKTA_REQUIRE_RELEASE_PROOF = "0"
+
+[context.branch-deploy.environment]
+  LEKTA_REQUIRE_RELEASE_PROOF = "0"
