@@ -267,6 +267,58 @@
     "note": "2 str. Izvor za OPSEG prijediplomskog zavrsnog rada: 'Zavrsni rad ukljucuje 5 ECTS bodova, sto se odnosi na 20 do 25 kartica teksta odnosno 5000 do 6000 rijeci.' Novinarstvo zavrsni moze biti i AV (~150 sati). Ne navodi format (font/margine) - format prijediplomskog ide iz opce klauzule Uputa."
   },
   {
+    "id": "fpzg-pravilnik-diplomski-politologija-2022",
+    "kind": "pravilnik",
+    "title": "Pravilnik o diplomskom radu na sveucilisnom diplomskom studiju Politologija Fakulteta politickih znanosti (2022.)",
+    "url": "https://www.fpzg.unizg.hr/_download/repository/Pravilnk_o_diplomskom_radu_na_diplomskom_studiju_Politologija.pdf",
+    "publisher": "Fakultet politickih znanosti Sveucilista u Zagrebu",
+    "fetchedAt": "2026-11-29",
+    "snapshotPath": "data/sources/fpzg/fpzg-pravilnik-diplomski-politologija-2022.pdf",
+    "snapshotHash": "2d7ec0c7f0b735a0f49a81db630d5f159222871813afc17f33788b37d9c4d591",
+    "validityClass": "stable",
+    "lastChecked": "2026-11-29",
+    "note": "Skenirani PDF, 5 str., bez tekstnog sloja i bez ocrTranscript potvrde; citati se ne mogu strojno provjeriti, pa pravila iz njega ostaju nacrti. Fakultetsko vijece 27. sijecnja 2022., KLASA 011-01/22-02/01, URBROJ 251-73/02-22-1. Na stranici Dokumenti i propisi naveden kao Pravilnik 2022. Obuhvat: samo diplomski studij Politologija; ne imenuje modul Nacionalna sigurnost ni Novinarstvo. Cl. 3(2) rok teme 1. travnja; cl. 8 predaja u cetiri primjerka; cl. 9(2) opseg 10000 do 15000 rijeci; cl. 10 obrana i ocjena."
+  },
+  {
+    "id": "fpzg-odluka-zavrsni-rokovi-2026-27",
+    "kind": "guidelines",
+    "title": "Odluka o rokovima obrana zavrsnih radova na sveucilisnim prijediplomskim studijima Politologija i Novinarstvo u ak. godini 2026/2027. (FPZG)",
+    "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20zavr%C5%A1nih%20radova%202026-27.pdf",
+    "publisher": "Fakultet politickih znanosti Sveucilista u Zagrebu",
+    "fetchedAt": "2026-11-29",
+    "snapshotPath": "data/sources/fpzg/fpzg-odluka-zavrsni-rokovi-2026-27.pdf",
+    "snapshotHash": "f911013e8d17cefe9070bd4a2194c3706e9e418c930a153b5a66d3a0e55b1062",
+    "validityClass": "volatile",
+    "lastChecked": "2026-11-29",
+    "note": "Skenirani PDF, 2 str., bez tekstnog sloja i bez ocrTranscript potvrde. Fakultetsko vijece 22. listopada 2026., KLASA 007-04/26-02/02, URBROJ 251-73/02-26-3. Rokovi i postupak vrijede samo za ak. godinu 2026./2027., zato nisu bodovani. Sadrzaj: 5 ECTS, 5000 do 6000 rijeci (t. II), obrana prijavljena najmanje tri radna dana ranije u aplikaciji, ne u ISVU (t. I i III), ocjena 3/4 pisani dio i 1/4 obrana samo pred mentorom (t. III), tema i prijava mentora do 23. sijecnja 2027. (t. IV)."
+  },
+  {
+    "id": "fpzg-odluka-diplomski-rokovi-2026-27",
+    "kind": "guidelines",
+    "title": "Odluka o rokovima obrana diplomskih radova pred povjerenstvom na sveucilisnim diplomskim studijima Politologija, Politologija - modul Nacionalna sigurnost i Novinarstvo u akademskoj godini 2026/2027. (FPZG)",
+    "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20diplomskih%20radova%202026-27.pdf",
+    "publisher": "Fakultet politickih znanosti Sveucilista u Zagrebu",
+    "fetchedAt": "2026-11-29",
+    "snapshotPath": "data/sources/fpzg/fpzg-odluka-diplomski-rokovi-2026-27.pdf",
+    "snapshotHash": "f8e06e80e5bbdf5d07b4f67950f95fe26e05b0d5389837911efb0542a3488fdd",
+    "validityClass": "volatile",
+    "lastChecked": "2026-11-29",
+    "note": "Skenirani PDF, 3 str., bez tekstnog sloja i bez ocrTranscript potvrde. Fakultetsko vijece 22. listopada 2026., KLASA 007-04/26-02/02, URBROJ 251-73/02-26-4. Rokovi vrijede samo za ak. godinu 2026./2027., zato nisu bodovani. Sadrzaj: rok teme i obrasca D1 do 24. ozujka 2027. (t. V), rokovi obrana i obrazac D2 s uvezanim radom (t. I do IV)."
+  },
+  {
+    "id": "fpzg-smjernice-genui-2026",
+    "kind": "guidelines",
+    "title": "Smjernice za uporabu generativne umjetne inteligencije u nastavi i izradi studentskih radova (FPZG, 21. 5. 2026.)",
+    "url": "https://www.fpzg.unizg.hr/_download/repository/Smjernice%20za%20uporabu%20generativne%20umjetne%20inteligencije%20u%20nastavi%20i%20izradi%20studentskih%20radova_21.5.2026.pdf",
+    "publisher": "Fakultet politickih znanosti Sveucilista u Zagrebu",
+    "fetchedAt": "2026-11-29",
+    "snapshotPath": "data/sources/fpzg/fpzg-smjernice-genui-2026.pdf",
+    "snapshotHash": "9664017483eb2e4149aab75f0b5cbcebaf1640c960d3ea19086c0c9f7d8adc05",
+    "validityClass": "stable",
+    "lastChecked": "2026-11-29",
+    "note": "Tekstni PDF, 8 str. Fakultetsko vijece 21. svibnja 2026., KLASA 007-04/26-02/03, URBROJ 251-73/02-26-1. Cl. 8 dopusteno i nedopusteno, cl. 9 obavezna izjava o koristenju ili nekoristenju, cl. 10 konzultacija s mentorom. Nema strojno provjerljive osi u motoru, pa se prikazuje kao cinjenica profila, ne kao bodovano pravilo."
+  },
+  {
     "id": "efzg-postupak-zavrsni",
     "kind": "guidelines",
     "title": "Postupak prijave, izrade i obrane zavrsnog rada na preddiplomskom sveucilisnom studiju (Ekonomski fakultet u Zagrebu)",
