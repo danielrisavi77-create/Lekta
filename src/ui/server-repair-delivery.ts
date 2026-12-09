@@ -30,7 +30,9 @@ export function serverRepairReportHtml(
 ): string {
   const { alreadyOk, cannotFix, skippedNotes } = classifyRepairReport(
     {
-      changelog: out.changelog.map((c) => ({ ruleId: c.ruleId, beforeLabel: '', afterLabel: c.afterLabel })),
+      // classifyRepairReport iz changeloga cita samo ruleId i afterLabel (skippedActionNotes);
+      // serverski zapis nema fixerId, pa se tip suzava ovdje.
+      changelog: out.changelog.map((c) => ({ ruleId: c.ruleId, afterLabel: c.afterLabel, beforeLabel: '' })) as never,
       skipped: out.skipped,
       // Razlozi su na zici stringovi; classifyRepairReport gleda samo 'already-ok'.
       skippedReasons: (out.skippedReasons ?? {}) as never,
