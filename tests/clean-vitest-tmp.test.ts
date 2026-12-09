@@ -113,6 +113,17 @@ describe('clean-vitest-tmp: sto se brise', () => {
     expect(existsSync(dir)).toBe(false);
   });
 
+  it('ne dira nanoid mapu s podmapom slicnog imena (clients, client-old): nije Vitest oblik', () => {
+    const a = makeVitestDir(NANO_A, 9 * HOUR, ['client', 'clients']);
+    const b = makeVitestDir(NANO_B, 9 * HOUR, ['ssr', 'client-old']);
+    const p = plan();
+    expect(p.remove).toEqual([]);
+    expect(p.refused.map((r) => r.path).sort()).toEqual([a, b].sort());
+    executePlan(p);
+    expect(existsSync(a)).toBe(true);
+    expect(existsSync(b)).toBe(true);
+  });
+
   it('brise stari word-replica-tests-* bez obzira na sadrzaj, i prazan', () => {
     const full = join(root, 'word-replica-tests-abc123');
     mkdirSync(join(full, 'nesto'), { recursive: true });

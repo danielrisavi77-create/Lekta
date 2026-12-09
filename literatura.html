@@ -138,37 +138,31 @@ textarea#lit-input{min-height:380px;line-height:1.6}
         <span class="site-chrome__marker" data-site-chrome-marker aria-hidden="true"></span>
         <a class="site-chrome__dest" data-site-chrome-dest="how" href="/saznaj-vise/#how">Kako radi</a>
         <a class="site-chrome__dest" data-site-chrome-dest="pricing" href="/saznaj-vise/#cjenik">Cjenik</a>
-        <a class="site-chrome__dest" data-site-chrome-dest="tools" href="/alati.html">Pribor</a>
+        <a class="site-chrome__dest" data-site-chrome-dest="tools" href="/alati.html">Alati</a>
         <a class="site-chrome__dest" data-site-chrome-dest="faculties" href="/fakulteti/">Po fakultetu</a>
       </nav>
     </div>
-      <div class="site-chrome__mid" data-site-chrome-mid></div>
+      <div class="site-chrome__mid" data-site-chrome-mid><button class="site-chrome__command" type="button" data-site-command title="Otvori Kazalo (Ctrl+K)"><span>Kazalo</span></button></div>
       <div class="site-chrome__right">
         <a class="site-chrome__work" data-site-chrome-dest="my-work" href="/moji-radovi/">Moji radovi</a>
-        <!-- MJEDENA PLOCICA PROFILA. Ladica profila (Z13) jos ne postoji, pa gumb NOSI "Uskoro"
-             i aria-disabled, umjesto da se ponasanje izmislja unaprijed (odluka F8).
-             NATPIS JE OD F8 "FPZG · Dipl." IZ PREDLOSKA, i ne dolazi iz registra profila (194 KB
-             lazy chunk koji traka ne smije ucitati na svakoj stranici) nego iz pecenog indeksa
-             `data/coverage/site-stats.json` (`units[unitId].kratica`, `workTypes[workType]`) i
-             odabira u `lekta.preferences.v2`. Staticki natpis je "Odaberi profil", jer stranica bez
-             JavaScripta pohranu ne moze procitati i ne smije tvrditi profil; `site-chrome.ts` ga
-             zamijeni kraticom. -->
-        <button class="site-chrome__plate" type="button" data-site-chrome-profile aria-disabled="true" title="Uskoro"><span class="site-chrome__plate-dot" aria-hidden="true"></span><span data-site-chrome-profile-label>Odaberi profil</span></button>
+
+        <button class="site-chrome__plate" type="button" data-site-chrome-profile aria-haspopup="dialog" aria-expanded="false"><span class="site-chrome__plate-dot" aria-hidden="true"></span><span data-site-chrome-profile-label>Odaberi profil</span></button>
         <button class="lampa-btn" id="displayBtn" type="button" aria-label="Prilagodi prikaz" aria-expanded="false" aria-controls="lektaPrikazPanel" title="Prilagodi prikaz"><i data-lucide="sliders-horizontal"></i></button>
         <button class="lampa-btn" id="themeBtn" type="button" aria-label="Lampa: promijeni osvjetljenje" title="Radna lampa / danje svjetlo"><i data-lucide="lamp"></i></button>
         <a class="site-chrome__stamp" href="/">Provjeri rad <span aria-hidden="true">&darr;</span></a>
-        <button class="site-chrome__burger" id="mobileMenuBtn" type="button" aria-label="Otvori izbornik" aria-expanded="false" aria-controls="mobileNav"><span class="site-chrome__burger-glif" aria-hidden="true"><i></i><i></i></span></button>
+        <button class="site-chrome__burger" id="mobileMenuBtn" type="button" aria-label="Izbornik" aria-expanded="false" aria-controls="mobileNav"><span class="site-chrome__burger-glif" aria-hidden="true"><i></i><i></i></span><span class="site-chrome__burger-label">Izbornik</span></button>
       </div>
   </div>
   <nav class="site-chrome__sheet" id="mobileNav" aria-label="Mobilna navigacija">
     <span class="site-chrome__sheet-eyebrow">Izbornik</span>
     <span class="site-chrome__sheet-pecat" aria-hidden="true">Profil</span>
-    <a class="site-chrome__sheet-item" href="/">Provjeri rad<small class="site-chrome__sheet-note">besplatno</small></a>
-    <a class="site-chrome__sheet-item" data-site-chrome-dest="how" href="/saznaj-vise/#how">Kako radi<small class="site-chrome__sheet-note">3 min</small></a>
+    <a class="site-chrome__sheet-item" href="/">Provjeri rad</a>
+    <a class="site-chrome__sheet-item" data-site-chrome-dest="how" href="/saznaj-vise/#how">Kako radi</a>
     <a class="site-chrome__sheet-item" data-site-chrome-dest="pricing" href="/saznaj-vise/#cjenik">Cjenik<small class="site-chrome__sheet-note" data-site-chrome-note="price"></small></a>
-    <a class="site-chrome__sheet-item" data-site-chrome-dest="tools" href="/alati.html">Pribor<small class="site-chrome__sheet-note" data-site-chrome-note="tools"></small></a>
+    <a class="site-chrome__sheet-item" data-site-chrome-dest="tools" href="/alati.html">Alati<small class="site-chrome__sheet-note" data-site-chrome-note="tools"></small></a>
     <a class="site-chrome__sheet-item" data-site-chrome-dest="faculties" href="/fakulteti/">Po fakultetu<small class="site-chrome__sheet-note" data-site-chrome-note="profiles"></small></a>
     <a class="site-chrome__sheet-item" data-site-chrome-dest="my-work" href="/moji-radovi/">Moji radovi<small class="site-chrome__sheet-note" data-site-chrome-note="work"></small></a>
+    <button class="site-chrome__sheet-item site-chrome__sheet-command" type="button" data-site-command>Kazalo<span aria-hidden="true">Ctrl / ⌘ K</span></button>
     <div class="site-chrome__sheet-foot">
       <span><a href="/privatnost.html">Privatnost</a> &middot; <a href="/uvjeti-koristenja.html">Uvjeti</a> &middot; <a href="/obrada-dokumenata.html">Obrada</a></span>
       <button class="site-chrome__sheet-aa" type="button" data-display-open>Aa &middot; Prikaz</button>
@@ -179,7 +173,7 @@ textarea#lit-input{min-height:380px;line-height:1.6}
 <main data-premium-surface="bibliography-tool">
 <section class="hero">
   <div class="shell">
-    <div class="hero-back"><a class="backlink" href="/#top">&larr; Natrag na Lektu</a></div>
+    <div class="hero-back"><a class="backlink" href="/alati.html">&larr; Svi alati</a></div>
     <span class="eyebrow">Besplatan alat, bez registracije</span>
     <h1>Sređivanje <span class="ink">popisa literature</span></h1>
     <p class="lead">Zalijepi gotov popis izvora, po jedan u retku. Lekta ga posloži (abecedno za autor-godina stilove, ili zadrži izvorni redoslijed pojavljivanja za IEEE/Vancouver), izbaci duplikate, označi zapise kojima nedostaje godina ili datum pristupa i izveze u .docx. Ne mijenja tvoj citatni stil. Sve lokalno, ništa se ne šalje na poslužitelj.</p>
@@ -238,7 +232,7 @@ textarea#lit-input{min-height:380px;line-height:1.6}
           <button class="btn btn-secondary" id="lit-docx" type="button" disabled>Preuzmi .docx</button>
         </div>
         <div class="sr-only" id="lit-copy-status" role="status" aria-live="polite"></div>
-        <div class="note"><b>Napomena:</b> alat sortira i čisti popis, ali ne mijenja citatni stil ni sadržaj zapisa. Upozorenja su okvirna (npr. broj poput 93/14 nije prepoznat kao godina). Točan oblik referenci uvijek uskladi s uputama svog studija ili mentora.</div>
+        <div class="note"><b class="note-label">Napomena</b>alat sortira i čisti popis, ali ne mijenja citatni stil ni sadržaj zapisa. Upozorenja su okvirna (npr. broj poput 93/14 nije prepoznat kao godina). Točan oblik referenci uvijek uskladi s uputama svog studija ili mentora.</div>
         <p class="success-cta" id="lit-success-cta">✓ Literatura je sređena.&nbsp;<a href="/">Provjeri pojavljuje li se svaki izvor u tekstu rada →</a></p>
       </div>
     </div>

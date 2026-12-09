@@ -44,6 +44,8 @@
       "verifiedAt": "2026-07-02",
       "documentDate": "2020-07-15",
       "rules": {
+        "requiredSections": [{"key": "tekst zadatka", "label": "tekst zadatka", "terms": ["tekst zadatka"]}, {"key": "sadrzaj", "label": "sadrzaj", "terms": ["sadrzaj"]}, {"key": "popis slika", "label": "popis slika", "terms": ["popis slika"]}, {"key": "popis tablica", "label": "popis tablica", "terms": ["popis tablica"]}, {"key": "popis tehnicke dokumentacije", "label": "popis tehnicke dokumentacije", "terms": ["popis tehnicke dokumentacije"]}, {"key": "popis oznaka i mjernih jedinica", "label": "popis oznaka i mjernih jedinica", "terms": ["popis oznaka i mjernih jedinica"]}, {"key": "sazetak", "label": "sazetak", "terms": ["sazetak"]}, {"key": "izjava studenta o samostalnosti", "label": "izjava studenta o samostalnosti", "terms": ["izjava studenta o samostalnosti"]}, {"key": "zakljucak", "label": "zakljucak", "terms": ["zakljucak"]}, {"key": "literatura", "label": "literatura", "terms": ["literatura"]}],
+        "pageMin": 50,
         "font": ["Times New Roman", "Arial"],
         "size": [12],
         "spacing": 1.5,
@@ -92,6 +94,7 @@
       "verifiedAt": "2026-07-02",
       "documentDate": "2020-07-15",
       "rules": {
+        "requiredSections": [{"key": "tekst zadatka", "label": "tekst zadatka", "terms": ["tekst zadatka"]}, {"key": "sadrzaj", "label": "sadrzaj", "terms": ["sadrzaj"]}, {"key": "popis slika", "label": "popis slika", "terms": ["popis slika"]}, {"key": "popis tablica", "label": "popis tablica", "terms": ["popis tablica"]}, {"key": "popis tehnicke dokumentacije", "label": "popis tehnicke dokumentacije", "terms": ["popis tehnicke dokumentacije"]}, {"key": "popis oznaka i mjernih jedinica", "label": "popis oznaka i mjernih jedinica", "terms": ["popis oznaka i mjernih jedinica"]}, {"key": "sazetak", "label": "sazetak", "terms": ["sazetak"]}, {"key": "izjava studenta o samostalnosti", "label": "izjava studenta o samostalnosti", "terms": ["izjava studenta o samostalnosti"]}, {"key": "zakljucak", "label": "zakljucak", "terms": ["zakljucak"]}, {"key": "literatura", "label": "literatura", "terms": ["literatura"]}],
         "font": ["Times New Roman", "Arial"],
         "size": [12],
         "spacing": 1.5,

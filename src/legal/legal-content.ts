@@ -3,9 +3,8 @@
 // TERMS_VERSION se trajno bilježi uz svaku kupnju (checkout_consents.terms_version, migracija
 // 0008); bump verzije radi se ovdje i SAMO kad se sadržaj materijalno mijenja.
 //
-// Identitet voditelja obrade: dok su oib/address u data/legal/provider.json prazni, dokumenti
-// nose napomenu da registracijski podaci slijede; NE izmišljati ih (živi footer je povijesno
-// prikazivao OIB kojeg nema u izvoru, uskladiti tek uz potvrdu vlasnika).
+// Status registracije je eksplicitan (`providerRegistered`), ne izvodi se iz OIB-a, adrese ni
+// telefona. Javni osobni i kontaktni podaci dolaze iz data/legal/provider.json nakon potvrde vlasnika.
 //
 // Sav copy: hrvatski, bez em i en crtica (CLAUDE.md), bez vanjskih ovisnosti (modul bundla
 // i Vite za browser i esbuild za Node generator).
@@ -19,14 +18,16 @@ import { TERMS_VERSION } from './terms-version';
 
 export interface LegalProviderConfig {
   org: string;        // naziv pružatelja (brand ili pravni subjekt)
+  providerRegistered: boolean; // registrirani poslovni subjekt; ne zaključuje se iz OIB-a
   contact: string;    // kontakt e-mail
-  controller: string; // voditelj obrade (pada na org dok subjekt nije registriran)
+  controller: string; // voditelj obrade
   days: number;       // retencija podataka narudžbe i dokumenta (dana)
   logDays: number;    // retencija serverskih logova izvještaja (dana, migracija 0009)
-  oib: string;        // prazno = redak se ne renderira, dokument nosi napomenu o dopuni
+  oib: string;        // prazno = redak se ne renderira
   address: string;    // prazno = redak se ne renderira
   /**
-   * Telefonski broj trgovca. Prazno = redak se ne renderira.
+   * Javni kontaktni broj. Prazno = redak se ne renderira. Njegova prisutnost ne znači da je
+   * pružatelj registriran; naplatu zasebno blokira provjera `providerRegistered`.
    *
    * Zakon o zastiti potrosaca medju predugovornim informacijama trazi naziv, sjediste I
    * telefonski broj trgovca, pa e-mail sam po sebi nije dovoljan cim se nesto naplacuje
@@ -62,6 +63,7 @@ function resolveConfig(cfg?: Partial<LegalProviderConfig>): LegalProviderConfig 
   const org = cfg?.org || providerDefaults.businessName || 'Lekta';
   return {
     org,
+    providerRegistered: cfg?.providerRegistered ?? providerDefaults.providerRegistered ?? false,
     contact: cfg?.contact || providerDefaults.contactEmail || 'kontakt nije konfiguriran',
     controller: cfg?.controller || providerDefaults.privacyController || org,
     days: Number(cfg?.days) || providerDefaults.retentionDaysOrders || 30,
@@ -73,28 +75,34 @@ function resolveConfig(cfg?: Partial<LegalProviderConfig>): LegalProviderConfig 
   };
 }
 
-/** Redak identiteta u legal-meta: OIB i adresa se renderiraju samo kad postoje. */
+/** Redak identiteta u legal-meta; osobni OIB jasno je označen dok poslovni subjekt nije registriran. */
 function identityMeta(c: LegalProviderConfig): string {
   const bits = [`<strong>Voditelj obrade:</strong> ${esc(c.controller)}`];
-  if (c.oib) bits.push(`<strong>OIB:</strong> ${esc(c.oib)}`);
+  if (c.oib) {
+    const oibLabel = c.providerRegistered ? 'OIB' : 'OIB voditelja obrade';
+    bits.push(`<strong>${oibLabel}:</strong> ${esc(c.oib)}`);
+  }
   if (c.address) bits.push(`<strong>Adresa:</strong> ${esc(c.address)}`);
   bits.push(`<strong>Kontakt:</strong> ${esc(c.contact)}`);
   if (c.phone) bits.push(`<strong>Telefon:</strong> ${esc(c.phone)}`);
   return bits.join(' · ');
 }
 
-/** Napomena o registraciji: prikazuje se dok registracijski podaci (OIB) nisu upisani. */
+/** Napomena o statusu pružatelja: prikazuje se dok pružatelj nije registrirani poslovni subjekt. */
 function registrationNote(c: LegalProviderConfig): string {
-  if (c.oib) return '';
-  // Rečenica je prije tvrdila da je VODITELJ naziv usluge. To je vrijedilo samo dok je
-  // privacyController bio prazan pa se izvodio iz naziva usluge (`|| org`). Kad je voditelj
-  // imenovana fizička osoba, a GDPR čl. 13 to dopušta i bez registriranog subjekta, ta tvrdnja
-  // postaje neistinita: ime osobe nije naziv usluge. Naziv usluge je uvijek `c.org`.
+  if (c.providerRegistered) return '';
   const named = c.controller.trim() && c.controller.trim() !== c.org.trim();
+  const identityDetail = c.oib && c.address
+    ? ', s OIB-om i adresom navedenima iznad'
+    : c.oib
+      ? ', s OIB-om navedenim iznad'
+      : c.address
+        ? ', s adresom navedenom iznad'
+        : '';
   const who = named
-    ? ` Voditelj obrade je ${esc(c.controller)} kao fizička osoba, s adresom navedenom iznad.`
+    ? ` Voditelj obrade je ${esc(c.controller)} kao fizička osoba${identityDetail}.`
     : '';
-  return `<p class="legal-note">Puni registracijski podaci pružatelja (naziv subjekta, OIB, adresa, telefon) bit će objavljeni na ovoj stranici po dovršetku registracije subjekta. Do tada se za sva pitanja i zahtjeve koristi navedeni kontakt e-mail. Dok registracija nije dovršena, "${esc(c.org)}" je naziv usluge, a ne registrirani pravni subjekt, i usluga se ne naplaćuje.${who}</p>`;
+  return `<p class="legal-note">Pružatelj usluge još nije registrirani poslovni subjekt. "${esc(c.org)}" je naziv usluge, a ne registrirani pravni subjekt.${who} Zahtjeve u vezi s osobnim podacima i ostala pitanja pošalji na navedeni kontakt e-mail. Sve funkcije dostupne tijekom besplatne bete, uključujući automatske popravke, pružaju se bez naknade.</p>`;
 }
 
 /**
@@ -113,6 +121,15 @@ export const BETA_FOOTER_NOTE = 'Tijekom besplatne bete ništa se ne naplaćuje'
 // Z36: vlasnik je 2026-10-04 prepustio tekst izvrsitelju ("sve ostalo napravi kako ti mislis").
 // Ogranicenje odgovornosti namjerno ne iskljucuje namjeru i krajnju nepaznju (ZOO cl. 345) ni
 // prisilna prava potrosaca; preporuka je pravni pregled prije placenog lansiranja.
+/**
+ * Rok lokalne pohrane dokumenta u pregledniku. Mora biti jednak `LOCAL_DOCUMENT_TTL_MS`
+ * (`src/session/local-document-session.ts`); taj modul vuce OOXML ovisnosti pa ga pravni tekst ne
+ * uvozi, a jednakost cuva `tests/legal-content.test.ts`.
+ */
+export const LOCAL_DOCUMENT_HOURS = 24;
+/** Padez "sata" vrijedi uz 24; test pinira 24, pa promjena roka traži i promjenu padeža. */
+export const LOCAL_DOCUMENT_HOURS_TEXT = `${LOCAL_DOCUMENT_HOURS} sata`;
+
 const JAMSTVO_BETE = 'Tijekom besplatne bete usluga se pruža bez naknade i bez jamstva za rezultate. Pružatelj ne jamči da će provjera pronaći svaki nedostatak forme, da neće označiti ispravan element, da će automatski popravak ispraviti svaki nalaz ni da će rad biti prihvaćen. Svaki nalaz i svaki popravljeni dokument provjeri sam prije predaje. Garancija točnosti i jamstvo za automatski popravak iz <a class="legal-open" data-legal="guarantee" href="/garancija.html">Garancijskih uvjeta</a> odnose se na plaćene usluge i ne vrijede za besplatnu betu. Pružatelj ne odgovara za štetu nastalu korištenjem besplatne bete, osim za štetu prouzročenu namjerno ili krajnjom nepažnjom i osim kad bi takvo ograničenje bilo protivno prisilnim propisima, uključujući propise o zaštiti potrošača.';
 
 export function legalDocuments(cfg?: Partial<LegalProviderConfig>): Record<LegalDocKind, LegalDoc> {
@@ -161,13 +178,13 @@ export function legalDocuments(cfg?: Partial<LegalProviderConfig>): Record<Legal
       slug: 'obrada-dokumenata',
       title: 'Obrada dokumenata',
       description: 'Što se s dokumentom događa u Lekti: lokalna analiza u pregledniku, što se šalje kod punog izvještaja, a što kod ručne usluge.',
-      html: `${meta(identityMeta(c))}<h4>1. Lokalna analiza (zadano ponašanje)</h4><p>Automatska provjera radi u tvom pregledniku. Word datoteka se otvara i analizira lokalno; ni datoteka ni tekst rada ne šalju se na poslužitelj. Jedino se pri odabiru fakultetskog profila s Lektina poslužitelja dohvaćaju pravila tog profila; taj zahtjev nosi samo identifikator profila, ništa iz dokumenta. Dokument koji učitaš čuva se u lokalnoj pohrani tvog preglednika (IndexedDB) najdulje 24 sata, samo na ovom uređaju, da možeš nastaviti rad nakon osvježavanja stranice; nakon toga se sam briše, a ranije ga možeš obrisati u Mojim radovima ili čišćenjem podataka stranice. Ni ta kopija ni išta iz nje ne šalje se na poslužitelj. Lokalna povijest (ako je uključena) čuva samo naziv datoteke, rezultat i odabrani profil, u tvom pregledniku.</p><h4>2. Puni izvještaj (uz prijavu)</h4><p>Ako izričito zatražiš puni izvještaj, na poslužitelj se šalju samo podaci izvedeni iz dokumenta koji su nužni za njegovu izradu: naslov i autor rada, struktura naslova i pronađene stavke provjere. Cijeli tekst rada i sama datoteka i tada ostaju u pregledniku. Ti se podaci koriste isključivo za izradu i vezivanje naručenog izvještaja.</p><h4>2a. Provjera prije predaje (izričita privola)</h4><p>Ako izričito pokreneš Provjeru prije predaje, cijela Word datoteka rada šalje se na Lektin poslužitelj u EU regiji, analizira se i briše odmah nakon analize, prije nego što ti se vrati nalaz. Bibliografski podaci referenci provjeravaju se u javnim bazama (Crossref, OpenAlex, PubMed), bez slanja teksta rada. Nalaz s kratkim isječcima čuva se najdulje 7 dana pa se briše; trajno ostaju samo zapis privole i statistika bez teksta.</p><h4>2b. Automatski popravak dokumenta (izričita privola, s pohranom)</h4><p>Ako izričito pokreneš automatski popravak, cijela Word datoteka rada šalje se na Lektin poslužitelj u EU regiji, popravlja se i vraća ispravljena. Tijekom besplatne bete popravak se ne naplaćuje. Za razliku od Provjere prije predaje, ovdje se izvorni i ispravljeni dokument <strong>pohranjuju</strong> vezano uz tvoj račun i <strong>čuvaju dok ih sam ne obrišeš</strong>, kako bi postojala povijest popravaka. Dokumenti stoje u privatnoj pohrani u EU regiji, dostupnoj samo tebi; sam tekst rada ne upisuje se u bazu. U "Moji popravci" ih možeš pregledati, ponovno preuzeti i trajno obrisati; brisanje uklanja i pohranjene dokumente i zapis. Popravak možeš pokrenuti i bez upisa e-maila, s anonimnim računom koji živi samo u tvom pregledniku; tada se dokumenti brišu automatski nakon 30 dana, jer takvom računu ne možeš vratiti pristup s drugog uređaja. Uz svaki popravak bilježi se verzija uvjeta i vrijeme pristanka.</p><p>Uz popravak provjeravamo i postoje li navedeni izvori. Iz popisa literature uzimaju se samo naslov i godina i uspoređuju s Lektinim vlastitim korpusom radova iz hrvatskih repozitorija, u istoj bazi u EU regiji; ništa se ne šalje vanjskim servisima. Korpus pokriva hrvatske repozitorije, pa to što neki izvor nije nađen ne znači da ne postoji.</p><h4>3. Ručna usluga (izričita predaja)</h4><p>Dokument se prenosi jedino kada izričito naručiš ručnu uslugu, prihvatiš uvjete obrade i potvrdiš slanje. Tada se obrađuju podaci obrasca (ime, e-mail, rok, napomena) i dokument koji si odabrao, isključivo radi izvršenja naručene usluge. Čuvaju se najdulje ${days} dana nakon dovršetka usluge, a zatim se brišu ili anonimiziraju.</p><h4>4. Sigurnost</h4><p>Sva komunikacija s poslužiteljem ide šifriranim kanalom (HTTPS). Poslužiteljski podaci drže se u EU regiji. Lektina evidencija izrade izvještaja pohranjuje hash IP adrese. Ti se zapisi brišu po isteku roka čuvanja (najdulje ${logDays} dana).</p><h4>5. Brisanje na zahtjev</h4><p>Brisanje poslanih podataka i dokumenata možeš zatražiti u svakom trenutku na ${esc(contact)}. Detalji prava su u <a class="legal-open" data-legal="privacy" href="/privatnost.html">Obavijesti o privatnosti</a>.</p>`,
+      html: `${meta(identityMeta(c))}<h4>1. Lokalna analiza (zadano ponašanje)</h4><p>Automatska provjera radi u tvom pregledniku. Word datoteka se otvara i analizira lokalno; ni datoteka ni tekst rada ne šalju se na poslužitelj. Jedino se pri odabiru fakultetskog profila s Lektina poslužitelja dohvaćaju pravila tog profila; taj zahtjev nosi samo identifikator profila, ništa iz dokumenta. Dokument koji učitaš čuva se u lokalnoj pohrani tvog preglednika (IndexedDB) najdulje ${LOCAL_DOCUMENT_HOURS_TEXT}, samo na ovom uređaju, da možeš nastaviti rad nakon osvježavanja stranice; nakon toga se sam briše, a ranije ga možeš obrisati u Mojim radovima ili čišćenjem podataka stranice. Ni ta kopija ni išta iz nje ne šalje se na poslužitelj. Lokalna povijest (ako je uključena) čuva samo naziv datoteke, rezultat i odabrani profil, u tvom pregledniku.</p><h4>2. Puni izvještaj (uz prijavu)</h4><p>Ako izričito zatražiš puni izvještaj, na poslužitelj se šalju samo podaci izvedeni iz dokumenta koji su nužni za njegovu izradu: naslov i autor rada, struktura naslova i pronađene stavke provjere. Cijeli tekst rada i sama datoteka i tada ostaju u pregledniku. Ti se podaci koriste isključivo za izradu i vezivanje naručenog izvještaja.</p><h4>2a. Provjera prije predaje (izričita privola)</h4><p>Ako izričito pokreneš Provjeru prije predaje, cijela Word datoteka rada šalje se na Lektin poslužitelj u EU regiji, analizira se i briše odmah nakon analize, prije nego što ti se vrati nalaz. Bibliografski podaci referenci provjeravaju se u javnim bazama (Crossref, OpenAlex, PubMed), bez slanja teksta rada. Nalaz s kratkim isječcima čuva se najdulje 7 dana pa se briše; trajno ostaju samo zapis privole i statistika bez teksta.</p><h4>2b. Automatski popravak dokumenta (izričita privola, s pohranom)</h4><p>Ako izričito pokreneš automatski popravak, cijela Word datoteka rada šalje se na Lektin poslužitelj u EU regiji, popravlja se i vraća ispravljena. Tijekom besplatne bete popravak se ne naplaćuje. Za razliku od Provjere prije predaje, ovdje se izvorni i ispravljeni dokument <strong>pohranjuju</strong> vezano uz tvoj račun i <strong>čuvaju dok ih sam ne obrišeš</strong>, kako bi postojala povijest popravaka. Dokumenti stoje u privatnoj pohrani u EU regiji, dostupnoj samo tebi; sam tekst rada ne upisuje se u bazu. U "Moji popravci" ih možeš pregledati, ponovno preuzeti i trajno obrisati; brisanje uklanja i pohranjene dokumente i zapis. Popravak možeš pokrenuti i bez upisa e-maila, s anonimnim računom koji živi samo u tvom pregledniku; tada se dokumenti brišu automatski nakon 30 dana, jer takvom računu ne možeš vratiti pristup s drugog uređaja. Uz svaki popravak bilježi se verzija uvjeta i vrijeme pristanka.</p><p>Uz popravak provjeravamo i postoje li navedeni izvori. Iz popisa literature uzimaju se samo naslov i godina i uspoređuju s Lektinim vlastitim korpusom radova iz hrvatskih repozitorija, u istoj bazi u EU regiji; ništa se ne šalje vanjskim servisima. Korpus pokriva hrvatske repozitorije, pa to što neki izvor nije nađen ne znači da ne postoji.</p><h4>3. Ručna usluga (izričita predaja)</h4><p>Dokument se prenosi jedino kada izričito naručiš ručnu uslugu, prihvatiš uvjete obrade i potvrdiš slanje. Tada se obrađuju podaci obrasca (ime, e-mail, rok, napomena) i dokument koji si odabrao, isključivo radi izvršenja naručene usluge. Čuvaju se najdulje ${days} dana nakon dovršetka usluge, a zatim se brišu ili anonimiziraju.</p><h4>4. Sigurnost</h4><p>Sva komunikacija s poslužiteljem ide šifriranim kanalom (HTTPS). Poslužiteljski podaci drže se u EU regiji. Lektina evidencija izrade izvještaja pohranjuje hash IP adrese. Ti se zapisi brišu po isteku roka čuvanja (najdulje ${logDays} dana).</p><h4>5. Brisanje na zahtjev</h4><p>Brisanje poslanih podataka i dokumenata možeš zatražiti u svakom trenutku na ${esc(contact)}. Detalji prava su u <a class="legal-open" data-legal="privacy" href="/privatnost.html">Obavijesti o privatnosti</a>.</p>`,
     },
     cookies: {
       slug: 'kolacici',
       title: 'Kolačići i lokalna pohrana',
       description: 'Lekta ne koristi marketinške kolačiće: pregled lokalne pohrane u pregledniku i analitike koja radi samo uz privolu.',
-      html: `${meta()}<h4>1. Nema marketinških kolačića</h4><p>Stranica ne postavlja marketinške ni oglašivačke kolačiće i ne učitava trackere trećih strana. Osnovne funkcije i lokalna analiza rade bez ikakvih kolačića.</p><h4>2. Lokalna pohrana (localStorage i IndexedDB)</h4><p>Za rad aplikacije koristi se lokalna pohrana preglednika, koja ostaje na tvom uređaju i ne šalje se na poslužitelj:</p><ul><li>odabrana tema sučelja (svijetla ili tamna);</li><li>učitani dokument i njegova provjera pri ulazu (IndexedDB), najdulje 24 sata, da rad preživi osvježavanje stranice; briše se sam po isteku, a ranije u Mojim radovima;</li><li>lokalna povijest analiza (naziv datoteke, rezultat, profil), ako je koristiš;</li><li>postavke analize i status privole za analitiku;</li><li>podaci prijave (sesija), ako se prijaviš e-mailom ili ti Lekta za popravak otvori anonimni račun.</li></ul><p>Sve se briše čišćenjem podataka stranice u pregledniku, a povijest i unutar same aplikacije.</p><h4>3. Analitika samo uz privolu</h4><p>Anonimni događaji korištenja (bez teksta rada i bez osobnih podataka) šalju se jedino ako to izričito dopustiš u obavijesti o privatnosti i jedino kada je takav endpoint uopće konfiguriran. Privolu možeš povući u Postavkama privatnosti.</p><h4>4. Poslužiteljska analitika</h4><p>Hosting (Netlify) može voditi zbirnu poslužiteljsku statistiku posjeta koja ne koristi kolačiće i ne profilira korisnike.</p>`,
+      html: `${meta()}<h4>1. Nema marketinških kolačića</h4><p>Stranica ne postavlja marketinške ni oglašivačke kolačiće i ne učitava trackere trećih strana. Osnovne funkcije i lokalna analiza rade bez ikakvih kolačića.</p><h4>2. Lokalna pohrana (localStorage i IndexedDB)</h4><p>Za rad aplikacije koristi se lokalna pohrana preglednika, koja ostaje na tvom uređaju i ne šalje se na poslužitelj:</p><ul><li>odabrana tema sučelja (svijetla ili tamna);</li><li>učitani dokument i njegova provjera pri ulazu (IndexedDB), najdulje ${LOCAL_DOCUMENT_HOURS_TEXT}, da rad preživi osvježavanje stranice; briše se sam po isteku, a ranije u Mojim radovima;</li><li>lokalna povijest analiza (naziv datoteke, rezultat, profil), ako je koristiš;</li><li>postavke analize i status privole za analitiku;</li><li>podaci prijave (sesija), ako se prijaviš e-mailom ili ti Lekta za popravak otvori anonimni račun.</li></ul><p>Sve se briše čišćenjem podataka stranice u pregledniku, a povijest i unutar same aplikacije.</p><h4>3. Analitika samo uz privolu</h4><p>Anonimni događaji korištenja (bez teksta rada i bez osobnih podataka) šalju se jedino ako to izričito dopustiš u obavijesti o privatnosti i jedino kada je takav endpoint uopće konfiguriran. Privolu možeš povući u Postavkama privatnosti.</p><h4>4. Poslužiteljska analitika</h4><p>Hosting (Netlify) može voditi zbirnu poslužiteljsku statistiku posjeta koja ne koristi kolačiće i ne profilira korisnike.</p>`,
     },
     guarantee: {
       slug: 'garancija',

@@ -76,13 +76,13 @@
       "outcome": "no-op",
       "before": {
         "checkCount": 19,
-        "passCount": 12,
-        "score": 86
+        "passCount": 11,
+        "score": 85
       },
       "after": {
         "checkCount": 19,
-        "passCount": 12,
-        "score": 86
+        "passCount": 11,
+        "score": 85
       },
       "beforeEntryCount": 4,
       "afterEntryCount": 4,
@@ -120,6 +120,7 @@
       "manualReviewReasons": [
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": []
     },
@@ -132,13 +133,13 @@
       "outcome": "no-op",
       "before": {
         "checkCount": 19,
-        "passCount": 12,
-        "score": 86
+        "passCount": 11,
+        "score": 85
       },
       "after": {
         "checkCount": 19,
-        "passCount": 12,
-        "score": 86
+        "passCount": 11,
+        "score": 85
       },
       "beforeEntryCount": 4,
       "afterEntryCount": 4,
@@ -176,6 +177,7 @@
       "manualReviewReasons": [
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": []
     },
@@ -188,12 +190,12 @@
       "outcome": "review",
       "before": {
         "checkCount": 19,
-        "passCount": 13,
+        "passCount": 12,
         "score": 88
       },
       "after": {
         "checkCount": 19,
-        "passCount": 14,
+        "passCount": 13,
         "score": 94
       },
       "beforeEntryCount": 4,
@@ -232,6 +234,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "toc.present:fail->pass"
@@ -246,13 +249,13 @@
       "outcome": "review",
       "before": {
         "checkCount": 19,
-        "passCount": 10,
-        "score": 84
+        "passCount": 9,
+        "score": 82
       },
       "after": {
         "checkCount": 19,
-        "passCount": 11,
-        "score": 93
+        "passCount": 10,
+        "score": 92
       },
       "beforeEntryCount": 4,
       "afterEntryCount": 4,
@@ -292,6 +295,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "toc.present:fail->pass"
@@ -306,12 +310,12 @@
       "outcome": "review",
       "before": {
         "checkCount": 19,
-        "passCount": 11,
-        "score": 91
+        "passCount": 10,
+        "score": 90
       },
       "after": {
         "checkCount": 19,
-        "passCount": 12,
+        "passCount": 11,
         "score": 100
       },
       "beforeEntryCount": 4,
@@ -352,6 +356,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "toc.present:fail->pass"
@@ -366,12 +371,12 @@
       "outcome": "review",
       "before": {
         "checkCount": 19,
-        "passCount": 11,
-        "score": 91
+        "passCount": 10,
+        "score": 90
       },
       "after": {
         "checkCount": 19,
-        "passCount": 12,
+        "passCount": 11,
         "score": 100
       },
       "beforeEntryCount": 4,
@@ -413,6 +418,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "toc.present:fail->pass"
@@ -427,12 +433,12 @@
       "outcome": "review",
       "before": {
         "checkCount": 19,
-        "passCount": 14,
+        "passCount": 13,
         "score": 89
       },
       "after": {
         "checkCount": 19,
-        "passCount": 15,
+        "passCount": 14,
         "score": 95
       },
       "beforeEntryCount": 4,
@@ -471,6 +477,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "toc.present:fail->pass"
@@ -508,13 +515,13 @@
       "outcome": "review",
       "before": {
         "checkCount": 19,
-        "passCount": 12,
-        "score": 78
+        "passCount": 11,
+        "score": 76
       },
       "after": {
         "checkCount": 19,
-        "passCount": 12,
-        "score": 78
+        "passCount": 11,
+        "score": 76
       },
       "beforeEntryCount": 14,
       "afterEntryCount": 14,
@@ -562,6 +569,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": []
     },
@@ -574,13 +582,13 @@
       "outcome": "review",
       "before": {
         "checkCount": 35,
-        "passCount": 15,
-        "score": 70
+        "passCount": 14,
+        "score": 69
       },
       "after": {
         "checkCount": 35,
-        "passCount": 21,
-        "score": 88
+        "passCount": 20,
+        "score": 86
       },
       "beforeEntryCount": 8,
       "afterEntryCount": 8,
@@ -619,7 +627,7 @@
         "reference.uncited",
         "structure.sections.profile"
       ],
-      "awaitingConfirmationCount": 0,
+      "awaitingConfirmationCount": 1,
       "manualOnlyCount": 4,
       "unmappedMatchKeys": [
         "Consistency Engine",
@@ -643,13 +651,14 @@
         "ciljani-check-nije-u-potpunosti-riješen",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
-        "citation.author-year.suffix:warn->pass",
         "format.font.dominant:fail->pass",
         "format.justify.body:warn->pass",
         "format.size.body:fail->pass",
         "format.spacing.body:fail->pass",
+        "reference.access-date:unmeasurable->pass",
         "reference.alphabetical:warn->pass"
       ]
     },
@@ -662,13 +671,13 @@
       "outcome": "pass",
       "before": {
         "checkCount": 19,
-        "passCount": 7,
-        "score": 51
+        "passCount": 5,
+        "score": 42
       },
       "after": {
         "checkCount": 19,
-        "passCount": 11,
-        "score": 80
+        "passCount": 9,
+        "score": 76
       },
       "beforeEntryCount": 4,
       "afterEntryCount": 4,
@@ -705,6 +714,7 @@
       "manualReviewReasons": [
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",
@@ -722,13 +732,13 @@
       "outcome": "pass",
       "before": {
         "checkCount": 34,
-        "passCount": 17,
-        "score": 73
+        "passCount": 16,
+        "score": 72
       },
       "after": {
         "checkCount": 34,
-        "passCount": 22,
-        "score": 90
+        "passCount": 21,
+        "score": 89
       },
       "beforeEntryCount": 12,
       "afterEntryCount": 12,
@@ -783,6 +793,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",
@@ -801,12 +812,12 @@
       "outcome": "review",
       "before": {
         "checkCount": 34,
-        "passCount": 26,
+        "passCount": 25,
         "score": 100
       },
       "after": {
         "checkCount": 34,
-        "passCount": 26,
+        "passCount": 25,
         "score": 100
       },
       "beforeEntryCount": 12,
@@ -854,6 +865,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": []
     },
@@ -866,12 +878,12 @@
       "outcome": "pass",
       "before": {
         "checkCount": 42,
-        "passCount": 19,
+        "passCount": 18,
         "score": 76
       },
       "after": {
         "checkCount": 42,
-        "passCount": 27,
+        "passCount": 26,
         "score": 94
       },
       "beforeEntryCount": 9,
@@ -933,6 +945,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "footnote.format:warn->pass",
@@ -953,14 +966,14 @@
       "expectationProvenance": "derived",
       "outcome": "pass",
       "before": {
-        "checkCount": 38,
-        "passCount": 18,
-        "score": 68
+        "checkCount": 39,
+        "passCount": 16,
+        "score": 63
       },
       "after": {
-        "checkCount": 38,
-        "passCount": 24,
-        "score": 88
+        "checkCount": 39,
+        "passCount": 23,
+        "score": 87
       },
       "beforeEntryCount": 9,
       "afterEntryCount": 9,
@@ -974,6 +987,7 @@
         "page-number-alignment-fixer",
         "section-insert-fixer",
         "heading-format-fixer",
+        "footnote-typography-fixer",
         "final-document-inspector-fixer",
         "field-integrity-fixer",
         "consistency-fixer"
@@ -984,10 +998,11 @@
         "line-spacing-fixer",
         "margins-fixer",
         "page-number-alignment-fixer",
-        "heading-format-fixer"
+        "heading-format-fixer",
+        "footnote-typography-fixer"
       ],
-      "targetedCheckCount": 6,
-      "targetedResolvedCount": 6,
+      "targetedCheckCount": 7,
+      "targetedResolvedCount": 7,
       "targetedUnresolvedCount": 0,
       "autoUnresolvedCount": 0,
       "autoUnresolvedChecks": [],
@@ -1016,8 +1031,10 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
+        "footnote.format:warn->pass",
         "format.font.dominant:fail->pass",
         "format.size.body:fail->pass",
         "format.spacing.body:fail->pass",
@@ -1035,13 +1052,13 @@
       "outcome": "no-op",
       "before": {
         "checkCount": 19,
-        "passCount": 12,
-        "score": 87
+        "passCount": 10,
+        "score": 85
       },
       "after": {
         "checkCount": 19,
-        "passCount": 12,
-        "score": 87
+        "passCount": 10,
+        "score": 85
       },
       "beforeEntryCount": 5,
       "afterEntryCount": 5,
@@ -1074,6 +1091,7 @@
       "integrityFailure": null,
       "manualReviewRequired": false,
       "manualReviewReasons": [],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": []
     },
@@ -1086,13 +1104,13 @@
       "outcome": "review",
       "before": {
         "checkCount": 34,
-        "passCount": 22,
-        "score": 90
+        "passCount": 21,
+        "score": 89
       },
       "after": {
         "checkCount": 34,
-        "passCount": 22,
-        "score": 90
+        "passCount": 21,
+        "score": 89
       },
       "beforeEntryCount": 12,
       "afterEntryCount": 12,
@@ -1138,6 +1156,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": []
     },
@@ -1150,13 +1169,13 @@
       "outcome": "pass",
       "before": {
         "checkCount": 41,
-        "passCount": 16,
-        "score": 70
+        "passCount": 14,
+        "score": 67
       },
       "after": {
         "checkCount": 41,
-        "passCount": 17,
-        "score": 71
+        "passCount": 15,
+        "score": 68
       },
       "beforeEntryCount": 5,
       "afterEntryCount": 5,
@@ -1165,11 +1184,9 @@
       "offeredFixerIds": [
         "margins-fixer",
         "heading-format-fixer",
-        "heading-case-fixer",
-        "croatian-typography-fixer"
+        "heading-case-fixer"
       ],
       "changedFixerIds": [
-        "croatian-typography-fixer",
         "heading-format-fixer",
         "heading-case-fixer"
       ],
@@ -1195,6 +1212,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "structure.heading.format:warn->pass"
@@ -1209,13 +1227,13 @@
       "outcome": "review",
       "before": {
         "checkCount": 33,
-        "passCount": 14,
-        "score": 63
+        "passCount": 10,
+        "score": 52
       },
       "after": {
         "checkCount": 33,
-        "passCount": 18,
-        "score": 80
+        "passCount": 14,
+        "score": 74
       },
       "beforeEntryCount": 5,
       "afterEntryCount": 5,
@@ -1260,6 +1278,7 @@
         "ciljani-check-nije-u-potpunosti-riješen",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",
@@ -1277,13 +1296,13 @@
       "outcome": "pass",
       "before": {
         "checkCount": 34,
-        "passCount": 17,
-        "score": 73
+        "passCount": 16,
+        "score": 72
       },
       "after": {
         "checkCount": 34,
-        "passCount": 22,
-        "score": 90
+        "passCount": 21,
+        "score": 89
       },
       "beforeEntryCount": 14,
       "afterEntryCount": 14,
@@ -1338,6 +1357,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",
@@ -1356,13 +1376,13 @@
       "outcome": "review",
       "before": {
         "checkCount": 33,
-        "passCount": 12,
-        "score": 62
+        "passCount": 10,
+        "score": 57
       },
       "after": {
         "checkCount": 33,
-        "passCount": 18,
-        "score": 83
+        "passCount": 17,
+        "score": 81
       },
       "beforeEntryCount": 12,
       "afterEntryCount": 12,
@@ -1427,6 +1447,7 @@
         "ciljani-check-nije-u-potpunosti-riješen",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",
@@ -1434,6 +1455,7 @@
         "format.size.body:fail->pass",
         "format.spacing.body:fail->pass",
         "page.size.a4:warn->pass",
+        "reference.access-date:unmeasurable->pass",
         "reference.alphabetical:warn->pass"
       ]
     },
@@ -1446,13 +1468,13 @@
       "outcome": "review",
       "before": {
         "checkCount": 35,
-        "passCount": 13,
-        "score": 64
+        "passCount": 9,
+        "score": 54
       },
       "after": {
         "checkCount": 35,
-        "passCount": 19,
-        "score": 85
+        "passCount": 15,
+        "score": 81
       },
       "beforeEntryCount": 21,
       "afterEntryCount": 21,
@@ -1513,6 +1535,7 @@
         "ciljani-check-nije-u-potpunosti-riješen",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",
@@ -1535,12 +1558,12 @@
     "manualReviewCount": 13,
     "passRegressionCount": 0,
     "passRegressionChecks": [],
-    "targetedCheckCount": 49,
-    "targetedResolvedCount": 42,
+    "targetedCheckCount": 50,
+    "targetedResolvedCount": 43,
     "autoUnresolvedCount": 0,
     "autoUnresolvedChecks": [],
     "assistedUnresolvedCount": 7,
-    "awaitingConfirmationCount": 0,
+    "awaitingConfirmationCount": 1,
     "manualOnlyCount": 69,
     "holdoutCount": 3,
     "independentlyConfirmedCount": 0
@@ -1554,14 +1577,14 @@
       "expectationProvenance": "derived",
       "outcome": "pass",
       "before": {
-        "checkCount": 19,
-        "passCount": 7,
-        "score": 57
+        "checkCount": 20,
+        "passCount": 5,
+        "score": 50
       },
       "after": {
-        "checkCount": 19,
-        "passCount": 13,
-        "score": 92
+        "checkCount": 20,
+        "passCount": 11,
+        "score": 91
       },
       "beforeEntryCount": 12,
       "afterEntryCount": 12,
@@ -1615,6 +1638,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",
@@ -1655,13 +1679,13 @@
       "outcome": "pass",
       "before": {
         "checkCount": 21,
-        "passCount": 7,
-        "score": 58
+        "passCount": 5,
+        "score": 52
       },
       "after": {
         "checkCount": 21,
-        "passCount": 13,
-        "score": 92
+        "passCount": 11,
+        "score": 91
       },
       "beforeEntryCount": 12,
       "afterEntryCount": 12,
@@ -1715,6 +1739,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",
@@ -1755,13 +1780,13 @@
       "outcome": "pass",
       "before": {
         "checkCount": 24,
-        "passCount": 10,
-        "score": 67
+        "passCount": 6,
+        "score": 54
       },
       "after": {
         "checkCount": 24,
-        "passCount": 16,
-        "score": 96
+        "passCount": 12,
+        "score": 94
       },
       "beforeEntryCount": 12,
       "afterEntryCount": 12,
@@ -1815,6 +1840,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",
@@ -1855,13 +1881,13 @@
       "outcome": "pass",
       "before": {
         "checkCount": 19,
-        "passCount": 7,
-        "score": 53
+        "passCount": 5,
+        "score": 46
       },
       "after": {
         "checkCount": 19,
-        "passCount": 13,
-        "score": 86
+        "passCount": 11,
+        "score": 85
       },
       "beforeEntryCount": 12,
       "afterEntryCount": 12,
@@ -1915,6 +1941,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",
@@ -1954,13 +1981,13 @@
       "expectationProvenance": "derived",
       "outcome": "pass",
       "before": {
-        "checkCount": 19,
-        "passCount": 7,
-        "score": 60
+        "checkCount": 20,
+        "passCount": 5,
+        "score": 53
       },
       "after": {
-        "checkCount": 19,
-        "passCount": 13,
+        "checkCount": 20,
+        "passCount": 11,
         "score": 97
       },
       "beforeEntryCount": 12,
@@ -2015,6 +2042,7 @@
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
+      "visibleTextProblems": [],
       "error": null,
       "statusChanges": [
         "format.font.dominant:fail->pass",

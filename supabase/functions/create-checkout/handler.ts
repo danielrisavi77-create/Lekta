@@ -65,6 +65,14 @@ export function createCheckoutHandler(deps: CheckoutDeps): (req: Request) => Pro
   const { data: userData } = await asUser.auth.getUser();
   const user = userData?.user;
   if (!user) return json({ error: 'unauthorized' }, 401);
+  // Placanje samo s racunom koji ima e-mail (audit naplate M2). Anonimna sesija (signInAnonymously)
+  // je valjan JWT, ali kupljeno pravo tada visi na racunu bez kontakta i bez nacina oporavka na
+  // drugom uredjaju, a potvrda placanja nema kamo otici. Fail-closed: odbija se `is_anonymous`
+  // true i svaki korisnik bez e-maila (polje koje Auth izostavi ne postaje "dopusteno").
+  // Klijent na `email_required` otvara postojeci tok povezivanja e-maila (isti user_id).
+  if (user.is_anonymous === true || typeof user.email !== 'string' || user.email.trim() === '') {
+    return json({ error: 'email_required' }, 403);
+  }
 
   // input guard (P0 5.4): odbij predimenzioniran payload prije parsiranja
   const MAX_BODY = 32 * 1024;

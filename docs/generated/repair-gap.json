@@ -41,6 +41,29 @@
       ]
     },
     {
+      "profileId": "unidu-elektro-zavrsni",
+      "kind": "assisted-profile-gated",
+      "scoredCheckIds": [
+        "page-numbers",
+        "toc"
+      ],
+      "gates": [
+        "requireToc"
+      ]
+    },
+    {
+      "profileId": "unidu-fepr-seminarski",
+      "kind": "assisted-profile-gated",
+      "scoredCheckIds": [
+        "page-numbers",
+        "required-sections",
+        "toc"
+      ],
+      "gates": [
+        "requireToc"
+      ]
+    },
+    {
       "profileId": "vsite-diplomski",
       "kind": "assisted-profile-gated",
       "scoredCheckIds": [
@@ -81,19 +104,7 @@
       "gates": []
     },
     {
-      "profileId": "adu-kazalisna-rezija-diplomski",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
       "profileId": "adu-opci-diplomski",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
-      "profileId": "adu-snimanje-diplomski",
       "kind": "no-scored-rules",
       "scoredCheckIds": [],
       "gates": []
@@ -111,7 +122,13 @@
       "gates": []
     },
     {
-      "profileId": "alu-novi-mediji-diplomski",
+      "profileId": "ebus-diplomski",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
+      "profileId": "ebus-zavrsni",
       "kind": "no-scored-rules",
       "scoredCheckIds": [],
       "gates": []
@@ -123,7 +140,7 @@
       "gates": []
     },
     {
-      "profileId": "ffzg-svedski-zavrsni",
+      "profileId": "fer-seminarski",
       "kind": "no-scored-rules",
       "scoredCheckIds": [],
       "gates": []
@@ -135,73 +152,19 @@
       "gates": []
     },
     {
-      "profileId": "geoteh-diplomski",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
-      "profileId": "geoteh-doktorski",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
-      "profileId": "geoteh-zavrsni",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
       "profileId": "hig-zavrsni",
       "kind": "no-scored-rules",
       "scoredCheckIds": [],
       "gates": []
     },
     {
-      "profileId": "medri-doktorski",
+      "profileId": "pfri-seminarski",
       "kind": "no-scored-rules",
       "scoredCheckIds": [],
       "gates": []
     },
     {
-      "profileId": "medri-sanitarno-diplomski",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
-      "profileId": "mefst-doktorski",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
-      "profileId": "mefst-tribe-doktorski",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
-      "profileId": "mvi-diplomski",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
-      "profileId": "mvi-prijediplomski",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
-      "profileId": "pmf-biologija-zavrsni",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
-      "profileId": "pmf-geologija-zavrsni",
+      "profileId": "pravos-radno-pravo-seminarski",
       "kind": "no-scored-rules",
       "scoredCheckIds": [],
       "gates": []
@@ -219,7 +182,7 @@
       "gates": []
     },
     {
-      "profileId": "unidu-elektro-zavrsni",
+      "profileId": "ufri-katedra-druzstvenih-seminarski",
       "kind": "no-scored-rules",
       "scoredCheckIds": [],
       "gates": []
@@ -285,21 +248,17 @@
       "gates": []
     },
     {
-      "profileId": "vef-specijalisticki",
+      "profileId": "vevu-fizioterapija-seminarski",
       "kind": "no-scored-rules",
       "scoredCheckIds": [],
       "gates": []
     },
     {
-      "profileId": "vuka-strojarski-diplomski",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
-      "profileId": "vuka-strojarski-zavrsni",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
+      "profileId": "adu-kazalisna-rezija-diplomski",
+      "kind": "not-repairable-by-nature",
+      "scoredCheckIds": [
+        "page-count"
+      ],
       "gates": []
     },
     {
@@ -327,10 +286,26 @@
       "gates": []
     },
     {
+      "profileId": "alu-novi-mediji-diplomski",
+      "kind": "not-repairable-by-nature",
+      "scoredCheckIds": [
+        "page-count"
+      ],
+      "gates": []
+    },
+    {
       "profileId": "fpzg-novinarstvo-zavrsni-av",
       "kind": "not-repairable-by-nature",
       "scoredCheckIds": [
         "citation-style"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "uaos-odnosi-s-javnoscu-specijalisticki",
+      "kind": "not-repairable-by-nature",
+      "scoredCheckIds": [
+        "page-count"
       ],
       "gates": []
     },
@@ -347,6 +322,15 @@
       "kind": "rule-shape-unusable",
       "scoredCheckIds": [
         "required-sections"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ffri-pedagogija-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "citation-style",
+        "page-numbers"
       ],
       "gates": []
     },
@@ -384,13 +368,13 @@
     }
   ],
   "summary": {
-    "no-scored-rules": 40,
-    "assisted-profile-gated": 6,
-    "not-repairable-by-nature": 5,
-    "rule-shape-unusable": 5,
-    "total": 56
+    "no-scored-rules": 28,
+    "assisted-profile-gated": 8,
+    "not-repairable-by-nature": 8,
+    "rule-shape-unusable": 6,
+    "total": 50
   },
-  "generatedAt": "2026-09-26T22:24:24.104Z",
-  "generatedFromCommit": "59cc82e212d6015ac8ee14a6c782e6a355fea5ba",
+  "generatedAt": "2026-12-09T08:03:20.612Z",
+  "generatedFromCommit": "26f86d100de24d9c20b48e170597b4dc0af438aa",
   "generator": "npm run repair-gap"
 }

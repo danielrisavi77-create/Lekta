@@ -1,7 +1,7 @@
 // Javno dohvatljiv runner-status endpoint. Supabase JWT se ne koristi jer se
 // svaki payload autentificira P-256 kljucem koji je atomski vezan pri claimu.
 // Dokumentarni tekst, potpis i kljuc uredjaja ne logiraju se.
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.110.2';
+import { createClient } from 'npm:@supabase/supabase-js@2.110.2';
 
 import { handleLocalRepairStatusHttp } from '../../../src/repair/local-runner/status-http.ts';
 import { recordLocalRepairStatus } from '../../../src/repair/local-runner/status-service.ts';

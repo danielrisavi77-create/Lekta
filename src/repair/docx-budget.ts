@@ -179,10 +179,51 @@ export const REPAIR_MAX_PARAMS_BYTES = 16 * 1024;
 export const REPAIR_MAX_PARAM_ARRAY_LENGTH = 2000;
 
 /**
+ * Fixeri ciji je `params` POPIS ZAHVATA PO POJAVI u tekstu (jedna operacija po tipografskoj pojavi
+ * ili poveznici), pa njegova velicina raste s duljinom rada, a ne s receptom.
+ *
+ * Izmjereno 2026-12-09 nad zadanim zahtjevima stvarnih fakultetskih dokumenata: efos 331 KB,
+ * vuka-lovstvo 159 KB, vuka-sigurnost 63 KB, pravst 19,7 KB (link-doi), rgnf 17,5 KB. Ravna granica
+ * od 16 KB zato je odbijala placeni popravak svakog duljeg rada, cijelog, s 400.
+ */
+const REPAIR_OPERATION_LIST_FIXERS: ReadonlySet<string> = new Set(['croatian-typography-fixer', 'link-doi-fixer']);
+
+/**
+ * Bajtna granica `params` za fixere iz `REPAIR_OPERATION_LIST_FIXERS`.
+ *
+ * SIGURNOSNO OBRAZLOZENJE (zasto ovo nije "samo podignuta granica"): DOCX-14 je stitio od
+ * POJACANJA RADA, tj. od niza koji natjera fixer na desetke tisuca prolaza. Taj rad ne odredjuje
+ * broj bajtova nego BROJ OPERACIJA, a on ostaje omedjen istom granicom kao i prije
+ * (`REPAIR_MAX_PARAM_ARRAY_LENGTH`, 2000; link-doi-fixer sam odbija vise od 1000). Svaka operacija
+ * je uz to omedjena u samom fixeru (tekst do 1000, odnosno 4000 znakova). Bajtna granica ovdje stiti
+ * samo parsiranje i memoriju, a 768 KB JSON-a je zanemarivo uz dokument od 20 MB koji isti zahtjev
+ * smije nositi. Vrijednost je oko 2,3 puta iznad najveceg izmjerenog zahtjeva i odgovara gornjoj
+ * granici broja operacija pri realnoj velicini operacije (2000 x oko 250 B = oko 500 KB).
+ * Svi ostali fixeri zadrzavaju 16 KB.
+ */
+const REPAIR_MAX_OPERATION_PARAMS_BYTES = 768 * 1024;
+
+/**
+ * Granica cijelog `meta` dijela zahtjeva za popravak (JSON bez teksta rada, osim operacija iznad i
+ * naslova literature). Mora primiti barem jedan najveci popis operacija uz ostatak recepta, pa je
+ * 1 MB; prije je bila 256 KB i rusila je efos (331 KB) s 413 prije ijedne provjere zahtjeva.
+ * Dijele je Edge funkcija i klijent, da klijent prevelik zahtjev odbije prije slanja.
+ */
+export const REPAIR_META_MAX_BYTES = 1024 * 1024;
+
+/** Bajtna granica `params` za zadani fixer. */
+function paramsByteLimitFor(fixerId: string | null | undefined): number {
+  return fixerId && REPAIR_OPERATION_LIST_FIXERS.has(fixerId) ? REPAIR_MAX_OPERATION_PARAMS_BYTES : REPAIR_MAX_PARAMS_BYTES;
+}
+
+/**
  * Je li `params` unutar granica. Vraca razlog kad nije, da ga pozivatelj moze prijaviti umjesto
  * da tiho odbaci zahtjev (tihi preskok je zaseban nalaz, DOCX-13).
+ *
+ * `fixerId` bira bajtnu granicu (`paramsByteLimitFor`); bez njega vrijedi stroza, opca granica.
+ * Granica duljine niza je ista za sve fixere.
  */
-export function paramsWithinBudget(params: unknown): { ok: true } | { ok: false; reason: 'params-too-large' | 'params-array-too-long' } {
+export function paramsWithinBudget(params: unknown, fixerId?: string | null): { ok: true } | { ok: false; reason: 'params-too-large' | 'params-array-too-long' } {
   let serialized: string;
   try {
     serialized = JSON.stringify(params ?? {});
@@ -190,7 +231,7 @@ export function paramsWithinBudget(params: unknown): { ok: true } | { ok: false;
     // Ciklicka ili neserijalizabilna struktura: tretiraj kao prekoracenje, ne kao ispravan ulaz.
     return { ok: false, reason: 'params-too-large' };
   }
-  if (serialized.length > REPAIR_MAX_PARAMS_BYTES) return { ok: false, reason: 'params-too-large' };
+  if (serialized.length > paramsByteLimitFor(fixerId)) return { ok: false, reason: 'params-too-large' };
 
   const stack: unknown[] = [params];
   while (stack.length) {

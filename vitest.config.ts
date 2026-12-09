@@ -29,7 +29,7 @@ export default defineConfig({
     // toolchain regresija koja tiho kolektira 0): inace `npm run check` laže zeleno. Vidi AUD-46.
     passWithNoTests: false,
     ...(progressEnabled ? { reporters: ['default', './scripts/vitest-progress-reporter.mjs'] } : {}),
-    setupFiles: ['./tests/setup/xml-dom.ts'],
+    setupFiles: ['./tests/setup/xml-dom.ts', './tests/setup/web-storage.ts'],
     // Ovaj paket istodobno drži stvarne DOCX ZIP-ove, happy-dom i esbuild procese. Broj radnika
     // je zadano 2 (vidi `resolvedMaxWorkers` iznad), s nadjacavanjem kroz `VITEST_MAX_THREADS`
     // kad je stroj uzak (npr. `VITEST_MAX_THREADS=1`).
@@ -49,7 +49,11 @@ export default defineConfig({
     // nedovrsenim sondama: izmjereno 2026-08-31, `.artifacts/probe/rss-mutated.test.ts` je bio
     // jedan od dva pada punog gatea. Isti razred kao `visual-system-v2/` iznad: LAZNO CRVENO iz
     // koda koji nije nicija odgovornost u ovom stablu, i koji git ionako ne prati.
-    exclude: ['**/node_modules/**', '**/dist/**', '**/.claude/**', '**/visual-system-v2/**', '**/.artifacts/**', '**/tests/conformance/**', '**/tests/ux/**', '**/tests/ux-dist/**'],
+    // tests/repair-closed-loop.test.ts (189 s, 407 profila) vrti SAMO `npm run test:slow` (posao
+    // closed-loop u check.yml). Prije 2026-11-29 komentar u vitest.slow.config.ts je tvrdio da je ovdje
+    // iskljucen, a nije bio, pa se vrtio i u vitest shardu 1 na obje Node verzije. Sedam srodnih
+    // repair-closed-loop-*.test.ts (svaki < 5 s) ostaje ovdje i u `vitest related`.
+    exclude: ['**/node_modules/**', '**/dist/**', '**/.claude/**', '**/visual-system-v2/**', '**/.artifacts/**', '**/tests/conformance/**', '**/tests/ux/**', '**/tests/ux-dist/**', '**/tests/repair-closed-loop.test.ts'],
     // Vitestov default je 5000 ms, sto je mjera za obican jedinicni test. Velik dio ovog
     // paketa gradi, raspakirava i parsira STVARNE .docx pakete (zip + OOXML + puna analiza),
     // pa takav test redovno traje 3-5 s i sam po sebi je zdrav. Uz 5000 ms nekoliko ih je

@@ -22,7 +22,7 @@ export type FakeResolver = (call: FakeCall) => FakeResult | undefined;
 
 const CHAIN_METHODS = [
   'select', 'insert', 'update', 'upsert', 'delete',
-  'eq', 'neq', 'gt', 'gte', 'lt', 'lte', 'in', 'is', 'order', 'limit', 'maybeSingle', 'single',
+  'eq', 'neq', 'gt', 'gte', 'lt', 'lte', 'in', 'is', 'or', 'order', 'limit', 'maybeSingle', 'single',
 ] as const;
 
 export interface FakeAdmin {

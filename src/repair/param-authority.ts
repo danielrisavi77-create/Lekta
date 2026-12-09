@@ -17,6 +17,14 @@
  * klijentovu ignorira; kad zapisa nema (univerzalna higijena bez profila, npr. prazni odlomci ili
  * hrvatska tipografija), ostaje dosadasnji sanirani put, ali se to izricito oznaci u odgovoru.
  *
+ * OPSEG NIJE VRIJEDNOST (2026-11-29): `deep` ne bira font ni prored, nego hoce li se profilna
+ * vrijednost primijeniti i na izravno (rucno) oblikovanje u odlomcima, a ne samo na stil. Zamjena
+ * klijentovih parametara pecenima brisala je i tu zastavicu, pa serverski popravak u 342 od 449
+ * sintetskih slucajeva nije primao font, velicinu, prored ni poravnanje. Zato se iz zahtjeva cita
+ * TOCNO jedna booleova opcija (`deep === true`), samo za fixere koji je razumiju; vrijednosti i
+ * dalje dolaze iskljucivo iz profila. Server je NE ukljucuje sam: korisnik je u sucelju moze
+ * iskljuciti (RE-35: serverski put je jednom prisilno ukljucivao deep bez ijedne rijeci u copyju).
+ *
  * Bez tezih ovisnosti (samo JSON), da se moze uvesti i u Deno Edge funkciju.
  */
 import authorityRaw from '../../data/generated/repair-params-by-profile.json' with { type: 'json' };
@@ -34,8 +42,25 @@ export type ParamAuthorityMap = Record<string, Record<string, AuthoritativeParam
 
 export const PARAM_AUTHORITY = authorityRaw as unknown as ParamAuthorityMap;
 
-/** Odakle je stvarno dosla vrijednost primijenjenog popravka. */
-export type ParamSource = 'profile' | 'client';
+/**
+ * Fixeri kojima `params.deep` siri OPSEG primjene na izravno oblikovanje. Mora biti jednak
+ * `DEEP_CAPABLE` iz `default-selection.ts` (gard u tests/repair-server-deep.test.ts); ovdje je
+ * zasebna kopija jer `default-selection.ts` uvozi bez `.ts` nastavka, pa ga Deno ne bi ucitao.
+ */
+export const DEEP_SCOPE_FIXERS: ReadonlySet<string> = new Set([
+  'font-fixer',
+  'line-spacing-fixer',
+  'alignment-fixer',
+  'paragraph-spacing-fixer',
+  'footnote-spacing-fixer',
+]);
+
+/**
+ * Odakle je stvarno dosla vrijednost primijenjenog popravka. 'mentor-override' znaci da fakultetsko
+ * pravilo postoji, ali je zahtjev izricito oznacen kao mentorova iznimka i vrijednost je prosla
+ * granice iz `MENTOR_OVERRIDE_BOUNDS`.
+ */
+export type ParamSource = 'profile' | 'client' | 'mentor-override';
 
 export interface ResolvedParams {
   params: Record<string, unknown>;
@@ -59,10 +84,111 @@ export function resolveParams(
   if (!entry || entry.f !== fixerId) return { params: clientParams, source: 'client' };
   // Klijentovi parametri se NE spajaju preko profilnih: spajanje bi vratilo upravo rupu koju ovo
   // zatvara (klijent bi dopisao kljuc koji profil ne propisuje).
-  return { params: { ...entry.p }, source: 'profile' };
+  const params: Record<string, unknown> = { ...entry.p };
+  // Jedina iznimka je opseg: stroga istina (ne 'true' ni 1), samo za fixer koji je cita, i nikad
+  // preko pecenog `deep` (footnote-typography ga nosi sam, klijent ga ne moze ni ukloniti).
+  if (clientParams.deep === true && DEEP_SCOPE_FIXERS.has(fixerId) && !('deep' in params)) params.deep = true;
+  return { params, source: 'profile' };
 }
 
 /** Ima li ovaj profil ijedno pravilo s pecenom vrijednoscu (za dijagnostiku i testove). */
 export function hasParamAuthority(profileRef: string | null | undefined): boolean {
   return !!profileRef && !!PARAM_AUTHORITY[profileRef];
 }
+
+/**
+ * MENTOROVA IZNIMKA NA SERVERU (2026-12-09).
+ *
+ * Analiza boduje prema mentorovim vrijednostima kad korisnik ukljuci mentorov propis
+ * (`composeAnalysisProfile`, src/profiles/compose-profile.ts), a klijent ih salje u zahtjevu
+ * popravka (src/ui/repair-items.ts, `mentorOverrideParams`) uz oznaku `mentorOverride: true`.
+ * `resolveParams` ih je ipak zamjenjivao fakultetskima, pa je placeni popravak vracao dokument na
+ * vrijednost koju je mentor izricito zamijenio.
+ *
+ * Klijentova vrijednost zamjenjuje fakultetsku SAMO kad vrijedi sve troje:
+ *  1. zahtjev je izricito oznacen (`mentorOverride === true`, ne 'true' ni 1),
+ *  2. fakultetski zapis postoji i pripada istom fixeru (inace vrijedi dosadasnji put),
+ *  3. dimenzija je jedna od cetiri mentorove i SVAKA trazena vrijednost prolazi granice.
+ * Inace ostaje fakultetska vrijednost, cijela: djelomicna zamjena (npr. tri margine mentora i
+ * jedna fakultetska) bila bi kombinacija koju nitko nije propisao.
+ *
+ * Granice su konzervativne i jednake rasponu polja u sucelju gdje ono postoji (rad/index.html:
+ * prored 1 do 3, margine 1 do 5 cm); velicina je uza od polja (8 do 16 pt). Font mora biti iz skupa
+ * fontova koje propisuje ijedan verificirani profil (pecena projekcija), pa slobodan unos ne moze
+ * podmetnuti proizvoljan font. Mentorova vrijednost je TOCNA: fakultetski dopusteni popisi
+ * (`fontNameAllowed`, `fontSizeAllowedPt`) i `minimum` margina ne putuju uz nju.
+ */
+const MENTOR_OVERRIDE_BOUNDS = {
+  fontSizePt: { min: 8, max: 16 },
+  multiplier: { min: 1, max: 3 },
+  marginCm: { min: 1, max: 5 },
+} as const;
+
+const MARGIN_KEYS = ['top', 'right', 'bottom', 'left'] as const;
+
+/** Kljucevi vrijednosti koje mentor smije propisati, po fixeru. */
+const MENTOR_VALUE_KEYS: Readonly<Record<string, readonly string[]>> = {
+  'font-fixer': ['fontName', 'fontSizePt'],
+  'line-spacing-fixer': ['multiplier'],
+  'margins-fixer': MARGIN_KEYS,
+};
+
+/** Fontovi koje propisuje ijedan verificirani profil; kljuc je naziv malim slovima. */
+function collectProfileFonts(): Map<string, string> {
+  const fonts = new Map<string, string>();
+  const add = (name: unknown) => {
+    if (typeof name === 'string' && name.trim() !== '') fonts.set(name.trim().toLowerCase(), name.trim());
+  };
+  for (const rules of Object.values(PARAM_AUTHORITY)) {
+    for (const entry of Object.values(rules)) {
+      if (entry.f !== 'font-fixer') continue;
+      add(entry.p.fontName);
+      if (Array.isArray(entry.p.fontNameAllowed)) entry.p.fontNameAllowed.forEach(add);
+    }
+  }
+  return fonts;
+}
+
+const MENTOR_ALLOWED_FONTS: ReadonlyMap<string, string> = collectProfileFonts();
+
+const inRange = (value: unknown, range: { min: number; max: number }): value is number =>
+  typeof value === 'number' && Number.isFinite(value) && value >= range.min && value <= range.max;
+
+/** Kanonska mentorova vrijednost jednog kljuca, ili `undefined` kad ne prolazi granice. */
+function mentorValue(key: string, value: unknown): string | number | undefined {
+  if (key === 'fontName') return typeof value === 'string' ? MENTOR_ALLOWED_FONTS.get(value.trim().toLowerCase()) : undefined;
+  if (key === 'fontSizePt') return inRange(value, MENTOR_OVERRIDE_BOUNDS.fontSizePt) ? value : undefined;
+  if (key === 'multiplier') return inRange(value, MENTOR_OVERRIDE_BOUNDS.multiplier) ? value : undefined;
+  return inRange(value, MENTOR_OVERRIDE_BOUNDS.marginCm) ? value : undefined;
+}
+
+/**
+ * Parametri zahtjeva kako ih server primjenjuje: `resolveParams`, osim kad je zahtjev izricito
+ * mentorova iznimka i vrijednost prolazi granice (vidi gore).
+ */
+export function resolveRequestParams(
+  profileRef: string | null | undefined,
+  ruleId: string,
+  fixerId: string,
+  clientParams: Record<string, unknown>,
+  mentorOverride: unknown,
+): ResolvedParams {
+  const resolved = resolveParams(profileRef, ruleId, fixerId, clientParams);
+  if (mentorOverride !== true || resolved.source !== 'profile') return resolved;
+  const valueKeys = MENTOR_VALUE_KEYS[fixerId];
+  if (!valueKeys) return resolved;
+  // Dimenziju odredjuje fakultetski zapis (font ili velicina pod istim fixerom); margine mentor
+  // propisuje sve cetiri, i kad fakultet propisuje samo neke.
+  const required = fixerId === 'margins-fixer' ? valueKeys : valueKeys.filter((key) => key in resolved.params);
+  if (!required.length) return resolved;
+  const params: Record<string, unknown> = {};
+  for (const key of required) {
+    const value = mentorValue(key, clientParams[key]);
+    if (value === undefined) return resolved;
+    params[key] = value;
+  }
+  // Opseg ostaje onakav kakav ga je razrijesio `resolveParams`.
+  if (resolved.params.deep === true) params.deep = true;
+  return { params, source: 'mentor-override' };
+}
+

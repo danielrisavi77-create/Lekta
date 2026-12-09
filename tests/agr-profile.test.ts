@@ -16,9 +16,9 @@ const agr = VERIFIED_PROFILES_WITH_DRAFTS.find(
 ) as unknown as ThesisProfile | undefined;
 
 describe('AGR (Agronomski fakultet, diplomski): produkcijski profil', () => {
-  it('profil je registriran i ima 9 ruleEntries iz fan-out drafta', () => {
+  it('profil je registriran i ima 10 ruleEntries iz fan-out drafta', () => {
     expect(agr).toBeDefined();
-    expect(agr!.ruleEntries).toHaveLength(9);
+    expect(agr!.ruleEntries).toHaveLength(10);
   });
 
   it('izvor je snapshotiran (moze potkrijepiti bodovano pravilo)', () => {
@@ -31,20 +31,20 @@ describe('AGR (Agronomski fakultet, diplomski): produkcijski profil', () => {
     expect(runVerificationGate([agr!], SOURCE_REGISTRY as SourceEntry[], { now: NOW })).toEqual([]);
   });
 
-  it('boduje se samo imperativno: numeracija stranica i sadrzaj (2 scored, 7 advisory)', () => {
+  it('boduje se samo imperativno: numeracija stranica, sadrzaj i justify iz predloska 2026 (3 scored, 7 advisory)', () => {
     const { scored, advisory } = computePublishedRules(agr!, SOURCE_REGISTRY as SourceEntry[]);
-    expect(scored.map((e) => e.checkId).sort()).toEqual(['page-numbers', 'toc']);
+    expect(scored.map((e) => e.checkId).sort()).toEqual(['justify', 'page-numbers', 'toc']);
     expect(advisory).toHaveLength(7);
     // Preporuke ostaju advisory iako imaju sluzbeni izvor i citat.
     expect(advisory.map((e) => e.checkId)).toContain('font-size');
     expect(advisory.map((e) => e.checkId)).toContain('margins');
   });
 
-  it('coverage celija: 2/7 strojno provjerljivih bodovano', () => {
+  it('coverage celija: 3/8 strojno provjerljivih bodovano', () => {
     const cell = computeCoverageCell(agr!, SOURCE_REGISTRY as SourceEntry[]);
-    expect(cell.scoredMachineCheckable).toBe(2);
-    expect(cell.machineCheckable).toBe(7);
-    expect(cell.lastVerified).toBe('2026-07-02');
+    expect(cell.scoredMachineCheckable).toBe(3);
+    expect(cell.machineCheckable).toBe(8);
+    expect(cell.lastVerified).toBe('2026-12-09');
   });
 });
 
@@ -81,7 +81,7 @@ describe('AGR zavrsni i doktorski: produkcijski profili (faculty kompletan)', ()
   const asProfile = (p: unknown) => p as unknown as ThesisProfile;
 
   it('oba profila registrirana s ruleEntries', () => {
-    expect(zavrsni?.ruleEntries).toHaveLength(9);
+    expect(zavrsni?.ruleEntries).toHaveLength(10);
     expect(doktorski?.ruleEntries).toHaveLength(8);
   });
 
@@ -97,9 +97,9 @@ describe('AGR zavrsni i doktorski: produkcijski profili (faculty kompletan)', ()
     ).toEqual([]);
   });
 
-  it('zavrsni: 2 scored (numeracija, sadrzaj), ostalo advisory (Preporuke)', () => {
+  it('zavrsni: 3 scored (numeracija, sadrzaj, justify iz predloska 2026), ostalo advisory (Preporuke)', () => {
     const { scored } = computePublishedRules(asProfile(zavrsni), SOURCE_REGISTRY as SourceEntry[]);
-    expect(scored.map((e) => e.checkId).sort()).toEqual(['page-numbers', 'toc']);
+    expect(scored.map((e) => e.checkId).sort()).toEqual(['justify', 'page-numbers', 'toc']);
   });
 
   it('doktorski: 6 scored (imperativna Postavke stranice), 2 advisory', () => {

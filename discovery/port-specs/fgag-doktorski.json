@@ -1,0 +1,61 @@
+{
+  "faculty": "fgag",
+  "institution": "unist",
+  "catalogPrograms": [
+    "Doktorski studij Gradjevinarstvo"
+  ],
+  "sources": [
+    {
+      "id": "fgag-obrazac1-tehnicka-obrada-doktorski-2016",
+      "kind": "template",
+      "title": "Obrazac 1 Tehnicka obrada doktorskog rada (disertacije), Protokol o izradi i obrani doktorskog rada (FGAG Split)",
+      "url": "https://gradst.unist.hr/LinkClick.aspx?fileticket=QWnMWNdOx4E%3d&tabid=736&portalid=9&mid=6642",
+      "publisher": "Fakultet gradevinarstva, arhitekture i geodezije Sveucilista u Splitu",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/fgag/fgag-obrazac1-tehnicka-obrada-doktorski-2016.doc",
+      "snapshotHash": "3575e753f953003fab6655fcc274b4b2b3e5c50f2c321bb1452b321fb0150e7c",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Predlozak izvadjen iz ZIP datoteke \"Protokol o izradi i obrani doktorskog rada\" s fakultetske stranice doktorskog studija (zip sadrzi OBRAZAC 1 do 4 i Protokol). Pravila su u tijelu predloska (\"Velicina pisma ... Velicina proreda u tekstu treba biti 1.5 redak\"). Datum je iz datoteke u ZIP-u (22.4.2016.). Pravilnik o doktorskom studiju Gradjevinarstvo 2024. je skeniran PDF (treba OCR) i nije citan; moze sadrzavati novija pravila. Format .doc: nema A4 ni margina u tekstu."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "fgag-doktorski",
+      "unitId": "fgag",
+      "programs": [
+        "Doktorski studij Gradjevinarstvo"
+      ],
+      "workTypes": [
+        "doctoral"
+      ],
+      "status": "partial",
+      "profileLabel": "Fakultet gradevinarstva, arhitekture i geodezije u Splitu, doktorski rad",
+      "verifiedAt": null,
+      "documentDate": "2016-04-22",
+      "rules": {
+        "size": [
+          12
+        ],
+        "spacing": 1.5
+      },
+      "facts": [],
+      "note": "Predlozak izvadjen iz ZIP datoteke \"Protokol o izradi i obrani doktorskog rada\" s fakultetske stranice doktorskog studija (zip sadrzi OBRAZAC 1 do 4 i Protokol). Pravila su u tijelu predloska (\"Velicina pisma ... Velicina proreda u tekstu treba biti 1.5 redak\"). Datum je iz datoteke u ZIP-u (22.4.2016.). Pravilnik o doktorskom studiju Gradjevinarstvo 2024. je skeniran PDF (treba OCR) i nije citan; moze sadrzavati novija pravila. Format .doc: nema A4 ni margina u tekstu. Nacrt: bodovanje nije odobreno.",
+      "sources": [
+        {
+          "title": "Obrazac 1 Tehnicka obrada doktorskog rada (disertacije), Protokol o izradi i obrani doktorskog rada (FGAG Split)",
+          "url": "https://gradst.unist.hr/LinkClick.aspx?fileticket=QWnMWNdOx4E%3d&tabid=736&portalid=9&mid=6642"
+        }
+      ],
+      "sourceHierarchy": [
+        "Obrazac 1 Tehnicka obrada doktorskog rada (disertacije), Protokol o izradi i obrani doktorskog rada (FGAG Split)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Prored",
+        "Velicina slova"
+      ],
+      "advisoryScope": []
+    }
+  ]
+}

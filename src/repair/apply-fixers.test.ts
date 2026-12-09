@@ -998,7 +998,7 @@ describe('applyFixers golden round-trip', () => {
       expect(result.changelog.map((c) => c.afterLabel)).toEqual(['Poravnanje broja stranice: desno']);
     });
 
-    it('footnote-typography-fixer s nevaljanim (non-finite) fontSizePt: velicina se preskace (fixer dira FootnoteText STIL u styles.xml, footnotes.xml je samo gate)', async () => {
+    it('footnote-typography-fixer s nevaljanim (non-finite) fontSizePt: velicina se preskace (bez deep fixer dira samo FootnoteText STIL u styles.xml, footnotes.xml je samo gate)', async () => {
       const enc = new TextEncoder();
       const documentXml = '<?xml version="1.0"?><w:document><w:body><w:p/></w:body></w:document>';
       const stylesXml =

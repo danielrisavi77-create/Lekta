@@ -7,7 +7,9 @@
  * statusa 'verified', max 1 po korisniku ikad; duplikat/odbijen bez nagrade.
  */
 
-const SLOT_WORK_TYPES = ['seminarski', 'zavrsni', 'diplomski', 'doktorski'];
+// specijalisticki: slot_specijalisticki postoji od 0207, a SQL grant_rulebook_reward (0006) prihvaca
+// svaku vrstu za koju postoji slot proizvod; isti popis hrani i klijentski checkout (M3).
+const SLOT_WORK_TYPES = ['seminarski', 'zavrsni', 'diplomski', 'specijalisticki', 'doktorski'];
 
 /** Slot proizvod za work_type, ili null ako work_type nije naplatni tip. */
 export function slotProductForWorkType(workType: string | null | undefined): string | null {

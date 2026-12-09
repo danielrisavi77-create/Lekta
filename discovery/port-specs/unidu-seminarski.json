@@ -1,0 +1,62 @@
+{
+  "faculty": "unidu",
+  "institution": "unidu",
+  "catalogPrograms": [
+    "Fakultet elektrotehnike i primijenjenog racunarstva (seminarski rad, Dubrovnik)"
+  ],
+  "sources": [],
+  "profiles": [
+    {
+      "id": "unidu-fepr-seminarski",
+      "unitId": "unidu",
+      "programs": [
+        "Fakultet elektrotehnike i primijenjenog racunarstva (seminarski rad, Dubrovnik)"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "Sveuciliste u Dubrovniku, FEPR, seminarski rad",
+      "verifiedAt": "2026-12-09",
+      "documentDate": "2024-10-01",
+      "rules": {
+        "checkFont": false,
+        "checkSize": false,
+        "checkSpacing": false,
+        "checkMargins": false,
+        "checkJustify": false,
+        "requireToc": true,
+        "requirePageNumbers": true,
+        "requiredSections": [
+          {
+            "key": "intro",
+            "label": "Uvod",
+            "terms": [
+              "Uvod"
+            ]
+          }
+        ]
+      },
+      "facts": [],
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 3 od 5 pravila (sadrzaj, numeracija stranica, Uvod). Ostaju draft: natpisi tablica i slika (dva unosa element-caption-rules, kompajler zamjenjuje vrijednost; razlog u noti pravila). Opseg: samo Fakultet elektrotehnike i primijenjenog racunarstva (predlozak za ocjenske radove 2024-10, izricito imenuje seminarski rad). Izvor unidu-fepr-predlozak-ocjenski-2024 je u registru od integracije grane val 1 st-du. Predlozak ne propisuje font, velicinu, prored ni margine, pa se te osi ne provjeravaju.",
+      "sources": [
+        {
+          "title": "Predlozak za ocjenske radove (seminarski, zavrsni, diplomski), FEPR, 2024-10",
+          "url": "https://www.unidu.hr/wp-content/plugins/quarascope/download.php?file=25910"
+        }
+      ],
+      "sourceHierarchy": [
+        "Predlozak za ocjenske radove (seminarski, zavrsni, diplomski), FEPR, 2024-10"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Automatski sadrzaj",
+        "Numeriranje stranica",
+        "Uvod",
+        "Natpis tablice iznad, slike ispod"
+      ],
+      "advisoryScope": []
+    }
+  ],
+  "ledger": []
+}

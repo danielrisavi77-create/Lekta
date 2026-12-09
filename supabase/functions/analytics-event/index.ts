@@ -8,7 +8,7 @@
 // upisanom retku; ip_hash se koristi SAMO prolazno za rate limit (claim_ip_rate_slot, 0022).
 //
 // deno-lint-ignore-file no-explicit-any
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.110.2';
+import { createClient } from 'npm:@supabase/supabase-js@2.110.2';
 import { corsHeadersFor } from '../_shared/cors.ts';
 import { hashClientIpSalted, requireTrustedClientIp } from '../_shared/hash-ip.ts';
 import { sanitizeAnalyticsEventData } from '../../../src/analytics/event-sanitizer.ts';

@@ -21,6 +21,10 @@
 // pa je rizik realno ogranicen na rucno/adversarijalno sastavljen docx, ne na prave studentske
 // radove. Puno rjesenje (kontekst navodnika kroz cijelu datoteku) je izvan opsega Faze 2.
 
+import { resolveTarget } from './target-constraint.ts';
+import { balancedRanges, readRunProperty } from './run-level.ts';
+import { displayedLatinFont, footnoteRunPattern } from './footnote-run.ts';
+
 export interface PatchResult {
   xml: string;
   applied: boolean;
@@ -101,13 +105,31 @@ function escapeXmlAttr(s: string): string {
 export function patchMargins(
   documentXml: string,
   marginsTwips: Partial<Record<'top' | 'right' | 'bottom' | 'left', number>>,
+  opts: { minimum?: boolean } = {},
 ): PatchResult {
   const attrUpdates: Record<string, string> = {};
   if (marginsTwips.top !== undefined) attrUpdates['w:top'] = String(marginsTwips.top);
   if (marginsTwips.right !== undefined) attrUpdates['w:right'] = String(marginsTwips.right);
   if (marginsTwips.bottom !== undefined) attrUpdates['w:bottom'] = String(marginsTwips.bottom);
   if (marginsTwips.left !== undefined) attrUpdates['w:left'] = String(marginsTwips.left);
-  return patchTagAttributes(documentXml, /<w:pgMar\b[^>]*\/?>/, attrUpdates);
+  if (!opts.minimum) return patchTagAttributes(documentXml, /<w:pgMar\b[^>]*\/?>/, attrUpdates);
+  /**
+   * Propis "NAJMANJE X cm" (`marginsMinimum`): svaka strana SVAKE sekcije dize se samo ako je ispod
+   * najmanje vrijednosti. Do 2026-11-29 su se propisane margine upisivale kao tocne, pa je lijeva
+   * margina od 3,5 cm (prihvacena u analizi) spustana na 2,5, a polozena ili naslovna sekcija sa
+   * sirim rubovima gubila ih je.
+   */
+  return patchTagAttributes(documentXml, /<w:pgMar\b[^>]*\/?>/, (tag) => {
+    const updates: Record<string, string> = {};
+    for (const [attr, value] of Object.entries(attrUpdates)) {
+      const current = new RegExp(`${escapeRegex(attr)}="(-?\\d+)"`).exec(tag)?.[1];
+      // Nepoznata ili nebrojcana zatecena vrijednost: isti ishod kao tocno pravilo (upisi najmanju).
+      if (current === undefined || resolveTarget(Number(current), { kind: 'min', value: Number(value) }) !== null) {
+        updates[attr] = value;
+      }
+    }
+    return Object.keys(updates).length ? updates : null;
+  });
 }
 
 // Tolerancija za prepoznavanje "ista stranica, druga orijentacija" (~0,7 cm u twipsima). Namjerno
@@ -693,6 +715,52 @@ export function resolveBodyParagraphStyleId(documentXml: string, stylesXml: stri
   return best && bestWeight / total >= BODY_STYLE_MIN_SHARE ? best : null;
 }
 
+/**
+ * Prva ne-null vrijednost `read` nad stilom `styleId` i njegovim lancem `w:basedOn`; `read` dobiva
+ * blok stila s maskiranim `maskTag`. Zadani odlomni stil nalazi se i po imenu. `null` kad lanac
+ * nista ne daje (pozivatelj tada cita `docDefaults`).
+ */
+function walkStyleChain(stylesXml: string, styleId: string, maskTag: string, read: (own: string) => string | null): string | null {
+  const defaultId = resolveDefaultParagraphStyleId(stylesXml);
+  const seen = new Set<string>();
+  let id: string | null = styleId;
+  // Lanac je u praksi kratak; ogranicenje stiti od ciklusa `basedOn` u pokvarenom dokumentu.
+  while (id && !seen.has(id) && seen.size < 16) {
+    seen.add(id);
+    const style = findStyleBlock(stylesXml, id) ?? (id === defaultId ? findStyleByIdOrName(stylesXml, id, DEFAULT_PARAGRAPH_NAME_RE) : null);
+    if (!style) break;
+    const own = maskElement(style.block, maskTag);
+    const value = read(own);
+    if (value !== null) return value;
+    id = /<w:basedOn\b[^>]*w:val="([^"]*)"/.exec(own)?.[1] ?? null;
+  }
+  return null;
+}
+
+/**
+ * Vrijednost svojstva runa (velicina u half-pointima ili latinicni font) koju stil `styleId` STVARNO
+ * daje tekstu: vlastiti `w:rPr` stila, zatim lanac `w:basedOn`, zatim `docDefaults`. `null` kad
+ * nigdje nije zapisano (tada vrijednost nije poznata i popravak ne smije pretpostaviti da je ispravna).
+ *
+ * Koristi je popravak da vrijednost koju pravilo vec prihvaca ne dira (vidi `target-constraint.ts`).
+ */
+export function styleRunProperty(stylesXml: string, styleId: string, property: 'size' | 'font'): string | null {
+  return styleRunValue(stylesXml, styleId, (rPr) => readRunProperty(rPr, property));
+}
+
+/** Kao `styleRunProperty`, ali s vlastitim citacem `w:rPr` bloka (npr. font uz prednost teme). */
+function styleRunValue(stylesXml: string, styleId: string, read: (rPr: string) => string | null): string | null {
+  // rPr paragraph-marka ugnjezden u pPr nije svojstvo teksta stila, pa se pPr maskira.
+  const fromChain = walkStyleChain(stylesXml, styleId, 'w:pPr', (own) => {
+    const rPr = /<w:rPr\b[^>]*>[\s\S]*?<\/w:rPr>/.exec(own)?.[0];
+    return rPr ? read(rPr) : null;
+  });
+  if (fromChain !== null) return fromChain;
+  const docDefaults = /<w:docDefaults>[\s\S]*?<\/w:docDefaults>/.exec(stylesXml)?.[0];
+  const rPrDefault = docDefaults ? /<w:rPrDefault\b[^>]*>[\s\S]*?<\/w:rPrDefault>/.exec(docDefaults)?.[0] : undefined;
+  return rPrDefault ? read(rPrDefault) : null;
+}
+
 export function patchDefaultSpacing(
   stylesXml: string,
   lineTwips: number,
@@ -1089,16 +1157,36 @@ function removeDecodedPrefix(raw: string, count: number): string {
   return raw.slice(offset);
 }
 
+/**
+ * Tekst runa i tabulator runa (`<w:tab/>` bez atributa). Tab-stop u `w:pPr/w:tabs` uvijek nosi
+ * `w:val` i `w:pos`, pa ga ovaj izraz ne hvata.
+ */
+const HEADING_TEXT_TOKEN = /<w:t\b([^>]*)>([\s\S]*?)<\/w:t>|<w:tab\s*\/>/g;
+
+/**
+ * Skida rucni broj s pocetka naslova.
+ *
+ * `<w:tab/>` je dio vidljivog teksta: Wordov standardni rucno numerirani naslov je `1.<w:tab/>Uvod`.
+ * Do 2026-12-09 se citao samo `<w:t>`, pa je prefiks izgledao kao "1.Uvod" bez razmaka i nije se
+ * skidao, a Word numeracija je ipak dodana: naslov je nakon popravka glasio "1. 1.<tab>Uvod".
+ * Analiza za isti odlomak vidi "1.\tUvod" i trazi uklanjanje, pa tabulator iz prefiksa odlazi
+ * zajedno s brojem.
+ */
 function stripManualHeadingNumbering(paragraphXml: string): { xml: string; applied: boolean } {
-  const textNodes = [...paragraphXml.matchAll(/<w:t\b[^>]*>([\s\S]*?)<\/w:t>/g)];
-  if (!textNodes.length) return { xml: paragraphXml, applied: false };
-  const visible = textNodes.map((match) => decodeXmlText(match[1])).join('');
+  const tokens = [...paragraphXml.matchAll(HEADING_TEXT_TOKEN)];
+  if (!tokens.some((match) => match[2] !== undefined)) return { xml: paragraphXml, applied: false };
+  const visible = tokens.map((match) => (match[2] === undefined ? '\t' : decodeXmlText(match[2]))).join('');
   const prefix = visible.match(/^\s*((?:(?:\d+\.){1,8}\d*|[IVXLCDM]+)(?:[.)])?)\s+/i);
   if (!prefix) return { xml: paragraphXml, applied: false };
   let remaining = prefix[0].length;
   let applied = false;
-  const xml = paragraphXml.replace(/<w:t\b([^>]*)>([\s\S]*?)<\/w:t>/g, (node, attributes: string, raw: string) => {
+  const xml = paragraphXml.replace(HEADING_TEXT_TOKEN, (node, attributes: string | undefined, raw: string | undefined) => {
     if (remaining <= 0) return node;
+    if (raw === undefined) {
+      remaining -= 1;
+      applied = true;
+      return '';
+    }
     const decodedLength = Array.from(decodeXmlText(raw)).length;
     const remove = Math.min(remaining, decodedLength);
     remaining -= remove;
@@ -1119,7 +1207,9 @@ function patchHeadingParagraph(
   const pPr = withContainer(
     paragraphXml,
     'w:pPr',
-    CT_PPR_ORDER,
+    // Red djece ODLOMKA (CT_P), ne svojstava: w:pPr je prvo dijete. S CT_PPR_ORDER novi w:pPr
+    // zavrsavao je iza runova (audit 2026-12-09, manual-toc.docx).
+    ['w:pPr'],
     ['w:rPr'],
     (inner) => upsertChild(inner, 'w:pStyle', { 'w:val': pStyle }, CT_PPR_ORDER, ['w:rPr']),
   );
@@ -1279,29 +1369,45 @@ export function ensureHeadingNumbering(
 export function patchHeadingParagraphs(
   documentXml: string,
   targets: HeadingParagraphTarget[],
-): { xml: string; applied: boolean; changed: number } {
-  if (!targets.length) return { xml: documentXml, applied: false, changed: 0 };
+): { xml: string; applied: boolean; changed: number; inTextBox: number } {
+  if (!targets.length) return { xml: documentXml, applied: false, changed: 0, inTextBox: 0 };
   const ranges = paragraphRanges(documentXml);
+  /**
+   * Tekstualni okvir (`w:txbxContent`) nije naslov poglavlja i popravak naslova ga ne dira.
+   *
+   * Do 2026-12-09 je meta unutar okvira dobivala `HeadingN` (i ulazila u sadrzaj), a meta u
+   * odlomku koji SIDRI okvir mijenjala je i runove okvira: brisanje izravnog fonta i velicine te
+   * skidanje rucnog broja islo je regexom preko cijelog bloka, ukljucujuci ugnijezdeni okvir.
+   * Zato se meta u okviru preskace, a okviri unutar ciljanog odlomka se za vrijeme izmjene
+   * zamjenjuju zamjenskim oznakama i vracaju netaknuti.
+   */
+  const textBoxes = balancedRanges(documentXml, 'w:txbxContent');
+  const insideTextBox = (start: number) => textBoxes.some(([open, close]) => start > open && start < close);
   let xml = documentXml;
   let changed = 0;
+  let inTextBox = 0;
   // Apply from the end so earlier offsets remain valid.
   for (const target of [...targets].sort((a, b) => b.paragraphIndex - a.paragraphIndex)) {
     if (!Number.isInteger(target.paragraphIndex) || target.paragraphIndex < 1) continue;
     const range = ranges[target.paragraphIndex - 1];
     if (!range) continue;
-    const block = documentXml.slice(range.start, range.end);
+    if (insideTextBox(range.start)) { inTextBox += 1; continue; }
+    const original = documentXml.slice(range.start, range.end);
+    const nested = balancedRanges(original, 'w:txbxContent').map(([open, close]) => original.slice(open, close));
+    let block = original;
+    nested.forEach((box, index) => { block = block.replace(box, `<lekta-okvir-${index}/>`); });
     const result = patchHeadingParagraph(block, target);
     const numbered = addHeadingNumbering(result.xml, target);
     if (!result.applied && !numbered.applied) continue;
-    const nextXml = numbered.xml;
-    const delta = nextXml.length - block.length;
+    const nextXml = numbered.xml.replace(/<lekta-okvir-(\d+)\/>/g, (_m, index: string) => nested[Number(index)]);
+    const delta = nextXml.length - original.length;
     xml = xml.slice(0, range.start) + nextXml + xml.slice(range.end);
     if (delta !== 0) {
       // Ranges are based on the original XML and are processed backwards, so no offset update is needed.
     }
     changed += 1;
   }
-  return { xml, applied: changed > 0, changed };
+  return { xml, applied: changed > 0, changed, inTextBox };
 }
 
 /**
@@ -1408,6 +1514,225 @@ export function patchFootnoteTypography(
   if (update.alignJustify) foundAttrs['poravnanje'] = true;
   if (!changed) return { ...NO_OP, xml: stylesXml, found: foundAttrs };
   return { xml: stylesXml.slice(0, found.start) + block + stylesXml.slice(found.end), applied: true, before, after, found: foundAttrs };
+}
+
+// === Fusnote u stilu koji nije FootnoteText ===
+//
+// `patchFootnoteTypography` pise stil `FootnoteText`, a duboko ciscenje (`stripDirectFormatting` uz
+// `allowedStyleId: 'FootnoteText'`) preskace svaki odlomak s DRUGIM `w:pStyle`. Fusnote iz
+// LibreOfficea i predlozaka cesto nose `BodyText` (izmjereno na 14 `docx-authored` radova), pa im
+// velicina dolazi iz tog stila: popravak je javljao `already-ok` ili mijenjao stil koji te fusnote ne
+// citaju, a `footnote.format` je ostajao crven (repair-net, 2026-11-29: `footnote-typography-fixer`
+// trazen 2 puta, promijenio 0).
+//
+// Stil takvog odlomka se NE mijenja: `BodyText` dijeli tijelo rada, a prebacivanje na `FootnoteText`
+// bi uz trazenu dimenziju povuklo i sve ostale (uvlaku, velicinu koju pravilo vec prihvaca). Umjesto
+// toga se upisuje IZRAVNO, i to samo trazena dimenzija i samo gdje se djelotvorna vrijednost razlikuje.
+// Tekst, runovi sa znakovnim stilom (`w:rStyle`, npr. oznaka fusnote) i separatori ostaju netaknuti.
+
+const SEPARATOR_FOOTNOTE_RE = /\bw:type="(?:separator|continuationSeparator|continuationNotice)"/;
+const NOTE_PARAGRAPH_RE = /<w:p(?:\s[^>]*[^/>])?>[\s\S]*?<\/w:p>/g;
+
+interface NoteParagraph {
+  start: number;
+  end: number;
+  xml: string;
+  /** Izravni `w:pStyle` odlomka; `null` kad ga nema. */
+  styleId: string | null;
+  /** Fusnota s tekstualnim okvirom ili `w:sdt`: regex granice odlomka tu nisu pouzdane. */
+  guarded: boolean;
+}
+
+/** Odlomci SADRZAJA fusnota (separatori su izostavljeni), s pozicijom u `footnotesXml`. */
+function footnoteContentParagraphs(footnotesXml: string): NoteParagraph[] {
+  const out: NoteParagraph[] = [];
+  for (const note of footnotesXml.matchAll(/<w:footnote\b([^>]*)>([\s\S]*?)<\/w:footnote>/g)) {
+    if (SEPARATOR_FOOTNOTE_RE.test(note[1])) continue;
+    const bodyStart = (note.index ?? 0) + note[0].indexOf('>') + 1;
+    const guarded = /<w:txbxContent\b|<w:sdt\b/.test(note[2]);
+    for (const p of note[2].matchAll(NOTE_PARAGRAPH_RE)) {
+      const start = bodyStart + (p.index ?? 0);
+      const styleId = /^<w:p\b[^>]*>\s*<w:pPr\b[^>]*>\s*<w:pStyle\b[^>]*w:val="([^"]*)"/.exec(p[0])?.[1] ?? null;
+      out.push({ start, end: start + p[0].length, xml: p[0], styleId, guarded });
+    }
+  }
+  return out;
+}
+
+function noteRunTextWeight(run: string): number {
+  return [...run.matchAll(/<w:t\b[^>]*>([\s\S]*?)<\/w:t>/g)].map((t) => t[1]).join('').trim().length;
+}
+
+/**
+ * Dominantna DJELOTVORNA vrijednost teksta fusnota (velicina u half-pointima ili font), tezinom
+ * duljine teksta kao analiza (`footnoteSizeMap`). Tekst bez izravne vrijednosti dobiva vrijednost
+ * stila SVOG odlomka; odlomak bez `w:pStyle` cita `FootnoteText`, kao i dosadasnje mjerenje.
+ * `null` kad vrijednost nigdje nije zapisana.
+ */
+export function dominantFootnoteRunProperty(
+  footnotesXml: string,
+  stylesXml: string,
+  property: 'size' | 'font',
+): string | null {
+  const inherited = new Map<string, string | null>();
+  const fromStyle = (id: string): string | null => {
+    if (!inherited.has(id)) inherited.set(id, styleRunProperty(stylesXml, id, property));
+    return inherited.get(id) ?? null;
+  };
+  const weights = new Map<string | null, number>();
+  for (const p of footnoteContentParagraphs(footnotesXml)) {
+    for (const run of p.xml.matchAll(footnoteRunPattern())) {
+      const weight = noteRunTextWeight(run[0]);
+      if (!weight) continue;
+      const value = readRunProperty(run[0], property) ?? fromStyle(p.styleId ?? 'FootnoteText');
+      weights.set(value, (weights.get(value) ?? 0) + weight);
+    }
+  }
+  // Prvi najtezi pobjeduje (stroga usporedba), kao i dominanta u analizi.
+  let best: [string | null, number] = [null, 0];
+  for (const entry of weights) if (entry[1] > best[1]) best = entry;
+  return best[0];
+}
+
+/** Izravno dijete `child` u `w:pPr` stila, kroz lanac `w:basedOn`, pa `docDefaults`. */
+function styleParagraphChild(stylesXml: string, styleId: string, child: string): string | null {
+  const fromChain = walkStyleChain(stylesXml, styleId, 'w:rPr', (own) => {
+    const pPr = /<w:pPr\b[^>]*>([\s\S]*?)<\/w:pPr>/.exec(own)?.[1];
+    return pPr ? findDirectChild(pPr, child, ['w:rPr', 'w:pPrChange'])?.tag ?? null : null;
+  });
+  if (fromChain !== null) return fromChain;
+  const docDefaults = /<w:docDefaults>[\s\S]*?<\/w:docDefaults>/.exec(stylesXml)?.[0];
+  const pPrDefault = docDefaults ? /<w:pPrDefault\b[^>]*>([\s\S]*?)<\/w:pPrDefault>/.exec(docDefaults)?.[1] : undefined;
+  return pPrDefault ? findDirectChild(pPrDefault, child, ['w:rPr'])?.tag ?? null : null;
+}
+
+/** Izravno dijete `child` u ZIVOM `w:pPr` odlomka (stari snimak iz `w:pPrChange` se ne cita). */
+function directParagraphChild(paragraph: string, child: string): string | null {
+  const probe = maskAll(paragraph, ['w:pPrChange']);
+  const m = /^<w:p\b[^>]*>\s*<w:pPr\b[^>]*>([\s\S]*?)<\/w:pPr>/.exec(probe);
+  if (!m) return null;
+  const innerStart = m[0].length - m[1].length - '</w:pPr>'.length;
+  return findDirectChild(paragraph.slice(innerStart, innerStart + m[1].length), child, ['w:rPr', 'w:pPrChange'])?.tag ?? null;
+}
+
+function attrOf(tag: string | null, name: string): string | null {
+  return tag ? new RegExp(`\\s${escapeRegex(name)}="([^"]*)"`).exec(tag)?.[1] ?? null : null;
+}
+
+export interface ForeignFootnoteTarget {
+  fontName?: string;
+  sizeHalfPoints?: number;
+  /** Prored u dvjestocetrdesetinama uz `w:lineRule="auto"`. */
+  lineTwips?: number;
+  alignJustify?: boolean;
+}
+
+export interface ForeignFootnoteResult {
+  xml: string;
+  applied: boolean;
+  paragraphsTouched: number;
+  runsTouched: number;
+  /** Stilovi tako popravljenih odlomaka, za changelog. */
+  styleIds: string[];
+  before: Record<string, string>;
+  after: Record<string, string>;
+}
+
+/**
+ * Upisi trazene dimenzije IZRAVNO u odlomke fusnota ciji `w:pStyle` nije `FootnoteText` (vidi
+ * obrazlozenje iznad). Djelotvorna vrijednost racuna se iz `stylesXml` (pozivatelj salje VEC
+ * popravljene stilove), pa drugi prolaz ne nalazi razliku i ne mijenja nista.
+ */
+export function patchForeignStyledFootnotes(
+  footnotesXml: string,
+  stylesXml: string,
+  target: ForeignFootnoteTarget,
+): ForeignFootnoteResult {
+  const before: Record<string, string> = {};
+  const after: Record<string, string> = {};
+  const styleIds = new Set<string>();
+  let paragraphsTouched = 0;
+  let runsTouched = 0;
+  const lower = (s: string) => s.trim().toLowerCase();
+  const edits: Array<{ start: number; end: number; xml: string }> = [];
+
+  for (const p of footnoteContentParagraphs(footnotesXml)) {
+    if (p.styleId === null || p.styleId === 'FootnoteText' || p.guarded) continue;
+    const styleId = p.styleId;
+    let xml = p.xml;
+
+    if (target.lineTwips !== undefined) {
+      const direct = directParagraphChild(xml, 'w:spacing');
+      const tag = attrOf(direct, 'w:line') !== null ? direct : styleParagraphChild(stylesXml, styleId, 'w:spacing');
+      const line = attrOf(tag, 'w:line');
+      const rule = attrOf(tag, 'w:lineRule') ?? 'auto';
+      if (line !== String(target.lineTwips) || rule !== 'auto') {
+        const res = withContainer(xml, 'w:pPr', ['w:pPr'], [], (inner) =>
+          upsertChild(inner, 'w:spacing', { 'w:line': String(target.lineTwips), 'w:lineRule': 'auto' }, CT_PPR_ORDER, ['w:rPr']));
+        if (res.changed) {
+          xml = res.inner;
+          before['w:line'] ??= line ?? '';
+          after['w:line'] = String(target.lineTwips);
+        }
+      }
+    }
+
+    if (target.alignJustify) {
+      const jc = attrOf(directParagraphChild(xml, 'w:jc') ?? styleParagraphChild(stylesXml, styleId, 'w:jc'), 'w:val');
+      if (jc !== 'both') {
+        const res = withContainer(xml, 'w:pPr', ['w:pPr'], [], (inner) =>
+          upsertChild(inner, 'w:jc', { 'w:val': 'both' }, CT_PPR_ORDER, ['w:rPr']));
+        if (res.changed) {
+          xml = res.inner;
+          before['poravnanje'] ??= jc ?? '';
+          after['poravnanje'] = 'both';
+        }
+      }
+    }
+
+    let runs = 0;
+    if (target.fontName !== undefined || target.sizeHalfPoints !== undefined) {
+      const styleFont = styleRunValue(stylesXml, styleId, displayedLatinFont);
+      const styleSize = styleRunProperty(stylesXml, styleId, 'size');
+      xml = xml.replace(footnoteRunPattern(), (run) => {
+        if (/<w:rStyle\b/.test(run) || !noteRunTextWeight(run)) return run;
+        // Tema (na runu ili naslijedjena) pobjeduje doslovno ime, pa "isti font" uz temu nije isti.
+        const font = displayedLatinFont(run) ?? styleFont;
+        const size = readRunProperty(run, 'size') ?? styleSize;
+        const fixFont = target.fontName !== undefined && (font === null || lower(font) !== lower(target.fontName));
+        const fixSize = target.sizeHalfPoints !== undefined && size !== String(target.sizeHalfPoints);
+        if (!fixFont && !fixSize) return run;
+        const res = withContainer(run, 'w:rPr', ['w:rPr'], [], (inner) => {
+          let cur = inner;
+          let changed = false;
+          if (fixFont && target.fontName !== undefined) {
+            const r = upsertChild(cur, 'w:rFonts', { 'w:ascii': target.fontName, 'w:hAnsi': target.fontName },
+              CT_RPR_ORDER, [], ['w:asciiTheme', 'w:hAnsiTheme']);
+            if (r.changed) { cur = r.inner; changed = true; before['font'] ??= font ?? ''; after['font'] = target.fontName; }
+          }
+          if (fixSize && target.sizeHalfPoints !== undefined) {
+            const r = upsertChild(cur, 'w:sz', { 'w:val': String(target.sizeHalfPoints) }, CT_RPR_ORDER, []);
+            if (r.changed) { cur = r.inner; changed = true; before['velicina'] ??= size ?? ''; after['velicina'] = String(target.sizeHalfPoints); }
+          }
+          return { inner: cur, changed, before: {}, after: {} };
+        });
+        if (!res.changed) return run;
+        runs += 1;
+        return res.inner;
+      });
+    }
+
+    if (xml !== p.xml) {
+      edits.push({ start: p.start, end: p.end, xml });
+      paragraphsTouched += 1;
+      runsTouched += runs;
+      styleIds.add(styleId);
+    }
+  }
+
+  let xml = footnotesXml;
+  for (let i = edits.length - 1; i >= 0; i -= 1) xml = xml.slice(0, edits[i].start) + edits[i].xml + xml.slice(edits[i].end);
+  return { xml, applied: edits.length > 0, paragraphsTouched, runsTouched, styleIds: [...styleIds], before, after };
 }
 
 export function patchDefaultAlignment(stylesXml: string, val: string, bodyStyleId?: string | null): PatchResult {
@@ -1863,6 +2188,21 @@ export function withAddedAttribute(openingTag: string, attribute: string): strin
   return /\/>$/.test(openingTag)
     ? openingTag.replace(/\s*\/>$/, ` ${attribute}/>`)
     : openingTag.replace(/>$/, ` ${attribute}>`);
+}
+
+/**
+ * `word/settings.xml` s `<w:updateFields w:val="true"/>`: Word pri otvaranju osvjezi polja oznacena
+ * s `w:dirty`. Vraca ISTI niz kad je postavka vec ukljucena, `null` kad korijen `w:settings` nije
+ * prepoznat. Dijele ga `field-integrity-fixer` i `toc-field-fixer`.
+ */
+export function withUpdateFieldsOnOpen(settings: string): string | null {
+  if (/<w:updateFields\b/i.test(settings)) {
+    return /<w:updateFields\b[^>]*w:val=["']true["']/i.test(settings) ? settings : settings.replace(/<w:updateFields\b[^>]*>/i, '<w:updateFields w:val="true"/>');
+  }
+  const close = settings.lastIndexOf('</w:settings>');
+  if (close >= 0) return `${settings.slice(0, close)}<w:updateFields w:val="true"/>${settings.slice(close)}`;
+  if (!/<w:settings\b[^>]*\/>/i.test(settings)) return null;
+  return settings.replace(/<w:settings\b([^>]*)\/>/i, '<w:settings$1><w:updateFields w:val="true"/></w:settings>');
 }
 
 /** Označi postojeće TOC polje za osvježavanje nakon promjene Heading stilova. */

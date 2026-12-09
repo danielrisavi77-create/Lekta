@@ -25,7 +25,12 @@ describe('MEDRI sanitarno inženjerstvo, diplomski profil', () => {
     expect(entries.find((entry) => entry.checkId === 'font-size')?.value).toEqual([12]);
     expect(entries.find((entry) => entry.checkId === 'font')?.value).toEqual(['Times New Roman']);
     expect(entries.find((entry) => entry.checkId === 'page-count')?.value).toEqual({ min: 40, max: 90 });
-    expect(entries.every((entry) => entry.scored === false)).toBe(true);
-    expect(entries.filter((entry) => entry.checkId !== 'citation-style').every((entry) => entry.status === 'needs-recheck')).toBe(true);
+    // Do 2026-12-09 svi unosi su bili nebodovani (needs-recheck). Vlasnik je u sesiji 2026-12-09
+    // odobrio bodovanje nacrta vala 1, pa unosi sada nose verificirano bodovano stanje s datumom
+    // provjere, a profil ostaje djelomican (gore).
+    expect(entries.every((entry) => entry.scored === true && entry.status === 'verified')).toBe(true);
+    expect(entries.every((entry) => entry.lastVerified === '2026-12-09')).toBe(true);
+    expect((profile?.rules as Record<string, unknown> | undefined)?.pageMin).toBe(40);
+    expect((profile?.rules as Record<string, unknown> | undefined)?.pageMax).toBe(90);
   });
 });

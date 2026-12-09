@@ -46,8 +46,7 @@ values = _load("vdv", "scripts/verify-draft-values.py")
 def raw_source_text(path: Path) -> str | None:
     """Tekst izvora s OCUVANIM velikim slovima (za doslovan prepis), samo sazetih razmaka."""
     try:
-        import fitz
-        with fitz.open(path) as document:
+        with quotes.open_pdf(path) as document:
             text = "\n".join(page.get_text() for page in document)
     except Exception:
         return None

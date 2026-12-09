@@ -1,3 +1,5 @@
+@import './site-profile-drawer.css';
+
 /*
  * TRAKA I PODNOZJE KAO SUSTAV (ALIGNMENT Z15, prvi krug).
  *
@@ -114,6 +116,10 @@ header.site-chrome--scrolled {
    pilula dokumenta na 1180px sudarala s "Po fakultetu" i drugim odredistima. */
 .site-chrome[data-site-chrome="workspace"] .site-chrome__dests,
 .site-chrome[data-site-chrome="workspace"] .site-chrome__hairline { display: none; }
+/* IZBORNIK OSTAJE NA RADNOJ POVRSINI I NA DESKTOPU (PR #410, review): odredista su tu skrivena na
+   SVIM sirinama, a hamburger je opcenito samo ispod 820 px, pa misem iz `/rad/` nije bilo puta do
+   navigacije ni Kazala. List (`#mobileNav`) se otvara na svakoj sirini, pa je dovoljno pokazati gumb. */
+.site-chrome[data-site-chrome="workspace"][data-site-menu-wired] .site-chrome__burger { display: inline-flex; }
 
 .site-chrome__mid { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; min-width: 0; }
 /* SREDINA NA RADNOJ POVRSINI JE DVOREDNA (Z15, krug popravka): PRVI red pilula dokumenta (tocka +
@@ -221,33 +227,26 @@ header.site-chrome--scrolled {
 }
 .site-chrome__work:hover { color: var(--desk-ink); background: color-mix(in srgb, var(--desk-ink) 6%, transparent); }
 
-/* MJEDENA PLOCICA PROFILA. Ladica Z13 jos ne postoji, pa je gumb `aria-disabled` i nosi "Uskoro";
-   ponasanje se ne izmislja unaprijed. */
+/* Profil je aktivna postavka preglednika; crvena točka označava odabir. */
 .site-chrome__plate {
   display: inline-flex;
   align-items: center;
   gap: 8px;
   min-height: 24px;
   padding: 8px 10px;
-  background: linear-gradient(180deg, #C9A96A, #A98649);
-  color: #26221B;
-  border: 1px solid #6E5A34;
+  background: transparent;
+  color: var(--desk-ink);
+  border: 1px solid var(--desk-line);
   border-radius: 2px;
   font-family: var(--ui);
   font-size: 10.5px;
   letter-spacing: .04em;
   white-space: nowrap;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .35);
-}
-.site-chrome__plate[aria-disabled="true"] {
-  cursor: default;
-  background: color-mix(in srgb, var(--desk-ink) 5%, transparent);
-  color: var(--desk-muted);
-  border-color: var(--desk-line);
   box-shadow: none;
+  cursor: pointer;
 }
-.site-chrome__plate-dot { width: 6px; height: 6px; border-radius: 50%; background: #6E5A34; }
-.site-chrome__plate[aria-disabled="true"] .site-chrome__plate-dot { background: currentColor; opacity: .72; }
+.site-chrome__plate-dot { width: 7px; height: 7px; border: 1px solid var(--desk-muted); border-radius: 50%; background: transparent; }
+.site-chrome__plate[data-profile-selected] .site-chrome__plate-dot { border-color: var(--red); background: var(--red); }
 
 /* PECAT "Provjeri rad": jedna primarna radnja po ekranu, radius 2px, hover je podigne. */
 .site-chrome__stamp {
@@ -296,18 +295,38 @@ header.site-chrome--scrolled {
 
 .site-chrome__burger {
   display: none;
-  width: 36px;
+  width: auto;
   height: 36px;
   min-width: 24px;
   min-height: 24px;
-  place-items: center;
-  border: 1px solid var(--desk-line);
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 8px;
+  border: 0;
   border-radius: 2px;
   background: transparent;
   color: var(--desk-ink);
 }
+.site-chrome__burger-label { color: var(--desk-ink); font: 500 var(--fs-mono-label)/1.2 var(--mono); letter-spacing: .06em; }
 .site-chrome__burger-glif { display: grid; gap: 5px; width: 16px; }
 .site-chrome__burger-glif i { display: block; height: 1.5px; background: currentColor; }
+.site-chrome__burger-glif i:last-child { width: 10px; background: var(--red); }
+.site-chrome__command {
+  min-width: 92px;
+  min-height: 38px;
+  padding: 2px 12px;
+  border: 0;
+  border-bottom: 1px solid var(--desk-line);
+  background: transparent;
+  color: var(--desk-ink);
+  font: italic 400 21px/1.1 var(--display-serif);
+  --emph-weight: 400;
+  --emph-style: italic;
+  cursor: pointer;
+}
+.site-chrome__command:hover,.site-chrome__command:focus-visible { border-color: var(--red); }
+.site-chrome[data-site-chrome="workspace"] .site-chrome__command { display: none; }
 
 /* LAMPA: overlay boje CILJNE teme otkriva stol iz sredista gumba, zatim nestaje. Boja NIJE
    duplicirana ovdje (Z15 popravak F5): `data-theme` ciljne teme stoji na SAMOM overlayu
@@ -328,7 +347,7 @@ header.site-chrome--scrolled {
   to { clip-path: circle(160% at var(--lx, 90%) var(--ly, 40px)); }
 }
 
-/* MOBILNI LIST: pada na stol. Papir je svijetla ploha u OBJE teme, kao i svaki drugi list. */
+/* Izbornik: ladica s papirnatom podlogom; ista je na uskom i širokom zaslonu. */
 .site-chrome__sheet { display: none; }
 .site-chrome__sheet-eyebrow {
   font-family: var(--ui);
@@ -368,6 +387,15 @@ header.site-chrome--scrolled {
   --emph-weight: 400;
   --emph-style: italic;
 }
+.site-chrome__sheet-command {
+  width: 100%;
+  border-right: 0;
+  border-bottom: 0;
+  border-left: 0;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
 .site-chrome__sheet-note {
   font-family: var(--ui);
   font-size: 10px;
@@ -399,6 +427,68 @@ header.site-chrome--scrolled {
   min-height: 24px;
   padding: 5px 9px;
 }
+.site-chrome__sheet.open {
+  display: grid;
+  gap: 4px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: min(420px, 100vw);
+  max-height: 100dvh;
+  box-sizing: border-box;
+  align-content: start;
+  overflow-y: auto;
+  margin: 0;
+  padding: max(24px, env(safe-area-inset-top)) 28px max(24px, env(safe-area-inset-bottom));
+  background: var(--paper);
+  color: var(--paper-ink);
+  border: 0;
+  border-right: 1px solid var(--paper-line);
+  border-radius: 0;
+  box-shadow: var(--paper-sh);
+  z-index: 250;
+  animation: siteChromeDrop .32s var(--ease-out-3, ease) both;
+}
+body:has(.site-chrome__sheet.open) { overflow: hidden; }
+.site-command-dialog {
+  box-sizing: border-box;
+  width: min(620px, calc(100vw - 24px));
+  max-width: 620px;
+  max-height: min(76dvh, 680px);
+  margin: 12dvh auto 0;
+  padding: 22px;
+  border: 1px solid var(--paper-line);
+  border-radius: 2px;
+  background: var(--paper);
+  color: var(--paper-ink);
+  box-shadow: var(--paper-sh);
+  overflow: hidden;
+}
+.site-command-dialog[open] { display: flex; flex-direction: column; }
+.site-command-dialog::backdrop { background: rgb(10 8 6 / 62%); }
+.site-command-dialog__head { display: flex; align-items: start; justify-content: space-between; gap: 16px; }
+.site-command-dialog__head,.site-command-dialog__search,.site-command-dialog__hint { flex: 0 0 auto; }
+.site-command-dialog__eyebrow { color: var(--paper-muted); font: 600 10px/1.3 var(--mono); letter-spacing: .12em; }
+.site-command-dialog h2 { margin: 6px 0 0; font: italic 400 32px/1.1 var(--display-serif); --emph-weight: 400; --emph-style: italic; }
+.site-command-dialog__close { flex: 0 0 38px; width: 38px; height: 38px; border: 1px solid var(--paper-line); border-radius: 2px; background: transparent; color: var(--paper-ink); font: 400 23px/1 var(--ui); cursor: pointer; }
+.site-command-dialog__search { display: block; margin: 18px 0 12px; }
+.site-command-dialog__search input { box-sizing: border-box; width: 100%; min-height: 48px; padding: 10px 12px; border: 1px solid var(--paper-line); border-radius: 2px; background: var(--paper-2); color: var(--paper-ink); font: 400 16px/1.4 var(--ui); }
+.site-command-dialog__search input:focus-visible,.site-command-dialog__close:focus-visible,.site-command-dialog__item:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+.site-command-dialog__results { display: grid; flex: 1 1 auto; min-height: 0; overflow-y: auto; }
+.site-command-dialog__item { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 54px; padding: 9px 10px; border-top: 1px solid var(--paper-line); color: var(--paper-ink); text-decoration: none; }
+.site-command-dialog__item:hover,.site-command-dialog__item:focus-visible { background: var(--paper-2); }
+.site-command-dialog__copy { display: grid; gap: 3px; min-width: 0; }
+.site-command-dialog__copy strong { font: 400 20px/1.1 var(--display-serif); --emph-weight: 400; --emph-style: italic; }
+.site-command-dialog__copy small { color: var(--paper-muted); font: 400 var(--fs-mono-label)/1.4 var(--ui); }
+.site-command-dialog__group,.site-command-dialog__hint { flex: 0 0 auto; color: var(--paper-muted); font: 500 9px/1.4 var(--mono); letter-spacing: .06em; text-transform: uppercase; }
+.site-command-dialog__hint { margin: 14px 0 0; text-align: right; }
+.site-command-dialog__empty { margin: 0; padding: 20px 8px; border-top: 1px solid var(--paper-line); color: var(--paper-muted); font: 400 14px/1.5 var(--ui); }
+body:has(.site-command-dialog[open]) { overflow: hidden; }
+@media (max-width: 520px) {
+  .site-command-dialog { margin-top: max(8dvh, 24px); padding: 16px; }
+  .site-command-dialog__group { display: none; }
+}
 
 @media (max-width: 819px) {
   .site-chrome__bar { grid-template-columns: 1fr auto; row-gap: 6px; }
@@ -419,6 +509,21 @@ header.site-chrome--scrolled {
   .site-chrome__plate,
   .site-chrome__stamp,
   .site-chrome #displayBtn { display: none; }
+  .site-chrome[data-site-menu-wired] .site-chrome__burger { display: inline-flex; }
+  /* METE ZAGLAVLJA SU 44 x 44 PX NA MOBITELU (revizija D-01). Bazni sloj gore drzi 24 px (logo bez
+     najmanje visine, ploca i pecat 24 px, lampa i hamburger 36 px), a pravilo
+     `.icon-btn,.lampa-btn{min-height:44px}` iz `tool-page.css` je (0,1,0) i gubi od
+     `.site-chrome .lampa-btn` (0,2,0), pa na mobitelu nije vrijedilo nigdje. Zato je ovdje svaka meta
+     (0,2,0) i stoji iza baznog sloja: pobjeduje po specificnosti zaostala pravila `.logo` i
+     `.lampa-btn` iz listova koji se ucitavaju poslije, a po redoslijedu bazni sloj ovog lista.
+     `min-height` je jaci od `height: 36px` lampe i hamburgera. Traka ima `min-height: 60px`
+     (46 px nakon skrola), pa prvi red zaglavlja ne raste. Racunatu vrijednost mjeri
+     `tests/site-chrome-mobile-targets.test.ts`. */
+  .site-chrome .site-chrome__logo,
+  .site-chrome .site-chrome__plate,
+  .site-chrome .site-chrome__stamp,
+  .site-chrome .lampa-btn,
+  .site-chrome .site-chrome__burger { min-width: 44px; min-height: 44px; }
   /* SREDINA NA `/rad/` OSTAJE I NA MOBITELU, i to nije odstupanje od Z15 nego Z16.
      Pravilo "logo, lampa, hamburger" opisuje MARKETINSKU traku; mobilni prolaz (Z16) za `/rad/`
      izricito kaze da "stepper prelama u dva reda", dakle da sredina ostaje. Identitet dokumenta je
@@ -461,31 +566,87 @@ header.site-chrome--scrolled {
     white-space: nowrap;
     border: 0;
   }
-  .site-chrome__burger { display: grid; }
+  .site-chrome__burger { display: inline-flex; }
+  .site-chrome__burger-label { display: none; }
+  .site-chrome__command { min-width: 0; min-height: 34px; padding: 2px 8px; font-size: 19px; }
+  /* NA MOBITELU MARKETINSKA TRAKA NOSI PECAT, NE PLOCU PROFILA (revizija D-02). Pecat "Provjeri rad"
+     je jedina crvena radnja stranice; bez njega alat-stranica u prvom ekranu nije imala put prema
+     analizi osim sitne poveznice "Natrag na Lektu", a ploca profila je tu sporedna. Pecat vodi na
+     ulaz `/`, gdje ploca profila ostaje, pa je izbor profila jedan dodir dalje. Na sirokom zaslonu
+     marketinska traka i dalje nosi oboje. */
+  .site-chrome[data-site-chrome="intake"] .site-chrome__plate { display: inline-flex; }
+  .site-chrome[data-site-chrome="marketing"] .site-chrome__stamp { display: inline-flex; justify-content: center; padding-block: 0; }
   /* TANKO STANJE NE SMIJE BITI DEBLJE OD DEBELOG. Na mobitelu zaglavlje ima dva reda, pa je
      `padding-block: 8px` iz stanja nakon skrola dodavao 16 px, a prvi red se stisnuo samo 11 px:
      izmjereno na 390 px, 122 px nakon skrola naspram 113 px prije njega. Proracun mjeri
      `tests/ux/workspace-viewports.spec.ts`, i u skrolanom stanju. */
   header.site-chrome--scrolled { padding-block: 2px; }
-  .site-chrome__sheet.open {
-    display: grid;
-    gap: 4px;
-    position: absolute;
-    left: 10px;
-    right: 10px;
-    top: 100%;
-    margin-top: 14px;
-    padding: 22px 24px 24px;
-    background: var(--paper);
-    color: var(--paper-ink);
+  /* Mete od 44 px drze prvi red na 44 px i u tankom stanju (prije se logo stiskao i red je padao
+     ispod 44 px), pa bi `padding-block: 2px` gore tanko stanje `/rad/` cinio 4 px DEBLJIM od debelog
+     (izmjereno 84,6 naspram 80,6 px na 390 px). Manji razmak redova to vraca. */
+  .site-chrome--scrolled .site-chrome__bar { row-gap: 2px; }
+  .site-chrome__sheet.open { width: min(420px, 100vw); }
+}
+.site-chrome__sheet-close { display: none; }
+@media (max-width: 420px) {
+  .site-chrome__sheet.open .site-chrome__sheet-close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    justify-self: end;
+    inline-size: 2.75rem;
+    block-size: 2.75rem;
     border: 1px solid var(--paper-line);
-    border-radius: 2px;
-    box-shadow: var(--paper-sh);
-    z-index: 29;
-    transform: rotate(-.8deg);
-    animation: siteChromeDrop .45s var(--ease-out-3, ease) both;
+    background: transparent;
+    color: var(--paper-ink);
+    font: 400 24px/1 var(--ui);
+    cursor: pointer;
   }
-  body:has(.site-chrome__sheet.open) { overflow: hidden; }
+}
+/* USKA TRAKA U TRI STUPNJA, PRAGOVI IZMJERENI U CHROMIUMU (revizija D-02, Codex na PR-u 395).
+   Mjera je razmak izmedju sadrzaja logotipa (znak i rijec "Lekta") i prve kontrole desne skupine;
+   traka je grid s razmakom stupaca od 16 px i ispod toga logo vise ne stane nego se stisne, a
+   rijec prelazi preko kontrola. Najuza sirina na kojoj stane puni oblik, nad stranicama s
+   ljuskom od 20 px (alati, citat, usporedba; saznaj-vise i moji-radovi imaju 12 px i stanu ranije):
+   - marketinska traka s punim pecatom (127 px, sa strelicom): 372 px;
+   - ista traka s kompaktnim pecatom (106 px, bez strelice): 351 px;
+   - ulaz `/` s punim natpisom ploce "Odaberi profil": 365 px.
+   Svaki prag ispod stoji 2 do 3 px iznad svoje mjere, kao rezerva za razliku u iscrtavanju pisma.
+   Prijasnji jedinstveni prag od 340 px ostavljao je preklapanje na 341 do 355 px (marketing) i
+   341 do 348 px (ulaz). Gard: `tests/ux/site-chrome-fit.spec.ts` (geometrija na svakoj sirini od
+   320 do 480 px) i `tests/helpers/site-chrome-compact.ts` s mutacijom u
+   `tests/gate-mutations.test.ts`. */
+@media (max-width: 374px) {
+  .site-chrome[data-site-chrome="marketing"] .site-chrome__stamp { padding-inline: 10px; }
+  .site-chrome[data-site-chrome="marketing"] .site-chrome__stamp > [aria-hidden="true"] { display: none; }
+}
+/* Dugi natpis profila sirio je desnu skupinu ulaza preko logotipa. Suzi samo vidljivi natpis;
+   puno ime ostaje u stablu pristupacnosti, a klik i profil ne nestaju s uskog zaglavlja. Natpis je
+   8ch, ne 9ch: uz hamburger od 44 px (D-01) 9ch je na 320 px ostavljao 15 px razmaka umjesto 16. */
+@media (max-width: 367px) {
+  .site-chrome__plate { min-width: 0; gap: 6px; padding-inline: 8px; }
+  .site-chrome__plate [data-site-chrome-profile-label] {
+    display: block;
+    min-width: 0;
+    max-width: 8ch;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+/* Ispod 354 px ni kompaktni pecat ne ostavlja mjesta rijeci logotipa: ona se skriva samo vizualno,
+   znak "L" ostaje meta od 44 px, a ime poveznice "Lekta" ostaje citacu ekrana. */
+@media (max-width: 353px) {
+  .site-chrome[data-site-chrome="marketing"] .logo-word {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+  }
 }
 /* KRATKI OBLIK KORAKA (samo brojevi) NA `/rad/`, IZMJEREN, NE POGODJEN (Z15 drugi krug, stavka 4).
    Stoji IZA mobilnog bloka namjerno: osnovni sloj (sve prije prvog `@media`) ne smije nositi
@@ -499,6 +660,13 @@ header.site-chrome--scrolled {
    ekrana kroz `clip-path`, isto kao na mobitelu), pa pilula na 1180px dobiva 317px (33 znaka).
    U debelom stanju su pilula i stepper u DVA reda, pa natpisi padaju tek kad sam stepper ne stane
    (sredina ispod 377px, npr. 270px na 960px). */
+@media (min-width: 721px) {
+  @container site-chrome-mid (max-width: 530px) {
+    /* Na 1180px stvarni debeli prikaz ima sredinu 525,4px, a cetiri oznacena koraka 530px.
+       Dodatna rezerva cuva natpise i razlicite sirine fonta na Windowsu i CI-ju. */
+    .site-chrome:not(.site-chrome--scrolled) .site-chrome__step { padding-inline: 8px; }
+  }
+}
 @container site-chrome-mid (max-width: 599px) {
   .site-chrome--scrolled .site-chrome__step { gap: 0; }
   .site-chrome--scrolled .site-chrome__step-label {
