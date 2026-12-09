@@ -9,7 +9,7 @@
  *    preuzimanje"). Kad provjera ne uspije, sucelje to kaze i nudi oba dokumenta bez preporuke;
  *    dokument se nikad ne zarobljava.
  */
-import { classifyRepairReport } from './repair-panel';
+import { classifyRepairReport, nothingAppliedHeadline } from './repair-panel';
 
 export interface ServerRepairReportInput {
   changelog: { ruleId: string; afterLabel: string }[];
@@ -28,7 +28,34 @@ export function serverRepairReportHtml(
   labelOf: (ruleId: string) => string,
   esc: (value: string) => string,
 ): string {
-  const { alreadyOk, cannotFix, skippedNotes } = classifyRepairReport(
+  const { alreadyOk, cannotFix, skippedNotes } = classifyServerReport(out, labelOf);
+  const parts: string[] = [];
+  if (alreadyOk.length) parts.push(`<p>Već usklađeno, nije trebalo mijenjati: ${alreadyOk.map(esc).join(', ')}.</p>`);
+  if (cannotFix.length) parts.push(`<p>Nije primijenjeno: ${cannotFix.map(esc).join(', ')}.</p>`);
+  if (skippedNotes.length) parts.push(`<p data-repair-skipped-actions>Nije provedeno: ${skippedNotes.map(esc).join('; ')}.</p>`);
+  const removed = out.removedPackageParts ?? [];
+  if (removed.length) {
+    parts.push(`<p class="muted" data-repair-removed-parts>Uklonjeni prazni ili nereferencirani dijelovi paketa: ${removed.map(esc).join(', ')}.</p>`);
+  }
+  return parts.join('');
+}
+
+/**
+ * Sazetak serverskog odgovora bez izmjena (changelog prazan). Naslov je isti kao na lokalnom putu
+ * (nothingAppliedHeadline): uz namjerno preskocenu akciju ne smije tvrditi da izmjene nisu bile
+ * potrebne (T69, T65 krug 3).
+ */
+export function serverNoChangeSummaryHtml(
+  out: ServerRepairReportInput,
+  labelOf: (ruleId: string) => string,
+  esc: (value: string) => string,
+): string {
+  const { alreadyOk, cannotFix, skippedNotes } = classifyServerReport(out, labelOf);
+  return `<strong>${esc(nothingAppliedHeadline(alreadyOk, cannotFix, skippedNotes))}</strong>${serverRepairReportHtml(out, labelOf, esc)}`;
+}
+
+function classifyServerReport(out: ServerRepairReportInput, labelOf: (ruleId: string) => string) {
+  return classifyRepairReport(
     {
       // classifyRepairReport iz changeloga cita samo ruleId i afterLabel (skippedActionNotes);
       // serverski zapis nema fixerId, pa se tip suzava ovdje.
@@ -40,15 +67,6 @@ export function serverRepairReportHtml(
     },
     labelOf,
   );
-  const parts: string[] = [];
-  if (alreadyOk.length) parts.push(`<p>Već usklađeno, nije trebalo mijenjati: ${alreadyOk.map(esc).join(', ')}.</p>`);
-  if (cannotFix.length) parts.push(`<p>Nije primijenjeno: ${cannotFix.map(esc).join(', ')}.</p>`);
-  if (skippedNotes.length) parts.push(`<p data-repair-skipped-actions>Nije provedeno: ${skippedNotes.map(esc).join('; ')}.</p>`);
-  const removed = out.removedPackageParts ?? [];
-  if (removed.length) {
-    parts.push(`<p class="muted" data-repair-removed-parts>Uklonjeni prazni ili nereferencirani dijelovi paketa: ${removed.map(esc).join(', ')}.</p>`);
-  }
-  return parts.join('');
 }
 
 /** Ishod ponovne analize popravljenog dokumenta, onako kako odlucuje o isporuci. */

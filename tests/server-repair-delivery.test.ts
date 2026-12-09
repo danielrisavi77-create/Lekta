@@ -5,7 +5,7 @@
  * tests/repair-delivery-order.test.ts; ovdje se izvrsava sto sucelje u kojem stanju nudi.
  */
 import { describe, expect, it } from 'vitest';
-import { SERVER_DELIVERY_PENDING_HTML, renderServerRepairDelivery, serverRepairDeliveryHtml, serverRepairReportHtml } from '../src/ui/server-repair-delivery';
+import { SERVER_DELIVERY_PENDING_HTML, renderServerRepairDelivery, serverNoChangeSummaryHtml, serverRepairDeliveryHtml, serverRepairReportHtml } from '../src/ui/server-repair-delivery';
 
 const esc = (v: string) => v.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
@@ -74,6 +74,32 @@ describe('serverRepairReportHtml (T69)', () => {
   it('preskoceno bez razloga ide u "nije primijenjeno"', () => {
     const el = render(serverRepairReportHtml({ changelog: [], skipped: ['margins'] }, labelOf, esc));
     expect(el.textContent).toBe('Nije primijenjeno: Margine.');
+  });
+});
+
+describe('serverNoChangeSummaryHtml (T69: naslov kao na lokalnom putu)', () => {
+  const labelOf = (id: string) => ({ tablice: 'Tablice', margins: 'Margine' } as Record<string, string>)[id] ?? id;
+  const headline = (html: string) => render(html).querySelector('strong')?.textContent;
+
+  it('samo namjerno preskocena akcija: naslov ne tvrdi da izmjene nisu bile potrebne', () => {
+    const html = serverNoChangeSummaryHtml({
+      changelog: [],
+      skipped: ['tablice'],
+      skippedReasons: { tablice: 'already-ok' },
+      skippedActions: { tablice: ['ujednačavanje stupaca preskočeno (spojene ćelije)'] },
+    }, labelOf, esc);
+    expect(headline(html)).toBe('Nijedna izmjena nije primijenjena, a dio odabranog nije proveden.');
+    expect(render(html).querySelector('[data-repair-skipped-actions]')?.textContent).toBe('Nije provedeno: Tablice: ujednačavanje stupaca preskočeno (spojene ćelije).');
+  });
+
+  it('NEGATIVNA KONTROLA: bez skippedActions sve vec uskladjeno ima pozitivan naslov', () => {
+    const html = serverNoChangeSummaryHtml({ changelog: [], skipped: ['tablice'], skippedReasons: { tablice: 'already-ok' } }, labelOf, esc);
+    expect(headline(html)).toBe('Odabrano je već usklađeno, nije bilo potrebno ništa mijenjati.');
+    expect(render(html).querySelector('[data-repair-skipped-actions]')).toBeNull();
+  });
+
+  it('stavka bez razloga: naslov kaze da nista nije bilo moguce primijeniti', () => {
+    expect(headline(serverNoChangeSummaryHtml({ changelog: [], skipped: ['margins'] }, labelOf, esc))).toBe('Nijedan odabrani popravak nije bilo moguće automatski primijeniti.');
   });
 });
 
