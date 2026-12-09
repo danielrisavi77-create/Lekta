@@ -1,0 +1,140 @@
+{
+  "faculty": "medri",
+  "institution": "uniri",
+  "sources": [
+    {
+      "id": "medri-naputak-menadzment-zdravstvo-2021",
+      "kind": "guidelines",
+      "title": "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Menadžment u zdravstvu (Medicinski fakultet Sveučilišta u Rijeci, 2021.)",
+      "url": "https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Menadmet%20u%20zdravstvu_Naputak%20za%20izradu%20%20zavrsnog%20rada_2021.pdf",
+      "publisher": "Medicinski fakultet Sveučilišta u Rijeci",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/medri/medri-naputak-menadzment-zdravstvo-2021.pdf",
+      "snapshotHash": "f925a46f7e16c712f8a047b333b04cee78c736ba9d4145bc4262d3d3d5ae3ef0",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Naputak za jedan poslijediplomski specijalistički studij (Menadžment u zdravstvu); MEDRI objavljuje po jedan naputak istog sadržaja za svaki PSS (Promocija zdravlja, Menadžment u zdravstvu, Psihijatrija). Opseg: samo taj studij."
+    },
+    {
+      "id": "medri-naputak-promocija-zdravlja-2021",
+      "kind": "guidelines",
+      "title": "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Promocija zdravlja i prevencija ovisnosti (Medicinski fakultet Sveučilišta u Rijeci, 2021.)",
+      "url": "https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Naputak_za_izradu_zavrsnog_rada_Promocija_zdravlja_i_prevencija_ovisnosti_2021.pdf",
+      "publisher": "Medicinski fakultet Sveučilišta u Rijeci",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/medri/medri-naputak-promocija-zdravlja-2021.pdf",
+      "snapshotHash": "96a4b083fdd518a2ab54e05d49c5b471df1ade42f355e9be729036aa83172483",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Naputak za jedan poslijediplomski specijalistički studij (Promocija zdravlja i prevencija ovisnosti); MEDRI objavljuje po jedan naputak istog sadržaja za svaki PSS (Promocija zdravlja, Menadžment u zdravstvu, Psihijatrija). Opseg: samo taj studij."
+    },
+    {
+      "id": "medri-naputak-psihijatrija-2021",
+      "kind": "guidelines",
+      "title": "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Psihijatrija (Medicinski fakultet Sveučilišta u Rijeci, 2021.)",
+      "url": "https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Psihijatrija_Naputak%20za%20izradu%20%20zavrsnog%20rada_2021.pdf",
+      "publisher": "Medicinski fakultet Sveučilišta u Rijeci",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/medri/medri-naputak-psihijatrija-2021.pdf",
+      "snapshotHash": "1d09be4d6e0b5127db5a354590225be959ed45d3f7f01c2a668796cd81f1aafc",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Naputak za jedan poslijediplomski specijalistički studij (Psihijatrija); MEDRI objavljuje po jedan naputak istog sadržaja za svaki PSS (Promocija zdravlja, Menadžment u zdravstvu, Psihijatrija). Opseg: samo taj studij."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "medri-promocija-zdravlja-specijalisticki",
+      "unitId": "medri",
+      "programs": [
+        "Poslijediplomski specijalistički studij Promocija zdravlja i prevencija ovisnosti"
+      ],
+      "workTypes": [
+        "specialist"
+      ],
+      "status": "partial",
+      "profileLabel": "MEDRI · PSS Promocija zdravlja i prevencija ovisnosti · završni rad",
+      "verifiedAt": null,
+      "documentDate": "Naputak 2021.",
+      "rules": {},
+      "facts": [],
+      "note": "Opseg: samo poslijediplomski specijalistički studij Promocija zdravlja i prevencija ovisnosti. Veličina pisma je raspon 10 do 12 točaka (izbor, ne jedna vrijednost); prored \"dvostruki\" zapisan kao 2. Nacrt, scored=false.",
+      "sources": [
+        {
+          "title": "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Promocija zdravlja i prevencija ovisnosti (Medicinski fakultet Sveučilišta u Rijeci, 2021.)",
+          "url": "https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Naputak_za_izradu_zavrsnog_rada_Promocija_zdravlja_i_prevencija_ovisnosti_2021.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Promocija zdravlja i prevencija ovisnosti (Medicinski fakultet Sveučilišta u Rijeci, 2021.)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [],
+      "advisoryScope": [
+        "A4, rubnice 2,5 cm, dvostruki prored, pismo 10 do 12 točaka"
+      ]
+    },
+    {
+      "id": "medri-menadzment-zdravstvo-specijalisticki",
+      "unitId": "medri",
+      "programs": [
+        "Poslijediplomski specijalistički studij Menadžment u zdravstvu"
+      ],
+      "workTypes": [
+        "specialist"
+      ],
+      "status": "partial",
+      "profileLabel": "MEDRI · PSS Menadžment u zdravstvu · završni rad",
+      "verifiedAt": null,
+      "documentDate": "Naputak 2021.",
+      "rules": {},
+      "facts": [],
+      "note": "Opseg: samo poslijediplomski specijalistički studij Menadžment u zdravstvu. Veličina pisma je raspon 10 do 12 točaka (izbor, ne jedna vrijednost); prored \"dvostruki\" zapisan kao 2. Nacrt, scored=false.",
+      "sources": [
+        {
+          "title": "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Menadžment u zdravstvu (Medicinski fakultet Sveučilišta u Rijeci, 2021.)",
+          "url": "https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Menadmet%20u%20zdravstvu_Naputak%20za%20izradu%20%20zavrsnog%20rada_2021.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Menadžment u zdravstvu (Medicinski fakultet Sveučilišta u Rijeci, 2021.)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [],
+      "advisoryScope": [
+        "A4, rubnice 2,5 cm, dvostruki prored, pismo 10 do 12 točaka"
+      ]
+    },
+    {
+      "id": "medri-psihijatrija-specijalisticki",
+      "unitId": "medri",
+      "programs": [
+        "Poslijediplomski specijalistički studij Psihijatrija"
+      ],
+      "workTypes": [
+        "specialist"
+      ],
+      "status": "partial",
+      "profileLabel": "MEDRI · PSS Psihijatrija · završni rad",
+      "verifiedAt": null,
+      "documentDate": "Naputak 2021.",
+      "rules": {},
+      "facts": [],
+      "note": "Opseg: samo poslijediplomski specijalistički studij Psihijatrija. Veličina pisma je raspon 10 do 12 točaka (izbor, ne jedna vrijednost); prored \"dvostruki\" zapisan kao 2. Nacrt, scored=false.",
+      "sources": [
+        {
+          "title": "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Psihijatrija (Medicinski fakultet Sveučilišta u Rijeci, 2021.)",
+          "url": "https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Psihijatrija_Naputak%20za%20izradu%20%20zavrsnog%20rada_2021.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Psihijatrija (Medicinski fakultet Sveučilišta u Rijeci, 2021.)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [],
+      "advisoryScope": [
+        "A4, rubnice 2,5 cm, dvostruki prored, pismo 10 do 12 točaka"
+      ]
+    }
+  ]
+}

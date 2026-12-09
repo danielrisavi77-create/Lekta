@@ -1,0 +1,28 @@
+{
+  "profileId": "uaos-odnosi-s-javnoscu-specijalisticki",
+  "generatedAt": "2026-12-09",
+  "source": "Završni specijalistički rad, izvadak iz elaborata studijskog programa Poslijediplomski specijalistički studij Odnosi s javnošću i komunikologija (Sveučilište J. J. Strossmayera u Osijeku, rujan 2022.)",
+  "note": "Opseg: samo taj studij; izvor propisuje samo opseg pisanog dijela. Nacrt, scored=false.",
+  "entries": [
+    {
+      "ruleId": "uaos-odnosi-s-javnoscu-specijalisticki--page-count",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "page-count",
+      "value": {
+        "min": 30,
+        "max": 60
+      },
+      "category": "scope",
+      "label": "Opseg rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "uaos-izvadak-specijalisticki-opr-2024",
+      "sourcePage": null,
+      "quote": "Opseg pisanog dijela završnog specijalističkog rada je od 30 do 60 stranica teksta",
+      "status": "draft",
+      "scored": false
+    }
+  ]
+}

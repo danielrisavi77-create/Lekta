@@ -1,0 +1,61 @@
+{
+  "profileId": "fsb-specijalisticki",
+  "generatedAt": "2026-12-09",
+  "source": "Obveze studenata na specijalističkom studiju (Fakultet strojarstva i brodogradnje, mrežna stranica)",
+  "note": "Opseg: poslijediplomski specijalistički studij FSB-a (mrežna stranica Obveze studenata). Izvor je HTML snimka pa sourcePage ostaje null; Pravilnik iz 2011. ne propisuje oblik. Nacrt, scored=false.",
+  "entries": [
+    {
+      "ruleId": "fsb-specijalisticki--paper-size",
+      "modality": "obligation",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "paper-size",
+      "value": "A4",
+      "category": "format",
+      "label": "Format papira",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fsb-obveze-specijalisticki-web",
+      "sourcePage": null,
+      "quote": "Rad mora biti u jednostranom A4 formatu s normalnim fontom 12 pt, s 1,5 rednim proredom.",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "fsb-specijalisticki--font-size",
+      "modality": "obligation",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "font-size",
+      "value": [
+        12
+      ],
+      "category": "format",
+      "label": "Veličina slova",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fsb-obveze-specijalisticki-web",
+      "sourcePage": null,
+      "quote": "Rad mora biti u jednostranom A4 formatu s normalnim fontom 12 pt, s 1,5 rednim proredom.",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "fsb-specijalisticki--line-spacing",
+      "modality": "obligation",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "line-spacing",
+      "value": 1.5,
+      "category": "format",
+      "label": "Prored",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fsb-obveze-specijalisticki-web",
+      "sourcePage": null,
+      "quote": "Rad mora biti u jednostranom A4 formatu s normalnim fontom 12 pt, s 1,5 rednim proredom.",
+      "status": "draft",
+      "scored": false
+    }
+  ]
+}

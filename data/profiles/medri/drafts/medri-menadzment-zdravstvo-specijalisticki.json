@@ -1,0 +1,102 @@
+{
+  "profileId": "medri-menadzment-zdravstvo-specijalisticki",
+  "generatedAt": "2026-12-09",
+  "source": "Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Menadžment u zdravstvu (Medicinski fakultet Sveučilišta u Rijeci, 2021.)",
+  "note": "Opseg: samo poslijediplomski specijalistički studij Menadžment u zdravstvu. Veličina pisma je raspon 10 do 12 točaka (izbor, ne jedna vrijednost); prored \"dvostruki\" zapisan kao 2. Nacrt, scored=false.",
+  "entries": [
+    {
+      "ruleId": "medri-menadzment-zdravstvo-specijalisticki--paper-size",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "paper-size",
+      "value": "A4",
+      "category": "format",
+      "label": "Format papira",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "medri-naputak-menadzment-zdravstvo-2021",
+      "sourcePage": "str. 1",
+      "quote": "Završni rad treba biti otisnut pisaćim strojem ili pisačem na papiru standardne veličine (A4, 210x297 mm), sa slobodnim rubnicima od 2,5 cm i u dvostrukom proredu.",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "medri-menadzment-zdravstvo-specijalisticki--margins",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "margins",
+      "value": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "category": "format",
+      "label": "Margine",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "medri-naputak-menadzment-zdravstvo-2021",
+      "sourcePage": "str. 1",
+      "quote": "Završni rad treba biti otisnut pisaćim strojem ili pisačem na papiru standardne veličine (A4, 210x297 mm), sa slobodnim rubnicima od 2,5 cm i u dvostrukom proredu.",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "medri-menadzment-zdravstvo-specijalisticki--line-spacing",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "line-spacing",
+      "value": 2,
+      "category": "format",
+      "label": "Prored",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "medri-naputak-menadzment-zdravstvo-2021",
+      "sourcePage": "str. 1",
+      "quote": "Završni rad treba biti otisnut pisaćim strojem ili pisačem na papiru standardne veličine (A4, 210x297 mm), sa slobodnim rubnicima od 2,5 cm i u dvostrukom proredu.",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "medri-menadzment-zdravstvo-specijalisticki--font-size",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "font-size",
+      "value": [
+        10,
+        11,
+        12
+      ],
+      "category": "format",
+      "label": "Veličina slova",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "medri-naputak-menadzment-zdravstvo-2021",
+      "sourcePage": "str. 1",
+      "quote": "Za ispis treba rabiti pismo veličine 10 do 12 tipografskih točaka čitljive vrste s obvezatnom potporom svih hrvatskih znakova.",
+      "status": "draft",
+      "scored": false
+    },
+    {
+      "ruleId": "medri-menadzment-zdravstvo-specijalisticki--page-numbers",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "page-numbers",
+      "value": true,
+      "category": "format",
+      "label": "Numeracija stranica",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "medri-naputak-menadzment-zdravstvo-2021",
+      "sourcePage": "str. 1",
+      "quote": "Sve stranice moraju biti numerirane, tj. označene brojevima.",
+      "status": "draft",
+      "scored": false
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "faculty": "hks",
+  "institution": "hks",
+  "sources": [
+    {
+      "id": "hks-upute-oblikovanje-specijalisticki-2025",
+      "kind": "guidelines",
+      "title": "Upute za tehničko oblikovanje i opremu specijalističkog rada (Hrvatsko katoličko sveučilište, Medicinski fakultet, Sveučilišni specijalistički studiji, Zagreb 2025.)",
+      "url": "https://www.unicath.hr/sites/default/files/2025-11/Upute%20za%20tehni%C4%8Dko%20oblikovanje%20specijalisti%C4%8Dkog%20rada.pdf",
+      "publisher": "Hrvatsko katoličko sveučilište, Medicinski fakultet",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/hks/hks-upute-oblikovanje-specijalisticki-2025.pdf",
+      "snapshotHash": "22fdb1fa4a4373a5f35a5937b98a1c77217d4134496a663b13d57d995efc8e7a",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Službeni naputak Odbora za poslijediplomske studije HKS Medicinskog fakulteta za sveučilišne specijalističke studije; u istom skupu dokumenata stoji Hodogram izrade specijalističkog rada (nije snimljen, ne propisuje oblik). Opseg: samo specijalistički radovi na HKS Medicinskom fakultetu."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "hks-medicinski-specijalisticki",
+      "unitId": "hks",
+      "programs": [
+        "Sveučilišni specijalistički studiji Medicinskog fakulteta HKS"
+      ],
+      "workTypes": [
+        "specialist"
+      ],
+      "status": "partial",
+      "profileLabel": "HKS Medicinski fakultet · sveučilišni specijalistički rad",
+      "verifiedAt": null,
+      "documentDate": "Zagreb, 2025.",
+      "rules": {},
+      "facts": [],
+      "note": "Opseg: samo sveučilišni specijalistički studiji Medicinskog fakulteta HKS. Pravila uz tekst rada; prva stranica (naslovnica) piše se fontom Arial, ostatak Book Antiqua. Nacrt, scored=false.",
+      "sources": [
+        {
+          "title": "Upute za tehničko oblikovanje i opremu specijalističkog rada (Hrvatsko katoličko sveučilište, Medicinski fakultet, Sveučilišni specijalistički studiji, Zagreb 2025.)",
+          "url": "https://www.unicath.hr/sites/default/files/2025-11/Upute%20za%20tehni%C4%8Dko%20oblikovanje%20specijalisti%C4%8Dkog%20rada.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za tehničko oblikovanje i opremu specijalističkog rada (Hrvatsko katoličko sveučilište, Medicinski fakultet, Sveučilišni specijalistički studiji, Zagreb 2025.)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [],
+      "advisoryScope": [
+        "Font, veličina, prored, poravnanje i margine teksta rada",
+        "Numeracija stranica od Uvoda",
+        "Zaglavlje i podnožje, ilustracije, skraćenice, uvodne stranice (nisu pravila nacrta)"
+      ]
+    }
+  ]
+}
