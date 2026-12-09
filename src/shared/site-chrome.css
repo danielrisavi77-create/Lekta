@@ -116,6 +116,10 @@ header.site-chrome--scrolled {
    pilula dokumenta na 1180px sudarala s "Po fakultetu" i drugim odredistima. */
 .site-chrome[data-site-chrome="workspace"] .site-chrome__dests,
 .site-chrome[data-site-chrome="workspace"] .site-chrome__hairline { display: none; }
+/* IZBORNIK OSTAJE NA RADNOJ POVRSINI I NA DESKTOPU (PR #410, review): odredista su tu skrivena na
+   SVIM sirinama, a hamburger je opcenito samo ispod 820 px, pa misem iz `/rad/` nije bilo puta do
+   navigacije ni Kazala. List (`#mobileNav`) se otvara na svakoj sirini, pa je dovoljno pokazati gumb. */
+.site-chrome[data-site-chrome="workspace"][data-site-menu-wired] .site-chrome__burger { display: inline-flex; }
 
 .site-chrome__mid { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; min-width: 0; }
 /* SREDINA NA RADNOJ POVRSINI JE DVOREDNA (Z15, krug popravka): PRVI red pilula dokumenta (tocka +

@@ -454,6 +454,21 @@
 
 /* Sekundarno (A-07): rok i pribor bez sjene i pozadine, ispod glavne radnje. */
 .intake-deadline,.intake-pribor{box-shadow:none;background:transparent}
+/* KONTRAST NA PROZIRNOJ PODLOZI (PR #410, review): kad kontejner nema papir, tekst sjedi na STOLU, pa
+   mora ici na `--desk-*` tokene (u tamnoj temi `--paper-ink` #26221B na #191512 daje oko 1,15:1).
+   Sadrzaj ladice (`.intake-kartoteka-panel` i odabrani tab) ima vlastiti `--paper`, zato ostaje na
+   `--paper-ink`. Gard: `tests/intake-desk-contrast.test.ts`. */
+.intake-deadline,.intake-pribor{color:var(--desk-ink)}
+.intake-deadline .intake-polje-oznaka,.intake-pribor .intake-pribor-oznaka,.intake-pribor .intake-polje-oznaka,
+.intake-deadline .intake-rok-napomena,.intake-pribor .intake-napomena{color:var(--desk-muted)}
+.intake-deadline .intake-rok-sazetak,.intake-pribor .intake-fakultet,.intake-pribor .intake-promijeni,
+.intake-deadline .intake-rok-ukloni,.intake-pribor .intake-potvrdi[aria-pressed="true"]{color:var(--desk-ink)}
+.intake-deadline .intake-rok-ukloni,.intake-pribor .intake-potvrdi[aria-pressed="true"],
+.intake-pribor .intake-kartoteka-tabs{border-color:var(--desk-line)}
+.intake-pribor .intake-promijeni:hover,.intake-pribor .intake-promijeni:focus-visible{color:var(--desk-ink)}
+.intake-pribor .intake-kartoteka-tabs [role="tab"]{color:var(--desk-muted)}
+.intake-pribor .intake-kartoteka-tabs [role="tab"][aria-selected="true"]{color:var(--paper-ink);border-color:var(--paper-line)}
+.intake-pribor .intake-kartoteka-oznaka{color:var(--paper-muted)}
 @media (max-width:1179px){
   .intake-stol{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
   .intake-stol>.intake-desk{grid-column:1/-1;grid-row:1}

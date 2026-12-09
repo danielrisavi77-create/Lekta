@@ -786,6 +786,15 @@ describe('Z15 stanje nakon skrola', () => {
     expect(bezPravila).not.toContain('.site-chrome[data-site-chrome="workspace"] .site-chrome__dests');
   });
 
+  it('PR #410 review: workspace pokazuje gumb izbornika i na desktopu (odredista su skrivena)', () => {
+    const css = bezKomentara(read('src/shared/site-chrome.css'));
+    const bazniSloj = css.slice(0, css.indexOf('@media'));
+    const pravilo = /\.site-chrome\[data-site-chrome="workspace"\]\[data-site-menu-wired\] \.site-chrome__burger\s*\{[^}]*display:\s*inline-flex[^}]*\}/;
+    expect(bazniSloj).toMatch(pravilo);
+    // NEGATIVNA KONTROLA: bez pravila u baznom sloju desktop workspace nema puta do navigacije.
+    expect(bazniSloj.replace(pravilo, '')).not.toMatch(/\[data-site-menu-wired\] \.site-chrome__burger/);
+  });
+
   it('KRUG POPRAVKA: pilula `/rad/` NE sadrzi vise znacku, spremanje ni gumb nove verzije', () => {
     const header = zaglavlje(read('rad/index.html'));
     const od = header.indexOf('id="radDocBar"');
