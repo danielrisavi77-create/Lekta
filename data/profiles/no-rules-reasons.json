@@ -112,6 +112,22 @@
       "evidence": "Stranica dokumentacije Pravnog fakulteta u Splitu nosi samo proceduralne akte (Pravilnik o pohrani i objavi ocjenskih radova, Izjava o pohrani, Obrazac prijave teme). Nijedan dokument ne propisuje oblikovanje teksta. Potragu je proveo agent po uputi vlasnika; odluku o prestanku bodovanja donio je vlasnik.",
       "harmIfScored": "Vrijednosti koje su se bodovale nisu bile pravilo fakulteta nego OPCI BASELINE: font [Times New Roman, Arial, Calibri], velicina [12, 11], prored 1,5, margine 2,5 cm sa svih strana - isti skup na svih dvanaest profila. Rad koji slijedi neku drugu, jednako valjanu praksu svoga odsjeka gubio je bodove na standardu koji mu nitko nije propisao, a sucelje je to prikazivalo kao provjeru njegova fakulteta.",
       "note": "Reverzibilno: cim se nadje objavljen izvor, tvrdnje se upisu i bodovanje se vraca. Ovo NIJE tvrdnja da fakultet nema pravila, nego da ih za tu vrstu rada nije javno objavio."
+    },
+    "ebus-zavrsni": {
+      "state": "source-not-found",
+      "decidedBy": "agent (integracija vala 3, nalog odluke 10 i 16); ceka potvrdu vlasnika",
+      "decidedAt": "2026-12-09",
+      "evidence": "Pravilnik o izradi i obrani zavrsnog rada i diplomskog specijalistickog rada (Upravno vijece, 4.10.2017., najnoviji; cl. 23 stavlja van snage Pravilnik od 22.02.2016.) ne propisuje oblikovanje: cl. 2, 8 i 13 upucuju na Upute za izradu zavrsnih radova koje su objavljene samo na platformi Zstudent (nejavno). Sken (9 str.) procitan vizualno, sve stranice. Ostali javni pravilnici ebus.hr (2020. do 2022.) ne sadrze font, velicinu, prored, margine ni opseg. Studentski radovi nisu izvor.",
+      "harmIfScored": "Bez javnog izvora svaka bi vrijednost bila opci baseline, ne pravilo ustanove.",
+      "note": "Reverzibilno: cim Upute budu javno dostupne, upisu se tvrdnje i bodovanje se vraca. Nije tvrdnja da ustanova nema pravila, nego da ih nije javno objavila."
+    },
+    "ebus-diplomski": {
+      "state": "source-not-found",
+      "decidedBy": "agent (integracija vala 3, nalog odluke 10 i 16); ceka potvrdu vlasnika",
+      "decidedAt": "2026-12-09",
+      "evidence": "Pravilnik o izradi i obrani zavrsnog rada i diplomskog specijalistickog rada (Upravno vijece, 4.10.2017., najnoviji; cl. 23 stavlja van snage Pravilnik od 22.02.2016.) ne propisuje oblikovanje: cl. 2, 8 i 13 upucuju na Upute za izradu zavrsnih radova koje su objavljene samo na platformi Zstudent (nejavno). Sken (9 str.) procitan vizualno, sve stranice. Ostali javni pravilnici ebus.hr (2020. do 2022.) ne sadrze font, velicinu, prored, margine ni opseg. Studentski radovi nisu izvor.",
+      "harmIfScored": "Bez javnog izvora svaka bi vrijednost bila opci baseline, ne pravilo ustanove.",
+      "note": "Reverzibilno: cim Upute budu javno dostupne, upisu se tvrdnje i bodovanje se vraca. Nije tvrdnja da ustanova nema pravila, nego da ih nije javno objavila."
     }
   }
 }

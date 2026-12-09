@@ -45347,5 +45347,123 @@
       "Harvard sustav citiranja",
       "Obvezni dijelovi iz čl. 3"
     ]
+  },
+  {
+    "id": "ebus-zavrsni",
+    "unitId": "ebus",
+    "workTypes": [
+      "final"
+    ],
+    "status": "research",
+    "verifiedAt": null,
+    "documentDate": null,
+    "rules": {},
+    "facts": [],
+    "sources": [
+      {
+        "title": "Pravilnik o izradi i obrani zavrsnog rada na strucnom i specijalistickom studiju (22.02.2016.)",
+        "url": "http://ebus.hr/wp-content/uploads/2020/01/pravilnik_o_izradi_i_obrani_zavr%e7nog_rada_lsPF4C8.pdf"
+      },
+      {
+        "title": "Pravilnik o izradi i obrani zavrsnog rada i diplomskog specijalistickog rada (sken, treba OCR)",
+        "url": "http://ebus.hr/wp-content/uploads/2020/01/pravilnik_o_izradi_i_obrani_zavr%e7nog_rada_i_diplomskog_specijalisti%9fkog_rada.pdf"
+      }
+    ],
+    "sourceHierarchy": [],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [],
+    "advisoryScope": [],
+    "programs": [
+      "Prijediplomski strucni studij Ekonomija poduzetnistva (zavrsni rad)"
+    ],
+    "profileLabel": "Europska poslovna skola Zagreb, zavrsni rad",
+    "note": "Pretrazeno 2026-12-09: ebus.hr/dokumenti (WordPress trenutno vraca HTTP 500, pa su dokumenti nadjeni kroz javni direktorij wp-content/uploads), pravilnici iz 2020. do 2022. (studiranje, online studiranje, kvaliteta, strucna praksa), vanjska pretraga. Javni Pravilnik (2016.) delegira oblikovanje na Upute dostupne samo kroz Zstudent, a novija inacica Pravilnika (4.10.2017., sken bez teksta, procitan vizualno) takoder delegira oblikovanje na Upute i stavlja van snage izdanje iz 2016.. Nijedan javni dokument ne propisuje font, velicinu, prored, margine, opseg ni citatni stil, pa nema nacrta. Studentski zavrsni radovi na ebus.hr nisu izvor pravila."
+  },
+  {
+    "id": "ebus-diplomski",
+    "unitId": "ebus",
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "research",
+    "verifiedAt": null,
+    "documentDate": null,
+    "rules": {},
+    "facts": [],
+    "sources": [
+      {
+        "title": "Pravilnik o izradi i obrani zavrsnog rada na strucnom i specijalistickom studiju (22.02.2016.)",
+        "url": "http://ebus.hr/wp-content/uploads/2020/01/pravilnik_o_izradi_i_obrani_zavr%e7nog_rada_lsPF4C8.pdf"
+      },
+      {
+        "title": "Pravilnik o izradi i obrani zavrsnog rada i diplomskog specijalistickog rada (sken, treba OCR)",
+        "url": "http://ebus.hr/wp-content/uploads/2020/01/pravilnik_o_izradi_i_obrani_zavr%e7nog_rada_i_diplomskog_specijalisti%9fkog_rada.pdf"
+      }
+    ],
+    "sourceHierarchy": [],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [],
+    "advisoryScope": [],
+    "programs": [
+      "Specijalisticki diplomski strucni studij Management malih i srednjih poduzeca"
+    ],
+    "profileLabel": "Europska poslovna skola Zagreb, diplomski (specijalisticki) rad",
+    "note": "Pretrazeno 2026-12-09: ebus.hr/dokumenti (WordPress trenutno vraca HTTP 500, pa su dokumenti nadjeni kroz javni direktorij wp-content/uploads), pravilnici iz 2020. do 2022. (studiranje, online studiranje, kvaliteta, strucna praksa), vanjska pretraga. Javni Pravilnik (2016.) delegira oblikovanje na Upute dostupne samo kroz Zstudent, a novija inacica Pravilnika (4.10.2017., sken bez teksta, procitan vizualno) takoder delegira oblikovanje na Upute i stavlja van snage izdanje iz 2016.. Nijedan javni dokument ne propisuje font, velicinu, prored, margine, opseg ni citatni stil, pa nema nacrta. Studentski zavrsni radovi na ebus.hr nisu izvor pravila."
+  },
+  {
+    "id": "vkjs-seminarski",
+    "unitId": "vkjs",
+    "programs": [
+      "Prijediplomski strucni studij VKJS (seminarski rad)",
+      "Specijalisticki diplomski strucni studij VKJS (seminarski rad)"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial",
+    "profileLabel": "VKJS, seminarski rad",
+    "verifiedAt": "2026-12-09",
+    "documentDate": "2019-09-27",
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "justify": true,
+      "requireA4": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "paperSizes": [
+        "A4"
+      ]
+    },
+    "facts": [],
+    "note": "Seminarski rad prema Prilogu 6 Pravilnika o zavrsnim radovima (2019.). Bodovano po nalogu vlasnika 2026-12-09.",
+    "sources": [
+      {
+        "title": "Pravilnik o zavrsnim radovima, Prilog 6 (VPS, 2019.)",
+        "url": "https://policijska-akademija.gov.hr/UserDocsImages/04_vps/2019/pravilnici/Pravilnik%20o%20zavr%C5%A1nim%20radovima%20-%20pro%C4%8Di%C5%A1%C4%87eni%20tekst%20-%202019.%20.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Pravilnik o zavrsnim radovima, Prilog 6 (VPS, 2019.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "Format papira",
+      "Margine",
+      "Vrsta slova",
+      "Velicina slova",
+      "Prored",
+      "Obostrano poravnanje"
+    ],
+    "advisoryScope": []
   }
 ]
