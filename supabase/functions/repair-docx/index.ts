@@ -32,7 +32,7 @@ import { corsHeadersFor } from '../_shared/cors.ts';
 import { hashClientIpSalted, requireTrustedClientIp } from '../_shared/hash-ip.ts';
 import { readFormDataBounded, metaWithinBudget } from '../_shared/read-body.ts';
 import { computeFingerprint } from '../../../src/fingerprint/fingerprint.ts';
-import { extractFingerprintInputFromDocx } from '../../../src/fingerprint/extract-from-docx.ts';
+import { extractFingerprintInputFromDocx, extractParagraphTextsFromDocx } from '../../../src/fingerprint/extract-from-docx.ts';
 import { readZip } from '../../../src/repair/zip-codec.ts';
 import { DOCX_MAX_UPLOAD_BYTES, REPAIR_MAX_REQUESTS, paramsWithinBudget } from '../../../src/repair/docx-budget.ts';
 import {
@@ -44,7 +44,7 @@ import {
 import { resolveParams, type ParamSource } from '../../../src/repair/param-authority.ts';
 import { isBillableWorkType, billableMismatch } from '../../../src/report/billable-work-type.ts';
 import { readAccessRows, type AccessDb } from '../../../src/report/entitlement-access.ts';
-import { decideReportAccess } from '../../../src/report/slot-logic.ts';
+import { decideReportAccess, REPAIR_RECHECK_SLOT_DAILY_CAP } from '../../../src/report/slot-logic.ts';
 import { coverageTierForStatus } from '../../../src/report/guarantee.ts';
 import { resolveDailyCap } from '../../../src/report/partner.ts';
 import { estimateWorkType } from '../../../src/report/work-type-estimate.ts';
@@ -66,6 +66,9 @@ import { attemptCapStatus, dropAttempt, finishAttempt, reserveAttempt } from './
 const SUPABASE_URL = Deno.env.get('SUPABASE_URL')!;
 const SERVICE_ROLE = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!;
 const DAILY_CAP = Number(Deno.env.get('DAILY_CAP') ?? '30');
+// H1 (2026-12): strop besplatnih ponovnih popravaka po slotu u 24h. Broji sve 'recheck' zapise
+// slota u report_generations (i ponovne izvjestaje istog slota), jer oba su besplatna upotreba slota.
+const RECHECK_SLOT_DAILY_CAP = Number(Deno.env.get('REPAIR_RECHECK_SLOT_DAILY_CAP') ?? String(REPAIR_RECHECK_SLOT_DAILY_CAP));
 const IP_HASH_SALT = Deno.env.get('IP_HASH_SALT') ?? '';
 const ALLOWED_ORIGINS = (Deno.env.get('ALLOWED_ORIGIN') ?? 'https://lektahr.netlify.app')
   .split(',').map((s) => s.trim()).filter(Boolean);
@@ -433,6 +436,9 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
     //    klijentskog JSON-a pa je jedan potroseni slot mogao "posuditi" identitet za popravak
     //    BILO KOJEG drugog dokumenta iste vrste rada (isti meta, zamijenjen file). title/author
     //    se namjerno ne pokusavaju izvuci (naslovnica varijante); computeFingerprint pada na prvi H1.
+    //    H1 (2026-12): naslov i nazivi poglavlja nisu identitet rada (drugi rad istog naslova, dva
+    //    rada koja pocinju s "Uvod"), pa otisak popravka nosi i otisak SADRZAJA iz istih bajtova;
+    //    ponovni popravak presudjuje repairFingerprintMatch (decideReportAccess, match: 'repair').
     let fingerprint: ReturnType<typeof computeFingerprint>;
     try {
       const entries = await readZip(docxBytes);
@@ -440,10 +446,11 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
       const documentEntry = entries.find((e) => e.name === 'word/document.xml');
       const stylesEntry = entries.find((e) => e.name === 'word/styles.xml');
       if (!documentEntry) return json({ error: 'invalid_docx' }, 422);
-      fingerprint = computeFingerprint(extractFingerprintInputFromDocx(
-        decoder.decode(documentEntry.data),
-        stylesEntry ? decoder.decode(stylesEntry.data) : '',
-      ));
+      const documentXml = decoder.decode(documentEntry.data);
+      fingerprint = computeFingerprint({
+        ...extractFingerprintInputFromDocx(documentXml, stylesEntry ? decoder.decode(stylesEntry.data) : ''),
+        bodyParagraphs: extractParagraphTextsFromDocx(documentXml),
+      });
     } catch (_e) {
       return json({ error: 'invalid_docx' }, 422);
     }
@@ -499,12 +506,16 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
         partner ? { status: (partner as any).status, dailyCap: (partner as any).daily_cap } : null, DAILY_CAP);
 
       // Slotovi i prava zajednickim citanjem (entitlement-access.ts, snapshot prozora s prava).
-      const [access, { count: recent }] = await Promise.all([
+      const since24h = new Date(Date.now() - 24 * 3600 * 1000).toISOString();
+      const [access, { count: recent }, rechecks] = await Promise.all([
         // supabase-js klijent je strukturni nadskup AccessDb, ali je njegov tip predubok za izravnu
         // usporedbu (TS2589), pa ide kroz unknown.
         readAccessRows(admin as unknown as AccessDb, user.id, workType, now),
         admin.from('report_generations').select('id', { count: 'exact', head: true })
-          .eq('user_id', user.id).gt('created_at', new Date(Date.now() - 24 * 3600 * 1000).toISOString()),
+          .eq('user_id', user.id).gt('created_at', since24h),
+        // H1: ponovni pristupi po slotu u 24h, za strop ponovnih popravaka po slotu.
+        admin.from('report_generations').select('slot_id')
+          .eq('user_id', user.id).eq('status', 'recheck').gt('created_at', since24h),
       ]);
 
       // Greska upita NIJE "nema prava" (inace bi npr. PGRST201 placenom korisniku vratio 402).
@@ -513,20 +524,42 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
         console.error('[repair-docx] entitlement_lookup_failed', access.error);
         return json({ error: 'internal' }, 500);
       }
+      // Nepoznat broj ponovnih popravaka nije nula (fail-closed): bez njega se strop ne moze primijeniti.
+      if (rechecks.error || !Array.isArray(rechecks.data)) {
+        console.error('[repair-docx] recheck_count_failed', rechecks.error);
+        return json({ error: 'internal' }, 500);
+      }
+      const recheckCountBySlot: Record<string, number> = {};
+      for (const r of rechecks.data as { slot_id: string | null }[]) {
+        if (r.slot_id) recheckCountBySlot[r.slot_id] = (recheckCountBySlot[r.slot_id] ?? 0) + 1;
+      }
 
       const decision = decideReportAccess({
         now, workType, fingerprint,
         activeSlots: access.activeSlots,
         entitlements: access.entitlements,
         recentGenerationCount: recent ?? 0,
-      }, { dailyCap });
+        recheckCountBySlot,
+      }, { dailyCap, match: 'repair', recheckDailyCap: RECHECK_SLOT_DAILY_CAP });
 
-      if (decision.decision === 'rate_limited') { await log('rate_limited', null); return json({ error: 'rate_limited', reason: 'paid_daily' }, 429); }
+      if (decision.decision === 'rate_limited') { await log('rate_limited', null); return json({ error: 'rate_limited', reason: decision.reason ?? 'paid_daily' }, 429); }
       if (decision.decision === 'payment_required') { await log('denied', null); return json({ error: 'payment_required', workType: decision.workType }, 402); }
 
       if (decision.decision === 'recheck') {
         const slotId = decision.slotId;
-        commit = async () => { await log('recheck', slotId); return { slotId }; };
+        const bindContent = decision.bindContent === true;
+        commit = async () => {
+          // Naslijedjeni slot bez otiska sadrzaja: nakon prvog ponovnog popravka veze se sadrzaj, pa
+          // svaki sljedeci presudjuje sadrzaj (repairFingerprintMatch). Uvjet `fingerprint->content
+          // is null` cini vezanje jednokratnim i pri utrci dvaju zahtjeva.
+          if (bindContent) {
+            const bound = await admin.from('document_slots').update({ fingerprint })
+              .eq('id', slotId).eq('user_id', user.id).is('fingerprint->content', null);
+            if (bound.error) console.error('[repair-docx] slot_content_bind_failed', bound.error);
+          }
+          await log('recheck', slotId);
+          return { slotId };
+        };
       } else {
         const label = (fingerprint.titleNorm || 'rad').slice(0, 60);
         const coverageTier = coverageTierForStatus(meta.profileStatus);
