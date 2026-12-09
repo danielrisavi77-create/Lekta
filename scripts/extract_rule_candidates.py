@@ -26,13 +26,10 @@ import os
 import re
 import sys
 
-try:
-    import fitz  # PyMuPDF
-except ImportError:  # pragma: no cover
-    print("PyMuPDF nije instaliran: pip install pymupdf", file=sys.stderr)
-    raise SystemExit(1)
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "lib"))
+from pdf_text import open_pdf  # noqa: E402  (pdfplumber, MIT; vidi scripts/lib/pdf_text.py)
 SOURCES = os.path.join(ROOT, "data", "sources")
 OUT = os.path.join(ROOT, "docs", "generated", "rule-candidates.json")
 DOSSIER_DIR = os.path.join(ROOT, "data", "verification", "rule-dossiers")
@@ -64,7 +61,7 @@ def usable(text: str) -> bool:
 
 def scan(path: str, unit_id: str) -> list[dict]:
     try:
-        doc = fitz.open(path)
+        doc = open_pdf(path)
     except Exception:
         return []
     found: list[dict] = []
