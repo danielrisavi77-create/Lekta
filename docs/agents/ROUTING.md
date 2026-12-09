@@ -254,7 +254,7 @@ vrijedi jedno pravilo za lokalni rad:
   za svaku sesiju, ne samo kad je stroj vidljivo pretrpan.
 
 Od DAN-80 CLAUDE.md tvrdi gate glasi: lokalno `npm run orphan-scan` i ciljani testovi, a puni gate je
-CI na zadnjem commitu PR-a (`build-gate` plus `vitest-gate`, Vitest u 4 sharda po Node 20 i 24).
+CI na zadnjem commitu PR-a (`build-gate` plus `vitest-gate`, Vitest u 6 shardova po Node 20 i 24).
 Lokalni `npm run check` ostaje puni lanac za `release:check` i kad je CI nedostupan. CI i dalje mjeri
 stanje mastera prije merga; lokalni ciljani testovi su most do tog dokaza, ne zamjena za njega.
 
