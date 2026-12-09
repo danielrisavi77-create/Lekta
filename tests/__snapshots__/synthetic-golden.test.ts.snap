@@ -157,10 +157,10 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "Sve prepoznate citatnice imaju podudaranje",
-      "earned": 10,
-      "max": 10,
-      "status": "pass",
+      "detail": "Nije moguće utvrditi: U tekstu nije prepoznata nijedna autor-godina citatnica, pa podudaranje citatnica s literaturom nije izmjereno.",
+      "earned": 0,
+      "max": 0,
+      "status": "unmeasurable",
       "title": "Citirano → literatura",
     },
     {
@@ -221,10 +221,10 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "Datumi pristupa su pronađeni gdje se očekuju",
-      "earned": 5,
-      "max": 5,
-      "status": "pass",
+      "detail": "Nije moguće utvrditi: U literaturi nije pronađen nijedan mrežni izvor (URL), pa datum pristupa nije bilo moguće provjeriti.",
+      "earned": 0,
+      "max": 0,
+      "status": "unmeasurable",
       "title": "Datumi pristupa mrežnim izvorima",
     },
     {
@@ -387,7 +387,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
   "profile": "FPZG · diplomska Politologija · diplomski rad",
   "profileFingerprint": null,
   "profileStatus": "verified",
-  "score": 81,
+  "score": 79,
   "stats": {
     "characters": 73613,
     "citations": 0,
@@ -573,10 +573,10 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "Sve prepoznate citatnice imaju podudaranje",
-      "earned": 10,
-      "max": 10,
-      "status": "pass",
+      "detail": "Nije moguće utvrditi: U tekstu nije prepoznata nijedna autor-godina citatnica, pa podudaranje citatnica s literaturom nije izmjereno.",
+      "earned": 0,
+      "max": 0,
+      "status": "unmeasurable",
       "title": "Citirano → literatura",
     },
     {
@@ -637,10 +637,10 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "Datumi pristupa su pronađeni gdje se očekuju",
-      "earned": 5,
-      "max": 5,
-      "status": "pass",
+      "detail": "Nije moguće utvrditi: U literaturi nije pronađen nijedan mrežni izvor (URL), pa datum pristupa nije bilo moguće provjeriti.",
+      "earned": 0,
+      "max": 0,
+      "status": "unmeasurable",
       "title": "Datumi pristupa mrežnim izvorima",
     },
     {
@@ -803,7 +803,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
   "profile": "FPZG · diplomska Politologija · diplomski rad",
   "profileFingerprint": null,
   "profileStatus": "verified",
-  "score": 83,
+  "score": 81,
   "stats": {
     "characters": 73613,
     "citations": 0,
@@ -989,10 +989,10 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "Sve prepoznate citatnice imaju podudaranje",
-      "earned": 10,
-      "max": 10,
-      "status": "pass",
+      "detail": "Nije moguće utvrditi: U tekstu nije prepoznata nijedna autor-godina citatnica, pa podudaranje citatnica s literaturom nije izmjereno.",
+      "earned": 0,
+      "max": 0,
+      "status": "unmeasurable",
       "title": "Citirano → literatura",
     },
     {
@@ -1053,10 +1053,10 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "Datumi pristupa su pronađeni gdje se očekuju",
-      "earned": 5,
-      "max": 5,
-      "status": "pass",
+      "detail": "Nije moguće utvrditi: U literaturi nije pronađen nijedan mrežni izvor (URL), pa datum pristupa nije bilo moguće provjeriti.",
+      "earned": 0,
+      "max": 0,
+      "status": "unmeasurable",
       "title": "Datumi pristupa mrežnim izvorima",
     },
     {
@@ -1190,7 +1190,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
   "profile": "FPZG · diplomska Politologija · diplomski rad",
   "profileFingerprint": null,
   "profileStatus": "verified",
-  "score": 85,
+  "score": 83,
   "stats": {
     "characters": 73498,
     "citations": 0,
@@ -1336,10 +1336,10 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "Sve prepoznate citatnice imaju podudaranje",
-      "earned": 10,
-      "max": 10,
-      "status": "pass",
+      "detail": "Nije moguće utvrditi: U tekstu nije prepoznata nijedna autor-godina citatnica, pa podudaranje citatnica s literaturom nije izmjereno.",
+      "earned": 0,
+      "max": 0,
+      "status": "unmeasurable",
       "title": "Citirano → literatura",
     },
     {
@@ -1392,10 +1392,10 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "Datumi pristupa su pronađeni gdje se očekuju",
-      "earned": 5,
-      "max": 5,
-      "status": "pass",
+      "detail": "Nije moguće utvrditi: U literaturi nije pronađen nijedan mrežni izvor (URL), pa datum pristupa nije bilo moguće provjeriti.",
+      "earned": 0,
+      "max": 0,
+      "status": "unmeasurable",
       "title": "Datumi pristupa mrežnim izvorima",
     },
     {
@@ -1486,7 +1486,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
   "profile": "FPZG · doktorski studij Politologija · doktorski rad",
   "profileFingerprint": null,
   "profileStatus": "verified",
-  "score": 87,
+  "score": 85,
   "stats": {
     "characters": 13746,
     "citations": 0,
@@ -1672,18 +1672,18 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "Sve prepoznate citatnice imaju podudaranje",
-      "earned": 10,
-      "max": 10,
-      "status": "pass",
+      "detail": "Nije moguće utvrditi: U tekstu nije prepoznata nijedna autor-godina citatnica, pa podudaranje citatnica s literaturom nije izmjereno.",
+      "earned": 0,
+      "max": 0,
+      "status": "unmeasurable",
       "title": "Citirano → literatura",
     },
     {
       "category": "citations",
-      "detail": "Svi strukturirano prepoznati izvori pojavljuju se u tekstu",
-      "earned": 7,
-      "max": 7,
-      "status": "pass",
+      "detail": "Nije moguće utvrditi: Nijedan zapis literature nema prepoznatog autora i godinu, pa nije izmjereno pojavljuju li se izvori u tekstu.",
+      "earned": 0,
+      "max": 0,
+      "status": "unmeasurable",
       "title": "Literatura → citirano",
     },
     {
@@ -1696,10 +1696,10 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "Nisu pronađeni očito nepotpuni zapisi",
-      "earned": 5,
-      "max": 5,
-      "status": "pass",
+      "detail": "Nije moguće utvrditi: Popis literature nije pronađen ili nema nijednog zapisa, pa potpunost zapisa nije izmjerena.",
+      "earned": 0,
+      "max": 0,
+      "status": "unmeasurable",
       "title": "Potpunost bibliografskih zapisa",
     },
     {
@@ -1728,10 +1728,10 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "Datumi pristupa su pronađeni gdje se očekuju",
-      "earned": 5,
-      "max": 5,
-      "status": "pass",
+      "detail": "Nije moguće utvrditi: U literaturi nije pronađen nijedan mrežni izvor (URL), pa datum pristupa nije bilo moguće provjeriti.",
+      "earned": 0,
+      "max": 0,
+      "status": "unmeasurable",
       "title": "Datumi pristupa mrežnim izvorima",
     },
     {
@@ -1886,7 +1886,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
   "profile": "FPZG · prijediplomska Politologija · završni rad",
   "profileFingerprint": null,
   "profileStatus": "verified",
-  "score": 59,
+  "score": 46,
   "stats": {
     "characters": 292,
     "citations": 0,
@@ -2072,10 +2072,10 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "Sve prepoznate citatnice imaju podudaranje",
-      "earned": 10,
-      "max": 10,
-      "status": "pass",
+      "detail": "Nije moguće utvrditi: U tekstu nije prepoznata nijedna autor-godina citatnica, pa podudaranje citatnica s literaturom nije izmjereno.",
+      "earned": 0,
+      "max": 0,
+      "status": "unmeasurable",
       "title": "Citirano → literatura",
     },
     {
@@ -2128,10 +2128,10 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "Datumi pristupa su pronađeni gdje se očekuju",
-      "earned": 5,
-      "max": 5,
-      "status": "pass",
+      "detail": "Nije moguće utvrditi: U literaturi nije pronađen nijedan mrežni izvor (URL), pa datum pristupa nije bilo moguće provjeriti.",
+      "earned": 0,
+      "max": 0,
+      "status": "unmeasurable",
       "title": "Datumi pristupa mrežnim izvorima",
     },
     {
@@ -2251,7 +2251,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
   "profile": "FPZG · prijediplomska Politologija · završni rad",
   "profileFingerprint": null,
   "profileStatus": "verified",
-  "score": 88,
+  "score": 86,
   "stats": {
     "characters": 38650,
     "citations": 0,
@@ -2333,9 +2333,9 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "formatting",
-      "detail": "font Times New Roman · 12 pt · prored ? · poravnanje default",
-      "earned": 2,
-      "max": 6,
+      "detail": "font Times New Roman · 12 pt · prored ? · poravnanje default · nije izmjereno: prored",
+      "earned": 1.5,
+      "max": 4.5,
       "status": "warn",
       "title": "Oblikovanje fusnota",
     },
@@ -2573,10 +2573,10 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "Odabrani profil ne zahtijeva datum pristupa za svaki URL",
-      "earned": 5,
-      "max": 5,
-      "status": "pass",
+      "detail": "Informativno: ne ulazi u službenu ocjenu. Odabrani profil ne zahtijeva datum pristupa za svaki URL",
+      "earned": 0,
+      "max": 0,
+      "status": "informational",
       "title": "Datumi pristupa mrežnim izvorima",
     },
     {
@@ -2630,7 +2630,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "formatting",
-      "detail": "Očekuje se Times New Roman 10, prored 1, razmak prije/poslije 0 i obostrano poravnanje.",
+      "detail": "Profil očekuje: Times New Roman, 10 pt, prored 1, obostrano poravnanje. Odstupa: veličina, poravnanje.",
       "severity": "warning",
       "title": "Fusnote odstupaju od pravnog profila",
       "where": "Fusnote",
@@ -2756,7 +2756,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "formatting",
-      "detail": "Nije moguće utvrditi: Nijedna dimenzija oblikovanja fusnota (font, veličina, prored, poravnanje) nije zapisana u dokumentu.",
+      "detail": "Nije moguće utvrditi: Dokument nema nijednu Word fusnotu, pa oblikovanje fusnota nije bilo moguće izmjeriti.",
       "earned": 0,
       "max": 0,
       "status": "unmeasurable",
@@ -2988,10 +2988,10 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "Odabrani profil ne zahtijeva datum pristupa za svaki URL",
-      "earned": 5,
-      "max": 5,
-      "status": "pass",
+      "detail": "Informativno: ne ulazi u službenu ocjenu. Odabrani profil ne zahtijeva datum pristupa za svaki URL",
+      "earned": 0,
+      "max": 0,
+      "status": "informational",
       "title": "Datumi pristupa mrežnim izvorima",
     },
     {
@@ -3103,7 +3103,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
   "profile": "Pravni fakultet · integrirani studij Pravo · diplomski rad",
   "profileFingerprint": null,
   "profileStatus": "verified",
-  "score": 78,
+  "score": 77,
   "stats": {
     "characters": 24444,
     "citations": 0,

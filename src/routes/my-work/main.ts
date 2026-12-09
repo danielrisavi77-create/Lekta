@@ -3,7 +3,8 @@ import { fetchRepairJobs } from '../../report/repair-history';
 import { repairHistoryConfigFrom } from '../../report/repair-history-config';
 import { STORAGE_KEYS, safeStorageGet } from '../../shared/browser-storage';
 import { loadProductionConfig } from '../../config/production-config';
-import { accountView, localWorkView, type AccountView, type LocalWorkView } from './view-model';
+import { LOCAL_DOCUMENT_TTL_MS } from '../../session/local-document-session';
+import { accountView, localRetentionText, localWorkView, signInPrompt, type AccountView, type LocalWorkView } from './view-model';
 import '../../shared/ui-boot';
 import '../../shared/page-chrome.css';
 import '../../shared/page-app.css';
@@ -49,9 +50,11 @@ function renderAccount(view: AccountView): string {
       // Ponuditi prijavu koja nigdje ne vodi gore je od toga da je nema.
       return note('Prijava još nije uključena u ovoj verziji.');
     case 'signed-out':
-      return `${note('Nisi prijavljen. Prijava se otvara iz alata.')}<a class="btn btn-secondary" href="/">Otvori alat</a>`;
-    case 'expired':
-      return `${note('Prijava je istekla. Prijavi se ponovno iz alata.')}<a class="btn btn-secondary" href="/">Otvori alat</a>`;
+    case 'expired': {
+      // Prijava je na `/rad/`, ne na `/` (A-01): poveznica na ulaz vodila je na stranicu bez prijave.
+      const prompt = signInPrompt(view.kind);
+      return `${note(prompt.text)}<a class="btn btn-secondary" href="${esc(prompt.href)}">${esc(prompt.label)}</a>`;
+    }
     case 'error':
       // NE prazan popis: dohvat je pao, pa ne znamo ima li popravaka.
       return note(`Popis popravaka nije dohvaćen (${view.message}). Pokušaj osvježiti stranicu.`);
@@ -112,6 +115,10 @@ async function loadAccount(now: number): Promise<void> {
 
 function start(): void {
   const now = Date.now();
+  // Rok u opisu dolazi iz iste konstante koju pohrana provodi (A-18); staticni tekst u HTML-u je
+  // samo prikaz bez JavaScripta, a test drzi da je jednak ovome.
+  const retention = document.getElementById('localRetention');
+  if (retention) retention.textContent = localRetentionText(LOCAL_DOCUMENT_TTL_MS);
   // Namjerno bez `await` jedne za drugom: polovice su neovisne, pa spor ili pokvaren racun ne smije
   // odgoditi popis lokalnih radova, koji ne treba mrezu.
   void loadLocal(now);

@@ -965,7 +965,7 @@ input[type="checkbox"]:focus-visible{outline:2px solid var(--scan,var(--brand));
 .ks-video-dots{display:flex;gap:7px;padding:2px 4px 10px;align-items:center}
 .ks-video-dots i{width:9px;height:9px;border-radius:50%;background:#5c554d}
 .ks-video-dots i.d1{background:var(--red)}
-.ks-video-dots span{margin-left:auto;font:500 9.5px var(--sans);letter-spacing:.18em;color:rgba(237,231,220,.4);text-transform:uppercase}
+.ks-video-dots span{margin-left:auto;font:500 11px var(--sans);letter-spacing:.14em;color:rgba(237,231,220,.64);text-transform:uppercase}
 .ks-video{display:block;width:100%;aspect-ratio:16/9;border:0;background:#191512;cursor:pointer}
 .ks-video-note{position:absolute;right:-14px;top:-22px;transform:rotate(5deg);font-family:var(--font-hand);font-size:24px;color:var(--red);font-weight:400;--emph-weight:400;--emph-style:italic}
 /* Video overlayi zive na uvijek tamnom okviru (#0F0C0A u obje teme), pa su im boje
@@ -1069,6 +1069,8 @@ input[type="checkbox"]:focus-visible{outline:2px solid var(--scan,var(--brand));
 .ks-bar b{font-family:var(--font-hand);font-size:22px;text-align:right;font-weight:400;--emph-weight:400;--emph-style:italic}
 .ks-red-btn{margin-top:26px;background:var(--red-deep);color:#F7F3E8;font:600 12px var(--sans);letter-spacing:.06em;padding:13px 22px;text-transform:uppercase;border:0;border-radius:0;cursor:pointer}
 .ks-red-btn:hover{background:var(--paper-ink)}
+a.ks-red-btn{display:inline-block;text-decoration:none}
+a.ks-red-btn:hover{color:#F7F3E8}
 /* 3. Sto ti lektor podcrta: klik na problem oznaci mjesto u dokumentu */
 #podcrta{padding:0 0 96px}
 .ks-doc-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:48px;align-items:start}
@@ -1102,7 +1104,7 @@ input[type="checkbox"]:focus-visible{outline:2px solid var(--scan,var(--brand));
 .ks-koment{position:absolute;right:-14px;width:168px;background:var(--desk-2);color:var(--desk-ink);padding:13px 14px;box-shadow:var(--paper-sh);font-family:var(--sans);opacity:0;pointer-events:none;transition:opacity .3s}
 .ks-koment-0{top:208px}.ks-koment-1{top:96px}.ks-koment-2{top:330px}.ks-koment-3{top:430px}.ks-koment-4{top:40px}
 .ks-doc-grid[data-issue="0"] .ks-koment-0,.ks-doc-grid[data-issue="1"] .ks-koment-1,.ks-doc-grid[data-issue="2"] .ks-koment-2,.ks-doc-grid[data-issue="3"] .ks-koment-3,.ks-doc-grid[data-issue="4"] .ks-koment-4{opacity:1}
-.ks-koment-code{font:600 9.5px var(--sans);letter-spacing:.16em;color:var(--red);text-transform:uppercase}
+.ks-koment-code{font:600 11px var(--sans);letter-spacing:.12em;color:var(--red-on-desk);text-transform:uppercase}
 .ks-koment p{margin:8px 0 0;font:11.5px/1.65 var(--display-serif);color:var(--desk-muted);--emph-weight:400;--emph-style:italic}
 .ks-koment-fix{margin-top:10px;font-family:var(--font-hand);font-size:20px;color:var(--pass);transform:rotate(-1deg);font-weight:400;--emph-weight:400;--emph-style:italic}
 /* popis provjera: akordeon kao list papira */
@@ -1439,7 +1441,7 @@ a.mw-item-name:hover{text-decoration:underline}
   --emph-weight: 400;
   --emph-style: italic;
 }
-.site-stats-note{flex-basis:100%;text-align:center;font-size:.8rem;opacity:.85}
+.site-stats-note{flex-basis:100%;text-align:center;font-size:.8rem}
 
 /* KARTICA POTVRDE PROFILA (`#analyzeProfile`).
  *
@@ -1592,3 +1594,27 @@ a.mw-item-name:hover{text-decoration:underline}
 
 /* Zaglavlje tablice ostaje mono, pa smije nositi tezinu; 600 je isti naglasak. */
 .check-table th{font-weight:600}
+
+/* ===== UX W1 /saznaj-vise/ i /moji-radovi/ (revizija 2026-11) ===== */
+/* A-17: zaglavlje /moji-radovi/ ide okomito: oznaka (mono), naslov, opis u jednom stupcu. Prva sekcija je
+   primarna (veci H1), druga je pomocna (manji H2). Rasporedi s .ks-no / .ks-sec-side na /saznaj-vise/ ostaju. */
+#moji-radovi .ks-sec-head{flex-direction:column;align-items:flex-start;flex-wrap:nowrap;gap:10px;margin-bottom:28px}
+#moji-radovi .ks-sec-k{font:600 11px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--desk-muted)}
+#moji-radovi .ks-sec-sub{margin:0;max-width:60ch;font-size:17px;line-height:1.6;color:var(--desk-muted)}
+#moji-radovi #racun .ks-sec-head h2{font-size:clamp(26px,3vw,36px)}
+/* B-07 i B-08: mobitel. Pecat granice ide ispod redaka oznaka, a mete su >= 44 px. */
+@media(max-width:600px){
+  .ks-priv-glabel{top:96px}
+  .ks-priv-nalaz{bottom:46px;width:132px}
+  .ks-priv-ostaje{left:20px;bottom:12px;font-size:17px}
+  .ks-priv-btn{min-height:44px}
+  .ks-step{min-height:44px}
+  .ks-di{min-height:44px}
+  .ks-alati{flex-direction:column;overflow-x:visible}
+  .ks-alati a{width:auto}
+  .ks-ink-btn{min-height:44px;display:inline-flex;align-items:center}
+  #faq .faq summary{min-height:44px}
+}
+/* A-12: dva gumba privole imaju istu tezinu (oba obrubljena), da pristanak ne bude gurnut ispunjenim gumbom. */
+.consent-banner .consent-actions .btn{background:transparent;color:var(--paper-ink);border:1.5px solid var(--paper-ink);box-shadow:none;transform:none}
+.consent-banner .consent-actions .btn:hover{background:var(--paper-ink);color:var(--paper);box-shadow:none;transform:none}

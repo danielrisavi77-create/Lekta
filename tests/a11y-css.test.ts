@@ -8,6 +8,7 @@ import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
+import { razrijesiDanje } from './helpers/theme-palette';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (f: string) => readFileSync(join(root, f), 'utf8');
@@ -128,7 +129,8 @@ describe('pojacan kontrast u danjem svjetlu (Z6)', () => {
   });
 
   const DISPLAY = read('src/shared/display-settings.css');
-  const SUSTAV = read('src/shared/design-system.css');
+  // Svijetle grane su od 2026-11-29 preusmjeravanja na `--day-*`; kontrast se racuna nad vrijednoscu.
+  const SUSTAV = razrijesiDanje(read('src/shared/design-system.css'));
 
   it('prigusen tekst prolazi AA na OBA papira danjeg svjetla', () => {
     const muted = hex(tokenUBloku(DISPLAY, '[data-contrast="high"]', 'paper-muted'));
@@ -186,7 +188,8 @@ describe('racun: pecat i onemoguceni gumb "Uskoro" kontrast (Z11)', () => {
     return m![1].trim();
   };
 
-  const SUSTAV = read('src/shared/design-system.css');
+  // Svijetle grane su od 2026-11-29 preusmjeravanja na `--day-*`; kontrast se racuna nad vrijednoscu.
+  const SUSTAV = razrijesiDanje(read('src/shared/design-system.css'));
   const RACUN = read('src/shared/pricing-receipt.css');
 
   const okOnSoft = hex(tokenUBloku(SUSTAV, ':root {', 'ok-on-soft'));
@@ -273,7 +276,8 @@ describe('Z15 traka: kontrast teksta u obje teme, meta >= 24px', () => {
     return m![1].trim();
   };
 
-  const SUSTAV = read('src/shared/design-system.css');
+  // Svijetle grane su od 2026-11-29 preusmjeravanja na `--day-*`; kontrast se racuna nad vrijednoscu.
+  const SUSTAV = razrijesiDanje(read('src/shared/design-system.css'));
   const TRAKA = read('src/shared/site-chrome.css');
   const TEME: ReadonlyArray<readonly ['dark' | 'light', string]> = [
     ['dark', ':root {'],

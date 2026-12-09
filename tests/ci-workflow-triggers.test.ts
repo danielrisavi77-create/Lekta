@@ -36,7 +36,8 @@ function loadWorkflows(): NamedWorkflow[] {
 const PUSH_EXCEPTIONS = new Set<string>([
   'foundation-check.yml',
   // push je vezan iskljucivo uz gransku spike-granu
-  // (architecture/lekta-katedra-foundation-v0.1), ne uz master; pull_request grana pokriva master.
+  // (architecture/lekta-katedra-foundation-v0.1), ne uz master. Od 2026-11-29 nema pull_request
+  // trigera: obvezni kontekst `check` daje agregat u check.yml.
   'word-proof.yml',
   // push na master i release/** (T80): Word dokaz na self-hosted runneru nema pull_request
   // trigera, pa nema ni dvostrukog runa; dopustene grane provjerava zaseban test ispod.
@@ -129,5 +130,11 @@ describe('uredjivanje opisa PR-a (edited) pokrece SAMO provjeru opisa', () => {
     expect(Object.keys(wf!.doc.jobs ?? {})).toEqual(['check']);
     const on = wf!.doc.on as Record<string, { types?: string[] } | null>;
     expect(on.pull_request?.types ?? []).not.toContain('edited');
+  });
+
+  it('foundation-check.yml se ne vrti na PR-u (puni check bi se duplicirao s check.yml)', () => {
+    const wf = workflows.find((w) => w.file === 'foundation-check.yml');
+    const on = wf!.doc.on as Record<string, unknown>;
+    expect(Object.keys(on).sort()).toEqual(['push', 'workflow_dispatch']);
   });
 });

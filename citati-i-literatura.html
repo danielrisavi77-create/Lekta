@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Provjera citata i literature u diplomskom ili završnom radu: Lekta nađe citate u tekstu kojih nema u popisu literature i izvore koji se ne citiraju. Besplatno, lokalno u pregledniku.">
+<meta name="description" content="Provjera citata i literature u diplomskom ili završnom radu: Lekta nađe citate u tekstu kojih nema u popisu literature i izvore koji se ne citiraju. Besplatno tijekom bete, lokalno u pregledniku.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lekta">
 <meta property="og:locale" content="hr_HR">
 <meta property="og:title" content="Provjera citata i literature: citat nije u literaturi | Lekta">
-<meta property="og:description" content="Provjera citata i literature u diplomskom ili završnom radu: Lekta nađe citate u tekstu kojih nema u popisu literature i izvore koji se ne citiraju. Besplatno, lokalno u pregledniku.">
+<meta property="og:description" content="Provjera citata i literature u diplomskom ili završnom radu: Lekta nađe citate u tekstu kojih nema u popisu literature i izvore koji se ne citiraju. Besplatno tijekom bete, lokalno u pregledniku.">
 <link rel="canonical" href="https://lektahr.netlify.app/citati-i-literatura.html">
 <meta property="og:url" content="https://lektahr.netlify.app/citati-i-literatura.html">
 <meta property="og:image" content="https://lektahr.netlify.app/og-image.png">
@@ -17,7 +17,7 @@
 <meta property="og:image:alt" content="Lekta: provjeri rad prije nego što ga predaš.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Provjera citata i literature: citat nije u literaturi | Lekta">
-<meta name="twitter:description" content="Provjera citata i literature u diplomskom ili završnom radu: Lekta nađe citate u tekstu kojih nema u popisu literature i izvore koji se ne citiraju. Besplatno, lokalno u pregledniku.">
+<meta name="twitter:description" content="Provjera citata i literature u diplomskom ili završnom radu: Lekta nađe citate u tekstu kojih nema u popisu literature i izvore koji se ne citiraju. Besplatno tijekom bete, lokalno u pregledniku.">
 <meta name="twitter:image" content="https://lektahr.netlify.app/og-image.png">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -27,7 +27,7 @@
 <script>try{var _e=document.documentElement,_t=localStorage.getItem('lekta.theme')||'dark';if(_t!=='system')_e.dataset.theme=_t;var _d=JSON.parse(localStorage.getItem('lekta.display')||'{}')||{};if(_d.readingFont&&_d.readingFont!=='default')_e.dataset.readingFont=_d.readingFont;if(_d.contrast==='high')_e.dataset.contrast='high';if(_d.motion==='reduce')_e.dataset.motion='reduce';}catch(e){}</script>
 <style>
 *{box-sizing:border-box}
-a{color:inherit}:focus-visible{outline:none;box-shadow:var(--focus);border-radius:6px}
+a{color:inherit}:focus-visible{outline:none;box-shadow:var(--focus);border-radius:2px}
 
 .shell{width:min(var(--max),calc(100% - 40px));margin:auto}
 .logo-tick{width:15px;height:13px;flex:0 0 auto;color:var(--brand);transform:translateY(1px)}
@@ -35,15 +35,16 @@ a{color:inherit}:focus-visible{outline:none;box-shadow:var(--focus);border-radiu
 .pillar{transition:transform .22s var(--ease-out-3),box-shadow .22s var(--ease-out-3)}
 .pillar:hover{transform:translateY(-2px);box-shadow:var(--shadow-sm)}
 @media(prefers-reduced-motion:reduce){.pillar,.btn{transition:none}.pillar:hover{transform:none}}
-.btn{border:0;border-radius:12px;padding:11px 16px;font-weight:750;display:inline-flex;align-items:center;gap:8px;text-decoration:none;cursor:pointer;transition:.18s transform}
+.btn{border:0;border-radius:2px;padding:11px 16px;font-weight:750;display:inline-flex;align-items:center;gap:8px;text-decoration:none;cursor:pointer;transition:.18s transform}
 .btn:hover{transform:translateY(-1px)}
-.backlink{display:inline-flex;align-items:center;gap:7px;color:var(--muted);text-decoration:none;font-size:13px;font-weight:650;margin-bottom:14px}
+.hero-back{margin-bottom:6px}
+.backlink{display:inline-flex;align-items:center;gap:7px;min-height:44px;color:var(--desk-muted);text-decoration:none;font-size:13px;font-weight:650}
 
 /* dokument motiv: hero kao list papira s marginom */
 .hero{padding:48px 0 20px}
-.paper{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:40px 44px 40px 60px;overflow:hidden}
-.paper:before{content:"";position:absolute;left:34px;top:26px;bottom:26px;width:1.5px;background:color-mix(in srgb,var(--brand) 55%,transparent);opacity:.5}
-.folio{position:absolute;top:20px;right:26px;font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.02em}
+.paper{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:40px 44px;overflow:hidden}
+/* ukras iz premium.css (dijagonalna crta) sijece naslov; na ovoj stranici ga nema */
+main[data-premium-surface] .hero::after{display:none}
 .eyebrow{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--brand)}
 .hero h1{font-family:var(--display-serif);font-size:clamp(30px,4.6vw,50px);line-height:1.08;letter-spacing:-.015em;margin:14px 0 14px;max-width:760px;font-weight:400;--emph-weight:400;--emph-style:italic}
 .hero h1 .ink{font-style:italic;font-weight:480;color:var(--brand)}
@@ -71,30 +72,17 @@ table.cmp tbody tr:hover td.lekta{background:color-mix(in srgb,var(--brand-soft)
 
 /* stupovi kao paragrafi rada */
 .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.pillar{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:12px;padding:22px;box-shadow:var(--shadow-sm)}
+.pillar{background:var(--panel);border:1px solid var(--line);border-radius:2px;padding:22px;box-shadow:var(--shadow-sm)}
 .pillar .sec{font-family:var(--mono);color:var(--brand);font-weight:700;font-size:15px}
 .pillar h3{font-family:var(--display-serif);margin:8px 0 8px;font-size:18px;font-weight:400;--emph-weight:400;--emph-style:italic}
 .pillar p{margin:0;color:var(--muted);font-size:13.5px}
 
-/* citati kao marginalije */
-.quotes{display:grid;gap:12px;max-width:800px;margin:0 auto}
-.quote{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--line-strong);border-radius:10px;padding:15px 18px;font-size:15px;font-style:italic;color:var(--text)}
-.quote b{font-style:normal;color:var(--brand);font-weight:800}
-
-/* cjenik kao tablica pristojbi */
-.fees{max-width:760px;margin:0 auto}
-.fee-row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 4px;border-bottom:1px solid var(--line)}
-.fee-row:last-child{border-bottom:0}
-.fee-row .label{font-weight:700}.fee-row .dots{flex:1;border-bottom:1px dotted var(--line-strong);transform:translateY(-2px)}
-.fee-row .amount{font-family:var(--mono);font-size:19px;font-weight:800}
-.bench{margin:16px auto 0;max-width:640px;text-align:center;color:var(--muted);font-size:13px;background:var(--warn-soft);border-radius:12px;padding:11px 14px;font-family:var(--display-serif);--emph-weight:400;--emph-style:italic}
-
-.cta{background:linear-gradient(140deg,#191d31,#2a2d63);color:#fff;border-radius:22px;padding:40px;text-align:center;margin:8px 0 34px}
+.cta{background:linear-gradient(140deg,#191d31,#2a2d63);color:#fff;border-radius:2px;padding:40px;text-align:center;margin:8px 0 34px}
 .cta h2{font-family:var(--display-serif);font-size:29px;letter-spacing:-.02em;margin:0 0 8px;font-weight:400;--emph-weight:400;--emph-style:italic}
 .cta p{color:#cdd0e0;margin:0 0 18px}.cta .btn{background:#fff;color:#191d31}
 .disclaimer{text-align:center;color:var(--muted);font-size:12px;margin:20px auto 0;max-width:760px;font-family:var(--display-serif);--emph-weight:400;--emph-style:italic}
 
-@media(max-width:860px){.pillars{grid-template-columns:1fr}.paper{padding:32px 24px 30px 40px}.paper:before{left:22px}}
+@media(max-width:860px){.pillars{grid-template-columns:1fr}.paper{padding:32px 24px 30px}}
 @media(max-width:720px){
   table.cmp{min-width:0}
   table.cmp thead{display:none}
@@ -178,14 +166,21 @@ table.cmp thead th.lekta{color:var(--red-deep)}
 /* KS: kicker i sitni polish */
 .section-head .kicker{color:var(--red)}
 .section-head .kicker::before{background:var(--red)}
-.pillar{border-left:3px solid var(--red)}
 .pillar .sec{color:var(--red-deep)}
-.quote{border-radius:0}
-.bench{border-radius:0}
 .faq-section h2{font-family:var(--display-serif);font-size:clamp(22px,3vw,30px);letter-spacing:-.02em;margin:0 0 16px;font-weight:400;--emph-weight:400;--emph-style:italic}
 .faq{display:flex;flex-direction:column;gap:10px;max-width:760px}
-.faq details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:2px 16px}
-.faq summary{cursor:pointer;font-weight:700;padding:12px 0;list-style:none}
+/* kako radi: jedan numeriran popis, ne druga mreza kartica */
+.steps{list-style:none;margin:0 auto;padding:6px 26px;max-width:760px}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:18px 0;border-top:1px solid var(--paper-line)}
+.steps li:first-child{border-top:0}
+.steps .num{font-family:var(--mono);color:var(--red-deep);font-weight:700;font-size:15px}
+.steps h3{margin:0 0 6px;font-size:18px}
+.steps p{margin:0;color:var(--muted);font-size:13.5px}
+.cta-note{font-size:13px}
+.cta-note a{color:inherit}
+.faq-section{padding-top:8px}
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:2px;padding:2px 16px}
+.faq summary{cursor:pointer;font-weight:700;padding:12px 0;min-height:44px;list-style:none}
 .faq summary::-webkit-details-marker{display:none}
 .faq details[open] summary{border-bottom:1px solid var(--line)}
 .faq p{margin:12px 0;color:var(--muted);font-size:14.5px;line-height:1.6}
@@ -210,22 +205,15 @@ table.cmp thead th.lekta{color:var(--red-deep)}
         <a class="site-chrome__dest" data-site-chrome-dest="faculties" href="/fakulteti/">Po fakultetu</a>
       </nav>
     </div>
-      <div class="site-chrome__mid" data-site-chrome-mid></div>
+      <div class="site-chrome__mid" data-site-chrome-mid><button class="site-chrome__command" type="button" data-site-command title="Otvori Kazalo (Ctrl+K)"><span>Kazalo</span></button></div>
       <div class="site-chrome__right">
         <a class="site-chrome__work" data-site-chrome-dest="my-work" href="/moji-radovi/">Moji radovi</a>
-        <!-- MJEDENA PLOCICA PROFILA. Ladica profila (Z13) jos ne postoji, pa gumb NOSI "Uskoro"
-             i aria-disabled, umjesto da se ponasanje izmislja unaprijed (odluka F8).
-             NATPIS JE OD F8 "FPZG · Dipl." IZ PREDLOSKA, i ne dolazi iz registra profila (194 KB
-             lazy chunk koji traka ne smije ucitati na svakoj stranici) nego iz pecenog indeksa
-             `data/coverage/site-stats.json` (`units[unitId].kratica`, `workTypes[workType]`) i
-             odabira u `lekta.preferences.v2`. Staticki natpis je "Odaberi profil", jer stranica bez
-             JavaScripta pohranu ne moze procitati i ne smije tvrditi profil; `site-chrome.ts` ga
-             zamijeni kraticom. -->
-        <button class="site-chrome__plate" type="button" data-site-chrome-profile aria-disabled="true" title="Uskoro"><span class="site-chrome__plate-dot" aria-hidden="true"></span><span data-site-chrome-profile-label>Odaberi profil</span></button>
+
+        <button class="site-chrome__plate" type="button" data-site-chrome-profile aria-haspopup="dialog" aria-expanded="false"><span class="site-chrome__plate-dot" aria-hidden="true"></span><span data-site-chrome-profile-label>Odaberi profil</span></button>
         <button class="lampa-btn" id="displayBtn" type="button" aria-label="Prilagodi prikaz" aria-expanded="false" aria-controls="lektaPrikazPanel" title="Prilagodi prikaz"><i data-lucide="sliders-horizontal"></i></button>
         <button class="lampa-btn" id="themeBtn" type="button" aria-label="Lampa: promijeni osvjetljenje" title="Radna lampa / danje svjetlo"><i data-lucide="lamp"></i></button>
         <a class="site-chrome__stamp" href="/">Provjeri rad <span aria-hidden="true">&darr;</span></a>
-        <button class="site-chrome__burger" id="mobileMenuBtn" type="button" aria-label="Otvori izbornik" aria-expanded="false" aria-controls="mobileNav"><span class="site-chrome__burger-glif" aria-hidden="true"><i></i><i></i></span></button>
+        <button class="site-chrome__burger" id="mobileMenuBtn" type="button" aria-label="Izbornik" aria-expanded="false" aria-controls="mobileNav"><span class="site-chrome__burger-glif" aria-hidden="true"><i></i><i></i></span><span class="site-chrome__burger-label">Izbornik</span></button>
       </div>
   </div>
   <nav class="site-chrome__sheet" id="mobileNav" aria-label="Mobilna navigacija">
@@ -237,6 +225,7 @@ table.cmp thead th.lekta{color:var(--red-deep)}
     <a class="site-chrome__sheet-item" data-site-chrome-dest="tools" href="/alati.html">Pribor<small class="site-chrome__sheet-note" data-site-chrome-note="tools"></small></a>
     <a class="site-chrome__sheet-item" data-site-chrome-dest="faculties" href="/fakulteti/">Po fakultetu<small class="site-chrome__sheet-note" data-site-chrome-note="profiles"></small></a>
     <a class="site-chrome__sheet-item" data-site-chrome-dest="my-work" href="/moji-radovi/">Moji radovi<small class="site-chrome__sheet-note" data-site-chrome-note="work"></small></a>
+    <button class="site-chrome__sheet-item site-chrome__sheet-command" type="button" data-site-command>Kazalo<span aria-hidden="true">Ctrl / ⌘ K</span></button>
     <div class="site-chrome__sheet-foot">
       <span><a href="/privatnost.html">Privatnost</a> &middot; <a href="/uvjeti-koristenja.html">Uvjeti</a> &middot; <a href="/obrada-dokumenata.html">Obrada</a></span>
       <button class="site-chrome__sheet-aa" type="button" data-display-open>Aa &middot; Prikaz</button>
@@ -247,14 +236,13 @@ table.cmp thead th.lekta{color:var(--red-deep)}
 <main data-premium-surface="citation-audit">
 <section class="hero">
   <div class="shell">
+    <div class="hero-back"><a class="backlink" href="/#top">&larr; Natrag na Lektu</a></div>
     <div class="paper">
-      <span class="folio">Lekta &middot; citati i literatura</span>
-      <a class="backlink" href="/#top">&larr; Natrag na Lektu</a>
       <span class="eyebrow">Provjera citata i literature</span>
       <h1>Citat u tekstu, a nema ga u literaturi? <span class="ink">Lekta to nađe umjesto tebe.</span></h1>
-      <p class="lead">Učitaj .docx i Lekta usporedi svaku citatnicu u tekstu s popisom literature: koje citatnice nemaju izvor, koji izvori se nigdje ne citiraju i koji zapisi izgledaju nepotpuno. Besplatno, u tvom pregledniku, bez slanja rada na server.</p>
+      <p class="lead">Ova stranica opisuje provjeru koja je dio glavne analize rada. U analizi Lekta usporedi svaku citatnicu u tekstu s popisom literature: koje citatnice nemaju izvor, koji izvori se nigdje ne citiraju i koji zapisi izgledaju nepotpuno. Besplatno tijekom bete, u tvom pregledniku, bez slanja rada na server.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="/">Provjeri citate i literaturu &rarr;</a>
+        <a class="btn btn-primary" data-analyzer-cta href="/?utm_source=alat_citati_literatura&utm_medium=organic&utm_campaign=free_tool#top">Provjeri rad &rarr;</a>
         <a class="btn btn-ghost" href="citat.html">Složi citat u alatu</a>
       </div>
     </div>
@@ -266,7 +254,7 @@ table.cmp thead th.lekta{color:var(--red-deep)}
     <div class="section-head"><span class="kicker">Što Lekta provjerava</span><h2>Podudaranje citata i popisa literature</h2></div>
     <div class="pillars">
       <article class="pillar"><div class="sec">&sect; 1</div><h3>Citat bez izvora</h3><p>Za svaku autor-godina citatnicu u tekstu Lekta traži odgovarajući zapis u popisu literature. Ako ga nema, prijavljuje ga s mjestom (odlomak) da ga odmah nađeš.</p></article>
-      <article class="pillar"><div class="sec">&sect; 2</div><h3>Izvor bez citata</h3><p>Obrnuto: zapisi u literaturi koji se nigdje u tekstu ne citiraju. Čest razlog vraćanja rada, a lako se previdi ručno.</p></article>
+      <article class="pillar"><div class="sec">&sect; 2</div><h3>Izvor bez citata</h3><p>Obrnuto: zapisi u literaturi koji se nigdje u tekstu ne citiraju. Lako se previdi ručno.</p></article>
       <article class="pillar"><div class="sec">&sect; 3</div><h3>Nepotpun i nedosljedan zapis</h3><p>Zapisi bez godine ili autora, nedosljedna interpunkcija, gole poveznice u tekstu, nevaljan ISBN ili DOI i abecedni poredak popisa literature.</p></article>
     </div>
   </div>
@@ -275,37 +263,14 @@ table.cmp thead th.lekta{color:var(--red-deep)}
 <section class="section">
   <div class="shell">
     <div class="section-head"><span class="kicker">Kako radi</span><h2>Tri koraka, sve lokalno</h2></div>
-    <div class="pillars">
-      <article class="pillar"><div class="sec">1</div><h3>Učitaj rad</h3><p>Povuci .docx u analizator. Dokument se ne šalje nikamo; obrada je u pregledniku.</p></article>
-      <article class="pillar"><div class="sec">2</div><h3>Pogledaj nalaze citata</h3><p>Kategorije Citatnice i Literatura pokazuju svako neslaganje s mjestom u tekstu i skokom na odlomak.</p></article>
-      <article class="pillar"><div class="sec">3</div><h3>Posloži izvore</h3><p>Za oblikovanje samih zapisa iskoristi alate <a href="citat.html">Citat generator</a> i <a href="literatura.html">Sređivanje literature</a>.</p></article>
-    </div>
+    <ol class="steps card">
+      <li><span class="num">01</span><div><h3>Otvori analizu i učitaj rad</h3><p>Gumb &bdquo;Provjeri rad&ldquo; vodi na učitavanje .docx dokumenta u glavnoj analizi. Dokument se ne šalje nikamo; obrada je u pregledniku.</p></div></li>
+      <li><span class="num">02</span><div><h3>Pogledaj nalaze citata</h3><p>Kategorije Citatnice i Literatura pokazuju svako neslaganje s mjestom u tekstu i skokom na odlomak.</p></div></li>
+      <li><span class="num">03</span><div><h3>Posloži izvore</h3><p>Za oblikovanje samih zapisa iskoristi alate <a href="citat.html">Citat generator</a> i <a href="literatura.html">Sređivanje literature</a>.</p></div></li>
+    </ol>
   </div>
 </section>
 
-<section class="section">
-  <div class="shell">
-    <div class="section-head"><span class="kicker">Cjenik &middot; uskoro</span><h2>Red veličine jeftinije od ljudskog formatiranja</h2></div>
-    <div class="fees card" style="padding:24px 26px">
-      <div class="fee-row"><span class="label">Seminarski rad</span><span class="dots"></span><span class="amount">3,99 EUR</span></div>
-      <div class="fee-row"><span class="label">Završni rad</span><span class="dots"></span><span class="amount">5,99 EUR</span></div>
-      <div class="fee-row"><span class="label">Diplomski rad</span><span class="dots"></span><span class="amount">9,99 EUR</span></div>
-      <div class="fee-row"><span class="label">Doktorski rad</span><span class="dots"></span><span class="amount">24,99 EUR</span></div>
-    </div>
-    <p class="bench"><strong>Naplata još nije aktivna: dok je Lekta u soft-launchu sve su provjere besplatne, a cijene ispod su najava.</strong> Za usporedbu: ljudsko formatiranje i lektura obično koštaju 100+ EUR po radu i traju danima. Cijene provjere su okvirne i sinkroniziraju se s aktualnim katalogom.</p>
-  </div>
-</section>
-
-<section class="section">
-  <div class="shell">
-    <div class="cta">
-      <h2>Provjeri prije nego rad ode mentoru.</h2>
-      <p>Besplatan teaser, bez registracije, dokument ostaje na tvom uređaju.</p>
-      <a class="btn" href="/">Besplatno provjeri rad &rarr;</a>
-    </div>
-    <p class="disclaimer">Lekta radi pomoćnu tehničku provjeru prema odabranom profilu i ne zamjenjuje službene upute ustanove, studija, kolegija ni mentora. Tvrdnje o drugim pristupima su opisi kategorija, ne imenovanje pojedinih proizvoda.</p>
-  </div>
-</section>
 <section class="section faq-section">
   <div class="shell">
     <h2>Česta pitanja</h2>
@@ -316,6 +281,18 @@ table.cmp thead th.lekta{color:var(--red-deep)}
       <details><summary>Nađe li Lekta izmišljene ili nepostojeće izvore?</summary><p>Postojanje izvora se ne može pouzdano provjeriti bez interneta, ali Lekta lokalno hvata jake signale: nesklad autora i godine, nevaljan ISBN ili DOI, godinu u budućnosti i duplikate u popisu literature.</p></details>
       <details><summary>Kako da posložim same zapise literature?</summary><p>Za oblikovanje citata i popisa iskoristi besplatne alate Citat generator i Sređivanje literature; provjera podudaranja citata i redoslijeda popisa je u glavnom analizatoru.</p></details>
     </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <div class="cta">
+      <h2>Provjeri prije nego rad ode mentoru.</h2>
+      <p>Besplatno tijekom bete, bez registracije, dokument ostaje na tvom uređaju.</p>
+      <a class="btn btn-primary" data-analyzer-cta href="/?utm_source=alat_citati_literatura&utm_medium=organic&utm_campaign=free_tool#top">Provjeri rad &rarr;</a>
+      <p class="cta-note">Cjenik plaćenih usluga je na stranici <a href="/saznaj-vise/#cjenik">Saznaj više</a>.</p>
+    </div>
+    <p class="disclaimer">Lekta radi pomoćnu tehničku provjeru prema odabranom profilu i ne zamjenjuje službene upute ustanove, studija, kolegija ni mentora.</p>
   </div>
 </section>
 </main>

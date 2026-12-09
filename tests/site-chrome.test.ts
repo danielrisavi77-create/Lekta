@@ -27,6 +27,7 @@ import {
   isSiteChromeStage,
   lampOverlayTheme,
   markActiveDestination,
+  dropUnsourcedNotes,
   mountSiteChrome,
   placeSiteChromeMarker,
   siteChromeLowestPrice,
@@ -45,7 +46,9 @@ import {
   INK_CLASS,
   SITE_STATS_DESK,
   deskLastWork,
+  deskLabel,
   deskRules,
+  deskRulesVersion,
   deskSources,
   fillDeskState,
   lampLine,
@@ -100,7 +103,8 @@ const STRANICE = [
 /**
  * STRANICE S PUNIM PODNOZJEM (Z15 drugi krug): "saznaj vise, cjenik, pribor, po fakultetu".
  * Cjenik je odjeljak `/saznaj-vise/#cjenik`, ne vlastita stranica; `/fakulteti/` pece
- * `scripts/generate-faculty-pages.mjs` bez bundlea i po F9 ostaje na brend retku (F24). Sve
+ * `scripts/generate-faculty-pages.mjs` iz izgradjenog `dist/alati.html` (F9 ukinut 2026-11-29),
+ * pa ga mjeri `tests/generate-faculty-pages.test.ts`, ne ova datoteka. Sve
  * ostale stranice s trakom (ulaz, `/rad/`, pojedinacni alati, usporedba, benchmark, moji radovi)
  * ostaju s pravnim minimumom.
  */
@@ -314,6 +318,28 @@ describe('Z15 koraci: model i primjena', () => {
     // BASELINE: povratak u fazu ga vraca, pa `hidden` nije jednosmjerna vrata.
     applySiteChromeStage(host, 'findings');
     expect(host.hidden).toBe(false);
+  });
+});
+
+describe('D-09: bilješke izbornika bez izvora se ne prikazuju', () => {
+  it('"3 min" i "besplatno" nestaju, bilješke s izvorom ostaju', () => {
+    const doc = dom(zaglavlje(read('alati.html')), kanonskaOd('alati.html'));
+    const prije = doc.body.textContent ?? '';
+    // BASELINE: staticki markup doista nosi obje tvrdnje.
+    expect(prije).toContain('3 min');
+    expect(prije).toContain('besplatno');
+    mountSiteChrome(doc);
+    const poslije = doc.body.textContent ?? '';
+    expect(poslije).not.toContain('3 min');
+    expect(poslije).not.toContain('besplatno');
+    const sBiljeskom = [...doc.querySelectorAll('.site-chrome__sheet-note')];
+    expect(sBiljeskom.length).toBeGreaterThan(0);
+    for (const b of sBiljeskom) expect(b.hasAttribute('data-site-chrome-note')).toBe(true);
+    const cjenik = doc.querySelector('[data-site-chrome-note="tools"]')!;
+    expect(cjenik.textContent).toBe(`${siteChromeToolCount()} alata`);
+    dropUnsourcedNotes(doc);
+    expect(doc.querySelectorAll('.site-chrome__sheet-note').length).toBe(sBiljeskom.length);
+    disposeSiteChrome(doc);
   });
 });
 
@@ -574,7 +600,7 @@ describe('Z15 mobilni list: otvaranje, Esc i fokus', () => {
     // Posrednik je UKLONJEN iz modula, ne ostavljen kao rezerva (Z15 pravilo).
     const modul = read('src/shared/site-chrome.ts');
     expect(modul).not.toContain('function wireDisplayProxy');
-    expect(modul).toContain("'a, [data-display-open]'");
+    expect(modul).toContain("'a, [data-display-open], [data-site-command]'");
   });
 });
 
@@ -985,15 +1011,16 @@ describe('F8 plocica profila: kratica iz pecenog indeksa', () => {
     expect(siteChromePlateLabel({ unit: 'fpzg', workType: 'nepoznato' })).toBe('FPZG');
   });
 
-  it('montaza upise natpis iz pohrane, a aria-disabled i "Uskoro" ostaju do Z13', () => {
+  it('montaza upise natpis iz pohrane, a odabir profila je dostupna kontrola', () => {
     localStorage.setItem('lekta.preferences.v2', JSON.stringify({ unit: 'fpzg', workType: 'graduate' }));
     const doc = dom(zaglavlje(read('alati.html')));
     mountSiteChrome(doc);
     const plate = doc.querySelector<HTMLElement>('[data-site-chrome-profile]')!;
     expect(plate.textContent).toContain('FPZG · Dipl.');
-    // Klik ostaje bez ucinka do ladice Z13; odluka F8 to izricito cuva.
-    expect(plate.getAttribute('aria-disabled')).toBe('true');
-    expect(plate.getAttribute('title')).toBe('Uskoro');
+    expect(plate.getAttribute('aria-disabled')).toBeNull();
+    expect(plate.getAttribute('title')).toBeNull();
+    expect(plate.getAttribute('aria-haspopup')).toBe('dialog');
+    expect(plate.getAttribute('aria-expanded')).toBe('false');
   });
 
   it('bez pohrane montaza ostavlja zamjenski natpis, ne prazan gumb', () => {
@@ -1276,9 +1303,28 @@ describe('Z15 drugi krug: puno podnozje', () => {
     expect(deskLastWork([{ fileName: 'diplomski-rad-final-v3.docx', score: 70.6 }, { fileName: 'stari.docx', score: 12 }]))
       .toBe('diplomski-rad-final-v3.docx · 71');
     expect(deskLastWork([{ fileName: 'bez-ocjene.docx' }])).toBe('bez-ocjene.docx');
-    expect(deskRules({ profiles: 407, rulesVersion: '8ce3bee', sourcesCheckedAt: null })).toBe('v8ce3bee · 407 profila');
+    expect(deskRules({ profiles: 407, rulesVersion: '8ce3bee', sourcesCheckedAt: null })).toBe('407 profila');
+    expect(deskRulesVersion({ profiles: 407, rulesVersion: '8ce3bee', sourcesCheckedAt: null })).toBe('v8ce3bee');
     expect(deskRules({ profiles: 401, rulesVersion: null, sourcesCheckedAt: null })).toBe('401 profil');
     expect(deskSources({ profiles: 1, rulesVersion: null, sourcesCheckedAt: '2026-08-24' })).toBe('24. 8. 2026.');
+  });
+
+  it('D-10: hash gradnje nije u vidljivom tekstu (samo u title/data-verzija) i oznake su bez dvotocke', () => {
+    for (const stranica of ['alati.html', 'saznaj-vise/index.html']) {
+      localStorage.clear();
+      const doc = dom(fullFooterBlock(read(stranica))!);
+      const footer = doc.querySelector<HTMLElement>('[data-site-footer="full"]')!;
+      fillDeskState(footer, null, { profiles: 423, rulesVersion: '053d8c1', sourcesCheckedAt: '2026-08-24' });
+      const blok = footer.querySelector<HTMLElement>('[data-site-footer-stanje]')!;
+      expect(blok.textContent, stranica).not.toContain('053d8c1');
+      expect(footer.querySelector('[data-site-footer-stat="pravila"]')!.textContent).toBe('423 profila');
+      expect((footer.querySelector('[data-site-footer-stat="pravila"]') as HTMLElement).title).toContain('v053d8c1');
+      expect((footer.querySelector('[data-site-footer-stat="pravila"]') as HTMLElement).dataset.verzija).toBe('v053d8c1');
+      const oznake = [...blok.querySelectorAll('dt')].map((dt) => dt.textContent);
+      expect(oznake, stranica).toEqual(['Zadnji rad', 'Pravila', 'Zadnja provjera izvora']);
+    }
+    expect(deskLabel('Zadnja provjera izvora:')).toBe('Zadnja provjera izvora');
+    expect(deskLabel('Pravila')).toBe('Pravila');
   });
 
   it('BEZ ZAPISA redak to kaze istinito, i pokvaren zapis ne izmislja rad', () => {

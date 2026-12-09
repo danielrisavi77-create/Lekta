@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { accountView, expiryLabel, localWorkView } from '../src/routes/my-work/view-model';
-import type { LocalDocumentSessionSummary } from '../src/session/local-document-session';
+import { SIGN_IN_HREF, accountView, expiryLabel, localRetentionText, localWorkView, signInPrompt } from '../src/routes/my-work/view-model';
+import { LOCAL_DOCUMENT_TTL_MS, type LocalDocumentSessionSummary } from '../src/session/local-document-session';
 import type { RepairJob } from '../src/report/repair-history';
 
 /**
@@ -105,5 +105,54 @@ describe('racun', () => {
   it('dovrsen posao se nudi', () => {
     const v = accountView({ ...base, session: { email: 'a@b.hr' }, jobs: { ok: true, jobs: [job()] } });
     expect(v.kind === 'jobs' && v.items[0].downloadable).toBe(true);
+  });
+});
+
+describe('put do prijave (A-01)', () => {
+  it('odjavljen i istekao vode na /rad/, gdje prijava postoji, ne na ulaz bez prijave', () => {
+    // Do A-01 su obje grane vodile na `/`, a na `/` gumba Prijava nema: slijepa ulicica.
+    expect(SIGN_IN_HREF).toBe('/rad/');
+    for (const kind of ['signed-out', 'expired'] as const) {
+      const p = signInPrompt(kind);
+      expect(p.href, kind).toBe('/rad/');
+      expect(p.text, kind).toMatch(/Provjer[au] rada/);
+      expect(p.text, kind).not.toContain('iz alata');
+    }
+  });
+
+  it('istekla prijava NE obecaje gumb "Prijava", jer analizator tada pokazuje "Odjava"', () => {
+    expect(signInPrompt('expired').text).not.toContain('gumb Prijava');
+    // Put koji stvarno radi: Odjava u traci, pa Prijava.
+    expect(signInPrompt('expired').text).toContain('ako gornja traka pokazuje Odjava, klikni je, pa Prijava');
+    expect(signInPrompt('signed-out').text).toContain('gumb Prijava');
+  });
+});
+
+describe('opis lokalne pohrane (A-18)', () => {
+  it('rok dolazi iz LOCAL_DOCUMENT_TTL_MS, ne iz rucno upisane brojke', () => {
+    const sati = LOCAL_DOCUMENT_TTL_MS / 3_600_000;
+    expect(localRetentionText(LOCAL_DOCUMENT_TTL_MS)).toContain(`najdulje ${sati} `);
+    // Promjena roka mijenja tekst: brojka nije zakucana u recenicu.
+    expect(localRetentionText(12 * 3_600_000)).toContain('najdulje 12 sati');
+  });
+
+  it('hrvatski oblik uz broj sati', () => {
+    const h = (n: number) => localRetentionText(n * 3_600_000);
+    expect(h(1)).toContain('najdulje 1 sat.');
+    expect(h(3)).toContain('najdulje 3 sata.');
+    expect(h(5)).toContain('najdulje 5 sati.');
+    expect(h(11)).toContain('najdulje 11 sati.');
+    expect(h(21)).toContain('najdulje 21 sat.');
+    expect(h(24)).toContain('najdulje 24 sata.');
+  });
+
+  it('rok koji nije cijeli broj sati ostaje opisan bez broja', () => {
+    const t = localRetentionText(90 * 60_000);
+    expect(t).toContain('do isteka lokalnog roka');
+    expect(t).not.toMatch(/\d/);
+  });
+
+  it('"ne salju se nikamo" nosi iznimku za automatski popravak', () => {
+    expect(localRetentionText(LOCAL_DOCUMENT_TTL_MS)).toContain('osim kad izričito pokreneš uslugu koja to traži, poput automatskog popravka');
   });
 });

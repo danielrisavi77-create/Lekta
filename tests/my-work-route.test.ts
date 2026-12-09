@@ -2,6 +2,8 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { LOCAL_DOCUMENT_TTL_MS } from '../src/session/local-document-session';
+import { myWorkProblems } from './helpers/my-work-guards';
 
 /**
  * RUTA `/moji-radovi/`: osobni prostor (lokalni rad + popravci na racunu).
@@ -104,5 +106,15 @@ describe('ruta /moji-radovi/', () => {
     for (const token of new Set(Array.from(pravila.matchAll(/var\((--[a-z0-9-]+)\)/g), (m) => m[1]))) {
       expect(definirani.has(token), `token ${token} nije definiran`).toBe(true);
     }
+  });
+});
+
+describe('ruta /moji-radovi/: put do prijave i opis pohrane (A-01, A-18)', () => {
+  it('stranica u DOM-u i izvrsen model prikaza nemaju nijedan problem', () => {
+    // Gard parsira stranicu i izvrsava model prikaza (`tests/helpers/my-work-guards.ts`): nema
+    // mrtvog `[data-auth-entry]`, prijava vodi na `/rad/`, a staticni opis pohrane jednak je
+    // onome sto se izvodi iz LOCAL_DOCUMENT_TTL_MS. Mutacije: `tests/gate-mutations-moji-radovi.test.ts`.
+    const viewModel = readFileSync(resolve(ROOT, 'src', 'routes', 'my-work', 'view-model.ts'), 'utf8');
+    expect(myWorkProblems({ page: STRANICA, viewModel }, LOCAL_DOCUMENT_TTL_MS)).toEqual([]);
   });
 });

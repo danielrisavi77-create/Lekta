@@ -157,6 +157,7 @@ import { auditReleaseLaunchers as auditReleaseLaunchersRaw } from './helpers/rel
 import { mobileDocMetaProblems, mobileTapeProblems } from './helpers/mobile-tape-guard';
 import { mentorCollapseProblems, mentorModuleFromSource, mentorResizeProblems, mobileTiltProblems } from './helpers/mobile-result-guards';
 import { mobileFieldsProblems } from './helpers/mobile-fields-guard';
+import { uskaTrakaProblemi } from './helpers/site-chrome-compact';
 import { consentRevealFromSource, consentRevealProblems, consentThresholdProblems, mobileConsentProblems } from './helpers/mobile-consent-guard';
 import { extractFingerprintInputFromDocx } from '../src/fingerprint/extract-from-docx';
 import { linearnostProblemi, mutiraniSkener } from './helpers/fingerprint-legacy';
@@ -268,6 +269,8 @@ import {
   markerMotionProblems,
   markerTravelProblems,
   MAX_LAZY_FOOTER_JS_GZIP,
+  MAX_LAZY_PROFILE_DRAWER_JS_GZIP,
+  MAX_LAZY_SITE_COMMAND_DIALOG_JS_GZIP,
   scrolledBarProblems,
   shortStepperProblems,
   type ChromeMetafile,
@@ -996,6 +999,44 @@ function z15bMetafile(staticki: boolean): ChromeMetafile {
   };
 }
 
+/** Izmjerena iznimka: profilna ladica je lijena i ne uvozi registry popravaka. */
+function z15bMetafileProfil(): ChromeMetafile {
+  const cist = z15bMetafile(false);
+  const ulaz = 'site-chrome-budget/site-chrome.js';
+  const picker = 'site-chrome-budget/site-profile-drawer-C.js';
+  const ulazni = cist.outputs[ulaz]!;
+  return {
+    outputs: {
+      ...cist.outputs,
+      [ulaz]: { ...ulazni, imports: [...ulazni.imports, { path: picker, kind: 'dynamic-import' }] },
+      [picker]: {
+        entryPoint: 'src/shared/site-profile-drawer.ts',
+        inputs: { 'src/shared/site-profile-drawer.ts': {}, 'data/catalog/zagreb-catalog.json': {} },
+        imports: [],
+      },
+    },
+  };
+}
+
+/** Isti ograniceni graf za lijeno Kazalo; route directory ne ulazi u pocetno zaglavlje. */
+function z15bMetafileKazalo(): ChromeMetafile {
+  const cist = z15bMetafile(false);
+  const ulaz = 'site-chrome-budget/site-chrome.js';
+  const picker = 'site-chrome-budget/site-command-dialog-D.js';
+  const ulazni = cist.outputs[ulaz]!;
+  return {
+    outputs: {
+      ...cist.outputs,
+      [ulaz]: { ...ulazni, imports: [...ulazni.imports, { path: picker, kind: 'dynamic-import' }] },
+      [picker]: {
+        entryPoint: 'src/shared/site-command-dialog.ts',
+        inputs: { 'src/shared/site-command-dialog.ts': {}, 'src/routes/shared/public-route-directory.ts': {} },
+        imports: [],
+      },
+    },
+  };
+}
+
 /**
  * Isti metafile s DRUGIM dinamickim uvozom u traci (`import('../ui/app')`): esbuild ga emitira
  * kao jos jedan lijeni izlaz s vlastitim `entryPoint`, izvan proracuna od 8 KB.
@@ -1015,14 +1056,20 @@ function z15bMetafileDrugiLijeni(): ChromeMetafile {
 }
 
 /** Gzip velicine lijenih izlaza, s podesivom velicinom komada podnozja (izmjereno 1174 B). */
-function z15bLijeneVelicine(meta: ChromeMetafile, podnozje: number): Record<string, number> {
+function z15bLijeneVelicine(meta: ChromeMetafile, podnozje: number, profil = 900, kazalo = 900): Record<string, number> {
   const graf = chromeGraph(meta, 'src/shared/site-chrome.ts');
-  return Object.fromEntries(graf.lazyOutputs.map((p) => [p, p.includes('site-footer-full') ? podnozje : 900]));
+  return Object.fromEntries(graf.lazyOutputs.map((p) => [p, p.includes('site-footer-full') ? podnozje : p.includes('site-profile-drawer') ? profil : p.includes('site-command-dialog') ? kazalo : 900]));
 }
 
 /** Lijeni gard nad metafileom i velicinama. */
-function z15bLijeniProblemi(meta: ChromeMetafile, podnozje: number): string[] {
-  return lazyFooterBudgetProblems(meta, chromeGraph(meta, 'src/shared/site-chrome.ts'), z15bLijeneVelicine(meta, podnozje), MAX_LAZY_FOOTER_JS_GZIP);
+function z15bLijeniProblemi(meta: ChromeMetafile, podnozje: number, profil = 900, kazalo = 900): string[] {
+  const imaProfil = Object.values(meta.outputs).some((o) => o.entryPoint === 'src/shared/site-profile-drawer.ts');
+  const imaKazalo = Object.values(meta.outputs).some((o) => o.entryPoint === 'src/shared/site-command-dialog.ts');
+  return lazyFooterBudgetProblems(
+    meta, chromeGraph(meta, 'src/shared/site-chrome.ts'), z15bLijeneVelicine(meta, podnozje, profil, kazalo),
+    MAX_LAZY_FOOTER_JS_GZIP, imaProfil ? MAX_LAZY_PROFILE_DRAWER_JS_GZIP : 0,
+    imaKazalo ? MAX_LAZY_SITE_COMMAND_DIALOG_JS_GZIP : 0,
+  );
 }
 
 /** Stvarni izvor trake i podnozja, LF. */
@@ -7556,7 +7603,7 @@ const MUTATIONS: Mutation[] = [
       const bezRetka = stvarni.replace(/^.*handoffSearch\s*:.*$/m, '');
       // MUTACIJA 2: redak ostaje, ali je izvor zamijenjen praznim nizom. To je podmukliji oblik,
       // jer ovisnost je i dalje ondje pa povrsan pregled diffa ne vidi da je prijenos mrtav.
-      const prazanIzvor = stvarni.replace(/handoffSearch\s*:\s*window\.location\.search/, "handoffSearch: ''");
+      const prazanIzvor = stvarni.replace(/handoffSearch\s*:\s*\(\)\s*=>\s*window\.location\.search/, "handoffSearch: () => ''");
       return intakeHandoffWiringProblems(bezRetka).length > 0
         && intakeHandoffWiringProblems(prazanIzvor).length > 0;
     },
@@ -7863,8 +7910,24 @@ const MUTATIONS: Mutation[] = [
       'Lijeno podnozje naraste preko 3 KB gzip (npr. uvoz cijelog site-stats.json s nazivima jedinica): ' +
       'proracun trake zbraja samo staticki graf, pa bi rast prosao bez signala.',
     caught: () => z15bLijeniProblemi(z15bMetafile(false), MAX_LAZY_FOOTER_JS_GZIP + 1)
-      .includes(`lijeni komad je ${MAX_LAZY_FOOTER_JS_GZIP + 1} B gzip, granica ${MAX_LAZY_FOOTER_JS_GZIP} B`),
+      .includes(`lijeni komad src/shared/site-footer-full.ts je ${MAX_LAZY_FOOTER_JS_GZIP + 1} B gzip, granica ${MAX_LAZY_FOOTER_JS_GZIP} B`),
     cleanBefore: () => z15bLijeniProblemi(z15bMetafile(false), 1174).length === 0,
+  },
+  {
+    id: 'z15b/profilna-ladica-prerasla',
+    imitates: 'Profilni birač počne vući prevelik katalog ili feature kod; granica je zasebna od podnožja.',
+    caught: () => z15bLijeniProblemi(
+      z15bMetafileProfil(), 1174, MAX_LAZY_PROFILE_DRAWER_JS_GZIP + 1,
+    ).includes(`lijeni komad src/shared/site-profile-drawer.ts je ${MAX_LAZY_PROFILE_DRAWER_JS_GZIP + 1} B gzip, granica ${MAX_LAZY_PROFILE_DRAWER_JS_GZIP} B`),
+    cleanBefore: () => z15bLijeniProblemi(z15bMetafileProfil(), 1174, 8_000).length === 0,
+  },
+  {
+    id: 'z15b/kazalo-preraslo',
+    imitates: 'Kazalo počne povlačiti prevelik javni direktorij; njegova granica je zasebna od trake i podnožja.',
+    caught: () => z15bLijeniProblemi(
+      z15bMetafileKazalo(), 1174, 900, MAX_LAZY_SITE_COMMAND_DIALOG_JS_GZIP + 1,
+    ).includes(`lijeni komad src/shared/site-command-dialog.ts je ${MAX_LAZY_SITE_COMMAND_DIALOG_JS_GZIP + 1} B gzip, granica ${MAX_LAZY_SITE_COMMAND_DIALOG_JS_GZIP} B`),
+    cleanBefore: () => z15bLijeniProblemi(z15bMetafileKazalo(), 1174, 900, 1_500).length === 0,
   },
   {
     id: 'z15b/drugi-lijeni-uvoz',
@@ -10442,17 +10505,16 @@ describe('mutacije: zivi list na ulazu (Z32)', () => {
     expect(ozicenjeUlazaProblemi(bezVeze).length).toBeGreaterThan(0);
   });
 
-  it('(e) tragovi bez gasenja pod prigusenim pokretom, beskonacno skeniranje ili linija bez opt-ina obaraju gard', async () => {
+  it('(e) vraćeni tragovi, beskonačno skeniranje ili linija bez opt-ina obaraju gard', async () => {
     const { pokretProblemi } = await import('./helpers/intake-live-guards');
     const css = procitaj('src/routes/intake/intake.css');
     const html = procitaj('index.html');
     const boot = procitaj('src/shared/ui-boot.ts');
-    const bezUpita = css.replace('  .intake-tragovi{display:none}\n', '');
-    expect(bezUpita).not.toBe(css);
-    expect(pokretProblemi(bezUpita, html, boot)).toContain('tragovi olovke se prikazuju pod prefers-reduced-motion');
-    const bezRucnog = css.replace(':root[data-motion="reduce"] .intake-tragovi{display:none}', '');
-    expect(bezRucnog).not.toBe(css);
-    expect(pokretProblemi(bezRucnog, html, boot).length).toBeGreaterThan(0);
+    const vraceniTragovi = html.replace('<div class="intake-poziv">', '<div class="intake-tragovi"></div><div class="intake-poziv">');
+    expect(vraceniTragovi).not.toBe(html);
+    expect(pokretProblemi(css, vraceniTragovi, boot)).toContain('pokretni tragovi su se vratili na ulaz');
+    const vraceniStil = `${css}\n.intake-tragovi{animation:intake-tragovi 3s infinite}`;
+    expect(pokretProblemi(vraceniStil, html, boot)).toContain('pokretni tragovi su se vratili na ulaz');
     const beskonacno = css.replace('animation:intake-sken 1.2s linear 14', 'animation:intake-sken 1.2s linear infinite');
     expect(beskonacno).not.toBe(css);
     expect(pokretProblemi(beskonacno, html, boot)).toContain('beskonacna animacija na ulazu');
@@ -12457,6 +12519,32 @@ describe('mutacije: ID zadatka u validateQueue prima T100 do T999 (T100, nalog v
   });
 });
 
+describe('uska traka u tri stupnja (revizija D-02, Codex na PR-u 395)', () => {
+  const CHROME = readFileSync(resolve(process.cwd(), 'src/shared/site-chrome.css'), 'utf8').replace(/\r/g, '');
+
+  it('baseline: na svakoj provjerenoj sirini ispod mjere vrijedi uski oblik, na 390 px puni', () => {
+    expect(uskaTrakaProblemi(CHROME)).toEqual([]);
+  });
+
+  it('mutant: prag kompaktnog pecata vracen na 340 px se hvata na 341, 350 i 371 px', () => {
+    const m = CHROME.replace('@media (max-width: 374px)', '@media (max-width: 340px)');
+    expect(m).not.toBe(CHROME);
+    expect(uskaTrakaProblemi(m)).toEqual([341, 350, 371].map((w) => `alati.html na ${w} px: pecat zadrzava strelicu, a puni pecat treba 372 px`));
+  });
+
+  it('mutant: prag rijeci logotipa vracen na 340 px se hvata na 341 i 350 px', () => {
+    const m = CHROME.replace('@media (max-width: 353px)', '@media (max-width: 340px)');
+    expect(m).not.toBe(CHROME);
+    expect(uskaTrakaProblemi(m)).toEqual([341, 350].map((w) => `alati.html na ${w} px: rijec "Lekta" vidljiva, a uz kompaktni pecat treba 351 px`));
+  });
+
+  it('mutant: prag skracenog natpisa ploce vracen na 340 px se hvata na 341, 350 i 364 px', () => {
+    const m = CHROME.replace('@media (max-width: 367px)', '@media (max-width: 340px)');
+    expect(m).not.toBe(CHROME);
+    expect(uskaTrakaProblemi(m)).toEqual([341, 350, 364].map((w) => `index.html na ${w} px: natpis ploce nije skracen, a puni natpis treba 365 px`));
+  });
+});
+
 describe('mobilna polja i mete alata (mobilni audit 2026-09-28, PR 4)', () => {
   const lf = (p: string) => readFileSync(resolve(process.cwd(), p), 'utf8').replace(/\r/g, '');
   const TOOL = 'src/shared/tool-page.css';
@@ -12485,7 +12573,8 @@ describe('mobilna polja i mete alata (mobilni audit 2026-09-28, PR 4)', () => {
   });
 
   it('mutant: pravne poveznice bez najmanje sirine se hvata (Codex 310-2)', () => {
-    const m = lf(CHROME).replace(' min-width: 44px;', '');
+    // Sidro je pravilo podnozja, ne prvi " min-width: 44px;" u listu: mete zaglavlja (revizija D-01) stoje ranije.
+    const m = lf(CHROME).replace('.site-footer__pravno a { min-height: 44px; min-width: 44px;', '.site-footer__pravno a { min-height: 44px;');
     expect(m).not.toBe(lf(CHROME));
     expect(mobileFieldsProblems(lf(TOOL), m)).toEqual(['pravne poveznice u podnozju su uze od 44 px na uskom ekranu']);
   });
