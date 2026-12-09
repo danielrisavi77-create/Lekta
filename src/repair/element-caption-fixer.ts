@@ -122,7 +122,8 @@ function fieldXml(label: string, ordinal: number, bookmark: string, description:
   const safeBookmark = escapeXml(bookmark);
   const suffix = description.trim() ? ` ${escapeXml(description.trim())}` : '';
   const pPr = `<w:pPr><w:pStyle w:val="Caption"/>${style?.align ? `<w:jc w:val="${style.align}"/>` : ''}</w:pPr>`;
-  const rPr = `${style?.font ? `<w:rFonts w:ascii="${escapeXml(style.font)}" w:hAnsi="${escapeXml(style.font)}"/>` : ''}${style?.sizePt != null ? `<w:sz w:val="${Math.round(style.sizePt * 2)}"/>` : ''}${style?.bold === false ? '' : '<w:b/>'}${style?.italic === true ? '<w:i/>' : ''}`;
+  // Poredak CT_RPr: rFonts, b, i, ..., sz. `w:sz` ispred `w:b` krsi xsd:sequence (ooxml-child-order.ts).
+  const rPr = `${style?.font ? `<w:rFonts w:ascii="${escapeXml(style.font)}" w:hAnsi="${escapeXml(style.font)}"/>` : ''}${style?.bold === false ? '' : '<w:b/>'}${style?.italic === true ? '<w:i/>' : ''}${style?.sizePt != null ? `<w:sz w:val="${Math.round(style.sizePt * 2)}"/>` : ''}`;
   // RE-57: razmak izmedju oznake i broja MORA biti u <w:t xml:space="preserve">. Bez njega ga XML
   // normalizacija odbaci kao rubni razmak, pa Word prikaze "Tablica1." umjesto "Tablica 1."
   // (izmjereno otvaranjem izlaza fixera pravim Wordom; opis iza tocke to je vec imao).

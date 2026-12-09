@@ -428,6 +428,16 @@ function dominantDirectRunSize(documentXml: string, skip: (paragraph: string, of
  * i samo ciscenje NE mogu racunati razlicito. Dva mjesta koja isto pravilo pisu dvaput su u ovom
  * repozitoriju vec proizvela tihi raskorak (golden naspram panela), pa ovdje postoji jedan izvor.
  */
+/**
+ * Odlomak okvira fiksne visine (`w:framePr` s `w:hRule="exact"`): kao tekstualni okvir, svaka
+ * promjena proreda, razmaka ili velicine ga prelije i odreze. Vidi `fixed-box-guard.ts`, koji
+ * istim odlomcima cuva zatecene vrijednosti kad se mijenja stil.
+ */
+function inFixedFrame(paragraph: string): boolean {
+  const pPr = /^<w:p\b[^>]*>\s*(<w:pPr\b[^>]*>[\s\S]*?<\/w:pPr>)/.exec(paragraph)?.[1] ?? '';
+  return /<w:framePr\b[^>]*\bw:hRule="exact"/.test(pPr);
+}
+
 function paragraphSkipper(
   documentXml: string,
   allowedStyleId: string | readonly string[] | undefined,
@@ -441,6 +451,7 @@ function paragraphSkipper(
     if (insideRanges(offset, txbx)) return true; // tekstualni okvir
     if (insideRanges(offset, sdt)) return true; // sdt (naslovnica/kontrola)
     if (paragraph.includes('<w:txbxContent')) return true;
+    if (inFixedFrame(paragraph)) return true; // okvir fiksne visine
     const open = (paragraph.match(/<w:sdt\b/g) || []).length;
     const close = (paragraph.match(/<\/w:sdt>/g) || []).length;
     if (open !== close) return true;
@@ -507,6 +518,7 @@ export function stripDirectFormatting(documentXml: string, opts: RunLevelOptions
     // match ovog odlomka vec bio odrezan na krivom mjestu (na UNUTARNJEM
     // </w:p>, ne na stvarnom kraju ovog odlomka) prije nego stignemo ovdje.
     if (paragraph.includes('<w:txbxContent')) return paragraph;
+    if (inFixedFrame(paragraph)) return paragraph; // okvir fiksne visine: preskoci
     // RE-16: inline sdt (npr. Zotero/Mendeley citatna kontrola) vise NE preskace
     // cijeli odlomak; maskira se u maskProtectedBlocks nize kao m:oMath, pa se
     // ostatak odlomka ipak cisti. Sigurnosna provjera prije toga: sdt ugnjezden
