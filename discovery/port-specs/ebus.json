@@ -1,0 +1,108 @@
+{
+  "faculty": "ebus",
+  "institution": "ebus",
+  "institutionName": "Europska poslovna skola Zagreb",
+  "unit": {
+    "id": "ebus",
+    "name": "Europska poslovna skola Zagreb",
+    "family": "mixed",
+    "status": "research"
+  },
+  "catalogPrograms": [
+    "Prijediplomski strucni studij Ekonomija poduzetnistva (zavrsni rad)",
+    "Specijalisticki diplomski strucni studij Management malih i srednjih poduzeca"
+  ],
+  "sources": [
+    {
+      "id": "ebus-pravilnik-zavrsni-2016",
+      "kind": "pravilnik",
+      "title": "Pravilnik o izradi i obrani zavrsnog rada na strucnom i specijalistickom studiju (Visoka skola Nikola Subic Zrinski, danas Europska poslovna skola Zagreb, 22.02.2016.)",
+      "url": "http://ebus.hr/wp-content/uploads/2020/01/pravilnik_o_izradi_i_obrani_zavr%e7nog_rada_lsPF4C8.pdf",
+      "publisher": "Europska poslovna skola Zagreb",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/ebus/ebus-pravilnik-zavrsni-2016.pdf",
+      "snapshotHash": "53b6998ed2c0851472eb6094af1da183a7d2f762f26f8c737f0007b7c1b89399",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Tekstualni PDF, 8 str., KLASA 602-04/16-11/01. Proceduralni (mentor, prijava teme, obrana, ocjena). Cl. 3 izrijekom delegira formalne zahtjeve (jezik, stil, pozivanje na izvore, tablice) na zasebne Upute koje su studentima dostupne elektronski putem Zstudenta, tj. nisu javne; pravilnik sam ne propisuje font, velicinu, prored, margine, opseg ni citatni stil. Ne daje nijedno bodovano pravilo. Moguce zamijenjen novijom inacicom (vidi ebus-pravilnik-zavrsni-specijalisticki-sken)."
+    },
+    {
+      "id": "ebus-pravilnik-zavrsni-specijalisticki-sken",
+      "kind": "pravilnik",
+      "title": "Pravilnik o izradi i obrani zavrsnog rada i diplomskog specijalistickog rada (Europska poslovna skola Zagreb, stranica Dokumenti)",
+      "url": "http://ebus.hr/wp-content/uploads/2020/01/pravilnik_o_izradi_i_obrani_zavr%e7nog_rada_i_diplomskog_specijalisti%9fkog_rada.pdf",
+      "publisher": "Europska poslovna skola Zagreb",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/ebus/ebus-pravilnik-zavrsni-specijalisticki-sken.pdf",
+      "snapshotHash": "7f45bbdc992a26fed1088046b199b5443aba965eec70792435ab31a777484cf0",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Skenirani PDF, 9 str. (bizhub C35, 2018), bez tekstnog sloja i bez ocrTranscript potvrde: TREBA OCR. Citati se ne mogu strojno provjeriti pa iz njega nema nacrta. Naslov upucuje da obuhvaca i diplomski specijalisticki rad (ebus-pravilnik-zavrsni-2016 obuhvaca samo zavrsni); sadrzaj nije potvrden."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "ebus-zavrsni",
+      "unitId": "ebus",
+      "workTypes": [
+        "final"
+      ],
+      "status": "research",
+      "verifiedAt": null,
+      "documentDate": null,
+      "rules": {},
+      "facts": [],
+      "sources": [
+        {
+          "title": "Pravilnik o izradi i obrani zavrsnog rada na strucnom i specijalistickom studiju (22.02.2016.)",
+          "url": "http://ebus.hr/wp-content/uploads/2020/01/pravilnik_o_izradi_i_obrani_zavr%e7nog_rada_lsPF4C8.pdf"
+        },
+        {
+          "title": "Pravilnik o izradi i obrani zavrsnog rada i diplomskog specijalistickog rada (sken, treba OCR)",
+          "url": "http://ebus.hr/wp-content/uploads/2020/01/pravilnik_o_izradi_i_obrani_zavr%e7nog_rada_i_diplomskog_specijalisti%9fkog_rada.pdf"
+        }
+      ],
+      "sourceHierarchy": [],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [],
+      "advisoryScope": [],
+      "programs": [
+        "Prijediplomski strucni studij Ekonomija poduzetnistva (zavrsni rad)"
+      ],
+      "profileLabel": "Europska poslovna skola Zagreb, zavrsni rad",
+      "note": "Pretrazeno 2026-12-09: ebus.hr/dokumenti (WordPress trenutno vraca HTTP 500, pa su dokumenti nadjeni kroz javni direktorij wp-content/uploads), pravilnici iz 2020. do 2022. (studiranje, online studiranje, kvaliteta, strucna praksa), vanjska pretraga. Javni Pravilnik (2016.) delegira oblikovanje na Upute dostupne samo kroz Zstudent, a druga inacica Pravilnika je sken bez teksta. Nijedan javni dokument ne propisuje font, velicinu, prored, margine, opseg ni citatni stil, pa nema nacrta. Studentski zavrsni radovi na ebus.hr nisu izvor pravila."
+    },
+    {
+      "id": "ebus-diplomski",
+      "unitId": "ebus",
+      "workTypes": [
+        "graduate"
+      ],
+      "status": "research",
+      "verifiedAt": null,
+      "documentDate": null,
+      "rules": {},
+      "facts": [],
+      "sources": [
+        {
+          "title": "Pravilnik o izradi i obrani zavrsnog rada na strucnom i specijalistickom studiju (22.02.2016.)",
+          "url": "http://ebus.hr/wp-content/uploads/2020/01/pravilnik_o_izradi_i_obrani_zavr%e7nog_rada_lsPF4C8.pdf"
+        },
+        {
+          "title": "Pravilnik o izradi i obrani zavrsnog rada i diplomskog specijalistickog rada (sken, treba OCR)",
+          "url": "http://ebus.hr/wp-content/uploads/2020/01/pravilnik_o_izradi_i_obrani_zavr%e7nog_rada_i_diplomskog_specijalisti%9fkog_rada.pdf"
+        }
+      ],
+      "sourceHierarchy": [],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [],
+      "advisoryScope": [],
+      "programs": [
+        "Specijalisticki diplomski strucni studij Management malih i srednjih poduzeca"
+      ],
+      "profileLabel": "Europska poslovna skola Zagreb, diplomski (specijalisticki) rad",
+      "note": "Pretrazeno 2026-12-09: ebus.hr/dokumenti (WordPress trenutno vraca HTTP 500, pa su dokumenti nadjeni kroz javni direktorij wp-content/uploads), pravilnici iz 2020. do 2022. (studiranje, online studiranje, kvaliteta, strucna praksa), vanjska pretraga. Javni Pravilnik (2016.) delegira oblikovanje na Upute dostupne samo kroz Zstudent, a druga inacica Pravilnika je sken bez teksta. Nijedan javni dokument ne propisuje font, velicinu, prored, margine, opseg ni citatni stil, pa nema nacrta. Studentski zavrsni radovi na ebus.hr nisu izvor pravila."
+    }
+  ],
+  "ledger": []
+}
