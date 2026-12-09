@@ -1,0 +1,26 @@
+{
+  "profileId": "adu-dramaturgija-diplomski",
+  "entries": [
+    {
+      "ruleId": "adu-dramaturgija-diplomski--page-count",
+      "scope": "whole",
+      "checkId": "page-count",
+      "value": {
+        "min": 15
+      },
+      "category": "scope",
+      "label": "Autoreferencijalni tekst (min. 15 kartica)",
+      "machineCheckable": false,
+      "authority": "binding",
+      "sourceId": "adu-pravilnik-dramaturgija-2024",
+      "sourcePage": "cl. 4.3",
+      "quote": "autoreferencijalni tekst slobodne forme (minimalnog opsega 15 kartica)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "verifiedHash": "3e568160f61f08abf96b550dd7d03ab79e67e757d1c626b82a387484b7f8f878",
+      "modality": "directive",
+      "note": "OPSEG PRAVILA: 15 kartica odnosi se na autoreferencijalni tekst slobodne forme, JEDNU od triju sastavnica diplomskog ispita (uz dramu/scenarij/elaborat i korelacijski teorijski rad), a ne na cijeli pisani rad. Rad koji je samo autoreferencijalni tekst ili samo korelacijski rad ne moze se strojno razdvojiti. Kartica nije definirana u izvoru. Isti tekst nosi novija skenirana verzija adu-pravilnik-dramaturgija-2026 (AV 30. i 31.3.2026.); ovaj nacrt citira docx 2024 jer ima tekstni sloj. \"Minimalnog opsega\" = donja granica. Vrijedi za sva cetiri usmjerenja diplomskog studija (\"ovisno o usmjerenju\")."
+    }
+  ]
+}

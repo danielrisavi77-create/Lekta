@@ -1,0 +1,70 @@
+{
+  "profileId": "alu-novi-mediji-diplomski",
+  "entries": [
+    {
+      "ruleId": "alu-novi-mediji-diplomski--page-count",
+      "scope": "whole",
+      "checkId": "page-count",
+      "value": {
+        "min": 10,
+        "max": 17
+      },
+      "category": "scope",
+      "label": "Opseg pismenog dijela (10 do 17 kartica)",
+      "machineCheckable": false,
+      "authority": "binding",
+      "sourceId": "alu-pravilnik-diplomski-2014",
+      "sourcePage": "Članak 77. (Odsjek za animirani film i nove medije, smjer Novi mediji)",
+      "quote": "Pismeni dio iz područja Novih medija sastoji se od najmanje 18000 a najviše 30000 slovnih znakova (do 7000 riječi, odnosno najmanje 10, a najviše 17 kartica).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "verifiedHash": "add03721e40b03cc2d3b688a5dd7fb4f7b714a0eff47d786396bd891a550892b",
+      "modality": "obligation",
+      "note": "Izvor daje tri mjere za isti opseg: 18000 do 30000 slovnih znakova, \"do 7000 rijeci\" i 10 do 17 kartica. Mjere nisu medusobno uskladene (30000 znakova je oko 4500 rijeci, ne 7000), a kartica nije definirana. Vlasnik bira koja mjera boduje. Pismeni dio je samo jedan od dva dijela rada (uz prakticni)."
+    },
+    {
+      "ruleId": "alu-novi-mediji-diplomski--word-count",
+      "scope": "whole",
+      "checkId": "word-count",
+      "value": {
+        "max": 7000
+      },
+      "category": "scope",
+      "label": "Opseg pismenog dijela (do 7000 rijeci)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "alu-pravilnik-diplomski-2014",
+      "sourcePage": "Članak 77. (Odsjek za animirani film i nove medije, smjer Novi mediji)",
+      "quote": "Pismeni dio iz područja Novih medija sastoji se od najmanje 18000 a najviše 30000 slovnih znakova (do 7000 riječi, odnosno najmanje 10, a najviše 17 kartica).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "verifiedHash": "add03721e40b03cc2d3b688a5dd7fb4f7b714a0eff47d786396bd891a550892b",
+      "modality": "obligation",
+      "note": "Samo gornja granica \"do 7000 rijeci\"; donje granice u rijecima izvor ne daje. Vidi napomenu o nesuglasnim mjerama uz page-count."
+    },
+    {
+      "ruleId": "alu-novi-mediji-diplomski--required-sections",
+      "scope": "whole",
+      "checkId": "required-sections",
+      "value": [
+        "prakticni dio",
+        "pismeni dio"
+      ],
+      "category": "structure",
+      "label": "Dijelovi diplomskog rada",
+      "machineCheckable": false,
+      "authority": "binding",
+      "sourceId": "alu-pravilnik-diplomski-2014",
+      "sourcePage": "Članak 77. (Odsjek za animirani film i nove medije, smjer Novi mediji)",
+      "quote": "Diplomski rad se sastoji od praktičnog i pismenog dijela.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "verifiedHash": "add03721e40b03cc2d3b688a5dd7fb4f7b714a0eff47d786396bd891a550892b",
+      "modality": "obligation",
+      "note": "Praktican dio (izlozba, akcija, publikacija, projekcija i sl.) nije dokument koji Lekta analizira; strojno se provjerava samo pismeni dio."
+    }
+  ]
+}
