@@ -241,6 +241,31 @@
       "decidedBy": "Daniel Risavi (odluka u sesiji 2026-08-30)",
       "decidedAt": "2026-08-30",
       "rationale": "Kanonizirana su 21 tvrdnja i pet registarskih vrijednosti. Dvije su CITANJE (vsig -> `custom` jer izvor stil ne spominje; unizd-tko -> `chicago-author` jer citat doslovno navodi autor-datum oblik). Ostale su TUMACENJE i tako su i zapisane: \"apa\" -> `apa7` jer motor nema token za APA bez izdanja, a `custom` bi odbacio autor-godina provjere koje izvor izricito trazi; \"autor-godina\" -> `harvard` jer izvor opisuje sustav a ne prirucnik, a `harvard` je u ovom repozitoriju token opceg autor-godina. Ostavljanje zatecenog stanja bilo je najgora opcija: profil je tvrdio jedno, a mjerio drugo."
+    },
+    {
+      "ruleIds": [
+        "riteh-diplomski--font",
+        "riteh-zavrsni--font"
+      ],
+      "finding": "kvalifikator u citatu bodovanog pravila",
+      "evidence": "riteh.pdf (riteh-upute-radovi-2025), PDF str. 4: \"Kako bi rad bio pregledan i sustavno oblikovan, preporučuje se sljedeće:\" i u natuknici \"odabrati veličinu slova 12 i prored 1,5; preporuča se font Times New Roman\".",
+      "alsoNoted": "Pravilnici RiTeha 2025, cl. 9(2): \"Rad mora biti formatiran prema Uputama za izradu i samoarhiviranje završnog/diplomskog rada (dalje: Upute) koje su objavljene na internetskoj stranici Fakulteta.\" Isti kvalifikator nose i font-size i line-spacing (isti citat); revizija ga prijavljuje samo na osi fonta.",
+      "decision": "left-scored",
+      "decidedBy": "Daniel Risavi (odluka u sesiji 2026-12-09: \"Upute RiTeha i Šumarskog neka budu obvezne, boduj ih\"); zapis upisao agent",
+      "decidedAt": "2026-12-09",
+      "rationale": "Nalaz je upravo ono o cemu je vlasnik odlucio: preporuka iz Uputa boduje se kao obveza jer je Pravilnik cini obveznom. Vrijednost (Times New Roman) stoji u citatu."
+    },
+    {
+      "ruleIds": [
+        "sumfak-diplomski--font-size",
+        "sumfak-zavrsni--font-size"
+      ],
+      "finding": "citat odsjecen, recenica se nastavlja",
+      "evidence": "sumfak-upute-zavrsni-diplomski-2024.docx, odjeljak \"Preporuke za tehničko oblikovanje rada\": citat \"rad se piše veličinom slova 11 ili 12 pt, prored 1,15\" je CIJELI odlomak (natuknica, word/document.xml). \"Nastavak\" je sljedeca natuknica bez zavrsne interpunkcije: \"preporučuju se fontovi Arial, Times New Roman, Calibri\", koja je zasebno bodovano pravilo osi font.",
+      "decision": "left-scored",
+      "decidedBy": "Claude Opus 5.5 (agent, 2026-12-09)",
+      "decidedAt": "2026-12-09",
+      "rationale": "Nema sto ispraviti: citat nije odsjecen nego je granica natuknice, a rep pripada drugoj osi i ne mijenja vrijednost [11, 12]. Biljezi se da ga sljedeca revizija ne prijavi kao nov."
     }
   ]
 }
