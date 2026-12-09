@@ -94,3 +94,9 @@ jobs:
 
       - name: Slot popravka po korisniku i statusi bez potrosnje (T84 RD-3, RD-2)
         run: psql -v ON_ERROR_STOP=1 -f scripts/repair-slot-per-user-smoke.sql
+
+      - name: Mutacije 0212 moraju srusiti smoke (Katedra #24 brisanje racuna)
+        run: bash scripts/academic-account-deletion-mutation-check.sh
+
+      - name: Brisanje Academic Suite racuna s dokazom (Katedra #24)
+        run: psql -v ON_ERROR_STOP=1 -f scripts/academic-account-deletion-smoke.sql
