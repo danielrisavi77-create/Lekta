@@ -77,4 +77,8 @@ mutate 'entitlements se cuvaju 11 godina' 'arhiva naplate cuva najvise 1 godinu'
   $'select v_row.deletion_id, \'entitlements\', s.j->>\'id\', (s.j->>\'created_at\')::timestamptz,\n         ((s.j->>\'created_at\')::timestamptz + interval \'1 year\')::date,' \
   $'select v_row.deletion_id, \'entitlements\', s.j->>\'id\', (s.j->>\'created_at\')::timestamptz,\n         ((s.j->>\'created_at\')::timestamptz + interval \'11 years\')::date,'
 
+mutate 'residual_tables s search_path public, pg_temp' 'funkcije 0212 imaju prazan search_path' \
+  $'security definer\nset search_path = \'\'\nas $$\ndeclare\n  ref record;' \
+  $'security definer\nset search_path = public, pg_temp\nas $$\ndeclare\n  ref record;'
+
 echo "OK: sve mutacije 0212 uhvacene."

@@ -27,7 +27,11 @@
 -- brojeve. Nema FK na auth.users, pa zapis prezivi brisanje identiteta i ponovljeni poziv nakon
 -- toga vraca pohranjeni ishod umjesto greske.
 --
--- Idempotentno: `create table if not exists`, `create or replace`, `drop ... if exists`.
+-- Idempotentno: `create table/index if not exists`, `create or replace function`, a revoke, grant,
+-- comment i enable row level security mogu se ponoviti.
+--
+-- SIGURNOST. Sve funkcije imaju `set search_path = ''`: svaki objekt je potpuno kvalificiran
+-- (public.*, auth.*, storage.*), a ugradene funkcije dolaze iz pg_catalog.
 
 -- ---------------------------------------------------------------------------
 -- 1. Revizijski zapis brisanja (bez osobnih podataka)
@@ -94,7 +98,7 @@ returns text
 language sql
 immutable
 strict
-set search_path = public, pg_temp
+set search_path = ''
 as $$
   select encode(sha256(convert_to(p_user_id::text, 'UTF8')), 'hex')
 $$;
@@ -111,7 +115,7 @@ returns table (bucket_id text, object_name text)
 language sql
 stable
 security definer
-set search_path = public, pg_temp
+set search_path = ''
 as $$
   select o.bucket_id::text, o.name::text
   from storage.objects o
@@ -138,7 +142,7 @@ returns bigint
 language sql
 stable
 security definer
-set search_path = public, pg_temp
+set search_path = ''
 as $$
   select
     (select count(*) from public.katedra_billing_attempts a
@@ -158,7 +162,7 @@ returns text[]
 language plpgsql
 stable
 security definer
-set search_path = public, pg_temp
+set search_path = ''
 as $$
 declare
   v_found text[] := array[]::text[];
@@ -195,7 +199,7 @@ returns text[]
 language plpgsql
 stable
 security definer
-set search_path = public, pg_temp
+set search_path = ''
 as $$
 declare
   ref record;
@@ -207,7 +211,10 @@ begin
   end if;
 
   for ref in
-    select distinct c.oid::regclass::text as tbl, c.relname::text as relname, a.attname::text as col
+    -- tbl je za upit (uz prazan search_path regclass::text je s shemom), tbl_ime za izvjestaj
+    -- (ime bez sheme, isti oblik kao prije praznog search_patha).
+    select distinct c.oid::regclass::text as tbl, quote_ident(c.relname) as tbl_ime,
+           c.relname::text as relname, a.attname::text as col
     from pg_class c
     join pg_attribute a on a.attrelid = c.oid and a.attnum > 0 and not a.attisdropped
     where c.relnamespace = 'public'::regnamespace
@@ -222,7 +229,7 @@ begin
             and a.attnum = any (k.conkey)
         ))
       )
-    order by 1, 3
+    order by 2, 4
   loop
     if p_scope = 'academic' and not (
       ref.relname like 'academic\_%' or ref.relname like 'katedra\_%'
@@ -234,7 +241,7 @@ begin
     execute format('select exists (select 1 from %s t where t.%I = $1)', ref.tbl, ref.col)
       into hit using p_user_id;
     if hit then
-      found_in := found_in || (ref.tbl || '.' || ref.col);
+      found_in := found_in || (ref.tbl_ime || '.' || ref.col);
     end if;
   end loop;
 
@@ -252,7 +259,7 @@ create or replace function public.academic_account_deletion_begin(p_user_id uuid
 returns jsonb
 language plpgsql
 security definer
-set search_path = public, pg_temp
+set search_path = ''
 as $$
 declare
   v_ref text;
@@ -346,7 +353,7 @@ create or replace function public.academic_account_deletion_finalize(p_user_id u
 returns jsonb
 language plpgsql
 security definer
-set search_path = public, pg_temp
+set search_path = ''
 as $$
 declare
   v_ref text;
@@ -555,7 +562,7 @@ create or replace function public.academic_account_deletion_complete(p_user_id u
 returns jsonb
 language plpgsql
 security definer
-set search_path = public, pg_temp
+set search_path = ''
 as $$
 declare
   v_ref text;

@@ -222,6 +222,16 @@ select pg_temp.assert_eq(
      from pg_proc p where p.pronamespace = 'public'::regnamespace and p.proname like 'academic\_account\_deletion\_%'),
   'academic_account_deletion_begin=postgres:true,academic_account_deletion_complete=postgres:true,academic_account_deletion_finalize=postgres:true',
   'RPC-i su SECURITY DEFINER s vlasnikom postgres');
+-- Svaka funkcija iz 0212 ima prazan search_path (objekti su potpuno kvalificirani).
+select pg_temp.assert_eq(
+  (select count(*)::text from pg_proc p
+     where p.pronamespace = 'public'::regnamespace and p.proname like 'academic\_account\_%'
+       and p.proconfig is distinct from array['search_path=""']),
+  '0', 'funkcije 0212 imaju prazan search_path');
+select pg_temp.assert_eq(
+  (select count(*)::text from pg_proc p
+     where p.pronamespace = 'public'::regnamespace and p.proname like 'academic\_account\_%' and p.prosecdef),
+  '7', 'sedam SECURITY DEFINER funkcija 0212');
 
 -- ---------------------------------------------------------------------------
 -- B: neporavnana naplata blokira (fail-closed), nista se ne mijenja
@@ -327,14 +337,17 @@ select pg_temp.assert_eq((select v->>'status' || '/' || (v->>'replayed') from r 
 -- ---------------------------------------------------------------------------
 select public.academic_account_deletion_begin('cccccccc-0000-0000-0000-000000000003');
 do $$
-declare v_msg text := 'nije palo';
+declare v_msg text := 'nije palo'; v_det text;
 begin
   begin
     perform public.academic_account_deletion_finalize('cccccccc-0000-0000-0000-000000000003');
   exception when others then
     v_msg := sqlerrm;
+    get stacked diagnostics v_det = pg_exception_detail;
   end;
   perform pg_temp.assert_eq(v_msg, 'Academic Suite podaci nisu u potpunosti obrisani', 'ostatak iz kataloga rusi finalize');
+  -- Oblik popisa ostatka je dio ugovora prema Katedri: ime tablice bez sheme.
+  perform pg_temp.assert_eq(v_det, 'academic_extra_notes.user_id', 'ostatak se javlja kao tablica.stupac bez sheme');
 end $$;
 select pg_temp.assert_eq((select count(*)::text from public.academic_projects where user_id = 'cccccccc-0000-0000-0000-000000000003'), '1', 'pali finalize vraca brisanje projekta');
 select pg_temp.assert_eq((select status from public.academic_account_deletions d
