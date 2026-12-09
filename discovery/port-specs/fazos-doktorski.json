@@ -1,0 +1,81 @@
+{
+  "faculty": "fazos",
+  "unit": null,
+  "catalogPrograms": [],
+  "sources": [
+    {
+      "id": "fazos-obrazac13-doktorski-2024",
+      "kind": "guidelines",
+      "title": "Obrazac 13: Tehnicki opis i struktura doktorskog rada kao monografije (FAZOS, 2024)",
+      "url": "https://www.fazos.unios.hr/storage/Dokumenti/opci%20akti/doktorski/obrasci2024/13.%20Doktorski%20rad%20kao%20monografija.docx",
+      "publisher": "Fakultet agrobiotehnickih znanosti Osijek",
+      "snapshotPath": "data/sources/fazos/fazos-obrazac13-doktorski-2024.docx",
+      "fetchedAt": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "validityClass": "stable",
+      "snapshotHash": "8b044709605bafbeed44595e8b039dff62cab86542268b16380579d4608b42ad",
+      "note": "Obrazac 13 doktorskog studija Poljoprivredne znanosti (mapa obrasci2024). Opseg ne propisuje se precizno, ali \"u pravilu\" uz prored 1,5, A4 i font 12 (ublazeno, pa su prored, A4 i velicina slova preporuka); literatura prema APA (\"koristi se APA standard\"). Naslovi i kazalo su prijedlog strukture (\"moze biti i ponesto izmijenjena\"). Margine i naziv fonta nisu propisani. Isti iznos nalazi se u Pravilima doktorskog studija (clanak 34. st. 5., 2019.; nepotpisana verzija iz 2025. isti tekst)."
+    },
+    {
+      "id": "fazos-pravila-doktorski-2019",
+      "kind": "regulation",
+      "title": "Pravila o poslijediplomskom sveucilisnom (doktorskom) studiju Poljoprivredne znanosti (FAZOS, 25.9.2019.)",
+      "url": "https://www.fazos.unios.hr/media/Dokumenti/opci%20akti/znanost/Pravila%20poslijediplomskog%20sveu%C4%8Dili%C5%A1nog%20(doktorski)%20studija%20Poljoprivredne%20znanosti.pdf",
+      "publisher": "Fakultet agrobiotehnickih znanosti Osijek (Fakultetsko vijece)",
+      "snapshotPath": "data/sources/fazos/fazos-pravila-doktorski-2019.pdf",
+      "fetchedAt": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "validityClass": "stable",
+      "snapshotHash": "a4ed9c6888d28ccb0a1ceee5749dcb35a9018d45eaa6bd8172ca4d4dfcf99dbd",
+      "note": "Obvezujuca Pravila doktorskog studija. Clanak 34. st. 5.: opseg doktorske disertacije ne propisuje se precizno, ali \"u pravilu\" ne manje od 100 niti vise od 200 stranica, uz prored 1,5, A4, font 12 (ublazeno, pa nije izvor nacrta). Snapshot cuvan radi hijerarhije autoriteta uz Obrazac 13. Novija verzija Pravila (2025, bez datuma sjednice) ima isti tekst, ali nije potpisana pa nije snimljena."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "fazos-doktorski",
+      "unitId": "fazos",
+      "programs": [
+        "Doktorski studij Poljoprivredne znanosti"
+      ],
+      "workTypes": [
+        "doctoral"
+      ],
+      "status": "partial",
+      "profileLabel": "FAZOS Osijek, doktorski rad (monografija)",
+      "verifiedAt": null,
+      "documentDate": "2024",
+      "rules": {
+        "spacing": 1.5,
+        "size": [
+          12
+        ],
+        "requireA4": true,
+        "recommendedCitation": "apa"
+      },
+      "facts": [],
+      "note": "Obrazac 13 doktorskog studija Poljoprivredne znanosti (mapa obrasci2024). Opseg ne propisuje se precizno, ali \"u pravilu\" uz prored 1,5, A4 i font 12 (ublazeno, pa su prored, A4 i velicina slova preporuka); literatura prema APA (\"koristi se APA standard\"). Naslovi i kazalo su prijedlog strukture (\"moze biti i ponesto izmijenjena\"). Margine i naziv fonta nisu propisani. Isti iznos nalazi se u Pravilima doktorskog studija (clanak 34. st. 5., 2019.; nepotpisana verzija iz 2025. isti tekst). Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+      "sources": [
+        {
+          "title": "Obrazac 13: Tehnicki opis i struktura doktorskog rada kao monografije (FAZOS, 2024)",
+          "url": "https://www.fazos.unios.hr/storage/Dokumenti/opci%20akti/doktorski/obrasci2024/13.%20Doktorski%20rad%20kao%20monografija.docx"
+        },
+        {
+          "title": "Pravila o poslijediplomskom sveucilisnom (doktorskom) studiju Poljoprivredne znanosti (FAZOS, 25.9.2019.)",
+          "url": "https://www.fazos.unios.hr/media/Dokumenti/opci%20akti/znanost/Pravila%20poslijediplomskog%20sveu%C4%8Dili%C5%A1nog%20(doktorski)%20studija%20Poljoprivredne%20znanosti.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Obrazac 13: Tehnicki opis i struktura doktorskog rada kao monografije (FAZOS, 2024)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Stil citiranja"
+      ],
+      "advisoryScope": [
+        "Prored",
+        "Velicina slova",
+        "Format papira"
+      ]
+    }
+  ]
+}

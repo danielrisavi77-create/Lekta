@@ -1,0 +1,69 @@
+{
+  "faculty": "kbfst",
+  "institution": "unist",
+  "catalogPrograms": [
+    "Doktorski studij Krscanstvo i suvremena kultura",
+    "Doktorski studij Povijest teologije i krscanskih institucija"
+  ],
+  "sources": [
+    {
+      "id": "kbfst-pravilnik-pds-izmjene-2022",
+      "kind": "regulation",
+      "title": "Izmjene i dopune Pravilnika o poslijediplomskom sveucilisnom studiju KBF-a (7.4.2022.), Pojedinosti o tehnickim postavkama licencijatskog/doktorskog rada",
+      "url": "https://www.kbf.unist.hr/images/dok/pravilnici/KBFST-2022-DOK-Izmjene_i_dopune_pravilnika_o_poslijediplomskom_sveucilisnom_studiju_KBF-a.pdf",
+      "publisher": "Katolicki bogoslovni fakultet Sveucilista u Splitu, Fakultetsko vijece",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/kbfst/kbfst-pravilnik-pds-izmjene-2022.pdf",
+      "snapshotHash": "034da6709d5d00cb5ee819a2ada03269f895df5079fe99ed463f2e640f05001c",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Pravilnik s izmjenama (Fakultetsko vijece 7.4.2022., Veliki kancelar 14.4.2022.). Prilog \"Pojedinosti o tehnickim postavkama pisanoga licencijatskog/doktorskog rada\" (PDF str. 19) cini sastavni dio Pravilnika. Tekstualni sloj ima mjestimicne OCR pogreske (npr. \"nasłovna\"); citirani retci su ispravni. Starija inacica (Pravilnik_PDS_19_01_2016) ima iste vrijednosti. Margine su od ruba lista do teksta; korice i hrbat imaju vlastite obrasce."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "kbfst-doktorski",
+      "unitId": "kbfst",
+      "programs": [
+        "Doktorski studij Krscanstvo i suvremena kultura",
+        "Doktorski studij Povijest teologije i krscanskih institucija"
+      ],
+      "workTypes": [
+        "doctoral"
+      ],
+      "status": "partial",
+      "profileLabel": "Katolicki bogoslovni fakultet u Splitu, doktorski rad",
+      "verifiedAt": null,
+      "documentDate": "2022-04-07",
+      "rules": {
+        "font": [
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "requireToc": true
+      },
+      "facts": [],
+      "note": "Pravilnik s izmjenama (Fakultetsko vijece 7.4.2022., Veliki kancelar 14.4.2022.). Prilog \"Pojedinosti o tehnickim postavkama pisanoga licencijatskog/doktorskog rada\" (PDF str. 19) cini sastavni dio Pravilnika. Tekstualni sloj ima mjestimicne OCR pogreske (npr. \"nasłovna\"); citirani retci su ispravni. Starija inacica (Pravilnik_PDS_19_01_2016) ima iste vrijednosti. Margine su od ruba lista do teksta; korice i hrbat imaju vlastite obrasce. Nacrt: bodovanje nije odobreno.",
+      "sources": [
+        {
+          "title": "Izmjene i dopune Pravilnika o poslijediplomskom sveucilisnom studiju KBF-a (7.4.2022.), Pojedinosti o tehnickim postavkama licencijatskog/doktorskog rada",
+          "url": "https://www.kbf.unist.hr/images/dok/pravilnici/KBFST-2022-DOK-Izmjene_i_dopune_pravilnika_o_poslijediplomskom_sveucilisnom_studiju_KBF-a.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Izmjene i dopune Pravilnika o poslijediplomskom sveucilisnom studiju KBF-a (7.4.2022.), Pojedinosti o tehnickim postavkama licencijatskog/doktorskog rada"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Font",
+        "Paginirani sadrzaj",
+        "Prored",
+        "Velicina slova"
+      ],
+      "advisoryScope": []
+    }
+  ]
+}

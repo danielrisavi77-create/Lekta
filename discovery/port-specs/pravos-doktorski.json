@@ -1,0 +1,75 @@
+{
+  "faculty": "pravos",
+  "unit": null,
+  "catalogPrograms": [],
+  "sources": [
+    {
+      "id": "pravos-upute-doktorski",
+      "kind": "guidelines",
+      "title": "Upute za oblikovanje doktorske disertacije, Poslijediplomski sveucilisni (doktorski) studij Pravo (Pravni fakultet Osijek)",
+      "url": "https://www.pravos.unios.hr/wp-content/plugins/ciceroscope/download.php?file=5235",
+      "publisher": "Pravni fakultet Osijek, Sveuciliste J. J. Strossmayera u Osijeku",
+      "snapshotPath": "data/sources/pravos/pravos-upute-doktorski.pdf",
+      "fetchedAt": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "validityClass": "stable",
+      "snapshotHash": "2bc08b0376c7fdefadd10f1f291f192a21b74b34fd007df65331864259b87113",
+      "note": "Upute doktorskog studija Pravo (bez datuma). Postavke stranice: A4, font Times New Roman (preporuceno, obavezna samo potpora hrvatskih znakova), 12 tocaka, prored 1,5, margine 2,5 cm; stranice se numeriraju arapskim brojkama od Uvoda (donji desni kut je preporuka, naslovna se ne numerira). Uz upute postoji Hodogram predaje i ocjene disertacije (file=5236), procesni dokument bez format-pravila, nije snimljen."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "pravos-doktorski",
+      "unitId": "pravos",
+      "programs": [
+        "Poslijediplomski sveucilisni (doktorski) studij Pravo"
+      ],
+      "workTypes": [
+        "doctoral"
+      ],
+      "status": "partial",
+      "profileLabel": "Pravni fakultet Osijek, doktorska disertacija",
+      "verifiedAt": null,
+      "documentDate": null,
+      "rules": {
+        "requireA4": true,
+        "font": [
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "margins": {
+          "top": 2.5,
+          "bottom": 2.5,
+          "left": 2.5,
+          "right": 2.5
+        },
+        "requirePageNumbers": true
+      },
+      "facts": [],
+      "note": "Upute doktorskog studija Pravo (bez datuma). Postavke stranice: A4, font Times New Roman (preporuceno, obavezna samo potpora hrvatskih znakova), 12 tocaka, prored 1,5, margine 2,5 cm; stranice se numeriraju arapskim brojkama od Uvoda (donji desni kut je preporuka, naslovna se ne numerira). Uz upute postoji Hodogram predaje i ocjene disertacije (file=5236), procesni dokument bez format-pravila, nije snimljen. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+      "sources": [
+        {
+          "title": "Upute za oblikovanje doktorske disertacije, Poslijediplomski sveucilisni (doktorski) studij Pravo (Pravni fakultet Osijek)",
+          "url": "https://www.pravos.unios.hr/wp-content/plugins/ciceroscope/download.php?file=5235"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za oblikovanje doktorske disertacije, Poslijediplomski sveucilisni (doktorski) studij Pravo (Pravni fakultet Osijek)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Format papira",
+        "Velicina slova",
+        "Prored",
+        "Margine",
+        "Numeracija stranica"
+      ],
+      "advisoryScope": [
+        "Font"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "faculty": "unin",
+  "unit": null,
+  "catalogPrograms": [],
+  "sources": [
+    {
+      "id": "unin-upute-doktorski-obrazac12",
+      "kind": "guidelines",
+      "title": "Upute o izradi i opremanju doktorskih radova Sveucilista Sjever (Obrazac 12)",
+      "url": "https://www.unin.hr/wp-content/uploads/Obrazac-12-Upute-za-oblikovanje-doktorske-disertacije-3-1.docx",
+      "publisher": "Sveuciliste Sjever",
+      "snapshotPath": "data/sources/unin/unin-upute-doktorski-obrazac12.docx",
+      "fetchedAt": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "validityClass": "stable",
+      "snapshotHash": "e0e48490642c613ac0f498cf691219db052123d08c9b1d3ac05f20fc0ad78079",
+      "note": "Sveucilisni obrazac 12 (bez datuma). Tehnicka obrada: A4, Times New Roman 12, prored 1,5, margine 2,5 cm, sve stranice numerirane u donjem desnom kutu (predtekst rimski, tekst arapski). Korice imaju drugacije postavke (Arial 16, margine 3 cm), izuzete. Vrijedi za monografiju i skandinavski model. Citiranje prepusteno literaturi struke."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "unin-doktorski",
+      "unitId": "unin",
+      "programs": [
+        "Poslijediplomski sveucilisni doktorski studij Mediji i komunikacija"
+      ],
+      "workTypes": [
+        "doctoral"
+      ],
+      "status": "partial",
+      "profileLabel": "Sveuciliste Sjever, doktorski rad",
+      "verifiedAt": null,
+      "documentDate": null,
+      "rules": {
+        "requireA4": true,
+        "font": [
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "margins": {
+          "top": 2.5,
+          "bottom": 2.5,
+          "left": 2.5,
+          "right": 2.5
+        },
+        "requirePageNumbers": true,
+        "requireToc": true
+      },
+      "facts": [],
+      "note": "Sveucilisni obrazac 12 (bez datuma). Tehnicka obrada: A4, Times New Roman 12, prored 1,5, margine 2,5 cm, sve stranice numerirane u donjem desnom kutu (predtekst rimski, tekst arapski). Korice imaju drugacije postavke (Arial 16, margine 3 cm), izuzete. Vrijedi za monografiju i skandinavski model. Citiranje prepusteno literaturi struke. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+      "sources": [
+        {
+          "title": "Upute o izradi i opremanju doktorskih radova Sveucilista Sjever (Obrazac 12)",
+          "url": "https://www.unin.hr/wp-content/uploads/Obrazac-12-Upute-za-oblikovanje-doktorske-disertacije-3-1.docx"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute o izradi i opremanju doktorskih radova Sveucilista Sjever (Obrazac 12)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Format papira",
+        "Font",
+        "Velicina slova",
+        "Prored",
+        "Margine",
+        "Numeracija stranica",
+        "Sadrzaj"
+      ],
+      "advisoryScope": []
+    }
+  ]
+}
