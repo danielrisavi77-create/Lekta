@@ -1,0 +1,130 @@
+{
+  "faculty": "ffzg",
+  "unit": null,
+  "catalogPrograms": [
+    "Doktorski studij Arheologija",
+    "Doktorski studij Etnologija i kulturna antropologija",
+    "Doktorski studij Filozofija",
+    "Doktorski studij Glotodidaktika",
+    "Doktorski studij Hrvatska filologija u interkulturnom kontekstu",
+    "Doktorski studij Informacijske i komunikacijske znanosti",
+    "Doktorski studij Lingvistika",
+    "Doktorski studij Moderna i suvremena hrvatska povijest u europskom i svjetskom kontekstu",
+    "Doktorski studij Pedagogija",
+    "Doktorski studij Povijest umjetnosti, kulturna baština i vizualna kultura",
+    "Doktorski studij Predmoderna povijest",
+    "Doktorski studij Psihologija",
+    "Doktorski studij Sociologija"
+  ],
+  "sources": [
+    {
+      "id": "unizg-dr08-doktorski-2025",
+      "kind": "guidelines",
+      "title": "Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)",
+      "url": "https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/",
+      "publisher": "Sveuciliste u Zagrebu, Ured za doktorske studije i programe",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/unizg/unizg-dr08-doktorski-oblikovanje-2025-02-06.doc",
+      "snapshotHash": "2bbd3be0b660b49e4dfd5ef35a2438b338c4708b395946a8934cff9c4f8344a0",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Najnovija verzija sveucilisnog obrasca DR.08 na stranici Obrasci DR. (datoteka DR.08_-_Upute_za_oblikovanje_25-02-06.doc; unutarnji datum zadnjeg spremanja 2025-02-07). Razlikuje se od starije kopije unizg-drsc08-doktorski (hash a38f06...): font je sada primjer (\"npr. Times New Roman\"), dodani su korice/naslovnica/dvojni doktorat, preporuka naslova poglavlja velikim podebljanim slovima. Po odluci vlasnika (2026-12-09) vrijedi najnoviji izvor jednakog autoriteta. Vrijednosti 12 tocaka, prored 1,5, margine 2,5 cm, A4 i numeracija nisu se promijenile. Tekst izvucen LibreOfficeom (UTF-8). Autoritet program-page (obrazac propisan Pravilnikom o doktorskim studijima, cl. 15. st. 3.)."
+    },
+    {
+      "id": "unizg-pravilnik-doktorski-2024",
+      "kind": "regulation",
+      "title": "Pravilnik o doktorskim studijima na Sveucilistu u Zagrebu (24. 9. 2024.)",
+      "url": "https://www.unizg.hr/fileadmin/rektorat/Istrazivanja/Poslijediplomski/Ured_za_doktorske_studije_i_programe/Pravilnici_Odluke_Preporuke/Pravilnik_o_doktorskim_studijima_2024_za_web.pdf",
+      "publisher": "Senat Sveucilista u Zagrebu",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/unizg/unizg-pravilnik-doktorski-2024.pdf",
+      "snapshotHash": "4c38d9fdc9a24fec046b79c334e4264bea5e0b4672c4bbd274f3015b7a10df2e",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Obvezujuci sveucilisni pravilnik (stupa na snagu 1. 10. 2024.). Cl. 15. st. 3.: \"Graficki izgled doktorskoga rada propisuje Sveuciliste.\" Dakle obrazac DR.08 vrijedi za sve sastavnice koje izvode doktorski studij. Ne sadrzi sam nijedno format-pravilo. Isti tekst kao kif-pravilnik-doktorski-2024 (druga datoteka, drugi hash)."
+    },
+    {
+      "id": "unizg-doktorski-studiji-popis",
+      "kind": "program-page",
+      "title": "Doktorski studiji Sveucilista u Zagrebu: popis akreditiranih programa po sastavnicama",
+      "url": "https://www.unizg.hr/istrazivanje/doktorski-studiji/doktorski-studiji-suz/",
+      "publisher": "Sveuciliste u Zagrebu",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/unizg/unizg-doktorski-studiji-popis-2026-12-09.html",
+      "snapshotHash": "639c2c6bd60d84831374d6a59ced716961f3a130aef120132dda5039f2b92f06",
+      "validityClass": "volatile",
+      "lastChecked": "2026-12-09",
+      "note": "Sluzbeni popis akreditiranih doktorskih programa po fakultetu/akademiji (snimljeno 2026-12-09). Dokaz da doktorski studij imaju FFZG, FPZ, FPZG, GEOF, GEOTEH (Inzenjerstvo okolisa), PMF (7 programa), PRAVO (Pravne znanosti; Socijalni rad i socijalna politika), RGNF, SUMFAK, a da ADU, CPS i MVI nisu na popisu. Point-in-time, volatile."
+    },
+    {
+      "id": "ffzg-upute-predaja-doktorski-2022",
+      "kind": "guidelines",
+      "title": "Upute za predaju doktorskoga rada (Filozofski fakultet, Poslijediplomska referada)",
+      "url": "https://web2020.ffzg.unizg.hr/pds/wp-content/uploads/sites/12/2022/09/Upute-za-predaju-doktorskog-rada-02.doc",
+      "publisher": "Filozofski fakultet Sveucilista u Zagrebu, Ured za poslijediplomske studije",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/ffzg/ffzg-upute-predaja-doktorski-2022.doc",
+      "snapshotHash": "32faad3150c6528ca699ea618e1b52628f23c6c85b022386b8c77b77386cef44",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Sluzbena stranica Predaja doktorskoga rada (pds.ffzg.unizg.hr). Rec \"Oblikovanje rada: Doktorski rad oblikuje se prema uputama propisanim u obrascu DR.SC.-08_formalno oblikovanje rada.\" Delegira oblik na sveucilisni obrazac; sama ne daje format-vrijednosti. Poziva se na Pravilnik o doktorskim studijima SuZ (2016.), pa je za format mjerodavna novija verzija DR.08 (2025). Odsjecke upute za doktorande (npr. DSS sociologija, 2025) odnose se na seminarske radove, ne na disertaciju, i nisu snimljene."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "ffzg-doktorski",
+      "unitId": "ffzg",
+      "programs": [
+        "Doktorski studij Arheologija",
+        "Doktorski studij Etnologija i kulturna antropologija",
+        "Doktorski studij Filozofija",
+        "Doktorski studij Glotodidaktika",
+        "Doktorski studij Hrvatska filologija u interkulturnom kontekstu",
+        "Doktorski studij Informacijske i komunikacijske znanosti",
+        "Doktorski studij Lingvistika",
+        "Doktorski studij Moderna i suvremena hrvatska povijest u europskom i svjetskom kontekstu",
+        "Doktorski studij Pedagogija",
+        "Doktorski studij Povijest umjetnosti, kulturna baština i vizualna kultura",
+        "Doktorski studij Predmoderna povijest",
+        "Doktorski studij Psihologija",
+        "Doktorski studij Sociologija"
+      ],
+      "workTypes": [
+        "doctoral"
+      ],
+      "status": "partial",
+      "profileLabel": "Filozofski fakultet, doktorski rad / disertacija",
+      "verifiedAt": "2026-12-09",
+      "documentDate": "2025-02-06",
+      "rules": {},
+      "facts": [],
+      "note": "NACRT (draft, scored false). Fakultetske Upute za predaju doktorskoga rada izrijekom delegiraju oblikovanje na DR.SC.-08; vrijednosti dolaze iz najnovije verzije DR.08 (2025-02-06). Odsjecke upute za doktorande (DSS sociologija 2025: Times New Roman 12, prored 1,5) odnose se na seminarske radove, ne na disertaciju, i nisu izvor.",
+      "sources": [
+        {
+          "title": "Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)",
+          "url": "https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/"
+        },
+        {
+          "title": "Pravilnik o doktorskim studijima na Sveucilistu u Zagrebu (24. 9. 2024.)",
+          "url": "https://www.unizg.hr/fileadmin/rektorat/Istrazivanja/Poslijediplomski/Ured_za_doktorske_studije_i_programe/Pravilnici_Odluke_Preporuke/Pravilnik_o_doktorskim_studijima_2024_za_web.pdf"
+        },
+        {
+          "title": "Doktorski studiji Sveucilista u Zagrebu: popis akreditiranih programa po sastavnicama",
+          "url": "https://www.unizg.hr/istrazivanje/doktorski-studiji/doktorski-studiji-suz/"
+        },
+        {
+          "title": "Upute za predaju doktorskoga rada (Filozofski fakultet, Poslijediplomska referada)",
+          "url": "https://web2020.ffzg.unizg.hr/pds/wp-content/uploads/sites/12/2022/09/Upute-za-predaju-doktorskog-rada-02.doc"
+        }
+      ],
+      "sourceHierarchy": [
+        "Pravilnik o doktorskim studijima SuZ (2024)",
+        "Obrazac DR.08 (2025-02-06)",
+        "Upute za predaju doktorskoga rada (Filozofski fakultet, Poslijediplomska referada)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [],
+      "advisoryScope": []
+    }
+  ]
+}
