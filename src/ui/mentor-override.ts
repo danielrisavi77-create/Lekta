@@ -7,7 +7,7 @@
  * `tests/gate-mutations-repair-tipografija.test.ts` moze vratiti stari kvar bez kopiranja
  * cijelog `repair-items.ts`.
  */
-export const MENTOR_OVERRIDE_CHECKS: ReadonlySet<string> = new Set(['font', 'font-size', 'line-spacing', 'margins']);
+const MENTOR_OVERRIDE_CHECKS: ReadonlySet<string> = new Set(['font', 'font-size', 'line-spacing', 'margins']);
 
 export function mentorOverrideApplies(checkId: string, profile: unknown): boolean {
   const selection = (profile as { selection?: { mentorOverride?: unknown } } | null | undefined)?.selection;
