@@ -140,6 +140,7 @@
         "programs": [
           "Prijediplomski studiji Filozofskog fakulteta (zavrsni rad)",
           "Diplomski studiji Filozofskog fakulteta",
+          "Skandinavistika",
           "Doktorski studij Arheologija",
           "Doktorski studij Etnologija i kulturna antropologija",
           "Doktorski studij Filozofija",
@@ -153,7 +154,6 @@
           "Doktorski studij Predmoderna povijest",
           "Doktorski studij Psihologija",
           "Doktorski studij Sociologija",
-          "Skandinavistika",
           "Opći profil fakulteta",
           "Arheologija",
           "Etnologija i kulturna antropologija",
@@ -264,6 +264,7 @@
           "Prijediplomski studiji Fakulteta strojarstva i brodogradnje (zavrsni rad)",
           "Doktorski studij Fakulteta strojarstva i brodogradnje",
           "Poslijediplomski specijalistički studij FSB-a",
+          "Katedra za preradu polimera FSB (seminarski rad)",
           "Opći profil fakulteta"
         ],
         "status": "partial"
@@ -702,9 +703,7 @@
         "programs": [
           "Prijediplomski studij Ekonomija i management",
           "Prijediplomski studij Poslovna matematika i ekonomija",
-          "Diplomski studij MBA",
-          "Prijediplomski strucni studiji ZSEM (zavrsni rad)",
-          "Diplomski studiji ZSEM"
+          "Diplomski studij MBA"
         ],
         "status": "research"
       }
@@ -887,10 +886,7 @@
           "Prijediplomski sveučilišni studij Grafički dizajn i vizualne komunikacije",
           "Prijediplomski sveučilišni studij Gluma i mediji",
           "Diplomski sveučilišni studij Primijenjena umjetnost",
-          "Diplomski sveučilišni studij Vizualne komunikacije i grafički dizajn",
-          "Prijediplomski sveučilišni studij Vizualne komunikacije i grafički dizajn",
-          "Prijediplomski sveučilišni studij Gluma",
-          "Prijediplomski sveučilišni studij Mediji"
+          "Diplomski sveučilišni studij Vizualne komunikacije i grafički dizajn"
         ]
       },
       {
@@ -904,9 +900,7 @@
           "Diplomski sveučilišni studij Biotehnologija u medicini",
           "Diplomski sveučilišni studij Medicinska kemija",
           "Diplomski sveučilišni studij Biotehnološka istraživanja znanosti o životu",
-          "Doktorski studij Medicinska kemija",
-          "Prijediplomski studiji Biotehnologije (zavrsni rad, Rijeka)",
-          "Diplomski studiji Biotehnologije (Rijeka)"
+          "Doktorski studij Medicinska kemija"
         ]
       },
       {
@@ -937,9 +931,7 @@
           "Poslovanje s Europskom unijom",
           "Računovodstvo",
           "Upravljanje poslovnim uspjehom",
-          "Doktorski studij Ekonomija i poslovna ekonomija",
-          "Prijediplomski sveucilisni studij EFRI (zavrsni rad)",
-          "Diplomski i integrirani studij EFRI"
+          "Doktorski studij Ekonomija i poslovna ekonomija"
         ]
       },
       {
@@ -984,9 +976,7 @@
           "Doktorski studij Filozofija i suvremenost",
           "Doktorski studij Povijest i dijalektologija hrvatskoga jezika",
           "Doktorski studij Pedagogija",
-          "Doktorski studij Psihologija",
-          "Prijediplomski studiji FFRI (zavrsni rad)",
-          "Diplomski studiji FFRI"
+          "Doktorski studij Psihologija"
         ]
       },
       {
@@ -1001,9 +991,7 @@
           "Diplomski studij Fizika i informatika",
           "Diplomski studij Fizika i filozofija",
           "Diplomski studij Inženjerstvo i fizika materijala",
-          "Doktorski studij Fizika",
-          "Sveučilišni prijediplomski studiji fizike (završni rad, Rijeka)",
-          "Sveučilišni diplomski studiji fizike (Rijeka)"
+          "Doktorski studij Fizika"
         ]
       },
       {
@@ -1019,9 +1007,7 @@
           "Diplomski studij Menadžment u hotelijerstvu",
           "Diplomski studij Održivi razvoj turizma",
           "Doktorski studij Menadzment odrzivog razvoja",
-          "Doktorski studij Poslovna ekonomija u turizmu i ugostiteljstvu",
-          "Prijediplomski studiji FMTU (zavrsni rad)",
-          "Diplomski studiji FMTU"
+          "Doktorski studij Poslovna ekonomija u turizmu i ugostiteljstvu"
         ]
       },
       {
@@ -1041,9 +1027,7 @@
           "Diplomski studij Sestrinstvo (izborni smjer Promicanje i zaštita mentalnog zdravlja)",
           "Diplomski studij Sestrinstvo (izborni smjer Menadžment u sestrinstvu)",
           "Diplomski studij Sestrinstvo (izborni smjer Javno zdravstvo)",
-          "Diplomski studij Sestrinstvo (izborni smjer Gerontologija i palijativna skrb starijih)",
-          "Prijediplomski studiji FZSRI (zavrsni rad)",
-          "Diplomski studiji FZSRI"
+          "Diplomski studij Sestrinstvo (izborni smjer Gerontologija i palijativna skrb starijih)"
         ]
       },
       {
@@ -1075,9 +1059,7 @@
           "Sveučilišni prijediplomski studij Informatika (modul Razvoj programske potpore)",
           "Sveučilišni prijediplomski studij Informatika (modul Multimedijski sustavi)",
           "Sveučilišni prijediplomski studij Informatika (modul Informacijski sustavi)",
-          "Doktorski studij Informatika",
-          "Prijediplomski studij INF (zavrsni rad)",
-          "Diplomski studij INF"
+          "Doktorski studij Informatika"
         ]
       },
       {
@@ -1101,9 +1083,7 @@
           "Sveučilišni diplomski studij Diskretna matematika i primjene",
           "Sveučilišni diplomski studij Matematika",
           "Sveučilišni diplomski studij Matematika i informatika",
-          "Sveučilišni diplomski studij Discrete Mathematics and Its Applications (na engleskom jeziku)",
-          "Sveučilišni diplomski studij Matematika (nastavnički smjer)",
-          "Sveučilišni diplomski studij Matematika i informatika (nastavnički smjer)"
+          "Sveučilišni diplomski studij Discrete Mathematics and Its Applications (na engleskom jeziku)"
         ]
       },
       {
@@ -1122,9 +1102,7 @@
           "Zdravstveno i ekološko inženjerstvo",
           "Poslijediplomski specijalistički studij Promocija zdravlja i prevencija ovisnosti",
           "Poslijediplomski specijalistički studij Menadžment u zdravstvu",
-          "Poslijediplomski specijalistički studij Psihijatrija",
-          "Integrirani preddiplomski i diplomski sveučilišni studij Medicina (diplomski rad, Rijeka)",
-          "Integrirani studij Farmacija (MEDRI, diplomski rad)"
+          "Poslijediplomski specijalistički studij Psihijatrija"
         ]
       },
       {
@@ -1143,9 +1121,7 @@
           "Diplomski studij Elektroničke i informatičke tehnologije u pomorstvu",
           "Diplomski studij Logistika i menadžment u pomorstvu i prometu",
           "Diplomski studij Promet i mobilnost",
-          "Doktorski studij Pomorstvo",
-          "Prijediplomski studiji PFRI (zavrsni rad)",
-          "Diplomski studiji PFRI"
+          "Doktorski studij Pomorstvo"
         ]
       },
       {
@@ -1160,9 +1136,7 @@
           "Sveučilišni specijalistički studij Financijsko pravo trgovačkih društava",
           "Sveučilišni specijalistički studij Pravo europskih integracija",
           "Sveučilišni specijalistički studij Kriminalističko istraživanje",
-          "Doktorski studij Pravo",
-          "Prijediplomski studij PRAVRI (zavrsni rad)",
-          "Diplomski studij PRAVRI"
+          "Doktorski studij Pravo"
         ]
       },
       {
@@ -1192,9 +1166,7 @@
           "Sveučilišni diplomski studij Računarstvo (smjer Računalni sustavi)",
           "Sveučilišni diplomski studij Brodogradnja (smjer Projektiranje i konstrukcija plovnih objekata)",
           "Sveučilišni diplomski studij Brodogradnja (smjer Tehnologija i organizacija brodogradnje)",
-          "Doktorski studij Tehnicke znanosti",
-          "Prijediplomski/strucni studiji RITEH (zavrsni rad)",
-          "Diplomski studiji RITEH"
+          "Doktorski studij Tehnicke znanosti"
         ]
       },
       {
@@ -1205,8 +1177,7 @@
         "programs": [
           "Sveučilišni integrirani prijediplomski i diplomski Učiteljski studij",
           "Sveučilišni prijediplomski studij Rani i predškolski odgoj i obrazovanje",
-          "Sveučilišni diplomski studij Rani i predškolski odgoj i obrazovanje",
-          "Diplomski studiji Učiteljskog fakulteta (Rijeka)"
+          "Sveučilišni diplomski studij Rani i predškolski odgoj i obrazovanje"
         ]
       }
     ]
@@ -1223,8 +1194,8 @@
         "programs": [
           "Prijediplomski studiji EFST (zavrsni rad)",
           "Diplomski studiji EFST",
-          "Sveučilišni specijalistički studiji Ekonomskog fakulteta u Splitu",
-          "Studiji EFST (seminarski rad)"
+          "Studiji EFST (seminarski rad)",
+          "Sveučilišni specijalistički studiji Ekonomskog fakulteta u Splitu"
         ]
       },
       {
@@ -1611,8 +1582,8 @@
         "programs": [
           "Prijediplomski studiji AUK Osijek (zavrsni rad)",
           "Diplomski studiji AUK Osijek",
-          "Poslijediplomski specijalistički studij Odnosi s javnošću i komunikologija",
-          "Odsjek za kulturu, medije i menadžment AUK (seminarski radovi)"
+          "Odsjek za kulturu, medije i menadžment AUK (seminarski radovi)",
+          "Poslijediplomski specijalistički studij Odnosi s javnošću i komunikologija"
         ]
       }
     ]
@@ -1701,8 +1672,6 @@
           "Sveučilišni diplomski studij Poslovna ekonomija (smjer Marketinško upravljanje)",
           "Sveučilišni diplomski studij Poslovna ekonomija (smjer Informatički menadžment)",
           "Sveučilišni diplomski studij Poslovna ekonomija (smjer Turizam i razvoj)",
-          "Prijediplomski studiji FET Pula (zavrsni rad)",
-          "Diplomski studiji FET Pula",
           "Studiji FET Pula (seminarski rad)"
         ]
       },
@@ -1718,8 +1687,6 @@
           "Sveučilišni integrirani prijediplomski i diplomski Učiteljski studij (na talijanskom jeziku)",
           "Sveučilišni diplomski studij Rani i predškolski odgoj i obrazovanje (na hrvatskom jeziku)",
           "Sveučilišni diplomski studij Rani i predškolski odgoj i obrazovanje (na talijanskom jeziku)",
-          "Prijediplomski studiji FOOZ Pula (zavrsni rad)",
-          "Diplomski studiji FOOZ Pula",
           "Studiji FOOZ Pula (seminarski rad)"
         ]
       },
@@ -1732,9 +1699,7 @@
           "Prijediplomski sveučilišni studij Računarstvo",
           "Prijediplomski stručni studij Proizvodno strojarstvo",
           "Diplomski sveučilišni studij Računarstvo",
-          "Diplomski sveučilišni studij Strojarstvo",
-          "Prijediplomski/strucni studiji TFPU (zavrsni rad)",
-          "Diplomski studiji TFPU"
+          "Diplomski sveučilišni studij Strojarstvo"
         ]
       },
       {
@@ -1764,8 +1729,7 @@
           "Sveučilišni diplomski studij Hrvatski jezik i književnost",
           "Sveučilišni diplomski studij Talijanski jezik i književnost",
           "Sveučilišni diplomski studij Povijest",
-          "Sveučilišni diplomski studij Japanologija",
-          "Sveučilišni prijediplomski studij Jezik i interkulturalno posredovanje"
+          "Sveučilišni diplomski studij Japanologija"
         ]
       },
       {
@@ -1789,8 +1753,7 @@
         "programs": [
           "Sveučilišni prijediplomski studij Informatika",
           "Diplomski sveučilišni studij Informatika",
-          "Diplomski sveučilišni studij Informatika - nastavni smjer",
-          "Sveučilišni prijediplomski studij Primijenjena ekonomija"
+          "Diplomski sveučilišni studij Informatika - nastavni smjer"
         ]
       },
       {
@@ -1905,8 +1868,7 @@
         "programs": [
           "Stručni prijediplomski studiji Računarstvo i Održivi razvoj (završni rad, Međimursko veleučilište)",
           "Stručni prijediplomski studij Menadžment turizma i sporta (završni rad, Međimursko veleučilište)",
-          "Specijalistički diplomski stručni studij Menadžment turizma i sporta (Međimursko veleučilište)",
-          "Prijediplomski stručni studiji (završni rad, Međimursko veleučilište)"
+          "Specijalistički diplomski stručni studij Menadžment turizma i sporta (Međimursko veleučilište)"
         ]
       }
     ]
@@ -2026,9 +1988,9 @@
           "Odjel sigurnosti i zastite (diplomski rad, Karlovac)",
           "Odjel prehrambene tehnologije (zavrsni rad, Karlovac)",
           "Odjel lovstva i zastite prirode (zavrsni rad, Karlovac)",
+          "Studij lovstva i zaštite prirode (seminarski rad)",
           "Poslovni odjel (specijalisticki diplomski rad, Karlovac)",
-          "Specijalisticki diplomski strucni studij Poslovno upravljanje (Karlovac)",
-          "Studij lovstva i zaštite prirode (seminarski rad)"
+          "Specijalisticki diplomski strucni studij Poslovno upravljanje (Karlovac)"
         ]
       }
     ]

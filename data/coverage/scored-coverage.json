@@ -2465,7 +2465,7 @@
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
-      "advisory": 1,
+      "advisory": 0,
       "ratio": 1,
       "state": "scored",
       "lastVerified": "2026-12-09"

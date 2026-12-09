@@ -1,7 +1,9 @@
 {
   "faculty": "fsb",
   "institution": "unizg",
-  "catalogPrograms": [],
+  "catalogPrograms": [
+    "Katedra za preradu polimera FSB (seminarski rad)"
+  ],
   "sources": [
     {
       "id": "fsb-upute-radovi-2021",
@@ -21,7 +23,9 @@
     {
       "id": "fsb-polimeri-seminarski",
       "unitId": "fsb",
-      "programs": [],
+      "programs": [
+        "Katedra za preradu polimera FSB (seminarski rad)"
+      ],
       "workTypes": [
         "seminar"
       ],

@@ -102,12 +102,19 @@ describe('commitani izvjestaj', () => {
    * agromed-zavrsni, efri-specijalisticki, ffzg-svedski-zavrsni, geoteh-diplomski, geoteh-doktorski, geoteh-zavrsni, hig-zavrsni, medri-doktorski, medri-sanitarno-diplomski, mefst-doktorski, mefst-tribe-doktorski, mvi-diplomski, mvi-prijediplomski, pmf-biologija-zavrsni, pmf-geologija-zavrsni, vef-specijalisticki. Ostalih 6 je rupa u mjerenju, 5 je ispravna nula, a stvarni
    * P2-4 backlog je pet podatkovnih prijevoda.
    */
+  /*
+   * 2026-12-09, integracija profila (val 1 do 3): snimka 56 -> 124. Dodano je 68 novih profila
+   * (48 rule-shape-unusable, 12 assisted-profile-gated, 7 no-scored-rules, 1 not-repairable-by-nature),
+   * a 19 profila iz no-scored-rules je po odluci vlasnika 2026-12-09 (boduj nacrte vala 1) dobilo
+   * bodovana pravila pa je preslo u drugu klasu (14 rule-shape-unusable, 3 assisted-profile-gated,
+   * 2 not-repairable-by-nature). Nijedan profil nije nestao iz izvjestaja. Jednakost ostaje.
+   */
   it('zatecena podjela ostaje vidljiva', () => {
-    expect(baked.summary.total).toBe(56);
-    expect(baked.summary['no-scored-rules']).toBe(40);
-    expect(baked.summary['assisted-profile-gated']).toBe(6);
-    expect(baked.summary['not-repairable-by-nature']).toBe(5);
-    expect(baked.summary['rule-shape-unusable']).toBe(5);
+    expect(baked.summary.total).toBe(124);
+    expect(baked.summary['no-scored-rules']).toBe(28);
+    expect(baked.summary['assisted-profile-gated']).toBe(21);
+    expect(baked.summary['not-repairable-by-nature']).toBe(8);
+    expect(baked.summary['rule-shape-unusable']).toBe(67);
   });
 
   it('profilna grana pokriva tocno sest osi, i to se ne smije tiho prosiriti', () => {

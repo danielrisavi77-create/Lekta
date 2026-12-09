@@ -105,26 +105,6 @@
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
       "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6). Izvor je obvezujuci pravilnik; bodovano kao program-page bez reviewedBy po odluci 4."
-    },
-    {
-      "ruleId": "libertas-seminarski--citation-style",
-      "modality": "recommendation",
-      "scope": "whole",
-      "modalitySource": "mechanical",
-      "checkId": "citation-style",
-      "value": "harvard",
-      "category": "citation",
-      "label": "Nacin citiranja",
-      "machineCheckable": false,
-      "authority": "binding",
-      "sourceId": "libertas-pravilnik-seminarski-2016",
-      "sourcePage": null,
-      "quote": "Prijedlog citiranja literature je po uzoru na \"Harvardski stil\" citiranja bibliografije",
-      "status": "draft",
-      "scored": false,
-      "autoFixable": false,
-      "reviewedBy": null,
-      "note": "Ostaje draft: pravilnik daje samo prijedlog po uzoru na Harvard i izricito dopusta drugi standardni stil (npr. APA), pa Harvard nije jedina ispravna vrijednost."
     }
   ]
 }

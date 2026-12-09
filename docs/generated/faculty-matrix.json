@@ -13650,7 +13650,9 @@
         },
         {
           "profileId": "fsb-polimeri-seminarski",
-          "programs": [],
+          "programs": [
+            "Katedra za preradu polimera FSB (seminarski rad)"
+          ],
           "workTypes": [
             "seminar"
           ],
