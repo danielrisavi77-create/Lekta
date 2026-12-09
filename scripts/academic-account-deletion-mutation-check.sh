@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
-# Dokaz da academic-account-deletion smoke GRIZE (0210, Katedra #24).
+# Dokaz da academic-account-deletion smoke GRIZE (0212, Katedra #24).
 #
-# Iz migracije 0210 se namjerno ukloni jedna zastita i trazi se da smoke padne, i to TOCNO na
+# Iz migracije 0212 se namjerno ukloni jedna zastita i trazi se da smoke padne, i to TOCNO na
 # tvrdnji o toj zastiti. Svaka mutacija ide nad svjezom kopijom migracije. Trazi zivu psql vezu,
 # isto kao i sam smoke.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-MIG="$ROOT/supabase/migrations/0210_academic_account_deletion.sql"
+MIG="$ROOT/supabase/migrations/0212_academic_account_deletion.sql"
 SMOKE="$ROOT/scripts/academic-account-deletion-smoke.sql"
 BAK="$(mktemp)"
 LOG="$(mktemp)"
@@ -73,4 +73,8 @@ mutate 'Lektini bucketi izvan obuhvata Storage dokaza' 'begin vraca tocno 5 obje
   "'academic-project-files', 'repair', 'guarantee-evidence')" \
   "'academic-project-files')"
 
-echo "OK: sve mutacije 0210 uhvacene."
+mutate 'entitlements se cuvaju 11 godina' 'arhiva naplate cuva najvise 1 godinu' \
+  $'select v_row.deletion_id, \'entitlements\', s.j->>\'id\', (s.j->>\'created_at\')::timestamptz,\n         ((s.j->>\'created_at\')::timestamptz + interval \'1 year\')::date,' \
+  $'select v_row.deletion_id, \'entitlements\', s.j->>\'id\', (s.j->>\'created_at\')::timestamptz,\n         ((s.j->>\'created_at\')::timestamptz + interval \'11 years\')::date,'
+
+echo "OK: sve mutacije 0212 uhvacene."

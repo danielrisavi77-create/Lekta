@@ -1,6 +1,6 @@
-# Ugovor brisanja Academic Suite racuna (0210, Katedra #24)
+# Ugovor brisanja Academic Suite racuna (0212, Katedra #24)
 
-Migracija: `supabase/migrations/0210_academic_account_deletion.sql`. Smoke: `scripts/academic-account-deletion-smoke.sql`,
+Migracija: `supabase/migrations/0212_academic_account_deletion.sql`. Smoke: `scripts/academic-account-deletion-smoke.sql`,
 mutacije: `scripts/academic-account-deletion-mutation-check.sh` (CI `db-smoke`).
 
 ## Tok za Katedrin server (samo service_role)
@@ -29,12 +29,12 @@ uspjeha vraca pohranjeni ishod (`replayed: true`). Pozivi istog korisnika serija
 - `billing_retention_archive`: entitlements, manual_orders, checkout_consents, katedra_topups, katedra_project_locks
   (bez teme), settled katedra_billing_attempts, katedra_usage i stanje novcanika. Bez user_id, naslova i teme;
   veza na uplatu (order_id, stripe_session_id, payment_id) ostaje, pa je to pseudonimizacija, ne anonimizacija.
-  `retain_until` = dogadaj + 11 godina (pretpostavka).
+  `retain_until` = dogadaj + najvise 1 godina (odluka vlasnika 2026-12-09; ranija pretpostavka od 11 godina je ukinuta).
 - Tablice izvan Academic Suitea brise kaskada iz `auth.users` u koraku 4.
 
 ## Klasifikacija tablica s user_id (produkcija, 48)
 
-| Tablica | 0210 |
+| Tablica | 0212 |
 |---|---|
 | academic_projects | obrisano u finalize (+ meko brisanje u begin) |
 | academic_ruleset_snapshots, academic_documents, academic_document_sections, academic_generation_runs, academic_section_revisions, academic_sources, academic_source_chunks, academic_section_sources, academic_audit_runs, academic_audit_findings, academic_policy_attestations, academic_demo_usage | kaskada iz academic_projects + izravno brisanje po user_id (sigurnosna mreza) |
@@ -51,13 +51,13 @@ uspjeha vraca pohranjeni ishod (`replayed: true`). Pozivi istog korisnika serija
 | faculty_requests | on delete set null (anonimizira se, redak ostaje) |
 
 Napomene:
-- academic_deletion_queue (0053) je red za MEKO brisanje jednog projekta s rokom povrata od 30 dana. 0210 ga ne koristi jer je brisanje racuna konacno i odmah; redci nestaju kaskadom s projektom, pa sukoba nema. begin postavlja purge_after = now(), sto je dopusteno CHECK-om iz 0053.
+- academic_deletion_queue (0053) je red za MEKO brisanje jednog projekta s rokom povrata od 30 dana. 0212 ga ne koristi jer je brisanje racuna konacno i odmah; redci nestaju kaskadom s projektom, pa sukoba nema. begin postavlja purge_after = now(), sto je dopusteno CHECK-om iz 0053.
 - Storage dokaz sada obuhvaca i Lektine buckete `repair` i `guarantee-evidence` (prefiks `<uid>/`), jer repair_jobs i guarantee_claims nestaju kaskadom pa bi objekti ostali bez vlasnika. `corpus` putanje nemaju user_id (doprinos uz privolu) i nisu obuhvacene.
-- Otvoreno za vlasnika: admin_users i partner_accounts (OIB poslovnog subjekta) trenutno blokiraju; corpus_contributions brise kaskada, objekt ostaje; rok cuvanja 11 godina je pretpostavka.
+- Otvoreno za vlasnika: admin_users i partner_accounts (OIB poslovnog subjekta) trenutno blokiraju; corpus_contributions brise kaskada, objekt ostaje; rok cuvanja arhive naplate je najvise 1 godina (odluka vlasnika 2026-12-09).
 
 ## Otvorena pitanja za vlasnika
 
-- Rok i popis zakonski cuvanih zapisa (11 godina je pretpostavka); smije li `consent_text` ostati.
+- Rok arhive naplate odlucen (najvise 1 godina od dogadaja, odluka vlasnika 2026-12-09). Otvoreno: tko i kada brise zapise kojima je `retain_until` prosao (0212 nema posao ciscenja), popis cuvanih zapisa i smije li `consent_text` ostati.
 - `webhook_events.raw_payload` nema FK na korisnika i moze sadrzavati osobne podatke; nije obuhvaceno.
 - Katedrine tablice iz raspona 0104 do 0199 s `user_id` i prefiksom iz koraka 3 koje ova migracija ne brise
   izricito srusit ce finalize (fail-closed) dok se ne dodaju u brisanje ili ne dobiju kaskadu.

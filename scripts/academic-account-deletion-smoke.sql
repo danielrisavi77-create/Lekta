@@ -1,4 +1,4 @@
--- Smoke za 0210 (Katedra #24): brisanje Academic Suite racuna s dokazom.
+-- Smoke za 0212 (Katedra #24): brisanje Academic Suite racuna s dokazom.
 --
 -- Golim postgres:16 (bez Supabase sheme) glumimo samo ono sto migracija dira: auth.users,
 -- storage.objects i minimalne kopije tablica s ISTIM FK akcijama kao produkcija. Zatim se ucitava
@@ -142,9 +142,9 @@ create table public.academic_extra_notes (
   note text
 );
 
-\i supabase/migrations/0210_academic_account_deletion.sql
+\i supabase/migrations/0212_academic_account_deletion.sql
 -- Drugi prolaz migracije mora proci (idempotencija).
-\i supabase/migrations/0210_academic_account_deletion.sql
+\i supabase/migrations/0212_academic_account_deletion.sql
 
 -- ---------------------------------------------------------------------------
 -- Podaci: A brise racun, B ima neporavnanu naplatu i mora ostati netaknut, C ima ostatak.
@@ -286,6 +286,11 @@ select pg_temp.assert_eq(
        or source_key like '%aaaaaaaa-0000-0000-0000-000000000001%'),
   '0', 'arhiva nema user_id, naslov ni temu');
 select pg_temp.assert_eq((select payload->>'order_id' from public.billing_retention_archive where source_table = 'entitlements'), 'ord_A', 'arhiva cuva vezu na uplatu');
+-- Retencija: najvise 1 godina od dogadaja (odluka vlasnika 2026-12-09), za svaki izvor.
+select pg_temp.assert_eq(
+  (select count(*)::text from public.billing_retention_archive
+    where occurred_at is null or retain_until > (occurred_at + interval '1 year')::date),
+  '0', 'arhiva naplate cuva najvise 1 godinu');
 select pg_temp.assert_eq((select (academic_project_id is null)::text from public.entitlements where user_id = 'aaaaaaaa-0000-0000-0000-000000000001'), 'true', 'entitlement ostaje do brisanja identiteta, bez projekta');
 select pg_temp.assert_eq((select count(*)::text from public.academic_projects where user_id = 'bbbbbbbb-0000-0000-0000-000000000002')
   || (select count(*)::text from storage.objects where name like 'bbbbbbbb%')

@@ -1,4 +1,4 @@
--- 0210: ugovor brisanja Academic Suite racuna i ciscenja podataka (Katedra #24).
+-- 0212: ugovor brisanja Academic Suite racuna i ciscenja podataka (Katedra #24).
 --
 -- ZASTO. Katedrin `POST /api/account/delete` namjerno pada zatvoreno dok kanonska baza (Lekta) ne
 -- ponudi brisanje s dokazom. Brisanje auth racuna samo po sebi nije dovoljno ni sigurno:
@@ -83,7 +83,7 @@ revoke all on table public.billing_retention_archive from public, anon, authenti
 grant select on table public.billing_retention_archive to service_role;
 
 comment on table public.billing_retention_archive is
-  'Zapisi naplate sacuvani pri brisanju racuna (Katedra #24). Bez user_id; retain_until = dogadaj + 11 godina (pretpostavka, potvrditi s racunovodstvom).';
+  'Zapisi naplate sacuvani pri brisanju racuna (Katedra #24). Bez user_id; retain_until = dogadaj + najvise 1 godina (odluka vlasnika 2026-12-09).';
 
 -- ---------------------------------------------------------------------------
 -- 3. Pomocne funkcije (interne, bez prava za klijente)
@@ -405,7 +405,7 @@ begin
   -- (jsonb_strip_nulls ga mice), a osobni stupci (user_id, tema, naslov) nikad ne ulaze.
   insert into public.billing_retention_archive (deletion_id, source_table, source_key, occurred_at, retain_until, payload)
   select v_row.deletion_id, 'entitlements', s.j->>'id', (s.j->>'created_at')::timestamptz,
-         ((s.j->>'created_at')::timestamptz + interval '11 years')::date,
+         ((s.j->>'created_at')::timestamptz + interval '1 year')::date,
          jsonb_strip_nulls(jsonb_build_object(
            'provider', s.j->'provider', 'order_id', s.j->'order_id', 'product_id', s.j->'product_id',
            'work_type', s.j->'work_type', 'status', s.j->'status',
@@ -419,7 +419,7 @@ begin
 
   insert into public.billing_retention_archive (deletion_id, source_table, source_key, occurred_at, retain_until, payload)
   select v_row.deletion_id, 'manual_orders', s.j->>'id', (s.j->>'created_at')::timestamptz,
-         ((s.j->>'created_at')::timestamptz + interval '11 years')::date,
+         ((s.j->>'created_at')::timestamptz + interval '1 year')::date,
          jsonb_strip_nulls(jsonb_build_object(
            'provider', s.j->'provider', 'order_id', s.j->'order_id', 'product_id', s.j->'product_id',
            'status', s.j->'status', 'created_at', s.j->'created_at'))
@@ -429,7 +429,7 @@ begin
 
   insert into public.billing_retention_archive (deletion_id, source_table, source_key, occurred_at, retain_until, payload)
   select v_row.deletion_id, 'checkout_consents', s.j->>'id', (s.j->>'created_at')::timestamptz,
-         ((s.j->>'created_at')::timestamptz + interval '11 years')::date,
+         ((s.j->>'created_at')::timestamptz + interval '1 year')::date,
          jsonb_strip_nulls(jsonb_build_object(
            'product_id', s.j->'product_id', 'immediate_delivery', s.j->'immediate_delivery',
            'withdrawal_waived', s.j->'withdrawal_waived', 'consent_text', s.j->'consent_text',
@@ -441,7 +441,7 @@ begin
 
   insert into public.billing_retention_archive (deletion_id, source_table, source_key, occurred_at, retain_until, payload)
   select v_row.deletion_id, 'katedra_topups', s.j->>'id', (s.j->>'created_at')::timestamptz,
-         ((s.j->>'created_at')::timestamptz + interval '11 years')::date,
+         ((s.j->>'created_at')::timestamptz + interval '1 year')::date,
          jsonb_strip_nulls(jsonb_build_object(
            'stripe_session_id', s.j->'stripe_session_id', 'tokens', s.j->'tokens',
            'amount_eur', s.j->'amount_eur', 'created_at', s.j->'created_at'))
@@ -451,7 +451,7 @@ begin
 
   insert into public.billing_retention_archive (deletion_id, source_table, source_key, occurred_at, retain_until, payload)
   select v_row.deletion_id, 'katedra_project_locks', s.j->>'lock_id', (s.j->>'locked_at')::timestamptz,
-         ((s.j->>'locked_at')::timestamptz + interval '11 years')::date,
+         ((s.j->>'locked_at')::timestamptz + interval '1 year')::date,
          jsonb_strip_nulls(jsonb_build_object(
            'payment_id', s.j->'payment_id', 'product_key', s.j->'product_key',
            'work_type', s.j->'work_type', 'status', s.j->'status', 'locked_at', s.j->'locked_at'))
@@ -461,7 +461,7 @@ begin
 
   insert into public.billing_retention_archive (deletion_id, source_table, source_key, occurred_at, retain_until, payload)
   select v_row.deletion_id, 'katedra_billing_attempts', s.j->>'request_id', (s.j->>'created_at')::timestamptz,
-         ((s.j->>'created_at')::timestamptz + interval '11 years')::date,
+         ((s.j->>'created_at')::timestamptz + interval '1 year')::date,
          jsonb_strip_nulls(jsonb_build_object(
            'model', s.j->'model', 'input_tokens', s.j->'input_tokens', 'output_tokens', s.j->'output_tokens',
            'charged', s.j->'charged', 'status', s.j->'status', 'settled_at', s.j->'settled_at',
@@ -473,7 +473,7 @@ begin
 
   insert into public.billing_retention_archive (deletion_id, source_table, source_key, occurred_at, retain_until, payload)
   select v_row.deletion_id, 'katedra_usage', s.j->>'id', (s.j->>'created_at')::timestamptz,
-         ((s.j->>'created_at')::timestamptz + interval '11 years')::date,
+         ((s.j->>'created_at')::timestamptz + interval '1 year')::date,
          jsonb_strip_nulls(jsonb_build_object(
            'model', s.j->'model', 'input_tokens', s.j->'input_tokens', 'output_tokens', s.j->'output_tokens',
            'charged', s.j->'charged', 'created_at', s.j->'created_at'))
@@ -484,7 +484,7 @@ begin
   -- Garancijski zahtjevi s ishodom (povrat novca): bez evidence_path i slobodnog teksta.
   insert into public.billing_retention_archive (deletion_id, source_table, source_key, occurred_at, retain_until, payload)
   select v_row.deletion_id, 'guarantee_claims', s.j->>'id', (s.j->>'created_at')::timestamptz,
-         ((s.j->>'created_at')::timestamptz + interval '11 years')::date,
+         ((s.j->>'created_at')::timestamptz + interval '1 year')::date,
          jsonb_strip_nulls(jsonb_build_object(
            'slot_id', s.j->'slot_id', 'rule_key', s.j->'rule_key', 'status', s.j->'status',
            'resolution', s.j->'resolution', 'created_at', s.j->'created_at', 'resolved_at', s.j->'resolved_at'))
@@ -495,7 +495,7 @@ begin
   -- Novcanik: kljuc je user_id, pa source_key ide po brisanju (nikad po korisniku).
   insert into public.billing_retention_archive (deletion_id, source_table, source_key, occurred_at, retain_until, payload)
   select v_row.deletion_id, 'katedra_wallets', v_row.deletion_id::text, v_now,
-         (v_now + interval '11 years')::date,
+         (v_now + interval '1 year')::date,
          jsonb_build_object('balance_at_deletion', w.balance, 'updated_at', w.updated_at)
   from public.katedra_wallets w where w.user_id = p_user_id
   on conflict (source_table, source_key) do nothing;
