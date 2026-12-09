@@ -1,0 +1,57 @@
+{
+  "faculty": "efst",
+  "institution": "unist",
+  "catalogPrograms": [
+    "Sveučilišni specijalistički studiji Ekonomskog fakulteta u Splitu"
+  ],
+  "sources": [
+    {
+      "id": "efst-upute-specijalisticki-2024",
+      "kind": "guidelines",
+      "title": "Upute za izradu specijalističkog rada (Ekonomski fakultet u Splitu, Centar za poslijediplomske studije, travanj 2024.)",
+      "url": "https://www.efst.unist.hr/Portals/0/Docs/pds/PDS_Upute-specijalisticki%20rad.pdf?ver=VYgqXxFrE-IgDyKG5PAZlw%3D%3D",
+      "publisher": "Ekonomski fakultet u Splitu, Centar za poslijediplomske studije",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/efst/efst-upute-specijalisticki-2024.pdf",
+      "snapshotHash": "88ae66d743d9334770b2e140e75b44022502246b63312d37c8d0896af086c13e",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Poglavlje 4 (Upute za uređivanje rada) i Prilog 1 (APA) odnose se na sve kategorije pisanih studentskih radova fakulteta, a specijalistički rad je izrijekom naveden uz opseg od 70 do 90 stranica kao preporučeni obujam."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "efst-specijalisticki",
+      "unitId": "efst",
+      "programs": [
+        "Sveučilišni specijalistički studiji Ekonomskog fakulteta u Splitu"
+      ],
+      "workTypes": [
+        "specialist"
+      ],
+      "status": "partial",
+      "profileLabel": "EFST · sveučilišni specijalistički rad",
+      "verifiedAt": "2026-12-09",
+      "documentDate": "Split, travanj 2024.",
+      "rules": {},
+      "facts": [],
+      "note": "Opseg: specijalistički radovi Centra za poslijediplomske studije EFST-a. Tehničko uređenje (poglavlje 4) fakultet izrijekom propisuje za sve pisane studentske radove; opseg 70 do 90 stranica je preporučeni obujam. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+      "sources": [
+        {
+          "title": "Upute za izradu specijalističkog rada (Ekonomski fakultet u Splitu, Centar za poslijediplomske studije, travanj 2024.)",
+          "url": "https://www.efst.unist.hr/Portals/0/Docs/pds/PDS_Upute-specijalisticki%20rad.pdf?ver=VYgqXxFrE-IgDyKG5PAZlw%3D%3D"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za izradu specijalističkog rada (Ekonomski fakultet u Splitu, Centar za poslijediplomske studije, travanj 2024.)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "A4, margine 2,5 cm, Calibri 11, prored 1,5, obostrano",
+        "Opseg 70 do 90 stranica (preporuka)",
+        "APA"
+      ],
+      "advisoryScope": []
+    }
+  ]
+}

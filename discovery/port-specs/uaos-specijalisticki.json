@@ -1,0 +1,55 @@
+{
+  "faculty": "uaos",
+  "institution": "unios",
+  "catalogPrograms": [
+    "Poslijediplomski specijalistički studij Odnosi s javnošću i komunikologija"
+  ],
+  "sources": [
+    {
+      "id": "uaos-izvadak-specijalisticki-opr-2024",
+      "kind": "program-page",
+      "title": "Završni specijalistički rad, izvadak iz elaborata studijskog programa Poslijediplomski specijalistički studij Odnosi s javnošću i komunikologija (Sveučilište J. J. Strossmayera u Osijeku, rujan 2022.)",
+      "url": "https://www.uaos.unios.hr/wp-content/uploads/2024/07/00-Izvadak-iz-studijskog-programa-1.doc",
+      "publisher": "Sveučilište Josipa Jurja Strossmayera u Osijeku, Akademija za umjetnost i kulturu",
+      "fetchedAt": "2026-12-09",
+      "snapshotPath": "data/sources/uaos/uaos-izvadak-specijalisticki-opr-2024.doc",
+      "snapshotHash": "d4b7f0dc5adbafb27c14a2068364f9d4df3b6d8718e4af861c6ea41172a7988d",
+      "validityClass": "stable",
+      "lastChecked": "2026-12-09",
+      "note": "Izvadak iz elaborata studija, datoteka postavljena 2024-07; ranija inačica (2020-04) ima isti odlomak o opsegu. Propisuje samo opseg; oblik teksta upućuje na Pravilnik o poslijediplomskim studijima Sveučilišta (čl. 53: oblik propisuje obrazac nositelja studija). Opseg: samo taj studij."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "uaos-odnosi-s-javnoscu-specijalisticki",
+      "unitId": "uaos",
+      "programs": [
+        "Poslijediplomski specijalistički studij Odnosi s javnošću i komunikologija"
+      ],
+      "workTypes": [
+        "specialist"
+      ],
+      "status": "partial",
+      "profileLabel": "UAOS · Odnosi s javnošću i komunikologija · završni specijalistički rad",
+      "verifiedAt": "2026-12-09",
+      "documentDate": "Elaborat, rujan 2022.",
+      "rules": {},
+      "facts": [],
+      "note": "Opseg: samo taj studij; izvor propisuje samo opseg pisanog dijela. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
+      "sources": [
+        {
+          "title": "Završni specijalistički rad, izvadak iz elaborata studijskog programa Poslijediplomski specijalistički studij Odnosi s javnošću i komunikologija (Sveučilište J. J. Strossmayera u Osijeku, rujan 2022.)",
+          "url": "https://www.uaos.unios.hr/wp-content/uploads/2024/07/00-Izvadak-iz-studijskog-programa-1.doc"
+        }
+      ],
+      "sourceHierarchy": [
+        "Završni specijalistički rad, izvadak iz elaborata studijskog programa Poslijediplomski specijalistički studij Odnosi s javnošću i komunikologija (Sveučilište J. J. Strossmayera u Osijeku, rujan 2022.)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Opseg 30 do 60 stranica"
+      ],
+      "advisoryScope": []
+    }
+  ]
+}

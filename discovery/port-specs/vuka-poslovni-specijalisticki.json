@@ -1,0 +1,57 @@
+{
+  "faculty": "vuka",
+  "institution": "vuka",
+  "catalogPrograms": [
+    "Poslovni odjel (specijalisticki diplomski rad, Karlovac)",
+    "Specijalisticki diplomski strucni studij Poslovno upravljanje (Karlovac)"
+  ],
+  "sources": [
+    {
+      "id": "vuka-poslovni-upute",
+      "kind": "guidelines",
+      "title": "Upute za pisanje seminarskih i zavrsnih radova - Poslovni odjel (Veleuciliste u Karlovcu)",
+      "url": "https://www.vuka.hr/_download/repository/Upute_za_pisanje_seminarskih_i_zavrsnih_radova_PO.pdf",
+      "publisher": "Veleuciliste u Karlovcu, Poslovni odjel",
+      "fetchedAt": "2026-07-27",
+      "snapshotPath": "data/sources/vuka/vuka-poslovni-upute.pdf",
+      "snapshotHash": "cdd389a04f661585bb47dd26b7d36bb2c4ff3fce7a00ddf87091a9a485fbd64f",
+      "validityClass": "stable",
+      "lastChecked": "2026-07-27",
+      "note": "Font Arial ili Times New Roman 12pt (naslovi 14 bold), prored 1,5. Margine: lijevo 2,5-3cm (raspon, ne fiksna vrijednost), gore/dolje/desno 2-2,5cm (raspon) - NIJE dovoljno precizno za autoFixable margine."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "vuka-poslovni-specijalisticki",
+      "unitId": "vuka",
+      "programs": [
+        "Poslovni odjel (specijalisticki diplomski rad, Karlovac)",
+        "Specijalisticki diplomski strucni studij Poslovno upravljanje (Karlovac)"
+      ],
+      "workTypes": [
+        "specialist"
+      ],
+      "status": "partial",
+      "profileLabel": "Veleučilište u Karlovcu - Poslovni odjel, specijalistički rad",
+      "verifiedAt": "2026-12-09",
+      "documentDate": null,
+      "rules": {},
+      "facts": [],
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (9). Izvor 'Upute za pisanje seminarskih i zavrsnih radova, Poslovni odjel' izrijekom imenuje specijalisticki diplomski strucni studij Poslovno upravljanje (opseg 60 do 80 stranica kao PREPORUKA, naslovna stranica zavrsnog rada specijalistickog studija). Opseg: samo Poslovni odjel; Strojarski odjel i Odjel sigurnosti i zastite u svojim uputama govore samo o 'diplomskom' studiju pa ih ovaj profil ne pokriva (T76).",
+      "sources": [
+        {
+          "title": "Upute za pisanje seminarskih i zavrsnih radova - Poslovni odjel (Veleuciliste u Karlovcu)",
+          "url": "https://www.vuka.hr/_download/repository/Upute_za_pisanje_seminarskih_i_zavrsnih_radova_PO.pdf"
+        }
+      ],
+      "sourceHierarchy": [
+        "Upute za pisanje seminarskih i zavrsnih radova - Poslovni odjel (Veleuciliste u Karlovcu)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Opseg (preporuka 60-80 str.)"
+      ],
+      "advisoryScope": []
+    }
+  ]
+}

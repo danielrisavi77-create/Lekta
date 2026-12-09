@@ -1,0 +1,54 @@
+{
+  "profileId": "cps-ekoinzenjerstvo-specijalisticki",
+  "generatedAt": "2026-12-09",
+  "source": "Završni rad na specijalističkom studiju (Sveučilišni interdisciplinarni poslijediplomski specijalistički studij Ekoinženjerstvo, Centar za poslijediplomske studije Sveučilišta u Zagrebu)",
+  "note": "Opseg: samo studij Ekoinženjerstvo. Dokument je star (naslovnica 2005., PDF 2009.) i propisuje samo A4 i najmanji opseg; \"poželjno\" najviše 50 stranica nije uzeto. Nacrt, scored=false.",
+  "entries": [
+    {
+      "ruleId": "cps-ekoinzenjerstvo-specijalisticki--paper-size",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "paper-size",
+      "value": "A4",
+      "category": "format",
+      "label": "Format papira",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "cps-ekoinzenjerstvo-upute-zavrsni-2009",
+      "sourcePage": "str. 2",
+      "quote": "Rukopis završnog rada treba biti napisan računalom ili pisaćim strojem, sa srednjim razmakom na bijelom papiru formata A4 (210x297).",
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "87d832686662d46cedbf0e41de33bbd7ece267b33cdb64d336d00666c1140fdb",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Izvor je star (naslovnica 2005., metapodaci PDF-a 2009.); druga inacica s FKIT-a (spec_studij) vraca 403 pa se ne moze utvrditi je li noviji dokument; bodovano jer je ovo jedini dohvatljiv izvor. Samo studij Ekoinzenjerstvo. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
+    },
+    {
+      "ruleId": "cps-ekoinzenjerstvo-specijalisticki--page-count",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "page-count",
+      "value": {
+        "min": 20
+      },
+      "category": "scope",
+      "label": "Opseg rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "cps-ekoinzenjerstvo-upute-zavrsni-2009",
+      "sourcePage": "str. 2",
+      "quote": "Završni rad ima najmanje 20 stranica teksta pisanih računalom sa srednjim proredom bez priloga.",
+      "status": "verified",
+      "scored": true,
+      "verifiedHash": "87d832686662d46cedbf0e41de33bbd7ece267b33cdb64d336d00666c1140fdb",
+      "lastVerified": "2026-12-09",
+      "verifiedBy": "Daniel Risavi",
+      "confirmedVia": "human",
+      "note": "Izvor je star (naslovnica 2005., metapodaci PDF-a 2009.); druga inacica s FKIT-a (spec_studij) vraca 403 pa se ne moze utvrditi je li noviji dokument; bodovano jer je ovo jedini dohvatljiv izvor. Samo studij Ekoinzenjerstvo. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
+    }
+  ]
+}
