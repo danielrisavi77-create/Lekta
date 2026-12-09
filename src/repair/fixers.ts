@@ -243,9 +243,15 @@ function combineDeep(base: FixerOutput, parts: DocxXmlParts, deep: RunLevelResul
 /**
  * Promjena stila Normal, stila tijela ili docDefaults ne smije stici do odlomaka u okvirima fiksne
  * velicine (`w:txbxContent`, `w:framePr` s `w:hRule="exact"`): naslovnica se tada prelije i odreze.
- * Vidi `fixed-box-guard.ts`. Vraca dokument u kojem takvi odlomci izravno cuvaju zatecene vrijednosti.
+ * Vidi `fixed-box-guard.ts`. Vraca dijelove s novim stilovima i dokumentom u kojem takvi odlomci
+ * izravno cuvaju zatecene vrijednosti.
  */
-function withFixedBoxesFrozen(parts: DocxXmlParts, stylesAfter: string): string {
+function withFixedBoxesFrozen(parts: DocxXmlParts, stylesAfter: string): DocxXmlParts {
+  return { ...parts, stylesXml: stylesAfter, documentXml: frozenDocument(parts, stylesAfter) };
+}
+
+/** Jedino mjesto zamrzavanja (sidro mutacije u `tests/gate-mutations-repair-poredak.test.ts`). */
+function frozenDocument(parts: DocxXmlParts, stylesAfter: string): string {
   return freezeFixedBoxParagraphs(parts.documentXml, parts.stylesXml, stylesAfter).xml;
 }
 
@@ -442,7 +448,7 @@ export function fontFixer(
       afterParts.push(`Veličina: ${halfPointsToPtLabel(result.after.sizeHalfPoints)}`);
     }
     base = {
-      parts: { ...parts, stylesXml: result.xml, documentXml: withFixedBoxesFrozen(parts, result.xml) },
+      parts: withFixedBoxesFrozen(parts, result.xml),
       applied: true,
       beforeLabel: beforeParts.join(', '),
       afterLabel: afterParts.join(', '),
@@ -493,7 +499,7 @@ export function lineSpacingFixer(parts: DocxXmlParts, multiplier: number, deep =
   const base: FixerOutput = !result.applied
     ? NO_OP(parts, reasonFromPatch(result))
     : {
-        parts: { ...parts, stylesXml: result.xml, documentXml: withFixedBoxesFrozen(parts, result.xml) },
+        parts: withFixedBoxesFrozen(parts, result.xml),
         applied: true,
         beforeLabel: `Prored: ${twipsToMultiplierLabel(result.before['w:line'])}`,
         afterLabel: `Prored: ${twipsToMultiplierLabel(result.after['w:line'])}`,
@@ -526,7 +532,7 @@ export function alignmentFixer(
   const base: FixerOutput = !result.applied
     ? NO_OP(parts, reasonFromPatch(result))
     : {
-        parts: { ...parts, stylesXml: result.xml, documentXml: withFixedBoxesFrozen(parts, result.xml) },
+        parts: withFixedBoxesFrozen(parts, result.xml),
         applied: true,
         beforeLabel: `Poravnanje: ${ALIGNMENT_LABELS[result.before['w:val']] ?? result.before['w:val']}`,
         afterLabel: `Poravnanje: ${ALIGNMENT_LABELS[result.after['w:val']] ?? result.after['w:val']}`,
@@ -557,11 +563,7 @@ export function paragraphSpacingFixer(parts: DocxXmlParts, deepOrOptions: boolea
   const base: FixerOutput = !stylesApplied && !targetResult.applied
     ? NO_OP(parts, reasonFromPatch(result))
     : {
-        parts: {
-          ...parts,
-          stylesXml: styleResult.xml,
-          documentXml: withFixedBoxesFrozen({ ...parts, documentXml: targetResult.applied ? targetResult.xml : parts.documentXml }, styleResult.xml),
-        },
+        parts: withFixedBoxesFrozen({ ...parts, documentXml: targetResult.applied ? targetResult.xml : parts.documentXml }, styleResult.xml),
         applied: true,
         beforeLabel: result.applied ? `Razmak prije/poslije: ${twentiethsToPtLabel(result.before['w:before'] ?? '0')} / ${twentiethsToPtLabel(result.before['w:after'] ?? '0')}` : 'Postavke odlomaka',
         afterLabel: options.styleRules?.length || options.targets?.length ? 'Uvlake i kontrola prijeloma stranice usklađeni' : `Razmak prije/poslije: ${twentiethsToPtLabel(result.after['w:before'] ?? '0')} / ${twentiethsToPtLabel(result.after['w:after'] ?? '0')}`,
