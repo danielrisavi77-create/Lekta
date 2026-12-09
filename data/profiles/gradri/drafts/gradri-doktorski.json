@@ -47,7 +47,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash.",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "gradri-doktorski--line-spacing",
@@ -69,7 +71,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash.",
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer"
     },
     {
       "ruleId": "gradri-doktorski--margins",
@@ -96,7 +100,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash.",
+      "autoFixable": true,
+      "fixerId": "margins-fixer"
     },
     {
       "ruleId": "gradri-doktorski--page-numbers",

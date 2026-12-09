@@ -3,8 +3,7 @@
   "profileCount": 500,
   "byOutcome": {
     "no-rules": 43,
-    "pass": 372,
-    "partial": 85
+    "pass": 457
   },
   "rows": [
     {
@@ -256,7 +255,7 @@
     },
     {
       "profileId": "adu-snimanje-diplomski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -273,19 +272,18 @@
         "margins",
         "paper-size"
       ],
-      "requested": 7,
+      "requested": 13,
       "axesResolved": [
-        "toc-field",
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "font-size",
         "line-spacing",
         "justify",
+        "toc-field",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -305,13 +303,13 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 2,
+      "resolved": 8,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "agr-diplomski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -328,18 +326,17 @@
         "heading-style",
         "margins"
       ],
-      "requested": 7,
+      "requested": 8,
       "axesResolved": [
         "font",
         "font-size",
         "line-spacing",
+        "justify",
         "toc-field",
         "heading-style",
         "margins"
       ],
-      "axesRemaining": [
-        "justify"
-      ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -358,7 +355,7 @@
         "justify",
         "margins"
       ],
-      "resolved": 6,
+      "resolved": 7,
       "regressions": 0,
       "textPreserved": true
     },
@@ -413,7 +410,7 @@
     },
     {
       "profileId": "agr-zavrsni",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -430,18 +427,17 @@
         "heading-style",
         "margins"
       ],
-      "requested": 7,
+      "requested": 8,
       "axesResolved": [
         "font",
         "font-size",
         "line-spacing",
+        "justify",
         "toc-field",
         "heading-style",
         "margins"
       ],
-      "axesRemaining": [
-        "justify"
-      ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -460,7 +456,7 @@
         "justify",
         "margins"
       ],
-      "resolved": 6,
+      "resolved": 7,
       "regressions": 0,
       "textPreserved": true
     },
@@ -942,7 +938,7 @@
     },
     {
       "profileId": "alu-konzerviranje-seminarski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "line-spacing",
@@ -957,17 +953,16 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 11,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "line-spacing",
         "justify",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -986,7 +981,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 1,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -1816,7 +1811,7 @@
     },
     {
       "profileId": "biotech-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -1829,15 +1824,14 @@
         "heading-style",
         "margins"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -1854,7 +1848,7 @@
         "line-spacing",
         "margins"
       ],
-      "resolved": 1,
+      "resolved": 4,
       "regressions": 0,
       "textPreserved": true
     },
@@ -1900,7 +1894,7 @@
     },
     {
       "profileId": "cps-ekoinzenjerstvo-specijalisticki",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "empty-paragraphs",
         "croatian-typography",
@@ -1911,13 +1905,12 @@
         "heading-style",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 7,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
+        "heading-style",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -1932,7 +1925,7 @@
       "profileAxesViolated": [
         "paper-size"
       ],
-      "resolved": 1,
+      "resolved": 2,
       "regressions": 0,
       "textPreserved": true
     },
@@ -2327,7 +2320,7 @@
     },
     {
       "profileId": "efos-seminarski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "line-spacing",
@@ -2341,16 +2334,15 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 10,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "line-spacing",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -2368,7 +2360,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 1,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
@@ -2515,7 +2507,7 @@
     },
     {
       "profileId": "efri-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -2528,15 +2520,14 @@
         "heading-style",
         "margins"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -2553,7 +2544,7 @@
         "line-spacing",
         "margins"
       ],
-      "resolved": 1,
+      "resolved": 4,
       "regressions": 0,
       "textPreserved": true
     },
@@ -2736,7 +2727,7 @@
     },
     {
       "profileId": "efst-seminarski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "line-spacing",
@@ -2750,16 +2741,15 @@
         "heading-style",
         "margins"
       ],
-      "requested": 6,
+      "requested": 10,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "line-spacing",
         "justify",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -2777,13 +2767,13 @@
         "justify",
         "margins"
       ],
-      "resolved": 1,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "efst-specijalisticki",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -2799,18 +2789,17 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 12,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "font-size",
         "line-spacing",
         "justify",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -2830,7 +2819,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 1,
+      "resolved": 7,
       "regressions": 0,
       "textPreserved": true
     },
@@ -2980,7 +2969,7 @@
     },
     {
       "profileId": "efzg-seminarski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -2995,17 +2984,16 @@
         "margins",
         "paper-size"
       ],
-      "requested": 7,
+      "requested": 11,
       "axesResolved": [
-        "toc-field",
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
+        "toc-field",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -3023,7 +3011,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 2,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -3417,7 +3405,7 @@
     },
     {
       "profileId": "fazos-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -3430,15 +3418,14 @@
         "heading-style",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
+        "heading-style",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -3455,7 +3442,7 @@
         "line-spacing",
         "paper-size"
       ],
-      "resolved": 1,
+      "resolved": 4,
       "regressions": 0,
       "textPreserved": true
     },
@@ -3977,7 +3964,7 @@
     },
     {
       "profileId": "ferit-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -3992,17 +3979,16 @@
         "margins",
         "paper-size"
       ],
-      "requested": 7,
+      "requested": 10,
       "axesResolved": [
+        "font-size",
         "line-spacing",
         "toc-field",
-        "heading-style"
-      ],
-      "axesRemaining": [
-        "font-size",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -4020,7 +4006,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 3,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -4216,7 +4202,7 @@
     },
     {
       "profileId": "fetpu-seminarski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "line-spacing",
@@ -4231,17 +4217,16 @@
         "heading-style",
         "margins"
       ],
-      "requested": 8,
+      "requested": 12,
       "axesResolved": [
-        "toc-field",
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "line-spacing",
         "justify",
+        "toc-field",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -4259,7 +4244,7 @@
         "justify",
         "margins"
       ],
-      "resolved": 2,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -4311,7 +4296,7 @@
     },
     {
       "profileId": "ffos-diplomski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "line-spacing",
@@ -4325,16 +4310,15 @@
         "margins",
         "paper-size"
       ],
-      "requested": 8,
+      "requested": 9,
       "axesResolved": [
         "font",
         "line-spacing",
         "heading-style",
-        "margins"
-      ],
-      "axesRemaining": [
+        "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -4352,7 +4336,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 4,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
@@ -4450,7 +4434,7 @@
     },
     {
       "profileId": "ffos-informatologija-diplomski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -4466,18 +4450,17 @@
         "margins",
         "paper-size"
       ],
-      "requested": 9,
+      "requested": 10,
       "axesResolved": [
         "font",
         "font-size",
         "line-spacing",
         "justify",
         "heading-style",
-        "margins"
-      ],
-      "axesRemaining": [
+        "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -4497,13 +4480,13 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 6,
+      "resolved": 7,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "ffos-informatologija-seminarski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "line-spacing",
@@ -4517,16 +4500,15 @@
         "field-integrity",
         "heading-style"
       ],
-      "requested": 7,
+      "requested": 10,
       "axesResolved": [
+        "font",
+        "line-spacing",
+        "justify",
         "toc-field",
         "heading-style"
       ],
-      "axesRemaining": [
-        "font",
-        "line-spacing",
-        "justify"
-      ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -4543,18 +4525,218 @@
         "line-spacing",
         "justify"
       ],
-      "resolved": 2,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "ffos-informatologija-zavrsni",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
         "line-spacing",
         "justify",
+        "empty-paragraphs",
+        "croatian-typography",
+        "link-doi",
+        "revision-metadata",
+        "element-caption",
+        "field-integrity",
+        "heading-style",
+        "margins",
+        "paper-size"
+      ],
+      "requested": 10,
+      "axesResolved": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "heading-style",
+        "margins",
+        "paper-size"
+      ],
+      "axesRemaining": [],
+      "axesApplied": [
+        "empty-paragraphs",
+        "croatian-typography",
+        "link-doi",
+        "revision-metadata",
+        "field-integrity"
+      ],
+      "recommendationsApplied": [
+        "element-caption-fixer",
+        "table-figure-rescue-fixer"
+      ],
+      "profileAxesViolated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "margins",
+        "paper-size"
+      ],
+      "resolved": 7,
+      "regressions": 0,
+      "textPreserved": true
+    },
+    {
+      "profileId": "ffos-jezikoslovlje-doktorski",
+      "outcome": "pass",
+      "violated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "empty-paragraphs",
+        "croatian-typography",
+        "link-doi",
+        "revision-metadata",
+        "element-caption",
+        "field-integrity",
+        "heading-style",
+        "margins"
+      ],
+      "requested": 11,
+      "axesResolved": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "heading-style",
+        "margins"
+      ],
+      "axesRemaining": [],
+      "axesApplied": [
+        "empty-paragraphs",
+        "croatian-typography",
+        "link-doi",
+        "revision-metadata",
+        "field-integrity"
+      ],
+      "recommendationsApplied": [
+        "element-caption-fixer",
+        "table-figure-rescue-fixer"
+      ],
+      "profileAxesViolated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "margins"
+      ],
+      "resolved": 6,
+      "regressions": 0,
+      "textPreserved": true
+    },
+    {
+      "profileId": "ffos-knjizevnost-doktorski",
+      "outcome": "pass",
+      "violated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "empty-paragraphs",
+        "croatian-typography",
+        "link-doi",
+        "revision-metadata",
+        "element-caption",
+        "field-integrity",
+        "heading-style",
+        "margins",
+        "paper-size"
+      ],
+      "requested": 12,
+      "axesResolved": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "heading-style",
+        "margins",
+        "paper-size"
+      ],
+      "axesRemaining": [],
+      "axesApplied": [
+        "empty-paragraphs",
+        "croatian-typography",
+        "link-doi",
+        "revision-metadata",
+        "field-integrity"
+      ],
+      "recommendationsApplied": [
+        "element-caption-fixer",
+        "table-figure-rescue-fixer"
+      ],
+      "profileAxesViolated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "margins",
+        "paper-size"
+      ],
+      "resolved": 7,
+      "regressions": 0,
+      "textPreserved": true
+    },
+    {
+      "profileId": "ffos-pedagogija-doktorski",
+      "outcome": "pass",
+      "violated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "empty-paragraphs",
+        "croatian-typography",
+        "link-doi",
+        "revision-metadata",
+        "element-caption",
+        "field-integrity",
+        "heading-style",
+        "margins"
+      ],
+      "requested": 11,
+      "axesResolved": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "heading-style",
+        "margins"
+      ],
+      "axesRemaining": [],
+      "axesApplied": [
+        "empty-paragraphs",
+        "croatian-typography",
+        "link-doi",
+        "revision-metadata",
+        "field-integrity"
+      ],
+      "recommendationsApplied": [
+        "element-caption-fixer",
+        "table-figure-rescue-fixer"
+      ],
+      "profileAxesViolated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "margins"
+      ],
+      "resolved": 6,
+      "regressions": 0,
+      "textPreserved": true
+    },
+    {
+      "profileId": "ffos-povijest-diplomski",
+      "outcome": "pass",
+      "violated": [
+        "font",
+        "line-spacing",
         "empty-paragraphs",
         "croatian-typography",
         "link-doi",
@@ -4568,217 +4750,12 @@
       "requested": 9,
       "axesResolved": [
         "font",
-        "font-size",
         "line-spacing",
-        "justify",
-        "heading-style",
-        "margins"
-      ],
-      "axesRemaining": [
-        "paper-size"
-      ],
-      "axesApplied": [
-        "empty-paragraphs",
-        "croatian-typography",
-        "link-doi",
-        "revision-metadata",
-        "field-integrity"
-      ],
-      "recommendationsApplied": [
-        "element-caption-fixer",
-        "table-figure-rescue-fixer"
-      ],
-      "profileAxesViolated": [
-        "font",
-        "font-size",
-        "line-spacing",
-        "justify",
-        "margins",
-        "paper-size"
-      ],
-      "resolved": 6,
-      "regressions": 0,
-      "textPreserved": true
-    },
-    {
-      "profileId": "ffos-jezikoslovlje-doktorski",
-      "outcome": "partial",
-      "violated": [
-        "font",
-        "font-size",
-        "line-spacing",
-        "justify",
-        "empty-paragraphs",
-        "croatian-typography",
-        "link-doi",
-        "revision-metadata",
-        "element-caption",
-        "field-integrity",
-        "heading-style",
-        "margins"
-      ],
-      "requested": 6,
-      "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
-        "font",
-        "font-size",
-        "line-spacing",
-        "justify",
-        "margins"
-      ],
-      "axesApplied": [
-        "empty-paragraphs",
-        "croatian-typography",
-        "link-doi",
-        "revision-metadata",
-        "field-integrity"
-      ],
-      "recommendationsApplied": [
-        "element-caption-fixer",
-        "table-figure-rescue-fixer"
-      ],
-      "profileAxesViolated": [
-        "font",
-        "font-size",
-        "line-spacing",
-        "justify",
-        "margins"
-      ],
-      "resolved": 1,
-      "regressions": 0,
-      "textPreserved": true
-    },
-    {
-      "profileId": "ffos-knjizevnost-doktorski",
-      "outcome": "partial",
-      "violated": [
-        "font",
-        "font-size",
-        "line-spacing",
-        "justify",
-        "empty-paragraphs",
-        "croatian-typography",
-        "link-doi",
-        "revision-metadata",
-        "element-caption",
-        "field-integrity",
         "heading-style",
         "margins",
         "paper-size"
       ],
-      "requested": 6,
-      "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
-        "font",
-        "font-size",
-        "line-spacing",
-        "justify",
-        "margins",
-        "paper-size"
-      ],
-      "axesApplied": [
-        "empty-paragraphs",
-        "croatian-typography",
-        "link-doi",
-        "revision-metadata",
-        "field-integrity"
-      ],
-      "recommendationsApplied": [
-        "element-caption-fixer",
-        "table-figure-rescue-fixer"
-      ],
-      "profileAxesViolated": [
-        "font",
-        "font-size",
-        "line-spacing",
-        "justify",
-        "margins",
-        "paper-size"
-      ],
-      "resolved": 1,
-      "regressions": 0,
-      "textPreserved": true
-    },
-    {
-      "profileId": "ffos-pedagogija-doktorski",
-      "outcome": "partial",
-      "violated": [
-        "font",
-        "font-size",
-        "line-spacing",
-        "justify",
-        "empty-paragraphs",
-        "croatian-typography",
-        "link-doi",
-        "revision-metadata",
-        "element-caption",
-        "field-integrity",
-        "heading-style",
-        "margins"
-      ],
-      "requested": 6,
-      "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
-        "font",
-        "font-size",
-        "line-spacing",
-        "justify",
-        "margins"
-      ],
-      "axesApplied": [
-        "empty-paragraphs",
-        "croatian-typography",
-        "link-doi",
-        "revision-metadata",
-        "field-integrity"
-      ],
-      "recommendationsApplied": [
-        "element-caption-fixer",
-        "table-figure-rescue-fixer"
-      ],
-      "profileAxesViolated": [
-        "font",
-        "font-size",
-        "line-spacing",
-        "justify",
-        "margins"
-      ],
-      "resolved": 1,
-      "regressions": 0,
-      "textPreserved": true
-    },
-    {
-      "profileId": "ffos-povijest-diplomski",
-      "outcome": "partial",
-      "violated": [
-        "font",
-        "line-spacing",
-        "empty-paragraphs",
-        "croatian-typography",
-        "link-doi",
-        "revision-metadata",
-        "element-caption",
-        "field-integrity",
-        "heading-style",
-        "margins",
-        "paper-size"
-      ],
-      "requested": 8,
-      "axesResolved": [
-        "font",
-        "line-spacing",
-        "heading-style",
-        "margins"
-      ],
-      "axesRemaining": [
-        "paper-size"
-      ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -4796,13 +4773,13 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 4,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "ffos-povijest-zavrsni",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "line-spacing",
@@ -4816,16 +4793,15 @@
         "margins",
         "paper-size"
       ],
-      "requested": 8,
+      "requested": 9,
       "axesResolved": [
         "font",
         "line-spacing",
         "heading-style",
-        "margins"
-      ],
-      "axesRemaining": [
+        "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -4843,7 +4819,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 4,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
@@ -4950,7 +4926,7 @@
     },
     {
       "profileId": "ffos-zavrsni",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "line-spacing",
@@ -4964,16 +4940,15 @@
         "margins",
         "paper-size"
       ],
-      "requested": 8,
+      "requested": 9,
       "axesResolved": [
         "font",
         "line-spacing",
         "heading-style",
-        "margins"
-      ],
-      "axesRemaining": [
+        "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -4991,7 +4966,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 4,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
@@ -5150,7 +5125,7 @@
     },
     {
       "profileId": "ffri-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -5163,15 +5138,14 @@
         "heading-style",
         "margins"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -5188,7 +5162,7 @@
         "line-spacing",
         "margins"
       ],
-      "resolved": 1,
+      "resolved": 4,
       "regressions": 0,
       "textPreserved": true
     },
@@ -5246,7 +5220,7 @@
     },
     {
       "profileId": "ffri-germanistika-seminarski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -5262,18 +5236,17 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 12,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "font-size",
         "line-spacing",
         "justify",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -5293,7 +5266,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 1,
+      "resolved": 7,
       "regressions": 0,
       "textPreserved": true
     },
@@ -6008,7 +5981,7 @@
     },
     {
       "profileId": "ffzg-arheologija-seminarski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "line-spacing",
@@ -6023,16 +5996,15 @@
         "heading-style",
         "margins"
       ],
-      "requested": 7,
+      "requested": 10,
       "axesResolved": [
-        "toc-field",
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "line-spacing",
+        "toc-field",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -6049,13 +6021,13 @@
         "line-spacing",
         "margins"
       ],
-      "resolved": 2,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "ffzg-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -6069,16 +6041,15 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 10,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -6096,7 +6067,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 1,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
@@ -6148,7 +6119,7 @@
     },
     {
       "profileId": "ffzg-etnologija-seminarski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "line-spacing",
@@ -6161,15 +6132,14 @@
         "field-integrity",
         "heading-style"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "line-spacing",
-        "justify"
+        "justify",
+        "heading-style"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -6186,7 +6156,7 @@
         "line-spacing",
         "justify"
       ],
-      "resolved": 1,
+      "resolved": 4,
       "regressions": 0,
       "textPreserved": true
     },
@@ -6523,7 +6493,7 @@
     },
     {
       "profileId": "ffzg-skandinavistika-seminarski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "line-spacing",
@@ -6536,15 +6506,14 @@
         "heading-style",
         "margins"
       ],
-      "requested": 6,
+      "requested": 8,
       "axesResolved": [
         "font",
-        "heading-style"
-      ],
-      "axesRemaining": [
         "line-spacing",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -6561,7 +6530,7 @@
         "line-spacing",
         "margins"
       ],
-      "resolved": 2,
+      "resolved": 4,
       "regressions": 0,
       "textPreserved": true
     },
@@ -6615,7 +6584,7 @@
     },
     {
       "profileId": "ffzg-svedski-zavrsni",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -6629,16 +6598,15 @@
         "heading-style",
         "margins"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
         "font",
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -6656,7 +6624,7 @@
         "line-spacing",
         "margins"
       ],
-      "resolved": 2,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
@@ -6705,7 +6673,7 @@
     },
     {
       "profileId": "fgag-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -6717,14 +6685,13 @@
         "field-integrity",
         "heading-style"
       ],
-      "requested": 6,
+      "requested": 8,
       "axesResolved": [
+        "font-size",
+        "line-spacing",
         "heading-style"
       ],
-      "axesRemaining": [
-        "font-size",
-        "line-spacing"
-      ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -6740,7 +6707,7 @@
         "font-size",
         "line-spacing"
       ],
-      "resolved": 1,
+      "resolved": 3,
       "regressions": 0,
       "textPreserved": true
     },
@@ -6887,7 +6854,7 @@
     },
     {
       "profileId": "fhs-povijest-seminarski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "line-spacing",
@@ -6901,16 +6868,15 @@
         "heading-style",
         "margins"
       ],
-      "requested": 6,
+      "requested": 10,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "line-spacing",
         "justify",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -6928,7 +6894,7 @@
         "justify",
         "margins"
       ],
-      "resolved": 1,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
@@ -7176,7 +7142,7 @@
     },
     {
       "profileId": "fizri-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -7189,15 +7155,14 @@
         "heading-style",
         "margins"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -7214,7 +7179,7 @@
         "line-spacing",
         "margins"
       ],
-      "resolved": 1,
+      "resolved": 4,
       "regressions": 0,
       "textPreserved": true
     },
@@ -7438,7 +7403,7 @@
     },
     {
       "profileId": "fmtu-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -7451,15 +7416,14 @@
         "heading-style",
         "margins"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -7476,7 +7440,7 @@
         "line-spacing",
         "margins"
       ],
-      "resolved": 1,
+      "resolved": 4,
       "regressions": 0,
       "textPreserved": true
     },
@@ -7625,7 +7589,7 @@
     },
     {
       "profileId": "foozos-diplomski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -7640,17 +7604,16 @@
         "heading-style",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 7,
       "axesResolved": [
         "font",
         "font-size",
         "line-spacing",
         "justify",
-        "heading-style"
-      ],
-      "axesRemaining": [
+        "heading-style",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -7669,13 +7632,13 @@
         "justify",
         "paper-size"
       ],
-      "resolved": 5,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "foozos-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -7691,18 +7654,17 @@
         "margins",
         "paper-size"
       ],
-      "requested": 7,
+      "requested": 12,
       "axesResolved": [
-        "toc-field",
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "font-size",
         "line-spacing",
+        "toc-field",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -7721,13 +7683,13 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 2,
+      "resolved": 7,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "foozos-vuoou-specijalisticki",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -7742,17 +7704,16 @@
         "heading-style",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 11,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "font-size",
         "line-spacing",
         "justify",
+        "heading-style",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -7771,7 +7732,7 @@
         "justify",
         "paper-size"
       ],
-      "resolved": 1,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -7823,7 +7784,7 @@
     },
     {
       "profileId": "foozpu-seminarski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "line-spacing",
@@ -7838,17 +7799,16 @@
         "heading-style",
         "margins"
       ],
-      "requested": 7,
+      "requested": 11,
       "axesResolved": [
-        "toc-field",
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "line-spacing",
         "justify",
+        "toc-field",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -7866,7 +7826,7 @@
         "justify",
         "margins"
       ],
-      "resolved": 2,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -8013,7 +7973,7 @@
     },
     {
       "profileId": "fpz-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -8027,16 +7987,15 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 10,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -8054,7 +8013,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 1,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
@@ -9060,7 +9019,7 @@
     },
     {
       "profileId": "fsb-polimeri-seminarski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "line-spacing",
@@ -9074,16 +9033,15 @@
         "heading-style",
         "margins"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
         "font",
-        "heading-style"
-      ],
-      "axesRemaining": [
         "line-spacing",
         "justify",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -9101,13 +9059,13 @@
         "justify",
         "margins"
       ],
-      "resolved": 2,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "fsb-specijalisticki",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -9120,15 +9078,14 @@
         "heading-style",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
+        "heading-style",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -9145,7 +9102,7 @@
         "line-spacing",
         "paper-size"
       ],
-      "resolved": 1,
+      "resolved": 4,
       "regressions": 0,
       "textPreserved": true
     },
@@ -9548,7 +9505,7 @@
     },
     {
       "profileId": "geoteh-diplomski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -9564,17 +9521,16 @@
         "margins",
         "paper-size"
       ],
-      "requested": 7,
+      "requested": 11,
       "axesResolved": [
         "font",
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -9593,13 +9549,13 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 2,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "geoteh-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -9613,16 +9569,15 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 10,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -9640,13 +9595,13 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 1,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "geoteh-zavrsni",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -9662,17 +9617,16 @@
         "margins",
         "paper-size"
       ],
-      "requested": 7,
+      "requested": 11,
       "axesResolved": [
         "font",
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -9691,7 +9645,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 2,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -9792,7 +9746,7 @@
     },
     {
       "profileId": "grad-specijalisticki",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -9807,17 +9761,16 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 11,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -9836,7 +9789,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 1,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -9934,7 +9887,7 @@
     },
     {
       "profileId": "gradri-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -9947,15 +9900,14 @@
         "heading-style",
         "margins"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -9972,7 +9924,7 @@
         "line-spacing",
         "margins"
       ],
-      "resolved": 1,
+      "resolved": 4,
       "regressions": 0,
       "textPreserved": true
     },
@@ -10354,7 +10306,7 @@
     },
     {
       "profileId": "hks-medicinski-specijalisticki",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -10369,17 +10321,16 @@
         "heading-style",
         "margins"
       ],
-      "requested": 6,
+      "requested": 11,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "font-size",
         "line-spacing",
         "justify",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -10398,7 +10349,7 @@
         "justify",
         "margins"
       ],
-      "resolved": 1,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -10441,7 +10392,7 @@
     },
     {
       "profileId": "inf-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -10454,15 +10405,14 @@
         "heading-style",
         "margins"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -10479,7 +10429,7 @@
         "line-spacing",
         "margins"
       ],
-      "resolved": 1,
+      "resolved": 4,
       "regressions": 0,
       "textPreserved": true
     },
@@ -10855,7 +10805,7 @@
     },
     {
       "profileId": "kbfst-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -10869,16 +10819,15 @@
         "field-integrity",
         "heading-style"
       ],
-      "requested": 7,
+      "requested": 10,
       "axesResolved": [
+        "font",
+        "font-size",
+        "line-spacing",
         "toc-field",
         "heading-style"
       ],
-      "axesRemaining": [
-        "font",
-        "font-size",
-        "line-spacing"
-      ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -10895,7 +10844,7 @@
         "font-size",
         "line-spacing"
       ],
-      "resolved": 2,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
@@ -11283,7 +11232,7 @@
     },
     {
       "profileId": "kifst-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -11297,16 +11246,15 @@
         "heading-style",
         "margins"
       ],
-      "requested": 6,
+      "requested": 10,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -11324,7 +11272,7 @@
         "line-spacing",
         "margins"
       ],
-      "resolved": 1,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
@@ -11379,7 +11327,7 @@
     },
     {
       "profileId": "ktfst-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -11394,17 +11342,16 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 11,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -11423,7 +11370,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 1,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -11748,7 +11695,7 @@
     },
     {
       "profileId": "logri-seminarski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -11763,17 +11710,16 @@
         "heading-style",
         "margins"
       ],
-      "requested": 6,
+      "requested": 10,
       "axesResolved": [
         "font",
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
         "justify",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -11792,7 +11738,7 @@
         "justify",
         "margins"
       ],
-      "resolved": 2,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -12113,7 +12059,7 @@
     },
     {
       "profileId": "medri-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -12128,17 +12074,16 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
         "font",
         "font-size",
-        "heading-style"
-      ],
-      "axesRemaining": [
         "line-spacing",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -12157,7 +12102,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 3,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -12249,7 +12194,7 @@
     },
     {
       "profileId": "medri-menadzment-zdravstvo-specijalisticki",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -12263,16 +12208,15 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
         "font-size",
-        "heading-style"
-      ],
-      "axesRemaining": [
         "line-spacing",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -12290,13 +12234,13 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 2,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "medri-promocija-zdravlja-specijalisticki",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -12310,16 +12254,15 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
         "font-size",
-        "heading-style"
-      ],
-      "axesRemaining": [
         "line-spacing",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -12337,13 +12280,13 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 2,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "medri-psihijatrija-specijalisticki",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -12357,16 +12300,15 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
         "font-size",
-        "heading-style"
-      ],
-      "axesRemaining": [
         "line-spacing",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -12384,13 +12326,13 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 2,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "medri-sanitarno-diplomski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -12405,17 +12347,16 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 11,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -12434,7 +12375,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 1,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -12679,7 +12620,7 @@
     },
     {
       "profileId": "mefst-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -12693,16 +12634,15 @@
         "heading-style",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 10,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "font-size",
         "line-spacing",
+        "heading-style",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -12720,13 +12660,13 @@
         "line-spacing",
         "paper-size"
       ],
-      "resolved": 1,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "mefst-tribe-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "empty-paragraphs",
         "croatian-typography",
@@ -12737,13 +12677,12 @@
         "heading-style",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 7,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
+        "heading-style",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -12758,7 +12697,7 @@
       "profileAxesViolated": [
         "paper-size"
       ],
-      "resolved": 1,
+      "resolved": 2,
       "regressions": 0,
       "textPreserved": true
     },
@@ -13149,7 +13088,7 @@
     },
     {
       "profileId": "mvi-diplomski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -13164,17 +13103,16 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
         "font",
-        "heading-style",
-        "margins"
-      ],
-      "axesRemaining": [
         "font-size",
         "justify",
+        "heading-style",
+        "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -13193,13 +13131,13 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 3,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "mvi-prijediplomski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -13214,17 +13152,16 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
         "font",
-        "heading-style",
-        "margins"
-      ],
-      "axesRemaining": [
         "font-size",
         "justify",
+        "heading-style",
+        "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -13243,13 +13180,13 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 3,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "mvi-seminarski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -13264,17 +13201,16 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
         "font",
-        "heading-style",
-        "margins"
-      ],
-      "axesRemaining": [
         "font-size",
         "justify",
+        "heading-style",
+        "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -13293,7 +13229,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 3,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -13349,7 +13285,7 @@
     },
     {
       "profileId": "oss-specijalisticki",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -13363,16 +13299,15 @@
         "heading-style",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 10,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
         "justify",
+        "heading-style",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -13390,7 +13325,7 @@
         "justify",
         "paper-size"
       ],
-      "resolved": 1,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
@@ -13778,7 +13713,7 @@
     },
     {
       "profileId": "pfri-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -13791,15 +13726,14 @@
         "heading-style",
         "margins"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -13816,7 +13750,7 @@
         "line-spacing",
         "margins"
       ],
-      "resolved": 1,
+      "resolved": 4,
       "regressions": 0,
       "textPreserved": true
     },
@@ -14037,7 +13971,7 @@
     },
     {
       "profileId": "pmf-biologija-zavrsni",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -14051,16 +13985,15 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
         "font-size",
-        "heading-style"
-      ],
-      "axesRemaining": [
         "line-spacing",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -14078,13 +14011,13 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 2,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "pmf-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -14098,16 +14031,15 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 10,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -14125,7 +14057,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 1,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
@@ -14315,7 +14247,7 @@
     },
     {
       "profileId": "pmf-geologija-seminarski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -14328,15 +14260,14 @@
         "field-integrity",
         "heading-style"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "font-size",
-        "line-spacing"
+        "line-spacing",
+        "heading-style"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -14353,13 +14284,13 @@
         "font-size",
         "line-spacing"
       ],
-      "resolved": 1,
+      "resolved": 4,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "pmf-geologija-zavrsni",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -14372,15 +14303,14 @@
         "field-integrity",
         "heading-style"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "font-size",
-        "line-spacing"
+        "line-spacing",
+        "heading-style"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -14397,7 +14327,7 @@
         "font-size",
         "line-spacing"
       ],
-      "resolved": 1,
+      "resolved": 4,
       "regressions": 0,
       "textPreserved": true
     },
@@ -15243,7 +15173,7 @@
     },
     {
       "profileId": "pravos-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -15258,17 +15188,16 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 11,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -15287,7 +15216,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 1,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -15431,7 +15360,7 @@
     },
     {
       "profileId": "pravri-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -15444,15 +15373,14 @@
         "heading-style",
         "margins"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -15469,7 +15397,7 @@
         "line-spacing",
         "margins"
       ],
-      "resolved": 1,
+      "resolved": 4,
       "regressions": 0,
       "textPreserved": true
     },
@@ -15878,7 +15806,7 @@
     },
     {
       "profileId": "rgnf-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -15892,16 +15820,15 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 10,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -15919,7 +15846,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 1,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
@@ -15971,7 +15898,7 @@
     },
     {
       "profileId": "riteh-diplomski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -15986,17 +15913,16 @@
         "heading-style",
         "margins"
       ],
-      "requested": 7,
+      "requested": 12,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "font-size",
         "line-spacing",
         "justify",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -16015,13 +15941,13 @@
         "justify",
         "margins"
       ],
-      "resolved": 1,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "riteh-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -16034,15 +15960,14 @@
         "heading-style",
         "margins"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -16059,13 +15984,13 @@
         "line-spacing",
         "margins"
       ],
-      "resolved": 1,
+      "resolved": 4,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "riteh-zavrsni",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -16080,17 +16005,16 @@
         "heading-style",
         "margins"
       ],
-      "requested": 7,
+      "requested": 12,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "font-size",
         "line-spacing",
         "justify",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -16109,7 +16033,7 @@
         "justify",
         "margins"
       ],
-      "resolved": 1,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -16716,7 +16640,7 @@
     },
     {
       "profileId": "sumfak-diplomski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -16733,18 +16657,17 @@
         "heading-style",
         "margins"
       ],
-      "requested": 7,
+      "requested": 10,
       "axesResolved": [
         "font",
         "font-size",
-        "toc-field",
-        "heading-style"
-      ],
-      "axesRemaining": [
         "line-spacing",
         "justify",
+        "toc-field",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -16763,13 +16686,13 @@
         "justify",
         "margins"
       ],
-      "resolved": 4,
+      "resolved": 7,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "sumfak-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font-size",
         "line-spacing",
@@ -16783,16 +16706,15 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 10,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -16810,13 +16732,13 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 1,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "sumfak-zavrsni",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -16833,18 +16755,17 @@
         "heading-style",
         "margins"
       ],
-      "requested": 7,
+      "requested": 10,
       "axesResolved": [
         "font",
         "font-size",
-        "toc-field",
-        "heading-style"
-      ],
-      "axesRemaining": [
         "line-spacing",
         "justify",
+        "toc-field",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -16863,7 +16784,7 @@
         "justify",
         "margins"
       ],
-      "resolved": 4,
+      "resolved": 7,
       "regressions": 0,
       "textPreserved": true
     },
@@ -17257,7 +17178,7 @@
     },
     {
       "profileId": "uaos-kmm-seminarski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "line-spacing",
@@ -17271,16 +17192,15 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 10,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "line-spacing",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -17298,7 +17218,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 1,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
@@ -18332,7 +18252,7 @@
     },
     {
       "profileId": "unin-doktorski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -18348,18 +18268,17 @@
         "margins",
         "paper-size"
       ],
-      "requested": 7,
+      "requested": 12,
       "axesResolved": [
-        "toc-field",
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "font-size",
         "line-spacing",
+        "toc-field",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -18378,7 +18297,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 2,
+      "resolved": 7,
       "regressions": 0,
       "textPreserved": true
     },
@@ -19456,7 +19375,7 @@
     },
     {
       "profileId": "unizd-francuski-seminarski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "line-spacing",
@@ -19470,16 +19389,15 @@
         "heading-style",
         "margins"
       ],
-      "requested": 6,
+      "requested": 10,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "line-spacing",
         "justify",
+        "heading-style",
         "margins"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -19497,7 +19415,7 @@
         "justify",
         "margins"
       ],
-      "resolved": 1,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
@@ -21021,7 +20939,7 @@
     },
     {
       "profileId": "vef-specijalisticki",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -21037,18 +20955,17 @@
         "margins",
         "paper-size"
       ],
-      "requested": 7,
+      "requested": 12,
       "axesResolved": [
-        "toc-field",
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "font-size",
         "line-spacing",
+        "toc-field",
+        "heading-style",
         "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -21067,7 +20984,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 2,
+      "resolved": 7,
       "regressions": 0,
       "textPreserved": true
     },
@@ -21741,7 +21658,7 @@
     },
     {
       "profileId": "vnt-seminarski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -21755,16 +21672,15 @@
         "field-integrity",
         "heading-style"
       ],
-      "requested": 6,
+      "requested": 10,
       "axesResolved": [
-        "heading-style"
-      ],
-      "axesRemaining": [
         "font",
         "font-size",
         "line-spacing",
-        "justify"
+        "justify",
+        "heading-style"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -21782,7 +21698,7 @@
         "line-spacing",
         "justify"
       ],
-      "resolved": 1,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
@@ -22750,7 +22666,7 @@
     },
     {
       "profileId": "vuka-strojarski-diplomski",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -22766,18 +22682,17 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 10,
       "axesResolved": [
         "font",
-        "heading-style",
-        "margins"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
         "justify",
+        "heading-style",
+        "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -22797,13 +22712,13 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 3,
+      "resolved": 7,
       "regressions": 0,
       "textPreserved": true
     },
     {
       "profileId": "vuka-strojarski-zavrsni",
-      "outcome": "partial",
+      "outcome": "pass",
       "violated": [
         "font",
         "font-size",
@@ -22819,18 +22734,17 @@
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 10,
       "axesResolved": [
         "font",
-        "heading-style",
-        "margins"
-      ],
-      "axesRemaining": [
         "font-size",
         "line-spacing",
         "justify",
+        "heading-style",
+        "margins",
         "paper-size"
       ],
+      "axesRemaining": [],
       "axesApplied": [
         "empty-paragraphs",
         "croatian-typography",
@@ -22850,7 +22764,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 3,
+      "resolved": 7,
       "regressions": 0,
       "textPreserved": true
     },

@@ -45,7 +45,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2).",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "logri-seminarski--line-spacing",
@@ -67,7 +69,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2).",
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer"
     },
     {
       "ruleId": "logri-seminarski--margins",
@@ -94,7 +98,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2).",
+      "autoFixable": true,
+      "fixerId": "margins-fixer"
     },
     {
       "ruleId": "logri-seminarski--justify",
@@ -116,7 +122,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2).",
+      "autoFixable": true,
+      "fixerId": "alignment-fixer"
     },
     {
       "ruleId": "logri-seminarski--page-numbers",

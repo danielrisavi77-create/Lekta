@@ -24,7 +24,9 @@
       "reviewedBy": null,
       "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2).",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "fetpu-seminarski--font-size",
@@ -47,7 +49,9 @@
       "reviewedBy": null,
       "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2).",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "fetpu-seminarski--line-spacing",
@@ -70,7 +74,9 @@
       "reviewedBy": null,
       "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2).",
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer"
     },
     {
       "ruleId": "fetpu-seminarski--margins",
@@ -98,7 +104,9 @@
       "reviewedBy": null,
       "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2).",
+      "autoFixable": true,
+      "fixerId": "margins-fixer"
     },
     {
       "ruleId": "fetpu-seminarski--justify",
@@ -121,7 +129,9 @@
       "reviewedBy": null,
       "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2).",
+      "autoFixable": true,
+      "fixerId": "alignment-fixer"
     },
     {
       "ruleId": "fetpu-seminarski--page-numbers",

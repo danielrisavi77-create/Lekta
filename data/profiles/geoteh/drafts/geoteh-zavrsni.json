@@ -20,7 +20,9 @@
       "verifiedBy": "Daniel Risavi",
       "note": "Draft. Upute su fakultetske (potpisala prodekanica za nastavu 2026.), Pravilnik o zavrsetku studija upucuje studenta na njih; authority general, ne binding. Odjeljak OBLIKOVANJE RADA ('preporuceno koristiti izradeni predlozak, ali na kraju pripaziti da je zadovoljeno'): popis uvjeta je bez kvalifikatora. Samo prijediplomski zavrsni rad. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
       "lastVerified": "2026-12-09",
-      "verifiedHash": "1edff69085d117284d67d72c15786e072394dbabd228f5398a7ccd25e8ed8e99"
+      "verifiedHash": "1edff69085d117284d67d72c15786e072394dbabd228f5398a7ccd25e8ed8e99",
+      "autoFixable": true,
+      "fixerId": "paper-size-fixer"
     },
     {
       "ruleId": "geoteh-zavrsni--margins",
@@ -46,7 +48,9 @@
       "verifiedBy": "Daniel Risavi",
       "note": "Draft. Upute su fakultetske (potpisala prodekanica za nastavu 2026.), Pravilnik o zavrsetku studija upucuje studenta na njih; authority general, ne binding. Odjeljak OBLIKOVANJE RADA ('preporuceno koristiti izradeni predlozak, ali na kraju pripaziti da je zadovoljeno'): popis uvjeta je bez kvalifikatora. Samo prijediplomski zavrsni rad. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
       "lastVerified": "2026-12-09",
-      "verifiedHash": "1edff69085d117284d67d72c15786e072394dbabd228f5398a7ccd25e8ed8e99"
+      "verifiedHash": "1edff69085d117284d67d72c15786e072394dbabd228f5398a7ccd25e8ed8e99",
+      "autoFixable": true,
+      "fixerId": "margins-fixer"
     },
     {
       "ruleId": "geoteh-zavrsni--font",
@@ -70,7 +74,9 @@
       "verifiedBy": "Daniel Risavi",
       "note": "Draft. Upute su fakultetske (potpisala prodekanica za nastavu 2026.), Pravilnik o zavrsetku studija upucuje studenta na njih; authority general, ne binding. Odjeljak OBLIKOVANJE RADA ('preporuceno koristiti izradeni predlozak, ali na kraju pripaziti da je zadovoljeno'): popis uvjeta je bez kvalifikatora. Samo prijediplomski zavrsni rad. Dva dopustena fonta (IZBOR, popravak ne smije svesti rad na jedan). odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
       "lastVerified": "2026-12-09",
-      "verifiedHash": "1edff69085d117284d67d72c15786e072394dbabd228f5398a7ccd25e8ed8e99"
+      "verifiedHash": "1edff69085d117284d67d72c15786e072394dbabd228f5398a7ccd25e8ed8e99",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "geoteh-zavrsni--font-size",
@@ -93,7 +99,9 @@
       "verifiedBy": "Daniel Risavi",
       "note": "Draft. Upute su fakultetske (potpisala prodekanica za nastavu 2026.), Pravilnik o zavrsetku studija upucuje studenta na njih; authority general, ne binding. Odjeljak OBLIKOVANJE RADA ('preporuceno koristiti izradeni predlozak, ali na kraju pripaziti da je zadovoljeno'): popis uvjeta je bez kvalifikatora. Samo prijediplomski zavrsni rad. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
       "lastVerified": "2026-12-09",
-      "verifiedHash": "1edff69085d117284d67d72c15786e072394dbabd228f5398a7ccd25e8ed8e99"
+      "verifiedHash": "1edff69085d117284d67d72c15786e072394dbabd228f5398a7ccd25e8ed8e99",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "geoteh-zavrsni--line-spacing",
@@ -114,7 +122,9 @@
       "verifiedBy": "Daniel Risavi",
       "note": "Draft. Upute su fakultetske (potpisala prodekanica za nastavu 2026.), Pravilnik o zavrsetku studija upucuje studenta na njih; authority general, ne binding. Odjeljak OBLIKOVANJE RADA ('preporuceno koristiti izradeni predlozak, ali na kraju pripaziti da je zadovoljeno'): popis uvjeta je bez kvalifikatora. Samo prijediplomski zavrsni rad. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
       "lastVerified": "2026-12-09",
-      "verifiedHash": "1edff69085d117284d67d72c15786e072394dbabd228f5398a7ccd25e8ed8e99"
+      "verifiedHash": "1edff69085d117284d67d72c15786e072394dbabd228f5398a7ccd25e8ed8e99",
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer"
     },
     {
       "ruleId": "geoteh-zavrsni--page-numbers",

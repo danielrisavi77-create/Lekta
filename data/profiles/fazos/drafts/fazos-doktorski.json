@@ -21,7 +21,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash. Izvor kaze preporuka (u pravilu); po odluci vlasnika 6 bodovano s modalitetom obligation."
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash. Izvor kaze preporuka (u pravilu); po odluci vlasnika 6 bodovano s modalitetom obligation.",
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer"
     },
     {
       "ruleId": "fazos-doktorski--font-size",
@@ -45,7 +47,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash. Izvor kaze preporuka (u pravilu); po odluci vlasnika 6 bodovano s modalitetom obligation."
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash. Izvor kaze preporuka (u pravilu); po odluci vlasnika 6 bodovano s modalitetom obligation.",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "fazos-doktorski--paper-size",
@@ -67,7 +71,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash. Izvor kaze preporuka (u pravilu); po odluci vlasnika 6 bodovano s modalitetom obligation."
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash. Izvor kaze preporuka (u pravilu); po odluci vlasnika 6 bodovano s modalitetom obligation.",
+      "autoFixable": true,
+      "fixerId": "paper-size-fixer"
     },
     {
       "ruleId": "fazos-doktorski--citation-style",

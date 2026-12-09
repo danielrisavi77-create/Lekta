@@ -22,7 +22,9 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "confirmedVia": null,
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "paper-size-fixer"
     },
     {
       "ruleId": "medri-doktorski--margins",
@@ -50,7 +52,9 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "confirmedVia": null,
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "margins-fixer"
     },
     {
       "ruleId": "medri-doktorski--line-spacing",
@@ -73,7 +77,9 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "confirmedVia": null,
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer"
     },
     {
       "ruleId": "medri-doktorski--font",
@@ -99,7 +105,9 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "confirmedVia": null,
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1; izvor kaze preporuka, modalitet obligation po odluci vlasnika."
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1; izvor kaze preporuka, modalitet obligation po odluci vlasnika.",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "medri-doktorski--font-size",
@@ -125,7 +133,9 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "confirmedVia": null,
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "medri-doktorski--page-numbers",

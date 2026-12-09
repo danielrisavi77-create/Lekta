@@ -94,7 +94,9 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "confirmedVia": null,
-      "verifiedHash": "4807bc1444338745744004dc0411fd34e9010c0e1333e7d4ba24fe5f7ac343a3"
+      "verifiedHash": "4807bc1444338745744004dc0411fd34e9010c0e1333e7d4ba24fe5f7ac343a3",
+      "autoFixable": true,
+      "fixerId": "paper-size-fixer"
     },
     {
       "ruleId": "foozos-diplomski--page-numbers",

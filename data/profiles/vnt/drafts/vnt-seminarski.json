@@ -19,13 +19,15 @@
       "quote": "Preporučuje se veličina slova 12, font Times New Roman, prored 1,5 te poravnanje uz oba ruba stranice.",
       "status": "verified",
       "scored": true,
-      "autoFixable": false,
+      "autoFixable": true,
       "lastVerified": "2026-12-09",
       "reviewedBy": null,
       "verifiedHash": "72622b33e82f94a5ff5cde7de741c56abfb1d0eeed6d4acaafb7e43c48880f9b",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6)."
+      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6).",
+      "fixerId": "font-fixer",
+      "recommendedFixerId": null
     },
     {
       "ruleId": "vnt-seminarski--font",
@@ -45,13 +47,15 @@
       "quote": "Preporučuje se veličina slova 12, font Times New Roman, prored 1,5 te poravnanje uz oba ruba stranice.",
       "status": "verified",
       "scored": true,
-      "autoFixable": false,
+      "autoFixable": true,
       "lastVerified": "2026-12-09",
       "reviewedBy": null,
       "verifiedHash": "72622b33e82f94a5ff5cde7de741c56abfb1d0eeed6d4acaafb7e43c48880f9b",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6)."
+      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6).",
+      "fixerId": "font-fixer",
+      "recommendedFixerId": null
     },
     {
       "ruleId": "vnt-seminarski--line-spacing",
@@ -69,13 +73,15 @@
       "quote": "Preporučuje se veličina slova 12, font Times New Roman, prored 1,5 te poravnanje uz oba ruba stranice.",
       "status": "verified",
       "scored": true,
-      "autoFixable": false,
+      "autoFixable": true,
       "lastVerified": "2026-12-09",
       "reviewedBy": null,
       "verifiedHash": "72622b33e82f94a5ff5cde7de741c56abfb1d0eeed6d4acaafb7e43c48880f9b",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6)."
+      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6).",
+      "fixerId": "line-spacing-fixer",
+      "recommendedFixerId": null
     },
     {
       "ruleId": "vnt-seminarski--justify",
@@ -93,13 +99,15 @@
       "quote": "Preporučuje se veličina slova 12, font Times New Roman, prored 1,5 te poravnanje uz oba ruba stranice.",
       "status": "verified",
       "scored": true,
-      "autoFixable": false,
+      "autoFixable": true,
       "lastVerified": "2026-12-09",
       "reviewedBy": null,
       "verifiedHash": "72622b33e82f94a5ff5cde7de741c56abfb1d0eeed6d4acaafb7e43c48880f9b",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6)."
+      "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6).",
+      "fixerId": "alignment-fixer",
+      "recommendedFixerId": null
     },
     {
       "ruleId": "vnt-seminarski--page-count",

@@ -26,9 +26,9 @@ pravilo nije vezano uz potvrdjen izvor - ne nagadja se.
 ## Opseg
 
 - profila: **500**
-- s popravkom po UPUTI FAKULTETA: **430**
-- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **70**
-- ukupno stavki recepta: **3002**
+- s popravkom po UPUTI FAKULTETA: **458**
+- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **42**
+- ukupno stavki recepta: **3330**
 
 Sto se NE popravlja automatski: sadrzaj, argument, citati i literatura (osim provjere
 postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
@@ -57,6 +57,12 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Format papira A4 | `paper-size-fixer` | 21 x 29,7 cm | [Pravilnik o studiranju na prijediplomskom i diplomskom studiju Odsjeka snimanja (ADU), s Prilogom 1: Pravilnik o opremi pisanih dijelova diplomskih radova na Odsjeku snimanja](https://drive.google.com/file/d/1IlJw65CLk58izyZENQaV28y5AfLyY2Tt/view) | Prilog 1, cl. 2 |
+| Velicina slova glavnog teksta | `font-fixer` | 12 pt | [Pravilnik o studiranju na prijediplomskom i diplomskom studiju Odsjeka snimanja (ADU), s Prilogom 1: Pravilnik o opremi pisanih dijelova diplomskih radova na Odsjeku snimanja](https://drive.google.com/file/d/1IlJw65CLk58izyZENQaV28y5AfLyY2Tt/view) | Prilog 1, cl. 2 |
+| Prored glavnog teksta | `line-spacing-fixer` | prored 1,5 | [Pravilnik o studiranju na prijediplomskom i diplomskom studiju Odsjeka snimanja (ADU), s Prilogom 1: Pravilnik o opremi pisanih dijelova diplomskih radova na Odsjeku snimanja](https://drive.google.com/file/d/1IlJw65CLk58izyZENQaV28y5AfLyY2Tt/view) | Prilog 1, cl. 2 |
+| Margine | `margins-fixer` | 2 / 2 / 2 / 3 cm (gore/desno/dolje/lijevo) | [Pravilnik o studiranju na prijediplomskom i diplomskom studiju Odsjeka snimanja (ADU), s Prilogom 1: Pravilnik o opremi pisanih dijelova diplomskih radova na Odsjeku snimanja](https://drive.google.com/file/d/1IlJw65CLk58izyZENQaV28y5AfLyY2Tt/view) | Prilog 1, cl. 2 |
+| Font glavnog teksta (preporuka) | `font-fixer` | Times New Roman | [Pravilnik o studiranju na prijediplomskom i diplomskom studiju Odsjeka snimanja (ADU), s Prilogom 1: Pravilnik o opremi pisanih dijelova diplomskih radova na Odsjeku snimanja](https://drive.google.com/file/d/1IlJw65CLk58izyZENQaV28y5AfLyY2Tt/view) | Prilog 1, cl. 2 |
+| Obostrano poravnanje (preporuka) | `alignment-fixer` | obostrano | [Pravilnik o studiranju na prijediplomskom i diplomskom studiju Odsjeka snimanja (ADU), s Prilogom 1: Pravilnik o opremi pisanih dijelova diplomskih radova na Odsjeku snimanja](https://drive.google.com/file/d/1IlJw65CLk58izyZENQaV28y5AfLyY2Tt/view) | Prilog 1, cl. 2 |
 | Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
@@ -74,6 +80,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu diplomskog rada (Agronomski fakultet, 2019)](https://www.agr.unizg.hr/upload/nastava/ms_dipl_rad_upute_20190410.pdf) | odjeljak 6. Tehnicko oblikovanje rada |
 | Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu diplomskog rada (Agronomski fakultet, 2019)](https://www.agr.unizg.hr/upload/nastava/ms_dipl_rad_upute_20190410.pdf) | odjeljak 6. Tehnicko oblikovanje rada |
 | Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za izradu diplomskog rada (Agronomski fakultet, 2019)](https://www.agr.unizg.hr/upload/nastava/ms_dipl_rad_upute_20190410.pdf) | odjeljak 1. Diplomski rad |
+| Obostrano poravnanje (justify) | `alignment-fixer` | obostrano | [Predlozak diplomskog rada, azurirano 2026. (Agronomski fakultet Sveucilista u Zagrebu)](https://www.agr.unizg.hr/upload/nastava/ms_dipl_rad_predlozak_azurirano_2026.docx) | poglavlje Uvod predloska (docx bez stranica) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -102,6 +109,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu zavrsnog rada (Agronomski fakultet, prijediplomski, 2017)](https://www.agr.unizg.hr/upload/nastava/bs_zavrsni_rad_uputa_20170612.pdf) | 5. Tehnicko oblikovanje rada (Preporuke) |
 | Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu zavrsnog rada (Agronomski fakultet, prijediplomski, 2017)](https://www.agr.unizg.hr/upload/nastava/bs_zavrsni_rad_uputa_20170612.pdf) | 5. Tehnicko oblikovanje rada (Preporuke) |
 | Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za izradu zavrsnog rada (Agronomski fakultet, prijediplomski, 2017)](https://www.agr.unizg.hr/upload/nastava/bs_zavrsni_rad_uputa_20170612.pdf) | 1. Uvodne odrednice |
+| Obostrano poravnanje (justify) | `alignment-fixer` | obostrano | [Predlozak zavrsnog rada, azurirano 2026. (Agronomski fakultet Sveucilista u Zagrebu)](https://www.agr.unizg.hr/upload/nastava/bs_zavrsni_rad_predlozak_azurirano_2026.docx) | poglavlje Uvod predloska (docx bez stranica) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -229,6 +237,12 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za izradu seminarskog rada (ALU, Odsjek za konzerviranje i restauriranje umjetnina, 2012., izmjene 2025.)](https://www.alu.hr/alu/cms/upload/okiru/strucni_tekstovi/OKIRU_upute_seminarski_NPoloski_BHKavazovic_izmjena_2025.pdf) | PDF str. 5 |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu seminarskog rada (ALU, Odsjek za konzerviranje i restauriranje umjetnina, 2012., izmjene 2025.)](https://www.alu.hr/alu/cms/upload/okiru/strucni_tekstovi/OKIRU_upute_seminarski_NPoloski_BHKavazovic_izmjena_2025.pdf) | PDF str. 5 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za izradu seminarskog rada (ALU, Odsjek za konzerviranje i restauriranje umjetnina, 2012., izmjene 2025.)](https://www.alu.hr/alu/cms/upload/okiru/strucni_tekstovi/OKIRU_upute_seminarski_NPoloski_BHKavazovic_izmjena_2025.pdf) | PDF str. 5 |
+| Vrsta slova | `font-fixer` | Times New Roman | [Upute za izradu seminarskog rada (ALU, Odsjek za konzerviranje i restauriranje umjetnina, 2012., izmjene 2025.)](https://www.alu.hr/alu/cms/upload/okiru/strucni_tekstovi/OKIRU_upute_seminarski_NPoloski_BHKavazovic_izmjena_2025.pdf) | PDF str. 5 |
+| Veličina slova | `font-fixer` | 12 pt | [Upute za izradu seminarskog rada (ALU, Odsjek za konzerviranje i restauriranje umjetnina, 2012., izmjene 2025.)](https://www.alu.hr/alu/cms/upload/okiru/strucni_tekstovi/OKIRU_upute_seminarski_NPoloski_BHKavazovic_izmjena_2025.pdf) | PDF str. 5 |
+| Obostrano poravnanje (u pravilu) | `alignment-fixer` | obostrano | [Upute za izradu seminarskog rada (ALU, Odsjek za konzerviranje i restauriranje umjetnina, 2012., izmjene 2025.)](https://www.alu.hr/alu/cms/upload/okiru/strucni_tekstovi/OKIRU_upute_seminarski_NPoloski_BHKavazovic_izmjena_2025.pdf) | PDF str. 7 |
 | Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -475,6 +489,9 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
+| Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
+| Margine | `margins-fixer` | 3 / 3 / 3 / 3 cm (gore/desno/dolje/lijevo) | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -516,6 +533,18 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Velicina slova | `font-fixer` | 12 pt | [Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)](https://unisbhr.sharepoint.com/:b:/s/WebRepozitorij/EUi-Gv2SQ39ErLqIGqAKn-sBKzD3H-jXP_XPsrcpZms7YQ) | Clanak 3. (Oblik i sadrzaj rada) |
 | Prored (jednostruki) | `line-spacing-fixer` | prored 1 | [Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)](https://unisbhr.sharepoint.com/:b:/s/WebRepozitorij/EUi-Gv2SQ39ErLqIGqAKn-sBKzD3H-jXP_XPsrcpZms7YQ) | Clanak 3. (Oblik i sadrzaj rada) |
 | Margine (uvezni rub lijevo 2,5 cm) | `margins-fixer` | 2 / 2 / 2 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)](https://unisbhr.sharepoint.com/:b:/s/WebRepozitorij/EUi-Gv2SQ39ErLqIGqAKn-sBKzD3H-jXP_XPsrcpZms7YQ) | Clanak 3. (Oblik i sadrzaj rada) |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+### cps
+
+#### CPS · Ekoinženjerstvo · završni rad
+
+`cps-ekoinzenjerstvo-specijalisticki` · status: partial · vrste rada: specialist
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Završni rad na specijalističkom studiju (Sveučilišni interdisciplinarni poslijediplomski specijalistički studij Ekoinženjerstvo, Centar za poslijediplomske studije Sveučilišta u Zagrebu)](https://www.fkit.unizg.hr/_download/repository/Upute_za_izradu_i_prijavu_zavrsnog_rada_na_specijalistickom.pdf) | str. 2 |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -616,6 +645,11 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za pisanje studentskih radova (EFOS, 2023)](https://www.efos.unios.hr/wp-content/uploads/2024/01/Upute_za_pisanje_studentskih_radova_travanj-2023_lekt.docx) | Opće upute za oblikovanje rada |
+| Margine (25 mm sa svih strana) | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za pisanje studentskih radova (EFOS, 2023)](https://www.efos.unios.hr/wp-content/uploads/2024/01/Upute_za_pisanje_studentskih_radova_travanj-2023_lekt.docx) | Opće upute za oblikovanje rada |
+| Vrsta slova | `font-fixer` | Times New Roman | [Upute za pisanje studentskih radova (EFOS, 2023)](https://www.efos.unios.hr/wp-content/uploads/2024/01/Upute_za_pisanje_studentskih_radova_travanj-2023_lekt.docx) | Opće upute za oblikovanje rada |
+| Velicina slova | `font-fixer` | 12 pt | [Upute za pisanje studentskih radova (EFOS, 2023)](https://www.efos.unios.hr/wp-content/uploads/2024/01/Upute_za_pisanje_studentskih_radova_travanj-2023_lekt.docx) | Opće upute za oblikovanje rada |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje studentskih radova (EFOS, 2023)](https://www.efos.unios.hr/wp-content/uploads/2024/01/Upute_za_pisanje_studentskih_radova_travanj-2023_lekt.docx) | Opće upute za oblikovanje rada |
 | Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -671,6 +705,9 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
+| Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
+| Margine | `margins-fixer` | 3 / 3 / 3 / 3 cm (gore/desno/dolje/lijevo) | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -717,6 +754,35 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Prored | `line-spacing-fixer` | prored 1,5 | [Uputa za izradu studentskih radova (EFST, 2013)](http://www.efst.unist.hr/portals/0/upute_za_izradu_studentskih_radova.pdf) | Odjeljak 4, "Oblikovanje teksta" |
 | Poravnanje | `alignment-fixer` | obostrano | [Uputa za izradu studentskih radova (EFST, 2013)](http://www.efst.unist.hr/portals/0/upute_za_izradu_studentskih_radova.pdf) | Odjeljak 4, "Oblikovanje teksta" |
 | Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Uputa za izradu studentskih radova (EFST, 2013)](http://www.efst.unist.hr/portals/0/upute_za_izradu_studentskih_radova.pdf) | Odjeljak 4, "Oblikovanje teksta" |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### EFST, seminarski rad
+
+`efst-seminarski` · status: partial · vrste rada: seminar
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Vrsta slova | `font-fixer` | Times New Roman | [Uputa za izradu studentskih radova (EFST, 2013)](http://www.efst.unist.hr/portals/0/upute_za_izradu_studentskih_radova.pdf) | PDF str. 7 |
+| Velicina slova | `font-fixer` | 12 pt | [Uputa za izradu studentskih radova (EFST, 2013)](http://www.efst.unist.hr/portals/0/upute_za_izradu_studentskih_radova.pdf) | PDF str. 7 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Uputa za izradu studentskih radova (EFST, 2013)](http://www.efst.unist.hr/portals/0/upute_za_izradu_studentskih_radova.pdf) | PDF str. 7 |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Uputa za izradu studentskih radova (EFST, 2013)](http://www.efst.unist.hr/portals/0/upute_za_izradu_studentskih_radova.pdf) | PDF str. 7 |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Uputa za izradu studentskih radova (EFST, 2013)](http://www.efst.unist.hr/portals/0/upute_za_izradu_studentskih_radova.pdf) | PDF str. 7 |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### EFST · sveučilišni specijalistički rad
+
+`efst-specijalisticki` · status: partial · vrste rada: specialist
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za izradu specijalističkog rada (Ekonomski fakultet u Splitu, Centar za poslijediplomske studije, travanj 2024.)](https://www.efst.unist.hr/Portals/0/Docs/pds/PDS_Upute-specijalisticki%20rad.pdf?ver=VYgqXxFrE-IgDyKG5PAZlw%3D%3D) | str. 15 |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu specijalističkog rada (Ekonomski fakultet u Splitu, Centar za poslijediplomske studije, travanj 2024.)](https://www.efst.unist.hr/Portals/0/Docs/pds/PDS_Upute-specijalisticki%20rad.pdf?ver=VYgqXxFrE-IgDyKG5PAZlw%3D%3D) | str. 15 |
+| Vrsta slova | `font-fixer` | Calibri | [Upute za izradu specijalističkog rada (Ekonomski fakultet u Splitu, Centar za poslijediplomske studije, travanj 2024.)](https://www.efst.unist.hr/Portals/0/Docs/pds/PDS_Upute-specijalisticki%20rad.pdf?ver=VYgqXxFrE-IgDyKG5PAZlw%3D%3D) | str. 15 |
+| Veličina slova | `font-fixer` | 11 pt | [Upute za izradu specijalističkog rada (Ekonomski fakultet u Splitu, Centar za poslijediplomske studije, travanj 2024.)](https://www.efst.unist.hr/Portals/0/Docs/pds/PDS_Upute-specijalisticki%20rad.pdf?ver=VYgqXxFrE-IgDyKG5PAZlw%3D%3D) | str. 15 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za izradu specijalističkog rada (Ekonomski fakultet u Splitu, Centar za poslijediplomske studije, travanj 2024.)](https://www.efst.unist.hr/Portals/0/Docs/pds/PDS_Upute-specijalisticki%20rad.pdf?ver=VYgqXxFrE-IgDyKG5PAZlw%3D%3D) | str. 15 |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za izradu specijalističkog rada (Ekonomski fakultet u Splitu, Centar za poslijediplomske studije, travanj 2024.)](https://www.efst.unist.hr/Portals/0/Docs/pds/PDS_Upute-specijalisticki%20rad.pdf?ver=VYgqXxFrE-IgDyKG5PAZlw%3D%3D) | str. 15 |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -773,6 +839,10 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 |---|---|---|---|---|
 | Prored (preporuka) | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje seminarskoga i diplomskoga rada (Ekonomski fakultet u Zagrebu, 2003)](https://www.efzg.unizg.hr/UserDocsImages/dokumenti/efzg_diplomski_seminarski_upute.pdf?vel=216027) | Metodologija izrade rada, Izgled rada |
 | Velicina fusnote (preporuka) | `footnote-typography-fixer` | 10 pt | [Upute za pisanje seminarskoga i diplomskoga rada (Ekonomski fakultet u Zagrebu, 2003)](https://www.efzg.unizg.hr/UserDocsImages/dokumenti/efzg_diplomski_seminarski_upute.pdf?vel=216027) | Metodologija izrade rada, Izgled rada |
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Pravilnik o zavrsnim i seminarskim radovima na preddiplomskim sveucilisnim studijima Poslovna ekonomija i Ekonomija (Ekonomski fakultet u Zagrebu, 26.04.2011.)](https://www.efzg.unizg.hr/UserDocsImages//pravni_okvir/Pravilnik%20o%20zavrsnim%20i%20seminarskim%20radovima.pdf?vel=327014) | PDF str. 8 |
+| Velicina slova | `font-fixer` | 12 pt | [Pravilnik o zavrsnim i seminarskim radovima na preddiplomskim sveucilisnim studijima Poslovna ekonomija i Ekonomija (Ekonomski fakultet u Zagrebu, 26.04.2011.)](https://www.efzg.unizg.hr/UserDocsImages//pravni_okvir/Pravilnik%20o%20zavrsnim%20i%20seminarskim%20radovima.pdf?vel=327014) | PDF str. 8 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Pravilnik o zavrsnim i seminarskim radovima na preddiplomskim sveucilisnim studijima Poslovna ekonomija i Ekonomija (Ekonomski fakultet u Zagrebu, 26.04.2011.)](https://www.efzg.unizg.hr/UserDocsImages//pravni_okvir/Pravilnik%20o%20zavrsnim%20i%20seminarskim%20radovima.pdf?vel=327014) | PDF str. 8 |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Pravilnik o zavrsnim i seminarskim radovima na preddiplomskim sveucilisnim studijima Poslovna ekonomija i Ekonomija (Ekonomski fakultet u Zagrebu, 26.04.2011.)](https://www.efzg.unizg.hr/UserDocsImages//pravni_okvir/Pravilnik%20o%20zavrsnim%20i%20seminarskim%20radovima.pdf?vel=327014) | PDF str. 8 |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -896,6 +966,18 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Vrsta slova | `font-fixer` | Times New Roman | [Upute za izradu diplomskog rada (FAZOS, 2024)](https://www.fazos.unios.hr/storage/Dokumenti/upute/Upute%20za%20izradu%20diplomskog%20rada_4.8.2024.pdf) | pogl. 3 Izgled rada i obrada teksta |
 | Prored | `line-spacing-fixer` | prored 1,5 | [Upute za izradu diplomskog rada (FAZOS, 2024)](https://www.fazos.unios.hr/storage/Dokumenti/upute/Upute%20za%20izradu%20diplomskog%20rada_4.8.2024.pdf) | pogl. 3 Izgled rada i obrada teksta |
 | Velicina slova | `font-fixer` | 12 pt | [Upute za izradu diplomskog rada (FAZOS, 2024)](https://www.fazos.unios.hr/storage/Dokumenti/upute/Upute%20za%20izradu%20diplomskog%20rada_4.8.2024.pdf) | pogl. 3 Izgled rada i obrada teksta |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### FAZOS Osijek, doktorski rad (monografija)
+
+`fazos-doktorski` · status: partial · vrste rada: doctoral
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Prored | `line-spacing-fixer` | prored 1,5 | [Obrazac 13: Tehnicki opis i struktura doktorskog rada kao monografije (FAZOS, 2024)](https://www.fazos.unios.hr/storage/Dokumenti/opci%20akti/doktorski/obrasci2024/13.%20Doktorski%20rad%20kao%20monografija.docx) | Obrazac 13, odjeljak 1. UVOD (opseg i oblikovanje doktorskog rada) |
+| Velicina slova | `font-fixer` | 12 pt | [Obrazac 13: Tehnicki opis i struktura doktorskog rada kao monografije (FAZOS, 2024)](https://www.fazos.unios.hr/storage/Dokumenti/opci%20akti/doktorski/obrasci2024/13.%20Doktorski%20rad%20kao%20monografija.docx) | Obrazac 13, odjeljak 1. UVOD (opseg i oblikovanje doktorskog rada) |
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Obrazac 13: Tehnicki opis i struktura doktorskog rada kao monografije (FAZOS, 2024)](https://www.fazos.unios.hr/storage/Dokumenti/opci%20akti/doktorski/obrasci2024/13.%20Doktorski%20rad%20kao%20monografija.docx) | Obrazac 13, odjeljak 1. UVOD (opseg i oblikovanje doktorskog rada) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -1056,6 +1138,9 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za izradu doktorskog rada (FERIT Osijek)](https://www.ferit.unios.hr/2021/./dokumenti/158/Upute%20za%20izradu%20doktorskog%20rada.pdf) | PDF str. 2 |
+| Margine | `margins-fixer` | 2,5 / 2 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu doktorskog rada (FERIT Osijek)](https://www.ferit.unios.hr/2021/./dokumenti/158/Upute%20za%20izradu%20doktorskog%20rada.pdf) | PDF str. 3 |
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu doktorskog rada (FERIT Osijek)](https://www.ferit.unios.hr/2021/./dokumenti/158/Upute%20za%20izradu%20doktorskog%20rada.pdf) | PDF str. 3 |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -1128,6 +1213,11 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Vrsta slova | `font-fixer` | Arial | [Naputak o izradi seminarskog rada (Fakultet ekonomije i turizma Dr. Mijo Mirkovic, Pula)](https://fet.unipu.hr/_download/repository/studosi-dokumenti/Naputak_o_seminarskom_radu.pdf) | PDF str. 1 |
+| Velicina slova | `font-fixer` | 12 pt | [Naputak o izradi seminarskog rada (Fakultet ekonomije i turizma Dr. Mijo Mirkovic, Pula)](https://fet.unipu.hr/_download/repository/studosi-dokumenti/Naputak_o_seminarskom_radu.pdf) | PDF str. 1 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Naputak o izradi seminarskog rada (Fakultet ekonomije i turizma Dr. Mijo Mirkovic, Pula)](https://fet.unipu.hr/_download/repository/studosi-dokumenti/Naputak_o_seminarskom_radu.pdf) | PDF str. 1 |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Naputak o izradi seminarskog rada (Fakultet ekonomije i turizma Dr. Mijo Mirkovic, Pula)](https://fet.unipu.hr/_download/repository/studosi-dokumenti/Naputak_o_seminarskom_radu.pdf) | PDF str. 1 |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Naputak o izradi seminarskog rada (Fakultet ekonomije i turizma Dr. Mijo Mirkovic, Pula)](https://fet.unipu.hr/_download/repository/studosi-dokumenti/Naputak_o_seminarskom_radu.pdf) | PDF str. 1 |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
@@ -1155,6 +1245,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 12, Prilog 3, II. Izgled diplomskog rada |
 | Margine | `margins-fixer` | 2,5 / 2 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 12, Prilog 3, II. Izgled diplomskog rada |
 | Vrsta slova | `font-fixer` | Times New Roman ili Calibri ili Arial | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 12, Prilog 3, II. Izgled diplomskog rada |
 | Velicina slova | `font-fixer` | 12 pt | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 12, Prilog 3, II. Izgled diplomskog rada |
@@ -1195,6 +1286,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
 | Poravnanje (preporuka) | `alignment-fixer` | obostrano | [Upute za pisanje seminarskih radova (Odsjek za informacijske znanosti, FFOS)](https://www.ffos.unios.hr/odsjek-za-informacijske-znanosti/studenti/upute-za-pisanje-seminarskih-radova/) | Odjeljak "Oblikovanje teksta" |
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 12, Prilog 3, II. Izgled diplomskog rada |
 | Margine | `margins-fixer` | 2,5 / 2 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 12, Prilog 3, II. Izgled diplomskog rada |
 | Vrsta slova | `font-fixer` | Times New Roman ili Calibri ili Arial | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 12, Prilog 3, II. Izgled diplomskog rada |
 | Velicina slova | `font-fixer` | 12 pt | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 12, Prilog 3, II. Izgled diplomskog rada |
@@ -1208,6 +1300,10 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Vrsta slova (preporuka) | `font-fixer` | Times New Roman | [Upute za pisanje seminarskih radova (Odsjek za informacijske znanosti, FFOS)](https://www.ffos.unios.hr/odsjek-za-informacijske-znanosti/studenti/upute-za-pisanje-seminarskih-radova/) | I. dio, 4. Tekst seminarskog rada, uređivanje teksta |
+| Velicina slova (preporuka) | `font-fixer` | 12 pt | [Upute za pisanje seminarskih radova (Odsjek za informacijske znanosti, FFOS)](https://www.ffos.unios.hr/odsjek-za-informacijske-znanosti/studenti/upute-za-pisanje-seminarskih-radova/) | I. dio, 4. Tekst seminarskog rada, uređivanje teksta |
+| Prored (preporuka) | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje seminarskih radova (Odsjek za informacijske znanosti, FFOS)](https://www.ffos.unios.hr/odsjek-za-informacijske-znanosti/studenti/upute-za-pisanje-seminarskih-radova/) | I. dio, 4. Tekst seminarskog rada, uređivanje teksta |
+| Obostrano poravnanje (preporuka) | `alignment-fixer` | obostrano | [Upute za pisanje seminarskih radova (Odsjek za informacijske znanosti, FFOS)](https://www.ffos.unios.hr/odsjek-za-informacijske-znanosti/studenti/upute-za-pisanje-seminarskih-radova/) | I. dio, 4. Tekst seminarskog rada, uređivanje teksta |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -1219,10 +1315,54 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
 | Poravnanje (preporuka) | `alignment-fixer` | obostrano | [Upute za pisanje seminarskih radova (Odsjek za informacijske znanosti, FFOS)](https://www.ffos.unios.hr/odsjek-za-informacijske-znanosti/studenti/upute-za-pisanje-seminarskih-radova/) | Odjeljak "Oblikovanje teksta" |
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 10, Prilog 1, II. Izgled završnog rada |
 | Margine | `margins-fixer` | 2,5 / 2 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 10, Prilog 1, II. Izgled završnog rada |
 | Vrsta slova | `font-fixer` | Times New Roman ili Calibri ili Arial | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 10, Prilog 1, II. Izgled završnog rada |
 | Velicina slova | `font-fixer` | 12 pt | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 10, Prilog 1, II. Izgled završnog rada |
 | Prored | `line-spacing-fixer` | prored 1,5 | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 10, Prilog 1, II. Izgled završnog rada |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### Filozofski fakultet Osijek (doktorski studij Jezikoslovlje), doktorski rad
+
+`ffos-jezikoslovlje-doktorski` · status: partial · vrste rada: doctoral
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Jezikoslovlje (FFOS, lipanj 2021.)](https://www.ffos.unios.hr/wp-content/uploads/2022/02/NOVO_5.2._Upute-za-izradu-i-oblikovanje-doktorskoga-rada-tekst-1.pdf) | PDF str. 2 |
+| Font | `font-fixer` | Times New Roman | [Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Jezikoslovlje (FFOS, lipanj 2021.)](https://www.ffos.unios.hr/wp-content/uploads/2022/02/NOVO_5.2._Upute-za-izradu-i-oblikovanje-doktorskoga-rada-tekst-1.pdf) | PDF str. 2 |
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Jezikoslovlje (FFOS, lipanj 2021.)](https://www.ffos.unios.hr/wp-content/uploads/2022/02/NOVO_5.2._Upute-za-izradu-i-oblikovanje-doktorskoga-rada-tekst-1.pdf) | PDF str. 2 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Jezikoslovlje (FFOS, lipanj 2021.)](https://www.ffos.unios.hr/wp-content/uploads/2022/02/NOVO_5.2._Upute-za-izradu-i-oblikovanje-doktorskoga-rada-tekst-1.pdf) | PDF str. 2 |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Jezikoslovlje (FFOS, lipanj 2021.)](https://www.ffos.unios.hr/wp-content/uploads/2022/02/NOVO_5.2._Upute-za-izradu-i-oblikovanje-doktorskoga-rada-tekst-1.pdf) | PDF str. 2 |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### Filozofski fakultet Osijek (doktorski studij Knjizevnost i kulturni identitet), doktorski rad
+
+`ffos-knjizevnost-doktorski` · status: partial · vrste rada: doctoral
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Knjizevnost i kulturni identitet (FFOS, travanj 2022.)](https://www.ffos.unios.hr/wp-content/uploads/2022/05/Upute-za-izradu-i-oblikovanje-doktorske-disertacije.pdf) | PDF str. 2 |
+| Font | `font-fixer` | Times New Roman | [Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Knjizevnost i kulturni identitet (FFOS, travanj 2022.)](https://www.ffos.unios.hr/wp-content/uploads/2022/05/Upute-za-izradu-i-oblikovanje-doktorske-disertacije.pdf) | PDF str. 2 |
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Knjizevnost i kulturni identitet (FFOS, travanj 2022.)](https://www.ffos.unios.hr/wp-content/uploads/2022/05/Upute-za-izradu-i-oblikovanje-doktorske-disertacije.pdf) | PDF str. 2 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Knjizevnost i kulturni identitet (FFOS, travanj 2022.)](https://www.ffos.unios.hr/wp-content/uploads/2022/05/Upute-za-izradu-i-oblikovanje-doktorske-disertacije.pdf) | PDF str. 2 |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Knjizevnost i kulturni identitet (FFOS, travanj 2022.)](https://www.ffos.unios.hr/wp-content/uploads/2022/05/Upute-za-izradu-i-oblikovanje-doktorske-disertacije.pdf) | PDF str. 3 |
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Knjizevnost i kulturni identitet (FFOS, travanj 2022.)](https://www.ffos.unios.hr/wp-content/uploads/2022/05/Upute-za-izradu-i-oblikovanje-doktorske-disertacije.pdf) | PDF str. 2 |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### Filozofski fakultet Osijek (doktorski studij Pedagogija i kultura suvremene skole), doktorski rad
+
+`ffos-pedagogija-doktorski` · status: partial · vrste rada: doctoral
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Pedagogija i kultura suvremene skole (FFOS, veljaca 2022.)](https://www.ffos.unios.hr/wp-content/uploads/2022/07/Upute-za-oblikovanje-doktorskoga-rada-2022-Pedagogija-ozujak-1.docx) | odjeljak o parametrima oblika dokumenta u Wordu (Upute za oblikovanje doktorskoga rada, Pedagogija 2022) |
+| Font | `font-fixer` | Times New Roman | [Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Pedagogija i kultura suvremene skole (FFOS, veljaca 2022.)](https://www.ffos.unios.hr/wp-content/uploads/2022/07/Upute-za-oblikovanje-doktorskoga-rada-2022-Pedagogija-ozujak-1.docx) | odjeljak o parametrima oblika dokumenta u Wordu (Upute za oblikovanje doktorskoga rada, Pedagogija 2022) |
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Pedagogija i kultura suvremene skole (FFOS, veljaca 2022.)](https://www.ffos.unios.hr/wp-content/uploads/2022/07/Upute-za-oblikovanje-doktorskoga-rada-2022-Pedagogija-ozujak-1.docx) | odjeljak o parametrima oblika dokumenta u Wordu (Upute za oblikovanje doktorskoga rada, Pedagogija 2022) |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Pedagogija i kultura suvremene skole (FFOS, veljaca 2022.)](https://www.ffos.unios.hr/wp-content/uploads/2022/07/Upute-za-oblikovanje-doktorskoga-rada-2022-Pedagogija-ozujak-1.docx) | odjeljak o parametrima oblika dokumenta u Wordu (Upute za oblikovanje doktorskoga rada, Pedagogija 2022) |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za izradu i oblikovanje doktorskoga rada, Poslijediplomski sveucilisni studij Pedagogija i kultura suvremene skole (FFOS, veljaca 2022.)](https://www.ffos.unios.hr/wp-content/uploads/2022/07/Upute-za-oblikovanje-doktorskoga-rada-2022-Pedagogija-ozujak-1.docx) | odjeljak o parametrima oblika dokumenta u Wordu (Upute za oblikovanje doktorskoga rada, Pedagogija 2022) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -1232,6 +1372,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 12, Prilog 3, II. Izgled diplomskog rada |
 | Margine | `margins-fixer` | 2,5 / 2 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 12, Prilog 3, II. Izgled diplomskog rada |
 | Vrsta slova | `font-fixer` | Times New Roman ili Calibri ili Arial | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 12, Prilog 3, II. Izgled diplomskog rada |
 | Velicina slova | `font-fixer` | 12 pt | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 12, Prilog 3, II. Izgled diplomskog rada |
@@ -1245,6 +1386,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 10, Prilog 1, II. Izgled završnog rada |
 | Margine | `margins-fixer` | 2,5 / 2 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 10, Prilog 1, II. Izgled završnog rada |
 | Vrsta slova | `font-fixer` | Times New Roman ili Calibri ili Arial | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 10, Prilog 1, II. Izgled završnog rada |
 | Velicina slova | `font-fixer` | 12 pt | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 10, Prilog 1, II. Izgled završnog rada |
@@ -1287,6 +1429,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 10, Prilog 1, II. Izgled završnog rada |
 | Margine | `margins-fixer` | 2,5 / 2 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 10, Prilog 1, II. Izgled završnog rada |
 | Vrsta slova | `font-fixer` | Times New Roman ili Calibri ili Arial | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 10, Prilog 1, II. Izgled završnog rada |
 | Velicina slova | `font-fixer` | 12 pt | [Pravilnik o zavrsnim i diplomskim radovima i ispitima Filozofskog fakulteta u Osijeku (precisceni tekst, srpanj 2025.)](https://www.ffos.unios.hr/wp-content/uploads/2025/07/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-Filozofskog-fakulteta-u-Osijeku-procisceni-tekst-srpanj-2025.pdf) | PDF str. 10, Prilog 1, II. Izgled završnog rada |
@@ -1351,6 +1494,9 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
+| Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
+| Margine | `margins-fixer` | 3 / 3 / 3 / 3 cm (gore/desno/dolje/lijevo) | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -1377,6 +1523,12 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Leitfaden: Standards des wissenschaftlichen Arbeitens, 5. Version (Odsjek za germanistiku, FFRI)](https://www.ffri.uniri.hr/files/dokumentiodsjeka/GER/Leitfaden-November_2018.pdf) | PDF str. 20 |
+| Vrsta slova | `font-fixer` | Times New Roman | [Leitfaden: Standards des wissenschaftlichen Arbeitens, 5. Version (Odsjek za germanistiku, FFRI)](https://www.ffri.uniri.hr/files/dokumentiodsjeka/GER/Leitfaden-November_2018.pdf) | PDF str. 20 |
+| Velicina slova | `font-fixer` | 12 pt | [Leitfaden: Standards des wissenschaftlichen Arbeitens, 5. Version (Odsjek za germanistiku, FFRI)](https://www.ffri.uniri.hr/files/dokumentiodsjeka/GER/Leitfaden-November_2018.pdf) | PDF str. 20 |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Leitfaden: Standards des wissenschaftlichen Arbeitens, 5. Version (Odsjek za germanistiku, FFRI)](https://www.ffri.uniri.hr/files/dokumentiodsjeka/GER/Leitfaden-November_2018.pdf) | PDF str. 20 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Leitfaden: Standards des wissenschaftlichen Arbeitens, 5. Version (Odsjek za germanistiku, FFRI)](https://www.ffri.uniri.hr/files/dokumentiodsjeka/GER/Leitfaden-November_2018.pdf) | PDF str. 20 |
+| Margine | `margins-fixer` | 2 / 3 / 2 / 3 cm (gore/desno/dolje/lijevo) | [Leitfaden: Standards des wissenschaftlichen Arbeitens, 5. Version (Odsjek za germanistiku, FFRI)](https://www.ffri.uniri.hr/files/dokumentiodsjeka/GER/Leitfaden-November_2018.pdf) | PDF str. 20 |
 | Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -1585,6 +1737,10 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Vrsta slova | `font-fixer` | Times New Roman | [Upute za izradu pisanih radova (Filozofski fakultet, Odsjek za arheologiju, Katedra za anticku provincijalnu i ranokrsansku arheologiju)](https://arheo.ffzg.unizg.hr/provincijalna/wp-content/uploads/2014/04/Upute-za-izradu-pisanih-radova.pdf) | PDF str. 3 |
+| Veličina slova | `font-fixer` | 12 pt | [Upute za izradu pisanih radova (Filozofski fakultet, Odsjek za arheologiju, Katedra za anticku provincijalnu i ranokrsansku arheologiju)](https://arheo.ffzg.unizg.hr/provincijalna/wp-content/uploads/2014/04/Upute-za-izradu-pisanih-radova.pdf) | PDF str. 3 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za izradu pisanih radova (Filozofski fakultet, Odsjek za arheologiju, Katedra za anticku provincijalnu i ranokrsansku arheologiju)](https://arheo.ffzg.unizg.hr/provincijalna/wp-content/uploads/2014/04/Upute-za-izradu-pisanih-radova.pdf) | PDF str. 3 |
+| Margine | `margins-fixer` | 3 / 3 / 3 / 3 cm (gore/desno/dolje/lijevo) | [Upute za izradu pisanih radova (Filozofski fakultet, Odsjek za arheologiju, Katedra za anticku provincijalnu i ranokrsansku arheologiju)](https://arheo.ffzg.unizg.hr/provincijalna/wp-content/uploads/2014/04/Upute-za-izradu-pisanih-radova.pdf) | PDF str. 3 |
 | Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
@@ -1596,6 +1752,10 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Veličina slova | `font-fixer` | 12 pt | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
+| Margine (tijelo rada) | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | uvodni dio, prije odjeljka 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -1611,6 +1771,19 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Prored | `line-spacing-fixer` | prored 1,5 | [Upute za prijavu, izradu i obranu diplomskog rada (Filozofski fakultet, Odsjek za etnologiju i kulturnu antropologiju)](https://etno.ffzg.unizg.hr/wp-content/uploads/2019/08/UPUTE-DIPLOMSKI-RAD-EKA.pdf) | odjeljak Graficko oblikovanje teksta |
 | Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za prijavu, izradu i obranu diplomskog rada (Filozofski fakultet, Odsjek za etnologiju i kulturnu antropologiju)](https://etno.ffzg.unizg.hr/wp-content/uploads/2019/08/UPUTE-DIPLOMSKI-RAD-EKA.pdf) | odjeljak Graficko oblikovanje teksta |
 | Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za prijavu, izradu i obranu diplomskog rada (Filozofski fakultet, Odsjek za etnologiju i kulturnu antropologiju)](https://etno.ffzg.unizg.hr/wp-content/uploads/2019/08/UPUTE-DIPLOMSKI-RAD-EKA.pdf) | odjeljak Graficko oblikovanje teksta |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### Filozofski fakultet (Odsjek za etnologiju i kulturnu antropologiju), seminarski rad
+
+`ffzg-etnologija-seminarski` · status: partial · vrste rada: seminar
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Vrsta slova | `font-fixer` | Times New Roman | [Upute za pisanje seminarskog rada (Filozofski fakultet, Odsjek za etnologiju i kulturnu antropologiju)](https://etno.ffzg.unizg.hr/wp-content/uploads/2013/10/UPUTE-SEMINARSKI-RAD-EKA.pdf) | PDF str. 1 |
+| Veličina slova | `font-fixer` | 12 pt | [Upute za pisanje seminarskog rada (Filozofski fakultet, Odsjek za etnologiju i kulturnu antropologiju)](https://etno.ffzg.unizg.hr/wp-content/uploads/2013/10/UPUTE-SEMINARSKI-RAD-EKA.pdf) | PDF str. 1 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje seminarskog rada (Filozofski fakultet, Odsjek za etnologiju i kulturnu antropologiju)](https://etno.ffzg.unizg.hr/wp-content/uploads/2013/10/UPUTE-SEMINARSKI-RAD-EKA.pdf) | PDF str. 1 |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za pisanje seminarskog rada (Filozofski fakultet, Odsjek za etnologiju i kulturnu antropologiju)](https://etno.ffzg.unizg.hr/wp-content/uploads/2013/10/UPUTE-SEMINARSKI-RAD-EKA.pdf) | PDF str. 1 |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -1714,6 +1887,18 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
+#### Filozofski fakultet (Odsjek za skandinavistiku), seminarski rad
+
+`ffzg-skandinavistika-seminarski` · status: partial · vrste rada: seminar
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Veličina slova | `font-fixer` | 12 pt | [Upute za pisanje seminarskih radova, općenita pravila za akademske radove (Odsjek za skandinavistiku, 2023)](https://skandi.ffzg.unizg.hr/wp-content/uploads/2023/04/Upute-za-pisanje-radova-21-4-2023.pdf) | PDF str. 18 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje seminarskih radova, općenita pravila za akademske radove (Odsjek za skandinavistiku, 2023)](https://skandi.ffzg.unizg.hr/wp-content/uploads/2023/04/Upute-za-pisanje-radova-21-4-2023.pdf) | PDF str. 18 |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za pisanje seminarskih radova, općenita pravila za akademske radove (Odsjek za skandinavistiku, 2023)](https://skandi.ffzg.unizg.hr/wp-content/uploads/2023/04/Upute-za-pisanje-radova-21-4-2023.pdf) | PDF str. 18 |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
 #### Filozofski fakultet (Odsjek za sociologiju), diplomski rad
 
 `ffzg-sociologija-diplomski` · status: partial · vrste rada: graduate
@@ -1725,6 +1910,19 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Prored | `line-spacing-fixer` | prored 1,5 | [Upute za prijavu, izradu i obranu diplomskog rada (Filozofski fakultet, Odsjek za sociologiju)](https://www.ffzg.unizg.hr/socio/wp-content/uploads/2014/02/Upute-za-diplomski.pdf) | odjeljak GRAFICKO FORMATIRANJE RADA |
 | Margine | `margins-fixer` | 2,5 / 3,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za prijavu, izradu i obranu diplomskog rada (Filozofski fakultet, Odsjek za sociologiju)](https://www.ffzg.unizg.hr/socio/wp-content/uploads/2014/02/Upute-za-diplomski.pdf) | odjeljak GRAFICKO FORMATIRANJE RADA |
 | Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za prijavu, izradu i obranu diplomskog rada (Filozofski fakultet, Odsjek za sociologiju)](https://www.ffzg.unizg.hr/socio/wp-content/uploads/2014/02/Upute-za-diplomski.pdf) | odjeljak GRAFICKO FORMATIRANJE RADA |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### FFZG, švedski jezik i kultura, prijediplomski završni rad
+
+`ffzg-svedski-zavrsni` · status: partial · vrste rada: final
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Vrsta slova | `font-fixer` | Arial ili Calibri ili Times New Roman | [Upute za pisanje seminarskih radova, općenita pravila za akademske radove (Odsjek za skandinavistiku, 2023)](https://skandi.ffzg.unizg.hr/wp-content/uploads/2023/04/Upute-za-pisanje-radova-21-4-2023.pdf) | PDF str. 18, Formatiranje rada |
+| Veličina slova | `font-fixer` | 12 pt | [Upute za pisanje seminarskih radova, općenita pravila za akademske radove (Odsjek za skandinavistiku, 2023)](https://skandi.ffzg.unizg.hr/wp-content/uploads/2023/04/Upute-za-pisanje-radova-21-4-2023.pdf) | PDF str. 18, Formatiranje rada |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje seminarskih radova, općenita pravila za akademske radove (Odsjek za skandinavistiku, 2023)](https://skandi.ffzg.unizg.hr/wp-content/uploads/2023/04/Upute-za-pisanje-radova-21-4-2023.pdf) | PDF str. 18, Formatiranje rada |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za pisanje seminarskih radova, općenita pravila za akademske radove (Odsjek za skandinavistiku, 2023)](https://skandi.ffzg.unizg.hr/wp-content/uploads/2023/04/Upute-za-pisanje-radova-21-4-2023.pdf) | PDF str. 18, Formatiranje rada |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -1740,6 +1938,17 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Vrsta slova | `font-fixer` | Times New Roman | [Predlozak diplomskog rada (FGAG, 2026)](https://gradst.unist.hr/Portals/9/docs/Referada/Obavijesti/Predlozak%20diplomskog%20rada%20NOVO%20SP%202026.docx) | tijelo predloska (stil Normal) |
 | Velicina slova | `font-fixer` | 12 pt | [Predlozak diplomskog rada (FGAG, 2026)](https://gradst.unist.hr/Portals/9/docs/Referada/Obavijesti/Predlozak%20diplomskog%20rada%20NOVO%20SP%202026.docx) | tijelo predloska (stil Normal) |
 | Prored | `line-spacing-fixer` | prored 1,5 | [Predlozak diplomskog rada (FGAG, 2026)](https://gradst.unist.hr/Portals/9/docs/Referada/Obavijesti/Predlozak%20diplomskog%20rada%20NOVO%20SP%202026.docx) | tijelo predloska (stil Normal) |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### Fakultet gradevinarstva, arhitekture i geodezije u Splitu, doktorski rad
+
+`fgag-doktorski` · status: partial · vrste rada: doctoral
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Velicina slova | `font-fixer` | 12 pt | [Obrazac 1 Tehnicka obrada doktorskog rada (disertacije), Protokol o izradi i obrani doktorskog rada (FGAG Split)](https://gradst.unist.hr/LinkClick.aspx?fileticket=QWnMWNdOx4E%3d&tabid=736&portalid=9&mid=6642) | predlozak, poglavlje 1 Uvodni dio (uputa o velicini pisma i proredu) |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Obrazac 1 Tehnicka obrada doktorskog rada (disertacije), Protokol o izradi i obrani doktorskog rada (FGAG Split)](https://gradst.unist.hr/LinkClick.aspx?fileticket=QWnMWNdOx4E%3d&tabid=736&portalid=9&mid=6642) | predlozak, poglavlje 1 Uvodni dio (uputa o velicini pisma i proredu) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -1792,6 +2001,11 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Vrsta slova | `font-fixer` | Times New Roman | [Upute za izradu seminarskog rada iz podrucja stare i moderne povijesti (Hrvatski studiji, Odjel za povijest, 2013.)](https://www.fhs.unizg.hr/_download/repository/Upute_za_pisanje_radova_iz_stare_i_srednjovjekovne_povijesti.doc) | 3. Tehnicke napomene |
+| Veličina slova | `font-fixer` | 12 pt | [Upute za izradu seminarskog rada iz podrucja stare i moderne povijesti (Hrvatski studiji, Odjel za povijest, 2013.)](https://www.fhs.unizg.hr/_download/repository/Upute_za_pisanje_radova_iz_stare_i_srednjovjekovne_povijesti.doc) | 3. Tehnicke napomene |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za izradu seminarskog rada iz podrucja stare i moderne povijesti (Hrvatski studiji, Odjel za povijest, 2013.)](https://www.fhs.unizg.hr/_download/repository/Upute_za_pisanje_radova_iz_stare_i_srednjovjekovne_povijesti.doc) | 3. Tehnicke napomene |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu seminarskog rada iz podrucja stare i moderne povijesti (Hrvatski studiji, Odjel za povijest, 2013.)](https://www.fhs.unizg.hr/_download/repository/Upute_za_pisanje_radova_iz_stare_i_srednjovjekovne_povijesti.doc) | 3. Tehnicke napomene |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za izradu seminarskog rada iz podrucja stare i moderne povijesti (Hrvatski studiji, Odjel za povijest, 2013.)](https://www.fhs.unizg.hr/_download/repository/Upute_za_pisanje_radova_iz_stare_i_srednjovjekovne_povijesti.doc) | 3. Tehnicke napomene |
 | Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -1881,6 +2095,9 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
+| Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
+| Margine | `margins-fixer` | 3 / 3 / 3 / 3 cm (gore/desno/dolje/lijevo) | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -1959,6 +2176,9 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
+| Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
+| Margine | `margins-fixer` | 3 / 3 / 3 / 3 cm (gore/desno/dolje/lijevo) | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -2018,6 +2238,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Velicina slova (preporuka) | `font-fixer` | 12 pt | [Smjernice za pisanje zavrsnoga/diplomskoga rada koji ima empirijsko istrazivanje (FOOZOS)](https://www.foozos.hr/wp-content/uploads/2024/11/12_2_Smjernice-za-pisanje-zavrsnoga_diplomskoga-rada-koji-ima-empirijsko-istrazivanje.pdf) | Smjernice, odjeljak "Tehnicka obrada teksta" |
 | Prored (preporuka) | `line-spacing-fixer` | prored 1,5 | [Smjernice za pisanje zavrsnoga/diplomskoga rada koji ima empirijsko istrazivanje (FOOZOS)](https://www.foozos.hr/wp-content/uploads/2024/11/12_2_Smjernice-za-pisanje-zavrsnoga_diplomskoga-rada-koji-ima-empirijsko-istrazivanje.pdf) | Smjernice, odjeljak "Tehnicka obrada teksta" |
 | Poravnanje (preporuka) | `alignment-fixer` | obostrano | [Smjernice za pisanje zavrsnoga/diplomskoga rada koji ima empirijsko istrazivanje (FOOZOS)](https://www.foozos.hr/wp-content/uploads/2024/11/12_2_Smjernice-za-pisanje-zavrsnoga_diplomskoga-rada-koji-ima-empirijsko-istrazivanje.pdf) | Smjernice, odjeljak "Tehnicka obrada teksta" |
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Smjernice za pisanje zavrsnoga/diplomskoga rada koji ima empirijsko istrazivanje (FOOZOS)](https://www.foozos.hr/wp-content/uploads/2024/11/12_2_Smjernice-za-pisanje-zavrsnoga_diplomskoga-rada-koji-ima-empirijsko-istrazivanje.pdf) | PDF str. 9 |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -2027,8 +2248,27 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Font | `font-fixer` | Times New Roman | [Upute za pisanje doktorskog rada - monografija (FOOZOS Osijek)](https://www.foozos.hr/wp-content/uploads/2026/04/Upute-za-pisanje-doktorskog-rada.pdf) | PDF str. 1 |
+| Velicina slova | `font-fixer` | 12 pt | [Upute za pisanje doktorskog rada - monografija (FOOZOS Osijek)](https://www.foozos.hr/wp-content/uploads/2026/04/Upute-za-pisanje-doktorskog-rada.pdf) | PDF str. 1 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje doktorskog rada - monografija (FOOZOS Osijek)](https://www.foozos.hr/wp-content/uploads/2026/04/Upute-za-pisanje-doktorskog-rada.pdf) | PDF str. 1 |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za pisanje doktorskog rada - monografija (FOOZOS Osijek)](https://www.foozos.hr/wp-content/uploads/2026/04/Upute-za-pisanje-doktorskog-rada.pdf) | PDF str. 1 |
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za pisanje doktorskog rada - monografija (FOOZOS Osijek)](https://www.foozos.hr/wp-content/uploads/2026/04/Upute-za-pisanje-doktorskog-rada.pdf) | PDF str. 3 |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### FOOZOS · Vođenje i upravljanje odgojno-obrazovnim ustanovama · specijalistički rad
+
+`foozos-vuoou-specijalisticki` · status: partial · vrste rada: specialist
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za pisanje specijalističkoga rada na sveučilišnom specijalističkom studiju Vođenje i upravljanje odgojno-obrazovnim ustanovama (Fakultet za odgojne i obrazovne znanosti Osijek, 2026.)](https://www.foozos.hr/wp-content/uploads/2026/04/UPUTE-za-pisanje-specijalistickog-rada.pdf) | str. 9 |
+| Vrsta slova | `font-fixer` | Times New Roman | [Upute za pisanje specijalističkoga rada na sveučilišnom specijalističkom studiju Vođenje i upravljanje odgojno-obrazovnim ustanovama (Fakultet za odgojne i obrazovne znanosti Osijek, 2026.)](https://www.foozos.hr/wp-content/uploads/2026/04/UPUTE-za-pisanje-specijalistickog-rada.pdf) | str. 9 |
+| Veličina slova | `font-fixer` | 12 pt | [Upute za pisanje specijalističkoga rada na sveučilišnom specijalističkom studiju Vođenje i upravljanje odgojno-obrazovnim ustanovama (Fakultet za odgojne i obrazovne znanosti Osijek, 2026.)](https://www.foozos.hr/wp-content/uploads/2026/04/UPUTE-za-pisanje-specijalistickog-rada.pdf) | str. 9 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje specijalističkoga rada na sveučilišnom specijalističkom studiju Vođenje i upravljanje odgojno-obrazovnim ustanovama (Fakultet za odgojne i obrazovne znanosti Osijek, 2026.)](https://www.foozos.hr/wp-content/uploads/2026/04/UPUTE-za-pisanje-specijalistickog-rada.pdf) | str. 9 |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za pisanje specijalističkoga rada na sveučilišnom specijalističkom studiju Vođenje i upravljanje odgojno-obrazovnim ustanovama (Fakultet za odgojne i obrazovne znanosti Osijek, 2026.)](https://www.foozos.hr/wp-content/uploads/2026/04/UPUTE-za-pisanje-specijalistickog-rada.pdf) | str. 9 |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 ### foozpu
@@ -2053,6 +2293,11 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Vrsta slova | `font-fixer` | Arial | [Upute za pisanje seminarskih, zavrsnih i diplomskih radova za studentice i studente Fakulteta za odgojne i obrazovne znanosti (Pula, rujan 2023.)](https://fooz.unipu.hr/_download/repository/Upute%20za%20pisanje%20seminarskih%2C%20zavr%C5%A1nih%20i%20diplomskih%20radova.pdf) | PDF str. 4 |
+| Velicina slova | `font-fixer` | 12 pt | [Upute za pisanje seminarskih, zavrsnih i diplomskih radova za studentice i studente Fakulteta za odgojne i obrazovne znanosti (Pula, rujan 2023.)](https://fooz.unipu.hr/_download/repository/Upute%20za%20pisanje%20seminarskih%2C%20zavr%C5%A1nih%20i%20diplomskih%20radova.pdf) | PDF str. 4 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje seminarskih, zavrsnih i diplomskih radova za studentice i studente Fakulteta za odgojne i obrazovne znanosti (Pula, rujan 2023.)](https://fooz.unipu.hr/_download/repository/Upute%20za%20pisanje%20seminarskih%2C%20zavr%C5%A1nih%20i%20diplomskih%20radova.pdf) | PDF str. 4 |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za pisanje seminarskih, zavrsnih i diplomskih radova za studentice i studente Fakulteta za odgojne i obrazovne znanosti (Pula, rujan 2023.)](https://fooz.unipu.hr/_download/repository/Upute%20za%20pisanje%20seminarskih%2C%20zavr%C5%A1nih%20i%20diplomskih%20radova.pdf) | PDF str. 4 |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za pisanje seminarskih, zavrsnih i diplomskih radova za studentice i studente Fakulteta za odgojne i obrazovne znanosti (Pula, rujan 2023.)](https://fooz.unipu.hr/_download/repository/Upute%20za%20pisanje%20seminarskih%2C%20zavr%C5%A1nih%20i%20diplomskih%20radova.pdf) | PDF str. 4 |
 | Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
@@ -2109,6 +2354,10 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Veličina slova | `font-fixer` | 12 pt | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
+| Margine (tijelo rada) | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | uvodni dio, prije odjeljka 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -2379,6 +2628,31 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
+#### Fakultet strojarstva i brodogradnje (Katedra za preradu polimera), seminarski rad
+
+`fsb-polimeri-seminarski` · status: partial · vrste rada: seminar
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Veličina slova | `font-fixer` | 12 pt | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2021.)](https://www.fsb.unizg.hr/index.php?dir=atlantis%2Fweb%2Fsites%2Ffsbonline%2Fnewsboard%2F334%2F34260%2F&file=upute_za_pisanje_radova_2021.pdf) | PDF str. 1 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2021.)](https://www.fsb.unizg.hr/index.php?dir=atlantis%2Fweb%2Fsites%2Ffsbonline%2Fnewsboard%2F334%2F34260%2F&file=upute_za_pisanje_radova_2021.pdf) | PDF str. 1 |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2021.)](https://www.fsb.unizg.hr/index.php?dir=atlantis%2Fweb%2Fsites%2Ffsbonline%2Fnewsboard%2F334%2F34260%2F&file=upute_za_pisanje_radova_2021.pdf) | PDF str. 1 |
+| Margine | `margins-fixer` | 2 / 2 / 2 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2021.)](https://www.fsb.unizg.hr/index.php?dir=atlantis%2Fweb%2Fsites%2Ffsbonline%2Fnewsboard%2F334%2F34260%2F&file=upute_za_pisanje_radova_2021.pdf) | PDF str. 2 |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### FSB · završni rad poslijediplomskog specijalističkog studija
+
+`fsb-specijalisticki` · status: partial · vrste rada: specialist
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Obveze studenata na specijalističkom studiju (Fakultet strojarstva i brodogradnje, mrežna stranica)](https://www.fsb.unizg.hr/index.php?fsbonline=&obveze_studenata_specst=) | odjeljak Predaja zavrsnog rada (mrezna stranica) |
+| Veličina slova | `font-fixer` | 12 pt | [Obveze studenata na specijalističkom studiju (Fakultet strojarstva i brodogradnje, mrežna stranica)](https://www.fsb.unizg.hr/index.php?fsbonline=&obveze_studenata_specst=) | odjeljak Predaja zavrsnog rada (mrezna stranica) |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Obveze studenata na specijalističkom studiju (Fakultet strojarstva i brodogradnje, mrežna stranica)](https://www.fsb.unizg.hr/index.php?fsbonline=&obveze_studenata_specst=) | odjeljak Predaja zavrsnog rada (mrezna stranica) |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
 #### Fakultet strojarstva i brodogradnje, završni rad
 
 `fsb-zavrsni` · status: partial · vrste rada: final
@@ -2499,6 +2773,11 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Format papira A4 | `paper-size-fixer` | 21 x 29,7 cm | [Upute za pisanje diplomskog rada na diplomskom studiju Geotehnickog fakulteta (2026.)](https://www.gfv.unizg.hr/upload/document/24/Upute%20za%20pisanje%20diplomskog%20rada_2026.pdf) | PDF str. 1 |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 3,5 cm (gore/desno/dolje/lijevo) | [Upute za pisanje diplomskog rada na diplomskom studiju Geotehnickog fakulteta (2026.)](https://www.gfv.unizg.hr/upload/document/24/Upute%20za%20pisanje%20diplomskog%20rada_2026.pdf) | PDF str. 3 |
+| Font | `font-fixer` | Arial ili Times New Roman | [Upute za pisanje diplomskog rada na diplomskom studiju Geotehnickog fakulteta (2026.)](https://www.gfv.unizg.hr/upload/document/24/Upute%20za%20pisanje%20diplomskog%20rada_2026.pdf) | PDF str. 3 |
+| Velicina slova | `font-fixer` | 12 pt | [Upute za pisanje diplomskog rada na diplomskom studiju Geotehnickog fakulteta (2026.)](https://www.gfv.unizg.hr/upload/document/24/Upute%20za%20pisanje%20diplomskog%20rada_2026.pdf) | PDF str. 3 |
+| Prored | `line-spacing-fixer` | prored 1,15 | [Upute za pisanje diplomskog rada na diplomskom studiju Geotehnickog fakulteta (2026.)](https://www.gfv.unizg.hr/upload/document/24/Upute%20za%20pisanje%20diplomskog%20rada_2026.pdf) | PDF str. 3 |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -2509,6 +2788,10 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Veličina slova | `font-fixer` | 12 pt | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
+| Margine (tijelo rada) | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | uvodni dio, prije odjeljka 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -2519,6 +2802,11 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Format papira A4 | `paper-size-fixer` | 21 x 29,7 cm | [Upute za pisanje zavrsnog rada na prijediplomskom studiju Geotehnickog fakulteta (11.2.2026.)](https://www.gfv.unizg.hr/upload/document/23/Upute%20za%20pisanje%20zavr%C5%A1nog%20rada_2026.pdf) | PDF str. 1 |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 3,5 cm (gore/desno/dolje/lijevo) | [Upute za pisanje zavrsnog rada na prijediplomskom studiju Geotehnickog fakulteta (11.2.2026.)](https://www.gfv.unizg.hr/upload/document/23/Upute%20za%20pisanje%20zavr%C5%A1nog%20rada_2026.pdf) | PDF str. 3 |
+| Font | `font-fixer` | Arial ili Times New Roman | [Upute za pisanje zavrsnog rada na prijediplomskom studiju Geotehnickog fakulteta (11.2.2026.)](https://www.gfv.unizg.hr/upload/document/23/Upute%20za%20pisanje%20zavr%C5%A1nog%20rada_2026.pdf) | PDF str. 3 |
+| Velicina slova | `font-fixer` | 12 pt | [Upute za pisanje zavrsnog rada na prijediplomskom studiju Geotehnickog fakulteta (11.2.2026.)](https://www.gfv.unizg.hr/upload/document/23/Upute%20za%20pisanje%20zavr%C5%A1nog%20rada_2026.pdf) | PDF str. 3 |
+| Prored | `line-spacing-fixer` | prored 1,15 | [Upute za pisanje zavrsnog rada na prijediplomskom studiju Geotehnickog fakulteta (11.2.2026.)](https://www.gfv.unizg.hr/upload/document/23/Upute%20za%20pisanje%20zavr%C5%A1nog%20rada_2026.pdf) | PDF str. 3 |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -2550,6 +2838,20 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Prored | `line-spacing-fixer` | prored 1,5 | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
 | Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
 | Format papira A4 | `paper-size-fixer` | 21 x 29,7 cm | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | uvodni dio, prije odjeljka 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### GRAD · sveučilišni specijalistički rad
+
+`grad-specijalisticki` · status: partial · vrste rada: specialist
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Predložak za formalno oblikovanje specijalističkog rada (Građevinski fakultet Sveučilišta u Zagrebu)](https://www.grad.unizg.hr/images/50016282/Predlozak%20za%20formalno%20oblikovanje%20specijalistickog%20rada.docx) | poglavlje Tehnicke upute, odjeljak Upute za oblikovanje izgleda rada |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Predložak za formalno oblikovanje specijalističkog rada (Građevinski fakultet Sveučilišta u Zagrebu)](https://www.grad.unizg.hr/images/50016282/Predlozak%20za%20formalno%20oblikovanje%20specijalistickog%20rada.docx) | poglavlje Tehnicke upute, odjeljak Upute za oblikovanje izgleda rada |
+| Vrsta slova | `font-fixer` | Titillium | [Predložak za formalno oblikovanje specijalističkog rada (Građevinski fakultet Sveučilišta u Zagrebu)](https://www.grad.unizg.hr/images/50016282/Predlozak%20za%20formalno%20oblikovanje%20specijalistickog%20rada.docx) | poglavlje Tehnicke upute, odjeljak Upute za oblikovanje izgleda rada |
+| Veličina slova | `font-fixer` | 12 pt | [Predložak za formalno oblikovanje specijalističkog rada (Građevinski fakultet Sveučilišta u Zagrebu)](https://www.grad.unizg.hr/images/50016282/Predlozak%20za%20formalno%20oblikovanje%20specijalistickog%20rada.docx) | poglavlje Tehnicke upute, odjeljak Upute za oblikovanje izgleda rada |
+| Prored | `line-spacing-fixer` | prored 1,15 | [Predložak za formalno oblikovanje specijalističkog rada (Građevinski fakultet Sveučilišta u Zagrebu)](https://www.grad.unizg.hr/images/50016282/Predlozak%20za%20formalno%20oblikovanje%20specijalistickog%20rada.docx) | poglavlje Tehnicke upute, odjeljak Upute za oblikovanje izgleda rada |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -2587,6 +2889,9 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
+| Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
+| Margine | `margins-fixer` | 3 / 3 / 3 / 3 cm (gore/desno/dolje/lijevo) | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -2698,6 +3003,20 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
+#### HKS Medicinski fakultet · sveučilišni specijalistički rad
+
+`hks-medicinski-specijalisticki` · status: partial · vrste rada: specialist
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Vrsta slova | `font-fixer` | Book Antiqua | [Upute za tehničko oblikovanje i opremu specijalističkog rada (Hrvatsko katoličko sveučilište, Medicinski fakultet, Sveučilišni specijalistički studiji, Zagreb 2025.)](https://www.unicath.hr/sites/default/files/2025-11/Upute%20za%20tehni%C4%8Dko%20oblikovanje%20specijalisti%C4%8Dkog%20rada.pdf) | str. 4 |
+| Veličina slova | `font-fixer` | 11 pt | [Upute za tehničko oblikovanje i opremu specijalističkog rada (Hrvatsko katoličko sveučilište, Medicinski fakultet, Sveučilišni specijalistički studiji, Zagreb 2025.)](https://www.unicath.hr/sites/default/files/2025-11/Upute%20za%20tehni%C4%8Dko%20oblikovanje%20specijalisti%C4%8Dkog%20rada.pdf) | str. 4 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za tehničko oblikovanje i opremu specijalističkog rada (Hrvatsko katoličko sveučilište, Medicinski fakultet, Sveučilišni specijalistički studiji, Zagreb 2025.)](https://www.unicath.hr/sites/default/files/2025-11/Upute%20za%20tehni%C4%8Dko%20oblikovanje%20specijalisti%C4%8Dkog%20rada.pdf) | str. 4 |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za tehničko oblikovanje i opremu specijalističkog rada (Hrvatsko katoličko sveučilište, Medicinski fakultet, Sveučilišni specijalistički studiji, Zagreb 2025.)](https://www.unicath.hr/sites/default/files/2025-11/Upute%20za%20tehni%C4%8Dko%20oblikovanje%20specijalisti%C4%8Dkog%20rada.pdf) | str. 4 |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za tehničko oblikovanje i opremu specijalističkog rada (Hrvatsko katoličko sveučilište, Medicinski fakultet, Sveučilišni specijalistički studiji, Zagreb 2025.)](https://www.unicath.hr/sites/default/files/2025-11/Upute%20za%20tehni%C4%8Dko%20oblikovanje%20specijalisti%C4%8Dkog%20rada.pdf) | str. 4 |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
 ### inf
 
 #### INF, diplomski rad
@@ -2716,6 +3035,9 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
+| Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
+| Margine | `margins-fixer` | 3 / 3 / 3 / 3 cm (gore/desno/dolje/lijevo) | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -2842,6 +3164,9 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Font | `font-fixer` | Times New Roman | [Izmjene i dopune Pravilnika o poslijediplomskom sveucilisnom studiju KBF-a (7.4.2022.), Pojedinosti o tehnickim postavkama licencijatskog/doktorskog rada](https://www.kbf.unist.hr/images/dok/pravilnici/KBFST-2022-DOK-Izmjene_i_dopune_pravilnika_o_poslijediplomskom_sveucilisnom_studiju_KBF-a.pdf) | PDF str. 19, Pojedinosti o tehnickim postavkama pisanoga licencijatskog/doktorskog rada |
+| Velicina slova | `font-fixer` | 12 pt | [Izmjene i dopune Pravilnika o poslijediplomskom sveucilisnom studiju KBF-a (7.4.2022.), Pojedinosti o tehnickim postavkama licencijatskog/doktorskog rada](https://www.kbf.unist.hr/images/dok/pravilnici/KBFST-2022-DOK-Izmjene_i_dopune_pravilnika_o_poslijediplomskom_sveucilisnom_studiju_KBF-a.pdf) | PDF str. 19, Pojedinosti o tehnickim postavkama pisanoga licencijatskog/doktorskog rada |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Izmjene i dopune Pravilnika o poslijediplomskom sveucilisnom studiju KBF-a (7.4.2022.), Pojedinosti o tehnickim postavkama licencijatskog/doktorskog rada](https://www.kbf.unist.hr/images/dok/pravilnici/KBFST-2022-DOK-Izmjene_i_dopune_pravilnika_o_poslijediplomskom_sveucilisnom_studiju_KBF-a.pdf) | PDF str. 19, Pojedinosti o tehnickim postavkama pisanoga licencijatskog/doktorskog rada |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -2968,6 +3293,19 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
+#### Kineziolosi fakultet u Splitu, doktorski rad
+
+`kifst-doktorski` · status: partial · vrste rada: doctoral
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Font | `font-fixer` | Times New Roman | [Upute za izradu doktorske disertacije (Kineziolosi fakultet Split)](http://web.kifst.unist.hr/wp-content/uploads/2020/09/Upute.docx) | odjeljak 'Izgled doktorske disertacije' (Upute za izradu doktorske disertacije) |
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu doktorske disertacije (Kineziolosi fakultet Split)](http://web.kifst.unist.hr/wp-content/uploads/2020/09/Upute.docx) | odjeljak 'Izgled doktorske disertacije' (Upute za izradu doktorske disertacije) |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za izradu doktorske disertacije (Kineziolosi fakultet Split)](http://web.kifst.unist.hr/wp-content/uploads/2020/09/Upute.docx) | odjeljak 'Izgled doktorske disertacije' (Upute za izradu doktorske disertacije) |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 3,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu doktorske disertacije (Kineziolosi fakultet Split)](http://web.kifst.unist.hr/wp-content/uploads/2020/09/Upute.docx) | odjeljak 'Izgled doktorske disertacije' (Upute za izradu doktorske disertacije) |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
 ### ktfst
 
 #### KTF Split, diplomski rad
@@ -2991,6 +3329,11 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute o formalnom oblikovanju doktorskog rada (KTF Split)](https://www.ktf.unist.hr/images/stories/repozitorij/Formalno_oblikovanje_rada.docx) | odjeljak 'Upute o formalnom oblikovanju' (uvodni dio) |
+| Font | `font-fixer` | Times New Roman | [Upute o formalnom oblikovanju doktorskog rada (KTF Split)](https://www.ktf.unist.hr/images/stories/repozitorij/Formalno_oblikovanje_rada.docx) | odjeljak 'Postavke stranice' (Upute o formalnom oblikovanju doktorskog rada) |
+| Velicina slova | `font-fixer` | 12 pt | [Upute o formalnom oblikovanju doktorskog rada (KTF Split)](https://www.ktf.unist.hr/images/stories/repozitorij/Formalno_oblikovanje_rada.docx) | odjeljak 'Postavke stranice' (Upute o formalnom oblikovanju doktorskog rada) |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute o formalnom oblikovanju doktorskog rada (KTF Split)](https://www.ktf.unist.hr/images/stories/repozitorij/Formalno_oblikovanje_rada.docx) | odjeljak 'Postavke stranice' (Upute o formalnom oblikovanju doktorskog rada) |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 3 cm (gore/desno/dolje/lijevo) | [Upute o formalnom oblikovanju doktorskog rada (KTF Split)](https://www.ktf.unist.hr/images/stories/repozitorij/Formalno_oblikovanje_rada.docx) | odjeljak 'Postavke stranice' (Upute o formalnom oblikovanju doktorskog rada) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -3094,6 +3437,19 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
+#### LOGRI, studentski seminarski radovi
+
+`logri-seminarski` · status: partial · vrste rada: seminar
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Velicina slova | `font-fixer` | 12 pt | [Smjernice za pisanje i oblikovanje studentskih radova (Fakultet za logopediju Rijeka)](https://logri.uniri.hr/) | PDF str. 2 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Smjernice za pisanje i oblikovanje studentskih radova (Fakultet za logopediju Rijeka)](https://logri.uniri.hr/) | PDF str. 2 |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Smjernice za pisanje i oblikovanje studentskih radova (Fakultet za logopediju Rijeka)](https://logri.uniri.hr/) | PDF str. 2 |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Smjernice za pisanje i oblikovanje studentskih radova (Fakultet za logopediju Rijeka)](https://logri.uniri.hr/) | PDF str. 2 |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
 ### mapu
 
 #### Muzicka akademija u Puli, Glazbena pedagogija, diplomski rad
@@ -3193,6 +3549,20 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 ### medri
 
+#### MEDRI · Doktorska škola · doktorski rad
+
+`medri-doktorski` · status: partial · vrste rada: doctoral
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Uputa za oblikovanje, ocjenu i javnu obranu doktorskog rada, primjena od 20. travnja 2026.](https://medri.uniri.hr/wp-content/uploads/2026/04/20.4.2026.-Uputa_MedRi_za_oblikovanje_ocjenu_i_javnu_obranu_doktorskog_rada-1.pdf) | PDF str. 1, A. Oblikovanje doktorskog rada |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Uputa za oblikovanje, ocjenu i javnu obranu doktorskog rada, primjena od 20. travnja 2026.](https://medri.uniri.hr/wp-content/uploads/2026/04/20.4.2026.-Uputa_MedRi_za_oblikovanje_ocjenu_i_javnu_obranu_doktorskog_rada-1.pdf) | PDF str. 1, A. Oblikovanje doktorskog rada |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Uputa za oblikovanje, ocjenu i javnu obranu doktorskog rada, primjena od 20. travnja 2026.](https://medri.uniri.hr/wp-content/uploads/2026/04/20.4.2026.-Uputa_MedRi_za_oblikovanje_ocjenu_i_javnu_obranu_doktorskog_rada-1.pdf) | PDF str. 1, A. Oblikovanje doktorskog rada |
+| Vrsta slova | `font-fixer` | Arial ili Times New Roman | [Uputa za oblikovanje, ocjenu i javnu obranu doktorskog rada, primjena od 20. travnja 2026.](https://medri.uniri.hr/wp-content/uploads/2026/04/20.4.2026.-Uputa_MedRi_za_oblikovanje_ocjenu_i_javnu_obranu_doktorskog_rada-1.pdf) | PDF str. 1, A. Oblikovanje doktorskog rada |
+| Veličina slova | `font-fixer` | 11 ili 12 pt | [Uputa za oblikovanje, ocjenu i javnu obranu doktorskog rada, primjena od 20. travnja 2026.](https://medri.uniri.hr/wp-content/uploads/2026/04/20.4.2026.-Uputa_MedRi_za_oblikovanje_ocjenu_i_javnu_obranu_doktorskog_rada-1.pdf) | PDF str. 1, A. Oblikovanje doktorskog rada |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
 #### MEDRI Farmacija, diplomski rad
 
 `medri-farmacija-diplomski` · status: partial · vrste rada: graduate
@@ -3216,6 +3586,59 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Naputak za prijavu, oblikovanje i opremu diplomskog rada i polaganje diplomskog ispita 2025./2026. (integrirani studij Medicina, MEDRI)](https://medri.uniri.hr/wp-content/uploads/2026/01/NAPUTAK_ZA_PRIJAVU_OBLIKOVANJE_I_OPREMU_DIPLOMSKOG_RADA_I_POLAGANJE_DIPLOMSKOG_ISPITA_2025_2026.pdf) | Naputak, oprema rada |
 | Prored (dvostruki) | `line-spacing-fixer` | prored 2 | [Naputak za prijavu, oblikovanje i opremu diplomskog rada i polaganje diplomskog ispita 2025./2026. (integrirani studij Medicina, MEDRI)](https://medri.uniri.hr/wp-content/uploads/2026/01/NAPUTAK_ZA_PRIJAVU_OBLIKOVANJE_I_OPREMU_DIPLOMSKOG_RADA_I_POLAGANJE_DIPLOMSKOG_ISPITA_2025_2026.pdf) | Naputak, oprema rada |
 | Velicina slova | `font-fixer` | 12 pt | [Naputak za prijavu, oblikovanje i opremu diplomskog rada i polaganje diplomskog ispita 2025./2026. (integrirani studij Medicina, MEDRI)](https://medri.uniri.hr/wp-content/uploads/2026/01/NAPUTAK_ZA_PRIJAVU_OBLIKOVANJE_I_OPREMU_DIPLOMSKOG_RADA_I_POLAGANJE_DIPLOMSKOG_ISPITA_2025_2026.pdf) | Naputak, oprema rada |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### MEDRI · PSS Menadžment u zdravstvu · završni rad
+
+`medri-menadzment-zdravstvo-specijalisticki` · status: partial · vrste rada: specialist
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Menadžment u zdravstvu (Medicinski fakultet Sveučilišta u Rijeci, 2021.)](https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Menadmet%20u%20zdravstvu_Naputak%20za%20izradu%20%20zavrsnog%20rada_2021.pdf) | str. 1 |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Menadžment u zdravstvu (Medicinski fakultet Sveučilišta u Rijeci, 2021.)](https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Menadmet%20u%20zdravstvu_Naputak%20za%20izradu%20%20zavrsnog%20rada_2021.pdf) | str. 1 |
+| Prored | `line-spacing-fixer` | prored 2 | [Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Menadžment u zdravstvu (Medicinski fakultet Sveučilišta u Rijeci, 2021.)](https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Menadmet%20u%20zdravstvu_Naputak%20za%20izradu%20%20zavrsnog%20rada_2021.pdf) | str. 1 |
+| Veličina slova | `font-fixer` | 10 ili 11 ili 12 pt | [Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Menadžment u zdravstvu (Medicinski fakultet Sveučilišta u Rijeci, 2021.)](https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Menadmet%20u%20zdravstvu_Naputak%20za%20izradu%20%20zavrsnog%20rada_2021.pdf) | str. 1 |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### MEDRI · PSS Promocija zdravlja i prevencija ovisnosti · završni rad
+
+`medri-promocija-zdravlja-specijalisticki` · status: partial · vrste rada: specialist
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Promocija zdravlja i prevencija ovisnosti (Medicinski fakultet Sveučilišta u Rijeci, 2021.)](https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Naputak_za_izradu_zavrsnog_rada_Promocija_zdravlja_i_prevencija_ovisnosti_2021.pdf) | str. 1 |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Promocija zdravlja i prevencija ovisnosti (Medicinski fakultet Sveučilišta u Rijeci, 2021.)](https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Naputak_za_izradu_zavrsnog_rada_Promocija_zdravlja_i_prevencija_ovisnosti_2021.pdf) | str. 1 |
+| Prored | `line-spacing-fixer` | prored 2 | [Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Promocija zdravlja i prevencija ovisnosti (Medicinski fakultet Sveučilišta u Rijeci, 2021.)](https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Naputak_za_izradu_zavrsnog_rada_Promocija_zdravlja_i_prevencija_ovisnosti_2021.pdf) | str. 1 |
+| Veličina slova | `font-fixer` | 10 ili 11 ili 12 pt | [Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Promocija zdravlja i prevencija ovisnosti (Medicinski fakultet Sveučilišta u Rijeci, 2021.)](https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Naputak_za_izradu_zavrsnog_rada_Promocija_zdravlja_i_prevencija_ovisnosti_2021.pdf) | str. 1 |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### MEDRI · PSS Psihijatrija · završni rad
+
+`medri-psihijatrija-specijalisticki` · status: partial · vrste rada: specialist
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Psihijatrija (Medicinski fakultet Sveučilišta u Rijeci, 2021.)](https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Psihijatrija_Naputak%20za%20izradu%20%20zavrsnog%20rada_2021.pdf) | str. 1 |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Psihijatrija (Medicinski fakultet Sveučilišta u Rijeci, 2021.)](https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Psihijatrija_Naputak%20za%20izradu%20%20zavrsnog%20rada_2021.pdf) | str. 1 |
+| Prored | `line-spacing-fixer` | prored 2 | [Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Psihijatrija (Medicinski fakultet Sveučilišta u Rijeci, 2021.)](https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Psihijatrija_Naputak%20za%20izradu%20%20zavrsnog%20rada_2021.pdf) | str. 1 |
+| Veličina slova | `font-fixer` | 10 ili 11 ili 12 pt | [Oblikovanje završnog rada na poslijediplomskom specijalističkom studiju Psihijatrija (Medicinski fakultet Sveučilišta u Rijeci, 2021.)](https://archive.medri.uniri.hr/files/PROPISI_I_DOKUMENTI/POSLIJEDIPLOMSKI-DOKTORSKI_STUDIJI/PSS/Psihijatrija_Naputak%20za%20izradu%20%20zavrsnog%20rada_2021.pdf) | str. 1 |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### MEDRI, Sanitarno inženjerstvo, diplomski rad
+
+`medri-sanitarno-diplomski` · status: partial · vrste rada: graduate
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute o izradi diplomskog rada na diplomskom studiju Sanitarno inženjerstvo (MEDRI, 2025./2026.)](https://medri.uniri.hr/wp-content/uploads/2026/01/Upute-o-pisanju-diplomskog-rada-2025_26.pdf) | PDF str. 1, opće upute |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute o izradi diplomskog rada na diplomskom studiju Sanitarno inženjerstvo (MEDRI, 2025./2026.)](https://medri.uniri.hr/wp-content/uploads/2026/01/Upute-o-pisanju-diplomskog-rada-2025_26.pdf) | PDF str. 1, opće upute |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute o izradi diplomskog rada na diplomskom studiju Sanitarno inženjerstvo (MEDRI, 2025./2026.)](https://medri.uniri.hr/wp-content/uploads/2026/01/Upute-o-pisanju-diplomskog-rada-2025_26.pdf) | PDF str. 1, opće upute |
+| Veličina slova | `font-fixer` | 12 pt | [Upute o izradi diplomskog rada na diplomskom studiju Sanitarno inženjerstvo (MEDRI, 2025./2026.)](https://medri.uniri.hr/wp-content/uploads/2026/01/Upute-o-pisanju-diplomskog-rada-2025_26.pdf) | PDF str. 1, opće upute |
+| Pismo | `font-fixer` | Times New Roman | [Upute o izradi diplomskog rada na diplomskom studiju Sanitarno inženjerstvo (MEDRI, 2025./2026.)](https://medri.uniri.hr/wp-content/uploads/2026/01/Upute-o-pisanju-diplomskog-rada-2025_26.pdf) | PDF str. 1, opće upute |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -3294,6 +3717,29 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Velicina slova | `font-fixer` | 12 pt | [Uputa za oblikovanje diplomskoga rada (MEFST, 2021)](https://neuron.mefst.hr/docs/katedre/diplomski_ispit/Uputa%20za%20oblikovanje%20diplomskoga%20rada.pdf) | odj. 2 Font |
 | Prored | `line-spacing-fixer` | prored 1,5 | [Uputa za oblikovanje diplomskoga rada (MEFST, 2021)](https://neuron.mefst.hr/docs/katedre/diplomski_ispit/Uputa%20za%20oblikovanje%20diplomskoga%20rada.pdf) | odj. 2 Font |
 | Obostrano poravnanje | `alignment-fixer` | obostrano | [Uputa za oblikovanje diplomskoga rada (MEFST, 2021)](https://neuron.mefst.hr/docs/katedre/diplomski_ispit/Uputa%20za%20oblikovanje%20diplomskoga%20rada.pdf) | odj. 2 Font |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### MEFST, doktorski rad
+
+`mefst-doktorski` · status: partial · vrste rada: doctoral
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Naputak za izradu doktorskog rada (MEFST, Doktorska škola)](https://neuron.mefst.hr/docs/graduate_school/novosti/Naputak_za_izradu_doktorskog_rada.pdf?vel=74197) | PDF str. 1, prva natuknica pod naslovom Naputak za izradu doktorskog rada |
+| Preporučeni font | `font-fixer` | Times New Roman | [Naputak za izradu doktorskog rada (MEFST, Doktorska škola)](https://neuron.mefst.hr/docs/graduate_school/novosti/Naputak_za_izradu_doktorskog_rada.pdf?vel=74197) | PDF str. 1, završne natuknice |
+| Preporučena veličina slova | `font-fixer` | 12 pt | [Naputak za izradu doktorskog rada (MEFST, Doktorska škola)](https://neuron.mefst.hr/docs/graduate_school/novosti/Naputak_za_izradu_doktorskog_rada.pdf?vel=74197) | PDF str. 1, završne natuknice |
+| Preporučeni prored | `line-spacing-fixer` | prored 1,5 | [Naputak za izradu doktorskog rada (MEFST, Doktorska škola)](https://neuron.mefst.hr/docs/graduate_school/novosti/Naputak_za_izradu_doktorskog_rada.pdf?vel=74197) | PDF str. 1, završne natuknice |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### MEFST, TRIBE, doktorska disertacija
+
+`mefst-tribe-doktorski` · status: partial · vrste rada: doctoral
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Naputak za tehničku obradu doktorske disertacije (TRIBE, MEFST)](https://neuron.mefst.hr/docs/graduate_school/tribe/Nastavni%20materijali/Naputak-za-tehnicku-obradu-doktorske-disertacije.pdf?vel=87282) | PDF str. 1, točka 1. |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -3427,6 +3873,11 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Format papira A4 | `paper-size-fixer` | 21 x 29,7 cm | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
+| Font | `font-fixer` | Calibri ili Times New Roman ili Courier New ili Arial ili Bookman Old Style | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
+| Margine (najmanje 2,5 cm; izvor ima i gornju granicu 3,5 cm) | `margins-fixer` | najmanje 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
 | Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -3437,6 +3888,11 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Format papira A4 | `paper-size-fixer` | 21 x 29,7 cm | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
+| Font | `font-fixer` | Calibri ili Times New Roman ili Courier New ili Arial ili Bookman Old Style | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
+| Margine (najmanje 2,5 cm; izvor ima i gornju granicu 3,5 cm) | `margins-fixer` | najmanje 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
 | Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -3447,6 +3903,11 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Format papira A4 | `paper-size-fixer` | 21 x 29,7 cm | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
+| Font (preporuka) | `font-fixer` | Calibri ili Times New Roman ili Courier New ili Arial ili Bookman Old Style | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
+| Velicina slova (preporuka) | `font-fixer` | 12 pt | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
+| Margine (najmanje 2,5 cm; izvor ima i gornju granicu 3,5 cm) | `margins-fixer` | najmanje 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
 | Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -3492,6 +3953,19 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Velicina slova | `font-fixer` | 12 pt | [Upute za izradu završnog rada na društvenim studijima](https://www.oss.unist.hr/sites/default/files/dokumenti/o-odjelu/propisi-i-dokumenti/strucni_studiji/Upute_za_izradu_zavrsnog_rada_drustveni_studiji.pdf) | PDF str. 3 (tiskana str. 1), odjeljak '1. UVOD' |
 | Prored | `line-spacing-fixer` | prored 1,5 | [Upute za izradu završnog rada na društvenim studijima](https://www.oss.unist.hr/sites/default/files/dokumenti/o-odjelu/propisi-i-dokumenti/strucni_studiji/Upute_za_izradu_zavrsnog_rada_drustveni_studiji.pdf) | PDF str. 3 (tiskana str. 1), odjeljak '1. UVOD' |
 | Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu završnog rada na društvenim studijima](https://www.oss.unist.hr/sites/default/files/dokumenti/o-odjelu/propisi-i-dokumenti/strucni_studiji/Upute_za_izradu_zavrsnog_rada_drustveni_studiji.pdf) | PDF str. 3 (tiskana str. 1), odjeljak '1. UVOD' |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### OSS · završni rad specijalističkog diplomskog stručnog studija
+
+`oss-specijalisticki` · status: partial · vrste rada: specialist
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za izradu završnog rada (Sveučilišni odjel za stručne studije Sveučilišta u Splitu, odsjeci za elektrotehniku, strojarstvo i informacijske tehnologije, studeni 2018.)](https://www.oss.unist.hr/sites/default/files/dokumenti/o-odjelu/propisi-i-dokumenti/strucni_studiji/ELEN%20-%20Upute%20za%20izradu%20zavrsnog%20rada.pdf) | str. 3 |
+| Veličina slova | `font-fixer` | 12 pt | [Upute za izradu završnog rada (Sveučilišni odjel za stručne studije Sveučilišta u Splitu, odsjeci za elektrotehniku, strojarstvo i informacijske tehnologije, studeni 2018.)](https://www.oss.unist.hr/sites/default/files/dokumenti/o-odjelu/propisi-i-dokumenti/strucni_studiji/ELEN%20-%20Upute%20za%20izradu%20zavrsnog%20rada.pdf) | str. 3 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za izradu završnog rada (Sveučilišni odjel za stručne studije Sveučilišta u Splitu, odsjeci za elektrotehniku, strojarstvo i informacijske tehnologije, studeni 2018.)](https://www.oss.unist.hr/sites/default/files/dokumenti/o-odjelu/propisi-i-dokumenti/strucni_studiji/ELEN%20-%20Upute%20za%20izradu%20zavrsnog%20rada.pdf) | str. 3 |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za izradu završnog rada (Sveučilišni odjel za stručne studije Sveučilišta u Splitu, odsjeci za elektrotehniku, strojarstvo i informacijske tehnologije, studeni 2018.)](https://www.oss.unist.hr/sites/default/files/dokumenti/o-odjelu/propisi-i-dokumenti/strucni_studiji/ELEN%20-%20Upute%20za%20izradu%20zavrsnog%20rada.pdf) | str. 3 |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -3588,6 +4062,9 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
+| Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
+| Margine | `margins-fixer` | 3 / 3 / 3 / 3 cm (gore/desno/dolje/lijevo) | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -3655,6 +4132,10 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za prijavu i izradu završnog rada (Biološki odsjek PMF-a, listopad 2024)](https://www.pmf.unizg.hr/_download/repository/Upute%20za%20prijavu%20i%20izradu%20zavrsnog%20rada_listopad_2024%5B1%5D.pdf) | PDF str. 2, odjeljak 2. Izrada završnog rada |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za prijavu i izradu završnog rada (Biološki odsjek PMF-a, listopad 2024)](https://www.pmf.unizg.hr/_download/repository/Upute%20za%20prijavu%20i%20izradu%20zavrsnog%20rada_listopad_2024%5B1%5D.pdf) | PDF str. 2, odjeljak 2. Izrada završnog rada |
+| Veličina slova | `font-fixer` | 11 ili 12 pt | [Upute za prijavu i izradu završnog rada (Biološki odsjek PMF-a, listopad 2024)](https://www.pmf.unizg.hr/_download/repository/Upute%20za%20prijavu%20i%20izradu%20zavrsnog%20rada_listopad_2024%5B1%5D.pdf) | PDF str. 2, odjeljak 2. Izrada završnog rada |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za prijavu i izradu završnog rada (Biološki odsjek PMF-a, listopad 2024)](https://www.pmf.unizg.hr/_download/repository/Upute%20za%20prijavu%20i%20izradu%20zavrsnog%20rada_listopad_2024%5B1%5D.pdf) | PDF str. 2, odjeljak 2. Izrada završnog rada |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -3665,6 +4146,10 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Veličina slova | `font-fixer` | 12 pt | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
+| Margine (tijelo rada) | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | uvodni dio, prije odjeljka 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -3731,6 +4216,9 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Obitelj fonta | `font-fixer` | Times New Roman | [Upute i predložak za pisanje i opremu Seminara III (Geološki odsjek PMF-a, ažurirano 2024)](https://www.pmf.unizg.hr/_download/repository/PMF-GO2023_Upute_i_predlozak-Seminar_3.pdf) | PDF str. 5 |
+| Veličina slova | `font-fixer` | 12 pt | [Upute i predložak za pisanje i opremu Seminara III (Geološki odsjek PMF-a, ažurirano 2024)](https://www.pmf.unizg.hr/_download/repository/PMF-GO2023_Upute_i_predlozak-Seminar_3.pdf) | PDF str. 5 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute i predložak za pisanje i opremu Seminara III (Geološki odsjek PMF-a, ažurirano 2024)](https://www.pmf.unizg.hr/_download/repository/PMF-GO2023_Upute_i_predlozak-Seminar_3.pdf) | PDF str. 5 |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -3741,6 +4229,9 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Obitelj fonta | `font-fixer` | Times New Roman | [Upute i predložak za pisanje i opremu Seminara III (Geološki odsjek PMF-a, ažurirano 2024)](https://www.pmf.unizg.hr/_download/repository/PMF-GO2023_Upute_i_predlozak-Seminar_3.pdf) | PDF str. 5, odjeljak Uvod |
+| Veličina slova | `font-fixer` | 12 pt | [Upute i predložak za pisanje i opremu Seminara III (Geološki odsjek PMF-a, ažurirano 2024)](https://www.pmf.unizg.hr/_download/repository/PMF-GO2023_Upute_i_predlozak-Seminar_3.pdf) | PDF str. 5, odjeljak Uvod |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute i predložak za pisanje i opremu Seminara III (Geološki odsjek PMF-a, ažurirano 2024)](https://www.pmf.unizg.hr/_download/repository/PMF-GO2023_Upute_i_predlozak-Seminar_3.pdf) | PDF str. 5, odjeljak Uvod |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -4032,6 +4523,20 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
+#### Pravni fakultet Osijek, doktorska disertacija
+
+`pravos-doktorski` · status: partial · vrste rada: doctoral
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za oblikovanje doktorske disertacije, Poslijediplomski sveucilisni (doktorski) studij Pravo (Pravni fakultet Osijek)](https://www.pravos.unios.hr/wp-content/plugins/ciceroscope/download.php?file=5235) | PDF str. 1 |
+| Font | `font-fixer` | Times New Roman | [Upute za oblikovanje doktorske disertacije, Poslijediplomski sveucilisni (doktorski) studij Pravo (Pravni fakultet Osijek)](https://www.pravos.unios.hr/wp-content/plugins/ciceroscope/download.php?file=5235) | PDF str. 1 |
+| Velicina slova | `font-fixer` | 12 pt | [Upute za oblikovanje doktorske disertacije, Poslijediplomski sveucilisni (doktorski) studij Pravo (Pravni fakultet Osijek)](https://www.pravos.unios.hr/wp-content/plugins/ciceroscope/download.php?file=5235) | PDF str. 1 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za oblikovanje doktorske disertacije, Poslijediplomski sveucilisni (doktorski) studij Pravo (Pravni fakultet Osijek)](https://www.pravos.unios.hr/wp-content/plugins/ciceroscope/download.php?file=5235) | PDF str. 1 |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za oblikovanje doktorske disertacije, Poslijediplomski sveucilisni (doktorski) studij Pravo (Pravni fakultet Osijek)](https://www.pravos.unios.hr/wp-content/plugins/ciceroscope/download.php?file=5235) | PDF str. 1 |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
 #### Pravni fakultet Osijek, završni rad
 
 `pravos-zavrsni` · status: partial · vrste rada: final
@@ -4068,6 +4573,9 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
+| Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
+| Margine | `margins-fixer` | 3 / 3 / 3 / 3 cm (gore/desno/dolje/lijevo) | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -4185,6 +4693,10 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Veličina slova | `font-fixer` | 12 pt | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
+| Margine (tijelo rada) | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | uvodni dio, prije odjeljka 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -4211,6 +4723,11 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Font | `font-fixer` | Times New Roman | [Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)](https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf) | PDF str. 4 (tiskani broj 3), pogl. 2. Tehnicke upute za izradu pisanog dijela rada |
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)](https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf) | PDF str. 4 (tiskani broj 3), pogl. 2. Tehnicke upute za izradu pisanog dijela rada |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)](https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf) | PDF str. 4 (tiskani broj 3), pogl. 2. Tehnicke upute za izradu pisanog dijela rada |
+| Margine (lijeva asimetricna) | `margins-fixer` | 2 / 2 / 2 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)](https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf) | PDF str. 4 (tiskani broj 3), pogl. 2. Tehnicke upute za izradu pisanog dijela rada |
+| Poravnanje na obje strane | `alignment-fixer` | obostrano | [Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)](https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf) | PDF str. 4 (tiskani broj 3), pogl. 2. Tehnicke upute za izradu pisanog dijela rada |
 | Velika slova naslova | `heading-case-fixer` | velika slova, razine 1<br><sub>Trazi izricitu privolu (mijenja autorov tekst ili strukturu).</sub> |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -4221,6 +4738,9 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
+| Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
+| Margine | `margins-fixer` | 3 / 3 / 3 / 3 cm (gore/desno/dolje/lijevo) | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -4231,6 +4751,11 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Font | `font-fixer` | Times New Roman | [Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)](https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf) | PDF str. 4 (tiskani broj 3), pogl. 2. Tehnicke upute za izradu pisanog dijela rada |
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)](https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf) | PDF str. 4 (tiskani broj 3), pogl. 2. Tehnicke upute za izradu pisanog dijela rada |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)](https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf) | PDF str. 4 (tiskani broj 3), pogl. 2. Tehnicke upute za izradu pisanog dijela rada |
+| Margine (lijeva asimetricna) | `margins-fixer` | 2 / 2 / 2 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)](https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf) | PDF str. 4 (tiskani broj 3), pogl. 2. Tehnicke upute za izradu pisanog dijela rada |
+| Poravnanje na obje strane | `alignment-fixer` | obostrano | [Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)](https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf) | PDF str. 4 (tiskani broj 3), pogl. 2. Tehnicke upute za izradu pisanog dijela rada |
 | Velika slova naslova | `heading-case-fixer` | velika slova, razine 1<br><sub>Trazi izricitu privolu (mijenja autorov tekst ili strukturu).</sub> |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -4457,6 +4982,11 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Font | `font-fixer` | Arial ili Times New Roman ili Calibri | [Upute za izradu zavrsnoga i diplomskoga rada (Fakultet sumarstva i drvne tehnologije, 2024)](https://www.sumfak.unizg.hr/site/assets/files/3498/upute_za_izradu_zavrsnoga_i_diplomskoga_rada.docx) | odjeljak Preporuke za tehnicko oblikovanje rada (docx bez stranica) |
+| Velicina slova (11 ili 12 pt) | `font-fixer` | 11 ili 12 pt | [Upute za izradu zavrsnoga i diplomskoga rada (Fakultet sumarstva i drvne tehnologije, 2024)](https://www.sumfak.unizg.hr/site/assets/files/3498/upute_za_izradu_zavrsnoga_i_diplomskoga_rada.docx) | odjeljak Preporuke za tehnicko oblikovanje rada (docx bez stranica) |
+| Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu zavrsnoga i diplomskoga rada (Fakultet sumarstva i drvne tehnologije, 2024)](https://www.sumfak.unizg.hr/site/assets/files/3498/upute_za_izradu_zavrsnoga_i_diplomskoga_rada.docx) | odjeljak Preporuke za tehnicko oblikovanje rada (docx bez stranica) |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu zavrsnoga i diplomskoga rada (Fakultet sumarstva i drvne tehnologije, 2024)](https://www.sumfak.unizg.hr/site/assets/files/3498/upute_za_izradu_zavrsnoga_i_diplomskoga_rada.docx) | odjeljak Preporuke za tehnicko oblikovanje rada (docx bez stranica) |
+| Obostrano poravnanje (justify) | `alignment-fixer` | obostrano | [Upute za izradu zavrsnoga i diplomskoga rada (Fakultet sumarstva i drvne tehnologije, 2024)](https://www.sumfak.unizg.hr/site/assets/files/3498/upute_za_izradu_zavrsnoga_i_diplomskoga_rada.docx) | odjeljak Preporuke za tehnicko oblikovanje rada (docx bez stranica) |
 | Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za izradu zavrsnoga i diplomskoga rada (Fakultet sumarstva i drvne tehnologije, 2024)](https://www.sumfak.unizg.hr/site/assets/files/3498/upute_za_izradu_zavrsnoga_i_diplomskoga_rada.docx) | odjeljak Diplomski rad |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
@@ -4468,6 +4998,10 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Veličina slova | `font-fixer` | 12 pt | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
+| Margine (tijelo rada) | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | uvodni dio, prije odjeljka 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -4478,6 +5012,11 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Font | `font-fixer` | Arial ili Times New Roman ili Calibri | [Upute za izradu zavrsnoga i diplomskoga rada (Fakultet sumarstva i drvne tehnologije, 2024)](https://www.sumfak.unizg.hr/site/assets/files/3498/upute_za_izradu_zavrsnoga_i_diplomskoga_rada.docx) | odjeljak Preporuke za tehnicko oblikovanje rada (docx bez stranica) |
+| Velicina slova (11 ili 12 pt) | `font-fixer` | 11 ili 12 pt | [Upute za izradu zavrsnoga i diplomskoga rada (Fakultet sumarstva i drvne tehnologije, 2024)](https://www.sumfak.unizg.hr/site/assets/files/3498/upute_za_izradu_zavrsnoga_i_diplomskoga_rada.docx) | odjeljak Preporuke za tehnicko oblikovanje rada (docx bez stranica) |
+| Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu zavrsnoga i diplomskoga rada (Fakultet sumarstva i drvne tehnologije, 2024)](https://www.sumfak.unizg.hr/site/assets/files/3498/upute_za_izradu_zavrsnoga_i_diplomskoga_rada.docx) | odjeljak Preporuke za tehnicko oblikovanje rada (docx bez stranica) |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu zavrsnoga i diplomskoga rada (Fakultet sumarstva i drvne tehnologije, 2024)](https://www.sumfak.unizg.hr/site/assets/files/3498/upute_za_izradu_zavrsnoga_i_diplomskoga_rada.docx) | odjeljak Preporuke za tehnicko oblikovanje rada (docx bez stranica) |
+| Obostrano poravnanje (justify) | `alignment-fixer` | obostrano | [Upute za izradu zavrsnoga i diplomskoga rada (Fakultet sumarstva i drvne tehnologije, 2024)](https://www.sumfak.unizg.hr/site/assets/files/3498/upute_za_izradu_zavrsnoga_i_diplomskoga_rada.docx) | odjeljak Preporuke za tehnicko oblikovanje rada (docx bez stranica) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -4637,6 +5176,11 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za pisanje studentskih radova (seminarski, završni i diplomski) na Odsjeku za kulturu, medije i menadžment (AUK Osijek)](http://www.uaos.unios.hr/wp-content/uploads/2019/10/Upute-za-pisanje-studentskih-radova.docx) | 1. Opće upute, Format |
+| Margine (2,5 cm, osim naslovnice) | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za pisanje studentskih radova (seminarski, završni i diplomski) na Odsjeku za kulturu, medije i menadžment (AUK Osijek)](http://www.uaos.unios.hr/wp-content/uploads/2019/10/Upute-za-pisanje-studentskih-radova.docx) | 1. Opće upute, Format |
+| Vrsta slova | `font-fixer` | Times New Roman | [Upute za pisanje studentskih radova (seminarski, završni i diplomski) na Odsjeku za kulturu, medije i menadžment (AUK Osijek)](http://www.uaos.unios.hr/wp-content/uploads/2019/10/Upute-za-pisanje-studentskih-radova.docx) | 1. Opće upute, Format |
+| Velicina slova (tekst 12; naslovi 14) | `font-fixer` | 12 pt | [Upute za pisanje studentskih radova (seminarski, završni i diplomski) na Odsjeku za kulturu, medije i menadžment (AUK Osijek)](http://www.uaos.unios.hr/wp-content/uploads/2019/10/Upute-za-pisanje-studentskih-radova.docx) | 1. Opće upute, Format |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje studentskih radova (seminarski, završni i diplomski) na Odsjeku za kulturu, medije i menadžment (AUK Osijek)](http://www.uaos.unios.hr/wp-content/uploads/2019/10/Upute-za-pisanje-studentskih-radova.docx) | 1. Opće upute, Format |
 | Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -4905,6 +5449,11 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute o izradi i opremanju doktorskih radova Sveucilista Sjever (Obrazac 12)](https://www.unin.hr/wp-content/uploads/Obrazac-12-Upute-za-oblikovanje-doktorske-disertacije-3-1.docx) | odjeljak 4. Graficko opremanje doktorskog rada - monografija (Obrazac 12) |
+| Font | `font-fixer` | Times New Roman | [Upute o izradi i opremanju doktorskih radova Sveucilista Sjever (Obrazac 12)](https://www.unin.hr/wp-content/uploads/Obrazac-12-Upute-za-oblikovanje-doktorske-disertacije-3-1.docx) | odjeljak 8. Tehnicka obrada doktorskog rada, Postavke stranice (Obrazac 12) |
+| Velicina slova | `font-fixer` | 12 pt | [Upute o izradi i opremanju doktorskih radova Sveucilista Sjever (Obrazac 12)](https://www.unin.hr/wp-content/uploads/Obrazac-12-Upute-za-oblikovanje-doktorske-disertacije-3-1.docx) | odjeljak 8. Tehnicka obrada doktorskog rada, Postavke stranice (Obrazac 12) |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute o izradi i opremanju doktorskih radova Sveucilista Sjever (Obrazac 12)](https://www.unin.hr/wp-content/uploads/Obrazac-12-Upute-za-oblikovanje-doktorske-disertacije-3-1.docx) | odjeljak 8. Tehnicka obrada doktorskog rada, Postavke stranice (Obrazac 12) |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute o izradi i opremanju doktorskih radova Sveucilista Sjever (Obrazac 12)](https://www.unin.hr/wp-content/uploads/Obrazac-12-Upute-za-oblikovanje-doktorske-disertacije-3-1.docx) | odjeljak 8. Tehnicka obrada doktorskog rada, Postavke stranice (Obrazac 12) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -5082,6 +5631,11 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Vrsta slova | `font-fixer` | Times New Roman | [Upute za izradu seminarskog rada (Odjel za francuske i frankofonske studije, Zadar)](https://ffs.unizd.hr/Portals/16/Upute_za_izradu_seminarskog_rada-2023.pdf) | PDF str. 5 |
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu seminarskog rada (Odjel za francuske i frankofonske studije, Zadar)](https://ffs.unizd.hr/Portals/16/Upute_za_izradu_seminarskog_rada-2023.pdf) | PDF str. 5 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za izradu seminarskog rada (Odjel za francuske i frankofonske studije, Zadar)](https://ffs.unizd.hr/Portals/16/Upute_za_izradu_seminarskog_rada-2023.pdf) | PDF str. 5 |
+| Margine | `margins-fixer` | 2,54 / 2,54 / 2,54 / 2,54 cm (gore/desno/dolje/lijevo) | [Upute za izradu seminarskog rada (Odjel za francuske i frankofonske studije, Zadar)](https://ffs.unizd.hr/Portals/16/Upute_za_izradu_seminarskog_rada-2023.pdf) | PDF str. 5 |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za izradu seminarskog rada (Odjel za francuske i frankofonske studije, Zadar)](https://ffs.unizd.hr/Portals/16/Upute_za_izradu_seminarskog_rada-2023.pdf) | PDF str. 5 |
 | Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
@@ -5475,6 +6029,11 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Font | `font-fixer` | Times New Roman | [Oblikovanje završnog specijalističkog rada (Veterinarski fakultet Sveučilišta u Zagrebu)](https://www.vef.unizg.hr/wp-content/uploads/2018/07/oblikovanje_zavrsnog_specijalistickog_rada.pdf) | PDF, str. 1, uvodni odlomak |
+| Veličina slova | `font-fixer` | 12 pt | [Oblikovanje završnog specijalističkog rada (Veterinarski fakultet Sveučilišta u Zagrebu)](https://www.vef.unizg.hr/wp-content/uploads/2018/07/oblikovanje_zavrsnog_specijalistickog_rada.pdf) | PDF, str. 1, uvodni odlomak |
+| Prored | `line-spacing-fixer` | prored 2 | [Oblikovanje završnog specijalističkog rada (Veterinarski fakultet Sveučilišta u Zagrebu)](https://www.vef.unizg.hr/wp-content/uploads/2018/07/oblikovanje_zavrsnog_specijalistickog_rada.pdf) | PDF, str. 1, uvodni odlomak |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Oblikovanje završnog specijalističkog rada (Veterinarski fakultet Sveučilišta u Zagrebu)](https://www.vef.unizg.hr/wp-content/uploads/2018/07/oblikovanje_zavrsnog_specijalistickog_rada.pdf) | PDF, str. 1, uvodni odlomak |
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Oblikovanje završnog specijalističkog rada (Veterinarski fakultet Sveučilišta u Zagrebu)](https://www.vef.unizg.hr/wp-content/uploads/2018/07/oblikovanje_zavrsnog_specijalistickog_rada.pdf) | PDF, str. 1, uvodni odlomak |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -5681,6 +6240,19 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Velicina slova | `font-fixer` | 12 pt | [Pravilnik o završnom radu i diplomskom radu (Veleučilište „Nikola Tesla” u Gospiću, veljača 2025.)](https://velegs-nikolatesla.hr/pravilnici/Pravilnik%20o%20zavrsnom%20radu%202025.pdf) | Članak 30. (PDF str. 8), odjeljak '4.1. Način pisanja završnog rada/diplomskog rada' |
 | Prored | `line-spacing-fixer` | prored 1,5 | [Pravilnik o završnom radu i diplomskom radu (Veleučilište „Nikola Tesla” u Gospiću, veljača 2025.)](https://velegs-nikolatesla.hr/pravilnici/Pravilnik%20o%20zavrsnom%20radu%202025.pdf) | Članak 30. (PDF str. 8), odjeljak '4.1. Način pisanja završnog rada/diplomskog rada' |
 | Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 3 cm (gore/desno/dolje/lijevo) | [Pravilnik o završnom radu i diplomskom radu (Veleučilište „Nikola Tesla” u Gospiću, veljača 2025.)](https://velegs-nikolatesla.hr/pravilnici/Pravilnik%20o%20zavrsnom%20radu%202025.pdf) | Članak 30. (PDF str. 8), odjeljak '4.1. Način pisanja završnog rada/diplomskog rada' |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### Veleuciliste Nikola Tesla u Gospicu, seminarski rad
+
+`vnt-seminarski` · status: partial · vrste rada: seminar
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu seminarskog rada (Veleuciliste Nikola Tesla u Gospicu, 2012.)](https://www.velegs-nikolatesla.hr/pravilnici/Upute%20za%20izradu%20seminarskih%20i%20zavr%C5%A1nih%20radova.pdf) | PDF str. 2 |
+| Vrsta slova | `font-fixer` | Times New Roman | [Upute za izradu seminarskog rada (Veleuciliste Nikola Tesla u Gospicu, 2012.)](https://www.velegs-nikolatesla.hr/pravilnici/Upute%20za%20izradu%20seminarskih%20i%20zavr%C5%A1nih%20radova.pdf) | PDF str. 2 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za izradu seminarskog rada (Veleuciliste Nikola Tesla u Gospicu, 2012.)](https://www.velegs-nikolatesla.hr/pravilnici/Upute%20za%20izradu%20seminarskih%20i%20zavr%C5%A1nih%20radova.pdf) | PDF str. 2 |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za izradu seminarskog rada (Veleuciliste Nikola Tesla u Gospicu, 2012.)](https://www.velegs-nikolatesla.hr/pravilnici/Upute%20za%20izradu%20seminarskih%20i%20zavr%C5%A1nih%20radova.pdf) | PDF str. 2 |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -5979,6 +6551,11 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Font | `font-fixer` | Arial ili Times New Roman | [Upute za pisanje zavrsnih/diplomskih radova - Strojarski odjel (Veleuciliste u Karlovcu, 2025)](https://www.vuka.hr/_download/repository/UPUTE%20STROJARSKI%20ODJEL%202025.pdf) | PDF str. 3 |
+| Velicina slova | `font-fixer` | 12 pt | [Upute za pisanje zavrsnih/diplomskih radova - Strojarski odjel (Veleuciliste u Karlovcu, 2025)](https://www.vuka.hr/_download/repository/UPUTE%20STROJARSKI%20ODJEL%202025.pdf) | PDF str. 3 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje zavrsnih/diplomskih radova - Strojarski odjel (Veleuciliste u Karlovcu, 2025)](https://www.vuka.hr/_download/repository/UPUTE%20STROJARSKI%20ODJEL%202025.pdf) | PDF str. 4 |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za pisanje zavrsnih/diplomskih radova - Strojarski odjel (Veleuciliste u Karlovcu, 2025)](https://www.vuka.hr/_download/repository/UPUTE%20STROJARSKI%20ODJEL%202025.pdf) | PDF str. 4 |
+| Format papira A4 | `paper-size-fixer` | 21 x 29,7 cm | [Upute za pisanje zavrsnih/diplomskih radova - Strojarski odjel (Veleuciliste u Karlovcu, 2025)](https://www.vuka.hr/_download/repository/UPUTE%20STROJARSKI%20ODJEL%202025.pdf) | PDF str. 3 |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -5989,6 +6566,11 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
+| Font | `font-fixer` | Arial ili Times New Roman | [Upute za pisanje zavrsnih/diplomskih radova - Strojarski odjel (Veleuciliste u Karlovcu, 2025)](https://www.vuka.hr/_download/repository/UPUTE%20STROJARSKI%20ODJEL%202025.pdf) | PDF str. 3 |
+| Velicina slova | `font-fixer` | 12 pt | [Upute za pisanje zavrsnih/diplomskih radova - Strojarski odjel (Veleuciliste u Karlovcu, 2025)](https://www.vuka.hr/_download/repository/UPUTE%20STROJARSKI%20ODJEL%202025.pdf) | PDF str. 3 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje zavrsnih/diplomskih radova - Strojarski odjel (Veleuciliste u Karlovcu, 2025)](https://www.vuka.hr/_download/repository/UPUTE%20STROJARSKI%20ODJEL%202025.pdf) | PDF str. 4 |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za pisanje zavrsnih/diplomskih radova - Strojarski odjel (Veleuciliste u Karlovcu, 2025)](https://www.vuka.hr/_download/repository/UPUTE%20STROJARSKI%20ODJEL%202025.pdf) | PDF str. 4 |
+| Format papira A4 | `paper-size-fixer` | 21 x 29,7 cm | [Upute za pisanje zavrsnih/diplomskih radova - Strojarski odjel (Veleuciliste u Karlovcu, 2025)](https://www.vuka.hr/_download/repository/UPUTE%20STROJARSKI%20ODJEL%202025.pdf) | PDF str. 3 |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -6185,45 +6767,18 @@ nametali vrijednost koju fakultet nije propisao.
 - `alu-grafika-diplomski` (Akademija likovnih umjetnosti, Grafički odsjek, diplomski rad)
 - `alu-nastavnicki-diplomski` (Akademija likovnih umjetnosti, Nastavnički odsjek, diplomski rad)
 - `alu-novi-mediji-diplomski` (Akademija likovnih umjetnosti, Odsjek za animirani film i nove medije, diplomski rad)
-- `cps-ekoinzenjerstvo-specijalisticki` (CPS · Ekoinženjerstvo · završni rad)
 - `dizajn-diplomski` (Studij dizajna (Arhitektonski fakultet), diplomski rad)
 - `ebus-diplomski` (Europska poslovna skola Zagreb, diplomski (specijalisticki) rad)
 - `ebus-zavrsni` (Europska poslovna skola Zagreb, zavrsni rad)
 - `efri-specijalisticki` (EFRI · sveučilišni specijalistički rad)
-- `efst-seminarski` (EFST, seminarski rad)
-- `efst-specijalisticki` (EFST · sveučilišni specijalistički rad)
-- `fazos-doktorski` (FAZOS Osijek, doktorski rad (monografija))
 - `fer-seminarski` (Fakultet elektrotehnike i računarstva (kolegij Seminar), seminarski rad)
-- `ffos-jezikoslovlje-doktorski` (Filozofski fakultet Osijek (doktorski studij Jezikoslovlje), doktorski rad)
-- `ffos-knjizevnost-doktorski` (Filozofski fakultet Osijek (doktorski studij Knjizevnost i kulturni identitet), doktorski rad)
-- `ffos-pedagogija-doktorski` (Filozofski fakultet Osijek (doktorski studij Pedagogija i kultura suvremene skole), doktorski rad)
 - `ffri-pedagogija-seminarski` (FFRI, Odsjek za pedagogiju, seminarski rad)
-- `ffzg-etnologija-seminarski` (Filozofski fakultet (Odsjek za etnologiju i kulturnu antropologiju), seminarski rad)
-- `ffzg-skandinavistika-seminarski` (Filozofski fakultet (Odsjek za skandinavistiku), seminarski rad)
-- `ffzg-svedski-zavrsni` (FFZG, švedski jezik i kultura, prijediplomski završni rad)
-- `fgag-doktorski` (Fakultet gradevinarstva, arhitekture i geodezije u Splitu, doktorski rad)
-- `foozos-vuoou-specijalisticki` (FOOZOS · Vođenje i upravljanje odgojno-obrazovnim ustanovama · specijalistički rad)
 - `fpzg-novinarstvo-zavrsni-av` (FPZG · prijediplomsko Novinarstvo · završni rad · audiovizualni)
-- `fsb-polimeri-seminarski` (Fakultet strojarstva i brodogradnje (Katedra za preradu polimera), seminarski rad)
-- `fsb-specijalisticki` (FSB · završni rad poslijediplomskog specijalističkog studija)
 - `geof-opci-akademski-rad` (GEOF · opći akademski rad (seminar/projekt))
-- `grad-specijalisticki` (GRAD · sveučilišni specijalistički rad)
 - `hig-zavrsni` (Hotelijerstvo i gastronomija, završni rad)
-- `hks-medicinski-specijalisticki` (HKS Medicinski fakultet · sveučilišni specijalistički rad)
-- `kifst-doktorski` (Kineziolosi fakultet u Splitu, doktorski rad)
-- `logri-seminarski` (LOGRI, studentski seminarski radovi)
-- `medri-doktorski` (MEDRI · Doktorska škola · doktorski rad)
-- `medri-menadzment-zdravstvo-specijalisticki` (MEDRI · PSS Menadžment u zdravstvu · završni rad)
-- `medri-promocija-zdravlja-specijalisticki` (MEDRI · PSS Promocija zdravlja i prevencija ovisnosti · završni rad)
-- `medri-psihijatrija-specijalisticki` (MEDRI · PSS Psihijatrija · završni rad)
-- `medri-sanitarno-diplomski` (MEDRI, Sanitarno inženjerstvo, diplomski rad)
-- `mefst-doktorski` (MEFST, doktorski rad)
-- `mefst-tribe-doktorski` (MEFST, TRIBE, doktorska disertacija)
-- `oss-specijalisticki` (OSS · završni rad specijalističkog diplomskog stručnog studija)
 - `par-diplomski` (Veleučilište PAR, diplomski rad)
 - `par-zavrsni` (Veleučilište PAR, završni rad)
 - `pfri-seminarski` (PFRI, seminarski rad (nastavni materijal))
-- `pravos-doktorski` (Pravni fakultet Osijek, doktorska disertacija)
 - `pravos-radno-pravo-seminarski` (Pravni fakultet Osijek, seminar iz radnog i socijalnog prava (kolegij))
 - `pravst-diplomski` (Pravni Split, diplomski rad)
 - `pravst-zavrsni` (Pravni Split, završni rad)
@@ -6243,5 +6798,4 @@ nametali vrijednost koju fakultet nije propisao.
 - `unizd-rusistika-diplomski` (Zadar - Rusistika, diplomski rad)
 - `unizd-sociologija-zavrsni` (Zadar - Sociologija, završni rad)
 - `vevu-fizioterapija-seminarski` (Veleuciliste u Vukovaru, seminarski rad (Fizioterapija))
-- `vnt-seminarski` (Veleuciliste Nikola Tesla u Gospicu, seminarski rad)
 

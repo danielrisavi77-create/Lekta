@@ -23,7 +23,9 @@
       "verifiedBy": "Daniel Risavi",
       "lastVerified": "2026-12-09",
       "verifiedHash": "cac6d3a4f75fc3e1c51c0810664ecef6df693076689f424e4c1db4b004cca359",
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "paper-size-fixer"
     },
     {
       "ruleId": "mefst-tribe-doktorski--page-numbers",

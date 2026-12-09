@@ -153,7 +153,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "note": "Nalog vlasnika u sesiji 2026-12-09 (odluka 4): \"Boduj i FFOS po novom pravilniku\"; odluka 1: vrijedi najnoviji izvor jednakog ili viseg autoriteta. Pravilnik je fakultetski akt i vrijedi za sve zavrsne i diplomske radove FFOS-a; cl. 8(1): \"Završni i diplomski rad potrebno je pisati prema uputama na kraju ovoga Pravilnika i prema uputama mentora.\" OCR prijepis snimke pripremio je i vizualno provjerio agent po nalogu vlasnika od 2026-12-09 (odluka 4): svaka citirana recenica usporedjena je s renderom stranice PDF-a.  Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba, \"ti si dovoljan\"). Citat je doslovan podniz jednog odlomka OCR prijepisa (ocrTranscript u registru); vlasnik potvrdjuje pri spajanju."
+      "note": "Nalog vlasnika u sesiji 2026-12-09 (odluka 4): \"Boduj i FFOS po novom pravilniku\"; odluka 1: vrijedi najnoviji izvor jednakog ili viseg autoriteta. Pravilnik je fakultetski akt i vrijedi za sve zavrsne i diplomske radove FFOS-a; cl. 8(1): \"Završni i diplomski rad potrebno je pisati prema uputama na kraju ovoga Pravilnika i prema uputama mentora.\" OCR prijepis snimke pripremio je i vizualno provjerio agent po nalogu vlasnika od 2026-12-09 (odluka 4): svaka citirana recenica usporedjena je s renderom stranice PDF-a.  Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba, \"ti si dovoljan\"). Citat je doslovan podniz jednog odlomka OCR prijepisa (ocrTranscript u registru); vlasnik potvrdjuje pri spajanju.",
+      "autoFixable": true,
+      "fixerId": "paper-size-fixer"
     },
     {
       "ruleId": "ffos-povijest-diplomski--margins-pravilnik-2025",

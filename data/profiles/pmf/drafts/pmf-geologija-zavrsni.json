@@ -24,7 +24,9 @@
       "reviewedBy": null,
       "confirmedVia": null,
       "verifiedHash": "cc43ac08aa0d46a195af63c1dfaeb7faa1ac7c64d63508fa8e973a920e9527a1",
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "pmf-geologija-zavrsni--font-size",
@@ -49,7 +51,9 @@
       "reviewedBy": null,
       "confirmedVia": null,
       "verifiedHash": "cc43ac08aa0d46a195af63c1dfaeb7faa1ac7c64d63508fa8e973a920e9527a1",
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "pmf-geologija-zavrsni--line-spacing",
@@ -72,7 +76,9 @@
       "reviewedBy": null,
       "confirmedVia": null,
       "verifiedHash": "cc43ac08aa0d46a195af63c1dfaeb7faa1ac7c64d63508fa8e973a920e9527a1",
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer"
     },
     {
       "ruleId": "pmf-geologija-zavrsni--page-number-start-at-intro",

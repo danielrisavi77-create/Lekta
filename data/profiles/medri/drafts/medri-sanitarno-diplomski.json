@@ -23,7 +23,9 @@
       "verifiedBy": "Daniel Risavi",
       "lastVerified": "2026-12-09",
       "verifiedHash": "b9463695ff4eb36af2400a80fc37d6ad41801e21f0c992dd404b9648b572c61c",
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "paper-size-fixer"
     },
     {
       "ruleId": "medri-sanitarno-diplomski--margins",
@@ -49,7 +51,9 @@
       "verifiedBy": "Daniel Risavi",
       "lastVerified": "2026-12-09",
       "verifiedHash": "b9463695ff4eb36af2400a80fc37d6ad41801e21f0c992dd404b9648b572c61c",
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "margins-fixer"
     },
     {
       "ruleId": "medri-sanitarno-diplomski--line-spacing",
@@ -70,7 +74,9 @@
       "verifiedBy": "Daniel Risavi",
       "lastVerified": "2026-12-09",
       "verifiedHash": "b9463695ff4eb36af2400a80fc37d6ad41801e21f0c992dd404b9648b572c61c",
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer"
     },
     {
       "ruleId": "medri-sanitarno-diplomski--font-size",
@@ -93,7 +99,9 @@
       "verifiedBy": "Daniel Risavi",
       "lastVerified": "2026-12-09",
       "verifiedHash": "b9463695ff4eb36af2400a80fc37d6ad41801e21f0c992dd404b9648b572c61c",
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "medri-sanitarno-diplomski--font",
@@ -116,7 +124,9 @@
       "verifiedBy": "Daniel Risavi",
       "lastVerified": "2026-12-09",
       "verifiedHash": "b9463695ff4eb36af2400a80fc37d6ad41801e21f0c992dd404b9648b572c61c",
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "medri-sanitarno-diplomski--page-numbers",

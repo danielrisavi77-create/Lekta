@@ -26,7 +26,9 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "confirmedVia": null,
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1; izvor kaze preporuka, modalitet obligation po odluci vlasnika."
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1; izvor kaze preporuka, modalitet obligation po odluci vlasnika.",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "ffzg-svedski-zavrsni--font-size",
@@ -51,7 +53,9 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "confirmedVia": null,
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "ffzg-svedski-zavrsni--line-spacing",
@@ -74,7 +78,9 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "confirmedVia": null,
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer"
     },
     {
       "ruleId": "ffzg-svedski-zavrsni--margins",
@@ -102,7 +108,9 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "confirmedVia": null,
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "margins-fixer"
     },
     {
       "ruleId": "ffzg-svedski-zavrsni--required-abstracts",

@@ -23,7 +23,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2).",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "efst-seminarski--font-size",
@@ -45,7 +47,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2).",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "efst-seminarski--line-spacing",
@@ -67,7 +71,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2).",
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer"
     },
     {
       "ruleId": "efst-seminarski--justify",
@@ -89,7 +95,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2).",
+      "autoFixable": true,
+      "fixerId": "alignment-fixer"
     },
     {
       "ruleId": "efst-seminarski--margins",
@@ -116,7 +124,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2).",
+      "autoFixable": true,
+      "fixerId": "margins-fixer"
     },
     {
       "ruleId": "efst-seminarski--page-count",

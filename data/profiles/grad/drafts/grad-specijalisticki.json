@@ -24,7 +24,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "human",
-      "note": "Izvor nije PDF: sourcePage je lokator odjeljka, citat je podniz jednog odlomka teksta snimke. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
+      "note": "Izvor nije PDF: sourcePage je lokator odjeljka, citat je podniz jednog odlomka teksta snimke. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika.",
+      "autoFixable": true,
+      "fixerId": "paper-size-fixer"
     },
     {
       "ruleId": "grad-specijalisticki--margins",
@@ -51,7 +53,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "verifiedHash": "72aa174ed1ab95c542351c92281fe51f85f52be413846371f15815461a190e0e"
+      "verifiedHash": "72aa174ed1ab95c542351c92281fe51f85f52be413846371f15815461a190e0e",
+      "autoFixable": true,
+      "fixerId": "margins-fixer"
     },
     {
       "ruleId": "grad-specijalisticki--font",
@@ -75,7 +79,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "human",
-      "note": "Izvor nije PDF: sourcePage je lokator odjeljka, citat je podniz jednog odlomka teksta snimke. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
+      "note": "Izvor nije PDF: sourcePage je lokator odjeljka, citat je podniz jednog odlomka teksta snimke. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika.",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "grad-specijalisticki--font-size",
@@ -99,7 +105,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "human",
-      "note": "Izvor nije PDF: sourcePage je lokator odjeljka, citat je podniz jednog odlomka teksta snimke. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
+      "note": "Izvor nije PDF: sourcePage je lokator odjeljka, citat je podniz jednog odlomka teksta snimke. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika.",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "grad-specijalisticki--line-spacing",
@@ -121,7 +129,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "human",
-      "note": "Izvor nije PDF: sourcePage je lokator odjeljka, citat je podniz jednog odlomka teksta snimke. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
+      "note": "Izvor nije PDF: sourcePage je lokator odjeljka, citat je podniz jednog odlomka teksta snimke. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika.",
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer"
     },
     {
       "ruleId": "grad-specijalisticki--page-numbers",

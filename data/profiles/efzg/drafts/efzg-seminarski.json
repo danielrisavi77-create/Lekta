@@ -124,7 +124,9 @@
       "lastVerified": "2026-12-09",
       "verifiedHash": "87142ff678165e2b9e42dbc36b7dceed0025f91d0da242859e11d5397f2ae044",
       "modality": "obligation",
-      "modalitySource": "human"
+      "modalitySource": "human",
+      "autoFixable": true,
+      "fixerId": "paper-size-fixer"
     },
     {
       "ruleId": "efzg-seminarski--font-size-pravilnik-2011",
@@ -147,7 +149,9 @@
       "lastVerified": "2026-12-09",
       "verifiedHash": "87142ff678165e2b9e42dbc36b7dceed0025f91d0da242859e11d5397f2ae044",
       "modality": "obligation",
-      "modalitySource": "human"
+      "modalitySource": "human",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "efzg-seminarski--line-spacing-pravilnik-2011",
@@ -168,7 +172,9 @@
       "lastVerified": "2026-12-09",
       "verifiedHash": "87142ff678165e2b9e42dbc36b7dceed0025f91d0da242859e11d5397f2ae044",
       "modality": "obligation",
-      "modalitySource": "human"
+      "modalitySource": "human",
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer"
     },
     {
       "ruleId": "efzg-seminarski--margins-pravilnik-2011",
@@ -194,7 +200,9 @@
       "lastVerified": "2026-12-09",
       "verifiedHash": "87142ff678165e2b9e42dbc36b7dceed0025f91d0da242859e11d5397f2ae044",
       "modality": "obligation",
-      "modalitySource": "human"
+      "modalitySource": "human",
+      "autoFixable": true,
+      "fixerId": "margins-fixer"
     },
     {
       "ruleId": "efzg-seminarski--toc-pravilnik-2011",

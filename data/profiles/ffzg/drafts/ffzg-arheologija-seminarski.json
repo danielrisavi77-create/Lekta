@@ -26,7 +26,9 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "confirmedVia": "ai-1pass-batch",
-      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2).",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "ffzg-arheologija-seminarski--font-size",
@@ -49,7 +51,9 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "confirmedVia": "ai-1pass-batch",
-      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2).",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "ffzg-arheologija-seminarski--footnote-size",
@@ -95,7 +99,9 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "confirmedVia": "ai-1pass-batch",
-      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2).",
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer"
     },
     {
       "ruleId": "ffzg-arheologija-seminarski--margins",
@@ -123,7 +129,9 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "confirmedVia": "ai-1pass-batch",
-      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2).",
+      "autoFixable": true,
+      "fixerId": "margins-fixer"
     },
     {
       "ruleId": "ffzg-arheologija-seminarski--toc",

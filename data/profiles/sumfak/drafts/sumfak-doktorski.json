@@ -26,7 +26,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Odluka vlasnika 2026-12-09 (odluka 8): bodovano po novom DR.08 (25-02-06); citat doslovno potvrdjen u snimci."
+      "note": "Odluka vlasnika 2026-12-09 (odluka 8): bodovano po novom DR.08 (25-02-06); citat doslovno potvrdjen u snimci.",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "sumfak-doktorski--line-spacing",
@@ -48,7 +50,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Odluka vlasnika 2026-12-09 (odluka 8): bodovano po novom DR.08 (25-02-06); citat doslovno potvrdjen u snimci."
+      "note": "Odluka vlasnika 2026-12-09 (odluka 8): bodovano po novom DR.08 (25-02-06); citat doslovno potvrdjen u snimci.",
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer"
     },
     {
       "ruleId": "sumfak-doktorski--margins",
@@ -75,7 +79,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Odluka vlasnika 2026-12-09 (odluka 8): bodovano po novom DR.08 (25-02-06); citat doslovno potvrdjen u snimci. Citat obuhvaca dvije susjedne stavke popisa 'Postavke stranice' (lijeva/desna i gornja/donja); u tekstu koji gate cita za .doc je neprekinut podniz. Margine izrijekom bodovane odlukom 8."
+      "note": "Odluka vlasnika 2026-12-09 (odluka 8): bodovano po novom DR.08 (25-02-06); citat doslovno potvrdjen u snimci. Citat obuhvaca dvije susjedne stavke popisa 'Postavke stranice' (lijeva/desna i gornja/donja); u tekstu koji gate cita za .doc je neprekinut podniz. Margine izrijekom bodovane odlukom 8.",
+      "autoFixable": true,
+      "fixerId": "margins-fixer"
     },
     {
       "ruleId": "sumfak-doktorski--paper-size",
@@ -97,7 +103,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Odluka vlasnika 2026-12-09 (odluka 8): bodovano po novom DR.08 (25-02-06); citat doslovno potvrdjen u snimci."
+      "note": "Odluka vlasnika 2026-12-09 (odluka 8): bodovano po novom DR.08 (25-02-06); citat doslovno potvrdjen u snimci.",
+      "autoFixable": true,
+      "fixerId": "paper-size-fixer"
     },
     {
       "ruleId": "sumfak-doktorski--page-numbers",

@@ -24,7 +24,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "human",
-      "note": "Izvor je star (naslovnica 2005., metapodaci PDF-a 2009.); druga inacica s FKIT-a (spec_studij) vraca 403 pa se ne moze utvrditi je li noviji dokument; bodovano jer je ovo jedini dohvatljiv izvor. Samo studij Ekoinzenjerstvo. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
+      "note": "Izvor je star (naslovnica 2005., metapodaci PDF-a 2009.); druga inacica s FKIT-a (spec_studij) vraca 403 pa se ne moze utvrditi je li noviji dokument; bodovano jer je ovo jedini dohvatljiv izvor. Samo studij Ekoinzenjerstvo. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika.",
+      "autoFixable": true,
+      "fixerId": "paper-size-fixer"
     },
     {
       "ruleId": "cps-ekoinzenjerstvo-specijalisticki--page-count",

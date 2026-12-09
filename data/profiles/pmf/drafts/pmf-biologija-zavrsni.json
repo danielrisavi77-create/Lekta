@@ -22,7 +22,9 @@
       "reviewedBy": null,
       "confirmedVia": null,
       "verifiedHash": "a2ce39b5218e4b1d4c8575b47bd059a15734db3122f6cca7cee91b4fd5b51885",
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "paper-size-fixer"
     },
     {
       "ruleId": "pmf-biologija-zavrsni--line-spacing",
@@ -45,7 +47,9 @@
       "reviewedBy": null,
       "confirmedVia": null,
       "verifiedHash": "a2ce39b5218e4b1d4c8575b47bd059a15734db3122f6cca7cee91b4fd5b51885",
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer"
     },
     {
       "ruleId": "pmf-biologija-zavrsni--font-size",
@@ -71,7 +75,9 @@
       "reviewedBy": null,
       "confirmedVia": null,
       "verifiedHash": "a2ce39b5218e4b1d4c8575b47bd059a15734db3122f6cca7cee91b4fd5b51885",
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "pmf-biologija-zavrsni--margins",
@@ -99,7 +105,9 @@
       "reviewedBy": null,
       "confirmedVia": null,
       "verifiedHash": "a2ce39b5218e4b1d4c8575b47bd059a15734db3122f6cca7cee91b4fd5b51885",
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
+      "autoFixable": true,
+      "fixerId": "margins-fixer"
     },
     {
       "ruleId": "pmf-biologija-zavrsni--page-numbers",

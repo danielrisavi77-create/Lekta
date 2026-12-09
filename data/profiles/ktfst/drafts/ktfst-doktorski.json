@@ -21,7 +21,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash.",
+      "autoFixable": true,
+      "fixerId": "paper-size-fixer"
     },
     {
       "ruleId": "ktfst-doktorski--font",
@@ -45,7 +47,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash.",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "ktfst-doktorski--font-size",
@@ -69,7 +73,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash.",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "ktfst-doktorski--line-spacing",
@@ -91,7 +97,9 @@
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
-      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
+      "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash.",
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer"
     },
     {
       "ruleId": "ktfst-doktorski--margins",
@@ -118,7 +126,9 @@
       "lastVerified": "2026-12-09",
       "note": "Odluka vlasnika 2026-12-09 (odluka 20, \"Boduj margine svugdje\"): margine su u izvoru razdvojene u 3 susjedna odlomka iste stavke popisa (odjeljak 'Postavke stranice' (Upute o formalnom oblikovanju doktorskog rada)), pa se boduju. Citat spaja te odlomke redom; svaki je doslovan podniz svog odlomka snimke: \"Lijeva margina: 3,0 cm\"; \"Desna margina: 2,5 cm\"; \"Gornja i donja margina: 2,5 cm\". Mjerna mjesta: snimka data/sources/ktfst/ktfst-upute-formalno-oblikovanje-doktorski.docx, verifiedHash = snapshotHash. Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba); verifiedBy po nalogu vlasnika.",
       "verifiedBy": "Daniel Risavi",
-      "reviewedBy": null
+      "reviewedBy": null,
+      "autoFixable": true,
+      "fixerId": "margins-fixer"
     },
     {
       "ruleId": "ktfst-doktorski--page-numbers",

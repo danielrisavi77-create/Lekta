@@ -22,7 +22,9 @@
       "note": "Nacrt je doslovno izvučen iz snapshotiranih službenih uputa i čeka ljudsku potvrdu prije objave ili bodovanja. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
       "verifiedBy": "Daniel Risavi",
       "lastVerified": "2026-12-09",
-      "verifiedHash": "beade216bc460543083c30262355e52503a09335366acc3b2b08593a7c3ece5d"
+      "verifiedHash": "beade216bc460543083c30262355e52503a09335366acc3b2b08593a7c3ece5d",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "vef-specijalisticki--font-size",
@@ -45,7 +47,9 @@
       "note": "Nacrt je doslovno izvučen iz snapshotiranih službenih uputa i čeka ljudsku potvrdu prije objave ili bodovanja. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
       "verifiedBy": "Daniel Risavi",
       "lastVerified": "2026-12-09",
-      "verifiedHash": "beade216bc460543083c30262355e52503a09335366acc3b2b08593a7c3ece5d"
+      "verifiedHash": "beade216bc460543083c30262355e52503a09335366acc3b2b08593a7c3ece5d",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "vef-specijalisticki--lines-per-page",
@@ -90,7 +94,9 @@
       "note": "Nacrt ostaje nebodovan. Formulacija 28-32 retka po stranici ne dokazuje jednoznačno brojčani prored 2; presudu donosi vlasnik. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
       "verifiedBy": "Daniel Risavi",
       "lastVerified": "2026-12-09",
-      "verifiedHash": "beade216bc460543083c30262355e52503a09335366acc3b2b08593a7c3ece5d"
+      "verifiedHash": "beade216bc460543083c30262355e52503a09335366acc3b2b08593a7c3ece5d",
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer"
     },
     {
       "ruleId": "vef-specijalisticki--margins",
@@ -116,7 +122,9 @@
       "note": "Nacrt je doslovno izvučen iz snapshotiranih službenih uputa i čeka ljudsku potvrdu prije objave ili bodovanja. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
       "verifiedBy": "Daniel Risavi",
       "lastVerified": "2026-12-09",
-      "verifiedHash": "beade216bc460543083c30262355e52503a09335366acc3b2b08593a7c3ece5d"
+      "verifiedHash": "beade216bc460543083c30262355e52503a09335366acc3b2b08593a7c3ece5d",
+      "autoFixable": true,
+      "fixerId": "margins-fixer"
     },
     {
       "ruleId": "vef-specijalisticki--paper-size",
@@ -137,7 +145,9 @@
       "note": "Nacrt je doslovno izvučen iz snapshotiranih službenih uputa i čeka ljudsku potvrdu prije objave ili bodovanja. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
       "verifiedBy": "Daniel Risavi",
       "lastVerified": "2026-12-09",
-      "verifiedHash": "beade216bc460543083c30262355e52503a09335366acc3b2b08593a7c3ece5d"
+      "verifiedHash": "beade216bc460543083c30262355e52503a09335366acc3b2b08593a7c3ece5d",
+      "autoFixable": true,
+      "fixerId": "paper-size-fixer"
     },
     {
       "ruleId": "vef-specijalisticki--page-numbers",

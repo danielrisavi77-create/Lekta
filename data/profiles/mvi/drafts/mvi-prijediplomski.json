@@ -21,7 +21,9 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "verifiedHash": "9a00bf590aa0e183368391942bf51d6433f9cf57a0a58387ad1d72af17b1a61e",
-      "note": "Odluka vlasnika u sesiji 2026-12-09: \"Boduj i MVI\". Izvor pravilo izrice kao obvezu. Opseg: izvor govori o \"pismenim radovima\" i ne imenuje zavrsni ni diplomski rad; vlasnik je presudio u sesiji 2026-12-09: \"MVI upute neka vrijede za završni i diplomski\". Uvodni odlomak izvora: \"Radi se o nedovršenoj verziji, ali su njezine odredbe obvezujuće za sve pismene radove koje će studenti Centra ubuduće predavati u sklopu izvršavanja svojih akademskih obveza.\" Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba). Doslovan citat i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju."
+      "note": "Odluka vlasnika u sesiji 2026-12-09: \"Boduj i MVI\". Izvor pravilo izrice kao obvezu. Opseg: izvor govori o \"pismenim radovima\" i ne imenuje zavrsni ni diplomski rad; vlasnik je presudio u sesiji 2026-12-09: \"MVI upute neka vrijede za završni i diplomski\". Uvodni odlomak izvora: \"Radi se o nedovršenoj verziji, ali su njezine odredbe obvezujuće za sve pismene radove koje će studenti Centra ubuduće predavati u sklopu izvršavanja svojih akademskih obveza.\" Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba). Doslovan citat i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju.",
+      "autoFixable": true,
+      "fixerId": "paper-size-fixer"
     },
     {
       "ruleId": "mvi-prijediplomski--justify",
@@ -43,7 +45,9 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "verifiedHash": "9a00bf590aa0e183368391942bf51d6433f9cf57a0a58387ad1d72af17b1a61e",
-      "note": "Odluka vlasnika u sesiji 2026-12-09: \"Boduj i MVI\". Izvor pravilo izrice kao obvezu. Opseg: izvor govori o \"pismenim radovima\" i ne imenuje zavrsni ni diplomski rad; vlasnik je presudio u sesiji 2026-12-09: \"MVI upute neka vrijede za završni i diplomski\". Uvodni odlomak izvora: \"Radi se o nedovršenoj verziji, ali su njezine odredbe obvezujuće za sve pismene radove koje će studenti Centra ubuduće predavati u sklopu izvršavanja svojih akademskih obveza.\" Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba). Doslovan citat i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju."
+      "note": "Odluka vlasnika u sesiji 2026-12-09: \"Boduj i MVI\". Izvor pravilo izrice kao obvezu. Opseg: izvor govori o \"pismenim radovima\" i ne imenuje zavrsni ni diplomski rad; vlasnik je presudio u sesiji 2026-12-09: \"MVI upute neka vrijede za završni i diplomski\". Uvodni odlomak izvora: \"Radi se o nedovršenoj verziji, ali su njezine odredbe obvezujuće za sve pismene radove koje će studenti Centra ubuduće predavati u sklopu izvršavanja svojih akademskih obveza.\" Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba). Doslovan citat i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju.",
+      "autoFixable": true,
+      "fixerId": "alignment-fixer"
     },
     {
       "ruleId": "mvi-prijediplomski--font",
@@ -71,7 +75,9 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "verifiedHash": "9a00bf590aa0e183368391942bf51d6433f9cf57a0a58387ad1d72af17b1a61e",
-      "note": "Odluka vlasnika u sesiji 2026-12-09: \"Boduj i MVI\" i \"Boduj i te tri preporuke\". Izvor kaze \"preporučen\"/\"oslanja se\", ali vlasnik je odlucio bodovati kao obvezu. Opseg: izvor govori o \"pismenim radovima\" i ne imenuje zavrsni ni diplomski rad; vlasnik je presudio u sesiji 2026-12-09: \"MVI upute neka vrijede za završni i diplomski\". Uvodni odlomak izvora: \"Radi se o nedovršenoj verziji, ali su njezine odredbe obvezujuće za sve pismene radove koje će studenti Centra ubuduće predavati u sklopu izvršavanja svojih akademskih obveza.\" Vrijednost je popis svih pet dopustenih fontova. Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba). Doslovan citat i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju."
+      "note": "Odluka vlasnika u sesiji 2026-12-09: \"Boduj i MVI\" i \"Boduj i te tri preporuke\". Izvor kaze \"preporučen\"/\"oslanja se\", ali vlasnik je odlucio bodovati kao obvezu. Opseg: izvor govori o \"pismenim radovima\" i ne imenuje zavrsni ni diplomski rad; vlasnik je presudio u sesiji 2026-12-09: \"MVI upute neka vrijede za završni i diplomski\". Uvodni odlomak izvora: \"Radi se o nedovršenoj verziji, ali su njezine odredbe obvezujuće za sve pismene radove koje će studenti Centra ubuduće predavati u sklopu izvršavanja svojih akademskih obveza.\" Vrijednost je popis svih pet dopustenih fontova. Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba). Doslovan citat i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju.",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "mvi-prijediplomski--font-size",
@@ -95,7 +101,9 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "verifiedHash": "9a00bf590aa0e183368391942bf51d6433f9cf57a0a58387ad1d72af17b1a61e",
-      "note": "Odluka vlasnika u sesiji 2026-12-09: \"Boduj i MVI\" i \"Boduj i te tri preporuke\". Izvor kaze \"preporučen\"/\"oslanja se\", ali vlasnik je odlucio bodovati kao obvezu. Opseg: izvor govori o \"pismenim radovima\" i ne imenuje zavrsni ni diplomski rad; vlasnik je presudio u sesiji 2026-12-09: \"MVI upute neka vrijede za završni i diplomski\". Uvodni odlomak izvora: \"Radi se o nedovršenoj verziji, ali su njezine odredbe obvezujuće za sve pismene radove koje će studenti Centra ubuduće predavati u sklopu izvršavanja svojih akademskih obveza.\" Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba). Doslovan citat i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju."
+      "note": "Odluka vlasnika u sesiji 2026-12-09: \"Boduj i MVI\" i \"Boduj i te tri preporuke\". Izvor kaze \"preporučen\"/\"oslanja se\", ali vlasnik je odlucio bodovati kao obvezu. Opseg: izvor govori o \"pismenim radovima\" i ne imenuje zavrsni ni diplomski rad; vlasnik je presudio u sesiji 2026-12-09: \"MVI upute neka vrijede za završni i diplomski\". Uvodni odlomak izvora: \"Radi se o nedovršenoj verziji, ali su njezine odredbe obvezujuće za sve pismene radove koje će studenti Centra ubuduće predavati u sklopu izvršavanja svojih akademskih obveza.\" Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba). Doslovan citat i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju.",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "mvi-prijediplomski--footnote-size",
@@ -145,7 +153,9 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "verifiedHash": "9a00bf590aa0e183368391942bf51d6433f9cf57a0a58387ad1d72af17b1a61e",
-      "note": "Odluka vlasnika u sesiji 2026-12-09: \"Boduj i MVI\". Izvor pravilo izrice kao obvezu. Opseg: izvor govori o \"pismenim radovima\" i ne imenuje zavrsni ni diplomski rad; vlasnik je presudio u sesiji 2026-12-09: \"MVI upute neka vrijede za završni i diplomski\". Uvodni odlomak izvora: \"Radi se o nedovršenoj verziji, ali su njezine odredbe obvezujuće za sve pismene radove koje će studenti Centra ubuduće predavati u sklopu izvršavanja svojih akademskih obveza.\" Gornja granica 3,5 cm iz istog citata motor ne provjerava (minimum: true), pa je pravilo blaze od izvora. Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba). Doslovan citat i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju."
+      "note": "Odluka vlasnika u sesiji 2026-12-09: \"Boduj i MVI\". Izvor pravilo izrice kao obvezu. Opseg: izvor govori o \"pismenim radovima\" i ne imenuje zavrsni ni diplomski rad; vlasnik je presudio u sesiji 2026-12-09: \"MVI upute neka vrijede za završni i diplomski\". Uvodni odlomak izvora: \"Radi se o nedovršenoj verziji, ali su njezine odredbe obvezujuće za sve pismene radove koje će studenti Centra ubuduće predavati u sklopu izvršavanja svojih akademskih obveza.\" Gornja granica 3,5 cm iz istog citata motor ne provjerava (minimum: true), pa je pravilo blaze od izvora. Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba). Doslovan citat i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju.",
+      "autoFixable": true,
+      "fixerId": "margins-fixer"
     },
     {
       "ruleId": "mvi-prijediplomski--page-numbers",

@@ -20,7 +20,9 @@
       "verifiedBy": "Daniel Risavi",
       "note": "Draft. Upute su fakultetske (potpisala prodekanica za nastavu 2026.), Pravilnik o zavrsetku studija upucuje studenta na njih; authority general, ne binding. Odjeljak OBLIKOVANJE RADA ('preporuceno koristiti izradeni predlozak, ali na kraju pripaziti da je zadovoljeno'): popis uvjeta je bez kvalifikatora. Samo diplomski rad. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
       "lastVerified": "2026-12-09",
-      "verifiedHash": "893f1da69651e46e27f320db41a23b7a0cc5fd766909b608bd39d2425afd13c9"
+      "verifiedHash": "893f1da69651e46e27f320db41a23b7a0cc5fd766909b608bd39d2425afd13c9",
+      "autoFixable": true,
+      "fixerId": "paper-size-fixer"
     },
     {
       "ruleId": "geoteh-diplomski--margins",
@@ -46,7 +48,9 @@
       "verifiedBy": "Daniel Risavi",
       "note": "Draft. Upute su fakultetske (potpisala prodekanica za nastavu 2026.), Pravilnik o zavrsetku studija upucuje studenta na njih; authority general, ne binding. Odjeljak OBLIKOVANJE RADA ('preporuceno koristiti izradeni predlozak, ali na kraju pripaziti da je zadovoljeno'): popis uvjeta je bez kvalifikatora. Samo diplomski rad. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
       "lastVerified": "2026-12-09",
-      "verifiedHash": "893f1da69651e46e27f320db41a23b7a0cc5fd766909b608bd39d2425afd13c9"
+      "verifiedHash": "893f1da69651e46e27f320db41a23b7a0cc5fd766909b608bd39d2425afd13c9",
+      "autoFixable": true,
+      "fixerId": "margins-fixer"
     },
     {
       "ruleId": "geoteh-diplomski--font",
@@ -70,7 +74,9 @@
       "verifiedBy": "Daniel Risavi",
       "note": "Draft. Upute su fakultetske (potpisala prodekanica za nastavu 2026.), Pravilnik o zavrsetku studija upucuje studenta na njih; authority general, ne binding. Odjeljak OBLIKOVANJE RADA ('preporuceno koristiti izradeni predlozak, ali na kraju pripaziti da je zadovoljeno'): popis uvjeta je bez kvalifikatora. Samo diplomski rad. Dva dopustena fonta (IZBOR, popravak ne smije svesti rad na jedan). odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
       "lastVerified": "2026-12-09",
-      "verifiedHash": "893f1da69651e46e27f320db41a23b7a0cc5fd766909b608bd39d2425afd13c9"
+      "verifiedHash": "893f1da69651e46e27f320db41a23b7a0cc5fd766909b608bd39d2425afd13c9",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "geoteh-diplomski--font-size",
@@ -93,7 +99,9 @@
       "verifiedBy": "Daniel Risavi",
       "note": "Draft. Upute su fakultetske (potpisala prodekanica za nastavu 2026.), Pravilnik o zavrsetku studija upucuje studenta na njih; authority general, ne binding. Odjeljak OBLIKOVANJE RADA ('preporuceno koristiti izradeni predlozak, ali na kraju pripaziti da je zadovoljeno'): popis uvjeta je bez kvalifikatora. Samo diplomski rad. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
       "lastVerified": "2026-12-09",
-      "verifiedHash": "893f1da69651e46e27f320db41a23b7a0cc5fd766909b608bd39d2425afd13c9"
+      "verifiedHash": "893f1da69651e46e27f320db41a23b7a0cc5fd766909b608bd39d2425afd13c9",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "geoteh-diplomski--line-spacing",
@@ -114,7 +122,9 @@
       "verifiedBy": "Daniel Risavi",
       "note": "Draft. Upute su fakultetske (potpisala prodekanica za nastavu 2026.), Pravilnik o zavrsetku studija upucuje studenta na njih; authority general, ne binding. Odjeljak OBLIKOVANJE RADA ('preporuceno koristiti izradeni predlozak, ali na kraju pripaziti da je zadovoljeno'): popis uvjeta je bez kvalifikatora. Samo diplomski rad. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
       "lastVerified": "2026-12-09",
-      "verifiedHash": "893f1da69651e46e27f320db41a23b7a0cc5fd766909b608bd39d2425afd13c9"
+      "verifiedHash": "893f1da69651e46e27f320db41a23b7a0cc5fd766909b608bd39d2425afd13c9",
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer"
     },
     {
       "ruleId": "geoteh-diplomski--page-numbers",

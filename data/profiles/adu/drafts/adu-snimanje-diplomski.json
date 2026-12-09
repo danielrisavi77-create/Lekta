@@ -42,11 +42,13 @@
       "verifiedBy": "Daniel Risavi",
       "verifiedHash": "415041489cbdd15af8ba1ede8c25cc26753dc3c9b0f162bc6cfb96e144b381e0",
       "modality": "directive",
-      "recommendedFixerId": "paper-size-fixer",
+      "recommendedFixerId": null,
       "note": "Izvor kaze \"otisnut na papiru A4 formata\". Isti citat nosi font-size, footnote-size, line-spacing i footnote-spacing. Odluka vlasnika 2026-12-09: bodovati nacrte vala 1 po uvjetima odluke 6 (doslovan citat, potvrdjen lokator, hash snimke); potvrdio Daniel Risavi.",
       "lastVerified": "2026-12-09",
       "confirmedVia": "human",
-      "modalitySource": "mechanical"
+      "modalitySource": "mechanical",
+      "autoFixable": true,
+      "fixerId": "paper-size-fixer"
     },
     {
       "ruleId": "adu-snimanje-diplomski--font-size",
@@ -67,11 +69,13 @@
       "verifiedBy": "Daniel Risavi",
       "verifiedHash": "415041489cbdd15af8ba1ede8c25cc26753dc3c9b0f162bc6cfb96e144b381e0",
       "modality": "directive",
-      "recommendedFixerId": "font-fixer",
+      "recommendedFixerId": null,
       "note": "12 tocaka za glavni tekst. Odluka vlasnika 2026-12-09: bodovati nacrte vala 1 po uvjetima odluke 6 (doslovan citat, potvrdjen lokator, hash snimke); potvrdio Daniel Risavi.",
       "lastVerified": "2026-12-09",
       "confirmedVia": "human",
-      "modalitySource": "mechanical"
+      "modalitySource": "mechanical",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "adu-snimanje-diplomski--footnote-size",
@@ -115,11 +119,13 @@
       "verifiedBy": "Daniel Risavi",
       "verifiedHash": "415041489cbdd15af8ba1ede8c25cc26753dc3c9b0f162bc6cfb96e144b381e0",
       "modality": "directive",
-      "recommendedFixerId": "line-spacing-fixer",
+      "recommendedFixerId": null,
       "note": "Prored 1,5 u glavnom dijelu teksta. Odluka vlasnika 2026-12-09: bodovati nacrte vala 1 po uvjetima odluke 6 (doslovan citat, potvrdjen lokator, hash snimke); potvrdio Daniel Risavi.",
       "lastVerified": "2026-12-09",
       "confirmedVia": "human",
-      "modalitySource": "mechanical"
+      "modalitySource": "mechanical",
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer"
     },
     {
       "ruleId": "adu-snimanje-diplomski--footnote-spacing",
@@ -166,11 +172,13 @@
       "verifiedBy": "Daniel Risavi",
       "verifiedHash": "415041489cbdd15af8ba1ede8c25cc26753dc3c9b0f162bc6cfb96e144b381e0",
       "modality": "directive",
-      "recommendedFixerId": "margins-fixer",
+      "recommendedFixerId": null,
       "note": "Gornja, donja i desna 2 cm, lijeva 3 cm. Odluka vlasnika 2026-12-09: bodovati nacrte vala 1 po uvjetima odluke 6 (doslovan citat, potvrdjen lokator, hash snimke); potvrdio Daniel Risavi.",
       "lastVerified": "2026-12-09",
       "confirmedVia": "human",
-      "modalitySource": "mechanical"
+      "modalitySource": "mechanical",
+      "autoFixable": true,
+      "fixerId": "margins-fixer"
     },
     {
       "ruleId": "adu-snimanje-diplomski--page-numbers",
@@ -238,7 +246,9 @@
       "modality": "obligation",
       "modalitySource": "human",
       "lastVerified": "2026-12-09",
-      "confirmedVia": "human"
+      "confirmedVia": "human",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "adu-snimanje-diplomski--justify",
@@ -260,7 +270,9 @@
       "modality": "obligation",
       "modalitySource": "human",
       "lastVerified": "2026-12-09",
-      "confirmedVia": "human"
+      "confirmedVia": "human",
+      "autoFixable": true,
+      "fixerId": "alignment-fixer"
     },
     {
       "ruleId": "adu-snimanje-diplomski--toc",

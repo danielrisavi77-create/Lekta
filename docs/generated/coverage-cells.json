@@ -8,14 +8,14 @@
   },
   "summary": {
     "cellCount": 15500,
-    "coveredCount": 5545,
-    "uncoveredCount": 9955,
-    "resolvedCount": 2013,
+    "coveredCount": 5826,
+    "uncoveredCount": 9674,
+    "resolvedCount": 2294,
     "byReason": {
-      "profil-ne-propisuje-os": 7745,
+      "profil-ne-propisuje-os": 7463,
       "univerzalna-higijena-bez-dokaza": 0,
-      "closed-loop-nije-rijesio": 4,
-      "nema-dokaza": 206,
+      "closed-loop-nije-rijesio": 0,
+      "nema-dokaza": 211,
       "ceka-ljudski-odabir": 1000,
       "trazi-ulaz-izvan-dokumenta": 1000
     }
@@ -6218,7 +6218,7 @@
       "profileId": "agr-diplomski",
       "fixerId": "paper-size-fixer",
       "status": "nepokriveno",
-      "reason": "closed-loop-nije-rijesio"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "agr-diplomski",
@@ -6249,8 +6249,15 @@
     {
       "profileId": "agr-diplomski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:agr-diplomski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "agr-diplomski",
@@ -6470,7 +6477,7 @@
       "profileId": "agr-zavrsni",
       "fixerId": "paper-size-fixer",
       "status": "nepokriveno",
-      "reason": "closed-loop-nije-rijesio"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "agr-zavrsni",
@@ -6501,8 +6508,15 @@
     {
       "profileId": "agr-zavrsni",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:agr-zavrsni",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "agr-zavrsni",
@@ -9768,32 +9782,61 @@
     {
       "profileId": "sumfak-diplomski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:sumfak-diplomski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "sumfak-diplomski",
       "fixerId": "paper-size-fixer",
       "status": "nepokriveno",
-      "reason": "closed-loop-nije-rijesio"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "sumfak-diplomski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:sumfak-diplomski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "sumfak-diplomski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:sumfak-diplomski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "sumfak-diplomski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:sumfak-diplomski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "sumfak-diplomski",
@@ -9999,8 +10042,15 @@
     {
       "profileId": "sumfak-zavrsni",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:sumfak-zavrsni",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "sumfak-zavrsni",
@@ -10011,20 +10061,42 @@
     {
       "profileId": "sumfak-zavrsni",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:sumfak-zavrsni",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "sumfak-zavrsni",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:sumfak-zavrsni",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "sumfak-zavrsni",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:sumfak-zavrsni",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "sumfak-zavrsni",
@@ -39095,8 +39167,15 @@
     {
       "profileId": "ffos-zavrsni",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffos-zavrsni",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "ffos-zavrsni",
@@ -39342,8 +39421,15 @@
     {
       "profileId": "ffos-diplomski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffos-diplomski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "ffos-diplomski",
@@ -45509,26 +45595,55 @@
     {
       "profileId": "medri-sanitarno-diplomski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-sanitarno-diplomski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "medri-sanitarno-diplomski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-sanitarno-diplomski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "medri-sanitarno-diplomski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-sanitarno-diplomski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "medri-sanitarno-diplomski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-sanitarno-diplomski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "medri-sanitarno-diplomski",
@@ -47471,8 +47586,15 @@
     {
       "profileId": "riteh-zavrsni",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:riteh-zavrsni",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "riteh-zavrsni",
@@ -47483,20 +47605,42 @@
     {
       "profileId": "riteh-zavrsni",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:riteh-zavrsni",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "riteh-zavrsni",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:riteh-zavrsni",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "riteh-zavrsni",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:riteh-zavrsni",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "riteh-zavrsni",
@@ -47697,8 +47841,15 @@
     {
       "profileId": "riteh-diplomski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:riteh-diplomski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "riteh-diplomski",
@@ -47709,20 +47860,42 @@
     {
       "profileId": "riteh-diplomski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:riteh-diplomski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "riteh-diplomski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:riteh-diplomski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "riteh-diplomski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:riteh-diplomski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "riteh-diplomski",
@@ -56994,8 +57167,15 @@
     {
       "profileId": "ffos-povijest-zavrsni",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffos-povijest-zavrsni",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "ffos-povijest-zavrsni",
@@ -57241,8 +57421,15 @@
     {
       "profileId": "ffos-povijest-diplomski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffos-povijest-diplomski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "ffos-povijest-diplomski",
@@ -58005,8 +58192,15 @@
     {
       "profileId": "ffos-informatologija-zavrsni",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffos-informatologija-zavrsni",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "ffos-informatologija-zavrsni",
@@ -58260,8 +58454,15 @@
     {
       "profileId": "ffos-informatologija-diplomski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffos-informatologija-diplomski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "ffos-informatologija-diplomski",
@@ -59776,8 +59977,15 @@
     {
       "profileId": "foozos-diplomski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:foozos-diplomski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "foozos-diplomski",
@@ -76689,26 +76897,55 @@
     {
       "profileId": "vuka-strojarski-zavrsni",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:vuka-strojarski-zavrsni",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "vuka-strojarski-zavrsni",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:vuka-strojarski-zavrsni",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "vuka-strojarski-zavrsni",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:vuka-strojarski-zavrsni",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "vuka-strojarski-zavrsni",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:vuka-strojarski-zavrsni",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "vuka-strojarski-zavrsni",
@@ -76915,26 +77152,55 @@
     {
       "profileId": "vuka-strojarski-diplomski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:vuka-strojarski-diplomski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "vuka-strojarski-diplomski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:vuka-strojarski-diplomski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "vuka-strojarski-diplomski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:vuka-strojarski-diplomski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "vuka-strojarski-diplomski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:vuka-strojarski-diplomski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "vuka-strojarski-diplomski",
@@ -81045,32 +81311,68 @@
     {
       "profileId": "adu-snimanje-diplomski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:adu-snimanje-diplomski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "adu-snimanje-diplomski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:adu-snimanje-diplomski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "adu-snimanje-diplomski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:adu-snimanje-diplomski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "adu-snimanje-diplomski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:adu-snimanje-diplomski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "adu-snimanje-diplomski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:adu-snimanje-diplomski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "adu-snimanje-diplomski",
@@ -101034,26 +101336,54 @@
     {
       "profileId": "efzg-seminarski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efzg-seminarski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "efzg-seminarski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efzg-seminarski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "efzg-seminarski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efzg-seminarski",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "efzg-seminarski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "closed-loop-nije-rijesio"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efzg-seminarski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "efzg-seminarski",
@@ -102260,26 +102590,55 @@
     {
       "profileId": "geoteh-diplomski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:geoteh-diplomski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "geoteh-diplomski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:geoteh-diplomski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "geoteh-diplomski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:geoteh-diplomski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "geoteh-diplomski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:geoteh-diplomski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "geoteh-diplomski",
@@ -102486,26 +102845,54 @@
     {
       "profileId": "geoteh-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:geoteh-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "geoteh-doktorski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:geoteh-doktorski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "geoteh-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:geoteh-doktorski",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "geoteh-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:geoteh-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "geoteh-doktorski",
@@ -102712,26 +103099,55 @@
     {
       "profileId": "geoteh-zavrsni",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:geoteh-zavrsni",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "geoteh-zavrsni",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:geoteh-zavrsni",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "geoteh-zavrsni",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:geoteh-zavrsni",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "geoteh-zavrsni",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:geoteh-zavrsni",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "geoteh-zavrsni",
@@ -103164,20 +103580,42 @@
     {
       "profileId": "mvi-diplomski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:mvi-diplomski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "mvi-diplomski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:mvi-diplomski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "mvi-diplomski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:mvi-diplomski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "mvi-diplomski",
@@ -103188,8 +103626,15 @@
     {
       "profileId": "mvi-diplomski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:mvi-diplomski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "mvi-diplomski",
@@ -103390,20 +103835,42 @@
     {
       "profileId": "mvi-prijediplomski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:mvi-prijediplomski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "mvi-prijediplomski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:mvi-prijediplomski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "mvi-prijediplomski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:mvi-prijediplomski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "mvi-prijediplomski",
@@ -103414,8 +103881,15 @@
     {
       "profileId": "mvi-prijediplomski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:mvi-prijediplomski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "mvi-prijediplomski",
@@ -103616,26 +104090,55 @@
     {
       "profileId": "vef-specijalisticki",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:vef-specijalisticki",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "vef-specijalisticki",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:vef-specijalisticki",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "vef-specijalisticki",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:vef-specijalisticki",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "vef-specijalisticki",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:vef-specijalisticki",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "vef-specijalisticki",
@@ -103847,26 +104350,54 @@
     {
       "profileId": "pmf-biologija-zavrsni",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pmf-biologija-zavrsni",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "pmf-biologija-zavrsni",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pmf-biologija-zavrsni",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "pmf-biologija-zavrsni",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pmf-biologija-zavrsni",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "pmf-biologija-zavrsni",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pmf-biologija-zavrsni",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "pmf-biologija-zavrsni",
@@ -104085,14 +104616,29 @@
     {
       "profileId": "pmf-geologija-zavrsni",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pmf-geologija-zavrsni",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "pmf-geologija-zavrsni",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pmf-geologija-zavrsni",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "pmf-geologija-zavrsni",
@@ -104299,8 +104845,15 @@
     {
       "profileId": "ffzg-svedski-zavrsni",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffzg-svedski-zavrsni",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "ffzg-svedski-zavrsni",
@@ -104311,14 +104864,29 @@
     {
       "profileId": "ffzg-svedski-zavrsni",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffzg-svedski-zavrsni",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "ffzg-svedski-zavrsni",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffzg-svedski-zavrsni",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "ffzg-svedski-zavrsni",
@@ -104525,26 +105093,55 @@
     {
       "profileId": "medri-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "medri-doktorski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-doktorski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "medri-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-doktorski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "medri-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "medri-doktorski",
@@ -104757,20 +105354,42 @@
     {
       "profileId": "mefst-doktorski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:mefst-doktorski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "mefst-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:mefst-doktorski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "mefst-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:mefst-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "mefst-doktorski",
@@ -104983,8 +105602,15 @@
     {
       "profileId": "mefst-tribe-doktorski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:mefst-tribe-doktorski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "mefst-tribe-doktorski",
@@ -106220,32 +106846,67 @@
     {
       "profileId": "alu-konzerviranje-seminarski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:alu-konzerviranje-seminarski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "alu-konzerviranje-seminarski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:alu-konzerviranje-seminarski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "alu-konzerviranje-seminarski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:alu-konzerviranje-seminarski",
+        "checkIds": [
+          "font"
+        ]
+      }
     },
     {
       "profileId": "alu-konzerviranje-seminarski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:alu-konzerviranje-seminarski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "alu-konzerviranje-seminarski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:alu-konzerviranje-seminarski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "alu-konzerviranje-seminarski",
@@ -106706,26 +107367,54 @@
     {
       "profileId": "efos-seminarski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efos-seminarski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "efos-seminarski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efos-seminarski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "efos-seminarski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efos-seminarski",
+        "checkIds": [
+          "font"
+        ]
+      }
     },
     {
       "profileId": "efos-seminarski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efos-seminarski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "efos-seminarski",
@@ -106932,8 +107621,15 @@
     {
       "profileId": "efst-seminarski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efst-seminarski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "efst-seminarski",
@@ -106944,20 +107640,41 @@
     {
       "profileId": "efst-seminarski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efst-seminarski",
+        "checkIds": [
+          "font"
+        ]
+      }
     },
     {
       "profileId": "efst-seminarski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efst-seminarski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "efst-seminarski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efst-seminarski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "efst-seminarski",
@@ -107384,8 +108101,15 @@
     {
       "profileId": "fetpu-seminarski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fetpu-seminarski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "fetpu-seminarski",
@@ -107396,20 +108120,41 @@
     {
       "profileId": "fetpu-seminarski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fetpu-seminarski",
+        "checkIds": [
+          "font"
+        ]
+      }
     },
     {
       "profileId": "fetpu-seminarski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fetpu-seminarski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "fetpu-seminarski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fetpu-seminarski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "fetpu-seminarski",
@@ -107627,20 +108372,41 @@
     {
       "profileId": "ffos-informatologija-seminarski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffos-informatologija-seminarski",
+        "checkIds": [
+          "font"
+        ]
+      }
     },
     {
       "profileId": "ffos-informatologija-seminarski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffos-informatologija-seminarski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "ffos-informatologija-seminarski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffos-informatologija-seminarski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "ffos-informatologija-seminarski",
@@ -107846,32 +108612,68 @@
     {
       "profileId": "ffri-germanistika-seminarski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffri-germanistika-seminarski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "ffri-germanistika-seminarski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffri-germanistika-seminarski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "ffri-germanistika-seminarski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffri-germanistika-seminarski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "ffri-germanistika-seminarski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffri-germanistika-seminarski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "ffri-germanistika-seminarski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffri-germanistika-seminarski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "ffri-germanistika-seminarski",
@@ -108298,8 +109100,15 @@
     {
       "profileId": "ffzg-skandinavistika-seminarski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffzg-skandinavistika-seminarski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "ffzg-skandinavistika-seminarski",
@@ -108311,13 +109120,20 @@
       "profileId": "ffzg-skandinavistika-seminarski",
       "fixerId": "font-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "ffzg-skandinavistika-seminarski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffzg-skandinavistika-seminarski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "ffzg-skandinavistika-seminarski",
@@ -108524,8 +109340,15 @@
     {
       "profileId": "ffzg-arheologija-seminarski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffzg-arheologija-seminarski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "ffzg-arheologija-seminarski",
@@ -108536,14 +109359,28 @@
     {
       "profileId": "ffzg-arheologija-seminarski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffzg-arheologija-seminarski",
+        "checkIds": [
+          "font"
+        ]
+      }
     },
     {
       "profileId": "ffzg-arheologija-seminarski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffzg-arheologija-seminarski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "ffzg-arheologija-seminarski",
@@ -108767,20 +109604,41 @@
     {
       "profileId": "ffzg-etnologija-seminarski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffzg-etnologija-seminarski",
+        "checkIds": [
+          "font"
+        ]
+      }
     },
     {
       "profileId": "ffzg-etnologija-seminarski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffzg-etnologija-seminarski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "ffzg-etnologija-seminarski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffzg-etnologija-seminarski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "ffzg-etnologija-seminarski",
@@ -108981,8 +109839,15 @@
     {
       "profileId": "fhs-povijest-seminarski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fhs-povijest-seminarski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "fhs-povijest-seminarski",
@@ -108993,20 +109858,41 @@
     {
       "profileId": "fhs-povijest-seminarski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fhs-povijest-seminarski",
+        "checkIds": [
+          "font"
+        ]
+      }
     },
     {
       "profileId": "fhs-povijest-seminarski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fhs-povijest-seminarski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "fhs-povijest-seminarski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fhs-povijest-seminarski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "fhs-povijest-seminarski",
@@ -109207,8 +110093,15 @@
     {
       "profileId": "foozpu-seminarski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:foozpu-seminarski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "foozpu-seminarski",
@@ -109219,20 +110112,41 @@
     {
       "profileId": "foozpu-seminarski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:foozpu-seminarski",
+        "checkIds": [
+          "font"
+        ]
+      }
     },
     {
       "profileId": "foozpu-seminarski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:foozpu-seminarski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "foozpu-seminarski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:foozpu-seminarski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "foozpu-seminarski",
@@ -109438,8 +110352,15 @@
     {
       "profileId": "fsb-polimeri-seminarski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fsb-polimeri-seminarski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "fsb-polimeri-seminarski",
@@ -109451,19 +110372,33 @@
       "profileId": "fsb-polimeri-seminarski",
       "fixerId": "font-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fsb-polimeri-seminarski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fsb-polimeri-seminarski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "fsb-polimeri-seminarski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fsb-polimeri-seminarski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "fsb-polimeri-seminarski",
@@ -110165,8 +111100,15 @@
     {
       "profileId": "logri-seminarski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:logri-seminarski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "logri-seminarski",
@@ -110177,20 +111119,41 @@
     {
       "profileId": "logri-seminarski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:logri-seminarski",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "logri-seminarski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:logri-seminarski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "logri-seminarski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:logri-seminarski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "logri-seminarski",
@@ -110629,14 +111592,29 @@
     {
       "profileId": "pmf-geologija-seminarski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pmf-geologija-seminarski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "pmf-geologija-seminarski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pmf-geologija-seminarski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "pmf-geologija-seminarski",
@@ -111589,26 +112567,54 @@
     {
       "profileId": "uaos-kmm-seminarski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:uaos-kmm-seminarski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "uaos-kmm-seminarski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:uaos-kmm-seminarski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "uaos-kmm-seminarski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:uaos-kmm-seminarski",
+        "checkIds": [
+          "font"
+        ]
+      }
     },
     {
       "profileId": "uaos-kmm-seminarski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:uaos-kmm-seminarski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "uaos-kmm-seminarski",
@@ -112279,20 +113285,42 @@
     {
       "profileId": "vnt-seminarski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:vnt-seminarski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "vnt-seminarski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:vnt-seminarski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "vnt-seminarski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:vnt-seminarski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "vnt-seminarski",
@@ -113505,8 +114533,15 @@
     {
       "profileId": "unizd-francuski-seminarski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:unizd-francuski-seminarski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "unizd-francuski-seminarski",
@@ -113517,20 +114552,41 @@
     {
       "profileId": "unizd-francuski-seminarski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:unizd-francuski-seminarski",
+        "checkIds": [
+          "font"
+        ]
+      }
     },
     {
       "profileId": "unizd-francuski-seminarski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:unizd-francuski-seminarski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "unizd-francuski-seminarski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:unizd-francuski-seminarski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "unizd-francuski-seminarski",
@@ -113737,8 +114793,15 @@
     {
       "profileId": "cps-ekoinzenjerstvo-specijalisticki",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:cps-ekoinzenjerstvo-specijalisticki",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "cps-ekoinzenjerstvo-specijalisticki",
@@ -113957,32 +115020,68 @@
     {
       "profileId": "efst-specijalisticki",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efst-specijalisticki",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "efst-specijalisticki",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efst-specijalisticki",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "efst-specijalisticki",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efst-specijalisticki",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "efst-specijalisticki",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efst-specijalisticki",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "efst-specijalisticki",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efst-specijalisticki",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "efst-specijalisticki",
@@ -114189,26 +115288,55 @@
     {
       "profileId": "foozos-vuoou-specijalisticki",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:foozos-vuoou-specijalisticki",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "foozos-vuoou-specijalisticki",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:foozos-vuoou-specijalisticki",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "foozos-vuoou-specijalisticki",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:foozos-vuoou-specijalisticki",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "foozos-vuoou-specijalisticki",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:foozos-vuoou-specijalisticki",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "foozos-vuoou-specijalisticki",
@@ -114415,20 +115543,41 @@
     {
       "profileId": "fsb-specijalisticki",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fsb-specijalisticki",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "fsb-specijalisticki",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fsb-specijalisticki",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "fsb-specijalisticki",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fsb-specijalisticki",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "fsb-specijalisticki",
@@ -114635,26 +115784,55 @@
     {
       "profileId": "grad-specijalisticki",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:grad-specijalisticki",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "grad-specijalisticki",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:grad-specijalisticki",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "grad-specijalisticki",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:grad-specijalisticki",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "grad-specijalisticki",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:grad-specijalisticki",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "grad-specijalisticki",
@@ -114861,8 +116039,15 @@
     {
       "profileId": "hks-medicinski-specijalisticki",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:hks-medicinski-specijalisticki",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "hks-medicinski-specijalisticki",
@@ -114873,20 +116058,42 @@
     {
       "profileId": "hks-medicinski-specijalisticki",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:hks-medicinski-specijalisticki",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "hks-medicinski-specijalisticki",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:hks-medicinski-specijalisticki",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "hks-medicinski-specijalisticki",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:hks-medicinski-specijalisticki",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "hks-medicinski-specijalisticki",
@@ -115087,26 +116294,54 @@
     {
       "profileId": "medri-promocija-zdravlja-specijalisticki",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-promocija-zdravlja-specijalisticki",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "medri-promocija-zdravlja-specijalisticki",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-promocija-zdravlja-specijalisticki",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "medri-promocija-zdravlja-specijalisticki",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-promocija-zdravlja-specijalisticki",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "medri-promocija-zdravlja-specijalisticki",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-promocija-zdravlja-specijalisticki",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "medri-promocija-zdravlja-specijalisticki",
@@ -115313,26 +116548,54 @@
     {
       "profileId": "medri-menadzment-zdravstvo-specijalisticki",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-menadzment-zdravstvo-specijalisticki",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "medri-menadzment-zdravstvo-specijalisticki",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-menadzment-zdravstvo-specijalisticki",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "medri-menadzment-zdravstvo-specijalisticki",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-menadzment-zdravstvo-specijalisticki",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "medri-menadzment-zdravstvo-specijalisticki",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-menadzment-zdravstvo-specijalisticki",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "medri-menadzment-zdravstvo-specijalisticki",
@@ -115539,26 +116802,54 @@
     {
       "profileId": "medri-psihijatrija-specijalisticki",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-psihijatrija-specijalisticki",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "medri-psihijatrija-specijalisticki",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-psihijatrija-specijalisticki",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "medri-psihijatrija-specijalisticki",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-psihijatrija-specijalisticki",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "medri-psihijatrija-specijalisticki",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-psihijatrija-specijalisticki",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "medri-psihijatrija-specijalisticki",
@@ -115771,26 +117062,54 @@
     {
       "profileId": "oss-specijalisticki",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:oss-specijalisticki",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "oss-specijalisticki",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:oss-specijalisticki",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "oss-specijalisticki",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:oss-specijalisticki",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "oss-specijalisticki",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:oss-specijalisticki",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "oss-specijalisticki",
@@ -117177,8 +118496,15 @@
     {
       "profileId": "biotech-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:biotech-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "biotech-doktorski",
@@ -117189,14 +118515,28 @@
     {
       "profileId": "biotech-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:biotech-doktorski",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "biotech-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:biotech-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "biotech-doktorski",
@@ -117403,8 +118743,15 @@
     {
       "profileId": "efri-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efri-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "efri-doktorski",
@@ -117415,14 +118762,28 @@
     {
       "profileId": "efri-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efri-doktorski",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "efri-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efri-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "efri-doktorski",
@@ -117635,20 +118996,41 @@
     {
       "profileId": "fazos-doktorski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fazos-doktorski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "fazos-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fazos-doktorski",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "fazos-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fazos-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "fazos-doktorski",
@@ -117855,20 +119237,41 @@
     {
       "profileId": "ferit-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ferit-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "ferit-doktorski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ferit-doktorski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "ferit-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ferit-doktorski",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "ferit-doktorski",
@@ -118086,8 +119489,15 @@
     {
       "profileId": "ffos-jezikoslovlje-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffos-jezikoslovlje-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "ffos-jezikoslovlje-doktorski",
@@ -118098,20 +119508,42 @@
     {
       "profileId": "ffos-jezikoslovlje-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffos-jezikoslovlje-doktorski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "ffos-jezikoslovlje-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffos-jezikoslovlje-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "ffos-jezikoslovlje-doktorski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffos-jezikoslovlje-doktorski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "ffos-jezikoslovlje-doktorski",
@@ -118312,32 +119744,68 @@
     {
       "profileId": "ffos-knjizevnost-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffos-knjizevnost-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "ffos-knjizevnost-doktorski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffos-knjizevnost-doktorski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "ffos-knjizevnost-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffos-knjizevnost-doktorski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "ffos-knjizevnost-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffos-knjizevnost-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "ffos-knjizevnost-doktorski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffos-knjizevnost-doktorski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "ffos-knjizevnost-doktorski",
@@ -118538,8 +120006,15 @@
     {
       "profileId": "ffos-pedagogija-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffos-pedagogija-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "ffos-pedagogija-doktorski",
@@ -118550,20 +120025,42 @@
     {
       "profileId": "ffos-pedagogija-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffos-pedagogija-doktorski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "ffos-pedagogija-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffos-pedagogija-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "ffos-pedagogija-doktorski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffos-pedagogija-doktorski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "ffos-pedagogija-doktorski",
@@ -118764,8 +120261,15 @@
     {
       "profileId": "ffri-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffri-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "ffri-doktorski",
@@ -118776,14 +120280,28 @@
     {
       "profileId": "ffri-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffri-doktorski",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "ffri-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffri-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "ffri-doktorski",
@@ -118990,26 +120508,54 @@
     {
       "profileId": "ffzg-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffzg-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "ffzg-doktorski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffzg-doktorski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "ffzg-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffzg-doktorski",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "ffzg-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffzg-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "ffzg-doktorski",
@@ -119228,14 +120774,28 @@
     {
       "profileId": "fgag-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fgag-doktorski",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "fgag-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fgag-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "fgag-doktorski",
@@ -119442,8 +121002,15 @@
     {
       "profileId": "fizri-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fizri-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "fizri-doktorski",
@@ -119454,14 +121021,28 @@
     {
       "profileId": "fizri-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fizri-doktorski",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "fizri-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fizri-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "fizri-doktorski",
@@ -119668,8 +121249,15 @@
     {
       "profileId": "fmtu-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fmtu-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "fmtu-doktorski",
@@ -119680,14 +121268,28 @@
     {
       "profileId": "fmtu-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fmtu-doktorski",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "fmtu-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fmtu-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "fmtu-doktorski",
@@ -119894,26 +121496,55 @@
     {
       "profileId": "foozos-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:foozos-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "foozos-doktorski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:foozos-doktorski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "foozos-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:foozos-doktorski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "foozos-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:foozos-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "foozos-doktorski",
@@ -120125,26 +121756,54 @@
     {
       "profileId": "fpz-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fpz-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "fpz-doktorski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fpz-doktorski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "fpz-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fpz-doktorski",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "fpz-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fpz-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "fpz-doktorski",
@@ -120351,8 +122010,15 @@
     {
       "profileId": "gradri-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:gradri-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "gradri-doktorski",
@@ -120363,14 +122029,28 @@
     {
       "profileId": "gradri-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:gradri-doktorski",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "gradri-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:gradri-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "gradri-doktorski",
@@ -120577,8 +122257,15 @@
     {
       "profileId": "inf-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:inf-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "inf-doktorski",
@@ -120589,14 +122276,28 @@
     {
       "profileId": "inf-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:inf-doktorski",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "inf-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:inf-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "inf-doktorski",
@@ -120815,14 +122516,29 @@
     {
       "profileId": "kbfst-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:kbfst-doktorski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "kbfst-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:kbfst-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "kbfst-doktorski",
@@ -121034,8 +122750,15 @@
     {
       "profileId": "kifst-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:kifst-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "kifst-doktorski",
@@ -121046,14 +122769,29 @@
     {
       "profileId": "kifst-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:kifst-doktorski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "kifst-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:kifst-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "kifst-doktorski",
@@ -121260,26 +122998,55 @@
     {
       "profileId": "ktfst-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ktfst-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "ktfst-doktorski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ktfst-doktorski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "ktfst-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ktfst-doktorski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "ktfst-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ktfst-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "ktfst-doktorski",
@@ -121486,20 +123253,42 @@
     {
       "profileId": "mvi-seminarski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:mvi-seminarski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "mvi-seminarski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:mvi-seminarski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "mvi-seminarski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:mvi-seminarski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "mvi-seminarski",
@@ -121510,8 +123299,15 @@
     {
       "profileId": "mvi-seminarski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:mvi-seminarski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "mvi-seminarski",
@@ -121712,8 +123508,15 @@
     {
       "profileId": "pfri-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pfri-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "pfri-doktorski",
@@ -121724,14 +123527,28 @@
     {
       "profileId": "pfri-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pfri-doktorski",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "pfri-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pfri-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "pfri-doktorski",
@@ -121938,26 +123755,54 @@
     {
       "profileId": "pmf-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pmf-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "pmf-doktorski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pmf-doktorski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "pmf-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pmf-doktorski",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "pmf-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pmf-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "pmf-doktorski",
@@ -122164,26 +124009,55 @@
     {
       "profileId": "pravos-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pravos-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "pravos-doktorski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pravos-doktorski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "pravos-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pravos-doktorski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "pravos-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pravos-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "pravos-doktorski",
@@ -122390,8 +124264,15 @@
     {
       "profileId": "pravri-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pravri-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "pravri-doktorski",
@@ -122402,14 +124283,28 @@
     {
       "profileId": "pravri-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pravri-doktorski",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "pravri-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pravri-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "pravri-doktorski",
@@ -122616,26 +124511,54 @@
     {
       "profileId": "rgnf-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:rgnf-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "rgnf-doktorski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:rgnf-doktorski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "rgnf-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:rgnf-doktorski",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "rgnf-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:rgnf-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "rgnf-doktorski",
@@ -122842,8 +124765,15 @@
     {
       "profileId": "riteh-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:riteh-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "riteh-doktorski",
@@ -122854,14 +124784,28 @@
     {
       "profileId": "riteh-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:riteh-doktorski",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "riteh-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:riteh-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "riteh-doktorski",
@@ -123068,26 +125012,54 @@
     {
       "profileId": "sumfak-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:sumfak-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "sumfak-doktorski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:sumfak-doktorski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "sumfak-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:sumfak-doktorski",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "sumfak-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:sumfak-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "sumfak-doktorski",
@@ -123525,26 +125497,55 @@
     {
       "profileId": "unin-doktorski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:unin-doktorski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "unin-doktorski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:unin-doktorski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "unin-doktorski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:unin-doktorski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "unin-doktorski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:unin-doktorski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "unin-doktorski",

@@ -53,7 +53,9 @@
       "verifiedBy": "Daniel Risavi",
       "note": "Draft. Odjelne upute Strojarskog odjela 2025. (authority general); Pravilnik o zavrsnom i diplomskom radu 2025 (vuka-pravilnik-zavrsni-diplomski-2025) cl. 9 st. 2 i cl. 10 st. 1 delegira oblik rada na Upute. Upute pokrivaju i zavrsni i diplomski ('Završni / diplomski rad'). Postojeci unos --margins (needs-recheck, mehanicki nalaz) NE diram; ispravna vrijednost u istom dokumentu: 'Margine 2,0 cm (desno, gore i dolje) i 2,5 cm (lijevo).' Dva dopustena fonta (IZBOR). Naslovi poglavlja imaju zasebnu velicinu 14 (ne kodirano). odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
       "lastVerified": "2026-12-09",
-      "verifiedHash": "d73de07034527be55b6b5c4a80422ed4d61844292ad0c4427d70474ae7fbf7f2"
+      "verifiedHash": "d73de07034527be55b6b5c4a80422ed4d61844292ad0c4427d70474ae7fbf7f2",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "vuka-strojarski-zavrsni--font-size",
@@ -76,7 +78,9 @@
       "verifiedBy": "Daniel Risavi",
       "note": "Draft. Odjelne upute Strojarskog odjela 2025. (authority general); Pravilnik o zavrsnom i diplomskom radu 2025 (vuka-pravilnik-zavrsni-diplomski-2025) cl. 9 st. 2 i cl. 10 st. 1 delegira oblik rada na Upute. Upute pokrivaju i zavrsni i diplomski ('Završni / diplomski rad'). Postojeci unos --margins (needs-recheck, mehanicki nalaz) NE diram; ispravna vrijednost u istom dokumentu: 'Margine 2,0 cm (desno, gore i dolje) i 2,5 cm (lijevo).' odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
       "lastVerified": "2026-12-09",
-      "verifiedHash": "d73de07034527be55b6b5c4a80422ed4d61844292ad0c4427d70474ae7fbf7f2"
+      "verifiedHash": "d73de07034527be55b6b5c4a80422ed4d61844292ad0c4427d70474ae7fbf7f2",
+      "autoFixable": true,
+      "fixerId": "font-fixer"
     },
     {
       "ruleId": "vuka-strojarski-zavrsni--line-spacing",
@@ -97,7 +101,9 @@
       "verifiedBy": "Daniel Risavi",
       "note": "Draft. Odjelne upute Strojarskog odjela 2025. (authority general); Pravilnik o zavrsnom i diplomskom radu 2025 (vuka-pravilnik-zavrsni-diplomski-2025) cl. 9 st. 2 i cl. 10 st. 1 delegira oblik rada na Upute. Upute pokrivaju i zavrsni i diplomski ('Završni / diplomski rad'). Postojeci unos --margins (needs-recheck, mehanicki nalaz) NE diram; ispravna vrijednost u istom dokumentu: 'Margine 2,0 cm (desno, gore i dolje) i 2,5 cm (lijevo).' odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
       "lastVerified": "2026-12-09",
-      "verifiedHash": "d73de07034527be55b6b5c4a80422ed4d61844292ad0c4427d70474ae7fbf7f2"
+      "verifiedHash": "d73de07034527be55b6b5c4a80422ed4d61844292ad0c4427d70474ae7fbf7f2",
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer"
     },
     {
       "ruleId": "vuka-strojarski-zavrsni--justify",
@@ -118,7 +124,9 @@
       "verifiedBy": "Daniel Risavi",
       "note": "Draft. Odjelne upute Strojarskog odjela 2025. (authority general); Pravilnik o zavrsnom i diplomskom radu 2025 (vuka-pravilnik-zavrsni-diplomski-2025) cl. 9 st. 2 i cl. 10 st. 1 delegira oblik rada na Upute. Upute pokrivaju i zavrsni i diplomski ('Završni / diplomski rad'). Postojeci unos --margins (needs-recheck, mehanicki nalaz) NE diram; ispravna vrijednost u istom dokumentu: 'Margine 2,0 cm (desno, gore i dolje) i 2,5 cm (lijevo).' odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
       "lastVerified": "2026-12-09",
-      "verifiedHash": "d73de07034527be55b6b5c4a80422ed4d61844292ad0c4427d70474ae7fbf7f2"
+      "verifiedHash": "d73de07034527be55b6b5c4a80422ed4d61844292ad0c4427d70474ae7fbf7f2",
+      "autoFixable": true,
+      "fixerId": "alignment-fixer"
     },
     {
       "ruleId": "vuka-strojarski-zavrsni--paper-size",
@@ -139,7 +147,9 @@
       "verifiedBy": "Daniel Risavi",
       "note": "Draft. Odjelne upute Strojarskog odjela 2025. (authority general); Pravilnik o zavrsnom i diplomskom radu 2025 (vuka-pravilnik-zavrsni-diplomski-2025) cl. 9 st. 2 i cl. 10 st. 1 delegira oblik rada na Upute. Upute pokrivaju i zavrsni i diplomski ('Završni / diplomski rad'). Postojeci unos --margins (needs-recheck, mehanicki nalaz) NE diram; ispravna vrijednost u istom dokumentu: 'Margine 2,0 cm (desno, gore i dolje) i 2,5 cm (lijevo).' Iznimka za priloge. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
       "lastVerified": "2026-12-09",
-      "verifiedHash": "d73de07034527be55b6b5c4a80422ed4d61844292ad0c4427d70474ae7fbf7f2"
+      "verifiedHash": "d73de07034527be55b6b5c4a80422ed4d61844292ad0c4427d70474ae7fbf7f2",
+      "autoFixable": true,
+      "fixerId": "paper-size-fixer"
     },
     {
       "ruleId": "vuka-strojarski-zavrsni--page-numbers",

@@ -216,7 +216,9 @@
       "modalitySource": "human",
       "lastVerified": "2026-12-09",
       "reviewedBy": null,
-      "verifiedHash": "063ac1590d83a26cc5330392bd822dae0833596401a4c3ca548b8537f6c4c7a9"
+      "verifiedHash": "063ac1590d83a26cc5330392bd822dae0833596401a4c3ca548b8537f6c4c7a9",
+      "autoFixable": true,
+      "fixerId": "alignment-fixer"
     }
   ]
 }

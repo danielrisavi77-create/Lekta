@@ -23,13 +23,15 @@
         "lastVerified": "2026-12-09",
         "verifiedBy": "Daniel Risavi",
         "reviewedBy": null,
-        "recommendedFixerId": "font-fixer",
+        "recommendedFixerId": null,
         "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
         "modality": "obligation",
         "modalitySource": "human",
         "scope": "whole",
         "scored": true,
-        "note": "odluka vlasnika u sesiji 2026-12-09: Upute obvezne, boduj ih. Izvor stavlja pravilo pod naslov \"Preporuke za tehničko oblikovanje rada\" (font: \"preporučuju se\"), ali Pravilnik Upute cini obveznima: cl. 11 Pravilnika o izradi i obrani diplomskoga rada (sumfak-pravilnik-diplomski-2024, PDF str. 2): \"Sadržaj i izgled diplomskoga rada određen je Uputama za izradu završnoga i diplomskoga rada (u daljnjem tekstu: Upute).\" (diplomski pravilnik, za razliku od zavrsnog, ne kaze da su Upute \"sastavni dio\"). Authority ostaje program-page (Upute su dokument fakulteta), delegacija pravilnikom zapisana je ovdje; reviewedBy nije upisan (odluka koordinatora 2026-12-09). Doslovan citat (podniz jednog odlomka word/document.xml) i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju."
+        "note": "odluka vlasnika u sesiji 2026-12-09: Upute obvezne, boduj ih. Izvor stavlja pravilo pod naslov \"Preporuke za tehničko oblikovanje rada\" (font: \"preporučuju se\"), ali Pravilnik Upute cini obveznima: cl. 11 Pravilnika o izradi i obrani diplomskoga rada (sumfak-pravilnik-diplomski-2024, PDF str. 2): \"Sadržaj i izgled diplomskoga rada određen je Uputama za izradu završnoga i diplomskoga rada (u daljnjem tekstu: Upute).\" (diplomski pravilnik, za razliku od zavrsnog, ne kaze da su Upute \"sastavni dio\"). Authority ostaje program-page (Upute su dokument fakulteta), delegacija pravilnikom zapisana je ovdje; reviewedBy nije upisan (odluka koordinatora 2026-12-09). Doslovan citat (podniz jednog odlomka word/document.xml) i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju.",
+        "autoFixable": true,
+        "fixerId": "font-fixer"
       },
       {
         "ruleId": "sumfak-diplomski--font-size",
@@ -49,13 +51,15 @@
         "lastVerified": "2026-12-09",
         "verifiedBy": "Daniel Risavi",
         "reviewedBy": null,
-        "recommendedFixerId": "font-fixer",
+        "recommendedFixerId": null,
         "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
         "modality": "obligation",
         "modalitySource": "human",
         "scope": "whole",
         "scored": true,
-        "note": "odluka vlasnika u sesiji 2026-12-09: Upute obvezne, boduj ih. Izvor stavlja pravilo pod naslov \"Preporuke za tehničko oblikovanje rada\" (font: \"preporučuju se\"), ali Pravilnik Upute cini obveznima: cl. 11 Pravilnika o izradi i obrani diplomskoga rada (sumfak-pravilnik-diplomski-2024, PDF str. 2): \"Sadržaj i izgled diplomskoga rada određen je Uputama za izradu završnoga i diplomskoga rada (u daljnjem tekstu: Upute).\" (diplomski pravilnik, za razliku od zavrsnog, ne kaze da su Upute \"sastavni dio\"). Authority ostaje program-page (Upute su dokument fakulteta), delegacija pravilnikom zapisana je ovdje; reviewedBy nije upisan (odluka koordinatora 2026-12-09). Doslovan citat (podniz jednog odlomka word/document.xml) i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju. Vrijednost ispravljena s [12] na [11, 12]: citat dopusta obje velicine (isto kao naslijedjeni rules.size), pa bi samo 12 obaralo sukladan rad od 11 pt."
+        "note": "odluka vlasnika u sesiji 2026-12-09: Upute obvezne, boduj ih. Izvor stavlja pravilo pod naslov \"Preporuke za tehničko oblikovanje rada\" (font: \"preporučuju se\"), ali Pravilnik Upute cini obveznima: cl. 11 Pravilnika o izradi i obrani diplomskoga rada (sumfak-pravilnik-diplomski-2024, PDF str. 2): \"Sadržaj i izgled diplomskoga rada određen je Uputama za izradu završnoga i diplomskoga rada (u daljnjem tekstu: Upute).\" (diplomski pravilnik, za razliku od zavrsnog, ne kaze da su Upute \"sastavni dio\"). Authority ostaje program-page (Upute su dokument fakulteta), delegacija pravilnikom zapisana je ovdje; reviewedBy nije upisan (odluka koordinatora 2026-12-09). Doslovan citat (podniz jednog odlomka word/document.xml) i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju. Vrijednost ispravljena s [12] na [11, 12]: citat dopusta obje velicine (isto kao naslijedjeni rules.size), pa bi samo 12 obaralo sukladan rad od 11 pt.",
+        "autoFixable": true,
+        "fixerId": "font-fixer"
       },
       {
         "ruleId": "sumfak-diplomski--line-spacing",
@@ -72,13 +76,15 @@
         "lastVerified": "2026-12-09",
         "verifiedBy": "Daniel Risavi",
         "reviewedBy": null,
-        "recommendedFixerId": "line-spacing-fixer",
+        "recommendedFixerId": null,
         "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
         "modality": "obligation",
         "modalitySource": "human",
         "scope": "whole",
         "scored": true,
-        "note": "odluka vlasnika u sesiji 2026-12-09: Upute obvezne, boduj ih. Izvor stavlja pravilo pod naslov \"Preporuke za tehničko oblikovanje rada\" (font: \"preporučuju se\"), ali Pravilnik Upute cini obveznima: cl. 11 Pravilnika o izradi i obrani diplomskoga rada (sumfak-pravilnik-diplomski-2024, PDF str. 2): \"Sadržaj i izgled diplomskoga rada određen je Uputama za izradu završnoga i diplomskoga rada (u daljnjem tekstu: Upute).\" (diplomski pravilnik, za razliku od zavrsnog, ne kaze da su Upute \"sastavni dio\"). Authority ostaje program-page (Upute su dokument fakulteta), delegacija pravilnikom zapisana je ovdje; reviewedBy nije upisan (odluka koordinatora 2026-12-09). Doslovan citat (podniz jednog odlomka word/document.xml) i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju."
+        "note": "odluka vlasnika u sesiji 2026-12-09: Upute obvezne, boduj ih. Izvor stavlja pravilo pod naslov \"Preporuke za tehničko oblikovanje rada\" (font: \"preporučuju se\"), ali Pravilnik Upute cini obveznima: cl. 11 Pravilnika o izradi i obrani diplomskoga rada (sumfak-pravilnik-diplomski-2024, PDF str. 2): \"Sadržaj i izgled diplomskoga rada određen je Uputama za izradu završnoga i diplomskoga rada (u daljnjem tekstu: Upute).\" (diplomski pravilnik, za razliku od zavrsnog, ne kaze da su Upute \"sastavni dio\"). Authority ostaje program-page (Upute su dokument fakulteta), delegacija pravilnikom zapisana je ovdje; reviewedBy nije upisan (odluka koordinatora 2026-12-09). Doslovan citat (podniz jednog odlomka word/document.xml) i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju.",
+        "autoFixable": true,
+        "fixerId": "line-spacing-fixer"
       },
       {
         "ruleId": "sumfak-diplomski--margins",
@@ -100,13 +106,15 @@
         "lastVerified": "2026-12-09",
         "verifiedBy": "Daniel Risavi",
         "reviewedBy": null,
-        "recommendedFixerId": "margins-fixer",
+        "recommendedFixerId": null,
         "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
         "modality": "obligation",
         "modalitySource": "human",
         "scope": "whole",
         "scored": true,
-        "note": "odluka vlasnika u sesiji 2026-12-09: Upute obvezne, boduj ih. Izvor stavlja pravilo pod naslov \"Preporuke za tehničko oblikovanje rada\" (font: \"preporučuju se\"), ali Pravilnik Upute cini obveznima: cl. 11 Pravilnika o izradi i obrani diplomskoga rada (sumfak-pravilnik-diplomski-2024, PDF str. 2): \"Sadržaj i izgled diplomskoga rada određen je Uputama za izradu završnoga i diplomskoga rada (u daljnjem tekstu: Upute).\" (diplomski pravilnik, za razliku od zavrsnog, ne kaze da su Upute \"sastavni dio\"). Authority ostaje program-page (Upute su dokument fakulteta), delegacija pravilnikom zapisana je ovdje; reviewedBy nije upisan (odluka koordinatora 2026-12-09). Doslovan citat (podniz jednog odlomka word/document.xml) i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju."
+        "note": "odluka vlasnika u sesiji 2026-12-09: Upute obvezne, boduj ih. Izvor stavlja pravilo pod naslov \"Preporuke za tehničko oblikovanje rada\" (font: \"preporučuju se\"), ali Pravilnik Upute cini obveznima: cl. 11 Pravilnika o izradi i obrani diplomskoga rada (sumfak-pravilnik-diplomski-2024, PDF str. 2): \"Sadržaj i izgled diplomskoga rada određen je Uputama za izradu završnoga i diplomskoga rada (u daljnjem tekstu: Upute).\" (diplomski pravilnik, za razliku od zavrsnog, ne kaze da su Upute \"sastavni dio\"). Authority ostaje program-page (Upute su dokument fakulteta), delegacija pravilnikom zapisana je ovdje; reviewedBy nije upisan (odluka koordinatora 2026-12-09). Doslovan citat (podniz jednog odlomka word/document.xml) i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju.",
+        "autoFixable": true,
+        "fixerId": "margins-fixer"
       },
       {
         "ruleId": "sumfak-diplomski--justify",
@@ -123,13 +131,15 @@
         "lastVerified": "2026-12-09",
         "verifiedBy": "Daniel Risavi",
         "reviewedBy": null,
-        "recommendedFixerId": "alignment-fixer",
+        "recommendedFixerId": null,
         "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
         "modality": "obligation",
         "modalitySource": "human",
         "scope": "whole",
         "scored": true,
-        "note": "odluka vlasnika u sesiji 2026-12-09: Upute obvezne, boduj ih. Izvor stavlja pravilo pod naslov \"Preporuke za tehničko oblikovanje rada\" (font: \"preporučuju se\"), ali Pravilnik Upute cini obveznima: cl. 11 Pravilnika o izradi i obrani diplomskoga rada (sumfak-pravilnik-diplomski-2024, PDF str. 2): \"Sadržaj i izgled diplomskoga rada određen je Uputama za izradu završnoga i diplomskoga rada (u daljnjem tekstu: Upute).\" (diplomski pravilnik, za razliku od zavrsnog, ne kaze da su Upute \"sastavni dio\"). Authority ostaje program-page (Upute su dokument fakulteta), delegacija pravilnikom zapisana je ovdje; reviewedBy nije upisan (odluka koordinatora 2026-12-09). Doslovan citat (podniz jednog odlomka word/document.xml) i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju."
+        "note": "odluka vlasnika u sesiji 2026-12-09: Upute obvezne, boduj ih. Izvor stavlja pravilo pod naslov \"Preporuke za tehničko oblikovanje rada\" (font: \"preporučuju se\"), ali Pravilnik Upute cini obveznima: cl. 11 Pravilnika o izradi i obrani diplomskoga rada (sumfak-pravilnik-diplomski-2024, PDF str. 2): \"Sadržaj i izgled diplomskoga rada određen je Uputama za izradu završnoga i diplomskoga rada (u daljnjem tekstu: Upute).\" (diplomski pravilnik, za razliku od zavrsnog, ne kaze da su Upute \"sastavni dio\"). Authority ostaje program-page (Upute su dokument fakulteta), delegacija pravilnikom zapisana je ovdje; reviewedBy nije upisan (odluka koordinatora 2026-12-09). Doslovan citat (podniz jednog odlomka word/document.xml) i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju.",
+        "autoFixable": true,
+        "fixerId": "alignment-fixer"
       },
       {
         "ruleId": "sumfak-diplomski--paper-size",
@@ -282,13 +292,15 @@
         "lastVerified": "2026-12-09",
         "verifiedBy": "Daniel Risavi",
         "reviewedBy": null,
-        "recommendedFixerId": "font-fixer",
+        "recommendedFixerId": null,
         "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
         "modality": "obligation",
         "modalitySource": "human",
         "scope": "whole",
         "scored": true,
-        "note": "odluka vlasnika u sesiji 2026-12-09: Upute obvezne, boduj ih. Izvor stavlja pravilo pod naslov \"Preporuke za tehničko oblikovanje rada\" (font: \"preporučuju se\"), ali Pravilnik Upute cini obveznima: cl. 7 Pravilnika o izradi i obrani zavrsnoga rada (sumfak-pravilnik-zavrsni-2024, PDF str. 2, na snazi od 7.12.2024.): \"Sadržaj i izgled završnoga rada određenje Uputama za izradu završnoga i diplomskog rada (u daljnjem tekstu: Upute) koje su sastavni dio ovoga Pravilnika.\" (\"određenje\" je doslovno iz tekstnog sloja). Authority ostaje program-page (Upute su dokument fakulteta), delegacija pravilnikom zapisana je ovdje; reviewedBy nije upisan (odluka koordinatora 2026-12-09). Doslovan citat (podniz jednog odlomka word/document.xml) i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju."
+        "note": "odluka vlasnika u sesiji 2026-12-09: Upute obvezne, boduj ih. Izvor stavlja pravilo pod naslov \"Preporuke za tehničko oblikovanje rada\" (font: \"preporučuju se\"), ali Pravilnik Upute cini obveznima: cl. 7 Pravilnika o izradi i obrani zavrsnoga rada (sumfak-pravilnik-zavrsni-2024, PDF str. 2, na snazi od 7.12.2024.): \"Sadržaj i izgled završnoga rada određenje Uputama za izradu završnoga i diplomskog rada (u daljnjem tekstu: Upute) koje su sastavni dio ovoga Pravilnika.\" (\"određenje\" je doslovno iz tekstnog sloja). Authority ostaje program-page (Upute su dokument fakulteta), delegacija pravilnikom zapisana je ovdje; reviewedBy nije upisan (odluka koordinatora 2026-12-09). Doslovan citat (podniz jednog odlomka word/document.xml) i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju.",
+        "autoFixable": true,
+        "fixerId": "font-fixer"
       },
       {
         "ruleId": "sumfak-zavrsni--font-size",
@@ -308,13 +320,15 @@
         "lastVerified": "2026-12-09",
         "verifiedBy": "Daniel Risavi",
         "reviewedBy": null,
-        "recommendedFixerId": "font-fixer",
+        "recommendedFixerId": null,
         "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
         "modality": "obligation",
         "modalitySource": "human",
         "scope": "whole",
         "scored": true,
-        "note": "odluka vlasnika u sesiji 2026-12-09: Upute obvezne, boduj ih. Izvor stavlja pravilo pod naslov \"Preporuke za tehničko oblikovanje rada\" (font: \"preporučuju se\"), ali Pravilnik Upute cini obveznima: cl. 7 Pravilnika o izradi i obrani zavrsnoga rada (sumfak-pravilnik-zavrsni-2024, PDF str. 2, na snazi od 7.12.2024.): \"Sadržaj i izgled završnoga rada određenje Uputama za izradu završnoga i diplomskog rada (u daljnjem tekstu: Upute) koje su sastavni dio ovoga Pravilnika.\" (\"određenje\" je doslovno iz tekstnog sloja). Authority ostaje program-page (Upute su dokument fakulteta), delegacija pravilnikom zapisana je ovdje; reviewedBy nije upisan (odluka koordinatora 2026-12-09). Doslovan citat (podniz jednog odlomka word/document.xml) i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju. Vrijednost ispravljena s [12] na [11, 12]: citat dopusta obje velicine (isto kao naslijedjeni rules.size), pa bi samo 12 obaralo sukladan rad od 11 pt."
+        "note": "odluka vlasnika u sesiji 2026-12-09: Upute obvezne, boduj ih. Izvor stavlja pravilo pod naslov \"Preporuke za tehničko oblikovanje rada\" (font: \"preporučuju se\"), ali Pravilnik Upute cini obveznima: cl. 7 Pravilnika o izradi i obrani zavrsnoga rada (sumfak-pravilnik-zavrsni-2024, PDF str. 2, na snazi od 7.12.2024.): \"Sadržaj i izgled završnoga rada određenje Uputama za izradu završnoga i diplomskog rada (u daljnjem tekstu: Upute) koje su sastavni dio ovoga Pravilnika.\" (\"određenje\" je doslovno iz tekstnog sloja). Authority ostaje program-page (Upute su dokument fakulteta), delegacija pravilnikom zapisana je ovdje; reviewedBy nije upisan (odluka koordinatora 2026-12-09). Doslovan citat (podniz jednog odlomka word/document.xml) i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju. Vrijednost ispravljena s [12] na [11, 12]: citat dopusta obje velicine (isto kao naslijedjeni rules.size), pa bi samo 12 obaralo sukladan rad od 11 pt.",
+        "autoFixable": true,
+        "fixerId": "font-fixer"
       },
       {
         "ruleId": "sumfak-zavrsni--line-spacing",
@@ -331,13 +345,15 @@
         "lastVerified": "2026-12-09",
         "verifiedBy": "Daniel Risavi",
         "reviewedBy": null,
-        "recommendedFixerId": "line-spacing-fixer",
+        "recommendedFixerId": null,
         "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
         "modality": "obligation",
         "modalitySource": "human",
         "scope": "whole",
         "scored": true,
-        "note": "odluka vlasnika u sesiji 2026-12-09: Upute obvezne, boduj ih. Izvor stavlja pravilo pod naslov \"Preporuke za tehničko oblikovanje rada\" (font: \"preporučuju se\"), ali Pravilnik Upute cini obveznima: cl. 7 Pravilnika o izradi i obrani zavrsnoga rada (sumfak-pravilnik-zavrsni-2024, PDF str. 2, na snazi od 7.12.2024.): \"Sadržaj i izgled završnoga rada određenje Uputama za izradu završnoga i diplomskog rada (u daljnjem tekstu: Upute) koje su sastavni dio ovoga Pravilnika.\" (\"određenje\" je doslovno iz tekstnog sloja). Authority ostaje program-page (Upute su dokument fakulteta), delegacija pravilnikom zapisana je ovdje; reviewedBy nije upisan (odluka koordinatora 2026-12-09). Doslovan citat (podniz jednog odlomka word/document.xml) i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju."
+        "note": "odluka vlasnika u sesiji 2026-12-09: Upute obvezne, boduj ih. Izvor stavlja pravilo pod naslov \"Preporuke za tehničko oblikovanje rada\" (font: \"preporučuju se\"), ali Pravilnik Upute cini obveznima: cl. 7 Pravilnika o izradi i obrani zavrsnoga rada (sumfak-pravilnik-zavrsni-2024, PDF str. 2, na snazi od 7.12.2024.): \"Sadržaj i izgled završnoga rada određenje Uputama za izradu završnoga i diplomskog rada (u daljnjem tekstu: Upute) koje su sastavni dio ovoga Pravilnika.\" (\"određenje\" je doslovno iz tekstnog sloja). Authority ostaje program-page (Upute su dokument fakulteta), delegacija pravilnikom zapisana je ovdje; reviewedBy nije upisan (odluka koordinatora 2026-12-09). Doslovan citat (podniz jednog odlomka word/document.xml) i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju.",
+        "autoFixable": true,
+        "fixerId": "line-spacing-fixer"
       },
       {
         "ruleId": "sumfak-zavrsni--margins",
@@ -359,13 +375,15 @@
         "lastVerified": "2026-12-09",
         "verifiedBy": "Daniel Risavi",
         "reviewedBy": null,
-        "recommendedFixerId": "margins-fixer",
+        "recommendedFixerId": null,
         "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
         "modality": "obligation",
         "modalitySource": "human",
         "scope": "whole",
         "scored": true,
-        "note": "odluka vlasnika u sesiji 2026-12-09: Upute obvezne, boduj ih. Izvor stavlja pravilo pod naslov \"Preporuke za tehničko oblikovanje rada\" (font: \"preporučuju se\"), ali Pravilnik Upute cini obveznima: cl. 7 Pravilnika o izradi i obrani zavrsnoga rada (sumfak-pravilnik-zavrsni-2024, PDF str. 2, na snazi od 7.12.2024.): \"Sadržaj i izgled završnoga rada određenje Uputama za izradu završnoga i diplomskog rada (u daljnjem tekstu: Upute) koje su sastavni dio ovoga Pravilnika.\" (\"određenje\" je doslovno iz tekstnog sloja). Authority ostaje program-page (Upute su dokument fakulteta), delegacija pravilnikom zapisana je ovdje; reviewedBy nije upisan (odluka koordinatora 2026-12-09). Doslovan citat (podniz jednog odlomka word/document.xml) i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju."
+        "note": "odluka vlasnika u sesiji 2026-12-09: Upute obvezne, boduj ih. Izvor stavlja pravilo pod naslov \"Preporuke za tehničko oblikovanje rada\" (font: \"preporučuju se\"), ali Pravilnik Upute cini obveznima: cl. 7 Pravilnika o izradi i obrani zavrsnoga rada (sumfak-pravilnik-zavrsni-2024, PDF str. 2, na snazi od 7.12.2024.): \"Sadržaj i izgled završnoga rada određenje Uputama za izradu završnoga i diplomskog rada (u daljnjem tekstu: Upute) koje su sastavni dio ovoga Pravilnika.\" (\"određenje\" je doslovno iz tekstnog sloja). Authority ostaje program-page (Upute su dokument fakulteta), delegacija pravilnikom zapisana je ovdje; reviewedBy nije upisan (odluka koordinatora 2026-12-09). Doslovan citat (podniz jednog odlomka word/document.xml) i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju.",
+        "autoFixable": true,
+        "fixerId": "margins-fixer"
       },
       {
         "ruleId": "sumfak-zavrsni--justify",
@@ -382,13 +400,15 @@
         "lastVerified": "2026-12-09",
         "verifiedBy": "Daniel Risavi",
         "reviewedBy": null,
-        "recommendedFixerId": "alignment-fixer",
+        "recommendedFixerId": null,
         "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
         "modality": "obligation",
         "modalitySource": "human",
         "scope": "whole",
         "scored": true,
-        "note": "odluka vlasnika u sesiji 2026-12-09: Upute obvezne, boduj ih. Izvor stavlja pravilo pod naslov \"Preporuke za tehničko oblikovanje rada\" (font: \"preporučuju se\"), ali Pravilnik Upute cini obveznima: cl. 7 Pravilnika o izradi i obrani zavrsnoga rada (sumfak-pravilnik-zavrsni-2024, PDF str. 2, na snazi od 7.12.2024.): \"Sadržaj i izgled završnoga rada određenje Uputama za izradu završnoga i diplomskog rada (u daljnjem tekstu: Upute) koje su sastavni dio ovoga Pravilnika.\" (\"određenje\" je doslovno iz tekstnog sloja). Authority ostaje program-page (Upute su dokument fakulteta), delegacija pravilnikom zapisana je ovdje; reviewedBy nije upisan (odluka koordinatora 2026-12-09). Doslovan citat (podniz jednog odlomka word/document.xml) i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju."
+        "note": "odluka vlasnika u sesiji 2026-12-09: Upute obvezne, boduj ih. Izvor stavlja pravilo pod naslov \"Preporuke za tehničko oblikovanje rada\" (font: \"preporučuju se\"), ali Pravilnik Upute cini obveznima: cl. 7 Pravilnika o izradi i obrani zavrsnoga rada (sumfak-pravilnik-zavrsni-2024, PDF str. 2, na snazi od 7.12.2024.): \"Sadržaj i izgled završnoga rada određenje Uputama za izradu završnoga i diplomskog rada (u daljnjem tekstu: Upute) koje su sastavni dio ovoga Pravilnika.\" (\"određenje\" je doslovno iz tekstnog sloja). Authority ostaje program-page (Upute su dokument fakulteta), delegacija pravilnikom zapisana je ovdje; reviewedBy nije upisan (odluka koordinatora 2026-12-09). Doslovan citat (podniz jednog odlomka word/document.xml) i lokator provjerio agent na snimci; vlasnik potvrdjuje pri spajanju.",
+        "autoFixable": true,
+        "fixerId": "alignment-fixer"
       },
       {
         "ruleId": "sumfak-zavrsni--citation-style",
