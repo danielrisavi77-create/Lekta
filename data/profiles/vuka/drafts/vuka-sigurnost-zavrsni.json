@@ -82,6 +82,27 @@
       "confirmedVia": "ai-1pass-batch",
       "verifiedHash": "53f81d674eab02246a2fdca11e8c440fe55b3713de085b3a4910793a96608245",
       "note": "Vrijednost spustena s \"ieee\" na \"custom\" 2026-08-29. Citat propisuje BROJCANO navodjenje u uglatim zagradama, a ne IEEE: IEEE je imenovan stil s vlastitim pravilima oblikovanja koja izvor nigdje ne navodi. Pretrazena su sva citljiva vrela svih 26 profila s tim tokenom; rijec \"IEEE\" pojavljuje se u tocno jednom, i to kao ime casopisa u primjeru literature (\"IEEE Trans. Ind. Electron.\"). Bodovno neutralno (izmjereno: ieee, vancouver i custom daju istu ocjenu, isti broj bodovanih provjera i isti nazivnik). Isti postupak kao FER 2c214fd7."
+    },
+    {
+      "ruleId": "vuka-sigurnost-zavrsni--required-sections",
+      "modality": "obligation",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "required-sections",
+      "value": [
+        "predgovor"
+      ],
+      "category": "structure",
+      "label": "Obvezne cjeline rada (predgovor)",
+      "machineCheckable": false,
+      "authority": "general",
+      "sourceId": "vuka-sigurnost-upute-2026",
+      "sourcePage": null,
+      "quote": "Završni/diplomski rad mora imati predgovor pri čemu je potrebno imati sljedeće:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "Draft. Jedina dodatna odredba bez kvalifikatora koja nije vec draftana. Font, velicina i prored ostaju 'preporuca se' (advisory), margine su raspon 2,5-3,0 cm. Postojeci unosi se ne mijenjaju."
     }
   ]
 }
