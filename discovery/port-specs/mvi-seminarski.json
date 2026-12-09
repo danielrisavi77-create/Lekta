@@ -1,0 +1,59 @@
+{
+  "faculty": "mvi",
+  "institution": "unizg",
+  "catalogPrograms": [],
+  "sources": [],
+  "profiles": [
+    {
+      "id": "mvi-seminarski",
+      "unitId": "mvi",
+      "programs": [
+        "Protestantska teologija"
+      ],
+      "workTypes": [
+        "seminar"
+      ],
+      "status": "partial",
+      "profileLabel": "Teoloski fakultet Matija Vlacic Ilirik, seminarski rad (pismeni rad)",
+      "verifiedAt": null,
+      "documentDate": "2025",
+      "rules": {
+        "font": [
+          "Calibri",
+          "Times New Roman",
+          "Courier New",
+          "Arial",
+          "Bookman Old Style"
+        ],
+        "size": [
+          12
+        ],
+        "justify": true,
+        "paperSizes": [
+          "A4"
+        ],
+        "requirePageNumbers": true,
+        "recommendedCitation": "chicago-notes"
+      },
+      "facts": [],
+      "note": "Izvor mvi-upute-pismeni-radovi-2025 vrijedi za SVE pismene radove Centra, pa i seminarske; dokument ne imenuje vrstu rada. ZAVISNOST: izvor i njegov unos u source-registry.json nalaze se na grani wave1/st-du (commit 161e7573), ne na masteru; ovaj nacrt se smije integrirati tek nakon te grane. Font i velicina su preporuka (modalitet recommendation), fusnote 10 tocaka je propisano, margine 2,5 do 3,5 cm (gornja granica nije izrazena u vrijednosti). Nacrt: status draft, scored false.",
+      "sources": [],
+      "sourceHierarchy": [
+        "Upute za izradu pismenih radova (Prototip pismenog rada, MVI, 2025)"
+      ],
+      "ruleAuthority": "official-program-guidelines",
+      "normativeScope": [
+        "Format papira",
+        "Obostrano poravnanje",
+        "Velicina slova u fusnotama",
+        "Margine",
+        "Numeriranje stranica"
+      ],
+      "advisoryScope": [
+        "Vrsta slova",
+        "Velicina slova",
+        "Nacin citiranja (Chicago)"
+      ]
+    }
+  ]
+}
