@@ -1,0 +1,78 @@
+{
+  "napomena": "T57 savjetodavna mjera brzine analize. Milisekunde ovise o stroju (informativno); ratchet cita samo omjer p95/kalibracija iz polja baseline. Nije u regen:all. Osvjezi: npx vite-node scripts/measure-analysis-speed.mts -- --update-baseline",
+  "tolerance": {
+    "perDoc": 1.75,
+    "total": 1.5
+  },
+  "baseline": {
+    "docs": {
+      "fsb--article--diplomski--neuredan": 22.158,
+      "fpzg--final--prijediplomski--uskladjen": 23.977,
+      "effectus--seminar--diplomski--neuredan": 20.628,
+      "ffzg--graduate--diplomski--neuredan": 27.917,
+      "algebra--specialist--poslijediplomski--uskladjen": 45.243,
+      "arh--doctoral--poslijediplomski--neuredan": 36.712
+    },
+    "total": 38.838
+  },
+  "lastMeasurement": {
+    "runs": 15,
+    "calibrationMs": 35.316,
+    "docs": [
+      {
+        "id": "fsb--article--diplomski--neuredan",
+        "samples": 15,
+        "p50": 665.098,
+        "p95": 782.54,
+        "max": 782.54,
+        "ratioP95": 22.158
+      },
+      {
+        "id": "fpzg--final--prijediplomski--uskladjen",
+        "samples": 15,
+        "p50": 718.448,
+        "p95": 846.751,
+        "max": 846.751,
+        "ratioP95": 23.977
+      },
+      {
+        "id": "effectus--seminar--diplomski--neuredan",
+        "samples": 15,
+        "p50": 646.871,
+        "p95": 728.491,
+        "max": 728.491,
+        "ratioP95": 20.628
+      },
+      {
+        "id": "ffzg--graduate--diplomski--neuredan",
+        "samples": 15,
+        "p50": 871.334,
+        "p95": 985.917,
+        "max": 985.917,
+        "ratioP95": 27.917
+      },
+      {
+        "id": "algebra--specialist--poslijediplomski--uskladjen",
+        "samples": 15,
+        "p50": 1336.519,
+        "p95": 1597.793,
+        "max": 1597.793,
+        "ratioP95": 45.243
+      },
+      {
+        "id": "arh--doctoral--poslijediplomski--neuredan",
+        "samples": 15,
+        "p50": 1162.563,
+        "p95": 1296.495,
+        "max": 1296.495,
+        "ratioP95": 36.712
+      }
+    ],
+    "total": {
+      "samples": 90,
+      "p50": 782.54,
+      "p95": 1371.595,
+      "ratioP95": 38.838
+    }
+  }
+}
