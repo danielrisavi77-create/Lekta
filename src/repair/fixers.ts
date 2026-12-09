@@ -11,6 +11,7 @@ import {
   patchDefaultFont,
   resolveBodyParagraphStyleId,
   resolveDefaultParagraphStyleId,
+  styleRunProperty,
   patchDefaultSpacing,
   patchDefaultParagraphSpacing,
   patchDefaultAlignment,
@@ -37,6 +38,8 @@ import {
   markTocFieldsDirty,
   patchFootnoteTypography,
   patchFootnoteTextLineSpacing,
+  dominantFootnoteRunProperty,
+  patchForeignStyledFootnotes,
   type HeadingFormatSpec,
   type HeadingParagraphTarget,
   ensureHeadingNumbering,
@@ -47,9 +50,10 @@ import {
   type ParagraphFormattingTarget,
 } from './xml-patch.ts';
 import { upperCaseHeadings } from './heading-case.ts';
-import { stripDirectFormatting, type RunLevelResult } from './run-level.ts';
+import { dominantBodyRunProperty, stripDirectFormatting, type RunLevelResult } from './run-level.ts';
+import { resolveTarget } from './target-constraint.ts';
 import { stripOrphanedEmptyParagraphs } from './paragraph-cleanup.ts';
-import { sectionName } from '../utils/helpers.ts';
+import { normalize, sectionName } from '../utils/helpers.ts';
 import { type ElementCaptionFixParams } from './element-caption-fixer.ts';
 import { type BibliographyRepairParams } from './bibliography-repair-fixer.ts';
 import { type CitationBibliographySyncParams } from './citation-bibliography-sync-fixer.ts';
@@ -281,17 +285,76 @@ function deepAllowedStyles(stylesXml: string, bodyStyleId: string | null): reado
   return bodyStyleId && bodyStyleId !== defaultStyleId ? [defaultStyleId, bodyStyleId] : [defaultStyleId];
 }
 
+/**
+ * Tolerancija velicine jednaka analizi: `near(dominantSize, x, .1)` u
+ * src/scoring/evaluate/formatting.ts. Velicinu koju analiza prihvaca popravak ne smije mijenjati.
+ */
+const SIZE_MATCH_TOLERANCE_PT = 0.1;
+
+/**
+ * Zatecena DJELOTVORNA vrijednost svojstva teksta: tekst bez izravne vrijednosti broji se pod
+ * vrijednost stila kojim je oblikovan, pa se zbraja s istom izravnom vrijednoscu (ista podobnost i
+ * tezina kao duboko ciscenje). `null` kad nije poznata.
+ */
+function measureRunProperty(
+  xml: string,
+  stylesXml: string,
+  allowedStyleId: string | readonly string[],
+  styleId: string,
+  property: 'size' | 'font',
+): string | null {
+  const inherited = styleRunProperty(stylesXml, styleId, property);
+  return dominantBodyRunProperty(xml, allowedStyleId, property, inherited) ?? inherited;
+}
+
+/**
+ * Velicina koju popravak smije upisati kad pravilo dopusta VISE velicina (`[11, 12]`, `[10, 11, 12]`).
+ *
+ * `undefined` znaci "zatecena velicina pravilo vec zadovoljava, ne diraj". Izvan skupa ide na
+ * najblizu dopustenu (14 -> 12, 9 -> 10), ne na prvu. Kad zatecena velicina nije poznata, ostaje
+ * dosadasnja vrijednost (`target`), jer bez mjere nema "najblize".
+ */
+function sizeWithinAllowed(
+  target: number | undefined,
+  allowed: readonly number[] | undefined,
+  measureHalfPoints: () => string | null,
+): number | undefined {
+  if (target === undefined || !allowed?.length) return target;
+  const measured = measureHalfPoints();
+  if (measured === null || !/^\d+$/.test(measured)) return target;
+  const resolved = resolveTarget(Number(measured) / 2, { kind: 'set', values: allowed }, SIZE_MATCH_TOLERANCE_PT);
+  return resolved === null ? undefined : resolved;
+}
+
+/**
+ * Font koji popravak smije upisati kad pravilo dopusta VISE fontova. `undefined` kad je zateceni font
+ * vec na popisu (ista usporedba kao analiza: `normalize(x) === normalize(dominantFont)`). Referenca na
+ * temu nije poznato ime, pa tada ostaje dosadasnja vrijednost.
+ */
+function fontWithinAllowed(
+  target: string | undefined,
+  allowed: readonly string[] | undefined,
+  measureFont: () => string | null,
+): string | undefined {
+  if (target === undefined || !allowed?.length) return target;
+  const measured = measureFont();
+  if (measured === null || measured.startsWith('theme:')) return target;
+  return allowed.some((font) => normalize(font) === normalize(measured)) ? undefined : target;
+}
+
 // === Fixeri ===
 
 export function marginsFixer(
   parts: DocxXmlParts,
   marginsCm: Partial<Record<'top' | 'right' | 'bottom' | 'left', number>>,
+  opts: { minimum?: boolean } = {},
 ): FixerOutput {
   const twips: Partial<Record<'top' | 'right' | 'bottom' | 'left', number>> = {};
   for (const key of ['top', 'right', 'bottom', 'left'] as const) {
     if (marginsCm[key] !== undefined) twips[key] = cmToTwips(marginsCm[key]!);
   }
-  const result = patchMargins(parts.documentXml, twips);
+  // `minimum`: propis "najmanje X cm" dize samo strane koje su ispod, nikad ne spusta sire.
+  const result = patchMargins(parts.documentXml, twips, { minimum: opts.minimum === true });
   if (!result.applied) return NO_OP(parts, reasonFromPatch(result));
 
   return {
@@ -316,12 +379,38 @@ export function paperSizeFixer(parts: DocxXmlParts, sizeCm: { w: number; h: numb
 
 export function fontFixer(
   parts: DocxXmlParts,
-  update: { fontName?: string; fontSizePt?: number; deep?: boolean },
+  requested: {
+    fontName?: string;
+    fontSizePt?: number;
+    /** Svi fontovi koje pravilo dopusta; zateceni s popisa se ne dira. */
+    fontNameAllowed?: readonly string[];
+    /** Sve velicine koje pravilo dopusta; zatecena iz skupa se ne dira, ostale idu na najblizu. */
+    fontSizeAllowedPt?: readonly number[];
+    deep?: boolean;
+  },
 ): FixerOutput {
   // Stil kojim je tijelo STVARNO oblikovano: bez njega popravak upise cilj u docDefaults i u
   // zadani stil, a stil tijela (`BodyText`, `NormalWeb`, `Standardno`) ih nadjaca, pa dokument
   // ostane nepromijenjen dok changelog tvrdi da je font promijenjen.
   const bodyStyleId = resolveBodyParagraphStyleId(parts.documentXml, parts.stylesXml);
+  const bodyAllowedStyles = deepAllowedStyles(parts.stylesXml, bodyStyleId);
+  const bodyStyle = bodyStyleId ?? resolveDefaultParagraphStyleId(parts.stylesXml);
+  const measure = (property: 'size' | 'font') => () =>
+    measureRunProperty(parts.documentXml, parts.stylesXml, bodyAllowedStyles, bodyStyle, property);
+  // Pravilo s vise dopustenih vrijednosti: ono sto analiza vec prihvaca ostaje netaknuto, i u stilu
+  // i u dubokom ciscenju (zato se suzava SAM zahtjev, prije svega ostalog).
+  const update = {
+    fontName: fontWithinAllowed(requested.fontName, requested.fontNameAllowed, measure('font')),
+    fontSizePt: sizeWithinAllowed(requested.fontSizePt, requested.fontSizeAllowedPt, measure('size')),
+    deep: requested.deep,
+  };
+  if (
+    (requested.fontName !== undefined || requested.fontSizePt !== undefined) &&
+    update.fontName === undefined &&
+    update.fontSizePt === undefined
+  ) {
+    return NO_OP(parts, 'already-ok');
+  }
   const result = patchDefaultFont(parts.stylesXml, {
     fontName: update.fontName,
     sizeHalfPoints: update.fontSizePt !== undefined ? ptToHalfPoints(update.fontSizePt) : undefined,
@@ -376,7 +465,7 @@ export function fontFixer(
         // `grf-diplomski-neuskladjen` je imao docDefaults 24 (12 pt) i izravni w:sz 28 (14 pt), pa
         // je `font-fixer` javljao `already-ok` dok je `format.size.body` i dalje padao.
         stripDominantBodySize: sizeOk,
-        allowedStyleId: deepAllowedStyles(parts.stylesXml, bodyStyleId),
+        allowedStyleId: bodyAllowedStyles,
       }
     : null;
   const deep =
@@ -725,11 +814,31 @@ export function titlePageFixer(parts: DocxXmlParts, target: TitlePageRepairTarge
  */
 export function footnoteTypographyFixer(
   parts: DocxXmlParts,
-  update: { fontName?: string; fontSizePt?: number; alignJustify?: boolean; lineSpacing?: number; deep?: boolean },
+  update: {
+    fontName?: string;
+    fontSizePt?: number;
+    /** Sve velicine fusnota koje pravilo dopusta; zatecena iz skupa se ne dira. */
+    fontSizeAllowedPt?: readonly number[];
+    alignJustify?: boolean;
+    lineSpacing?: number;
+    deep?: boolean;
+  },
 ): FixerOutput {
   // Bez fusnota u dokumentu nema sto oblikovati (isti gard kao footnoteSpacingFixer).
   if (parts.footnotesXml === undefined) return NO_OP(parts, 'unsupported-structure');
-  const sizeTarget = update.fontSizePt !== undefined ? ptToHalfPoints(update.fontSizePt) : undefined;
+  const footnotesXml = parts.footnotesXml;
+  // Mjeri SVE fusnote, i one u drugom stilu (npr. `BodyText`), svaku po njezinom stilu. Dok se
+  // mjerilo samo `FootnoteText`, fusnote od 12 pt iz `BodyText` mjerene su kao 10 pt iz
+  // `FootnoteText`, pa je popravak javljao `already-ok` dok je analiza mjerila 12 pt.
+  const fontSizePt = sizeWithinAllowed(update.fontSizePt, update.fontSizeAllowedPt, () =>
+    dominantFootnoteRunProperty(footnotesXml, parts.stylesXml, 'size'));
+  if (
+    update.fontSizePt !== undefined && fontSizePt === undefined &&
+    update.fontName === undefined && update.alignJustify === undefined && update.lineSpacing === undefined
+  ) {
+    return NO_OP(parts, 'already-ok');
+  }
+  const sizeTarget = fontSizePt !== undefined ? ptToHalfPoints(fontSizePt) : undefined;
   const result = patchFootnoteTypography(parts.stylesXml, {
     fontName: update.fontName,
     sizeHalfPoints: sizeTarget,
@@ -816,15 +925,39 @@ export function footnoteTypographyFixer(
         })
       : null;
 
+  /**
+   * Fusnote u DRUGOM stilu (npr. `BodyText`) ne citaju `FootnoteText`, a duboko ciscenje ih
+   * preskace. Bez ovoga je `footnote.format` na takvom radu ostajao crven, a popravak javljao
+   * `already-ok` (repair-net, 2026-11-29). Upisuje se samo trazena dimenzija i samo gdje se
+   * djelotvorna vrijednost razlikuje, mjereno nad VEC popravljenim stilovima.
+   */
+  const deepXml = deepResult?.applied ? deepResult.xml : footnotesXml;
+  const foreign = update.deep
+    ? patchForeignStyledFootnotes(deepXml, patchedStyles, {
+        fontName: update.fontName,
+        sizeHalfPoints: sizeTarget,
+        lineTwips: update.lineSpacing !== undefined ? multiplierToTwips(update.lineSpacing) : undefined,
+        alignJustify: update.alignJustify,
+      })
+    : null;
+
   // Isti rucni spoj kao u footnoteSpacingFixer: `combineDeep` spaja u documentXml, a ovdje se cisti
   // zaseban zip dio (`footnotesXml`).
-  if (!deepResult || !deepResult.applied) return base;
-  const mergedParts: DocxXmlParts = { ...(base.applied ? base.parts : parts), footnotesXml: deepResult.xml };
-  const deepNote = `izravno formatiranje uklonjeno u ${deepResult.paragraphsTouched} odlomaka (fusnote)`;
-  if (!base.applied) {
-    return { parts: mergedParts, applied: true, beforeLabel: 'Izravno formatiranje u fusnotama', afterLabel: deepNote };
+  const notes: string[] = [];
+  if (deepResult?.applied) notes.push(`izravno formatiranje uklonjeno u ${deepResult.paragraphsTouched} odlomaka (fusnote)`);
+  if (foreign?.applied) {
+    notes.push(`${label(foreign.after, foreign.after)} upisano u ${foreign.paragraphsTouched} odlomaka fusnota u stilu ${foreign.styleIds.join(', ')}`);
   }
-  return { parts: mergedParts, applied: true, beforeLabel: base.beforeLabel, afterLabel: `${base.afterLabel}; ${deepNote}` };
+  if (!notes.length) return base;
+  const mergedParts: DocxXmlParts = { ...(base.applied ? base.parts : parts), footnotesXml: foreign?.applied ? foreign.xml : deepXml };
+  const note = notes.join('; ');
+  if (!base.applied) {
+    const beforeLabel = foreign?.applied
+      ? `Fusnote u stilu ${foreign.styleIds.join(', ')}: ${label(foreign.before, foreign.before)}`
+      : 'Izravno formatiranje u fusnotama';
+    return { parts: mergedParts, applied: true, beforeLabel, afterLabel: note };
+  }
+  return { parts: mergedParts, applied: true, beforeLabel: base.beforeLabel, afterLabel: `${base.afterLabel}; ${note}` };
 }
 
 // Numeriranje stranica po sekcijama: rimski na prednjim listovima, arapski od Uvoda

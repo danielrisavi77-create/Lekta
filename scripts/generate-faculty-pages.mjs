@@ -28,6 +28,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { SITE_ORIGIN } from './site-origin.mjs';
+import { loadSiteChromeShell } from './lib/site-chrome-shell.mjs';
 import { publicSourceUrl } from '../src/shared/source-url.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -386,33 +387,28 @@ const DEMO_IMAGE = `${SITE_ORIGIN}/assets/demo-poster.jpg`;
 // izbjegava se koupling; ako se vizualni identitet promijeni, oba mjesta treba azurirati.
 const PAGE_STYLE = `
   :root {
-    color-scheme: dark;
-    --desk:#191512; --desk-ink:#EDE7DC;
-    --paper:#F7F3E8; --paper-2:#F0EAD9; --paper-ink:#26221B; --paper-muted:#6E6656; --paper-line:#DCD4BF; --paper-line-strong:#C6BCA2;
-    --sheet:#FDFBF3;
-    --red:#E4573D; --red-deep:#C4372E; --red-soft:#F6E3DE; --on-red:#FFF6EF;
-    --paper-sh:0 3px 8px rgba(0,0,0,.35),0 22px 60px rgba(0,0,0,.55);
-    --font-serif:Georgia,"Iowan Old Style","Times New Roman",serif;
+    --sheet:#FDFBF3; --paper-line-strong:#C6BCA2;
+    --font-serif:var(--display-serif, Georgia, "Iowan Old Style", "Times New Roman", serif);
     --font-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
   }
-  :root[data-theme="light"] { color-scheme: light; --desk:#DFD8C6; --desk-ink:#26221B; --paper:#FDFBF3; --paper-2:#F4EFDF; --sheet:#FFFFFF; --red:#C4372E; --paper-sh:0 2px 6px rgba(56,46,32,.16),0 18px 44px rgba(56,46,32,.2); }
-  @media (prefers-color-scheme: light) {
-    :root:not([data-theme="dark"]) { color-scheme: light; --desk:#DFD8C6; --desk-ink:#26221B; --paper:#FDFBF3; --paper-2:#F4EFDF; --sheet:#FFFFFF; --red:#C4372E; --paper-sh:0 2px 6px rgba(56,46,32,.16),0 18px 44px rgba(56,46,32,.2); }
-  }
+  :root[data-theme="light"] { --sheet:#FFFFFF; }
+  @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --sheet:#FFFFFF; } }
+  /* Crvene kontrole ovih stranica imaju pozadinu --red-deep; zajednicki tamni --on-red (#1A1512) na
+     njoj daje 3.4:1, ispod AA. Svijetli tekst daje 5:1 u obje teme. */
+  .lekta-cta-box, .worktype-nav, .lekta-consent-actions { --on-red:#FFF6EF; }
   * { box-sizing: border-box; }
-  html { background: var(--desk); min-height: 100%; }
-  body {
+  /* Zaglavlje, podnozje, boje stola i tipografija dolaze iz zajednickog bundlea (site-chrome); ovdje
+     je samo papirna kartica sadrzaja. Pravila su vezana uz .fk-main da ne diraju traku. */
+  .fk-main {
     font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     max-width: 780px; margin: 2rem auto; padding: 1.75rem 1.85rem 2.5rem;
     color: var(--paper-ink); line-height: 1.6; position: relative;
     background: var(--paper); border: 1px solid var(--paper-line); border-radius: 2px; box-shadow: var(--paper-sh);
   }
-  body::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--red-deep); }
-  .lekta-brand { display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.03em; color: var(--paper-muted); margin-bottom: 0.9rem; }
-  .lekta-brand a { color: var(--paper-muted); text-decoration: none; font-weight: 700; }
+  .fk-main::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--red-deep); }
   .lekta-kicker { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.03em; color: var(--paper-muted); margin-bottom: 0.4rem; }
-  h1 { font-family: var(--font-serif); font-weight: 600; font-size: 1.7rem; letter-spacing: -0.01em; line-height: 1.18; margin: 0.1rem 0 0.6rem; color: var(--paper-ink); }
-  h2 { font-family: var(--font-serif); font-size: 1.15rem; font-weight: 600; margin: 1.9rem 0 0.6rem; color: var(--paper-ink); border-bottom: 1px solid var(--paper-line); padding-bottom: 0.35rem; }
+  .fk-main h1 { font-family: var(--font-serif); font-weight: 600; font-size: 1.7rem; letter-spacing: -0.01em; line-height: 1.18; margin: 0.1rem 0 0.6rem; color: var(--paper-ink); }
+  .fk-main h2 { font-family: var(--font-serif); font-size: 1.15rem; font-weight: 600; margin: 1.9rem 0 0.6rem; color: var(--paper-ink); border-bottom: 1px solid var(--paper-line); padding-bottom: 0.35rem; }
   .lekta-lead { font-size: 1rem; color: var(--paper-ink); margin: 0 0 1.1rem; }
   .status-badge { display: inline-block; font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.02em; padding: 0.2rem 0.55rem; border-radius: 2px; background: var(--paper-2); border: 1px solid var(--paper-line); color: var(--paper-muted); margin-bottom: 0.8rem; }
   .verified-badge { display: inline-block; font-family: var(--font-mono); font-size: 0.72rem; color: var(--paper-muted); margin-left: 0.5rem; }
@@ -449,7 +445,7 @@ const PAGE_STYLE = `
   .lekta-kicker a { color: var(--paper-muted); text-decoration: none; }
   .lekta-kicker a:hover { color: var(--paper-ink); text-decoration: underline; }
   .lekta-kicker .sep { margin: 0 0.35em; color: var(--paper-line-strong); }
-  .fk-search { position: sticky; top: 0.5rem; z-index: 20; margin: 1rem 0 1.4rem; padding: 0.9rem 1rem; background: var(--paper-2); border: 1px solid var(--paper-line); border-radius: 2px; box-shadow: var(--paper-sh-sm); }
+  .fk-search { position: sticky; top: 4.5rem; z-index: 20; margin: 1rem 0 1.4rem; padding: 0.9rem 1rem; background: var(--paper-2); border: 1px solid var(--paper-line); border-radius: 2px; box-shadow: var(--paper-sh-sm); }
   .fk-search label { display: block; font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.03em; color: var(--paper-muted); margin-bottom: 0.4rem; }
   .fk-search input[type="search"], .fk-search select { width: 100%; min-height: 42px; padding: 0.55rem 0.7rem; font-size: 0.92rem; border: 1px solid var(--paper-line-strong); border-radius: 2px; background: var(--sheet); color: var(--paper-ink); }
   .fk-search input[type="search"]:focus, .fk-search select:focus { outline: 2px solid var(--red-deep); outline-offset: 1px; }
@@ -487,15 +483,19 @@ const PAGE_STYLE = `
   .lekta-consent-actions button[data-consent="grant"] { background: var(--red-deep); color: var(--on-red); }
   .lekta-consent-actions button[data-consent="deny"] { background: transparent; border: 1px solid var(--paper-line); color: var(--paper-ink); }
   @media (max-width: 700px) { .lekta-consent-banner { align-items: stretch; flex-direction: column; } .lekta-consent-actions { width: 100%; } .lekta-consent-actions button { flex: 1; } }
-  a { color: var(--red-deep); }
+  .fk-main a { color: var(--red-deep); }
   @media (max-width: 700px) {
-    body { margin: 0; max-width: none; border-radius: 0; border-left-width: 0; border-right-width: 0; box-shadow: none; }
+    .fk-main { margin: 0; max-width: none; border-radius: 0; border-left-width: 0; border-right-width: 0; box-shadow: none; }
     .fk-search { position: static; }
     .fk-filters { grid-template-columns: 1fr; }
   }
 `;
 
-function pageShell({ title, description, canonical, bodyHtml, robots, jsonLd, extraScripts }) {
+// Zajednicka traka i podnozje (iz dist/alati.html); postavlja ih main() prije generiranja.
+let chromeShell = null;
+
+export function pageShell({ title, description, canonical, bodyHtml, robots, jsonLd, extraScripts, shell = chromeShell }) {
+  if (!shell) throw new Error('pageShell: zajednicka traka nije ucitana (loadSiteChromeShell)');
   const ogName = title.replace(/ \| Lekta$/, '');
   return `<!doctype html>
 <html lang="hr">
@@ -524,13 +524,16 @@ ${robots ? `<meta name="robots" content="${robots}">` : ''}
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">${jsonInline(jsonLd)}</script>
+${shell.headAssets}
 <style>${PAGE_STYLE}</style>
 </head>
 <body>
-<header class="lekta-brand"><a href="/">Lekta</a><span>Besplatna tehnička provjera</span></header>
-<main>
+${shell.header}
+<main class="fk-main">
 ${bodyHtml}
 </main>
+${shell.footer}
+${shell.bootScripts}
 ${(extraScripts || []).map((src) => `<script src="${escapeHtml(src)}"></script>`).join('')}
 </body>
 </html>
@@ -1033,7 +1036,6 @@ function buildMasterIndexPage(catalog, existence) {
     .map((inst) => `<option value="${escapeHtml(inst.id)}">${escapeHtml(inst.name)}</option>`)
     .join('');
   const body = `
-<div class="lekta-kicker">Lekta</div>
 <h1>Provjera rada po fakultetu</h1>
 <p class="lekta-lead">Tehnička pravila prije predaje (diplomski, završni i seminarski rad) po ustanovi: oblikovanje, opseg, citiranje i izvori, iz službenih izvora fakulteta. Pronađi svoju ustanovu.</p>
 <div class="fk-search" role="search">
@@ -1063,6 +1065,7 @@ function buildMasterIndexPage(catalog, existence) {
 }
 
 function main() {
+  chromeShell = loadSiteChromeShell(OUT_DIR, 'faculties');
   const catalog = loadJson(CATALOG_PATH);
   const heavy = loadJson(PROFILES_HEAVY_PATH);
   const statusMeta = loadJson(STATUS_META_PATH);

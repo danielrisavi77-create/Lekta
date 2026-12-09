@@ -24,6 +24,7 @@ import { IndexedDbDocumentSessionStore } from '../../session/indexeddb-document-
 import { fileFromLocalDocumentSession } from '../../session/local-document-session';
 import { setSiteChromeScore } from '../../shared/site-chrome';
 import '../../shared/ui-boot';
+import '../../shared/premium.css'; // /rad/ nosi [data-premium-surface="analyzer"]; ui-boot ga vise ne ucitava
 import '../../shared/page-chrome.css';
 import '../../shared/page-app.css';  // stil stranice; bez njega je ruta goli HTML
 // Paritet s bivsom naslovnicom (2026-09-05): Katedra dolazni kontekst i CTA nakon nalaza, te demo

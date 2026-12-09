@@ -47,9 +47,9 @@ describe('paramsForCheck (params dolaze IZ PROFILA)', () => {
       top: 2, right: 2, bottom: 2, left: 2,
     });
   });
-  it('font i font-size uzimaju PRVU dopustenu vrijednost profila', () => {
-    expect(paramsForCheck('font', PROFILE)).toEqual({ fontName: 'Times New Roman' });
-    expect(paramsForCheck('font-size', PROFILE)).toEqual({ fontSizePt: 12 });
+  it('font i font-size: prva dopustena vrijednost je cilj, a cijeli popis putuje uz nju (fixer ne dira clana popisa)', () => {
+    expect(paramsForCheck('font', PROFILE)).toEqual({ fontName: 'Times New Roman', fontNameAllowed: ['Times New Roman', 'Arial'] });
+    expect(paramsForCheck('font-size', PROFILE)).toEqual({ fontSizePt: 12, fontSizeAllowedPt: [12, 11] });
   });
   it('line-spacing iz profila', () => {
     expect(paramsForCheck('line-spacing', PROFILE)).toEqual({ multiplier: 1.5 });
@@ -127,7 +127,7 @@ describe('buildRepairableItems (Opcija A: samo prekrseno)', () => {
     );
     expect(items).toEqual([
       { ruleId: 'margine', fixerId: 'margins-fixer', label: 'Margine', params: { top: 2.5, right: 2.5, bottom: 2.5, left: 3 }, violated: false, authority: 'faculty-rule', matchKeys: ['Margine dokumenta'] },
-      { ruleId: 'font', fixerId: 'font-fixer', label: 'Font', params: { fontName: 'Times New Roman' }, violated: true, authority: 'faculty-rule', matchKeys: ['Dominantni font'] },
+      { ruleId: 'font', fixerId: 'font-fixer', label: 'Font', params: { fontName: 'Times New Roman', fontNameAllowed: ['Times New Roman', 'Arial'] }, violated: true, authority: 'faculty-rule', matchKeys: ['Dominantni font'] },
     ]);
   });
 

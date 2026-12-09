@@ -2,6 +2,7 @@
 // (opci stilovi), citations/faculty-styles.ts (vjeran po fakultetu) i citations/parse-reference.ts
 // (prepoznavanje zalijepljene literature); ovdje samo vezanje na formu i ispis. Bez mreze.
 import '../shared/ui-boot';
+import '../shared/premium.css'; // premium vizualizacije vise ne dolaze kroz ui-boot
 import './tool-analytics';
 import { readFacultyContext, saveFacultyContext } from './faculty-context';
 import { formatCitation, parseAuthors } from './citation';

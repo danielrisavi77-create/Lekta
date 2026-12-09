@@ -16,6 +16,79 @@ describe('podjela gatea: ciste osnovice', () => {
   });
 });
 
+describe('UX shard + agregat: mutacije obaraju gard', () => {
+  // UX poslovi su na kraju check.yml, pa mutacija gadja ZADNJE pojavljivanje teksta.
+  const mutateLast = (from: string, to: string) => {
+    const i = checkYml.lastIndexOf(from);
+    expect(i).toBeGreaterThan(checkYml.indexOf('  ux-shard:'));
+    return checkYml.slice(0, i) + to + checkYml.slice(i + from.length);
+  };
+
+  it('ux-gate bez always() prolazi preskocen', () => {
+    const m = mutateLast('    if: always()\n    needs: ux-shard', '    needs: ux-shard');
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['ux-gate nema if: always() (preskocen shard bi prosao)']);
+  });
+
+  it('ux-gate ne trazi success', () => {
+    const m = mutateLast('test "$SHARD_RESULT" = "success"', 'true');
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['ux-gate ne trazi rezultat success']);
+  });
+
+  it('ux shard izbacen iz matrice (nazivnik vise ne odgovara)', () => {
+    const m = mutateLast('shard: [1, 2, 3, 4]', 'shard: [1, 2, 3]');
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['ux-shard: nazivnik --shard=i/N ne odgovara broju shardova u matrici']);
+  });
+
+  it('ux-gate ne ovisi o shardovima', () => {
+    const m = mutateLast('    needs: ux-shard', '    needs: build-gate');
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['ux-gate ne ovisi o ux-shard']);
+  });
+});
+
+describe('check agregat i closed-loop: mutacije obaraju gard', () => {
+  const at = (from: string) => {
+    const i = checkYml.lastIndexOf(from);
+    expect(i).toBeGreaterThan(checkYml.lastIndexOf('\n  check:'));
+    return i;
+  };
+  const mutateAgg = (from: string, to: string) => {
+    const i = at(from);
+    return checkYml.slice(0, i) + to + checkYml.slice(i + from.length);
+  };
+
+  it('check bez always() prolazi preskocen', () => {
+    const m = mutateAgg('    if: always()\n    needs: [build-gate', '    needs: [build-gate');
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['check nema if: always() (preskocen posao bi prosao)']);
+  });
+
+  it('closed-loop izbacen iz needs', () => {
+    const m = mutateAgg(', closed-loop]', ']');
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['check ne ovisi o closed-loop']);
+  });
+
+  it('jedan rezultat se vise ne trazi success', () => {
+    const m = mutateAgg('test "$DIST_GATE" = "success"', 'true');
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['check ne trazi success za dist-gate']);
+  });
+
+  it('zakomentiran test retka ne vrijedi kao provjera', () => {
+    const m = mutateAgg('test "$CLOSED_LOOP" = "success"', '# test "$CLOSED_LOOP" = "success"');
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['check ne trazi success za closed-loop']);
+  });
+
+  it('dist-gate dobio if uvjet (preskocen bi srusio check na pushu)', () => {
+    const m = checkYml.replace('  dist-gate:\n    runs-on:', "  dist-gate:\n    if: github.event_name == 'pull_request'\n    runs-on:");
+    expect(m).not.toBe(checkYml);
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['dist-gate ima if uvjet (check bi pao kad je preskocen)']);
+  });
+
+  it('closed-loop vise ne vrti test:slow', () => {
+    const m = checkYml.replace('        run: npm run test:slow', '        run: echo preskoceno');
+    expect(m).not.toBe(checkYml);
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['closed-loop ne pokrece npm run test:slow']);
+  });
+});
+
 describe('podjela gatea: mutacije obaraju gard', () => {
   const mutateYml = (from: string, to: string) => {
     expect(checkYml).toContain(from);

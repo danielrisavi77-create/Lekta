@@ -11,7 +11,7 @@
     "status": "verified",
     "profileLabel": "FPZG · prijediplomska Politologija · završni rad",
     "verifiedAt": "2026-06-28",
-    "documentDate": "Opće FPZG upute za pisanje akademskih radova (studeni 2015.); Odluka o rokovima prijave i obrane završnih radova 2025./2026. za opseg, ECTS i postupak.",
+    "documentDate": "Opće FPZG upute za pisanje akademskih radova (studeni 2015.); Odluka o rokovima obrana završnih radova 2026./2027. (22. 10. 2026.) za opseg, ECTS i postupak; Smjernice o generativnoj umjetnoj inteligenciji (21. 5. 2026.).",
     "rules": {
       "font": [
         "Times New Roman"
@@ -123,8 +123,16 @@
       "5 ECTS",
       "FPZG autor–godina"
     ],
-    "note": "Potvrđeni profil završnog rada: opseg, ECTS i postupak iz aktualne Odluke za 2025./2026., a tehničko oblikovanje, struktura i citiranje prema općim FPZG Uputama za pisanje akademskih radova (izmijenjeno i dopunjeno, studeni 2015.), koje vrijede za sve akademske radove fakulteta. Broj i vrstu izvora potvrditi s mentorom jer Odluka za završni rad ne propisuje jedinstveni minimum.",
+    "note": "Potvrđeni profil završnog rada: opseg, ECTS i postupak iz aktualne Odluke za 2026./2027., a tehničko oblikovanje, struktura i citiranje prema općim FPZG Uputama za pisanje akademskih radova (izmijenjeno i dopunjeno, studeni 2015.), koje vrijede za sve akademske radove fakulteta. Broj i vrstu izvora potvrditi s mentorom jer Odluka za završni rad ne propisuje jedinstveni minimum. Napomena o proturječju: Upute iz 2015. navode da preddiplomski studij nema završni rad, a Odluka 2026./2027. uvodi završni rad od 5 ECTS; vrijedi novija Odluka, a Upute se u tom dijelu smatraju zastarjelima.",
     "sources": [
+      {
+        "title": "Odluka o rokovima obrana završnih radova 2026./2027. (22. 10. 2026.)",
+        "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20zavr%C5%A1nih%20radova%202026-27.pdf"
+      },
+      {
+        "title": "Smjernice za uporabu generativne umjetne inteligencije u nastavi i izradi studentskih radova (21. 5. 2026.)",
+        "url": "https://www.fpzg.unizg.hr/_download/repository/Smjernice%20za%20uporabu%20generativne%20umjetne%20inteligencije%20u%20nastavi%20i%20izradi%20studentskih%20radova_21.5.2026.pdf"
+      },
       {
         "title": "Odluka o rokovima prijave i obrane završnih radova 2025./2026.",
         "url": "https://www.fpzg.unizg.hr/_download/repository/4.%20Odluka_rokovi%20prijave%20i%20obrane%20zavr%C5%A1nih%20radova%202025.pdf"
@@ -154,8 +162,11 @@
       "Repozitorijski radovi — samo regresijski test parsera, nikada izvor pravila"
     ],
     "submissionFacts": [
-      "Za 2025./2026. prijava obrane završnog rada podnosi se najmanje tri radna dana prije dogovorenog termina.",
-      "Završni rad nosi 5 ECTS bodova; tekstualna varijanta ima 5.000–6.000 riječi.",
+      "Prijava obrane završnog rada podnosi se najmanje tri radna dana prije datuma obrane, putem zasebne aplikacije na intranetu fakulteta, ne putem ISVU-a (Odluka 2026./2027.).",
+      "Završni rad nosi 5 ECTS bodova (20 do 25 kartica, odnosno 5000 do 6000 riječi); ocjena je 3/4 pisani rad i 1/4 obrana, a obrana je samo pred mentorom (Odluka 2026./2027.).",
+      "Tema završnog rada i suglasnost mentora do 23. siječnja 2027. (Odluka 2026./2027.).",
+      "Svaki studentski rad mora sadržavati izjavu o korištenju ili nekorištenju generativne umjetne inteligencije (alat, svrha, faza rada i ispis razgovora); Smjernice FPZG-a, 21. 5. 2026., čl. 9. st. 1.",
+      "Smjernice dopuštaju AI za oblikovanje, lekturu, pronalazak literature uz provjeru, transkripciju i prijevod, a ne dopuštaju generiranje dijelova ili cijelih završnih ili diplomskih radova (čl. 8.); korištenje se prethodno konzultira s mentorom (čl. 10. st. 1.).",
       "Prije predaje provjeri aktualni rok i postupak u aplikaciji za završne radove."
     ],
     "validationNote": "Profil je verificiran prema službenim izvorima i ograničeno testiran na stvarnim Word dokumentima; uzorci ne predstavljaju službeni predložak.",
@@ -212,7 +223,7 @@
     "status": "verified",
     "profileLabel": "FPZG · prijediplomsko Novinarstvo · završni rad · tekstualni",
     "verifiedAt": "2026-06-28",
-    "documentDate": "Opće FPZG upute za pisanje akademskih radova (studeni 2015.); Odluka o rokovima prijave i obrane završnih radova 2025./2026. za opseg, ECTS i postupak.",
+    "documentDate": "Opće FPZG upute za pisanje akademskih radova (studeni 2015.); Odluka o rokovima obrana završnih radova 2026./2027. (22. 10. 2026.) za opseg, ECTS i postupak; Smjernice o generativnoj umjetnoj inteligenciji (21. 5. 2026.).",
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-02",
@@ -350,8 +361,16 @@
       "5 ECTS",
       "FPZG autor–godina"
     ],
-    "note": "Potvrđeni profil završnog rada: opseg, ECTS i postupak iz aktualne Odluke za 2025./2026., a tehničko oblikovanje, struktura i citiranje prema općim FPZG Uputama za pisanje akademskih radova (izmijenjeno i dopunjeno, studeni 2015.), koje vrijede za sve akademske radove fakulteta. Broj i vrstu izvora potvrditi s mentorom jer Odluka za završni rad ne propisuje jedinstveni minimum.",
+    "note": "Potvrđeni profil završnog rada: opseg, ECTS i postupak iz aktualne Odluke za 2026./2027., a tehničko oblikovanje, struktura i citiranje prema općim FPZG Uputama za pisanje akademskih radova (izmijenjeno i dopunjeno, studeni 2015.), koje vrijede za sve akademske radove fakulteta. Broj i vrstu izvora potvrditi s mentorom jer Odluka za završni rad ne propisuje jedinstveni minimum. Napomena o proturječju: Upute iz 2015. navode da preddiplomski studij nema završni rad, a Odluka 2026./2027. uvodi završni rad od 5 ECTS; vrijedi novija Odluka, a Upute se u tom dijelu smatraju zastarjelima.",
     "sources": [
+      {
+        "title": "Odluka o rokovima obrana završnih radova 2026./2027. (22. 10. 2026.)",
+        "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20zavr%C5%A1nih%20radova%202026-27.pdf"
+      },
+      {
+        "title": "Smjernice za uporabu generativne umjetne inteligencije u nastavi i izradi studentskih radova (21. 5. 2026.)",
+        "url": "https://www.fpzg.unizg.hr/_download/repository/Smjernice%20za%20uporabu%20generativne%20umjetne%20inteligencije%20u%20nastavi%20i%20izradi%20studentskih%20radova_21.5.2026.pdf"
+      },
       {
         "title": "Odluka o rokovima prijave i obrane završnih radova 2025./2026.",
         "url": "https://www.fpzg.unizg.hr/_download/repository/4.%20Odluka_rokovi%20prijave%20i%20obrane%20zavr%C5%A1nih%20radova%202025.pdf"
@@ -383,8 +402,11 @@
     "variant": "text",
     "variantLabel": "Tekstualni završni rad",
     "submissionFacts": [
-      "Za 2025./2026. prijava obrane završnog rada podnosi se najmanje tri radna dana prije dogovorenog termina.",
-      "Završni rad nosi 5 ECTS bodova; tekstualna varijanta ima 5.000–6.000 riječi.",
+      "Prijava obrane završnog rada podnosi se najmanje tri radna dana prije datuma obrane, putem zasebne aplikacije na intranetu fakulteta, ne putem ISVU-a (Odluka 2026./2027.).",
+      "Završni rad nosi 5 ECTS bodova (20 do 25 kartica, odnosno 5000 do 6000 riječi); ocjena je 3/4 pisani rad i 1/4 obrana, a obrana je samo pred mentorom (Odluka 2026./2027.).",
+      "Tema završnog rada i suglasnost mentora do 23. siječnja 2027. (Odluka 2026./2027.).",
+      "Svaki studentski rad mora sadržavati izjavu o korištenju ili nekorištenju generativne umjetne inteligencije (alat, svrha, faza rada i ispis razgovora); Smjernice FPZG-a, 21. 5. 2026., čl. 9. st. 1.",
+      "Smjernice dopuštaju AI za oblikovanje, lekturu, pronalazak literature uz provjeru, transkripciju i prijevod, a ne dopuštaju generiranje dijelova ili cijelih završnih ili diplomskih radova (čl. 8.); korištenje se prethodno konzultira s mentorom (čl. 10. st. 1.).",
       "Prije predaje provjeri aktualni rok i postupak u aplikaciji za završne radove."
     ],
     "validationNote": "Profil je verificiran prema službenim izvorima. Terenska provjera javnih radova zasad je ograničena i ne zamjenjuje aktualne upute.",
@@ -415,7 +437,7 @@
     "status": "partial",
     "profileLabel": "FPZG · prijediplomsko Novinarstvo · završni rad · audiovizualni",
     "verifiedAt": "2026-06-28",
-    "documentDate": "Odluka za akademsku godinu 2025./2026.; dodatni tehnički zahtjevi ovise o projektu",
+    "documentDate": "Odluka za akademsku godinu 2026./2027. (22. 10. 2026.); dodatni tehnički zahtjevi ovise o projektu",
     "fieldValidation": {
       "status": "synthetic-golden-validated",
       "validatedAt": "2026-07-02",
@@ -495,8 +517,16 @@
       "5 ECTS",
       "prateći tekst prema uputi"
     ],
-    "note": "Djelomično potvrđeni profil: aktualna odluka dopušta audiovizualni završni rad i određuje približno radno opterećenje, ali javno dostupni izvor ne propisuje jedinstven tehnički format pratećeg teksta.",
+    "note": "Djelomično potvrđeni profil: Odluka 2026./2027. dopušta audiovizualni završni rad i određuje približno radno opterećenje, ali javno dostupni izvor ne propisuje jedinstven tehnički format pratećeg teksta. Napomena o proturječju: Upute iz 2015. navode da preddiplomski studij nema završni rad, a Odluka 2026./2027. uvodi završni rad od 5 ECTS; vrijedi novija Odluka, a Upute se u tom dijelu smatraju zastarjelima.",
     "sources": [
+      {
+        "title": "Odluka o rokovima obrana završnih radova 2026./2027. (22. 10. 2026.)",
+        "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20zavr%C5%A1nih%20radova%202026-27.pdf"
+      },
+      {
+        "title": "Smjernice za uporabu generativne umjetne inteligencije u nastavi i izradi studentskih radova (21. 5. 2026.)",
+        "url": "https://www.fpzg.unizg.hr/_download/repository/Smjernice%20za%20uporabu%20generativne%20umjetne%20inteligencije%20u%20nastavi%20i%20izradi%20studentskih%20radova_21.5.2026.pdf"
+      },
       {
         "title": "Odluka o rokovima prijave i obrane završnih radova 2025./2026.",
         "url": "https://www.fpzg.unizg.hr/_download/repository/4.%20Odluka_rokovi%20prijave%20i%20obrane%20zavr%C5%A1nih%20radova%202025.pdf"
@@ -528,8 +558,11 @@
     "variant": "av",
     "variantLabel": "Audiovizualni završni rad",
     "submissionFacts": [
-      "Za 2025./2026. prijava obrane završnog rada podnosi se najmanje tri radna dana prije dogovorenog termina.",
-      "Završni rad nosi 5 ECTS bodova; tekstualna varijanta ima 5.000–6.000 riječi.",
+      "Prijava obrane završnog rada podnosi se najmanje tri radna dana prije datuma obrane, putem zasebne aplikacije na intranetu fakulteta, ne putem ISVU-a (Odluka 2026./2027.).",
+      "Završni rad nosi 5 ECTS bodova; audiovizualna varijanta odgovara približno 150 sati rada, a tekstualna varijanta ima 5.000–6.000 riječi (Odluka 2026./2027.); ocjena je 3/4 pisani dio i 1/4 obrana, obrana samo pred mentorom.",
+      "Tema završnog rada i suglasnost mentora do 23. siječnja 2027. (Odluka 2026./2027.).",
+      "Svaki studentski rad mora sadržavati izjavu o korištenju ili nekorištenju generativne umjetne inteligencije (alat, svrha, faza rada i ispis razgovora); Smjernice FPZG-a, 21. 5. 2026., čl. 9. st. 1.",
+      "Smjernice dopuštaju AI za oblikovanje, lekturu, pronalazak literature uz provjeru, transkripciju i prijevod, a ne dopuštaju generiranje dijelova ili cijelih završnih ili diplomskih radova (čl. 8.); korištenje se prethodno konzultira s mentorom (čl. 10. st. 1.).",
       "Prije predaje provjeri aktualni rok i postupak u aplikaciji za završne radove."
     ],
     "validationNote": "Profil je verificiran prema službenim izvorima. Terenska provjera javnih radova zasad je ograničena i ne zamjenjuje aktualne upute.",
@@ -556,7 +589,7 @@
     "status": "verified",
     "profileLabel": "FPZG · diplomska Politologija · diplomski rad",
     "verifiedAt": "2026-06-28",
-    "documentDate": "aktivni službeni izvori provjereni 28. lipnja 2026.",
+    "documentDate": "Pravilnik o diplomskom radu (2022.); Odluka o rokovima obrana diplomskih radova 2026./2027. (22. 10. 2026.); Smjernice o generativnoj umjetnoj inteligenciji (21. 5. 2026.); ostali izvori provjereni 28. lipnja 2026.",
     "rules": {
       "font": [
         "Times New Roman"
@@ -674,13 +707,25 @@
       "scoreElements": true
     },
     "facts": [
-      "10.000–12.000 riječi",
+      "10.000–12.000 riječi (Upute); Pravilnik 2022. čl. 9. st. 2. navodi 10.000–15.000, proturječje čeka odluku vlasnika",
       "najmanje 15 znanstvenih izvora",
       "najmanje 3 knjige",
       "FPZG autor–godina"
     ],
-    "note": "Potvrđeni profil diplomskog rada na studiju Politologije. Broj riječi uključuje glavni tekst i fusnote, a isključuje naslovne stranice, sadržaj, sažetak, ključne riječi, literaturu i priloge.",
+    "note": "Potvrđeni profil diplomskog rada na studiju Politologije. Broj riječi uključuje glavni tekst i fusnote, a isključuje naslovne stranice, sadržaj, sažetak, ključne riječi, literaturu i priloge. PROTURJEČJE: Pravilnik o diplomskom radu (2022.) dopušta 10000 do 15000 riječi, a opće Upute navode 10.000 do 12.000; bodovano pravilo ostaje na Uputama (potpisano) do odluke vlasnika, a Pravilnik je dodan kao nacrt. Pravilnik je skenirani dokument bez potvrđenog transkripta.",
     "sources": [
+      {
+        "title": "Odluka o rokovima obrana diplomskih radova 2026./2027. (22. 10. 2026.)",
+        "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20diplomskih%20radova%202026-27.pdf"
+      },
+      {
+        "title": "Pravilnik o diplomskom radu na diplomskom studiju Politologija (2022.)",
+        "url": "https://www.fpzg.unizg.hr/_download/repository/Pravilnk_o_diplomskom_radu_na_diplomskom_studiju_Politologija.pdf"
+      },
+      {
+        "title": "Smjernice za uporabu generativne umjetne inteligencije u nastavi i izradi studentskih radova (21. 5. 2026.)",
+        "url": "https://www.fpzg.unizg.hr/_download/repository/Smjernice%20za%20uporabu%20generativne%20umjetne%20inteligencije%20u%20nastavi%20i%20izradi%20studentskih%20radova_21.5.2026.pdf"
+      },
       {
         "title": "Odluka o rokovima prijave i obrane diplomskih radova 2025./2026.",
         "url": "https://www.fpzg.unizg.hr/_download/repository/5.%20Odluka_rokovi%20prijave%20i%20obrane%20diplomskih%20radova%202025.pdf"
@@ -710,8 +755,12 @@
       "Repozitorijski radovi — samo regresijski test parsera, nikada izvor pravila"
     ],
     "submissionFacts": [
-      "Konačna verzija diplomskog rada učitava se u PDF/A formatu najmanje 24 sata prije obrane.",
-      "Provjeri aktualni kalendar prijava i obrana za 2025./2026. te posebne zahtjeve mentora."
+      "Konačna verzija diplomskog rada učitava se u PDF/A formatu najmanje 24 sata prije obrane (web stranica FPZG-a, bez datuma); Pravilnik 2022. (čl. 8.) traži četiri uvezana primjerka i digitalnu verziju sedam radnih dana prije obrane. Izvori se razilaze, provjeri s referadom.",
+      "Za 2026./2027. temu diplomskog rada i potpisani obrazac D1 treba imati do 24. ožujka 2027. (Odluka 2026./2027.); Pravilnik 2022. (čl. 3. st. 2.) navodi 1. travnja, a novija Odluka ima prednost.",
+      "Rokovi obrane 2026./2027. traže potpisani obrazac D2 i uvezani rad: 29. 1. 2027. (obrana 15. do 19. 2.), 21. 5. 2027. (7. do 11. 6.), 18. 6. 2027. (28. 6. do 2. 7.), 1. 9. 2027. (6. do 17. 9.).",
+      "Svaki studentski rad mora sadržavati izjavu o korištenju ili nekorištenju generativne umjetne inteligencije (alat, svrha, faza rada i ispis razgovora); Smjernice FPZG-a, 21. 5. 2026., čl. 9. st. 1.",
+      "Smjernice dopuštaju AI za oblikovanje, lekturu, pronalazak literature uz provjeru, transkripciju i prijevod, a ne dopuštaju generiranje dijelova ili cijelih završnih ili diplomskih radova (čl. 8.); korištenje se prethodno konzultira s mentorom (čl. 10. st. 1.).",
+      "Provjeri posebne zahtjeve mentora."
     ],
     "validationNote": "Profil je verificiran prema službenim izvorima i ograničeno testiran na stvarnim Word dokumentima; uzorci ne predstavljaju službeni predložak.",
     "fieldValidation": {
@@ -761,7 +810,7 @@
     "status": "verified",
     "profileLabel": "FPZG · Politologija – Nacionalna sigurnost · diplomski rad",
     "verifiedAt": "2026-06-28",
-    "documentDate": "aktivni službeni izvori provjereni 28. lipnja 2026.",
+    "documentDate": "Odluka o rokovima obrana diplomskih radova 2026./2027. (22. 10. 2026.); Smjernice o generativnoj umjetnoj inteligenciji (21. 5. 2026.); ostali izvori provjereni 28. lipnja 2026.",
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-02",
@@ -909,8 +958,16 @@
       "modul Nacionalna sigurnost",
       "FPZG autor–godina"
     ],
-    "note": "Profil primjenjuje službeni raspon za diplomske radove na studiju Politologije. Posebni zahtjevi modula Nacionalna sigurnost ili mentora imaju prednost ako su zadani u pisanom obliku.",
+    "note": "Profil primjenjuje službeni raspon za diplomske radove na studiju Politologije. Posebni zahtjevi modula Nacionalna sigurnost ili mentora imaju prednost ako su zadani u pisanom obliku. Pravilnik 2022. ne imenuje modul Nacionalna sigurnost pa se njegov opseg ne prenosi na ovaj profil.",
     "sources": [
+      {
+        "title": "Odluka o rokovima obrana diplomskih radova 2026./2027. (22. 10. 2026.)",
+        "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20diplomskih%20radova%202026-27.pdf"
+      },
+      {
+        "title": "Smjernice za uporabu generativne umjetne inteligencije u nastavi i izradi studentskih radova (21. 5. 2026.)",
+        "url": "https://www.fpzg.unizg.hr/_download/repository/Smjernice%20za%20uporabu%20generativne%20umjetne%20inteligencije%20u%20nastavi%20i%20izradi%20studentskih%20radova_21.5.2026.pdf"
+      },
       {
         "title": "Odluka o rokovima prijave i obrane diplomskih radova 2025./2026.",
         "url": "https://www.fpzg.unizg.hr/_download/repository/5.%20Odluka_rokovi%20prijave%20i%20obrane%20diplomskih%20radova%202025.pdf"
@@ -940,8 +997,12 @@
       "Repozitorijski radovi — samo regresijski test parsera, nikada izvor pravila"
     ],
     "submissionFacts": [
-      "Konačna verzija diplomskog rada učitava se u PDF/A formatu najmanje 24 sata prije obrane.",
-      "Provjeri aktualni kalendar prijava i obrana za 2025./2026. te posebne zahtjeve mentora."
+      "Konačna verzija diplomskog rada učitava se u PDF/A formatu najmanje 24 sata prije obrane (web stranica FPZG-a, bez datuma).",
+      "Za 2026./2027. temu diplomskog rada i potpisani obrazac D1 treba imati do 24. ožujka 2027. (Odluka 2026./2027.).",
+      "Rokovi obrane 2026./2027. traže potpisani obrazac D2 i uvezani rad: 29. 1. 2027. (obrana 15. do 19. 2.), 21. 5. 2027. (7. do 11. 6.), 18. 6. 2027. (28. 6. do 2. 7.), 1. 9. 2027. (6. do 17. 9.).",
+      "Smjernice dopuštaju AI za oblikovanje, lekturu, pronalazak literature uz provjeru, transkripciju i prijevod, a ne dopuštaju generiranje dijelova ili cijelih završnih ili diplomskih radova (čl. 8.); korištenje se prethodno konzultira s mentorom (čl. 10. st. 1.).",
+      "Provjeri posebne zahtjeve mentora.",
+      "Provjeri posebne zahtjeve mentora."
     ],
     "validationNote": "Profil je verificiran prema službenim izvorima. Terenska provjera javnih radova zasad je ograničena i ne zamjenjuje aktualne upute.",
     "ruleAuthority": "official-sources-only",
@@ -36662,7 +36723,7 @@
     "status": "verified",
     "profileLabel": "FPZG · diplomsko Novinarstvo · diplomski rad",
     "verifiedAt": "2026-06-28",
-    "documentDate": "aktivni službeni izvori provjereni 28. lipnja 2026.",
+    "documentDate": "Odluka o rokovima obrana diplomskih radova 2026./2027. (22. 10. 2026.); Smjernice o generativnoj umjetnoj inteligenciji (21. 5. 2026.); ostali izvori provjereni 28. lipnja 2026.",
     "rules": {
       "font": [
         "Times New Roman"
@@ -36786,8 +36847,16 @@
       "najmanje 3 knjige",
       "FPZG autor–godina"
     ],
-    "note": "Potvrđeni profil diplomskog rada na studiju Novinarstva. Poseban praktični ili multimedijski element rada treba dodatno provjeriti prema uputama mentora.",
+    "note": "Potvrđeni profil diplomskog rada na studiju Novinarstva. Poseban praktični ili multimedijski element rada treba dodatno provjeriti prema uputama mentora. Pravilnik 2022. vrijedi za studij Politologija i ne prenosi se na Novinarstvo.",
     "sources": [
+      {
+        "title": "Odluka o rokovima obrana diplomskih radova 2026./2027. (22. 10. 2026.)",
+        "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20diplomskih%20radova%202026-27.pdf"
+      },
+      {
+        "title": "Smjernice za uporabu generativne umjetne inteligencije u nastavi i izradi studentskih radova (21. 5. 2026.)",
+        "url": "https://www.fpzg.unizg.hr/_download/repository/Smjernice%20za%20uporabu%20generativne%20umjetne%20inteligencije%20u%20nastavi%20i%20izradi%20studentskih%20radova_21.5.2026.pdf"
+      },
       {
         "title": "Odluka o rokovima prijave i obrane diplomskih radova 2025./2026.",
         "url": "https://www.fpzg.unizg.hr/_download/repository/5.%20Odluka_rokovi%20prijave%20i%20obrane%20diplomskih%20radova%202025.pdf"
@@ -36817,8 +36886,12 @@
       "Repozitorijski radovi — samo regresijski test parsera, nikada izvor pravila"
     ],
     "submissionFacts": [
-      "Konačna verzija diplomskog rada učitava se u PDF/A formatu najmanje 24 sata prije obrane.",
-      "Provjeri aktualni kalendar prijava i obrana za 2025./2026. te posebne zahtjeve mentora."
+      "Konačna verzija diplomskog rada učitava se u PDF/A formatu najmanje 24 sata prije obrane (web stranica FPZG-a, bez datuma).",
+      "Za 2026./2027. temu diplomskog rada i potpisani obrazac D1 treba imati do 24. ožujka 2027. (Odluka 2026./2027.).",
+      "Rokovi obrane 2026./2027. traže potpisani obrazac D2 i uvezani rad: 29. 1. 2027. (obrana 15. do 19. 2.), 21. 5. 2027. (7. do 11. 6.), 18. 6. 2027. (28. 6. do 2. 7.), 1. 9. 2027. (6. do 17. 9.).",
+      "Smjernice dopuštaju AI za oblikovanje, lekturu, pronalazak literature uz provjeru, transkripciju i prijevod, a ne dopuštaju generiranje dijelova ili cijelih završnih ili diplomskih radova (čl. 8.); korištenje se prethodno konzultira s mentorom (čl. 10. st. 1.).",
+      "Provjeri posebne zahtjeve mentora.",
+      "Provjeri posebne zahtjeve mentora."
     ],
     "fieldValidation": {
       "status": "field-sampled",

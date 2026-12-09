@@ -94,7 +94,7 @@ export function intakeHandoffWiringProblems(mainSource: string): string[] {
   }
 
   const value = wiring[1].trim();
-  if (!/^(?:window\.)?location\.search$/.test(value)) {
+  if (!/^(?:\(\)\s*=>\s*)?(?:window\.)?location\.search$/.test(value)) {
     fail(`handoffSearch ne dolazi iz location.search nego iz \`${value}\``);
   }
 

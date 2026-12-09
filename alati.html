@@ -13,7 +13,7 @@
 <meta name="twitter:title" content="Besplatni alati za akademski rad">
 <meta name="twitter:description" content="Pet besplatnih alata za akademski rad: citat generator, sređivanje literature, naslovnica, izjava o izvornosti i brojač kartica. Sve lokalno u pregledniku.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Besplatni alati za akademski rad","description":"Pet besplatnih alata za akademski rad: citat generator, sređivanje literature, naslovnica, izjava o izvornosti i brojač kartica. Sve lokalno u pregledniku.","inLanguage":"hr","isPartOf":{"@type":"WebSite","name":"Lekta"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"Citat generator","url":"https://lektahr.netlify.app/citat.html"},{"@type":"ListItem","position":2,"name":"Sređivanje literature","url":"https://lektahr.netlify.app/literatura.html"},{"@type":"ListItem","position":3,"name":"Naslovnica","url":"https://lektahr.netlify.app/naslovnica.html"},{"@type":"ListItem","position":4,"name":"Izjava o izvornosti","url":"https://lektahr.netlify.app/izjava.html"},{"@type":"ListItem","position":5,"name":"Brojač kartica","url":"https://lektahr.netlify.app/kartice.html"}]}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Trebam li račun ili prijavu za korištenje alata?","acceptedAnswer":{"@type":"Answer","text":"Ne. Svih pet alata radi bez registracije i bez prijave, izravno u pregledniku."}},{"@type":"Question","name":"Šalje li se moj tekst ili dokument na poslužitelj?","acceptedAnswer":{"@type":"Answer","text":"Dokument ostaje na tvom uređaju za svih pet alata, uključujući uvoz .docx datoteke u brojaču kartica. Jedina iznimka je citat generator: kad sam zatražiš popunjavanje iz DOI-ja ili online provjeru izvora, bibliografski podaci (autor, naslov, DOI, godina), nikad tvoj rad, šalju se Crossref servisu."}},{"@type":"Question","name":"Kada koristim besplatan alat, a kada punu provjeru rada?","acceptedAnswer":{"@type":"Answer","text":"Alati rješavaju jedan dio odjednom (citat, naslovnicu, izjavu, literaturu ili brojanje kartica). Puna provjera Lekte gleda cijeli rad odjednom, prema profilu tvog fakulteta."}},{"@type":"Question","name":"Jesu li alati vezani uz konkretan fakultet?","acceptedAnswer":{"@type":"Answer","text":"Citat generator i naslovnica prepoznaju stvarna pravila po fakultetu kad su verificirana; ostali alati (literatura, izjava, brojač kartica) rade jednako za sve fakultete."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Trebam li račun ili prijavu za korištenje alata?","acceptedAnswer":{"@type":"Answer","text":"Ne. Svih pet alata radi bez registracije i bez prijave, izravno u pregledniku."}},{"@type":"Question","name":"Šalje li se moj tekst ili dokument na poslužitelj?","acceptedAnswer":{"@type":"Answer","text":"Dokument ostaje na tvom uređaju za svih pet alata, uključujući uvoz .docx datoteke u brojaču kartica. Jedina iznimka je citat generator: kad sam zatražiš popunjavanje iz DOI-ja ili online provjeru izvora, bibliografski podaci (autor, naslov, DOI, godina), nikad tvoj rad, šalju se Crossref servisu."}},{"@type":"Question","name":"Kada koristim besplatan alat, a kada punu provjeru rada?","acceptedAnswer":{"@type":"Answer","text":"Alati rješavaju jedan dio odjednom (citat, naslovnicu, izjavu, literaturu ili brojanje kartica). Puna provjera Lekte gleda cijeli rad odjednom, prema profilu tvog fakulteta."}},{"@type":"Question","name":"Jesu li alati vezani uz konkretan fakultet?","acceptedAnswer":{"@type":"Answer","text":"Citat generator i naslovnica prepoznaju pravila po fakultetu gdje ih imaju; ostali alati (literatura, izjava, brojač kartica) rade jednako za sve fakultete."}}]}</script>
 <link rel="canonical" href="https://lektahr.netlify.app/alati.html">
 <meta property="og:url" content="https://lektahr.netlify.app/alati.html">
 <meta property="og:image" content="https://lektahr.netlify.app/og-image.png">
@@ -37,7 +37,6 @@ body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 var(--sans);m
 .section{padding:26px 0}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-sm);padding:24px}
 .card h2{font-family:var(--display-serif);margin:0 0 4px;font-size:19px;font-weight:400;--emph-weight:400;--emph-style:italic}
-.note{margin-top:18px;padding:2px 0 2px 14px;border-left:2px solid var(--line-strong);font-size:12.5px;color:var(--muted);line-height:1.55}
 .note b{color:var(--text)}
 
 .cta h2{font-family:var(--display-serif);font-size:clamp(21px,3vw,27px);letter-spacing:-.02em;margin:0 0 10px;font-weight:400;color:var(--text);--emph-weight:400;--emph-style:italic}
@@ -47,7 +46,6 @@ body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 var(--sans);m
 
 @media(max-width:820px){.hero{padding:32px 0 2px}}
 .tools-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.tools-grid .tool-card:last-child:nth-child(odd){grid-column:1/-1}.tool-card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-sm);padding:22px;text-decoration:none;color:inherit;transition:transform .22s var(--ease-out-3),box-shadow .22s var(--ease-out-3)}.tool-card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}.tool-card h2{font-family:var(--display-serif);font-size:19px;font-weight:400;margin:0 0 6px;--emph-weight:400;--emph-style:italic}.tool-card p{color:var(--muted);font-size:14px;margin:0 0 12px;line-height:1.55}.tool-go{color:var(--brand);font-weight:750;font-size:14px}@media(max-width:640px){.tools-grid{grid-template-columns:1fr}}
-.pick-list{list-style:none;margin:10px 0 0;padding:0}.pick-list li{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:12px 2px;border-bottom:1px solid var(--line)}.pick-list li:last-child{border-bottom:0}.pick-list span{color:var(--text);font-size:14.5px;line-height:1.5}.pick-list a{flex:none;color:var(--brand);font-weight:750;font-size:14px;text-decoration:none;white-space:nowrap}.pick-list a:hover{text-decoration:underline}@media(max-width:560px){.pick-list li{flex-direction:column;gap:3px;align-items:flex-start}}
 .faq summary{list-style:none;cursor:pointer;padding:15px 2px;font-family:var(--display-serif);font-size:16px;font-weight:400;color:var(--text);display:flex;justify-content:space-between;align-items:center;gap:16px;--emph-weight:400;--emph-style:italic}.faq details[open] summary{color:var(--brand)}.faq details[open] summary::after{content:"\2212";color:var(--brand)}.faq details p{margin:0 2px 16px;color:var(--muted);font-size:14.5px;line-height:1.6;max-width:640px}
 
 /* Sve na ovoj stranici je marketinski chrome (nema pregleda dokumenta), pa smiju sva */
@@ -74,8 +72,11 @@ body{background:var(--desk);color:var(--desk-ink);font:15px/1.6 var(--sans);over
 .tools-grid .tool-card:nth-child(4){transform:rotate(.7deg)}
 .tools-grid .tool-card:nth-child(5){transform:rotate(-0.5deg)}
 .tool-card:hover{transform:rotate(0) translateY(-4px);box-shadow:var(--paper-sh)}
-.tool-go,.pick-list a{color:var(--red-deep)}
-.note{border-left:2px solid var(--red-deep)}
+.tool-go{color:var(--red-deep)}
+.tool-when{font-size:13px}.tool-when b{font-weight:600;color:var(--text)}
+.tools-more{margin:22px 0 0;text-align:center;font-family:var(--display-serif);color:var(--desk-muted);font-size:14px}.tools-more a{color:var(--red);text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:12px 2px}
+.tool-go{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:640px){.tool-card{padding:16px}.tools-grid{gap:12px}.tools-grid .tool-card{min-height:0}.premium-tool-index .premium-tool-index__intro{display:none}}
 .hero .sibling a{color:var(--red)}
 .faq details[open] summary,.faq details[open] summary::after{color:var(--red)}
 
@@ -108,22 +109,15 @@ body{background:var(--desk);color:var(--desk-ink);font:15px/1.6 var(--sans);over
         <a class="site-chrome__dest" data-site-chrome-dest="faculties" href="/fakulteti/">Po fakultetu</a>
       </nav>
     </div>
-      <div class="site-chrome__mid" data-site-chrome-mid></div>
+      <div class="site-chrome__mid" data-site-chrome-mid><button class="site-chrome__command" type="button" data-site-command title="Otvori Kazalo (Ctrl+K)"><span>Kazalo</span></button></div>
       <div class="site-chrome__right">
         <a class="site-chrome__work" data-site-chrome-dest="my-work" href="/moji-radovi/">Moji radovi</a>
-        <!-- MJEDENA PLOCICA PROFILA. Ladica profila (Z13) jos ne postoji, pa gumb NOSI "Uskoro"
-             i aria-disabled, umjesto da se ponasanje izmislja unaprijed (odluka F8).
-             NATPIS JE OD F8 "FPZG · Dipl." IZ PREDLOSKA, i ne dolazi iz registra profila (194 KB
-             lazy chunk koji traka ne smije ucitati na svakoj stranici) nego iz pecenog indeksa
-             `data/coverage/site-stats.json` (`units[unitId].kratica`, `workTypes[workType]`) i
-             odabira u `lekta.preferences.v2`. Staticki natpis je "Odaberi profil", jer stranica bez
-             JavaScripta pohranu ne moze procitati i ne smije tvrditi profil; `site-chrome.ts` ga
-             zamijeni kraticom. -->
-        <button class="site-chrome__plate" type="button" data-site-chrome-profile aria-disabled="true" title="Uskoro"><span class="site-chrome__plate-dot" aria-hidden="true"></span><span data-site-chrome-profile-label>Odaberi profil</span></button>
+
+        <button class="site-chrome__plate" type="button" data-site-chrome-profile aria-haspopup="dialog" aria-expanded="false"><span class="site-chrome__plate-dot" aria-hidden="true"></span><span data-site-chrome-profile-label>Odaberi profil</span></button>
         <button class="lampa-btn" id="displayBtn" type="button" aria-label="Prilagodi prikaz" aria-expanded="false" aria-controls="lektaPrikazPanel" title="Prilagodi prikaz"><i data-lucide="sliders-horizontal"></i></button>
         <button class="lampa-btn" id="themeBtn" type="button" aria-label="Lampa: promijeni osvjetljenje" title="Radna lampa / danje svjetlo"><i data-lucide="lamp"></i></button>
         <a class="site-chrome__stamp" href="/">Provjeri rad <span aria-hidden="true">&darr;</span></a>
-        <button class="site-chrome__burger" id="mobileMenuBtn" type="button" aria-label="Otvori izbornik" aria-expanded="false" aria-controls="mobileNav"><span class="site-chrome__burger-glif" aria-hidden="true"><i></i><i></i></span></button>
+        <button class="site-chrome__burger" id="mobileMenuBtn" type="button" aria-label="Izbornik" aria-expanded="false" aria-controls="mobileNav"><span class="site-chrome__burger-glif" aria-hidden="true"><i></i><i></i></span><span class="site-chrome__burger-label">Izbornik</span></button>
       </div>
   </div>
   <nav class="site-chrome__sheet" id="mobileNav" aria-label="Mobilna navigacija">
@@ -135,6 +129,7 @@ body{background:var(--desk);color:var(--desk-ink);font:15px/1.6 var(--sans);over
     <a class="site-chrome__sheet-item" data-site-chrome-dest="tools" href="/alati.html">Pribor<small class="site-chrome__sheet-note" data-site-chrome-note="tools"></small></a>
     <a class="site-chrome__sheet-item" data-site-chrome-dest="faculties" href="/fakulteti/">Po fakultetu<small class="site-chrome__sheet-note" data-site-chrome-note="profiles"></small></a>
     <a class="site-chrome__sheet-item" data-site-chrome-dest="my-work" href="/moji-radovi/">Moji radovi<small class="site-chrome__sheet-note" data-site-chrome-note="work"></small></a>
+    <button class="site-chrome__sheet-item site-chrome__sheet-command" type="button" data-site-command>Kazalo<span aria-hidden="true">Ctrl / ⌘ K</span></button>
     <div class="site-chrome__sheet-foot">
       <span><a href="/privatnost.html">Privatnost</a> &middot; <a href="/uvjeti-koristenja.html">Uvjeti</a> &middot; <a href="/obrada-dokumenata.html">Obrada</a></span>
       <button class="site-chrome__sheet-aa" type="button" data-display-open>Aa &middot; Prikaz</button>
@@ -148,32 +143,24 @@ body{background:var(--desk);color:var(--desk-ink);font:15px/1.6 var(--sans);over
     <div class="hero-back"><a class="backlink" href="/#top">&larr; Natrag na Lektu</a></div>
     <span class="eyebrow">Besplatni alati</span>
     <h1>Besplatni alati za <span class="ink">akademski rad</span></h1>
-    <p class="lead">Pet brzih alata za citiranje, literaturu, naslovnicu, izjavu o izvornosti i brojanje kartica. Sve radi lokalno u pregledniku, dokument ostaje na tvom uređaju.</p>
+    <p class="lead">Pet brzih alata za citiranje, literaturu, naslovnicu, izjavu o izvornosti i brojanje kartica. Dokument ostaje u pregledniku; jedino DOI i provjera izvora šalju bibliografske podatke Crossrefu.</p>
   </div>
 </section>
 <section class="section">
   <div class="shell">
+    <div class="tools-grid">
+      <a class="tool-card" href="citat.html"><h2>Citat generator</h2><p>Oblikuj citat po stilu (autor-godina, fusnota) ili vjerno po fakultetu, pojedinačno ili cijelu literaturu odjednom.</p><p class="tool-when"><b>Treba ti kad:</b> imaš podatke o izvoru, a trebaš ispravno oblikovan citat (po stilu ili po fakultetu).</p><span class="tool-go">Otvori &rarr;</span></a>
+      <a class="tool-card" href="literatura.html"><h2>Sređivanje literature</h2><p>Posloži gotov popis: sortiraj, ukloni duplikate, označi rupe i izvezi u .docx. Ne mijenja tvoj citatni stil.</p><p class="tool-when"><b>Treba ti kad:</b> imaš gotov popis literature i želiš ga posložiti, očistiti od duplikata i izvesti u .docx, bez mijenjanja stila.</p><span class="tool-go">Otvori &rarr;</span></a>
+      <a class="tool-card" href="naslovnica.html"><h2>Naslovnica</h2><p>Složi naslovnicu za seminarski, završni, diplomski ili doktorski rad, kopiraj tekst ili spremi kao .docx.</p><p class="tool-when"><b>Treba ti kad:</b> trebaš naslovnicu rada po svom fakultetu.</p><span class="tool-go">Otvori &rarr;</span></a>
+      <a class="tool-card" href="izjava.html"><h2>Izjava o izvornosti</h2><p>Sastavi izjavu o izvornosti (akademskoj čestitosti): ispuni podatke, spremi PDF ili .docx.</p><p class="tool-when"><b>Treba ti kad:</b> trebaš izjavu o izvornosti (akademsku čestitost).</p><span class="tool-go">Otvori &rarr;</span></a>
+      <a class="tool-card" href="kartice.html"><h2>Brojač kartica</h2><p>Broji autorske kartice (1800 znakova s razmacima), riječi, znakove, rečenice i procjenu vremena čitanja.</p><p class="tool-when"><b>Treba ti kad:</b> želiš znati koliko kartica, riječi i znakova ima tvoj tekst.</p><span class="tool-go">Otvori &rarr;</span></a>
+    </div>
+    <p class="tools-more">Već imaš rad s citatima u tekstu? <a href="citati-i-literatura.html">Provjera citata i literature</a> pokazuje odgovaraju li citati popisu literature.</p>
     <div class="premium-tool-index" data-reveal>
       <div class="premium-tool-index__intro premium-paper-stack" data-premium-tilt><span class="premium-eyebrow">Radni stol</span><h2>Jedan mali alat. Jedan mirniji zadnji sat.</h2><p>Odaberi točno ono što sada trebaš, a Lekta će rezultat ostaviti čitljivim i spremnim za sljedeći korak.</p></div>
-      <div class="premium-tool-index__signal"><span class="premium-kicker">05 lokalnih alata</span><strong>Bez računa.<br>Bez uploadanja.</strong><p>Svaki alat radi izravno u pregledniku, s jasnim rezultatom i bez nepotrebnog sučeljnog šuma.</p><a class="tool-go" href="/">Ipak trebam cijelu provjeru →</a></div>
-    </div>
-    <div class="tools-grid">
-      <a class="tool-card" href="citat.html"><h2>Citat generator</h2><p>Oblikuj citat po stilu (autor-godina, fusnota) ili vjerno po fakultetu, pojedinačno ili cijelu literaturu odjednom.</p><span class="tool-go">Otvori &rarr;</span></a>
-      <a class="tool-card" href="literatura.html"><h2>Sređivanje literature</h2><p>Posloži gotov popis: sortiraj, ukloni duplikate, označi rupe i izvezi u .docx. Ne mijenja tvoj citatni stil.</p><span class="tool-go">Otvori &rarr;</span></a>
-      <a class="tool-card" href="naslovnica.html"><h2>Naslovnica</h2><p>Složi naslovnicu za seminarski, završni, diplomski ili doktorski rad, kopiraj tekst ili spremi kao .docx.</p><span class="tool-go">Otvori &rarr;</span></a>
-      <a class="tool-card" href="izjava.html"><h2>Izjava o izvornosti</h2><p>Sastavi izjavu o izvornosti (akademskoj čestitosti): ispuni podatke, spremi PDF ili .docx.</p><span class="tool-go">Otvori &rarr;</span></a>
-      <a class="tool-card" href="kartice.html"><h2>Brojač kartica</h2><p>Broji autorske kartice (1800 znakova s razmacima), riječi, znakove, rečenice i procjenu vremena čitanja.</p><span class="tool-go">Otvori &rarr;</span></a>
+      <div class="premium-tool-index__signal"><span class="premium-kicker">Pet alata u pregledniku</span><strong>Bez računa.<br>Bez uploadanja dokumenta.</strong><p>Dokument ostaje u pregledniku; jedino DOI i provjera izvora šalju bibliografske podatke Crossrefu.</p><a class="tool-go" href="/">Ipak trebam cijelu provjeru →</a></div>
     </div>
     <div class="card" style="margin-top:20px">
-      <h2>Koji alat kada?</h2>
-      <ul class="pick-list">
-        <li><span>Imam podatke o izvoru, trebam ispravno oblikovan citat (po stilu ili po fakultetu).</span><a href="citat.html">Citat generator &rarr;</a></li>
-        <li><span>Imam gotov popis literature, želim ga posložiti, očistiti od duplikata i izvesti u .docx, bez mijenjanja stila.</span><a href="literatura.html">Sređivanje literature &rarr;</a></li>
-        <li><span>Trebam naslovnicu rada po svom fakultetu.</span><a href="naslovnica.html">Naslovnica &rarr;</a></li>
-        <li><span>Trebam izjavu o izvornosti (akademska čestitost).</span><a href="izjava.html">Izjava o izvornosti &rarr;</a></li>
-        <li><span>Želim znati koliko kartica, riječi i znakova ima moj tekst.</span><a href="kartice.html">Brojač kartica &rarr;</a></li>
-        <li><span>Bojim se da mi citati u tekstu ne odgovaraju popisu literature.</span><a href="citati-i-literatura.html">Provjera citata i literature &rarr;</a></li>
-      </ul>
       <div class="note"><b>Citat generator ili sređivanje literature?</b> Citat generator prepisuje reference u zadani stil (stvara oblik). Sređivanje literature slaže i čisti popis koji već imaš, bez diranja stila.</div>
       <div class="note"><b>Trebaš samo citat po svom fakultetu ili brz brojač bez ostalih polja?</b> Statičke verzije: <a href="/alati/citati/index.html">generator citata po fakultetu</a> i <a href="/alati/brojac-kartica.html">brzi brojač kartica</a>, lakša inačica bez uvoza .docx i kalkulatora cijene.</div>
     </div>
@@ -183,7 +170,7 @@ body{background:var(--desk);color:var(--desk-ink);font:15px/1.6 var(--sans);over
         <details><summary>Trebam li račun ili prijavu za korištenje alata?</summary><p>Ne. Svih pet alata radi bez registracije i bez prijave, izravno u pregledniku.</p></details>
         <details><summary>Šalje li se moj tekst ili dokument na poslužitelj?</summary><p>Dokument ostaje na tvom uređaju za svih pet alata, uključujući uvoz .docx datoteke u brojaču kartica. Jedina iznimka je citat generator: kad sam zatražiš popunjavanje iz DOI-ja ili online provjeru izvora, bibliografski podaci (autor, naslov, DOI, godina), nikad tvoj rad, šalju se Crossref servisu.</p></details>
         <details><summary>Kada koristim besplatan alat, a kada punu provjeru rada?</summary><p>Alati rješavaju jedan dio odjednom (citat, naslovnicu, izjavu, literaturu ili brojanje kartica). Puna provjera Lekte gleda cijeli rad odjednom, prema profilu tvog fakulteta.</p></details>
-        <details><summary>Jesu li alati vezani uz konkretan fakultet?</summary><p>Citat generator i naslovnica prepoznaju stvarna pravila po fakultetu kad su verificirana; ostali alati (literatura, izjava, brojač kartica) rade jednako za sve fakultete.</p></details>
+        <details><summary>Jesu li alati vezani uz konkretan fakultet?</summary><p>Citat generator i naslovnica prepoznaju pravila po fakultetu gdje ih imaju; ostali alati (literatura, izjava, brojač kartica) rade jednako za sve fakultete.</p></details>
       </div>
     </div>
     <div class="cta" style="margin-top:20px">
@@ -200,7 +187,8 @@ body{background:var(--desk);color:var(--desk-ink);font:15px/1.6 var(--sans);over
      koji se puni tintom; copy je doslovno iz predloska `design/templates/chrome/Chrome.dc.html`
      (prizor 05). ISTI blok stoji na `/saznaj-vise/` (koji nosi i cjenik) i na `/alati.html`
      (Pribor); jednakost mjeri `tests/site-chrome.test.ts`. `/fakulteti/` pece
-     `scripts/generate-faculty-pages.mjs` bez bundlea, pa po odluci F9 ostaje na brend retku (F24).
+     `scripts/generate-faculty-pages.mjs` i od 2026-11-29 (vlasnik ukida F9) preuzima ovo zaglavlje i
+     podnozje iz izgradjenog `dist/alati.html` (`scripts/lib/site-chrome-shell.mjs`).
      "Stanje stola" je skriveno dok ga `src/shared/site-footer-full.ts` ne upise iz pecenog
      `data/coverage/site-stats.json` i lokalne povijesti provjera: bez JavaScripta stranica te
      tvrdnje ne moze procitati, pa ih ni ne ispisuje. Kontakt nema vlastitu stranicu, pa je
@@ -212,7 +200,7 @@ body{background:var(--desk);color:var(--desk-ink);font:15px/1.6 var(--sans);over
         <a class="logo site-footer__logo" href="/"><span class="ks-mark" aria-hidden="true">L<span class="ks-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 13l5 5L20 6"/></svg></span></span><span class="logo-word">Lekta</span></a>
         <p class="site-footer__moto">Korektorski stol za formu akademskog rada. <em>Mjeri, ne piše.</em></p>
         <ul class="site-footer__granice">
-          <li class="site-footer__granica site-footer__granica--da"><span aria-hidden="true">✓</span>Provjera je lokalna, u tvom pregledniku</li>
+          <li class="site-footer__granica site-footer__granica--da"><span aria-hidden="true">✓</span>Automatska provjera je lokalna, u tvom pregledniku</li>
           <li class="site-footer__granica site-footer__granica--da"><span aria-hidden="true">✓</span>Pravila iz službenih pravilnika fakulteta</li>
           <li class="site-footer__granica site-footer__granica--da"><span aria-hidden="true">✓</span>Tijekom besplatne bete ništa se ne naplaćuje</li>
           <li class="site-footer__granica site-footer__granica--ne"><span aria-hidden="true">✕</span>Ne piše ni ne prepravlja sadržaj</li>

@@ -24,6 +24,11 @@ export const MEASUREMENTS_VERSION = 1 as const;
 export interface WeightedMode {
   value: unknown;
   share: number;
+  /**
+   * Udio mjerljivog teksta kojemu je vrijednost zapisana (0..1); vidi dominant-coverage.ts.
+   * Neobavezno: stariji proizvodjaci mjerenja ga ne racunaju i tada vrijedi samo `share`.
+   */
+  coverage?: number;
 }
 
 /** Jedna sekcija dokumenta (w:sectPr): margine u cm, format stranice, numeriranje. */

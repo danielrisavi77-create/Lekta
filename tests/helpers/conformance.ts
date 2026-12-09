@@ -22,11 +22,12 @@ import { normalize, sectionName } from '../../src/utils/helpers';
 import { VERIFIED_PROFILE_REGISTRY, BASE_PROFILES, FPZG_PARTIAL } from '../../src/profiles/profile-registry';
 import { normalizeCheckFlags } from '../../src/profiles/profile-baseline';
 import { citationMeta } from '../../src/citations/citation-meta';
+import { footnoteRules } from '../../src/scoring/evaluate/footnote-format';
 import catalog from '../../data/catalog/zagreb-catalog.json';
 
 export type ConformanceDim =
   | 'font' | 'size' | 'spacing' | 'margins' | 'paper' | 'justify'
-  | 'toc' | 'sections' | 'words' | 'pagenums' | 'struktura' | 'fusnote';
+  | 'toc' | 'sections' | 'words' | 'pagenums' | 'struktura' | 'fusnote' | 'fusnote-oblik';
 
 export interface ConformanceAssertion {
   dim: ConformanceDim;
@@ -158,6 +159,16 @@ function derivePlanFor(profileId: string, profile: any): ConformancePlan {
     skeletonNames.push(sectionName(String(raw)));
   }
 
+  const fnRules = footnoteRules(profile);
+  const footnoteGoverned = fnRules.fonts.length > 0 || fnRules.sizes.length > 0 || fnRules.spacing != null || fnRules.justify;
+  const compliantFootnote = {
+    font: fnRules.fonts[0] ?? font,
+    sizePt: fnRules.sizes[0] ?? sizePt,
+    spacingLine: fnRules.spacing != null ? Math.round(fnRules.spacing * 240) : undefined,
+    jc: fnRules.justify ? ('both' as const) : undefined,
+    before: 0,
+    after: 0,
+  };
   const compliantSpec: DocSpec = {
     paragraphs: [
       ...skeleton,
@@ -169,8 +180,11 @@ function derivePlanFor(profileId: string, profile: any): ConformancePlan {
     pageCm: profile.paperSizes?.length
       ? { w: PAPER_CM[profile.paperSizes[0]][0], h: PAPER_CM[profile.paperSizes[0]][1] }
       : undefined, // default A4 u builderu
-    footnotes: profile.legalFootnoteProfile
-      ? ['Usp. čl. 3. Zakona o radu, NN 93/14.', 'Ibid., str. 12.']
+    // Fusnote nose oblik koji profil propisuje (footnoteRules je isti izvor koji boduje engine).
+    // Do 2026-11-29 su pravne fusnote bile goli tekst (zadanih 12 pt), pa je "uskladjen" rad
+    // pravnog profila dobivao 2/6 za oblikovanje fusnota (7 od 7 pravnih slucajeva matrice).
+    footnotes: profile.legalFootnoteProfile || footnoteGoverned
+      ? ['Usp. čl. 3. Zakona o radu, NN 93/14.', 'Ibid., str. 12.'].map((text) => ({ ...compliantFootnote, text }))
       : undefined,
   };
 
@@ -204,6 +218,11 @@ function derivePlanFor(profileId: string, profile: any): ConformancePlan {
     })),
     marginsCm: vMargins,
     pageCm: vPage,
+    // Pravni profil zadrzava rad BEZ fusnota (na tome pada `Automatske fusnote`); nepravni profil s
+    // pravilom za fusnote dobiva fusnote koje krse svaku propisanu dimenziju.
+    footnotes: footnoteGoverned && !profile.legalFootnoteProfile
+      ? [{ text: 'Bilješka neusklađenog oblika.', font: ['Comic Sans MS', 'Courier New', 'Garamond', 'Wingdings'].find((c) => !fnRules.fonts.some((x) => normalize(x) === normalize(c)))!, sizePt: Math.max(...(fnRules.sizes.length ? fnRules.sizes : [10])) + 5, spacingLine: fnRules.spacing != null && fnRules.spacing >= 1.4 ? 240 : 480, jc: 'left' as const }]
+      : undefined,
   };
 
   // Dimenzije koje profil stvarno definira -> asserti. Uvjeti zrcale grane emitiranja u engineu.
@@ -224,6 +243,7 @@ function derivePlanFor(profileId: string, profile: any): ConformancePlan {
   if (profile.wordMin || profile.wordMax) add('words', 'Profilni opseg riječi', !!profile.wordMin);
   if (profile.scoreStructure !== false) add('struktura', 'Osnovni dijelovi rada');
   if (profile.legalFootnoteProfile) add('fusnote', 'Automatske fusnote');
+  if (footnoteGoverned) add('fusnote-oblik', 'Oblikovanje fusnota', !profile.legalFootnoteProfile);
 
   const skipped = new Set(SKIP[profileId] ?? []);
   const assertions = a.filter((x) => !skipped.has(x.dim));

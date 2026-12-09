@@ -351,8 +351,12 @@ const PARAGRAPH_RE = /<w:p(?:\s[^>]*[^/>])?>[\s\S]*?<\/w:p>/g;
  * Prolazi se kroz ISTI filtar podobnosti kao i samo ciscenje (`shouldSkipParagraph`), inace bi
  * dominanta mogla doci s naslovnice koju ciscenje ionako ne dira.
  */
-function dominantDirectRunSize(documentXml: string, skip: (paragraph: string, offset: number) => boolean): number | null {
-  const weights = new Map<number, number>();
+function dominantDirectRunValue(
+  documentXml: string,
+  skip: (paragraph: string, offset: number) => boolean,
+  read: (run: string) => string | null,
+): string | null {
+  const weights = new Map<string, number>();
   /**
    * Tezina teksta koji NEMA izravnu velicinu, dakle nasljedjuje je iz stila.
    *
@@ -376,16 +380,15 @@ function dominantDirectRunSize(documentXml: string, skip: (paragraph: string, of
       const text = [...run[0].matchAll(/<w:t\b[^>]*>([\s\S]*?)<\/w:t>/g)].map((t) => t[1]).join('');
       const weight = text.trim().length;
       if (!weight) continue;
-      const size = /<w:sz\b[^>]*w:val="(\d+)"/.exec(run[0]);
-      if (!size) {
+      const value = read(run[0]);
+      if (value === null) {
         inheritedWeight += weight;
         continue;
       }
-      const value = Number(size[1]);
       weights.set(value, (weights.get(value) ?? 0) + weight);
     }
   }
-  let best: number | null = null;
+  let best: string | null = null;
   let bestWeight = 0;
   for (const [value, weight] of weights) {
     if (weight > bestWeight) {
@@ -398,6 +401,75 @@ function dominantDirectRunSize(documentXml: string, skip: (paragraph: string, of
   return bestWeight > inheritedWeight ? best : null;
 }
 
+/**
+ * Svojstvo runa koje popravak mjeri: velicina (`w:sz`, half-pointi) ili latinicni font (`w:ascii`).
+ * Radi nad runom i nad `w:rPr` blokom stila ili `docDefaults`; `null` znaci da svojstvo nije zapisano.
+ *
+ * Referenca na temu nema doslovno ime u ovom dijelu paketa, pa se vraca kao `theme:<ime>`: pozivatelj
+ * je mora tretirati kao NEPOZNATU vrijednost, ne kao ime fonta.
+ */
+export function readRunProperty(xml: string, property: 'size' | 'font'): string | null {
+  if (property === 'size') return /<w:sz\b[^>]*w:val="(\d+)"/.exec(xml)?.[1] ?? null;
+  const rFonts = /<w:rFonts\b[^>]*>/.exec(xml)?.[0];
+  if (!rFonts) return null;
+  const ascii = /w:ascii="([^"]*)"/.exec(rFonts)?.[1];
+  if (ascii) return ascii;
+  const theme = /w:asciiTheme="([^"]*)"/.exec(rFonts)?.[1];
+  return theme ? `theme:${theme}` : null;
+}
+
+function dominantDirectRunSize(documentXml: string, skip: (paragraph: string, offset: number) => boolean): number | null {
+  const value = dominantDirectRunValue(documentXml, skip, (run) => readRunProperty(run, 'size'));
+  return value === null ? null : Number(value);
+}
+
+/**
+ * Podobnost odlomka, izdvojena da je PREDPROLAZ (dominantna velicina), mjerenje zatecene vrijednosti
+ * i samo ciscenje NE mogu racunati razlicito. Dva mjesta koja isto pravilo pisu dvaput su u ovom
+ * repozitoriju vec proizvela tihi raskorak (golden naspram panela), pa ovdje postoji jedan izvor.
+ */
+function paragraphSkipper(
+  documentXml: string,
+  allowedStyleId: string | readonly string[] | undefined,
+): (paragraph: string, offset: number) => boolean {
+  const txbx = balancedRanges(documentXml, 'w:txbxContent');
+  // Wordove ugradjene naslovnice i strukturirane kontrole (w:sdt) drze
+  // namjerno dizajniranu tipografiju u odlomcima BEZ pStyle-a; da ih se cisti
+  // kao tijelo, splostila bi se najvidljivija stranica rada. Preskacu se cijeli.
+  const sdt = balancedRanges(documentXml, 'w:sdt');
+  return (paragraph: string, offset: number): boolean => {
+    if (insideRanges(offset, txbx)) return true; // tekstualni okvir
+    if (insideRanges(offset, sdt)) return true; // sdt (naslovnica/kontrola)
+    if (paragraph.includes('<w:txbxContent')) return true;
+    const open = (paragraph.match(/<w:sdt\b/g) || []).length;
+    const close = (paragraph.match(/<\/w:sdt>/g) || []).length;
+    if (open !== close) return true;
+    return hasNonTargetStyle(maskProtectedBlocks(paragraph).masked, allowedStyleId ?? 'Normal');
+  };
+}
+
+/**
+ * Zatecena DOMINANTNA izravna vrijednost tijela (velicina u half-pointima ili font), mjerena istim
+ * filtrom podobnosti i istom tezinom (duljina teksta) kao duboko ciscenje.
+ *
+ * `null` znaci da tekst bez izravne vrijednosti pretezi, pa vrijedi stil; pozivatelj tada cita stil.
+ * Koristi je popravak da vrijednost koju pravilo vec prihvaca NE dira (vidi `target-constraint.ts`).
+ *
+ * `inherited` je vrijednost koju tekst bez izravnog svojstva dobiva iz stila. Kad je poznata, takav
+ * tekst se pribraja ISTOJ vrijednosti, kao sto analiza mjeri djelotvornu velicinu. Bez toga je
+ * tijelo s 14 pt iz stila (30 posto), 14 pt izravno (30 posto) i 11 pt izravno (40 posto) mjereno
+ * kao 11 pt, pa je popravak pod "12 ili 11" javljao `already-ok` dok analiza mjeri 14 pt
+ * (nalaz pregleda PR-a #403, 2026-11-29).
+ */
+export function dominantBodyRunProperty(
+  documentXml: string,
+  allowedStyleId: string | readonly string[],
+  property: 'size' | 'font',
+  inherited: string | null = null,
+): string | null {
+  return dominantDirectRunValue(documentXml, paragraphSkipper(documentXml, allowedStyleId), (run) => readRunProperty(run, property) ?? inherited);
+}
+
 export function stripDirectFormatting(documentXml: string, opts: RunLevelOptions): RunLevelResult {
   const txbx = balancedRanges(documentXml, 'w:txbxContent');
   const tables = balancedRanges(documentXml, 'w:tbl');
@@ -408,20 +480,8 @@ export function stripDirectFormatting(documentXml: string, opts: RunLevelOptions
   let paragraphsTouched = 0;
   let runsTouched = 0;
 
-  /**
-   * Podobnost odlomka, izdvojena da je PREDPROLAZ (dominantna velicina) i samo ciscenje NE mogu
-   * racunati razlicito. Dva mjesta koja isto pravilo pisu dvaput su u ovom repozitoriju vec
-   * proizvela tihi raskorak (golden naspram panela), pa ovdje postoji jedan izvor.
-   */
-  const shouldSkipParagraph = (paragraph: string, offset: number): boolean => {
-    if (insideRanges(offset, txbx)) return true; // tekstualni okvir
-    if (insideRanges(offset, sdt)) return true; // sdt (naslovnica/kontrola)
-    if (paragraph.includes('<w:txbxContent')) return true;
-    const open = (paragraph.match(/<w:sdt\b/g) || []).length;
-    const close = (paragraph.match(/<\/w:sdt>/g) || []).length;
-    if (open !== close) return true;
-    return hasNonTargetStyle(maskProtectedBlocks(paragraph).masked, opts.allowedStyleId ?? 'Normal');
-  };
+  // Podobnost odlomka: isti izvor kao mjerenje zatecene vrijednosti (`paragraphSkipper`).
+  const shouldSkipParagraph = paragraphSkipper(documentXml, opts.allowedStyleId);
 
   /**
    * Dominantna izravna velicina koja se razlikuje od cilja: dodatna, TOCNA meta brisanja uz

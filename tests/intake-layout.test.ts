@@ -42,11 +42,11 @@ const read = (f: string): string => readFileSync(resolve(ROOT, f), 'utf8').repla
 const HTML = read('index.html');
 const CSS = read('src/routes/intake/intake.css');
 
-it('neobavezni rok prethodi uploadu u DOM i tipkovnickom slijedu, izvan klikabilnog papira', () => {
+it('upload prethodi neobaveznom roku u DOM i tipkovnickom slijedu, izvan klikabilnog papira', () => {
   const doc = ulaz();
   const rok = doc.querySelector('#intakeRok')!;
   const upload = doc.querySelector('.intake-paper__gumb')!;
-  expect(rok.compareDocumentPosition(upload) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  expect(upload.compareDocumentPosition(rok) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
   expect(rok.closest('#intakeDropzone')).toBeNull();
   expect(doc.querySelectorAll('#intakeRok')).toHaveLength(1);
 });
@@ -104,7 +104,8 @@ describe('Z7 papir ulaza: sedam elemenata predloska', () => {
   it('naslov je i dalje jedan H1, s lokalnim Z7 predefiniranjem velicine', () => {
     const naslovi = [...doc.querySelectorAll('h1')];
     expect(naslovi).toHaveLength(1);
-    expect(tekst(naslovi[0])).toBe('Ubaci rad.');
+    expect(tekst(naslovi[0])).toBe('Lekta: ubaci rad.');
+    expect(tekst(naslovi[0])).toContain('Lekta');
     expect(naslovi[0].id).toBe('intakeTitle');
     expect(CSS).toMatch(/\.intake-title\{[^}]*font-size:clamp\(40px,7vw,120px\)/);
     expect(CSS).toMatch(/\.intake-title\{[^}]*line-height:\.92/);
@@ -643,15 +644,16 @@ describe('Z7 a11y: zaglavlje, kicker, naslov, uvod i podnozje nisu u gumbu', () 
   }
 
   const TEKSTOVI = [
-    'Ubaci rad.',
-    'Provjerit ćemo formu',
+    'Lekta: ubaci rad.',
+    'Učitaj rad u Lektu',
     'Nepregledano',
     'Ulazni list',
     // Z32: tri recenice koraka su otisle s koracima (vidi prvi describe); pribor uz list je nova
     // proza na ekranu i ne smije zavrsiti ni u gumbu ni pod aria-hidden.
-    'Pribor · prije ubacivanja',
+    'Prije predaje',
     'Rok predaje',
-    'Još ne znam rok',
+    'Rok još nije unesen',
+    'CITAT I LITERATURA',
     'Dokument ostaje na uređaju',
     'Provjeravamo formu, ne sadržaj',
   ];
@@ -768,5 +770,20 @@ describe('intake-motion.ts ne referencira klasu koja ne postoji u index.html', (
     expect(sMrtvom, 'podmetanje se nije primilo; provjeri oznaku').not.toBe(MOTION);
     const nedostaje = klaseIzUpita(sMrtvom).filter((k) => !klasaPostoji(k));
     expect(nedostaje, 'gard ne vidi podmetnutu mrtvu klasu').toContain('intake-links');
+  });
+});
+
+describe('A-08 i A-09: istinit promo i upload na dodir', () => {
+  it('A-08: oznaka videa ne obecava popravak ni ocjenu 100, nego popis nalaza i placeni popravak', () => {
+    const oznaka = ulaz().querySelector('[data-promo-video]')?.getAttribute('aria-label') ?? '';
+    expect(oznaka).toContain('pokaže popis nalaza');
+    expect(oznaka).toContain('popravak je zasebna, plaćena usluga');
+    expect(oznaka).not.toMatch(/ocjene 100|popravi formu/);
+  });
+
+  it('A-09: opis za dodir postoji uz sakriveni natpis za ispustanje, a ponasanje mjeri gate-mutations-intake-touch', () => {
+    const dodir = ulaz().querySelector('.intake-hint-dodir');
+    expect(tekst(dodir)).toBe('Word dokument (.docx) s ovog uređaja');
+    expect(dodir!.getAttribute('aria-hidden')).toBe('true');
   });
 });

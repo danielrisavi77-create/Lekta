@@ -7,9 +7,9 @@ Pravilo iznad svih: ne mijenjaj `design-system.css` primitive bez odobrenja. Sve
 
 ## Stanje nakon synca 22. 9. 2026. (commit 4c9b1400)
 
-Odrađeno u repou: Z2 (radiusi gumba), Z3 (border-left → točka), Z5 (`--fs-*` ljestvica + `tests/design-tokens.test.ts`), Z6 (panel, bez gustoće i veličine teksta), Z7 kao **opcija (b)**: raspored predloška preuzet, Newsreader/Inter Tight zadržani, mono na ulaz nije dodan (`tests/entry-fonts.test.ts`). Z4 odbijen mjerenjem (25 % razmaka na ljestvici), stoji kao otvoreno.
+Odrađeno u repou: Z2 (radiusi gumba), Z3 (border-left → točka), Z5 (`--fs-*` ljestvica + `tests/design-tokens.test.ts`), Z6 (panel, bez gustoće i veličine teksta), Z7: raspored predloška preuzet; fontovi su potom presuđeni kao **opcija (a)** (odluka vlasnika 2026-09-26, `docs/agents/orchestrator-backlog.md` F19), vidi odluku ispod (`tests/entry-fonts.test.ts`). Z4 odbijen mjerenjem (25 % razmaka na ljestvici), stoji kao otvoreno.
 
-**Odluka o fontovima za sve daljnje zadatke (Z8 do Z23): opcija (b) vrijedi globalno.** Predlošci u `design/templates/` crtaju Instrument Serif + Geist Mono; kod ih preuzima kao RASPORED, MJERE i COPY, a obitelji preslikava: Instrument Serif → `var(--display-serif)`, Geist Mono → `var(--mono)` na rutama koje mono već učitavaju (`/rad/`, alati), inače `var(--ui)` s mjerom 11px i letter-spacingom. Ne dodaj webfontove. Ako autor kasnije odluči (a), mijenjaju se samo tri tokena.
+**Odluka o fontovima za sve daljnje zadatke (Z8 do Z23): opcija (a) vrijedi globalno** (odluka vlasnika 2026-09-26, zamjenjuje raniju opciju (b)). Instrument Serif je `--display-serif`, Geist Mono je `--mono` i `--ui`, Georgia ostaje `--font-doc` samo za korisnikov tekst; oba fonta su vendorirana u `src/assets/fonts/`. Newsreader, Inter Tight, IBM Plex Mono i Source Serif se ne učitavaju. Predlošci iz `design/templates/` se preuzimaju s istim obiteljima, kroz tokene, nikad doslovnim imenom fonta.
 
 Nepočeto: Z1, Z8 do Z26. Redoslijed: Z1 → Z15 (traka) → Z8 → Z13 → Z9 → Z10 → Z24 (cijene) → Z11 → Z12 → Z14 → Z16 do Z23 → Z25 → Z26.
 
@@ -137,7 +137,7 @@ Zamijeni literale u `intake.css` i `route-shell.css`. Isto pravilo kao Z4: pilot
 
 **Rješenje.** Novi modul `src/shared/display-settings.ts` + `display-settings.css`, montiran na `/` i `/rad/` (gumb u navigaciji uz lampu). Panel je `<aside>` širine 440px koji klizne s desne strane (`transform`, poštuje `prefers-reduced-motion`). Kontrole i što postavljaju na `<html>`:
 - Osvjetljenje: `data-theme="dark|light"` ili prati `prefers-color-scheme` (postojeći `lekta.theme` ključ; dodaj vrijednost `system`).
-- Pismo za čitanje: `data-reading-font="default|serif|sans|dyslexic"` → preslika `--display-serif` (default Newsreader; serif = `Georgia, "Times New Roman"`; sans = `var(--ui)`; dyslexic = `"OpenDyslexic", "Atkinson Hyperlegible", var(--ui)`, bez učitavanja webfonta, `local()` only).
+- Pismo za čitanje: `data-reading-font="default|serif|sans|dyslexic"` → preslika `--display-serif` (default Instrument Serif; serif = `Georgia, "Times New Roman"`; sans = `var(--ui)`; dyslexic = `"OpenDyslexic", "Atkinson Hyperlegible", var(--ui)`, bez učitavanja webfonta, `local()` only).
 - Veličina teksta: `data-text-size="s|m|l"` → `html{font-size:15px|16px|18px}`.
 - Gustoća: `data-density="compact|normal|airy"` → množitelj za `--space-*` iz Z4 (0.8 / 1 / 1.25).
 - Pojačan kontrast: `data-contrast="high"` → `--paper-muted:#4A4438; --desk-muted:var(--desk-ink); --paper-line:#B8AE96`.
