@@ -331,8 +331,11 @@ export type RepairRequestBudgetProblem =
  * Bez ovoga korisnik potvrdi privolu, cijeli se dokument prenese, i tek server vrati 400 ili 413.
  */
 export function repairRequestBudgetProblem(meta: RepairMeta): RepairRequestBudgetProblem | null {
-  if (meta.requests.length > REPAIR_MAX_REQUESTS) return { kind: 'count', count: meta.requests.length };
-  for (const r of meta.requests) {
+  // Meta bez niza zahtjeva nije problem granice: takav oblik odbija posluzitelj svojom porukom,
+  // a predprovjera ne smije pasti prije slanja (T87 salje meta bez requests).
+  const requests = Array.isArray(meta.requests) ? meta.requests : [];
+  if (requests.length > REPAIR_MAX_REQUESTS) return { kind: 'count', count: requests.length };
+  for (const r of requests) {
     const budget = paramsWithinBudget(r.params ?? {}, r.fixerId);
     if (!budget.ok) return { kind: 'params', fixerId: r.fixerId, ruleId: r.ruleId, reason: budget.reason };
   }
