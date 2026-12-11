@@ -1,6 +1,7 @@
 # Ugovor brisanja Academic Suite racuna (0212, Katedra #24)
 
-Migracija: `supabase/migrations/0212_academic_account_deletion.sql`. Smoke: `scripts/academic-account-deletion-smoke.sql`,
+Migracije: `supabase/migrations/0212_academic_account_deletion.sql` i `supabase/migrations/0213_billing_retention_po_zakonu.sql`
+(rokovi arhive naplate i ciscenje). Smoke: `scripts/academic-account-deletion-smoke.sql`,
 mutacije: `scripts/academic-account-deletion-mutation-check.sh` (CI `db-smoke`).
 
 ## Tok za Katedrin server (samo service_role)
@@ -29,7 +30,16 @@ uspjeha vraca pohranjeni ishod (`replayed: true`). Pozivi istog korisnika serija
 - `billing_retention_archive`: entitlements, manual_orders, checkout_consents, katedra_topups, katedra_project_locks
   (bez teme), settled katedra_billing_attempts, katedra_usage i stanje novcanika. Bez user_id, naslova i teme;
   veza na uplatu (order_id, stripe_session_id, payment_id) ostaje, pa je to pseudonimizacija, ne anonimizacija.
-  `retain_until` = dogadaj + najvise 1 godina (odluka vlasnika 2026-12-09; ranija pretpostavka od 11 godina je ukinuta).
+  Rokovi (0213, odluka 2026-12-09):
+  - Isprave o placanju (`entitlements`, `manual_orders`, `katedra_topups`): do 31.12. godine koja je 11 godina
+    nakon godine dogadaja (Europe/Zagreb). Pravna osnova: Zakon o racunovodstvu (izmjena NN 151/2025, najmanje 11 godina od kraja poslovne
+    godine), Opci porezni zakon (10 godina od pocetka zastare), GDPR cl. 17(3)(b). Payload samo polja isprave
+    (iznos, valuta, datum, vanjski id placanja ili racuna, opis usluge, status povrata).
+  - Sve ostalo (`checkout_consents` s `consent_text`, `katedra_project_locks`, `katedra_billing_attempts`,
+    `katedra_usage`, `guarantee_claims`, `katedra_wallets`): dogadaj + najvise 1 godina (odluka vlasnika).
+  - Pravilo provodi okidac `billing_retention_archive_policy` za svaki upis i izmjenu; neklasificiran izvor dobiva
+    1 godinu. `billing_retention_purge_expired()` (samo service_role) brise retke s `retain_until < current_date`;
+    pg_cron posao `purge-billing-retention-archive` je vrti dnevno u 03:50 UTC.
 - Tablice izvan Academic Suitea brise kaskada iz `auth.users` u koraku 4.
 
 ## Klasifikacija tablica s user_id (produkcija, 48)
@@ -53,11 +63,11 @@ uspjeha vraca pohranjeni ishod (`replayed: true`). Pozivi istog korisnika serija
 Napomene:
 - academic_deletion_queue (0053) je red za MEKO brisanje jednog projekta s rokom povrata od 30 dana. 0212 ga ne koristi jer je brisanje racuna konacno i odmah; redci nestaju kaskadom s projektom, pa sukoba nema. begin postavlja purge_after = now(), sto je dopusteno CHECK-om iz 0053.
 - Storage dokaz sada obuhvaca i Lektine buckete `repair` i `guarantee-evidence` (prefiks `<uid>/`), jer repair_jobs i guarantee_claims nestaju kaskadom pa bi objekti ostali bez vlasnika. `corpus` putanje nemaju user_id (doprinos uz privolu) i nisu obuhvacene.
-- Otvoreno za vlasnika: admin_users i partner_accounts (OIB poslovnog subjekta) trenutno blokiraju; corpus_contributions brise kaskada, objekt ostaje; rok cuvanja arhive naplate je najvise 1 godina (odluka vlasnika 2026-12-09).
+- Otvoreno za vlasnika: admin_users i partner_accounts (OIB poslovnog subjekta) trenutno blokiraju; corpus_contributions brise kaskada, objekt ostaje; rokovi arhive naplate su u odjeljku "Sto ostaje" (0213).
 
 ## Otvorena pitanja za vlasnika
 
-- Rok arhive naplate odlucen (najvise 1 godina od dogadaja, odluka vlasnika 2026-12-09). Otvoreno: tko i kada brise zapise kojima je `retain_until` prosao (0212 nema posao ciscenja), popis cuvanih zapisa i smije li `consent_text` ostati.
+- Rokovi arhive naplate i ciscenje rijeseni u 0213 (odluka 2026-12-09); `consent_text` ostaje najvise 1 godinu.
 - `webhook_events.raw_payload` nema FK na korisnika i moze sadrzavati osobne podatke; nije obuhvaceno.
 - Katedrine tablice iz raspona 0104 do 0199 s `user_id` i prefiksom iz koraka 3 koje ova migracija ne brise
   izricito srusit ce finalize (fail-closed) dok se ne dodaju u brisanje ili ne dobiju kaskadu.
