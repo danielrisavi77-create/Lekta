@@ -87,6 +87,9 @@ begin
      or p_consent_at > now() + interval '5 minutes' then
     raise exception 'Privola za sinkronizaciju nije valjana' using errcode = '22023';
   end if;
+  -- Zakljucavanje po korisniku prije provjere odjave: upis i katedra_delete_all_manuscripts se
+  -- serijaliziraju, pa upis ne moze proci provjeru i zatim vratiti kopiju nakon brisanja.
+  perform pg_advisory_xact_lock(hashtextextended('katedra-manuscript-user:' || uid::text, 0));
   if exists (select 1 from public.katedra_manuscript_sync_optout o where o.user_id = uid and o.opted_out_at >= p_consent_at) then
     return jsonb_build_object('status', 'opted_out');
   end if;
