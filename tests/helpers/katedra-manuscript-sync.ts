@@ -27,5 +27,9 @@ export function manuscriptSyncProblems(source: string): string[] {
   if (!/if current_row\.revision <> p_base_revision then\s+return jsonb_build_object\('status', 'conflict'/.test(fn)) problems.push('konflikt');
   if (!/revoke all on function public\.katedra_put_manuscript\([^)]*\) from public, anon;/.test(text)) problems.push('revoke rpc');
   if (!/user_id uuid not null references auth\.users\(id\) on delete cascade/.test(text)) problems.push('kaskada brisanja');
+  const finalizeStart = text.indexOf('create or replace function public.academic_account_deletion_finalize')
+  const finalize = finalizeStart >= 0 ? text.slice(finalizeStart, text.indexOf('end $$;', finalizeStart)) : ''
+  if (!/foreach v_tbl in array array\[[^\]]*'katedra_manuscript_sync'[^\]]*\] loop/.test(finalize)) problems.push('brisanje racuna')
+  if (!/>= 50 then\s+return jsonb_build_object\('status', 'limit'\)/.test(fn)) problems.push('granica redaka')
   return problems;
 }

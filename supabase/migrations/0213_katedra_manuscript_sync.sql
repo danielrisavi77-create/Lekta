@@ -7,7 +7,8 @@
 -- Konkurentnost: optimisticna, po broju revizije. Klijent salje base_revision; ako se ne
 -- poklapa s trenutnom, RPC vraca 'conflict' i zadnju kopiju, nista ne prepisuje.
 -- Brisanje racuna: FK on delete cascade prema auth.users. Iskljucenje sinkronizacije ili
--- brisanje projekta brise redak (katedra_delete_manuscript).
+-- brisanje kopija ide kroz RLS delete vlasnika (Katedra API), a brisanje racuna kroz
+-- academic_account_deletion_finalize (0212), koju ova migracija prosiruje tablicom ispod.
 --
 -- Idempotentno: create ... if not exists, create or replace, drop policy if exists.
 
@@ -118,6 +119,10 @@ begin
     if p_base_revision <> 0 then
       return jsonb_build_object('status', 'missing');
     end if;
+    -- Gornja granica broja sinkroniziranih radova po racunu (RPC je dostupan i izravno kroz PostgREST).
+    if (select count(*) from public.katedra_manuscript_sync s where s.user_id = uid) >= 50 then
+      return jsonb_build_object('status', 'limit');
+    end if;
     insert into public.katedra_manuscript_sync(user_id, project_key, revision, manuscript,
       content_sha256, content_bytes, title, device_id, consent_version, consent_at)
     values (uid, p_project_key, 1, p_manuscript, p_content_sha256, bytes,
@@ -131,3 +136,215 @@ end $$;
 
 revoke all on function public.katedra_put_manuscript(text, bigint, jsonb, text, text, text, text, timestamptz) from public, anon;
 grant execute on function public.katedra_put_manuscript(text, bigint, jsonb, text, text, text, text, timestamptz) to authenticated;
+
+-- Brisanje racuna (0212): finalize brise eksplicitan popis tablica, a zatim provjerava da nijedna
+-- katedra_% tablica s user_id nije ostala. Bez ove dopune finalize bi pao (P0001) za svakog
+-- korisnika sa sinkroniziranim rukopisom. Tijelo je preuzeto iz 0212 uz jedan dodan naziv tablice.
+create or replace function public.academic_account_deletion_finalize(p_user_id uuid)
+returns jsonb
+language plpgsql
+security definer
+set search_path = ''
+as $$
+declare
+  v_ref text;
+  v_row public.academic_account_deletions%rowtype;
+  v_remaining bigint;
+  v_unreconciled bigint;
+  v_archived bigint := 0;
+  v_n bigint;
+  v_projects bigint;
+  v_residual text[];
+  v_review text[];
+  v_tbl text;
+  v_now timestamptz := now();
+begin
+  if p_user_id is null then
+    raise exception 'p_user_id je obavezan' using errcode = '22004';
+  end if;
+  v_ref := public.academic_account_subject_ref(p_user_id);
+  perform pg_advisory_xact_lock(hashtextextended('academic_account_deletion:' || v_ref, 0));
+
+  select * into v_row from public.academic_account_deletions d
+  where d.subject_ref = v_ref for update;
+  if not found then
+    raise exception 'Brisanje nije zapoceto (prvo academic_account_deletion_begin)' using errcode = 'P0002';
+  end if;
+  if v_row.status <> 'storage_pending' then
+    return jsonb_build_object('deletion_id', v_row.deletion_id, 'status', v_row.status, 'replayed', true);
+  end if;
+
+  -- DOKAZ STORAGEA: bez ovoga nema uspjeha (Katedra #24).
+  select count(*) into v_remaining from public.academic_account_storage_objects(p_user_id);
+  if v_remaining > 0 then
+    update public.academic_account_deletions d
+    set attempts = d.attempts + 1, updated_at = v_now
+    where d.deletion_id = v_row.deletion_id;
+    return jsonb_build_object(
+      'deletion_id', v_row.deletion_id, 'status', 'storage_pending',
+      'remaining_objects', v_remaining);
+  end if;
+
+  v_unreconciled := public.academic_account_unreconciled_billing(p_user_id);
+  if v_unreconciled > 0 then
+    return jsonb_build_object(
+      'deletion_id', v_row.deletion_id, 'status', 'blocked',
+      'reason', 'billing_unreconciled', 'unreconciled', v_unreconciled);
+  end if;
+
+  v_review := public.academic_account_manual_review(p_user_id);
+  if cardinality(v_review) > 0 then
+    return jsonb_build_object(
+      'deletion_id', v_row.deletion_id, 'status', 'blocked',
+      'reason', 'manual_review_required', 'tables', to_jsonb(v_review));
+  end if;
+
+  -- ARHIVA NAPLATE. to_jsonb(redak) i izricit popis kljuceva: stupac koji ne postoji daje NULL
+  -- (jsonb_strip_nulls ga mice), a osobni stupci (user_id, tema, naslov) nikad ne ulaze.
+  insert into public.billing_retention_archive (deletion_id, source_table, source_key, occurred_at, retain_until, payload)
+  select v_row.deletion_id, 'entitlements', s.j->>'id', (s.j->>'created_at')::timestamptz,
+         ((s.j->>'created_at')::timestamptz + interval '1 year')::date,
+         jsonb_strip_nulls(jsonb_build_object(
+           'provider', s.j->'provider', 'order_id', s.j->'order_id', 'product_id', s.j->'product_id',
+           'work_type', s.j->'work_type', 'status', s.j->'status',
+           'paid_amount_cents', s.j->'paid_amount_cents', 'refunded_cents', s.j->'refunded_cents',
+           'upgrade_order_id', s.j->'upgrade_order_id', 'upgrade_paid_cents', s.j->'upgrade_paid_cents',
+           'upgraded_at', s.j->'upgraded_at', 'offer_code', s.j->'offer_code',
+           'created_at', s.j->'created_at'))
+  from (select to_jsonb(e) as j from public.entitlements e where e.user_id = p_user_id) s
+  on conflict (source_table, source_key) do nothing;
+  get diagnostics v_n = row_count; v_archived := v_archived + v_n;
+
+  insert into public.billing_retention_archive (deletion_id, source_table, source_key, occurred_at, retain_until, payload)
+  select v_row.deletion_id, 'manual_orders', s.j->>'id', (s.j->>'created_at')::timestamptz,
+         ((s.j->>'created_at')::timestamptz + interval '1 year')::date,
+         jsonb_strip_nulls(jsonb_build_object(
+           'provider', s.j->'provider', 'order_id', s.j->'order_id', 'product_id', s.j->'product_id',
+           'status', s.j->'status', 'created_at', s.j->'created_at'))
+  from (select to_jsonb(o) as j from public.manual_orders o where o.user_id = p_user_id) s
+  on conflict (source_table, source_key) do nothing;
+  get diagnostics v_n = row_count; v_archived := v_archived + v_n;
+
+  insert into public.billing_retention_archive (deletion_id, source_table, source_key, occurred_at, retain_until, payload)
+  select v_row.deletion_id, 'checkout_consents', s.j->>'id', (s.j->>'created_at')::timestamptz,
+         ((s.j->>'created_at')::timestamptz + interval '1 year')::date,
+         jsonb_strip_nulls(jsonb_build_object(
+           'product_id', s.j->'product_id', 'immediate_delivery', s.j->'immediate_delivery',
+           'withdrawal_waived', s.j->'withdrawal_waived', 'consent_text', s.j->'consent_text',
+           'terms_version', s.j->'terms_version', 'consented_at', s.j->'consented_at',
+           'created_at', s.j->'created_at'))
+  from (select to_jsonb(c) as j from public.checkout_consents c where c.user_id = p_user_id) s
+  on conflict (source_table, source_key) do nothing;
+  get diagnostics v_n = row_count; v_archived := v_archived + v_n;
+
+  insert into public.billing_retention_archive (deletion_id, source_table, source_key, occurred_at, retain_until, payload)
+  select v_row.deletion_id, 'katedra_topups', s.j->>'id', (s.j->>'created_at')::timestamptz,
+         ((s.j->>'created_at')::timestamptz + interval '1 year')::date,
+         jsonb_strip_nulls(jsonb_build_object(
+           'stripe_session_id', s.j->'stripe_session_id', 'tokens', s.j->'tokens',
+           'amount_eur', s.j->'amount_eur', 'created_at', s.j->'created_at'))
+  from (select to_jsonb(t) as j from public.katedra_topups t where t.user_id = p_user_id) s
+  on conflict (source_table, source_key) do nothing;
+  get diagnostics v_n = row_count; v_archived := v_archived + v_n;
+
+  insert into public.billing_retention_archive (deletion_id, source_table, source_key, occurred_at, retain_until, payload)
+  select v_row.deletion_id, 'katedra_project_locks', s.j->>'lock_id', (s.j->>'locked_at')::timestamptz,
+         ((s.j->>'locked_at')::timestamptz + interval '1 year')::date,
+         jsonb_strip_nulls(jsonb_build_object(
+           'payment_id', s.j->'payment_id', 'product_key', s.j->'product_key',
+           'work_type', s.j->'work_type', 'status', s.j->'status', 'locked_at', s.j->'locked_at'))
+  from (select to_jsonb(l) as j from public.katedra_project_locks l where l.user_id = p_user_id) s
+  on conflict (source_table, source_key) do nothing;
+  get diagnostics v_n = row_count; v_archived := v_archived + v_n;
+
+  insert into public.billing_retention_archive (deletion_id, source_table, source_key, occurred_at, retain_until, payload)
+  select v_row.deletion_id, 'katedra_billing_attempts', s.j->>'request_id', (s.j->>'created_at')::timestamptz,
+         ((s.j->>'created_at')::timestamptz + interval '1 year')::date,
+         jsonb_strip_nulls(jsonb_build_object(
+           'model', s.j->'model', 'input_tokens', s.j->'input_tokens', 'output_tokens', s.j->'output_tokens',
+           'charged', s.j->'charged', 'status', s.j->'status', 'settled_at', s.j->'settled_at',
+           'created_at', s.j->'created_at'))
+  from (select to_jsonb(a) as j from public.katedra_billing_attempts a
+        where a.user_id = p_user_id and a.status = 'settled') s
+  on conflict (source_table, source_key) do nothing;
+  get diagnostics v_n = row_count; v_archived := v_archived + v_n;
+
+  insert into public.billing_retention_archive (deletion_id, source_table, source_key, occurred_at, retain_until, payload)
+  select v_row.deletion_id, 'katedra_usage', s.j->>'id', (s.j->>'created_at')::timestamptz,
+         ((s.j->>'created_at')::timestamptz + interval '1 year')::date,
+         jsonb_strip_nulls(jsonb_build_object(
+           'model', s.j->'model', 'input_tokens', s.j->'input_tokens', 'output_tokens', s.j->'output_tokens',
+           'charged', s.j->'charged', 'created_at', s.j->'created_at'))
+  from (select to_jsonb(u) as j from public.katedra_usage u where u.user_id = p_user_id) s
+  on conflict (source_table, source_key) do nothing;
+  get diagnostics v_n = row_count; v_archived := v_archived + v_n;
+
+  -- Garancijski zahtjevi s ishodom (povrat novca): bez evidence_path i slobodnog teksta.
+  insert into public.billing_retention_archive (deletion_id, source_table, source_key, occurred_at, retain_until, payload)
+  select v_row.deletion_id, 'guarantee_claims', s.j->>'id', (s.j->>'created_at')::timestamptz,
+         ((s.j->>'created_at')::timestamptz + interval '1 year')::date,
+         jsonb_strip_nulls(jsonb_build_object(
+           'slot_id', s.j->'slot_id', 'rule_key', s.j->'rule_key', 'status', s.j->'status',
+           'resolution', s.j->'resolution', 'created_at', s.j->'created_at', 'resolved_at', s.j->'resolved_at'))
+  from (select to_jsonb(g) as j from public.guarantee_claims g where g.user_id = p_user_id) s
+  on conflict (source_table, source_key) do nothing;
+  get diagnostics v_n = row_count; v_archived := v_archived + v_n;
+
+  -- Novcanik: kljuc je user_id, pa source_key ide po brisanju (nikad po korisniku).
+  insert into public.billing_retention_archive (deletion_id, source_table, source_key, occurred_at, retain_until, payload)
+  select v_row.deletion_id, 'katedra_wallets', v_row.deletion_id::text, v_now,
+         (v_now + interval '1 year')::date,
+         jsonb_build_object('balance_at_deletion', w.balance, 'updated_at', w.updated_at)
+  from public.katedra_wallets w where w.user_id = p_user_id
+  on conflict (source_table, source_key) do nothing;
+  get diagnostics v_n = row_count; v_archived := v_archived + v_n;
+
+  -- BRISANJE. Kaskada iz academic_projects nosi stanje, rukopis, izvore, revizije, predaje
+  -- (completion_lekta_handoff_tokens, lekta_checks), runove, manifeste, lockove i pokusaje
+  -- naplate; entitlements i document_slots dobivaju academic_project_id = null.
+  delete from public.katedra_projects k where k.user_id = p_user_id;
+  delete from public.academic_projects p where p.user_id = p_user_id;
+  get diagnostics v_projects = row_count;
+  -- Sigurnosna mreza: svaka Academic Suite tablica s user_id brise se i izravno (redak bez projekta
+  -- ili s projektom drugog vlasnika ne smije ostati). Roditelji prije djece; to_regclass preskace
+  -- tablicu koje u nekoj bazi nema. repair_inflight i repair_attempt_log NEMAJU FK na auth.users,
+  -- pa ih kaskada u koraku d) ne bi obrisala.
+  foreach v_tbl in array array[
+    'agent_payload_manifests', 'agent_runs', 'katedra_project_locks', 'katedra_billing_attempts',
+    'katedra_request_reservations', 'katedra_usage', 'katedra_topups', 'katedra_wallets',
+    'lekta_checks', 'completion_ai_usage', 'completion_lekta_handoff_tokens',
+    'academic_documents', 'academic_document_sections', 'academic_section_revisions',
+    'academic_sources', 'academic_source_chunks', 'academic_section_sources',
+    'academic_ruleset_snapshots', 'academic_generation_runs', 'academic_audit_findings',
+    'academic_audit_runs', 'academic_policy_attestations', 'academic_deletion_queue',
+    'academic_demo_usage', 'repair_inflight', 'repair_attempt_log', 'katedra_manuscript_sync'
+  ] loop
+    if to_regclass('public.' || v_tbl) is not null then
+      execute format('delete from public.%I where user_id = $1', v_tbl) using p_user_id;
+    end if;
+  end loop;
+
+  -- DOKAZ IZ KATALOGA: ostatak u bilo kojoj Academic Suite tablici rusi cijelu transakciju.
+  v_residual := public.academic_account_residual_tables(p_user_id, 'academic');
+  if cardinality(v_residual) > 0 then
+    raise exception 'Academic Suite podaci nisu u potpunosti obrisani'
+      using errcode = 'P0001', detail = array_to_string(v_residual, ', ');
+  end if;
+
+  update public.academic_account_deletions d
+  set status = 'ready_for_identity_deletion', data_deleted_at = v_now,
+      attempts = d.attempts + 1, updated_at = v_now,
+      evidence = d.evidence || jsonb_build_object('finalize', jsonb_build_object(
+        'deleted_projects', v_projects, 'archived_billing_records', v_archived,
+        'storage_objects_remaining', 0))
+  where d.deletion_id = v_row.deletion_id
+  returning * into v_row;
+
+  return jsonb_build_object(
+    'deletion_id', v_row.deletion_id, 'status', v_row.status,
+    'deleted_projects', v_projects, 'archived_billing_records', v_archived);
+end $$;
+
+revoke all on function public.academic_account_deletion_finalize(uuid) from public, anon, authenticated;
+alter function public.academic_account_deletion_finalize(uuid) owner to postgres;
+grant execute on function public.academic_account_deletion_finalize(uuid) to service_role;
