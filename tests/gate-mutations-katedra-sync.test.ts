@@ -33,6 +33,7 @@ const mutanti: Array<[string, string, string, string[]]> = [
   ['bez-brisanja-odjave', ", 'katedra_manuscript_sync_optout'\n", "\n", ['brisanje odjave']],
   ['bez-odjave', 'o.opted_out_at >= p_consent_at', 'false', ['odjava']],
   ['bez-granice', ">= 50 then", ">= 50000000 then", ['granica redaka']],
+  ['revizija-od-1', 'values (uid, p_project_key, (extract(epoch from clock_timestamp()) * 1000)::bigint,', 'values (uid, p_project_key, 1,', ['revizija pri ponovnom stvaranju']],
   ['bez-kaskade', 'references auth.users(id) on delete cascade', 'references auth.users(id)', ['kaskada brisanja']],
 ];
 

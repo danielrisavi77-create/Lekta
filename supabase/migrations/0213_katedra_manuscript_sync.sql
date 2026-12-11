@@ -143,7 +143,9 @@ begin
     end if;
     insert into public.katedra_manuscript_sync(user_id, project_key, revision, manuscript,
       content_sha256, content_bytes, title, device_id, consent_version, consent_at)
-    values (uid, p_project_key, 1, p_manuscript, p_content_sha256, bytes,
+    -- Ponovno stvorena kopija (nakon brisanja) ne krece od 1: revizija je vremenska oznaka u ms,
+    -- pa uredaj sa starom revizijom dobiva conflict umjesto da prepise novu kopiju.
+    values (uid, p_project_key, (extract(epoch from clock_timestamp()) * 1000)::bigint, p_manuscript, p_content_sha256, bytes,
       left(coalesce(p_title, ''), 300), p_device_id, p_consent_version, p_consent_at)
     returning * into current_row;
   end if;

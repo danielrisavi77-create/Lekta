@@ -33,5 +33,6 @@ export function manuscriptSyncProblems(source: string): string[] {
   if (!/foreach v_tbl in array array\[[^\]]*'katedra_manuscript_sync_optout'[^\]]*\] loop/.test(finalize)) problems.push('brisanje odjave')
   if (!/opted_out_at >= p_consent_at\) then\s+return jsonb_build_object\('status', 'opted_out'\)/.test(fn)) problems.push('odjava')
   if (!/>= 50 then\s+return jsonb_build_object\('status', 'limit'\)/.test(fn)) problems.push('granica redaka')
+  if (!/values \(uid, p_project_key, \(extract\(epoch from clock_timestamp\(\)\) \* 1000\)::bigint,/.test(fn)) problems.push('revizija pri ponovnom stvaranju')
   return problems;
 }
