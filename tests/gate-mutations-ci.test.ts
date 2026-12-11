@@ -243,6 +243,11 @@ describe('brzi PR gate: ciste osnovice i mutacije', () => {
     expect(findGateSplitProblems(pkg.scripts, m)).toContain('check ne ovisi o changes');
   });
 
+  it('mutacija: bez sigurnog popisa (datoteka izvan njega, npr. rad/index.html) ne bi pokrenula UX', () => {
+    const m = mut(" \\\n            || printf '%s\\n' \"$files\" | grep -Evq '^(docs/|supabase/|\\.claude/|tests/|[^/]*\\.md$)'", '');
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['changes: datoteka izvan sigurnog popisa ne daje app=true']);
+  });
+
   it('mutacija: popis aplikacijskih putanja izgubio tests/ux/', () => {
     const m = mut('|tests/ux/', '|');
     expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['changes: putanja tests/ux/ nije medju aplikacijskima']);

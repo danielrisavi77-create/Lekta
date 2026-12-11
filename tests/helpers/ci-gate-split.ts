@@ -177,6 +177,9 @@ export function findGateSplitProblems(pkgScripts: Record<string, string>, checkY
       problems.push('changes: izvan pull_requesta ne daje app=true');
     }
     if (!/\[ -z "\$files" \]; then\s+echo "app=true"/.test(run)) problems.push('changes: greska ili prazan popis ne daje app=true (fail safe)');
+    if (!run.includes("grep -Evq '^(docs/|supabase/|\\.claude/|tests/|[^/]*\\.md$)'")) {
+      problems.push('changes: datoteka izvan sigurnog popisa ne daje app=true');
+    }
     for (const putanja of ['src/', 'data/', 'public/', 'tests/ux/', 'tests/repair', 'tests/fixtures/', 'scripts/', '\\.github/', 'package-lock\\.json', 'index\\.html', 'vite', 'vitest', 'playwright']) {
       if (!run.includes(putanja)) problems.push(`changes: putanja ${putanja} nije medju aplikacijskima`);
     }

@@ -61,7 +61,10 @@ jobs:
             echo "popis datoteka nedostupan ili prazan: app=true (fail safe)"
             exit 0
           fi
-          if printf '%s\n' "$files" | grep -Eq '^(src/|data/|public/|index\.html$|vite|vitest|playwright|tsconfig|package\.json$|package-lock\.json$|\.npmrc$|\.nvmrc$|tests/ux/|tests/repair|tests/fixtures/|tests/helpers/|tests/setup/|scripts/|\.github/)'; then
+          # Dvije razine: poznate aplikacijske putanje, i svaka datoteka IZVAN sigurnog popisa (docs, supabase,
+          # .claude, tests, markdown u korijenu), npr. rad/index.html ili nova mapa, takodjer je app=true.
+          if printf '%s\n' "$files" | grep -Eq '^(src/|data/|public/|index\.html$|vite|vitest|playwright|tsconfig|package\.json$|package-lock\.json$|\.npmrc$|\.nvmrc$|tests/ux/|tests/repair|tests/fixtures/|tests/helpers/|tests/setup/|scripts/|\.github/)' \
+            || printf '%s\n' "$files" | grep -Evq '^(docs/|supabase/|\.claude/|tests/|[^/]*\.md$)'; then
             echo "app=true" >> "$GITHUB_OUTPUT"
             echo "app=true"
           else
