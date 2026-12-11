@@ -25,13 +25,16 @@ describe('UX shard + agregat: mutacije obaraju gard', () => {
   };
 
   it('ux-gate bez always() prolazi preskocen', () => {
-    const m = mutateLast('    if: always()\n    needs: ux-shard', '    needs: ux-shard');
+    const m = mutateLast('    if: always()\n    needs: [ux-shard, changes]', '    needs: [ux-shard, changes]');
     expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['ux-gate nema if: always() (preskocen shard bi prosao)']);
   });
 
   it('ux-gate ne trazi success', () => {
     const m = mutateLast('test "$SHARD_RESULT" = "success"', 'true');
-    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['ux-gate ne trazi rezultat success']);
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual([
+      'ux-gate ne trazi rezultat success',
+      "ux-gate: preskok nije ogranicen na pull_request + app == 'false'",
+    ]);
   });
 
   it('ux shard izbacen iz matrice (nazivnik vise ne odgovara)', () => {
@@ -40,7 +43,7 @@ describe('UX shard + agregat: mutacije obaraju gard', () => {
   });
 
   it('ux-gate ne ovisi o shardovima', () => {
-    const m = mutateLast('    needs: ux-shard', '    needs: build-gate');
+    const m = mutateLast('    needs: [ux-shard, changes]', '    needs: [build-gate, changes]');
     expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['ux-gate ne ovisi o ux-shard']);
   });
 });
@@ -57,7 +60,7 @@ describe('check agregat i closed-loop: mutacije obaraju gard', () => {
   };
 
   it('check bez always() prolazi preskocen', () => {
-    const m = mutateAgg('    if: always()\n    needs: [build-gate', '    needs: [build-gate');
+    const m = mutateAgg('    if: always()\n    needs: [changes, build-gate', '    needs: [changes, build-gate');
     expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['check nema if: always() (preskocen posao bi prosao)']);
   });
 
@@ -94,8 +97,8 @@ describe('check agregat i closed-loop: mutacije obaraju gard', () => {
   });
 
   it('zakomentiran test retka ne vrijedi kao provjera', () => {
-    const m = mutateAgg('test "$CLOSED_LOOP" = "success"', '# test "$CLOSED_LOOP" = "success"');
-    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['check ne trazi success za closed-loop']);
+    const m = mutateAgg('test "$REGEN_CHECK" = "success"', '# test "$REGEN_CHECK" = "success"');
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['check ne trazi success za regen-check']);
   });
 
   it('dist-gate dobio if uvjet (preskocen bi srusio check na pushu)', () => {
@@ -138,8 +141,8 @@ describe('podjela gatea: mutacije obaraju gard', () => {
   });
 
   it('Node 20 izbačen iz shardova', () => {
-    const m = mutateYml('        node: [20, 24]\n        shard:', '        node: [24]\n        shard:');
-    expect(findGateSplitProblems(pkg.scripts, m)).toContain('vitest-shard ne pokriva Node 20 i 24');
+    const m = mutateYml("'[24]' || '[20, 24]'", "'[24]' || '[24]'");
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['vitest-shard ne pokriva Node 20 i 24']);
   });
 
   it('check:static:inner razišao od check:inner', () => {
@@ -150,5 +153,98 @@ describe('podjela gatea: mutacije obaraju gard', () => {
   it('check:static:inner dobio vitest natrag', () => {
     const scripts = { ...pkg.scripts, 'check:static:inner': pkg.scripts['check:inner'] };
     expect(findGateSplitProblems(scripts, checkYml).length).toBeGreaterThan(0);
+  });
+});
+
+// Brzi PR gate (2026-12-11): PR vrti samo Node 24 u vitest shardovima i preskace UX te closed-loop kad
+// `changes` javi app=false. Preskok smije proci kroz agregate ISKLJUCIVO uz pull_request + app == 'false'.
+describe('brzi PR gate: ciste osnovice i mutacije', () => {
+  const mut = (from: string, to: string, i = checkYml.lastIndexOf(from)) => {
+    expect(i).toBeGreaterThan(-1);
+    return checkYml.slice(0, i) + to + checkYml.slice(i + from.length);
+  };
+
+  it('vitest matrica: PR dobiva [24], push/merge_group/dispatch [20, 24]', () => {
+    expect(checkYml).toContain("fromJSON(github.event_name == 'pull_request' && '[24]' || '[20, 24]')");
+    expect(findGateSplitProblems(pkg.scripts, checkYml)).toEqual([]);
+  });
+
+  it('negativna kontrola: PR bez Node 24 pada', () => {
+    const m = mut("'[24]' || '[20, 24]'", "'[20]' || '[20, 24]'");
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['vitest-shard na PR-u ne pokriva Node 24']);
+  });
+
+  it('mutacija: matrica koja na pushu ispusti Node 20 pada', () => {
+    const m = mut("'[24]' || '[20, 24]'", "'[24]' || '[24]'");
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['vitest-shard ne pokriva Node 20 i 24']);
+  });
+
+  it('mutacija: matrica vezana uz krivi dogadjaj pada', () => {
+    const m = mut("github.event_name == 'pull_request' && '[24]'", "github.event_name == 'push' && '[24]'");
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['vitest-shard: matrica node nije u dopustenom obliku (PR [24], ostalo [20, 24])']);
+  });
+
+  it('mutacija: check prihvaca skipped bez uvjeta app == false', () => {
+    const m = mut(
+      'if [ "$EVENT" = "pull_request" ] && [ "$APP" = "false" ]; then',
+      'if [ "$EVENT" = "pull_request" ]; then',
+    );
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(["check (closed-loop): preskok nije ogranicen na pull_request + app == 'false'"]);
+  });
+
+  it('mutacija: check prihvaca skipped i izvan pull_requesta', () => {
+    const m = mut('if [ "$EVENT" = "pull_request" ] && [ "$APP" = "false" ]; then', 'if [ "$APP" = "false" ]; then');
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(["check (closed-loop): preskok nije ogranicen na pull_request + app == 'false'"]);
+  });
+
+  it('mutacija: check prihvaca skipped uz dodatnu ILI granu', () => {
+    const m = mut('test "$CLOSED_LOOP" = "success"', 'test "$CLOSED_LOOP" = "success" || test "$CLOSED_LOOP" = "skipped"');
+    const p = findGateSplitProblems(pkg.scripts, m);
+    expect(p).toContain('check (closed-loop): skipped se prihvaca izvan ogradjenog bloka');
+  });
+
+  it('mutacija: ux-gate prihvaca skipped bez provjere uspjeha `changes`', () => {
+    const m = mut(' && [ "$CHANGES_RESULT" = "success" ]', '');
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(["ux-gate: preskok nije ogranicen na pull_request + app == 'false'"]);
+  });
+
+  it('mutacija: ux-gate prihvaca skipped bez uvjeta app == false', () => {
+    const m = mut(' && [ "$APP" = "false" ]; then\n            test "$SHARD_RESULT"', '; then\n            test "$SHARD_RESULT"');
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(["ux-gate: preskok nije ogranicen na pull_request + app == 'false'"]);
+  });
+
+  it('mutacija: ux-shard preskocen bez izricitog app == false (npr. uvjet == true)', () => {
+    const m = mut("    if: needs.changes.outputs.app != 'false'\n    runs-on: ubuntu-latest\n    timeout-minutes: 30\n    strategy:\n      fail-fast: false\n      matrix:\n        shard", "    if: needs.changes.outputs.app == 'true'\n    runs-on: ubuntu-latest\n    timeout-minutes: 30\n    strategy:\n      fail-fast: false\n      matrix:\n        shard");
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual([`ux-shard: if mora biti tocno "needs.changes.outputs.app != 'false'" (preskok samo na app == 'false')`]);
+  });
+
+  it('mutacija: closed-loop dobio drugi uvjet preskoka', () => {
+    const m = mut("  closed-loop:\n    needs: changes\n    if: needs.changes.outputs.app != 'false'", "  closed-loop:\n    needs: changes\n    if: github.event_name != 'push'");
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual([`closed-loop: if mora biti tocno "needs.changes.outputs.app != 'false'" (preskok samo na app == 'false')`]);
+  });
+
+  it('mutacija: changes na gresci ne daje app=true (fail safe)', () => {
+    const m = mut('|| [ -z "$files" ]; then', '|| [ -z "$files" ] && false; then');
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['changes: greska ili prazan popis ne daje app=true (fail safe)']);
+  });
+
+  it('mutacija: changes izvan PR-a ne daje app=true', () => {
+    const m = mut('if [ "$EVENT" != "pull_request" ]; then\n            echo "app=true"', 'if [ "$EVENT" != "pull_request" ]; then\n            echo "app=false"');
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['changes: izvan pull_requesta ne daje app=true']);
+  });
+
+  it('mutacija: pull-requests read procurio na razinu workflowa/drugih poslova', () => {
+    const m = mut('  dist-gate:\n    runs-on: ubuntu-latest', '  dist-gate:\n    permissions:\n      pull-requests: read\n    runs-on: ubuntu-latest');
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['dist-gate ima vlastite dozvole (samo changes smije imati pull-requests read)']);
+  });
+
+  it('mutacija: changes izbacen iz needs agregata check', () => {
+    const m = mut('needs: [changes, build-gate', 'needs: [build-gate');
+    expect(findGateSplitProblems(pkg.scripts, m)).toContain('check ne ovisi o changes');
+  });
+
+  it('mutacija: popis aplikacijskih putanja izgubio tests/ux/', () => {
+    const m = mut('|tests/ux/', '|');
+    expect(findGateSplitProblems(pkg.scripts, m)).toEqual(['changes: putanja tests/ux/ nije medju aplikacijskima']);
   });
 });
