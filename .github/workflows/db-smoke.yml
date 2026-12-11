@@ -100,3 +100,9 @@ jobs:
 
       - name: Brisanje Academic Suite racuna s dokazom (Katedra #24)
         run: psql -v ON_ERROR_STOP=1 -f scripts/academic-account-deletion-smoke.sql
+
+      - name: Mutacije 0214 moraju srusiti smoke (zapis potvrde mentorova dopustenja)
+        run: bash scripts/katedra-ai-ack-mutation-check.sh
+
+      - name: Potvrda mentorova dopustenja samo kroz RPC (0214)
+        run: psql -v ON_ERROR_STOP=1 -f scripts/katedra-ai-ack-smoke.sql
