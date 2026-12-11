@@ -27,6 +27,51 @@ concurrency:
   cancel-in-progress: ${{ github.ref != 'refs/heads/master' }}
 
 jobs:
+  # 2026-12-11 (brzi PR gate): rani posao koji na PR-u odlucuje dira li promjena put koji moze utjecati na
+  # UX ili zatvoreni krug popravka. `app=false` (samo docs, ostale datoteke) preskace `ux-shard` i
+  # `closed-loop`; agregati `ux-gate` i `check` preskok prihvacaju ISKLJUCIVO uz `app == 'false'` na
+  # pull_requestu (tests/helpers/ci-gate-split.ts). Na push, merge_group i workflow_dispatch je uvijek
+  # `app=true`. Svaka greska (API, prazan popis) znaci `app=true`: nepoznato nije preskoceno.
+  # `pull-requests: read` samo na ovom poslu; ostali poslovi ostaju na `contents: read`.
+  changes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      app: ${{ steps.klasifikacija.outputs.app }}
+    steps:
+      - name: Dira li promjena UX ili zatvoreni krug
+        id: klasifikacija
+        env:
+          EVENT: ${{ github.event_name }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          set -u
+          if [ "$EVENT" != "pull_request" ]; then
+            echo "app=true" >> "$GITHUB_OUTPUT"
+            echo "dogadaj $EVENT: app=true"
+            exit 0
+          fi
+          if ! files=$(gh api "repos/$REPO/pulls/$PR/files" --paginate --jq '.[] | .filename, (.previous_filename // empty)') || [ -z "$files" ]; then
+            echo "app=true" >> "$GITHUB_OUTPUT"
+            echo "popis datoteka nedostupan ili prazan: app=true (fail safe)"
+            exit 0
+          fi
+          # Dvije razine: poznate aplikacijske putanje, i svaka datoteka IZVAN sigurnog popisa (docs, supabase,
+          # .claude, tests, markdown u korijenu), npr. rad/index.html ili nova mapa, takodjer je app=true.
+          if printf '%s\n' "$files" | grep -Eq '^(src/|data/|public/|index\.html$|vite|vitest|playwright|tsconfig|package\.json$|package-lock\.json$|\.npmrc$|\.nvmrc$|tests/ux/|tests/repair|tests/fixtures/|tests/helpers/|tests/setup/|scripts/|\.github/)' \
+            || printf '%s\n' "$files" | grep -Evq '^(docs/|supabase/|\.claude/|tests/|[^/]*\.md$)'; then
+            echo "app=true" >> "$GITHUB_OUTPUT"
+            echo "app=true"
+          else
+            echo "app=false" >> "$GITHUB_OUTPUT"
+            echo "app=false (ni jedna datoteka ne dira UX ni zatvoreni krug)"
+          fi
+
   build-gate:
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -172,7 +217,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        node: [20, 24]
+        # Na PR-u samo Node 24 (6 poslova); push na master, merge_group i workflow_dispatch drze Node 20 i 24
+        # (build-gate (20) ostaje na svakom PR-u). Gard: tests/helpers/ci-gate-split.ts.
+        node: ${{ fromJSON(github.event_name == 'pull_request' && '[24]' || '[20, 24]') }}
         shard: [1, 2, 3, 4, 5, 6]
     steps:
       - name: Checkout
@@ -226,6 +273,9 @@ jobs:
   # UX Playwright podijeljen na shardove (2026-11-29: 4, 2026-12-09: 6): jedan job je trajao ~14 min, a 4 sharda su
   # bila najsporiji obvezni put (~4,5 min po shardu). Obvezna provjera ostaje `ux-gate` (agregat ispod), ne pojedini shard.
   ux-shard:
+    needs: changes
+    # `!= 'false'`: ako `changes` padne (prazan izlaz), shardovi se vrte. Preskace se samo na izricit app=false.
+    if: needs.changes.outputs.app != 'false'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     strategy:
@@ -258,6 +308,8 @@ jobs:
   # vrtjela se jos jednom u vitest shardu 1 na obje Node verzije, jer je vitest.config.ts nije
   # iskljucivao. Sada se vrti TOCNO jednom i obvezna je kroz agregat `check` ispod.
   closed-loop:
+    needs: changes
+    if: needs.changes.outputs.app != 'false'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -295,16 +347,25 @@ jobs:
   # Jedina obvezna UX provjera; isti obrazac kao vitest-gate: preskocen, otkazan ili pao shard ne prolazi.
   ux-gate:
     if: always()
-    needs: ux-shard
+    needs: [ux-shard, changes]
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      # Preskok je valjan SAMO na pull_requestu kad je `changes` uspio s app=false; svugdje drugdje
+      # (push, merge_group, app=true, pao `changes`) shard mora biti `success`.
       - name: Svi UX shardovi uspjesni
         env:
           SHARD_RESULT: ${{ needs.ux-shard.result }}
+          CHANGES_RESULT: ${{ needs.changes.result }}
+          APP: ${{ needs.changes.outputs.app }}
+          EVENT: ${{ github.event_name }}
         run: |
-          echo "ux-shard: $SHARD_RESULT"
-          test "$SHARD_RESULT" = "success"
+          echo "ux-shard: $SHARD_RESULT, changes: $CHANGES_RESULT, app: $APP, dogadaj: $EVENT"
+          if [ "$EVENT" = "pull_request" ] && [ "$CHANGES_RESULT" = "success" ] && [ "$APP" = "false" ]; then
+            test "$SHARD_RESULT" = "skipped"
+          else
+            test "$SHARD_RESULT" = "success"
+          fi
 
   # Obvezni kontekst `check` (2026-11-29). Do sada ga je davao foundation-check.yml, koji je na
   # svakom PR-u vrtio PUNI `npm run check` na Node 22 (~9,5 min, najdulji obvezni put), iako isti
@@ -314,12 +375,15 @@ jobs:
   # postavke repozitorija.
   check:
     if: always()
-    needs: [build-gate, dist-gate, vitest-gate, ux-gate, closed-loop, regen-check]
+    needs: [changes, build-gate, dist-gate, vitest-gate, ux-gate, closed-loop, regen-check]
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - name: Svi poslovi gatea uspjesni
         env:
+          CHANGES: ${{ needs.changes.result }}
+          APP: ${{ needs.changes.outputs.app }}
+          EVENT: ${{ github.event_name }}
           BUILD_GATE: ${{ needs.build-gate.result }}
           DIST_GATE: ${{ needs.dist-gate.result }}
           VITEST_GATE: ${{ needs.vitest-gate.result }}
@@ -327,10 +391,16 @@ jobs:
           CLOSED_LOOP: ${{ needs.closed-loop.result }}
           REGEN_CHECK: ${{ needs.regen-check.result }}
         run: |
-          echo "build-gate: $BUILD_GATE, dist-gate: $DIST_GATE, vitest-gate: $VITEST_GATE, ux-gate: $UX_GATE, closed-loop: $CLOSED_LOOP, regen-check: $REGEN_CHECK"
+          echo "changes: $CHANGES, app: $APP, dogadaj: $EVENT, build-gate: $BUILD_GATE, dist-gate: $DIST_GATE, vitest-gate: $VITEST_GATE, ux-gate: $UX_GATE, closed-loop: $CLOSED_LOOP, regen-check: $REGEN_CHECK"
+          test "$CHANGES" = "success"
           test "$BUILD_GATE" = "success"
           test "$DIST_GATE" = "success"
           test "$VITEST_GATE" = "success"
           test "$UX_GATE" = "success"
-          test "$CLOSED_LOOP" = "success"
+          # closed-loop smije biti preskocen SAMO na pull_requestu s app=false; inace mora biti success.
+          if [ "$EVENT" = "pull_request" ] && [ "$APP" = "false" ]; then
+            test "$CLOSED_LOOP" = "skipped"
+          else
+            test "$CLOSED_LOOP" = "success"
+          fi
           test "$REGEN_CHECK" = "success"

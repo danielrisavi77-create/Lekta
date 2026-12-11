@@ -10,7 +10,7 @@ const root = process.cwd();
 const checkYml = readFileSync(resolve(root, '.github/workflows/check.yml'), 'utf8');
 
 type Step = { uses?: string; run?: string; with?: Record<string, unknown> };
-type Workflow = { on?: Record<string, unknown>; permissions?: Record<string, string>; jobs?: Record<string, { steps?: Step[] }> };
+type Workflow = { on?: Record<string, unknown>; permissions?: Record<string, string>; jobs?: Record<string, { steps?: Step[]; if?: string; needs?: string }> };
 
 describe('closed-loop posao u check.yml', () => {
   const doc = parse(checkYml) as Workflow;
@@ -27,6 +27,14 @@ describe('closed-loop posao u check.yml', () => {
     const deps = steps.find((s) => s.uses === './.github/actions/setup-deps');
     expect(deps?.with?.['node-version']).toBe(24);
     expect(steps.map((s) => s.run).filter(Boolean)).toEqual(['npm run test:slow']);
+  });
+
+  it('na PR-u se preskace samo uz izricit app == false iz posla changes', () => {
+    // Brzi PR gate (2026-12-11): preskok je dopusten samo kad `changes` izricito javi app=false;
+    // agregat `check` ga prihvaca samo uz isti uvjet (tests/helpers/ci-gate-split.ts, mutacije u
+    // tests/gate-mutations-ci.test.ts). Na push i merge_group `changes` uvijek daje app=true.
+    expect(doc.jobs?.['closed-loop']?.needs).toBe('changes');
+    expect(doc.jobs?.['closed-loop']?.if).toBe("needs.changes.outputs.app != 'false'");
   });
 
   it('repair-slow.yml vise ne postoji (zatvoreni krug se ne vrti dvaput)', () => {
