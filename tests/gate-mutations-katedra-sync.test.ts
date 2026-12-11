@@ -29,7 +29,9 @@ const mutanti: Array<[string, string, string, string[]]> = [
   ['bez-definera', 'security definer\nset search_path = public, pg_temp', 'security invoker', ['definer']],
   ['bez-trajnog', 'if uid is null or not public.academic_suite_is_permanent_user() then', 'if uid is null then', ['trajni racun']],
   ['bez-konflikta', 'if current_row.revision <> p_base_revision then', 'if false then', ['konflikt']],
-  ['bez-brisanja-racuna', "'repair_attempt_log', 'katedra_manuscript_sync'", "'repair_attempt_log'", ['brisanje racuna']],
+  ['bez-brisanja-racuna', "'repair_attempt_log', 'katedra_manuscript_sync', 'katedra_manuscript_sync_optout'", "'repair_attempt_log', 'katedra_manuscript_sync_optout'", ['brisanje racuna']],
+  ['bez-brisanja-odjave', ", 'katedra_manuscript_sync_optout'\n", "\n", ['brisanje odjave']],
+  ['bez-odjave', 'o.opted_out_at >= p_consent_at', 'false', ['odjava']],
   ['bez-granice', ">= 50 then", ">= 50000000 then", ['granica redaka']],
   ['bez-kaskade', 'references auth.users(id) on delete cascade', 'references auth.users(id)', ['kaskada brisanja']],
 ];

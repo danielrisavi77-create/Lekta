@@ -30,6 +30,8 @@ export function manuscriptSyncProblems(source: string): string[] {
   const finalizeStart = text.indexOf('create or replace function public.academic_account_deletion_finalize')
   const finalize = finalizeStart >= 0 ? text.slice(finalizeStart, text.indexOf('end $$;', finalizeStart)) : ''
   if (!/foreach v_tbl in array array\[[^\]]*'katedra_manuscript_sync'[^\]]*\] loop/.test(finalize)) problems.push('brisanje racuna')
+  if (!/foreach v_tbl in array array\[[^\]]*'katedra_manuscript_sync_optout'[^\]]*\] loop/.test(finalize)) problems.push('brisanje odjave')
+  if (!/opted_out_at >= p_consent_at\) then\s+return jsonb_build_object\('status', 'opted_out'\)/.test(fn)) problems.push('odjava')
   if (!/>= 50 then\s+return jsonb_build_object\('status', 'limit'\)/.test(fn)) problems.push('granica redaka')
   return problems;
 }

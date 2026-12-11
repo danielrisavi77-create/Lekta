@@ -46,6 +46,16 @@ create policy katedra_manuscript_sync_owner_delete on public.katedra_manuscript_
   for delete to authenticated
   using (user_id = (select auth.uid()) and public.academic_suite_is_permanent_user());
 
+-- Odjava sa sinkronizacije na razini racuna ("iskljuci i obrisi s racuna"). Uredaj koji je dao
+-- pristanak prije tog trenutka vise ne smije vratiti kopije; novi pristanak (kasniji consent_at) smije.
+create table if not exists public.katedra_manuscript_sync_optout (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  opted_out_at timestamptz not null default now()
+);
+alter table public.katedra_manuscript_sync_optout enable row level security;
+revoke all on table public.katedra_manuscript_sync_optout from public, anon, authenticated;
+grant select on table public.katedra_manuscript_sync_optout to service_role;
+
 comment on table public.katedra_manuscript_sync is
   'Katedra: zadnja sinkronizirana kopija rukopisa po (korisnik, projekt). Samo opt-in, samo trajni racun. Upis iskljucivo kroz katedra_put_manuscript.';
 
@@ -76,6 +86,9 @@ begin
   if p_consent_version is distinct from 'manuscript-sync-v1' or p_consent_at is null
      or p_consent_at > now() + interval '5 minutes' then
     raise exception 'Privola za sinkronizaciju nije valjana' using errcode = '22023';
+  end if;
+  if exists (select 1 from public.katedra_manuscript_sync_optout o where o.user_id = uid and o.opted_out_at >= p_consent_at) then
+    return jsonb_build_object('status', 'opted_out');
   end if;
   if p_project_key is null or p_project_key !~ '^[A-Za-z0-9_-]{1,100}$'
      or p_base_revision is null or p_base_revision < 0
@@ -120,6 +133,8 @@ begin
       return jsonb_build_object('status', 'missing');
     end if;
     -- Gornja granica broja sinkroniziranih radova po racunu (RPC je dostupan i izravno kroz PostgREST).
+    -- Zakljucavanje po korisniku: dva istodobna upisa razlicitih projekata ne mogu oba proci brojanje.
+    perform pg_advisory_xact_lock(hashtextextended('katedra-manuscript-user:' || uid::text, 0));
     if (select count(*) from public.katedra_manuscript_sync s where s.user_id = uid) >= 50 then
       return jsonb_build_object('status', 'limit');
     end if;
@@ -136,6 +151,31 @@ end $$;
 
 revoke all on function public.katedra_put_manuscript(text, bigint, jsonb, text, text, text, text, timestamptz) from public, anon;
 grant execute on function public.katedra_put_manuscript(text, bigint, jsonb, text, text, text, text, timestamptz) to authenticated;
+
+-- "Iskljuci i obrisi s racuna": brise sve kopije korisnika i biljezi odjavu, atomski.
+create or replace function public.katedra_delete_all_manuscripts()
+returns jsonb
+language plpgsql
+security definer
+set search_path = public, pg_temp
+as $$
+declare
+  uid uuid := (select auth.uid());
+  removed integer;
+begin
+  if uid is null or not public.academic_suite_is_permanent_user() then
+    raise exception 'Brisanje kopija dostupno je samo prijavljenom trajnom racunu' using errcode = '42501';
+  end if;
+  perform pg_advisory_xact_lock(hashtextextended('katedra-manuscript-user:' || uid::text, 0));
+  delete from public.katedra_manuscript_sync where user_id = uid;
+  get diagnostics removed = row_count;
+  insert into public.katedra_manuscript_sync_optout(user_id, opted_out_at) values (uid, now())
+  on conflict (user_id) do update set opted_out_at = excluded.opted_out_at;
+  return jsonb_build_object('status', 'deleted', 'removed', removed);
+end $$;
+
+revoke all on function public.katedra_delete_all_manuscripts() from public, anon;
+grant execute on function public.katedra_delete_all_manuscripts() to authenticated;
 
 -- Brisanje racuna (0212): finalize brise eksplicitan popis tablica, a zatim provjerava da nijedna
 -- katedra_% tablica s user_id nije ostala. Bez ove dopune finalize bi pao (P0001) za svakog
@@ -317,7 +357,7 @@ begin
     'academic_sources', 'academic_source_chunks', 'academic_section_sources',
     'academic_ruleset_snapshots', 'academic_generation_runs', 'academic_audit_findings',
     'academic_audit_runs', 'academic_policy_attestations', 'academic_deletion_queue',
-    'academic_demo_usage', 'repair_inflight', 'repair_attempt_log', 'katedra_manuscript_sync'
+    'academic_demo_usage', 'repair_inflight', 'repair_attempt_log', 'katedra_manuscript_sync', 'katedra_manuscript_sync_optout'
   ] loop
     if to_regclass('public.' || v_tbl) is not null then
       execute format('delete from public.%I where user_id = $1', v_tbl) using p_user_id;
