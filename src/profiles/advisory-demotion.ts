@@ -8,13 +8,15 @@
  * golden-zasticeno. Cista je (nema DOM-a): mutira predani `base` objekt (spljosteni rules koji
  * analyzeDocx cita) i vraca listu demotiranih checkId-jeva.
  */
-import type { RuleEntry, SourceEntry } from './profile-schema';
+import type { RuleEntry, SourceEntry, ThesisProfile } from './profile-schema';
 import { computePublishedRules } from '../verification/published-rules';
 import { DEMOTABLE_CHECK_IDS, applyDemotion, type ScoreBase } from './advisory-levers';
 import driftArtifact from '../../data/verification/scored-value-drift.json';
 
 /** checkId-jevi koje engine tvrdo boduje, a demotion moze prebaciti u informativne. */
 export { DEMOTABLE_CHECK_IDS } from './advisory-levers';
+
+type Definition = Pick<ThesisProfile, 'id' | 'rules'>;
 
 /**
  * DRUGI razlog demotije: os na kojoj se verificirana tvrdnja i vrijednost koju motor boduje NE
@@ -57,20 +59,20 @@ export function driftDemotedFor(profileId: string): readonly string[] {
  * pa kruga nema, ali granica je ovdje izrecena umjesto da se na nju oslanjamo.
  */
 export function computeBaseDemotedAdvisory(
-  definition: { id: string } | null | undefined,
+  definition: Definition | null | undefined,
   ruleEntries: RuleEntry[] | undefined,
   sources: SourceEntry[],
 ): string[] {
   if (!definition || !ruleEntries || ruleEntries.length === 0) return [];
-  const { scored } = computePublishedRules(
-    { ...(definition as Record<string, unknown>), ruleEntries } as any,
-    sources,
-  );
+  const { scored } = computePublishedRules({ ...definition, ruleEntries }, sources);
   const scoredIds = new Set(scored.map((e) => e.checkId));
-  // Stariji profili ponekad imaju zaseban urednički popis dijelova bez strojne
-  // tvrdnje. Opis za ručnu provjeru nije zamjena za taj popis. Kad postoji
-  // strojna tvrdnja, nacrt ili preporuka ne smije završiti u ocjeni.
-  const hasSectionRule = ruleEntries.some((e) => e.checkId === 'required-sections' && e.machineCheckable === true);
+  // Stariji profili mogu imati samostalan popis propisanih dijelova. Kad je
+  // status izričito savjetodavan, taj popis nije dokaz za bodovanje, čak i
+  // kad se tvrdnja provjerava ručno. Potvrđena pravila imaju prednost.
+  const sections = definition.rules?.advisorySections ?? definition.rules?.requiredSections;
+  const hasSectionRule = ruleEntries.some(e => e.checkId === 'required-sections' && (
+    e.machineCheckable === true || (e.status === 'advisory' && Array.isArray(sections) && sections.length > 0)
+  ));
   return DEMOTABLE_CHECK_IDS.filter((checkId) =>
     !scoredIds.has(checkId) && (checkId !== 'required-sections' || hasSectionRule),
   );
@@ -83,7 +85,7 @@ export function computeBaseDemotedAdvisory(
  * Prazno ako profil nema ruleEntries (neverificiran) ili nema definicije.
  */
 export function computeDemotedAdvisory(
-  definition: { id: string } | null | undefined,
+  definition: Definition | null | undefined,
   ruleEntries: RuleEntry[] | undefined,
   sources: SourceEntry[],
   /**
@@ -114,11 +116,11 @@ export function computeDemotedAdvisory(
  */
 export function applyScoredAdvisory(
   base: ScoreBase,
-  definition: { id: string } | null | undefined,
+  definition: Definition | null | undefined,
   ruleEntries: RuleEntry[] | undefined,
   sources: SourceEntry[],
 ): string[] {
-  const demoted = computeDemotedAdvisory(definition, ruleEntries, sources);
+  const demoted = computeDemotedAdvisory(definition && { id: definition.id, rules: definition.rules ?? base }, ruleEntries, sources);
   if (demoted.length === 0 && (!definition || !ruleEntries || ruleEntries.length === 0)) return [];
   return applyDemotion(base, demoted);
 }

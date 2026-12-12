@@ -670,7 +670,8 @@
   "ffzg-arheologija-graduate": [
     "justify",
     "paper-size",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "ffzg-arheologija-seminarski": [
     "justify",
@@ -704,17 +705,20 @@
     "paper-size"
   ],
   "ffzg-kroatistika-graduate": [
-    "paper-size"
+    "paper-size",
+    "required-sections"
   ],
   "ffzg-lingvistika-diplomski": [
     "paper-size",
     "toc"
   ],
   "ffzg-pedagogija-graduate": [
-    "paper-size"
+    "paper-size",
+    "required-sections"
   ],
   "ffzg-povijest-umjetnosti-diplomski": [
-    "toc"
+    "toc",
+    "required-sections"
   ],
   "ffzg-psihologija-diplomski": [
     "justify",
@@ -729,7 +733,8 @@
   ],
   "ffzg-sociologija-diplomski": [
     "paper-size",
-    "toc"
+    "toc",
+    "required-sections"
   ],
   "ffzg-svedski-zavrsni": [
     "justify",

@@ -34,8 +34,11 @@ export const DEMOTION: Array<[string, (b: ScoreBase) => void]> = [
     b.checkTitlePageNumberSuppression = false;
     b.checkPageNumberStartAtIntro = false;
   }],
-  // Ne utječe na opću provjeru strukture ni na upute za ručni popravak.
-  ['required-sections', (b) => { b.requiredSections = []; }],
+  // Popis ostaje dostupan za prijedloge uz zasebno pravilo i potvrdu.
+  ['required-sections', (b) => {
+    if (Array.isArray(b.requiredSections) && b.requiredSections.length) b.advisorySections = b.requiredSections;
+    b.requiredSections = [];
+  }],
 ];
 
 /** checkId-jevi koje engine tvrdo boduje, a demotion moze prebaciti u informativne. */

@@ -368,7 +368,7 @@ export async function analyzeDocx(file: File, profile: any, settings: any, onPro
     result.details.requiredSectionsStructure = analyzeRequiredSectionsStructure({
       documentXml,
       paragraphs: Array.isArray(result.preview?.paragraphs) ? result.preview.paragraphs.map((p: any) => ({ index: Number(p.index), text: String(p.text || ''), headingLevel: p.headingLevel || null })) : [],
-      profileRequiredSections: profile.effectiveRules?.requiredSections || profile.requiredSections,
+      profileRequiredSections: profile.effectiveRules?.requiredSections || profile.advisorySections || profile.requiredSections,
       rules: profile.effectiveRules?.requiredSectionRules || profile.requiredSectionRules,
     });
     result.details.linkDoiStructure = analyzeLinkDoiStructure({

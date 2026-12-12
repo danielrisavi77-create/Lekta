@@ -114,7 +114,7 @@ export function buildScoredValueDrift(
   const findings: ScoredValueFinding[] = [];
   const citationStyle: CitationStyleFinding[] = [];
   for (const profile of profiles) {
-    const demoted = computeBaseDemotedAdvisory({ id: profile.id }, profile.ruleEntries, sources);
+    const demoted = computeBaseDemotedAdvisory(profile, profile.ruleEntries, sources);
     findings.push(
       ...findScoredValueFindings(profile, sources, { demotedCheckIds: new Set(demoted) }),
     );

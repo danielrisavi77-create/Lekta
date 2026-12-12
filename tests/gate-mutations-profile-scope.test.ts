@@ -5,6 +5,9 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { composeAnalysisProfile } from '../src/profiles/compose-profile';
+import { computeDemotedAdvisory } from '../src/profiles/advisory-demotion';
+import { VERIFIED_PROFILES_WITH_DRAFTS } from '../src/profiles/drafts-runtime';
+import { SOURCE_REGISTRY } from '../src/verification/verification-registry';
 import { mentorRepairSupported, MENTOR_REPAIR_FONTS } from '../src/ui/mentor-repair-support';
 import { PARAM_AUTHORITY, resolveRequestParams } from '../src/repair/param-authority';
 
@@ -15,7 +18,8 @@ async function variant<T>(file: string, from: string, to: string, check: (mod: T
   try {
     const original = join(root, file);
     const source = readFileSync(original, 'utf8').replace(/\r\n/g, '\n')
-      .replace(/from '(\.[^']+)'/g, (_, ref: string) => 'from ' + JSON.stringify(resolve(dirname(original), ref + '.ts').replaceAll('\\', '/')));
+      .replace(/from '(\.[^']+)'/g, (_, ref: string) =>
+        'from ' + JSON.stringify(resolve(dirname(original), ref.endsWith('.json') ? ref : ref + '.ts').replaceAll('\\', '/')));
     expect(source.split(from)).toHaveLength(2);
     const copy = join(dir, 'variant.ts');
     writeFileSync(copy, source.replace(from, to));
@@ -24,6 +28,29 @@ async function variant<T>(file: string, from: string, to: string, check: (mod: T
     rmSync(dir, { recursive: true, force: true });
   }
 }
+
+function sectionProblems({ computeDemotedAdvisory: compute }: { computeDemotedAdvisory: typeof computeDemotedAdvisory }) {
+  const bad: string[] = [];
+  for (const [id, expected] of [['ffzg-arheologija-graduate', true], ['ffzg-arheologija-seminarski', false],
+    ['fsb-diplomski', false], ['fpzg-doktorski-politologija', false]] as const) {
+    const profile = VERIFIED_PROFILES_WITH_DRAFTS.find(p => p.id === id);
+    if (!profile || !Array.isArray(profile.rules.requiredSections) || !profile.rules.requiredSections.length) {
+      throw new Error('Nedostaje popis dijelova za ' + id);
+    }
+    if (compute(profile, profile.ruleEntries, SOURCE_REGISTRY).includes('required-sections') !== expected) bad.push(id);
+  }
+  return bad;
+}
+
+it('otkriva bodovanje ručne preporuke i čuva potvrđeno pravilo uz preporuku', async () => {
+  const path = 'profiles/advisory-demotion.ts';
+  const advisory = "e.status === 'advisory'";
+  expect(sectionProblems({ computeDemotedAdvisory })).toEqual([]);
+  expect(await variant(path, advisory, advisory, sectionProblems)).toEqual([]);
+  expect(await variant(path, advisory, 'false', sectionProblems)).toEqual(['ffzg-arheologija-graduate']);
+  expect(await variant(path, '!scoredIds.has(checkId)', 'true', sectionProblems))
+    .toEqual(['ffzg-arheologija-seminarski', 'fsb-diplomski']);
+});
 
 function problems({ composeAnalysisProfile: compose }: { composeAnalysisProfile: typeof composeAnalysisProfile }) {
   const bad: string[] = [];

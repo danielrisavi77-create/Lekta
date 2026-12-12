@@ -25,7 +25,7 @@
 import { writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import { DRAFT_PROFILE_IDS, draftRuleEntriesFor } from '../src/profiles/drafts-runtime';
+import { DRAFT_PROFILE_IDS, draftRuleEntriesFor, VERIFIED_PROFILES_WITH_DRAFTS } from '../src/profiles/drafts-runtime';
 import { computeDemotedAdvisory, driftDemotedFor } from '../src/profiles/advisory-demotion';
 import { SOURCE_REGISTRY } from '../src/verification/verification-registry';
 import type { SourceEntry } from '../src/profiles/profile-schema';
@@ -46,6 +46,7 @@ const ASSISTED_RULE_ENTRY_CHECK_IDS = new Set([
 
 const advisoryMap: Record<string, string[]> = {};
 const repairMap: Record<string, unknown[]> = {};
+const definitions = new Map(VERIFIED_PROFILES_WITH_DRAFTS.map(profile => [profile.id, profile]));
 
 for (const id of [...DRAFT_PROFILE_IDS].sort()) {
   const entries = draftRuleEntriesFor(id);
@@ -59,7 +60,7 @@ for (const id of [...DRAFT_PROFILE_IDS].sort()) {
   const drifted = new Set(driftDemotedFor(id));
   // advisory: identican izracun kao zivi applyScoredAdvisory (kljuc postoji cim profil ima ruleEntries,
   // makar demotiran skup bio prazan -> app tada postavlja advisoryDimensions=[]).
-  advisoryMap[id] = computeDemotedAdvisory({ id }, entries, SOURCES);
+  advisoryMap[id] = computeDemotedAdvisory(definitions.get(id) ?? { id }, entries, SOURCES);
   // repair: pravila koja buildRepairableItems obradjuje, slim na polja koja ta funkcija cita.
   // Dvije vrste: (1) autoFixable+verified -> obavezan popravak (NEPROMIJENJENO: params i dalje
   // dolaze iz profila u spoju, tj. currentProfile()/definition.rules). (2) advisory s
