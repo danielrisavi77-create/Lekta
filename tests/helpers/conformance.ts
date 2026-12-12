@@ -8,8 +8,8 @@
  *  - assertions[]: popis dimenzija koje profil stvarno definira I koje builder kontrolira.
  *
  * Identitet nalaza je stabilni check.id. Naslov služi za dohvat očekivanog ID-ja iz registra.
- * Citation-provjere se NAMJERNO ne assertaju (konzistentno s postojecim *-synthetic testovima;
- * citate pokrivaju tests/citation-*.test.ts). Koristi SIROVI engine (resolveProfile iz
+ * Dopunske parove za literaturu, naslove i pravne fusnote nad složenim profilom izvodi
+ * tests/conformance/analysis-controls.test.ts. Osnovni plan koristi SIROVI engine (resolveProfile iz
  * golden-entry, bez scored/advisory demotije) kao i cijeli golden/sinteticki korpus.
  *
  * NIJE izvor pravila i nista ne mijenja u engineu ni profilima (CLAUDE.md: parser se ne dira).
@@ -262,7 +262,7 @@ function findOne(r: any, title: string, label: string): any {
 }
 
 /** Isti settings literal kao analyzeFixture (golden-entry), ali s guardanim profilom. */
-async function analyzeWith(profile: any, file: File): Promise<any> {
+export async function analyzeWith(profile: any, file: File): Promise<any> {
   const settings = {
     profileId: profile.definitionId,
     workType: profile.selection.workType,
