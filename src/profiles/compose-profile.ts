@@ -20,6 +20,7 @@ import { normalizeCheckFlags } from './profile-baseline';
 import { applyBakedAdvisory } from './profile-runtime-maps';
 import { demotionProtectedBy } from './advisory-levers';
 import { citationMeta } from '../citations/citation-meta';
+import { requiresCitationChoice } from '../citations/choice-policy';
 
 /** Vrste rada koje bez posebnog profila idu na olaksani (light) baseline. */
 export const LIGHT_BASELINE_WORK_TYPES = ['seminar', 'project', 'article'] as const;
@@ -134,6 +135,11 @@ export function composeAnalysisProfile(input: ComposeProfileInput): Record<strin
   const cit = citationMeta(citationStyle);
   base.accessDate = (definition?.rules as Record<string, unknown> | undefined)?.accessDate ?? cit.accessDate;
   base.citationMode = cit.mode;
+  // Profil može samostalno tražiti datum pristupa, neovisno o izboru stila.
+  if (definition && requiresCitationChoice(definition.id)) {
+    base.citationChoiceProfileId = definition.id;
+    base.accessDateFromProfile = definition.rules?.accessDate === true;
+  }
 
   // Scored/advisory demotija ide ZADNJA i samo bez overridea: korisnikov izricit zahtjev ne smije
   // biti demotiran u informativan. Profil bez ruleEntries ostaje netaknut (advisoryDimensions unset).

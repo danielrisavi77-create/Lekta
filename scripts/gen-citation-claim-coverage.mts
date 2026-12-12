@@ -8,11 +8,9 @@
  *     apa7 (autor-godina)   ocjena 72, 26 bodovanih provjera, 126 bodova u nazivniku
  *     ieee (brojcani)       ocjena 70, 21 bodovana provjera,  100 bodova u nazivniku
  *
- * Token dakle uklanja pet bodovanih provjera i 26 bodova. Ta os pritom NIJE u
- * `DEMOTABLE_CHECK_IDS`, pa `advisory` status na njoj ne gasi nista: motor se konfigurira bez
- * obzira na verifikacijski status. Zbog toga se ovdje ne mijenja bodovanje (to je odluka
- * vlasnika, jer nema neutralnog pada: autor-godina DODAJE 26 bodova, brojcani ih ODUZIMA), nego
- * se sutnja POPISUJE, isto kao sto je popisano za 82 osi bez tvrdnje.
+ * Od 12. 12. 2026. prema odluci vlasnika provjere vezane uz stil na profilima bez
+ * verificirane tvrdnje imaju savjetodavnu ulogu do izricitog odabira korisnika.
+ * Javni indeks za tu odluku izvodi se iz istih redaka kao izvještaj o pokrivenosti.
  *
  * Pokreni:  npm run citation-claim-coverage
  * Gard:     tests/citation-claim-coverage.test.ts (drift + ratchet koji smije samo padati)
@@ -179,3 +177,16 @@ console.log(
       .join(' ') +
     `), proturjecnih ${contradicted.length}, motoru nepoznatih tokena ${unknownToken.length}, stil neimenovan u citatu ${styleNotInQuote.length}`,
 );
+
+// U javni dio idu isključivo već javni identifikatori profila. Ni stil, ni status,
+// ni dokaz ili izvor iz privatnog registra nisu dio ove projekcije.
+const publicIds = new Set<string>(
+  JSON.parse(readFileSync(join(root, 'data/profiles/verified-profiles-index.json'), 'utf8'))
+    .map((profile: { id: string }) => profile.id),
+);
+const pending = rows.filter((row) => row.claim !== 'verified').map((row) => row.profileId).sort();
+if (pending.length === 0 || pending.some((id) => !publicIds.has(id)) || new Set(pending).size !== pending.length) {
+  throw new Error('Nepotpun ili nejavan izbor profila za potvrdu stila citiranja.');
+}
+writeFileSync(join(root, 'src/citations/choice-index.generated.json'), JSON.stringify(pending, null, 2) + '\n');
+console.log(`Broj profila za izričit odabir stila: ${pending.length}`);

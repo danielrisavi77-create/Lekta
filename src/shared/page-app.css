@@ -1259,6 +1259,9 @@ a.ks-red-btn:hover{color:#F7F3E8}
 /* Korak 2: unos pa ishod. Cetiri puna polja bez naslova grupa (legende ostaju citacima ekrana),
    objasnjenja bez vlastitih crta, a sve o profilu u JEDNOJ kartici na dnu. */
 #profileSheet .wizard-col-profile .form-grid{grid-template-columns:1fr}
+#citationScoring label{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:650;cursor:pointer}
+#citationScoring input{width:18px;height:18px;flex-shrink:0;accent-color:var(--red-deep)}
+#citationScoring .subtle-help{margin-top:0;font-size:13px;line-height:1.45}
 .wizard-col-profile .fg-label{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .wizard-col-profile .no-faculty-link{display:block;width:fit-content;margin:6px 0 0 auto;font:400 11px var(--sans);color:var(--paper-muted);text-decoration-color:var(--paper-line);text-underline-offset:3px}
 .wizard-col-profile .no-faculty-link:hover{color:var(--red-deep)}
