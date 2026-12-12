@@ -163,6 +163,7 @@ function priorityRank(issue: Issue, fixability: Fixability): number {
 export function buildFindingViewModels(
   result: FindingResultInput,
   states: ReadonlyMap<string, FindingSessionState> = new Map(),
+  sectionTargets?: number,
 ): FindingViewModel[] {
   const issues = Array.isArray(result.issues) ? result.issues : [];
   const checks = Array.isArray(result.checks) ? result.checks : [];
@@ -185,7 +186,8 @@ export function buildFindingViewModels(
   return issues.map((issue, originalIndex) => {
     const check = matchingCheck(issue, checks);
     const triage = matchingTriage(issue, check, result.details?.triage);
-    const fixability = triage?.fixability || 'manual';
+    const manual = check?.id === 'structure.sections.profile' && sectionTargets === 0;
+    const fixability = manual ? 'manual' : triage?.fixability || 'manual';
     const base = `finding:${slug(issue.category)}:${slug(issue.title)}`;
     const duplicate = used.get(base) || 0;
     used.set(base, duplicate + 1);
@@ -204,7 +206,7 @@ export function buildFindingViewModels(
       ...(source ? { source } : {}),
       scope: scopeFor(issue, triage, check?.id),
       fixability,
-      autoRepairable: !!triage?.fixId,
+      autoRepairable: !manual && !!triage?.fixId,
       matchKeys: [...new Set([issue.title, check?.title].filter((v): v is string => !!v))],
       ...(tool ? { tool } : {}),
       status: state.status,

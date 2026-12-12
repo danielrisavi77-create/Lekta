@@ -72,7 +72,7 @@ import { emitAnalysisOpportunitySignals } from '../analytics/opportunity-emit';
 import { opportunityContextFor, trackRepairResultOk } from '../analytics/repair-result';
 import { buildExactEvidence } from './results/exact-evidence';
 import { buildRepairOutlook } from './results/repair-outlook';
-import { buildDefaultRepairRequests } from '../repair/default-selection';
+import { availableSections, currentRepairOffer, hasRepairTarget } from './results/repair-offer';
 import { detectPassRegressions, dropStaleFieldRegressions, splitTemplateFillRegressions, tocFieldWillRefresh } from '../analysis/repair-regression';
 import { summarizeRepairOutcome } from '../repair/repair-outcome';
 import { scoringChangeNote } from './scoring-change-note';
@@ -1085,7 +1085,8 @@ function scoreBreakdownHtml(r: any): string{
   return `<details class="score-why"><summary>Zašto ${r.score}?</summary><p class="sw-head">${head}</p>${lost.length?`<ul class="sw-list">${rows}</ul>`:''}<p class="sw-note">Ocjena mjeri samo automatski provjerljiva pravila (oblikovanje, struktura, citatnice). Ne ocjenjuje sadržaj, argument ni hoće li rad biti prihvaćen.</p></details>`;
 }
 // Jedna UI projekcija za vrh rezultata, plan ispravaka i puni popis. Engineov rezultat ostaje isti.
-function findingsFor(r: any): FindingViewModel[]{return buildFindingViewModels(r,findingStates)}
+function offerFor(r: unknown){return currentRepairOffer(r,repairPanelHandle&&repairPanelForResult,repairPanelItems,repairPanelTextItems)}
+function findingsFor(r: any): FindingViewModel[]{return buildFindingViewModels(r,findingStates,availableSections(offerFor(r).items))}
 function repairAvailableFor(r: any){return !r?.demo&&!!$('#repairPanelMount')?.childElementCount}
 function wireFindingCards(root: any,r: any){
   root?.querySelectorAll('[data-finding-id]').forEach((card: any)=>{
@@ -1167,7 +1168,7 @@ function handleResultsCockpitAction(r: any,action: ResultsCockpitAction,opener?:
   if(action.kind==='open-findings'){setResultsCockpitAdvanced(true);openTab('issues');$('#issuesList')?.scrollIntoView({behavior:'smooth',block:'start'});return}
   if(action.kind==='plan-opened'){void trackEvent('repair_plan_opened',{profileId:r?.details?.profileDefinitionId||''});return}
   const finding=findingsFor(r).find(x=>x.id===action.findingId);
-  if(isGeneralRepairEntry(action)){scrollToRepairPanel(r,undefined,opener);if('ruleIds' in action&&action.ruleIds)repairPanelHandle?.applySelection(action.ruleIds);return}
+  if(isGeneralRepairEntry(action)){scrollToRepairPanel(r,undefined,opener);if(repairPanelForResult===r&&'ruleIds' in action&&action.ruleIds)repairPanelHandle?.applySelection(action.ruleIds);return}
   if(!finding)return;
   if(action.kind==='preview'){
     void trackEvent('finding_opened',{category:finding.category});
@@ -1233,13 +1234,9 @@ function renderResultsCockpitForResult(r: any){
     r?.issues,
     [...(analyzedProfile?.ruleEntries||[]), ...evidenceEntriesFor(r?.details?.profileDefinitionId)],
   );
-  // Prije popravka: samo determinisicko. Predodabir se cita kroz `buildDefaultRepairRequests`,
-  // dakle kroz TOCNO onaj put koji se izvodi kad korisnik samo klikne Popravi; brojanje po
-  // vlastitom kriteriju mjerilo bi tok koji nitko ne izvodi.
+  const offer=offerFor(r);
   const _outlook=r?.demo?undefined:buildRepairOutlook(
-    r?.checks,
-    typeof r?.score==='number'?r.score:null,
-    buildDefaultRepairRequests([...repairPanelItems,...repairPanelTextItems]).length,
+    r?.checks,r?.score,offer.preselected,availableSections(offer.items),
   );
   const model=buildVisualResultModel({
     ...r,
@@ -1247,7 +1244,7 @@ function renderResultsCockpitForResult(r: any){
   },{
     exactEvidence:_evidence,
     states:findingStates,
-    repairItems:[...repairPanelItems,...repairPanelTextItems],
+    repairItems:offer.items,
     ruleEntries:analyzedProfile?.ruleEntries,
   });
   // KOREKTORSKI STOL. Nalazi idu u PRIORITETNOM redoslijedu (isti `topFindings` koji je birao
@@ -1259,7 +1256,7 @@ function renderResultsCockpitForResult(r: any){
   // `topFindings` VEC izbacuje zanemarene i sortira po prioritetu; drugo filtriranje ovdje bilo bi
   // drugo mjesto koje odrzava isto pravilo.
   const _deskItems=deskItems(topFindings(model.findings.document,model.findings.document.length),_deskFlags);
-  const _desk=_deskItems.length?{items:_deskItems,planItems:[...repairPanelItems,...repairPanelTextItems],live:{preview:r.preview,storedPages:r?.stats?.storedPages,checks:r?.checks,analysisKey:resultAnalysisKey(r)},mountDocument:async(host: HTMLElement,signal: AbortSignal)=>(await import('./results/desk-document')).mountFacsimileInto(host,r.preview,_deskFlags,signal)}:undefined;
+  const _desk=_deskItems.length?{items:_deskItems,planItems:offer.items,live:{preview:r.preview,storedPages:r?.stats?.storedPages,checks:r?.checks,analysisKey:resultAnalysisKey(r)},mountDocument:async(host: HTMLElement,signal: AbortSignal)=>(await import('./results/desk-document')).mountFacsimileInto(host,r.preview,_deskFlags,signal)}:undefined;
   renderResultsCockpit(mount,model,{
     desk:_desk,
     repairAvailable:!r?.demo,
@@ -1384,7 +1381,7 @@ function renderPhaseThreeRepairEntry(r: any){
   // vecina hrvatskih uputa su preporuke, pa bi bodovanje dalo lazan nalaz studentu koji je
   // postupio po mentorovoj uputi. Broj se ipak pokazuje, jer je to stvarna vrijednost koju
   // korisnik dobiva, a bez njega preporuke prolaze nezapazeno.
-  const recommendedCount=repairPanelItems.filter((i: any)=>i&&i.violated===false&&i.recommended===true).length;
+  const recommendedCount=offerFor(r).items.filter(i=>i.violated===false&&i.recommended===true).length;
   const serverSide=repairServerConfigured();
   const heading=serverSide?'Automatski popravak':'Automatski popravci na ovom uređaju';
   const action=auto
@@ -1412,7 +1409,7 @@ function scrollToRepairPanel(r: any,finding?: any,opener?: HTMLElement){
   if(m){
     m.classList.remove('repair-flash');void (m as any).offsetWidth;m.classList.add('repair-flash');
     if(finding){
-      const target=pickTargetItem(finding.matchKeys,repairPanelItems)||pickTargetItem(finding.matchKeys,repairPanelTextItems);
+      const target=pickTargetItem(finding.matchKeys,offerFor(r).items);
       if(target){
         // Glavne stavke zive SAMO kao ledger redak (list je skriven), pa se ledger mora otvoriti
         // PRIJE trazenja retka. Tekstualne stavke su izvan ledgera i idu starim putem.
@@ -1853,7 +1850,7 @@ async function renderRepairSection(r: any){
  const teaser=paywallGateActive();
  // Zahvati u TEKST rada (heading-case) se drze odvojeno od "Popravi sve": zasebna privola i opcija
  // "samo prijedlog". Teaser ih ne nabraja (kao ni prije E2): nudi samo ono sto ide bez privole.
- const {items,textItems}=splitSeparateConsentItems(buildAllRepairableItems({result:r,profile:analyzedProfile,entries,titleTemplate:templateSelection.template,includeNonViolated:!teaser}));
+ const {items,textItems}=splitSeparateConsentItems(buildAllRepairableItems({result:r,profile:analyzedProfile,entries,titleTemplate:templateSelection.template,includeNonViolated:!teaser}).filter(hasRepairTarget));
  if(teaser){
   // Teaser: samo prekrseno (Opcija A); "uskladi sve" + dubinsko ciscenje je placeni dio (Feature B).
   if(!items.length) return;
