@@ -57,7 +57,10 @@ export function buildExactEvidence(
     const ruleId = text(entry?.ruleId);
     // Prvi unos po ruleId-u vrijedi: mapa je vec deduplicirana pri pecenju, a tiho
     // prepisivanje kasnijim unosom skrivalo bi nesklad umjesto da ga ostavi vidljivim.
-    if (ruleId && !byRuleId.has(ruleId)) byRuleId.set(ruleId, entry);
+    // Sažeti unos popravka može prethoditi potpunom dokazu istoga pravila.
+    if (!ruleId || (entry.status && entry.status !== 'verified') || entry.scored === false) continue;
+    if (!text(entry.quote) || !entry.source || !text(entry.sourceId)) continue;
+    if (!byRuleId.has(ruleId)) byRuleId.set(ruleId, entry);
   }
 
   const identities = identifyFindings(

@@ -2,8 +2,8 @@
 
 Audit masovno odobrenih (owner-bulk-approval) scored pravila. Otvori dosje profila, provjeri svako pravilo protiv izvora na lokatoru, pa u konzoli/rucno postavi verifiedBy=svoje ime.
 
-Profila sa scored: 464. Scored ukupno: 2804.
-Vec ljudski potvrdjeno: 2766. Za audit (bulk): 38. Needs-recheck: 14. Dosjea zapisano: 21.
+Profila sa scored: 464. Scored ukupno: 2802.
+Vec ljudski potvrdjeno: 2764. Za audit (bulk): 38. Needs-recheck: 16. Dosjea zapisano: 22.
 
 | Profil | Za audit (bulk) | Ljudski OK | Scored | Recheck | Dosje |
 |---|---:|---:|---:|---:|---|
@@ -18,6 +18,7 @@ Vec ljudski potvrdjeno: 2766. Za audit (bulk): 38. Needs-recheck: 14. Dosjea zap
 | efzg-seminarski | 0 | 6 | 6 | 2 | [efzg-seminarski.md](efzg-seminarski.md) |
 | ffst-diplomski | 0 | 6 | 6 | 1 | [ffst-diplomski.md](ffst-diplomski.md) |
 | ffst-zavrsni | 0 | 6 | 6 | 1 | [ffst-zavrsni.md](ffst-zavrsni.md) |
+| simet-zavrsni | 0 | 5 | 5 | 2 | [simet-zavrsni.md](simet-zavrsni.md) |
 | unisb-btho-diplomski | 0 | 4 | 4 | 1 | [unisb-btho-diplomski.md](unisb-btho-diplomski.md) |
 | unisb-btho-zavrsni | 0 | 4 | 4 | 1 | [unisb-btho-zavrsni.md](unisb-btho-zavrsni.md) |
 | unisb-odhz-diplomski | 0 | 4 | 4 | 1 | [unisb-odhz-diplomski.md](unisb-odhz-diplomski.md) |

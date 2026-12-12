@@ -12277,10 +12277,10 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 7,
-        "scoredTotal": 7,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 4,
+        "offeredRepairOptions": 3,
         "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },

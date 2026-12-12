@@ -28,7 +28,7 @@ pravilo nije vezano uz potvrdjen izvor - ne nagadja se.
 - profila: **500**
 - s popravkom po UPUTI FAKULTETA: **458**
 - samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **42**
-- ukupno stavki recepta: **3330**
+- ukupno stavki recepta: **3329**
 
 Sto se NE popravlja automatski: sadrzaj, argument, citati i literatura (osim provjere
 postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
@@ -493,7 +493,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Margine | `margins-fixer` | 3 / 3 / 3 / 3 cm (gore/desno/dolje/lijevo) | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### Rijeka - Biotehnologija, završni rad
@@ -709,7 +709,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Margine | `margins-fixer` | 3 / 3 / 3 / 3 cm (gore/desno/dolje/lijevo) | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### EFRI, završni rad
@@ -1219,7 +1219,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Naputak o izradi seminarskog rada (Fakultet ekonomije i turizma Dr. Mijo Mirkovic, Pula)](https://fet.unipu.hr/_download/repository/studosi-dokumenti/Naputak_o_seminarskom_radu.pdf) | PDF str. 1 |
 | Obostrano poravnanje | `alignment-fixer` | obostrano | [Naputak o izradi seminarskog rada (Fakultet ekonomije i turizma Dr. Mijo Mirkovic, Pula)](https://fet.unipu.hr/_download/repository/studosi-dokumenti/Naputak_o_seminarskom_radu.pdf) | PDF str. 1 |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -1498,7 +1498,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Margine | `margins-fixer` | 3 / 3 / 3 / 3 cm (gore/desno/dolje/lijevo) | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### FFRI Germanistika, diplomski rad
@@ -1757,7 +1757,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Margine (tijelo rada) | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
 | Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | uvodni dio, prije odjeljka 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### Filozofski fakultet (Odsjek za etnologiju i kulturnu antropologiju), diplomski rad
@@ -2099,7 +2099,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Margine | `margins-fixer` | 3 / 3 / 3 / 3 cm (gore/desno/dolje/lijevo) | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### Rijeka - Fizika, završni rad
@@ -2180,7 +2180,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Margine | `margins-fixer` | 3 / 3 / 3 / 3 cm (gore/desno/dolje/lijevo) | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### FMTU, završni rad
@@ -2359,7 +2359,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Margine (tijelo rada) | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
 | Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | uvodni dio, prije odjeljka 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### Fakultet prometnih znanosti, završni rad
@@ -2779,7 +2779,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Velicina slova | `font-fixer` | 12 pt | [Upute za pisanje diplomskog rada na diplomskom studiju Geotehnickog fakulteta (2026.)](https://www.gfv.unizg.hr/upload/document/24/Upute%20za%20pisanje%20diplomskog%20rada_2026.pdf) | PDF str. 3 |
 | Prored | `line-spacing-fixer` | prored 1,15 | [Upute za pisanje diplomskog rada na diplomskom studiju Geotehnickog fakulteta (2026.)](https://www.gfv.unizg.hr/upload/document/24/Upute%20za%20pisanje%20diplomskog%20rada_2026.pdf) | PDF str. 3 |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### Geotehnički fakultet, doktorski rad
@@ -2793,7 +2793,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Margine (tijelo rada) | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
 | Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | uvodni dio, prije odjeljka 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### Geotehnički fakultet, završni rad
@@ -2808,7 +2808,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Velicina slova | `font-fixer` | 12 pt | [Upute za pisanje zavrsnog rada na prijediplomskom studiju Geotehnickog fakulteta (11.2.2026.)](https://www.gfv.unizg.hr/upload/document/23/Upute%20za%20pisanje%20zavr%C5%A1nog%20rada_2026.pdf) | PDF str. 3 |
 | Prored | `line-spacing-fixer` | prored 1,15 | [Upute za pisanje zavrsnog rada na prijediplomskom studiju Geotehnickog fakulteta (11.2.2026.)](https://www.gfv.unizg.hr/upload/document/23/Upute%20za%20pisanje%20zavr%C5%A1nog%20rada_2026.pdf) | PDF str. 3 |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 ### grad
@@ -2893,7 +2893,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Margine | `margins-fixer` | 3 / 3 / 3 / 3 cm (gore/desno/dolje/lijevo) | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### Rijeka - Građevinski fakultet, završni rad
@@ -3039,7 +3039,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Margine | `margins-fixer` | 3 / 3 / 3 / 3 cm (gore/desno/dolje/lijevo) | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### INF, završni rad
@@ -3335,7 +3335,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Prored | `line-spacing-fixer` | prored 1,5 | [Upute o formalnom oblikovanju doktorskog rada (KTF Split)](https://www.ktf.unist.hr/images/stories/repozitorij/Formalno_oblikovanje_rada.docx) | odjeljak 'Postavke stranice' (Upute o formalnom oblikovanju doktorskog rada) |
 | Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 3 cm (gore/desno/dolje/lijevo) | [Upute o formalnom oblikovanju doktorskog rada (KTF Split)](https://www.ktf.unist.hr/images/stories/repozitorij/Formalno_oblikovanje_rada.docx) | odjeljak 'Postavke stranice' (Upute o formalnom oblikovanju doktorskog rada) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### KTF Split, završni rad
@@ -3667,7 +3667,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 |---|---|---|---|---|
 | Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Naputci za tehnicku obradu doktorskog rada (Medicinski fakultet Sveucilista u Zagrebu)](https://mef.unizg.hr/app/uploads/2022/06/NAPUTCI-ZA-TEHNICKU-OBRADU-DOKTORSKOG-RADA-3-6-2022-korekcije.docx) | tocka 1) Format radova |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -4066,7 +4066,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Margine | `margins-fixer` | 3 / 3 / 3 / 3 cm (gore/desno/dolje/lijevo) | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### PFRI, završni rad
@@ -4137,7 +4137,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Veličina slova | `font-fixer` | 11 ili 12 pt | [Upute za prijavu i izradu završnog rada (Biološki odsjek PMF-a, listopad 2024)](https://www.pmf.unizg.hr/_download/repository/Upute%20za%20prijavu%20i%20izradu%20zavrsnog%20rada_listopad_2024%5B1%5D.pdf) | PDF str. 2, odjeljak 2. Izrada završnog rada |
 | Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za prijavu i izradu završnog rada (Biološki odsjek PMF-a, listopad 2024)](https://www.pmf.unizg.hr/_download/repository/Upute%20za%20prijavu%20i%20izradu%20zavrsnog%20rada_listopad_2024%5B1%5D.pdf) | PDF str. 2, odjeljak 2. Izrada završnog rada |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### Prirodoslovno-matematički fakultet, doktorski rad / disertacija
@@ -4151,7 +4151,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Margine (tijelo rada) | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
 | Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | uvodni dio, prije odjeljka 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### Prirodoslovno-matematicki fakultet (Fizicki odsjek), diplomski rad
@@ -4220,7 +4220,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Veličina slova | `font-fixer` | 12 pt | [Upute i predložak za pisanje i opremu Seminara III (Geološki odsjek PMF-a, ažurirano 2024)](https://www.pmf.unizg.hr/_download/repository/PMF-GO2023_Upute_i_predlozak-Seminar_3.pdf) | PDF str. 5 |
 | Prored | `line-spacing-fixer` | prored 1,5 | [Upute i predložak za pisanje i opremu Seminara III (Geološki odsjek PMF-a, ažurirano 2024)](https://www.pmf.unizg.hr/_download/repository/PMF-GO2023_Upute_i_predlozak-Seminar_3.pdf) | PDF str. 5 |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### Prirodoslovno-matematički fakultet (Geološki odsjek), prijediplomski Seminar III
@@ -4233,7 +4233,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Veličina slova | `font-fixer` | 12 pt | [Upute i predložak za pisanje i opremu Seminara III (Geološki odsjek PMF-a, ažurirano 2024)](https://www.pmf.unizg.hr/_download/repository/PMF-GO2023_Upute_i_predlozak-Seminar_3.pdf) | PDF str. 5, odjeljak Uvod |
 | Prored | `line-spacing-fixer` | prored 1,5 | [Upute i predložak za pisanje i opremu Seminara III (Geološki odsjek PMF-a, ažurirano 2024)](https://www.pmf.unizg.hr/_download/repository/PMF-GO2023_Upute_i_predlozak-Seminar_3.pdf) | PDF str. 5, odjeljak Uvod |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### Prirodoslovno-matematicki fakultet (Matematicki odsjek), diplomski rad
@@ -4408,7 +4408,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Oblikovanje naslova po razinama | `heading-format-fixer` | razina 1 12 pt podebljano lijevo; razina 2 12 pt kurziv lijevo; razina 3 12 pt kurziv lijevo; razina 4 12 pt kurziv lijevo; razina 5 12 pt kurziv lijevo |  |  |
 | Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -4470,7 +4470,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Oblikovanje naslova po razinama | `heading-format-fixer` | razina 1 12 pt podebljano lijevo; razina 2 12 pt kurziv lijevo; razina 3 12 pt kurziv lijevo; razina 4 12 pt kurziv lijevo; razina 5 12 pt kurziv lijevo |  |  |
 | Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -4488,7 +4488,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Položaj broja stranice | `page-number-alignment-fixer` | broj stranice right |  |  |
 | Oblikovanje naslova po razinama | `heading-format-fixer` | razina 1 12 pt podebljano lijevo; razina 2 12 pt kurziv lijevo; razina 3 12 pt kurziv lijevo; razina 4 12 pt kurziv lijevo; razina 5 12 pt kurziv lijevo |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -4577,7 +4577,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Margine | `margins-fixer` | 3 / 3 / 3 / 3 cm (gore/desno/dolje/lijevo) | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### PRAVRI · opći akademski rad (seminar/projekt)
@@ -4698,7 +4698,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Margine (tijelo rada) | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
 | Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | uvodni dio, prije odjeljka 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### Rudarsko-geolosko-naftni fakultet, završni rad
@@ -4742,7 +4742,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Prored | `line-spacing-fixer` | prored 1,15 | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Margine | `margins-fixer` | 3 / 3 / 3 / 3 cm (gore/desno/dolje/lijevo) | [Upute za izradu i opremanje doktorskih radova na Sveucilistu u Rijeci (2024)](https://doktorska.uniri.hr/wp-content/uploads/2024/04/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf) | PDF str. 10, odjeljak 2.3 Tehnicka obrada, Postavke stranica |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### Rijeka - Tehnički fakultet, završni rad
@@ -4892,7 +4892,6 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 |---|---|---|---|---|
 | Vrsta slova | `font-fixer` | Times New Roman | [Pravilnik o studiranju na preddiplomskim studijima i diplomskom studiju Metalurskog fakulteta (Prilog II: Naputak o zavrsnom radu)](https://arhiva.simet.hr/vidik.simet.hr/simet/hr/nastava/osnovna-pravila-studiranja/pravilnik-o-studiranju/Pravilnik%20o%20studiranju%20na%20preddiplomskim%20i%20diplomskom%20studiju%20Metalurskog%20fakulteta.pdf) | Prilog II, t.6 Izgled teksta (str. 45) |
 | Velicina slova | `font-fixer` | 12 pt | [Pravilnik o studiranju na preddiplomskim studijima i diplomskom studiju Metalurskog fakulteta (Prilog II: Naputak o zavrsnom radu)](https://arhiva.simet.hr/vidik.simet.hr/simet/hr/nastava/osnovna-pravila-studiranja/pravilnik-o-studiranju/Pravilnik%20o%20studiranju%20na%20preddiplomskim%20i%20diplomskom%20studiju%20Metalurskog%20fakulteta.pdf) | Prilog II, t.6 Izgled teksta (str. 45) |
-| Prored (jednostruki) | `line-spacing-fixer` | prored 1 | [Pravilnik o studiranju na preddiplomskim studijima i diplomskom studiju Metalurskog fakulteta (Prilog II: Naputak o zavrsnom radu)](https://arhiva.simet.hr/vidik.simet.hr/simet/hr/nastava/osnovna-pravila-studiranja/pravilnik-o-studiranju/Pravilnik%20o%20studiranju%20na%20preddiplomskim%20i%20diplomskom%20studiju%20Metalurskog%20fakulteta.pdf) | Prilog II, t.6 Izgled teksta (str. 45) |
 | A4 format | `paper-size-fixer` | 21 x 29,7 cm | [Pravilnik o studiranju na preddiplomskim studijima i diplomskom studiju Metalurskog fakulteta (Prilog II: Naputak o zavrsnom radu)](https://arhiva.simet.hr/vidik.simet.hr/simet/hr/nastava/osnovna-pravila-studiranja/pravilnik-o-studiranju/Pravilnik%20o%20studiranju%20na%20preddiplomskim%20i%20diplomskom%20studiju%20Metalurskog%20fakulteta.pdf) | Prilog II, Shema izgleda zavrsnog rada, t.1 (str. 44) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -5003,7 +5002,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Margine (tijelo rada) | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
 | Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveuciliste u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | uvodni dio, prije odjeljka 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### Fakultet šumarstva i drvne tehnologije, završni rad
@@ -5638,7 +5637,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za izradu seminarskog rada (Odjel za francuske i frankofonske studije, Zadar)](https://ffs.unizd.hr/Portals/16/Upute_za_izradu_seminarskog_rada-2023.pdf) | PDF str. 5 |
 | Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### Zadar - Geografija, diplomski rad
@@ -6557,7 +6556,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za pisanje zavrsnih/diplomskih radova - Strojarski odjel (Veleuciliste u Karlovcu, 2025)](https://www.vuka.hr/_download/repository/UPUTE%20STROJARSKI%20ODJEL%202025.pdf) | PDF str. 4 |
 | Format papira A4 | `paper-size-fixer` | 21 x 29,7 cm | [Upute za pisanje zavrsnih/diplomskih radova - Strojarski odjel (Veleuciliste u Karlovcu, 2025)](https://www.vuka.hr/_download/repository/UPUTE%20STROJARSKI%20ODJEL%202025.pdf) | PDF str. 3 |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### Veleučilište Karlovac - Strojarski odjel, završni rad
@@ -6572,7 +6571,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za pisanje zavrsnih/diplomskih radova - Strojarski odjel (Veleuciliste u Karlovcu, 2025)](https://www.vuka.hr/_download/repository/UPUTE%20STROJARSKI%20ODJEL%202025.pdf) | PDF str. 4 |
 | Format papira A4 | `paper-size-fixer` | 21 x 29,7 cm | [Upute za pisanje zavrsnih/diplomskih radova - Strojarski odjel (Veleuciliste u Karlovcu, 2025)](https://www.vuka.hr/_download/repository/UPUTE%20STROJARSKI%20ODJEL%202025.pdf) | PDF str. 3 |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | prednji listovi rimski, glavni tekst arapski od 1, broj right<br><sub>Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 ### vus

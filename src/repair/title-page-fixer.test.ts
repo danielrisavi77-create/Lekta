@@ -31,7 +31,8 @@ describe('titlePageFixer', () => {
     expect(result.parts.documentXml).toContain('Tekst rada koji mora ostati.');
     expect(result.parts.documentXml).toContain('<w:tbl><w:tr><w:tc><w:p><w:r><w:t>Tablica</w:t>');
     expect(result.parts.documentXml).toContain('<w:titlePg/>');
-    expect(result.parts.documentXml).toContain('<w:pgMar w:top="1134" w:right="1418" w:bottom="1134" w:left="1418"/>');
+    // Jedna zajednicka sekcija. Naslovnica ne smije promijeniti rubove tijela.
+    expect(result.parts.documentXml).toContain('<w:pgMar w:top="1440" w:right="1440" w:bottom="1440" w:left="1440"/>');
     expect(result.parts.documentXml).toContain('<w:jc w:val="center"/>');
     expect(result.parts.documentXml).toContain('<w:rFonts w:ascii="Times New Roman"');
     expect(result.parts.documentXml).toContain('<w:spacing w:before="120"/>');
@@ -46,6 +47,34 @@ describe('titlePageFixer', () => {
     });
     expect(again.applied).toBe(false);
     expect(again.reason).toBe('already-ok');
+  });
+
+  it('zadržava prijelom u svojstvima odlomka i primjenjuje rubove samo na naslovnicu', () => {
+    const section = '<w:sectPr><w:pgMar w:top="1440" w:right="1440" w:bottom="1440" w:left="1440"/></w:sectPr>';
+    const body = '<w:p><w:r><w:t>Tijelo</w:t></w:r></w:p>' + section;
+    const input = '<w:document><w:body><w:p><w:pPr>' + section + '</w:pPr><w:r><w:t>Naslov</w:t></w:r></w:p>' + body + '</w:body></w:document>';
+    const target = { paragraphCount: 1, marginsCm: { top: 3, right: 3, bottom: 3, left: 3 }, lines: [{ text: 'Naslov' }] };
+    const first = titlePageFixer(parts(input), target);
+    expect(first.parts.documentXml).toContain('<w:pPr><w:sectPr><w:pgMar w:top="1701"');
+    expect(first.parts.documentXml).toContain('</w:sectPr></w:pPr><w:r>');
+    expect(first.parts.documentXml).toContain(body);
+    expect(titlePageFixer(first.parts, target).applied).toBe(false);
+  });
+
+  it.each([[1, 4], [4, 1]])('kod promjene s %i na %i redaka ponovljeni zahtjev čuva prijelom i Uvod', (count, length) => {
+    const br = '<w:br w:type="page"/>';
+    const body = '<w:p><w:r><w:t>Uvod</w:t></w:r></w:p>'.repeat(6);
+    const old = Array.from({ length: count }, (_, i) =>
+      '<w:p><w:r><w:t>Prije</w:t>' + (i === count - 1 ? br : '') + '</w:r></w:p>').join('');
+    const input = '<w:document><w:body>' + old + body + '<w:sectPr></w:sectPr></w:body></w:document>';
+    const target = { paragraphCount: count, lines: Array.from({ length }, (_, i) => ({ text: 'Redak ' + i })) };
+    const first = titlePageFixer(parts(input), target);
+    expect(first.applied).toBe(true);
+    expect(first.parts.documentXml).toContain(br + '</w:r></w:p>' + body);
+    expect(first.parts.documentXml.match(/Redak /g)).toHaveLength(length);
+    const again = titlePageFixer(first.parts, target);
+    expect(again.reason).toBe('already-ok');
+    expect(again.parts.documentXml).toEqual(first.parts.documentXml);
   });
 
   it('ne dira naslovnicu s poljem, slikom ili tracked-change strukturom', () => {

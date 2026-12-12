@@ -26,8 +26,7 @@
 //
 // DOKAZI: odredba "evidence (drafts/ledger) NIKAD nije u artefaktu" vrijedila je do 2026-09-03,
 // kad ju je vlasnik izricito promijenio, nakon iznesenih brojki i protuargumenata. Artefakt sada
-// nosi i doslovne navode iz sluzbenih uputa, po profilu (76 od 407 profila, 687 unosa, prosjecno
-// 1,6 kB po profilu). NE nosi ledger, potpise verifikatora ni kanarince: projekcija u
+// nosi i doslovne navode iz sluzbenih uputa, samo za traženi profil. NE nosi ledger, potpise verifikatora ni kanarince: projekcija u
 // `src/profiles/evidence-projection.ts` gradi NOV objekt sa sest poznatih polja, pa novo polje u
 // draftu ne moze procuriti samo od sebe. Cap iznad time postaje vazniji, jer je nagrada za
 // bulk ekstrakciju veca nego prije.
@@ -37,7 +36,7 @@ import { createClient } from 'npm:@supabase/supabase-js@2.110.2';
 
 import { corsHeadersFor } from '../_shared/cors.ts';
 import { hashClientIpSalted, requireTrustedClientIp } from '../_shared/hash-ip.ts';
-import type { ProfileRulesServerArtifact, ProfileRulesResponseV1 } from '../../../src/profiles/profile-rules-contract.ts';
+import { profileRulesResponse, type ProfileRulesServerArtifact } from '../../../src/profiles/profile-rules-contract.ts';
 import artifactRaw from '../../../data/generated/profile-rules-server.json' with { type: 'json' };
 
 const ARTIFACT = artifactRaw as unknown as ProfileRulesServerArtifact;
@@ -118,14 +117,7 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
       return new Response(null, { status: 304, headers: { ...cors, ...cacheHeaders } });
     }
 
-    const body: ProfileRulesResponseV1 = {
-      v: 1,
-      profileId,
-      verifiedAt: typeof entry.profile.verifiedAt === 'string' ? entry.profile.verifiedAt : null,
-      datasetVersion: ARTIFACT.datasetVersion,
-      profile: entry.profile,
-      repairEntries: entry.repairEntries,
-    };
+    const body = profileRulesResponse(profileId, entry, ARTIFACT.datasetVersion);
     log(200);
     return json(body, 200, cacheHeaders);
   } catch (e) {

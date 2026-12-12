@@ -1,0 +1,247 @@
+// @vitest-environment node
+import { beforeAll, describe, expect, it } from 'vitest';
+import { isBodyContentsField, scanDocumentFields } from '../src/analysis/field-integrity';
+import { analyzeFixture } from '../src/analysis/golden-entry';
+import { ensureRepairMapHeavy, repairEntriesFor } from '../src/profiles/profile-runtime-maps';
+import { applyFixers, type FixerRequest } from '../src/repair/apply-fixers';
+import { resolveRequestParams, staleSpacingRequest } from '../src/repair/param-authority';
+import { patchMargins, patchPaperSize } from '../src/repair/xml-patch';
+import { readZip } from '../src/repair/zip-codec';
+import { ensureTemplatesHeavy, selectTemplate } from '../src/title-pages/template-loader';
+import { buildAllRepairableItems } from '../src/ui/repair-item-assembly';
+import { buildRepairableItems, pageNumberingRepairableItem } from '../src/ui/repair-items';
+import { allConformanceCases, buildComposedProfile } from './helpers/conformance';
+import { buildDocx } from './helpers/docx-builder';
+import { visibleParagraphs } from './helpers/visible-text-contract';
+
+beforeAll(async () => { await ensureRepairMapHeavy(); await ensureTemplatesHeavy(); });
+
+function composed(id: string) {
+  const match = allConformanceCases().find((c) => c.profileId === id);
+  if (!match) throw new Error(id);
+  return buildComposedProfile(match);
+}
+
+function request(id: string, dimension: string): FixerRequest {
+  const entries = repairEntriesFor(id).filter((e) => e.checkId === dimension);
+  const [item] = buildRepairableItems([], composed(id), entries, { includeNonViolated: true });
+  expect(item, id).toBeDefined();
+  const client = item.fixerId === 'font-fixer' ? { ...item.params, deep: true } : item.params;
+  const resolved = resolveRequestParams(id, item.ruleId, item.fixerId, client, false);
+  expect(resolved.source).toBe('profile');
+  return { ruleId: item.ruleId, fixerId: item.fixerId, params: resolved.params };
+}
+
+async function documentXml(bytes: Uint8Array) {
+  const doc = (await readZip(bytes)).find((p) => p.name === 'word/document.xml');
+  if (!doc) throw new Error('Nedostaje dokument');
+  return new TextDecoder().decode(doc.data);
+}
+
+async function twice(input: Uint8Array, requests: FixerRequest[], changes: number) {
+  const first = await applyFixers(input, requests);
+  expect(first.integrityFailure ?? null).toBeNull();
+  expect(first.changelog).toHaveLength(changes);
+  if (!changes) expect(first.docxBytes).toBe(input);
+  const xml = await documentXml(first.docxBytes);
+  expect(visibleParagraphs(xml)).toEqual(visibleParagraphs(await documentXml(input)));
+  const second = await applyFixers(first.docxBytes, requests);
+  expect(second.integrityFailure ?? null).toBeNull();
+  expect(second.changelog).toEqual([]);
+  expect(second.docxBytes).toBe(first.docxBytes);
+  return { xml, bytes: first.docxBytes };
+}
+
+const body = Array.from({ length: 10 }, () => ({ text: 'Primjer odlomka za provjeru oblikovanja. '.repeat(5) }));
+const margin = (x: number) => ({ top: x, right: x, bottom: x, left: x });
+const cover = '<w:p><w:pPr><w:sectPr><w:pgMar w:top="1701" w:right="1701" w:bottom="1701" w:left="1701"/></w:sectPr></w:pPr><w:r><w:t>Naslov</w:t></w:r></w:p>';
+
+describe('Zaštita naslovnice i opsega zahvata', () => {
+  for (const id of ['ffrz-bakalaureatski', 'ffrz-diplomski']) {
+    it(id + ' čuva naslovnicu i ispravlja samo tijelo', async () => {
+      const paragraphs = [{ text: '', raw: cover }, ...body];
+      const input = buildDocx({ paragraphs, marginsCm: margin(2) });
+      const requests = [request(id, 'margins')];
+      const { xml, bytes } = await twice(input, requests, 1);
+      expect(xml).toContain(cover);
+      expect(xml).toContain('w:top="1417"');
+      const result = await analyzeFixture(new File([bytes], 'rubovi.docx'), { profileId: id, profile: composed(id) });
+      const items = buildRepairableItems(result.checks, composed(id), repairEntriesFor(id));
+      expect(items.some((item) => item.fixerId === 'margins-fixer')).toBe(false);
+      await twice(buildDocx({ paragraphs, marginsCm: margin(2.5) }), requests, 0);
+    });
+  }
+
+  it('kod zajedničke sekcije razlikuje službeni predložak od posuđenog', () => {
+    const id = 'ffrz-diplomski';
+    const profile = composed(id);
+    const entries = repairEntriesFor(id);
+    const { template } = selectTemplate('ffrz', 'graduate');
+    expect(template?.marginsCm?.top).toBe(3);
+    const offered = (level: string, last?: number) => {
+      const sections = last ? [{ paragraphIndex: last }, { paragraphIndex: 30 }] : [{ paragraphIndex: 30 }];
+      const result = { settings: { selectionIds: { unit: 'ffrz' }, workType: level }, details: { sections }, checks: [] };
+      return buildAllRepairableItems({ profile, entries, result, titleTemplate: template, includeNonViolated: true })
+        .some((it) => it.fixerId === 'margins-fixer');
+    };
+    expect(offered('graduate')).toBe(false);
+    expect(offered('graduate', 15)).toBe(false);
+    expect(offered('graduate', 3)).toBe(true);
+    expect(offered('doctoral')).toBe(true);
+  });
+
+  it('ne izuzima dulju prvu sekciju tijela', async () => {
+    const input = buildDocx({ paragraphs: [...body, { text: '', raw: cover }, ...body], marginsCm: margin(2) });
+    const { xml } = await twice(input, [request('ffrz-diplomski', 'margins')], 1);
+    expect(xml.match(/w:top="1417"/g)).toHaveLength(2);
+  });
+
+  it.each(['mvi-diplomski', 'mvi-prijediplomski', 'mvi-seminarski'])('%s popravlja samo preuzak rub', async (id) => {
+    const input = buildDocx({ paragraphs: body, marginsCm: { top: 2, right: 3, bottom: 2.5, left: 3.5 } });
+    const { xml } = await twice(input, [request(id, 'margins')], 1);
+    for (const value of ['top="1417"', 'right="1701"', 'bottom="1418"', 'left="1985"']) expect(xml).toContain('w:' + value);
+  });
+
+  it('preskače povijesne rubove i format papira čak i kad nedostaje aktivan zapis', () => {
+    const old = '<w:sectPrChange w:id="1"><w:sectPr><w:pgMar w:top="900"/><w:pgSz w:w="12240" w:h="15840"/></w:sectPr></w:sectPrChange>';
+    const empty = '<w:sectPr>' + old + '</w:sectPr>';
+    const a4 = { w: 11906, h: 16838 };
+    expect(patchMargins(empty, { top: 1417 }).applied).toBe(false);
+    expect(patchPaperSize(empty, a4).applied).toBe(false);
+    const live = '<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900"/>' + old + '</w:sectPr>';
+    const next = patchMargins(patchPaperSize(live, a4).xml, { top: 1417 }, { minimum: true });
+    expect(next.xml).toBe('<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1417"/>' + old + '</w:sectPr>');
+  });
+
+  it('razliku zaokruživanja ne prijavljuje kao popravak ni kao nestali rub', () => {
+    const xml = '<w:sectPr><w:pgMar w:left="1418"/></w:sectPr>';
+    const result = patchMargins(xml, { left: 1417 });
+    expect(result.xml).toBe(xml);
+    expect(result.applied).toBe(false);
+    expect(result.found['w:left']).toBe(true);
+  });
+
+  it('minimum nikad ne snižava rub zbog načina zapisa', () => {
+    for (const value of ['1&#x37;01', '+1701', ' 1701 ', '3cm']) {
+      const tag = '<w:pgMar w:left="' + value + '" w:top="900"/>';
+      const xml = '<w:sectPr>' + tag + '</w:sectPr>';
+      expect(patchMargins(xml, { top: 1417, left: 1417 }, { minimum: true }).xml).toBe(xml.replace('900', '1417'));
+    }
+  });
+});
+
+describe('Dopuštene vrijednosti u dijelu teksta', () => {
+  it('na FESB-u ne uklanja 11 pt dok popravlja 14 pt', async () => {
+    const input = buildDocx({ paragraphs: body.map((p, i) => ({ ...p, sizePt: i < 6 ? 14 : 11 })) });
+    const { xml } = await twice(input, [request('fesb-zavrsni', 'font-size')], 1);
+    expect(xml.match(/<w:sz w:val="22"/g)).toHaveLength(4);
+    expect(xml).not.toContain('w:val="28"');
+  });
+
+  it('čuva dopušteni Arial u hAnsi i uz drugi prevladavajući font', async () => {
+    const valid = '<w:r><w:rPr><w:rFonts w:hAnsi="Arial"/></w:rPr><w:t>Dopušteni font.</w:t></w:r>';
+    const paragraphs = [{ text: '', raw: '<w:p><w:r><w:rPr><w:rFonts w:ascii="Calibri"/></w:rPr><w:t>' + body[0].text + '</w:t></w:r>' + valid + '</w:p>' }];
+    const req = [request('efzg-zavrsni', 'font')];
+    const { xml } = await twice(buildDocx({ paragraphs }), req, 1);
+    expect(xml).toContain(valid);
+    expect(xml).not.toContain('Calibri');
+    await twice(buildDocx({ paragraphs: [{ text: '', raw: '<w:p>' + valid + '</w:p>' }] }), req, 0);
+  });
+});
+
+describe('Početak numeriranja i shema', () => {
+  const profile = { checkPageNumberStartAtIntro: true };
+  const make = (index: number, hasAnyPageField: boolean, format = 'decimal') => ({
+    checks: [], details: { introParagraphIndex: 3, sections: [
+      { paragraphIndex: index }, { paragraphIndex: 8, hasAnyPageField, pageNumbering: { format, start: 5 } }, { paragraphIndex: 11 },
+    ] },
+  });
+  it('izostavlja zahvat bez polja, na krivoj granici i bez ovlasti za promjenu formata', () => {
+    for (const data of [make(1, true), make(2, false), make(2, true, 'upperRoman')]) {
+      expect(pageNumberingRepairableItem(data, profile)).toEqual([]);
+    }
+  });
+  it('uz sam početak od 1 ne mijenja ni prednje listove ni prilog', async () => {
+    const [item] = pageNumberingRepairableItem(make(2, true), profile);
+    expect(item.params.targets).toEqual([{ sectionIndex: 1, fmt: 'decimal', start: 1 }]);
+    const split = (fmt: string, start: number) => '<w:p><w:pPr><w:sectPr><w:pgNumType w:fmt="' + fmt + '" w:start="' + start + '"/></w:sectPr></w:pPr><w:r><w:t>Kraj</w:t></w:r></w:p>';
+    const front = split('upperRoman', 7);
+    const input = buildDocx({ paragraphs: [{ text: 'Naslov' }, { text: '', raw: front }, { text: 'Uvod' }, ...body.slice(0, 4), { text: '', raw: split('decimal', 5) }, ...body.slice(0, 3)] });
+    const { xml } = await twice(input, [item], 1);
+    expect(xml).toContain(front);
+    expect(xml.match(/<w:pgNumType /g)).toHaveLength(2);
+    expect(xml).toContain('w:start="1"');
+  });
+});
+
+describe('Novi i privremeno povučeni zahtjevi', () => {
+  for (const id of ['biolos-zavrsni', 'biolos-diplomski', 'iv-zavrsni', 'iv-diplomski']) {
+    it(id + ' ne nudi poravnanje iz nacrta', () => {
+      expect(repairEntriesFor(id).some((e) => e.checkId === 'justify')).toBe(false);
+      const all = buildRepairableItems([], composed(id), repairEntriesFor(id), { includeNonViolated: true });
+      expect(all.some((e) => e.fixerId === 'alignment-fixer')).toBe(false);
+      expect(all.some((e) => e.fixerId === 'font-fixer')).toBe(true);
+    });
+  }
+  it('VSS prijedlozi ne uključuju novu provjeru numeracije ni umetanje izjave', () => {
+    const profile = composed('vss-zavrsni');
+    expect(profile.checkPageNumberStartAtIntro).not.toBe(true);
+    expect(profile.requiredSections ?? []).not.toContainEqual(expect.objectContaining({ key: 'integrity' }));
+  });
+  it('stari zahtjev proreda ne prolazi kao slobodna vrijednost klijenta', () => {
+    const stale = (id: string, mentor: boolean) => {
+      const rule = id + '--line-spacing';
+      const fixer = 'line-spacing-fixer';
+      const { source } = resolveRequestParams(id, rule, fixer, { multiplier: 1 }, mentor);
+      return staleSpacingRequest(id, rule, fixer, source);
+    };
+    expect(stale('simet-zavrsni', false)).toBe(true);
+    expect(stale('simet-zavrsni', true)).toBe(true);
+    expect(stale('ffrz-diplomski', false)).toBe(false);
+    expect(stale('ffrz-diplomski', true)).toBe(false);
+    expect(staleSpacingRequest('simet-zavrsni', 'universal', 'alignment-fixer', 'client')).toBe(false);
+  });
+
+  it('SIMET nema stare vrijednosti ni u ponudi svih zahvata', async () => {
+    const id = 'simet-zavrsni';
+    const profile = composed(id);
+    expect(profile.checkSpacing).toBe(false);
+    expect(profile.pageMax).toBeUndefined();
+    const items = buildRepairableItems([], profile, repairEntriesFor(id), { includeNonViolated: true });
+    expect(items.map((e) => e.fixerId)).toEqual(['font-fixer', 'font-fixer', 'paper-size-fixer']);
+    for (const spacingLine of [240, 360]) {
+      const bytes = buildDocx({ paragraphs: body.map((p) => ({ ...p, spacingLine })) });
+      const result = await analyzeFixture(new File([bytes], 'prored.docx'), { profileId: id, profile });
+      expect(result.checks.find((c: { id: string }) => c.id === 'format.spacing.body')?.max).toBe(0);
+    }
+    expect(request('ffrz-diplomski', 'line-spacing').params).toBeDefined();
+  });
+});
+
+describe('Wordov sadržaj u obveznim dijelovima', () => {
+  const field = (switches: string) => '<w:p><w:fldSimple w:instr=" TOC ' + switches + ' "><w:r><w:t>Uvod</w:t></w:r></w:fldSimple></w:p>';
+  const content = field('\\o &quot;1-3&quot;');
+  it('zaglavlje i popisi slika nisu dokaz sadržaja', () => {
+    const scan = scanDocumentFields({ 'word/header1.xml': content, 'word/document.xml': field('\\c Figure') + field('\\a Tablica') });
+    expect(scan).toHaveLength(3);
+    expect(scan.some(isBodyContentsField)).toBe(false);
+  });
+  it.each(['iv-zavrsni', 'iv-diplomski', 'umas-zavrsni', 'umas-diplomski'])('%s priznaje živo polje bez natpisa i ne širi bodovanje', async (id) => {
+    const profile = composed(id);
+    const check = async (raw: string) => {
+      const doc = buildDocx({ paragraphs: [{ text: '', raw }, ...body] });
+      const result = await analyzeFixture(new File([doc], 'kazalo.docx'), { profileId: id, profile });
+      const byId = (id: string) => result.checks.find((c: { id: string }) => c.id === id);
+      expect(byId('toc.present')?.max ?? 0).toBe(0);
+      const c = byId('structure.sections.profile');
+      expect(c?.max).toBe(7);
+      return c;
+    };
+    const absent = await check('<w:p><w:r><w:t>Sadržajna analiza</w:t></w:r></w:p>');
+    const table = await check(field('\\c Slika'));
+    const present = await check(content);
+    expect(absent.detail).toMatch(/sadržaj/i);
+    expect(table.detail).toBe(absent.detail);
+    expect(present.detail).not.toMatch(/sadržaj/i);
+  });
+});

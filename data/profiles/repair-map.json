@@ -16719,16 +16719,6 @@
       "lastVerified": "2026-07-16"
     },
     {
-      "ruleId": "simet-zavrsni--line-spacing",
-      "checkId": "line-spacing",
-      "label": "Prored (jednostruki)",
-      "status": "verified",
-      "fixerId": "line-spacing-fixer",
-      "autoFixable": true,
-      "sourcePage": "Prilog II, t.6 Izgled teksta (str. 45)",
-      "lastVerified": "2026-07-16"
-    },
-    {
       "ruleId": "simet-zavrsni--paper-size",
       "checkId": "paper-size",
       "label": "A4 format",

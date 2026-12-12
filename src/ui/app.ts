@@ -762,7 +762,7 @@ function wireProfileRulesProvider(){
   // Bearer se salje SAMO ako sesija vec postoji; besplatni tok ne forsira prijavu.
   const token=await resolveAccessToken();
   const out=await fetchProfileRulesWithRetry({endpoint:ep},profileId,token);
-  if(out.kind==='ok')return{kind:'ok',profile:out.record.profile as any,repairEntries:out.record.repairEntries};
+  if(out.kind==='ok')return{kind:'ok',profile:out.record.profile as any,repairEntries:out.record.repairEntries,evidenceEntries:out.record.evidenceEntries};
   if(out.kind==='rate_limited')toast('Dosegnuta je dnevna granica dohvata pravila profila; analiza ide po općoj provjeri.');
   return{kind:'failed',reason:out.kind};
  });

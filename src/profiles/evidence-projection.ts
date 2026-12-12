@@ -1,4 +1,6 @@
-import type { SourceIndex } from './profile-rules-contract.ts';
+import { isRuleScored } from '../verification/verification-gate';
+import { mergeDraftSources, type AggregatedDraftFile, type FanoutDraftFile } from './drafts-merge';
+import type { SourceIndex, ServedEvidenceEntry } from './profile-rules-contract.ts';
 
 /**
  * PROJEKCIJA DOKAZA IZ AUTORSKIH DRAFTOVA U ISPORUCIVI OBLIK.
@@ -24,16 +26,6 @@ import type { SourceIndex } from './profile-rules-contract.ts';
  * bi doslovan navod a ne bi mogao reci iz kojeg dokumenta dolazi. Takav unos ne izlazi.
  */
 
-export interface ServedEvidenceEntry {
-  ruleId: string;
-  checkId: string;
-  quote: string;
-  /** Doslovna formulacija iz izvora ("str. 9, odjeljak 2.4"), nikad izveden broj. */
-  sourcePage: string | null;
-  sourceId: string;
-  source: { id: string; title: string; url: string };
-}
-
 function text(value: unknown): string {
   return typeof value === 'string' ? value.trim() : '';
 }
@@ -48,6 +40,7 @@ export function projectEvidenceEntry(entry: unknown, sourceIndex: SourceIndex): 
   if (!entry || typeof entry !== 'object' || Array.isArray(entry)) return null;
   const row = entry as Record<string, unknown>;
 
+  if (row.status !== 'verified' || row.scored === false) return null;
   const quote = text(row.quote);
   if (!quote) return null;
 
@@ -76,29 +69,36 @@ export function projectEvidenceEntry(entry: unknown, sourceIndex: SourceIndex): 
 /**
  * Slozi mapu `profileId -> dokazi` iz ucitanih draft datoteka.
  *
- * @param draftFiles  sadrzaj `data/profiles/(unit)/drafts/*.json`; oblik je `{profiles: {id: []}}`
- *
- * Redoslijed unosa se CUVA kakav je u draftu, a profili se ne sortiraju ovdje nego u graditelju
- * artefakta, koji ionako obradjuje profile sortirano. Time isti ulaz daje bajt-isti izlaz.
+ * Jednaki prioriteti kao pri sastavljanju pravila. Samostalni zapis samo
+ * popunjava prazninu, nikada ne nadjačava skupni zapis iste jedinice.
  */
 export function buildEvidenceIndex(
   draftFiles: Array<Record<string, unknown>>,
   sourceIndex: SourceIndex,
+  snapshotHashes: ReadonlyMap<string, string>,
 ): Record<string, ServedEvidenceEntry[]> {
-  const out: Record<string, ServedEvidenceEntry[]> = {};
+  const aggregate: AggregatedDraftFile[] = [];
+  const single: FanoutDraftFile[] = [];
   for (const file of draftFiles) {
-    const profiles = file?.profiles;
-    if (!profiles || typeof profiles !== 'object' || Array.isArray(profiles)) continue;
-    for (const [profileId, entries] of Object.entries(profiles as Record<string, unknown>)) {
-      if (!Array.isArray(entries)) continue;
-      const projected: ServedEvidenceEntry[] = [];
-      for (const entry of entries) {
-        const row = projectEvidenceEntry(entry, sourceIndex);
-        if (row) projected.push(row);
-      }
-      // Profil bez ijednog potpunog dokaza NE dobiva prazan niz: prazno polje u artefaktu
-      // izgledalo bi kao "provjereno pa nema dokaza", a istina je "nije bilo sto isporuciti".
-      if (projected.length) out[profileId] = projected;
+    if (file?.profiles && typeof file.profiles === 'object' && !Array.isArray(file.profiles)) {
+      aggregate.push({ profiles: file.profiles as AggregatedDraftFile['profiles'] });
+    } else if (typeof file?.profileId === 'string' && Array.isArray(file.entries)) {
+      single.push({ profileId: file.profileId, entries: file.entries });
+    }
+  }
+  const { profiles } = mergeDraftSources(aggregate, single);
+  const out: Record<string, ServedEvidenceEntry[]> = {};
+  for (const [id, entries] of Object.entries(profiles)) {
+    if (!Array.isArray(entries)) continue;
+    // Isti odlomak može sadržavati više odredbi. Ne izlaži sporni prored
+    // kroz dokaz za font dok se čeka odluka o primjenjivosti.
+    const disputed = new Set(entries.filter((e) => e?.status === 'needs-recheck').map((e) => text(e.quote)));
+    for (const entry of entries) {
+      if (!entry || !isRuleScored(entry) || !text(entry.sourcePage) || disputed.has(text(entry.quote))) continue;
+      const hash = snapshotHashes.get(text(entry.sourceId));
+      if (!hash || entry.verifiedHash !== hash) continue;
+      const row = projectEvidenceEntry(entry, sourceIndex);
+      if (row) (out[id] ??= []).push(row);
     }
   }
   return out;

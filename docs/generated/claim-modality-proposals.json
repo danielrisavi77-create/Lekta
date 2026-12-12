@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "rules": 2804,
-  "units": 1847,
+  "rules": 2802,
+  "units": 1845,
   "proposals": [
     {
       "sourceId": "adu-montaza-diplomski",
@@ -44736,66 +44736,6 @@
       ],
       "proposedModality": "directive",
       "proposedScope": "body",
-      "modalityMarks": [
-        "bare-indicative"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": false,
-      "reasons": []
-    },
-    {
-      "sourceId": "simet-pravilnik-studiranje",
-      "checkId": "line-spacing",
-      "sourcePage": "Prilog II, t.6 Izgled teksta (str. 45)",
-      "value": 1,
-      "quote": "Tekst se piše u Times New Roman 12, jednostruki prored, osim dijelova označenih sa * koji se pišu veličinom slova 14.",
-      "ruleCount": 1,
-      "profileIds": [
-        "simet-zavrsni"
-      ],
-      "ruleIds": [
-        "simet-zavrsni--line-spacing"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "bare-indicative"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": false,
-      "reasons": []
-    },
-    {
-      "sourceId": "simet-pravilnik-studiranje",
-      "checkId": "page-count",
-      "sourcePage": "Prilog II, cl. XI (str. 40)",
-      "value": {
-        "max": 30
-      },
-      "quote": "Završni rad, obima maksimalno 30 stranica pisanih u Times New Roman 12 na hrvatskom jeziku, jednostruki prored, ovjeren potpisom voditelja (i suvoditelja ako je imenovan) predaje se u Studentsku referadu.",
-      "ruleCount": 1,
-      "profileIds": [
-        "simet-zavrsni"
-      ],
-      "ruleIds": [
-        "simet-zavrsni--page-count"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "whole",
       "modalityMarks": [
         "bare-indicative"
       ],

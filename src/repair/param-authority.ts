@@ -123,6 +123,18 @@ export function resolveParams(
   return { params, source: 'profile' };
 }
 
+/**
+ * Stari panel može poslati povučenu vrijednost i nakon osvježenja registra.
+ * Prored vezan uz imenovano pravilo smije doći samo iz aktualnog profila
+ * ili njegove izričite mentorske iznimke. Opći zahtjevi nemaju taj oblik.
+ */
+export function staleSpacingRequest(
+  profileRef: string | null, ruleId: string, fixerId: string, source: ParamSource,
+): boolean {
+  return fixerId === 'line-spacing-fixer' && source === 'client' &&
+    !!profileRef && ruleId.startsWith(profileRef + '--');
+}
+
 /** Ima li ovaj profil ijedno pravilo s pecenom vrijednoscu (za dijagnostiku i testove). */
 export function hasParamAuthority(profileRef: string | null | undefined): boolean {
   return !!profileRef && !!PARAM_AUTHORITY[profileRef];

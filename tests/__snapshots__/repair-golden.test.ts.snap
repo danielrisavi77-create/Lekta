@@ -7,8 +7,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "applied": 4,
       "changelog": [
         {
-          "after": "Margine: gornja 2,50 cm, desna 2,50 cm, donja 2,50 cm, lijeva 3,00 cm",
-          "before": "Margine: gornja 2,50 cm, desna 2,50 cm, donja 2,50 cm, lijeva 2,50 cm",
+          "after": "Margine: lijeva 3,00 cm",
+          "before": "Margine: lijeva 2,50 cm",
         },
         {
           "after": "Format stranice: 21,00 cm x 29,70 cm",
@@ -47,10 +47,10 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
         "sectPr": [
           {
             "pgMar": {
-              "bottom": "1417",
+              "bottom": "1418",
               "left": "1701",
-              "right": "1417",
-              "top": "1417",
+              "right": "1418",
+              "top": "1418",
             },
             "pgNumType": null,
             "pgSz": {
@@ -329,8 +329,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "applied": true,
       "changelog": [
         {
-          "after": "Margine: gornja 2,50 cm, desna 2,50 cm, donja 2,50 cm, lijeva 3,00 cm",
-          "before": "Margine: gornja 2,50 cm, desna 2,50 cm, donja 2,50 cm, lijeva 2,50 cm",
+          "after": "Margine: lijeva 3,00 cm",
+          "before": "Margine: lijeva 2,50 cm",
         },
       ],
       "markers": {
@@ -357,10 +357,10 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
         "sectPr": [
           {
             "pgMar": {
-              "bottom": "1417",
+              "bottom": "1418",
               "left": "1701",
-              "right": "1417",
-              "top": "1417",
+              "right": "1418",
+              "top": "1418",
             },
             "pgNumType": null,
             "pgSz": {
@@ -1912,8 +1912,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "applied": 3,
       "changelog": [
         {
-          "after": "Margine: gornja 2,50 cm, desna 2,50 cm, donja 2,50 cm, lijeva 3,00 cm",
-          "before": "Margine: gornja 2,50 cm, desna 2,50 cm, donja 2,50 cm, lijeva 2,50 cm",
+          "after": "Margine: lijeva 3,00 cm",
+          "before": "Margine: lijeva 2,50 cm",
         },
         {
           "after": "Format stranice: 21,00 cm x 29,70 cm",
@@ -1948,10 +1948,10 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
         "sectPr": [
           {
             "pgMar": {
-              "bottom": "1417",
+              "bottom": "1418",
               "left": "1701",
-              "right": "1417",
-              "top": "1417",
+              "right": "1418",
+              "top": "1418",
             },
             "pgNumType": null,
             "pgSz": {
@@ -2191,8 +2191,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "applied": true,
       "changelog": [
         {
-          "after": "Margine: gornja 2,50 cm, desna 2,50 cm, donja 2,50 cm, lijeva 3,00 cm",
-          "before": "Margine: gornja 2,50 cm, desna 2,50 cm, donja 2,50 cm, lijeva 2,50 cm",
+          "after": "Margine: lijeva 3,00 cm",
+          "before": "Margine: lijeva 2,50 cm",
         },
       ],
       "markers": {
@@ -2219,10 +2219,10 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
         "sectPr": [
           {
             "pgMar": {
-              "bottom": "1417",
+              "bottom": "1418",
               "left": "1701",
-              "right": "1417",
-              "top": "1417",
+              "right": "1418",
+              "top": "1418",
             },
             "pgNumType": null,
             "pgSz": {
@@ -2328,12 +2328,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
   },
   "ffzg-filozofija-diplomski.docx": {
     "__kombinirano": {
-      "applied": 3,
+      "applied": 2,
       "changelog": [
-        {
-          "after": "Margine: gornja 2,50 cm, desna 2,50 cm, donja 2,50 cm, lijeva 2,50 cm",
-          "before": "Margine: gornja 2,50 cm, desna 2,50 cm, donja 2,50 cm, lijeva 2,50 cm",
-        },
         {
           "after": "izravno formatiranje uklonjeno u 170 odlomaka",
           "before": "Izravno formatiranje u tekstu",
@@ -2367,10 +2363,10 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
         "sectPr": [
           {
             "pgMar": {
-              "bottom": "1417",
-              "left": "1417",
-              "right": "1417",
-              "top": "1417",
+              "bottom": "1418",
+              "left": "1418",
+              "right": "1418",
+              "top": "1418",
             },
             "pgNumType": null,
             "pgSz": {
@@ -2382,6 +2378,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
         ],
       },
       "skipped": [
+        "margins-fixer-rule",
         "line-spacing-fixer-rule",
         "alignment-fixer-rule",
         "consistency-fixer-rule",
@@ -2630,59 +2627,19 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "params": "nema-stavke-za-ovaj-dokument",
     },
     "margins-fixer": {
-      "applied": true,
-      "changelog": [
-        {
-          "after": "Margine: gornja 2,50 cm, desna 2,50 cm, donja 2,50 cm, lijeva 2,50 cm",
-          "before": "Margine: gornja 2,50 cm, desna 2,50 cm, donja 2,50 cm, lijeva 2,50 cm",
-        },
-      ],
-      "markers": {
-        "directFormatting": {
-          "directLeftJc": 0,
-          "directLine": 167,
-          "runFonts": 176,
-          "runSz": 176,
-        },
-        "docDefaults": {
-          "ascii": "Times New Roman",
-          "hAnsi": "Times New Roman",
-          "sz": "24",
-        },
-        "footer": {
-          "footerRefs": 0,
-          "parts": [],
-        },
-        "normal": {
-          "jc": null,
-          "line": null,
-          "lineRule": null,
-        },
-        "sectPr": [
-          {
-            "pgMar": {
-              "bottom": "1417",
-              "left": "1417",
-              "right": "1417",
-              "top": "1417",
-            },
-            "pgNumType": null,
-            "pgSz": {
-              "h": "16840",
-              "w": "11907",
-            },
-            "titlePg": false,
-          },
-        ],
-      },
-      "noOpBitIdentican": false,
+      "applied": false,
+      "changelog": [],
+      "markers": null,
+      "noOpBitIdentican": true,
       "params": {
         "bottom": 2.5,
         "left": 2.5,
         "right": 2.5,
         "top": 2.5,
       },
-      "skipped": [],
+      "skipped": [
+        "margins-fixer-rule",
+      ],
     },
     "page-number-alignment-fixer": {
       "params": "nema-cilja-u-profilu",
@@ -17406,7 +17363,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "changelog": [
         {
           "after": "Margine: gornja 3,00 cm, desna 3,00 cm, donja 3,00 cm, lijeva 3,00 cm",
-          "before": "Margine: gornja 2,50 cm, desna 2,00 cm, donja 2,50 cm, lijeva 2,50 cm",
+          "before": "Margine: gornja 2,50 cm, desna 2,50 cm, donja 2,50 cm, lijeva 2,50 cm",
         },
         {
           "after": "Font: Times New Roman, Veličina: 12 pt; izravno formatiranje uklonjeno u 1 odlomaka",
@@ -17470,10 +17427,10 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
         "sectPr": [
           {
             "pgMar": {
-              "bottom": "1701",
-              "left": "1701",
-              "right": "1701",
-              "top": "1701",
+              "bottom": "1417",
+              "left": "1417",
+              "right": "1134",
+              "top": "1417",
             },
             "pgNumType": {
               "fmt": "lowerRoman",
@@ -18224,7 +18181,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "changelog": [
         {
           "after": "Margine: gornja 3,00 cm, desna 3,00 cm, donja 3,00 cm, lijeva 3,00 cm",
-          "before": "Margine: gornja 2,50 cm, desna 2,00 cm, donja 2,50 cm, lijeva 2,50 cm",
+          "before": "Margine: gornja 2,50 cm, desna 2,50 cm, donja 2,50 cm, lijeva 2,50 cm",
         },
       ],
       "markers": {
@@ -18251,10 +18208,10 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
         "sectPr": [
           {
             "pgMar": {
-              "bottom": "1701",
-              "left": "1701",
-              "right": "1701",
-              "top": "1701",
+              "bottom": "1417",
+              "left": "1417",
+              "right": "1134",
+              "top": "1417",
             },
             "pgNumType": null,
             "pgSz": {
@@ -19543,12 +19500,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
   },
   "ttf-diplomski-arial.docx": {
     "__kombinirano": {
-      "applied": 3,
+      "applied": 2,
       "changelog": [
-        {
-          "after": "Margine: gornja 2,50 cm, desna 2,50 cm, donja 2,50 cm, lijeva 2,50 cm",
-          "before": "Margine: gornja 2,50 cm, desna 2,50 cm, donja 2,50 cm, lijeva 2,50 cm",
-        },
         {
           "after": "Font: Arial, Veličina: 12 pt; izravno formatiranje uklonjeno u 137 odlomaka",
           "before": "Font: Times New Roman, Veličina: nije bilo postavljeno",
@@ -19582,10 +19535,10 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
         "sectPr": [
           {
             "pgMar": {
-              "bottom": "1417",
-              "left": "1417",
-              "right": "1417",
-              "top": "1417",
+              "bottom": "1418",
+              "left": "1418",
+              "right": "1418",
+              "top": "1418",
             },
             "pgNumType": null,
             "pgSz": {
@@ -19597,6 +19550,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
         ],
       },
       "skipped": [
+        "margins-fixer-rule",
         "line-spacing-fixer-rule",
         "alignment-fixer-rule",
         "consistency-fixer-rule",
@@ -19885,59 +19839,19 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "params": "nema-stavke-za-ovaj-dokument",
     },
     "margins-fixer": {
-      "applied": true,
-      "changelog": [
-        {
-          "after": "Margine: gornja 2,50 cm, desna 2,50 cm, donja 2,50 cm, lijeva 2,50 cm",
-          "before": "Margine: gornja 2,50 cm, desna 2,50 cm, donja 2,50 cm, lijeva 2,50 cm",
-        },
-      ],
-      "markers": {
-        "directFormatting": {
-          "directLeftJc": 0,
-          "directLine": 134,
-          "runFonts": 143,
-          "runSz": 143,
-        },
-        "docDefaults": {
-          "ascii": "Times New Roman",
-          "hAnsi": "Times New Roman",
-          "sz": "24",
-        },
-        "footer": {
-          "footerRefs": 0,
-          "parts": [],
-        },
-        "normal": {
-          "jc": null,
-          "line": null,
-          "lineRule": null,
-        },
-        "sectPr": [
-          {
-            "pgMar": {
-              "bottom": "1417",
-              "left": "1417",
-              "right": "1417",
-              "top": "1417",
-            },
-            "pgNumType": null,
-            "pgSz": {
-              "h": "16840",
-              "w": "11907",
-            },
-            "titlePg": false,
-          },
-        ],
-      },
-      "noOpBitIdentican": false,
+      "applied": false,
+      "changelog": [],
+      "markers": null,
+      "noOpBitIdentican": true,
       "params": {
         "bottom": 2.5,
         "left": 2.5,
         "right": 2.5,
         "top": 2.5,
       },
-      "skipped": [],
+      "skipped": [
+        "margins-fixer-rule",
+      ],
     },
     "page-number-alignment-fixer": {
       "params": "nema-cilja-u-profilu",

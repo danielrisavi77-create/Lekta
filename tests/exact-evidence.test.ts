@@ -52,6 +52,12 @@ describe('dokazna lupa: proizvodjac dokaza', () => {
     expect(got.pageLabel).toBe('str. 9 (odjeljak 2.4, tocke 1 i 2)');
   });
 
+  it('raniji sažetak popravka ne skriva potvrđen navod istog pravila', () => {
+    const short = entry({ status: 'verified', quote: null, source: null });
+    expect(only(buildExactEvidence([check], [issue], [short, entry()])).quote).toBe(entry().quote);
+    expect(buildExactEvidence([check], [issue], [entry({ status: 'advisory' })])).toEqual({});
+  });
+
   it('bez doslovnog citata nema dokaza', () => {
     expect(buildExactEvidence([check], [issue], [entry({ quote: null })])).toEqual({});
     expect(buildExactEvidence([check], [issue], [entry({ quote: '   ' })])).toEqual({});

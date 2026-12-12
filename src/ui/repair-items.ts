@@ -37,6 +37,8 @@ export interface AnalyzedCheck {
   title: string;
   status: string;
   max: number;
+  /** Margine tijela odgovaraju. Odstupa samo zasebna naslovnica. */
+  coverOnly?: boolean;
 }
 
 // checkId -> naslov checka (za korelaciju "je li prekrseno"). Dijeljeni izvor istine je
@@ -207,6 +209,7 @@ export function buildRepairableItems(
 ): RepairableItem[] {
   const out: RepairableItem[] = [];
   for (const e of ruleEntries) {
+    if (e.checkId === 'margins' && findCheckForDimension(checks, 'margins')?.coverOnly) continue;
     const isRecommended = e.recommended === true && e.status === 'advisory';
     const isRequired = e.autoFixable === true && e.status === 'verified';
     if ((!isRecommended && !isRequired) || !e.fixerId || !e.checkId) continue;
@@ -562,15 +565,21 @@ export function pageNumberingRepairableItem(result: any, profile: any): Repairab
   );
   if (!detectable) return [];
   const checks: AnalyzedCheck[] = result?.checks ?? [];
-  const violated = isViolated('page-number-start', checks) || isViolated('page-number-scheme', checks);
+  // Pocetak od Uvoda ne propisuje rimsku numeraciju prednjih listova ni priloga.
+  const scheme = profile.checkPageNumberScheme === true;
+  const intro = targets.find((t) => t.fmt === 'decimal' && t.start === 1);
+  if (!intro) return [];
+  const section = result.details.sections[intro.sectionIndex];
+  if (!scheme && (!section?.hasAnyPageField || (section.pageNumbering?.format && section.pageNumbering.format !== 'decimal'))) return [];
+  const violated = isViolated('page-number-start', checks) || (scheme && isViolated('page-number-scheme', checks));
   return [
     {
       ruleId: 'page-numbering-universal',
       fixerId: 'page-numbering-fixer',
-      label: 'Numeriranje stranica od Uvoda (rimski/arapski)',
-      params: { targets },
+      label: scheme ? 'Numeriranje stranica od Uvoda (rimski/arapski)' : 'Numeriranje od 1 u sekciji Uvoda',
+      params: { targets: scheme ? targets : [intro] },
       violated,
-      matchKeys: [CHECK_TITLE['page-number-start'], CHECK_TITLE['page-number-scheme']],
+      matchKeys: scheme ? [CHECK_TITLE['page-number-start'], CHECK_TITLE['page-number-scheme']] : [CHECK_TITLE['page-number-start']],
     },
   ];
 }

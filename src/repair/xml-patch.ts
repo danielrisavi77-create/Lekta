@@ -21,6 +21,8 @@
 // pa je rizik realno ogranicen na rucno/adversarijalno sastavljen docx, ne na prave studentske
 // radove. Puno rjesenje (kontekst navodnika kroz cijelu datoteku) je izvan opsega Faze 2.
 
+import { elementTokens } from './ooxml-child-order.ts';
+import { TITLE_PAGE_MAX_PARAGRAPHS } from '../shared/cover-section.ts';
 import { resolveTarget } from './target-constraint.ts';
 import { balancedRanges, readRunProperty } from './run-level.ts';
 import { displayedLatinFont, footnoteRunPattern } from './footnote-run.ts';
@@ -43,32 +45,61 @@ export interface PatchResult {
 
 const NO_OP: PatchResult = { xml: '', applied: false, before: {}, after: {}, found: {} };
 
-// Krpa imenovane atribute u SVIM pojavama ciljanog taga (analyzeDocx provjerava
-// margine/format preko SVIH w:sectPr sekcija, pa i popravak mora pogoditi svaku;
-// naslovnica s vlastitim sectPr je standard u tezama). Tag se prepoznaje po
-// otvarajucem obliku, i self-closing (<w:pgMar .../>) i obicnom (<w:pgMar ...>),
-// jer atributi u OOXML-u zive iskljucivo u otvarajucem tagu. before/after biljeze
-// prvu promijenjenu vrijednost po atributu (za citljiv changelog).
+// Samo izravna djeca aktivnih sekcija. Povijest revizija i tekstualni okviri
+// nisu postavke stranice. Brojimo i sekcije koje nemaju vlastiti pgMar.
+function pageTags(xml: string, name: 'w:pgMar' | 'w:pgSz', protectCover: boolean) {
+  const tags: { index: number; end: number; section: number }[] = [];
+  const parents: string[] = [];
+  let paragraphs = 0;
+  let sections = 0;
+  let cover = false;
+  let activeDepth = -1;
+  for (const token of elementTokens(xml)) {
+    const { depth, closing, selfClosing, index, end } = token;
+    if (depth < 0 || depth > parents.length) return [];
+    parents.length = depth;
+    if (closing) {
+      if (depth === activeDepth) activeDepth = -1;
+      continue;
+    }
+    const parent = parents[depth - 1];
+    if (token.name === 'w:p' && !parents.includes('w:txbxContent') && !parents.includes('w:del')) paragraphs++;
+    if (token.name === 'w:sectPr' && (depth === 0 || parent === 'w:body' ||
+        (parent === 'w:pPr' && parents[depth - 2] === 'w:p' &&
+         !parents.some((p) => p === 'w:txbxContent' || p === 'w:del' || p === 'w:tbl' || p === 'w:sectPrChange')))) {
+      if (!sections) cover = parent === 'w:pPr' && paragraphs <= TITLE_PAGE_MAX_PARAGRAPHS;
+      sections++;
+      activeDepth = selfClosing ? -1 : depth;
+    }
+    if (activeDepth >= 0 && depth === activeDepth + 1 && token.name === name) tags.push({ index, end, section: sections });
+    if (!selfClosing) parents.push(token.name);
+  }
+  return protectCover && cover && sections > 1 ? tags.filter((t) => t.section !== 1) : tags;
+}
+
 function patchTagAttributes(
   xml: string,
-  tagPattern: RegExp,
+  name: 'w:pgMar' | 'w:pgSz',
   // Fiksna mapa atributa, ili funkcija koja je racuna PO TAGU (null = preskoci ovaj tag).
   // Per-tag varijanta postoji zbog sekcija: polozeni prilog treba ISTI format papira, ali sa
   // zamijenjenim stranicama, pa mu se ne smiju upisati uspravne dimenzije.
   attrUpdates: Record<string, string> | ((tag: string) => Record<string, string> | null),
+  protectCover = false,
 ): PatchResult {
-  const globalPattern = new RegExp(tagPattern.source, 'g');
   const before: Record<string, string> = {};
   const after: Record<string, string> = {};
   const found: Record<string, boolean> = {};
   let changed = false;
 
-  const newXml = xml.replace(globalPattern, (tag) => {
+  let newXml = '';
+  let last = 0;
+  for (const { index, end } of pageTags(xml, name, protectCover)) {
+    const tag = xml.slice(index, end);
     const updates = typeof attrUpdates === 'function' ? attrUpdates(tag) : attrUpdates;
-    if (!updates) return tag;
+    if (!updates) continue;
     let out = tag;
     for (const [attr, newValue] of Object.entries(updates)) {
-      const attrRegex = new RegExp(`(${escapeRegex(attr)}=")([^"]*)(")`);
+      const attrRegex = new RegExp(`(\\s${escapeRegex(attr)}=")([^"]*)(")`);
       const attrMatch = out.match(attrRegex);
       if (!attrMatch) continue; // atribut ne postoji na ovom tagu, ne izmisljaj ga
       found[attr] = true;
@@ -84,8 +115,12 @@ function patchTagAttributes(
       out = out.replace(attrRegex, (_m, p1: string, _old: string, p3: string) => p1 + escapedValue + p3);
       changed = true;
     }
-    return out;
-  });
+    if (out !== tag) {
+      newXml += xml.slice(last, index) + out;
+      last = end;
+    }
+  }
+  newXml += xml.slice(last);
 
   if (!changed) return { ...NO_OP, xml, found };
   return { xml: newXml, applied: true, before, after, found };
@@ -105,31 +140,35 @@ function escapeXmlAttr(s: string): string {
 export function patchMargins(
   documentXml: string,
   marginsTwips: Partial<Record<'top' | 'right' | 'bottom' | 'left', number>>,
-  opts: { minimum?: boolean } = {},
+  opts: { minimum?: boolean; protectCover?: boolean } = {},
 ): PatchResult {
   const attrUpdates: Record<string, string> = {};
   if (marginsTwips.top !== undefined) attrUpdates['w:top'] = String(marginsTwips.top);
   if (marginsTwips.right !== undefined) attrUpdates['w:right'] = String(marginsTwips.right);
   if (marginsTwips.bottom !== undefined) attrUpdates['w:bottom'] = String(marginsTwips.bottom);
   if (marginsTwips.left !== undefined) attrUpdates['w:left'] = String(marginsTwips.left);
-  if (!opts.minimum) return patchTagAttributes(documentXml, /<w:pgMar\b[^>]*\/?>/, attrUpdates);
   /**
    * Propis "NAJMANJE X cm" (`marginsMinimum`): svaka strana SVAKE sekcije dize se samo ako je ispod
    * najmanje vrijednosti. Do 2026-11-29 su se propisane margine upisivale kao tocne, pa je lijeva
    * margina od 3,5 cm (prihvacena u analizi) spustana na 2,5, a polozena ili naslovna sekcija sa
    * sirim rubovima gubila ih je.
    */
-  return patchTagAttributes(documentXml, /<w:pgMar\b[^>]*\/?>/, (tag) => {
+  return patchTagAttributes(documentXml, 'w:pgMar', (tag) => {
     const updates: Record<string, string> = {};
     for (const [attr, value] of Object.entries(attrUpdates)) {
-      const current = new RegExp(`${escapeRegex(attr)}="(-?\\d+)"`).exec(tag)?.[1];
-      // Nepoznata ili nebrojcana zatecena vrijednost: isti ishod kao tocno pravilo (upisi najmanju).
-      if (current === undefined || resolveTarget(Number(current), { kind: 'min', value: Number(value) }) !== null) {
-        updates[attr] = value;
-      }
+      const raw = new RegExp(`\\s${escapeRegex(attr)}="([^"]*)"`).exec(tag)?.[1];
+      // Nepoznata vrijednost nije dokaz da je rub preuzak.
+      if (raw === undefined || !/^[+-]?\d+$/.test(raw.trim())) continue;
+      const current = Number(raw);
+      // Pri pretvorbi iz centimetara 2,5 cm daje 1417 ili 1418 twipa.
+      // Zatečeni zapis označava da smo našli rub čak i kad ne treba promjenu.
+      const change = opts.minimum
+        ? resolveTarget(current, { kind: 'min', value: Number(value) }) !== null
+        : Math.abs(current - Number(value)) > 1;
+      updates[attr] = change ? value : raw;
     }
     return Object.keys(updates).length ? updates : null;
-  });
+  }, opts.protectCover);
 }
 
 // Tolerancija za prepoznavanje "ista stranica, druga orijentacija" (~0,7 cm u twipsima). Namjerno
@@ -163,7 +202,7 @@ export function patchPaperSize(documentXml: string, sizeTwips: { w: number; h: n
   // Polozena sekcija dobiva ISTI format papira, samo sa zamijenjenim stranicama. Time se rjesavaju
   // oba kvara odjednom: prilog ostaje polozen (uspravljanje bi razbilo siroku tablicu), ali mu se
   // format ispravlja (prije je ostajao npr. Letter jer smo takvu sekciju preskakali u cijelosti).
-  return patchTagAttributes(documentXml, /<w:pgSz\b[^>]*\/?>/, (tag) =>
+  return patchTagAttributes(documentXml, 'w:pgSz', (tag) =>
     isIntentionalLandscape(tag, sizeTwips)
       ? { 'w:w': String(sizeTwips.h), 'w:h': String(sizeTwips.w) }
       : { 'w:w': String(sizeTwips.w), 'w:h': String(sizeTwips.h) });

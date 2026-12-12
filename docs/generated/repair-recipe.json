@@ -4188,13 +4188,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -5864,13 +5864,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -10359,13 +10359,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "toc-field-universal",
@@ -12865,13 +12865,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -15191,13 +15191,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -18010,13 +18010,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -18621,13 +18621,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -20111,13 +20111,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -23671,13 +23671,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -23788,13 +23788,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -23927,13 +23927,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -24602,13 +24602,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -25832,13 +25832,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -28250,13 +28250,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -30876,13 +30876,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "toc-field-universal",
@@ -34000,13 +34000,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -34606,13 +34606,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -34723,13 +34723,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -35314,13 +35314,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -35407,13 +35407,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -37075,13 +37075,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "toc-field-universal",
@@ -37661,13 +37661,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "toc-field-universal",
@@ -37853,13 +37853,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "toc-field-universal",
@@ -38631,13 +38631,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -39748,13 +39748,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -40100,13 +40100,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -41076,24 +41076,6 @@
         "target": "12 pt",
         "params": {
           "fontSizePt": 12
-        },
-        "source": {
-          "id": "simet-pravilnik-studiranje",
-          "title": "Pravilnik o studiranju na preddiplomskim studijima i diplomskom studiju Metalurskog fakulteta (Prilog II: Naputak o zavrsnom radu)",
-          "url": "https://arhiva.simet.hr/vidik.simet.hr/simet/hr/nastava/osnovna-pravila-studiranja/pravilnik-o-studiranju/Pravilnik%20o%20studiranju%20na%20preddiplomskim%20i%20diplomskom%20studiju%20Metalurskog%20fakulteta.pdf"
-        },
-        "sourcePage": "Prilog II, t.6 Izgled teksta (str. 45)",
-        "authority": "program-page",
-        "lastVerified": "2026-07-16"
-      },
-      {
-        "ruleId": "simet-zavrsni--line-spacing",
-        "fixerId": "line-spacing-fixer",
-        "label": "Prored (jednostruki)",
-        "scope": "profil",
-        "target": "prored 1",
-        "params": {
-          "multiplier": 1
         },
         "source": {
           "id": "simet-pravilnik-studiranje",
@@ -42127,13 +42109,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -48520,13 +48502,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -56585,13 +56567,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -56721,13 +56703,13 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
-        "ruleId": "page-numbering-universal / section-insert-intro",
-        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "ruleId": "page-numbering-universal",
+        "fixerId": "page-numbering-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji."
       },
       {
         "ruleId": "empty-paragraphs-universal",

@@ -197,6 +197,54 @@
       "lastVerified": "2026-07-27",
       "confirmedVia": "ai-1pass-batch",
       "verifiedHash": "d6e5f7a64404b213ea7d86d24dfa486aeacbe8ae26f5d8f27f65f3a4938d824e"
+    },
+    {
+      "ruleId": "vss-zavrsni--page-number-start-at-intro",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "page-number-start-at-intro",
+      "value": true,
+      "category": "format",
+      "label": "Numeriranje počinje od Uvoda",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vss-upute-zavrsni-2023",
+      "sourcePage": null,
+      "quote": "Numeracija stranica započinje s uvodom počevši od broja 1 do kraja rada.",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null
+    },
+    {
+      "ruleId": "vss-zavrsni--required-sections",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "required-sections",
+      "value": [
+        {
+          "key": "integrity",
+          "label": "Izjava o akademskoj čestitosti",
+          "terms": [
+            "izjava o akademskoj cestitosti"
+          ]
+        }
+      ],
+      "category": "structure",
+      "label": "Izjava o akademskoj čestitosti",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vss-upute-zavrsni-2023",
+      "sourcePage": null,
+      "quote": "U radu mora biti umetnuta Izjava o akademskoj čestitosti.",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null
     }
   ]
 }

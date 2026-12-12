@@ -14,7 +14,15 @@
  * dolaze iz repair-map.json u ISTOM zapisu (jedan RTT, jedan rate-limit bucket).
  */
 
-import type { ServedEvidenceEntry } from './evidence-projection.ts';
+export interface ServedEvidenceEntry {
+  ruleId: string;
+  checkId: string;
+  quote: string;
+  /** Doslovna formulacija iz izvora ("str. 9, odjeljak 2.4"), nikad izveden broj. */
+  sourcePage: string | null;
+  sourceId: string;
+  source: { id: string; title: string; url: string };
+}
 
 export const PROFILE_RULES_CONTRACT_V = 1 as const;
 
@@ -49,6 +57,20 @@ export interface ProfileRulesResponseV1 {
   datasetVersion: string;
   profile: Record<string, unknown>;
   repairEntries: unknown[];
+  evidenceEntries?: ServedEvidenceEntry[];
+}
+
+/** Odgovor za jedan profil. ETag i interne oznake ostaju na poslužitelju. */
+export function profileRulesResponse(profileId: string, entry: ProfileRulesServedEntry, datasetVersion: string): ProfileRulesResponseV1 {
+  return {
+    v: PROFILE_RULES_CONTRACT_V,
+    profileId,
+    verifiedAt: typeof entry.profile.verifiedAt === 'string' ? entry.profile.verifiedAt : null,
+    datasetVersion,
+    profile: entry.profile,
+    repairEntries: entry.repairEntries,
+    ...(entry.evidenceEntries?.length ? { evidenceEntries: entry.evidenceEntries } : {}),
+  };
 }
 
 /** Projekcija heavy profila na isporucena polja (vidi zaglavlje). */
@@ -128,7 +150,11 @@ export function buildProfileRulesArtifact(
     if (!id) throw new Error('[profile-rules-contract] profil bez id polja u izvoru istine');
     const profile = selectServedProfileFields(full);
     const repairEntries = attachSourceRefs(Array.isArray(repairMap[id]) ? repairMap[id] : [], sourceIndex);
-    const evidenceEntries = evidenceIndex?.[id];
+    // Pravilo može biti povezano s uputom za drugu razinu rada. Bez podudaranja
+    // s izvorom ovoga profila nema dovoljno dokaza za oznaku provjerenog navoda.
+    const urls = new Set((Array.isArray(full.sources) ? full.sources : []).map((s) => typeof s === 'string' ? s : s?.url));
+    const matching = evidenceIndex?.[id]?.filter((row) => urls.has(row.source.url));
+    const evidenceEntries = matching?.length ? matching : undefined;
     // Dokaz ULAZI u etag. Bez toga bi klijent s vazecim etagom dobio 304 i zadrzao STARI dokaz uz
     // nova pravila, sto je gore od izostanka dokaza: navod bi se prikazivao uz pravilo koje ga
     // vise ne propisuje.
