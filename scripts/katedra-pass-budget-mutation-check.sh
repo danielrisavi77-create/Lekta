@@ -133,4 +133,8 @@ mutate 'v3 s defaultom je dvoznacan' 'FAIL preopterecenje nije jednoznacno' \
   p_project_id uuid default null
 ) returns jsonb"
 
+mutate 'brisanje projekta brise rezervacije' 'FAIL brisanje projekta resetira zastitu od zloupotrebe' \
+  "references public.academic_projects(id) on delete set null;" \
+  "references public.academic_projects(id) on delete cascade;"
+
 echo 'katedra-pass-budget-mutation-check: sve mutacije uhvacene'

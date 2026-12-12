@@ -33,6 +33,7 @@ const mutanti: Array<[string, string, string, string[]]> = [
   ['v3-default', '  p_project_id uuid\n) returns jsonb', '  p_project_id uuid default null\n) returns jsonb', ['preopterecenje']],
   ['tudi-pass', 'r.request_id = b.request_id and r.pass_entitlement_id is not null', 'r.request_id = b.request_id and r.pass_entitlement_id = pass.id', ['tudi Pass']],
   ['zastarjela-procjena', "when r.status = 'reserved' and r.created_at >= now() - interval '24 hours'\n        then r.estimated_charge", "when r.status = 'reserved' then r.estimated_charge", ['zastarjela procjena']],
+  ['kaskada-projekta', 'references public.academic_projects(id) on delete set null;', 'references public.academic_projects(id) on delete cascade;', ['kaskada projekta']],
   ['klijent-execute', 'grant execute on function public.katedra_pass_spent(uuid)\n  to service_role;', 'grant execute on function public.katedra_pass_spent(uuid)\n  to service_role, authenticated;', ['klijentski grant']],
 ];
 

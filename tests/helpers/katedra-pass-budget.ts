@@ -31,6 +31,7 @@ export function passBudgetProblems(source: string): string[] {
   if (!/if daily_charge \+ p_estimated_charge > 100000 then\s+return jsonb_build_object\('status', 'rate'\);/.test(legacy)) problems.push('stari strop');
   if (!/r\.pass_entitlement_id is null/.test(daily)) problems.push('dnevni bez Passa');
   if (/p_project_id uuid\s+default\b/.test(text)) problems.push('preopterecenje');
+  if (!/add column if not exists project_id uuid references public\.academic_projects\(id\) on delete set null;/.test(text)) problems.push('kaskada projekta');
   if (!/r\.request_id = b\.request_id and r\.pass_entitlement_id is not null/.test(spent)) problems.push('tudi Pass');
   if (!/r\.status = 'reserved' and r\.created_at >= now\(\) - interval '24 hours'/.test(spent)) problems.push('zastarjela procjena');
 

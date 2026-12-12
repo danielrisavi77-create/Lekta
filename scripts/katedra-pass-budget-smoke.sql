@@ -295,6 +295,25 @@ select pg_temp.expect_error($q$select public.katedra_reserve_request('11111111-1
 select pg_temp.expect_error($q$select public.katedra_reserve_request('11111111-1111-4111-8111-111111111111', 'x', -1, 'aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa1')$q$,
   '22023', 'negativna procjena');
 
+-- 8b. Brisanje vlastitog projekta ne brise povijest zastite od zloupotrebe: rezervacije ostaju
+--     (project_id postaje null) i minutno ogranicenje i dalje grize na novom projektu.
+do $$
+declare r jsonb; n_before integer; n_after integer;
+begin
+  select count(*) into n_before from public.katedra_request_reservations
+    where user_id = '22222222-2222-4222-8222-222222222222';
+  delete from public.academic_projects where id = 'bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb1';
+  select count(*) into n_after from public.katedra_request_reservations
+    where user_id = '22222222-2222-4222-8222-222222222222';
+  insert into public.academic_projects (id, user_id) values
+    ('bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb2', '22222222-2222-4222-8222-222222222222');
+  r := public.katedra_reserve_request('22222222-2222-4222-8222-222222222222', 'k-10', 1, 'bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb2');
+  if n_after <> n_before or n_before = 0 or r ->> 'status' <> 'rate' then
+    raise exception 'FAIL brisanje projekta resetira zastitu od zloupotrebe: % -> %, %', n_before, n_after, r;
+  end if;
+  raise notice 'ok: brisanje projekta ne resetira concurrency, rate ni dnevni strop';
+end $$;
+
 -- 9. Istekli i refundirani Pass ne daju proracun: projekt pada na dnevni strop.
 do $$
 declare r jsonb;

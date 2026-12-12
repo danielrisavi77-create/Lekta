@@ -44,8 +44,12 @@ alter table public.katedra_pass_budgets enable row level security;
 revoke all on table public.katedra_pass_budgets from public, anon, authenticated;
 grant all privileges on table public.katedra_pass_budgets to service_role;
 
+-- on delete set null, NE cascade: korisnik smije obrisati vlastiti projekt (0035, 0038), a
+-- rezervacije su povijest zastite od zloupotrebe (concurrency, rate, dnevni strop). Kaskada bi
+-- brisanjem i ponovnim stvaranjem projekta resetirala ta ogranicenja. Brisanje racuna (0212)
+-- ih i dalje brise izravno po user_id.
 alter table public.katedra_request_reservations
-  add column if not exists project_id uuid references public.academic_projects(id) on delete cascade;
+  add column if not exists project_id uuid references public.academic_projects(id) on delete set null;
 alter table public.katedra_request_reservations
   add column if not exists pass_entitlement_id uuid references public.entitlements(id) on delete set null;
 
