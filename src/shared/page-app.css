@@ -1423,9 +1423,14 @@ a.ks-red-btn:hover{color:#F7F3E8}
 .mw-list{display:flex;flex-direction:column;gap:10px;margin-top:18px}
 .mw-note{color:var(--muted);margin:0 0 12px;max-width:62ch}
 .mw-item{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
-.mw-item-name{font-weight:600;color:var(--text);text-decoration:none}
+.mw-item-name{font-weight:600;color:var(--paper-ink);text-decoration:none;overflow-wrap:anywhere;min-width:0}
+.mw-item :is(a,button):focus-visible{outline:2px solid var(--paper-ink);outline-offset:3px}
+.mw-remove{margin-inline-start:auto;min-height:44px;background:transparent;border:1px solid var(--paper-muted);border-radius:6px;color:var(--paper-ink);font:inherit;font-size:.84rem;padding:6px 12px;cursor:pointer}
+.mw-remove:hover{background:var(--paper-ink);color:var(--paper)}
+.mw-error{flex-basis:100%;color:var(--paper-ink)}
+.mw-error:empty{display:none}
 a.mw-item-name:hover{text-decoration:underline}
-.mw-item-meta{color:var(--muted);font-size:.86rem}
+.mw-item-meta{color:var(--paper-muted);font-size:.86rem}
 
 /* TRAKA S BROJKAMA na `/saznaj-vise/`. Preseljena s ulaza `/` 2026-09-06: ondje je konkurirala
    jedinoj radnji ekrana, a ovdje je na mjestu, jer stranica i postoji da objasni opseg.

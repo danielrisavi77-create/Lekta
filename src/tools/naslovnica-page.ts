@@ -14,7 +14,7 @@ import { ZAGREB_CATALOG } from '../catalog/catalog-loader';
 import { selectTemplate, TITLE_PAGE_TEMPLATES, ensureTemplatesHeavy, templatesHeavyLoaded, type TemplateSelection } from '../title-pages/template-loader';
 import { workTypeLabel } from '../config/config-loader';
 import { parseTitlePageParams, serializeTitlePageParams } from '../title-pages/title-page-params';
-import { readFacultyContext, saveFacultyContext } from './faculty-context';
+import { readFacultyContext, saveFacultyContext, offerWorkspaceProfile } from './faculty-context';
 import { defaultWorkTypeForProgram } from '../ui/work-selection';
 import type { WorkType } from '../profiles/profile-schema';
 import { renderTemplateSheet } from '../title-pages/render-sheet';
@@ -392,9 +392,7 @@ function applyUrlParams() {
 
 /** Prefill kaskade iz dijeljenog fakultetskog konteksta (samo ako ?fakultet= nije vec nesto
  *  postavio preko applyUrlParams - eksplicitni link uvijek ima prednost). */
-function applyFacultyContext(): void {
-  if ($('#tp-unit')?.value) return;
-  const ctx = readFacultyContext();
+function applyFacultyContext(ctx = readFacultyContext()): void {
   if (!ctx.unitId) return;
   const inst = ZAGREB_CATALOG.find((i) => i.units.some((u) => u.id === ctx.unitId));
   if (!inst) return;
@@ -458,8 +456,15 @@ function init() {
   populateUnits('');
   populatePrograms('');
   applyUrlParams();
-  applyFacultyContext();
+  if (!$('#tp-unit')?.value) applyFacultyContext();
   applySharedDraft();
+  offerWorkspaceProfile($('#tp-unit'), (id) => ZAGREB_CATALOG.some((i) => i.units.some((u) => u.id === id)), (ctx) => {
+    if (studyAuto) { $(FIELDS.study).value = ''; studyAuto = false; }
+    applyFacultyContext(ctx);
+    syncUrl();
+    persistFacultyContext();
+    render();
+  });
 
   for (const sel of Object.values(FIELDS)) {
     const el = $(sel);

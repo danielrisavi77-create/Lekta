@@ -65,7 +65,9 @@ export function renderView(stanje: WizardState, doc: Document = document): void 
   }
   if (korak !== null) doc.getElementById('wizardView')?.setAttribute('data-step', korak);
   renderRail(phaseFor(stanje), doc);
-  setSiteChromeStage(doc, stanje === 'rezultat' ? 'findings' : stanje === 'popravak' ? 'plan' : 'scanning');
+  // Radni prostor ima vlastite tri faze. Ulazak u nalaze nije početak plaćanja.
+  const vlastitaTraka = doc.querySelector('.wizard-rail [data-rail]');
+  setSiteChromeStage(doc, vlastitaTraka ? 'scanning' : stanje === 'rezultat' ? 'findings' : stanje === 'popravak' ? 'plan' : 'scanning');
   trenutno = stanje;
 }
 

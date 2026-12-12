@@ -279,6 +279,12 @@ describe('jedina primarna analiza: aktualni profil, dupli klik i neovisni docgat
           const unit = doc.getElementById('unitSelect') as HTMLSelectElement;
           unit.value = unit.value === 'fer' ? 'fpzg' : 'fer';
           unit.dispatchEvent(new Event('change', { bubbles: true }));
+          const program = doc.getElementById('programSelect') as HTMLSelectElement;
+          expect(program.value).toBe('');
+          const odabir = [...program.options].find((o) => o.value.includes(unit.value === 'fer' ? 'Računarstvo' : 'Politologija'));
+          expect(odabir).toBeDefined();
+          program.value = odabir!.value;
+          program.dispatchEvent(new Event('change', { bubbles: true }));
         }
         await settle();
         const expected = readSelectionIds(doc);

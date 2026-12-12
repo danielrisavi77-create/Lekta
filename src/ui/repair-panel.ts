@@ -17,7 +17,7 @@ import { renderRepairLedgerModal, type AdvancedFormDescriptor } from './repair-p
 import type { Check } from '../scoring/checks';
 import { repairCeiling } from './result-readiness';
 import { detectPassRegressions, dropStaleFieldRegressions, splitTemplateFillRegressions } from '../analysis/repair-regression';
-import { DEEP_CAPABLE } from '../repair/default-selection';
+import { DEEP_CAPABLE, selectedByDefault } from '../repair/default-selection';
 import { summarizeRepairOutcome, describeRepairOutcome, type RepairOutcome } from '../repair/repair-outcome';
 import { trackRepairResultOk } from '../analytics/repair-result';
 
@@ -522,7 +522,7 @@ export function buildRepairItemList(items: readonly RepairableItem[], copy: Repa
     li.className = 'lekta-repair-panel__item';
     li.dataset.ruleId = item.ruleId;
     const badgeText = item.recommended ? 'Preporučeno' : isViolated ? 'Možemo ovo popraviti umjesto tebe' : 'Uskladi s profilom';
-    li.innerHTML = `<label><input type="checkbox" ${isViolated ? 'checked' : ''} data-idx="${idx}" /><span>${escapeHtml(item.label)}</span></label><span class="lekta-repair-panel__badge">${badgeText}</span>`;
+    li.innerHTML = `<label><input type="checkbox" ${selectedByDefault(item) ? 'checked' : ''} data-idx="${idx}" /><span>${escapeHtml(item.label)}</span></label><span class="lekta-repair-panel__badge">${badgeText}</span>`;
     list.appendChild(li);
   });
   return list;

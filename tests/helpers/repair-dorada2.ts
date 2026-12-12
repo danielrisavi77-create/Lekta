@@ -13,7 +13,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { analyzeFixture, resolveProfile } from '../../src/analysis/golden-entry';
 import { buildAllRepairableItems } from '../../src/ui/repair-item-assembly';
-import { buildDefaultRepairRequests } from '../../src/repair/default-selection';
+import { confirmedRepairRequests } from './confirmed-repair-requests';
 import { ensureRepairMapHeavy, repairEntriesFor } from '../../src/profiles/profile-runtime-maps';
 import { extractBodyParagraphs } from '../../src/analysis/typography-structure';
 import { readZip } from '../../src/repair/zip-codec';
@@ -35,7 +35,7 @@ type ApplyFixers = (bytes: Uint8Array, requests: FixerRequest[]) => Promise<{ do
 async function requestsFor(bytes: Uint8Array, profileId: string, name: string): Promise<FixerRequest[]> {
   const result: any = await analyzeFixture(new File([bytes], name, { type: MIME }), { profileId } as never);
   const items = buildAllRepairableItems({ result, profile: resolveProfile(profileId), entries: repairEntriesFor(profileId), titleTemplate: null } as never);
-  return buildDefaultRepairRequests(items);
+  return confirmedRepairRequests(items, ['toc-field-fixer', 'field-integrity-fixer']);
 }
 
 const FULL_CHAIN_CASES = [

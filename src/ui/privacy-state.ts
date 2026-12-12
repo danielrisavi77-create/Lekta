@@ -47,7 +47,7 @@ export function privacyPrijelazHtml(esc: (v: string) => string): string {
   return '<div class="pv-prijelaz" data-privacy-prijelaz>'
     + '<p class="pv-prijelaz__naslov">' + esc(s.znacka) + '</p>'
     + '<p class="pv-prijelaz__tijelo">Popravak radi na Lektinom poslužitelju, pa se dokument za taj '
-    + 'korak šalje i ostaje spremljen u <strong>Moji popravci</strong> dok ga ne obrišeš. '
+    + 'korak šalje. Izvorna i popravljena kopija ostaju u <strong>Moji popravci</strong> dok ih ne obrišeš. Na anonimnom računu automatski se brišu nakon 30 dana. '
     + '<strong>Original na tvom uređaju se ne mijenja</strong>: vraća se nova kopija, a ti biraš '
     + 'hoćeš li je zadržati. Besplatna analiza i dalje radi lokalno.</p>'
     + '</div>';

@@ -186,7 +186,7 @@ function primaryButtonLabel(action: ResultsCockpitAction | null): string {
  * dvije razlicite stvari i obje pripadaju ovom listu; opseg ide u ogradu ispod.
  */
 function eyebrowHtml(model: VisualResultModel): string {
-  const dijelovi = [model.header.documentName, model.header.profile, model.authority.label]
+  const dijelovi = [model.header.documentName, model.header.profile ? 'Odabrani profil · ' + model.header.profile : '', model.authority.label]
     .filter((v): v is string => typeof v === 'string' && v.trim().length > 0)
     .map((v) => escapeHtml(v));
   return `<p class="cockpit-eyebrow" data-cockpit-eyebrow>${dijelovi.join(' · ')}</p>`;
@@ -243,11 +243,15 @@ function inspectionLimitHtml(model: VisualResultModel): string {
  */
 function marksHtml(model: VisualResultModel): string {
   const potvrden = model.header.profileConfirmed;
-  const natpis = potvrden ? 'Profil potvrđen' : 'Profil nije potvrđen';
+  const natpis = potvrden ? 'Izvori pravila potvrđeni' : 'Provjeri izvore pravila';
+  const dokaz = model.header.evidenceClaim;
+  const opis = dokaz?.proof === 'direct' ? 'Popravak je testiran na ovom profilu'
+    : dokaz?.proof === 'inherited' ? 'Dokaz o popravku preuzet je sa srodnog profila' : dokaz?.label;
   return '<p class="cockpit-marks">'
     + `<span class="cockpit-mark${potvrden ? ' cockpit-mark--confirmed' : ''}">`
     + `<span aria-hidden="true">${potvrden ? '✓' : 'ℹ'}</span> ${escapeHtml(natpis)}</span>`
-    + claimBadgeHtml(model.header.evidenceClaim, escapeHtml)
+    + claimBadgeHtml(dokaz, escapeHtml)
+    + (opis ? `<span class="cockpit-mark__explanation">${escapeHtml(opis)}. Razina opisuje dokaze o profilu, a ne ocjenu rada.</span>` : '')
     + '</p>';
 }
 
@@ -279,7 +283,7 @@ const PECAT: Readonly<Partial<Record<string, string>>> = {
  * eyebrow i naslov. Parametar je opcionalan string vec spreman za umetanje, da ovaj modul ne
  * mora znati za `VisualResultModel`.
  */
-function verdictRingHtml(sazetak: FindingSummary, tone: string, marks = ''): string {
+function verdictRingHtml(sazetak: FindingSummary, tone: string, marks = '', authoritative = true): string {
   const ocjena = sazetak.ocjena;
   const udio = ocjena ? Math.max(0, Math.min(100, Math.round((ocjena.vrijednost / ocjena.od) * 100))) : 0;
   const broj = ocjena ? ocjena.vrijednost : sazetak.provjerenoPravila;
@@ -290,7 +294,7 @@ function verdictRingHtml(sazetak: FindingSummary, tone: string, marks = ''): str
   const natpis = ocjena ? 'tehnička ocjena / 100' : `Provjereno ${pravila} · ovaj profil ne boduje`;
   // PECAT SE NE CRTA KAD PREDLOZAK NEMA NATPIS ZA OVAJ TON: izmisljen natpis je gori od
   // izostanka pecata, jer H1 vec izrice presudu punim tekstom.
-  const pecatNatpis = PECAT[tone];
+  const pecatNatpis = authoritative ? PECAT[tone] : undefined;
   const pecat = pecatNatpis
     ? `<p class="cockpit-stamp" data-cockpit-stamp data-verdict-tone="${tone}" aria-hidden="true">`
       + `${escapeHtml(pecatNatpis)}</p>`
@@ -360,7 +364,7 @@ export function renderResultsCockpit(mount: HTMLElement, model: VisualResultMode
   const sazetak = findingSummary(model.signals, model.score, model.readiness.authoritative, options.repairAvailable);
   // STROP SE UZIMA SAMO KAD JE POZNAT. `unavailable` model (profil bez bodovanih provjera) nema
   // sto obecati, pa se druga polovica recenice izostavlja umjesto da se izmisli brojka.
-  const strop = options.repairOutlook?.kind === 'available' ? options.repairOutlook.ceilingScore : null;
+  const strop = (sazetak.automatski ?? 0) > 0 && options.repairOutlook?.kind === 'available' ? options.repairOutlook.ceilingScore : null;
   // OCJENA IDE I U TRAKU (Z15). Kokpit je jedino mjesto koje je vec zna, pa je ovo uzak izlaz
   // prema traki; bez montirane trake je no-op, pa kokpit ne mora znati na kojoj je ruti.
   // NEBODOVAN MODEL NEMA STO POKAZATI U TRAKI: `unscored` (profil bez bodovanih provjera) daje
@@ -419,7 +423,7 @@ export function renderResultsCockpit(mount: HTMLElement, model: VisualResultMode
     // MARKS UZ PRSTEN: `verdictRingHtml` prima model i crta oznake UNUTAR `cockpit-ring-wrap`,
     // ne u listu presude. `cockpit-sheet` ostaje grid od TOCNO dva izravna djeteta (`__lead` i
     // `.cockpit-ring-wrap`); da marks stoji kao trece dijete, dvostupcani raspored bi se raspao.
-    verdictRingHtml(sazetak, status.tone, marksHtml(model)),
+    verdictRingHtml(sazetak, status.tone, marksHtml(model), model.readiness.authoritative),
     '</section>',
     // STOL ZAMJENJUJE POPIS, ne stoji uz njega. Tri kartice i stol odgovaraju na isto pitanje
     // ("sto prvo"), pa bi jedno ispod drugoga bilo dvostruko citanje istih nalaza.

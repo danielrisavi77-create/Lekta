@@ -14,6 +14,7 @@
  */
 import { describe, it, expect } from 'vitest';
 import {
+  facultyEntryHref,
   normalizeSearch,
   matchesQuery,
   formattingCoverage,
@@ -152,6 +153,18 @@ describe('zajednicko zaglavlje i podnozje na fakultetskim stranicama', () => {
     bodyHtml: '<h1>Fakultet: diplomski rad</h1>',
     jsonLd: {},
     shell,
+  });
+
+  it('ulazi s fakultetske stranice prenose fakultet i vrstu rada neovisno o kampanji', () => {
+    const href = facultyEntryHref('fpzg', 'seminar');
+    const page = pageShell({ title: 'Seminar', description: '', canonical: 'https://lekta.hr/fpzg/seminarski-rad/',
+      bodyHtml: '', jsonLd: {}, shell, ctaHref: href });
+    const target = new URL(href, 'https://lekta.hr');
+    expect(target.searchParams.get('unit')).toBe('fpzg');
+    expect(target.searchParams.get('work')).toBe('seminarski');
+    expect(page).toContain('href="/?unit=fpzg&amp;work=seminarski&amp;utm_source=');
+    expect(page).not.toContain('href="/">Provjeri rad');
+    expect(page).toContain('href="/#top"');
   });
 
   it('nosi traku s poveznicom na naslovnicu i CTA Provjeri rad, aktivno odrediste je fakulteti', () => {

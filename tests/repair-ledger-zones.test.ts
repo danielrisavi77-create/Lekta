@@ -44,6 +44,35 @@ const advanced = (label: string, over: Partial<TestItem> = {}): TestItem =>
 beforeEach(() => { document.body.innerHTML = ''; });
 
 describe('ledger: dvije zone umjesto ravnog popisa', () => {
+  it('korak ulijevo samo uklanja jedan odabrani ID i ne zamjenjuje ga preporukom ili naprednim zahvatom', () => {
+    const items = [safe('Font'), advanced('Metapodaci'), safe('Prored'), safe('Poravnanje'), safe('Savjet', { recommended: true })];
+    const listEl = mountList(items);
+    const boxes = [...listEl.querySelectorAll<HTMLInputElement>('input[data-idx]')];
+    boxes[0].checked = boxes[1].checked = boxes[4].checked = false;
+    const selected = () => items.filter((_, i) => boxes[i].checked).map((item) => item.ruleId);
+    const trigger = renderRepairLedgerModal({ items, listEl });
+    document.body.append(trigger);
+    trigger.querySelector<HTMLButtonElement>('.lekta-repair-trigger__btn')!.click();
+    const slider = document.querySelector<HTMLInputElement>('.lekta-repair-ledger-range')!;
+    const set = (n: number) => {
+      slider.value = String(n);
+      slider.dispatchEvent(new Event('input', { bubbles: true }));
+      expect(slider.getAttribute('aria-valuetext')).toBe(String(n) + ' od 3 jednostavnih popravaka');
+    };
+    expect([slider.value, slider.max, slider.step]).toEqual(['2', '3', '1']);
+    const before = selected();
+    set(1);
+    expect(selected()).toHaveLength(1);
+    expect(before).toContain(selected()[0]);
+    expect(document.querySelectorAll('[role="checkbox"][aria-checked="true"]')).toHaveLength(1);
+    boxes[1].click();
+    set(3);
+    expect(selected()).toEqual(['r-Font', 'r-Metapodaci', 'r-Prored', 'r-Poravnanje']);
+    set(0);
+    expect(selected()).toEqual(['r-Metapodaci']);
+    document.querySelector<HTMLButtonElement>('.lekta-repair-ledger-done')!.click();
+  });
+
   it('brojac imenuje odabrane popravke i prati promjenu odabira', () => {
     const items = [safe('Font'), safe('Margine')];
     const listEl = mountList(items);

@@ -134,6 +134,23 @@ describe('prikaz razlike', () => {
   const prije = revisionSnapshotFromResult(rezultat(), 'g1');
   const titleOf = (k: string) => ({ 'format.spacing.body@document': 'Prored osnovnog teksta', 'page.margins@document': 'Margine dokumenta' } as Record<string, string>)[k] ?? k;
 
+  it('razdvaja otvorene provjere i informativne napomene bez izmišljanja zbroja', () => {
+    const delta = compareFindingRevisions(prije, prije);
+    const render = (total: number) => revisionSummaryHtml({
+      delta, titleOf, previousAt: 0, hasOpenBlocker: true, breakdown: { total, open: 8, informational: 2 },
+    }, esc);
+    expect(render(10)).toContain('Nalaza ukupno <b>10</b> · otvorenih odstupanja <b>8</b> · informativnih napomena <b>2</b>');
+    expect(render(11)).not.toContain('otvorenih odstupanja <b>8</b>');
+  });
+
+  it('bez neizvjesnih promjena ne prikazuje upozorenje o nestalom nalazu', () => {
+    const delta = compareFindingRevisions(prije, prije);
+    const html = revisionSummaryHtml({ delta, titleOf, previousAt: 0, hasOpenBlocker: false }, esc);
+    expect(html).toContain('Neizvjesno (0)');
+    expect(html).not.toContain('Nalaz je nestao');
+    expect(html).toContain('informativne napomene');
+  });
+
   it('rijeseno, novo i neizvjesno su odvojene skupine; blokator sprjecava "spremno"', () => {
     const poslije = revisionSnapshotFromResult(rezultat({ checks: [
       { id: 'format.spacing.body', title: 'Prored osnovnog teksta', status: 'pass', earned: 5, max: 5 },

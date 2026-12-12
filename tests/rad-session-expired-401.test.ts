@@ -33,7 +33,18 @@ async function mountWithResult(): Promise<typeof import('../src/ui/app')> {
   const out = await api.loadAnalyzerDocument(file);
   expect(out.kind).toBe('accepted');
   await vi.waitFor(() => expect(document.querySelector<HTMLButtonElement>('#analyzeBtn')!.disabled).toBe(false), { timeout: 60000 });
-  document.querySelector<HTMLButtonElement>('#analyzeBtn')!.click();
+  const analyze = document.querySelector<HTMLButtonElement>('#analyzeBtn')!;
+  analyze.click();
+  const unit = document.querySelector<HTMLSelectElement>('#unitSelect')!;
+  unit.value = 'fer';
+  unit.dispatchEvent(new Event('change', { bubbles: true }));
+  const program = document.querySelector<HTMLSelectElement>('#programSelect')!;
+  const racunarstvo = [...program.options].find((o) => o.value.includes('Računarstvo'));
+  expect(racunarstvo).toBeDefined();
+  program.value = racunarstvo!.value;
+  program.dispatchEvent(new Event('change', { bubbles: true }));
+  document.querySelector<HTMLButtonElement>('#profileSheetDone')!.click();
+  analyze.click();
   await vi.waitFor(() => expect(document.querySelector('#resultView')!.classList.contains('hidden')).toBe(false), { timeout: 120000 });
   return api;
 }

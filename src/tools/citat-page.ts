@@ -4,7 +4,7 @@
 import '../shared/ui-boot';
 import '../shared/premium.css'; // premium vizualizacije vise ne dolaze kroz ui-boot
 import './tool-analytics';
-import { readFacultyContext, saveFacultyContext } from './faculty-context';
+import { readFacultyContext, saveFacultyContext, offerWorkspaceProfile } from './faculty-context';
 import { formatCitation, parseAuthors } from './citation';
 import { bindCopyButton } from './tool-ui';
 import { buildFacultyOptions, formatForFaculty, ensureFacultySpecsLoaded, type FacultyStyle } from '../citations/faculty-styles';
@@ -91,7 +91,7 @@ function updateStyleInfo(): void {
   const when = fs.verifiedAt ? `, provjereno ${esc(fs.verifiedAt)}` : '';
   info.innerHTML = fs.pin
     ? `Stil: <strong>${esc(fs.label)}</strong>. Propisan službenim uputama: ${src}${when}. Format: opći oblik stila ${esc(fs.label)}.`
-    : `Vjeran format prema službenim uputama: ${src}${when}.`;
+    : `Stil: <strong>${esc(fs.label)}</strong>. Vjeran format prema službenim uputama: ${src}${when}.`;
   info.hidden = false;
 }
 
@@ -610,6 +610,11 @@ function init() {
   // Promjena tipa samo prilagodi vidljiva polja; render okida opci change/input listener nize.
   $('#f-type').addEventListener('change', syncVisibleFields);
   $('#f-faculty')?.addEventListener('change', onFacultyChange);
+  offerWorkspaceProfile(facSel, (id) => buildFacultyOptions().some((opt) => opt.id === id), (ctx) => {
+    facSel.value = ctx.unitId;
+    saveFacultyContext(ctx);
+    onFacultyChange();
+  });
   $('#f-style').addEventListener('change', updateStyleInfo);
   // Genericki listener veze SAMO staticka polja (bulk kartice nastaju kasnije i ne diraju #out).
   document.querySelectorAll('#panel-single input, #f-style, #f-faculty, #f-type, #bulk-input').forEach((el: any) => {

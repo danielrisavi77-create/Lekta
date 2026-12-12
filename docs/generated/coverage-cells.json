@@ -8,14 +8,14 @@
   },
   "summary": {
     "cellCount": 15500,
-    "coveredCount": 5826,
-    "uncoveredCount": 9674,
+    "coveredCount": 5825,
+    "uncoveredCount": 9675,
     "resolvedCount": 2294,
     "byReason": {
       "profil-ne-propisuje-os": 7463,
       "univerzalna-higijena-bez-dokaza": 0,
       "closed-loop-nije-rijesio": 0,
-      "nema-dokaza": 211,
+      "nema-dokaza": 212,
       "ceka-ljudski-odabir": 1000,
       "trazi-ulaz-izvan-dokumenta": 1000
     }
@@ -21223,13 +21223,8 @@
     {
       "profileId": "mef-doktorski",
       "fixerId": "section-insert-fixer",
-      "status": "pokriveno",
-      "evidence": {
-        "kind": "real",
-        "strength": "applied",
-        "track": "real",
-        "artifactId": "mef-doktorski-disertacija"
-      }
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "mef-doktorski",

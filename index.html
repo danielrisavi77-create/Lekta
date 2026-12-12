@@ -108,7 +108,7 @@
           <ul class="intake-tocke">
             <li><b>Nalaze</b> o oblikovanju, strukturi i citatima</li>
             <li><b>Ocjenu forme</b>, ne sadržaja</li>
-            <li><b>Popravak forme jednim klikom</b> (zasebna usluga)</li>
+            <li><b>Plan popravka</b> s izborom zahvata</li>
           </ul>
           <!-- LINIJA SKENIRANJA: vidljiva samo dok ulaz cita dokument; pomice se `transform`om,
                konacan broj ponavljanja, i staje izvan pogleda (`data-motion-offscreen`, ui-boot). -->
@@ -127,11 +127,21 @@
                U toku, ne apsolutno, pa ne moze nalegnuti na gumb ni podnozje. -->
           <span class="intake-rok-pecat" data-intake-rok-pecat aria-hidden="true" hidden></span>
           <div class="intake-foot" data-intake-foot>
-            <span>Dokument ostaje na uređaju</span>
+            <span>Lokalna kopija u pregledniku do 24 sata</span>
             <span>Provjeravamo formu, ne sadržaj</span>
           </div>
         </div>
       </div>
+      <details class="intake-primjer">
+        <summary>Pogledaj primjer provjere</summary>
+        <p>Usporedba dviju verzija oglednog diplomskog rada iz Politologije na FPZG-u. Tekst je ostao isti.</p>
+        <dl>
+          <div><dt>Tehnička ocjena</dt><dd>55 → 74 / 100</dd></div>
+          <div><dt>Ukupno nalaza</dt><dd>14 → 10</dd></div>
+          <div><dt>Prepreke za predaju</dt><dd>5 → 2</dd></div>
+        </dl>
+        <p>U drugoj verziji promijenjeni su font, veličina slova, prored i poravnanje. Nakon vlastitih izmjena odaberi „Učitaj novu verziju ovog rada” za usporedbu.</p>
+      </details>
       <input class="intake-file-input" id="intakeFile" type="file" tabindex="-1" aria-hidden="true" accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
     </div>
 
@@ -241,7 +251,7 @@
         <span class="intake-seo__eyebrow">Privatnost</span>
         <h2>Dokument pri automatskoj provjeri ostaje na tvom uređaju.</h2>
       </div>
-      <p>Word dokument se za ovu provjeru obrađuje lokalno u pregledniku i ne šalje se modelu umjetne inteligencije na čitanje ili učenje. Slanje na poslužitelj postoji samo za zasebne usluge koje ga stvarno trebaju i tek nakon jasne potvrde korisnika. <a href="/saznaj-vise/#privatnost">Pogledaj kako obrada radi →</a></p>
+      <p>Word dokument se za ovu provjeru obrađuje lokalno u pregledniku i ne šalje se modelu umjetne inteligencije na čitanje ili učenje. Kopiju iz preglednika možeš ukloniti u <a href="/moji-radovi/">Mojim radovima</a>. Slanje na poslužitelj postoji samo za zasebne usluge koje ga stvarno trebaju i tek nakon jasne potvrde korisnika. <a href="/saznaj-vise/#privatnost">Pogledaj kako obrada radi →</a></p>
     </div>
     <div class="intake-seo__faq" aria-label="Česta pitanja o provjeri">
       <details>

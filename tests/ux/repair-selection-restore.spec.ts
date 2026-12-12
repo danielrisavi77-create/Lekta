@@ -1,5 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 import path from 'node:path';
+import { parseRepairSelectionKey } from '../../src/ui/repair-selection';
 import { potvrdiProfil } from './confirm-profile';
 import { cekajApp, cekajKorak } from './app-ready';
 
@@ -17,7 +18,9 @@ import { cekajApp, cekajKorak } from './app-ready';
  * Panel na dev posluzitelju je SERVERSKI (repairEndpoint je konfiguriran), dakle put koji korisnik
  * s konfiguriranim serverom stvarno vidi; jedinicni testovi pokrivaju lokalni panel.
  */
-const fixture = path.resolve('tests/fixtures/docx/fer-diplomski-prazni-odlomci.docx');
+// Nakon razdvajanja naprednih zahvata FER uzorak ima samo jednu predodabranu stavku.
+// Ovaj uzorak ima više jednostavnih zahvata, pa možemo provjeriti i sve preostale ID-eve.
+const fixture = path.resolve('tests/fixtures/docx/lo-fpzg-zavrsni-neuskladjen.docx');
 const DB = 'lekta-local-documents';
 const STORE = 'sessions';
 
@@ -126,10 +129,10 @@ test.describe('C6: odabir popravaka prezivi F5', () => {
 
     // Prva PREDODABRANA stavka (prekrsena): preklop je promjena iz zadanog stanja, pa se poslije
     // obnove ne moze zamijeniti s predodabirom.
-    const ruleId = await page.evaluate(() => {
-      const cb = [...document.querySelectorAll<HTMLInputElement>('#repairPanelMount li.lekta-repair-panel__item input[type="checkbox"]')].find((c) => c.checked);
-      return cb?.closest<HTMLElement>('li')?.dataset.ruleId ?? null;
-    });
+    const odabrani = () => page.locator('#repairPanelMount li.lekta-repair-panel__item input[data-idx]:checked')
+      .evaluateAll((boxes) => boxes.map((cb) => cb.closest<HTMLElement>('li')!.dataset.ruleId!).sort());
+    const [ruleId, ...ostali] = await odabrani();
+    expect(ostali.length).toBeGreaterThan(0);
     expect(ruleId, 'fixture mora imati bar jednu predodabranu stavku; inace se promjena ne moze izmjeriti').toBeTruthy();
     expect(await kucica(page, ruleId!)).toBe(true);
     await preklopiKrozLedger(page, ruleId!);
@@ -142,6 +145,7 @@ test.describe('C6: odabir popravaka prezivi F5', () => {
     }, { timeout: 20_000, message: 'zapis u IndexedDB mora izbaciti preklopljenu stavku iz selected' }).toBe(false);
     const zapis = (await zapisaniOdabir(page, id))!;
     expect(zapis.selected.length, 'ostale predodabrane stavke ostaju zapisane').toBeGreaterThan(0);
+    expect(zapis.selected.map((key) => parseRepairSelectionKey(key)?.ruleId).sort()).toEqual(ostali);
     expect(zapis.itemsDigest).toMatch(/^[0-9a-f]{8}$/);
 
     // F5. Sesija se obnavlja iz fragmenta, analiza ide iznova, ponuda se ponovno slaze.
@@ -149,6 +153,7 @@ test.describe('C6: odabir popravaka prezivi F5', () => {
     await expect(page).toHaveURL(new RegExp(`#session=${id}`));
     await analizaNakonObnove(page);
     await udjiUPopravak(page);
+    expect(await odabrani()).toEqual(ostali);
     expect(await kucica(page, ruleId!), 'ista kucica mora ostati NEOZNACENA nakon obnove').toBe(false);
     await expect(page.locator('#workspace-status')).not.toContainText('odbacen');
 

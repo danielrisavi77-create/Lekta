@@ -131,7 +131,7 @@ test('ladica plana slijece na ODLUKU u panelu, i namjerno ne pokrece popravak', 
   await expect(glavna).toBeFocused();
   await expect(page.locator('#repairPanelMount [data-privacy-prijelaz]')).toBeInViewport();
   await expect(page.locator('#repairPanelMount [data-repair-consent]')).not.toBeChecked();
-  await expect(glavna).toHaveText('Popravi sve jednim klikom');
+  await expect(glavna).toHaveText('Pošalji na popravak');
 });
 
 test('svaka kartica nosi tocno jedno: zahvat u planu, rucnu napomenu ili nista', async ({ page }) => {

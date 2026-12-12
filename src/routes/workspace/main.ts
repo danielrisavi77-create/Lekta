@@ -229,6 +229,7 @@ async function start(): Promise<void> {
       return;
     }
     // Drugi dokument: snimka odabira iz sesije opisuje ponudu koja za njega nikad nece nastati.
+    document.getElementById('analyzeBtn')?.removeAttribute('data-repeat');
     odabir.forget();
     void (async () => {
       indikator.apply({ kind: 'queued' });
@@ -262,6 +263,7 @@ async function start(): Promise<void> {
     // identitet objekta, ne ime ili velicinu (dva razlicita ubacivanja iste datoteke su dva rada).
     restoredFile = fileFromLocalDocumentSession(outcome.session);
     // Snimke revizija iz sesije (stariji zapisi ih nemaju): usporedba prezivi ponovno ucitavanje stranice.
+    document.getElementById('analyzeBtn')?.toggleAttribute('data-repeat', outcome.session.workspace?.stage === 'results');
     revisions.restore(outcome.session.workspace?.revision, outcome.session.workspace?.previousRevision);
     // REDOSLIJED JE UGOVOR (gard: tests/thin-route-mount.test.ts). Profil sesije ide POSLIJE
     // `initAnalyzerApp` (koje kroz `restorePreferences` vraca globalne postavke, koje bi ga inace

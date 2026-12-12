@@ -19,6 +19,7 @@ import { describe, expect, it } from 'vitest';
 import { analyzeFixture, resolveProfile } from '../src/analysis/golden-entry';
 import { applyFixers } from '../src/repair/apply-fixers';
 import { buildAllRepairableItems } from '../src/ui/repair-item-assembly';
+import { confirmedRepairRequests } from './helpers/confirmed-repair-requests';
 import { buildDefaultRepairRequests } from '../src/repair/default-selection';
 import { draftRuleEntriesFor } from '../src/profiles/drafts-runtime';
 import { buildViolatingDocx } from './helpers/violating-docx';
@@ -93,7 +94,8 @@ describe('generator krsenja: required-section', () => {
     expect(beforeCheck!.earned!).toBeLessThan(beforeCheck!.max!);
 
     const items = buildAllRepairableItems({ result: before, profile, entries: draftRuleEntriesFor(PROFILE_ID) } as never);
-    const out = await applyFixers(bytes, buildDefaultRepairRequests(items as never) as never);
+    expect(buildDefaultRepairRequests(items).some((r) => r.fixerId === 'required-section-fixer')).toBe(false);
+    const out = await applyFixers(bytes, confirmedRepairRequests(items, ['required-section-fixer']));
     expect(out.integrityFailure).toBeUndefined();
     expect(out.changelog.some((entry) => entry.fixerId === 'required-section-fixer')).toBe(true);
 
@@ -111,7 +113,8 @@ describe('generator krsenja: required-section', () => {
     const { bytes } = await buildViolatingDocx(profile, { structural: true });
     const before = await analyze(bytes, PROFILE_ID, profile);
     const items = buildAllRepairableItems({ result: before, profile, entries: draftRuleEntriesFor(PROFILE_ID) } as never);
-    const out = await applyFixers(bytes, buildDefaultRepairRequests(items as never) as never);
+    expect(buildDefaultRepairRequests(items).some((r) => r.fixerId === 'required-section-fixer')).toBe(false);
+    const out = await applyFixers(bytes, confirmedRepairRequests(items, ['required-section-fixer']));
     const after = await analyze(out.docxBytes, PROFILE_ID, profile);
     const afterCheck = checkOf(after);
     expect(

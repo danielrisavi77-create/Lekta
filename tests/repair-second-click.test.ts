@@ -51,6 +51,7 @@ import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { analyzeFixture, resolveProfile } from '../src/analysis/golden-entry';
 import { applyFixers } from '../src/repair/apply-fixers';
+import { confirmedRepairRequests } from './helpers/confirmed-repair-requests';
 import { buildDefaultRepairRequests } from '../src/repair/default-selection';
 import { buildAllRepairableItems } from '../src/ui/repair-item-assembly';
 import { draftRuleEntriesFor } from '../src/profiles/drafts-runtime';
@@ -84,21 +85,25 @@ async function odlomci(bytes: Uint8Array): Promise<string[]> {
 }
 
 /** Jedan korisnicki klik: analiza -> stavke -> zahtjevi -> popravak. Zahtjevi se IZVODE IZNOVA. */
-async function klik(bytes: Uint8Array, ime: string) {
+async function klik(bytes: Uint8Array, ime: string, odobreno: boolean) {
   const profile = resolveProfile(PROFILE_ID) as Record<string, unknown>;
   const result = await analyzeFixture(new File([bytes], ime, { type: DOCX_MIME }), { profileId: PROFILE_ID, profile } as never);
   const items = buildAllRepairableItems({ result, profile, entries: draftRuleEntriesFor(PROFILE_ID) } as never);
-  return applyFixers(bytes, buildDefaultRepairRequests(items as never) as never);
+  const requests = odobreno
+    ? confirmedRepairRequests(items, ['required-section-fixer', 'toc-field-fixer', 'field-integrity-fixer'])
+    : buildDefaultRepairRequests(items);
+  return applyFixers(bytes, requests);
 }
 
 describe('drugi klik na Popravi: petlja se zatvara i tekst se ne umnaza', () => {
-  it.each(UZORAK)('%s/%s', async (dir, ime) => {
+  const primjeri = UZORAK.flatMap(([dir, ime]) => [true, false].map((odobreno) => ({ dir, ime, odobreno })));
+  it.each(primjeri)('$dir/$ime, dodatni zahvati odobreni=$odobreno', async ({ dir, ime, odobreno }) => {
     let bytes = new Uint8Array(readFileSync(resolve(dir, ime)));
     let prije = await odlomci(bytes);
     let krugova = 0;
 
     for (let k = 1; k <= MAX_KRUGOVA; k++) {
-      const out = await klik(bytes, ime);
+      const out = await klik(bytes, ime, odobreno);
       expect(out.integrityFailure, `${ime}: krug ${k} je pao na vratima integriteta`).toBeUndefined();
       if (out.changelog.length === 0) break;
       krugova = k;
@@ -129,7 +134,7 @@ describe('drugi klik na Popravi: petlja se zatvara i tekst se ne umnaza', () => 
       trebaDrugi
         ? `${ime}: treba drugi krug, a nije na popisu TRAZE_DRUGI_KRUG (regresija: jedan klik vise ne isporucuje sve)`
         : `${ime}: vise NE treba drugi krug, pa ga makni iz TRAZE_DRUGI_KRUG (popis smije samo padati)`,
-    ).toBe(TRAZE_DRUGI_KRUG.has(ime));
+    ).toBe(odobreno && TRAZE_DRUGI_KRUG.has(ime));
   }, 120000);
 
   it('popis fixtura koje trebaju drugi krug ne raste', () => {

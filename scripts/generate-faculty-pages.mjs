@@ -72,6 +72,10 @@ export const RAZINA_PARAM_SLUGS = {
   project: 'projektni',
 };
 
+export function facultyEntryHref(unitId, workType) {
+  return `/?unit=${encodeURIComponent(unitId)}&work=${RAZINA_PARAM_SLUGS[workType]}&utm_source=faculty_page&utm_medium=organic&utm_campaign=${encodeURIComponent(unitId + '_' + workType)}`;
+}
+
 const CITATION_LABELS = {
   fpzg: 'FPZG autor-godina',
   'pravo-fusnote': 'Pravni fakultet: pravne fusnote',
@@ -494,8 +498,12 @@ const PAGE_STYLE = `
 // Zajednicka traka i podnozje (iz dist/alati.html); postavlja ih main() prije generiranja.
 let chromeShell = null;
 
-export function pageShell({ title, description, canonical, bodyHtml, robots, jsonLd, extraScripts, shell = chromeShell }) {
+export function pageShell({ title, description, canonical, bodyHtml, robots, jsonLd, extraScripts, ctaHref, shell = chromeShell }) {
   if (!shell) throw new Error('pageShell: zajednicka traka nije ucitana (loadSiteChromeShell)');
+  // Zajedničko zaglavlje, mobilni izbornik i podnožje vode na isti profil kao glavni gumb.
+  const entryLinks = (html) => ctaHref
+    ? html.replaceAll('href="/">Provjeri rad', 'href="' + escapeHtml(ctaHref) + '">Provjeri rad')
+    : html;
   const ogName = title.replace(/ \| Lekta$/, '');
   return `<!doctype html>
 <html lang="hr">
@@ -528,11 +536,11 @@ ${shell.headAssets}
 <style>${PAGE_STYLE}</style>
 </head>
 <body>
-${shell.header}
+${entryLinks(shell.header)}
 <main class="fk-main">
 ${bodyHtml}
 </main>
-${shell.footer}
+${entryLinks(shell.footer)}
 ${shell.bootScripts}
 ${(extraScripts || []).map((src) => `<script src="${escapeHtml(src)}"></script>`).join('')}
 </body>
@@ -660,7 +668,7 @@ function buildFacultyPage(unitId, workType, group, unitMeta, statusMeta, program
     ? `${facultyTitlePart}, ${wt.label}: ${facts.slice(0, 3).join(', ')}. Izvor i datum provjere niže. Besplatna automatska provjera prema ovim pravilima.`
     : `${facultyTitlePart}, ${wt.label}: tehnička pravila oblikovanja, opsega i citiranja prema službenim izvorima. Besplatna automatska provjera.`;
 
-  const ctaHref = `/?unit=${encodeURIComponent(unitId)}&utm_source=faculty_page&utm_medium=organic&utm_campaign=${encodeURIComponent(unitId + '_' + workType)}`;
+  const ctaHref = facultyEntryHref(unitId, workType);
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -748,7 +756,7 @@ ${sources.length ? `<h2>Izvori i datum provjere</h2><p>${verifiedAt ? `Zadnja pr
   <a href="/alati.html" data-fk-tool="alati">Ostali besplatni alati (literatura, izjava)</a>
 </div>`;
 
-  return { html: pageShell({ title, description, canonical, bodyHtml: body, jsonLd: [jsonLd, breadcrumbJsonLd(crumbs)], extraScripts: ['/fakulteti-analytics.js'] }), verifiedAt, canonical, path: relPath, urlSlug };
+  return { html: pageShell({ title, description, canonical, ctaHref, bodyHtml: body, jsonLd: [jsonLd, breadcrumbJsonLd(crumbs)], extraScripts: ['/fakulteti-analytics.js'] }), verifiedAt, canonical, path: relPath, urlSlug };
 }
 
 // Lagana "direktorij" stranica kad je fakultetska grupa prevelika/neuniformna za jednu stranicu
@@ -789,7 +797,7 @@ ${subPages.map((sp) => `<li><a href="${sp.path}">${escapeHtml(sp.programLabel)}<
   <a href="/alati.html" data-fk-tool="alati">Besplatni alati (citat, naslovnica, literatura, izjava)</a>
 </div>`;
   return {
-    html: pageShell({ title, description, canonical, bodyHtml: body, jsonLd: [jsonLd, breadcrumbJsonLd(crumbs)], extraScripts: ['/fakulteti-analytics.js'] }),
+    html: pageShell({ title, description, canonical, ctaHref: facultyEntryHref(unitId, workType), bodyHtml: body, jsonLd: [jsonLd, breadcrumbJsonLd(crumbs)], extraScripts: ['/fakulteti-analytics.js'] }),
     canonical,
     path: relPath,
   };
@@ -814,6 +822,9 @@ function matchesQuery(q,hay){return normalizeSearch(q).split(/\\s+/).filter(Bool
   if(!input||!groups)return;
   var sections=Array.prototype.slice.call(groups.querySelectorAll('[data-search-group]'));
   var total=groups.querySelectorAll('[data-search]').length;
+  var lists=Array.from(groups.querySelectorAll('ul.check-list'),function(list){
+    return {list:list,rows:Array.from(list.querySelectorAll('[data-search]'))};
+  });
   function apply(){
     var q=input.value.trim();
     var iv=inst?inst.value:'';
@@ -834,6 +845,19 @@ function matchesQuery(q,hay){return normalizeSearch(q).split(/\\s+/).filter(Bool
         if(show){any=true;visible++;}
       });
       sec.hidden=!any;
+    });
+    var exact=normalizeSearch(q);
+    lists.forEach(function(group){
+      var list=group.list;
+      list.hidden=!group.rows.some(function(row){return !row.hidden;});
+      var label=list.previousElementSibling;
+      if(label && label.classList.contains('coverage-pending-label'))label.hidden=list.hidden;
+      var match=group.rows.find(function(row){return row.dataset.unit===exact;});
+      if(match!==group.first){
+        group.rows.forEach(function(row){list.appendChild(row);});
+        if(match)list.prepend(match);
+        group.first=match;
+      }
     });
     if(count)count.textContent=active?(visible+' od '+total+' fakulteta prikazano'):'';
     if(empty)empty.hidden=!(active&&visible===0);
@@ -1006,9 +1030,9 @@ function buildMasterIndexPage(catalog, existence) {
               const links = WORK_TYPE_DISPLAY_ORDER.filter((wt) => wtMap.has(wt))
                 .map((wt) => `<a href="${escapeHtml(wtMap.get(wt).path)}">${escapeHtml(wtMap.get(wt).label)}</a>`)
                 .join(' · ');
-              const searchKey = escapeHtml(normalizeSearch(`${inst.name} ${u.name}`));
+              const searchKey = escapeHtml(normalizeSearch(`${inst.name} ${u.name} ${u.id}`));
               const workTypes = WORK_TYPE_DISPLAY_ORDER.filter((wt) => wtMap.has(wt)).join(' ');
-              return `<li data-search="${searchKey}" data-inst="${escapeHtml(inst.id)}" data-status="specific" data-work="${escapeHtml(workTypes)}">${escapeHtml(u.name)}: <span class="fk-status fk-status--specific">Posebna pravila</span> ${links}</li>`;
+              return `<li data-unit="${escapeHtml(u.id)}" data-search="${searchKey}" data-inst="${escapeHtml(inst.id)}" data-status="specific" data-work="${escapeHtml(workTypes)}">${escapeHtml(u.name)}: <span class="fk-status fk-status--specific">Posebna pravila</span> ${links}</li>`;
             })
             .join('')}</ul>`
         : '';
@@ -1021,8 +1045,8 @@ function buildMasterIndexPage(catalog, existence) {
       const uncoveredHtml = uncovered.length
         ? `<p class="coverage-pending-label">Još prikupljamo posebna pravila za:</p><ul class="check-list coverage-pending">${uncovered
             .map((u) => {
-              const searchKey = escapeHtml(normalizeSearch(`${inst.name} ${u.name}`));
-              return `<li data-search="${searchKey}" data-inst="${escapeHtml(inst.id)}" data-status="generic" data-work="seminar final graduate"><a data-analyzer-cta href="/?unit=${encodeURIComponent(u.id)}#top">${escapeHtml(u.name)}</a> <span class="fk-status fk-status--generic">Opći profil</span>: opća tehnička provjera već radi, posebna pravila još čekamo</li>`;
+              const searchKey = escapeHtml(normalizeSearch(`${inst.name} ${u.name} ${u.id}`));
+              return `<li data-unit="${escapeHtml(u.id)}" data-search="${searchKey}" data-inst="${escapeHtml(inst.id)}" data-status="generic" data-work="seminar final graduate"><a data-analyzer-cta href="/?unit=${encodeURIComponent(u.id)}#top">${escapeHtml(u.name)}</a> <span class="fk-status fk-status--generic">Opći profil</span>: opća tehnička provjera već radi, posebna pravila još čekamo</li>`;
             })
             .join('')}</ul>`
         : '';

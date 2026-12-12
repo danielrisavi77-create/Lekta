@@ -61,6 +61,7 @@ describe('prijelaz ne gubi nijednu cinjenicu', () => {
   it('kaze da OSTAJE SPREMLJEN dok ga korisnik ne obrise', () => {
     expect(html).toContain('Moji popravci');
     expect(html).toContain('obrišeš');
+    expect(html).toContain('anonimnom računu automatski se brišu nakon 30 dana');
   });
 
   it('kaze da besplatna analiza i dalje radi lokalno', () => {
