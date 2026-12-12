@@ -11,7 +11,7 @@ const entry = 'Kovač, A. (2022). Izvješće objavljeno 15. 3. 2022.';
 const pass = { status: 'pass', earned: 5, max: 5 };
 const warn = { status: 'warn', earned: 4, max: 5 };
 
-async function checkDate(parts: string[], profileId = 'agr-diplomski') {
+async function analyzeDate(parts: string[], profileId: string) {
   const c = allConformanceCases().find(x => x.profileId === profileId)!;
   const profile = buildComposedProfile(c);
   const settings = { profileId, workType: c.workType, citationStyle: profile.recommendedCitation,
@@ -24,7 +24,11 @@ async function checkDate(parts: string[], profileId = 'agr-diplomski') {
   expect(matches).toHaveLength(1);
   const refs = result.details.references as { raw: string; p: number }[];
   expect(refs.map(r => r.raw).join(' ')).toBe(parts.join(' '));
-  return matches[0];
+  return { check: matches[0], checks: result.checks as Check[], score: result.score, categories: result.categories };
+}
+
+async function checkDate(parts: string[], profileId = 'agr-diplomski') {
+  return (await analyzeDate(parts, profileId)).check;
 }
 
 describe('DAN-1617: datum pristupa u stvarnoj analizi DOCX-a', () => {
@@ -54,9 +58,37 @@ describe('DAN-1617: datum pristupa u stvarnoj analizi DOCX-a', () => {
     expect(found.issue?.detail).toMatch(/^odlomak \d+$/);
   });
 
-  it('čuva izuzeće za DOI, izostanak URL-a i profil bez obveze', async () => {
-    expect(await checkDate([`${entry} https://doi.org/10.1234/abc.`])).toMatchObject(pass);
+  it('izuzeti DOI ne može pridonijeti 5/5 ni promijeniti ocjenu nakon pretvaranja u poveznicu', async () => {
+    const raw = await analyzeDate([`${entry} doi:10.1234/abc.`], 'fpzg-politologija-diplomski');
+    const linked = await analyzeDate([`${entry} https://doi.org/10.1234/abc.`], 'fpzg-politologija-diplomski');
+    expect(linked.check).toMatchObject({ status: 'unmeasurable', earned: 0, max: 0, scored: false, issue: null });
+    expect(linked.check.detail).toContain('DOI');
+    expect(linked.categories.citations).toEqual(raw.categories.citations);
+    const others = linked.checks.filter(c => c.id !== 'reference.access-date' && c.scored);
+    const earned = others.reduce((sum, c) => sum + c.earned, 0);
+    const max = others.reduce((sum, c) => sum + c.max, 0);
+    expect(linked.score).toBe(Math.round(100 * earned / max));
+    expect(linked.score).toBe(raw.score);
+  });
+
+  it('čuva izostanak URL-a i profil bez obveze', async () => {
     expect(await checkDate([entry])).toMatchObject({ status: 'unmeasurable', earned: 0, max: 0 });
     expect(await checkDate([`${entry} ${url}`], 'bak-diplomski')).toMatchObject({ status: 'informational', earned: 0, max: 0 });
+    expect(await checkDate([`${entry} https://doi.org/10.1234/abc.`], 'bak-diplomski')).toMatchObject({ status: 'informational', max: 0 });
+  });
+
+  it.each(['geof-diplomski', 'geof-doktorski'])('priznaje završni datum u zagradi prema Naputku 2026. na %s', async id => {
+    expect(await checkDate([`${entry} ${url} , (10. 7. 2026.).`], id)).toMatchObject(pass);
+    expect(await checkDate([`${entry} ${url}, (31. 4. 2026.).`], id)).toMatchObject(warn);
+  });
+
+  it('ne prenosi pravilo GEOF-a drugom profilu', async () => {
+    expect(await checkDate([`${entry} ${url} , (10. 7. 2026.).`], 'fpzg-politologija-diplomski')).toMatchObject(warn);
+  });
+
+  it('prepoznaje oznaku iza datuma iz primjera FSB-a samo kad se datum već traži', async () => {
+    const record = [`${entry} www.example.org/x, 6. 10. 2003. (datum pristupa toj internet stranici)`];
+    expect(await checkDate(record, 'fsb-opci-akademski-rad')).toMatchObject(pass);
+    expect(await checkDate(record, 'fsb-diplomski')).toMatchObject({ status: 'informational', max: 0 });
   });
 });

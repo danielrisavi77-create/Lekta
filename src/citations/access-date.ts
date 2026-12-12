@@ -1,4 +1,13 @@
-// Datum se traži uz oznaku pristupa, nikada u cijelom zapisu ili u adresi.
+// Kanonizacija doi:10... u https://doi.org/10... ne smije dodati ni bodove
+// ni kaznu. I nazivnik i provjera datuma koriste isti popis primjenjivih zapisa.
+const IS_DOI_REF = /(doi\.org\/|(?:^|[\s(\[])doi\s*:\s*10\.)/i;
+
+export function accessDateCandidates<T extends { text: string }>(refs: readonly T[]) {
+  const urls = refs.filter(r => /(?:https?:\/\/|www\.)/i.test(r.text));
+  const applicable = urls.filter(r => !IS_DOI_REF.test(r.text));
+  return { applicable, onlyDoi: urls.length > 0 && !applicable.length };
+}
+
 // Normalizirani nazivi uključuju hrvatske padeže, engleske i kraće oblike.
 const MONTHS = [
   'sijecanj sijecnja sij january jan i', 'veljaca veljace velj february feb ii',
@@ -44,10 +53,10 @@ const MARKER = /(?:^|[^\p{L}\d])(pristupljen[oa]?|datum pristupa|pristup|posjece
 const ADDRESS = /<?(?:https?:\/\/|www\.)[^\s<>]+>?/g;
 const CONNECTOR = /^\s*[:,=-]?\s*(?:(?:from|s|sa|na)\s*:?\s*\0,?\s+)?(?:(?:on|dana|na dan)\s*:?\s+)?(?:\(|\[)?\s*/;
 
-export function hasAccessDate(entry: string): boolean {
+export function hasAccessDate(entry: string, profileId?: string | null): boolean {
   const text = entry.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/\s+/g, ' ')
-    // Oznaka čuva položaj poveznice. Završna točka i dalje prekida rečenicu.
-    .replace(ADDRESS, url => url.endsWith('.') ? '\0.' : '\0');
+    // Sačuvaj razdjelnik nakon poveznice. Završna točka prekida rečenicu.
+    .replace(ADDRESS, url => url.endsWith('.') ? '\0.' : url.endsWith(',') ? '\0,' : '\0');
   const firstUrl = text.indexOf('\0');
   for (const match of text.matchAll(MARKER)) {
     const end = match.index + match[0].length;
@@ -56,5 +65,15 @@ export function hasAccessDate(entry: string): boolean {
     const candidate = text.slice(end, end + 80).replace(CONNECTOR, '');
     if (startsWithDate(candidate)) return true;
   }
-  return false;
+  // FSB (fsb-upute-radovi-2021, str. 2) stavlja oznaku iza datuma.
+  // Samo zadnji podatak odmah uz URL, bez prelaska u drugu rečenicu.
+  const labelled = /\0\s*,\s*(\d{1,2}\.\s*\d{1,2}\.\s*\d{4}\.?)\s*\(datum pristupa(?: toj internet stranici)?\)\.?\s*$/.exec(text);
+  if (labelled) return startsWithDate(labelled[1]);
+
+  // GEOF (geof-naputak-ocjenski-2026, str. 2 do 4) na kraju navodi
+  // URL, zarez pa datum u zagradi. Drugi profili i dalje trebaju oznaku.
+  const geof = profileId === 'geof-diplomski' || profileId === 'geof-doktorski';
+  if (!geof) return false;
+  const trailing = /\0\s*,\s*\(\s*(\d{1,2}\.\s*\d{1,2}\.\s*\d{4}\.?)\s*\)\.?\s*$/.exec(text);
+  return !!trailing && startsWithDate(trailing[1]);
 }
