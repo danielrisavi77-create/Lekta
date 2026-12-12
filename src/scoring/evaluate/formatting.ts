@@ -17,7 +17,7 @@
  */
 // Eksplicitne .ts ekstenzije: modul se dijeli s Deno Edge okruzenjem (Academic Core),
 // a Deno ih u relativnim importima zahtijeva (ista konvencija kao src/report za repair-docx).
-import { makeCheck, unmeasurableCheck, issue } from '../checks.ts';
+import { makeCheck, unmeasurableCheck, issue, type Issue } from '../checks.ts';
 import { evaluateLinesPerPage } from '../lines-per-page.ts';
 import { near } from '../../audits/metrics.ts';
 import { normalize } from '../../utils/helpers.ts';
@@ -42,6 +42,58 @@ import { evaluateFootnoteFormat } from './footnote-format.ts';
  */
 const TITLE_PAGE_MAX_PARAGRAPHS = 5;
 
+type MarginProfile =
+  | { checkMargins: false }
+  | { checkMargins?: true; marginsMinimum?: boolean; margins: Record<'top' | 'right' | 'bottom' | 'left', number> };
+
+function evaluateMargins(sections: FormattingMeasurements['sections'], profile: MarginProfile, strict: number, issues: Issue[]) {
+  const title = 'Margine dokumenta';
+  if (profile.checkMargins === false) {
+    return makeCheck('formatting', title, 'pass', 0, 0, 'Informativno: brojčane margine nisu potvrđene kao obvezno pravilo za ovaj profil');
+  }
+  const sides = ['top', 'right', 'bottom', 'left'] as const;
+  const bad: string[] = [], coverBad: string[] = [];
+  const coverLenient = sections.length > 1 && (sections[0]?.paragraphIndex ?? 0) <= TITLE_PAGE_MAX_PARAGRAPHS;
+  // Minimum (npr. forenzika-diplomski) dopušta širi rub. Za točno propisan rub vrijedi dosadašnja tolerancija.
+  const atLeast = profile.marginsMinimum === true;
+  let measured = 0, incomplete = false;
+  sections.forEach((section, index) => {
+    let count = 0;
+    for (const side of sides) {
+      const got = section?.margins?.[side];
+      // Prazan w:pgMar ili samo w:header ne mjere rubove stranice. Nula jest mjerenje.
+      if (got == null || !Number.isFinite(got)) continue;
+      count++;
+      const want = profile.margins[side];
+      const ok = atLeast ? got >= want - strict * 3 : near(got, want, strict * 3);
+      if (!ok) (index === 0 && coverLenient ? coverBad : bad).push(`${index + 1}. sekcija: ${side} ${got.toFixed(2)} cm`);
+    }
+    if (count > 0) measured++;
+    if (count < sides.length) incomplete = true;
+  });
+  if (!measured) {
+    return unmeasurableCheck('formatting', title, 'Ni u jednoj sekciji nije moguće očitati rubove stranice (w:pgMar).');
+  }
+  // Izmjereno odstupanje ostaje vidljivo i kad neki drugi rub nije zapisan.
+  if (bad.length) {
+    const earned = Math.max(0, 6 - bad.length * 1.5);
+    issues.push(issue('warning', 'formatting', atLeast ? 'Margine su uže od najmanjih dopuštenih' : 'Margine nisu jednake očekivanim postavkama',
+      bad.slice(0, 8).join('; '), 'Postavke stranice'));
+    return makeCheck('formatting', title, earned >= 3 ? 'warn' : 'fail', earned, 6, bad.slice(0, 4).join(' · '));
+  }
+  if (coverBad.length) {
+    const body = incomplete ? 'Nije moguće potvrditi sve rubove tijela rada.' : 'Tijelo rada odgovara profilu.';
+    issues.push(issue('warning', 'formatting', 'Naslovnica ima druge margine od tijela rada',
+      coverBad.slice(0, 8).join('; ') + ' · mnoge upute naslovnicu izuzimaju, pa ovo nije pad nego napomena', 'Postavke stranice'));
+    return makeCheck('formatting', title, 'warn', 5, 6, `Naslovnica (1. sekcija) ima druge margine: ${coverBad.slice(0, 4).join(' · ')}. ${body}`);
+  }
+  if (incomplete) {
+    return unmeasurableCheck('formatting', title, 'U barem jednoj sekciji nisu očitana sva četiri ruba stranice pa nije moguće potvrditi margine.');
+  }
+  return makeCheck('formatting', title, 'pass', 6, 6,
+    `Sve izmjerene sekcije (${measured}) ${atLeast ? 'nisu manje od profilom propisanog najmanjeg ruba' : 'približno odgovaraju profilu'}`);
+}
+
 export function evaluateFormatting(m: FormattingMeasurements, profile: any, strict: number): { checks: any[]; issues: any[] } {
  const checks: any[]=[];const issues: any[]=[];
  const dominantFont=m.body.font,dominantSize=m.body.size,dominantSpacing=m.body.spacing,dominantAlign=m.body.align;
@@ -53,7 +105,7 @@ export function evaluateFormatting(m: FormattingMeasurements, profile: any, stri
  const spVal=Number(dominantSpacing.value),spOk=profile.checkSpacing===false||near(spVal,profile.spacing,strict);const spGap=profile.checkSpacing!==false&&dominantSpacing.value?dominantGap(dominantSpacing,spOk):null;checks.push(profile.checkSpacing!==false&&!dominantSpacing.value?unmeasurableCheck('formatting','Prored osnovnog teksta',dominantSpacing.hasAbsoluteSpacing?'Prored je zadan u točkama pa ga nije moguće usporediti s propisanim višekratnikom.':'Word ne zapisuje prored kad je ostavljen na zadanoj vrijednosti, pa ga nije moguće izmjeriti.'):spGap?unmeasurableCheck('formatting','Prored osnovnog teksta',dominantGapDetail(spGap,'prored',dominantSpacing,spVal.toFixed(2))):makeCheck('formatting','Prored osnovnog teksta',profile.checkSpacing===false?'pass':spOk?'pass':'fail',profile.checkSpacing===false?0:(spOk?6:1),profile.checkSpacing===false?0:6,profile.checkSpacing===false?'Informativno: prored nije potvrđen kao obvezno pravilo za ovaj profil':`${spVal.toFixed(2)}`,spOk?null:issue('error','formatting','Prored nije usklađen s profilom',`Dominantni prored je ${spVal.toFixed(2)}, a očekuje se ${profile.spacing}.`)));
  const linesCheck = evaluateLinesPerPage({ size: dominantSize.value, spacing: dominantSpacing.value, font: dominantFont.value, sections }, profile.linesPerPage);
  if (linesCheck) checks.push(linesCheck);
- const _marginMeasured=(sections as any[]).filter((s: any)=>s&&s.margins).length;let marginEarn=6,marginDetail=profile.checkMargins===false?'Službena uputa ne navodi brojčane margine ? bez bodovnog kažnjavanja':'Margine nisu pronađene';if(profile.checkMargins!==false&&sections.length){const bad: any[]=[],coverBad: any[]=[];/* Izvor koji trazi "rubovi moraju biti siroki NAJMANJE 2,5 cm" ne kaznjava sira polja. Bez ovoga je rad s 3 cm sa svih strana, dakle uskladjen, padao na 0/6 jer je near() trazio TOCNU vrijednost uz toleranciju 0,36 cm. Izmjereno na forenzika-diplomski. */const _marginAtLeast=profile.marginsMinimum===true,_marginOk=(got: any,want: any)=>_marginAtLeast?Number(got)>=Number(want)-strict*3:near(got,want,strict*3);const _coverLenient=sections.length>1&&sections[0]&&sections[0].margins&&(sections[0].paragraphIndex==null||sections[0].paragraphIndex<=TITLE_PAGE_MAX_PARAGRAPHS);sections.forEach((s,i)=>{if(!s.margins)return;for(const side of ['top','right','bottom','left'])if(s.margins[side]!=null&&!_marginOk(s.margins[side],profile.margins[side]))(i===0&&_coverLenient?coverBad:bad).push(`${i+1}. sekcija: ${side} ${s.margins[side].toFixed(2)} cm`)});marginEarn=bad.length?Math.max(0,6-bad.length*1.5):(coverBad.length?5:6);marginDetail=bad.length?bad.slice(0,4).join(' · '):(coverBad.length?`Naslovnica (1. sekcija) ima druge margine: ${coverBad.slice(0,4).join(' · ')}. Tijelo rada odgovara profilu.`:`Sve izmjerene sekcije (${_marginMeasured}) ${_marginAtLeast?'nisu manje od profilom propisanog najmanjeg ruba':'približno odgovaraju profilu'}`);if(bad.length)issues.push(issue('warning','formatting',(_marginAtLeast?'Margine su uže od najmanjih dopuštenih':'Margine nisu jednake očekivanim postavkama'),bad.slice(0,8).join('; '),'Postavke stranice'));else if(coverBad.length)issues.push(issue('warning','formatting','Naslovnica ima druge margine od tijela rada',coverBad.slice(0,8).join('; ')+' · mnoge upute naslovnicu izuzimaju, pa ovo nije pad nego napomena','Postavke stranice'))}checks.push(profile.checkMargins!==false&&!_marginMeasured?unmeasurableCheck('formatting','Margine dokumenta','Nijedna sekcija dokumenta nema zapisane margine (w:pgMar), pa ih nije moguće usporediti s profilom.'):makeCheck('formatting','Margine dokumenta',profile.checkMargins===false?'pass':marginEarn===6?'pass':marginEarn>=3?'warn':'fail',profile.checkMargins===false?0:marginEarn,profile.checkMargins===false?0:6,profile.checkMargins===false?'Informativno: brojčane margine nisu potvrđene kao obvezno pravilo za ovaj profil':marginDetail));
+ checks.push(evaluateMargins(m.sections, profile, strict, issues));
  const requiresJustify = profile.checkJustify !== false && profile.justify === true;
  const alignTitle = 'Poravnanje osnovnog teksta';
  if (!requiresJustify) {
@@ -62,7 +114,10 @@ export function evaluateFormatting(m: FormattingMeasurements, profile: any, stri
    checks.push(unmeasurableCheck('formatting', alignTitle, 'Word nije zapisao poravnanje ni u jednom odlomku ni stilu, pa ga nije moguće izmjeriti.'));
  } else {
    const justified = dominantAlign.value === 'both' || dominantAlign.value === 'distribute';
-   checks.push(makeCheck('formatting', alignTitle, justified ? 'pass' : 'warn', justified ? 4 : 2, 4,
+   const gap = dominantGap(dominantAlign, justified);
+   checks.push(gap
+     ? unmeasurableCheck('formatting', alignTitle, dominantGapDetail(gap, 'poravnanje', dominantAlign, String(dominantAlign.value)))
+     : makeCheck('formatting', alignTitle, justified ? 'pass' : 'warn', justified ? 4 : 2, 4,
      String(dominantAlign.value), justified ? null : issue('warning', 'formatting',
        'Osnovni tekst nije dominantno obostrano poravnat', 'Odabrani profil očekuje obostrano poravnanje odlomaka.')));
  }

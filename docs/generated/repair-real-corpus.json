@@ -967,13 +967,13 @@
       "outcome": "pass",
       "before": {
         "checkCount": 39,
-        "passCount": 16,
-        "score": 63
+        "passCount": 15,
+        "score": 62
       },
       "after": {
         "checkCount": 39,
-        "passCount": 23,
-        "score": 87
+        "passCount": 22,
+        "score": 86
       },
       "beforeEntryCount": 9,
       "afterEntryCount": 9,

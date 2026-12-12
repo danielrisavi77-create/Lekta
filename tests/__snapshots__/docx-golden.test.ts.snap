@@ -3422,10 +3422,10 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "both",
-        "earned": 4,
-        "max": 4,
-        "status": "pass",
+        "detail": "Nije moguće utvrditi: Najzastupljenija vrijednost (poravnanje: both) pokriva samo 44% izmjerenog teksta, a za potvrdu mora pokriti više od 50%.",
+        "earned": 0,
+        "max": 0,
+        "status": "unmeasurable",
         "title": "Poravnanje osnovnog teksta",
       },
       {
@@ -3825,7 +3825,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
     "profile": "Pravni fakultet · Sveučilišni diplomski studij Socijalni rad · diplomski rad",
     "profileFingerprint": null,
     "profileStatus": "verified",
-    "score": 63,
+    "score": 62,
     "stats": {
       "characters": 442,
       "citations": 0,
