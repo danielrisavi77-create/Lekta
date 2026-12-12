@@ -15,7 +15,23 @@ import { describe, expect, it } from 'vitest';
 import { readFileSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { aggregateByFixer, deadFixers, type DocumentMeasurement } from '../scripts/corpus-gen/net-core.mts';
+import { aggregateByFixer, deadFixers, measurementRequests, type DocumentMeasurement } from '../scripts/corpus-gen/net-core.mts';
+
+it('samo sintetički scenarij mreže izričito uključuje navedene napredne zahvate', () => {
+  const items = [
+    { ruleId: 'redak', fixerId: 'line-spacing-fixer', params: {} },
+    { ruleId: 'pojmovi', fixerId: 'consistency-fixer', requiresConfirmation: true, params: {} },
+    { ruleId: 'citati', fixerId: 'citation-bibliography-sync-fixer', requiresConfirmation: true, params: {} },
+    { ruleId: 'savjet', fixerId: 'link-doi-fixer', requiresConfirmation: true, recommended: true, params: {} },
+    { ruleId: 'sadržaj', fixerId: 'required-section-fixer', requiresConfirmation: true, violated: false, params: {} },
+    { ruleId: 'bez odobrenja', fixerId: 'heading-case-fixer', requiresConfirmation: true, params: {} },
+  ];
+  expect(measurementRequests(items).map((r) => r.ruleId)).toEqual(['redak']);
+  const mreza = measurementRequests(items, 'synthetic-net');
+  expect(mreza.map((r) => r.ruleId)).toEqual(['redak', 'pojmovi', 'citati']);
+  expect(mreza[0].params).toEqual({ deep: true });
+  expect(measurementRequests(items, 'default')).toEqual([mreza[0]]);
+});
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const ARTEFAKT = join(ROOT, 'docs', 'generated', 'repair-net.json');

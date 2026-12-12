@@ -43,8 +43,8 @@ export function profileAction(reading: boolean, missingStudy: boolean, conflict:
 }
 
 // Nepoznat studij ne dobiva prvu vrijednost s popisa. Jedna jedina mogućnost ostaje valjana.
-export function requireStudyChoice(select: HTMLSelectElement): void {
-  if (select.options.length < 2) return;
+export function requireStudyChoice(select: HTMLSelectElement | null): void {
+  if (!select || select.options.length < 2) return;
   if (![...select.options].some((option) => !option.value)) {
     const placeholder = select.ownerDocument.createElement('option');
     placeholder.value = '';

@@ -16,7 +16,8 @@ import { readFileSync } from 'node:fs';
 import { analyzeFixture, resolveProfile } from '../../src/analysis/golden-entry';
 import { repairEntriesFor } from '../../src/profiles/profile-runtime-maps';
 import { buildAllRepairableItems } from '../../src/ui/repair-item-assembly';
-import { buildDefaultRepairRequests } from '../../src/repair/default-selection';
+import { buildDefaultRepairRequests, type DefaultSelectableItem } from '../../src/repair/default-selection';
+import { confirmedRepairRequests } from '../../tests/helpers/confirmed-repair-requests';
 import { applyFixers } from '../../src/repair/apply-fixers';
 import { detectPassRegressions } from '../../src/analysis/repair-regression';
 
@@ -27,7 +28,7 @@ export interface DocumentMeasurement {
   profileId: string | null;
   /** Provjere koje su pale PRIJE popravka, po stabilnom id-u. */
   paloPrije: string[];
-  /** Fixeri koje je zadani odabir zatrazio. */
+  /** Fixeri zatraženi u mjerenom scenariju. */
   zatrazeno: string[];
   /** Fixeri koji su proizveli unos u changelogu. */
   promijenili: string[];
@@ -47,7 +48,19 @@ function failingChecks(checks: Array<{ id?: string; status?: string; max?: numbe
     .sort();
 }
 
-export async function measureDocument(path: string, profileId: string | null): Promise<DocumentMeasurement> {
+type Scenario = 'default' | 'synthetic-net';
+
+/** U mreži testiramo i zahvate koji čekaju odluku. Ostala mjerenja zadržavaju stvarni predodabir. */
+export function measurementRequests(items: DefaultSelectableItem[], scenario: Scenario = 'default') {
+  if (scenario === 'default') return buildDefaultRepairRequests(items);
+  return confirmedRepairRequests(items, [
+    'bibliography-repair-fixer', 'citation-bibliography-sync-fixer', 'consistency-fixer',
+    'field-integrity-fixer', 'final-document-inspector-fixer', 'link-doi-fixer',
+    'required-section-fixer', 'section-surgery-fixer',
+  ]);
+}
+
+export async function measureDocument(path: string, profileId: string | null, scenario: Scenario = 'default'): Promise<DocumentMeasurement> {
   const bytes = new Uint8Array(readFileSync(path));
   const naziv = path.split(/[\\/]/).pop() as string;
   const before = await analyzeFixture(new File([bytes], naziv, { type: DOCX_MIME }), {
@@ -64,7 +77,7 @@ export async function measureDocument(path: string, profileId: string | null): P
     entries: profileId ? repairEntriesFor(profileId) : [],
     titleTemplate: null, // naslovnica trazi UI odabir predloska, pa je izvan mjerenja
   });
-  const requests = buildDefaultRepairRequests(items);
+  const requests = measurementRequests(items, scenario);
   const applied = await applyFixers(bytes, requests);
 
   const after = await analyzeFixture(new File([applied.docxBytes], `${naziv}-popravljen.docx`, { type: DOCX_MIME }), {

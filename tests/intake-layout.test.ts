@@ -776,7 +776,9 @@ describe('A-08 i A-09: istinit promo i upload na dodir', () => {
   it('A-08: oznaka videa ne obecava popravak ni ocjenu 100, nego popis nalaza i placeni popravak', () => {
     const oznaka = ulaz().querySelector('[data-promo-video]')?.getAttribute('aria-label') ?? '';
     expect(oznaka).toContain('pokaže popis nalaza');
-    expect(oznaka).toContain('popravak je zasebna, plaćena usluga');
+    expect(oznaka).toContain('U planiranoj ponudi popravak je zasebna, plaćena usluga.');
+    expect(oznaka).toContain('Tijekom besplatne bete nema naplate.');
+    expect(ulaz().querySelector('.intake-promo__head')?.textContent).toContain('Tijekom besplatne bete nema naplate.');
     expect(oznaka).not.toMatch(/ocjene 100|popravi formu/);
   });
 
