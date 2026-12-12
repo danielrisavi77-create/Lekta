@@ -7,7 +7,7 @@
  *  - violatingSpec: rad sa suprotnim vrijednostima (bodovane provjere moraju pasti),
  *  - assertions[]: popis dimenzija koje profil stvarno definira I koje builder kontrolira.
  *
- * Identitet nalaza je check.title (hrvatski string; engine nema checkId na check objektu).
+ * Identitet nalaza je stabilni check.id. Naslov služi za dohvat očekivanog ID-ja iz registra.
  * Citation-provjere se NAMJERNO ne assertaju (konzistentno s postojecim *-synthetic testovima;
  * citate pokrivaju tests/citation-*.test.ts). Koristi SIROVI engine (resolveProfile iz
  * golden-entry, bez scored/advisory demotije) kao i cijeli golden/sinteticki korpus.
@@ -15,6 +15,7 @@
  * NIJE izvor pravila i nista ne mijenja u engineu ni profilima (CLAUDE.md: parser se ne dira).
  */
 import { expect } from 'vitest';
+import { stableCheckId } from '../../src/scoring/check-id-registry';
 import { buildDocxFile, type DocSpec, type ParaSpec, TOC_FIELD_PARA } from './docx-builder';
 import { resolveProfile } from '../../src/analysis/golden-entry';
 import { analyzeDocx } from '../../src/analysis/analyze-docx';
@@ -251,9 +252,11 @@ function derivePlanFor(profileId: string, profile: any): ConformancePlan {
   return { profileId, workType: profile.selection?.workType || 'final', profile, compliantSpec, violatingSpec, assertions };
 }
 
-/** Nadji tocno jedan check po naslovu (dupli naslov = greska u derivaciji/engineu). */
+/** Nadji tocno jedan check po identitetu (dupli ID = greska u derivaciji/engineu). */
 function findOne(r: any, title: string, label: string): any {
-  const matches = (r.checks || []).filter((c: any) => c.title === title);
+  const id = stableCheckId(title);
+  if (!id) throw new Error(label + ': nepoznata provjera ' + title);
+  const matches = (r.checks || []).filter((c: { id?: string }) => c.id === id);
   expect(matches.length, `${label}: ocekivan tocno 1 check "${title}", nadjeno ${matches.length}`).toBe(1);
   return matches[0];
 }
@@ -270,7 +273,7 @@ async function analyzeWith(profile: any, file: File): Promise<any> {
     methodology: 'auto',
     selectionIds: {},
   };
-  return analyzeDocx(file, profile, settings, () => {});
+  return analyzeDocx(file, profile, settings, () => {}, { skipFinalDelay: true });
 }
 
 /**
@@ -318,7 +321,8 @@ async function runPlan(label0: string, plan: ConformancePlan): Promise<void> {
 
     if (!as.assertViolating) continue;
     const v = findOne(bad, as.checkTitle, `${label} violating`);
-    if (!(v.max > 0)) continue; // guard: nebodovano u ovom dokumentu ne moze pasti
+    expect(v.max, label + ': pogrešan primjer mora ostati mjerljiv').toBeGreaterThan(0);
+    expect(v.earned, label + ': pogrešan primjer mora izgubiti bodove').toBeLessThan(v.max);
     expect(['pass', 'informational'], `${label} violating: status ne smije biti pass ni informativan (${v.status})`).not.toContain(v.status);
   }
 }
@@ -448,12 +452,10 @@ export async function expectBaselineConformance(family: string, workType: string
 // najstroza mreza za detekciju parsera (CLAUDE.md: golden namjerno testira sirovi engine). Student
 // medjutim dobiva profil koji je prosao jos cetiri sloja (compose-profile.ts): baseline za jedinicu
 // bez profila, olaksani baseline za lagane radove, overlay katedre po vrsti rada, mentorov override
-// i scored/advisory demotiju. Demotija sama danas gasi barem jednu bodovanu dimenziju na 383 od 407
-// profila, pa sirova matrica NE dokazuje sto ce ocjena stvarno mjeriti.
+// i scored/advisory demotiju. Sirova matrica ne dokazuje sto ce ocjena stvarno mjeriti.
 //
-// Ovdje se zato vrti SLOZENI profil, ali na UZORKU: po jedan profil za svaki razlicit obrazac
-// demotije + sve kombinacije katedri + mentorov override. Puna slozena matrica bi udvostrucila
-// CI trosak bez nove informacije, jer profili s istim obrascem demotije prolaze iste grane.
+// run-shard provjerava svaki deklarirani par i sa slozenim profilom. Zasebni uzorak u
+// composed.test pokriva obrasce demotije, kombinacije katedri i mentorov override.
 import { composeAnalysisProfile, type MentorOverrideInput } from '../../src/profiles/compose-profile';
 import { LEGAL_DEPARTMENT_REGISTRY, PROFILE_STATUS } from '../../src/profiles/profile-registry';
 import advisoryMap from '../../data/profiles/advisory-map.json';

@@ -116,30 +116,31 @@ export function composeAnalysisProfile(input: ComposeProfileInput): Record<strin
 
   normalizeCheckFlags(base as never);
 
+  const protectedIds = demotionProtectedBy(overlay);
   if (override) {
     base.font = [override.font.trim() || 'Times New Roman'];
     base.size = [Number(override.sizePt) || 12];
     base.spacing = Number(override.spacing) || 1.5;
     const m = Number(override.marginCm) || 2.5;
     base.margins = { top: m, right: m, bottom: m, left: m };
+    // Mentor traži točan rub. Minimum iz pravila fakulteta više ne vrijedi.
+    delete base.marginsMinimum;
     // Sve cetiri zastavice eksplicitno: normalizeCheckFlags ih je prije mogao ugasiti profilu bez
     // vrijednosti, pa bi korisnikov izricit zahtjev inace bio tiho ignoriran.
     base.checkFont = true;
     base.checkSize = true;
     base.checkSpacing = true;
     base.checkMargins = true;
-    base.checkJustify = true;
+    for (const id of ['font', 'font-size', 'line-spacing', 'margins']) protectedIds.add(id);
   }
 
   const cit = citationMeta(citationStyle);
   base.accessDate = (definition?.rules as Record<string, unknown> | undefined)?.accessDate ?? cit.accessDate;
   base.citationMode = cit.mode;
 
-  // Scored/advisory demotija ide ZADNJA i samo bez overridea: korisnikov izricit zahtjev ne smije
-  // biti demotiran u informativan. Profil bez ruleEntries ostaje netaknut (advisoryDimensions unset).
-  // Dimenzije koje je katedra izricito propisala su zasticene: advisory mapa govori o izvoru
-  // OSNOVNOG profila i ne moze ponistiti noviji, specificniji izvor katedre.
-  if (!override && definition) applyBakedAdvisory(base, definition.id, demotionProtectedBy(overlay));
+  // Izuzete su samo vrijednosti koje su zadali katedra ili mentor. Ostale preporuke
+  // (npr. format papira ili numeriranje) i dalje ne utječu na ocjenu.
+  if (definition) applyBakedAdvisory(base, definition.id, protectedIds);
 
   return base;
 }

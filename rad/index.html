@@ -149,10 +149,12 @@
             <div class="override-box">
               <label class="override-toggle"><input type="checkbox" id="mentorOverride"><span>Imam posebne upute mentora, kolegija ili vlastiti predložak</span></label>
               <div class="custom-settings hidden" id="customSettings"><div class="form-grid">
-                <div class="field"><label for="customFont">Očekivani font</label><input class="input" id="customFont" value="Times New Roman"></div>
-                <div class="field"><label for="customSize">Veličina teksta</label><input class="input" id="customSize" type="number" min="8" max="18" step="0.5" value="12"></div>
+                <div class="field"><label for="customFont">Očekivani font</label><input class="input" id="customFont" list="mentorFonts" aria-describedby="mentorRepairNote" value="Times New Roman"></div>
+                <div class="field"><label for="customSize">Veličina teksta</label><input class="input" id="customSize" aria-describedby="mentorRepairNote" type="number" min="8" max="18" step="0.5" value="12"></div>
                 <div class="field"><label for="customSpacing">Prored</label><input class="input" id="customSpacing" type="number" min="1" max="3" step="0.05" value="1.5"></div>
                 <div class="field"><label for="customMargin">Margine (cm)</label><input class="input" id="customMargin" type="number" min="1" max="5" step="0.1" value="2.5"></div>
+                <datalist id="mentorFonts"></datalist>
+                <p id="mentorRepairNote" class="field full">Za automatski popravak odaberi font s popisa i veličinu od 8 do 16 pt. Drugi font ili veću veličinu Lekta može provjeriti, a u dokumentu ih uređuješ ručno.</p>
                 <div class="field full"><label for="mentorNotes">Posebni zahtjevi</label><textarea id="mentorNotes" rows="3" placeholder="Npr. fusnote, lijeva margina 3 cm, naslov tablice iznad, poseban predložak…"></textarea></div>
               </div></div>
             </div>

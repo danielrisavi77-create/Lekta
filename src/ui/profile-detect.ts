@@ -4,6 +4,7 @@
  * ne samo unizg. NE ulazi u analyzeDocx ni golden-entry (golden koristi fiksne profile), pa je bez
  * golden rizika: ovo je iskljucivo pred-popunjavanje UI izbornika, uvijek ispravljivo.
  */
+import { detectTitleWorkTypeMarker } from '../report/work-title';
 import { normalize } from '../utils/helpers';
 
 export interface DetectUnit {
@@ -22,20 +23,6 @@ export interface DetectedContext {
   program: string | null;
   workType: string | null;
 }
-
-// Vrsta rada iz normaliziranog teksta (bez dijakritike, bez razmaka). Redoslijed je specificnost:
-// doktorski/disertacija prije diplomskog, itd.
-// SKLONIDBA, ne doslovan oblik. `normalize` mice razmake, pa je "diplomski rad" -> "diplomskirad",
-// ali naslovnice gotovo uvijek pisu u genitivu: "u svrhu izrade diplomskog rada" -> "diplomskograda".
-// Stari uzorak `diplomskirad` takav tekst NIJE hvatao. Izmjereno na stvarnom korpusu: od 198 radova
-// bez profila vrsta rada je bila prepoznata na 14, a jedinica na 89.
-const WORK_TYPE_RULES: [string, RegExp][] = [
-  ['doctoral', /doktorsk|disertacij/],
-  ['specialist', /specijalistick/],
-  ['graduate', /diplomsk\w{0,3}rad/],
-  ['final', /zavrsn\w{0,3}rad/],
-  ['seminar', /seminarsk\w{0,3}rad/],
-];
 
 /**
  * SKLONIDBA NASLOVNICE. Naslovnica gotovo nikad ne pise naziv u nominativu: "na Fakultetu
@@ -180,14 +167,11 @@ export function detectContextFromText(units: DetectUnit[], rawText: string): Det
     }
   }
   if (!unit) return null;
-  let workType: string | null = null;
-  for (const [wt, re] of WORK_TYPE_RULES) {
-    if (re.test(n)) { workType = wt; break; }
-  }
+  const workType = detectTitleWorkTypeMarker(rawText);
   // Studij se bira po RAZLIKOVNOM dijelu naziva, uz razinu kao razrjesitelja. Dva studija istog
   // imena razlikuje samo razina ("Prijediplomski studij Politologija" i "Diplomski studij
   // Politologija"), pa bez nje izbor ovisi o poretku u katalogu.
-  const textLevel = levelOf(textWords);
+  const textLevel = levelOf(textWords) ?? (workType === 'doctoral' ? 'doktorski' : null);
   let program: string | null = null;
   let pbest = -1;
   const unitWords = detectWords(unit.name);
@@ -195,14 +179,21 @@ export function detectContextFromText(units: DetectUnit[], rawText: string): Det
     if (/^Opći/.test(p)) continue; // krovni profil nije studij koji se moze prepoznati iz teksta
     const core = programCore(p);
     const key = core.join('');
-    if (key.length < 5) continue;
+    const pw = detectWords(p);
+    // "Diplomski studiji EFST" ima kratku jezgru. Za takav naziv tražimo
+    // potpun slijed riječi, uključujući razinu i studij, nikad samu kraticu.
+    const shortName = key.length < 5;
+    if (shortName && (!key || !levelOf(pw) || pw.length < 3 || !phraseOccurs(textWords, pw))) continue;
     // Naziv cija je razlikovna jezgra samo IME FAKULTETA ("Diplomski studiji Akademije likovnih
     // umjetnosti") ne govori nista o studiju: pogodio bi svaku naslovnicu te ustanove i pobijedio
     // konkretan studij. Izmjereno: takvi nazivi davali su 85 krivih pogodaka na 668 programa.
     if (phraseOccurs(unitWords, core)) continue;
     if (!phraseOccurs(textWords, core)) continue;
-    const pw = detectWords(p);
-    const levelMatch = textLevel && levelOf(pw) === textLevel ? 1 : 0;
+    const candidateLevel = levelOf(pw);
+    // Jednako nazvani studij druge razine nije dokaz. Nepoznata razina ima
+    // prednost pred proturječnom, ali samo eksplicitan pogodak dobiva bonus.
+    if (textLevel && candidateLevel && candidateLevel !== textLevel) continue;
+    const levelMatch = textLevel && candidateLevel === textLevel ? 1 : 0;
     // "Strucni" i "Sveucilisni" studij istog imena razlikuje SAMO ta rijec, pa je ona dio odluke.
     const kindWord = pw.find((x) => /^(strucn|sveucilisn)/.test(x));
     const kindMatch = kindWord && textWords.some((x) => wordsMatch(x, kindWord)) ? 1 : 0;
@@ -210,6 +201,9 @@ export function detectContextFromText(units: DetectUnit[], rawText: string): Det
     if (score > pbest) {
       program = p;
       pbest = score;
+    } else if (score === pbest && p !== program) {
+      // Izjednačenje traži odabir korisnika, ne prvi redak registra.
+      program = null;
     }
   }
   return {

@@ -153,3 +153,25 @@ describe('jezik rada iz profila', () => {
     }
   });
 });
+
+describe('Vrsta dokumenta i razina studija', () => {
+  it.each([
+    ['ffos', 'Poslijediplomski sveucilisni studij Jezikoslovlje', 'doctoral'],
+    ['rrif', 'Specijalistički diplomski stručni studij Korporativne financije (seminarski rad)', 'seminar'],
+    ['zvu', 'Specijalisticki diplomski strucni studiji ZVU', 'graduate'],
+    ['efzg', 'Prijediplomski studiji Ekonomskog fakulteta (zavrsni rad)', 'final'],
+    ['vkjs', 'Specijalisticki diplomski strucni studij VKJS (seminarski rad)', 'seminar'],
+  ])('%s bira vrstu za koju postoji odgovarajući profil', (unitId, program, expected) => {
+    const exact = workTypesForSelection(VERIFIED_PROFILE_REGISTRY, unitId, program);
+    expect(exact.has(expected as WorkType)).toBe(true);
+    expect(defaultWorkTypeForProgram(program, exact, 'graduate')).toBe(expected);
+  });
+
+  it('ne zaključuje da je poslijediplomski studij diplomski ako nedostaje vrsta', () => {
+    expect(defaultWorkTypeForProgram('Poslijediplomski studij', new Set(), 'specialist')).toBe('specialist');
+  });
+
+  it('čuva zadani seminar na prijediplomskom studiju bez izričite vrste rada', () => {
+    expect(defaultWorkTypeForProgram('Prijediplomski studij Politologija', new Set(['final']), 'graduate')).toBe('seminar');
+  });
+});

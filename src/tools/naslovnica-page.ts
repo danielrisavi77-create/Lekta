@@ -15,7 +15,7 @@ import { selectTemplate, TITLE_PAGE_TEMPLATES, ensureTemplatesHeavy, templatesHe
 import { workTypeLabel } from '../config/config-loader';
 import { parseTitlePageParams, serializeTitlePageParams } from '../title-pages/title-page-params';
 import { readFacultyContext, saveFacultyContext } from './faculty-context';
-import { defaultWorkTypeForProgram } from '../ui/work-selection';
+import { defaultWorkTypeForProgram, visibleProgramsForUnit, workTypesForSelection } from '../ui/work-selection';
 import type { WorkType } from '../profiles/profile-schema';
 import { renderTemplateSheet } from '../title-pages/render-sheet';
 
@@ -249,10 +249,12 @@ function populateUnits(institutionId: string) {
   if (unitSel) unitSel.disabled = !inst;
 }
 
+const { default: profileIndex } = await import('../../data/profiles/verified-profiles-index.json');
+
 function populatePrograms(unitId: string) {
   const inst = ZAGREB_CATALOG.find((i) => i.units.some((u) => u.id === unitId));
   const unit = inst?.units.find((u) => u.id === unitId);
-  const programs = (unit?.programs || []).map((name) => ({ name }));
+  const programs = (unit?.programs?.length ? visibleProgramsForUnit(profileIndex, unit) : []).map((name) => ({ name }));
   fillSelect($('#tp-program'), unit ? 'Odaberi studij (opcionalno)' : 'Prvo odaberi fakultet', programs, true);
   const programSel = $('#tp-program');
   if (programSel) programSel.disabled = !unit || !programs.length;
@@ -350,7 +352,8 @@ function onProgramChange() {
   if (program) {
     $(FIELDS.study).value = studyTextForProgram(program);
     studyAuto = true;
-    const wt = defaultWorkTypeForProgram(program, new Set(), currentLevel());
+    const exact = workTypesForSelection(profileIndex, $('#tp-unit')?.value || '', program);
+    const wt = defaultWorkTypeForProgram(program, exact, currentLevel());
     const wtSel = $('#tp-worktype');
     if (wtSel && [...wtSel.options].some((o: any) => o.value === wt)) wtSel.value = wt;
   } else if (studyAuto) {

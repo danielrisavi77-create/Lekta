@@ -1,0 +1,82 @@
+// @vitest-environment node
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { describe, expect, it } from 'vitest';
+import { composeAnalysisProfile } from '../src/profiles/compose-profile';
+import { mentorRepairSupported, MENTOR_REPAIR_FONTS } from '../src/ui/mentor-repair-support';
+import { PARAM_AUTHORITY, resolveRequestParams } from '../src/repair/param-authority';
+
+const root = fileURLToPath(new URL('../src/', import.meta.url));
+
+async function variant<T>(file: string, from: string, to: string, check: (mod: T) => string[]) {
+  const dir = mkdtempSync(join(tmpdir(), 'lekta-mentor-'));
+  try {
+    const original = join(root, file);
+    const source = readFileSync(original, 'utf8').replace(/\r\n/g, '\n')
+      .replace(/from '(\.[^']+)'/g, (_, ref: string) => 'from ' + JSON.stringify(resolve(dirname(original), ref + '.ts').replaceAll('\\', '/')));
+    expect(source.split(from)).toHaveLength(2);
+    const copy = join(dir, 'variant.ts');
+    writeFileSync(copy, source.replace(from, to));
+    return check(await import(pathToFileURL(copy).href) as T);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+}
+
+function problems({ composeAnalysisProfile: compose }: { composeAnalysisProfile: typeof composeAnalysisProfile }) {
+  const bad: string[] = [];
+  const override = { font: 'Arial', sizePt: 11, spacing: 2, marginCm: 3 };
+  const doc = compose({ definition: { id: 'fpzg-doktorski-politologija', rules: { requireToc: true, justify: true } },
+    workType: 'doctoral', citationStyle: 'fpzg', override });
+  if (doc.requireToc !== false) bad.push('toc');
+  if (doc.checkJustify !== false) bad.push('justify');
+  const graduate = compose({ definition: { id: 'forenzika-diplomski', rules: { marginsMinimum: true } },
+    workType: 'graduate', citationStyle: 'fpzg', override });
+  if (graduate.marginsMinimum) bad.push('minimum');
+  return bad;
+}
+
+function mismatches({ mentorRepairSupported: supports }: { mentorRepairSupported: typeof mentorRepairSupported }) {
+  const bad: string[] = [];
+  const profile = 'fpzg-politologija-diplomski';
+  const entries = Object.entries(PARAM_AUTHORITY[profile]);
+  const dimensions: [string, string, (number | string)[]][] = [
+    ['font', 'fontName', [...MENTOR_REPAIR_FONTS, 'Nedostupan']],
+    ['font-size', 'fontSizePt', [7.5, 8, 12, 16, 17, 18]],
+    ['line-spacing', 'multiplier', [0.5, 1, 2, 3, 3.1]],
+  ];
+  for (const [axis, key, values] of dimensions) {
+    const entry = entries.find(([, e]) => key in e.p);
+    if (!entry) throw new Error('Nedostaje cilj za ' + key);
+    const [ruleId, e] = entry;
+    for (const value of values) {
+      const params = { [key]: value };
+      const accepted = resolveRequestParams(profile, ruleId, e.f, params, true).source === 'mentor-override';
+      if (accepted !== supports(axis, params)) bad.push(axis + ' ' + value);
+    }
+  }
+  return bad;
+}
+
+describe('Granice utjecaja mentorovih postavki', () => {
+  it('izvor i nemutirana kopija odgovaraju ugovoru', async () => {
+    expect(problems({ composeAnalysisProfile })).toEqual([]);
+    expect(mismatches({ mentorRepairSupported })).toEqual([]);
+    const anchor = 'delete base.marginsMinimum;';
+    expect(await variant('profiles/compose-profile.ts', anchor, anchor, problems)).toEqual([]);
+    const fonts = Object.values(PARAM_AUTHORITY).flatMap(r => Object.values(r))
+      .filter(e => e.f === 'font-fixer')
+      .flatMap(e => [e.p.fontName, ...((e.p.fontNameAllowed as string[] | undefined) ?? [])])
+      .filter(Boolean);
+    expect(new Set(fonts)).toEqual(new Set(MENTOR_REPAIR_FONTS));
+  });
+  it('izostanak ograničenja prepoznaje po točno pogođenim provjerama', async () => {
+    expect(await variant('profiles/compose-profile.ts', 'if (definition) applyBakedAdvisory',
+      'if (!override && definition) applyBakedAdvisory', problems)).toEqual(['toc', 'justify']);
+    expect(await variant('profiles/compose-profile.ts', 'delete base.marginsMinimum;', '', problems)).toEqual(['minimum']);
+    expect(await variant('ui/mentor-repair-support.ts', 'fontSizePt, 8, 16', 'fontSizePt, 8, 18', mismatches))
+      .toEqual(['font-size 17', 'font-size 18']);
+  });
+});

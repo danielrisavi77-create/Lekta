@@ -84,3 +84,19 @@ describe('profileToReportWorkType', () => {
     expect(profileToReportWorkType('nepoznato')).toBe('zavrsni');
   });
 });
+
+describe('Izričita oznaka na naslovnici', () => {
+  it.each([
+    ['Doktorski studij\nSeminarski rad', 'seminar'],
+    ['Specijalistički diplomski stručni studij\nDiplomski rad', 'graduate'],
+    ['Poslijediplomski studij bez naziva rada', null],
+    ['Mentor specijalističkog studija', null],
+    ['Tema specijalističkog završnog rada', 'specialist'],
+    ['Poslovni odjel (diplomski rad, Karlovac)\nSeminarski rad', 'seminar'],
+    ['Prijediplomski studiji (završni rad)', 'final'],
+    ['Diplomski studij\n(Seminarski rad)', 'seminar'],
+    ['DOKTORSKA DISERTACIJA', 'doctoral'],
+  ])('%s', (title, kind) => {
+    expect(detectTitleWorkTypeMarker(title)).toBe(kind);
+  });
+});

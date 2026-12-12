@@ -1,7 +1,10 @@
 import { ZAGREB_CATALOG } from '../catalog/catalog-loader';
 import rawWorkTypeLabels from '../../data/work-type-labels.json';
 import { safeStorageGet, safeStorageSet, STORAGE_KEYS } from './browser-storage';
-import { defaultWorkTypeForProgram, visibleProgramsForUnit } from '../ui/work-selection';
+import { defaultWorkTypeForProgram, visibleProgramsForUnit, workTypesForSelection } from '../ui/work-selection';
+
+// Isti javni indeks kao u analizi, bez pravila, nacrta i izvora.
+const { default: profileIndex } = await import('../../data/profiles/verified-profiles-index.json');
 
 type Preferences = Record<string, unknown>;
 
@@ -125,7 +128,7 @@ export function openSiteProfileDrawer(
 
   const fillPrograms = (preferred = program.value || text(saved.program)): void => {
     const pickedUnit = selectedInstitution()?.units.find((item) => item.id === unit.value);
-    const values = pickedUnit ? visibleProgramsForUnit([], pickedUnit) : [];
+    const values = pickedUnit ? visibleProgramsForUnit(profileIndex, pickedUnit) : [];
     program.replaceChildren(option(program, '', values.length ? 'Odaberi studij' : 'Odaberi fakultet za popis studija'), ...values.map((value) => option(program, value, value)));
     program.value = values.includes(preferred) ? preferred : values[0] ?? '';
     program.disabled = !pickedUnit || values.length === 0;
@@ -136,7 +139,7 @@ export function openSiteProfileDrawer(
     // Izričito spremljena (valjana) vrsta rada ima prednost; razinski default tek bez nje ili pri promjeni studija.
     const current = all.some(([key]) => key === preferred)
       ? preferred
-      : defaultWorkTypeForProgram(program.value, new Set(), preferred || 'graduate');
+      : defaultWorkTypeForProgram(program.value, workTypesForSelection(profileIndex, unit.value, program.value), preferred || 'graduate');
     workType.replaceChildren(...all.map(([key, label]) => option(workType, key, label)));
     workType.value = all.some(([key]) => key === current) ? current : all[0]?.[0] ?? '';
     workType.disabled = all.length === 0;
