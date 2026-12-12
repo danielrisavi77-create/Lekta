@@ -31,9 +31,13 @@ const mutanti: Array<[string, string, string, string[]]> = [
   ['bez-proracuna-neograniceno', '  if pass_budget is null then\n    -- Pass bez proracuna je greska konfiguracije: zatvoreno, nikad neograniceno.\n    raise exception', '  if pass_budget is null then\n    pass_budget := 0;\n    raise notice', ['bez proracuna']],
   ['dnevni-broji-pass', '      and r.pass_entitlement_id is null\n', '', ['dnevni bez Passa']],
   ['v3-default', '  p_project_id uuid\n) returns jsonb', '  p_project_id uuid default null\n) returns jsonb', ['preopterecenje']],
-  ['tudi-pass', 'r.request_id = b.request_id and r.pass_entitlement_id is not null', 'r.request_id = b.request_id and r.pass_entitlement_id = pass.id', ['tudi Pass']],
+  ['tudi-pass', 'r.request_id = b.request_id and r.pass_entitlement_id is not null', 'r.request_id = b.request_id and r.pass_entitlement_id = any(p_pass_ids)', ['tudi Pass']],
   ['zastarjela-procjena', "when r.status = 'reserved' and r.created_at >= now() - interval '24 hours'\n        then r.estimated_charge", "when r.status = 'reserved' then r.estimated_charge", ['zastarjela procjena']],
   ['kaskada-projekta', 'references public.academic_projects(id) on delete set null;', 'references public.academic_projects(id) on delete cascade;', ['kaskada projekta']],
+  ['skup-najnoviji', '  select array_agg(e.id order by e.created_at, e.id) into pass_ids', '  select (array_agg(e.id order by e.created_at desc, e.id))[1:1] into pass_ids', ['skup Passova']],
+  ['max-umjesto-zbroja', 'else sum(b.budget_units) end::bigint', 'else max(b.budget_units) end::bigint', ['zbroj proracuna']],
+  ['skup-preskace-bez-proracuna', 'count(*) filter (where b.budget_units is null) > 0 then null', 'false then null', ['skup bez proracuna']],
+  ['pool-klijent-execute', 'grant execute on function public.katedra_pass_pool_spent(uuid[])\n  to service_role;', 'grant execute on function public.katedra_pass_pool_spent(uuid[])\n  to service_role, authenticated;', ['klijentski grant']],
   ['klijent-execute', 'grant execute on function public.katedra_pass_spent(uuid)\n  to service_role;', 'grant execute on function public.katedra_pass_spent(uuid)\n  to service_role, authenticated;', ['klijentski grant']],
 ];
 

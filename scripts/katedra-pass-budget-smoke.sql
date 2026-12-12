@@ -250,6 +250,76 @@ begin
   raise notice 'ok: naplata trosi samo svoj Pass, zastarjela procjena ne trosi';
 end $$;
 
+-- 5c. Vise aktivnih Passova istog projekta (odluka vlasnika 2026-12-12): neutroseni ostatak
+--     starijeg Passa prelazi na noviji, potrosnja se mjeri nad cijelim skupom, rezervacija se
+--     veze uz najstariji Pass s vlastitim ostatkom, a istekli Pass ispada iz skupa.
+do $$
+declare r jsonb; s1 bigint; est bigint;
+begin
+  update public.katedra_pass_budgets set budget_units = 200000 where work_type = 'seminarski';
+  update public.katedra_pass_budgets set budget_units = 100000 where work_type = 'zavrsni';
+  s1 := public.katedra_pass_spent('e0000000-0000-4000-8000-000000000001');
+  insert into public.entitlements (id, user_id, work_type, provider, product_id, academic_project_id, created_at, purchase_expires_at, status) values
+    ('e0000000-0000-4000-8000-000000000005', '11111111-1111-4111-8111-111111111111', 'zavrsni', 'stripe', 'katedra_pass_zavrsni',
+     'aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa1', now() - interval '1 minute', now() + interval '100 days', 'active');
+
+  -- Sam novi Pass (100000) ni ostatak starog ne pokrivaju ovu procjenu; skup pokriva.
+  est := (200000 - s1) + 100000 - 10000;
+  r := public.katedra_reserve_request('11111111-1111-4111-8111-111111111111', 'skup-1', est, 'aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa1');
+  if est <= 100000 or r ->> 'status' <> 'reserved' or (r ->> 'budget')::bigint <> 300000
+     or (r ->> 'passes')::integer <> 2 or (r ->> 'spent')::bigint <> s1 + est
+     or (r ->> 'remaining')::bigint <> 10000 then
+    raise exception 'FAIL ostatak starijeg Passa ne prelazi na noviji: s1=%, est=%, %', s1, est, r;
+  end if;
+  if (select pass_entitlement_id from public.katedra_request_reservations where request_id = 'skup-1')
+     <> 'e0000000-0000-4000-8000-000000000001' then
+    raise exception 'FAIL rezervacija nije vezana uz najstariji Pass s ostatkom';
+  end if;
+  perform pg_temp.ostari();
+
+  -- Stari Pass je sad iscrpljen: iduca rezervacija ide na novi.
+  r := public.katedra_reserve_request('11111111-1111-4111-8111-111111111111', 'skup-2b', 5000, 'aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa1');
+  if r ->> 'status' <> 'reserved' or r ->> 'workType' <> 'zavrsni'
+     or (select pass_entitlement_id from public.katedra_request_reservations where request_id = 'skup-2b')
+        <> 'e0000000-0000-4000-8000-000000000005' then
+    raise exception 'FAIL iscrpljen stari Pass i dalje prima rezervacije: %', r;
+  end if;
+  perform pg_temp.ostari();
+  r := public.katedra_reserve_request('11111111-1111-4111-8111-111111111111', 'skup-2', 20000, 'aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa1');
+  if r ->> 'status' <> 'budget' or (r ->> 'remaining')::bigint <> 5000 or (r ->> 'passes')::integer <> 2 then
+    raise exception 'FAIL iscrpljen skup Passova: %', r;
+  end if;
+
+  -- Skup je zatvoren ako ijedan aktivni Pass nema proracun.
+  delete from public.katedra_pass_budgets where work_type = 'zavrsni';
+  begin
+    r := public.katedra_reserve_request('11111111-1111-4111-8111-111111111111', 'skup-x', 1, 'aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa1');
+    raise exception 'FAIL skup s Passom bez proracuna prolazi: %', r;
+  exception when sqlstate 'P0001' then
+    if sqlerrm like 'FAIL%' then raise; end if;
+  end;
+  insert into public.katedra_pass_budgets (work_type, budget_units) values ('zavrsni', 100000);
+
+  -- Istekli stariji Pass ispada iz skupa: ni proracun ni njegova potrosnja.
+  update public.entitlements set purchase_expires_at = now() - interval '1 second'
+    where id = 'e0000000-0000-4000-8000-000000000001';
+  r := public.katedra_reserve_request('11111111-1111-4111-8111-111111111111', 'skup-3', 20000, 'aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa1');
+  -- 6000 = skup-2b (5000) + direkt-poslije iz koraka 5 (1000, naplata bez rezervacije).
+  if r ->> 'status' <> 'reserved' or (r ->> 'budget')::bigint <> 100000 or (r ->> 'passes')::integer <> 1
+     or (r ->> 'spent')::bigint <> 26000 then
+    raise exception 'FAIL istekli stariji Pass ostaje u skupu: %', r;
+  end if;
+  perform pg_temp.ostari();
+
+  update public.entitlements set purchase_expires_at = now() + interval '100 days'
+    where id = 'e0000000-0000-4000-8000-000000000001';
+  delete from public.katedra_request_reservations where request_id in ('skup-1', 'skup-2b', 'skup-3');
+  delete from public.entitlements where id = 'e0000000-0000-4000-8000-000000000005';
+  update public.katedra_pass_budgets set budget_units = 1000000 where work_type = 'seminarski';
+  update public.katedra_pass_budgets set budget_units = 1500000 where work_type = 'zavrsni';
+  raise notice 'ok: skup aktivnih Passova dijeli proracun, istekli Pass ispada';
+end $$;
+
 -- 6. Prava ogranicenja brzine ostaju: 2 otvorene rezervacije = concurrency, 8 u minuti = rate.
 do $$
 declare r jsonb; i integer;

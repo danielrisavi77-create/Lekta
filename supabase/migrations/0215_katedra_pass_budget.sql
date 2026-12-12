@@ -13,9 +13,12 @@
 --      Pass na ciji je proracun pala.
 --   3. Novo preopterecenje katedra_reserve_request(p_user, p_request_id, p_estimated_charge,
 --      p_project_id). Zastita od zloupotrebe ostaje po korisniku i po minuti (concurrency, rate).
---      Projekt s aktivnim Katedra Passom trosi proracun tog Passa: zbroj stvarne naplate i
+--      Projekt s aktivnim Katedra Passom trosi proracun Passa: zbroj stvarne naplate i
 --      otvorenih procjena svih rezervacija vezanih uz taj Pass, plus naplate tog projekta od
 --      kupnje Passa koje nemaju rezervaciju. Iscrpljen proracun vraca 'budget', nikad 'rate'.
+--      Vise aktivnih Passova istog projekta (odluka vlasnika 2026-12-12): proracun je zbroj
+--      njihovih proracuna, potrosnja se mjeri nad cijelim skupom, pa neutroseni ostatak starijeg
+--      Passa prelazi na noviji.
 --      Projekt bez Passa (starter) zadrzava dnevni sigurnosni strop i vraca 'daily_ceiling'.
 --   4. Stari katedra_reserve_request(uuid, text, bigint) ostaje s istim povratom ('rate' za dnevni
 --      strop), ali u dnevni zbroj vise ne broji rezervacije vezane uz Pass. Dok Katedra ne prijede
@@ -164,25 +167,40 @@ as $$
   ) costs
 $$;
 
--- Potrosnja jednog Passa: rezervacije vezane uz Pass (stvarna naplata ili otvorena procjena) i
--- naplate projekta od kupnje Passa koje nisu vezane ni uz jedan Pass. Naplata rezervacije drugog
--- Passa (npr. zahtjev starog Passa namiren nakon kupnje novog) trosi samo svoj Pass, ne oba.
--- Otvorena procjena vrijedi 24 sata, kao u dnevnom zbroju: rezervacija koju je srusen proces
--- ostavio bez naplate i bez otpustanja ne smije zauvijek jesti placeni proracun. Kasnija stvarna
--- naplata (katedra_consume, katedra_mark_pending) i dalje se broji preko retka naplate.
-create or replace function public.katedra_pass_spent(p_pass_entitlement_id uuid)
+-- Potrosnja skupa aktivnih Passova jednog projekta (odluka vlasnika 2026-12-12: neutroseni
+-- ostatak starijeg Passa prelazi na noviji, potrosnja se mjeri nad cijelim skupom). Broje se
+-- rezervacije vezane uz bilo koji Pass iz skupa (stvarna naplata ili otvorena procjena) i naplate
+-- projekta od najranije kupnje u skupu koje nisu vezane ni uz jedan Pass. Naplata zahtjeva Passa
+-- izvan skupa (npr. isteklog) ne trosi skup. Otvorena procjena vrijedi 24 sata, kao u dnevnom
+-- zbroju: rezervacija koju je srusen proces ostavio bez naplate i bez otpustanja ne smije zauvijek
+-- jesti placeni proracun. Kasnija stvarna naplata (katedra_consume, katedra_mark_pending) i dalje
+-- se broji preko retka naplate. Skup mora pripadati jednom korisniku i jednom projektu, inace
+-- greska (zatvoreno), jer bi se naplate projekta inace tiho izgubile iz zbroja.
+create or replace function public.katedra_pass_pool_spent(p_pass_ids uuid[])
 returns bigint
-language sql
+language plpgsql
 stable
 security definer
 set search_path = public, pg_temp
 as $$
-  with pass as (
-    select e.id, e.user_id, e.academic_project_id, e.created_at
-    from public.entitlements e
-    where e.id = p_pass_entitlement_id
-  )
-  select coalesce(sum(cost), 0)::bigint
+declare
+  n_users integer;
+  n_projects integer;
+  pool_user uuid;
+  pool_project uuid;
+  pool_since timestamptz;
+  result bigint;
+begin
+  select count(distinct e.user_id), count(distinct e.academic_project_id),
+         min(e.user_id::text)::uuid, min(e.academic_project_id::text)::uuid, min(e.created_at)
+    into n_users, n_projects, pool_user, pool_project, pool_since
+  from public.entitlements e
+  where e.id = any(p_pass_ids);
+  if n_users <> 1 or n_projects > 1 then
+    raise exception 'Pass pool must belong to exactly one user and one project' using errcode = '22023';
+  end if;
+
+  select coalesce(sum(cost), 0)::bigint into result
   from (
     select case
       when b.status in ('settled', 'pending_reconciliation') then b.charged
@@ -190,26 +208,36 @@ as $$
         then r.estimated_charge
       else 0
     end::bigint as cost
-    from pass
-    join public.katedra_request_reservations r
-      on r.pass_entitlement_id = pass.id and r.user_id = pass.user_id
+    from public.katedra_request_reservations r
     left join public.katedra_billing_attempts b
       on b.request_id = r.request_id and b.user_id = r.user_id
+    where r.pass_entitlement_id = any(p_pass_ids) and r.user_id = pool_user
 
     union all
 
     select b.charged::bigint as cost
-    from pass
-    join public.katedra_billing_attempts b
-      on b.project_id = pass.academic_project_id and b.user_id = pass.user_id
-    where b.created_at >= pass.created_at
+    from public.katedra_billing_attempts b
+    where b.project_id = pool_project and b.user_id = pool_user
+      and b.created_at >= pool_since
       and b.status in ('settled', 'pending_reconciliation')
       and not exists (
         select 1
         from public.katedra_request_reservations r
         where r.request_id = b.request_id and r.pass_entitlement_id is not null
       )
-  ) costs
+  ) costs;
+  return result;
+end $$;
+
+-- Potrosnja jednog Passa: skup od jednog clana. Sluzi za izbor Passa uz koji se veze rezervacija.
+create or replace function public.katedra_pass_spent(p_pass_entitlement_id uuid)
+returns bigint
+language sql
+stable
+security definer
+set search_path = public, pg_temp
+as $$
+  select public.katedra_pass_pool_spent(array[p_pass_entitlement_id])
 $$;
 
 -- 3. Ugovor v3: proracun po Passu, zastita od zloupotrebe po minuti.
@@ -230,6 +258,7 @@ declare
   existing public.katedra_request_reservations;
   active_count integer;
   window_count integer;
+  pass_ids uuid[];
   pass_id uuid;
   pass_work_type text;
   pass_budget bigint;
@@ -288,8 +317,11 @@ begin
     return jsonb_build_object('status', 'rate');
   end if;
 
-  -- Aktivni Katedra Pass ovog projekta (isti filtar kao Katedrin lookupActiveProjectPass).
-  select e.id, e.work_type into pass_id, pass_work_type
+  -- Aktivni Katedra Passovi ovog projekta (isti filtar kao Katedrin lookupActiveProjectPass).
+  -- Odluka vlasnika 2026-12-12: proracun je zbroj proracuna SVIH aktivnih Passova projekta, pa
+  -- neutroseni ostatak starijeg Passa prelazi na noviji. Istekli ili refundirani Pass ne donosi
+  -- ni proracun ni potrosnju.
+  select array_agg(e.id order by e.created_at, e.id) into pass_ids
   from public.entitlements e
   where e.user_id = p_user
     and e.academic_project_id = p_project_id
@@ -299,11 +331,9 @@ begin
     and (
       e.product_id in ('katedra_pass_seminarski', 'katedra_pass_zavrsni', 'katedra_pass_diplomski')
       or (e.product_id is null and e.work_type in ('seminarski', 'zavrsni', 'diplomski'))
-    )
-  order by e.created_at desc, e.id
-  limit 1;
+    );
 
-  if pass_id is null then
+  if pass_ids is null then
     -- Projekt bez Passa: starter ostaje pod dnevnim sigurnosnim stropom.
     select public.katedra_daily_charge(p_user) into daily_charge;
     if daily_charge + p_estimated_charge > 100000 then
@@ -325,19 +355,34 @@ begin
     );
   end if;
 
-  select b.budget_units into pass_budget
-  from public.katedra_pass_budgets b
-  where b.work_type = pass_work_type;
+  select case when count(*) filter (where b.budget_units is null) > 0 then null
+              else sum(b.budget_units) end::bigint
+    into pass_budget
+  from public.entitlements e
+  left join public.katedra_pass_budgets b on b.work_type = e.work_type
+  where e.id = any(pass_ids);
   if pass_budget is null then
     -- Pass bez proracuna je greska konfiguracije: zatvoreno, nikad neograniceno.
-    raise exception 'Pass budget is not configured for %', pass_work_type using errcode = 'P0001';
+    raise exception 'Pass budget is not configured for project %', p_project_id using errcode = 'P0001';
   end if;
 
-  select public.katedra_pass_spent(pass_id) into spent;
+  -- Rezervacija se veze uz najstariji Pass kojem jos ostaje vlastiti proracun (ostatak starijeg
+  -- trosi se prvi, pa njegovim istekom nestaje samo njegova potrosnja), inace uz najnoviji.
+  select e.id, e.work_type into pass_id, pass_work_type
+  from public.entitlements e
+  join public.katedra_pass_budgets b on b.work_type = e.work_type
+  cross join lateral (select public.katedra_pass_spent(e.id) < b.budget_units as has_room) x
+  where e.id = any(pass_ids)
+  order by x.has_room desc,
+           case when x.has_room then e.created_at end asc,
+           e.created_at desc, e.id
+  limit 1;
+
+  select public.katedra_pass_pool_spent(pass_ids) into spent;
   if spent + p_estimated_charge > pass_budget then
     return jsonb_build_object(
       'status', 'budget', 'scope', 'pass', 'workType', pass_work_type,
-      'budget', pass_budget, 'spent', spent,
+      'budget', pass_budget, 'spent', spent, 'passes', cardinality(pass_ids),
       'remaining', greatest(pass_budget - spent, 0)
     );
   end if;
@@ -350,7 +395,7 @@ begin
 
   return jsonb_build_object(
     'status', 'reserved', 'scope', 'pass', 'workType', pass_work_type,
-    'budget', pass_budget, 'spent', spent + p_estimated_charge,
+    'budget', pass_budget, 'spent', spent + p_estimated_charge, 'passes', cardinality(pass_ids),
     'remaining', greatest(pass_budget - spent - p_estimated_charge, 0)
   );
 end $$;
@@ -366,6 +411,10 @@ grant execute on function public.katedra_reserve_request(uuid, text, bigint, uui
 revoke all on function public.katedra_daily_charge(uuid)
   from public, anon, authenticated;
 grant execute on function public.katedra_daily_charge(uuid)
+  to service_role;
+revoke all on function public.katedra_pass_pool_spent(uuid[])
+  from public, anon, authenticated;
+grant execute on function public.katedra_pass_pool_spent(uuid[])
   to service_role;
 revoke all on function public.katedra_pass_spent(uuid)
   from public, anon, authenticated;

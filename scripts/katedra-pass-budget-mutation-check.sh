@@ -61,14 +61,20 @@ mutate 'stari dnevni zbroj broji rezervacije Passa' 'FAIL stari poziv broji reze
 mutate 'otpustena procjena trosi proracun' 'FAIL otpustena rezervacija i dalje trosi' \
   "      else 0
     end::bigint as cost
-    from pass" \
+    from public.katedra_request_reservations r
+    left join public.katedra_billing_attempts b
+      on b.request_id = r.request_id and b.user_id = r.user_id
+    where r.pass_entitlement_id = any(p_pass_ids)" \
   "      else r.estimated_charge
     end::bigint as cost
-    from pass"
+    from public.katedra_request_reservations r
+    left join public.katedra_billing_attempts b
+      on b.request_id = r.request_id and b.user_id = r.user_id
+    where r.pass_entitlement_id = any(p_pass_ids)"
 
 mutate 'naplata prije kupnje Passa trosi proracun' 'FAIL naplata bez rezervacije' \
-  "    where b.created_at >= pass.created_at" \
-  "    where true"
+  "      and b.created_at >= pool_since" \
+  "      and true"
 
 mutate 'bez minutnog ogranicenja brzine' 'FAIL rate nakon 8 u minuti' \
   "  if window_count >= 8 then
@@ -78,12 +84,12 @@ mutate 'bez minutnog ogranicenja brzine' 'FAIL rate nakon 8 u minuti' \
   -- Aktivni Katedra Pass" \
   "  -- Aktivni Katedra Pass"
 
-mutate 'istekli Pass daje proracun' 'FAIL istekli ili refundirani Pass daje proracun' \
+mutate 'istekli Pass daje proracun' 'FAIL istekli stariji Pass ostaje u skupu' \
   "    and e.purchase_expires_at > now()
     and (" \
   "    and ("
 
-mutate 'Pass bez proracuna je neogranicen' 'FAIL Pass bez proracuna' \
+mutate 'Pass bez proracuna je neogranicen' 'FAIL skup s Passom bez proracuna prolazi' \
   "  if pass_budget is null then" \
   "  if pass_budget is null then pass_budget := 9223372036854775807; end if;
   if false then"
@@ -118,7 +124,7 @@ mutate 'authenticated dobiva execute' 'FAIL anon ili authenticated ima execute' 
 
 mutate 'novi Pass placa zahtjev starog Passa' 'FAIL novi Pass placa zahtjev starog Passa' \
   "        where r.request_id = b.request_id and r.pass_entitlement_id is not null" \
-  "        where r.request_id = b.request_id and r.pass_entitlement_id = pass.id"
+  "        where r.request_id = b.request_id and r.pass_entitlement_id = any(p_pass_ids)"
 
 mutate 'zastarjela procjena trosi zauvijek' 'FAIL zastarjela otvorena procjena trosi proracun' \
   "      when r.status = 'reserved' and r.created_at >= now() - interval '24 hours'
@@ -136,5 +142,21 @@ mutate 'v3 s defaultom je dvoznacan' 'FAIL preopterecenje nije jednoznacno' \
 mutate 'brisanje projekta brise rezervacije' 'FAIL brisanje projekta resetira zastitu od zloupotrebe' \
   "references public.academic_projects(id) on delete set null;" \
   "references public.academic_projects(id) on delete cascade;"
+
+mutate 'samo najnoviji Pass daje proracun' 'FAIL ostatak starijeg Passa ne prelazi na noviji' \
+  "              else sum(b.budget_units) end::bigint" \
+  "              else max(b.budget_units) end::bigint"
+
+mutate 'skup je samo najnoviji Pass' 'FAIL ostatak starijeg Passa ne prelazi na noviji' \
+  "  select array_agg(e.id order by e.created_at, e.id) into pass_ids" \
+  "  select (array_agg(e.id order by e.created_at desc, e.id))[1:1] into pass_ids"
+
+mutate 'Pass bez proracuna u skupu se preskace' 'FAIL skup s Passom bez proracuna prolazi' \
+  "  select case when count(*) filter (where b.budget_units is null) > 0 then null" \
+  "  select case when false then null"
+
+mutate 'rezervacija na najnoviji Pass' 'FAIL rezervacija nije vezana uz najstariji Pass s ostatkom' \
+  "           case when x.has_room then e.created_at end asc," \
+  "           case when x.has_room then e.created_at end desc,"
 
 echo 'katedra-pass-budget-mutation-check: sve mutacije uhvacene'
