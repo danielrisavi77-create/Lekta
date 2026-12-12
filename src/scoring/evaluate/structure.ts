@@ -28,9 +28,29 @@ export function evaluatePageNumbers(m: StructureEvalMeasurements, profile: any):
  return checks;
 }
 
-/** "Opseg u stranicama" (informativno, 0/0): spremljeni broj stranica vs profil. */
+// U starijoj shemi i kartice teksta koriste page-count. U klijentu nema
+// izvornih citata. tests/text-card-scope.test.ts uspoređuje jedinicu sa
+// svakom potvrđenom tvrdnjom. Pragove i dalje čitamo iz složenog profila.
+const TEXT_CARD_PROFILES = new Set([
+ 'adu-kazalisna-rezija-diplomski', 'adu-produkcija-diplomski', 'adu-snimanje-diplomski',
+ 'alu-doktorski', 'alu-grafika-diplomski', 'alu-kiparstvo-diplomski',
+ 'alu-novi-mediji-diplomski', 'alu-slikarstvo-diplomski',
+]);
+
+/** Opseg je informativan. Broj fizičkih stranica ne mjeri kartice teksta. */
 export function evaluateScopePages(m: StructureEvalMeasurements, profile: any): any[] {
  const checks: any[]=[];
+ if (TEXT_CARD_PROFILES.has(profile.definitionId)) {
+  const { pageMin: min, pageMax: max, pageTarget: target } = profile;
+  // Postojeća provjera znakova već daje nalaz scope.cards.
+  if ((!min && !max && !target) || profile.charMin || profile.charMax) return [];
+  const range = target ? `oko ${target}` : min && max ? `${min}–${max}`
+   : min ? `najmanje ${min}` : `najviše ${max}`;
+  const model = profile.definitionId === 'alu-doktorski'
+   ? ' Za pojedini model doktorata može vrijediti veći minimum.' : '';
+  const detail = `Profil navodi ${range} kartica teksta.${model} Provjeri opseg prema uputi za svoj studij. Broj stranica u Wordu ne pokazuje broj kartica.`;
+  return [makeCheck('structure', 'Opseg u autorskim karticama', 'informational', 0, 0, detail)];
+ }
  const storedPages=m.counts.storedPages;
  if(profile.pageMin||profile.pageMax||profile.pageTarget){const expected=profile.pageTarget?`oko ${profile.pageTarget}`:`${profile.pageMin||'?'}-${profile.pageMax||'?'}`;const detail=storedPages?`Word svojstvo dokumenta navodi ${storedPages} stranica; profil: ${expected}. Broj može biti zastario i uključivati prednje stranice ili priloge.`:`Word nije spremio pouzdan broj stranica; profil: ${expected}. Provjeri broj u otvorenom dokumentu.`;checks.push(makeCheck('structure','Opseg u stranicama','pass',0,0,detail,storedPages&&profile.pageMin&&profile.pageMax&&(storedPages<profile.pageMin||storedPages>profile.pageMax)?issue('info','structure','Spremljeni broj stranica je izvan profilnog raspona',detail,'Svojstva dokumenta'):null))}
  return checks;
