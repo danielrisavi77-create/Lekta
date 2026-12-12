@@ -2437,7 +2437,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "structure",
-      "detail": "Informativno: ne ulazi u službenu ocjenu. Word nije spremio pouzdan broj stranica; profil: oko 30. Provjeri broj u otvorenom dokumentu.",
+      "detail": "Informativno: ne ulazi u službenu ocjenu. Profil navodi oko 30 stranica. Word nije spremio pouzdan broj stranica. Provjeri ga u otvorenom dokumentu.",
       "earned": 0,
       "max": 0,
       "status": "informational",
@@ -2860,7 +2860,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "structure",
-      "detail": "Informativno: ne ulazi u službenu ocjenu. Word nije spremio pouzdan broj stranica; profil: oko 30. Provjeri broj u otvorenom dokumentu.",
+      "detail": "Informativno: ne ulazi u službenu ocjenu. Profil navodi oko 30 stranica. Word nije spremio pouzdan broj stranica. Provjeri ga u otvorenom dokumentu.",
       "earned": 0,
       "max": 0,
       "status": "informational",

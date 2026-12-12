@@ -13,3 +13,17 @@ export function textCardUnitProblems(run: typeof evaluateScopePages): string[] {
   if (within?.detail !== outside?.detail || outside?.issue) problems.push('ovisi o stranicama');
   return problems;
 }
+
+/** Na jednostranim granicama napomena smije ovisiti samo o zadanom kraju raspona. */
+export function pageRangeProblems(run: typeof evaluateScopePages): string[] {
+  const problems: string[] = [];
+  for (const [label, profile, pages] of [
+    ['minimum', { pageMin: 50 }, 49],
+    ['maksimum', { pageMax: 30 }, 31],
+  ] as const) {
+    const [check] = run({ counts: { storedPages: pages } } as StructureEvalMeasurements, profile);
+    if (check?.id !== 'scope.pages' || check.issue?.severity !== 'info') problems.push(label);
+    if (check?.scored || check?.max !== 0 || check?.earned !== 0) problems.push(label + ' nosi bodove');
+  }
+  return problems;
+}

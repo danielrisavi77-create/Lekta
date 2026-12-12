@@ -37,13 +37,19 @@ const TEXT_CARD_PROFILES = new Set([
  'alu-novi-mediji-diplomski', 'alu-slikarstvo-diplomski',
 ]);
 
+// U pravilima triju profila opseg je ostao iz nacrta. Klijent ne preuzima
+// privatne statuse tvrdnji pa test provjerava ovaj popis prema aktivnim profilima.
+const DRAFT_PAGE_PROFILES = new Set([
+ 'fer-seminarski', 'pfri-seminarski', 'pravos-radno-pravo-seminarski',
+]);
+
 /** Opseg je informativan. Broj fizičkih stranica ne mjeri kartice teksta. */
 export function evaluateScopePages(m: StructureEvalMeasurements, profile: any): any[] {
- const checks: any[]=[];
+ const { pageMin: min, pageMax: max, pageTarget: target } = profile;
+ if (!min && !max && !target) return [];
  if (TEXT_CARD_PROFILES.has(profile.definitionId)) {
-  const { pageMin: min, pageMax: max, pageTarget: target } = profile;
   // Postojeća provjera znakova već daje nalaz scope.cards.
-  if ((!min && !max && !target) || profile.charMin || profile.charMax) return [];
+  if (profile.charMin || profile.charMax) return [];
   const range = target ? `oko ${target}` : min && max ? `${min}–${max}`
    : min ? `najmanje ${min}` : `najviše ${max}`;
   const model = profile.definitionId === 'alu-doktorski'
@@ -51,9 +57,21 @@ export function evaluateScopePages(m: StructureEvalMeasurements, profile: any): 
   const detail = `Profil navodi ${range} kartica teksta.${model} Provjeri opseg prema uputi za svoj studij. Broj stranica u Wordu ne pokazuje broj kartica.`;
   return [makeCheck('structure', 'Opseg u autorskim karticama', 'informational', 0, 0, detail)];
  }
- const storedPages=m.counts.storedPages;
- if(profile.pageMin||profile.pageMax||profile.pageTarget){const expected=profile.pageTarget?`oko ${profile.pageTarget}`:`${profile.pageMin||'?'}-${profile.pageMax||'?'}`;const detail=storedPages?`Word svojstvo dokumenta navodi ${storedPages} stranica; profil: ${expected}. Broj može biti zastario i uključivati prednje stranice ili priloge.`:`Word nije spremio pouzdan broj stranica; profil: ${expected}. Provjeri broj u otvorenom dokumentu.`;checks.push(makeCheck('structure','Opseg u stranicama','pass',0,0,detail,storedPages&&profile.pageMin&&profile.pageMax&&(storedPages<profile.pageMin||storedPages>profile.pageMax)?issue('info','structure','Spremljeni broj stranica je izvan profilnog raspona',detail,'Svojstva dokumenta'):null))}
- return checks;
+ if (DRAFT_PAGE_PROFILES.has(profile.definitionId)) {
+  return [makeCheck('structure', 'Opseg u stranicama', 'informational', 0, 0,
+   'Opseg za ovaj profil nije potvrđen. Provjeri upute kolegija ili mentora.')];
+ }
+ const { storedPages } = m.counts;
+ const pages = storedPages !== null && Number.isSafeInteger(storedPages) && storedPages > 0 ? storedPages : null;
+ const range = target ? `oko ${target}` : min && max ? `od ${min} do ${max}`
+  : min ? `najmanje ${min}` : `najviše ${max}`;
+ const reference = `Profil navodi ${range} stranica.`;
+ const detail = pages !== null
+  ? `${reference} Spremljeni broj stranica (${pages}) može biti zastario i uključivati naslovnicu ili priloge.`
+  : `${reference} Word nije spremio pouzdan broj stranica. Provjeri ga u otvorenom dokumentu.`;
+ const outside = pages !== null && !target && ((min && pages < min) || (max && pages > max));
+ return [makeCheck('structure', 'Opseg u stranicama', 'informational', 0, 0,
+  detail, outside ? issue('info', 'structure', 'Spremljeni broj stranica je izvan profilnog raspona', detail, 'Svojstva dokumenta') : null)];
 }
 
 /**

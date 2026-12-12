@@ -3088,7 +3088,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. Word nije spremio pouzdan broj stranica; profil: oko 30. Provjeri broj u otvorenom dokumentu.",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Profil navodi oko 30 stranica. Word nije spremio pouzdan broj stranica. Provjeri ga u otvorenom dokumentu.",
         "earned": 0,
         "max": 0,
         "status": "informational",
@@ -3534,7 +3534,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. Word nije spremio pouzdan broj stranica; profil: 30-60. Provjeri broj u otvorenom dokumentu.",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Profil navodi od 30 do 60 stranica. Word nije spremio pouzdan broj stranica. Provjeri ga u otvorenom dokumentu.",
         "earned": 0,
         "max": 0,
         "status": "informational",
@@ -4202,7 +4202,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. Word svojstvo dokumenta navodi 3 stranica; profil: 50-80. Broj može biti zastario i uključivati prednje stranice ili priloge.",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Profil navodi od 50 do 80 stranica. Spremljeni broj stranica (3) može biti zastario i uključivati naslovnicu ili priloge.",
         "earned": 0,
         "max": 0,
         "status": "informational",
@@ -4354,7 +4354,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Word svojstvo dokumenta navodi 3 stranica; profil: 50-80. Broj može biti zastario i uključivati prednje stranice ili priloge.",
+        "detail": "Profil navodi od 50 do 80 stranica. Spremljeni broj stranica (3) može biti zastario i uključivati naslovnicu ili priloge.",
         "severity": "info",
         "title": "Informativno: Spremljeni broj stranica je izvan profilnog raspona",
         "where": "Svojstva dokumenta",
@@ -4474,7 +4474,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. Word svojstvo dokumenta navodi 3 stranica; profil: 40-?. Broj može biti zastario i uključivati prednje stranice ili priloge.",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Profil navodi najmanje 40 stranica. Spremljeni broj stranica (3) može biti zastario i uključivati naslovnicu ili priloge.",
         "earned": 0,
         "max": 0,
         "status": "informational",
@@ -4648,6 +4648,13 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "warning",
         "title": "Nisu prepoznati svi osnovni dijelovi rada",
         "where": "",
+      },
+      {
+        "category": "structure",
+        "detail": "Profil navodi najmanje 40 stranica. Spremljeni broj stranica (3) može biti zastario i uključivati naslovnicu ili priloge.",
+        "severity": "info",
+        "title": "Informativno: Spremljeni broj stranica je izvan profilnog raspona",
+        "where": "Svojstva dokumenta",
       },
       {
         "category": "citations",
@@ -5950,7 +5957,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. Word nije spremio pouzdan broj stranica; profil: oko 30. Provjeri broj u otvorenom dokumentu.",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Profil navodi oko 30 stranica. Word nije spremio pouzdan broj stranica. Provjeri ga u otvorenom dokumentu.",
         "earned": 0,
         "max": 0,
         "status": "informational",
