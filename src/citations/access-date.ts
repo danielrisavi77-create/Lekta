@@ -1,0 +1,60 @@
+// Datum se traži uz oznaku pristupa, nikada u cijelom zapisu ili u adresi.
+// Normalizirani nazivi uključuju hrvatske padeže, engleske i kraće oblike.
+const MONTHS = [
+  'sijecanj sijecnja sij january jan i', 'veljaca veljace velj february feb ii',
+  'ozujak ozujka ozu march mar iii', 'travanj travnja tra april apr iv',
+  'svibanj svibnja svi may v', 'lipanj lipnja lip june jun vi',
+  'srpanj srpnja srp july jul vii', 'kolovoz kolovoza kol august aug viii',
+  'rujan rujna ruj september sep sept ix', 'listopad listopada lis october oct x',
+  'studeni studenog studenoga stu november nov xi', 'prosinac prosinca pro december dec xii',
+];
+const months = new Map(MONTHS.flatMap((row, i) => row.split(' ').map(m => [m, i + 1] as const)));
+
+function calendarDate(year: number, month: number, day: number): boolean {
+  if (year < 1000 || month < 1 || month > 12 || day < 1) return false;
+  return day <= new Date(Date.UTC(year, month, 0)).getUTCDate();
+}
+
+// Ne dopuštamo da npr. 2025-03-123 prođe kao 2025-03-12. Kod dvosmislenih
+// američkih datuma važno je samo postoji li valjan datum, ne redoslijed mjeseca i dana.
+function startsWithDate(value: string): boolean {
+  const numeric = /^(\d{1,4})\s*([./-])\s*(\d{1,2})\s*\2\s*(\d{1,4})(?![\da-z]|[./-]\d)/.exec(value);
+  if (numeric) {
+    const [, first, sep, middle, last] = numeric;
+    if (first.length === 4 && last.length <= 2) return calendarDate(+first, +middle, +last);
+    if (first.length > 2 || last.length !== 4) return false;
+    return calendarDate(+last, +middle, +first) || (sep !== '.' && calendarDate(+last, +first, +middle));
+  }
+
+  // 4. kolovoza 2025., 2025 Aug 4 (Vancouver), August 4th, 2025.
+  const dayOrYear = /^(\d{1,4})(?:st|nd|rd|th)?\.?[\s-]+([a-z]+)\.?,?[\s-]+(\d{1,4})(?![\da-z])/.exec(value);
+  if (dayOrYear) {
+    const [, first, name, last] = dayOrYear;
+    const month = months.get(name) ?? 0;
+    if (first.length === 4 && last.length <= 2) return calendarDate(+first, month, +last);
+    return first.length <= 2 && last.length === 4 && calendarDate(+last, month, +first);
+  }
+  const monthFirst = /^([a-z]+)\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(\d{4})(?![\da-z])/.exec(value);
+  return !!monthFirst && calendarDate(+monthFirst[3], months.get(monthFirst[1]) ?? 0, +monthFirst[2]);
+}
+
+const MARKER = /(?:^|[^\p{L}\d])(pristupljen[oa]?|datum pristupa|pristup|posjecen[oa]?|preuzeto|pribavljeno|citirano|accessed|retrieved|date of access|viewed|cited)(?!\p{L})/gu;
+// Ograniči vezu s datumom na dopuštenu interpunkciju i uobičajene veznike.
+// Ne prelazi granicu rečenice, opis izdanja ili nepopunjenu oznaku [DATUM].
+const ADDRESS = /<?(?:https?:\/\/|www\.)[^\s<>]+>?/g;
+const CONNECTOR = /^\s*[:,=-]?\s*(?:(?:from|s|sa|na)\s*:?\s*\0,?\s+)?(?:(?:on|dana|na dan)\s*:?\s+)?(?:\(|\[)?\s*/;
+
+export function hasAccessDate(entry: string): boolean {
+  const text = entry.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/\s+/g, ' ')
+    // Oznaka čuva položaj poveznice. Završna točka i dalje prekida rečenicu.
+    .replace(ADDRESS, url => url.endsWith('.') ? '\0.' : '\0');
+  const firstUrl = text.indexOf('\0');
+  for (const match of text.matchAll(MARKER)) {
+    const end = match.index + match[0].length;
+    // Riječ "pristup" može biti i dio naslova ispred URL-a.
+    if (match[1] === 'pristup' && (firstUrl < 0 || end < firstUrl)) continue;
+    const candidate = text.slice(end, end + 80).replace(CONNECTOR, '');
+    if (startsWithDate(candidate)) return true;
+  }
+  return false;
+}
