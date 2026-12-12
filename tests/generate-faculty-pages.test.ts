@@ -14,6 +14,7 @@
  */
 import { describe, it, expect } from 'vitest';
 import departments from '../data/profiles/legal-departments.json';
+import styleCoverage from '../docs/generated/citation-claim-coverage.json';
 import advisory from '../data/profiles/advisory-map.json';
 import index from '../data/profiles/verified-profiles-index.json';
 import heavy from '../data/profiles/verified-profiles-heavy.json';
@@ -45,6 +46,17 @@ describe('sourceLinkHtml', () => {
 });
 
 describe('Sadržaj po studiju i vrsti rada', () => {
+  it('ne predstavlja početnu postavku kao propis bez odgovarajućeg dokaza', () => {
+    const confirmed = styleCoverage.rows.filter(r => r.claim === 'verified' && r.quoteNamesStyle);
+    const expected = new Set(confirmed.map(r => r.profileId));
+    const shown = (p: unknown) => computeFactRows([p]).some((r: { label: string }) => r.label === 'Citatni stil');
+    expect(confirmed.length).toBeGreaterThan(0);
+    for (const p of Object.values(heavy)) expect(shown(p), p.id).toBe(expected.has(p.id));
+    const sample = confirmed[0];
+    expect(shown({ id: sample.profileId, rules: { recommendedCitation: 'drugi-stil' } })).toBe(false);
+    expect(shown({ id: 'nepoznat', rules: { recommendedCitation: sample.token } })).toBe(false);
+  });
+
   it('ne računa nepoznat format papira kao dokaz o oblikovanju', () => {
     for (const rules of [{}, { requireA4: false }]) {
       expect(formattingCoverage(computeFactRows([{ rules }]), 'partial')).toBe('none');

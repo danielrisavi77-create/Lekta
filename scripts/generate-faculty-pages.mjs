@@ -260,6 +260,18 @@ const FIELD_SPECS = [
 // Ista generirana mapa kao u composeAnalysisProfile. Prijedlog se ne smije
 // prikazati kao obveza čak ni kad sirovi profil ima checkX: true.
 const advisory = loadJson(path.join(ROOT, 'data/profiles/advisory-map.json'));
+// Lokalni izbor motora može postojati bez fakultetske upute. Ne objavljuj
+// vrijednost kao pravilo ako dokaz nije vezan baš uz taj profil i taj stil.
+const verifiedStyles = new Map(
+  loadJson(path.join(ROOT, 'docs/generated/citation-claim-coverage.json')).rows
+    .filter(r => r.claim === 'verified' && r.quoteNamesStyle && r.claimedValue === r.token)
+    .map(r => [r.profileId, r.token]),
+);
+
+function hasConfirmedStyle(profile) {
+  const token = profile.rules?.recommendedCitation;
+  return Boolean(token && verifiedStyles.get(profile.id) === token);
+}
 const dimension = { font: 'font', size: 'font-size', spacing: 'line-spacing',
   margins: 'margins', justify: 'justify', requireA4: 'paper-size' };
 
@@ -270,6 +282,7 @@ export function computeFactRows(group) {
     if (skip.has(spec.key)) continue;
     if (spec.pairWith) skip.add(spec.pairWith);
     const values = group.map((p) => {
+      if (spec.key === 'recommendedCitation' && !hasConfirmedStyle(p)) return null;
       if (advisory[p.id]?.includes(dimension[spec.key])) return null;
       if (spec.checkKey) {
         const explicit = p.rules?.[spec.checkKey];
@@ -614,7 +627,10 @@ function buildFacultyPage(unitId, workType, group, unitMeta, statusMeta, program
   // (factRows/status/submissionFacts/deadlineIso) - kod MAX_GROUP_SIZE splita (npr. FFZG
   // diplomski) buildFacultyPage se vec poziva JEDNOM PO PODSTRANICI, pa su automatski tocni
   // po-podstranici bez ikakve posebne logike.
-  const citationTier = citationCoverage(unitId, factRows, citationIndex);
+  const oneStyle = group.every(p => hasConfirmedStyle(p)
+    && p.rules.recommendedCitation === group[0].rules.recommendedCitation);
+  const relevantSpecs = oneStyle ? citationIndex.filter(s => s.styleToken === group[0].rules.recommendedCitation) : [];
+  const citationTier = citationCoverage(unitId, factRows, relevantSpecs);
   const titlePageTier = titlePageCoverage(unitId, workType, templatesIndex);
   const coverageCardHtml = buildCoverageCardHtml([
     { label: 'Oblikovanje', tier: formattingCoverage(factRows, status) },
@@ -730,13 +746,13 @@ ${submissionFacts.length ? `<h2>Predaja</h2><ul class="check-list">${submissionF
 
 <figure class="lekta-demo">
   <img src="${DEMO_IMAGE}" alt="Prikaz sučelja Lekte: rezultat tehničke provjere rada s ocjenom i označenim nalazima" loading="lazy" width="1080" height="608">
-  <figcaption>Lekta pregleda rad, označi probleme i vodi dokument do ocjene 100 od 100.</figcaption>
+  <figcaption>Lekta označava odstupanja i pokazuje koje može ispraviti automatski.</figcaption>
 </figure>
 
 ${deadlineHtml}
 <div class="lekta-cta-box">
-  <strong>Provjeri svoj rad prema ovim pravilima</strong>
-  <p>Učitaj Word dokument; Lekta odmah provjerava oblikovanje, opseg, citiranje i strukturu prema profilu: ${escapeHtml(meta.name)}.</p>
+  <strong>Provjeri svoj rad</strong>
+  <p>Učitaj Word dokument i potvrdi studij i vrstu rada. Provjeri odgovara li odabrani stil citiranja uputama za tvoj rad. Opseg provjere ovisi o dostupnim pravilima.</p>
   <a class="btn" href="${escapeHtml(ctaHref)}">Provjeri rad</a>
   <p class="priv">Automatska provjera ostaje na tvom uređaju · bez registracije · nije provjera plagijata</p>
 </div>

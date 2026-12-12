@@ -382,8 +382,19 @@ function searchCoverage() {
     target.scrollIntoView();
   }
   document.getElementById('pretraga').hidden = false;
-  input.addEventListener('input', filter);
-  type.addEventListener('change', filter);
+  function filterByUser() {
+    filter();
+    // Klik na profil može isporučiti hashchange tek nakon nove pretrage.
+    // Ukloni zastarjelu poveznicu ako je korisnik upravo sakrio njezin cilj.
+    if (!location.hash) return;
+    const target = document.getElementById(location.hash.slice(1));
+    const unit = target?.closest('details.unit');
+    if (unit && (unit.hidden || target.hidden)) {
+      history.replaceState(history.state, '', location.pathname + location.search);
+    }
+  }
+  input.addEventListener('input', filterByUser);
+  type.addEventListener('change', filterByUser);
   window.addEventListener('hashchange', reveal);
   filter();
   reveal();

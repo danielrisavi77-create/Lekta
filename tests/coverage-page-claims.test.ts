@@ -29,7 +29,7 @@ const source = readFileSync(resolve(process.cwd(), GENERATOR), 'utf8');
 describe('stranica pokrivenosti: tvrdnja dolazi iz ledgera', () => {
   it('generira sve jedinice, razlikuje varijante i ne broji profil bez odabira', () => {
     const dir = mkdtempSync(resolve(tmpdir(), 'lekta-coverage-'));
-    const win = new Window({ settings: { disableJavaScriptFileLoading: true } });
+    const win = new Window({ url: 'https://lekta.test/pokrivenost.html', settings: { disableJavaScriptFileLoading: true } });
     try {
       for (const name of [GENERATOR, 'scripts/site-origin.mjs', 'data/catalog/zagreb-catalog.json',
         'data/coverage/scored-coverage.json', 'data/work-type-labels.json', 'docs/generated/completion-ledger.json',
@@ -78,6 +78,18 @@ describe('stranica pokrivenosti: tvrdnja dolazi iz ledgera', () => {
       const hit = doc.querySelectorAll('details:not([hidden]) tbody tr:not([hidden])');
       expect(hit).toHaveLength(1);
       expect(hit[0].id).toBe('profil-fpzg-doktorski-politologija');
+      // Klik na profil i odmah nova pretraga. Zakašnjeli hashchange ne smije obrisati upit.
+      win.location.hash = '#' + hit[0].id;
+      field.value = 'novinarstvo';
+      field.dispatchEvent(new win.Event('input'));
+      win.dispatchEvent(new win.Event('hashchange'));
+      expect(field.value).toBe('novinarstvo');
+      expect(type.value).toBe('doctoral');
+      expect(doc.getElementById('jedinica-fpzg')?.hidden).toBe(true);
+      // Zasebna navigacija na skriveni profil i dalje mora otvoriti taj profil.
+      win.location.hash = '#profil-fpzg-novinarstvo-zavrsni-av';
+      win.dispatchEvent(new win.Event('hashchange'));
+      expect(doc.getElementById('profil-fpzg-novinarstvo-zavrsni-av')?.hidden).toBe(false);
     } finally {
       void win.close();
       rmSync(dir, { recursive: true, force: true });
