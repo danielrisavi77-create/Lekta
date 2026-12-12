@@ -106,3 +106,9 @@ jobs:
 
       - name: Potvrda mentorova dopustenja samo kroz RPC (0214)
         run: psql -v ON_ERROR_STOP=1 -f scripts/katedra-ai-ack-smoke.sql
+
+      - name: Mutacije 0215 moraju srusiti smoke (AI proracun po Passu)
+        run: bash scripts/katedra-pass-budget-mutation-check.sh
+
+      - name: AI potrosnja po Katedra Passu, ne po danu (0215)
+        run: psql -v ON_ERROR_STOP=1 -f scripts/katedra-pass-budget-smoke.sql
