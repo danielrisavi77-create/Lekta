@@ -67,6 +67,33 @@ do $$ begin
   raise notice 'ok: drugi prolaz je no-op za proracune';
 end $$;
 
+-- 0. Preopterecenje je jednoznacno za PostgREST (bira po imenima argumenata): v3 nema default,
+--    pa poziv s tri ili dva imena pogada samo stari potpis. Default na p_project_id bi ovdje
+--    pao s 42725 (u PostgRESTu PGRST203) i srusio Katedru koja jos zove v2.
+do $$
+declare r jsonb;
+begin
+  if (select pronargdefaults from pg_proc
+      where oid = 'public.katedra_reserve_request(uuid, text, bigint, uuid)'::regprocedure) <> 0 then
+    raise exception 'FAIL preopterecenje nije jednoznacno: v3 ima default';
+  end if;
+  perform set_config('request.jwt.claim.role', 'service_role', true);
+  begin
+    r := public.katedra_reserve_request(p_user => '22222222-2222-4222-8222-222222222222',
+      p_request_id => 'imena-3', p_estimated_charge => 1);
+    r := public.katedra_reserve_request(p_user => '22222222-2222-4222-8222-222222222222',
+      p_request_id => 'imena-2');
+  exception when ambiguous_function then
+    raise exception 'FAIL preopterecenje nije jednoznacno: %', sqlerrm;
+  end;
+  if r ->> 'status' <> 'reserved' or r ? 'scope' then
+    raise exception 'FAIL poziv s imenima nije pogodio stari potpis: %', r;
+  end if;
+  delete from public.katedra_request_reservations where request_id in ('imena-3', 'imena-2');
+  perform set_config('request.jwt.claim.role', '', true);
+  raise notice 'ok: poziv s imenima starog ugovora pogada samo stari potpis';
+end $$;
+
 -- Passovi: korisnik 1 ima aktivni Seminarski Pass na projektu a1, a2 nema Pass.
 -- Korisnik 3 ima istekli i refundirani Pass. Korisnik 4 ima Pass bez retka proracuna.
 insert into public.entitlements (id, user_id, work_type, provider, product_id, academic_project_id, created_at, purchase_expires_at, status) values
@@ -190,6 +217,37 @@ begin
     raise exception 'FAIL naplata bez rezervacije: %', public.katedra_pass_spent('e0000000-0000-4000-8000-000000000001');
   end if;
   raise notice 'ok: proracun broji stvarnu naplatu od kupnje Passa, ne otpustene procjene';
+end $$;
+
+-- 5b. Novi Pass istog projekta ne placa namirenje zahtjeva starog Passa, a zastarjela otvorena
+--     procjena (proces srusen bez otpustanja) ne jede proracun zauvijek.
+do $$
+declare p1_before bigint; spent bigint;
+begin
+  p1_before := public.katedra_pass_spent('e0000000-0000-4000-8000-000000000001');
+  insert into public.katedra_request_reservations (request_id, user_id, estimated_charge, status, created_at, project_id, pass_entitlement_id)
+    values ('zastarjela', '11111111-1111-4111-8111-111111111111', 50000, 'reserved', now() - interval '2 days',
+            'aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa1', 'e0000000-0000-4000-8000-000000000001');
+  if public.katedra_pass_spent('e0000000-0000-4000-8000-000000000001') <> p1_before then
+    raise exception 'FAIL zastarjela otvorena procjena trosi proracun: %',
+      public.katedra_pass_spent('e0000000-0000-4000-8000-000000000001');
+  end if;
+  delete from public.katedra_request_reservations where request_id = 'zastarjela';
+
+  insert into public.entitlements (id, user_id, work_type, provider, product_id, academic_project_id, created_at, purchase_expires_at, status) values
+    ('e0000000-0000-4000-8000-000000000002', '11111111-1111-4111-8111-111111111111', 'seminarski', 'stripe', 'katedra_pass_seminarski',
+     'aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa1', now() - interval '1 minute', now() + interval '100 days', 'active');
+  -- pog-2 je rezerviran na starom Passu e...01 i namiren tek nakon kupnje novog.
+  insert into public.katedra_billing_attempts (request_id, user_id, project_id, model, input_tokens, output_tokens, charged, status, created_at)
+    values ('pog-2', '11111111-1111-4111-8111-111111111111', 'aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa1', 'm', 1, 1, 70000, 'settled', now());
+  spent := public.katedra_pass_spent('e0000000-0000-4000-8000-000000000002');
+  if spent <> 1000 then
+    -- 1000 je direkt-poslije iz koraka 5 (naplata bez rezervacije, nakon kupnje oba Passa).
+    raise exception 'FAIL novi Pass placa zahtjev starog Passa: %', spent;
+  end if;
+  delete from public.katedra_billing_attempts where request_id = 'pog-2';
+  delete from public.entitlements where id = 'e0000000-0000-4000-8000-000000000002';
+  raise notice 'ok: naplata trosi samo svoj Pass, zastarjela procjena ne trosi';
 end $$;
 
 -- 6. Prava ogranicenja brzine ostaju: 2 otvorene rezervacije = concurrency, 8 u minuti = rate.

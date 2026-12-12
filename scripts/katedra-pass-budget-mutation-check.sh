@@ -116,4 +116,21 @@ mutate 'authenticated dobiva execute' 'FAIL anon ili authenticated ima execute' 
   "grant execute on function public.katedra_reserve_request(uuid, text, bigint, uuid)
   to service_role, authenticated;"
 
+mutate 'novi Pass placa zahtjev starog Passa' 'FAIL novi Pass placa zahtjev starog Passa' \
+  "        where r.request_id = b.request_id and r.pass_entitlement_id is not null" \
+  "        where r.request_id = b.request_id and r.pass_entitlement_id = pass.id"
+
+mutate 'zastarjela procjena trosi zauvijek' 'FAIL zastarjela otvorena procjena trosi proracun' \
+  "      when r.status = 'reserved' and r.created_at >= now() - interval '24 hours'
+        then r.estimated_charge" \
+  "      when r.status = 'reserved' then r.estimated_charge"
+
+mutate 'v3 s defaultom je dvoznacan' 'FAIL preopterecenje nije jednoznacno' \
+  "  p_estimated_charge bigint,
+  p_project_id uuid
+) returns jsonb" \
+  "  p_estimated_charge bigint,
+  p_project_id uuid default null
+) returns jsonb"
+
 echo 'katedra-pass-budget-mutation-check: sve mutacije uhvacene'

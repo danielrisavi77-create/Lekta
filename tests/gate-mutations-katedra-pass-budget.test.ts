@@ -30,6 +30,9 @@ const mutanti: Array<[string, string, string, string[]]> = [
   ['bez-minutnog-stropa', "  if window_count >= 8 then\n    return jsonb_build_object('status', 'rate');\n  end if;\n\n  -- Aktivni", '  -- Aktivni', ['rate']],
   ['bez-proracuna-neograniceno', '  if pass_budget is null then\n    -- Pass bez proracuna je greska konfiguracije: zatvoreno, nikad neograniceno.\n    raise exception', '  if pass_budget is null then\n    pass_budget := 0;\n    raise notice', ['bez proracuna']],
   ['dnevni-broji-pass', '      and r.pass_entitlement_id is null\n', '', ['dnevni bez Passa']],
+  ['v3-default', '  p_project_id uuid\n) returns jsonb', '  p_project_id uuid default null\n) returns jsonb', ['preopterecenje']],
+  ['tudi-pass', 'r.request_id = b.request_id and r.pass_entitlement_id is not null', 'r.request_id = b.request_id and r.pass_entitlement_id = pass.id', ['tudi Pass']],
+  ['zastarjela-procjena', "when r.status = 'reserved' and r.created_at >= now() - interval '24 hours'\n        then r.estimated_charge", "when r.status = 'reserved' then r.estimated_charge", ['zastarjela procjena']],
   ['klijent-execute', 'grant execute on function public.katedra_pass_spent(uuid)\n  to service_role;', 'grant execute on function public.katedra_pass_spent(uuid)\n  to service_role, authenticated;', ['klijentski grant']],
 ];
 

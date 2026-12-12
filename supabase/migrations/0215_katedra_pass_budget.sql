@@ -161,7 +161,11 @@ as $$
 $$;
 
 -- Potrosnja jednog Passa: rezervacije vezane uz Pass (stvarna naplata ili otvorena procjena) i
--- naplate projekta od kupnje Passa koje nisu vezane uz rezervaciju tog Passa.
+-- naplate projekta od kupnje Passa koje nisu vezane ni uz jedan Pass. Naplata rezervacije drugog
+-- Passa (npr. zahtjev starog Passa namiren nakon kupnje novog) trosi samo svoj Pass, ne oba.
+-- Otvorena procjena vrijedi 24 sata, kao u dnevnom zbroju: rezervacija koju je srusen proces
+-- ostavio bez naplate i bez otpustanja ne smije zauvijek jesti placeni proracun. Kasnija stvarna
+-- naplata (katedra_consume, katedra_mark_pending) i dalje se broji preko retka naplate.
 create or replace function public.katedra_pass_spent(p_pass_entitlement_id uuid)
 returns bigint
 language sql
@@ -178,7 +182,8 @@ as $$
   from (
     select case
       when b.status in ('settled', 'pending_reconciliation') then b.charged
-      when r.status = 'reserved' then r.estimated_charge
+      when r.status = 'reserved' and r.created_at >= now() - interval '24 hours'
+        then r.estimated_charge
       else 0
     end::bigint as cost
     from pass
@@ -198,12 +203,15 @@ as $$
       and not exists (
         select 1
         from public.katedra_request_reservations r
-        where r.request_id = b.request_id and r.pass_entitlement_id = pass.id
+        where r.request_id = b.request_id and r.pass_entitlement_id is not null
       )
   ) costs
 $$;
 
 -- 3. Ugovor v3: proracun po Passu, zastita od zloupotrebe po minuti.
+-- p_project_id NAMJERNO nema default: PostgREST bira preopterecenje po imenima argumenata, pa
+-- poziv s tri imena (p_user, p_request_id, p_estimated_charge) pogada samo stari potpis. Default
+-- na p_project_id ucinio bi taj poziv dvoznacnim (PGRST203, u SQL-u 42725) i srusio Katedru v2.
 create or replace function public.katedra_reserve_request(
   p_user uuid,
   p_request_id text,
