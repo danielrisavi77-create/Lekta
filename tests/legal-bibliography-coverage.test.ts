@@ -20,6 +20,9 @@ async function run(c: ConformanceCase, spec: DocSpec) {
   const profile = buildComposedProfile(c);
   const settings = {
     profileId: c.profileId, workType: c.workType, citationStyle: profile.recommendedCitation,
+    // Ovdje provjeravamo bodovanje već odabranog stila. Sama zadana
+    // postavka na dijelu profila služi samo kao savjet (DAN-1615).
+    citationStyleExplicit: true,
     language: profile.documentLanguage || 'hr', strictness: 'standard', methodology: 'auto', selectionIds: {},
   };
   const doc = await analyzeDocx(buildDocxFile(spec), profile, settings, () => {}, { skipFinalDelay: true });
@@ -35,7 +38,7 @@ describe('DAN-1614: potpunost pravne literature na sastavljenim profilima', () =
     expect(new Set(cases.map(c => c.workType)).size).toBe(5);
   });
 
-  it.each(cases)('$id: nerazvrstan zapis ne donosi pet bodova niti novu kaznu', async c => {
+  it.each(cases)('$id: nakon potvrde stila nerazvrstan zapis ne donosi pet bodova niti novu kaznu', async c => {
     const clean = await run(c, baselineSpec());
     expect(clean.check).toMatchObject({ status: 'pass', earned: 5, max: 5 });
     const result = await run(c, unknown.build());
