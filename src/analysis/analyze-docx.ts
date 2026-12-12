@@ -32,6 +32,7 @@ import { withCoverage } from '../scoring/evaluate/dominant-coverage';
 import { unmeasuredCitedToReferences, unmeasuredReferencesToCited, unmeasuredReferenceCompleteness, accessDateNotScored } from '../scoring/evaluate/citation-coverage';
 import { evaluatePageNumbers, evaluateScopePages, evaluateEmptyParagraphs, evaluateHeadingHierarchy, evaluateHeadingDepth, evaluateTocPresent } from '../scoring/evaluate/structure';
 import { buildLegalCitationEngine } from '../citations/legal-citation';
+import { unmeasuredLegalBibliography } from './legal-bibliography-coverage';
 import { extractCitations, croatianSurnameStems, isIncompleteReference } from '../citations/author-year';
 import { manualHeadingCandidates } from './manual-heading-candidates';
 import { typoLint, typoLintSummary } from '../tools/typo-lint';
@@ -299,7 +300,9 @@ ok=!missingTitle.length;checks.push(makeCheck('structure','Elementi naslovne str
  else {issues.push(issue('info','citations','Odabrani citatni stil nije u potpunosti automatiziran',`Za stil ${citationMeta(settings.citationStyle).label} citatnice i literaturu treba dodatno ručno pregledati.`,'Citatni profil'));checks.push(unmeasurableCheck('citations','Automatizacija citatnog stila',`${citationMeta(settings.citationStyle).label}: ručna završna provjera potrebna`))}
  // Z36 krug 4: kad su nepopunjeni predlosci JEDINI razlog nepotpunosti, provjera ih imenuje (`unfilledTemplates`),
  // pa ploca nakon popravka umjesto regresije trazi popunu polja (src/analysis/repair-regression.ts). Status i bodovi isti.
- const _completeness=unmeasuredReferenceCompleteness(refs.length)??makeCheck('citations','Potpunost bibliografskih zapisa',incomplete.length?'warn':'pass',incomplete.length?Math.max(1,5-incomplete.length):5,5,incomplete.length?`${incomplete.length} mogućih nepotpunih zapisa`:'Nisu pronađeni očito nepotpuni zapisi',incomplete.length?issue('warning','citations','Mogući nepotpuni izvori u literaturi',incomplete.slice(0,6).map(r=>!r.author&&/^\s*\((?:18|19|20)\d{2}[a-z]?\)/.test(r.text)?`odlomak ${r.p}: nedostaje autor ili ponovljeni autor bez imena: provjeri: ${r.text.slice(0,70)}`:`odlomak ${r.p}: ${r.text.slice(0,70)}`).join('; ')):null),_unfilled=legalNotesSupported?[]:unfilledTemplateLabels(incomplete);checks.push(_unfilled.length?{..._completeness,unfilledTemplates:_unfilled}:_completeness);
+ const _completeness=unmeasuredReferenceCompleteness(refs.length)
+  ?? (legalNotesSupported && !incomplete.length ? unmeasuredLegalBibliography(refs) : null)
+  ?? makeCheck('citations','Potpunost bibliografskih zapisa',incomplete.length?'warn':'pass',incomplete.length?Math.max(1,5-incomplete.length):5,5,incomplete.length?`${incomplete.length} mogućih nepotpunih zapisa`:'Nisu pronađeni očito nepotpuni zapisi',incomplete.length?issue('warning','citations','Mogući nepotpuni izvori u literaturi',incomplete.slice(0,6).map(r=>!r.author&&/^\s*\((?:18|19|20)\d{2}[a-z]?\)/.test(r.text)?`odlomak ${r.p}: nedostaje autor ili ponovljeni autor bez imena: provjeri: ${r.text.slice(0,70)}`:`odlomak ${r.p}: ${r.text.slice(0,70)}`).join('; ')):null),_unfilled=legalNotesSupported?[]:unfilledTemplateLabels(incomplete);checks.push(_unfilled.length?{..._completeness,unfilledTemplates:_unfilled}:_completeness);
  // `[^)]*` a NE `[^)]+` ispred godine (2026-09-08): uz `+` je zagrada morala imati barem jedan znak
  // prije godine, pa je pripovjedna citatnica `Maric (2023a, str. 47)` bila nevidljiva ovoj provjeri
  // jer godina stoji na pocetku zagrade. Isti razred kao kvar u `extractCitations` (AUD-16), samo na
