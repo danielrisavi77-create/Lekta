@@ -18848,9 +18848,12 @@
       "ruleId": "unisb-btho-diplomski--font",
       "checkId": "font",
       "label": "Font",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "font-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": [
+        "Times New Roman"
+      ],
       "sourcePage": "Clanak 3. (Oblik i sadrzaj rada)",
       "lastVerified": "2026-07-27"
     },
@@ -18867,10 +18870,11 @@
     {
       "ruleId": "unisb-btho-diplomski--line-spacing",
       "checkId": "line-spacing",
-      "label": "Prored (jednostruki)",
-      "status": "verified",
+      "label": "Prored",
+      "status": "advisory",
       "fixerId": "line-spacing-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": 1,
       "sourcePage": "Clanak 3. (Oblik i sadrzaj rada)",
       "lastVerified": "2026-07-27"
     },
@@ -18890,9 +18894,12 @@
       "ruleId": "unisb-btho-zavrsni--font",
       "checkId": "font",
       "label": "Font",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "font-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": [
+        "Times New Roman"
+      ],
       "sourcePage": "Clanak 3. (Oblik i sadrzaj rada)",
       "lastVerified": "2026-07-27"
     },
@@ -18909,10 +18916,11 @@
     {
       "ruleId": "unisb-btho-zavrsni--line-spacing",
       "checkId": "line-spacing",
-      "label": "Prored (jednostruki)",
-      "status": "verified",
+      "label": "Prored",
+      "status": "advisory",
       "fixerId": "line-spacing-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": 1,
       "sourcePage": "Clanak 3. (Oblik i sadrzaj rada)",
       "lastVerified": "2026-07-27"
     },
@@ -18932,9 +18940,12 @@
       "ruleId": "unisb-odhz-diplomski--font",
       "checkId": "font",
       "label": "Font",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "font-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": [
+        "Times New Roman"
+      ],
       "sourcePage": "Clanak 3. (Oblik i sadrzaj rada)",
       "lastVerified": "2026-07-27"
     },
@@ -18951,10 +18962,11 @@
     {
       "ruleId": "unisb-odhz-diplomski--line-spacing",
       "checkId": "line-spacing",
-      "label": "Prored (jednostruki)",
-      "status": "verified",
+      "label": "Prored",
+      "status": "advisory",
       "fixerId": "line-spacing-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": 1,
       "sourcePage": "Clanak 3. (Oblik i sadrzaj rada)",
       "lastVerified": "2026-07-27"
     },
@@ -18974,9 +18986,12 @@
       "ruleId": "unisb-odhz-zavrsni--font",
       "checkId": "font",
       "label": "Font",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "font-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": [
+        "Times New Roman"
+      ],
       "sourcePage": "Clanak 3. (Oblik i sadrzaj rada)",
       "lastVerified": "2026-07-27"
     },
@@ -18993,10 +19008,11 @@
     {
       "ruleId": "unisb-odhz-zavrsni--line-spacing",
       "checkId": "line-spacing",
-      "label": "Prored (jednostruki)",
-      "status": "verified",
+      "label": "Prored",
+      "status": "advisory",
       "fixerId": "line-spacing-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": 1,
       "sourcePage": "Clanak 3. (Oblik i sadrzaj rada)",
       "lastVerified": "2026-07-27"
     },
@@ -19016,9 +19032,12 @@
       "ruleId": "unisb-sfsb-diplomski--font",
       "checkId": "font",
       "label": "Font",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "font-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": [
+        "Times New Roman"
+      ],
       "sourcePage": "Clanak 3. (Oblik i sadrzaj rada)",
       "lastVerified": "2026-07-27"
     },
@@ -19035,10 +19054,11 @@
     {
       "ruleId": "unisb-sfsb-diplomski--line-spacing",
       "checkId": "line-spacing",
-      "label": "Prored (jednostruki)",
-      "status": "verified",
+      "label": "Prored",
+      "status": "advisory",
       "fixerId": "line-spacing-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": 1,
       "sourcePage": "Clanak 3. (Oblik i sadrzaj rada)",
       "lastVerified": "2026-07-27"
     },
@@ -19058,9 +19078,12 @@
       "ruleId": "unisb-sfsb-zavrsni--font",
       "checkId": "font",
       "label": "Font",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "font-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": [
+        "Times New Roman"
+      ],
       "sourcePage": "Clanak 3. (Oblik i sadrzaj rada)",
       "lastVerified": "2026-07-27"
     },
@@ -19077,10 +19100,11 @@
     {
       "ruleId": "unisb-sfsb-zavrsni--line-spacing",
       "checkId": "line-spacing",
-      "label": "Prored (jednostruki)",
-      "status": "verified",
+      "label": "Prored",
+      "status": "advisory",
       "fixerId": "line-spacing-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": 1,
       "sourcePage": "Clanak 3. (Oblik i sadrzaj rada)",
       "lastVerified": "2026-07-27"
     },
@@ -19100,9 +19124,12 @@
       "ruleId": "unisb-teho-diplomski--font",
       "checkId": "font",
       "label": "Font",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "font-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": [
+        "Times New Roman"
+      ],
       "sourcePage": "Clanak 3. (Oblik i sadrzaj rada)",
       "lastVerified": "2026-07-27"
     },
@@ -19119,10 +19146,11 @@
     {
       "ruleId": "unisb-teho-diplomski--line-spacing",
       "checkId": "line-spacing",
-      "label": "Prored (jednostruki)",
-      "status": "verified",
+      "label": "Prored",
+      "status": "advisory",
       "fixerId": "line-spacing-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": 1,
       "sourcePage": "Clanak 3. (Oblik i sadrzaj rada)",
       "lastVerified": "2026-07-27"
     },
@@ -19142,9 +19170,12 @@
       "ruleId": "unisb-teho-zavrsni--font",
       "checkId": "font",
       "label": "Font",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "font-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": [
+        "Times New Roman"
+      ],
       "sourcePage": "Clanak 3. (Oblik i sadrzaj rada)",
       "lastVerified": "2026-07-27"
     },
@@ -19161,10 +19192,11 @@
     {
       "ruleId": "unisb-teho-zavrsni--line-spacing",
       "checkId": "line-spacing",
-      "label": "Prored (jednostruki)",
-      "status": "verified",
+      "label": "Prored",
+      "status": "advisory",
       "fixerId": "line-spacing-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": 1,
       "sourcePage": "Clanak 3. (Oblik i sadrzaj rada)",
       "lastVerified": "2026-07-27"
     },

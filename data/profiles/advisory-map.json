@@ -2043,48 +2043,64 @@
     "page-numbers"
   ],
   "unisb-btho-diplomski": [
+    "font",
+    "line-spacing",
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
   "unisb-btho-zavrsni": [
+    "font",
+    "line-spacing",
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
   "unisb-odhz-diplomski": [
+    "font",
+    "line-spacing",
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
   "unisb-odhz-zavrsni": [
+    "font",
+    "line-spacing",
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
   "unisb-sfsb-diplomski": [
+    "font",
+    "line-spacing",
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
   "unisb-sfsb-zavrsni": [
+    "font",
+    "line-spacing",
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
   "unisb-teho-diplomski": [
+    "font",
+    "line-spacing",
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
   "unisb-teho-zavrsni": [
+    "font",
+    "line-spacing",
     "justify",
     "paper-size",
     "toc",

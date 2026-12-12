@@ -36420,7 +36420,9 @@
       "Veličina slova",
       "Margine (min 2 / uvez 2,5)"
     ],
-    "advisoryScope": [],
+    "advisoryScope": [
+      "Times New Roman i jednostruki prored su preporuke. Ne utječu na ocjenu i primjenjuju se samo ako ih odabereš."
+    ],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-04",
@@ -36513,7 +36515,9 @@
       "Veličina slova",
       "Margine (min 2 / uvez 2,5)"
     ],
-    "advisoryScope": [],
+    "advisoryScope": [
+      "Times New Roman i jednostruki prored su preporuke. Ne utječu na ocjenu i primjenjuju se samo ako ih odabereš."
+    ],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-04",
@@ -36606,7 +36610,9 @@
       "Veličina slova",
       "Margine (min 2 / uvez 2,5)"
     ],
-    "advisoryScope": [],
+    "advisoryScope": [
+      "Times New Roman i jednostruki prored su preporuke. Ne utječu na ocjenu i primjenjuju se samo ako ih odabereš."
+    ],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-04",
@@ -36699,7 +36705,9 @@
       "Veličina slova",
       "Margine (min 2 / uvez 2,5)"
     ],
-    "advisoryScope": [],
+    "advisoryScope": [
+      "Times New Roman i jednostruki prored su preporuke. Ne utječu na ocjenu i primjenjuju se samo ako ih odabereš."
+    ],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-04",
@@ -36784,7 +36792,9 @@
       "Veličina slova",
       "Margine (min 2 / uvez 2,5)"
     ],
-    "advisoryScope": [],
+    "advisoryScope": [
+      "Times New Roman i jednostruki prored su preporuke. Ne utječu na ocjenu i primjenjuju se samo ako ih odabereš."
+    ],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-04",
@@ -36869,7 +36879,9 @@
       "Veličina slova",
       "Margine (min 2 / uvez 2,5)"
     ],
-    "advisoryScope": [],
+    "advisoryScope": [
+      "Times New Roman i jednostruki prored su preporuke. Ne utječu na ocjenu i primjenjuju se samo ako ih odabereš."
+    ],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-04",
@@ -36954,7 +36966,9 @@
       "Veličina slova",
       "Margine (min 2 / uvez 2,5)"
     ],
-    "advisoryScope": [],
+    "advisoryScope": [
+      "Times New Roman i jednostruki prored su preporuke. Ne utječu na ocjenu i primjenjuju se samo ako ih odabereš."
+    ],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-04",
@@ -37047,7 +37061,9 @@
       "Veličina slova",
       "Margine (min 2 / uvez 2,5)"
     ],
-    "advisoryScope": [],
+    "advisoryScope": [
+      "Times New Roman i jednostruki prored su preporuke. Ne utječu na ocjenu i primjenjuju se samo ako ih odabereš."
+    ],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-04",
