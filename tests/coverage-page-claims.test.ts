@@ -12,8 +12,14 @@
  * Test ne provjerava izgled stranice nego LANAC: generator smije tvrdnju samo PREPISATI.
  */
 import { describe, it, expect } from 'vitest';
-import { readFileSync, existsSync } from 'node:fs';
-import { resolve } from 'node:path';
+import { readFileSync, existsSync, mkdtempSync, mkdirSync, rmSync, copyFileSync } from 'node:fs';
+import { dirname, resolve } from 'node:path';
+import { tmpdir } from 'node:os';
+import { execFileSync } from 'node:child_process';
+import { Window } from 'happy-dom';
+import catalog from '../data/catalog/zagreb-catalog.json';
+import index from '../data/profiles/verified-profiles-index.json';
+import departments from '../data/profiles/legal-departments.json';
 import { CLAIM_LADDER, type ClaimLevel } from '../src/verification/completion-ledger';
 import ledger from '../docs/generated/completion-ledger.json';
 
@@ -21,6 +27,63 @@ const GENERATOR = 'scripts/generate-coverage-page.mjs';
 const source = readFileSync(resolve(process.cwd(), GENERATOR), 'utf8');
 
 describe('stranica pokrivenosti: tvrdnja dolazi iz ledgera', () => {
+  it('generira sve jedinice, razlikuje varijante i ne broji profil bez odabira', () => {
+    const dir = mkdtempSync(resolve(tmpdir(), 'lekta-coverage-'));
+    const win = new Window({ settings: { disableJavaScriptFileLoading: true } });
+    try {
+      for (const name of [GENERATOR, 'scripts/site-origin.mjs', 'data/catalog/zagreb-catalog.json',
+        'data/coverage/scored-coverage.json', 'data/work-type-labels.json', 'docs/generated/completion-ledger.json',
+        'data/profiles/verified-profiles-index.json', 'data/profiles/legal-departments.json']) {
+        const out = resolve(dir, name);
+        mkdirSync(dirname(out), { recursive: true });
+        copyFileSync(name, out);
+      }
+      mkdirSync(resolve(dir, 'dist'));
+      execFileSync(process.execPath, [GENERATOR], { cwd: dir });
+      const doc = win.document;
+      doc.write(readFileSync(resolve(dir, 'dist/pokrivenost.html'), 'utf8'));
+      const units = catalog.flatMap((i) => i.units);
+      expect(doc.querySelectorAll('details.unit')).toHaveLength(units.length);
+      const profiles = index.filter(p => p.workTypes.length);
+      expect(doc.querySelectorAll('tbody tr')).toHaveLength(profiles.length + departments.length);
+      for (const u of units) {
+        const block = doc.getElementById('jedinica-' + u.id);
+        expect(block, u.id).toBeTruthy();
+        if (!profiles.some(p => p.unitId === u.id)) {
+          expect(block?.textContent).toContain('Bez posebnog profila');
+          expect(block?.querySelector('table')).toBeNull();
+        }
+      }
+      for (const p of index) {
+        const row = doc.getElementById('profil-' + p.id);
+        expect(Boolean(row), p.id).toBe(p.workTypes.length > 0);
+        if (p.variantLabel) expect(row?.textContent).toContain(p.variantLabel);
+      }
+      for (const d of departments) expect(doc.getElementById('profil-' + d.id)?.textContent).toContain(d.name);
+      const script = readFileSync(resolve(dir, 'dist/pokrivenost-pretraga.js'), 'utf8');
+      win.eval(script);
+      const field = doc.querySelector('input')!;
+      field.value = 'fpzg audiovizualni';
+      field.dispatchEvent(new win.Event('input'));
+      const found = doc.querySelectorAll('details:not([hidden]) tbody tr:not([hidden])');
+      expect(found).toHaveLength(1);
+      expect(found[0].id).toBe('profil-fpzg-novinarstvo-zavrsni-av');
+      field.value = 'fpzg novinarstvo doktorski';
+      field.dispatchEvent(new win.Event('input'));
+      expect(doc.querySelectorAll('details.unit:not([hidden])')).toHaveLength(0);
+      field.value = 'fpzg politologija';
+      const type = doc.querySelector('select')!;
+      type.value = 'doctoral';
+      type.dispatchEvent(new win.Event('change'));
+      const hit = doc.querySelectorAll('details:not([hidden]) tbody tr:not([hidden])');
+      expect(hit).toHaveLength(1);
+      expect(hit[0].id).toBe('profil-fpzg-doktorski-politologija');
+    } finally {
+      void win.close();
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
   it('svaki redak ledgera nosi doslovnu formulaciju svoje razine', () => {
     for (const row of ledger.rows) {
       expect(row.claimLabel, `${row.profileId}: claimLabel ne odgovara razini ${row.claim}`).toBe(

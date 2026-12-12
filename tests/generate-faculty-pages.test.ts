@@ -13,7 +13,13 @@
  * padati nakon uredjivanja generatora, prvo provjeri git diff za CRLF prije bilo cega drugog.
  */
 import { describe, it, expect } from 'vitest';
+import departments from '../data/profiles/legal-departments.json';
+import advisory from '../data/profiles/advisory-map.json';
+import index from '../data/profiles/verified-profiles-index.json';
+import heavy from '../data/profiles/verified-profiles-heavy.json';
 import {
+  computeFactRows,
+  unitSearchIndex,
   normalizeSearch,
   matchesQuery,
   formattingCoverage,
@@ -36,6 +42,44 @@ describe('sourceLinkHtml', () => {
       expect(html).toContain('&lt;Upute&gt;');
       expect(html).toContain('Poveznica nije dostupna');
     });
+});
+
+describe('Sadržaj po studiju i vrsti rada', () => {
+  it('ne računa nepoznat format papira kao dokaz o oblikovanju', () => {
+    for (const rules of [{}, { requireA4: false }]) {
+      expect(formattingCoverage(computeFactRows([{ rules }]), 'partial')).toBe('none');
+    }
+    expect(computeFactRows([{ rules: { requireA4: true } }])).toEqual([
+      { label: 'Format papira', value: 'A4', uniform: true },
+    ]);
+  });
+  it('niti jednu dimenziju iz mape preporuka ne vraća u tablicu zahtjeva', () => {
+    const labels: Record<string, string> = { font: 'Font', 'font-size': 'Veličina', 'line-spacing': 'Prored',
+      margins: 'Margine', justify: 'Poravnanje', 'paper-size': 'Format papira' };
+    for (const [id, dims] of Object.entries(advisory)) {
+      const profile = heavy[id as keyof typeof heavy] ?? departments.find(d => d.id === id);
+      expect(profile, id).toBeDefined();
+      const rows = computeFactRows([profile]).map((r: { label: string }) => r.label);
+      for (const key of dims) if (labels[key]) expect(rows, id).not.toContain(labels[key]);
+    }
+  });
+  it('kod različitih pravila za programe ne prikazuje zajedničku potvrdu', () => {
+    const rows = computeFactRows([
+      { id: 'a', programs: ['A'], rules: { requireA4: true } },
+      { id: 'b', programs: ['B'], rules: {} },
+    ]);
+    expect(rows[0].uniform).toBe(false);
+    expect(formattingCoverage(rows, 'verified')).toBe('partial');
+  });
+  it('naziv iz kataloga ne proširuje pravo na tuđu vrstu rada', () => {
+    const i = unitSearchIndex({ name: 'Sveučilište' },
+      { id: 'fpzg', name: 'Fakultet političkih znanosti', programs: ['Samo u katalogu'] }, index);
+    expect(i.programs).toContain('samo u katalogu');
+    expect(i.byType.final.join(' ')).toContain('audiovizualni');
+    expect(i.byType.doctoral.join(' ')).toContain('politologija');
+    expect(i.byType.doctoral.join(' ')).not.toContain('novinarstvo');
+    expect(i.byType.doctoral.join(' ')).not.toContain('samo u katalogu');
+  });
 });
 
 describe('normalizeSearch', () => {
