@@ -414,6 +414,35 @@ export function readPPr(pPr: any): any {
 /** Spoji vise objekata preskacuci falsy (kaskada stilova). */
 export function merge(...objs: any[]): any { return Object.assign({}, ...objs.filter(Boolean)); }
 
+interface ParagraphProperties {
+  line?: number | null;
+  lineRule?: string | null;
+  align?: string | null;
+  before?: number | null;
+  after?: number | null;
+  outline?: number | null;
+  num?: boolean;
+  numId?: string | null;
+  numIlvl?: number | null;
+}
+
+/**
+ * readPPr vraća null i za odsutno svojstvo i za prored izražen u točkama.
+ * Prvo nasljeđuje vrijednost, drugo izričito poništava omjer roditelja.
+ * Isti redoslijed vrijedi za basedOn, zadane postavke i izravno oblikovanje.
+ */
+export function mergeParagraphProperties(...layers: ParagraphProperties[]): ParagraphProperties {
+  const result: ParagraphProperties = Object.assign({}, ...layers);
+  for (const layer of layers) {
+    if (layer.align != null) result.align = layer.align;
+    if (layer.line != null || layer.lineRule === 'exact' || layer.lineRule === 'atLeast') {
+      result.line = layer.line ?? null;
+      result.lineRule = layer.lineRule ?? 'auto';
+    }
+  }
+  return result;
+}
+
 /** Izgradi rjesavac kaskade stilova iz styles.xml. */
 export function parseStyles(xml: any): any {
   const styles = new Map<string, any>();
@@ -463,7 +492,7 @@ export function parseStyles(xml: any): any {
     if (cache.has(id)) return cache.get(id);
     if (seen.has(id)) return { r: {}, p: {}, name: id };
     seen.add(id);
-    const s = styles.get(id), b = resolve(s.basedOn, seen), o = { r: merge(b.r, s.r), p: merge(b.p, s.p), name: s.name, id };
+    const s = styles.get(id), b = resolve(s.basedOn, seen), o = { r: merge(b.r, s.r), p: mergeParagraphProperties(b.p, s.p), name: s.name, id };
     // `w:vanish` je toggle: svaka razina `basedOn` lanca koja ga ukljucuje preokrece stanje, pa dva
     // ukljucena vanish-a u lancu daju vidljiv tekst (Codex runda 2, #17a). `merge` bi uzeo zadnji.
     o.r.hidden = (b.r.hidden === true) !== (s.r.hidden === true);

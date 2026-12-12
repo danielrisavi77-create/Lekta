@@ -56,7 +56,8 @@ export interface FootnoteMarkerMeasurement {
 export interface DominantsMeasurement {
   font: WeightedMode;
   size: WeightedMode;
-  spacing: WeightedMode;
+  /** Apsolutni prored je zapisan, ali ga nije moguće usporediti s višekratnikom. */
+  spacing: WeightedMode & { hasAbsoluteSpacing?: boolean };
   align: WeightedMode;
 }
 

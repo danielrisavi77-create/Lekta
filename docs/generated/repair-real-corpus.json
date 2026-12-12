@@ -76,13 +76,13 @@
       "outcome": "no-op",
       "before": {
         "checkCount": 19,
-        "passCount": 11,
-        "score": 85
+        "passCount": 10,
+        "score": 84
       },
       "after": {
         "checkCount": 19,
-        "passCount": 11,
-        "score": 85
+        "passCount": 10,
+        "score": 84
       },
       "beforeEntryCount": 4,
       "afterEntryCount": 4,
@@ -133,13 +133,13 @@
       "outcome": "no-op",
       "before": {
         "checkCount": 19,
-        "passCount": 11,
-        "score": 85
+        "passCount": 10,
+        "score": 84
       },
       "after": {
         "checkCount": 19,
-        "passCount": 11,
-        "score": 85
+        "passCount": 10,
+        "score": 84
       },
       "beforeEntryCount": 4,
       "afterEntryCount": 4,
@@ -249,13 +249,13 @@
       "outcome": "review",
       "before": {
         "checkCount": 19,
-        "passCount": 9,
-        "score": 82
+        "passCount": 8,
+        "score": 80
       },
       "after": {
         "checkCount": 19,
-        "passCount": 10,
-        "score": 92
+        "passCount": 9,
+        "score": 91
       },
       "beforeEntryCount": 4,
       "afterEntryCount": 4,
@@ -310,12 +310,12 @@
       "outcome": "review",
       "before": {
         "checkCount": 19,
-        "passCount": 10,
+        "passCount": 9,
         "score": 90
       },
       "after": {
         "checkCount": 19,
-        "passCount": 11,
+        "passCount": 10,
         "score": 100
       },
       "beforeEntryCount": 4,
@@ -371,12 +371,12 @@
       "outcome": "review",
       "before": {
         "checkCount": 19,
-        "passCount": 10,
+        "passCount": 9,
         "score": 90
       },
       "after": {
         "checkCount": 19,
-        "passCount": 11,
+        "passCount": 10,
         "score": 100
       },
       "beforeEntryCount": 4,
@@ -515,13 +515,13 @@
       "outcome": "review",
       "before": {
         "checkCount": 19,
-        "passCount": 11,
-        "score": 76
+        "passCount": 10,
+        "score": 75
       },
       "after": {
         "checkCount": 19,
-        "passCount": 11,
-        "score": 76
+        "passCount": 10,
+        "score": 75
       },
       "beforeEntryCount": 14,
       "afterEntryCount": 14,
@@ -671,13 +671,13 @@
       "outcome": "pass",
       "before": {
         "checkCount": 19,
-        "passCount": 5,
-        "score": 42
+        "passCount": 4,
+        "score": 38
       },
       "after": {
         "checkCount": 19,
-        "passCount": 9,
-        "score": 76
+        "passCount": 8,
+        "score": 75
       },
       "beforeEntryCount": 4,
       "afterEntryCount": 4,
@@ -1052,13 +1052,13 @@
       "outcome": "no-op",
       "before": {
         "checkCount": 19,
-        "passCount": 10,
-        "score": 85
+        "passCount": 9,
+        "score": 84
       },
       "after": {
         "checkCount": 19,
-        "passCount": 10,
-        "score": 85
+        "passCount": 9,
+        "score": 84
       },
       "beforeEntryCount": 5,
       "afterEntryCount": 5,

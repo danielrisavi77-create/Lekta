@@ -38,10 +38,10 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "both",
-        "earned": 4,
-        "max": 4,
-        "status": "pass",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Poravnanje nije potvrđeno kao obvezno pravilo za ovaj profil.",
+        "earned": 0,
+        "max": 0,
+        "status": "informational",
         "title": "Poravnanje osnovnog teksta",
       },
       {
@@ -197,7 +197,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
     "profile": "Fakultet elektrotehnike i racunarstva, diplomski rad",
     "profileFingerprint": null,
     "profileStatus": "partial",
-    "score": 85,
+    "score": 84,
     "stats": {
       "characters": 60011,
       "citations": 0,
@@ -260,10 +260,10 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "left",
-        "earned": 4,
-        "max": 4,
-        "status": "pass",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Poravnanje nije potvrđeno kao obvezno pravilo za ovaj profil.",
+        "earned": 0,
+        "max": 0,
+        "status": "informational",
         "title": "Poravnanje osnovnog teksta",
       },
       {
@@ -419,7 +419,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
     "profile": "Fakultet elektrotehnike i racunarstva, diplomski rad",
     "profileFingerprint": null,
     "profileStatus": "partial",
-    "score": 76,
+    "score": 75,
     "stats": {
       "characters": 927,
       "citations": 0,
@@ -482,10 +482,10 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "both",
-        "earned": 4,
-        "max": 4,
-        "status": "pass",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Poravnanje nije potvrđeno kao obvezno pravilo za ovaj profil.",
+        "earned": 0,
+        "max": 0,
+        "status": "informational",
         "title": "Poravnanje osnovnog teksta",
       },
       {
@@ -641,7 +641,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
     "profile": "Fakultet elektrotehnike i racunarstva, diplomski rad",
     "profileFingerprint": null,
     "profileStatus": "partial",
-    "score": 85,
+    "score": 84,
     "stats": {
       "characters": 59999,
       "citations": 0,
@@ -1353,10 +1353,10 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "left",
-        "earned": 4,
-        "max": 4,
-        "status": "pass",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Poravnanje nije potvrđeno kao obvezno pravilo za ovaj profil.",
+        "earned": 0,
+        "max": 0,
+        "status": "informational",
         "title": "Poravnanje osnovnog teksta",
       },
       {
@@ -1540,7 +1540,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
     "profile": "Grafički fakultet, diplomski rad",
     "profileFingerprint": null,
     "profileStatus": "partial",
-    "score": 42,
+    "score": 38,
     "stats": {
       "characters": 392,
       "citations": 0,
@@ -2329,10 +2329,10 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "both",
-        "earned": 4,
-        "max": 4,
-        "status": "pass",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Poravnanje nije potvrđeno kao obvezno pravilo za ovaj profil.",
+        "earned": 0,
+        "max": 0,
+        "status": "informational",
         "title": "Poravnanje osnovnog teksta",
       },
       {
@@ -2481,7 +2481,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
     "profile": "Medicinski fakultet, doktorski rad / disertacija",
     "profileFingerprint": null,
     "profileStatus": "partial",
-    "score": 82,
+    "score": 80,
     "stats": {
       "characters": 99655,
       "citations": 0,
@@ -2544,10 +2544,10 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "both",
-        "earned": 4,
-        "max": 4,
-        "status": "pass",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Poravnanje nije potvrđeno kao obvezno pravilo za ovaj profil.",
+        "earned": 0,
+        "max": 0,
+        "status": "informational",
         "title": "Poravnanje osnovnog teksta",
       },
       {
@@ -2752,10 +2752,10 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "both",
-        "earned": 4,
-        "max": 4,
-        "status": "pass",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Poravnanje nije potvrđeno kao obvezno pravilo za ovaj profil.",
+        "earned": 0,
+        "max": 0,
+        "status": "informational",
         "title": "Poravnanje osnovnog teksta",
       },
       {
@@ -5245,10 +5245,10 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "default",
-        "earned": 4,
-        "max": 4,
-        "status": "pass",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Poravnanje nije potvrđeno kao obvezno pravilo za ovaj profil.",
+        "earned": 0,
+        "max": 0,
+        "status": "informational",
         "title": "Poravnanje osnovnog teksta",
       },
       {
@@ -5404,7 +5404,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
     "profile": "Fakultet elektrotehnike i racunarstva, diplomski rad",
     "profileFingerprint": null,
     "profileStatus": "partial",
-    "score": 85,
+    "score": 84,
     "stats": {
       "characters": 169,
       "citations": 0,
@@ -8097,7 +8097,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       "dominantFont": "Arial",
       "dominantFootnoteFont": "Arial",
       "dominantFootnoteSize": "10",
-      "dominantFootnoteSpacing": "1.15",
+      "dominantFootnoteSpacing": "1",
       "dominantSize": "11",
       "dominantSpacing": "1",
       "endnotes": 0,

@@ -1256,7 +1256,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "formatting",
-      "detail": "Informativno: ne ulazi u službenu ocjenu. Informativno: poravnanje nije potvrđeno kao obvezno pravilo za ovaj profil",
+      "detail": "Informativno: ne ulazi u službenu ocjenu. Poravnanje nije potvrđeno kao obvezno pravilo za ovaj profil.",
       "earned": 0,
       "max": 0,
       "status": "informational",
