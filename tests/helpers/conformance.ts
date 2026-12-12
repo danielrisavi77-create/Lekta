@@ -463,6 +463,8 @@ export interface ComposedCase {
   id: string;
   profileId: string;
   workType: string;
+  /** Izričito odabran stil za ovaj rad. Bez odabira ostaje prijedlog profila. */
+  citationStyle?: string;
   /** Katedra Pravnog fakulteta (overlay + rulesByWorkType), ako je odabrana. */
   departmentId?: string;
   /** Mentorov override cetiriju tehnickih dimenzija. */
@@ -502,8 +504,7 @@ export function buildComposedProfile(c: ComposedCase): any {
     family: familyForUnit(entry.unitId),
     unitId: entry.unitId,
     workType: c.workType,
-    // Zivi UI postavi citatni stil iz profila (syncProfileContext), pa isto radimo i ovdje.
-    citationStyle: String(entry.rules?.recommendedCitation || 'fpzg'),
+    citationStyle: c.citationStyle ?? String(entry.rules?.recommendedCitation || 'fpzg'),
     override: c.override ?? null,
   });
 

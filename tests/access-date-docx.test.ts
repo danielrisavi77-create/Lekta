@@ -11,10 +11,11 @@ const entry = 'Kovač, A. (2022). Izvješće objavljeno 15. 3. 2022.';
 const pass = { status: 'pass', earned: 5, max: 5 };
 const warn = { status: 'warn', earned: 4, max: 5 };
 
-async function analyzeDate(parts: string[], profileId: string) {
+async function analyzeDate(parts: string[], profileId: string, citationStyle?: string) {
   const c = allConformanceCases().find(x => x.profileId === profileId)!;
-  const profile = buildComposedProfile(c);
-  const settings = { profileId, workType: c.workType, citationStyle: profile.recommendedCitation,
+  const profile = buildComposedProfile({ ...c, citationStyle });
+  const settings = { profileId, workType: c.workType, citationStyle: citationStyle ?? profile.recommendedCitation,
+    citationStyleExplicit: citationStyle !== undefined,
     language: 'hr', strictness: 'standard', methodology: 'auto', selectionIds: {} };
   const doc = buildDocxFile({ paragraphs: [
     heading('Uvod'), ...body(80), heading('Literatura'), ...parts.map(p => line(p)),
@@ -88,7 +89,9 @@ describe('DAN-1617: datum pristupa u stvarnoj analizi DOCX-a', () => {
 
   it('prepoznaje oznaku iza datuma iz primjera FSB-a samo kad se datum već traži', async () => {
     const record = [`${entry} www.example.org/x, 6. 10. 2003. (datum pristupa toj internet stranici)`];
-    expect(await checkDate(record, 'fsb-opci-akademski-rad')).toMatchObject(pass);
+    const withHarvard = (parts: string[]) => analyzeDate(parts, 'fsb-opci-akademski-rad', 'harvard');
+    expect((await withHarvard(record)).check).toMatchObject(pass);
+    expect((await withHarvard([record[0].replace('6. 10.', '32. 10.')])).check).toMatchObject(warn);
     expect(await checkDate(record, 'fsb-diplomski')).toMatchObject({ status: 'informational', max: 0 });
   });
 });
