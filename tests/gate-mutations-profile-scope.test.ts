@@ -71,6 +71,9 @@ describe('Granice utjecaja mentorovih postavki', () => {
       .flatMap(e => [e.p.fontName, ...((e.p.fontNameAllowed as string[] | undefined) ?? [])])
       .filter(Boolean);
     expect(new Set(fonts)).toEqual(new Set(MENTOR_REPAIR_FONTS));
+    const form = readFileSync(join(root, '../rad/index.html'), 'utf8');
+    const list = form.split('<datalist id="mentorFonts">')[1].split('</datalist>')[0];
+    expect([...list.matchAll(/<option value="([^"]+)"/g)].map(m => m[1])).toEqual(MENTOR_REPAIR_FONTS);
   });
   it('izostanak ograničenja prepoznaje po točno pogođenim provjerama', async () => {
     expect(await variant('profiles/compose-profile.ts', 'if (definition) applyBakedAdvisory',

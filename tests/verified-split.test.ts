@@ -10,6 +10,9 @@
 import { describe, it, expect } from 'vitest';
 
 import rawSrc from '../data/profiles/verified-profiles.json';
+import { defaultWorkTypeForProgram, visibleProgramsForUnit, workTypesForSelection, WORK_TYPE_PRIORITY } from '../src/ui/work-selection';
+import { allUnits } from '../src/catalog/catalog-loader';
+import { programSelection } from '../src/catalog/program-selection';
 import committedIndex from '../data/profiles/verified-profiles-index.json';
 import committedHeavy from '../data/profiles/verified-profiles-heavy.json';
 import {
@@ -45,6 +48,19 @@ function lightEntry(p: any) {
 }
 
 describe('verified-profiles split: drift + korektnost', () => {
+  it('lagani izbornik prati svaku vezu konkretnog studija i vrste rada', () => {
+    for (const unit of allUnits()) {
+      const choices = programSelection(unit);
+      expect(choices.programs, unit.id).toEqual(visibleProgramsForUnit(committedIndex, unit));
+      for (const program of choices.programs) {
+        const types = workTypesForSelection(committedIndex, unit.id, program);
+        for (const current of ['', ...WORK_TYPE_PRIORITY]) {
+          expect(choices.pick(program, current), unit.id + ' ' + program)
+            .toBe(defaultWorkTypeForProgram(program, types, current));
+        }
+      }
+    }
+  });
   it('commitani index === regenerirana light projekcija', () => {
     expect(committedIndex).toEqual(src.map(lightEntry));
   });

@@ -153,8 +153,14 @@
                 <div class="field"><label for="customSize">Veličina teksta</label><input class="input" id="customSize" aria-describedby="mentorRepairNote" type="number" min="8" max="18" step="0.5" value="12"></div>
                 <div class="field"><label for="customSpacing">Prored</label><input class="input" id="customSpacing" type="number" min="1" max="3" step="0.05" value="1.5"></div>
                 <div class="field"><label for="customMargin">Margine (cm)</label><input class="input" id="customMargin" type="number" min="1" max="5" step="0.1" value="2.5"></div>
-                <datalist id="mentorFonts"></datalist>
-                <p id="mentorRepairNote" class="field full">Za automatski popravak odaberi font s popisa i veličinu od 8 do 16 pt. Drugi font ili veću veličinu Lekta može provjeriti, a u dokumentu ih uređuješ ručno.</p>
+                <datalist id="mentorFonts">
+                  <option value="Arial"></option><option value="Arial Narrow"></option>
+                  <option value="Book Antiqua"></option><option value="Bookman Old Style"></option>
+                  <option value="Calibri"></option><option value="Cambria"></option><option value="Courier New"></option>
+                  <option value="Merriweather"></option><option value="Times New Roman"></option>
+                  <option value="Titillium"></option><option value="Verdana"></option>
+                </datalist>
+                <p id="mentorRepairNote" class="field full">Za automatski popravak odaberi font s popisa i veličinu od 8 do 16 pt, a ostale vrijednosti nakon analize uredi ručno.</p>
                 <div class="field full"><label for="mentorNotes">Posebni zahtjevi</label><textarea id="mentorNotes" rows="3" placeholder="Npr. fusnote, lijeva margina 3 cm, naslov tablice iznad, poseban predložak…"></textarea></div>
               </div></div>
             </div>

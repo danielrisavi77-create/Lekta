@@ -18,6 +18,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
+import { tsImport } from 'tsx/esm/api';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const src = JSON.parse(readFileSync(join(root, 'data/profiles/verified-profiles.json'), 'utf8'));
@@ -57,6 +58,28 @@ function lightEntry(profile) {
 }
 
 const index = src.map(lightEntry);
+// Malen javni izvadak za birač i naslovnicu. Jednak redoslijed kao u katalogu,
+// bez ponavljanja naziva i uključivanja cijelog registra na svakoj stranici.
+// null skriva suvišnu krovnu opciju, prazan niz zadržava trenutnu vrstu.
+// Inače je prvi element zadana vrsta, a ostali su dopuštene zatečene vrste.
+const { visibleProgramsForUnit, workTypesForSelection, defaultWorkTypeForProgram, WORK_TYPE_PRIORITY, FALLBACK_PROGRAM }
+  = await tsImport('../src/ui/work-selection.ts', import.meta.url);
+const catalog = JSON.parse(readFileSync(join(root, 'data/catalog/zagreb-catalog.json'), 'utf8'));
+const choices = {};
+for (const unit of catalog.flatMap(i => i.units)) {
+  const visible = new Set(visibleProgramsForUnit(index, unit));
+  const names = unit.programs?.length ? unit.programs : [FALLBACK_PROGRAM];
+  choices[unit.id] = names.map(name => {
+    if (!visible.has(name)) return null;
+    const exact = workTypesForSelection(index, unit.id, name);
+    const select = current => defaultWorkTypeForProgram(name, exact, current);
+    const first = select('');
+    if (!first) return [];
+    return [first, ...WORK_TYPE_PRIORITY.filter(type => type !== first && select(type) === type)];
+  });
+}
+const lines = Object.entries(choices).map(([id, pairs]) => '  ' + JSON.stringify(id) + ': ' + JSON.stringify(pairs));
+writeFileSync(join(root, 'data/catalog/program-selection.json'), '{\n' + lines.join(',\n') + '\n}\n');
 const heavy = {};
 for (const profile of src) heavy[profile.id] = stripPublicSources(profile);
 
