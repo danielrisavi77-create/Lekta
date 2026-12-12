@@ -25,3 +25,20 @@ describe('DAN-6: granica izričitog odabira stila', () => {
     expect(await mutate("check.id.startsWith('legal.')", 'false')).toEqual(['pravni stil']);
   });
 });
+
+it('hvata povratak naslijeđenog datuma bez samostalnog zahtjeva', async () => {
+  const relative = 'src/profiles/compose-profile.ts';
+  const inspect = (compose: typeof import('../src/profiles/compose-profile').composeAnalysisProfile) => {
+    const ids = ['fsb-opci-akademski-rad', 'geof-opci-akademski-rad', 'agr-doktorski', 'agr-zavrsni'];
+    return ids.filter(id => {
+      const workType = id.endsWith('doktorski') ? 'doctoral' : id.endsWith('zavrsni') ? 'final' : 'seminar';
+      const profile = compose({ definition: { id, rules: { accessDate: true } }, workType, citationStyle: 'apa7' });
+      const expected = id === 'agr-zavrsni';
+      return profile.accessDateFromProfile !== expected || profile.accessDate !== expected;
+    });
+  };
+  expect(await withMutants([{ relative }], m => inspect(m.composeAnalysisProfile))).toEqual([]);
+  const mutate = (src: string) => once(src, '!accessDateDependsOnStyle(definition.id)', 'true');
+  expect(await withMutants([{ relative, mutate }], m => inspect(m.composeAnalysisProfile)))
+    .toEqual(['fsb-opci-akademski-rad', 'geof-opci-akademski-rad', 'agr-doktorski']);
+});

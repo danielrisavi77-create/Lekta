@@ -12,10 +12,10 @@ import type { Check } from '../src/scoring/checks';
 const entries = heavy as Record<string, { rules: Record<string, unknown> }>;
 const pending = report.rows.filter(r => r.claim !== 'verified');
 
-async function analyze(profileId: string, style: string, explicit?: boolean, fallback = false) {
+async function analyze(profileId: string, style: string, explicit?: boolean, fallback = false, workType = 'final') {
   const definition = fallback ? null : { id: profileId, rules: entries[profileId].rules };
-  const profile = composeAnalysisProfile({ definition, workType: 'final', citationStyle: style });
-  const settings = { language: 'hr', workType: 'final', citationStyle: style,
+  const profile = composeAnalysisProfile({ definition, workType, citationStyle: style });
+  const settings = { language: 'hr', workType, citationStyle: style,
     profileDefinitionId: definition?.id ?? null,
     ...(fallback ? { citationChoiceProfileId: profileId } : {}),
     ...(explicit === undefined ? {} : { citationStyleExplicit: explicit }) };
@@ -80,5 +80,26 @@ describe('DAN-6: od pretpostavke do izričitog odabira stila', () => {
     expect(report.rows.find(r => r.profileId === id)?.claim).toBe('verified');
     const a = await analyze(id, 'fpzg', false);
     expect(pick(a.checks, 'citation.author-year.missing-reference')).toMatchObject({ scored: true, max: 10 });
+  });
+  it.each([
+    ['fsb-opci-akademski-rad', 'seminar'],
+    ['geof-opci-akademski-rad', 'seminar'],
+    ['agr-doktorski', 'doctoral'],
+  ])('%s ne izvodi obvezu iz zadane vrijednosti', async (id, workType) => {
+    const run = async (style: string, explicit: boolean) =>
+      pick((await analyze(id, style, explicit, false, workType)).checks, 'reference.access-date');
+    expect(entries[id].rules.accessDate).toBe(true);
+    expect(await run('harvard', false)).toMatchObject({
+      status: 'informational', max: 0, earned: 0, scored: false, issue: { severity: 'info' },
+    });
+    expect(await run('harvard', true)).toMatchObject({ status: 'warn', max: 5, earned: 4, scored: true });
+    expect(await run('apa7', true)).toMatchObject({ max: 0, earned: 0, scored: false });
+  });
+
+  it('samostalan zahtjev studija ostaje i kad stil sam ne traži datum', async () => {
+    const result = await analyze('vuka-poslovni-opci-akademski-rad', 'chicago-notes', false, false, 'seminar');
+    expect(pick(result.checks, 'reference.access-date')).toMatchObject({
+      status: 'warn', max: 5, earned: 4, scored: true,
+    });
   });
 });

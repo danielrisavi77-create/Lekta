@@ -37,13 +37,18 @@ for (const row of report.rows.filter(r => r.claim !== 'verified')) {
     const style = row.token === 'pravo-fusnote' ? row.token : 'harvard';
     const potential = row.token === style ? defaults : await analyze(style, false);
     const confirmed = await analyze(style, true);
+    // Ne zaključujemo pravilo iz istog naslijeđenog polja koje provjeravamo.
+    const independentDate = [
+      'agr-zavrsni', 'agr-diplomski', 'efos-opci-akademski-rad',
+      'pravri-opci-akademski-rad', 'vuka-poslovni-opci-akademski-rad',
+    ].includes(id);
     for (const checks of [defaults, potential]) {
       const violations = checks.filter(c => c.scored && (
         c.id?.startsWith('legal.') || c.id?.startsWith('citation.')
-        || c.id === 'reference.uncited' || (c.id === 'reference.access-date' && !definition.rules.accessDate)
+        || c.id === 'reference.uncited' || (c.id === 'reference.access-date' && !independentDate)
       ));
       expect(violations.map(c => c.id)).toEqual([]);
-      expect(checks.find(c => c.id === 'reference.access-date')?.max).toBe(definition.rules.accessDate ? 5 : 0);
+      expect(checks.find(c => c.id === 'reference.access-date')?.max).toBe(independentDate ? 5 : 0);
     }
     const key = style === 'harvard' ? 'citation.author-year.missing-reference' : 'legal.footnotes-present';
     expect(potential.find(c => c.id === key)).toMatchObject({ status: 'informational', max: 0, earned: 0, scored: false });
