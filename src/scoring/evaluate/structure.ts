@@ -17,14 +17,39 @@
  * pushala; pozivatelj ih ubacuje na ISTOJ poziciji (insertion order je ugovor goldena).
  */
 // Eksplicitne .ts ekstenzije: Deno-dijeljen modul (vidi formatting.ts).
-import { makeCheck, issue } from '../checks.ts';
+import { makeCheck, issue, unmeasurableCheck } from '../checks.ts';
 import type { StructureEvalMeasurements } from './measurements.ts';
 
 /** Blok "Brojevi stranica" + poravnanje + naslovnica bez broja + numeriranje od Uvoda. */
 export function evaluatePageNumbers(m: StructureEvalMeasurements, profile: any): any[] {
  const checks: any[]=[];
  const sections=m.sections as any[];
- const pageNums=m.structure.pageFieldInBody;const pageOk=!profile.requirePageNumbers||pageNums;const pnScored=!!profile.requirePageNumbers;checks.push(makeCheck('structure','Brojevi stranica',pageOk?'pass':'fail',profile.requirePageNumbers?(pageOk?4:0):0,profile.requirePageNumbers?4:0,pageNums?'Pronađeno Word PAGE polje':'PAGE polje nije pronađeno',pageOk?null:issue('error','structure','Nisu pronađeni automatski brojevi stranica','Provjeri zaglavlja i podnožja te umetni Word PAGE polje.')));if(profile.pageNumberAlignment&&pageNums){const aligns=sections.flatMap(x=>Object.values(x.pageAlignments||{})).filter(Boolean),detectable=aligns.length>0,bad=aligns.filter((a: any)=>!['right','end'].includes(a)),ok=detectable&&!bad.length;checks.push(makeCheck('structure','Položaj broja stranice',ok?'pass':'warn',detectable&&pnScored?(ok?3:1):0,detectable&&pnScored?3:0,detectable?(ok?'Prepoznati brojevi stranica poravnani su desno':`Prepoznato poravnanje: ${[...new Set(aligns)].join(', ')}`):'Poravnanje PAGE polja nije moguće pouzdano očitati',ok?null:issue('warning','structure','Broj stranice nije postavljen desno','Profil traži broj stranice u donjem desnom dijelu stranice.','Numeriranje stranica')))}if(profile.checkTitlePageNumberSuppression&&pageNums){const frontEnd=m.structure.firstPageEndIndex,firstSection=sections[0],secondSection=sections[1],detectable=!!(firstSection?.titlePageDifferent||(secondSection&&firstSection?.paragraphIndex<=frontEnd+2)),titleSuppressed=!!(firstSection?.titlePageDifferent&&!firstSection.pageFields.first)||!!(secondSection&&firstSection.paragraphIndex<=frontEnd+2&&!firstSection.hasAnyPageField&&secondSection.hasAnyPageField);checks.push(makeCheck('structure','Naslovnica bez broja stranice',titleSuppressed?'pass':'warn',detectable&&pnScored?(titleSuppressed?3:1):0,detectable&&pnScored?3:0,titleSuppressed?'Word sekcije upućuju na skriven broj na prvoj stranici':detectable?'Nije potvrđeno posebno podnožje ili nenumerirana prva sekcija':'Word ne sprema dovoljno podataka za automatsku potvrdu; provjeri ručno',titleSuppressed?null:issue('warning','structure','Provjeri je li naslovnica bez broja stranice','Broj stranice treba biti automatski umetnut na svim stranicama osim naslovnice.','Numeriranje stranica')))}if(profile.checkPageNumberStartAtIntro&&pageNums){const introIdx=m.structure.introParagraphIndex,before=sections.filter(x=>introIdx!=null&&x.paragraphIndex<introIdx).at(-1),after=before?sections[sections.indexOf(before)+1]:sections.find(x=>x.pageNumbering?.start===1),detectable=introIdx!=null&&!!before&&!!after,startOk=!!after?.hasAnyPageField&&(after.pageNumbering?.start===1||!before.hasAnyPageField);checks.push(makeCheck('structure','Numeriranje od prve stranice Uvoda',startOk?'pass':'warn',detectable&&pnScored?(startOk?4:2):0,detectable&&pnScored?4:0,startOk?'Prepoznata je sekcija s numeriranjem glavnog teksta od 1':detectable?'Sekcije postoje, ali početak numeriranja na Uvodu nije potvrđen':'Word ne sprema dovoljno podataka za automatsku potvrdu; provjeri ručno',startOk?null:issue('warning','structure','Provjeri početak numeriranja na Uvodu','Prednji listovi trebaju biti bez vidljive oznake, a prva brojčana oznaka treba biti na prvoj stranici Uvoda.','Numeriranje stranica')))}
+ const pageNums=m.structure.pageFieldInBody;const pageOk=!profile.requirePageNumbers||pageNums;const pnScored=!!profile.requirePageNumbers;checks.push(makeCheck('structure','Brojevi stranica',pageOk?'pass':'fail',profile.requirePageNumbers?(pageOk?4:0):0,profile.requirePageNumbers?4:0,pageNums?'Pronađeno Word PAGE polje':'PAGE polje nije pronađeno',pageOk?null:issue('error','structure','Nisu pronađeni automatski brojevi stranica','Provjeri zaglavlja i podnožja te umetni Word PAGE polje.')));if(profile.pageNumberAlignment&&pageNums){const aligns=sections.flatMap(x=>Object.values(x.pageAlignments||{})).filter(Boolean),detectable=aligns.length>0,bad=aligns.filter((a: any)=>!['right','end'].includes(a)),ok=detectable&&!bad.length;checks.push(makeCheck('structure','Položaj broja stranice',ok?'pass':'warn',detectable&&pnScored?(ok?3:1):0,detectable&&pnScored?3:0,detectable?(ok?'Prepoznati brojevi stranica poravnani su desno':`Prepoznato poravnanje: ${[...new Set(aligns)].join(', ')}`):'Poravnanje PAGE polja nije moguće pouzdano očitati',ok?null:issue('warning','structure','Broj stranice nije postavljen desno','Profil traži broj stranice u donjem desnom dijelu stranice.','Numeriranje stranica')))}if(profile.checkTitlePageNumberSuppression&&pageNums){const frontEnd=m.structure.firstPageEndIndex,firstSection=sections[0],secondSection=sections[1],detectable=!!(firstSection?.titlePageDifferent||(secondSection&&firstSection?.paragraphIndex<=frontEnd+2)),titleSuppressed=!!(firstSection?.titlePageDifferent&&!firstSection.pageFields.first)||!!(secondSection&&firstSection.paragraphIndex<=frontEnd+2&&!firstSection.hasAnyPageField&&secondSection.hasAnyPageField);checks.push(makeCheck('structure','Naslovnica bez broja stranice',titleSuppressed?'pass':'warn',detectable&&pnScored?(titleSuppressed?3:1):0,detectable&&pnScored?3:0,titleSuppressed?'Word sekcije upućuju na skriven broj na prvoj stranici':detectable?'Nije potvrđeno posebno podnožje ili nenumerirana prva sekcija':'Word ne sprema dovoljno podataka za automatsku potvrdu; provjeri ručno',titleSuppressed?null:issue('warning','structure','Provjeri je li naslovnica bez broja stranice','Broj stranice treba biti automatski umetnut na svim stranicama osim naslovnice.','Numeriranje stranica')))}
+ if (profile.checkPageNumberStartAtIntro && pageNums) {
+   const title = 'Numeriranje od prve stranice Uvoda';
+   // Zadnji prednji odlomak mora biti neposredno prije Uvoda. PAGE na
+   // prednjim listovima ne dokazuje ni početak ni broj glavne sekcije.
+   const intro = m.structure.introParagraphIndex;
+   const boundary = intro == null ? -1 : m.sections.findIndex(s => s.paragraphIndex === intro - 1);
+   const main = boundary < 0 ? undefined : m.sections[boundary + 1];
+   const detectable = intro != null && main?.paragraphIndex != null && main.paragraphIndex >= intro;
+   const start = main?.pageNumbering?.start;
+   if (detectable && !Number.isFinite(start)) {
+     checks.push(unmeasurableCheck('structure', title,
+       'U sekciji Uvoda nije zapisan početni broj stranice. Provjeri ga u Wordu.'));
+   } else {
+     const startOk = detectable && main.hasAnyPageField && start === 1;
+     const scored = detectable && pnScored;
+     const detail = !detectable ? 'Word ne sprema dovoljno podataka za automatsku potvrdu; provjeri ručno'
+       : !main.hasAnyPageField ? 'U sekciji Uvoda nije pronađeno polje PAGE'
+       : startOk ? 'Prepoznata je sekcija s numeriranjem glavnog teksta od 1'
+       : `U sekciji Uvoda numeriranje počinje brojem ${start}, a očekuje se 1.`;
+     checks.push(makeCheck('structure', title, startOk ? 'pass' : 'warn',
+       scored ? (startOk ? 4 : 2) : 0, scored ? 4 : 0, detail,
+       startOk ? null : issue('warning', 'structure', 'Provjeri početak numeriranja na Uvodu',
+         'Prednji listovi trebaju biti bez vidljive oznake, a prva brojčana oznaka treba biti na prvoj stranici Uvoda.', 'Numeriranje stranica')));
+   }
+ }
  return checks;
 }
 
