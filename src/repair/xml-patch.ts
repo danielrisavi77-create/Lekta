@@ -21,6 +21,8 @@
 // pa je rizik realno ogranicen na rucno/adversarijalno sastavljen docx, ne na prave studentske
 // radove. Puno rjesenje (kontekst navodnika kroz cijelu datoteku) je izvan opsega Faze 2.
 
+import { HEADING_STYLE_NAME_RE } from './heading-case.ts';
+import { inheritedHeadingAlignments } from './fixed-box-guard.ts';
 import { resolveTarget } from './target-constraint.ts';
 import { balancedRanges, readRunProperty } from './run-level.ts';
 import { displayedLatinFont, footnoteRunPattern } from './footnote-run.ts';
@@ -640,16 +642,18 @@ const DEFAULT_PARAGRAPH_NAME_RE = /^\s*(?:normal|standard)\s*$/i;
 
 /**
  * Stilovi koji NISU tijelo rada, pa ih "dominantni stil tijela" nikad ne smije izabrati.
- * Naslovi se uz to prepoznaju i po `w:outlineLvl` (vidi `styleHasOutlineLevel`), jer se
+ * Naslovi se uz to prepoznaju i po `w:outlineLvl` (vidi `isHeadingStyle`), jer se
  * vlastita imena stilova razlikuju po jeziku i po alatu.
  */
 const NON_BODY_STYLE_RE =
   /^(?:heading|naslov|caption|opis|toc|contents|sadr|index|kazalo|header|footer|zaglavlje|podno|title|subtitle|quote|citat|footnote|endnote|bibliograf|literatur)/i;
 
-/** Ima li stil `w:outlineLvl` (dakle ponasa se kao naslov, bez obzira na ime). */
-function styleHasOutlineLevel(stylesXml: string, styleId: string): boolean {
+/** Generirani ID poput Poglavlje može skrivati lokalizirani naziv Naslov 1 i bez w:outlineLvl. */
+function isHeadingStyle(stylesXml: string, styleId: string): boolean {
   const block = findStyleBlock(stylesXml, styleId);
-  return !!block && /<w:outlineLvl\b/.test(block.block);
+  if (!block) return false;
+  const name = /<w:name\b[^>]*w:val="([^"]+)"/.exec(block.block)?.[1] ?? '';
+  return HEADING_STYLE_NAME_RE.test(name) || /<w:outlineLvl\b/.test(block.block);
 }
 
 /** Udio teksta koji dominantni stil tijela mora nositi da bi ga se uopce diralo. */
@@ -699,7 +703,7 @@ export function resolveBodyParagraphStyleId(documentXml: string, stylesXml: stri
     // Bez pStyle odlomak vec cita zadani stil; taj put je pokriven i ne treba mu nista.
     if (!styleId || styleId === defaultId) continue;
     if (NON_BODY_STYLE_RE.test(styleId)) continue;
-    if (styleHasOutlineLevel(stylesXml, styleId)) continue;
+    if (isHeadingStyle(stylesXml, styleId)) continue;
     weights.set(styleId, (weights.get(styleId) ?? 0) + weight);
   }
 
@@ -1738,12 +1742,24 @@ export function patchForeignStyledFootnotes(
 export function patchDefaultAlignment(stylesXml: string, val: string, bodyStyleId?: string | null): PatchResult {
   // Word izostavlja w:jc kad je poravnanje lijevo (zadano), pa je ovo najcesci slucaj u kojem se
   // element mora STVORITI, a ne samo promijeniti.
-  return alsoPatchBodyStyle(
+  const result = alsoPatchBodyStyle(
     patchNormalParagraphProps(
       stylesXml, resolveDefaultParagraphStyleId(stylesXml), 'w:jc', { 'w:val': val }, DEFAULT_PARAGRAPH_NAME_RE,
     ),
     stylesXml, bodyStyleId, 'w:jc', { 'w:val': val },
   );
+  if (!result.applied) return result;
+
+  const changes = inheritedHeadingAlignments(stylesXml, result.xml);
+  if (!changes.length) return result;
+  const chunks: string[] = [];
+  let pos = 0;
+  for (const { id, start, end, value } of changes) {
+    const block = result.xml.slice(start, end);
+    chunks.push(result.xml.slice(pos, start), patchNormalParagraphProps(block, id, 'w:jc', { 'w:val': value }).xml);
+    pos = end;
+  }
+  return { ...result, xml: chunks.join('') + result.xml.slice(pos) };
 }
 
 /**

@@ -17,6 +17,7 @@
  * Granice (svjesno): numerirani odlomci (`w:numPr`) i tablicni stilovi imaju vlastitu razinu u
  * hijerarhiji svojstava koju ovaj modul ne modelira, pa se njihova svojstva odlomka ne zamrzavaju.
  */
+import { HEADING_STYLE_NAME_RE } from './heading-case.ts';
 import { insertChildInSchemaOrder } from './ooxml-child-order.ts';
 import { floatingLayoutRanges, insideFloatingLayout } from './floating-layout-zone.ts';
 
@@ -104,12 +105,13 @@ function styleChain(index: StyleIndex, styleId: string | null): Node[] {
 
 /** Svojstvo odlomka: element u `w:pPr` i atributi koji se razrjesavaju ZAJEDNO. */
 interface ParaProp { element: string; attrs: readonly string[]; fallback: readonly string[] }
+const ALIGNMENT: ParaProp = { element: 'w:jc', attrs: ['w:val'], fallback: ['left'] };
 /** `w:line` i `w:lineRule` idu zajedno: pravilo bez vrijednosti nema smisla. Zadano je jednostruko. */
 const PARA_PROPS: readonly ParaProp[] = [
   { element: 'w:spacing', attrs: ['w:line', 'w:lineRule'], fallback: ['240', 'auto'] },
   { element: 'w:spacing', attrs: ['w:before'], fallback: ['0'] },
   { element: 'w:spacing', attrs: ['w:after'], fallback: ['0'] },
-  { element: 'w:jc', attrs: ['w:val'], fallback: ['left'] },
+  ALIGNMENT,
 ];
 
 /** Svojstvo runa. Font: prvi atribut je tema, koja na istoj razini ima prednost pred imenom. */
@@ -148,6 +150,29 @@ function resolvePara(index: StyleIndex, styleId: string | null, prop: ParaProp):
     if (v) return v;
   }
   return readPara(index.xml, index.docDefaultPPr, prop);
+}
+
+/**
+ * DAN-1621. Naslovi često nasljeđuju poravnanje iz stila Normal ili preko međustila.
+ * Sačuvaj upravo staru vrijednost samo ondje gdje ju je poravnanje tijela promijenilo.
+ * Položaji se odnose na izmijenjeni styles.xml, redom kojim se stilovi pojavljuju.
+ */
+export function inheritedHeadingAlignments(original: string, aligned: string) {
+  const before = indexStyles(original);
+  const after = indexStyles(aligned);
+  const changes: Array<{ id: string; start: number; end: number; value: string }> = [];
+  for (const [id, style] of after.byId) {
+    if (attr(aligned, style, 'w:type') !== 'paragraph' || !child(style, 'w:basedOn')) continue;
+    const pPr = styleOwnPPr(style);
+    if (child(pPr, 'w:jc')) continue;
+    const name = attr(aligned, child(style, 'w:name'), 'w:val') ?? '';
+    const outline = attr(aligned, child(pPr, 'w:outlineLvl'), 'w:val') ?? '';
+    if (!HEADING_STYLE_NAME_RE.test(id) && !HEADING_STYLE_NAME_RE.test(name) && !/^[0-8]$/.test(outline)) continue;
+    const value = resolvePara(before, id, ALIGNMENT)?.[0] ?? ALIGNMENT.fallback[0];
+    const current = resolvePara(after, id, ALIGNMENT)?.[0] ?? ALIGNMENT.fallback[0];
+    if (current !== value) changes.push({ id, start: style.start, end: style.end, value });
+  }
+  return changes.sort((a, b) => a.start - b.start);
 }
 
 function resolveRun(index: StyleIndex, runStyleId: string | null, paraStyleId: string | null, prop: RunProp): { attr: string; value: string } | null {

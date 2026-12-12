@@ -42,7 +42,7 @@ const PARAGRAPH_RE = /<w:p(?:\s[^>]*[^/>])?>[\s\S]*?<\/w:p>/g;
 // autorov tekst, pa lazni pogodak (npr. stil nazvan "NaslovIzvora" ili "BodyHeading1") ima puno
 // tezu posljedicu ovdje nego u analizi koja samo boduje. "Heading 1"/"Naslov1"/"Naslov 1" i slicno
 // jos uvijek prolaze; "NotHeading1Body" ili "Naslov1Caption" vise ne.
-const HEADING_STYLE_NAME_RE = /^\s*(?:heading|naslov)\s*([1-9])\s*$/i;
+export const HEADING_STYLE_NAME_RE = /^\s*(?:heading|naslov)\s*([1-9])\s*$/i;
 
 function headingStyleLevels(stylesXml: string): Map<string, number> {
   const levels = new Map<string, number>();
