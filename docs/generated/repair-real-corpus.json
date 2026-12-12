@@ -587,7 +587,7 @@
       },
       "after": {
         "checkCount": 35,
-        "passCount": 20,
+        "passCount": 19,
         "score": 86
       },
       "beforeEntryCount": 8,
@@ -658,7 +658,6 @@
         "format.justify.body:warn->pass",
         "format.size.body:fail->pass",
         "format.spacing.body:fail->pass",
-        "reference.access-date:unmeasurable->pass",
         "reference.alphabetical:warn->pass"
       ]
     },
@@ -1381,8 +1380,8 @@
       },
       "after": {
         "checkCount": 33,
-        "passCount": 17,
-        "score": 81
+        "passCount": 16,
+        "score": 80
       },
       "beforeEntryCount": 12,
       "afterEntryCount": 12,
@@ -1455,7 +1454,6 @@
         "format.size.body:fail->pass",
         "format.spacing.body:fail->pass",
         "page.size.a4:warn->pass",
-        "reference.access-date:unmeasurable->pass",
         "reference.alphabetical:warn->pass"
       ]
     },
