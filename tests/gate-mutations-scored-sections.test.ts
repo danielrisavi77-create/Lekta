@@ -41,4 +41,13 @@ describe('DAN-1616: mutacije bodovanja strukture', () => {
   it('dopušta običnu rečenicu umjesto naslova', async () => {
     expect(await problems('|| isHeadingParagraph(', '|| true || isHeadingParagraph(')).toEqual(['rečenica (profilna)']);
   });
+  it('otkriva odbijanje engleskog naslova u jezičnom paru', async () => {
+    expect(await problems("if (name === 'abstract') return i === english;", '')).toEqual(['kratki naslovi']);
+  });
+  it('otkriva dvostruko priznavanje engleskog naslova preko hrvatskog prefiksa', async () => {
+    expect(await problems("if (name.startsWith('sazetakna'))", 'if (false)')).toEqual(['dvostruko priznanje']);
+  });
+  it('otkriva primjenu na drukčiji jezični par', async () => {
+    expect(await problems('croatian >= 0 && english >= 0', 'croatian >= 0 || english >= 0')).toEqual(['drugi jezici']);
+  });
 });

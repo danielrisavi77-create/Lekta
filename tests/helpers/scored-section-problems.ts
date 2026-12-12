@@ -20,5 +20,15 @@ export function scoredSectionProblems(detect: typeof detectScoredSections): stri
     + '<w:body><w:p><w:fldSimple w:instr="TOC"><w:r><w:t>Uvod</w:t></w:r></w:fldSimple></w:p></w:body></w:document>');
   const field = detect([{ index: 1, text: 'Uvod' }], 'hr', [{ label: 'Uvod', terms: ['uvod'] }], bodyParagraphs(doc));
   if (field.basic.found.intro || field.required[0]?.found) problems.push('polje bez stila');
+  const hr = { label: 'HR', terms: ['sažetak na hrvatskom'] };
+  const en = { label: 'EN', terms: ['sažetak na engleskom'] };
+  const titles = [{ text: 'Sažetak', index: 1 }, { text: 'Abstract', index: 2 }];
+  const pair = detect(titles, 'hr', [hr, en]).required;
+  if (!pair[0]?.found || !pair[1]?.found) problems.push('kratki naslovi');
+  const one = detect([{ text: 'Sažetak na engleskom', index: 1 }], 'hr',
+    [{ ...hr, terms: [...hr.terms, 'sažetak'] }, en]).required;
+  if (one[0]?.found || !one[1]?.found) problems.push('dvostruko priznanje');
+  const other = detect(titles, 'hr', [hr, { label: 'SV', terms: ['sažetak na švedskom'] }]).required;
+  if (other.some(r => r.found)) problems.push('drugi jezici');
   return problems;
 }

@@ -113,9 +113,25 @@ export function detectScoredSections(
   const names = new Set(candidates.map(c => c.name));
   const found = { intro: false, conclusion: false, refs: false };
   for (const key of BASIC) found[key] = terms[key].some(t => names.has(t));
-  const required = requirements.map(entry => {
-    const aliases = (entry.terms ?? []).map(normalize);
-    return { label: entry.label, found: candidates.some(({ p, name }) => aliases.some(t => matchesTerm(p, name, t))) };
+  // Samo dva odvojena zahtjeva za HR i EN dopuštaju kratke naslove.
+  // Provjeravamo oznaku poglavlja, ne jezik teksta ispod nje.
+  const aliases = requirements.map(entry => (entry.terms ?? []).map(normalize));
+  const hr = 'sazetaknahrvatskom';
+  const en = 'sazetaknaengleskom';
+  const croatian = aliases.findIndex(a => a.includes(hr) && !a.includes(en));
+  const english = aliases.findIndex(a => a.includes(en) && !a.includes(hr));
+  const paired = croatian >= 0 && english >= 0;
+  const required = requirements.map((entry, i) => {
+    const present = candidates.some(({ p, name }) => {
+      if (paired && (i === croatian || i === english)) {
+        if (name === 'sazetak') return i === croatian;
+        if (name === 'abstract') return i === english;
+        // Izričita oznaka jezika ima prednost nad kraćim prefiksom.
+        if (name.startsWith('sazetakna')) return matchesTerm(p, name, i === croatian ? hr : en);
+      }
+      return aliases[i].some(t => matchesTerm(p, name, t));
+    });
+    return { label: entry.label, found: present };
   });
   return { basic: { required: BASIC, found }, required };
 }
