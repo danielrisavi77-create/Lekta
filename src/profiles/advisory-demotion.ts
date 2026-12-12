@@ -67,7 +67,13 @@ export function computeBaseDemotedAdvisory(
     sources,
   );
   const scoredIds = new Set(scored.map((e) => e.checkId));
-  return DEMOTABLE_CHECK_IDS.filter((checkId) => !scoredIds.has(checkId));
+  // Stariji profili ponekad imaju zaseban urednički popis dijelova bez strojne
+  // tvrdnje. Opis za ručnu provjeru nije zamjena za taj popis. Kad postoji
+  // strojna tvrdnja, nacrt ili preporuka ne smije završiti u ocjeni.
+  const hasSectionRule = ruleEntries.some((e) => e.checkId === 'required-sections' && e.machineCheckable === true);
+  return DEMOTABLE_CHECK_IDS.filter((checkId) =>
+    !scoredIds.has(checkId) && (checkId !== 'required-sections' || hasSectionRule),
+  );
 }
 
 /**

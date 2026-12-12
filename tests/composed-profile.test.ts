@@ -35,6 +35,7 @@ const LEVER_TO_DIM: Record<string, ConformanceDim> = {
   'paper-size': 'paper',
   'toc': 'toc',
   'page-numbers': 'pagenums',
+  'required-sections': 'sections',
 };
 
 /**
