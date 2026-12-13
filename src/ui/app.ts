@@ -2021,11 +2021,9 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
  const setSummary=(html: string)=>{summary.hidden=false;summary.innerHTML=html};
  consent.addEventListener('change',()=>{if(consent.checked){consentHint.hidden=true;consentRow.classList.remove('lekta-repair-panel__deep--alert')}});
  function getCheckedItems(): any[]{return binding.selectedItems(items)}
- // RE-37: uspjesan popravak TRAJNO zakljucava gumb (umjesto povratka na identican CTA), da drugi
- // klik ne posalje drugi upload/potrosi drugi slot jer korisnik misli da se nista nije dogodilo.
+ // RE-37. Uspjeh ili povučeno pravilo zaključava slanje iz tog izvještaja.
  let lockButton=false;
- // RE-20: in-flight cuvar dijeljen izmedju glavnog gumba i "Nastavi svejedno" (koji zove isti go()):
- // disable-first, PRIJE ijednog awaita, da dvostruki klik ne posalje dva uploada/potrosi dva slota.
+ // RE-20. Oba gumba blokiraju dvostruko slanje prije prvog awaita.
  let inFlight=false;
  let repairOutcomeUnknown=false;
  const localRepairConfirmations=new Map<string,{confirmationText:string;confirmedAt:string}>();
