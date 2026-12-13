@@ -9,7 +9,11 @@ import { computeDemotedAdvisory } from '../src/profiles/advisory-demotion';
 import { VERIFIED_PROFILES_WITH_DRAFTS } from '../src/profiles/drafts-runtime';
 import { SOURCE_REGISTRY } from '../src/verification/verification-registry';
 import { mentorRepairSupported, MENTOR_REPAIR_FONTS } from '../src/ui/mentor-repair-support';
-import { PARAM_AUTHORITY, resolveRequestParams } from '../src/repair/param-authority';
+import { ensureRepairMapHeavy, repairEntriesFor } from '../src/profiles/profile-runtime-maps';
+import { buildRepairableItems } from '../src/ui/repair-items';
+import { serverRepairRequest } from '../src/ui/server-repair-request';
+import { once, withMutants } from './helpers/source-mutant';
+import { PARAM_AUTHORITY, resolveRequestParams, staleFormattingRequest } from '../src/repair/param-authority';
 
 const root = fileURLToPath(new URL('../src/', import.meta.url));
 
@@ -103,6 +107,33 @@ describe('Granice utjecaja mentorovih postavki', () => {
     const list = form.split('<datalist id="mentorFonts">')[1].split('</datalist>')[0];
     expect([...list.matchAll(/<option value="([^"]+)"/g)].map(m => m[1])).toEqual(MENTOR_REPAIR_FONTS);
   });
+  it('EFZG zadržava važeći cilj veličine, a mentor ne oživljava staru preporuku bez cilja', async () => {
+    await ensureRepairMapHeavy();
+    const id = 'efzg-seminarski';
+    const entries = repairEntriesFor(id).filter(e => e.checkId === 'font-size');
+    const profile = { size: [11], selection: { mentorOverride: true } };
+    function rejected(build: typeof buildRepairableItems) {
+      const offer = build([], profile, entries, { includeNonViolated: true });
+      const invalid = [];
+      const accepted = [];
+      for (const item of offer) {
+        const req = serverRepairRequest(item, false);
+        const resolved = resolveRequestParams(id, req.ruleId, req.fixerId, req.params, req.mentorOverride);
+        if (staleFormattingRequest(id, req.ruleId, req.fixerId, resolved.source)) invalid.push(req.ruleId);
+        else accepted.push([req.ruleId, resolved.source, resolved.params.fontSizePt]);
+      }
+      expect(accepted).toEqual([['efzg-seminarski--font-size-pravilnik-2011', 'mentor-override', 11]]);
+      return invalid;
+    }
+    const original = 'if (!recommendation) continue;';
+    const copy = (replacement: string) => withMutants([{
+      relative: 'src/ui/repair-items.ts', mutate: s => once(s, original, replacement),
+    }], m => rejected(m.buildRepairableItems));
+    expect(rejected(buildRepairableItems)).toEqual([]);
+    expect(await copy(original)).toEqual([]);
+    expect(await copy('if (!recommendation && !mentor) continue;')).toEqual(['efzg-seminarski--font-size']);
+  });
+
   it('izostanak ograničenja prepoznaje po točno pogođenim provjerama', async () => {
     expect(await variant('profiles/compose-profile.ts', 'if (definition) applyBakedAdvisory',
       'if (!override && definition) applyBakedAdvisory', problems)).toEqual(['toc', 'justify']);

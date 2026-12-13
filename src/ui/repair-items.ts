@@ -225,8 +225,11 @@ export function buildRepairableItems(
     if (isRecommended) {
       // Vrijednost dolazi IZ ZAPISA (pecena projekcija nosi e.value), ne iz `profile`:
       // effectiveRules iz ruleEntries nije zivo wiran u definition.rules (vidi paramsFromValue).
-      const params = mentor ?? withAnalysisAccepted(e.checkId, paramsFromValue(e.checkId, e.value), profile);
-      if (!params) continue;
+      // Mentor može zamijeniti postojeći cilj preporuke. Bez njega u poslužiteljskoj
+      // projekciji nema stavke pa bi dodatni zahtjev blokirao i važeće popravke.
+      const recommendation = withAnalysisAccepted(e.checkId, paramsFromValue(e.checkId, e.value), profile);
+      if (!recommendation) continue;
+      const params = mentor ?? recommendation;
       out.push(withMentorMark(mentor, {
         ruleId: e.ruleId,
         fixerId: e.fixerId as RepairableItem['fixerId'],

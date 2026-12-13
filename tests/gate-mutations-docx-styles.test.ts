@@ -136,6 +136,9 @@ describe('DAN-1612, stilovi i mjerenje vidljivog teksta', () => {
       }
       expect(result.notes).toMatchObject({ status: 'pass', earned: 3, max: 3 });
       expect(result.notes.detail).toContain('nije izmjereno: prored, poravnanje');
+      const invisible = para(line(480) + jc('center'), hidden);
+      const note = reverse ? invisible + noteBad + noteGood : noteGood + noteBad + invisible;
+      expect((await measure({ id: law, note })).notes).toEqual(result.notes);
     }
   });
 

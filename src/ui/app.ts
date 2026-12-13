@@ -453,15 +453,17 @@ function setFile(file: any,programmatic=false){
  if(file){$('#selectedName').textContent=file.name;$('#selectedMeta').textContent=`${(file.size/1024/1024).toFixed(2)} MB · spremno za lokalnu analizu`;void trackEvent('file_selected',{sizeBucket:file.size<1024*1024?'under_1mb':file.size<5*1024*1024?'1_5mb':'over_5mb'});updateQuickStats(file);updateProfile();void admitFile(file)}else{$('#fileInput').value='';invalidateSpeculative()}
 }
 // Intake gate sloj 1: trijaza datoteke PRIJE detekcije konteksta i spekulativne analize.
-// Tvrdi reject (nedvosmisleno nije rad: premalo, nije ZIP, korupcija, makronaredbe, prazno)
+// Odbijanje dokumenta (format, oštećenje, makronaredbe ili prazan sadržaj)
 // cisti odabir i pokazuje poruku; tek OK datoteka ide na detekciju + spekulaciju, pa
 // bomba/makro/ne-zip nikad ne dodje do workera ni do DOM parsea na glavnoj niti.
-// Gate modul je fail-open (vlastita greska propusta datoteku); engine iza ima svoje capove.
+// Neučitan modul prekida prijem. Sam modul zasebno obrađuje pogreške čitanja.
 async function admitFile(file: any){
  const token=++_intakeToken;
- const { inspectDocxIntake }=await import('../docx/intake-gate');
+ const intake=await import('../docx/intake-gate').catch(()=>null);
  if(token!==_intakeToken||selectedDocx!==file){emitAnalyzerDocumentSettled({kind:'superseded',file});return}
- const promise=inspectDocxIntake(file);
+ const promise=intake ? intake.inspectDocxIntake(file) : Promise.resolve({
+  kind:'reject' as const,message:'Ne mogu učitati provjeru dokumenta. Osvježi stranicu i pokušaj ponovno.'
+ });
  _intake={file,promise,verdict:null,confirmedSuspicious:false};
  const v=await promise;
  if(token!==_intakeToken||selectedDocx!==file){emitAnalyzerDocumentSettled({kind:'superseded',file});return}

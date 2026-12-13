@@ -1,4 +1,4 @@
-import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { buildDocxFile } from './helpers/docx-builder';
@@ -166,6 +166,40 @@ describe('detekcija iz dokumenta naspram potvrdjenog profila sesije', () => {
     });
   }, 180_000);
 
+  it('pogreška učitavanja modula završava prijem i dopušta novi pokušaj', async () => {
+    await withMountedApp(async (api, doc) => {
+      vi.doMock('../src/docx/intake-gate', () => { throw new Error('Modul nedostupan'); });
+      try {
+        const result = await api.loadAnalyzerDocument(realDocx('prvi.docx'));
+        expect(result).toMatchObject({ kind: 'rejected', message: expect.stringContaining('Osvježi stranicu') });
+        expect((doc.getElementById('analyzeBtn') as HTMLButtonElement).disabled).toBe(true);
+      } finally {
+        vi.doUnmock('../src/docx/intake-gate');
+      }
+      expect((await api.loadAnalyzerDocument(realDocx('drugi.docx'))).kind).toBe('accepted');
+      await settle();
+      expect((doc.getElementById('analyzeBtn') as HTMLButtonElement).disabled).toBe(false);
+    });
+  }, 180_000);
+
+  it('nakon nevaljanog DOCX-a i brze zamjene samo zadnji dokument otključava provjeru', async () => {
+    await withMountedApp(async (api, doc) => {
+      const button = doc.getElementById('analyzeBtn') as HTMLButtonElement;
+      const invalid = await api.loadAnalyzerDocument(new File(['x'], 'neispravan.docx'));
+      expect(invalid.kind).toBe('rejected');
+      expect(button.disabled).toBe(true);
+      const older = api.loadAnalyzerDocument(realDocx('prvi.docx'));
+      const newer = api.loadAnalyzerDocument(realDocx('drugi.docx'));
+      expect(button.disabled).toBe(true);
+      expect((await older).kind).toBe('superseded');
+      expect((await newer).kind).toBe('accepted');
+      await settle();
+      expect(doc.getElementById('selectedName')?.textContent).toBe('drugi.docx');
+      expect(button.disabled).toBe(false);
+      expect(button.textContent).not.toContain('Čitam profil');
+    });
+  }, 180_000);
+
   it('ODBIJEN obnovljeni dokument gasi zastavicu: sljedeci dokument opet prolazi detekciju', async () => {
     await withMountedApp(async (api, doc) => {
       sessionSnapshot(api, doc);
@@ -175,6 +209,8 @@ describe('detekcija iz dokumenta naspram potvrdjenog profila sesije', () => {
       expect(out.kind).toBe('accepted');
       const moved = await waitFor(() => unitOf(doc) === DETECTED_UNIT, 60_000);
       expect(moved, 'nakon odbijene obnove detekcija mora opet raditi').toBeGreaterThanOrEqual(0);
+      await settle();
+      expect((doc.getElementById('analyzeBtn') as HTMLButtonElement).disabled).toBe(false);
     });
   }, 180_000);
 });

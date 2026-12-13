@@ -13,7 +13,8 @@ import { readZip } from '../src/repair/zip-codec';
 import { ensureTemplatesHeavy, selectTemplate } from '../src/title-pages/template-loader';
 import { buildAllRepairableItems } from '../src/ui/repair-item-assembly';
 import { buildRepairableItems, introSectionRepairableItem, pageNumberingRepairableItem } from '../src/ui/repair-items';
-import { allConformanceCases, buildComposedProfile } from './helpers/conformance';
+import { serverRepairRequest } from '../src/ui/server-repair-request';
+import { allConformanceCases, buildComposedProfile, departmentCases, MENTOR_OVERRIDE } from './helpers/conformance';
 import { buildDocx } from './helpers/docx-builder';
 import { visibleParagraphs } from './helpers/visible-text-contract';
 
@@ -321,6 +322,31 @@ describe('Novi i privremeno povučeni zahtjevi', () => {
     expect(template?.provenance?.status).toBe('official');
     expect(template?.provenance?.sourceIds).toContain(entry.sourceId);
     expect(profile.coverMarginsCm).toEqual(template?.marginsCm);
+  });
+
+  it('svaka ponuđena profilna vrijednost oblikovanja ima poslužiteljski cilj i uz mentora', () => {
+    const fixers = new Set(['font-fixer', 'line-spacing-fixer', 'alignment-fixer', 'margins-fixer', 'paper-size-fixer']);
+    const problems: string[] = [];
+    const seen = new Set<string>();
+    for (const c of [...allConformanceCases(), ...departmentCases()]) {
+      for (const override of [undefined, MENTOR_OVERRIDE]) {
+        const profile = buildComposedProfile({ ...c, override });
+        profile.selection.mentorOverride = !!override;
+        const items = buildRepairableItems([], profile, repairEntriesFor(c.profileId), { includeNonViolated: true });
+        for (const item of items) {
+          if (!fixers.has(item.fixerId)) continue;
+          const req = serverRepairRequest(item, true);
+          const { source } = resolveRequestParams(c.profileId, req.ruleId, req.fixerId, req.params, req.mentorOverride);
+          seen.add(source);
+          if (source !== (req.mentorOverride ? 'mentor-override' : 'profile') ||
+              staleFormattingRequest(c.profileId, req.ruleId, req.fixerId, source)) {
+            problems.push([c.id, req.ruleId, source, override ? 'mentor' : 'profil'].join(' / '));
+          }
+        }
+      }
+    }
+    expect(problems).toEqual([]);
+    expect(seen).toEqual(new Set(['profile', 'mentor-override']));
   });
 
   it('stari zahtjev proreda ne prolazi kao slobodna vrijednost klijenta', () => {
