@@ -2030,7 +2030,7 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
  let repairOutcomeUnknown=false;
  const localRepairConfirmations=new Map<string,{confirmationText:string;confirmedAt:string}>();
  async function go(confirmedMismatch: boolean, recoveryRetry=false){
-  if(inFlight||(repairOutcomeUnknown&&!recoveryRetry))return;
+  if(lockButton||inFlight||(repairOutcomeUnknown&&!recoveryRetry))return;
   inFlight=true;
   const orig=btn.textContent;
   const authController=new AbortController();
@@ -2197,6 +2197,11 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
     reloadBtn.onclick=()=>{const f=new File([out.docxBytes as Uint8Array<ArrayBuffer>],out.fileName,{type:DOCX_MIME});resetAnalyzer();setFile(f)};
     summary.appendChild(reloadBtn);
     btn.textContent='Popravak gotov ✓';
+   } else if(out.kind==='stale_profile_rule'){
+    lockButton=true;
+    btn.disabled=true;
+    btn.textContent='Potrebna je nova analiza';
+    setSummary(escapeHtml(out.message));
    } else if(out.kind==='tier_mismatch'){
     const sug=out.suggestedWorkType,lbl=(tierFor(sug)?.label||sug);
     setSummary(`<strong>Dokument izgleda kao ${escapeHtml(String(lbl))}.</strong> Odabrana vrsta rada je niža od stvarne. Kupi ispravnu vrstu rada, ili nastavi svejedno ovim popravkom.<div style="margin-top:8px"><button type="button" class="btn btn-secondary btn-sm" data-repair-confirm>Nastavi svejedno</button></div>`);

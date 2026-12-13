@@ -86,6 +86,30 @@ describe('repair-docx: granice recepta za dugi rad', () => {
   }, 30_000);
 });
 
+describe('Povučeni zahvat iz ranije analize', () => {
+  it.each([false, true])('SIMET ne pokreće popravak ni kupnju uz confirmedMismatch=%s', async (confirmedMismatch) => {
+    const old = buildRepairMeta({
+      workType: 'zavrsni', profileRef: 'simet-zavrsni', confirmedMismatch, sourceCheckSeparate: true,
+      requests: [{ fixerId: 'line-spacing-fixer', ruleId: 'simet-zavrsni--line-spacing', params: { multiplier: 1 } }],
+    });
+    const applied = harness.applyCount();
+    const raw = await harness.post(old, await tinyDocx());
+    // Stari klijent na svaki 409 nudi drugi paket. Njegov poznati 422 ovdje je siguran.
+    expect(raw.status).toBe(422);
+    expect(await raw.json()).toMatchObject({ error: 'no_live_fixers', reason: 'stale_profile_rule' });
+    const out = await uploadRepair({ endpoint: 'http://lazni/repair-docx' }, 'token', await tinyDocx(), old, handlerFetch);
+    expect(out.kind).toBe('stale_profile_rule');
+    expect(harness.applyCount()).toBe(applied);
+    expect(harness.calls().filter(c => c.table === 'repair_attempt_log' && writeOp(c) === 'delete')).toHaveLength(1);
+    // Privremeno mjesto u redu obrade zauzima se prije čitanja zahtjeva. Plaćeni se slot ne koristi.
+    const tables = harness.calls().map(c => c.table);
+    expect(tables).toContain('rpc:try_acquire_repair_slot_for_user');
+    expect(tables.filter(t => t === 'rpc:release_repair_slot')).toHaveLength(1);
+    expect(tables).not.toContain('rpc:consume_slot_and_bind');
+    expect(tables).not.toContain('report_generations');
+  });
+});
+
 describe('T69: serverski put prenosi skippedActions i removedPackageParts do klijenta', () => {
   const extras = {
     skippedActions: { 'final-document-inspector': ['komentari nisu uklonjeni jer su sidreni u tablici'] },

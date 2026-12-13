@@ -380,13 +380,17 @@ export function marginsFixer(
   }
   const maximumTwips = opts.minimum && opts.maximum != null ? cmToTwips(opts.maximum) : undefined;
   const result = patchMargins(parts.documentXml, twips, { minimum: opts.minimum === true, maximumTwips, protectCover: true });
-  if (!result.applied) return NO_OP(parts, reasonFromPatch(result));
+  const note = result.skippedFirstSection
+    ? { skippedActions: ['Margine kratke prve sekcije nisu mijenjane. Provjeri ih ručno.'] }
+    : {};
+  if (!result.applied) return { ...NO_OP(parts, reasonFromPatch(result)), ...note };
 
   return {
     parts: { ...parts, documentXml: result.xml },
     applied: true,
+    ...note,
     beforeLabel: `Margine: ${joinMarginLabels(result.before)}`,
-    afterLabel: `Margine: ${joinMarginLabels(result.after)}`,
+    afterLabel: `Margine${result.skippedFirstSection ? ' od 2. sekcije' : ''}: ${joinMarginLabels(result.after)}`,
   };
 }
 

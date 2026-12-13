@@ -60,6 +60,23 @@ const margin = (x: number) => ({ top: x, right: x, bottom: x, left: x });
 const cover = '<w:p><w:pPr><w:sectPr><w:pgMar w:top="1701" w:right="1701" w:bottom="1701" w:left="1701"/></w:sectPr></w:pPr><w:r><w:t>Naslov</w:t></w:r></w:p>';
 
 describe('Zaštita naslovnice i opsega zahvata', () => {
+  it('kratka prva sekcija izrijekom se navodi i kada margine tijela već odgovaraju', async () => {
+    const req = request('ffrz-diplomski', 'margins');
+    const front = cover.replaceAll('1701', '1134').replace('Naslov', 'Predgovor');
+    for (const cm of [2, 2.5]) {
+      const input = buildDocx({ paragraphs: [{ text: '', raw: front }, ...body], marginsCm: margin(cm) });
+      const result = await applyFixers(input, [req]);
+      expect(result.integrityFailure ?? null).toBeNull();
+      expect(await documentXml(result.docxBytes)).toContain(front);
+      expect(result.skippedActions?.[req.ruleId]).toEqual(['Margine kratke prve sekcije nisu mijenjane. Provjeri ih ručno.']);
+      if (cm === 2) expect(result.changelog[0].afterLabel).toContain('od 2. sekcije');
+      else expect(result.changelog).toEqual([]);
+    }
+    const single = await applyFixers(buildDocx({ paragraphs: body, marginsCm: margin(2) }), [req]);
+    expect(single.changelog[0].afterLabel).not.toContain('od 2. sekcije');
+    expect(single.skippedActions).toBeUndefined();
+  });
+
   for (const id of ['ffrz-bakalaureatski', 'ffrz-diplomski']) {
     it(id + ' čuva naslovnicu i ispravlja samo tijelo', async () => {
       const paragraphs = [{ text: '', raw: cover }, ...body];

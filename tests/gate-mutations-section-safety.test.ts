@@ -26,7 +26,10 @@ async function coverIntact() {
   const doc = (await readZip(result.docxBytes)).find((p) => p.name === 'word/document.xml');
   const xml = new TextDecoder().decode(doc?.data);
   expect(xml).toContain('w:left="1417"');
-  return xml.includes(cover);
+  return {
+    preserved: xml.includes(cover),
+    notified: !!result.skippedActions?.['test--margins']?.some(note => note.includes('prve sekcije')),
+  };
 }
 
 async function listIsCountedAsContents() {
@@ -60,14 +63,14 @@ describe('Granice promjene i bodovanja', () => {
   });
 
   it('otkriva povratak globalnog zapisa preko naslovnice', async () => {
-    expect(await coverIntact()).toBe(true);
+    expect(await coverIntact()).toEqual({ preserved: true, notified: true });
     vi.resetModules();
     vi.doMock('../src/repair/xml-patch', async (original) => {
       const actual = await original<typeof import('../src/repair/xml-patch')>();
       return { ...actual, patchMargins: (...args: Parameters<typeof actual.patchMargins>) =>
         actual.patchMargins(args[0], args[1], { ...args[2], protectCover: false }) };
     });
-    expect(await coverIntact()).toBe(false);
+    expect(await coverIntact()).toEqual({ preserved: false, notified: false });
   });
 
   it('otkriva priznavanje bilo kojeg TOC polja kao sadržaja', async () => {

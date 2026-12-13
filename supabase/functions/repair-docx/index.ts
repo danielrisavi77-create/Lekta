@@ -448,7 +448,9 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
       // (param-authority.ts, resolveRequestParams); paramSources je tada 'mentor-override'.
       const resolved = resolveRequestParams(profileRefForParams, ruleId, r.fixerId, clientParams, r.mentorOverride);
       if (staleFormattingRequest(profileRefForParams, ruleId, r.fixerId, resolved.source)) {
-        return rejectBeforeWork({ error: 'stale_profile_rule', fixerId: r.fixerId }, 409);
+        // Već otvorene starije stranice svaki 409 tumače kao zahtjev za kupnju druge vrste rada.
+        // Poznati 422 za nedostupan zahvat ostaje čitljiv i njima, novi klijent traži novu analizu.
+        return rejectBeforeWork({ error: 'no_live_fixers', reason: 'stale_profile_rule', fixerId: r.fixerId }, 422);
       }
       paramSources[ruleId] = resolved.source;
       if (resolved.skippedActions?.length) paramSkippedActions[ruleId] = [...new Set([...(paramSkippedActions[ruleId] ?? []), ...resolved.skippedActions])];

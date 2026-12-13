@@ -28,6 +28,8 @@ import { balancedRanges, readRunProperty } from './run-level.ts';
 import { displayedLatinFont, footnoteRunPattern } from './footnote-run.ts';
 
 export interface PatchResult {
+  /** Kratka prva sekcija zadržala je vlastite rubove, čak i kad tijelo već odgovara. */
+  skippedFirstSection?: boolean;
   xml: string;
   applied: boolean;
   before: Record<string, string>;
@@ -56,7 +58,7 @@ function pageTags(xml: string, name: 'w:pgMar' | 'w:pgSz', protectCover: boolean
   let activeDepth = -1;
   for (const token of elementTokens(xml)) {
     const { depth, closing, selfClosing, index, end } = token;
-    if (depth < 0 || depth > parents.length) return [];
+    if (depth < 0 || depth > parents.length) return { tags: [], skippedFirstSection: false };
     parents.length = depth;
     if (closing) {
       if (depth === activeDepth) activeDepth = -1;
@@ -74,7 +76,8 @@ function pageTags(xml: string, name: 'w:pgMar' | 'w:pgSz', protectCover: boolean
     if (activeDepth >= 0 && depth === activeDepth + 1 && token.name === name) tags.push({ index, end, section: sections });
     if (!selfClosing) parents.push(token.name);
   }
-  return protectCover && cover && sections > 1 ? tags.filter((t) => t.section !== 1) : tags;
+  const skippedFirstSection = protectCover && cover && sections > 1;
+  return { tags: skippedFirstSection ? tags.filter((t) => t.section !== 1) : tags, skippedFirstSection };
 }
 
 function patchTagAttributes(
@@ -93,7 +96,8 @@ function patchTagAttributes(
 
   let newXml = '';
   let last = 0;
-  for (const { index, end } of pageTags(xml, name, protectCover)) {
+  const { tags, skippedFirstSection } = pageTags(xml, name, protectCover);
+  for (const { index, end } of tags) {
     const tag = xml.slice(index, end);
     const updates = typeof attrUpdates === 'function' ? attrUpdates(tag) : attrUpdates;
     if (!updates) continue;
@@ -122,8 +126,9 @@ function patchTagAttributes(
   }
   newXml += xml.slice(last);
 
-  if (!changed) return { ...NO_OP, xml, found };
-  return { xml: newXml, applied: true, before, after, found };
+  const scope = skippedFirstSection ? { skippedFirstSection } : {};
+  if (!changed) return { ...NO_OP, xml, found, ...scope };
+  return { xml: newXml, applied: true, before, after, found, ...scope };
 }
 
 function escapeRegex(s: string): string {
