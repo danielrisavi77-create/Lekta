@@ -52,6 +52,8 @@ export interface RuleEntry {
    * provenijenciju, koja ovim putem NE izlazi.
    */
   source?: { id: string; title: string; url: string } | null;
+  /** Iznimka za zasebnu naslovnicu iz istog službenog izvora kao i pravilo margina. */
+  coverTemplateId?: string;
   sourcePage?: string | null;
   quote?: string | null;
   status?: RuleStatus;

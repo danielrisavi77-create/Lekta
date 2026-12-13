@@ -56,22 +56,7 @@ describe('gdje plan slijece', () => {
 describe('plan i panel se ne razilaze oko toga sto ceka korisnika', () => {
   const STAVKA = (o: Partial<PlanItemInput> = {}): PlanItemInput => ({ ruleId: 'r', label: 'L', ...o });
 
-  it('prekrseno I trazi potvrdu: plan to zove odlukom, panel ga predodabere', () => {
-    /**
-     * RUPA U MOM VLASTITOM UGOVORNOM TESTU, nadjena 2026-09-09 pri spajanju plana s panelom: test
-     * "predodabrano u planu = odabrano u defaultSelectedItems" nikad nije imao ulaz s tom
-     * kombinacijom, pa je prolazio vakuumski. Ovo je jedini slucaj u kojem se dvije strane
-     * razlikuju, i zato se imenuje umjesto da se pretpostavi da ga nema.
-     *
-     * RAZLIKA JE NAMJERNA I NIJE KVAR: panel kucicu drzi oznacenom (`violated !== false`), ali
-     * PRIJE primjene stane na `renderConfirmation` (`app.ts` za serverski put, `repair-panel.ts`
-     * za lokalni). Korisnik dakle jest pitan. Plan to isto stanje prikazuje kao praznu kvacicu pod
-     * "Treba tvoju odluku", jer za citatelja plana je istina "ovo se nece dogoditi bez tebe".
-     *
-     * Gard postoji da se ta druga kapija ne ukloni u nekom buducem ciscenju: ako nestane, plan
-     * pocinje lagati, a `required-section-fixer` bi umetao naslov bez izricite potvrde, sto tvrdo
-     * pravilo iz `CLAUDE.md` izricito zabranjuje.
-     */
+  it('napredni zahvat čeka izričit odabir u planu i panelu, čak i kad je prekršen', () => {
     const items = [STAVKA({ ruleId: 'sekcija', violated: true, requiresConfirmation: true, confirmationText: 'Potvrdi mjesto.' })];
     const plan = buildRepairPlan(items, [], true);
     const motor = defaultSelectedItems(items.map((i) => ({ ...i, fixerId: 'x', params: {} })) as never);
@@ -79,7 +64,7 @@ describe('plan i panel se ne razilaze oko toga sto ceka korisnika', () => {
     expect(plan.sigurni, 'plan ga NE smije zvati sigurnim').toHaveLength(0);
     expect(plan.odluka).toHaveLength(1);
     expect(plan.odabrano).toBe(0);
-    expect(motor.map((m) => m.ruleId), 'panel ga PREDODABERE, i to je zatecena istina').toEqual(['sekcija']);
+    expect(motor.map((m) => m.ruleId)).toEqual([]);
   });
 
   it('bez potvrde se dvije strane moraju slagati u oba smjera', () => {

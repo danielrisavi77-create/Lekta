@@ -42,7 +42,7 @@ const CITATION_SPECS_INDEX_PATH = path.join(ROOT, 'data/tools/citation-specs/ver
 const TEMPLATES_INDEX_PATH = path.join(ROOT, 'data/title-pages/templates-index.json');
 const OUT_DIR = path.join(ROOT, 'dist');
 
-const TARGET_WORK_TYPES = ['final', 'graduate', 'seminar'];
+const TARGET_WORK_TYPES = ['final', 'graduate', 'seminar', 'specialist', 'doctoral'];
 
 const WORK_TYPE_META = {
   seminar: { slug: 'seminarski-rad', label: 'seminarski rad', labelCap: 'Seminarski rad' },
@@ -54,7 +54,7 @@ const WORK_TYPE_META = {
 
 // Prikazni redoslijed nezavisan o TARGET_WORK_TYPES (procesni redoslijed): akademska
 // progresija (seminarski se pise tijekom studija, zavrsni/diplomski su zavrsni koraci).
-const WORK_TYPE_DISPLAY_ORDER = ['seminar', 'final', 'graduate'];
+const WORK_TYPE_DISPLAY_ORDER = ['seminar', 'final', 'graduate', 'specialist', 'doctoral'];
 
 // Lagana, proza-samo kopija tokena iz src/citations/citation-meta.ts (izbjegava esbuild
 // bundling punog citatnog enginea za stranice koje nemaju interaktivan alat).
@@ -71,6 +71,10 @@ export const RAZINA_PARAM_SLUGS = {
   article: 'clanak',
   project: 'projektni',
 };
+
+export function facultyEntryHref(unitId, workType) {
+  return `/?unit=${encodeURIComponent(unitId)}&work=${RAZINA_PARAM_SLUGS[workType]}&utm_source=faculty_page&utm_medium=organic&utm_campaign=${encodeURIComponent(unitId + '_' + workType)}`;
+}
 
 const CITATION_LABELS = {
   fpzg: 'FPZG autor-godina',
@@ -248,7 +252,7 @@ const FIELD_SPECS = [
     format: (v) => (v ? `${fmtCm(v.top)} / ${fmtCm(v.right)} / ${fmtCm(v.bottom)} / ${fmtCm(v.left)} cm (gore/desno/dolje/lijevo)` : null),
   },
   { key: 'justify', label: 'Poravnanje', checkKey: 'checkJustify', format: (v) => (v ? 'obostrano' : null) },
-  { key: 'requireA4', label: 'Format papira', format: (v) => (v ? 'A4' : 'nije posebno propisano') },
+  { key: 'requireA4', label: 'Format papira', format: (v) => (v ? 'A4' : null) },
   {
     key: 'wordMin', label: 'Opseg (riječi)', pairWith: 'wordMax',
     format: (v, rules) => (v && rules?.wordMax ? `${fmtInt(v)}–${fmtInt(rules.wordMax)} riječi` : null),
@@ -257,13 +261,33 @@ const FIELD_SPECS = [
   { key: 'recommendedCitation', label: 'Citatni stil', format: (v) => (v ? (CITATION_LABELS[v] || v) : null) },
 ];
 
-function computeFactRows(group) {
+// Ista generirana mapa kao u composeAnalysisProfile. Prijedlog se ne smije
+// prikazati kao obveza čak ni kad sirovi profil ima checkX: true.
+const advisory = loadJson(path.join(ROOT, 'data/profiles/advisory-map.json'));
+// Lokalni izbor motora može postojati bez fakultetske upute. Ne objavljuj
+// vrijednost kao pravilo ako dokaz nije vezan baš uz taj profil i taj stil.
+const verifiedStyles = new Map(
+  loadJson(path.join(ROOT, 'docs/generated/citation-claim-coverage.json')).rows
+    .filter(r => r.claim === 'verified' && r.quoteNamesStyle && r.claimedValue === r.token)
+    .map(r => [r.profileId, r.token]),
+);
+
+function hasConfirmedStyle(profile) {
+  const token = profile.rules?.recommendedCitation;
+  return Boolean(token && verifiedStyles.get(profile.id) === token);
+}
+const dimension = { font: 'font', size: 'font-size', spacing: 'line-spacing',
+  margins: 'margins', justify: 'justify', requireA4: 'paper-size' };
+
+export function computeFactRows(group) {
   const rows = [];
   const skip = new Set();
   for (const spec of FIELD_SPECS) {
     if (skip.has(spec.key)) continue;
     if (spec.pairWith) skip.add(spec.pairWith);
     const values = group.map((p) => {
+      if (spec.key === 'recommendedCitation' && !hasConfirmedStyle(p)) return null;
+      if (advisory[p.id]?.includes(dimension[spec.key])) return null;
       if (spec.checkKey) {
         const explicit = p.rules?.[spec.checkKey];
         // explicit===false: profil sam kaze "ovo je informativno, ne bodovano" - ne tvrdi.
@@ -310,7 +334,7 @@ const FORMAT_LABELS = new Set(['Font', 'Veličina', 'Prored', 'Margine', 'Poravn
 export function formattingCoverage(factRows, status) {
   const rows = factRows.filter((r) => FORMAT_LABELS.has(r.label));
   if (!rows.length) return 'none';
-  return status === 'verified' ? 'full' : 'partial';
+  return status === 'verified' && rows.every((r) => r.uniform !== false) ? 'full' : 'partial';
 }
 
 export function citationCoverage(unitId, factRows, citationIndex) {
@@ -343,7 +367,7 @@ function buildCoverageCardHtml(items) {
 // koristi data/submission/academic-deadlines.json (seminarski/zavrsni/diplomski/doktorski, BEZ
 // dijakritike - isti kanonski token kao toReportWorkType() u src/report/report-work-type.ts,
 // koji vec koristi deadline-reminder-toggle.ts za identicnu vrstu pretrage).
-const DEADLINE_WORKTYPE_MAP = { seminar: 'seminarski', final: 'zavrsni', graduate: 'diplomski' };
+const DEADLINE_WORKTYPE_MAP = RAZINA_PARAM_SLUGS;
 
 function isDeadlineTrusted(entry) {
   return entry.confirmed === true || entry?.verification?.autoVerified === true;
@@ -494,8 +518,12 @@ const PAGE_STYLE = `
 // Zajednicka traka i podnozje (iz dist/alati.html); postavlja ih main() prije generiranja.
 let chromeShell = null;
 
-export function pageShell({ title, description, canonical, bodyHtml, robots, jsonLd, extraScripts, shell = chromeShell }) {
+export function pageShell({ title, description, canonical, bodyHtml, robots, jsonLd, extraScripts, ctaHref, shell = chromeShell }) {
   if (!shell) throw new Error('pageShell: zajednicka traka nije ucitana (loadSiteChromeShell)');
+  // Zajedničko zaglavlje, mobilni izbornik i podnožje vode na isti profil kao glavni gumb.
+  const entryLinks = (html) => ctaHref
+    ? html.replaceAll('href="/">Provjeri rad', 'href="' + escapeHtml(ctaHref) + '">Provjeri rad')
+    : html;
   const ogName = title.replace(/ \| Lekta$/, '');
   return `<!doctype html>
 <html lang="hr">
@@ -528,11 +556,11 @@ ${shell.headAssets}
 <style>${PAGE_STYLE}</style>
 </head>
 <body>
-${shell.header}
+${entryLinks(shell.header)}
 <main class="fk-main">
 ${bodyHtml}
 </main>
-${shell.footer}
+${entryLinks(shell.footer)}
 ${shell.bootScripts}
 ${(extraScripts || []).map((src) => `<script src="${escapeHtml(src)}"></script>`).join('')}
 </body>
@@ -607,7 +635,10 @@ function buildFacultyPage(unitId, workType, group, unitMeta, statusMeta, program
   // (factRows/status/submissionFacts/deadlineIso) - kod MAX_GROUP_SIZE splita (npr. FFZG
   // diplomski) buildFacultyPage se vec poziva JEDNOM PO PODSTRANICI, pa su automatski tocni
   // po-podstranici bez ikakve posebne logike.
-  const citationTier = citationCoverage(unitId, factRows, citationIndex);
+  const oneStyle = group.every(p => hasConfirmedStyle(p)
+    && p.rules.recommendedCitation === group[0].rules.recommendedCitation);
+  const relevantSpecs = oneStyle ? citationIndex.filter(s => s.styleToken === group[0].rules.recommendedCitation) : [];
+  const citationTier = citationCoverage(unitId, factRows, relevantSpecs);
   const titlePageTier = titlePageCoverage(unitId, workType, templatesIndex);
   const coverageCardHtml = buildCoverageCardHtml([
     { label: 'Oblikovanje', tier: formattingCoverage(factRows, status) },
@@ -657,10 +688,10 @@ function buildFacultyPage(unitId, workType, group, unitMeta, statusMeta, program
   // kod vise programa u grupi brojke mogu biti razlicite po programu (vidi divergenciju nize),
   // pa navodjenje jednog broja kao reprezentativnog za sve bilo bi neposteno.
   const description = (!multiProgram && facts.length)
-    ? `${facultyTitlePart}, ${wt.label}: ${facts.slice(0, 3).join(', ')}. Izvor i datum provjere niže. Besplatna automatska provjera prema ovim pravilima.`
+    ? `${facultyTitlePart}, ${wt.label}: ${facts.slice(0, 3).join(', ')}. Izvor i datum provjere niže. Pogledaj opseg tehničke provjere.`
     : `${facultyTitlePart}, ${wt.label}: tehnička pravila oblikovanja, opsega i citiranja prema službenim izvorima. Besplatna automatska provjera.`;
 
-  const ctaHref = `/?unit=${encodeURIComponent(unitId)}&utm_source=faculty_page&utm_medium=organic&utm_campaign=${encodeURIComponent(unitId + '_' + workType)}`;
+  const ctaHref = facultyEntryHref(unitId, workType);
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -681,7 +712,7 @@ function buildFacultyPage(unitId, workType, group, unitMeta, statusMeta, program
   const programNote = programQualifier
     ? `<p class="lekta-lead">Vrijedi za studij: ${escapeHtml(group.map(programLabel).join(', '))}. ${escapeHtml(meta.name)} ima više studijskih programa s različitim pravilima; <a href="/${unitId}/${wt.slug}/">popis svih programa je ovdje</a>.</p>`
     : multiProgram
-      ? `<p class="lekta-lead">Vrijedi za ${group.length} studijska programa: ${escapeHtml(group.map(programLabel).join(', '))}.</p>`
+      ? `<p class="lekta-lead">Obuhvaćeni profili (${group.length}) · ${escapeHtml(group.map(programLabel).join(', '))}.</p>`
       : '';
 
   const factsSection = showFacts
@@ -723,13 +754,13 @@ ${submissionFacts.length ? `<h2>Predaja</h2><ul class="check-list">${submissionF
 
 <figure class="lekta-demo">
   <img src="${DEMO_IMAGE}" alt="Prikaz sučelja Lekte: rezultat tehničke provjere rada s ocjenom i označenim nalazima" loading="lazy" width="1080" height="608">
-  <figcaption>Lekta pregleda rad, označi probleme i vodi dokument do ocjene 100 od 100.</figcaption>
+  <figcaption>Lekta označava odstupanja i pokazuje koje može ispraviti automatski.</figcaption>
 </figure>
 
 ${deadlineHtml}
 <div class="lekta-cta-box">
-  <strong>Provjeri svoj rad prema ovim pravilima</strong>
-  <p>Učitaj Word dokument; Lekta odmah provjerava oblikovanje, opseg, citiranje i strukturu prema profilu: ${escapeHtml(meta.name)}.</p>
+  <strong>Provjeri svoj rad</strong>
+  <p>Učitaj Word dokument i potvrdi studij i vrstu rada. Provjeri odgovara li odabrani stil citiranja uputama za tvoj rad. Opseg provjere ovisi o dostupnim pravilima.</p>
   <a class="btn" href="${escapeHtml(ctaHref)}">Provjeri rad</a>
   <p class="priv">Automatska provjera ostaje na tvom uređaju · bez registracije · nije provjera plagijata</p>
 </div>
@@ -748,7 +779,7 @@ ${sources.length ? `<h2>Izvori i datum provjere</h2><p>${verifiedAt ? `Zadnja pr
   <a href="/alati.html" data-fk-tool="alati">Ostali besplatni alati (literatura, izjava)</a>
 </div>`;
 
-  return { html: pageShell({ title, description, canonical, bodyHtml: body, jsonLd: [jsonLd, breadcrumbJsonLd(crumbs)], extraScripts: ['/fakulteti-analytics.js'] }), verifiedAt, canonical, path: relPath, urlSlug };
+  return { html: pageShell({ title, description, canonical, ctaHref, bodyHtml: body, jsonLd: [jsonLd, breadcrumbJsonLd(crumbs)], extraScripts: ['/fakulteti-analytics.js'] }), verifiedAt, canonical, path: relPath, urlSlug };
 }
 
 // Lagana "direktorij" stranica kad je fakultetska grupa prevelika/neuniformna za jednu stranicu
@@ -789,7 +820,7 @@ ${subPages.map((sp) => `<li><a href="${sp.path}">${escapeHtml(sp.programLabel)}<
   <a href="/alati.html" data-fk-tool="alati">Besplatni alati (citat, naslovnica, literatura, izjava)</a>
 </div>`;
   return {
-    html: pageShell({ title, description, canonical, bodyHtml: body, jsonLd: [jsonLd, breadcrumbJsonLd(crumbs)], extraScripts: ['/fakulteti-analytics.js'] }),
+    html: pageShell({ title, description, canonical, ctaHref: facultyEntryHref(unitId, workType), bodyHtml: body, jsonLd: [jsonLd, breadcrumbJsonLd(crumbs)], extraScripts: ['/fakulteti-analytics.js'] }),
     canonical,
     path: relPath,
   };
@@ -814,6 +845,9 @@ function matchesQuery(q,hay){return normalizeSearch(q).split(/\\s+/).filter(Bool
   if(!input||!groups)return;
   var sections=Array.prototype.slice.call(groups.querySelectorAll('[data-search-group]'));
   var total=groups.querySelectorAll('[data-search]').length;
+  var lists=Array.from(groups.querySelectorAll('ul.check-list'),function(list){
+    return {list:list,rows:Array.from(list.querySelectorAll('[data-search]'))};
+  });
   function apply(){
     var q=input.value.trim();
     var iv=inst?inst.value:'';
@@ -826,7 +860,16 @@ function matchesQuery(q,hay){return normalizeSearch(q).split(/\\s+/).filter(Bool
       var any=false;
       items.forEach(function(li){
         var works=(li.getAttribute('data-work')||'').split(/\\s+/);
-        var show=(!q||matchesQuery(q,li.getAttribute('data-search')||''))
+        var name=li.getAttribute('data-search')||'';
+        var show=!q||matchesQuery(q,name);
+        if(!show){
+          var byType=li.getAttribute('data-by-type');
+          var choices=wv && byType
+            ? JSON.parse(byType)[wv]||[]
+            : JSON.parse(li.getAttribute('data-programs')||'[]');
+          show=choices.some(function(p){return matchesQuery(q,name+' '+p);});
+        }
+        show=show
           &&(!iv||li.getAttribute('data-inst')===iv)
           &&(!wv||works.indexOf(wv)!==-1)
           &&(!sv||li.getAttribute('data-status')===sv);
@@ -834,6 +877,19 @@ function matchesQuery(q,hay){return normalizeSearch(q).split(/\\s+/).filter(Bool
         if(show){any=true;visible++;}
       });
       sec.hidden=!any;
+    });
+    var exact=normalizeSearch(q);
+    lists.forEach(function(group){
+      var list=group.list;
+      list.hidden=!group.rows.some(function(row){return !row.hidden;});
+      var label=list.previousElementSibling;
+      if(label && label.classList.contains('coverage-pending-label'))label.hidden=list.hidden;
+      var match=group.rows.find(function(row){return row.dataset.unit===exact;});
+      if(match!==group.first){
+        group.rows.forEach(function(row){list.appendChild(row);});
+        if(match)list.prepend(match);
+        group.first=match;
+      }
     });
     if(count)count.textContent=active?(visible+' od '+total+' fakulteta prikazano'):'';
     if(empty)empty.hidden=!(active&&visible===0);
@@ -971,11 +1027,26 @@ function runGenerationPass(groups, splitKeys, slugOverrides, unitMeta, statusMet
 // (dosad nijedna od 343 stranice nije bila dohvatljiva klikom ni s glavne stranice ni jedna od
 // druge - jedina poveznica je bio sitemap-fakulteti.xml, koji citaju tegljaci, ne ljudi).
 // Grupirano po instituciji istim redoslijedom kataloga kao generate-citation-tools.mjs.
-function buildMasterIndexPage(catalog, existence) {
+// Naziv u katalogu služi za pretragu. Samo izričita veza s vrstom rada
+// dopušta da pretraga programa uz filtar te vrste vrati poseban profil.
+export function unitSearchIndex(inst, unit, profiles) {
+  const name = normalizeSearch([inst.name, unit.name, unit.id].join(' '));
+  const names = new Set((unit.programs || []).map(normalizeSearch));
+  const byType = {};
+  for (const p of profiles) {
+    if (p.unitId !== unit.id) continue;
+    const aliases = (p.programs ?? []).map(name => normalizeSearch([name, p.variantLabel].filter(Boolean).join(' ')));
+    for (const alias of aliases) names.add(alias);
+    for (const type of p.workTypes || []) (byType[type] ??= []).push(...aliases);
+  }
+  return { name, programs: [...names], byType };
+}
+
+function buildMasterIndexPage(catalog, existence, profiles) {
   const relPath = '/fakulteti/';
   const canonical = `${SITE_ORIGIN}${relPath}`;
   const title = 'Provjera rada po fakultetu: pregled svih ustanova | Lekta';
-  const description = 'Tehnička pravila prije predaje po fakultetu i vrsti rada (diplomski, završni, seminarski rad): oblikovanje, opseg, citiranje i izvori. Odaberi svoju ustanovu.';
+  const description = 'Provjeri zahtjeve za seminarski, završni, diplomski, specijalistički i doktorski rad po fakultetu i studiju.';
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
@@ -1006,9 +1077,10 @@ function buildMasterIndexPage(catalog, existence) {
               const links = WORK_TYPE_DISPLAY_ORDER.filter((wt) => wtMap.has(wt))
                 .map((wt) => `<a href="${escapeHtml(wtMap.get(wt).path)}">${escapeHtml(wtMap.get(wt).label)}</a>`)
                 .join(' · ');
-              const searchKey = escapeHtml(normalizeSearch(`${inst.name} ${u.name}`));
+              const index = unitSearchIndex(inst, u, profiles);
+              const searchKey = escapeHtml(index.name);
               const workTypes = WORK_TYPE_DISPLAY_ORDER.filter((wt) => wtMap.has(wt)).join(' ');
-              return `<li data-search="${searchKey}" data-inst="${escapeHtml(inst.id)}" data-status="specific" data-work="${escapeHtml(workTypes)}">${escapeHtml(u.name)}: <span class="fk-status fk-status--specific">Posebna pravila</span> ${links}</li>`;
+              return `<li data-unit="${escapeHtml(u.id)}" data-search="${searchKey}" data-programs="${escapeHtml(JSON.stringify(index.programs))}" data-by-type="${escapeHtml(JSON.stringify(index.byType))}" data-inst="${escapeHtml(inst.id)}" data-status="specific" data-work="${escapeHtml(workTypes)}">${escapeHtml(u.name)}: <span class="fk-status fk-status--specific">Posebna pravila</span> ${links}</li>`;
             })
             .join('')}</ul>`
         : '';
@@ -1021,8 +1093,9 @@ function buildMasterIndexPage(catalog, existence) {
       const uncoveredHtml = uncovered.length
         ? `<p class="coverage-pending-label">Još prikupljamo posebna pravila za:</p><ul class="check-list coverage-pending">${uncovered
             .map((u) => {
-              const searchKey = escapeHtml(normalizeSearch(`${inst.name} ${u.name}`));
-              return `<li data-search="${searchKey}" data-inst="${escapeHtml(inst.id)}" data-status="generic" data-work="seminar final graduate"><a data-analyzer-cta href="/?unit=${encodeURIComponent(u.id)}#top">${escapeHtml(u.name)}</a> <span class="fk-status fk-status--generic">Opći profil</span>: opća tehnička provjera već radi, posebna pravila još čekamo</li>`;
+              const index = unitSearchIndex(inst, u, profiles);
+              const searchKey = escapeHtml(index.name);
+              return `<li data-unit="${escapeHtml(u.id)}" data-search="${searchKey}" data-programs="${escapeHtml(JSON.stringify(index.programs))}" data-inst="${escapeHtml(inst.id)}" data-status="generic" data-work="${WORK_TYPE_DISPLAY_ORDER.join(' ')}"><a data-analyzer-cta href="/?unit=${encodeURIComponent(u.id)}#top">${escapeHtml(u.name)}</a> <span class="fk-status fk-status--generic">Opći profil</span>: opća tehnička provjera već radi, posebna pravila još čekamo</li>`;
             })
             .join('')}</ul>`
         : '';
@@ -1037,13 +1110,13 @@ function buildMasterIndexPage(catalog, existence) {
     .join('');
   const body = `
 <h1>Provjera rada po fakultetu</h1>
-<p class="lekta-lead">Tehnička pravila prije predaje (diplomski, završni i seminarski rad) po ustanovi: oblikovanje, opseg, citiranje i izvori, iz službenih izvora fakulteta. Pronađi svoju ustanovu.</p>
+<p class="lekta-lead">Potraži ustanovu ili studij i odaberi vrstu rada. Naziv studija može biti u katalogu i kad za njega nema posebnih pravila. <a href="/pokrivenost.html">Pogledaj što Lekta provjerava po studiju.</a></p>
 <div class="fk-search" role="search">
   <label for="fk-q">Pronađi svoj fakultet</label>
-  <input type="search" id="fk-q" autocomplete="off" placeholder="Upiši naziv fakulteta ili sveučilišta...">
+  <input type="search" id="fk-q" autocomplete="off" placeholder="Upiši studij, fakultet ili sveučilište">
   <div class="fk-filters" aria-label="Filtri popisa fakulteta">
     <div class="fk-filter"><label for="fk-inst">Ustanova</label><select id="fk-inst"><option value="">Sve ustanove</option>${institutionOptions}</select></div>
-    <div class="fk-filter"><label for="fk-work">Vrsta rada</label><select id="fk-work"><option value="">Sve vrste rada</option><option value="seminar">Seminarski rad</option><option value="final">Završni rad</option><option value="graduate">Diplomski rad</option></select></div>
+    <div class="fk-filter"><label for="fk-work">Vrsta rada</label><select id="fk-work"><option value="">Sve vrste rada</option>${WORK_TYPE_DISPLAY_ORDER.map((wt) => `<option value="${wt}">${WORK_TYPE_META[wt].labelCap}</option>`).join('')}</select></div>
     <div class="fk-filter"><label for="fk-status">Status pravila</label><select id="fk-status"><option value="">Svi profili</option><option value="specific">Posebna pravila</option><option value="generic">Opći profil</option></select></div>
   </div>
   <p id="fk-q-count" class="fk-search-count" aria-live="polite"></p>
@@ -1051,7 +1124,7 @@ function buildMasterIndexPage(catalog, existence) {
 <div id="fk-groups">${groupsHtml}</div>
 <p id="fk-empty" class="fk-search-empty" hidden>Nema rezultata. Provjeri je li tvoj fakultet upisan pod drugim imenom, ili pogledaj <a href="/pokrivenost.html">cijeli popis pokrivenosti</a>.</p>
 <div class="lekta-disclaimer">
-  Popis pokriva sve ustanove iz Lektinog kataloga. Ustanove sa strojno provjerljivim profilom imaju vlastitu stranicu s pravilima; ostale imaju opću tehničku provjeru dok posebna pravila ne budu potvrđena.
+  Popis obuhvaća ustanove iz Lektina kataloga. Posebna pravila vrijede za navedene profile. Ako za odabranu vrstu rada nema posebnog profila, dostupna je opća tehnička provjera.
 </div>
 <div class="lekta-links">
   <a href="/">Naslovna</a>
@@ -1128,7 +1201,7 @@ function main() {
     groups, splitKeys, slugOverrides, unitMeta, statusMeta, dryRun.existence, true, deadlines, todayIso, citationIndex, templatesIndex,
   );
 
-  const masterIndex = buildMasterIndexPage(catalog, existence);
+  const masterIndex = buildMasterIndexPage(catalog, existence, profiles);
   const masterDir = path.join(OUT_DIR, 'fakulteti');
   fs.mkdirSync(masterDir, { recursive: true });
   fs.writeFileSync(path.join(masterDir, 'index.html'), masterIndex.html, 'utf-8');

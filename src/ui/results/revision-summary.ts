@@ -17,6 +17,7 @@ export interface RevisionSummaryInput {
   previousAt: number;
   /** Ima li nova verzija jos ijedan `fail` (blokator): tada se ne pise "Spremno za predaju". */
   hasOpenBlocker: boolean;
+  breakdown?: { total: number; open: number; informational: number };
 }
 
 function lista(keys: readonly string[], titleOf: (k: string) => string, esc: (v: string) => string): string {
@@ -33,15 +34,20 @@ export function revisionSummaryHtml(input: RevisionSummaryInput, esc: (v: string
   if (!d.comparable) {
     return `<section class="rs" data-revision-comparable="ne"><div>${glava}<p><strong>Usporedba nije moguća:</strong> ${esc(d.reason ?? 'snimke nisu usporedive')}.</p><p class="muted">Promjena ocjene između verzija u ovom slučaju nije učinak tvojih izmjena, nego drugog skupa pravila, pa se ne prikazuje kao napredak.</p></div></section>`;
   }
+  const b = input.breakdown;
+  const brojke = b && b.open + b.informational === b.total
+    ? `Nalaza ukupno <b>${b.total}</b> · otvorenih odstupanja <b>${b.open}</b> · informativnih napomena <b>${b.informational}</b>.`
+    : 'Usporedba prati odstupanja po pravilima. Ukupan broj nalaza uključuje i informativne napomene.';
   const zavrsno = input.hasOpenBlocker
-    ? '<p class="muted">Ostaju otvoreni nalazi; nova verzija još nije bez blokatora.</p>'
+    ? '<p class="muted">Ostaju otvoreni nalazi. Pregledaj ih prije predaje.</p>'
     : '<p class="muted">U ovoj verziji nema otvorenih blokatora među provjerenim pravilima.</p>';
   return `<section class="rs" data-revision-comparable="da" data-revision-resolved="${d.resolved.length}" data-revision-introduced="${d.introduced.length}"><div>${glava}`
+    + `<p class="muted">${brojke}</p>`
     + `<div class="rs-grid">`
     + `<div class="rs-skupina rs-skupina--rijeseno"><h4>Riješeno (${d.resolved.length})</h4>${lista(d.resolved, input.titleOf, esc)}</div>`
     + `<div class="rs-skupina"><h4>I dalje otvoreno (${d.persisting.length})</h4>${lista(d.persisting, input.titleOf, esc)}</div>`
     + `<div class="rs-skupina rs-skupina--novo"><h4>Novi problemi (${d.introduced.length})</h4>${lista(d.introduced, input.titleOf, esc)}</div>`
-    + `<div class="rs-skupina"><h4>Neizvjesno (${d.uncertain.length})</h4>${lista(d.uncertain, input.titleOf, esc)}<p class="muted">Nalaz je nestao ili se više ne može izmjeriti; to nije dokaz da je riješen.</p></div>`
+    + `<div class="rs-skupina"><h4>Neizvjesno (${d.uncertain.length})</h4>${lista(d.uncertain, input.titleOf, esc)}${d.uncertain.length ? '<p class="muted">Nalaz je nestao ili se više ne može izmjeriti. Potrebna je ručna provjera.</p>' : ''}</div>`
     + `</div>${zavrsno}</div></section>`;
 }
 

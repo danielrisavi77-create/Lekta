@@ -3556,6 +3556,7 @@
         "requireA4": false,
         "requireToc": false,
         "requirePageNumbers": true,
+        "requiredSections": [],
         "recommendedCitation": "harvard"
       }
     },
@@ -5978,38 +5979,7 @@
         "requireA4": false,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [
-          {
-            "key": "uvod",
-            "label": "uvod",
-            "terms": [
-              "uvod"
-            ]
-          },
-          {
-            "key": "zakljucak",
-            "label": "zaključak",
-            "terms": [
-              "zaključak",
-              "zakljucak"
-            ]
-          },
-          {
-            "key": "literatura",
-            "label": "literatura",
-            "terms": [
-              "literatura"
-            ]
-          },
-          {
-            "key": "sazetak",
-            "label": "sažetak",
-            "terms": [
-              "sažetak",
-              "sazetak"
-            ]
-          }
-        ]
+        "requiredSections": []
       }
     },
     {
@@ -6067,38 +6037,7 @@
         "requireA4": false,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [
-          {
-            "key": "uvod",
-            "label": "uvod",
-            "terms": [
-              "uvod"
-            ]
-          },
-          {
-            "key": "zakljucak",
-            "label": "zaključak",
-            "terms": [
-              "zaključak",
-              "zakljucak"
-            ]
-          },
-          {
-            "key": "literatura",
-            "label": "literatura",
-            "terms": [
-              "literatura"
-            ]
-          },
-          {
-            "key": "sazetak",
-            "label": "sažetak",
-            "terms": [
-              "sažetak",
-              "sazetak"
-            ]
-          }
-        ]
+        "requiredSections": []
       }
     },
     {
@@ -16985,7 +16924,8 @@
         "requireA4": false,
         "justify": true,
         "requireToc": false,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "requiredSections": []
       }
     },
     {
@@ -20358,7 +20298,8 @@
         "spacing": 1.5,
         "requireA4": false,
         "requireToc": false,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "requiredSections": []
       }
     },
     {
@@ -24350,6 +24291,7 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": true,
+        "requiredSections": [],
         "recommendedCitation": "apa7"
       }
     },
@@ -24919,7 +24861,6 @@
         "size": [
           12
         ],
-        "spacing": 1,
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": true,
@@ -26661,37 +26602,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [
-          {
-            "key": "intro",
-            "label": "Uvod",
-            "terms": [
-              "Uvod"
-            ]
-          },
-          {
-            "key": "razrada",
-            "label": "Razrada (diskusija)",
-            "terms": [
-              "Razrada",
-              "Diskusija"
-            ]
-          },
-          {
-            "key": "conclusion",
-            "label": "Zaključak",
-            "terms": [
-              "Zaključak"
-            ]
-          },
-          {
-            "key": "refs",
-            "label": "Literatura",
-            "terms": [
-              "Literatura"
-            ]
-          }
-        ]
+        "requiredSections": []
       }
     },
     {
@@ -26726,37 +26637,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [
-          {
-            "key": "intro",
-            "label": "Uvod",
-            "terms": [
-              "Uvod"
-            ]
-          },
-          {
-            "key": "razrada",
-            "label": "Razrada (diskusija)",
-            "terms": [
-              "Razrada",
-              "Diskusija"
-            ]
-          },
-          {
-            "key": "conclusion",
-            "label": "Zaključak",
-            "terms": [
-              "Zaključak"
-            ]
-          },
-          {
-            "key": "refs",
-            "label": "Literatura",
-            "terms": [
-              "Literatura"
-            ]
-          }
-        ]
+        "requiredSections": []
       }
     },
     {
@@ -26791,37 +26672,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [
-          {
-            "key": "intro",
-            "label": "Uvod",
-            "terms": [
-              "Uvod"
-            ]
-          },
-          {
-            "key": "razrada",
-            "label": "Razrada (diskusija)",
-            "terms": [
-              "Razrada",
-              "Diskusija"
-            ]
-          },
-          {
-            "key": "conclusion",
-            "label": "Zaključak",
-            "terms": [
-              "Zaključak"
-            ]
-          },
-          {
-            "key": "refs",
-            "label": "Literatura",
-            "terms": [
-              "Literatura"
-            ]
-          }
-        ]
+        "requiredSections": []
       }
     },
     {
@@ -29773,6 +29624,7 @@
         "requireA4": false,
         "requireToc": false,
         "requirePageNumbers": true,
+        "requiredSections": [],
         "recommendedCitation": "custom"
       }
     },
@@ -29807,6 +29659,7 @@
         "requireA4": false,
         "requireToc": false,
         "requirePageNumbers": true,
+        "requiredSections": [],
         "recommendedCitation": "custom"
       }
     },
@@ -30104,6 +29957,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": true,
+        "requiredSections": [],
         "recommendedCitation": "vancouver"
       }
     },
@@ -31588,7 +31442,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-09T06:07:22.120Z",
-  "generatedFromCommit": "a292077fe8713608968e845edc07438fb38d5986",
+  "generatedAt": "2026-12-13T00:03:30.902Z",
+  "generatedFromCommit": null,
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

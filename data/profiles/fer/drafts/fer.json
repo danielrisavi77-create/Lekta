@@ -91,8 +91,8 @@
         "lastVerified": "2026-07-02",
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
-        "recommendedFixerId": "line-spacing-fixer",
-        "verifiedHash": "853f096a6496ccb2a838f46bbf26a78bd57c0ca841cc7702261f2e4acfa4a188"
+        "verifiedHash": "853f096a6496ccb2a838f46bbf26a78bd57c0ca841cc7702261f2e4acfa4a188",
+        "note": "Uputa navodi raspon. Primjer proreda 1,2 i primjer lijevoga ruba za uvez nisu jednoznačni ciljevi za cijeli rad."
       },
       {
         "ruleId": "fer-diplomski--margins",
@@ -114,8 +114,8 @@
         "lastVerified": "2026-07-02",
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
-        "recommendedFixerId": "margins-fixer",
-        "verifiedHash": "853f096a6496ccb2a838f46bbf26a78bd57c0ca841cc7702261f2e4acfa4a188"
+        "verifiedHash": "853f096a6496ccb2a838f46bbf26a78bd57c0ca841cc7702261f2e4acfa4a188",
+        "note": "Uputa navodi raspon. Primjer proreda 1,2 i primjer lijevoga ruba za uvez nisu jednoznačni ciljevi za cijeli rad."
       },
       {
         "ruleId": "fer-diplomski--citation-style",
@@ -157,6 +157,27 @@
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "verifiedHash": "853f096a6496ccb2a838f46bbf26a78bd57c0ca841cc7702261f2e4acfa4a188"
+      },
+      {
+        "ruleId": "fer-diplomski--justify",
+        "modality": "directive",
+        "scope": "body",
+        "modalitySource": "agent-read",
+        "checkId": "justify",
+        "value": true,
+        "category": "format",
+        "label": "Obostrano poravnanje",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fer-upute-diplomski-zemris",
+        "sourcePage": null,
+        "quote": "Tekst poravnati s obje strane (engl. justify).",
+        "status": "draft",
+        "scored": false,
+        "lastVerified": null,
+        "verifiedBy": null,
+        "reviewedBy": null,
+        "note": "Autorska uputa ZEMRIS-a, odjeljak 3.3. Nije potvrđen opseg za cijeli fakultet. Samo kandidat za dobrovoljnu preporuku."
       }
     ],
     "fer-zavrsni": [
@@ -250,8 +271,8 @@
         "lastVerified": "2026-07-02",
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
-        "recommendedFixerId": "line-spacing-fixer",
-        "verifiedHash": "853f096a6496ccb2a838f46bbf26a78bd57c0ca841cc7702261f2e4acfa4a188"
+        "verifiedHash": "853f096a6496ccb2a838f46bbf26a78bd57c0ca841cc7702261f2e4acfa4a188",
+        "note": "Uputa navodi raspon. Primjer proreda 1,2 i primjer lijevoga ruba za uvez nisu jednoznačni ciljevi za cijeli rad."
       },
       {
         "ruleId": "fer-zavrsni--margins",
@@ -273,8 +294,8 @@
         "lastVerified": "2026-07-02",
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
-        "recommendedFixerId": "margins-fixer",
-        "verifiedHash": "853f096a6496ccb2a838f46bbf26a78bd57c0ca841cc7702261f2e4acfa4a188"
+        "verifiedHash": "853f096a6496ccb2a838f46bbf26a78bd57c0ca841cc7702261f2e4acfa4a188",
+        "note": "Uputa navodi raspon. Primjer proreda 1,2 i primjer lijevoga ruba za uvez nisu jednoznačni ciljevi za cijeli rad."
       },
       {
         "ruleId": "fer-zavrsni--citation-style",
@@ -316,6 +337,27 @@
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "verifiedHash": "853f096a6496ccb2a838f46bbf26a78bd57c0ca841cc7702261f2e4acfa4a188"
+      },
+      {
+        "ruleId": "fer-zavrsni--justify",
+        "modality": "directive",
+        "scope": "body",
+        "modalitySource": "agent-read",
+        "checkId": "justify",
+        "value": true,
+        "category": "format",
+        "label": "Obostrano poravnanje",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fer-upute-diplomski-zemris",
+        "sourcePage": null,
+        "quote": "Tekst poravnati s obje strane (engl. justify).",
+        "status": "draft",
+        "scored": false,
+        "lastVerified": null,
+        "verifiedBy": null,
+        "reviewedBy": null,
+        "note": "Autorska uputa ZEMRIS-a, odjeljak 3.3. Nije potvrđen opseg za cijeli fakultet. Samo kandidat za dobrovoljnu preporuku."
       }
     ]
   },

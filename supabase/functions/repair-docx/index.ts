@@ -41,7 +41,7 @@ import {
   REPAIR_BINARY_REQUEST_HEADER,
   REPAIR_BINARY_REQUEST_VALUE,
 } from '../../../src/report/repair-framing.ts';
-import { resolveRequestParams, type ParamSource } from '../../../src/repair/param-authority.ts';
+import { resolveRequestParams, staleFormattingRequest, type ParamSource } from '../../../src/repair/param-authority.ts';
 import { isBillableWorkType, billableMismatch } from '../../../src/report/billable-work-type.ts';
 import { readAccessRows, type AccessDb } from '../../../src/report/entitlement-access.ts';
 import { decideReportAccess, REPAIR_RECHECK_SLOT_DAILY_CAP } from '../../../src/report/slot-logic.ts';
@@ -447,6 +447,11 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
       // Mentorova iznimka: samo uz izricitu oznaku zahtjeva i vrijednost unutar granica
       // (param-authority.ts, resolveRequestParams); paramSources je tada 'mentor-override'.
       const resolved = resolveRequestParams(profileRefForParams, ruleId, r.fixerId, clientParams, r.mentorOverride);
+      if (staleFormattingRequest(profileRefForParams, ruleId, r.fixerId, resolved.source)) {
+        // Već otvorene starije stranice svaki 409 tumače kao zahtjev za kupnju druge vrste rada.
+        // Poznati 422 za nedostupan zahvat ostaje čitljiv i njima, novi klijent traži novu analizu.
+        return rejectBeforeWork({ error: 'no_live_fixers', reason: 'stale_profile_rule', fixerId: r.fixerId }, 422);
+      }
       paramSources[ruleId] = resolved.source;
       if (resolved.skippedActions?.length) paramSkippedActions[ruleId] = [...new Set([...(paramSkippedActions[ruleId] ?? []), ...resolved.skippedActions])];
       requests.push({ fixerId: r.fixerId, ruleId, params: resolved.params });

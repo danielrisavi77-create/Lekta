@@ -35,6 +35,7 @@ const LEVER_TO_DIM: Record<string, ConformanceDim> = {
   'paper-size': 'paper',
   'toc': 'toc',
   'page-numbers': 'pagenums',
+  'required-sections': 'sections',
 };
 
 /**
@@ -151,18 +152,33 @@ describe('slozeni profil: mentorov override', () => {
       expect(p.size).toEqual([MENTOR_OVERRIDE.sizePt]);
       expect(p.spacing).toBe(MENTOR_OVERRIDE.spacing);
       expect(p.margins).toEqual({ top: 3, right: 3, bottom: 3, left: 3 });
-      for (const flag of ['checkFont', 'checkSize', 'checkSpacing', 'checkMargins', 'checkJustify'] as const) {
+      for (const flag of ['checkFont', 'checkSize', 'checkSpacing', 'checkMargins'] as const) {
         expect(p[flag], `${c.id}: ${flag} mora biti ukljucen`).toBe(true);
       }
     }
   });
 
-  it('override gasi demotiju (korisnikov izricit zahtjev se ne demotira)', () => {
-    const base = { id: 'x', profileId: 'fpzg-politologija-zavrsni', workType: 'final' };
-    const demoted = buildComposedProfile(base).advisoryDimensions;
-    const overridden = buildComposedProfile({ ...base, override: MENTOR_OVERRIDE }).advisoryDimensions;
-    expect(Array.isArray(demoted)).toBe(true);
-    expect(overridden).toBeUndefined();
+  it('mentor mijenja samo četiri svojstva, uključujući profile s pravilima katedre', () => {
+    const editable = new Set(['font', 'font-size', 'line-spacing', 'margins']);
+    const untouched = ['checkJustify', 'requireToc', 'requireA4', 'paperSizes', 'requirePageNumbers',
+      'pageNumberAlignment', 'checkTitlePageNumberSuppression', 'checkPageNumberStartAtIntro'];
+    let preserved = 0;
+    for (const c of [...allConformanceCases(), ...departmentCases()]) {
+      const base = buildComposedProfile(c);
+      const custom = buildComposedProfile({ ...c, override: MENTOR_OVERRIDE });
+      const expected = (base.advisoryDimensions ?? []).filter((id: string) => !editable.has(id));
+      preserved += expected.length;
+      expect(custom.advisoryDimensions ?? [], c.id).toEqual(expected);
+      for (const key of untouched) expect(custom[key], c.id + ' ' + key).toEqual(base[key]);
+    }
+    expect(preserved).toBeGreaterThan(0);
+  });
+
+  it('mentorov zahtjev za 3 cm ne dopušta širi rub čak ni kad profil inače propisuje minimum', () => {
+    const c = { id: 'rub', profileId: 'forenzika-diplomski', workType: 'graduate' };
+    expect(buildComposedProfile(c).marginsMinimum).toBe(true);
+    expect(buildComposedProfile({ ...c, override: MENTOR_OVERRIDE }).marginsMinimum).not.toBe(true);
+    expect(buildComposedProfile(c).marginsMinimum).toBe(true);
   });
 
   it('override vraca dimenzije koje je normalizeCheckFlags ugasio profilu bez vrijednosti', () => {

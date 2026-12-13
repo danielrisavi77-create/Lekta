@@ -32,18 +32,20 @@ const repairMap = JSON.parse(
 // Iz registra izlaze SAMO title i url; `snapshotHash` je kanarinac i ostaje ovdje.
 const registry = JSON.parse(
   readFileSync(resolve(ROOT, 'data', 'sources', 'source-registry.json'), 'utf8'),
-) as Array<{ id?: unknown; title?: unknown; url?: unknown }>;
+) as Array<{ id?: unknown; title?: unknown; url?: unknown; snapshotHash?: unknown; snapshotPath?: unknown }>;
 const sourceIndex: SourceIndex = {};
+const snapshotHashes = new Map<string, string>();
 for (const row of registry) {
   if (typeof row?.id !== 'string' || typeof row.title !== 'string' || typeof row.url !== 'string') continue;
   sourceIndex[row.id] = { title: row.title, url: row.url };
+  if (row.snapshotPath && typeof row.snapshotHash === 'string') snapshotHashes.set(row.id, row.snapshotHash);
 }
 
 // DOKAZI iz autorskih draftova. Ucitavaju se ovdje, a projiciraju u `evidence-projection.ts`,
 // koji propusta tocno sest polja; draft nosi i potpise verifikatora i kanarince, koji NE izlaze.
 const draftFiles = draftFilePaths(ROOT)
   .map((rel) => JSON.parse(readFileSync(resolve(ROOT, rel), 'utf8')) as Record<string, unknown>);
-const evidenceIndex = buildEvidenceIndex(draftFiles, sourceIndex);
+const evidenceIndex = buildEvidenceIndex(draftFiles, sourceIndex, snapshotHashes);
 
 const artifact = buildProfileRulesArtifact(verified, repairMap, sha256Hex, sourceIndex, evidenceIndex);
 

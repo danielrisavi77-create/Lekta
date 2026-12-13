@@ -156,6 +156,7 @@ export type RepairOutcome =
   // paketa) izostaju kad ih server ne posalje ili su prazni.
   | { kind: 'ok'; docxBytes: Uint8Array; fileName: string; changelog: RepairChange[]; skipped: string[]; skippedReasons?: Record<string, string>; skippedActions?: Record<string, string[]>; removedPackageParts?: string[]; unknownFixers: string[]; slotId?: string; jobId?: string | null; storagePending: boolean; sourceCheck: RepairSourceCheck | null; localRepair: LocalRepairLaunchV1 | null }
   | { kind: 'tier_mismatch'; suggestedWorkType: string }
+  | { kind: 'stale_profile_rule'; message: string }
   | { kind: 'paywall'; workType: ReportWorkType }
   // RE-33: reason razlikuje placeni dnevni strop od besplatne kvote (po korisniku ili po IP-u),
   // da poruka ne tvrdi "besplatnih" i kad je posrijedi placeni mod ili dijeljeni IP koji korisnik
@@ -442,9 +443,22 @@ export async function uploadRepair(
     if (!data.docxBase64) return { kind: 'error', status: 200, message: 'nedostaje docxBase64' };
     return okFromMeta(data as Record<string, unknown>, decodeBase64(data.docxBase64));
   }
-  if (res.status === 409) {
-    const data = (await res.json().catch(() => ({}))) as { suggestedWorkType?: string; workType?: string };
-    return { kind: 'tier_mismatch', suggestedWorkType: String(data.suggestedWorkType || data.workType || '') };
+  if (res.status === 409 || res.status === 422) {
+    const data = (await res.json().catch(() => null)) as {
+      error?: string; reason?: string; suggestedWorkType?: unknown; workType?: unknown;
+    } | null;
+    // Podržava i raniji odgovor 409. Klijent i Edge funkcija mogu se obnoviti u različito vrijeme.
+    if (data?.error === 'stale_profile_rule' || (data?.error === 'no_live_fixers' && data.reason === 'stale_profile_rule')) {
+      return { kind: 'stale_profile_rule', message: 'Pravila profila su se promijenila. Osvježi stranicu i ponovi analizu dokumenta prije popravka.' };
+    }
+    if (res.status === 422) {
+      return data?.error === 'no_live_fixers' ? { kind: 'no_live_fixers' } : { kind: 'invalid_docx' };
+    }
+    const suggested = data?.suggestedWorkType || data?.workType;
+    if (data?.error === 'tier_mismatch' && isReportWorkType(suggested)) {
+      return { kind: 'tier_mismatch', suggestedWorkType: suggested };
+    }
+    return { kind: 'error', status: 409, message: 'Odabir popravka nije potvrđen. Osvježi stranicu i ponovi analizu.' };
   }
   if (res.status === 402) {
     const data = (await res.json().catch(() => ({}))) as { workType?: string };
@@ -465,10 +479,6 @@ export async function uploadRepair(
     return { kind: 'too_large' };
   }
   if (res.status === 415) return { kind: 'invalid_docx' };
-  if (res.status === 422) {
-    const data = (await res.json().catch(() => ({}))) as { error?: string };
-    return data?.error === 'no_live_fixers' ? { kind: 'no_live_fixers' } : { kind: 'invalid_docx' };
-  }
   if (res.status === 400) {
     // WS-6.3: server odbija upload bez privole na TEKUCE uvjete (consent_required). U praksi rijetko
     // (klijent zigose tekuci TERMS_VERSION); dogodi se ako su uvjeti bumpani, a stranica nije osvjezena.

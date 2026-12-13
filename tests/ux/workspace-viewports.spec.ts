@@ -44,8 +44,7 @@ test('audit: mobilna analiza pa desktop prikaz bez reload i dosljedni koraci', a
   await expect(page.locator('#analyzeBtn')).toBeVisible();
   await expect(page.locator('[data-confirm-profile]')).toHaveCount(0);
   await page.screenshot({ path: info.outputPath('profile-mobile.png') });
-  await page.locator('#analyzeBtn').focus();
-  await page.keyboard.press('Enter');
+  await potvrdiProfil(page, 30_000, true);
   await expect(page.locator('#resultView')).toBeVisible({ timeout: 120_000 });
   await expect(page.locator('[data-site-chrome]')).toHaveAttribute('data-site-chrome-stage', 'findings');
   await page.screenshot({ path: info.outputPath('results-mobile.png') });
@@ -289,8 +288,8 @@ for (const { w, h, ime } of SIRINE) {
  * 35 znakova na 1180px u tankom stanju, 39 u debelom; zaglavlje 63px tanko i 78px debelo, isto
  * kao prije popravka.
  *
- * Mjeri se na STVARNOM toku (dokument s dugim imenom, analiza do nalaza, pa skrol), jer stepper
- * postoji tek kad ima nalaza. Broj vidljivih znakova se broji `Range`-om nad tekstom imena: znak
+ * Mjeri se na stvarnom toku (dokument s dugim imenom, analiza do nalaza, pa skrol).
+ * Broj vidljivih znakova se broji `Range`-om nad tekstom imena: znak
  * se racuna kao vidljiv ako mu desni rub stane u okvir imena, a zadnji pojede tritocka.
  */
 test('radna stanica 1180x900: pilula nosi barem 18 znakova imena, bez preklapanja i bez rasta trake', async ({ page }) => {
@@ -308,7 +307,10 @@ test('radna stanica 1180x900: pilula nosi barem 18 znakova imena, bez preklapanj
   await cekajKorak(page, '2');
   await expect(page.locator('#radDocBar')).toBeVisible({ timeout: 20_000 });
   await pokreniAnalizu(page);
-  await expect(page.locator('[data-site-chrome-steps]')).toBeVisible();
+  await expect(page.locator('[data-site-chrome-steps]')).toBeHidden();
+  await expect(page.locator('.wizard-rail [data-rail]')).toHaveCount(3);
+  await expect(page.locator('.wizard-rail [aria-current="step"]')).toBeVisible();
+  await expect(page.locator('[aria-current="step"]')).toHaveCount(1);
   await page.evaluate(async () => { await document.fonts.ready; });
 
   const mjera = async (): Promise<{
@@ -341,7 +343,7 @@ test('radna stanica 1180x900: pilula nosi barem 18 znakova imena, bez preklapanj
         lijevo: box('.site-chrome__left'),
         sredina: box('.site-chrome__mid'),
         pilula: box('#radDocBar'),
-        koraci: box('[data-site-chrome-steps]'),
+        koraci: box('.wizard-rail'),
         desno: box('.site-chrome__right'),
       },
     };
@@ -350,15 +352,16 @@ test('radna stanica 1180x900: pilula nosi barem 18 znakova imena, bez preklapanj
     const { lijevo, sredina, pilula, koraci, desno } = m.okviri;
     expect(pilula.l, `${stanje}: pilula ulazi u logo`).toBeGreaterThanOrEqual(lijevo.r - 0.5);
     expect(pilula.r, `${stanje}: pilula ulazi u desnu skupinu`).toBeLessThanOrEqual(desno.l + 0.5);
-    expect(koraci.l, `${stanje}: koraci ulaze u logo`).toBeGreaterThanOrEqual(lijevo.r - 0.5);
-    expect(koraci.r, `${stanje}: koraci ulaze u desnu skupinu`).toBeLessThanOrEqual(desno.l + 0.5);
     expect(pilula.l, `${stanje}: pilula izlazi iz sredine`).toBeGreaterThanOrEqual(sredina.l - 0.5);
-    expect(koraci.r, `${stanje}: koraci izlaze iz sredine`).toBeLessThanOrEqual(sredina.r + 0.5);
-    const istiRed = pilula.b > koraci.t && koraci.b > pilula.t;
-    if (istiRed) expect(pilula.r, `${stanje}: pilula i koraci se preklapaju`).toBeLessThanOrEqual(koraci.l + 0.5);
+    expect(pilula.r, `${stanje}: pilula izlazi iz sredine`).toBeLessThanOrEqual(sredina.r + 0.5);
+    expect(koraci.r - koraci.l, `${stanje}: traka faza nema širinu`).toBeGreaterThan(0);
+    expect(koraci.l).toBeGreaterThanOrEqual(-0.5);
+    expect(koraci.r).toBeLessThanOrEqual(1180.5);
+    // Faze provjere su ispod zaglavlja i pri pomicanju mogu otići iznad njega.
+    expect(koraci.t >= pilula.b - 0.5 || koraci.b <= pilula.t + 0.5, `${stanje}: ime i faze se preklapaju`).toBe(true);
   };
 
-  // DEBELO STANJE (vrh stranice): pilula iznad steppera, dva reda sredine.
+  // Na vrhu stranice ime ostaje iznad jedine trake faza.
   await page.evaluate(() => window.scrollTo(0, 0));
   await expect(page.locator('header.site-chrome.site-chrome--scrolled')).toHaveCount(0);
   const vrh = await mjera();
@@ -367,14 +370,14 @@ test('radna stanica 1180x900: pilula nosi barem 18 znakova imena, bez preklapanj
   expect(vrh.zaglavlje, `debelo zaglavlje je ${Math.round(vrh.zaglavlje)} px`).toBeLessThanOrEqual(80);
   bezPreklapanja(vrh, 'debelo');
 
-  // TANKO STANJE (nakon skrola): pilula i stepper u JEDNOM redu; tu je bio kvar.
+  // Nakon pomicanja ostaje ime dokumenta bez ponavljanja koraka.
   const skrolano = await page.evaluate(() => { window.scrollTo(0, 240); return Math.round(window.scrollY); });
   expect(skrolano, 'sentinel: nalaz se ne da skrolati').toBeGreaterThan(40);
   await expect(page.locator('header.site-chrome.site-chrome--scrolled')).toHaveCount(1);
   const tanko = await mjera();
   expect(tanko.znakova, `tanko stanje pokazuje ${tanko.znakova} znakova imena`).toBeGreaterThanOrEqual(18);
   expect(tanko.zaglavlje, `tanko zaglavlje je ${Math.round(tanko.zaglavlje)} px`).toBeLessThanOrEqual(64);
-  const { pilula, koraci } = tanko.okviri;
-  expect(pilula.b > koraci.t && koraci.b > pilula.t, 'tanko stanje: pilula i stepper nisu u jednom redu').toBe(true);
+  await expect(page.locator('[data-site-chrome-steps]')).toBeHidden();
+  await expect(page.locator('[aria-current="step"]')).toHaveCount(1);
   bezPreklapanja(tanko, 'tanko');
 });

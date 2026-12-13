@@ -1,5 +1,5 @@
 import type { Check, Issue } from '../scoring/checks';
-import { classifyFixability, classifyFixabilityById } from '../analysis/check-fixer-map';
+import { classifyFixability, classifyFixabilityById, type Fixability } from '../analysis/check-fixer-map';
 
 export type ResultReadinessKind = 'blocked' | 'needs-work' | 'manual-review' | 'clear';
 
@@ -127,7 +127,13 @@ export function resultReadiness(issues: readonly Issue[] = [], authority?: Readi
   };
 }
 
-/** Jedna bodovana provjera koju automatski popravak strukturno ne smije dirati (sadrzajna prosudba). */
+/** Vrsta provjere sama ne dokazuje da za ovaj rad postoji sigurno mjesto umetanja. */
+export function fixabilityOf(check: Check, sectionTargets?: number): Fixability {
+  if (check.id === 'structure.sections.profile' && sectionTargets === 0) return 'manual';
+  return (check.id ? classifyFixabilityById(check.id) : classifyFixability(check.title)).fixability;
+}
+
+/** Bodovi koje ponuda ne moze pokriti, ukljucujuci djelomicno popravljive nalaze. */
 export interface RepairCeilingItem {
   title: string;
   lostPoints: number;
@@ -150,17 +156,25 @@ export interface RepairCeiling {
  * projekcija racuna koliko je to realno najvise sto automatski popravak moze jamciti, da se
  * to jasno komunicira korisniku umjesto da "97" izgleda kao nedovrsen posao.
  */
-export function repairCeiling(checks: readonly Check[] = []): RepairCeiling {
+export function repairCeiling(checks: readonly Check[] = [], sectionTargets?: number): RepairCeiling {
   const scored = checks.filter((c) => c.scored && c.max > 0);
   const totalMax = scored.reduce((sum, c) => sum + c.max, 0);
-  const manual = scored.filter(
-    (c) => c.status !== 'pass' && (c.id ? classifyFixabilityById(c.id) : classifyFixability(c.title)).fixability === 'manual',
-  );
-  const lostPoints = manual.reduce((sum, c) => sum + (c.max - c.earned), 0);
+  const items: RepairCeilingItem[] = [];
+  for (const check of scored) {
+    if (check.status === 'pass') continue;
+    const lost = check.max - check.earned;
+    // analyzeDocx odbija najvise jedan bod po dijelu. I uz uspjeh svih sigurnih
+    // umetanja ostatak se mora navesti kao rucan, bez mijenjanja same ocjene.
+    const manual = check.id === 'structure.sections.profile' && sectionTargets !== undefined
+      ? Math.max(0, lost - sectionTargets)
+      : fixabilityOf(check) === 'manual' ? lost : 0;
+    if (manual > 0) items.push({ title: check.title, lostPoints: manual });
+  }
+  const lostPoints = items.reduce((sum, c) => sum + c.lostPoints, 0);
   const maxScore = totalMax > 0 ? Math.round(((totalMax - lostPoints) / totalMax) * 100) : 100;
   return {
-    hasManualGap: manual.length > 0,
+    hasManualGap: items.length > 0,
     maxScore,
-    items: manual.map((c) => ({ title: c.title, lostPoints: c.max - c.earned })),
+    items,
   };
 }

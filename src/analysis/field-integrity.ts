@@ -305,6 +305,12 @@ export function scanDocumentFields(parts: Record<string, string>): DocumentField
   return out;
 }
 
+/** Popisi slika i tablica također su TOC polja, ali ne dokazuju sadržaj rada. */
+export function isBodyContentsField(field: DocumentFieldRef): boolean {
+  return field.kind === 'toc' && field.part === 'word/document.xml'
+    && !/(?:^|\s)\\[ca](?=\s|["']|$)/i.test(field.instruction);
+}
+
 export function analyzeFieldIntegrity(input: FieldIntegrityInput): FieldIntegrity {
   const fields: FieldOccurrence[] = [];
   const bookmarks = bookmarkStatus(input.parts);

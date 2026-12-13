@@ -321,8 +321,15 @@ function measureRunProperty(
   styleId: string,
   property: 'size' | 'font',
 ): string | null {
-  const inherited = styleRunProperty(stylesXml, styleId, property);
-  return dominantBodyRunProperty(xml, allowedStyleId, property, inherited) ?? inherited;
+  const defaultId = resolveDefaultParagraphStyleId(stylesXml);
+  const known = new Map<string, string | null>();
+  for (const id of new Set([defaultId, styleId, ...(typeof allowedStyleId === 'string' ? [allowedStyleId] : allowedStyleId)])) {
+    known.set(id, styleRunProperty(stylesXml, id, property));
+  }
+  return dominantBodyRunProperty(xml, allowedStyleId, property, (p) => {
+    const id = /<w:pStyle\b[^>]*w:val="([^"]*)"/.exec(p)?.[1] ?? defaultId;
+    return known.get(id) ?? null;
+  }) ?? known.get(styleId) ?? null;
 }
 
 /**
@@ -365,21 +372,25 @@ function fontWithinAllowed(
 export function marginsFixer(
   parts: DocxXmlParts,
   marginsCm: Partial<Record<'top' | 'right' | 'bottom' | 'left', number>>,
-  opts: { minimum?: boolean } = {},
+  opts: { minimum?: boolean; maximum?: number } = {},
 ): FixerOutput {
   const twips: Partial<Record<'top' | 'right' | 'bottom' | 'left', number>> = {};
   for (const key of ['top', 'right', 'bottom', 'left'] as const) {
     if (marginsCm[key] !== undefined) twips[key] = cmToTwips(marginsCm[key]!);
   }
-  // `minimum`: propis "najmanje X cm" dize samo strane koje su ispod, nikad ne spusta sire.
-  const result = patchMargins(parts.documentXml, twips, { minimum: opts.minimum === true });
-  if (!result.applied) return NO_OP(parts, reasonFromPatch(result));
+  const maximumTwips = opts.minimum && opts.maximum != null ? cmToTwips(opts.maximum) : undefined;
+  const result = patchMargins(parts.documentXml, twips, { minimum: opts.minimum === true, maximumTwips, protectCover: true });
+  const note = result.skippedFirstSection
+    ? { skippedActions: ['Margine kratke prve sekcije nisu mijenjane. Provjeri ih ručno.'] }
+    : {};
+  if (!result.applied) return { ...NO_OP(parts, reasonFromPatch(result)), ...note };
 
   return {
     parts: { ...parts, documentXml: result.xml },
     applied: true,
+    ...note,
     beforeLabel: `Margine: ${joinMarginLabels(result.before)}`,
-    afterLabel: `Margine: ${joinMarginLabels(result.after)}`,
+    afterLabel: `Margine${result.skippedFirstSection ? ' od 2. sekcije' : ''}: ${joinMarginLabels(result.after)}`,
   };
 }
 
@@ -417,9 +428,12 @@ export function fontFixer(
     measureRunProperty(parts.documentXml, parts.stylesXml, bodyAllowedStyles, bodyStyle, property);
   // Pravilo s vise dopustenih vrijednosti: ono sto analiza vec prihvaca ostaje netaknuto, i u stilu
   // i u dubokom ciscenju (zato se suzava SAM zahtjev, prije svega ostalog).
+  const sizeSet = requested.fontSizeAllowedPt;
+  const fontSet = requested.fontNameAllowed;
+  const measuredSize = requested.fontSizePt !== undefined && sizeSet?.length ? measure('size')() : null;
   const update = {
     fontName: fontWithinAllowed(requested.fontName, requested.fontNameAllowed, measure('font')),
-    fontSizePt: sizeWithinAllowed(requested.fontSizePt, requested.fontSizeAllowedPt, measure('size')),
+    fontSizePt: sizeWithinAllowed(requested.fontSizePt, sizeSet, () => measuredSize),
     deep: requested.deep,
   };
   if (
@@ -482,7 +496,12 @@ export function fontFixer(
         // Tijelo koje je za vise od tolerancije vece od propisanog inace nikad nije popravljeno:
         // `grf-diplomski-neuskladjen` je imao docDefaults 24 (12 pt) i izravni w:sz 28 (14 pt), pa
         // je `font-fixer` javljao `already-ok` dok je `format.size.body` i dalje padao.
-        stripDominantBodySize: sizeOk,
+        stripDominantBodySize: sizeOk && !sizeSet?.length,
+        stripFontSizeExactHalfPoints: sizeOk && measuredSize ? Number(measuredSize) : undefined,
+        keepSize: sizeSet && sizeSet.length > 1
+          ? (n: number) => resolveTarget(n / 2, { kind: 'set', values: sizeSet }, SIZE_MATCH_TOLERANCE_PT) === null
+          : undefined,
+        keepFontNames: fontSet && fontSet.length > 1 ? fontSet.map(normalize) : undefined,
         allowedStyleId: bodyAllowedStyles,
       }
     : null;
@@ -767,19 +786,12 @@ function titlePageParagraphXml(line: TitlePageRepairLine, previousGroup: number 
 function patchTitlePageSection(section: string, margins?: TitlePageRepairTarget['marginsCm'], addTitlePg = true): string {
   let out = section;
   if (margins) {
-    const safe = (key: 'top' | 'right' | 'bottom' | 'left') => {
+    const twips: Partial<Record<'top' | 'right' | 'bottom' | 'left', number>> = {};
+    for (const key of ['top', 'right', 'bottom', 'left'] as const) {
       const value = margins[key];
-      return typeof value === 'number' && Number.isFinite(value) && value >= 0 && value <= 10 ? Math.round(value * 567) : undefined;
-    };
-    const current = out.match(/<w:pgMar\b[^>]*\/?>/)?.[0];
-    if (current) {
-      const attrs = current.replace(/\s+w:(?:top|right|bottom|left)="[^"]*"/g, '').replace(/\s*\/?>(?:\s*)$/, '');
-      const values = (['top', 'right', 'bottom', 'left'] as const).flatMap((key) => {
-        const value = safe(key);
-        return value === undefined ? [] : [` w:${key}="${value}"`];
-      });
-      out = out.replace(current, `${attrs}${values.join('')}/>`);
+      if (typeof value === 'number' && Number.isFinite(value) && value >= 0 && value <= 10) twips[key] = cmToTwips(value);
     }
+    out = patchMargins(section, twips).xml;
   }
   if (!addTitlePg || /<w:titlePg\b/.test(out)) return out;
   // `w:titlePg` ide na mjesto iz CT_SectPr (ispred textDirection, bidi, rtlGutter, docGrid), ne
@@ -794,28 +806,57 @@ export function titlePageFixer(parts: DocxXmlParts, target: TitlePageRepairTarge
   const lines = target.lines.filter((line) => line && typeof line.text === 'string' && line.text.trim());
   if (lines.length !== target.lines.length || lines.some((line) => line.text.length > 1000 || (line.group !== undefined && (!Number.isInteger(line.group) || line.group < 0 || line.group > 100)))) return NO_OP(parts, 'invalid-params');
   const ranges = titlePageParagraphRanges(parts.documentXml);
-  if (ranges.length < target.paragraphCount) return NO_OP(parts, 'invalid-params');
-  const selected = ranges.slice(0, target.paragraphCount);
-  const selectedXml = selected.map((range) => parts.documentXml.slice(range.start, range.end));
-  if (selectedXml.some((xml, index) => /<w:(?:drawing|pict|object|fldSimple|instrText|sdt|ins|del)\b/.test(xml) || (index < selectedXml.length - 1 && /<w:sectPr\b/.test(xml)))) return NO_OP(parts, 'unsupported-structure');
-  if (selectedXml.some((xml) => /<w:tbl\b|<w:txbxContent\b/.test(xml))) return NO_OP(parts, 'unsupported-structure');
-
   const generated: string[] = [];
   let previousGroup: number | undefined;
   for (const line of lines) {
     generated.push(titlePageParagraphXml(line, previousGroup));
     previousGroup = line.group;
   }
-  const lastSectPr = selectedXml.at(-1)?.match(/<w:sectPr\b[^>]*?(?:\/>|>[\s\S]*?<\/w:sectPr>)/)?.[0];
-  if (lastSectPr) generated[generated.length - 1] = generated[generated.length - 1].replace('</w:p>', `${lastSectPr}</w:p>`);
+  // Broj redaka nakon popravka može biti i veći i manji od izvornog broja
+  // odlomaka. Stari zahtjev ne smije duplicirati retke ni zahvatiti Uvod.
+  const pageBreak = /<w:br\b[^>]*\bw:type="page"[^>]*\/>/;
+  const sectionBreak = /<w:sectPr\b[^>]*?(?:\/>|>[\s\S]*?<\/w:sectPr>)/;
+  function withBoundary(lastParagraph: string): string {
+    let line = generated[generated.length - 1];
+    const section = lastParagraph.match(sectionBreak)?.[0];
+    if (section) {
+      // Prijelom pripada svojstvima posljednjeg odlomka naslovnice, ispred teksta.
+      line = line.includes('</w:pPr>')
+        ? line.replace('</w:pPr>', () => section + '</w:pPr>')
+        : line.replace('<w:p>', () => '<w:p><w:pPr>' + section + '</w:pPr>');
+    }
+    const br = lastParagraph.match(pageBreak)?.[0];
+    return br ? line.replace('</w:p>', () => '<w:r>' + br + '</w:r></w:p>') : line;
+  }
+  if (generated.length !== target.paragraphCount && ranges.length >= generated.length) {
+    const already = generated.every((line, i) => {
+      const current = parts.documentXml.slice(ranges[i].start, ranges[i].end);
+      return current === (i === generated.length - 1 ? withBoundary(current) : line);
+    });
+    if (already) return NO_OP(parts, 'already-ok');
+  }
+  if (ranges.length < target.paragraphCount) return NO_OP(parts, 'invalid-params');
+  const selected = ranges.slice(0, target.paragraphCount);
+  const selectedXml = selected.map((range) => parts.documentXml.slice(range.start, range.end));
+  if (selectedXml.some((xml, index) => /<w:(?:drawing|pict|object|fldSimple|instrText|sdt|ins|del)\b/.test(xml) || (index < selectedXml.length - 1 && (sectionBreak.test(xml) || pageBreak.test(xml))))) return NO_OP(parts, 'unsupported-structure');
+  if (selectedXml.some((xml) => /<w:(?:tbl|txbxContent|sectPrChange|pPrChange)\b/.test(xml))) return NO_OP(parts, 'unsupported-structure');
+
+  const lastSelected = selectedXml[selectedXml.length - 1];
+  const lastSectPr = sectionBreak.test(lastSelected);
+  generated[generated.length - 1] = withBoundary(lastSelected);
+  if (generated.length > selected.length) {
+    generated.splice(selected.length - 1, generated.length, generated.slice(selected.length - 1).join(''));
+  }
   let xml = parts.documentXml;
   for (let i = selected.length - 1; i >= 0; i -= 1) xml = `${xml.slice(0, selected[i].start)}${i < generated.length ? generated[i] : ''}${xml.slice(selected[i].end)}`;
-  if (target.ensureTitlePageNoNumber !== false || target.marginsCm) {
+  // Bez zasebnog prijeloma rubovi pripadaju i tijelu rada. titlePg ih ne razdvaja.
+  const titleMargins = lastSectPr ? target.marginsCm : undefined;
+  if (target.ensureTitlePageNoNumber !== false || titleMargins) {
     let seen = false;
     xml = xml.replace(/<w:sectPr\b[^>]*?(?:\/>|>[\s\S]*?<\/w:sectPr>)/g, (section) => {
       if (seen) return section;
       seen = true;
-      return patchTitlePageSection(section, target.marginsCm, target.ensureTitlePageNoNumber !== false);
+      return patchTitlePageSection(section, titleMargins, target.ensureTitlePageNoNumber !== false);
     });
   }
   if (xml === parts.documentXml) return NO_OP(parts, 'already-ok');
@@ -992,7 +1033,7 @@ export function pageNumberingFixer(parts: DocxXmlParts, targets: SectionNumberin
     parts: { ...parts, documentXml: result.xml },
     applied: true,
     beforeLabel: 'Numeriranje stranica po sekcijama nije postavljeno',
-    afterLabel: `Rimski na prednjim (${roman}), arapski od Uvoda (${decimal}), prva stranica = 1`,
+    afterLabel: roman === 0 ? 'Numeriranje od 1 u sekciji Uvoda' : `Rimski na prednjim (${roman}), arapski od Uvoda (${decimal}), prva stranica = 1`,
   };
 }
 

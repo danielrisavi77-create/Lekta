@@ -18,8 +18,8 @@
       "lastVerified": "2026-07-28",
       "verifiedBy": "owner-bulk-approval",
       "reviewedBy": null,
-      "recommendedFixerId": "font-fixer",
-      "verifiedHash": "7e3a91958a1f6497be3e4cadbf9c83736845514faa99b7846bfd0a3fdb1678af"
+      "verifiedHash": "7e3a91958a1f6497be3e4cadbf9c83736845514faa99b7846bfd0a3fdb1678af",
+      "note": "Primjena preporuke je zaustavljena dok se ne potvrdi snimka koja odgovara otisku izvora."
     },
     {
       "ruleId": "unizd-talijanistika-diplomski--font-size",
@@ -38,8 +38,8 @@
       "lastVerified": "2026-07-28",
       "verifiedBy": "owner-bulk-approval",
       "reviewedBy": null,
-      "recommendedFixerId": "font-fixer",
-      "verifiedHash": "7e3a91958a1f6497be3e4cadbf9c83736845514faa99b7846bfd0a3fdb1678af"
+      "verifiedHash": "7e3a91958a1f6497be3e4cadbf9c83736845514faa99b7846bfd0a3fdb1678af",
+      "note": "Primjena preporuke je zaustavljena dok se ne potvrdi snimka koja odgovara otisku izvora."
     },
     {
       "ruleId": "unizd-talijanistika-diplomski--line-spacing",
@@ -56,8 +56,8 @@
       "lastVerified": "2026-07-28",
       "verifiedBy": "owner-bulk-approval",
       "reviewedBy": null,
-      "recommendedFixerId": "line-spacing-fixer",
-      "verifiedHash": "7e3a91958a1f6497be3e4cadbf9c83736845514faa99b7846bfd0a3fdb1678af"
+      "verifiedHash": "7e3a91958a1f6497be3e4cadbf9c83736845514faa99b7846bfd0a3fdb1678af",
+      "note": "Primjena preporuke je zaustavljena dok se ne potvrdi snimka koja odgovara otisku izvora."
     }
   ]
 }

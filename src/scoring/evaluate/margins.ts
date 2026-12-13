@@ -1,0 +1,84 @@
+import { near } from '../../audits/metrics.ts';
+import { TITLE_PAGE_MAX_PARAGRAPHS } from '../../shared/cover-section.ts';
+import { issue, makeCheck, unmeasurableCheck } from '../checks.ts';
+import type { SectionMeasurement } from './measurements.ts';
+
+const sides = ['top', 'right', 'bottom', 'left'] as const;
+type Margins = Record<(typeof sides)[number], number>;
+type MarginProfile = {
+  checkMargins?: boolean;
+  margins: Margins;
+  marginsMinimum?: boolean;
+  marginsMaximum?: number;
+  coverMarginsCm?: Margins;
+};
+
+// Mjerenje u analyze-docx čita twipe dijeljenjem s 567. Word sprema 1440 twipa po inču.
+const measuredTwips = (cm: number) => Math.round(cm * 567);
+const targetTwips = (cm: number) => Math.round(cm / 2.54 * 1440);
+
+export function evaluateMargins(sections: readonly SectionMeasurement[], profile: MarginProfile, strict: number) {
+  const title = 'Margine dokumenta';
+  const measured = sections.filter((s) => s?.margins).length;
+  const issues: ReturnType<typeof issue>[] = [];
+  if (profile.checkMargins === false) {
+    return { check: makeCheck('formatting', title, 'pass', 0, 0,
+      'Informativno: brojčane margine nisu potvrđene kao obvezno pravilo za ovaj profil'), issues };
+  }
+  if (!measured) {
+    return { check: unmeasurableCheck('formatting', title,
+      'Nijedna sekcija dokumenta nema zapisane margine (w:pgMar), pa ih nije moguće usporediti s profilom.'), issues };
+  }
+  const minimum = profile.marginsMinimum === true;
+  const maximum = minimum ? profile.marginsMaximum : undefined;
+  const fits = (got: number, want: number) => {
+    if (maximum != null) return measuredTwips(got) >= targetTwips(want) && measuredTwips(got) <= targetTwips(maximum) + 1;
+    return minimum ? got >= want - strict * 3 : near(got, want, strict * 3);
+  };
+  const bad: string[] = [], coverBad: string[] = [];
+  const firstEnd = sections[0].paragraphIndex;
+  const shortFirst = sections.length > 1 && (firstEnd == null || firstEnd <= TITLE_PAGE_MAX_PARAGRAPHS);
+  const cover = profile.coverMarginsCm;
+  const incomplete = sections.some((s) => sides.some((side) => !Number.isFinite(s.margins?.[side])));
+  sections.forEach(({ margins }, i) => {
+    if (!margins) return;
+    const isCover = i === 0 && shortFirst;
+    // Puni bodovi samo za zasebnu, izmjerenu naslovnicu iz potvrđenog predloška.
+    if (isCover && firstEnd != null && firstEnd > 0 && cover && sides.every((side) => {
+      const actual = margins[side];
+      return actual != null && Math.abs(measuredTwips(actual) - targetTwips(cover[side])) <= 1;
+    })) return;
+    for (const side of sides) {
+      const got = margins[side];
+      if (got == null || !Number.isFinite(got)) continue;
+      if (!fits(got, profile.margins[side])) {
+        (isCover ? coverBad : bad).push(`${i + 1}. sekcija: ${side} ${got.toFixed(2)} cm`);
+      }
+    }
+  });
+  if (incomplete && !bad.length && !coverBad.length) {
+    return { check: unmeasurableCheck('formatting', title,
+      'U barem jednoj sekciji nisu očitana sva četiri ruba stranice pa nije moguće potvrditi margine.'), issues };
+  }
+  const earned = bad.length ? Math.max(0, 6 - bad.length * 1.5) : coverBad.length ? 5 : 6;
+  const success = maximum != null ? 'unutar su propisanog raspona'
+    : minimum ? 'nisu manje od profilom propisanog najmanjeg ruba' : 'približno odgovaraju profilu';
+  let detail = `Sve izmjerene sekcije (${measured}) ${success}`;
+  if (bad.length) {
+    detail = bad.slice(0, 4).join(' · ');
+    const warning = maximum != null ? 'Margine su izvan dopuštenog raspona'
+      : minimum ? 'Margine su uže od najmanjih dopuštenih' : 'Margine nisu jednake očekivanim postavkama';
+    issues.push(issue('warning', 'formatting', warning, bad.slice(0, 8).join('; '), 'Postavke stranice'));
+  } else if (coverBad.length) {
+    const body = incomplete ? 'Nije moguće potvrditi sve rubove tijela rada.' : 'Tijelo rada odgovara profilu.';
+    detail = `Naslovnica (1. sekcija) ima druge margine: ${coverBad.slice(0, 4).join(' · ')}. ${body}`;
+    issues.push(issue('warning', 'formatting', 'Naslovnica ima druge margine od tijela rada',
+      coverBad.slice(0, 8).join('; ') + ' · mnoge upute naslovnicu izuzimaju, pa ovo nije pad nego napomena', 'Postavke stranice'));
+  }
+  if (maximum != null && sides.every((k) => profile.margins[k] === profile.margins.top)) {
+    detail += ` · Dopušteno od ${String(profile.margins.top).replace('.', ',')} do ${String(maximum).replace('.', ',')} cm`;
+  }
+  const check = makeCheck('formatting', title, earned === 6 ? 'pass' : earned >= 3 ? 'warn' : 'fail', earned, 6, detail);
+  if (!bad.length && coverBad.length) Object.assign(check, { coverOnly: true });
+  return { check, issues };
+}

@@ -100,18 +100,25 @@ function fmtDate(iso) {
   return `${d}.${m}.${y}.`;
 }
 
-const rows = allProfiles.map((p) => {
+// Zapis bez aktivne vrste nema odabir u aplikaciji. Njegova interna pravila
+// ne stavljaju se u javni brojnik (npr. Seminar III na Geologiji).
+const active = verifiedIndex.filter((p) => p.workTypes?.length);
+const held = verifiedIndex.length - active.length;
+const rows = allProfiles.filter((p) => p.workTypes?.length).map((p) => {
   const cell = cellByProfileId.get(p.id);
   const tier = tierFor(cell);
   const info = unitInfo.get(p.unitId) || { institutionName: 'Nepoznata ustanova', unitName: p.unitId };
   const workTypeText = (p.workTypes ?? []).map((w) => workTypeLabels[w] || w).join(' / ') || '-';
-  const programText = (p.programs ?? []).join('; ') || (p.name ?? '');
+  const programText = [(p.programs ?? []).join('; '), p.variantLabel, p.name].filter(Boolean).join(' · ');
   return {
     id: p.id,
     institutionName: info.institutionName,
     unitName: info.unitName,
     unitId: p.unitId,
     programText,
+    programs: p.programs ?? [],
+    workTypes: p.workTypes,
+    extra: [p.variantLabel, p.name].filter(Boolean).join(' '),
     workTypeText,
     tier,
     scored: cell?.scoredMachineCheckable ?? 0,
@@ -125,10 +132,10 @@ const rows = allProfiles.map((p) => {
 
 // Grupiranje po jedinici (fakultet/odjel/odsjek), ne po krovnoj ustanovi - "Sveuciliste u
 // Zagrebu" bi samo bilo jedan div s 60-ak jedinica unutra, manje skenabilno od 133 zasebne grupe.
-const byUnit = new Map();
+const byUnit = new Map([...unitInfo].map(([unitId, names]) => [unitId, { ...names, unitId, rows: [] }]));
 for (const r of rows) {
   const key = r.unitId;
-  if (!byUnit.has(key)) byUnit.set(key, { institutionName: r.institutionName, unitName: r.unitName, rows: [] });
+  if (!byUnit.has(key)) throw new Error('Profil izvan kataloga: ' + r.id);
   byUnit.get(key).rows.push(r);
 }
 const unitGroups = [...byUnit.values()].sort((a, b) => {
@@ -212,7 +219,27 @@ const PAGE_STYLE = `
   .badge.tier-none { background: color-mix(in srgb, var(--grey) 22%, transparent); color: var(--grey); }
   .ratio-note { display: block; margin-top: 0.15rem; font-size: 0.74rem; color: var(--paper-muted); }
   .claim-note { display: block; margin-top: 0.25rem; font-size: 0.74rem; color: var(--paper-muted); }
-  .claim-note b { display: inline-block; min-width: 1.1rem; color: var(--ink); }
+  .guide, .missing, #pretraga { margin: 0 0 1rem; }
+  .guide summary { cursor: pointer; margin-bottom: .6rem; }
+  .missing { padding: .8rem; }
+  #pojam, #vrsta { margin-bottom: .6rem; display: block; width: 100%; margin-top: .35rem; padding: .8rem; background: var(--paper); color: var(--paper-ink); border: 1px solid var(--paper-muted); font: inherit; }
+  #rezultat { font-size: .86rem; }
+  table a { color: inherit; text-decoration-color: var(--paper-muted); text-underline-offset: .15em; }
+  tr:target, details:target { background: var(--paper-2); outline: 2px solid var(--red-deep); }
+  table td, summary span, dd { overflow-wrap: anywhere; min-width: 0; }
+  main .badge, main .legend dt { color: var(--paper-ink); }
+  @media (max-width: 680px) {
+    main { padding: 1rem; }
+    .legend dl { grid-template-columns: 1fr; }
+    .legend dd { margin: 0 0 .45rem; }
+    details.unit summary .unit-summary, .badge { white-space: normal; }
+    table, tbody, tbody tr:not([hidden]), td { display: block; }
+    thead { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+    tbody tr { padding: .65rem; border-bottom: 1px solid var(--paper-line); }
+    table td { padding: .15rem 0; border: 0; }
+    table td:first-child { font-weight: 600; }
+  }
+  .claim-note b { display: inline-block; min-width: 1.1rem; color: var(--paper-ink); }
   footer { max-width: 980px; margin: 0 auto; padding: 1.3rem 1.1rem 2.4rem; border-top: 1px solid var(--desk-line); font-size: 0.85rem; color: var(--desk-muted); }
   footer a { color: var(--red); text-decoration: none; }
   footer a:hover { text-decoration: underline; }
@@ -222,16 +249,12 @@ const legendHtml = `
 <div class="legend">
   Pravila po radu dijelimo na <strong>bodovana</strong> (strojno provjerljiva, sljediva do službenog izvora) i <strong>preporuke</strong> (savjet uz izvor, ne utječu na ocjenu). Ova tablica pokazuje udio za svaki profil, ne kvalitetu rada.
   <dl>
-    <dt class="tier-full">Sva pravila bodovana</dt><dd>sva strojno provjerljiva pravila su bodovana i verificirana uz izvor.</dd>
+    <dt class="tier-full">Sva pravila bodovana</dt><dd>sva evidentirana strojno provjerljiva pravila tog profila utječu na ocjenu. Uputa fakulteta može sadržavati i druge zahtjeve.</dd>
     <dt class="tier-partial">Djelomično pokriveno</dt><dd>dio pravila je bodovan, ostatak je savjet (advisory) ili čeka verifikaciju.</dd>
     <dt class="tier-advisory">Samo preporuke</dt><dd>izvor postoji, ali ništa nije dovoljno nedvosmisleno da se boduje - sve je savjet.</dd>
     <dt class="tier-none">Nepokriveno</dt><dd>još nema strukturiranih pravila za ovaj profil (analiza koristi opći profil).</dd>
   </dl>
-  <p>Oznaka pokraj svakog profila (<b>A</b> do <b>E</b>) kaže nešto drugo: <strong>što smijemo tvrditi</strong>.
-  Bodovana pravila znače da je pravilo pročitano iz službene upute i da ga alat mjeri; ne znače da je
-  automatski popravak ikad izveden na dokumentu tog studija. Zato profil može imati sva pravila bodovana
-  i istovremeno biti na razini <b>C</b>. Razine se izvode iz jednog izvora
-  (<code>docs/generated/completion-ledger.json</code>), pa ova stranica ne može tvrditi više od njega.</p>
+  <p>Razina od A do E opisuje što je dokazano za pojedini profil. Bodovanje svih evidentiranih pravila samo po sebi ne dokazuje da je popravak provjeren na dokumentu tog studija.</p>
 </div>`;
 
 const summaryHtml = `
@@ -243,8 +266,9 @@ const summaryHtml = `
 </div>`;
 
 function unitSummaryText(groupRows) {
-  const scoredTiers = groupRows.filter((r) => r.tier.key === 'full').length;
-  return `${scoredTiers}/${groupRows.length} sa svim pravilima`;
+  if (!groupRows.length) return 'Bez posebnog profila';
+  const scored = groupRows.filter((r) => r.scored > 0).length;
+  return `Bodovani profili i katedre · ${scored}/${groupRows.length}`;
 }
 
 function rowHtml(r) {
@@ -258,8 +282,8 @@ function rowHtml(r) {
   const claimNote = r.claimLabel
     ? `<span class="claim-note"><b>${esc(r.claim)}</b> ${esc(r.claimLabel)}</span>`
     : '';
-  return `<tr>
-    <td>${esc(r.programText)}</td>
+  return `<tr id="profil-${esc(r.id)}" data-works="${esc(r.workTypes.join(' '))}" data-extra="${esc(r.extra)}">
+    <td><a href="#profil-${esc(r.id)}">${r.programs.map(p => `<span>${esc(p)}</span>`).join('; ')}${r.extra ? ' · ' + esc(r.extra) : ''}</a></td>
     <td>${esc(r.workTypeText)}</td>
     <td><span class="badge ${r.tier.className}">${esc(r.tier.label)}</span>${ratioNote}${dateNote}${claimNote}</td>
   </tr>`;
@@ -267,12 +291,12 @@ function rowHtml(r) {
 
 const unitGroupsHtml = unitGroups.map((g) => {
   const instLabel = g.unitName === g.institutionName ? '' : ` <span class="unit-inst">· ${esc(g.institutionName)}</span>`;
-  return `<details class="unit">
+  return `<details class="unit" id="jedinica-${esc(g.unitId)}">
   <summary><span><span class="unit-label">${esc(g.unitName)}</span>${instLabel}</span><span class="unit-summary">${esc(unitSummaryText(g.rows))}</span></summary>
-  <table>
+  ${g.rows.length ? `<table>
     <thead><tr><th>Program</th><th>Vrsta rada</th><th>Status</th></tr></thead>
     <tbody>${g.rows.map(rowHtml).join('')}</tbody>
-  </table>
+  </table>` : '<p class="missing">Za ovu jedinicu dostupna je opća tehnička provjera. Lekta zasad nema poseban profil s pravilima ove jedinice.</p>'}
 </details>`;
 }).join('\n');
 
@@ -282,19 +306,28 @@ const html = `<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pokrivenost profila - Lekta</title>
-<meta name="description" content="Koje ustanove i studiji su strojno provjereni prema službenim izvorima, koji su djelomično pokriveni i koji tek čekaju obradu - potpun i ažuran popis.">
+<meta name="description" content="Pretraži Lektin katalog po studiju i vrsti rada. Pogledaj koja se pravila boduju, gdje postoje preporuke i gdje još nema posebnog profila.">
 <link rel="canonical" href="${SITE_ORIGIN}/pokrivenost.html">
 <meta name="robots" content="index,follow">
 <style>${PAGE_STYLE}</style>
+<script defer src="/pokrivenost-pretraga.js"></script>
 </head>
 <body>
 <header><a class="home" href="/">&larr; Lekta</a></header>
 <main>
 <h1>Pokrivenost profila</h1>
-<p class="lede">Za svaku ustanovu i vrstu rada u Lekti: koliko je pravila oblikovanja stvarno provjereno prema službenom izvoru. Ništa se ne boduje bez izvora - ono što nije bodovano ostaje savjet ili čeka obradu, nikad se ne pretpostavlja.</p>
-<p class="legal-meta">Ukupno ${rows.length} profila u ${unitGroups.length} ustrojbenih jedinica. Generirano iz živih podataka pri svakom objavljivanju.</p>
+<p class="lede">Pronađi svoj studij i vrstu rada. Uz svaki profil vidiš koliko se poznatih pravila može provjeriti i koliko ih utječe na ocjenu.</p>
+<p class="legal-meta">U Lektinu katalogu ima ${catalog.length} ustanova i ${unitGroups.length} jedinica. Poseban profil ima ${unitGroups.filter(g => g.rows.length).length} jedinica. U tablici je ${active.length} profila i ${legalDepartments.length} dodatna profila katedri. Izostavljeni zapisi bez dodijeljene vrste rada · ${held}.</p>
+<p class="lede">Jedan profil može vrijediti za više studija, a isti studij može imati više profila. Brojevi se odnose na Lektin katalog. Ukupan broj studija i smjerova u Hrvatskoj iz njih se ne može utvrditi.</p>
 ${summaryHtml}
-${legendHtml}
+<details class="guide"><summary>Kako čitati rezultate</summary>${legendHtml}</details>
+<div id="pretraga" hidden>
+  <label for="pojam">Ustanova, studij ili vrsta rada</label>
+  <input id="pojam" type="search" placeholder="Npr. FPZG novinarstvo ili doktorski rad" autocomplete="off">
+  <label for="vrsta">Vrsta rada</label>
+  <select id="vrsta"><option value="">Sve vrste rada</option>${Object.entries(workTypeLabels).map(([id, name]) => `<option value="${esc(id)}">${esc(name)}</option>`).join('')}</select>
+  <p id="rezultat" role="status"></p>
+</div>
 ${unitGroupsHtml}
 </main>
 <footer>
@@ -304,5 +337,69 @@ ${unitGroupsHtml}
 </html>
 `;
 
+// Samo javni tekst generiranih redaka. Bez skripte sve jedinice ostaju čitljive.
+function searchCoverage() {
+  const clean = (s) => s.toLowerCase().replace(/đ/g, 'd').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const input = document.getElementById('pojam');
+  const type = document.getElementById('vrsta');
+  const groups = Array.from(document.querySelectorAll('details.unit'), (unit) => ({
+    unit,
+    title: clean(unit.id.slice('jedinica-'.length) + ' ' + unit.querySelector('summary > span').textContent),
+    rows: Array.from(unit.querySelectorAll('tbody tr'), (row) => ({
+      row, works: row.dataset.works.split(' '),
+      extra: clean(row.dataset.extra + ' ' + row.cells[1].textContent),
+      programs: Array.from(row.cells[0].querySelectorAll('a span'), el => clean(el.textContent)),
+    })),
+  }));
+  function filter() {
+    const terms = clean(input.value).split(/\s+/).filter(Boolean);
+    let count = 0;
+    for (const { unit, title, rows } of groups) {
+      const match = (text) => terms.every((part) => title.includes(part) || text.includes(part));
+      // Svaki program mora sam zadovoljiti upit. Krovni redak obuhvaća različite studije.
+      for (const { row, programs, works, extra } of rows) {
+        row.hidden = (type.value && !works.includes(type.value))
+          || !(match(extra) || programs.some(program => match(program + ' ' + extra)));
+      }
+      unit.hidden = rows.length ? rows.every(({ row }) => row.hidden) : Boolean(type.value) || !match('');
+      unit.open = !unit.hidden && Boolean(type.value || (terms.length && !match('')));
+      if (!unit.hidden) count++;
+    }
+    document.getElementById('rezultat').textContent = count
+      ? 'Prikazane jedinice · ' + count + ' / ' + groups.length
+      : 'Nema podudaranja u katalogu. Pokušaj s kraćim nazivom ili imenom ustanove.';
+  }
+  function reveal() {
+    const target = document.getElementById(location.hash.slice(1));
+    const unit = target?.closest('details.unit');
+    if (!unit) return;
+    if (unit.hidden || target.hidden) {
+      input.value = '';
+      type.value = '';
+      filter();
+    }
+    unit.open = true;
+    target.scrollIntoView();
+  }
+  document.getElementById('pretraga').hidden = false;
+  function filterByUser() {
+    filter();
+    // Klik na profil može isporučiti hashchange tek nakon nove pretrage.
+    // Ukloni zastarjelu poveznicu ako je korisnik upravo sakrio njezin cilj.
+    if (!location.hash) return;
+    const target = document.getElementById(location.hash.slice(1));
+    const unit = target?.closest('details.unit');
+    if (unit && (unit.hidden || target.hidden)) {
+      history.replaceState(history.state, '', location.pathname + location.search);
+    }
+  }
+  input.addEventListener('input', filterByUser);
+  type.addEventListener('change', filterByUser);
+  window.addEventListener('hashchange', reveal);
+  filter();
+  reveal();
+}
+
+fs.writeFileSync(path.join(DIST, 'pokrivenost-pretraga.js'), '(' + searchCoverage.toString() + ')();\n', 'utf-8');
 fs.writeFileSync(path.join(DIST, 'pokrivenost.html'), html, 'utf-8');
 console.log(`[generate-coverage-page] gotovo: pokrivenost.html (${rows.length} profila, ${unitGroups.length} jedinica; ${totals.full} potpuno / ${totals.partial} djelomicno / ${totals.advisory} preporuke / ${totals.none} nepokriveno).`);

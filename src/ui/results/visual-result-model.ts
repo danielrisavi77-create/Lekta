@@ -1,3 +1,4 @@
+import { availableSections, hasRepairTarget, type SectionOfferItem } from './repair-offer';
 import { identifyFindings } from '../../integration/finding-identity';
 import type { RuleEntry } from '../../profiles/profile-schema';
 import type { Check, Issue } from '../../scoring/checks';
@@ -96,8 +97,7 @@ export interface VisualResultCapabilities {
   exactEvidence: boolean;
 }
 
-export interface VisualRepairSignal {
-  fixerId?: string | null;
+export interface VisualRepairSignal extends SectionOfferItem {
   fixId?: string | null;
   matchKeys?: readonly string[];
   findingIds?: readonly string[];
@@ -310,6 +310,7 @@ function repairSignalFor(finding: FindingViewModel, repairItems: readonly Visual
   return repairItems.some((item) => {
     const fixerId = trimString(item.fixerId) ?? trimString(item.fixId);
     if (!fixerId) return false;
+    if (fixerId === 'required-section-fixer' && (item.recommended || item.violated !== true)) return false;
     if (item.findingIds?.includes(finding.id)) return true;
     return Boolean(item.matchKeys?.some((key) => finding.matchKeys.includes(key)));
   });
@@ -369,9 +370,9 @@ function contentFreeScore(score: VisualScoreModel): VisualResultContentFreeMetad
 
 export function buildVisualResultModel(result: VisualResultInput, options: VisualResultOptions = {}): VisualResultModel {
   const states = options.states ?? new Map<string, FindingSessionState>();
-  const repairItems = options.repairItems ?? [];
+  const repairItems = options.repairItems?.filter(hasRepairTarget) ?? [];
   const stableKeys = stableKeysByIndex(result, options.ruleEntries);
-  const findings = buildFindingViewModels(result, states);
+  const findings = buildFindingViewModels(result, states, availableSections(options.repairItems));
   const documentFindings = findings.filter((finding) => finding.kind === 'document');
   const limitationFindings = findings.filter((finding) => finding.kind === 'limitation');
   const visualById = new Map<string, VisualFindingModel>();

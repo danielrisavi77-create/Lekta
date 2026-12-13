@@ -56,7 +56,7 @@ export interface AccountJobItem {
 
 const STAGE_LABELS: Record<string, string> = {
   profile: 'čeka potvrdu profila',
-  results: 'nalaz je spreman',
+  results: 'rad je spremljen · ponovi provjeru',
   repairPlan: 'plan popravka',
   comparison: 'usporedba prije i poslije',
   submission: 'predajni paket',

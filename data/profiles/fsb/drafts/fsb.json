@@ -8,7 +8,7 @@
           12
         ],
         "category": "format",
-        "label": "Velicina slova",
+        "label": "Velicina slova · Katedra za preradu polimera",
         "machineCheckable": true,
         "authority": "general",
         "sourceId": "fsb-upute-radovi-2020",
@@ -29,7 +29,7 @@
           "Arial"
         ],
         "category": "format",
-        "label": "Vrsta slova",
+        "label": "Vrsta slova · Katedra za preradu polimera",
         "machineCheckable": true,
         "authority": "general",
         "sourceId": "fsb-upute-radovi-2020",
@@ -47,7 +47,7 @@
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
-        "label": "Prored",
+        "label": "Prored · Katedra za preradu polimera",
         "machineCheckable": true,
         "authority": "general",
         "sourceId": "fsb-upute-radovi-2020",
@@ -80,8 +80,8 @@
         "lastVerified": "2026-07-02",
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
-        "recommendedFixerId": "margins-fixer",
-        "verifiedHash": "4f819abbde5b58cb7d1bec3dc7bded339c406ee93bb83bdbf8aafb2a4937f31e"
+        "verifiedHash": "4f819abbde5b58cb7d1bec3dc7bded339c406ee93bb83bdbf8aafb2a4937f31e",
+        "note": "Mjere Katedre za preradu polimera. Za cijeli rad mjerodavan je odgovarajući predložak FSB-a po sekcijama."
       },
       {
         "ruleId": "fsb-diplomski--page-numbers",
@@ -226,7 +226,7 @@
           12
         ],
         "category": "format",
-        "label": "Velicina slova",
+        "label": "Velicina slova · Katedra za preradu polimera",
         "machineCheckable": true,
         "authority": "general",
         "sourceId": "fsb-upute-radovi-2020",
@@ -247,7 +247,7 @@
           "Arial"
         ],
         "category": "format",
-        "label": "Vrsta slova",
+        "label": "Vrsta slova · Katedra za preradu polimera",
         "machineCheckable": true,
         "authority": "general",
         "sourceId": "fsb-upute-radovi-2020",
@@ -265,7 +265,7 @@
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
-        "label": "Prored",
+        "label": "Prored · Katedra za preradu polimera",
         "machineCheckable": true,
         "authority": "general",
         "sourceId": "fsb-upute-radovi-2020",
@@ -298,8 +298,8 @@
         "lastVerified": "2026-07-02",
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
-        "recommendedFixerId": "margins-fixer",
-        "verifiedHash": "4f819abbde5b58cb7d1bec3dc7bded339c406ee93bb83bdbf8aafb2a4937f31e"
+        "verifiedHash": "4f819abbde5b58cb7d1bec3dc7bded339c406ee93bb83bdbf8aafb2a4937f31e",
+        "note": "Mjere Katedre za preradu polimera. Za cijeli rad mjerodavan je odgovarajući predložak FSB-a po sekcijama."
       },
       {
         "ruleId": "fsb-zavrsni--page-numbers",

@@ -89,13 +89,15 @@ const DOCUMENT_CONDITIONAL: Array<{
   {
     gate: (p) => p?.checkPageNumberStartAtIntro === true,
     item: (p) => ({
+      // Opis dvaju mogućih zahvata. Bez granice sekcije i potvrde iz dokumenta
+      // prazni parametri ne smiju postati izvršiv zahtjev.
       ruleId: 'page-numbering-universal / section-insert-intro',
       fixerId: 'page-numbering-fixer / section-insert-fixer',
       label: 'Numeriranje stranica od Uvoda',
       scope: 'profil',
-      target: `prednji listovi rimski, glavni tekst arapski od 1, broj ${String(p?.pageNumberAlignment || 'right')}`,
+      target: p?.checkPageNumberScheme === true ? 'Rimski brojevi prije Uvoda i arapski od 1 u Uvodu' : 'Početak od 1 samo u sekciji Uvoda',
       params: {},
-      condition: 'Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta.',
+      condition: 'Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima.',
     }),
   },
   {
@@ -144,6 +146,10 @@ function describeTarget(fixerId: string, params: Record<string, unknown>): strin
   if (fixerId === 'margins-fixer') {
     const m = params as Record<string, unknown>;
     const parts = ['top', 'right', 'bottom', 'left'].map((k) => (m[k] == null ? '?' : num(m[k])));
+    if (m.minimum === true && typeof m.maximum === 'number') {
+      const lower = new Set(parts).size === 1 ? parts[0] : parts.join(' / ') + ' (gore/desno/dolje/lijevo)';
+      return `od ${lower} do ${num(m.maximum)} cm`;
+    }
     // Propis "najmanje X cm": strane iznad najmanje vrijednosti se ne diraju.
     return `${m.minimum === true ? 'najmanje ' : ''}${parts.join(' / ')} cm (gore/desno/dolje/lijevo)`;
   }

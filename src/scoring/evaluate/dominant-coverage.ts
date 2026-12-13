@@ -26,6 +26,8 @@ const MIN_DOMINANT_SHARE = 0.5;
 export interface CoverageMode {
   value: unknown;
   share: number;
+  /** Sam udio od 50 % ne razlikuje dvije jednake težine od raspodjele 50/25/25. */
+  tied?: boolean;
   total?: number;
   /** izmjereno / mjerljivo; nedostaje kod starijih proizvodaca mjerenja (vidi dominantGap). */
   coverage?: number;
@@ -47,6 +49,8 @@ export type DominantGap = 'low-coverage' | 'no-majority';
 export function dominantGap(mode: CoverageMode, compliant: boolean): DominantGap | null {
   const coverage = typeof mode.coverage === 'number' ? mode.coverage : 1;
   if (coverage < MIN_DOMINANT_COVERAGE) return 'low-coverage';
+  // Pri izjednačenju se ni prolaz ni pad ne mogu temeljiti na redoslijedu zapisa.
+  if (mode.tied === true) return 'no-majority';
   if (compliant && !(mode.share > MIN_DOMINANT_SHARE)) return 'no-majority';
   return null;
 }
@@ -58,5 +62,6 @@ export function dominantGapDetail(gap: DominantGap, label: string, mode: Coverag
   if (gap === 'low-coverage') {
     return `Vrijednost (${label}) zapisana je za samo ${pct(mode.coverage ?? 0)}% teksta koji se mjeri (potrebno najmanje ${pct(MIN_DOMINANT_COVERAGE)}%), pa izmjereni dio ne predstavlja rad.`;
   }
+  if (mode.tied === true) return `Dvije vrijednosti (${label}) pokrivaju po 50% izmjerenog teksta pa nijedna ne prevladava.`;
   return `Najzastupljenija vrijednost (${label}: ${shown}) pokriva samo ${pct(mode.share)}% izmjerenog teksta, a za potvrdu mora pokriti više od ${pct(MIN_DOMINANT_SHARE)}%.`;
 }

@@ -19,6 +19,7 @@ import { resolve } from 'node:path';
 import { buildEvidenceIndex } from '../src/profiles/evidence-projection';
 import {
   buildProfileRulesArtifact,
+  profileRulesResponse,
   selectServedProfileFields,
   type ProfileRulesServerArtifact,
   type SourceIndex,
@@ -44,20 +45,36 @@ const repairMap = JSON.parse(
 // Bez njega ponovni izracun ne bi imao `source` na unosima, pa bi drift test lazno pao.
 const registry = JSON.parse(
   readFileSync(resolve(ROOT, 'data', 'sources', 'source-registry.json'), 'utf8'),
-) as Array<{ id?: unknown; title?: unknown; url?: unknown }>;
+) as Array<{ id?: unknown; title?: unknown; url?: unknown; snapshotHash?: unknown; snapshotPath?: unknown }>;
 const sourceIndex: SourceIndex = {};
+const snapshotHashes = new Map<string, string>();
 for (const row of registry) {
   if (typeof row?.id !== 'string' || typeof row.title !== 'string' || typeof row.url !== 'string') continue;
   sourceIndex[row.id] = { title: row.title, url: row.url };
+  if (row.snapshotPath && typeof row.snapshotHash === 'string') snapshotHashes.set(row.id, row.snapshotHash);
 }
 // Dokazi se citaju iz ISTIH draftova kao u generatoru. Kad bi test gradio bez njih, drift bi
 // prijavio razliku koje nema i tjerao na regeneraciju koja bi dokaze IZBRISALA iz artefakta.
 const draftFiles = draftFilePaths(ROOT)
   .map((rel) => JSON.parse(readFileSync(resolve(ROOT, rel), 'utf8')) as Record<string, unknown>);
-const evidenceIndex = buildEvidenceIndex(draftFiles, sourceIndex);
+const evidenceIndex = buildEvidenceIndex(draftFiles, sourceIndex, snapshotHashes);
 
 
 describe('profile-rules serverski artefakt', () => {
+  it('odgovor nosi samo aktualne dokaze traženog profila, bez kandidata ili tragova povučene upute', () => {
+    const reply = (id: string) => profileRulesResponse(id, artifact.profiles[id], artifact.datasetVersion);
+    for (const id of ['geof-doktorski', 'geof-diplomski']) {
+      const rows = reply(id).evidenceEntries;
+      expect(rows).toHaveLength(2);
+      expect(rows?.every((e) => e.sourceId === 'geof-naputak-ocjenski-2026')).toBe(true);
+      expect(JSON.stringify(reply(id))).not.toMatch(/verifiedHash|snapshotHash|verifiedBy|confirmedVia|kanarinac|naputak-ocjenski-2000/i);
+    }
+    expect(reply('iv-zavrsni').evidenceEntries?.some((e) => e.checkId === 'font')).toBe(true);
+    expect(reply('iv-zavrsni').evidenceEntries?.some((e) => e.checkId === 'justify')).toBe(false);
+    expect(reply('vss-diplomski').evidenceEntries).toBeUndefined();
+    expect(JSON.stringify(reply('simet-zavrsni').evidenceEntries)).not.toMatch(/jednostruki prored|30 stranica/i);
+  });
+
   it('commitani artefakt === ponovni izracun iz izvora (drift)', () => {
     const rebuilt = buildProfileRulesArtifact(verified, repairMap, sha256Hex, sourceIndex, evidenceIndex);
     expect(artifactText.trimEnd()).toBe(JSON.stringify(rebuilt));

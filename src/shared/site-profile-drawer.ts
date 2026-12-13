@@ -1,7 +1,9 @@
 import { ZAGREB_CATALOG } from '../catalog/catalog-loader';
+import { workTypeFromSlug } from '../title-pages/level-slugs';
 import rawWorkTypeLabels from '../../data/work-type-labels.json';
 import { safeStorageGet, safeStorageSet, STORAGE_KEYS } from './browser-storage';
-import { defaultWorkTypeForProgram, visibleProgramsForUnit } from '../ui/work-selection';
+
+import { programSelection } from '../catalog/program-selection';
 
 type Preferences = Record<string, unknown>;
 
@@ -13,7 +15,7 @@ function text(value: unknown): string {
 }
 
 function normalizeSearch(value: string): string {
-  return value.normalize('NFD').replace(/\p{M}/gu, '').toLocaleLowerCase('hr');
+  return value.normalize('NFD').replace(/\p{M}/gu, '').toLocaleLowerCase('hr').replace(/đ/g, 'd');
 }
 
 function preferences(): Preferences {
@@ -88,8 +90,12 @@ export function openSiteProfileDrawer(
   const saved = preferences();
   const url = new URL(doc.defaultView?.location.href ?? 'https://lekta.invalid/');
   const query = url.searchParams;
-  const savedUnit = text(saved.unit) || text(query.get('unit'));
-  const savedWorkType = text(saved.workType) || text(query.get('work'));
+  const requested = text(query.get('unit')).trim();
+  const savedUnit = institutions.some((inst) => inst.units.some((u) => u.id === requested)) ? requested : text(saved.unit);
+  const linkedWork = workTypeFromSlug(text(query.get('work')).trim());
+  const savedWorkType = linkedWork || (savedUnit === saved.unit ? text(saved.workType) : '');
+  let explicitWork = linkedWork ?? '';
+  workType.addEventListener('change', () => { explicitWork = workType.value; });
   let searchValue = '';
 
   institution.replaceChildren(
@@ -108,8 +114,10 @@ export function openSiteProfileDrawer(
       ? institutions.flatMap((owner) => owner.units.map((item) => ({ item, owner })))
       : selected ? selected.units.map((item) => ({ item, owner: selected })) : [];
     return candidates
-      .filter(({ item, owner }) => !searchValue || normalizeSearch(`${item.name} ${item.id} ${owner.name}`).includes(searchValue))
-      .sort((a, b) => a.item.name.localeCompare(b.item.name, 'hr') || a.owner.name.localeCompare(b.owner.name, 'hr'));
+      .filter(({ item, owner }) => searchValue.split(/\s+/).every((part) =>
+        normalizeSearch(`${item.name} ${item.id} ${owner.name}`).includes(part)))
+      .sort((a, b) => Number(b.item.id === searchValue) - Number(a.item.id === searchValue)
+        || a.item.name.localeCompare(b.item.name, 'hr') || a.owner.name.localeCompare(b.owner.name, 'hr'));
   };
   const fillUnits = (preferred = unit.value || savedUnit): void => {
     const visible = allVisibleUnits();
@@ -123,11 +131,13 @@ export function openSiteProfileDrawer(
     unit.disabled = visible.length === 0;
   };
 
+  let selection = programSelection();
   const fillPrograms = (preferred = program.value || text(saved.program)): void => {
     const pickedUnit = selectedInstitution()?.units.find((item) => item.id === unit.value);
-    const values = pickedUnit ? visibleProgramsForUnit([], pickedUnit) : [];
+    selection = programSelection(pickedUnit);
+    const values = selection.programs;
     program.replaceChildren(option(program, '', values.length ? 'Odaberi studij' : 'Odaberi fakultet za popis studija'), ...values.map((value) => option(program, value, value)));
-    program.value = values.includes(preferred) ? preferred : values[0] ?? '';
+    program.value = values.includes(preferred) ? preferred : values.length === 1 ? values[0] : '';
     program.disabled = !pickedUnit || values.length === 0;
   };
 
@@ -136,26 +146,26 @@ export function openSiteProfileDrawer(
     // Izričito spremljena (valjana) vrsta rada ima prednost; razinski default tek bez nje ili pri promjeni studija.
     const current = all.some(([key]) => key === preferred)
       ? preferred
-      : defaultWorkTypeForProgram(program.value, new Set(), preferred || 'graduate');
+      : selection.pick(program.value, preferred || 'graduate');
     workType.replaceChildren(...all.map(([key, label]) => option(workType, key, label)));
     workType.value = all.some(([key]) => key === current) ? current : all[0]?.[0] ?? '';
     workType.disabled = all.length === 0;
   };
 
   fillUnits(savedUnit);
-  fillPrograms(text(saved.program));
+  fillPrograms(saved.unit === savedUnit ? text(saved.program) : '');
   fillWorkTypes(savedWorkType);
 
-  institution.addEventListener('change', () => { fillUnits(''); fillPrograms(''); fillWorkTypes(''); });
+  institution.addEventListener('change', () => { fillUnits(''); fillPrograms(''); fillWorkTypes(explicitWork); });
   unit.addEventListener('change', () => {
     const owner = institutions.find((item) => item.units.some((entry) => entry.id === unit.value));
     if (owner) institution.value = owner.id;
-    fillPrograms(''); fillWorkTypes('');
+    fillPrograms(''); fillWorkTypes(explicitWork);
   });
-  program.addEventListener('change', () => { fillWorkTypes(''); });
+  program.addEventListener('change', () => { fillWorkTypes(explicitWork); });
   search.addEventListener('input', () => {
     searchValue = normalizeSearch(search.value.trim());
-    fillUnits(''); fillPrograms(''); fillWorkTypes('');
+    fillUnits(''); fillPrograms(''); fillWorkTypes(explicitWork);
   });
 
   const zatvori = (): void => dialog.close();

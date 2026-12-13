@@ -55,10 +55,22 @@ function fireChange(id: string, v: string) { const el = $(id); el.value = v; el.
 describe('naslovnica-page: kaskada ustanova/fakultet/studij ne ostavlja zastarjele vrijednosti (DOM)', () => {
   beforeAll(async () => {
     buildDom();
+    localStorage.setItem('lekta.preferences.v2', JSON.stringify({
+      unit: 'fpzg', program: 'Diplomski studij Politologija', workType: 'seminar',
+    }));
     await import('../src/tools/naslovnica-page'); // init() se okine na import (readyState !== loading)
     // Predlosci su LIJENO ucitani (perf split); eksplicitno pricekaj umjesto oslanjanja na
     // mikrotaskove izmedju testova (isti obrazac kao citat-page.dom.test.ts + faculty-styles).
     await ensureTemplatesHeavy();
+  });
+
+  it('izričit prijenos profila primjenjuje ustanovu, fakultet, studij i vrstu rada', () => {
+    expect($('#tp-unit').value).toBe('');
+    $('button[data-workspace-profile]').click();
+    expect($('#tp-unit').value).toBe('fpzg');
+    expect($('#tp-program').value).toBe('Diplomski studij Politologija');
+    expect($('#tp-worktype').value).toBe('seminar');
+    fireChange('#tp-institution', '');
   });
 
   it('naslijedena ustanova bez autora i naslova nije gotova naslovnica', async () => {

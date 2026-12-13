@@ -13,6 +13,8 @@
  *
  * Bez DOM-a i bez globalnog stanja, da ga harness moze zvati jednako kao UI.
  */
+import { TITLE_PAGE_MAX_PARAGRAPHS } from '../shared/cover-section';
+import type { TitlePageTemplate } from '../title-pages/template-schema';
 import type { RepairableItem } from './repair-panel';
 import {
   buildRepairableItems,
@@ -112,8 +114,27 @@ export function buildAllRepairableItems(input: RepairAssemblyInput): RepairableI
   const only = <T extends { violated?: boolean }>(items: T[]): T[] =>
     includeNonViolated ? items : items.filter((item) => item.violated !== false);
 
+  const template = titleTemplate as TitlePageTemplate | null;
+  const unit = r?.settings?.selectionIds?.unit || r?.selection?.unit || profile?.unitId;
+  const level = r?.settings?.workType || r?.selection?.workType || profile?.selection?.workType;
+  const sections = r?.details?.sections;
+  const end = sections?.[0]?.paragraphIndex;
+  // Kod posebnih službenih rubova bez razdvojene naslovnice nema sigurnog zajedničkog zahvata.
+  const sameTemplate = template?.status === 'verified' && template.provenance?.status === 'official'
+    && template.unitId === unit && (template.level === null || template.level === level);
+  // Sastavljeni profil nosi iznimku i kada predložak još nije učitan.
+  const officialMargins: Record<string, number> | undefined = sameTemplate ? template.marginsCm :
+    (!template && (!profile?.selection?.workType || profile.selection.workType === level) ? profile?.coverMarginsCm : undefined);
+  const protectShared = !!officialMargins && !(sections?.length > 1 && end > 0 && end <= TITLE_PAGE_MAX_PARAGRAPHS);
+  const items = buildRepairableItems(r?.checks || [], profile, entries, includeNonViolated ? { includeNonViolated: true } : {});
   return [
-    ...buildRepairableItems(r?.checks || [], profile, entries, includeNonViolated ? { includeNonViolated: true } : {}),
+    ...items.filter((item) => item.fixerId !== 'margins-fixer' || !protectShared ||
+      !Object.entries(officialMargins ?? {}).some(([side, target]) => {
+        const value = item.params[side];
+        return typeof value === 'number' && (item.params.minimum === true
+          ? target < value || (typeof item.params.maximum === 'number' && target > item.params.maximum)
+          : target !== value);
+      })),
     ...only(universalRepairableItems(r?.issues || [])),
     ...only(paragraphSpacingRepairableItem(r?.checks || [], profile, r)),
     ...only(pageNumberingRepairableItem(r, profile)),

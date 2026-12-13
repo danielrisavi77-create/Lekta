@@ -1058,7 +1058,7 @@
       {
         "ruleId": "algebra-diplomski--font",
         "fixerId": "font-fixer",
-        "label": "Font (predlozak, currency-rizik)",
+        "label": "Font · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "Times New Roman",
         "params": {
@@ -1077,7 +1077,7 @@
       {
         "ruleId": "algebra-diplomski--font-size",
         "fixerId": "font-fixer",
-        "label": "Velicina slova (predlozak, currency-rizik)",
+        "label": "Velicina slova · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "12 pt",
         "params": {
@@ -1096,7 +1096,7 @@
       {
         "ruleId": "algebra-diplomski--line-spacing",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored (predlozak, currency-rizik)",
+        "label": "Prored · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "prored 1,5",
         "params": {
@@ -1115,7 +1115,7 @@
       {
         "ruleId": "algebra-diplomski--justify",
         "fixerId": "alignment-fixer",
-        "label": "Poravnanje (predlozak, currency-rizik)",
+        "label": "Poravnanje · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "obostrano",
         "params": {
@@ -1134,7 +1134,7 @@
       {
         "ruleId": "algebra-diplomski--paper-size",
         "fixerId": "paper-size-fixer",
-        "label": "Format papira A4 (predlozak, currency-rizik)",
+        "label": "Format papira A4 · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "21 x 29,7 cm",
         "params": {
@@ -1154,7 +1154,7 @@
       {
         "ruleId": "algebra-diplomski--margins",
         "fixerId": "margins-fixer",
-        "label": "Margine (predlozak, currency-rizik)",
+        "label": "Margine · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "2,5 / 2,5 / 2,5 / 3 cm (gore/desno/dolje/lijevo)",
         "params": {
@@ -1208,7 +1208,7 @@
       {
         "ruleId": "algebra-diplomski-odnosi-s-javnoscu--font",
         "fixerId": "font-fixer",
-        "label": "Font (predlozak, currency-rizik)",
+        "label": "Font · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "Times New Roman",
         "params": {
@@ -1227,7 +1227,7 @@
       {
         "ruleId": "algebra-diplomski-odnosi-s-javnoscu--font-size",
         "fixerId": "font-fixer",
-        "label": "Velicina slova (predlozak, currency-rizik)",
+        "label": "Velicina slova · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "12 pt",
         "params": {
@@ -1246,7 +1246,7 @@
       {
         "ruleId": "algebra-diplomski-odnosi-s-javnoscu--line-spacing",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored (predlozak, currency-rizik)",
+        "label": "Prored · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "prored 1,5",
         "params": {
@@ -1265,7 +1265,7 @@
       {
         "ruleId": "algebra-diplomski-odnosi-s-javnoscu--justify",
         "fixerId": "alignment-fixer",
-        "label": "Poravnanje (predlozak, currency-rizik)",
+        "label": "Poravnanje · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "obostrano",
         "params": {
@@ -1284,7 +1284,7 @@
       {
         "ruleId": "algebra-diplomski-odnosi-s-javnoscu--paper-size",
         "fixerId": "paper-size-fixer",
-        "label": "Format papira A4 (predlozak, currency-rizik)",
+        "label": "Format papira A4 · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "21 x 29,7 cm",
         "params": {
@@ -1304,7 +1304,7 @@
       {
         "ruleId": "algebra-diplomski-odnosi-s-javnoscu--margins",
         "fixerId": "margins-fixer",
-        "label": "Margine (predlozak, currency-rizik)",
+        "label": "Margine · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "2,5 / 2,5 / 2,5 / 3 cm (gore/desno/dolje/lijevo)",
         "params": {
@@ -1358,7 +1358,7 @@
       {
         "ruleId": "algebra-specijalisticki--font",
         "fixerId": "font-fixer",
-        "label": "Font (predlozak, currency-rizik)",
+        "label": "Font · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "Times New Roman",
         "params": {
@@ -1377,7 +1377,7 @@
       {
         "ruleId": "algebra-specijalisticki--font-size",
         "fixerId": "font-fixer",
-        "label": "Velicina slova (predlozak, currency-rizik)",
+        "label": "Velicina slova · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "12 pt",
         "params": {
@@ -1396,7 +1396,7 @@
       {
         "ruleId": "algebra-specijalisticki--line-spacing",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored (predlozak, currency-rizik)",
+        "label": "Prored · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "prored 1,5",
         "params": {
@@ -1415,7 +1415,7 @@
       {
         "ruleId": "algebra-specijalisticki--justify",
         "fixerId": "alignment-fixer",
-        "label": "Poravnanje (predlozak, currency-rizik)",
+        "label": "Poravnanje · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "obostrano",
         "params": {
@@ -1434,7 +1434,7 @@
       {
         "ruleId": "algebra-specijalisticki--paper-size",
         "fixerId": "paper-size-fixer",
-        "label": "Format papira A4 (predlozak, currency-rizik)",
+        "label": "Format papira A4 · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "21 x 29,7 cm",
         "params": {
@@ -1454,7 +1454,7 @@
       {
         "ruleId": "algebra-specijalisticki--margins",
         "fixerId": "margins-fixer",
-        "label": "Margine (predlozak, currency-rizik)",
+        "label": "Margine · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "2,5 / 2,5 / 2,5 / 3 cm (gore/desno/dolje/lijevo)",
         "params": {
@@ -1508,7 +1508,7 @@
       {
         "ruleId": "algebra-zavrsni--font",
         "fixerId": "font-fixer",
-        "label": "Font (predlozak, currency-rizik)",
+        "label": "Font · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "Times New Roman",
         "params": {
@@ -1527,7 +1527,7 @@
       {
         "ruleId": "algebra-zavrsni--font-size",
         "fixerId": "font-fixer",
-        "label": "Velicina slova (predlozak, currency-rizik)",
+        "label": "Velicina slova · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "12 pt",
         "params": {
@@ -1546,7 +1546,7 @@
       {
         "ruleId": "algebra-zavrsni--line-spacing",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored (predlozak, currency-rizik)",
+        "label": "Prored · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "prored 1,5",
         "params": {
@@ -1565,7 +1565,7 @@
       {
         "ruleId": "algebra-zavrsni--justify",
         "fixerId": "alignment-fixer",
-        "label": "Poravnanje (predlozak, currency-rizik)",
+        "label": "Poravnanje · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "obostrano",
         "params": {
@@ -1584,7 +1584,7 @@
       {
         "ruleId": "algebra-zavrsni--paper-size",
         "fixerId": "paper-size-fixer",
-        "label": "Format papira A4 (predlozak, currency-rizik)",
+        "label": "Format papira A4 · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "21 x 29,7 cm",
         "params": {
@@ -1604,7 +1604,7 @@
       {
         "ruleId": "algebra-zavrsni--margins",
         "fixerId": "margins-fixer",
-        "label": "Margine (predlozak, currency-rizik)",
+        "label": "Margine · samo ako koristite diplomski predložak iz 2017.",
         "scope": "profil",
         "target": "2,5 / 2,5 / 2,5 / 3 cm (gore/desno/dolje/lijevo)",
         "params": {
@@ -1658,7 +1658,7 @@
       {
         "ruleId": "alu-diplomski--font-size",
         "fixerId": "font-fixer",
-        "label": "Velicina slova (pisano obrazlozenje)",
+        "label": "Veličina slova samo za pisano obrazloženje na Slikarskom odsjeku",
         "scope": "profil",
         "target": "12 pt",
         "params": {
@@ -1671,26 +1671,6 @@
           "url": "https://www.alu.unizg.hr//alu/cms/upload/dokumenti/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf"
         },
         "sourcePage": "Clanak 32. (Slikarski odsjek)",
-        "authority": "binding",
-        "lastVerified": "2026-07-02"
-      },
-      {
-        "ruleId": "alu-diplomski--paper-size",
-        "fixerId": "paper-size-fixer",
-        "label": "Format papira (pisano obrazlozenje)",
-        "scope": "profil",
-        "target": "21 x 29,7 cm",
-        "params": {
-          "w": 21,
-          "h": 29.7
-        },
-        "recommended": true,
-        "source": {
-          "id": "alu-pravilnik-diplomski-2014",
-          "title": "Pravilnik o diplomskom radu i diplomskom ispitu (Akademija likovnih umjetnosti, 2014)",
-          "url": "https://www.alu.unizg.hr//alu/cms/upload/dokumenti/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf"
-        },
-        "sourcePage": "Clanak 39. (Kiparski odsjek)",
         "authority": "binding",
         "lastVerified": "2026-07-02"
       },
@@ -2779,26 +2759,6 @@
       "graduate"
     ],
     "items": [
-      {
-        "ruleId": "arh-diplomski--paper-size",
-        "fixerId": "paper-size-fixer",
-        "label": "Format knjizice (A3) i izlozbenog postera (A0)",
-        "scope": "profil",
-        "target": "29,7 x 42 cm",
-        "params": {
-          "w": 29.7,
-          "h": 42
-        },
-        "recommended": true,
-        "source": {
-          "id": "arh-pravilnik-diplomski-2013",
-          "title": "Pravilnik o diplomskom radu Arhitektonskog fakulteta Sveucilista u Zagrebu na diplomskom studiju arhitekture i urbanizma (ak.god. 2012./2013.)",
-          "url": "https://www.arhitekt.hr/files/file/javni-dokumenti/Pravilnik%20o%20diplomskom%20radu.pdf"
-        },
-        "sourcePage": "clanak 16.",
-        "authority": "program-page",
-        "lastVerified": "2026-07-02"
-      },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
         "fixerId": "submission-metadata-fixer",
@@ -4192,9 +4152,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -5868,9 +5828,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -9101,47 +9061,6 @@
         "lastVerified": "2026-07-02"
       },
       {
-        "ruleId": "fer-diplomski--line-spacing",
-        "fixerId": "line-spacing-fixer",
-        "label": "Prored",
-        "scope": "profil",
-        "target": "prored 1,2",
-        "params": {
-          "multiplier": 1.2
-        },
-        "recommended": true,
-        "source": {
-          "id": "fer-upute-diplomski-zemris",
-          "title": "Upute za izradu diplomskog rada (FER, ZEMRIS, Leonardo Jelenkovic, 2013)",
-          "url": "https://www.zemris.fer.hr/~leonardo/studenti/Upute_za_izradu_rada.pdf"
-        },
-        "sourcePage": "odjeljak 3.3. Tekst poglavlja",
-        "authority": "general",
-        "lastVerified": "2026-07-02"
-      },
-      {
-        "ruleId": "fer-diplomski--margins",
-        "fixerId": "margins-fixer",
-        "label": "Margine",
-        "scope": "profil",
-        "target": "2,5 / 2,5 / 2,5 / 3 cm (gore/desno/dolje/lijevo)",
-        "params": {
-          "top": 2.5,
-          "bottom": 2.5,
-          "left": 3,
-          "right": 2.5
-        },
-        "recommended": true,
-        "source": {
-          "id": "fer-upute-diplomski-zemris",
-          "title": "Upute za izradu diplomskog rada (FER, ZEMRIS, Leonardo Jelenkovic, 2013)",
-          "url": "https://www.zemris.fer.hr/~leonardo/studenti/Upute_za_izradu_rada.pdf"
-        },
-        "sourcePage": "odjeljak 3.1. Format stranice",
-        "authority": "general",
-        "lastVerified": "2026-07-02"
-      },
-      {
         "ruleId": "cross-file-submission-consistency-assisted",
         "fixerId": "submission-metadata-fixer",
         "label": "Usklađivanje predajnog paketa",
@@ -9396,47 +9315,6 @@
           "url": "https://www.zemris.fer.hr/~leonardo/studenti/Upute_za_izradu_rada.pdf"
         },
         "sourcePage": "odjeljak 3.3. Tekst poglavlja",
-        "authority": "general",
-        "lastVerified": "2026-07-02"
-      },
-      {
-        "ruleId": "fer-zavrsni--line-spacing",
-        "fixerId": "line-spacing-fixer",
-        "label": "Prored",
-        "scope": "profil",
-        "target": "prored 1,2",
-        "params": {
-          "multiplier": 1.2
-        },
-        "recommended": true,
-        "source": {
-          "id": "fer-upute-diplomski-zemris",
-          "title": "Upute za izradu diplomskog rada (FER, ZEMRIS, Leonardo Jelenkovic, 2013)",
-          "url": "https://www.zemris.fer.hr/~leonardo/studenti/Upute_za_izradu_rada.pdf"
-        },
-        "sourcePage": "odjeljak 3.3. Tekst poglavlja",
-        "authority": "general",
-        "lastVerified": "2026-07-02"
-      },
-      {
-        "ruleId": "fer-zavrsni--margins",
-        "fixerId": "margins-fixer",
-        "label": "Margine",
-        "scope": "profil",
-        "target": "2,5 / 2,5 / 2,5 / 3 cm (gore/desno/dolje/lijevo)",
-        "params": {
-          "top": 2.5,
-          "bottom": 2.5,
-          "left": 3,
-          "right": 2.5
-        },
-        "recommended": true,
-        "source": {
-          "id": "fer-upute-diplomski-zemris",
-          "title": "Upute za izradu diplomskog rada (FER, ZEMRIS, Leonardo Jelenkovic, 2013)",
-          "url": "https://www.zemris.fer.hr/~leonardo/studenti/Upute_za_izradu_rada.pdf"
-        },
-        "sourcePage": "odjeljak 3.1. Format stranice",
         "authority": "general",
         "lastVerified": "2026-07-02"
       },
@@ -10363,9 +10241,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "toc-field-universal",
@@ -12869,9 +12747,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -15195,9 +15073,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -18014,9 +17892,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -18625,9 +18503,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -20115,9 +19993,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -22094,7 +21972,7 @@
       {
         "ruleId": "fsb-diplomski--font-size",
         "fixerId": "font-fixer",
-        "label": "Velicina slova",
+        "label": "Velicina slova · Katedra za preradu polimera",
         "scope": "profil",
         "target": "12 pt",
         "params": {
@@ -22113,7 +21991,7 @@
       {
         "ruleId": "fsb-diplomski--font",
         "fixerId": "font-fixer",
-        "label": "Vrsta slova",
+        "label": "Vrsta slova · Katedra za preradu polimera",
         "scope": "profil",
         "target": "Times New Roman ili Arial",
         "params": {
@@ -22136,7 +22014,7 @@
       {
         "ruleId": "fsb-diplomski--line-spacing",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored",
+        "label": "Prored · Katedra za preradu polimera",
         "scope": "profil",
         "target": "prored 1,5",
         "params": {
@@ -22149,28 +22027,6 @@
           "url": "https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc"
         },
         "sourcePage": "odjeljak Fontovi",
-        "authority": "general",
-        "lastVerified": "2026-07-02"
-      },
-      {
-        "ruleId": "fsb-diplomski--margins",
-        "fixerId": "margins-fixer",
-        "label": "Margine",
-        "scope": "profil",
-        "target": "2 / 2 / 2 / 2,5 cm (gore/desno/dolje/lijevo)",
-        "params": {
-          "top": 2,
-          "bottom": 2,
-          "left": 2.5,
-          "right": 2
-        },
-        "recommended": true,
-        "source": {
-          "id": "fsb-upute-radovi-2020",
-          "title": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)",
-          "url": "https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc"
-        },
-        "sourcePage": "odjeljak Obrojcavanje stranica, margine",
         "authority": "general",
         "lastVerified": "2026-07-02"
       },
@@ -22319,7 +22175,7 @@
       {
         "ruleId": "fsb-opci-akademski-rad--font",
         "fixerId": "font-fixer",
-        "label": "Font (preporuka)",
+        "label": "Font · Katedra za preradu polimera",
         "scope": "profil",
         "target": "Times New Roman ili Arial",
         "params": {
@@ -22342,7 +22198,7 @@
       {
         "ruleId": "fsb-opci-akademski-rad--font-size",
         "fixerId": "font-fixer",
-        "label": "Velicina slova (preporuka)",
+        "label": "Velicina slova · Katedra za preradu polimera",
         "scope": "profil",
         "target": "12 pt",
         "params": {
@@ -22361,7 +22217,7 @@
       {
         "ruleId": "fsb-opci-akademski-rad--line-spacing",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored (preporuka)",
+        "label": "Prored · Katedra za preradu polimera",
         "scope": "profil",
         "target": "prored 1,5",
         "params": {
@@ -22380,7 +22236,7 @@
       {
         "ruleId": "fsb-opci-akademski-rad--justify",
         "fixerId": "alignment-fixer",
-        "label": "Poravnanje (preporuka)",
+        "label": "Poravnanje · Katedra za preradu polimera",
         "scope": "profil",
         "target": "obostrano",
         "params": {
@@ -22399,7 +22255,7 @@
       {
         "ruleId": "fsb-opci-akademski-rad--margins",
         "fixerId": "margins-fixer",
-        "label": "Margine (lijeva 2,5cm) (preporuka)",
+        "label": "Margine · Katedra za preradu polimera",
         "scope": "profil",
         "target": "2 / 2 / 2 / 2,5 cm (gore/desno/dolje/lijevo)",
         "params": {
@@ -22647,7 +22503,7 @@
       {
         "ruleId": "fsb-zavrsni--font-size",
         "fixerId": "font-fixer",
-        "label": "Velicina slova",
+        "label": "Velicina slova · Katedra za preradu polimera",
         "scope": "profil",
         "target": "12 pt",
         "params": {
@@ -22666,7 +22522,7 @@
       {
         "ruleId": "fsb-zavrsni--font",
         "fixerId": "font-fixer",
-        "label": "Vrsta slova",
+        "label": "Vrsta slova · Katedra za preradu polimera",
         "scope": "profil",
         "target": "Times New Roman ili Arial",
         "params": {
@@ -22689,7 +22545,7 @@
       {
         "ruleId": "fsb-zavrsni--line-spacing",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored",
+        "label": "Prored · Katedra za preradu polimera",
         "scope": "profil",
         "target": "prored 1,5",
         "params": {
@@ -22702,28 +22558,6 @@
           "url": "https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc"
         },
         "sourcePage": "odjeljak Fontovi",
-        "authority": "general",
-        "lastVerified": "2026-07-02"
-      },
-      {
-        "ruleId": "fsb-zavrsni--margins",
-        "fixerId": "margins-fixer",
-        "label": "Margine",
-        "scope": "profil",
-        "target": "2 / 2 / 2 / 2,5 cm (gore/desno/dolje/lijevo)",
-        "params": {
-          "top": 2,
-          "bottom": 2,
-          "left": 2.5,
-          "right": 2
-        },
-        "recommended": true,
-        "source": {
-          "id": "fsb-upute-radovi-2020",
-          "title": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)",
-          "url": "https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc"
-        },
-        "sourcePage": "odjeljak Obrojcavanje stranica, margine",
         "authority": "general",
         "lastVerified": "2026-07-02"
       },
@@ -23675,9 +23509,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -23792,9 +23626,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -23931,9 +23765,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -24606,9 +24440,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -25836,9 +25670,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -28254,9 +28088,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -30880,9 +30714,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "toc-field-universal",
@@ -32590,15 +32424,16 @@
       {
         "ruleId": "mvi-diplomski--margins",
         "fixerId": "margins-fixer",
-        "label": "Margine (najmanje 2,5 cm; izvor ima i gornju granicu 3,5 cm)",
+        "label": "Margine od 2,5 do 3,5 cm",
         "scope": "profil",
-        "target": "najmanje 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo)",
+        "target": "od 2,5 do 3,5 cm",
         "params": {
           "top": 2.5,
           "right": 2.5,
           "bottom": 2.5,
           "left": 2.5,
-          "minimum": true
+          "minimum": true,
+          "maximum": 3.5
         },
         "source": {
           "id": "mvi-upute-pismeni-radovi-2025",
@@ -32735,15 +32570,16 @@
       {
         "ruleId": "mvi-prijediplomski--margins",
         "fixerId": "margins-fixer",
-        "label": "Margine (najmanje 2,5 cm; izvor ima i gornju granicu 3,5 cm)",
+        "label": "Margine od 2,5 do 3,5 cm",
         "scope": "profil",
-        "target": "najmanje 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo)",
+        "target": "od 2,5 do 3,5 cm",
         "params": {
           "top": 2.5,
           "right": 2.5,
           "bottom": 2.5,
           "left": 2.5,
-          "minimum": true
+          "minimum": true,
+          "maximum": 3.5
         },
         "source": {
           "id": "mvi-upute-pismeni-radovi-2025",
@@ -32880,15 +32716,16 @@
       {
         "ruleId": "mvi-seminarski--margins",
         "fixerId": "margins-fixer",
-        "label": "Margine (najmanje 2,5 cm; izvor ima i gornju granicu 3,5 cm)",
+        "label": "Margine od 2,5 do 3,5 cm",
         "scope": "profil",
-        "target": "najmanje 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo)",
+        "target": "od 2,5 do 3,5 cm",
         "params": {
           "top": 2.5,
           "right": 2.5,
           "bottom": 2.5,
           "left": 2.5,
-          "minimum": true
+          "minimum": true,
+          "maximum": 3.5
         },
         "source": {
           "id": "mvi-upute-pismeni-radovi-2025",
@@ -34004,9 +33841,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -34610,9 +34447,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -34727,9 +34564,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -35318,9 +35155,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -35411,9 +35248,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -37079,9 +36916,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "toc-field-universal",
@@ -37665,9 +37502,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "toc-field-universal",
@@ -37857,9 +37694,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "toc-field-universal",
@@ -38635,9 +38472,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -39752,9 +39589,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -40104,9 +39941,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -41076,24 +40913,6 @@
         "target": "12 pt",
         "params": {
           "fontSizePt": 12
-        },
-        "source": {
-          "id": "simet-pravilnik-studiranje",
-          "title": "Pravilnik o studiranju na preddiplomskim studijima i diplomskom studiju Metalurskog fakulteta (Prilog II: Naputak o zavrsnom radu)",
-          "url": "https://arhiva.simet.hr/vidik.simet.hr/simet/hr/nastava/osnovna-pravila-studiranja/pravilnik-o-studiranju/Pravilnik%20o%20studiranju%20na%20preddiplomskim%20i%20diplomskom%20studiju%20Metalurskog%20fakulteta.pdf"
-        },
-        "sourcePage": "Prilog II, t.6 Izgled teksta (str. 45)",
-        "authority": "program-page",
-        "lastVerified": "2026-07-16"
-      },
-      {
-        "ruleId": "simet-zavrsni--line-spacing",
-        "fixerId": "line-spacing-fixer",
-        "label": "Prored (jednostruki)",
-        "scope": "profil",
-        "target": "prored 1",
-        "params": {
-          "multiplier": 1
         },
         "source": {
           "id": "simet-pravilnik-studiranje",
@@ -42131,9 +41950,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -46467,6 +46286,7 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -46497,12 +46317,13 @@
       {
         "ruleId": "unisb-btho-diplomski--line-spacing",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored (jednostruki)",
+        "label": "Prored",
         "scope": "profil",
         "target": "prored 1",
         "params": {
           "multiplier": 1
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -46574,6 +46395,7 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -46604,12 +46426,13 @@
       {
         "ruleId": "unisb-btho-zavrsni--line-spacing",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored (jednostruki)",
+        "label": "Prored",
         "scope": "profil",
         "target": "prored 1",
         "params": {
           "multiplier": 1
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -46681,6 +46504,7 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -46711,12 +46535,13 @@
       {
         "ruleId": "unisb-odhz-diplomski--line-spacing",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored (jednostruki)",
+        "label": "Prored",
         "scope": "profil",
         "target": "prored 1",
         "params": {
           "multiplier": 1
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -46788,6 +46613,7 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -46818,12 +46644,13 @@
       {
         "ruleId": "unisb-odhz-zavrsni--line-spacing",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored (jednostruki)",
+        "label": "Prored",
         "scope": "profil",
         "target": "prored 1",
         "params": {
           "multiplier": 1
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -46895,6 +46722,7 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -46925,12 +46753,13 @@
       {
         "ruleId": "unisb-sfsb-diplomski--line-spacing",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored (jednostruki)",
+        "label": "Prored",
         "scope": "profil",
         "target": "prored 1",
         "params": {
           "multiplier": 1
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -47002,6 +46831,7 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -47032,12 +46862,13 @@
       {
         "ruleId": "unisb-sfsb-zavrsni--line-spacing",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored (jednostruki)",
+        "label": "Prored",
         "scope": "profil",
         "target": "prored 1",
         "params": {
           "multiplier": 1
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -47109,6 +46940,7 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -47139,12 +46971,13 @@
       {
         "ruleId": "unisb-teho-diplomski--line-spacing",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored (jednostruki)",
+        "label": "Prored",
         "scope": "profil",
         "target": "prored 1",
         "params": {
           "multiplier": 1
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -47216,6 +47049,7 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -47246,12 +47080,13 @@
       {
         "ruleId": "unisb-teho-zavrsni--line-spacing",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored (jednostruki)",
+        "label": "Prored",
         "scope": "profil",
         "target": "prored 1",
         "params": {
           "multiplier": 1
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -48136,63 +47971,6 @@
     ],
     "items": [
       {
-        "ruleId": "unizd-filozofija-diplomski--font",
-        "fixerId": "font-fixer",
-        "label": "Font (preporuka)",
-        "scope": "profil",
-        "target": "Times New Roman",
-        "params": {
-          "fontName": "Times New Roman"
-        },
-        "recommended": true,
-        "source": {
-          "id": "unizd-filozofija-preporuke-diplomski",
-          "title": "Preporuke Strucnog vijeca Odjela za filozofiju o izgledu i opsegu diplomskog rada",
-          "url": "https://filozofija.unizd.hr/novosti/upute-za-izradu-diplomskog-rada"
-        },
-        "sourcePage": "Preporuke Strucnog vijeca (diplomski)",
-        "authority": "program-page",
-        "lastVerified": "2026-07-28"
-      },
-      {
-        "ruleId": "unizd-filozofija-diplomski--font-size",
-        "fixerId": "font-fixer",
-        "label": "Velicina slova (preporuka)",
-        "scope": "profil",
-        "target": "12 pt",
-        "params": {
-          "fontSizePt": 12
-        },
-        "recommended": true,
-        "source": {
-          "id": "unizd-filozofija-preporuke-diplomski",
-          "title": "Preporuke Strucnog vijeca Odjela za filozofiju o izgledu i opsegu diplomskog rada",
-          "url": "https://filozofija.unizd.hr/novosti/upute-za-izradu-diplomskog-rada"
-        },
-        "sourcePage": "Preporuke Strucnog vijeca (diplomski)",
-        "authority": "program-page",
-        "lastVerified": "2026-07-28"
-      },
-      {
-        "ruleId": "unizd-filozofija-diplomski--line-spacing",
-        "fixerId": "line-spacing-fixer",
-        "label": "Prored (preporuka)",
-        "scope": "profil",
-        "target": "prored 1,5",
-        "params": {
-          "multiplier": 1.5
-        },
-        "recommended": true,
-        "source": {
-          "id": "unizd-filozofija-preporuke-diplomski",
-          "title": "Preporuke Strucnog vijeca Odjela za filozofiju o izgledu i opsegu diplomskog rada",
-          "url": "https://filozofija.unizd.hr/novosti/upute-za-izradu-diplomskog-rada"
-        },
-        "sourcePage": "Preporuke Strucnog vijeca (diplomski)",
-        "authority": "program-page",
-        "lastVerified": "2026-07-28"
-      },
-      {
         "ruleId": "cross-file-submission-consistency-assisted",
         "fixerId": "submission-metadata-fixer",
         "label": "Usklađivanje predajnog paketa",
@@ -48224,63 +48002,6 @@
       "final"
     ],
     "items": [
-      {
-        "ruleId": "unizd-filozofija-zavrsni--font",
-        "fixerId": "font-fixer",
-        "label": "Font (preporuka)",
-        "scope": "profil",
-        "target": "Times New Roman",
-        "params": {
-          "fontName": "Times New Roman"
-        },
-        "recommended": true,
-        "source": {
-          "id": "unizd-filozofija-preporuke-zavrsni",
-          "title": "Preporuke Strucnog vijeca Odjela za filozofiju o izgledu i opsegu zavrsnog rada",
-          "url": "https://filozofija.unizd.hr/novosti/upute-za-izradu-zavrsnog-rada"
-        },
-        "sourcePage": "Preporuke Strucnog vijeca (zavrsni)",
-        "authority": "program-page",
-        "lastVerified": "2026-07-28"
-      },
-      {
-        "ruleId": "unizd-filozofija-zavrsni--font-size",
-        "fixerId": "font-fixer",
-        "label": "Velicina slova (preporuka)",
-        "scope": "profil",
-        "target": "12 pt",
-        "params": {
-          "fontSizePt": 12
-        },
-        "recommended": true,
-        "source": {
-          "id": "unizd-filozofija-preporuke-zavrsni",
-          "title": "Preporuke Strucnog vijeca Odjela za filozofiju o izgledu i opsegu zavrsnog rada",
-          "url": "https://filozofija.unizd.hr/novosti/upute-za-izradu-zavrsnog-rada"
-        },
-        "sourcePage": "Preporuke Strucnog vijeca (zavrsni)",
-        "authority": "program-page",
-        "lastVerified": "2026-07-28"
-      },
-      {
-        "ruleId": "unizd-filozofija-zavrsni--line-spacing",
-        "fixerId": "line-spacing-fixer",
-        "label": "Prored (preporuka)",
-        "scope": "profil",
-        "target": "prored 1,5",
-        "params": {
-          "multiplier": 1.5
-        },
-        "recommended": true,
-        "source": {
-          "id": "unizd-filozofija-preporuke-zavrsni",
-          "title": "Preporuke Strucnog vijeca Odjela za filozofiju o izgledu i opsegu zavrsnog rada",
-          "url": "https://filozofija.unizd.hr/novosti/upute-za-izradu-zavrsnog-rada"
-        },
-        "sourcePage": "Preporuke Strucnog vijeca (zavrsni)",
-        "authority": "program-page",
-        "lastVerified": "2026-07-28"
-      },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
         "fixerId": "submission-metadata-fixer",
@@ -48524,9 +48245,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -51041,63 +50762,6 @@
       "graduate"
     ],
     "items": [
-      {
-        "ruleId": "unizd-talijanistika-diplomski--font",
-        "fixerId": "font-fixer",
-        "label": "Font (preporuka)",
-        "scope": "profil",
-        "target": "Times New Roman",
-        "params": {
-          "fontName": "Times New Roman"
-        },
-        "recommended": true,
-        "source": {
-          "id": "unizd-talijanistika-stranica",
-          "title": "Diplomski rad (stranica studija talijanistike)",
-          "url": "https://talijanistika.unizd.hr/studij/diplomski-rad"
-        },
-        "sourcePage": "Stranica \"diplomski-rad\"",
-        "authority": "program-page",
-        "lastVerified": "2026-07-28"
-      },
-      {
-        "ruleId": "unizd-talijanistika-diplomski--font-size",
-        "fixerId": "font-fixer",
-        "label": "Velicina slova (preporuka)",
-        "scope": "profil",
-        "target": "12 pt",
-        "params": {
-          "fontSizePt": 12
-        },
-        "recommended": true,
-        "source": {
-          "id": "unizd-talijanistika-stranica",
-          "title": "Diplomski rad (stranica studija talijanistike)",
-          "url": "https://talijanistika.unizd.hr/studij/diplomski-rad"
-        },
-        "sourcePage": "Stranica \"diplomski-rad\"",
-        "authority": "program-page",
-        "lastVerified": "2026-07-28"
-      },
-      {
-        "ruleId": "unizd-talijanistika-diplomski--line-spacing",
-        "fixerId": "line-spacing-fixer",
-        "label": "Prored (preporuka)",
-        "scope": "profil",
-        "target": "prored 1,5",
-        "params": {
-          "multiplier": 1.5
-        },
-        "recommended": true,
-        "source": {
-          "id": "unizd-talijanistika-stranica",
-          "title": "Diplomski rad (stranica studija talijanistike)",
-          "url": "https://talijanistika.unizd.hr/studij/diplomski-rad"
-        },
-        "sourcePage": "Stranica \"diplomski-rad\"",
-        "authority": "program-page",
-        "lastVerified": "2026-07-28"
-      },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
         "fixerId": "submission-metadata-fixer",
@@ -56589,9 +56253,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -56725,9 +56389,9 @@
         "fixerId": "page-numbering-fixer / section-insert-fixer",
         "label": "Numeriranje stranica od Uvoda",
         "scope": "profil",
-        "target": "prednji listovi rimski, glavni tekst arapski od 1, broj right",
+        "target": "Početak od 1 samo u sekciji Uvoda",
         "params": {},
-        "condition": "Uvod je prepoznat. Kad prijelom sekcije vec pada tocno na Uvod, postavlja se numeriranje nad postojecim sekcijama; kad prijeloma nema (jednosekcijski rad), umece se prijelom, uz izricitu potvrdu mjesta."
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",

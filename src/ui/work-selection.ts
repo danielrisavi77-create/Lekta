@@ -9,6 +9,10 @@
  * pravila odluke.
  */
 
+import { detectTitleWorkTypeMarker } from '../report/work-title';
+import { programNames } from '../catalog/program-names';
+export { FALLBACK_PROGRAM } from '../catalog/program-names';
+
 /** Vrsta rada koju profil moze imati (WORK_TYPE_LABELS kljucevi u app.ts). */
 export type WorkType = 'seminar' | 'final' | 'graduate' | 'specialist' | 'doctoral' | 'article' | 'project';
 
@@ -93,12 +97,20 @@ export function isWorkTypeLocked(exact: Set<WorkType>): boolean {
  */
 const LEVEL_DEFAULT_RULES: readonly (readonly [WorkType, RegExp])[] = [
   ['doctoral', /doktor/i],
+  ['graduate', /specijalisti[čc]ki diplomski stru[čc]ni/i],
   ['specialist', /specijalist/i],
   ['graduate', /integrirani/i],
   ['seminar', /prijediplomski|preddiplomski|prvostupni/i],
-  ['graduate', /diplomski/i],
+  ['graduate', /\bdiplomski/i],
 ];
 export function defaultWorkTypeForProgram(program: string, exact: Set<WorkType>, current: string): string {
+  // Npr. 'Specijalistički diplomski stručni studij (seminarski rad)'.
+  // Naziv rada je jači signal od razine studija.
+  const explicit = detectTitleWorkTypeMarker(program);
+  if (explicit && (!exact.size || exact.has(explicit))) return explicit;
+  if (exact.size === 1 && !/prijediplomski|preddiplomski|prvostupni/i.test(program)) {
+    return pickWorkType(exact, current);
+  }
   for (const [wt, re] of LEVEL_DEFAULT_RULES) if (re.test(program)) return wt;
   return pickWorkType(exact, current);
 }
@@ -164,9 +176,6 @@ export interface RoutableProfile extends ProfileLike {
   variant?: string;
 }
 
-/** Zamjena za jedinicu bez ijednog programa u katalogu. */
-export const FALLBACK_PROGRAM = 'Opći profil ustanove';
-
 /**
  * Programi koje carobnjak stvarno ponudi za jedinicu, tocno kako ih renderira populatePrograms():
  * krovni "Opći ..." unos se skriva kad SVAKI konkretan studij vec ima vlastiti profil (inace bi
@@ -179,7 +188,7 @@ export const FALLBACK_PROGRAM = 'Opći profil ustanove';
  * nijedan student ga ne moze odabrati.
  */
 export function visibleProgramsForUnit(registry: RoutableProfile[], unit: UnitLike): string[] {
-  const programs = unit.programs?.length ? unit.programs : [FALLBACK_PROGRAM];
+  const programs = programNames(unit);
   const specific = programs.filter((p) => !/^Opći/.test(p));
   const allSpecificCovered =
     specific.length > 0 &&

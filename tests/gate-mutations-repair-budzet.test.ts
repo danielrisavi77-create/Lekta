@@ -9,7 +9,8 @@
  */
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { fakeAdmin, writeOp, type FakeCall, type FakeResult } from './helpers/fake-supabase';
-import { repairBudgetProblems, type BudgetHarness } from './helpers/repair-budget-handler';
+import { buildRepairMeta } from '../src/report/repair-client';
+import { repairBudgetProblems, tinyDocx, type BudgetHarness } from './helpers/repair-budget-handler';
 
 const state = vi.hoisted(() => ({
   calls: [] as { table: string; ops: { op: string; args: unknown[] }[] }[],
@@ -66,12 +67,32 @@ async function freshHarness(): Promise<BudgetHarness> {
 }
 
 afterEach(() => {
+  vi.doUnmock('../src/repair/param-authority.ts');
   vi.doUnmock('../src/repair/docx-budget.ts');
   vi.doUnmock('../supabase/functions/repair-docx/attempt-cap.ts');
   vi.resetModules();
 });
 
 describe('mutacije: granice recepta i povrat pokusaja u repair-docx', () => {
+  it('otkriva izvršavanje povučenog pravila iz stare analize', async () => {
+    const meta = buildRepairMeta({
+      workType: 'diplomski', profileRef: 'fer-diplomski', confirmedMismatch: true, sourceCheckSeparate: true,
+      requests: [{ ruleId: 'fer-diplomski--margins', fixerId: 'margins-fixer', params: { left: 3 } }],
+    });
+    const check = async () => {
+      const h = await freshHarness();
+      const before = h.applyCount();
+      const response = await h.post(meta, await tinyDocx());
+      return [response.status, h.applyCount() - before];
+    };
+    expect(await check()).toEqual([422, 0]);
+    vi.doMock('../src/repair/param-authority.ts', async (orig) => ({
+      ...(await orig<typeof import('../src/repair/param-authority.ts')>()),
+      staleFormattingRequest: () => false,
+    }));
+    expect(await check()).toEqual([200, 1]);
+  });
+
   it('MUTANT "ravna granica": paramsWithinBudget ignorira fixer i svima daje 16 KB', async () => {
     // Stvaran kvar koji imitira: do 2026-12-09 je svaki zahtjev imao 16 KB, pa je efos dobivao 400.
     vi.doMock('../src/repair/docx-budget.ts', async (orig) => {

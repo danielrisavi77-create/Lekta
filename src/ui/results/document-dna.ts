@@ -101,7 +101,7 @@ export function documentDnaHtml(model: DocumentDnaModel): string {
     notes.push(`${n} ${pluralHr(n, ['nalaz nema', 'nalaza nema', 'nalaza nema'])} pouzdanu lokaciju u dokumentu.`);
   }
   if (model.provisional) {
-    notes.push('Profil nije potvrđen, pa su ovo moguća odstupanja, ne potvrđeni zahtjevi.');
+    notes.push('Dio izvora pravila treba potvrditi. Provjeri moguća odstupanja u uputama fakulteta.');
   }
 
   const scale = `<div class="dna__scale" aria-hidden="true"><span>1</span><span>${model.totalParagraphs} odlomaka</span></div>`;

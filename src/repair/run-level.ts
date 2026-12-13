@@ -45,11 +45,15 @@
 // Sve izvan ciljanih atributa ostaje bajt-identicno (isti regex-patch pristup
 // kao xml-patch.ts, bez DOM round-tripa).
 
+import { normalize } from '../utils/helpers.ts';
 import { floatingLayoutRanges, insideFloatingLayout } from './floating-layout-zone.ts';
 
 export interface RunLevelOptions {
   /** Ukloni w:ascii/w:hAnsi(+Theme) override-e fonta u runovima. */
   stripFontName?: boolean;
+  /** Vec dopustene izravne vrijednosti ne smiju nestati zbog druge dominante. */
+  keepFontNames?: readonly string[];
+  keepSize?: (halfPoints: number) => boolean;
   /** Ukloni w:sz/w:szCs override-e blizu ciljane velicine (half-points). */
   stripFontSizeNearHalfPoints?: number;
   /**
@@ -59,7 +63,7 @@ export interface RunLevelOptions {
   stripDominantBodySize?: boolean;
   /**
    * TOCNA vrijednost za brisanje, izvedena iz dominante. Postavlja je `stripDirectFormatting`
-   * sam; pozivatelj je ne salje, jer se mora racunati nad podobnim odlomcima ovog prolaza.
+   * sam ili je preuzima iz mjerenja efektivne velicine za vise dopustenih ciljeva.
    */
   stripFontSizeExactHalfPoints?: number;
   /** Ukloni w:line/w:lineRule (samo lineRule auto) iz w:pPr/w:spacing. */
@@ -222,6 +226,7 @@ function stripRunProps(rPr: string, opts: RunLevelOptions): { out: string; chang
       // (ascii i hAnsi): dovoljno je da JEDAN bude simbolski pa cijeli tag ostaje.
       const names = [...tag.matchAll(/w:(?:ascii|hAnsi)="([^"]*)"/g)].map((x) => x[1].toLowerCase());
       if (names.some((n) => SYMBOL_FONTS.has(n))) return tag;
+      if (names.some((n) => opts.keepFontNames?.includes(normalize(n)))) return tag;
       const stripped = stripAttrsFromTag(tag, ['w:ascii', 'w:hAnsi', 'w:asciiTheme', 'w:hAnsiTheme']);
       if (stripped !== tag) changed = true;
       return stripped;
@@ -237,7 +242,7 @@ function stripRunProps(rPr: string, opts: RunLevelOptions): { out: string; chang
     // Prazan element podnosi i prosireni oblik <w:sz w:val="22"></w:sz>.
     out = out.replace(/<w:sz\b[^>]*w:val="([^"]*)"[^>]*?(?:\/>|><\/w:sz>)/g, (tag, val) => {
       const n = Number(val);
-      if (!Number.isFinite(n)) return tag;
+      if (!Number.isFinite(n) || opts.keepSize?.(n)) return tag;
       // Blizu cilja (tolerancija) ILI tocno dominantna velicina tijela (vidi dominantDirectRunSize).
       const uTolerancji = Math.abs(n - target) <= SIZE_TOLERANCE_HALF_POINTS;
       if (!uTolerancji && n !== exact) return tag;
@@ -356,7 +361,7 @@ const PARAGRAPH_RE = /<w:p(?:\s[^>]*[^/>])?>[\s\S]*?<\/w:p>/g;
 function dominantDirectRunValue(
   documentXml: string,
   skip: (paragraph: string, offset: number) => boolean,
-  read: (run: string) => string | null,
+  read: (run: string, paragraph: string) => string | null,
 ): string | null {
   const weights = new Map<string, number>();
   /**
@@ -382,7 +387,7 @@ function dominantDirectRunValue(
       const text = [...run[0].matchAll(/<w:t\b[^>]*>([\s\S]*?)<\/w:t>/g)].map((t) => t[1]).join('');
       const weight = text.trim().length;
       if (!weight) continue;
-      const value = read(run[0]);
+      const value = read(run[0], paragraph);
       if (value === null) {
         inheritedWeight += weight;
         continue;
@@ -415,8 +420,9 @@ export function readRunProperty(xml: string, property: 'size' | 'font'): string 
   const rFonts = /<w:rFonts\b[^>]*>/.exec(xml)?.[0];
   if (!rFonts) return null;
   const ascii = /w:ascii="([^"]*)"/.exec(rFonts)?.[1];
-  if (ascii) return ascii;
-  const theme = /w:asciiTheme="([^"]*)"/.exec(rFonts)?.[1];
+  const latin = ascii || /w:hAnsi="([^"]*)"/.exec(rFonts)?.[1];
+  if (latin) return latin;
+  const theme = /w:asciiTheme="([^"]*)"/.exec(rFonts)?.[1] || /w:hAnsiTheme="([^"]*)"/.exec(rFonts)?.[1];
   return theme ? `theme:${theme}` : null;
 }
 
@@ -480,9 +486,10 @@ export function dominantBodyRunProperty(
   documentXml: string,
   allowedStyleId: string | readonly string[],
   property: 'size' | 'font',
-  inherited: string | null = null,
+  inherited: string | null | ((paragraph: string) => string | null) = null,
 ): string | null {
-  return dominantDirectRunValue(documentXml, paragraphSkipper(documentXml, allowedStyleId), (run) => readRunProperty(run, property) ?? inherited);
+  return dominantDirectRunValue(documentXml, paragraphSkipper(documentXml, allowedStyleId), (run, paragraph) =>
+    readRunProperty(run, property) ?? (typeof inherited === 'function' ? inherited(paragraph) : inherited));
 }
 
 export function stripDirectFormatting(documentXml: string, opts: RunLevelOptions): RunLevelResult {

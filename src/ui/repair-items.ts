@@ -25,6 +25,7 @@ import { canonicalizeLinkForRepair } from '../analysis/link-doi-structure';
 import { submissionMetadataFingerprint } from '../analysis/cross-file-submission-consistency';
 import { entryTemplateSource } from '../analysis/citation-bibliography-sync';
 import { WHITESPACE_ONLY_CATEGORIES } from '../analysis/typography-structure';
+import { mentorRepairSupported } from './mentor-repair-support';
 import { mentorOverrideApplies } from './mentor-override';
 
 /** Minimalni oblik provjere iz analyzeDocx rezultata (result.checks[]). */
@@ -37,6 +38,8 @@ export interface AnalyzedCheck {
   title: string;
   status: string;
   max: number;
+  /** Margine tijela odgovaraju. Odstupa samo zasebna naslovnica. */
+  coverOnly?: boolean;
 }
 
 // checkId -> naslov checka (za korelaciju "je li prekrseno"). Dijeljeni izvor istine je
@@ -64,7 +67,11 @@ export function paramsForCheck(checkId: string, profile: any): Record<string, un
     case 'margins':
       // `marginsMinimum` (izvor kaze "NAJMANJE X cm") putuje uz margine, inace bi popravak sire
       // rubove koje analiza prihvaca spustio na najmanju vrijednost.
-      return profile?.margins ? { ...profile.margins, ...(profile.marginsMinimum === true ? { minimum: true } : {}) } : null;
+      return profile?.margins ? {
+        ...profile.margins,
+        ...(profile.marginsMinimum === true ? { minimum: true } : {}),
+        ...(profile.marginsMinimum === true && typeof profile.marginsMaximum === 'number' ? { maximum: profile.marginsMaximum } : {}),
+      } : null;
     case 'font':
       return profile?.font?.[0] ? fontParams(profile.font) : null;
     case 'font-size':
@@ -207,16 +214,22 @@ export function buildRepairableItems(
 ): RepairableItem[] {
   const out: RepairableItem[] = [];
   for (const e of ruleEntries) {
+    if (e.checkId === 'margins' && findCheckForDimension(checks, 'margins')?.coverOnly) continue;
     const isRecommended = e.recommended === true && e.status === 'advisory';
     const isRequired = e.autoFixable === true && e.status === 'verified';
     if ((!isRecommended && !isRequired) || !e.fixerId || !e.checkId) continue;
     // Mentorova iznimka ima prednost pred vrijednoscu fakulteta, isto kao u analizi.
     const mentor = mentorOverrideParams(e.checkId, profile);
+    // Inače bi poslužitelj odbio iznimku i u dokument upisao vrijednost fakulteta.
+    if (mentorOverrideApplies(e.checkId, profile) && (!mentor || !mentorRepairSupported(e.checkId, mentor))) continue;
     if (isRecommended) {
       // Vrijednost dolazi IZ ZAPISA (pecena projekcija nosi e.value), ne iz `profile`:
       // effectiveRules iz ruleEntries nije zivo wiran u definition.rules (vidi paramsFromValue).
-      const params = mentor ?? withAnalysisAccepted(e.checkId, paramsFromValue(e.checkId, e.value), profile);
-      if (!params) continue;
+      // Mentor može zamijeniti postojeći cilj preporuke. Bez njega u poslužiteljskoj
+      // projekciji nema stavke pa bi dodatni zahtjev blokirao i važeće popravke.
+      const recommendation = withAnalysisAccepted(e.checkId, paramsFromValue(e.checkId, e.value), profile);
+      if (!recommendation) continue;
+      const params = mentor ?? recommendation;
       out.push(withMentorMark(mentor, {
         ruleId: e.ruleId,
         fixerId: e.fixerId as RepairableItem['fixerId'],
@@ -547,8 +560,8 @@ export function sectionNumberingTargets(
 }
 
 /**
- * Popravak numeriranja stranica od Uvoda (BL-06 korak a): rimski na prednjim listovima,
- * arapski od Uvoda (start=1). Gejtano profilnim flagom checkPageNumberStartAtIntro (isti
+ * Popravak početka numeriranja od Uvoda (BL-06 korak a). Prednje listove i
+ * druge sekcije mijenja samo uz izričito propisanu shemu. Gejtano profilnim flagom checkPageNumberStartAtIntro (isti
  * obrazac kao paragraphSpacingRepairableItem) I detektabilnom granicom Uvoda iz
  * result.details (sections + introParagraphIndex). Kad dokument nema split sekcija, popravak
  * se ne nudi (fixer bi ionako bio bit-identican no-op). violated se ocitava iz checkova
@@ -562,15 +575,21 @@ export function pageNumberingRepairableItem(result: any, profile: any): Repairab
   );
   if (!detectable) return [];
   const checks: AnalyzedCheck[] = result?.checks ?? [];
-  const violated = isViolated('page-number-start', checks) || isViolated('page-number-scheme', checks);
+  // Pocetak od Uvoda ne propisuje rimsku numeraciju prednjih listova ni priloga.
+  const scheme = profile.checkPageNumberScheme === true;
+  const intro = targets.find((t) => t.fmt === 'decimal' && t.start === 1);
+  if (!intro) return [];
+  const section = result.details.sections[intro.sectionIndex];
+  if (!scheme && (!section?.hasAnyPageField || (section.pageNumbering?.format && section.pageNumbering.format !== 'decimal'))) return [];
+  const violated = isViolated('page-number-start', checks) || (scheme && isViolated('page-number-scheme', checks));
   return [
     {
       ruleId: 'page-numbering-universal',
       fixerId: 'page-numbering-fixer',
-      label: 'Numeriranje stranica od Uvoda (rimski/arapski)',
-      params: { targets },
+      label: scheme ? 'Numeriranje stranica od Uvoda (rimski/arapski)' : 'Numeriranje od 1 u sekciji Uvoda',
+      params: { targets: scheme ? targets : [intro] },
       violated,
-      matchKeys: [CHECK_TITLE['page-number-start'], CHECK_TITLE['page-number-scheme']],
+      matchKeys: scheme ? [CHECK_TITLE['page-number-start'], CHECK_TITLE['page-number-scheme']] : [CHECK_TITLE['page-number-start']],
     },
   ];
 }
@@ -1570,6 +1589,7 @@ export function introSectionItem(result: any, profile: any): RepairableItem[] {
       matchKeys: [CHECK_TITLE['page-number-start'], CHECK_TITLE['page-number-scheme']],
       requiresConfirmation: true,
       confirmationText:
+        (profile.checkPageNumberScheme === true ? '' : 'Rimski brojevi dodatna su mogućnost. Profil propisuje samo početak numeriranja od Uvoda. ') +
         `Umetnut ćemo prijelom sekcije neposredno prije ${introIdx}. odlomka (Uvod). ` +
         'Prednji listovi (naslovnica, sažetak, sadržaj) dobivaju rimske brojeve, glavni tekst od Uvoda arapske od 1, ' +
         'a naslovnica ostaje bez broja. Provjeri da je to točno mjesto početka Uvoda prije nego nastaviš.',

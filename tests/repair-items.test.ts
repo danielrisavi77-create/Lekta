@@ -170,7 +170,7 @@ describe('pickTargetItem (RESULT-03)', () => {
       details: { sections: [{ paragraphIndex: 9 }, { paragraphIndex: 10 }], introParagraphIndex: 10 },
       checks: [],
     };
-    const items = pageNumberingRepairableItem(result, { checkPageNumberStartAtIntro: true });
+    const items = pageNumberingRepairableItem(result, { checkPageNumberStartAtIntro: true, checkPageNumberScheme: true });
     expect(items).toHaveLength(1);
     // finding.matchKeys u stvarnom toku (finding-view-model.ts) je [issue.title, check.title]:
     // issue.title ("Provjeri rimsku i arapsku numeraciju") nikad nije sam po sebi checkov

@@ -533,3 +533,12 @@
 
 /* Atribut mora pobijediti klasu: vidi ugovor 2 na vrhu datoteke. */
 [hidden]{display:none!important}
+
+/* Primjer je izvan površine za učitavanje datoteke. */
+.intake-primjer{margin-top:20px;color:var(--desk-ink);font:400 1rem/1.5 var(--display-serif);--emph-weight:400;--emph-style:italic}
+.intake-primjer summary{width:fit-content;margin-inline:auto;cursor:pointer;text-decoration:underline;text-underline-offset:.2em;padding:11px 6px}
+.intake-primjer summary:focus-visible{outline:2px solid currentColor}
+.intake-primjer p{margin:12px auto;max-width:62ch}
+.intake-primjer dl{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;margin:16px 0;border-block:1px solid var(--desk-line);padding:16px 0}
+.intake-primjer dt{font:500 .85rem/1.6 var(--ui);--emph-weight:600;--emph-style:normal}
+.intake-primjer dd{font-size:1.55rem;font-variant-numeric:tabular-nums;margin:0}

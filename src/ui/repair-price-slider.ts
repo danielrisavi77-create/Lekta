@@ -1,18 +1,7 @@
-// src/ui/repair-price-slider.ts
-//
-// "Koliko platis, toliko popravaka": vizualni preplet nad VEC POSTOJECIM checkbox popisom
-// (repair-panel.ts i renderServerRepairPanel u app.ts). NE mijenja naplatu - checkout i
-// repair-docx i dalje rade kao danas (fiksna cijena po vrsti rada, sve stavke ukljucene). Ovo je
-// preview/UX sloj: kad checkout kasnije prihvati promjenjivi iznos, ista aritmetika
-// (src/repair/repair-pricing.ts) postaje stvarna naplata, ne samo procjena.
-//
-// Slider NE zamjenjuje checkboxove nego ih vodi: povlacenje slidera (de)oznaci checkboxove po
-// prioritetu (najvazniji popravci prvi), a rucno (de)oznacavanje pojedinog checkboxa vraca poziciju
-// slidera da odgovara stvarno odabranom skupu. Checkbox ostaje jedini izvor istine za ono sto se
-// stvarno salje na popravak (getCheckedItems u pozivatelju).
-
+// Klizač mijenja broj jednostavnih zahvata. Ručni odabiri ostaju u kontroleru.
+// Napredne zahvate i preporuke korisnik uključuje isključivo pojedinačno.
 import type { FixerId } from '../repair/apply-fixers';
-import { priorityOrder, itemsForBudgetFraction, fractionForItems } from '../repair/repair-pricing';
+import { priorityOrder } from '../repair/repair-pricing';
 import { trapModal, releaseModal } from './modal-utils';
 
 export interface PriceSliderItem {
@@ -22,6 +11,7 @@ export interface PriceSliderItem {
   ruleId?: string;
   /** Institucijska preporuka (nije bodovano, uvijek opt-in) - ledger redak dobiva bedz. */
   recommended?: boolean;
+  requiresConfirmation?: boolean;
 }
 
 /**
@@ -51,7 +41,7 @@ export interface PriceSliderOptions<T extends PriceSliderItem> {
   advancedFormFor?: (item: T) => AdvancedFormDescriptor | null;
 }
 
-const STEPS = 1000;
+
 
 /**
  * DOKAZNI CIP: odakle stavka crpi autoritet.
@@ -149,16 +139,8 @@ function pluralPopravaka(n: number): string {
 const LEDGER_MODAL_ATTR = 'data-lekta-repair-ledger-modal';
 
 /**
- * Puna "koliko platis, toliko popravaka" prezentacija: kompaktan sazetak (cijena + broj) UMJESTO
- * checkbox popisa, s gumbom koji otvara modal s ledger-stilom (redak po stavci, tockasta linija do
- * cijene, klik pali/gasi). Isti checkboxovi u `listEl` ostaju jedini izvor istine (getCheckedItems
- * u pozivatelju ih i dalje cita neovisno o ovome); ova funkcija ih samo VODI.
- *
- * Stavke s naprednom formom (literatura, citati, fusnote...) dobivaju dodatnu "Uredi... →" akciju
- * (Tier A: poseban modal) ili inline <details> (Tier B), preko `opts.advancedFormFor` - vidi
- * AdvancedFormDescriptor. Bez tog callbacka (ili null povrat po stavci) redak ostaje obican
- * checkbox, isto ponasanje kao danas. Ne mijenja default odabir (i dalje "prekrseno je
- * predodabrano"), samo prezentaciju.
+ * Sažetak odabira i popis zahvata, sa zasebnim obrascima za napredne odluke.
+ * Stvarne odabire čuva postojeći kontroler preko polja u listEl.
  */
 export function renderRepairLedgerModal<T extends PriceSliderItem>(opts: PriceSliderOptions<T>): HTMLElement {
   const { items, listEl, advancedFormFor } = opts;
@@ -207,7 +189,7 @@ export function renderRepairLedgerModal<T extends PriceSliderItem>(opts: PriceSl
   document.body.appendChild(backdrop);
 
   const lead = document.createElement('p');
-  lead.textContent = `${items.length} ${pluralPopravaka(items.length)}, poredano po važnosti. Klizač pali odozgo prema dolje; klik na redak radi isto.`;
+  lead.textContent = 'Odaberi popravke. Napredne zahvate i preporuke uključuješ pojedinačno.';
   body.appendChild(lead);
 
   const listOl = document.createElement('ol');
@@ -217,9 +199,9 @@ export function renderRepairLedgerModal<T extends PriceSliderItem>(opts: PriceSl
   const range = document.createElement('input');
   range.type = 'range';
   range.min = '0';
-  range.max = String(STEPS);
+  range.step = '1';
   range.className = 'lekta-repair-ledger-range';
-  range.setAttribute('aria-label', 'Koliko popravaka uključiti');
+  range.setAttribute('aria-label', 'Broj jednostavnih popravaka');
   body.appendChild(range);
 
   const totalRow = document.createElement('div');
@@ -273,7 +255,11 @@ export function renderRepairLedgerModal<T extends PriceSliderItem>(opts: PriceSl
    * korak prije primjene (`needsConfirm` u repair-panel.ts), pa zone ne uvode novu klasifikaciju
    * nego imenuju onu koja vec postoji.
    */
-  const isAdvanced = (item: T): boolean => (item as { requiresConfirmation?: boolean }).requiresConfirmation === true;
+  const isAdvanced = (item: T): boolean => item.requiresConfirmation === true;
+  const adjustable = ordered.filter((item) => !isAdvanced(item) && !item.recommended);
+  range.max = String(adjustable.length);
+  range.hidden = adjustable.length === 0;
+  totalCount.setAttribute('aria-live', 'polite');
   const safeCount = ordered.filter((item) => !isAdvanced(item)).length;
   const advancedCount = ordered.length - safeCount;
   /** Zone se prikazuju samo kad OBJE postoje: jedan naslov nad jedinim popisom je sum. */
@@ -300,7 +286,7 @@ export function renderRepairLedgerModal<T extends PriceSliderItem>(opts: PriceSl
     row.setAttribute('role', 'checkbox');
     if (item.ruleId) row.dataset.ruleId = item.ruleId;
     row.innerHTML =
-      '<span class="lekta-repair-ledger-mark" aria-hidden="true">—</span>' +
+      '<span class="lekta-repair-ledger-mark" aria-hidden="true">✓</span>' +
       '<span class="lekta-repair-ledger-fill-label"></span>' +
       (item.recommended ? '<span class="lekta-repair-ledger-badge">Preporučeno</span>' : '') +
       '<span class="lekta-repair-ledger-fill"></span>' +
@@ -412,11 +398,6 @@ export function renderRepairLedgerModal<T extends PriceSliderItem>(opts: PriceSl
       row.classList.toggle('on', isOn);
       row.setAttribute('aria-checked', String(isOn));
     });
-    // Prikazuje se OPSEG, nikad iznos. Ledger je jedini vidljivi popis stavki (checkbox lista je
-    // skrivena), pa bi iznos u eurima ovdje bio primarno sucelje za cijenu koja nije stvarna:
-    // checkout naplacuje fiksni tier po vrsti rada (src/report/pricing.ts) bez obzira na odabir.
-    // Tezine iz repair-pricing.ts i dalje odredjuju REDOSLIJED i korak klizaca, samo se vise ne
-    // prevode u novac.
     const countTxt = `Odabrano: ${selected.size} od ${items.length} ${pluralPopravaka(items.length)}`;
     totalPrice.textContent = String(selected.size);
     totalCount.textContent = countTxt;
@@ -425,22 +406,30 @@ export function renderRepairLedgerModal<T extends PriceSliderItem>(opts: PriceSl
     scopeSpan.className = 'lekta-repair-trigger__price';
     scopeSpan.textContent = countTxt;
     infoEl.appendChild(scopeSpan);
-    range.value = String(Math.round(fractionForItems(items, [...selected]) * STEPS));
+    const n = adjustable.filter((item) => selected.has(item)).length;
+    range.value = String(n);
+    range.setAttribute('aria-valuetext', `${n} od ${adjustable.length} jednostavnih popravaka`);
+    note.textContent = adjustable.length
+      ? `Klizač mijenja samo jednostavne popravke (${n} od ${adjustable.length}). Cijena ne ovisi o odabiru.`
+      : 'Svaki zahvat odaberi zasebno. Cijena ne ovisi o odabiru.';
   }
 
   range.addEventListener('input', () => {
-    const picked = new Set(itemsForBudgetFraction(items, Number(range.value) / STEPS));
-    checkboxes().forEach((cb) => {
-      const zeljeno = picked.has(items[Number(cb.dataset.idx)]);
-      if (cb.checked !== zeljeno) {
-        cb.checked = zeljeno;
-        cb.dispatchEvent(new Event('change', { bubbles: true }));
-      }
-    });
+    const selected = new Set(selectedItems());
+    const current = adjustable.filter((item) => selected.has(item));
+    const delta = Number(range.value) - current.length;
+    // Smanjenje samo uklanja. Povećanje popunjava praznine prema prioritetu.
+    const changed = delta < 0 ? current.slice(delta)
+      : adjustable.filter((item) => !selected.has(item)).slice(0, delta);
+    const boxes = checkboxes();
+    for (const item of changed) {
+      const cb = boxes.find((el) => items[Number(el.dataset.idx)] === item);
+      if (!cb || cb.disabled) continue;
+      cb.checked = delta > 0;
+      cb.dispatchEvent(new Event('change', { bubbles: true }));
+    }
     renderAll();
   });
-
-  // Pocetno stanje = ono sto je vec oznaceno (danasnji opt-out default: prekrseno predodabrano).
   renderAll();
 
   // trapModal/releaseModal (modal-utils.ts) daju pravi focus-trap + inertnu pozadinu, isti obrazac

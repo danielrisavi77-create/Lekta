@@ -73,12 +73,15 @@ async function run(): Promise<void> {
   for (const f of files) {
     const sidecar = join(dir, f.replace(/\.docx$/i, '.json'));
     let profileId: string | null = null;
+    let synthetic = false;
     try {
-      profileId = (JSON.parse(readFileSync(sidecar, 'utf8')) as { profileId?: string }).profileId ?? null;
+      const meta = JSON.parse(readFileSync(sidecar, 'utf8')) as { profileId?: string; synthetic?: boolean };
+      profileId = meta.profileId ?? null;
+      synthetic = meta.synthetic === true;
     } catch {
       profileId = null;
     }
-    mjerenja.push(await measureDocument(join(dir, f), profileId));
+    mjerenja.push(await measureDocument(join(dir, f), profileId, synthetic ? 'synthetic-net' : 'default'));
   }
 
   const rows = aggregateByFixer(mjerenja);
@@ -87,7 +90,8 @@ async function run(): Promise<void> {
   const ratchet: Ratchet = JSON.parse(readFileSync(RATCHET, 'utf8')) as Ratchet;
   const dopusteni = new Set(ratchet.dead.map((d) => d.fixerId));
   const novi = mrtvi.filter((f) => !dopusteni.has(f));
-  const ozivjeli = ratchet.dead.map((d) => d.fixerId).filter((f) => !mrtvi.includes(f));
+  const izostali = [...dopusteni].filter((f) => !rows.some((r) => r.fixerId === f && r.requested > 0));
+  const ozivjeli = [...dopusteni].filter((f) => rows.some((r) => r.fixerId === f && r.changed > 0));
 
   console.log(`dokumenata: ${mjerenja.length} | fixera zatrazeno: ${rows.length}\n`);
   for (const r of rows) {
@@ -103,12 +107,16 @@ async function run(): Promise<void> {
     console.error('Popravi ga, ili ga svjesno upisi u data/profiles/repair-net-ratchet.json uz razlog.');
     process.exitCode = 1;
   }
+  if (izostali.length) {
+    console.error(`FIXER NIJE ZATRAŽEN: ${izostali.join(', ')}. Provjeri scenarij i ulaze prije promjene popisa.`);
+    process.exitCode = 1;
+  }
   if (ozivjeli.length) {
     console.error(`\nFIXER JE OZIVIO, a jos je na popisu mrtvih: ${ozivjeli.join(', ')}`);
     console.error('Skini ga s popisa; ratchet koji nosi rijesen slucaj propusta sljedeci s istim imenom.');
     process.exitCode = 1;
   }
-  if (!novi.length && !ozivjeli.length) console.log('\nmreza: popis mrtvih fixera odgovara imenovanom ratchetu');
+  if (!novi.length && !ozivjeli.length && !izostali.length) console.log('\nmreza: popis mrtvih fixera odgovara imenovanom ratchetu');
 
   if (!write) return;
   const artefakt = withProvenance(
@@ -116,6 +124,7 @@ async function run(): Promise<void> {
       schemaVersion: 1,
       note:
         'Mreza nad fixerima: koji je fixer zatrazen, koji je nesto promijenio, i zasto nije kad nije. ' +
+        'Na sintetičkim ulazima test uključuje i pojedinačno odobrene zahvate. Ovo nije korisnički predodabir. ' +
         'Ulaz su `authored` fixture (synthetic: true), pa ovaj artefakt NE dira ljestvicu dokaza.',
       summary: {
         documentCount: mjerenja.length,

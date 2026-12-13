@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "rules": 2804,
-  "units": 1847,
+  "rules": 2786,
+  "units": 1843,
   "proposals": [
     {
       "sourceId": "adu-montaza-diplomski",
@@ -35794,7 +35794,8 @@
         "right": 2.5,
         "bottom": 2.5,
         "left": 2.5,
-        "minimum": true
+        "minimum": true,
+        "maximum": 3.5
       },
       "quote": "Margine na sve četiri strane trebaju biti minimalno 2.5 cm, a maksimalno 3.5 cm.",
       "ruleCount": 3,
@@ -44752,66 +44753,6 @@
     },
     {
       "sourceId": "simet-pravilnik-studiranje",
-      "checkId": "line-spacing",
-      "sourcePage": "Prilog II, t.6 Izgled teksta (str. 45)",
-      "value": 1,
-      "quote": "Tekst se piše u Times New Roman 12, jednostruki prored, osim dijelova označenih sa * koji se pišu veličinom slova 14.",
-      "ruleCount": 1,
-      "profileIds": [
-        "simet-zavrsni"
-      ],
-      "ruleIds": [
-        "simet-zavrsni--line-spacing"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "bare-indicative"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": false,
-      "reasons": []
-    },
-    {
-      "sourceId": "simet-pravilnik-studiranje",
-      "checkId": "page-count",
-      "sourcePage": "Prilog II, cl. XI (str. 40)",
-      "value": {
-        "max": 30
-      },
-      "quote": "Završni rad, obima maksimalno 30 stranica pisanih u Times New Roman 12 na hrvatskom jeziku, jednostruki prored, ovjeren potpisom voditelja (i suvoditelja ako je imenovan) predaje se u Studentsku referadu.",
-      "ruleCount": 1,
-      "profileIds": [
-        "simet-zavrsni"
-      ],
-      "ruleIds": [
-        "simet-zavrsni--page-count"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "whole",
-      "modalityMarks": [
-        "bare-indicative"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": false,
-      "reasons": []
-    },
-    {
-      "sourceId": "simet-pravilnik-studiranje",
       "checkId": "page-numbers",
       "sourcePage": "Prilog II, Shema, t.3 (str. 44)",
       "value": true,
@@ -50499,55 +50440,6 @@
     },
     {
       "sourceId": "unisb-upute-zavrsni-diplomski-2024",
-      "checkId": "font",
-      "sourcePage": "Clanak 3. (Oblik i sadrzaj rada)",
-      "value": [
-        "Times New Roman"
-      ],
-      "quote": "Tekst pisanog dijela rada treba pisati samo s jedne strane lista (preporuka: jednostruki prored kao sto je pisan i ovaj tekst). Na stranici ne bi trebalo biti vise od 30 redaka teksta uz velicinu slova 12 pt (preporuka: pismo Times New Roman uz velicinu slova 12 pt). Slobodni rubovi (margine) ne bi trebali biti manji od 2 cm, a na rubu koji se uvezuje 2,5 cm (kao i ovaj dokument).",
-      "ruleCount": 8,
-      "profileIds": [
-        "unisb-btho-diplomski",
-        "unisb-btho-zavrsni",
-        "unisb-odhz-diplomski",
-        "unisb-odhz-zavrsni",
-        "unisb-sfsb-diplomski",
-        "unisb-sfsb-zavrsni",
-        "unisb-teho-diplomski",
-        "unisb-teho-zavrsni"
-      ],
-      "ruleIds": [
-        "unisb-btho-diplomski--font",
-        "unisb-btho-zavrsni--font",
-        "unisb-odhz-diplomski--font",
-        "unisb-odhz-zavrsni--font",
-        "unisb-sfsb-diplomski--font",
-        "unisb-sfsb-zavrsni--font",
-        "unisb-teho-diplomski--font",
-        "unisb-teho-zavrsni--font"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "recommendation",
-        "directive"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 8,
-        "sources": [
-          "human"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak",
-        "vise modalnih biljega u istoj recenici: recommendation, directive"
-      ]
-    },
-    {
-      "sourceId": "unisb-upute-zavrsni-diplomski-2024",
       "checkId": "font-size",
       "sourcePage": "Clanak 3. (Oblik i sadrzaj rada)",
       "value": [
@@ -50574,53 +50466,6 @@
         "unisb-sfsb-zavrsni--font-size",
         "unisb-teho-diplomski--font-size",
         "unisb-teho-zavrsni--font-size"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "recommendation",
-        "directive"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 8,
-        "sources": [
-          "human"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak",
-        "vise modalnih biljega u istoj recenici: recommendation, directive"
-      ]
-    },
-    {
-      "sourceId": "unisb-upute-zavrsni-diplomski-2024",
-      "checkId": "line-spacing",
-      "sourcePage": "Clanak 3. (Oblik i sadrzaj rada)",
-      "value": 1,
-      "quote": "Tekst pisanog dijela rada treba pisati samo s jedne strane lista (preporuka: jednostruki prored kao sto je pisan i ovaj tekst). Na stranici ne bi trebalo biti vise od 30 redaka teksta uz velicinu slova 12 pt (preporuka: pismo Times New Roman uz velicinu slova 12 pt). Slobodni rubovi (margine) ne bi trebali biti manji od 2 cm, a na rubu koji se uvezuje 2,5 cm (kao i ovaj dokument).",
-      "ruleCount": 8,
-      "profileIds": [
-        "unisb-btho-diplomski",
-        "unisb-btho-zavrsni",
-        "unisb-odhz-diplomski",
-        "unisb-odhz-zavrsni",
-        "unisb-sfsb-diplomski",
-        "unisb-sfsb-zavrsni",
-        "unisb-teho-diplomski",
-        "unisb-teho-zavrsni"
-      ],
-      "ruleIds": [
-        "unisb-btho-diplomski--line-spacing",
-        "unisb-btho-zavrsni--line-spacing",
-        "unisb-odhz-diplomski--line-spacing",
-        "unisb-odhz-zavrsni--line-spacing",
-        "unisb-sfsb-diplomski--line-spacing",
-        "unisb-sfsb-zavrsni--line-spacing",
-        "unisb-teho-diplomski--line-spacing",
-        "unisb-teho-zavrsni--line-spacing"
       ],
       "proposedModality": "directive",
       "proposedScope": "body",

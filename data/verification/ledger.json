@@ -43655,5 +43655,101 @@
     "sourcePage": "odjeljak 1. Ustroj (kompozicija)",
     "quote": "Rad ne mora nuzno",
     "note": "Zamijenjen naputkom 2026, odluka vlasnika 2026-12-09 (odluka 22: GEOF naputak 2026 zamjenjuje naputak 2000; odluka 1: vrijedi najnoviji izvor)."
+  },
+  {
+    "id": "led-biolos-zavrsni--justify-drafted-2026-12-13",
+    "ruleId": "biolos-zavrsni--justify",
+    "profileId": "biolos-zavrsni",
+    "action": "drafted",
+    "actor": "chatgpt:codex:lekta-285ea580f344",
+    "timestamp": "2026-12-12T23:29:38Z",
+    "sourceId": "biolos-pravilnik-zavrsni-2023",
+    "sourcePage": null,
+    "quote": "s poravnanjem po objema marginama.",
+    "note": "DAN-6. Prijedlog iz arhivirane upute. Potrebna je ljudska provjera opsega, obveznosti i mjesta u izvoru."
+  },
+  {
+    "id": "led-iv-zavrsni--justify-drafted-2026-12-13",
+    "ruleId": "iv-zavrsni--justify",
+    "profileId": "iv-zavrsni",
+    "action": "drafted",
+    "actor": "chatgpt:codex:lekta-285ea580f344",
+    "timestamp": "2026-12-12T23:29:38Z",
+    "sourceId": "iv-pravilnik-2025",
+    "sourcePage": null,
+    "quote": "Poravnanje teksta: obostrano (justify).",
+    "note": "DAN-6. Prijedlog iz arhivirane upute. Potrebna je ljudska provjera opsega, obveznosti i mjesta u izvoru."
+  },
+  {
+    "id": "led-biolos-diplomski--justify-drafted-2026-12-13",
+    "ruleId": "biolos-diplomski--justify",
+    "profileId": "biolos-diplomski",
+    "action": "drafted",
+    "actor": "chatgpt:codex:lekta-285ea580f344",
+    "timestamp": "2026-12-12T23:29:38Z",
+    "sourceId": "biolos-pravilnik-diplomski-2023",
+    "sourcePage": null,
+    "quote": "s poravnanjem po objema marginama.",
+    "note": "DAN-6. Prijedlog iz arhivirane upute. Potrebna je ljudska provjera opsega, obveznosti i mjesta u izvoru."
+  },
+  {
+    "id": "led-iv-diplomski--justify-drafted-2026-12-13",
+    "ruleId": "iv-diplomski--justify",
+    "profileId": "iv-diplomski",
+    "action": "drafted",
+    "actor": "chatgpt:codex:lekta-285ea580f344",
+    "timestamp": "2026-12-12T23:29:38Z",
+    "sourceId": "iv-pravilnik-2025",
+    "sourcePage": null,
+    "quote": "Poravnanje teksta: obostrano (justify).",
+    "note": "DAN-6. Prijedlog iz arhivirane upute. Potrebna je ljudska provjera opsega, obveznosti i mjesta u izvoru."
+  },
+  {
+    "id": "led-vss-zavrsni--page-number-start-at-intro-drafted-2026-12-13",
+    "ruleId": "vss-zavrsni--page-number-start-at-intro",
+    "profileId": "vss-zavrsni",
+    "action": "drafted",
+    "actor": "chatgpt:codex:lekta-285ea580f344",
+    "timestamp": "2026-12-12T23:29:38Z",
+    "sourceId": "vss-upute-zavrsni-2023",
+    "sourcePage": null,
+    "quote": "Numeracija stranica započinje s uvodom počevši od broja 1 do kraja rada.",
+    "note": "DAN-6. Prijedlog iz arhivirane upute. Potrebna je ljudska provjera opsega, obveznosti i mjesta u izvoru."
+  },
+  {
+    "id": "led-vss-zavrsni--required-sections-drafted-2026-12-13",
+    "ruleId": "vss-zavrsni--required-sections",
+    "profileId": "vss-zavrsni",
+    "action": "drafted",
+    "actor": "chatgpt:codex:lekta-285ea580f344",
+    "timestamp": "2026-12-12T23:29:38Z",
+    "sourceId": "vss-upute-zavrsni-2023",
+    "sourcePage": null,
+    "quote": "U radu mora biti umetnuta Izjava o akademskoj čestitosti.",
+    "note": "DAN-6. Prijedlog iz arhivirane upute. Potrebna je ljudska provjera opsega, obveznosti i mjesta u izvoru."
+  },
+  {
+    "id": "led-simet-zavrsni--line-spacing-degraded-2026-12-13",
+    "ruleId": "simet-zavrsni--line-spacing",
+    "profileId": "simet-zavrsni",
+    "action": "degraded",
+    "actor": "chatgpt:codex:lekta-285ea580f344",
+    "timestamp": "2026-12-12T23:29:38Z",
+    "sourceId": "simet-pravilnik-studiranje",
+    "sourcePage": "Prilog II, t.6 Izgled teksta (str. 45)",
+    "quote": "Tekst se piše u Times New Roman 12, jednostruki prored, osim dijelova označenih sa * koji se pišu veličinom slova 14.",
+    "note": "DAN-6. Prilog II pravilnika za 2026./2027. navodi prored 1,5 i do 40 stranica. Provjeriti primjenjivost po upisu prema člancima 61. i 64. prije nove potvrde. https://www.simet.unizg.hr/sites/default/files/Dokumenti/Pravilnik%20o%20studiranju%202026%20procisceni%20tekst.pdf"
+  },
+  {
+    "id": "led-simet-zavrsni--page-count-degraded-2026-12-13",
+    "ruleId": "simet-zavrsni--page-count",
+    "profileId": "simet-zavrsni",
+    "action": "degraded",
+    "actor": "chatgpt:codex:lekta-285ea580f344",
+    "timestamp": "2026-12-12T23:29:38Z",
+    "sourceId": "simet-pravilnik-studiranje",
+    "sourcePage": "Prilog II, cl. XI (str. 40)",
+    "quote": "Završni rad, obima maksimalno 30 stranica pisanih u Times New Roman 12 na hrvatskom jeziku, jednostruki prored, ovjeren potpisom voditelja (i suvoditelja ako je imenovan) predaje se u Studentsku referadu.",
+    "note": "DAN-6. Prilog II pravilnika za 2026./2027. navodi prored 1,5 i do 40 stranica. Provjeriti primjenjivost po upisu prema člancima 61. i 64. prije nove potvrde. https://www.simet.unizg.hr/sites/default/files/Dokumenti/Pravilnik%20o%20studiranju%202026%20procisceni%20tekst.pdf"
   }
 ]

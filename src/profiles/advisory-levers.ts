@@ -34,6 +34,11 @@ export const DEMOTION: Array<[string, (b: ScoreBase) => void]> = [
     b.checkTitlePageNumberSuppression = false;
     b.checkPageNumberStartAtIntro = false;
   }],
+  // Popis ostaje dostupan za prijedloge uz zasebno pravilo i potvrdu.
+  ['required-sections', (b) => {
+    if (Array.isArray(b.requiredSections) && b.requiredSections.length) b.advisorySections = b.requiredSections;
+    b.requiredSections = [];
+  }],
 ];
 
 /** checkId-jevi koje engine tvrdo boduje, a demotion moze prebaciti u informativne. */
@@ -66,6 +71,7 @@ export const DEMOTION_PRESCRIBED_BY: Readonly<Record<string, (overlay: ScoreBase
   'line-spacing': (o) => hasValue(o.spacing),
   'margins': (o) => hasValue(o.margins),
   'justify': (o) => o.justify === true,
+  'required-sections': (o) => hasValue(o.requiredSections),
   'paper-size': (o) => hasValue(o.paperSizes) || o.requireA4 === true,
   // Podprovjere PROPISUJU roditeljsku os: poravnanje broja stranice koji ne postoji nema smisla, kao
   // ni font stavki sadrzaja bez sadrzaja. Bez ovoga bi gate uveden 2026-08-23 u structure.ts i

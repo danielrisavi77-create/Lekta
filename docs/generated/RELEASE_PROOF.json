@@ -1,8 +1,8 @@
 {
-  "commit": "8da50af66b2140df2181cb3d7916107b6fe68407",
-  "treeDigest": "51c8850b4c760d4830202539bd7eaa886dd97265027c8cb53eef3c6444bdc683",
+  "commit": "03600d2faa7390c4ce0b3db074b73103fc5d7314",
+  "treeDigest": "6409b14b9654c6677feb6d30b19221d2ddf70c485c592b8f5448a3c6fe1e9f88",
   "dirtyWorkingTree": false,
-  "createdAt": "2026-12-09T13:54:11.794Z",
+  "createdAt": "2026-12-13T04:07:31.522Z",
   "platform": "win32",
   "partial": false,
   "complete": true,
@@ -12,67 +12,67 @@
       "id": "check",
       "label": "Tier 0: oxlint + tsc + edge (deno) + vitest + build",
       "status": "pass",
-      "durationMs": 998003
+      "durationMs": 958500
     },
     {
       "id": "projections",
       "label": "Tier 0: svjezina pecenih projekcija (screening)",
       "status": "fail",
-      "durationMs": 5775
+      "durationMs": 2954
     },
     {
       "id": "conformance",
       "label": "Tier 0: conformance matrica",
       "status": "pass",
-      "durationMs": 50866
+      "durationMs": 23613
     },
     {
       "id": "slow",
       "label": "Tier 0: spori repair testovi",
       "status": "pass",
-      "durationMs": 244963
+      "durationMs": 242778
     },
     {
       "id": "ux",
       "label": "Tier 0: Playwright UX",
       "status": "pass",
-      "durationMs": 1462095
+      "durationMs": 2000012
     },
     {
       "id": "ux-dist",
       "label": "Tier 0: Playwright nad dist/ (vite preview)",
       "status": "pass",
-      "durationMs": 23617
+      "durationMs": 35160
     },
     {
       "id": "strict-open",
       "label": "Tier 1: lxml nad POPRAVLJENIM paketima",
       "status": "pass",
-      "durationMs": 21147
+      "durationMs": 23841
     },
     {
       "id": "word",
       "label": "Tier 2: pravi Microsoft Word",
       "status": "pass",
-      "durationMs": 40029
+      "durationMs": 36292
     },
     {
       "id": "word-worst",
       "label": "Tier 2: Word, najgori slucaj",
       "status": "pass",
-      "durationMs": 14184
+      "durationMs": 13499
     },
     {
       "id": "word-corpus",
       "label": "Tier 2: Word nad commitanim korpusom",
       "status": "pass",
-      "durationMs": 162612
+      "durationMs": 159161
     },
     {
       "id": "word-toc",
       "label": "Tier 2: Word, TOC slucaj (vidljivi tekst oko Fields.Update)",
       "status": "pass",
-      "durationMs": 9443
+      "durationMs": 9398
     },
     {
       "id": "extraction",

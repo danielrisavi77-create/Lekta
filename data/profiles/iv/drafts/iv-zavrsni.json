@@ -260,6 +260,26 @@
       "note": "Advisory: dualno/ambiguozno u izvoru (vidi quote).",
       "recommendedFixerId": "paper-size-fixer",
       "verifiedHash": "97b90192482c28e27e9128b029bf9de3fef24c6d3505597adfa444f01a892858"
+    },
+    {
+      "ruleId": "iv-zavrsni--justify",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "justify",
+      "value": true,
+      "category": "format",
+      "label": "Obostrano poravnanje",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "iv-pravilnik-2025",
+      "sourcePage": null,
+      "quote": "Poravnanje teksta: obostrano (justify).",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null
     }
   ],
   "generatedAt": "2026-07-17"

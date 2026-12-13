@@ -16,10 +16,12 @@ import type { SourceIndex } from '../src/profiles/profile-rules-contract';
  */
 
 const ROOT = resolve(__dirname, '..');
+const HASHES = new Map([['test-upute', 'test-hash']]);
 const INDEX: SourceIndex = { 'test-upute': { title: 'Sluzbene upute', url: 'https://example.test/u.pdf' } };
 
 function draftEntry(over: Record<string, unknown> = {}): Record<string, unknown> {
   return {
+    status: 'verified', authority: 'general', verifiedHash: 'test-hash',
     ruleId: 'x--font', checkId: 'font', sourceId: 'test-upute',
     quote: 'Tekst se pise fontom Times New Roman.', sourcePage: 'str. 9, odjeljak 2.4',
     ...over,
@@ -79,14 +81,26 @@ describe('projekcija dokaza', () => {
 
   it('profil BEZ ijednog potpunog dokaza se ne pojavljuje u indeksu', () => {
     // Prazan niz bi izgledao kao "provjereno pa nema dokaza", a istina je "nije bilo sto isporuciti".
-    const idx = buildEvidenceIndex([{ profiles: { prazan: [draftEntry({ quote: '' })] } }], INDEX);
+    const idx = buildEvidenceIndex([{ profiles: { prazan: [draftEntry({ quote: '' })] } }], INDEX, HASHES);
     expect(idx).toEqual({});
+  });
+
+  it('pojedinačni izvor vrijedi samo uz potvrdu i pripadajući sažetak', () => {
+    const file = (extra = {}) => ({ profileId: 'p', entries: [draftEntry(extra)] });
+    expect(buildEvidenceIndex([file()], INDEX, HASHES).p).toHaveLength(1);
+    for (const status of ['retired', 'needs-recheck', 'draft', 'ai-confirmed', 'advisory', undefined]) {
+      expect(buildEvidenceIndex([file({ status })], INDEX, HASHES)).toEqual({});
+    }
+    for (const extra of [{ scored: false }, { sourcePage: '' }, { verifiedHash: 'drugi' }, { authority: 'mentor-or-course' }]) {
+      expect(buildEvidenceIndex([file(extra)], INDEX, HASHES)).toEqual({});
+    }
+    expect(buildEvidenceIndex([file(), { profiles: { p: [draftEntry({ status: 'retired' })] } }], INDEX, HASHES)).toEqual({});
   });
 
   it('indeks cuva redoslijed iz drafta, pa je izlaz reproducibilan', () => {
     const a = draftEntry({ ruleId: 'x--a' });
     const b = draftEntry({ ruleId: 'x--b' });
-    const idx = buildEvidenceIndex([{ profiles: { p: [a, b] } }], INDEX);
+    const idx = buildEvidenceIndex([{ profiles: { p: [a, b] } }], INDEX, HASHES);
     expect(idx.p.map((e) => e.ruleId)).toEqual(['x--a', 'x--b']);
   });
 });

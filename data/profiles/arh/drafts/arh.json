@@ -58,7 +58,7 @@
         "checkId": "paper-size",
         "value": "A3",
         "category": "format",
-        "label": "Format knjizice (A3) i izlozbenog postera (A0)",
+        "label": "Format knjižice diplomskog projekta",
         "machineCheckable": true,
         "authority": "program-page",
         "sourceId": "arh-pravilnik-diplomski-2013",
@@ -68,8 +68,8 @@
         "lastVerified": "2026-07-02",
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
-        "recommendedFixerId": "paper-size-fixer",
-        "verifiedHash": "d4986c4a74fce8686ad0766d61d7fb00dec7897af1b479e8fc941ce82781da09"
+        "verifiedHash": "d4986c4a74fce8686ad0766d61d7fb00dec7897af1b479e8fc941ce82781da09",
+        "note": "Članak 16. razdvaja uvodnu knjižicu u A4 ili A3 od knjižice projekta u A3. Nema jedinstvenog formata dokumenta."
       }
     ]
   }

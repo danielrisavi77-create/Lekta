@@ -247,6 +247,21 @@ describe('uploadRepair', () => {
     expect(body.get('file')).toBeInstanceOf(Blob);
   });
 
+  it.each([
+    [409, { error: 'stale_profile_rule' }],
+    [422, { error: 'no_live_fixers', reason: 'stale_profile_rule' }],
+  ] as const)('povučeno pravilo (%i) traži novu analizu, bez poziva na kupnju', async (status, data) => {
+    const out = await uploadRepair(config, 'j', new Uint8Array([1]), meta(), async () => res(status, data));
+    expect(out).toMatchObject({ kind: 'stale_profile_rule', message: expect.stringMatching(/osvježi.*analizu/i) });
+  });
+
+  it.each([null, {}, { error: 'other', workType: 'diplomski' }, { error: 'tier_mismatch' }])(
+    'nepoznat ili nepotpun odgovor 409 ne nudi kupnju (%j)', async (body) => {
+      const out = await uploadRepair(config, 'j', new Uint8Array([1]), meta(), async () => res(409, body));
+      expect(out.kind).toBe('error');
+    },
+  );
+
   it('409 -> tier_mismatch s predlozenim tierom (suggestedWorkType)', async () => {
     const out = await uploadRepair(config, 'j', new Uint8Array([1]), meta({ workType: 'seminarski' }), async () => res(409, { error: 'tier_mismatch', suggestedWorkType: 'diplomski' }));
     expect(out).toEqual({ kind: 'tier_mismatch', suggestedWorkType: 'diplomski' });

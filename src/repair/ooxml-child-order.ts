@@ -104,7 +104,7 @@ const TOKEN_SRC = String.raw`<!--[\s\S]*?-->|<!\[CDATA\[[\s\S]*?\]\]>|<\?[\s\S]*
  */
 interface ElementToken { name: string; closing: boolean; selfClosing: boolean; index: number; end: number; depth: number }
 
-function* elementTokens(xml: string): Generator<ElementToken> {
+export function* elementTokens(xml: string): Generator<ElementToken> {
   const tokenRe = new RegExp(TOKEN_SRC, 'g');
   let depth = 0;
   let match: RegExpExecArray | null;

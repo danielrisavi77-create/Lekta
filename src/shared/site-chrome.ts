@@ -109,7 +109,9 @@ export function isSiteChromeStage(value: string | undefined | null): value is Si
  * korak najavio kao dostupan; `aria-disabled` kaze istu stvar na elementu koji kontrola nije.
  */
 export function applySiteChromeStage(host: HTMLElement, stage: SiteChromeStage): void {
-  const steps = siteChromeSteps(stage);
+  // Radni prostor već ima svoje tri faze. Sačuvaj stvarnu fazu u zaglavlju,
+  // bez drugoga niza koraka ili najave plaćanja u besplatnoj provjeri.
+  const steps = host.ownerDocument.querySelector('.wizard-rail [data-rail]') ? [] : siteChromeSteps(stage);
   const items = [...host.querySelectorAll<HTMLElement>('[data-site-chrome-step]')];
   host.hidden = steps.length === 0;
   for (const item of items) {

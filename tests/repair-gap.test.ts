@@ -114,12 +114,25 @@ describe('commitani izvjestaj', () => {
    * (ffri-pedagogija). Medusnimka 124 bila je artefakt bodovanih formatnih unosa bez autoFixable i
    * fixerId; uzrok je popravljen u nacrtima. Jednakost ostaje.
    */
+  // DAN-6, 13. 12. 2026. Četiri profila ostaju bez posljednjeg globalnog prijedloga.
+  // ARH ima različite formate knjižica. Otisci triju snimaka UNIZD-a razlikuju se od registra.
   it('zatecena podjela ostaje vidljiva', () => {
-    expect(baked.summary.total).toBe(50);
-    expect(baked.summary['no-scored-rules']).toBe(28);
-    expect(baked.summary['assisted-profile-gated']).toBe(8);
+    expect(baked.summary.total).toBe(54);
+    expect(baked.summary['no-scored-rules']).toBe(31);
+    expect(baked.summary['assisted-profile-gated']).toBe(9);
     expect(baked.summary['not-repairable-by-nature']).toBe(8);
     expect(baked.summary['rule-shape-unusable']).toBe(6);
+  });
+
+  it('nakon povlačenja preporuka zadržava točan razlog za svaku od četiri promjene', () => {
+    expect(baked.rows.find((row) => row.profileId === 'arh-diplomski')).toEqual({
+      profileId: 'arh-diplomski', kind: 'assisted-profile-gated', scoredCheckIds: ['toc'], gates: ['requireToc'],
+    });
+    for (const profileId of ['unizd-filozofija-diplomski', 'unizd-filozofija-zavrsni', 'unizd-talijanistika-diplomski']) {
+      expect(baked.rows.find((row) => row.profileId === profileId)).toEqual({
+        profileId, kind: 'no-scored-rules', scoredCheckIds: [], gates: [],
+      });
+    }
   });
 
   it('profilna grana pokriva tocno sest osi, i to se ne smije tiho prosiriti', () => {

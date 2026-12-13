@@ -589,7 +589,7 @@
         "scoredMachineCheckable": 0,
         "scoredTotal": 0,
         "bulkPending": 0,
-        "offeredRepairOptions": 2,
+        "offeredRepairOptions": 1,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
@@ -1005,7 +1005,7 @@
       "programIds": [],
       "program": "missing",
       "rules": "verified",
-      "repair": "universal-hygiene",
+      "repair": "manual-only",
       "proof": "not-run",
       "proofSource": null,
       "assets": "generic",
@@ -1020,12 +1020,12 @@
         "scoredMachineCheckable": 1,
         "scoredTotal": 2,
         "bulkPending": 0,
-        "offeredRepairOptions": 1,
+        "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "ponudjen je samo popravak opce higijene, bez fakultetskog zahtjeva"
+        "nijedna repair opcija nije ponudjena za ovaj profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -2905,7 +2905,7 @@
         "scoredMachineCheckable": 0,
         "scoredTotal": 0,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
+        "offeredRepairOptions": 3,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 2
       },
@@ -3006,7 +3006,7 @@
         "scoredMachineCheckable": 0,
         "scoredTotal": 0,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
+        "offeredRepairOptions": 3,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
@@ -6460,7 +6460,7 @@
         "scoredMachineCheckable": 1,
         "scoredTotal": 3,
         "bulkPending": 0,
-        "offeredRepairOptions": 4,
+        "offeredRepairOptions": 3,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
@@ -6694,7 +6694,7 @@
         "scoredMachineCheckable": 0,
         "scoredTotal": 2,
         "bulkPending": 0,
-        "offeredRepairOptions": 4,
+        "offeredRepairOptions": 3,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
@@ -12277,11 +12277,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 7,
-        "scoredTotal": 7,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 5,
         "bulkPending": 0,
-        "offeredRepairOptions": 4,
-        "facultySpecificRepairOptions": 4,
+        "offeredRepairOptions": 3,
+        "facultySpecificRepairOptions": 3,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -13968,11 +13968,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 4,
-        "scoredTotal": 4,
+        "scoredMachineCheckable": 2,
+        "scoredTotal": 2,
         "bulkPending": 0,
         "offeredRepairOptions": 4,
-        "facultySpecificRepairOptions": 4,
+        "facultySpecificRepairOptions": 2,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -14001,11 +14001,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 4,
-        "scoredTotal": 4,
+        "scoredMachineCheckable": 2,
+        "scoredTotal": 2,
         "bulkPending": 0,
         "offeredRepairOptions": 4,
-        "facultySpecificRepairOptions": 4,
+        "facultySpecificRepairOptions": 2,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -14034,11 +14034,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 4,
-        "scoredTotal": 4,
+        "scoredMachineCheckable": 2,
+        "scoredTotal": 2,
         "bulkPending": 0,
         "offeredRepairOptions": 4,
-        "facultySpecificRepairOptions": 4,
+        "facultySpecificRepairOptions": 2,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -14067,11 +14067,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 4,
-        "scoredTotal": 4,
+        "scoredMachineCheckable": 2,
+        "scoredTotal": 2,
         "bulkPending": 0,
         "offeredRepairOptions": 4,
-        "facultySpecificRepairOptions": 4,
+        "facultySpecificRepairOptions": 2,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -14100,11 +14100,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 4,
-        "scoredTotal": 4,
+        "scoredMachineCheckable": 2,
+        "scoredTotal": 2,
         "bulkPending": 0,
         "offeredRepairOptions": 4,
-        "facultySpecificRepairOptions": 4,
+        "facultySpecificRepairOptions": 2,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -14133,11 +14133,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 4,
-        "scoredTotal": 4,
+        "scoredMachineCheckable": 2,
+        "scoredTotal": 2,
         "bulkPending": 0,
         "offeredRepairOptions": 4,
-        "facultySpecificRepairOptions": 4,
+        "facultySpecificRepairOptions": 2,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -14166,11 +14166,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 4,
-        "scoredTotal": 4,
+        "scoredMachineCheckable": 2,
+        "scoredTotal": 2,
         "bulkPending": 0,
         "offeredRepairOptions": 4,
-        "facultySpecificRepairOptions": 4,
+        "facultySpecificRepairOptions": 2,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -14199,11 +14199,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 4,
-        "scoredTotal": 4,
+        "scoredMachineCheckable": 2,
+        "scoredTotal": 2,
         "bulkPending": 0,
         "offeredRepairOptions": 4,
-        "facultySpecificRepairOptions": 4,
+        "facultySpecificRepairOptions": 2,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -14521,7 +14521,7 @@
       "programIds": [],
       "program": "missing",
       "rules": "advisory-only",
-      "repair": "universal-hygiene",
+      "repair": "manual-only",
       "proof": "synthetic-pass",
       "proofSource": null,
       "assets": "generic",
@@ -14536,7 +14536,7 @@
         "scoredMachineCheckable": 0,
         "scoredTotal": 0,
         "bulkPending": 0,
-        "offeredRepairOptions": 3,
+        "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
@@ -14555,7 +14555,7 @@
       "programIds": [],
       "program": "missing",
       "rules": "advisory-only",
-      "repair": "universal-hygiene",
+      "repair": "manual-only",
       "proof": "synthetic-pass",
       "proofSource": null,
       "assets": "generic",
@@ -14570,7 +14570,7 @@
         "scoredMachineCheckable": 0,
         "scoredTotal": 0,
         "bulkPending": 0,
-        "offeredRepairOptions": 3,
+        "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
@@ -15454,7 +15454,7 @@
       "programIds": [],
       "program": "missing",
       "rules": "advisory-only",
-      "repair": "universal-hygiene",
+      "repair": "manual-only",
       "proof": "synthetic-pass",
       "proofSource": null,
       "assets": "generic",
@@ -15469,7 +15469,7 @@
         "scoredMachineCheckable": 0,
         "scoredTotal": 0,
         "bulkPending": 0,
-        "offeredRepairOptions": 3,
+        "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
@@ -17511,8 +17511,8 @@
     },
     "byRepair": {
       "faculty-specific": 439,
-      "universal-hygiene": 27,
-      "manual-only": 63
+      "universal-hygiene": 23,
+      "manual-only": 67
     },
     "byProof": {
       "real-docx-pass": 42,

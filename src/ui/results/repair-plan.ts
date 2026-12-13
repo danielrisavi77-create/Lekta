@@ -1,3 +1,4 @@
+import { selectedByDefault } from '../../repair/default-selection';
 /**
  * PLAN ISPRAVAKA: sto ce se popraviti, sto trazi tvoju odluku, sto moras sam.
  *
@@ -90,9 +91,7 @@ export function buildRepairPlan(
   const odluka: PlanStavka[] = [];
   for (const it of items) {
     if (it.requiresConfirmation === true) { odluka.push(uStavku(it, findings)); continue; }
-    // `violated !== false` je ISTO pravilo koje koristi `defaultSelectedItems`; drugo pravilo ovdje
-    // znacilo bi da plan obecava jedno, a popravak radi drugo.
-    if (it.violated !== false) { sigurni.push(uStavku(it, findings)); continue; }
+    if (selectedByDefault(it)) { sigurni.push(uStavku(it, findings)); continue; }
     // PREPORUKA FAKULTETA je izbor, pa pripada odluci.
     if (it.recommended === true) { odluka.push(uStavku(it, findings)); continue; }
     // OSTALO NE ULAZI (ispravak 2026-09-08, nadjen na snimci): stavke koje nisu prekrsene ni

@@ -67,15 +67,16 @@
       "sourceId": "simet-pravilnik-studiranje",
       "sourcePage": "Prilog II, t.6 Izgled teksta (str. 45)",
       "quote": "Tekst se piše u Times New Roman 12, jednostruki prored, osim dijelova označenih sa * koji se pišu veličinom slova 14.",
-      "status": "verified",
-      "scored": true,
-      "autoFixable": true,
+      "status": "needs-recheck",
+      "scored": false,
+      "autoFixable": false,
       "fixerId": "line-spacing-fixer",
       "verifiedHash": "5350853e639a4f66d09c5ea6664eee96e317bbe8569b053632050ed52c16ec3d",
       "lastVerified": "2026-07-16",
       "verifiedBy": "Daniel",
       "reviewedBy": "Daniel",
-      "confirmedVia": "human-audit"
+      "confirmedVia": null,
+      "note": "DAN-6. Prilog II pravilnika za 2026./2027. navodi prored 1,5 i do 40 stranica. Provjeriti primjenjivost po upisu prema člancima 61. i 64. prije nove potvrde. https://www.simet.unizg.hr/sites/default/files/Dokumenti/Pravilnik%20o%20studiranju%202026%20procisceni%20tekst.pdf"
     },
     {
       "ruleId": "simet-zavrsni--paper-size",
@@ -139,13 +140,15 @@
       "sourceId": "simet-pravilnik-studiranje",
       "sourcePage": "Prilog II, cl. XI (str. 40)",
       "quote": "Završni rad, obima maksimalno 30 stranica pisanih u Times New Roman 12 na hrvatskom jeziku, jednostruki prored, ovjeren potpisom voditelja (i suvoditelja ako je imenovan) predaje se u Studentsku referadu.",
-      "status": "verified",
-      "scored": true,
+      "status": "needs-recheck",
+      "scored": false,
       "verifiedHash": "5350853e639a4f66d09c5ea6664eee96e317bbe8569b053632050ed52c16ec3d",
       "lastVerified": "2026-07-16",
       "verifiedBy": "Daniel",
       "reviewedBy": "Daniel",
-      "confirmedVia": "human-audit"
+      "confirmedVia": null,
+      "autoFixable": false,
+      "note": "DAN-6. Prilog II pravilnika za 2026./2027. navodi prored 1,5 i do 40 stranica. Provjeriti primjenjivost po upisu prema člancima 61. i 64. prije nove potvrde. https://www.simet.unizg.hr/sites/default/files/Dokumenti/Pravilnik%20o%20studiranju%202026%20procisceni%20tekst.pdf"
     },
     {
       "ruleId": "simet-zavrsni--required-sections",

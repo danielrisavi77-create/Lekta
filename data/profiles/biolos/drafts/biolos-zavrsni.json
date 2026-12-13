@@ -152,6 +152,26 @@
       "lastVerified": "2026-07-27",
       "confirmedVia": "ai-1pass-batch",
       "verifiedHash": "eeb93c1ed214c9f2c7c5e4eeedb7918ec501a503777ebe21327b886a93664fd8"
+    },
+    {
+      "ruleId": "biolos-zavrsni--justify",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "justify",
+      "value": true,
+      "category": "format",
+      "label": "Obostrano poravnanje",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "biolos-pravilnik-zavrsni-2023",
+      "sourcePage": null,
+      "quote": "s poravnanjem po objema marginama.",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null
     }
   ]
 }

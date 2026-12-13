@@ -92,6 +92,8 @@ export interface ViolationOptions {
    * sam DOI ili susjedstvo.
    */
   structural?: boolean | readonly StructuralViolationId[];
+  /** Strogi dokaz mora zaobici SVE dopustene vrijednosti i doista prekrsiti minimum. */
+  strictTargets?: boolean;
 }
 
 /** Je li os ukljucena za ovaj poziv? */
@@ -167,11 +169,21 @@ export async function buildViolatingDocx(
   };
 
   if (fontTarget) {
-    para.font = otherFont(fontTarget);
+    const allowed = targets.font?.fontNameAllowed;
+    const fonts = Array.isArray(allowed) ? allowed : [fontTarget];
+    para.font = options.strictTargets
+      ? [otherFont(fontTarget), 'Georgia', 'Verdana', 'Tahoma'].find((name) =>
+          !fonts.some((font) => String(font).trim().toLowerCase() === name.toLowerCase()))
+      : otherFont(fontTarget);
+    if (!para.font) throw new Error('Generator nema font izvan dopustenog skupa.');
     violated.push('font');
   }
   if (sizeTarget != null) {
-    para.sizePt = otherSizePt(sizeTarget);
+    const sizes = targets['font-size']?.fontSizeAllowedPt;
+    para.sizePt = options.strictTargets && Array.isArray(sizes)
+      ? [sizeTarget + 1, sizeTarget - 1, sizeTarget + 0.5, sizeTarget - 0.5].find((size) => !sizes.includes(size))
+      : otherSizePt(sizeTarget);
+    if (para.sizePt == null) throw new Error('Generator nema velicinu izvan dopustenog skupa.');
     violated.push('font-size');
   }
   if (spacingTarget != null) {
@@ -217,6 +229,16 @@ export async function buildViolatingDocx(
   ];
 
   const structural = options.structural;
+  // Kad naslovnica ima vlastite rubove, pogreška je u tijelu rada. Jedinstvena
+  // sekcija ne bi dopuštala taj zahvat bez promjene ispravne naslovnice.
+  const coverMargins = (profile as { coverMarginsCm?: DocSpec['marginsCm'] } | null)?.coverMarginsCm;
+  const needsToc = wants(structural, 'toc-field') && (profile as { requireToc?: unknown } | null)?.requireToc === true;
+  if (coverMargins && marginsTarget) {
+    const section = { marginsCm: coverMargins, ...(paperTarget ? { pageCm: paperTarget } : {}) };
+    paragraphs.unshift({ text: 'Naslov rada', section });
+  } else if (needsToc) {
+    paragraphs.unshift({ text: 'Naslov rada' });
+  }
   if (structural) {
     /**
      * `toc-field`: odlomak "Sadrzaj" mora biti na indeksu >= 1 (`tocFieldItem` odbija indeks 0),
@@ -224,8 +246,8 @@ export async function buildViolatingDocx(
      * sadrzaja se NE upisuju: upravo njihov izostanak je stanje koje `toc-field-fixer` popravlja.
      * Naslov "Uvod" ispod njega daje polju sto indeksirati.
      */
-    if (wants(structural, 'toc-field') && (profile as { requireToc?: unknown } | null)?.requireToc === true) {
-      paragraphs.unshift({ text: 'Naslov rada' }, { text: 'Sadrzaj', styleId: 'Heading1' });
+    if (needsToc) {
+      paragraphs.splice(1, 0, { text: 'Sadrzaj', styleId: 'Heading1' });
       violated.push('toc-field');
     }
 
@@ -430,11 +452,12 @@ export async function buildViolatingDocx(
 
   if (marginsTarget) {
     // Margine pomaknute za 1 cm od ciljanih, u smjeru koji nikad ne izlazi iz razumnog raspona.
+    const delta = options.strictTargets && targets.margins?.minimum === true ? -1 : 1;
     spec.marginsCm = {
-      top: marginsTarget.top + 1,
-      right: marginsTarget.right + 1,
-      bottom: marginsTarget.bottom + 1,
-      left: marginsTarget.left + 1,
+      top: marginsTarget.top + delta,
+      right: marginsTarget.right + delta,
+      bottom: marginsTarget.bottom + delta,
+      left: marginsTarget.left + delta,
     };
     violated.push('margins');
   }

@@ -138,10 +138,11 @@
         "right": 2.5,
         "bottom": 2.5,
         "left": 2.5,
-        "minimum": true
+        "minimum": true,
+        "maximum": 3.5
       },
       "category": "format",
-      "label": "Margine (najmanje 2,5 cm; izvor ima i gornju granicu 3,5 cm)",
+      "label": "Margine od 2,5 do 3,5 cm",
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "mvi-upute-pismeni-radovi-2025",

@@ -123,6 +123,18 @@ export function resolveParams(
   return { params, source: 'profile' };
 }
 
+/**
+ * Stari panel može poslati povučenu vrijednost i nakon osvježenja registra.
+ * Šest osnovnih svojstava vezanih uz imenovano pravilo dolazi iz aktualnog profila
+ * ili njegove izričite mentorske iznimke. Opći zahtjevi nemaju taj oblik.
+ */
+export function staleFormattingRequest(
+  profileRef: string | null, ruleId: string, fixerId: string, source: ParamSource,
+): boolean {
+  return ['line-spacing-fixer', 'margins-fixer', 'paper-size-fixer', 'font-fixer', 'alignment-fixer'].includes(fixerId) && source === 'client' &&
+    !!profileRef && ruleId.startsWith(profileRef + '--');
+}
+
 /** Ima li ovaj profil ijedno pravilo s pecenom vrijednoscu (za dijagnostiku i testove). */
 export function hasParamAuthority(profileRef: string | null | undefined): boolean {
   return !!profileRef && !!PARAM_AUTHORITY[profileRef];
