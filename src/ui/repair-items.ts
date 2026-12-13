@@ -550,8 +550,8 @@ export function sectionNumberingTargets(
 }
 
 /**
- * Popravak numeriranja stranica od Uvoda (BL-06 korak a): rimski na prednjim listovima,
- * arapski od Uvoda (start=1). Gejtano profilnim flagom checkPageNumberStartAtIntro (isti
+ * Popravak početka numeriranja od Uvoda (BL-06 korak a). Prednje listove i
+ * druge sekcije mijenja samo uz izričito propisanu shemu. Gejtano profilnim flagom checkPageNumberStartAtIntro (isti
  * obrazac kao paragraphSpacingRepairableItem) I detektabilnom granicom Uvoda iz
  * result.details (sections + introParagraphIndex). Kad dokument nema split sekcija, popravak
  * se ne nudi (fixer bi ionako bio bit-identican no-op). violated se ocitava iz checkova
@@ -1579,6 +1579,7 @@ export function introSectionItem(result: any, profile: any): RepairableItem[] {
       matchKeys: [CHECK_TITLE['page-number-start'], CHECK_TITLE['page-number-scheme']],
       requiresConfirmation: true,
       confirmationText:
+        (profile.checkPageNumberScheme === true ? '' : 'Rimski brojevi dodatna su mogućnost. Profil propisuje samo početak numeriranja od Uvoda. ') +
         `Umetnut ćemo prijelom sekcije neposredno prije ${introIdx}. odlomka (Uvod). ` +
         'Prednji listovi (naslovnica, sažetak, sadržaj) dobivaju rimske brojeve, glavni tekst od Uvoda arapske od 1, ' +
         'a naslovnica ostaje bez broja. Provjeri da je to točno mjesto početka Uvoda prije nego nastaviš.',

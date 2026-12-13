@@ -6852,15 +6852,13 @@
    "verifiedAt": "2026-07-02",
    "citation": "harvard",
    "facts": [
-    "Sadržaj je izrijekom oznacen zvjezdicom kao obvezatan dio ocjenskog rada (imperativ).",
-    "Literatura se u tekstu citira autor-godina u zagradi, npr. (Lovri 1988) (imperativ) -> harvard.",
-    "Kompozicija rada je preporucena i rad ne mora nuzno sadržavati sve nabrojene dijelove pa je popis obveznih cjelina advisory.",
-    "Naputak ne propisuje font, veličinu slova, prored, margine, format papira, numeraciju stranica ni obostrano poravnanje."
+    "Naputak označuje obvezne dijelove rada zvjezdicom. Među njima je sadržaj.",
+    "U tekstu se u zagradi navode prezime autora i godina izdanja."
    ],
    "sources": [
     {
-     "t": "Opci naputak za pisanje ocjenskih radova na Geodetskom fakultetu",
-     "u": "https://www.geof.unizg.hr/wp-content/uploads/2020/02/Naputak_za_pisanje_ocjenskih_radova.pdf"
+     "t": "Opci naputak za pisanje ocjenskih radova na Geodetskom fakultetu (13.7.2026.)",
+     "u": "https://www.geof.unizg.hr/wp-content/uploads/2026/07/Naputak_za_pisanje_ocjenskih_radova-2.pdf"
     }
    ]
   },
@@ -6875,15 +6873,13 @@
    "verifiedAt": "2026-07-02",
    "citation": "harvard",
    "facts": [
-    "Sadržaj je izrijekom oznacen zvjezdicom kao obvezatan dio ocjenskog rada (imperativ).",
-    "Literatura se u tekstu citira autor-godina u zagradi, npr. (Lovri 1988) (imperativ) -> harvard.",
-    "Kompozicija rada je preporucena i rad ne mora nuzno sadržavati sve nabrojene dijelove pa je popis obveznih cjelina advisory.",
-    "Prosireni sažetak na hrvatskom piše se kada je disertacija napisana na engleskom jeziku."
+    "Naputak označuje obvezne dijelove rada zvjezdicom. Među njima je sadržaj.",
+    "U tekstu se u zagradi navode prezime autora i godina izdanja."
    ],
    "sources": [
     {
-     "t": "Opci naputak za pisanje ocjenskih radova na Geodetskom fakultetu",
-     "u": "https://www.geof.unizg.hr/wp-content/uploads/2020/02/Naputak_za_pisanje_ocjenskih_radova.pdf"
+     "t": "Opci naputak za pisanje ocjenskih radova na Geodetskom fakultetu (13.7.2026.)",
+     "u": "https://www.geof.unizg.hr/wp-content/uploads/2026/07/Naputak_za_pisanje_ocjenskih_radova-2.pdf"
     }
    ]
   },
@@ -10664,10 +10660,8 @@
     "final"
    ],
    "verifiedAt": "2026-07-16",
-   "pageMax": 30,
    "font": "Times New Roman",
    "size": 12,
-   "spacing": 1,
    "sections": [
     "sazetak na hrvatskom",
     "abstract na engleskom",
@@ -10677,6 +10671,10 @@
     "popis literature"
    ],
    "sources": [
+    {
+     "t": "Pravilnik o studiranju iz 2026., članci 61. i 64. te Prilog II",
+     "u": "https://www.simet.unizg.hr/sites/default/files/Dokumenti/Pravilnik%20o%20studiranju%202026%20procisceni%20tekst.pdf"
+    },
     {
      "t": "Pravilnik o studiranju na preddiplomskim studijima i diplomskom studiju Metalurskog fakulteta (Prilog II: Naputak o zavrsnom radu)",
      "u": "https://arhiva.simet.hr/vidik.simet.hr/simet/hr/nastava/osnovna-pravila-studiranja/pravilnik-o-studiranju/Pravilnik%20o%20studiranju%20na%20preddiplomskim%20i%20diplomskom%20studiju%20Metalurskog%20fakulteta.pdf"
@@ -13342,8 +13340,8 @@
    "spacing": 1.5,
    "sources": [
     {
-     "t": "Upute za izradu zavrsnog rada (Veleuciliste studija sigurnosti, lipanj 2023)",
-     "u": "https://www.ssbm.ch/dokument/Upute%20za%20izradu%20zavrsnog%20rada.pdf?_t=1699439120"
+     "t": "Upute za izradu diplomskog rada (Veleučilište studija sigurnosti)",
+     "u": "https://www.ssbm.ch/dokument/Upute%20za%20izradu%20diplomskog%20rada.pdf?_t=1699439120"
     }
    ]
   },

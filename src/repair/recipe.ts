@@ -89,13 +89,15 @@ const DOCUMENT_CONDITIONAL: Array<{
   {
     gate: (p) => p?.checkPageNumberStartAtIntro === true,
     item: (p) => ({
-      ruleId: 'page-numbering-universal',
-      fixerId: 'page-numbering-fixer',
+      // Opis dvaju mogućih zahvata. Bez granice sekcije i potvrde iz dokumenta
+      // prazni parametri ne smiju postati izvršiv zahtjev.
+      ruleId: 'page-numbering-universal / section-insert-intro',
+      fixerId: 'page-numbering-fixer / section-insert-fixer',
       label: 'Numeriranje stranica od Uvoda',
       scope: 'profil',
       target: p?.checkPageNumberScheme === true ? 'Rimski brojevi prije Uvoda i arapski od 1 u Uvodu' : 'Početak od 1 samo u sekciji Uvoda',
       params: {},
-      condition: 'Prijelom sekcije je neposredno ispred Uvoda. Za sam početak numeracije potrebno je postojeće decimalno polje PAGE u toj sekciji.',
+      condition: 'Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima.',
     }),
   },
   {

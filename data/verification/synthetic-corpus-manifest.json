@@ -24919,7 +24919,6 @@
         "size": [
           12
         ],
-        "spacing": 1,
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": true,
@@ -31588,7 +31587,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-09T06:07:22.120Z",
-  "generatedFromCommit": "a292077fe8713608968e845edc07438fb38d5986",
+  "generatedAt": "2026-12-13T00:02:26.562Z",
+  "generatedFromCommit": "ea88a9d2b88074935464ec6fb06a073d07352599",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

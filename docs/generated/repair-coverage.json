@@ -1383,7 +1383,7 @@
     },
     {
       "profileId": "simet-zavrsni",
-      "offeredOptionCount": 4
+      "offeredOptionCount": 3
     },
     {
       "profileId": "more-zavrsni",
@@ -13805,14 +13805,6 @@
     },
     {
       "profileId": "simet-zavrsni",
-      "ruleId": "simet-zavrsni--line-spacing",
-      "fixerId": "line-spacing-fixer",
-      "checkId": "line-spacing",
-      "templateId": "basic-text-styles",
-      "recommended": false
-    },
-    {
-      "profileId": "simet-zavrsni",
       "ruleId": "simet-zavrsni--paper-size",
       "fixerId": "paper-size-fixer",
       "checkId": "paper-size",
@@ -19123,8 +19115,8 @@
   ],
   "summary": {
     "profileCount": 500,
-    "profileOptionCount": 2093,
-    "rowCount": 2093,
+    "profileOptionCount": 2092,
+    "rowCount": 2092,
     "fixerCount": 6,
     "registeredFixerCount": 31,
     "profileFixerCount": 5,

@@ -779,10 +779,6 @@ Ukupno profila bez uzorka: **495/500**.
 
 - **securus-zavrsni** — 4 ponudjenih opcija
 
-## Metalurski fakultet (simet)
-
-- **simet-zavrsni** — 4 ponudjenih opcija
-
 ## Biotehnicki odjel (UNISB) (btho)
 
 - **unisb-btho-diplomski** — 4 ponudjenih opcija
@@ -855,6 +851,10 @@ Ukupno profila bez uzorka: **495/500**.
 
 - **mathos-diplomski** — 3 ponudjenih opcija
 - **mathos-zavrsni** — 3 ponudjenih opcija
+
+## Metalurski fakultet (simet)
+
+- **simet-zavrsni** — 3 ponudjenih opcija
 
 ## Veleučilište Velika Gorica (vvg)
 

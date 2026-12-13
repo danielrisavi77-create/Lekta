@@ -9,7 +9,7 @@ import { patchMargins, patchPaperSize } from '../src/repair/xml-patch';
 import { readZip } from '../src/repair/zip-codec';
 import { ensureTemplatesHeavy, selectTemplate } from '../src/title-pages/template-loader';
 import { buildAllRepairableItems } from '../src/ui/repair-item-assembly';
-import { buildRepairableItems, pageNumberingRepairableItem } from '../src/ui/repair-items';
+import { buildRepairableItems, introSectionRepairableItem, pageNumberingRepairableItem } from '../src/ui/repair-items';
 import { allConformanceCases, buildComposedProfile } from './helpers/conformance';
 import { buildDocx } from './helpers/docx-builder';
 import { visibleParagraphs } from './helpers/visible-text-contract';
@@ -161,6 +161,14 @@ describe('Početak numeriranja i shema', () => {
       expect(pageNumberingRepairableItem(data, profile)).toEqual([]);
     }
   });
+  it('bez prijeloma izričito traži pristanak za dodatno rimsko numeriranje', () => {
+    const result = { details: { introParagraphIndex: 3, sections: [{ paragraphIndex: 8 }] }, checks: [] };
+    const [option] = introSectionRepairableItem(result, profile);
+    expect(option.requiresConfirmation).toBe(true);
+    expect(option.confirmationText).toContain('dodatna su mogućnost');
+    expect(pageNumberingRepairableItem(result, profile)).toEqual([]);
+  });
+
   it('uz sam početak od 1 ne mijenja ni prednje listove ni prilog', async () => {
     const [item] = pageNumberingRepairableItem(make(2, true), profile);
     expect(item.params.targets).toEqual([{ sectionIndex: 1, fmt: 'decimal', start: 1 }]);

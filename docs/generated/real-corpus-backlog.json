@@ -2128,12 +2128,6 @@
       "offeredOptionCount": 4
     },
     {
-      "profileId": "simet-zavrsni",
-      "unitId": "simet",
-      "facultyLabel": "Metalurski fakultet",
-      "offeredOptionCount": 4
-    },
-    {
       "profileId": "sumfak-doktorski",
       "unitId": "sumfak",
       "facultyLabel": "Fakultet šumarstva i drvne tehnologije",
@@ -2479,6 +2473,12 @@
       "profileId": "riteh-doktorski",
       "unitId": "riteh",
       "facultyLabel": "Tehnički fakultet u Rijeci",
+      "offeredOptionCount": 3
+    },
+    {
+      "profileId": "simet-zavrsni",
+      "unitId": "simet",
+      "facultyLabel": "Metalurski fakultet",
       "offeredOptionCount": 3
     },
     {
