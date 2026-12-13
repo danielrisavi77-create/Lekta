@@ -96,9 +96,12 @@
       "ruleId": "adu-snimanje-diplomski--font",
       "checkId": "font",
       "label": "Font glavnog teksta (preporuka)",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "font-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": [
+        "Times New Roman"
+      ],
       "sourcePage": "Prilog 1, cl. 2",
       "lastVerified": "2026-12-09"
     },
@@ -106,9 +109,10 @@
       "ruleId": "adu-snimanje-diplomski--justify",
       "checkId": "justify",
       "label": "Obostrano poravnanje (preporuka)",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "alignment-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": true,
       "sourcePage": "Prilog 1, cl. 2",
       "lastVerified": "2026-12-09"
     }
@@ -2611,28 +2615,6 @@
   ],
   "efzg-seminarski": [
     {
-      "ruleId": "efzg-seminarski--font-size",
-      "checkId": "font-size",
-      "label": "Velicina slova (preporuka)",
-      "status": "advisory",
-      "fixerId": "font-fixer",
-      "recommended": true,
-      "value": 12,
-      "sourcePage": "Metodologija izrade rada, Izgled rada",
-      "lastVerified": "2026-08-01"
-    },
-    {
-      "ruleId": "efzg-seminarski--line-spacing",
-      "checkId": "line-spacing",
-      "label": "Prored (preporuka)",
-      "status": "advisory",
-      "fixerId": "line-spacing-fixer",
-      "recommended": true,
-      "value": 1.5,
-      "sourcePage": "Metodologija izrade rada, Izgled rada",
-      "lastVerified": "2026-08-01"
-    },
-    {
       "ruleId": "efzg-seminarski--footnote-size",
       "checkId": "footnote-size",
       "label": "Velicina fusnote (preporuka)",
@@ -4245,9 +4227,12 @@
       "ruleId": "ffos-informatologija-seminarski--font",
       "checkId": "font",
       "label": "Vrsta slova (preporuka)",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "font-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": [
+        "Times New Roman"
+      ],
       "sourcePage": "I. dio, 4. Tekst seminarskog rada, uređivanje teksta",
       "lastVerified": "2026-12-09"
     },
@@ -4255,9 +4240,12 @@
       "ruleId": "ffos-informatologija-seminarski--font-size",
       "checkId": "font-size",
       "label": "Velicina slova (preporuka)",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "font-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": [
+        12
+      ],
       "sourcePage": "I. dio, 4. Tekst seminarskog rada, uređivanje teksta",
       "lastVerified": "2026-12-09"
     },
@@ -4265,9 +4253,10 @@
       "ruleId": "ffos-informatologija-seminarski--line-spacing",
       "checkId": "line-spacing",
       "label": "Prored (preporuka)",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "line-spacing-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": 1.5,
       "sourcePage": "I. dio, 4. Tekst seminarskog rada, uređivanje teksta",
       "lastVerified": "2026-12-09"
     },
@@ -4275,9 +4264,10 @@
       "ruleId": "ffos-informatologija-seminarski--justify",
       "checkId": "justify",
       "label": "Obostrano poravnanje (preporuka)",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "alignment-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": true,
       "sourcePage": "I. dio, 4. Tekst seminarskog rada, uređivanje teksta",
       "lastVerified": "2026-12-09"
     }
@@ -5373,6 +5363,28 @@
         "sort": "alphabetical",
         "authorYearSuffixes": true
       }
+    }
+  ],
+  "ffri-pedagogija-seminarski": [
+    {
+      "ruleId": "ffri-pedagogija-seminarski--font-size",
+      "checkId": "font-size",
+      "label": "Velicina slova",
+      "status": "verified",
+      "fixerId": "font-fixer",
+      "autoFixable": true,
+      "sourcePage": "PDF str. 2, tablica, redak VELIČINA FONTA",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "ruleId": "ffri-pedagogija-seminarski--margins",
+      "checkId": "margins",
+      "label": "Margine",
+      "status": "verified",
+      "fixerId": "margins-fixer",
+      "autoFixable": true,
+      "sourcePage": "PDF str. 2, tablica, redak MARGINE",
+      "lastVerified": "2026-12-13"
     }
   ],
   "ffri-povum-diplomski": [
@@ -6695,9 +6707,14 @@
       "ruleId": "ffzg-svedski-zavrsni--font",
       "checkId": "font",
       "label": "Vrsta slova",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "font-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": [
+        "Arial",
+        "Calibri",
+        "Times New Roman"
+      ],
       "sourcePage": "PDF str. 18, Formatiranje rada",
       "lastVerified": "2026-12-09"
     },
@@ -7709,9 +7726,12 @@
       "ruleId": "foozos-doktorski--font",
       "checkId": "font",
       "label": "Font",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "font-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": [
+        "Times New Roman"
+      ],
       "sourcePage": "PDF str. 1",
       "lastVerified": "2026-12-09"
     },
@@ -12500,9 +12520,13 @@
       "ruleId": "medri-doktorski--font",
       "checkId": "font",
       "label": "Vrsta slova",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "font-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": [
+        "Arial",
+        "Times New Roman"
+      ],
       "sourcePage": "PDF str. 1, A. Oblikovanje doktorskog rada",
       "lastVerified": "2026-12-09"
     },
@@ -13051,9 +13075,12 @@
       "ruleId": "mefst-doktorski--font",
       "checkId": "font",
       "label": "Preporučeni font",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "font-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": [
+        "Times New Roman"
+      ],
       "sourcePage": "PDF str. 1, završne natuknice",
       "lastVerified": "2026-12-09"
     },
@@ -13061,9 +13088,12 @@
       "ruleId": "mefst-doktorski--font-size",
       "checkId": "font-size",
       "label": "Preporučena veličina slova",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "font-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": [
+        12
+      ],
       "sourcePage": "PDF str. 1, završne natuknice",
       "lastVerified": "2026-12-09"
     },
@@ -13071,9 +13101,10 @@
       "ruleId": "mefst-doktorski--line-spacing",
       "checkId": "line-spacing",
       "label": "Preporučeni prored",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "line-spacing-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": 1.5,
       "sourcePage": "PDF str. 1, završne natuknice",
       "lastVerified": "2026-12-09"
     }
@@ -14610,17 +14641,6 @@
       "lastVerified": "2026-07-02"
     },
     {
-      "ruleId": "pmf-matematika-graduate--line-spacing",
-      "checkId": "line-spacing",
-      "label": "Prored (15pt)",
-      "status": "advisory",
-      "fixerId": "line-spacing-fixer",
-      "recommended": true,
-      "value": 15,
-      "sourcePage": "Prilog 1: Upute za izradu diplomskog rada, II. Izgled diplomskog rada",
-      "lastVerified": "2026-07-03"
-    },
-    {
       "ruleId": "pmf-matematika-graduate--margins",
       "checkId": "margins",
       "label": "Margine (jednostrani tisak)",
@@ -15508,9 +15528,12 @@
       "ruleId": "pravos-doktorski--font",
       "checkId": "font",
       "label": "Font",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "font-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": [
+        "Times New Roman"
+      ],
       "sourcePage": "PDF str. 1",
       "lastVerified": "2026-12-09"
     },
@@ -22069,9 +22092,12 @@
       "ruleId": "vnt-seminarski--font-size",
       "checkId": "font-size",
       "label": "Velicina slova",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "font-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": [
+        12
+      ],
       "sourcePage": "PDF str. 2",
       "lastVerified": "2026-12-09"
     },
@@ -22079,9 +22105,12 @@
       "ruleId": "vnt-seminarski--font",
       "checkId": "font",
       "label": "Vrsta slova",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "font-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": [
+        "Times New Roman"
+      ],
       "sourcePage": "PDF str. 2",
       "lastVerified": "2026-12-09"
     },
@@ -22089,9 +22118,10 @@
       "ruleId": "vnt-seminarski--line-spacing",
       "checkId": "line-spacing",
       "label": "Prored",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "line-spacing-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": 1.5,
       "sourcePage": "PDF str. 2",
       "lastVerified": "2026-12-09"
     },
@@ -22099,9 +22129,10 @@
       "ruleId": "vnt-seminarski--justify",
       "checkId": "justify",
       "label": "Obostrano poravnanje",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "alignment-fixer",
-      "autoFixable": true,
+      "recommended": true,
+      "value": true,
       "sourcePage": "PDF str. 2",
       "lastVerified": "2026-12-09"
     }

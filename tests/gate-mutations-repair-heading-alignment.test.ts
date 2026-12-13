@@ -61,6 +61,7 @@ async function regressions() {
 
 afterEach(() => {
   vi.doUnmock('../src/repair/fixed-box-guard');
+  vi.doUnmock('../src/repair/run-level');
   vi.resetModules();
 });
 
@@ -75,4 +76,48 @@ it('bez zaštite naslova popravak tijela oduzima upravo dva boda za naslov', asy
     inheritedHeadingAlignments: () => [],
   }));
   expect(await regressions()).toEqual([{ id: 'structure.heading.align', lostPoints: 2 }]);
+});
+
+async function leftAlignedBody() {
+  const { applyFixers } = await import('../src/repair/apply-fixers');
+  const id = 'ffzg-psihologija-diplomski';
+  const rule = id + '--justify';
+  const input = buildDocx({
+    stylesXml: style.replace('w:val="left"', 'w:val="both"'),
+    paragraphs: [{ text: '1. UVOD', styleId: 'Heading1' },
+      ...Array.from({ length: 10 }, (_, i) => ({ text: 'Primjer izravnog poravnanja običnog teksta. ' + i, jc: 'both' }))],
+  });
+  const { source, params } = resolveRequestParams(id, rule, fixerId, { deep: true }, false);
+  expect(source).toBe('profile');
+  expect(params).toMatchObject({ val: 'left', deep: true });
+  const requests = [{ ruleId: rule, fixerId, params }];
+  const first = await applyFixers(input, requests);
+  expect(first.integrityFailure ?? null).toBeNull();
+  expect(first.changelog.map(item => item.ruleId)).toEqual([rule]);
+  await assertPackageIntact(input, first.docxBytes, id);
+  expect(await text(first.docxBytes)).toEqual(await text(input));
+  const second = await applyFixers(first.docxBytes, requests);
+  expect(second.changelog).toEqual([]);
+  expect(second.docxBytes).toBe(first.docxBytes);
+  const read = async (data: Uint8Array) =>
+    (await analyzeFixture(new File([data], 'primjer.docx'), { profileId: id })).details.measurements.body.align.value;
+  expect(await read(input)).toBe('both');
+  return read(first.docxBytes);
+}
+
+it('FFZG psihologija nakon izričitog odabira lijevo poravnava i izravno oblikovane odlomke', async () => {
+  expect(await leftAlignedBody()).toBe('left');
+});
+
+it('promjena samo stila lažno bi prijavila uspjeh i ostavila tijelo obostrano poravnato', async () => {
+  vi.resetModules();
+  vi.doMock('../src/repair/run-level', async (importOriginal) => {
+    const original = await importOriginal<typeof import('../src/repair/run-level')>();
+    return {
+      ...original,
+      stripDirectFormatting: (xml: string, opts: Parameters<typeof original.stripDirectFormatting>[1]) =>
+        original.stripDirectFormatting(xml, { ...opts, stripBothJustify: false }),
+    };
+  });
+  expect(await leftAlignedBody()).toBe('both');
 });

@@ -558,12 +558,15 @@ export function alignmentFixer(
         afterLabel: `Poravnanje: ${ALIGNMENT_LABELS[result.after['w:val']] ?? result.after['w:val']}`,
       };
 
-  // Deep ima smisla samo kad je cilj obostrano: skida se iskljucivo left/start
-  // (Word default), namjerno centriranje/desno ostaje. Backstop uvjet: Normal
-  // stil ima w:jc (result.found), inace nema jamstva ciljanog poravnanja.
+  // Izravno poravnanje ima prednost pred stilom. Ukloni samo suprotnu
+  // postavku glavnog teksta, i to tek kad stil stvarno sadrži zadani cilj.
   const deepResult =
-    deep && val === 'both' && result.found['w:val'] === true
-      ? stripDirectFormatting(base.parts.documentXml, { stripLeftJustify: true, allowedStyleId })
+    deep && (val === 'both' || val === 'left') && result.found['w:val'] === true
+      ? stripDirectFormatting(base.parts.documentXml, {
+          stripLeftJustify: val === 'both',
+          stripBothJustify: val === 'left',
+          allowedStyleId,
+        })
       : null;
   return combineDeep(base, parts, deepResult);
 }

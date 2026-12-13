@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "rules": 2786,
-  "units": 1843,
+  "rules": 2770,
+  "units": 1827,
   "proposals": [
     {
       "sourceId": "adu-montaza-diplomski",
@@ -235,43 +235,6 @@
     },
     {
       "sourceId": "adu-pravilnik-snimanje-2024",
-      "checkId": "font",
-      "sourcePage": "Prilog 1, cl. 2",
-      "value": [
-        "Times New Roman"
-      ],
-      "quote": "Preporučeno je obostrano poravnanje teksta, te korištenje fonta Times New Roman za glavni tekst, a Arial za tekst u tabelama.",
-      "ruleCount": 1,
-      "profileIds": [
-        "adu-snimanje-diplomski"
-      ],
-      "ruleIds": [
-        "adu-snimanje-diplomski--font"
-      ],
-      "proposedModality": "recommendation",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "recommendation"
-      ],
-      "namedScopes": [
-        "table",
-        "body"
-      ],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "human"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak",
-        "recenica imenuje vise dijelova rada: table, body"
-      ]
-    },
-    {
-      "sourceId": "adu-pravilnik-snimanje-2024",
       "checkId": "font-size",
       "sourcePage": "Prilog 1, cl. 2",
       "value": [
@@ -374,41 +337,6 @@
       "needsHuman": true,
       "reasons": [
         "recenica imenuje vise dijelova rada: footnote, body"
-      ]
-    },
-    {
-      "sourceId": "adu-pravilnik-snimanje-2024",
-      "checkId": "justify",
-      "sourcePage": "Prilog 1, cl. 2",
-      "value": true,
-      "quote": "Preporučeno je obostrano poravnanje teksta, te korištenje fonta Times New Roman za glavni tekst, a Arial za tekst u tabelama.",
-      "ruleCount": 1,
-      "profileIds": [
-        "adu-snimanje-diplomski"
-      ],
-      "ruleIds": [
-        "adu-snimanje-diplomski--justify"
-      ],
-      "proposedModality": "recommendation",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "recommendation"
-      ],
-      "namedScopes": [
-        "table",
-        "body"
-      ],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "human"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak",
-        "recenica imenuje vise dijelova rada: table, body"
       ]
     },
     {
@@ -11879,132 +11807,6 @@
     },
     {
       "sourceId": "ffos-informatologija-upute",
-      "checkId": "font",
-      "sourcePage": "I. dio, 4. Tekst seminarskog rada, uređivanje teksta",
-      "value": [
-        "Times New Roman"
-      ],
-      "quote": "Za tekst se preporuča koristiti font Times New Roman, veličine 12 točaka, prored 1,5 i obostrano poravnanje.",
-      "ruleCount": 1,
-      "profileIds": [
-        "ffos-informatologija-seminarski"
-      ],
-      "ruleIds": [
-        "ffos-informatologija-seminarski--font"
-      ],
-      "proposedModality": "recommendation",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "recommendation"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "human"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak"
-      ]
-    },
-    {
-      "sourceId": "ffos-informatologija-upute",
-      "checkId": "font-size",
-      "sourcePage": "I. dio, 4. Tekst seminarskog rada, uređivanje teksta",
-      "value": 12,
-      "quote": "Za tekst se preporuča koristiti font Times New Roman, veličine 12 točaka, prored 1,5 i obostrano poravnanje.",
-      "ruleCount": 1,
-      "profileIds": [
-        "ffos-informatologija-seminarski"
-      ],
-      "ruleIds": [
-        "ffos-informatologija-seminarski--font-size"
-      ],
-      "proposedModality": "recommendation",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "recommendation"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "human"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak"
-      ]
-    },
-    {
-      "sourceId": "ffos-informatologija-upute",
-      "checkId": "justify",
-      "sourcePage": "I. dio, 4. Tekst seminarskog rada, uređivanje teksta",
-      "value": true,
-      "quote": "Za tekst se preporuča koristiti font Times New Roman, veličine 12 točaka, prored 1,5 i obostrano poravnanje.",
-      "ruleCount": 1,
-      "profileIds": [
-        "ffos-informatologija-seminarski"
-      ],
-      "ruleIds": [
-        "ffos-informatologija-seminarski--justify"
-      ],
-      "proposedModality": "recommendation",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "recommendation"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "human"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak"
-      ]
-    },
-    {
-      "sourceId": "ffos-informatologija-upute",
-      "checkId": "line-spacing",
-      "sourcePage": "I. dio, 4. Tekst seminarskog rada, uređivanje teksta",
-      "value": 1.5,
-      "quote": "Za tekst se preporuča koristiti font Times New Roman, veličine 12 točaka, prored 1,5 i obostrano poravnanje.",
-      "ruleCount": 1,
-      "profileIds": [
-        "ffos-informatologija-seminarski"
-      ],
-      "ruleIds": [
-        "ffos-informatologija-seminarski--line-spacing"
-      ],
-      "proposedModality": "recommendation",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "recommendation"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "human"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak"
-      ]
-    },
-    {
-      "sourceId": "ffos-informatologija-upute",
       "checkId": "page-numbers",
       "sourcePage": "I. dio, 4. Tekst seminarskog rada, uređivanje teksta",
       "value": true,
@@ -13971,36 +13773,68 @@
     },
     {
       "sourceId": "ffri-ped-upute-pisani-radovi-2017",
-      "checkId": "citation-style",
-      "sourcePage": "PDF str. 2",
-      "value": "apa7",
-      "quote": "prilikom navođenja literature koristi se APA standard",
+      "checkId": "font-size",
+      "sourcePage": "PDF str. 2, tablica, redak VELIČINA FONTA",
+      "value": [
+        12
+      ],
+      "quote": "VELIČINA FONTA  12 pt",
       "ruleCount": 1,
       "profileIds": [
         "ffri-pedagogija-seminarski"
       ],
       "ruleIds": [
-        "ffri-pedagogija-seminarski--citation-style"
+        "ffri-pedagogija-seminarski--font-size"
       ],
       "proposedModality": "directive",
-      "proposedScope": "bibliography",
+      "proposedScope": "body",
       "modalityMarks": [
-        "directive"
+        "bare-indicative"
       ],
-      "namedScopes": [
-        "bibliography"
-      ],
+      "namedScopes": [],
       "writtenModality": {
         "count": 1,
         "sources": [
-          "agent-read"
+          "human"
         ]
       },
       "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "recenica imenuje 'bibliography', a os po naravi mjeri 'whole'"
-      ]
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "ffri-ped-upute-pisani-radovi-2017",
+      "checkId": "margins",
+      "sourcePage": "PDF str. 2, tablica, redak MARGINE",
+      "value": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "quote": "MARGINE  2,5 cm",
+      "ruleCount": 1,
+      "profileIds": [
+        "ffri-pedagogija-seminarski"
+      ],
+      "ruleIds": [
+        "ffri-pedagogija-seminarski--margins"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
     },
     {
       "sourceId": "ffri-ped-upute-pisani-radovi-2017",
@@ -18149,39 +17983,6 @@
     },
     {
       "sourceId": "ffzg-skandi-general-writing-2023",
-      "checkId": "font",
-      "sourcePage": "PDF str. 18, Formatiranje rada",
-      "value": [
-        "Arial",
-        "Calibri",
-        "Times New Roman"
-      ],
-      "quote": "font: preporučuju se npr. Arial, Calibri ili Times New Roman",
-      "ruleCount": 1,
-      "profileIds": [
-        "ffzg-svedski-zavrsni"
-      ],
-      "ruleIds": [
-        "ffzg-svedski-zavrsni--font"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "bare-indicative"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": false,
-      "reasons": []
-    },
-    {
-      "sourceId": "ffzg-skandi-general-writing-2023",
       "checkId": "font-size",
       "sourcePage": "PDF str. 18",
       "value": 12,
@@ -21697,41 +21498,6 @@
       "reasons": [
         "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata",
         "recenica imenuje 'bibliography', a os po naravi mjeri 'whole'"
-      ]
-    },
-    {
-      "sourceId": "foozos-upute-doktorski-2026",
-      "checkId": "font",
-      "sourcePage": "PDF str. 1",
-      "value": [
-        "Times New Roman"
-      ],
-      "quote": "Tip pisma (font): obavezna potpora svih hrvatskih znakova – preporučuje se Times New Roman",
-      "ruleCount": 1,
-      "profileIds": [
-        "foozos-doktorski"
-      ],
-      "ruleIds": [
-        "foozos-doktorski--font"
-      ],
-      "proposedModality": "recommendation",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "obligation",
-        "recommendation"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak",
-        "vise modalnih biljega u istoj recenici: obligation, recommendation"
       ]
     },
     {
@@ -32560,40 +32326,6 @@
     },
     {
       "sourceId": "medri-doktorski-2026",
-      "checkId": "font",
-      "sourcePage": "PDF str. 1, A. Oblikovanje doktorskog rada",
-      "value": [
-        "Arial",
-        "Times New Roman"
-      ],
-      "quote": "preporučuju se Arial ili Times New Roman",
-      "ruleCount": 1,
-      "profileIds": [
-        "medri-doktorski"
-      ],
-      "ruleIds": [
-        "medri-doktorski--font"
-      ],
-      "proposedModality": "recommendation",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "recommendation"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak"
-      ]
-    },
-    {
-      "sourceId": "medri-doktorski-2026",
       "checkId": "font-size",
       "sourcePage": "PDF str. 1, A. Oblikovanje doktorskog rada",
       "value": [
@@ -34315,103 +34047,6 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
-    },
-    {
-      "sourceId": "mefst-naputak-doktorski",
-      "checkId": "font",
-      "sourcePage": "PDF str. 1, završne natuknice",
-      "value": [
-        "Times New Roman"
-      ],
-      "quote": "Preporuča se koristiti prored 1.5, Times New Roman font veličine 12.",
-      "ruleCount": 1,
-      "profileIds": [
-        "mefst-doktorski"
-      ],
-      "ruleIds": [
-        "mefst-doktorski--font"
-      ],
-      "proposedModality": "recommendation",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "recommendation"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak"
-      ]
-    },
-    {
-      "sourceId": "mefst-naputak-doktorski",
-      "checkId": "font-size",
-      "sourcePage": "PDF str. 1, završne natuknice",
-      "value": [
-        12
-      ],
-      "quote": "Preporuča se koristiti prored 1.5, Times New Roman font veličine 12.",
-      "ruleCount": 1,
-      "profileIds": [
-        "mefst-doktorski"
-      ],
-      "ruleIds": [
-        "mefst-doktorski--font-size"
-      ],
-      "proposedModality": "recommendation",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "recommendation"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak"
-      ]
-    },
-    {
-      "sourceId": "mefst-naputak-doktorski",
-      "checkId": "line-spacing",
-      "sourcePage": "PDF str. 1, završne natuknice",
-      "value": 1.5,
-      "quote": "Preporuča se koristiti prored 1.5, Times New Roman font veličine 12.",
-      "ruleCount": 1,
-      "profileIds": [
-        "mefst-doktorski"
-      ],
-      "ruleIds": [
-        "mefst-doktorski--line-spacing"
-      ],
-      "proposedModality": "recommendation",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "recommendation"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak"
-      ]
     },
     {
       "sourceId": "mefst-naputak-doktorski",
@@ -41813,41 +41448,6 @@
       "needsHuman": true,
       "reasons": [
         "recenica imenuje vise dijelova rada: title-page, heading"
-      ]
-    },
-    {
-      "sourceId": "pravos-upute-doktorski",
-      "checkId": "font",
-      "sourcePage": "PDF str. 1",
-      "value": [
-        "Times New Roman"
-      ],
-      "quote": "Font (tip pisma): obavezna potpora svih hrvatskih znakova –Times New Roman (preporučeno)",
-      "ruleCount": 1,
-      "profileIds": [
-        "pravos-doktorski"
-      ],
-      "ruleIds": [
-        "pravos-doktorski--font"
-      ],
-      "proposedModality": "recommendation",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "obligation",
-        "recommendation"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak",
-        "vise modalnih biljega u istoj recenici: obligation, recommendation"
       ]
     },
     {
@@ -58370,134 +57970,6 @@
       "needsHuman": true,
       "reasons": [
         "recenica imenuje vise dijelova rada: title-page, bibliography, table, heading"
-      ]
-    },
-    {
-      "sourceId": "vnt-upute-seminarski-2012",
-      "checkId": "font",
-      "sourcePage": "PDF str. 2",
-      "value": [
-        "Times New Roman"
-      ],
-      "quote": "Preporučuje se veličina slova 12, font Times New Roman, prored 1,5 te poravnanje uz oba ruba stranice.",
-      "ruleCount": 1,
-      "profileIds": [
-        "vnt-seminarski"
-      ],
-      "ruleIds": [
-        "vnt-seminarski--font"
-      ],
-      "proposedModality": "recommendation",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "recommendation"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "human"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak"
-      ]
-    },
-    {
-      "sourceId": "vnt-upute-seminarski-2012",
-      "checkId": "font-size",
-      "sourcePage": "PDF str. 2",
-      "value": [
-        12
-      ],
-      "quote": "Preporučuje se veličina slova 12, font Times New Roman, prored 1,5 te poravnanje uz oba ruba stranice.",
-      "ruleCount": 1,
-      "profileIds": [
-        "vnt-seminarski"
-      ],
-      "ruleIds": [
-        "vnt-seminarski--font-size"
-      ],
-      "proposedModality": "recommendation",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "recommendation"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "human"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak"
-      ]
-    },
-    {
-      "sourceId": "vnt-upute-seminarski-2012",
-      "checkId": "justify",
-      "sourcePage": "PDF str. 2",
-      "value": true,
-      "quote": "Preporučuje se veličina slova 12, font Times New Roman, prored 1,5 te poravnanje uz oba ruba stranice.",
-      "ruleCount": 1,
-      "profileIds": [
-        "vnt-seminarski"
-      ],
-      "ruleIds": [
-        "vnt-seminarski--justify"
-      ],
-      "proposedModality": "recommendation",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "recommendation"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "human"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak"
-      ]
-    },
-    {
-      "sourceId": "vnt-upute-seminarski-2012",
-      "checkId": "line-spacing",
-      "sourcePage": "PDF str. 2",
-      "value": 1.5,
-      "quote": "Preporučuje se veličina slova 12, font Times New Roman, prored 1,5 te poravnanje uz oba ruba stranice.",
-      "ruleCount": 1,
-      "profileIds": [
-        "vnt-seminarski"
-      ],
-      "ruleIds": [
-        "vnt-seminarski--line-spacing"
-      ],
-      "proposedModality": "recommendation",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "recommendation"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "human"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak"
       ]
     },
     {

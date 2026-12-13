@@ -65,8 +65,10 @@ const art = artifact as unknown as {
  *
  * `contradicted` je s 3 spusten na 0 nakon normalizacije u kanonski token i vise se ne vraca.
  */
-const MIN_VERIFIED = 103;
-const MAX_ADVISORY = 48;
+// DAN-6, odluka vlasnika 13. 12. 2026. Jedini prijelaz iz 103/48 je
+// FFRI pedagogija. Str. 3 izričito dopušta izbor i preporučuje APA.
+const MIN_VERIFIED = 102;
+const MAX_ADVISORY = 49;
 const MAX_NONE = 93;
 const MAX_CONTRADICTED = 0;
 
@@ -118,6 +120,16 @@ describe('citatni token: koliko ih tvrdnja potkrepljuje', () => {
     for (const r of art.rows) counts[r.claim] = (counts[r.claim] ?? 0) + 1;
     expect(art.counts).toEqual(counts);
     expect(art.contradictedCount).toBe(art.contradicted.length);
+  });
+
+  it('FFRI pedagogija dopušta izbor, a zadarska ekonomija nema propisan Harvard', () => {
+    const row = (id: string) => art.rows.find(r => r.profileId === id);
+    expect(row('ffri-pedagogija-seminarski')).toMatchObject({
+      token: 'apa7', claim: 'advisory', claimedValue: 'apa7', sourceId: 'ffri-ped-upute-pisani-radovi-2017',
+    });
+    for (const id of ['unizd-ekonomija-diplomski', 'unizd-ekonomija-zavrsni']) {
+      expect(row(id)).toMatchObject({ token: 'custom', claim: 'none' });
+    }
   });
 
   it('ratchet: dokaz smije samo rasti, sutnja samo padati', () => {

@@ -3,9 +3,9 @@
   "entries": [
     {
       "ruleId": "ffzg-svedski-zavrsni--font",
-      "modality": "obligation",
+      "modality": "recommendation",
       "scope": "body",
-      "modalitySource": "mechanical",
+      "modalitySource": "human",
       "checkId": "font",
       "value": [
         "Arial",
@@ -19,16 +19,17 @@
       "sourceId": "ffzg-skandi-general-writing-2023",
       "sourcePage": "PDF str. 18, Formatiranje rada",
       "quote": "font: preporučuju se npr. Arial, Calibri ili Times New Roman",
-      "status": "verified",
-      "scored": true,
+      "status": "advisory",
+      "scored": false,
       "verifiedHash": "6f559e2705b7ea57b410f99641355a68b68137f0bbe8e19e4dd95106974e6a58",
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "confirmedVia": null,
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1; izvor kaze preporuka, modalitet obligation po odluci vlasnika.",
-      "autoFixable": true,
-      "fixerId": "font-fixer"
+      "note": "Odluka vlasnika 13. 12. 2026. zamjenjuje odluku od 9. 12. za ovu preporuku. Bez bodovanja, primjena samo na izričit odabir ako nema strože upute.",
+      "autoFixable": false,
+      "fixerId": null,
+      "recommendedFixerId": "font-fixer"
     },
     {
       "ruleId": "ffzg-svedski-zavrsni--font-size",

@@ -143,6 +143,14 @@ function derivePlanFor(profileId: string, profile: any): ConformancePlan {
     ...bodyParas(Math.round(targetWords * 0.15), f),
   ];
 
+  // Pisani rad na UMAS-u ima dva zasebna sažetka i dva skupa ključnih riječi.
+  const umas = profile.definitionId === 'umas-zavrsni' || profile.definitionId === 'umas-diplomski';
+  if (umas) {
+    skeleton.splice(3, 0, headed('Abstract'),
+      { ...f, text: 'This is a synthetic paragraph for the second language label.', jc: 'both' },
+      { ...f, text: 'Keywords: example, research' });
+  }
+
   // requiredSections pokrivenost: ista logika kao engine detectRequiredSections
   // (sectionName paragrafa === normalize(term) ili startsWith). Za nepokriveni zahtjev
   // dodajemo heading s prvim terminom prije Literature.
@@ -157,6 +165,12 @@ function derivePlanFor(profileId: string, profile: any): ConformancePlan {
     if (covered) continue;
     const raw = (r.terms || []).find((t: string) => normalize(t).length > 0);
     extraHeadings.push(headed(String(raw)));
+    // Naslov bez teksta više nije pozitivan primjer izjave ili dijela projekta.
+    if ((umas && ['izjava-cestitost', 'naslovnica'].includes(r.key)) ||
+        (['par-zavrsni', 'par-diplomski'].includes(profile.definitionId) && r.key === 'declaration') ||
+        profile.definitionId === 'dizajn-diplomski') {
+      extraHeadings.push({ ...f, text: 'Sintetički odlomak za provjeru popunjenog dijela rada.', jc: 'both' });
+    }
     skeletonNames.push(sectionName(String(raw)));
   }
 

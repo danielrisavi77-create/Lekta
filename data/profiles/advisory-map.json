@@ -33,7 +33,10 @@
     "toc",
     "page-numbers"
   ],
-  "adu-snimanje-diplomski": [],
+  "adu-snimanje-diplomski": [
+    "font",
+    "justify"
+  ],
   "agr-diplomski": [
     "font",
     "font-size",
@@ -539,7 +542,11 @@
     "page-numbers"
   ],
   "ffos-informatologija-seminarski": [
+    "font",
+    "font-size",
+    "line-spacing",
     "margins",
+    "justify",
     "paper-size",
     "required-sections"
   ],
@@ -623,9 +630,7 @@
   ],
   "ffri-pedagogija-seminarski": [
     "font",
-    "font-size",
     "line-spacing",
-    "margins",
     "justify",
     "paper-size",
     "toc"
@@ -737,6 +742,7 @@
     "required-sections"
   ],
   "ffzg-svedski-zavrsni": [
+    "font",
     "justify",
     "paper-size",
     "toc",
@@ -863,6 +869,7 @@
     "toc"
   ],
   "foozos-doktorski": [
+    "font",
     "justify"
   ],
   "foozos-vuoou-specijalisticki": [
@@ -1338,6 +1345,7 @@
     "page-numbers"
   ],
   "medri-doktorski": [
+    "font",
     "justify",
     "toc"
   ],
@@ -1397,6 +1405,9 @@
     "page-numbers"
   ],
   "mefst-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
     "margins",
     "justify",
     "toc"
@@ -1687,6 +1698,7 @@
     "page-numbers"
   ],
   "pravos-doktorski": [
+    "font",
     "justify",
     "toc"
   ],
@@ -2397,7 +2409,11 @@
     "toc"
   ],
   "vnt-seminarski": [
+    "font",
+    "font-size",
+    "line-spacing",
     "margins",
+    "justify",
     "paper-size",
     "toc",
     "page-numbers"

@@ -114,6 +114,10 @@ describe('Granice utjecaja mentorovih postavki', () => {
     await ensureRepairMapHeavy();
     const id = 'efzg-seminarski';
     const entries = repairEntriesFor(id).filter(e => e.checkId === 'font-size');
+    expect(entries.map(e => e.ruleId)).toEqual(['efzg-seminarski--font-size-pravilnik-2011']);
+    // Simulacija ranije spremljene projekcije iz 2003., bez cilja na poslužitelju.
+    entries.push({ ruleId: id + '--font-size', status: 'advisory', recommended: true,
+      checkId: 'font-size', fixerId: 'font-fixer', value: 12 });
     const profile = { size: [11], selection: { mentorOverride: true } };
     function rejected(build: typeof buildRepairableItems) {
       const offer = build([], profile, entries, { includeNonViolated: true });

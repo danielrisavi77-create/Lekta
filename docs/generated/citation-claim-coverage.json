@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "napomena": "GENERIRANO (npm run citation-claim-coverage). Ne uredjuj rucno. Mjeri je li citatni token profila potkrijepljen tvrdnjom; NE mijenja bodovanje.",
   "counts": {
-    "advisory": 48,
-    "verified": 103,
+    "advisory": 49,
+    "verified": 102,
     "none": 93
   },
   "contradictedCount": 0,
@@ -301,8 +301,8 @@
     }
   ],
   "byToken": {
-    "harvard": 78,
-    "custom": 38,
+    "harvard": 76,
+    "custom": 40,
     "apa7": 41,
     "vancouver": 27,
     "chicago-notes": 24,
@@ -775,7 +775,7 @@
     {
       "profileId": "ffri-pedagogija-seminarski",
       "token": "apa7",
-      "claim": "verified",
+      "claim": "advisory",
       "claimedValue": "apa7",
       "authority": "general",
       "sourceId": "ffri-ped-upute-pisani-radovi-2017",
@@ -2070,7 +2070,7 @@
     },
     {
       "profileId": "unizd-ekonomija-diplomski",
-      "token": "harvard",
+      "token": "custom",
       "claim": "none",
       "claimedValue": null,
       "authority": null,
@@ -2079,7 +2079,7 @@
     },
     {
       "profileId": "unizd-ekonomija-zavrsni",
-      "token": "harvard",
+      "token": "custom",
       "claim": "none",
       "claimedValue": null,
       "authority": null,
@@ -2510,7 +2510,7 @@
       "quoteNamesStyle": true
     }
   ],
-  "generatedAt": "2026-12-09T11:21:27.350Z",
-  "generatedFromCommit": "6a0df8fcf774ba2bc4f9f98ee79ac4cd8539cf8c",
+  "generatedAt": "2026-12-13T06:45:53.032Z",
+  "generatedFromCommit": "d330215a585c487920571cac85728a7ec2c9296b",
   "generator": "npm run citation-claim-coverage"
 }

@@ -1,19 +1,8 @@
 {
   "schemaVersion": 2,
-  "audited": 2478,
+  "audited": 2462,
   "unreadable": 34,
   "findings": [
-    {
-      "profileId": "adu-snimanje-diplomski",
-      "ruleId": "adu-snimanje-diplomski--justify",
-      "checkId": "justify",
-      "sourceId": "adu-pravilnik-snimanje-2024",
-      "snapshot": "data/sources/adu/adu-pravilnik-snimanje-2024.docx",
-      "quote": "Preporučeno je obostrano poravnanje teksta, te korištenje fonta Times New Roman za glavni tekst, a Arial za tekst u tabelama.",
-      "problems": [
-        "kvalifikator u citatu bodovanog pravila: 'preporuceno'"
-      ]
-    },
     {
       "profileId": "algebra-bernays-seminarski",
       "ruleId": "algebra-bernays-seminarski--font-size",
@@ -213,25 +202,14 @@
       ]
     },
     {
-      "profileId": "ffos-informatologija-seminarski",
-      "ruleId": "ffos-informatologija-seminarski--font",
-      "checkId": "font",
-      "sourceId": "ffos-informatologija-upute",
-      "snapshot": "data/sources/ffos/ffos-informatologija-page.html",
-      "quote": "Za tekst se preporuča koristiti font Times New Roman, veličine 12 točaka, prored 1,5 i obostrano poravnanje.",
-      "problems": [
-        "kvalifikator u citatu bodovanog pravila: 'preporuca'"
-      ]
-    },
-    {
       "profileId": "ffri-pedagogija-seminarski",
-      "ruleId": "ffri-pedagogija-seminarski--citation-style",
-      "checkId": "citation-style",
+      "ruleId": "ffri-pedagogija-seminarski--margins",
+      "checkId": "margins",
       "sourceId": "ffri-ped-upute-pisani-radovi-2017",
       "snapshot": "data/sources/ffri/ffri-ped-upute-pisani-radovi-2017.pdf",
-      "quote": "prilikom navođenja literature koristi se APA standard",
+      "quote": "MARGINE  2,5 cm",
       "problems": [
-        "citat odsjecen, recenica se nastavlja: 3 Upute za navođenje literature prema APA standardu  Popis literature na kraju svakog rada dokumentira taj ra"
+        "citat odsjecen, recenica se nastavlja: PORAVNAVANJE  Obostrano ili poravnato po lijevoj margini KARTICA TEKSTA  služi za izračun količine teksta u "
       ]
     },
     {
@@ -243,17 +221,6 @@
       "quote": "Bilješke moraju biti ujednačene i pisane znanstvenim oblikom Chicago stila",
       "problems": [
         "citat odsjecen, recenica se nastavlja: koji se danas najčešće upotrebljava u radovima stare povijesti (detaljnije vidi na: http://www.chicagomanualof"
-      ]
-    },
-    {
-      "profileId": "foozos-doktorski",
-      "ruleId": "foozos-doktorski--font",
-      "checkId": "font",
-      "sourceId": "foozos-upute-doktorski-2026",
-      "snapshot": "data/sources/foozos/foozos-upute-doktorski-2026.pdf",
-      "quote": "Tip pisma (font): obavezna potpora svih hrvatskih znakova – preporučuje se Times New Roman",
-      "problems": [
-        "kvalifikator u citatu bodovanog pravila: 'preporucuje'"
       ]
     },
     {
@@ -356,17 +323,6 @@
       ]
     },
     {
-      "profileId": "mefst-doktorski",
-      "ruleId": "mefst-doktorski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "mefst-naputak-doktorski",
-      "snapshot": "data/sources/mefst/mefst-naputak-za-izradu-doktorskog-rada.pdf",
-      "quote": "Preporuča se koristiti prored 1.5, Times New Roman font veličine 12.",
-      "problems": [
-        "kvalifikator u citatu bodovanog pravila: 'preporuca'"
-      ]
-    },
-    {
       "profileId": "uaos-kmm-seminarski",
       "ruleId": "uaos-kmm-seminarski--citation-style",
       "checkId": "citation-style",
@@ -419,17 +375,6 @@
       "quote": "u dvostrukom proredu",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
-      ]
-    },
-    {
-      "profileId": "vnt-seminarski",
-      "ruleId": "vnt-seminarski--font-size",
-      "checkId": "font-size",
-      "sourceId": "vnt-upute-seminarski-2012",
-      "snapshot": "data/sources/vnt/vnt-upute-seminarski-2012.pdf",
-      "quote": "Preporučuje se veličina slova 12, font Times New Roman, prored 1,5 te poravnanje uz oba ruba stranice.",
-      "problems": [
-        "kvalifikator u citatu bodovanog pravila: 'preporucuje'"
       ]
     },
     {

@@ -7,6 +7,7 @@ import { draftRuleEntriesFor } from '../src/profiles/drafts-runtime';
 import { compileEffectiveRules } from '../src/profiles/rule-compiler';
 import { ensureRepairMapHeavy, repairEntriesFor } from '../src/profiles/profile-runtime-maps';
 import { applyFixers, type FixerRequest } from '../src/repair/apply-fixers';
+import { buildDefaultRepairRequests } from '../src/repair/default-selection';
 import { resolveRequestParams, staleFormattingRequest } from '../src/repair/param-authority';
 import { patchMargins, patchPaperSize } from '../src/repair/xml-patch';
 import { readZip } from '../src/repair/zip-codec';
@@ -264,6 +265,9 @@ describe('Novi i privremeno povučeni zahtjevi', () => {
     expect(profile.requiredSections ?? []).not.toContainEqual(expect.objectContaining({ key: 'integrity' }));
   });
   it.each([
+    ['pmf-matematika-graduate', 'line-spacing', 'line-spacing-fixer'],
+    ['efzg-seminarski', 'line-spacing', 'line-spacing-fixer'],
+    ['efzg-seminarski', 'font-size', 'font-fixer'],
     ['fsb-diplomski', 'margins', 'margins-fixer'],
     ['fsb-zavrsni', 'margins', 'margins-fixer'],
     ['arh-diplomski', 'paper-size', 'paper-size-fixer'],
@@ -404,5 +408,107 @@ describe('Wordov sadržaj u obveznim dijelovima', () => {
     expect(absent.detail).toMatch(/sadržaj/i);
     expect(table.detail).toBe(absent.detail);
     expect(present.detail).not.toMatch(/sadržaj/i);
+  });
+});
+
+const recommendations = {
+  'adu-snimanje-diplomski': ['font', 'justify'],
+  'ffos-informatologija-seminarski': ['font', 'font-size', 'line-spacing', 'justify'],
+  'ffzg-svedski-zavrsni': ['font'],
+  'vnt-seminarski': ['font', 'font-size', 'line-spacing', 'justify'],
+  'medri-doktorski': ['font'],
+  'mefst-doktorski': ['font', 'font-size', 'line-spacing'],
+  'pravos-doktorski': ['font'],
+  'foozos-doktorski': ['font'],
+};
+const dimension: Record<string, string> = {
+  font: 'format.font.dominant', 'font-size': 'format.size.body',
+  'line-spacing': 'format.spacing.body', justify: 'format.justify.body',
+};
+function formatSample() {
+  return buildDocx({
+    paragraphs: body.map(p => ({ ...p, font: 'Consolas', sizePt: 17, jc: 'left', spacingLine: 480 })),
+    marginsCm: margin(1),
+    stylesXml: '<w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">' +
+      '<w:style w:type="paragraph" w:styleId="Normal" w:default="1"><w:name w:val="Normal"/>' +
+      '<w:pPr><w:spacing w:line="480" w:lineRule="auto"/><w:jc w:val="left"/></w:pPr>' +
+      '<w:rPr><w:rFonts w:ascii="Consolas" w:hAnsi="Consolas"/><w:sz w:val="34"/></w:rPr></w:style></w:styles>',
+  });
+}
+
+describe('DAN-6, opseg preporuka i odobrenih postupaka', () => {
+  it.each(Object.entries(recommendations))('%s ne kažnjava odstupanje od preporuke', async (id, keys) => {
+    const profile = composed(id);
+    const input = formatSample();
+    const analyze = (bytes: Uint8Array) => analyzeFixture(new File([bytes], 'uzorak.docx'), { profileId: id, profile });
+    const result = await analyze(input);
+    const entries = repairEntriesFor(id);
+    const items = buildAllRepairableItems({ profile, entries, result, includeNonViolated: true });
+    const requests = buildDefaultRepairRequests(items);
+    const ids = keys.map(key => id + '--' + key);
+    expect(requests.filter(r => ids.includes(r.ruleId))).toEqual([]);
+    const ordinary = await applyFixers(input, requests);
+    expect(ordinary.integrityFailure ?? null).toBeNull();
+    const after = await analyze(ordinary.docxBytes);
+    expect(after.stats.dominantFont).toBe('Consolas');
+    if (keys.includes('font-size')) expect(after.stats.dominantSize).toBe('17');
+    if (keys.includes('line-spacing')) expect(after.stats.dominantSpacing).toBe('2');
+    if (keys.includes('justify')) expect(after.details.measurements.body.align.value).toBe('left');
+    for (const key of keys) {
+      expect(result.checks.find(c => c.id === dimension[key]), key).toMatchObject({
+        status: 'informational', max: 0, earned: 0, scored: false,
+      });
+      const ruleId = id + '--' + key;
+      const item = items.find(row => row.ruleId === ruleId);
+      if (!item) throw new Error(ruleId);
+      expect(item).toMatchObject({ recommended: true, violated: false, authority: 'faculty-recommendation' });
+      const req = serverRepairRequest(item, true);
+      const resolved = resolveRequestParams(id, req.ruleId, req.fixerId, req.params, false);
+      expect(resolved.source).toBe('profile');
+      const fixed = await twice(input, [{ ruleId, fixerId: item.fixerId, params: resolved.params }], 1);
+      const chosen = await analyze(fixed.bytes);
+      expect(chosen.score).toBe(result.score);
+      expect(chosen.stats.dominantFont).toBe(key === 'font' ? item.params.fontName : 'Consolas');
+      expect(chosen.stats.dominantSize).toBe(key === 'font-size' ? '12' : '17');
+      expect(chosen.stats.dominantSpacing).toBe(key === 'line-spacing' ? '1.5' : '2');
+      expect(chosen.details.measurements.body.align.value).toBe(key === 'justify' ? 'both' : 'left');
+    }
+  });
+
+  it('EFZG zadržava samo jedan cilj za veličinu i prored', async () => {
+    const id = 'efzg-seminarski';
+    const profile = composed(id);
+    const entries = repairEntriesFor(id).filter(e => e.checkId === 'font-size' || e.checkId === 'line-spacing');
+    expect(entries.map(e => e.ruleId).sort()).toEqual([id + '--font-size-pravilnik-2011', id + '--line-spacing-pravilnik-2011']);
+    const input = formatSample();
+    const before = await analyzeFixture(new File([input], 'uzorak.docx'), { profileId: id, profile });
+    const requests = buildDefaultRepairRequests(buildRepairableItems(before.checks, profile, entries)).map(r => {
+      const resolved = resolveRequestParams(id, r.ruleId, r.fixerId, r.params, false);
+      expect(resolved.source).toBe('profile');
+      return { ...r, params: resolved.params };
+    });
+    expect(requests).toHaveLength(2);
+    const { bytes } = await twice(input, requests, 2);
+    const after = await analyzeFixture(new File([bytes], 'uzorak.docx'), { profileId: id, profile });
+    expect(after.stats).toMatchObject({ dominantFont: 'Consolas', dominantSize: '12', dominantSpacing: '1.5' });
+  });
+
+  it('FFRI pedagogija primjenjuje 12 pt i četiri margine, bez zamjene pisma i proreda', async () => {
+    const id = 'ffri-pedagogija-seminarski';
+    const profile = composed(id);
+    const input = formatSample();
+    const result = await analyzeFixture(new File([input], 'prije.docx'), { profileId: id, profile });
+    const items = buildAllRepairableItems({ profile, entries: repairEntriesFor(id), result });
+    const requests = buildDefaultRepairRequests(items);
+    expect(requests.map(r => r.ruleId).sort()).toEqual([id + '--font-size', id + '--margins']);
+    const { bytes } = await twice(input, [request(id, 'font-size'), request(id, 'margins')], 2);
+    const after = await analyzeFixture(new File([bytes], 'poslije.docx'), { profileId: id, profile });
+    for (const key of ['format.size.body', 'page.margins']) {
+      expect(result.checks.find(c => c.id === key)).toMatchObject({ status: 'fail', max: 6 });
+      expect(after.checks.find(c => c.id === key)).toMatchObject({ status: 'pass', earned: 6, max: 6 });
+    }
+    expect(after.stats).toMatchObject({ dominantFont: 'Consolas', dominantSize: '12', dominantSpacing: '2' });
+    expect(after.score).toBeGreaterThan(result.score);
+    expect(buildDefaultRepairRequests(buildAllRepairableItems({ profile, entries: repairEntriesFor(id), result: after }))).toEqual([]);
   });
 });

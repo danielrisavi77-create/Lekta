@@ -72,11 +72,11 @@
     },
     {
       "profileId": "adu-snimanje-diplomski",
-      "scoredMachineCheckable": 12,
-      "scoredTotal": 12,
+      "scoredMachineCheckable": 10,
+      "scoredTotal": 10,
       "machineCheckable": 12,
-      "advisory": 1,
-      "ratio": 1,
+      "advisory": 3,
+      "ratio": 0.8333333333333334,
       "state": "scored",
       "lastVerified": "2026-12-09"
     },
@@ -992,11 +992,11 @@
     },
     {
       "profileId": "ffos-informatologija-seminarski",
-      "scoredMachineCheckable": 6,
-      "scoredTotal": 6,
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
       "machineCheckable": 7,
-      "advisory": 2,
-      "ratio": 0.8571428571428571,
+      "advisory": 6,
+      "ratio": 0.2857142857142857,
       "state": "scored",
       "lastVerified": "2026-12-09"
     },
@@ -1182,13 +1182,13 @@
     },
     {
       "profileId": "ffri-pedagogija-seminarski",
-      "scoredMachineCheckable": 2,
-      "scoredTotal": 2,
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
       "machineCheckable": 6,
-      "advisory": 4,
-      "ratio": 0.3333333333333333,
+      "advisory": 3,
+      "ratio": 0.5,
       "state": "scored",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-13"
     },
     {
       "profileId": "ffri-povum-diplomski",
@@ -1422,11 +1422,11 @@
     },
     {
       "profileId": "ffzg-svedski-zavrsni",
-      "scoredMachineCheckable": 4,
-      "scoredTotal": 5,
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 4,
       "machineCheckable": 4,
-      "advisory": 0,
-      "ratio": 1,
+      "advisory": 1,
+      "ratio": 0.75,
       "state": "scored",
       "lastVerified": "2026-12-09"
     },
@@ -1652,11 +1652,11 @@
     },
     {
       "profileId": "foozos-doktorski",
-      "scoredMachineCheckable": 7,
-      "scoredTotal": 8,
+      "scoredMachineCheckable": 6,
+      "scoredTotal": 7,
       "machineCheckable": 7,
-      "advisory": 0,
-      "ratio": 1,
+      "advisory": 1,
+      "ratio": 0.8571428571428571,
       "state": "scored",
       "lastVerified": "2026-12-09"
     },
@@ -2582,11 +2582,11 @@
     },
     {
       "profileId": "medri-doktorski",
-      "scoredMachineCheckable": 6,
-      "scoredTotal": 6,
+      "scoredMachineCheckable": 5,
+      "scoredTotal": 5,
       "machineCheckable": 6,
-      "advisory": 0,
-      "ratio": 1,
+      "advisory": 1,
+      "ratio": 0.8333333333333334,
       "state": "scored",
       "lastVerified": "2026-12-09"
     },
@@ -2702,11 +2702,11 @@
     },
     {
       "profileId": "mefst-doktorski",
-      "scoredMachineCheckable": 5,
-      "scoredTotal": 5,
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
       "machineCheckable": 5,
-      "advisory": 0,
-      "ratio": 1,
+      "advisory": 3,
+      "ratio": 0.4,
       "state": "scored",
       "lastVerified": "2026-12-09"
     },
@@ -3242,11 +3242,11 @@
     },
     {
       "profileId": "pravos-doktorski",
-      "scoredMachineCheckable": 6,
-      "scoredTotal": 6,
+      "scoredMachineCheckable": 5,
+      "scoredTotal": 5,
       "machineCheckable": 6,
-      "advisory": 0,
-      "ratio": 1,
+      "advisory": 1,
+      "ratio": 0.8333333333333334,
       "state": "scored",
       "lastVerified": "2026-12-09"
     },
@@ -4672,11 +4672,11 @@
     },
     {
       "profileId": "vnt-seminarski",
-      "scoredMachineCheckable": 5,
-      "scoredTotal": 5,
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
       "machineCheckable": 5,
-      "advisory": 0,
-      "ratio": 1,
+      "advisory": 4,
+      "ratio": 0.2,
       "state": "scored",
       "lastVerified": "2026-12-09"
     },
@@ -5031,8 +5031,8 @@
       "lastVerified": "2026-07-02"
     }
   ],
-  "scoredMachineCheckable": 2690,
-  "scoredTotal": 2786,
+  "scoredMachineCheckable": 2674,
+  "scoredTotal": 2770,
   "scoredNonMachineCheckable": 96,
   "nonMachineCheckableByCheckId": {
     "citation-style": 65,

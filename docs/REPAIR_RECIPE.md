@@ -26,8 +26,8 @@ pravilo nije vezano uz potvrdjen izvor - ne nagadja se.
 ## Opseg
 
 - profila: **500**
-- s popravkom po UPUTI FAKULTETA: **455**
-- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **45**
+- s popravkom po UPUTI FAKULTETA: **456**
+- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **44**
 - ukupno stavki recepta: **3312**
 
 Sto se NE popravlja automatski: sadrzaj, argument, citati i literatura (osim provjere
@@ -835,7 +835,6 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Prored (preporuka) | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje seminarskoga i diplomskoga rada (Ekonomski fakultet u Zagrebu, 2003)](https://www.efzg.unizg.hr/UserDocsImages/dokumenti/efzg_diplomski_seminarski_upute.pdf?vel=216027) | Metodologija izrade rada, Izgled rada |
 | Velicina fusnote (preporuka) | `footnote-typography-fixer` | 10 pt | [Upute za pisanje seminarskoga i diplomskoga rada (Ekonomski fakultet u Zagrebu, 2003)](https://www.efzg.unizg.hr/UserDocsImages/dokumenti/efzg_diplomski_seminarski_upute.pdf?vel=216027) | Metodologija izrade rada, Izgled rada |
 | Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Pravilnik o zavrsnim i seminarskim radovima na preddiplomskim sveucilisnim studijima Poslovna ekonomija i Ekonomija (Ekonomski fakultet u Zagrebu, 26.04.2011.)](https://www.efzg.unizg.hr/UserDocsImages//pravni_okvir/Pravilnik%20o%20zavrsnim%20i%20seminarskim%20radovima.pdf?vel=327014) | PDF str. 8 |
 | Velicina slova | `font-fixer` | 12 pt | [Pravilnik o zavrsnim i seminarskim radovima na preddiplomskim sveucilisnim studijima Poslovna ekonomija i Ekonomija (Ekonomski fakultet u Zagrebu, 26.04.2011.)](https://www.efzg.unizg.hr/UserDocsImages//pravni_okvir/Pravilnik%20o%20zavrsnim%20i%20seminarskim%20radovima.pdf?vel=327014) | PDF str. 8 |
@@ -1572,6 +1571,17 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Format papira A4 | `paper-size-fixer` | 21 x 29,7 cm | [Upute za izradu diplomskog rada, 9.11.2021 (Odsjek za kulturalne studije, FFRI)](https://www.ffri.uniri.hr/files/dokumentiodsjeka/KULT/Upute_za_izradu_dipl_rada.pdf) | cijeli dokument, uskladjeno s Pravilnikom 2021 |
 | Poravnanje | `alignment-fixer` | obostrano | [Upute za izradu diplomskog rada, 9.11.2021 (Odsjek za kulturalne studije, FFRI)](https://www.ffri.uniri.hr/files/dokumentiodsjeka/KULT/Upute_za_izradu_dipl_rada.pdf) | cijeli dokument, uskladjeno s Pravilnikom 2021 |
 | Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### FFRI, Odsjek za pedagogiju, seminarski rad
+
+`ffri-pedagogija-seminarski` · status: partial · vrste rada: seminar
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu pisanih studentskih radova (Odsjek za pedagogiju, FFRI, 2017.)](https://stara-arhiva.ffri.uniri.hr/files/dokumentiodsjeka/PED/PED-Upute_za_izradu_pisanih_studentskih_radova.pdf) | PDF str. 2, tablica, redak VELIČINA FONTA |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu pisanih studentskih radova (Odsjek za pedagogiju, FFRI, 2017.)](https://stara-arhiva.ffri.uniri.hr/files/dokumentiodsjeka/PED/PED-Upute_za_izradu_pisanih_studentskih_radova.pdf) | PDF str. 2, tablica, redak MARGINE |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -4236,7 +4246,6 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 |---|---|---|---|---|
 | Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Prilog 1: Upute za izradu diplomskog rada (Prilozi Pravilniku o diplomskom radu i diplomskom ispitu, Matematicki odsjek PMF-a, rujan 2024)](https://www.pmf.unizg.hr/images/50022555/pravilnik-diplomski-prilozi(1).pdf) | Prilog 1: Upute za izradu diplomskog rada, II. Izgled diplomskog rada |
 | Velicina slova | `font-fixer` | 12 pt | [Prilog 1: Upute za izradu diplomskog rada (Prilozi Pravilniku o diplomskom radu i diplomskom ispitu, Matematicki odsjek PMF-a, rujan 2024)](https://www.pmf.unizg.hr/images/50022555/pravilnik-diplomski-prilozi(1).pdf) | Prilog 1: Upute za izradu diplomskog rada, II. Izgled diplomskog rada |
-| Prored (15pt) | `line-spacing-fixer` | prored 15 | [Prilog 1: Upute za izradu diplomskog rada (Prilozi Pravilniku o diplomskom radu i diplomskom ispitu, Matematicki odsjek PMF-a, rujan 2024)](https://www.pmf.unizg.hr/images/50022555/pravilnik-diplomski-prilozi(1).pdf) | Prilog 1: Upute za izradu diplomskog rada, II. Izgled diplomskog rada |
 | Margine (jednostrani tisak) | `margins-fixer` | 3,5 / 2,3 / 3,8 / 3,5 cm (gore/desno/dolje/lijevo) | [Prilog 1: Upute za izradu diplomskog rada (Prilozi Pravilniku o diplomskom radu i diplomskom ispitu, Matematicki odsjek PMF-a, rujan 2024)](https://www.pmf.unizg.hr/images/50022555/pravilnik-diplomski-prilozi(1).pdf) | Prilog 1: Upute za izradu diplomskog rada, II. Izgled diplomskog rada |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
@@ -6727,7 +6736,6 @@ nametali vrijednost koju fakultet nije propisao.
 - `ebus-zavrsni` (Europska poslovna skola Zagreb, zavrsni rad)
 - `efri-specijalisticki` (EFRI · sveučilišni specijalistički rad)
 - `fer-seminarski` (Fakultet elektrotehnike i računarstva (kolegij Seminar), seminarski rad)
-- `ffri-pedagogija-seminarski` (FFRI, Odsjek za pedagogiju, seminarski rad)
 - `fpzg-novinarstvo-zavrsni-av` (FPZG · prijediplomsko Novinarstvo · završni rad · audiovizualni)
 - `geof-opci-akademski-rad` (GEOF · opći akademski rad (seminar/projekt))
 - `hig-zavrsni` (Hotelijerstvo i gastronomija, završni rad)

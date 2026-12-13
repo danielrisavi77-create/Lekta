@@ -54,3 +54,26 @@ it('ne proglašava dugi naslov s lokaliziranim imenom stilom tijela niti mu bri�
   const result = alignmentFixer({ documentXml, stylesXml: styles(false) }, 'both', true);
   expect(result.parts).toEqual({ documentXml, stylesXml: styles(true) });
 });
+
+it('lijevo poravnanje uklanja obostrano samo u glavnom tekstu i samo uz dubinski odabir', () => {
+  const block = (props: string, text: string) =>
+    '<w:p><w:pPr>' + props + '</w:pPr><w:r><w:t>' + text + '</w:t></w:r></w:p>';
+  const special = block('<w:pStyle w:val="Heading1"/>' + jc('both'), '1. Uvod') +
+    block(jc('center'), 'Naslov slike') + block(jc('right'), 'Potpis') + block(jc('distribute'), 'Poseban razmak') +
+    block('<w:ind w:left="720"/>' + jc('both'), 'Izdvojeni citat') +
+    '<w:tbl><w:tr><w:tc>' + block(jc('both'), 'Ćelija') + '</w:tc></w:tr></w:tbl>';
+  const xml = (direct: boolean) => '<w:document><w:body>' + special +
+    block(direct ? jc('both') : '', 'Primjer običnog odlomka u glavnom tekstu.') +
+    block(direct ? '<w:jc w:val="both"></w:jc>' : '', 'Još jedan odlomak glavnog teksta.') +
+    '</w:body></w:document>';
+  const stylesXml = '<w:styles>' + paragraph('Normal', align('left')) +
+    paragraph('Heading1', from('Normal')) + '</w:styles>';
+  const input = { documentXml: xml(true), stylesXml };
+  expect(alignmentFixer(input, 'left', false).parts).toEqual(input);
+  const fixed = alignmentFixer(input, 'left', true);
+  expect(fixed.applied).toBe(true);
+  expect(fixed.parts.documentXml).toBe(xml(false));
+  expect(alignmentFixer(fixed.parts, 'left', true).applied).toBe(false);
+  const noStyle = { ...input, stylesXml: '<w:styles/>' };
+  expect(alignmentFixer(noStyle, 'left', true).parts).toEqual(noStyle);
+});

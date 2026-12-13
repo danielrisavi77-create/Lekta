@@ -2592,6 +2592,14 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
+        "detail": "Nije moguće utvrditi: 2 zahtjeva nije moguće pouzdano provjeriti bez Wordova prijeloma stranica i stručnog pregleda",
+        "earned": 0,
+        "max": 0,
+        "status": "unmeasurable",
+        "title": "Zahtjevi za ručnu završnu provjeru",
+      },
+      {
+        "category": "structure",
         "detail": "Nisu pronađeni očiti ručno oblikovani naslovi",
         "earned": 4,
         "max": 4,
@@ -2670,6 +2678,13 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "info",
         "title": "Službene tehničke provjere",
         "where": "Odabrani profil",
+      },
+      {
+        "category": "structure",
+        "detail": "Provjeri je li prored postavljen na točno 15 pt. • Kod obostranog ispisa provjeri zrcalne margine prema Prilogu 1.",
+        "severity": "info",
+        "title": "Ručna završna provjera verificiranog profila",
+        "where": "Službene upute",
       },
       {
         "category": "citations",
@@ -2800,6 +2815,14 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
+        "detail": "Nije moguće utvrditi: 2 zahtjeva nije moguće pouzdano provjeriti bez Wordova prijeloma stranica i stručnog pregleda",
+        "earned": 0,
+        "max": 0,
+        "status": "unmeasurable",
+        "title": "Zahtjevi za ručnu završnu provjeru",
+      },
+      {
+        "category": "structure",
         "detail": "Nisu pronađeni očiti ručno oblikovani naslovi",
         "earned": 4,
         "max": 4,
@@ -2878,6 +2901,13 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "info",
         "title": "Službene tehničke provjere",
         "where": "Odabrani profil",
+      },
+      {
+        "category": "structure",
+        "detail": "Provjeri je li prored postavljen na točno 15 pt. • Kod obostranog ispisa provjeri zrcalne margine prema Prilogu 1.",
+        "severity": "info",
+        "title": "Ručna završna provjera verificiranog profila",
+        "where": "Službene upute",
       },
       {
         "category": "citations",

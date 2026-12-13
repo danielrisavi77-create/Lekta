@@ -1508,7 +1508,6 @@
       "wordTarget": 11000,
       "wordTargetSource": "default",
       "rules": {
-        "paperSizes": [],
         "requireA4": false,
         "requireToc": true,
         "requirePageNumbers": false,
@@ -31442,7 +31441,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-13T00:03:30.902Z",
-  "generatedFromCommit": null,
+  "generatedAt": "2026-12-13T07:19:21.902Z",
+  "generatedFromCommit": "d330215a585c487920571cac85728a7ec2c9296b",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

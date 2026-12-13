@@ -22,7 +22,7 @@ import {
   MENTOR_OVERRIDE,
   type ConformanceDim,
 } from './helpers/conformance';
-import { DEMOTION } from '../src/profiles/advisory-levers';
+import { applyDemotion, DEMOTION } from '../src/profiles/advisory-levers';
 import advisoryMap from '../data/profiles/advisory-map.json';
 
 /** Poluga demotije (checkId) -> dimenzija conformance plana. */
@@ -41,7 +41,7 @@ const LEVER_TO_DIM: Record<string, ConformanceDim> = {
 /**
  * Nijedna demotirana dimenzija ne smije ostati bodovana. Popis je prazan i takav mora ostati: do
  * 2026-08-22 je ovdje stajao `arh-diplomski [paper]`, jer je poluga 'paper-size' gasila samo
- * `requireA4`, a taj profil format propisuje preko `paperSizes: ['A3','A0']`, koje engine boduje
+ * `requireA4`, a profil je tada format propisivao preko `paperSizes: ['A3','A0']`, koje engine boduje
  * vlastitom granom. Popravljeno u advisory-levers: poluga gasi obje grane.
  */
 const DEMOTION_LEAKS: string[] = [];
@@ -97,11 +97,15 @@ describe('slozeni profil: demotija', () => {
   });
 
   it('demotija formata gasi OBJE grane bodovanja (requireA4 i paperSizes)', () => {
-    // arh-diplomski je jedini profil koji format propisuje popisom, a ima ga demotiranog.
+    // Stari popis zadržavamo kao regresijski ulaz. U važećem profilu knjižice imaju različite formate.
+    const legacy = { requireA4: true, paperSizes: ['A3', 'A0'] };
+    expect(applyDemotion(legacy, ['paper-size'])).toEqual(['paper-size']);
+    expect(legacy.paperSizes).toEqual([]);
+    expect(legacy.requireA4).toBe(false);
     const raw = deriveConformancePlan('arh-diplomski', 'graduate').profile;
     const composed = buildComposedProfile({ id: 'arh', profileId: 'arh-diplomski', workType: 'graduate' });
-    expect(raw.paperSizes).toEqual(['A3', 'A0']);
-    expect(composed.paperSizes).toEqual([]);
+    expect(raw.paperSizes).toBeUndefined();
+    expect(composed.paperSizes ?? []).toEqual([]);
     expect(composed.requireA4).toBe(false);
   });
 });

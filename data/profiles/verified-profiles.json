@@ -9847,7 +9847,10 @@
       "checkSpacing": false,
       "checkMargins": false,
       "requireToc": true,
-      "recommendedCitation": "harvard"
+      "recommendedCitation": "harvard",
+      "manualChecks": [
+        "Ako je rad pisan na engleskom, provjeri je li dodan prošireni sažetak na hrvatskom jeziku."
+      ]
     },
     "facts": [
       "Naputak označuje obvezne dijelove rada zvjezdicom. Među njima je sadržaj.",
@@ -9858,10 +9861,15 @@
       {
         "title": "Opci naputak za pisanje ocjenskih radova na Geodetskom fakultetu (13.7.2026.)",
         "url": "https://www.geof.unizg.hr/wp-content/uploads/2026/07/Naputak_za_pisanje_ocjenskih_radova-2.pdf"
+      },
+      {
+        "title": "Pravilnik o diplomskom ispitu, čl. 7. i 9.",
+        "url": "https://www.geof.unizg.hr/wp-content/uploads/2026/06/Pravilnik-o-diplomskom-ispitu-na-sveucilisnom-diplomskom-studiju-Geodezija-i-geoinformatika.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Opci naputak za pisanje ocjenskih radova na Geodetskom fakultetu (13.7.2026.)"
+      "Opci naputak za pisanje ocjenskih radova na Geodetskom fakultetu (13.7.2026.)",
+      "Pravilnik o diplomskom ispitu, čl. 7. i 9."
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
@@ -9938,7 +9946,11 @@
       "checkSpacing": false,
       "checkMargins": false,
       "requireToc": true,
-      "recommendedCitation": "harvard"
+      "recommendedCitation": "harvard",
+      "manualChecks": [
+        "Provjeri godinu upisa i prijelazne odredbe iz čl. 33. Za upise od 2025./26. provjeri obrazac DR.08, zasebne margine naslovnice i eventualno dogovorene iznimke.",
+        "Provjeri naslov, sažetak i ključne riječi na hrvatskom i engleskom jeziku."
+      ]
     },
     "facts": [
       "Naputak označuje obvezne dijelove rada zvjezdicom. Među njima je sadržaj.",
@@ -9949,10 +9961,15 @@
       {
         "title": "Opci naputak za pisanje ocjenskih radova na Geodetskom fakultetu (13.7.2026.)",
         "url": "https://www.geof.unizg.hr/wp-content/uploads/2026/07/Naputak_za_pisanje_ocjenskih_radova-2.pdf"
+      },
+      {
+        "title": "Pravilnik doktorskog studija 2025., čl. 16., 25. i 33.",
+        "url": "https://www.geof.unizg.hr/wp-content/uploads/2025/09/Pravilnik-o-doktorskom-studiju-na-Sveucilistu-u-Zagrebu-Geodetskom-fakultetu.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Opci naputak za pisanje ocjenskih radova na Geodetskom fakultetu (13.7.2026.)"
+      "Opci naputak za pisanje ocjenskih radova na Geodetskom fakultetu (13.7.2026.)",
+      "Pravilnik doktorskog studija 2025., čl. 16., 25. i 33."
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
@@ -10697,30 +10714,28 @@
         }
       ],
       "manualChecks": [
-        "Uvodni istrazivacki dio: knjizica velicine A4 ili A3, jedan primjerak (cl. 16, t. 1).",
-        "Diplomski projekt: izlozbeni poster formata A0 (841x1188 mm) (cl. 16, t. 2.1).",
-        "Cetiri primjerka knjizice velicine A3 s obveznim sadrzajem: naslovnica, sadrzaj, pisani dio s obrazlozenjem projekta, tehnickim pokazateljima i literaturom, te nacrti i graficki prilozi (cl. 16, t. 2.2).",
-        "Digitalni medij CD/DVD u dva primjerka koji sadrzi sve priloge iz tocaka 1 i 2 (cl. 16, t. 3).",
-        "Format knjizice je A3/A0 (ne A4); strojno se provjerava kroz paperSizes, standardna A4 provjera se ne primjenjuje."
-      ],
-      "paperSizes": [
-        "A3",
-        "A0"
+        "Provjeri format uvodne knjižice (A4 ili A3) i knjižice projekta (A3).",
+        "Izmjena pravilnika iz 2022. za izložbene plakate navodi pet listova od 70 × 100 cm. Provjeri aktualne upute povjerenstva."
       ]
     },
     "facts": [
       "Za knjižicu uvodnog istraživanja dopušten je A4 ili A3. Knjižica projekta ima format A3. Provjerite posebne zahtjeve za plakate prije predaje.",
-      "Knjizica A3 obvezno sadrži naslovnu stranicu, sadržaj, pisani dio s obrazlozenjem projekta, tehničkim pokazateljima i literaturom/izvorima te nacrte i graficke priloge (imperativ, scored: sadržaj i obvezne cjeline)."
+      "Knjižica projekta obuhvaća naslovnicu, sadržaj, obrazloženje projekta, tehničke pokazatelje, literaturu ili izvore, nacrte i grafičke priloge."
     ],
-    "note": "Iz obvezujuceg Pravilnika o diplomskom radu (AF, 2013). Diplomski rad na studiju arhitekture i urbanizma je projekt, pa su scored samo imperativna sadržajna pravila iz čl. 16.: obvezan Sadržaj i obvezne cjeline pisanog dijela. Nema fakultetski propisanog fonta, margina, prореda, numeracije ni citatnog stila. VAZNO za ljudski pregled: (1) authority je binding jer je izvor Pravilnik, pa obvezujuca pravila prije objave trebaju drugog odobravatelja (reviewedBy je zasad null); (2) required-sections su prilagodjene projektnoj knjizici (naslovnica, sadržaj, pisani dio, literatura) pa mogu davati false-negative na klasicnom tekstualnom .docx; (3) program Dizajn (isti fakultet) može imati vlastite upute za zavrsni/diplomski rad koje nisu pronadjene kao službeni PDF.",
+    "note": "Za arhitekturu i urbanizam razlikuj uvodnu knjižicu, knjižicu projekta i izložbene plakate. Provjeri semestralne zahtjeve povjerenstva.",
     "sources": [
       {
         "title": "Pravilnik o diplomskom radu (Arhitektonski fakultet, 2013)",
         "url": "https://www.arhitekt.hr/files/file/javni-dokumenti/Pravilnik%20o%20diplomskom%20radu.pdf"
+      },
+      {
+        "title": "Izmjena i dopuna Pravilnika o diplomskom radu od 3. 3. 2022.",
+        "url": "https://www.arhitekt.hr/files/file/javni-dokumenti/Pravilnik-o-izmjeni-i-dopuni-Pravilnika-o-diplomskom-radu_20220303_0001.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Pravilnik o diplomskom radu Arhitektonskog fakulteta Sveucilista u Zagrebu (2013)"
+      "Pravilnik o diplomskom radu (Arhitektonski fakultet, 2013)",
+      "Izmjena i dopuna Pravilnika o diplomskom radu od 3. 3. 2022."
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
@@ -10728,7 +10743,7 @@
       "obvezne cjeline rada"
     ],
     "advisoryScope": [
-      "format papira (A3/A0)"
+      "Različiti formati knjižica i izložbenih plakata"
     ],
     "catalogPrograms": [
       "Diplomski studiji Arhitektonskog fakulteta"
@@ -13053,6 +13068,10 @@
       "recommendedCitation": "custom",
       "paperSizes": [
         "A4"
+      ],
+      "manualChecks": [
+        "Provjeri je li prored postavljen na točno 15 pt.",
+        "Kod obostranog ispisa provjeri zrcalne margine prema Prilogu 1."
       ]
     },
     "facts": [
@@ -13064,7 +13083,7 @@
       "Citiranje je numericko s uglatim zagradama ([1], [2, str. 138]); nije strojno provjerljivo pa je advisory.",
       "Osnovne cjeline: sadržaj, uvod, glavni dio, literatura, sažetak, summary, životopis (nije strojno provjerljivo pa advisory)."
     ],
-    "note": "Iz Priloga 1 (Upute za izradu diplomskog rada) Pravilnika Matematickog odsjeka PMF-a (rujan 2024). Pravilnik tehničke detalje delegira na Prilog 1 pa je authority program-page i imperativna, verbatim potvrđena strojno provjerljiva pravila su scored: A4, veličina slova 12pt i obvezni sadržaj (toc). Advisory: prored 15pt (exact-pt vs. visekratnik dvoznacnost u engineu), margine (asimetricne i ovise o jednostranom/dvostranom tisku, zrcalne), numericko citiranje i osnovne cjeline (oboje machineCheckable:false). VAZNO za ljudski pregled: dokument je Matematickog odsjeka, ne faculty-wide; drugi odsjeci PMF-a imaju vlastite upute. Prijediplomski (završni) i doktorski rad nisu pokriveni zasebno dohvacenim odsjeckim formatnim uputama.",
+    "note": "Prilog 1 pravilnika Matematičkog odsjeka iz 2024. za diplomski rad navodi format A4, veličinu slova 12 pt i prored 15 pt. Prored provjeri ručno. Margine ovise o načinu ispisa.",
     "sources": [
       {
         "title": "Prilog 1: Upute za izradu diplomskog rada (Matematicki odsjek PMF-a, 2024)",
@@ -26404,9 +26423,7 @@
         }
       ],
       "manualChecks": [
-        "Cjeloviti diplomski rad (istrazivacko-teorijski i projektni dio) predaje se tajniku diplomskog Povjerenstva u elektronickom obliku (Pravilnik 2016).",
-        "Pri objavljivanju diplomskog rada u javnosti obavezno se navode imena autora, koautora i Studija dizajna (Pravilnik 2016).",
-        "Diplomski rad ne moze se javno prezentirati ni objavljivati prije obrane (Pravilnik 2016)."
+        "Provjeri obuhvaća li projekt oba dijela iz čl. 3., uključujući priloge koje Lekta ne može očitati."
       ]
     },
     "facts": [
@@ -26415,7 +26432,7 @@
       "Obrana diplomskog rada je javna; sastoji se od usmenog prikaza rada i provjere kompetencija.",
       "Pravilnik ne propisuje font, veličinu slova, prored, margine, numeraciju ni stil citiranja (advisory)."
     ],
-    "note": "Iz obvezujuceg Pravilnika o izradi i obrani diplomskog rada na diplomskom sveucilisnom studiju dizajna (Vijece Studija dizajna AF, usvojeno 17.02.2016). Rad je projektantski (istraživačko-teorijski + projektni dio), pa su scored samo imperativna sadržajna pravila iz čl. 3.: dva obvezna dijela rada. Nema fakultetski propisanog fonta, margina, prореda, numeracije ni citatnog stila. VAZNO za ljudski pregled: (1) authority je binding (izvor je Pravilnik), pa obvezujuca pravila prije objave trebaju drugog odobravatelja (reviewedBy je zasad null); (2) required-sections su nazivi projektnih dijelova pa mogu davati false-negative na klasicnom tekstualnom .docx ako student ne koristi te nazive naslova; (3) preddiplomski (prijediplomski) studij dizajna i preddiplomski arhitekture nemaju zaseban pronaden pravilnik o završnom radu (Pravilnik o preddipl. i dipl. studiju AF 2012-13 je kurikulumski, bez formalnih pravila završnog rada).",
+    "note": "Članak 3. zahtijeva istraživačko-teorijski i projektni dio. Naslovi nisu propisani. Ako dio ima drukčiji naslov ili se sastoji od vizualnih priloga, provjeri ga ručno.",
     "sources": [
       {
         "title": "Pravilnik o izradi i obrani diplomskog rada na diplomskom sveucilisnom studiju dizajna (Arhitektonski fakultet, 2016)",
@@ -27985,9 +28002,14 @@
     "profileLabel": "Pravni Split, završni rad",
     "verifiedAt": "2026-07-04",
     "documentDate": null,
-    "rules": {},
+    "rules": {
+      "manualChecks": [
+        "Za pohranu provjeri PDF/A bez zaporke i potpisanu izjavu na prvoj unutarnjoj stranici.",
+        "Prema čl. 4. i 5. provjeri naslovnicu, sažetke i ključne riječi na oba jezika, sadržaj, glavni tekst, literaturu i eventualne priloge."
+      ]
+    },
     "facts": [],
-    "note": "Pravni fakultet u Splitu javno NE objavljuje uputu koja propisuje citatni stil ni oblikovanje (detaljne upute su iza intranet logina; javni Pravilnik o pohrani i Vodic ne diraju citiranje/format). Prikazana format-pravila su OPĆI baseline, NISU fakultetski propis. Citatni stil CUSTOM. Validacija podatkovno blokirana: repozitorij nema otvorenih završnih radova (embargo).",
+    "note": "Pravilnik o pohrani opisuje konačnu verziju rada. Za oblikovanje DOCX-a i citiranje provjeri posebne upute studija.",
     "sources": [
       {
         "title": "Pravilnik o pohrani i objavi ocjenskih radova (Pravni fakultet u Splitu, 2026)",
@@ -28004,13 +28026,7 @@
     ],
     "ruleAuthority": "generic",
     "normativeScope": [],
-    "advisoryScope": [
-      "Format papira (opći hrvatski akademski baseline, nije fakultetski propis)",
-      "Margine",
-      "Vrsta slova",
-      "Veličina slova",
-      "Prored"
-    ],
+    "advisoryScope": [],
     "fieldValidation": null
   },
   {
@@ -28026,9 +28042,14 @@
     "profileLabel": "Pravni Split, diplomski rad",
     "verifiedAt": "2026-07-04",
     "documentDate": null,
-    "rules": {},
+    "rules": {
+      "manualChecks": [
+        "Za pohranu provjeri PDF/A bez zaporke i potpisanu izjavu na prvoj unutarnjoj stranici.",
+        "Prema čl. 4. i 5. provjeri naslovnicu, sažetke i ključne riječi na oba jezika, sadržaj, glavni tekst, literaturu i eventualne priloge."
+      ]
+    },
     "facts": [],
-    "note": "Pravni fakultet u Splitu javno NE objavljuje uputu koja propisuje citatni stil ni oblikovanje (detaljne upute su iza intranet logina; javni Pravilnik o pohrani i Vodic ne diraju citiranje/format). Prikazana format-pravila su OPĆI baseline, NISU fakultetski propis. Citatni stil CUSTOM.",
+    "note": "Pravilnik o pohrani opisuje konačnu verziju rada. Za oblikovanje DOCX-a i citiranje provjeri posebne upute studija.",
     "sources": [
       {
         "title": "Pravilnik o pohrani i objavi ocjenskih radova (Pravni fakultet u Splitu, 2026)",
@@ -28045,13 +28066,7 @@
     ],
     "ruleAuthority": "generic",
     "normativeScope": [],
-    "advisoryScope": [
-      "Format papira (opći hrvatski akademski baseline, nije fakultetski propis)",
-      "Margine",
-      "Vrsta slova",
-      "Veličina slova",
-      "Prored"
-    ],
+    "advisoryScope": [],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-04",
@@ -29927,10 +29942,15 @@
     "verifiedAt": "2026-07-04",
     "documentDate": null,
     "rules": {
-      "recommendedCitation": "harvard"
+      "recommendedCitation": "harvard",
+      "manualChecks": [
+        "Pri računanju opsega izostavi naslovnicu, sadržaj, sažetke, literaturu i priloge. Usporedi broj znakova s razmacima s pragom od 45.000 za jednopredmetni ili 27.000 za dvopredmetni studij."
+      ]
     },
-    "facts": [],
-    "note": "Citat HARVARD MANDIRAN: Pravilnik Čl.9 doslovno 'pri navođenju izvora koristi Harvardski citatni stil' (OCR verificirano byte-level). Format nije brojkama propisan u Pravilniku pa su format-pravila opći baseline (nisu odjelni propis).",
+    "facts": [
+      "Čl. 7. za jednopredmetni studij navodi najmanje 25 kartica, a za dvopredmetni 15 kartica."
+    ],
+    "note": "Pravilnik za završne radove od 10. 3. 2023. u čl. 7. razlikuje dva studijska programa. Čl. 9. navodi harvardski stil. Provjeri važeću uputu za svoj program.",
     "sources": [
       {
         "title": "Pravilnik o izradi, obrani i ocjeni zavrsnog rada (Odjel za kroatistiku, 2023)",
@@ -29941,9 +29961,7 @@
       "Pravilnik o izradi, obrani i ocjeni zavrsnog rada (Odjel za kroatistiku, 2023)"
     ],
     "ruleAuthority": "official-program-guidelines",
-    "normativeScope": [
-      "Stil citiranja (Harvard, Čl.9)"
-    ],
+    "normativeScope": [],
     "advisoryScope": [],
     "fieldValidation": {
       "status": "field-sampled",
@@ -30008,7 +30026,7 @@
       "recommendedCitation": "harvard"
     },
     "facts": [],
-    "note": "Citat HARVARD MANDIRAN: Pravilnik Čl.9 doslovno 'pri navođenju izvora koristi Harvardski citatni stil' (OCR verificirano byte-level). Format nije brojkama propisan u Pravilniku pa su format-pravila opći baseline (nisu odjelni propis).",
+    "note": "U dostupnoj preslici pravilnika nedostaju datumi. Prije primjene odredbi o opsegu i harvardskom stilu provjeri koja verzija vrijedi za tvoj studij.",
     "sources": [
       {
         "title": "Pravilnik o izradi, obrani i ocjeni diplomskog rada (Odjel za kroatistiku)",
@@ -30019,9 +30037,7 @@
       "Pravilnik o izradi, obrani i ocjeni diplomskog rada (Odjel za kroatistiku)"
     ],
     "ruleAuthority": "official-program-guidelines",
-    "normativeScope": [
-      "Stil citiranja (Harvard, Čl.9)"
-    ],
+    "normativeScope": [],
     "advisoryScope": [],
     "fieldValidation": {
       "status": "field-sampled",
@@ -30083,33 +30099,21 @@
     "verifiedAt": "2026-07-04",
     "documentDate": null,
     "rules": {
-      "recommendedCitation": "harvard"
+      "recommendedCitation": "custom"
     },
     "facts": [],
-    "note": "Citat HARVARD MANDIRAN na odjelnoj razini: odjelne Upute imperativno 'koristi se Harvardski sustav citiranja' + odjelni Harvard vodic (Panjkota 2010) linkan sa stranice Izrada diplomskog rada (snapshot). Oblikovanje (TNR 12, prored 1,5, margine 2,5, justify) iz odjelnih Uputa.",
+    "note": "Odjelne upute za seminarski rad i opći vodič o citiranju ne utvrđuju obvezan stil ni oblikovanje za ovaj rad. Provjeri važeći pravilnik za svoj studij.",
     "sources": [
-      {
-        "title": "Upute za izradu seminarskog rada (Odjel za ekonomiju, Zadar)",
-        "url": "https://ekonomija.unizd.hr/Portals/4/Upute%20za%20izradu%20seminarskog%20rada%20DEUNIZD.pdf"
-      },
       {
         "title": "Kratki vodic kroz citiranje i referenciranje (Odjel za ekonomiju, Panjkota, 2010)",
         "url": "https://www.unizd.hr/Portals/45/Citiranje%20i%20referenciranje.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Upute za izradu seminarskog rada (Odjel za ekonomiju, Zadar)",
       "Kratki vodic kroz citiranje i referenciranje (Odjel za ekonomiju, Panjkota, 2010)"
     ],
-    "ruleAuthority": "official-program-guidelines",
-    "normativeScope": [
-      "Vrsta slova",
-      "Veličina slova",
-      "Prored",
-      "Margine",
-      "Obostrano poravnanje",
-      "Stil citiranja (Harvard)"
-    ],
+    "ruleAuthority": "generic",
+    "normativeScope": [],
     "advisoryScope": [],
     "fieldValidation": {
       "status": "field-sampled",
@@ -30171,33 +30175,21 @@
     "verifiedAt": "2026-07-04",
     "documentDate": null,
     "rules": {
-      "recommendedCitation": "harvard"
+      "recommendedCitation": "custom"
     },
     "facts": [],
-    "note": "Citat HARVARD MANDIRAN na odjelnoj razini: odjelne Upute imperativno 'koristi se Harvardski sustav citiranja' + odjelni Harvard vodic (Panjkota 2010) linkan sa stranice Izrada diplomskog rada (snapshot). Oblikovanje (TNR 12, prored 1,5, margine 2,5, justify) iz odjelnih Uputa.",
+    "note": "Odjelne upute za seminarski rad i opći vodič o citiranju ne utvrđuju obvezan stil ni oblikovanje za ovaj rad. Provjeri važeći pravilnik za svoj studij.",
     "sources": [
-      {
-        "title": "Upute za izradu seminarskog rada (Odjel za ekonomiju, Zadar)",
-        "url": "https://ekonomija.unizd.hr/Portals/4/Upute%20za%20izradu%20seminarskog%20rada%20DEUNIZD.pdf"
-      },
       {
         "title": "Kratki vodic kroz citiranje i referenciranje (Odjel za ekonomiju, Panjkota, 2010)",
         "url": "https://www.unizd.hr/Portals/45/Citiranje%20i%20referenciranje.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Upute za izradu seminarskog rada (Odjel za ekonomiju, Zadar)",
       "Kratki vodic kroz citiranje i referenciranje (Odjel za ekonomiju, Panjkota, 2010)"
     ],
-    "ruleAuthority": "official-program-guidelines",
-    "normativeScope": [
-      "Vrsta slova",
-      "Veličina slova",
-      "Prored",
-      "Margine",
-      "Obostrano poravnanje",
-      "Stil citiranja (Harvard)"
-    ],
+    "ruleAuthority": "generic",
+    "normativeScope": [],
     "advisoryScope": [],
     "fieldValidation": {
       "status": "field-sampled",
@@ -31439,11 +31431,10 @@
       "size": [
         12
       ],
-      "spacing": 1.5,
-      "requireA4": true
+      "spacing": 1.5
     },
     "facts": [],
-    "note": "Format iz odjelnih uputa (byte-level): TNR 12 (sazeci/biljeske 10), prored 1,5, A4. Citat CUSTOM: upute ne mandiraju imenovani standard.",
+    "note": "Odjel je objavio preporuke o opsegu i oblikovanju. Prije primjene provjeri aktualne upute za svoju vrstu rada. Preporuke se ne boduju.",
     "sources": [
       {
         "title": "Upute za izradu zavrsnog rada (Odjel za filozofiju, Zadar)",
@@ -31454,11 +31445,7 @@
       "Upute za izradu zavrsnog rada (Odjel za filozofiju, Zadar)"
     ],
     "ruleAuthority": "official-program-guidelines",
-    "normativeScope": [
-      "Vrsta slova",
-      "Veličina slova",
-      "Prored"
-    ],
+    "normativeScope": [],
     "advisoryScope": [],
     "fieldValidation": {
       "status": "field-sampled",
@@ -31526,30 +31513,21 @@
       "size": [
         12
       ],
-      "spacing": 1.5,
-      "requireA4": true
+      "spacing": 1.5
     },
     "facts": [],
-    "note": "Format iz odjelnih uputa (byte-level): TNR 12 (sazeci/biljeske 10), prored 1,5, A4. Citat CUSTOM: upute ne mandiraju imenovani standard.",
+    "note": "Odjel je objavio preporuke o opsegu i oblikovanju. Prije primjene provjeri aktualne upute za svoju vrstu rada. Preporuke se ne boduju.",
     "sources": [
-      {
-        "title": "Upute za izradu zavrsnog rada (Odjel za filozofiju, Zadar)",
-        "url": "https://filozofija.unizd.hr/novosti/upute-za-izradu-zavrsnog-rada"
-      },
       {
         "title": "Preporuke Strucnog vijeca Odjela za filozofiju o izgledu i opsegu diplomskog rada",
         "url": "https://filozofija.unizd.hr/novosti/upute-za-izradu-diplomskog-rada"
       }
     ],
     "sourceHierarchy": [
-      "Upute za izradu zavrsnog rada (Odjel za filozofiju, Zadar)"
+      "Preporuke Strucnog vijeca Odjela za filozofiju o izgledu i opsegu diplomskog rada"
     ],
     "ruleAuthority": "official-program-guidelines",
-    "normativeScope": [
-      "Vrsta slova",
-      "Veličina slova",
-      "Prored"
-    ],
+    "normativeScope": [],
     "advisoryScope": [],
     "fieldValidation": {
       "status": "field-sampled",
@@ -31612,25 +31590,12 @@
     "documentDate": null,
     "rules": {},
     "facts": [],
-    "note": "Odjelni Pravilnik je proceduralan, ne propisuje oblikovanje brojkama ni imenovani citatni stil (byte-level provjereno) pa je citat custom. Format-pravila su OPĆI hrvatski akademski baseline, NISU odjelni propis (odjel ne objavljuje javnu uputu o oblikovanju); koristi upute mentora/odjela.",
-    "sources": [
-      {
-        "title": "Pravilnik o diplomskom radu (Odjel za anglistiku, Zadar)",
-        "url": "https://anglistika.unizd.hr/Portals/36/PRAVILNIK%20O%20DIPLOMSKOM%20RADU_1.pdf"
-      }
-    ],
-    "sourceHierarchy": [
-      "Pravilnik o diplomskom radu (Odjel za anglistiku, Zadar)"
-    ],
+    "note": "Za završni rad potraži upute svojeg studija. Odjelni pravilnik za diplomske radove odnosi se na drugu razinu studija.",
+    "sources": [],
+    "sourceHierarchy": [],
     "ruleAuthority": "generic",
     "normativeScope": [],
-    "advisoryScope": [
-      "Format papira (opći baseline, nije odjelni propis)",
-      "Margine",
-      "Vrsta slova",
-      "Veličina slova",
-      "Prored"
-    ],
+    "advisoryScope": [],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-04",
@@ -31690,9 +31655,16 @@
     "profileLabel": "Zadar - Anglistika, diplomski rad",
     "verifiedAt": "2026-07-04",
     "documentDate": null,
-    "rules": {},
-    "facts": [],
-    "note": "Odjelni Pravilnik je proceduralan, ne propisuje oblikovanje brojkama ni imenovani citatni stil (byte-level provjereno) pa je citat custom. Format-pravila su OPĆI hrvatski akademski baseline, NISU odjelni propis (odjel ne objavljuje javnu uputu o oblikovanju); koristi upute mentora/odjela.",
+    "rules": {
+      "manualChecks": [
+        "Za dvopredmetni studij provjeri najmanje 15 bibliografskih jedinica prema čl. 13.",
+        "Prema čl. 15. provjeri naslov i sažetak na engleskom i hrvatskom jeziku."
+      ]
+    },
+    "facts": [
+      "Za dvopredmetni studij pravilnik u čl. 12. dopušta MLA ili APA. U čl. 13. okvirni je opseg od 9.800 do 14.000 riječi s bibliografijom."
+    ],
+    "note": "Pravilnik od 30. 11. 2022. odnosi se na dvopredmetni diplomski studij anglistike. Provjeri vrijedi li za tvoju generaciju.",
     "sources": [
       {
         "title": "Pravilnik o diplomskom radu (Odjel za anglistiku, Zadar)",
@@ -31704,13 +31676,7 @@
     ],
     "ruleAuthority": "generic",
     "normativeScope": [],
-    "advisoryScope": [
-      "Format papira (opći baseline, nije odjelni propis)",
-      "Margine",
-      "Vrsta slova",
-      "Veličina slova",
-      "Prored"
-    ],
+    "advisoryScope": [],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-04",
@@ -32368,11 +32334,10 @@
       "size": [
         12
       ],
-      "spacing": 1.5,
-      "requireA4": true
+      "spacing": 1.5
     },
     "facts": [],
-    "note": "Format s odjelne stranice (byte-level): TNR 12, prored 1,5 (dugi citati/biljeske prored 1, vel. 10), A4; margine parcijalne (lijeva 4) pa se ne boduju. Citat CUSTOM: nema imenovanog standarda.",
+    "note": "Prije oblikovanja diplomskog rada provjeri važeće odjelne preporuke i jezične zahtjeve za naslov, sažetke i ključne riječi. Oblikovanje se ne boduje.",
     "sources": [
       {
         "title": "Diplomski rad, upute (Odjel za talijanistiku, stranica studija)",
@@ -32383,11 +32348,7 @@
       "Diplomski rad, upute (Odjel za talijanistiku, stranica studija)"
     ],
     "ruleAuthority": "official-program-guidelines",
-    "normativeScope": [
-      "Vrsta slova",
-      "Veličina slova",
-      "Prored"
-    ],
+    "normativeScope": [],
     "advisoryScope": [],
     "fieldValidation": {
       "status": "field-sampled",
@@ -32450,30 +32411,19 @@
     "documentDate": null,
     "rules": {},
     "facts": [],
-    "note": "Odjelni javni dokumenti su administrativni (prijava teme/mentorstvo) i NE propisuju oblikovanje ni citatni stil (byte-level provjereno). Format-pravila su OPĆI hrvatski akademski baseline, NISU odjelni propis (odjel ne objavljuje javnu uputu o oblikovanju); koristi upute mentora/odjela.",
+    "note": "Uputa o prijavi završnog rada opisuje postupak. Za oblikovanje i citiranje provjeri zasebne odjelne upute.",
     "sources": [
       {
         "title": "Upute za prijavu zavrsnog rada (Odjel za sociologiju, administrativne)",
         "url": "https://sociologija.unizd.hr/Portals/13/Zavrsni%2020%2021%20VBarada_1.docx"
-      },
-      {
-        "title": "Upute za prijavu diplomskog rada (Odjel za sociologiju, administrativne)",
-        "url": "https://sociologija.unizd.hr/Portals/13/Diplomski%2020%2021%20VBarada_1.docx"
       }
     ],
     "sourceHierarchy": [
-      "Upute za prijavu zavrsnog rada (Odjel za sociologiju, administrativne)",
-      "Upute za prijavu diplomskog rada (Odjel za sociologiju, administrativne)"
+      "Upute za prijavu zavrsnog rada (Odjel za sociologiju, administrativne)"
     ],
     "ruleAuthority": "generic",
     "normativeScope": [],
-    "advisoryScope": [
-      "Format papira (opći baseline, nije odjelni propis)",
-      "Margine",
-      "Vrsta slova",
-      "Veličina slova",
-      "Prored"
-    ],
+    "advisoryScope": [],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-04",
@@ -32644,18 +32594,12 @@
     "documentDate": null,
     "rules": {},
     "facts": [],
-    "note": "Odjel ne objavljuje javnu uputu o oblikovanju/citiranju (provjereno na odjelnim stranicama). Format-pravila su OPĆI hrvatski akademski baseline, NISU odjelni propis (odjel ne objavljuje javnu uputu o oblikovanju); koristi upute mentora/odjela.",
+    "note": "Za ovu vrstu rada nisu potvrđene odjelne upute o oblikovanju i citiranju. Provjeri zahtjeve studija s mentorom.",
     "sources": [],
     "sourceHierarchy": [],
     "ruleAuthority": "generic",
     "normativeScope": [],
-    "advisoryScope": [
-      "Format papira (opći baseline, nije odjelni propis)",
-      "Margine",
-      "Vrsta slova",
-      "Veličina slova",
-      "Prored"
-    ],
+    "advisoryScope": [],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-04",
@@ -32717,18 +32661,12 @@
     "documentDate": null,
     "rules": {},
     "facts": [],
-    "note": "Odjel ne objavljuje javnu uputu o oblikovanju/citiranju (provjereno na odjelnim stranicama). Format-pravila su OPĆI hrvatski akademski baseline, NISU odjelni propis (odjel ne objavljuje javnu uputu o oblikovanju); koristi upute mentora/odjela.",
+    "note": "Za ovu vrstu rada nisu potvrđene odjelne upute o oblikovanju i citiranju. Provjeri zahtjeve studija s mentorom.",
     "sources": [],
     "sourceHierarchy": [],
     "ruleAuthority": "generic",
     "normativeScope": [],
-    "advisoryScope": [
-      "Format papira (opći baseline, nije odjelni propis)",
-      "Margine",
-      "Vrsta slova",
-      "Veličina slova",
-      "Prored"
-    ],
+    "advisoryScope": [],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-04",
@@ -32790,18 +32728,12 @@
     "documentDate": null,
     "rules": {},
     "facts": [],
-    "note": "Odjel ne objavljuje javnu uputu o oblikovanju/citiranju (provjereno na odjelnim stranicama). Format-pravila su OPĆI hrvatski akademski baseline, NISU odjelni propis (odjel ne objavljuje javnu uputu o oblikovanju); koristi upute mentora/odjela.",
+    "note": "Za diplomski rad nisu potvrđene odjelne upute o oblikovanju i citiranju. Provjeri važeće zahtjeve s mentorom.",
     "sources": [],
     "sourceHierarchy": [],
     "ruleAuthority": "generic",
     "normativeScope": [],
-    "advisoryScope": [
-      "Format papira (opći baseline, nije odjelni propis)",
-      "Margine",
-      "Vrsta slova",
-      "Veličina slova",
-      "Prored"
-    ],
+    "advisoryScope": [],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-04",
@@ -33706,9 +33638,13 @@
       "checkMargins": false,
       "checkJustify": false,
       "requireToc": true,
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "manualChecks": [
+        "Ako rad sadrži tablice ili slike, provjeri jesu li naslovi iznad tablica, a opisi ispod slika.",
+        "Provjeri sažetke na hrvatskom i engleskom jeziku te abecedni red ključnih riječi prema str. 3 predloška."
+      ]
     },
-    "note": "Predlozak za ocjenske radove (FEPR, vrijedi za seminarski/zavrsni/diplomski): 'Biljeske u radu trebate oznacavati sustavom brojcanih biljeski koristenjem IEEE sustava referenciranja' -> ieee. Tipografija NIJE prozno propisana (utjelovljena u Word predlošku, necitabilan imperativ) pa se ne boduje (posten strop bez teh. pravila).",
+    "note": "Predložak FEPR-a navodi IEEE. Stil odaberi prema uputama za svoj rad.",
     "sources": [
       {
         "title": "Predlozak za ocjenske radove (Fakultet elektrotehnike i primijenjenog racunarstva, Dubrovnik)",
@@ -33716,9 +33652,8 @@
       }
     ],
     "normativeScope": [
-      "Stil citiranja (IEEE, numerički)",
-      "automatski sadržaj",
-      "numeracija stranica"
+      "Automatski sadržaj",
+      "Numeriranje stranica"
     ],
     "unitId": "unidu",
     "status": "partial",
@@ -33803,9 +33738,12 @@
       "checkSpacing": false,
       "checkMargins": false,
       "checkJustify": false,
-      "pageMin": 50
+      "pageMin": 50,
+      "manualChecks": [
+        "Ako rad sadrži tablice ili slike, provjeri jesu li naslovi iznad tablica, a opisi ispod slika."
+      ]
     },
-    "note": "Predlozak za ocjenske radove (FEPR, vrijedi za seminarski/zavrsni/diplomski): IEEE sustav referenciranja obvezan -> ieee. Tipografija nije prozno propisana (Word predložak) pa se ne boduje (posten strop bez teh. pravila).",
+    "note": "Za diplomski rad provjeri upute studijskog programa. Predložak FEPR-a navodi IEEE. Zasebne upute dopuštaju i druge standarde struke te sažetak na drugom stranom jeziku.",
     "sources": [
       {
         "title": "Predlozak za ocjenske radove (Fakultet elektrotehnike i primijenjenog racunarstva, Dubrovnik)",
@@ -33817,7 +33755,7 @@
       }
     ],
     "normativeScope": [
-      "Stil citiranja (IEEE, numerički)"
+      "Najmanje 50 stranica"
     ],
     "unitId": "unidu",
     "status": "partial",
@@ -35295,10 +35233,13 @@
             "izjava o akademskoj čestitosti"
           ]
         }
+      ],
+      "manualChecks": [
+        "Provjeri odgovara li izjava službenom obrascu i je li ovjerena."
       ]
     },
     "facts": [],
-    "note": "Pravilnik je proceduralan: NE propisuje oblikovanje brojkama ni citatni stil (provjereno OCR-om cijelog dokumenta) pa je citat custom. Validacija podatkovno blokirana: repozitorij PAR nema deponiranih otvorenih radova. Format-pravila su OPĆI hrvatski akademski baseline, NISU institucijski propis (institucija ne objavljuje javnu uputu o oblikovanju); koristi upute mentora.",
+    "note": "Pravilnik zahtijeva izjavu o akademskoj čestitosti. Lekta prepoznaje oznaku i tekst izjave. Ovjeru provjeri ručno.",
     "sources": [
       {
         "title": "Pravilnik o izradi i obrani zavrsnih i diplomskih radova (Veleuciliste PAR, 2023)",
@@ -35309,7 +35250,9 @@
       "Pravilnik o izradi i obrani zavrsnih i diplomskih radova (Veleuciliste PAR, 2023)"
     ],
     "ruleAuthority": "generic",
-    "normativeScope": [],
+    "normativeScope": [
+      "Izjava o akademskoj čestitosti"
+    ],
     "advisoryScope": [
       "Format papira (opći baseline, nije institucijski propis)",
       "Margine",
@@ -35359,10 +35302,13 @@
             "izjava o akademskoj čestitosti"
           ]
         }
+      ],
+      "manualChecks": [
+        "Provjeri odgovara li izjava službenom obrascu i je li ovjerena."
       ]
     },
     "facts": [],
-    "note": "Pravilnik je proceduralan: NE propisuje oblikovanje brojkama ni citatni stil (provjereno OCR-om cijelog dokumenta) pa je citat custom. Validacija podatkovno blokirana: repozitorij PAR nema deponiranih otvorenih radova. Format-pravila su OPĆI hrvatski akademski baseline, NISU institucijski propis (institucija ne objavljuje javnu uputu o oblikovanju); koristi upute mentora.",
+    "note": "Pravilnik zahtijeva izjavu o akademskoj čestitosti. Lekta prepoznaje oznaku i tekst izjave. Ovjeru provjeri ručno.",
     "sources": [
       {
         "title": "Pravilnik o izradi i obrani zavrsnih i diplomskih radova (Veleuciliste PAR, 2023)",
@@ -35373,7 +35319,9 @@
       "Pravilnik o izradi i obrani zavrsnih i diplomskih radova (Veleuciliste PAR, 2023)"
     ],
     "ruleAuthority": "generic",
-    "normativeScope": [],
+    "normativeScope": [
+      "Izjava o akademskoj čestitosti"
+    ],
     "advisoryScope": [
       "Format papira (opći baseline, nije institucijski propis)",
       "Margine",
@@ -37333,30 +37281,27 @@
       "checkSize": false,
       "checkSpacing": false,
       "checkMargins": false,
-      "checkJustify": false
+      "checkJustify": false,
+      "manualChecks": [
+        "Prema čl. 68. st. 2. uz praktični dio predaje se samostalan pisani rad. Provjeri jesu li navedeni autori i izvori."
+      ]
     },
-    "facts": [],
-    "note": "Odsjek glume ADU: pisani diplomski rad postoji i javno je dostupan u repozitoriju ADU (Dabar), no javno dohvatljiv tehnički pravilnik s propisanom tipografijom za ovaj odsjek nije potvrđen u izradi profila. Poznati primjer unutar ADU (Odsjek montaže, Pravilnik o diplomskim radovima 2018) propisuje Times New Roman 12, prored 1,5 i format A4; taj standard NE pretpostavljamo za ovaj odsjek bez izvora za sam odsjek. Tipografija i citatni stil (upute mentora/kolegija) provjeravaju se savjetodavno. Uzorci su 3 stvarna javna diplomska rada iz repozitorija ADU, A4 preflight.",
+    "facts": [
+      "Prema čl. 68. st. 2. uz praktični dio predaje se samostalan pisani rad. Provjeri jesu li navedeni autori i izvori."
+    ],
+    "note": "Za ovaj profil nisu potvrđene jedinstvene postavke oblikovanja. Provjeri posebne upute studija i mentora.",
     "sources": [
       {
-        "title": "Pravilnik o studiranju (Akademija dramske umjetnosti)",
-        "url": "https://web.archive.org/web/20240501122536/http://masterwww.adu.hr/wp-content/uploads/2012/04/PRAVILNIK_O_STUDIRANJU_konaPDF1.pdf"
-      },
-      {
-        "title": "Statut Akademije dramske umjetnosti (2023)",
-        "url": "https://www.unizg.hr/fileadmin/rektorat/O_Sveucilistu/Dokumenti_javnost/Propisi/statuti_sastavnica/2023_ADU_statut.pdf"
+        "title": "Pravilnik o studiranju Odsjeka glume (ADU), 2025.",
+        "url": "https://drive.google.com/file/d/1gEQUIvT7mJmPVqC_RaWdEy1RHB66Hb3X/view"
       }
     ],
     "sourceHierarchy": [
-      "Pravilnik o studiranju (Akademija dramske umjetnosti)",
-      "Statut Akademije dramske umjetnosti (2023)"
+      "Pravilnik o studiranju Odsjeka glume (ADU), 2025."
     ],
     "ruleAuthority": "official-recommended-mentor-priority",
     "normativeScope": [],
-    "advisoryScope": [
-      "Tipografija",
-      "Citatni stil"
-    ],
+    "advisoryScope": [],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-05",
@@ -37424,30 +37369,27 @@
       "checkSize": false,
       "checkSpacing": false,
       "checkMargins": false,
-      "checkJustify": false
+      "checkJustify": false,
+      "manualChecks": [
+        "Prema točki 4.3. provjeri umjetnički rad prema smjeru, teorijski rad i autoreferencijalni tekst. Najmanje 15 kartica odnosi se samo na autoreferencijalni tekst."
+      ]
     },
-    "facts": [],
-    "note": "Odsjek dramaturgije ADU: pisani diplomski rad postoji i javno je dostupan u repozitoriju ADU (Dabar), no javno dohvatljiv tehnički pravilnik s propisanom tipografijom za ovaj odsjek nije potvrđen u izradi profila. Poznati primjer unutar ADU (Odsjek montaže, Pravilnik o diplomskim radovima 2018) propisuje Times New Roman 12, prored 1,5 i format A4; taj standard NE pretpostavljamo za ovaj odsjek bez izvora za sam odsjek. Tipografija i citatni stil (upute mentora/kolegija) provjeravaju se savjetodavno. Uzorci su 3 stvarna javna diplomska rada iz repozitorija ADU, A4 preflight.",
+    "facts": [
+      "Prema točki 4.3. provjeri umjetnički rad prema smjeru, teorijski rad i autoreferencijalni tekst. Najmanje 15 kartica odnosi se samo na autoreferencijalni tekst."
+    ],
+    "note": "Za ovaj profil nisu potvrđene jedinstvene postavke oblikovanja. Provjeri posebne upute studija i mentora.",
     "sources": [
       {
-        "title": "Pravilnik o studiranju (Akademija dramske umjetnosti)",
-        "url": "https://web.archive.org/web/20240501122536/http://masterwww.adu.hr/wp-content/uploads/2012/04/PRAVILNIK_O_STUDIRANJU_konaPDF1.pdf"
-      },
-      {
-        "title": "Statut Akademije dramske umjetnosti (2023)",
-        "url": "https://www.unizg.hr/fileadmin/rektorat/O_Sveucilistu/Dokumenti_javnost/Propisi/statuti_sastavnica/2023_ADU_statut.pdf"
+        "title": "Pravilnik o izvodjenju nastave i ispitima na Odsjeku dramaturgije (ADU), pocisceni tekst, AV 30. i 31.3.2026.",
+        "url": "https://drive.google.com/file/d/1MP9gT3CFOkrNRpw34i-zQd4woY44zc-G/view"
       }
     ],
     "sourceHierarchy": [
-      "Pravilnik o studiranju (Akademija dramske umjetnosti)",
-      "Statut Akademije dramske umjetnosti (2023)"
+      "Pravilnik o izvodjenju nastave i ispitima na Odsjeku dramaturgije (ADU), pocisceni tekst, AV 30. i 31.3.2026."
     ],
     "ruleAuthority": "official-recommended-mentor-priority",
     "normativeScope": [],
-    "advisoryScope": [
-      "Tipografija",
-      "Citatni stil"
-    ],
+    "advisoryScope": [],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-05",
@@ -37541,8 +37483,12 @@
       "checkTitlePageNumberSuppression": true
     },
     "facts": [],
-    "note": "Odsjek snimanja ADU: pisani diplomski rad postoji i javno je dostupan u repozitoriju ADU (Dabar), no javno dohvatljiv tehnički pravilnik s propisanom tipografijom za ovaj odsjek nije potvrđen u izradi profila. Poznati primjer unutar ADU (Odsjek montaže, Pravilnik o diplomskim radovima 2018) propisuje Times New Roman 12, prored 1,5 i format A4; taj standard NE pretpostavljamo za ovaj odsjek bez izvora za sam odsjek. Tipografija i citatni stil (upute mentora/kolegija) provjeravaju se savjetodavno. Uzorci su 3 stvarna javna diplomska rada iz repozitorija ADU, A4 preflight.",
+    "note": "Za pisani diplomski rad na Odsjeku snimanja vrijedi Prilog 1 pravilnika iz 2024. Preporuka za Arial odnosi se na tablice. Izbor pisma i obostrano poravnanje u glavnom tekstu ne utječu na bodove.",
     "sources": [
+      {
+        "title": "Pravilnik o diplomskom radu Odsjeka snimanja, Prilog 1",
+        "url": "https://drive.google.com/file/d/1IlJw65CLk58izyZENQaV28y5AfLyY2Tt/view"
+      },
       {
         "title": "Pravilnik o studiranju (Akademija dramske umjetnosti)",
         "url": "https://web.archive.org/web/20240501122536/http://masterwww.adu.hr/wp-content/uploads/2012/04/PRAVILNIK_O_STUDIRANJU_konaPDF1.pdf"
@@ -37553,14 +37499,17 @@
       }
     ],
     "sourceHierarchy": [
+      "Pravilnik o diplomskom radu Odsjeka snimanja, Prilog 1",
       "Pravilnik o studiranju (Akademija dramske umjetnosti)",
       "Statut Akademije dramske umjetnosti (2023)"
     ],
     "ruleAuthority": "official-recommended-mentor-priority",
-    "normativeScope": [],
+    "normativeScope": [
+      "A4, margine, veličina slova, prored i bilješke",
+      "Opseg, sadržaj i numeriranje stranica"
+    ],
     "advisoryScope": [
-      "Tipografija",
-      "Citatni stil"
+      "Times New Roman u glavnom tekstu i obostrano poravnanje"
     ],
     "fieldValidation": {
       "status": "field-sampled",
@@ -37737,25 +37686,27 @@
       "checkSize": false,
       "checkSpacing": false,
       "checkMargins": false,
-      "checkJustify": false
+      "checkJustify": false,
+      "manualChecks": [
+        "Čl. 16. t. 2. traži umjetnički filmski projekt i pisani diplomski rad. Provjeri oba dijela."
+      ]
     },
-    "facts": [],
-    "note": "Odsjek filmske i TV režije ADU ima Pravilnik o izvođenju nastave, nastavne produkcije i ispita (2017) koji uređuje diplomski rad (filmski rad uz pisani rad), ali za pisani rad ne propisuje jedinstvenu tipografiju (spominje se predaja u fontu veličine 12 uz standardne margine). Tipografija se stoga ne nameće; citatni stil je prema uputama mentora (custom). Uzorci su 3 stvarna javna diplomska rada odsjeka iz repozitorija ADU (Dabar), A4 preflight.",
+    "facts": [
+      "Čl. 16. t. 2. traži umjetnički filmski projekt i pisani diplomski rad. Provjeri oba dijela."
+    ],
+    "note": "Za ovaj profil nisu potvrđene jedinstvene postavke oblikovanja. Provjeri posebne upute studija i mentora.",
     "sources": [
       {
-        "title": "Pravilnik o izvođenju nastave, nastavne produkcije i ispita preddiplomskog i diplomskog studija Filmske i TV režije (ADU, pročišćeni tekst 2017)",
-        "url": "https://web.archive.org/web/20240501123949/http://masterwww.adu.hr/wp-content/uploads/2017/04/PRO%C4%8CI%C5%A0%C4%86ENI-TEKST-PRAVILNIKA-FTV-RE%C5%BDIJA-2017..doc"
+        "title": "Pravilnik o izvodjenju nastave i ispitima na studiju Filmske i televizijske rezije (ADU), pocisceni tekst, AV 24.4.2026.",
+        "url": "https://drive.google.com/file/d/1r0xngdU1eyEL9VkzAw9a9wKB56jYlV-u/view"
       }
     ],
     "sourceHierarchy": [
-      "Pravilnik o izvođenju nastave, nastavne produkcije i ispita preddiplomskog i diplomskog studija Filmske i TV režije (ADU, pročišćeni tekst 2017)"
+      "Pravilnik o izvodjenju nastave i ispitima na studiju Filmske i televizijske rezije (ADU), pocisceni tekst, AV 24.4.2026."
     ],
     "ruleAuthority": "official-recommended-mentor-priority",
     "normativeScope": [],
-    "advisoryScope": [
-      "Tipografija",
-      "Citatni stil"
-    ],
+    "advisoryScope": [],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-05",
@@ -38007,30 +37958,27 @@
       "checkSize": false,
       "checkSpacing": false,
       "checkMargins": false,
-      "checkJustify": false
+      "checkJustify": false,
+      "manualChecks": [
+        "Prema čl. 68. st. 4. sadržaj i program ispita određuje pojedini studij. Provjeri pravilnik svojeg odsjeka."
+      ]
     },
-    "facts": [],
-    "note": "Opći profil ADU pokriva diplomske radove bez zasebne odsjeČke atribucije u repozitoriju. Pisani diplomski rad postoji i javno je dostupan (Dabar). Jedinstveni tehnički pravilnik ADU s propisanom tipografijom nije javno potvrđen; pojedini odsjeci uređuju diplomski rad vlastitim pravilnicima. Poznati primjer unutar ADU (Odsjek montaže, Pravilnik o diplomskim radovima 2018) propisuje Times New Roman 12, prored 1,5 i format A4; taj standard NE pretpostavljamo za ovaj odsjek bez izvora za sam odsjek. Tipografija i citatni stil (upute mentora/kolegija) provjeravaju se savjetodavno. Uzorci su 3 stvarna javna diplomska rada iz repozitorija ADU, A4 preflight.",
+    "facts": [
+      "Prema čl. 68. st. 4. sadržaj i program ispita određuje pojedini studij. Provjeri pravilnik svojeg odsjeka."
+    ],
+    "note": "Za ovaj profil nisu potvrđene jedinstvene postavke oblikovanja. Provjeri posebne upute studija i mentora.",
     "sources": [
       {
-        "title": "Pravilnik o studiranju (Akademija dramske umjetnosti)",
-        "url": "https://web.archive.org/web/20240501122536/http://masterwww.adu.hr/wp-content/uploads/2012/04/PRAVILNIK_O_STUDIRANJU_konaPDF1.pdf"
-      },
-      {
-        "title": "Statut Akademije dramske umjetnosti (2023)",
-        "url": "https://www.unizg.hr/fileadmin/rektorat/O_Sveucilistu/Dokumenti_javnost/Propisi/statuti_sastavnica/2023_ADU_statut.pdf"
+        "title": "Pravilnik o studiranju na prijediplomskim i diplomskim studijima Sveucilista u Zagrebu Akademije dramske umjetnosti (AV 7.11.2024.)",
+        "url": "https://drive.google.com/file/d/1eGRzBiNuOWNny_H4B_4-me3gep2PEJKH/view"
       }
     ],
     "sourceHierarchy": [
-      "Pravilnik o studiranju (Akademija dramske umjetnosti)",
-      "Statut Akademije dramske umjetnosti (2023)"
+      "Pravilnik o studiranju na prijediplomskim i diplomskim studijima Sveucilista u Zagrebu Akademije dramske umjetnosti (AV 7.11.2024.)"
     ],
     "ruleAuthority": "official-recommended-mentor-priority",
     "normativeScope": [],
-    "advisoryScope": [
-      "Tipografija",
-      "Citatni stil"
-    ],
+    "advisoryScope": [],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-05",
@@ -40440,10 +40388,13 @@
             "Popis literature"
           ]
         }
+      ],
+      "manualChecks": [
+        "Usporedi hrvatsku i englesku dokumentacijsku karticu sa službenim obrascima. Provjeri jezik sažetaka, ključne riječi i ovjeru izjave."
       ]
     },
     "facts": [],
-    "note": "Novi port (public-uni wave): harvest + nezavisna adversarijalna verifikacija; verified samo doslovno potvrdjena pravila.",
+    "note": "Za pisani rad pravilnik traži sažetke i ključne riječi na hrvatskom i engleskom. Lekta provjerava oznake i prisutnost teksta. Jezik, prijevod i ovjeru provjeri ručno.",
     "sources": [
       {
         "title": "Pravilnik o završnom i diplomskom/magistarskom radu (Umjetnička akademija u Splitu, srpanj 2019.)",
@@ -40526,10 +40477,13 @@
             "Popis literature"
           ]
         }
+      ],
+      "manualChecks": [
+        "Usporedi hrvatsku i englesku dokumentacijsku karticu sa službenim obrascima. Provjeri jezik sažetaka, ključne riječi i ovjeru izjave."
       ]
     },
     "facts": [],
-    "note": "Novi port (public-uni wave): harvest + nezavisna adversarijalna verifikacija; verified samo doslovno potvrdjena pravila.",
+    "note": "Za pisani rad pravilnik traži sažetke i ključne riječi na hrvatskom i engleskom. Lekta provjerava oznake i prisutnost teksta. Jezik, prijevod i ovjeru provjeri ručno.",
     "sources": [
       {
         "title": "Pravilnik o završnom i diplomskom/magistarskom radu (Umjetnička akademija u Splitu, srpanj 2019.)",
@@ -44600,31 +44554,36 @@
         "A4"
       ],
       "requireToc": true,
-      "minReferences": 7
+      "minReferences": 7,
+      "manualChecks": [
+        "Provjeri s mentorom opseg osnovnog teksta i primjenjive upute kolegija."
+      ]
     },
     "facts": [
-      "Cijela tehnicka uputa je preporucna (\"preporucuje se sljedece\"), ne imperativna - font nije ni imenovan.",
-      "Preporucljiv opseg seminarskoga rada je 10-15 stranica (savjet, ne bodovano).",
-      "Preporuka: velicina slova 12, prored 1,5, margine 2,54 cm sa svake strane, fusnote velicina 10 (sve savjet, ne bodovano)."
+      "Čl. 26. kao uobičajen opseg navodi oko 15 stranica osnovnog teksta. Opseg ovisi o vrsti i složenosti teme."
     ],
-    "note": "Deepen pass (2026-08-01): naslovnica za seminarski rad (efzg-seminar) vec postojala verificirana, profil pravila nedostajao. Izvor (Upute 2003) je IZRICITO advisory (source-registry: 'Nema imperativnog tehnickog oblikovanja pa nema scored pravila iz ovog izvora') - efzg-zavrsni-ova SCORED pravila dolaze iz drugog, katedarskog 'Postupak izrade zavrsnog rada' dokumenta koji je specifican za zavrsni rad i ne pokriva seminarski. Profil ostaje potpuno advisory (posteno, ne izmisljeno) - i dalje bolje od potpune praznine na coverage matrici.",
+    "note": "Za seminarske radove prijediplomskih studija Poslovna ekonomija i Ekonomija provjeri primjenjuje li se članak 26. pravilnika iz 2011. na tvoj studij. Upute iz 2003. i pravilnik različito navode margine i opseg.",
     "sources": [
+      {
+        "title": "Pravilnik o završnim i seminarskim radovima na preddiplomskim sveučilišnim studijima Poslovna ekonomija i Ekonomija, 2011.",
+        "url": "https://www.efzg.unizg.hr/UserDocsImages//pravni_okvir/Pravilnik%20o%20zavrsnim%20i%20seminarskim%20radovima.pdf?vel=327014"
+      },
       {
         "title": "Upute za pisanje seminarskoga i diplomskoga rada (Ekonomski fakultet u Zagrebu, 2003)",
         "url": "https://www.efzg.unizg.hr/UserDocsImages/dokumenti/efzg_diplomski_seminarski_upute.pdf?vel=216027"
       }
     ],
     "sourceHierarchy": [
+      "Pravilnik o završnim i seminarskim radovima na preddiplomskim sveučilišnim studijima Poslovna ekonomija i Ekonomija, 2011.",
       "Upute za pisanje seminarskoga i diplomskoga rada (Ekonomski fakultet u Zagrebu, 2003)"
     ],
     "ruleAuthority": "official-recommended-mentor-priority",
-    "normativeScope": [],
+    "normativeScope": [
+      "A4, veličina 12 pt, prored 1,5 i margine 2,5 cm prema čl. 26.",
+      "Sadržaj i broj izvora"
+    ],
     "advisoryScope": [
-      "Velicina slova (12)",
-      "Prored (1,5)",
-      "Margine (2,54 cm)",
-      "Velicina fusnote (10)",
-      "Opseg (10-15 str.)"
+      "Preporuka za veličinu bilježaka iz uputa iz 2003."
     ]
   },
   {
@@ -45381,13 +45340,15 @@
       "Nakon popisa literature prilažu se sažeci na hrvatskom i engleskom, oko 1.000 znakova svaki; sažeci se ne ubrajaju u opseg.",
       "Oblikovanje se u načelu veže uz opća pravila pisanja seminarskih radova; stil citiranja treba odgovarati znanstvenom području i preporučuje se savjetovanje s mentorom."
     ],
-    "note": "Djelomični profil za prijediplomski rad na studiju švedskog jezika i kulture. Najnoviji pronađeni službeni godišnji izvor odnosi se na ak. god. 2025./26.; stranica Katedre još ga povezuje, ali ovo nije dokaz za 2026./27. Oblikovna pravila općih smjernica (2023) boduju se po odluci vlasnika 2026-12-09 (val 1), iako ih godišnja uputa preuzima samo načelno.",
+    "note": "Godišnja uputa za švedski jezik i kulturu odnosi se na 2025./26. Provjeri primjenjuje li se na tvoju godinu. Opće smjernice iz 2023. navode primjere fontova. Odabir drugog prikladnog fonta ne umanjuje rezultat.",
     "sources": [
       "ffzg-skandi-general-writing-2023",
       "ffzg-skandi-final-work-2024-25",
       "ffzg-skandi-final-work-2025-26"
     ],
-    "advisoryScope": []
+    "advisoryScope": [
+      "Arial, Calibri ili Times New Roman primjeri su prikladnih fontova."
+    ]
   },
   {
     "id": "medri-doktorski",
@@ -45428,9 +45389,12 @@
       "requirePageNumbers": true
     },
     "facts": [],
-    "note": "Djelomični profil s nacrtom uputa za doktorske radove. Pravila nacrta boduju se po odluci vlasnika 2026-12-09 (val 1).",
+    "note": "Za glavni tekst provjeri podršku hrvatskih znakova. Arial i Times New Roman su preporuke. Veličina 11 do 12 pt i prored 1,5 ostaju obvezni. Ovitak ima zasebne upute.",
     "sources": [
       "medri-doktorski-2026"
+    ],
+    "advisoryScope": [
+      "Arial ili Times New Roman u tijelu rada"
     ]
   },
   {
@@ -45460,24 +45424,30 @@
       ],
       "requirePageNumbers": true
     },
-    "facts": [],
-    "note": "Djelomični profil temeljen na zajedničkom Naputku Doktorske škole. A4 i numeriranje stranica te preporučeni font i prored evidentirani su kao nacrti, bez bodovanja. Tri modela disertacije imaju različite obvezne cjeline, pa struktura rada ostaje otvorena za zasebnu razradu. Ne obuhvaća TRIBE, koji ima zaseban tehnički naputak.",
+    "facts": [
+      "Za Biologiju novotvorina provjeri posebnu uputu iz 2025., točku 2. Zajednički profil ne može provjeriti sve zahtjeve tog programa."
+    ],
+    "note": "Ovaj profil obuhvaća dva programa Doktorske škole. Uputa za Biologiju novotvorina iz 2025. u točki 2 navodi Times New Roman, 12 pt, prored 1,5 i obostrano poravnanje. Provjeri uputu svojeg programa. TRIBE ima poseban profil.",
     "sources": [
       {
         "title": "Naputak za izradu doktorskog rada (MEFST, Doktorska škola)",
         "url": "https://neuron.mefst.hr/docs/graduate_school/novosti/Naputak_za_izradu_doktorskog_rada.pdf?vel=74197"
+      },
+      {
+        "title": "Biologija novotvorina, Uputa za oblikovanje doktorskog rada 2025., točka 2",
+        "url": "https://neuron.mefst.hr/docs/povjerenstva/pov_za_doktorate/naputci/2025/Uputa_za_oblikovanje_doktorskog_rada_2025.pdf?vel=505749"
       }
     ],
     "sourceHierarchy": [
-      "Naputak za izradu doktorskog rada (MEFST, Doktorska škola)"
+      "Naputak za izradu doktorskog rada (MEFST, Doktorska škola)",
+      "Biologija novotvorina, Uputa za oblikovanje doktorskog rada 2025., točka 2"
     ],
     "ruleAuthority": "official-program-guidelines",
-    "normativeScope": [],
+    "normativeScope": [
+      "A4 i numeriranje stranica"
+    ],
     "advisoryScope": [
-      "Font Times New Roman 12 pt",
-      "Prored 1,5",
-      "Format papira A4",
-      "Brojevi stranica"
+      "Times New Roman, veličina 12 pt i prored 1,5 prema zajedničkom Naputku"
     ]
   },
   {
@@ -46500,7 +46470,7 @@
       "requirePageNumbers": true
     },
     "facts": [],
-    "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 6 od 8 pravila. Ostaje draft: citation-style, required-sections (razlog u noti pravila). Opseg: samo Odsjek za informacijske znanosti FFOS, stranica \"Upute za pisanje seminarskih radova\" (isti izvor kao ffos-informatologija-*). Oblikovanje je izricito PREPORUKA (\"preporuca se\"), nema A4 ni margina. Opseg u karticama i broj izvora ovise o godini studija (\"ili prema uputama predmetnog nastavnika\") pa page-count i reference-count nisu zapisani. Citiranje APA 7 u tekstu.",
+    "note": "Za seminar na Odsjeku za informacijske znanosti FFOS-a boduju se sadržaj i numeriranje stranica. Pismo, veličina, prored i poravnanje su preporuke. Broj izvora i kartica ovisi o godini studija i uputi nastavnika.",
     "sources": [
       {
         "title": "Upute za pisanje seminarskih radova (Odsjek za informacijske znanosti, FFOS)",
@@ -46512,9 +46482,7 @@
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
-      "Obvezni dijelovi (Uvod, Zakljucak, Popis literature)",
-      "Sadrzaj",
-      "Numeriranje stranica"
+      "Sadržaj i numeriranje stranica"
     ],
     "advisoryScope": [
       "Font, velicina slova, prored, poravnanje (preporuka)",
@@ -46613,10 +46581,16 @@
         "left": 2.5
       },
       "recommendedCitation": "apa7",
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "manualChecks": [
+        "Provjeri je li naslovnica bez broja te počinje li vidljivo numeriranje na stranici 2.",
+        "Usporedi citate i popis literature u oba smjera."
+      ]
     },
-    "facts": [],
-    "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 2 od 6 pravila. Ostaje draft: font, font-size, line-spacing, margins (razlog u noti pravila). Izvor (Odsjek za pedagogiju, 2017.) opca je uputa za pisane studentske radove koja izricito navodi seminarske (\"Prilikom pisanja seminarskih i drugih pisanih radova\"). Citati su celije tablice na str. 2 (oznake FONT SLOVA, VELICINA FONTA, PRORED, MARGINE stoje ispred citirane vrijednosti). Font je skup dopustenih vrijednosti; poravnanje (\"obostrano ili po lijevoj margini\") nije draftano jer je izbor. Opseg: odsjek pedagogije, ne cijeli FFRI. Bez sourcePage, ceka covjeka.",
+    "facts": [
+      "Poravnanje može biti lijevo ili obostrano. APA je preporuka. Način navođenja izvora uskladi s uputom nastavnika."
+    ],
+    "note": "Upute za pisane radove Odsjeka za pedagogiju, str. 2 i 3. Boduju se veličina slova, margine i numeriranje stranica. Provjeri podršku hrvatskih znakova i odgovara li prored uputi nastavnika.",
     "sources": [
       {
         "title": "Upute za izradu pisanih studentskih radova (Odsjek za pedagogiju, FFRI, 2017.)",
@@ -46628,14 +46602,13 @@
     ],
     "ruleAuthority": "general",
     "normativeScope": [
-      "Margine",
-      "Numeriranje stranica (od stranice 2)",
-      "Prored",
-      "Stil citiranja (APA)",
-      "Velicina slova",
-      "Vrsta slova (dopušten skup)"
+      "Glavni tekst 12 pt",
+      "Sve četiri margine 2,5 cm",
+      "Numeriranje stranica nakon naslovnice"
     ],
-    "advisoryScope": []
+    "advisoryScope": [
+      "APA bez propisanog izdanja. Dopušteni su i drugi stilovi citiranja."
+    ]
   },
   {
     "id": "ffzg-skandinavistika-seminarski",
@@ -47678,7 +47651,7 @@
       "pageMax": 20
     },
     "facts": [],
-    "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 5 od 5 pravila. Dokument je iz 2012. i ne nosi izricit opseg po odjelu (primjeri naslovnice navode Poslovni odjel), pa je opseg ljudska potvrda. Font, velicina, prored i poravnanje su PREPORUKA (modalitet recommendation, ne autoFixable). Margine nisu propisane u dokumentu. Ne proturjeci Pravilniku o zavrsnom radu 2025 (taj ne spominje seminarski rad).",
+    "note": "Upute za seminarski rad iz 2012. preporučuju oblikovanje. Provjeri upute kolegija. Margine nisu određene.",
     "sources": [
       {
         "title": "Upute za izradu seminarskog rada (Veleuciliste Nikola Tesla u Gospicu, 2012.)",
@@ -47689,13 +47662,11 @@
       "Upute za izradu seminarskog rada (Veleuciliste Nikola Tesla u Gospicu, 2012.)"
     ],
     "ruleAuthority": "official-program-guidelines",
-    "normativeScope": [],
+    "normativeScope": [
+      "Opseg rada od 15 do 20 stranica"
+    ],
     "advisoryScope": [
-      "Velicina slova",
-      "Vrsta slova",
-      "Prored",
-      "Obostrano poravnanje",
-      "Opseg rada"
+      "Times New Roman, 12 pt, prored 1,5 i obostrano poravnanje"
     ]
   },
   {
@@ -49297,7 +49268,7 @@
       "recommendedCitation": "apa7"
     },
     "facts": [],
-    "note": "Upute za doktorski rad kao monografiju (objavljeno 2026-04 prema putanji datoteke). Postavke stranica: Times New Roman (preporuka), 12 tocaka, prored 1,5, margine 2,5 cm; stranice numerirane; literatura prema APA; obavezni elementi (sadrzaj, uvod, rezultati, rasprava, zakljucak, literatura...). Naslovnica na koricama ima margine 3 cm (izuzeta). Opseg: doktorski rad kao monografija; oblik na temelju objavljenih radova nije u ovom dokumentu. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "note": "Za doktorski rad u obliku monografije provjeri podršku hrvatskih znakova. Times New Roman je preporučen za glavni tekst. Veličina 12 pt, prored 1,5 i margine 2,5 cm odnose se na tekst rada. Za korice vrijedi posebna uputa.",
     "sources": [
       {
         "title": "Upute za pisanje doktorskog rada - monografija (FOOZOS Osijek)",
@@ -49873,7 +49844,7 @@
       "requirePageNumbers": true
     },
     "facts": [],
-    "note": "Upute doktorskog studija Pravo (bez datuma). Postavke stranice: A4, font Times New Roman (preporuceno, obavezna samo potpora hrvatskih znakova), 12 tocaka, prored 1,5, margine 2,5 cm; stranice se numeriraju arapskim brojkama od Uvoda (donji desni kut je preporuka, naslovna se ne numerira). Uz upute postoji Hodogram predaje i ocjene disertacije (file=5236), procesni dokument bez format-pravila, nije snimljen. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
+    "note": "Upute za doktorski studij Pravo traže podršku hrvatskih znakova. Preporučuju Times New Roman u glavnom tekstu i donji desni kut za broj stranice. A4, 12 pt, prored 1,5, margine 2,5 cm i numeriranje stranica ostaju zasebni zahtjevi.",
     "sources": [
       {
         "title": "Upute za oblikovanje doktorske disertacije, Poslijediplomski sveucilisni (doktorski) studij Pravo (Pravni fakultet Osijek)",
@@ -50142,10 +50113,13 @@
             "Uvod"
           ]
         }
+      ],
+      "manualChecks": [
+        "Ako rad sadrži tablice ili slike, provjeri jesu li naslovi iznad tablica, a opisi ispod slika."
       ]
     },
     "facts": [],
-    "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 3 od 5 pravila (sadrzaj, numeracija stranica, Uvod). Ostaju draft: natpisi tablica i slika (dva unosa element-caption-rules, kompajler zamjenjuje vrijednost; razlog u noti pravila). Opseg: samo Fakultet elektrotehnike i primijenjenog racunarstva (predlozak za ocjenske radove 2024-10, izricito imenuje seminarski rad). Izvor unidu-fepr-predlozak-ocjenski-2024 je u registru od integracije grane val 1 st-du. Predlozak ne propisuje font, velicinu, prored ni margine, pa se te osi ne provjeravaju.",
+    "note": "Za seminarski rad predložak FEPR-a izuzima obvezu sažetka. Provjeri uputu kolegija.",
     "sources": [
       {
         "title": "Predlozak za ocjenske radove (seminarski, zavrsni, diplomski), FEPR, 2024-10",
@@ -50157,10 +50131,9 @@
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
-      "Automatski sadrzaj",
+      "Automatski sadržaj",
       "Numeriranje stranica",
-      "Uvod",
-      "Natpis tablice iznad, slike ispod"
+      "Uvod"
     ],
     "advisoryScope": []
   },

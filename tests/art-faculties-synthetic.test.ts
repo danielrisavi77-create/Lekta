@@ -14,6 +14,7 @@
 import { describe, it, expect } from 'vitest';
 import { expectNotPenalised } from "./helpers/check-status";
 import { buildDocxFile, type ParaSpec, TOC_FIELD_PARA } from './helpers/docx-builder';
+import { buildComposedProfile } from './helpers/conformance';
 import { analyzeFixture } from '../src/analysis/golden-entry';
 
 const TNR = 'Times New Roman';
@@ -60,15 +61,25 @@ describe('arh-doktorski: nasljeduje DR.SC.-08 (font/velicina/prored/A4 scored)',
   });
 });
 
-describe('arh-diplomski: paperSizes A3/A0 (projektni format iz Pravilnika 2013 cl. 16)', () => {
-  it('A3 knjizica prolazi provjeru formata', async () => {
-    const file = buildDocxFile({ paragraphs: doc(), marginsCm: M25, pageCm: { w: 29.7, h: 42 } }, 'arh-a3.docx');
-    const r: any = await analyzeFixture(file, { profileId: 'arh-diplomski' });
-    expectNotPenalised(check(r, 'Format stranice (A3/A0)'));
+describe('ARH, odvojene knjižice i izložbeni plakati', () => {
+  it('sintetički popis A3 i A0 i dalje razlikuje dopušten i nedopušten format', async () => {
+    const id = 'arh-diplomski';
+    const base = buildComposedProfile({ id, profileId: id, workType: 'graduate' });
+    const sample = { ...base, paperSizes: ['A3', 'A0'] };
+    for (const [w, h, expected] of [[29.7, 42, 'pass'], [84.1, 118.8, 'pass'], [21, 29.7, 'warn']] as const) {
+      const file = buildDocxFile({ paragraphs: doc(), marginsCm: M25, pageCm: { w, h } });
+      const result = await analyzeFixture(file, { profileId: id, profile: sample });
+      expect(result.checks.find(c => c.id === 'page.size.project')?.status).toBe(expected);
+    }
   });
-  it('A4 dokument daje upozorenje (nije u dopustenom skupu A3/A0)', async () => {
-    const file = buildDocxFile({ paragraphs: doc(), marginsCm: M25, pageCm: { w: 21, h: 29.7 } }, 'arh-a4.docx');
-    const r: any = await analyzeFixture(file, { profileId: 'arh-diplomski' });
-    expect(check(r, 'Format stranice (A3/A0)').status).toBe('warn');
+  it.each([{ w: 29.7, h: 42 }, { w: 21, h: 29.7 }])('ne boduje cijeli dokument kao plakat, širina $w', async pageCm => {
+    const id = 'arh-diplomski';
+    const profile = buildComposedProfile({ id, profileId: id, workType: 'graduate' });
+    const file = buildDocxFile({ paragraphs: doc(), marginsCm: M25, pageCm });
+    const result = await analyzeFixture(file, { profileId: id, profile });
+    expect(result.checks.some(c => c.id?.startsWith('page.size.') && c.max > 0)).toBe(false);
+    expect(result.details.manualChecks.join(' ')).toContain('A4 ili A3');
+    expect(result.details.manualChecks.join(' ')).not.toContain('A0');
+    expect(result.checks.find(c => c.id === 'toc.present')?.status).toBe('pass');
   });
 });

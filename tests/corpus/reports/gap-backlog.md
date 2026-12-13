@@ -6,9 +6,9 @@ Ukupno: P0 0, P1 1, P2 0, P3 6.
 
 ## P1 (1)
 
-- **page.size.a4-list** — Format stranice (A4)
+- **page.size.project** — Format stranice (A3/A0)
   - Bodovana provjera bez fail-slucaja (moze pasti, nije regresijski pokrivena).
-  - Potreban test: atomic.page.size.a4-list: cista varijanta prolazi, jedna mutacija ruši "Format stranice (A4)".
+  - Potreban test: atomic.page.size.project: cista varijanta prolazi, jedna mutacija ruši "Format stranice (A3/A0)".
 
 ## P3 (6)
 

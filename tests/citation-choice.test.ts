@@ -44,11 +44,14 @@ describe('DAN-6: od pretpostavke do izričitog odabira stila', () => {
   });
   it.each([
     ['fmtu-zavrsni', 'chicago-author', 'citation.author-year.missing-reference'],
+    ['ffri-pedagogija-seminarski', 'apa7', 'citation.author-year.missing-reference'],
+    ['ffri-pedagogija-seminarski', 'harvard', 'reference.uncited'],
     ['efzg-zavrsni', 'harvard', 'reference.uncited'],
     ['pravri-zavrsni', 'pravo-fusnote', 'legal.footnotes-present'],
   ])('%s ne kažnjava pretpostavku, a reagira nakon izričitog odabira', async (id, style, rule) => {
-    const a = await analyze(id, style);
-    const b = await analyze(id, style, true);
+    const workType = id.endsWith('-seminarski') ? 'seminar' : 'final';
+    const a = await analyze(id, style, false, false, workType);
+    const b = await analyze(id, style, true, false, workType);
     const advisory = pick(a.checks, rule);
     expect(advisory).toMatchObject({ status: 'informational', scored: false, earned: 0, max: 0 });
     expect(advisory.detail).toContain('Stil citiranja nije izričito odabran');

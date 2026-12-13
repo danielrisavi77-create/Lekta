@@ -83,9 +83,9 @@
     },
     {
       "ruleId": "medri-doktorski--font",
-      "modality": "obligation",
+      "modality": "recommendation",
       "scope": "body",
-      "modalitySource": "mechanical",
+      "modalitySource": "human",
       "checkId": "font",
       "value": [
         "Arial",
@@ -98,16 +98,17 @@
       "sourceId": "medri-doktorski-2026",
       "sourcePage": "PDF str. 1, A. Oblikovanje doktorskog rada",
       "quote": "preporučuju se Arial ili Times New Roman",
-      "status": "verified",
-      "scored": true,
+      "status": "advisory",
+      "scored": false,
       "verifiedHash": "37246a840c52538f7a39e0da500ea0160f8d72023a4928e4b4d4d57542874cd7",
       "lastVerified": "2026-12-09",
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "confirmedVia": null,
-      "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1; izvor kaze preporuka, modalitet obligation po odluci vlasnika.",
-      "autoFixable": true,
-      "fixerId": "font-fixer"
+      "note": "Odluka vlasnika 13. 12. 2026. zamjenjuje odluku od 9. 12. za ovu preporuku. Bez bodovanja, primjena samo na izričit odabir ako nema strože upute.",
+      "autoFixable": false,
+      "fixerId": null,
+      "recommendedFixerId": "font-fixer"
     },
     {
       "ruleId": "medri-doktorski--font-size",

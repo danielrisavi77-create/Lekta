@@ -271,7 +271,7 @@
       "checkId": "page.size.project",
       "category": "formatting",
       "scored": true,
-      "hasAtomic": true,
+      "hasAtomic": false,
       "hasValidControl": false,
       "hasBoundary": false
     },
@@ -280,7 +280,7 @@
       "checkId": "page.size.a4-list",
       "category": "formatting",
       "scored": true,
-      "hasAtomic": false,
+      "hasAtomic": true,
       "hasValidControl": false,
       "hasBoundary": false
     },
@@ -675,10 +675,10 @@
   "gaps": [
     {
       "priority": "P1",
-      "checkId": "page.size.a4-list",
-      "title": "Format stranice (A4)",
+      "checkId": "page.size.project",
+      "title": "Format stranice (A3/A0)",
       "reason": "Bodovana provjera bez fail-slucaja (moze pasti, nije regresijski pokrivena).",
-      "desiredTest": "atomic.page.size.a4-list: cista varijanta prolazi, jedna mutacija ruši \"Format stranice (A4)\"."
+      "desiredTest": "atomic.page.size.project: cista varijanta prolazi, jedna mutacija ruši \"Format stranice (A3/A0)\"."
     },
     {
       "priority": "P3",

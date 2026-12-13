@@ -1476,14 +1476,16 @@
     "graduate"
    ],
    "verifiedAt": "2026-07-05",
+   "facts": [
+    "Prema točki 4.3. provjeri umjetnički rad prema smjeru, teorijski rad i autoreferencijalni tekst. Najmanje 15 kartica odnosi se samo na autoreferencijalni tekst."
+   ],
+   "manualChecks": [
+    "Prema točki 4.3. provjeri umjetnički rad prema smjeru, teorijski rad i autoreferencijalni tekst. Najmanje 15 kartica odnosi se samo na autoreferencijalni tekst."
+   ],
    "sources": [
     {
-     "t": "Pravilnik o studiranju (Akademija dramske umjetnosti)",
-     "u": "https://web.archive.org/web/20240501122536/http://masterwww.adu.hr/wp-content/uploads/2012/04/PRAVILNIK_O_STUDIRANJU_konaPDF1.pdf"
-    },
-    {
-     "t": "Statut Akademije dramske umjetnosti (2023)",
-     "u": "https://www.unizg.hr/fileadmin/rektorat/O_Sveucilistu/Dokumenti_javnost/Propisi/statuti_sastavnica/2023_ADU_statut.pdf"
+     "t": "Pravilnik o izvodjenju nastave i ispitima na Odsjeku dramaturgije (ADU), pocisceni tekst, AV 30. i 31.3.2026.",
+     "u": "https://drive.google.com/file/d/1MP9gT3CFOkrNRpw34i-zQd4woY44zc-G/view"
     }
    ]
   },
@@ -1496,10 +1498,16 @@
     "graduate"
    ],
    "verifiedAt": "2026-07-05",
+   "facts": [
+    "Čl. 16. t. 2. traži umjetnički filmski projekt i pisani diplomski rad. Provjeri oba dijela."
+   ],
+   "manualChecks": [
+    "Čl. 16. t. 2. traži umjetnički filmski projekt i pisani diplomski rad. Provjeri oba dijela."
+   ],
    "sources": [
     {
-     "t": "Pravilnik o izvođenju nastave, nastavne produkcije i ispita preddiplomskog i diplomskog studija Filmske i TV režije (ADU, pročišćeni tekst 2017)",
-     "u": "https://web.archive.org/web/20240501123949/http://masterwww.adu.hr/wp-content/uploads/2017/04/PRO%C4%8CI%C5%A0%C4%86ENI-TEKST-PRAVILNIKA-FTV-RE%C5%BDIJA-2017..doc"
+     "t": "Pravilnik o izvodjenju nastave i ispitima na studiju Filmske i televizijske rezije (ADU), pocisceni tekst, AV 24.4.2026.",
+     "u": "https://drive.google.com/file/d/1r0xngdU1eyEL9VkzAw9a9wKB56jYlV-u/view"
     }
    ]
   },
@@ -1512,14 +1520,16 @@
     "graduate"
    ],
    "verifiedAt": "2026-07-05",
+   "facts": [
+    "Prema čl. 68. st. 2. uz praktični dio predaje se samostalan pisani rad. Provjeri jesu li navedeni autori i izvori."
+   ],
+   "manualChecks": [
+    "Prema čl. 68. st. 2. uz praktični dio predaje se samostalan pisani rad. Provjeri jesu li navedeni autori i izvori."
+   ],
    "sources": [
     {
-     "t": "Pravilnik o studiranju (Akademija dramske umjetnosti)",
-     "u": "https://web.archive.org/web/20240501122536/http://masterwww.adu.hr/wp-content/uploads/2012/04/PRAVILNIK_O_STUDIRANJU_konaPDF1.pdf"
-    },
-    {
-     "t": "Statut Akademije dramske umjetnosti (2023)",
-     "u": "https://www.unizg.hr/fileadmin/rektorat/O_Sveucilistu/Dokumenti_javnost/Propisi/statuti_sastavnica/2023_ADU_statut.pdf"
+     "t": "Pravilnik o studiranju Odsjeka glume (ADU), 2025.",
+     "u": "https://drive.google.com/file/d/1gEQUIvT7mJmPVqC_RaWdEy1RHB66Hb3X/view"
     }
    ]
   },
@@ -1578,14 +1588,16 @@
     "graduate"
    ],
    "verifiedAt": "2026-07-05",
+   "facts": [
+    "Prema čl. 68. st. 4. sadržaj i program ispita određuje pojedini studij. Provjeri pravilnik svojeg odsjeka."
+   ],
+   "manualChecks": [
+    "Prema čl. 68. st. 4. sadržaj i program ispita određuje pojedini studij. Provjeri pravilnik svojeg odsjeka."
+   ],
    "sources": [
     {
-     "t": "Pravilnik o studiranju (Akademija dramske umjetnosti)",
-     "u": "https://web.archive.org/web/20240501122536/http://masterwww.adu.hr/wp-content/uploads/2012/04/PRAVILNIK_O_STUDIRANJU_konaPDF1.pdf"
-    },
-    {
-     "t": "Statut Akademije dramske umjetnosti (2023)",
-     "u": "https://www.unizg.hr/fileadmin/rektorat/O_Sveucilistu/Dokumenti_javnost/Propisi/statuti_sastavnica/2023_ADU_statut.pdf"
+     "t": "Pravilnik o studiranju na prijediplomskim i diplomskim studijima Sveucilista u Zagrebu Akademije dramske umjetnosti (AV 7.11.2024.)",
+     "u": "https://drive.google.com/file/d/1eGRzBiNuOWNny_H4B_4-me3gep2PEJKH/view"
     }
    ]
   },
@@ -1625,6 +1637,10 @@
    "size": 12,
    "spacing": 1.5,
    "sources": [
+    {
+     "t": "Pravilnik o diplomskom radu Odsjeka snimanja, Prilog 1",
+     "u": "https://drive.google.com/file/d/1IlJw65CLk58izyZENQaV28y5AfLyY2Tt/view"
+    },
     {
      "t": "Pravilnik o studiranju (Akademija dramske umjetnosti)",
      "u": "https://web.archive.org/web/20240501122536/http://masterwww.adu.hr/wp-content/uploads/2012/04/PRAVILNIK_O_STUDIRANJU_konaPDF1.pdf"
@@ -2194,19 +2210,20 @@
    ],
    "facts": [
     "Za knjižicu uvodnog istraživanja dopušten je A4 ili A3. Knjižica projekta ima format A3. Provjerite posebne zahtjeve za plakate prije predaje.",
-    "Knjizica A3 obvezno sadrži naslovnu stranicu, sadržaj, pisani dio s obrazlozenjem projekta, tehničkim pokazateljima i literaturom/izvorima te nacrte i graficke priloge (imperativ, scored: sadržaj i obvezne cjeline)."
+    "Knjižica projekta obuhvaća naslovnicu, sadržaj, obrazloženje projekta, tehničke pokazatelje, literaturu ili izvore, nacrte i grafičke priloge."
    ],
    "manualChecks": [
-    "Uvodni istrazivacki dio: knjizica velicine A4 ili A3, jedan primjerak (cl. 16, t. 1).",
-    "Diplomski projekt: izlozbeni poster formata A0 (841x1188 mm) (cl. 16, t. 2.1).",
-    "Cetiri primjerka knjizice velicine A3 s obveznim sadrzajem: naslovnica, sadrzaj, pisani dio s obrazlozenjem projekta, tehnickim pokazateljima i literaturom, te nacrti i graficki prilozi (cl. 16, t. 2.2).",
-    "Digitalni medij CD/DVD u dva primjerka koji sadrzi sve priloge iz tocaka 1 i 2 (cl. 16, t. 3).",
-    "Format knjizice je A3/A0 (ne A4); strojno se provjerava kroz paperSizes, standardna A4 provjera se ne primjenjuje."
+    "Provjeri format uvodne knjižice (A4 ili A3) i knjižice projekta (A3).",
+    "Izmjena pravilnika iz 2022. za izložbene plakate navodi pet listova od 70 × 100 cm. Provjeri aktualne upute povjerenstva."
    ],
    "sources": [
     {
      "t": "Pravilnik o diplomskom radu (Arhitektonski fakultet, 2013)",
      "u": "https://www.arhitekt.hr/files/file/javni-dokumenti/Pravilnik%20o%20diplomskom%20radu.pdf"
+    },
+    {
+     "t": "Izmjena i dopuna Pravilnika o diplomskom radu od 3. 3. 2022.",
+     "u": "https://www.arhitekt.hr/files/file/javni-dokumenti/Pravilnik-o-izmjeni-i-dopuni-Pravilnika-o-diplomskom-radu_20220303_0001.pdf"
     }
    ]
   },
@@ -2479,9 +2496,7 @@
     "Pravilnik ne propisuje font, veličinu slova, prored, margine, numeraciju ni stil citiranja (advisory)."
    ],
    "manualChecks": [
-    "Cjeloviti diplomski rad (istrazivacko-teorijski i projektni dio) predaje se tajniku diplomskog Povjerenstva u elektronickom obliku (Pravilnik 2016).",
-    "Pri objavljivanju diplomskog rada u javnosti obavezno se navode imena autora, koautora i Studija dizajna (Pravilnik 2016).",
-    "Diplomski rad ne moze se javno prezentirati ni objavljivati prije obrane (Pravilnik 2016)."
+    "Provjeri obuhvaća li projekt oba dijela iz čl. 3., uključujući priloge koje Lekta ne može očitati."
    ],
    "sources": [
     {
@@ -2957,11 +2972,16 @@
    "size": 12,
    "spacing": 1.5,
    "facts": [
-    "Cijela tehnicka uputa je preporucna (\"preporucuje se sljedece\"), ne imperativna - font nije ni imenovan.",
-    "Preporucljiv opseg seminarskoga rada je 10-15 stranica (savjet, ne bodovano).",
-    "Preporuka: velicina slova 12, prored 1,5, margine 2,54 cm sa svake strane, fusnote velicina 10 (sve savjet, ne bodovano)."
+    "Čl. 26. kao uobičajen opseg navodi oko 15 stranica osnovnog teksta. Opseg ovisi o vrsti i složenosti teme."
+   ],
+   "manualChecks": [
+    "Provjeri s mentorom opseg osnovnog teksta i primjenjive upute kolegija."
    ],
    "sources": [
+    {
+     "t": "Pravilnik o završnim i seminarskim radovima na preddiplomskim sveučilišnim studijima Poslovna ekonomija i Ekonomija, 2011.",
+     "u": "https://www.efzg.unizg.hr/UserDocsImages//pravni_okvir/Pravilnik%20o%20zavrsnim%20i%20seminarskim%20radovima.pdf?vel=327014"
+    },
     {
      "t": "Upute za pisanje seminarskoga i diplomskoga rada (Ekonomski fakultet u Zagrebu, 2003)",
      "u": "https://www.efzg.unizg.hr/UserDocsImages/dokumenti/efzg_diplomski_seminarski_upute.pdf?vel=216027"
@@ -4222,6 +4242,13 @@
    "font": "Calibri",
    "size": 12,
    "spacing": 1.5,
+   "facts": [
+    "Poravnanje može biti lijevo ili obostrano. APA je preporuka. Način navođenja izvora uskladi s uputom nastavnika."
+   ],
+   "manualChecks": [
+    "Provjeri je li naslovnica bez broja te počinje li vidljivo numeriranje na stranici 2.",
+    "Usporedi citate i popis literature u oba smjera."
+   ],
    "sources": [
     {
      "t": "Upute za izradu pisanih studentskih radova (Odsjek za pedagogiju, FFRI, 2017.)",
@@ -6853,10 +6880,17 @@
     "Naputak označuje obvezne dijelove rada zvjezdicom. Među njima je sadržaj.",
     "U tekstu se u zagradi navode prezime autora i godina izdanja."
    ],
+   "manualChecks": [
+    "Ako je rad pisan na engleskom, provjeri je li dodan prošireni sažetak na hrvatskom jeziku."
+   ],
    "sources": [
     {
      "t": "Opci naputak za pisanje ocjenskih radova na Geodetskom fakultetu (13.7.2026.)",
      "u": "https://www.geof.unizg.hr/wp-content/uploads/2026/07/Naputak_za_pisanje_ocjenskih_radova-2.pdf"
+    },
+    {
+     "t": "Pravilnik o diplomskom ispitu, čl. 7. i 9.",
+     "u": "https://www.geof.unizg.hr/wp-content/uploads/2026/06/Pravilnik-o-diplomskom-ispitu-na-sveucilisnom-diplomskom-studiju-Geodezija-i-geoinformatika.pdf"
     }
    ]
   },
@@ -6874,10 +6908,18 @@
     "Naputak označuje obvezne dijelove rada zvjezdicom. Među njima je sadržaj.",
     "U tekstu se u zagradi navode prezime autora i godina izdanja."
    ],
+   "manualChecks": [
+    "Provjeri godinu upisa i prijelazne odredbe iz čl. 33. Za upise od 2025./26. provjeri obrazac DR.08, zasebne margine naslovnice i eventualno dogovorene iznimke.",
+    "Provjeri naslov, sažetak i ključne riječi na hrvatskom i engleskom jeziku."
+   ],
    "sources": [
     {
      "t": "Opci naputak za pisanje ocjenskih radova na Geodetskom fakultetu (13.7.2026.)",
      "u": "https://www.geof.unizg.hr/wp-content/uploads/2026/07/Naputak_za_pisanje_ocjenskih_radova-2.pdf"
+    },
+    {
+     "t": "Pravilnik doktorskog studija 2025., čl. 16., 25. i 33.",
+     "u": "https://www.geof.unizg.hr/wp-content/uploads/2025/09/Pravilnik-o-doktorskom-studiju-na-Sveucilistu-u-Zagrebu-Geodetskom-fakultetu.pdf"
     }
    ]
   },
@@ -8464,10 +8506,17 @@
    "font": "Times New Roman",
    "size": 12,
    "spacing": 1.5,
+   "facts": [
+    "Za Biologiju novotvorina provjeri posebnu uputu iz 2025., točku 2. Zajednički profil ne može provjeriti sve zahtjeve tog programa."
+   ],
    "sources": [
     {
      "t": "Naputak za izradu doktorskog rada (MEFST, Doktorska škola)",
      "u": "https://neuron.mefst.hr/docs/graduate_school/novosti/Naputak_za_izradu_doktorskog_rada.pdf?vel=74197"
+    },
+    {
+     "t": "Biologija novotvorina, Uputa za oblikovanje doktorskog rada 2025., točka 2",
+     "u": "https://neuron.mefst.hr/docs/povjerenstva/pov_za_doktorate/naputci/2025/Uputa_za_oblikovanje_doktorskog_rada_2025.pdf?vel=505749"
     }
    ]
   },
@@ -8907,6 +8956,9 @@
    "sections": [
     "izjava o akademskoj cestitosti"
    ],
+   "manualChecks": [
+    "Provjeri odgovara li izjava službenom obrascu i je li ovjerena."
+   ],
    "sources": [
     {
      "t": "Pravilnik o izradi i obrani zavrsnih i diplomskih radova (Veleuciliste PAR, 2023)",
@@ -8928,6 +8980,9 @@
    "spacing": 1.5,
    "sections": [
     "izjava o akademskoj cestitosti"
+   ],
+   "manualChecks": [
+    "Provjeri odgovara li izjava službenom obrascu i je li ovjerena."
    ],
    "sources": [
     {
@@ -9363,6 +9418,10 @@
     "Margine za jednostrani tisak: lijeva 35, desna 23, gornja 35, donja 38 mm; dvostrani tisak koristi zrcalne margine, pa margine ostaju advisory.",
     "Citiranje je numericko s uglatim zagradama ([1], [2, str. 138]); nije strojno provjerljivo pa je advisory.",
     "Osnovne cjeline: sadržaj, uvod, glavni dio, literatura, sažetak, summary, životopis (nije strojno provjerljivo pa advisory)."
+   ],
+   "manualChecks": [
+    "Provjeri je li prored postavljen na točno 15 pt.",
+    "Kod obostranog ispisa provjeri zrcalne margine prema Prilogu 1."
    ],
    "sources": [
     {
@@ -10289,6 +10348,10 @@
     "graduate"
    ],
    "verifiedAt": "2026-07-04",
+   "manualChecks": [
+    "Za pohranu provjeri PDF/A bez zaporke i potpisanu izjavu na prvoj unutarnjoj stranici.",
+    "Prema čl. 4. i 5. provjeri naslovnicu, sažetke i ključne riječi na oba jezika, sadržaj, glavni tekst, literaturu i eventualne priloge."
+   ],
    "sources": [
     {
      "t": "Pravilnik o pohrani i objavi ocjenskih radova (Pravni fakultet u Splitu, 2026)",
@@ -10309,6 +10372,10 @@
     "final"
    ],
    "verifiedAt": "2026-07-04",
+   "manualChecks": [
+    "Za pohranu provjeri PDF/A bez zaporke i potpisanu izjavu na prvoj unutarnjoj stranici.",
+    "Prema čl. 4. i 5. provjeri naslovnicu, sažetke i ključne riječi na oba jezika, sadržaj, glavni tekst, literaturu i eventualne priloge."
+   ],
    "sources": [
     {
      "t": "Pravilnik o pohrani i objavi ocjenskih radova (Pravni fakultet u Splitu, 2026)",
@@ -11347,6 +11414,9 @@
     "Sadržaj",
     "Literatura"
    ],
+   "manualChecks": [
+    "Usporedi hrvatsku i englesku dokumentacijsku karticu sa službenim obrascima. Provjeri jezik sažetaka, ključne riječi i ovjeru izjave."
+   ],
    "sources": [
     {
      "t": "Pravilnik o završnom i diplomskom/magistarskom radu (Umjetnička akademija u Splitu, srpanj 2019.)",
@@ -11370,6 +11440,9 @@
     "Ključne riječi (hrvatski i engleski)",
     "Sadržaj",
     "Literatura"
+   ],
+   "manualChecks": [
+    "Usporedi hrvatsku i englesku dokumentacijsku karticu sa službenim obrascima. Provjeri jezik sažetaka, ključne riječi i ovjeru izjave."
    ],
    "sources": [
     {
@@ -11427,6 +11500,9 @@
    "verifiedAt": "2026-07-04",
    "citation": "custom",
    "pageMin": 50,
+   "manualChecks": [
+    "Ako rad sadrži tablice ili slike, provjeri jesu li naslovi iznad tablica, a opisi ispod slika."
+   ],
    "sources": [
     {
      "t": "Predlozak za ocjenske radove (Fakultet elektrotehnike i primijenjenog racunarstva, Dubrovnik)",
@@ -11448,6 +11524,10 @@
    ],
    "verifiedAt": "2026-07-04",
    "citation": "custom",
+   "manualChecks": [
+    "Ako rad sadrži tablice ili slike, provjeri jesu li naslovi iznad tablica, a opisi ispod slika.",
+    "Provjeri sažetke na hrvatskom i engleskom jeziku te abecedni red ključnih riječi prema str. 3 predloška."
+   ],
    "sources": [
     {
      "t": "Predlozak za ocjenske radove (Fakultet elektrotehnike i primijenjenog racunarstva, Dubrovnik)",
@@ -11466,6 +11546,9 @@
    "verifiedAt": "2026-12-09",
    "sections": [
     "Uvod"
+   ],
+   "manualChecks": [
+    "Ako rad sadrži tablice ili slike, provjeri jesu li naslovi iznad tablica, a opisi ispod slika."
    ],
    "sources": [
     {
@@ -11932,6 +12015,13 @@
     "graduate"
    ],
    "verifiedAt": "2026-07-04",
+   "facts": [
+    "Za dvopredmetni studij pravilnik u čl. 12. dopušta MLA ili APA. U čl. 13. okvirni je opseg od 9.800 do 14.000 riječi s bibliografijom."
+   ],
+   "manualChecks": [
+    "Za dvopredmetni studij provjeri najmanje 15 bibliografskih jedinica prema čl. 13.",
+    "Prema čl. 15. provjeri naslov i sažetak na engleskom i hrvatskom jeziku."
+   ],
    "sources": [
     {
      "t": "Pravilnik o diplomskom radu (Odjel za anglistiku, Zadar)",
@@ -11947,13 +12037,7 @@
    "workTypes": [
     "final"
    ],
-   "verifiedAt": "2026-07-04",
-   "sources": [
-    {
-     "t": "Pravilnik o diplomskom radu (Odjel za anglistiku, Zadar)",
-     "u": "https://anglistika.unizd.hr/Portals/36/PRAVILNIK%20O%20DIPLOMSKOM%20RADU_1.pdf"
-    }
-   ]
+   "verifiedAt": "2026-07-04"
   },
   {
    "id": "unizd-arheologija-diplomski",
@@ -12061,12 +12145,8 @@
     "graduate"
    ],
    "verifiedAt": "2026-07-04",
-   "citation": "harvard",
+   "citation": "custom",
    "sources": [
-    {
-     "t": "Upute za izradu seminarskog rada (Odjel za ekonomiju, Zadar)",
-     "u": "https://ekonomija.unizd.hr/Portals/4/Upute%20za%20izradu%20seminarskog%20rada%20DEUNIZD.pdf"
-    },
     {
      "t": "Kratki vodic kroz citiranje i referenciranje (Odjel za ekonomiju, Panjkota, 2010)",
      "u": "https://www.unizd.hr/Portals/45/Citiranje%20i%20referenciranje.pdf"
@@ -12082,12 +12162,8 @@
     "final"
    ],
    "verifiedAt": "2026-07-04",
-   "citation": "harvard",
+   "citation": "custom",
    "sources": [
-    {
-     "t": "Upute za izradu seminarskog rada (Odjel za ekonomiju, Zadar)",
-     "u": "https://ekonomija.unizd.hr/Portals/4/Upute%20za%20izradu%20seminarskog%20rada%20DEUNIZD.pdf"
-    },
     {
      "t": "Kratki vodic kroz citiranje i referenciranje (Odjel za ekonomiju, Panjkota, 2010)",
      "u": "https://www.unizd.hr/Portals/45/Citiranje%20i%20referenciranje.pdf"
@@ -12131,10 +12207,6 @@
    "size": 12,
    "spacing": 1.5,
    "sources": [
-    {
-     "t": "Upute za izradu zavrsnog rada (Odjel za filozofiju, Zadar)",
-     "u": "https://filozofija.unizd.hr/novosti/upute-za-izradu-zavrsnog-rada"
-    },
     {
      "t": "Preporuke Strucnog vijeca Odjela za filozofiju o izgledu i opsegu diplomskog rada",
      "u": "https://filozofija.unizd.hr/novosti/upute-za-izradu-diplomskog-rada"
@@ -12408,6 +12480,12 @@
    ],
    "verifiedAt": "2026-07-04",
    "citation": "harvard",
+   "facts": [
+    "Čl. 7. za jednopredmetni studij navodi najmanje 25 kartica, a za dvopredmetni 15 kartica."
+   ],
+   "manualChecks": [
+    "Pri računanju opsega izostavi naslovnicu, sadržaj, sažetke, literaturu i priloge. Usporedi broj znakova s razmacima s pragom od 45.000 za jednopredmetni ili 27.000 za dvopredmetni studij."
+   ],
    "sources": [
     {
      "t": "Pravilnik o izradi, obrani i ocjeni zavrsnog rada (Odjel za kroatistiku, 2023)",
@@ -12670,10 +12748,6 @@
     {
      "t": "Upute za prijavu zavrsnog rada (Odjel za sociologiju, administrativne)",
      "u": "https://sociologija.unizd.hr/Portals/13/Zavrsni%2020%2021%20VBarada_1.docx"
-    },
-    {
-     "t": "Upute za prijavu diplomskog rada (Odjel za sociologiju, administrativne)",
-     "u": "https://sociologija.unizd.hr/Portals/13/Diplomski%2020%2021%20VBarada_1.docx"
     }
    ]
   },

@@ -9,7 +9,7 @@ import { TOC_FIELD_PARA } from '../../helpers/docx-builder';
  *     trailingDot, keywordMin/Max 3-5, requireBilingualAbstracts + abstractCheckScored -> pokriva
  *     5 provjera: oblikovanje/numeriranje/poravnanje naslova + kljucne rijeci + sazetci.
  *   - `fpzg-politologija-diplomski`  minReferences=15 -> minimalan broj izvora.
- *   - `arh-diplomski`                paperSizes ["A3","A0"] -> projektni format stranice.
+ *   - `pmf-matematika-graduate`                paperSizes ["A4"] -> format diplomskog rada.
  *
  * Svaki slucaj ima `cleanBuild` (dokument koji ciljanu provjeru PROLAZI pod tim profilom) i `build`
  * (ista baza s jednom mutacijom koja bas tu provjeru rusi). Time vrijedi ista atomska uzrocnost kao
@@ -22,7 +22,7 @@ import type { ErrorCase } from '../error-case';
 
 const PRAVO_SOCIAL = 'pravo-socijalni-rad-zavrsni';
 const FPZG_DIPLOMSKI = 'fpzg-politologija-diplomski';
-const ARH = 'arh-diplomski';
+const PMF = 'pmf-matematika-graduate';
 
 /** Naslov s Word stilom Heading1 (razina 1); pravo-social profil za razinu 1 trazi bold. */
 const H = (text: string, over: Partial<ParaSpec> = {}): ParaSpec => ({ text, font: 'Times New Roman', sizePt: 12, styleId: 'Heading1', spacing15: true, ...over });
@@ -91,7 +91,7 @@ function minRefSpec(n: number): DocSpec {
   return s;
 }
 
-/** fpzg baza s eksplicitnim formatom stranice (za page.size.project pod arh profilom). */
+/** fpzg baza s eksplicitnim formatom stranice (za page.size.a4-list pod PMF profilom). */
 function projectPageSpec(pageCm: { w: number; h: number }): DocSpec {
   const s = cloneSpec(baselineSpec());
   s.pageCm = { ...pageCm };
@@ -151,13 +151,13 @@ export const PROFILE_ATOMIC_CASES: ErrorCase[] = [
     expect: { checkId: 'reference.min-count', title: 'Minimalan broj izvora profila', kind: 'status', outcome: 'not-pass' },
   },
 
-  // --- arh-diplomski: paperSizes ["A3","A0"] (projektni radovi) -------------------------------
+  // --- pmf-matematika-graduate: paperSizes ["A4"] (diplomski rad) -------------------------------
   {
-    id: 'atomic.page.size.project',
-    title: 'Projektni rad u A4 umjesto profilnog A3/A0',
-    category: 'formatting', oracle: 'atomic-fail', profileId: ARH, detectableNow: true,
-    cleanBuild: () => projectPageSpec({ w: 29.7, h: 42.0 }),
-    build: () => projectPageSpec({ w: 21.0, h: 29.7 }),
-    expect: { checkId: 'page.size.project', title: 'Format stranice (A3/A0)', kind: 'status', outcome: 'not-pass' },
+    id: 'atomic.page.size.a4-list',
+    title: 'Diplomski rad iz matematike na A3 umjesto A4',
+    category: 'formatting', oracle: 'atomic-fail', profileId: PMF, detectableNow: true,
+    cleanBuild: () => projectPageSpec({ w: 21.0, h: 29.7 }),
+    build: () => projectPageSpec({ w: 29.7, h: 42.0 }),
+    expect: { checkId: 'page.size.a4-list', title: 'Format stranice (A4)', kind: 'status', outcome: 'not-pass' },
   },
 ];
