@@ -13,7 +13,7 @@
         "Arial"
       ],
       "category": "format",
-      "label": "Vrsta slova (dopušten skup)",
+      "label": "Primjeri čitljivih fontova s hrvatskim znakovima",
       "machineCheckable": true,
       "authority": "general",
       "sourceId": "ffri-ped-upute-pisani-radovi-2017",
@@ -27,7 +27,7 @@
       "ruleId": "ffri-pedagogija-seminarski--font-size",
       "modality": "directive",
       "scope": "body",
-      "modalitySource": "agent-read",
+      "modalitySource": "human",
       "checkId": "font-size",
       "value": [
         12
@@ -37,11 +37,17 @@
       "machineCheckable": true,
       "authority": "general",
       "sourceId": "ffri-ped-upute-pisani-radovi-2017",
-      "sourcePage": null,
-      "quote": "12 pt",
-      "status": "draft",
-      "scored": false,
-      "note": "Ostaje draft: citat (\"12 pt\") je celija popisa bez oznake osi u istom odlomku, pa ne nosi vlastito znacenje."
+      "sourcePage": "PDF str. 2, tablica, redak VELIČINA FONTA",
+      "quote": "VELIČINA FONTA  12 pt",
+      "status": "verified",
+      "scored": true,
+      "note": "DAN-6. Vlasnik je 13. 12. 2026. potvrdio mjesto u tablici, vrijednost, bodovanje i popravak za seminarske radove Odsjeka za pedagogiju. Glavni tekst.",
+      "autoFixable": true,
+      "fixerId": "font-fixer",
+      "verifiedHash": "fec9bb08da9ab8bcd178196f45be4aaebae24ee43ff1c5e0c6dc4af436ff6b18",
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-13",
+      "confirmedVia": "human"
     },
     {
       "ruleId": "ffri-pedagogija-seminarski--line-spacing",
@@ -65,7 +71,7 @@
       "ruleId": "ffri-pedagogija-seminarski--margins",
       "modality": "directive",
       "scope": "whole",
-      "modalitySource": "agent-read",
+      "modalitySource": "human",
       "checkId": "margins",
       "value": {
         "top": 2.5,
@@ -78,11 +84,17 @@
       "machineCheckable": true,
       "authority": "general",
       "sourceId": "ffri-ped-upute-pisani-radovi-2017",
-      "sourcePage": null,
-      "quote": "2,5 cm",
-      "status": "draft",
-      "scored": false,
-      "note": "Ostaje draft: citat (\"2,5 cm\") je celija popisa bez oznake osi u istom odlomku, pa ne nosi vlastito znacenje."
+      "sourcePage": "PDF str. 2, tablica, redak MARGINE",
+      "quote": "MARGINE  2,5 cm",
+      "status": "verified",
+      "scored": true,
+      "note": "DAN-6. Vlasnik je 13. 12. 2026. potvrdio mjesto u tablici, vrijednost, bodovanje i popravak za seminarske radove Odsjeka za pedagogiju. Sve četiri margine.",
+      "autoFixable": true,
+      "fixerId": "margins-fixer",
+      "verifiedHash": "fec9bb08da9ab8bcd178196f45be4aaebae24ee43ff1c5e0c6dc4af436ff6b18",
+      "verifiedBy": "Daniel Risavi",
+      "lastVerified": "2026-12-13",
+      "confirmedVia": "human"
     },
     {
       "ruleId": "ffri-pedagogija-seminarski--page-numbers",
@@ -108,9 +120,9 @@
     },
     {
       "ruleId": "ffri-pedagogija-seminarski--citation-style",
-      "modality": "directive",
+      "modality": "recommendation",
       "scope": "whole",
-      "modalitySource": "agent-read",
+      "modalitySource": "human",
       "checkId": "citation-style",
       "value": "apa7",
       "category": "citation",
@@ -118,18 +130,18 @@
       "machineCheckable": true,
       "authority": "general",
       "sourceId": "ffri-ped-upute-pisani-radovi-2017",
-      "sourcePage": "PDF str. 2",
-      "quote": "prilikom navođenja literature koristi se APA standard",
-      "status": "verified",
-      "scored": true,
+      "sourcePage": "PDF str. 3",
+      "quote": "Prilikom pisanja radova moguće je koristiti različite stilove citiranja. Preporučuje se da se koristi APA standard/stil1 za citiranje, parafraziranje i popisivanje literature i izvora.",
+      "status": "advisory",
+      "scored": false,
       "verifiedHash": "fec9bb08da9ab8bcd178196f45be4aaebae24ee43ff1c5e0c6dc4af436ff6b18",
-      "lastVerified": "2026-12-09",
+      "lastVerified": "2026-12-13",
       "verifiedBy": "Daniel Risavi",
-      "confirmedVia": "ai-1pass-batch",
-      "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+      "confirmedVia": "human",
+      "note": "DAN-6. Odluka vlasnika 13. 12. 2026. o izboru stila zamjenjuje odluku od 9. 12. Str. 3 dopušta različite stilove i pojašnjava kraći navod sa str. 2. APA je preporuka bez propisanog izdanja."
     }
   ],
   "generatedAt": "2026-12-09",
   "source": "Upute za izradu pisanih studentskih radova (Odsjek za pedagogiju, FFRI, 2017.)",
-  "note": "Nacrt. Izvor (Odsjek za pedagogiju, 2017.) opca je uputa za pisane studentske radove koja izricito navodi seminarske (\"Prilikom pisanja seminarskih i drugih pisanih radova\"). Citati su celije tablice na str. 2 (oznake FONT SLOVA, VELICINA FONTA, PRORED, MARGINE stoje ispred citirane vrijednosti). Font je skup dopustenih vrijednosti; poravnanje (\"obostrano ili po lijevoj margini\") nije draftano jer je izbor. Opseg: odsjek pedagogije, ne cijeli FFRI. Bez sourcePage, ceka covjeka."
+  "note": "Tablica za seminarske i druge pisane radove Odsjeka za pedagogiju. Prored je naveden u pt. Primjeri fontova ne čine zatvoren skup. Poravnanje je moguće lijevo ili obostrano."
 }

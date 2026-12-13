@@ -16,8 +16,8 @@
       "lastVerified": "2026-08-01",
       "verifiedBy": "owner-bulk-approval",
       "reviewedBy": null,
-      "recommendedFixerId": "font-fixer",
-      "verifiedHash": "a9144962b6935e040a6138550d51e606917884f8f1b3c216bef6fc212e3f5eda"
+      "verifiedHash": "a9144962b6935e040a6138550d51e606917884f8f1b3c216bef6fc212e3f5eda",
+      "note": "DAN-6. Ista se vrijednost već primjenjuje prema čl. 26. pravilnika iz 2011. Zadržan je samo jedan prijedlog za taj zahvat."
     },
     {
       "ruleId": "efzg-seminarski--line-spacing",
@@ -34,8 +34,8 @@
       "lastVerified": "2026-08-01",
       "verifiedBy": "owner-bulk-approval",
       "reviewedBy": null,
-      "recommendedFixerId": "line-spacing-fixer",
-      "verifiedHash": "a9144962b6935e040a6138550d51e606917884f8f1b3c216bef6fc212e3f5eda"
+      "verifiedHash": "a9144962b6935e040a6138550d51e606917884f8f1b3c216bef6fc212e3f5eda",
+      "note": "DAN-6. Ista se vrijednost već primjenjuje prema čl. 26. pravilnika iz 2011. Zadržan je samo jedan prijedlog za taj zahvat."
     },
     {
       "ruleId": "efzg-seminarski--margins",

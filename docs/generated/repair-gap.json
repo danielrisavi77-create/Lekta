@@ -354,15 +354,6 @@
       "gates": []
     },
     {
-      "profileId": "ffri-pedagogija-seminarski",
-      "kind": "rule-shape-unusable",
-      "scoredCheckIds": [
-        "citation-style",
-        "page-numbers"
-      ],
-      "gates": []
-    },
-    {
       "profileId": "par-diplomski",
       "kind": "rule-shape-unusable",
       "scoredCheckIds": [
@@ -399,10 +390,10 @@
     "no-scored-rules": 31,
     "assisted-profile-gated": 9,
     "not-repairable-by-nature": 8,
-    "rule-shape-unusable": 6,
-    "total": 54
+    "rule-shape-unusable": 5,
+    "total": 53
   },
-  "generatedAt": "2026-12-13T01:04:57.907Z",
-  "generatedFromCommit": null,
+  "generatedAt": "2026-12-13T07:19:14.068Z",
+  "generatedFromCommit": "d330215a585c487920571cac85728a7ec2c9296b",
   "generator": "npm run repair-gap"
 }

@@ -44,8 +44,8 @@
 | element.empty-paragraphs | Prazni odlomci | elements | info | · | ✓ | · |
 | footnote.present | Automatske fusnote | formatting | da | ✓ | · | · |
 | format.font.dominant | Dominantni font | formatting | da | ✓ | ✓ | · |
-| page.size.project | Format stranice (A3/A0) | formatting | da | ✓ | · | · |
-| page.size.a4-list | Format stranice (A4) | formatting | da | · | · | · |
+| page.size.project | Format stranice (A3/A0) | formatting | da | · | · | · |
+| page.size.a4-list | Format stranice (A4) | formatting | da | ✓ | · | · |
 | page.size.a4 | Format stranice A4 | formatting | da | ✓ | · | · |
 | page.margins | Margine dokumenta | formatting | da | · | · | ✓ |
 | footnote.format | Oblikovanje fusnota | formatting | da | ✓ | · | · |

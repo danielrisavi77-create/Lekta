@@ -117,11 +117,13 @@ describe('commitani izvjestaj', () => {
   // DAN-6, 13. 12. 2026. Četiri profila ostaju bez posljednjeg globalnog prijedloga.
   // ARH ima različite formate knjižica. Otisci triju snimaka UNIZD-a razlikuju se od registra.
   it('zatecena podjela ostaje vidljiva', () => {
-    expect(baked.summary.total).toBe(54);
+    // DAN-6, vlasnik potvrdio dvije vrijednosti iz tablice na str. 2.
+    expect(baked.rows.some(row => row.profileId === 'ffri-pedagogija-seminarski')).toBe(false);
+    expect(baked.summary.total).toBe(53);
     expect(baked.summary['no-scored-rules']).toBe(31);
     expect(baked.summary['assisted-profile-gated']).toBe(9);
     expect(baked.summary['not-repairable-by-nature']).toBe(8);
-    expect(baked.summary['rule-shape-unusable']).toBe(6);
+    expect(baked.summary['rule-shape-unusable']).toBe(5);
   });
 
   it('nakon povlačenja preporuka zadržava točan razlog za svaku od četiri promjene', () => {

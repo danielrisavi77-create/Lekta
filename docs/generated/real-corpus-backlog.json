@@ -106,12 +106,6 @@
       "offeredOptionCount": 6
     },
     {
-      "profileId": "efzg-seminarski",
-      "unitId": "efzg",
-      "facultyLabel": "Ekonomski fakultet",
-      "offeredOptionCount": 6
-    },
-    {
       "profileId": "efzg-specijalisticki",
       "unitId": "efzg",
       "facultyLabel": "Ekonomski fakultet",
@@ -697,6 +691,12 @@
       "profileId": "efst-zavrsni",
       "unitId": "efst",
       "facultyLabel": "Ekonomski fakultet u Splitu",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "efzg-seminarski",
+      "unitId": "efzg",
+      "facultyLabel": "Ekonomski fakultet",
       "offeredOptionCount": 5
     },
     {
@@ -2542,6 +2542,12 @@
       "offeredOptionCount": 2
     },
     {
+      "profileId": "ffri-pedagogija-seminarski",
+      "unitId": "ffri",
+      "facultyLabel": "Filozofski fakultet u Rijeci",
+      "offeredOptionCount": 2
+    },
+    {
       "profileId": "fgag-doktorski",
       "unitId": "fgag",
       "facultyLabel": "Fakultet gradevinarstva, arhitekture i geodezije u Splitu",
@@ -2749,12 +2755,6 @@
       "profileId": "fer-seminarski",
       "unitId": "fer",
       "facultyLabel": "Fakultet elektrotehnike i računarstva",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "ffri-pedagogija-seminarski",
-      "unitId": "ffri",
-      "facultyLabel": "Filozofski fakultet u Rijeci",
       "offeredOptionCount": 0
     },
     {

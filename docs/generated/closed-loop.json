@@ -244,7 +244,7 @@
         "margins",
         "paper-size"
       ],
-      "requested": 9,
+      "requested": 7,
       "axesResolved": [
         "font",
         "font-size",
@@ -4092,6 +4092,7 @@
       "outcome": "pass",
       "violated": [
         "font",
+        "font-size",
         "line-spacing",
         "justify",
         "toc-field",
@@ -4103,9 +4104,10 @@
         "field-integrity",
         "heading-style"
       ],
-      "requested": 6,
+      "requested": 3,
       "axesResolved": [
         "font",
+        "font-size",
         "line-spacing",
         "justify",
         "toc-field",
@@ -4121,10 +4123,11 @@
       ],
       "profileAxesViolated": [
         "font",
+        "font-size",
         "line-spacing",
         "justify"
       ],
-      "resolved": 5,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -4971,7 +4974,7 @@
         "heading-style",
         "margins"
       ],
-      "requested": 2,
+      "requested": 4,
       "axesResolved": [
         "font",
         "font-size",
@@ -6989,7 +6992,7 @@
         "margins",
         "paper-size"
       ],
-      "requested": 8,
+      "requested": 7,
       "axesResolved": [
         "font",
         "font-size",
@@ -11537,7 +11540,7 @@
         "heading-style",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 3,
       "axesResolved": [
         "font",
         "font-size",
@@ -13877,7 +13880,7 @@
         "margins",
         "paper-size"
       ],
-      "requested": 7,
+      "requested": 6,
       "axesResolved": [
         "font",
         "font-size",
@@ -19798,7 +19801,7 @@
         "field-integrity",
         "heading-style"
       ],
-      "requested": 6,
+      "requested": 2,
       "axesResolved": [
         "font",
         "font-size",

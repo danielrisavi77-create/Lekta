@@ -656,7 +656,7 @@
       "ruleId": null,
       "kind": "unbacked",
       "claimValue": null,
-      "liveValue": "harvard",
+      "liveValue": "custom",
       "scored": false,
       "sourceId": null,
       "sourcePage": null
@@ -666,7 +666,7 @@
       "ruleId": null,
       "kind": "unbacked",
       "claimValue": null,
-      "liveValue": "harvard",
+      "liveValue": "custom",
       "scored": false,
       "sourceId": null,
       "sourcePage": null

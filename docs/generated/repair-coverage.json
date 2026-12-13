@@ -299,7 +299,7 @@
     },
     {
       "profileId": "pmf-matematika-graduate",
-      "offeredOptionCount": 4
+      "offeredOptionCount": 3
     },
     {
       "profileId": "ffzg-pedagogija-graduate",
@@ -1611,7 +1611,7 @@
     },
     {
       "profileId": "efzg-seminarski",
-      "offeredOptionCount": 6
+      "offeredOptionCount": 5
     },
     {
       "profileId": "kif-specijalisticki",
@@ -1731,7 +1731,7 @@
     },
     {
       "profileId": "ffri-pedagogija-seminarski",
-      "offeredOptionCount": 0
+      "offeredOptionCount": 2
     },
     {
       "profileId": "ffzg-skandinavistika-seminarski",
@@ -4594,14 +4594,6 @@
       "checkId": "font-size",
       "templateId": "basic-text-styles",
       "recommended": false
-    },
-    {
-      "profileId": "pmf-matematika-graduate",
-      "ruleId": "pmf-matematika-graduate--line-spacing",
-      "fixerId": "line-spacing-fixer",
-      "checkId": "line-spacing",
-      "templateId": "basic-text-styles",
-      "recommended": true
     },
     {
       "profileId": "pmf-matematika-graduate",
@@ -13161,7 +13153,7 @@
       "fixerId": "font-fixer",
       "checkId": "font",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "adu-snimanje-diplomski",
@@ -13169,7 +13161,7 @@
       "fixerId": "alignment-fixer",
       "checkId": "justify",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "adu-montaza-diplomski",
@@ -15717,14 +15709,6 @@
     },
     {
       "profileId": "efzg-seminarski",
-      "ruleId": "efzg-seminarski--line-spacing",
-      "fixerId": "line-spacing-fixer",
-      "checkId": "line-spacing",
-      "templateId": "basic-text-styles",
-      "recommended": true
-    },
-    {
-      "profileId": "efzg-seminarski",
       "ruleId": "efzg-seminarski--footnote-size",
       "fixerId": "footnote-typography-fixer",
       "checkId": "footnote-size",
@@ -16185,7 +16169,7 @@
       "fixerId": "font-fixer",
       "checkId": "font",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "ffzg-svedski-zavrsni",
@@ -16241,7 +16225,7 @@
       "fixerId": "font-fixer",
       "checkId": "font",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "medri-doktorski",
@@ -16265,7 +16249,7 @@
       "fixerId": "font-fixer",
       "checkId": "font",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "mefst-doktorski",
@@ -16273,7 +16257,7 @@
       "fixerId": "font-fixer",
       "checkId": "font-size",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "mefst-doktorski",
@@ -16281,7 +16265,7 @@
       "fixerId": "line-spacing-fixer",
       "checkId": "line-spacing",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "mefst-tribe-doktorski",
@@ -16625,7 +16609,7 @@
       "fixerId": "font-fixer",
       "checkId": "font",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "ffos-informatologija-seminarski",
@@ -16633,7 +16617,7 @@
       "fixerId": "font-fixer",
       "checkId": "font-size",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "ffos-informatologija-seminarski",
@@ -16641,7 +16625,7 @@
       "fixerId": "line-spacing-fixer",
       "checkId": "line-spacing",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "ffos-informatologija-seminarski",
@@ -16649,7 +16633,7 @@
       "fixerId": "alignment-fixer",
       "checkId": "justify",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "ffri-germanistika-seminarski",
@@ -16694,6 +16678,22 @@
     {
       "profileId": "ffri-germanistika-seminarski",
       "ruleId": "ffri-germanistika-seminarski--margins",
+      "fixerId": "margins-fixer",
+      "checkId": "margins",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "ffri-pedagogija-seminarski",
+      "ruleId": "ffri-pedagogija-seminarski--font-size",
+      "fixerId": "font-fixer",
+      "checkId": "font-size",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "ffri-pedagogija-seminarski",
+      "ruleId": "ffri-pedagogija-seminarski--margins",
       "fixerId": "margins-fixer",
       "checkId": "margins",
       "templateId": "basic-text-styles",
@@ -17145,7 +17145,7 @@
       "fixerId": "font-fixer",
       "checkId": "font-size",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "vnt-seminarski",
@@ -17153,7 +17153,7 @@
       "fixerId": "font-fixer",
       "checkId": "font",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "vnt-seminarski",
@@ -17161,7 +17161,7 @@
       "fixerId": "line-spacing-fixer",
       "checkId": "line-spacing",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "vnt-seminarski",
@@ -17169,7 +17169,7 @@
       "fixerId": "alignment-fixer",
       "checkId": "justify",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "vub-sestrinstvo-seminarski",
@@ -18105,7 +18105,7 @@
       "fixerId": "font-fixer",
       "checkId": "font",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "foozos-doktorski",
@@ -18425,7 +18425,7 @@
       "fixerId": "font-fixer",
       "checkId": "font",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "pravos-doktorski",

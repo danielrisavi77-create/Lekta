@@ -411,6 +411,7 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "adu-pravilnik-snimanje-2024",
           "title": "Pravilnik o studiranju na prijediplomskom i diplomskom studiju Odsjeka snimanja (ADU), s Prilogom 1: Pravilnik o opremi pisanih dijelova diplomskih radova na Odsjeku snimanja",
@@ -429,6 +430,7 @@
         "params": {
           "val": "both"
         },
+        "recommended": true,
         "source": {
           "id": "adu-pravilnik-snimanje-2024",
           "title": "Pravilnik o studiranju na prijediplomskom i diplomskom studiju Odsjeka snimanja (ADU), s Prilogom 1: Pravilnik o opremi pisanih dijelova diplomskih radova na Odsjeku snimanja",
@@ -6941,25 +6943,6 @@
     ],
     "items": [
       {
-        "ruleId": "efzg-seminarski--line-spacing",
-        "fixerId": "line-spacing-fixer",
-        "label": "Prored (preporuka)",
-        "scope": "profil",
-        "target": "prored 1,5",
-        "params": {
-          "multiplier": 1.5
-        },
-        "recommended": true,
-        "source": {
-          "id": "efzg-upute-diplomski-seminarski",
-          "title": "Upute za pisanje seminarskoga i diplomskoga rada (Ekonomski fakultet u Zagrebu, 2003)",
-          "url": "https://www.efzg.unizg.hr/UserDocsImages/dokumenti/efzg_diplomski_seminarski_upute.pdf?vel=216027"
-        },
-        "sourcePage": "Metodologija izrade rada, Izgled rada",
-        "authority": "official-recommended-mentor-priority",
-        "lastVerified": "2026-08-01"
-      },
-      {
         "ruleId": "efzg-seminarski--footnote-size",
         "fixerId": "footnote-typography-fixer",
         "label": "Velicina fusnote (preporuka)",
@@ -10914,6 +10897,7 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "ffos-informatologija-upute",
           "title": "Upute za pisanje seminarskih radova (Odsjek za informacijske znanosti, FFOS)",
@@ -10932,6 +10916,7 @@
         "params": {
           "fontSizePt": 12
         },
+        "recommended": true,
         "source": {
           "id": "ffos-informatologija-upute",
           "title": "Upute za pisanje seminarskih radova (Odsjek za informacijske znanosti, FFOS)",
@@ -10950,6 +10935,7 @@
         "params": {
           "multiplier": 1.5
         },
+        "recommended": true,
         "source": {
           "id": "ffos-informatologija-upute",
           "title": "Upute za pisanje seminarskih radova (Odsjek za informacijske znanosti, FFOS)",
@@ -10968,6 +10954,7 @@
         "params": {
           "val": "both"
         },
+        "recommended": true,
         "source": {
           "id": "ffos-informatologija-upute",
           "title": "Upute za pisanje seminarskih radova (Odsjek za informacijske znanosti, FFOS)",
@@ -13546,6 +13533,45 @@
       "seminar"
     ],
     "items": [
+      {
+        "ruleId": "ffri-pedagogija-seminarski--font-size",
+        "fixerId": "font-fixer",
+        "label": "Velicina slova",
+        "scope": "profil",
+        "target": "12 pt",
+        "params": {
+          "fontSizePt": 12
+        },
+        "source": {
+          "id": "ffri-ped-upute-pisani-radovi-2017",
+          "title": "Upute za izradu pisanih studentskih radova (Odsjek za pedagogiju, FFRI, 2017.)",
+          "url": "https://stara-arhiva.ffri.uniri.hr/files/dokumentiodsjeka/PED/PED-Upute_za_izradu_pisanih_studentskih_radova.pdf"
+        },
+        "sourcePage": "PDF str. 2, tablica, redak VELIČINA FONTA",
+        "authority": "general",
+        "lastVerified": "2026-12-13"
+      },
+      {
+        "ruleId": "ffri-pedagogija-seminarski--margins",
+        "fixerId": "margins-fixer",
+        "label": "Margine",
+        "scope": "profil",
+        "target": "2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo)",
+        "params": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 2.5
+        },
+        "source": {
+          "id": "ffri-ped-upute-pisani-radovi-2017",
+          "title": "Upute za izradu pisanih studentskih radova (Odsjek za pedagogiju, FFRI, 2017.)",
+          "url": "https://stara-arhiva.ffri.uniri.hr/files/dokumentiodsjeka/PED/PED-Upute_za_izradu_pisanih_studentskih_radova.pdf"
+        },
+        "sourcePage": "PDF str. 2, tablica, redak MARGINE",
+        "authority": "general",
+        "lastVerified": "2026-12-13"
+      },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
         "fixerId": "submission-metadata-fixer",
@@ -16424,6 +16450,7 @@
             "Times New Roman"
           ]
         },
+        "recommended": true,
         "source": {
           "id": "ffzg-skandi-general-writing-2023",
           "title": "Upute za pisanje seminarskih radova, općenita pravila za akademske radove (Odsjek za skandinavistiku, 2023)",
@@ -19025,6 +19052,7 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "foozos-upute-doktorski-2026",
           "title": "Upute za pisanje doktorskog rada - monografija (FOOZOS Osijek)",
@@ -29789,6 +29817,7 @@
             "Times New Roman"
           ]
         },
+        "recommended": true,
         "source": {
           "id": "medri-doktorski-2026",
           "title": "Uputa za oblikovanje, ocjenu i javnu obranu doktorskog rada, primjena od 20. travnja 2026.",
@@ -31207,6 +31236,7 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "mefst-naputak-doktorski",
           "title": "Naputak za izradu doktorskog rada (MEFST, Doktorska škola)",
@@ -31225,6 +31255,7 @@
         "params": {
           "fontSizePt": 12
         },
+        "recommended": true,
         "source": {
           "id": "mefst-naputak-doktorski",
           "title": "Naputak za izradu doktorskog rada (MEFST, Doktorska škola)",
@@ -31243,6 +31274,7 @@
         "params": {
           "multiplier": 1.5
         },
+        "recommended": true,
         "source": {
           "id": "mefst-naputak-doktorski",
           "title": "Naputak za izradu doktorskog rada (MEFST, Doktorska škola)",
@@ -35310,25 +35342,6 @@
         "lastVerified": "2026-07-02"
       },
       {
-        "ruleId": "pmf-matematika-graduate--line-spacing",
-        "fixerId": "line-spacing-fixer",
-        "label": "Prored (15pt)",
-        "scope": "profil",
-        "target": "prored 15",
-        "params": {
-          "multiplier": 15
-        },
-        "recommended": true,
-        "source": {
-          "id": "pmf-math-upute-diplomski-2024",
-          "title": "Prilog 1: Upute za izradu diplomskog rada (Prilozi Pravilniku o diplomskom radu i diplomskom ispitu, Matematicki odsjek PMF-a, rujan 2024)",
-          "url": "https://www.pmf.unizg.hr/images/50022555/pravilnik-diplomski-prilozi(1).pdf"
-        },
-        "sourcePage": "Prilog 1: Upute za izradu diplomskog rada, II. Izgled diplomskog rada",
-        "authority": "program-page",
-        "lastVerified": "2026-07-03"
-      },
-      {
         "ruleId": "pmf-matematika-graduate--margins",
         "fixerId": "margins-fixer",
         "label": "Margine (jednostrani tisak)",
@@ -38016,6 +38029,7 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "pravos-upute-doktorski",
           "title": "Upute za oblikovanje doktorske disertacije, Poslijediplomski sveucilisni (doktorski) studij Pravo (Pravni fakultet Osijek)",
@@ -53728,6 +53742,7 @@
         "params": {
           "fontSizePt": 12
         },
+        "recommended": true,
         "source": {
           "id": "vnt-upute-seminarski-2012",
           "title": "Upute za izradu seminarskog rada (Veleuciliste Nikola Tesla u Gospicu, 2012.)",
@@ -53746,6 +53761,7 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "vnt-upute-seminarski-2012",
           "title": "Upute za izradu seminarskog rada (Veleuciliste Nikola Tesla u Gospicu, 2012.)",
@@ -53764,6 +53780,7 @@
         "params": {
           "multiplier": 1.5
         },
+        "recommended": true,
         "source": {
           "id": "vnt-upute-seminarski-2012",
           "title": "Upute za izradu seminarskog rada (Veleuciliste Nikola Tesla u Gospicu, 2012.)",
@@ -53782,6 +53799,7 @@
         "params": {
           "val": "both"
         },
+        "recommended": true,
         "source": {
           "id": "vnt-upute-seminarski-2012",
           "title": "Upute za izradu seminarskog rada (Veleuciliste Nikola Tesla u Gospicu, 2012.)",

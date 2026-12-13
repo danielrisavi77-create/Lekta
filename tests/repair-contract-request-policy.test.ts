@@ -182,9 +182,12 @@ describe('Repair Contract request policy', () => {
       }]);
       if (!result.ok) rejected.push(`${item.fixerId}/${item.ruleId}`);
     }
-    expect(rejected).toEqual([
-      'line-spacing-fixer/pmf-matematika-graduate--line-spacing',
-    ]);
+    expect(rejected).toEqual([]);
+    const ruleId = 'pmf-matematika-graduate--line-spacing';
+    expect(profileItems.some(item => item.ruleId === ruleId)).toBe(false);
+    expect(parseContractRequests([{
+      requestId: 'req-0001', ruleId, fixerId: 'line-spacing-fixer', params: { multiplier: 15 },
+    }])).toMatchObject({ ok: false, issues: [{ code: 'invalid-param' }] });
   });
 
   it('prihvaca popis dopustenih vrijednosti i minimum margina, a neispravan popis odbija (2026-11-29)', () => {

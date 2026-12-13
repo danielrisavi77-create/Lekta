@@ -69,10 +69,10 @@ Ukupno profila bez uzorka: **495/500**.
 ## Ekonomski fakultet (efzg)
 
 - **efzg-diplomski** — 6 ponudjenih opcija
-- **efzg-seminarski** — 6 ponudjenih opcija
 - **efzg-specijalisticki** — 6 ponudjenih opcija
 - **efzg-strucni-racunovodstvo** — 6 ponudjenih opcija
 - **efzg-zavrsni** — 6 ponudjenih opcija
+- **efzg-seminarski** — 5 ponudjenih opcija
 - **efzg-doktorski** — 4 ponudjenih opcija
 
 ## Fakultet agrobiotehničkih znanosti Osijek (fazos)
@@ -115,7 +115,7 @@ Ukupno profila bez uzorka: **495/500**.
 - **ffri-povum-zavrsni** — 5 ponudjenih opcija
 - **ffri-psihologija-diplomski** — 5 ponudjenih opcija
 - **ffri-doktorski** — 3 ponudjenih opcija
-- **ffri-pedagogija-seminarski** — 0 ponudjenih opcija
+- **ffri-pedagogija-seminarski** — 2 ponudjenih opcija
 
 ## Filozofski fakultet (ffzg)
 

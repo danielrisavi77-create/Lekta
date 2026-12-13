@@ -130,7 +130,6 @@ describe('kompatibilnost adaptera sa svim generiranim receptima', () => {
   it('svaku izvrsivu recipe stavku prihvaca, a opisne i unsafe stavke eksplicitno drzi izvan wire ugovora', () => {
     const composites: string[] = [];
     const documentDependent: string[] = [];
-    const unsafeLegacy: string[] = [];
     const failures: string[] = [];
 
     for (const profile of buildRecipe()) {
@@ -162,11 +161,7 @@ describe('kompatibilnost adaptera sa svim generiranim receptima', () => {
         }]);
         if (!parsed.ok) {
           const identity = `${profile.id}/${item.fixerId}/${item.ruleId}: ${parsed.issues[0].code}`;
-          if (identity === 'pmf-matematika-graduate/line-spacing-fixer/pmf-matematika-graduate--line-spacing: invalid-param') {
-            unsafeLegacy.push(identity);
-          } else {
-            failures.push(identity);
-          }
+          failures.push(identity);
         }
       }
     }
@@ -180,9 +175,6 @@ describe('kompatibilnost adaptera sa svim generiranim receptima', () => {
       ruleId: 'toc-field-universal',
       params: { target: { sadrzajParagraphIndex: 0 } },
     }]).ok).toBe(true);
-    expect(unsafeLegacy).toEqual([
-      'pmf-matematika-graduate/line-spacing-fixer/pmf-matematika-graduate--line-spacing: invalid-param',
-    ]);
     expect(failures).toEqual([]);
   });
 });

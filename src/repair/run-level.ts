@@ -38,10 +38,8 @@
 //   NAMJERNOM lijevom uvlakom citavog bloka (w:ind >= 720 twips, dugi citat ili
 //   potpis, ali NE numerirani/graficki popis) isto zadrzava svoj prored/
 //   razmak/poravnanje: cesto je namjerno drukciji od ostatka tijela (RE-15).
-// - Poravnanje: w:jc se uklanja SAMO kad je "left"/"start" (Word default);
-//   centrirano/desno je namjerno (naslovi slika, potpisi) i ne dira se, kao ni
-//   uvuceni blok gore (deep migracija na obostrano bi mu inace otkrila
-//   obostrano poravnanje iz stila umjesto namjerno raged-right izgleda).
+// - Poravnanje: ostavljamo desno, centrirano i raspodijeljeno. Za cilj
+//   "both" uklanja se izravno "left" ili "start". Za cilj "left" samo "both".
 // Sve izvan ciljanih atributa ostaje bajt-identicno (isti regex-patch pristup
 // kao xml-patch.ts, bez DOM round-tripa).
 
@@ -72,6 +70,8 @@ export interface RunLevelOptions {
   stripParagraphSpacing?: boolean;
   /** Ukloni w:jc kad je left/start (cilj je obostrano poravnanje). */
   stripLeftJustify?: boolean;
+  /** Ukloni obostrano poravnanje kad stil glavnog teksta propisuje lijevo. */
+  stripBothJustify?: boolean;
   /**
    * Koji w:pStyle se smatra "bez vlastitog stila" pa se cisti (default "Normal",
    * za tijelo dokumenta). fixers.ts footnoteSpacingFixer prosljedjuje "FootnoteText"
@@ -287,11 +287,8 @@ function hasBlockQuoteIndent(pPr: string): boolean {
 function stripParagraphProps(pPr: string, opts: RunLevelOptions): { out: string; changed: boolean } {
   let out = pPr;
   let changed = false;
-  // RE-15: prored, razmak I poravnanje se NE diraju na namjerno uvucenom bloku. Poravnanje je
-  // ukljuceno jer stripLeftJustify se pokrece SAMO kad je ciljano poravnanje "both" (obostrano,
-  // fixers.ts alignmentFixer); ako je stil vec obostran, brisanje w:jc="left" overridea OTKRIVA
-  // obostrano iz stila, pa bi namjerno raged-right citat postao obostrano poravnat (Codex
-  // adversarijalni nalaz: "left je Word default" ne vrijedi kad je STIL vec obostran).
+  // RE-15: uvučeni citat može imati namjerno drukčije poravnanje, prored i razmak.
+  // Uklanjanje njegovih izravnih postavki otkrilo bi stil okolnog teksta.
   const protectBlockIndent = hasBlockQuoteIndent(pPr);
 
   if (opts.stripLineSpacing && !protectBlockIndent) {
@@ -320,10 +317,11 @@ function stripParagraphProps(pPr: string, opts: RunLevelOptions): { out: string;
     });
   }
 
-  if (opts.stripLeftJustify && !protectBlockIndent) {
+  if ((opts.stripLeftJustify || opts.stripBothJustify) && !protectBlockIndent) {
     // Podnosi i prosireni prazni oblik <w:jc w:val="left"></w:jc>: inace bi
     // ostao siroce zatvarajuci tag i document.xml bi postao malformiran.
-    out = out.replace(/<w:jc\b[^>]*w:val="(?:left|start)"[^>]*?(?:\/>|><\/w:jc>)/g, () => {
+    out = out.replace(/<w:jc\b[^>]*w:val="(left|start|both)"[^>]*?(?:\/>|><\/w:jc>)/g, (tag, val) => {
+      if (!(val === 'both' ? opts.stripBothJustify : opts.stripLeftJustify)) return tag;
       changed = true;
       return '';
     });
@@ -557,7 +555,7 @@ export function stripDirectFormatting(documentXml: string, opts: RunLevelOptions
     const withExact: RunLevelOptions =
       exactSize === undefined ? opts : { ...opts, stripFontSizeExactHalfPoints: exactSize };
     const paraOpts: RunLevelOptions = inTable
-      ? { ...withExact, stripLineSpacing: false, stripParagraphSpacing: false, stripLeftJustify: false }
+      ? { ...withExact, stripLineSpacing: false, stripParagraphSpacing: false, stripLeftJustify: false, stripBothJustify: false }
       : withExact;
 
     let out = masked;

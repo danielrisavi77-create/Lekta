@@ -8,11 +8,11 @@
   },
   "summary": {
     "cellCount": 15500,
-    "coveredCount": 3800,
-    "uncoveredCount": 11700,
-    "resolvedCount": 2281,
+    "coveredCount": 3801,
+    "uncoveredCount": 11699,
+    "resolvedCount": 2282,
     "byReason": {
-      "profil-ne-propisuje-os": 7478,
+      "profil-ne-propisuje-os": 7477,
       "univerzalna-higijena-bez-dokaza": 2002,
       "closed-loop-nije-rijesio": 0,
       "nema-dokaza": 220,
@@ -17328,15 +17328,8 @@
     {
       "profileId": "pmf-matematika-graduate",
       "fixerId": "line-spacing-fixer",
-      "status": "pokriveno",
-      "evidence": {
-        "kind": "closed-loop",
-        "strength": "resolved",
-        "artifactId": "closed-loop:pmf-matematika-graduate",
-        "checkIds": [
-          "line-spacing"
-        ]
-      }
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
     },
     {
       "profileId": "pmf-matematika-graduate",
@@ -99619,7 +99612,8 @@
         "strength": "resolved",
         "artifactId": "closed-loop:ffos-informatologija-seminarski",
         "checkIds": [
-          "font"
+          "font",
+          "font-size"
         ]
       }
     },
@@ -100075,8 +100069,15 @@
     {
       "profileId": "ffri-pedagogija-seminarski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffri-pedagogija-seminarski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "ffri-pedagogija-seminarski",
@@ -100087,8 +100088,15 @@
     {
       "profileId": "ffri-pedagogija-seminarski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ffri-pedagogija-seminarski",
+        "checkIds": [
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "ffri-pedagogija-seminarski",

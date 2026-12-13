@@ -4725,8 +4725,8 @@
         "efzg-doktorski",
         "efzg-seminarski"
       ],
-      "offeredOptionCount": 34,
-      "mappedOptionCount": 34,
+      "offeredOptionCount": 33,
+      "mappedOptionCount": 33,
       "ruleIds": [
         "efzg-diplomski--font",
         "efzg-diplomski--font-size",
@@ -4740,7 +4740,6 @@
         "efzg-doktorski--paper-size",
         "efzg-seminarski--font-size-pravilnik-2011",
         "efzg-seminarski--footnote-size",
-        "efzg-seminarski--line-spacing",
         "efzg-seminarski--line-spacing-pravilnik-2011",
         "efzg-seminarski--margins-pravilnik-2011",
         "efzg-seminarski--paper-size-pravilnik-2011",
@@ -5096,12 +5095,11 @@
             "seminar"
           ],
           "profileStatus": "partial",
-          "offeredOptionCount": 6,
-          "mappedOptionCount": 6,
+          "offeredOptionCount": 5,
+          "mappedOptionCount": 5,
           "ruleIds": [
             "efzg-seminarski--font-size-pravilnik-2011",
             "efzg-seminarski--footnote-size",
-            "efzg-seminarski--line-spacing",
             "efzg-seminarski--line-spacing-pravilnik-2011",
             "efzg-seminarski--margins-pravilnik-2011",
             "efzg-seminarski--paper-size-pravilnik-2011"
@@ -8160,8 +8158,8 @@
         "ffri-pedagogija-seminarski",
         "ffri-doktorski"
       ],
-      "offeredOptionCount": 60,
-      "mappedOptionCount": 60,
+      "offeredOptionCount": 62,
+      "mappedOptionCount": 62,
       "ruleIds": [
         "ffri-diplomski--font",
         "ffri-diplomski--font-size",
@@ -8202,6 +8200,8 @@
         "ffri-kulturalni-diplomski--line-spacing",
         "ffri-kulturalni-diplomski--margins",
         "ffri-kulturalni-diplomski--paper-size",
+        "ffri-pedagogija-seminarski--font-size",
+        "ffri-pedagogija-seminarski--margins",
         "ffri-povum-diplomski--font",
         "ffri-povum-diplomski--font-size",
         "ffri-povum-diplomski--justify",
@@ -8258,11 +8258,11 @@
       },
       "cellSummary": {
         "cellCount": 372,
-        "coveredCount": 102,
-        "uncoveredCount": 270,
-        "resolvedCount": 62,
+        "coveredCount": 104,
+        "uncoveredCount": 268,
+        "resolvedCount": 64,
         "byReason": {
-          "profil-ne-propisuje-os": 170,
+          "profil-ne-propisuje-os": 168,
           "univerzalna-higijena-bez-dokaza": 48,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 4,
@@ -8841,11 +8841,19 @@
             "seminar"
           ],
           "profileStatus": "partial",
-          "offeredOptionCount": 0,
-          "mappedOptionCount": 0,
-          "ruleIds": [],
-          "fixerIds": [],
-          "templateIds": [],
+          "offeredOptionCount": 2,
+          "mappedOptionCount": 2,
+          "ruleIds": [
+            "ffri-pedagogija-seminarski--font-size",
+            "ffri-pedagogija-seminarski--margins"
+          ],
+          "fixerIds": [
+            "font-fixer",
+            "margins-fixer"
+          ],
+          "templateIds": [
+            "basic-text-styles"
+          ],
           "realDocxSampleCount": 0,
           "automaticTests": {
             "profileCoverage": "pass",
@@ -8855,11 +8863,11 @@
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 4,
-            "uncoveredCount": 27,
-            "resolvedCount": 1,
+            "coveredCount": 6,
+            "uncoveredCount": 25,
+            "resolvedCount": 3,
             "byReason": {
-              "profil-ne-propisuje-os": 19,
+              "profil-ne-propisuje-os": 17,
               "univerzalna-higijena-bez-dokaza": 4,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
@@ -22221,8 +22229,8 @@
         "pmf-geologija-seminarski",
         "pmf-doktorski"
       ],
-      "offeredOptionCount": 41,
-      "mappedOptionCount": 41,
+      "offeredOptionCount": 40,
+      "mappedOptionCount": 40,
       "ruleIds": [
         "pmf-biologija-graduate--font-size",
         "pmf-biologija-graduate--line-spacing",
@@ -22262,7 +22270,6 @@
         "pmf-geologija-zavrsni--font-size",
         "pmf-geologija-zavrsni--line-spacing",
         "pmf-matematika-graduate--font-size",
-        "pmf-matematika-graduate--line-spacing",
         "pmf-matematika-graduate--margins",
         "pmf-matematika-graduate--paper-size"
       ],
@@ -22297,11 +22304,11 @@
       },
       "cellSummary": {
         "cellCount": 310,
-        "coveredCount": 75,
-        "uncoveredCount": 235,
-        "resolvedCount": 45,
+        "coveredCount": 74,
+        "uncoveredCount": 236,
+        "resolvedCount": 44,
         "byReason": {
-          "profil-ne-propisuje-os": 141,
+          "profil-ne-propisuje-os": 142,
           "univerzalna-higijena-bez-dokaza": 40,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 14,
@@ -22481,17 +22488,15 @@
             "graduate"
           ],
           "profileStatus": "partial",
-          "offeredOptionCount": 4,
-          "mappedOptionCount": 4,
+          "offeredOptionCount": 3,
+          "mappedOptionCount": 3,
           "ruleIds": [
             "pmf-matematika-graduate--font-size",
-            "pmf-matematika-graduate--line-spacing",
             "pmf-matematika-graduate--margins",
             "pmf-matematika-graduate--paper-size"
           ],
           "fixerIds": [
             "font-fixer",
-            "line-spacing-fixer",
             "margins-fixer",
             "paper-size-fixer"
           ],
@@ -22507,11 +22512,11 @@
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 8,
-            "uncoveredCount": 23,
-            "resolvedCount": 5,
+            "coveredCount": 7,
+            "uncoveredCount": 24,
+            "resolvedCount": 4,
             "byReason": {
-              "profil-ne-propisuje-os": 14,
+              "profil-ne-propisuje-os": 15,
               "univerzalna-higijena-bez-dokaza": 4,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 1,
@@ -35912,17 +35917,17 @@
     "syntheticClosedLoopPassCount": 457,
     "syntheticClosedLoopNotRunCount": 0,
     "cellCount": 15500,
-    "coveredCellCount": 3800,
-    "uncoveredCellCount": 11700,
-    "resolvedCellCount": 2281
+    "coveredCellCount": 3801,
+    "uncoveredCellCount": 11699,
+    "resolvedCellCount": 2282
   },
   "cellSummary": {
     "cellCount": 15500,
-    "coveredCount": 3800,
-    "uncoveredCount": 11700,
-    "resolvedCount": 2281,
+    "coveredCount": 3801,
+    "uncoveredCount": 11699,
+    "resolvedCount": 2282,
     "byReason": {
-      "profil-ne-propisuje-os": 7478,
+      "profil-ne-propisuje-os": 7477,
       "univerzalna-higijena-bez-dokaza": 2002,
       "closed-loop-nije-rijesio": 0,
       "nema-dokaza": 220,

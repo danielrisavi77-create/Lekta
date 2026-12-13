@@ -83,9 +83,10 @@ describe('conformance derivacija (invarijanti, bez analiza)', () => {
   });
 
   it('spot-checkovi poznatih profila', () => {
-    // arh-diplomski je jedini paperSizes profil: dinamicki naslov checka.
-    const arh = planFor('arh-diplomski');
-    expect(arh.assertions.find((a) => a.dim === 'paper')?.checkTitle).toBe('Format stranice (A3/A0)');
+    // Arhitektura ima zasebne formate za knjižice. PMF i dalje propisuje popis formata.
+    expect(planFor('arh-diplomski').assertions.some(a => a.dim === 'paper')).toBe(false);
+    const pmf = planFor('pmf-matematika-graduate');
+    expect(pmf.assertions.find(a => a.dim === 'paper')?.checkTitle).toBe('Format stranice (A4)');
 
     // vsite-zavrsni je crash-prone bez guarda (checkFont on, bez font[]): format dimenzije otpadaju.
     const vsite = planFor('vsite-zavrsni');

@@ -292,12 +292,12 @@
       "expectationProvenance": "derived",
       "outcome": "review",
       "before": {
-        "checkCount": 19,
+        "checkCount": 20,
         "passCount": 9,
         "score": 90
       },
       "after": {
-        "checkCount": 19,
+        "checkCount": 20,
         "passCount": 10,
         "score": 100
       },
@@ -306,7 +306,6 @@
       "droppedEntryCount": 0,
       "removedByFixers": [],
       "offeredFixerIds": [
-        "line-spacing-fixer",
         "margins-fixer",
         "toc-field-fixer",
         "consistency-fixer"
@@ -350,12 +349,12 @@
       "expectationProvenance": "derived",
       "outcome": "review",
       "before": {
-        "checkCount": 19,
+        "checkCount": 20,
         "passCount": 9,
         "score": 90
       },
       "after": {
-        "checkCount": 19,
+        "checkCount": 20,
         "passCount": 10,
         "score": 100
       },
@@ -364,7 +363,6 @@
       "droppedEntryCount": 0,
       "removedByFixers": [],
       "offeredFixerIds": [
-        "line-spacing-fixer",
         "margins-fixer",
         "toc-field-fixer",
         "field-integrity-fixer",
