@@ -140,7 +140,7 @@ function escapeXmlAttr(s: string): string {
 export function patchMargins(
   documentXml: string,
   marginsTwips: Partial<Record<'top' | 'right' | 'bottom' | 'left', number>>,
-  opts: { minimum?: boolean; protectCover?: boolean } = {},
+  opts: { minimum?: boolean; maximumTwips?: number; protectCover?: boolean } = {},
 ): PatchResult {
   const attrUpdates: Record<string, string> = {};
   if (marginsTwips.top !== undefined) attrUpdates['w:top'] = String(marginsTwips.top);
@@ -162,6 +162,14 @@ export function patchMargins(
       const current = Number(raw);
       // Pri pretvorbi iz centimetara 2,5 cm daje 1417 ili 1418 twipa.
       // Zatečeni zapis označava da smo našli rub čak i kad ne treba promjenu.
+      if (opts.minimum && opts.maximumTwips !== undefined) {
+        const min = Number(value), max = opts.maximumTwips;
+        if (!Number.isFinite(max) || max < min) continue;
+        // I zapis s 567 twipa po cm može biti za jedan twip širi od točne pretvorbe.
+        const target = current === max + 1 ? null : resolveTarget(current, { kind: 'range', min, max });
+        updates[attr] = target === null ? raw : String(target);
+        continue;
+      }
       const change = opts.minimum
         ? resolveTarget(current, { kind: 'min', value: Number(value) }) !== null
         : Math.abs(current - Number(value)) > 1;

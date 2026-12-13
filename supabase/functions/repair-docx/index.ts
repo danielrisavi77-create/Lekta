@@ -41,7 +41,7 @@ import {
   REPAIR_BINARY_REQUEST_HEADER,
   REPAIR_BINARY_REQUEST_VALUE,
 } from '../../../src/report/repair-framing.ts';
-import { resolveRequestParams, staleSpacingRequest, type ParamSource } from '../../../src/repair/param-authority.ts';
+import { resolveRequestParams, staleFormattingRequest, type ParamSource } from '../../../src/repair/param-authority.ts';
 import { isBillableWorkType, billableMismatch } from '../../../src/report/billable-work-type.ts';
 import { readAccessRows, type AccessDb } from '../../../src/report/entitlement-access.ts';
 import { decideReportAccess, REPAIR_RECHECK_SLOT_DAILY_CAP } from '../../../src/report/slot-logic.ts';
@@ -447,7 +447,7 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
       // Mentorova iznimka: samo uz izricitu oznaku zahtjeva i vrijednost unutar granica
       // (param-authority.ts, resolveRequestParams); paramSources je tada 'mentor-override'.
       const resolved = resolveRequestParams(profileRefForParams, ruleId, r.fixerId, clientParams, r.mentorOverride);
-      if (staleSpacingRequest(profileRefForParams, ruleId, r.fixerId, resolved.source)) {
+      if (staleFormattingRequest(profileRefForParams, ruleId, r.fixerId, resolved.source)) {
         return rejectBeforeWork({ error: 'stale_profile_rule', fixerId: r.fixerId }, 409);
       }
       paramSources[ruleId] = resolved.source;

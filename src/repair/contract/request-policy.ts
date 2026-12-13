@@ -75,7 +75,7 @@ export const TEXT_MUTATING_FIXERS = new Set<FixerId>([
 const TEXT_MUTATING_FIXER_SET = new Set(TEXT_MUTATING_FIXERS);
 
 const ALLOWED_PARAM_KEYS: Record<ContractFixerId, readonly string[]> = {
-  'margins-fixer': ['top', 'right', 'bottom', 'left', 'minimum'],
+  'margins-fixer': ['top', 'right', 'bottom', 'left', 'minimum', 'maximum'],
   'paper-size-fixer': ['w', 'h'],
   'font-fixer': ['fontName', 'fontSizePt', 'fontNameAllowed', 'fontSizeAllowedPt', 'deep'],
   'line-spacing-fixer': ['multiplier', 'deep'],
@@ -380,8 +380,10 @@ function validateSimpleParams(fixerId: ContractFixerId, params: DataObject): Req
   switch (fixerId) {
     case 'margins-fixer': {
       // `minimum`: propis "najmanje X cm" (dize samo strane ispod), jedini ne-brojcani kljuc.
-      const sides = Object.entries(params).filter(([key]) => key !== 'minimum');
-      return sides.length > 0 && sides.every(([, value]) => finiteIn(value, 0, 10)) && optionalBoolean(params.minimum) ? null : 'invalid-param';
+      const sides = Object.entries(params).filter(([key]) => key !== 'minimum' && key !== 'maximum');
+      const limit = params.maximum;
+      if (limit !== undefined && (params.minimum !== true || !finiteIn(limit, 0, 10))) return 'invalid-param';
+      return sides.length > 0 && sides.every(([, value]) => finiteIn(value, 0, limit ?? 10)) && optionalBoolean(params.minimum) ? null : 'invalid-param';
     }
     case 'paper-size-fixer':
       return finiteIn(params.w, 1, 100_000) && finiteIn(params.h, 1, 100_000) ? null : 'invalid-param';

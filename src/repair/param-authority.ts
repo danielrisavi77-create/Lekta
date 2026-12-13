@@ -125,13 +125,13 @@ export function resolveParams(
 
 /**
  * Stari panel može poslati povučenu vrijednost i nakon osvježenja registra.
- * Prored vezan uz imenovano pravilo smije doći samo iz aktualnog profila
+ * Šest osnovnih svojstava vezanih uz imenovano pravilo dolazi iz aktualnog profila
  * ili njegove izričite mentorske iznimke. Opći zahtjevi nemaju taj oblik.
  */
-export function staleSpacingRequest(
+export function staleFormattingRequest(
   profileRef: string | null, ruleId: string, fixerId: string, source: ParamSource,
 ): boolean {
-  return fixerId === 'line-spacing-fixer' && source === 'client' &&
+  return ['line-spacing-fixer', 'margins-fixer', 'paper-size-fixer', 'font-fixer', 'alignment-fixer'].includes(fixerId) && source === 'client' &&
     !!profileRef && ruleId.startsWith(profileRef + '--');
 }
 

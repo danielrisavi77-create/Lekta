@@ -2193,10 +2193,8 @@
     "Nacrti i graficki prilozi"
    ],
    "facts": [
-    "Diplomski rad obvezno sadrži uvodni istraživački dio (knjizica A4 ili A3), diplomski projekt (izlozbeni poster A0 i četiri primjerka knjizice A3) i digitalni medij (imperativ).",
-    "Knjizica A3 obvezno sadrži naslovnu stranicu, sadržaj, pisani dio s obrazlozenjem projekta, tehničkim pokazateljima i literaturom/izvorima te nacrte i graficke priloge (imperativ, scored: sadržaj i obvezne cjeline).",
-    "Rad je projektantski/planerski (poster A0, knjizice A3), a ne klasicni tekstualni dokument, pa Pravilnik ne propisuje font, veličinu slova, prored, margine, numeraciju stranica ni stil citiranja.",
-    "Format je A3/A0 (ne A4) pa se ne boduje standardnom A4 provjerom (advisory)."
+    "Za knjižicu uvodnog istraživanja dopušten je A4 ili A3. Knjižica projekta ima format A3. Provjerite posebne zahtjeve za plakate prije predaje.",
+    "Knjizica A3 obvezno sadrži naslovnu stranicu, sadržaj, pisani dio s obrazlozenjem projekta, tehničkim pokazateljima i literaturom/izvorima te nacrte i graficke priloge (imperativ, scored: sadržaj i obvezne cjeline)."
    ],
    "manualChecks": [
     "Uvodni istrazivacki dio: knjizica velicine A4 ili A3, jedan primjerak (cl. 16, t. 1).",
@@ -3396,8 +3394,8 @@
    "size": 12,
    "spacing": 1.2,
    "facts": [
-    "Stranica mora biti A4 formata (imperativ, scored).",
-    "Sve stranice osim iznimki moraju biti numerirane, a stranica s uvodom počinje brojem 1 (imperativ, scored).",
+    "Stranica mora biti A4 formata (uputa ZEMRIS-a bez bodovanja).",
+    "Sve stranice osim iznimki moraju biti numerirane, a stranica s uvodom počinje brojem 1 (uputa ZEMRIS-a bez bodovanja).",
     "Font Times New Roman veličine 12, prored 1 do 1,4 i margine 2,5 do 3 cm formulirani su kao preporuke (advisory).",
     "Tekst se poravnava obostrano (justify).",
     "Citiranje je numericko, u uglatim zagradama [x] (advisory, IEEE-slicno)."
@@ -3479,8 +3477,8 @@
    "size": 12,
    "spacing": 1.2,
    "facts": [
-    "Stranica mora biti A4 formata (imperativ, scored).",
-    "Sve stranice osim iznimki moraju biti numerirane, a stranica s uvodom počinje brojem 1 (imperativ, scored).",
+    "Stranica mora biti A4 formata (uputa ZEMRIS-a bez bodovanja).",
+    "Sve stranice osim iznimki moraju biti numerirane, a stranica s uvodom počinje brojem 1 (uputa ZEMRIS-a bez bodovanja).",
     "Font Times New Roman veličine 12, prored 1 do 1,4 i margine 2,5 do 3 cm formulirani su kao preporuke (advisory).",
     "Dokument izrijekom vrijedi i za završne radove uz manje razlike."
    ],
@@ -4363,7 +4361,7 @@
    ],
    "facts": [
     "Rad treba biti ispisan na papiru A4 i sadržavati najmanje 30 stranica teksta (imperativ).",
-    "Postavke stranice: Times New Roman 12, prored 1,5, margine 2,5 cm (imperativ).",
+    "Tijelo rada ima margine 2,5 cm, Times New Roman 12 pt i prored 1,5. Zasebna naslovnica ima margine 3 cm.",
     "Numeriraju se sve stranice od uvoda do kraja rada, broj u donjem desnom uglu (imperativ).",
     "Rad mora sadržavati naslovnicu, sažetak s ključnim riječima, sadržaj, tekst (uvod), zaključak, popis literature i životopis (imperativ).",
     "Citira se prema pravilima casopisa Obnovljeni zivot, harvardski način po standardu APA (imperativ)."
@@ -4400,7 +4398,7 @@
    ],
    "facts": [
     "Rad treba biti ispisan na papiru A4 i sadržavati najmanje 50 stranica teksta (imperativ).",
-    "Postavke stranice: Times New Roman 12, prored 1,5, margine 2,5 cm (imperativ).",
+    "Tijelo rada ima margine 2,5 cm, Times New Roman 12 pt i prored 1,5. Zasebna naslovnica ima margine 3 cm.",
     "Numeriraju se sve stranice od uvoda do kraja rada, broj u donjem desnom uglu (imperativ).",
     "Rad mora sadržavati naslovnicu, sažetak s ključnim riječima, sadržaj, tekst (uvod), zaključak, popis literature i životopis (imperativ).",
     "Citira se prema pravilima casopisa Obnovljeni zivot, harvardski način po standardu APA (imperativ)."
@@ -6593,7 +6591,7 @@
    ],
    "facts": [
     "Font Times New Roman ili Arial veličine 12, prored 1,5 i poravnanje justified navedeni su kao specifikacija oblikovanja (advisory).",
-    "Margine: lijeva 2,5 cm, ostale 2 cm (advisory).",
+    "Katedra za preradu polimera navodi lijevu marginu od 2,5 cm, a ostale od 2 cm. Za svoj studij provjerite margine svake sekcije u predlošku FSB-a.",
     "Numeracija stranica je izrijekom neobavezna ('Stranice se mogu obrojčavati prema želji').",
     "Obavezne cjeline: sažetak, ključne riječi, uvod, zaključak, popis literature (imperativno u izvoru, ali izvor je autorski od jedne Katedre pa ostaje advisory).",
     "Citiranje je numericko u uglatim zagradama [1] (IEEE-slicno, advisory)."
@@ -6711,7 +6709,7 @@
    ],
    "facts": [
     "Font Times New Roman ili Arial veličine 12, prored 1,5 i poravnanje justified navedeni su kao specifikacija oblikovanja (advisory).",
-    "Margine: lijeva 2,5 cm, ostale 2 cm (advisory).",
+    "Katedra za preradu polimera navodi lijevu marginu od 2,5 cm, a ostale od 2 cm. Za svoj studij provjerite margine svake sekcije u predlošku FSB-a.",
     "Numeracija stranica je izrijekom neobavezna ('Stranice se mogu obrojčavati prema želji').",
     "Iste Upute izrijekom vrijede i za završni (i seminarski) rad.",
     "Citiranje je numericko u uglatim zagradama [1] (IEEE-slicno, advisory)."
@@ -8710,6 +8708,10 @@
     {
      "t": "Diplomski sveučilišni studij Protestantska teologija",
      "u": "https://mvi.unizg.hr/studiji/diplomski-sveucilisni-studij-protestantska-teologija/"
+    },
+    {
+     "t": "Upute za pismene radove, odjeljak Format",
+     "u": "https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx"
     }
    ]
   },
@@ -8728,6 +8730,10 @@
     {
      "t": "Prijediplomski sveučilišni studij Protestantska teologija",
      "u": "https://mvi.unizg.hr/studiji/prijediplomski-sveucilisni-studij-protestantska-teologija/"
+    },
+    {
+     "t": "Upute za pismene radove, odjeljak Format",
+     "u": "https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx"
     }
    ]
   },
@@ -8742,7 +8748,13 @@
    "verifiedAt": "2026-12-09",
    "citation": "chicago-notes",
    "font": "Calibri",
-   "size": 12
+   "size": 12,
+   "sources": [
+    {
+     "t": "Upute za pismene radove, odjeljak Format",
+     "u": "https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx"
+    }
+   ]
   },
   {
    "id": "oss-diplomski",
@@ -10669,6 +10681,10 @@
     "keywords",
     "zivotopis",
     "popis literature"
+   ],
+   "facts": [
+    "Pravilnik za 2026./27. u Prilogu II. za završni rad navodi prored 1,5 i najviše 40 stranica.",
+    "Za upis prije 1. listopada 2023. provjerite pravila pri upisu. Ako ste ponavljali godinu, mirovali ili promijenili program, provjerite primjenu članaka 61. i 62."
    ],
    "sources": [
     {

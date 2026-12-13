@@ -35794,7 +35794,8 @@
         "right": 2.5,
         "bottom": 2.5,
         "left": 2.5,
-        "minimum": true
+        "minimum": true,
+        "maximum": 3.5
       },
       "quote": "Margine na sve četiri strane trebaju biti minimalno 2.5 cm, a maksimalno 3.5 cm.",
       "ruleCount": 3,

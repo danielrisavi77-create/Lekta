@@ -199,6 +199,10 @@ describe('Repair Contract request policy', () => {
     expect(ok('font-fixer', { fontName: 'Arial', fontNameAllowed: ['Arial', 7] })).toBe(false);
     expect(ok('margins-fixer', { top: 2.5, minimum: 'da' })).toBe(false);
     expect(ok('margins-fixer', { minimum: true })).toBe(false);
+    expect(ok('margins-fixer', { left: 2.5, minimum: true, maximum: 3.5 })).toBe(true);
+    for (const maximum of [2, 11, '3', null, NaN]) expect(ok('margins-fixer', { left: 2.5, minimum: true, maximum })).toBe(false);
+    expect(ok('margins-fixer', { minimum: true, maximum: 3.5 })).toBe(false);
+    expect(ok('margins-fixer', { left: 2.5, maximum: 3.5 })).toBe(false);
   });
 
   it('odbija nepoznati fixer, samostalni footer i izvrsivi payload', () => {

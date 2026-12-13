@@ -18,8 +18,8 @@
       "lastVerified": "2026-07-28",
       "verifiedBy": "owner-bulk-approval",
       "reviewedBy": null,
-      "recommendedFixerId": "font-fixer",
-      "verifiedHash": "44af74211685ce80f7b1a2210c9a0da8395cd163c77594c41bd21cb406734d01"
+      "verifiedHash": "44af74211685ce80f7b1a2210c9a0da8395cd163c77594c41bd21cb406734d01",
+      "note": "Primjena preporuke je zaustavljena dok se ne potvrdi snimka koja odgovara otisku izvora."
     },
     {
       "ruleId": "unizd-filozofija-diplomski--font-size",
@@ -38,8 +38,8 @@
       "lastVerified": "2026-07-28",
       "verifiedBy": "owner-bulk-approval",
       "reviewedBy": null,
-      "recommendedFixerId": "font-fixer",
-      "verifiedHash": "44af74211685ce80f7b1a2210c9a0da8395cd163c77594c41bd21cb406734d01"
+      "verifiedHash": "44af74211685ce80f7b1a2210c9a0da8395cd163c77594c41bd21cb406734d01",
+      "note": "Primjena preporuke je zaustavljena dok se ne potvrdi snimka koja odgovara otisku izvora."
     },
     {
       "ruleId": "unizd-filozofija-diplomski--line-spacing",
@@ -56,8 +56,8 @@
       "lastVerified": "2026-07-28",
       "verifiedBy": "owner-bulk-approval",
       "reviewedBy": null,
-      "recommendedFixerId": "line-spacing-fixer",
-      "verifiedHash": "44af74211685ce80f7b1a2210c9a0da8395cd163c77594c41bd21cb406734d01"
+      "verifiedHash": "44af74211685ce80f7b1a2210c9a0da8395cd163c77594c41bd21cb406734d01",
+      "note": "Primjena preporuke je zaustavljena dok se ne potvrdi snimka koja odgovara otisku izvora."
     }
   ]
 }

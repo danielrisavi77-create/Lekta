@@ -91,8 +91,6 @@
       "offeredFixerIds": [
         "paper-size-fixer",
         "font-fixer",
-        "line-spacing-fixer",
-        "margins-fixer",
         "consistency-fixer"
       ],
       "changedFixerIds": [],
@@ -148,8 +146,6 @@
       "offeredFixerIds": [
         "paper-size-fixer",
         "font-fixer",
-        "line-spacing-fixer",
-        "margins-fixer",
         "consistency-fixer"
       ],
       "changedFixerIds": [],
@@ -530,8 +526,6 @@
       "offeredFixerIds": [
         "paper-size-fixer",
         "font-fixer",
-        "line-spacing-fixer",
-        "margins-fixer",
         "final-document-inspector-fixer",
         "field-integrity-fixer",
         "consistency-fixer"
@@ -1067,8 +1061,6 @@
       "offeredFixerIds": [
         "paper-size-fixer",
         "font-fixer",
-        "line-spacing-fixer",
-        "margins-fixer",
         "empty-paragraph-fixer"
       ],
       "changedFixerIds": [],

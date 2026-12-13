@@ -26,9 +26,9 @@ pravilo nije vezano uz potvrdjen izvor - ne nagadja se.
 ## Opseg
 
 - profila: **500**
-- s popravkom po UPUTI FAKULTETA: **458**
-- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **42**
-- ukupno stavki recepta: **3329**
+- s popravkom po UPUTI FAKULTETA: **455**
+- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **45**
+- ukupno stavki recepta: **3312**
 
 Sto se NE popravlja automatski: sadrzaj, argument, citati i literatura (osim provjere
 postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
@@ -137,12 +137,12 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Font (predlozak, currency-rizik) | `font-fixer` | Times New Roman | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
-| Velicina slova (predlozak, currency-rizik) | `font-fixer` | 12 pt | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
-| Prored (predlozak, currency-rizik) | `line-spacing-fixer` | prored 1,5 | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
-| Poravnanje (predlozak, currency-rizik) | `alignment-fixer` | obostrano | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
-| Format papira A4 (predlozak, currency-rizik) | `paper-size-fixer` | 21 x 29,7 cm | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
-| Margine (predlozak, currency-rizik) | `margins-fixer` | 2,5 / 2,5 / 2,5 / 3 cm (gore/desno/dolje/lijevo) | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Font · samo ako koristite diplomski predložak iz 2017. | `font-fixer` | Times New Roman | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Velicina slova · samo ako koristite diplomski predložak iz 2017. | `font-fixer` | 12 pt | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Prored · samo ako koristite diplomski predložak iz 2017. | `line-spacing-fixer` | prored 1,5 | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Poravnanje · samo ako koristite diplomski predložak iz 2017. | `alignment-fixer` | obostrano | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Format papira A4 · samo ako koristite diplomski predložak iz 2017. | `paper-size-fixer` | 21 x 29,7 cm | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Margine · samo ako koristite diplomski predložak iz 2017. | `margins-fixer` | 2,5 / 2,5 / 2,5 / 3 cm (gore/desno/dolje/lijevo) | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -152,12 +152,12 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Font (predlozak, currency-rizik) | `font-fixer` | Times New Roman | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
-| Velicina slova (predlozak, currency-rizik) | `font-fixer` | 12 pt | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
-| Prored (predlozak, currency-rizik) | `line-spacing-fixer` | prored 1,5 | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
-| Poravnanje (predlozak, currency-rizik) | `alignment-fixer` | obostrano | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
-| Format papira A4 (predlozak, currency-rizik) | `paper-size-fixer` | 21 x 29,7 cm | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
-| Margine (predlozak, currency-rizik) | `margins-fixer` | 2,5 / 2,5 / 2,5 / 3 cm (gore/desno/dolje/lijevo) | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Font · samo ako koristite diplomski predložak iz 2017. | `font-fixer` | Times New Roman | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Velicina slova · samo ako koristite diplomski predložak iz 2017. | `font-fixer` | 12 pt | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Prored · samo ako koristite diplomski predložak iz 2017. | `line-spacing-fixer` | prored 1,5 | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Poravnanje · samo ako koristite diplomski predložak iz 2017. | `alignment-fixer` | obostrano | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Format papira A4 · samo ako koristite diplomski predložak iz 2017. | `paper-size-fixer` | 21 x 29,7 cm | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Margine · samo ako koristite diplomski predložak iz 2017. | `margins-fixer` | 2,5 / 2,5 / 2,5 / 3 cm (gore/desno/dolje/lijevo) | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -167,12 +167,12 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Font (predlozak, currency-rizik) | `font-fixer` | Times New Roman | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
-| Velicina slova (predlozak, currency-rizik) | `font-fixer` | 12 pt | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
-| Prored (predlozak, currency-rizik) | `line-spacing-fixer` | prored 1,5 | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
-| Poravnanje (predlozak, currency-rizik) | `alignment-fixer` | obostrano | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
-| Format papira A4 (predlozak, currency-rizik) | `paper-size-fixer` | 21 x 29,7 cm | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
-| Margine (predlozak, currency-rizik) | `margins-fixer` | 2,5 / 2,5 / 2,5 / 3 cm (gore/desno/dolje/lijevo) | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Font · samo ako koristite diplomski predložak iz 2017. | `font-fixer` | Times New Roman | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Velicina slova · samo ako koristite diplomski predložak iz 2017. | `font-fixer` | 12 pt | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Prored · samo ako koristite diplomski predložak iz 2017. | `line-spacing-fixer` | prored 1,5 | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Poravnanje · samo ako koristite diplomski predložak iz 2017. | `alignment-fixer` | obostrano | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Format papira A4 · samo ako koristite diplomski predložak iz 2017. | `paper-size-fixer` | 21 x 29,7 cm | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Margine · samo ako koristite diplomski predložak iz 2017. | `margins-fixer` | 2,5 / 2,5 / 2,5 / 3 cm (gore/desno/dolje/lijevo) | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -182,12 +182,12 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Font (predlozak, currency-rizik) | `font-fixer` | Times New Roman | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
-| Velicina slova (predlozak, currency-rizik) | `font-fixer` | 12 pt | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
-| Prored (predlozak, currency-rizik) | `line-spacing-fixer` | prored 1,5 | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
-| Poravnanje (predlozak, currency-rizik) | `alignment-fixer` | obostrano | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
-| Format papira A4 (predlozak, currency-rizik) | `paper-size-fixer` | 21 x 29,7 cm | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
-| Margine (predlozak, currency-rizik) | `margins-fixer` | 2,5 / 2,5 / 2,5 / 3 cm (gore/desno/dolje/lijevo) | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Font · samo ako koristite diplomski predložak iz 2017. | `font-fixer` | Times New Roman | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Velicina slova · samo ako koristite diplomski predložak iz 2017. | `font-fixer` | 12 pt | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Prored · samo ako koristite diplomski predložak iz 2017. | `line-spacing-fixer` | prored 1,5 | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Poravnanje · samo ako koristite diplomski predložak iz 2017. | `alignment-fixer` | obostrano | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Format papira A4 · samo ako koristite diplomski predložak iz 2017. | `paper-size-fixer` | 21 x 29,7 cm | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
+| Margine · samo ako koristite diplomski predložak iz 2017. | `margins-fixer` | 2,5 / 2,5 / 2,5 / 3 cm (gore/desno/dolje/lijevo) | [Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)](https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx) | Prilog "Izrazi ili formule" + sectPr (Wayback 2021 snimka 2017 predloska) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -199,8 +199,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Velicina slova (pisano obrazlozenje) | `font-fixer` | 12 pt | [Pravilnik o diplomskom radu i diplomskom ispitu (Akademija likovnih umjetnosti, 2014)](https://www.alu.unizg.hr//alu/cms/upload/dokumenti/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf) | Clanak 32. (Slikarski odsjek) |
-| Format papira (pisano obrazlozenje) | `paper-size-fixer` | 21 x 29,7 cm | [Pravilnik o diplomskom radu i diplomskom ispitu (Akademija likovnih umjetnosti, 2014)](https://www.alu.unizg.hr//alu/cms/upload/dokumenti/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf) | Clanak 39. (Kiparski odsjek) |
+| Veličina slova samo za pisano obrazloženje na Slikarskom odsjeku | `font-fixer` | 12 pt | [Pravilnik o diplomskom radu i diplomskom ispitu (Akademija likovnih umjetnosti, 2014)](https://www.alu.unizg.hr//alu/cms/upload/dokumenti/PRAVILNIK_O_DIPLOMSKOM_RADU_I_DIPLOMSKOM_ISPITU_lipanj_2014.pdf) | Clanak 32. (Slikarski odsjek) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -327,7 +326,6 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Format knjizice (A3) i izlozbenog postera (A0) | `paper-size-fixer` | 29,7 x 42 cm | [Pravilnik o diplomskom radu Arhitektonskog fakulteta Sveucilista u Zagrebu na diplomskom studiju arhitekture i urbanizma (ak.god. 2012./2013.)](https://www.arhitekt.hr/files/file/javni-dokumenti/Pravilnik%20o%20diplomskom%20radu.pdf) | clanak 16. |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -1082,8 +1080,6 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za izradu diplomskog rada (FER, ZEMRIS, Leonardo Jelenkovic, 2013)](https://www.zemris.fer.hr/~leonardo/studenti/Upute_za_izradu_rada.pdf) | odjeljak 3.1. Format stranice |
 | Font | `font-fixer` | Times New Roman | [Upute za izradu diplomskog rada (FER, ZEMRIS, Leonardo Jelenkovic, 2013)](https://www.zemris.fer.hr/~leonardo/studenti/Upute_za_izradu_rada.pdf) | odjeljak 3.3. Tekst poglavlja |
 | Velicina slova | `font-fixer` | 12 pt | [Upute za izradu diplomskog rada (FER, ZEMRIS, Leonardo Jelenkovic, 2013)](https://www.zemris.fer.hr/~leonardo/studenti/Upute_za_izradu_rada.pdf) | odjeljak 3.3. Tekst poglavlja |
-| Prored | `line-spacing-fixer` | prored 1,2 | [Upute za izradu diplomskog rada (FER, ZEMRIS, Leonardo Jelenkovic, 2013)](https://www.zemris.fer.hr/~leonardo/studenti/Upute_za_izradu_rada.pdf) | odjeljak 3.3. Tekst poglavlja |
-| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 3 cm (gore/desno/dolje/lijevo) | [Upute za izradu diplomskog rada (FER, ZEMRIS, Leonardo Jelenkovic, 2013)](https://www.zemris.fer.hr/~leonardo/studenti/Upute_za_izradu_rada.pdf) | odjeljak 3.1. Format stranice |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -1111,8 +1107,6 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za izradu diplomskog rada (FER, ZEMRIS, Leonardo Jelenkovic, 2013)](https://www.zemris.fer.hr/~leonardo/studenti/Upute_za_izradu_rada.pdf) | odjeljak 3.1. Format stranice |
 | Font | `font-fixer` | Times New Roman | [Upute za izradu diplomskog rada (FER, ZEMRIS, Leonardo Jelenkovic, 2013)](https://www.zemris.fer.hr/~leonardo/studenti/Upute_za_izradu_rada.pdf) | odjeljak 3.3. Tekst poglavlja |
 | Velicina slova | `font-fixer` | 12 pt | [Upute za izradu diplomskog rada (FER, ZEMRIS, Leonardo Jelenkovic, 2013)](https://www.zemris.fer.hr/~leonardo/studenti/Upute_za_izradu_rada.pdf) | odjeljak 3.3. Tekst poglavlja |
-| Prored | `line-spacing-fixer` | prored 1,2 | [Upute za izradu diplomskog rada (FER, ZEMRIS, Leonardo Jelenkovic, 2013)](https://www.zemris.fer.hr/~leonardo/studenti/Upute_za_izradu_rada.pdf) | odjeljak 3.3. Tekst poglavlja |
-| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 3 cm (gore/desno/dolje/lijevo) | [Upute za izradu diplomskog rada (FER, ZEMRIS, Leonardo Jelenkovic, 2013)](https://www.zemris.fer.hr/~leonardo/studenti/Upute_za_izradu_rada.pdf) | odjeljak 3.1. Format stranice |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -2594,10 +2588,9 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Velicina slova | `font-fixer` | 12 pt | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | odjeljak Fontovi |
-| Vrsta slova | `font-fixer` | Times New Roman ili Arial | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | odjeljak Fontovi |
-| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | odjeljak Fontovi |
-| Margine | `margins-fixer` | 2 / 2 / 2 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | odjeljak Obrojcavanje stranica, margine |
+| Velicina slova · Katedra za preradu polimera | `font-fixer` | 12 pt | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | odjeljak Fontovi |
+| Vrsta slova · Katedra za preradu polimera | `font-fixer` | Times New Roman ili Arial | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | odjeljak Fontovi |
+| Prored · Katedra za preradu polimera | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | odjeljak Fontovi |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -2620,11 +2613,11 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Font (preporuka) | `font-fixer` | Times New Roman ili Arial | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | Upute, opci dio |
-| Velicina slova (preporuka) | `font-fixer` | 12 pt | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | Upute, opci dio |
-| Prored (preporuka) | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | Upute, opci dio |
-| Poravnanje (preporuka) | `alignment-fixer` | obostrano | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | Upute, opci dio |
-| Margine (lijeva 2,5cm) (preporuka) | `margins-fixer` | 2 / 2 / 2 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | Upute, opci dio |
+| Font · Katedra za preradu polimera | `font-fixer` | Times New Roman ili Arial | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | Upute, opci dio |
+| Velicina slova · Katedra za preradu polimera | `font-fixer` | 12 pt | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | Upute, opci dio |
+| Prored · Katedra za preradu polimera | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | Upute, opci dio |
+| Poravnanje · Katedra za preradu polimera | `alignment-fixer` | obostrano | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | Upute, opci dio |
+| Margine · Katedra za preradu polimera | `margins-fixer` | 2 / 2 / 2 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | Upute, opci dio |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -2659,10 +2652,9 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Velicina slova | `font-fixer` | 12 pt | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | odjeljak Fontovi |
-| Vrsta slova | `font-fixer` | Times New Roman ili Arial | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | odjeljak Fontovi |
-| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | odjeljak Fontovi |
-| Margine | `margins-fixer` | 2 / 2 / 2 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | odjeljak Obrojcavanje stranica, margine |
+| Velicina slova · Katedra za preradu polimera | `font-fixer` | 12 pt | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | odjeljak Fontovi |
+| Vrsta slova · Katedra za preradu polimera | `font-fixer` | Times New Roman ili Arial | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | odjeljak Fontovi |
+| Prored · Katedra za preradu polimera | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | odjeljak Fontovi |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -3877,7 +3869,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
 | Font | `font-fixer` | Calibri ili Times New Roman ili Courier New ili Arial ili Bookman Old Style | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
 | Velicina slova | `font-fixer` | 12 pt | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
-| Margine (najmanje 2,5 cm; izvor ima i gornju granicu 3,5 cm) | `margins-fixer` | najmanje 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
+| Margine od 2,5 do 3,5 cm | `margins-fixer` | od 2,5 do 3,5 cm | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
 | Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -3892,7 +3884,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
 | Font | `font-fixer` | Calibri ili Times New Roman ili Courier New ili Arial ili Bookman Old Style | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
 | Velicina slova | `font-fixer` | 12 pt | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
-| Margine (najmanje 2,5 cm; izvor ima i gornju granicu 3,5 cm) | `margins-fixer` | najmanje 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
+| Margine od 2,5 do 3,5 cm | `margins-fixer` | od 2,5 do 3,5 cm | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
 | Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -3907,7 +3899,7 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
 | Font (preporuka) | `font-fixer` | Calibri ili Times New Roman ili Courier New ili Arial ili Bookman Old Style | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
 | Velicina slova (preporuka) | `font-fixer` | 12 pt | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
-| Margine (najmanje 2,5 cm; izvor ima i gornju granicu 3,5 cm) | `margins-fixer` | najmanje 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
+| Margine od 2,5 do 3,5 cm | `margins-fixer` | od 2,5 do 3,5 cm | [Upute za izradu pismenih radova na Sveucilisnom centru za protestantsku teologiju Matija Vlacic Ilirik (Prototip pismenog rada)](https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx) | odjeljak Format |
 | Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
@@ -5588,30 +5580,6 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
-#### Zadar - Filozofija, diplomski rad
-
-`unizd-filozofija-diplomski` · status: partial · vrste rada: graduate
-
-| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
-|---|---|---|---|---|
-| Font (preporuka) | `font-fixer` | Times New Roman | [Preporuke Strucnog vijeca Odjela za filozofiju o izgledu i opsegu diplomskog rada](https://filozofija.unizd.hr/novosti/upute-za-izradu-diplomskog-rada) | Preporuke Strucnog vijeca (diplomski) |
-| Velicina slova (preporuka) | `font-fixer` | 12 pt | [Preporuke Strucnog vijeca Odjela za filozofiju o izgledu i opsegu diplomskog rada](https://filozofija.unizd.hr/novosti/upute-za-izradu-diplomskog-rada) | Preporuke Strucnog vijeca (diplomski) |
-| Prored (preporuka) | `line-spacing-fixer` | prored 1,5 | [Preporuke Strucnog vijeca Odjela za filozofiju o izgledu i opsegu diplomskog rada](https://filozofija.unizd.hr/novosti/upute-za-izradu-diplomskog-rada) | Preporuke Strucnog vijeca (diplomski) |
-| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
-
-#### Zadar - Filozofija, završni rad
-
-`unizd-filozofija-zavrsni` · status: partial · vrste rada: final
-
-| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
-|---|---|---|---|---|
-| Font (preporuka) | `font-fixer` | Times New Roman | [Preporuke Strucnog vijeca Odjela za filozofiju o izgledu i opsegu zavrsnog rada](https://filozofija.unizd.hr/novosti/upute-za-izradu-zavrsnog-rada) | Preporuke Strucnog vijeca (zavrsni) |
-| Velicina slova (preporuka) | `font-fixer` | 12 pt | [Preporuke Strucnog vijeca Odjela za filozofiju o izgledu i opsegu zavrsnog rada](https://filozofija.unizd.hr/novosti/upute-za-izradu-zavrsnog-rada) | Preporuke Strucnog vijeca (zavrsni) |
-| Prored (preporuka) | `line-spacing-fixer` | prored 1,5 | [Preporuke Strucnog vijeca Odjela za filozofiju o izgledu i opsegu zavrsnog rada](https://filozofija.unizd.hr/novosti/upute-za-izradu-zavrsnog-rada) | Preporuke Strucnog vijeca (zavrsni) |
-| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
-
 #### Zadar - Francuski i frankofonski studiji, diplomski rad
 
 `unizd-francuski-diplomski` · status: partial · vrste rada: graduate
@@ -5894,18 +5862,6 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Poravnanje | `alignment-fixer` | obostrano | [Upute za prijavu i izradu diplomskoga rada](https://www.unizd.hr/Portals/13/NASTAVNI_MATERIJALI/Upute%20DipR%202014%20cultsoc.pdf) | Odjeljak 5, "Upute za pisanje diplomskoga rada" |
 | Format papira A4 | `paper-size-fixer` | 21 x 29,7 cm | [Upute za prijavu i izradu diplomskoga rada](https://www.unizd.hr/Portals/13/NASTAVNI_MATERIJALI/Upute%20DipR%202014%20cultsoc.pdf) | Odjeljak 5, "Upute za pisanje diplomskoga rada" |
 | Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
-| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
-| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
-
-#### Zadar - Talijanistika, diplomski rad
-
-`unizd-talijanistika-diplomski` · status: partial · vrste rada: graduate
-
-| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
-|---|---|---|---|---|
-| Font (preporuka) | `font-fixer` | Times New Roman | [Diplomski rad (stranica studija talijanistike)](https://talijanistika.unizd.hr/studij/diplomski-rad) | Stranica "diplomski-rad" |
-| Velicina slova (preporuka) | `font-fixer` | 12 pt | [Diplomski rad (stranica studija talijanistike)](https://talijanistika.unizd.hr/studij/diplomski-rad) | Stranica "diplomski-rad" |
-| Prored (preporuka) | `line-spacing-fixer` | prored 1,5 | [Diplomski rad (stranica studija talijanistike)](https://talijanistika.unizd.hr/studij/diplomski-rad) | Stranica "diplomski-rad" |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -6790,11 +6746,14 @@ nametali vrijednost koju fakultet nije propisao.
 - `unizd-anglistika-zavrsni` (Zadar - Anglistika, završni rad)
 - `unizd-ekonomija-diplomski` (Zadar - Ekonomija, diplomski rad)
 - `unizd-ekonomija-zavrsni` (Zadar - Ekonomija, završni rad)
+- `unizd-filozofija-diplomski` (Zadar - Filozofija, diplomski rad)
+- `unizd-filozofija-zavrsni` (Zadar - Filozofija, završni rad)
 - `unizd-kroatistika-diplomski` (Zadar - Kroatistika, diplomski rad)
 - `unizd-kroatistika-zavrsni` (Zadar - Kroatistika, završni rad)
 - `unizd-lingvistika-diplomski` (Zadar - Lingvistika, diplomski rad)
 - `unizd-lingvistika-zavrsni` (Zadar - Lingvistika, završni rad)
 - `unizd-rusistika-diplomski` (Zadar - Rusistika, diplomski rad)
 - `unizd-sociologija-zavrsni` (Zadar - Sociologija, završni rad)
+- `unizd-talijanistika-diplomski` (Zadar - Talijanistika, diplomski rad)
 - `vevu-fizioterapija-seminarski` (Veleuciliste u Vukovaru, seminarski rad (Fizioterapija))
 

@@ -730,12 +730,6 @@
       "offeredOptionCount": 5
     },
     {
-      "profileId": "fer-zavrsni",
-      "unitId": "fer",
-      "facultyLabel": "Fakultet elektrotehnike i računarstva",
-      "offeredOptionCount": 5
-    },
-    {
       "profileId": "ferit-diplomski",
       "unitId": "ferit",
       "facultyLabel": "Fakultet elektrotehnike, računarstva i informacijskih tehnologija Osijek",
@@ -1912,12 +1906,6 @@
       "offeredOptionCount": 4
     },
     {
-      "profileId": "fsb-diplomski",
-      "unitId": "fsb",
-      "facultyLabel": "Fakultet strojarstva i brodogradnje",
-      "offeredOptionCount": 4
-    },
-    {
       "profileId": "fsb-doktorski",
       "unitId": "fsb",
       "facultyLabel": "Fakultet strojarstva i brodogradnje",
@@ -1925,12 +1913,6 @@
     },
     {
       "profileId": "fsb-polimeri-seminarski",
-      "unitId": "fsb",
-      "facultyLabel": "Fakultet strojarstva i brodogradnje",
-      "offeredOptionCount": 4
-    },
-    {
-      "profileId": "fsb-zavrsni",
       "unitId": "fsb",
       "facultyLabel": "Fakultet strojarstva i brodogradnje",
       "offeredOptionCount": 4
@@ -2326,6 +2308,12 @@
       "offeredOptionCount": 3
     },
     {
+      "profileId": "fer-zavrsni",
+      "unitId": "fer",
+      "facultyLabel": "Fakultet elektrotehnike i računarstva",
+      "offeredOptionCount": 3
+    },
+    {
       "profileId": "ferit-doktorski",
       "unitId": "ferit",
       "facultyLabel": "Fakultet elektrotehnike, računarstva i informacijskih tehnologija Osijek",
@@ -2392,7 +2380,19 @@
       "offeredOptionCount": 3
     },
     {
+      "profileId": "fsb-diplomski",
+      "unitId": "fsb",
+      "facultyLabel": "Fakultet strojarstva i brodogradnje",
+      "offeredOptionCount": 3
+    },
+    {
       "profileId": "fsb-specijalisticki",
+      "unitId": "fsb",
+      "facultyLabel": "Fakultet strojarstva i brodogradnje",
+      "offeredOptionCount": 3
+    },
+    {
+      "profileId": "fsb-zavrsni",
       "unitId": "fsb",
       "facultyLabel": "Fakultet strojarstva i brodogradnje",
       "offeredOptionCount": 3
@@ -2482,25 +2482,7 @@
       "offeredOptionCount": 3
     },
     {
-      "profileId": "unizd-filozofija-diplomski",
-      "unitId": "unizd",
-      "facultyLabel": "Sveučilište u Zadru",
-      "offeredOptionCount": 3
-    },
-    {
-      "profileId": "unizd-filozofija-zavrsni",
-      "unitId": "unizd",
-      "facultyLabel": "Sveučilište u Zadru",
-      "offeredOptionCount": 3
-    },
-    {
       "profileId": "unizd-francuski-diplomski",
-      "unitId": "unizd",
-      "facultyLabel": "Sveučilište u Zadru",
-      "offeredOptionCount": 3
-    },
-    {
-      "profileId": "unizd-talijanistika-diplomski",
       "unitId": "unizd",
       "facultyLabel": "Sveučilište u Zadru",
       "offeredOptionCount": 3
@@ -2546,12 +2528,6 @@
       "unitId": "vuka",
       "facultyLabel": "Veleučilište u Karlovcu",
       "offeredOptionCount": 3
-    },
-    {
-      "profileId": "alu-diplomski",
-      "unitId": "alu",
-      "facultyLabel": "Akademija likovnih umjetnosti",
-      "offeredOptionCount": 2
     },
     {
       "profileId": "alu-kiparstvo-diplomski",
@@ -2608,15 +2584,15 @@
       "offeredOptionCount": 2
     },
     {
-      "profileId": "alu-slikarstvo-diplomski",
+      "profileId": "alu-diplomski",
       "unitId": "alu",
       "facultyLabel": "Akademija likovnih umjetnosti",
       "offeredOptionCount": 1
     },
     {
-      "profileId": "arh-diplomski",
-      "unitId": "arh",
-      "facultyLabel": "Arhitektonski fakultet",
+      "profileId": "alu-slikarstvo-diplomski",
+      "unitId": "alu",
+      "facultyLabel": "Akademija likovnih umjetnosti",
       "offeredOptionCount": 1
     },
     {
@@ -2737,6 +2713,12 @@
       "profileId": "alu-novi-mediji-diplomski",
       "unitId": "alu",
       "facultyLabel": "Akademija likovnih umjetnosti",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "arh-diplomski",
+      "unitId": "arh",
+      "facultyLabel": "Arhitektonski fakultet",
       "offeredOptionCount": 0
     },
     {
@@ -2920,6 +2902,18 @@
       "offeredOptionCount": 0
     },
     {
+      "profileId": "unizd-filozofija-diplomski",
+      "unitId": "unizd",
+      "facultyLabel": "Sveučilište u Zadru",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "unizd-filozofija-zavrsni",
+      "unitId": "unizd",
+      "facultyLabel": "Sveučilište u Zadru",
+      "offeredOptionCount": 0
+    },
+    {
       "profileId": "unizd-kroatistika-diplomski",
       "unitId": "unizd",
       "facultyLabel": "Sveučilište u Zadru",
@@ -2951,6 +2945,12 @@
     },
     {
       "profileId": "unizd-sociologija-zavrsni",
+      "unitId": "unizd",
+      "facultyLabel": "Sveučilište u Zadru",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "unizd-talijanistika-diplomski",
       "unitId": "unizd",
       "facultyLabel": "Sveučilište u Zadru",
       "offeredOptionCount": 0

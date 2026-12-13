@@ -27,8 +27,8 @@ Ukupno profila bez uzorka: **495/500**.
 
 - **alu-konzerviranje-diplomski** — 6 ponudjenih opcija
 - **alu-konzerviranje-seminarski** — 6 ponudjenih opcija
-- **alu-diplomski** — 2 ponudjenih opcija
 - **alu-kiparstvo-diplomski** — 2 ponudjenih opcija
+- **alu-diplomski** — 1 ponudjenih opcija
 - **alu-slikarstvo-diplomski** — 1 ponudjenih opcija
 - **alu-doktorski** — 0 ponudjenih opcija
 - **alu-grafika-diplomski** — 0 ponudjenih opcija
@@ -292,22 +292,22 @@ Ukupno profila bez uzorka: **495/500**.
 - **unizd-informacijske-zavrsni** — 4 ponudjenih opcija
 - **unizd-povijest-diplomski** — 4 ponudjenih opcija
 - **unizd-povijest-zavrsni** — 4 ponudjenih opcija
-- **unizd-filozofija-diplomski** — 3 ponudjenih opcija
-- **unizd-filozofija-zavrsni** — 3 ponudjenih opcija
 - **unizd-francuski-diplomski** — 3 ponudjenih opcija
-- **unizd-talijanistika-diplomski** — 3 ponudjenih opcija
 - **unizd-zdravstvo-diplomski** — 3 ponudjenih opcija
 - **unizd-zdravstvo-zavrsni** — 3 ponudjenih opcija
 - **unizd-anglistika-diplomski** — 0 ponudjenih opcija
 - **unizd-anglistika-zavrsni** — 0 ponudjenih opcija
 - **unizd-ekonomija-diplomski** — 0 ponudjenih opcija
 - **unizd-ekonomija-zavrsni** — 0 ponudjenih opcija
+- **unizd-filozofija-diplomski** — 0 ponudjenih opcija
+- **unizd-filozofija-zavrsni** — 0 ponudjenih opcija
 - **unizd-kroatistika-diplomski** — 0 ponudjenih opcija
 - **unizd-kroatistika-zavrsni** — 0 ponudjenih opcija
 - **unizd-lingvistika-diplomski** — 0 ponudjenih opcija
 - **unizd-lingvistika-zavrsni** — 0 ponudjenih opcija
 - **unizd-rusistika-diplomski** — 0 ponudjenih opcija
 - **unizd-sociologija-zavrsni** — 0 ponudjenih opcija
+- **unizd-talijanistika-diplomski** — 0 ponudjenih opcija
 
 ## Veleučilište Marko Marulić u Kninu (veleknin)
 
@@ -395,7 +395,7 @@ Ukupno profila bez uzorka: **495/500**.
 ## Fakultet elektrotehnike i računarstva (fer)
 
 - **fer-doktorski** — 5 ponudjenih opcija
-- **fer-zavrsni** — 5 ponudjenih opcija
+- **fer-zavrsni** — 3 ponudjenih opcija
 - **fer-seminarski** — 0 ponudjenih opcija
 
 ## Fakultet elektrotehnike, računarstva i informacijskih tehnologija Osijek (ferit)
@@ -487,11 +487,11 @@ Ukupno profila bez uzorka: **495/500**.
 ## Fakultet strojarstva i brodogradnje (fsb)
 
 - **fsb-opci-akademski-rad** — 5 ponudjenih opcija
-- **fsb-diplomski** — 4 ponudjenih opcija
 - **fsb-doktorski** — 4 ponudjenih opcija
 - **fsb-polimeri-seminarski** — 4 ponudjenih opcija
-- **fsb-zavrsni** — 4 ponudjenih opcija
+- **fsb-diplomski** — 3 ponudjenih opcija
 - **fsb-specijalisticki** — 3 ponudjenih opcija
+- **fsb-zavrsni** — 3 ponudjenih opcija
 
 ## Fakultet turizma i ruralnog razvoja u Pozegi (ftrr)
 
@@ -713,7 +713,7 @@ Ukupno profila bez uzorka: **495/500**.
 ## Arhitektonski fakultet (arh)
 
 - **arh-doktorski** — 4 ponudjenih opcija
-- **arh-diplomski** — 1 ponudjenih opcija
+- **arh-diplomski** — 0 ponudjenih opcija
 - **dizajn-diplomski** — 0 ponudjenih opcija
 
 ## Edukacijsko-rehabilitacijski fakultet (erf)

@@ -6894,7 +6894,7 @@
     },
     "facts": [
       "Font Times New Roman ili Arial veličine 12, prored 1,5 i poravnanje justified navedeni su kao specifikacija oblikovanja (advisory).",
-      "Margine: lijeva 2,5 cm, ostale 2 cm (advisory).",
+      "Katedra za preradu polimera navodi lijevu marginu od 2,5 cm, a ostale od 2 cm. Za svoj studij provjerite margine svake sekcije u predlošku FSB-a.",
       "Numeracija stranica je izrijekom neobavezna ('Stranice se mogu obrojčavati prema želji').",
       "Obavezne cjeline: sažetak, ključne riječi, uvod, zaključak, popis literature (imperativno u izvoru, ali izvor je autorski od jedne Katedre pa ostaje advisory).",
       "Citiranje je numericko u uglatim zagradama [1] (IEEE-slicno, advisory)."
@@ -7077,7 +7077,7 @@
     },
     "facts": [
       "Font Times New Roman ili Arial veličine 12, prored 1,5 i poravnanje justified navedeni su kao specifikacija oblikovanja (advisory).",
-      "Margine: lijeva 2,5 cm, ostale 2 cm (advisory).",
+      "Katedra za preradu polimera navodi lijevu marginu od 2,5 cm, a ostale od 2 cm. Za svoj studij provjerite margine svake sekcije u predlošku FSB-a.",
       "Numeracija stranica je izrijekom neobavezna ('Stranice se mogu obrojčavati prema želji').",
       "Iste Upute izrijekom vrijede i za završni (i seminarski) rad.",
       "Citiranje je numericko u uglatim zagradama [1] (IEEE-slicno, advisory)."
@@ -7172,13 +7172,13 @@
       "recommendedCitation": "custom"
     },
     "facts": [
-      "Stranica mora biti A4 formata (imperativ, scored).",
-      "Sve stranice osim iznimki moraju biti numerirane, a stranica s uvodom počinje brojem 1 (imperativ, scored).",
+      "Stranica mora biti A4 formata (uputa ZEMRIS-a bez bodovanja).",
+      "Sve stranice osim iznimki moraju biti numerirane, a stranica s uvodom počinje brojem 1 (uputa ZEMRIS-a bez bodovanja).",
       "Font Times New Roman veličine 12, prored 1 do 1,4 i margine 2,5 do 3 cm formulirani su kao preporuke (advisory).",
       "Tekst se poravnava obostrano (justify).",
       "Citiranje je numericko, u uglatim zagradama [x] (advisory, IEEE-slicno)."
     ],
-    "note": "Iz Uputa za izradu diplomskog rada (FER ZEMRIS, 2013). Dokument je autorski (nastavnik/zavod) pa je authority general, ne faculty-wide pravilnik. Scored su samo imperativna, verbatim potvrđena pravila: A4 i numeracija stranica. Font, veličina, prored, margine, citiranje i cjeline su preporuke ili rasponi -> advisory. Doktorski nije pokriven (dokument izrijekom isključuje disertaciju). Izvor je osobna stranica nastavnika (ZEMRIS), ispod katedra-razine; sva pravila advisory dok se ne nadje faculty-wide izvor.",
+    "note": "Autorske upute ZEMRIS-a iz 2013. odnose se na diplomske i uz prilagodbu završne radove. Profil prikazuje preporuke bez bodovanja. Za prored i rubove upute dopuštaju različite vrijednosti.",
     "sources": [
       {
         "title": "Upute za izradu diplomskog rada (FER, ZEMRIS, 2013)",
@@ -7267,12 +7267,12 @@
       "recommendedCitation": "custom"
     },
     "facts": [
-      "Stranica mora biti A4 formata (imperativ, scored).",
-      "Sve stranice osim iznimki moraju biti numerirane, a stranica s uvodom počinje brojem 1 (imperativ, scored).",
+      "Stranica mora biti A4 formata (uputa ZEMRIS-a bez bodovanja).",
+      "Sve stranice osim iznimki moraju biti numerirane, a stranica s uvodom počinje brojem 1 (uputa ZEMRIS-a bez bodovanja).",
       "Font Times New Roman veličine 12, prored 1 do 1,4 i margine 2,5 do 3 cm formulirani su kao preporuke (advisory).",
       "Dokument izrijekom vrijedi i za završne radove uz manje razlike."
     ],
-    "note": "Iste Upute (FER ZEMRIS, 2013) izrijekom vrijede i za završne radove i seminare (uz neke razlike), ne i za disertaciju. Scored samo A4 i numeracija stranica; ostalo advisory. Authority general (autorski dokument nastavnika/zavoda, ne faculty-wide pravilnik). Izvor je osobna stranica nastavnika (ZEMRIS), ispod katedra-razine; sva pravila advisory dok se ne nadje faculty-wide izvor.",
+    "note": "Autorske upute ZEMRIS-a iz 2013. odnose se na diplomske i uz prilagodbu završne radove. Profil prikazuje preporuke bez bodovanja. Za prored i rubove upute dopuštaju različite vrijednosti.",
     "sources": [
       {
         "title": "Upute za izradu diplomskog rada (FER, ZEMRIS, 2013)",
@@ -10709,10 +10709,8 @@
       ]
     },
     "facts": [
-      "Diplomski rad obvezno sadrži uvodni istraživački dio (knjizica A4 ili A3), diplomski projekt (izlozbeni poster A0 i četiri primjerka knjizice A3) i digitalni medij (imperativ).",
-      "Knjizica A3 obvezno sadrži naslovnu stranicu, sadržaj, pisani dio s obrazlozenjem projekta, tehničkim pokazateljima i literaturom/izvorima te nacrte i graficke priloge (imperativ, scored: sadržaj i obvezne cjeline).",
-      "Rad je projektantski/planerski (poster A0, knjizice A3), a ne klasicni tekstualni dokument, pa Pravilnik ne propisuje font, veličinu slova, prored, margine, numeraciju stranica ni stil citiranja.",
-      "Format je A3/A0 (ne A4) pa se ne boduje standardnom A4 provjerom (advisory)."
+      "Za knjižicu uvodnog istraživanja dopušten je A4 ili A3. Knjižica projekta ima format A3. Provjerite posebne zahtjeve za plakate prije predaje.",
+      "Knjizica A3 obvezno sadrži naslovnu stranicu, sadržaj, pisani dio s obrazlozenjem projekta, tehničkim pokazateljima i literaturom/izvorima te nacrte i graficke priloge (imperativ, scored: sadržaj i obvezne cjeline)."
     ],
     "note": "Iz obvezujuceg Pravilnika o diplomskom radu (AF, 2013). Diplomski rad na studiju arhitekture i urbanizma je projekt, pa su scored samo imperativna sadržajna pravila iz čl. 16.: obvezan Sadržaj i obvezne cjeline pisanog dijela. Nema fakultetski propisanog fonta, margina, prореda, numeracije ni citatnog stila. VAZNO za ljudski pregled: (1) authority je binding jer je izvor Pravilnik, pa obvezujuca pravila prije objave trebaju drugog odobravatelja (reviewedBy je zasad null); (2) required-sections su prilagodjene projektnoj knjizici (naslovnica, sadržaj, pisani dio, literatura) pa mogu davati false-negative na klasicnom tekstualnom .docx; (3) program Dizajn (isti fakultet) može imati vlastite upute za zavrsni/diplomski rad koje nisu pronadjene kao službeni PDF.",
     "sources": [
@@ -11280,11 +11278,17 @@
       "paperSizes": [
         "A4"
       ],
-      "pageMin": 50
+      "pageMin": 50,
+      "coverMarginsCm": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      }
     },
     "facts": [
       "Rad treba biti ispisan na papiru A4 i sadržavati najmanje 50 stranica teksta (imperativ).",
-      "Postavke stranice: Times New Roman 12, prored 1,5, margine 2,5 cm (imperativ).",
+      "Tijelo rada ima margine 2,5 cm, Times New Roman 12 pt i prored 1,5. Zasebna naslovnica ima margine 3 cm.",
       "Numeriraju se sve stranice od uvoda do kraja rada, broj u donjem desnom uglu (imperativ).",
       "Rad mora sadržavati naslovnicu, sažetak s ključnim riječima, sadržaj, tekst (uvod), zaključak, popis literature i životopis (imperativ).",
       "Citira se prema pravilima casopisa Obnovljeni zivot, harvardski način po standardu APA (imperativ)."
@@ -11428,11 +11432,17 @@
       "paperSizes": [
         "A4"
       ],
-      "pageMin": 30
+      "pageMin": 30,
+      "coverMarginsCm": {
+        "top": 3,
+        "right": 3,
+        "bottom": 3,
+        "left": 3
+      }
     },
     "facts": [
       "Rad treba biti ispisan na papiru A4 i sadržavati najmanje 30 stranica teksta (imperativ).",
-      "Postavke stranice: Times New Roman 12, prored 1,5, margine 2,5 cm (imperativ).",
+      "Tijelo rada ima margine 2,5 cm, Times New Roman 12 pt i prored 1,5. Zasebna naslovnica ima margine 3 cm.",
       "Numeriraju se sve stranice od uvoda do kraja rada, broj u donjem desnom uglu (imperativ).",
       "Rad mora sadržavati naslovnicu, sažetak s ključnim riječima, sadržaj, tekst (uvod), zaključak, popis literature i životopis (imperativ).",
       "Citira se prema pravilima casopisa Obnovljeni zivot, harvardski način po standardu APA (imperativ)."
@@ -39797,8 +39807,11 @@
         }
       ]
     },
-    "facts": [],
-    "note": "Primjena proreda i opsega ovisi o propisu koji vrijedi za godinu upisa. Do provjere prijelaznih odredbi Lekta izostavlja ta dva zahtjeva.",
+    "facts": [
+      "Pravilnik za 2026./27. u Prilogu II. za završni rad navodi prored 1,5 i najviše 40 stranica.",
+      "Za upis prije 1. listopada 2023. provjerite pravila pri upisu. Ako ste ponavljali godinu, mirovali ili promijenili program, provjerite primjenu članaka 61. i 62."
+    ],
+    "note": "Bez podatka o primjenjivom programu Lekta ne boduje opseg ni prored i ne nudi automatsku izmjenu proreda.",
     "sources": [
       {
         "title": "Pravilnik o studiranju iz 2026., članci 61. i 64. te Prilog II",
@@ -45078,18 +45091,23 @@
       },
       "marginsMinimum": true,
       "requirePageNumbers": true,
-      "recommendedCitation": "chicago-notes"
+      "recommendedCitation": "chicago-notes",
+      "marginsMaximum": 3.5
     },
     "sources": [
       {
         "title": "Diplomski sveučilišni studij Protestantska teologija",
         "url": "https://mvi.unizg.hr/studiji/diplomski-sveucilisni-studij-protestantska-teologija/"
+      },
+      {
+        "title": "Upute za pismene radove, odjeljak Format",
+        "url": "https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx"
       }
     ],
     "sourceHierarchy": [
       "Diplomski sveučilišni studij Protestantska teologija"
     ],
-    "note": "Službena stranica potvrđuje diplomski studij Protestantska teologija i diplomski rad. Zbog nesklada o opsegu između trenutačne stranice i starijih uputa nema bodovanih pravila.",
+    "note": "Upute Centra za pismene radove vrijede i za ovaj rad odlukom vlasnika od 9. prosinca 2026. Profil provjerava donju i gornju granicu svih četiriju rubova, od 2,5 do 3,5 cm.",
     "normativeScope": [
       "format papira A4",
       "obostrano poravnanje",
@@ -45136,18 +45154,23 @@
       },
       "marginsMinimum": true,
       "requirePageNumbers": true,
-      "recommendedCitation": "chicago-notes"
+      "recommendedCitation": "chicago-notes",
+      "marginsMaximum": 3.5
     },
     "sources": [
       {
         "title": "Prijediplomski sveučilišni studij Protestantska teologija",
         "url": "https://mvi.unizg.hr/studiji/prijediplomski-sveucilisni-studij-protestantska-teologija/"
+      },
+      {
+        "title": "Upute za pismene radove, odjeljak Format",
+        "url": "https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx"
       }
     ],
     "sourceHierarchy": [
       "Prijediplomski sveučilišni studij Protestantska teologija"
     ],
-    "note": "Službena stranica potvrđuje prijediplomski studij Protestantska teologija i bakalaurski rad. Ovaj unos povezuje program i vrstu rada; nema bodovanih pravila.",
+    "note": "Upute Centra za pismene radove vrijede i za ovaj rad odlukom vlasnika od 9. prosinca 2026. Profil provjerava donju i gornju granicu svih četiriju rubova, od 2,5 do 3,5 cm.",
     "normativeScope": [
       "format papira A4",
       "obostrano poravnanje",
@@ -46329,7 +46352,7 @@
       ]
     },
     "facts": [],
-    "note": "Opseg: kolegij Seminar (stranica kolegija na fer.unizg.hr), ne faculty-wide pravilnik; razina studija nije potvrdjena stranicom (postoji i seminar_dipl, nedostupan). Oblikovanje (font, margine, prored) nije propisano jer se rad pise \"prema zadanom predlosku\" koji stranica ne sadrzi. Stil citiranja (autor, godina u zagradi) nije kodiran jer nema odgovarajuceg checkId stila.",
+    "note": "Stranica kolegija Seminar upućuje na zadani predložak i povezuje datoteke za Word i LaTeX. Sadržaj predložaka i razinu studija treba zasebno potvrditi.",
     "sources": [
       {
         "title": "Upute za pisanje seminara (FER, kolegij Seminar)",
@@ -49665,11 +49688,17 @@
       },
       "marginsMinimum": true,
       "requirePageNumbers": true,
-      "recommendedCitation": "chicago-notes"
+      "recommendedCitation": "chicago-notes",
+      "marginsMaximum": 3.5
     },
     "facts": [],
-    "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Izvor mvi-upute-pismeni-radovi-2025 vrijedi za SVE pismene radove Centra, pa i seminarske (\"obvezujuće za sve pismene radove koje će studenti Centra ubuduće predavati\"); dokument ne imenuje vrstu rada. Izvor je u registru od integracije grane val 1 st-du. Font, velicina i citatni stil su u izvoru preporuka; po odluci vlasnika boduju se kao obveza (nota pravila). Margine 2,5 do 3,5 cm: bodovana je donja granica (marginsMinimum), kao kod mvi-diplomski.",
-    "sources": [],
+    "note": "Upute Centra za pismene radove vrijede i za ovaj rad odlukom vlasnika od 9. prosinca 2026. Profil provjerava donju i gornju granicu svih četiriju rubova, od 2,5 do 3,5 cm.",
+    "sources": [
+      {
+        "title": "Upute za pismene radove, odjeljak Format",
+        "url": "https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx"
+      }
+    ],
     "sourceHierarchy": [
       "Upute za izradu pismenih radova (Prototip pismenog rada, MVI, 2025)"
     ],

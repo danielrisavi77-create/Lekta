@@ -146,6 +146,10 @@ function describeTarget(fixerId: string, params: Record<string, unknown>): strin
   if (fixerId === 'margins-fixer') {
     const m = params as Record<string, unknown>;
     const parts = ['top', 'right', 'bottom', 'left'].map((k) => (m[k] == null ? '?' : num(m[k])));
+    if (m.minimum === true && typeof m.maximum === 'number') {
+      const lower = new Set(parts).size === 1 ? parts[0] : parts.join(' / ') + ' (gore/desno/dolje/lijevo)';
+      return `od ${lower} do ${num(m.maximum)} cm`;
+    }
     // Propis "najmanje X cm": strane iznad najmanje vrijednosti se ne diraju.
     return `${m.minimum === true ? 'najmanje ' : ''}${parts.join(' / ')} cm (gore/desno/dolje/lijevo)`;
   }

@@ -337,7 +337,7 @@
     {
       "ruleId": "algebra-diplomski--font",
       "checkId": "font",
-      "label": "Font (predlozak, currency-rizik)",
+      "label": "Font · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "font-fixer",
       "recommended": true,
@@ -350,7 +350,7 @@
     {
       "ruleId": "algebra-diplomski--font-size",
       "checkId": "font-size",
-      "label": "Velicina slova (predlozak, currency-rizik)",
+      "label": "Velicina slova · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "font-fixer",
       "recommended": true,
@@ -363,7 +363,7 @@
     {
       "ruleId": "algebra-diplomski--line-spacing",
       "checkId": "line-spacing",
-      "label": "Prored (predlozak, currency-rizik)",
+      "label": "Prored · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "line-spacing-fixer",
       "recommended": true,
@@ -374,7 +374,7 @@
     {
       "ruleId": "algebra-diplomski--justify",
       "checkId": "justify",
-      "label": "Poravnanje (predlozak, currency-rizik)",
+      "label": "Poravnanje · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "alignment-fixer",
       "recommended": true,
@@ -385,7 +385,7 @@
     {
       "ruleId": "algebra-diplomski--paper-size",
       "checkId": "paper-size",
-      "label": "Format papira A4 (predlozak, currency-rizik)",
+      "label": "Format papira A4 · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "paper-size-fixer",
       "recommended": true,
@@ -396,7 +396,7 @@
     {
       "ruleId": "algebra-diplomski--margins",
       "checkId": "margins",
-      "label": "Margine (predlozak, currency-rizik)",
+      "label": "Margine · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "margins-fixer",
       "recommended": true,
@@ -414,7 +414,7 @@
     {
       "ruleId": "algebra-diplomski-odnosi-s-javnoscu--font",
       "checkId": "font",
-      "label": "Font (predlozak, currency-rizik)",
+      "label": "Font · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "font-fixer",
       "recommended": true,
@@ -427,7 +427,7 @@
     {
       "ruleId": "algebra-diplomski-odnosi-s-javnoscu--font-size",
       "checkId": "font-size",
-      "label": "Velicina slova (predlozak, currency-rizik)",
+      "label": "Velicina slova · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "font-fixer",
       "recommended": true,
@@ -440,7 +440,7 @@
     {
       "ruleId": "algebra-diplomski-odnosi-s-javnoscu--line-spacing",
       "checkId": "line-spacing",
-      "label": "Prored (predlozak, currency-rizik)",
+      "label": "Prored · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "line-spacing-fixer",
       "recommended": true,
@@ -451,7 +451,7 @@
     {
       "ruleId": "algebra-diplomski-odnosi-s-javnoscu--justify",
       "checkId": "justify",
-      "label": "Poravnanje (predlozak, currency-rizik)",
+      "label": "Poravnanje · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "alignment-fixer",
       "recommended": true,
@@ -462,7 +462,7 @@
     {
       "ruleId": "algebra-diplomski-odnosi-s-javnoscu--paper-size",
       "checkId": "paper-size",
-      "label": "Format papira A4 (predlozak, currency-rizik)",
+      "label": "Format papira A4 · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "paper-size-fixer",
       "recommended": true,
@@ -473,7 +473,7 @@
     {
       "ruleId": "algebra-diplomski-odnosi-s-javnoscu--margins",
       "checkId": "margins",
-      "label": "Margine (predlozak, currency-rizik)",
+      "label": "Margine · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "margins-fixer",
       "recommended": true,
@@ -491,7 +491,7 @@
     {
       "ruleId": "algebra-specijalisticki--font",
       "checkId": "font",
-      "label": "Font (predlozak, currency-rizik)",
+      "label": "Font · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "font-fixer",
       "recommended": true,
@@ -504,7 +504,7 @@
     {
       "ruleId": "algebra-specijalisticki--font-size",
       "checkId": "font-size",
-      "label": "Velicina slova (predlozak, currency-rizik)",
+      "label": "Velicina slova · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "font-fixer",
       "recommended": true,
@@ -517,7 +517,7 @@
     {
       "ruleId": "algebra-specijalisticki--line-spacing",
       "checkId": "line-spacing",
-      "label": "Prored (predlozak, currency-rizik)",
+      "label": "Prored · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "line-spacing-fixer",
       "recommended": true,
@@ -528,7 +528,7 @@
     {
       "ruleId": "algebra-specijalisticki--justify",
       "checkId": "justify",
-      "label": "Poravnanje (predlozak, currency-rizik)",
+      "label": "Poravnanje · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "alignment-fixer",
       "recommended": true,
@@ -539,7 +539,7 @@
     {
       "ruleId": "algebra-specijalisticki--paper-size",
       "checkId": "paper-size",
-      "label": "Format papira A4 (predlozak, currency-rizik)",
+      "label": "Format papira A4 · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "paper-size-fixer",
       "recommended": true,
@@ -550,7 +550,7 @@
     {
       "ruleId": "algebra-specijalisticki--margins",
       "checkId": "margins",
-      "label": "Margine (predlozak, currency-rizik)",
+      "label": "Margine · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "margins-fixer",
       "recommended": true,
@@ -568,7 +568,7 @@
     {
       "ruleId": "algebra-zavrsni--font",
       "checkId": "font",
-      "label": "Font (predlozak, currency-rizik)",
+      "label": "Font · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "font-fixer",
       "recommended": true,
@@ -581,7 +581,7 @@
     {
       "ruleId": "algebra-zavrsni--font-size",
       "checkId": "font-size",
-      "label": "Velicina slova (predlozak, currency-rizik)",
+      "label": "Velicina slova · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "font-fixer",
       "recommended": true,
@@ -594,7 +594,7 @@
     {
       "ruleId": "algebra-zavrsni--line-spacing",
       "checkId": "line-spacing",
-      "label": "Prored (predlozak, currency-rizik)",
+      "label": "Prored · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "line-spacing-fixer",
       "recommended": true,
@@ -605,7 +605,7 @@
     {
       "ruleId": "algebra-zavrsni--justify",
       "checkId": "justify",
-      "label": "Poravnanje (predlozak, currency-rizik)",
+      "label": "Poravnanje · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "alignment-fixer",
       "recommended": true,
@@ -616,7 +616,7 @@
     {
       "ruleId": "algebra-zavrsni--paper-size",
       "checkId": "paper-size",
-      "label": "Format papira A4 (predlozak, currency-rizik)",
+      "label": "Format papira A4 · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "paper-size-fixer",
       "recommended": true,
@@ -627,7 +627,7 @@
     {
       "ruleId": "algebra-zavrsni--margins",
       "checkId": "margins",
-      "label": "Margine (predlozak, currency-rizik)",
+      "label": "Margine · samo ako koristite diplomski predložak iz 2017.",
       "status": "advisory",
       "fixerId": "margins-fixer",
       "recommended": true,
@@ -645,7 +645,7 @@
     {
       "ruleId": "alu-diplomski--font-size",
       "checkId": "font-size",
-      "label": "Velicina slova (pisano obrazlozenje)",
+      "label": "Veličina slova samo za pisano obrazloženje na Slikarskom odsjeku",
       "status": "advisory",
       "fixerId": "font-fixer",
       "recommended": true,
@@ -653,17 +653,6 @@
         12
       ],
       "sourcePage": "Clanak 32. (Slikarski odsjek)",
-      "lastVerified": "2026-07-02"
-    },
-    {
-      "ruleId": "alu-diplomski--paper-size",
-      "checkId": "paper-size",
-      "label": "Format papira (pisano obrazlozenje)",
-      "status": "advisory",
-      "fixerId": "paper-size-fixer",
-      "recommended": true,
-      "value": "A4",
-      "sourcePage": "Clanak 39. (Kiparski odsjek)",
       "lastVerified": "2026-07-02"
     }
   ],
@@ -1003,19 +992,6 @@
         "Times New Roman"
       ],
       "sourcePage": "Prilog 3 (naslovnica), str. 9-10 PDF-a"
-    }
-  ],
-  "arh-diplomski": [
-    {
-      "ruleId": "arh-diplomski--paper-size",
-      "checkId": "paper-size",
-      "label": "Format knjizice (A3) i izlozbenog postera (A0)",
-      "status": "advisory",
-      "fixerId": "paper-size-fixer",
-      "recommended": true,
-      "value": "A3",
-      "sourcePage": "clanak 16.",
-      "lastVerified": "2026-07-02"
     }
   ],
   "arh-doktorski": [
@@ -3519,33 +3495,6 @@
       ],
       "sourcePage": "odjeljak 3.3. Tekst poglavlja",
       "lastVerified": "2026-07-02"
-    },
-    {
-      "ruleId": "fer-diplomski--line-spacing",
-      "checkId": "line-spacing",
-      "label": "Prored",
-      "status": "advisory",
-      "fixerId": "line-spacing-fixer",
-      "recommended": true,
-      "value": 1.2,
-      "sourcePage": "odjeljak 3.3. Tekst poglavlja",
-      "lastVerified": "2026-07-02"
-    },
-    {
-      "ruleId": "fer-diplomski--margins",
-      "checkId": "margins",
-      "label": "Margine",
-      "status": "advisory",
-      "fixerId": "margins-fixer",
-      "recommended": true,
-      "value": {
-        "top": 2.5,
-        "bottom": 2.5,
-        "left": 3,
-        "right": 2.5
-      },
-      "sourcePage": "odjeljak 3.1. Format stranice",
-      "lastVerified": "2026-07-02"
     }
   ],
   "fer-doktorski": [
@@ -3639,33 +3588,6 @@
         12
       ],
       "sourcePage": "odjeljak 3.3. Tekst poglavlja",
-      "lastVerified": "2026-07-02"
-    },
-    {
-      "ruleId": "fer-zavrsni--line-spacing",
-      "checkId": "line-spacing",
-      "label": "Prored",
-      "status": "advisory",
-      "fixerId": "line-spacing-fixer",
-      "recommended": true,
-      "value": 1.2,
-      "sourcePage": "odjeljak 3.3. Tekst poglavlja",
-      "lastVerified": "2026-07-02"
-    },
-    {
-      "ruleId": "fer-zavrsni--margins",
-      "checkId": "margins",
-      "label": "Margine",
-      "status": "advisory",
-      "fixerId": "margins-fixer",
-      "recommended": true,
-      "value": {
-        "top": 2.5,
-        "bottom": 2.5,
-        "left": 3,
-        "right": 2.5
-      },
-      "sourcePage": "odjeljak 3.1. Format stranice",
       "lastVerified": "2026-07-02"
     }
   ],
@@ -9603,7 +9525,7 @@
     {
       "ruleId": "fsb-diplomski--font-size",
       "checkId": "font-size",
-      "label": "Velicina slova",
+      "label": "Velicina slova · Katedra za preradu polimera",
       "status": "advisory",
       "fixerId": "font-fixer",
       "recommended": true,
@@ -9616,7 +9538,7 @@
     {
       "ruleId": "fsb-diplomski--font",
       "checkId": "font",
-      "label": "Vrsta slova",
+      "label": "Vrsta slova · Katedra za preradu polimera",
       "status": "advisory",
       "fixerId": "font-fixer",
       "recommended": true,
@@ -9630,28 +9552,12 @@
     {
       "ruleId": "fsb-diplomski--line-spacing",
       "checkId": "line-spacing",
-      "label": "Prored",
+      "label": "Prored · Katedra za preradu polimera",
       "status": "advisory",
       "fixerId": "line-spacing-fixer",
       "recommended": true,
       "value": 1.5,
       "sourcePage": "odjeljak Fontovi",
-      "lastVerified": "2026-07-02"
-    },
-    {
-      "ruleId": "fsb-diplomski--margins",
-      "checkId": "margins",
-      "label": "Margine",
-      "status": "advisory",
-      "fixerId": "margins-fixer",
-      "recommended": true,
-      "value": {
-        "top": 2,
-        "bottom": 2,
-        "left": 2.5,
-        "right": 2
-      },
-      "sourcePage": "odjeljak Obrojcavanje stranica, margine",
       "lastVerified": "2026-07-02"
     }
   ],
@@ -9701,7 +9607,7 @@
     {
       "ruleId": "fsb-opci-akademski-rad--font",
       "checkId": "font",
-      "label": "Font (preporuka)",
+      "label": "Font · Katedra za preradu polimera",
       "status": "advisory",
       "fixerId": "font-fixer",
       "recommended": true,
@@ -9715,7 +9621,7 @@
     {
       "ruleId": "fsb-opci-akademski-rad--font-size",
       "checkId": "font-size",
-      "label": "Velicina slova (preporuka)",
+      "label": "Velicina slova · Katedra za preradu polimera",
       "status": "advisory",
       "fixerId": "font-fixer",
       "recommended": true,
@@ -9728,7 +9634,7 @@
     {
       "ruleId": "fsb-opci-akademski-rad--line-spacing",
       "checkId": "line-spacing",
-      "label": "Prored (preporuka)",
+      "label": "Prored · Katedra za preradu polimera",
       "status": "advisory",
       "fixerId": "line-spacing-fixer",
       "recommended": true,
@@ -9739,7 +9645,7 @@
     {
       "ruleId": "fsb-opci-akademski-rad--justify",
       "checkId": "justify",
-      "label": "Poravnanje (preporuka)",
+      "label": "Poravnanje · Katedra za preradu polimera",
       "status": "advisory",
       "fixerId": "alignment-fixer",
       "recommended": true,
@@ -9750,7 +9656,7 @@
     {
       "ruleId": "fsb-opci-akademski-rad--margins",
       "checkId": "margins",
-      "label": "Margine (lijeva 2,5cm) (preporuka)",
+      "label": "Margine · Katedra za preradu polimera",
       "status": "advisory",
       "fixerId": "margins-fixer",
       "recommended": true,
@@ -9842,7 +9748,7 @@
     {
       "ruleId": "fsb-zavrsni--font-size",
       "checkId": "font-size",
-      "label": "Velicina slova",
+      "label": "Velicina slova · Katedra za preradu polimera",
       "status": "advisory",
       "fixerId": "font-fixer",
       "recommended": true,
@@ -9855,7 +9761,7 @@
     {
       "ruleId": "fsb-zavrsni--font",
       "checkId": "font",
-      "label": "Vrsta slova",
+      "label": "Vrsta slova · Katedra za preradu polimera",
       "status": "advisory",
       "fixerId": "font-fixer",
       "recommended": true,
@@ -9869,28 +9775,12 @@
     {
       "ruleId": "fsb-zavrsni--line-spacing",
       "checkId": "line-spacing",
-      "label": "Prored",
+      "label": "Prored · Katedra za preradu polimera",
       "status": "advisory",
       "fixerId": "line-spacing-fixer",
       "recommended": true,
       "value": 1.5,
       "sourcePage": "odjeljak Fontovi",
-      "lastVerified": "2026-07-02"
-    },
-    {
-      "ruleId": "fsb-zavrsni--margins",
-      "checkId": "margins",
-      "label": "Margine",
-      "status": "advisory",
-      "fixerId": "margins-fixer",
-      "recommended": true,
-      "value": {
-        "top": 2,
-        "bottom": 2,
-        "left": 2.5,
-        "right": 2
-      },
-      "sourcePage": "odjeljak Obrojcavanje stranica, margine",
       "lastVerified": "2026-07-02"
     }
   ],
@@ -13631,7 +13521,7 @@
     {
       "ruleId": "mvi-diplomski--margins",
       "checkId": "margins",
-      "label": "Margine (najmanje 2,5 cm; izvor ima i gornju granicu 3,5 cm)",
+      "label": "Margine od 2,5 do 3,5 cm",
       "status": "verified",
       "fixerId": "margins-fixer",
       "autoFixable": true,
@@ -13683,7 +13573,7 @@
     {
       "ruleId": "mvi-prijediplomski--margins",
       "checkId": "margins",
-      "label": "Margine (najmanje 2,5 cm; izvor ima i gornju granicu 3,5 cm)",
+      "label": "Margine od 2,5 do 3,5 cm",
       "status": "verified",
       "fixerId": "margins-fixer",
       "autoFixable": true,
@@ -13735,7 +13625,7 @@
     {
       "ruleId": "mvi-seminarski--margins",
       "checkId": "margins",
-      "label": "Margine (najmanje 2,5 cm; izvor ima i gornju granicu 3,5 cm)",
+      "label": "Margine od 2,5 do 3,5 cm",
       "status": "verified",
       "fixerId": "margins-fixer",
       "autoFixable": true,
@@ -19553,84 +19443,6 @@
       "lastVerified": "2026-07-28"
     }
   ],
-  "unizd-filozofija-diplomski": [
-    {
-      "ruleId": "unizd-filozofija-diplomski--font",
-      "checkId": "font",
-      "label": "Font (preporuka)",
-      "status": "advisory",
-      "fixerId": "font-fixer",
-      "recommended": true,
-      "value": [
-        "Times New Roman"
-      ],
-      "sourcePage": "Preporuke Strucnog vijeca (diplomski)",
-      "lastVerified": "2026-07-28"
-    },
-    {
-      "ruleId": "unizd-filozofija-diplomski--font-size",
-      "checkId": "font-size",
-      "label": "Velicina slova (preporuka)",
-      "status": "advisory",
-      "fixerId": "font-fixer",
-      "recommended": true,
-      "value": [
-        12
-      ],
-      "sourcePage": "Preporuke Strucnog vijeca (diplomski)",
-      "lastVerified": "2026-07-28"
-    },
-    {
-      "ruleId": "unizd-filozofija-diplomski--line-spacing",
-      "checkId": "line-spacing",
-      "label": "Prored (preporuka)",
-      "status": "advisory",
-      "fixerId": "line-spacing-fixer",
-      "recommended": true,
-      "value": 1.5,
-      "sourcePage": "Preporuke Strucnog vijeca (diplomski)",
-      "lastVerified": "2026-07-28"
-    }
-  ],
-  "unizd-filozofija-zavrsni": [
-    {
-      "ruleId": "unizd-filozofija-zavrsni--font",
-      "checkId": "font",
-      "label": "Font (preporuka)",
-      "status": "advisory",
-      "fixerId": "font-fixer",
-      "recommended": true,
-      "value": [
-        "Times New Roman"
-      ],
-      "sourcePage": "Preporuke Strucnog vijeca (zavrsni)",
-      "lastVerified": "2026-07-28"
-    },
-    {
-      "ruleId": "unizd-filozofija-zavrsni--font-size",
-      "checkId": "font-size",
-      "label": "Velicina slova (preporuka)",
-      "status": "advisory",
-      "fixerId": "font-fixer",
-      "recommended": true,
-      "value": [
-        12
-      ],
-      "sourcePage": "Preporuke Strucnog vijeca (zavrsni)",
-      "lastVerified": "2026-07-28"
-    },
-    {
-      "ruleId": "unizd-filozofija-zavrsni--line-spacing",
-      "checkId": "line-spacing",
-      "label": "Prored (preporuka)",
-      "status": "advisory",
-      "fixerId": "line-spacing-fixer",
-      "recommended": true,
-      "value": 1.5,
-      "sourcePage": "Preporuke Strucnog vijeca (zavrsni)",
-      "lastVerified": "2026-07-28"
-    }
-  ],
   "unizd-francuski-diplomski": [
     {
       "ruleId": "unizd-francuski-diplomski--font",
@@ -20827,45 +20639,6 @@
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
       "sourcePage": "Odjeljak 5, \"Upute za pisanje diplomskoga rada\"",
-      "lastVerified": "2026-07-28"
-    }
-  ],
-  "unizd-talijanistika-diplomski": [
-    {
-      "ruleId": "unizd-talijanistika-diplomski--font",
-      "checkId": "font",
-      "label": "Font (preporuka)",
-      "status": "advisory",
-      "fixerId": "font-fixer",
-      "recommended": true,
-      "value": [
-        "Times New Roman"
-      ],
-      "sourcePage": "Stranica \"diplomski-rad\"",
-      "lastVerified": "2026-07-28"
-    },
-    {
-      "ruleId": "unizd-talijanistika-diplomski--font-size",
-      "checkId": "font-size",
-      "label": "Velicina slova (preporuka)",
-      "status": "advisory",
-      "fixerId": "font-fixer",
-      "recommended": true,
-      "value": [
-        12
-      ],
-      "sourcePage": "Stranica \"diplomski-rad\"",
-      "lastVerified": "2026-07-28"
-    },
-    {
-      "ruleId": "unizd-talijanistika-diplomski--line-spacing",
-      "checkId": "line-spacing",
-      "label": "Prored (preporuka)",
-      "status": "advisory",
-      "fixerId": "line-spacing-fixer",
-      "recommended": true,
-      "value": 1.5,
-      "sourcePage": "Stranica \"diplomski-rad\"",
       "lastVerified": "2026-07-28"
     }
   ],

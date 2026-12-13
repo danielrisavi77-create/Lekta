@@ -113,7 +113,8 @@ function readAxis(rules: EffectiveRules, checkId: BoundCheckId): unknown {
       if (rules.checkMargins === false) return undefined;
       const sides = rules.margins;
       if (sides == null) return undefined;
-      return { ...(sides as Record<string, unknown>), minimum: rules.marginsMinimum === true };
+      return { ...(sides as Record<string, unknown>), minimum: rules.marginsMinimum === true,
+        ...(rules.marginsMaximum != null ? { maximum: rules.marginsMaximum } : {}) };
     }
     case 'justify':
       // analyze-docx: boduje se samo uz `checkJustify !== false && profile.justify`.

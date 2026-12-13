@@ -120,15 +120,20 @@ export function buildAllRepairableItems(input: RepairAssemblyInput): RepairableI
   const sections = r?.details?.sections;
   const end = sections?.[0]?.paragraphIndex;
   // Kod posebnih službenih rubova bez razdvojene naslovnice nema sigurnog zajedničkog zahvata.
-  const protectShared = template?.status === 'verified' && template.provenance?.status === 'official'
-    && template.unitId === unit && (template.level === null || template.level === level)
-    && template.marginsCm && !(sections?.length > 1 && end > 0 && end <= TITLE_PAGE_MAX_PARAGRAPHS);
+  const sameTemplate = template?.status === 'verified' && template.provenance?.status === 'official'
+    && template.unitId === unit && (template.level === null || template.level === level);
+  // Sastavljeni profil nosi iznimku i kada predložak još nije učitan.
+  const officialMargins: Record<string, number> | undefined = sameTemplate ? template.marginsCm :
+    (!template && (!profile?.selection?.workType || profile.selection.workType === level) ? profile?.coverMarginsCm : undefined);
+  const protectShared = !!officialMargins && !(sections?.length > 1 && end > 0 && end <= TITLE_PAGE_MAX_PARAGRAPHS);
   const items = buildRepairableItems(r?.checks || [], profile, entries, includeNonViolated ? { includeNonViolated: true } : {});
   return [
     ...items.filter((item) => item.fixerId !== 'margins-fixer' || !protectShared ||
-      !Object.entries(template.marginsCm ?? {}).some(([side, target]) => {
+      !Object.entries(officialMargins ?? {}).some(([side, target]) => {
         const value = item.params[side];
-        return typeof value === 'number' && (item.params.minimum === true ? target < value : target !== value);
+        return typeof value === 'number' && (item.params.minimum === true
+          ? target < value || (typeof item.params.maximum === 'number' && target > item.params.maximum)
+          : target !== value);
       })),
     ...only(universalRepairableItems(r?.issues || [])),
     ...only(paragraphSpacingRepairableItem(r?.checks || [], profile, r)),

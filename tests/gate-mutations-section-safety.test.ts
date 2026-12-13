@@ -5,6 +5,7 @@ import { readZip } from '../src/repair/zip-codec';
 
 afterEach(() => {
   vi.doUnmock('../src/repair/xml-patch');
+  vi.doUnmock('../src/scoring/evaluate/margins');
   vi.doUnmock('../src/analysis/field-integrity');
   vi.resetModules();
 });
@@ -41,6 +42,23 @@ async function listIsCountedAsContents() {
 }
 
 describe('Granice promjene i bodovanja', () => {
+  it('prepoznaje gubitak gornje granice u analizi stvarnog DOCX-a', async () => {
+    const score = async () => {
+      const { analyzeFixture } = await import('../src/analysis/golden-entry');
+      const bytes = buildDocx({ paragraphs: [{ text: 'Primjer' }], marginsCm: { top: 4, bottom: 4, left: 4, right: 4 } });
+      const result = await analyzeFixture(new File([bytes], 'rubovi.docx'), { profileId: 'mvi-diplomski' });
+      return result.checks.find((c: { id: string }) => c.id === 'page.margins')?.earned;
+    };
+    expect(await score()).toBe(0);
+    vi.resetModules();
+    vi.doMock('../src/scoring/evaluate/margins', async (original) => {
+      const actual = await original<typeof import('../src/scoring/evaluate/margins')>();
+      return { ...actual, evaluateMargins: (...args: Parameters<typeof actual.evaluateMargins>) =>
+        actual.evaluateMargins(args[0], { ...args[1], marginsMaximum: undefined }, args[2]) };
+    });
+    expect(await score()).toBe(6);
+  });
+
   it('otkriva povratak globalnog zapisa preko naslovnice', async () => {
     expect(await coverIntact()).toBe(true);
     vi.resetModules();

@@ -11,6 +11,7 @@ interface AcceptedProfile {
   font?: unknown;
   margins?: Record<string, unknown> | null;
   marginsMinimum?: unknown;
+  marginsMaximum?: unknown;
 }
 
 /**
@@ -55,9 +56,12 @@ export function withAnalysisAccepted(checkId: string, params: Record<string, unk
     if (Array.isArray(list) && list.some((f) => sameFont(f, params.fontName))) return { ...params, fontNameAllowed: list };
   }
   const margins = profile?.margins;
-  if (checkId === 'margins' && params.minimum === undefined && profile?.marginsMinimum === true && margins) {
+  if (checkId === 'margins' && (params.minimum === undefined || params.minimum === true) && profile?.marginsMinimum === true && margins) {
     const sides = ['top', 'right', 'bottom', 'left'] as const;
-    if (sides.every((k) => params[k] === margins[k])) return { ...params, minimum: true };
+    if (sides.every((k) => params[k] === margins[k])) {
+      const maximum = profile.marginsMaximum;
+      return { ...params, minimum: true, ...(typeof maximum === 'number' && params.maximum === undefined ? { maximum } : {}) };
+    }
   }
   return params;
 }

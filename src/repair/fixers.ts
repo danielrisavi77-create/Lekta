@@ -372,14 +372,14 @@ function fontWithinAllowed(
 export function marginsFixer(
   parts: DocxXmlParts,
   marginsCm: Partial<Record<'top' | 'right' | 'bottom' | 'left', number>>,
-  opts: { minimum?: boolean } = {},
+  opts: { minimum?: boolean; maximum?: number } = {},
 ): FixerOutput {
   const twips: Partial<Record<'top' | 'right' | 'bottom' | 'left', number>> = {};
   for (const key of ['top', 'right', 'bottom', 'left'] as const) {
     if (marginsCm[key] !== undefined) twips[key] = cmToTwips(marginsCm[key]!);
   }
-  // `minimum`: propis "najmanje X cm" dize samo strane koje su ispod, nikad ne spusta sire.
-  const result = patchMargins(parts.documentXml, twips, { minimum: opts.minimum === true, protectCover: true });
+  const maximumTwips = opts.minimum && opts.maximum != null ? cmToTwips(opts.maximum) : undefined;
+  const result = patchMargins(parts.documentXml, twips, { minimum: opts.minimum === true, maximumTwips, protectCover: true });
   if (!result.applied) return NO_OP(parts, reasonFromPatch(result));
 
   return {

@@ -127,19 +127,19 @@
     },
     {
       "profileId": "fsb-diplomski",
-      "offeredOptionCount": 4
+      "offeredOptionCount": 3
     },
     {
       "profileId": "fsb-zavrsni",
-      "offeredOptionCount": 4
+      "offeredOptionCount": 3
     },
     {
       "profileId": "fer-diplomski",
-      "offeredOptionCount": 5
+      "offeredOptionCount": 3
     },
     {
       "profileId": "fer-zavrsni",
-      "offeredOptionCount": 5
+      "offeredOptionCount": 3
     },
     {
       "profileId": "mef-diplomski",
@@ -231,7 +231,7 @@
     },
     {
       "profileId": "arh-diplomski",
-      "offeredOptionCount": 1
+      "offeredOptionCount": 0
     },
     {
       "profileId": "fkit-diplomski",
@@ -271,7 +271,7 @@
     },
     {
       "profileId": "alu-diplomski",
-      "offeredOptionCount": 2
+      "offeredOptionCount": 1
     },
     {
       "profileId": "muza-diplomski",
@@ -1031,11 +1031,11 @@
     },
     {
       "profileId": "unizd-filozofija-zavrsni",
-      "offeredOptionCount": 3
+      "offeredOptionCount": 0
     },
     {
       "profileId": "unizd-filozofija-diplomski",
-      "offeredOptionCount": 3
+      "offeredOptionCount": 0
     },
     {
       "profileId": "unizd-anglistika-zavrsni",
@@ -1071,7 +1071,7 @@
     },
     {
       "profileId": "unizd-talijanistika-diplomski",
-      "offeredOptionCount": 3
+      "offeredOptionCount": 0
     },
     {
       "profileId": "unizd-sociologija-zavrsni",
@@ -3236,14 +3236,6 @@
       "recommended": true
     },
     {
-      "profileId": "fsb-diplomski",
-      "ruleId": "fsb-diplomski--margins",
-      "fixerId": "margins-fixer",
-      "checkId": "margins",
-      "templateId": "basic-text-styles",
-      "recommended": true
-    },
-    {
       "profileId": "fsb-zavrsni",
       "ruleId": "fsb-zavrsni--font-size",
       "fixerId": "font-fixer",
@@ -3264,14 +3256,6 @@
       "ruleId": "fsb-zavrsni--line-spacing",
       "fixerId": "line-spacing-fixer",
       "checkId": "line-spacing",
-      "templateId": "basic-text-styles",
-      "recommended": true
-    },
-    {
-      "profileId": "fsb-zavrsni",
-      "ruleId": "fsb-zavrsni--margins",
-      "fixerId": "margins-fixer",
-      "checkId": "margins",
       "templateId": "basic-text-styles",
       "recommended": true
     },
@@ -3300,22 +3284,6 @@
       "recommended": true
     },
     {
-      "profileId": "fer-diplomski",
-      "ruleId": "fer-diplomski--line-spacing",
-      "fixerId": "line-spacing-fixer",
-      "checkId": "line-spacing",
-      "templateId": "basic-text-styles",
-      "recommended": true
-    },
-    {
-      "profileId": "fer-diplomski",
-      "ruleId": "fer-diplomski--margins",
-      "fixerId": "margins-fixer",
-      "checkId": "margins",
-      "templateId": "basic-text-styles",
-      "recommended": true
-    },
-    {
       "profileId": "fer-zavrsni",
       "ruleId": "fer-zavrsni--paper-size",
       "fixerId": "paper-size-fixer",
@@ -3336,22 +3304,6 @@
       "ruleId": "fer-zavrsni--font-size",
       "fixerId": "font-fixer",
       "checkId": "font-size",
-      "templateId": "basic-text-styles",
-      "recommended": true
-    },
-    {
-      "profileId": "fer-zavrsni",
-      "ruleId": "fer-zavrsni--line-spacing",
-      "fixerId": "line-spacing-fixer",
-      "checkId": "line-spacing",
-      "templateId": "basic-text-styles",
-      "recommended": true
-    },
-    {
-      "profileId": "fer-zavrsni",
-      "ruleId": "fer-zavrsni--margins",
-      "fixerId": "margins-fixer",
-      "checkId": "margins",
       "templateId": "basic-text-styles",
       "recommended": true
     },
@@ -4100,14 +4052,6 @@
       "recommended": false
     },
     {
-      "profileId": "arh-diplomski",
-      "ruleId": "arh-diplomski--paper-size",
-      "fixerId": "paper-size-fixer",
-      "checkId": "paper-size",
-      "templateId": "basic-text-styles",
-      "recommended": true
-    },
-    {
       "profileId": "fkit-diplomski",
       "ruleId": "fkit-diplomski--paper-size",
       "fixerId": "paper-size-fixer",
@@ -4432,14 +4376,6 @@
       "ruleId": "alu-diplomski--font-size",
       "fixerId": "font-fixer",
       "checkId": "font-size",
-      "templateId": "basic-text-styles",
-      "recommended": true
-    },
-    {
-      "profileId": "alu-diplomski",
-      "ruleId": "alu-diplomski--paper-size",
-      "fixerId": "paper-size-fixer",
-      "checkId": "paper-size",
       "templateId": "basic-text-styles",
       "recommended": true
     },
@@ -11308,54 +11244,6 @@
       "recommended": false
     },
     {
-      "profileId": "unizd-filozofija-zavrsni",
-      "ruleId": "unizd-filozofija-zavrsni--font",
-      "fixerId": "font-fixer",
-      "checkId": "font",
-      "templateId": "basic-text-styles",
-      "recommended": true
-    },
-    {
-      "profileId": "unizd-filozofija-zavrsni",
-      "ruleId": "unizd-filozofija-zavrsni--font-size",
-      "fixerId": "font-fixer",
-      "checkId": "font-size",
-      "templateId": "basic-text-styles",
-      "recommended": true
-    },
-    {
-      "profileId": "unizd-filozofija-zavrsni",
-      "ruleId": "unizd-filozofija-zavrsni--line-spacing",
-      "fixerId": "line-spacing-fixer",
-      "checkId": "line-spacing",
-      "templateId": "basic-text-styles",
-      "recommended": true
-    },
-    {
-      "profileId": "unizd-filozofija-diplomski",
-      "ruleId": "unizd-filozofija-diplomski--font",
-      "fixerId": "font-fixer",
-      "checkId": "font",
-      "templateId": "basic-text-styles",
-      "recommended": true
-    },
-    {
-      "profileId": "unizd-filozofija-diplomski",
-      "ruleId": "unizd-filozofija-diplomski--font-size",
-      "fixerId": "font-fixer",
-      "checkId": "font-size",
-      "templateId": "basic-text-styles",
-      "recommended": true
-    },
-    {
-      "profileId": "unizd-filozofija-diplomski",
-      "ruleId": "unizd-filozofija-diplomski--line-spacing",
-      "fixerId": "line-spacing-fixer",
-      "checkId": "line-spacing",
-      "templateId": "basic-text-styles",
-      "recommended": true
-    },
-    {
       "profileId": "unizd-germanistika-zavrsni",
       "ruleId": "unizd-germanistika-zavrsni--font",
       "fixerId": "font-fixer",
@@ -11558,30 +11446,6 @@
     {
       "profileId": "unizd-povijest-diplomski",
       "ruleId": "unizd-povijest-diplomski--line-spacing",
-      "fixerId": "line-spacing-fixer",
-      "checkId": "line-spacing",
-      "templateId": "basic-text-styles",
-      "recommended": true
-    },
-    {
-      "profileId": "unizd-talijanistika-diplomski",
-      "ruleId": "unizd-talijanistika-diplomski--font",
-      "fixerId": "font-fixer",
-      "checkId": "font",
-      "templateId": "basic-text-styles",
-      "recommended": true
-    },
-    {
-      "profileId": "unizd-talijanistika-diplomski",
-      "ruleId": "unizd-talijanistika-diplomski--font-size",
-      "fixerId": "font-fixer",
-      "checkId": "font-size",
-      "templateId": "basic-text-styles",
-      "recommended": true
-    },
-    {
-      "profileId": "unizd-talijanistika-diplomski",
-      "ruleId": "unizd-talijanistika-diplomski--line-spacing",
       "fixerId": "line-spacing-fixer",
       "checkId": "line-spacing",
       "templateId": "basic-text-styles",
@@ -19115,8 +18979,8 @@
   ],
   "summary": {
     "profileCount": 500,
-    "profileOptionCount": 2092,
-    "rowCount": 2092,
+    "profileOptionCount": 2075,
+    "rowCount": 2075,
     "fixerCount": 6,
     "registeredFixerCount": 31,
     "profileFixerCount": 5,

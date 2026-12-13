@@ -1,6 +1,16 @@
 {
   "rows": [
     {
+      "profileId": "arh-diplomski",
+      "kind": "assisted-profile-gated",
+      "scoredCheckIds": [
+        "toc"
+      ],
+      "gates": [
+        "requireToc"
+      ]
+    },
+    {
       "profileId": "geof-diplomski",
       "kind": "assisted-profile-gated",
       "scoredCheckIds": [
@@ -212,6 +222,18 @@
       "gates": []
     },
     {
+      "profileId": "unizd-filozofija-diplomski",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
+      "profileId": "unizd-filozofija-zavrsni",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
       "profileId": "unizd-kroatistika-diplomski",
       "kind": "no-scored-rules",
       "scoredCheckIds": [],
@@ -243,6 +265,12 @@
     },
     {
       "profileId": "unizd-sociologija-zavrsni",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
+      "profileId": "unizd-talijanistika-diplomski",
       "kind": "no-scored-rules",
       "scoredCheckIds": [],
       "gates": []
@@ -368,13 +396,13 @@
     }
   ],
   "summary": {
-    "no-scored-rules": 28,
-    "assisted-profile-gated": 8,
+    "no-scored-rules": 31,
+    "assisted-profile-gated": 9,
     "not-repairable-by-nature": 8,
     "rule-shape-unusable": 6,
-    "total": 50
+    "total": 54
   },
-  "generatedAt": "2026-12-09T08:03:20.612Z",
-  "generatedFromCommit": "26f86d100de24d9c20b48e170597b4dc0af438aa",
+  "generatedAt": "2026-12-13T00:48:14.181Z",
+  "generatedFromCommit": "df65718357175a3d93339625085f003275cb2c6b",
   "generator": "npm run repair-gap"
 }

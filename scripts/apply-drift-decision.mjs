@@ -49,7 +49,9 @@ const WRITERS = {
   },
   margins: (rules, value) => {
     // `minimum` je zastavica, ne strana: normalizeCheckFlags trazi da sve cetiri strane budu brojevi.
-    const { minimum, ...sides } = value ?? {};
+    const { minimum, maximum, ...sides } = value ?? {};
+    if (minimum === true && Number.isFinite(maximum) && Object.values(sides).every((v) => typeof v === 'number' && v <= maximum)) rules.marginsMaximum = maximum;
+    else delete rules.marginsMaximum;
     rules.margins = sides;
     if (minimum === true) rules.marginsMinimum = true;
     else delete rules.marginsMinimum;

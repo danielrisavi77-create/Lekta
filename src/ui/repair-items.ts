@@ -66,7 +66,11 @@ export function paramsForCheck(checkId: string, profile: any): Record<string, un
     case 'margins':
       // `marginsMinimum` (izvor kaze "NAJMANJE X cm") putuje uz margine, inace bi popravak sire
       // rubove koje analiza prihvaca spustio na najmanju vrijednost.
-      return profile?.margins ? { ...profile.margins, ...(profile.marginsMinimum === true ? { minimum: true } : {}) } : null;
+      return profile?.margins ? {
+        ...profile.margins,
+        ...(profile.marginsMinimum === true ? { minimum: true } : {}),
+        ...(profile.marginsMinimum === true && typeof profile.marginsMaximum === 'number' ? { maximum: profile.marginsMaximum } : {}),
+      } : null;
     case 'font':
       return profile?.font?.[0] ? fontParams(profile.font) : null;
     case 'font-size':

@@ -138,7 +138,11 @@ function applyEntry(eff: EffectiveRules, entry: RuleEntry): boolean {
       // Vrijednost smije nositi `minimum: true` (izvor kaze "najmanje 2,5 cm"). Zastavica se
       // odvaja od strana, jer normalizeCheckFlags trazi da SVE cetiri strane budu brojevi.
       if (value && typeof value === 'object') {
-        const { minimum, ...sides } = value as Record<string, unknown>;
+        const { minimum, maximum, ...sides } = value as Record<string, unknown>;
+        delete eff.marginsMinimum;
+        delete eff.marginsMaximum;
+        if (minimum === true && typeof maximum === 'number' && Number.isFinite(maximum)
+          && Object.values(sides).every((v) => typeof v === 'number' && v <= maximum)) eff.marginsMaximum = maximum;
         eff.margins = sides as never;
         if (minimum === true) eff.marginsMinimum = true;
       } else {

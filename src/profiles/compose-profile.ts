@@ -111,6 +111,11 @@ export function composeAnalysisProfile(input: ComposeProfileInput): Record<strin
       structuredClone((department.rules || {}) as Record<string, unknown>),
       department.rulesByWorkType?.[workType] || {},
     );
+    if (overlay.margins) {
+      delete base.marginsMinimum;
+      delete base.marginsMaximum;
+      delete base.coverMarginsCm;
+    }
     deepMerge(base, overlay);
   }
 
@@ -122,6 +127,9 @@ export function composeAnalysisProfile(input: ComposeProfileInput): Record<strin
     base.spacing = Number(override.spacing) || 1.5;
     const m = Number(override.marginCm) || 2.5;
     base.margins = { top: m, right: m, bottom: m, left: m };
+    delete base.marginsMinimum;
+    delete base.marginsMaximum;
+    delete base.coverMarginsCm;
     // Sve cetiri zastavice eksplicitno: normalizeCheckFlags ih je prije mogao ugasiti profilu bez
     // vrijednosti, pa bi korisnikov izricit zahtjev inace bio tiho ignoriran.
     base.checkFont = true;

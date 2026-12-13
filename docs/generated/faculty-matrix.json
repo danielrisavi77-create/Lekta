@@ -1146,11 +1146,10 @@
         "alu-konzerviranje-diplomski",
         "alu-konzerviranje-seminarski"
       ],
-      "offeredOptionCount": 17,
-      "mappedOptionCount": 17,
+      "offeredOptionCount": 16,
+      "mappedOptionCount": 16,
       "ruleIds": [
         "alu-diplomski--font-size",
-        "alu-diplomski--paper-size",
         "alu-kiparstvo-diplomski--font-size",
         "alu-kiparstvo-diplomski--paper-size",
         "alu-konzerviranje-diplomski--font",
@@ -1202,10 +1201,10 @@
         "uncoveredCount": 193,
         "resolvedCount": 23,
         "byReason": {
-          "profil-ne-propisuje-os": 156,
+          "profil-ne-propisuje-os": 157,
           "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
-          "nema-dokaza": 1,
+          "nema-dokaza": 0,
           "ceka-ljudski-odabir": 18,
           "trazi-ulaz-izvan-dokumenta": 18
         }
@@ -1223,15 +1222,13 @@
             "graduate"
           ],
           "profileStatus": "partial",
-          "offeredOptionCount": 2,
-          "mappedOptionCount": 2,
+          "offeredOptionCount": 1,
+          "mappedOptionCount": 1,
           "ruleIds": [
-            "alu-diplomski--font-size",
-            "alu-diplomski--paper-size"
+            "alu-diplomski--font-size"
           ],
           "fixerIds": [
-            "font-fixer",
-            "paper-size-fixer"
+            "font-fixer"
           ],
           "templateIds": [
             "basic-text-styles"
@@ -1249,10 +1246,10 @@
             "uncoveredCount": 22,
             "resolvedCount": 2,
             "byReason": {
-              "profil-ne-propisuje-os": 17,
+              "profil-ne-propisuje-os": 18,
               "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 1,
+              "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -1976,10 +1973,9 @@
         "arh-doktorski",
         "dizajn-diplomski"
       ],
-      "offeredOptionCount": 5,
-      "mappedOptionCount": 5,
+      "offeredOptionCount": 4,
+      "mappedOptionCount": 4,
       "ruleIds": [
-        "arh-diplomski--paper-size",
         "arh-doktorski--font-size",
         "arh-doktorski--line-spacing",
         "arh-doktorski--margins",
@@ -2013,10 +2009,10 @@
         "uncoveredCount": 64,
         "resolvedCount": 8,
         "byReason": {
-          "profil-ne-propisuje-os": 51,
+          "profil-ne-propisuje-os": 52,
           "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
-          "nema-dokaza": 1,
+          "nema-dokaza": 0,
           "ceka-ljudski-odabir": 6,
           "trazi-ulaz-izvan-dokumenta": 6
         }
@@ -2035,17 +2031,11 @@
             "graduate"
           ],
           "profileStatus": "partial",
-          "offeredOptionCount": 1,
-          "mappedOptionCount": 1,
-          "ruleIds": [
-            "arh-diplomski--paper-size"
-          ],
-          "fixerIds": [
-            "paper-size-fixer"
-          ],
-          "templateIds": [
-            "basic-text-styles"
-          ],
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
           "realDocxSampleCount": 0,
           "automaticTests": {
             "profileCoverage": "pass",
@@ -2059,10 +2049,10 @@
             "uncoveredCount": 22,
             "resolvedCount": 2,
             "byReason": {
-              "profil-ne-propisuje-os": 17,
+              "profil-ne-propisuje-os": 18,
               "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 1,
+              "nema-dokaza": 0,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -6183,13 +6173,11 @@
         "fer-doktorski",
         "fer-seminarski"
       ],
-      "offeredOptionCount": 15,
-      "mappedOptionCount": 15,
+      "offeredOptionCount": 11,
+      "mappedOptionCount": 11,
       "ruleIds": [
         "fer-diplomski--font",
         "fer-diplomski--font-size",
-        "fer-diplomski--line-spacing",
-        "fer-diplomski--margins",
         "fer-diplomski--paper-size",
         "fer-doktorski--font",
         "fer-doktorski--font-size",
@@ -6198,8 +6186,6 @@
         "fer-doktorski--paper-size",
         "fer-zavrsni--font",
         "fer-zavrsni--font-size",
-        "fer-zavrsni--line-spacing",
-        "fer-zavrsni--margins",
         "fer-zavrsni--paper-size"
       ],
       "fixerIds": [
@@ -6226,11 +6212,11 @@
       },
       "cellSummary": {
         "cellCount": 124,
-        "coveredCount": 43,
-        "uncoveredCount": 81,
-        "resolvedCount": 15,
+        "coveredCount": 39,
+        "uncoveredCount": 85,
+        "resolvedCount": 11,
         "byReason": {
-          "profil-ne-propisuje-os": 63,
+          "profil-ne-propisuje-os": 67,
           "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 2,
@@ -6252,19 +6238,15 @@
             "graduate"
           ],
           "profileStatus": "partial",
-          "offeredOptionCount": 5,
-          "mappedOptionCount": 5,
+          "offeredOptionCount": 3,
+          "mappedOptionCount": 3,
           "ruleIds": [
             "fer-diplomski--font",
             "fer-diplomski--font-size",
-            "fer-diplomski--line-spacing",
-            "fer-diplomski--margins",
             "fer-diplomski--paper-size"
           ],
           "fixerIds": [
             "font-fixer",
-            "line-spacing-fixer",
-            "margins-fixer",
             "paper-size-fixer"
           ],
           "templateIds": [
@@ -6279,11 +6261,11 @@
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 11,
-            "uncoveredCount": 20,
-            "resolvedCount": 4,
+            "coveredCount": 9,
+            "uncoveredCount": 22,
+            "resolvedCount": 2,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
+              "profil-ne-propisuje-os": 17,
               "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 1,
@@ -6307,19 +6289,15 @@
             "final"
           ],
           "profileStatus": "partial",
-          "offeredOptionCount": 5,
-          "mappedOptionCount": 5,
+          "offeredOptionCount": 3,
+          "mappedOptionCount": 3,
           "ruleIds": [
             "fer-zavrsni--font",
             "fer-zavrsni--font-size",
-            "fer-zavrsni--line-spacing",
-            "fer-zavrsni--margins",
             "fer-zavrsni--paper-size"
           ],
           "fixerIds": [
             "font-fixer",
-            "line-spacing-fixer",
-            "margins-fixer",
             "paper-size-fixer"
           ],
           "templateIds": [
@@ -6334,11 +6312,11 @@
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 11,
-            "uncoveredCount": 20,
-            "resolvedCount": 4,
+            "coveredCount": 9,
+            "uncoveredCount": 22,
+            "resolvedCount": 2,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
+              "profil-ne-propisuje-os": 17,
               "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 1,
@@ -13731,13 +13709,12 @@
         "fsb-polimeri-seminarski",
         "fsb-specijalisticki"
       ],
-      "offeredOptionCount": 24,
-      "mappedOptionCount": 24,
+      "offeredOptionCount": 22,
+      "mappedOptionCount": 22,
       "ruleIds": [
         "fsb-diplomski--font",
         "fsb-diplomski--font-size",
         "fsb-diplomski--line-spacing",
-        "fsb-diplomski--margins",
         "fsb-doktorski--font-size",
         "fsb-doktorski--line-spacing",
         "fsb-doktorski--margins",
@@ -13756,8 +13733,7 @@
         "fsb-specijalisticki--paper-size",
         "fsb-zavrsni--font",
         "fsb-zavrsni--font-size",
-        "fsb-zavrsni--line-spacing",
-        "fsb-zavrsni--margins"
+        "fsb-zavrsni--line-spacing"
       ],
       "fixerIds": [
         "alignment-fixer",
@@ -13787,11 +13763,11 @@
       },
       "cellSummary": {
         "cellCount": 186,
-        "coveredCount": 68,
-        "uncoveredCount": 118,
-        "resolvedCount": 26,
+        "coveredCount": 66,
+        "uncoveredCount": 120,
+        "resolvedCount": 24,
         "byReason": {
-          "profil-ne-propisuje-os": 93,
+          "profil-ne-propisuje-os": 95,
           "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 1,
@@ -13812,18 +13788,16 @@
             "graduate"
           ],
           "profileStatus": "partial",
-          "offeredOptionCount": 4,
-          "mappedOptionCount": 4,
+          "offeredOptionCount": 3,
+          "mappedOptionCount": 3,
           "ruleIds": [
             "fsb-diplomski--font",
             "fsb-diplomski--font-size",
-            "fsb-diplomski--line-spacing",
-            "fsb-diplomski--margins"
+            "fsb-diplomski--line-spacing"
           ],
           "fixerIds": [
             "font-fixer",
-            "line-spacing-fixer",
-            "margins-fixer"
+            "line-spacing-fixer"
           ],
           "templateIds": [
             "basic-text-styles"
@@ -13837,11 +13811,11 @@
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 11,
-            "uncoveredCount": 20,
-            "resolvedCount": 4,
+            "coveredCount": 10,
+            "uncoveredCount": 21,
+            "resolvedCount": 3,
             "byReason": {
-              "profil-ne-propisuje-os": 16,
+              "profil-ne-propisuje-os": 17,
               "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
@@ -13863,18 +13837,16 @@
             "final"
           ],
           "profileStatus": "partial",
-          "offeredOptionCount": 4,
-          "mappedOptionCount": 4,
+          "offeredOptionCount": 3,
+          "mappedOptionCount": 3,
           "ruleIds": [
             "fsb-zavrsni--font",
             "fsb-zavrsni--font-size",
-            "fsb-zavrsni--line-spacing",
-            "fsb-zavrsni--margins"
+            "fsb-zavrsni--line-spacing"
           ],
           "fixerIds": [
             "font-fixer",
-            "line-spacing-fixer",
-            "margins-fixer"
+            "line-spacing-fixer"
           ],
           "templateIds": [
             "basic-text-styles"
@@ -13888,11 +13860,11 @@
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 11,
-            "uncoveredCount": 20,
-            "resolvedCount": 4,
+            "coveredCount": 10,
+            "uncoveredCount": 21,
+            "resolvedCount": 3,
             "byReason": {
-              "profil-ne-propisuje-os": 16,
+              "profil-ne-propisuje-os": 17,
               "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
@@ -29515,8 +29487,8 @@
         "unizd-tko-diplomski",
         "unizd-francuski-seminarski"
       ],
-      "offeredOptionCount": 162,
-      "mappedOptionCount": 162,
+      "offeredOptionCount": 153,
+      "mappedOptionCount": 153,
       "ruleIds": [
         "unizd-arheologija-diplomski--font",
         "unizd-arheologija-diplomski--font-size",
@@ -29546,12 +29518,6 @@
         "unizd-etnologija-diplomski--line-spacing",
         "unizd-etnologija-diplomski--margins",
         "unizd-etnologija-diplomski--paper-size",
-        "unizd-filozofija-diplomski--font",
-        "unizd-filozofija-diplomski--font-size",
-        "unizd-filozofija-diplomski--line-spacing",
-        "unizd-filozofija-zavrsni--font",
-        "unizd-filozofija-zavrsni--font-size",
-        "unizd-filozofija-zavrsni--line-spacing",
         "unizd-francuski-diplomski--font",
         "unizd-francuski-diplomski--font-size",
         "unizd-francuski-diplomski--line-spacing",
@@ -29648,9 +29614,6 @@
         "unizd-sociologija-diplomski--line-spacing",
         "unizd-sociologija-diplomski--margins",
         "unizd-sociologija-diplomski--paper-size",
-        "unizd-talijanistika-diplomski--font",
-        "unizd-talijanistika-diplomski--font-size",
-        "unizd-talijanistika-diplomski--line-spacing",
         "unizd-tko-diplomski--font",
         "unizd-tko-diplomski--font-size",
         "unizd-tko-diplomski--line-spacing",
@@ -29747,11 +29710,11 @@
       },
       "cellSummary": {
         "cellCount": 1364,
-        "coveredCount": 495,
-        "uncoveredCount": 869,
-        "resolvedCount": 174,
+        "coveredCount": 489,
+        "uncoveredCount": 875,
+        "resolvedCount": 168,
         "byReason": {
-          "profil-ne-propisuje-os": 681,
+          "profil-ne-propisuje-os": 687,
           "univerzalna-higijena-bez-dokaza": 0,
           "closed-loop-nije-rijesio": 0,
           "nema-dokaza": 12,
@@ -30831,20 +30794,11 @@
             "final"
           ],
           "profileStatus": "partial",
-          "offeredOptionCount": 3,
-          "mappedOptionCount": 3,
-          "ruleIds": [
-            "unizd-filozofija-zavrsni--font",
-            "unizd-filozofija-zavrsni--font-size",
-            "unizd-filozofija-zavrsni--line-spacing"
-          ],
-          "fixerIds": [
-            "font-fixer",
-            "line-spacing-fixer"
-          ],
-          "templateIds": [
-            "basic-text-styles"
-          ],
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
           "realDocxSampleCount": 0,
           "automaticTests": {
             "profileCoverage": "pass",
@@ -30854,11 +30808,11 @@
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 10,
-            "uncoveredCount": 21,
-            "resolvedCount": 3,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 17,
+              "profil-ne-propisuje-os": 19,
               "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
@@ -30880,20 +30834,11 @@
             "graduate"
           ],
           "profileStatus": "partial",
-          "offeredOptionCount": 3,
-          "mappedOptionCount": 3,
-          "ruleIds": [
-            "unizd-filozofija-diplomski--font",
-            "unizd-filozofija-diplomski--font-size",
-            "unizd-filozofija-diplomski--line-spacing"
-          ],
-          "fixerIds": [
-            "font-fixer",
-            "line-spacing-fixer"
-          ],
-          "templateIds": [
-            "basic-text-styles"
-          ],
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
           "realDocxSampleCount": 0,
           "automaticTests": {
             "profileCoverage": "pass",
@@ -30903,11 +30848,11 @@
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 10,
-            "uncoveredCount": 21,
-            "resolvedCount": 3,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 17,
+              "profil-ne-propisuje-os": 19,
               "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
@@ -31321,20 +31266,11 @@
             "graduate"
           ],
           "profileStatus": "partial",
-          "offeredOptionCount": 3,
-          "mappedOptionCount": 3,
-          "ruleIds": [
-            "unizd-talijanistika-diplomski--font",
-            "unizd-talijanistika-diplomski--font-size",
-            "unizd-talijanistika-diplomski--line-spacing"
-          ],
-          "fixerIds": [
-            "font-fixer",
-            "line-spacing-fixer"
-          ],
-          "templateIds": [
-            "basic-text-styles"
-          ],
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
           "realDocxSampleCount": 0,
           "automaticTests": {
             "profileCoverage": "pass",
@@ -31344,11 +31280,11 @@
           "closedLoopAxesRemaining": [],
           "cellSummary": {
             "cellCount": 31,
-            "coveredCount": 10,
-            "uncoveredCount": 21,
-            "resolvedCount": 3,
+            "coveredCount": 8,
+            "uncoveredCount": 23,
+            "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 17,
+              "profil-ne-propisuje-os": 19,
               "univerzalna-higijena-bez-dokaza": 0,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
@@ -35962,8 +35898,8 @@
   "summary": {
     "facultyCount": 137,
     "profileCount": 500,
-    "offeredOptionCount": 2092,
-    "mappedOptionCount": 2092,
+    "offeredOptionCount": 2075,
+    "mappedOptionCount": 2075,
     "realDocxSampleCount": 7,
     "facultiesWithRealDocx": 5,
     "facultiesWithoutRealDocx": 132,
@@ -35976,20 +35912,20 @@
     "syntheticClosedLoopPassCount": 457,
     "syntheticClosedLoopNotRunCount": 0,
     "cellCount": 15500,
-    "coveredCellCount": 5825,
-    "uncoveredCellCount": 9675,
-    "resolvedCellCount": 2293
+    "coveredCellCount": 5813,
+    "uncoveredCellCount": 9687,
+    "resolvedCellCount": 2281
   },
   "cellSummary": {
     "cellCount": 15500,
-    "coveredCount": 5825,
-    "uncoveredCount": 9675,
-    "resolvedCount": 2293,
+    "coveredCount": 5813,
+    "uncoveredCount": 9687,
+    "resolvedCount": 2281,
     "byReason": {
-      "profil-ne-propisuje-os": 7464,
+      "profil-ne-propisuje-os": 7478,
       "univerzalna-higijena-bez-dokaza": 0,
       "closed-loop-nije-rijesio": 0,
-      "nema-dokaza": 211,
+      "nema-dokaza": 209,
       "ceka-ljudski-odabir": 1000,
       "trazi-ulaz-izvan-dokumenta": 1000
     }
