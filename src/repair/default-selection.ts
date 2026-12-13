@@ -28,21 +28,24 @@ export interface DefaultSelectableItem {
   params: Record<string, unknown>;
   violated?: boolean;
   recommended?: boolean;
+  requiresConfirmation?: boolean;
 }
 
 /**
  * Stavke koje su PREDODABRANE kad korisnik samo otvori panel i klikne Popravi.
  *
- * Pravilo je doslovno isto kao checkbox u `renderRepairPanel` (`repair-panel.ts`):
- * `violated !== false`. Dakle prekrseno (ili bez izricitog podatka) je opt-out, a advisory
- * preporuke i neprekrsene bodovane stavke su opt-in, jer im `repair-items.ts` uvijek
- * postavlja `violated: false`.
+ * Predodabir vrijedi samo za prekršene stavke bez dodatne potvrde.
+ * Napredni zahvati i preporuke traže pojedinačnu odluku korisnika.
  *
  * Postoji zato da harness i UI ne mogu razici: bez ovoga je `tests/real-corpus` primjenjivao
  * i advisory fixere pa je "produkcijski vjeran" izvjestaj mjerio tok koji korisnik ne izvodi.
  */
+export function selectedByDefault(item: Pick<DefaultSelectableItem, 'violated' | 'requiresConfirmation' | 'recommended'>): boolean {
+  return item.violated !== false && !item.requiresConfirmation && !item.recommended;
+}
+
 export function defaultSelectedItems<T extends DefaultSelectableItem>(items: readonly T[]): T[] {
-  return items.filter((item) => item.violated !== false);
+  return items.filter(selectedByDefault);
 }
 
 /**

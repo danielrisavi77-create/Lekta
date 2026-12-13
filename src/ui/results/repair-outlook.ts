@@ -1,5 +1,4 @@
-import { classifyFixability, classifyFixabilityById, type Fixability } from '../../analysis/check-fixer-map';
-import { repairCeiling, type RepairCeilingItem } from '../result-readiness';
+import { fixabilityOf, repairCeiling, type RepairCeilingItem } from '../result-readiness';
 import type { Check } from '../../scoring/checks';
 
 /**
@@ -47,10 +46,6 @@ export type RepairOutlookModel =
       atCeiling: boolean;
     };
 
-function fixabilityOf(check: Check): Fixability {
-  return (check.id ? classifyFixabilityById(check.id) : classifyFixability(check.title)).fixability;
-}
-
 /**
  * @param checks       provjere iz TRENUTNE analize
  * @param score        tekuca ocjena (null kad profil nije bodovan)
@@ -60,6 +55,7 @@ export function buildRepairOutlook(
   checks: readonly Check[] | undefined,
   score: number | null | undefined,
   preselected: number,
+  sectionTargets?: number,
 ): RepairOutlookModel {
   const all = Array.isArray(checks) ? checks : [];
   const scored = all.filter((check) => check.scored && check.max > 0);
@@ -71,9 +67,9 @@ export function buildRepairOutlook(
   // u brojku kao lazna prilika.
   const open = scored.filter((check) => check.status !== 'pass');
   const counts: RepairOutlookCounts = { auto: 0, assisted: 0, manual: 0 };
-  for (const check of open) counts[fixabilityOf(check)] += 1;
+  for (const check of open) counts[fixabilityOf(check, sectionTargets)] += 1;
 
-  const ceiling = repairCeiling(all);
+  const ceiling = repairCeiling(all, sectionTargets);
   const currentScore = typeof score === 'number' && Number.isFinite(score) ? Math.round(score) : null;
   const headroom = currentScore === null ? null : Math.max(0, ceiling.maxScore - currentScore);
 

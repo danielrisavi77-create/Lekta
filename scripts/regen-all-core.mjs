@@ -36,7 +36,7 @@ const HEAVY = 'heavy';
  * `PROJECTIONS`, pa se dva popisa ne mogu razici (cuva ih tests/regen-all.test.ts).
  */
 const ORDER = [
-  { id: 'verified-split', cmd: 'node scripts/gen-verified-split.mjs', outputs: ['data/profiles/verified-profiles-index.json', 'data/profiles/verified-profiles-heavy.json'], tier: FAST },
+  { id: 'verified-split', cmd: 'node scripts/gen-verified-split.mjs', outputs: ['data/profiles/verified-profiles-index.json', 'data/profiles/verified-profiles-heavy.json', 'data/catalog/program-selection.json'], tier: FAST },
   { id: 'profile-runtime-maps', cmd: 'npm run gen-profile-runtime-maps', outputs: ['data/profiles/advisory-map.json', 'data/profiles/repair-map.json'], tier: FAST },
   { id: 'scored-coverage', cmd: 'node scripts/recompute-coverage.mjs', outputs: ['data/coverage/scored-coverage.json'], tier: FAST },
   { id: 'profile-rules-server', cmd: 'npm run gen-profile-rules-server', outputs: ['data/generated/profile-rules-server.json'], tier: FAST },

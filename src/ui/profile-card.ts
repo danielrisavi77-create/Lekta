@@ -23,13 +23,36 @@ export interface ProfileCardData {
   readonly statusLabel: string;
   /**
    * Je li profil samo ZADAN, a ne prepoznat iz dokumenta. `isConfidentDetection` je istinit samo
-   * kad je iz teksta prepoznat STUDIJ; kad nije, izbornik studija stoji na alfabetski prvom
-   * fallbacku iz `populatePrograms`. Kartica koja bi to prikazala jednako kao prepoznat profil
+   * kad je iz teksta prepoznat STUDIJ; kod višeznačnog studija tražimo izbor.
+   * Kartica koja bi zadani odabir prikazala jednako kao prepoznat profil
    * tvrdila bi korisniku cija se pravila primjenjuju, a ne zna.
    */
   readonly nesiguran: boolean;
+  readonly needsStudy?: boolean;
+  readonly conflict?: string;
   /** Dohvat pravila fakulteta je pao; provjera ide po općim pravilima (`profileRulesFailed`). */
   readonly pravilaNedostupna?: boolean;
+}
+
+export function profileAction(reading: boolean, missingStudy: boolean, conflict: boolean, confirmed: boolean, repeat: boolean): string {
+  if (reading) return 'Čitam profil…';
+  if (missingStudy) return 'Odaberi studij →';
+  if (conflict) return 'Razriješi odabir →';
+  if (!confirmed) return 'Potvrdi profil i provjeri →';
+  return repeat ? 'Ponovi provjeru →' : 'Provjeri dokument →';
+}
+
+// Nepoznat studij ne dobiva prvu vrijednost s popisa. Jedna jedina mogućnost ostaje valjana.
+export function requireStudyChoice(select: HTMLSelectElement | null): void {
+  if (!select || select.options.length < 2) return;
+  if (![...select.options].some((option) => !option.value)) {
+    const placeholder = select.ownerDocument.createElement('option');
+    placeholder.value = '';
+    placeholder.textContent = 'Odaberi studij';
+    placeholder.disabled = true;
+    select.prepend(placeholder);
+  }
+  select.value = '';
 }
 
 type Escape = (value: string) => string;
@@ -57,7 +80,11 @@ export function renderProfileCard(data: ProfileCardData, escapeHtml: Escape): st
       ? '<p class="ap-upozorenje" role="status">Pravila ovog fakulteta trenutno nisu učitana, pa će provjera'
         + ' ići po općim pravilima, ne po pravilima tvog fakulteta. Pokušaj ponovno kasnije.</p>'
       : '')
-    + (data.nesiguran
+    + (data.conflict
+      ? `<p class="ap-upozorenje" role="status">${escapeHtml(data.conflict)} Pregledaj profil i potvrdi odabir.</p>`
+      : data.needsStudy
+      ? '<p class="ap-upozorenje" role="status">Nisam prepoznao studij. Odaberi svoj studij prije provjere.</p>'
+      : data.nesiguran
       ? '<p class="ap-upozorenje">Nisam prepoznao studij iz dokumenta, pa je ovo zadani odabir.'
         + ' Provjeri ga prije provjere, inače rezultat neće odgovarati tvojoj ustanovi.</p>'
       : '')

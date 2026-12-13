@@ -11,6 +11,8 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { randomUUID } from 'node:crypto';
 import { describe, expect, it } from 'vitest';
 import { scoringUnmeasuredProblems, type ScoringGuards } from './helpers/scoring-unmeasured';
+import { pageRangeProblems, textCardUnitProblems } from './helpers/text-card-units';
+import { evaluateScopePages } from '../src/scoring/evaluate/structure';
 import * as footnote from '../src/scoring/evaluate/footnote-format';
 import * as citation from '../src/scoring/evaluate/citation-coverage';
 import * as coverage from '../src/scoring/evaluate/dominant-coverage';
@@ -37,6 +39,37 @@ async function mutant(file: string, from: string, to: string): Promise<Record<st
 async function problemsWith(file: string, from: string, to: string): Promise<string[]> {
   return scoringUnmeasuredProblems({ ...real(), ...(await mutant(file, from, to)) } as ScoringGuards);
 }
+
+describe('gate-mutations: kartice teksta', () => {
+  it('ne ovise o broju stranica ni bodovima', () => {
+    expect(textCardUnitProblems(evaluateScopePages)).toEqual([]);
+  });
+  it('otkriva povratak na broj stranica', async () => {
+    const source = await mutant('structure.ts', 'TEXT_CARD_PROFILES.has(profile.definitionId)', 'false');
+    expect(textCardUnitProblems(source.evaluateScopePages as typeof evaluateScopePages))
+      .toEqual(['pogrešna jedinica', 'ovisi o stranicama']);
+  });
+  it('otkriva bodovanje neizmjerenih kartica', async () => {
+    const source = await mutant('structure.ts', "'informational', 0, 0, detail", "'pass', 4, 4, detail");
+    expect(textCardUnitProblems(source.evaluateScopePages as typeof evaluateScopePages))
+      .toEqual(['neutemeljeni bodovi']);
+  });
+});
+
+describe('gate-mutations: jednostrani opseg stranica', () => {
+  it('napomena ne traži oba kraja raspona', async () => {
+    expect(pageRangeProblems(evaluateScopePages)).toEqual([]);
+    const source = await mutant('structure.ts', 'pages !== null && !target &&', 'pages !== null && !target && min && max &&');
+    expect(pageRangeProblems(source.evaluateScopePages as typeof evaluateScopePages))
+      .toEqual(['minimum', 'maksimum']);
+  });
+  it('otkriva bodovanje spremljenog broja stranica', async () => {
+    const source = await mutant('structure.ts',
+      "'informational', 0, 0,\n  detail, outside", "'pass', 4, 4,\n  detail, outside");
+    expect(pageRangeProblems(source.evaluateScopePages as typeof evaluateScopePages))
+      .toEqual(['minimum nosi bodove', 'maksimum nosi bodove']);
+  });
+});
 
 describe('gate-mutations: ocjena ne boduje neizmjereno', () => {
   it('baseline je cist', () => {

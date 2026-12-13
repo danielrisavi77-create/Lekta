@@ -15,6 +15,7 @@ import {
   type StoredRevision,
 } from '../../history/revision-snapshot';
 import type { LocalDocumentSessionStore } from '../../session/local-document-session';
+import { buildFindingViewModels, type FindingResultInput } from '../../ui/finding-view-model';
 import { revisionLinkPromptHtml, revisionSummaryHtml } from '../../ui/results/revision-summary';
 import type { SessionWriteOutcome } from '../../session/session-writer';
 import type { SaveEvent } from './save-state';
@@ -60,6 +61,9 @@ export const NOTICE_REVISION_NOT_SAVED = 'Revizija nije spremljena (nema dovoljn
 export function createRevisions(deps: RevisionsDeps) {
   const state: RevisionsState = { current: null, previous: null, groupId: newDocumentGroupId(), linkDecision: null };
 
+  // Samo za trenutni nalaz. Usporedba broji pravila, a sažetak nalaze u dokumentu.
+  let counts: { total: number; informational: number } | undefined;
+
   function render(html: string | null): void {
     const el = deps.mount();
     if (!el) return;
@@ -93,8 +97,10 @@ export function createRevisions(deps: RevisionsDeps) {
   function compareAndRender(): RevisionDelta | null {
     if (!state.current || !state.previous) return null;
     const delta = compareFindingRevisions(state.previous.snapshot, state.current.snapshot);
-    const hasOpenBlocker = state.current.snapshot.findings.some((f) => f.outcome === 'fail');
-    render(revisionSummaryHtml({ delta, titleOf, previousAt: state.previous.createdAt, hasOpenBlocker }, deps.esc));
+    const open = state.current.snapshot.findings.filter((f) => f.outcome === 'fail').length;
+    const hasOpenBlocker = open > 0;
+    const breakdown = counts ? { ...counts, open } : undefined;
+    render(revisionSummaryHtml({ delta, breakdown, titleOf, previousAt: state.previous.createdAt, hasOpenBlocker }, deps.esc));
     deps.track?.('revision_compared', { count: delta.resolved.length, total: delta.introduced.length, kind: delta.comparable ? 'comparable' : 'not-comparable' });
     return delta;
   }
@@ -125,6 +131,7 @@ export function createRevisions(deps: RevisionsDeps) {
     /** Korisnik ucitava novu verziju: tekuca snimka postaje prethodna, skupina ostaje ista (do odluke o povezivanju). */
     beginNewVersion(): void {
       if (state.current) state.previous = state.current;
+      counts = undefined;
       state.current = null;
       state.linkDecision = null;
       render(null);
@@ -135,6 +142,11 @@ export function createRevisions(deps: RevisionsDeps) {
       if (state.previous) state.groupId = state.previous.snapshot.documentGroupId;
       state.current = storedRevisionFromResult(result as never, state.groupId, now);
       if (!state.previous) { render(null); void persist(); return; }
+      const input = result as FindingResultInput;
+      counts = Array.isArray(input?.issues) && Array.isArray(input.checks) ? {
+        total: buildFindingViewModels(input).filter((f) => f.kind === 'document').length,
+        informational: input.checks.filter((c) => c?.status === 'informational' && c.issue).length,
+      } : undefined;
       const verdict = state.linkDecision === 'linked' ? 'same' : linkVerdict(state.previous.fingerprint, state.current.fingerprint);
       if (verdict === 'same') {
         compareAndRender();
@@ -146,6 +158,7 @@ export function createRevisions(deps: RevisionsDeps) {
     },
     /** Brisanje lokalnog rada odnosi i snimke: one zive u istoj sesiji, pa ih `delete` sesije brise; ovdje samo memorija. */
     clear(): void {
+      counts = undefined;
       state.current = null;
       state.previous = null;
       state.linkDecision = null;

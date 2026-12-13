@@ -16,6 +16,12 @@ beforeEach(() => {
 });
 
 describe('readFacultyContext / saveFacultyContext', () => {
+  it('promjena samo fakulteta prekida vezu sa starim studijem i razinom', () => {
+    saveFacultyContext({ unitId: 'fpzg', program: 'Diplomski studij Politologija', level: 'seminar' });
+    saveFacultyContext({ unitId: 'fer' });
+    expect(readFacultyContext()).toEqual({ unitId: 'fer' });
+  });
+
   it('prazan storage vraca prazan kontekst', () => {
     expect(readFacultyContext()).toEqual({});
   });

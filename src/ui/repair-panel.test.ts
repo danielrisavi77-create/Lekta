@@ -563,9 +563,19 @@ describe('renderRepairPanel: potvrda lokacije (K6 umetanje sekcije)', () => {
     mountEl,
   });
 
+  function ukljuciSekciju(mountEl: HTMLElement): void {
+    const ledger = openLedger(mountEl);
+    const row = ledger.querySelector<HTMLButtonElement>('[role="checkbox"][data-rule-id="sec"]')!;
+    expect(row.getAttribute('aria-checked')).toBe('false');
+    row.click();
+    expect(row.getAttribute('aria-checked')).toBe('true');
+    ledger.querySelector<HTMLButtonElement>('.lekta-repair-ledger-done')!.click();
+  }
+
   it('prvi klik prikaze potvrdni korak i NE popravlja odmah', async () => {
     const mountEl = mount();
     renderRepairPanel(ctx(mountEl));
+    ukljuciSekciju(mountEl);
     mountEl.querySelector<HTMLButtonElement>('.lekta-repair-panel__download')!.click();
 
     const box = mountEl.querySelector<HTMLElement>('.lekta-repair-panel__confirm-box')!;
@@ -580,6 +590,7 @@ describe('renderRepairPanel: potvrda lokacije (K6 umetanje sekcije)', () => {
   it('potvrda ("Potvrdi i popravi") pokrece popravak i zatvori okvir', async () => {
     const mountEl = mount();
     renderRepairPanel(ctx(mountEl));
+    ukljuciSekciju(mountEl);
     mountEl.querySelector<HTMLButtonElement>('.lekta-repair-panel__download')!.click();
     mountEl.querySelector<HTMLButtonElement>('.lekta-repair-panel__confirm')!.click();
 
@@ -592,6 +603,7 @@ describe('renderRepairPanel: potvrda lokacije (K6 umetanje sekcije)', () => {
   it('"Odustani" zatvori potvrdu bez popravka', async () => {
     const mountEl = mount();
     renderRepairPanel(ctx(mountEl));
+    ukljuciSekciju(mountEl);
     mountEl.querySelector<HTMLButtonElement>('.lekta-repair-panel__download')!.click();
     mountEl.querySelector<HTMLButtonElement>('.lekta-repair-panel__cancel')!.click();
 

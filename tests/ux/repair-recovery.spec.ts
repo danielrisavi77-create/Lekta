@@ -73,6 +73,10 @@ async function send(page: Page) {
   await expect.poll(async () => {
     if (await potvrdi.isVisible().catch(() => false)) return 'confirm';
     if (await button.isDisabled().catch(() => false)) return 'sending';
+    // Brza pogreška može već vratiti gumb u aktivno stanje između dva očitanja.
+    // Svaki scenarij zatim provjerava točan ishod i zahtjeve.
+    if (await page.getByTestId('repair-recovery').isVisible()) return 'recovery';
+    if (await page.locator('#authModal').isVisible()) return 'auth';
     return 'waiting';
   }, { timeout: 5_000 }).not.toBe('waiting');
   if (await potvrdi.isVisible().catch(() => false)) await potvrdi.click();

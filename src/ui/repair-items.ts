@@ -25,6 +25,7 @@ import { canonicalizeLinkForRepair } from '../analysis/link-doi-structure';
 import { submissionMetadataFingerprint } from '../analysis/cross-file-submission-consistency';
 import { entryTemplateSource } from '../analysis/citation-bibliography-sync';
 import { WHITESPACE_ONLY_CATEGORIES } from '../analysis/typography-structure';
+import { mentorRepairSupported } from './mentor-repair-support';
 import { mentorOverrideApplies } from './mentor-override';
 
 /** Minimalni oblik provjere iz analyzeDocx rezultata (result.checks[]). */
@@ -219,6 +220,8 @@ export function buildRepairableItems(
     if ((!isRecommended && !isRequired) || !e.fixerId || !e.checkId) continue;
     // Mentorova iznimka ima prednost pred vrijednoscu fakulteta, isto kao u analizi.
     const mentor = mentorOverrideParams(e.checkId, profile);
+    // Inače bi poslužitelj odbio iznimku i u dokument upisao vrijednost fakulteta.
+    if (mentorOverrideApplies(e.checkId, profile) && (!mentor || !mentorRepairSupported(e.checkId, mentor))) continue;
     if (isRecommended) {
       // Vrijednost dolazi IZ ZAPISA (pecena projekcija nosi e.value), ne iz `profile`:
       // effectiveRules iz ruleEntries nije zivo wiran u definition.rules (vidi paramsFromValue).

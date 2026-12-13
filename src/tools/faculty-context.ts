@@ -3,6 +3,8 @@
 // jer ovo nosi KATALOSKI identitet (unitId je isti prostor kao ?unit= u app.ts, #tp-unit u
 // naslovnica-page.ts i TitlePageTemplate.unitId) i namjerno prezivljava zatvaranje taba
 // (semestar traje mjesecima), pa je localStorage, ne sessionStorage.
+import { safeStorageGet, STORAGE_KEYS } from '../shared/browser-storage';
+import kratice from '../../data/coverage/unit-kratice.json';
 import type { WorkType } from '../profiles/profile-schema';
 
 export interface ToolFacultyContext {
@@ -67,9 +69,35 @@ export function saveFacultyContext(patch: Partial<ToolFacultyContext>): void {
       localStorage.removeItem(KEY);
       return;
     }
-    const merged = sanitize({ ...readFacultyContext(), ...patch });
+    const old = readFacultyContext();
+    const base = patch.unitId && old.unitId !== patch.unitId ? {} : old;
+    const merged = sanitize({ ...base, ...patch });
     localStorage.setItem(KEY, JSON.stringify(merged));
   } catch {
     /* bez storage-a: izbor se ne pamti unutar ove posjete */
   }
+}
+
+/** Izričit prijenos. Posjet alatu ne smije zamijeniti ručni odabir ni profil iz poveznice. */
+export function offerWorkspaceProfile(
+  select: HTMLSelectElement | null,
+  supported: (id: string) => boolean,
+  apply: (ctx: ToolFacultyContext & { unitId: string }) => void,
+): void {
+  if (!select) return;
+  const pref = safeStorageGet(STORAGE_KEYS.preferences);
+  const ctx = sanitize({ unitId: pref?.unit, program: pref?.program, level: pref?.workType });
+  const { unitId } = ctx;
+  if (!unitId || !supported(unitId)) return;
+  const alias = (kratice.units as Record<string, string>)[unitId] ?? unitId.toUpperCase();
+  const button = select.ownerDocument.createElement('button');
+  button.type = 'button';
+  button.className = 'btn btn-ghost btn-sm';
+  button.dataset.workspaceProfile = unitId;
+  button.textContent = 'Primijeni ' + [alias, ctx.program].filter(Boolean).join(' · ');
+  button.addEventListener('click', () => {
+    apply({ ...ctx, unitId });
+    select.focus();
+  });
+  select.after(button);
 }

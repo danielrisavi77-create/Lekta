@@ -1,3 +1,4 @@
+import { removeLocalCopy } from './remove-local';
 import { IndexedDbDocumentSessionStore } from '../../session/indexeddb-document-session-store';
 import { fetchRepairJobs } from '../../report/repair-history';
 import { repairHistoryConfigFrom } from '../../report/repair-history-config';
@@ -41,6 +42,8 @@ function renderLocal(view: LocalWorkView): string {
   return view.items.map((item) => `<article class="mw-item">
     <a class="mw-item-name" href="${esc(item.href)}">${esc(item.name)}</a>
     <span class="mw-item-meta">${esc(item.stageLabel)} · ${esc(item.expiryLabel)}</span>
+    <button class="mw-remove" type="button" data-local-remove="${esc(item.id)}" aria-label="Obriši s ovog uređaja, ${esc(item.name)}">Obriši s ovog uređaja</button>
+    <span class="mw-error" role="alert"></span>
   </article>`).join('');
 }
 
@@ -81,7 +84,34 @@ async function loadLocal(now: number): Promise<void> {
     const store = new IndexedDbDocumentSessionStore({ indexedDB: globalThis.indexedDB });
     await store.deleteExpired(now);
     const summaries = await store.list(now);
-    paint('localWork', renderLocal(localWorkView({ ok: true, summaries }, now)));
+    const view = localWorkView({ ok: true, summaries }, now);
+    paint('localWork', renderLocal(view));
+    if (view.kind !== 'list') return;
+    const host = document.getElementById('localWork');
+    const buttons = host?.querySelectorAll<HTMLButtonElement>('[data-local-remove]');
+    buttons?.forEach((button, index) => {
+      button.addEventListener('click', async () => {
+        const item = view.items[index];
+        if (!item || button.disabled || item.id !== button.dataset.localRemove) return;
+        button.disabled = true;
+        try {
+          if (!await removeLocalCopy(item, (message) => window.confirm(message), store)) {
+            button.disabled = false;
+            button.focus();
+            return;
+          }
+          await loadLocal(Date.now());
+          const next = host?.querySelector<HTMLElement>('a,button') ?? host;
+          if (next === host && host) host.tabIndex = -1;
+          next?.focus();
+        } catch {
+          button.disabled = false;
+          const error = button.parentElement?.querySelector<HTMLElement>('.mw-error');
+          if (error) error.textContent = 'Brisanje nije uspjelo. Pokušaj ponovno.';
+          button.focus();
+        }
+      });
+    });
   } catch (error) {
     const reason = error instanceof Error ? error.message : 'nepoznat razlog';
     paint('localWork', renderLocal(localWorkView({ ok: false, reason }, now)));
@@ -121,6 +151,9 @@ function start(): void {
   if (retention) retention.textContent = localRetentionText(LOCAL_DOCUMENT_TTL_MS);
   // Namjerno bez `await` jedne za drugom: polovice su neovisne, pa spor ili pokvaren racun ne smije
   // odgoditi popis lokalnih radova, koji ne treba mrezu.
+  window.addEventListener('pageshow', (event) => {
+    if (event.persisted) void loadLocal(Date.now());
+  });
   void loadLocal(now);
   void loadAccount(now);
 }

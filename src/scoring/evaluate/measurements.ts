@@ -24,6 +24,8 @@ export const MEASUREMENTS_VERSION = 1 as const;
 export interface WeightedMode {
   value: unknown;
   share: number;
+  /** Dvije različite vrijednosti imaju jednaku težinu, svaka polovicu ukupne. */
+  tied?: boolean;
   /**
    * Udio mjerljivog teksta kojemu je vrijednost zapisana (0..1); vidi dominant-coverage.ts.
    * Neobavezno: stariji proizvodjaci mjerenja ga ne racunaju i tada vrijedi samo `share`.
@@ -56,7 +58,8 @@ export interface FootnoteMarkerMeasurement {
 export interface DominantsMeasurement {
   font: WeightedMode;
   size: WeightedMode;
-  spacing: WeightedMode;
+  /** Apsolutni prored je zapisan, ali ga nije moguće usporediti s višekratnikom. */
+  spacing: WeightedMode & { hasAbsoluteSpacing?: boolean };
   align: WeightedMode;
 }
 

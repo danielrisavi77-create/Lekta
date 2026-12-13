@@ -21,6 +21,8 @@ import { SOURCE_REGISTRY } from '../src/verification/verification-registry';
 import type { SourceEntry } from '../src/profiles/profile-schema';
 
 const SOURCES = SOURCE_REGISTRY as SourceEntry[];
+const definitionsById = new Map((verifiedProfiles as Array<{ id: string; rules: Record<string, unknown> }>)
+  .map(profile => [profile.id, profile]));
 
 /** checkId-jevi cije *RepairableItem funkcije citaju profil.ruleEntries izravno (vidi gen-profile-runtime-maps.mts). */
 const ASSISTED_RULE_ENTRY_CHECK_IDS = new Set([
@@ -40,7 +42,7 @@ function expectedMaps() {
   for (const id of [...DRAFT_PROFILE_IDS].sort()) {
     const entries = draftRuleEntriesFor(id);
     if (entries.length === 0) continue;
-    advisory[id] = computeDemotedAdvisory({ id }, entries, SOURCES);
+    advisory[id] = computeDemotedAdvisory(definitionsById.get(id) ?? { id }, entries, SOURCES);
     // Os s raskorakom tvrdnje i zrcala ispada i iz REPAIR mape (vidi gen-profile-runtime-maps.mts):
     // inace demotija zaustavi krivo bodovanje, a popravak i dalje upise vrijednost iz zrcala.
     const drifted = new Set(driftDemotedFor(id));
@@ -173,12 +175,16 @@ describe('pecene runtime mape: drift i faithfulness', () => {
 
   it('applyBakedAdvisory bit-identican starom applyScoredAdvisory za SVAKI profil', () => {
     for (const id of Object.keys(bakedAdvisory as Record<string, string[]>)) {
-      const b1 = freshBase();
+      const b1 = { ...freshBase(), ...structuredClone(definitionsById.get(id)?.rules ?? {}) };
+      const b2 = structuredClone(b1);
       const d1 = applyScoredAdvisory(b1, { id }, draftRuleEntriesFor(id), SOURCES);
-      const b2 = freshBase();
       const d2 = applyBakedAdvisory(b2, id);
       expect(d2).toEqual(d1);
       expect(b2).toEqual(b1);
+      if (d1.includes('required-sections')) {
+        expect(applyScoredAdvisory(b1, { id }, draftRuleEntriesFor(id), SOURCES)).toEqual(d1);
+        expect(b1).toEqual(b2);
+      }
     }
   });
 

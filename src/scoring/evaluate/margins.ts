@@ -39,8 +39,7 @@ export function evaluateMargins(sections: readonly SectionMeasurement[], profile
   const firstEnd = sections[0].paragraphIndex;
   const shortFirst = sections.length > 1 && (firstEnd == null || firstEnd <= TITLE_PAGE_MAX_PARAGRAPHS);
   const cover = profile.coverMarginsCm;
-  const incomplete = (cover != null || maximum != null)
-    && sections.some((s) => sides.some((side) => !Number.isFinite(s.margins?.[side])));
+  const incomplete = sections.some((s) => sides.some((side) => !Number.isFinite(s.margins?.[side])));
   sections.forEach(({ margins }, i) => {
     if (!margins) return;
     const isCover = i === 0 && shortFirst;
@@ -51,7 +50,8 @@ export function evaluateMargins(sections: readonly SectionMeasurement[], profile
     })) return;
     for (const side of sides) {
       const got = margins[side];
-      if (got != null && !fits(got, profile.margins[side])) {
+      if (got == null || !Number.isFinite(got)) continue;
+      if (!fits(got, profile.margins[side])) {
         (isCover ? coverBad : bad).push(`${i + 1}. sekcija: ${side} ${got.toFixed(2)} cm`);
       }
     }

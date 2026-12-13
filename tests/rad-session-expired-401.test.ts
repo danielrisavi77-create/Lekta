@@ -23,7 +23,12 @@ vi.mock('../src/auth/session', async (orig) => {
 });
 
 async function mountWithResult(): Promise<typeof import('../src/ui/app')> {
-  localStorage.setItem('lekta.production.v2.1', JSON.stringify({ reportEndpoint: 'https://example.test/report' }));
+  localStorage.setItem('lekta.production.v2.1', JSON.stringify({
+    reportEndpoint: 'https://example.test/report',
+    // U ovom pokusu samo ishod otključavanja dolazi iz simuliranog odgovora.
+    // Pravila FER-a učitaj iz lokalnih podataka bez poziva stvarnom poslužitelju.
+    profileRulesEndpoint: '', analyticsEndpoint: '', errorEndpoint: '',
+  }));
   document.body.innerHTML = RAD.slice(RAD.indexOf('<body')).replace(/<script[\s\S]*?<\/script>/g, '');
   const api = await import('../src/ui/app');
   api.initAnalyzerApp(document);
@@ -33,13 +38,25 @@ async function mountWithResult(): Promise<typeof import('../src/ui/app')> {
   const out = await api.loadAnalyzerDocument(file);
   expect(out.kind).toBe('accepted');
   await vi.waitFor(() => expect(document.querySelector<HTMLButtonElement>('#analyzeBtn')!.disabled).toBe(false), { timeout: 60000 });
-  document.querySelector<HTMLButtonElement>('#analyzeBtn')!.click();
+  const analyze = document.querySelector<HTMLButtonElement>('#analyzeBtn')!;
+  analyze.click();
+  const unit = document.querySelector<HTMLSelectElement>('#unitSelect')!;
+  unit.value = 'fer';
+  unit.dispatchEvent(new Event('change', { bubbles: true }));
+  const program = document.querySelector<HTMLSelectElement>('#programSelect')!;
+  const racunarstvo = [...program.options].find((o) => o.value.includes('Računarstvo'));
+  expect(racunarstvo).toBeDefined();
+  program.value = racunarstvo!.value;
+  program.dispatchEvent(new Event('change', { bubbles: true }));
+  document.querySelector<HTMLButtonElement>('#profileSheetDone')!.click();
+  analyze.click();
   await vi.waitFor(() => expect(document.querySelector('#resultView')!.classList.contains('hidden')).toBe(false), { timeout: 120000 });
   return api;
 }
 
 afterEach(async () => {
   (await import('../src/ui/app')).disposeAnalyzerApp(document);
+  localStorage.removeItem('lekta.production.v2.1');
   document.body.innerHTML = '';
 });
 

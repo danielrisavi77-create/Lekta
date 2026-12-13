@@ -50,6 +50,9 @@ function fireChange(id: string, v: string) { const el = $(id); el.value = v; el.
 describe('citat-page: izbornik fakulteta + bulk (DOM)', () => {
   beforeAll(async () => {
     buildDom();
+    localStorage.setItem('lekta.preferences.v2', JSON.stringify({
+      unit: 'fpzg', program: 'Diplomski studij Politologija', workType: 'seminar',
+    }));
     document.documentElement.removeAttribute('data-lekta-ready');
     expect(document.documentElement.hasAttribute('data-lekta-ready')).toBe(false);
     await import('../src/tools/citat-page'); // init() se okine na import (readyState !== loading)
@@ -58,6 +61,18 @@ describe('citat-page: izbornik fakulteta + bulk (DOM)', () => {
     // naslovnica-page.dom.test.ts + ensureTemplatesHeavy).
     await ensureFacultySpecsLoaded();
     expect(document.documentElement.getAttribute('data-lekta-ready')).toBe('1');
+  });
+
+  it('spremljeni profil iz provjere mijenja citatni stil tek na klik', () => {
+    expect($('#f-faculty').value).toBe('');
+    const button = $('button[data-workspace-profile]');
+    expect(button.textContent).toContain('Primijeni FPZG');
+    button.click();
+    expect($('#f-faculty').value).toBe('fpzg');
+    expect($('#f-style').selectedOptions[0].textContent).toBeTruthy();
+    fireChange('#f-faculty', 'efos');
+    expect($('#f-faculty').value).toBe('efos');
+    fireChange('#f-faculty', '');
   });
 
   it('prazan FPZG unos nije uspjeh niti kopirljiva interpunkcija; djelomicni je nacrt', () => {

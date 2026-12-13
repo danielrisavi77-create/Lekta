@@ -1,3 +1,4 @@
+import { selectedByDefault } from '../../repair/default-selection';
 /**
  * REZULTAT: SVE U JEDNOM (ALIGNMENT Z34): MODEL. Cist modul, bez DOM-a, pa se svaka odluka o tome
  * STO se crta mjeri bez preglednika (`tests/result-live.test.ts`).
@@ -147,7 +148,7 @@ export function zahvatiPlana(stavke: readonly LiveStavka[], popravakDostupan: bo
   const out: ZahvatPlana[] = [];
   for (const s of stavke) {
     const vrsta = s.requiresConfirmation === true ? 'odluka'
-      : s.violated !== false ? 'siguran'
+      : selectedByDefault(s) ? 'siguran'
         : s.recommended === true ? 'odluka'
           : null;
     if (vrsta) out.push({ ruleId: s.ruleId, label: s.label, vrsta, matchKeys: s.matchKeys ?? [] });

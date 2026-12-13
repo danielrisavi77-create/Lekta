@@ -2,13 +2,17 @@
  * CLI: closed-loop kroz CIJELI katalog profila (P4-3 u docs/PLAN_POTPUNA_POKRIVENOST.md).
  *
  *   npx vite-node scripts/run-closed-loop.mts [--limit 50]
- *   npm run closed-loop
+ *   npm run closed-loop -- --proof   # dokaz stvarne promjene na sest profilnih osi
+ *   npm run closed-loop             # povijesna projekcija za usporedivost s ratchetom
+ *
+ * Povijesni 'pass' mjeri zavrsno stanje, ukljucujuci 0/0 i prethodno ispravne vrijednosti.
+ * Ne koristiti ga kao dokaz popravka. --proof ima zaseban izlaz bez prepisivanja te projekcije.
  *
  * Zasto izvan `npm run check`: svaki profil su DVIJE stvarne analize plus popravak. Uzorak od 8
  * profila zivi u `tests/closed-loop-profiles.test.ts` i cuva ponasanje na svakoj promjeni; ovaj
  * pogon prolazi cijeli katalog profila i pise izvjestaj koji hrani `proof` os completion ledgera.
  *
- * Isti korisnicki tok kao test: dokument nastaje iz profilovih pravila, popravak se bira kao u
+ * Povijesni tok: dokument nastaje iz profilovih pravila, popravak se bira kao u
  * sucelju (`buildDefaultRepairRequests` + deep, koji je u panelu ukljucen po zadanom).
  */
 import type { AnalysisLike } from '../tests/helpers/closed-loop-wiring';
@@ -125,7 +129,7 @@ const AXIS_CHECK_ID: Record<string, string> = {
  *   croatian-typography  format.typography.consistency   max 0   informativna
  *   link-doi             nema provjere                     -     nema
  *
- * Zasto je to zamka a ne sitnica: `axisResolved` vraca `true` cim je `max === 0` (nebodovana
+ * Zasto je to zamka a ne sitnica: `legacyEndState` vraca `true` cim je `max === 0` (nebodovana
  * provjera ne moze kaznjavati). Da su te tri osi naivno ozicene, svaka bi se na SVAKOM profilu
  * odmah javila kao rijesena i matrica bi dobila 407 x 3 = 1221 celiju laznog dokaza. To je isti
  * razred kao "vakuumsko zeleno" iz hijerarhije naslova.
@@ -147,8 +151,8 @@ function checkForAxis(checks: Array<{ id?: string | null; title?: string }>, axi
   return wanted ? checks.find((c) => c.id === wanted) : undefined;
 }
 
-/** Provjera je rijesena kad vise ne kaznjava dokument (puni bodovi ili nije bodovana). */
-function axisResolved(check: { earned?: number; max?: number } | undefined): boolean {
+/** Povijesna metrika: puni bodovi ili nebodovana provjera. Ne dokazuje prijelaz ni zahvat. */
+function legacyEndState(check: { earned?: number; max?: number } | undefined): boolean {
   if (!check) return false;
   return (check.max ?? 0) === 0 || (check.earned ?? 0) >= (check.max ?? 0);
 }
@@ -268,10 +272,9 @@ async function runProfile(profileId: string): Promise<Row> {
     );
 
     const afterChecks = (after.checks ?? []) as Array<{ id?: string | null; title?: string; earned?: number; max?: number }>;
-    // Os bez bodovane provjere ne moze biti `resolved`: `axisResolved` bi ju zbog `max === 0`
-    // proglasio rijesenom bez ijednog dokaza.
+    // Povijesni format izuzima samo strukturne osi. --proof odbacuje i profilne 0/0.
     const axesResolved = violated.filter(
-      (axis) => !STRUCTURAL_WITHOUT_SCORED_CHECK.has(axis) && axisResolved(checkForAxis(afterChecks, axis)),
+      (axis) => !STRUCTURAL_WITHOUT_SCORED_CHECK.has(axis) && legacyEndState(checkForAxis(afterChecks, axis)),
     );
     /**
      * Osi bez bodovane provjere IZLAZE iz presude, ne samo iz `axesResolved`.
@@ -362,42 +365,56 @@ async function runProfile(profileId: string): Promise<Row> {
   }
 }
 
-const profileIds = (VERIFIED_PROFILES_WITH_DRAFTS as Array<{ id: string }>).map((p) => p.id).slice(0, limit);
-
-const rows: Row[] = [];
-for (const [index, profileId] of profileIds.entries()) {
-  rows.push(await runProfile(profileId));
-  if ((index + 1) % 50 === 0) console.log(`  ... ${index + 1}/${profileIds.length}`);
+if (process.argv.includes('--proof')) {
+  if (limitFlag > -1 || !useStructural) throw new Error('--proof zahtijeva cijeli katalog bez dodatnih opcija.');
+  const { proveCatalogRepairs } = await import('../tests/helpers/profile-repair-proof');
+  const proof = await proveCatalogRepairs();
+  mkdirSync(join(root, '.artifacts'), { recursive: true });
+  writeFileSync(join(root, '.artifacts', 'closed-loop-proof.json'), JSON.stringify(proof, null, 2) + '\n');
+  console.log('Dokaz po profilu i vrsti rada, šest osi oblikovanja (.artifacts/closed-loop-proof.json)', proof.byOutcome);
+  if (proof.byOutcome.error || proof.byOutcome.regression || proof.byOutcome.incomplete) process.exitCode = 1;
+} else {
+  console.warn('Povijesna projekcija završnog stanja. Za dokaz popravka pokreni npm run closed-loop -- --proof.');
+  await writeLegacyReport();
 }
-rows.sort((a, b) => a.profileId.localeCompare(b.profileId));
 
-const byOutcome = rows.reduce<Record<string, number>>((acc, row) => {
-  acc[row.outcome] = (acc[row.outcome] ?? 0) + 1;
-  return acc;
-}, {});
+async function writeLegacyReport() {
+  const profileIds = (VERIFIED_PROFILES_WITH_DRAFTS as Array<{ id: string }>).map((p) => p.id).slice(0, limit);
 
-const report = {
-  schemaVersion: 1,
-  profileCount: rows.length,
-  byOutcome,
-  rows,
-};
+  const rows: Row[] = [];
+  for (const [index, profileId] of profileIds.entries()) {
+    rows.push(await runProfile(profileId));
+    if ((index + 1) % 50 === 0) console.log(`  ... ${index + 1}/${profileIds.length}`);
+  }
+  rows.sort((a, b) => a.profileId.localeCompare(b.profileId));
 
-mkdirSync(join(root, 'docs', 'generated'), { recursive: true });
-writeFileSync(join(root, 'docs', 'generated', 'closed-loop.json'), JSON.stringify(report, null, 2) + '\n');
+  const byOutcome = rows.reduce<Record<string, number>>((acc, row) => {
+    acc[row.outcome] = (acc[row.outcome] ?? 0) + 1;
+    return acc;
+  }, {});
 
-console.log('=== Closed-loop kroz katalog ===');
-console.log(`profila: ${rows.length}`);
-for (const [outcome, n] of Object.entries(byOutcome).sort((a, b) => b[1] - a[1])) {
-  console.log(`  ${String(n).padStart(4)}  ${outcome}`);
-}
-const bad = rows.filter((r) => r.outcome === 'regression' || r.outcome === 'error');
-if (bad.length) {
+  const report = {
+    schemaVersion: 1,
+    profileCount: rows.length,
+    byOutcome,
+    rows,
+  };
+
+  mkdirSync(join(root, 'docs', 'generated'), { recursive: true });
+  writeFileSync(join(root, 'docs', 'generated', 'closed-loop.json'), JSON.stringify(report, null, 2) + '\n');
+
+  console.log('=== Closed-loop kroz katalog ===');
+  console.log(`profila: ${rows.length}`);
+  for (const [outcome, n] of Object.entries(byOutcome).sort((a, b) => b[1] - a[1])) {
+    console.log(`  ${String(n).padStart(4)}  ${outcome}`);
+  }
+  const bad = rows.filter((r) => r.outcome === 'regression' || r.outcome === 'error');
+  if (bad.length) {
+    console.log('');
+    console.log(`PROBLEMI (${bad.length}):`);
+    for (const row of bad.slice(0, 20)) console.log(`  ${row.profileId}: ${row.outcome}${row.note ? ` (${row.note})` : ''}`);
+    if (bad.length > 20) console.log(`  ... jos ${bad.length - 20}`);
+  }
   console.log('');
-  console.log(`PROBLEMI (${bad.length}):`);
-  for (const row of bad.slice(0, 20)) console.log(`  ${row.profileId}: ${row.outcome}${row.note ? ` (${row.note})` : ''}`);
-  if (bad.length > 20) console.log(`  ... jos ${bad.length - 20}`);
+  console.log('zapisano: docs/generated/closed-loop.json');
 }
-console.log('');
-console.log('zapisano: docs/generated/closed-loop.json');
-

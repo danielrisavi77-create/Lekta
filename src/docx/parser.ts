@@ -414,6 +414,38 @@ export function readPPr(pPr: any): any {
 /** Spoji vise objekata preskacuci falsy (kaskada stilova). */
 export function merge(...objs: any[]): any { return Object.assign({}, ...objs.filter(Boolean)); }
 
+interface ParagraphProperties {
+  line?: number | null;
+  lineRule?: string | null;
+  align?: string | null;
+  before?: number | null;
+  after?: number | null;
+  outline?: number | null;
+  num?: boolean;
+  numId?: string | null;
+  numIlvl?: number | null;
+}
+
+/**
+ * readPPr vraća null i za odsutno svojstvo i za prored izražen u točkama.
+ * Prvo nasljeđuje vrijednost, drugo izričito poništava omjer roditelja.
+ * Isti redoslijed vrijedi za basedOn, zadane postavke i izravno oblikovanje.
+ */
+export function mergeParagraphProperties(...layers: ParagraphProperties[]): ParagraphProperties {
+  const result: ParagraphProperties = Object.assign({}, ...layers);
+  for (const layer of layers) {
+    if (layer.align != null) result.align = layer.align;
+    // Razmaci se nasljeđuju neovisno, a izričita nula poništava razmak roditelja.
+    if (layer.before != null) result.before = layer.before;
+    if (layer.after != null) result.after = layer.after;
+    if (layer.line != null || layer.lineRule === 'exact' || layer.lineRule === 'atLeast') {
+      result.line = layer.line ?? null;
+      result.lineRule = layer.lineRule ?? 'auto';
+    }
+  }
+  return result;
+}
+
 /** Izgradi rjesavac kaskade stilova iz styles.xml. */
 export function parseStyles(xml: any): any {
   const styles = new Map<string, any>();
@@ -424,11 +456,11 @@ export function parseStyles(xml: any): any {
     const id = attr(s, 'w:styleId');
     if (!id) continue;
     const styleType = attr(s, 'w:type') || '';
-    if (styleType === 'paragraph' && attr(s, 'w:default') === '1') defaultParagraphStyleId = id;
+    if (styleType === 'paragraph' && /^(?:1|true|on)$/i.test(attr(s, 'w:default') || '')) defaultParagraphStyleId = id;
     styles.set(id, { id, name: attr(direct(s, 'w:name'), 'w:val') || id, basedOn: attr(direct(s, 'w:basedOn'), 'w:val') || null, type: attr(s, 'w:type') || '', r: readRPr(direct(s, 'w:rPr')), p: readPPr(direct(s, 'w:pPr')) });
   }
   /**
-   * FALLBACK PO IMENU kad nijedan stil ne nosi `w:default="1"`.
+   * FALLBACK PO IMENU kad nijedan stil nema uključenu zastavicu `w:default`.
    *
    * Do 2026-09-01 je zadani paragraf stil bio ISKLJUCIVO onaj sa zastavicom. Dokument bez nje je
    * time za analizu ostajao bez ijednog nasljedivog paragraf stila, pa su odlomci bez `w:pStyle`
@@ -463,7 +495,11 @@ export function parseStyles(xml: any): any {
     if (cache.has(id)) return cache.get(id);
     if (seen.has(id)) return { r: {}, p: {}, name: id };
     seen.add(id);
-    const s = styles.get(id), b = resolve(s.basedOn, seen), o = { r: merge(b.r, s.r), p: merge(b.p, s.p), name: s.name, id };
+    const s = styles.get(id), b = resolve(s.basedOn, seen), o = { r: merge(b.r, s.r), p: mergeParagraphProperties(b.p, s.p), name: s.name, id };
+    // Naziv i tematska oznaka su dva zapisa istog fonta. Sačuvaj samo jači
+    // zapis prije nego što analiza razriješi temu iz word/theme/theme1.xml.
+    if (s.r.fontTheme) delete o.r.font;
+    if (s.r.font) delete o.r.fontTheme;
     // `w:vanish` je toggle: svaka razina `basedOn` lanca koja ga ukljucuje preokrece stanje, pa dva
     // ukljucena vanish-a u lancu daju vidljiv tekst (Codex runda 2, #17a). `merge` bi uzeo zadnji.
     o.r.hidden = (b.r.hidden === true) !== (s.r.hidden === true);

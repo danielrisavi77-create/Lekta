@@ -512,6 +512,9 @@ describe('Z8: stepper, list presude, pager i sekundarni listovi', () => {
     expect(model.authority.kind).toBe('limited');
     expect(mount.querySelector('[data-cockpit-eyebrow]')?.textContent).toContain('Djelomično provjeren izvor');
     expect(mount.querySelector('[data-cockpit-caveat]')?.textContent).toBe(model.authority.description);
+    expect(mount.querySelector('[data-cockpit-stamp]')).toBeNull();
+    expect(mount.querySelector('.cockpit-marks')?.textContent).toContain('Provjeri izvore pravila');
+    expect(mount.textContent).not.toContain('Profil nije potvrđen');
     expect(mount.textContent).toContain('moguća odstupanja');
   });
 

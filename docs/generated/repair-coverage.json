@@ -12793,7 +12793,7 @@
       "fixerId": "font-fixer",
       "checkId": "font",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "unisb-sfsb-zavrsni",
@@ -12809,7 +12809,7 @@
       "fixerId": "line-spacing-fixer",
       "checkId": "line-spacing",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "unisb-sfsb-zavrsni",
@@ -12825,7 +12825,7 @@
       "fixerId": "font-fixer",
       "checkId": "font",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "unisb-sfsb-diplomski",
@@ -12841,7 +12841,7 @@
       "fixerId": "line-spacing-fixer",
       "checkId": "line-spacing",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "unisb-sfsb-diplomski",
@@ -12857,7 +12857,7 @@
       "fixerId": "font-fixer",
       "checkId": "font",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "unisb-teho-zavrsni",
@@ -12873,7 +12873,7 @@
       "fixerId": "line-spacing-fixer",
       "checkId": "line-spacing",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "unisb-teho-zavrsni",
@@ -12889,7 +12889,7 @@
       "fixerId": "font-fixer",
       "checkId": "font",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "unisb-teho-diplomski",
@@ -12905,7 +12905,7 @@
       "fixerId": "line-spacing-fixer",
       "checkId": "line-spacing",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "unisb-teho-diplomski",
@@ -12921,7 +12921,7 @@
       "fixerId": "font-fixer",
       "checkId": "font",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "unisb-btho-zavrsni",
@@ -12937,7 +12937,7 @@
       "fixerId": "line-spacing-fixer",
       "checkId": "line-spacing",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "unisb-btho-zavrsni",
@@ -12953,7 +12953,7 @@
       "fixerId": "font-fixer",
       "checkId": "font",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "unisb-btho-diplomski",
@@ -12969,7 +12969,7 @@
       "fixerId": "line-spacing-fixer",
       "checkId": "line-spacing",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "unisb-btho-diplomski",
@@ -12985,7 +12985,7 @@
       "fixerId": "font-fixer",
       "checkId": "font",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "unisb-odhz-zavrsni",
@@ -13001,7 +13001,7 @@
       "fixerId": "line-spacing-fixer",
       "checkId": "line-spacing",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "unisb-odhz-zavrsni",
@@ -13017,7 +13017,7 @@
       "fixerId": "font-fixer",
       "checkId": "font",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "unisb-odhz-diplomski",
@@ -13033,7 +13033,7 @@
       "fixerId": "line-spacing-fixer",
       "checkId": "line-spacing",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "unisb-odhz-diplomski",

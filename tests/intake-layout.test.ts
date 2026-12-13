@@ -122,7 +122,7 @@ describe('Z7 papir ulaza: sedam elemenata predloska', () => {
     expect(bezCssKomentara(CSS), 'stil koraka Z7 je ostao bez markupa').not.toContain('.intake-koraci');
     const foot = doc.querySelector('.intake-poziv [data-intake-foot]');
     expect(foot, 'obecanje o uredjaju je ispalo s lista').not.toBeNull();
-    expect(tekst(foot)).toContain('Dokument ostaje na uređaju');
+    expect(tekst(foot)).toContain('Lokalna kopija u pregledniku do 24 sata');
     // KONTROLA: gard bi koracima nasao ime da ga ima; tvrdnja o odsutnosti bez ovoga ne dokazuje nista.
     expect(`${HTML}<ol class="intake-koraci"></ol>`).toContain('intake-koraci');
   });
@@ -131,7 +131,7 @@ describe('Z7 papir ulaza: sedam elemenata predloska', () => {
     const foot = doc.querySelector('[data-intake-foot]');
     expect(foot, 'nema podnozja papira').not.toBeNull();
     expect([...foot!.children].map((el) => tekst(el)))
-      .toEqual(['Dokument ostaje na uređaju', 'Provjeravamo formu, ne sadržaj']);
+      .toEqual(['Lokalna kopija u pregledniku do 24 sata', 'Provjeravamo formu, ne sadržaj']);
     // Stari oblik mora NESTATI iz CIJELE datoteke, komentare ukljucujuci (pregled Z7, 2026-09-20).
     // Do sada je gard prikivao komentar koji ime spominje, pa bi njegovo uredjivanje rusilo test
     // koji o markupu nista ne tvrdi. Obrazlozenje uklanjanja pripada poruci commita, ne markupu.
@@ -653,7 +653,7 @@ describe('Z7 a11y: zaglavlje, kicker, naslov, uvod i podnozje nisu u gumbu', () 
     'Rok predaje',
     'Rok još nije unesen',
     'CITAT I LITERATURA',
-    'Dokument ostaje na uređaju',
+    'Lokalna kopija u pregledniku do 24 sata',
     'Provjeravamo formu, ne sadržaj',
   ];
 
@@ -776,7 +776,9 @@ describe('A-08 i A-09: istinit promo i upload na dodir', () => {
   it('A-08: oznaka videa ne obecava popravak ni ocjenu 100, nego popis nalaza i placeni popravak', () => {
     const oznaka = ulaz().querySelector('[data-promo-video]')?.getAttribute('aria-label') ?? '';
     expect(oznaka).toContain('pokaže popis nalaza');
-    expect(oznaka).toContain('popravak je zasebna, plaćena usluga');
+    expect(oznaka).toContain('U planiranoj ponudi popravak je zasebna, plaćena usluga.');
+    expect(oznaka).toContain('Tijekom besplatne bete nema naplate.');
+    expect(ulaz().querySelector('.intake-promo__head')?.textContent).toContain('Tijekom besplatne bete nema naplate.');
     expect(oznaka).not.toMatch(/ocjene 100|popravi formu/);
   });
 

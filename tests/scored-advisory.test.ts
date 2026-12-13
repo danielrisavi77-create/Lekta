@@ -2,6 +2,7 @@
 import { describe, it, expect } from 'vitest';
 import { applyScoredAdvisory, DEMOTABLE_CHECK_IDS } from '../src/profiles/advisory-demotion';
 import { draftRuleEntriesFor } from '../src/profiles/drafts-runtime';
+import { composeAnalysisProfile } from '../src/profiles/compose-profile';
 import { SOURCE_REGISTRY } from '../src/verification/verification-registry';
 import type { SourceEntry } from '../src/profiles/profile-schema';
 
@@ -49,9 +50,24 @@ describe('applyScoredAdvisory: boduje samo verificirani scored skup', () => {
     expect(base.advisoryDimensions).toBeUndefined();
   });
 
+  it('nacrt ne propisuje dijelove rada, ali izričita uputa katedre vrijedi i dalje', () => {
+    const id = 'fer-seminarski';
+    const base = { ...freshBase(), requiredSections: [{ key: 'uvod' }] };
+    const demoted = applyScoredAdvisory(base, { id }, draftRuleEntriesFor(id), SOURCES);
+    expect(demoted).toContain('required-sections');
+    expect(base.requiredSections).toEqual([]);
+    const requiredSections = [{ key: 'zakljucak', label: 'Zaključak', terms: ['zaključak'] }];
+    const profile = composeAnalysisProfile({
+      definition: { id, rules: { requiredSections: [{ key: 'uvod' }] } },
+      department: { rules: { requiredSections } }, workType: 'seminar', citationStyle: 'fpzg',
+    });
+    expect(profile.requiredSections).toEqual(requiredSections);
+    expect(profile.advisoryDimensions).not.toContain('required-sections');
+  });
+
   it('demotira samo poznate strojno provjerljive dimenzije', () => {
     expect(DEMOTABLE_CHECK_IDS).toEqual(
-      ['font', 'font-size', 'line-spacing', 'margins', 'justify', 'paper-size', 'toc', 'page-numbers'],
+      ['font', 'font-size', 'line-spacing', 'margins', 'justify', 'paper-size', 'toc', 'page-numbers', 'required-sections'],
     );
   });
 });

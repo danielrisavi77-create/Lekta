@@ -20,6 +20,7 @@ import { normalizeCheckFlags } from './profile-baseline';
 import { applyBakedAdvisory } from './profile-runtime-maps';
 import { demotionProtectedBy } from './advisory-levers';
 import { citationMeta } from '../citations/citation-meta';
+import { accessDateDependsOnStyle, requiresCitationChoice } from '../citations/choice-policy';
 
 /** Vrste rada koje bez posebnog profila idu na olaksani (light) baseline. */
 export const LIGHT_BASELINE_WORK_TYPES = ['seminar', 'project', 'article'] as const;
@@ -121,6 +122,7 @@ export function composeAnalysisProfile(input: ComposeProfileInput): Record<strin
 
   normalizeCheckFlags(base as never);
 
+  const protectedIds = demotionProtectedBy(overlay);
   if (override) {
     base.font = [override.font.trim() || 'Times New Roman'];
     base.size = [Number(override.sizePt) || 12];
@@ -136,18 +138,23 @@ export function composeAnalysisProfile(input: ComposeProfileInput): Record<strin
     base.checkSize = true;
     base.checkSpacing = true;
     base.checkMargins = true;
-    base.checkJustify = true;
+    for (const id of ['font', 'font-size', 'line-spacing', 'margins']) protectedIds.add(id);
   }
 
   const cit = citationMeta(citationStyle);
-  base.accessDate = (definition?.rules as Record<string, unknown> | undefined)?.accessDate ?? cit.accessDate;
+  const profileDate = definition && !accessDateDependsOnStyle(definition.id)
+    ? definition.rules?.accessDate : undefined;
+  base.accessDate = profileDate ?? cit.accessDate;
   base.citationMode = cit.mode;
+  // Profil može samostalno tražiti datum pristupa, neovisno o izboru stila.
+  if (definition && requiresCitationChoice(definition.id)) {
+    base.citationChoiceProfileId = definition.id;
+    base.accessDateFromProfile = profileDate === true;
+  }
 
-  // Scored/advisory demotija ide ZADNJA i samo bez overridea: korisnikov izricit zahtjev ne smije
-  // biti demotiran u informativan. Profil bez ruleEntries ostaje netaknut (advisoryDimensions unset).
-  // Dimenzije koje je katedra izricito propisala su zasticene: advisory mapa govori o izvoru
-  // OSNOVNOG profila i ne moze ponistiti noviji, specificniji izvor katedre.
-  if (!override && definition) applyBakedAdvisory(base, definition.id, demotionProtectedBy(overlay));
+  // Izuzete su samo vrijednosti koje su zadali katedra ili mentor. Ostale preporuke
+  // (npr. format papira ili numeriranje) i dalje ne utječu na ocjenu.
+  if (definition) applyBakedAdvisory(base, definition.id, protectedIds);
 
   return base;
 }

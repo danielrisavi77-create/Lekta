@@ -162,31 +162,7 @@ export function unambiguousMismatch(selected: string, signals: WorkTypeSignals):
   return workTypeMismatchLevel(selected, signals) === 'block';
 }
 
-const DIACRITICS: Record<string, string> = { č: 'c', ć: 'c', š: 's', ž: 'z', đ: 'd' };
-function cleanText(s: string): string {
-  return (s || '')
-    .toLowerCase()
-    .replace(/[čćšžđ]/g, (m) => DIACRITICS[m] || m)
-    .replace(/\s+/g, ' ');
-}
-
-/**
- * Prepoznaj vrstu rada iz teksta naslovnice (prve stranice). Konzervativno i redom specificnosti;
- * uklanja "preddiplomski"/"prijediplomski" prije provjere "diplomski rad" da razina studija ne
- * lazno oznaci diplomski. Vraca profilsku oznaku ili null.
- */
-export function detectTitleWorkTypeMarker(rawFrontText: string): ProfileWorkType | null {
-  let t = cleanText(rawFrontText);
-  if (!t) return null;
-  if (/doktorsk|disertacij/.test(t)) return 'doctoral';
-  if (/specijalist/.test(t)) return 'specialist';
-  // Ukloni razinu studija koja sadrzi substring "diplomski".
-  t = t.replace(/preddiplomsk[a-z]*/g, ' ').replace(/prijediplomsk[a-z]*/g, ' ');
-  if (/diplomsk[a-z]* rad[a-z]*/.test(t)) return 'graduate';
-  if (/zavrsn[a-z]* rad[a-z]*/.test(t)) return 'final';
-  if (/seminarsk[a-z]* rad[a-z]*/.test(t)) return 'seminar';
-  return null;
-}
+export { detectTitleWorkTypeMarker } from './work-title.ts';
 
 /** Izlozi ucitani scope (za dijagnostiku/testove). */
 export function workTypeScope(): WorkTypeScope { return SCOPE; }

@@ -21,7 +21,11 @@ import {
   type RepairWorkflowState,
 } from '../repair/workflow-controller';
 
+import { selectedByDefault } from '../repair/default-selection';
+
 export interface WorkflowItemLike {
+  requiresConfirmation?: boolean;
+  recommended?: boolean;
   ruleId: string;
   violated?: boolean;
 }
@@ -75,7 +79,7 @@ export function bindRepairWorkflow<TResult>(opts: RepairWorkflowBindingOptions<T
     opts.sessionToken,
   );
   // Zadani odabir je isti kao dosadasnji DOM default: prekrseno je predodabrano, ostalo opt-in.
-  controller.plan(items.map((i) => i.ruleId), items.filter((i) => i.violated !== false).map((i) => i.ruleId));
+  controller.plan(items.map((i) => i.ruleId), items.filter(selectedByDefault).map((i) => i.ruleId));
 
   // C6: promjena se javlja po USPOREDBI serijaliziranog skupa, ne po dogadjaju. Ledger salje
   // `change` i kad kontroler odbije (izvrsenje u tijeku) pa se checkbox vrati, a `applySelection`

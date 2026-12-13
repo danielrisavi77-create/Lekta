@@ -76,13 +76,13 @@
       "outcome": "no-op",
       "before": {
         "checkCount": 19,
-        "passCount": 11,
-        "score": 85
+        "passCount": 10,
+        "score": 84
       },
       "after": {
         "checkCount": 19,
-        "passCount": 11,
-        "score": 85
+        "passCount": 10,
+        "score": 84
       },
       "beforeEntryCount": 4,
       "afterEntryCount": 4,
@@ -103,10 +103,7 @@
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
       "manualOnlyCount": 3,
-      "unmappedMatchKeys": [
-        "Consistency Engine",
-        "Dosljednost"
-      ],
+      "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
       "outputReadable": true,
@@ -131,13 +128,13 @@
       "outcome": "no-op",
       "before": {
         "checkCount": 19,
-        "passCount": 11,
-        "score": 85
+        "passCount": 10,
+        "score": 84
       },
       "after": {
         "checkCount": 19,
-        "passCount": 11,
-        "score": 85
+        "passCount": 10,
+        "score": 84
       },
       "beforeEntryCount": 4,
       "afterEntryCount": 4,
@@ -158,10 +155,7 @@
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
       "manualOnlyCount": 3,
-      "unmappedMatchKeys": [
-        "Consistency Engine",
-        "Dosljednost"
-      ],
+      "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
       "outputReadable": true,
@@ -214,10 +208,7 @@
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
       "manualOnlyCount": 3,
-      "unmappedMatchKeys": [
-        "Consistency Engine",
-        "Dosljednost"
-      ],
+      "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
       "outputReadable": true,
@@ -245,13 +236,13 @@
       "outcome": "review",
       "before": {
         "checkCount": 19,
-        "passCount": 9,
-        "score": 82
+        "passCount": 8,
+        "score": 80
       },
       "after": {
         "checkCount": 19,
-        "passCount": 10,
-        "score": 92
+        "passCount": 9,
+        "score": 91
       },
       "beforeEntryCount": 4,
       "afterEntryCount": 4,
@@ -263,7 +254,6 @@
         "consistency-fixer"
       ],
       "changedFixerIds": [
-        "section-insert-fixer",
         "toc-field-fixer"
       ],
       "targetedCheckCount": 0,
@@ -275,10 +265,7 @@
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
       "manualOnlyCount": 2,
-      "unmappedMatchKeys": [
-        "Consistency Engine",
-        "Dosljednost"
-      ],
+      "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
       "outputReadable": true,
@@ -306,12 +293,12 @@
       "outcome": "review",
       "before": {
         "checkCount": 19,
-        "passCount": 10,
+        "passCount": 9,
         "score": 90
       },
       "after": {
         "checkCount": 19,
-        "passCount": 11,
+        "passCount": 10,
         "score": 100
       },
       "beforeEntryCount": 4,
@@ -336,10 +323,7 @@
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
       "manualOnlyCount": 1,
-      "unmappedMatchKeys": [
-        "Consistency Engine",
-        "Dosljednost"
-      ],
+      "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
       "outputReadable": true,
@@ -367,12 +351,12 @@
       "outcome": "review",
       "before": {
         "checkCount": 19,
-        "passCount": 10,
+        "passCount": 9,
         "score": 90
       },
       "after": {
         "checkCount": 19,
-        "passCount": 11,
+        "passCount": 10,
         "score": 100
       },
       "beforeEntryCount": 4,
@@ -398,10 +382,7 @@
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
       "manualOnlyCount": 1,
-      "unmappedMatchKeys": [
-        "Consistency Engine",
-        "Dosljednost"
-      ],
+      "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
       "outputReadable": true,
@@ -457,10 +438,7 @@
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
       "manualOnlyCount": 2,
-      "unmappedMatchKeys": [
-        "Consistency Engine",
-        "Dosljednost"
-      ],
+      "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
       "outputReadable": true,
@@ -508,16 +486,16 @@
       "profileId": "fer-diplomski",
       "holdout": false,
       "expectationProvenance": "derived",
-      "outcome": "review",
+      "outcome": "no-op",
       "before": {
         "checkCount": 19,
-        "passCount": 11,
-        "score": 76
+        "passCount": 10,
+        "score": 75
       },
       "after": {
         "checkCount": 19,
-        "passCount": 11,
-        "score": 76
+        "passCount": 10,
+        "score": 75
       },
       "beforeEntryCount": 14,
       "afterEntryCount": 14,
@@ -530,9 +508,7 @@
         "field-integrity-fixer",
         "consistency-fixer"
       ],
-      "changedFixerIds": [
-        "field-integrity-fixer"
-      ],
+      "changedFixerIds": [],
       "targetedCheckCount": 0,
       "targetedResolvedCount": 0,
       "targetedUnresolvedCount": 0,
@@ -542,15 +518,7 @@
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
       "manualOnlyCount": 3,
-      "unmappedMatchKeys": [
-        "Consistency Engine",
-        "Dosljednost",
-        "Komentari",
-        "Metapodaci",
-        "Praćenje promjena",
-        "Skriveni tekst",
-        "Word polja"
-      ],
+      "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
       "outputReadable": true,
@@ -560,7 +528,6 @@
       "integrityFailure": null,
       "manualReviewRequired": true,
       "manualReviewReasons": [
-        "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
       "visibleTextProblems": [],
@@ -573,7 +540,7 @@
       "profileId": "fpzg-novinarstvo-diplomski",
       "holdout": true,
       "expectationProvenance": "derived",
-      "outcome": "review",
+      "outcome": "pass",
       "before": {
         "checkCount": 35,
         "passCount": 14,
@@ -581,8 +548,8 @@
       },
       "after": {
         "checkCount": 35,
-        "passCount": 20,
-        "score": 86
+        "passCount": 18,
+        "score": 83
       },
       "beforeEntryCount": 8,
       "afterEntryCount": 8,
@@ -602,36 +569,20 @@
         "link-doi-fixer"
       ],
       "changedFixerIds": [
-        "field-integrity-fixer",
         "font-fixer",
         "line-spacing-fixer",
-        "alignment-fixer",
-        "section-surgery-fixer",
-        "bibliography-repair-fixer",
-        "required-section-fixer"
+        "alignment-fixer"
       ],
-      "targetedCheckCount": 7,
+      "targetedCheckCount": 4,
       "targetedResolvedCount": 4,
-      "targetedUnresolvedCount": 3,
+      "targetedUnresolvedCount": 0,
       "autoUnresolvedCount": 0,
       "autoUnresolvedChecks": [],
-      "assistedUnresolvedCount": 3,
-      "assistedUnresolvedChecks": [
-        "citation.author-year.missing-reference",
-        "reference.uncited",
-        "structure.sections.profile"
-      ],
-      "awaitingConfirmationCount": 1,
-      "manualOnlyCount": 4,
-      "unmappedMatchKeys": [
-        "Consistency Engine",
-        "Dosljednost",
-        "Komentari",
-        "Metapodaci",
-        "Praćenje promjena",
-        "Skriveni tekst",
-        "Word polja"
-      ],
+      "assistedUnresolvedCount": 0,
+      "assistedUnresolvedChecks": [],
+      "awaitingConfirmationCount": 0,
+      "manualOnlyCount": 8,
+      "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
       "outputReadable": true,
@@ -642,7 +593,6 @@
       "manualReviewRequired": true,
       "manualReviewReasons": [
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
-        "ciljani-check-nije-u-potpunosti-riješen",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
       "visibleTextProblems": [],
@@ -651,9 +601,7 @@
         "format.font.dominant:fail->pass",
         "format.justify.body:warn->pass",
         "format.size.body:fail->pass",
-        "format.spacing.body:fail->pass",
-        "reference.access-date:unmeasurable->pass",
-        "reference.alphabetical:warn->pass"
+        "format.spacing.body:fail->pass"
       ]
     },
     {
@@ -665,13 +613,13 @@
       "outcome": "pass",
       "before": {
         "checkCount": 19,
-        "passCount": 5,
-        "score": 42
+        "passCount": 4,
+        "score": 38
       },
       "after": {
         "checkCount": 19,
-        "passCount": 9,
-        "score": 76
+        "passCount": 8,
+        "score": 75
       },
       "beforeEntryCount": 4,
       "afterEntryCount": 4,
@@ -750,12 +698,10 @@
         "section-surgery-fixer"
       ],
       "changedFixerIds": [
-        "field-integrity-fixer",
         "font-fixer",
         "line-spacing-fixer",
         "paper-size-fixer",
-        "alignment-fixer",
-        "section-surgery-fixer"
+        "alignment-fixer"
       ],
       "targetedCheckCount": 4,
       "targetedResolvedCount": 4,
@@ -766,15 +712,7 @@
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
       "manualOnlyCount": 5,
-      "unmappedMatchKeys": [
-        "Consistency Engine",
-        "Dosljednost",
-        "Komentari",
-        "Metapodaci",
-        "Praćenje promjena",
-        "Skriveni tekst",
-        "Word polja"
-      ],
+      "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
       "outputReadable": true,
@@ -803,7 +741,7 @@
       "profileId": "fpzg-politologija-zavrsni",
       "holdout": false,
       "expectationProvenance": "derived",
-      "outcome": "review",
+      "outcome": "no-op",
       "before": {
         "checkCount": 34,
         "passCount": 25,
@@ -825,10 +763,7 @@
         "consistency-fixer",
         "section-surgery-fixer"
       ],
-      "changedFixerIds": [
-        "field-integrity-fixer",
-        "section-surgery-fixer"
-      ],
+      "changedFixerIds": [],
       "targetedCheckCount": 0,
       "targetedResolvedCount": 0,
       "targetedUnresolvedCount": 0,
@@ -838,15 +773,7 @@
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
       "manualOnlyCount": 0,
-      "unmappedMatchKeys": [
-        "Consistency Engine",
-        "Dosljednost",
-        "Komentari",
-        "Metapodaci",
-        "Praćenje promjena",
-        "Skriveni tekst",
-        "Word polja"
-      ],
+      "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
       "outputReadable": true,
@@ -856,7 +783,6 @@
       "integrityFailure": null,
       "manualReviewRequired": true,
       "manualReviewReasons": [
-        "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
       "visibleTextProblems": [],
@@ -869,7 +795,7 @@
       "profileId": "pravo-integrirani-diplomski",
       "holdout": false,
       "expectationProvenance": "derived",
-      "outcome": "pass",
+      "outcome": "review",
       "before": {
         "checkCount": 42,
         "passCount": 18,
@@ -877,8 +803,8 @@
       },
       "after": {
         "checkCount": 42,
-        "passCount": 26,
-        "score": 94
+        "passCount": 25,
+        "score": 92
       },
       "beforeEntryCount": 9,
       "afterEntryCount": 9,
@@ -899,34 +825,26 @@
         "consistency-fixer"
       ],
       "changedFixerIds": [
-        "field-integrity-fixer",
         "font-fixer",
         "line-spacing-fixer",
         "alignment-fixer",
         "paragraph-spacing-fixer",
         "footnote-spacing-fixer",
         "heading-format-fixer",
-        "footnote-typography-fixer",
-        "heading-case-fixer"
+        "footnote-typography-fixer"
       ],
       "targetedCheckCount": 8,
-      "targetedResolvedCount": 8,
-      "targetedUnresolvedCount": 0,
-      "autoUnresolvedCount": 0,
-      "autoUnresolvedChecks": [],
+      "targetedResolvedCount": 7,
+      "targetedUnresolvedCount": 1,
+      "autoUnresolvedCount": 1,
+      "autoUnresolvedChecks": [
+        "structure.heading.format"
+      ],
       "assistedUnresolvedCount": 0,
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
       "manualOnlyCount": 4,
-      "unmappedMatchKeys": [
-        "Consistency Engine",
-        "Dosljednost",
-        "Komentari",
-        "Metapodaci",
-        "Praćenje promjena",
-        "Skriveni tekst",
-        "Word polja"
-      ],
+      "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
       "outputReadable": true,
@@ -937,6 +855,7 @@
       "manualReviewRequired": true,
       "manualReviewReasons": [
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
+        "ciljani-check-nije-u-potpunosti-riješen",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
       "visibleTextProblems": [],
@@ -948,8 +867,7 @@
         "format.justify.body:warn->pass",
         "format.size.body:fail->pass",
         "format.spacing.body:fail->pass",
-        "format.spacing.paragraph:warn->pass",
-        "structure.heading.format:warn->pass"
+        "format.spacing.paragraph:warn->pass"
       ]
     },
     {
@@ -961,13 +879,13 @@
       "outcome": "pass",
       "before": {
         "checkCount": 39,
-        "passCount": 16,
-        "score": 63
+        "passCount": 15,
+        "score": 62
       },
       "after": {
         "checkCount": 39,
-        "passCount": 23,
-        "score": 87
+        "passCount": 22,
+        "score": 86
       },
       "beforeEntryCount": 9,
       "afterEntryCount": 9,
@@ -987,7 +905,6 @@
         "consistency-fixer"
       ],
       "changedFixerIds": [
-        "field-integrity-fixer",
         "font-fixer",
         "line-spacing-fixer",
         "margins-fixer",
@@ -1004,15 +921,7 @@
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
       "manualOnlyCount": 6,
-      "unmappedMatchKeys": [
-        "Consistency Engine",
-        "Dosljednost",
-        "Komentari",
-        "Metapodaci",
-        "Praćenje promjena",
-        "Skriveni tekst",
-        "Word polja"
-      ],
+      "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
       "outputReadable": true,
@@ -1046,13 +955,13 @@
       "outcome": "no-op",
       "before": {
         "checkCount": 19,
-        "passCount": 10,
-        "score": 85
+        "passCount": 9,
+        "score": 84
       },
       "after": {
         "checkCount": 19,
-        "passCount": 10,
-        "score": 85
+        "passCount": 9,
+        "score": 84
       },
       "beforeEntryCount": 5,
       "afterEntryCount": 5,
@@ -1093,7 +1002,7 @@
       "profileId": "fpzg-politologija-zavrsni",
       "holdout": false,
       "expectationProvenance": "derived",
-      "outcome": "review",
+      "outcome": "no-op",
       "before": {
         "checkCount": 34,
         "passCount": 21,
@@ -1115,9 +1024,7 @@
         "consistency-fixer",
         "section-surgery-fixer"
       ],
-      "changedFixerIds": [
-        "section-surgery-fixer"
-      ],
+      "changedFixerIds": [],
       "targetedCheckCount": 0,
       "targetedResolvedCount": 0,
       "targetedUnresolvedCount": 0,
@@ -1127,15 +1034,7 @@
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
       "manualOnlyCount": 4,
-      "unmappedMatchKeys": [
-        "Consistency Engine",
-        "Dosljednost",
-        "Komentari",
-        "Metapodaci",
-        "Praćenje promjena",
-        "Skriveni tekst",
-        "Word polja"
-      ],
+      "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
       "outputReadable": true,
@@ -1145,7 +1044,6 @@
       "integrityFailure": null,
       "manualReviewRequired": true,
       "manualReviewReasons": [
-        "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
       "visibleTextProblems": [],
@@ -1158,7 +1056,7 @@
       "profileId": "pravo-integrirani-diplomski",
       "holdout": true,
       "expectationProvenance": "derived",
-      "outcome": "pass",
+      "outcome": "review",
       "before": {
         "checkCount": 41,
         "passCount": 14,
@@ -1166,8 +1064,8 @@
       },
       "after": {
         "checkCount": 41,
-        "passCount": 15,
-        "score": 68
+        "passCount": 14,
+        "score": 67
       },
       "beforeEntryCount": 5,
       "afterEntryCount": 5,
@@ -1179,14 +1077,15 @@
         "heading-case-fixer"
       ],
       "changedFixerIds": [
-        "heading-format-fixer",
-        "heading-case-fixer"
+        "heading-format-fixer"
       ],
       "targetedCheckCount": 1,
-      "targetedResolvedCount": 1,
-      "targetedUnresolvedCount": 0,
-      "autoUnresolvedCount": 0,
-      "autoUnresolvedChecks": [],
+      "targetedResolvedCount": 0,
+      "targetedUnresolvedCount": 1,
+      "autoUnresolvedCount": 1,
+      "autoUnresolvedChecks": [
+        "structure.heading.format"
+      ],
       "assistedUnresolvedCount": 0,
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
@@ -1202,13 +1101,12 @@
       "manualReviewRequired": true,
       "manualReviewReasons": [
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
+        "ciljani-check-nije-u-potpunosti-riješen",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
       "visibleTextProblems": [],
       "error": null,
-      "statusChanges": [
-        "structure.heading.format:warn->pass"
-      ]
+      "statusChanges": []
     },
     {
       "documentId": "synthetic-libreoffice-standard-default",
@@ -1216,7 +1114,7 @@
       "profileId": "fpzg-politologija-zavrsni",
       "holdout": false,
       "expectationProvenance": "derived",
-      "outcome": "review",
+      "outcome": "pass",
       "before": {
         "checkCount": 33,
         "passCount": 10,
@@ -1225,7 +1123,7 @@
       "after": {
         "checkCount": 33,
         "passCount": 14,
-        "score": 74
+        "score": 72
       },
       "beforeEntryCount": 5,
       "afterEntryCount": 5,
@@ -1241,21 +1139,17 @@
       "changedFixerIds": [
         "font-fixer",
         "line-spacing-fixer",
-        "alignment-fixer",
-        "section-surgery-fixer",
-        "required-section-fixer"
+        "alignment-fixer"
       ],
-      "targetedCheckCount": 5,
+      "targetedCheckCount": 4,
       "targetedResolvedCount": 4,
-      "targetedUnresolvedCount": 1,
+      "targetedUnresolvedCount": 0,
       "autoUnresolvedCount": 0,
       "autoUnresolvedChecks": [],
-      "assistedUnresolvedCount": 1,
-      "assistedUnresolvedChecks": [
-        "structure.sections.profile"
-      ],
+      "assistedUnresolvedCount": 0,
+      "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
-      "manualOnlyCount": 6,
+      "manualOnlyCount": 7,
       "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
@@ -1267,7 +1161,6 @@
       "manualReviewRequired": true,
       "manualReviewReasons": [
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
-        "ciljani-check-nije-u-potpunosti-riješen",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
       "visibleTextProblems": [],
@@ -1312,12 +1205,10 @@
         "section-surgery-fixer"
       ],
       "changedFixerIds": [
-        "field-integrity-fixer",
         "font-fixer",
         "line-spacing-fixer",
         "paper-size-fixer",
-        "alignment-fixer",
-        "section-surgery-fixer"
+        "alignment-fixer"
       ],
       "targetedCheckCount": 4,
       "targetedResolvedCount": 4,
@@ -1328,15 +1219,7 @@
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
       "manualOnlyCount": 5,
-      "unmappedMatchKeys": [
-        "Consistency Engine",
-        "Dosljednost",
-        "Komentari",
-        "Metapodaci",
-        "Praćenje promjena",
-        "Skriveni tekst",
-        "Word polja"
-      ],
+      "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
       "outputReadable": true,
@@ -1365,7 +1248,7 @@
       "profileId": "fpzg-mes-master-thesis",
       "holdout": false,
       "expectationProvenance": "derived",
-      "outcome": "review",
+      "outcome": "pass",
       "before": {
         "checkCount": 33,
         "passCount": 10,
@@ -1373,8 +1256,8 @@
       },
       "after": {
         "checkCount": 33,
-        "passCount": 17,
-        "score": 81
+        "passCount": 15,
+        "score": 77
       },
       "beforeEntryCount": 12,
       "afterEntryCount": 12,
@@ -1395,37 +1278,21 @@
         "link-doi-fixer"
       ],
       "changedFixerIds": [
-        "croatian-typography-fixer",
         "font-fixer",
         "line-spacing-fixer",
         "paper-size-fixer",
-        "alignment-fixer",
-        "section-surgery-fixer",
-        "final-document-inspector-fixer",
-        "bibliography-repair-fixer",
-        "required-section-fixer"
+        "alignment-fixer"
       ],
-      "targetedCheckCount": 6,
+      "targetedCheckCount": 4,
       "targetedResolvedCount": 4,
-      "targetedUnresolvedCount": 2,
+      "targetedUnresolvedCount": 0,
       "autoUnresolvedCount": 0,
       "autoUnresolvedChecks": [],
-      "assistedUnresolvedCount": 2,
-      "assistedUnresolvedChecks": [
-        "reference.uncited",
-        "structure.sections.profile"
-      ],
+      "assistedUnresolvedCount": 0,
+      "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
-      "manualOnlyCount": 7,
-      "unmappedMatchKeys": [
-        "Consistency Engine",
-        "Dosljednost",
-        "Komentari",
-        "Metapodaci",
-        "Praćenje promjena",
-        "Skriveni tekst",
-        "Word polja"
-      ],
+      "manualOnlyCount": 9,
+      "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
       "outputReadable": true,
@@ -1436,7 +1303,6 @@
       "manualReviewRequired": true,
       "manualReviewReasons": [
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
-        "ciljani-check-nije-u-potpunosti-riješen",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
       "visibleTextProblems": [],
@@ -1446,9 +1312,7 @@
         "format.justify.body:warn->pass",
         "format.size.body:fail->pass",
         "format.spacing.body:fail->pass",
-        "page.size.a4:warn->pass",
-        "reference.access-date:unmeasurable->pass",
-        "reference.alphabetical:warn->pass"
+        "page.size.a4:warn->pass"
       ]
     },
     {
@@ -1457,7 +1321,7 @@
       "profileId": "fpzg-politologija-diplomski",
       "holdout": false,
       "expectationProvenance": "derived",
-      "outcome": "review",
+      "outcome": "pass",
       "before": {
         "checkCount": 35,
         "passCount": 9,
@@ -1466,7 +1330,7 @@
       "after": {
         "checkCount": 35,
         "passCount": 15,
-        "score": 81
+        "score": 79
       },
       "beforeEntryCount": 21,
       "afterEntryCount": 21,
@@ -1485,35 +1349,22 @@
         "required-section-fixer"
       ],
       "changedFixerIds": [
-        "field-integrity-fixer",
         "font-fixer",
         "line-spacing-fixer",
         "paper-size-fixer",
         "alignment-fixer",
-        "final-document-inspector-fixer",
-        "required-section-fixer",
         "toc-field-fixer"
       ],
-      "targetedCheckCount": 5,
+      "targetedCheckCount": 4,
       "targetedResolvedCount": 4,
-      "targetedUnresolvedCount": 1,
+      "targetedUnresolvedCount": 0,
       "autoUnresolvedCount": 0,
       "autoUnresolvedChecks": [],
-      "assistedUnresolvedCount": 1,
-      "assistedUnresolvedChecks": [
-        "structure.sections.profile"
-      ],
+      "assistedUnresolvedCount": 0,
+      "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
-      "manualOnlyCount": 9,
-      "unmappedMatchKeys": [
-        "Consistency Engine",
-        "Dosljednost",
-        "Komentari",
-        "Metapodaci",
-        "Praćenje promjena",
-        "Skriveni tekst",
-        "Word polja"
-      ],
+      "manualOnlyCount": 10,
+      "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
       "outputReadable": true,
@@ -1524,7 +1375,6 @@
       "manualReviewRequired": true,
       "manualReviewReasons": [
         "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
-        "ciljani-check-nije-u-potpunosti-riješen",
         "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
       "visibleTextProblems": [],
@@ -1541,22 +1391,24 @@
   ],
   "syntheticSummary": {
     "documentCount": 14,
-    "passCount": 6,
-    "reviewCount": 7,
+    "passCount": 8,
+    "reviewCount": 2,
     "failCount": 0,
     "integrityFailureCount": 0,
-    "noOpCount": 1,
-    "changedDocumentCount": 13,
+    "noOpCount": 4,
+    "changedDocumentCount": 10,
     "manualReviewCount": 13,
     "passRegressionCount": 0,
     "passRegressionChecks": [],
-    "targetedCheckCount": 50,
-    "targetedResolvedCount": 43,
-    "autoUnresolvedCount": 0,
-    "autoUnresolvedChecks": [],
-    "assistedUnresolvedCount": 7,
-    "awaitingConfirmationCount": 1,
-    "manualOnlyCount": 69,
+    "targetedCheckCount": 43,
+    "targetedResolvedCount": 41,
+    "autoUnresolvedCount": 2,
+    "autoUnresolvedChecks": [
+      "structure.heading.format"
+    ],
+    "assistedUnresolvedCount": 0,
+    "awaitingConfirmationCount": 0,
+    "manualOnlyCount": 77,
     "holdoutCount": 3,
     "independentlyConfirmedCount": 0
   },
@@ -1597,8 +1449,7 @@
         "font-fixer",
         "line-spacing-fixer",
         "margins-fixer",
-        "alignment-fixer",
-        "final-document-inspector-fixer"
+        "alignment-fixer"
       ],
       "targetedCheckCount": 5,
       "targetedResolvedCount": 5,
@@ -1609,15 +1460,7 @@
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
       "manualOnlyCount": 3,
-      "unmappedMatchKeys": [
-        "Consistency Engine",
-        "Dosljednost",
-        "Komentari",
-        "Metapodaci",
-        "Praćenje promjena",
-        "Skriveni tekst",
-        "Word polja"
-      ],
+      "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
       "outputReadable": true,
@@ -1698,8 +1541,7 @@
         "margins-fixer",
         "font-fixer",
         "alignment-fixer",
-        "line-spacing-fixer",
-        "final-document-inspector-fixer"
+        "line-spacing-fixer"
       ],
       "targetedCheckCount": 5,
       "targetedResolvedCount": 5,
@@ -1710,15 +1552,7 @@
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
       "manualOnlyCount": 3,
-      "unmappedMatchKeys": [
-        "Consistency Engine",
-        "Dosljednost",
-        "Komentari",
-        "Metapodaci",
-        "Praćenje promjena",
-        "Skriveni tekst",
-        "Word polja"
-      ],
+      "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
       "outputReadable": true,
@@ -1799,8 +1633,7 @@
         "font-fixer",
         "line-spacing-fixer",
         "alignment-fixer",
-        "margins-fixer",
-        "final-document-inspector-fixer"
+        "margins-fixer"
       ],
       "targetedCheckCount": 5,
       "targetedResolvedCount": 5,
@@ -1811,15 +1644,7 @@
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
       "manualOnlyCount": 3,
-      "unmappedMatchKeys": [
-        "Consistency Engine",
-        "Dosljednost",
-        "Komentari",
-        "Metapodaci",
-        "Praćenje promjena",
-        "Skriveni tekst",
-        "Word polja"
-      ],
+      "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
       "outputReadable": true,
@@ -1900,8 +1725,7 @@
         "line-spacing-fixer",
         "margins-fixer",
         "paper-size-fixer",
-        "alignment-fixer",
-        "final-document-inspector-fixer"
+        "alignment-fixer"
       ],
       "targetedCheckCount": 5,
       "targetedResolvedCount": 5,
@@ -1912,15 +1736,7 @@
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
       "manualOnlyCount": 4,
-      "unmappedMatchKeys": [
-        "Consistency Engine",
-        "Dosljednost",
-        "Komentari",
-        "Metapodaci",
-        "Praćenje promjena",
-        "Skriveni tekst",
-        "Word polja"
-      ],
+      "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
       "outputReadable": true,
@@ -2001,8 +1817,7 @@
         "font-fixer",
         "margins-fixer",
         "line-spacing-fixer",
-        "alignment-fixer",
-        "final-document-inspector-fixer"
+        "alignment-fixer"
       ],
       "targetedCheckCount": 5,
       "targetedResolvedCount": 5,
@@ -2013,15 +1828,7 @@
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
       "manualOnlyCount": 2,
-      "unmappedMatchKeys": [
-        "Consistency Engine",
-        "Dosljednost",
-        "Komentari",
-        "Metapodaci",
-        "Praćenje promjena",
-        "Skriveni tekst",
-        "Word polja"
-      ],
+      "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
       "outputReadable": true,

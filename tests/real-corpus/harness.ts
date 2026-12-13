@@ -600,22 +600,16 @@ async function runOneDetailed(entry: RealCorpusManifestEntry, root: string, outp
     // numeriranje, sadrzaj, naslovnica, natpisi, bibliografija i sekcije nikad nisu ni ponudjeni.
     // "ISTI" je istina tek od E2 (2026-09-12): do tada je app.ts imao vlastiti inline sastav koji se
     // od modula razlikovao u redoslijedu i clanstvu (gard: tests/repair-item-assembly-single-source).
-    // Preostala razlika, namjerna: sucelje heading-case drzi u zasebnoj sekciji s vlastitom privolom
-    // (splitSeparateConsentItems), a harness ga ostavlja u popisu pa ga defaultSelectedItems uzme
-    // kad je prekrsen. Harness time mjeri VISE nego korisnikov zadani klik, ne manje.
+    // Stavke koje mijenjaju tekst ostaju u ponudi. Bez zasebnog pristanka ne ulaze
+    // u zadani odabir, jednako kao u sučelju.
     const items = buildAllRepairableItems({
       result: before,
       profile,
       entries: repairEntriesFor(entry.profileId),
       titleTemplate: null, // naslovnica trazi odabir predloska (UI korak), pa je izvan mjerenja
     });
-    // Isti odabir kao UI checkbox (violated !== false): advisory preporuke su opt-in i NE ulaze
-    // u zadani popravak. Bez ovoga je harness primjenjivao i preporuke pa je izvjestaj opisivao
-    // tok koji nijedan korisnik ne izvodi (npr. pmf-matematika-uskladjen: 100/100 pa ipak margine).
-    // Isti odabir koji sucelje salje: `violated !== false` PLUS `deep` (u panelu ukljucen po
-    // zadanom). Harness je dosad slao plitke zahtjeve, pa je mjerio slabiji popravak od onoga
-    // koji korisnik dobije: izravno oblikovanje nadjacava stil i font/velicina/prored/poravnanje
-    // tiho ne prime.
+    // Zadani odabir i dubinska primjena moraju pratiti panel. Preporuke i napredni
+    // zahvati s potvrdom ostaju isključeni dok ih korisnik izričito ne odabere.
     const selected = defaultSelectedItems(items);
     const requests: FixerRequest[] = buildDefaultRepairRequests(items);
     const beforeEntries = await readZip(bytes);

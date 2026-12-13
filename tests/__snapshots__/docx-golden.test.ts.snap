@@ -38,10 +38,10 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "both",
-        "earned": 4,
-        "max": 4,
-        "status": "pass",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Poravnanje nije potvrđeno kao obvezno pravilo za ovaj profil.",
+        "earned": 0,
+        "max": 0,
+        "status": "informational",
         "title": "Poravnanje osnovnog teksta",
       },
       {
@@ -197,7 +197,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
     "profile": "Fakultet elektrotehnike i racunarstva, diplomski rad",
     "profileFingerprint": null,
     "profileStatus": "partial",
-    "score": 85,
+    "score": 84,
     "stats": {
       "characters": 60011,
       "citations": 0,
@@ -260,10 +260,10 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "left",
-        "earned": 4,
-        "max": 4,
-        "status": "pass",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Poravnanje nije potvrđeno kao obvezno pravilo za ovaj profil.",
+        "earned": 0,
+        "max": 0,
+        "status": "informational",
         "title": "Poravnanje osnovnog teksta",
       },
       {
@@ -419,7 +419,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
     "profile": "Fakultet elektrotehnike i racunarstva, diplomski rad",
     "profileFingerprint": null,
     "profileStatus": "partial",
-    "score": 76,
+    "score": 75,
     "stats": {
       "characters": 927,
       "citations": 0,
@@ -482,10 +482,10 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "both",
-        "earned": 4,
-        "max": 4,
-        "status": "pass",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Poravnanje nije potvrđeno kao obvezno pravilo za ovaj profil.",
+        "earned": 0,
+        "max": 0,
+        "status": "informational",
         "title": "Poravnanje osnovnog teksta",
       },
       {
@@ -641,7 +641,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
     "profile": "Fakultet elektrotehnike i racunarstva, diplomski rad",
     "profileFingerprint": null,
     "profileStatus": "partial",
-    "score": 85,
+    "score": 84,
     "stats": {
       "characters": 59999,
       "citations": 0,
@@ -1353,10 +1353,10 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "left",
-        "earned": 4,
-        "max": 4,
-        "status": "pass",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Poravnanje nije potvrđeno kao obvezno pravilo za ovaj profil.",
+        "earned": 0,
+        "max": 0,
+        "status": "informational",
         "title": "Poravnanje osnovnog teksta",
       },
       {
@@ -1540,7 +1540,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
     "profile": "Grafički fakultet, diplomski rad",
     "profileFingerprint": null,
     "profileStatus": "partial",
-    "score": 42,
+    "score": 38,
     "stats": {
       "characters": 392,
       "citations": 0,
@@ -2329,10 +2329,10 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "both",
-        "earned": 4,
-        "max": 4,
-        "status": "pass",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Poravnanje nije potvrđeno kao obvezno pravilo za ovaj profil.",
+        "earned": 0,
+        "max": 0,
+        "status": "informational",
         "title": "Poravnanje osnovnog teksta",
       },
       {
@@ -2481,7 +2481,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
     "profile": "Medicinski fakultet, doktorski rad / disertacija",
     "profileFingerprint": null,
     "profileStatus": "partial",
-    "score": 82,
+    "score": 80,
     "stats": {
       "characters": 99655,
       "citations": 0,
@@ -2544,10 +2544,10 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "both",
-        "earned": 4,
-        "max": 4,
-        "status": "pass",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Poravnanje nije potvrđeno kao obvezno pravilo za ovaj profil.",
+        "earned": 0,
+        "max": 0,
+        "status": "informational",
         "title": "Poravnanje osnovnog teksta",
       },
       {
@@ -2752,10 +2752,10 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "both",
-        "earned": 4,
-        "max": 4,
-        "status": "pass",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Poravnanje nije potvrđeno kao obvezno pravilo za ovaj profil.",
+        "earned": 0,
+        "max": 0,
+        "status": "informational",
         "title": "Poravnanje osnovnog teksta",
       },
       {
@@ -3088,7 +3088,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. Word nije spremio pouzdan broj stranica; profil: oko 30. Provjeri broj u otvorenom dokumentu.",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Profil navodi oko 30 stranica. Word nije spremio pouzdan broj stranica. Provjeri ga u otvorenom dokumentu.",
         "earned": 0,
         "max": 0,
         "status": "informational",
@@ -3422,10 +3422,10 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "both",
-        "earned": 4,
-        "max": 4,
-        "status": "pass",
+        "detail": "Nije moguće utvrditi: Najzastupljenija vrijednost (poravnanje: both) pokriva samo 44% izmjerenog teksta, a za potvrdu mora pokriti više od 50%.",
+        "earned": 0,
+        "max": 0,
+        "status": "unmeasurable",
         "title": "Poravnanje osnovnog teksta",
       },
       {
@@ -3534,7 +3534,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. Word nije spremio pouzdan broj stranica; profil: 30-60. Provjeri broj u otvorenom dokumentu.",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Profil navodi od 30 do 60 stranica. Word nije spremio pouzdan broj stranica. Provjeri ga u otvorenom dokumentu.",
         "earned": 0,
         "max": 0,
         "status": "informational",
@@ -3825,7 +3825,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
     "profile": "Pravni fakultet · Sveučilišni diplomski studij Socijalni rad · diplomski rad",
     "profileFingerprint": null,
     "profileStatus": "verified",
-    "score": 63,
+    "score": 62,
     "stats": {
       "characters": 442,
       "citations": 0,
@@ -4202,7 +4202,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. Word svojstvo dokumenta navodi 3 stranica; profil: 50-80. Broj može biti zastario i uključivati prednje stranice ili priloge.",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Profil navodi od 50 do 80 stranica. Spremljeni broj stranica (3) može biti zastario i uključivati naslovnicu ili priloge.",
         "earned": 0,
         "max": 0,
         "status": "informational",
@@ -4354,7 +4354,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Word svojstvo dokumenta navodi 3 stranica; profil: 50-80. Broj može biti zastario i uključivati prednje stranice ili priloge.",
+        "detail": "Profil navodi od 50 do 80 stranica. Spremljeni broj stranica (3) može biti zastario i uključivati naslovnicu ili priloge.",
         "severity": "info",
         "title": "Informativno: Spremljeni broj stranica je izvan profilnog raspona",
         "where": "Svojstva dokumenta",
@@ -4474,7 +4474,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. Word svojstvo dokumenta navodi 3 stranica; profil: 40-?. Broj može biti zastario i uključivati prednje stranice ili priloge.",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Profil navodi najmanje 40 stranica. Spremljeni broj stranica (3) može biti zastario i uključivati naslovnicu ili priloge.",
         "earned": 0,
         "max": 0,
         "status": "informational",
@@ -4648,6 +4648,13 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "warning",
         "title": "Nisu prepoznati svi osnovni dijelovi rada",
         "where": "",
+      },
+      {
+        "category": "structure",
+        "detail": "Profil navodi najmanje 40 stranica. Spremljeni broj stranica (3) može biti zastario i uključivati naslovnicu ili priloge.",
+        "severity": "info",
+        "title": "Informativno: Spremljeni broj stranica je izvan profilnog raspona",
+        "where": "Svojstva dokumenta",
       },
       {
         "category": "citations",
@@ -5245,10 +5252,10 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "default",
-        "earned": 4,
-        "max": 4,
-        "status": "pass",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Poravnanje nije potvrđeno kao obvezno pravilo za ovaj profil.",
+        "earned": 0,
+        "max": 0,
+        "status": "informational",
         "title": "Poravnanje osnovnog teksta",
       },
       {
@@ -5404,7 +5411,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
     "profile": "Fakultet elektrotehnike i racunarstva, diplomski rad",
     "profileFingerprint": null,
     "profileStatus": "partial",
-    "score": 85,
+    "score": 84,
     "stats": {
       "characters": 169,
       "citations": 0,
@@ -5950,7 +5957,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. Word nije spremio pouzdan broj stranica; profil: oko 30. Provjeri broj u otvorenom dokumentu.",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Profil navodi oko 30 stranica. Word nije spremio pouzdan broj stranica. Provjeri ga u otvorenom dokumentu.",
         "earned": 0,
         "max": 0,
         "status": "informational",
@@ -8097,7 +8104,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       "dominantFont": "Arial",
       "dominantFootnoteFont": "Arial",
       "dominantFootnoteSize": "10",
-      "dominantFootnoteSpacing": "1.15",
+      "dominantFootnoteSpacing": "1",
       "dominantSize": "11",
       "dominantSpacing": "1",
       "endnotes": 0,

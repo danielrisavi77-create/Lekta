@@ -83,7 +83,7 @@ export const NOTICE_SELECTION_ADVANCED =
 
 export function createRepairSelectionMemory(deps: RepairSelectionMemoryDeps) {
   const now = deps.now ?? (() => Date.now());
-  const isAdvanced = deps.isAdvanced ?? ((item: RepairableItem) => advancedFormFor(item) !== null);
+  const isAdvanced = deps.isAdvanced ?? ((item: RepairableItem) => item.requiresConfirmation === true || advancedFormFor(item) !== null);
   const state: RepairSelectionMemoryState = {
     panels: 0, changes: 0, writes: 0, pendingRestore: null, restored: 'none', lastRestore: null,
     claimedSaved: false, lastOutcome: null,

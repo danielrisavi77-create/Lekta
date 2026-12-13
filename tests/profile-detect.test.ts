@@ -5,6 +5,9 @@
  * Koristi pravi normalize (isti kao runtime), pa tekst sadrzi nazive doslovno da se poklope.
  */
 import { describe, it, expect } from 'vitest';
+import { allUnits } from '../src/catalog/catalog-loader';
+import { VERIFIED_PROFILE_REGISTRY } from '../src/profiles/profile-registry';
+import { visibleProgramsForUnit, workTypesForSelection } from '../src/ui/work-selection';
 import { detectContextFromText, needsProfileConfirmation, isConfidentDetection, type DetectUnit } from '../src/ui/profile-detect';
 
 const UNITS: DetectUnit[] = [
@@ -22,6 +25,34 @@ const UNITS: DetectUnit[] = [
 ];
 
 describe('detectContextFromText', () => {
+  it('naslov rada uz puni naziv iz izbornika ne smije vratiti drugu vrstu ni pogrešan studij', () => {
+    const units = allUnits();
+    const titles = { graduate: 'Diplomski rad', final: 'Završni rad', doctoral: 'Doktorski rad',
+      specialist: 'Specijalistički rad', seminar: 'Seminarski rad' };
+    const failures: string[] = [];
+    const seen = new Set<string>();
+    for (const unit of units) {
+      for (const program of visibleProgramsForUnit(VERIFIED_PROFILE_REGISTRY, unit)) {
+        for (const type of workTypesForSelection(VERIFIED_PROFILE_REGISTRY, unit.id, program)) {
+          if (type === 'project' || type === 'article') continue;
+          seen.add(type);
+          const title = [unit.name, program, titles[type]].join('\n');
+          const found = detectContextFromText(units, title);
+          // Neprepoznat studij traži potvrdu. Krivo prepoznat studij bi je zaobišao.
+          if (found?.unitId !== unit.id || found.workType !== type || (found.program && found.program !== program)) {
+            failures.push(title + ' → ' + JSON.stringify(found));
+          }
+        }
+      }
+    }
+    expect(seen).toEqual(new Set(Object.keys(titles)));
+    expect(failures).toEqual([]);
+  });
+  it('puni naziv studija s kratkom kraticom vrijedi, sama kratica nije dovoljna', () => {
+    const unit = { id: 'efst', name: 'Ekonomski fakultet', programs: ['Diplomski studiji EFST', 'Studiji EFST (seminarski rad)'] };
+    expect(detectContextFromText([unit], unit.name + ' Diplomski studiji EFST Seminarski rad')?.program).toBe(unit.programs[0]);
+    expect(detectContextFromText([unit], unit.name + ' EFST')?.program).toBeNull();
+  });
   it('prepoznaje NON-unizg jedinicu i vraca njezin institutionId (kriterij c)', () => {
     const ctx = detectContextFromText(UNITS, 'Sveučilište u Rijeci, Filozofski fakultet u Rijeci, diplomski rad iz povijesti');
     expect(ctx).not.toBeNull();
@@ -199,5 +230,32 @@ describe('isConfidentDetection', () => {
 
   it('vraca false za null kontekst (nista prepoznato)', () => {
     expect(isConfidentDetection(null)).toBe(false);
+  });
+});
+
+describe('Odabir na temelju naslovnice', () => {
+  it.each([
+    ['Doktorski studij Politologija, SEMINARSKI RAD', 'seminar'],
+    ['Specijalistički diplomski stručni studij, diplomski rad', 'graduate'],
+    ['Doktorski studij, doktorska disertacija', 'doctoral'],
+    ['Specijalistički završni rad', 'specialist'],
+    ['Izrada završnog specijalističkog rada', 'specialist'],
+    ['Prijediplomski studij, tema završnog rada', 'final'],
+    ['Doktorski studij Politologija', null],
+    ['Specijalistički studij bez oznake vrste', null],
+    ['Radna skupina za diplomske radionice', null],
+  ])('%s', (title, kind) => {
+    expect(detectContextFromText(UNITS, 'Fakultet političkih znanosti ' + title)?.workType).toBe(kind);
+  });
+
+  it('ne potvrđuje pogrešnu razinu studija na temelju redoslijeda u katalogu', () => {
+    const programs = ['Doktorski studij Arheologija', 'Arheologija'];
+    const unit = { id: 'ffzg', name: 'Filozofski fakultet', programs };
+    for (const order of [programs, [...programs].reverse()]) {
+      const detect = (text: string) => detectContextFromText([{ ...unit, programs: order }], unit.name + ' ' + text);
+      expect(detect('Arheologija Diplomski rad')?.program).toBe('Arheologija');
+      expect(detect('Arheologija Disertacija')?.program).toBe(programs[0]);
+      expect(isConfidentDetection(detect('Arheologija'))).toBe(false);
+    }
   });
 });

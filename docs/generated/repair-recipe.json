@@ -46286,6 +46286,7 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -46316,12 +46317,13 @@
       {
         "ruleId": "unisb-btho-diplomski--line-spacing",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored (jednostruki)",
+        "label": "Prored",
         "scope": "profil",
         "target": "prored 1",
         "params": {
           "multiplier": 1
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -46393,6 +46395,7 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -46423,12 +46426,13 @@
       {
         "ruleId": "unisb-btho-zavrsni--line-spacing",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored (jednostruki)",
+        "label": "Prored",
         "scope": "profil",
         "target": "prored 1",
         "params": {
           "multiplier": 1
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -46500,6 +46504,7 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -46530,12 +46535,13 @@
       {
         "ruleId": "unisb-odhz-diplomski--line-spacing",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored (jednostruki)",
+        "label": "Prored",
         "scope": "profil",
         "target": "prored 1",
         "params": {
           "multiplier": 1
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -46607,6 +46613,7 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -46637,12 +46644,13 @@
       {
         "ruleId": "unisb-odhz-zavrsni--line-spacing",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored (jednostruki)",
+        "label": "Prored",
         "scope": "profil",
         "target": "prored 1",
         "params": {
           "multiplier": 1
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -46714,6 +46722,7 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -46744,12 +46753,13 @@
       {
         "ruleId": "unisb-sfsb-diplomski--line-spacing",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored (jednostruki)",
+        "label": "Prored",
         "scope": "profil",
         "target": "prored 1",
         "params": {
           "multiplier": 1
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -46821,6 +46831,7 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -46851,12 +46862,13 @@
       {
         "ruleId": "unisb-sfsb-zavrsni--line-spacing",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored (jednostruki)",
+        "label": "Prored",
         "scope": "profil",
         "target": "prored 1",
         "params": {
           "multiplier": 1
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -46928,6 +46940,7 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -46958,12 +46971,13 @@
       {
         "ruleId": "unisb-teho-diplomski--line-spacing",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored (jednostruki)",
+        "label": "Prored",
         "scope": "profil",
         "target": "prored 1",
         "params": {
           "multiplier": 1
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -47035,6 +47049,7 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
@@ -47065,12 +47080,13 @@
       {
         "ruleId": "unisb-teho-zavrsni--line-spacing",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored (jednostruki)",
+        "label": "Prored",
         "scope": "profil",
         "target": "prored 1",
         "params": {
           "multiplier": 1
         },
+        "recommended": true,
         "source": {
           "id": "unisb-upute-zavrsni-diplomski-2024",
           "title": "Upute za izradu Zavrsnog rada/Diplomskog rada na Sveucilistu u Slavonskom Brodu (Senat, 28.6.2024)",
