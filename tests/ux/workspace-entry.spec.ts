@@ -240,9 +240,11 @@ test('/rad/ list profila: zamka fokusa, izlaz tipkovnicom i povratak fokusa', as
   // Fokus je USAO u list. Ne tvrdi se KOJI je element, jer `trapModal` bira gumb zatvaranja, a to
   // je odluka dijeljenog helpera; ugovor je da fokus nije ostao iza panela.
   await expect(page.locator('#profileSheet')).toContainText('Profil fakulteta');
-  const fokusUnutra = await page.evaluate(() =>
-    !!document.activeElement?.closest('#profileSheet'));
-  expect(fokusUnutra, 'fokus je ostao izvan lista, pa zamka ne drzi').toBe(true);
+  // trapModal prenosi fokus odgođeno. Vidljivost lista može prethoditi tom prijenosu.
+  await expect.poll(() => page.evaluate(() => !!document.activeElement?.closest('#profileSheet')), {
+    message: 'fokus je ostao izvan lista, pa zamka ne drzi',
+    timeout: 1_000,
+  }).toBe(true);
 
   // Pozadina je stvarno inertna, ne samo vizualno prekrivena.
   await expect(page.locator('main')).toHaveAttribute('inert', '');
