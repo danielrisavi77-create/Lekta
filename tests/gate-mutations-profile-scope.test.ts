@@ -13,6 +13,9 @@ import { ensureRepairMapHeavy, repairEntriesFor } from '../src/profiles/profile-
 import { buildRepairableItems } from '../src/ui/repair-items';
 import { serverRepairRequest } from '../src/ui/server-repair-request';
 import { once, withMutants } from './helpers/source-mutant';
+import { analyzeFixture, resolveProfile } from '../src/analysis/golden-entry';
+import { buildAllRepairableItems } from '../src/ui/repair-item-assembly';
+import { buildViolatingDocx } from './helpers/violating-docx';
 import { PARAM_AUTHORITY, resolveRequestParams, staleFormattingRequest } from '../src/repair/param-authority';
 
 const root = fileURLToPath(new URL('../src/', import.meta.url));
@@ -140,5 +143,31 @@ describe('Granice utjecaja mentorovih postavki', () => {
     expect(await variant('profiles/compose-profile.ts', resetMinimum, mentorMargins, problems)).toEqual(['minimum']);
     expect(await variant('ui/mentor-repair-support.ts', 'fontSizePt, 8, 16', 'fontSizePt, 8, 18', mismatches))
       .toEqual(['font-size 17', 'font-size 18']);
+  });
+});
+
+describe('Proba rubova s različitim uputama za naslovnicu i tekst', () => {
+  it('samo odvojena sekcija dopušta ispravak rubova tijela', async () => {
+    await ensureRepairMapHeavy();
+    const id = 'ffrz-diplomski';
+    const profile = resolveProfile(id);
+    const entries = repairEntriesFor(id);
+    const measure = async (build: typeof buildViolatingDocx) => {
+      const { bytes, violated } = await build(profile, { structural: true });
+      expect(violated).toContain('margins');
+      const input = new File([bytes], 'rubovi.docx');
+      const result = await analyzeFixture(input, { profileId: id, profile });
+      const check = result.checks.find((c: { id: string }) => c.id === 'page.margins');
+      expect(check.earned).toBeLessThan(check.max);
+      const items = buildAllRepairableItems({ profile, entries, result });
+      return items.some(i => i.fixerId === 'margins-fixer');
+    };
+    const original = 'if (coverMargins && marginsTarget)';
+    const copy = (replacement: string) => withMutants([{
+      relative: 'tests/helpers/violating-docx.ts', mutate: s => once(s, original, replacement),
+    }], m => measure(m.buildViolatingDocx));
+    expect(await measure(buildViolatingDocx)).toBe(true);
+    expect(await copy(original)).toBe(true);
+    expect(await copy('if (false)')).toBe(false);
   });
 });

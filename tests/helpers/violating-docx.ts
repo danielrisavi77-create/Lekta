@@ -229,6 +229,16 @@ export async function buildViolatingDocx(
   ];
 
   const structural = options.structural;
+  // Kad naslovnica ima vlastite rubove, pogreška je u tijelu rada. Jedinstvena
+  // sekcija ne bi dopuštala taj zahvat bez promjene ispravne naslovnice.
+  const coverMargins = (profile as { coverMarginsCm?: DocSpec['marginsCm'] } | null)?.coverMarginsCm;
+  const needsToc = wants(structural, 'toc-field') && (profile as { requireToc?: unknown } | null)?.requireToc === true;
+  if (coverMargins && marginsTarget) {
+    const section = { marginsCm: coverMargins, ...(paperTarget ? { pageCm: paperTarget } : {}) };
+    paragraphs.unshift({ text: 'Naslov rada', section });
+  } else if (needsToc) {
+    paragraphs.unshift({ text: 'Naslov rada' });
+  }
   if (structural) {
     /**
      * `toc-field`: odlomak "Sadrzaj" mora biti na indeksu >= 1 (`tocFieldItem` odbija indeks 0),
@@ -236,8 +246,8 @@ export async function buildViolatingDocx(
      * sadrzaja se NE upisuju: upravo njihov izostanak je stanje koje `toc-field-fixer` popravlja.
      * Naslov "Uvod" ispod njega daje polju sto indeksirati.
      */
-    if (wants(structural, 'toc-field') && (profile as { requireToc?: unknown } | null)?.requireToc === true) {
-      paragraphs.unshift({ text: 'Naslov rada' }, { text: 'Sadrzaj', styleId: 'Heading1' });
+    if (needsToc) {
+      paragraphs.splice(1, 0, { text: 'Sadrzaj', styleId: 'Heading1' });
       violated.push('toc-field');
     }
 

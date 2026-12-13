@@ -21,6 +21,7 @@ export interface ParaSpec {
   before?: number; // razmak PRIJE odlomka u tockama (w:spacing w:before, 20-tine tocke)
   after?: number; // razmak POSLIJE odlomka u tockama (w:spacing w:after, 20-tine tocke)
   styleId?: string; // npr. "Heading1" za naslov
+  section?: Pick<DocSpec, 'pageCm' | 'marginsCm'>; // zasebna sekcija završava ovim odlomkom
   empty?: true; // emitira potpuno childless <w:p/> (Word bare Enter), zanemaruje sva ostala polja
   raw?: string; // escape hatch: doslovni XML jednog odlomka (bookmark, prijelom stranice, sectPr...), emitira se bez izmjene
 }
@@ -102,6 +103,7 @@ function paraXml(p: ParaSpec): string {
   else if (p.spacing15) sp.push('w:line="360"', 'w:lineRule="auto"');
   if (sp.length) ppr.push(`<w:spacing ${sp.join(' ')}/>`);
   if (p.jc) ppr.push(`<w:jc w:val="${p.jc}"/>`);
+  if (p.section) ppr.push(sectPrXml(p.section));
   const pPr = ppr.length ? `<w:pPr>${ppr.join('')}</w:pPr>` : '';
 
   return `<w:p>${pPr}<w:r>${rPr}<w:t xml:space="preserve">${esc(p.text)}</w:t></w:r></w:p>`;
@@ -127,7 +129,7 @@ export const TOC_FIELD_PARA: ParaSpec = {
 const FOOTER_RID = 'rId100'; // veza document.xml.rels -> word/footer1.xml
 const REL_NS = 'http://schemas.openxmlformats.org/officeDocument/2006/relationships';
 
-function sectPrXml(spec: DocSpec): string {
+function sectPrXml(spec: Pick<DocSpec, 'pageCm' | 'marginsCm' | 'footer' | 'pageNumberStart'>): string {
   const page = spec.pageCm ?? { w: 21.0, h: 29.7 };
   const m = spec.marginsCm ?? { top: 2.5, right: 2.5, bottom: 2.5, left: 2.5 };
   const tw = (cm: number) => Math.round(cm * TWIPS_PER_CM);

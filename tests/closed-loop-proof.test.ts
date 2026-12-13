@@ -26,6 +26,8 @@ describe('strogi dokaz profilnog popravka na sintetickom DOCX-u', () => {
   it.each([
     ['vuka-strojarski-diplomski', 'graduate', 'font', 'format.font.dominant', 8],
     ['forenzika-diplomski', 'graduate', 'margins', 'page.margins', 6],
+    ['ffrz-bakalaureatski', 'final', 'margins', 'page.margins', 6],
+    ['ffrz-diplomski', 'graduate', 'margins', 'page.margins', 6],
     ['efzg-specijalisticki', 'specialist', 'font-size', 'format.size.body', 6],
     ['mef-doktorski', 'doctoral', 'paper-size', 'page.size.a4-list', 3],
     ['fpzg-opci-akademski-rad', 'seminar', 'line-spacing', 'format.spacing.body', 6],
