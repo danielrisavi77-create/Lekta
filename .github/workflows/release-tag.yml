@@ -1,0 +1,113 @@
+# L4 (DAN-1627): semver oznaka izdanja `vX.Y.Z` na zeleni master koji mijenja jezgru ili pakete pravila.
+#
+# ZASTO. Ducturin D1 automatski sinkronizira pin na Lektu citajuci ZADNJI git tag `vX.Y.Z` i SHA
+# njegovog commita (API tagova). Bez taga D1 nema sto citati. GitHub release uz tag je samo za ljude.
+#
+# KADA SE TAGUJE:
+#   - `workflow_run`: workflow `check` zavrsio je USPJEHOM na pushu u master. Tada se procjenjuje
+#     upravo taj commit; scripts/release-tag.mjs odlucuje dira li promjena od zadnjeg taga jezgru
+#     (provjere, fixeri, motor profila) ili pakete pravila. Ako ne dira, taga nema.
+#   - `workflow_dispatch`: samo vlasnik, za prvi tag na trenutni vrh mastera (i ponovno samo ako
+#     automatski korak treba rucni dovrsetak). I tada se trazi zeleni `check` na tom commitu.
+#
+# STO SE PROVJERAVA PRIJE TAGA (svaki korak pada prije sljedeceg):
+#   1. SHA je 40-znamenkasti commit na origin/master;
+#   2. na tom commitu postoji USPJESAN run workflowa `check` iz pusha (ne s grane, ne s PR-a);
+#   3. commit je potomak zadnjeg taga: tagovi nikad ne idu unatrag po povijesti (stariji commit se
+#      preskace bez taga, jer je noviji vec oznacen);
+#   4. plan iz scripts/release-tag.mjs (verzija = max(package.json, zadnji tag + patch)).
+#
+# PRAVA. Na razini workflowa samo citanje; `contents: write` ima jedino job koji taguje. Checkout je
+# bez spremljenih vjerodajnica; tag i release se stvaraju API pozivom s GITHUB_TOKEN-om. Kod koji se
+# izvrsava je kod s mastera (workflow_run uvijek vrti workflow s defaultne grane).
+#
+# Gard: tests/helpers/release-tag-workflow.ts, baseline tests/release-tag.test.ts, mutacije
+# tests/gate-mutations-release-tag.test.ts.
+name: release-tag
+
+on:
+  workflow_run:
+    workflows: [check]
+    types: [completed]
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Jedan tag odjednom i nikad otkazan usred: dva istodobna runa izracunala bi istu iducu verziju.
+concurrency:
+  group: release-tag
+  cancel-in-progress: false
+
+jobs:
+  tag:
+    if: >-
+      (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success'
+      && github.event.workflow_run.event == 'push' && github.event.workflow_run.head_branch == 'master')
+      || (github.event_name == 'workflow_dispatch' && github.actor == 'danielrisavi77-create'
+      && github.triggering_actor == 'danielrisavi77-create')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      RUN_SHA: ${{ github.event.workflow_run.head_sha }}
+    steps:
+      - name: Checkout mastera s tagovima
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: master
+          fetch-depth: 0
+          fetch-tags: true
+          persist-credentials: false
+
+      - name: Commit na masteru
+        id: sha
+        run: |
+          set -eu
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then sha="$(git rev-parse origin/master)"; else sha="$RUN_SHA"; fi
+          [[ "$sha" =~ ^[0-9a-f]{40}$ ]] || { echo "sha nije 40-znamenkasti commit malim slovima"; exit 1; }
+          git merge-base --is-ancestor "$sha" origin/master || { echo "commit nije na origin/master"; exit 1; }
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+
+      - name: Zeleni check na commitu
+        env:
+          SHA: ${{ steps.sha.outputs.sha }}
+        run: |
+          set -eu
+          ok="$(gh api "repos/$REPO/actions/workflows/check.yml/runs?head_sha=$SHA&event=push&status=success" --jq '.total_count')"
+          [ "$ok" -gt 0 ] || { echo "nema zelenog check runa iz pusha za $SHA"; exit 1; }
+
+      - name: Plan oznake
+        id: plan
+        env:
+          SHA: ${{ steps.sha.outputs.sha }}
+        run: |
+          set -eu
+          last="$(git tag --list 'v*' --sort=-v:refname | grep -E '^v[0-9]+\.[0-9]+\.[0-9]+$' | head -n1 || true)"
+          # Stariji commit ciji je check zavrsio iza novijeg vec oznacenog: bez taga i bez crvenog runa.
+          if [ -n "$last" ] && ! git merge-base --is-ancestor "$last" "$SHA"; then
+            echo "$SHA nije potomak zadnjeg taga $last: preskacem"
+            echo "tag=" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          node scripts/release-tag.mjs plan --sha "$SHA" | tee "$RUNNER_TEMP/plan.json"
+          echo "tag=$(jq -r '.tag // empty' "$RUNNER_TEMP/plan.json")" >> "$GITHUB_OUTPUT"
+          echo "previous=$(jq -r '.previous // empty' "$RUNNER_TEMP/plan.json")" >> "$GITHUB_OUTPUT"
+
+      - name: Oznaka i release
+        if: steps.plan.outputs.tag != ''
+        env:
+          SHA: ${{ steps.sha.outputs.sha }}
+          TAG: ${{ steps.plan.outputs.tag }}
+          PREVIOUS: ${{ steps.plan.outputs.previous }}
+        run: |
+          set -eu
+          if [ -n "$PREVIOUS" ]; then range="$PREVIOUS..$SHA"; else range="$SHA"; fi
+          git log --no-merges --format='- %s' -n 50 "$range" > "$RUNNER_TEMP/notes.md"
+          gh api -X POST "repos/$REPO/git/refs" -f ref="refs/tags/$TAG" -f sha="$SHA" > /dev/null
+          gh api -X POST "repos/$REPO/releases" -f tag_name="$TAG" -f name="$TAG" -F body=@"$RUNNER_TEMP/notes.md" > /dev/null
+          echo "oznaka $TAG na $SHA"

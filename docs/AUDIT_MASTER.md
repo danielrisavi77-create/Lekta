@@ -27,8 +27,8 @@ read-only istražni materijal (sirovi nalazi prije sinteze) smije privremeno
 živjeti u `docs/audit/` tijekom izrade, ali se unutar iste sesije mora
 sažeti ovamo i obrisati, ne smije se akumulirati.
 
-Ovaj dokument NE zamjenjuje forward-looking planove (`LEKTA_90_DAY_PLAN.md`,
-`LEKTA_PRODUCT_ROADMAP.md`, `LEKTA_IMPLEMENTATION_BACKLOG.md`,
+Ovaj dokument NE zamjenjuje forward-looking planove (`arhiva/LEKTA_90_DAY_PLAN.md`,
+`arhiva/LEKTA_PRODUCT_ROADMAP.md`, `arhiva/LEKTA_IMPLEMENTATION_BACKLOG.md`,
 `docs/roadmap/CO_PILOT_STRATEGY.md`, `docs/roadmap/PHASE4_CLOUD_INTEGRITY.md`,
 `docs/roadmap/LAUNCH_CHECKLIST.md`) ni operativne runbookove (`PRE_LAUNCH.md`,
 `PRE_LAUNCH_CHECKLIST.md`, `GO_LIVE_*.md`, `RUNBOOK_OPS.md`) koji ostaju
@@ -575,7 +575,7 @@ ili ako se počne koristiti `vitest --ui`.
   - Ručna ljudska usluga (`PACKAGES` u `src/ui/app.ts`, legacy Netlify
     obrazac): formatiranje 39 €, "Predaja bez panike" 69 €, premium 99 €.
     Zaseban `premium_human` proizvod u `src/catalog/products-catalog.ts` (49 €)
-    preklapa se konceptno s ovim paketima; `LEKTA_IMPLEMENTATION_BACKLOG.md`
+    preklapa se konceptno s ovim paketima; `arhiva/LEKTA_IMPLEMENTATION_BACKLOG.md`
     (BL-12, BL-13) već identificira potrebu konsolidacije i uklanjanja starog
     obrasca. Ovo OSTAJE otvoreno, ali je poznat, praćen zadatak, ne novi nalaz.
   - Preporuka vanjskog audita da se automatska cijena testira agresivnije
@@ -650,9 +650,9 @@ tvrdnji o kodu:
 
 ### Već pokriveno u postojećem 90-dnevnom planu (ne duplicirati)
 
-`docs/LEKTA_90_DAY_PLAN.md` (13.7.) je već postojeći tjedan-po-tjedan
+`docs/arhiva/LEKTA_90_DAY_PLAN.md` (13.7.) je već postojeći tjedan-po-tjedan
 launch plan vezan uz jesenski predajni val, s pragovima uspjeha i stop-loss
-pravilima. `docs/LEKTA_PRODUCT_ROADMAP.md` i `docs/LEKTA_IMPLEMENTATION_BACKLOG.md`
+pravilima. `docs/arhiva/LEKTA_PRODUCT_ROADMAP.md` i `docs/arhiva/LEKTA_IMPLEMENTATION_BACKLOG.md`
 su njegova strateška/taktička podloga, s AutoFix re-check petljom kao
 najviše rangiranom stavkom (43/45 bodova u prioritizacijskoj matrici).
 Vanjski audit predlaže sličan redoslijed (dokaži AutoFix, onda naplata) ali
@@ -704,7 +704,7 @@ dokazano nepostojeće.
 
 ## 14. Preporučeni sljedeći koraci
 
-Redoslijed usklađen s postojećim `LEKTA_90_DAY_PLAN.md`, ne zamjenjuje ga.
+Redoslijed usklađen s postojećim `arhiva/LEKTA_90_DAY_PLAN.md`, ne zamjenjuje ga.
 
 **Novi production audit, prije šire beta upotrebe:**
 - Deployati `source-check`, zatim redeployati `send-reminders` s cron tajnom i
@@ -997,7 +997,7 @@ slanje dokumenta. P2 su funkcionalni ili bitni UX nedostaci, P3 poboljšanja jas
 U cijelosti je pročitan raniji `docs/audit/FREE_TOOLS_VISUAL_UX_AUDIT_2026-08-06.md`.
 Zajednički tool-workspace i minimalne visine kontrola postoje u aktualnom CSS-u; povijesni
 rezultat 12/12 nije prihvaćen kao svjež test. Ciljano su pregledani ovaj kanonski audit,
-`docs/PLAN_AUDIT_2026-09-03.md` i `design/README.md`.
+`docs/arhiva/PLAN_AUDIT_2026-09-03.md` i `design/README.md`.
 
 U cijelosti pročitani izvori: `src/ui/profile-card.ts`, `src/ui/results/desk-document.ts`,
 `src/ui/results/desk-mount.ts`, `src/ui/repair-phase.ts` i `src/shared/a11y.css`.

@@ -1,12 +1,12 @@
 # LEKTA_PRODUCT_ROADMAP.md
 
 Razvojni plan proizvoda na temelju audita stvarnog stanja
-([AUDIT_MASTER.md](AUDIT_MASTER.md)) i konkurentske provjere
-([LEKTA_COMPETITIVE_POSITIONING.md](LEKTA_COMPETITIVE_POSITIONING.md)).
+([AUDIT_MASTER.md](../AUDIT_MASTER.md)) i konkurentske provjere
+([LEKTA_COMPETITIVE_POSITIONING.md](../LEKTA_COMPETITIVE_POSITIONING.md)).
 
 Datum: 2026-07-13. Uskladjeno s fiksiranim odlukama A/B/C iz
-[roadmap/CO_PILOT_STRATEGY.md](roadmap/CO_PILOT_STRATEGY.md) i launch gateom iz
-[AUDIT_MASTER.md](AUDIT_MASTER.md). Definicija gotovog svake stavke:
+[roadmap/CO_PILOT_STRATEGY.md](../roadmap/CO_PILOT_STRATEGY.md) i launch gateom iz
+[AUDIT_MASTER.md](../AUDIT_MASTER.md). Definicija gotovog svake stavke:
 `npm run check` zelen; za parser/repair izmjene dodatno golden testovi.
 
 Kljucna korekcija specifikacije: `LEKTA_STRATESKI_AUDIT_I_PLAN.md` predlaze "Faza 1 = stvarni

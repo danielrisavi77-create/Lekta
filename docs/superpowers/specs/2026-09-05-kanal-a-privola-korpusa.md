@@ -26,7 +26,7 @@
 ## 1. Zasto
 
 Razina dokaza A (popravak dokazan na stvarnom radu) danas stoji na 15 parova jedinica x vrsta rada iz 127
-radova, svi iz vlasnikove mreze (`docs/PLAN_RAZINA_A.md`). Registar ima 131 jedinicu; 122 nema nijedan
+radova, svi iz vlasnikove mreze (`docs/arhiva/PLAN_RAZINA_A.md`). Registar ima 131 jedinicu; 122 nema nijedan
 stvaran rad. Javni repozitoriji drze PDF, a popravku treba `.docx`. Jedini kanal koji doseze sve jedinice i
 raste s uporabom je onaj u proizvodu: korisnik koji vec salje dokument na popravak moze, ako zeli, dopustiti
 da se pseudonimizirana kopija zadrzi za testiranje popravka. Ovo je jedini nacin da dokaz prestane ovisiti o

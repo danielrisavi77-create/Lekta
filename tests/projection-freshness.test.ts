@@ -78,6 +78,7 @@ describe('svjezina pecenih projekcija', () => {
       'repair-recipe',
       'scored-value-drift',
       'site-stats',
+      'stanje',
       'synthetic-corpus-manifest',
       'worklist',
     ]);

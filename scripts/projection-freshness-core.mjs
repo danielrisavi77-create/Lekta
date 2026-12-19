@@ -253,6 +253,20 @@ export const PROJECTIONS = [
     sources: ['src/repair', 'src/ui/repair-items.ts', 'data/profiles'],
     regenerate: 'npm run repair-recipe',
   },
+  {
+    // L4 (DAN-1627): stranica s brojkama za vlasnika i Ducturu (verzija, profili, provjere, fixeri).
+    id: 'stanje',
+    artifacts: ['docs/STANJE.md'],
+    sources: [
+      'package.json',
+      'data/profiles/verified-profiles.json',
+      'data/coverage/site-stats.json',
+      'src/scoring/check-id-registry.ts',
+      'src/repair/apply-fixers.ts',
+      'tests/helpers/stanje.ts',
+    ],
+    regenerate: 'npm run stanje',
+  },
 ];
 
 /**

@@ -82,6 +82,7 @@
     "lean:report": "node scripts/lean-report.mjs",
     "migration-identity": "node scripts/migration-identity.mjs",
     "gen-site-stats": "vite-node scripts/gen-site-stats.mts",
+    "stanje": "vite-node scripts/stanje.mts",
     "gen-profile-rules-server": "vite-node scripts/gen-profile-rules-server.mts",
     "gen-profile-runtime-maps": "vite-node scripts/gen-profile-runtime-maps.mts",
     "repair-recipe": "vite-node scripts/generate-repair-recipe.mts && vite-node scripts/gen-profile-rules-server.mts",
