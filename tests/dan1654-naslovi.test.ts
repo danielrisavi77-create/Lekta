@@ -3,6 +3,7 @@
 import { describe, expect, it } from 'vitest';
 import { applyBlockEdits, blockTextsPreserved, invertBlockEdits, proposeHeadingFix } from '../src/core/index.ts';
 import type { CoreBlock, CoreBlockEdit, CoreDoc } from '../src/core/index.ts';
+import { once, withMutants } from './helpers/source-mutant';
 
 const h = (index: number, text: string, level: number): CoreBlock => ({ index, kind: 'heading', text, level });
 const p = (index: number, text: string): CoreBlock => ({ index, kind: 'paragraph', text });
@@ -96,6 +97,13 @@ describe('gard ocuvanja teksta: baseline i mutacija', () => {
   });
   it('MUTACIJA: applyBlockEdits koji mijenja tekst pada na gardu', () => {
     expect(blockTextsPreserved(doc, mutantApply(doc, edits))).toBe(false);
+  });
+  it('MUTACIJA IZVORA: stvarni applyBlockEdits koji mijenja tekst naslova pada na gardu', async () => {
+    const MJESTO = "{ index: b.index, kind: 'heading', text: b.text, level";
+    await withMutants([{ relative: 'src/core/heading-fix.ts', mutate: (src: string) => once(src, MJESTO, "{ index: b.index, kind: 'heading', text: b.text.toUpperCase(), level") }],
+      (mod: { applyBlockEdits: typeof applyBlockEdits }) => {
+        expect(blockTextsPreserved(doc, mod.applyBlockEdits(doc, edits))).toBe(false);
+      });
   });
   it('MUTACIJA: izgubljen blok pada na gardu', () => {
     expect(blockTextsPreserved(doc, { blocks: doc.blocks.slice(1) })).toBe(false);
