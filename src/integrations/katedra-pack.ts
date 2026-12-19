@@ -37,6 +37,10 @@ export interface KatedraPackProfile {
   justify?: true;
   /** Shema brojeva stranica: od Uvoda, ili rimski prije Uvoda i arapski od Uvoda. */
   pageNumbering?: 'od-uvoda' | 'rimski-pa-arapski';
+  /** Velicina slova fusnote u pt iz rules.footnoteSize. */
+  footnoteSize?: number;
+  /** Naslovnica: obvezni retci (rules.titlePageRequirements bez mjesta i godine), raspored i obvezan mentor. */
+  titlePage?: { lines?: string[]; typography?: string; mentorRequired?: true };
   sections?: string[];
   facts?: string[];
   manualChecks?: string[];
@@ -81,6 +85,24 @@ function packPageNumbering(r: Record<string, any>): KatedraPackProfile['pageNumb
   return undefined;
 }
 
+function packFootnoteSize(v: unknown): number | undefined {
+  const n = Array.isArray(v) ? v[0] : v;
+  return typeof n === 'number' && Number.isFinite(n) ? n : undefined;
+}
+
+/** Retci naslovnice koje profil trazi, bez "mjesto i godina" (to Katedra slaze sama). */
+function packTitlePage(r: Record<string, any>): KatedraPackProfile['titlePage'] {
+  const lines = (Array.isArray(r.titlePageRequirements) ? r.titlePageRequirements : [])
+    .map((req: any) => (typeof req?.label === 'string' ? req.label.trim() : ''))
+    .filter((label: string) => label && !/\bi godin/i.test(label));
+  const out = clean({
+    lines: lines.length ? lines : undefined,
+    typography: typeof r.titlePageTypography === 'string' ? r.titlePageTypography : undefined,
+    mentorRequired: r.titleMentorRequired === true ? (true as const) : undefined,
+  });
+  return Object.keys(out).length ? out : undefined;
+}
+
 function clean<T extends Record<string, unknown>>(o: T): T {
   return Object.fromEntries(
     Object.entries(o).filter(([, v]) => v !== undefined && v !== null && !(Array.isArray(v) && v.length === 0)),
@@ -120,6 +142,8 @@ export function buildKatedraPack(
         margins: packMargins(r.margins),
         justify: r.justify === true ? true : undefined,
         pageNumbering: packPageNumbering(r),
+        footnoteSize: packFootnoteSize(r.footnoteSize),
+        titlePage: packTitlePage(r),
         sections: trim((r.requiredSections ?? []).map((s: any) => s.label), 12),
         facts: trim(p.facts, 8),
         manualChecks: trim(r.manualChecks, 8),

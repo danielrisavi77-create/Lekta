@@ -60,4 +60,17 @@ describe('katedra-pack: drift + korektnost', () => {
     expect(byId.get('djelomicno')).not.toHaveProperty('justify');
     expect(byId.get('djelomicno')).not.toHaveProperty('pageNumbering');
   });
+
+  it('naslovnica i fusnote: obvezni retci, raspored, mentor i velicina fusnote', () => {
+    const base = { unitId: 'x', profileLabel: 'X', status: 'verified', workTypes: ['graduate'] };
+    const profiles = [
+      { ...base, id: 'pravo', rules: { footnoteSize: [10], titleMentorRequired: true, titlePageTypography: 'social-work', titlePageRequirements: [{ label: 'Sveučilište u Zagrebu' }, { label: 'Studijski centar socijalnog rada' }, { label: 'Zagreb i godina' }] } },
+      { ...base, id: 'bez', rules: { footnoteSize: '10', titleMentorRequired: false, titlePageRequirements: [] } },
+    ] as unknown as Parameters<typeof buildKatedraPack>[0];
+    const byId = new Map(buildKatedraPack(profiles, [], {}).profiles.map((p) => [p.id, p]));
+    expect(byId.get('pravo')).toMatchObject({ footnoteSize: 10, titlePage: { lines: ['Sveučilište u Zagrebu', 'Studijski centar socijalnog rada'], typography: 'social-work', mentorRequired: true } });
+    // Negativna kontrola: tekstualna velicina, mentor false i prazni zahtjevi ne postaju podatak.
+    expect(byId.get('bez')).not.toHaveProperty('footnoteSize');
+    expect(byId.get('bez')).not.toHaveProperty('titlePage');
+  });
 });
