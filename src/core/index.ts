@@ -2,7 +2,7 @@
 export { runCore } from './report.ts';
 export { checkHeadings } from './headings.ts';
 export { proposeHeadingFix, applyBlockEdits, invertBlockEdits, blockTextsPreserved } from './heading-fix.ts';
-export type { CoreBlockEdit, CoreBlockState } from './heading-fix.ts';
+export type { CoreBlockEdit } from './heading-fix.ts';
 export { checkSections, aliasesOf } from './sections.ts';
 export { checkScope, bodyWords } from './scope.ts';
 export { checkContents, manualContents } from './contents.ts';
