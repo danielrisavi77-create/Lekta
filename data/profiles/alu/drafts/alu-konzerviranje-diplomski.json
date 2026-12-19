@@ -199,6 +199,24 @@
       "lastVerified": "2026-07-28",
       "confirmedVia": "ai-1pass-batch",
       "verifiedHash": "14a33841c9b5799a374ed235e973485928a58b9c832b21f464625044c5e872ac"
+    },
+    {
+      "ruleId": "alu-konzerviranje-diplomski--char-count",
+      "checkId": "char-count",
+      "value": {
+        "min": 43500
+      },
+      "category": "scope",
+      "label": "Opseg pisanog dijela (min. 30 autorskih kartica)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "alu-okiru-upute-2015",
+      "sourcePage": null,
+      "quote": "najmanje 30 kartica teksta /autorsku karticu čini 1450 slovnih mjesta, slovna mjesta sa praznim prostorom",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvorni oblik: najmanje 30 kartica, autorska kartica = 1450 slovnih mjesta s razmacima (30 x 1450 = 43500); izvor sam definira karticu, pa nije primijenjeno 1800. Tekst bez slikovnih, fotografskih i grafičkih priloga."
     }
   ]
 }

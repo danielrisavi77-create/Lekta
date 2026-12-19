@@ -124,6 +124,98 @@
       "verifiedHash": "565b7562713a2be746c20ad556cc95e8106eb7c5cab8bf7407013b46d3e7e420",
       "autoFixable": true,
       "fixerId": "alignment-fixer"
+    },
+    {
+      "ruleId": "unizd-pomorski-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 250,
+        "enMax": 250,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Duljina sažetka (riječi)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-pomorski-pravilnik-upute",
+      "sourcePage": "Pisanje diplomskog rada, Sažetak",
+      "quote": "Poželjan opseg sažetka je do 250 riječi.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet doslovno: \"Poželjan opseg\". Izvor kaže da se sažetak piše na hrvatskom i engleskom jeziku; 250 za oba jezika je tumačenje."
+    },
+    {
+      "ruleId": "unizd-pomorski-diplomski--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 10
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-pomorski-pravilnik-upute",
+      "sourcePage": "Pisanje diplomskog rada, Sažetak",
+      "quote": "Iza sažetka treba navesti minimalno 3 do 10 ključnih riječi/keywords.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet doslovno: \"treba navesti\"."
+    },
+    {
+      "ruleId": "unizd-pomorski-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj naslova tablica i slika",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-pomorski-pravilnik-upute",
+      "sourcePage": "Tablice, crteži, slike i grafikoni",
+      "quote": "Naslov tablice se piše iznad tablice, a slike i grafikona i dr. ispod",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika."
+    },
+    {
+      "ruleId": "unizd-pomorski-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz tablice, slike i grafikone",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-pomorski-pravilnik-upute",
+      "sourcePage": "Tablice, crteži, slike i grafikoni",
+      "quote": "te se uz njih, mora naznačiti i izvor iz kojeg su preuzeti",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor traži izvor za prikaze koji su preuzeti."
+    },
+    {
+      "ruleId": "unizd-pomorski-diplomski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa mrežnom izvoru",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-pomorski-pravilnik-upute",
+      "sourcePage": "Popis literature, 4. Rad objavljen na web stranicama",
+      "quote": "datum pristupanja informaciji",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Obrazac za web izvor u popisu literature sadrži datum pristupanja informaciji."
     }
   ]
 }

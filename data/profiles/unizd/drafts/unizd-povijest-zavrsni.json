@@ -137,6 +137,22 @@
       "reviewedBy": null,
       "recommendedFixerId": "line-spacing-fixer",
       "verifiedHash": "9928abb8bfee23c1167e6f1ca13830e2e8d112bc308fe5b9b41d18d13f064ccc"
+    },
+    {
+      "ruleId": "unizd-povijest-zavrsni--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Stranica uz navedenu literaturu u bilješci",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-povijest-upute-2012",
+      "sourcePage": "3. Upute za pisanje završnog rada, 5. Bilješke",
+      "quote": "U bilješkama se donosi literatura na temelju koje se ispisalo integralni tekst uz isticanje broja ili brojeva stranica.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika."
     }
   ]
 }

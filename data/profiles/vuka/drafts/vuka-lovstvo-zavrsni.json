@@ -71,6 +71,45 @@
       "reviewedBy": null,
       "recommendedFixerId": "font-fixer",
       "verifiedHash": "4d73f33fdd210a54a5bcb6ca0a729250c2d979c0ae2cec220c4c52ab6ac8e618"
+    },
+    {
+      "ruleId": "vuka-lovstvo-zavrsni--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Sažetak na hrvatskom i engleskom",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vuka-lovstvo-upute-2022",
+      "sourcePage": "poglavlje Završni rad, 2.1 Struktura završnog rada",
+      "quote": "Sažetak mora biti napisan na hrvatskom i engleskom jeziku.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor ne navodi najvecu duljinu."
+    },
+    {
+      "ruleId": "vuka-lovstvo-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj natpisa tablice i slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vuka-lovstvo-upute-2022",
+      "sourcePage": "poglavlje Završni rad, Način pisanja završnog rada",
+      "quote": "pri opisu slika i tablica treba slijediti pravilo da naslov slike uvijek dolazi ispod slike (crteža, fotografije, grafičkog prikaza i sl.), a naslov tablice dolazi iznad navedene tablice.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
     }
   ]
 }

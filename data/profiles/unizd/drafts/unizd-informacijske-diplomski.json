@@ -100,6 +100,79 @@
       "verifiedHash": "94caed2dea1d9940685282b3f650fea825eaf53f8f565c4fa55c8dbcb311eb78",
       "autoFixable": true,
       "fixerId": "paper-size-fixer"
+    },
+    {
+      "ruleId": "unizd-informacijske-diplomski--page-count",
+      "checkId": "page-count",
+      "value": {
+        "min": 50
+      },
+      "category": "scope",
+      "label": "Najmanji opseg teksta (50 stranica)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-informacijske-upute-2020",
+      "sourcePage": "Odjeljak 1.3.1 Oblikovanje diplomskog rada",
+      "quote": "Očekivani opseg teksta diplomskog rada iznosi minimalno 50 stranica",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; modalitet izvora: 'Očekivani opseg'; ne ukljucuje korice, naslovnicu, Izjavu o akademskoj cestitosti, kazala, popis literature i priloge"
+    },
+    {
+      "ruleId": "unizd-informacijske-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 250,
+        "enMax": 250,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Duljina sazetka (hr i en)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-informacijske-upute-2020",
+      "sourcePage": "Odjeljak 1.3 Upute za pisanje i oblikovanje diplomskog rada",
+      "quote": "Sažetak treba imati od 200 do 250 riječi",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; modalitet izvora: 'treba imati'; donja granica 200 rijeci nije izraziva u shemi; enMax je tumacenje: engleski sazetak 'strukturira se i oblikuje na isti nacin kao sazetak ... na hrvatskom jeziku'"
+    },
+    {
+      "ruleId": "unizd-informacijske-diplomski--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Broj kljucnih rijeci",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-informacijske-upute-2020",
+      "sourcePage": "Odjeljak 1.3 Upute za pisanje i oblikovanje diplomskog rada",
+      "quote": "Nakon sažetka potrebno je navesti od 3 do 5 ključnih riječi",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-informacijske-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor podataka uz tablicu, grafikon, crtez i sliku",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-informacijske-upute-2020",
+      "sourcePage": "Odjeljak 1.3.1 Oblikovanje diplomskog rada",
+      "quote": "i/ili sliku mora se naznačiti izvor podataka.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
     }
   ]
 }

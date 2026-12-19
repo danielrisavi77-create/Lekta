@@ -155,6 +155,79 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "verifiedHash": "8daaa26933e050582a2253681f943a9caf765cd12760de91ebd283b84097d3c7"
+    },
+    {
+      "ruleId": "unizd-zdravstvo-zavrsni--char-count",
+      "checkId": "char-count",
+      "value": {
+        "min": 28800
+      },
+      "category": "scope",
+      "label": "Opseg (najmanje 16 kartica)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-zdravstvo-pravilnik-2022",
+      "sourcePage": "Članak 8.",
+      "quote": "Završni rad, bez priloga, treba sadržavati najmanje 16 kartica ispisanih fontom Times New Roman 12 Pt, ne računajući naslovnu stranicu, sadržaj, sažetke, popis literature i priloge (kartica iznosi u prosjeku 1800 znakova s razmacima).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvorni oblik: \"najmanje 16 kartica\" (kartica u prosjeku 1800 znakova s razmacima); ne računaju se naslovna stranica, sadržaj, sažeci, popis literature i prilozi."
+    },
+    {
+      "ruleId": "unizd-zdravstvo-zavrsni--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 250,
+        "enMax": 250,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Duljina sažetka",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-zdravstvo-pravilnik-2022",
+      "sourcePage": "Prilog 4. Kako bi rad trebao tehnički izgledati",
+      "quote": "Sažetak- najviše 250 riječi na hrvatskom i engleskom jeziku.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-zdravstvo-zavrsni--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 2,
+        "max": 6
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-zdravstvo-pravilnik-2022",
+      "sourcePage": "Prilog 4. Kako bi rad trebao tehnički izgledati",
+      "quote": "navesti 2-6 ključnih riječi karakterističnih za glavnu temu rada također na hrvatskom odnosno engleskom jeziku.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-zdravstvo-zavrsni--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Autori reprodukcija slika i tablica",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-zdravstvo-pravilnik-2022",
+      "sourcePage": "Prilog 4. Kako bi rad trebao tehnički izgledati",
+      "quote": "Za reprodukcije slika i tablica iz drugih izvora naznačiti njihove autore.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Vrijedi samo za reprodukcije iz drugih izvora."
     }
   ]
 }

@@ -159,6 +159,48 @@
       "reviewedBy": null,
       "confirmedVia": null,
       "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+    },
+    {
+      "ruleId": "medri-doktorski--keywords",
+      "checkId": "keywords",
+      "scope": "whole",
+      "value": {
+        "min": 3,
+        "max": 7
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi (3 do 7, MeSH)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "medri-doktorski-2026",
+      "sourcePage": "A. Oblikovanje doktorskog rada, 3. Sažetak",
+      "quote": "Ključne riječi sadrže niz od tri do sedam pojmova",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "medri-doktorski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "scope": "whole",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpisi: tablica iznad, slika ispod",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "medri-doktorski-2026",
+      "sourcePage": "A. Oblikovanje doktorskog rada, 5. Prilozi",
+      "quote": "Naslovi slika nalaze se uvijek ispod tijela slika, a naslovi tablica nalaze se uvijek iznad tijela tablica.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
     }
   ]
 }

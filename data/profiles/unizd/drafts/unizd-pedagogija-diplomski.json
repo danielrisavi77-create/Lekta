@@ -280,6 +280,109 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "verifiedHash": "380e2f937442f9fd06470b6f03f23b28dbd957b32df38405e0681d3647903ac1"
+    },
+    {
+      "ruleId": "unizd-pedagogija-diplomski--page-count",
+      "checkId": "page-count",
+      "value": {
+        "min": 35
+      },
+      "category": "scope",
+      "label": "Najmanji broj stranica od uvoda do zaključka",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-pedagogija-upute-2019",
+      "sourcePage": "11. Opće upute",
+      "quote": "Minimalan broj stranica diplomskog rada od uvoda do zaključka je 35 - 40.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaže \"minimalan broj ... 35 - 40\"; upisana je donja vrijednost 35 kao min, bez max (izvor gornju granicu ne postavlja). Čovjek treba odlučiti je li min 35 ili 40."
+    },
+    {
+      "ruleId": "unizd-pedagogija-diplomski--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 6
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-pedagogija-upute-2019",
+      "sourcePage": "10. Sažetak i Ključne riječi/Summary & Key words",
+      "quote": "ključne riječi/key words (3 do 6 riječi)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor traži da se navode abecednim redom, na hrvatskom i engleskom jeziku. Modalitet doslovno: \"mora sadržavati\"."
+    },
+    {
+      "ruleId": "unizd-pedagogija-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 300
+      },
+      "category": "scope",
+      "label": "Duljina sažetka (riječi)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-pedagogija-upute-2019",
+      "sourcePage": "10. Sažetak i Ključne riječi/Summary & Key words",
+      "quote": "Sažetak treba iznositi između 200 i 300 riječi.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor navodi i donju granicu 200 riječi (oblik vrijednosti je ne dopušta) te ne kaže izričito vrijedi li raspon i za engleski sažetak. Modalitet doslovno: \"treba iznositi\"."
+    },
+    {
+      "ruleId": "unizd-pedagogija-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor podataka uz tablice i slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-pedagogija-upute-2019",
+      "sourcePage": "11. Opće upute",
+      "quote": "Tablice i slike moraju imati naznaku (Tablica, Slika i sl.), odgovarajući redni broj, naslov i izvor podataka (izuzev u slučaju originalno kreiranih grafičkih prikaza).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izuzetak: originalno kreirani grafički prikazi."
+    },
+    {
+      "ruleId": "unizd-pedagogija-diplomski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa mrežnom izvoru",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-pedagogija-upute-2019",
+      "sourcePage": "7. Popis literature",
+      "quote": "web stranicu i datum pristupa mrežnoj stranici",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Isto za mrežnu stranicu bez autora: \"datum pristupa mrežnoj stranici\"."
+    },
+    {
+      "ruleId": "unizd-pedagogija-diplomski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Stranica uz izravni citat",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-pedagogija-upute-2019",
+      "sourcePage": "11. Opće upute",
+      "quote": "U slučaju izravnog navođenja, tj. citiranja navodi se izvor podataka u zagradama i to prezime autora, godina izdanja, dvotočka te stranica na kojoj se nalazi navedeni podatak.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor traži stranicu uz izravno navođenje (citat); za parafrazu navodi samo prezime i godinu."
     }
   ],
   "generatedAt": "2026-07-02"

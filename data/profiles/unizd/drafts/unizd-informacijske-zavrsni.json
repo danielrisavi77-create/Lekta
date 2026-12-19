@@ -100,6 +100,62 @@
       "verifiedHash": "6b345fa3f0e73865ab716ecc9e8ad251f8cb5087cd3e51714483d470583cd0f6",
       "autoFixable": true,
       "fixerId": "paper-size-fixer"
+    },
+    {
+      "ruleId": "unizd-informacijske-zavrsni--page-count",
+      "checkId": "page-count",
+      "value": {
+        "min": 16,
+        "max": 30
+      },
+      "category": "scope",
+      "label": "Opseg završnog rada (stranice)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-informacijske-upute-2020-zavrsni",
+      "sourcePage": "1.3.1 Oblikovanje završnog rada",
+      "quote": "Očekivani opseg teksta završnog rada iznosi od 16 do 30 stranica, ne uključujući korice, naslovnicu, Izjavu o akademskoj čestitosti, kazalo sadržaja, te popis korištene literature i priloge.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet doslovno: \"Očekivani opseg\"."
+    },
+    {
+      "ruleId": "unizd-informacijske-zavrsni--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 250
+      },
+      "category": "scope",
+      "label": "Duljina sažetka na hrvatskom (riječi)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-informacijske-upute-2020-zavrsni",
+      "sourcePage": "1.3 Upute za pisanje i oblikovanje završnog rada, točka 5",
+      "quote": "Sažetak treba imati 200 do 250 riječi i piše se u jednom odlomku",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor navodi i donju granicu od 200 riječi, koju oblik vrijednosti ne dopušta; modalitet doslovno: \"treba imati\"."
+    },
+    {
+      "ruleId": "unizd-informacijske-zavrsni--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-informacijske-upute-2020-zavrsni",
+      "sourcePage": "1.3 Upute za pisanje i oblikovanje završnog rada, točka 5",
+      "quote": "Nakon sažetka potrebno je navesti 3 do 5 ključnih riječi",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet doslovno: \"potrebno je navesti\"."
     }
   ]
 }

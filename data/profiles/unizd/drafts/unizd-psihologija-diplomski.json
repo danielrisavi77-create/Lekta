@@ -129,6 +129,101 @@
       "verifiedHash": "41f3c4422fc45a5a9434979f1a7cd21e2279af553f0b4cc97aa8bef6f233fe2d",
       "autoFixable": true,
       "fixerId": "paper-size-fixer"
+    },
+    {
+      "ruleId": "unizd-psihologija-diplomski--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-psihologija-upute-diplomski",
+      "sourcePage": "Odjeljak 2 \"Osnovne cjeline diplomskog rada\", Treća i četvrta stranica",
+      "quote": "te 3-5 ključnih riječi na hrvatskom jeziku. Četvrta stranica sadržava naslov rada na engleskom jeziku, sažetak na engleskom jeziku (prored 1), te 3-5 ključnih riječi na engleskom jeziku.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-psihologija-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 300,
+        "enMax": 300,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Duljina sažetka",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-psihologija-upute-diplomski",
+      "sourcePage": "Odjeljak 2 \"Osnovne cjeline diplomskog rada\", Treća i četvrta stranica",
+      "quote": "U sažetku treba u 250 - 300 riječi opisati kratak uvod, cilj, metodu te dobivene rezultate diplomskog rada.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvorni oblik: \"250 - 300 riječi\" (donja granica 250 se ne može izraziti ključevima hrMax/enMax); sažetak na hrvatskom i na engleskom jeziku."
+    },
+    {
+      "ruleId": "unizd-psihologija-diplomski--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Natpis tablice iznad tablice",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-psihologija-upute-diplomski",
+      "sourcePage": "Odjeljak 4 \"Načela tabličnog i grafičkog prikazivanja rezultata\", Tablice",
+      "quote": "Naslov tablice nalazi se iznad tablice, centriran.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-psihologija-diplomski--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpis slike ispod slike",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-psihologija-upute-diplomski",
+      "sourcePage": "Odjeljak 4 \"Načela tabličnog i grafičkog prikazivanja rezultata\", Grafički prikazi",
+      "quote": "Redni broj i naslov grafičkog prikaza (slike) nalazi se ispod grafičkog prikaza.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-psihologija-diplomski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Stranica uz doslovni citat",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-psihologija-upute-diplomski",
+      "sourcePage": "Odjeljak 3 \"Navođenje literature\", Literatura u tekstu",
+      "quote": "Ukoliko se iz nekog objavljenog izvora doslovno prepisuje dio teksta (citat) onda taj citat treba staviti u navodnike i napisati na kojoj stranici izvornika se nalazi.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor traži stranicu uz doslovni citat; za parafrazu to ne navodi."
     }
   ]
 }

@@ -126,6 +126,64 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit"
+    },
+    {
+      "ruleId": "medri-medicina-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "scope": "whole",
+      "value": {
+        "hrMax": 250
+      },
+      "category": "scope",
+      "label": "Duljina sažetka (najviše 250 riječi)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "medri-naputak-diplomski-2026",
+      "sourcePage": "Sadržaj diplomskog rada, Prikaz sastavnica",
+      "quote": "Sažetak se nalazi iza zaključka i ukratko (na jednoj stranici, najviše 250 riječi) prikazuje najbitnije u diplomskom radu.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor navodi granicu samo za hrvatski sažetak; za Summary navodi samo da je prijevod sažetka."
+    },
+    {
+      "ruleId": "medri-medicina-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "scope": "whole",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpisi: tablica iznad, slika ispod",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "medri-naputak-diplomski-2026",
+      "sourcePage": "Sadržaj diplomskog rada, Privici",
+      "quote": "Naslovi slika nalaze se uvijek ISPOD tijela slika, a naslovi tablica nalaze se uvijek IZNAD tijela tablica.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "medri-medicina-diplomski--element-sources",
+      "checkId": "element-sources",
+      "scope": "whole",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz preuzete slike i tablice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "medri-naputak-diplomski-2026",
+      "sourcePage": "Sadržaj diplomskog rada, Privici",
+      "quote": "Ako u radu koristite ilustracije ili tablice preuzete iz publikacija drugih autora, OBVEZNO je u tom slučaju navesti točan izvor (zaštita autorskih prava)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Vrijedi samo za preuzete ilustracije i tablice."
     }
   ],
   "generatedAt": "2026-07-03"
