@@ -1,6 +1,7 @@
 import { normalizeDoi, crossrefQueryUrl, crossrefWorksUrl } from './verify-existence';
 import type { CitationInput } from '../tools/citation';
 import { normalize } from '../utils/helpers';
+import { getNetworkTransport } from '../config/network';
 
 export interface BibliographyEnrichmentInput {
   id: string;
@@ -47,7 +48,7 @@ export async function enrichWithDomesticCorpus(
   options: { consent: boolean; fetchImpl?: typeof fetch; signal?: AbortSignal } = { consent: false },
 ): Promise<BibliographyEnrichmentCandidate[]> {
   if (!endpoint || options.consent !== true) return [];
-  const fetchImpl = options.fetchImpl || globalThis.fetch;
+  const fetchImpl = options.fetchImpl || getNetworkTransport('domestic-corpus');
   if (!fetchImpl) return [];
   try {
     const response = await fetchImpl(endpoint, {
@@ -117,7 +118,7 @@ export async function enrichWithCrossref(
   options: { consent: boolean; fetchImpl?: FetchImpl; signal?: AbortSignal } = { consent: false },
 ): Promise<BibliographyEnrichmentCandidate[]> {
   if (options.consent !== true) return [];
-  const fetchImpl = options.fetchImpl || (globalThis.fetch as unknown as FetchImpl);
+  const fetchImpl = options.fetchImpl || (getNetworkTransport('crossref-enrichment') as unknown as FetchImpl | null);
   if (!fetchImpl) return [];
   const out: BibliographyEnrichmentCandidate[] = [];
   for (const input of inputs.slice(0, 60)) {
