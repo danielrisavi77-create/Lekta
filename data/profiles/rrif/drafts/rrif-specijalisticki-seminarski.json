@@ -208,6 +208,109 @@
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+    },
+    {
+      "ruleId": "rrif-specijalisticki-seminarski--citation-style",
+      "checkId": "citation-style",
+      "value": "harvard",
+      "category": "citation",
+      "label": "Harvardski stil citiranja",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "rrif-upute-seminarski-2017-09",
+      "sourcePage": "odjeljak 2.1. O citiranju",
+      "quote": "Za potrebe pisanja studentskih radova na RRiF VŠ koristi se Harvardski sistem citiranja bibliografije ili Harvardski stil.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: izvor imenuje Harvardski stil uz bibliografske fusnote na dnu stranice)"
+    },
+    {
+      "ruleId": "rrif-specijalisticki-seminarski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Stranica uz bibliografsku fusnotu",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "rrif-upute-seminarski-2017-09",
+      "sourcePage": "odjeljak 2.2. Citiranje u tekstu (fusnote)",
+      "quote": "U bibliografskim fusnotama se navode puni bibliografski podatci te broj stranice s koje je navod preuzet",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "rrif-specijalisticki-seminarski--heading-rules",
+      "checkId": "heading-rules",
+      "value": {
+        "maxLevel": 3
+      },
+      "category": "structure",
+      "label": "Sadržaj do tri razine",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "rrif-upute-seminarski-2017-09",
+      "sourcePage": "odjeljak 1.2. b) Sadržaj",
+      "quote": "Sadržaj treba biti razrađen do najviše tri razine.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: ograničenje se odnosi na razradu sadržaja, upisano kao dubina naslova)"
+    },
+    {
+      "ruleId": "rrif-specijalisticki-seminarski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      },
+      "category": "format",
+      "label": "Broj i naziv iznad tablice, slike i grafikona",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "rrif-upute-seminarski-2017-09",
+      "sourcePage": "odjeljak 1.5.6. Tablice, slike, grafikoni",
+      "quote": "Broj i naziv navode se iznad tablice, slike ili grafikona.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "rrif-specijalisticki-seminarski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor ispod tablice, slike i grafikona",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "rrif-upute-seminarski-2017-09",
+      "sourcePage": "odjeljak 1.5.6. Tablice, slike, grafikoni",
+      "quote": "Izvor se navodi ispod tablice veličinom slova 10.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvor izričito navodi tablicu; primjeri uz njega pokazuju izvor i uz slike i grafikone)"
+    },
+    {
+      "ruleId": "rrif-specijalisticki-seminarski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa mrežnom izvoru",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "rrif-upute-seminarski-2017-09",
+      "sourcePage": "odjeljak 2.3.8. Citiranje izvora s interneta",
+      "quote": "(pristupljeno datum posjeta stranici)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
     }
   ]
 }

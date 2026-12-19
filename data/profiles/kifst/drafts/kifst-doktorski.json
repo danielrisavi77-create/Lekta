@@ -105,6 +105,38 @@
       "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash.",
       "autoFixable": true,
       "fixerId": "margins-fixer"
+    },
+    {
+      "ruleId": "kifst-doktorski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {"captionPosition": {"table": "above", "figure": "below"}},
+      "category": "format",
+      "label": "Opis tablice iznad, opis slike i grafikona ispod",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "kifst-upute-doktorska-disertacija",
+      "sourcePage": "Izgled doktorske disertacije",
+      "quote": "Kratak opis slike ili grafikona stavlja se ispod slike odnosno grafikona, a opis tablice stavlja se neposredno iznad tablice.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "kifst-doktorski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Stranica izvornika uz doslovni citat",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "kifst-upute-doktorska-disertacija",
+      "sourcePage": "Navođenje literature",
+      "quote": "Pri doslovnom prepisivanju dijela teksta (citiranja), citat treba staviti u navodnike i napisati na kojoj stranici izvornika se nalazi.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
     }
   ]
 }

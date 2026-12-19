@@ -1029,7 +1029,8 @@
         "requireA4": true,
         "justify": true,
         "requireToc": false,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "requiredSections": []
       }
     },
     {
@@ -1695,7 +1696,8 @@
         "requireA4": true,
         "justify": true,
         "requireToc": false,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "requiredSections": []
       }
     },
     {
@@ -1723,7 +1725,8 @@
         "requireA4": true,
         "justify": true,
         "requireToc": false,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "requiredSections": []
       }
     },
     {
@@ -2087,6 +2090,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": true,
+        "requiredSections": [],
         "recommendedCitation": "harvard"
       }
     },
@@ -2284,6 +2288,7 @@
         "requireA4": false,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "vancouver"
       }
     },
@@ -2784,7 +2789,8 @@
         ],
         "requireA4": false,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -3338,7 +3344,8 @@
         ],
         "requireA4": true,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -3412,6 +3419,7 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "harvard"
       }
     },
@@ -3662,6 +3670,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "harvard"
       }
     },
@@ -3700,6 +3709,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "harvard"
       }
     },
@@ -4131,6 +4141,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": true,
+        "requiredSections": [],
         "recommendedCitation": "apa7"
       }
     },
@@ -4371,7 +4382,8 @@
         ],
         "requireA4": false,
         "requireToc": true,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -4441,7 +4453,8 @@
         ],
         "requireA4": false,
         "requireToc": true,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -4983,6 +4996,7 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "apa7"
       }
     },
@@ -5742,6 +5756,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "vancouver"
       }
     },
@@ -6067,7 +6082,8 @@
         },
         "requireA4": true,
         "requireToc": true,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "requiredSections": []
       }
     },
     {
@@ -6104,6 +6120,7 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "custom"
       }
     },
@@ -6141,6 +6158,7 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "custom"
       }
     },
@@ -6290,6 +6308,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": true,
+        "requiredSections": [],
         "recommendedCitation": "custom"
       }
     },
@@ -6328,6 +6347,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": true,
+        "requiredSections": [],
         "recommendedCitation": "custom"
       }
     },
@@ -7715,7 +7735,8 @@
         "requireA4": true,
         "justify": true,
         "requireToc": false,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "requiredSections": []
       }
     },
     {
@@ -7749,7 +7770,8 @@
         "requireA4": true,
         "justify": true,
         "requireToc": false,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "requiredSections": []
       }
     },
     {
@@ -9113,7 +9135,8 @@
         ],
         "requireA4": true,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -9140,7 +9163,8 @@
         ],
         "requireA4": true,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -9311,7 +9335,8 @@
         ],
         "requireA4": true,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -9338,7 +9363,8 @@
         ],
         "requireA4": true,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -9517,6 +9543,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "chicago-author"
       }
     },
@@ -9555,6 +9582,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "chicago-author"
       }
     },
@@ -9975,6 +10003,7 @@
         "requireA4": true,
         "requireToc": true,
         "requirePageNumbers": true,
+        "requiredSections": [],
         "recommendedCitation": "apa7"
       }
     },
@@ -11532,6 +11561,7 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "harvard"
       }
     },
@@ -12365,6 +12395,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "vancouver"
       }
     },
@@ -12405,6 +12436,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "vancouver"
       }
     },
@@ -13538,6 +13570,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "custom"
       }
     },
@@ -13578,6 +13611,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "custom"
       }
     },
@@ -14347,7 +14381,8 @@
         ],
         "requireA4": true,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -14370,7 +14405,8 @@
         ],
         "requireA4": true,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -15174,7 +15210,8 @@
         },
         "requireA4": true,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -15525,6 +15562,7 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "custom"
       }
     },
@@ -15562,6 +15600,7 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "custom"
       }
     },
@@ -16709,7 +16748,8 @@
         ],
         "requireA4": true,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -16745,7 +16785,8 @@
         ],
         "requireA4": true,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -18355,6 +18396,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "vancouver"
       }
     },
@@ -18393,6 +18435,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "vancouver"
       }
     },
@@ -18609,6 +18652,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "vancouver"
       }
     },
@@ -21072,6 +21116,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "chicago-notes"
       }
     },
@@ -21107,6 +21152,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "chicago-notes"
       }
     },
@@ -21204,7 +21250,8 @@
         ],
         "requireA4": false,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -21264,6 +21311,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "custom"
       }
     },
@@ -21627,6 +21675,7 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "harvard"
       }
     },
@@ -22453,7 +22502,8 @@
         },
         "requireA4": true,
         "requireToc": false,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "requiredSections": []
       }
     },
     {
@@ -22489,7 +22539,8 @@
         ],
         "requireA4": true,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -22525,7 +22576,8 @@
         ],
         "requireA4": true,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -23178,6 +23230,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "harvard"
       }
     },
@@ -23326,7 +23379,8 @@
         "requireA4": true,
         "justify": true,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -23363,7 +23417,8 @@
         "requireA4": true,
         "justify": true,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -23936,6 +23991,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "custom"
       }
     },
@@ -23971,6 +24027,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "custom"
       }
     },
@@ -25096,7 +25153,8 @@
         "requireA4": true,
         "justify": true,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -28299,6 +28357,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "harvard"
       }
     },
@@ -28337,6 +28396,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "harvard"
       }
     },
@@ -28671,6 +28731,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "harvard"
       }
     },
@@ -28706,6 +28767,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "harvard"
       }
     },
@@ -29030,6 +29092,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "harvard"
       }
     },
@@ -29253,6 +29316,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "apa7"
       }
     },
@@ -29364,7 +29428,8 @@
         "requireA4": true,
         "justify": true,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -29590,7 +29655,8 @@
         "requireA4": false,
         "justify": true,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -29791,7 +29857,8 @@
       "rules": {
         "requireA4": false,
         "requireToc": true,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -29811,7 +29878,8 @@
       "rules": {
         "requireA4": false,
         "requireToc": true,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -30179,6 +30247,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "vancouver"
       }
     },
@@ -30949,6 +31018,7 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "custom"
       }
     },
@@ -30979,6 +31049,7 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "custom"
       }
     },
@@ -31150,6 +31221,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "documentLanguage": "en"
       }
     },
@@ -31294,7 +31366,8 @@
         ],
         "requireA4": true,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -31327,7 +31400,8 @@
         ],
         "requireA4": true,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -31442,7 +31516,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-13T00:03:30.902Z",
-  "generatedFromCommit": null,
+  "generatedAt": "2026-12-19T23:47:18.271Z",
+  "generatedFromCommit": "943d495ced637a8543ffe5fe769d7c51a0cf2219",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

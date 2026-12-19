@@ -152,6 +152,38 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit"
+    },
+    {
+      "ruleId": "ktfst-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {"hrMaxChars": 1800, "bilingual": true},
+      "category": "scope",
+      "label": "Najveća duljina sažetka (znakovi s razmacima)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ktf-prilog4-diplomski",
+      "sourcePage": "Temeljna dokumentacijska kartica",
+      "quote": "Sažetak: (do 1800 znakova uključujući razmake)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; granica je navedena na kartici (HR \"do 1800 znakova uključujući razmake\", EN \"max. 1800 characters with spaces\"); ne odnosi se izričito na sažetak u tijelu rada"
+    },
+    {
+      "ruleId": "ktfst-diplomski--keywords",
+      "checkId": "keywords",
+      "value": {"min": 3, "max": 6},
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ktf-prilog4-diplomski",
+      "sourcePage": "Sažetak (predložak)",
+      "quote": "Ključne riječi: (3-6 riječi)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
     }
   ],
   "generatedAt": "2026-07-02"

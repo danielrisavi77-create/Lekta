@@ -209,6 +209,40 @@
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2). Izvor je obvezujuci pravilnik; bodovano kao program-page bez reviewedBy po odluci 4."
+    },
+    {
+      "ruleId": "ftrr-seminarski--heading-rules",
+      "checkId": "heading-rules",
+      "value": {
+        "maxLevel": 3
+      },
+      "category": "structure",
+      "label": "Sadržaj do tri razine",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "ftrr-pravilnik-seminarski-2022",
+      "sourcePage": "čl. 6. st. 1.",
+      "quote": "Sadržaj treba biti razrađen do najviše tri razine.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: ograničenje se odnosi na razradu sadržaja, upisano kao dubina naslova)"
+    },
+    {
+      "ruleId": "ftrr-seminarski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz tablice, slike, sheme i grafikone",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "ftrr-pravilnik-seminarski-2022",
+      "sourcePage": "čl. 8. st. 4.",
+      "quote": "Kada je student autor tablica, slika, shema, grafikona, formula i priloga, kao izvor navodi se",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
     }
   ]
 }

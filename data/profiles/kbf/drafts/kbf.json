@@ -246,6 +246,60 @@
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "verifiedHash": "be1213970cdbb242734dce46e9402e90c4ca24218a60730db004ce23201e5173"
+      },
+      {
+        "ruleId": "kbf-zavrsni--abstract-length",
+        "checkId": "abstract-length",
+        "value": {
+          "hrMaxChars": 1000,
+          "bilingual": true
+        },
+        "category": "scope",
+        "label": "Najveća duljina sažetka (znakovi)",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "kbf-upute-zavrsni-diplomski-2017",
+        "sourcePage": "Struktura završnog/diplomskog rada, 1. Sažetak",
+        "quote": "Opseg Sažetka iznosi do 1000 znakova.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; duljina u znakovima; sažetak na hrvatskom i na drugom jeziku; izvor je \"Prijedlog uputa\" iz 2017."
+      },
+      {
+        "ruleId": "kbf-zavrsni--keywords",
+        "checkId": "keywords",
+        "value": {
+          "min": 3,
+          "max": 5
+        },
+        "category": "scope",
+        "label": "Broj ključnih riječi",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "kbf-upute-zavrsni-diplomski-2017",
+        "sourcePage": "Struktura završnog/diplomskog rada, 1. Sažetak",
+        "quote": "Uz sažetak potrebno je navesti 3 do 5 ključnih riječi",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je u izvoru podijeljen u dva retka"
+      },
+      {
+        "ruleId": "kbf-zavrsni--element-sources",
+        "checkId": "element-sources",
+        "value": true,
+        "category": "format",
+        "label": "Izvor ispod preuzete tablice ili slike",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "kbf-upute-zavrsni-diplomski-2017",
+        "sourcePage": "2. Upute za oblikovanje tablica i slika",
+        "quote": "Ako je tablica ili slika preuzeta iz literature, potrebno je ispod nje navesti točan izvor",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je u izvoru podijeljen u dva retka"
       }
     ],
     "kbf-diplomski": [
@@ -491,6 +545,60 @@
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "verifiedHash": "be1213970cdbb242734dce46e9402e90c4ca24218a60730db004ce23201e5173"
+      },
+      {
+        "ruleId": "kbf-diplomski--abstract-length",
+        "checkId": "abstract-length",
+        "value": {
+          "hrMaxChars": 1000,
+          "bilingual": true
+        },
+        "category": "scope",
+        "label": "Najveća duljina sažetka (znakovi)",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "kbf-upute-zavrsni-diplomski-2017",
+        "sourcePage": "Struktura završnog/diplomskog rada, 1. Sažetak",
+        "quote": "Opseg Sažetka iznosi do 1000 znakova.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; duljina u znakovima; sažetak na hrvatskom i na drugom jeziku; izvor je \"Prijedlog uputa\" iz 2017."
+      },
+      {
+        "ruleId": "kbf-diplomski--keywords",
+        "checkId": "keywords",
+        "value": {
+          "min": 3,
+          "max": 5
+        },
+        "category": "scope",
+        "label": "Broj ključnih riječi",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "kbf-upute-zavrsni-diplomski-2017",
+        "sourcePage": "Struktura završnog/diplomskog rada, 1. Sažetak",
+        "quote": "Uz sažetak potrebno je navesti 3 do 5 ključnih riječi",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je u izvoru podijeljen u dva retka"
+      },
+      {
+        "ruleId": "kbf-diplomski--element-sources",
+        "checkId": "element-sources",
+        "value": true,
+        "category": "format",
+        "label": "Izvor ispod preuzete tablice ili slike",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "kbf-upute-zavrsni-diplomski-2017",
+        "sourcePage": "2. Upute za oblikovanje tablica i slika",
+        "quote": "Ako je tablica ili slika preuzeta iz literature, potrebno je ispod nje navesti točan izvor",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je u izvoru podijeljen u dva retka"
       }
     ]
   }

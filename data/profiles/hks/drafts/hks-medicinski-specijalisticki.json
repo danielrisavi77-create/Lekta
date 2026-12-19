@@ -154,6 +154,97 @@
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "human",
       "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
+    },
+    {
+      "ruleId": "hks-medicinski-specijalisticki--citation-style",
+      "checkId": "citation-style",
+      "value": "vancouver",
+      "category": "citation",
+      "label": "Stil citiranja (ICMJE, Vancouver)",
+      "machineCheckable": false,
+      "authority": "program-page",
+      "sourceId": "hks-upute-oblikovanje-specijalisticki-2025",
+      "sourcePage": "Citiranje i literatura",
+      "quote": "Obvezna je primjena pravila citiranja prema International Committee of Medical Journal Editors – ICMJE (ranije Vancouverski stil).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor kaže \"ICMJE (ranije Vancouverski stil)\", upisan najbliži token vancouver; citat je u izvoru podijeljen u retke"
+    },
+    {
+      "ruleId": "hks-medicinski-specijalisticki--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 250,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Najveća duljina sažetka (riječi)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "hks-upute-oblikovanje-specijalisticki-2025",
+      "sourcePage": "Uvodne stranice, 4. stranica Sažetak i ključne riječi",
+      "quote": "Sažetak na hrvatskom jeziku mora sadržavati sve bitne činjenice iznesene u radu i opsegom ne smije prijeći 250 riječi.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; granica je navedena za hrvatski sažetak, engleski sažetak (Summary) je prijevod hrvatskog, za njega zasebna granica nije navedena; citat je u izvoru podijeljen u dva retka"
+    },
+    {
+      "ruleId": "hks-medicinski-specijalisticki--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 6
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "hks-upute-oblikovanje-specijalisticki-2025",
+      "sourcePage": "Uvodne stranice, 4. stranica Sažetak i ključne riječi",
+      "quote": "Ispod sažetka se navodi 3 do 6 ključnih riječi koje najbolje opisuju rad.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "hks-medicinski-specijalisticki--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj naslova tablice i slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "hks-upute-oblikovanje-specijalisticki-2025",
+      "sourcePage": "Ilustracije",
+      "quote": "Brojevi i naslovi tablica nalaze se uvijek iznad tablica. Brojevi i naslovi slika nalaze se uvijek ispod slika.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "hks-medicinski-specijalisticki--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz ilustraciju koja nije autorova",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "hks-upute-oblikovanje-specijalisticki-2025",
+      "sourcePage": "Ilustracije",
+      "quote": "Ukoliko ilustracija nije izvorni doprinos autora specijalističkog rada, obavezno je navođenje izvora",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; vrijedi i za ilustracije s interneta; citat je u izvoru podijeljen u dva retka"
     }
   ]
 }

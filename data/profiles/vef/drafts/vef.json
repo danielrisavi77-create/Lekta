@@ -227,6 +227,98 @@
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "verifiedHash": "de34916f3ddac1bb5b6140b957a8ad9ca27662650d6498c0c1e2bfbf3a8f4ece"
+      },
+      {
+        "ruleId": "vef-diplomski--abstract-length",
+        "checkId": "abstract-length",
+        "value": {
+          "hrMax": 300,
+          "enMax": 300,
+          "bilingual": true
+        },
+        "category": "scope",
+        "label": "Sažetak do 300 riječi, hrvatski i engleski",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "vef-naputak-diplomski-2024",
+        "sourcePage": "Tehničke upute, Poglavlja diplomskog rada, točke 8. i 9.",
+        "quote": "SAŽETAK: sadržava 150 – 300 riječi i 3 – 5 ključnih riječi.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvor navodi raspon od 150 do 300 riječi, upisana je samo gornja granica; Summary na engleskom ima isti raspon)"
+      },
+      {
+        "ruleId": "vef-diplomski--keywords",
+        "checkId": "keywords",
+        "value": {
+          "min": 3,
+          "max": 5
+        },
+        "category": "scope",
+        "label": "Ključne riječi (3 do 5)",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "vef-naputak-diplomski-2024",
+        "sourcePage": "Tehničke upute, Poglavlja diplomskog rada, točka 8.",
+        "quote": "SAŽETAK: sadržava 150 – 300 riječi i 3 – 5 ključnih riječi.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      },
+      {
+        "ruleId": "vef-diplomski--element-caption-rules",
+        "checkId": "element-caption-rules",
+        "value": {
+          "captionPosition": {
+            "table": "above",
+            "figure": "below"
+          }
+        },
+        "category": "format",
+        "label": "Natpis iznad tablice, ispod slike",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "vef-naputak-diplomski-2024",
+        "sourcePage": "Tehničke upute, Prilozi uz tekst",
+        "quote": "Pritom se nazivi i opisi slika uvijek pišu ispod slike, a nazivi i opisi tablica iznad tablice.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      },
+      {
+        "ruleId": "vef-diplomski--element-sources",
+        "checkId": "element-sources",
+        "value": true,
+        "category": "format",
+        "label": "Izvor uz preuzete ilustracije i tablice",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "vef-naputak-diplomski-2024",
+        "sourcePage": "Tehničke upute, Važna napomena (autorska prava)",
+        "quote": "Ako se u radu koriste ilustracije ili tablice preuzete iz publikacija drugih autora",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (vrijedi za ilustracije i tablice preuzete od drugih autora; izvor navodi kao NUŽNO (rečenica se u tekstu nastavlja: \"NUŽNO je navesti točan izvor\"))"
+      },
+      {
+        "ruleId": "vef-diplomski--access-date",
+        "checkId": "access-date",
+        "value": true,
+        "category": "citation",
+        "label": "Datum citiranja mrežne stranice",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "vef-naputak-diplomski-2024",
+        "sourcePage": "Tehničke upute, Literatura",
+        "quote": "datum zadnjeg ažuriranja i citiranja mrežne stranice",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: izvor navodi datum citiranja kao brojčani podatak u referenci mrežne stranice; primjeri uz njega imaju datum u zagradi)"
       }
     ]
   },

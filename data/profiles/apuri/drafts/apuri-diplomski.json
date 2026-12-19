@@ -224,6 +224,91 @@
       "verifiedBy": "Daniel",
       "reviewedBy": "Daniel",
       "confirmedVia": "harvest+ocr-verify"
+    },
+    {
+      "ruleId": "apuri-diplomski--char-count",
+      "checkId": "char-count",
+      "value": {
+        "min": 54000,
+        "max": 126000
+      },
+      "category": "scope",
+      "label": "Opseg pisanog dijela (30 do 70 kartica)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "apuri-pravilnik-diplomski-2025",
+      "sourcePage": "čl. 9. st. 2",
+      "quote": "Obim teorijskog pisanog dijela mora biti od 30 do 70 kartica pisanoga teksta (1 kartica = 1.800 znakova s razmacima)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvorni oblik: 30 do 70 kartica, kartica = 1.800 znakova s razmacima; bez ilustracija)"
+    },
+    {
+      "ruleId": "apuri-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMaxChars": 900
+      },
+      "category": "scope",
+      "label": "Sažetak do pola kartice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "apuri-pravilnik-diplomski-2025",
+      "sourcePage": "Upute za pisanje diplomskog rada, Obavezni dijelovi rada",
+      "quote": "SAŽETAK je jezgrovit prikaz glavnih teza rada u dužini od najviše pola kartice teksta.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: pola kartice = 900 znakova s razmacima (kartica = 1.800 znakova))"
+    },
+    {
+      "ruleId": "apuri-diplomski--citation-style",
+      "checkId": "citation-style",
+      "value": "custom",
+      "category": "citation",
+      "label": "Citatnice u fusnotama (stil Akademije)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "apuri-pravilnik-diplomski-2025",
+      "sourcePage": "Upute za citiranje, parafraziranje i oblikovanje citatnica i bilješki",
+      "quote": "mora točno na tom mjestu u tekstu biti označen citatnicom odnosno fusnotom",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: izvor propisuje vlastiti oblik citatnica u fusnotama (ime i prezime autora, naslov, mjesto, godina, stranica), bez imenovanog stila)"
+    },
+    {
+      "ruleId": "apuri-diplomski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa mrežnom izvoru",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "apuri-pravilnik-diplomski-2025",
+      "sourcePage": "Upute za citiranje, Web izvori",
+      "quote": "potpuna http adresa i datum pristupa dokumentu",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "apuri-diplomski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Stranice na koje se upućuje",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "apuri-pravilnik-diplomski-2025",
+      "sourcePage": "Upute za citiranje, Knjige (monografske publikacije), stavka 6",
+      "quote": "Stranice na koje se upućuje",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: stavka obrasca citatnice za knjige; za članke \"Podatak o stranicama\"; citat je kratak jer OCR odvaja stavku od broja)"
     }
   ]
 }

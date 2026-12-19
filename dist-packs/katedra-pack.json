@@ -1863,7 +1863,20 @@
      "t": "Upute za izradu seminarskoga rada, Vodic za studente (Edward Bernays Visoka skola za komunikacijski menadzment, rujan 2015., verzija 1.0)",
      "u": "https://appycore.blob.core.windows.net/bernays/Dokumenti/b7493853-128b-4841-9f09-6883d017eda8_115-upute-za-pisanje-seminarskog-rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Naslovna stranica",
+     "Sadržaj",
+     "Uvod",
+     "Tekst (podijeljen u poglavlja)",
+     "Zaključak",
+     "Popis literature"
+    ],
+    "writing": {
+     "quoteLocator": true
+    }
+   }
   },
   {
    "id": "algebra-diplomski",
@@ -1906,7 +1919,20 @@
      "t": "Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)",
      "u": "https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "abstractMaxWords": {
+      "hr": 400,
+      "en": 400
+     },
+     "bilingualAbstract": true,
+     "headingMaxLevel": 3,
+     "captions": {
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "algebra-diplomski-odnosi-s-javnoscu",
@@ -1949,7 +1975,20 @@
      "t": "Predlozak diplomskog rada (Visoko uciliste Algebra, 2017, arhivirano preko Wayback Machine)",
      "u": "https://web.archive.org/web/20211210005533/https://www.algebra.hr/visoko-uciliste/wp-content/uploads/sites/2/2017/11/Diplomski-rad_predlozak.docx"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "abstractMaxWords": {
+      "hr": 400,
+      "en": 400
+     },
+     "bilingualAbstract": true,
+     "headingMaxLevel": 3,
+     "captions": {
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "algebra-specijalisticki",
@@ -2327,7 +2366,16 @@
      "t": "Pravilnik o diplomskom radu i diplomskom ispitu s Uputama za pisanje diplomskog rada (APURI, 03.02.2025.)",
      "u": "https://apuri.uniri.hr/wp-content/uploads/2025/02/Pravilnik-o-diplomskom-radu-i-diplomskom-ispitu-veljaca-2025.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "citation": "custom",
+    "charMin": 54000,
+    "charMax": 126000,
+    "writing": {
+     "quoteLocator": true,
+     "accessDate": true
+    }
+   }
   },
   {
    "id": "apuri-zavrsni",
@@ -2354,7 +2402,15 @@
      "t": "Pravilnik o zavrsnom radu na sveucilisnim prijediplomskim studijima (APURI, 27.03.2025.)",
      "u": "https://apuri.uniri.hr/wp-content/uploads/2025/04/Pravilnik-o-zavrsnom-radu-na-sveucilisnim-prijediplomskim-studijima.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "pageMin": 2,
+    "pageMax": 10,
+    "sections": [
+     "prozirne folije i meke straznje korice",
+     "naslovna stranica"
+    ]
+   }
   },
   {
    "id": "arca-ikmp-seminarski",
@@ -2382,7 +2438,17 @@
      "t": "Upute za izradu seminarskih radova, prijediplomski strucni studij Inspekcijskog i kadrovskog menadzmenta u pomorstvu (Veleuciliste Arca, Split, 2024., s kriterijima ocjenjivanja)",
      "u": "https://api.velarca.hr/wp-content/uploads/2025/06/seminarski-rad-upute-veleuciliste-arca-s-kriterijima-ocjenjivanja.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "arca-zavrsni",
@@ -2465,7 +2531,12 @@
      "t": "Upute za oblikovanje doktorskog rada (Obrazac DR.SC.-08)",
      "u": "https://www.unizg.hr/nc/vijest/article/obrasci-za-doktorski-studij/"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "bilingualAbstract": true
+    }
+   }
   },
   {
    "id": "aspira-diplomski",
@@ -2486,7 +2557,40 @@
      "t": "Pravilnik o izgledu zavrsnog i diplomskog rada, ASP-P/033 v.6 (Veleuciliste Aspira, 2023)",
      "u": "https://www.aspira.hr/wp-content/uploads/2023/10/Pravilnik-o-izgledu-zavrsnog-i-diplomskog-rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "pageMin": 50,
+    "pageMax": 120,
+    "sections": [
+     "Naslovna stranica",
+     "Početna stranica",
+     "Izjava o akademskoj čestitosti",
+     "Izjava o korištenju autorskog djela",
+     "Sažetak",
+     "Sadržaj",
+     "Uvod",
+     "Razrada rada-teorijski dio",
+     "Primjer iz prakse",
+     "Zaključak",
+     "Popis literature",
+     "Popis ilustracija i/ili tablica"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 5,
+      "max": 7
+     },
+     "abstractMaxWords": {
+      "hr": 500
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "aspira-diplomski-en",
@@ -2510,7 +2614,26 @@
      "t": "Pravilnik o izgledu zavrsnog i diplomskog rada, ASP-P/033 v.6 (Veleuciliste Aspira, 2023)",
      "u": "https://www.aspira.hr/wp-content/uploads/2023/10/Pravilnik-o-izgledu-zavrsnog-i-diplomskog-rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "pageMin": 50,
+    "pageMax": 120,
+    "writing": {
+     "keywords": {
+      "min": 5,
+      "max": 7
+     },
+     "abstractMaxWords": {
+      "hr": 500
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "aspira-zavrsni",
@@ -2531,7 +2654,40 @@
      "t": "Pravilnik o izgledu zavrsnog i diplomskog rada, ASP-P/033 v.6 (Veleuciliste Aspira, 2023)",
      "u": "https://www.aspira.hr/wp-content/uploads/2023/10/Pravilnik-o-izgledu-zavrsnog-i-diplomskog-rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "pageMin": 30,
+    "pageMax": 50,
+    "sections": [
+     "Naslovna stranica",
+     "Početna stranica",
+     "Izjava o akademskoj čestitosti",
+     "Izjava o korištenju autorskog djela",
+     "Sažetak",
+     "Sadržaj",
+     "Uvod",
+     "Razrada rada-teorijski dio",
+     "Primjer iz prakse",
+     "Zaključak",
+     "Popis literature",
+     "Popis ilustracija i/ili tablica"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 5,
+      "max": 7
+     },
+     "abstractMaxWords": {
+      "hr": 500
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "aspira-zavrsni-en",
@@ -2555,7 +2711,26 @@
      "t": "Pravilnik o izgledu zavrsnog i diplomskog rada, ASP-P/033 v.6 (Veleuciliste Aspira, 2023)",
      "u": "https://www.aspira.hr/wp-content/uploads/2023/10/Pravilnik-o-izgledu-zavrsnog-i-diplomskog-rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "pageMin": 30,
+    "pageMax": 50,
+    "writing": {
+     "keywords": {
+      "min": 5,
+      "max": 7
+     },
+     "abstractMaxWords": {
+      "hr": 500
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "bak-diplomski",
@@ -2582,7 +2757,25 @@
      "t": "Uputa za izradu zavrsnih i diplomskih radova (Veleuciliste Baltazar Zapresic, 2025)",
      "u": "https://www.bak.hr/wp-content/uploads/2025/02/Uputa-za-izradu-zavrsnih-i-diplomskih-radova-2025.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "charMin": 72000,
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "quoteLocator": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above"
+     }
+    }
+   }
   },
   {
    "id": "bak-zavrsni",
@@ -2609,7 +2802,25 @@
      "t": "Uputa za izradu zavrsnih i diplomskih radova (Veleuciliste Baltazar Zapresic, 2025)",
      "u": "https://www.bak.hr/wp-content/uploads/2025/02/Uputa-za-izradu-zavrsnih-i-diplomskih-radova-2025.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "charMin": 45000,
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "quoteLocator": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above"
+     }
+    }
+   }
   },
   {
    "id": "biolos-diplomski",
@@ -2636,7 +2847,30 @@
      "t": "Pravilnik o diplomskom radu i diplomskim ispitima (Odjel za biologiju, Sveuciliste u Osijeku, 6.10.2023)",
      "u": "https://www.biologija.unios.hr/wp-content/uploads/2023/10/pravilnik-o-dipl-radu-i-dipl-ispitima102023.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Uvod",
+     "Materijali i metode",
+     "Rezultati",
+     "Rasprava",
+     "Zaključak",
+     "Literatura"
+    ],
+    "writing": {
+     "keywords": {
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 200
+     },
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "biolos-zavrsni",
@@ -2663,7 +2897,22 @@
      "t": "Pravilnik o zavrsnom radu (Odjel za biologiju, Sveuciliste u Osijeku, 8.9.2023)",
      "u": "https://www.biologija.unios.hr/wp-content/uploads/2023/09/pravilnik-o-zavrsnom-radu-08092023.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 150
+     },
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "biotech-diplomski",
@@ -2683,7 +2932,28 @@
      "t": "Postupak za prijavu, oblikovanje i obranu završnog i diplomskog rada (Biotehnologija, Rijeka)",
      "u": "https://biotech.uniri.hr/files/Studenti/Upute_Zavrsni_Diplomski_10_04.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Uvod",
+     "Cilj rada",
+     "Materijali i metode",
+     "Rezultati",
+     "Rasprava",
+     "Zaključak",
+     "Literatura",
+     "Životopis"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 300
+     }
+    }
+   }
   },
   {
    "id": "biotech-doktorski",
@@ -2727,7 +2997,18 @@
      "t": "Postupak za prijavu, oblikovanje i obranu završnog i diplomskog rada (Biotehnologija, Rijeka)",
      "u": "https://biotech.uniri.hr/files/Studenti/Upute_Zavrsni_Diplomski_10_04.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 300
+     }
+    }
+   }
   },
   {
    "id": "cps-ekoinzenjerstvo-specijalisticki",
@@ -2744,7 +3025,23 @@
      "t": "Završni rad na specijalističkom studiju (Sveučilišni interdisciplinarni poslijediplomski specijalistički studij Ekoinženjerstvo, Centar za poslijediplomske studije Sveučilišta u Zagrebu)",
      "u": "https://www.fkit.unizg.hr/_download/repository/Upute_za_izradu_i_prijavu_zavrsnog_rada_na_specijalistickom.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Naslov rada",
+     "Sažetak",
+     "Uvod",
+     "Glavni dio",
+     "Zaključak",
+     "Popis literature",
+     "Prilog"
+    ],
+    "writing": {
+     "abstractMaxWords": {
+      "hr": 250
+     }
+    }
+   }
   },
   {
    "id": "dizajn-diplomski",
@@ -2812,7 +3109,23 @@
      "t": "Pravilnik o izradi i obrani zavrsnog i diplomskog rada s Uputama (Effectus, 2023)",
      "u": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "abstractMaxWords": {
+      "hr": 400,
+      "en": 400
+     },
+     "bilingualAbstract": true,
+     "quoteLocator": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "effectus-seminarski",
@@ -2848,7 +3161,21 @@
      "t": "Pravilnik o izradi i obrani zavrsnog i diplomskog rada s Uputama (Effectus, 2023)",
      "u": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "abstractMaxWords": {
+      "hr": 400
+     },
+     "quoteLocator": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "effectus-zavrsni",
@@ -2885,7 +3212,23 @@
      "t": "Pravilnik o izradi i obrani zavrsnog i diplomskog rada s Uputama (Effectus, 2023)",
      "u": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "abstractMaxWords": {
+      "hr": 400,
+      "en": 400
+     },
+     "bilingualAbstract": true,
+     "quoteLocator": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "efos-diplomski",
@@ -2913,7 +3256,40 @@
      "t": "Upute za pisanje studentskih radova (EFOS, 2023)",
      "u": "https://www.efos.unios.hr/wp-content/uploads/2024/01/Upute_za_pisanje_studentskih_radova_travanj-2023_lekt.docx"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "naslovnica",
+     "naslovnica na engleskom jeziku",
+     "izjava o akademskoj cestitosti",
+     "sazetak i kljucne rijeci",
+     "abstract and keywords",
+     "sadrzaj",
+     "uvod",
+     "teorijska podloga i prethodna istrazivanja",
+     "metodologija rada",
+     "opis istrazivanja i rezultati istrazivanja",
+     "rasprava",
+     "zakljucak"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250,
+      "en": 250
+     },
+     "bilingualAbstract": true,
+     "quoteLocator": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "efos-doktorski",
@@ -2941,7 +3317,41 @@
      "t": "Upute za pisanje studentskih radova (EFOS, 2023)",
      "u": "https://www.efos.unios.hr/wp-content/uploads/2024/01/Upute_za_pisanje_studentskih_radova_travanj-2023_lekt.docx"
     }
-   ]
+   ],
+   "draft": {
+    "citation": "harvard",
+    "pageMin": 150,
+    "pageMax": 300,
+    "sections": [
+     "naslovnica",
+     "naslovnica na engleskom jeziku",
+     "izjava",
+     "temeljna dokumentacijska kartica na hrvatskom jeziku",
+     "temeljna dokumentacijska kartica na engleskom jeziku",
+     "sazetak i kljucne rijeci",
+     "abstract and keywords",
+     "sadrzaj",
+     "uvod",
+     "teorijska podloga i prethodna istrazivanja",
+     "metodologija rada",
+     "opis istrazivanja i rezultati istrazivanja"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 400
+     },
+     "quoteLocator": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "efos-opci-akademski-rad",
@@ -2972,7 +3382,16 @@
      "t": "Upute za pisanje studentskih radova (EFOS, 2023)",
      "u": "https://www.efos.unios.hr/wp-content/uploads/2024/01/Upute_za_pisanje_studentskih_radova_travanj-2023_lekt.docx"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "quoteLocator": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "efos-seminarski",
@@ -3009,7 +3428,22 @@
      "Uvod",
      "Zaključak",
      "Literatura"
-    ]
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "quoteLocator": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
    }
   },
   {
@@ -3038,7 +3472,41 @@
      "t": "Upute za pisanje studentskih radova (EFOS, 2023)",
      "u": "https://www.efos.unios.hr/wp-content/uploads/2024/01/Upute_za_pisanje_studentskih_radova_travanj-2023_lekt.docx"
     }
-   ]
+   ],
+   "draft": {
+    "citation": "harvard",
+    "pageMin": 60,
+    "pageMax": 100,
+    "sections": [
+     "naslovnica",
+     "naslovnica na engleskom jeziku",
+     "izjava",
+     "sazetak i kljucne rijeci",
+     "abstract and keywords",
+     "sadrzaj",
+     "uvod",
+     "teorijska podloga i prethodna istrazivanja",
+     "metodologija rada",
+     "opis istrazivanja i rezultati istrazivanja",
+     "rasprava",
+     "zakljucak"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "quoteLocator": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "efos-zavrsni",
@@ -3064,7 +3532,40 @@
      "t": "Upute za pisanje studentskih radova (EFOS, 2023)",
      "u": "https://www.efos.unios.hr/wp-content/uploads/2024/01/Upute_za_pisanje_studentskih_radova_travanj-2023_lekt.docx"
     }
-   ]
+   ],
+   "draft": {
+    "pageMin": 20,
+    "pageMax": 30,
+    "sections": [
+     "naslovnica",
+     "naslovnica na engleskom jeziku",
+     "izjava o akademskoj cestitosti",
+     "sazetak i kljucne rijeci",
+     "abstract and keywords",
+     "sadrzaj",
+     "uvod",
+     "teorijska podloga i prethodna istrazivanja",
+     "metodologija rada",
+     "opis istrazivanja i rezultati istrazivanja",
+     "rasprava",
+     "zakljucak"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "quoteLocator": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "efri-diplomski",
@@ -3092,7 +3593,29 @@
      "t": "Pravilnik o diplomskom radu na sveucilisnom diplomskom i integriranom studiju (EFRI)",
      "u": "https://arhiva.efri.uniri.hr/upload/Pravilnik_o_diplomskom_radu_na_sveucili%C5%A1nom_diplomskom_i_integriranom_studiju_Ekonomskog_fakulteta_Sveucili%C5%A1ta_u_Rijeci.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "korica diplomskog rada",
+     "naslovna stranica diplomskog rada",
+     "sažetak s ključnim riječima",
+     "sadržaj",
+     "uvod",
+     "glavna poglavlja",
+     "zaključak",
+     "popis korištene literature",
+     "popis tablica, shema, grafikona (i ostalih ilustracija)",
+     "popis priloga (ako postoji)",
+     "izjava"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 5
+     },
+     "headingMaxLevel": 3,
+     "displaySources": true
+    }
+   }
   },
   {
    "id": "efri-doktorski",
@@ -3133,6 +3656,7 @@
     }
    ],
    "draft": {
+    "citation": "harvard",
     "pageMin": 50,
     "pageMax": 100,
     "sections": [
@@ -3141,7 +3665,10 @@
      "glavna poglavlja",
      "zaključak",
      "popis korištene literature"
-    ]
+    ],
+    "writing": {
+     "displaySources": true
+    }
    }
   },
   {
@@ -3170,7 +3697,29 @@
      "t": "Pravilnik o zavrsnom radu na sveucilisnom prijediplomskom studiju (EFRI)",
      "u": "https://arhiva.efri.uniri.hr/upload/Pravilnik_o_zavr%C5%A1nom_radu_na_sveucili%C5%A1nom_prjediplomskom_studiju_Ekonomskog_fakulteta_Sveucili%C5%A1ta_u_Rijeci.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "naslovnica",
+     "sažetak s ključnim riječima",
+     "sadržaj",
+     "uvod",
+     "glavna poglavlja",
+     "zaključak",
+     "literatura",
+     "popis tablica, shema, grafikona (i ostalih ilustracija)",
+     "popis priloga (ako postoji)",
+     "izjava"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "headingMaxLevel": 3,
+     "displaySources": true
+    }
+   }
   },
   {
    "id": "efst-diplomski",
@@ -3198,7 +3747,20 @@
      "t": "Uputa za izradu studentskih radova (EFST, 2013)",
      "u": "http://www.efst.unist.hr/portals/0/upute_za_izradu_studentskih_radova.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 3
+     },
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "efst-opci-akademski-rad",
@@ -3227,7 +3789,16 @@
      "t": "Uputa za izradu studentskih radova (EFST, 2013)",
      "u": "http://www.efst.unist.hr/portals/0/upute_za_izradu_studentskih_radova.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "efst-seminarski",
@@ -3255,7 +3826,16 @@
      "t": "Uputa za izradu studentskih radova (EFST, 2013)",
      "u": "http://www.efst.unist.hr/portals/0/upute_za_izradu_studentskih_radova.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "efst-specijalisticki",
@@ -3284,7 +3864,40 @@
      "t": "Upute za izradu specijalističkog rada (Ekonomski fakultet u Splitu, Centar za poslijediplomske studije, travanj 2024.)",
      "u": "https://www.efst.unist.hr/Portals/0/Docs/pds/PDS_Upute-specijalisticki%20rad.pdf?ver=VYgqXxFrE-IgDyKG5PAZlw%3D%3D"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Naslovna stranica",
+     "Izjava o akademskoj čestitosti",
+     "Sažetak",
+     "Summary",
+     "Sadržaj rada",
+     "Uvod",
+     "Pregled literature",
+     "Metode istraživanja",
+     "Rezultati istraživanja",
+     "Rasprava",
+     "Zaključak",
+     "Literatura"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 500
+     },
+     "bilingualAbstract": true,
+     "quoteLocator": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "efst-zavrsni",
@@ -3312,7 +3925,20 @@
      "t": "Uputa za izradu studentskih radova (EFST, 2013)",
      "u": "http://www.efst.unist.hr/portals/0/upute_za_izradu_studentskih_radova.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 3
+     },
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "efzg-diplomski",
@@ -3358,7 +3984,18 @@
      "t": "Pravilnik o izradi pisanih radova na diplomskim studijima (Ekonomski fakultet u Zagrebu, 2012, procisceni tekst)",
      "u": "https://www.efzg.unizg.hr/UserDocsImages//pravni_okvir/pravlinki_diplomski2012.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "minReferences": 15,
+    "writing": {
+     "keywords": {
+      "max": 5
+     },
+     "bilingualAbstract": true,
+     "headingMaxLevel": 3,
+     "displaySources": true
+    }
+   }
   },
   {
    "id": "efzg-doktorski",
@@ -3414,7 +4051,25 @@
      "t": "Upute za pisanje seminarskoga i diplomskoga rada (Ekonomski fakultet u Zagrebu, 2003)",
      "u": "https://www.efzg.unizg.hr/UserDocsImages/dokumenti/efzg_diplomski_seminarski_upute.pdf?vel=216027"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "naslovnica",
+     "sadrzaj",
+     "uvod",
+     "sredisnji dio rada",
+     "zakljucak",
+     "popis literature",
+     "popis slika",
+     "popis tablica",
+     "prilozi"
+    ],
+    "writing": {
+     "quoteLocator": true,
+     "accessDate": true,
+     "displaySources": true
+    }
+   }
   },
   {
    "id": "efzg-specijalisticki",
@@ -3460,7 +4115,27 @@
      "t": "Upute za izradu pisanih radova na sveucilisnom specijalistickom studiju (Ekonomski fakultet u Zagrebu, 2021)",
      "u": "https://www.efzg.unizg.hr/userdocsimages/PDS/Upute_za_izradu_pisanih_radova_na_SS%20studiju.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "minReferences": 30,
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250,
+      "en": 250
+     },
+     "bilingualAbstract": true,
+     "headingMaxLevel": 4,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "efzg-strucni-racunovodstvo",
@@ -3493,7 +4168,36 @@
      "t": "Upute za izradu diplomskog rada na strucnom diplomskom studiju Racunovodstvo, financijsko izvjestavanje i revizija (Ekonomski fakultet u Zagrebu)",
      "u": "https://www.efzg.unizg.hr/userdocsimages/RAC/Stru%C4%8Dni%20diplomski%20studij/Upute%20za%20izradu%20diplomskog%20rada%20na%20stru%C4%8Dnom%20diplomskom%20studiju%20Ra%C4%8Dunovodstvo,%20financijsko%20izvje%C5%A1tavanje%20i%20revizija.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "korice",
+     "naslovna stranica",
+     "sazetak i kljucne rijeci",
+     "izjava o akademskoj cestitosti",
+     "sadrzaj",
+     "uvod",
+     "sredisnji dio rada",
+     "zakljucak",
+     "popis literature",
+     "popis slika",
+     "popis tablica",
+     "zivotopis studenta"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250,
+      "en": 250
+     },
+     "bilingualAbstract": true,
+     "headingMaxLevel": 4,
+     "displaySources": true
+    }
+   }
   },
   {
    "id": "efzg-zavrsni",
@@ -3539,7 +4243,14 @@
      "t": "Postupak prijave, izrade i obrane zavrsnog rada (Ekonomski fakultet u Zagrebu)",
      "u": "https://www.efzg.unizg.hr/userdocsimages/trg/izupanic/POSTUPAK%20PRIJAVE,%20IZRADE%20I%20OBRANE%20ZAVR%C5%A0NOG%20RADA.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "minReferences": 15,
+    "writing": {
+     "headingMaxLevel": 3,
+     "displaySources": true
+    }
+   }
   },
   {
    "id": "erf-diplomski",
@@ -3635,7 +4346,15 @@
      "t": "Pravilnik o završnim i diplomskim radovima (uključuje Upute za pisanje i opremanje završnih i diplomskih radova)",
      "u": "https://www.etvos.hr/wp-content/uploads/2024/02/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "evtos-zavrsni",
@@ -3670,7 +4389,22 @@
      "t": "Pravilnik o završnim i diplomskim radovima (uključuje Upute za pisanje i opremanje završnih i diplomskih radova)",
      "u": "https://www.etvos.hr/wp-content/uploads/2024/02/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "fazos-diplomski",
@@ -3698,7 +4432,25 @@
      "t": "Upute za izradu diplomskog rada (FAZOS, 2024)",
      "u": "https://www.fazos.unios.hr/storage/Dokumenti/upute/Upute%20za%20izradu%20diplomskog%20rada_4.8.2024.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 4,
+      "max": 6
+     },
+     "abstractMaxWords": {
+      "hr": 200,
+      "en": 200
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "fazos-doktorski",
@@ -3720,7 +4472,25 @@
      "t": "Pravila o poslijediplomskom sveucilisnom (doktorskom) studiju Poljoprivredne znanosti (FAZOS, 25.9.2019.)",
      "u": "https://www.fazos.unios.hr/media/Dokumenti/opci%20akti/znanost/Pravila%20poslijediplomskog%20sveu%C4%8Dili%C5%A1nog%20(doktorski)%20studija%20Poljoprivredne%20znanosti.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "pageMin": 100,
+    "pageMax": 200,
+    "sections": [
+     "Uvod",
+     "Pregled literature",
+     "Cilj istraživanja",
+     "Materijal i metode rada",
+     "Rezultati istraživanja",
+     "Rasprava",
+     "Zaključci",
+     "Literatura",
+     "Sažetak",
+     "Summary",
+     "Prilog",
+     "Životopis"
+    ]
+   }
   },
   {
    "id": "fazos-zavrsni",
@@ -3748,7 +4518,25 @@
      "t": "Upute za izradu zavrsnog rada (FAZOS, 2024)",
      "u": "https://www.fazos.unios.hr/storage/Dokumenti/upute/Upute%20za%20izradu%20zavr%C5%A1nog%20rada_4.8.2024.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 4,
+      "max": 6
+     },
+     "abstractMaxWords": {
+      "hr": 200,
+      "en": 200
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "fbf-doktorski",
@@ -3815,7 +4603,18 @@
      "t": "Uputa za prijavu teme i oblikovanje zavrsnog specijalistickog rada (FBF, 2014)",
      "u": "https://fbf.pharma.hr/UserDocsImages/Dokumenti/Studiji/PSS/Dokumenti-i-upute/Upute-spec_2014_v20140219.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "fdmri-diplomski",
@@ -3846,7 +4645,25 @@
      "t": "Naputak o izradi i oblikovanju diplomskog rada (Fakultet dentalne medicine Rijeka)",
      "u": "https://fdmri.uniri.hr/"
     }
-   ]
+   ],
+   "draft": {
+    "citation": "vancouver",
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "fdmri-zavrsni",
@@ -3892,7 +4709,25 @@
      "t": "Naputak o izradi i oblikovanju zavrsnog rada (Fakultet dentalne medicine Rijeka)",
      "u": "https://fdmri.uniri.hr/"
     }
-   ]
+   ],
+   "draft": {
+    "citation": "vancouver",
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "fdmz-diplomski",
@@ -3919,7 +4754,39 @@
      "t": "Upute za izradu i oblikovanje diplomskoga rada (FDMZ, rujan 2025)",
      "u": "https://www.fdmz.hr/images/studenti/zavrsni_i_diplomski_radovi/2025/upute_za_izradu_i_oblikovanje_2025.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "pageMin": 20,
+    "sections": [
+     "Uvod",
+     "Cilj",
+     "Materijal i metode",
+     "Rezultati",
+     "Rasprava",
+     "Zaključak",
+     "Sažetak",
+     "Summary",
+     "Literatura",
+     "Životopis",
+     "Prilozi"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 7
+     },
+     "abstractMaxWords": {
+      "hr": 250,
+      "en": 350
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "fer-diplomski",
@@ -3960,7 +4827,20 @@
      "t": "Upute za izradu diplomskog rada (FER, ZEMRIS, 2013)",
      "u": "https://www.zemris.fer.hr/~leonardo/studenti/Upute_za_izradu_rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3
+     },
+     "headingMaxLevel": 4,
+     "accessDate": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "fer-doktorski",
@@ -4033,7 +4913,16 @@
      "t": "Upute za pisanje seminara (FER, kolegij Seminar)",
      "u": "https://www.fer.unizg.hr/predmet/seminar/upute"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "accessDate": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "fer-zavrsni",
@@ -4073,7 +4962,20 @@
      "t": "Upute za izradu diplomskog rada (FER, ZEMRIS, 2013)",
      "u": "https://www.zemris.fer.hr/~leonardo/studenti/Upute_za_izradu_rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3
+     },
+     "headingMaxLevel": 4,
+     "accessDate": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "ferit-diplomski",
@@ -4099,7 +5001,24 @@
      "t": "Upute za izradu diplomskog rada (FERIT)",
      "u": "https://www.ferit.unios.hr/dokumenti/dodiplomski/upute_za_izradu_diplomskog_rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Uvod",
+     "Glavni dio",
+     "Zaključak",
+     "Popis upotrijebljene literature",
+     "Sažetak",
+     "Životopis",
+     "Prilozi"
+    ],
+    "writing": {
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "ferit-doktorski",
@@ -4122,7 +5041,29 @@
      "t": "Upute za izradu doktorskog rada (FERIT Osijek)",
      "u": "https://www.ferit.unios.hr/2021/./dokumenti/158/Upute%20za%20izradu%20doktorskog%20rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Uvod",
+     "Glavni dio",
+     "Zaključak",
+     "Popis upotrijebljene literature",
+     "Sažetak i ključne riječi na hrvatskom",
+     "Naslov, sažetak i ključne riječi na engleskom jeziku",
+     "Životopis",
+     "Prilozi"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 5,
+      "max": 6
+     },
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "ferit-zavrsni",
@@ -4148,7 +5089,24 @@
      "t": "Upute za izradu zavrsnog rada (FERIT)",
      "u": "https://www.ferit.unios.hr/preuzmi/1350/upute_za_izradu_zavr%C5%A1nog_rada_26-01-2010.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Uvod",
+     "Glavni dio",
+     "Zaključak",
+     "Popis upotrijebljene literature",
+     "Sažetak",
+     "Životopis",
+     "Prilozi"
+    ],
+    "writing": {
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "fesb-diplomski",
@@ -4179,7 +5137,30 @@
      "t": "Upute za pisanje diplomskog rada (FESB, u sklopu Dokumentacije za izradu diplomskih radova; ZIP arhiva, dokument: Upute za pisanje diplomskog rada.doc)",
      "u": "https://data.fesb.unist.hr/public/documents/merlin/Dokumentacija_za_izradu_diplomskih_radova.zip"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Uvod",
+     "Zaključak",
+     "Literatura",
+     "Sažetak",
+     "Ključne riječi",
+     "Summary",
+     "Keywords"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "fesb-zavrsni",
@@ -4210,7 +5191,29 @@
      "t": "Upute za pisanje zavrsnog rada (FESB, u sklopu Dokumentacije za izradu zavrsnih radova; ZIP arhiva, dokument: Upute za pisanje zavrsnog rada.doc)",
      "u": "https://data.fesb.unist.hr/public/documents/merlin/Dokumentacija_za_izradu_zavrsnih_radova.zip"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Uvod",
+     "Zaključak",
+     "Literatura",
+     "Sažetak",
+     "Ključne riječi",
+     "Summary",
+     "Keywords"
+    ],
+    "writing": {
+     "keywords": {
+      "max": 5
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "fetpu-diplomski",
@@ -4271,7 +5274,12 @@
      "t": "Naputak o izradi seminarskog rada (Fakultet ekonomije i turizma Dr. Mijo Mirkovic, Pula)",
      "u": "https://fet.unipu.hr/_download/repository/studosi-dokumenti/Naputak_o_seminarskom_radu.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "displaySources": true
+    }
+   }
   },
   {
    "id": "fetpu-zavrsni",
@@ -5355,7 +6363,27 @@
      "t": "Upute za formalno oblikovanje bakalaureatskog rada (FFRZ, 2021)",
      "u": "https://www.ffrz.unizg.hr/wp-content/uploads/2021/12/Upute-za-formalno-oblikovanje-bakalaureatskog-rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 500
+     },
+     "bilingualAbstract": true,
+     "headingMaxLevel": 3,
+     "quoteLocator": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "ffrz-diplomski",
@@ -5398,7 +6426,27 @@
      "t": "Upute za formalno oblikovanje diplomskoga rada (FFRZ, 2021)",
      "u": "https://www.ffrz.unizg.hr/wp-content/uploads/2021/12/Upute-za-formalno-oblikovanje-diplomskog-rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 500
+     },
+     "bilingualAbstract": true,
+     "headingMaxLevel": 3,
+     "quoteLocator": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "ffrz-doktorski",
@@ -5457,7 +6505,37 @@
      "t": "Predlozak zavrsnoga/diplomskoga rada, final (Filozofski fakultet u Splitu)",
      "u": "https://www.ffst.unist.hr/_download/repository/PREDLOZAK%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "naslovnica",
+     "unutarnja naslovna stranica",
+     "sadržaj",
+     "uvodni dio",
+     "glavni dio",
+     "zaključni dio",
+     "sažetak na hrvatskom i engleskom jeziku",
+     "ključne riječi (3 do 5) na hrvatskom i engleskom jeziku",
+     "popis literature i drugih izvora podataka",
+     "prilozi (ako postoje)",
+     "vlastoručno potpisane izjave"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 300
+     },
+     "bilingualAbstract": true,
+     "headingMaxLevel": 3,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "ffst-zavrsni",
@@ -5491,7 +6569,37 @@
      "t": "Predlozak zavrsnoga/diplomskoga rada, final (Filozofski fakultet u Splitu)",
      "u": "https://www.ffst.unist.hr/_download/repository/PREDLOZAK%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "naslovnica",
+     "unutarnja naslovna stranica",
+     "sadržaj",
+     "uvodni dio",
+     "glavni dio",
+     "zaključni dio",
+     "sažetak na hrvatskom i engleskom jeziku",
+     "ključne riječi (3 do 5) na hrvatskom i engleskom jeziku",
+     "popis literature i drugih izvora podataka",
+     "prilozi (ako postoje)",
+     "vlastoručno potpisane izjave"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 300
+     },
+     "bilingualAbstract": true,
+     "headingMaxLevel": 3,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "ffzg-arheologija-graduate",
@@ -6134,7 +7242,15 @@
      "t": "Predlozak diplomskog rada (FGAG, 2026)",
      "u": "https://gradst.unist.hr/Portals/9/docs/Referada/Obavijesti/Predlozak%20diplomskog%20rada%20NOVO%20SP%202026.docx"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "fgag-doktorski",
@@ -6171,7 +7287,15 @@
      "t": "Predlozak zavrsnog rada (FGAG, 2026)",
      "u": "https://gradst.unist.hr/Portals/9/docs/Referada/Obavijesti/Predlozak%20zavrsnog%20rada%20NOVO%202026.docx"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "fhs-diplomski",
@@ -6215,7 +7339,24 @@
      "t": "Upute za izradu i obranu diplomskoga rada (FHS, ak. 2025./2026.)",
      "u": "https://www.fhs.hr/images/50014269/Upute%20za%20izradu%20i%20obranu%20diplomskoga%20rada%202025-2026%20(3).pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "bilingualAbstract": true,
+     "quoteLocator": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "fhs-doktorski",
@@ -6270,7 +7411,20 @@
      "t": "Upute za izradu seminarskog rada iz podrucja stare i moderne povijesti (Hrvatski studiji, Odjel za povijest, 2013.)",
      "u": "https://www.fhs.unizg.hr/_download/repository/Upute_za_pisanje_radova_iz_stare_i_srednjovjekovne_povijesti.doc"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Uvod",
+     "Metoda",
+     "Historiografija",
+     "Središnji dio",
+     "Zaključak"
+    ],
+    "writing": {
+     "accessDate": true,
+     "displaySources": true
+    }
+   }
   },
   {
    "id": "fhs-zavrsni",
@@ -6409,7 +7563,12 @@
      "t": "Upute za pisanje diplomskog rada (Odjel za fiziku, Sveuciliste u Osijeku, 2023)",
      "u": "https://www.fizika.unios.hr/wp-content/uploads/2023/06/Opce_Upute_za_pisanje_diplomskog_rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "accessDate": true
+    }
+   }
   },
   {
    "id": "fizri-diplomski",
@@ -6428,7 +7587,18 @@
      "t": "Pravilnik o diplomskom i završnom radu (Fakultet za fiziku, Rijeka, procisceni tekst 2023)",
      "u": "https://phy.uniri.hr/files/nastava/zavrsni_i_diplomski_radovi/Pravilnik_o_diplomskom_i_zavrsnom_radu_FIZRI_procisceni_tekst_2023.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Korice",
+     "Potkorice",
+     "Sadržaj",
+     "Sažetak i ključne riječi",
+     "Uvod, razrada teme i zaključak",
+     "Popis literature i drugih izvora",
+     "Popis priloga"
+    ]
+   }
   },
   {
    "id": "fizri-doktorski",
@@ -6472,7 +7642,18 @@
      "t": "Pravilnik o diplomskom i završnom radu (Fakultet za fiziku, Rijeka, procisceni tekst 2023)",
      "u": "https://phy.uniri.hr/files/nastava/zavrsni_i_diplomski_radovi/Pravilnik_o_diplomskom_i_zavrsnom_radu_FIZRI_procisceni_tekst_2023.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Prozirna folija i korice",
+     "Naslovnica",
+     "Sadržaj",
+     "Sažetak i ključne riječi",
+     "Uvod, razrada teme i zaključak",
+     "Popis literature i drugih izvora",
+     "Popis priloga"
+    ]
+   }
   },
   {
    "id": "fkit-diplomski",
@@ -6499,7 +7680,24 @@
      "t": "Pravilnik o izradi zavrsnog/diplomskog rada (FKIT, 2023)",
      "u": "https://www.fkit.unizg.hr/_download/repository/Pravilnik_o_izradi_zavrsnog-diplomskog_rada_i_polaganju_zavrsnog-diplomskog_ispita.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Sažetak rada",
+     "Sadržaj",
+     "Uvod",
+     "Opći dio",
+     "Eksperimentalni dio",
+     "Rezultati",
+     "Rasprava",
+     "Zaključak",
+     "Popis simbola",
+     "Literatura"
+    ],
+    "writing": {
+     "bilingualAbstract": true
+    }
+   }
   },
   {
    "id": "fkit-doktorski",
@@ -6551,7 +7749,24 @@
      "t": "Pravilnik o izradi zavrsnog/diplomskog rada (FKIT, 2023)",
      "u": "https://www.fkit.unizg.hr/_download/repository/Pravilnik_o_izradi_zavrsnog-diplomskog_rada_i_polaganju_zavrsnog-diplomskog_ispita.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Sažetak rada",
+     "Sadržaj",
+     "Uvod",
+     "Opći dio",
+     "Eksperimentalni dio/Pregledni dio",
+     "Rezultati",
+     "Rasprava",
+     "Zaključak",
+     "Popis simbola",
+     "Literatura"
+    ],
+    "writing": {
+     "bilingualAbstract": true
+    }
+   }
   },
   {
    "id": "fmtu-diplomski",
@@ -6578,7 +7793,34 @@
      "t": "Upute za izradu diplomskog rada (FMTU, 2025)",
      "u": "https://fthm.uniri.hr/wp-content/uploads/2025/11/5-Upute-za-diplomski-rad-2025-1.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Naslovnica (unutarnja i vanjska)",
+     "Izjava o autorstvu i o javnoj objavi rada",
+     "Sažetak (i ključne riječi)",
+     "Sadržaj",
+     "Uvod",
+     "Osnovni tekst",
+     "Zaključak",
+     "Bibliografija ili Reference",
+     "Ilustracije (popis tablica i slika)"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "fmtu-doktorski",
@@ -6629,7 +7871,34 @@
      "t": "Upute za izradu zavrsnog rada (FMTU, 2025)",
      "u": "https://fthm.uniri.hr/wp-content/uploads/2025/11/3-Upute-za-zavrsni-rad-2025-2.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Naslovnica (unutarnja i vanjska)",
+     "Izjava o autorstvu i o javnoj objavi rada",
+     "Sažetak (i ključne riječi)",
+     "Sadržaj",
+     "Uvod",
+     "Osnovni tekst",
+     "Zaključak",
+     "Bibliografija ili Reference",
+     "Ilustracije (popis tablica i slika)"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "foi-diplomski",
@@ -6671,7 +7940,25 @@
      "t": "Preporuke citiranja i referenciranja primjenom stila referenciranja APA",
      "u": "https://radovi.foi.hr/build/files/Preporuke_citiranja_i_referenciranja_primjenom_stila_referenciranja_APA.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 5,
+      "max": 9
+     },
+     "abstractMaxWords": {
+      "hr": 300
+     },
+     "quoteLocator": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "foi-zavrsni",
@@ -6713,7 +8000,25 @@
      "t": "Preporuke citiranja i referenciranja primjenom stila referenciranja APA",
      "u": "https://radovi.foi.hr/build/files/Preporuke_citiranja_i_referenciranja_primjenom_stila_referenciranja_APA.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 5,
+      "max": 9
+     },
+     "abstractMaxWords": {
+      "hr": 300
+     },
+     "quoteLocator": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "foozos-diplomski",
@@ -6734,7 +8039,20 @@
      "t": "Upute za pisanje diplomskoga rada koji ima empirijsko istrazivanje (FOOZOS, 2023)",
      "u": "https://www.foozos.hr/wp-content/uploads/2023/11/Upute-za-pisanje-diplomskoga-rada-koji-ima-empirijsko-istrazivanje.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "accessDate": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "foozos-doktorski",
@@ -6759,7 +8077,32 @@
      "t": "Upute za pisanje doktorskog rada - monografija (FOOZOS Osijek)",
      "u": "https://www.foozos.hr/wp-content/uploads/2026/04/Upute-za-pisanje-doktorskog-rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "pageMin": 100,
+    "sections": [
+     "naslovnica",
+     "sazetak i kljucne rijeci",
+     "sadrzaj",
+     "uvod",
+     "pregled dosadasnjih istrazivanja",
+     "cilj istrazivanja, hipoteza/istrazivacka pitanja",
+     "korpus i metodologija istrazivanja",
+     "rezultati istrazivanja",
+     "rasprava",
+     "zakljucak",
+     "literatura",
+     "popis ilustracija"
+    ],
+    "writing": {
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "foozos-vuoou-specijalisticki",
@@ -6781,7 +8124,34 @@
      "t": "Upute za pisanje specijalističkoga rada na sveučilišnom specijalističkom studiju Vođenje i upravljanje odgojno-obrazovnim ustanovama (Fakultet za odgojne i obrazovne znanosti Osijek, 2026.)",
      "u": "https://www.foozos.hr/wp-content/uploads/2026/04/UPUTE-za-pisanje-specijalistickog-rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "naslov specijalistickoga rada",
+     "sazetak na hrvatskom jeziku",
+     "kljucne rijeci",
+     "naslov i sazetak rada na engleskom jeziku",
+     "kljucne rijeci na engleskom jeziku",
+     "sadrzaj",
+     "uvod",
+     "pregled relevantne literature/dosadasnjih istrazivanja",
+     "metodologija",
+     "rezultati istrazivanja i interpretacija",
+     "rasprava",
+     "zakljucak"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "accessDate": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "foozpu-diplomski",
@@ -6807,7 +8177,22 @@
      "t": "Upute za pisanje zavrsnih i diplomskih radova (FOOZ, Pula)",
      "u": "https://fooz.unipu.hr/_download/repository/Upute_za_pisanje_zavrsnih_i_diplomskih_radova_FOOZ.doc"
     }
-   ]
+   ],
+   "draft": {
+    "citation": "apa7",
+    "writing": {
+     "keywords": {
+      "max": 5
+     },
+     "bilingualAbstract": true,
+     "quoteLocator": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "foozpu-seminarski",
@@ -6840,7 +8225,17 @@
      "t": "Upute za pisanje seminarskih, zavrsnih i diplomskih radova za studentice i studente Fakulteta za odgojne i obrazovne znanosti (Pula, rujan 2023.)",
      "u": "https://fooz.unipu.hr/_download/repository/Upute%20za%20pisanje%20seminarskih%2C%20zavr%C5%A1nih%20i%20diplomskih%20radova.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "quoteLocator": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "foozpu-zavrsni",
@@ -6866,7 +8261,22 @@
      "t": "Upute za pisanje zavrsnih i diplomskih radova (FOOZ, Pula)",
      "u": "https://fooz.unipu.hr/_download/repository/Upute_za_pisanje_zavrsnih_i_diplomskih_radova_FOOZ.doc"
     }
-   ]
+   ],
+   "draft": {
+    "citation": "apa7",
+    "writing": {
+     "keywords": {
+      "max": 5
+     },
+     "bilingualAbstract": true,
+     "quoteLocator": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "forenzika-diplomski",
@@ -6904,7 +8314,17 @@
      "t": "Pravilnik o diplomskom radu i ispitu (Fakultet za forenzičke znanosti, Sveučilište u Splitu, 10. rujna 2025.)",
      "u": "https://forenzika.unist.hr/wp-content/uploads/2026/03/Pravilnik-o-diplomskom-ispitu.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "minReferences": 15,
+    "writing": {
+     "abstractMaxWords": {
+      "hr": 400,
+      "en": 400
+     },
+     "bilingualAbstract": true
+    }
+   }
   },
   {
    "id": "fpz-diplomski",
@@ -6954,7 +8374,24 @@
      "t": "Upute za prijavu, izradu i obranu zavrsnog i diplomskog rada (Fakultet prometnih znanosti, 2026, azurirano 5.3.2026)",
      "u": "https://www.fpz.unizg.hr/file/688510c810f19a8a9eead0c69e01a3c7.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 150
+     },
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "fpz-doktorski",
@@ -7051,7 +8488,24 @@
      "t": "Upute za prijavu, izradu i obranu zavrsnog i diplomskog rada (Fakultet prometnih znanosti, 2026, azurirano 5.3.2026)",
      "u": "https://www.fpz.unizg.hr/file/688510c810f19a8a9eead0c69e01a3c7.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 150
+     },
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "fpzg-doktorski-politologija",
@@ -8126,7 +9580,23 @@
      "t": "Pravilnik o zavrsnom radu i zavrsnom koncertu na (pred)diplomskim sveucilisnim i strucnim studijima, procisceni tekst 30.9.2019 (Sveuciliste Jurja Dobrile u Puli)",
      "u": "https://www.unipu.hr/_download/repository/2019-09-30-Pravilnik_o_zavrsnom_radu-zavrsnom_koncertu-procisceni_tekst.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "prva ili vanjska naslovna stranica",
+     "druga ili unutarnja naslovna stranica",
+     "izjava o akademskoj cestitosti",
+     "izjava o koristenju autorskog djela",
+     "sadrzaj",
+     "uvod",
+     "obrada teme",
+     "zakljucak",
+     "popis literature i drugih izvora",
+     "prilozi",
+     "sazetak",
+     "kljucne rijeci"
+    ]
+   }
   },
   {
    "id": "fsb-diplomski",
@@ -8398,7 +9868,28 @@
      "t": "Pravilnik o zavrsnom i diplomskom radu, prociscen tekst 2024 (FTRR Pozega)",
      "u": "https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "pageMin": 40,
+    "pageMax": 50,
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 300,
+      "en": 300
+     },
+     "bilingualAbstract": true,
+     "headingMaxLevel": 3,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "ftrr-seminarski",
@@ -8426,7 +9917,13 @@
      "t": "Pravilnik o seminarskom radu (Fakultet turizma i ruralnog razvoja u Pozegi, Sveuciliste J. J. Strossmayera u Osijeku, listopad 2022.)",
      "u": "https://www.ftrr.hr/images/Dokumenti/2023/pravilnici/pravilnik-o-seminarskom-radu/pravilnik-o-seminarskom-radu--2-.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "headingMaxLevel": 3,
+     "displaySources": true
+    }
+   }
   },
   {
    "id": "ftrr-zavrsni",
@@ -8456,7 +9953,28 @@
      "t": "Pravilnik o zavrsnom i diplomskom radu, prociscen tekst 2024 (FTRR Pozega)",
      "u": "https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "pageMin": 20,
+    "pageMax": 40,
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 300,
+      "en": 300
+     },
+     "bilingualAbstract": true,
+     "headingMaxLevel": 3,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "fzsri-diplomski",
@@ -8487,7 +10005,41 @@
      "t": "Pravila citiranja literature (Vancouver stil, NLM Citing Medicine) (FZSRI)",
      "u": "https://www.fzsri.uniri.hr/files/DOKUMENTI-I-OBRASCI/zavrsni_diplomski/Pravila%20citiranja%20literature.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "pageMin": 40,
+    "minReferences": 30,
+    "sections": [
+     "NASLOVNA STRANICA NA HRVATSKOM JEZIKU",
+     "NASLOVNA STRANICA NA ENGLESKOM JEZIKU",
+     "OBVEZATNI LISTOVI RADA",
+     "SADRŽAJ",
+     "POPIS KRATICA (ako je primjenjivo)",
+     "SAŽETAK I KLJUČNE RIJEČI NA HRVATSKOM I ENGLESKOM JEZIKU",
+     "UVOD",
+     "CILJEVI I HIPOTEZE",
+     "ISPITANICI (MATERIJALI) I METODE",
+     "REZULTATI",
+     "RASPRAVA",
+     "ZAKLJUČAK"
+    ],
+    "writing": {
+     "keywords": {
+      "max": 8
+     },
+     "abstractMaxWords": {
+      "hr": 250,
+      "en": 250
+     },
+     "bilingualAbstract": true,
+     "headingMaxLevel": 4,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "fzsri-zavrsni",
@@ -8518,7 +10070,41 @@
      "t": "Pravila citiranja literature (Vancouver stil, NLM Citing Medicine) (FZSRI)",
      "u": "https://www.fzsri.uniri.hr/files/DOKUMENTI-I-OBRASCI/zavrsni_diplomski/Pravila%20citiranja%20literature.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "pageMin": 30,
+    "minReferences": 30,
+    "sections": [
+     "NASLOVNA STRANICA NA HRVATSKOM JEZIKU",
+     "NASLOVNA STRANICA NA ENGLESKOM JEZIKU",
+     "OBVEZATNI LISTOVI RADA",
+     "SADRŽAJ",
+     "POPIS KRATICA (ako je primjenjivo)",
+     "SAŽETAK I KLJUČNE RIJEČI NA HRVATSKOM I ENGLESKOM JEZIKU",
+     "UVOD",
+     "CILJEVI I HIPOTEZE",
+     "ISPITANICI (MATERIJALI) I METODE",
+     "REZULTATI",
+     "RASPRAVA",
+     "ZAKLJUČAK"
+    ],
+    "writing": {
+     "keywords": {
+      "max": 8
+     },
+     "abstractMaxWords": {
+      "hr": 250,
+      "en": 250
+     },
+     "bilingualAbstract": true,
+     "headingMaxLevel": 4,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "geof-diplomski",
@@ -8539,7 +10125,17 @@
      "t": "Opci naputak za pisanje ocjenskih radova na Geodetskom fakultetu (13.7.2026.)",
      "u": "https://www.geof.unizg.hr/wp-content/uploads/2026/07/Naputak_za_pisanje_ocjenskih_radova-2.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "abstractMaxWords": {
+      "hr": 300,
+      "en": 300
+     },
+     "bilingualAbstract": true,
+     "accessDate": true
+    }
+   }
   },
   {
    "id": "geof-doktorski",
@@ -8560,7 +10156,17 @@
      "t": "Opci naputak za pisanje ocjenskih radova na Geodetskom fakultetu (13.7.2026.)",
      "u": "https://www.geof.unizg.hr/wp-content/uploads/2026/07/Naputak_za_pisanje_ocjenskih_radova-2.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "abstractMaxWords": {
+      "hr": 300,
+      "en": 300
+     },
+     "bilingualAbstract": true,
+     "accessDate": true
+    }
+   }
   },
   {
    "id": "geof-opci-akademski-rad",
@@ -8622,7 +10228,20 @@
      "t": "Upute za pisanje diplomskog rada na diplomskom studiju Geotehničkog fakulteta (2026)",
      "u": "https://www.gfv.unizg.hr/upload/document/24/Upute%20za%20pisanje%20diplomskog%20rada_2026.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "bilingualAbstract": true,
+     "accessDate": true
+    }
+   }
   },
   {
    "id": "geoteh-doktorski",
@@ -8700,7 +10319,20 @@
      "t": "Upute za pisanje završnog rada na prijediplomskom studiju Geotehničkog fakulteta (2026)",
      "u": "https://www.gfv.unizg.hr/upload/document/23/Upute%20za%20pisanje%20zavr%C5%A1nog%20rada_2026.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "bilingualAbstract": true,
+     "accessDate": true
+    }
+   }
   },
   {
    "id": "grad-diplomski",
@@ -8743,7 +10375,25 @@
      "t": "Predlozak za formalno oblikovanje zavrsnog/diplomskog rada (GF, 2024)",
      "u": "https://www.grad.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20formalno%20oblikovanje%20zavr%C5%A1nog%20-%20diplomskog%20rada%20na%20Sveu%C4%8Dili%C5%A1tu%20u%20Zagrebu%2C%20Gra%C4%91evinskom%20fakultetu_2024_05_22%5B3%5D.docx"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 5,
+      "max": 7
+     },
+     "abstractMaxWords": {
+      "hr": 200,
+      "en": 200
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "grad-doktorski",
@@ -8793,7 +10443,25 @@
      "t": "Predložak za formalno oblikovanje specijalističkog rada (Građevinski fakultet Sveučilišta u Zagrebu)",
      "u": "https://www.grad.unizg.hr/images/50016282/Predlozak%20za%20formalno%20oblikovanje%20specijalistickog%20rada.docx"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 5,
+      "max": 7
+     },
+     "abstractMaxWords": {
+      "hr": 200,
+      "en": 200
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "grad-zavrsni",
@@ -8836,7 +10504,25 @@
      "t": "Predlozak za formalno oblikovanje zavrsnog/diplomskog rada (GF, 2024)",
      "u": "https://www.grad.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20formalno%20oblikovanje%20zavr%C5%A1nog%20-%20diplomskog%20rada%20na%20Sveu%C4%8Dili%C5%A1tu%20u%20Zagrebu%2C%20Gra%C4%91evinskom%20fakultetu_2024_05_22%5B3%5D.docx"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 5,
+      "max": 7
+     },
+     "abstractMaxWords": {
+      "hr": 200,
+      "en": 200
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "gradri-diplomski",
@@ -8864,7 +10550,20 @@
      "t": "Upute za pisanje, prezentaciju i obranu zavrsnog i diplomskog rada (Gradjevinski fakultet u Rijeci, lipanj 2022.)",
      "u": "https://gradri.uniri.hr/wp-content/uploads/2022/06/GF-Zavrsni-i-Diplomski-rad-upute-2022.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 5,
+      "max": 8
+     },
+     "accessDate": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "gradri-doktorski",
@@ -8916,7 +10615,20 @@
      "t": "Upute za pisanje, prezentaciju i obranu zavrsnog i diplomskog rada (Gradjevinski fakultet u Rijeci, lipanj 2022.)",
      "u": "https://gradri.uniri.hr/wp-content/uploads/2022/06/GF-Zavrsni-i-Diplomski-rad-upute-2022.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 5,
+      "max": 8
+     },
+     "accessDate": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "grafos-diplomski",
@@ -8943,7 +10655,36 @@
      "t": "Smjernice za izradu i oblikovanje zavrsnih i diplomskih radova (GFOS, 2022)",
      "u": "https://www.gfos.unios.hr/download/smjernice-za-izradu-zavrsnih-i-diplomskih-radova-01-10-2022.docx"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "naslovna stranica rada",
+     "zadatak za završni/diplomski rad",
+     "sažetak i ključne riječi",
+     "sadržaj",
+     "uvod",
+     "glavni dio rada",
+     "zaključak",
+     "literatura",
+     "dodaci i prilozi (po potrebi)"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 200
+     },
+     "bilingualAbstract": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "grafos-zavrsni",
@@ -8970,7 +10711,36 @@
      "t": "Smjernice za izradu i oblikovanje zavrsnih i diplomskih radova (GFOS, 2022)",
      "u": "https://www.gfos.unios.hr/download/smjernice-za-izradu-zavrsnih-i-diplomskih-radova-01-10-2022.docx"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "naslovna stranica rada",
+     "zadatak za završni/diplomski rad",
+     "sažetak i ključne riječi",
+     "sadržaj",
+     "uvod",
+     "glavni dio rada",
+     "zaključak",
+     "literatura",
+     "dodaci i prilozi (po potrebi)"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 200
+     },
+     "bilingualAbstract": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "grf-diplomski",
@@ -9085,7 +10855,12 @@
      "t": "Upute za izradu zavrsnog rada (Graficki fakultet Sveucilista u Zagrebu)",
      "u": "https://www.grf.unizg.hr/images/stories/SMP/upute-za-izradu-zavrsnog-rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "accessDate": true
+    }
+   }
   },
   {
    "id": "hig-zavrsni",
@@ -9127,7 +10902,20 @@
      "t": "Opce upute za izradu diplomskog rada (HKS, izmjene prosinac 2023)",
      "u": "https://www.unicath.hr/sites/default/files/2024-10/Opc%CC%81e-upute-za-izradu-diplomskog-rada-izmjene-prosinac-2023.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "max": 5
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "hks-medicinski-specijalisticki",
@@ -9153,7 +10941,25 @@
      "t": "Upute za tehničko oblikovanje i opremu specijalističkog rada (Hrvatsko katoličko sveučilište, Medicinski fakultet, Sveučilišni specijalistički studiji, Zagreb 2025.)",
      "u": "https://www.unicath.hr/sites/default/files/2025-11/Upute%20za%20tehni%C4%8Dko%20oblikovanje%20specijalisti%C4%8Dkog%20rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "citation": "vancouver",
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 6
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "inf-diplomski",
@@ -9170,7 +10976,19 @@
      "t": "Pravilnik o diplomskom radu (INF, 2024)",
      "u": "https://www.inf.uniri.hr/images/dokumenti/pravilnici/Pravilnik_o_diplomskom_radu_INF_2024.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Korice",
+     "Naslovnica",
+     "Zadatak za diplomski rad",
+     "Sažetak i ključne riječi",
+     "Sadržaj",
+     "Uvod, razrada teme i zaključak",
+     "Popis literature",
+     "Popis priloga"
+    ]
+   }
   },
   {
    "id": "inf-doktorski",
@@ -9211,7 +11029,19 @@
      "t": "Pravilnik o zavrsnom radu (INF, 2024)",
      "u": "https://www.inf.uniri.hr/images/dokumenti/pravilnici/Pravilnik_o_zavrsnom_radu_INF_2024.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Korice",
+     "Naslovnica",
+     "Zadatak za završni rad",
+     "Sažetak i ključne riječi",
+     "Sadržaj",
+     "Uvod, razrada teme i zaključak",
+     "Popis literature",
+     "Popis priloga"
+    ]
+   }
   },
   {
    "id": "iv-diplomski",
@@ -9252,7 +11082,25 @@
      "t": "Prva i druga naslovnica završnog / diplomskog rada (predložak, Prilog Pravilniku)",
      "u": "https://www.iv.hr/wp-content/uploads/2025/12/Prva-i-druga-naslovnica-zavrsnog-diplomskog-rada.docx"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250,
+      "en": 250
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "iv-zavrsni",
@@ -9293,7 +11141,25 @@
      "t": "Prva i druga naslovnica završnog / diplomskog rada (predložak, Prilog Pravilniku)",
      "u": "https://www.iv.hr/wp-content/uploads/2025/12/Prva-i-druga-naslovnica-zavrsnog-diplomskog-rada.docx"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250,
+      "en": 250
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "kbf-diplomski",
@@ -9337,7 +11203,17 @@
      "t": "Prijedlog uputa za pisanje zavrsnoga i diplomskoga rada (KBF, 2017)",
      "u": "https://www.kbf.unizg.hr/wp-content/uploads/2017/06/Upute-za-pisanje-zavr%C5%A1noga-i-diplomskoga-rada-KONA%C4%8CNA-VERZIJA.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "bilingualAbstract": true,
+     "displaySources": true
+    }
+   }
   },
   {
    "id": "kbf-doktorski",
@@ -9406,7 +11282,17 @@
      "t": "Prijedlog uputa za pisanje zavrsnoga i diplomskoga rada (KBF, 2017)",
      "u": "https://www.kbf.unizg.hr/wp-content/uploads/2017/06/Upute-za-pisanje-zavr%C5%A1noga-i-diplomskoga-rada-KONA%C4%8CNA-VERZIJA.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "bilingualAbstract": true,
+     "displaySources": true
+    }
+   }
   },
   {
    "id": "kbfdj-diplomski",
@@ -9431,7 +11317,29 @@
      "t": "Pravilnik o diplomskom radu i diplomskom ispitu s Uputama za izradu diplomskog rada (KBF Djakovo, 7.4.2025)",
      "u": "https://www.djkbf.unios.hr/wp-content/uploads/2025/07/Pravilnik_o_diplomskim_ispitima__tezarij_i_obrasci.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "charMin": 54000,
+    "charMax": 108000,
+    "sections": [
+     "Uvod",
+     "Glavni dio",
+     "Zaključak",
+     "Popis literature",
+     "Sadržaj"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "kbfst-diplomski",
@@ -9469,7 +11377,10 @@
      "t": "Izmjene i dopune Pravilnika o poslijediplomskom sveucilisnom studiju KBF-a (7.4.2022.), Pojedinosti o tehnickim postavkama licencijatskog/doktorskog rada",
      "u": "https://www.kbf.unist.hr/images/dok/pravilnici/KBFST-2022-DOK-Izmjene_i_dopune_pravilnika_o_poslijediplomskom_sveucilisnom_studiju_KBF-a.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "charMin": 288000
+   }
   },
   {
    "id": "kemos-diplomski",
@@ -9495,7 +11406,31 @@
      "t": "Upute za pisanje zavrsnog/diplomskog rada (Odjel za kemiju Osijek, 2024)",
      "u": "https://www.kemija.unios.hr/wp-content/uploads/2025/01/PRILOG-4-UPUTE-ZA-PISANJE-ZAVRSNOG-DIPLOMSKOG-RADA.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Sadržaj",
+     "Uvod",
+     "Literaturni pregled",
+     "Rezultati i rasprava",
+     "Zaključak",
+     "Popis korištene literature"
+    ],
+    "writing": {
+     "keywords": {
+      "max": 6
+     },
+     "abstractMaxWords": {
+      "hr": 200,
+      "en": 200
+     },
+     "bilingualAbstract": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "kemos-zavrsni",
@@ -9521,7 +11456,31 @@
      "t": "Upute za pisanje zavrsnog/diplomskog rada (Odjel za kemiju Osijek, 2024)",
      "u": "https://www.kemija.unios.hr/wp-content/uploads/2025/01/PRILOG-4-UPUTE-ZA-PISANJE-ZAVRSNOG-DIPLOMSKOG-RADA.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Sadržaj",
+     "Uvod",
+     "Literaturni pregled",
+     "Rezultati i rasprava",
+     "Zaključak",
+     "Popis korištene literature"
+    ],
+    "writing": {
+     "keywords": {
+      "max": 6
+     },
+     "abstractMaxWords": {
+      "hr": 200,
+      "en": 200
+     },
+     "bilingualAbstract": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "kif-diplomski",
@@ -9568,7 +11527,23 @@
      "t": "Upute za izradu diplomskog/specijalistickog diplomskog rada (Kinezioloski fakultet Sveucilista u Zagrebu, 2023)",
      "u": "https://www.kif.unizg.hr/_download/repository/Kinezioloski-upute-diplomskizavrsni-rad.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 5,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 300,
+      "en": 300
+     },
+     "bilingualAbstract": true,
+     "captions": {
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "kif-doktorski",
@@ -9622,7 +11597,17 @@
      "t": "Pravilnik o doktorskim studijima na Sveucilistu u Zagrebu (2024)",
      "u": "https://www.kif.unizg.hr/_download/repository/2024-09-24_Pravilnik_o_doktorskim_studijima_2024.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "kif-specijalisticki",
@@ -9658,7 +11643,23 @@
      "t": "Upute za izradu diplomskog/specijalistickog diplomskog rada (Kinezioloski fakultet Sveucilista u Zagrebu, 2023)",
      "u": "https://www.kif.unizg.hr/_download/repository/Kinezioloski-upute-diplomskizavrsni-rad.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 5,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 300,
+      "en": 300
+     },
+     "bilingualAbstract": true,
+     "captions": {
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "kifos-diplomski",
@@ -9693,7 +11694,24 @@
      "t": "Upute za izradu i oblikovanje završnog i diplomskog rada",
      "u": "https://www.kifos.hr/wp-content/uploads/2024/01/Upute-za-pisanje-zavrsnog-i-diplomskog-rada_2024.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 300,
+      "en": 300
+     },
+     "bilingualAbstract": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "kifos-zavrsni",
@@ -9728,7 +11746,24 @@
      "t": "Upute za izradu i oblikovanje završnog i diplomskog rada",
      "u": "https://www.kifos.hr/wp-content/uploads/2024/01/Upute-za-pisanje-zavrsnog-i-diplomskog-rada_2024.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 300,
+      "en": 300
+     },
+     "bilingualAbstract": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "kifst-diplomski",
@@ -9755,7 +11790,21 @@
      "t": "Upute za izradu diplomskog rada - strucna tema (KIFST, 2022)",
      "u": "https://web.kifst.unist.hr/wp-content/uploads/2022/02/UPUTE-ZA-IZRADU-DIPLOMSKOG-RADA-STRUCNA-TEMA.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "abstractMaxWords": {
+      "hr": 300,
+      "en": 300
+     },
+     "bilingualAbstract": true,
+     "quoteLocator": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "kifst-doktorski",
@@ -9779,7 +11828,16 @@
      "t": "Upute za izradu doktorske disertacije (Kineziolosi fakultet Split)",
      "u": "http://web.kifst.unist.hr/wp-content/uploads/2020/09/Upute.docx"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "quoteLocator": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "ktfst-diplomski",
@@ -9805,7 +11863,16 @@
      "t": "Prilog 4 - Izgled obveznih stranica diplomskog rada (KTF Split)",
      "u": "https://www.ktf.unist.hr/images/stories/repozitorij/Dekanat/Prilog_4_Izgled_obveznih_stranica_diplomskog_rada.docx"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 6
+     },
+     "bilingualAbstract": true
+    }
+   }
   },
   {
    "id": "ktfst-doktorski",
@@ -9838,7 +11905,16 @@
      "t": "Upute o formalnom oblikovanju doktorskog rada (KTF Split)",
      "u": "https://www.ktf.unist.hr/images/stories/repozitorij/Formalno_oblikovanje_rada.docx"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "ktfst-zavrsni",
@@ -9864,7 +11940,16 @@
      "t": "Prilog 3 - Izgled obveznih stranica zavrsnog rada (KTF Split)",
      "u": "https://www.ktf.unist.hr/images/stories/repozitorij/Dekanat/Prilog_3_Izgled_obveznih_stranica_zavrsnog_rada.docx"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 6
+     },
+     "bilingualAbstract": true
+    }
+   }
   },
   {
    "id": "libertas-diplomski",
@@ -9893,7 +11978,32 @@
      "t": "Pravilnik o diplomskom radu (Libertas, srpanj 2024)",
      "u": "https://www.libertas.hr/wp-content/uploads/2025/01/Pravilnik-o-diplomskom-radu.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "citation": "harvard",
+    "pageMin": 60,
+    "pageMax": 80,
+    "sections": [
+     "Naslovna stranica",
+     "Sadržaj",
+     "Sažetak",
+     "Summary",
+     "Uvod",
+     "Obrada teme",
+     "Zaključak",
+     "Popis literature",
+     "Popis tablica, slika i grafikona",
+     "Životopis"
+    ],
+    "writing": {
+     "headingMaxLevel": 3,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "libertas-diplomski-en",
@@ -9925,7 +12035,20 @@
      "t": "Pravilnik o diplomskom radu (Libertas, srpanj 2024)",
      "u": "https://www.libertas.hr/wp-content/uploads/2025/01/Pravilnik-o-diplomskom-radu.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "citation": "harvard",
+    "pageMin": 60,
+    "pageMax": 80,
+    "writing": {
+     "headingMaxLevel": 3,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "libertas-seminarski",
@@ -9944,7 +12067,22 @@
      "t": "Pravilnik o seminarskom radu (Libertas medunarodno sveuciliste, Upravno vijece, 9. svibnja 2016.)",
      "u": "https://www.libertas.hr/wp-content/uploads/2025/01/Pravilnik-o-seminarskom-radu-1.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "citation": "harvard",
+    "sections": [
+     "Naslovnica",
+     "Sadržaj",
+     "Uvod",
+     "Razrada teme",
+     "Zaključak",
+     "Literatura",
+     "Popis tablica, slika i grafikona"
+    ],
+    "writing": {
+     "quoteLocator": true
+    }
+   }
   },
   {
    "id": "libertas-zavrsni",
@@ -9967,7 +12105,28 @@
      "t": "Pravilnik o diplomskom radu (Libertas, srpanj 2024)",
      "u": "https://www.libertas.hr/wp-content/uploads/2025/01/Pravilnik-o-diplomskom-radu.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "citation": "harvard",
+    "pageMin": 30,
+    "pageMax": 60,
+    "sections": [
+     "Naslovna strana",
+     "Sadržaj",
+     "Uvod",
+     "Obrada teme",
+     "Zaključak",
+     "Literatura",
+     "Popis tablica, slika i grafikona"
+    ],
+    "writing": {
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "libertas-zavrsni-en",
@@ -9993,7 +12152,19 @@
      "t": "Pravilnik o diplomskom radu (Libertas, srpanj 2024)",
      "u": "https://www.libertas.hr/wp-content/uploads/2025/01/Pravilnik-o-diplomskom-radu.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "citation": "harvard",
+    "pageMin": 30,
+    "pageMax": 60,
+    "writing": {
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "logri-diplomski",
@@ -10059,7 +12230,16 @@
      "t": "Smjernice za pisanje i oblikovanje studentskih radova (Fakultet za logopediju Rijeka)",
      "u": "https://logri.uniri.hr/wp-content/uploads/2021/10/Smjernice-za-izradu-studentskih-radova_Logopedija.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "quoteLocator": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "mapu-glazbena-pedagogija-diplomski",
@@ -10238,7 +12418,17 @@
      "t": "Predlozak diplomskog rada (LaTeX, Prilog 1 Pravilnika o diplomskim radovima, Odjel za matematiku Osijek, ozujak 2026)",
      "u": "https://www.mathos.unios.hr/wp-content/uploads/2026/03/Predlozak_diplomski_rad.rar"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "quoteLocator": true,
+     "displaySources": true,
+     "captions": {
+      "table": "below",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "mathos-zavrsni",
@@ -10274,7 +12464,17 @@
      "t": "Predlozak zavrsnog rada (LaTeX, Prilog 1 Pravilnika o zavrsnim radovima, Odjel za matematiku Osijek, ozujak 2026)",
      "u": "https://www.mathos.unios.hr/wp-content/uploads/2026/03/Predlozak_zavrsni_rad.rar"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "quoteLocator": true,
+     "displaySources": true,
+     "captions": {
+      "table": "below",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "medri-doktorski",
@@ -10558,7 +12758,25 @@
      "t": "Pravilnik o izradi diplomskog rada (MEF, 2013/2023) s prilogom Upute za pisanje i tehnicko opremanje diplomskog rada",
      "u": "https://mef.unizg.hr/app/uploads/2023/07/Pravilnik-o-izradi-diplomskog-rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 400,
+      "en": 400
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "mef-doktorski",
@@ -10603,7 +12821,18 @@
      "t": "Pravilnik o doktorskim studijima na Medicinskom fakultetu (procisceni tekst)",
      "u": "https://mef.unizg.hr/app/uploads/2021/03/Pravilnik-o-doktorskim-studijima_procisceni-tekst.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "abstractMaxWords": {
+      "en": 200
+     },
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "mefos-diplomski",
@@ -10630,7 +12859,37 @@
      "t": "Upute za izradu i oblikovanje zavrsnog i diplomskog rada (MEFOS, 2025)",
      "u": "https://www.mefos.unios.hr/images/studenti/zavrsetak-studija/upute-ozzid-2025-nove_.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Uvod",
+     "Cilj",
+     "Materijal i metode",
+     "Rezultati",
+     "Rasprava",
+     "Zaključak",
+     "Sažetak",
+     "Summary",
+     "Literatura",
+     "Životopis"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 7
+     },
+     "abstractMaxWords": {
+      "hr": 250,
+      "en": 350
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "mefos-zavrsni",
@@ -10657,7 +12916,37 @@
      "t": "Upute za izradu i oblikovanje zavrsnog i diplomskog rada (MEFOS, 2025)",
      "u": "https://www.mefos.unios.hr/images/studenti/zavrsetak-studija/upute-ozzid-2025-nove_.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Uvod",
+     "Cilj",
+     "Materijal i metode",
+     "Rezultati",
+     "Rasprava",
+     "Zaključak",
+     "Sažetak",
+     "Summary",
+     "Literatura",
+     "Životopis"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 7
+     },
+     "abstractMaxWords": {
+      "hr": 250,
+      "en": 350
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "mefst-diplomski",
@@ -10684,7 +12973,32 @@
      "t": "Uputa za oblikovanje diplomskoga rada (MEFST, 2021)",
      "u": "https://neuron.mefst.hr/docs/katedre/diplomski_ispit/Uputa%20za%20oblikovanje%20diplomskoga%20rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "pageMin": 40,
+    "pageMax": 60,
+    "sections": [
+     "UVOD",
+     "CILJ ISTRAŽIVANJA",
+     "MATERIJALI I METODE",
+     "REZULTATI",
+     "RASPRAVA",
+     "ZAKLJUČCI",
+     "LITERATURA",
+     "SAŽETAK",
+     "SUMMARY",
+     "ŽIVOTOPIS"
+    ],
+    "writing": {
+     "abstractMaxWords": {
+      "hr": 300
+     },
+     "bilingualAbstract": true,
+     "captions": {
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "mefst-doktorski",
@@ -10702,7 +13016,14 @@
      "t": "Naputak za izradu doktorskog rada (MEFST, Doktorska škola)",
      "u": "https://neuron.mefst.hr/docs/graduate_school/novosti/Naputak_za_izradu_doktorskog_rada.pdf?vel=74197"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "abstractMaxWords": {
+      "en": 200
+     }
+    }
+   }
   },
   {
    "id": "mefst-tribe-doktorski",
@@ -10717,7 +13038,28 @@
      "t": "Naputak za tehničku obradu doktorske disertacije (TRIBE, MEFST)",
      "u": "https://neuron.mefst.hr/docs/graduate_school/tribe/Nastavni%20materijali/Naputak-za-tehnicku-obradu-doktorske-disertacije.pdf?vel=87282"
     }
-   ]
+   ],
+   "draft": {
+    "citation": "vancouver",
+    "sections": [
+     "Sadržaj prema poglavljima",
+     "Popis oznaka i kratica",
+     "Uvod, cilj i problematika rada",
+     "Metode i materijal (ispitanici, uzorak)",
+     "Rezultati",
+     "Rasprava",
+     "Zaključak",
+     "Kratki sažetak na hrvatskom jeziku",
+     "Kratki sažetak i naslov (disertacije) na engleskom jeziku",
+     "Popis literature",
+     "Kratki životopis"
+    ],
+    "writing": {
+     "abstractMaxWords": {
+      "en": 500
+     }
+    }
+   }
   },
   {
    "id": "mev-diplomski",
@@ -10752,7 +13094,23 @@
      "t": "Prilog 2 - Predlozak za pisanje rada",
      "u": "https://www.mev.hr/wp-content/uploads/2023/10/Prilog-2-Predlozak-za-pisanje-rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "citation": "harvard",
+    "writing": {
+     "keywords": {
+      "min": 5,
+      "max": 7
+     },
+     "quoteLocator": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "mev-zavrsni",
@@ -10789,7 +13147,32 @@
      "t": "Upute za izradu završnog rada (Međimursko veleučilište u Čakovcu, Prilog 3)",
      "u": "https://www.mev.hr/wp-content/uploads/2013/12/Prilog-3-Upute-za-izradu-zavr%C5%A1nog-rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Naslov",
+     "Sažetak",
+     "Sadržaj",
+     "Uvod",
+     "Cilj rada/istraživanja",
+     "Materijali i metode",
+     "Rezultati",
+     "Rasprava",
+     "Zaključci",
+     "Popis literature",
+     "Prilozi"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 5,
+      "max": 7
+     },
+     "displaySources": true,
+     "captions": {
+      "table": "above"
+     }
+    }
+   }
   },
   {
    "id": "mev-zavrsni-drustveni",
@@ -10824,7 +13207,23 @@
      "t": "Prilog 2 - Predlozak za pisanje rada",
      "u": "https://www.mev.hr/wp-content/uploads/2023/10/Prilog-2-Predlozak-za-pisanje-rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "citation": "harvard",
+    "writing": {
+     "keywords": {
+      "min": 5,
+      "max": 7
+     },
+     "quoteLocator": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "mfpu-diplomski",
@@ -11005,7 +13404,12 @@
      "t": "Upute za pismene radove, odjeljak Format",
      "u": "https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "accessDate": true
+    }
+   }
   },
   {
    "id": "mvi-prijediplomski",
@@ -11035,7 +13439,12 @@
      "t": "Upute za pismene radove, odjeljak Format",
      "u": "https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "accessDate": true
+    }
+   }
   },
   {
    "id": "mvi-seminarski",
@@ -11062,7 +13471,12 @@
      "t": "Upute za pismene radove, odjeljak Format",
      "u": "https://mvi.unizg.hr/wp-content/uploads/2025/10/Prototip-rada.docx"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "accessDate": true
+    }
+   }
   },
   {
    "id": "oss-diplomski",
@@ -11096,7 +13510,17 @@
      "t": "Upute za izradu završnog rada na društvenim studijima",
      "u": "https://www.oss.unist.hr/sites/default/files/dokumenti/o-odjelu/propisi-i-dokumenti/strucni_studiji/Upute_za_izradu_zavrsnog_rada_drustveni_studiji.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "oss-specijalisticki",
@@ -11117,7 +13541,31 @@
      "t": "Upute za izradu završnog rada (Sveučilišni odjel za stručne studije Sveučilišta u Splitu, odsjeci za elektrotehniku, strojarstvo i informacijske tehnologije, studeni 2018.)",
      "u": "https://www.oss.unist.hr/sites/default/files/dokumenti/o-odjelu/propisi-i-dokumenti/strucni_studiji/ELEN%20-%20Upute%20za%20izradu%20zavrsnog%20rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "citation": "custom",
+    "sections": [
+     "naslovna stranica",
+     "prva stranica",
+     "sadrzaj",
+     "naslov i sazetak (hrvatski i engleski)",
+     "uvod",
+     "izlaganje tematike",
+     "zakljucak",
+     "literatura",
+     "popis slika",
+     "popis tablica",
+     "prilozi"
+    ],
+    "writing": {
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "oss-zavrsni",
@@ -11151,7 +13599,17 @@
      "t": "Upute za izradu završnog rada na društvenim studijima",
      "u": "https://www.oss.unist.hr/sites/default/files/dokumenti/o-odjelu/propisi-i-dokumenti/strucni_studiji/Upute_za_izradu_zavrsnog_rada_drustveni_studiji.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "ozs-diplomski",
@@ -11196,7 +13654,14 @@
      "t": "Template za diplomski rad.docx (službeni predložak za diplomski rad)",
      "u": "https://fzz.unist.hr/Portals/0/adam/ContentBlocks/rYvKRceFM0mGBPeOYQXR7A/Body/Template%20za%20diplomski%20rad.docx"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 4
+     }
+    }
+   }
   },
   {
    "id": "ozs-zavrsni",
@@ -11239,7 +13704,14 @@
      "t": "Template za diplomski rad.docx (službeni predložak za diplomski rad)",
      "u": "https://fzz.unist.hr/Portals/0/adam/ContentBlocks/rYvKRceFM0mGBPeOYQXR7A/Body/Template%20za%20diplomski%20rad.docx"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 4
+     }
+    }
+   }
   },
   {
    "id": "par-diplomski",
@@ -11335,7 +13807,24 @@
      "t": "Upute za izradu diplomskog rada (Prehrambeno-biotehnoloski fakultet)",
      "u": "http://www.pbf.unizg.hr/content/download/793/9738/file/Upute%20za%20izradu%20diplomskog%20rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 150
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "pbf-doktorski",
@@ -11388,7 +13877,37 @@
      "t": "Upute za izradu diplomskog rada (PFRI, 26.3.2025)",
      "u": "https://www.pfri.uniri.hr/web/hr/dokumenti/Upute.za.izradu.diplomskoga.rada.PFRI.26.3.2025.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "minReferences": 10,
+    "sections": [
+     "Sažetak/Summary",
+     "Sadržaj",
+     "Uvod",
+     "Razradu teme",
+     "Zaključak",
+     "Literaturu",
+     "Popis tablica (ukoliko ih ima)",
+     "Popis grafikona (ukoliko ih ima)",
+     "Prilog (ukoliko ih ima)"
+    ],
+    "writing": {
+     "keywords": {
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 150,
+      "en": 150
+     },
+     "bilingualAbstract": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "pfri-doktorski",
@@ -11429,7 +13948,25 @@
      "t": "Izrada seminarskog rada (upute uz kolegij, Pomorski fakultet u Rijeci, primjer naslovnice 2013.)",
      "u": "https://www.pfri.uniri.hr/web/dokumenti/uploads_nastava/20190321_100758_francic_4._Upute_za_pisanje_seminarskog_rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Naslov rada (vanjska i unutarnja stranica)",
+     "Sadržaj",
+     "Uvod",
+     "Izlaganje materije",
+     "Zaključak",
+     "Popis korištene literature",
+     "Prilozi"
+    ],
+    "writing": {
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "pfri-zavrsni",
@@ -11457,7 +13994,37 @@
      "t": "Upute za izradu zavrsnog rada (PFRI, 26.3.2025)",
      "u": "https://www.pfri.uniri.hr/web/hr/dokumenti/Upute.za.izradu.zavrsnog.rada.PFRI.26.3.2025.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "minReferences": 10,
+    "sections": [
+     "Sažetak/Summary",
+     "Sadržaj",
+     "Uvod",
+     "Razradu teme",
+     "Zaključak",
+     "Literaturu",
+     "Popis tablica (ukoliko ih ima)",
+     "Popis grafikona (ukoliko ih ima)",
+     "Prilog (ukoliko ih ima)"
+    ],
+    "writing": {
+     "keywords": {
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 150,
+      "en": 150
+     },
+     "bilingualAbstract": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "pfst-diplomski",
@@ -11478,7 +14045,30 @@
      "t": "Upute za izradu diplomskih i drugih ocjenskih radova (PFST, 2022)",
      "u": "https://www.pfst.unist.hr/dokumenti/zavrsetak/PFST%20-%20Upute%20za%20izradu%20diplomskih%20i%20drugih%20ocjenskih%20radova.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "pageMin": 40,
+    "pageMax": 50,
+    "sections": [
+     "Druga ili unutarnja naslovna stranica",
+     "Sažetak/Abstract",
+     "Ključne riječi/Keywords",
+     "Sadržaj",
+     "Uvod",
+     "Obrada teme",
+     "Zaključak",
+     "Popis literature i drugih izvora podataka",
+     "Prilozi"
+    ],
+    "writing": {
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "pfst-zavrsni",
@@ -11965,7 +14555,25 @@
      "t": "Upute za pisanje diplomskog rada (PMFST, odjel bio/kem)",
      "u": "https://www.pmfst.unist.hr/wp-content/uploads/2014/06/UPUTE-ZA-PISANJE-DIPLOMSKOG-RADA.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "max": 7
+     },
+     "abstractMaxWords": {
+      "hr": 150,
+      "en": 150
+     },
+     "bilingualAbstract": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "pmfst-zavrsni",
@@ -11993,7 +14601,26 @@
      "t": "Upute za pisanje zavrsnog rada (PMFST, odjel bio/kem)",
      "u": "https://www.pmfst.unist.hr/wp-content/uploads/2014/06/UPUTE-ZA-PISANJE-ZAVRSNOG-RADA.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "uvod",
+     "razrada teme",
+     "sazetak",
+     "literatura"
+    ],
+    "writing": {
+     "abstractMaxWords": {
+      "hr": 200
+     },
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "pravo-doktorski-pravne-znanosti",
@@ -12120,7 +14747,12 @@
      "t": "Sveučilišni integrirani prijediplomski i diplomski studij Pravo",
      "u": "https://www.pravo.unizg.hr/studiji/sveucilisni-integrirani-prijediplomski-i-diplomski-studij-pravo/"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "accessDate": true
+    }
+   }
   },
   {
    "id": "pravo-javna-uprava-diplomski",
@@ -12198,7 +14830,12 @@
      "t": "Završni/diplomski rad – postupak i dokumentacija",
      "u": "https://www.pravo.unizg.hr/studenti/zavrsni-diplomski-rad/"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "accessDate": true
+    }
+   }
   },
   {
    "id": "pravo-javna-uprava-prijediplomski",
@@ -12277,7 +14914,12 @@
      "t": "Završni/diplomski rad – postupak i dokumentacija",
      "u": "https://www.pravo.unizg.hr/studenti/zavrsni-diplomski-rad/"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "accessDate": true
+    }
+   }
   },
   {
    "id": "pravo-opci-pravni-akademski-rad",
@@ -12419,7 +15061,12 @@
      "t": "Završni/diplomski rad – postupak i dokumentacija",
      "u": "https://www.pravo.unizg.hr/studenti/zavrsni-diplomski-rad/"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "accessDate": true
+    }
+   }
   },
   {
    "id": "pravo-socijalna-politika-diplomski",
@@ -12516,7 +15163,15 @@
      "t": "Upute za izradu diplomskog rada iz socijalnih djelatnosti - Socijalni rad i socijalna politika",
      "u": "https://www.pravo.unizg.hr/wp-content/uploads/2023/02/Upute_za_izradu_diplomskog_rada_2021-22_1.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "pravo-socijalne-djelatnosti-doktorski",
@@ -12586,7 +15241,16 @@
      "t": "Doktorski studiji – Pravni fakultet",
      "u": "https://www.pravo.unizg.hr/studiji/doktorski-studiji/"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "bilingualAbstract": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "pravo-socijalne-djelatnosti-specijalisticki",
@@ -12647,7 +15311,15 @@
      "t": "Upute za studente poslijediplomskih studija iz socijalnih djelatnosti",
      "u": "https://www.pravo.unizg.hr/wp-content/uploads/2023/02/Upute1_poslijediplomski.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "pravo-socijalni-opci-akademski-rad",
@@ -12815,7 +15487,15 @@
      "t": "Upute za izradu diplomskog rada iz socijalnih djelatnosti - Socijalni rad i socijalna politika",
      "u": "https://www.pravo.unizg.hr/wp-content/uploads/2023/02/Upute_za_izradu_diplomskog_rada_2021-22_1.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "pravo-socijalni-rad-zavrsni",
@@ -12906,7 +15586,15 @@
      "t": "Završni/diplomski rad – postupak i dokumentacija",
      "u": "https://www.pravo.unizg.hr/studenti/zavrsni-diplomski-rad/"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "pravo-specijalisticki-pravni-opci",
@@ -12984,7 +15672,27 @@
      "t": "Upute za pisanje i predaju zavrsnog/diplomskog rada (Pravni fakultet Osijek)",
      "u": "https://www.pravos.unios.hr/pravo-arhiva/download/upute-za-izradu-zavsnih-radova.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Naslovna stranica (korice)",
+     "Naslovna stranica na engleskom jeziku",
+     "Naslovna stranica (druga stranica)",
+     "Sažetak i ključne riječi na hrvatskom",
+     "Sažetak i ključne riječi na engleskom",
+     "Sadržaj",
+     "Uvod",
+     "Središnji dio rada",
+     "Zaključak",
+     "Literatura",
+     "Prilozi"
+    ],
+    "writing": {
+     "keywords": {
+      "max": 5
+     }
+    }
+   }
   },
   {
    "id": "pravos-doktorski",
@@ -13008,7 +15716,20 @@
      "t": "Upute za oblikovanje doktorske disertacije, Poslijediplomski sveucilisni (doktorski) studij Pravo (Pravni fakultet Osijek)",
      "u": "https://www.pravos.unios.hr/wp-content/plugins/ciceroscope/download.php?file=5235"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Naslovnica",
+     "Naslovnica na engleskom",
+     "Sažetak",
+     "Ključne riječi",
+     "Sadržaj",
+     "Tekst rada (uvod, poglavlja s razradom teme, zaključak)",
+     "Popis literature",
+     "Životopis autora s popisom objavljenih djela",
+     "Izjave (izvornost, pohrana u repozitorij)"
+    ]
+   }
   },
   {
    "id": "pravos-radno-pravo-seminarski",
@@ -13035,7 +15756,26 @@
      "t": "Smjernice i silabus za seminar iz kolegija Radno i socijalno pravo te Osnove radnog i socijalnog prava, 2025./2026. (Pravni fakultet Osijek)",
      "u": "https://www.pravos.unios.hr/wp-content/plugins/ciceroscope/download.php?file=24890"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Naslovna stranica",
+     "Sažetak i ključne riječi na hrvatskom jeziku",
+     "Sadržaj",
+     "Uvod",
+     "Središnji dio rada",
+     "Zaključak",
+     "Literatura",
+     "Prilozi"
+    ],
+    "writing": {
+     "keywords": {
+      "max": 5
+     },
+     "quoteLocator": true,
+     "accessDate": true
+    }
+   }
   },
   {
    "id": "pravos-zavrsni",
@@ -13061,7 +15801,27 @@
      "t": "Upute za pisanje i predaju zavrsnog/diplomskog rada (Pravni fakultet Osijek)",
      "u": "https://www.pravos.unios.hr/pravo-arhiva/download/upute-za-izradu-zavsnih-radova.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Naslovna stranica (korice)",
+     "Naslovna stranica na engleskom jeziku",
+     "Naslovna stranica (druga stranica)",
+     "Sažetak i ključne riječi na hrvatskom",
+     "Sažetak i ključne riječi na engleskom",
+     "Sadržaj",
+     "Uvod",
+     "Središnji dio rada",
+     "Zaključak",
+     "Literatura",
+     "Prilozi"
+    ],
+    "writing": {
+     "keywords": {
+      "max": 5
+     }
+    }
+   }
   },
   {
    "id": "pravri-diplomski",
@@ -13087,7 +15847,15 @@
      "t": "Upute za izradu studentskih pisanih radova (PRAVRI, rev. 2023)",
      "u": "https://pravri.uniri.hr/files/Dokumenti/Pravilnici/uputeradovi.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     }
+    }
+   }
   },
   {
    "id": "pravri-doktorski",
@@ -13193,7 +15961,23 @@
      "t": "Upute za izradu studentskih pisanih radova (PRAVRI, rev. 2023)",
      "u": "https://pravri.uniri.hr/files/Dokumenti/Pravilnici/uputeradovi.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Naslovnica",
+     "Sadržaj",
+     "Osnovni tekst rada",
+     "Popis literature",
+     "Popis priloga",
+     "Sažetak i ključne riječi"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     }
+    }
+   }
   },
   {
    "id": "pravst-diplomski",
@@ -13260,7 +16044,35 @@
      "t": "Upute za pisanje, ocjenu i obranu diplomskog rada (PTFOS, 2020)",
      "u": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/ptf_upute_za_diplomske_radove_07-2020.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "pageMin": 30,
+    "pageMax": 50,
+    "sections": [
+     "Uvod",
+     "Teorijski dio",
+     "Eksperimentalni dio",
+     "Rezultati",
+     "Rasprava",
+     "Zaključci",
+     "Literatura"
+    ],
+    "writing": {
+     "keywords": {
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 200
+     },
+     "bilingualAbstract": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "pvzg-specijalisticki",
@@ -13287,7 +16099,35 @@
      "t": "Pravilnik o zavrsnom radu na preddiplomskim strucnim i specijalistickim diplomskim strucnim studijima (PVZG, 2018)",
      "u": "https://pvzg.hr/wp-content/uploads/2022/09/Pravilnik-o-zavrsnom-radu-PVZG-2018-compressed.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Korice završnog rada",
+     "Druga unutarnja stranica",
+     "Sažetak na hrvatskom i engleskom jeziku",
+     "Izjava Studenta",
+     "Sadržaj",
+     "Uvod",
+     "Razrada teme",
+     "Zaključak",
+     "Popis literature i drugih izvora podataka",
+     "Popis tablica, grafikona, shema, fotografija i dr."
+    ],
+    "writing": {
+     "keywords": {
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 300
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "pvzg-zavrsni",
@@ -13314,7 +16154,35 @@
      "t": "Pravilnik o zavrsnom radu na preddiplomskim strucnim i specijalistickim diplomskim strucnim studijima (PVZG, 2018)",
      "u": "https://pvzg.hr/wp-content/uploads/2022/09/Pravilnik-o-zavrsnom-radu-PVZG-2018-compressed.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Korice završnog rada",
+     "Druga unutarnja stranica",
+     "Sažetak na hrvatskom i engleskom jeziku",
+     "Izjava Studenta",
+     "Sadržaj",
+     "Uvod",
+     "Razrada teme",
+     "Zaključak",
+     "Popis literature i drugih izvora podataka",
+     "Popis tablica, grafikona, shema, fotografija i dr."
+    ],
+    "writing": {
+     "keywords": {
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 300
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "rgnf-diplomski",
@@ -13360,7 +16228,17 @@
      "t": "Upute za izradu i obranu zavrsnog i diplomskog rada (RGNF, 2025)",
      "u": "https://www.rgn.unizg.hr/hr/studiji/preddiplomski-studij/zavrsni-radovi/upute-i-predlosci"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "quoteLocator": true,
+     "accessDate": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "rgnf-doktorski",
@@ -13399,6 +16277,7 @@
     }
    ],
    "draft": {
+    "charMax": 450000,
     "sections": [
      "korice",
      "naslovnica",
@@ -13410,7 +16289,15 @@
      "zaključak",
      "popis literature",
      "životopis"
-    ]
+    ],
+    "writing": {
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
    }
   },
   {
@@ -13457,7 +16344,17 @@
      "t": "Upute za izradu i obranu zavrsnog i diplomskog rada (RGNF, 2025)",
      "u": "https://www.rgn.unizg.hr/hr/studiji/preddiplomski-studij/zavrsni-radovi/upute-i-predlosci"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "quoteLocator": true,
+     "accessDate": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "riteh-diplomski",
@@ -13489,7 +16386,23 @@
      "t": "Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)",
      "u": "https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Sadržaj",
+     "Uvod",
+     "Zaključak",
+     "Literatura",
+     "Sažetak i ključne riječi na hrvatskom i engleskom jeziku"
+    ],
+    "writing": {
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "riteh-doktorski",
@@ -13545,7 +16458,23 @@
      "t": "Upute za izradu i samoarhiviranje završnog / diplomskog rada (RITEH, 2025)",
      "u": "https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Sadržaj",
+     "Uvod",
+     "Zaključak",
+     "Literatura",
+     "Sažetak i ključne riječi na hrvatskom i engleskom jeziku"
+    ],
+    "writing": {
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "rrif-seminarski",
@@ -13572,7 +16501,20 @@
      "t": "Upute za izradu seminarskih radova, preddiplomski strucni studij Racunovodstvo i financije (RRiF Visoka skola za financijski menadzment u Zagrebu, 2017.)",
      "u": "https://rvs.hr/content/uploads/2014/11/SEMINARSKI-RADOVI4.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "citation": "harvard",
+    "writing": {
+     "headingMaxLevel": 3,
+     "quoteLocator": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "rrif-specijalisticki-seminarski",
@@ -13599,7 +16541,20 @@
      "t": "Upute za izradu seminarskih radova, preddiplomski strucni studij Racunovodstvo i financije i specijalisticki diplomski strucni studij Korporativne financije (RRiF, 2017.)",
      "u": "https://rvs.hr/content/uploads/2014/11/SEMINARSKI-RADOVI.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "citation": "harvard",
+    "writing": {
+     "headingMaxLevel": 3,
+     "quoteLocator": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "rrif-zavrsni",
@@ -13627,7 +16582,24 @@
      "t": "Upute za izradu zavrsnog rada (RRiF Visoka skola)",
      "u": "https://rvs.hr/content/uploads/2014/07/UPUTE-NOVE1.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 150
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "below",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "securus-zavrsni",
@@ -13661,7 +16633,22 @@
      "t": "Pravilnik o završnom radu Veleučilišta menadžmenta i sigurnosti Securus u Puli (travanj 2023.)",
      "u": "https://www.vs-securus.hr/wp-content/uploads/2023/05/Pravilnik-o-zavr%C5%A1nom-radu-Securus-2023.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "charMin": 45000,
+    "charMax": 126000,
+    "writing": {
+     "keywords": {
+      "min": 5
+     },
+     "headingMaxLevel": 3,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "sfzg-diplomski",
@@ -13706,7 +16693,20 @@
      "t": "Naputak za tehnicko oblikovanje i izradu diplomskog rada (SFZG, 2024)",
      "u": "https://www.sfzg.unizg.hr/_download/repository/Naputak%20za%20oblikovanje%20diplomskog%202024.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "sfzg-doktorski",
@@ -13765,7 +16765,12 @@
      "t": "Pravilnik o studiranju na preddiplomskim studijima i diplomskom studiju Metalurskog fakulteta (Prilog II: Naputak o zavrsnom radu)",
      "u": "https://arhiva.simet.hr/vidik.simet.hr/simet/hr/nastava/osnovna-pravila-studiranja/pravilnik-o-studiranju/Pravilnik%20o%20studiranju%20na%20preddiplomskim%20i%20diplomskom%20studiju%20Metalurskog%20fakulteta.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "bilingualAbstract": true
+    }
+   }
   },
   {
    "id": "sois-ft-vojno-inzenjerstvo-diplomski",
@@ -13799,7 +16804,25 @@
      "t": "Pravilnik o zavrsnom i diplomskom radu za studijske programe koji se izvode na SOIS FT (2025)",
      "u": "https://www.sois-ft.hr/_download/repository/Pravilnik_o%20zavrsnom%20i%20diplomskom%20radu%20za%20studijske%20programe%20koji%20se%20izvode%20na%20SOIS%20FT.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "naslovnica",
+     "sadržaj",
+     "uvodni dio",
+     "glavni dio",
+     "zaključak",
+     "sažetak",
+     "popis literature"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "bilingualAbstract": true
+    }
+   }
   },
   {
    "id": "sois-ft-vojno-inzenjerstvo-zavrsni",
@@ -13833,7 +16856,25 @@
      "t": "Pravilnik o zavrsnom i diplomskom radu za studijske programe koji se izvode na SOIS FT (2025)",
      "u": "https://www.sois-ft.hr/_download/repository/Pravilnik_o%20zavrsnom%20i%20diplomskom%20radu%20za%20studijske%20programe%20koji%20se%20izvode%20na%20SOIS%20FT.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "naslovnica",
+     "sadržaj",
+     "uvodni dio",
+     "glavni dio",
+     "zaključak",
+     "sažetak",
+     "popis literature"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "bilingualAbstract": true
+    }
+   }
   },
   {
    "id": "sois-ft-vojno-pomorstvo-diplomski",
@@ -13867,7 +16908,25 @@
      "t": "Pravilnik o zavrsnom i diplomskom radu za studijske programe koji se izvode na SOIS FT (2025)",
      "u": "https://www.sois-ft.hr/_download/repository/Pravilnik_o%20zavrsnom%20i%20diplomskom%20radu%20za%20studijske%20programe%20koji%20se%20izvode%20na%20SOIS%20FT.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "naslovnica",
+     "sadržaj",
+     "uvodni dio",
+     "glavni dio",
+     "zaključak",
+     "sažetak",
+     "popis literature"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "bilingualAbstract": true
+    }
+   }
   },
   {
    "id": "sois-ft-vojno-vodjenje-diplomski",
@@ -13901,7 +16960,25 @@
      "t": "Pravilnik o zavrsnom i diplomskom radu za studijske programe koji se izvode na SOIS FT (2025)",
      "u": "https://www.sois-ft.hr/_download/repository/Pravilnik_o%20zavrsnom%20i%20diplomskom%20radu%20za%20studijske%20programe%20koji%20se%20izvode%20na%20SOIS%20FT.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "naslovnica",
+     "sadržaj",
+     "uvodni dio",
+     "glavni dio",
+     "zaključak",
+     "sažetak",
+     "popis literature"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "bilingualAbstract": true
+    }
+   }
   },
   {
    "id": "sois-ft-vojno-vodjenje-zavrsni",
@@ -13935,7 +17012,25 @@
      "t": "Pravilnik o zavrsnom i diplomskom radu za studijske programe koji se izvode na SOIS FT (2025)",
      "u": "https://www.sois-ft.hr/_download/repository/Pravilnik_o%20zavrsnom%20i%20diplomskom%20radu%20za%20studijske%20programe%20koji%20se%20izvode%20na%20SOIS%20FT.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "naslovnica",
+     "sadržaj",
+     "uvodni dio",
+     "glavni dio",
+     "zaključak",
+     "sažetak",
+     "popis literature"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "bilingualAbstract": true
+    }
+   }
   },
   {
    "id": "sumfak-diplomski",
@@ -13981,7 +17076,20 @@
      "t": "Upute za izradu zavrsnoga i diplomskoga rada (FSDT, 2024)",
      "u": "https://www.sumfak.unizg.hr/site/assets/files/3498/upute_za_izradu_zavrsnoga_i_diplomskoga_rada.docx"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "sumfak-doktorski",
@@ -14078,7 +17186,20 @@
      "t": "Upute za izradu zavrsnoga i diplomskoga rada (FSDT, 2024)",
      "u": "https://www.sumfak.unizg.hr/site/assets/files/3498/upute_za_izradu_zavrsnoga_i_diplomskoga_rada.docx"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "tfpu-diplomski",
@@ -14170,7 +17291,25 @@
      "t": "Upute za oblikovanje zavrsnog i diplomskog rada (TTF)",
      "u": "https://api.ttf.hr/documents/2jkTqCAb3q90sHtmCP6YSBKg40rbo1mHCTrqdwwWKt9Y4aYZMqpiLuOVdsdi/upute-za-oblikovanje-zavrsnog-i-diplomskog-rada-ttf.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250,
+      "en": 250
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "ttf-dizajn-diplomski",
@@ -14209,7 +17348,25 @@
      "t": "Upute za oblikovanje zavrsnog i diplomskog rada (TTF)",
      "u": "https://api.ttf.hr/documents/2jkTqCAb3q90sHtmCP6YSBKg40rbo1mHCTrqdwwWKt9Y4aYZMqpiLuOVdsdi/upute-za-oblikovanje-zavrsnog-i-diplomskog-rada-ttf.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250,
+      "en": 250
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "ttf-dizajn-zavrsni",
@@ -14248,7 +17405,25 @@
      "t": "Upute za oblikovanje zavrsnog i diplomskog rada (TTF)",
      "u": "https://api.ttf.hr/documents/2jkTqCAb3q90sHtmCP6YSBKg40rbo1mHCTrqdwwWKt9Y4aYZMqpiLuOVdsdi/upute-za-oblikovanje-zavrsnog-i-diplomskog-rada-ttf.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250,
+      "en": 250
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "ttf-doktorski",
@@ -14313,7 +17488,25 @@
      "t": "Upute za oblikovanje zavrsnog i diplomskog rada (TTF)",
      "u": "https://api.ttf.hr/documents/2jkTqCAb3q90sHtmCP6YSBKg40rbo1mHCTrqdwwWKt9Y4aYZMqpiLuOVdsdi/upute-za-oblikovanje-zavrsnog-i-diplomskog-rada-ttf.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250,
+      "en": 250
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "uaos-diplomski",
@@ -14342,7 +17535,22 @@
      "t": "Pravilnik o zavrsnim i diplomskim radovima i ispitima, procisceni tekst srpanj 2026 (Akademija za umjetnost i kulturu u Osijeku)",
      "u": "https://www.uaos.unios.hr/wp-content/uploads/2026/07/Pravilnik-o-zavrs%CC%8Cnim-i-diplomskim-radovima-i-ispitima-srpanj-26.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "uaos-kmm-seminarski",
@@ -14369,7 +17577,23 @@
      "t": "Upute za pisanje studentskih radova na Odsjeku za kulturu, medije i menadžment (AUK Osijek)",
      "u": "http://www.uaos.unios.hr/wp-content/uploads/2019/10/Upute-za-pisanje-studentskih-radova.docx"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "uaos-odnosi-s-javnoscu-specijalisticki",
@@ -14416,7 +17640,22 @@
      "t": "Pravilnik o zavrsnim i diplomskim radovima i ispitima, procisceni tekst srpanj 2026 (Akademija za umjetnost i kulturu u Osijeku)",
      "u": "https://www.uaos.unios.hr/wp-content/uploads/2026/07/Pravilnik-o-zavrs%CC%8Cnim-i-diplomskim-radovima-i-ispitima-srpanj-26.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "ufri-diplomski",
@@ -14437,7 +17676,23 @@
      "t": "Upute za izradu diplomskog rada (Učiteljski fakultet u Rijeci, 2024)",
      "u": "https://www.ufri.uniri.hr/files/nastava/Upute_za_izradu_rada/240417_Upute_za_izradu_dipl_rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "pageMin": 60,
+    "pageMax": 80,
+    "writing": {
+     "keywords": {
+      "max": 5
+     },
+     "bilingualAbstract": true,
+     "quoteLocator": true,
+     "accessDate": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "ufri-katedra-druzstvenih-seminarski",
@@ -14468,7 +17723,18 @@
      "t": "Upute za izradu seminarskog rada (Katedra društvenih znanosti, Učiteljski fakultet u Rijeci, ak. god. 2006/7.)",
      "u": "https://www.ufri.uniri.hr/files/fakultet/statut_i_opci_akti/seminarski_radovi.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "quoteLocator": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "ufzg-diplomski",
@@ -14515,7 +17781,20 @@
      "t": "Upute za izradu zavrsnog odnosno diplomskog rada (Uciteljski fakultet Sveucilista u Zagrebu)",
      "u": "https://www.ufzg.unizg.hr/wp-content/uploads/2026/05/Upute-za-izradu-zavrsnog-odnosno-diplomskog-rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 300,
+      "en": 300
+     },
+     "bilingualAbstract": true
+    }
+   }
   },
   {
    "id": "ufzg-doktorski",
@@ -14584,7 +17863,20 @@
      "t": "Upute za izradu zavrsnog odnosno diplomskog rada (Uciteljski fakultet Sveucilista u Zagrebu)",
      "u": "https://www.ufzg.unizg.hr/wp-content/uploads/2026/05/Upute-za-izradu-zavrsnog-odnosno-diplomskog-rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 300,
+      "en": 300
+     },
+     "bilingualAbstract": true
+    }
+   }
   },
   {
    "id": "umas-diplomski",
@@ -17089,7 +20381,26 @@
      "t": "Naputak za prijavu, pisanje i oblikovanje diplomskog rada (VEF, 2024)",
      "u": "https://www.vef.unizg.hr/wp-content/uploads/2024/01/N-A-P-U-T-A-K-za-prijavu-pisanje-i-oblikovanje-diplomskig-rada-odobren-Fakultetsko-vijece-24.1.2024.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 300,
+      "en": 300
+     },
+     "bilingualAbstract": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "vef-doktorski",
@@ -17205,7 +20516,24 @@
      "t": "Upute za izradu i obranu završnog rada (Veleučilište Marko Marulić u Kninu, 2020)",
      "u": "https://www.veleknin.hr/wp-content/uploads/2023/12/uputezaizraduiobranuzavrnograda.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 200
+     },
+     "bilingualAbstract": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "veleri-diplomski",
@@ -17242,7 +20570,37 @@
      "t": "Upute za formalni izgled završnog i diplomskog rada Veleučilišta u Rijeci",
      "u": "https://www.veleri.hr/sites/default/files/2023-01/upute-za-formalni-izgled-zavrsnog-i-diplomskog-rada-veleucilista-u-rijeci_0_0.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "korice",
+     "druga unutarnja stranica",
+     "sazetak i kljucne rijeci",
+     "sadrzaj",
+     "uvod",
+     "razrada teme",
+     "zakljucak",
+     "popis literature i drugih izvora podataka",
+     "popis pokrata",
+     "popis tablica, grafikona i slika",
+     "popis priloga"
+    ],
+    "writing": {
+     "keywords": {
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 200
+     },
+     "headingMaxLevel": 4,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "veleri-zavrsni",
@@ -17279,7 +20637,37 @@
      "t": "Upute za formalni izgled završnog i diplomskog rada Veleučilišta u Rijeci",
      "u": "https://www.veleri.hr/sites/default/files/2023-01/upute-za-formalni-izgled-zavrsnog-i-diplomskog-rada-veleucilista-u-rijeci_0_0.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "korice",
+     "druga unutarnja stranica",
+     "sazetak i kljucne rijeci",
+     "sadrzaj",
+     "uvod",
+     "razrada teme",
+     "zakljucak",
+     "popis literature i drugih izvora podataka",
+     "popis pokrata",
+     "popis tablica, grafikona i slika",
+     "popis priloga"
+    ],
+    "writing": {
+     "keywords": {
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 200
+     },
+     "headingMaxLevel": 4,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "vevu-diplomski",
@@ -17310,7 +20698,29 @@
      "t": "Prilog 4 - Upute za izradu diplomskog rada",
      "u": "https://www.vevu.hr/wp-content/uploads/2023/02/P-r-i-l-o-g-4-UPUTE.docx"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Sažetak",
+     "Ključne riječi",
+     "Uvod",
+     "Centralni dio",
+     "Zaključak",
+     "Popis literature"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "vevu-fizioterapija-seminarski",
@@ -17325,7 +20735,15 @@
      "t": "Upute za izradu seminarskog rada, Odjel za studij fizioterapije (Veleuciliste Lavoslav Ruzicka u Vukovaru, 2012.)",
      "u": "https://www.vevu.hr/upload/kol_50/48Upute%20za%20izradu%20seminarskog%20rada.doc"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "vevu-zavrsni",
@@ -17356,7 +20774,24 @@
      "t": "Prilog 4 - Upute za izradu završnog rada (Veleučilište Lavoslav Ružička u Vukovaru)",
      "u": "http://www.vevu.hr/uploads/50Prilog-4-Upute-za-izradu-zavrsnog-rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Sažetak",
+     "Uvod",
+     "Centralni dio",
+     "Zaključak",
+     "Popis literature"
+    ],
+    "writing": {
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "vguk-diplomski",
@@ -17383,7 +20818,19 @@
      "t": "Smjernice za pisanje Zavrsnog/Diplomskog rada (Veleuciliste u Krizevcima, 2026)",
      "u": "https://www.vguk.hr/upload/Hodogrami/Prijediplomski/Novi_obrasci_OK/2026_Smjernice_za_pisanje_Zavrsnog_Diplomskog_rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3
+     },
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "vguk-zavrsni",
@@ -17410,7 +20857,20 @@
      "t": "Smjernice za pisanje Zavrsnog/Diplomskog rada (Veleuciliste u Krizevcima, 2026)",
      "u": "https://www.vguk.hr/upload/Hodogrami/Prijediplomski/Novi_obrasci_OK/2026_Smjernice_za_pisanje_Zavrsnog_Diplomskog_rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "pageMin": 25,
+    "writing": {
+     "keywords": {
+      "min": 3
+     },
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "vhzk-zavrsni",
@@ -17437,7 +20897,36 @@
      "t": "Privremeni pravilnik o završnom radu s Prilogom 7 (Veleučilište Hrvatsko zagorje Krapina, 2022)",
      "u": "https://www.vhzk.hr/Uploads/Documents/Privremeni%20pravilnik%20o%20zavr%C5%A1nom%20radu%202022%20web.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "charMin": 81000,
+    "charMax": 126000,
+    "sections": [
+     "korica",
+     "prazni list",
+     "podkorica",
+     "potpisani tekst zadatka",
+     "sazetak na hrvatskom jeziku",
+     "sazetak na engleskom jeziku",
+     "popis kljucnih rijeci na hrvatskom i engleskom jeziku",
+     "sadrzaj",
+     "uvod",
+     "razrada teme",
+     "zakljucak",
+     "popis literature i drugih izvora podataka"
+    ],
+    "writing": {
+     "keywords": {
+      "max": 5
+     },
+     "headingMaxLevel": 3,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "vkjs-diplomski",
@@ -17464,7 +20953,33 @@
      "t": "Upute za izradu zavrsnog/diplomskog rada (VKJS, 2024)",
      "u": "https://kriminalistika.gov.hr/UserDocsImages/04_vps/2024/Upute%20za%20izradu%20zavr%C5%A1nog_diplomskog%20rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Izjava o autorstvu",
+     "Sažetak",
+     "Sadržaj",
+     "Uvod",
+     "Razrada teme",
+     "Zaključak",
+     "Literatura"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 6
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "quoteLocator": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "vkjs-seminarski",
@@ -17490,7 +21005,35 @@
      "t": "Pravilnik o zavrsnim radovima, Prilog 6 (VPS, 2019.)",
      "u": "https://policijska-akademija.gov.hr/UserDocsImages/04_vps/2019/pravilnici/Pravilnik%20o%20zavr%C5%A1nim%20radovima%20-%20pro%C4%8Di%C5%A1%C4%87eni%20tekst%20-%202019.%20.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "citation": "harvard",
+    "sections": [
+     "Izjava o autorstvu",
+     "Sažetak",
+     "Sadržaj",
+     "Uvod",
+     "Razrada teme",
+     "Zaključak",
+     "Literatura"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 6
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "quoteLocator": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "below",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "vkjs-zavrsni",
@@ -17517,7 +21060,33 @@
      "t": "Upute za izradu zavrsnog/diplomskog rada (VKJS, 2024)",
      "u": "https://kriminalistika.gov.hr/UserDocsImages/04_vps/2024/Upute%20za%20izradu%20zavr%C5%A1nog_diplomskog%20rada.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Izjava o autorstvu",
+     "Sažetak",
+     "Sadržaj",
+     "Uvod",
+     "Razrada teme",
+     "Zaključak",
+     "Literatura"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 6
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "quoteLocator": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "vnt-diplomski",
@@ -17551,7 +21120,21 @@
      "t": "Pravilnik o završnom radu i diplomskom radu (Veleučilište „Nikola Tesla” u Gospiću, veljača 2025.)",
      "u": "https://velegs-nikolatesla.hr/pravilnici/Pravilnik%20o%20zavrsnom%20radu%202025.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "headingMaxLevel": 4,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "vnt-seminarski",
@@ -17573,7 +21156,18 @@
      "t": "Upute za izradu seminarskog rada (Veleuciliste Nikola Tesla u Gospicu, 2012.)",
      "u": "https://www.velegs-nikolatesla.hr/pravilnici/Upute%20za%20izradu%20seminarskih%20i%20zavr%C5%A1nih%20radova.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Naslovna stranica",
+     "Unutarnja stranica",
+     "Sadržaj",
+     "Uvod",
+     "Tekst rada",
+     "Zaključak",
+     "Popis literature"
+    ]
+   }
   },
   {
    "id": "vnt-zavrsni",
@@ -17607,7 +21201,21 @@
      "t": "Pravilnik o završnom radu i diplomskom radu (Veleučilište „Nikola Tesla” u Gospiću, veljača 2025.)",
      "u": "https://velegs-nikolatesla.hr/pravilnici/Pravilnik%20o%20zavrsnom%20radu%202025.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "headingMaxLevel": 4,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "vsig-diplomski",
@@ -17640,7 +21248,20 @@
      "t": "Pravilnik o završnom i diplomskom radu na Veleučilištu Ivanić-Grad (oznaka 022-PRA-07-04-2023, vrijedi od 06.04.2023.) s prilogom Upute za izradu Rada",
      "u": "https://vsig.hr/web/wp-content/uploads/2021/05/022-PRA-07-04-2023-Pravilnik-o-zavrsnom-i-diplomskom-radu-na-Veleucilistu-Ivanic-Grad-v_1_compressed-1.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "wordMin": 6000,
+    "writing": {
+     "abstractMaxWords": {
+      "hr": 300,
+      "en": 300
+     },
+     "bilingualAbstract": true,
+     "captions": {
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "vsig-zavrsni",
@@ -17673,7 +21294,20 @@
      "t": "Pravilnik o završnom i diplomskom radu na Veleučilištu Ivanić-Grad (oznaka 022-PRA-07-04-2023, vrijedi od 06.04.2023.) s prilogom Upute za izradu Rada",
      "u": "https://vsig.hr/web/wp-content/uploads/2021/05/022-PRA-07-04-2023-Pravilnik-o-zavrsnom-i-diplomskom-radu-na-Veleucilistu-Ivanic-Grad-v_1_compressed-1.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "wordMin": 6000,
+    "writing": {
+     "abstractMaxWords": {
+      "hr": 300,
+      "en": 300
+     },
+     "bilingualAbstract": true,
+     "captions": {
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "vsite-diplomski",
@@ -17691,7 +21325,21 @@
      "t": "Pravilnik o izradi i obrani zavrsnog i diplomskog rada (VSITE, PR-09, 2023)",
      "u": "https://www.vsite.hr/sites/default/files/2023-10/PR-09%20Pravilnik%20o%20izradi%20i%20obrani%20zavrsnog%20i%20diplomskog%20rada%2020231016.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "naslovna stranica",
+     "stranica zadatka",
+     "sadržaj",
+     "zaključak",
+     "popis literature",
+     "sažetak na hrvatskom i engleskom jeziku",
+     "ključne riječi na hrvatskom i engleskom jeziku"
+    ],
+    "writing": {
+     "bilingualAbstract": true
+    }
+   }
   },
   {
    "id": "vsite-zavrsni",
@@ -17709,7 +21357,21 @@
      "t": "Pravilnik o izradi i obrani zavrsnog i diplomskog rada (VSITE, PR-09, 2023)",
      "u": "https://www.vsite.hr/sites/default/files/2023-10/PR-09%20Pravilnik%20o%20izradi%20i%20obrani%20zavrsnog%20i%20diplomskog%20rada%2020231016.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "naslovna stranica",
+     "stranica zadatka",
+     "sadržaj",
+     "zaključak",
+     "popis literature",
+     "sažetak na hrvatskom i engleskom jeziku",
+     "ključne riječi na hrvatskom i engleskom jeziku"
+    ],
+    "writing": {
+     "bilingualAbstract": true
+    }
+   }
   },
   {
    "id": "vss-diplomski",
@@ -17765,9 +21427,27 @@
     }
    ],
    "draft": {
+    "pageMin": 25,
+    "pageMax": 40,
     "sections": [
      "Izjava o akademskoj čestitosti"
-    ]
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "bilingualAbstract": true,
+     "headingMaxLevel": 3,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
    }
   },
   {
@@ -17795,7 +21475,36 @@
      "t": "Upute za izradu i oblikovanje diplomskog rada (Veleučilište u Bjelovaru, 2025)",
      "u": "https://vub.hr/wp-content/uploads/2025/11/UPUTE-ZA-IZRADU-I-OBLIKOVANJE-DIPLOMSKOG-RADA-3.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Uvod",
+     "Cilj rada",
+     "Materijal, metode, ispitanici",
+     "Rezultati",
+     "Rasprava",
+     "Zaključak",
+     "Literatura",
+     "Oznake i kratice",
+     "Sažetak",
+     "Sažetak na engleskom jeziku (Abstract)"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "vub-sestrinstvo-diplomski-seminarski",
@@ -17818,7 +21527,25 @@
      "t": "Upute za izradu seminarskog rada, strucni diplomski studij Sestrinstvo (Veleuciliste u Bjelovaru, 2024.)",
      "u": "https://vub.hr/wp-content/uploads/2024/12/Upute-za-pisanje-seminarskog-rada-diplomski-sestrinstvo.doc"
     }
-   ]
+   ],
+   "draft": {
+    "minReferences": 10,
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 300
+     },
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "vub-sestrinstvo-seminarski",
@@ -17841,7 +21568,25 @@
      "t": "Upute za izradu seminarskog rada, strucni prijediplomski studij Sestrinstvo (Veleuciliste u Bjelovaru, 2022.)",
      "u": "https://vub.hr/wp-content/uploads/2022/01/Upute-za-pisanje-seminarskog-rada.doc"
     }
-   ]
+   ],
+   "draft": {
+    "minReferences": 10,
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 300
+     },
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "vub-zavrsni-sestrinstvo",
@@ -17873,7 +21618,23 @@
      "t": "Upute za izradu zavrsnog rada (Sestrinstvo)",
      "u": "https://vub.hr/wp-content/uploads/2025/07/Upute_za_pisanje_zavrsnog_rada-ses_072025.doc"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 300
+     },
+     "accessDate": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "vub-zavrsni-tehnicki",
@@ -17904,7 +21665,36 @@
      "t": "Upute za izradu zavrsnog rada (Mehatronika / Racunarstvo)",
      "u": "https://vub.hr/wp-content/uploads/2025/07/upute_za_pisanje_zavrsnog_rada-meh_rac_072025.docx"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Naslovna stranica",
+     "ZR obrazac",
+     "Sadržaj",
+     "Uvod",
+     "Glavni dio rada",
+     "Zaključak",
+     "Literatura",
+     "Sažetak",
+     "Sažetak na engleskom jeziku",
+     "Izjava o autorstvu",
+     "Suglasnost za pravo pristupa završnom radu"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 300
+     },
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "vuka-lovstvo-seminarski",
@@ -18324,7 +22114,22 @@
      "t": "Pravilnik o zavrsnom i diplomskom radu (Veleuciliste u Sibeniku, 2023)",
      "u": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B3%5D.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "pageMin": 40,
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 300
+     },
+     "captions": {
+      "table": "above"
+     }
+    }
+   }
   },
   {
    "id": "vus-zavrsni",
@@ -18349,7 +22154,22 @@
      "t": "Pravilnik o zavrsnom i diplomskom radu (Veleuciliste u Sibeniku, 2023)",
      "u": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B3%5D.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "pageMin": 30,
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 300
+     },
+     "captions": {
+      "table": "above"
+     }
+    }
+   }
   },
   {
    "id": "vuv-diplomski",
@@ -18379,7 +22199,21 @@
      "t": "Upute za pripremu i pisanje završnog i diplomskog rada (Veleučilište u Virovitici, 2025)",
      "u": "https://vuv.hr/wp-content/uploads/2025/04/UPUTE-ZA-PRIPREMU-I-PISANJE-ZAVR%C5%A0NOG-RADA-2025-final-korekcija.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "headingMaxLevel": 3,
+     "accessDate": true,
+     "displaySources": true
+    }
+   }
   },
   {
    "id": "vuv-seminarski",
@@ -18408,7 +22242,15 @@
      "t": "Upute za pripremu i pisanje seminarskog rada, strucni prijediplomski i strucni diplomski studij (Veleuciliste u Virovitici, 2025.)",
      "u": "https://vuv.hr/wp-content/uploads/2025/03/UPUTE-ZA-PRIPREMU-I-PISANJE-SEMINARSKOG-RADA-2025-final-1.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "citation": "apa7",
+    "writing": {
+     "headingMaxLevel": 3,
+     "accessDate": true,
+     "displaySources": true
+    }
+   }
   },
   {
    "id": "vuv-zavrsni",
@@ -18438,7 +22280,21 @@
      "t": "Upute za pripremu i pisanje završnog i diplomskog rada (Veleučilište u Virovitici, 2025)",
      "u": "https://vuv.hr/wp-content/uploads/2025/04/UPUTE-ZA-PRIPREMU-I-PISANJE-ZAVR%C5%A0NOG-RADA-2025-final-korekcija.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "keywords": {
+      "min": 3,
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 250
+     },
+     "headingMaxLevel": 3,
+     "accessDate": true,
+     "displaySources": true
+    }
+   }
   },
   {
    "id": "vvg-diplomski",
@@ -18461,7 +22317,36 @@
      "t": "Upute za izradu i obranu završnog i diplomskog rada (Veleučilište Velika Gorica, 2013)",
      "u": "https://vvg.hr/app/uploads/2020/02/Upute-za-izradu-i-obranu-zavrs%CC%8Cnog-i-diplomskog-rada-2013.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "charMin": 45000,
+    "charMax": 108000,
+    "sections": [
+     "korice",
+     "unutrašnja naslovnica (podkorice)",
+     "zadatak (originalno potpisan)",
+     "sažetak na hrvatskom i engleskom jeziku (Abstract) s popisom ključnih riječi na hrvatskom i engleskom jeziku",
+     "sadržaj (automatski generiran)",
+     "uvod",
+     "razradu teme",
+     "zaključak",
+     "popis korištene literature",
+     "potvrda mentora o završenom radu",
+     "izjava o samostalnoj izradi rada s osobnim potpisom studenta",
+     "CD s cijelim radom u editabilnom formatu"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 10
+     },
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "vvg-zavrsni",
@@ -18484,7 +22369,34 @@
      "t": "Upute za izradu i obranu završnog i diplomskog rada (Veleučilište Velika Gorica, 2013)",
      "u": "https://vvg.hr/app/uploads/2020/02/Upute-za-izradu-i-obranu-zavrs%CC%8Cnog-i-diplomskog-rada-2013.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "korice",
+     "unutrašnja naslovnica (podkorice)",
+     "zadatak (originalno potpisan)",
+     "sažetak na hrvatskom i engleskom jeziku (Abstract) s popisom ključnih riječi na hrvatskom i engleskom jeziku",
+     "sadržaj (automatski generiran)",
+     "uvod",
+     "razradu teme",
+     "zaključak",
+     "popis korištene literature",
+     "potvrda mentora o završenom radu",
+     "izjava o samostalnoj izradi rada s osobnim potpisom studenta",
+     "CD s cijelim radom u editabilnom formatu"
+    ],
+    "writing": {
+     "keywords": {
+      "min": 10
+     },
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "zsem-diplomski",
@@ -18512,7 +22424,38 @@
      "t": "Pravilnik o diplomskom radu (ZSEM, svibanj 2023)",
      "u": "https://zsem.hr/wp-content/uploads/2024/11/PRAVILNIK-O-DIPLOMSKOM-RADU-svibanj-2023-1.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "citation": "harvard",
+    "pageMin": 60,
+    "sections": [
+     "Naslov",
+     "Sažetak, Ključne riječi",
+     "Summary, Key Words",
+     "Sadržaj",
+     "Uvod",
+     "Glavni tekst",
+     "Zaključak",
+     "Literatura",
+     "Popis tablica",
+     "Popis grafikona",
+     "Popis slika"
+    ],
+    "writing": {
+     "abstractMaxWords": {
+      "hr": 200,
+      "en": 200
+     },
+     "bilingualAbstract": true,
+     "quoteLocator": true,
+     "accessDate": true,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "above"
+     }
+    }
+   }
   },
   {
    "id": "zsem-zavrsni",
@@ -18537,7 +22480,12 @@
      "t": "Pravilnik o diplomskom radu (ZSEM, svibanj 2023)",
      "u": "https://zsem.hr/wp-content/uploads/2024/11/PRAVILNIK-O-DIPLOMSKOM-RADU-svibanj-2023-1.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "bilingualAbstract": true
+    }
+   }
   },
   {
    "id": "zsem-zavrsni-en",
@@ -18565,7 +22513,12 @@
      "t": "Pravilnik o diplomskom radu (ZSEM, svibanj 2023)",
      "u": "https://zsem.hr/wp-content/uploads/2024/11/PRAVILNIK-O-DIPLOMSKOM-RADU-svibanj-2023-1.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "writing": {
+     "bilingualAbstract": true
+    }
+   }
   },
   {
    "id": "zvu-specijalisticki",
@@ -18591,7 +22544,36 @@
      "t": "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)",
      "u": "https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "minReferences": 15,
+    "sections": [
+     "Vanjska naslovna stranica",
+     "Unutarnja naslovna stranica",
+     "Sadržaj",
+     "Sažetak",
+     "Ključne riječi",
+     "Uvod",
+     "Središnji dio rada",
+     "Zaključak",
+     "Popis literature",
+     "Prilozi"
+    ],
+    "writing": {
+     "keywords": {
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 500
+     },
+     "headingMaxLevel": 2,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   },
   {
    "id": "zvu-zavrsni",
@@ -18617,7 +22599,36 @@
      "t": "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)",
      "u": "https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "minReferences": 15,
+    "sections": [
+     "Vanjska naslovna stranica",
+     "Unutarnja naslovna stranica",
+     "Sadržaj",
+     "Sažetak",
+     "Ključne riječi",
+     "Uvod",
+     "Središnji dio rada",
+     "Zaključak",
+     "Popis literature",
+     "Prilozi"
+    ],
+    "writing": {
+     "keywords": {
+      "max": 5
+     },
+     "abstractMaxWords": {
+      "hr": 500
+     },
+     "headingMaxLevel": 2,
+     "displaySources": true,
+     "captions": {
+      "table": "above",
+      "figure": "below"
+     }
+    }
+   }
   }
  ]
 }

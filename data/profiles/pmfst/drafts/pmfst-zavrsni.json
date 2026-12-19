@@ -152,6 +152,117 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit"
+    },
+    {
+      "ruleId": "pmfst-zavrsni--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "uvod",
+        "razrada teme",
+        "sazetak",
+        "literatura"
+      ],
+      "category": "structure",
+      "label": "Poglavlja završnog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "pmfst-upute-zavrsni",
+      "sourcePage": "uvodni dio uputa, nakon točke 6.",
+      "quote": "Završni rad se sastoji od četiri poglavlja:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "pmfst-zavrsni--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 200
+      },
+      "category": "scope",
+      "label": "Sažetak do 200 riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "pmfst-upute-zavrsni",
+      "sourcePage": "poglavlje 3. Sažetak",
+      "quote": "Kratki prikaz čitavog rada uključivši uvod i razradu, s najvažnijim činjenicama (do 200 riječi i znakova)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: izvor kaže \"do 200 riječi i znakova\"; upisano kao 200 riječi)"
+    },
+    {
+      "ruleId": "pmfst-zavrsni--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Broj i opis slike ispod slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "pmfst-upute-zavrsni",
+      "sourcePage": "točka 1. Uvod",
+      "quote": "Broj slike i opis slike idu ispod slike.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "pmfst-zavrsni--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Broj i opis tablice iznad tablice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "pmfst-upute-zavrsni",
+      "sourcePage": "točka 1. Uvod",
+      "quote": "Broj tablice i opis tablice idu iznad tablice.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "pmfst-zavrsni--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz preuzetu sliku i tablicu",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "pmfst-upute-zavrsni",
+      "sourcePage": "točka 1. Uvod",
+      "quote": "U zagradama iza opisa slike treba navesti izvor odakle smo preuzeli sliku.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (za tablicu: \"Ako je tablica preuzeta iz nekog drugog izvora taj izvor se navodi u zagradama.\")"
+    },
+    {
+      "ruleId": "pmfst-zavrsni--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa mrežnoj stranici",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "pmfst-upute-zavrsni",
+      "sourcePage": "Primjeri citiranja u popisu literature, Mrežna stranica",
+      "quote": "Naslov cijele stranice. Adresa stranice. Datum pristupa.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
     }
   ],
   "generatedAt": "2026-07-02"

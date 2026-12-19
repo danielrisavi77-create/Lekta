@@ -72,6 +72,51 @@
         "verifiedBy": "Daniel Risavi",
         "reviewedBy": "Daniel Risavi",
         "confirmedVia": "human-audit"
+      },
+      {
+        "ruleId": "fkit-diplomski--required-sections",
+        "checkId": "required-sections",
+        "value": [
+          "Sažetak rada",
+          "Sadržaj",
+          "Uvod",
+          "Opći dio",
+          "Eksperimentalni dio",
+          "Rezultati",
+          "Rasprava",
+          "Zaključak",
+          "Popis simbola",
+          "Literatura"
+        ],
+        "category": "structure",
+        "label": "Poglavlja diplomskog rada",
+        "machineCheckable": true,
+        "authority": "binding",
+        "sourceId": "fkit-pravilnik-2023",
+        "sourcePage": "Članak 11.",
+        "quote": "Diplomski rad treba sadržavati sljedeća poglavlja:",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo uvodni redak popisa; izostavljeni Prilozi (po potrebi); izvor navodi da se poglavlja Rezultati i Rasprava mogu spojiti u jedno poglavlje Rezultati i rasprava; podaci iz OCR snimke"
+      },
+      {
+        "ruleId": "fkit-diplomski--abstract-length",
+        "checkId": "abstract-length",
+        "value": {
+          "bilingual": true
+        },
+        "category": "scope",
+        "label": "Sažetak na hrvatskom i engleskom jeziku",
+        "machineCheckable": true,
+        "authority": "binding",
+        "sourceId": "fkit-pravilnik-2023",
+        "sourcePage": "Članak 11.",
+        "quote": "SAŽETAK RADA (na hrvatskom i engleskom jeziku): svrha zadatka, temeljna ideja, bitni zaključci i ključne riječi",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor ne navodi najveću duljinu sažetka, samo dvojezičnost; podaci iz OCR snimke"
       }
     ],
     "fkit-zavrsni": [
@@ -146,6 +191,51 @@
         "verifiedBy": "Daniel Risavi",
         "reviewedBy": "Daniel Risavi",
         "confirmedVia": "human-audit"
+      },
+      {
+        "ruleId": "fkit-zavrsni--required-sections",
+        "checkId": "required-sections",
+        "value": [
+          "Sažetak rada",
+          "Sadržaj",
+          "Uvod",
+          "Opći dio",
+          "Eksperimentalni dio/Pregledni dio",
+          "Rezultati",
+          "Rasprava",
+          "Zaključak",
+          "Popis simbola",
+          "Literatura"
+        ],
+        "category": "structure",
+        "label": "Poglavlja završnog rada",
+        "machineCheckable": true,
+        "authority": "binding",
+        "sourceId": "fkit-pravilnik-2023",
+        "sourcePage": "Članak 10.",
+        "quote": "Završni rad treba sadržavati sljedeća poglavlja:",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo uvodni redak popisa; izostavljeni Prilozi (po potrebi); izvor navodi da se poglavlja Rezultati i Rasprava mogu spojiti u jedno poglavlje Rezultati i rasprava; podaci iz OCR snimke"
+      },
+      {
+        "ruleId": "fkit-zavrsni--abstract-length",
+        "checkId": "abstract-length",
+        "value": {
+          "bilingual": true
+        },
+        "category": "scope",
+        "label": "Sažetak na hrvatskom i engleskom jeziku",
+        "machineCheckable": true,
+        "authority": "binding",
+        "sourceId": "fkit-pravilnik-2023",
+        "sourcePage": "Članak 10.",
+        "quote": "SAŽETAK RADA (na hrvatskom i engleskom jeziku): svrha zadatka, temeljna ideja, bitni zaključci i ključne riječi",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor ne navodi najveću duljinu sažetka, samo dvojezičnost; podaci iz OCR snimke"
       }
     ]
   },

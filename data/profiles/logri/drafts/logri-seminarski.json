@@ -222,6 +222,43 @@
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
       "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6)."
+    },
+    {
+      "ruleId": "logri-seminarski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      },
+      "category": "format",
+      "label": "Naslov iznad tablice, grafikona i slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "logri-smjernice-radovi",
+      "sourcePage": "odjeljak 2. Naslovi, podnaslovi, tablice, slike, grafikoni",
+      "quote": "Naslovi tablica, grafikona i slika navode se iznad te se numeriraju",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "logri-seminarski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Broj stranice uz doslovni citat",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "logri-smjernice-radovi",
+      "sourcePage": "odjeljak 4. Citiranje i parafraziranje izvora literature u tekstu",
+      "quote": "uvijek treba navesti autora, godinu i broj stranica knjige iz koje je originalni citat preuzet",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (odnosi se na doslovno citiranje)"
     }
   ],
   "generatedAt": "2026-12-09",
