@@ -519,24 +519,28 @@
   "ffos-diplomski": [
     "justify",
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "ffos-germanistika-diplomski": [
     "justify",
     "paper-size",
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "ffos-germanistika-zavrsni": [
     "justify",
     "paper-size",
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "ffos-informatologija-diplomski": [
     "justify",
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "ffos-informatologija-seminarski": [
     "margins",
@@ -546,15 +550,18 @@
   "ffos-informatologija-zavrsni": [
     "justify",
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "ffos-jezikoslovlje-doktorski": [
     "paper-size",
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "ffos-knjizevnost-doktorski": [
-    "toc"
+    "toc",
+    "required-sections"
   ],
   "ffos-pedagogija-doktorski": [
     "paper-size",
@@ -564,26 +571,31 @@
   "ffos-povijest-diplomski": [
     "justify",
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "ffos-povijest-zavrsni": [
     "justify",
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "ffos-psihologija-diplomski": [
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "ffos-psihologija-zavrsni": [
     "justify",
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "ffos-zavrsni": [
     "justify",
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "ffpu-diplomski": [
     "justify",
@@ -595,7 +607,8 @@
   ],
   "ffri-diplomski": [
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "ffri-doktorski": [
     "font",
@@ -605,21 +618,24 @@
   ],
   "ffri-germanistika-diplomski": [
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "ffri-germanistika-seminarski": [
     "toc"
   ],
   "ffri-germanistika-zavrsni": [
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "ffri-kroatistika-zavrsni": [
     "toc"
   ],
   "ffri-kulturalni-diplomski": [
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "ffri-pedagogija-seminarski": [
     "font",
@@ -643,10 +659,12 @@
   "ffri-psihologija-diplomski": [
     "margins",
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "ffri-zavrsni": [
-    "toc"
+    "toc",
+    "required-sections"
   ],
   "ffrz-bakalaureatski": [
     "justify"
@@ -691,7 +709,8 @@
     "margins",
     "paper-size",
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "ffzg-filozofija-diplomski": [
     "paper-size"
@@ -1953,12 +1972,14 @@
   "unidu-ekonomija-diplomski": [
     "line-spacing",
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "unidu-ekonomija-zavrsni": [
     "line-spacing",
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "unidu-elektro-diplomski": [
     "font",
@@ -1968,7 +1989,8 @@
     "justify",
     "paper-size",
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "unidu-elektro-zavrsni": [
     "font",
@@ -1989,22 +2011,26 @@
   ],
   "unidu-komunikologija-diplomski": [
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "unidu-komunikologija-zavrsni": [
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "unidu-marikultura-diplomski": [
     "margins",
     "paper-size",
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "unidu-povijest-zavrsni": [
     "paper-size",
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "unidu-sestrinstvo-zavrsni": [
     "font",
@@ -2018,11 +2044,13 @@
   ],
   "unidu-umjetnost-diplomski": [
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "unidu-umjetnost-zavrsni": [
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "unin-biomedicina-diplomski": [
     "paper-size",
@@ -2126,14 +2154,16 @@
     "font-size",
     "line-spacing",
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "unizd-arheologija-zavrsni": [
     "font",
     "font-size",
     "line-spacing",
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "unizd-ekologija-diplomski": [
     "margins",
@@ -2157,7 +2187,8 @@
     "justify",
     "paper-size",
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "unizd-filozofija-zavrsni": [
     "font",
@@ -2167,7 +2198,8 @@
     "justify",
     "paper-size",
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "unizd-francuski-diplomski": [
     "font",
@@ -2287,7 +2319,8 @@
     "justify",
     "paper-size",
     "toc",
-    "page-numbers"
+    "page-numbers",
+    "required-sections"
   ],
   "unizd-tko-diplomski": [
     "justify",

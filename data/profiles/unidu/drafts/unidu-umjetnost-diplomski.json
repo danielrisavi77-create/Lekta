@@ -223,6 +223,72 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Odvojen unos od slike (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno."
+    },
+    {
+      "ruleId": "unidu-umjetnost-diplomski--required-sections",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "required-sections",
+      "value": [
+        {
+          "key": "abstractHr",
+          "label": "Sažetak",
+          "terms": [
+            "Sažetak",
+            "Sažetak i ključne riječi"
+          ]
+        },
+        {
+          "key": "abstractEn",
+          "label": "Sažetak na engleskom jeziku",
+          "terms": [
+            "Abstract",
+            "Summary"
+          ]
+        },
+        {
+          "key": "toc",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "intro",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "conclusion",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "references",
+          "label": "Literatura",
+          "terms": [
+            "Literatura"
+          ]
+        }
+      ],
+      "category": "structure",
+      "label": "Elementi rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-umjetnost-naputak",
+      "sourcePage": "Naputak, §II.I Elementi rada (str. 4)",
+      "quote": "Rad sadrži:",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Popis u izvoru: sazetak i kljucne rijeci (na hrvatskom i engleskom jeziku), sadrzaj, uvod, izlaganje tematike i razrada teme, zakljucak, literatura, popis slika/tablica/grafikona, prilozi (ako ih ima). Izostavljeno: razrada teme (naslov nije fiksan), popis slika/tablica/grafikona i prilozi (izvor ne navodi uvjet za popis). Termini za engleski sazetak su pretpostavka za provjeru."
     }
   ],
   "generatedAt": "2026-07-02"
