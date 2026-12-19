@@ -285,6 +285,29 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "verifiedHash": "59f3b59efebfface20a08fa63c380afc52834d0946c982d018720f96db614eb2"
+    },
+    {
+      "ruleId": "ffzg-sociologija-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpisi: naslov tablice iznad, naslov slike ispod",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffzg-socio-diplomski-2014",
+      "sourcePage": "str. 7 (Tablice) i str. 8 (Grafički prikazi), odjeljak UPUTE ZA IZRADU TABLIČNIH I GRAFIČKIH PRIKAZA",
+      "quote": "Naslov tablice nalazi se iznad tablice.",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Citat za sliku (str. 8): \"Redni broj i naslov grafičkog prikaza (slike) nalazi se ispod grafičkog prikaza.\""
     }
   ],
   "generatedAt": "2026-07-02"

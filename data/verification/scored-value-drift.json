@@ -5,7 +5,7 @@
   "counts": {
     "citation:not-applied": 10,
     "citation:non-canonical-token": 2,
-    "citation:unbacked": 93,
+    "citation:unbacked": 86,
     "profilesDemoted": 0
   },
   "demotedByProfile": {},
@@ -282,36 +282,6 @@
       "sourcePage": null
     },
     {
-      "profileId": "unidu-ekonomija-zavrsni",
-      "ruleId": null,
-      "kind": "unbacked",
-      "claimValue": null,
-      "liveValue": "harvard",
-      "scored": false,
-      "sourceId": null,
-      "sourcePage": null
-    },
-    {
-      "profileId": "unidu-ekonomija-diplomski",
-      "ruleId": null,
-      "kind": "unbacked",
-      "claimValue": null,
-      "liveValue": "harvard",
-      "scored": false,
-      "sourceId": null,
-      "sourcePage": null
-    },
-    {
-      "profileId": "unidu-umjetnost-diplomski",
-      "ruleId": null,
-      "kind": "unbacked",
-      "claimValue": null,
-      "liveValue": "chicago-notes",
-      "scored": false,
-      "sourceId": null,
-      "sourcePage": null
-    },
-    {
       "profileId": "medri-medicina-diplomski",
       "ruleId": null,
       "kind": "unbacked",
@@ -452,16 +422,6 @@
       "sourcePage": null
     },
     {
-      "profileId": "ffri-psihologija-diplomski",
-      "ruleId": null,
-      "kind": "unbacked",
-      "claimValue": null,
-      "liveValue": "apa7",
-      "scored": false,
-      "sourceId": null,
-      "sourcePage": null
-    },
-    {
       "profileId": "ffri-povum-zavrsni",
       "ruleId": null,
       "kind": "unbacked",
@@ -527,26 +487,6 @@
       "kind": "unbacked",
       "claimValue": null,
       "liveValue": "chicago-notes",
-      "scored": false,
-      "sourceId": null,
-      "sourcePage": null
-    },
-    {
-      "profileId": "ffos-psihologija-zavrsni",
-      "ruleId": null,
-      "kind": "unbacked",
-      "claimValue": null,
-      "liveValue": "apa7",
-      "scored": false,
-      "sourceId": null,
-      "sourcePage": null
-    },
-    {
-      "profileId": "ffos-psihologija-diplomski",
-      "ruleId": null,
-      "kind": "unbacked",
-      "claimValue": null,
-      "liveValue": "apa7",
       "scored": false,
       "sourceId": null,
       "sourcePage": null
@@ -767,16 +707,6 @@
       "kind": "unbacked",
       "claimValue": null,
       "liveValue": "harvard",
-      "scored": false,
-      "sourceId": null,
-      "sourcePage": null
-    },
-    {
-      "profileId": "unidu-umjetnost-zavrsni",
-      "ruleId": null,
-      "kind": "unbacked",
-      "claimValue": null,
-      "liveValue": "chicago-notes",
       "scored": false,
       "sourceId": null,
       "sourcePage": null

@@ -203,6 +203,32 @@
       "status": "draft",
       "scored": false,
       "note": "Ostaje draft: izvor samo prikazuje APA kao primjer (\"ovdje se prikazuje APA stil\"), uz napomenu da postoji stotinjak stilova; to nije ni propis ni preporuka stila."
+    },
+    {
+      "ruleId": "ffos-informatologija-seminarski--element-caption-rules",
+      "modality": "obligation",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpisi tablica i slika",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffos-informatologija-upute",
+      "sourcePage": "I. dio, 4. Tekst seminarskog rada, uređivanje tablica i slika unutar teksta",
+      "quote": "Opisi tablica trebaju se nalaziti iznad tablice, a opisi slika trebaju biti ispod slike.",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika."
     }
   ]
 }

@@ -168,6 +168,28 @@
       "authority": "binding",
       "status": "draft",
       "scored": false
+    },
+    {
+      "ruleId": "ffri-diplomski--page-count",
+      "scope": "whole",
+      "checkId": "page-count",
+      "value": {
+        "min": 30,
+        "max": 60
+      },
+      "category": "scope",
+      "label": "Opseg rada (stranice)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "ffri-pravilnik-diplomski-2023",
+      "sourcePage": "Članak 11., stavak 3.",
+      "quote": "Opseg teksta diplomskoga rada u pravilu iznosi između 30 i 60 stranica ne računajući sažetak, sadržaj, popis literature i priloge.",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
     }
   ],
   "generatedAt": "2026-07-02"

@@ -175,6 +175,32 @@
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
       "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
+    },
+    {
+      "ruleId": "ffos-knjizevnost-doktorski--element-caption-rules",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpisi tablica i slikovnih prikaza",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffos-knjizevnost-upute-doktorski-2022",
+      "sourcePage": "PDF str. 8, odjeljak \"Tablice i slikovni prikazi\"",
+      "quote": "Naslov tablice stavlja se iznad tablice, a naslov slikovnoga prikaza ispod slikovnoga prikaza.",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Citat prepisan s renderiranog PDF-a; provjeriti doslovnost."
     }
   ]
 }

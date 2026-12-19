@@ -24,6 +24,29 @@
       "lastVerified": "2026-07-30",
       "confirmedVia": "ai-1pass-batch",
       "verifiedHash": "91854cfd56fbb7c5e27ef1f8ce828c7682b4317eaaeadba2012d71b01ec2f70c"
+    },
+    {
+      "ruleId": "unidu-elektro-diplomski--heading-rules",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "heading-rules",
+      "value": {
+        "maxLevel": 4
+      },
+      "category": "structure",
+      "label": "Dubina razrade naslova (do 4. razine)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-fepr-predlozak-ocjenski-2024",
+      "sourcePage": "PDF str. 8, Napomene uz poglavlje 1 Uvod",
+      "quote": "Razradu sadržaja poglavlja na 5. i dublje razine ne treba koristiti!",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Isti odlomak kaze da je razrada na 4. razinu najcesce nepotrebna na radovima preddiplomske i diplomske razine, ali se uz dogovor s mentorom smije koristiti."
     }
   ]
 }
