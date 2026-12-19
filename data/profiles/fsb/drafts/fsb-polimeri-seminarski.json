@@ -224,6 +224,42 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: zahtjev proizlazi iz primjera navoda internetske stranice ('6. 10. 2003. (datum pristupa toj internet stranici)'), ne iz zasebne odredbe."
+    },
+    {
+      "ruleId": "fsb-polimeri-seminarski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "uvod",
+        "zakljucak",
+        "literatura"
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi rada",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "fsb-upute-radovi-2021",
+      "sourcePage": "PDF str. 1",
+      "quote": "Svaki rad započinje uvodom, a završava zaključkom i pregledom literature, te eventualno prilogom",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. 'Pregled literature' upisan kao literatura; prilog je 'eventualno' pa nije u popisu."
+    },
+    {
+      "ruleId": "fsb-polimeri-seminarski--citation-style",
+      "checkId": "citation-style",
+      "value": "custom",
+      "category": "citation",
+      "label": "Numeričko citiranje [1] po redu pojavljivanja",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "fsb-upute-radovi-2021",
+      "sourcePage": "PDF str. 2",
+      "quote": "Svaki literaturni navod treba označiti brojem [1], koji se poziva na izvor.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze brojcano navodenje u uglatim zagradama po redu pojavljivanja, stil nije imenovan pa custom (isti postupak kao u ostalim FSB unosima)."
     }
   ]
 }

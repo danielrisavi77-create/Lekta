@@ -232,6 +232,30 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Vrijedi samo za ilustracije koje nisu izvoran doprinos autora; izvor se navodi neposredno ispod ilustracije."
+    },
+    {
+      "ruleId": "unin-doktorski--required-sections",
+      "checkId": "required-sections",
+      "scope": "whole",
+      "value": [
+        "Sažetak",
+        "Sadržaj",
+        "Uvod",
+        "Razrada doktorskog rada",
+        "Zaključak",
+        "Literatura"
+      ],
+      "category": "structure",
+      "label": "Dijelovi doktorskog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unin-upute-doktorski-obrazac12",
+      "sourcePage": "odjeljak 3. Opremanje doktorskog rada",
+      "quote": "Doktorski rad sadrži naslov koji mora biti, uz izvorni jezik, napisan na hrvatskom i engleskom jeziku, sažetak na jeziku na kojem je rad napisan, te na hrvatskom (ako to nije izvorni jezik rada) i engleskom jeziku, prošireni sažetak na hrvatskom jeziku samo ako rad nije napisan na njemu, ključne riječi na jeziku na kojem je rad napisan, te na hrvatskom i engleskom jeziku, sadržaj, uvod, razradu doktorskog rada (s više poglavlja i potpoglavlja), zaključak, literaturu, popis tablica, grafičkih prikaza, shema, crteža i sl. (ako postoje) i privitke (ako postoje).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: sažetak i ključne riječi imaju jezične uvjete u izvoru (sažetak na izvornom, hrvatskom i engleskom jeziku); naslov i ključne riječi nisu upisani kao odjeljci. Izostavljeni su popisi ilustracija i privitci jer ih izvor označava 'ako postoje'."
     }
   ]
 }

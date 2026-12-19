@@ -328,6 +328,22 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-sociologija-diplomski--citation-style",
+      "checkId": "citation-style",
+      "value": "harvard",
+      "category": "citation",
+      "label": "Stil citiranja (harvardski)",
+      "machineCheckable": false,
+      "authority": "binding",
+      "sourceId": "unizd-sociologija-upute-dipr-2014",
+      "sourcePage": "Odjeljak 5 \"Upute za pisanje diplomskoga rada\"; odjeljak 6",
+      "quote": "način navođenja literature (modificirani \"harvardski\" ili abecedni stil): sažeto navedeno niže u dokumentu.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze \"modificirani harvardski ili abecedni stil\"; upisan najbliži token harvard. Izvor propisuje i vlastiti oblik (npr. Berger i Luckmann, 1966: 119)."
     }
   ]
 }

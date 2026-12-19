@@ -172,6 +172,83 @@
       "lastVerified": "2026-12-09",
       "verifiedHash": "b9463695ff4eb36af2400a80fc37d6ad41801e21f0c992dd404b9648b572c61c",
       "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+    },
+    {
+      "ruleId": "medri-sanitarno-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "scope": "whole",
+      "value": {
+        "hrMax": 250,
+        "enMax": 250,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Duljina sažetka (uobičajeno 200-250 riječi)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "medri-sanitarno-diplomski-2025-26",
+      "sourcePage": "6. Sažetak",
+      "quote": "Sažetak rada na hrvatskom jeziku i sažetak rada na engleskom jeziku uobičajeno ima od 200-250 riječi",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet doslovno: 'uobičajeno ima od 200-250 riječi'."
+    },
+    {
+      "ruleId": "medri-sanitarno-diplomski--citation-style",
+      "checkId": "citation-style",
+      "scope": "whole",
+      "value": "vancouver",
+      "category": "citation",
+      "label": "Stil citiranja (Vancouver)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "medri-sanitarno-diplomski-2025-26",
+      "sourcePage": "7. Literatura",
+      "quote": "U području biomedicine i zdravstva najčešći je Vancouverski stil koji se koristi i na našem fakultetu.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze da je Vancouverski stil 'najčešći' i da se koristi na fakultetu (opisno, ne izričita naredba). Napomena profila (note) kaže da je citiranje namjerno ostavljeno kao neobvezujuća napomena; odluka vlasnika."
+    },
+    {
+      "ruleId": "medri-sanitarno-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "scope": "whole",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpisi: tablica iznad, slika ispod",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "medri-sanitarno-diplomski-2025-26",
+      "sourcePage": "9. Prilozi",
+      "quote": "Naslovi slika nalaze se uvijek ispod tijela slika, a naslovi tablica nalaze se uvijek iznad tijela tablica.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "medri-sanitarno-diplomski--element-sources",
+      "checkId": "element-sources",
+      "scope": "whole",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz preuzete slike i tablice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "medri-sanitarno-diplomski-2025-26",
+      "sourcePage": "9. Prilozi",
+      "quote": "Ako u radu koristite ilustracije ili tablice preuzete iz publikacija drugih autora, obvezno je u tom slučaju navesti točan izvor (zaštita autorskih prava)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Vrijedi samo za preuzete ilustracije i tablice."
     }
   ]
 }

@@ -228,6 +228,33 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Vrijedi samo za reprodukcije iz drugih izvora."
+    },
+    {
+      "ruleId": "unizd-zdravstvo-zavrsni--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Sažetak na hrvatskom jeziku",
+        "Sažetak na engleskom jeziku",
+        "Uvod",
+        "Razrada teme (pregledni rad) ili Materijali i metode istraživanja (istraživački rad)",
+        "Rezultati",
+        "Rasprava",
+        "Zaključak",
+        "Literatura",
+        "Prilozi",
+        "Životopis"
+      ],
+      "category": "structure",
+      "label": "Podjela rada",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-zdravstvo-pravilnik-2022",
+      "sourcePage": "Prilog 4. Kako bi rad trebao tehnički izgledati",
+      "quote": "Rad podijeliti ovako: Sažetak na hrvatskom jeziku, Sažetak na engleskom jeziku s navedenim naslovom na engleskom jeziku, Uvod, Razrada teme( za pregledni rad)/ Materijali i metode istraživanja (Ispitanici i postupci- za istraživački rad), Rezultati, Rasprava, Zaključak, Literatura, Prilozi, Životopis.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Razrada teme vrijedi za pregledni rad, Materijali i metode za istraživački rad; sažetak na engleskom s naslovom rada na engleskom."
     }
   ]
 }

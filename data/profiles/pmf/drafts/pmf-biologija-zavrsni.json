@@ -180,6 +180,107 @@
       "confirmedVia": null,
       "verifiedHash": "a2ce39b5218e4b1d4c8575b47bd059a15734db3122f6cca7cee91b4fd5b51885",
       "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+    },
+    {
+      "ruleId": "pmf-biologija-zavrsni--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 200
+      },
+      "category": "scope",
+      "label": "Najveća duljina sažetka (riječi)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "pmf-biol-upute-zavrsni-2024",
+      "sourcePage": "odjeljak 2. Izrada završnog rada, Temeljna dokumentacijska kartica",
+      "quote": "Sažetak se piše u jednom odlomku i ne smije biti duži od 200 riječi.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; sažetak je dio Temeljne dokumentacijske kartice; engleska granica nije izričito navedena pa enMax nije upisan"
+    },
+    {
+      "ruleId": "pmf-biologija-zavrsni--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 6
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "pmf-biol-upute-zavrsni-2024",
+      "sourcePage": "odjeljak 2. Izrada završnog rada, Temeljna dokumentacijska kartica",
+      "quote": "te 3 do 6 ključnih riječi",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "pmf-biologija-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj naslova tablica i slika",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "pmf-biol-upute-zavrsni-2024",
+      "sourcePage": "odjeljak 2. Izrada završnog rada, Poglavlja vezana uz razradu teme",
+      "quote": "Naslov slike (grafički prikazi su također slike) piše se ispod slike, a naslov tablice navodi se iznad tablice",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "pmf-biologija-zavrsni--citation-style",
+      "checkId": "citation-style",
+      "value": "harvard",
+      "category": "citation",
+      "label": "Stil citiranja (harvardski)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "pmf-biol-upute-zavrsni-2024",
+      "sourcePage": "PRILOG, Primjeri citiranja literature",
+      "quote": "Ovi su primjeri napisani većinom po \"Harvardskome\" sustavu, koji se najčešće primjenjuje u prirodnim znanostima.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; TUMACENJE: izvor kaze da su primjeri citiranja napisani \"većinom po Harvardskome sustavu\", a u odjeljku Literatura stoji \"Preporučeni način navođenja referenci u tekstu i u ovom poglavlju nalazi se kao prilog\"; modalitet: Preporučeni način"
+    },
+    {
+      "ruleId": "pmf-biologija-zavrsni--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "naslovna strana",
+        "prva (nenumerirana) stranica",
+        "temeljna dokumentacijska kartica",
+        "basic documentation card",
+        "sadrzaj",
+        "uvod",
+        "poglavlja vezana uz razradu teme",
+        "zakljucak",
+        "literatura",
+        "zivotopis"
+      ],
+      "category": "structure",
+      "label": "Dijelovi završnog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "pmf-biol-upute-zavrsni-2024",
+      "sourcePage": "odjeljak 2. Izrada završnog rada",
+      "quote": "Završni rad treba obuhvaćati slijedeće dijelove:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; citat pokriva samo uvodni redak popisa; stavke su preuzete redom iz popisa u izvoru; modalitet: \"treba obuhvaćati\", a za Uvod \"preporučljivo je da rad sadrži ovo poglavlje\"; Materijali i metode, Rezultati i Rasprava traže se samo ako je završni rad kratki istraživački rad; Kratice i Prilozi nisu u popisu dijelova"
     }
   ]
 }

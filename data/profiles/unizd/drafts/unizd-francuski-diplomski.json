@@ -96,6 +96,47 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-francuski-diplomski--citation-style",
+      "checkId": "citation-style",
+      "value": "apa7",
+      "category": "citation",
+      "label": "Stil citiranja (APA)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-francuski-upute-2018",
+      "sourcePage": "Odjeljak III",
+      "quote": "Studentima se preporučuje uporaba APA standarda za pisanje.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; modalitet izvora: 'preporučuje se'; TUMACENJE: izvor kaze 'APA standarda' bez izdanja (poveznica upucuje na Purdue APA Guide iz 2016.), upisan najblizi token apa7"
+    },
+    {
+      "ruleId": "unizd-francuski-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Vanjska i unutarnja naslovnica",
+        "Izjava o akademskoj čestitosti",
+        "Kazalo",
+        "Uvod",
+        "Razrada teme",
+        "Zaključak",
+        "Popis literature",
+        "Sažetci na francuskome, hrvatskome i engleskome jeziku"
+      ],
+      "category": "structure",
+      "label": "Obvezni elementi diplomskoga rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-francuski-upute-2018",
+      "sourcePage": "Odjeljak III",
+      "quote": "Svaki diplomski rad obavezno sadrži sljedeće elemente i to sljedećim redoslijedom:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; citat pokriva samo uvodni redak popisa, ne sve stavke"
     }
   ]
 }

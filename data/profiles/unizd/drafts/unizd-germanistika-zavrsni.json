@@ -187,6 +187,34 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-germanistika-zavrsni--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Prva (vanjska) naslovna stranica",
+        "Druga (unutarnja) naslovna stranica",
+        "Izjava o akademskoj čestitosti",
+        "Sadržaj",
+        "Uvod",
+        "Obrada teme",
+        "Zaključak",
+        "Popis literature",
+        "Zusammenfassung",
+        "Sažetak",
+        "Summary"
+      ],
+      "category": "structure",
+      "label": "Dijelovi završnog rada",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-germanistika-pravilnik-zavrsni-2020",
+      "sourcePage": "Prilog 2",
+      "quote": "Dijelovi završnog rada:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; citat pokriva samo uvodni redak popisa, ne sve stavke; izostavljeni Prilozi (ako postoje)"
     }
   ]
 }

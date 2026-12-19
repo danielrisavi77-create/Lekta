@@ -18076,7 +18076,8 @@
         ],
         "requireA4": false,
         "requireToc": false,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "requiredSections": []
       }
     },
     {
@@ -21442,7 +21443,8 @@
         ],
         "requireA4": true,
         "requireToc": false,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "requiredSections": []
       }
     },
     {
@@ -27481,7 +27483,8 @@
         },
         "requireA4": true,
         "requireToc": true,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "requiredSections": []
       }
     },
     {
@@ -27553,6 +27556,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "apa7"
       }
     },
@@ -31442,7 +31446,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-13T00:03:30.902Z",
-  "generatedFromCommit": null,
+  "generatedAt": "2026-12-19T23:13:46.022Z",
+  "generatedFromCommit": "ee14e19820f96233929ccfee533df307dea21a0f",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

@@ -383,6 +383,35 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor traži stranicu uz izravno navođenje (citat); za parafrazu navodi samo prezime i godinu."
+    },
+    {
+      "ruleId": "unizd-pedagogija-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Korice i naslovnica",
+        "Izjava o akademskoj čestitosti (nepotpisana inačica)",
+        "Sadržaj",
+        "Uvod",
+        "Teorijski dio rada",
+        "Metodologija istraživanja (predmet, cilj, zadaci, hipoteze i postupak istraživanja)",
+        "Analiza i interpretacija rezultata",
+        "Zaključak",
+        "Literatura",
+        "Popis tablica i popis slika",
+        "Prilozi",
+        "Naslov, Sažetak i Ključne riječi / Title, Summary & Key words"
+      ],
+      "category": "structure",
+      "label": "Okvirna struktura diplomskog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-pedagogija-upute-2019",
+      "sourcePage": "1. Okvirna struktura diplomskog rada",
+      "quote": "Okvirna struktura diplomskog rada",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je naslov popisa; stavke su u zasebnim recima. Modalitet doslovno: \"Okvirna\". Izvor (11. Opće upute) kaže da se kod neempirijskog rada metodologija smješta iza uvoda, a prije teorijske razrade; Metodologija i Analiza vrijede samo za empirijski rad."
     }
   ],
   "generatedAt": "2026-07-02"

@@ -216,6 +216,22 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Obrazac za web izvor u popisu literature sadrži datum pristupanja informaciji."
+    },
+    {
+      "ruleId": "unizd-pomorski-zavrsni--citation-style",
+      "checkId": "citation-style",
+      "value": "harvard",
+      "category": "citation",
+      "label": "Stil citiranja (modificirani harvardski)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-pomorski-pravilnik-upute-zavrsni",
+      "sourcePage": "Izgled završnog rada",
+      "quote": "Literatura se navodi sažeto abecedno (modificirani harvardski stil)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze \"modificirani harvardski stil\" (bez izdanja), upisan najbliži token harvard."
     }
   ]
 }

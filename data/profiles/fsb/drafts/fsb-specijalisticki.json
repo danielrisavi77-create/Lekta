@@ -113,6 +113,52 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Duljina je izrazena u stranicama (najviše 1 stranica za svaki sazetak), sto shema nema, pa je upisan samo bilingual."
+    },
+    {
+      "ruleId": "fsb-specijalisticki--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "predgovor",
+        "sazetak rada na hrvatskom jeziku",
+        "sazetak na engleskom jeziku",
+        "kljucne rijeci",
+        "popis oznaka",
+        "popis slika",
+        "popis tablica",
+        "uvod",
+        "razrada problema",
+        "zakljucak",
+        "literatura",
+        "kratki zivotopis",
+        "kratki zivotopis na engleskom jeziku"
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi završnog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fsb-obveze-specijalisticki-web",
+      "sourcePage": null,
+      "quote": "Nakon navedenog sadržaja završni rad mora sadržavati:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je uvodni redak popisa, ne pokriva stavke. Izostavljen 'prošireni sažetak na engleskom' (uvjetno: ako je član povjerenstva strani državljanin). Izvor takoder navodi tekst zadatka, zahvalu (moze) i sadrzaj prije toga."
+    },
+    {
+      "ruleId": "fsb-specijalisticki--citation-style",
+      "checkId": "citation-style",
+      "value": "custom",
+      "category": "citation",
+      "label": "Numeričko citiranje [n] po redu pojavljivanja",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fsb-obveze-specijalisticki-web",
+      "sourcePage": null,
+      "quote": "redoslijedni broj literature u uglatoj zagradi, inicijali imena i puno prezime autora, naziv knjige, izdavač, mjesto i godina izdanja.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze 'LITERATURA – navodi se literatura po redu pojavljivanja u radu' s rednim brojem u uglatoj zagradi; stil nije imenovan pa custom."
     }
   ]
 }

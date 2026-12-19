@@ -125,6 +125,42 @@
       "confirmedVia": null,
       "verifiedHash": "cc43ac08aa0d46a195af63c1dfaeb7faa1ac7c64d63508fa8e973a920e9527a1",
       "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1."
+    },
+    {
+      "ruleId": "pmf-geologija-zavrsni--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 200
+      },
+      "category": "scope",
+      "label": "Najveća duljina sažetka (riječi)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "pmf-geol-seminar-iii-2024",
+      "sourcePage": "Temeljna dokumentacijska kartica, Sažetak",
+      "quote": "Preporuka, do 200 riječi.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; modalitet: \"Preporuka\"; izvor je predložak Seminar III, koji profil već rabi kao izvor opsega vrste rada; engleska kartica navodi \"Up to circa 200 words\" pa enMax nije upisan"
+    },
+    {
+      "ruleId": "pmf-geologija-zavrsni--keywords",
+      "checkId": "keywords",
+      "value": {
+        "max": 6
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "pmf-geol-seminar-iii-2024",
+      "sourcePage": "Temeljna dokumentacijska kartica, Ključne riječi",
+      "quote": "Ključne riječi: do šest riječi, redoslijed prema važnosti ovisno o temi rada",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; izvor je predložak Seminar III, koji profil već rabi kao izvor; izvor navodi samo gornju granicu"
     }
   ],
   "note": "Opseg vrste rada: predlozak Seminar III vrijedi za zavrsni rad jer sluzbene Upute za prijavu i izradu zavrsnog rada (pmf-geol-upute-zavrsni-2025, naslov '... ZAVRSNOG RADA (SEMINAR III) NA GEOLOSKOM ODSJEKU') izjednacuju zavrsni rad sa Seminarom III i upucuju na formu u repozitoriju (predlozak Seminar 3). Predlozak ne navodi margine ni format papira. Ispravljen sourcePage za page-number-start-at-intro (citat je na PDF str. 5, odjeljak Uvod). Sva pravila ostaju nacrti; potpis daje vlasnik."

@@ -303,6 +303,33 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika."
+    },
+    {
+      "ruleId": "alu-konzerviranje-seminarski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "naslovna stranica",
+        "sadrzaj",
+        "uvod",
+        "razrada teme",
+        "zakljucak",
+        "popis literature",
+        "popis kratica i simbola",
+        "popis slika",
+        "popis tablica",
+        "prilozi"
+      ],
+      "category": "structure",
+      "label": "Dijelovi seminarskog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "alu-okiru-upute-seminarski-2025",
+      "sourcePage": "odjeljak 5",
+      "quote": "Dijelovi seminarskog rada su:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je samo uvodni redak; stavke su u zasebnim recima izvora. Izvor ne kaže izričito koji su dijelovi uvjetni (popis kratica i simbola, popisi slika i tablica, prilozi vjerojatno samo ako ih rad ima: \"ukoliko ih rad ima\" stoji uz smještaj priloga); odluku o obveznosti donosi čovjek."
     }
   ]
 }

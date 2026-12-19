@@ -187,6 +187,34 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-germanistika-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Prva (vanjska) naslovna stranica",
+        "Druga (unutarnja) naslovna stranica",
+        "Izjava o akademskoj čestitosti",
+        "Sadržaj",
+        "Uvod",
+        "Obrada teme",
+        "Zaključak",
+        "Popis literature",
+        "Zusammenfassung",
+        "Sažetak",
+        "Summary"
+      ],
+      "category": "structure",
+      "label": "Dijelovi diplomskog rada",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-germanistika-pravilnik-diplomski-2017",
+      "sourcePage": "Prilog 2",
+      "quote": "Dijelovi diplomskog rada:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; citat pokriva samo uvodni redak popisa, ne sve stavke; izostavljeni Methodisch-didaktischer Vorschlag (cl. 4: 'može ali ne mora', samo nastavnicki smjer) i Prilozi (ako postoje)"
     }
   ]
 }

@@ -355,6 +355,22 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet: \"Pisani dio diplomskog rada treba sadržavati\" (cl. 4). Izvor ne govori izricito o tablicama; navodi ilustracije."
+    },
+    {
+      "ruleId": "adu-snimanje-diplomski--citation-style",
+      "checkId": "citation-style",
+      "value": "custom",
+      "category": "citation",
+      "label": "Oblik navođenja izvora i popisa literature (opisno)",
+      "machineCheckable": false,
+      "authority": "program-page",
+      "sourceId": "adu-pravilnik-snimanje-2024",
+      "sourcePage": "Prilog 1, cl. 4.5",
+      "quote": "Popis literature: prvo se napiše prezime autora, pa zarez, zatim ime autora, dvotočka, naziv djela, izdavač, mjesto izdanja i godina izdanja.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze oblik navoda (Prezime, Ime: Naziv djela, izdavac, mjesto i godina) bez imenovanog stila; najblizi token je custom. Isti oblik vrijedi za navođenje izvora u bilješci (cl. 4.3)."
     }
   ]
 }
