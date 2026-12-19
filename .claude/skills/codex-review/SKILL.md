@@ -1,12 +1,13 @@
 ---
 name: codex-review
-description: Pregled PR-a drugim CLI providerom (Codex za Claudeov kod, Opus za Solov). Okida se kad PR treba adversarijalni review delte prije spajanja.
+description: Pregled PR-a drugim CLI providerom (Codex za Claudeov kod, Opus za Solov). Okida se samo kad vlasnik ili koordinator izricito trazi pregled delte; pregled nije pravilo ni uvjet spajanja.
 ---
 
 # Review drugim providerom
 
-Pregled mora doci od drugog CLI providera od implementatora: Codex pregledava Claudeov kod, Opus
-pregledava Solov. Nalazi su savjetodavni; svaki se potvrdjuje ili opovrgava dokazom (test, izlaz
+Pregled drugog providera nije pravilo ni uvjet spajanja (odluka vlasnika 2026-12-19); ovaj skill se koristi samo na
+izricit zahtjev. Tada recenzent je drugi CLI provider od implementatora: Codex pregledava Claudeov
+kod, Opus pregledava Solov. Nalazi su savjetodavni; svaki se potvrdjuje ili opovrgava dokazom (test, izlaz
 naredbe, redak koda) prije akcije. Modelski rezultat nije dokaz prolaza.
 
 ## 1. Izolirani worktree

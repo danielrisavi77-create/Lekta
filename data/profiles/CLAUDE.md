@@ -53,4 +53,4 @@ pokvari. Profili i pravila su najcesca vrsta zadatka u `docs/agents/tasks.json`.
 
 - `npm run verify:claims` i `npm run verify:source-hashes` uz izmjenu drafta ili registra.
 - Za svaku izmijenjenu vrijednost: koji citat je dokazuje i na kojoj osi je motor cita.
-- Pregled drugog providera: profili su zasticena staza (data/profiles i ruleEntries).
+- Pregled drugog providera nije obvezan ni za profile (odluka vlasnika 2026-12-19).

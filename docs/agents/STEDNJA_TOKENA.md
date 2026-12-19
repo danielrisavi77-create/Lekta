@@ -69,8 +69,8 @@ Izmjereno je najveci dio troska.
    Sesija s vise od 20 compacta je znak da je cilj preopsezan i dijeli se.
 2. Codex nikad ne radi u dijeljenom stablu `Desktop\Lekta`; samo u vlastitom worktreeu (pravilo izolacije
    iz root `CLAUDE.md`). Izmjerena najveca sesija radila je upravo tamo.
-3. Pregled drugog providera ostaje po pravilu rundi po stazi iz skilla `lekta-protokol` (odluka vlasnika
-   4. 10. 2026.): zasticene staze najvise 2 runde, UI, docs, testni pomagaci i CI skripte 1 runda, docs bez
+3. Pregled drugog providera nije pravilo (odluka vlasnika 2026-12-19); kad se izricito trazi, vrijedi limit rundi po stazi iz
+   skilla `lekta-protokol` (odluka vlasnika 4. 10. 2026.): zasticene staze najvise 2 runde, UI, docs, testni pomagaci i CI skripte 1 runda, docs bez
    Codexa. Codexov automatski pregled na GitHubu otvara niti koje moraju biti razrijesene prije spajanja, pa
    se svaka nit obradi i razrijesi s odgovorom.
 4. Codex modeli (gpt-6-luna, gpt-6-sol, gpt-6.1-sol) nemaju cijenu u mjerilu; ne pogadja se, unosi je vlasnik
