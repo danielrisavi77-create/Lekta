@@ -10,3 +10,7 @@ export { coreDocFromParagraphs } from './from-paragraphs.ts';
 export type { LektaParagraph } from './from-paragraphs.ts';
 export { headingNumberPrefix, levelWarnings, matchesAlias, normalize } from './text.ts';
 export type { CoreArea, CoreBlock, CoreBlockKind, CoreCitation, CoreDoc, CoreFinding, CoreReport, CoreRules, CoreSource, CoreStatus } from './types.ts';
+// DAN-1654: popravak jednog nalaza tipografije za editor.
+export { applyEdits, invertEdits, proposeTypographyFix, QUOTE_FIX_CATEGORIES, SPACING_FIX_CATEGORIES } from './fix.ts';
+export type { CoreEdit } from './fix.ts';
+export type { CroatianTypographyRules, TypographyCategory, TypographyConfidence } from './typography.ts';

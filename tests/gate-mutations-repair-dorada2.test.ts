@@ -18,6 +18,8 @@ const APPLY = 'src/repair/apply-fixers.ts';
 const FIXERS = 'src/repair/fixers.ts';
 const BIBLIOGRAPHY = 'src/repair/bibliography-repair-fixer.ts';
 const TYPO_ANALYSIS = 'src/analysis/typography-structure.ts';
+/** DAN-1654: tekstualni detektori (i brana desnog konteksta) zive u jezgri; analiza ih uvozi. */
+const TYPO_CORE = 'src/core/typography.ts';
 const TYPO_FIXER = 'src/repair/croatian-typography-fixer.ts';
 const CLEANUP = 'src/repair/paragraph-cleanup.ts';
 const RUN_LEVEL = 'src/repair/run-level.ts';
@@ -39,7 +41,7 @@ const chain = (mutate: (src: string) => string) =>
 const bibliography = (mutate: (src: string) => string) =>
   withMutants([{ relative: BIBLIOGRAPHY, mutate }], (m) => bibliographyMergeProblems(m.bibliographyRepairFixer, bibliographyAnchorFingerprint));
 const typographyAnalysis = (mutate: (src: string) => string) =>
-  withMutants([{ relative: TYPO_ANALYSIS, mutate }], (m) => punctuationSpacingProblems(m.analyzeTypographyStructure, croatianTypographyFixer));
+  withMutants([{ relative: TYPO_ANALYSIS }, { relative: TYPO_CORE, mutate }], (m) => punctuationSpacingProblems(m.analyzeTypographyStructure, croatianTypographyFixer));
 const typographyFixer = (mutate: (src: string) => string) =>
   withMutants([{ relative: TYPO_FIXER, mutate }], (m) => punctuationSpacingProblems(analyzeTypographyStructure, m.croatianTypographyFixer));
 /** Fixeri i sva tri potrosaca zone, s mutacijom u jednoj od datoteka. */
