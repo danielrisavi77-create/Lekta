@@ -165,6 +165,28 @@
       "authority": "binding",
       "status": "draft",
       "scored": false
+    },
+    {
+      "ruleId": "ffri-povum-diplomski--page-count",
+      "scope": "whole",
+      "checkId": "page-count",
+      "value": {
+        "min": 50,
+        "max": 100
+      },
+      "category": "scope",
+      "label": "Opseg rada (stranice)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffri-povum-upute-diplomski",
+      "sourcePage": "str. 14 dokumenta (snimka str. 2), odjeljak Izgled diplomskog rada, parametri OPU",
+      "quote": "OPU utvrđuje opseg i duljinu diplomskog rada s minimalno 50, a maksimalno 100 stranica teksta",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
     }
   ]
 }

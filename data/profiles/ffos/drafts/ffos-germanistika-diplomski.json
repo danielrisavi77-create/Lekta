@@ -107,6 +107,32 @@
       "verifiedHash": "bedb441d957c29a9b0293572fb6bad96bcf2d7c9473e86f7b583cb4ff830157a",
       "autoFixable": true,
       "fixerId": "margins-fixer"
+    },
+    {
+      "ruleId": "ffos-germanistika-diplomski--element-caption-rules",
+      "modality": "obligation",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpisi tablica i slika",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "ffos-germanistika-upute-diplomski-2025",
+      "sourcePage": "PDF str. 11 (tiskana str. 10), S4.3 \"Abbildungen und Tabellen\"",
+      "quote": "Abbildungen müssen durchgängig nummeriert und beschriftet werden (unter dem Bild). Tabellen müssen durchgängig nummeriert und beschriftet werden (über der Tabelle).",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Citat prepisan s renderiranog PDF-a (nije strojno izvučen); provjeriti doslovnost."
     }
   ]
 }
