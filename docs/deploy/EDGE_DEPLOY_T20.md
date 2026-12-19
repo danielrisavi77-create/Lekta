@@ -10,9 +10,14 @@ ne deploya i ne cita produkciju.
   citanje, `docs/deploy/DOMENA_T49.md`). Samo u repou: `client-error`, `field-render`,
   `integrity-check`, `preflight-result`, `preflight-start`, `process-bonus-outbox`,
   `repair-local-claim`, `repair-local-status`.
-- `deploy-drift` usporeduje POSTOJANJE, ne sadrzaj (T101). Jedina izmjerena razlika sadrzaja:
-  `faculty-request` v13 vraca `Access-Control-Allow-Origin: *`, repo bira origin s popisa.
-  Za ostalih 18 deployanih funkcija sadrzaj NIJE izmjeren: tretiraju se kao zastarjele.
+- Sadrzaj deployanih funkcija izmjeren je u T101 (#301, `docs/generated/DEPLOY_DRIFT.md`, mjerenje
+  5. 10. 2026.): od 19 deployanih, 5 je JEDNAKO repou (`admin-stats`, `health`,
+  `katedra-agent-worker`, `send-reminders`, `withdraw-corpus-contribution`), a 14 je u DRIFTU,
+  medju njima sve deployane T84 funkcije (`repair-docx`, `generate-report`, `source-check`,
+  `faculty-request`, `redeem-referral-signup`, `analytics-event`, `profile-rules`). Tablica je
+  snimka: master se od tada mijenjao, pa se prije deploya `npm run deploy-drift` pokrece ponovno na
+  commitu koji se deploya, a odluka po funkciji ide iz te svjeze tablice. NE ZNAM u tablici nije
+  prolaz.
 - Staging `bnyemcnsphlitjradrst` (citanje kataloga 4. 10. 2026.): svih 27 funkcija iz repoa plus
   `cleanup-agent-payloads` (Katedrina); verzije su starije od T84 PR-ova, pa staging takodjer treba
   valove 0 do 3.
@@ -81,7 +86,9 @@ deployati na produkciju.
 `file-guarantee-claim`, `health`, `katedra-agent-worker`, `record-completion-check`,
 `send-reminders`, `unsubscribe-reminder`, `webhook-mor`, `withdraw-corpus-contribution`.
 
-Deploy zbog neizmjerenog drifta sadrzaja (T101). Naplatne funkcije (`create-checkout`, `webhook-mor`,
+Deploy samo za funkcije koje svjeza tablica `npm run deploy-drift` (T101) pokaze kao DRIFT ili NE
+ZNAM; JEDNAKO se ne deploya (mjerenje 5. 10. 2026.: `admin-stats`, `health`, `katedra-agent-worker`,
+`send-reminders`, `withdraw-corpus-contribution`). Naplatne funkcije (`create-checkout`, `webhook-mor`,
 `file-guarantee-claim`) idu zadnje u valu i samo ako je naplata dio bete; inace ostaju na
 deployanoj verziji uz zapis zasto.
 
