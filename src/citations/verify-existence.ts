@@ -307,22 +307,38 @@ export async function verifyReferences(list: Array<Partial<CitationInput>>, opts
   const start = Date.now();
   const out: ExistenceResult[] = [];
   let networkCalls = 0;
-  for (let i = 0; i < list.length; i++) {
-    const inp = list[i];
-    const key = cacheKey(inp);
-    const cached = sessionCache.get(key);
-    if (cached) { out.push(cached); opts.onProgress?.(i + 1, list.length); continue; }
-    if (Date.now() - start > deadline || opts.signal?.aborted) {
-      out.push({ verdict: 'unchecked' });
+  // Rok vrijedi i za poziv koji je VEC u tijeku: poseban signal prekida mrezni poziv kad rok istekne ili korisnik
+  // prekine, a utrka s rokom vraca 'unchecked' i kad prijenos ne postuje signal (inace jedna spora referenca drzi cijelu seriju).
+  const controller = new AbortController();
+  const onAbort = () => controller.abort();
+  if (opts.signal?.aborted) controller.abort(); else opts.signal?.addEventListener('abort', onAbort, { once: true });
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const expired = new Promise<ExistenceResult>((resolve) => {
+    timer = setTimeout(() => { controller.abort(); resolve({ verdict: 'unchecked' }); }, Math.max(0, deadline));
+  });
+  try {
+    for (let i = 0; i < list.length; i++) {
+      const inp = list[i];
+      const key = cacheKey(inp);
+      const cached = sessionCache.get(key);
+      if (cached) { out.push(cached); opts.onProgress?.(i + 1, list.length); continue; }
+      if (Date.now() - start > deadline || controller.signal.aborted) {
+        out.push({ verdict: 'unchecked' });
+        opts.onProgress?.(i + 1, list.length);
+        continue;
+      }
+      if (networkCalls > 0 && delay > 0) await sleep(delay);
+      const res = controller.signal.aborted
+        ? { verdict: 'unchecked' as const }
+        : await Promise.race([verifyReference(inp, { ...opts, signal: controller.signal }), expired]);
+      networkCalls++;
+      if (res.verdict !== 'unchecked') sessionCache.set(key, res);
+      out.push(res);
       opts.onProgress?.(i + 1, list.length);
-      continue;
     }
-    if (networkCalls > 0 && delay > 0) await sleep(delay);
-    const res = await verifyReference(inp, opts);
-    networkCalls++;
-    if (res.verdict !== 'unchecked') sessionCache.set(key, res);
-    out.push(res);
-    opts.onProgress?.(i + 1, list.length);
+  } finally {
+    if (timer !== undefined) clearTimeout(timer);
+    opts.signal?.removeEventListener('abort', onAbort);
   }
   return out;
 }

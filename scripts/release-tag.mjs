@@ -82,9 +82,14 @@ export function nextVersion(pkgVersion, tags) {
   return [lv[0], lv[1], lv[2] + 1].join('.');
 }
 
-/** Dira li ijedna putanja jezgru ili pakete pravila. @param {string[]} files */
+/**
+ * Dira li ijedna putanja jezgru ili pakete pravila. Markdown (CLAUDE.md, README) unutar tih direktorija je
+ * uputa, ne jezgra ni pravilo: `data/profiles/CLAUDE.md` je 19. 12. 2026. dao suvisan v2.2.3 bez promjene koda.
+ * @param {string[]} files
+ */
 export function touchesCore(files, corePaths = CORE_PATHS) {
-  return files.some((f) => corePaths.some((p) => (p.endsWith('/') ? f.startsWith(p) : f === p)));
+  return files.some((f) => !f.toLowerCase().endsWith('.md')
+    && corePaths.some((p) => (p.endsWith('/') ? f.startsWith(p) : f === p)));
 }
 
 /**

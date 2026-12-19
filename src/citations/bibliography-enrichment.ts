@@ -76,9 +76,12 @@ function titleScore(left: string | undefined, right: string | undefined): number
   const a = normalize(left), b = normalize(right);
   if (!a || !b) return 0;
   if (a === b) return 1;
-  const words = new Set(a.split(/\s+/));
-  const shared = b.split(/\s+/).filter((word) => words.has(word)).length;
-  return shared / Math.max(words.size, b.split(/\s+/).length);
+  // normalize() brise razmake, pa se rijeci odvajaju PRIJE normalizacije (inace svaki ne-identican naslov dobije 0).
+  const tokens = (value: string | undefined) => String(value || '').split(/\s+/).map((word) => normalize(word)).filter(Boolean);
+  const words = new Set(tokens(left));
+  const other = tokens(right);
+  const shared = other.filter((word) => words.has(word)).length;
+  return shared / Math.max(words.size, other.length);
 }
 
 function crossrefFields(message: any): Partial<CitationInput> {

@@ -17,6 +17,7 @@ import type { referrerRewardSettlement, tryGrantReferrerReward } from '../../sup
 import { argOf, fakeAdmin, writeOp, type FakeCall } from './fake-supabase';
 import { seededProducts } from './product-seeds';
 import { WORK_TYPE_ORDER, WORK_TYPE_TIERS } from '../../src/report/pricing';
+import { isReportWorkType } from '../../src/report/work-types';
 import { toReportWorkType } from '../../src/report/report-work-type';
 import { profileToReportWorkType } from '../../src/report/work-type-estimate';
 import { slotProductForWorkType } from '../../src/report/rulebook';
@@ -542,7 +543,8 @@ function loadReportModule(file: string, mutate: (src: string) => string, deps: R
 export function specialistTierMutatedInput(file: 'pricing.ts' | 'report-work-type.ts' | 'rulebook.ts', mutate: (src: string) => string): SpecialistTierInput {
   const ziv = specialistTierLiveInput();
   if (file === 'pricing.ts') {
-    const m = loadReportModule(file, mutate);
+    // pricing.ts ponovno izvozi isReportWorkType iz work-types.ts (L2); uvoz se zamjenjuje stvarnom funkcijom.
+    const m = loadReportModule(file, mutate, { isReportWorkType });
     return { ...ziv, order: m.WORK_TYPE_ORDER as SpecialistTierInput['order'], tiers: m.WORK_TYPE_TIERS as SpecialistTierInput['tiers'] };
   }
   if (file === 'report-work-type.ts') {
