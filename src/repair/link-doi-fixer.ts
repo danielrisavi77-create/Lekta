@@ -35,16 +35,21 @@ function textOf(xml: string): string { return [...xml.matchAll(/<w:t\b[^>]*>([\s
 function relTargetValid(value: string): boolean { try { const url = new URL(value); return (url.protocol === 'http:' || url.protocol === 'https:') && value.length <= 4000; } catch { return false; } }
 function nextRelId(rels: string): string { const ids = [...rels.matchAll(/Id=["']rId(\d+)["']/gi)].map((m) => Number(m[1])); return `rId${(ids.length ? Math.max(...ids) : 0) + 1}`; }
 function addRelationship(rels: string, target: string): { rels: string; id: string } {
-  const existing = [...rels.matchAll(/<Relationship\b([^>]*)>/gi)].find((m) => new RegExp(`\bType=["']${REL_TYPE.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}["']`, 'i').test(m[1]) && new RegExp(`\bTarget=["']${target.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}["']`, 'i').test(m[1]));
+  const existing = [...rels.matchAll(/<Relationship\b([^>]*)>/gi)].find((m) => new RegExp(`\\bType=["']${REL_TYPE.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}["']`, 'i').test(m[1]) && new RegExp(`\\bTarget=["']${target.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}["']`, 'i').test(m[1]));
   if (existing) return { rels, id: existing[1].match(/\bId=["']([^"']+)["']/i)?.[1] ?? nextRelId(rels) };
   const id = nextRelId(rels);
   const entry = `<Relationship Id="${id}" Type="${REL_TYPE}" Target="${encode(target)}" TargetMode="External"/>`;
-  return { rels: rels.includes('</Relationships>') ? rels.replace('</Relationships>', `${entry}</Relationships>`) : rels, id };
+  if (rels.includes('</Relationships>')) return { rels: rels.replace('</Relationships>', () => `${entry}</Relationships>`), id };
+  // Prva hiperveza u dokumentu bez relacija: dokument relacija se STVARA (prazan ili samozatvoreni korijen), inace
+  // bi `r:id` pokazivao na relaciju koje nema i Word bi paket proglasio oštećenim.
+  const selfClosing = rels.match(/<Relationships\b([^>]*?)\/>/i);
+  if (selfClosing) return { rels: rels.replace(selfClosing[0], () => `<Relationships${selfClosing[1]}>${entry}</Relationships>`), id };
+  return { rels: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${entry}</Relationships>`, id };
 }
 function updateRelationshipTarget(rels: string, id: string, target: string): string {
   return rels.replace(/<Relationship\b[^>]*>/gi, (tag) => {
-    if (!new RegExp(`\bId=["']${id.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}["']`, 'i').test(tag)) return tag;
-    return /\bTarget=["'][^"']*["']/i.test(tag) ? tag.replace(/(\bTarget=["'])[^"']*(["'])/i, `$1${encode(target)}$2`) : tag.replace(/\/>$/, ` Target="${encode(target)}"/>`);
+    if (!new RegExp(`\\bId=["']${id.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}["']`, 'i').test(tag)) return tag;
+    return /\bTarget=["'][^"']*["']/i.test(tag) ? tag.replace(/(\bTarget=["'])[^"']*(["'])/i, (_m, open: string, close: string) => `${open}${encode(target)}${close}`) : tag.replace(/\/>$/, () => ` Target="${encode(target)}"/>`);
   });
 }
 /**
@@ -121,7 +126,16 @@ function alreadyApplied(documentXml: string, rels: string, operation: LinkDoiFix
     const relation = linkId ? rels.match(new RegExp(`<Relationship\\b[^>]*\\bId=["']${escapeRegex(linkId)}["'][^>]*>`, 'i'))?.[0] : undefined;
     return !!operation.targetUrl && new RegExp(`<w:hyperlink\\b[^>]*>[^]*${escapeRegex(replacement)}[^]*</w:hyperlink>`, 'i').test(range.xml) && !!relation && new RegExp(`\\bTarget=["']${escapeRegex(operation.targetUrl)}["']`, 'i').test(relation);
   }
-  if (operation.action === 'remove-tracking') return operation.targetUrl ? text.includes(replacement) && !hasTracking(operation.targetUrl) : false;
+  if (operation.action === 'remove-tracking') {
+    if (!operation.targetUrl || hasTracking(operation.targetUrl)) return false;
+    // Vrijedi TRENUTNO stanje, ne ciljno: tekst jos nosi staru adresu ili relacija hiperveze jos pokazuje na adresu s
+    // pracenjem => nije primijenjeno (inace bi se uklanjanje preskocilo, a dokument ostao s parametrima pracenja).
+    if (operation.before !== replacement && text.includes(operation.before)) return false;
+    const hyperlinkId = range.xml.match(/<w:hyperlink\b[^>]*\br:id=["']([^"']+)["']/i)?.[1];
+    const current = hyperlinkId ? rels.match(new RegExp(`<Relationship\\b[^>]*\\bId=["']${escapeRegex(hyperlinkId)}["'][^>]*>`, 'i'))?.[0].match(/\bTarget=["']([^"']*)["']/i)?.[1] : undefined;
+    if (current && hasTracking(decode(current))) return false;
+    return text.includes(replacement);
+  }
   if (operation.action === 'remove-link-styling') return text.includes(operation.before) && !/<w:(?:color|u)\b/i.test(range.xml);
   return replacement === operation.before || text.includes(replacement);
 }
