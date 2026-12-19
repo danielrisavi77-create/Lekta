@@ -43,4 +43,21 @@ describe('katedra-pack: drift + korektnost', () => {
     const json = JSON.stringify(committedPack);
     expect(json).not.toMatch(/paragraphs|documentText|fileContent/i);
   });
+
+  it('izgled stranice: margine, poravnanje i shema brojeva prenose se samo kad ih pravila nose', () => {
+    const base = { unitId: 'x', profileLabel: 'X', status: 'verified', workTypes: ['graduate'] };
+    const profiles = [
+      { ...base, id: 'puni', rules: { margins: { top: 2.5, right: 2.5, bottom: 2.5, left: 3.5 }, justify: true, checkPageNumberScheme: true, checkPageNumberStartAtIntro: true } },
+      { ...base, id: 'od-uvoda', rules: { checkPageNumberStartAtIntro: true, checkPageNumberScheme: false } },
+      { ...base, id: 'djelomicno', rules: { margins: { top: 2.5, left: 3 }, justify: false } },
+    ] as unknown as Parameters<typeof buildKatedraPack>[0];
+    const pack = buildKatedraPack(profiles, [], {});
+    const byId = new Map(pack.profiles.map((p) => [p.id, p]));
+    expect(byId.get('puni')).toMatchObject({ margins: { top: 2.5, right: 2.5, bottom: 2.5, left: 3.5 }, justify: true, pageNumbering: 'rimski-pa-arapski' });
+    expect(byId.get('od-uvoda')?.pageNumbering).toBe('od-uvoda');
+    // Negativna kontrola: djelomicne margine i justify false ne postaju podatak.
+    expect(byId.get('djelomicno')).not.toHaveProperty('margins');
+    expect(byId.get('djelomicno')).not.toHaveProperty('justify');
+    expect(byId.get('djelomicno')).not.toHaveProperty('pageNumbering');
+  });
 });
