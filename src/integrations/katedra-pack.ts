@@ -181,7 +181,8 @@ export function buildKatedraPack(
         status: p.status,
         workTypes: p.workTypes,
         verifiedAt: p.verifiedAt,
-        citation: r.recommendedCitation,
+        // Popis dopustenih stilova nije jedan stil: Katedra tada ne bira, pa ga paket ne nosi.
+        citation: typeof r.recommendedCitation === 'string' ? r.recommendedCitation : undefined,
         wordMin: r.wordMin,
         wordMax: r.wordMax,
         pageMin: r.pageMin,

@@ -24,6 +24,13 @@ describe('rule-compiler faithfulness', () => {
     expect(compileEffectiveRules({ id: 'x', rules: {}, ruleEntries: [profile.ruleEntries![2]] }).elementCaptionRules).toEqual({ sourceRequired: true });
   });
 
+  it('opseg u karticama pod word-count postaje znakovi, ne rijeci (kbf, 2026-12-19)', () => {
+    const entry = { ruleId: 'r-w', checkId: 'word-count', value: { min: 25, unit: 'kartica' } };
+    expect(compileEffectiveRules({ id: 'k', rules: {}, ruleEntries: [entry] } as ThesisProfile)).toEqual({ charMin: 45000 });
+    // Negativna kontrola: bez jedinice vrijednost ostaje broj rijeci.
+    expect(compileEffectiveRules({ id: 'w', rules: {}, ruleEntries: [{ ...entry, value: { min: 25 } }] } as ThesisProfile)).toEqual({ wordMin: 25 });
+  });
+
   it('pravila za pisanje imaju svoje checkId-eve: znakovi, kljucne rijeci, sazetak, datum pristupa, stranica uz citat, izvor uz prikaz', () => {
     const profile: ThesisProfile = {
       id: 'demo-writing',
