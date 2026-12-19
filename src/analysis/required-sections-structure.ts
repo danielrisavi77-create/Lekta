@@ -1,5 +1,7 @@
 import { extractBodyParagraphs } from './typography-structure.ts';
 import { anchorTextOfXml } from '../repair/anchor-text.ts';
+// L1 (DAN-1629): normalizacija i matcher aliasa zive u zajednickoj jezgri, jedan izvor za .docx analizu i jezgru.
+import { matchesAlias, normalize, normalizedWithoutLeadingNumber } from '../core/text.ts';
 
 // Lokalna kopija iz heading-structure.ts: taj modul uvozi bez .ts nastavka pa ga Edge (Deno)
 // funkcija repair-docx ne moze ucitati (build-gate check:edge, TS2307).
@@ -80,12 +82,8 @@ const BUILTIN: Record<RequiredSectionKind, { label: string; aliases: string[] }>
   appendices: { label: 'Prilozi', aliases: ['prilozi', 'prilog', 'appendices', 'appendix', 'dodatak', 'dodaci', 'privitak'] },
 };
 
-function normalize(value: string): string {
-  return value.toLocaleLowerCase('hr-HR').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u2013\u2014]/g, '-').replace(/[^\p{L}\p{N}]+/gu, ' ').trim().replace(/\s+/g, ' ');
-}
-
-/**
- * JEDINI matcher naslova prema aliasima. Koriste ga i analiza i `missingRequiredSectionLabels`.
+/*
+ * `matchesAlias` (od L1 u src/core/text.ts, uvezen gore): JEDINI matcher naslova prema aliasima. Koriste ga i analiza i `missingRequiredSectionLabels`.
  *
  * Postoji jer je prva izvedba "jednog izvora istine" bila neistinita: izraz je bio PREPISAN na dva
  * mjesta, a analiza pomocnu funkciju nikad nije ni zvala. Dva prepisa se onda mogu razici a da to
@@ -94,11 +92,6 @@ function normalize(value: string): string {
  * Prima SIROV tekst, jer skidanje numeracije mora vidjeti interpunkciju (vidi
  * `normalizedWithoutLeadingNumber`).
  */
-function matchesAlias(rawText: string, normalizedAliases: readonly string[]): boolean {
-  const text = normalize(rawText);
-  const bare = normalizedWithoutLeadingNumber(rawText);
-  return normalizedAliases.some((alias) => text === alias || text.startsWith(`${alias} `) || bare === alias || bare.startsWith(`${alias} `));
-}
 
 /**
  * Gruba procjena "je li ovo naslov" iz SAMOG TEKSTA, bez XML-a.
@@ -164,7 +157,8 @@ function isHeading(xml: string, paragraph: ParagraphLike): boolean {
   return isHeadingParagraph({ text: paragraph.text, styleId, headingLevel: paragraph.headingLevel ?? null });
 }
 
-/**
+/*
+ * `normalizedWithoutLeadingNumber` (od L1 u src/core/text.ts, uvezen gore):
  * Naslov bez vodece numeracije ("1.", "1.2", "2)", "IV.").
  *
  * DVIJE ISPRAVKE 2026-08-31 (drugi krug pregleda), obje na mojoj prvoj izvedbi:
@@ -192,9 +186,6 @@ function isHeading(xml: string, paragraph: ParagraphLike): boolean {
  * koji ga vec ima. `hasExistingLabel` u fixeru to ne spasava, jer usporedjuje cijeli odlomak
  * doslovno.
  */
-function normalizedWithoutLeadingNumber(raw: string): string {
-  return normalize(raw.replace(/^(?:(?:Poglavlje|POGLAVLJE|Chapter|CHAPTER|Dio|DIO|Part|PART)\s+)?(?:[0-9]+(?:[.][0-9]+)*[.)]?|[IVXLCDM]+[.)]?|[A-ZČĆŽŠĐ][.)])\s+/, ''));
-}
 
 function defaultOrder(profile: RequiredSectionProfileEntry[] | undefined): RequiredSectionKind[] {
   const fromProfile = (profile ?? []).filter((x) => x.required !== false).map((x) => kindForKey(x.key ?? x.label)).filter((x): x is RequiredSectionKind => !!x);
