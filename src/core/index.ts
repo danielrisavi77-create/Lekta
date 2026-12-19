@@ -1,6 +1,8 @@
 // L1 (DAN-1629): javna vrata zajednicke jezgre. Bez OOXML-a, DOM-a, workera i Supabasea.
 export { runCore } from './report.ts';
 export { checkHeadings } from './headings.ts';
+export { proposeHeadingFix, applyBlockEdits, invertBlockEdits, blockTextsPreserved } from './heading-fix.ts';
+export type { CoreBlockEdit } from './heading-fix.ts';
 export { checkSections, aliasesOf } from './sections.ts';
 export { checkScope, bodyWords } from './scope.ts';
 export { checkContents, manualContents } from './contents.ts';
