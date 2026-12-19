@@ -1,7 +1,7 @@
 # LEKTA_BUILD_PIPELINE.md
 
-Izvedbeni pipeline: kako izgraditi sve iz [LEKTA_PRODUCT_ROADMAP.md](LEKTA_PRODUCT_ROADMAP.md)
-i [LEKTA_IMPLEMENTATION_BACKLOG.md](LEKTA_IMPLEMENTATION_BACKLOG.md), dio po dio.
+Izvedbeni pipeline: kako izgraditi sve iz [arhiva/LEKTA_PRODUCT_ROADMAP.md](arhiva/LEKTA_PRODUCT_ROADMAP.md)
+i [arhiva/LEKTA_IMPLEMENTATION_BACKLOG.md](arhiva/LEKTA_IMPLEMENTATION_BACKLOG.md), dio po dio.
 Datum: 2026-07-13. Status stupac se azurira kako koraci prolaze.
 
 ## 0. Pravila izvodjenja (vrijede za SVAKI korak)

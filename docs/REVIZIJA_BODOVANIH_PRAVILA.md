@@ -1,7 +1,7 @@
 ﻿# Revizija bodovanih pravila: sto alat mjeri i sto je ostalo
 
 Stanje 2026-08-24. Zaseban dokument, ne primopredaja sesije: opisuje `scripts/audit_scored_quotes.py`
-i redove nalaza koje proizvodi. Primopredaja je `docs/NASTAVAK_SLJEDECA_SESIJA.md`.
+i redove nalaza koje proizvodi. Primopredaja je `docs/arhiva/NASTAVAK_SLJEDECA_SESIJA.md`.
 
 Pokretanje: `npm run audit:scored-quotes`. NIJE u `npm run check` (cita PDF-ove, treba Python), ali
 OD 2026-08-23 JEST u obaveznom CI-ju: `.github/workflows/rule-claims.yml` regenerira artefakt i pada
