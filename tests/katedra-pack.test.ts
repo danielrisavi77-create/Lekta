@@ -104,5 +104,17 @@ describe('katedra-pack: drift + korektnost', () => {
     expect(byId.get('nacrt')).not.toHaveProperty('charMin');
     expect(byId.get('nacrt')).not.toHaveProperty('writing');
   });
+
+  it('citat u paketu je jedan stil ili nista, nikad popis (forenzika-diplomski, 2026-12-19)', () => {
+    const base = { unitId: 'x', profileLabel: 'X', status: 'verified', workTypes: ['graduate'] };
+    const profiles = [
+      { ...base, id: 'popis', rules: { recommendedCitation: ['apa', 'vancouver'] } },
+      { ...base, id: 'jedan', rules: { recommendedCitation: 'apa7' } },
+    ] as unknown as Parameters<typeof buildKatedraPack>[0];
+    const byId = new Map(buildKatedraPack(profiles, [], {}).profiles.map((p) => [p.id, p]));
+    expect(byId.get('popis')).not.toHaveProperty('citation');
+    // Negativna kontrola: jedan stil prolazi.
+    expect(byId.get('jedan')).toMatchObject({ citation: 'apa7' });
+  });
 });
 

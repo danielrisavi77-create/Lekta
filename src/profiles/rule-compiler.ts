@@ -173,6 +173,12 @@ function applyEntry(eff: EffectiveRules, entry: RuleEntry): boolean {
     case 'required-sections': eff.requiredSections = normalizeRequiredSections(value); return true;
     case 'reference-count': eff.minReferences = value; return true;
     case 'word-count':
+      // Opseg zapisan u karticama nije broj rijeci: 1 autorska kartica = 1800 znakova s razmacima.
+      if (value && typeof value === 'object' && value.unit === 'kartica') {
+        if (value.min != null) eff.charMin = value.min * 1800;
+        if (value.max != null) eff.charMax = value.max * 1800;
+        return true;
+      }
       if (value && typeof value === 'object') {
         if (value.min != null) eff.wordMin = value.min;
         if (value.max != null) eff.wordMax = value.max;
