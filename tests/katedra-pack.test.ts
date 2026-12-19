@@ -90,4 +90,19 @@ describe('katedra-pack: drift + korektnost', () => {
     // Negativna kontrola: nula, null, false, nepoznat polozaj i prazan jezik ne postaju pravilo.
     expect(byId.get('bez')).not.toHaveProperty('writing');
   });
+
+  it('paket nosi slozena pravila: potpisani ruleEntry ulazi, nacrt ne (2026-12-19)', () => {
+    const base = { unitId: 'x', profileLabel: 'X', status: 'verified', workTypes: ['graduate'], rules: { wordMin: 1000 } };
+    const profiles = [
+      { ...base, id: 'potpisano', ruleEntries: [{ ruleId: 'a', checkId: 'char-count', value: { min: 45000, max: 72000 }, status: 'verified' }, { ruleId: 'b', checkId: 'keywords', value: { min: 3, max: 5 }, status: 'verified' }] },
+      { ...base, id: 'nacrt', ruleEntries: [{ ruleId: 'a', checkId: 'char-count', value: { min: 45000, max: 72000 }, status: 'draft' }, { ruleId: 'b', checkId: 'keywords', value: { min: 3, max: 5 }, status: 'draft' }] },
+    ] as unknown as Parameters<typeof buildKatedraPack>[0];
+    const byId = new Map(buildKatedraPack(profiles, [], {}).profiles.map((p) => [p.id, p]));
+    expect(byId.get('potpisano')).toMatchObject({ wordMin: 1000, charMin: 45000, charMax: 72000, writing: { keywords: { min: 3, max: 5 } } });
+    // Negativna kontrola: nacrt ne smije doci do Katedre prije potpisa.
+    expect(byId.get('nacrt')).toMatchObject({ wordMin: 1000 });
+    expect(byId.get('nacrt')).not.toHaveProperty('charMin');
+    expect(byId.get('nacrt')).not.toHaveProperty('writing');
+  });
 });
+

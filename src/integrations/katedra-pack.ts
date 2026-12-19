@@ -9,6 +9,7 @@
  * i tests/katedra-pack.test.ts (drift guard), bez duplicirane logike.
  */
 import type { CatalogInstitution, VerifiedProfile } from '../profiles/profile-schema';
+import { compileEffectiveRules } from '../profiles/rule-compiler';
 
 export const KATEDRA_PACK_SCHEMA_VERSION = 1;
 
@@ -28,6 +29,9 @@ export interface KatedraPackProfile {
   wordMax?: number;
   pageMin?: number;
   pageMax?: number;
+  /** Opseg u znakovima s razmacima (rules.charMin/charMax), kad ga profil navodi tako. */
+  charMin?: number;
+  charMax?: number;
   minReferences?: number;
   font?: unknown;
   size?: unknown;
@@ -168,7 +172,8 @@ export function buildKatedraPack(
   const packProfiles: KatedraPackProfile[] = profiles
     .filter((p) => PACK_STATUSES.has(p.status))
     .map((p) => {
-      const r = (p.rules ?? {}) as Record<string, any>;
+      // Slozena pravila (rules + potpisani ruleEntries), isto sto analiza dobiva; nacrti ostaju inertni.
+      const r = compileEffectiveRules(p as never) as Record<string, any>;
       return clean({
         id: p.id,
         unitId: p.unitId,
@@ -181,6 +186,8 @@ export function buildKatedraPack(
         wordMax: r.wordMax,
         pageMin: r.pageMin,
         pageMax: r.pageMax,
+        charMin: r.charMin,
+        charMax: r.charMax,
         minReferences: r.minReferences,
         font: Array.isArray(r.font) ? r.font[0] : r.font,
         size: Array.isArray(r.size) ? r.size[0] : r.size,
