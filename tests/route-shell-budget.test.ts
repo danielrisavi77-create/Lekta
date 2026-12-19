@@ -143,7 +143,7 @@ describe('site chrome performance budget', () => {
   it('IZNIMKA JE STAZA, NE UZORAK: cjenik prolazi, ostatak `src/report` ne', () => {
     // Bez ove tvrdnje bi iznimka za `src/report/pricing.ts` mogla biti izvedena kao omeksan obrazac
     // (`src/report` vise nije zabranjen), i time otvoriti cijeli izvjestajni graf.
-    const dopusten = inspectRouteShellBudget({ jsGzipBytes: 0, cssGzipBytes: 0, inputPaths: ['src/report/pricing.ts'] });
+    const dopusten = inspectRouteShellBudget({ jsGzipBytes: 0, cssGzipBytes: 0, inputPaths: ['src/report/pricing.ts', 'src/report/work-types.ts'] });
     expect(dopusten).toEqual([]);
     const zabranjen = inspectRouteShellBudget({ jsGzipBytes: 0, cssGzipBytes: 0, inputPaths: ['src/report/repair-history.ts'] });
     expect(zabranjen.map((issue) => issue.kind)).toEqual(['forbidden-input']);
