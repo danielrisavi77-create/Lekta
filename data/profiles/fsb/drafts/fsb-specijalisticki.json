@@ -77,6 +77,42 @@
       "note": "Izvor nije PDF: sourcePage je lokator odjeljka, citat je podniz jednog odlomka teksta snimke. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika.",
       "autoFixable": true,
       "fixerId": "line-spacing-fixer"
+    },
+    {
+      "ruleId": "fsb-specijalisticki--keywords",
+      "checkId": "keywords",
+      "value": {
+        "max": 10
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fsb-obveze-specijalisticki-web",
+      "sourcePage": null,
+      "quote": "(do deset riječi) na hrvatskom i na engleskom jeziku",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Kljucne rijeci na hrvatskom i engleskom."
+    },
+    {
+      "ruleId": "fsb-specijalisticki--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Sažetak na hrvatskom i engleskom",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fsb-obveze-specijalisticki-web",
+      "sourcePage": null,
+      "quote": "SAŽETAK NA ENGLESKOM JEZIKU – najviše 1 stranica,",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Duljina je izrazena u stranicama (najviše 1 stranica za svaki sazetak), sto shema nema, pa je upisan samo bilingual."
     }
   ]
 }

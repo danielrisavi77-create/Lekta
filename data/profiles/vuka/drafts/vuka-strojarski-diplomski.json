@@ -236,6 +236,115 @@
       "note": "Draft. Odjelne upute Strojarskog odjela 2025. (authority general); Pravilnik o zavrsnom i diplomskom radu 2025 (vuka-pravilnik-zavrsni-diplomski-2025) cl. 9 st. 2 i cl. 10 st. 1 delegira oblik rada na Upute. Upute pokrivaju i zavrsni i diplomski ('Završni / diplomski rad'). Postojeci unos --margins (needs-recheck, mehanicki nalaz) NE diram; ispravna vrijednost u istom dokumentu: 'Margine 2,0 cm (desno, gore i dolje) i 2,5 cm (lijevo).' Numericko citiranje; literatura po redu navodenja u tekstu. Stil nije imenovan pa 'custom'. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
       "lastVerified": "2026-12-09",
       "verifiedHash": "d73de07034527be55b6b5c4a80422ed4d61844292ad0c4427d70474ae7fbf7f2"
+    },
+    {
+      "ruleId": "vuka-strojarski-diplomski--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vuka-strojarski-upute-2025",
+      "sourcePage": "PDF str. 2",
+      "quote": "ispod kojeg se navodi 3-5 keywords",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Isto za hrvatski sazetak: '3-5 ključni riječi' (redak je u PDF-u prelomljen)."
+    },
+    {
+      "ruleId": "vuka-strojarski-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Sažetak i Summary",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vuka-strojarski-upute-2025",
+      "sourcePage": "PDF str. 2",
+      "quote": "SUMMARY: kratki sadržaj i naslov rada (prijevod) na engleskom jeziku",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Hrvatski dio: 'SAŽETAK: kratki sažetak i naslov rada na hrvatskom jeziku'. Izvor ne navodi najvecu duljinu."
+    },
+    {
+      "ruleId": "vuka-strojarski-diplomski--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Položaj natpisa tablice",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vuka-strojarski-upute-2025",
+      "sourcePage": "PDF str. 4",
+      "quote": "Tablice se također centriraju i opisuju brojem i tekstom iznad tablice.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "vuka-strojarski-diplomski--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj natpisa slike",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vuka-strojarski-upute-2025",
+      "sourcePage": "PDF str. 4",
+      "quote": "Slike moraju biti jasne, te se centriraju i opisuju brojem i tekstom ispod slike.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "vuka-strojarski-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Broj literaturnog izvora uz tekst, tablicu i sliku",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vuka-strojarski-upute-2025",
+      "sourcePage": "PDF str. 4",
+      "quote": "U radu se kod navođenja teksta, tablica ili slika iz određenih literaturnih izvora, u uglatoj zagradi obavezno navodi broj literaturnog izvora",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "vuka-strojarski-diplomski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa (slike i tablice s interneta)",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vuka-strojarski-upute-2025",
+      "sourcePage": "PDF str. 8",
+      "quote": "u popisu slika i tablica treba navesti poveznicu i naznačiti datum pristupa",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izričito se odnosi na slike i tablice preuzete s interneta; za internetske izvore u literaturi primjer ima 'pristupljeno 15.4.2011.'."
     }
   ]
 }

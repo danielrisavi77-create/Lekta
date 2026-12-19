@@ -118,6 +118,78 @@
       "reviewedBy": null,
       "note": "Vrijednost spustena s \"ieee\" na \"custom\" 2026-08-29. Citat propisuje BROJCANO navodjenje u uglatim zagradama, a ne IEEE: IEEE je imenovan stil s vlastitim pravilima oblikovanja koja izvor nigdje ne navodi. Pretrazena su sva citljiva vrela svih 26 profila s tim tokenom; rijec \"IEEE\" pojavljuje se u tocno jednom, i to kao ime casopisa u primjeru literature (\"IEEE Trans. Ind. Electron.\"). Bodovno neutralno (izmjereno: ieee, vancouver i custom daju istu ocjenu, isti broj bodovanih provjera i isti nazivnik). Isti postupak kao FER 2c214fd7.",
       "verifiedHash": "4f819abbde5b58cb7d1bec3dc7bded339c406ee93bb83bdbf8aafb2a4937f31e"
+    },
+    {
+      "ruleId": "fsb-opci-akademski-rad--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Položaj natpisa tablice",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "fsb-upute-radovi-2020",
+      "sourcePage": "odjeljak Jednadžbe, tablice i slike",
+      "quote": "Naziv tablice piše se iznad tablice.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "fsb-opci-akademski-rad--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj natpisa slike",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "fsb-upute-radovi-2020",
+      "sourcePage": "odjeljak Jednadžbe, tablice i slike",
+      "quote": "Slike treba centrirati, naziv slike piše se ispod slike.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "fsb-opci-akademski-rad--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Literaturni navod u natpisu tablice i slike",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "fsb-upute-radovi-2020",
+      "sourcePage": "odjeljak Jednadžbe, tablice i slike",
+      "quote": "Svaka tablica u natpisu mora imati naznačen literaturni navod iz kojega je preuzeta.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Isto za slike: 'Svaka slika u potpisu mora imati naznačen literaturni navod iz kojega je preuzeta.'"
+    },
+    {
+      "ruleId": "fsb-opci-akademski-rad--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa internetskoj stranici",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "fsb-upute-radovi-2020",
+      "sourcePage": "odjeljak Literatura",
+      "quote": "(datum pristupa toj internet stranici)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: zahtjev proizlazi iz primjera navoda internetske stranice, ne iz zasebne odredbe."
     }
   ]
 }

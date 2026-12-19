@@ -373,6 +373,94 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "verifiedHash": "ab4812a811af3968d45b0d0c046beb9405ce8a47a6256cbc27c8fc9a583db07f"
+    },
+    {
+      "ruleId": "unizd-tko-diplomski--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Natpis tablice iznad tablice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-tko-upute-diplomski",
+      "sourcePage": "odjeljak 1.3.8. Popis tablica",
+      "quote": "Naslov tablice se piše iznad tablice.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-tko-diplomski--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpis ilustracije ispod ilustracije",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-tko-upute-diplomski",
+      "sourcePage": "odjeljak 1.3.9. Popis ilustracija",
+      "quote": "Naslov ilustracije piše se ispod ilustracije.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Ilustracije obuhvaćaju grafikone, crteže i slike."
+    },
+    {
+      "ruleId": "unizd-tko-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor ispod preuzete tablice ili slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-tko-upute-diplomski",
+      "sourcePage": "odjeljak 1.2. Izgled diplomskog rada",
+      "quote": "Ukoliko je tablica, grafikon, slika ili crtež preuzet iz drugih izvora, potrebno je navesti izvor ispod istih.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Vrijedi samo za prikaze preuzete iz drugih izvora; izvor ide ispod prikaza, font 10 pt."
+    },
+    {
+      "ruleId": "unizd-tko-diplomski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa mrežnom izvoru",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-tko-upute-diplomski",
+      "sourcePage": "odjeljak 1.3.6. Literatura, G. Dokumenti i materijali u elektroničkom obliku",
+      "quote": "U zagradama treba navesti datum nastanka (iza naslova) i datum pristupa mrežnoj stranici (na kraju).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-tko-diplomski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Broj stranice uz citat i parafrazu",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-tko-upute-diplomski",
+      "sourcePage": "odjeljak 1.3.6. Literatura",
+      "quote": "Broj stranice piše se bez obzira radi li se o parafrazi ili citatu.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Za dokumente crkvenoga učiteljstva umjesto stranice ide broj poglavlja dokumenta."
     }
   ],
   "generatedAt": "2026-07-17"

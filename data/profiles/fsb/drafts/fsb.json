@@ -216,6 +216,96 @@
         "note": "Draft. Fakultetske upute (FSB, uz Pravilnik o zavrsnim i diplomskim radovima 2018.), nedatirane; authority general. Postojece advisory unose iz katedarskih uputa (fsb-upute-radovi-2020) ne mijenjam. Ukupan broj stranica rada (ne samo tekstualni dio); nije naveden nacin brojenja. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
         "lastVerified": "2026-12-09",
         "verifiedHash": "a380abb3ecfb332ef0ed1b964a5eabdfd1c2a3056a2b9a9dfbf51c7698b2412b"
+      },
+      {
+        "ruleId": "fsb-diplomski--abstract-length",
+        "checkId": "abstract-length",
+        "value": {
+          "bilingual": true
+        },
+        "category": "scope",
+        "label": "Sažetak i ključne riječi i na engleskom",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fsb-upute-radovi-2021",
+        "sourcePage": "PDF str. 1",
+        "quote": "Obavezno treba napisati sažetak rada i ključne riječi (i na engleskom jeziku), popis kratica i oznaka s mjernim jedinicama, te popis slika i tablica.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Upute Katedre za preradu polimera, izdanje 2021. (izdanje 2020. nema dodatak 'i na engleskom jeziku'). Izvor ne navodi najvecu duljinu."
+      },
+      {
+        "ruleId": "fsb-diplomski--element-caption-rules-table",
+        "checkId": "element-caption-rules",
+        "value": {
+          "captionPosition": {
+            "table": "above"
+          }
+        },
+        "category": "format",
+        "label": "Položaj natpisa tablice",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fsb-upute-radovi-2021",
+        "sourcePage": "PDF str. 3",
+        "quote": "Naziv tablice piše se iznad tablice.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Upute Katedre za preradu polimera (seminarski, završni i diplomski)."
+      },
+      {
+        "ruleId": "fsb-diplomski--element-caption-rules-figure",
+        "checkId": "element-caption-rules",
+        "value": {
+          "captionPosition": {
+            "figure": "below"
+          }
+        },
+        "category": "format",
+        "label": "Položaj natpisa slike",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fsb-upute-radovi-2021",
+        "sourcePage": "PDF str. 3",
+        "quote": "Slike treba centrirati, naziv slike piše se ispod slike.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Upute Katedre za preradu polimera (seminarski, završni i diplomski)."
+      },
+      {
+        "ruleId": "fsb-diplomski--element-sources",
+        "checkId": "element-sources",
+        "value": true,
+        "category": "format",
+        "label": "Literaturni navod u natpisu tablice i slike",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fsb-upute-radovi-2021",
+        "sourcePage": "PDF str. 3",
+        "quote": "Svaka tablica u natpisu mora imati naznačen literaturni navod iz kojega je preuzeta.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Isto za slike: 'Svaka slika u potpisu mora imati naznačen literaturni navod iz kojega je preuzeta.'"
+      },
+      {
+        "ruleId": "fsb-diplomski--access-date",
+        "checkId": "access-date",
+        "value": true,
+        "category": "citation",
+        "label": "Datum pristupa internetskoj stranici",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fsb-upute-radovi-2021",
+        "sourcePage": "PDF str. 2",
+        "quote": "(datum pristupa toj internet stranici)",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: zahtjev proizlazi iz primjera navoda internetske stranice, ne iz zasebne odredbe."
       }
     ],
     "fsb-zavrsni": [
@@ -411,6 +501,96 @@
         "note": "Draft. Fakultetske upute (FSB, uz Pravilnik o zavrsnim i diplomskim radovima 2018.), nedatirane; authority general. Postojece advisory unose iz katedarskih uputa (fsb-upute-radovi-2020) ne mijenjam. Numericko citiranje u uglatim zagradama po redu pojavljivanja (u uputama: 'redni broj literature u uglatoj zagradi'); stil nije imenovan pa 'custom'. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
         "lastVerified": "2026-12-09",
         "verifiedHash": "9365480ef655570a5f884051c3c5579adf7275d8b8e015de938b1472cfad40f6"
+      },
+      {
+        "ruleId": "fsb-zavrsni--abstract-length",
+        "checkId": "abstract-length",
+        "value": {
+          "bilingual": true
+        },
+        "category": "scope",
+        "label": "Sažetak i ključne riječi i na engleskom",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fsb-upute-radovi-2021",
+        "sourcePage": "PDF str. 1",
+        "quote": "Obavezno treba napisati sažetak rada i ključne riječi (i na engleskom jeziku), popis kratica i oznaka s mjernim jedinicama, te popis slika i tablica.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Upute Katedre za preradu polimera, izdanje 2021. (izdanje 2020. nema dodatak 'i na engleskom jeziku'). Izvor ne navodi najvecu duljinu."
+      },
+      {
+        "ruleId": "fsb-zavrsni--element-caption-rules-table",
+        "checkId": "element-caption-rules",
+        "value": {
+          "captionPosition": {
+            "table": "above"
+          }
+        },
+        "category": "format",
+        "label": "Položaj natpisa tablice",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fsb-upute-radovi-2021",
+        "sourcePage": "PDF str. 3",
+        "quote": "Naziv tablice piše se iznad tablice.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Upute Katedre za preradu polimera (seminarski, završni i diplomski)."
+      },
+      {
+        "ruleId": "fsb-zavrsni--element-caption-rules-figure",
+        "checkId": "element-caption-rules",
+        "value": {
+          "captionPosition": {
+            "figure": "below"
+          }
+        },
+        "category": "format",
+        "label": "Položaj natpisa slike",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fsb-upute-radovi-2021",
+        "sourcePage": "PDF str. 3",
+        "quote": "Slike treba centrirati, naziv slike piše se ispod slike.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Upute Katedre za preradu polimera (seminarski, završni i diplomski)."
+      },
+      {
+        "ruleId": "fsb-zavrsni--element-sources",
+        "checkId": "element-sources",
+        "value": true,
+        "category": "format",
+        "label": "Literaturni navod u natpisu tablice i slike",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fsb-upute-radovi-2021",
+        "sourcePage": "PDF str. 3",
+        "quote": "Svaka tablica u natpisu mora imati naznačen literaturni navod iz kojega je preuzeta.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Isto za slike: 'Svaka slika u potpisu mora imati naznačen literaturni navod iz kojega je preuzeta.'"
+      },
+      {
+        "ruleId": "fsb-zavrsni--access-date",
+        "checkId": "access-date",
+        "value": true,
+        "category": "citation",
+        "label": "Datum pristupa internetskoj stranici",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fsb-upute-radovi-2021",
+        "sourcePage": "PDF str. 2",
+        "quote": "(datum pristupa toj internet stranici)",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: zahtjev proizlazi iz primjera navoda internetske stranice, ne iz zasebne odredbe."
       }
     ]
   },

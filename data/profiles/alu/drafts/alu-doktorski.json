@@ -155,6 +155,24 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "note": "Provjeriti čl. 35. st. 3., 41. i 46. pravilnika ALU iz 2025. i primjenu na pisani dio umjetničkog doktorata. DR.08 iz 2025. Korice, naslovne stranice i dvojni doktorat zahtijevaju zasebnu provjeru."
+    },
+    {
+      "ruleId": "alu-doktorski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Naslov, sažetak i ključne riječi na hrvatskom i engleskom",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "alu-pravilnik-doktorski-2025",
+      "sourcePage": null,
+      "quote": "Naslov, sažetak i ključne riječi doktorskoga rada moraju biti napisani na hrvatskom i na engleskom jeziku.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat iz OCR snimke (alu-pravilnik-doktorski-2025.snapshot-ocr.txt). Izvor ne navodi najvecu duljinu sazetka. Modalitet: \"moraju\". Lokator (nepotvrden): Članak 35. st. 2 (PDF str. 12)."
     }
   ]
 }

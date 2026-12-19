@@ -189,6 +189,103 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit"
+    },
+    {
+      "ruleId": "unin-tehnicki-zavrsni--abstract-length",
+      "checkId": "abstract-length",
+      "scope": "whole",
+      "value": {
+        "hrMax": 400,
+        "enMax": 400,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Duljina sažetka (najviše 400 riječi po jeziku)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unin-upute-radovi-2026",
+      "sourcePage": "Struktura rada, Sažetak",
+      "quote": "Sažetak se piše na hrvatskom i na engleskom jeziku. Sastoji se od maksimalno 400 riječi na svakom jeziku.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unin-tehnicki-zavrsni--keywords",
+      "checkId": "keywords",
+      "scope": "whole",
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi (3 do 5)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unin-upute-radovi-2026",
+      "sourcePage": "Struktura rada, Sažetak",
+      "quote": "Na kraju sažetka navodi se 3-5 ključnih riječi",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unin-tehnicki-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "scope": "whole",
+      "value": {
+        "captionPosition": {
+          "table": "below",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpisi: tablica i slika ispod",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unin-upute-radovi-2026",
+      "sourcePage": "Struktura rada, Rezultati",
+      "quote": "Naslov slike ili tablice piše se ispod slike odnosno tablice, a sadrži najneophodnije podatke za njezino razumijevanje.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unin-tehnicki-zavrsni--element-sources",
+      "checkId": "element-sources",
+      "scope": "whole",
+      "value": true,
+      "category": "format",
+      "label": "Izvor ispod preuzete tablice, grafikona ili slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unin-upute-radovi-2026",
+      "sourcePage": "Upute za tehničko oblikovanje, točka 8",
+      "quote": "Ako su tablica, grafikon, slika preuzeti iz drugih izvora, potrebno je navesti izvor ispod njih.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Vrijedi samo za preuzete prikaze."
+    },
+    {
+      "ruleId": "unin-tehnicki-zavrsni--quote-locator",
+      "checkId": "quote-locator",
+      "scope": "whole",
+      "value": true,
+      "category": "citation",
+      "label": "Broj stranice uz izravni citat",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unin-upute-radovi-2026",
+      "sourcePage": "Struktura rada, Stilovi citiranja",
+      "quote": "izravno navođenje – prepisuje se tekst autora bez ikakvih preinaka i označava se navodnim znakovima „“ uz obavezno navođenje točnog broja stranice preuzetog teksta.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor traži stranicu samo za izravno navođenje (doslovni citat), ne za parafrazu."
     }
   ],
   "generatedAt": "2026-07-03"

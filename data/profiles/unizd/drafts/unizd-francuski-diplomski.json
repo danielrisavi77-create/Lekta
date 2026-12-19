@@ -58,6 +58,44 @@
       "reviewedBy": null,
       "recommendedFixerId": "line-spacing-fixer",
       "verifiedHash": "dccc83080fcf15214f62b579113b5e386ce5b5c04c57547e0c0172d5039327fd"
+    },
+    {
+      "ruleId": "unizd-francuski-diplomski--char-count",
+      "checkId": "char-count",
+      "value": {
+        "min": 90000,
+        "max": 180000
+      },
+      "category": "scope",
+      "label": "Opseg rada (50 do 100 kartica)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-francuski-upute-2018",
+      "sourcePage": "Odjeljak III",
+      "quote": "Opseg diplomskoga rada iznosi od 50 do 100 kartica teksta. Kartica teksta iznosi 1800 znakova s razmacima.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; izvorni oblik: od 50 do 100 kartica (1 kartica = 1800 znakova s razmacima); izvor je za smjer nastavnicki"
+    },
+    {
+      "ruleId": "unizd-francuski-diplomski--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Broj kljucnih rijeci",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-francuski-upute-2018",
+      "sourcePage": "Odjeljak III",
+      "quote": "Sažetke na francuskome, hrvatskome i engleskome jeziku s 3-5 ključnih riječi.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
     }
   ]
 }

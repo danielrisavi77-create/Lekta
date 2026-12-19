@@ -153,6 +153,131 @@
       "verifiedHash": "53c20be9378118e342e08a10e7fa8d319624421ddf9a341317f6500a0a856c20",
       "autoFixable": true,
       "fixerId": "alignment-fixer"
+    },
+    {
+      "ruleId": "unizd-ucitelji-diplomski--page-count",
+      "checkId": "page-count",
+      "value": {
+        "min": 50,
+        "max": 80
+      },
+      "category": "scope",
+      "label": "Opseg (50 do 80 str.)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-ucitelji-pravila-2018",
+      "sourcePage": "Odjeljak \"Izgled diplomskog rada\"",
+      "quote": "Optimalan opseg rada je između 50 i 80 stranica (najmanje 40 kartica teksta).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet doslovno: \"Optimalan opseg\"."
+    },
+    {
+      "ruleId": "unizd-ucitelji-diplomski--char-count",
+      "checkId": "char-count",
+      "value": {
+        "min": 72000
+      },
+      "category": "scope",
+      "label": "Opseg (najmanje 40 kartica)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-ucitelji-pravila-2018",
+      "sourcePage": "Odjeljak \"Izgled diplomskog rada\"",
+      "quote": "Optimalan opseg rada je između 50 i 80 stranica (najmanje 40 kartica teksta).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvorni oblik: \"najmanje 40 kartica teksta\"; 40 x 1800 = 72000 (veličina kartice nije navedena u ovom izvoru; 1800 znakova je konvencija vala 2). Modalitet doslovno: \"Optimalan opseg ... (najmanje 40 kartica)\"."
+    },
+    {
+      "ruleId": "unizd-ucitelji-diplomski--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Natpis tablice iznad tablice",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-ucitelji-pravila-2018",
+      "sourcePage": "Odjeljak \"Popis tablica\"",
+      "quote": "Naslov tablice se piše iznad tablice.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-ucitelji-diplomski--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpis ilustracije ispod ilustracije",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-ucitelji-pravila-2018",
+      "sourcePage": "Odjeljak \"Popis ilustracija\"",
+      "quote": "Naslov ilustracije piše se ispod ilustracije.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Ilustracije obuhvaćaju grafikone, crteže i slike."
+    },
+    {
+      "ruleId": "unizd-ucitelji-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor ispod preuzete tablice ili slike",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-ucitelji-pravila-2018",
+      "sourcePage": "Odjeljak \"Izgled diplomskog rada\"",
+      "quote": "Ukoliko je tablica, grafikon, slika ili crtež preuzet iz drugih izvora, potrebno je navesti izvor ispod istih.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Vrijedi samo za preuzete prikaze; font izvora 10 pt."
+    },
+    {
+      "ruleId": "unizd-ucitelji-diplomski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Stranica uz citat",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-ucitelji-pravila-2018",
+      "sourcePage": "Odjeljak \"Literatura\"",
+      "quote": "Stoga je citiranja u tekstu potrebno potkrijepiti podacima o autoru, godini nastanka djela i stranicama s kojih se preuzima određena autorova ideja.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Odnosi se na preuzete ideje (citat i parafrazu), neovisno o sustavu citiranja."
+    },
+    {
+      "ruleId": "unizd-ucitelji-diplomski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa mrežnom izvoru",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-ucitelji-pravila-2018",
+      "sourcePage": "Odjeljak \"Literatura\", Elektronički izvori",
+      "quote": "Prezime, Ime autora (ako postoji). Godina. Naslov: podnaslov. Naziv časopisa ako postoji, Potpuna URL adresa (datum pristupa dokumentu)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Oblik reference za harvardski sustav; za sustav bilježaka izvor također navodi \"datum pristupa dokumentu\" (Jedinica s interneta)."
     }
   ]
 }

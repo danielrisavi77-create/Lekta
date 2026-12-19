@@ -321,6 +321,40 @@
       "verifiedHash": "415041489cbdd15af8ba1ede8c25cc26753dc3c9b0f162bc6cfb96e144b381e0",
       "modality": "directive",
       "note": "Citat je uvodna recenica cl. 4; stavke 4.1 do 4.7 su u sljedecim odlomcima (uvod: t. 4.2, glavni dio: t. 4.3, zakljucak: t. 4.4, popis literature: t. 4.5, sazetak na hrvatskom i engleskom jeziku: t. 4.6, prilozi samo ako ih ima: t. 4.7, izostavljeni iz vrijednosti). Vrijednost ne slijedi iz uvodne recenice sama, pa je za ljudski pregled. Struktura se grana, strojno nije provjerljiva. NEBODOVANO (odluka 6): citat je samo uvodna recenica cl. 4 i ne nosi vrijednost (popis sastavnica)."
+    },
+    {
+      "ruleId": "adu-snimanje-diplomski--char-count",
+      "checkId": "char-count",
+      "value": {
+        "min": 54000
+      },
+      "category": "scope",
+      "label": "Opseg pisanog dijela (najmanje 54000 znakova s razmacima)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "adu-pravilnik-snimanje-2024",
+      "sourcePage": "Prilog 1, cl. 1",
+      "quote": "najmanje 30 kartica (54000 znakova uključujući praznine) teksta",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvorni oblik: 30 kartica = 54000 znakova s razmacima. Ne racunaju se naslovne stranice, bilješke, popis literature, ilustracije i prilozi. Modalitet: \"mora sadržavati najmanje\"."
+    },
+    {
+      "ruleId": "adu-snimanje-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor citata, ilustracija i podataka",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "adu-pravilnik-snimanje-2024",
+      "sourcePage": "Prilog 1, cl. 4.3",
+      "quote": "Glavni dio rada podijeljen na poglavlja i potpoglavlja, s bilješkama i navođenjem izvora citata, ilustracija i podataka preuzetih iz literature.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet: \"Pisani dio diplomskog rada treba sadržavati\" (cl. 4). Izvor ne govori izricito o tablicama; navodi ilustracije."
     }
   ]
 }

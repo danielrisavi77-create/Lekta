@@ -100,6 +100,80 @@
       "reviewedBy": null,
       "recommendedFixerId": "alignment-fixer",
       "verifiedHash": "50853e52e68b8e3d18129054f2b4c376b925b64e91576f0c3e1f76a6377b6c2c"
+    },
+    {
+      "ruleId": "unidu-sestrinstvo-zavrsni--page-count",
+      "checkId": "page-count",
+      "value": {
+        "min": 30,
+        "max": 50
+      },
+      "category": "scope",
+      "label": "Opseg rada u stranicama (preporuka)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-sestrinstvo-preporuke",
+      "sourcePage": null,
+      "quote": "Preporučeni opseg rada je 30-50 stranica.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet: \"Preporučeni opseg\""
+    },
+    {
+      "ruleId": "unidu-sestrinstvo-zavrsni--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 500
+      },
+      "category": "scope",
+      "label": "Opseg sažetka (pregledni rad)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-sestrinstvo-preporuke",
+      "sourcePage": "Struktura i sadržaj, pregledni rad, 3. sažetak",
+      "quote": "Opseg sažetka je 300500 riječi.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. U izvoru je crtica izgubljena (\"300500\"), vjerojatno 300-500; upisana samo gornja granica; sažetak se navodi samo za pregledni rad, ne i za rad s provedenim istraživanjem"
+    },
+    {
+      "ruleId": "unidu-sestrinstvo-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpisi tablica i slika",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-sestrinstvo-preporuke",
+      "sourcePage": "Struktura i sadržaj, rad s istraživanjem, 6. rezultati",
+      "quote": "Naslov tablice piše se iznad nje, a opisi slika i crteža ispod njih.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unidu-sestrinstvo-zavrsni--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum preuzimanja mrežnog izvora",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-sestrinstvo-preporuke",
+      "sourcePage": "Prilog 3, navođenje literature s internetskih stranica",
+      "quote": "Datum preuzimanja sadržaja s interneta",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
     }
   ]
 }

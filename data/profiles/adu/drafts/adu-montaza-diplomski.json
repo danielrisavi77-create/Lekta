@@ -151,6 +151,59 @@
       "reviewedBy": "Daniel Risavi",
       "lastVerified": "2026-07-27",
       "confirmedVia": "ai-1pass-batch"
+    },
+    {
+      "ruleId": "adu-montaza-diplomski--page-count",
+      "checkId": "page-count",
+      "value": {
+        "min": 35,
+        "max": 50
+      },
+      "category": "scope",
+      "label": "Opseg pisanog diplomskog rada (35 do 50 stranica)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "adu-montaza-diplomski",
+      "sourcePage": "2.3 Opremanje pisanog diplomskog rada (str. 5)",
+      "quote": "Diplomski rad treba imati 35 do 50 stranica (najmanje 40.000 slovnih znakova), ne računajući sadržaj, popis literature i priloge.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor je Pravilnik 2018; izvor broji stranice bez sadrzaja, popisa literature i priloga. Modalitet: \"treba\"."
+    },
+    {
+      "ruleId": "adu-montaza-diplomski--char-count",
+      "checkId": "char-count",
+      "value": {
+        "min": 40000
+      },
+      "category": "scope",
+      "label": "Opseg pisanog diplomskog rada (najmanje 40.000 slovnih znakova)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "adu-montaza-diplomski",
+      "sourcePage": "2.3 Opremanje pisanog diplomskog rada (str. 5)",
+      "quote": "Diplomski rad treba imati 35 do 50 stranica (najmanje 40.000 slovnih znakova), ne računajući sadržaj, popis literature i priloge.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor ne kaže broje li se razmaci. Ne racunaju se sadrzaj, popis literature i prilozi."
+    },
+    {
+      "ruleId": "adu-montaza-diplomski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa mrežnom izvoru",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "adu-montaza-diplomski",
+      "sourcePage": "Prilog 2 - Upute za citiranje, d) www izvori",
+      "quote": "potpuna http adresa te datum pristupa dokumentu.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Pravilo je u Prilogu 2 (Upute za citiranje), a odjeljak 2.3 prepusta izbor stila (harvardski, APA) ili upute mentora; zato citation-style nije upisan."
     }
   ]
 }
