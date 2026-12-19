@@ -32,6 +32,11 @@ export interface KatedraPackProfile {
   font?: unknown;
   size?: unknown;
   spacing?: unknown;
+  /** Margine u cm iz rules.margins, samo kad su sve četiri strane broj. */
+  margins?: { top: number; right: number; bottom: number; left: number };
+  justify?: true;
+  /** Shema brojeva stranica: od Uvoda, ili rimski prije Uvoda i arapski od Uvoda. */
+  pageNumbering?: 'od-uvoda' | 'rimski-pa-arapski';
   sections?: string[];
   facts?: string[];
   manualChecks?: string[];
@@ -60,6 +65,20 @@ export interface KatedraPack {
 
 function trim<T>(arr: T[] | undefined, n: number): T[] | undefined {
   return Array.isArray(arr) ? arr.slice(0, n) : undefined;
+}
+
+function packMargins(m: unknown): KatedraPackProfile['margins'] {
+  if (!m || typeof m !== 'object') return undefined;
+  const r = m as Record<string, unknown>;
+  const sides = ['top', 'right', 'bottom', 'left'] as const;
+  if (!sides.every((s) => typeof r[s] === 'number' && Number.isFinite(r[s]))) return undefined;
+  return { top: r.top as number, right: r.right as number, bottom: r.bottom as number, left: r.left as number };
+}
+
+function packPageNumbering(r: Record<string, any>): KatedraPackProfile['pageNumbering'] {
+  if (r.checkPageNumberScheme === true) return 'rimski-pa-arapski';
+  if (r.checkPageNumberStartAtIntro === true) return 'od-uvoda';
+  return undefined;
 }
 
 function clean<T extends Record<string, unknown>>(o: T): T {
@@ -98,6 +117,9 @@ export function buildKatedraPack(
         font: Array.isArray(r.font) ? r.font[0] : r.font,
         size: Array.isArray(r.size) ? r.size[0] : r.size,
         spacing: r.spacing,
+        margins: packMargins(r.margins),
+        justify: r.justify === true ? true : undefined,
+        pageNumbering: packPageNumbering(r),
         sections: trim((r.requiredSections ?? []).map((s: any) => s.label), 12),
         facts: trim(p.facts, 8),
         manualChecks: trim(r.manualChecks, 8),
