@@ -42,10 +42,30 @@ export interface KatedraPackProfile {
   /** Naslovnica: obvezni retci (rules.titlePageRequirements bez mjesta i godine), raspored i obvezan mentor. */
   titlePage?: { lines?: string[]; typography?: string; mentorRequired?: true };
   sections?: string[];
+  /**
+   * Pravila za pisanje sadrzaja iz profila (ne forma dokumenta): kljucne rijeci, sazetak, dubina numeracije
+   * naslova, stranica uz citat, datum pristupa mreznom izvoru, izvor uz prikaz, jezik rada, pravne fusnote,
+   * brojanje fusnota u opsegu i polozaj natpisa. Samo polja koja profil stvarno navodi.
+   */
+  writing?: KatedraPackWriting;
   facts?: string[];
   manualChecks?: string[];
   submissionFacts?: string[];
   sources?: Array<{ t: string; u: string }>;
+}
+
+export interface KatedraPackWriting {
+  keywords?: { min?: number; max?: number };
+  abstractMaxWords?: { hr?: number; en?: number };
+  bilingualAbstract?: true;
+  headingMaxLevel?: number;
+  quoteLocator?: true;
+  accessDate?: true;
+  displaySources?: true;
+  language?: string;
+  legalFootnotes?: true;
+  footnotesInWordCount?: true;
+  captions?: { table?: 'above' | 'below'; figure?: 'above' | 'below' };
 }
 
 export interface KatedraPackUnit {
@@ -103,6 +123,32 @@ function packTitlePage(r: Record<string, any>): KatedraPackProfile['titlePage'] 
   return Object.keys(out).length ? out : undefined;
 }
 
+const posInt = (v: unknown): number | undefined => (typeof v === 'number' && Number.isInteger(v) && v > 0 ? v : undefined);
+const position = (v: unknown): 'above' | 'below' | undefined => (v === 'above' || v === 'below' ? v : undefined);
+
+/** Pravila za pisanje sadrzaja (vidi KatedraPackProfile.writing); undefined kad profil nijedno ne navodi. */
+export function packWriting(r: Record<string, any>): KatedraPackWriting | undefined {
+  const keywords = clean({ min: posInt(r.keywordMin), max: posInt(r.keywordMax) });
+  const abstract = clean({ hr: posInt(r.abstractMaxWordsHr ?? r.abstractMaxWords), en: posInt(r.abstractMaxWordsEn) });
+  const captionRules = r.elementCaptionRules?.captionPosition ?? {};
+  const captions = clean({ table: position(captionRules.table), figure: position(captionRules.figure) });
+  const headingMax = posInt(r.maxDecimalLevels) ?? posInt(r.headingRules?.maxLevel);
+  const out = clean({
+    keywords: Object.keys(keywords).length ? keywords : undefined,
+    abstractMaxWords: Object.keys(abstract).length ? abstract : undefined,
+    bilingualAbstract: r.requireBilingualAbstracts === true ? (true as const) : undefined,
+    headingMaxLevel: headingMax,
+    quoteLocator: r.quoteLocatorRequired === true ? (true as const) : undefined,
+    accessDate: r.accessDate === true ? (true as const) : undefined,
+    displaySources: r.requireElementSources === true ? (true as const) : undefined,
+    language: typeof r.documentLanguage === 'string' && r.documentLanguage ? r.documentLanguage : undefined,
+    legalFootnotes: r.legalFootnoteProfile === true ? (true as const) : undefined,
+    footnotesInWordCount: typeof r.wordCountMode === 'string' && /footnote/.test(r.wordCountMode) ? (true as const) : undefined,
+    captions: Object.keys(captions).length ? captions : undefined,
+  });
+  return Object.keys(out).length ? (out as KatedraPackWriting) : undefined;
+}
+
 function clean<T extends Record<string, unknown>>(o: T): T {
   return Object.fromEntries(
     Object.entries(o).filter(([, v]) => v !== undefined && v !== null && !(Array.isArray(v) && v.length === 0)),
@@ -145,6 +191,7 @@ export function buildKatedraPack(
         footnoteSize: packFootnoteSize(r.footnoteSize),
         titlePage: packTitlePage(r),
         sections: trim((r.requiredSections ?? []).map((s: any) => s.label), 12),
+        writing: packWriting(r),
         facts: trim(p.facts, 8),
         manualChecks: trim(r.manualChecks, 8),
         submissionFacts: trim(p.submissionFacts, 4),
