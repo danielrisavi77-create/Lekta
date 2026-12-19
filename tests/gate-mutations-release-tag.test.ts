@@ -65,6 +65,29 @@ describe('mutacije: oznaka izdanja', () => {
     const m = mutiraj('          persist-credentials: false\n', '');
     expect(releaseTagWorkflowProblems(m)).toEqual(['checkout sprema vjerodajnice']);
   });
+
+  it('paketi pravila bez uploada kao asset releasea obaraju gard (L3)', () => {
+    const m = mutiraj(/\n {10}gh release upload "\$TAG"[^\n]*/, '');
+    expect(releaseTagWorkflowProblems(m)).toEqual(['nema faze upload']);
+  });
+
+  it('paketi s vrha mastera umjesto oznacenog commita obaraju gard (L3)', () => {
+    const m = mutiraj('git worktree add --detach "$RUNNER_TEMP/izvor" "$SHA"', 'git worktree add --detach "$RUNNER_TEMP/izvor" origin/master');
+    expect(releaseTagWorkflowProblems(m)).toEqual(['nema faze paketi']);
+  });
+
+  it('paketi pravila i kad plan ne da tag obaraju gard (L3)', () => {
+    const m = mutiraj(/(- name: Paketi pravila uz izdanje\n {8})if: steps\.plan\.outputs\.tag != ''\n {8}/, '$1');
+    expect(releaseTagWorkflowProblems(m)).toEqual(['paketi pravila se objavljuju i kad plan ne da tag']);
+  });
+
+  it('paketi pravila prije stvaranja releasea obaraju gard (L3)', () => {
+    const block = SOURCE.slice(SOURCE.indexOf('      # L3 (DAN-1630)'));
+    const bez = SOURCE.replace(block, '');
+    const m = bez.replace('      - name: Oznaka i release\n', `${block.trimEnd()}\n\n      - name: Oznaka i release\n`);
+    expect(m).not.toBe(SOURCE);
+    expect(releaseTagWorkflowProblems(m)).toEqual(['faza paketi dolazi prije prethodne', 'faza upload dolazi prije prethodne']);
+  });
 });
 
 describe('mutacije: svjezina docs/STANJE.md', () => {

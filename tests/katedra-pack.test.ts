@@ -73,4 +73,21 @@ describe('katedra-pack: drift + korektnost', () => {
     expect(byId.get('bez')).not.toHaveProperty('footnoteSize');
     expect(byId.get('bez')).not.toHaveProperty('titlePage');
   });
+
+  it('pravila za pisanje: kljucne rijeci, sazetak, naslovi, citat, prikazi i natpisi prenose se samo kad ih profil navodi', () => {
+    const base = { unitId: 'x', profileLabel: 'X', status: 'verified', workTypes: ['graduate'] };
+    const profiles = [
+      { ...base, id: 'puno', rules: { keywordMin: 3, keywordMax: 5, abstractMaxWordsHr: 300, abstractMaxWordsEn: 300, requireBilingualAbstracts: true, maxDecimalLevels: 4, quoteLocatorRequired: true, accessDate: true, requireElementSources: true, documentLanguage: 'en', legalFootnoteProfile: true, wordCountMode: 'fpzg-main-plus-footnotes', elementCaptionRules: { captionPosition: { table: 'above', figure: 'below' } } } },
+      { ...base, id: 'naslovi', rules: { headingRules: { maxLevel: 3 }, abstractMaxWords: 1000 } },
+      { ...base, id: 'bez', rules: { keywordMin: 0, abstractMaxWordsEn: null, quoteLocatorRequired: false, elementCaptionRules: { captionPosition: { table: 'iznad' } }, documentLanguage: '' } },
+    ] as unknown as Parameters<typeof buildKatedraPack>[0];
+    const byId = new Map(buildKatedraPack(profiles, [], {}).profiles.map((p) => [p.id, p]));
+    expect(byId.get('puno')?.writing).toEqual({
+      keywords: { min: 3, max: 5 }, abstractMaxWords: { hr: 300, en: 300 }, bilingualAbstract: true, headingMaxLevel: 4, quoteLocator: true,
+      accessDate: true, displaySources: true, language: 'en', legalFootnotes: true, footnotesInWordCount: true, captions: { table: 'above', figure: 'below' },
+    });
+    expect(byId.get('naslovi')?.writing).toEqual({ abstractMaxWords: { hr: 1000 }, headingMaxLevel: 3 });
+    // Negativna kontrola: nula, null, false, nepoznat polozaj i prazan jezik ne postaju pravilo.
+    expect(byId.get('bez')).not.toHaveProperty('writing');
+  });
 });
