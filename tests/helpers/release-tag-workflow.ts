@@ -5,7 +5,9 @@
  *   3. job se vrti samo na USPJESAN `check` iz pusha u master ili na vlasnikov dispatch;
  *   4. prije plana: commit na origin/master, zeleni `check` run iz pusha na tom SHA-u, i commit je
  *      potomak zadnjeg taga; plan racuna scripts/release-tag.mjs, a tag ide samo kad plan da tag;
- *   5. checkout bez spremljenih vjerodajnica.
+ *   5. checkout bez spremljenih vjerodajnica;
+ *   6. paketi pravila (L3, scripts/rule-packages.mjs nad OZNACENIM commitom) i njihov upload kao
+ *      asset releasea dolaze NAKON stvaranja releasea i samo kad plan da tag.
  * Baseline je u tests/release-tag.test.ts, mutacije u tests/gate-mutations-release-tag.test.ts.
  */
 import { join } from 'node:path';
@@ -27,6 +29,9 @@ const PHASES: { id: string; test: (run: string) => boolean }[] = [
   { id: 'potomak', test: (r) => /\bgit merge-base --is-ancestor "\$last" "\$SHA"/.test(r) },
   { id: 'plan', test: (r) => /\bnode scripts\/release-tag\.mjs plan --sha "\$SHA"/.test(r) },
   { id: 'tag', test: (r) => /\bgh api -X POST "repos\/\$REPO\/git\/refs"/.test(r) },
+  { id: 'release', test: (r) => /\bgh api -X POST "repos\/\$REPO\/releases"/.test(r) },
+  { id: 'paketi', test: (r) => /\bgit worktree add --detach "\$RUNNER_TEMP\/izvor" "\$SHA"/.test(r) && /\bnode scripts\/rule-packages\.mjs --lekta "\$RUNNER_TEMP\/izvor"/.test(r) && /--commit "\$SHA"/.test(r) },
+  { id: 'upload', test: (r) => /\bgh release upload "\$TAG"[^\n]*paketi\.tar\.gz[^\n]*manifest\.json/.test(r) },
 ];
 
 function flat(s: string | undefined): string {
@@ -70,6 +75,7 @@ export function releaseTagWorkflowProblems(text: string): string[] {
   const runs = steps.map((s) => s.run ?? '');
   let last = -1;
   for (const phase of PHASES) {
+    // Faza je KORAK; release i tag dijele korak, pa "prije prethodne" znaci raniji korak.
     const at = runs.findIndex((r) => phase.test(r));
     if (at < 0) { out.push(`nema faze ${phase.id}`); continue; }
     if (at < last) out.push(`faza ${phase.id} dolazi prije prethodne`);
@@ -77,5 +83,7 @@ export function releaseTagWorkflowProblems(text: string): string[] {
   }
   const tagStep = steps.find((s) => PHASES[4].test(s.run ?? ''));
   if (tagStep && flat(tagStep.if) !== "steps.plan.outputs.tag != ''") out.push('tag se stavlja i kad plan ne da tag');
+  const packStep = steps.find((s) => PHASES[6].test(s.run ?? ''));
+  if (packStep && flat(packStep.if) !== "steps.plan.outputs.tag != ''") out.push('paketi pravila se objavljuju i kad plan ne da tag');
   return out;
 }
