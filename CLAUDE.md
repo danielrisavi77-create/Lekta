@@ -83,7 +83,8 @@ vlasnik po datoteci). Citanje se smije preklapati, pisanje nikad.
 - Glavna sesija koordinira: dijeli posao, salje briefove i cita izvjestaje; sama ne pise kod koji
   podagent moze napisati.
 - Pregled diffa: Opus samo za zasticene putanje iz tablice, inace jedan Sonnet pregled ili nijedan
-  za docs. Pregled drugog providera je opcionalan (odluka vlasnika 2026-11-21); nalaz je advisory.
+  za docs. Pregled drugog providera nije pravilo (odluka vlasnika 2026-12-19): nije obvezan ni za jednu stazu i nijedan
+  PR ga ne ceka. Kad se ipak trazi, nalaz je advisory.
 - Broj lokalnih pisaca ide po slobodnom RAM-u (`node scripts/gate-preflight.mjs --check-only`):
   ispod 2 GB stani; tezak posao (vitest, tsc, build, playwright) uvijek kroz
   `node scripts/with-gate-lock.mjs`, jedan odjednom. Cloud pisci nemaju to ogranicenje.
