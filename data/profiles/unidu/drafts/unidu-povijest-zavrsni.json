@@ -127,6 +127,56 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit"
+    },
+    {
+      "ruleId": "unidu-povijest-zavrsni--element-caption-table",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Naslov tablice iznad tablice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-povijest-upute",
+      "sourcePage": "Slike, ilustracije, tablice i grafikoni u zavrsnom radu (str. 5)",
+      "quote": "Redni broj i naslov tablice ili grafikona navodi se iznad tablice/grafikona",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Odvojen unos od slike (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno."
+    },
+    {
+      "ruleId": "unidu-povijest-zavrsni--element-caption-figure",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Naslov slike ispod slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-povijest-upute",
+      "sourcePage": "Slike, ilustracije, tablice i grafikoni u zavrsnom radu (str. 5)",
+      "quote": "Naslov mora ukratko sadržavati odgovor na pitanja što se ilustracijom želi pokazati a navodi se ispod slike/ilustracije.",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Odvojen unos od tablice (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno."
     }
   ],
   "generatedAt": "2026-07-02"

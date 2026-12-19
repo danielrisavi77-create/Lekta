@@ -152,6 +152,77 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit"
+    },
+    {
+      "ruleId": "unidu-umjetnost-diplomski--citation-style",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "citation-style",
+      "value": "chicago-notes",
+      "category": "citation",
+      "label": "Stil citiranja (fusnotni)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-umjetnost-naputak",
+      "sourcePage": "Naputak, §III Upute za navodjenje bibliografskih i drugih izvora (str. 6)",
+      "quote": "Ovaj nastavni materijal temelji se na fusnotnom stilu citiranja",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Izvor kaze 'temelji se na' (nastavni materijal), ne imperativ; modalitet mora odrediti covjek. Popis literature u istom dokumentu koristi oblik s godinom u zagradi (npr. Wouters 2005a), vidi izvjestaj; izvor kaze fusnotni stil citiranja; TUMACENJE kao chicago-notes; vlasnik odlucuje."
+    },
+    {
+      "ruleId": "unidu-umjetnost-diplomski--element-caption-figure",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Redni broj i opis slike ispod slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-umjetnost-naputak",
+      "sourcePage": "Naputak, §II.II Tehnicko uredjivanje (str. 6)",
+      "quote": "Redni broj i opis piše se ispod svake slike",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Odvojen unos od tablice (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno."
+    },
+    {
+      "ruleId": "unidu-umjetnost-diplomski--element-caption-table",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Numeracija i opis tablice iznad tablice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-umjetnost-naputak",
+      "sourcePage": "Naputak, §II.II Tehnicko uredjivanje (str. 6)",
+      "quote": "Svaka tablica u radu treba biti numerirana i opisana, što se piše iznad tablice",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Odvojen unos od slike (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno."
     }
   ],
   "generatedAt": "2026-07-02"

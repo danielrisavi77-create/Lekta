@@ -198,6 +198,28 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "verifiedHash": "ed6e125afc5e09361c02188e6cf923a27314db94e7c96b6b788d09ef85a8abb8"
+    },
+    {
+      "ruleId": "ffri-germanistika-diplomski--page-count",
+      "scope": "whole",
+      "checkId": "page-count",
+      "value": {
+        "min": 40,
+        "max": 60
+      },
+      "category": "scope",
+      "label": "Opseg rada (stranice)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffri-germanistika-leitfaden-2018",
+      "sourcePage": "S. 16, odjeljak 3.1 Umfang der schriftlichen Arbeiten",
+      "quote": "Master-Arbeiten: 40-60 Seiten",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
     }
   ]
 }

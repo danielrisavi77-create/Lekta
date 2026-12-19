@@ -174,6 +174,53 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit"
+    },
+    {
+      "ruleId": "unidu-komunikologija-diplomski--page-count",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "page-count",
+      "value": {
+        "min": 50,
+        "max": 70
+      },
+      "category": "scope",
+      "label": "Opseg diplomskog rada (50 do 70 stranica)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-komunikologija-upute-2025",
+      "sourcePage": "Upute, §4 Opseg diplomskog rada (str. 6)",
+      "quote": "preporuča se opseg od 50 do 70 stranica",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Izvor kaze 'preporuca se' (preporuka, ne imperativ): modalitet mora odrediti covjek. U opseg nisu ukljuceni popisi literature, tablica, slika i priloga te sazetci."
+    },
+    {
+      "ruleId": "unidu-komunikologija-diplomski--heading-rules",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "heading-rules",
+      "value": {
+        "maxLevel": 4
+      },
+      "category": "structure",
+      "label": "Numeracija naslova do cetiri razine",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-komunikologija-upute-2025",
+      "sourcePage": "Upute, §3 Sadrzaj i struktura, Ad. 3 (str. 4)",
+      "quote": "označavaju (arapskim) brojevima i decimalno (najviše do četiri jedinice)",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika."
     }
   ],
   "generatedAt": "2026-07-02"

@@ -135,6 +135,26 @@
       "reviewedBy": null,
       "recommendedFixerId": "line-spacing-fixer",
       "verifiedHash": "725a5fda8628067c100a56419ac8a6f33bbdaf8a0d052fad3752540f1aa8f376"
+    },
+    {
+      "ruleId": "unizd-arheologija-diplomski--heading-rules",
+      "checkId": "heading-rules",
+      "value": {
+        "maxLevel": 3
+      },
+      "category": "structure",
+      "label": "Dubina numeracije naslova",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-arheologija-pravilnik-diplomski-2016",
+      "sourcePage": "Članak 7 (Izgled diplomskog rada)",
+      "quote": "Pojedini dijelovi rada navode se u Sadržaju i izlažu u radu po poglavljima (1, 2, 3 itd.) i podpoglavljima (1.1., 1.2., 1.1.1. itd.).",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
     }
   ]
 }
