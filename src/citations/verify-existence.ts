@@ -14,6 +14,7 @@
  */
 import { parseAuthors, type CitationInput } from '../tools/citation.ts';
 import { normalize } from '../utils/helpers.ts';
+import { getNetworkTransport } from '../config/network.ts';
 
 export type ExistenceVerdict = 'found' | 'weak' | 'not-found' | 'not-indexed' | 'unchecked';
 
@@ -238,7 +239,7 @@ export interface VerifyOptions {
 /** Provjeri jednu referencu. DOI -> works/<doi> (200 found / 404 not-found); inace bibliografski upit.
  *  Mrezna greska/abort -> 'unchecked' (nikad lazna sigurnost). */
 export async function verifyReference(inp: Partial<CitationInput>, opts: VerifyOptions = {}): Promise<ExistenceResult> {
-  const fetchImpl = opts.fetchImpl || (globalThis.fetch as unknown as FetchImpl);
+  const fetchImpl = opts.fetchImpl || (getNetworkTransport('crossref-existence') as unknown as FetchImpl | null);
   if (!fetchImpl) return { verdict: 'unchecked' };
   const headers = { Accept: 'application/json' };
 
