@@ -25,12 +25,14 @@ export interface CitationStyleFinding {
    * `value-mismatch`: oba su kanonska, a razlicita.
    * `not-applied`: tvrdnja postoji, a motor nema `recommendedCitation`, pa radi na korisnikovu
    *   zatecenom odabiru stila umjesto na onome sto izvor navodi.
+   * `pending`: tvrdnja je jos nacrt (status `draft`), pa je motor po konstrukciji ne primjenjuje;
+   *   nije raskorak nego posao koji ceka ljudski potpis, zato nema ratchet.
    * `unbacked`: motor IMA `recommendedCitation`, a nijednu tvrdnju o stilu profil ne nosi. Ta
    *   vrijednost bira citatni motor koji stvarno analizira studentov rad, a nijedan izvor je ne
    *   propisuje. Jedina je vrsta koja se racuna iz ODSUTNOSTI tvrdnje, pa ju je rani `return []`
    *   strukturno skrivao: profil bez ijednog `citation-style` unosa nije proizvodio nijedan redak.
    */
-  kind: 'non-canonical-token' | 'value-mismatch' | 'not-applied' | 'unbacked';
+  kind: 'non-canonical-token' | 'value-mismatch' | 'not-applied' | 'unbacked' | 'pending';
   claimValue: unknown;
   liveValue: unknown;
   scored: boolean;
@@ -94,6 +96,10 @@ function citationFindings(profile: ThesisProfile, sources: SourceEntry[]): Citat
     };
     if (!isCanonicalToken(entry.value) && entry.value !== 'custom') {
       out.push({ ...base, kind: 'non-canonical-token' });
+      continue;
+    }
+    if (entry.status === 'draft') {
+      out.push({ ...base, kind: 'pending' });
       continue;
     }
     if (live == null) out.push({ ...base, kind: 'not-applied' });

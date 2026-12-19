@@ -144,6 +144,16 @@ describe('scored-value-drift: artefakt je u koraku s podacima', () => {
     expect(withEntries).toBeGreaterThan(300);
   });
 
+  it('nacrt stila je pending, ne not-applied; potpisana tvrdnja bez motora ostaje not-applied (2026-12-20)', () => {
+    const mk = (status: string) => ({ id: `p-${status}`, unitId: 'x', rules: {}, ruleEntries: [
+      { ruleId: 'c', checkId: 'citation-style', value: 'apa7', status },
+    ] }) as unknown as Parameters<typeof buildScoredValueDrift>[0][number];
+    const kinds = (status: string) => buildScoredValueDrift([mk(status)], []).citationStyle.map((c) => c.kind);
+    expect(kinds('draft')).toEqual(['pending']);
+    // Negativna kontrola: isti unos sa statusom advisory nije nacrt, pa raskorak ostaje vidljiv.
+    expect(kinds('advisory')).toEqual(['not-applied']);
+  });
+
   it('ratchet: nijedna vrsta nalaza ne smije narasti', () => {
     const counts = (baked as { counts: Record<string, number> }).counts;
     for (const [kind, cap] of Object.entries(RATCHET)) {

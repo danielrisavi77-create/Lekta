@@ -6,6 +6,7 @@
     "citation:not-applied": 10,
     "citation:non-canonical-token": 2,
     "citation:unbacked": 86,
+    "citation:pending": 9,
     "profilesDemoted": 0
   },
   "demotedByProfile": {},
@@ -282,6 +283,36 @@
       "sourcePage": null
     },
     {
+      "profileId": "unidu-ekonomija-zavrsni",
+      "ruleId": "unidu-ekonomija-zavrsni--citation-style",
+      "claimValue": "harvard",
+      "liveValue": "harvard",
+      "scored": false,
+      "sourceId": "unidu-ekonomija-prirucnik-2024",
+      "sourcePage": "Prirucnik, Kako citirati koristene izvore i napraviti popis literature? (str. 12)",
+      "kind": "pending"
+    },
+    {
+      "profileId": "unidu-ekonomija-diplomski",
+      "ruleId": "unidu-ekonomija-diplomski--citation-style",
+      "claimValue": "harvard",
+      "liveValue": "harvard",
+      "scored": false,
+      "sourceId": "unidu-ekonomija-prirucnik-2024",
+      "sourcePage": "Prirucnik, Kako citirati koristene izvore i napraviti popis literature? (str. 12)",
+      "kind": "pending"
+    },
+    {
+      "profileId": "unidu-umjetnost-diplomski",
+      "ruleId": "unidu-umjetnost-diplomski--citation-style",
+      "claimValue": "chicago-notes",
+      "liveValue": "chicago-notes",
+      "scored": false,
+      "sourceId": "unidu-umjetnost-naputak",
+      "sourcePage": "Naputak, §III Upute za navodjenje bibliografskih i drugih izvora (str. 6)",
+      "kind": "pending"
+    },
+    {
       "profileId": "medri-medicina-diplomski",
       "ruleId": null,
       "kind": "unbacked",
@@ -422,6 +453,16 @@
       "sourcePage": null
     },
     {
+      "profileId": "ffri-psihologija-diplomski",
+      "ruleId": "ffri-psihologija-diplomski--citation-style",
+      "claimValue": "apa7",
+      "liveValue": "apa7",
+      "scored": false,
+      "sourceId": "ffri-psihologija-brosura-2022",
+      "sourcePage": "str. 10, odjeljak 6.3.5 Literatura",
+      "kind": "pending"
+    },
+    {
       "profileId": "ffri-povum-zavrsni",
       "ruleId": null,
       "kind": "unbacked",
@@ -490,6 +531,26 @@
       "scored": false,
       "sourceId": null,
       "sourcePage": null
+    },
+    {
+      "profileId": "ffos-psihologija-zavrsni",
+      "ruleId": "ffos-psihologija-zavrsni--citation-style",
+      "claimValue": "apa7",
+      "liveValue": "apa7",
+      "scored": false,
+      "sourceId": "ffos-psihologija-zavrsni-2014",
+      "sourcePage": "PDF str. 2, odjeljak \"Rad\"",
+      "kind": "pending"
+    },
+    {
+      "profileId": "ffos-psihologija-diplomski",
+      "ruleId": "ffos-psihologija-diplomski--citation-style",
+      "claimValue": "apa7",
+      "liveValue": "apa7",
+      "scored": false,
+      "sourceId": "ffos-psihologija-diplomski-2015",
+      "sourcePage": "PDF str. 1, uvodni dio uputa",
+      "kind": "pending"
     },
     {
       "profileId": "ffos-informatologija-zavrsni",
@@ -710,6 +771,16 @@
       "scored": false,
       "sourceId": null,
       "sourcePage": null
+    },
+    {
+      "profileId": "unidu-umjetnost-zavrsni",
+      "ruleId": "unidu-umjetnost-zavrsni--citation-style",
+      "claimValue": "chicago-notes",
+      "liveValue": "chicago-notes",
+      "scored": false,
+      "sourceId": "unidu-umjetnost-naputak-zavrsni",
+      "sourcePage": "III. Upute za navodjenje bibliografskih i drugih izvora (str. 6)",
+      "kind": "pending"
     },
     {
       "profileId": "unidu-elektro-zavrsni",
@@ -994,6 +1065,26 @@
       "sourceId": "unizd-tko-upute-diplomski",
       "sourcePage": "str. 6, odjeljak 1.3.6. Literatura",
       "kind": "not-applied"
+    },
+    {
+      "profileId": "alu-konzerviranje-seminarski",
+      "ruleId": "alu-konzerviranje-seminarski--citation-style",
+      "claimValue": "custom",
+      "liveValue": "custom",
+      "scored": false,
+      "sourceId": "alu-okiru-upute-seminarski-2025",
+      "sourcePage": "PDF str. 9",
+      "kind": "pending"
+    },
+    {
+      "profileId": "ffos-informatologija-seminarski",
+      "ruleId": "ffos-informatologija-seminarski--citation-style",
+      "claimValue": "apa7",
+      "liveValue": "apa7",
+      "scored": false,
+      "sourceId": "ffos-informatologija-upute",
+      "sourcePage": "II. dio, Upute za citiranje",
+      "kind": "pending"
     }
   ]
 }
