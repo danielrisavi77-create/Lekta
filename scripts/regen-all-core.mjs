@@ -50,6 +50,8 @@ const ORDER = [
   { id: 'completion-ledger', projection: 'completion-ledger', tier: FAST },
   { id: 'profile-claims', projection: 'profile-claims', tier: FAST },
   { id: 'site-stats', projection: 'site-stats', extraOutputs: ['data/coverage/unit-kratice.json'], tier: FAST },
+  // STANJE cita site-stats, pa ide iza njega.
+  { id: 'stanje', projection: 'stanje', tier: FAST },
   { id: 'reconcile-programs', projection: 'reconcile-programs', tier: FAST },
   { id: 'repair-gap', projection: 'repair-gap', tier: FAST },
   { id: 'scored-value-drift', projection: 'scored-value-drift', tier: FAST },
