@@ -52,6 +52,12 @@ describe('plan oznake izdanja', () => {
     expect(CORE_PATHS.every((p) => p.endsWith('/'))).toBe(true);
   });
 
+  it('upute u jezgri ili paketu pravila (CLAUDE.md, README) ne daju tag (v2.2.3 od 19. 12. 2026.)', () => {
+    expect(touchesCore(['data/profiles/CLAUDE.md', 'src/repair/CLAUDE.md', 'data/profiles/README.MD'])).toBe(false);
+    expect(planTag({ pkgVersion: '2.2.2', tags: ['v2.2.2'], changedFiles: ['CLAUDE.md', 'data/profiles/CLAUDE.md'] }).tag).toBeNull();
+    expect(touchesCore(['data/profiles/CLAUDE.md', 'data/profiles/repair-map.json'])).toBe(true);
+  });
+
   it('postoji tag, a popis promjena nije zadan: baca, ne taguje naslijepo', () => {
     expect(() => planTag({ pkgVersion: '2.2.2', tags: ['v2.2.2'], changedFiles: null })).toThrow();
   });
