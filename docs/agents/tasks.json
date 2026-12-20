@@ -717,7 +717,7 @@
       "title": "Serverski put popravka prenosi skippedActions (repair-docx Edge, repair-client, app.ts izvjestaj)",
       "status": "in_review",
       "dependsOn": [],
-      "note": "Follow-up T65. Trazi dokaz deploya Edge funkcije po supabase/CLAUDE.md. 2026-12-20: kod spojen (#427, #446): repair-docx report-extras, repair-client parseSkippedActions, server-repair-delivery i izvjestaj u app.ts. Otvoren samo dokaz deploya repair-docx Edge funkcije po supabase/CLAUDE.md (vlasnik)."
+      "note": "Follow-up T65. Trazi dokaz deploya Edge funkcije po supabase/CLAUDE.md. 2026-12-20: kod spojen (#427, #446): repair-docx report-extras, repair-client parseSkippedActions, server-repair-delivery i izvjestaj u app.ts. Otvoren samo dokaz deploya repair-docx Edge funkcije po supabase/CLAUDE.md (vlasnik). DEPLOY_DRIFT.md: produkcijski repair-docx je v34 od 2026-09-05 i u driftu s repoom (ukljucujuci supabase/functions/repair-docx/index.ts), pa T69 sigurno nije deployan."
     },
     {
       "id": "T70",
@@ -729,9 +729,9 @@
     {
       "id": "T71",
       "title": "Deterministicki gate preflight i lock na i3 stroju",
-      "status": "in_review",
+      "status": "done",
       "dependsOn": [],
-      "note": "PR #141, grana wf/gate-preflight-lock. scripts/gate-preflight.mjs, scripts/with-gate-lock.mjs, omotac za check, test:ux i release:check, Playwright lokalno na chromiumu. PR je ranije nosio oznaku T62, koja pripada zavrsenom zadatku Word korpus/TOC. AUDIT 27.9.: #5 (kolizija ID-ja) i #9 (PR nije mergeable, treba razrijesiti).",
+      "note": "PR #141, grana wf/gate-preflight-lock. scripts/gate-preflight.mjs, scripts/with-gate-lock.mjs, omotac za check, test:ux i release:check, Playwright lokalno na chromiumu. PR je ranije nosio oznaku T62, koja pripada zavrsenom zadatku Word korpus/TOC. AUDIT 27.9.: #5 (kolizija ID-ja) i #9 (PR nije mergeable, treba razrijesiti). Zatvoreno 2026-12-20 provjerom: PR #141 spojen (deterministicki preflight i lock gatea); prepreka iz AUDIT 27.9. #9 (PR nije mergeable) time je razrijesena.",
       "owner": "lekta-32"
     },
     {
@@ -830,10 +830,10 @@
     {
       "id": "T84",
       "title": "Sigurnosni podskup T21 za zive endpointe (repair-docx, source-check, faculty-request, preporuke): nema otvorenog P0",
-      "status": "in_progress",
+      "status": "in_review",
       "owner": "lekta-00",
       "dependsOn": [],
-      "note": "Kriterij 4 T81. Opseg samo zivi Edge endpointi i RLS; nalazi P0, P1 i P2 s dokazom. Vlasnik zadatka: cloud sesija po dodjeli koordinatora. Razred: full. Zasticeno: supabase. 2026-10-04: izvjestaj spojen (#293); popravci u PR-ovima #289, #291, #294 i #295."
+      "note": "Kriterij 4 T81. Opseg samo zivi Edge endpointi i RLS; nalazi P0, P1 i P2 s dokazom. Vlasnik zadatka: cloud sesija po dodjeli koordinatora. Razred: full. Zasticeno: supabase. 2026-10-04: izvjestaj spojen (#293); popravci u PR-ovima #289, #291, #294 i #295. 2026-12-20: izvjestaj (#293) i svi popravci (#289, #291, #294, #295) spojeni. Otvoren dokaz deploya: docs/generated/DEPLOY_DRIFT.md biljezi repair-docx v34 (2026-09-05) kao DRIFT, pa popravci Edge funkcija nisu potvrdeno u produkciji (vlasnik, kroz T20)."
     },
     {
       "id": "T85",
@@ -882,9 +882,9 @@
     {
       "id": "T91",
       "title": "Parser literature: zapis koji pocinje s '(godina).' lijepi se na prethodni zapis (bez-autora prijavljeno 4 od 72); 's. a.', 'u tisku', 'n. d.', 'b.g.' daju lazne reference.completeness nalaze (128 od 144)",
-      "status": "in_progress",
+      "status": "done",
       "dependsOn": [],
-      "note": "Izvor: mjerenje D1 zlatnog skupa Laye na radnoj stanici 28. 9. (owned_synthetic, brojke u komentaru #203). Domena src/citations, zasticena staza: prvo golden koji biljezi zateceno ponasanje, zatim popravak i Codex pregled prije commita. 2026-10-03: zauzela radna stanica. 2026-10-04: PR #285, runda 4.",
+      "note": "Izvor: mjerenje D1 zlatnog skupa Laye na radnoj stanici 28. 9. (owned_synthetic, brojke u komentaru #203). Domena src/citations, zasticena staza: prvo golden koji biljezi zateceno ponasanje, zatim popravak i Codex pregled prije commita. 2026-10-03: zauzela radna stanica. 2026-10-04: PR #285, runda 4. Zatvoreno 2026-12-20 provjerom: PR #285 spojen (golden i popravak (godina). zapisa i oznaka bez godine u src/citations).",
       "owner": "radna-stanica"
     },
     {
@@ -921,10 +921,10 @@
     {
       "id": "T96",
       "title": "#209 fast-check property testovi popravka: idempotencija i nepromijenjen vidljivi tekst (fast-check 4.10.2 pin, fc.statistics, numRuns 50, mutacija neidempotentnim fixerom)",
-      "status": "in_progress",
+      "status": "done",
       "owner": "radna-stanica-ubrzavanje",
       "dependsOn": [],
-      "note": "Brief: issue #209. Zasticeno: src/repair; drugi provider gpt-6.1-sol. 2026-10-04: PR #287, runda 3."
+      "note": "Brief: issue #209. Zasticeno: src/repair; drugi provider gpt-6.1-sol. 2026-10-04: PR #287, runda 3. Zatvoreno 2026-12-20 provjerom: PR #287 spojen (fast-check property testovi idempotencije i vidljivog teksta popravka)."
     },
     {
       "id": "T97",
@@ -960,10 +960,10 @@
     {
       "id": "T101",
       "title": "deploy-drift usporedjuje SADRZAJ Edge funkcija (hash ili verzija deploya naspram repoa), ne samo postojanje: 4. 10. repo 27 funkcija, deployano 19, faculty-request v13 s ACAO * nije prijavljen kao drift",
-      "status": "in_progress",
+      "status": "done",
       "owner": "Terminal laptop",
       "dependsOn": [],
-      "note": "Iz mjerenja za T49 (2026-10-04). Veza na T20 (uskladjenje Edge koda) i T84 (sigurnosni podskup zivih endpointa). 2026-10-04: u radu (Terminal laptop); 13 od 19 deployanih Edge funkcija u driftu."
+      "note": "Iz mjerenja za T49 (2026-10-04). Veza na T20 (uskladjenje Edge koda) i T84 (sigurnosni podskup zivih endpointa). 2026-10-04: u radu (Terminal laptop); 13 od 19 deployanih Edge funkcija u driftu. Zatvoreno 2026-12-20 provjerom: a6760d46 i cc428f6d na masteru: deploy-drift cita deployani bundle kao binarni ESZIP i usporeduje izvor svakog modula s repoom (fail-closed, NE ZNAM nije prolaz); mjerenje u docs/generated/DEPLOY_DRIFT.md."
     },
     {
       "id": "T102",
