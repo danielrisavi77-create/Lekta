@@ -10,6 +10,7 @@
  */
 import affUrl from './hr-dict/hr_HR.aff?url';
 import dicUrl from './hr-dict/hr_HR.dic?url';
+import { primijeniHrDopune } from './hr-dict/hr-dopune';
 import type { SpellChecker } from './spellcheck-hr';
 
 async function fetchBytes(url: string): Promise<Uint8Array> {
@@ -29,6 +30,8 @@ export async function buildDefaultHrChecker(): Promise<SpellChecker> {
   const affPath = factory.mountBuffer(aff, 'hr_HR.aff');
   const dicPath = factory.mountBuffer(dic, 'hr_HR.dic');
   const hunspell = factory.create(affPath, dicPath);
+  // Dopune (hr-dict/hr-dopune.ts) ulaze samo u memoriju; .aff/.dic ostaju nepromijenjeni.
+  primijeniHrDopune(hunspell);
   return {
     correct: (w: string) => hunspell.spell(w),
     suggest: (w: string) => hunspell.suggest(w),
