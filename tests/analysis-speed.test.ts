@@ -45,6 +45,12 @@ describe('mjera brzine analize (T57)', () => {
     expect(speedProblems(missing, base)).toEqual([`${SPEED_FIXTURES[0]}: nije izmjeren`]);
   });
 
+  it('pad fixture ili prazan popis obara mjerenje (ne preskace se, nema djelomicnog broja)', { timeout: 60_000 }, async () => {
+    await expect(measureSpeed(ROOT, { runs: 2, only: [] })).rejects.toThrow();
+    await expect(measureSpeed(ROOT, { runs: 2, only: ['ne-postoji--fixture'] })).rejects.toThrow();
+    await expect(measureSpeed(ROOT, { runs: 1 })).rejects.toThrow('runs');
+  });
+
   it('negativna kontrola: umjetno usporenje stvarne analize obara gard, nedirnuti dokument ne', { timeout: 90_000 }, async () => {
     const only = [SPEED_FIXTURES[0], SPEED_FIXTURES[2]];
     const slow = await measureSpeed(ROOT, { runs: 2, slowMs: 6000, only: [SPEED_FIXTURES[0]] });

@@ -1,0 +1,34 @@
+# Mjera brzine analize (T57): savjetodavno, nikad ne blokira spajanje.
+#
+# Zasto ZASEBAN posao, a ne dio `npm run check`: mjerenje vrti stvarnu analizu 6 dokumenata x 16
+# prolaza (oko pola minute) i ovisi o stroju, pa bi usporilo i uznemirivalo obvezni gate. Ratchet je
+# relativan (p95 dokumenta / kalibracijski CPU posao u istom prolazu) uz tolerancije 1.75x po
+# dokumentu i 1.5x ukupno, vidi scripts/analysis-speed-core.mts. Posao je `continue-on-error`: crven
+# korak je signal za pregled, ne zabrana. Pad analize bilo koje fixture ipak obara samo mjerenje.
+name: analysis-speed
+
+on:
+  schedule:
+    - cron: '23 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  analysis-speed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Ovisnosti (kesirano)
+        uses: ./.github/actions/setup-deps
+        with:
+          node-version: 24
+      - name: mjera brzine analize
+        run: npx vite-node scripts/measure-analysis-speed.mts -- --check
