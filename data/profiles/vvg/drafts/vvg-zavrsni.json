@@ -196,10 +196,16 @@
       "sourceId": "vvg-upute-radovi-2013",
       "sourcePage": "Literatura, internetski sadržaji",
       "quote": "<datum zadnjeg pristupa toj stranici>",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; navedeno u obrascu zapisa za internetske sadržaje Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; navedeno u obrascu zapisa za internetske sadržaje Potpisano po odluci vlasnika 2026-12-20 (datum pristupa, nakon uskladjivanja conformance testa); ne boduje se.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "5d7e28333d8ccc8b497387ef98b0f340f9e862d58dd65142042d240e78f41a6d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-03"

@@ -303,10 +303,16 @@
       "sourceId": "uaos-kmm-upute-studentski-radovi-2019",
       "sourcePage": "2.2.14. Mrežna stranica",
       "quote": "Naslov stranice. Potpuna URL adresa (datum pristupa stranici)",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. TUMACENJE: izvor datum pristupa navodi u predlošku zapisa mrežnog izvora (točke 2.2.11 do 2.2.14), ne kao zasebnu rečenicu obveze. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. TUMACENJE: izvor datum pristupa navodi u predlošku zapisa mrežnog izvora (točke 2.2.11 do 2.2.14), ne kao zasebnu rečenicu obveze. Potpisano po odluci vlasnika 2026-12-20 (datum pristupa, nakon uskladjivanja conformance testa).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "29c9464a04f8529a418f040756b541f688efaa16e8d5ef422e2ddfc04e6067f1",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

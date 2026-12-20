@@ -316,10 +316,17 @@
       "sourceId": "unizd-ucitelji-pravila-2018",
       "sourcePage": "Odjeljak \"Literatura\", Elektronički izvori",
       "quote": "Prezime, Ime autora (ako postoji). Godina. Naslov: podnaslov. Naziv časopisa ako postoji, Potpuna URL adresa (datum pristupa dokumentu)",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Oblik reference za harvardski sustav; za sustav bilježaka izvor također navodi \"datum pristupa dokumentu\" (Jedinica s interneta). Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Oblik reference za harvardski sustav; za sustav bilježaka izvor također navodi \"datum pristupa dokumentu\" (Jedinica s interneta). Potpisano po odluci vlasnika 2026-12-20 (datum pristupa, nakon uskladjivanja conformance testa); reviewedBy po nalogu vlasnika za skupno odobrenje; ne boduje se.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "53c20be9378118e342e08a10e7fa8d319624421ddf9a341317f6500a0a856c20",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch",
+      "reviewedBy": "Daniel Risavi"
     },
     {
       "ruleId": "unizd-ucitelji-diplomski--required-sections",

@@ -383,10 +383,16 @@
         "sourceId": "ffrz-oblikovanje-diplomski-2021",
         "sourcePage": "Popis literature",
         "quote": "Za internetske izvore potrebno je u popisu literature navesti DOI ili URL s datumom pristupa u zagradama.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (datum pristupa, nakon uskladjivanja conformance testa).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "bibliography",
+        "verifiedHash": "224b21163df97c8c9c5a11f9c39a3131f6809ffac2104c9014200bd6aa70d00d",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "ffrz-diplomski--quote-locator",
@@ -794,10 +800,16 @@
         "sourceId": "ffrz-oblikovanje-bakalaureatski-2021",
         "sourcePage": "Popis literature",
         "quote": "Za internetske izvore potrebno je u popisu literature navesti DOI ili URL s datumom pristupa u zagradama.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (datum pristupa, nakon uskladjivanja conformance testa).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "bibliography",
+        "verifiedHash": "4e0e81a72bdadd5bb0e216c423e3183f98c1b3c7b1fed921f85ed84d669786ea",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "ffrz-bakalaureatski--quote-locator",

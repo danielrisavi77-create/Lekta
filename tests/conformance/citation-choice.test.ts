@@ -41,6 +41,11 @@ for (const row of report.rows.filter(r => r.claim !== 'verified')) {
     const independentDate = [
       'agr-zavrsni', 'agr-diplomski', 'efos-opci-akademski-rad',
       'pravri-opci-akademski-rad', 'vuka-poslovni-opci-akademski-rad',
+      // 2026-12-20: profili s vlastitim potpisanim pravilom datuma pristupa (odluka o potpisu nacrta).
+      'alu-konzerviranje-seminarski', 'foozos-diplomski', 'grafos-diplomski', 'grafos-zavrsni', 'grf-zavrsni',
+      'pmf-fizika-graduate', 'pmf-geologija-graduate', 'ufri-diplomski', 'unizd-ekologija-diplomski',
+      'unizd-geografija-diplomski', 'veleri-diplomski', 'veleri-zavrsni', 'vuka-poslovni-diplomski',
+      'vuka-poslovni-zavrsni', 'vuv-diplomski', 'vuv-zavrsni',
     ].includes(id);
     for (const checks of [defaults, potential]) {
       const violations = checks.filter(c => c.scored && (

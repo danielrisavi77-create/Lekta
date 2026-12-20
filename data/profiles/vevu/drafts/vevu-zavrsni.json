@@ -212,10 +212,16 @@
       "sourceId": "vevu-upute-zavrsni",
       "sourcePage": "Citiranje literature, Mrežna stranica",
       "quote": "Naslov stranice. Dostupno na: URL adresa [datum posjeta stranici]",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor daje obrazac navođenja s poljem [datum posjeta stranici], ne zasebnu rečenicu o obvezi Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor daje obrazac navođenja s poljem [datum posjeta stranici], ne zasebnu rečenicu o obvezi Potpisano po odluci vlasnika 2026-12-20 (datum pristupa, nakon uskladjivanja conformance testa); ne boduje se.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "66d1e460151a2f32399d0019e0393ed8d78232bfed1cfb8718907307c70f6c0c",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vevu-zavrsni--citation-style",

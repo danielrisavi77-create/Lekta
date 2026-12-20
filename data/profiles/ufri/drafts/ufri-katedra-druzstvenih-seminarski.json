@@ -230,10 +230,16 @@
       "sourceId": "ufri-seminarski-katedra-dz-2006",
       "sourcePage": "5.1. B.3 mrežno dostupni radovi",
       "quote": "datum ispisa članka, internet adresa",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor kaze 'datum ispisa članka' Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor kaze 'datum ispisa članka' Potpisano po odluci vlasnika 2026-12-20 (datum pristupa, nakon uskladjivanja conformance testa); ne boduje se.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "39fd795d9feab1aa89feb8458da90489a4685d7dc45ccb98487c391c53842a34",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-12-09",

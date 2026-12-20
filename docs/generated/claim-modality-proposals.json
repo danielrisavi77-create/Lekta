@@ -1,8 +1,37 @@
 {
   "schemaVersion": 1,
-  "rules": 3914,
-  "units": 2669,
+  "rules": 4007,
+  "units": 2743,
   "proposals": [
+    {
+      "sourceId": "adu-montaza-diplomski",
+      "checkId": "access-date",
+      "sourcePage": "Prilog 2 - Upute za citiranje, d) www izvori",
+      "value": true,
+      "quote": "potpuna http adresa te datum pristupa dokumentu.",
+      "ruleCount": 1,
+      "profileIds": [
+        "adu-montaza-diplomski"
+      ],
+      "ruleIds": [
+        "adu-montaza-diplomski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
     {
       "sourceId": "adu-montaza-diplomski",
       "checkId": "char-count",
@@ -1882,6 +1911,35 @@
     },
     {
       "sourceId": "alu-okiru-upute-seminarski-2025",
+      "checkId": "access-date",
+      "sourcePage": "odjeljak 4 (članak na internetu)",
+      "value": true,
+      "quote": "Datum (mjesec i godina) kada je članku pristupljeno.",
+      "ruleCount": 1,
+      "profileIds": [
+        "alu-konzerviranje-seminarski"
+      ],
+      "ruleIds": [
+        "alu-konzerviranje-seminarski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "alu-okiru-upute-seminarski-2025",
       "checkId": "element-caption-rules",
       "sourcePage": "bilješka 3, odjeljak 3 (Grafičko oblikovanje naslova)",
       "value": {
@@ -2550,6 +2608,35 @@
       "reasons": [
         "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
       ]
+    },
+    {
+      "sourceId": "apuri-pravilnik-diplomski-2025",
+      "checkId": "access-date",
+      "sourcePage": "Upute za citiranje, Web izvori",
+      "value": true,
+      "quote": "potpuna http adresa i datum pristupa dokumentu",
+      "ruleCount": 1,
+      "profileIds": [
+        "apuri-diplomski"
+      ],
+      "ruleIds": [
+        "apuri-diplomski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
     },
     {
       "sourceId": "apuri-pravilnik-diplomski-2025",
@@ -3362,6 +3449,39 @@
       "needsHuman": true,
       "reasons": [
         "recenica imenuje vise dijelova rada: bibliography, heading"
+      ]
+    },
+    {
+      "sourceId": "arca-seminarski-upute-2025",
+      "checkId": "access-date",
+      "sourcePage": "2.3.8. Citiranje izvora s interneta",
+      "value": true,
+      "quote": "Naslov stranice. Potpuna URL adresa (pristupljeno datum posjeta stranici).",
+      "ruleCount": 1,
+      "profileIds": [
+        "arca-ikmp-seminarski"
+      ],
+      "ruleIds": [
+        "arca-ikmp-seminarski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
       ]
     },
     {
@@ -6006,6 +6126,43 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "effectus-pravilnik-2023",
+      "checkId": "access-date",
+      "sourcePage": "Upute (Prilog 1), tč. 5.8.1. Citiranje literature, točka (6)",
+      "value": true,
+      "quote": "Internet izvori: Autor, naslov rada, godina, točan link, datum pristupa web stranici.",
+      "ruleCount": 3,
+      "profileIds": [
+        "effectus-diplomski",
+        "effectus-seminarski",
+        "effectus-zavrsni"
+      ],
+      "ruleIds": [
+        "effectus-diplomski--access-date",
+        "effectus-seminarski--access-date",
+        "effectus-zavrsni--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 3,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
+      ]
     },
     {
       "sourceId": "effectus-pravilnik-2023",
@@ -9051,6 +9208,39 @@
     },
     {
       "sourceId": "efst-upute-specijalisticki-2024",
+      "checkId": "access-date",
+      "sourcePage": "Prilog 1. APA, popis literature",
+      "value": true,
+      "quote": "Ukoliko se navodi online izvore koji su podložni izmjenama, potrebno je navesti datum pristupa.",
+      "ruleCount": 1,
+      "profileIds": [
+        "efst-specijalisticki"
+      ],
+      "ruleIds": [
+        "efst-specijalisticki--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "condition",
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "ublazavanje u citatu (condition): pripisivanje osi je citanje, ne uzorak",
+        "vise modalnih biljega u istoj recenici: condition, directive"
+      ]
+    },
+    {
+      "sourceId": "efst-upute-specijalisticki-2024",
       "checkId": "citation-style",
       "sourcePage": "str. 17",
       "value": "apa7",
@@ -11026,6 +11216,35 @@
       "reasons": [
         "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
       ]
+    },
+    {
+      "sourceId": "efzg-upute-diplomski-seminarski",
+      "checkId": "access-date",
+      "sourcePage": "odjeljak 6.1. Oznake izvora podataka",
+      "value": true,
+      "quote": "datum kada je članak čitan s Interneta",
+      "ruleCount": 1,
+      "profileIds": [
+        "efzg-seminarski"
+      ],
+      "ruleIds": [
+        "efzg-seminarski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
     },
     {
       "sourceId": "efzg-upute-diplomski-seminarski",
@@ -13774,6 +13993,35 @@
     },
     {
       "sourceId": "fdmri-naputak-diplomski-2025",
+      "checkId": "access-date",
+      "sourcePage": "Naputak, 3. Tehničke upute, Literatura",
+      "value": true,
+      "quote": "datum zadnjeg ažuriranja i citiranja mrežne stranice",
+      "ruleCount": 1,
+      "profileIds": [
+        "fdmri-diplomski"
+      ],
+      "ruleIds": [
+        "fdmri-diplomski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fdmri-naputak-diplomski-2025",
       "checkId": "element-caption-rules",
       "sourcePage": "Naputak, 3. Tehničke upute, Privici",
       "value": {
@@ -14110,6 +14358,35 @@
       ],
       "ruleIds": [
         "fdmri-zavrsni--abstract-length"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fdmri-naputak-zavrsni-2024",
+      "checkId": "access-date",
+      "sourcePage": "Naputak, 3. Tehničke upute, Literatura",
+      "value": true,
+      "quote": "datum zadnjeg ažuriranja i citiranja mrežne stranice",
+      "ruleCount": 1,
+      "profileIds": [
+        "fdmri-zavrsni"
+      ],
+      "ruleIds": [
+        "fdmri-zavrsni--access-date"
       ],
       "proposedModality": "directive",
       "proposedScope": "whole",
@@ -21917,6 +22194,39 @@
     },
     {
       "sourceId": "ffrz-oblikovanje-bakalaureatski-2021",
+      "checkId": "access-date",
+      "sourcePage": "Popis literature",
+      "value": true,
+      "quote": "Za internetske izvore potrebno je u popisu literature navesti DOI ili URL s datumom pristupa u zagradama.",
+      "ruleCount": 1,
+      "profileIds": [
+        "ffrz-bakalaureatski"
+      ],
+      "ruleIds": [
+        "ffrz-bakalaureatski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "bibliography",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [
+        "bibliography"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'bibliography', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "ffrz-oblikovanje-bakalaureatski-2021",
       "checkId": "citation-style",
       "sourcePage": "odjeljak Pravila navoenja unutartekstnih citatnica i bibliografskih jedinica",
       "value": "harvard",
@@ -22416,6 +22726,39 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "ffrz-oblikovanje-diplomski-2021",
+      "checkId": "access-date",
+      "sourcePage": "Popis literature",
+      "value": true,
+      "quote": "Za internetske izvore potrebno je u popisu literature navesti DOI ili URL s datumom pristupa u zagradama.",
+      "ruleCount": 1,
+      "profileIds": [
+        "ffrz-diplomski"
+      ],
+      "ruleIds": [
+        "ffrz-diplomski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "bibliography",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [
+        "bibliography"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'bibliography', a os po naravi mjeri 'whole'"
+      ]
     },
     {
       "sourceId": "ffrz-oblikovanje-diplomski-2021",
@@ -26597,6 +26940,35 @@
     },
     {
       "sourceId": "fhs-povijest-upute-seminarski-2013",
+      "checkId": "access-date",
+      "sourcePage": "1. Bilješke, Tekstovi s Interneta",
+      "value": true,
+      "quote": "Obavezno navesti puno ime web stranice, link i datum preuzimanja podataka.",
+      "ruleCount": 1,
+      "profileIds": [
+        "fhs-povijest-seminarski"
+      ],
+      "ruleIds": [
+        "fhs-povijest-seminarski--access-date"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fhs-povijest-upute-seminarski-2013",
       "checkId": "citation-style",
       "sourcePage": "1. Biljeske",
       "value": "chicago-notes",
@@ -27658,6 +28030,39 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "fizos-opce-upute-diplomski",
+      "checkId": "access-date",
+      "sourcePage": "Primjeri citiranja u popisu literature, Mrežna stranica",
+      "value": true,
+      "quote": "Prezime i inicijali imena autora stranice/institucije, naslov teksta, naslov cijele stranice, adresa stranice i datum pristupa.",
+      "ruleCount": 1,
+      "profileIds": [
+        "fizos-diplomski"
+      ],
+      "ruleIds": [
+        "fizos-diplomski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
+      ]
     },
     {
       "sourceId": "fizos-opce-upute-diplomski",
@@ -29651,6 +30056,37 @@
     },
     {
       "sourceId": "foi-preporuke-citiranja-apa",
+      "checkId": "access-date",
+      "sourcePage": "PDF str. 10",
+      "value": true,
+      "quote": "Datum preuzimanja informacije s Interneta – navodi se kratak (ili dugi) datum nakon fraze „preuzeto“ ili „pristupano“",
+      "ruleCount": 2,
+      "profileIds": [
+        "foi-diplomski",
+        "foi-zavrsni"
+      ],
+      "ruleIds": [
+        "foi-diplomski--access-date",
+        "foi-zavrsni--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "foi-preporuke-citiranja-apa",
       "checkId": "quote-locator",
       "sourcePage": "PDF str. 7",
       "value": true,
@@ -30040,6 +30476,39 @@
         "count": 1,
         "sources": [
           "mechanical"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fooz-upute-seminarski-2023",
+      "checkId": "access-date",
+      "sourcePage": "IZVORI S INTERNETA",
+      "value": true,
+      "quote": "Datum preuzimanja informacije s Interneta – navodi se datum nakon izraza Pristupljeno",
+      "ruleCount": 3,
+      "profileIds": [
+        "foozpu-diplomski",
+        "foozpu-seminarski",
+        "foozpu-zavrsni"
+      ],
+      "ruleIds": [
+        "foozpu-diplomski--access-date",
+        "foozpu-seminarski--access-date",
+        "foozpu-zavrsni--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 3,
+        "sources": [
+          "human"
         ]
       },
       "resolved": true,
@@ -30645,6 +31114,37 @@
       "needsHuman": true,
       "reasons": [
         "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "foozos-smjernice-s-empirijskim",
+      "checkId": "access-date",
+      "sourcePage": "Popis literature",
+      "value": true,
+      "quote": "Ukoliko se neki od korištenih izvora preuzimaju s interneta, onda je potrebno navesti mrežnu stranicu i datum pristupanja istoj",
+      "ruleCount": 1,
+      "profileIds": [
+        "foozos-diplomski"
+      ],
+      "ruleIds": [
+        "foozos-diplomski--access-date"
+      ],
+      "proposedModality": "condition",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "condition"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "ublazavanje u citatu (condition): pripisivanje osi je citanje, ne uzorak"
       ]
     },
     {
@@ -31275,6 +31775,37 @@
       "needsHuman": true,
       "reasons": [
         "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "foozos-upute-specijalisticki-2026",
+      "checkId": "access-date",
+      "sourcePage": "Popis literature",
+      "value": true,
+      "quote": "Ukoliko se neki od korištenih izvora preuzimaju s interneta, onda je potrebno navesti mrežnu stranicu i datum pristupanja istoj",
+      "ruleCount": 1,
+      "profileIds": [
+        "foozos-vuoou-specijalisticki"
+      ],
+      "ruleIds": [
+        "foozos-vuoou-specijalisticki--access-date"
+      ],
+      "proposedModality": "condition",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "condition"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "ublazavanje u citatu (condition): pripisivanje osi je citanje, ne uzorak"
       ]
     },
     {
@@ -32027,6 +32558,37 @@
       "reasons": [
         "recenica imenuje 'bibliography', a os po naravi mjeri 'whole'"
       ]
+    },
+    {
+      "sourceId": "fpz-upute-2026",
+      "checkId": "access-date",
+      "sourcePage": "Prilog 20 (objašnjenje)",
+      "value": true,
+      "quote": "[Pristupljeno: Datum pristupa]",
+      "ruleCount": 2,
+      "profileIds": [
+        "fpz-diplomski",
+        "fpz-zavrsni"
+      ],
+      "ruleIds": [
+        "fpz-diplomski--access-date",
+        "fpz-zavrsni--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
     },
     {
       "sourceId": "fpz-upute-2026",
@@ -34287,6 +34849,35 @@
     },
     {
       "sourceId": "fsb-upute-radovi-2021",
+      "checkId": "access-date",
+      "sourcePage": "PDF str. 2",
+      "value": true,
+      "quote": "(datum pristupa toj internet stranici)",
+      "ruleCount": 1,
+      "profileIds": [
+        "fsb-polimeri-seminarski"
+      ],
+      "ruleIds": [
+        "fsb-polimeri-seminarski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fsb-upute-radovi-2021",
       "checkId": "element-caption-rules",
       "sourcePage": "PDF str. 3",
       "value": {
@@ -35822,6 +36413,35 @@
     },
     {
       "sourceId": "geoteh-upute-diplomski-2026",
+      "checkId": "access-date",
+      "sourcePage": "Citiranje literature: Podaci s Interneta",
+      "value": true,
+      "quote": "Datum skidanja sadržaja s Interneta",
+      "ruleCount": 1,
+      "profileIds": [
+        "geoteh-diplomski"
+      ],
+      "ruleIds": [
+        "geoteh-diplomski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "geoteh-upute-diplomski-2026",
       "checkId": "element-caption-rules",
       "sourcePage": "PDF str. 2",
       "value": {
@@ -36210,6 +36830,35 @@
       "reasons": [
         "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
       ]
+    },
+    {
+      "sourceId": "geoteh-upute-zavrsni-2026",
+      "checkId": "access-date",
+      "sourcePage": "Citiranje literature: Podaci s Interneta",
+      "value": true,
+      "quote": "Datum skidanja sadržaja s Interneta",
+      "ruleCount": 1,
+      "profileIds": [
+        "geoteh-zavrsni"
+      ],
+      "ruleIds": [
+        "geoteh-zavrsni--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
     },
     {
       "sourceId": "geoteh-upute-zavrsni-2026",
@@ -37394,6 +38043,37 @@
     },
     {
       "sourceId": "grafos-smjernice-2022",
+      "checkId": "access-date",
+      "sourcePage": "3.4. Citiranje i uređivanje popisa literature",
+      "value": true,
+      "quote": "datum pristupanja mrežnom izvoru",
+      "ruleCount": 2,
+      "profileIds": [
+        "grafos-diplomski",
+        "grafos-zavrsni"
+      ],
+      "ruleIds": [
+        "grafos-diplomski--access-date",
+        "grafos-zavrsni--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "grafos-smjernice-2022",
       "checkId": "element-caption-rules",
       "sourcePage": "3.2. Numeriranje i opisi slika i tablica",
       "value": {
@@ -38037,6 +38717,35 @@
         "count": 1,
         "sources": [
           "mechanical"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "grf-upute-zavrsni",
+      "checkId": "access-date",
+      "sourcePage": "6. Literatura, za web stranice",
+      "value": true,
+      "quote": "te u nastavku potpunu web adresu i svakako datum posjeta toj web stranici",
+      "ruleCount": 1,
+      "profileIds": [
+        "grf-zavrsni"
+      ],
+      "ruleIds": [
+        "grf-zavrsni--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
         ]
       },
       "resolved": true,
@@ -49424,6 +50133,37 @@
     },
     {
       "sourceId": "mev-predlozak-prilog2",
+      "checkId": "access-date",
+      "sourcePage": "Prilog 2, poglavlje 3.2.5. Mrežna stranica, e-izvori",
+      "value": true,
+      "quote": "Dostupno na: URL (datum posjete stranici)",
+      "ruleCount": 2,
+      "profileIds": [
+        "mev-diplomski",
+        "mev-zavrsni-drustveni"
+      ],
+      "ruleIds": [
+        "mev-diplomski--access-date",
+        "mev-zavrsni-drustveni--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "mev-predlozak-prilog2",
       "checkId": "element-caption-rules",
       "sourcePage": "Prilog 2, poglavlje 4. Tablice i ilustracije",
       "value": {
@@ -50606,6 +51346,43 @@
     },
     {
       "sourceId": "mvi-upute-pismeni-radovi-2025",
+      "checkId": "access-date",
+      "sourcePage": "Bibliografija, odjeljak o internetskim izvorima",
+      "value": true,
+      "quote": "U slučaju da taj podatak nije naveden, potrebno je navesti kada je sadržaju zadnji put pristupljeno u toku pisanja rada.",
+      "ruleCount": 3,
+      "profileIds": [
+        "mvi-diplomski",
+        "mvi-prijediplomski",
+        "mvi-seminarski"
+      ],
+      "ruleIds": [
+        "mvi-diplomski--access-date",
+        "mvi-prijediplomski--access-date",
+        "mvi-seminarski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "condition",
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 3,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "ublazavanje u citatu (condition): pripisivanje osi je citanje, ne uzorak",
+        "vise modalnih biljega u istoj recenici: condition, directive"
+      ]
+    },
+    {
+      "sourceId": "mvi-upute-pismeni-radovi-2025",
       "checkId": "citation-style",
       "sourcePage": "uvodni odlomak",
       "value": "chicago-notes",
@@ -50895,6 +51672,37 @@
       "reasons": [
         "recenica imenuje 'body', a os po naravi mjeri 'whole'"
       ]
+    },
+    {
+      "sourceId": "oss-upute-drustveni",
+      "checkId": "access-date",
+      "sourcePage": "Popis literature, oblik navođenja",
+      "value": true,
+      "quote": "Oznaka sveska/godišta/volumena (broj), str. početna-završna, web stranica [datum pristupa]",
+      "ruleCount": 2,
+      "profileIds": [
+        "oss-diplomski",
+        "oss-zavrsni"
+      ],
+      "ruleIds": [
+        "oss-diplomski--access-date",
+        "oss-zavrsni--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
     },
     {
       "sourceId": "oss-upute-drustveni",
@@ -51217,6 +52025,35 @@
         "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak",
         "recenica imenuje vise dijelova rada: title-page, bibliography, table, heading"
       ]
+    },
+    {
+      "sourceId": "oss-upute-zavrsni-strucni-2018",
+      "checkId": "access-date",
+      "sourcePage": "Popis literature, primjer navođenja",
+      "value": true,
+      "quote": "Oznaka sveska/godišta/volumena (broj), godina izdanja, str. početna-završna, web stranica [datum pristupa]",
+      "ruleCount": 1,
+      "profileIds": [
+        "oss-specijalisticki"
+      ],
+      "ruleIds": [
+        "oss-specijalisticki--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
     },
     {
       "sourceId": "oss-upute-zavrsni-strucni-2018",
@@ -52276,6 +53113,35 @@
     },
     {
       "sourceId": "pfri-upute-diplomski-2025",
+      "checkId": "access-date",
+      "sourcePage": "4.5. Literatura, internetski izvori",
+      "value": true,
+      "quote": "6. datum pristupa podacima u zagradi.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pfri-diplomski"
+      ],
+      "ruleIds": [
+        "pfri-diplomski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "pfri-upute-diplomski-2025",
       "checkId": "element-caption-rules",
       "sourcePage": "4.9.1. Uređivanje ilustracija",
       "value": {
@@ -52672,6 +53538,35 @@
     },
     {
       "sourceId": "pfri-upute-zavrsni-2025",
+      "checkId": "access-date",
+      "sourcePage": "4.5. Literatura, internetski izvori",
+      "value": true,
+      "quote": "6. datum pristupa podacima u zagradi.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pfri-zavrsni"
+      ],
+      "ruleIds": [
+        "pfri-zavrsni--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "pfri-upute-zavrsni-2025",
       "checkId": "element-caption-rules",
       "sourcePage": "4.9.1. Uređivanje ilustracija",
       "value": {
@@ -53034,6 +53929,37 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "pfst-upute-ocjenski-2022",
+      "checkId": "access-date",
+      "sourcePage": "odj. 2.8. Literatura (str. 8)",
+      "value": true,
+      "quote": "datum nastanka (ako se razlikuje od datuma pristupa izvoru), potpuna http/ftp adresa (zajedno s potpunom stazom pristupa direktoriju na kojem se nalazi dokument) i datum pristupa dokumentu",
+      "ruleCount": 1,
+      "profileIds": [
+        "pfst-diplomski"
+      ],
+      "ruleIds": [
+        "pfst-diplomski--access-date"
+      ],
+      "proposedModality": "condition",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "condition"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "ublazavanje u citatu (condition): pripisivanje osi je citanje, ne uzorak"
+      ]
     },
     {
       "sourceId": "pfst-upute-ocjenski-2022",
@@ -53853,6 +54779,35 @@
     },
     {
       "sourceId": "pmf-geog-upute-diplomski-2026",
+      "checkId": "access-date",
+      "sourcePage": "odjeljak Citiranje",
+      "value": true,
+      "quote": "puna referenca mora sadržavati ime institucije, tvrtke ili izdavača, godinu objave (ako je dostupna), puni naziv publikacije, internetski izvor (link) i datum učitavanja",
+      "ruleCount": 1,
+      "profileIds": [
+        "pmf-geografija-diplomski"
+      ],
+      "ruleIds": [
+        "pmf-geografija-diplomski--access-date"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "pmf-geog-upute-diplomski-2026",
       "checkId": "citation-style",
       "sourcePage": "odjeljak Citiranje",
       "value": "harvard",
@@ -54468,6 +55423,35 @@
     },
     {
       "sourceId": "pmf-geol-upute-diplomski-2024",
+      "checkId": "access-date",
+      "sourcePage": "poglavlje 7. Literatura",
+      "value": true,
+      "quote": "Kod navođenja internetskih izvora potrebno je upisati datum pristupa stranici",
+      "ruleCount": 1,
+      "profileIds": [
+        "pmf-geologija-graduate"
+      ],
+      "ruleIds": [
+        "pmf-geologija-graduate--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "pmf-geol-upute-diplomski-2024",
       "checkId": "font",
       "sourcePage": "odjeljak 1. Uvod",
       "value": [
@@ -54652,6 +55636,35 @@
     },
     {
       "sourceId": "pmf-math-upute-diplomski-2024",
+      "checkId": "access-date",
+      "sourcePage": "Prilog 1, II. Izgled diplomskog rada",
+      "value": true,
+      "quote": "dokument s interneta: ime autora (ako je poznat), ime dokumenta, www adresa dokumenta, datum pristupanja.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pmf-matematika-graduate"
+      ],
+      "ruleIds": [
+        "pmf-matematika-graduate--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "pmf-math-upute-diplomski-2024",
       "checkId": "element-caption-rules",
       "sourcePage": "Prilog 1, II. Izgled diplomskog rada",
       "value": {
@@ -54777,6 +55790,39 @@
       "needsHuman": true,
       "reasons": [
         "recenica imenuje 'bibliography', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "pmf-phy-upute-diplomski-2014",
+      "checkId": "access-date",
+      "sourcePage": "Prilog br. 5, Pravila za citiranje literature",
+      "value": true,
+      "quote": "Ako se citiraju online izdanja knjiga, zbornika, članaka iz časopisa ili dr. na kraju citata treba staviti potpuni URL i datum pristupa dokumentu.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pmf-fizika-graduate"
+      ],
+      "ruleIds": [
+        "pmf-fizika-graduate--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "condition",
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "ublazavanje u citatu (condition): pripisivanje osi je citanje, ne uzorak",
+        "vise modalnih biljega u istoj recenici: condition, directive"
       ]
     },
     {
@@ -55030,6 +56076,39 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "pmfst-upute-diplomski",
+      "checkId": "access-date",
+      "sourcePage": "Primjeri citiranja u popisu literature, Mrežna stranica",
+      "value": true,
+      "quote": "Naslov cijele stranice. Adresa stranice. Datum pristupa.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pmfst-diplomski"
+      ],
+      "ruleIds": [
+        "pmfst-diplomski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
+      ]
     },
     {
       "sourceId": "pmfst-upute-diplomski",
@@ -55312,6 +56391,39 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "pmfst-upute-zavrsni",
+      "checkId": "access-date",
+      "sourcePage": "Primjeri citiranja u popisu literature, Mrežna stranica",
+      "value": true,
+      "quote": "Naslov cijele stranice. Adresa stranice. Datum pristupa.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pmfst-zavrsni"
+      ],
+      "ruleIds": [
+        "pmfst-zavrsni--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
+      ]
     },
     {
       "sourceId": "pmfst-upute-zavrsni",
@@ -59483,6 +60595,35 @@
     },
     {
       "sourceId": "ptfos-upute-diplomski-2020",
+      "checkId": "access-date",
+      "sourcePage": "Literatura, Mrežni izvori",
+      "value": true,
+      "quote": "potpuna www adresa [datum pristupa: dan.mjesec.godina].",
+      "ruleCount": 1,
+      "profileIds": [
+        "ptfos-diplomski"
+      ],
+      "ruleIds": [
+        "ptfos-diplomski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "ptfos-upute-diplomski-2020",
       "checkId": "element-caption-rules",
       "sourcePage": "Slike, tablice, formule, mjerne jedinice",
       "value": {
@@ -60341,6 +61482,37 @@
       "ruleIds": [
         "rgnf-diplomski--abstract-length",
         "rgnf-zavrsni--abstract-length"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "rgnf-predlozak-2022",
+      "checkId": "access-date",
+      "sourcePage": "Predložak, 4.2. Popis literature",
+      "value": true,
+      "quote": "uz ostalo sadrže i URL adresu stranice te datum pristupa",
+      "ruleCount": 2,
+      "profileIds": [
+        "rgnf-diplomski",
+        "rgnf-zavrsni"
+      ],
+      "ruleIds": [
+        "rgnf-diplomski--access-date",
+        "rgnf-zavrsni--access-date"
       ],
       "proposedModality": "directive",
       "proposedScope": "whole",
@@ -61264,6 +62436,35 @@
     },
     {
       "sourceId": "rrif-upute-seminarski-2017-09",
+      "checkId": "access-date",
+      "sourcePage": "odjeljak 2.3.8. Citiranje izvora s interneta",
+      "value": true,
+      "quote": "(pristupljeno datum posjeta stranici)",
+      "ruleCount": 1,
+      "profileIds": [
+        "rrif-specijalisticki-seminarski"
+      ],
+      "ruleIds": [
+        "rrif-specijalisticki-seminarski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "rrif-upute-seminarski-2017-09",
       "checkId": "element-caption-rules",
       "sourcePage": "odjeljak 1.5.6. Tablice, slike, grafikoni",
       "value": {
@@ -61636,6 +62837,35 @@
         "count": 1,
         "sources": [
           "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "rrif-upute-seminarski-2017-11",
+      "checkId": "access-date",
+      "sourcePage": "odjeljak 2.3.8. Citiranje izvora s interneta",
+      "value": true,
+      "quote": "(pristupljeno datum posjeta stranici)",
+      "ruleCount": 1,
+      "profileIds": [
+        "rrif-seminarski"
+      ],
+      "ruleIds": [
+        "rrif-seminarski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
         ]
       },
       "resolved": true,
@@ -65139,6 +66369,39 @@
     },
     {
       "sourceId": "uaos-kmm-upute-studentski-radovi-2019",
+      "checkId": "access-date",
+      "sourcePage": "2.2.14. Mrežna stranica",
+      "value": true,
+      "quote": "Naslov stranice. Potpuna URL adresa (datum pristupa stranici)",
+      "ruleCount": 1,
+      "profileIds": [
+        "uaos-kmm-seminarski"
+      ],
+      "ruleIds": [
+        "uaos-kmm-seminarski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "uaos-kmm-upute-studentski-radovi-2019",
       "checkId": "citation-style",
       "sourcePage": "2. Navođenje izvora",
       "value": "harvard",
@@ -65673,6 +66936,35 @@
     },
     {
       "sourceId": "ufri-seminarski-katedra-dz-2006",
+      "checkId": "access-date",
+      "sourcePage": "5.1. B.3 mrežno dostupni radovi",
+      "value": true,
+      "quote": "datum ispisa članka, internet adresa",
+      "ruleCount": 1,
+      "profileIds": [
+        "ufri-katedra-druzstvenih-seminarski"
+      ],
+      "ruleIds": [
+        "ufri-katedra-druzstvenih-seminarski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "ufri-seminarski-katedra-dz-2006",
       "checkId": "element-caption-rules",
       "sourcePage": "4. PRILOZI",
       "value": {
@@ -65790,6 +67082,35 @@
       "proposedScope": "whole",
       "modalityMarks": [
         "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "ufri-upute-diplomski-2024",
+      "checkId": "access-date",
+      "sourcePage": "Literatura: Mrežno dostupni radovi",
+      "value": true,
+      "quote": "Pribavljeno 01.01.2001., sa http://potpuna.www.adresa.tog.teksta",
+      "ruleCount": 1,
+      "profileIds": [
+        "ufri-diplomski"
+      ],
+      "ruleIds": [
+        "ufri-diplomski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
       ],
       "namedScopes": [],
       "writtenModality": {
@@ -68472,6 +69793,35 @@
       ],
       "ruleIds": [
         "unidu-sestrinstvo-zavrsni--abstract-length"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "unidu-sestrinstvo-preporuke",
+      "checkId": "access-date",
+      "sourcePage": "Prilog 3, navođenje literature s internetskih stranica",
+      "value": true,
+      "quote": "Datum preuzimanja sadržaja s interneta",
+      "ruleCount": 1,
+      "profileIds": [
+        "unidu-sestrinstvo-zavrsni"
+      ],
+      "ruleIds": [
+        "unidu-sestrinstvo-zavrsni--access-date"
       ],
       "proposedModality": "directive",
       "proposedScope": "whole",
@@ -71618,6 +72968,39 @@
     },
     {
       "sourceId": "unizd-ekologija-upute",
+      "checkId": "access-date",
+      "sourcePage": "Prilog 2, Popis literature, Rad objavljen na web stranicama",
+      "value": true,
+      "quote": "Prezime autora, inicijal imena (godina objavljivanja): Naslov rada, web. Stranica objavljivanja, datum pristupanja informaciji",
+      "ruleCount": 1,
+      "profileIds": [
+        "unizd-ekologija-zavrsni"
+      ],
+      "ruleIds": [
+        "unizd-ekologija-zavrsni--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "unizd-ekologija-upute",
       "checkId": "element-sources",
       "sourcePage": "Prilog 2, Tablice, crteži, slike i grafikoni",
       "value": true,
@@ -71862,6 +73245,39 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "unizd-ekologija-upute-diplomski",
+      "checkId": "access-date",
+      "sourcePage": "Prilog 2, Popis literature, Rad objavljen na web stranicama",
+      "value": true,
+      "quote": "Prezime autora, inicijal imena (godina objavljivanja): Naslov rada, web. Stranica objavljivanja, datum pristupanja informaciji",
+      "ruleCount": 1,
+      "profileIds": [
+        "unizd-ekologija-diplomski"
+      ],
+      "ruleIds": [
+        "unizd-ekologija-diplomski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
+      ]
     },
     {
       "sourceId": "unizd-ekologija-upute-diplomski",
@@ -72402,6 +73818,35 @@
     },
     {
       "sourceId": "unizd-francuski-upute-seminarski-2023",
+      "checkId": "access-date",
+      "sourcePage": "Odjeljak 2 Navođenje izvora unutar teksta",
+      "value": true,
+      "quote": "navedete sve izvore koje ste koristili za izradu seminara (uključujući i sve konzultirane internetske stranice s navedenim datumom pristupa)",
+      "ruleCount": 1,
+      "profileIds": [
+        "unizd-francuski-seminarski"
+      ],
+      "ruleIds": [
+        "unizd-francuski-seminarski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "unizd-francuski-upute-seminarski-2023",
       "checkId": "char-count",
       "sourcePage": "Odjeljak 3 Tehničke upute za izradu rada",
       "value": {
@@ -72815,6 +74260,39 @@
     },
     {
       "sourceId": "unizd-geografija-upute-2015",
+      "checkId": "access-date",
+      "sourcePage": "Odjeljak A, 7. Literatura, primjer f)",
+      "value": true,
+      "quote": "U popisu literature iza kratice URL navodi se cijela web adresa s datumom preuzimanja podataka",
+      "ruleCount": 1,
+      "profileIds": [
+        "unizd-geografija-diplomski"
+      ],
+      "ruleIds": [
+        "unizd-geografija-diplomski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "bibliography",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "bibliography"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'bibliography', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "unizd-geografija-upute-2015",
       "checkId": "citation-style",
       "sourcePage": "Odjeljak A, 4. Obrada teme rada s raspravom, Referiranje u glavnom poglavlju",
       "value": "harvard",
@@ -73105,6 +74583,35 @@
     },
     {
       "sourceId": "unizd-germanistika-pravilnik-diplomski-2017",
+      "checkId": "access-date",
+      "sourcePage": "Prilog 2, Internetski izvori",
+      "value": true,
+      "quote": "In: URL adresa (datum pristupa dokumentu). Prije datuma u zadnje vrijeme stavljaju se riječi: Stand ili Letzter Zugriff.",
+      "ruleCount": 1,
+      "profileIds": [
+        "unizd-germanistika-diplomski"
+      ],
+      "ruleIds": [
+        "unizd-germanistika-diplomski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "unizd-germanistika-pravilnik-diplomski-2017",
       "checkId": "char-count",
       "sourcePage": "Članak 5., st. 3",
       "value": {
@@ -73382,6 +74889,35 @@
     },
     {
       "sourceId": "unizd-germanistika-pravilnik-zavrsni-2020",
+      "checkId": "access-date",
+      "sourcePage": "Prilog 2, Internetski izvori",
+      "value": true,
+      "quote": "In: URL adresa (datum pristupa dokumentu). Prije datuma u zadnje vrijeme stavljaju se riječi: Stand ili Letzter Zugriff.",
+      "ruleCount": 1,
+      "profileIds": [
+        "unizd-germanistika-zavrsni"
+      ],
+      "ruleIds": [
+        "unizd-germanistika-zavrsni--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "unizd-germanistika-pravilnik-zavrsni-2020",
       "checkId": "font",
       "sourcePage": "Prilog 2, \"Izgled zavrsnog rada\"",
       "value": [
@@ -73656,6 +75192,35 @@
       "reasons": [
         "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
       ]
+    },
+    {
+      "sourceId": "unizd-hispanistika-upute-2022",
+      "checkId": "access-date",
+      "sourcePage": "Odjeljak 2.1.1 Bibliografija",
+      "value": true,
+      "quote": "Za sva elektronička izdanja potrebno je navesti URL i datum posljednjeg pristupa domeni.",
+      "ruleCount": 1,
+      "profileIds": [
+        "unizd-hispanistika-diplomski"
+      ],
+      "ruleIds": [
+        "unizd-hispanistika-diplomski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
     },
     {
       "sourceId": "unizd-hispanistika-upute-2022",
@@ -74815,6 +76380,35 @@
     },
     {
       "sourceId": "unizd-pedagogija-upute-2019",
+      "checkId": "access-date",
+      "sourcePage": "7. Popis literature",
+      "value": true,
+      "quote": "web stranicu i datum pristupa mrežnoj stranici",
+      "ruleCount": 1,
+      "profileIds": [
+        "unizd-pedagogija-diplomski"
+      ],
+      "ruleIds": [
+        "unizd-pedagogija-diplomski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "unizd-pedagogija-upute-2019",
       "checkId": "citation-style",
       "sourcePage": "Upute, citiranje",
       "value": "harvard",
@@ -75133,6 +76727,35 @@
     },
     {
       "sourceId": "unizd-pomorski-pravilnik-upute",
+      "checkId": "access-date",
+      "sourcePage": "Popis literature, 4. Rad objavljen na web stranicama",
+      "value": true,
+      "quote": "datum pristupanja informaciji",
+      "ruleCount": 1,
+      "profileIds": [
+        "unizd-pomorski-diplomski"
+      ],
+      "ruleIds": [
+        "unizd-pomorski-diplomski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "unizd-pomorski-pravilnik-upute",
       "checkId": "element-caption-rules",
       "sourcePage": "Tablice, crteži, slike i grafikoni",
       "value": {
@@ -75414,6 +77037,35 @@
     },
     {
       "sourceId": "unizd-pomorski-pravilnik-upute-zavrsni",
+      "checkId": "access-date",
+      "sourcePage": "Popis literature, 4. Rad objavljen na web stranicama",
+      "value": true,
+      "quote": "datum pristupanja informaciji",
+      "ruleCount": 1,
+      "profileIds": [
+        "unizd-pomorski-zavrsni"
+      ],
+      "ruleIds": [
+        "unizd-pomorski-zavrsni--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "unizd-pomorski-pravilnik-upute-zavrsni",
       "checkId": "element-caption-rules",
       "sourcePage": "Tablice, crteži, slike i grafikoni",
       "value": {
@@ -75674,6 +77326,35 @@
       ],
       "ruleIds": [
         "unizd-povijest-umj-zavrsni--abstract-length"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "unizd-povijest-umj-upute-2019",
+      "checkId": "access-date",
+      "sourcePage": "Naputci o navođenju literature i citiranju",
+      "value": true,
+      "quote": "navesti izvor (http://) i datum učitavanja",
+      "ruleCount": 1,
+      "profileIds": [
+        "unizd-povijest-umj-zavrsni"
+      ],
+      "ruleIds": [
+        "unizd-povijest-umj-zavrsni--access-date"
       ],
       "proposedModality": "directive",
       "proposedScope": "whole",
@@ -76032,6 +77713,35 @@
       ],
       "ruleIds": [
         "unizd-povijest-umj-diplomski--abstract-length"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "unizd-povijest-umj-upute-diplomski-2019",
+      "checkId": "access-date",
+      "sourcePage": "Naputci o navođenju literature i citiranju",
+      "value": true,
+      "quote": "navesti izvor (http://) i datum učitavanja",
+      "ruleCount": 1,
+      "profileIds": [
+        "unizd-povijest-umj-diplomski"
+      ],
+      "ruleIds": [
+        "unizd-povijest-umj-diplomski--access-date"
       ],
       "proposedModality": "directive",
       "proposedScope": "whole",
@@ -77560,6 +79270,39 @@
     },
     {
       "sourceId": "unizd-sociologija-upute-dipr-2014",
+      "checkId": "access-date",
+      "sourcePage": "Odjeljak 6 \"Naputci o navođenju literature i citiranju\"",
+      "value": true,
+      "quote": "Za radove dostupne na internetu potrebno je, nakon osnovnih referenci (autora, naslova itd.), navesti izvor (http://) i datum učitavanja (osim za rad/članak koji je pronađen u bazi podataka).",
+      "ruleCount": 1,
+      "profileIds": [
+        "unizd-sociologija-diplomski"
+      ],
+      "ruleIds": [
+        "unizd-sociologija-diplomski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "unizd-sociologija-upute-dipr-2014",
       "checkId": "char-count",
       "sourcePage": "Odjeljak 2 \"Opseg diplomskoga rada i broj ECTS bodova\"",
       "value": {
@@ -77985,6 +79728,39 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "unizd-tko-upute-diplomski",
+      "checkId": "access-date",
+      "sourcePage": "odjeljak 1.3.6. Literatura, G. Dokumenti i materijali u elektroničkom obliku",
+      "value": true,
+      "quote": "U zagradama treba navesti datum nastanka (iza naslova) i datum pristupa mrežnoj stranici (na kraju).",
+      "ruleCount": 1,
+      "profileIds": [
+        "unizd-tko-diplomski"
+      ],
+      "ruleIds": [
+        "unizd-tko-diplomski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
+      ]
     },
     {
       "sourceId": "unizd-tko-upute-diplomski",
@@ -78784,6 +80560,39 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "unizd-ucitelji-pravila-2018",
+      "checkId": "access-date",
+      "sourcePage": "Odjeljak \"Literatura\", Elektronički izvori",
+      "value": true,
+      "quote": "Prezime, Ime autora (ako postoji). Godina. Naslov: podnaslov. Naziv časopisa ako postoji, Potpuna URL adresa (datum pristupa dokumentu)",
+      "ruleCount": 1,
+      "profileIds": [
+        "unizd-ucitelji-diplomski"
+      ],
+      "ruleIds": [
+        "unizd-ucitelji-diplomski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
+      ]
     },
     {
       "sourceId": "unizd-ucitelji-pravila-2018",
@@ -80408,6 +82217,35 @@
     },
     {
       "sourceId": "vef-naputak-diplomski-2024",
+      "checkId": "access-date",
+      "sourcePage": "Tehničke upute, Literatura",
+      "value": true,
+      "quote": "datum zadnjeg ažuriranja i citiranja mrežne stranice",
+      "ruleCount": 1,
+      "profileIds": [
+        "vef-diplomski"
+      ],
+      "ruleIds": [
+        "vef-diplomski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "vef-naputak-diplomski-2024",
       "checkId": "element-caption-rules",
       "sourcePage": "Tehničke upute, Prilozi uz tekst",
       "value": {
@@ -81551,6 +83389,37 @@
     },
     {
       "sourceId": "veleri-upute-formalni-izgled",
+      "checkId": "access-date",
+      "sourcePage": "odjeljak 10. Popis literature",
+      "value": true,
+      "quote": "web-stranica i datum pristupa",
+      "ruleCount": 2,
+      "profileIds": [
+        "veleri-diplomski",
+        "veleri-zavrsni"
+      ],
+      "ruleIds": [
+        "veleri-diplomski--access-date",
+        "veleri-zavrsni--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "veleri-upute-formalni-izgled",
       "checkId": "element-caption-rules",
       "sourcePage": "odjeljak 11. Tablice, grafikoni, slike",
       "value": {
@@ -82031,6 +83900,39 @@
     },
     {
       "sourceId": "vevu-prilog4-diplomski",
+      "checkId": "access-date",
+      "sourcePage": "Citiranje literature, Mrežna stranica",
+      "value": true,
+      "quote": "Naslov stranice. Dostupno na: URL adresa [datum posjeta stranici]",
+      "ruleCount": 1,
+      "profileIds": [
+        "vevu-diplomski"
+      ],
+      "ruleIds": [
+        "vevu-diplomski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "vevu-prilog4-diplomski",
       "checkId": "element-caption-rules",
       "sourcePage": "Numeracije",
       "value": {
@@ -82354,6 +84256,39 @@
       "needsHuman": true,
       "reasons": [
         "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "vevu-upute-zavrsni",
+      "checkId": "access-date",
+      "sourcePage": "Citiranje literature, Mrežna stranica",
+      "value": true,
+      "quote": "Naslov stranice. Dostupno na: URL adresa [datum posjeta stranici]",
+      "ruleCount": 1,
+      "profileIds": [
+        "vevu-zavrsni"
+      ],
+      "ruleIds": [
+        "vevu-zavrsni--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
       ]
     },
     {
@@ -83423,6 +85358,35 @@
       ],
       "ruleIds": [
         "vkjs-seminarski--abstract-length"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "vkjs-pravilnik-zavrsni-radovi-2019",
+      "checkId": "access-date",
+      "sourcePage": "Prilog 6, 2.10. Literatura, Internetski izvori",
+      "value": true,
+      "quote": "kraj takvog izvora na kraju navodi i internetska stranica i datum pristupa",
+      "ruleCount": 1,
+      "profileIds": [
+        "vkjs-seminarski"
+      ],
+      "ruleIds": [
+        "vkjs-seminarski--access-date"
       ],
       "proposedModality": "directive",
       "proposedScope": "whole",
@@ -85916,6 +87880,35 @@
     },
     {
       "sourceId": "vub-sestrinstvo-diplomski-upute-seminarski-2024",
+      "checkId": "access-date",
+      "sourcePage": "4. Obrada teksta, Citiranje i navođenje literature",
+      "value": true,
+      "quote": "Za internetske izvore u seminarskom radu potrebno je navesti tip medija (online, elektronička knjiga ili brošura, elektronički časopis itd.), poveznicu i datum zadnjeg pristupa",
+      "ruleCount": 1,
+      "profileIds": [
+        "vub-sestrinstvo-diplomski-seminarski"
+      ],
+      "ruleIds": [
+        "vub-sestrinstvo-diplomski-seminarski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "vub-sestrinstvo-diplomski-upute-seminarski-2024",
       "checkId": "citation-style",
       "sourcePage": "4. Citiranje i navodjenje literature",
       "value": "vancouver",
@@ -86328,6 +88321,35 @@
     },
     {
       "sourceId": "vub-sestrinstvo-upute-seminarski-2022",
+      "checkId": "access-date",
+      "sourcePage": "4. Obrada teksta, Citiranje i navođenje literature",
+      "value": true,
+      "quote": "Za internetske izvore u seminarskom radu potrebno je navesti tip medija (online, elektronička knjiga ili brošura, elektronički časopis itd.), poveznicu i datum zadnjeg pristupa",
+      "ruleCount": 1,
+      "profileIds": [
+        "vub-sestrinstvo-seminarski"
+      ],
+      "ruleIds": [
+        "vub-sestrinstvo-seminarski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "vub-sestrinstvo-upute-seminarski-2022",
       "checkId": "citation-style",
       "sourcePage": "4. Citiranje i navodjenje literature",
       "value": "vancouver",
@@ -86726,6 +88748,35 @@
       "proposedScope": "whole",
       "modalityMarks": [
         "prohibition"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "vub-sestrinstvo-upute-zavrsni",
+      "checkId": "access-date",
+      "sourcePage": "3.4. Citiranje i navođenje literature",
+      "value": true,
+      "quote": "Za internetske izvore u završnom radu potrebno je navesti tip medija (online, elektronička knjiga ili brošura, elektronički časopis itd.), poveznicu i datum zadnjeg pristupa",
+      "ruleCount": 1,
+      "profileIds": [
+        "vub-zavrsni-sestrinstvo"
+      ],
+      "ruleIds": [
+        "vub-zavrsni-sestrinstvo--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "directive"
       ],
       "namedScopes": [],
       "writtenModality": {
@@ -87511,6 +89562,35 @@
     },
     {
       "sourceId": "vub-upute-diplomski-2025",
+      "checkId": "access-date",
+      "sourcePage": "PDF str. 26",
+      "value": true,
+      "quote": "Za internetske izvore u diplomskom radu potrebno je navesti tip medija (online, elektronička knjiga ili brošura, elektronički časopis itd.), poveznicu i datum zadnjeg pristupa",
+      "ruleCount": 1,
+      "profileIds": [
+        "vub-diplomski"
+      ],
+      "ruleIds": [
+        "vub-diplomski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "vub-upute-diplomski-2025",
       "checkId": "citation-style",
       "sourcePage": "Upute, citiranje",
       "value": "vancouver",
@@ -88223,6 +90303,41 @@
       "namedScopes": [],
       "writtenModality": {
         "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "vuka-poslovni-upute",
+      "checkId": "access-date",
+      "sourcePage": "PDF str. 40, odjeljak 3.5.7 Literatura",
+      "value": true,
+      "quote": "navesti naziv institucije čiji se podaci preuzimaju, zatim URL adresu te datum pristupa",
+      "ruleCount": 4,
+      "profileIds": [
+        "vuka-poslovni-diplomski",
+        "vuka-poslovni-opci-akademski-rad",
+        "vuka-poslovni-specijalisticki",
+        "vuka-poslovni-zavrsni"
+      ],
+      "ruleIds": [
+        "vuka-poslovni-diplomski--access-date",
+        "vuka-poslovni-opci-akademski-rad--access-date",
+        "vuka-poslovni-specijalisticki--access-date",
+        "vuka-poslovni-zavrsni--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 4,
         "sources": [
           "human"
         ]
@@ -89022,6 +91137,41 @@
       "needsHuman": true,
       "reasons": [
         "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "vuka-strojarski-upute-2025",
+      "checkId": "access-date",
+      "sourcePage": "PDF str. 8",
+      "value": true,
+      "quote": "u popisu slika i tablica treba navesti poveznicu i naznačiti datum pristupa",
+      "ruleCount": 2,
+      "profileIds": [
+        "vuka-strojarski-diplomski",
+        "vuka-strojarski-zavrsni"
+      ],
+      "ruleIds": [
+        "vuka-strojarski-diplomski--access-date",
+        "vuka-strojarski-zavrsni--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "table",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [
+        "table"
+      ],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'table', a os po naravi mjeri 'whole'"
       ]
     },
     {
@@ -89849,6 +91999,41 @@
     },
     {
       "sourceId": "vuv-upute-radovi-2025",
+      "checkId": "access-date",
+      "sourcePage": "2.7.2. Tablice, grafikoni i slike",
+      "value": true,
+      "quote": "Ukoliko je izvor iz internetskog izvora pored riječi „Izvor:“ piše se naziv stranice, link na kojem je dostupan (ne duži od tri reda) i datum posjećenosti.",
+      "ruleCount": 2,
+      "profileIds": [
+        "vuv-diplomski",
+        "vuv-zavrsni"
+      ],
+      "ruleIds": [
+        "vuv-diplomski--access-date",
+        "vuv-zavrsni--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "condition",
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "ublazavanje u citatu (condition): pripisivanje osi je citanje, ne uzorak",
+        "vise modalnih biljega u istoj recenici: condition, directive"
+      ]
+    },
+    {
+      "sourceId": "vuv-upute-radovi-2025",
       "checkId": "element-sources",
       "sourcePage": "2.7.2. Tablice, grafikoni i slike",
       "value": true,
@@ -90233,6 +92418,39 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "vuv-upute-seminarski-2025",
+      "checkId": "access-date",
+      "sourcePage": "2.5.1. Tablice, grafikoni i slike",
+      "value": true,
+      "quote": "Ukoliko je izvor iz internetskog izvora pored riječi „Izvor:“ piše se naziv stranice, link na kojem je dostupan (ne duži od tri reda) i datum posjećenosti.",
+      "ruleCount": 1,
+      "profileIds": [
+        "vuv-seminarski"
+      ],
+      "ruleIds": [
+        "vuv-seminarski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "condition",
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "ublazavanje u citatu (condition): pripisivanje osi je citanje, ne uzorak",
+        "vise modalnih biljega u istoj recenici: condition, directive"
+      ]
     },
     {
       "sourceId": "vuv-upute-seminarski-2025",
@@ -90623,6 +92841,37 @@
     },
     {
       "sourceId": "vvg-upute-radovi-2013",
+      "checkId": "access-date",
+      "sourcePage": "Literatura, internetski sadržaji",
+      "value": true,
+      "quote": "<datum zadnjeg pristupa toj stranici>",
+      "ruleCount": 2,
+      "profileIds": [
+        "vvg-diplomski",
+        "vvg-zavrsni"
+      ],
+      "ruleIds": [
+        "vvg-diplomski--access-date",
+        "vvg-zavrsni--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "vvg-upute-radovi-2013",
       "checkId": "char-count",
       "sourcePage": "Oblikovanje rada, opseg",
       "value": {
@@ -90940,6 +93189,35 @@
       "proposedScope": "whole",
       "modalityMarks": [
         "obligation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "zsem-pravilnik-diplomski-2023",
+      "checkId": "access-date",
+      "sourcePage": "Članak 31., Popis literature",
+      "value": true,
+      "quote": "datum posjete toj internetskoj stranici",
+      "ruleCount": 1,
+      "profileIds": [
+        "zsem-diplomski"
+      ],
+      "ruleIds": [
+        "zsem-diplomski--access-date"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
       ],
       "namedScopes": [],
       "writtenModality": {

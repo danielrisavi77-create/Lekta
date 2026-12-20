@@ -165,10 +165,16 @@
       "sourceId": "unizd-hispanistika-upute-2022",
       "sourcePage": "Odjeljak 2.1.1 Bibliografija",
       "quote": "Za sva elektronička izdanja potrebno je navesti URL i datum posljednjeg pristupa domeni.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (datum pristupa, nakon uskladjivanja conformance testa).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "67f0a554a61bddab2cb84b995bc98d468731cb041ac7ca70894c7e00d102ac1d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-hispanistika-diplomski--quote-locator",

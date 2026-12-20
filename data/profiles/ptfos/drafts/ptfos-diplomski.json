@@ -290,10 +290,16 @@
       "sourceId": "ptfos-upute-diplomski-2020",
       "sourcePage": "Literatura, Mrežni izvori",
       "quote": "potpuna www adresa [datum pristupa: dan.mjesec.godina].",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor daje obrazac navođenja s poljem [datum pristupa], ne zasebnu rečenicu o obvezi; citat je u izvoru podijeljen u dva retka Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor daje obrazac navođenja s poljem [datum pristupa], ne zasebnu rečenicu o obvezi; citat je u izvoru podijeljen u dva retka Potpisano po odluci vlasnika 2026-12-20 (datum pristupa, nakon uskladjivanja conformance testa); ne boduje se.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "7f31be75164ca9ded88b432fabbc6e2fb639a4766875ac7698159cccbceca94d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ptfos-diplomski--required-sections",

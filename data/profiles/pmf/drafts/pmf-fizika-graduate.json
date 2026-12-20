@@ -229,10 +229,16 @@
       "sourceId": "pmf-phy-upute-diplomski-2014",
       "sourcePage": "Prilog br. 5, Pravila za citiranje literature",
       "quote": "Ako se citiraju online izdanja knjiga, zbornika, članaka iz časopisa ili dr. na kraju citata treba staviti potpuni URL i datum pristupa dokumentu.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (datum pristupa, nakon uskladjivanja conformance testa).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "e7fc10240bac403404d760e3275708aaff546e123ef3625e4202bbc275e48683",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

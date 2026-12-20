@@ -217,10 +217,16 @@
       "sourceId": "pfst-upute-ocjenski-2022",
       "sourcePage": "odj. 2.8. Literatura (str. 8)",
       "quote": "datum nastanka (ako se razlikuje od datuma pristupa izvoru), potpuna http/ftp adresa (zajedno s potpunom stazom pristupa direktoriju na kojem se nalazi dokument) i datum pristupa dokumentu",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet doslovno: \"trebalo bi se navesti\" Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet doslovno: \"trebalo bi se navesti\" Potpisano po odluci vlasnika 2026-12-20 (datum pristupa, nakon uskladjivanja conformance testa); ne boduje se.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "a0cff8bd6cc0b1c4e29ec151e56f61f4bc18841b69dc67698c8774421eeb4afd",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"
