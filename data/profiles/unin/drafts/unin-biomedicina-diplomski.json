@@ -207,10 +207,15 @@
       "sourceId": "unin-upute-radovi-2026",
       "sourcePage": "Struktura rada, Sažetak",
       "quote": "Sažetak se piše na hrvatskom i na engleskom jeziku. Sastoji se od maksimalno 400 riječi na svakom jeziku.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "verifiedHash": "53d0ff0b8b1859985329170db1eddc29d77a616a4ba5e63a86c987e920678c6d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unin-biomedicina-diplomski--keywords",
@@ -227,10 +232,15 @@
       "sourceId": "unin-upute-radovi-2026",
       "sourcePage": "Struktura rada, Sažetak",
       "quote": "Na kraju sažetka navodi se 3-5 ključnih riječi",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "verifiedHash": "53d0ff0b8b1859985329170db1eddc29d77a616a4ba5e63a86c987e920678c6d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unin-biomedicina-diplomski--element-caption-rules",
@@ -249,10 +259,15 @@
       "sourceId": "unin-upute-radovi-2026",
       "sourcePage": "Struktura rada, Rezultati",
       "quote": "Naslov slike ili tablice piše se ispod slike odnosno tablice, a sadrži najneophodnije podatke za njezino razumijevanje.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "verifiedHash": "53d0ff0b8b1859985329170db1eddc29d77a616a4ba5e63a86c987e920678c6d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unin-biomedicina-diplomski--element-sources",
@@ -266,10 +281,15 @@
       "sourceId": "unin-upute-radovi-2026",
       "sourcePage": "Upute za tehničko oblikovanje, točka 8",
       "quote": "Ako su tablica, grafikon, slika preuzeti iz drugih izvora, potrebno je navesti izvor ispod njih.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Vrijedi samo za preuzete prikaze."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Vrijedi samo za preuzete prikaze. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "verifiedHash": "53d0ff0b8b1859985329170db1eddc29d77a616a4ba5e63a86c987e920678c6d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unin-biomedicina-diplomski--quote-locator",
@@ -283,10 +303,15 @@
       "sourceId": "unin-upute-radovi-2026",
       "sourcePage": "Struktura rada, Stilovi citiranja",
       "quote": "izravno navođenje – prepisuje se tekst autora bez ikakvih preinaka i označava se navodnim znakovima „“ uz obavezno navođenje točnog broja stranice preuzetog teksta.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor traži stranicu samo za izravno navođenje (doslovni citat), ne za parafrazu."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvor traži stranicu samo za izravno navođenje (doslovni citat), ne za parafrazu. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "verifiedHash": "53d0ff0b8b1859985329170db1eddc29d77a616a4ba5e63a86c987e920678c6d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unin-biomedicina-diplomski--required-sections",
@@ -315,10 +340,15 @@
       "sourceId": "unin-upute-radovi-2026",
       "sourcePage": "Upute za tehničko oblikovanje, popis dijelova",
       "quote": "Završni/diplomski rad sadrži sljedeće dijelove:",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je uvodni redak popisa. Izostavljene su stavke koje izvor označava uvjetno: empirijski dio rada, rezultati, rasprava, popis slika, popis tablica, popis grafikona. Stavka 'prilozi' u izvoru nema uvjet, ali je zadnja u popisu uvjetnih stavki; provjeriti."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Citat je uvodni redak popisa. Izostavljene su stavke koje izvor označava uvjetno: empirijski dio rada, rezultati, rasprava, popis slika, popis tablica, popis grafikona. Stavka 'prilozi' u izvoru nema uvjet, ali je zadnja u popisu uvjetnih stavki; provjeriti. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "verifiedHash": "53d0ff0b8b1859985329170db1eddc29d77a616a4ba5e63a86c987e920678c6d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-03"

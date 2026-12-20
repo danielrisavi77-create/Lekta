@@ -220,10 +220,105 @@
         "reviewedBy": null,
         "verifiedHash": "86cfde9d825c1f68330a1a24c213b74e24f408e3d2d845329ef7433582510860"
       },
-      {"ruleId": "pbf-diplomski--abstract-length", "checkId": "abstract-length", "value": {"hrMax": 150, "bilingual": true}, "category": "scope", "label": "Sažetak 100 do 150 riječi (hrvatski i engleski)", "machineCheckable": true, "authority": "program-page", "sourceId": "pbf-upute-diplomski-2018", "sourcePage": "odjeljak 5.2. Uvodne stranice", "quote": "Sažetak se piše jasno i koncizno, a ima 100 do 150 riječi", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi i donju granicu 100 riječi te 'odnosno najviše onoliko riječi koliko uz propisani font stane na temeljnu dokumentacijsku karticu'; kartica je na hrvatskom i engleskom jeziku"},
-      {"ruleId": "pbf-diplomski--keywords", "checkId": "keywords", "value": {"min": 3, "max": 5}, "category": "scope", "label": "Tri do pet ključnih riječi", "machineCheckable": true, "authority": "program-page", "sourceId": "pbf-upute-diplomski-2018", "sourcePage": "odjeljak 5.2. Uvodne stranice", "quote": "Potrebno je navesti 3 do 5 ključnih riječi", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"},
-      {"ruleId": "pbf-diplomski--element-caption-rules", "checkId": "element-caption-rules", "value": {"captionPosition": {"table": "above", "figure": "below"}}, "category": "format", "label": "Naziv tablice iznad, naziv slikovnog prikaza ispod", "machineCheckable": true, "authority": "program-page", "sourceId": "pbf-upute-diplomski-2018", "sourcePage": "odjeljak 5.5. Tablice i slike", "quote": "Nazivi svih tablica unutar rada pišu se iznad tablica. Nazivi svih slikovnih prikaza unutar rada pišu se ispod slika.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"},
-      {"ruleId": "pbf-diplomski--element-sources", "checkId": "element-sources", "value": true, "category": "format", "label": "Literaturni navod uz preuzetu tablicu ili sliku", "machineCheckable": true, "authority": "program-page", "sourceId": "pbf-upute-diplomski-2018", "sourcePage": "odjeljak 5.5. Tablice i slike", "quote": "Svaka tablica i slika mora imati naveden literaturni navod", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor izuzima prikaze eksperimentalnih uvjeta i rezultata istraživanja te studentovo vlastito autorsko djelo"}
+      {
+        "ruleId": "pbf-diplomski--abstract-length",
+        "checkId": "abstract-length",
+        "value": {
+          "hrMax": 150,
+          "bilingual": true
+        },
+        "category": "scope",
+        "label": "Sažetak 100 do 150 riječi (hrvatski i engleski)",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "pbf-upute-diplomski-2018",
+        "sourcePage": "odjeljak 5.2. Uvodne stranice",
+        "quote": "Sažetak se piše jasno i koncizno, a ima 100 do 150 riječi",
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi i donju granicu 100 riječi te 'odnosno najviše onoliko riječi koliko uz propisani font stane na temeljnu dokumentacijsku karticu'; kartica je na hrvatskom i engleskom jeziku Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "86cfde9d825c1f68330a1a24c213b74e24f408e3d2d845329ef7433582510860",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
+      },
+      {
+        "ruleId": "pbf-diplomski--keywords",
+        "checkId": "keywords",
+        "value": {
+          "min": 3,
+          "max": 5
+        },
+        "category": "scope",
+        "label": "Tri do pet ključnih riječi",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "pbf-upute-diplomski-2018",
+        "sourcePage": "odjeljak 5.2. Uvodne stranice",
+        "quote": "Potrebno je navesti 3 do 5 ključnih riječi",
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "86cfde9d825c1f68330a1a24c213b74e24f408e3d2d845329ef7433582510860",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
+      },
+      {
+        "ruleId": "pbf-diplomski--element-caption-rules",
+        "checkId": "element-caption-rules",
+        "value": {
+          "captionPosition": {
+            "table": "above",
+            "figure": "below"
+          }
+        },
+        "category": "format",
+        "label": "Naziv tablice iznad, naziv slikovnog prikaza ispod",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "pbf-upute-diplomski-2018",
+        "sourcePage": "odjeljak 5.5. Tablice i slike",
+        "quote": "Nazivi svih tablica unutar rada pišu se iznad tablica. Nazivi svih slikovnih prikaza unutar rada pišu se ispod slika.",
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "86cfde9d825c1f68330a1a24c213b74e24f408e3d2d845329ef7433582510860",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
+      },
+      {
+        "ruleId": "pbf-diplomski--element-sources",
+        "checkId": "element-sources",
+        "value": true,
+        "category": "format",
+        "label": "Literaturni navod uz preuzetu tablicu ili sliku",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "pbf-upute-diplomski-2018",
+        "sourcePage": "odjeljak 5.5. Tablice i slike",
+        "quote": "Svaka tablica i slika mora imati naveden literaturni navod",
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor izuzima prikaze eksperimentalnih uvjeta i rezultata istraživanja te studentovo vlastito autorsko djelo Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "86cfde9d825c1f68330a1a24c213b74e24f408e3d2d845329ef7433582510860",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
+      }
     ]
   }
 }

@@ -256,10 +256,16 @@
         "sourceId": "pmf-geog-upute-diplomski-2026",
         "sourcePage": "odjeljak Slike i tablice",
         "quote": "Naslovi tablica pišu se iznad tablica, a naslovi slika ispod slika.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "bef096b5167bde781d833fa92d850022e8bc7abcf63168f798810a1afac941b1",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "pmf-geografija-diplomski--element-sources",
@@ -272,10 +278,16 @@
         "sourceId": "pmf-geog-upute-diplomski-2026",
         "sourcePage": "odjeljak Slike i tablica",
         "quote": "Ispod slika i tablica piše se izvor u skraćenom obliku",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "bef096b5167bde781d833fa92d850022e8bc7abcf63168f798810a1afac941b1",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "pmf-geografija-diplomski--quote-locator",
@@ -288,10 +300,16 @@
         "sourceId": "pmf-geog-upute-diplomski-2026",
         "sourcePage": "odjeljak Citiranje",
         "quote": "uz referencu navodi i stranica rada (odvojena zarezom) iz koje je citat preuzet",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; izvor traži stranicu samo uz doslovni citat; za parafrazu stranicu ne traži"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 2, 2026-12-19; izvor traži stranicu samo uz doslovni citat; za parafrazu stranicu ne traži Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "body",
+        "verifiedHash": "bef096b5167bde781d833fa92d850022e8bc7abcf63168f798810a1afac941b1",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "pmf-geografija-diplomski--access-date",
@@ -307,7 +325,7 @@
         "status": "draft",
         "scored": false,
         "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; TUMACENJE: izvor kaze \"datum učitavanja\" (u primjerima datum u zagradi uz poveznicu), tumačeno kao datum pristupa"
+        "note": "nacrt pravila za pisanje, val 2, 2026-12-19; TUMACENJE: izvor kaze \"datum učitavanja\" (u primjerima datum u zagradi uz poveznicu), tumačeno kao datum pristupa Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
       }
     ]
   },

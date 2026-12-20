@@ -171,7 +171,6 @@
     },
     {
       "ruleId": "ffri-diplomski--page-count",
-      "scope": "whole",
       "checkId": "page-count",
       "value": {
         "min": 30,
@@ -186,16 +185,12 @@
       "quote": "Opseg teksta diplomskoga rada u pravilu iznosi između 30 i 60 stranica ne računajući sažetak, sadržaj, popis literature i priloge.",
       "status": "draft",
       "scored": false,
-      "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "ffri-diplomski--required-sections",
-      "scope": "whole",
-      "modality": "obligation",
-      "modalitySource": "agent-read",
       "checkId": "required-sections",
       "value": [
         "Naslovna stranica",
@@ -217,10 +212,9 @@
       "quote": "Diplomski rad treba sadržavati sljedeće formalne elemente i sadržajne cjeline:",
       "status": "draft",
       "scored": false,
-      "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     }
   ],
   "generatedAt": "2026-07-02"

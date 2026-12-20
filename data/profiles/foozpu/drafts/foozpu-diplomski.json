@@ -168,7 +168,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvorni oblik: najmanje 50 stranica teksta (90.000 slovnih mjesta uključujući razmake), bez slikovnih priloga, grafova i tablica)"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvorni oblik: najmanje 50 stranica teksta (90.000 slovnih mjesta uključujući razmake), bez slikovnih priloga, grafova i tablica) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer profil drzi ranija odluka vlasnika (gard); potpis zasebno."
     },
     {
       "ruleId": "foozpu-diplomski--citation-style",
@@ -184,7 +184,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: izvor kaže \"APA stil\" bez izdanja; u primjerima navodi APA formatting and style guide (7th edition))"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (TUMACENJE: izvor kaže \"APA stil\" bez izdanja; u primjerima navodi APA formatting and style guide (7th edition)) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer motor danas koristi korisnikov odabir stila; promjenu stila odobrava vlasnik."
     },
     {
       "ruleId": "foozpu-diplomski--keywords",
@@ -202,7 +202,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer profil drzi ranija odluka vlasnika (gard); potpis zasebno."
     },
     {
       "ruleId": "foozpu-diplomski--abstract-length",
@@ -220,7 +220,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvor ne navodi duljinu sažetka, upisana je samo dvojezičnost)"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvor ne navodi duljinu sažetka, upisana je samo dvojezičnost) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer profil drzi ranija odluka vlasnika (gard); potpis zasebno."
     },
     {
       "ruleId": "foozpu-diplomski--access-date",
@@ -236,7 +236,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer profil drzi ranija odluka vlasnika (gard); potpis zasebno."
     },
     {
       "ruleId": "foozpu-diplomski--quote-locator",
@@ -252,7 +252,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"potrebno je\"; odnosi se na knjige)"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (modalitet: \"potrebno je\"; odnosi se na knjige) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer profil drzi ranija odluka vlasnika (gard); potpis zasebno."
     },
     {
       "ruleId": "foozpu-diplomski--element-sources",
@@ -268,7 +268,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer profil drzi ranija odluka vlasnika (gard); potpis zasebno."
     },
     {
       "ruleId": "foozpu-diplomski--element-caption-rules",
@@ -288,7 +288,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"uobičajeno\"; izvor ne propisuje položaj naslova tablice)"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (modalitet: \"uobičajeno\"; izvor ne propisuje položaj naslova tablice) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer profil drzi ranija odluka vlasnika (gard); potpis zasebno."
     }
   ],
   "generatedAt": "2026-07-02"

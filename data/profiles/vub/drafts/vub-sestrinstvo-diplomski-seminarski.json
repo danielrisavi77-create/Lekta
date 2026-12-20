@@ -216,15 +216,23 @@
       "sourceId": "vub-sestrinstvo-diplomski-upute-seminarski-2024",
       "sourcePage": "3. Struktura seminarskog rada, točka 8. Literatura",
       "quote": "Svi seminarski radovi moraju imati minimalno 10 referencija iz kvalitetne akademske literature",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "433158752390621de450b0526f1de65f1d7bf4441edd61a9c13e31116efc6bd3",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vub-sestrinstvo-diplomski-seminarski--abstract-length",
       "checkId": "abstract-length",
-      "value": {"hrMax": 300},
+      "value": {
+        "hrMax": 300
+      },
       "category": "scope",
       "label": "Duljina sažetka",
       "machineCheckable": true,
@@ -232,15 +240,24 @@
       "sourceId": "vub-sestrinstvo-diplomski-upute-seminarski-2024",
       "sourcePage": "3. Struktura seminarskog rada, točka 10. Sažetak",
       "quote": "Sažetak nije Zaključak i ne smije biti predug (od 100 do najviše 300 riječi).",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Izvor navodi i donju granicu (100 riječi), koju shema ne nosi."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Izvor navodi i donju granicu (100 riječi), koju shema ne nosi. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "433158752390621de450b0526f1de65f1d7bf4441edd61a9c13e31116efc6bd3",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vub-sestrinstvo-diplomski-seminarski--keywords",
       "checkId": "keywords",
-      "value": {"min": 3, "max": 5},
+      "value": {
+        "min": 3,
+        "max": 5
+      },
       "category": "scope",
       "label": "Broj ključnih riječi",
       "machineCheckable": true,
@@ -248,15 +265,26 @@
       "sourceId": "vub-sestrinstvo-diplomski-upute-seminarski-2024",
       "sourcePage": "3. Struktura seminarskog rada, točka 10. Sažetak",
       "quote": "Ključne riječi navode se ispod sažetka (3 do 5 riječi koje najbolje opisuju vaš rad).",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "433158752390621de450b0526f1de65f1d7bf4441edd61a9c13e31116efc6bd3",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vub-sestrinstvo-diplomski-seminarski--element-caption-rules",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above", "figure": "below"}},
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
       "category": "format",
       "label": "Položaj natpisa tablice i slike",
       "machineCheckable": true,
@@ -264,10 +292,16 @@
       "sourceId": "vub-sestrinstvo-diplomski-upute-seminarski-2024",
       "sourcePage": "4. Obrada teksta, Tablice i slike",
       "quote": "numerička oznaka i opis slike pišu se neposredno ispod slike (slika se potpisuje), a oznaka i opis tablice iznad tablice (tablica se natpisuje)",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "433158752390621de450b0526f1de65f1d7bf4441edd61a9c13e31116efc6bd3",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vub-sestrinstvo-diplomski-seminarski--access-date",
@@ -283,7 +317,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "vub-sestrinstvo-diplomski-seminarski--element-sources",
@@ -296,10 +330,16 @@
       "sourceId": "vub-sestrinstvo-diplomski-upute-seminarski-2024",
       "sourcePage": "4. Obrada teksta, Tablice i slike",
       "quote": "Ukoliko je slika preuzeta iz literature, iza opisa je potrebno pozvati se na izvor na isti način kako se poziva i na izvor u tekstu",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Odnosi se na slike preuzete iz literature."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Odnosi se na slike preuzete iz literature. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "433158752390621de450b0526f1de65f1d7bf4441edd61a9c13e31116efc6bd3",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

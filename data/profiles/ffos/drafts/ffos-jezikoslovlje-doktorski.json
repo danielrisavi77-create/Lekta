@@ -134,7 +134,7 @@
       "ruleId": "ffos-jezikoslovlje-doktorski--element-caption-rules",
       "modality": "directive",
       "scope": "whole",
-      "modalitySource": "agent-read",
+      "modalitySource": "human",
       "checkId": "element-caption-rules",
       "value": {
         "captionPosition": {
@@ -149,18 +149,20 @@
       "sourceId": "ffos-jezikoslovlje-upute-doktorski-2021",
       "sourcePage": "PDF str. 8, odjeljak \"Tablice i slikovni prikazi\"",
       "quote": "Naslov tablice stavlja se iznad tablice, a naslov slikovnoga prikaza ispod slikovnoga prikaza.",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-20",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Citat prepisan s renderiranog PDF-a (rečenica prelazi u novi redak); provjeriti doslovnost."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Citat prepisan s renderiranog PDF-a (rečenica prelazi u novi redak); provjeriti doslovnost. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "verifiedHash": "4110c85c5185dcfd885801439403a187e4cd7ae20539c96552c4624f6794ac1f",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ffos-jezikoslovlje-doktorski--required-sections",
-      "modality": "directive",
+      "modality": "recommendation",
       "scope": "whole",
-      "modalitySource": "agent-read",
+      "modalitySource": "human",
       "checkId": "required-sections",
       "value": [
         "naslovnice",
@@ -184,12 +186,14 @@
       "sourceId": "ffos-jezikoslovlje-upute-doktorski-2021",
       "sourcePage": "PDF str. 3, odjeljak 3. Struktura doktorskoga rada, sadržaj i oblikovanje dijelova rada",
       "quote": "Doktorski rad u polju jezikoslovlja obuhvaća, u pravilu, sljedeće dijelove:",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-20",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Izvor kaže \"u pravilu\" (ublažen modalitet, odluka čovjeka) i da se dijelovi ne poistovjećuju s naslovima odjeljaka; citat je uvodna rečenica popisa, stavke su zasebni odlomci."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Izvor kaže \"u pravilu\" (ublažen modalitet, odluka čovjeka) i da se dijelovi ne poistovjećuju s naslovima odjeljaka; citat je uvodna rečenica popisa, stavke su zasebni odlomci. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "verifiedHash": "4110c85c5185dcfd885801439403a187e4cd7ae20539c96552c4624f6794ac1f",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

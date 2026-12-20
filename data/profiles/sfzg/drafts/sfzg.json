@@ -256,10 +256,16 @@
         "sourceId": "sfzg-naputak-diplomski-2024",
         "sourcePage": "Uvodne stranice, IV. Četvrta stranica",
         "quote": "Sažetak mora sadržavati sve bitne činjenice i opsegom ne smije prijeći 250 riječi.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; granica je navedena za hrvatski sažetak, engleski sažetak (Summary) je prijevod hrvatskog, za njega zasebna granica nije navedena; citat je u izvoru podijeljen u dva retka"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; granica je navedena za hrvatski sažetak, engleski sažetak (Summary) je prijevod hrvatskog, za njega zasebna granica nije navedena; citat je u izvoru podijeljen u dva retka Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "830c7620b5aa595225f90ee90a18df64455bf39ff840824bba423d68d7f5bd6f",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "sfzg-diplomski--element-caption-rules",
@@ -277,10 +283,16 @@
         "sourceId": "sfzg-naputak-diplomski-2024",
         "sourcePage": "Ilustracije",
         "quote": "Brojevi i naslovi tablica nalaze se uvijek iznad tablica. Brojevi i naslovi slika nalaze se uvijek ispod slika.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "830c7620b5aa595225f90ee90a18df64455bf39ff840824bba423d68d7f5bd6f",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "sfzg-diplomski--element-sources",
@@ -293,10 +305,16 @@
         "sourceId": "sfzg-naputak-diplomski-2024",
         "sourcePage": "Ilustracije",
         "quote": "Ukoliko ilustracija nije izvorni doprinos autora diplomskog rada, obavezno je navođenje izvora",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; vrijedi i za ilustracije s interneta; citat je u izvoru podijeljen u dva retka"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; vrijedi i za ilustracije s interneta; citat je u izvoru podijeljen u dva retka Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "830c7620b5aa595225f90ee90a18df64455bf39ff840824bba423d68d7f5bd6f",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       }
     ]
   },

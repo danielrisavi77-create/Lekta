@@ -98,7 +98,7 @@
         "status": "draft",
         "scored": false,
         "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo uvodni redak popisa; izostavljeni Prilozi (po potrebi); izvor navodi da se poglavlja Rezultati i Rasprava mogu spojiti u jedno poglavlje Rezultati i rasprava; podaci iz OCR snimke"
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je samo uvodni redak popisa; izostavljeni Prilozi (po potrebi); izvor navodi da se poglavlja Rezultati i Rasprava mogu spojiti u jedno poglavlje Rezultati i rasprava; podaci iz OCR snimke Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
       },
       {
         "ruleId": "fkit-diplomski--abstract-length",
@@ -116,7 +116,7 @@
         "status": "draft",
         "scored": false,
         "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor ne navodi najveću duljinu sažetka, samo dvojezičnost; podaci iz OCR snimke"
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor ne navodi najveću duljinu sažetka, samo dvojezičnost; podaci iz OCR snimke Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
       }
     ],
     "fkit-zavrsni": [
@@ -217,7 +217,7 @@
         "status": "draft",
         "scored": false,
         "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo uvodni redak popisa; izostavljeni Prilozi (po potrebi); izvor navodi da se poglavlja Rezultati i Rasprava mogu spojiti u jedno poglavlje Rezultati i rasprava; podaci iz OCR snimke"
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je samo uvodni redak popisa; izostavljeni Prilozi (po potrebi); izvor navodi da se poglavlja Rezultati i Rasprava mogu spojiti u jedno poglavlje Rezultati i rasprava; podaci iz OCR snimke Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
       },
       {
         "ruleId": "fkit-zavrsni--abstract-length",
@@ -235,7 +235,7 @@
         "status": "draft",
         "scored": false,
         "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor ne navodi najveću duljinu sažetka, samo dvojezičnost; podaci iz OCR snimke"
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor ne navodi najveću duljinu sažetka, samo dvojezičnost; podaci iz OCR snimke Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
       }
     ]
   },

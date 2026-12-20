@@ -153,7 +153,24 @@
       "confirmedVia": "ai-1pass-batch",
       "note": "Odluka vlasnika 2026-12-09 (odluke 1 i 8): izvor prebacen sa starije kopije DR.SC.-08 (hash a38f06...) na novi DR.08 (unizg-dr08-doktorski-2025, 25-02-06); vrijednost ista, citat doslovno potvrdjen u snimci."
     },
-    {"ruleId": "arh-doktorski--abstract-length", "checkId": "abstract-length", "value": {"bilingual": true}, "category": "scope", "label": "Sažetak na hrvatskom i engleskom jeziku", "machineCheckable": true, "authority": "binding", "sourceId": "arh-pravilnik-doktorski-2025", "sourcePage": "Članak 18(2)", "quote": "Naslov, sažetak i ključne riječi doktorskoga rada moraju biti napisani i na hrvatskom i na engleskom jeziku.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor ne navodi broj riječi"}
+    {
+      "ruleId": "arh-doktorski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Sažetak na hrvatskom i engleskom jeziku",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "arh-pravilnik-doktorski-2025",
+      "sourcePage": "Članak 18(2)",
+      "quote": "Naslov, sažetak i ključne riječi doktorskoga rada moraju biti napisani i na hrvatskom i na engleskom jeziku.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor ne navodi broj riječi Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+    }
   ],
   "generatedAt": "2026-07-02"
 }

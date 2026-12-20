@@ -246,10 +246,16 @@
       "sourceId": "mef-naputci-tehnicka-obrada-doktorski-2022",
       "sourcePage": "točka 7",
       "quote": "naslov slike piše se ispod slike, a naslov tablice piše se iznad tablice",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "8cad70ffeb947004dab365200762be290a065d2d4b3337226f745b6bbd056303",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "mef-doktorski--abstract-length",
@@ -264,10 +270,16 @@
       "sourceId": "mef-naputci-tehnicka-obrada-doktorski-2022",
       "sourcePage": "točka 5, poglavlje 9",
       "quote": "Kratki sadržaj i naslov doktorskog rada na engleskom jeziku ime i prezime te godina obrane doktorskog rada do (200 riječi)",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor navodi \"do (200 riječi)\" na kraju stavke o engleskom kratkom sadržaju, za hrvatski kratki sadržaj duljina nije navedena; citat je podijeljen u dva retka izvora"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor navodi \"do (200 riječi)\" na kraju stavke o engleskom kratkom sadržaju, za hrvatski kratki sadržaj duljina nije navedena; citat je podijeljen u dva retka izvora Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "8cad70ffeb947004dab365200762be290a065d2d4b3337226f745b6bbd056303",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

@@ -124,7 +124,10 @@
     {
       "ruleId": "foozos-diplomski--keywords",
       "checkId": "keywords",
-      "value": {"min": 3, "max": 5},
+      "value": {
+        "min": 3,
+        "max": 5
+      },
       "category": "scope",
       "label": "Broj ključnih riječi",
       "machineCheckable": true,
@@ -132,10 +135,16 @@
       "sourceId": "foozos-smjernice-s-empirijskim",
       "sourcePage": "Ključne riječi",
       "quote": "Preporučuje se da se u popisu ključnih riječi navodi od 3 do 5 zaista ključnih riječi poredanih abecednim redom.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: \"Preporučuje se\"; ista rečenica u smjernicama bez empirijskog dijela (foozos-smjernice-bez-empirijskog); smjernice vrijede za završni/diplomski rad"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet: \"Preporučuje se\"; ista rečenica u smjernicama bez empirijskog dijela (foozos-smjernice-bez-empirijskog); smjernice vrijede za završni/diplomski rad Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "4807bc1444338745744004dc0411fd34e9010c0e1333e7d4ba24fe5f7ac343a3",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "foozos-diplomski--citation-style",
@@ -148,10 +157,16 @@
       "sourceId": "foozos-smjernice-s-empirijskim",
       "sourcePage": "Popis literature",
       "quote": "Literatura se navodi koristeći se APA stilom navođenja koji je dostupan i na sljedećoj poveznici",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor kaže \"APA stilom\" bez izdanja"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor kaže \"APA stilom\" bez izdanja Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "4807bc1444338745744004dc0411fd34e9010c0e1333e7d4ba24fe5f7ac343a3",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "foozos-diplomski--access-date",
@@ -167,12 +182,16 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "foozos-diplomski--element-caption-rules-table",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above"}},
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
       "category": "format",
       "label": "Položaj naslova tablice",
       "machineCheckable": true,
@@ -180,15 +199,25 @@
       "sourceId": "foozos-smjernice-s-empirijskim",
       "sourcePage": "Rezultati istraživanja i interpretacija",
       "quote": "Naslovi tablica nalaze se iznad tablica i počinju oznakom i numeracijom: Tablica 1., Tablica 2., Tablica X.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; isti odlomak navodi i položaj naslova slike (zasebni unos); odjeljak postoji samo u smjernicama s empirijskim dijelom"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; isti odlomak navodi i položaj naslova slike (zasebni unos); odjeljak postoji samo u smjernicama s empirijskim dijelom Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "4807bc1444338745744004dc0411fd34e9010c0e1333e7d4ba24fe5f7ac343a3",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "foozos-diplomski--element-caption-rules-figure",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"figure": "below"}},
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
       "category": "format",
       "label": "Položaj naslova slike",
       "machineCheckable": true,
@@ -196,10 +225,16 @@
       "sourceId": "foozos-smjernice-s-empirijskim",
       "sourcePage": "Rezultati istraživanja i interpretacija",
       "quote": "Naslovi slika (grafova, dijagrama, crteža, fotografija) nalaze se ispod slike i počinju oznakom i numeracijom: Slika 1., Slika 2., Slika X.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; isti odlomak navodi i položaj naslova tablice (zasebni unos); odjeljak postoji samo u smjernicama s empirijskim dijelom"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; isti odlomak navodi i položaj naslova tablice (zasebni unos); odjeljak postoji samo u smjernicama s empirijskim dijelom Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "4807bc1444338745744004dc0411fd34e9010c0e1333e7d4ba24fe5f7ac343a3",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

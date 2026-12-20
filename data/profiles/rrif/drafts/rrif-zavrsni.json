@@ -191,10 +191,16 @@
       "sourceId": "rrif-upute-zavrsni",
       "sourcePage": "odjeljak 3.4.7. Sažetak i ključne riječi",
       "quote": "Sažetak treba sadržavati 100-150 riječi.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvor navodi raspon 100-150 riječi, upisana je samo gornja granica; sažetak i ključne riječi treba napisati i na engleskom)"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvor navodi raspon 100-150 riječi, upisana je samo gornja granica; sažetak i ključne riječi treba napisati i na engleskom) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "c09e329fb42dcac3f135c625e472a6ded506c62fa5b73f85a3d46abeb1e5088f",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "rrif-zavrsni--keywords",
@@ -210,10 +216,16 @@
       "sourceId": "rrif-upute-zavrsni",
       "sourcePage": "odjeljak 3.4.7. Sažetak i ključne riječi",
       "quote": "Nakon sažetka navodi se 3-5 ključnih riječi.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "c09e329fb42dcac3f135c625e472a6ded506c62fa5b73f85a3d46abeb1e5088f",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "rrif-zavrsni--element-caption-rules",
@@ -231,10 +243,16 @@
       "sourceId": "rrif-upute-zavrsni",
       "sourcePage": "odjeljak 3.4.9. Tablice, slike, grafikoni",
       "quote": "Broj, naziv i izvor navode se ispod tablice, slike ili grafikona",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "c09e329fb42dcac3f135c625e472a6ded506c62fa5b73f85a3d46abeb1e5088f",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "rrif-zavrsni--element-sources",
@@ -247,10 +265,16 @@
       "sourceId": "rrif-upute-zavrsni",
       "sourcePage": "odjeljak 3.4.9. Tablice, slike, grafikoni",
       "quote": "Broj, naziv i izvor navode se ispod tablice, slike ili grafikona",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "c09e329fb42dcac3f135c625e472a6ded506c62fa5b73f85a3d46abeb1e5088f",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

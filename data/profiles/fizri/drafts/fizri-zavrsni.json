@@ -101,7 +101,15 @@
     {
       "ruleId": "fizri-zavrsni--required-sections",
       "checkId": "required-sections",
-      "value": ["Prozirna folija i korice", "Naslovnica", "Sadržaj", "Sažetak i ključne riječi", "Uvod, razrada teme i zaključak", "Popis literature i drugih izvora", "Popis priloga"],
+      "value": [
+        "Prozirna folija i korice",
+        "Naslovnica",
+        "Sadržaj",
+        "Sažetak i ključne riječi",
+        "Uvod, razrada teme i zaključak",
+        "Popis literature i drugih izvora",
+        "Popis priloga"
+      ],
       "category": "structure",
       "label": "Sastavni dijelovi završnog rada",
       "machineCheckable": true,
@@ -112,7 +120,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Citat je samo uvodni redak popisa (7 stavki u čl. 17). Stavka 5 spaja Uvod, razradu teme i zaključak u jednu stavku."
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Citat je samo uvodni redak popisa (7 stavki u čl. 17). Stavka 5 spaja Uvod, razradu teme i zaključak u jednu stavku. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     }
   ],
   "generatedAt": "2026-07-03"

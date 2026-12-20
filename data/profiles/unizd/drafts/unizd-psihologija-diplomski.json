@@ -147,7 +147,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-psihologija-diplomski--abstract-length",
@@ -167,7 +167,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvorni oblik: \"250 - 300 riječi\" (donja granica 250 se ne može izraziti ključevima hrMax/enMax); sažetak na hrvatskom i na engleskom jeziku."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvorni oblik: \"250 - 300 riječi\" (donja granica 250 se ne može izraziti ključevima hrMax/enMax); sažetak na hrvatskom i na engleskom jeziku. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-psihologija-diplomski--element-caption-rules-table",
@@ -187,7 +187,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-psihologija-diplomski--element-caption-rules-figure",
@@ -207,7 +207,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-psihologija-diplomski--quote-locator",
@@ -223,7 +223,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor traži stranicu uz doslovni citat; za parafrazu to ne navodi."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvor traži stranicu uz doslovni citat; za parafrazu to ne navodi. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-psihologija-diplomski--required-sections",
@@ -250,7 +250,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor kaže \"i to navedenim redoslijedom\"; \"cilj, probleme i hipoteze\" razdvojeno u tri naziva kako ih izvor nabraja. Prilozi, ako postoje, navode se nakon popisa literature."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvor kaže \"i to navedenim redoslijedom\"; \"cilj, probleme i hipoteze\" razdvojeno u tri naziva kako ih izvor nabraja. Prilozi, ako postoje, navode se nakon popisa literature. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-psihologija-diplomski--citation-style",
@@ -266,7 +266,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze \"APA standardima\" bez izdanja; u odjeljku 3 upućuje na Priručnik Američkog udruženja psihologa (APA, 2020), pa je upisan najbliži token apa7."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. TUMACENJE: izvor kaze \"APA standardima\" bez izdanja; u odjeljku 3 upućuje na Priručnik Američkog udruženja psihologa (APA, 2020), pa je upisan najbliži token apa7. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     }
   ]
 }

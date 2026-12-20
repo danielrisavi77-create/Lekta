@@ -147,6 +147,23 @@
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit"
     },
-    {"ruleId": "zsem-zavrsni-en--abstract-length", "checkId": "abstract-length", "value": {"bilingual": true}, "category": "scope", "label": "Sažetak na hrvatskom i engleskom jeziku", "machineCheckable": true, "authority": "binding", "sourceId": "zsem-pravilnik-zavrsni-2023", "sourcePage": "Članak 11.", "quote": "Naziv teme, sažetak i ključne riječi završnog rada, osim na hrvatskom obvezno je napisati i na engleskom jeziku.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor ne propisuje duljinu sažetka; TUMACENJE: izvor ovu rečenicu veže uz rad na hrvatskom jeziku, za rad na engleskom jeziku navodi samo da se može pisati i braniti na engleskom, pa treba potvrditi vrijedi li bilingual za ovaj profil"}
+    {
+      "ruleId": "zsem-zavrsni-en--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Sažetak na hrvatskom i engleskom jeziku",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "zsem-pravilnik-zavrsni-2023",
+      "sourcePage": "Članak 11.",
+      "quote": "Naziv teme, sažetak i ključne riječi završnog rada, osim na hrvatskom obvezno je napisati i na engleskom jeziku.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor ne propisuje duljinu sažetka; TUMACENJE: izvor ovu rečenicu veže uz rad na hrvatskom jeziku, za rad na engleskom jeziku navodi samo da se može pisati i braniti na engleskom, pa treba potvrditi vrijedi li bilingual za ovaj profil Provjera 2026-12-20: ostaje nacrt (Izvor veže obvezu prijevoda uz rad na hrvatskom jeziku; za rad na engleskom nije propisano pa vrijednost nije dokazana.)."
+    }
   ]
 }

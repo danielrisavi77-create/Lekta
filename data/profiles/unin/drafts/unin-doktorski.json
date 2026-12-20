@@ -190,10 +190,15 @@
       "sourceId": "unin-upute-doktorski-obrazac12",
       "sourcePage": "odjeljak 9. Ilustracije u doktorskom radu",
       "quote": "Brojevi i naslovi tablica nalaze se uvijek iznad tablica.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "verifiedHash": "e0e48490642c613ac0f498cf691219db052123d08c9b1d3ac05f20fc0ad78079",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unin-doktorski--element-caption-rules-figure",
@@ -211,10 +216,15 @@
       "sourceId": "unin-upute-doktorski-obrazac12",
       "sourcePage": "odjeljak 9. Ilustracije u doktorskom radu",
       "quote": "Brojevi i naslovi slika nalaze se uvijek ispod tablica.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor doslovno kaže 'ispod tablica' (vjerojatno tipfeler za 'ispod slika'); upisano figure: below. Provjeriti prije potpisa."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. TUMACENJE: izvor doslovno kaže 'ispod tablica' (vjerojatno tipfeler za 'ispod slika'); upisano figure: below. Provjeriti prije potpisa. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "verifiedHash": "e0e48490642c613ac0f498cf691219db052123d08c9b1d3ac05f20fc0ad78079",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unin-doktorski--element-sources",
@@ -228,10 +238,15 @@
       "sourceId": "unin-upute-doktorski-obrazac12",
       "sourcePage": "odjeljak 9. Ilustracije u doktorskom radu",
       "quote": "Ako ilustracija nije izvoran doprinos autora, obavezno je navođenje izvora (ako je ilustracija već objavljena)",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Vrijedi samo za ilustracije koje nisu izvoran doprinos autora; izvor se navodi neposredno ispod ilustracije."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Vrijedi samo za ilustracije koje nisu izvoran doprinos autora; izvor se navodi neposredno ispod ilustracije. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "verifiedHash": "e0e48490642c613ac0f498cf691219db052123d08c9b1d3ac05f20fc0ad78079",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unin-doktorski--required-sections",
@@ -252,10 +267,15 @@
       "sourceId": "unin-upute-doktorski-obrazac12",
       "sourcePage": "odjeljak 3. Opremanje doktorskog rada",
       "quote": "Doktorski rad sadrži naslov koji mora biti, uz izvorni jezik, napisan na hrvatskom i engleskom jeziku, sažetak na jeziku na kojem je rad napisan, te na hrvatskom (ako to nije izvorni jezik rada) i engleskom jeziku, prošireni sažetak na hrvatskom jeziku samo ako rad nije napisan na njemu, ključne riječi na jeziku na kojem je rad napisan, te na hrvatskom i engleskom jeziku, sadržaj, uvod, razradu doktorskog rada (s više poglavlja i potpoglavlja), zaključak, literaturu, popis tablica, grafičkih prikaza, shema, crteža i sl. (ako postoje) i privitke (ako postoje).",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: sažetak i ključne riječi imaju jezične uvjete u izvoru (sažetak na izvornom, hrvatskom i engleskom jeziku); naslov i ključne riječi nisu upisani kao odjeljci. Izostavljeni su popisi ilustracija i privitci jer ih izvor označava 'ako postoje'."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. TUMACENJE: sažetak i ključne riječi imaju jezične uvjete u izvoru (sažetak na izvornom, hrvatskom i engleskom jeziku); naslov i ključne riječi nisu upisani kao odjeljci. Izostavljeni su popisi ilustracija i privitci jer ih izvor označava 'ako postoje'. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "verifiedHash": "e0e48490642c613ac0f498cf691219db052123d08c9b1d3ac05f20fc0ad78079",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

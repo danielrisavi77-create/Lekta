@@ -171,7 +171,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet doslovno: \"Optimalan opseg\"."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Modalitet doslovno: \"Optimalan opseg\". Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-ucitelji-diplomski--char-count",
@@ -189,7 +189,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvorni oblik: \"najmanje 40 kartica teksta\"; 40 x 1800 = 72000 (veličina kartice nije navedena u ovom izvoru; 1800 znakova je konvencija vala 2). Modalitet doslovno: \"Optimalan opseg ... (najmanje 40 kartica)\"."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvorni oblik: \"najmanje 40 kartica teksta\"; 40 x 1800 = 72000 (veličina kartice nije navedena u ovom izvoru; 1800 znakova je konvencija vala 2). Modalitet doslovno: \"Optimalan opseg ... (najmanje 40 kartica)\". Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-ucitelji-diplomski--element-caption-rules-table",
@@ -209,7 +209,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-ucitelji-diplomski--element-caption-rules-figure",
@@ -229,7 +229,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Ilustracije obuhvaćaju grafikone, crteže i slike."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Ilustracije obuhvaćaju grafikone, crteže i slike. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-ucitelji-diplomski--element-sources",
@@ -245,7 +245,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Vrijedi samo za preuzete prikaze; font izvora 10 pt."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Vrijedi samo za preuzete prikaze; font izvora 10 pt. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-ucitelji-diplomski--quote-locator",
@@ -261,7 +261,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Odnosi se na preuzete ideje (citat i parafrazu), neovisno o sustavu citiranja."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Odnosi se na preuzete ideje (citat i parafrazu), neovisno o sustavu citiranja. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-ucitelji-diplomski--access-date",
@@ -277,7 +277,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Oblik reference za harvardski sustav; za sustav bilježaka izvor također navodi \"datum pristupa dokumentu\" (Jedinica s interneta)."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Oblik reference za harvardski sustav; za sustav bilježaka izvor također navodi \"datum pristupa dokumentu\" (Jedinica s interneta). Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-ucitelji-diplomski--required-sections",
@@ -304,7 +304,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je samo uvodni redak popisa. Popis tablica i Popis ilustracija: \"ukoliko ih ima\"."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Citat je samo uvodni redak popisa. Popis tablica i Popis ilustracija: \"ukoliko ih ima\". Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     }
   ]
 }

@@ -260,10 +260,16 @@
       "sourceId": "vss-upute-zavrsni-2023",
       "sourcePage": "1.1. Opće upute, opseg rada",
       "quote": "Optimalan opseg rada je između 25 i 40 stranica teksta",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: \"Optimalan\"; ne računajući vanjsku i naslovnu stranicu, izjavu o akademskoj čestitosti, sažetak i sadržaj"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet: \"Optimalan\"; ne računajući vanjsku i naslovnu stranicu, izjavu o akademskoj čestitosti, sažetak i sadržaj Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "d6e5f7a64404b213ea7d86d24dfa486aeacbe8ae26f5d8f27f65f3a4938d824e",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vss-zavrsni--abstract-length",
@@ -279,10 +285,16 @@
       "sourceId": "vss-upute-zavrsni-2023",
       "sourcePage": "1.2.3. Sažetak (i ključne riječi)",
       "quote": "Sadrži minimalno 150 riječi (do maksimalno 250 riječi)",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi i najmanje 150 riječi (donja granica nije upisana jer oblik nema min); sažetak na hrvatskom i jednom od stranih jezika; citat je u izvoru podijeljen u dva retka"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi i najmanje 150 riječi (donja granica nije upisana jer oblik nema min); sažetak na hrvatskom i jednom od stranih jezika; citat je u izvoru podijeljen u dva retka Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "d6e5f7a64404b213ea7d86d24dfa486aeacbe8ae26f5d8f27f65f3a4938d824e",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vss-zavrsni--keywords",
@@ -298,10 +310,16 @@
       "sourceId": "vss-upute-zavrsni-2023",
       "sourcePage": "1.2.3. Sažetak (i ključne riječi)",
       "quote": "navode se 3–5 ključnih riječi",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "d6e5f7a64404b213ea7d86d24dfa486aeacbe8ae26f5d8f27f65f3a4938d824e",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vss-zavrsni--element-caption-rules",
@@ -319,10 +337,16 @@
       "sourceId": "vss-upute-zavrsni-2023",
       "sourcePage": "1.1. Opće upute",
       "quote": "Naslov tablice piše se iznad tablice, a naslov slike ispod slike",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "d6e5f7a64404b213ea7d86d24dfa486aeacbe8ae26f5d8f27f65f3a4938d824e",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vss-zavrsni--element-sources",
@@ -335,10 +359,16 @@
       "sourceId": "vss-upute-zavrsni-2023",
       "sourcePage": "1.1. Opće upute",
       "quote": "Dozvoljeno je napraviti vlastitu preradu slika, grafikona ili tablica tako da se zadrži isti smisao sadržaja, ali promijeni izgled. U takvim se slučajevima također obvezno u nazivu navodi referenca izvornog djela",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi izvor uz tablicu \"(ako se preuzima iz literature)\", a za vlastito izrađen prikaz \"izvor se ne navodi\"; citat je u izvoru podijeljen u retke"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi izvor uz tablicu \"(ako se preuzima iz literature)\", a za vlastito izrađen prikaz \"izvor se ne navodi\"; citat je u izvoru podijeljen u retke Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "d6e5f7a64404b213ea7d86d24dfa486aeacbe8ae26f5d8f27f65f3a4938d824e",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vss-zavrsni--heading-rules",
@@ -353,10 +383,16 @@
       "sourceId": "vss-upute-zavrsni-2023",
       "sourcePage": "Numeriranje i naslovi poglavlja",
       "quote": "Preporučeno je poglavlje razdijeliti do treće razine (npr. 2.1.1.).",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: \"Preporučeno\""
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet: \"Preporučeno\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "heading",
+      "verifiedHash": "d6e5f7a64404b213ea7d86d24dfa486aeacbe8ae26f5d8f27f65f3a4938d824e",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

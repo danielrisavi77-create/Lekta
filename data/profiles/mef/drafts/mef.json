@@ -279,10 +279,16 @@
         "sourceId": "mef-pravilnik-diplomski-2023",
         "sourcePage": "Prilog: Upute za pisanje i tehničko opremanje diplomskog rada, Napomena o sažetku",
         "quote": "Sažetak ima 200 do 400 riječ i",
-        "status": "draft",
+        "status": "verified",
         "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi raspon 200 - 400 riječi (donja granica nije upisana jer oblik nema min), uključujući naslov, autora i ključne riječi, a sažetak i summary pišu se svaki na zasebnoj stranici; citat u izvoru ima razmak u \"riječ i\" (artefakt PDF-a)"
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi raspon 200 - 400 riječi (donja granica nije upisana jer oblik nema min), uključujući naslov, autora i ključne riječi, a sažetak i summary pišu se svaki na zasebnoj stranici; citat u izvoru ima razmak u \"riječ i\" (artefakt PDF-a) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+        "modality": "recommendation",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "2f1e177187c7871d78abba9d73b7827f92641587702269f83b44fea0d4792ec0",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "mef-diplomski--keywords",
@@ -298,10 +304,16 @@
         "sourceId": "mef-pravilnik-diplomski-2023",
         "sourcePage": "Prilog: Upute za pisanje i tehničko opremanje diplomskog rada, Napomena o sažetku",
         "quote": "ključ ne riječ i (tri do pet ključ nih riječ i)",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je podijeljen u dva retka izvora i ima razmake (artefakt PDF-a)"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je podijeljen u dva retka izvora i ima razmake (artefakt PDF-a) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "2f1e177187c7871d78abba9d73b7827f92641587702269f83b44fea0d4792ec0",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "mef-diplomski--element-caption-rules",
@@ -319,10 +331,16 @@
         "sourceId": "mef-pravilnik-diplomski-2023",
         "sourcePage": "Prilog: Upute za pisanje i tehničko opremanje diplomskog rada, Slike i tablice",
         "quote": "nazivi i opisi slika uvijek pišu ISPOD slike, a nazivi i opisi tablica IZNAD tablice",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "2f1e177187c7871d78abba9d73b7827f92641587702269f83b44fea0d4792ec0",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "mef-diplomski--element-sources",
@@ -335,10 +353,16 @@
         "sourceId": "mef-pravilnik-diplomski-2023",
         "sourcePage": "Prilog: Upute za pisanje i tehničko opremanje diplomskog rada, Slike i tablice, Važna napomena",
         "quote": "ste u svakom sluč aju DUŽNI navesti toč an izvor",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; odnosi se na ilustracije i tablice preuzete iz publikacija drugih autora; citat ima razmake (artefakt PDF-a)"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; odnosi se na ilustracije i tablice preuzete iz publikacija drugih autora; citat ima razmake (artefakt PDF-a) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "2f1e177187c7871d78abba9d73b7827f92641587702269f83b44fea0d4792ec0",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       }
     ]
   },

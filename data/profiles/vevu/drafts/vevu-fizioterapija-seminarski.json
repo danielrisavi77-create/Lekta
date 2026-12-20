@@ -109,10 +109,16 @@
       "sourceId": "vevu-fizioterapija-upute-seminarski-2012",
       "sourcePage": "Tehničke karakteristike rada",
       "quote": "i piše se ispod slike",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; tekst .doc izvora nema ispravne dijakritike u strojnom izvlačenju, citat prepisan s ispravnim dijakriticima, provjeriti na snimci"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; tekst .doc izvora nema ispravne dijakritike u strojnom izvlačenju, citat prepisan s ispravnim dijakriticima, provjeriti na snimci Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "19d78b1ea8de951e97fc86b5940995e630d2107d24bc8d086830455424c793d9",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vevu-fizioterapija-seminarski--element-caption-rules-table",
@@ -129,10 +135,16 @@
       "sourceId": "vevu-fizioterapija-upute-seminarski-2012",
       "sourcePage": "Tehničke karakteristike rada",
       "quote": "Ukoliko se koriste tablice, ili grafikoni oni se označavaju isto kao i slike, ali se piše iznad.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi i grafikone (iznad); dijakritici u citatu rekonstruirani, provjeriti na snimci"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi i grafikone (iznad); dijakritici u citatu rekonstruirani, provjeriti na snimci Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); ne boduje se jer nema potvrdenog lokatora ili je obvezujuci izvor bez drugog para ociju.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "19d78b1ea8de951e97fc86b5940995e630d2107d24bc8d086830455424c793d9",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

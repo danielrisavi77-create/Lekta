@@ -147,10 +147,16 @@
       "sourceId": "ferit-upute-zavrsni-2010",
       "sourcePage": "2.4.",
       "quote": "Rad mora sadržavati:",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo uvodni redak popisa; izvor: glavni dio \"do najviše 4 poglavlja\", sažetak na hrvatskom i engleskom jeziku, prilozi \"(ako ih ima)\"; izvor je iz 2010."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je samo uvodni redak popisa; izvor: glavni dio \"do najviše 4 poglavlja\", sažetak na hrvatskom i engleskom jeziku, prilozi \"(ako ih ima)\"; izvor je iz 2010. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "e0d591463e3e452f77ddec8d9f66c25a834acc573f7b4ca72fb2bb397390e9ca",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ferit-zavrsni--element-caption-rules",
@@ -168,10 +174,16 @@
       "sourceId": "ferit-upute-zavrsni-2010",
       "sourcePage": "2.6.",
       "quote": "Numerička oznaka i opis slike pišu se neposredno ispod slike, a numerička oznaka i opis tablice iznad tablice",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor je iz 2010."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor je iz 2010. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "e0d591463e3e452f77ddec8d9f66c25a834acc573f7b4ca72fb2bb397390e9ca",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

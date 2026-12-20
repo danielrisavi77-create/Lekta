@@ -211,10 +211,16 @@
       "sourceId": "vub-sestrinstvo-upute-zavrsni",
       "sourcePage": "1. Struktura završnog rada, točka 13. Sažetak",
       "quote": "Sažetak nije Zaključak i ne smije biti predug (od 100 do najviše 300 riječi).",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Izvor navodi i donju granicu (100 riječi), koju shema ne nosi."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Izvor navodi i donju granicu (100 riječi), koju shema ne nosi. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "8a7313e1f4aada0b0c5d567c6408187fb4c2c117f71e037a344fc80deb9ff559",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vub-zavrsni-sestrinstvo--keywords",
@@ -230,10 +236,16 @@
       "sourceId": "vub-sestrinstvo-upute-zavrsni",
       "sourcePage": "1. Struktura završnog rada, točka 13. Sažetak",
       "quote": "Ključne riječi navode se ispod sažetka (3 do 5 riječi koje najbolje opisuju vaš rad).",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "8a7313e1f4aada0b0c5d567c6408187fb4c2c117f71e037a344fc80deb9ff559",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vub-zavrsni-sestrinstvo--element-caption-rules",
@@ -251,10 +263,16 @@
       "sourceId": "vub-sestrinstvo-upute-zavrsni",
       "sourcePage": "3.3. Tablice i slike",
       "quote": "numerička oznaka i opis slike pišu se neposredno ispod slike (slika se potpisuje), a oznaka i opis tablice iznad tablice (tablica se natpisuje)",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "8a7313e1f4aada0b0c5d567c6408187fb4c2c117f71e037a344fc80deb9ff559",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vub-zavrsni-sestrinstvo--access-date",
@@ -270,7 +288,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     }
   ]
 }

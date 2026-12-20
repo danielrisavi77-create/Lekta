@@ -116,7 +116,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet doslovno: \"Preporuča se\""
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet doslovno: \"Preporuča se\" Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "libertas-zavrsni--required-sections",
@@ -140,7 +140,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo uvodni redak popisa; stavke popisa iz izvora redom: Korice (tvrdi uvez), Naslovna strana, Sadržaj, Uvod, Obrada teme, Zaključak, Literatura, Popis tablica, slika i grafikona; Korice izostavljene jer nisu dio .docx-a"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je samo uvodni redak popisa; stavke popisa iz izvora redom: Korice (tvrdi uvez), Naslovna strana, Sadržaj, Uvod, Obrada teme, Zaključak, Literatura, Popis tablica, slika i grafikona; Korice izostavljene jer nisu dio .docx-a Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "libertas-zavrsni--element-caption-rules",
@@ -161,7 +161,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "libertas-zavrsni--element-sources",
@@ -177,7 +177,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "libertas-zavrsni--citation-style",
@@ -193,7 +193,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet doslovno: \"Prijedlog\"; izvor dopušta i drugi standardni stil (npr. APA) uz strogo poštivanje njegovih pravila"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet doslovno: \"Prijedlog\"; izvor dopušta i drugi standardni stil (npr. APA) uz strogo poštivanje njegovih pravila Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer motor danas koristi korisnikov odabir stila; promjenu stila odobrava vlasnik."
     }
   ],
   "generatedAt": "2026-07-02"

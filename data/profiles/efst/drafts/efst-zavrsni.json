@@ -153,10 +153,104 @@
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit"
     },
-    {"ruleId": "efst-zavrsni--element-caption-rules", "checkId": "element-caption-rules", "value": {"captionPosition": {"table": "above", "figure": "below"}}, "category": "format", "label": "Položaj natpisa: tablica iznad, slika ispod", "machineCheckable": true, "authority": "general", "sourceId": "efst-upute-studentski-radovi-2013", "sourcePage": "4. Oblikovanje teksta", "quote": "Tablice se numeriraju iznad, uz navođenje izvora ispod. Slike, grafikoni i slični grafički prikazi se numeriraju ispod, uz navođenje izvora također ispod.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"},
-    {"ruleId": "efst-zavrsni--element-sources", "checkId": "element-sources", "value": true, "category": "format", "label": "Izvor ispod tablice i slike", "machineCheckable": true, "authority": "general", "sourceId": "efst-upute-studentski-radovi-2013", "sourcePage": "4. Oblikovanje teksta", "quote": "Tablice se numeriraju iznad, uz navođenje izvora ispod. Slike, grafikoni i slični grafički prikazi se numeriraju ispod, uz navođenje izvora također ispod.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"},
-    {"ruleId": "efst-zavrsni--abstract-length", "checkId": "abstract-length", "value": {"hrMaxChars": 1800}, "category": "scope", "label": "Sažetak najviše 1800 znakova", "machineCheckable": true, "authority": "general", "sourceId": "efst-upute-studentski-radovi-2013", "sourcePage": "3. Okvirni sadržaj rada", "quote": "Sažetak se izrađuje na maksimalno jednoj stranici (1.800 znakova) uz obvezno navođenje tri ključne riječi.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor traži sažetak na hrvatskom i jednom stranom jeziku za završne i diplomske radove (bilingual nije upisan jer duljina stranog sažetka nije navedena)"},
-    {"ruleId": "efst-zavrsni--keywords", "checkId": "keywords", "value": {"min": 3, "max": 3}, "category": "scope", "label": "Tri ključne riječi", "machineCheckable": true, "authority": "general", "sourceId": "efst-upute-studentski-radovi-2013", "sourcePage": "3. Okvirni sadržaj rada", "quote": "Sažetak se izrađuje na maksimalno jednoj stranici (1.800 znakova) uz obvezno navođenje tri ključne riječi.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor kaze 'tri ključne riječi', upisano kao točno tri"}
+    {
+      "ruleId": "efst-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj natpisa: tablica iznad, slika ispod",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "efst-upute-studentski-radovi-2013",
+      "sourcePage": "4. Oblikovanje teksta",
+      "quote": "Tablice se numeriraju iznad, uz navođenje izvora ispod. Slike, grafikoni i slični grafički prikazi se numeriraju ispod, uz navođenje izvora također ispod.",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "04a74df6eab084c41f547b6a46ed5b8e26dcac5df4aceb296e82610fed983fbe",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
+      "ruleId": "efst-zavrsni--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor ispod tablice i slike",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "efst-upute-studentski-radovi-2013",
+      "sourcePage": "4. Oblikovanje teksta",
+      "quote": "Tablice se numeriraju iznad, uz navođenje izvora ispod. Slike, grafikoni i slični grafički prikazi se numeriraju ispod, uz navođenje izvora također ispod.",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "04a74df6eab084c41f547b6a46ed5b8e26dcac5df4aceb296e82610fed983fbe",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
+      "ruleId": "efst-zavrsni--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMaxChars": 1800
+      },
+      "category": "scope",
+      "label": "Sažetak najviše 1800 znakova",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "efst-upute-studentski-radovi-2013",
+      "sourcePage": "3. Okvirni sadržaj rada",
+      "quote": "Sažetak se izrađuje na maksimalno jednoj stranici (1.800 znakova) uz obvezno navođenje tri ključne riječi.",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor traži sažetak na hrvatskom i jednom stranom jeziku za završne i diplomske radove (bilingual nije upisan jer duljina stranog sažetka nije navedena) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "04a74df6eab084c41f547b6a46ed5b8e26dcac5df4aceb296e82610fed983fbe",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
+      "ruleId": "efst-zavrsni--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 3
+      },
+      "category": "scope",
+      "label": "Tri ključne riječi",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "efst-upute-studentski-radovi-2013",
+      "sourcePage": "3. Okvirni sadržaj rada",
+      "quote": "Sažetak se izrađuje na maksimalno jednoj stranici (1.800 znakova) uz obvezno navođenje tri ključne riječi.",
+      "status": "verified",
+      "scored": false,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor kaze 'tri ključne riječi', upisano kao točno tri Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "04a74df6eab084c41f547b6a46ed5b8e26dcac5df4aceb296e82610fed983fbe",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
+    }
   ],
   "generatedAt": "2026-07-02"
 }

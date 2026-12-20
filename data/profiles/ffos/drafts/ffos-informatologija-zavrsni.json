@@ -212,9 +212,6 @@
     },
     {
       "ruleId": "ffos-informatologija-zavrsni--element-caption-rules",
-      "modality": "obligation",
-      "scope": "whole",
-      "modalitySource": "agent-read",
       "checkId": "element-caption-rules",
       "value": {
         "captionPosition": {
@@ -231,16 +228,12 @@
       "quote": "Kratak opis slike stavlja se neposredno ispod slike, a kratak opis tablice iznad tablice.",
       "status": "draft",
       "scored": false,
-      "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "ffos-informatologija-zavrsni--required-sections",
-      "modality": "obligation",
-      "scope": "whole",
-      "modalitySource": "agent-read",
       "checkId": "required-sections",
       "value": [
         "Naslovnica",
@@ -263,10 +256,9 @@
       "quote": "Ostale cjeline završnog rada treba poredati kako slijedi:",
       "status": "draft",
       "scored": false,
-      "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Citat je uvodna rečenica popisa, stavke su zasebni odlomci. Prilozi su uvjetni (\"ukoliko ih ima\"); naslovnica je navedena u odlomku prije popisa."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Citat je uvodna rečenica popisa, stavke su zasebni odlomci. Prilozi su uvjetni (\"ukoliko ih ima\"); naslovnica je navedena u odlomku prije popisa. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     }
   ]
 }

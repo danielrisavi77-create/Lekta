@@ -170,7 +170,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; izvorni oblik: najmanje 50 stranica, tj. 90.000 slovnih znakova (broji se od Uvoda do kraja rada; u pravilu 1.800 znakova po stranici)"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; izvorni oblik: najmanje 50 stranica, tj. 90.000 slovnih znakova (broji se od Uvoda do kraja rada; u pravilu 1.800 znakova po stranici) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-germanistika-diplomski--access-date",
@@ -186,7 +186,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-germanistika-diplomski--required-sections",
@@ -214,7 +214,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; citat pokriva samo uvodni redak popisa, ne sve stavke; izostavljeni Methodisch-didaktischer Vorschlag (cl. 4: 'može ali ne mora', samo nastavnicki smjer) i Prilozi (ako postoje)"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; citat pokriva samo uvodni redak popisa, ne sve stavke; izostavljeni Methodisch-didaktischer Vorschlag (cl. 4: 'može ali ne mora', samo nastavnicki smjer) i Prilozi (ako postoje) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     }
   ]
 }

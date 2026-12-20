@@ -179,7 +179,20 @@
     {
       "ruleId": "fpzpu-zavrsni--required-sections",
       "checkId": "required-sections",
-      "value": ["prva ili vanjska naslovna stranica", "druga ili unutarnja naslovna stranica", "izjava o akademskoj cestitosti", "izjava o koristenju autorskog djela", "sadrzaj", "uvod", "obrada teme", "zakljucak", "popis literature i drugih izvora", "prilozi", "sazetak", "kljucne rijeci"],
+      "value": [
+        "prva ili vanjska naslovna stranica",
+        "druga ili unutarnja naslovna stranica",
+        "izjava o akademskoj cestitosti",
+        "izjava o koristenju autorskog djela",
+        "sadrzaj",
+        "uvod",
+        "obrada teme",
+        "zakljucak",
+        "popis literature i drugih izvora",
+        "prilozi",
+        "sazetak",
+        "kljucne rijeci"
+      ],
       "category": "structure",
       "label": "Sastavni dijelovi završnog rada",
       "machineCheckable": true,
@@ -190,7 +203,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo uvodni dio retka popisa (cijeli stavak (1) počinje opisom formata, fonta i margina) i ne pokriva stavke; prilozi su u izvoru \"ako postoje\"; sažetak i ključne riječi na hrvatskom, jeziku rada i engleskom; izvor je Pravilnik o završnom radu (ne imenuje diplomski rad)"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo uvodni dio retka popisa (cijeli stavak (1) počinje opisom formata, fonta i margina) i ne pokriva stavke; prilozi su u izvoru \"ako postoje\"; sažetak i ključne riječi na hrvatskom, jeziku rada i engleskom; izvor je Pravilnik o završnom radu (ne imenuje diplomski rad) Provjera 2026-12-20: ostaje nacrt (Popis iz izvora (članak 5.) navodi priloge kao \"ako postoje\", a vrijednost ih navodi kao obvezne.)."
     }
   ]
 }

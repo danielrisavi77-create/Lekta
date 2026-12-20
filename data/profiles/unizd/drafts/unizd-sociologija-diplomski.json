@@ -217,7 +217,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvorni oblik: \"od 64 do 80 kartica\" (kartica = 1800 znakova s razmacima, s fusnotama); ne računaju se naslovna stranica, sadržaj, sažeci, popis literature i prilozi."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvorni oblik: \"od 64 do 80 kartica\" (kartica = 1800 znakova s razmacima, s fusnotama); ne računaju se naslovna stranica, sadržaj, sažeci, popis literature i prilozi. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-sociologija-diplomski--keywords",
@@ -236,7 +236,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Isto vrijedi za Key words na engleskom (\"3-5 pojmova\")."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Isto vrijedi za Key words na engleskom (\"3-5 pojmova\"). Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-sociologija-diplomski--abstract-length",
@@ -255,7 +255,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Za engleski izvor kaže samo \"identičan sažetku na hrvatskom\", pa enMax nije upisan."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Za engleski izvor kaže samo \"identičan sažetku na hrvatskom\", pa enMax nije upisan. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-sociologija-diplomski--access-date",
@@ -271,7 +271,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izuzetak: rad/članak pronađen u bazi podataka."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izuzetak: rad/članak pronađen u bazi podataka. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-sociologija-diplomski--quote-locator",
@@ -287,7 +287,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor traži stranicu uz doslovni citat; za parafrazu to ne navodi."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvor traži stranicu uz doslovni citat; za parafrazu to ne navodi. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-sociologija-diplomski--element-caption-rules-table",
@@ -307,7 +307,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-sociologija-diplomski--element-caption-rules-figure",
@@ -327,7 +327,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-sociologija-diplomski--citation-style",
@@ -343,7 +343,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze \"modificirani harvardski ili abecedni stil\"; upisan najbliži token harvard. Izvor propisuje i vlastiti oblik (npr. Berger i Luckmann, 1966: 119)."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. TUMACENJE: izvor kaze \"modificirani harvardski ili abecedni stil\"; upisan najbliži token harvard. Izvor propisuje i vlastiti oblik (npr. Berger i Luckmann, 1966: 119). Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer motor danas koristi korisnikov odabir stila; promjenu stila odobrava vlasnik."
     }
   ]
 }

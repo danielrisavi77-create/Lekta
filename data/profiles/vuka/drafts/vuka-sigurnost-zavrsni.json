@@ -147,10 +147,16 @@
       "sourceId": "vuka-sigurnost-upute-2026",
       "sourcePage": null,
       "quote": "raščlanjivanje unutar jedne glave ne bi trebalo prelaziti četiri razine",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet izvora: 'opća preporuka glasi: ... ne bi trebalo prelaziti četiri razine'. Izvor ne kaze broji li se glava kao prva razina. Lokator (nepotvrden): odjeljak 3.6. Tekst."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Modalitet izvora: 'opća preporuka glasi: ... ne bi trebalo prelaziti četiri razine'. Izvor ne kaze broji li se glava kao prva razina. Lokator (nepotvrden): odjeljak 3.6. Tekst. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "heading",
+      "verifiedHash": "53f81d674eab02246a2fdca11e8c440fe55b3713de085b3a4910793a96608245",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuka-sigurnost-zavrsni--element-caption-rules-table",
@@ -167,10 +173,16 @@
       "sourceId": "vuka-sigurnost-upute-2026",
       "sourcePage": null,
       "quote": "tablice se u radu označavaju isključivo tekstom iznad tablice",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika Lokator (nepotvrden): odjeljak 3.6. Tekst."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Lokator (nepotvrden): odjeljak 3.6. Tekst. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); ne boduje se jer nema potvrdenog lokatora ili je obvezujuci izvor bez drugog para ociju.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "53f81d674eab02246a2fdca11e8c440fe55b3713de085b3a4910793a96608245",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuka-sigurnost-zavrsni--element-caption-rules-figure",
@@ -187,10 +199,16 @@
       "sourceId": "vuka-sigurnost-upute-2026",
       "sourcePage": null,
       "quote": "slike se u radu označavaju isključivo tekstom ispod slike",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika Lokator (nepotvrden): odjeljak 3.6. Tekst."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Lokator (nepotvrden): odjeljak 3.6. Tekst. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); ne boduje se jer nema potvrdenog lokatora ili je obvezujuci izvor bez drugog para ociju.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "53f81d674eab02246a2fdca11e8c440fe55b3713de085b3a4910793a96608245",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuka-sigurnost-zavrsni--element-sources",
@@ -203,10 +221,16 @@
       "sourceId": "vuka-sigurnost-upute-2026",
       "sourcePage": null,
       "quote": "dok je u uglatoj zagradi naznačen izvor tablice",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Isto za slike: 'u uglatoj zagradi označava izvor slike'. Lokator (nepotvrden): odjeljak 3.6. Tekst."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Isto za slike: 'u uglatoj zagradi označava izvor slike'. Lokator (nepotvrden): odjeljak 3.6. Tekst. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "53f81d674eab02246a2fdca11e8c440fe55b3713de085b3a4910793a96608245",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuka-sigurnost-zavrsni--access-date",
@@ -222,7 +246,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika Lokator (nepotvrden): odjeljak 3.7. Literatura."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Lokator (nepotvrden): odjeljak 3.7. Literatura. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "vuka-sigurnost-zavrsni--abstract-length",
@@ -237,10 +261,16 @@
       "sourceId": "vuka-sigurnost-upute-2026",
       "sourcePage": null,
       "quote": "Nakon predgovora na zasebnoj strani piše se sažetak rada i ključne riječi na hrvatskom i engleskom jeziku.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor ne navodi najvecu duljinu ni broj kljucnih rijeci. Lokator (nepotvrden): odjeljak 3.4. Sažetak i ključne riječi."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvor ne navodi najvecu duljinu ni broj kljucnih rijeci. Lokator (nepotvrden): odjeljak 3.4. Sažetak i ključne riječi. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); ne boduje se jer nema potvrdenog lokatora ili je obvezujuci izvor bez drugog para ociju.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "53f81d674eab02246a2fdca11e8c440fe55b3713de085b3a4910793a96608245",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

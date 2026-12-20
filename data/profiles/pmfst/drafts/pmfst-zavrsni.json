@@ -169,10 +169,16 @@
       "sourceId": "pmfst-upute-zavrsni",
       "sourcePage": "uvodni dio uputa, nakon točke 6.",
       "quote": "Završni rad se sastoji od četiri poglavlja:",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "cb10791e4870d567ac32565c5ec4a0b2c600f538b34064ae1a3fcdc1e6d5a8a1",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pmfst-zavrsni--abstract-length",
@@ -187,10 +193,16 @@
       "sourceId": "pmfst-upute-zavrsni",
       "sourcePage": "poglavlje 3. Sažetak",
       "quote": "Kratki prikaz čitavog rada uključivši uvod i razradu, s najvažnijim činjenicama (do 200 riječi i znakova)",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: izvor kaže \"do 200 riječi i znakova\"; upisano kao 200 riječi)"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (TUMACENJE: izvor kaže \"do 200 riječi i znakova\"; upisano kao 200 riječi) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "cb10791e4870d567ac32565c5ec4a0b2c600f538b34064ae1a3fcdc1e6d5a8a1",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pmfst-zavrsni--element-caption-rules-figure",
@@ -207,10 +219,16 @@
       "sourceId": "pmfst-upute-zavrsni",
       "sourcePage": "točka 1. Uvod",
       "quote": "Broj slike i opis slike idu ispod slike.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "cb10791e4870d567ac32565c5ec4a0b2c600f538b34064ae1a3fcdc1e6d5a8a1",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pmfst-zavrsni--element-caption-rules-table",
@@ -227,10 +245,16 @@
       "sourceId": "pmfst-upute-zavrsni",
       "sourcePage": "točka 1. Uvod",
       "quote": "Broj tablice i opis tablice idu iznad tablice.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "cb10791e4870d567ac32565c5ec4a0b2c600f538b34064ae1a3fcdc1e6d5a8a1",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pmfst-zavrsni--element-sources",
@@ -243,10 +267,16 @@
       "sourceId": "pmfst-upute-zavrsni",
       "sourcePage": "točka 1. Uvod",
       "quote": "U zagradama iza opisa slike treba navesti izvor odakle smo preuzeli sliku.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (za tablicu: \"Ako je tablica preuzeta iz nekog drugog izvora taj izvor se navodi u zagradama.\")"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (za tablicu: \"Ako je tablica preuzeta iz nekog drugog izvora taj izvor se navodi u zagradama.\") Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "cb10791e4870d567ac32565c5ec4a0b2c600f538b34064ae1a3fcdc1e6d5a8a1",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pmfst-zavrsni--access-date",
@@ -262,7 +292,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     }
   ],
   "generatedAt": "2026-07-02"

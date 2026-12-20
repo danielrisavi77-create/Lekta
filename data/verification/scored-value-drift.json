@@ -5,7 +5,7 @@
   "counts": {
     "citation:not-applied": 10,
     "citation:non-canonical-token": 2,
-    "citation:pending": 80,
+    "citation:pending": 66,
     "citation:unbacked": 56,
     "profilesDemoted": 0
   },
@@ -103,16 +103,6 @@
       "sourcePage": null
     },
     {
-      "profileId": "medri-farmacija-diplomski",
-      "ruleId": "medri-farmacija-diplomski--citation-style",
-      "claimValue": "vancouver",
-      "liveValue": "vancouver",
-      "scored": false,
-      "sourceId": "medri-naputak-diplomski-farmacija-2025",
-      "sourcePage": "III. Tehničke upute, Sadržaj diplomskog rada",
-      "kind": "pending"
-    },
-    {
       "profileId": "fmtu-zavrsni",
       "ruleId": null,
       "kind": "unbacked",
@@ -173,16 +163,6 @@
       "sourcePage": null
     },
     {
-      "profileId": "mefst-diplomski",
-      "ruleId": "mefst-diplomski--citation-style",
-      "claimValue": "vancouver",
-      "liveValue": "vancouver",
-      "scored": false,
-      "sourceId": "mefst-uputa-diplomski-2021",
-      "sourcePage": "15. Literatura (reference)",
-      "kind": "pending"
-    },
-    {
       "profileId": "ferit-zavrsni",
       "ruleId": null,
       "kind": "unbacked",
@@ -231,46 +211,6 @@
       "scored": false,
       "sourceId": null,
       "sourcePage": null
-    },
-    {
-      "profileId": "efos-zavrsni",
-      "ruleId": "efos-zavrsni--citation-style",
-      "claimValue": "harvard",
-      "liveValue": "harvard",
-      "scored": false,
-      "sourceId": "efos-upute-studentski-2023",
-      "sourcePage": "Opće upute za oblikovanje rada",
-      "kind": "pending"
-    },
-    {
-      "profileId": "efos-diplomski",
-      "ruleId": "efos-diplomski--citation-style",
-      "claimValue": "harvard",
-      "liveValue": "harvard",
-      "scored": false,
-      "sourceId": "efos-upute-studentski-2023",
-      "sourcePage": "Opće upute za oblikovanje rada",
-      "kind": "pending"
-    },
-    {
-      "profileId": "mefos-zavrsni",
-      "ruleId": "mefos-zavrsni--citation-style",
-      "claimValue": "vancouver",
-      "liveValue": "vancouver",
-      "scored": false,
-      "sourceId": "mefos-upute-radovi-2025",
-      "sourcePage": "odjeljak 4.9. Literatura (referencije)",
-      "kind": "pending"
-    },
-    {
-      "profileId": "mefos-diplomski",
-      "ruleId": "mefos-diplomski--citation-style",
-      "claimValue": "vancouver",
-      "liveValue": "vancouver",
-      "scored": false,
-      "sourceId": "mefos-upute-radovi-2025",
-      "sourcePage": "odjeljak 4.9. Literatura (referencije)",
-      "kind": "pending"
     },
     {
       "profileId": "kemos-zavrsni",
@@ -333,26 +273,6 @@
       "sourcePage": null
     },
     {
-      "profileId": "unidu-ekonomija-zavrsni",
-      "ruleId": "unidu-ekonomija-zavrsni--citation-style",
-      "claimValue": "harvard",
-      "liveValue": "harvard",
-      "scored": false,
-      "sourceId": "unidu-ekonomija-prirucnik-2024",
-      "sourcePage": "Prirucnik, Kako citirati koristene izvore i napraviti popis literature? (str. 12)",
-      "kind": "pending"
-    },
-    {
-      "profileId": "unidu-ekonomija-diplomski",
-      "ruleId": "unidu-ekonomija-diplomski--citation-style",
-      "claimValue": "harvard",
-      "liveValue": "harvard",
-      "scored": false,
-      "sourceId": "unidu-ekonomija-prirucnik-2024",
-      "sourcePage": "Prirucnik, Kako citirati koristene izvore i napraviti popis literature? (str. 12)",
-      "kind": "pending"
-    },
-    {
       "profileId": "unidu-umjetnost-diplomski",
       "ruleId": "unidu-umjetnost-diplomski--citation-style",
       "claimValue": "chicago-notes",
@@ -360,16 +280,6 @@
       "scored": false,
       "sourceId": "unidu-umjetnost-naputak",
       "sourcePage": "Naputak, §III Upute za navodjenje bibliografskih i drugih izvora (str. 6)",
-      "kind": "pending"
-    },
-    {
-      "profileId": "medri-medicina-diplomski",
-      "ruleId": "medri-medicina-diplomski--citation-style",
-      "claimValue": "vancouver",
-      "liveValue": "vancouver",
-      "scored": false,
-      "sourceId": "medri-naputak-diplomski-2026",
-      "sourcePage": "Sadržaj diplomskog rada, Literatura",
       "kind": "pending"
     },
     {
@@ -503,16 +413,6 @@
       "sourcePage": null
     },
     {
-      "profileId": "ffri-psihologija-diplomski",
-      "ruleId": "ffri-psihologija-diplomski--citation-style",
-      "claimValue": "apa7",
-      "liveValue": "apa7",
-      "scored": false,
-      "sourceId": "ffri-psihologija-brosura-2022",
-      "sourcePage": "str. 10, odjeljak 6.3.5 Literatura",
-      "kind": "pending"
-    },
-    {
       "profileId": "ffri-povum-zavrsni",
       "ruleId": null,
       "kind": "unbacked",
@@ -643,26 +543,6 @@
       "sourcePage": null
     },
     {
-      "profileId": "fdmz-diplomski",
-      "ruleId": "fdmz-diplomski--citation-style",
-      "claimValue": "vancouver",
-      "liveValue": "vancouver",
-      "scored": false,
-      "sourceId": "fdmz-upute-2025",
-      "sourcePage": "2.8. Literatura (reference)",
-      "kind": "pending"
-    },
-    {
-      "profileId": "foozos-diplomski",
-      "ruleId": "foozos-diplomski--citation-style",
-      "claimValue": "apa7",
-      "liveValue": "apa7",
-      "scored": false,
-      "sourceId": "foozos-smjernice-s-empirijskim",
-      "sourcePage": "Popis literature",
-      "kind": "pending"
-    },
-    {
       "profileId": "biolos-zavrsni",
       "ruleId": null,
       "kind": "unbacked",
@@ -723,16 +603,6 @@
       "sourcePage": null
     },
     {
-      "profileId": "unizd-ekologija-diplomski",
-      "ruleId": "unizd-ekologija-diplomski--citation-style",
-      "claimValue": "harvard",
-      "liveValue": "harvard",
-      "scored": false,
-      "sourceId": "unizd-ekologija-upute-diplomski",
-      "sourcePage": "Prilog 2, Izgled diplomskog rada",
-      "kind": "pending"
-    },
-    {
       "profileId": "unizd-ekologija-zavrsni",
       "ruleId": "unizd-ekologija-zavrsni--citation-style",
       "claimValue": "harvard",
@@ -751,16 +621,6 @@
       "scored": false,
       "sourceId": null,
       "sourcePage": null
-    },
-    {
-      "profileId": "unizd-geografija-diplomski",
-      "ruleId": "unizd-geografija-diplomski--citation-style",
-      "claimValue": "harvard",
-      "liveValue": "harvard",
-      "scored": false,
-      "sourceId": "unizd-geografija-upute-2015",
-      "sourcePage": "Odjeljak A, 4. Obrada teme rada s raspravom, Referiranje u glavnom poglavlju",
-      "kind": "pending"
     },
     {
       "profileId": "unizd-zdravstvo-zavrsni",

@@ -166,7 +166,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (citat bez dijakritika jer tekstni sloj PDF-a ne sadrži č, ć, š, ž; stavka je navedena \"ako su poznati\" podatci)"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (citat bez dijakritika jer tekstni sloj PDF-a ne sadrži č, ć, š, ž; stavka je navedena \"ako su poznati\" podatci) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     }
   ]
 }

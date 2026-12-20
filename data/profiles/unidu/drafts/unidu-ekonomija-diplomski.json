@@ -130,9 +130,9 @@
     },
     {
       "ruleId": "unidu-ekonomija-diplomski--page-count",
-      "modality": "directive",
+      "modality": "recommendation",
       "scope": "whole",
-      "modalitySource": "mechanical",
+      "modalitySource": "human",
       "checkId": "page-count",
       "value": {
         "min": 40,
@@ -145,18 +145,20 @@
       "sourceId": "unidu-ekonomija-prirucnik-2024",
       "sourcePage": "Prirucnik, Kako treba izgledati napisani rad? (str. 13)",
       "quote": "Za završni rad prihvatljiv opseg je od 30 do 40 stranica, dok diplomski rad treba biti opsežniji te imati između 40 i 60 stranica.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-20",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Izvor dodaje da se u navedene stranice ne ubrajaju sazetci, sadrzaj, popis literature i prilozi."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Izvor dodaje da se u navedene stranice ne ubrajaju sazetci, sadrzaj, popis literature i prilozi. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "verifiedHash": "42164f5e762c1c0a5a404fe30cbd9c02e2fd763d5755fb3b1cae7da0bb2f93fb",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unidu-ekonomija-diplomski--citation-style",
       "modality": "directive",
       "scope": "whole",
-      "modalitySource": "mechanical",
+      "modalitySource": "human",
       "checkId": "citation-style",
       "value": "harvard",
       "category": "citation",
@@ -166,18 +168,20 @@
       "sourceId": "unidu-ekonomija-prirucnik-2024",
       "sourcePage": "Prirucnik, Kako citirati koristene izvore i napraviti popis literature? (str. 12)",
       "quote": "Citirajte uporabom tzv. Harvardskog stila citiranja.",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-20",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Registar biljezi da je citiranje u ovom izvoru advisory (smjernice); odluka o modalitetu je ljudska; izvor imenuje Harvard; kanonski token harvard."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Registar biljezi da je citiranje u ovom izvoru advisory (smjernice); odluka o modalitetu je ljudska; izvor imenuje Harvard; kanonski token harvard. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "verifiedHash": "42164f5e762c1c0a5a404fe30cbd9c02e2fd763d5755fb3b1cae7da0bb2f93fb",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unidu-ekonomija-diplomski--reference-count",
       "modality": "directive",
       "scope": "whole",
-      "modalitySource": "mechanical",
+      "modalitySource": "human",
       "checkId": "reference-count",
       "value": 20,
       "category": "scope",
@@ -187,18 +191,20 @@
       "sourceId": "unidu-ekonomija-prirucnik-2024",
       "sourcePage": "Prirucnik, Pisanje rada u skladu s propisanom strukturom, odjeljak Literatura (str. 10)",
       "quote": "U literaturu uključite minimalno 20 izvora.",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-20",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Odjeljak je napisan uz teorijski rad; prirucnik vrijedi za zavrsni/diplomski."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Odjeljak je napisan uz teorijski rad; prirucnik vrijedi za zavrsni/diplomski. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "verifiedHash": "42164f5e762c1c0a5a404fe30cbd9c02e2fd763d5755fb3b1cae7da0bb2f93fb",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unidu-ekonomija-diplomski--required-sections",
       "modality": "directive",
       "scope": "whole",
-      "modalitySource": "mechanical",
+      "modalitySource": "human",
       "checkId": "required-sections",
       "value": [
         {
@@ -268,12 +274,14 @@
       "sourceId": "unidu-ekonomija-prirucnik-2024",
       "sourcePage": "Prirucnik, Pisanje rada u skladu s propisanom strukturom (str. 9)",
       "quote": "U teorijski rad uključite sljedeće dijelove:",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-20",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Popis (korice, potkorice, sazetak na hrvatskom i engleskom, sadrzaj, uvod, razrada teme, zakljucak, literatura, prilozi, izjava) stoji kao natuknice ispod citirane recenice; korice, potkorice i razrada teme nisu upisani jer nisu naslovi koji se provjeravaju. Termini za engleski sazetak (Abstract, Summary) su pretpostavka za provjeru, izvor ne imenuje naslov. Za diplomski rad izvor trazi obvezan empirijski dio (metodologija, rezultati, rasprava) unutar razrade teme."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Popis (korice, potkorice, sazetak na hrvatskom i engleskom, sadrzaj, uvod, razrada teme, zakljucak, literatura, prilozi, izjava) stoji kao natuknice ispod citirane recenice; korice, potkorice i razrada teme nisu upisani jer nisu naslovi koji se provjeravaju. Termini za engleski sazetak (Abstract, Summary) su pretpostavka za provjeru, izvor ne imenuje naslov. Za diplomski rad izvor trazi obvezan empirijski dio (metodologija, rezultati, rasprava) unutar razrade teme. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "verifiedHash": "42164f5e762c1c0a5a404fe30cbd9c02e2fd763d5755fb3b1cae7da0bb2f93fb",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

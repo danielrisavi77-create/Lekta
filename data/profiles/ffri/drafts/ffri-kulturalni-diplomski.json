@@ -279,8 +279,8 @@
     {
       "ruleId": "ffri-kulturalni-diplomski--reference-count",
       "scope": "whole",
-      "modality": "obligation",
-      "modalitySource": "agent-read",
+      "modality": "directive",
+      "modalitySource": "human",
       "checkId": "reference-count",
       "value": 40,
       "category": "scope",
@@ -290,18 +290,20 @@
       "sourceId": "ffri-kulturalni-upute-2021",
       "sourcePage": "str. 3, odjeljak 2. Diplomski rad",
       "quote": "Diplomski rad mora imati najmanje 60 kartica teksta i 40 referenci.",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-20",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "verifiedHash": "5497e20bc8b063fce733ab100671956ea835898eaa8dd38ca43c2f1e9a9ca4dd",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ffri-kulturalni-diplomski--required-sections",
       "scope": "whole",
-      "modality": "obligation",
-      "modalitySource": "agent-read",
+      "modality": "directive",
+      "modalitySource": "human",
       "checkId": "required-sections",
       "value": [
         "Naslovna stranica",
@@ -321,12 +323,14 @@
       "sourceId": "ffri-kulturalni-upute-2021",
       "sourcePage": "str. 4, odjeljak 2. Diplomski rad (formalni elementi i sadržajne cjeline)",
       "quote": "Diplomski rad treba sadržavati sljedeće formalne elemente i sadržajne cjeline:",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-20",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "verifiedHash": "5497e20bc8b063fce733ab100671956ea835898eaa8dd38ca43c2f1e9a9ca4dd",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

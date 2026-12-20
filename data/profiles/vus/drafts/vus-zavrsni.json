@@ -104,7 +104,9 @@
     {
       "ruleId": "vus-zavrsni--page-count",
       "checkId": "page-count",
-      "value": {"min": 30},
+      "value": {
+        "min": 30
+      },
       "category": "scope",
       "label": "Najmanji opseg rada (stranice)",
       "machineCheckable": true,
@@ -115,12 +117,14 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; broji se od Uvoda do uključivo Zaključka, bez literature i priloga"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; broji se od Uvoda do uključivo Zaključka, bez literature i priloga Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "vus-zavrsni--abstract-length",
       "checkId": "abstract-length",
-      "value": {"hrMax": 300},
+      "value": {
+        "hrMax": 300
+      },
       "category": "scope",
       "label": "Najveća duljina sažetka (riječi)",
       "machineCheckable": true,
@@ -131,12 +135,15 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; granica je navedena na obrascu Temeljne dokumentacijske kartice"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; granica je navedena na obrascu Temeljne dokumentacijske kartice Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "vus-zavrsni--keywords",
       "checkId": "keywords",
-      "value": {"min": 3, "max": 5},
+      "value": {
+        "min": 3,
+        "max": 5
+      },
       "category": "scope",
       "label": "Broj ključnih riječi",
       "machineCheckable": true,
@@ -147,12 +154,16 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; granica je navedena na obrascu Temeljne dokumentacijske kartice"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; granica je navedena na obrascu Temeljne dokumentacijske kartice Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "vus-zavrsni--element-caption-rules-table",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above"}},
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
       "category": "format",
       "label": "Položaj naslova tablice",
       "machineCheckable": true,
@@ -163,7 +174,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; položaj naslova slike izvor ne navodi izričito"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; položaj naslova slike izvor ne navodi izričito Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     }
   ]
 }

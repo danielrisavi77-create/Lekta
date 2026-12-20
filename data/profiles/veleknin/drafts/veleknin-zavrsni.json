@@ -201,7 +201,10 @@
     {
       "ruleId": "veleknin-zavrsni--abstract-length",
       "checkId": "abstract-length",
-      "value": {"hrMax": 200, "bilingual": true},
+      "value": {
+        "hrMax": 200,
+        "bilingual": true
+      },
       "category": "scope",
       "label": "Najveća duljina sažetka (riječi)",
       "machineCheckable": true,
@@ -209,15 +212,24 @@
       "sourceId": "veleknin-upute-zavrsni-2020",
       "sourcePage": "4.6. Sažetak",
       "quote": "Poželjan opseg sažetka je do 200 riječi.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: \"Poželjan opseg\"; izvor traži sažetak i na engleskom jeziku, ali granicu za engleski ne navodi posebno"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet: \"Poželjan opseg\"; izvor traži sažetak i na engleskom jeziku, ali granicu za engleski ne navodi posebno Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "e383dfbd3d6a65ad512f50db2d54a281a47fefc60e8c1b71c6dc6ff951837448",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "veleknin-zavrsni--keywords",
       "checkId": "keywords",
-      "value": {"min": 3, "max": 5},
+      "value": {
+        "min": 3,
+        "max": 5
+      },
       "category": "scope",
       "label": "Broj ključnih riječi",
       "machineCheckable": true,
@@ -225,15 +237,26 @@
       "sourceId": "veleknin-upute-zavrsni-2020",
       "sourcePage": "4.6. Sažetak",
       "quote": "Na kraju sažetka treba navesti 3 – 5 ključnih riječi.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "e383dfbd3d6a65ad512f50db2d54a281a47fefc60e8c1b71c6dc6ff951837448",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "veleknin-zavrsni--element-caption-rules",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above", "figure": "below"}},
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
       "category": "format",
       "label": "Položaj naslova tablice i slike",
       "machineCheckable": true,
@@ -241,10 +264,16 @@
       "sourceId": "veleknin-upute-zavrsni-2020",
       "sourcePage": "3. Opće upute za oblikovanje",
       "quote": "Naslov tablice piše se iznad tablice, poravnato uz lijevi rub teksta. Naslov slike ili grafa piše se ispod slike ili grafa, centrirano na stranici.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "e383dfbd3d6a65ad512f50db2d54a281a47fefc60e8c1b71c6dc6ff951837448",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "veleknin-zavrsni--element-sources",
@@ -257,10 +286,16 @@
       "sourceId": "veleknin-upute-zavrsni-2020",
       "sourcePage": "3. Opće upute za oblikovanje",
       "quote": "Ako su tablica, slika ili graf preuzeti iz drugog izvora potrebno je navesti Izvor:",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; uvjetno: samo za preuzete prikaze"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; uvjetno: samo za preuzete prikaze Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "e383dfbd3d6a65ad512f50db2d54a281a47fefc60e8c1b71c6dc6ff951837448",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-03"

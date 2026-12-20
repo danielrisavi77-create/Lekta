@@ -115,10 +115,16 @@
       "sourceId": "unidu-sestrinstvo-preporuke",
       "sourcePage": null,
       "quote": "Preporučeni opseg rada je 30-50 stranica.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet: \"Preporučeni opseg\""
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Modalitet: \"Preporučeni opseg\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "50853e52e68b8e3d18129054f2b4c376b925b64e91576f0c3e1f76a6377b6c2c",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unidu-sestrinstvo-zavrsni--abstract-length",
@@ -133,10 +139,16 @@
       "sourceId": "unidu-sestrinstvo-preporuke",
       "sourcePage": "Struktura i sadržaj, pregledni rad, 3. sažetak",
       "quote": "Opseg sažetka je 300500 riječi.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. U izvoru je crtica izgubljena (\"300500\"), vjerojatno 300-500; upisana samo gornja granica; sažetak se navodi samo za pregledni rad, ne i za rad s provedenim istraživanjem"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. U izvoru je crtica izgubljena (\"300500\"), vjerojatno 300-500; upisana samo gornja granica; sažetak se navodi samo za pregledni rad, ne i za rad s provedenim istraživanjem Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "50853e52e68b8e3d18129054f2b4c376b925b64e91576f0c3e1f76a6377b6c2c",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unidu-sestrinstvo-zavrsni--element-caption-rules",
@@ -154,10 +166,16 @@
       "sourceId": "unidu-sestrinstvo-preporuke",
       "sourcePage": "Struktura i sadržaj, rad s istraživanjem, 6. rezultati",
       "quote": "Naslov tablice piše se iznad nje, a opisi slika i crteža ispod njih.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "50853e52e68b8e3d18129054f2b4c376b925b64e91576f0c3e1f76a6377b6c2c",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unidu-sestrinstvo-zavrsni--access-date",
@@ -173,7 +191,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     }
   ]
 }

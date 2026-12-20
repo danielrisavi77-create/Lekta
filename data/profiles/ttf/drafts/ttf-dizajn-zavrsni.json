@@ -206,10 +206,16 @@
       "sourceId": "ttf-upute-zavrsni-diplomski",
       "sourcePage": "Struktura završnog/diplomskog rada",
       "quote": "Poželjno je da sažetak nema više od 250 riječi",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"Poželjno je\"; sažetak i ključne riječi na hrvatskom i engleskom jeziku na zasebnim stranicama)"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (modalitet: \"Poželjno je\"; sažetak i ključne riječi na hrvatskom i engleskom jeziku na zasebnim stranicama) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "a56354fe4ac7435f101d47bd4259a5ea3a6d81a0e7d180b8032c6c774c6e3500",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ttf-dizajn-zavrsni--keywords",
@@ -225,10 +231,16 @@
       "sourceId": "ttf-upute-zavrsni-diplomski",
       "sourcePage": "Struktura završnog/diplomskog rada",
       "quote": "te da je istaknuto tri (3) do pet (5) ključnih riječi",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"Poželjno je da ... je istaknuto tri (3) do pet (5) ključnih riječi\")"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (modalitet: \"Poželjno je da ... je istaknuto tri (3) do pet (5) ključnih riječi\") Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "a56354fe4ac7435f101d47bd4259a5ea3a6d81a0e7d180b8032c6c774c6e3500",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ttf-dizajn-zavrsni--element-caption-rules",
@@ -246,10 +258,16 @@
       "sourceId": "ttf-upute-zavrsni-diplomski",
       "sourcePage": "Tablice, slike i formule",
       "quote": "Brojevi i naslovi tablica nalaze se uvijek iznad tablica. Brojevi i naslovi slika nalaze se uvijek ispod slika.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "a56354fe4ac7435f101d47bd4259a5ea3a6d81a0e7d180b8032c6c774c6e3500",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ttf-dizajn-zavrsni--element-sources",
@@ -262,10 +280,16 @@
       "sourceId": "ttf-upute-zavrsni-diplomski",
       "sourcePage": "Tablice, slike i formule",
       "quote": "Ako ilustracija nije izvoran doprinos autora obavezno je navođenje izvora",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (vrijedi za ilustracije koje nisu izvoran doprinos autora; izvor se navodi neposredno ispod ilustracije)"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (vrijedi za ilustracije koje nisu izvoran doprinos autora; izvor se navodi neposredno ispod ilustracije) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "a56354fe4ac7435f101d47bd4259a5ea3a6d81a0e7d180b8032c6c774c6e3500",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

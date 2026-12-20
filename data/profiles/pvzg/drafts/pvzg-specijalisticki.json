@@ -179,7 +179,10 @@
     {
       "ruleId": "pvzg-specijalisticki--abstract-length",
       "checkId": "abstract-length",
-      "value": {"hrMax": 300, "bilingual": true},
+      "value": {
+        "hrMax": 300,
+        "bilingual": true
+      },
       "category": "scope",
       "label": "Duljina sažetka",
       "machineCheckable": true,
@@ -190,12 +193,14 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Izvor navodi i donju granicu (250 riječi), koju shema ne nosi. Sažetak mora biti na hrvatskom i engleskom jeziku; duljina za engleski nije posebno navedena."
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Izvor navodi i donju granicu (250 riječi), koju shema ne nosi. Sažetak mora biti na hrvatskom i engleskom jeziku; duljina za engleski nije posebno navedena. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "pvzg-specijalisticki--keywords",
       "checkId": "keywords",
-      "value": {"max": 5},
+      "value": {
+        "max": 5
+      },
       "category": "scope",
       "label": "Broj ključnih riječi",
       "machineCheckable": true,
@@ -206,12 +211,16 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "pvzg-specijalisticki--element-caption-rules-table",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above"}},
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
       "category": "format",
       "label": "Položaj natpisa tablice",
       "machineCheckable": true,
@@ -222,12 +231,16 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "pvzg-specijalisticki--element-caption-rules-figure",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"figure": "below"}},
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
       "category": "format",
       "label": "Položaj natpisa slike",
       "machineCheckable": true,
@@ -238,7 +251,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "pvzg-specijalisticki--element-sources",
@@ -254,12 +267,23 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "pvzg-specijalisticki--required-sections",
       "checkId": "required-sections",
-      "value": ["Korice završnog rada", "Druga unutarnja stranica", "Sažetak na hrvatskom i engleskom jeziku", "Izjava Studenta", "Sadržaj", "Uvod", "Razrada teme", "Zaključak", "Popis literature i drugih izvora podataka", "Popis tablica, grafikona, shema, fotografija i dr."],
+      "value": [
+        "Korice završnog rada",
+        "Druga unutarnja stranica",
+        "Sažetak na hrvatskom i engleskom jeziku",
+        "Izjava Studenta",
+        "Sadržaj",
+        "Uvod",
+        "Razrada teme",
+        "Zaključak",
+        "Popis literature i drugih izvora podataka",
+        "Popis tablica, grafikona, shema, fotografija i dr."
+      ],
       "category": "structure",
       "label": "Sastavni dijelovi završnog rada",
       "machineCheckable": true,
@@ -270,7 +294,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Citat je samo uvodni redak popisa. Izostavljeni su uvjetni dijelovi: popis kratica (\"ako su korišteni u radu\") i popis priloga (\"ako postoje\")."
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Citat je samo uvodni redak popisa. Izostavljeni su uvjetni dijelovi: popis kratica (\"ako su korišteni u radu\") i popis priloga (\"ako postoje\"). Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     }
   ],
   "generatedAt": "2026-07-02"

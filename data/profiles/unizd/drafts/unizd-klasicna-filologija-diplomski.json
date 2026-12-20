@@ -167,10 +167,16 @@
       "sourceId": "unizd-klasicna-filologija-upute-2021",
       "sourcePage": "Opseg rada",
       "quote": "Seminar treba sadržavati najmanje 5 kartica, završni rad 10 kartica, a diplomski 30 kartica teksta rada (broji se od Uvoda do Zaključka).",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvorni oblik: \"diplomski 30 kartica\" (kartica = 1800 znakova s razmacima, pa 30 x 1800 = 54000); broji se od Uvoda do Zaključka. Modalitet doslovno: \"najmanje\"."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvorni oblik: \"diplomski 30 kartica\" (kartica = 1800 znakova s razmacima, pa 30 x 1800 = 54000); broji se od Uvoda do Zaključka. Modalitet doslovno: \"najmanje\". Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "5a30c66a903be73d630f0fa4acc8e62c25bf17136b31a163c7c1e9462356caac",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-klasicna-filologija-diplomski--element-caption-rules",
@@ -188,10 +194,16 @@
       "sourceId": "unizd-klasicna-filologija-upute-2021",
       "sourcePage": "Postavke stranice, Umetanje tablica i slika u tijelo teksta",
       "quote": "Naslovi tablica nalaze se uvijek iznad tablica.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Isti odlomak (zasebna natuknica) kaže: \"Naslovi slika nalaze se uvijek ispod slika.\""
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Isti odlomak (zasebna natuknica) kaže: \"Naslovi slika nalaze se uvijek ispod slika.\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "5a30c66a903be73d630f0fa4acc8e62c25bf17136b31a163c7c1e9462356caac",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-klasicna-filologija-diplomski--quote-locator",
@@ -204,10 +216,16 @@
       "sourceId": "unizd-klasicna-filologija-upute-2021",
       "sourcePage": "Pisanje bilješki (fusnoti)",
       "quote": "bilješka treba sadržavati samo prezime autora, godinu objavljivanja i stranicu na kojoj je određeni podatak objavljen",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "body",
+      "verifiedHash": "5a30c66a903be73d630f0fa4acc8e62c25bf17136b31a163c7c1e9462356caac",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-klasicna-filologija-diplomski--citation-style",
@@ -223,7 +241,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor ne imenuje stil, opisuje bilješke oblika \"Kombol, 1961: 72\" uz abecedni popis literature s godinom iza autora, pa je upisan custom."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor ne imenuje stil, opisuje bilješke oblika \"Kombol, 1961: 72\" uz abecedni popis literature s godinom iza autora, pa je upisan custom. Provjera 2026-12-20: ostaje nacrt (Izvor ne imenuje stil citiranja, pa je custom samo tumačenje opisa.)."
     },
     {
       "ruleId": "unizd-klasicna-filologija-diplomski--required-sections",
@@ -243,10 +261,16 @@
       "sourceId": "unizd-klasicna-filologija-upute-2021",
       "sourcePage": "Dijelovi rada",
       "quote": "Dijelovi seminarskoga / završnoga / diplomskoga rada:",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je uvodni redak popisa; stavke su u zasebnim recima. Izjava i sažetak označeni su u izvoru \"(završni i diplomski)\"; uvod, tijelo rada i zaključak u izvoru su označeni zvjezdicom, a naslov \"tijelo rada\" izvor zabranjuje."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Citat je uvodni redak popisa; stavke su u zasebnim recima. Izjava i sažetak označeni su u izvoru \"(završni i diplomski)\"; uvod, tijelo rada i zaključak u izvoru su označeni zvjezdicom, a naslov \"tijelo rada\" izvor zabranjuje. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "5a30c66a903be73d630f0fa4acc8e62c25bf17136b31a163c7c1e9462356caac",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

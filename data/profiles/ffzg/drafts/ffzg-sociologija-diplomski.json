@@ -302,12 +302,17 @@
       "sourceId": "ffzg-socio-diplomski-2014",
       "sourcePage": "str. 7 (Tablice) i str. 8 (Grafički prikazi), odjeljak UPUTE ZA IZRADU TABLIČNIH I GRAFIČKIH PRIKAZA",
       "quote": "Naslov tablice nalazi se iznad tablice.",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-20",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Citat za sliku (str. 8): \"Redni broj i naslov grafičkog prikaza (slike) nalazi se ispod grafičkog prikaza.\""
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Citat za sliku (str. 8): \"Redni broj i naslov grafičkog prikaza (slike) nalazi se ispod grafičkog prikaza.\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "59f3b59efebfface20a08fa63c380afc52834d0946c982d018720f96db614eb2",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

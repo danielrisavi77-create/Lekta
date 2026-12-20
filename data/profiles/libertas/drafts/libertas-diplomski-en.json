@@ -145,7 +145,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet doslovno: \"Preporučljivo je\" (u izvoru stoji \"stanica\"); izvor je isti pravilnik (rad na engleskom iznimno uz odobrenje rektora)"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet doslovno: \"Preporučljivo je\" (u izvoru stoji \"stanica\"); izvor je isti pravilnik (rad na engleskom iznimno uz odobrenje rektora) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "libertas-diplomski-en--heading-rules",
@@ -163,7 +163,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor ograničava razine u sadržaju, preslikano na razine naslova"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor ograničava razine u sadržaju, preslikano na razine naslova Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "libertas-diplomski-en--element-caption-rules",
@@ -184,7 +184,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "libertas-diplomski-en--element-sources",
@@ -200,7 +200,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "libertas-diplomski-en--citation-style",
@@ -216,7 +216,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet doslovno: \"preporuča se\"; izvor dopušta i drugi standardni stil (npr. APA) uz strogo poštivanje njegovih pravila"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet doslovno: \"preporuča se\"; izvor dopušta i drugi standardni stil (npr. APA) uz strogo poštivanje njegovih pravila Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer motor danas koristi korisnikov odabir stila; promjenu stila odobrava vlasnik."
     }
   ]
 }

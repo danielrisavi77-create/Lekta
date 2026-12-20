@@ -149,7 +149,10 @@
     {
       "ruleId": "vhzk-zavrsni--char-count",
       "checkId": "char-count",
-      "value": {"min": 81000, "max": 126000},
+      "value": {
+        "min": 81000,
+        "max": 126000
+      },
       "category": "scope",
       "label": "Opseg razrade rada (znakovi s razmacima)",
       "machineCheckable": true,
@@ -160,12 +163,25 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; donja granica: \"ne može biti manji od 45 autorskih kartica\"; gornja granica modalitet: \"preporuča se da ne bude veći od 70 autorskih kartica\"; izvorni oblik 45 do 70 kartica"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; donja granica: \"ne može biti manji od 45 autorskih kartica\"; gornja granica modalitet: \"preporuča se da ne bude veći od 70 autorskih kartica\"; izvorni oblik 45 do 70 kartica Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "vhzk-zavrsni--required-sections",
       "checkId": "required-sections",
-      "value": ["korica", "prazni list", "podkorica", "potpisani tekst zadatka", "sazetak na hrvatskom jeziku", "sazetak na engleskom jeziku", "popis kljucnih rijeci na hrvatskom i engleskom jeziku", "sadrzaj", "uvod", "razrada teme", "zakljucak", "popis literature i drugih izvora podataka"],
+      "value": [
+        "korica",
+        "prazni list",
+        "podkorica",
+        "potpisani tekst zadatka",
+        "sazetak na hrvatskom jeziku",
+        "sazetak na engleskom jeziku",
+        "popis kljucnih rijeci na hrvatskom i engleskom jeziku",
+        "sadrzaj",
+        "uvod",
+        "razrada teme",
+        "zakljucak",
+        "popis literature i drugih izvora podataka"
+      ],
       "category": "structure",
       "label": "Obvezni dijelovi rada",
       "machineCheckable": true,
@@ -176,12 +192,14 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je uvodni redak popisa i ne pokriva stavke"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je uvodni redak popisa i ne pokriva stavke Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "vhzk-zavrsni--keywords",
       "checkId": "keywords",
-      "value": {"max": 5},
+      "value": {
+        "max": 5
+      },
       "category": "scope",
       "label": "Broj ključnih riječi",
       "machineCheckable": true,
@@ -192,12 +210,14 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi samo gornju granicu"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi samo gornju granicu Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "vhzk-zavrsni--heading-rules",
       "checkId": "heading-rules",
-      "value": {"maxLevel": 3},
+      "value": {
+        "maxLevel": 3
+      },
       "category": "structure",
       "label": "Najveća dubina naslova u sadržaju",
       "machineCheckable": true,
@@ -208,12 +228,17 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; ograničenje je izrečeno za Sadržaj (\"Sadržaj ... Treba biti razrađen na najviše tri (3) razine\"), pa je za ljudsku provjeru odnosi li se na dubinu naslova u tekstu"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; ograničenje je izrečeno za Sadržaj (\"Sadržaj ... Treba biti razrađen na najviše tri (3) razine\"), pa je za ljudsku provjeru odnosi li se na dubinu naslova u tekstu Provjera 2026-12-20: ostaje nacrt (Ograničenje od tri razine odnosi se na Sadržaj, a ne dokazuje najveću dubinu naslova u tekstu.)."
     },
     {
       "ruleId": "vhzk-zavrsni--element-caption-rules",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above", "figure": "below"}},
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
       "category": "format",
       "label": "Položaj naslova tablice i slike",
       "machineCheckable": true,
@@ -224,7 +249,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "vhzk-zavrsni--element-sources",
@@ -240,7 +265,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; uvjetno: samo za prikaze preuzete iz drugog izvora"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; uvjetno: samo za prikaze preuzete iz drugog izvora Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     }
   ],
   "generatedAt": "2026-07-03"

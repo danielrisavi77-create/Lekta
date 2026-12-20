@@ -147,10 +147,16 @@
       "sourceId": "ferit-upute-diplomski",
       "sourcePage": "2.4.",
       "quote": "Rad mora sadržavati:",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo uvodni redak popisa; izvor: glavni dio \"do najviše 4 poglavlja\", sažetak na hrvatskom i engleskom jeziku, prilozi \"(ako ih ima)\""
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je samo uvodni redak popisa; izvor: glavni dio \"do najviše 4 poglavlja\", sažetak na hrvatskom i engleskom jeziku, prilozi \"(ako ih ima)\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "d596eb1f8605be080f3e722738852da5c059a780f2eaa1632242521894202dfb",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ferit-diplomski--element-caption-rules",
@@ -168,10 +174,16 @@
       "sourceId": "ferit-upute-diplomski",
       "sourcePage": "2.6.",
       "quote": "Numerička oznaka i opis slike pišu se neposredno ispod slike, a numerička oznaka i opis tablice iznad tablice",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "d596eb1f8605be080f3e722738852da5c059a780f2eaa1632242521894202dfb",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

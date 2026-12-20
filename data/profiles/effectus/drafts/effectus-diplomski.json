@@ -206,12 +206,52 @@
       "modalitySource": "agent-read",
       "checkId": "required-sections",
       "value": [
-        { "key": "sazetak", "label": "sažetak", "terms": ["sažetak", "sazetak"] },
-        { "key": "abstract", "label": "abstract", "terms": ["abstract"] },
-        { "key": "sadrzaj", "label": "sadržaj", "terms": ["sadržaj", "sadrzaj"] },
-        { "key": "uvod", "label": "uvodni dio", "terms": ["uvod"] },
-        { "key": "zakljucak", "label": "zaključak", "terms": ["zaključak", "zakljucak"] },
-        { "key": "literatura", "label": "popis literature", "terms": ["literatura", "popis literature"] }
+        {
+          "key": "sazetak",
+          "label": "sažetak",
+          "terms": [
+            "sažetak",
+            "sazetak"
+          ]
+        },
+        {
+          "key": "abstract",
+          "label": "abstract",
+          "terms": [
+            "abstract"
+          ]
+        },
+        {
+          "key": "sadrzaj",
+          "label": "sadržaj",
+          "terms": [
+            "sadržaj",
+            "sadrzaj"
+          ]
+        },
+        {
+          "key": "uvod",
+          "label": "uvodni dio",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "zaključak",
+          "terms": [
+            "zaključak",
+            "zakljucak"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "popis literature",
+          "terms": [
+            "literatura",
+            "popis literature"
+          ]
+        }
       ],
       "category": "structure",
       "label": "Obvezni dijelovi rada (Tablica 1: Korice, Sažetak, Abstract, Sadržaj, Uvodni dio, Zaključak, Popis literature su \"Obavezno\" za diplomski rad)",
@@ -246,7 +286,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: granica vrijedi i za engleski sažetak, jer izvor traži sažetak i na engleskom)"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (TUMACENJE: granica vrijedi i za engleski sažetak, jer izvor traži sažetak i na engleskom) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "effectus-diplomski--element-caption-rules",
@@ -267,7 +307,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "effectus-diplomski--element-sources",
@@ -283,7 +323,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvor se ne navodi ako je slika vlastiti rad autora)"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvor se ne navodi ako je slika vlastiti rad autora) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "effectus-diplomski--quote-locator",
@@ -299,7 +339,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "effectus-diplomski--access-date",
@@ -315,7 +355,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     }
   ],
   "generatedAt": "2026-07-03"

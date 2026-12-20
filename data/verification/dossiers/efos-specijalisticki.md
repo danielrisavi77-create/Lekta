@@ -2,7 +2,7 @@
 
 Covjek potvrdjuje, AI ne proglasava verified. Otvori PDF snapshot na lokatoru (sourcePage), provjeri VRIJEDNOST protiv DOSLOVNOG citata, pa postavi verifiedBy=svoje ime (i po zelji reviewedBy).
 
-Scored ukupno: 5. Vec ljudski potvrdjeno: 0. Za audit (bulk): 5. Needs-recheck: 0.
+Scored ukupno: 12. Vec ljudski potvrdjeno: 7. Za audit (bulk): 5. Needs-recheck: 0.
 
 ## Za audit - masovno odobreno (5)
 

@@ -91,10 +91,16 @@
       "sourceId": "fsb-obveze-specijalisticki-web",
       "sourcePage": null,
       "quote": "(do deset riječi) na hrvatskom i na engleskom jeziku",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Kljucne rijeci na hrvatskom i engleskom."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Kljucne rijeci na hrvatskom i engleskom. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); ne boduje se jer nema potvrdenog lokatora ili je obvezujuci izvor bez drugog para ociju.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "6c80b15e3a1b54dbec29ed9f0896a72ad8aa0fa0bb8cbd767198eacf0b9c7548",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fsb-specijalisticki--abstract-length",
@@ -109,10 +115,16 @@
       "sourceId": "fsb-obveze-specijalisticki-web",
       "sourcePage": null,
       "quote": "SAŽETAK NA ENGLESKOM JEZIKU – najviše 1 stranica,",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Duljina je izrazena u stranicama (najviše 1 stranica za svaki sazetak), sto shema nema, pa je upisan samo bilingual."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Duljina je izrazena u stranicama (najviše 1 stranica za svaki sazetak), sto shema nema, pa je upisan samo bilingual. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); ne boduje se jer nema potvrdenog lokatora ili je obvezujuci izvor bez drugog para ociju.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "6c80b15e3a1b54dbec29ed9f0896a72ad8aa0fa0bb8cbd767198eacf0b9c7548",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fsb-specijalisticki--required-sections",
@@ -139,10 +151,16 @@
       "sourceId": "fsb-obveze-specijalisticki-web",
       "sourcePage": null,
       "quote": "Nakon navedenog sadržaja završni rad mora sadržavati:",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je uvodni redak popisa, ne pokriva stavke. Izostavljen 'prošireni sažetak na engleskom' (uvjetno: ako je član povjerenstva strani državljanin). Izvor takoder navodi tekst zadatka, zahvalu (moze) i sadrzaj prije toga."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Citat je uvodni redak popisa, ne pokriva stavke. Izostavljen 'prošireni sažetak na engleskom' (uvjetno: ako je član povjerenstva strani državljanin). Izvor takoder navodi tekst zadatka, zahvalu (moze) i sadrzaj prije toga. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); ne boduje se jer nema potvrdenog lokatora ili je obvezujuci izvor bez drugog para ociju.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "6c80b15e3a1b54dbec29ed9f0896a72ad8aa0fa0bb8cbd767198eacf0b9c7548",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fsb-specijalisticki--citation-style",
@@ -158,7 +176,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze 'LITERATURA – navodi se literatura po redu pojavljivanja u radu' s rednim brojem u uglatoj zagradi; stil nije imenovan pa custom."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze 'LITERATURA – navodi se literatura po redu pojavljivanja u radu' s rednim brojem u uglatoj zagradi; stil nije imenovan pa custom. Provjera 2026-12-20: ostaje nacrt (Stil citiranja nije imenovan (numerirani navodi u uglatoj zagradi), pa je custom samo opis.)."
     }
   ]
 }

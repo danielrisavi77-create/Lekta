@@ -128,7 +128,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo uvodni redak popisa; stavke popisa u izvoru: Naslovnica, Sadržaj, Uvod, Razrada teme, Zaključak, Literatura, Popis tablica, slika i grafikona"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je samo uvodni redak popisa; stavke popisa u izvoru: Naslovnica, Sadržaj, Uvod, Razrada teme, Zaključak, Literatura, Popis tablica, slika i grafikona Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "libertas-seminarski--quote-locator",
@@ -144,7 +144,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "libertas-seminarski--citation-style",
@@ -160,7 +160,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet doslovno: \"Prijedlog\" i \"po uzoru na\"; izvor dopušta i drugi standardni stil (npr. APA) uz strogo poštivanje njegovih pravila"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet doslovno: \"Prijedlog\" i \"po uzoru na\"; izvor dopušta i drugi standardni stil (npr. APA) uz strogo poštivanje njegovih pravila Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer motor danas koristi korisnikov odabir stila; promjenu stila odobrava vlasnik."
     }
   ]
 }

@@ -233,10 +233,16 @@
       "sourceId": "unizg-dr08-doktorski-2025",
       "sourcePage": "odjeljak Ilustracije (tablice i slike)",
       "quote": "Brojevi i naslovi tablica nalaze se uvijek iznad tablica.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "2bbd3be0b660b49e4dfd5ef35a2438b338c4708b395946a8934cff9c4f8344a0",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pmf-doktorski--element-caption-rules-figure",
@@ -253,10 +259,16 @@
       "sourceId": "unizg-dr08-doktorski-2025",
       "sourcePage": "odjeljak Ilustracije (tablice i slike)",
       "quote": "Brojevi i naslovi slika nalaze se uvijek ispod slika.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "2bbd3be0b660b49e4dfd5ef35a2438b338c4708b395946a8934cff9c4f8344a0",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pmf-doktorski--element-sources",
@@ -269,10 +281,16 @@
       "sourceId": "unizg-dr08-doktorski-2025",
       "sourcePage": "odjeljak Ilustracije (tablice i slike)",
       "quote": "Ako ilustracija nije izvoran doprinos autora obavezno je navođenje izvora",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; uvjetno: izvor se traži samo za ilustracije koje nisu izvoran doprinos autora; izvor se navodi neposredno ispod ilustracije"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; uvjetno: izvor se traži samo za ilustracije koje nisu izvoran doprinos autora; izvor se navodi neposredno ispod ilustracije Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "2bbd3be0b660b49e4dfd5ef35a2438b338c4708b395946a8934cff9c4f8344a0",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pmf-doktorski--abstract-length",
@@ -287,10 +305,16 @@
       "sourceId": "unizg-dr08-doktorski-2025",
       "sourcePage": "odjeljak Rad mora sadržavati, Sažetak i ključne riječi",
       "quote": "Sažetak mora biti napisan na jednoj kartici teksta",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; TUMACENJE: izvor kaze \"na jednoj kartici teksta\"; kartica = 1800 znakova po konvenciji projekta; izvor sam ne definira karticu"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; TUMACENJE: izvor kaze \"na jednoj kartici teksta\"; kartica = 1800 znakova po konvenciji projekta; izvor sam ne definira karticu Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "2bbd3be0b660b49e4dfd5ef35a2438b338c4708b395946a8934cff9c4f8344a0",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

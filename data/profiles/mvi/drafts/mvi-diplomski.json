@@ -216,7 +216,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Uvjetno: datum pristupa traži se kad nije naveden datum objave ili zadnjeg ažuriranja sadržaja. Upute vrijede za sve pismene radove Centra, ne razlikuju vrstu rada."
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Uvjetno: datum pristupa traži se kad nije naveden datum objave ili zadnjeg ažuriranja sadržaja. Upute vrijede za sve pismene radove Centra, ne razlikuju vrstu rada. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     }
   ]
 }

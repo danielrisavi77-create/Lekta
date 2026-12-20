@@ -215,7 +215,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"u pravilu\")"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (modalitet: \"u pravilu\") Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "apuri-zavrsni--required-sections",
@@ -234,7 +234,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (popis u izvoru (OCR) ima samo dvije stavke; citat sadrži samo uvodni redak)"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (popis u izvoru (OCR) ima samo dvije stavke; citat sadrži samo uvodni redak) Provjera 2026-12-20: ostaje nacrt (Citat pokriva samo uvodni redak, a vrijednost sadrži samo dvije stavke (folije i naslovna stranica) koje ne čine potpun popis sadržajnih dijelova.)."
     }
   ]
 }

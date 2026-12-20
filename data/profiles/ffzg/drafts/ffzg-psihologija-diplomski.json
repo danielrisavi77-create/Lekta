@@ -247,10 +247,16 @@
       "sourceId": "ffzg-psihologija-diplomski-2024",
       "sourcePage": "4. stranica, Sažetak",
       "quote": "Sažetak treba biti opsega između 200 i 300 riječi.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvorni oblik: između 200 i 300 riječi (donja granica 200 nije izrazljiva u vrijednosti); granica za engleski sažetak izvor posebno ne navodi, dvojezičnost iz retka \"Naslov rada, Sažetak te Ključne riječi na hrvatskom i engleskom jeziku\""
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvorni oblik: između 200 i 300 riječi (donja granica 200 nije izrazljiva u vrijednosti); granica za engleski sažetak izvor posebno ne navodi, dvojezičnost iz retka \"Naslov rada, Sažetak te Ključne riječi na hrvatskom i engleskom jeziku\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "ad885d20070f3349adae2f27ef0d08ea1223e7cf1322521e25a41f8b2d02fac4",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ffzg-psihologija-diplomski--keywords",
@@ -266,10 +272,16 @@
       "sourceId": "ffzg-psihologija-diplomski-2024",
       "sourcePage": "4. stranica, Sažetak i ključne riječi",
       "quote": "Treba navesti 3-5 ključnih riječi.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "ad885d20070f3349adae2f27ef0d08ea1223e7cf1322521e25a41f8b2d02fac4",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ffzg-psihologija-diplomski--element-caption-rules-table",
@@ -286,10 +298,16 @@
       "sourceId": "ffzg-psihologija-diplomski-2024",
       "sourcePage": "Tablice, točka b",
       "quote": "Redni broj i naslov tablice nalaze se iznad tablice.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "ad885d20070f3349adae2f27ef0d08ea1223e7cf1322521e25a41f8b2d02fac4",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ffzg-psihologija-diplomski--element-caption-rules-figure",
@@ -306,10 +324,16 @@
       "sourceId": "ffzg-psihologija-diplomski-2024",
       "sourcePage": "Grafički prikazi, točka b",
       "quote": "Redni broj i naslov grafičkog prikaza (slike) nalazi se iznad grafičkog prikaza.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "ad885d20070f3349adae2f27ef0d08ea1223e7cf1322521e25a41f8b2d02fac4",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ffzg-psihologija-diplomski--quote-locator",
@@ -322,10 +346,16 @@
       "sourceId": "ffzg-psihologija-diplomski-2024",
       "sourcePage": "Navođenje autora u tekstu",
       "quote": "onda taj citat treba staviti u navodnike i napisati na kojoj stranici izvornika se nalazi.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "body",
+      "verifiedHash": "ad885d20070f3349adae2f27ef0d08ea1223e7cf1322521e25a41f8b2d02fac4",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

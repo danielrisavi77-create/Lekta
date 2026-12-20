@@ -176,7 +176,6 @@
     },
     {
       "ruleId": "ffri-zavrsni--page-count",
-      "scope": "whole",
       "checkId": "page-count",
       "value": {
         "min": 20,
@@ -191,16 +190,12 @@
       "quote": "Očekivani opseg teksta završnoga rada iznosi u pravilu od 20 do 30 stranica, ne uključujući korice.",
       "status": "draft",
       "scored": false,
-      "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "ffri-zavrsni--required-sections",
-      "scope": "whole",
-      "modality": "obligation",
-      "modalitySource": "agent-read",
       "checkId": "required-sections",
       "value": [
         "Naslovna stranica",
@@ -222,10 +217,9 @@
       "quote": "Završni rad treba sadržavati sljedeće formalne elemente i sadržajne cjeline:",
       "status": "draft",
       "scored": false,
-      "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     }
   ],
   "generatedAt": "2026-07-02"

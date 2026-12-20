@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "audited": 2478,
+  "audited": 3093,
   "unreadable": 34,
   "findings": [
     {
@@ -56,6 +56,28 @@
       "quote": "numeriranje stranica rada arapskim brojevima u donjem desnom uglu stranice počevši od stranice s uvodom nadalje",
       "problems": [
         "citat odsjecen, recenica se nastavlja: (ne numerira se naslovnica, sažetak, stranica sa Izjavom o akademskoj čestitosti i sadržaj rada),  kod naslov"
+      ]
+    },
+    {
+      "profileId": "fdmri-diplomski",
+      "ruleId": "fdmri-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "sourceId": "fdmri-naputak-diplomski-2025",
+      "snapshot": "data/sources/fdmri/fdmri-naputak-diplomski-2025.pdf",
+      "quote": "U sažetku je potrebno ukratko, na jednoj stranici, s najviše 250 riječi, prikazati najvažnije dijelove diplomskog rada.",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'najvise'"
+      ]
+    },
+    {
+      "profileId": "fdmri-zavrsni",
+      "ruleId": "fdmri-zavrsni--abstract-length",
+      "checkId": "abstract-length",
+      "sourceId": "fdmri-naputak-zavrsni-2024",
+      "snapshot": "data/sources/fdmri/fdmri-naputak-zavrsni-2024.pdf",
+      "quote": "U sažetku je potrebno ukratko, na jednoj stranici, s najviše 250 riječi, prikazati najvažnije dijelove završnog rada.",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'najvise'"
       ]
     },
     {
@@ -323,6 +345,28 @@
       ]
     },
     {
+      "profileId": "medri-farmacija-diplomski",
+      "ruleId": "medri-farmacija-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "sourceId": "medri-naputak-diplomski-farmacija-2025",
+      "snapshot": "data/sources/medri/medri-naputak-diplomski-farmacija-2025.docx",
+      "quote": "Sažetak se nalazi iza zaključka i ukratko (na jednoj stranici, najviše 250 riječi) prikazuje najbitnije činjenice / rezultate diplomskog rada.",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'najvise'"
+      ]
+    },
+    {
+      "profileId": "medri-medicina-diplomski",
+      "ruleId": "medri-medicina-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "sourceId": "medri-naputak-diplomski-2026",
+      "snapshot": "data/sources/medri/medri-medicina.pdf",
+      "quote": "Sažetak se nalazi iza zaključka i ukratko (na jednoj stranici, najviše 250 riječi) prikazuje najbitnije u diplomskom radu.",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'najvise'"
+      ]
+    },
+    {
       "profileId": "medri-menadzment-zdravstvo-specijalisticki",
       "ruleId": "medri-menadzment-zdravstvo-specijalisticki--font-size",
       "checkId": "font-size",
@@ -356,6 +400,17 @@
       ]
     },
     {
+      "profileId": "mef-diplomski",
+      "ruleId": "mef-diplomski--keywords",
+      "checkId": "keywords",
+      "sourceId": "mef-pravilnik-diplomski-2023",
+      "snapshot": "data/sources/mef/mef-pravilnik-diplomski-2023.pdf",
+      "quote": "ključ ne riječ i (tri do pet ključ nih riječ i)",
+      "problems": [
+        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: ne rijec i tri do pet kljuc)"
+      ]
+    },
+    {
       "profileId": "mefst-doktorski",
       "ruleId": "mefst-doktorski--line-spacing",
       "checkId": "line-spacing",
@@ -364,6 +419,28 @@
       "quote": "Preporuča se koristiti prored 1.5, Times New Roman font veličine 12.",
       "problems": [
         "kvalifikator u citatu bodovanog pravila: 'preporuca'"
+      ]
+    },
+    {
+      "profileId": "rgnf-diplomski",
+      "ruleId": "rgnf-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "sourceId": "rgnf-predlozak-2022",
+      "snapshot": "data/sources/rgnf/rgnf-predlozak-2022.docx",
+      "quote": "Najviše 2500 znakova ubrajajući i razmake.",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'najvise'"
+      ]
+    },
+    {
+      "profileId": "rgnf-zavrsni",
+      "ruleId": "rgnf-zavrsni--abstract-length",
+      "checkId": "abstract-length",
+      "sourceId": "rgnf-predlozak-2022",
+      "snapshot": "data/sources/rgnf/rgnf-predlozak-2022.docx",
+      "quote": "Najviše 2500 znakova ubrajajući i razmake.",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'najvise'"
       ]
     },
     {
@@ -422,6 +499,28 @@
       ]
     },
     {
+      "profileId": "veleri-diplomski",
+      "ruleId": "veleri-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "sourceId": "veleri-upute-formalni-izgled",
+      "snapshot": "data/sources/veleri/veleri.pdf",
+      "quote": "Sažetak se piše u jednom odlomku i obuhvaća najviše 200 riječi.",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'najvise'"
+      ]
+    },
+    {
+      "profileId": "veleri-zavrsni",
+      "ruleId": "veleri-zavrsni--abstract-length",
+      "checkId": "abstract-length",
+      "sourceId": "veleri-upute-formalni-izgled",
+      "snapshot": "data/sources/veleri/veleri.pdf",
+      "quote": "Sažetak se piše u jednom odlomku i obuhvaća najviše 200 riječi.",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'najvise'"
+      ]
+    },
+    {
       "profileId": "vnt-seminarski",
       "ruleId": "vnt-seminarski--font-size",
       "checkId": "font-size",
@@ -430,6 +529,50 @@
       "quote": "Preporučuje se veličina slova 12, font Times New Roman, prored 1,5 te poravnanje uz oba ruba stranice.",
       "problems": [
         "kvalifikator u citatu bodovanog pravila: 'preporucuje'"
+      ]
+    },
+    {
+      "profileId": "vub-sestrinstvo-diplomski-seminarski",
+      "ruleId": "vub-sestrinstvo-diplomski-seminarski--abstract-length",
+      "checkId": "abstract-length",
+      "sourceId": "vub-sestrinstvo-diplomski-upute-seminarski-2024",
+      "snapshot": "data/sources/vub/vub-upute-seminarski-diplomski-sestrinstvo-2024.doc",
+      "quote": "Sažetak nije Zaključak i ne smije biti predug (od 100 do najviše 300 riječi).",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'najvise'"
+      ]
+    },
+    {
+      "profileId": "vub-sestrinstvo-seminarski",
+      "ruleId": "vub-sestrinstvo-seminarski--abstract-length",
+      "checkId": "abstract-length",
+      "sourceId": "vub-sestrinstvo-upute-seminarski-2022",
+      "snapshot": "data/sources/vub/vub-upute-seminarski-2022.doc",
+      "quote": "Sažetak nije Zaključak i ne smije biti predug (od 100 do najviše 300 riječi).",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'najvise'"
+      ]
+    },
+    {
+      "profileId": "vub-zavrsni-sestrinstvo",
+      "ruleId": "vub-zavrsni-sestrinstvo--abstract-length",
+      "checkId": "abstract-length",
+      "sourceId": "vub-sestrinstvo-upute-zavrsni",
+      "snapshot": "data/sources/vub/vub-sestrinstvo-upute-zavrsni.doc",
+      "quote": "Sažetak nije Zaključak i ne smije biti predug (od 100 do najviše 300 riječi).",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'najvise'"
+      ]
+    },
+    {
+      "profileId": "vub-zavrsni-tehnicki",
+      "ruleId": "vub-zavrsni-tehnicki--abstract-length",
+      "checkId": "abstract-length",
+      "sourceId": "vub-tehnicki-upute-zavrsni",
+      "snapshot": "data/sources/vub/vub-tehnicki-upute-zavrsni.docx",
+      "quote": "Sažetak nije zaključak i ne smije biti predug (od 100 do najviše 300 riječi).",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'najvise'"
       ]
     },
     {

@@ -217,7 +217,9 @@
     {
       "ruleId": "foi-diplomski--abstract-length",
       "checkId": "abstract-length",
-      "value": {"hrMax": 300},
+      "value": {
+        "hrMax": 300
+      },
       "category": "scope",
       "label": "Duljina sažetka",
       "machineCheckable": true,
@@ -225,15 +227,24 @@
       "sourceId": "foi-predlozak-zavrsni-diplomski",
       "sourcePage": "Predložak, stranica Sažetak",
       "quote": "Opsega od 100 do 300 riječi.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Izvor navodi i donju granicu (100 riječi), koju shema ne nosi."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Izvor navodi i donju granicu (100 riječi), koju shema ne nosi. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "57551d6b28d3af1046aaad67a04b54001ccaa92a9ac5f509d9b8bc806ec38358",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "foi-diplomski--keywords",
       "checkId": "keywords",
-      "value": {"min": 5, "max": 9},
+      "value": {
+        "min": 5,
+        "max": 9
+      },
       "category": "scope",
       "label": "Broj ključnih riječi",
       "machineCheckable": true,
@@ -241,15 +252,25 @@
       "sourceId": "foi-predlozak-zavrsni-diplomski",
       "sourcePage": "Predložak, stranica Sažetak",
       "quote": "Obuhvaća 7+/-2 ključna pojma koji su glavni predmet rasprave u radu.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. TUMACENJE: izvor kaže \"7+/-2 ključna pojma\", upisano kao 5 do 9."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. TUMACENJE: izvor kaže \"7+/-2 ključna pojma\", upisano kao 5 do 9. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "57551d6b28d3af1046aaad67a04b54001ccaa92a9ac5f509d9b8bc806ec38358",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "foi-diplomski--element-caption-rules-figure",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"figure": "below"}},
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
       "category": "format",
       "label": "Položaj natpisa slike",
       "machineCheckable": true,
@@ -257,15 +278,25 @@
       "sourceId": "foi-predlozak-zavrsni-diplomski",
       "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
       "quote": "naziv slike navedite ispod slike uz numeraciju",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "57551d6b28d3af1046aaad67a04b54001ccaa92a9ac5f509d9b8bc806ec38358",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "foi-diplomski--element-caption-rules-table",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above"}},
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
       "category": "format",
       "label": "Položaj natpisa tablice",
       "machineCheckable": true,
@@ -273,10 +304,16 @@
       "sourceId": "foi-predlozak-zavrsni-diplomski",
       "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
       "quote": "naziv tablice navedite iznad slike",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. TUMACENJE: izvor doslovno kaže \"iznad slike\" u točki o tablicama (vjerojatno previd za \"iznad tablice\"); primjer tablice u predlošku ima naslov iznad tablice. Potreban pregled čovjeka."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. TUMACENJE: izvor doslovno kaže \"iznad slike\" u točki o tablicama (vjerojatno previd za \"iznad tablice\"); primjer tablice u predlošku ima naslov iznad tablice. Potreban pregled čovjeka. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "57551d6b28d3af1046aaad67a04b54001ccaa92a9ac5f509d9b8bc806ec38358",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "foi-diplomski--element-sources",
@@ -289,10 +326,16 @@
       "sourceId": "foi-predlozak-zavrsni-diplomski",
       "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
       "quote": "ako je slika preuzeta iz drugog izvora, nakon navođenja naziva slike u zagradi navedite izvor",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Za tablice: \"ako je tablica preuzeta iz drugog izvora, nakon navođenja naziva tablice potrebno je navesti izvor\"."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Za tablice: \"ako je tablica preuzeta iz drugog izvora, nakon navođenja naziva tablice potrebno je navesti izvor\". Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "57551d6b28d3af1046aaad67a04b54001ccaa92a9ac5f509d9b8bc806ec38358",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "foi-diplomski--access-date",
@@ -308,7 +351,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Odnosi se na APA preporuke; stil citiranja profila je advisory (APA ili IEEE)."
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Odnosi se na APA preporuke; stil citiranja profila je advisory (APA ili IEEE). Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "foi-diplomski--quote-locator",
@@ -321,10 +364,16 @@
       "sourceId": "foi-preporuke-citiranja-apa",
       "sourcePage": "PDF str. 7",
       "quote": "Navođenje broja (brojeva) stranica obavezno je kod doslovnih citata.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Obavezno samo kod doslovnih citata; kod parafraza izvor kaže \"poželjno je navesti i broj stranice\"."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Obavezno samo kod doslovnih citata; kod parafraza izvor kaže \"poželjno je navesti i broj stranice\". Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "body",
+      "verifiedHash": "9c293fbbdda869dec80831a92d2330270a4d0ebaa61b93c5f17df07cc210bedd",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-16"

@@ -270,7 +270,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "efzg-seminarski--element-sources",
@@ -283,10 +283,16 @@
       "sourceId": "efzg-upute-diplomski-seminarski",
       "sourcePage": "odjeljak 6.2. Tablice, grafikoni, crteži i slike",
       "quote": "Uz svaku tablicu, grafikon, crtež i/ili sliku mora se neizostavno označiti izvor podataka.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvor su Upute 2003 (zajedničke za seminarski i diplomski rad))"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvor su Upute 2003 (zajedničke za seminarski i diplomski rad)) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "a9144962b6935e040a6138550d51e606917884f8f1b3c216bef6fc212e3f5eda",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "efzg-seminarski--quote-locator",
@@ -299,10 +305,16 @@
       "sourceId": "efzg-upute-diplomski-seminarski",
       "sourcePage": "odjeljak 6.1. Oznake izvora podataka",
       "quote": "potrebno je još na kraju navoda dodati broj stranice na kojoj se citat ili navedena činjenica nalaze",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvor su Upute 2003; modalitet: \"potrebno je\")"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvor su Upute 2003; modalitet: \"potrebno je\") Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "body",
+      "verifiedHash": "a9144962b6935e040a6138550d51e606917884f8f1b3c216bef6fc212e3f5eda",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "efzg-seminarski--access-date",
@@ -318,7 +330,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvor su Upute 2003; navedeno kao sastavni dio navoda mrežnog članka)"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvor su Upute 2003; navedeno kao sastavni dio navoda mrežnog članka) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     }
   ],
   "generatedAt": "2026-08-01"

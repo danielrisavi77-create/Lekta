@@ -251,10 +251,16 @@
       "sourceId": "vuka-strojarski-upute-2025",
       "sourcePage": "PDF str. 2",
       "quote": "ispod kojeg se navodi 3-5 keywords",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Isto za hrvatski sazetak: '3-5 ključni riječi' (redak je u PDF-u prelomljen)."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Isto za hrvatski sazetak: '3-5 ključni riječi' (redak je u PDF-u prelomljen). Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "d73de07034527be55b6b5c4a80422ed4d61844292ad0c4427d70474ae7fbf7f2",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuka-strojarski-diplomski--abstract-length",
@@ -269,10 +275,16 @@
       "sourceId": "vuka-strojarski-upute-2025",
       "sourcePage": "PDF str. 2",
       "quote": "SUMMARY: kratki sadržaj i naslov rada (prijevod) na engleskom jeziku",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Hrvatski dio: 'SAŽETAK: kratki sažetak i naslov rada na hrvatskom jeziku'. Izvor ne navodi najvecu duljinu."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Hrvatski dio: 'SAŽETAK: kratki sažetak i naslov rada na hrvatskom jeziku'. Izvor ne navodi najvecu duljinu. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "d73de07034527be55b6b5c4a80422ed4d61844292ad0c4427d70474ae7fbf7f2",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuka-strojarski-diplomski--element-caption-rules-table",
@@ -289,10 +301,16 @@
       "sourceId": "vuka-strojarski-upute-2025",
       "sourcePage": "PDF str. 4",
       "quote": "Tablice se također centriraju i opisuju brojem i tekstom iznad tablice.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "d73de07034527be55b6b5c4a80422ed4d61844292ad0c4427d70474ae7fbf7f2",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuka-strojarski-diplomski--element-caption-rules-figure",
@@ -309,10 +327,16 @@
       "sourceId": "vuka-strojarski-upute-2025",
       "sourcePage": "PDF str. 4",
       "quote": "Slike moraju biti jasne, te se centriraju i opisuju brojem i tekstom ispod slike.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "d73de07034527be55b6b5c4a80422ed4d61844292ad0c4427d70474ae7fbf7f2",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuka-strojarski-diplomski--element-sources",
@@ -325,10 +349,16 @@
       "sourceId": "vuka-strojarski-upute-2025",
       "sourcePage": "PDF str. 4",
       "quote": "U radu se kod navođenja teksta, tablica ili slika iz određenih literaturnih izvora, u uglatoj zagradi obavezno navodi broj literaturnog izvora",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "d73de07034527be55b6b5c4a80422ed4d61844292ad0c4427d70474ae7fbf7f2",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuka-strojarski-diplomski--access-date",
@@ -344,7 +374,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izričito se odnosi na slike i tablice preuzete s interneta; za internetske izvore u literaturi primjer ima 'pristupljeno 15.4.2011.'."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izričito se odnosi na slike i tablice preuzete s interneta; za internetske izvore u literaturi primjer ima 'pristupljeno 15.4.2011.'. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "vuka-strojarski-diplomski--required-sections",
@@ -366,10 +396,16 @@
       "sourceId": "vuka-strojarski-upute-2025",
       "sourcePage": "PDF str. 2",
       "quote": "POGLAVLJA: nakon naslovnica, stranice idu kako slijedi:",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je uvodni redak popisa. Popis glavnih poglavlja (uvod, teoretske osnove ...) izvor uvodi retkom 'osnovna poglavlja završnog rada', pa nije upisan za diplomski. Modalitet: izvor ne kaze izrijekom 'obavezno'."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Citat je uvodni redak popisa. Popis glavnih poglavlja (uvod, teoretske osnove ...) izvor uvodi retkom 'osnovna poglavlja završnog rada', pa nije upisan za diplomski. Modalitet: izvor ne kaze izrijekom 'obavezno'. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "d73de07034527be55b6b5c4a80422ed4d61844292ad0c4427d70474ae7fbf7f2",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

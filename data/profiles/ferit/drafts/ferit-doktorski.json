@@ -162,10 +162,16 @@
       "sourceId": "ferit-upute-doktorski",
       "sourcePage": "Tehničke upute, Rad mora sadržavati",
       "quote": "Rad mora sadržavati:",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo uvodni redak popisa; izvor: glavni dio \"uobičajeno 3 do 4 poglavlja\", prilozi \"(ako ih ima)\""
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je samo uvodni redak popisa; izvor: glavni dio \"uobičajeno 3 do 4 poglavlja\", prilozi \"(ako ih ima)\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "3380f8a4b0641cc2673ab76a2d4ff1a4efdaa3a37c4021d7b3dff9e35aea2df4",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ferit-doktorski--keywords",
@@ -181,10 +187,16 @@
       "sourceId": "ferit-upute-doktorski",
       "sourcePage": "Struktura doktorskog rada, Sažetak s ključnim riječima na hrvatskom jeziku",
       "quote": "Navesti 5 do 6 ključnih riječi",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "3380f8a4b0641cc2673ab76a2d4ff1a4efdaa3a37c4021d7b3dff9e35aea2df4",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ferit-doktorski--element-caption-rules",
@@ -202,10 +214,16 @@
       "sourceId": "ferit-upute-doktorski",
       "sourcePage": "Tehničke upute, numeriranje slika i tablica",
       "quote": "Numerička oznaka i opis slike pišu se neposredno ispod slike, a numerička oznaka i opis tablice iznad tablice.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "3380f8a4b0641cc2673ab76a2d4ff1a4efdaa3a37c4021d7b3dff9e35aea2df4",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

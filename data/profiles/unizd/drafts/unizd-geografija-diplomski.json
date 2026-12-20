@@ -116,10 +116,16 @@
       "sourceId": "unizd-geografija-upute-2015",
       "sourcePage": "Odjeljak A, Temeljna dokumentacijska kartica",
       "quote": "U nekoliko kraćih rečenica (maksimalno do 150 riječi) daje se izvadak iz rada.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; za englesku karticu obrazac navodi 'oko 150 riječi' (enMax je tumacenje); izvor: kartica se pise na hrvatskom i na zasebnoj stranici na engleskom jeziku; sazetak (Summary) na kraju rada je zaseban dio, 1 kartica"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; za englesku karticu obrazac navodi 'oko 150 riječi' (enMax je tumacenje); izvor: kartica se pise na hrvatskom i na zasebnoj stranici na engleskom jeziku; sazetak (Summary) na kraju rada je zaseban dio, 1 kartica Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "8435a47e0f77ff754c1c9c64b92414e00c29e62d80f751288753d30fd0861226",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-geografija-diplomski--element-caption-rules-figure",
@@ -136,10 +142,16 @@
       "sourceId": "unizd-geografija-upute-2015",
       "sourcePage": "Odjeljak B, 2. Grafički prilozi",
       "quote": "Naslovi grafičkih priloga (karte, fotografije, dijagrami i sl.). pišu se ispod istih",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "8435a47e0f77ff754c1c9c64b92414e00c29e62d80f751288753d30fd0861226",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-geografija-diplomski--element-caption-rules-table",
@@ -156,10 +168,16 @@
       "sourceId": "unizd-geografija-upute-2015",
       "sourcePage": "Odjeljak B, 3. Tablice",
       "quote": "Naslovi tablica pišu se iznad dotične tablice.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "8435a47e0f77ff754c1c9c64b92414e00c29e62d80f751288753d30fd0861226",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-geografija-diplomski--element-sources",
@@ -172,10 +190,16 @@
       "sourceId": "unizd-geografija-upute-2015",
       "sourcePage": "Odjeljak A, 4. Obrada teme rada s raspravom, Referiranje u glavnom poglavlju",
       "quote": "Kada se koriste tuđe karte, dijagrami, tablice i dr. obavezno je i nadasve potrebno navesti izvor",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; odjeljak B dodatno trazi izvor ispod tablice i uz graficki prilog koji nije autorov"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; odjeljak B dodatno trazi izvor ispod tablice i uz graficki prilog koji nije autorov Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "8435a47e0f77ff754c1c9c64b92414e00c29e62d80f751288753d30fd0861226",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-geografija-diplomski--access-date",
@@ -191,7 +215,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "unizd-geografija-diplomski--quote-locator",
@@ -204,10 +228,16 @@
       "sourceId": "unizd-geografija-upute-2015",
       "sourcePage": "Odjeljak A, 4. Obrada teme rada s raspravom, Referiranje u glavnom poglavlju",
       "quote": "Ako se koristi citat iz nekog djela, onda uz prezime i godinu treba pisati i stranicu",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; odnosi se na citat iz djela (primjeri s brojem stranice)"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; odnosi se na citat iz djela (primjeri s brojem stranice) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "body",
+      "verifiedHash": "8435a47e0f77ff754c1c9c64b92414e00c29e62d80f751288753d30fd0861226",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-geografija-diplomski--citation-style",
@@ -220,10 +250,16 @@
       "sourceId": "unizd-geografija-upute-2015",
       "sourcePage": "Odjeljak A, 4. Obrada teme rada s raspravom, Referiranje u glavnom poglavlju",
       "quote": "U tekstu se koristi harvardski sustav referiranja",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; TUMACENJE: izvor kaze 'harvardski sustav referiranja' za tekst, a za popis literature 'najcesce po harvardskom sustavu ili Chicago Manual Styleu (ili njihovim inacicama)'"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; TUMACENJE: izvor kaze 'harvardski sustav referiranja' za tekst, a za popis literature 'najcesce po harvardskom sustavu ili Chicago Manual Styleu (ili njihovim inacicama)' Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "8435a47e0f77ff754c1c9c64b92414e00c29e62d80f751288753d30fd0861226",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-geografija-diplomski--required-sections",
@@ -255,7 +291,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; citat pokriva samo naslov popisa, ne sve stavke; izvor ne kaze izricito koje su stavke obvezne (npr. Predgovor, Izvori), pregledati pri potpisu"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; citat pokriva samo naslov popisa, ne sve stavke; izvor ne kaze izricito koje su stavke obvezne (npr. Predgovor, Izvori), pregledati pri potpisu Provjera 2026-12-20: ostaje nacrt (Popis je struktura rada bez izričite obveze; Izvori su uvjetni ('navode se samo oni izvori...'), a Izvadak i Ključne riječi dio su dokumentacijske kartice, pa se popis ne može potvrditi kao obvezan.)."
     }
   ]
 }

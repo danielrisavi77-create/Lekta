@@ -223,7 +223,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: izvor imenuje Harvardski stil uz bibliografske fusnote na dnu stranice)"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (TUMACENJE: izvor imenuje Harvardski stil uz bibliografske fusnote na dnu stranice) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer motor danas koristi korisnikov odabir stila; promjenu stila odobrava vlasnik."
     },
     {
       "ruleId": "rrif-seminarski--quote-locator",
@@ -236,10 +236,16 @@
       "sourceId": "rrif-upute-seminarski-2017-11",
       "sourcePage": "odjeljak 2.2. Citiranje u tekstu (fusnote)",
       "quote": "U bibliografskim fusnotama se navode puni bibliografski podatci te broj stranice s koje je navod preuzet",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "body",
+      "verifiedHash": "1376f58c657d9700555a8cddca488a500dd59d2962458d7231a588fada71c5d0",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "rrif-seminarski--heading-rules",
@@ -254,10 +260,16 @@
       "sourceId": "rrif-upute-seminarski-2017-11",
       "sourcePage": "odjeljak 1.2. b) Sadržaj",
       "quote": "Sadržaj treba biti razrađen do najviše tri razine.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: ograničenje se odnosi na razradu sadržaja, upisano kao dubina naslova)"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (TUMACENJE: ograničenje se odnosi na razradu sadržaja, upisano kao dubina naslova) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "heading",
+      "verifiedHash": "1376f58c657d9700555a8cddca488a500dd59d2962458d7231a588fada71c5d0",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "rrif-seminarski--element-caption-rules",
@@ -275,10 +287,16 @@
       "sourceId": "rrif-upute-seminarski-2017-11",
       "sourcePage": "odjeljak 1.5.6. Tablice, slike, grafikoni",
       "quote": "Broj i naziv navode se iznad tablice, slike ili grafikona.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "1376f58c657d9700555a8cddca488a500dd59d2962458d7231a588fada71c5d0",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "rrif-seminarski--element-sources",
@@ -291,10 +309,16 @@
       "sourceId": "rrif-upute-seminarski-2017-11",
       "sourcePage": "odjeljak 1.5.6. Tablice, slike, grafikoni",
       "quote": "Izvor se navodi ispod tablice veličinom slova 10.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvor izričito navodi tablicu; primjeri uz njega pokazuju izvor i uz slike i grafikone)"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvor izričito navodi tablicu; primjeri uz njega pokazuju izvor i uz slike i grafikone) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "1376f58c657d9700555a8cddca488a500dd59d2962458d7231a588fada71c5d0",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "rrif-seminarski--access-date",
@@ -310,7 +334,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     }
   ]
 }

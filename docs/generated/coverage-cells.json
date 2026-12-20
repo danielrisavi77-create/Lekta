@@ -12,10 +12,10 @@
     "uncoveredCount": 11700,
     "resolvedCount": 2281,
     "byReason": {
-      "profil-ne-propisuje-os": 7478,
+      "profil-ne-propisuje-os": 7470,
       "univerzalna-higijena-bez-dokaza": 2002,
       "closed-loop-nije-rijesio": 0,
-      "nema-dokaza": 220,
+      "nema-dokaza": 228,
       "ceka-ljudski-odabir": 1000,
       "trazi-ulaz-izvan-dokumenta": 1000
     }
@@ -14375,7 +14375,7 @@
       "profileId": "ffrz-diplomski",
       "fixerId": "heading-format-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "ffrz-diplomski",
@@ -14614,7 +14614,7 @@
       "profileId": "ffrz-bakalaureatski",
       "fixerId": "heading-format-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "ffrz-bakalaureatski",
@@ -40870,7 +40870,7 @@
       "profileId": "unidu-komunikologija-diplomski",
       "fixerId": "heading-format-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "unidu-komunikologija-diplomski",
@@ -51328,7 +51328,7 @@
       "profileId": "ffst-zavrsni",
       "fixerId": "heading-format-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "ffst-zavrsni",
@@ -51563,7 +51563,7 @@
       "profileId": "ffst-diplomski",
       "fixerId": "heading-format-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "ffst-diplomski",
@@ -65896,7 +65896,7 @@
       "profileId": "unidu-elektro-diplomski",
       "fixerId": "heading-format-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "unidu-elektro-diplomski",
@@ -103106,7 +103106,7 @@
       "profileId": "rrif-seminarski",
       "fixerId": "heading-format-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "rrif-seminarski",
@@ -103346,7 +103346,7 @@
       "profileId": "rrif-specijalisticki-seminarski",
       "fixerId": "heading-format-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "rrif-specijalisticki-seminarski",

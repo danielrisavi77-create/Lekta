@@ -5606,7 +5606,8 @@
             "literatura"
           ]
         }
-      ]
+      ],
+      "requireElementSources": true
     },
     "facts": [
       "Sve margine 2,5 cm, font Times New Roman ili Arial veličine 12, prored 1,5 (imperativ).",
@@ -5746,7 +5747,17 @@
             "literatura"
           ]
         }
-      ]
+      ],
+      "minReferences": 30,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [
       "Rad ima 7 poglavlja (ukljucujuci Uvod i Zaključak), opsega 70 do 90 stranica teksta A4, font 12, Calibri ili Times New Roman, margine 2,5 cm, obostrano poravnanje, prored 1,5 (imperativ Uputa 2021).",
@@ -5831,7 +5842,103 @@
       "checkMargins": true,
       "pageMin": 40,
       "pageMax": 60,
-      "recommendedCitation": "harvard"
+      "recommendedCitation": "harvard",
+      "requiredSections": [
+        {
+          "key": "korice",
+          "label": "korice",
+          "terms": [
+            "korice"
+          ]
+        },
+        {
+          "key": "naslovna stranica",
+          "label": "naslovna stranica",
+          "terms": [
+            "naslovna stranica"
+          ]
+        },
+        {
+          "key": "sazetak i kljucne rijeci",
+          "label": "sazetak i kljucne rijeci",
+          "terms": [
+            "sazetak i kljucne rijeci"
+          ]
+        },
+        {
+          "key": "izjava o akademskoj cestitosti",
+          "label": "izjava o akademskoj cestitosti",
+          "terms": [
+            "izjava o akademskoj cestitosti"
+          ]
+        },
+        {
+          "key": "sadrzaj",
+          "label": "sadrzaj",
+          "terms": [
+            "sadrzaj"
+          ]
+        },
+        {
+          "key": "uvod",
+          "label": "uvod",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "sredisnji dio rada",
+          "label": "sredisnji dio rada",
+          "terms": [
+            "sredisnji dio rada"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "zakljucak",
+          "terms": [
+            "zakljucak"
+          ]
+        },
+        {
+          "key": "popis literature",
+          "label": "popis literature",
+          "terms": [
+            "popis literature"
+          ]
+        },
+        {
+          "key": "popis slika",
+          "label": "popis slika",
+          "terms": [
+            "popis slika"
+          ]
+        },
+        {
+          "key": "popis tablica",
+          "label": "popis tablica",
+          "terms": [
+            "popis tablica"
+          ]
+        },
+        {
+          "key": "zivotopis studenta",
+          "label": "zivotopis studenta",
+          "terms": [
+            "zivotopis studenta"
+          ]
+        },
+        {
+          "key": "prilozi",
+          "label": "prilozi",
+          "terms": [
+            "prilozi"
+          ]
+        }
+      ],
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "requireElementSources": true
     },
     "facts": [
       "Opseg 40 do 60 stranica A4, font Calibri veličine 11, margine 2,5 cm, obostrano poravnanje, prored 1,5 (imperativ naputka strucnog diplomskog studija Računovodstvo).",
@@ -6568,7 +6675,16 @@
             "zivotopis"
           ]
         }
-      ]
+      ],
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [
       "Rad se tiska na papiru A4 formata, fontom Times New Roman ili Arial (imperativ, scored).",
@@ -6659,7 +6775,19 @@
       "recommendedCitation": "harvard",
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "abstractMaxWordsHr": 300,
+      "abstractMaxWordsEn": 300,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [
       "Font Times New Roman veličine 12, prored 1,5 i format A4 propisani su imperativno u odjeljku 4 (Tehnicke upute) -> boduje se.",
@@ -6757,7 +6885,17 @@
       "recommendedCitation": "apa7",
       "justify": true,
       "minReferences": 20,
-      "wordMin": 4000
+      "wordMin": 4000,
+      "abstractMaxWordsHr": 300,
+      "abstractMaxWordsEn": 300,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 5,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      }
     },
     "facts": [
       "Font Times New Roman, veličina 12 pt, prored 1,5, margine 2,5 cm sa svake strane, tekst obostrano poravnat (imperativ).",
@@ -6842,7 +6980,16 @@
       "checkJustify": true,
       "recommendedCitation": "harvard",
       "justify": true,
-      "pageMin": 30
+      "pageMin": 30,
+      "abstractMaxCharsHr": 1000,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [
       "Numeracija stranica ide od sažetka do kraja teksta, u donji desni kut (imperativ -> scored).",
@@ -6939,7 +7086,16 @@
       "checkJustify": true,
       "recommendedCitation": "harvard",
       "justify": true,
-      "pageMin": 20
+      "pageMin": 20,
+      "abstractMaxCharsHr": 1000,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [
       "Iste Upute (FSDT, 2024) izrijekom vrijede i za završni (prijediplomski) rad.",
@@ -7067,7 +7223,14 @@
           ]
         }
       ],
-      "justify": true
+      "justify": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [
       "Font Arial (obavezna potpora svih hrvatskih znakova), veličina 12 pt, prored 1,5, margine 2,5 cm sa svih strana, tekst obostrano poravnat (imperativ).",
@@ -7195,7 +7358,14 @@
           ]
         }
       ],
-      "justify": true
+      "justify": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [
       "Font Arial (obavezna potpora svih hrvatskih znakova), veličina 12 pt, prored 1,5, margine 2,5 cm sa svih strana, tekst obostrano poravnat (imperativ).",
@@ -7334,7 +7504,18 @@
             "popis literature"
           ]
         }
-      ]
+      ],
+      "abstractMaxWordsHr": 200,
+      "abstractMaxWordsEn": 200,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 5,
+      "keywordMax": 7,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [
       "Font Titillium je obavezan (obavezna potpora svih hrvatskih znakova), veličina 12 pt, prored 1,15 (imperativ: 'koristite font Titillium 12 pt, s proredom 1,15') -> scored.",
@@ -7476,7 +7657,18 @@
             "popis literature"
           ]
         }
-      ]
+      ],
+      "abstractMaxWordsHr": 200,
+      "abstractMaxWordsEn": 200,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 5,
+      "keywordMax": 7,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [
       "Isti faculty-wide Predlozak izrijekom vrijedi za završni i diplomski rad.",
@@ -7627,7 +7819,13 @@
             "summary"
           ]
         }
-      ]
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     },
     "facts": [
       "Cjeline rada moraju se pisati propisanim redoslijedom: Naslovnica, Izjava o akademskoj cestitosti, Sadržaj, Uvod, Glavni dio, Zaključak, Literatura, Sažetak i Summary (imperativ).",
@@ -7917,7 +8115,15 @@
             "literatura i izvori"
           ]
         }
-      ]
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true,
+      "quoteLocatorRequired": true
     },
     "facts": [
       "Rad se piše fontom Times New Roman veličine 12, prored 1,5 (imperativ, scored).",
@@ -8074,7 +8280,13 @@
       ],
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     },
     "facts": [
       "Rad se tiska na papiru A4 (210x297 mm), s rubnicima 2,5 cm i dvostrukim proredom (imperativ, scored).",
@@ -8166,7 +8378,16 @@
       "recommendedCitation": "vancouver",
       "justify": true,
       "pageMin": 25,
-      "pageMax": 50
+      "pageMax": 50,
+      "abstractMaxWordsHr": 250,
+      "requireBilingualAbstracts": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [
       "Rad se piše fontom Times New Roman, veličina 12, prored 1,5 retka, obostrano poravnanje (imperativ, scored).",
@@ -8327,7 +8548,15 @@
             "akademska cestitost"
           ]
         }
-      ]
+      ],
+      "abstractMaxWordsHr": 150,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [
       "Završni rad mora imati propisane elemente slozene zadanim redoslijedom (imperativ).",
@@ -8489,7 +8718,17 @@
             "akademska cestitost"
           ]
         }
-      ]
+      ],
+      "abstractMaxWordsHr": 150,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [
       "Diplomski rad mora sadržavati propisane elemente slozene zadanim redoslijedom (imperativ).",
@@ -8987,7 +9226,12 @@
       "paperSizes": [
         "A4"
       ],
-      "justify": true
+      "justify": true,
+      "abstractMaxWordsHr": 300,
+      "abstractMaxWordsEn": 300,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 3,
+      "keywordMax": 5
     },
     "facts": [
       "Format je imperativan: A4, sve margine 2,5 cm, Times New Roman 12, prored 1,5, tekst obostrano poravnan, numeriranje na dnu po sredini (prva stranica uvoda nosi broj 1).",
@@ -9159,7 +9403,12 @@
       "paperSizes": [
         "A4"
       ],
-      "justify": true
+      "justify": true,
+      "abstractMaxWordsHr": 300,
+      "abstractMaxWordsEn": 300,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 3,
+      "keywordMax": 5
     },
     "facts": [
       "Diplomski rad je znanstveni (empirijski) rad; format je identican završnom: A4, margine 2,5 cm, Times New Roman 12, prored 1,5, obostrano poravnanje, numeriranje na dnu po sredini.",
@@ -9612,7 +9861,18 @@
         "A4"
       ],
       "pageMin": 40,
-      "pageMax": 80
+      "pageMax": 80,
+      "abstractMaxWordsHr": 150,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [
       "Diplomski rad mora sadržavati propisane uvodne stranice (naslovnica, temeljna dokumentacijska kartica sa sažetkom, sadržaj) te glavna poglavlja Uvod, Teorijski dio, Eksperimentalni dio, Rezultati i Rasprava, Zakljucci i Literatura (imperativ).",
@@ -9766,7 +10026,20 @@
         "right": 3,
         "bottom": 3,
         "left": 3
-      }
+      },
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "headingRules": {
+        "maxLevel": 3
+      },
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true,
+      "quoteLocatorRequired": true
     },
     "facts": [
       "Rad treba biti ispisan na papiru A4 i sadržavati najmanje 50 stranica teksta (imperativ).",
@@ -9920,7 +10193,20 @@
         "right": 3,
         "bottom": 3,
         "left": 3
-      }
+      },
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "headingRules": {
+        "maxLevel": 3
+      },
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true,
+      "quoteLocatorRequired": true
     },
     "facts": [
       "Rad treba biti ispisan na papiru A4 i sadržavati najmanje 30 stranica teksta (imperativ).",
@@ -10074,7 +10360,15 @@
           ]
         }
       ],
-      "justify": true
+      "justify": true,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "quoteLocatorRequired": true
     },
     "facts": [
       "OPE TEHNICKE UPUTE su imperativne: treba postivati tehničke karakteristike, a font je obvezan (obavezna potpora svih hrvatskih znakova, Times New Roman).",
@@ -10738,7 +11032,17 @@
       "requirePageNumbers": true,
       "recommendedCitation": "apa7",
       "pageMin": 20,
-      "pageMax": 30
+      "pageMax": 30,
+      "abstractMaxWordsHr": 300,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "quoteLocatorRequired": true
     },
     "facts": [
       "Tehničko oblikovanje je propisano: Times New Roman veličine 12, margine 2,54 cm (sve), prored 1,5, numeracija stranica na dnu po sredini počevši od Uvoda (imperativ).",
@@ -10900,7 +11204,13 @@
           ]
         }
       ],
-      "justify": true
+      "justify": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     },
     "facts": [
       "Graficko formatiranje je imperativno: tijelo teksta Times New Roman veličine 12, margine desno 3,5 cm te lijevo, gore i dolje 2,5 cm, prored 1,5, arapski brojevi stranica u donjem desnom kutu, tekst poravnat po obje margine (scored).",
@@ -11114,7 +11424,16 @@
       "recommendedCitation": "harvard",
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "abstractMaxWordsHr": 200,
+      "keywordMin": 3,
+      "keywordMax": 6,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     },
     "facts": [
       "Format tiska je A4, prored 1,5 i margine 2,5 cm sa svake strane (imperativ, scored).",
@@ -11203,7 +11522,13 @@
       },
       "requirePageNumbers": true,
       "justify": true,
-      "recommendedCitation": "custom"
+      "recommendedCitation": "custom",
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "below",
+          "figure": "below"
+        }
+      }
     },
     "facts": [
       "Rad se piše fontom Times New Roman, tijelo teksta veličine 12 pt, prored 1,5 (imperativ, scored).",
@@ -11285,7 +11610,13 @@
       "recommendedCitation": "custom",
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "below",
+          "figure": "below"
+        }
+      }
     },
     "facts": [
       "Diplomski rad mora biti otisnut na papiru formata A4 (imperativ, scored).",
@@ -11516,7 +11847,13 @@
       "checkJustify": true,
       "checkMargins": true,
       "recommendedCitation": "harvard",
-      "justify": true
+      "justify": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "below",
+          "figure": "below"
+        }
+      }
     },
     "facts": [
       "Tekst treba oblikovati: Times New Roman veličine 12, prored 1,5, obostrano poravnanje, margine 25 mm (2,5 cm) sa sve četiri strane, sve stranice numerirane pri dnu desno (imperativ, prema smjernicama casopisa Suvremena lingvistika).",
@@ -12008,7 +12345,8 @@
       "spacing": 1.5,
       "requirePageNumbers": true,
       "requireToc": true,
-      "recommendedCitation": "harvard"
+      "recommendedCitation": "harvard",
+      "keywordMax": 6
     },
     "facts": [
       "Rad se piše fontom Times New Roman veličine 12, prored 1,5 (imperativ, scored).",
@@ -12203,7 +12541,14 @@
       "recommendedCitation": "harvard",
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [
       "Veličina pisma 12 točaka, prored 1,5 i margine 2,5 cm (sve strane, tijelo rada) propisani su u odjeljku Postavke stranice (imperativ, scored).",
@@ -12299,7 +12644,13 @@
       "paperSizes": [
         "A4"
       ],
-      "checkPageNumberStartAtIntro": true
+      "checkPageNumberStartAtIntro": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     },
     "facts": [
       "Format rada je A4 (imperativna tehnička uputa, scored).",
@@ -13805,7 +14156,13 @@
         "left": 3
       },
       "requireToc": true,
-      "recommendedCitation": "harvard"
+      "recommendedCitation": "harvard",
+      "abstractMaxCharsHr": 2500,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      }
     },
     "facts": [
       "Predlozak (RGNF) izrijekom vrijedi za završni i diplomski rad; sastavni dio Uputa 2025.",
@@ -13912,7 +14269,13 @@
         "left": 3
       },
       "requireToc": true,
-      "recommendedCitation": "harvard"
+      "recommendedCitation": "harvard",
+      "abstractMaxCharsHr": 2500,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      }
     },
     "facts": [
       "Predlozak (RGNF) izrijekom vrijedi za završni i diplomski rad; sastavni dio Uputa 2025.",
@@ -14480,7 +14843,18 @@
         "A4"
       ],
       "pageMin": 30,
-      "pageMax": 50
+      "pageMax": 50,
+      "abstractMaxWordsHr": 150,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "below",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Veleučilište RRiF), čitano izravno.",
@@ -14851,7 +15225,17 @@
       "recommendedCitation": "apa7",
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "abstractMaxWordsHr": 250,
+      "keywordMin": 3,
+      "keywordMax": 6,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Veleučilište kriminalistike i javne sigurnosti), čitano izravno.",
@@ -14910,7 +15294,17 @@
       "recommendedCitation": "apa7",
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "abstractMaxWordsHr": 250,
+      "keywordMin": 3,
+      "keywordMax": 6,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Veleučilište kriminalistike i javne sigurnosti), čitano izravno.",
@@ -14977,7 +15371,11 @@
         10
       ],
       "footnoteSpacing": 1,
-      "footnoteJustify": true
+      "footnoteJustify": true,
+      "abstractMaxCharsHr": 1800,
+      "requireBilingualAbstracts": true,
+      "keywordMax": 5,
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Hrvatsko katolicko sveučilište), čitano izravno. Opseg (u karticama) i citatni stil odreduju se odjelnim Posebnim uputama i razlikuju se po odjelu -> nisu u institucijskom scored skupu.",
@@ -15163,7 +15561,9 @@
       "recommendedCitation": "pravo-fusnote",
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "keywordMin": 3,
+      "keywordMax": 5
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Pravni fakultet u Rijeci, Sveučilište u Rijeci), čitano izravno.",
@@ -15236,7 +15636,9 @@
       "recommendedCitation": "pravo-fusnote",
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "keywordMin": 3,
+      "keywordMax": 5
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Pravni fakultet u Rijeci, Sveučilište u Rijeci), čitano izravno.",
@@ -15472,7 +15874,84 @@
         "left": 3
       },
       "recommendedCitation": "chicago-notes",
-      "pageMin": 30
+      "pageMin": 30,
+      "requiredSections": [
+        {
+          "key": "Sažetak/Summary",
+          "label": "Sažetak/Summary",
+          "terms": [
+            "Sažetak/Summary"
+          ]
+        },
+        {
+          "key": "Sadržaj",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "Uvod",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "Razradu teme",
+          "label": "Razradu teme",
+          "terms": [
+            "Razradu teme"
+          ]
+        },
+        {
+          "key": "Zaključak",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "Literaturu",
+          "label": "Literaturu",
+          "terms": [
+            "Literaturu"
+          ]
+        },
+        {
+          "key": "Popis tablica (ukoliko ih ima)",
+          "label": "Popis tablica (ukoliko ih ima)",
+          "terms": [
+            "Popis tablica (ukoliko ih ima)"
+          ]
+        },
+        {
+          "key": "Popis grafikona (ukoliko ih ima)",
+          "label": "Popis grafikona (ukoliko ih ima)",
+          "terms": [
+            "Popis grafikona (ukoliko ih ima)"
+          ]
+        },
+        {
+          "key": "Prilog (ukoliko ih ima)",
+          "label": "Prilog (ukoliko ih ima)",
+          "terms": [
+            "Prilog (ukoliko ih ima)"
+          ]
+        }
+      ],
+      "abstractMaxWordsHr": 150,
+      "abstractMaxWordsEn": 150,
+      "requireBilingualAbstracts": true,
+      "keywordMax": 5,
+      "minReferences": 10,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Pomorski fakultet u Rijeci, Sveučilište u Rijeci), čitano izravno.",
@@ -15547,7 +16026,84 @@
         "left": 3
       },
       "recommendedCitation": "chicago-notes",
-      "pageMin": 50
+      "pageMin": 50,
+      "requiredSections": [
+        {
+          "key": "Sažetak/Summary",
+          "label": "Sažetak/Summary",
+          "terms": [
+            "Sažetak/Summary"
+          ]
+        },
+        {
+          "key": "Sadržaj",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "Uvod",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "Razradu teme",
+          "label": "Razradu teme",
+          "terms": [
+            "Razradu teme"
+          ]
+        },
+        {
+          "key": "Zaključak",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "Literaturu",
+          "label": "Literaturu",
+          "terms": [
+            "Literaturu"
+          ]
+        },
+        {
+          "key": "Popis tablica (ukoliko ih ima)",
+          "label": "Popis tablica (ukoliko ih ima)",
+          "terms": [
+            "Popis tablica (ukoliko ih ima)"
+          ]
+        },
+        {
+          "key": "Popis grafikona (ukoliko ih ima)",
+          "label": "Popis grafikona (ukoliko ih ima)",
+          "terms": [
+            "Popis grafikona (ukoliko ih ima)"
+          ]
+        },
+        {
+          "key": "Prilog (ukoliko ih ima)",
+          "label": "Prilog (ukoliko ih ima)",
+          "terms": [
+            "Prilog (ukoliko ih ima)"
+          ]
+        }
+      ],
+      "abstractMaxWordsHr": 150,
+      "abstractMaxWordsEn": 150,
+      "requireBilingualAbstracts": true,
+      "keywordMax": 5,
+      "minReferences": 10,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Pomorski fakultet u Rijeci, Sveučilište u Rijeci), čitano izravno.",
@@ -15619,7 +16175,15 @@
         "A4"
       ],
       "pageMin": 15,
-      "pageMax": 50
+      "pageMax": 50,
+      "abstractMaxWordsHr": 250,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Medicinski fakultet u Rijeci, Sveučilište u Rijeci), čitano izravno.",
@@ -15693,7 +16257,16 @@
       "recommendedCitation": "chicago-author",
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "abstractMaxWordsHr": 250,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Fakultet za menadžment u turizmu i ugostiteljstvu, Opatija, Sveučilište u Rijeci), čitano izravno.",
@@ -15770,7 +16343,16 @@
       "recommendedCitation": "chicago-author",
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "abstractMaxWordsHr": 250,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Fakultet za menadžment u turizmu i ugostiteljstvu, Opatija, Sveučilište u Rijeci), čitano izravno.",
@@ -15973,7 +16555,43 @@
         "A4"
       ],
       "pageMin": 20,
-      "pageMax": 40
+      "pageMax": 40,
+      "requiredSections": [
+        {
+          "key": "uvod",
+          "label": "uvod",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "razrada teme",
+          "label": "razrada teme",
+          "terms": [
+            "razrada teme"
+          ]
+        },
+        {
+          "key": "sazetak",
+          "label": "sazetak",
+          "terms": [
+            "sazetak"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "literatura",
+          "terms": [
+            "literatura"
+          ]
+        }
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Prirodoslovno-matematicki fakultet u Splitu, Sveučilište u Splitu), čitano izravno.",
@@ -16043,7 +16661,14 @@
       },
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Prirodoslovno-matematicki fakultet u Splitu, Sveučilište u Splitu), čitano izravno.",
@@ -16230,7 +16855,15 @@
         "left": 2.5
       },
       "pageMin": 30,
-      "pageMax": 40
+      "pageMax": 40,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true,
+      "abstractMaxCharsHr": 1800
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Ekonomski fakultet u Splitu, Sveučilište u Splitu), čitano izravno.",
@@ -16298,7 +16931,15 @@
         "left": 2.5
       },
       "pageMin": 50,
-      "pageMax": 80
+      "pageMax": 80,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true,
+      "abstractMaxCharsHr": 1800
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Ekonomski fakultet u Splitu, Sveučilište u Splitu), čitano izravno.",
@@ -16369,7 +17010,9 @@
       },
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "keywordMin": 3,
+      "keywordMax": 6
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Kemijsko-tehnološki fakultet u Splitu, Sveučilište u Splitu), čitano izravno.",
@@ -16440,7 +17083,9 @@
       },
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "keywordMin": 3,
+      "keywordMax": 6
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Kemijsko-tehnološki fakultet u Splitu, Sveučilište u Splitu), čitano izravno.",
@@ -16562,7 +17207,78 @@
         12
       ],
       "spacing": 1.5,
-      "justify": true
+      "justify": true,
+      "requiredSections": [
+        {
+          "key": "Druga ili unutarnja naslovna stranica",
+          "label": "Druga ili unutarnja naslovna stranica",
+          "terms": [
+            "Druga ili unutarnja naslovna stranica"
+          ]
+        },
+        {
+          "key": "Sažetak/Abstract",
+          "label": "Sažetak/Abstract",
+          "terms": [
+            "Sažetak/Abstract"
+          ]
+        },
+        {
+          "key": "Ključne riječi/Keywords",
+          "label": "Ključne riječi/Keywords",
+          "terms": [
+            "Ključne riječi/Keywords"
+          ]
+        },
+        {
+          "key": "Sadržaj",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "Uvod",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "Obrada teme",
+          "label": "Obrada teme",
+          "terms": [
+            "Obrada teme"
+          ]
+        },
+        {
+          "key": "Zaključak",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "Popis literature i drugih izvora podataka",
+          "label": "Popis literature i drugih izvora podataka",
+          "terms": [
+            "Popis literature i drugih izvora podataka"
+          ]
+        },
+        {
+          "key": "Prilozi",
+          "label": "Prilozi",
+          "terms": [
+            "Prilozi"
+          ]
+        }
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Pomorski fakultet u Splitu, Sveučilište u Splitu), čitano izravno.",
@@ -16631,6 +17347,85 @@
       },
       "paperSizes": [
         "A4"
+      ],
+      "abstractMaxWordsHr": 300,
+      "requireBilingualAbstracts": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "requiredSections": [
+        {
+          "key": "UVOD",
+          "label": "UVOD",
+          "terms": [
+            "UVOD"
+          ]
+        },
+        {
+          "key": "CILJ ISTRAŽIVANJA",
+          "label": "CILJ ISTRAŽIVANJA",
+          "terms": [
+            "CILJ ISTRAŽIVANJA"
+          ]
+        },
+        {
+          "key": "MATERIJALI I METODE",
+          "label": "MATERIJALI I METODE",
+          "terms": [
+            "MATERIJALI I METODE"
+          ]
+        },
+        {
+          "key": "REZULTATI",
+          "label": "REZULTATI",
+          "terms": [
+            "REZULTATI"
+          ]
+        },
+        {
+          "key": "RASPRAVA",
+          "label": "RASPRAVA",
+          "terms": [
+            "RASPRAVA"
+          ]
+        },
+        {
+          "key": "ZAKLJUČCI",
+          "label": "ZAKLJUČCI",
+          "terms": [
+            "ZAKLJUČCI"
+          ]
+        },
+        {
+          "key": "LITERATURA",
+          "label": "LITERATURA",
+          "terms": [
+            "LITERATURA"
+          ]
+        },
+        {
+          "key": "SAŽETAK",
+          "label": "SAŽETAK",
+          "terms": [
+            "SAŽETAK"
+          ]
+        },
+        {
+          "key": "SUMMARY",
+          "label": "SUMMARY",
+          "terms": [
+            "SUMMARY"
+          ]
+        },
+        {
+          "key": "ŽIVOTOPIS",
+          "label": "ŽIVOTOPIS",
+          "terms": [
+            "ŽIVOTOPIS"
+          ]
+        }
       ]
     },
     "facts": [],
@@ -16701,7 +17496,13 @@
       },
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Fakultet elektrotehnike, racunarstva i informacijskih tehnologija Osijek, Sveučilište Josipa Jurja Strossmayera u Osijeku), čitano izravno. Citat IEEE iz Uputa (brojčano [1] uglate zagrade). Validacija podatkovno blokirana: FERIT (etfos) objavljuje samo produzeni sažetak, puni rad embargiran.",
@@ -16772,7 +17573,13 @@
       },
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Fakultet elektrotehnike, racunarstva i informacijskih tehnologija Osijek, Sveučilište Josipa Jurja Strossmayera u Osijeku), čitano izravno. Citat IEEE iz Uputa. Field-sampled 4 stvarna javna diplomska rada iz FERIT repozitorija (repozitorij.etfos.hr).",
@@ -16851,7 +17658,15 @@
       },
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Građevinski i arhitektonski fakultet Osijek, Sveučilište Josipa Jurja Strossmayera u Osijeku), čitano izravno. Citat IEEE iz Smjernica 2022 (numerira arapskim brojevima u uglatim zagradama). Validacija blokirana: GFOS repozitorij nema otvorenih radova (embargo).",
@@ -16909,7 +17724,15 @@
       },
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Građevinski i arhitektonski fakultet Osijek, Sveučilište Josipa Jurja Strossmayera u Osijeku), čitano izravno. Citat IEEE iz Smjernica 2022. Validacija blokirana: GFOS nema otvorenih radova (embargo).",
@@ -16967,7 +17790,17 @@
       },
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "abstractMaxWordsHr": 200,
+      "requireBilingualAbstracts": true,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Prehrambeno-tehnološki fakultet Osijek, Sveučilište Josipa Jurja Strossmayera u Osijeku), čitano izravno. Citat autor-godina/Harvard iz Uputa 2020 ('uz prezime autora godina u zagradi', abecedni popis). Field-sampled 3 rada.",
@@ -17041,7 +17874,132 @@
       },
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "abstractMaxWordsHr": 250,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "requiredSections": [
+        {
+          "key": "naslovnica",
+          "label": "naslovnica",
+          "terms": [
+            "naslovnica"
+          ]
+        },
+        {
+          "key": "naslovnica na engleskom jeziku",
+          "label": "naslovnica na engleskom jeziku",
+          "terms": [
+            "naslovnica na engleskom jeziku"
+          ]
+        },
+        {
+          "key": "izjava o akademskoj cestitosti",
+          "label": "izjava o akademskoj cestitosti",
+          "terms": [
+            "izjava o akademskoj cestitosti"
+          ]
+        },
+        {
+          "key": "sazetak i kljucne rijeci",
+          "label": "sazetak i kljucne rijeci",
+          "terms": [
+            "sazetak i kljucne rijeci"
+          ]
+        },
+        {
+          "key": "abstract and keywords",
+          "label": "abstract and keywords",
+          "terms": [
+            "abstract and keywords"
+          ]
+        },
+        {
+          "key": "sadrzaj",
+          "label": "sadrzaj",
+          "terms": [
+            "sadrzaj"
+          ]
+        },
+        {
+          "key": "uvod",
+          "label": "uvod",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "teorijska podloga i prethodna istrazivanja",
+          "label": "teorijska podloga i prethodna istrazivanja",
+          "terms": [
+            "teorijska podloga i prethodna istrazivanja"
+          ]
+        },
+        {
+          "key": "metodologija rada",
+          "label": "metodologija rada",
+          "terms": [
+            "metodologija rada"
+          ]
+        },
+        {
+          "key": "opis istrazivanja i rezultati istrazivanja",
+          "label": "opis istrazivanja i rezultati istrazivanja",
+          "terms": [
+            "opis istrazivanja i rezultati istrazivanja"
+          ]
+        },
+        {
+          "key": "rasprava",
+          "label": "rasprava",
+          "terms": [
+            "rasprava"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "zakljucak",
+          "terms": [
+            "zakljucak"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "literatura",
+          "terms": [
+            "literatura"
+          ]
+        },
+        {
+          "key": "popis tablica",
+          "label": "popis tablica",
+          "terms": [
+            "popis tablica"
+          ]
+        },
+        {
+          "key": "popis slika",
+          "label": "popis slika",
+          "terms": [
+            "popis slika"
+          ]
+        },
+        {
+          "key": "popis grafikona",
+          "label": "popis grafikona",
+          "terms": [
+            "popis grafikona"
+          ]
+        }
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true,
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Ekonomski fakultet u Osijeku, Sveučilište Josipa Jurja Strossmayera u Osijeku), čitano izravno. Citatni stil (Harvard) preuzet iz službenih Uputa za pisanje studentskih radova (EFOS, 2023, imperativ 'koristiti harvardski stil'). Field-sampled 1 stvarnim javnim završnim radom (vecina EFOS radova restrictedAccess). Citat Harvard iz Uputa 2023 (imperativ). Field-sampled 1 rad; vecina EFOS radova restrictedAccess (embargo).",
@@ -17115,7 +18073,141 @@
         "A4"
       ],
       "pageMin": 30,
-      "pageMax": 50
+      "pageMax": 50,
+      "abstractMaxWordsHr": 250,
+      "abstractMaxWordsEn": 250,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "requiredSections": [
+        {
+          "key": "naslovnica",
+          "label": "naslovnica",
+          "terms": [
+            "naslovnica"
+          ]
+        },
+        {
+          "key": "naslovnica na engleskom jeziku",
+          "label": "naslovnica na engleskom jeziku",
+          "terms": [
+            "naslovnica na engleskom jeziku"
+          ]
+        },
+        {
+          "key": "izjava o akademskoj cestitosti",
+          "label": "izjava o akademskoj cestitosti",
+          "terms": [
+            "izjava o akademskoj cestitosti"
+          ]
+        },
+        {
+          "key": "sazetak i kljucne rijeci",
+          "label": "sazetak i kljucne rijeci",
+          "terms": [
+            "sazetak i kljucne rijeci"
+          ]
+        },
+        {
+          "key": "abstract and keywords",
+          "label": "abstract and keywords",
+          "terms": [
+            "abstract and keywords"
+          ]
+        },
+        {
+          "key": "sadrzaj",
+          "label": "sadrzaj",
+          "terms": [
+            "sadrzaj"
+          ]
+        },
+        {
+          "key": "uvod",
+          "label": "uvod",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "teorijska podloga i prethodna istrazivanja",
+          "label": "teorijska podloga i prethodna istrazivanja",
+          "terms": [
+            "teorijska podloga i prethodna istrazivanja"
+          ]
+        },
+        {
+          "key": "metodologija rada",
+          "label": "metodologija rada",
+          "terms": [
+            "metodologija rada"
+          ]
+        },
+        {
+          "key": "opis istrazivanja i rezultati istrazivanja",
+          "label": "opis istrazivanja i rezultati istrazivanja",
+          "terms": [
+            "opis istrazivanja i rezultati istrazivanja"
+          ]
+        },
+        {
+          "key": "rasprava",
+          "label": "rasprava",
+          "terms": [
+            "rasprava"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "zakljucak",
+          "terms": [
+            "zakljucak"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "literatura",
+          "terms": [
+            "literatura"
+          ]
+        },
+        {
+          "key": "popis tablica",
+          "label": "popis tablica",
+          "terms": [
+            "popis tablica"
+          ]
+        },
+        {
+          "key": "popis slika",
+          "label": "popis slika",
+          "terms": [
+            "popis slika"
+          ]
+        },
+        {
+          "key": "popis grafikona",
+          "label": "popis grafikona",
+          "terms": [
+            "popis grafikona"
+          ]
+        },
+        {
+          "key": "prilozi",
+          "label": "prilozi",
+          "terms": [
+            "prilozi"
+          ]
+        }
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true,
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Ekonomski fakultet u Osijeku, Sveučilište Josipa Jurja Strossmayera u Osijeku), čitano izravno. Citatni stil (Harvard) preuzet iz službenih Uputa (EFOS, 2023). Terenska validacija podatkovno blokirana: EFOS repozitorij nema otvorenih diplomskih radova (svi restrictedAccess/embargo). Citat Harvard iz Uputa 2023. Validacija podatkovno blokirana: EFOS repozitorij nema otvorenih diplomskih (embargo).",
@@ -17189,7 +18281,88 @@
       "paperSizes": [
         "A4"
       ],
-      "pageMin": 20
+      "pageMin": 20,
+      "abstractMaxCharsHr": 1800,
+      "keywordMax": 5,
+      "requiredSections": [
+        {
+          "key": "Naslovna stranica (korice)",
+          "label": "Naslovna stranica (korice)",
+          "terms": [
+            "Naslovna stranica (korice)"
+          ]
+        },
+        {
+          "key": "Naslovna stranica na engleskom jeziku",
+          "label": "Naslovna stranica na engleskom jeziku",
+          "terms": [
+            "Naslovna stranica na engleskom jeziku"
+          ]
+        },
+        {
+          "key": "Naslovna stranica (druga stranica)",
+          "label": "Naslovna stranica (druga stranica)",
+          "terms": [
+            "Naslovna stranica (druga stranica)"
+          ]
+        },
+        {
+          "key": "Sažetak i ključne riječi na hrvatskom",
+          "label": "Sažetak i ključne riječi na hrvatskom",
+          "terms": [
+            "Sažetak i ključne riječi na hrvatskom"
+          ]
+        },
+        {
+          "key": "Sažetak i ključne riječi na engleskom",
+          "label": "Sažetak i ključne riječi na engleskom",
+          "terms": [
+            "Sažetak i ključne riječi na engleskom"
+          ]
+        },
+        {
+          "key": "Sadržaj",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "Uvod",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "Središnji dio rada",
+          "label": "Središnji dio rada",
+          "terms": [
+            "Središnji dio rada"
+          ]
+        },
+        {
+          "key": "Zaključak",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "Literatura",
+          "label": "Literatura",
+          "terms": [
+            "Literatura"
+          ]
+        },
+        {
+          "key": "Prilozi",
+          "label": "Prilozi",
+          "terms": [
+            "Prilozi"
+          ]
+        }
+      ]
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Pravni fakultet Osijek, Sveučilište Josipa Jurja Strossmayera u Osijeku), čitano izravno. Field-sampled 3 stvarna javna rada iz Pravnog fakulteta Osijek. Citatni stil nije imenovan u Uputama (biljeske/fusnote spominju se opisno) pa ostaje neodredjen (posten strop). Field-sampled 3 rada. Citatni stil nije imenovan u Uputama pa ostaje neodredjen.",
@@ -17263,7 +18436,88 @@
       "paperSizes": [
         "A4"
       ],
-      "pageMin": 20
+      "pageMin": 20,
+      "abstractMaxCharsHr": 1800,
+      "keywordMax": 5,
+      "requiredSections": [
+        {
+          "key": "Naslovna stranica (korice)",
+          "label": "Naslovna stranica (korice)",
+          "terms": [
+            "Naslovna stranica (korice)"
+          ]
+        },
+        {
+          "key": "Naslovna stranica na engleskom jeziku",
+          "label": "Naslovna stranica na engleskom jeziku",
+          "terms": [
+            "Naslovna stranica na engleskom jeziku"
+          ]
+        },
+        {
+          "key": "Naslovna stranica (druga stranica)",
+          "label": "Naslovna stranica (druga stranica)",
+          "terms": [
+            "Naslovna stranica (druga stranica)"
+          ]
+        },
+        {
+          "key": "Sažetak i ključne riječi na hrvatskom",
+          "label": "Sažetak i ključne riječi na hrvatskom",
+          "terms": [
+            "Sažetak i ključne riječi na hrvatskom"
+          ]
+        },
+        {
+          "key": "Sažetak i ključne riječi na engleskom",
+          "label": "Sažetak i ključne riječi na engleskom",
+          "terms": [
+            "Sažetak i ključne riječi na engleskom"
+          ]
+        },
+        {
+          "key": "Sadržaj",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "Uvod",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "Središnji dio rada",
+          "label": "Središnji dio rada",
+          "terms": [
+            "Središnji dio rada"
+          ]
+        },
+        {
+          "key": "Zaključak",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "Literatura",
+          "label": "Literatura",
+          "terms": [
+            "Literatura"
+          ]
+        },
+        {
+          "key": "Prilozi",
+          "label": "Prilozi",
+          "terms": [
+            "Prilozi"
+          ]
+        }
+      ]
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Pravni fakultet Osijek, Sveučilište Josipa Jurja Strossmayera u Osijeku), čitano izravno. Field-sampled 3 stvarna javna diplomska rada iz Pravnog fakulteta Osijek. Citatni stil nije imenovan u Uputama pa ostaje neodredjen. Field-sampled 3 rada. Citatni stil nije imenovan u Uputama.",
@@ -17497,7 +18751,16 @@
       "paperSizes": [
         "A4"
       ],
-      "pageMin": 20
+      "pageMin": 20,
+      "keywordMin": 4,
+      "keywordMax": 6,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Fakultet agrobiotehnickih znanosti Osijek, Sveučilište Josipa Jurja Strossmayera u Osijeku), čitano izravno.",
@@ -17571,7 +18834,16 @@
       "paperSizes": [
         "A4"
       ],
-      "pageMin": 30
+      "pageMin": 30,
+      "keywordMin": 4,
+      "keywordMax": 6,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Fakultet agrobiotehnickih znanosti Osijek, Sveučilište Josipa Jurja Strossmayera u Osijeku), čitano izravno.",
@@ -17644,6 +18916,94 @@
       },
       "paperSizes": [
         "A4"
+      ],
+      "abstractMaxWordsHr": 250,
+      "abstractMaxWordsEn": 350,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 3,
+      "keywordMax": 7,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true,
+      "requiredSections": [
+        {
+          "key": "uvod",
+          "label": "Uvod",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "cilj",
+          "label": "Cilj",
+          "terms": [
+            "cilj",
+            "ciljevi"
+          ]
+        },
+        {
+          "key": "materijal-i-metode",
+          "label": "Materijal i metode",
+          "terms": [
+            "materijal i metode",
+            "ispitanici i metode"
+          ]
+        },
+        {
+          "key": "rezultati",
+          "label": "Rezultati",
+          "terms": [
+            "rezultati"
+          ]
+        },
+        {
+          "key": "rasprava",
+          "label": "Rasprava",
+          "terms": [
+            "rasprava"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "Zaključak",
+          "terms": [
+            "zaključak",
+            "zaključci"
+          ]
+        },
+        {
+          "key": "sazetak",
+          "label": "Sažetak",
+          "terms": [
+            "sažetak"
+          ]
+        },
+        {
+          "key": "summary",
+          "label": "Summary",
+          "terms": [
+            "summary"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "Literatura",
+          "terms": [
+            "literatura",
+            "referencije"
+          ]
+        },
+        {
+          "key": "zivotopis",
+          "label": "Životopis",
+          "terms": [
+            "životopis"
+          ]
+        }
       ]
     },
     "facts": [],
@@ -17719,6 +19079,94 @@
       },
       "paperSizes": [
         "A4"
+      ],
+      "abstractMaxWordsHr": 250,
+      "abstractMaxWordsEn": 350,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 3,
+      "keywordMax": 7,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true,
+      "requiredSections": [
+        {
+          "key": "uvod",
+          "label": "Uvod",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "cilj",
+          "label": "Cilj",
+          "terms": [
+            "cilj",
+            "ciljevi"
+          ]
+        },
+        {
+          "key": "materijal-i-metode",
+          "label": "Materijal i metode",
+          "terms": [
+            "materijal i metode",
+            "ispitanici i metode"
+          ]
+        },
+        {
+          "key": "rezultati",
+          "label": "Rezultati",
+          "terms": [
+            "rezultati"
+          ]
+        },
+        {
+          "key": "rasprava",
+          "label": "Rasprava",
+          "terms": [
+            "rasprava"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "Zaključak",
+          "terms": [
+            "zaključak",
+            "zaključci"
+          ]
+        },
+        {
+          "key": "sazetak",
+          "label": "Sažetak",
+          "terms": [
+            "sažetak"
+          ]
+        },
+        {
+          "key": "summary",
+          "label": "Summary",
+          "terms": [
+            "summary"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "Literatura",
+          "terms": [
+            "literatura",
+            "referencije"
+          ]
+        },
+        {
+          "key": "zivotopis",
+          "label": "Životopis",
+          "terms": [
+            "životopis"
+          ]
+        }
       ]
     },
     "facts": [],
@@ -17793,7 +19241,17 @@
       },
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "abstractMaxWordsHr": 200,
+      "abstractMaxWordsEn": 200,
+      "requireBilingualAbstracts": true,
+      "keywordMax": 6,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Odjel za kemiju, Sveučilište u Osijeku, Sveučilište Josipa Jurja Strossmayera u Osijeku), čitano izravno. Citat numericki/IEEE iz Uputa 2024 (brojevi u uglatim zagradama [1], po redoslijedu). Field-sampled 3 rada.",
@@ -17866,7 +19324,17 @@
       },
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "abstractMaxWordsHr": 200,
+      "abstractMaxWordsEn": 200,
+      "requireBilingualAbstracts": true,
+      "keywordMax": 6,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Odjel za kemiju, Sveučilište u Osijeku, Sveučilište Josipa Jurja Strossmayera u Osijeku), čitano izravno. Citat numericki/IEEE iz Uputa 2024. Field-sampled 3 rada.",
@@ -18091,7 +19559,90 @@
         "A4"
       ],
       "pageMin": 20,
-      "pageMax": 30
+      "pageMax": 30,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "abstractMaxWordsHr": 300,
+      "abstractMaxWordsEn": 300,
+      "requireBilingualAbstracts": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "quoteLocatorRequired": true,
+      "requiredSections": [
+        {
+          "key": "Sažetak i ključne riječi (hrvatski i engleski)",
+          "label": "Sažetak i ključne riječi (hrvatski i engleski)",
+          "terms": [
+            "Sažetak i ključne riječi (hrvatski i engleski)"
+          ]
+        },
+        {
+          "key": "Uvod",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "Cilj",
+          "label": "Cilj",
+          "terms": [
+            "Cilj"
+          ]
+        },
+        {
+          "key": "Problemi",
+          "label": "Problemi",
+          "terms": [
+            "Problemi"
+          ]
+        },
+        {
+          "key": "Hipoteze",
+          "label": "Hipoteze",
+          "terms": [
+            "Hipoteze"
+          ]
+        },
+        {
+          "key": "Metodologija istraživanja",
+          "label": "Metodologija istraživanja",
+          "terms": [
+            "Metodologija istraživanja"
+          ]
+        },
+        {
+          "key": "Rezultati",
+          "label": "Rezultati",
+          "terms": [
+            "Rezultati"
+          ]
+        },
+        {
+          "key": "Rasprava",
+          "label": "Rasprava",
+          "terms": [
+            "Rasprava"
+          ]
+        },
+        {
+          "key": "Zaključak",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "Literatura",
+          "label": "Literatura",
+          "terms": [
+            "Literatura"
+          ]
+        }
+      ]
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Sveučilište u Zadru, Sveučilište u Zadru), čitano izravno.",
@@ -18159,7 +19710,12 @@
         "bottom": 2.5,
         "left": 3.5
       },
-      "recommendedCitation": "harvard"
+      "recommendedCitation": "harvard",
+      "keywordMin": 3,
+      "keywordMax": 6,
+      "abstractMaxWordsHr": 300,
+      "requireElementSources": true,
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Sveučilište u Zadru, Sveučilište u Zadru), čitano izravno.",
@@ -18230,7 +19786,15 @@
       },
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "abstractMaxWordsHr": 250,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      }
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Sveučilište u Zadru, Sveučilište u Zadru), čitano izravno.",
@@ -18750,7 +20314,64 @@
         "right": 2.5,
         "bottom": 2.5,
         "left": 2.5
-      }
+      },
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requiredSections": [
+        {
+          "key": "authorshipStatement",
+          "label": "Izjava o autorstvu rada",
+          "terms": [
+            "Izjava o autorstvu rada",
+            "Izjava o autorstvu"
+          ]
+        },
+        {
+          "key": "toc",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "intro",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "conclusion",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "abstractHr",
+          "label": "Sažetak",
+          "terms": [
+            "Sažetak"
+          ]
+        },
+        {
+          "key": "abstractEn",
+          "label": "Sažetak na engleskom jeziku (Summary)",
+          "terms": [
+            "Summary"
+          ]
+        },
+        {
+          "key": "references",
+          "label": "Popis literature",
+          "terms": [
+            "Popis literature"
+          ]
+        }
+      ]
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Sveučilište u Dubrovniku, Sveučilište u Dubrovniku), čitano izravno. Citatni stil (fusnote -> chicago-notes) preuzet iz službenih Uputa. Terenska validacija podatkovno blokirana: repozitorij.unidu.hr nema otvorenih ZAVRSNIH radova povijesti (3 povijesna objekta su doktorske disertacije).",
@@ -18807,7 +20428,10 @@
       "recommendedCitation": "harvard",
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "headingRules": {
+        "maxLevel": 4
+      }
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Sveučilište u Dubrovniku, Sveučilište u Dubrovniku), čitano izravno.",
@@ -18884,6 +20508,68 @@
       },
       "paperSizes": [
         "A4"
+      ],
+      "minReferences": 20,
+      "requiredSections": [
+        {
+          "key": "abstractHr",
+          "label": "Sažetak",
+          "terms": [
+            "Sažetak"
+          ]
+        },
+        {
+          "key": "abstractEn",
+          "label": "Sažetak na engleskom jeziku",
+          "terms": [
+            "Abstract",
+            "Summary"
+          ]
+        },
+        {
+          "key": "toc",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "intro",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "conclusion",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "references",
+          "label": "Literatura",
+          "terms": [
+            "Literatura",
+            "Popis literature"
+          ]
+        },
+        {
+          "key": "appendices",
+          "label": "Prilozi",
+          "terms": [
+            "Prilozi"
+          ]
+        },
+        {
+          "key": "authorshipStatement",
+          "label": "Izjava o autorstvu i izvornosti rada",
+          "terms": [
+            "Izjava o autorstvu i izvornosti rada",
+            "Izjava o autorstvu"
+          ]
+        }
       ]
     },
     "facts": [],
@@ -18957,6 +20643,68 @@
       },
       "paperSizes": [
         "A4"
+      ],
+      "minReferences": 20,
+      "requiredSections": [
+        {
+          "key": "abstractHr",
+          "label": "Sažetak",
+          "terms": [
+            "Sažetak"
+          ]
+        },
+        {
+          "key": "abstractEn",
+          "label": "Sažetak na engleskom jeziku",
+          "terms": [
+            "Abstract",
+            "Summary"
+          ]
+        },
+        {
+          "key": "toc",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "intro",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "conclusion",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "references",
+          "label": "Literatura",
+          "terms": [
+            "Literatura",
+            "Popis literature"
+          ]
+        },
+        {
+          "key": "appendices",
+          "label": "Prilozi",
+          "terms": [
+            "Prilozi"
+          ]
+        },
+        {
+          "key": "authorshipStatement",
+          "label": "Izjava o autorstvu i izvornosti rada",
+          "terms": [
+            "Izjava o autorstvu i izvornosti rada",
+            "Izjava o autorstvu"
+          ]
+        }
       ]
     },
     "facts": [],
@@ -19032,7 +20780,12 @@
       },
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      }
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Sveučilište u Dubrovniku, Sveučilište u Dubrovniku), čitano izravno. Citatni stil (fusnotni -> chicago-notes) preuzet iz službenog Naputka. Terenska validacija podatkovno blokirana: repozitorij.unidu.hr nema atribuiranih otvorenih radova Odjela za umjetnost i restauraciju.",
@@ -19088,7 +20841,15 @@
         "A4"
       ],
       "pageMin": 15,
-      "pageMax": 50
+      "pageMax": 50,
+      "abstractMaxWordsHr": 250,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Medicinski fakultet u Rijeci), čitano izravno.",
@@ -19215,7 +20976,14 @@
       "recommendedCitation": "vancouver",
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Fakultet zdravstvenih studija u Rijeci), čitano izravno.",
@@ -19305,7 +21073,14 @@
       "recommendedCitation": "vancouver",
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Fakultet zdravstvenih studija u Rijeci), čitano izravno.",
@@ -19376,7 +21151,9 @@
       ],
       "spacing": 1.5,
       "recommendedCitation": "vancouver",
-      "checkMargins": false
+      "checkMargins": false,
+      "keywordMin": 3,
+      "keywordMax": 5
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Fakultet biotehnologije i razvoja lijekova, Rijeka), čitano izravno.",
@@ -19439,7 +21216,67 @@
       ],
       "spacing": 1.5,
       "recommendedCitation": "vancouver",
-      "checkMargins": false
+      "checkMargins": false,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "requiredSections": [
+        {
+          "key": "Uvod",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "Cilj rada",
+          "label": "Cilj rada",
+          "terms": [
+            "Cilj rada"
+          ]
+        },
+        {
+          "key": "Materijali i metode",
+          "label": "Materijali i metode",
+          "terms": [
+            "Materijali i metode"
+          ]
+        },
+        {
+          "key": "Rezultati",
+          "label": "Rezultati",
+          "terms": [
+            "Rezultati"
+          ]
+        },
+        {
+          "key": "Rasprava",
+          "label": "Rasprava",
+          "terms": [
+            "Rasprava"
+          ]
+        },
+        {
+          "key": "Zaključak",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "Literatura",
+          "label": "Literatura",
+          "terms": [
+            "Literatura"
+          ]
+        },
+        {
+          "key": "Životopis",
+          "label": "Životopis",
+          "terms": [
+            "Životopis"
+          ]
+        }
+      ]
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Fakultet biotehnologije i razvoja lijekova, Rijeka), čitano izravno.",
@@ -19598,7 +21435,15 @@
       "recommendedCitation": "harvard",
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "keywordMax": 5,
+      "requireBilingualAbstracts": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Učiteljski fakultet u Rijeci), čitano izravno.",
@@ -19686,7 +21531,49 @@
       },
       "justify": true,
       "pageMin": 40,
-      "pageMax": 120
+      "pageMax": 120,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requiredSections": [
+        {
+          "key": "Sadržaj",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "Uvod",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "Zaključak",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "Literatura",
+          "label": "Literatura",
+          "terms": [
+            "Literatura"
+          ]
+        },
+        {
+          "key": "Sažetak i ključne riječi na hrvatskom i engleskom jeziku",
+          "label": "Sažetak i ključne riječi na hrvatskom i engleskom jeziku",
+          "terms": [
+            "Sažetak i ključne riječi na hrvatskom i engleskom jeziku"
+          ]
+        }
+      ]
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenih Uputa (Tehnički fakultet u Rijeci, 2025.). Pravilnik iz studenoga 2025. (čl. 9. st. 2.) propisuje da rad mora biti formatiran prema Uputama, pa se tipografija iz Uputa boduje kao obveza (odluka vlasnika 2026-12-09), iako Upute same kažu \"preporučuje se\". Iznimka: rad na engleskom jeziku predan uz suglasnost mentora u formatu znanstvenog izdavača.",
@@ -19781,7 +21668,49 @@
       },
       "justify": true,
       "pageMin": 50,
-      "pageMax": 150
+      "pageMax": 150,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requiredSections": [
+        {
+          "key": "Sadržaj",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "Uvod",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "Zaključak",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "Literatura",
+          "label": "Literatura",
+          "terms": [
+            "Literatura"
+          ]
+        },
+        {
+          "key": "Sažetak i ključne riječi na hrvatskom i engleskom jeziku",
+          "label": "Sažetak i ključne riječi na hrvatskom i engleskom jeziku",
+          "terms": [
+            "Sažetak i ključne riječi na hrvatskom i engleskom jeziku"
+          ]
+        }
+      ]
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenih Uputa (Tehnički fakultet u Rijeci, 2025.). Pravilnik iz studenoga 2025. (čl. 9. st. 2.) propisuje da rad mora biti formatiran prema Uputama, pa se tipografija iz Uputa boduje kao obveza (odluka vlasnika 2026-12-09), iako Upute same kažu \"preporučuje se\". Iznimka: rad na engleskom jeziku predan uz suglasnost mentora u formatu znanstvenog izdavača.",
@@ -19852,7 +21781,17 @@
         "bottom": 2.5,
         "left": 3.5
       },
-      "recommendedCitation": "apa7"
+      "recommendedCitation": "apa7",
+      "abstractMaxWordsHr": 300,
+      "abstractMaxWordsEn": 300,
+      "requireBilingualAbstracts": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Kineziološki fakultet u Splitu), čitano izravno.",
@@ -20003,7 +21942,20 @@
           }
         }
       },
-      "recommendedCitation": "vancouver"
+      "recommendedCitation": "vancouver",
+      "abstractMaxWordsHr": 400,
+      "abstractMaxWordsEn": 400,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "below",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true,
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Sveučilište Sjever, Sveučilište Sjever), čitano izravno.",
@@ -20090,7 +22042,20 @@
           }
         }
       },
-      "recommendedCitation": "vancouver"
+      "recommendedCitation": "vancouver",
+      "abstractMaxWordsHr": 400,
+      "abstractMaxWordsEn": 400,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "below",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true,
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Sveučilište Sjever, Sveučilište Sjever), čitano izravno.",
@@ -20177,7 +22142,20 @@
           }
         }
       },
-      "recommendedCitation": "apa7"
+      "recommendedCitation": "apa7",
+      "abstractMaxWordsHr": 400,
+      "abstractMaxWordsEn": 400,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "below",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true,
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Sveučilište Sjever, Sveučilište Sjever), čitano izravno.",
@@ -20264,7 +22242,120 @@
           }
         }
       },
-      "recommendedCitation": "apa7"
+      "recommendedCitation": "apa7",
+      "abstractMaxWordsHr": 400,
+      "abstractMaxWordsEn": 400,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "below",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true,
+      "quoteLocatorRequired": true,
+      "requiredSections": [
+        {
+          "key": "Vanjska stranica",
+          "label": "Vanjska stranica",
+          "terms": [
+            "Vanjska stranica"
+          ]
+        },
+        {
+          "key": "Prazna stranica",
+          "label": "Prazna stranica",
+          "terms": [
+            "Prazna stranica"
+          ]
+        },
+        {
+          "key": "Naslovna stranica",
+          "label": "Naslovna stranica",
+          "terms": [
+            "Naslovna stranica"
+          ]
+        },
+        {
+          "key": "Scan Prijave završnog/diplomskog rada",
+          "label": "Scan Prijave završnog/diplomskog rada",
+          "terms": [
+            "Scan Prijave završnog/diplomskog rada"
+          ]
+        },
+        {
+          "key": "Predgovor",
+          "label": "Predgovor",
+          "terms": [
+            "Predgovor"
+          ]
+        },
+        {
+          "key": "Sažetak na hrvatskom jeziku",
+          "label": "Sažetak na hrvatskom jeziku",
+          "terms": [
+            "Sažetak na hrvatskom jeziku"
+          ]
+        },
+        {
+          "key": "Sažetak na engleskom jeziku",
+          "label": "Sažetak na engleskom jeziku",
+          "terms": [
+            "Sažetak na engleskom jeziku"
+          ]
+        },
+        {
+          "key": "Popis korištenih kratica",
+          "label": "Popis korištenih kratica",
+          "terms": [
+            "Popis korištenih kratica"
+          ]
+        },
+        {
+          "key": "Sadržaj",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "Uvod",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "Teorijski dio rada",
+          "label": "Teorijski dio rada",
+          "terms": [
+            "Teorijski dio rada"
+          ]
+        },
+        {
+          "key": "Zaključak",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "Popis literature",
+          "label": "Popis literature",
+          "terms": [
+            "Popis literature"
+          ]
+        },
+        {
+          "key": "Prilozi",
+          "label": "Prilozi",
+          "terms": [
+            "Prilozi"
+          ]
+        }
+      ]
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Sveučilište Sjever, Sveučilište Sjever), čitano izravno.",
@@ -20351,7 +22442,20 @@
           }
         }
       },
-      "recommendedCitation": "harvard"
+      "recommendedCitation": "harvard",
+      "abstractMaxWordsHr": 400,
+      "abstractMaxWordsEn": 400,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "below",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true,
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Sveučilište Sjever, Sveučilište Sjever), čitano izravno.",
@@ -20440,7 +22544,20 @@
           }
         }
       },
-      "recommendedCitation": "harvard"
+      "recommendedCitation": "harvard",
+      "abstractMaxWordsHr": 400,
+      "abstractMaxWordsEn": 400,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "below",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true,
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Sveučilište Sjever, Sveučilište Sjever), čitano izravno.",
@@ -20521,7 +22638,16 @@
       "paperSizes": [
         "A4"
       ],
-      "pageMin": 30
+      "pageMin": 30,
+      "abstractMaxWordsHr": 200,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje iz Uputa za formalni izgled rada (aktualna verzija 2025-11; TNR 12, prored 1,5, obostrano, margine 30 mm gore/dolje/lijevo i 20 mm desno, A4). Citiranje: autor-godina u zagradama u tekstu ('Izvori citata ili parafraza u samom tekstu navode se u zagradi, npr. (Dujanic, 2020, 55)'), fusnote izričito samo objasnidbene, stil neimenovan -> harvard. Opseg po Pravilniku 4.3.2025 čl. 13 (min 30/40 str.).",
@@ -20619,7 +22745,16 @@
       "paperSizes": [
         "A4"
       ],
-      "pageMin": 40
+      "pageMin": 40,
+      "abstractMaxWordsHr": 200,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje iz Uputa za formalni izgled rada (aktualna verzija 2025-11; TNR 12, prored 1,5, obostrano, margine 30 mm gore/dolje/lijevo i 20 mm desno, A4). Citiranje: autor-godina u zagradama u tekstu ('Izvori citata ili parafraza u samom tekstu navode se u zagradi, npr. (Dujanic, 2020, 55)'), fusnote izričito samo objasnidbene, stil neimenovan -> harvard. Opseg po Pravilniku 4.3.2025 čl. 13 (min 30/40 str.).",
@@ -20711,7 +22846,16 @@
       "recommendedCitation": "vancouver",
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Veleučilište u Bjelovaru, Veleučilište u Bjelovaru), čitano izravno.",
@@ -20853,7 +22997,101 @@
       "recommendedCitation": "custom",
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "requiredSections": [
+        {
+          "key": "korice",
+          "label": "korice",
+          "terms": [
+            "korice"
+          ]
+        },
+        {
+          "key": "unutrašnja naslovnica (podkorice)",
+          "label": "unutrašnja naslovnica (podkorice)",
+          "terms": [
+            "unutrašnja naslovnica (podkorice)"
+          ]
+        },
+        {
+          "key": "zadatak (originalno potpisan)",
+          "label": "zadatak (originalno potpisan)",
+          "terms": [
+            "zadatak (originalno potpisan)"
+          ]
+        },
+        {
+          "key": "sažetak na hrvatskom i engleskom jeziku (Abstract) s popisom ključnih riječi na hrvatskom i engleskom jeziku",
+          "label": "sažetak na hrvatskom i engleskom jeziku (Abstract) s popisom ključnih riječi na hrvatskom i engleskom jeziku",
+          "terms": [
+            "sažetak na hrvatskom i engleskom jeziku (Abstract) s popisom ključnih riječi na hrvatskom i engleskom jeziku"
+          ]
+        },
+        {
+          "key": "sadržaj (automatski generiran)",
+          "label": "sadržaj (automatski generiran)",
+          "terms": [
+            "sadržaj (automatski generiran)"
+          ]
+        },
+        {
+          "key": "uvod",
+          "label": "uvod",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "razradu teme",
+          "label": "razradu teme",
+          "terms": [
+            "razradu teme"
+          ]
+        },
+        {
+          "key": "zaključak",
+          "label": "zaključak",
+          "terms": [
+            "zaključak"
+          ]
+        },
+        {
+          "key": "popis korištene literature",
+          "label": "popis korištene literature",
+          "terms": [
+            "popis korištene literature"
+          ]
+        },
+        {
+          "key": "potvrda mentora o završenom radu",
+          "label": "potvrda mentora o završenom radu",
+          "terms": [
+            "potvrda mentora o završenom radu"
+          ]
+        },
+        {
+          "key": "izjava o samostalnoj izradi rada s osobnim potpisom studenta",
+          "label": "izjava o samostalnoj izradi rada s osobnim potpisom studenta",
+          "terms": [
+            "izjava o samostalnoj izradi rada s osobnim potpisom studenta"
+          ]
+        },
+        {
+          "key": "CD s cijelim radom u editabilnom formatu",
+          "label": "CD s cijelim radom u editabilnom formatu",
+          "terms": [
+            "CD s cijelim radom u editabilnom formatu"
+          ]
+        }
+      ],
+      "keywordMin": 10,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Veleučilište Velika Gorica, Veleučilište Velika Gorica), čitano izravno.",
@@ -20916,7 +23154,101 @@
       "recommendedCitation": "custom",
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "requiredSections": [
+        {
+          "key": "korice",
+          "label": "korice",
+          "terms": [
+            "korice"
+          ]
+        },
+        {
+          "key": "unutrašnja naslovnica (podkorice)",
+          "label": "unutrašnja naslovnica (podkorice)",
+          "terms": [
+            "unutrašnja naslovnica (podkorice)"
+          ]
+        },
+        {
+          "key": "zadatak (originalno potpisan)",
+          "label": "zadatak (originalno potpisan)",
+          "terms": [
+            "zadatak (originalno potpisan)"
+          ]
+        },
+        {
+          "key": "sažetak na hrvatskom i engleskom jeziku (Abstract) s popisom ključnih riječi na hrvatskom i engleskom jeziku",
+          "label": "sažetak na hrvatskom i engleskom jeziku (Abstract) s popisom ključnih riječi na hrvatskom i engleskom jeziku",
+          "terms": [
+            "sažetak na hrvatskom i engleskom jeziku (Abstract) s popisom ključnih riječi na hrvatskom i engleskom jeziku"
+          ]
+        },
+        {
+          "key": "sadržaj (automatski generiran)",
+          "label": "sadržaj (automatski generiran)",
+          "terms": [
+            "sadržaj (automatski generiran)"
+          ]
+        },
+        {
+          "key": "uvod",
+          "label": "uvod",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "razradu teme",
+          "label": "razradu teme",
+          "terms": [
+            "razradu teme"
+          ]
+        },
+        {
+          "key": "zaključak",
+          "label": "zaključak",
+          "terms": [
+            "zaključak"
+          ]
+        },
+        {
+          "key": "popis korištene literature",
+          "label": "popis korištene literature",
+          "terms": [
+            "popis korištene literature"
+          ]
+        },
+        {
+          "key": "potvrda mentora o završenom radu",
+          "label": "potvrda mentora o završenom radu",
+          "terms": [
+            "potvrda mentora o završenom radu"
+          ]
+        },
+        {
+          "key": "izjava o samostalnoj izradi rada s osobnim potpisom studenta",
+          "label": "izjava o samostalnoj izradi rada s osobnim potpisom studenta",
+          "terms": [
+            "izjava o samostalnoj izradi rada s osobnim potpisom studenta"
+          ]
+        },
+        {
+          "key": "CD s cijelim radom u editabilnom formatu",
+          "label": "CD s cijelim radom u editabilnom formatu",
+          "terms": [
+            "CD s cijelim radom u editabilnom formatu"
+          ]
+        }
+      ],
+      "keywordMin": 10,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Veleučilište Velika Gorica, Veleučilište Velika Gorica), čitano izravno.",
@@ -20986,7 +23318,14 @@
       "recommendedCitation": "harvard",
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Prilog 4 Upute (isti dokument za završni i diplomski): A4, sve margine 25 mm, TNR 12 (poglavlja 14 bold), prored 1,5, obostrano. Citiranje: 'u zagradi se upisuje prezime autora, godina izdanja izvora' (autor-godina, neimenovan) -> harvard; fusnote samo za pojasnjenja i pravne propise.",
@@ -21074,7 +23413,9 @@
         "A4"
       ],
       "pageMin": 20,
-      "pageMax": 35
+      "pageMax": 35,
+      "abstractMaxWordsHr": 250,
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Veleučilište u Virovitici), čitano izravno.",
@@ -21152,7 +23493,9 @@
         "A4"
       ],
       "pageMin": 35,
-      "pageMax": 60
+      "pageMax": 60,
+      "abstractMaxWordsHr": 250,
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Veleučilište u Virovitici), čitano izravno.",
@@ -21226,7 +23569,16 @@
       "paperSizes": [
         "A4"
       ],
-      "pageMin": 20
+      "pageMin": 20,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Upute 2024 (pokrivaju završni i diplomski): A4, TNR 12, prored 1,5, margine 2,5 cm, obostrano bez uvlačenja prvog retka, najmanje 15 bibliografskih jedinica, opseg 20-50 str. Citiranje NIJE pinano: 'literaturni izvori navodit ce se prema najnovijoj verziji APA, Vancouverskog i Harvardskog stila' = tri stila na izbor (razliciti modovi) - posten strop.",
@@ -21632,7 +23984,9 @@
       "recommendedCitation": "harvard",
       "footnoteSize": [
         10
-      ]
+      ],
+      "pageMin": 20,
+      "pageMax": 40
     },
     "facts": [],
     "note": "Fakultetska tipografija (FFRI Pravilnik 2023: Times New Roman 12, prored 1,5, margine 2,5 cm, obostrano) uz odsjecki citatni stil: autor-godina u tekstu, (Familienname Jahr: Seite), bez fusnota (Leitfaden 2018). Odsjecke upute citane izravno.",
@@ -21713,7 +24067,9 @@
       "recommendedCitation": "harvard",
       "footnoteSize": [
         10
-      ]
+      ],
+      "pageMin": 40,
+      "pageMax": 60
     },
     "facts": [],
     "note": "Fakultetska tipografija (FFRI Pravilnik 2023: Times New Roman 12, prored 1,5, margine 2,5 cm, obostrano) uz odsjecki citatni stil: autor-godina u tekstu (Leitfaden 2018). Odsjecke upute citane izravno.",
@@ -21789,7 +24145,44 @@
         "bottom": 2.5,
         "left": 2.5
       },
-      "recommendedCitation": "apa7"
+      "recommendedCitation": "apa7",
+      "requiredSections": [
+        {
+          "key": "Izjava o autorstvu",
+          "label": "Izjava o autorstvu",
+          "terms": [
+            "Izjava o autorstvu"
+          ]
+        },
+        {
+          "key": "Sadržaj",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "Sažetak s ključnim riječima",
+          "label": "Sažetak s ključnim riječima",
+          "terms": [
+            "Sažetak s ključnim riječima"
+          ]
+        },
+        {
+          "key": "Tekst rada",
+          "label": "Tekst rada",
+          "terms": [
+            "Tekst rada"
+          ]
+        },
+        {
+          "key": "Literatura",
+          "label": "Literatura",
+          "terms": [
+            "Literatura"
+          ]
+        }
+      ]
     },
     "facts": [],
     "note": "Fakultetska tipografija (FFRI Pravilnik 2023: Times New Roman 12, prored 1,5, margine 2,5 cm, obostrano) uz odsjecki citatni stil: APA (brosura 2022, čl. 6.3.5). Odsjecke upute citane izravno.",
@@ -21956,7 +24349,9 @@
       "recommendedCitation": "chicago-notes",
       "footnoteSize": [
         10
-      ]
+      ],
+      "pageMin": 50,
+      "pageMax": 100
     },
     "facts": [],
     "note": "Fakultetska tipografija (FFRI Pravilnik 2023: Times New Roman 12, prored 1,5, margine 2,5 cm, obostrano) uz odsjecki citatni stil: fusnote/podrubne bilješke, numerički slijed (odsječke Upute). Odsjecke upute citane izravno.",
@@ -22039,6 +24434,72 @@
       "recommendedCitation": "harvard",
       "footnoteSize": [
         10
+      ],
+      "minReferences": 40,
+      "requiredSections": [
+        {
+          "key": "Naslovna stranica",
+          "label": "Naslovna stranica",
+          "terms": [
+            "Naslovna stranica"
+          ]
+        },
+        {
+          "key": "Unutarnja naslovna stranica",
+          "label": "Unutarnja naslovna stranica",
+          "terms": [
+            "Unutarnja naslovna stranica"
+          ]
+        },
+        {
+          "key": "Izjava o autorstvu",
+          "label": "Izjava o autorstvu",
+          "terms": [
+            "Izjava o autorstvu"
+          ]
+        },
+        {
+          "key": "Sadržaj",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "Sažetak i ključne riječi",
+          "label": "Sažetak i ključne riječi",
+          "terms": [
+            "Sažetak i ključne riječi"
+          ]
+        },
+        {
+          "key": "Uvod",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "Glavni dio",
+          "label": "Glavni dio",
+          "terms": [
+            "Glavni dio"
+          ]
+        },
+        {
+          "key": "Zaključak",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "Popis literature",
+          "label": "Popis literature",
+          "terms": [
+            "Popis literature"
+          ]
+        }
       ]
     },
     "facts": [],
@@ -22271,7 +24732,10 @@
         "bottom": 2.5,
         "left": 2.5
       },
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "headingRules": {
+        "maxLevel": 3
+      }
     },
     "facts": [],
     "note": "Filozofski fakultet u Splitu u javnim službenim izvorima NE propisuje strojno-provjerljivo oblikovanje: font, margine i prored delegirani su na predložak (Upute ga cak ne linkaju), a opseg 'Pravilnikom nije propisan'. Prikazana format-pravila su OPĆI hrvatski akademski baseline, NISU fakultetski propis; koristi službeni predložak. Citatni stil je CUSTOM: Pravilnik 2024 (Čl.9) nudi više stilova (APA, MLA, Chicago, Harvard 'ovisno o polju'), Upute izbor prepustaju mentoru.",
@@ -22351,7 +24815,10 @@
         "bottom": 2.5,
         "left": 2.5
       },
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "headingRules": {
+        "maxLevel": 3
+      }
     },
     "facts": [],
     "note": "Filozofski fakultet u Splitu u javnim službenim izvorima NE propisuje strojno-provjerljivo oblikovanje: font, margine i prored delegirani su na predložak (Upute ga cak ne linkaju), a opseg 'Pravilnikom nije propisan'. Prikazana format-pravila su OPĆI hrvatski akademski baseline, NISU fakultetski propis; koristi službeni predložak. Citatni stil je CUSTOM: Pravilnik 2024 (Čl.9) nudi više stilova (APA, MLA, Chicago, Harvard 'ovisno o polju'), Upute izbor prepustaju mentoru.",
@@ -22443,7 +24910,15 @@
             "uppercase": true
           }
         }
-      }
+      },
+      "keywordMax": 5,
+      "requireBilingualAbstracts": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "FESB u javnim službenim pravilnicima (završni 2019, diplomski 2013) NE propisuje ni citatni stil ni oblikovanje (oba su cisto proceduralna; konkretno oblikovanje je u neobjavljenom 'obrascu za pisanje rada', Čl.17). Prikazana format-pravila su OPĆI baseline, NISU fakultetski propis. Citatni stil CUSTOM (IEEE bi bio tipican ali nije u nijednom službenom FESB dokumentu). Validacija podatkovno blokirana: repozitorij nema otvorenih završnih radova (embargo).",
@@ -22512,7 +24987,16 @@
             "uppercase": true
           }
         }
-      }
+      },
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "requireBilingualAbstracts": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "FESB u javnim službenim pravilnicima (završni 2019, diplomski 2013) NE propisuje ni citatni stil ni oblikovanje (oba su cisto proceduralna; konkretno oblikovanje je u neobjavljenom 'obrascu za pisanje rada', Čl.17). Prikazana format-pravila su OPĆI baseline, NISU fakultetski propis. Citatni stil CUSTOM (IEEE bi bio tipican ali nije u nijednom službenom FESB dokumentu).",
@@ -23529,7 +26013,20 @@
         "right": 2.5,
         "bottom": 2.5,
         "left": 2.5
-      }
+      },
+      "pageMin": 20,
+      "abstractMaxWordsHr": 250,
+      "abstractMaxWordsEn": 350,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 3,
+      "keywordMax": 7,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Upute 2025 (Odbor za diplomske radove): A4 sa slobodnim rubnicima 2,5 cm, prored 1,5, TNR 12, obostrano poravnanje (reference lijevo). Citiranje obvezno vankuverskim stilom ('Literatura se obvezno navodi vankuverskim stilom', reference redoslijedom pojavljivanja, brojevi u zagradi) -> vancouver.",
@@ -23602,7 +26099,12 @@
       "justify": true,
       "requireA4": true,
       "checkMargins": false,
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      }
     },
     "facts": [],
     "note": "Upute (Tehnička obrada teksta): A4, TNR 12 običan, prored 1,5, poravnanje obostrano; naslovi 14, podnaslovi 12 podebljano. Margine u cm NISU propisane pa se ne provjeravaju (checkMargins false, ne izmišljam). Citiranje: 'Literatura se navodi koristeći se APA stilom' (apastyle.apa.org = 7. izd.) -> apa7. Ista uputa vrijedi i za rad bez empirijskog istraživanja.",
@@ -24196,7 +26698,16 @@
       ],
       "spacing": 1.5,
       "requireA4": true,
-      "justify": true
+      "justify": true,
+      "keywordMin": 3,
+      "keywordMax": 10,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Citat HARVARD MANDIRAN: Upute doslovno 'Literatura se navodi sazeto abecedno (modificirani harvardski stil)' + delegacija na odjelni Harvard vodic (byte-level verificirano). Format imperativno: A4, TNR 12 pt, prored 1,5, justify; margine 'standardne' (bez brojke) pa se ne boduju.",
@@ -24276,7 +26787,10 @@
         "right": 2.5,
         "bottom": 2.5,
         "left": 2.5
-      }
+      },
+      "keywordMin": 3,
+      "keywordMax": 10,
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Odjelne Upute (Prilog 2) izrijekom pokrivaju DIPLOMSKI rad; za završni rad odjel nema javnu uputu o oblikovanju/citiranju pa je citat custom. Format-pravila su OPĆI hrvatski akademski baseline, NISU odjelni propis (odjel ne objavljuje javnu uputu o oblikovanju); koristi upute mentora/odjela.",
@@ -24351,6 +26865,12 @@
         "right": 2.5,
         "bottom": 2.5,
         "left": 2.5
+      },
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
       }
     },
     "facts": [],
@@ -24422,7 +26942,14 @@
         12
       ],
       "spacing": 1.5,
-      "requireA4": true
+      "requireA4": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true,
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Citat HARVARD MANDIRAN: Upute doslovno 'U tekstu se koristi harvardski sustav referiranja' (byte-level verificirano). Format preko definicije kartice: TNR (CE) 12, prored 1,5, A4.",
@@ -24616,7 +27143,10 @@
         12
       ],
       "spacing": 1.5,
-      "requireA4": true
+      "requireA4": true,
+      "abstractMaxWordsHr": 250,
+      "keywordMin": 3,
+      "keywordMax": 5
     },
     "facts": [],
     "note": "Citat MANDIRAN (Chicago autor-datum): odjelne Upute za citiranje propisuju autor-godina sustav (byte-level verificirano u oba dokumenta). Format iz Uputa: TNR 12, prored 1,5, A4.",
@@ -24688,7 +27218,10 @@
         12
       ],
       "spacing": 1.5,
-      "requireA4": true
+      "requireA4": true,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Citat MANDIRAN (Chicago autor-datum): odjelne Upute za citiranje propisuju autor-godina sustav (byte-level verificirano u oba dokumenta). Format iz Uputa: TNR 12, prored 1,5, A4.",
@@ -24918,7 +27451,15 @@
       },
       "footnoteSize": [
         10
-      ]
+      ],
+      "charMin": 18000,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Format iz odjelnih Uputa (byte-level): TNR 12, prored 1,5, margine 2,5, justify, A4. Citat CUSTOM: odjel propisuje vlastiti hibridni sustav (fusnote s 'Kombol, 1961: 72') koji nije imenovani standard.",
@@ -24992,7 +27533,15 @@
       },
       "footnoteSize": [
         10
-      ]
+      ],
+      "charMin": 54000,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Format iz odjelnih Uputa (byte-level): TNR 12, prored 1,5, margine 2,5, justify, A4. Citat CUSTOM: odjel propisuje vlastiti hibridni sustav (fusnote s 'Kombol, 1961: 72') koji nije imenovani standard.",
@@ -25446,7 +27995,8 @@
         "bottom": 2.5,
         "left": 2.5
       },
-      "justify": true
+      "justify": true,
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Format iz odjelnih Uputa (byte-level): TNR 12, prored 1,5, margine 2,5, A4. Citat CUSTOM: upute ne mandiraju jedan imenovani standard.",
@@ -25593,7 +28143,8 @@
       "footnoteSize": [
         10
       ],
-      "footnoteSpacing": 1.5
+      "footnoteSpacing": 1.5,
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Odjelne Upute s brojkama pokrivaju DIPLOMSKI rad; za završni nema javne brojcane upute. Citat custom (fusnotni sustav bez imenovanog standarda). Format-pravila su OPĆI hrvatski akademski baseline, NISU odjelni propis (odjel ne objavljuje javnu uputu o oblikovanju); koristi upute mentora/odjela.",
@@ -25667,7 +28218,8 @@
       "footnoteSize": [
         10
       ],
-      "footnoteSpacing": 1.5
+      "footnoteSpacing": 1.5,
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Format iz Uputa 2012 (byte-level): veličina 12 (bilješke 10), DVOSTRUKI prored (2,0), margine 2,5 uz lijevu 3,5, A4; vrsta fonta nije propisana. Citat CUSTOM: fusnotni sustav bez imenovanog standarda.",
@@ -26084,7 +28636,16 @@
         "right": 2.5,
         "bottom": 2.5,
         "left": 2.5
-      }
+      },
+      "keywordMin": 3,
+      "keywordMax": 10,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Odjel ne objavljuje javnu uputu o oblikovanju/citiranju (provjereno na odjelnim stranicama). Format-pravila su OPĆI hrvatski akademski baseline, NISU odjelni propis (odjel ne objavljuje javnu uputu o oblikovanju); koristi upute mentora/odjela.",
@@ -26152,7 +28713,16 @@
         "right": 2.5,
         "bottom": 2.5,
         "left": 2.5
-      }
+      },
+      "keywordMin": 3,
+      "keywordMax": 10,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Odjel ne objavljuje javnu uputu o oblikovanju/citiranju (provjereno na odjelnim stranicama). Format-pravila su OPĆI hrvatski akademski baseline, NISU odjelni propis (odjel ne objavljuje javnu uputu o oblikovanju); koristi upute mentora/odjela.",
@@ -26362,7 +28932,15 @@
         "bottom": 2.5,
         "left": 3.5
       },
-      "recommendedCitation": "harvard"
+      "recommendedCitation": "harvard",
+      "abstractMaxWordsHr": 250,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      }
     },
     "facts": [],
     "note": "Odjelne Upute za prijavu i izradu diplomskoga rada (ozujak 2019, KLASA 602-04/19-08/03): TNR 12, prored 1,5, margine lijevo 3,5 / ostale 2,5 cm, A4, obostrano poravnanje. Citiranje: 'Oblikovanje popisa koristene literature i izvora prema tzv. Harvardskom stilu (AUTOR, GODINA, str.) ali s podnoznim bilješkama' -> harvard (isti hibrid kao završni pin).",
@@ -26763,7 +29341,27 @@
       "checkSpacing": false,
       "checkMargins": false,
       "checkJustify": false,
-      "pageMin": 50
+      "pageMin": 50,
+      "headingRules": {
+        "maxLevel": 4
+      },
+      "requiredSections": [
+        {
+          "key": "abstractHr",
+          "label": "Sažetak",
+          "terms": [
+            "Sažetak"
+          ]
+        },
+        {
+          "key": "abstractEn",
+          "label": "Sažetak na engleskom jeziku",
+          "terms": [
+            "Abstract",
+            "Summary"
+          ]
+        }
+      ]
     },
     "note": "Predlozak za ocjenske radove (FEPR, vrijedi za seminarski/zavrsni/diplomski): IEEE sustav referenciranja obvezan -> ieee. Tipografija nije prozno propisana (Word predložak) pa se ne boduje (posten strop bez teh. pravila).",
     "sources": [
@@ -26841,7 +29439,96 @@
         "bottom": 2.5,
         "left": 2.5
       },
-      "recommendedCitation": "vancouver"
+      "recommendedCitation": "vancouver",
+      "abstractMaxWordsHr": 300,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true,
+      "requiredSections": [
+        {
+          "key": "Naslovna stranica",
+          "label": "Naslovna stranica",
+          "terms": [
+            "Naslovna stranica"
+          ]
+        },
+        {
+          "key": "ZR obrazac",
+          "label": "ZR obrazac",
+          "terms": [
+            "ZR obrazac"
+          ]
+        },
+        {
+          "key": "Sadržaj",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "Uvod",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "Glavni dio rada",
+          "label": "Glavni dio rada",
+          "terms": [
+            "Glavni dio rada"
+          ]
+        },
+        {
+          "key": "Zaključak",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "Literatura",
+          "label": "Literatura",
+          "terms": [
+            "Literatura"
+          ]
+        },
+        {
+          "key": "Sažetak",
+          "label": "Sažetak",
+          "terms": [
+            "Sažetak"
+          ]
+        },
+        {
+          "key": "Sažetak na engleskom jeziku",
+          "label": "Sažetak na engleskom jeziku",
+          "terms": [
+            "Sažetak na engleskom jeziku"
+          ]
+        },
+        {
+          "key": "Izjava o autorstvu",
+          "label": "Izjava o autorstvu",
+          "terms": [
+            "Izjava o autorstvu"
+          ]
+        },
+        {
+          "key": "Suglasnost za pravo pristupa završnom radu",
+          "label": "Suglasnost za pravo pristupa završnom radu",
+          "terms": [
+            "Suglasnost za pravo pristupa završnom radu"
+          ]
+        }
+      ]
     },
     "facts": [],
     "note": "Upute za pisanje završnog rada Mehatronika i Računarstvo (srpanj 2025): A4, TNR 12, obostrano, prored 1,5, sve četiri margine 25 mm. Citiranje: 'Literatura se navodi vancouverskim stilom citiranja' (uglata zagrada [1]) -> vancouver.",
@@ -26922,7 +29609,16 @@
         "left": 3
       },
       "minReferences": 20,
-      "recommendedCitation": "vancouver"
+      "recommendedCitation": "vancouver",
+      "abstractMaxWordsHr": 300,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     },
     "facts": [],
     "note": "Upute za pisanje završnog rada SES (srpanj 2025): A4, TNR 12, obostrano, prored 1,5, lijeva margina 30 mm (uvez) a ostale 25 mm, najmanje 20 referenci. Citiranje: 'Literatura se navodi Vancouverskim stilom citiranja' (okrugla zagrada (1)) -> vancouver.",
@@ -27004,7 +29700,10 @@
       },
       "footnoteSize": [
         10
-      ]
+      ],
+      "keywordMin": 5,
+      "keywordMax": 7,
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Pravilnik 19.9.2024 + Prilog 2 (drustveni studiji MTS): A4, margine 2,5 cm, TNR 12 (naslov 18, poglavlja 14, fusnote 10), prored 1,5 (fusnote 1), obostrano, uvlaka 0,5 cm, min 30 str. Citiranje NIJE pinano: 'predlaze se' autor-godina (preporuka, ne imperativ) - posten strop.",
@@ -27092,7 +29791,10 @@
       },
       "footnoteSize": [
         10
-      ]
+      ],
+      "keywordMin": 5,
+      "keywordMax": 7,
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Pravilnik 19.9.2024 pokriva obje razine (čl. 1); Prilog 2 (drustveni studiji MTS) vrijedi za zavrsni/diplomski rad: A4, margine 2,5 cm, TNR 12, prored 1,5, obostrano, min 30 str. Citiranje nije pinano ('predlaze se' autor-godina).",
@@ -27178,7 +29880,16 @@
         "bottom": 2.5,
         "left": 2.5
       },
-      "recommendedCitation": "harvard"
+      "recommendedCitation": "harvard",
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true,
+      "keywordMin": 3,
+      "keywordMax": 5
     },
     "facts": [],
     "note": "Prilog 4 Upute pokriva obje razine (naslovnica predloska izrijekom navodi strucne diplomske studije): A4, margine 25 mm, TNR 12, prored 1,5, obostrano. Citiranje autor-godina -> harvard.",
@@ -27481,7 +30192,18 @@
         "bottom": 2.5,
         "left": 2.5
       },
-      "justify": true
+      "justify": true,
+      "charMin": 45000,
+      "abstractMaxWordsHr": 250,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "quoteLocatorRequired": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Citat APA MANDIRAN: Uputa 2025 doslovno 'propisano je korištenje... APA stila' (byte-level verificirano). Format: TNR 12, prored 1,5, margine 2,5. Opseg: završni min 45.000, diplomski min 72.000 znakova (Uvod-Zaključak).",
@@ -27552,7 +30274,18 @@
         "bottom": 2.5,
         "left": 2.5
       },
-      "justify": true
+      "justify": true,
+      "charMin": 72000,
+      "abstractMaxWordsHr": 250,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "quoteLocatorRequired": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Citat APA MANDIRAN: Uputa 2025 doslovno 'propisano je korištenje... APA stila' (byte-level verificirano). Format: TNR 12, prored 1,5, margine 2,5. Opseg: završni min 45.000, diplomski min 72.000 znakova (Uvod-Zaključak).",
@@ -27624,7 +30357,14 @@
         "left": 3
       },
       "justify": true,
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "keywordMin": 3,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Citat AUTOR-GODINA mod mandiran: Smjernice propisuju primjere '(Andersson i Georges, 2004)', '(Konjaci i sur., 2021)' + abecedni popis (byte-level verificirano); stil nije imenovan pa je token harvard = autor-godina mod (pravilo: pina se mandirani MOD). Format: TNR 12, prored 1,5, lijeva margina 3,0, ostale 2,5.",
@@ -27696,7 +30436,14 @@
         "left": 3
       },
       "justify": true,
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "keywordMin": 3,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Citat AUTOR-GODINA mod mandiran: Smjernice propisuju primjere '(Andersson i Georges, 2004)', '(Konjaci i sur., 2021)' + abecedni popis (byte-level verificirano); stil nije imenovan pa je token harvard = autor-godina mod (pravilo: pina se mandirani MOD). Format: TNR 12, prored 1,5, lijeva margina 3,0, ostale 2,5.",
@@ -27994,7 +30741,18 @@
         "left": 3
       },
       "requirePageNumbers": true,
-      "recommendedCitation": "vancouver"
+      "recommendedCitation": "vancouver",
+      "abstractMaxWordsHr": 250,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Upute iz lipnja 2023. određuju oblikovanje završnog rada. Vankuverski stil citiranja traži zasebnu provjeru.",
@@ -28156,7 +30914,15 @@
             "uppercase": false
           }
         }
-      }
+      },
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true,
+      "keywordMax": 5,
+      "requireBilingualAbstracts": true
     },
     "facts": [],
     "note": "Citat FUSNOTE MANDIRANE: odjelne Upute doslovno 'obavezno se moraju koristiti bibliografske pozivne bilješke... europski sustav pozivnih biljezaka ispod teksta (fusnote)' (byte-level verificirano) -> mod notes (token chicago-notes). Format: Arial/TNR 12, prored 1,5, margine 2,54. Krovni Pravilnik 2025 delegira na odjelne Upute.",
@@ -28249,7 +31015,13 @@
             "uppercase": false
           }
         }
-      }
+      },
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Citat FUSNOTE MANDIRANE: odjelne Upute doslovno 'obavezno se moraju koristiti bibliografske pozivne bilješke... europski sustav pozivnih biljezaka ispod teksta (fusnote)' (byte-level verificirano) -> mod notes (token chicago-notes). Format: Arial/TNR 12, prored 1,5, margine 2,54. Krovni Pravilnik 2025 delegira na odjelne Upute.",
@@ -28324,7 +31096,16 @@
       },
       "requirePageNumbers": true,
       "checkPageNumberStartAtIntro": true,
-      "pageMin": 40
+      "pageMin": 40,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "requireBilingualAbstracts": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Citat NUMERICKI MANDIRAN: odjelne Upute 'Za citiranje literature u tekstu koriste se uglate zagrade i brojevi [1], [2]... redom kojim se navodi u tekstu' (byte-level verificirano) -> token ieee (numerički mod). Format: Arial/TNR 12, prored 1,5, obostrano, margine 2,0 (lijevo 2,5).",
@@ -28400,7 +31181,16 @@
       },
       "requirePageNumbers": true,
       "checkPageNumberStartAtIntro": true,
-      "pageMin": 50
+      "pageMin": 50,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "requireBilingualAbstracts": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Citat NUMERICKI MANDIRAN: odjelne Upute 'Za citiranje literature u tekstu koriste se uglate zagrade i brojevi [1], [2]... redom kojim se navodi u tekstu' (byte-level verificirano) -> token ieee (numerički mod). Format: Arial/TNR 12, prored 1,5, obostrano, margine 2,0 (lijevo 2,5).",
@@ -28612,7 +31402,13 @@
         12
       ],
       "spacing": 1.5,
-      "requireA4": true
+      "requireA4": true,
+      "requireBilingualAbstracts": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      }
     },
     "facts": [],
     "note": "Citat AUTOR-GODINA mod mandiran: odjelne Upute propisuju primjere '(Markovic i sur., 2019)' + obavezan popis literature (byte-level verificirano); stil nije imenovan pa token harvard = autor-godina mod. Format: Arial CE/TNR CE 12, prored 1,5; margine u rasponu pa se ne boduju.",
@@ -28675,7 +31471,14 @@
       "size": [
         12
       ],
-      "requireA4": true
+      "requireA4": true,
+      "requireBilingualAbstracts": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     },
     "facts": [],
     "note": "Citat AUTOR-GODINA mod mandiran: odjelne Upute propisuju primjere '(NYENHUIS, 1995)', '(HELL i sur., 1997)' (byte-level verificirano); token harvard = autor-godina mod. Format: Arial CE/TNR CE 12; prored izrijekom naveden za seminarski dio uputa pa se za završni ne boduje.",
@@ -29588,7 +32391,9 @@
         10
       ],
       "footnoteSpacing": 1,
-      "checkTitlePageNumberSuppression": true
+      "checkTitlePageNumberSuppression": true,
+      "charMin": 54000,
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Odsjek snimanja ADU: pisani diplomski rad postoji i javno je dostupan u repozitoriju ADU (Dabar), no javno dohvatljiv tehnički pravilnik s propisanom tipografijom za ovaj odsjek nije potvrđen u izradi profila. Poznati primjer unutar ADU (Odsjek montaže, Pravilnik o diplomskim radovima 2018) propisuje Times New Roman 12, prored 1,5 i format A4; taj standard NE pretpostavljamo za ovaj odsjek bez izvora za sam odsjek. Tipografija i citatni stil (upute mentora/kolegija) provjeravaju se savjetodavno. Uzorci su 3 stvarna javna diplomska rada iz repozitorija ADU, A4 preflight.",
@@ -30490,7 +33295,14 @@
           ]
         }
       ],
-      "justify": true
+      "justify": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [
       "Font Arial, veličina 12 pt, prored 1,5, margine 2,5 cm sa svih strana, tekst obostrano poravnat (imperativ, jedinstvene Upute TTF).",
@@ -30613,7 +33425,14 @@
           ]
         }
       ],
-      "justify": true
+      "justify": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [
       "Font Arial, veličina 12 pt, prored 1,5, margine 2,5 cm sa svih strana, tekst obostrano poravnat (imperativ, jedinstvene Upute TTF).",
@@ -31161,6 +33980,11 @@
             "uppercase": false
           }
         }
+      },
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
       }
     },
     "note": "Opći profil za seminarski, projektni i istraživački rad: tehničko oblikovanje (font, veličina, prored, A4) i citiranje (Chicago fusnote) provjerava se prema izvoru „Upute za pisanje seminarskih i zavrsnih radova, Poslovni odjel (Veleuciliste u Karlovcu)\", koji obuhvaća seminarske i završne radove. Opseg, struktura i sadržaj ovise o kolegiju i pisanoj uputi mentora; nije zaseban fakultetski propis za seminar.",
@@ -31258,7 +34082,15 @@
             "popis literature"
           ]
         }
-      ]
+      ],
+      "abstractMaxWordsHr": 300,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true,
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Format iz obaveznog FOI predloska (Pravilnik cl.10 st.2); obvezni dijelovi iz Pravilnika cl.10 st.1. Margine/prored/stil citiranja advisory.",
@@ -31372,7 +34204,15 @@
             "popis literature"
           ]
         }
-      ]
+      ],
+      "abstractMaxWordsHr": 300,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true,
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Format iz obaveznog FOI predloska (Pravilnik cl.10 st.2); obvezni dijelovi iz Pravilnika cl.10 st.1. Margine/prored/stil citiranja advisory.",
@@ -32274,7 +35114,14 @@
             "bibliografija"
           ]
         }
-      ]
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Novi port (public-uni wave): harvest + nezavisna adversarijalna verifikacija; verified samo doslovno potvrdjena pravila.",
@@ -32370,7 +35217,14 @@
             "bibliografija"
           ]
         }
-      ]
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Novi port (public-uni wave): harvest + nezavisna adversarijalna verifikacija; verified samo doslovno potvrdjena pravila.",
@@ -32473,7 +35327,18 @@
           ]
         }
       ],
-      "recommendedCitation": "apa7"
+      "recommendedCitation": "apa7",
+      "abstractMaxWordsHr": 300,
+      "abstractMaxWordsEn": 300,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      }
     },
     "facts": [],
     "note": "Novi port (public-uni wave): harvest + nezavisna adversarijalna verifikacija; verified samo doslovno potvrdjena pravila.",
@@ -32576,7 +35441,18 @@
           ]
         }
       ],
-      "recommendedCitation": "apa7"
+      "recommendedCitation": "apa7",
+      "abstractMaxWordsHr": 300,
+      "abstractMaxWordsEn": 300,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      }
     },
     "facts": [],
     "note": "Novi port (public-uni wave): harvest + nezavisna adversarijalna verifikacija; verified samo doslovno potvrdjena pravila.",
@@ -32701,7 +35577,16 @@
             "Životopis"
           ]
         }
-      ]
+      ],
+      "abstractMaxWordsHr": 250,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     },
     "facts": [],
     "note": "Novi port (recovery): direktno citanje sluzbenog izvora; verified samo doslovno navedeno.",
@@ -32766,7 +35651,16 @@
       "requireA4": true,
       "requirePageNumbers": true,
       "pageMin": 15,
-      "pageMax": 50
+      "pageMax": 50,
+      "abstractMaxWordsHr": 250,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     },
     "facts": [],
     "note": "Novi port (recovery): direktno citanje sluzbenog izvora; verified samo doslovno navedeno.",
@@ -33334,7 +36228,15 @@
       },
       "spacing": 1.5,
       "requirePageNumbers": true,
-      "recommendedCitation": "custom"
+      "recommendedCitation": "custom",
+      "abstractMaxWordsHr": 300,
+      "abstractMaxWordsEn": 300,
+      "requireBilingualAbstracts": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      }
     },
     "facts": [],
     "note": "Novi port (public-uni wave): harvest + nezavisna adversarijalna verifikacija; verified samo doslovno potvrdjena pravila.",
@@ -33388,7 +36290,15 @@
       },
       "spacing": 1.5,
       "requirePageNumbers": true,
-      "recommendedCitation": "custom"
+      "recommendedCitation": "custom",
+      "abstractMaxWordsHr": 300,
+      "abstractMaxWordsEn": 300,
+      "requireBilingualAbstracts": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      }
     },
     "facts": [],
     "note": "Novi port (public-uni wave): harvest + nezavisna adversarijalna verifikacija; verified samo doslovno potvrdjena pravila.",
@@ -33629,7 +36539,15 @@
             "popis literature"
           ]
         }
-      ]
+      ],
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     },
     "facts": [],
     "note": "Novi port (public-uni wave): harvest + nezavisna adversarijalna verifikacija; verified samo doslovno potvrdjena pravila.",
@@ -33731,7 +36649,13 @@
             "popis literature"
           ]
         }
-      ]
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     },
     "facts": [],
     "note": "Novi port (public-uni wave): harvest + nezavisna adversarijalna verifikacija; verified samo doslovno potvrdjena pravila.",
@@ -33853,7 +36777,14 @@
             "curriculum vitae"
           ]
         }
-      ]
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true,
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Odjelni izvor (Teolosko-katehetski odjel, Zadar): harvest + nezavisna adversarijalna verifikacija; verified samo doslovno potvrdjena pravila. Opseg (optimalan) i Chicago (prilagodjeni autor-godina) -> advisory.",
@@ -36145,7 +39076,160 @@
       },
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "abstractMaxWordsHr": 400,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "requiredSections": [
+        {
+          "key": "naslovnica",
+          "label": "naslovnica",
+          "terms": [
+            "naslovnica"
+          ]
+        },
+        {
+          "key": "naslovnica na engleskom jeziku",
+          "label": "naslovnica na engleskom jeziku",
+          "terms": [
+            "naslovnica na engleskom jeziku"
+          ]
+        },
+        {
+          "key": "izjava",
+          "label": "izjava",
+          "terms": [
+            "izjava"
+          ]
+        },
+        {
+          "key": "temeljna dokumentacijska kartica na hrvatskom jeziku",
+          "label": "temeljna dokumentacijska kartica na hrvatskom jeziku",
+          "terms": [
+            "temeljna dokumentacijska kartica na hrvatskom jeziku"
+          ]
+        },
+        {
+          "key": "temeljna dokumentacijska kartica na engleskom jeziku",
+          "label": "temeljna dokumentacijska kartica na engleskom jeziku",
+          "terms": [
+            "temeljna dokumentacijska kartica na engleskom jeziku"
+          ]
+        },
+        {
+          "key": "sazetak i kljucne rijeci",
+          "label": "sazetak i kljucne rijeci",
+          "terms": [
+            "sazetak i kljucne rijeci"
+          ]
+        },
+        {
+          "key": "abstract and keywords",
+          "label": "abstract and keywords",
+          "terms": [
+            "abstract and keywords"
+          ]
+        },
+        {
+          "key": "sadrzaj",
+          "label": "sadrzaj",
+          "terms": [
+            "sadrzaj"
+          ]
+        },
+        {
+          "key": "uvod",
+          "label": "uvod",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "teorijska podloga i prethodna istrazivanja",
+          "label": "teorijska podloga i prethodna istrazivanja",
+          "terms": [
+            "teorijska podloga i prethodna istrazivanja"
+          ]
+        },
+        {
+          "key": "metodologija rada",
+          "label": "metodologija rada",
+          "terms": [
+            "metodologija rada"
+          ]
+        },
+        {
+          "key": "opis istrazivanja i rezultati istrazivanja",
+          "label": "opis istrazivanja i rezultati istrazivanja",
+          "terms": [
+            "opis istrazivanja i rezultati istrazivanja"
+          ]
+        },
+        {
+          "key": "rasprava",
+          "label": "rasprava",
+          "terms": [
+            "rasprava"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "zakljucak",
+          "terms": [
+            "zakljucak"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "literatura",
+          "terms": [
+            "literatura"
+          ]
+        },
+        {
+          "key": "popis tablica",
+          "label": "popis tablica",
+          "terms": [
+            "popis tablica"
+          ]
+        },
+        {
+          "key": "popis slika",
+          "label": "popis slika",
+          "terms": [
+            "popis slika"
+          ]
+        },
+        {
+          "key": "popis grafikona",
+          "label": "popis grafikona",
+          "terms": [
+            "popis grafikona"
+          ]
+        },
+        {
+          "key": "popis kratica i simbola",
+          "label": "popis kratica i simbola",
+          "terms": [
+            "popis kratica i simbola"
+          ]
+        },
+        {
+          "key": "prilozi",
+          "label": "prilozi",
+          "terms": [
+            "prilozi"
+          ]
+        }
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true,
+      "quoteLocatorRequired": true
     },
     "facts": [
       "Obujam rada nije strogo definiran; preporučuje se 150-300 stranica (savjet, ne bodovano)."
@@ -36202,7 +39286,146 @@
       },
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "abstractMaxWordsHr": 250,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "requiredSections": [
+        {
+          "key": "naslovnica",
+          "label": "naslovnica",
+          "terms": [
+            "naslovnica"
+          ]
+        },
+        {
+          "key": "naslovnica na engleskom jeziku",
+          "label": "naslovnica na engleskom jeziku",
+          "terms": [
+            "naslovnica na engleskom jeziku"
+          ]
+        },
+        {
+          "key": "izjava",
+          "label": "izjava",
+          "terms": [
+            "izjava"
+          ]
+        },
+        {
+          "key": "sazetak i kljucne rijeci",
+          "label": "sazetak i kljucne rijeci",
+          "terms": [
+            "sazetak i kljucne rijeci"
+          ]
+        },
+        {
+          "key": "abstract and keywords",
+          "label": "abstract and keywords",
+          "terms": [
+            "abstract and keywords"
+          ]
+        },
+        {
+          "key": "sadrzaj",
+          "label": "sadrzaj",
+          "terms": [
+            "sadrzaj"
+          ]
+        },
+        {
+          "key": "uvod",
+          "label": "uvod",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "teorijska podloga i prethodna istrazivanja",
+          "label": "teorijska podloga i prethodna istrazivanja",
+          "terms": [
+            "teorijska podloga i prethodna istrazivanja"
+          ]
+        },
+        {
+          "key": "metodologija rada",
+          "label": "metodologija rada",
+          "terms": [
+            "metodologija rada"
+          ]
+        },
+        {
+          "key": "opis istrazivanja i rezultati istrazivanja",
+          "label": "opis istrazivanja i rezultati istrazivanja",
+          "terms": [
+            "opis istrazivanja i rezultati istrazivanja"
+          ]
+        },
+        {
+          "key": "rasprava",
+          "label": "rasprava",
+          "terms": [
+            "rasprava"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "zakljucak",
+          "terms": [
+            "zakljucak"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "literatura",
+          "terms": [
+            "literatura"
+          ]
+        },
+        {
+          "key": "popis tablica",
+          "label": "popis tablica",
+          "terms": [
+            "popis tablica"
+          ]
+        },
+        {
+          "key": "popis slika",
+          "label": "popis slika",
+          "terms": [
+            "popis slika"
+          ]
+        },
+        {
+          "key": "popis grafikona",
+          "label": "popis grafikona",
+          "terms": [
+            "popis grafikona"
+          ]
+        },
+        {
+          "key": "popis kratica i simbola",
+          "label": "popis kratica i simbola",
+          "terms": [
+            "popis kratica i simbola"
+          ]
+        },
+        {
+          "key": "prilozi",
+          "label": "prilozi",
+          "terms": [
+            "prilozi"
+          ]
+        }
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true,
+      "quoteLocatorRequired": true
     },
     "facts": [
       "Obujam rada nije unaprijed definiran; preporučuje se 60-100 stranica (savjet, ne bodovano)."
@@ -36318,7 +39541,17 @@
       "requirePageNumbers": true,
       "recommendedCitation": "apa7",
       "wordMin": 6000,
-      "minReferences": 20
+      "minReferences": 20,
+      "abstractMaxWordsHr": 300,
+      "abstractMaxWordsEn": 300,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 5,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      }
     },
     "facts": [],
     "note": "Deepen pass (2026-08-01): naslovnica za specijalisticki diplomski rad (kif-specialist) vec postojala verificirana, profil pravila nedostajao. Isti izvor kao kif-diplomski (\"Upute za izradu diplomskog/specijalistickog diplomskog rada\", naslov dokumenta doslovno spaja obje razine; sekcija 'opce - oblikovanje' i 'struktura diplomskog/specijalistickog diplomskog rada' navode obje razine zajedno). OPSEG (rijeci) RAZLIKUJE se po razini: dvostupcna tablica u izvoru grupira 'STRUCNI DIPLOMSKI RAD I SPECIJALISTICKI DIPLOMSKI RAD' zajedno na 6000 rijeci / 25 kartica (za razliku od 'ZNANSTVENO-ISTRAZIVACKI DIPLOMSKI RAD' na 4000 rijeci) - specijalisticki NIJE isti prag kao postojeci kif-diplomski unos, nego visi.",
@@ -36581,7 +39814,9 @@
             "kljucne rijeci"
           ]
         }
-      ]
+      ],
+      "keywordMin": 3,
+      "keywordMax": 5
     },
     "sources": [
       {
@@ -36696,7 +39931,9 @@
             "kljucne rijeci"
           ]
         }
-      ]
+      ],
+      "keywordMin": 3,
+      "keywordMax": 5
     },
     "sources": [
       {
@@ -37671,7 +40908,52 @@
       "recommendedCitation": "harvard",
       "footnoteSpacing": 1,
       "pageMin": 15,
-      "pageMax": 20
+      "pageMax": 20,
+      "requiredSections": [
+        {
+          "key": "Naslovna stranica",
+          "label": "Naslovna stranica",
+          "terms": [
+            "Naslovna stranica"
+          ]
+        },
+        {
+          "key": "Sadržaj",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "Uvod",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "Tekst (podijeljen u poglavlja)",
+          "label": "Tekst (podijeljen u poglavlja)",
+          "terms": [
+            "Tekst (podijeljen u poglavlja)"
+          ]
+        },
+        {
+          "key": "Zaključak",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "Popis literature",
+          "label": "Popis literature",
+          "terms": [
+            "Popis literature"
+          ]
+        }
+      ],
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 9 od 10 pravila. Ostaje draft: font (razlog u noti pravila). Opseg: upute Edward Bernays Visoke skole za komunikacijski menadzment (rujan 2015., v1.0), preteche Sveucilista Algebra Bernays; vrijede za seminarske radove na svim godinama preddiplomskog i diplomskog studija te skole. Programi su pretpostavka po nazivu skole (komunikacijski menadzment, odnosi s javnoscu) i trebaju ljudsku potvrdu. Odluku vlasnika o seminarskom za Algebru nisam pronasao u data/profiles/no-rules-reasons.json (nema zapisa za algebra ni za seminarski rad), pa je ovaj nacrt izradjen bez nje. Font je dopustenje ('moze biti Times New Roman'), opseg 15-20 stranica je preporuka. Required-sections nije draftan jer su dijelovi rada nabrojani u zasebnim odlomcima.",
@@ -37734,7 +41016,14 @@
       "pageMax": 20,
       "recommendedCitation": "custom",
       "footnoteSize": 10,
-      "footnoteSpacing": 1
+      "footnoteSpacing": 1,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 9 od 10 pravila. Ostaje draft: citation-style (razlog u noti pravila). Opseg: Odsjek za konzerviranje i restauriranje umjetnina (OKIRU), ne cijela Akademija. Uputa (2012., izmjene 2025.) formate A4, margine 2,5, prored 1,5, TNR 12 navodi kao normativ \"kartice teksta\", tj. uvjet da se stranica broji kao kartica; ne izrice izricito da je rad dužan tako izgledati pa je modalitet directive predlozen mehanicki i trazi rucnu odluku. Opseg 10-20 stranica i obostrano poravnanje imaju kvalifikator \"u pravilu\" (recommendation).",
@@ -37796,7 +41085,13 @@
       "footnoteSize": [
         10
       ],
-      "minReferences": 5
+      "minReferences": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      }
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 9 od 9 pravila. Opseg: samo prijediplomski strucni studij Inspekcijskog i kadrovskog menadzmenta u pomorstvu (naslovnica izvora); ne prosiruje se na ostale Arcine studije bez ljudske potvrde. Datum dokumenta: na naslovnici stoji 'Split, 2024.', tocan dan nepoznat (zato je documentDate samo godina). Opseg rada odredjuje predmetni nastavnik (nije draftan). Kriterij 'najmanje 5' izvora izreceni je u tablici ocjenjivanja, ne kao propis pa je modalitet directive uz ljudsku provjeru.",
@@ -37857,7 +41152,18 @@
       "pageMax": 20,
       "recommendedCitation": "harvard",
       "requirePageNumbers": true,
-      "footnoteSize": 10
+      "footnoteSize": 10,
+      "abstractMaxWordsHr": 250,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true,
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 9 od 10 pravila. Ostaje draft: required-sections (razlog u noti pravila). Isti dokument \"Upute za pisanje studentskih radova\" (EFOS, 2023) kao efos-zavrsni, poglavlje o seminarskom radu. Obujam je preporuka; harvardski stil je preporuka; velicina bilježaka \"uobicajeno\".",
@@ -37915,7 +41221,14 @@
         "left": 2.5
       },
       "pageMin": 10,
-      "pageMax": 20
+      "pageMax": 20,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 6 od 6 pravila. Isti sluzbeni dokument kao efst-zavrsni (vec u registru, hash jednak zivoj verziji na dan 2026-12-09); uputa se izrijekom odnosi i na 'Seminarski rad', a opseg 10-20 str. propisuje posebno za tu vrstu. Opseg sa znakom ',' na kraju citata jer je stavka popisa. Citiranje: stil bira student s mentorom (advisory), nije u nacrtu. Naslovnica i sazetak nisu obvezni elementi ovog profila.",
@@ -38121,7 +41434,13 @@
       "justify": true,
       "recommendedCitation": "apa7",
       "requireToc": true,
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 6 od 8 pravila. Ostaje draft: citation-style, required-sections (razlog u noti pravila). Opseg: samo Odsjek za informacijske znanosti FFOS, stranica \"Upute za pisanje seminarskih radova\" (isti izvor kao ffos-informatologija-*). Oblikovanje je izricito PREPORUKA (\"preporuca se\"), nema A4 ni margina. Opseg u karticama i broj izvora ovise o godini studija (\"ili prema uputama predmetnog nastavnika\") pa page-count i reference-count nisu zapisani. Citiranje APA 7 u tekstu.",
@@ -38631,7 +41950,36 @@
         "bottom": 2,
         "left": 2.5
       },
-      "minReferences": 5
+      "minReferences": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true,
+      "requiredSections": [
+        {
+          "key": "uvod",
+          "label": "uvod",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "zakljucak",
+          "terms": [
+            "zakljucak"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "literatura",
+          "terms": [
+            "literatura"
+          ]
+        }
+      ]
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 5 od 6 pravila. Ostaje draft: font (razlog u noti pravila). Opseg: Katedra za preradu polimera (autorski dokument jedne Katedre objavljen na fsb.unizg.hr), ne faculty-wide pravilnik: authority general. Isti sadrzaj oblikovanja vec pokriva profil fsb-opci-akademski-rad na izvoru 2020.; ovaj profil veze seminarski rad na novije izdanje (2021.), najnoviji vrijedi. Font je \"Times New Roman, Arial ili sl.\" (izbor). Margine: lijeva 2,5 cm, ostale 2 cm. Minimalno 5 izvora vrijedi za izvore na stranim jezicima.",
@@ -38822,7 +42170,14 @@
         }
       ],
       "recommendedCitation": "apa7",
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      },
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 7 od 8 pravila. Ostaje draft: font (razlog u noti pravila). Izvor je vec snimljen (logri-smjernice-radovi, Smjernice za izradu pisanih studentskih radova, studeni 2020.). Naslovnica izvora glasi \"Preddiplomski studij Logopedija\", a seminarski rad se izricito spominje samo u dijelovima rada (\"u pravilu\"); oblikovanje je dano opcenito za pisane studentske radove. Catalog ima samo diplomski program pa je preddiplomski dodan kao catalogPrograms. Provjeriti vrijedi li ista smjernica i za diplomski studij (postojeci logri-diplomski je koristi bez te napomene). Bez sourcePage.",
@@ -38912,7 +42267,8 @@
       ],
       "spacing": 1.5,
       "requirePageNumbers": true,
-      "checkPageNumberStartAtIntro": true
+      "checkPageNumberStartAtIntro": true,
+      "keywordMax": 6
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 5 od 5 pravila. Opseg: samo Geoloski odsjek PMF-a, prijediplomski studij Geologija, kolegij Seminar III (Upute i predlozak, azurirano 2024). Isti izvor vec hrani nacrt pmf-geologija-zavrsni (workTypes prazan, ne rutira se na final); ovaj profil ga usmjerava na vrstu rada seminar jer dokument izrijekom nosi naslov Seminar III. Drugi odsjeci PMF-a nemaju zajednicke upute za seminar. Nacrt: status draft, scored false; modalitet 'Koristiti' preuzet strojno.",
@@ -39016,7 +42372,17 @@
       "requirePageNumbers": true,
       "footnoteSize": [
         10
-      ]
+      ],
+      "quoteLocatorRequired": true,
+      "headingRules": {
+        "maxLevel": 3
+      },
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      }
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Opseg: preddiplomski strucni studij Racunovodstvo i financije (naslovnica izvora). Proturjecje rijeseno po odluci vlasnika (najnoviji vrijedi): inacica 2017-11 nadmasuje 2014 (desna margina 2 cm) i ima desnu marginu 2,5 cm. Opseg rada (broj stranica) odredjuje predmetni nastavnik, pa page-count nije draftan. Required-sections nije draftan (dijelovi nabrojani u zasebnim odlomcima). Ostala pravila (fusnote 10, margine) citirana iz iste inacice.",
@@ -39074,7 +42440,17 @@
       "requirePageNumbers": true,
       "footnoteSize": [
         10
-      ]
+      ],
+      "quoteLocatorRequired": true,
+      "headingRules": {
+        "maxLevel": 3
+      },
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      }
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Opseg: izvor 2017-09 na naslovnici navodi i specijalisticki diplomski strucni studij Korporativne financije; vrijednosti formatiranja identicne inacici 2017-11 za preddiplomski. Opseg rada odredjuje predmetni nastavnik, page-count nije draftan.",
@@ -39132,7 +42508,14 @@
       },
       "recommendedCitation": "harvard",
       "requirePageNumbers": true,
-      "footnoteSize": 10
+      "footnoteSize": 10,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Opseg: SAMO Odsjek za kulturu, medije i menadzment (dokument \"Upute za pisanje studentskih radova (seminarski, zavrsni i diplomski radovi) na Odsjeku za kulturu, medije i menadzment\", objavljen 2019-10-27 na stranici Akademije). Ne vrijedi automatski za druge odsjeke AUK. Isti dokument vrijedi za zavrsni i diplomski.",
@@ -39218,7 +42601,15 @@
             "Literatura"
           ]
         }
-      ]
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      },
+      "requireElementSources": true,
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Nacrt. Izvor je iz ak. god. 2006/7 i vrijedi samo za kolegije Katedre drustvenih znanosti (Pedagogija, Teorije odgoja, Predskolska pedagogija, Obiteljska pedagogija, Razvojna psihologija, Edukacijska psihologija, Didaktika, Odgoj djece s posebnim potrebama, Sociologija, Sociologija odgoja, Kineziologija). Prored je u izvoru \"1,5 cm\" (jedinica nejasna); margine imaju dodatni uvez 0,5 cm (gutter) koji se ne mapira. Autoritet general je odluka draftera, vlasnik treba potvrditi. Bez sourcePage.",
@@ -39299,7 +42690,58 @@
       "spacing": 1.5,
       "justify": true,
       "pageMin": 15,
-      "pageMax": 20
+      "pageMax": 20,
+      "requiredSections": [
+        {
+          "key": "Naslovna stranica",
+          "label": "Naslovna stranica",
+          "terms": [
+            "Naslovna stranica"
+          ]
+        },
+        {
+          "key": "Unutarnja stranica",
+          "label": "Unutarnja stranica",
+          "terms": [
+            "Unutarnja stranica"
+          ]
+        },
+        {
+          "key": "Sadržaj",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "Uvod",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "Tekst rada",
+          "label": "Tekst rada",
+          "terms": [
+            "Tekst rada"
+          ]
+        },
+        {
+          "key": "Zaključak",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "Popis literature",
+          "label": "Popis literature",
+          "terms": [
+            "Popis literature"
+          ]
+        }
+      ]
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 5 od 5 pravila. Dokument je iz 2012. i ne nosi izricit opseg po odjelu (primjeri naslovnice navode Poslovni odjel), pa je opseg ljudska potvrda. Font, velicina, prored i poravnanje su PREPORUKA (modalitet recommendation, ne autoFixable). Margine nisu propisane u dokumentu. Ne proturjeci Pravilniku o zavrsnom radu 2025 (taj ne spominje seminarski rad).",
@@ -39350,7 +42792,18 @@
       "requirePageNumbers": true,
       "recommendedCitation": "vancouver",
       "wordMin": 2000,
-      "wordMax": 3500
+      "wordMax": 3500,
+      "minReferences": 10,
+      "abstractMaxWordsHr": 300,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Opseg: samo Studij sestrinstva (prijediplomski), naslovnica izvora. Margine: izvor navodi samo gornju, donju i desnu (25 mm); lijeva je u Word predlosku, pa margins nije draftan. Doc (Word 97-2003) snimka: tekst provjeren konverzijom u PDF (privremeno, nije u commitu). Opseg je u rijecima (2000 do 3500) kao preporuka.",
@@ -39404,7 +42857,18 @@
       "requirePageNumbers": true,
       "recommendedCitation": "vancouver",
       "wordMin": 2000,
-      "wordMax": 3500
+      "wordMax": 3500,
+      "minReferences": 10,
+      "abstractMaxWordsHr": 300,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Opseg: samo Studij sestrinstva (diplomski), naslovnica izvora. Margine: izvor navodi samo gornju, donju i desnu (25 mm); lijeva je u Word predlosku, pa margins nije draftan. Doc (Word 97-2003) snimka: tekst provjeren konverzijom u PDF (privremeno, nije u commitu). Opseg je u rijecima (2000 do 3500) kao preporuka.",
@@ -39450,7 +42914,13 @@
       "spacing": 1.5,
       "requirePageNumbers": true,
       "pageMin": 5,
-      "pageMax": 10
+      "pageMax": 10,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 4 od 4 pravila. Izvor vuka-lovstvo-upute-2022 vec je u registru (zavrsni profil vuka-lovstvo-zavrsni); ovdje se cita ODJELJAK 'Seminarski rad' istog dokumenta. Opseg: samo Odjel lovstva i zastite prirode. Font je 'Arial ili Times New Roman' (izbor), pa font nije draftan. Opseg 5-10 stranica je 'uobicajeni' (preporuka). Poslovni odjel istog veleucilista ima vlastite upute (vuka-poslovni-upute) vec pokrivene profilom vuka-poslovni-opci-akademski-rad (workTypes seminar), pa za njega novi profil nije izradjen.",
@@ -39509,7 +42979,8 @@
         10
       ],
       "pageMin": 10,
-      "pageMax": 20
+      "pageMax": 20,
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 10 od 10 pravila. Opseg: 'Osnovni parametri za pisanje seminarskog rada' (t. 2.1) za stručni prijediplomski i stručni diplomski studij. Proturjecje s inacicom 2022/23 nema u vrijednostima, vrijedi 2025 (novija). Citiranje (autor-godina:stranica, APA za nepokrivene primjere) nije draftano kao citation-style. Required-sections nije draftan (struktura je numerirani popis).",
@@ -39568,7 +43039,8 @@
       "requirePageNumbers": true,
       "footnoteSize": 10,
       "footnoteSpacing": 1,
-      "checkPageNumberStartAtIntro": true
+      "checkPageNumberStartAtIntro": true,
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 9 od 9 pravila. Upute Odjela za francuske i frankofonske studije za seminarski rad (tehnicke upute, str. 5 PDF-a, izricito preporuka). Citiranje: bilo koji dosljedan sustav (izostavljeno); opseg u karticama, ne u stranicama (izostavljeno).",
@@ -39609,7 +43081,59 @@
       "paperSizes": [
         "A4"
       ],
-      "pageMin": 20
+      "pageMin": 20,
+      "abstractMaxWordsHr": 250,
+      "requiredSections": [
+        {
+          "key": "Naslov rada",
+          "label": "Naslov rada",
+          "terms": [
+            "Naslov rada"
+          ]
+        },
+        {
+          "key": "Sažetak",
+          "label": "Sažetak",
+          "terms": [
+            "Sažetak"
+          ]
+        },
+        {
+          "key": "Uvod",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "Glavni dio",
+          "label": "Glavni dio",
+          "terms": [
+            "Glavni dio"
+          ]
+        },
+        {
+          "key": "Zaključak",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "Popis literature",
+          "label": "Popis literature",
+          "terms": [
+            "Popis literature"
+          ]
+        },
+        {
+          "key": "Prilog",
+          "label": "Prilog",
+          "terms": [
+            "Prilog"
+          ]
+        }
+      ]
     },
     "facts": [],
     "note": "Opseg: samo studij Ekoinženjerstvo. Dokument je star (naslovnica 2005., PDF 2009.) i propisuje samo A4 i najmanji opseg; \"poželjno\" najviše 50 stranica nije uzeto. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
@@ -39663,7 +43187,13 @@
       "requirePageNumbers": true,
       "recommendedCitation": "apa7",
       "pageMin": 70,
-      "pageMax": 90
+      "pageMax": 90,
+      "abstractMaxWordsHr": 500,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 3,
+      "keywordMax": 5,
+      "requireElementSources": true,
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Opseg: specijalistički radovi Centra za poslijediplomske studije EFST-a. Tehničko uređenje (poglavlje 4) fakultet izrijekom propisuje za sve pisane studentske radove; opseg 70 do 90 stranica je preporučeni obujam. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
@@ -39711,7 +43241,12 @@
       ],
       "requirePageNumbers": true,
       "recommendedCitation": "apa7",
-      "pageMax": 150
+      "pageMax": 150,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      }
     },
     "facts": [],
     "note": "Opseg: studij Vođenje i upravljanje odgojno-obrazovnim ustanovama. Upute 2026. zamjenjuju 2023. (isti odjeljak o tehničkoj obradi). Unutarnje proturječje u izvoru: \"u pravilu sto do sto pedeset stranica\" i \"broj stranica nije zadan, okvirno do 150\"; u nacrt je uzeta samo gornja okvirna granica. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
@@ -39802,7 +43337,18 @@
       "paperSizes": [
         "A4"
       ],
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "abstractMaxWordsHr": 200,
+      "abstractMaxWordsEn": 200,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 5,
+      "keywordMax": 7,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Opseg: specijalistički radovi Građevinskog fakulteta (službeni Word predložak). Margine: predložak navodi lijevu i desnu 2,5 cm i gornju i donju 2,5 cm u dva odvojena odlomka; citat uz margins pokriva lijevu i desnu. Naslovnice imaju drugačije margine. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
@@ -39852,7 +43398,18 @@
         "left": 2.5
       },
       "justify": true,
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "abstractMaxWordsHr": 250,
+      "requireBilingualAbstracts": true,
+      "keywordMin": 3,
+      "keywordMax": 6,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Opseg: samo sveučilišni specijalistički studiji Medicinskog fakulteta HKS. Pravila uz tekst rada; prva stranica (naslovnica) piše se fontom Arial, ostatak Book Antiqua. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
@@ -39903,7 +43460,64 @@
       "paperSizes": [
         "A4"
       ],
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requiredSections": [
+        {
+          "key": "Uvod i pregled područja istraživanja",
+          "label": "Uvod i pregled područja istraživanja",
+          "terms": [
+            "Uvod i pregled područja istraživanja"
+          ]
+        },
+        {
+          "key": "Cilj istraživanja",
+          "label": "Cilj istraživanja",
+          "terms": [
+            "Cilj istraživanja"
+          ]
+        },
+        {
+          "key": "Materijal i metode (ili Ispitanici i metode)",
+          "label": "Materijal i metode (ili Ispitanici i metode)",
+          "terms": [
+            "Materijal i metode (ili Ispitanici i metode)"
+          ]
+        },
+        {
+          "key": "Rezultati",
+          "label": "Rezultati",
+          "terms": [
+            "Rezultati"
+          ]
+        },
+        {
+          "key": "Rasprava",
+          "label": "Rasprava",
+          "terms": [
+            "Rasprava"
+          ]
+        },
+        {
+          "key": "Zaključak (ili: Zaključci)",
+          "label": "Zaključak (ili: Zaključci)",
+          "terms": [
+            "Zaključak (ili: Zaključci)"
+          ]
+        },
+        {
+          "key": "Literatura (referencije)",
+          "label": "Literatura (referencije)",
+          "terms": [
+            "Literatura (referencije)"
+          ]
+        }
+      ]
     },
     "facts": [],
     "note": "Opseg: samo poslijediplomski specijalistički studij Promocija zdravlja i prevencija ovisnosti. Veličina pisma je raspon 10 do 12 točaka (izbor, ne jedna vrijednost); prored \"dvostruki\" zapisan kao 2. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
@@ -39951,7 +43565,64 @@
       "paperSizes": [
         "A4"
       ],
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requiredSections": [
+        {
+          "key": "Uvod i pregled područja istraživanja",
+          "label": "Uvod i pregled područja istraživanja",
+          "terms": [
+            "Uvod i pregled područja istraživanja"
+          ]
+        },
+        {
+          "key": "Cilj istraživanja",
+          "label": "Cilj istraživanja",
+          "terms": [
+            "Cilj istraživanja"
+          ]
+        },
+        {
+          "key": "Materijal i metode (ili: Ispitanici i metode)",
+          "label": "Materijal i metode (ili: Ispitanici i metode)",
+          "terms": [
+            "Materijal i metode (ili: Ispitanici i metode)"
+          ]
+        },
+        {
+          "key": "Rezultati",
+          "label": "Rezultati",
+          "terms": [
+            "Rezultati"
+          ]
+        },
+        {
+          "key": "Rasprava",
+          "label": "Rasprava",
+          "terms": [
+            "Rasprava"
+          ]
+        },
+        {
+          "key": "Zaključak (ili: Zaključci)",
+          "label": "Zaključak (ili: Zaključci)",
+          "terms": [
+            "Zaključak (ili: Zaključci)"
+          ]
+        },
+        {
+          "key": "Literatura (referencije)",
+          "label": "Literatura (referencije)",
+          "terms": [
+            "Literatura (referencije)"
+          ]
+        }
+      ]
     },
     "facts": [],
     "note": "Opseg: samo poslijediplomski specijalistički studij Menadžment u zdravstvu. Veličina pisma je raspon 10 do 12 točaka (izbor, ne jedna vrijednost); prored \"dvostruki\" zapisan kao 2. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
@@ -39999,7 +43670,13 @@
       "paperSizes": [
         "A4"
       ],
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     },
     "facts": [],
     "note": "Opseg: samo poslijediplomski specijalistički studij Psihijatrija. Veličina pisma je raspon 10 do 12 točaka (izbor, ne jedna vrijednost); prored \"dvostruki\" zapisan kao 2. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
@@ -40041,7 +43718,92 @@
         "A4"
       ],
       "pageMin": 40,
-      "pageMax": 50
+      "pageMax": 50,
+      "requiredSections": [
+        {
+          "key": "naslovna stranica",
+          "label": "naslovna stranica",
+          "terms": [
+            "naslovna stranica"
+          ]
+        },
+        {
+          "key": "prva stranica",
+          "label": "prva stranica",
+          "terms": [
+            "prva stranica"
+          ]
+        },
+        {
+          "key": "sadrzaj",
+          "label": "sadrzaj",
+          "terms": [
+            "sadrzaj"
+          ]
+        },
+        {
+          "key": "naslov i sazetak (hrvatski i engleski)",
+          "label": "naslov i sazetak (hrvatski i engleski)",
+          "terms": [
+            "naslov i sazetak (hrvatski i engleski)"
+          ]
+        },
+        {
+          "key": "uvod",
+          "label": "uvod",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "izlaganje tematike",
+          "label": "izlaganje tematike",
+          "terms": [
+            "izlaganje tematike"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "zakljucak",
+          "terms": [
+            "zakljucak"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "literatura",
+          "terms": [
+            "literatura"
+          ]
+        },
+        {
+          "key": "popis slika",
+          "label": "popis slika",
+          "terms": [
+            "popis slika"
+          ]
+        },
+        {
+          "key": "popis tablica",
+          "label": "popis tablica",
+          "terms": [
+            "popis tablica"
+          ]
+        },
+        {
+          "key": "prilozi",
+          "label": "prilozi",
+          "terms": [
+            "prilozi"
+          ]
+        }
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Opseg: odsjeci za elektrotehniku, strojarstvo i informacijske tehnologije. Izrijekom za specijalističke diplomske stručne studije stoji samo opseg 40 do 50 stranica; ostale postavke vrijede za završni rad na stručnim studijima općenito (izvor ih ne razlikuje po razini). Font je \"Times New Roman ili neki sličan\" i margine su zrcalne (25/30/30/25 mm), pa nisu u nacrtu. Bodovano po odluci vlasnika 2026-12-09 (9), uvjeti odluke 6.",
@@ -40139,7 +43901,13 @@
             "uppercase": false
           }
         }
-      }
+      },
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (9). Izvor 'Upute za pisanje seminarskih i zavrsnih radova, Poslovni odjel' izrijekom imenuje specijalisticki diplomski strucni studij Poslovno upravljanje (opseg 60 do 80 stranica kao PREPORUKA, naslovna stranica zavrsnog rada specijalistickog studija). Opseg: samo Poslovni odjel; Strojarski odjel i Odjel sigurnosti i zastite u svojim uputama govore samo o 'diplomskom' studiju pa ih ovaj profil ne pokriva (T76).",
@@ -40252,7 +44020,17 @@
       },
       "paperSizes": [
         "A4"
-      ]
+      ],
+      "abstractMaxWordsHr": 250,
+      "keywordMin": 3,
+      "keywordMax": 6,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "below",
+          "figure": "below"
+        }
+      },
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Seminarski rad prema Prilogu 6 Pravilnika o zavrsnim radovima (2019.). Bodovano po nalogu vlasnika 2026-12-09.",
@@ -40448,7 +44226,15 @@
       "size": [
         12
       ],
-      "requireToc": true
+      "requireToc": true,
+      "keywordMin": 5,
+      "keywordMax": 6,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     },
     "facts": [],
     "note": "Fakultetske upute bez datuma (naslovna stranica jos nosi naziv \"Elektrotehnicki fakultet\"). Obrada teksta: A4, numeracija uz desnu marginu od prvog poglavlja, prored \"1,5 pt\" (sic), font \"Times Roman 12 pt\", margine lijeva 25 mm, desna 20 mm, gornja i donja 25 mm. Naziv fonta \"Times Roman\" ne mapira se na instalirani font pa je checkId font izostavljen; prored je u izvoru napisan s mjernom jedinicom \"pt\" (vjerojatno redak). Provjeriti postoji li novija verzija (Pravilnik o poslijediplomskim studijima 2023 nije mijenjao ove upute). Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -40499,7 +44285,13 @@
         12
       ],
       "spacing": 1.5,
-      "justify": true
+      "justify": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     },
     "facts": [],
     "note": "Upute doktorskog studija Jezikoslovlje (dokument nosi datum lipanj 2021., datoteka objavljena 2022-02). Opseg: samo taj doktorski studij FFOS-a. Parametri Worda (margine 2,5 cm, Times New Roman 12, prored 1,5, obostrano) su imperativni; font vrijedi osim gdje je drugacije navedeno (naslovi 14). A4 i numeracija stranica nisu izrijekom u ovom dokumentu. Stil citiranja prepusten dogovoru s mentorom (APA je samo primjer). Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -40551,7 +44343,13 @@
       "spacing": 1.5,
       "requireA4": true,
       "requirePageNumbers": true,
-      "justify": true
+      "justify": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     },
     "facts": [],
     "note": "Upute doktorskog studija Knjizevnost i kulturni identitet (travanj 2022.). Opseg: samo taj doktorski studij FFOS-a. Imperativi: A4, margine 2,5 cm, Times New Roman 12 (osim gdje je drugacije navedeno), prored 1,5, obostrano; stranice moraju biti numerirane od uvoda. Stil citiranja prepusten dogovoru s mentorom. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -40603,7 +44401,14 @@
         12
       ],
       "spacing": 1.5,
-      "justify": true
+      "justify": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true,
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Upute doktorskog studija Pedagogija i kultura suvremene skole (veljaca 2022., docx objavljen 2022-07). Opseg: samo taj doktorski studij FFOS-a. Parametri Worda kao u ostalim FFOS doktorskim uputama (margine 2,5 cm, Times New Roman 12 osim gdje je drugacije navedeno, prored 1,5, obostrano). A4 i obveza numeracije nisu izrijekom navedeni. Stil citiranja: APA se navodi kao najcesci u polju pedagogije (\"koji doktorand treba dosljedno primjenjivati\"), izostavljen iz nacrta jer nije izrijecna obveza oblikovanja rada. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -40918,7 +44723,14 @@
       "requireA4": true,
       "requirePageNumbers": true,
       "requireToc": true,
-      "recommendedCitation": "apa7"
+      "recommendedCitation": "apa7",
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Upute za doktorski rad kao monografiju (objavljeno 2026-04 prema putanji datoteke). Postavke stranica: Times New Roman (preporuka), 12 tocaka, prored 1,5, margine 2,5 cm; stranice numerirane; literatura prema APA; obavezni elementi (sadrzaj, uvod, rezultati, rasprava, zakljucak, literatura...). Naslovnica na koricama ima margine 3 cm (izuzeta). Opseg: doktorski rad kao monografija; oblik na temelju objavljenih radova nije u ovom dokumentu. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -41169,7 +44981,14 @@
         "right": 2.5,
         "bottom": 2.5,
         "left": 3.5
-      }
+      },
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Dostupno na stranici doktorskog studija pod \"Obrasci (stari DSK)\"; fakultet je 2025. donio novi Pravilnik o doktorskom studiju kineziologije (skenirani PDF, treba OCR) koji nije provjeren i moze imati noviju uputu. Datum je iz metapodataka docx (zadnja izmjena 17.9.2020.). Naslovnica ima vlastite fontove. Nacrt: bodovanje nije odobreno.",
@@ -41265,7 +45084,13 @@
             "literatura"
           ]
         }
-      ]
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Fakultetske upute za doktorski rad objavljene na stranici doktorskog studija KTF (Upute za pisanje doktorskog rada). Pravilnik o doktorskom studiju (studeni 2023.) izrijekom upucuje na \"javno objavljene upute Fakulteta o formalnom oblikovanju doktorskog rada\". Datum je iz metapodataka docx datoteke (20.12.2023.), dokument sam datum ne navodi. Naslovnica ima sve margine 3,0 cm (izuzeto). Nacrt: bodovanje nije odobreno.",
@@ -41440,7 +45265,13 @@
         "A4"
       ],
       "requirePageNumbers": true,
-      "checkPageNumberStartAtIntro": true
+      "checkPageNumberStartAtIntro": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Opseg: sveucilisni DR.08 za sve PMF doktorske studije. Odsjeci imaju vlastite dokumente (Biologija: Naputak za pisanje doktorskog rada, srpanj 2016, chem.pmf.hr, HTTP 403; Kemija: predlozak naslovnice docx; Geologija: postupak prijave), koji nisu snimljeni; treba rucno provjeriti jesu li strozi od DR.08 pa ih dodati kao pmf-<odsjek>-doktorski. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -41597,7 +45428,14 @@
         "A4"
       ],
       "requirePageNumbers": true,
-      "checkPageNumberStartAtIntro": true
+      "checkPageNumberStartAtIntro": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Fakultetske Upute za izradu doktorskoga rada (2025.) delegiraju graficki izgled na DR.08; sadrzaj i obvezne cjeline iz njih, format iz DR.08. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -41817,7 +45655,57 @@
         "right": 2.5
       },
       "requirePageNumbers": true,
-      "requireToc": true
+      "requireToc": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "requireElementSources": true,
+      "requiredSections": [
+        {
+          "key": "Sažetak",
+          "label": "Sažetak",
+          "terms": [
+            "Sažetak"
+          ]
+        },
+        {
+          "key": "Sadržaj",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "Uvod",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "Razrada doktorskog rada",
+          "label": "Razrada doktorskog rada",
+          "terms": [
+            "Razrada doktorskog rada"
+          ]
+        },
+        {
+          "key": "Zaključak",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "Literatura",
+          "label": "Literatura",
+          "terms": [
+            "Literatura"
+          ]
+        }
+      ]
     },
     "facts": [],
     "note": "Sveucilisni obrazac 12 (bez datuma). Tehnicka obrada: A4, Times New Roman 12, prored 1,5, margine 2,5 cm, sve stranice numerirane u donjem desnom kutu (predtekst rimski, tekst arapski). Korice imaju drugacije postavke (Arial 16, margine 3 cm), izuzete. Vrijedi za monografiju i skandinavski model. Citiranje prepusteno literaturi struke. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",

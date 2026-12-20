@@ -177,7 +177,9 @@
     {
       "ruleId": "vub-diplomski--abstract-length",
       "checkId": "abstract-length",
-      "value": {"hrMax": 250},
+      "value": {
+        "hrMax": 250
+      },
       "category": "scope",
       "label": "Duljina sažetka",
       "machineCheckable": true,
@@ -185,15 +187,24 @@
       "sourceId": "vub-upute-diplomski-2025",
       "sourcePage": "PDF str. 19",
       "quote": "Duljina sažetka obično iznosi do 250 riječi (najviše 1 kartica teksta).",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Modalitet doslovno: \"obično iznosi do 250 riječi\"."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Modalitet doslovno: \"obično iznosi do 250 riječi\". Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "bd6702cb3ca775fb6f967f0a684f99cea9f48b15c05b1b82993ce0f95ad10773",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vub-diplomski--keywords",
       "checkId": "keywords",
-      "value": {"min": 3, "max": 5},
+      "value": {
+        "min": 3,
+        "max": 5
+      },
       "category": "scope",
       "label": "Broj ključnih riječi",
       "machineCheckable": true,
@@ -201,15 +212,26 @@
       "sourceId": "vub-upute-diplomski-2025",
       "sourcePage": "PDF str. 21",
       "quote": "Ispod sažetka navodi se 3 do 5 ključnih riječi koje najbolje opisuju temu rada.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "bd6702cb3ca775fb6f967f0a684f99cea9f48b15c05b1b82993ce0f95ad10773",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vub-diplomski--element-caption-rules",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above", "figure": "below"}},
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
       "category": "format",
       "label": "Položaj natpisa tablice i slike",
       "machineCheckable": true,
@@ -217,10 +239,16 @@
       "sourceId": "vub-upute-diplomski-2025",
       "sourcePage": "PDF str. 24",
       "quote": "numerička oznaka i opis slike pišu se neposredno ispod slike (slika se potpisuje), a oznaka i opis tablice iznad tablice (tablica se natpisuje)",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "bd6702cb3ca775fb6f967f0a684f99cea9f48b15c05b1b82993ce0f95ad10773",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vub-diplomski--access-date",
@@ -236,7 +264,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "vub-diplomski--element-sources",
@@ -249,15 +277,32 @@
       "sourceId": "vub-upute-diplomski-2025",
       "sourcePage": "PDF str. 24",
       "quote": "Ukoliko je slika preuzeta iz literature, iza opisa je potrebno pozvati se na izvor na isti način kako se poziva i na izvor u tekstu",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Odnosi se na slike preuzete iz literature; za tablice i grafikone u Rezultatima izvor je traženo samo \"ako nije autorski\" (str. 11)."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Odnosi se na slike preuzete iz literature; za tablice i grafikone u Rezultatima izvor je traženo samo \"ako nije autorski\" (str. 11). Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "bd6702cb3ca775fb6f967f0a684f99cea9f48b15c05b1b82993ce0f95ad10773",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vub-diplomski--required-sections",
       "checkId": "required-sections",
-      "value": ["Uvod", "Cilj rada", "Materijal, metode, ispitanici", "Rezultati", "Rasprava", "Zaključak", "Literatura", "Oznake i kratice", "Sažetak", "Sažetak na engleskom jeziku (Abstract)"],
+      "value": [
+        "Uvod",
+        "Cilj rada",
+        "Materijal, metode, ispitanici",
+        "Rezultati",
+        "Rasprava",
+        "Zaključak",
+        "Literatura",
+        "Oznake i kratice",
+        "Sažetak",
+        "Sažetak na engleskom jeziku (Abstract)"
+      ],
       "category": "structure",
       "label": "Obvezni dijelovi rada",
       "machineCheckable": true,
@@ -265,10 +310,16 @@
       "sourceId": "vub-upute-diplomski-2025",
       "sourcePage": "PDF str. 7",
       "quote": "OBVEZNI DIJELOVI DIPLOMSKOG RADA (redoslijedom kako je navedeno)",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Citat je naslov poglavlja 3; popis stavki su naslovi potpoglavlja 3.1 do 3.11 (sadržaj, str. 3). Izostavljeni su Prilozi jer izvor kaže \"Ako je potrebno\" (str. 22)."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Citat je naslov poglavlja 3; popis stavki su naslovi potpoglavlja 3.1 do 3.11 (sadržaj, str. 3). Izostavljeni su Prilozi jer izvor kaže \"Ako je potrebno\" (str. 22). Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "bd6702cb3ca775fb6f967f0a684f99cea9f48b15c05b1b82993ce0f95ad10773",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-03"

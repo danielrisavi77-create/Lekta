@@ -131,7 +131,9 @@
     {
       "ruleId": "pravri-diplomski--abstract-length",
       "checkId": "abstract-length",
-      "value": {"hrMaxChars": 900},
+      "value": {
+        "hrMaxChars": 900
+      },
       "category": "scope",
       "label": "Sažetak do pola kartice teksta",
       "machineCheckable": true,
@@ -139,15 +141,24 @@
       "sourceId": "pravri-upute-radovi-2023",
       "sourcePage": "1.2. Dijelovi studentskoga rada",
       "quote": "Sažetak - ne bi trebao prelaziti pola kartice teksta",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Modalitet doslovno: \"ne bi trebao prelaziti\". TUMACENJE: pola kartice = 900 znakova (kartica 1800 znakova); izvor navodi karticu kao 1800 do 2000 znakova (2.1. Normativ stranice). Opći dio uputa za studentske radove, ne izdvaja diplomski rad."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Modalitet doslovno: \"ne bi trebao prelaziti\". TUMACENJE: pola kartice = 900 znakova (kartica 1800 znakova); izvor navodi karticu kao 1800 do 2000 znakova (2.1. Normativ stranice). Opći dio uputa za studentske radove, ne izdvaja diplomski rad. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "1943a0cbb283419c152c8d42da42080384c73297d2f69ea643ce1251d74b1e08",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pravri-diplomski--keywords",
       "checkId": "keywords",
-      "value": {"min": 3, "max": 5},
+      "value": {
+        "min": 3,
+        "max": 5
+      },
       "category": "scope",
       "label": "Ključne riječi (3 do 5)",
       "machineCheckable": true,
@@ -155,10 +166,16 @@
       "sourceId": "pravri-upute-radovi-2023",
       "sourcePage": "1.2. Dijelovi studentskoga rada",
       "quote": "Ključne riječi (3 do 5 riječi)",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Navedeno u primjeru brojčanog označavanja elemenata studentskoga rada (opći dio uputa, ne izdvaja diplomski rad)."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Navedeno u primjeru brojčanog označavanja elemenata studentskoga rada (opći dio uputa, ne izdvaja diplomski rad). Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "1943a0cbb283419c152c8d42da42080384c73297d2f69ea643ce1251d74b1e08",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

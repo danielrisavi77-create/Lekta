@@ -267,7 +267,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "fhs-povijest-seminarski--element-sources",
@@ -280,10 +280,16 @@
       "sourceId": "fhs-povijest-upute-seminarski-2013",
       "sourcePage": "3. Tehničke napomene",
       "quote": "Pri preuzimanju tablica iz drugih izvora mora se navesti izvor ispod tablice.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor to izričito navodi za tablice, ne za slike"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor to izričito navodi za tablice, ne za slike Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "c34f54d8b00c3ace098c28f6bc4b0c45c0711d45d436fb2e7f0718d536d42c85",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fhs-povijest-seminarski--required-sections",
@@ -302,10 +308,16 @@
       "sourceId": "fhs-povijest-upute-seminarski-2013",
       "sourcePage": "Struktura seminarskog rada",
       "quote": "Struktura seminarskog rada",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo naslov odjeljka, popis dijelova je u sljedećim odlomcima (Uvod, Metoda, Historiografija, Središnji dio - analiza i argumentacija, Zaključak); izvor ne navodi modalitet"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je samo naslov odjeljka, popis dijelova je u sljedećim odlomcima (Uvod, Metoda, Historiografija, Središnji dio - analiza i argumentacija, Zaključak); izvor ne navodi modalitet Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "c34f54d8b00c3ace098c28f6bc4b0c45c0711d45d436fb2e7f0718d536d42c85",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

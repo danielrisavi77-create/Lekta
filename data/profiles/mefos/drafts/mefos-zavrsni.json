@@ -152,12 +152,225 @@
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit"
     },
-    {"ruleId": "mefos-zavrsni--abstract-length", "checkId": "abstract-length", "value": {"hrMax": 250, "enMax": 350, "bilingual": true}, "category": "scope", "label": "Najveća duljina sažetka", "machineCheckable": true, "authority": "program-page", "sourceId": "mefos-upute-radovi-2025", "sourcePage": "odjeljak 4.8. Sažetak (Summary)", "quote": "Duljina sažetka na hrvatskom jeziku ne smije prelaziti 250 riječi.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; engleski sažetak: 'ne više od 350 riječi' (Sažetak na engleskom jeziku može biti nešto dulji, ali ne više od 350 riječi.)"},
-    {"ruleId": "mefos-zavrsni--keywords", "checkId": "keywords", "value": {"min": 3, "max": 7}, "category": "scope", "label": "Broj ključnih riječi", "machineCheckable": true, "authority": "program-page", "sourceId": "mefos-upute-radovi-2025", "sourcePage": "odjeljak 4.8. Sažetak (Summary)", "quote": "Iza sažetka navodi se niz od tri do sedam ključnih riječi napisanih na hrvatskom jeziku.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"},
-    {"ruleId": "mefos-zavrsni--citation-style", "checkId": "citation-style", "value": "vancouver", "category": "citation", "label": "Stil citiranja", "machineCheckable": true, "authority": "program-page", "sourceId": "mefos-upute-radovi-2025", "sourcePage": "odjeljak 4.9. Literatura (referencije)", "quote": "Literatura se obvezatno navodi Vancouverskim stilom", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"},
-    {"ruleId": "mefos-zavrsni--element-caption-rules", "checkId": "element-caption-rules", "value": {"captionPosition": {"table": "above", "figure": "below"}}, "category": "format", "label": "Položaj opisa tablice i slike", "machineCheckable": true, "authority": "program-page", "sourceId": "mefos-upute-radovi-2025", "sourcePage": "odjeljak 4.12. Tablice, grafikoni, slike", "quote": "Opisi tablica nalaze se uvijek iznad tijela tablice, a opisi slika ispod tijela slika.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"},
-    {"ruleId": "mefos-zavrsni--element-sources", "checkId": "element-sources", "value": true, "category": "format", "label": "Izvor uz slike i tablice", "machineCheckable": true, "authority": "program-page", "sourceId": "mefos-upute-radovi-2025", "sourcePage": "odjeljak 4.12. Tablice, grafikoni, slike", "quote": "Slike (fotografije, crteže, sheme i sl.) koje je autor rada samostalno izradio moraju u opisu imati", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat se nastavlja 'navedeno da je izvor slike autor'; za preuzete tablice i slike traži se dopuštenje i oznaka 'Pribavljeno i prerađeno iz'"},
-    {"ruleId": "mefos-zavrsni--required-sections", "checkId": "required-sections", "value": [{"key": "uvod", "label": "Uvod", "terms": ["uvod"]}, {"key": "cilj", "label": "Cilj", "terms": ["cilj", "ciljevi"]}, {"key": "materijal-i-metode", "label": "Materijal i metode", "terms": ["materijal i metode", "ispitanici i metode"]}, {"key": "rezultati", "label": "Rezultati", "terms": ["rezultati"]}, {"key": "rasprava", "label": "Rasprava", "terms": ["rasprava"]}, {"key": "zakljucak", "label": "Zaključak", "terms": ["zaključak", "zaključci"]}, {"key": "sazetak", "label": "Sažetak", "terms": ["sažetak"]}, {"key": "summary", "label": "Summary", "terms": ["summary"]}, {"key": "literatura", "label": "Literatura", "terms": ["literatura", "referencije"]}, {"key": "zivotopis", "label": "Životopis", "terms": ["životopis"]}], "category": "structure", "label": "Obvezni dijelovi rada", "machineCheckable": true, "authority": "program-page", "sourceId": "mefos-upute-radovi-2025", "sourcePage": "odjeljak 4. (obvezni dijelovi)", "quote": "Znanstveni ili stručni istraživački rad ima sljedeće obvezne dijelove (redoslijedom kako je navedeno):", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat sadrži samo uvodni redak; izostavljeni: Hipoteza ('obvezna samo kod znanstvenih radova') i Prilozi"}
+    {
+      "ruleId": "mefos-zavrsni--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 250,
+        "enMax": 350,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Najveća duljina sažetka",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "mefos-upute-radovi-2025",
+      "sourcePage": "odjeljak 4.8. Sažetak (Summary)",
+      "quote": "Duljina sažetka na hrvatskom jeziku ne smije prelaziti 250 riječi.",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; engleski sažetak: 'ne više od 350 riječi' (Sažetak na engleskom jeziku može biti nešto dulji, ali ne više od 350 riječi.) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "4bfabfddce8312bf8619e3fa42f1a31523f0ec65c9b9906f1845423a156673c5",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
+      "ruleId": "mefos-zavrsni--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 7
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "mefos-upute-radovi-2025",
+      "sourcePage": "odjeljak 4.8. Sažetak (Summary)",
+      "quote": "Iza sažetka navodi se niz od tri do sedam ključnih riječi napisanih na hrvatskom jeziku.",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "4bfabfddce8312bf8619e3fa42f1a31523f0ec65c9b9906f1845423a156673c5",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
+      "ruleId": "mefos-zavrsni--citation-style",
+      "checkId": "citation-style",
+      "value": "vancouver",
+      "category": "citation",
+      "label": "Stil citiranja",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "mefos-upute-radovi-2025",
+      "sourcePage": "odjeljak 4.9. Literatura (referencije)",
+      "quote": "Literatura se obvezatno navodi Vancouverskim stilom",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "4bfabfddce8312bf8619e3fa42f1a31523f0ec65c9b9906f1845423a156673c5",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
+      "ruleId": "mefos-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj opisa tablice i slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "mefos-upute-radovi-2025",
+      "sourcePage": "odjeljak 4.12. Tablice, grafikoni, slike",
+      "quote": "Opisi tablica nalaze se uvijek iznad tijela tablice, a opisi slika ispod tijela slika.",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "4bfabfddce8312bf8619e3fa42f1a31523f0ec65c9b9906f1845423a156673c5",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
+      "ruleId": "mefos-zavrsni--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz slike i tablice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "mefos-upute-radovi-2025",
+      "sourcePage": "odjeljak 4.12. Tablice, grafikoni, slike",
+      "quote": "Slike (fotografije, crteže, sheme i sl.) koje je autor rada samostalno izradio moraju u opisu imati",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat se nastavlja 'navedeno da je izvor slike autor'; za preuzete tablice i slike traži se dopuštenje i oznaka 'Pribavljeno i prerađeno iz' Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "4bfabfddce8312bf8619e3fa42f1a31523f0ec65c9b9906f1845423a156673c5",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
+      "ruleId": "mefos-zavrsni--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        {
+          "key": "uvod",
+          "label": "Uvod",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "cilj",
+          "label": "Cilj",
+          "terms": [
+            "cilj",
+            "ciljevi"
+          ]
+        },
+        {
+          "key": "materijal-i-metode",
+          "label": "Materijal i metode",
+          "terms": [
+            "materijal i metode",
+            "ispitanici i metode"
+          ]
+        },
+        {
+          "key": "rezultati",
+          "label": "Rezultati",
+          "terms": [
+            "rezultati"
+          ]
+        },
+        {
+          "key": "rasprava",
+          "label": "Rasprava",
+          "terms": [
+            "rasprava"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "Zaključak",
+          "terms": [
+            "zaključak",
+            "zaključci"
+          ]
+        },
+        {
+          "key": "sazetak",
+          "label": "Sažetak",
+          "terms": [
+            "sažetak"
+          ]
+        },
+        {
+          "key": "summary",
+          "label": "Summary",
+          "terms": [
+            "summary"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "Literatura",
+          "terms": [
+            "literatura",
+            "referencije"
+          ]
+        },
+        {
+          "key": "zivotopis",
+          "label": "Životopis",
+          "terms": [
+            "životopis"
+          ]
+        }
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "mefos-upute-radovi-2025",
+      "sourcePage": "odjeljak 4. (obvezni dijelovi)",
+      "quote": "Znanstveni ili stručni istraživački rad ima sljedeće obvezne dijelove (redoslijedom kako je navedeno):",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat sadrži samo uvodni redak; izostavljeni: Hipoteza ('obvezna samo kod znanstvenih radova') i Prilozi Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "4bfabfddce8312bf8619e3fa42f1a31523f0ec65c9b9906f1845423a156673c5",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
+    }
   ],
   "generatedAt": "2026-07-02"
 }

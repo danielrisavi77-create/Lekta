@@ -132,7 +132,7 @@
       "ruleId": "unidu-povijest-zavrsni--element-caption-table",
       "modality": "directive",
       "scope": "whole",
-      "modalitySource": "mechanical",
+      "modalitySource": "human",
       "checkId": "element-caption-rules",
       "value": {
         "captionPosition": {
@@ -146,18 +146,20 @@
       "sourceId": "unidu-povijest-upute",
       "sourcePage": "Slike, ilustracije, tablice i grafikoni u zavrsnom radu (str. 5)",
       "quote": "Redni broj i naslov tablice ili grafikona navodi se iznad tablice/grafikona",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-20",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Odvojen unos od slike (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Odvojen unos od slike (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "verifiedHash": "be4bc778e16ba824881220957514f48b3566b7b90c9f9a2c0adc149b5c786a5a",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unidu-povijest-zavrsni--element-caption-figure",
       "modality": "directive",
       "scope": "whole",
-      "modalitySource": "mechanical",
+      "modalitySource": "human",
       "checkId": "element-caption-rules",
       "value": {
         "captionPosition": {
@@ -171,18 +173,20 @@
       "sourceId": "unidu-povijest-upute",
       "sourcePage": "Slike, ilustracije, tablice i grafikoni u zavrsnom radu (str. 5)",
       "quote": "Naslov mora ukratko sadržavati odgovor na pitanja što se ilustracijom želi pokazati a navodi se ispod slike/ilustracije.",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-20",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Odvojen unos od tablice (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Odvojen unos od tablice (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "verifiedHash": "be4bc778e16ba824881220957514f48b3566b7b90c9f9a2c0adc149b5c786a5a",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unidu-povijest-zavrsni--required-sections",
       "modality": "directive",
       "scope": "whole",
-      "modalitySource": "mechanical",
+      "modalitySource": "human",
       "checkId": "required-sections",
       "value": [
         {
@@ -243,12 +247,14 @@
       "sourceId": "unidu-povijest-upute",
       "sourcePage": "Sadrzaj i struktura rada, t. 1 (str. 1-2)",
       "quote": "Završni rad treba sadržavati:",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-20",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Popis ispod recenice: omot (tvrdi uvez) i vanjska naslovna stranica, unutrasnja naslovna stranica na hrvatskom, unutrasnja naslovna stranica na engleskom, izjava o autorstvu rada, sadrzaj, uvod, tekst podijeljen u poglavlja i potpoglavlja, zakljucak, sazetak na hrvatskom s kljucnim rijecima, sazetak na engleskom s kljucnim rijecima, popis literature. Omot, naslovne stranice i tekst nisu upisani jer nisu naslovi koji se provjeravaju. Naslov engleskog sazetka u izvoru je 'Summary' (primjer sadrzaja, str. 4)."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Popis ispod recenice: omot (tvrdi uvez) i vanjska naslovna stranica, unutrasnja naslovna stranica na hrvatskom, unutrasnja naslovna stranica na engleskom, izjava o autorstvu rada, sadrzaj, uvod, tekst podijeljen u poglavlja i potpoglavlja, zakljucak, sazetak na hrvatskom s kljucnim rijecima, sazetak na engleskom s kljucnim rijecima, popis literature. Omot, naslovne stranice i tekst nisu upisani jer nisu naslovi koji se provjeravaju. Naslov engleskog sazetka u izvoru je 'Summary' (primjer sadrzaja, str. 4). Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "verifiedHash": "be4bc778e16ba824881220957514f48b3566b7b90c9f9a2c0adc149b5c786a5a",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

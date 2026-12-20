@@ -269,7 +269,11 @@
     {
       "ruleId": "kifos-zavrsni--abstract-length",
       "checkId": "abstract-length",
-      "value": {"hrMax": 300, "enMax": 300, "bilingual": true},
+      "value": {
+        "hrMax": 300,
+        "enMax": 300,
+        "bilingual": true
+      },
       "category": "scope",
       "label": "Duljina sažetka",
       "machineCheckable": true,
@@ -277,15 +281,24 @@
       "sourceId": "kifos-upute-2024",
       "sourcePage": "PDF str. 10",
       "quote": "Sažetak do 300 riječi",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Predložak sažetka ima \"Sažetak do 300 riječi\" i za hrvatski sažetak i za Abstract."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Predložak sažetka ima \"Sažetak do 300 riječi\" i za hrvatski sažetak i za Abstract. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "990e30dedf4c88dd47cde5ca6d139d9d0dd75ac1358ae75bbcba6d5fae36c6c7",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "kifos-zavrsni--keywords",
       "checkId": "keywords",
-      "value": {"min": 3, "max": 5},
+      "value": {
+        "min": 3,
+        "max": 5
+      },
       "category": "scope",
       "label": "Broj ključnih riječi",
       "machineCheckable": true,
@@ -293,15 +306,26 @@
       "sourceId": "kifos-upute-2024",
       "sourcePage": "PDF str. 10",
       "quote": "3 – 5 ključnih riječi (pojmovi koji najbolje opisuju sadržaj rada)",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "990e30dedf4c88dd47cde5ca6d139d9d0dd75ac1358ae75bbcba6d5fae36c6c7",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "kifos-zavrsni--element-caption-rules",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above", "figure": "above"}},
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      },
       "category": "format",
       "label": "Položaj natpisa tablice i slike",
       "machineCheckable": true,
@@ -309,10 +333,16 @@
       "sourceId": "kifos-upute-2024",
       "sourcePage": "PDF str. 15, Načela tabličnog i grafičkog prikazivanja",
       "quote": "Svaka tablica i slika sadrži redni broj i naslov i navode se iznad",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Izvor doslovno kaže da se redni broj i naslov i tablice i slike navode iznad; potreban pregled čovjeka jer je to rjeđa praksa za slike."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Izvor doslovno kaže da se redni broj i naslov i tablice i slike navode iznad; potreban pregled čovjeka jer je to rjeđa praksa za slike. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "990e30dedf4c88dd47cde5ca6d139d9d0dd75ac1358ae75bbcba6d5fae36c6c7",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-16"

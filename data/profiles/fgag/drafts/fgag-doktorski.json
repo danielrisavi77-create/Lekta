@@ -54,7 +54,9 @@
     {
       "ruleId": "fgag-doktorski--abstract-length",
       "checkId": "abstract-length",
-      "value": {"hrMaxChars": 1800},
+      "value": {
+        "hrMaxChars": 1800
+      },
       "category": "scope",
       "label": "Duljina sažetka",
       "machineCheckable": true,
@@ -62,10 +64,16 @@
       "sourceId": "fgag-obrazac1-tehnicka-obrada-doktorski-2016",
       "sourcePage": "Obrazac 1, stranica Sažetak",
       "quote": "Sažetak mora biti napisan na jednoj kartici teksta",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Izvorni oblik: \"jedna kartica teksta\" (1 kartica = 1800 znakova)."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Izvorni oblik: \"jedna kartica teksta\" (1 kartica = 1800 znakova). Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "3575e753f953003fab6655fcc274b4b2b3e5c50f2c321bb1452b321fb0150e7c",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

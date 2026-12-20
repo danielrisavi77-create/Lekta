@@ -139,10 +139,16 @@
       "sourceId": "pmf-geol-seminar-iii-2024",
       "sourcePage": "Temeljna dokumentacijska kartica, Sažetak",
       "quote": "Preporuka, do 200 riječi.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; modalitet: \"Preporuka\"; izvor je predložak Seminar III, koji profil već rabi kao izvor opsega vrste rada; engleska kartica navodi \"Up to circa 200 words\" pa enMax nije upisan"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; modalitet: \"Preporuka\"; izvor je predložak Seminar III, koji profil već rabi kao izvor opsega vrste rada; engleska kartica navodi \"Up to circa 200 words\" pa enMax nije upisan Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "cc43ac08aa0d46a195af63c1dfaeb7faa1ac7c64d63508fa8e973a920e9527a1",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pmf-geologija-seminarski--keywords",
@@ -157,10 +163,16 @@
       "sourceId": "pmf-geol-seminar-iii-2024",
       "sourcePage": "Temeljna dokumentacijska kartica, Ključne riječi",
       "quote": "Ključne riječi: do šest riječi, redoslijed prema važnosti ovisno o temi rada",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; izvor je predložak Seminar III, koji profil već rabi kao izvor; izvor navodi samo gornju granicu"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; izvor je predložak Seminar III, koji profil već rabi kao izvor; izvor navodi samo gornju granicu Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "cc43ac08aa0d46a195af63c1dfaeb7faa1ac7c64d63508fa8e973a920e9527a1",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

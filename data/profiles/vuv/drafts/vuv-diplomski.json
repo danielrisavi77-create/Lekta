@@ -204,7 +204,9 @@
     {
       "ruleId": "vuv-diplomski--abstract-length",
       "checkId": "abstract-length",
-      "value": {"hrMax": 250},
+      "value": {
+        "hrMax": 250
+      },
       "category": "scope",
       "label": "Najveća duljina sažetka (riječi)",
       "machineCheckable": true,
@@ -212,15 +214,24 @@
       "sourceId": "vuv-upute-radovi-2025",
       "sourcePage": "2.4. Sažetak i ključne riječi",
       "quote": "Sažetak treba imati 200 do 250 riječi i piše se u jednom odlomku",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; donja granica 200 nije upisana; sažetak na engleskom izvor navodi kao neobavezan prijevod (granica nije upisana)"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; donja granica 200 nije upisana; sažetak na engleskom izvor navodi kao neobavezan prijevod (granica nije upisana) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "82e65a3cb997f8c89e5451ec7f81b55a84a8f8990c394e0fdc110c1bb9c55a88",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuv-diplomski--keywords",
       "checkId": "keywords",
-      "value": {"min": 3, "max": 5},
+      "value": {
+        "min": 3,
+        "max": 5
+      },
       "category": "scope",
       "label": "Broj ključnih riječi",
       "machineCheckable": true,
@@ -228,15 +239,23 @@
       "sourceId": "vuv-upute-radovi-2025",
       "sourcePage": "2.4. Sažetak i ključne riječi, primjer stranice sažetka",
       "quote": "Ključne rijeci: 3 do 5 ključnih riječi",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; navedeno u primjeru stranice sažetka (izvorni pravopis \"rijeci\")"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; navedeno u primjeru stranice sažetka (izvorni pravopis \"rijeci\") Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "82e65a3cb997f8c89e5451ec7f81b55a84a8f8990c394e0fdc110c1bb9c55a88",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuv-diplomski--heading-rules",
       "checkId": "heading-rules",
-      "value": {"maxLevel": 3},
+      "value": {
+        "maxLevel": 3
+      },
       "category": "structure",
       "label": "Najveća dubina naslova",
       "machineCheckable": true,
@@ -244,10 +263,16 @@
       "sourceId": "vuv-upute-radovi-2025",
       "sourcePage": "2.7.1. Razrada teme",
       "quote": "raščlanjivanje unutar jednog poglavlja ne bi trebalo prelaziti tri razine",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: \"opća preporuka glasi ... ne bi trebalo prelaziti tri razine\""
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet: \"opća preporuka glasi ... ne bi trebalo prelaziti tri razine\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "heading",
+      "verifiedHash": "82e65a3cb997f8c89e5451ec7f81b55a84a8f8990c394e0fdc110c1bb9c55a88",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuv-diplomski--element-sources",
@@ -260,10 +285,16 @@
       "sourceId": "vuv-upute-radovi-2025",
       "sourcePage": "2.7.2. Tablice, grafikoni i slike",
       "quote": "Ukoliko tablica, grafikon ili slika nije autorov rad obvezno treba naznačiti izvor iz koga je preuzet sa svim podacima koje sadrži",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; uvjetno: samo za prikaze koji nisu autorov rad"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; uvjetno: samo za prikaze koji nisu autorov rad Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "82e65a3cb997f8c89e5451ec7f81b55a84a8f8990c394e0fdc110c1bb9c55a88",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuv-diplomski--access-date",
@@ -279,7 +310,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; odnosi se na izvor ispod tablice, grafikona i slike; u popisu literature primjeri navode \"datum pristupa\""
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; odnosi se na izvor ispod tablice, grafikona i slike; u popisu literature primjeri navode \"datum pristupa\" Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "vuv-diplomski--citation-style",
@@ -295,7 +326,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor kaže \"APA standardima\" bez izdanja i samo za reference za koje u uputama nema primjera (\"Ukoliko se navodi referenca za koju nema dolje predstavljen primjer\"); primjeri u uputama i unutartekstni oblik (npr. Marković, 1971:272) ne slijede APA doslovno, pa je za ljudsku provjeru"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor kaže \"APA standardima\" bez izdanja i samo za reference za koje u uputama nema primjera (\"Ukoliko se navodi referenca za koju nema dolje predstavljen primjer\"); primjeri u uputama i unutartekstni oblik (npr. Marković, 1971:272) ne slijede APA doslovno, pa je za ljudsku provjeru Provjera 2026-12-20: ostaje nacrt (Izvor upućuje na APA samo za reference bez primjera, bez izdanja; primjeri i unutartekstni oblik ne slijede APA, pa apa7 nije dokazan.)."
     }
   ],
   "generatedAt": "2026-07-03"

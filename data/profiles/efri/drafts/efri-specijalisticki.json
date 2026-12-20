@@ -158,7 +158,37 @@
       "status": "draft",
       "scored": false
     },
-    {"ruleId": "efri-specijalisticki--citation-style", "checkId": "citation-style", "value": "harvard", "category": "citation", "label": "Stil citiranja (Harvard)", "machineCheckable": true, "authority": "binding", "sourceId": "efri-pravilnik-specijalisticki-2024", "sourcePage": "Članak 6., st. 2.", "quote": "Za citiranje u tekstu i preuzimanje tuđih spoznaja koriste se pravila citiranja i sastavljanja literature prema Harvard sustavu.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"},
-    {"ruleId": "efri-specijalisticki--element-sources", "checkId": "element-sources", "value": true, "category": "format", "label": "Izvor rezultata uz ilustraciju", "machineCheckable": true, "authority": "binding", "sourceId": "efri-pravilnik-specijalisticki-2024", "sourcePage": "Članak 5., st. 2.", "quote": "Svaka ilustracija treba imati redni broj (pišu se arapski brojevi), naslov i izvor rezultata istraživanja.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"}
+    {
+      "ruleId": "efri-specijalisticki--citation-style",
+      "checkId": "citation-style",
+      "value": "harvard",
+      "category": "citation",
+      "label": "Stil citiranja (Harvard)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "efri-pravilnik-specijalisticki-2024",
+      "sourcePage": "Članak 6., st. 2.",
+      "quote": "Za citiranje u tekstu i preuzimanje tuđih spoznaja koriste se pravila citiranja i sastavljanja literature prema Harvard sustavu.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer motor danas koristi korisnikov odabir stila; promjenu stila odobrava vlasnik."
+    },
+    {
+      "ruleId": "efri-specijalisticki--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor rezultata uz ilustraciju",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "efri-pravilnik-specijalisticki-2024",
+      "sourcePage": "Članak 5., st. 2.",
+      "quote": "Svaka ilustracija treba imati redni broj (pišu se arapski brojevi), naslov i izvor rezultata istraživanja.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+    }
   ]
 }

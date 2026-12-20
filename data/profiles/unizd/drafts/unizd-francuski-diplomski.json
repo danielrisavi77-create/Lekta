@@ -76,7 +76,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; izvorni oblik: od 50 do 100 kartica (1 kartica = 1800 znakova s razmacima); izvor je za smjer nastavnicki"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; izvorni oblik: od 50 do 100 kartica (1 kartica = 1800 znakova s razmacima); izvor je za smjer nastavnicki Provjera 2026-12-20: ostaje nacrt (Izvor vrijedi samo za diplomski studij francuskoga jezika i književnosti, smjer nastavnički, a profil nema smjer pa opseg ovisi o smjeru.)."
     },
     {
       "ruleId": "unizd-francuski-diplomski--keywords",
@@ -95,7 +95,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika Provjera 2026-12-20: ostaje nacrt (Izvor vrijedi samo za diplomski studij francuskoga jezika i književnosti, smjer nastavnički, a profil nema smjer pa opseg ovisi o smjeru.)."
     },
     {
       "ruleId": "unizd-francuski-diplomski--citation-style",
@@ -111,7 +111,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; modalitet izvora: 'preporučuje se'; TUMACENJE: izvor kaze 'APA standarda' bez izdanja (poveznica upucuje na Purdue APA Guide iz 2016.), upisan najblizi token apa7"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; modalitet izvora: 'preporučuje se'; TUMACENJE: izvor kaze 'APA standarda' bez izdanja (poveznica upucuje na Purdue APA Guide iz 2016.), upisan najblizi token apa7 Provjera 2026-12-20: ostaje nacrt (Izvor samo preporučuje 'APA standard' bez izdanja, a poveznica upućuje na Purdue APA Guide iz 2016., što nije 7. izdanje pa apa7 proturječi izvoru.)."
     },
     {
       "ruleId": "unizd-francuski-diplomski--required-sections",
@@ -136,7 +136,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; citat pokriva samo uvodni redak popisa, ne sve stavke"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; citat pokriva samo uvodni redak popisa, ne sve stavke Provjera 2026-12-20: ostaje nacrt (Izvor vrijedi samo za diplomski studij francuskoga jezika i književnosti, smjer nastavnički, a profil nema smjer pa opseg ovisi o smjeru.)."
     }
   ]
 }

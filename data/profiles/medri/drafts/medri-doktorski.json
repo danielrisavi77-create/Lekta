@@ -163,7 +163,6 @@
     {
       "ruleId": "medri-doktorski--keywords",
       "checkId": "keywords",
-      "scope": "whole",
       "value": {
         "min": 3,
         "max": 7
@@ -178,12 +177,11 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Provjera 2026-12-20: ostaje nacrt jer bi dao lazni nalaz na poznato ispravnom radu ili profil drzi ranija odluka vlasnika."
     },
     {
       "ruleId": "medri-doktorski--element-caption-rules",
       "checkId": "element-caption-rules",
-      "scope": "whole",
       "value": {
         "captionPosition": {
           "table": "above",
@@ -200,12 +198,11 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Provjera 2026-12-20: ostaje nacrt jer bi dao lazni nalaz na poznato ispravnom radu ili profil drzi ranija odluka vlasnika."
     },
     {
       "ruleId": "medri-doktorski--citation-style",
       "checkId": "citation-style",
-      "scope": "whole",
       "value": "vancouver",
       "category": "citation",
       "label": "Stil citiranja (Vancouver)",
@@ -217,12 +214,11 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer motor danas koristi korisnikov odabir stila; promjenu stila odobrava vlasnik."
     },
     {
       "ruleId": "medri-doktorski--required-sections",
       "checkId": "required-sections",
-      "scope": "whole",
       "value": [
         "Uvod i pregled područja istraživanja",
         "Cilj istraživanja",
@@ -242,7 +238,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je uvodni redak popisa. Upisano je 7 numeriranih dijelova; u istom popisu izvor navodi i nenumerirane stavke (Ilustracije, Životopis) te Popis pokrata i Privitke 'prema potrebi', koje nisu upisane."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Citat je uvodni redak popisa. Upisano je 7 numeriranih dijelova; u istom popisu izvor navodi i nenumerirane stavke (Ilustracije, Životopis) te Popis pokrata i Privitke 'prema potrebi', koje nisu upisane. Provjera 2026-12-20: ostaje nacrt jer bi dao lazni nalaz na poznato ispravnom radu ili profil drzi ranija odluka vlasnika."
     }
   ]
 }

@@ -1789,14 +1789,14 @@
       "expectationProvenance": "derived",
       "outcome": "pass",
       "before": {
-        "checkCount": 20,
+        "checkCount": 22,
         "passCount": 5,
-        "score": 53
+        "score": 52
       },
       "after": {
-        "checkCount": 20,
+        "checkCount": 22,
         "passCount": 11,
-        "score": 97
+        "score": 91
       },
       "beforeEntryCount": 12,
       "afterEntryCount": 12,
@@ -1827,7 +1827,7 @@
       "assistedUnresolvedCount": 0,
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
-      "manualOnlyCount": 2,
+      "manualOnlyCount": 4,
       "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],

@@ -267,10 +267,16 @@
       "sourceId": "alu-okiru-upute-seminarski-2025",
       "sourcePage": "bilješka 3, odjeljak 3 (Grafičko oblikovanje naslova)",
       "quote": "Riječ je o tekstu koji se piše ispod slike ili iznad tablice unutar rada.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Isto navodi odlomak o naslovima tablica (\"Naslovi tablica pišu se iznad tablica\")."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Isto navodi odlomak o naslovima tablica (\"Naslovi tablica pišu se iznad tablica\"). Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "fd2b0a520f3af4d7c5de0e1a2ffb641e18a5638c1fc08ebde8ca884b7dc6a177",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "alu-konzerviranje-seminarski--access-date",
@@ -286,7 +292,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Isto za internetsku stranicu koja nije članak: \"Datum (mjesec i godina) kada je stranici pristupljeno.\""
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Isto za internetsku stranicu koja nije članak: \"Datum (mjesec i godina) kada je stranici pristupljeno.\" Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "alu-konzerviranje-seminarski--quote-locator",
@@ -299,10 +305,16 @@
       "sourceId": "alu-okiru-upute-seminarski-2025",
       "sourcePage": "odjeljak 4 (navođenje izvora fusnotama)",
       "quote": "U fusnotama se uz navod literature pišu brojevi stranica s kojih je preuzet citat, podatak ili ideja.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "body",
+      "verifiedHash": "fd2b0a520f3af4d7c5de0e1a2ffb641e18a5638c1fc08ebde8ca884b7dc6a177",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "alu-konzerviranje-seminarski--required-sections",
@@ -326,10 +338,16 @@
       "sourceId": "alu-okiru-upute-seminarski-2025",
       "sourcePage": "odjeljak 5",
       "quote": "Dijelovi seminarskog rada su:",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je samo uvodni redak; stavke su u zasebnim recima izvora. Izvor ne kaže izričito koji su dijelovi uvjetni (popis kratica i simbola, popisi slika i tablica, prilozi vjerojatno samo ako ih rad ima: \"ukoliko ih rad ima\" stoji uz smještaj priloga); odluku o obveznosti donosi čovjek."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Citat je samo uvodni redak; stavke su u zasebnim recima izvora. Izvor ne kaže izričito koji su dijelovi uvjetni (popis kratica i simbola, popisi slika i tablica, prilozi vjerojatno samo ako ih rad ima: \"ukoliko ih rad ima\" stoji uz smještaj priloga); odluku o obveznosti donosi čovjek. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "fd2b0a520f3af4d7c5de0e1a2ffb641e18a5638c1fc08ebde8ca884b7dc6a177",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

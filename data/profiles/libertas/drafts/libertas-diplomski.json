@@ -145,7 +145,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet doslovno: \"Preporučljivo je\" (u izvoru stoji \"stanica\")"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet doslovno: \"Preporučljivo je\" (u izvoru stoji \"stanica\") Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "libertas-diplomski--required-sections",
@@ -172,7 +172,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo uvodni redak popisa; izostavljeno: korice (tvrdi uvez), \"problem istraživanja (za znanstveno-istraživački rad)\" i \"prilog (ako postoji)\" kao uvjetni dijelovi; u izvoru su uz sažetak navedene i ključne riječi, a uz summary key words"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je samo uvodni redak popisa; izostavljeno: korice (tvrdi uvez), \"problem istraživanja (za znanstveno-istraživački rad)\" i \"prilog (ako postoji)\" kao uvjetni dijelovi; u izvoru su uz sažetak navedene i ključne riječi, a uz summary key words Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "libertas-diplomski--heading-rules",
@@ -190,7 +190,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor ograničava razine u sadržaju, preslikano na razine naslova"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor ograničava razine u sadržaju, preslikano na razine naslova Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "libertas-diplomski--element-caption-rules",
@@ -211,7 +211,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "libertas-diplomski--element-sources",
@@ -227,7 +227,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "libertas-diplomski--citation-style",
@@ -243,7 +243,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet doslovno: \"preporuča se\"; izvor dopušta i drugi standardni stil (npr. APA) uz strogo poštivanje njegovih pravila"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet doslovno: \"preporuča se\"; izvor dopušta i drugi standardni stil (npr. APA) uz strogo poštivanje njegovih pravila Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer motor danas koristi korisnikov odabir stila; promjenu stila odobrava vlasnik."
     }
   ],
   "generatedAt": "2026-07-02"

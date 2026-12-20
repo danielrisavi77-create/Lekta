@@ -155,7 +155,9 @@
     {
       "ruleId": "pravos-diplomski--abstract-length",
       "checkId": "abstract-length",
-      "value": {"hrMaxChars": 1800},
+      "value": {
+        "hrMaxChars": 1800
+      },
       "category": "scope",
       "label": "Sažetak do 1800 znakova",
       "machineCheckable": true,
@@ -163,15 +165,23 @@
       "sourceId": "pravos-upute-radovi",
       "sourcePage": "I. Struktura rada, točka 4 (Sažetak i ključne riječi na hrvatskom)",
       "quote": "Sažetak treba imati do 1800 znakova.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Granica je navedena za sažetak na hrvatskom; za engleski sažetak izvor ne navodi duljinu."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Granica je navedena za sažetak na hrvatskom; za engleski sažetak izvor ne navodi duljinu. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "dd87604c56a2b15c0565167bd0213b7d383d44f6ebda3afe431915b514029f89",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pravos-diplomski--keywords",
       "checkId": "keywords",
-      "value": {"max": 5},
+      "value": {
+        "max": 5
+      },
       "category": "scope",
       "label": "Do pet ključnih riječi",
       "machineCheckable": true,
@@ -179,15 +189,33 @@
       "sourceId": "pravos-upute-radovi",
       "sourcePage": "I. Struktura rada, točka 4 (Sažetak i ključne riječi na hrvatskom)",
       "quote": "Ispod sažetka potrebno je navesti do pet ključnih riječi.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "dd87604c56a2b15c0565167bd0213b7d383d44f6ebda3afe431915b514029f89",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pravos-diplomski--required-sections",
       "checkId": "required-sections",
-      "value": ["Naslovna stranica (korice)", "Naslovna stranica na engleskom jeziku", "Naslovna stranica (druga stranica)", "Sažetak i ključne riječi na hrvatskom", "Sažetak i ključne riječi na engleskom", "Sadržaj", "Uvod", "Središnji dio rada", "Zaključak", "Literatura", "Prilozi"],
+      "value": [
+        "Naslovna stranica (korice)",
+        "Naslovna stranica na engleskom jeziku",
+        "Naslovna stranica (druga stranica)",
+        "Sažetak i ključne riječi na hrvatskom",
+        "Sažetak i ključne riječi na engleskom",
+        "Sadržaj",
+        "Uvod",
+        "Središnji dio rada",
+        "Zaključak",
+        "Literatura",
+        "Prilozi"
+      ],
       "category": "structure",
       "label": "Obvezne cjeline rada (navedenim redom)",
       "machineCheckable": true,
@@ -195,10 +223,16 @@
       "sourceId": "pravos-upute-radovi",
       "sourcePage": "I. Struktura završnog/diplomskog rada",
       "quote": "Diplomski/završni rad treba sadržavati sljedeće cjeline (navedenim redom):",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Citat je uvodni redak popisa; stavke 1 do 11 stoje u zasebnim odlomcima izvora. Izvor vrijedi za završni i diplomski rad zajedno."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Citat je uvodni redak popisa; stavke 1 do 11 stoje u zasebnim odlomcima izvora. Izvor vrijedi za završni i diplomski rad zajedno. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "dd87604c56a2b15c0565167bd0213b7d383d44f6ebda3afe431915b514029f89",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

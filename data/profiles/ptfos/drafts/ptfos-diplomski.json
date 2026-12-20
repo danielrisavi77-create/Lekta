@@ -170,10 +170,16 @@
       "sourceId": "ptfos-upute-diplomski-2020",
       "sourcePage": "Uvodni dio, II. Temeljna dokumentacijska kartica",
       "quote": "Sažetak uključuje osnovne zadatke, metode rada i zaključke u maksimalno 200 riječi",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; kartica se prevodi na engleski (stranica III), ali zasebna granica za engleski sažetak nije navedena; citat je u izvoru podijeljen u dva retka"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; kartica se prevodi na engleski (stranica III), ali zasebna granica za engleski sažetak nije navedena; citat je u izvoru podijeljen u dva retka Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "7f31be75164ca9ded88b432fabbc6e2fb639a4766875ac7698159cccbceca94d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ptfos-diplomski--keywords",
@@ -188,10 +194,16 @@
       "sourceId": "ptfos-upute-diplomski-2020",
       "sourcePage": "Uvodni dio, II. Temeljna dokumentacijska kartica",
       "quote": "Poslije sažetka valja navesti do pet ključnih riječi",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi samo gornju granicu"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi samo gornju granicu Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "7f31be75164ca9ded88b432fabbc6e2fb639a4766875ac7698159cccbceca94d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ptfos-diplomski--page-count",
@@ -207,10 +219,16 @@
       "sourceId": "ptfos-upute-diplomski-2020",
       "sourcePage": "Oblikovanje teksta, opseg rada",
       "quote": "Preporučljiv opseg diplomskog rada je 30 – 50 stranica ispisanih jednostrano.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: \"Preporučljiv\""
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet: \"Preporučljiv\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "7f31be75164ca9ded88b432fabbc6e2fb639a4766875ac7698159cccbceca94d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ptfos-diplomski--element-caption-rules",
@@ -228,10 +246,16 @@
       "sourceId": "ptfos-upute-diplomski-2020",
       "sourcePage": "Slike, tablice, formule, mjerne jedinice",
       "quote": "Naslov tablice piše se iznad same tablice, a naslov slike ispod slike.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je u izvoru podijeljen u dva retka"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je u izvoru podijeljen u dva retka Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "7f31be75164ca9ded88b432fabbc6e2fb639a4766875ac7698159cccbceca94d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ptfos-diplomski--element-sources",
@@ -244,10 +268,16 @@
       "sourceId": "ptfos-upute-diplomski-2020",
       "sourcePage": "Slike, tablice, formule, mjerne jedinice",
       "quote": "Naslovi slika i tablica preuzetih iz stručne literature moraju biti popraćeni odgovarajućim literaturnim citatom",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je u izvoru podijeljen u dva retka"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je u izvoru podijeljen u dva retka Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "7f31be75164ca9ded88b432fabbc6e2fb639a4766875ac7698159cccbceca94d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ptfos-diplomski--access-date",
@@ -263,7 +293,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor daje obrazac navođenja s poljem [datum pristupa], ne zasebnu rečenicu o obvezi; citat je u izvoru podijeljen u dva retka"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor daje obrazac navođenja s poljem [datum pristupa], ne zasebnu rečenicu o obvezi; citat je u izvoru podijeljen u dva retka Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "ptfos-diplomski--required-sections",
@@ -287,7 +317,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor dodaje Priloge \"(po potrebi)\" i potpoglavlja Zadatak i Materijali i metode unutar Eksperimentalnog dijela; \"Po potrebi se poglavlja Rezultati i Rasprava mogu objediniti u poglavlje Rezultati i rasprava\""
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor dodaje Priloge \"(po potrebi)\" i potpoglavlja Zadatak i Materijali i metode unutar Eksperimentalnog dijela; \"Po potrebi se poglavlja Rezultati i Rasprava mogu objediniti u poglavlje Rezultati i rasprava\" Provjera 2026-12-20: ostaje nacrt (Izvor dopušta objedinjavanje Rezultata i Rasprave i vrijedi za eksperimentalni rad, pa popis ovisi o varijanti.)."
     }
   ],
   "generatedAt": "2026-07-02"

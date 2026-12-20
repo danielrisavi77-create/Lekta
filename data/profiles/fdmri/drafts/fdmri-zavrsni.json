@@ -279,10 +279,16 @@
       "sourceId": "fdmri-naputak-zavrsni-2024",
       "sourcePage": "Naputak, 3. Tehničke upute, Tijelo završnog rada, Sažetak",
       "quote": "U sažetku je potrebno ukratko, na jednoj stranici, s najviše 250 riječi, prikazati najvažnije dijelove završnog rada.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "59f5eccc12445e1a7b9595ac1b88b7e0530b66ed35988d09cb89ac38678ad0df",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fdmri-zavrsni--keywords",
@@ -298,10 +304,16 @@
       "sourceId": "fdmri-naputak-zavrsni-2024",
       "sourcePage": "Naputak, 3. Tehničke upute, Tijelo završnog rada, Sažetak",
       "quote": "Ispod sažetka potrebno je navesti 3 - 5 ključne riječi abecednim redom.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "59f5eccc12445e1a7b9595ac1b88b7e0530b66ed35988d09cb89ac38678ad0df",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fdmri-zavrsni--element-caption-rules",
@@ -319,10 +331,16 @@
       "sourceId": "fdmri-naputak-zavrsni-2024",
       "sourcePage": "Naputak, 3. Tehničke upute, Privici",
       "quote": "Naslovi slika nalaze se uvijek ispod tijela slika, a naslovi tablica nalaze se uvijek iznad tijela tablica.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor sheme, grafikone, dijagrame i prikaze svrstava u skupinu slike"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor sheme, grafikone, dijagrame i prikaze svrstava u skupinu slike Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "59f5eccc12445e1a7b9595ac1b88b7e0530b66ed35988d09cb89ac38678ad0df",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fdmri-zavrsni--citation-style",
@@ -338,7 +356,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer motor danas koristi korisnikov odabir stila; promjenu stila odobrava vlasnik."
     },
     {
       "ruleId": "fdmri-zavrsni--element-sources",
@@ -351,10 +369,16 @@
       "sourceId": "fdmri-naputak-zavrsni-2024",
       "sourcePage": "Naputak, 3. Tehničke upute, Literatura",
       "quote": "pri preuzimanju slika, tablica i ostalog vizualnog materijala;",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: stavka popisa \"Korištene reference u radu navodimo:\", reference se traži pri preuzimanju vizualnog materijala"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: stavka popisa \"Korištene reference u radu navodimo:\", reference se traži pri preuzimanju vizualnog materijala Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "59f5eccc12445e1a7b9595ac1b88b7e0530b66ed35988d09cb89ac38678ad0df",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fdmri-zavrsni--access-date",
@@ -370,7 +394,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: stavka popisa brojčanih podataka koje referenca donosi; primjeri u izvoru imaju \"[pristupljeno ...]\""
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: stavka popisa brojčanih podataka koje referenca donosi; primjeri u izvoru imaju \"[pristupljeno ...]\" Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     }
   ],
   "generatedAt": "2026-07-16"

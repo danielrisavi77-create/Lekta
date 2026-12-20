@@ -169,7 +169,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor je Pravilnik 2018; izvor broji stranice bez sadrzaja, popisa literature i priloga. Modalitet: \"treba\"."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvor je Pravilnik 2018; izvor broji stranice bez sadrzaja, popisa literature i priloga. Modalitet: \"treba\". Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "adu-montaza-diplomski--char-count",
@@ -187,7 +187,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor ne kaže broje li se razmaci. Ne racunaju se sadrzaj, popis literature i prilozi."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvor ne kaže broje li se razmaci. Ne racunaju se sadrzaj, popis literature i prilozi. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "adu-montaza-diplomski--access-date",
@@ -203,7 +203,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Pravilo je u Prilogu 2 (Upute za citiranje), a odjeljak 2.3 prepusta izbor stila (harvardski, APA) ili upute mentora; zato citation-style nije upisan."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Pravilo je u Prilogu 2 (Upute za citiranje), a odjeljak 2.3 prepusta izbor stila (harvardski, APA) ili upute mentora; zato citation-style nije upisan. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "adu-montaza-diplomski--required-sections",
@@ -228,7 +228,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je samo uvodni redak; stavke su u zasebnim recima: naslovni list, list sa sadrzajem, tekst (uvod, razrada teme po poglavljima, zakljucak), priloge (ako ih ima), popis koristene literature i drugih izvora, kratak zivotopis (do 100 rijeci) ili CV."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Citat je samo uvodni redak; stavke su u zasebnim recima: naslovni list, list sa sadrzajem, tekst (uvod, razrada teme po poglavljima, zakljucak), priloge (ako ih ima), popis koristene literature i drugih izvora, kratak zivotopis (do 100 rijeci) ili CV. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     }
   ]
 }

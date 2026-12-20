@@ -110,9 +110,6 @@
     },
     {
       "ruleId": "ffos-germanistika-diplomski--element-caption-rules",
-      "modality": "obligation",
-      "scope": "whole",
-      "modalitySource": "agent-read",
       "checkId": "element-caption-rules",
       "value": {
         "captionPosition": {
@@ -129,16 +126,12 @@
       "quote": "Abbildungen müssen durchgängig nummeriert und beschriftet werden (unter dem Bild). Tabellen müssen durchgängig nummeriert und beschriftet werden (über der Tabelle).",
       "status": "draft",
       "scored": false,
-      "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Citat prepisan s renderiranog PDF-a (nije strojno izvučen); provjeriti doslovnost."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Citat prepisan s renderiranog PDF-a (nije strojno izvučen); provjeriti doslovnost. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "ffos-germanistika-diplomski--required-sections",
-      "modality": "obligation",
-      "scope": "whole",
-      "modalitySource": "agent-read",
       "checkId": "required-sections",
       "value": [
         "Titelblatt",
@@ -162,10 +155,9 @@
       "quote": "Ihre Arbeit muss folgende formale Teile beinhalten.",
       "status": "draft",
       "scored": false,
-      "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Izvor navodi da se izrazi ne smiju shvatiti kao naslovi poglavlja (\"nicht als Kapitelüberschriften verstanden werden\"); vrijednosti su nazivi dijelova na njemačkom kako ih izvor navodi, stavke su zasebni odlomci. Dio stavki je uvjetan (\"wenn ... erforderlich\")."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Izvor navodi da se izrazi ne smiju shvatiti kao naslovi poglavlja (\"nicht als Kapitelüberschriften verstanden werden\"); vrijednosti su nazivi dijelova na njemačkom kako ih izvor navodi, stavke su zasebni odlomci. Dio stavki je uvjetan (\"wenn ... erforderlich\"). Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     }
   ]
 }

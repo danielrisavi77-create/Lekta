@@ -278,10 +278,16 @@
         "sourceId": "kif-upute-oblikovanje-diplomski",
         "sourcePage": "Prilog 1. Upute za oblikovanje diplomskog rada, stranica sa sažetkom",
         "quote": "slijedi stranica na kojoj se nalaze naslovi, sažeci (250 – 300 riječi) i ključne riječi, na hrvatskom i engleskom jeziku",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi raspon 250 - 300 riječi, donja granica nije upisana jer oblik vrijednosti nema min"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi raspon 250 - 300 riječi, donja granica nije upisana jer oblik vrijednosti nema min Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "12d97e98cfdf78455d0b67d48f272f8d74c108e8c4d444498fa948eb3e84e583",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "kif-diplomski--keywords",
@@ -297,10 +303,16 @@
         "sourceId": "kif-upute-diplomski-2023",
         "sourcePage": "struktura diplomskog/specijalističkog diplomskog rada, sažetak",
         "quote": "Na kraju sažetka navode se ključne riječi/Keywords (pet ključnih riječi)",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "aa87190f7f1f28ff1aabcff1e92858edbe044e9bc2298f5cf7c90bf2c0383982",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "kif-diplomski--element-caption-rules",
@@ -317,10 +329,16 @@
         "sourceId": "kif-upute-oblikovanje-diplomski",
         "sourcePage": "Prilog 1. Upute za oblikovanje diplomskog rada, odjeljak Slike",
         "quote": "imaju naziv, Time New Roman, 12, 1,5 proredom, kurziv, sredina (ispod slike u sredini)",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; položaj natpisa tablice izvor izričito ne navodi pa nije upisan"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; položaj natpisa tablice izvor izričito ne navodi pa nije upisan Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "12d97e98cfdf78455d0b67d48f272f8d74c108e8c4d444498fa948eb3e84e583",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       }
     ]
   },

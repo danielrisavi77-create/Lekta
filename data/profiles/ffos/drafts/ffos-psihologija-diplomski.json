@@ -215,9 +215,6 @@
     },
     {
       "ruleId": "ffos-psihologija-diplomski--element-caption-rules",
-      "modality": "obligation",
-      "scope": "whole",
-      "modalitySource": "agent-read",
       "checkId": "element-caption-rules",
       "value": {
         "captionPosition": {
@@ -234,10 +231,9 @@
       "quote": "Kratak opis slike stavlja se neposredno ispod slike, a kratak opis tablice iznad tablice.",
       "status": "draft",
       "scored": false,
-      "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "ffos-psihologija-diplomski--citation-style",
@@ -258,7 +254,7 @@
       "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Dokument iz 2015.; Pravilnik 2025 stil prepušta struci odnosno mentoru (nije izravno proturječje), ali je izdanje APA staro. Citat prepisan s renderiranog PDF-a; provjeriti doslovnost; izvor navodi APA 6. izdanje; motor nema token za APA 6, TUMACENJE kao apa7 jer dijele autor-godina oblik u tekstu; vlasnik odlucuje."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Dokument iz 2015.; Pravilnik 2025 stil prepušta struci odnosno mentoru (nije izravno proturječje), ali je izdanje APA staro. Citat prepisan s renderiranog PDF-a; provjeriti doslovnost; izvor navodi APA 6. izdanje; motor nema token za APA 6, TUMACENJE kao apa7 jer dijele autor-godina oblik u tekstu; vlasnik odlucuje. Provjera 2026-12-20: ostaje nacrt (Izvor navodi APA 6. izdanje, a vrijednost je apa7; izdanje se ne podudara, a Pravilnik 2025 stil prepušta struci ili mentoru.)."
     },
     {
       "ruleId": "ffos-psihologija-diplomski--required-sections",
@@ -290,7 +286,7 @@
       "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Pravilnik je fakultetski akt koji vrijedi i za Psihologiju (Prilog 5); odsjecni popis elemenata (2015) se razlikuje, vidi izvještaj. Citat je uvodna rečenica popisa; prilozi su uvjetni."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Pravilnik je fakultetski akt koji vrijedi i za Psihologiju (Prilog 5); odsjecni popis elemenata (2015) se razlikuje, vidi izvještaj. Citat je uvodna rečenica popisa; prilozi su uvjetni. Provjera 2026-12-20: ostaje nacrt (Odsječni popis elemenata za Psihologiju (2015) razlikuje se od popisa u Pravilniku 2025, proturječje nije razriješeno.)."
     }
   ]
 }

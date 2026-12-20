@@ -149,12 +149,17 @@
       "sourceId": "ffzg-etnologija-upute-seminarski",
       "sourcePage": "PDF str. 1",
       "quote": "Elementi seminarskog rada",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-20",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "241a79fcb1c0b27a1f291a37cdfb94348cc46e096010e9302767f3edade42683",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

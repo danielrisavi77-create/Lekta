@@ -194,7 +194,30 @@
       "note": "Advisory: dualno/ambiguozno u izvoru (vidi quote).",
       "verifiedHash": "9cbed0c2ea91d8518f3a435482ecf91b35fb8a5d215460f9a006feb57c2543b9"
     },
-    {"ruleId": "ozs-zavrsni--keywords", "checkId": "keywords", "value": {"min": 4}, "category": "scope", "label": "Najmanje 4 ključne riječi", "machineCheckable": true, "authority": "program-page", "sourceId": "ozs-tpl-zavrsni-istrazivacki", "sourcePage": null, "quote": "najmanje 4 ključne riječi", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; isti navod je i u predlošku ozs-tpl-zavrsni-esejski; izvor je predložak (uputa u temeljnoj dokumentacijskoj kartici)"}
+    {
+      "ruleId": "ozs-zavrsni--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 4
+      },
+      "category": "scope",
+      "label": "Najmanje 4 ključne riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ozs-tpl-zavrsni-istrazivacki",
+      "sourcePage": null,
+      "quote": "najmanje 4 ključne riječi",
+      "status": "verified",
+      "scored": false,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; isti navod je i u predlošku ozs-tpl-zavrsni-esejski; izvor je predložak (uputa u temeljnoj dokumentacijskoj kartici) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); ne boduje se jer nema potvrdenog lokatora ili je obvezujuci izvor bez drugog para ociju.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "1c41b3cc27890550200b207f9381f992ae49c9f9cf9d978e409b8da39e5f1b35",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
+    }
   ],
   "generatedAt": "2026-07-16"
 }

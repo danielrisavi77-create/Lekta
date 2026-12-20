@@ -192,10 +192,16 @@
       "sourceId": "mev-predlozak-prilog2",
       "sourcePage": "Prilog 2, Sažetak",
       "quote": "ključne riječi rada, 5 – 7 riječi",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "7959f9530bfffe1ae3b969bd1e24578db08538ab4fbdffb6fece8cf200574a19",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "mev-zavrsni-drustveni--element-caption-rules",
@@ -213,10 +219,16 @@
       "sourceId": "mev-predlozak-prilog2",
       "sourcePage": "Prilog 2, poglavlje 4. Tablice i ilustracije",
       "quote": "Kod označavanja tablica, grafikona, slika i crteža, numeracija se piše iznad sadržaja označavanja, a izvor iz kojeg su preuzeti piše se ispod tablice.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: \"numeracija se piše iznad sadržaja označavanja\" shvaćeno kao natpis iznad tablice i slike; Upute za završni rad (mev.pdf) za slike dopuštaju i natpis ispod (\"preporuča se za tehničke znanosti\"), pa za ovaj društveni profil vrijedi predložak"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: \"numeracija se piše iznad sadržaja označavanja\" shvaćeno kao natpis iznad tablice i slike; Upute za završni rad (mev.pdf) za slike dopuštaju i natpis ispod (\"preporuča se za tehničke znanosti\"), pa za ovaj društveni profil vrijedi predložak Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "7959f9530bfffe1ae3b969bd1e24578db08538ab4fbdffb6fece8cf200574a19",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "mev-zavrsni-drustveni--element-sources",
@@ -229,10 +241,16 @@
       "sourceId": "mev-predlozak-prilog2",
       "sourcePage": "Prilog 2, poglavlje 4. Tablice i ilustracije",
       "quote": "Ukoliko je tablica, grafikon, slika ili crtež preuzet iz drugih izvora, potrebno je navesti izvor ispod istih.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "7959f9530bfffe1ae3b969bd1e24578db08538ab4fbdffb6fece8cf200574a19",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "mev-zavrsni-drustveni--citation-style",
@@ -248,7 +266,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet doslovno: \"predlaže se\"; TUMACENJE: izvor kaže \"Stil autor-datum opće je poznati kao Harvardski ili APA stil\" i preporuča stil uvriježen u struci (društvene znanosti APA); Upute za završni rad (mev.pdf) prepuštaju izbor stila studentu i mentoru"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet doslovno: \"predlaže se\"; TUMACENJE: izvor kaže \"Stil autor-datum opće je poznati kao Harvardski ili APA stil\" i preporuča stil uvriježen u struci (društvene znanosti APA); Upute za završni rad (mev.pdf) prepuštaju izbor stila studentu i mentoru Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer motor danas koristi korisnikov odabir stila; promjenu stila odobrava vlasnik."
     },
     {
       "ruleId": "mev-zavrsni-drustveni--quote-locator",
@@ -261,10 +279,16 @@
       "sourceId": "mev-predlozak-prilog2",
       "sourcePage": "Prilog 2, poglavlje 3.1. Primjeri pisanja citata u tekstu",
       "quote": "broj stranice poželjno je dodati radi lakšeg praćenja izvora.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet doslovno: \"poželjno je\""
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet doslovno: \"poželjno je\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "body",
+      "verifiedHash": "7959f9530bfffe1ae3b969bd1e24578db08538ab4fbdffb6fece8cf200574a19",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "mev-zavrsni-drustveni--access-date",
@@ -280,7 +304,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: datum je dio predloška oblika reference za e-izvore, ne izričita zapovijed"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: datum je dio predloška oblika reference za e-izvore, ne izričita zapovijed Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     }
   ]
 }

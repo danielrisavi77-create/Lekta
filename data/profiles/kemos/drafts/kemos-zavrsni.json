@@ -131,7 +131,11 @@
     {
       "ruleId": "kemos-zavrsni--abstract-length",
       "checkId": "abstract-length",
-      "value": {"hrMax": 200, "enMax": 200, "bilingual": true},
+      "value": {
+        "hrMax": 200,
+        "enMax": 200,
+        "bilingual": true
+      },
       "category": "scope",
       "label": "Sažetak 100 do 200 riječi (hrvatski i engleski)",
       "machineCheckable": true,
@@ -139,15 +143,23 @@
       "sourceId": "kemos-upute-radovi-2024",
       "sourcePage": "Sažetak i ključne riječi",
       "quote": "Svaki sažetak mora sadržavati između 100 i 200 riječi.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Donja granica od 100 riječi nije u obliku abstract-length. Upute vrijede za završni i diplomski rad zajedno; u opisu temeljne dokumentacijske kartice stoji i \"ne smije biti duži od 200 riječi\"."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Donja granica od 100 riječi nije u obliku abstract-length. Upute vrijede za završni i diplomski rad zajedno; u opisu temeljne dokumentacijske kartice stoji i \"ne smije biti duži od 200 riječi\". Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "c4e0f565e1303f7beeae1e5ec75a0c787045071266716209a109288368baeddf",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "kemos-zavrsni--keywords",
       "checkId": "keywords",
-      "value": {"max": 6},
+      "value": {
+        "max": 6
+      },
       "category": "scope",
       "label": "Do 6 ključnih riječi",
       "machineCheckable": true,
@@ -155,15 +167,26 @@
       "sourceId": "kemos-upute-radovi-2024",
       "sourcePage": "Sažetak i ključne riječi",
       "quote": "Nakon sažetka u novom retku treba navesti do 6 ključnih riječi odvojenih zarezom (,) ili točka zarezom (;)",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "c4e0f565e1303f7beeae1e5ec75a0c787045071266716209a109288368baeddf",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "kemos-zavrsni--element-caption-rules",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above", "figure": "below"}},
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
       "category": "format",
       "label": "Opis slike ispod, opis tablice iznad",
       "machineCheckable": true,
@@ -171,15 +194,28 @@
       "sourceId": "kemos-upute-radovi-2024",
       "sourcePage": "Literaturni pregled",
       "quote": "Opis slike ili grafičkog prikaza ili sheme (grafovi i sheme su također slike) piše se ispod slike, a opis tablice iznad tablice.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "c4e0f565e1303f7beeae1e5ec75a0c787045071266716209a109288368baeddf",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "kemos-zavrsni--required-sections",
       "checkId": "required-sections",
-      "value": ["Sadržaj", "Uvod", "Literaturni pregled", "Rezultati i rasprava", "Zaključak", "Popis korištene literature"],
+      "value": [
+        "Sadržaj",
+        "Uvod",
+        "Literaturni pregled",
+        "Rezultati i rasprava",
+        "Zaključak",
+        "Popis korištene literature"
+      ],
       "category": "structure",
       "label": "Redoslijed dijelova rada",
       "machineCheckable": true,
@@ -187,10 +223,16 @@
       "sourceId": "kemos-upute-radovi-2024",
       "sourcePage": "Uvodne upute (struktura rada)",
       "quote": "nakon toga slijedi: sadržaj, uvod, literaturni pregled, rezultati i rasprava, zaključak, popis korištene literature",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Izvor nastavlja \"te prilog\" (izostavljeno). Prije toga idu korice, naslovna stranica, temeljna dokumentacijska kartica i (neobvezno) zahvale. Upute vrijede za završni i diplomski rad zajedno. Izvor ne kaže izričito \"mora\", nego \"slijedi\"."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Izvor nastavlja \"te prilog\" (izostavljeno). Prije toga idu korice, naslovna stranica, temeljna dokumentacijska kartica i (neobvezno) zahvale. Upute vrijede za završni i diplomski rad zajedno. Izvor ne kaže izričito \"mora\", nego \"slijedi\". Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "c4e0f565e1303f7beeae1e5ec75a0c787045071266716209a109288368baeddf",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

@@ -139,7 +139,7 @@
         "status": "draft",
         "scored": false,
         "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; drugi doslovni citat iz istog izvora: \"Abstract (engleski, do 300 riječi).\"; oba dijela označena su zvjezdicom, tj. obvezatna su; naputak obuhvaća diplomski, magistarski i doktorski rad"
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; drugi doslovni citat iz istog izvora: \"Abstract (engleski, do 300 riječi).\"; oba dijela označena su zvjezdicom, tj. obvezatna su; naputak obuhvaća diplomski, magistarski i doktorski rad Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer profil drzi ranija odluka vlasnika (gard); potpis zasebno."
       },
       {
         "ruleId": "geof-diplomski--access-date",
@@ -155,7 +155,7 @@
         "status": "draft",
         "scored": false,
         "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer profil drzi ranija odluka vlasnika (gard); potpis zasebno."
       }
     ],
     "geof-doktorski": [
@@ -389,7 +389,7 @@
         "status": "draft",
         "scored": false,
         "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; drugi doslovni citat iz istog izvora: \"Abstract (engleski, do 300 riječi).\"; naputak izričito navodi doktorsku disertaciju među vrstama rada (naslovna stranica); doktorski profil inače koristi izvor doktorskog studija Lokator (nepotvrden): PDF str. 1."
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; drugi doslovni citat iz istog izvora: \"Abstract (engleski, do 300 riječi).\"; naputak izričito navodi doktorsku disertaciju među vrstama rada (naslovna stranica); doktorski profil inače koristi izvor doktorskog studija Lokator (nepotvrden): PDF str. 1. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer profil drzi ranija odluka vlasnika (gard); potpis zasebno."
       },
       {
         "ruleId": "geof-doktorski--access-date",
@@ -405,7 +405,7 @@
         "status": "draft",
         "scored": false,
         "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika Lokator (nepotvrden): PDF str. 2."
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Lokator (nepotvrden): PDF str. 2. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer profil drzi ranija odluka vlasnika (gard); potpis zasebno."
       }
     ]
   },

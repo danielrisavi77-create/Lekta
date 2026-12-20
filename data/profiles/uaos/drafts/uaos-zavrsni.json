@@ -133,7 +133,9 @@
     {
       "ruleId": "uaos-zavrsni--abstract-length",
       "checkId": "abstract-length",
-      "value": {"hrMax": 250},
+      "value": {
+        "hrMax": 250
+      },
       "category": "scope",
       "label": "Duljina sažetka",
       "machineCheckable": true,
@@ -144,12 +146,14 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Vrijedi za Odsjek za kulturu, medije i menadžment (Dodatak, naslov Dodatka: završni/diplomski rad)."
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Vrijedi za Odsjek za kulturu, medije i menadžment (Dodatak, naslov Dodatka: završni/diplomski rad). Provjera 2026-12-20: ostaje nacrt (Odredba je samo u prilogu Odsjeka za kulturu, medije i menadžment, ne vrijedi za sve završne radove Akademije.)."
     },
     {
       "ruleId": "uaos-zavrsni--keywords",
       "checkId": "keywords",
-      "value": {"max": 5},
+      "value": {
+        "max": 5
+      },
       "category": "scope",
       "label": "Broj ključnih riječi",
       "machineCheckable": true,
@@ -160,12 +164,17 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Vrijedi za Odsjek za kulturu, medije i menadžment (Dodatak)."
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Vrijedi za Odsjek za kulturu, medije i menadžment (Dodatak). Provjera 2026-12-20: ostaje nacrt (Odredba je samo u prilogu Odsjeka za kulturu, medije i menadžment, opseg ovisi o odsjeku.)."
     },
     {
       "ruleId": "uaos-zavrsni--element-caption-rules",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above", "figure": "below"}},
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
       "category": "format",
       "label": "Položaj natpisa tablice i slike",
       "machineCheckable": true,
@@ -176,7 +185,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika Provjera 2026-12-20: ostaje nacrt (Odredba je samo u prilogu Odsjeka za kulturu, medije i menadžment, opseg ovisi o odsjeku.)."
     },
     {
       "ruleId": "uaos-zavrsni--element-sources",
@@ -192,7 +201,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Obveza vrijedi kad ilustracija nije autorova."
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Obveza vrijedi kad ilustracija nije autorova. Provjera 2026-12-20: ostaje nacrt (Odredba je samo u prilogu Odsjeka za kulturu, medije i menadžment, opseg ovisi o odsjeku.)."
     }
   ]
 }

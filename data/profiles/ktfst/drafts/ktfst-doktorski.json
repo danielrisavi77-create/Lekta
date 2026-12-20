@@ -206,7 +206,11 @@
     {
       "ruleId": "ktfst-doktorski--element-caption-rules-table",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above"}},
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
       "category": "format",
       "label": "Položaj naslova tablice",
       "machineCheckable": true,
@@ -214,15 +218,25 @@
       "sourceId": "ktfst-upute-formalno-oblikovanje-doktorski",
       "sourcePage": "Ilustracije (Tablice i slike)",
       "quote": "Brojevi i naslovi tablica nalaze se uvijek iznad tablica.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "e62f0db1dd7fb80294aa3dd55514b5e3541aecf3c7fa7a6b7d3ec7b173d5c11b",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ktfst-doktorski--element-caption-rules-figure",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"figure": "below"}},
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
       "category": "format",
       "label": "Položaj naslova slike",
       "machineCheckable": true,
@@ -230,10 +244,16 @@
       "sourceId": "ktfst-upute-formalno-oblikovanje-doktorski",
       "sourcePage": "Ilustracije (Tablice i slike)",
       "quote": "Brojevi i naslovi slika nalaze se uvijek ispod slika.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "e62f0db1dd7fb80294aa3dd55514b5e3541aecf3c7fa7a6b7d3ec7b173d5c11b",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ktfst-doktorski--element-sources",
@@ -246,10 +266,16 @@
       "sourceId": "ktfst-upute-formalno-oblikovanje-doktorski",
       "sourcePage": "Ilustracije (Tablice i slike)",
       "quote": "Ako ilustracija nije izvoran doprinos autora obavezno je citiranje izvora (ako je ilustracija već objavljena), odnosno autora (ako ilustracija još nije objavljena) od kojeg je preuzeta.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; uvjetno: samo za ilustracije koje nisu autorov doprinos; izvor se citira neposredno ispod ilustracije"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; uvjetno: samo za ilustracije koje nisu autorov doprinos; izvor se citira neposredno ispod ilustracije Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "e62f0db1dd7fb80294aa3dd55514b5e3541aecf3c7fa7a6b7d3ec7b173d5c11b",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

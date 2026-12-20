@@ -51,9 +51,22 @@
       ]
     },
     {
+      "profileId": "unidu-elektro-diplomski",
+      "kind": "assisted-profile-gated",
+      "scoredCheckIds": [
+        "heading-rules",
+        "page-count",
+        "required-sections"
+      ],
+      "gates": [
+        "headingRules"
+      ]
+    },
+    {
       "profileId": "unidu-elektro-zavrsni",
       "kind": "assisted-profile-gated",
       "scoredCheckIds": [
+        "heading-rules",
         "page-numbers",
         "toc"
       ],
@@ -65,6 +78,7 @@
       "profileId": "unidu-fepr-seminarski",
       "kind": "assisted-profile-gated",
       "scoredCheckIds": [
+        "heading-rules",
         "page-numbers",
         "required-sections",
         "toc"
@@ -187,12 +201,6 @@
     },
     {
       "profileId": "pravst-zavrsni",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
-      "profileId": "ufri-katedra-druzstvenih-seminarski",
       "kind": "no-scored-rules",
       "scoredCheckIds": [],
       "gates": []
@@ -338,14 +346,6 @@
       "gates": []
     },
     {
-      "profileId": "unidu-elektro-diplomski",
-      "kind": "not-repairable-by-nature",
-      "scoredCheckIds": [
-        "page-count"
-      ],
-      "gates": []
-    },
-    {
       "profileId": "dizajn-diplomski",
       "kind": "rule-shape-unusable",
       "scoredCheckIds": [
@@ -379,6 +379,16 @@
       "gates": []
     },
     {
+      "profileId": "ufri-katedra-druzstvenih-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "element-caption-rules",
+        "element-sources",
+        "quote-locator"
+      ],
+      "gates": []
+    },
+    {
       "profileId": "umas-diplomski",
       "kind": "rule-shape-unusable",
       "scoredCheckIds": [
@@ -396,13 +406,13 @@
     }
   ],
   "summary": {
-    "no-scored-rules": 31,
-    "assisted-profile-gated": 9,
-    "not-repairable-by-nature": 8,
-    "rule-shape-unusable": 6,
+    "no-scored-rules": 30,
+    "assisted-profile-gated": 10,
+    "not-repairable-by-nature": 7,
+    "rule-shape-unusable": 7,
     "total": 54
   },
-  "generatedAt": "2026-12-13T01:04:57.907Z",
-  "generatedFromCommit": null,
+  "generatedAt": "2026-12-20T02:56:30.657Z",
+  "generatedFromCommit": "edc90978d1be1517095fecd928ac7b2ba8b73249",
   "generator": "npm run repair-gap"
 }

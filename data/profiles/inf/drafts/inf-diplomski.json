@@ -52,7 +52,16 @@
     {
       "ruleId": "inf-diplomski--required-sections",
       "checkId": "required-sections",
-      "value": ["Korice", "Naslovnica", "Zadatak za diplomski rad", "Sažetak i ključne riječi", "Sadržaj", "Uvod, razrada teme i zaključak", "Popis literature", "Popis priloga"],
+      "value": [
+        "Korice",
+        "Naslovnica",
+        "Zadatak za diplomski rad",
+        "Sažetak i ključne riječi",
+        "Sadržaj",
+        "Uvod, razrada teme i zaključak",
+        "Popis literature",
+        "Popis priloga"
+      ],
       "category": "structure",
       "label": "Obvezni dijelovi diplomskog rada",
       "machineCheckable": true,
@@ -63,7 +72,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Citat je uvodni redak popisa; stavke popisa (korice meki uvez; naslovnica; Zadatak za diplomski rad; sažetak i ključne riječi; sadržaj; uvod, razrada teme i zaključak; popis literature; popis priloga) stoje u zasebnim odlomcima izvora. Korice, naslovnica i zadatak su fizički dijelovi, čovjek odlučuje koje stavke strojno provjeravati."
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Citat je uvodni redak popisa; stavke popisa (korice meki uvez; naslovnica; Zadatak za diplomski rad; sažetak i ključne riječi; sadržaj; uvod, razrada teme i zaključak; popis literature; popis priloga) stoje u zasebnim odlomcima izvora. Korice, naslovnica i zadatak su fizički dijelovi, čovjek odlučuje koje stavke strojno provjeravati. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     }
   ],
   "generatedAt": "2026-07-02"

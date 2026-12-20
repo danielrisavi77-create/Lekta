@@ -242,7 +242,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvorni oblik: 30 do 70 kartica, kartica = 1.800 znakova s razmacima; bez ilustracija)"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvorni oblik: 30 do 70 kartica, kartica = 1.800 znakova s razmacima; bez ilustracija) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "apuri-diplomski--abstract-length",
@@ -257,10 +257,16 @@
       "sourceId": "apuri-pravilnik-diplomski-2025",
       "sourcePage": "Upute za pisanje diplomskog rada, Obavezni dijelovi rada",
       "quote": "SAŽETAK je jezgrovit prikaz glavnih teza rada u dužini od najviše pola kartice teksta.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: pola kartice = 900 znakova s razmacima (kartica = 1.800 znakova))"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (TUMACENJE: pola kartice = 900 znakova s razmacima (kartica = 1.800 znakova)) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "6ca953a7deac52d9d7272367a25f99a1e9ed135fa4b23425091e5ee09d86ea56",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "apuri-diplomski--citation-style",
@@ -276,7 +282,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: izvor propisuje vlastiti oblik citatnica u fusnotama (ime i prezime autora, naslov, mjesto, godina, stranica), bez imenovanog stila)"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: izvor propisuje vlastiti oblik citatnica u fusnotama (ime i prezime autora, naslov, mjesto, godina, stranica), bez imenovanog stila) Provjera 2026-12-20: ostaje nacrt (Izvor propisuje vlastiti oblik citatnica u fusnotama bez imenovanog stila, pa je custom samo tumačenje.)."
     },
     {
       "ruleId": "apuri-diplomski--access-date",
@@ -292,7 +298,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "apuri-diplomski--quote-locator",
@@ -305,10 +311,16 @@
       "sourceId": "apuri-pravilnik-diplomski-2025",
       "sourcePage": "Upute za citiranje, Knjige (monografske publikacije), stavka 6",
       "quote": "Stranice na koje se upućuje",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: stavka obrasca citatnice za knjige; za članke \"Podatak o stranicama\"; citat je kratak jer OCR odvaja stavku od broja)"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (TUMACENJE: stavka obrasca citatnice za knjige; za članke \"Podatak o stranicama\"; citat je kratak jer OCR odvaja stavku od broja) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "body",
+      "verifiedHash": "6ca953a7deac52d9d7272367a25f99a1e9ed135fa4b23425091e5ee09d86ea56",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

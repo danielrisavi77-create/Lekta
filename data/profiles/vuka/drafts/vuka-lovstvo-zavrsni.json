@@ -85,10 +85,16 @@
       "sourceId": "vuka-lovstvo-upute-2022",
       "sourcePage": "poglavlje Završni rad, 2.1 Struktura završnog rada",
       "quote": "Sažetak mora biti napisan na hrvatskom i engleskom jeziku.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor ne navodi najvecu duljinu."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvor ne navodi najvecu duljinu. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "4d73f33fdd210a54a5bcb6ca0a729250c2d979c0ae2cec220c4c52ab6ac8e618",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuka-lovstvo-zavrsni--element-caption-rules",
@@ -106,10 +112,16 @@
       "sourceId": "vuka-lovstvo-upute-2022",
       "sourcePage": "poglavlje Završni rad, Način pisanja završnog rada",
       "quote": "pri opisu slika i tablica treba slijediti pravilo da naslov slike uvijek dolazi ispod slike (crteža, fotografije, grafičkog prikaza i sl.), a naslov tablice dolazi iznad navedene tablice.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "4d73f33fdd210a54a5bcb6ca0a729250c2d979c0ae2cec220c4c52ab6ac8e618",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

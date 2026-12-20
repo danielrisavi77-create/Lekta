@@ -230,10 +230,16 @@
       "sourceId": "unizd-francuski-upute-seminarski-2023",
       "sourcePage": "Odjeljak 3 Tehničke upute za izradu rada",
       "quote": "rad ne bi smio biti kraći od 10 niti veći od 15 kartica teksta (jedna kartica iznosi u pravilu 30 redaka po 60 znakova, odnosno 1800 znakova)",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; modalitet izvora: 'okvirne granice', 'ne bi smio'; izvorni oblik: 10 do 15 kartica (1 kartica = 1800 znakova); posebne naputke moze predloziti mentor"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; modalitet izvora: 'okvirne granice', 'ne bi smio'; izvorni oblik: 10 do 15 kartica (1 kartica = 1800 znakova); posebne naputke moze predloziti mentor Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "f7ea1f7ae3fc00c6a98865669a833b11ba4a58d21723891f72abc6227ac8f15a",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-francuski-seminarski--abstract-length",
@@ -248,10 +254,16 @@
       "sourceId": "unizd-francuski-upute-seminarski-2023",
       "sourcePage": "Odjeljak 2 Dijelovi seminarskog rada",
       "quote": "Na početku (ili na kraju) rada piše se sažetak, odnosno u par rečenica (do 350 riječi) ukratko prikazan sadržaj seminarskog rada.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; granica 350 rijeci navedena je za sazetak bez obzira na jezik (hrvatski i/ili francuski, eventualno engleski, po dogovoru s nastavnikom); upisano samo kao hrMax"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; granica 350 rijeci navedena je za sazetak bez obzira na jezik (hrvatski i/ili francuski, eventualno engleski, po dogovoru s nastavnikom); upisano samo kao hrMax Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "f7ea1f7ae3fc00c6a98865669a833b11ba4a58d21723891f72abc6227ac8f15a",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-francuski-seminarski--keywords",
@@ -266,10 +278,16 @@
       "sourceId": "unizd-francuski-upute-seminarski-2023",
       "sourcePage": "Odjeljak 2 Dijelovi seminarskog rada",
       "quote": "a na kraju se mogu navesti i ključne riječi rada (do 5 riječi)",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; modalitet izvora: 'mogu navesti'"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; modalitet izvora: 'mogu navesti' Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "f7ea1f7ae3fc00c6a98865669a833b11ba4a58d21723891f72abc6227ac8f15a",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-francuski-seminarski--access-date",
@@ -285,7 +303,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "unizd-francuski-seminarski--quote-locator",
@@ -298,10 +316,16 @@
       "sourceId": "unizd-francuski-upute-seminarski-2023",
       "sourcePage": "Odjeljak 2 Navođenje izvora unutar teksta",
       "quote": "Svaku preuzetu ideju, misao, citat potrebno je potkrijepiti podacima o autoru, godinom nastanka djela iz kojeg se preuzima citat i stranicom (npr. Martinet 1967 : 34).",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "body",
+      "verifiedHash": "f7ea1f7ae3fc00c6a98865669a833b11ba4a58d21723891f72abc6227ac8f15a",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-francuski-seminarski--required-sections",
@@ -321,7 +345,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; izvor: 'Oni ne moraju biti doslovno tako naslovljeni', dijelovi se moraju razlikovati tematski, metodoloski i stilski"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; izvor: 'Oni ne moraju biti doslovno tako naslovljeni', dijelovi se moraju razlikovati tematski, metodoloski i stilski Provjera 2026-12-20: ostaje nacrt (Izvor kaže da dijelovi ne moraju biti doslovno tako naslovljeni, nego se razlikuju tematski, metodološki i stilski, pa se ne mogu provjeravati kao obvezni naslovi.)."
     }
   ],
   "generatedAt": "2026-12-09"

@@ -161,7 +161,9 @@
     {
       "ruleId": "pravos-radno-pravo-seminarski--abstract-length",
       "checkId": "abstract-length",
-      "value": {"hrMaxChars": 1800},
+      "value": {
+        "hrMaxChars": 1800
+      },
       "category": "scope",
       "label": "Sažetak do 1800 znakova",
       "machineCheckable": true,
@@ -169,15 +171,23 @@
       "sourceId": "pravos-radno-pravo-seminar-2025",
       "sourcePage": "3.5. Tehničke upute za pisanje, d. Struktura rada, točka 2",
       "quote": "Sažetak treba imati do 1800 znakova.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Izvor je razina kolegija (Radno i socijalno pravo)."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Izvor je razina kolegija (Radno i socijalno pravo). Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); ne boduje se jer nema potvrdenog lokatora ili je obvezujuci izvor bez drugog para ociju.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "6216cd491e9565281162372f95e3cc07efaa00ff801da819dd17f6c142186cac",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pravos-radno-pravo-seminarski--keywords",
       "checkId": "keywords",
-      "value": {"max": 5},
+      "value": {
+        "max": 5
+      },
       "category": "scope",
       "label": "Do pet ključnih riječi",
       "machineCheckable": true,
@@ -185,15 +195,30 @@
       "sourceId": "pravos-radno-pravo-seminar-2025",
       "sourcePage": "3.5. Tehničke upute za pisanje, d. Struktura rada, točka 2",
       "quote": "Ispod sažetka potrebno je navesti do pet ključnih riječi.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Izvor je razina kolegija."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Izvor je razina kolegija. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); ne boduje se jer nema potvrdenog lokatora ili je obvezujuci izvor bez drugog para ociju.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "6216cd491e9565281162372f95e3cc07efaa00ff801da819dd17f6c142186cac",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pravos-radno-pravo-seminarski--required-sections",
       "checkId": "required-sections",
-      "value": ["Naslovna stranica", "Sažetak i ključne riječi na hrvatskom jeziku", "Sadržaj", "Uvod", "Središnji dio rada", "Zaključak", "Literatura", "Prilozi"],
+      "value": [
+        "Naslovna stranica",
+        "Sažetak i ključne riječi na hrvatskom jeziku",
+        "Sadržaj",
+        "Uvod",
+        "Središnji dio rada",
+        "Zaključak",
+        "Literatura",
+        "Prilozi"
+      ],
       "category": "structure",
       "label": "Struktura seminarskog rada",
       "machineCheckable": true,
@@ -201,10 +226,16 @@
       "sourceId": "pravos-radno-pravo-seminar-2025",
       "sourcePage": "3.5. Tehničke upute za pisanje, d. Struktura rada",
       "quote": "d. Struktura rada:",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Citat je samo naslov popisa; stavke stoje u zasebnim odlomcima. Izostavljen je \"Sažetak i ključne riječi na engleskom jeziku (nije obvezno)\". Izvor ne kaže izričito da su ostale stavke obvezne, samo ih navodi kao strukturu. Izvor je razina kolegija."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Citat je samo naslov popisa; stavke stoje u zasebnim odlomcima. Izostavljen je \"Sažetak i ključne riječi na engleskom jeziku (nije obvezno)\". Izvor ne kaže izričito da su ostale stavke obvezne, samo ih navodi kao strukturu. Izvor je razina kolegija. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "6216cd491e9565281162372f95e3cc07efaa00ff801da819dd17f6c142186cac",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pravos-radno-pravo-seminarski--access-date",
@@ -220,7 +251,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Modalitet: točka g. glasi \"Prijedlog primjene pravila citiranja\". Izvor je razina kolegija."
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Modalitet: točka g. glasi \"Prijedlog primjene pravila citiranja\". Izvor je razina kolegija. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "pravos-radno-pravo-seminarski--quote-locator",
@@ -233,10 +264,16 @@
       "sourceId": "pravos-radno-pravo-seminar-2025",
       "sourcePage": "3.5. Tehničke upute za pisanje, g. Prijedlog primjene pravila citiranja, i.",
       "quote": "Knjige: prezime autora, ime autora, naslov, izdavač, mjesto izdanja, godina izdanja, broj stranice na koju se upućuje.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. TUMACENJE: izvor traži broj stranice na koju se upućuje za knjige (i članke) u fusnoti. Modalitet: točka g. glasi \"Prijedlog primjene pravila citiranja\". Izvor je razina kolegija."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. TUMACENJE: izvor traži broj stranice na koju se upućuje za knjige (i članke) u fusnoti. Modalitet: točka g. glasi \"Prijedlog primjene pravila citiranja\". Izvor je razina kolegija. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "body",
+      "verifiedHash": "6216cd491e9565281162372f95e3cc07efaa00ff801da819dd17f6c142186cac",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

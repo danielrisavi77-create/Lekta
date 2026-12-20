@@ -158,7 +158,11 @@
     {
       "ruleId": "grad-specijalisticki--abstract-length",
       "checkId": "abstract-length",
-      "value": {"hrMax": 200, "enMax": 200, "bilingual": true},
+      "value": {
+        "hrMax": 200,
+        "enMax": 200,
+        "bilingual": true
+      },
       "category": "scope",
       "label": "Najveća duljina sažetka (riječi)",
       "machineCheckable": true,
@@ -166,15 +170,24 @@
       "sourceId": "grad-predlozak-specijalisticki",
       "sourcePage": "Rad mora sadržavati, Sažetak na hrvatskom i engleskom jeziku",
       "quote": "Sažetak mora sadržavati maksimalno 200 riječi, sadržavati ključne riječi i omogućiti čitatelju razumijevanje cilja rada, metode, rezultate te zaključke.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; predložak i za HR i za EN sažetak navodi \"Opsega do 200 riječi\""
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; predložak i za HR i za EN sažetak navodi \"Opsega do 200 riječi\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "72aa174ed1ab95c542351c92281fe51f85f52be413846371f15815461a190e0e",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "grad-specijalisticki--keywords",
       "checkId": "keywords",
-      "value": {"min": 5, "max": 7},
+      "value": {
+        "min": 5,
+        "max": 7
+      },
       "category": "scope",
       "label": "Broj ključnih riječi",
       "machineCheckable": true,
@@ -182,15 +195,25 @@
       "sourceId": "grad-predlozak-specijalisticki",
       "sourcePage": "Sažetak i ključne riječi (predložak)",
       "quote": "Obuhvaća 5-7 ključnih pojmova koji su glavni predmet rasprave u radu.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "72aa174ed1ab95c542351c92281fe51f85f52be413846371f15815461a190e0e",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "grad-specijalisticki--element-caption-rules-table",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above"}},
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
       "category": "format",
       "label": "Položaj naslova tablice",
       "machineCheckable": true,
@@ -198,15 +221,25 @@
       "sourceId": "grad-predlozak-specijalisticki",
       "sourcePage": "Ilustracije (tablice i slike)",
       "quote": "Brojevi i naslovi tablica nalaze se uvijek iznad tablica.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "72aa174ed1ab95c542351c92281fe51f85f52be413846371f15815461a190e0e",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "grad-specijalisticki--element-caption-rules-figure",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"figure": "below"}},
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
       "category": "format",
       "label": "Položaj naslova slike",
       "machineCheckable": true,
@@ -214,10 +247,16 @@
       "sourceId": "grad-predlozak-specijalisticki",
       "sourcePage": "Ilustracije (tablice i slike)",
       "quote": "Brojevi i naslovi slika nalaze se uvijek ispod slika.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "72aa174ed1ab95c542351c92281fe51f85f52be413846371f15815461a190e0e",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "grad-specijalisticki--element-sources",
@@ -230,10 +269,16 @@
       "sourceId": "grad-predlozak-specijalisticki",
       "sourcePage": "Ilustracije (tablice i slike)",
       "quote": "Ako je tablica preuzeta iz drugog izvora, nakon navođenja naziva tablice potrebno je navesti izvor, na isti način kako je opisano kod slika.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; uvjetno: odnosi se na tablice i slike preuzete iz drugog izvora"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; uvjetno: odnosi se na tablice i slike preuzete iz drugog izvora Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "72aa174ed1ab95c542351c92281fe51f85f52be413846371f15815461a190e0e",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

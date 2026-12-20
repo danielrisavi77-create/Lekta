@@ -141,7 +141,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; tekstni sloj PDF-a ima oštećenja slova pa je citat ograničen na čisti dio rečenice"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; tekstni sloj PDF-a ima oštećenja slova pa je citat ograničen na čisti dio rečenice Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "zvu-zavrsni--required-sections",
@@ -168,7 +168,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo uvodni redak popisa; izostavljena Zahvala (student je dodaje \"ako želi\"); središnji dio se razlikuje po vrsti rada (razrada teme, odnosno cilj istraživanja, materijali i metode, rezultati, rasprava); tekstni sloj PDF-a ima oštećenja slova"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je samo uvodni redak popisa; izostavljena Zahvala (student je dodaje \"ako želi\"); središnji dio se razlikuje po vrsti rada (razrada teme, odnosno cilj istraživanja, materijali i metode, rezultati, rasprava); tekstni sloj PDF-a ima oštećenja slova Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "zvu-zavrsni--abstract-length",
@@ -186,7 +186,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi i donju granicu 300 (shema je ne podržava); TUMACENJE: jedinica nije u citatu jer je riječ u tekstnom sloju oštećena (\"riječ\"), čita se kao riječi"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi i donju granicu 300 (shema je ne podržava); TUMACENJE: jedinica nije u citatu jer je riječ u tekstnom sloju oštećena (\"riječ\"), čita se kao riječi Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "zvu-zavrsni--keywords",
@@ -204,7 +204,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; tekstni sloj PDF-a ima oštećenja slova (\"5 riječ\")"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; tekstni sloj PDF-a ima oštećenja slova (\"5 riječ\") Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "zvu-zavrsni--heading-rules",
@@ -222,7 +222,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor ograničava razine u sadržaju (\"Sadržaj ... Treba biti razrađen na najviše dvije razine\"), preslikano na razine naslova"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor ograničava razine u sadržaju (\"Sadržaj ... Treba biti razrađen na najviše dvije razine\"), preslikano na razine naslova Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "zvu-zavrsni--element-caption-rules",
@@ -243,7 +243,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; odjeljak je naslovljen \"Preporuke za tehničko oblikovanje rada\"; graf je u izvoru uz tablicu"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; odjeljak je naslovljen \"Preporuke za tehničko oblikovanje rada\"; graf je u izvoru uz tablicu Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "zvu-zavrsni--element-sources",
@@ -259,7 +259,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; odjeljak je naslovljen \"Preporuke za tehničko oblikovanje rada\"; rečenica počinje \"Ako je tablica,\" na prethodnoj stranici pa je citat počinje usred rečenice"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; odjeljak je naslovljen \"Preporuke za tehničko oblikovanje rada\"; rečenica počinje \"Ako je tablica,\" na prethodnoj stranici pa je citat počinje usred rečenice Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     }
   ],
   "generatedAt": "2026-07-02"

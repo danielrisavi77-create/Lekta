@@ -202,7 +202,11 @@
     {
       "ruleId": "fazos-zavrsni--abstract-length",
       "checkId": "abstract-length",
-      "value": {"hrMax": 200, "enMax": 200, "bilingual": true},
+      "value": {
+        "hrMax": 200,
+        "enMax": 200,
+        "bilingual": true
+      },
       "category": "scope",
       "label": "Sažetak do 200 riječi (hrvatski i engleski)",
       "machineCheckable": true,
@@ -210,15 +214,24 @@
       "sourceId": "fazos-upute-zavrsni-2024",
       "sourcePage": "Temeljna dokumentacijska kartica (sažetak i ključne riječi)",
       "quote": "Opseg sažetka je do 200 riječi",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Izvor kaže da je sažetak na hrvatskom i engleskom jeziku, a granicu od 200 riječi navodi jednom, bez razdvajanja po jeziku."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Izvor kaže da je sažetak na hrvatskom i engleskom jeziku, a granicu od 200 riječi navodi jednom, bez razdvajanja po jeziku. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "eb5b2331f173ba14ea3ca5472200945cdd8a38d503e15669048ea7e3d41b9779",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fazos-zavrsni--keywords",
       "checkId": "keywords",
-      "value": {"min": 4, "max": 6},
+      "value": {
+        "min": 4,
+        "max": 6
+      },
       "category": "scope",
       "label": "Ključne riječi (4 do 6)",
       "machineCheckable": true,
@@ -226,15 +239,26 @@
       "sourceId": "fazos-upute-zavrsni-2024",
       "sourcePage": "Temeljna dokumentacijska kartica (sažetak i ključne riječi)",
       "quote": "Uz sažetak se navodi četiri do šest ključnih riječi",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "eb5b2331f173ba14ea3ca5472200945cdd8a38d503e15669048ea7e3d41b9779",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fazos-zavrsni--element-caption-rules",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above", "figure": "below"}},
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
       "category": "format",
       "label": "Naslov tablice iznad, naslov slike ispod",
       "machineCheckable": true,
@@ -242,10 +266,16 @@
       "sourceId": "fazos-upute-zavrsni-2024",
       "sourcePage": "Središnji dio rada (tablice, slike i grafikoni)",
       "quote": "Naslov tablice piše se iznad tablice, lijevo poravnanje, a naslov grafikona i slike ispod, uz centrirano poravnanje.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "eb5b2331f173ba14ea3ca5472200945cdd8a38d503e15669048ea7e3d41b9779",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fazos-zavrsni--element-sources",
@@ -258,10 +288,16 @@
       "sourceId": "fazos-upute-zavrsni-2024",
       "sourcePage": "Središnji dio rada (tablice, slike i grafikoni)",
       "quote": "Izvori tablica, grafikona, slika i sl. pišu se odmah ispod tablice, slike, grafikona itd.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "eb5b2331f173ba14ea3ca5472200945cdd8a38d503e15669048ea7e3d41b9779",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

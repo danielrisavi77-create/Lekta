@@ -120,10 +120,16 @@
       "sourceId": "vuka-lovstvo-upute-2022",
       "sourcePage": "poglavlje Razrada teme",
       "quote": "Naslov-opis slike ili grafičkog prikaza piše se ispod slike, a tablice iznad.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "4d73f33fdd210a54a5bcb6ca0a729250c2d979c0ae2cec220c4c52ab6ac8e618",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuka-lovstvo-seminarski--required-sections",
@@ -144,10 +150,16 @@
       "sourceId": "vuka-lovstvo-upute-2022",
       "sourcePage": "poglavlje Metodologija izrade seminarskog rada",
       "quote": "Seminarski rad (stručni rad) sastoji se od sljedećih dijelova:",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je uvodni redak popisa, ne pokriva stavke. Modalitet izvora: 'sastoji se od' (nije izrijekom 'obavezno')."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Citat je uvodni redak popisa, ne pokriva stavke. Modalitet izvora: 'sastoji se od' (nije izrijekom 'obavezno'). Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "4d73f33fdd210a54a5bcb6ca0a729250c2d979c0ae2cec220c4c52ab6ac8e618",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuka-lovstvo-seminarski--citation-style",
@@ -163,7 +175,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze citiranje u tekstu u obliku (PREZIME, godina), 'i sur.' za vise autora, literatura abecednim redom; stil nije imenovan pa custom."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze citiranje u tekstu u obliku (PREZIME, godina), 'i sur.' za vise autora, literatura abecednim redom; stil nije imenovan pa custom. Provjera 2026-12-20: ostaje nacrt (Citiranje (PREZIME, godina) nije imenovani stil; custom nije dopušten kao presuda.)."
     }
   ]
 }

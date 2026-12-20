@@ -150,12 +150,17 @@
         "sourceId": "ffzg-inf-diplomski-2024",
         "sourcePage": "str. 7, odjeljak 3.5. Slike i tablice",
         "quote": "Redni broj i naslov stavljaju se iznad tablica, ali uvijek ispod slika i grafikona.",
-        "status": "draft",
-        "scored": false,
-        "lastVerified": null,
-        "verifiedBy": null,
+        "status": "verified",
+        "scored": true,
+        "lastVerified": "2026-12-20",
+        "verifiedBy": "Daniel Risavi",
         "reviewedBy": null,
-        "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
+        "note": "nacrt pravila za pisanje, val 1, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "569ef74171db53273efeada5532f0d0b0a520335f725f66f2136c0aad190486e",
+        "confirmedVia": "ai-1pass-batch"
       }
     ],
     "ffzg-filozofija-diplomski": [

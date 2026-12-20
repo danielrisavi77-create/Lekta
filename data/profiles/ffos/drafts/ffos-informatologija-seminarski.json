@@ -206,9 +206,9 @@
     },
     {
       "ruleId": "ffos-informatologija-seminarski--element-caption-rules",
-      "modality": "obligation",
+      "modality": "directive",
       "scope": "whole",
-      "modalitySource": "agent-read",
+      "modalitySource": "human",
       "checkId": "element-caption-rules",
       "value": {
         "captionPosition": {
@@ -223,12 +223,14 @@
       "sourceId": "ffos-informatologija-upute",
       "sourcePage": "I. dio, 4. Tekst seminarskog rada, uređivanje tablica i slika unutar teksta",
       "quote": "Opisi tablica trebaju se nalaziti iznad tablice, a opisi slika trebaju biti ispod slike.",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-20",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "verifiedHash": "5829761a5561d3e710e98eaa174b119aaf7c7b91855e505685979ba04e25f747",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

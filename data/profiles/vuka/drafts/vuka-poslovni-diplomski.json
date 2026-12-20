@@ -131,10 +131,16 @@
       "sourceId": "vuka-poslovni-upute",
       "sourcePage": "PDF str. 15, odjeljak 3.3.1 Tablice",
       "quote": "Naslov se piše iznad tablice uobičajeno štampanim ili podebljanim pisanim slovima.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet 'uobičajeno' odnosi se na oblik slova; položaj iznad tablice izvor navodi bez kvalifikatora. Odjeljak 3.3 govori o 'seminarskim i završnim radovima'."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Modalitet 'uobičajeno' odnosi se na oblik slova; položaj iznad tablice izvor navodi bez kvalifikatora. Odjeljak 3.3 govori o 'seminarskim i završnim radovima'. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "cdd389a04f661585bb47dd26b7d36bb2c4ff3fce7a00ddf87091a9a485fbd64f",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuka-poslovni-diplomski--element-caption-rules-figure",
@@ -151,10 +157,16 @@
       "sourceId": "vuka-poslovni-upute",
       "sourcePage": "PDF str. 16, odjeljak 3.3.2 Grafikoni",
       "quote": "Naslov se piše iznad grafikona štampanim ili podebljanim pisanim slovima",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze iznad grafikona; za crteze (str. 18), fotografije (str. 19) i sheme broj i naslov takoder iznad prikaza, izvor ispod; 'figure' je preslikan na te prikaze."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. TUMACENJE: izvor kaze iznad grafikona; za crteze (str. 18), fotografije (str. 19) i sheme broj i naslov takoder iznad prikaza, izvor ispod; 'figure' je preslikan na te prikaze. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "cdd389a04f661585bb47dd26b7d36bb2c4ff3fce7a00ddf87091a9a485fbd64f",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuka-poslovni-diplomski--element-sources",
@@ -167,10 +179,16 @@
       "sourceId": "vuka-poslovni-upute",
       "sourcePage": "PDF str. 15, odjeljak 3.3.1 Tablice",
       "quote": "Ispod tablice mora se navesti izvor podataka sa svim bitnim elementima.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor se piše ispod prikaza; isto za grafikon (str. 16), crtež, fotografiju, shemu i kartu."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvor se piše ispod prikaza; isto za grafikon (str. 16), crtež, fotografiju, shemu i kartu. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "cdd389a04f661585bb47dd26b7d36bb2c4ff3fce7a00ddf87091a9a485fbd64f",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuka-poslovni-diplomski--access-date",
@@ -186,7 +204,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "vuka-poslovni-diplomski--required-sections",
@@ -216,7 +234,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je prekinut prelomom stranice i ne pokriva stavke od 'jezik, uvod' do 'prilozi, itd.'. Modalitet: 'moraju sadržavati minimum osnovnih elementa'; popis zavrsava s 'itd.' i izvor kaze 'Svako djelo ima svoju strukturu koja ovisi o vrsti i namjeni djela' (slucajevi iz prakse, prilozi nisu nuzno obvezni). Stavke naslov/autor/naziv ucilista su elementi naslovnice."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je prekinut prelomom stranice i ne pokriva stavke od 'jezik, uvod' do 'prilozi, itd.'. Modalitet: 'moraju sadržavati minimum osnovnih elementa'; popis zavrsava s 'itd.' i izvor kaze 'Svako djelo ima svoju strukturu koja ovisi o vrsti i namjeni djela' (slucajevi iz prakse, prilozi nisu nuzno obvezni). Stavke naslov/autor/naziv ucilista su elementi naslovnice. Provjera 2026-12-20: ostaje nacrt (Citat ne pokriva popis, popis završava s \"itd.\" i izvor kaže da struktura ovisi o djelu; slučajevi iz prakse i prilozi nisu nužno obvezni.)."
     }
   ]
 }

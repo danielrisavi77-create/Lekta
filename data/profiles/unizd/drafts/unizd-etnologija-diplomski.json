@@ -189,10 +189,16 @@
       "sourceId": "unizd-etnologija-upute-2021",
       "sourcePage": "Odjeljak 10 Prilozi",
       "quote": "Broj i naslov tablice stavlja se iznad same tablice, dok se broj i naslov slike navode ispod slike.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; citat dijakriticki sveden (snimka .doc bez dijakritika)"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; citat dijakriticki sveden (snimka .doc bez dijakritika) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "fc53b369a046936973cdde96faa0affacd68f2124336b9691b044b93e3cff2de",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-etnologija-diplomski--element-sources",
@@ -234,7 +240,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; citat pokriva samo uvodni redak popisa, ne sve stavke; stavka 10 Prilozi (ako postoje) izostavljena jer nije obvezna; stavke 6 i 7 skracene iz izvora"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; citat pokriva samo uvodni redak popisa, ne sve stavke; stavka 10 Prilozi (ako postoje) izostavljena jer nije obvezna; stavke 6 i 7 skracene iz izvora Provjera 2026-12-20: ostaje nacrt (Vrijednost ne odgovara popisu u izvoru: izostavljene su stavke teorijski ili opći dio i metodološki okvir istraživanja, a dio stavki ovisi o empirijskom radu (kazivači).)."
     }
   ]
 }

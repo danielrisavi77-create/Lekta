@@ -199,7 +199,9 @@
     {
       "ruleId": "foozos-doktorski--page-count",
       "checkId": "page-count",
-      "value": {"min": 100},
+      "value": {
+        "min": 100
+      },
       "category": "scope",
       "label": "Opseg rada (stranice)",
       "machineCheckable": true,
@@ -207,15 +209,24 @@
       "sourceId": "foozos-upute-doktorski-2026",
       "sourcePage": "Upute za pisanje doktorskog rada, uvod",
       "quote": "Opseg doktorskog rada ne propisuje se precizno, ali u pravilu ne treba biti manji od 100 stranica",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: \"u pravilu ne treba biti manji od 100 stranica\"; izvor opseg \"ne propisuje precizno\""
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet: \"u pravilu ne treba biti manji od 100 stranica\"; izvor opseg \"ne propisuje precizno\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "3fa6c5a79be1337500fe42e07c95bb3bc831f56852ef888155339d51cc0f5994",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "foozos-doktorski--abstract-length",
       "checkId": "abstract-length",
-      "value": {"hrMaxChars": 1800, "bilingual": true},
+      "value": {
+        "hrMaxChars": 1800,
+        "bilingual": true
+      },
       "category": "scope",
       "label": "Najveća duljina sažetka (znakovi s razmacima)",
       "machineCheckable": true,
@@ -223,15 +234,35 @@
       "sourceId": "foozos-upute-doktorski-2026",
       "sourcePage": "Doktorski rad mora sadržavati, stavka 7",
       "quote": "Sažetak i ključne riječi na hrvatskom i engleskom jeziku - 1800 znakova uključujući razmake",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi jednu granicu za sažetak na hrvatskom i engleskom (\"na jednoj kartici teksta, 1 kartica 1800 znakova\"); engleska granica nije posebno upisana"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi jednu granicu za sažetak na hrvatskom i engleskom (\"na jednoj kartici teksta, 1 kartica 1800 znakova\"); engleska granica nije posebno upisana Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "3fa6c5a79be1337500fe42e07c95bb3bc831f56852ef888155339d51cc0f5994",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "foozos-doktorski--required-sections",
       "checkId": "required-sections",
-      "value": ["naslovnica", "sazetak i kljucne rijeci", "sadrzaj", "uvod", "pregled dosadasnjih istrazivanja", "cilj istrazivanja, hipoteza/istrazivacka pitanja", "korpus i metodologija istrazivanja", "rezultati istrazivanja", "rasprava", "zakljucak", "literatura", "popis ilustracija", "zivotopis"],
+      "value": [
+        "naslovnica",
+        "sazetak i kljucne rijeci",
+        "sadrzaj",
+        "uvod",
+        "pregled dosadasnjih istrazivanja",
+        "cilj istrazivanja, hipoteza/istrazivacka pitanja",
+        "korpus i metodologija istrazivanja",
+        "rezultati istrazivanja",
+        "rasprava",
+        "zakljucak",
+        "literatura",
+        "popis ilustracija",
+        "zivotopis"
+      ],
       "category": "structure",
       "label": "Elementi doktorskog rada",
       "machineCheckable": true,
@@ -239,15 +270,26 @@
       "sourceId": "foozos-upute-doktorski-2026",
       "sourcePage": "Upute za pisanje doktorskog rada, popis elemenata",
       "quote": "Doktorski rad mora sadržavati sljedeće elemente:",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je uvodni redak popisa i ne pokriva stavke; izostavljeni tekst na koricama i hrptu, prazni list, zahvale (neobavezno) i privitci (ukoliko ih ima); poglavlja Rezultati i Rasprava izvor dopušta objediniti"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je uvodni redak popisa i ne pokriva stavke; izostavljeni tekst na koricama i hrptu, prazni list, zahvale (neobavezno) i privitci (ukoliko ih ima); poglavlja Rezultati i Rasprava izvor dopušta objediniti Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "3fa6c5a79be1337500fe42e07c95bb3bc831f56852ef888155339d51cc0f5994",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "foozos-doktorski--element-caption-rules",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above", "figure": "below"}},
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
       "category": "format",
       "label": "Položaj naslova tablice i slike",
       "machineCheckable": true,
@@ -255,10 +297,16 @@
       "sourceId": "foozos-upute-doktorski-2026",
       "sourcePage": "17. Popis ilustracija",
       "quote": "Naslov tablice stavlja se iznad tablice, a naslov slike (grafičkog prikaza, fotografije, crteža, sheme, dijagrama…) ispod slike",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "3fa6c5a79be1337500fe42e07c95bb3bc831f56852ef888155339d51cc0f5994",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "foozos-doktorski--element-sources",
@@ -271,10 +319,16 @@
       "sourceId": "foozos-upute-doktorski-2026",
       "sourcePage": "17. Popis ilustracija",
       "quote": "Ako ilustracija nije izvoran doprinos autora, u naslovu je obvezno navođenje izvora (ako je ilustracija već objavljena), odnosno autora (ako ilustracija nije objavljena) od kojeg je preuzeta.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; uvjetno: samo za ilustracije koje nisu autorov doprinos"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; uvjetno: samo za ilustracije koje nisu autorov doprinos Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "3fa6c5a79be1337500fe42e07c95bb3bc831f56852ef888155339d51cc0f5994",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

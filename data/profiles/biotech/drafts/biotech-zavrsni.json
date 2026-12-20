@@ -78,7 +78,9 @@
     {
       "ruleId": "biotech-zavrsni--abstract-length",
       "checkId": "abstract-length",
-      "value": {"hrMax": 300},
+      "value": {
+        "hrMax": 300
+      },
       "category": "scope",
       "label": "Duljina sažetka",
       "machineCheckable": true,
@@ -86,15 +88,24 @@
       "sourceId": "biotech-upute-radovi",
       "sourcePage": "PDF str. 9, 3.3. Broj riječi i stil pisanja po poglavljima",
       "quote": "Sažetak do 300 riječi (Z i D)",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Citat je iz tablice (ćelije Sažetak, \"do 300 riječi\", \"(Z i D)\"). U istom odjeljku dopušteno odstupanje ukupnog broja riječi do 15%."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Citat je iz tablice (ćelije Sažetak, \"do 300 riječi\", \"(Z i D)\"). U istom odjeljku dopušteno odstupanje ukupnog broja riječi do 15%. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "e5182e75a4ad34c462456a25dac9548348a75793ca2feeb7d7202736c7d23dd1",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "biotech-zavrsni--keywords",
       "checkId": "keywords",
-      "value": {"min": 3, "max": 5},
+      "value": {
+        "min": 3,
+        "max": 5
+      },
       "category": "scope",
       "label": "Broj ključnih riječi",
       "machineCheckable": true,
@@ -102,10 +113,16 @@
       "sourceId": "biotech-upute-radovi",
       "sourcePage": "PDF str. 8, 3.2. Sadržaj rada i redoslijed poglavlja",
       "quote": "ispod kojeg se navodi 3-5 ključnih riječi",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "e5182e75a4ad34c462456a25dac9548348a75793ca2feeb7d7202736c7d23dd1",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "biotech-zavrsni--citation-style",
@@ -121,7 +138,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. TUMACENJE: izvor kaže \"Nature Publishing Group-Vancuver\" (stil u Zoteru) uz numeriranje referenci redom citiranja; upisan najbliži token vancouver."
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. TUMACENJE: izvor kaže \"Nature Publishing Group-Vancuver\" (stil u Zoteru) uz numeriranje referenci redom citiranja; upisan najbliži token vancouver. Provjera 2026-12-20: ostaje nacrt (Izvor imenuje stil Nature Publishing Group-Vancouver u Zoteru, što nije jednako stilu vancouver; token je samo najbliže tumačenje.)."
     }
   ],
   "generatedAt": "2026-07-03"

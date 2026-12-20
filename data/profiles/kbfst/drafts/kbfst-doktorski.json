@@ -99,6 +99,23 @@
       "confirmedVia": "ai-1pass-batch",
       "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
     },
-    {"ruleId": "kbfst-doktorski--char-count", "checkId": "char-count", "value": {"min": 288000}, "category": "scope", "label": "Najmanji opseg doktorskog rada (160 kartica)", "machineCheckable": true, "authority": "binding", "sourceId": "kbfst-pravilnik-pds-izmjene-2022", "sourcePage": "Članak 36(5)", "quote": "Doktorski rad treba iznositi najmanje 160 kartica.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvorni oblik: najmanje 160 kartica (160 x 1800 znakova); definicija kartice nije u izvoru, preuzeta 1800 znakova po uputi vala 3"}
+    {
+      "ruleId": "kbfst-doktorski--char-count",
+      "checkId": "char-count",
+      "value": {
+        "min": 288000
+      },
+      "category": "scope",
+      "label": "Najmanji opseg doktorskog rada (160 kartica)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "kbfst-pravilnik-pds-izmjene-2022",
+      "sourcePage": "Članak 36(5)",
+      "quote": "Doktorski rad treba iznositi najmanje 160 kartica.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvorni oblik: najmanje 160 kartica (160 x 1800 znakova); definicija kartice nije u izvoru, preuzeta 1800 znakova po uputi vala 3 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+    }
   ]
 }
