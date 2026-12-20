@@ -127,6 +127,18 @@ function bodyChildIndex(node: Element, children: Element[]): number {
   return children.indexOf(node);
 }
 
+/**
+ * Izricit pocetni broj stranice iz `w:pgNumType/@w:start`. DAN-1619: nula je valjan izricit
+ * podatak i ostaje 0; izostao, prazan ili nevaljan atribut (decimale, eksponent, izvan
+ * sigurnog cijelog broja) ostaje neizmjeren (`null`) i ne pogada se.
+ */
+export function readPageStart(numbering: Element | null): number | null {
+  const raw = attr(numbering, 'w:start')?.trim();
+  if (!raw || !/^[+-]?\d+$/.test(raw)) return null;
+  const start = Number(raw);
+  return Number.isSafeInteger(start) ? start : null;
+}
+
 function intAttr(node: Element | null, name: string): number | undefined {
   const value = Number(attr(node, name));
   return Number.isFinite(value) && value > 0 ? value : undefined;
@@ -234,7 +246,7 @@ export function analyzeSectionStructure(input: SectionStructureInput): SectionSt
     const footerParts = footerIds.map((id) => relationships.get(id)).filter((name): name is string => !!name);
     const pageNum = direct(section, 'pgNumType');
     const format = attr(pageNum, 'w:fmt') ?? undefined;
-    const start = intAttr(pageNum, 'w:start');
+    const start = readPageStart(pageNum) ?? undefined;
     const text = paragraph ? paragraphText(paragraph) : '';
     const paragraphIndex = paragraph ? (input.paragraphs?.find((item) => item.text === text)?.index) : undefined;
     const isAppendix = /(^|\s)(prilog|appendix|appendices)\b/i.test(text);
