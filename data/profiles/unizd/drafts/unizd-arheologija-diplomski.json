@@ -155,6 +155,30 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-arheologija-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Sažetak",
+        "Uvod",
+        "Središnja poglavlja",
+        "Zaključak",
+        "Literatura"
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi (struktura rada)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-arheologija-pravilnik-diplomski-2016",
+      "sourcePage": "Članak 8 (Struktura rada)",
+      "quote": "Sažetak: maksimalno 200 riječi plus prijevod (abstract) na engleskom jeziku.",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
     }
   ]
 }

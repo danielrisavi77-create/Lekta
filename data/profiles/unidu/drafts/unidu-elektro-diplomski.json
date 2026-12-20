@@ -47,6 +47,64 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Isti odlomak kaze da je razrada na 4. razinu najcesce nepotrebna na radovima preddiplomske i diplomske razine, ali se uz dogovor s mentorom smije koristiti."
+    },
+    {
+      "ruleId": "unidu-elektro-diplomski--citation-style",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "citation-style",
+      "value": "ieee",
+      "category": "citation",
+      "label": "Stil citiranja (IEEE)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-fepr-predlozak-ocjenski-2024",
+      "sourcePage": "PDF str. 9, odjeljak 2.1.1 Citiranje i referenciranje",
+      "quote": "Na kraju rada u poglavlju s popisom literature trebaju se navesti svi citirani izvori prema redosljedu citiranja u tekstu rada, korištenjem pravila IEEE sustava referenciranja [1].",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Predlozak FEPR 2024-10 imenuje seminarski, zavrsni i diplomski rad. Upute za diplomski (unidu-elektro-upute-diplomski-eir, t. 14) kazu: 'prema propisu Nacionalne i sveucilisne knjiznice ili medunarodnog standarda odredene struke'; vidi izvjestaj (moguce proturjecje ili dopuna); izvor imenuje IEEE; kanonski token ieee."
+    },
+    {
+      "ruleId": "unidu-elektro-diplomski--required-sections",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "required-sections",
+      "value": [
+        {
+          "key": "abstractHr",
+          "label": "Sažetak",
+          "terms": [
+            "Sažetak"
+          ]
+        },
+        {
+          "key": "abstractEn",
+          "label": "Sažetak na engleskom jeziku",
+          "terms": [
+            "Abstract",
+            "Summary"
+          ]
+        }
+      ],
+      "category": "structure",
+      "label": "Sazetak na hrvatskom i engleskom",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-fepr-predlozak-ocjenski-2024",
+      "sourcePage": "PDF str. 3, odjeljak Sazetak",
+      "quote": "Kod izrade završnih i diplomskih radova potrebno je izraditi i sažetak rada na hrvatskome i engleskom jeziku.",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Upute za diplomski (unidu-elektro-upute-diplomski-eir, t. 14) traze sazetak 'na jednomu stranom jeziku (najcesce engleskomu)', a ne izricito na hrvatskom i engleskom; vidi izvjestaj (moguce proturjecje)."
     }
   ]
 }

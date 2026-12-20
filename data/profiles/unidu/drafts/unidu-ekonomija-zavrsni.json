@@ -193,6 +193,87 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Odjeljak je napisan uz teorijski rad; prirucnik vrijedi za zavrsni/diplomski."
+    },
+    {
+      "ruleId": "unidu-ekonomija-zavrsni--required-sections",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "required-sections",
+      "value": [
+        {
+          "key": "abstractHr",
+          "label": "Sažetak",
+          "terms": [
+            "Sažetak"
+          ]
+        },
+        {
+          "key": "abstractEn",
+          "label": "Sažetak na engleskom jeziku",
+          "terms": [
+            "Abstract",
+            "Summary"
+          ]
+        },
+        {
+          "key": "toc",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "intro",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "conclusion",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "references",
+          "label": "Literatura",
+          "terms": [
+            "Literatura",
+            "Popis literature"
+          ]
+        },
+        {
+          "key": "appendices",
+          "label": "Prilozi",
+          "terms": [
+            "Prilozi"
+          ]
+        },
+        {
+          "key": "authorshipStatement",
+          "label": "Izjava o autorstvu i izvornosti rada",
+          "terms": [
+            "Izjava o autorstvu i izvornosti rada",
+            "Izjava o autorstvu"
+          ]
+        }
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-ekonomija-prirucnik-2024",
+      "sourcePage": "Prirucnik, Pisanje rada u skladu s propisanom strukturom (str. 9)",
+      "quote": "U teorijski rad uključite sljedeće dijelove:",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Popis (korice, potkorice, sazetak na hrvatskom i engleskom, sadrzaj, uvod, razrada teme, zakljucak, literatura, prilozi, izjava) stoji kao natuknice ispod citirane recenice; korice, potkorice i razrada teme nisu upisani jer nisu naslovi koji se provjeravaju. Termini za engleski sazetak (Abstract, Summary) su pretpostavka za provjeru, izvor ne imenuje naslov. Izvor kaze da zavrsni rad ne mora nuzno imati empirijsko istrazivanje."
     }
   ],
   "generatedAt": "2026-07-02"

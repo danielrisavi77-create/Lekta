@@ -6670,7 +6670,8 @@
         "requireA4": false,
         "justify": true,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -6709,6 +6710,7 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "apa7"
       }
     },
@@ -6748,6 +6750,7 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "apa7"
       }
     },
@@ -7209,7 +7212,8 @@
         "requireA4": true,
         "justify": true,
         "requireToc": false,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "requiredSections": []
       }
     },
     {
@@ -7246,7 +7250,8 @@
         "requireA4": true,
         "justify": true,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -27337,6 +27342,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "harvard"
       }
     },
@@ -31442,7 +31448,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-13T00:03:30.902Z",
-  "generatedFromCommit": null,
+  "generatedAt": "2026-12-19T22:34:22.716Z",
+  "generatedFromCommit": "63b149f4faaf595fae42694716185bc95d74566f",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

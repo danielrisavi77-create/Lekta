@@ -177,6 +177,78 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Odvojen unos od tablice (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno."
+    },
+    {
+      "ruleId": "unidu-povijest-zavrsni--required-sections",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "required-sections",
+      "value": [
+        {
+          "key": "authorshipStatement",
+          "label": "Izjava o autorstvu rada",
+          "terms": [
+            "Izjava o autorstvu rada",
+            "Izjava o autorstvu"
+          ]
+        },
+        {
+          "key": "toc",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "intro",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "conclusion",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "abstractHr",
+          "label": "Sažetak",
+          "terms": [
+            "Sažetak"
+          ]
+        },
+        {
+          "key": "abstractEn",
+          "label": "Sažetak na engleskom jeziku (Summary)",
+          "terms": [
+            "Summary"
+          ]
+        },
+        {
+          "key": "references",
+          "label": "Popis literature",
+          "terms": [
+            "Popis literature"
+          ]
+        }
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi zavrsnog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-povijest-upute",
+      "sourcePage": "Sadrzaj i struktura rada, t. 1 (str. 1-2)",
+      "quote": "Završni rad treba sadržavati:",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Popis ispod recenice: omot (tvrdi uvez) i vanjska naslovna stranica, unutrasnja naslovna stranica na hrvatskom, unutrasnja naslovna stranica na engleskom, izjava o autorstvu rada, sadrzaj, uvod, tekst podijeljen u poglavlja i potpoglavlja, zakljucak, sazetak na hrvatskom s kljucnim rijecima, sazetak na engleskom s kljucnim rijecima, popis literature. Omot, naslovne stranice i tekst nisu upisani jer nisu naslovi koji se provjeravaju. Naslov engleskog sazetka u izvoru je 'Summary' (primjer sadrzaja, str. 4)."
     }
   ],
   "generatedAt": "2026-07-02"

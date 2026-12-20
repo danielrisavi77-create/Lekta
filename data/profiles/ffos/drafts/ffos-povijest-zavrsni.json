@@ -287,6 +287,38 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika."
+    },
+    {
+      "ruleId": "ffos-povijest-zavrsni--required-sections",
+      "modality": "obligation",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "required-sections",
+      "value": [
+        "Naslovnica",
+        "Izjava o akademskoj čestitosti",
+        "Sažetak",
+        "Ključne riječi",
+        "Sadržaj",
+        "Uvod",
+        "Glavni dio rada",
+        "Zaključak",
+        "Popis literature",
+        "Prilozi"
+      ],
+      "category": "structure",
+      "label": "Obvezne cjeline završnog rada",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "ffos-pravilnik-radovi-2025",
+      "sourcePage": "PDF str. 10, Prilog 1, I. Osnovne cjeline završnog rada",
+      "quote": "Ostale cjeline završnog rada treba poredati kako slijedi:",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Citat je uvodna rečenica popisa, stavke su zasebni odlomci. Prilozi su uvjetni (\"ukoliko ih ima\"); naslovnica je navedena u odlomku prije popisa."
     }
   ],
   "generatedAt": "2026-08-24"

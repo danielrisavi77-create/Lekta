@@ -58,6 +58,31 @@
       "reviewedBy": null,
       "verifiedHash": "44af74211685ce80f7b1a2210c9a0da8395cd163c77594c41bd21cb406734d01",
       "note": "Primjena preporuke je zaustavljena dok se ne potvrdi snimka koja odgovara otisku izvora."
+    },
+    {
+      "ruleId": "unizd-filozofija-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Sažetak",
+        "Ključne riječi",
+        "Uvod",
+        "Razrada teme (poglavlja i podpoglavlja)",
+        "Zaključak",
+        "Literatura"
+      ],
+      "category": "structure",
+      "label": "Obvezne cjeline diplomskog rada (preporuka Stručnog vijeća)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-filozofija-preporuke-diplomski",
+      "sourcePage": "Preporuke Stručnog vijeća (diplomski), odlomak o cjelinama rada",
+      "quote": "Sažetak nije prevedni zaključak. U sažetku se donosi ukratko cilj, metodologija i rezultat rada. Uvod, razrada teme (poglavlja i podpoglavlja), zaključak, literatura.",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
     }
   ]
 }

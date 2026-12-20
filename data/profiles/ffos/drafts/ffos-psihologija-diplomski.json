@@ -259,6 +259,38 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Dokument iz 2015.; Pravilnik 2025 stil prepušta struci odnosno mentoru (nije izravno proturječje), ali je izdanje APA staro. Citat prepisan s renderiranog PDF-a; provjeriti doslovnost; izvor navodi APA 6. izdanje; motor nema token za APA 6, TUMACENJE kao apa7 jer dijele autor-godina oblik u tekstu; vlasnik odlucuje."
+    },
+    {
+      "ruleId": "ffos-psihologija-diplomski--required-sections",
+      "modality": "obligation",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "required-sections",
+      "value": [
+        "Naslovnica",
+        "Izjava o akademskoj čestitosti",
+        "Sažetak",
+        "Ključne riječi",
+        "Sadržaj",
+        "Uvod",
+        "Glavni dio rada",
+        "Zaključak",
+        "Popis literature",
+        "Prilozi"
+      ],
+      "category": "structure",
+      "label": "Obvezne cjeline diplomskog rada",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "ffos-pravilnik-radovi-2025",
+      "sourcePage": "PDF str. 12, Prilog 3, I. Osnovne cjeline diplomskog rada",
+      "quote": "Ostale cjeline diplomskog rada treba poredati kako slijedi:",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Pravilnik je fakultetski akt koji vrijedi i za Psihologiju (Prilog 5); odsjecni popis elemenata (2015) se razlikuje, vidi izvještaj. Citat je uvodna rečenica popisa; prilozi su uvjetni."
     }
   ]
 }
