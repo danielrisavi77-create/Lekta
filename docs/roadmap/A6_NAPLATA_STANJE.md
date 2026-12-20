@@ -25,12 +25,14 @@ Usklađenost prikaza i kataloga cuvaju `tests/pricing-window-sync.test.ts`,
 
 Uz to `pass_semestralni` 14,99 € (6 seminarskih slotova, 180 dana) i Expert od 29,99 €.
 
-## Raskorak koji treba odluku
+## Ductura i cijene
 
-Ductura (institution_front_web_chrome) navodi raspon **5,99 do 29,99 €**. Lektin vazeci
-katalog je **3,99 do 24,99 €** za Repair i **12,99 do 39,99 €** za Final Pass. Ductura
-raspon se ne poklapa ni s jednim Lektinim paketom. Ne mijenjati nijednu stranu dok vlasnik
-ne odluci koji cjenik vrijedi (T23); formalna mjerodavnost za Lektine cijene ostaje Lektina.
+Ductura ne nosi vlastiti cjenik: naplatu u Ducturi odreduje fakultet (institucijski
+dogovor), pa Ductura cijene ne implementira (vlasnik, 2026-12-20). Raspon 5,99 do 29,99 €
+koji se pojavljivao u Ducturi nije cjenik i ne trazi uskladivanje s Lektom.
+
+Lektin cjenik vrijedi samo za izravnu prodaju studentima kroz Lektu. Odluka o njemu (T23)
+postaje bitna tek kad se ukljuci naplata u Lekti.
 
 ## Je li naplata ziva
 
@@ -48,7 +50,7 @@ Nije. Kod je vecinom gotov, ali je iskljucen:
 |---|---|
 | Pravni subjekt, OIB, Stripe racun za isplatu, DPA | T48 |
 | Domena i e-posta | T49 |
-| Konacni cjenik i uskladjenje s Ducturom | T23 |
+| Konacni cjenik za izravnu prodaju u Lekti (tek pri ukljucenju naplate) | T23 |
 | Kraj bete i opseg lansiranja | T50, T44 |
 | `supabase db push`, deploy funkcija i tajne | vlasnik |
 
