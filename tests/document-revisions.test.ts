@@ -81,11 +81,13 @@ describe('povezivanje verzija', () => {
     expect(linkVerdict(a, b)).not.toBe('same');
   });
 
-  it('bez naslova i autora, gotovo identican skup od barem tri poglavlja je isti rad (verzija nakon popravka)', () => {
+  it('bez naslova i autora, jedno razlikovno poglavlje uz genericka trazi potvrdu (odluka vlasnika 2026-12-19)', () => {
+    // Uvod, Rasprava i Zakljucak dijele gotovo svi radovi, pa uz samo jedno razlikovno poglavlje dva razlicita rada
+    // ne smiju se spojiti sama (L2, Ducturin Codex ispravak). Za 'same' bez metapodataka trebaju barem tri razlikovna.
     const h = [{ level: 1, text: '1. Uvod' }, { level: 1, text: '2. Politicki sustav' }, { level: 1, text: '3. Rasprava' }, { level: 1, text: '4. Zakljucak' }];
     const a = documentFingerprintFromResult(rezultat({ title: '', author: '', headings: h }));
     const b = documentFingerprintFromResult(rezultat({ title: '', author: '', headings: h }));
-    expect(linkVerdict(a, b)).toBe('same');
+    expect(linkVerdict(a, b)).toBe('weak');
     // Dva poglavlja nisu dovoljna, ma koliko jednaka bila.
     const c = documentFingerprintFromResult(rezultat({ title: '', author: '', headings: h.slice(0, 2) }));
     const d = documentFingerprintFromResult(rezultat({ title: '', author: '', headings: h.slice(0, 2) }));
