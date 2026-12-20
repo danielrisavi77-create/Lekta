@@ -5,6 +5,13 @@ const REPORT_WORK_TYPE: Record<string, ReportWorkType> = {
   doctoral: 'doktorski', article: 'zavrsni', project: 'zavrsni',
 };
 
+/** Poznata vrsta rada (naplatna ili interna oznaka) ili `null`; nikad zadana vrijednost. */
+export function reportWorkTypeOrNull(workType: unknown): ReportWorkType | null {
+  if (typeof workType !== 'string') return null;
+  if (isReportWorkType(workType)) return workType;
+  return Object.prototype.hasOwnProperty.call(REPORT_WORK_TYPE, workType) ? REPORT_WORK_TYPE[workType] : null;
+}
+
 export function toReportWorkType(workType: string): ReportWorkType {
-  return isReportWorkType(workType) ? workType : (REPORT_WORK_TYPE[workType] ?? 'zavrsni');
+  return reportWorkTypeOrNull(workType) ?? 'zavrsni';
 }
