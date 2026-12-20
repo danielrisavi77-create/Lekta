@@ -1416,7 +1416,7 @@ vrijednoscu `custom`, koja po definiciji nema strojni potpis.
 - **Brzi sloj (bez Pythona, bez PDF-ova), u tvrdom gateu:** `tests/scored-value-drift.test.ts`
   (tvrdnja vs. bodovana vrijednost, ratchet, negativne kontrole) i `tests/claim-fields.test.ts`
   (modalitet i opseg, vokabular, ugovor strojnog upisa, ratchet).
-- **Spori sloj:** `.github/workflows/rule-claims.yml`. Python 3.12 + PyMuPDF; prvo se dokazuje da
+- **Spori sloj:** `.github/workflows/rule-claims.yml`. Python 3.12 + pdfplumber; prvo se dokazuje da
   izvod GRIZE (`verify:claims:selftest`), pa tek onda da podaci prolaze. Obrnut redoslijed daje
   zeleno i kad je izvod prazan. Zatim drift guard nad `claim-modality-proposals.json` i
   `scored-quote-audit.json`, isti obrazac kao `tests/repair-recipe.test.ts`.

@@ -8,7 +8,7 @@ izvori preskoceni (found:false) umjesto da se nagadaju vrijednosti.
 ## A. Skenirani izvori u repozitoriju - RIJESENO (OCR odradjen 2026-07-02)
 
 OCR lanac je instaliran i skenirani in-repo izvori su OCR-ani skriptom
-`python scripts/ocr_pdf.py <pdf>` (PyMuPDF rasterizacija 300 DPI + tesseract hrv+eng;
+`python scripts/ocr_pdf.py <pdf>` (pdfplumber/pypdfium2 rasterizacija 300 DPI + tesseract hrv+eng;
 ne treba ocrmypdf ni Ghostscript). Kvaliteta hrvatskog OCR-a je vrlo visoka (cista
 dijakritika). VAZAN nalaz: vecina ovih PDF-ova NIJE bila skenirana - imali su tekstualni
 sloj, a prosla ih je sesija krivo oznacila skeniranima jer `pdftotext` uopce nije mogao
@@ -49,7 +49,7 @@ Nije u repozitoriju (treba re-harvest PA OCR):
 Instalirano u ovoj sesiji:
 1. Tesseract 5.4.0: `winget install --id UB-Mannheim.TesseractOCR --source winget` (user-vidljivo na `C:\Program Files\Tesseract-OCR`).
 2. `hrv.traineddata` + `eng.traineddata` (tessdata_best) u `%LOCALAPPDATA%\tessdata` (postavi `TESSDATA_PREFIX` ili ostavi da skripta sama nadje).
-3. PyMuPDF: `pip install --user pymupdf` (rasterizator; zamjenjuje Ghostscript+ocrmypdf).
+3. pdfplumber: `pip install --user pdfplumber==0.11.10 pdfminer.six==20260107` (povlaci pypdfium2, rasterizator; zamjenjuje Ghostscript+ocrmypdf).
 
 Preporuceni put (bez ocrmypdf/Ghostscript):
 

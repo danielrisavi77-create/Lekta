@@ -11,7 +11,7 @@ Izlaz (artifacts/ je gitignoriran):
   artifacts/title-harvest/official/scan/index.json
 
 Deterministicki, bez mreze. Pokretanje: python scripts/title-pages/scan_sources.py
-Zahtijeva PyMuPDF (pip install --user pymupdf); obrazac iz scripts/ocr_pdf.py.
+Zahtijeva pdfplumber (pip install --user pdfplumber==0.11.10); vidi scripts/lib/pdf_text.py.
 """
 import json
 import re
@@ -19,12 +19,9 @@ import sys
 import unicodedata
 from pathlib import Path
 
-try:
-    import fitz  # PyMuPDF
-except ImportError:
-    sys.exit("PyMuPDF nije instaliran: pip install --user pymupdf")
-
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "scripts" / "lib"))
+from pdf_text import open_pdf  # noqa: E402  (pdfplumber, MIT)
 OUT_DIR = ROOT / "artifacts" / "title-harvest" / "official" / "scan"
 
 KEYWORDS = ("naslovnic", "naslovna stranica", "naslovnoj stranici", "korice", "koricama",
@@ -42,24 +39,14 @@ def plain(text):
 def page_spans(page):
     """Kompaktan dump linija stranice: tekst + dominantan font/velicina/bold po liniji."""
     out = []
-    data = page.get_text("dict")
-    for block in data.get("blocks", []):
-        for line in block.get("lines", []):
-            spans = line.get("spans", [])
-            if not spans:
-                continue
-            text = "".join(s.get("text", "") for s in spans).strip()
-            if not text:
-                continue
-            main = max(spans, key=lambda s: len(s.get("text", "")))
-            font = main.get("font", "")
-            out.append({
-                "text": text[:300],
-                "font": font,
-                "sizePt": round(main.get("size", 0) * 2) / 2,
-                "bold": bool(main.get("flags", 0) & 16) or "bold" in font.lower(),
-                "y": round(line.get("bbox", [0, 0, 0, 0])[1], 1),
-            })
+    for line in page.get_lines():
+        out.append({
+            "text": line["text"][:300],
+            "font": line["font"],
+            "sizePt": round(line["size"] * 2) / 2,
+            "bold": line["bold"],
+            "y": round(line["bbox"][1], 1),
+        })
     return out
 
 
@@ -76,7 +63,7 @@ def looks_like_template(page, text_plain, spans):
 def scan_pdf(path):
     """Vrati (pogodjene stranice, ukupno stranica) ili None ako PDF ne moze otvoriti."""
     try:
-        doc = fitz.open(path)
+        doc = open_pdf(path)
     except Exception as exc:  # noqa: BLE001 - snapshotovi znaju biti osteceni
         return None, f"open-failed: {exc}"
     hits = []
@@ -84,8 +71,8 @@ def scan_pdf(path):
         for idx in range(doc.page_count):
             try:
                 page = doc[idx]
-                raw = page.get_text("text")
-            except Exception as exc:  # noqa: BLE001 - poznati fitz crashevi po stranici
+                raw = page.get_text()
+            except Exception as exc:  # noqa: BLE001 - poznati crashevi parsera po stranici
                 hits.append({"page": idx + 1, "error": f"page-failed: {exc}"})
                 continue
             tp = plain(raw)

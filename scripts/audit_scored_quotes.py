@@ -456,7 +456,7 @@ def doc97_text(path: str) -> str:
 
 
 # Skenirani sluzbeni PDF nema tekstualni sloj, pa je do 2026-08-23 nosio 141 bodovano pravilo koje
-# revizija UOPCE nije gledala. Uz PDF stoji `<ime>-ocr.txt`, izlaz `scripts/ocr_pdf.py` (PyMuPDF na
+# revizija UOPCE nije gledala. Uz PDF stoji `<ime>-ocr.txt`, izlaz `scripts/ocr_pdf.py` (pdfplumber/pypdfium2 na
 # 300 DPI + tesseract hrv+eng). Datoteka se commita: time revizija daje isti ishod i na stroju bez
 # tesseracta, a i ne placa OCR pri svakom pokretanju.
 #

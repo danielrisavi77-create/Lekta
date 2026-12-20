@@ -12,10 +12,14 @@ from lib import read_jsonl, write_jsonl  # noqa: E402
 
 
 def pdf_text(path: Path) -> str:
-    import fitz
+    import pdfplumber
 
-    with fitz.open(path) as document:
-        return "\n".join(page.get_text() for page in document)
+    # pdfplumber/pdfminer.six (MIT) umjesto PyMuPDF-a (AGPL-3.0), issue #210.
+    # Iste postavke kao scripts/lib/pdf_text.py (izmjereno: znakovna podudarnost s PyMuPDF-om 99,9 % umjesto 99,1 %).
+    with pdfplumber.open(path) as document:
+        return "\n".join(
+            (page.extract_text(x_tolerance=1.5, use_text_flow=True) or "") for page in document.pages
+        )
 
 
 def docx_text(path: Path) -> str:

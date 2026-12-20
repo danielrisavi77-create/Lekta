@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """OCR fallback za skenirane sluzbene PDF-ove (kad ocrmypdf nije dostupan).
 
-Rasterizira svaku stranicu PyMuPDF-om (300 DPI) i pusta tesseract (hrv+eng) po
+Rasterizira svaku stranicu pdfplumberom/pypdfium2 (300 DPI, MIT/Apache-2.0) i pusta tesseract (hrv+eng) po
 stranici. Cist Python + tesseract binarij; ne treba Ghostscript ni ocrmypdf.
 Skenirani izvor bez tekstualnog sloja ovime dobije .txt koji covjek/agent cita da
 izvuce DOSLOVNE citate pravila (isti standard grep-provjere kao ostali izvori).
 
 Ovisnosti:
-  pip install --user pymupdf
+  pip install --user pdfplumber==0.11.10 pdfminer.six==20260107
   tesseract na PATH-u ili na standardnoj Windows putanji; hrv.traineddata u
   TESSDATA_PREFIX (npr. C:/Users/<user>/AppData/Local/tessdata).
 
@@ -21,11 +21,8 @@ import shutil
 import subprocess
 import tempfile
 
-try:
-    import fitz  # PyMuPDF
-except ImportError:
-    sys.stderr.write("Nedostaje PyMuPDF. Instaliraj: pip install --user pymupdf\n")
-    sys.exit(2)
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "lib"))
+from pdf_text import open_pdf  # noqa: E402  (pdfplumber, MIT; vidi scripts/lib/pdf_text.py)
 
 
 def find_tesseract():
@@ -70,13 +67,12 @@ def main():
         if os.path.exists(os.path.join(default_td, "hrv.traineddata")):
             os.environ["TESSDATA_PREFIX"] = default_td
 
-    doc = fitz.open(pdf)
+    doc = open_pdf(pdf)
     parts = []
     with tempfile.TemporaryDirectory() as td:
         for idx in range(doc.page_count):
-            pix = doc[idx].get_pixmap(dpi=dpi)
             png = os.path.join(td, f"p{idx+1}.png")
-            pix.save(png)
+            doc[idx].render_png(png, dpi)
             r = subprocess.run(
                 [tess, png, "stdout", "-l", lang, "--psm", "3"],
                 capture_output=True, text=True, encoding="utf-8",

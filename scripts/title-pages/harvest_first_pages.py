@@ -3,7 +3,7 @@
 
 Ulaz: data/profiles/verified-profiles.json -> fieldValidation.publicSources[]
 (PID + repository + level, vec potvrdjeni pri ranijem harvestu). Za svaku
-(unitId, level) celiju dohvaca do --per-cell PDF-ova, PyMuPDF-om izvlaci linije
+(unitId, level) celiju dohvaca do --per-cell PDF-ova, pdfplumberom izvlaci linije
 prve stranice (tekst, font, velicina, bold, poravnanje, yRel), heuristicki
 klasificira uloge i REDIGIRA osobne podatke PRIJE zapisa:
 redactedText ostaje samo za university/faculty/study/worktype/placeyear;
@@ -35,15 +35,14 @@ from datetime import date
 from pathlib import Path
 
 try:
-    import fitz  # PyMuPDF
-except ImportError:
-    sys.exit("PyMuPDF nije instaliran: pip install --user pymupdf")
-try:
     import requests
 except ImportError:
     sys.exit("requests nije instaliran: pip install --user requests")
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "scripts" / "lib"))
+from pdf_text import open_pdf  # noqa: E402  (pdfplumber, MIT)
+
 EVIDENCE_DIR = ROOT / "data" / "title-pages" / "evidence"
 STATE_PATH = ROOT / "artifacts" / "title-harvest" / "state.json"
 PNG_DIR = ROOT / "artifacts" / "title-harvest" / "png"
@@ -103,40 +102,35 @@ def normalize_font(name):
     return n or "?"
 
 
-def is_bold(span):
-    return bool(span.get("flags", 0) & 16) or "bold" in (span.get("font", "").lower())
+def is_bold(line):
+    return bool(line.get("bold"))
 
 
 def page_lines(page):
     """Linije stranice: tekst + dominantna tipografija + geometrija."""
     out = []
-    pw = page.rect.width or 1
-    ph = page.rect.height or 1
-    for block in page.get_text("dict").get("blocks", []):
-        for line in block.get("lines", []):
-            spans = [s for s in line.get("spans", []) if s.get("text", "").strip()]
-            if not spans:
-                continue
-            text = " ".join(s["text"].strip() for s in spans).strip()
-            main = max(spans, key=lambda s: len(s.get("text", "")))
-            x0, y0, x1, _ = line.get("bbox", (0, 0, 0, 0))
-            center = (x0 + x1) / 2
-            if abs(center - pw / 2) <= 0.05 * pw:
-                align = "center"
-            elif center < pw / 2:
-                align = "left"
-            else:
-                align = "right"
-            letters = [c for c in text if c.isalpha()]
-            out.append({
-                "text": text,
-                "font": normalize_font(main.get("font", "")),
-                "sizePt": round(main.get("size", 0) * 2) / 2,
-                "bold": is_bold(main),
-                "uppercase": bool(letters) and text == text.upper(),
-                "align": align,
-                "yRel": round(y0 / ph, 3),
-            })
+    pw = page.width or 1
+    ph = page.height or 1
+    for line in page.get_lines():
+        text = line["text"]
+        x0, y0, x1, _ = line["bbox"]
+        center = (x0 + x1) / 2
+        if abs(center - pw / 2) <= 0.05 * pw:
+            align = "center"
+        elif center < pw / 2:
+            align = "left"
+        else:
+            align = "right"
+        letters = [c for c in text if c.isalpha()]
+        out.append({
+            "text": text,
+            "font": normalize_font(line["font"]),
+            "sizePt": round(line["size"] * 2) / 2,
+            "bold": is_bold(line),
+            "uppercase": bool(letters) and text == text.upper(),
+            "align": align,
+            "yRel": round(y0 / ph, 3),
+        })
     out.sort(key=lambda l: l["yRel"])
     return out, {"w": round(pw, 1), "h": round(ph, 1)}
 
@@ -378,9 +372,9 @@ def main():
             print(f"  FAIL {pid} ({repo}): {reason}")
             continue
         try:
-            doc = fitz.open(stream=data, filetype="pdf")
+            doc = open_pdf(data)
         except Exception as exc:  # noqa: BLE001
-            state[pid] = {"status": "fail", "reason": f"fitz-open: {exc}", "unitId": unit_id}
+            state[pid] = {"status": "fail", "reason": f"pdf-open: {exc}", "unitId": unit_id}
             save_state()
             continue
         try:
@@ -400,8 +394,7 @@ def main():
             level_ok = detected_level_matches(lines, level)
             if args.png:
                 try:
-                    pix = doc[page_index].get_pixmap(dpi=120)
-                    pix.save(str(PNG_DIR / f"{pid.replace(':', '_')}.png"))
+                    doc[page_index].render_png(str(PNG_DIR / f"{pid.replace(':', '_')}.png"), 120)
                 except Exception:  # noqa: BLE001
                     pass
             sample = {
