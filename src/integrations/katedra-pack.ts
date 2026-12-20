@@ -9,6 +9,7 @@
  * i tests/katedra-pack.test.ts (drift guard), bez duplicirane logike.
  */
 import type { CatalogInstitution, VerifiedProfile } from '../profiles/profile-schema';
+import { compileEffectiveRules } from '../profiles/rule-compiler';
 
 export const KATEDRA_PACK_SCHEMA_VERSION = 1;
 
@@ -28,6 +29,9 @@ export interface KatedraPackProfile {
   wordMax?: number;
   pageMin?: number;
   pageMax?: number;
+  /** Opseg u znakovima s razmacima (rules.charMin/charMax), kad ga profil navodi tako. */
+  charMin?: number;
+  charMax?: number;
   minReferences?: number;
   font?: unknown;
   size?: unknown;
@@ -48,6 +52,8 @@ export interface KatedraPackProfile {
    * brojanje fusnota u opsegu i polozaj natpisa. Samo polja koja profil stvarno navodi.
    */
   writing?: KatedraPackWriting;
+  /** Nepotpisani nacrti iz uputa fakulteta (samo kljucevi koje potpisani sloj nema); ne boduju se. */
+  draft?: { citation?: string; wordMin?: number; wordMax?: number; pageMin?: number; pageMax?: number; charMin?: number; charMax?: number; minReferences?: number; sections?: string[]; writing?: Partial<KatedraPackWriting> };
   facts?: string[];
   manualChecks?: string[];
   submissionFacts?: string[];
@@ -149,6 +155,40 @@ export function packWriting(r: Record<string, any>): KatedraPackWriting | undefi
   return Object.keys(out).length ? (out as KatedraPackWriting) : undefined;
 }
 
+/**
+ * Nacrti pravila (status `draft`) koje jos nitko nije potpisao. Analiza ih ne cita i ne boduju se;
+ * paket ih nosi odvojeno kao `draft`, samo za kljuceve koje potpisani sloj nema, da Katedra moze
+ * pisati prema uputama fakulteta uz jasnu oznaku da pravilo nije potvrdeno.
+ */
+function packDraft(p: VerifiedProfile, signed: Record<string, unknown>): Record<string, unknown> | undefined {
+  const drafts = ((p as { ruleEntries?: Array<Record<string, unknown>> }).ruleEntries ?? []).filter((e) => e.status === 'draft');
+  if (!drafts.length) return undefined;
+  const r = compileEffectiveRules({ id: p.id, rules: {}, ruleEntries: drafts.map((e) => ({ ...e, status: 'advisory' })) } as never) as Record<string, any>;
+  const out: Record<string, unknown> = clean({
+    citation: typeof r.recommendedCitation === 'string' ? r.recommendedCitation : undefined,
+    wordMin: r.wordMin,
+    wordMax: r.wordMax,
+    pageMin: r.pageMin,
+    pageMax: r.pageMax,
+    charMin: r.charMin,
+    charMax: r.charMax,
+    minReferences: r.minReferences,
+    sections: trim((r.requiredSections ?? []).map((s: any) => s.label), 12),
+  });
+  // Opseg je jedna cjelina: ako potpisani sloj ima bilo koju granicu, nacrt opsega se ne nosi.
+  const signedScope = ['wordMin', 'wordMax', 'pageMin', 'pageMax', 'charMin', 'charMax'].some((k) => signed[k] != null);
+  for (const k of Object.keys(out)) {
+    if (signed[k] != null || (signedScope && /^(word|page|char)(Min|Max)$/.test(k))) delete out[k];
+  }
+  const writing = packWriting(r);
+  const signedWriting = (signed.writing ?? {}) as Record<string, unknown>;
+  if (writing) {
+    const rest = Object.fromEntries(Object.entries(writing).filter(([k]) => signedWriting[k] == null));
+    if (Object.keys(rest).length) out.writing = rest;
+  }
+  return Object.keys(out).length ? out : undefined;
+}
+
 function clean<T extends Record<string, unknown>>(o: T): T {
   return Object.fromEntries(
     Object.entries(o).filter(([, v]) => v !== undefined && v !== null && !(Array.isArray(v) && v.length === 0)),
@@ -168,19 +208,23 @@ export function buildKatedraPack(
   const packProfiles: KatedraPackProfile[] = profiles
     .filter((p) => PACK_STATUSES.has(p.status))
     .map((p) => {
-      const r = (p.rules ?? {}) as Record<string, any>;
-      return clean({
+      // Slozena pravila (rules + potpisani ruleEntries), isto sto analiza dobiva; nacrti ostaju inertni.
+      const r = compileEffectiveRules(p as never) as Record<string, any>;
+      const base: Record<string, unknown> = clean({
         id: p.id,
         unitId: p.unitId,
         label: p.profileLabel,
         status: p.status,
         workTypes: p.workTypes,
         verifiedAt: p.verifiedAt,
-        citation: r.recommendedCitation,
+        // Popis dopustenih stilova nije jedan stil: Katedra tada ne bira, pa ga paket ne nosi.
+        citation: typeof r.recommendedCitation === 'string' ? r.recommendedCitation : undefined,
         wordMin: r.wordMin,
         wordMax: r.wordMax,
         pageMin: r.pageMin,
         pageMax: r.pageMax,
+        charMin: r.charMin,
+        charMax: r.charMax,
         minReferences: r.minReferences,
         font: Array.isArray(r.font) ? r.font[0] : r.font,
         size: Array.isArray(r.size) ? r.size[0] : r.size,
@@ -196,7 +240,9 @@ export function buildKatedraPack(
         manualChecks: trim(r.manualChecks, 8),
         submissionFacts: trim(p.submissionFacts, 4),
         sources: trim((p.sources ?? []).map((s) => ({ t: s.title, u: s.url })), 5),
-      }) as unknown as KatedraPackProfile;
+      });
+      const draft = packDraft(p, base);
+      return (draft ? { ...base, draft } : base) as unknown as KatedraPackProfile;
     })
     .sort((a, b) => a.id.localeCompare(b.id));
 

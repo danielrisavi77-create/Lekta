@@ -152,6 +152,78 @@
       "reviewedBy": null,
       "confirmedVia": "ai-1pass-batch",
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+    },
+    {
+      "ruleId": "fsb-polimeri-seminarski--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Položaj natpisa tablice",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "fsb-upute-radovi-2021",
+      "sourcePage": "PDF str. 3",
+      "quote": "Naziv tablice piše se iznad tablice.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "fsb-polimeri-seminarski--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj natpisa slike",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "fsb-upute-radovi-2021",
+      "sourcePage": "PDF str. 3",
+      "quote": "Slike treba centrirati, naziv slike piše se ispod slike.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "fsb-polimeri-seminarski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Literaturni navod u natpisu tablice i slike",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "fsb-upute-radovi-2021",
+      "sourcePage": "PDF str. 3",
+      "quote": "Svaka tablica u natpisu mora imati naznačen literaturni navod iz kojega je preuzeta.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Isto za slike: 'Svaka slika u potpisu mora imati naznačen literaturni navod iz kojega je preuzeta.'"
+    },
+    {
+      "ruleId": "fsb-polimeri-seminarski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa internetskoj stranici",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "fsb-upute-radovi-2021",
+      "sourcePage": "PDF str. 2",
+      "quote": "(datum pristupa toj internet stranici)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: zahtjev proizlazi iz primjera navoda internetske stranice ('6. 10. 2003. (datum pristupa toj internet stranici)'), ne iz zasebne odredbe."
     }
   ]
 }

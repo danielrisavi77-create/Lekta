@@ -173,6 +173,65 @@
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
       "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
+    },
+    {
+      "ruleId": "unin-doktorski--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "scope": "whole",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Natpis tablice iznad",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unin-upute-doktorski-obrazac12",
+      "sourcePage": "odjeljak 9. Ilustracije u doktorskom radu",
+      "quote": "Brojevi i naslovi tablica nalaze se uvijek iznad tablica.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unin-doktorski--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "scope": "whole",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpis slike ispod",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unin-upute-doktorski-obrazac12",
+      "sourcePage": "odjeljak 9. Ilustracije u doktorskom radu",
+      "quote": "Brojevi i naslovi slika nalaze se uvijek ispod tablica.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor doslovno kaže 'ispod tablica' (vjerojatno tipfeler za 'ispod slika'); upisano figure: below. Provjeriti prije potpisa."
+    },
+    {
+      "ruleId": "unin-doktorski--element-sources",
+      "checkId": "element-sources",
+      "scope": "whole",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz preuzetu ilustraciju",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unin-upute-doktorski-obrazac12",
+      "sourcePage": "odjeljak 9. Ilustracije u doktorskom radu",
+      "quote": "Ako ilustracija nije izvoran doprinos autora, obavezno je navođenje izvora (ako je ilustracija već objavljena)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Vrijedi samo za ilustracije koje nisu izvoran doprinos autora; izvor se navodi neposredno ispod ilustracije."
     }
   ]
 }

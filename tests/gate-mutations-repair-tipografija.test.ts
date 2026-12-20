@@ -20,6 +20,9 @@ import { withMutants } from './helpers/source-mutant';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const ANALIZA = readFileSync(join(root, 'src/analysis/typography-structure.ts'), 'utf8').replace(/\r\n/g, '\n');
+/** DAN-1654: tekstualni detektori zive u jezgri; analiza ih uvozi, pa mutant pokriva obje datoteke. */
+const JEZGRA = readFileSync(join(root, 'src/core/typography.ts'), 'utf8').replace(/\r\n/g, '\n');
+const SPOJ = '\n/* ---- lekta-mutant-spoj ---- */\n';
 const PROVJERA = readFileSync(join(root, 'tests/helpers/visible-text-contract.ts'), 'utf8').replace(/\r\n/g, '\n');
 
 const real: TypographyContractDeps = { analyzeTypographyStructure, croatianTypographyFixer, croatianTypographyRepairableItem };
@@ -40,9 +43,26 @@ async function importCopy<T>(name: string, source: string): Promise<T> {
   }
 }
 
+/**
+ * Analiza i jezgra kao jedan tekst: mutacija pogadja uzorak gdje god zivi (i preko obje datoteke),
+ * a kopije se pisu zasebno, tako da analiza uvozi mutiranu jezgru.
+ */
+function splitMutant(mutate: (src: string) => string): { analiza: string; jezgra: string } {
+  const parts = mutate(ANALIZA + SPOJ + JEZGRA).split(SPOJ);
+  if (parts.length !== 2) throw new Error('mutacija je unistila spoj analize i jezgre');
+  return { analiza: parts[0] as string, jezgra: parts[1] as string };
+}
+
+async function analysisModule<T>(mutate: (src: string) => string, run: (m: { analyzeTypographyStructure: TypographyContractDeps['analyzeTypographyStructure'] }) => T | Promise<T>): Promise<T> {
+  const { analiza, jezgra } = splitMutant(mutate);
+  return withMutants([
+    { relative: 'src/analysis/typography-structure.ts', mutate: () => analiza },
+    { relative: 'src/core/typography.ts', mutate: () => jezgra },
+  ], run);
+}
+
 async function analysisMutant(mutate: (src: string) => string): Promise<string[]> {
-  const modul = await importCopy<{ analyzeTypographyStructure: TypographyContractDeps['analyzeTypographyStructure'] }>('typography-structure.ts', mutate(ANALIZA));
-  return typographyContractProblems({ ...real, analyzeTypographyStructure: modul.analyzeTypographyStructure });
+  return analysisModule(mutate, (modul) => typographyContractProblems({ ...real, analyzeTypographyStructure: modul.analyzeTypographyStructure }));
 }
 
 /**
@@ -51,9 +71,9 @@ async function analysisMutant(mutate: (src: string) => string): Promise<string[]
  * `tests/gate-mutations-repair-dorada2.test.ts`.
  */
 async function tokenStartMutant(): Promise<string[]> {
-  const modul = await importCopy<{ analyzeTypographyStructure: TypographyContractDeps['analyzeTypographyStructure'] }>('typography-structure.ts', replaceOnce(ANALIZA, TOKEN_START_GUARD, ''));
-  return withMutants([{ relative: 'src/repair/croatian-typography-fixer.ts', mutate: (src: string) => replaceOnce(src, FIXER_TOKEN_GUARD, '    return true;') }],
-    (m) => typographyContractProblems({ ...real, analyzeTypographyStructure: modul.analyzeTypographyStructure, croatianTypographyFixer: m.croatianTypographyFixer }));
+  return analysisModule((s) => replaceOnce(s, TOKEN_START_GUARD, ''), (modul) =>
+    withMutants([{ relative: 'src/repair/croatian-typography-fixer.ts', mutate: (src: string) => replaceOnce(src, FIXER_TOKEN_GUARD, '    return true;') }],
+      (m) => typographyContractProblems({ ...real, analyzeTypographyStructure: modul.analyzeTypographyStructure, croatianTypographyFixer: m.croatianTypographyFixer })));
 }
 
 const FIXER_TOKEN_GUARD = '    return !paragraph || !joinsFollowingToken(paragraph.xml, operation);';

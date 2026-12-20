@@ -51,6 +51,24 @@
       "verifiedHash": "e6a27b0d4bb801c459f88ea8bc729e2843714ac9e5424368f22213493ec7d240",
       "modality": "directive",
       "note": "NEBODOVANO (odluka 6): citat je samo uvodna recenica cl. 9.2 i ne nosi vrijednost; stavke popisa (naslovni list, sadrzaj, uvod, razrada teme, zakljucak, prilozi ako ih ima, zivotopis do 100 rijeci ili CV, popis literature) su u zasebnim odlomcima. Vrijedi Pravilnik 2023 (odluka vlasnika 2026-12-09)."
+    },
+    {
+      "ruleId": "adu-kazalisna-rezija-diplomski--char-count",
+      "checkId": "char-count",
+      "value": {
+        "min": 37500
+      },
+      "category": "scope",
+      "label": "Opseg pisanog diplomskog rada (najmanje 37500 znakova s razmacima)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "adu-pravilnik-krr-2023",
+      "sourcePage": "PDF str. 10, cl. 9.3.1",
+      "quote": "Kartica teksta sadrži 1500 znakova sa prazninama, što odgovara zbroju od minimalno 37500 znakova sa prazninama, ne računajući sadržaj, popis literature i priloge.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvorni oblik: minimalno 25 kartica, kartica = 1500 znakova s razmacima (izvor sam definira karticu, pa nije primijenjeno 1800). Citat iz OCR snimke (adu-pravilnik-krr-2023.snapshot-ocr.txt). Vrijedi Pravilnik 2023 prema odluci vlasnika 2026-12-09. Ne racunaju se sadrzaj, popis literature i prilozi."
     }
   ]
 }

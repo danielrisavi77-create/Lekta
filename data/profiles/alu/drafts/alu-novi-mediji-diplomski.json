@@ -68,6 +68,25 @@
       "verifiedHash": "add03721e40b03cc2d3b688a5dd7fb4f7b714a0eff47d786396bd891a550892b",
       "modality": "obligation",
       "note": "Praktican dio (izlozba, akcija, publikacija, projekcija i sl.) nije dokument koji Lekta analizira; strojno se provjerava samo pismeni dio. NEBODOVANO: pravilo ne mjeri pismeni dio nego sastav rada; nije obuhvaceno odlukom o bodovanju."
+    },
+    {
+      "ruleId": "alu-novi-mediji-diplomski--char-count",
+      "checkId": "char-count",
+      "value": {
+        "min": 18000,
+        "max": 30000
+      },
+      "category": "scope",
+      "label": "Opseg pismenog dijela (18000 do 30000 slovnih znakova)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "alu-pravilnik-diplomski-2014",
+      "sourcePage": "Članak 77. (smjer Novi mediji)",
+      "quote": "Pismeni dio iz područja Novih medija sastoji se od najmanje 18000 a najviše 30000 slovnih znakova",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor dodaje u zagradi \"do 7000 riječi, odnosno najmanje 10, a najviše 17 kartica\". Izvor ne kaže broje li se razmaci."
     }
   ]
 }

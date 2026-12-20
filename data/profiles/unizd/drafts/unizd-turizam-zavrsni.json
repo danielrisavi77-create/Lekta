@@ -229,6 +229,41 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "verifiedHash": "96d4895ec69f1dd6648ca946f324eb7032cc25ed6a3184e55ef7b5e64c7b5728"
+    },
+    {
+      "ruleId": "unizd-turizam-zavrsni--page-count",
+      "checkId": "page-count",
+      "value": {
+        "min": 35,
+        "max": 50
+      },
+      "category": "scope",
+      "label": "Opseg (35 do 50 str.)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-turizam-upute",
+      "sourcePage": "odjeljak 1.1. Izgled završnog rada",
+      "quote": "Optimalan opseg rada je izmeñu 35 i 50 stranica teksta.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet doslovno: \"Optimalan opseg\". Citat je doslovan iz tekstnog sloja PDF-a (znak ñ umjesto đ)."
+    },
+    {
+      "ruleId": "unizd-turizam-zavrsni--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor ispod preuzete tablice ili slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-turizam-upute",
+      "sourcePage": "odjeljak 1.1. Izgled završnog rada",
+      "quote": "Ukoliko je tablica, grafikon, slika ili crtež preuzet iz drugih izvora, potrebno je navesti izvor ispod istih.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Vrijedi samo za prikaze preuzete iz drugih izvora; font izvora 10 pt."
     }
   ],
   "generatedAt": "2026-07-02"
