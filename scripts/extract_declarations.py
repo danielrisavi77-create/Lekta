@@ -3,7 +3,7 @@ Izvlacenje DOSLOVNE formulacije izjave o izvornosti iz snapshotiranih PDF-ova (P
 
     python scripts/extract_declarations.py
 
-Zasto Python: PyMuPDF cita tekstualni sloj PDF-a bez OCR-a, pa dijakritika ostaje netaknuta.
+Zasto Python: pdfplumber/pdfminer.six (MIT, preko scripts/lib/pdf_text.py) cita tekstualni sloj PDF-a bez OCR-a, pa dijakritika ostaje netaknuta.
 Izmjereno: 226 od 255 snapshota ima pravi tekstualni sloj, 104 spominju izjavu, a 69 sadrzi i samu
 formulaciju u prvom licu.
 

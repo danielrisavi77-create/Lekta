@@ -1,9 +1,10 @@
-"""Integracijski test PDF puta sa stvarnim PyMuPDF-om i pdf2docx-om (pregled na #278).
+"""Integracijski test PDF puta sa stvarnim pdfplumberom i pdf2docx-om (pregled na #278).
 
 Postojeci test_pipeline.py mockira pdf_text i pdf_to_docx, pa zelena provjera ne potvrdjuje
 konverziju: upstream (PyMuPDF/pdf2docx #357) je pdf2docx 0.5.8 uz PyMuPDF >= 1.26.5 davao DOCX
 od 0 bajtova. Ovdje se nista ne mockira. PDF-ovi su sinteticki i generiraju se u testu
-PyMuPDF-om, bez ijednog stvarnog rada.
+iz sirovih bajtova (bez PyMuPDF-a, AGPL; issue #210), bez ijednog stvarnog rada.
+Napomena: pdf2docx sam povlaci PyMuPDF kao tranzitivnu ovisnost; vidi izvjesce uz #210.
 """
 from __future__ import annotations
 
@@ -32,28 +33,47 @@ extract_documents = load("extract_documents_pdf", PIPELINE / "scripts" / "extrac
 OCEKIVANO = "Lekta integracijski PDF 2026"
 
 
-def tekstni_pdf(path: Path) -> None:
-    import pymupdf
+def _pdf_iz_sadrzaja(sadrzaj: str) -> bytes:
+    """Najmanji valjani jednostranicni PDF (A4, Helvetica) iz sadrzajnog toka; bez vanjskih biblioteka."""
+    tijelo = sadrzaj.encode("latin-1")
+    objekti = [
+        b"<< /Type /Catalog /Pages 2 0 R >>",
+        b"<< /Type /Pages /Kids [3 0 R] /Count 1 >>",
+        b"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R "
+        b"/Resources << /Font << /F1 5 0 R >> >> >>",
+        b"<< /Length %d >>\nstream\n" % len(tijelo) + tijelo + b"\nendstream",
+        b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>",
+    ]
+    izlaz = bytearray(b"%PDF-1.4\n")
+    pomaci = []
+    for broj, objekt in enumerate(objekti, start=1):
+        pomaci.append(len(izlaz))
+        izlaz += b"%d 0 obj\n" % broj + objekt + b"\nendobj\n"
+    xref = len(izlaz)
+    izlaz += b"xref\n0 %d\n0000000000 65535 f \n" % (len(objekti) + 1)
+    for pomak in pomaci:
+        izlaz += b"%010d 00000 n \n" % pomak
+    izlaz += b"trailer\n<< /Size %d /Root 1 0 R >>\nstartxref\n%d\n%%%%EOF\n" % (len(objekti) + 1, xref)
+    return bytes(izlaz)
 
-    with pymupdf.open() as document:
-        page = document.new_page()
-        page.insert_text((72, 72), OCEKIVANO, fontsize=12)
-        page.insert_text((72, 100), "Drugi redak sinteticke stranice.", fontsize=12)
-        # Okvir i crta: pdf2docx tada prolazi i kroz obradu oblika (upstream #357 je padao u Rect.get_area).
-        page.draw_rect(pymupdf.Rect(72, 120, 300, 200), color=(0, 0, 0), fill=(0.8, 0.8, 0.8))
-        page.draw_line((72, 220), (400, 220))
-        page.insert_text((80, 160), "Tekst u okviru", fontsize=11)
-        document.save(path)
+
+def tekstni_pdf(path: Path) -> None:
+    # Okvir i crta: pdf2docx tada prolazi i kroz obradu oblika (upstream #357 je padao u Rect.get_area).
+    # Koordinate PDF-a idu od donjeg ruba (A4 visina 842 pt).
+    sadrzaj = "\n".join([
+        f"BT /F1 12 Tf 72 770 Td ({OCEKIVANO}) Tj ET",
+        "BT /F1 12 Tf 72 742 Td (Drugi redak sinteticke stranice.) Tj ET",
+        "0.8 g 72 642 228 80 re f",
+        "0 G 72 642 228 80 re S",
+        "72 622 m 400 622 l S",
+        "0 g BT /F1 11 Tf 80 682 Td (Tekst u okviru) Tj ET",
+    ])
+    path.write_bytes(_pdf_iz_sadrzaja(sadrzaj))
 
 
 def pdf_bez_tekstnog_sloja(path: Path) -> None:
     """Stranica samo s vektorskim crtezom: kao skenirani rad bez OCR sloja."""
-    import pymupdf
-
-    with pymupdf.open() as document:
-        page = document.new_page()
-        page.draw_rect(pymupdf.Rect(72, 72, 300, 200), color=(0, 0, 0), fill=(0.5, 0.5, 0.5))
-        document.save(path)
+    path.write_bytes(_pdf_iz_sadrzaja("0.5 g 72 642 228 128 re f\n0 G 72 642 228 128 re S"))
 
 
 class PdfIntegrationTests(unittest.TestCase):

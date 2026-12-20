@@ -52,7 +52,7 @@ u inline `style`, klase i vanjski CSS, `opacity:0`, DOCX teme i uvjetno oblikova
 
 Skenirani PDF ima lokalno proizveden pratitelj `.snapshot-ocr.txt`. Prvi redak je
 `# snapshotHash: <sha256 snimke>`, drugi `# ocrTextHash: <sha256 tijela>` (tijelo s
-LF zavrsecima). Lokalni preduvjeti su tesseract 5.4, hrv/eng tessdata i PyMuPDF;
+LF zavrsecima). Lokalni preduvjeti su tesseract 5.4, hrv/eng tessdata i pdfplumber (pypdfium2);
 `scripts/ocr-snapshot.mjs` poziva `scripts/ocr_pdf.py`. OCR se ne pokrece u CI-ju.
 
 Strojni OCR je pomocni tekst, ne dokaz: zaglavlje veze pratitelja uz PDF, ali ne
