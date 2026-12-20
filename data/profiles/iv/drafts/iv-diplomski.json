@@ -280,6 +280,82 @@
       "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null
+    },
+    {
+      "ruleId": "iv-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 250,
+        "enMax": 250,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Opseg sažetka i summaryja",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "iv-pravilnik-2025",
+      "sourcePage": "t. 6 Sadržaj po poglavljima, Sažetak i Summary (str. 4)",
+      "quote": "Opseg: 200–250 riječi.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi i donju granicu 200 riječi (shema je ne podržava); naslov odjeljka je \"SAŽETAK I SUMMARY\""
+    },
+    {
+      "ruleId": "iv-diplomski--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Ključne riječi",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "iv-pravilnik-2025",
+      "sourcePage": "t. 6 Sadržaj po poglavljima, Sažetak i Summary (str. 4)",
+      "quote": "Nakon sažetka navodi se 3 do 5 ključnih riječi",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "iv-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Naslov tablice iznad, naslov slike ispod",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "iv-pravilnik-2025",
+      "sourcePage": "t. 4 Tablice, slike i grafikoni (str. 3)",
+      "quote": "tablice iznad centrirano, a slike ispod centrirano (font 10 pt)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "iv-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor ispod preuzetog prikaza",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "iv-pravilnik-2025",
+      "sourcePage": "t. 4 Tablice, slike i grafikoni (str. 3)",
+      "quote": "Ako je tablica, grafikon ili slika preuzeta iz drugih izvora, potrebno je navesti izvor ispod prikaza (font 10 pt).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor za vlastiti prikaz traži izvor \"Autor\""
     }
   ],
   "generatedAt": "2026-07-17"

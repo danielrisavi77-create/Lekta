@@ -129,6 +129,79 @@
       "verifiedHash": "67f0a554a61bddab2cb84b995bc98d468731cb041ac7ca70894c7e00d102ac1d",
       "autoFixable": true,
       "fixerId": "margins-fixer"
+    },
+    {
+      "ruleId": "unizd-hispanistika-diplomski--char-count",
+      "checkId": "char-count",
+      "value": {
+        "min": 72000
+      },
+      "category": "scope",
+      "label": "Najmanji opseg rada (40 kartica)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-hispanistika-upute-2022",
+      "sourcePage": "Odjeljak 1, članak 11.",
+      "quote": "Opseg diplomskog rada iznosi minimalno 40 kartica teksta (kartica = 1800 znakova s razmacima;",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; izvorni oblik: minimalno 40 kartica (kartica = 1800 znakova s razmacima); izvor se odnosi na diplomski studij hispanistike (opci smjer)"
+    },
+    {
+      "ruleId": "unizd-hispanistika-diplomski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "URL i datum pristupa elektronickom izdanju",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-hispanistika-upute-2022",
+      "sourcePage": "Odjeljak 2.1.1 Bibliografija",
+      "quote": "Za sva elektronička izdanja potrebno je navesti URL i datum posljednjeg pristupa domeni.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-hispanistika-diplomski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Broj stranice uz citat",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-hispanistika-upute-2022",
+      "sourcePage": "Odjeljak 2.2 Navođenje u tekstu, Citati",
+      "quote": "Bibliografsku referencu navesti nakon citata (Prezime autora godina: broj stranice), prije točke.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; odnosi se na citate"
+    },
+    {
+      "ruleId": "unizd-hispanistika-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Sadržaj (automatski, TOC)",
+        "Uvod",
+        "Teorijski okvir i metodologija",
+        "Razrada teme",
+        "Zaključak",
+        "Bibliografija"
+      ],
+      "category": "structure",
+      "label": "Struktura diplomskog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-hispanistika-upute-2022",
+      "sourcePage": "Odjeljak 2.1 Struktura diplomskog rada",
+      "quote": "Diplomski rad treba imati automatski sadržaj (Table of Contents, TOC), uvod, teorijski okvir i metodologiju, razradu teme, zaključak, bibliografiju i, prema potrebi, priloge.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; modalitet izvora: 'treba imati'; Prilozi izostavljeni jer su 'prema potrebi'"
     }
   ]
 }

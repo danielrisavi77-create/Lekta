@@ -215,6 +215,113 @@
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
       "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6)."
+    },
+    {
+      "ruleId": "unizd-francuski-seminarski--char-count",
+      "checkId": "char-count",
+      "value": {
+        "min": 18000,
+        "max": 27000
+      },
+      "category": "scope",
+      "label": "Opseg rada (10 do 15 kartica)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-francuski-upute-seminarski-2023",
+      "sourcePage": "Odjeljak 3 Tehničke upute za izradu rada",
+      "quote": "rad ne bi smio biti kraći od 10 niti veći od 15 kartica teksta (jedna kartica iznosi u pravilu 30 redaka po 60 znakova, odnosno 1800 znakova)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; modalitet izvora: 'okvirne granice', 'ne bi smio'; izvorni oblik: 10 do 15 kartica (1 kartica = 1800 znakova); posebne naputke moze predloziti mentor"
+    },
+    {
+      "ruleId": "unizd-francuski-seminarski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 350
+      },
+      "category": "scope",
+      "label": "Duljina sazetka",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-francuski-upute-seminarski-2023",
+      "sourcePage": "Odjeljak 2 Dijelovi seminarskog rada",
+      "quote": "Na početku (ili na kraju) rada piše se sažetak, odnosno u par rečenica (do 350 riječi) ukratko prikazan sadržaj seminarskog rada.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; granica 350 rijeci navedena je za sazetak bez obzira na jezik (hrvatski i/ili francuski, eventualno engleski, po dogovoru s nastavnikom); upisano samo kao hrMax"
+    },
+    {
+      "ruleId": "unizd-francuski-seminarski--keywords",
+      "checkId": "keywords",
+      "value": {
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Broj kljucnih rijeci",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-francuski-upute-seminarski-2023",
+      "sourcePage": "Odjeljak 2 Dijelovi seminarskog rada",
+      "quote": "a na kraju se mogu navesti i ključne riječi rada (do 5 riječi)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; modalitet izvora: 'mogu navesti'"
+    },
+    {
+      "ruleId": "unizd-francuski-seminarski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa mreznom izvoru",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-francuski-upute-seminarski-2023",
+      "sourcePage": "Odjeljak 2 Navođenje izvora unutar teksta",
+      "quote": "navedete sve izvore koje ste koristili za izradu seminara (uključujući i sve konzultirane internetske stranice s navedenim datumom pristupa)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-francuski-seminarski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Stranica uz citat ili preuzetu misao",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-francuski-upute-seminarski-2023",
+      "sourcePage": "Odjeljak 2 Navođenje izvora unutar teksta",
+      "quote": "Svaku preuzetu ideju, misao, citat potrebno je potkrijepiti podacima o autoru, godinom nastanka djela iz kojeg se preuzima citat i stranicom (npr. Martinet 1967 : 34).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-francuski-seminarski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Uvod",
+        "Razrada problema",
+        "Zaključak"
+      ],
+      "category": "structure",
+      "label": "Osnovni dijelovi seminarskog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-francuski-upute-seminarski-2023",
+      "sourcePage": "Odjeljak 2 Dijelovi seminarskog rada",
+      "quote": "Sadržajno se u cjelini teksta moraju razlikovati osnovni dijelovi: uvod, razrada problema i zaključak.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; izvor: 'Oni ne moraju biti doslovno tako naslovljeni', dijelovi se moraju razlikovati tematski, metodoloski i stilski"
     }
   ],
   "generatedAt": "2026-12-09"

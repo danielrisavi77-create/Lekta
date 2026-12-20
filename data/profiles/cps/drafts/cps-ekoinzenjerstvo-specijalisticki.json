@@ -51,6 +51,48 @@
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "human",
       "note": "Izvor je star (naslovnica 2005., metapodaci PDF-a 2009.); druga inacica s FKIT-a (spec_studij) vraca 403 pa se ne moze utvrditi je li noviji dokument; bodovano jer je ovo jedini dohvatljiv izvor. Samo studij Ekoinzenjerstvo. Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
+    },
+    {
+      "ruleId": "cps-ekoinzenjerstvo-specijalisticki--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 250
+      },
+      "category": "scope",
+      "label": "Najveća duljina sažetka (riječi)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "cps-ekoinzenjerstvo-upute-zavrsni-2009",
+      "sourcePage": "str. 1, Elementi završnog rada",
+      "quote": "Sažetak rada treba sadržavati najkraći opis rada do 250 riječi.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "cps-ekoinzenjerstvo-specijalisticki--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Naslov rada",
+        "Sažetak",
+        "Uvod",
+        "Glavni dio",
+        "Zaključak",
+        "Popis literature",
+        "Prilog"
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "cps-ekoinzenjerstvo-upute-zavrsni-2009",
+      "sourcePage": "str. 1, Elementi završnog rada",
+      "quote": "Završni rad mora imati: naslov rada, sažetak, uvod, glavni dio, zaključak, popis literature i prilog",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor stariji (naslovnica 2005., PDF 2009.)"
     }
   ]
 }

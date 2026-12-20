@@ -130,6 +130,72 @@
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "human",
       "note": "Odluka vlasnika 2026-12-09 (9): specijalisticki radovi boduju se po uvjetima odluke 6; bodovanje bez drugog pregledatelja, verifiedBy po nalogu vlasnika."
+    },
+    {
+      "ruleId": "medri-menadzment-zdravstvo-specijalisticki--abstract-length",
+      "checkId": "abstract-length",
+      "scope": "whole",
+      "value": {
+        "hrMax": 250
+      },
+      "category": "scope",
+      "label": "Duljina sažetka (uobičajeno 200-250 riječi)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "medri-naputak-menadzment-zdravstvo-2021",
+      "sourcePage": "3. Sažetak",
+      "quote": "Slijede strukturirani Sažetak rada na hrvatskom jeziku (jedna stranica teksta, uobičajeno 200-250 riječi)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet doslovno: 'uobičajeno 200-250 riječi'. Granica je navedena samo za hrvatski sažetak."
+    },
+    {
+      "ruleId": "medri-menadzment-zdravstvo-specijalisticki--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "scope": "whole",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpisi: tablica iznad, slika ispod",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "medri-naputak-menadzment-zdravstvo-2021",
+      "sourcePage": "5. Prilozi",
+      "quote": "Naslovi slika nalaze se uvijek ispod tijela slika, a naslovi tablica nalaze se uvijek iznad tijela tablica.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "medri-menadzment-zdravstvo-specijalisticki--required-sections",
+      "checkId": "required-sections",
+      "scope": "whole",
+      "value": [
+        "Uvod i pregled područja istraživanja",
+        "Cilj istraživanja",
+        "Materijal i metode (ili: Ispitanici i metode)",
+        "Rezultati",
+        "Rasprava",
+        "Zaključak (ili: Zaključci)",
+        "Literatura (referencije)"
+      ],
+      "category": "structure",
+      "label": "Obvezatni dijelovi rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "medri-naputak-menadzment-zdravstvo-2021",
+      "sourcePage": "4. Dijelovi završnog rada",
+      "quote": "Obvezatni dijelovi rada koji slijede su:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je uvodni redak popisa."
     }
   ]
 }

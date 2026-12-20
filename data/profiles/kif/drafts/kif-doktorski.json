@@ -214,6 +214,62 @@
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit",
       "verifiedHash": "fceee5de0245a45ee633e7fa918cbef6c968a83f5458fd78c45026d9b877694b"
+    },
+    {
+      "ruleId": "kif-doktorski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj natpisa tablice i slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "kif-drsc08-oblikovanje-doktorski-2025",
+      "sourcePage": "Ilustracije (tablice i slike)",
+      "quote": "Brojevi i naslovi tablica nalaze se uvijek iznad tablica. Brojevi i naslovi slika nalaze se uvijek ispod slika.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; tekst .doc izvora nema strojno izvučen tekst s dijakriticima, citat prepisan s ispravnim dijakriticima, provjeriti na snimci"
+    },
+    {
+      "ruleId": "kif-doktorski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz ilustraciju koja nije autorova",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "kif-drsc08-oblikovanje-doktorski-2025",
+      "sourcePage": "Ilustracije (tablice i slike)",
+      "quote": "Ako ilustracija nije izvoran doprinos autora obavezno je navođenje izvora",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; dijakritici u citatu rekonstruirani, provjeriti na snimci"
+    },
+    {
+      "ruleId": "kif-doktorski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMaxChars": 1800,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Najveća duljina sažetka (znakovi)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "kif-drsc08-oblikovanje-doktorski-2025",
+      "sourcePage": "Rad mora sadržavati, točka Sažetak i ključne riječi",
+      "quote": "Sažetak mora biti napisan na jednoj kartici teksta",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor kaže \"jedna kartica teksta\", upisano kao 1800 znakova (kartica po uputi vlasnika briefa); dvojezičnost iz iste točke (\"na hrvatskom i engleskom jeziku\"); dijakritici u citatu rekonstruirani, provjeriti na snimci"
     }
   ]
 }

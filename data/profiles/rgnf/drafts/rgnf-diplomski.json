@@ -172,6 +172,96 @@
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit",
       "verifiedHash": "1773255a260cb9605b38b69acbc64296411f95d298b11cc1adb957b01984bd35"
+    },
+    {
+      "ruleId": "rgnf-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMaxChars": 2500
+      },
+      "category": "scope",
+      "label": "Sažetak do 2500 znakova",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "rgnf-predlozak-2022",
+      "sourcePage": "Predložak, Kartica sažetka",
+      "quote": "Najviše 2500 znakova ubrajajući i razmake.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvor navodi granicu u znakovima s razmacima uz font Times New Roman 10 pt)"
+    },
+    {
+      "ruleId": "rgnf-diplomski--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpis ispod slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "rgnf-predlozak-2022",
+      "sourcePage": "Predložak, 2.2. Umetanje slika u tekst",
+      "quote": "Slike moraju biti numerirane brojčanom oznakom ispod slike, za kojom slijedi naziv",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "rgnf-diplomski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Stranica uz doslovni citat",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "rgnf-predlozak-2022",
+      "sourcePage": "Predložak, 4.1. Citiranje u tekstu",
+      "quote": "iza navoda slijedi broj stranice s koje je navod preuzet",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (odnosi se na doslovno citiranje)"
+    },
+    {
+      "ruleId": "rgnf-diplomski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa mrežnom izvoru",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "rgnf-predlozak-2022",
+      "sourcePage": "Predložak, 4.2. Popis literature",
+      "quote": "uz ostalo sadrže i URL adresu stranice te datum pristupa",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "rgnf-diplomski--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Natpis iznad tablice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "rgnf-predlozak-2022",
+      "sourcePage": "Predložak, 2.3. Umetanje tablica u tekst",
+      "quote": "kod numeriranja tablica oznaka se postavlja iznad tablice",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
     }
   ],
   "generatedAt": "2026-07-02"

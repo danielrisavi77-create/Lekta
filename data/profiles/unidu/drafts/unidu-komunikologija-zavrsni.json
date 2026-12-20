@@ -176,6 +176,82 @@
       "lastVerified": "2026-07-28",
       "confirmedVia": "ai-1pass-batch",
       "verifiedHash": "5284e454859979194608f2c0f16aff072356e4db2d29a40ab8b64fda4d541cc4"
+    },
+    {
+      "ruleId": "unidu-komunikologija-zavrsni--page-count",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "page-count",
+      "value": {
+        "min": 15,
+        "max": 20
+      },
+      "category": "scope",
+      "label": "Opseg projekta prijediplomskog studija (15 do 20 stranica)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unidu-komunikologija-upute-zavrsni",
+      "sourcePage": "str. 3, Opseg rada",
+      "quote": "Ovisno o temi, preporuča se obim od 15 do 20 stranica teksta",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Izvor kaze 'preporuca se' (preporuka, ne imperativ): modalitet i authority mora odrediti covjek. Dokument se zove Upute za izradu projekta prijediplomskog studija (bakalaureatski rad), ne izricito 'zavrsni rad'."
+    },
+    {
+      "ruleId": "unidu-komunikologija-zavrsni--required-sections",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "required-sections",
+      "value": [
+        {
+          "key": "toc",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "intro",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "conclusion",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "references",
+          "label": "Popis korištene i citirane literature",
+          "terms": [
+            "Popis korištene i citirane literature",
+            "Popis literature",
+            "Literatura"
+          ]
+        }
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi rada",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unidu-komunikologija-upute-zavrsni",
+      "sourcePage": "str. 3, Sadrzaj i struktura rada",
+      "quote": "Rad se sastoji od sljedećih dijelova:",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Popis u izvoru: naslovna stranica, sadrzaj, uvod, tekst (podijeljen u poglavlja), zakljucak, popis koristene i citirane literature. Naslovna stranica i tekst nisu upisani jer nisu naslovi koji se provjeravaju. Dokument se zove Upute za izradu projekta prijediplomskog studija, ne izricito 'zavrsni rad'."
     }
   ]
 }

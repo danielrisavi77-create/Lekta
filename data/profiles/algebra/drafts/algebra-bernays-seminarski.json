@@ -253,6 +253,8 @@
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
-    }
+    },
+    {"ruleId": "algebra-bernays-seminarski--required-sections", "checkId": "required-sections", "value": ["Naslovna stranica", "Sadržaj", "Uvod", "Tekst (podijeljen u poglavlja)", "Zaključak", "Popis literature"], "category": "structure", "label": "Dijelovi seminarskog rada", "machineCheckable": true, "authority": "program-page", "sourceId": "algebra-bernays-upute-seminarski-2015", "sourcePage": "Sadržaj i struktura seminarskoga rada", "quote": "Seminarski rad sastoji se od sljedećih dijelova:", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat pokriva samo uvodni redak popisa, stavke su naslovi odjeljaka koji slijede u izvoru"},
+    {"ruleId": "algebra-bernays-seminarski--quote-locator", "checkId": "quote-locator", "value": true, "category": "citation", "label": "Broj stranice uz citat ili preuzetu rečenicu", "machineCheckable": true, "authority": "program-page", "sourceId": "algebra-bernays-upute-seminarski-2015", "sourcePage": "Citiranje i fusnote", "quote": "navođenjem prezimena autora, godinom izdanja djela i brojem stranice: (Perić, 1994: 110) ili (Perić, 1994, 110).", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"}
   ]
 }

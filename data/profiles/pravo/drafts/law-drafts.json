@@ -408,6 +408,22 @@
         "verifiedHash": "1917a74d113d9b60dd5873958406be1317447ab55736df6d238b0253c1fb5959",
         "fixerId": "legal-footnote-repair-fixer",
         "scored": false
+      },
+      {
+        "ruleId": "pravo-integrirani-diplomski--access-date",
+        "checkId": "access-date",
+        "value": true,
+        "category": "citation",
+        "label": "Datum pristupa mrežnom izvoru",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "pravo-upute-oblikovanje-2024",
+        "sourcePage": "Navođenje izvora, članci na mrežnim stranicama",
+        "quote": "dostupno na: mrežna adresa te u zagradi datum pristupa adresi",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: upute su u uvodu \"preporučuju\" (\"ove upute se preporučuju koristiti\"), ako mentor nije dao drugačije upute; citat je u izvoru podijeljen u dva retka"
       }
     ],
     "pravo-javna-uprava-prijediplomski": [
@@ -801,6 +817,22 @@
         "verifiedHash": "1917a74d113d9b60dd5873958406be1317447ab55736df6d238b0253c1fb5959",
         "fixerId": "legal-footnote-repair-fixer",
         "scored": false
+      },
+      {
+        "ruleId": "pravo-javna-uprava-prijediplomski--access-date",
+        "checkId": "access-date",
+        "value": true,
+        "category": "citation",
+        "label": "Datum pristupa mrežnom izvoru",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "pravo-upute-oblikovanje-2024",
+        "sourcePage": "Navođenje izvora, članci na mrežnim stranicama",
+        "quote": "dostupno na: mrežna adresa te u zagradi datum pristupa adresi",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: upute su u uvodu \"preporučuju\" (\"ove upute se preporučuju koristiti\"), ako mentor nije dao drugačije upute; citat je u izvoru podijeljen u dva retka"
       }
     ],
     "pravo-javna-uprava-diplomski": [
@@ -1194,6 +1226,22 @@
         "verifiedHash": "1917a74d113d9b60dd5873958406be1317447ab55736df6d238b0253c1fb5959",
         "fixerId": "legal-footnote-repair-fixer",
         "scored": false
+      },
+      {
+        "ruleId": "pravo-javna-uprava-diplomski--access-date",
+        "checkId": "access-date",
+        "value": true,
+        "category": "citation",
+        "label": "Datum pristupa mrežnom izvoru",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "pravo-upute-oblikovanje-2024",
+        "sourcePage": "Navođenje izvora, članci na mrežnim stranicama",
+        "quote": "dostupno na: mrežna adresa te u zagradi datum pristupa adresi",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: upute su u uvodu \"preporučuju\" (\"ove upute se preporučuju koristiti\"), ako mentor nije dao drugačije upute; citat je u izvoru podijeljen u dva retka"
       }
     ],
     "pravo-porezni-prijediplomski": [
@@ -1587,6 +1635,22 @@
         "verifiedHash": "1917a74d113d9b60dd5873958406be1317447ab55736df6d238b0253c1fb5959",
         "fixerId": "legal-footnote-repair-fixer",
         "scored": false
+      },
+      {
+        "ruleId": "pravo-porezni-prijediplomski--access-date",
+        "checkId": "access-date",
+        "value": true,
+        "category": "citation",
+        "label": "Datum pristupa mrežnom izvoru",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "pravo-upute-oblikovanje-2024",
+        "sourcePage": "Navođenje izvora, članci na mrežnim stranicama",
+        "quote": "dostupno na: mrežna adresa te u zagradi datum pristupa adresi",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: upute su u uvodu \"preporučuju\" (\"ove upute se preporučuju koristiti\"), ako mentor nije dao drugačije upute; citat je u izvoru podijeljen u dva retka"
       }
     ],
     "pravo-socijalni-rad-zavrsni": [
@@ -1913,6 +1977,78 @@
         "reviewedBy": null,
         "lastVerified": "2026-07-16",
         "verifiedHash": "f23d811384c5e80415aaf498c023488527d8d93eb6b9b13dc9bc07323535706e"
+      },
+      {
+        "ruleId": "pravo-socijalni-rad-zavrsni--abstract-length",
+        "checkId": "abstract-length",
+        "value": {
+          "hrMax": 200,
+          "bilingual": true
+        },
+        "category": "scope",
+        "label": "Najveća duljina sažetka (riječi)",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "pravo-scsr-upute-zavrsni-2024",
+        "sourcePage": "Treća stranica rada (naslov, sažetak, ključne riječi)",
+        "quote": "Sažetak treba biti opsega do 200 riječi.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; sažetak na hrvatskom i engleskom jeziku, za engleski zasebna granica nije navedena; predložak u izvoru: \"na hrvatskom jeziku do 200 riječi\""
+      },
+      {
+        "ruleId": "pravo-socijalni-rad-zavrsni--element-caption-rules",
+        "checkId": "element-caption-rules",
+        "value": {
+          "captionPosition": {
+            "table": "above",
+            "figure": "above"
+          }
+        },
+        "category": "format",
+        "label": "Položaj naslova tablice i slike",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "pravo-scsr-upute-zavrsni-2024",
+        "sourcePage": "Upute za oblikovanje tablica i slika",
+        "quote": "Naslov tablice i slike stavlja se iznad njih.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor za tablicu i sliku navodi isti položaj (iznad)"
+      },
+      {
+        "ruleId": "pravo-socijalni-rad-zavrsni--element-sources",
+        "checkId": "element-sources",
+        "value": true,
+        "category": "format",
+        "label": "Izvor ispod preuzete tablice ili slike",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "pravo-scsr-upute-zavrsni-2024",
+        "sourcePage": "Upute za oblikovanje tablica i slika",
+        "quote": "Ako je tablica ili slika preuzeta iz literature, potrebno je ispod nje navesti točan izvor",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je u izvoru podijeljen u dva retka"
+      },
+      {
+        "ruleId": "pravo-socijalni-rad-zavrsni--access-date",
+        "checkId": "access-date",
+        "value": true,
+        "category": "citation",
+        "label": "Datum pristupa mrežnom izvoru",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "pravo-scsr-upute-zavrsni-2024",
+        "sourcePage": "Navođenje literature, mrežni izvori",
+        "quote": "kraj takvog izvora na kraju navodi i naslov mrežne stranice i datum pristupa",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: rečenica počinje \"mrežni izvori se u pravilu ne razlikuju od drugih izvora\"; citat je u izvoru podijeljen u dva retka"
       }
     ],
     "pravo-socijalni-rad-diplomski": [
@@ -2281,6 +2417,59 @@
         "reviewedBy": "Daniel Risavi",
         "lastVerified": "2026-07-27",
         "confirmedVia": "ai-1pass-batch"
+      },
+      {
+        "ruleId": "pravo-socijalni-rad-diplomski--element-caption-rules",
+        "checkId": "element-caption-rules",
+        "value": {
+          "captionPosition": {
+            "table": "above",
+            "figure": "above"
+          }
+        },
+        "category": "format",
+        "label": "Položaj naslova tablice i slike",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "pravo-scsr-upute-diplomski-2021",
+        "sourcePage": "Upute za oblikovanje tablica i slika",
+        "quote": "Naslov tablice i slike stavlja se iznad njih.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor za tablicu i sliku navodi isti položaj (iznad)"
+      },
+      {
+        "ruleId": "pravo-socijalni-rad-diplomski--element-sources",
+        "checkId": "element-sources",
+        "value": true,
+        "category": "format",
+        "label": "Izvor ispod preuzete tablice ili slike",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "pravo-scsr-upute-diplomski-2021",
+        "sourcePage": "Upute za oblikovanje tablica i slika",
+        "quote": "potrebno je ispod nje navesti točan izvor (npr. Izvor:….)",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; rečenica glasi \"Ako je tablica ili slika preuzeta iz literature, potrebno je ispod nje navesti točan izvor\", citat je u izvoru podijeljen u retke"
+      },
+      {
+        "ruleId": "pravo-socijalni-rad-diplomski--access-date",
+        "checkId": "access-date",
+        "value": true,
+        "category": "citation",
+        "label": "Datum pristupa mrežnom izvoru",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "pravo-scsr-upute-diplomski-2021",
+        "sourcePage": "Navođenje literature, mrežni izvori",
+        "quote": "kraj takvog izvora na kraju navodi i naslov mrežne stranice i datum pristupa",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: rečenica počinje \"Mrežni izvori se u pravilu ne razlikuju od drugih izvora\"; citat je u izvoru podijeljen u dva retka"
       }
     ],
     "pravo-socijalna-politika-diplomski": [
@@ -2649,6 +2838,59 @@
         "reviewedBy": "Daniel Risavi",
         "lastVerified": "2026-07-27",
         "confirmedVia": "ai-1pass-batch"
+      },
+      {
+        "ruleId": "pravo-socijalna-politika-diplomski--element-caption-rules",
+        "checkId": "element-caption-rules",
+        "value": {
+          "captionPosition": {
+            "table": "above",
+            "figure": "above"
+          }
+        },
+        "category": "format",
+        "label": "Položaj naslova tablice i slike",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "pravo-scsr-upute-diplomski-2021",
+        "sourcePage": "Upute za oblikovanje tablica i slika",
+        "quote": "Naslov tablice i slike stavlja se iznad njih.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor za tablicu i sliku navodi isti položaj (iznad); izvor je naslovljen za diplomski rad iz socijalnih djelatnosti"
+      },
+      {
+        "ruleId": "pravo-socijalna-politika-diplomski--element-sources",
+        "checkId": "element-sources",
+        "value": true,
+        "category": "format",
+        "label": "Izvor ispod preuzete tablice ili slike",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "pravo-scsr-upute-diplomski-2021",
+        "sourcePage": "Upute za oblikovanje tablica i slika",
+        "quote": "potrebno je ispod nje navesti točan izvor (npr. Izvor:….)",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; rečenica glasi \"Ako je tablica ili slika preuzeta iz literature, potrebno je ispod nje navesti točan izvor\", citat je u izvoru podijeljen u retke"
+      },
+      {
+        "ruleId": "pravo-socijalna-politika-diplomski--access-date",
+        "checkId": "access-date",
+        "value": true,
+        "category": "citation",
+        "label": "Datum pristupa mrežnom izvoru",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "pravo-scsr-upute-diplomski-2021",
+        "sourcePage": "Navođenje literature, mrežni izvori",
+        "quote": "kraj takvog izvora na kraju navodi i naslov mrežne stranice i datum pristupa",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: rečenica počinje \"Mrežni izvori se u pravilu ne razlikuju od drugih izvora\"; citat je u izvoru podijeljen u dva retka"
       }
     ],
     "pravo-opci-pravni-akademski-rad": [
@@ -3868,6 +4110,59 @@
         "reviewedBy": null,
         "lastVerified": "2026-07-16",
         "verifiedHash": "8ba1b9167a5b0e03ad0cfcc3542a2657e2f7c731fb34b042a6ef5ec0fcde3c09"
+      },
+      {
+        "ruleId": "pravo-socijalne-djelatnosti-specijalisticki--element-caption-rules",
+        "checkId": "element-caption-rules",
+        "value": {
+          "captionPosition": {
+            "table": "above",
+            "figure": "below"
+          }
+        },
+        "category": "format",
+        "label": "Položaj naslova tablice i slike",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "pravo-scsr-upute-poslijediplomski",
+        "sourcePage": "Upute za oblikovanje tablica i slika",
+        "quote": "Naslov tablice stavlja se iznad nje, a slike ispod nje.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; odjeljak je opći za sve vrste poslijediplomskih radova (seminarski, esej, specijalistički rad, doktorska disertacija); citat je u izvoru podijeljen u dva retka"
+      },
+      {
+        "ruleId": "pravo-socijalne-djelatnosti-specijalisticki--element-sources",
+        "checkId": "element-sources",
+        "value": true,
+        "category": "format",
+        "label": "Izvor ispod preuzete tablice ili slike",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "pravo-scsr-upute-poslijediplomski",
+        "sourcePage": "Upute za oblikovanje tablica i slika",
+        "quote": "potrebno je ispod nje navesti točan izvor (npr. Izvor:….)",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; rečenica glasi \"Ako je tablica ili slika preuzeta iz literature, potrebno je ispod nje navesti točan izvor\", citat je u izvoru podijeljen u retke; opći odjeljak za sve poslijediplomske radove"
+      },
+      {
+        "ruleId": "pravo-socijalne-djelatnosti-specijalisticki--access-date",
+        "checkId": "access-date",
+        "value": true,
+        "category": "citation",
+        "label": "Datum pristupa mrežnom izvoru",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "pravo-scsr-upute-poslijediplomski",
+        "sourcePage": "Navođenje literature, mrežni izvori",
+        "quote": "navodi i naslov mrežne stranice i datum pristupa",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: rečenica počinje \"mrežni izvori se u pravilu ne razlikuju od drugih izvora\"; opći odjeljak za sve poslijediplomske radove"
       }
     ],
     "pravo-socijalne-djelatnosti-doktorski": [
@@ -4122,6 +4417,79 @@
         "reviewedBy": null,
         "lastVerified": "2026-07-16",
         "verifiedHash": "8ba1b9167a5b0e03ad0cfcc3542a2657e2f7c731fb34b042a6ef5ec0fcde3c09"
+      },
+      {
+        "ruleId": "pravo-socijalne-djelatnosti-doktorski--abstract-length",
+        "checkId": "abstract-length",
+        "value": {
+          "hrMax": 1000,
+          "enMax": 1000,
+          "bilingual": true
+        },
+        "category": "scope",
+        "label": "Najveća duljina sažetka (riječi)",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "pravo-scsr-upute-poslijediplomski",
+        "sourcePage": "Doktorska disertacija",
+        "quote": "Svaka doktorska disertacija mora imati sažetak na hrvatskom i engleskom jeziku, opsega do 1 000 riječi",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je u izvoru podijeljen u dva retka"
+      },
+      {
+        "ruleId": "pravo-socijalne-djelatnosti-doktorski--element-caption-rules",
+        "checkId": "element-caption-rules",
+        "value": {
+          "captionPosition": {
+            "table": "above",
+            "figure": "below"
+          }
+        },
+        "category": "format",
+        "label": "Položaj naslova tablice i slike",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "pravo-scsr-upute-poslijediplomski",
+        "sourcePage": "Upute za oblikovanje tablica i slika",
+        "quote": "Naslov tablice stavlja se iznad nje, a slike ispod nje.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; odjeljak je opći za sve vrste poslijediplomskih radova (seminarski, esej, specijalistički rad, doktorska disertacija); citat je u izvoru podijeljen u dva retka"
+      },
+      {
+        "ruleId": "pravo-socijalne-djelatnosti-doktorski--element-sources",
+        "checkId": "element-sources",
+        "value": true,
+        "category": "format",
+        "label": "Izvor ispod preuzete tablice ili slike",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "pravo-scsr-upute-poslijediplomski",
+        "sourcePage": "Upute za oblikovanje tablica i slika",
+        "quote": "potrebno je ispod nje navesti točan izvor (npr. Izvor:….)",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; rečenica glasi \"Ako je tablica ili slika preuzeta iz literature, potrebno je ispod nje navesti točan izvor\", citat je u izvoru podijeljen u retke; opći odjeljak za sve poslijediplomske radove"
+      },
+      {
+        "ruleId": "pravo-socijalne-djelatnosti-doktorski--access-date",
+        "checkId": "access-date",
+        "value": true,
+        "category": "citation",
+        "label": "Datum pristupa mrežnom izvoru",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "pravo-scsr-upute-poslijediplomski",
+        "sourcePage": "Navođenje literature, mrežni izvori",
+        "quote": "navodi i naslov mrežne stranice i datum pristupa",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: rečenica počinje \"mrežni izvori se u pravilu ne razlikuju od drugih izvora\"; opći odjeljak za sve poslijediplomske radove"
       }
     ],
     "trgovacko-pravo": [
@@ -4428,6 +4796,22 @@
         "verifiedBy": "Daniel Risavi",
         "reviewedBy": "Daniel Risavi",
         "confirmedVia": "human-audit"
+      },
+      {
+        "ruleId": "radno-socijalno-pravo--access-date",
+        "checkId": "access-date",
+        "value": true,
+        "category": "citation",
+        "label": "Datum pristupa mrežnom izvoru",
+        "machineCheckable": true,
+        "authority": "mentor-or-course",
+        "sourceId": "pravo-katedra-radno-socijalno-upute-2021",
+        "sourcePage": "7.1.10. Citiranje s Interneta i članaka u elektronskom obliku",
+        "quote": "Također je potrebno navesti datum pristupa stranici.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; upute Katedre vrijede za seminarske i diplomske radove"
       }
     ],
     "sociologija": [

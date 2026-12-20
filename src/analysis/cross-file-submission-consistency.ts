@@ -124,7 +124,7 @@ function clean(value: string): string {
 export function normalizeSubmissionValue(field: SubmissionField, value: string): string {
   let result = clean(value).toLocaleLowerCase('hr-HR');
   if (field === 'title') {
-    result = result.replace(/[„“”«»"'\\x60]/g, '').replace(/[‐‑‒–—−-]/g, ' ').replace(/[.,;:!?]+$/g, '');
+    result = result.replace(/[„“”«»"'\x60]/g, '').replace(/[‐‑‒–—−-]/g, ' ').replace(/[.,;:!?]+$/g, '');
   } else if (field === 'author' || field === 'mentor') {
     result = result.replace(/\b(?:prof\.?|doc\.?|izv\.?|dr\.?|mr\.?|sc\.?|univ\.?)\b/g, '').replace(/[(),.]/g, ' ');
   } else if (field === 'academicYear') {

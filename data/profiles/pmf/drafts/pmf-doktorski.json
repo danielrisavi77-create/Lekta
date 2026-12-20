@@ -217,6 +217,80 @@
       "status": "draft",
       "scored": false,
       "note": "Nije bodovano: citat je samo naslov popisa ('... sadrzavati:'), sam popis nije u citatu."
+    },
+    {
+      "ruleId": "pmf-doktorski--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Položaj naslova tablica",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizg-dr08-doktorski-2025",
+      "sourcePage": "odjeljak Ilustracije (tablice i slike)",
+      "quote": "Brojevi i naslovi tablica nalaze se uvijek iznad tablica.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "pmf-doktorski--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj naslova slika",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizg-dr08-doktorski-2025",
+      "sourcePage": "odjeljak Ilustracije (tablice i slike)",
+      "quote": "Brojevi i naslovi slika nalaze se uvijek ispod slika.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "pmf-doktorski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz preuzete ilustracije",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizg-dr08-doktorski-2025",
+      "sourcePage": "odjeljak Ilustracije (tablice i slike)",
+      "quote": "Ako ilustracija nije izvoran doprinos autora obavezno je navođenje izvora",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; uvjetno: izvor se traži samo za ilustracije koje nisu izvoran doprinos autora; izvor se navodi neposredno ispod ilustracije"
+    },
+    {
+      "ruleId": "pmf-doktorski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMaxChars": 1800
+      },
+      "category": "scope",
+      "label": "Najveća duljina sažetka (znakovi)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizg-dr08-doktorski-2025",
+      "sourcePage": "odjeljak Rad mora sadržavati, Sažetak i ključne riječi",
+      "quote": "Sažetak mora biti napisan na jednoj kartici teksta",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; TUMACENJE: izvor kaze \"na jednoj kartici teksta\"; kartica = 1800 znakova po konvenciji projekta; izvor sam ne definira karticu"
     }
   ]
 }

@@ -199,6 +199,151 @@
       "lastVerified": "2026-07-28",
       "confirmedVia": "ai-1pass-batch",
       "verifiedHash": "c3f752c507987d27234252d983bafd94bce739249433dec5311fc57dc383b03e"
+    },
+    {
+      "ruleId": "unizd-sociologija-diplomski--char-count",
+      "checkId": "char-count",
+      "value": {
+        "min": 115200,
+        "max": 144000
+      },
+      "category": "scope",
+      "label": "Opseg (64 do 80 kartica)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-sociologija-upute-dipr-2014",
+      "sourcePage": "Odjeljak 2 \"Opseg diplomskoga rada i broj ECTS bodova\"",
+      "quote": "Diplomski rad treba sadržavati od 64 do 80 kartica teksta, ne računajući naslovnu stranicu, sadržaj, sažetke, popis literature i priloge (kartica iznosi 1800 znakova s razmacima, s uračunatim fusnotama).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvorni oblik: \"od 64 do 80 kartica\" (kartica = 1800 znakova s razmacima, s fusnotama); ne računaju se naslovna stranica, sadržaj, sažeci, popis literature i prilozi."
+    },
+    {
+      "ruleId": "unizd-sociologija-diplomski--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-sociologija-upute-dipr-2014",
+      "sourcePage": "Odjeljak 5, Treći list",
+      "quote": "Ključne riječi: (na hrvatskom, 3-5 pojmova, obostrano poravnanje)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Isto vrijedi za Key words na engleskom (\"3-5 pojmova\")."
+    },
+    {
+      "ruleId": "unizd-sociologija-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 250,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Duljina sažetka",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-sociologija-upute-dipr-2014",
+      "sourcePage": "Odjeljak 5, Treći list",
+      "quote": "(na hrvatskom, do 250 riječi, obostrano poravnanje, jednostruki prored)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Za engleski izvor kaže samo \"identičan sažetku na hrvatskom\", pa enMax nije upisan."
+    },
+    {
+      "ruleId": "unizd-sociologija-diplomski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum učitavanja mrežnog izvora",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-sociologija-upute-dipr-2014",
+      "sourcePage": "Odjeljak 6 \"Naputci o navođenju literature i citiranju\"",
+      "quote": "Za radove dostupne na internetu potrebno je, nakon osnovnih referenci (autora, naslova itd.), navesti izvor (http://) i datum učitavanja (osim za rad/članak koji je pronađen u bazi podataka).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izuzetak: rad/članak pronađen u bazi podataka."
+    },
+    {
+      "ruleId": "unizd-sociologija-diplomski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Stranica uz doslovni citat",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-sociologija-upute-dipr-2014",
+      "sourcePage": "Odjeljak 6 \"Naputci o navođenju literature i citiranju\"",
+      "quote": "Prilikom citiranja, izvorni se tekst stavlja u navodnike, a uz godinu se navodi i stranica s koje je tekst preuzet.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor traži stranicu uz doslovni citat; za parafrazu to ne navodi."
+    },
+    {
+      "ruleId": "unizd-sociologija-diplomski--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Natpis tablice iznad tablice",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-sociologija-upute-dipr-2014",
+      "sourcePage": "Odjeljak 7.1 Tablice",
+      "quote": "Broj i naslov tablice nalaze se iznad tablice (vidi primjer ispod).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-sociologija-diplomski--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpis slike ispod slike",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-sociologija-upute-dipr-2014",
+      "sourcePage": "Odjeljak 7.2 Grafički prikazi",
+      "quote": "Broj i naslov grafičkog prikaza (slike) nalaze se ispod grafičkog prikaza.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-sociologija-diplomski--citation-style",
+      "checkId": "citation-style",
+      "value": "harvard",
+      "category": "citation",
+      "label": "Stil citiranja (harvardski)",
+      "machineCheckable": false,
+      "authority": "binding",
+      "sourceId": "unizd-sociologija-upute-dipr-2014",
+      "sourcePage": "Odjeljak 5 \"Upute za pisanje diplomskoga rada\"; odjeljak 6",
+      "quote": "način navođenja literature (modificirani \"harvardski\" ili abecedni stil): sažeto navedeno niže u dokumentu.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze \"modificirani harvardski ili abecedni stil\"; upisan najbliži token harvard. Izvor propisuje i vlastiti oblik (npr. Berger i Luckmann, 1966: 119)."
     }
   ]
 }

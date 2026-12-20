@@ -137,6 +137,62 @@
       "reviewedBy": null,
       "recommendedFixerId": "line-spacing-fixer",
       "verifiedHash": "9928abb8bfee23c1167e6f1ca13830e2e8d112bc308fe5b9b41d18d13f064ccc"
+    },
+    {
+      "ruleId": "unizd-povijest-zavrsni--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Stranica uz navedenu literaturu u bilješci",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-povijest-upute-2012",
+      "sourcePage": "3. Upute za pisanje završnog rada, 5. Bilješke",
+      "quote": "U bilješkama se donosi literatura na temelju koje se ispisalo integralni tekst uz isticanje broja ili brojeva stranica.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika."
+    },
+    {
+      "ruleId": "unizd-povijest-zavrsni--citation-style",
+      "checkId": "citation-style",
+      "value": "custom",
+      "category": "citation",
+      "label": "Stil citiranja (američki sustav, bilješke)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-povijest-upute-2012",
+      "sourcePage": "3. Upute za pisanje završnog rada, 5. Bilješke",
+      "quote": "Danas se pretežno koristi tzv. američki",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze \"tzv. američki sustav navođenja literature i citiranja\" (oblik \"M. Kozličić, 1995c, str. 128\") u bilješkama uz popis literature; to nije kanonski token pa je upisan custom. Modalitet doslovno: \"Danas se pretežno koristi\"."
+    },
+    {
+      "ruleId": "unizd-povijest-zavrsni--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Naslovna stranica",
+        "Uvod",
+        "Izlaganje gradiva",
+        "Zaključak",
+        "Bilješke",
+        "Popis literature",
+        "Prilozi i druga ilustrativna građa"
+      ],
+      "category": "structure",
+      "label": "Dijelovi završnog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-povijest-upute-2012",
+      "sourcePage": "3. Upute za pisanje završnog rada",
+      "quote": "Završni rad čine ovi dijelovi:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je uvodni redak popisa; stavke su numerirane točke ispod njega. Bilješke mogu biti ispod crte ili pod posebnim naslovom pri kraju rada; prilozi su u izvoru \"Rad može sadržavati\" (neobvezni)."
     }
   ]
 }

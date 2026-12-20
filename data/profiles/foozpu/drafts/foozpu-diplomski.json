@@ -151,6 +151,144 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit"
+    },
+    {
+      "ruleId": "foozpu-diplomski--char-count",
+      "checkId": "char-count",
+      "value": {
+        "min": 90000
+      },
+      "category": "scope",
+      "label": "Opseg (najmanje 50 stranica, 90000 znakova)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fooz-upute-seminarski-2023",
+      "sourcePage": "DIPLOMSKI RAD",
+      "quote": "rad treba sadržavati najmanje 50 stranica teksta (90.000 slovnih mjesta uključujući razmake)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvorni oblik: najmanje 50 stranica teksta (90.000 slovnih mjesta uključujući razmake), bez slikovnih priloga, grafova i tablica)"
+    },
+    {
+      "ruleId": "foozpu-diplomski--citation-style",
+      "checkId": "citation-style",
+      "value": "apa7",
+      "category": "citation",
+      "label": "APA stil citiranja",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fooz-upute-seminarski-2023",
+      "sourcePage": "CITIRANJE I NAVOĐENJE IZVORA",
+      "quote": "Na Fakultetu za odgojne i obrazovne znanosti za pisanje završnih i diplomskih radova koristi se APA stil.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: izvor kaže \"APA stil\" bez izdanja; u primjerima navodi APA formatting and style guide (7th edition))"
+    },
+    {
+      "ruleId": "foozpu-diplomski--keywords",
+      "checkId": "keywords",
+      "value": {
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Ključne riječi (do pet)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fooz-upute-seminarski-2023",
+      "sourcePage": "DIPLOMSKI RAD",
+      "quote": "Uz sažetak potrebno je navesti i do pet ključnih riječi na hrvatskom jeziku, jeziku na kojem je rad napisan i na engleskom jeziku.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "foozpu-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Sažetak na hrvatskom, jeziku rada i engleskom",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fooz-upute-seminarski-2023",
+      "sourcePage": "DIPLOMSKI RAD",
+      "quote": "Sažetak na hrvatskom jeziku, jeziku na kojem je rad pisan i na engleskom jeziku.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvor ne navodi duljinu sažetka, upisana je samo dvojezičnost)"
+    },
+    {
+      "ruleId": "foozpu-diplomski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum preuzimanja mrežnog izvora",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fooz-upute-seminarski-2023",
+      "sourcePage": "IZVORI S INTERNETA",
+      "quote": "Datum preuzimanja informacije s Interneta – navodi se datum nakon izraza Pristupljeno",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "foozpu-diplomski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Stranica uz tekst preuzet iz knjige",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fooz-upute-seminarski-2023",
+      "sourcePage": "CITIRANJE I REFERENCIRANJE KNJIGA",
+      "quote": "Kada se u tekstu citiraju dijelovi teksta iz knjiga drugih autora, potrebno je navesti i broj stranice na kojoj (kojima) se nalazi preuzeti tekst.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"potrebno je\"; odnosi se na knjige)"
+    },
+    {
+      "ruleId": "foozpu-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Referenca izvora uz sliku",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fooz-upute-seminarski-2023",
+      "sourcePage": "SLIKE (ILUSTRACIJE, FOTOGRAFIJE, MAPE, GRAFIKONI)",
+      "quote": "Naziv slike, koji se uobičajeno navodi ispod slike, treba sadržavati i referencu",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "foozpu-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Naziv slike ispod slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fooz-upute-seminarski-2023",
+      "sourcePage": "SLIKE (ILUSTRACIJE, FOTOGRAFIJE, MAPE, GRAFIKONI)",
+      "quote": "Naziv slike, koji se uobičajeno navodi ispod slike",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"uobičajeno\"; izvor ne propisuje položaj naslova tablice)"
     }
   ],
   "generatedAt": "2026-07-02"

@@ -135,6 +135,30 @@
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+    },
+    {
+      "ruleId": "vnt-seminarski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Naslovna stranica",
+        "Unutarnja stranica",
+        "Sadržaj",
+        "Uvod",
+        "Tekst rada",
+        "Zaključak",
+        "Popis literature"
+      ],
+      "category": "structure",
+      "label": "Dijelovi seminarskog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vnt-upute-seminarski-2012",
+      "sourcePage": "t. 3. Dijelovi seminarskog rada",
+      "quote": "Dijelovi seminarskog rada:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo uvodni redak popisa; izostavljena stavka 8. \"Popis tablica, shema, prilozi.... (ako postoje)\" kao uvjetna; u izvoru je prva stavka \"Naslovna ili vanjska stranica\""
     }
   ]
 }

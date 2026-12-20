@@ -198,6 +198,52 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "verifiedHash": "ed6e125afc5e09361c02188e6cf923a27314db94e7c96b6b788d09ef85a8abb8"
+    },
+    {
+      "ruleId": "ffri-germanistika-zavrsni--page-count",
+      "scope": "whole",
+      "checkId": "page-count",
+      "value": {
+        "min": 20,
+        "max": 40
+      },
+      "category": "scope",
+      "label": "Opseg rada (stranice)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffri-germanistika-leitfaden-2018",
+      "sourcePage": "S. 16, odjeljak 3.1 Umfang der schriftlichen Arbeiten",
+      "quote": "Bachelor-Arbeiten: 20-40 Seiten",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "ffri-germanistika-zavrsni--required-sections",
+      "scope": "whole",
+      "modality": "obligation",
+      "modalitySource": "agent-read",
+      "checkId": "required-sections",
+      "value": [
+        "Abstract",
+        "Schlüsselwörter-Verzeichnis"
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi rada (djelomičan popis)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffri-germanistika-leitfaden-2018",
+      "sourcePage": "S. 22, odjeljak 3.8 Weitere Hinweise für die formale Gestaltung",
+      "quote": "Ein Abstract und das Schlüsselwörter-Verzeichnis sind verbindliche Elemente von Bachelor- und Master-Arbeiten (Sprache: Deutsch).",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
     }
   ]
 }

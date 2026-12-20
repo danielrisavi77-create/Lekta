@@ -73,4 +73,66 @@ describe('katedra-pack: drift + korektnost', () => {
     expect(byId.get('bez')).not.toHaveProperty('footnoteSize');
     expect(byId.get('bez')).not.toHaveProperty('titlePage');
   });
+
+  it('pravila za pisanje: kljucne rijeci, sazetak, naslovi, citat, prikazi i natpisi prenose se samo kad ih profil navodi', () => {
+    const base = { unitId: 'x', profileLabel: 'X', status: 'verified', workTypes: ['graduate'] };
+    const profiles = [
+      { ...base, id: 'puno', rules: { keywordMin: 3, keywordMax: 5, abstractMaxWordsHr: 300, abstractMaxWordsEn: 300, requireBilingualAbstracts: true, maxDecimalLevels: 4, quoteLocatorRequired: true, accessDate: true, requireElementSources: true, documentLanguage: 'en', legalFootnoteProfile: true, wordCountMode: 'fpzg-main-plus-footnotes', elementCaptionRules: { captionPosition: { table: 'above', figure: 'below' } } } },
+      { ...base, id: 'naslovi', rules: { headingRules: { maxLevel: 3 }, abstractMaxWords: 1000 } },
+      { ...base, id: 'bez', rules: { keywordMin: 0, abstractMaxWordsEn: null, quoteLocatorRequired: false, elementCaptionRules: { captionPosition: { table: 'iznad' } }, documentLanguage: '' } },
+    ] as unknown as Parameters<typeof buildKatedraPack>[0];
+    const byId = new Map(buildKatedraPack(profiles, [], {}).profiles.map((p) => [p.id, p]));
+    expect(byId.get('puno')?.writing).toEqual({
+      keywords: { min: 3, max: 5 }, abstractMaxWords: { hr: 300, en: 300 }, bilingualAbstract: true, headingMaxLevel: 4, quoteLocator: true,
+      accessDate: true, displaySources: true, language: 'en', legalFootnotes: true, footnotesInWordCount: true, captions: { table: 'above', figure: 'below' },
+    });
+    expect(byId.get('naslovi')?.writing).toEqual({ abstractMaxWords: { hr: 1000 }, headingMaxLevel: 3 });
+    // Negativna kontrola: nula, null, false, nepoznat polozaj i prazan jezik ne postaju pravilo.
+    expect(byId.get('bez')).not.toHaveProperty('writing');
+  });
+
+  it('paket nosi slozena pravila: potpisani ruleEntry ulazi, nacrt ne (2026-12-19)', () => {
+    const base = { unitId: 'x', profileLabel: 'X', status: 'verified', workTypes: ['graduate'], rules: { wordMin: 1000 } };
+    const profiles = [
+      { ...base, id: 'potpisano', ruleEntries: [{ ruleId: 'a', checkId: 'char-count', value: { min: 45000, max: 72000 }, status: 'verified' }, { ruleId: 'b', checkId: 'keywords', value: { min: 3, max: 5 }, status: 'verified' }] },
+      { ...base, id: 'nacrt', ruleEntries: [{ ruleId: 'a', checkId: 'char-count', value: { min: 45000, max: 72000 }, status: 'draft' }, { ruleId: 'b', checkId: 'keywords', value: { min: 3, max: 5 }, status: 'draft' }] },
+    ] as unknown as Parameters<typeof buildKatedraPack>[0];
+    const byId = new Map(buildKatedraPack(profiles, [], {}).profiles.map((p) => [p.id, p]));
+    expect(byId.get('potpisano')).toMatchObject({ wordMin: 1000, charMin: 45000, charMax: 72000, writing: { keywords: { min: 3, max: 5 } } });
+    // Negativna kontrola: nacrt ne smije doci do Katedre prije potpisa.
+    expect(byId.get('nacrt')).toMatchObject({ wordMin: 1000 });
+    expect(byId.get('nacrt')).not.toHaveProperty('charMin');
+    expect(byId.get('nacrt')).not.toHaveProperty('writing');
+  });
+
+  it('citat u paketu je jedan stil ili nista, nikad popis (forenzika-diplomski, 2026-12-19)', () => {
+    const base = { unitId: 'x', profileLabel: 'X', status: 'verified', workTypes: ['graduate'] };
+    const profiles = [
+      { ...base, id: 'popis', rules: { recommendedCitation: ['apa', 'vancouver'] } },
+      { ...base, id: 'jedan', rules: { recommendedCitation: 'apa7' } },
+    ] as unknown as Parameters<typeof buildKatedraPack>[0];
+    const byId = new Map(buildKatedraPack(profiles, [], {}).profiles.map((p) => [p.id, p]));
+    expect(byId.get('popis')).not.toHaveProperty('citation');
+    // Negativna kontrola: jedan stil prolazi.
+    expect(byId.get('jedan')).toMatchObject({ citation: 'apa7' });
+  });
+
+  it('nacrti idu u odvojen sloj draft, samo za ono sto potpisani sloj nema (2026-12-20)', () => {
+    const base = { unitId: 'x', profileLabel: 'X', status: 'verified', workTypes: ['graduate'], rules: { wordMin: 1000 } };
+    const profiles = [{ ...base, id: 'p', ruleEntries: [
+      { ruleId: 'a', checkId: 'keywords', value: { min: 3, max: 5 }, status: 'draft' },
+      { ruleId: 'b', checkId: 'char-count', value: { min: 45000 }, status: 'draft' },
+      { ruleId: 'c', checkId: 'citation-style', value: 'apa7', status: 'draft' },
+      { ruleId: 'd', checkId: 'access-date', value: true, status: 'verified' },
+    ] }] as unknown as Parameters<typeof buildKatedraPack>[0];
+    const p = buildKatedraPack(profiles, [], {}).profiles[0] as unknown as Record<string, any>;
+    expect(p.citation).toBeUndefined();
+    expect(p.writing).toEqual({ accessDate: true });
+    // Opseg vec postoji u potpisanom sloju (wordMin), pa nacrt znakova ne ide; kljucne rijeci i stil idu.
+    expect(p.draft).toEqual({ citation: 'apa7', writing: { keywords: { min: 3, max: 5 } } });
+    // Negativna kontrola: profil bez nacrta nema sloj draft.
+    const plain = buildKatedraPack([{ ...base, id: 'q' }] as unknown as Parameters<typeof buildKatedraPack>[0], [], {}).profiles[0];
+    expect(plain).not.toHaveProperty('draft');
+  });
 });
+

@@ -71,6 +71,114 @@
       "reviewedBy": null,
       "recommendedFixerId": "font-fixer",
       "verifiedHash": "e34ef7c2c471f8ad43c0d3ce25d249fe8c3a28e5491dc2ca452c002ffadd4310"
+    },
+    {
+      "ruleId": "vuka-prehrambena-zavrsni--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Sažetak na hrvatskom i engleskom",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vuka-prehrambena-upute-2025",
+      "sourcePage": "poglavlje Struktura završnog rada",
+      "quote": "Sažetak mora biti napisan na hrvatskom i engleskom jeziku.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "vuka-prehrambena-zavrsni--page-count",
+      "checkId": "page-count",
+      "value": {
+        "min": 30
+      },
+      "category": "scope",
+      "label": "Najmanji opseg rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vuka-prehrambena-upute-2025",
+      "sourcePage": "poglavlje Struktura završnog rada",
+      "quote": "Preporuča se da završni rad sadržava minimalno 30 stranica, s 1800 znakova po stranici",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet izvora: 'Preporuča se'. Izvor dalje kaze 'odnosno oko 25 stranica rada bez dodataka'."
+    },
+    {
+      "ruleId": "vuka-prehrambena-zavrsni--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Položaj natpisa tablice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vuka-prehrambena-upute-2025",
+      "sourcePage": "poglavlje Rezultati",
+      "quote": "Naziv tablice se piše iznad tablice.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "vuka-prehrambena-zavrsni--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj natpisa slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vuka-prehrambena-upute-2025",
+      "sourcePage": "poglavlje Rezultati",
+      "quote": "Naziv slikovnog prikaza se piše ispod slike.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "vuka-prehrambena-zavrsni--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz tablicu i sliku (teorijski dio)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vuka-prehrambena-upute-2025",
+      "sourcePage": "poglavlje Rezultati",
+      "quote": "Nazivi slika i tablica u teorijskom dijelu moraju biti popraćeni odgovarajućim literaturnim citatom.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor to trazi samo za teorijski dio."
+    },
+    {
+      "ruleId": "vuka-prehrambena-zavrsni--citation-style",
+      "checkId": "citation-style",
+      "value": "custom",
+      "category": "citation",
+      "label": "Stil citiranja (Prezime, godina)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vuka-prehrambena-upute-2025",
+      "sourcePage": "poglavlje Literatura",
+      "quote": "jedan autor (Marković, 2019), dva autora (Perić i Marković, 2019) i više od dva autora (Marković i sur., 2019)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze citiranje u tekstu (Prezime, godina), popis abecednim redom; stil nije imenovan pa custom."
     }
   ]
 }

@@ -98,6 +98,22 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit"
+    },
+    {
+      "ruleId": "fgag-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {"captionPosition": {"table": "above", "figure": "below"}},
+      "category": "format",
+      "label": "Položaj natpisa tablice i slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fgag-predlozak-zavrsni-2026",
+      "sourcePage": "Predložak, odjeljak Označavanje grafičkih priloga i tablica",
+      "quote": "Pritom se legenda postavlja ispod grafičkih priloga i iznad tablice",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. TUMACENJE: grafički prilozi (slike, dijagrami itd.) preslikani na ključ figure."
     }
   ],
   "generatedAt": "2026-07-02"

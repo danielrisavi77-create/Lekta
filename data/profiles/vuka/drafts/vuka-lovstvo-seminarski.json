@@ -103,6 +103,67 @@
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+    },
+    {
+      "ruleId": "vuka-lovstvo-seminarski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj natpisa tablice i slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vuka-lovstvo-upute-2022",
+      "sourcePage": "poglavlje Razrada teme",
+      "quote": "Naslov-opis slike ili grafičkog prikaza piše se ispod slike, a tablice iznad.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "vuka-lovstvo-seminarski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "naslovna stranica",
+        "sadrzaj",
+        "uvod",
+        "razrada teme",
+        "zakljucak",
+        "literatura",
+        "popis priloga"
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vuka-lovstvo-upute-2022",
+      "sourcePage": "poglavlje Metodologija izrade seminarskog rada",
+      "quote": "Seminarski rad (stručni rad) sastoji se od sljedećih dijelova:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je uvodni redak popisa, ne pokriva stavke. Modalitet izvora: 'sastoji se od' (nije izrijekom 'obavezno')."
+    },
+    {
+      "ruleId": "vuka-lovstvo-seminarski--citation-style",
+      "checkId": "citation-style",
+      "value": "custom",
+      "category": "citation",
+      "label": "Stil citiranja (PREZIME, godina)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vuka-lovstvo-upute-2022",
+      "sourcePage": "poglavlje Razrada teme",
+      "quote": "jedan autor - (NYENHUIS, 1995)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze citiranje u tekstu u obliku (PREZIME, godina), 'i sur.' za vise autora, literatura abecednim redom; stil nije imenovan pa custom."
     }
   ]
 }

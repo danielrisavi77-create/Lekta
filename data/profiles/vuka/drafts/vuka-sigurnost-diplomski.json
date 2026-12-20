@@ -133,6 +133,114 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "note": "Odjeljak 3.6. Samo tekst uspravnih stranica. Ne primjenjivati raspon na naslovnicu ili položene stranice."
+    },
+    {
+      "ruleId": "vuka-sigurnost-diplomski--heading-rules-maxlevel",
+      "checkId": "heading-rules",
+      "value": {
+        "maxLevel": 4
+      },
+      "category": "structure",
+      "label": "Najveća dubina naslova",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vuka-sigurnost-upute-2026",
+      "sourcePage": null,
+      "quote": "raščlanjivanje unutar jedne glave ne bi trebalo prelaziti četiri razine",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet izvora: 'opća preporuka glasi: ... ne bi trebalo prelaziti četiri razine'. Izvor ne kaze broji li se glava kao prva razina. Lokator (nepotvrden): odjeljak 3.6. Tekst."
+    },
+    {
+      "ruleId": "vuka-sigurnost-diplomski--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Položaj natpisa tablice",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vuka-sigurnost-upute-2026",
+      "sourcePage": null,
+      "quote": "tablice se u radu označavaju isključivo tekstom iznad tablice",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika Lokator (nepotvrden): odjeljak 3.6. Tekst."
+    },
+    {
+      "ruleId": "vuka-sigurnost-diplomski--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj natpisa slike",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vuka-sigurnost-upute-2026",
+      "sourcePage": null,
+      "quote": "slike se u radu označavaju isključivo tekstom ispod slike",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika Lokator (nepotvrden): odjeljak 3.6. Tekst."
+    },
+    {
+      "ruleId": "vuka-sigurnost-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz tablicu i sliku u uglatoj zagradi",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vuka-sigurnost-upute-2026",
+      "sourcePage": null,
+      "quote": "dok je u uglatoj zagradi naznačen izvor tablice",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Isto za slike: 'u uglatoj zagradi označava izvor slike'. Lokator (nepotvrden): odjeljak 3.6. Tekst."
+    },
+    {
+      "ruleId": "vuka-sigurnost-diplomski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa mrežnom izvoru",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vuka-sigurnost-upute-2026",
+      "sourcePage": null,
+      "quote": "web stranica (Autor: Naziv članka, Internet stranica, pristupljeno, dd.mm.gg.)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika Lokator (nepotvrden): odjeljak 3.7. Literatura."
+    },
+    {
+      "ruleId": "vuka-sigurnost-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Sažetak i ključne riječi na hrvatskom i engleskom",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vuka-sigurnost-upute-2026",
+      "sourcePage": null,
+      "quote": "Nakon predgovora na zasebnoj strani piše se sažetak rada i ključne riječi na hrvatskom i engleskom jeziku.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor ne navodi najvecu duljinu ni broj kljucnih rijeci. Lokator (nepotvrden): odjeljak 3.4. Sažetak i ključne riječi."
     }
   ]
 }

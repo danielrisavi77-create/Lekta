@@ -263,6 +263,82 @@
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "verifiedHash": "2f1e177187c7871d78abba9d73b7827f92641587702269f83b44fea0d4792ec0"
+      },
+      {
+        "ruleId": "mef-diplomski--abstract-length",
+        "checkId": "abstract-length",
+        "value": {
+          "hrMax": 400,
+          "enMax": 400,
+          "bilingual": true
+        },
+        "category": "scope",
+        "label": "Najveća duljina sažetka (riječi)",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "mef-pravilnik-diplomski-2023",
+        "sourcePage": "Prilog: Upute za pisanje i tehničko opremanje diplomskog rada, Napomena o sažetku",
+        "quote": "Sažetak ima 200 do 400 riječ i",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi raspon 200 - 400 riječi (donja granica nije upisana jer oblik nema min), uključujući naslov, autora i ključne riječi, a sažetak i summary pišu se svaki na zasebnoj stranici; citat u izvoru ima razmak u \"riječ i\" (artefakt PDF-a)"
+      },
+      {
+        "ruleId": "mef-diplomski--keywords",
+        "checkId": "keywords",
+        "value": {
+          "min": 3,
+          "max": 5
+        },
+        "category": "scope",
+        "label": "Broj ključnih riječi",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "mef-pravilnik-diplomski-2023",
+        "sourcePage": "Prilog: Upute za pisanje i tehničko opremanje diplomskog rada, Napomena o sažetku",
+        "quote": "ključ ne riječ i (tri do pet ključ nih riječ i)",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je podijeljen u dva retka izvora i ima razmake (artefakt PDF-a)"
+      },
+      {
+        "ruleId": "mef-diplomski--element-caption-rules",
+        "checkId": "element-caption-rules",
+        "value": {
+          "captionPosition": {
+            "table": "above",
+            "figure": "below"
+          }
+        },
+        "category": "format",
+        "label": "Položaj naziva tablice i slike",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "mef-pravilnik-diplomski-2023",
+        "sourcePage": "Prilog: Upute za pisanje i tehničko opremanje diplomskog rada, Slike i tablice",
+        "quote": "nazivi i opisi slika uvijek pišu ISPOD slike, a nazivi i opisi tablica IZNAD tablice",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      },
+      {
+        "ruleId": "mef-diplomski--element-sources",
+        "checkId": "element-sources",
+        "value": true,
+        "category": "format",
+        "label": "Izvor uz preuzetu ilustraciju ili tablicu",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "mef-pravilnik-diplomski-2023",
+        "sourcePage": "Prilog: Upute za pisanje i tehničko opremanje diplomskog rada, Slike i tablice, Važna napomena",
+        "quote": "ste u svakom sluč aju DUŽNI navesti toč an izvor",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; odnosi se na ilustracije i tablice preuzete iz publikacija drugih autora; citat ima razmake (artefakt PDF-a)"
       }
     ]
   },

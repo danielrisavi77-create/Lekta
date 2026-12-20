@@ -1,6 +1,7 @@
 import { normalizeDoi, crossrefQueryUrl, crossrefWorksUrl } from './verify-existence';
 import type { CitationInput } from '../tools/citation';
 import { normalize } from '../utils/helpers';
+import { getNetworkTransport } from '../config/network';
 
 export interface BibliographyEnrichmentInput {
   id: string;
@@ -47,7 +48,7 @@ export async function enrichWithDomesticCorpus(
   options: { consent: boolean; fetchImpl?: typeof fetch; signal?: AbortSignal } = { consent: false },
 ): Promise<BibliographyEnrichmentCandidate[]> {
   if (!endpoint || options.consent !== true) return [];
-  const fetchImpl = options.fetchImpl || globalThis.fetch;
+  const fetchImpl = options.fetchImpl || getNetworkTransport('domestic-corpus');
   if (!fetchImpl) return [];
   try {
     const response = await fetchImpl(endpoint, {
@@ -75,9 +76,12 @@ function titleScore(left: string | undefined, right: string | undefined): number
   const a = normalize(left), b = normalize(right);
   if (!a || !b) return 0;
   if (a === b) return 1;
-  const words = new Set(a.split(/\s+/));
-  const shared = b.split(/\s+/).filter((word) => words.has(word)).length;
-  return shared / Math.max(words.size, b.split(/\s+/).length);
+  // normalize() brise razmake, pa se rijeci odvajaju PRIJE normalizacije (inace svaki ne-identican naslov dobije 0).
+  const tokens = (value: string | undefined) => String(value || '').split(/\s+/).map((word) => normalize(word)).filter(Boolean);
+  const words = new Set(tokens(left));
+  const other = tokens(right);
+  const shared = other.filter((word) => words.has(word)).length;
+  return shared / Math.max(words.size, other.length);
 }
 
 function crossrefFields(message: any): Partial<CitationInput> {
@@ -114,7 +118,7 @@ export async function enrichWithCrossref(
   options: { consent: boolean; fetchImpl?: FetchImpl; signal?: AbortSignal } = { consent: false },
 ): Promise<BibliographyEnrichmentCandidate[]> {
   if (options.consent !== true) return [];
-  const fetchImpl = options.fetchImpl || (globalThis.fetch as unknown as FetchImpl);
+  const fetchImpl = options.fetchImpl || (getNetworkTransport('crossref-enrichment') as unknown as FetchImpl | null);
   if (!fetchImpl) return [];
   const out: BibliographyEnrichmentCandidate[] = [];
   for (const input of inputs.slice(0, 60)) {

@@ -221,7 +221,8 @@
       "verifiedBy": "Daniel",
       "reviewedBy": "Daniel",
       "confirmedVia": "human-audit"
-    }
+    },
+    {"ruleId": "simet-zavrsni--abstract-length", "checkId": "abstract-length", "value": {"bilingual": true}, "category": "scope", "label": "Sažetak na hrvatskom i engleskom jeziku", "machineCheckable": true, "authority": "binding", "sourceId": "simet-pravilnik-studiranje", "sourcePage": "Prilog II, Shema, t.8", "quote": "te sažetak i ključne riječi na hrvatskom i engleskom jeziku", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor ne navodi broj riječi"}
   ],
   "generatedAt": "2026-07-16"
 }

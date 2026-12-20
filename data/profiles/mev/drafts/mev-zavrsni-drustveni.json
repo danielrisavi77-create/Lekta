@@ -177,6 +177,110 @@
       "lastVerified": "2026-07-28",
       "confirmedVia": "ai-1pass-batch",
       "verifiedHash": "7959f9530bfffe1ae3b969bd1e24578db08538ab4fbdffb6fece8cf200574a19"
+    },
+    {
+      "ruleId": "mev-zavrsni-drustveni--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 5,
+        "max": 7
+      },
+      "category": "scope",
+      "label": "Ključne riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "mev-predlozak-prilog2",
+      "sourcePage": "Prilog 2, Sažetak",
+      "quote": "ključne riječi rada, 5 – 7 riječi",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "mev-zavrsni-drustveni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      },
+      "category": "format",
+      "label": "Numeracija tablice i slike iznad sadržaja",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "mev-predlozak-prilog2",
+      "sourcePage": "Prilog 2, poglavlje 4. Tablice i ilustracije",
+      "quote": "Kod označavanja tablica, grafikona, slika i crteža, numeracija se piše iznad sadržaja označavanja, a izvor iz kojeg su preuzeti piše se ispod tablice.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: \"numeracija se piše iznad sadržaja označavanja\" shvaćeno kao natpis iznad tablice i slike; Upute za završni rad (mev.pdf) za slike dopuštaju i natpis ispod (\"preporuča se za tehničke znanosti\"), pa za ovaj društveni profil vrijedi predložak"
+    },
+    {
+      "ruleId": "mev-zavrsni-drustveni--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor ispod preuzetog prikaza",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "mev-predlozak-prilog2",
+      "sourcePage": "Prilog 2, poglavlje 4. Tablice i ilustracije",
+      "quote": "Ukoliko je tablica, grafikon, slika ili crtež preuzet iz drugih izvora, potrebno je navesti izvor ispod istih.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "mev-zavrsni-drustveni--citation-style",
+      "checkId": "citation-style",
+      "value": "harvard",
+      "category": "citation",
+      "label": "Stil citiranja autor-datum",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "mev-predlozak-prilog2",
+      "sourcePage": "Prilog 2, poglavlje 3. Navođenje referenci",
+      "quote": "Za navođenje referenci prilikom pisanja teksta predlaže se korištenje stila autor-datum.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet doslovno: \"predlaže se\"; TUMACENJE: izvor kaže \"Stil autor-datum opće je poznati kao Harvardski ili APA stil\" i preporuča stil uvriježen u struci (društvene znanosti APA); Upute za završni rad (mev.pdf) prepuštaju izbor stila studentu i mentoru"
+    },
+    {
+      "ruleId": "mev-zavrsni-drustveni--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Broj stranice uz citat",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "mev-predlozak-prilog2",
+      "sourcePage": "Prilog 2, poglavlje 3.1. Primjeri pisanja citata u tekstu",
+      "quote": "broj stranice poželjno je dodati radi lakšeg praćenja izvora.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet doslovno: \"poželjno je\""
+    },
+    {
+      "ruleId": "mev-zavrsni-drustveni--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum posjete mrežnom izvoru",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "mev-predlozak-prilog2",
+      "sourcePage": "Prilog 2, poglavlje 3.2.5. Mrežna stranica, e-izvori",
+      "quote": "Dostupno na: URL (datum posjete stranici)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: datum je dio predloška oblika reference za e-izvore, ne izričita zapovijed"
     }
   ]
 }

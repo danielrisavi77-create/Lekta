@@ -127,6 +127,123 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit"
+    },
+    {
+      "ruleId": "libertas-diplomski--page-count",
+      "checkId": "page-count",
+      "value": {
+        "min": 60,
+        "max": 80
+      },
+      "category": "scope",
+      "label": "Opseg rada",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "libertas-pravilnik-diplomski-2024",
+      "sourcePage": "Članak 2.",
+      "quote": "Preporučljivo je da ima od 60 do 80 stanica.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet doslovno: \"Preporučljivo je\" (u izvoru stoji \"stanica\")"
+    },
+    {
+      "ruleId": "libertas-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Naslovna stranica",
+        "Sadržaj",
+        "Sažetak",
+        "Summary",
+        "Uvod",
+        "Obrada teme",
+        "Zaključak",
+        "Popis literature",
+        "Popis tablica, slika i grafikona",
+        "Životopis"
+      ],
+      "category": "structure",
+      "label": "Dijelovi diplomskog rada",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "libertas-pravilnik-diplomski-2024",
+      "sourcePage": "Članak 3.",
+      "quote": "Dijelovi diplomskog rada su:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo uvodni redak popisa; izostavljeno: korice (tvrdi uvez), \"problem istraživanja (za znanstveno-istraživački rad)\" i \"prilog (ako postoji)\" kao uvjetni dijelovi; u izvoru su uz sažetak navedene i ključne riječi, a uz summary key words"
+    },
+    {
+      "ruleId": "libertas-diplomski--heading-rules",
+      "checkId": "heading-rules",
+      "value": {
+        "maxLevel": 3
+      },
+      "category": "structure",
+      "label": "Najviše tri razine poglavlja",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "libertas-pravilnik-diplomski-2024",
+      "sourcePage": "Članak 3.",
+      "quote": "Sadržaj treba biti strukturiran najviše do treće razine.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor ograničava razine u sadržaju, preslikano na razine naslova"
+    },
+    {
+      "ruleId": "libertas-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      },
+      "category": "format",
+      "label": "Naslov tablice, slike i grafikona iznad prikaza",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "libertas-pravilnik-diplomski-2024",
+      "sourcePage": "Članak 3.",
+      "quote": "Tablice, slike i grafikoni moraju iznad prikaza imati odgovarajući naslov i biti numerirane, a ispod prikaza navedeni izvori.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "libertas-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor ispod tablice, slike i grafikona",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "libertas-pravilnik-diplomski-2024",
+      "sourcePage": "Članak 3.",
+      "quote": "Tablice, slike i grafikoni moraju iznad prikaza imati odgovarajući naslov i biti numerirane, a ispod prikaza navedeni izvori.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "libertas-diplomski--citation-style",
+      "checkId": "citation-style",
+      "value": "harvard",
+      "category": "citation",
+      "label": "Stil citiranja literature",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "libertas-pravilnik-diplomski-2024",
+      "sourcePage": "Članak 3.",
+      "quote": "Za citiranje se preporuča koristiti američki (harvardski) stil",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet doslovno: \"preporuča se\"; izvor dopušta i drugi standardni stil (npr. APA) uz strogo poštivanje njegovih pravila"
     }
   ],
   "generatedAt": "2026-07-02"

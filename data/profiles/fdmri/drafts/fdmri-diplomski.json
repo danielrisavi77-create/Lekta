@@ -176,6 +176,112 @@
       "verifiedBy": "Daniel",
       "reviewedBy": "Daniel",
       "confirmedVia": "human-audit"
+    },
+    {
+      "ruleId": "fdmri-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 250
+      },
+      "category": "scope",
+      "label": "Najveća duljina sažetka",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fdmri-naputak-diplomski-2025",
+      "sourcePage": "Naputak, 3. Tehničke upute, Tijelo diplomskog rada, Sažetak",
+      "quote": "U sažetku je potrebno ukratko, na jednoj stranici, s najviše 250 riječi, prikazati najvažnije dijelove diplomskog rada.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "fdmri-diplomski--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Ključne riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fdmri-naputak-diplomski-2025",
+      "sourcePage": "Naputak, 3. Tehničke upute, Tijelo diplomskog rada, Sažetak",
+      "quote": "Ispod sažetka potrebno je navesti 3 - 5 ključne riječi abecednim redom.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "fdmri-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Naslov tablice iznad, naslov slike ispod",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fdmri-naputak-diplomski-2025",
+      "sourcePage": "Naputak, 3. Tehničke upute, Privici",
+      "quote": "Naslovi slika nalaze se uvijek ispod tijela slika, a naslovi tablica nalaze se uvijek iznad tijela tablica.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor sheme, grafikone, dijagrame i prikaze svrstava u skupinu slike"
+    },
+    {
+      "ruleId": "fdmri-diplomski--citation-style",
+      "checkId": "citation-style",
+      "value": "vancouver",
+      "category": "citation",
+      "label": "Vancouverski stil citiranja",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fdmri-naputak-diplomski-2025",
+      "sourcePage": "Naputak, 3. Tehničke upute, Literatura",
+      "quote": "Za citiranje se koristi Vancouverski stil (International Committee of Medical Journal Editors)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "fdmri-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Referenca uz preuzete slike i tablice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fdmri-naputak-diplomski-2025",
+      "sourcePage": "Naputak, 3. Tehničke upute, Literatura",
+      "quote": "pri preuzimanju slika, tablica i ostalog vizualnog materijala;",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: stavka popisa \"Korištene reference u radu navodimo:\", reference se traži pri preuzimanju vizualnog materijala"
+    },
+    {
+      "ruleId": "fdmri-diplomski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum citiranja mrežne stranice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fdmri-naputak-diplomski-2025",
+      "sourcePage": "Naputak, 3. Tehničke upute, Literatura",
+      "quote": "datum zadnjeg ažuriranja i citiranja mrežne stranice",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: stavka popisa brojčanih podataka koje referenca donosi; primjeri u izvoru imaju \"[pristupljeno ...]\"; izostavljen required-sections jer izvor daje dvije varijante sastavnica (pregledni i znanstveni/stručni rad)"
     }
   ],
   "generatedAt": "2026-07-16"

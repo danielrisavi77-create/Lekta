@@ -174,6 +174,120 @@
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit",
       "note": "Kanonizirano 2026-08-30. \"apa\" NIJE token koji motor poznaje, pa je `citationMeta` tiho padao na `custom` i gasio autor-godina provjere: profil je tvrdio APA, a dobivao granu \"bez stila\". Izvor imenuje APA ali ne navodi izdanje; `apa7` je TUMACENJE, jer je sedmo izdanje vazece, a motor nema token za APA bez izdanja. Alternativa `custom` bi odbacila autor-godina provjere koje izvor izricito trazi, pa bi pogrijesila vise."
+    },
+    {
+      "ruleId": "vkjs-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 250
+      },
+      "category": "scope",
+      "label": "Najveća duljina sažetka (riječi)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vkjs-upute-zavrsni-diplomski-2024",
+      "sourcePage": "2.4. Sažetak",
+      "quote": "Sažetak: na hrvatskom jeziku od 200 do 250 riječi",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi raspon 200 - 250 riječi (donja granica nije upisana jer oblik nema min), sažetak samo na hrvatskom"
+    },
+    {
+      "ruleId": "vkjs-diplomski--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 6
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vkjs-upute-zavrsni-diplomski-2024",
+      "sourcePage": "2.4. Sažetak",
+      "quote": "Ispod sažetka pišu se ključne riječi kojih treba biti najmanje tri, a najviše šest.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je u izvoru podijeljen u dva retka"
+    },
+    {
+      "ruleId": "vkjs-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj naslova tablice i slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vkjs-upute-zavrsni-diplomski-2024",
+      "sourcePage": "1.17.",
+      "quote": "Broj i naslov tablice navodi se iznad tablice, kod grafikona i slike navode se ispod njih.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je u izvoru podijeljen u dva retka"
+    },
+    {
+      "ruleId": "vkjs-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz preuzetu tablicu ili sliku",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vkjs-upute-zavrsni-diplomski-2024",
+      "sourcePage": "1.17.",
+      "quote": "Ako je tablica ili slika preuzeta iz literature, točan izvor potrebno je navesti u popisu literature.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor traži navođenje izvora u popisu literature (oblik \"Slika 1.: izvor\"), ne nužno uz sam prikaz; citat je u izvoru podijeljen u dva retka"
+    },
+    {
+      "ruleId": "vkjs-diplomski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Broj stranice uz doslovni citat",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vkjs-upute-zavrsni-diplomski-2024",
+      "sourcePage": "Citiranje u tekstu",
+      "quote": "Navođenje broja (brojeva) stranica obavezno je kod doslovnih citata.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; za parafrazu izvor navodi stranicu kao \"poželjno\""
+    },
+    {
+      "ruleId": "vkjs-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Izjava o autorstvu",
+        "Sažetak",
+        "Sadržaj",
+        "Uvod",
+        "Razrada teme",
+        "Zaključak",
+        "Literatura"
+      ],
+      "category": "structure",
+      "label": "Struktura završnog/diplomskog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vkjs-upute-zavrsni-diplomski-2024",
+      "sourcePage": "2. Struktura završnog/diplomskog rada",
+      "quote": "STRUKTURA ZAVRŠNOG/DIPLOMSKOG RADA",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo naslov odjeljka, popis (točke 2.1 do 2.9) je u sljedećim odlomcima; izvor navodi i korice te stranicu sa zahvalama (\"ova stranica je proizvoljna\"), koje nisu upisane"
     }
   ],
   "generatedAt": "2026-07-02"

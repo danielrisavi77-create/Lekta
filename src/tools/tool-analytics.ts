@@ -12,6 +12,7 @@
 // oznacenu CTA ili staru #analyzer poveznicu, delegirano).
 
 import { DEPLOYMENT_CONFIG } from '../config/deployment';
+import { getNetworkTransport } from '../config/network';
 
 const CONSENT_KEY = 'lekta.analytics-consent.v1';
 const PRODUCTION_KEY = 'lekta.production.v2.1';
@@ -53,9 +54,11 @@ function consentGranted(): boolean {
 /** Salje dogadjaj SAMO uz vec danu privolu (fail-closed, isto kao trackEvent u app.ts). */
 export async function trackToolEvent(event: string): Promise<boolean> {
   const endpoint = analyticsEndpoint();
-  if (!endpoint || !consentGranted()) return false;
+  // L2: prijenos iz registra (src/config/network.ts); iskljucen prijenos znaci bez slanja.
+  const send = getNetworkTransport('tool-analytics');
+  if (!endpoint || !consentGranted() || !send) return false;
   try {
-    await fetch(endpoint, {
+    await send(endpoint, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ event, path: location.pathname || '/', timestamp: new Date().toISOString() }),
@@ -94,6 +97,7 @@ function ensureBanner(): HTMLElement | null {
 
 function renderBanner(): void {
   if (!analyticsEndpoint()) return; // admin je eksplicitno ugasio analitiku
+  if (!getNetworkTransport('tool-analytics')) return; // ugradbeni potrosac iskljucio je analitiku: nema ni pitanja o privoli
   if (readJson(CONSENT_KEY)) return; // izbor je vec napravljen, bilo gdje na stranici
   ensureBanner()?.classList.add('is-visible');
 }

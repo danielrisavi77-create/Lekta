@@ -129,6 +129,135 @@
       "reviewedBy": "Daniel Risavi",
       "lastVerified": "2026-07-27",
       "confirmedVia": "ai-1pass-batch"
+    },
+    {
+      "ruleId": "ftrr-diplomski--page-count",
+      "checkId": "page-count",
+      "value": {
+        "min": 40,
+        "max": 50
+      },
+      "category": "scope",
+      "label": "Opseg rada od Uvoda do Zaključka (40 do 50 str.)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourcePage": "čl. 12. st. 3",
+      "quote": "Rad bez priloga bi trebao sadržavati, na prijediplomskim studijima najmanje 20 stranica i ne više od 40, a na diplomskim studijima najmanje 40 stranica i ne više od 50, od Uvoda do Zaključka.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"bi trebao\"; vrijednost za diplomski studij; mjeri se od Uvoda do Zaključka, bez priloga)"
+    },
+    {
+      "ruleId": "ftrr-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 300,
+        "enMax": 300,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Sažetak do 300 riječi, hrvatski i engleski ili njemački",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourcePage": "čl. 12. st. 2.",
+      "quote": "sažetka (od 100 do 300 riječi) i ključnih riječi (od 3 do 5 ključnih riječi) na hrvatskom i engleskom ili njemačkom jeziku",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvor navodi raspon 100 do 300 riječi, upisana je samo gornja granica; drugi jezik je engleski ili njemački; enMax je TUMACENJE (isti raspon za sažetak na drugom jeziku))"
+    },
+    {
+      "ruleId": "ftrr-diplomski--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Ključne riječi (3 do 5)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourcePage": "čl. 12. st. 2.",
+      "quote": "sažetka (od 100 do 300 riječi) i ključnih riječi (od 3 do 5 ključnih riječi) na hrvatskom i engleskom ili njemačkom jeziku",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "ftrr-diplomski--citation-style",
+      "checkId": "citation-style",
+      "value": "harvard",
+      "category": "citation",
+      "label": "Harvardski način citiranja",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourcePage": "čl. 23. st. 1.",
+      "quote": "Student u tekstu završnog/diplomskog rada obvezno navodi izvor korištene literature harvardskim načinom citiranja",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "ftrr-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      },
+      "category": "format",
+      "label": "Naslov iznad tablice i slike, izvor ispod",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourcePage": "čl. 24. st. 5.",
+      "quote": "Naslov tablice, slike, sheme, grafikona i formule se piše iznad same tablice, izvor ispod.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "ftrr-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz tablice, slike, sheme i grafikone",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourcePage": "čl. 23. st. 2.",
+      "quote": "Kada je student autor tablica, slika, shema, grafikona, formula i priloga, kao izvor navodi se",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "ftrr-diplomski--heading-rules",
+      "checkId": "heading-rules",
+      "value": {
+        "maxLevel": 3
+      },
+      "category": "structure",
+      "label": "Decimalna numeracija do tri jedinice",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourcePage": "čl. 18. st. 2.",
+      "quote": "ali najviše do tri decimalne jedinice arapskih brojeva",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
     }
   ]
 }

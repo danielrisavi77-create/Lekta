@@ -151,6 +151,22 @@
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
       "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash."
+    },
+    {
+      "ruleId": "pravos-doktorski--required-sections",
+      "checkId": "required-sections",
+      "value": ["Naslovnica", "Naslovnica na engleskom", "Sažetak", "Ključne riječi", "Sadržaj", "Tekst rada (uvod, poglavlja s razradom teme, zaključak)", "Popis literature", "Životopis autora s popisom objavljenih djela", "Izjave (izvornost, pohrana u repozitorij)"],
+      "category": "structure",
+      "label": "Obvezni sadržaj doktorske disertacije",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "pravos-upute-doktorski",
+      "sourcePage": "Obvezni sadržaj rada",
+      "quote": "Obvezni sadržaj rada:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Citat je samo uvodni redak popisa; stavke stoje u zasebnim odlomcima izvora. Izostavljene su stavke koje izvor označava kao opcijske (stranica o mentoru, zahvale, prilozi) i uvjetna stavka (prošireni sažetak, samo ako rad nije pisan na hrvatskom/engleskom). Naslovnica na engleskom: u izvoru na hrvatskom ako je rad pisan engleski."
     }
   ]
 }

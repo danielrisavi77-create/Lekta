@@ -232,6 +232,54 @@
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+    },
+    {
+      "ruleId": "arca-ikmp-seminarski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {"captionPosition": {"table": "above", "figure": "above"}},
+      "category": "format",
+      "label": "Broj i naziv tablice, slike i grafikona iznad",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "arca-seminarski-upute-2025",
+      "sourcePage": "1.5.6. Tablice, slike, grafikoni",
+      "quote": "Broj i naziv navode se iznad tablice, slike ili grafikona.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Izvor dodaje: ako se naziv slike ili grafikona nalazi na samoj slici, iznad se piše samo broj."
+    },
+    {
+      "ruleId": "arca-ikmp-seminarski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor ispod tablice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "arca-seminarski-upute-2025",
+      "sourcePage": "1.5.6. Tablice, slike, grafikoni",
+      "quote": "Izvor se navodi ispod tablice veličinom slova 10.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. TUMACENJE: izvor to izričito kaže za tablice; primjeri u uputama imaju \"Izvor:\" i uz grafikone."
+    },
+    {
+      "ruleId": "arca-ikmp-seminarski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa mrežnoj stranici",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "arca-seminarski-upute-2025",
+      "sourcePage": "2.3.8. Citiranje izvora s interneta",
+      "quote": "Naslov stranice. Potpuna URL adresa (pristupljeno datum posjeta stranici).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Isto vrijedi za članke u elektroničkom časopisu (\"pristupljeno datum posjeta stranici\")."
     }
   ]
 }

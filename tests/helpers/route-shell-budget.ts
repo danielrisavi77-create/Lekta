@@ -27,9 +27,12 @@ const FORBIDDEN_SHELL_GRAPH_RULES = [
  * 2026-09-23, drugi krug popravka: cijeli graf trake je 6,3 KB gzip JS). Alternativa bi bila
  * prepisan iznos u traci, dakle drugi izvor cijene, tocno ono sto Z11 uklanja.
  *
+ * `src/report/work-types.ts` (L2, DAN-1628): popis vrsta rada koji `pricing.ts` uvozi i ponovno
+ * izvozi. Datoteka nema nijedan import, samo tip i tablicu tierova, pa ne siri graf trake.
+ *
  * Iznimka je STAZA, ne uzorak: `src/report/repair-history.ts` i dalje pada.
  */
-const SHELL_GRAPH_ALLOWLIST: readonly string[] = ['src/report/pricing.ts'];
+const SHELL_GRAPH_ALLOWLIST: readonly string[] = ['src/report/pricing.ts', 'src/report/work-types.ts'];
 
 export interface RouteShellBudgetMeasurement {
   readonly jsGzipBytes: number;

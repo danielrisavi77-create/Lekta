@@ -173,6 +173,89 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit"
+    },
+    {
+      "ruleId": "mev-zavrsni--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Naslov",
+        "Sažetak",
+        "Sadržaj",
+        "Uvod",
+        "Cilj rada/istraživanja",
+        "Materijali i metode",
+        "Rezultati",
+        "Rasprava",
+        "Zaključci",
+        "Popis literature",
+        "Prilozi"
+      ],
+      "category": "structure",
+      "label": "Osnovni dijelovi završnog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "mev-upute-zavrsni",
+      "sourcePage": "Upute, Osnovni dijelovi završnog rada",
+      "quote": "Osnovni dijelovi završnog rada su:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo uvodni redak popisa; Prilozi su u izvoru dani bez rednog broja"
+    },
+    {
+      "ruleId": "mev-zavrsni--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 5,
+        "max": 7
+      },
+      "category": "scope",
+      "label": "Ključne riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "mev-upute-zavrsni",
+      "sourcePage": "Upute, Sažetak",
+      "quote": "Preporučen broj ključnih riječi je od 5-7.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet doslovno: \"Preporučen\""
+    },
+    {
+      "ruleId": "mev-zavrsni--element-caption-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Naziv tablice iznad tablice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "mev-upute-zavrsni",
+      "sourcePage": "Upute, Preporuke za tehničko oblikovanje rada, t. 17",
+      "quote": "Nazivi tablica se numeriraju (arapskim rednim brojevima) i pišu iznad njih, a ispod se piše izvor iz kojeg su preuzeti.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; odjeljak je naslovljen \"Preporuke za tehničko oblikovanje rada\"; položaj natpisa slike izvor ostavlja izboru (iznad ili ispod, uz dogovor s mentorom) pa nije upisan"
+    },
+    {
+      "ruleId": "mev-zavrsni--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor ispod tablice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "mev-upute-zavrsni",
+      "sourcePage": "Upute, Preporuke za tehničko oblikovanje rada, t. 17",
+      "quote": "Nazivi tablica se numeriraju (arapskim rednim brojevima) i pišu iznad njih, a ispod se piše izvor iz kojeg su preuzeti.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; odjeljak je naslovljen \"Preporuke za tehničko oblikovanje rada\""
     }
   ],
   "generatedAt": "2026-07-03"

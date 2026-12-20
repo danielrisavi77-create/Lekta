@@ -7,6 +7,55 @@ import rawVerified from '../data/profiles/verified-profiles.json';
 import rawLegal from '../data/profiles/legal-departments.json';
 
 describe('rule-compiler faithfulness', () => {
+  it('vise unosa o natpisima se spaja, ne prepisuje (fetpu-seminarski, 2026-12-19)', () => {
+    const profile: ThesisProfile = {
+      id: 'demo-captions',
+      rules: {},
+      ruleEntries: [
+        { ruleId: 'r-t', checkId: 'element-caption-rules', value: { labels: { table: 'Tablica' }, captionPosition: { table: 'above' } } },
+        { ruleId: 'r-f', checkId: 'element-caption-rules', value: { labels: { figure: 'Slika' }, captionPosition: { figure: 'below' } } },
+        { ruleId: 'r-s', checkId: 'element-caption-rules', value: { sourceRequired: true } },
+      ],
+    };
+    expect(compileEffectiveRules(profile).elementCaptionRules).toEqual({
+      labels: { table: 'Tablica', figure: 'Slika' }, captionPosition: { table: 'above', figure: 'below' }, sourceRequired: true,
+    });
+    // Negativna kontrola: jedan unos ostaje tocno svoja vrijednost.
+    expect(compileEffectiveRules({ id: 'x', rules: {}, ruleEntries: [profile.ruleEntries![2]] }).elementCaptionRules).toEqual({ sourceRequired: true });
+  });
+
+  it('opseg u karticama pod word-count postaje znakovi, ne rijeci (kbf, 2026-12-19)', () => {
+    const entry = { ruleId: 'r-w', checkId: 'word-count', value: { min: 25, unit: 'kartica' } };
+    expect(compileEffectiveRules({ id: 'k', rules: {}, ruleEntries: [entry] } as ThesisProfile)).toEqual({ charMin: 45000 });
+    // Negativna kontrola: bez jedinice vrijednost ostaje broj rijeci.
+    expect(compileEffectiveRules({ id: 'w', rules: {}, ruleEntries: [{ ...entry, value: { min: 25 } }] } as ThesisProfile)).toEqual({ wordMin: 25 });
+  });
+
+  it('pravila za pisanje imaju svoje checkId-eve: znakovi, kljucne rijeci, sazetak, datum pristupa, stranica uz citat, izvor uz prikaz', () => {
+    const profile: ThesisProfile = {
+      id: 'demo-writing',
+      rules: {},
+      ruleEntries: [
+        { ruleId: 'r-c', checkId: 'char-count', value: { min: 45000, max: 72000 } },
+        { ruleId: 'r-k', checkId: 'keywords', value: { min: 3, max: 5 } },
+        { ruleId: 'r-a', checkId: 'abstract-length', value: { hrMax: 250, enMax: 250, bilingual: true } },
+        { ruleId: 'r-d', checkId: 'access-date', value: true },
+        { ruleId: 'r-q', checkId: 'quote-locator', value: true },
+        { ruleId: 'r-e', checkId: 'element-sources', value: true },
+      ],
+    };
+    const diagnostics: Parameters<typeof collectCompileDiagnostics>[0] = [profile];
+    expect(collectCompileDiagnostics(diagnostics)).toEqual([]);
+    expect(compileEffectiveRules(profile)).toEqual({
+      charMin: 45000, charMax: 72000, keywordMin: 3, keywordMax: 5, abstractMaxWordsHr: 250, abstractMaxWordsEn: 250,
+      requireBilingualAbstracts: true, accessDate: true, quoteLocatorRequired: true, requireElementSources: true,
+    });
+    // Negativna kontrola: nacrt (draft) se prepoznaje, ali ne mijenja pravila.
+    const pending = { ...profile, ruleEntries: profile.ruleEntries!.map((e) => ({ ...e, status: 'draft' as const })) };
+    expect(compileEffectiveRules(pending)).toEqual({});
+    expect(collectCompileDiagnostics([pending])).toEqual([]);
+  });
+
   it('effectiveRules deep-equals rules kada nema ruleEntries', () => {
     const profile: ThesisProfile = {
       id: 'fpzg-politologija-diplomski',

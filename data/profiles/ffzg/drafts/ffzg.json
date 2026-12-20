@@ -133,6 +133,29 @@
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "verifiedHash": "569ef74171db53273efeada5532f0d0b0a520335f725f66f2136c0aad190486e"
+      },
+      {
+        "ruleId": "ffzg-informacijske-zavrsni--element-caption-rules",
+        "checkId": "element-caption-rules",
+        "value": {
+          "captionPosition": {
+            "table": "above",
+            "figure": "below"
+          }
+        },
+        "category": "format",
+        "label": "Natpisi: broj i naslov tablice iznad, slike ispod",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "ffzg-inf-diplomski-2024",
+        "sourcePage": "str. 7, odjeljak 3.5. Slike i tablice",
+        "quote": "Redni broj i naslov stavljaju se iznad tablica, ali uvijek ispod slika i grafikona.",
+        "status": "draft",
+        "scored": false,
+        "lastVerified": null,
+        "verifiedBy": null,
+        "reviewedBy": null,
+        "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
       }
     ],
     "ffzg-filozofija-diplomski": [

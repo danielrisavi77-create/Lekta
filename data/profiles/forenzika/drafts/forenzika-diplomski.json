@@ -294,7 +294,9 @@
       "scored": false,
       "note": "Advisory: dualno/ambiguozno u izvoru (vidi quote).",
       "verifiedHash": "6eed97bb4df913d63e75e9875b112e634c8964554f6805012cde652ae1972841"
-    }
+    },
+    {"ruleId": "forenzika-diplomski--abstract-length", "checkId": "abstract-length", "value": {"hrMax": 400, "enMax": 400, "bilingual": true}, "category": "scope", "label": "Najveća duljina sažetka (400 riječi)", "machineCheckable": true, "authority": "binding", "sourceId": "forenzika-pravilnik-diplomski", "sourcePage": "Članak 8", "quote": "Sažetak treba biti strukturiran (Cilj, Metode, Rezultati, Zaključci) i ne dulji od 400 riječi.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; granica stoji iza 'Sažetci (na hrvatskom i engleskom jeziku)', pa je upisana za oba jezika"},
+    {"ruleId": "forenzika-diplomski--reference-count", "checkId": "reference-count", "value": 15, "category": "scope", "label": "Najmanji broj referencija", "machineCheckable": true, "authority": "binding", "sourceId": "forenzika-pravilnik-diplomski", "sourcePage": "Članak 8", "quote": "Svaki rad treba imati 15 - 30 (pročitanih) referencija", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvorni oblik: 15 do 30 referencija (gornja granica nema ključa u shemi)"}
   ],
   "generatedAt": "2026-07-16"
 }

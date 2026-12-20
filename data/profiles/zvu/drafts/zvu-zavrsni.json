@@ -126,6 +126,140 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit"
+    },
+    {
+      "ruleId": "zvu-zavrsni--reference-count",
+      "checkId": "reference-count",
+      "value": 15,
+      "category": "scope",
+      "label": "Najmanje 15 izvora literature",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "zvu-pravilnik-zavrsni-2015",
+      "sourcePage": "Članak 12.",
+      "quote": "minimalno 15 izvora literature",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; tekstni sloj PDF-a ima oštećenja slova pa je citat ograničen na čisti dio rečenice"
+    },
+    {
+      "ruleId": "zvu-zavrsni--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Vanjska naslovna stranica",
+        "Unutarnja naslovna stranica",
+        "Sadržaj",
+        "Sažetak",
+        "Ključne riječi",
+        "Uvod",
+        "Središnji dio rada",
+        "Zaključak",
+        "Popis literature",
+        "Prilozi"
+      ],
+      "category": "structure",
+      "label": "Dijelovi završnog rada",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "zvu-pravilnik-zavrsni-2015",
+      "sourcePage": "Prilog 2, Struktura i sadržaj završnog rada",
+      "quote": "Završni rad sastoji se od:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo uvodni redak popisa; izostavljena Zahvala (student je dodaje \"ako želi\"); središnji dio se razlikuje po vrsti rada (razrada teme, odnosno cilj istraživanja, materijali i metode, rezultati, rasprava); tekstni sloj PDF-a ima oštećenja slova"
+    },
+    {
+      "ruleId": "zvu-zavrsni--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 500
+      },
+      "category": "scope",
+      "label": "Opseg sažetka",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "zvu-pravilnik-zavrsni-2015",
+      "sourcePage": "Članak 12.",
+      "quote": "Opseg sažetka je 300-500",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi i donju granicu 300 (shema je ne podržava); TUMACENJE: jedinica nije u citatu jer je riječ u tekstnom sloju oštećena (\"riječ\"), čita se kao riječi"
+    },
+    {
+      "ruleId": "zvu-zavrsni--keywords",
+      "checkId": "keywords",
+      "value": {
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Najviše 5 ključnih riječi",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "zvu-pravilnik-zavrsni-2015",
+      "sourcePage": "Prilog 2, Struktura i sadržaj završnog rada",
+      "quote": "Navodi se najviše 5",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; tekstni sloj PDF-a ima oštećenja slova (\"5 riječ\")"
+    },
+    {
+      "ruleId": "zvu-zavrsni--heading-rules",
+      "checkId": "heading-rules",
+      "value": {
+        "maxLevel": 2
+      },
+      "category": "structure",
+      "label": "Sadržaj do dvije razine",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "zvu-pravilnik-zavrsni-2015",
+      "sourcePage": "Članak 12.",
+      "quote": "na najviše dvije razine",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor ograničava razine u sadržaju (\"Sadržaj ... Treba biti razrađen na najviše dvije razine\"), preslikano na razine naslova"
+    },
+    {
+      "ruleId": "zvu-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Naslov tablice i grafa iznad, naslov slike ispod",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "zvu-pravilnik-zavrsni-2015",
+      "sourcePage": "Prilog 2, Tehničko oblikovanje rada",
+      "quote": "Naslov tablice, ili grafa piše se iznad tablice ili grafa. Naslov slike piše se ispod slike.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; odjeljak je naslovljen \"Preporuke za tehničko oblikovanje rada\"; graf je u izvoru uz tablicu"
+    },
+    {
+      "ruleId": "zvu-zavrsni--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor ispod preuzetog prikaza",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "zvu-pravilnik-zavrsni-2015",
+      "sourcePage": "Prilog 2, Tehničko oblikovanje rada",
+      "quote": "slika ili graf preuzet iz drugog izvora potrebno je navesti izvor (knjiga, mrežna stranica) ispod njih",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; odjeljak je naslovljen \"Preporuke za tehničko oblikovanje rada\"; rečenica počinje \"Ako je tablica,\" na prethodnoj stranici pa je citat počinje usred rečenice"
     }
   ],
   "generatedAt": "2026-07-02"

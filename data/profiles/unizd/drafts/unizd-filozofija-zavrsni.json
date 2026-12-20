@@ -58,6 +58,31 @@
       "reviewedBy": null,
       "verifiedHash": "eeee49f6f617aeeb49a147bbe9a141b8f90dc4b569dd704577aadfd083bf6392",
       "note": "Primjena preporuke je zaustavljena dok se ne potvrdi snimka koja odgovara otisku izvora."
+    },
+    {
+      "ruleId": "unizd-filozofija-zavrsni--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Sažetak",
+        "Ključne riječi",
+        "Uvod",
+        "Razrada teme (poglavlja i podpoglavlja)",
+        "Zaključak",
+        "Literatura"
+      ],
+      "category": "structure",
+      "label": "Obvezne cjeline završnog rada (preporuka Stručnog vijeća)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-filozofija-preporuke-zavrsni",
+      "sourcePage": "Preporuke Stručnog vijeća (završni), odlomak o cjelinama rada",
+      "quote": "Sažetak nije prevedni zaključak. U sažetku se donosi ukratko cilj, metodologija i rezultat rada. Uvod, razrada teme (poglavlja i podpoglavlja), zaključak, literatura.",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
     }
   ]
 }

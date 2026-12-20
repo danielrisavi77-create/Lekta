@@ -208,6 +208,29 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "verifiedHash": "9c6e95ab738afce19518872a512c3a45565e3f64657ab41e5cd90c98fc51cd87"
+    },
+    {
+      "ruleId": "ffzg-lingvistika-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "below",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpisi tablica i slika (ispod)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffzg-lingvistika-diplomski-2024",
+      "sourcePage": "str. 3, odjeljak Oblikovanje teksta (Smjernice časopisa Suvremena lingvistika), točka 9",
+      "quote": "Tablice i slike u radu trebaju biti označene riječju Tablica ili Slika te brojem, veličina fonta 11, te smještene ispod tablice ili slike",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
     }
   ],
   "generatedAt": "2026-07-02"

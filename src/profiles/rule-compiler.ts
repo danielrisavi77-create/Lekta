@@ -49,6 +49,12 @@ export const COMPILED_CHECK_IDS = [
   'footnote-justify',
   'heading-rules',
   'element-caption-rules',
+  'char-count',
+  'keywords',
+  'abstract-length',
+  'access-date',
+  'quote-locator',
+  'element-sources',
   'bibliography-rules',
   'citation-sync-rules',
   'legal-footnote-repair-rules',
@@ -66,6 +72,15 @@ function boolOf(value: unknown): boolean {
     return !!(value as Record<string, unknown>).required;
   }
   return !!value;
+}
+
+/** Spoji dva objekta pravila: kljucevi drugog imaju prednost, ugnijezdeni obicni objekti spajaju se rekurzivno. */
+function mergeObjects(base: unknown, next: unknown): unknown {
+  const plain = (v: unknown): v is Record<string, unknown> => !!v && typeof v === 'object' && !Array.isArray(v);
+  if (!plain(base) || !plain(next)) return next;
+  const out: Record<string, unknown> = { ...base };
+  for (const [key, value] of Object.entries(next)) out[key] = plain(out[key]) && plain(value) ? mergeObjects(out[key], value) : value;
+  return out;
 }
 
 function clone<T>(value: T): T {
@@ -158,6 +173,12 @@ function applyEntry(eff: EffectiveRules, entry: RuleEntry): boolean {
     case 'required-sections': eff.requiredSections = normalizeRequiredSections(value); return true;
     case 'reference-count': eff.minReferences = value; return true;
     case 'word-count':
+      // Opseg zapisan u karticama nije broj rijeci: 1 autorska kartica = 1800 znakova s razmacima.
+      if (value && typeof value === 'object' && value.unit === 'kartica') {
+        if (value.min != null) eff.charMin = value.min * 1800;
+        if (value.max != null) eff.charMax = value.max * 1800;
+        return true;
+      }
       if (value && typeof value === 'object') {
         if (value.min != null) eff.wordMin = value.min;
         if (value.max != null) eff.wordMax = value.max;
@@ -193,7 +214,34 @@ function applyEntry(eff: EffectiveRules, entry: RuleEntry): boolean {
     // izraziti. NE dodaje bodove: sve cetiri grane ulaze u JEDNU provjeru (`footFmtOk`).
     case 'footnote-justify': eff.footnoteJustify = boolOf(value); return true;
     case 'heading-rules': eff.headingRules = value; return true;
-    case 'element-caption-rules': eff.elementCaptionRules = value; return true;
+    // Vise unosa iste osi (npr. jedan za tablice, drugi za slike, svaki sa svojim citatom) se SPAJA.
+    // Prije je zadnji unos prepisivao prethodni, pa je fetpu-seminarski izgubio oznake natpisa i
+    // zadrzao samo `sourceRequired`. Ugnijezdeni objekti (labels, captionPosition) spajaju se po kljucu.
+    case 'element-caption-rules': eff.elementCaptionRules = mergeObjects(eff.elementCaptionRules, value); return true;
+    // Opseg u ZNAKOVIMA s razmacima (kartica = 1800 znakova); nije riječ ni stranica.
+    case 'char-count':
+      if (value && typeof value === 'object') {
+        if (value.min != null) eff.charMin = value.min;
+        if (value.max != null) eff.charMax = value.max;
+      }
+      return true;
+    case 'keywords':
+      if (value && typeof value === 'object') {
+        if (value.min != null) eff.keywordMin = value.min;
+        if (value.max != null) eff.keywordMax = value.max;
+      }
+      return true;
+    case 'abstract-length':
+      if (value && typeof value === 'object') {
+        if (value.hrMax != null) eff.abstractMaxWordsHr = value.hrMax;
+        if (value.enMax != null) eff.abstractMaxWordsEn = value.enMax;
+        if (value.hrMaxChars != null) eff.abstractMaxCharsHr = value.hrMaxChars;
+        if (value.bilingual === true) eff.requireBilingualAbstracts = true;
+      }
+      return true;
+    case 'access-date': eff.accessDate = boolOf(value); return true;
+    case 'quote-locator': eff.quoteLocatorRequired = boolOf(value); return true;
+    case 'element-sources': eff.requireElementSources = boolOf(value); return true;
     case 'bibliography-rules': eff.bibliographyRules = value; return true;
     case 'citation-sync-rules': eff.citationSyncRules = value; return true;
     case 'legal-footnote-repair-rules': eff.legalFootnoteRepairRules = value; return true;

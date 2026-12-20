@@ -199,6 +199,53 @@
       "verifiedHash": "2d34e70f1497f6bd1e5b14a5291cf427a0b0f9bab1aed20e50b922bc7a3bcc80",
       "autoFixable": true,
       "fixerId": "paper-size-fixer"
+    },
+    {
+      "ruleId": "ffri-kroatistika-zavrsni--char-count",
+      "checkId": "char-count",
+      "value": {
+        "min": 54000
+      },
+      "category": "scope",
+      "label": "Opseg rada (najmanje 30 kartica)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffri-hjk-upute-zavrsni",
+      "sourcePage": "2. Izgled zavrsnoga rada",
+      "quote": "Preporuka je da zavrsni rad ima najmanje 30 kartica teksta (broj znakova s razmacima/1800) ne racunajuci priloge.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet: \"Preporuka je da zavrsni rad ima najmanje 30 kartica\"; izvorni oblik: 30 kartica (znakovi s razmacima/1800), bez priloga; citat je bez dijakritika kao i ostali citati ovog profila (izvor u pretvorbi ima znak ? umjesto dijakritika)"
+    },
+    {
+      "ruleId": "ffri-kroatistika-zavrsni--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "omotna ili vanjska stranica",
+        "unutarnja naslovna stranica",
+        "Izjava o izvornosti zavrsnoga rada",
+        "Sadrzaj/Kazalo",
+        "Uvod",
+        "Metodologija",
+        "izlaganje teme",
+        "Zakljucak",
+        "Popis literature",
+        "Prilozi (slikovni, graficki i zvucni zapisi)",
+        "Sazetak i kljucne rijeci (na hrvatskome jeziku)",
+        "Naslov i kljucne rijeci (na engleskom jeziku)"
+      ],
+      "category": "structure",
+      "label": "Bitni dijelovi zavrsnoga rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffri-hjk-upute-zavrsni",
+      "sourcePage": "2. Izgled zavrsnoga rada",
+      "quote": "Bitni dijelovi zavrsnoga rada i njihov redoslijed:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat pokriva samo uvodni redak popisa, 12 stavki preuzeto je iz popisa ispod njega; izvor dodaje: \"U dogovoru s mentorom metodologija primijenjena na obradu/istrazivanje teme rada moze biti uvrstena i kao dio Uvoda\" (Metodologija je moguce dio Uvoda); citat je bez dijakritika kao i ostali citati ovog profila"
     }
   ]
 }

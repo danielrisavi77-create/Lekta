@@ -62,7 +62,8 @@ export function submissionMetadataFixer(parts: DocxXmlParts, params: SubmissionM
       if (current === field.replacementText) continue;
       return noOp(parts, 'stale-anchor');
     }
-    next = next.replace(pattern, '$1' + xmlEncode(field.replacementText) + '$3');
+    const encoded = xmlEncode(field.replacementText);
+    next = next.replace(pattern, (_all, open: string, _inner: string, close: string) => open + encoded + close);
     changed = true;
   }
   if (!changed) return noOp(parts, 'already-ok');

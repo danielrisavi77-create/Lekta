@@ -242,6 +242,128 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "verifiedHash": "e5303b61dcbb0307882e1e33981b096cd6c843b8b9b713eaba6d614d6c16d53a"
+    },
+    {
+      "ruleId": "unizd-psihologija-zavrsni--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-psihologija-upute",
+      "sourcePage": "Odjeljak 3 \"Osnovne cjeline završnog rada\", Treća i četvrta stranica",
+      "quote": "te 3-5 ključnih riječi na hrvatskom jeziku. Četvrta stranica sadržava naslov rada na engleskom jeziku, sažetak na engleskom jeziku (prored 1), te 3-5 ključnih riječi na engleskom jeziku.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-psihologija-zavrsni--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 300,
+        "enMax": 300,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Duljina sažetka",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-psihologija-upute",
+      "sourcePage": "Odjeljak 3 \"Osnovne cjeline završnog rada\", Treća i četvrta stranica",
+      "quote": "U sažetku treba u 250 - 300 riječi opisati kratak uvod, cilj, metodu te dobivene rezultate završnog rada.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvorni oblik: \"250 - 300 riječi\" (donja granica 250 se ne može izraziti ključevima hrMax/enMax); sažetak na hrvatskom i na engleskom jeziku."
+    },
+    {
+      "ruleId": "unizd-psihologija-zavrsni--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Natpis tablice iznad tablice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-psihologija-upute",
+      "sourcePage": "Odjeljak 5 \"Načela tabličnog i grafičkog prikazivanja rezultata\", Tablice",
+      "quote": "Naslov tablice nalazi se iznad tablice, centriran.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-psihologija-zavrsni--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpis slike ispod slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-psihologija-upute",
+      "sourcePage": "Odjeljak 5 \"Načela tabličnog i grafičkog prikazivanja rezultata\", Grafički prikazi",
+      "quote": "Redni broj i naslov grafičkog prikaza (slike) nalazi se ispod grafičkog prikaza.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-psihologija-zavrsni--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Stranica uz doslovni citat",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-psihologija-upute",
+      "sourcePage": "Odjeljak 4 \"Navođenje literature\", Literatura u tekstu",
+      "quote": "Ukoliko se iz nekog objavljenog izvora doslovno prepisuje dio teksta (citat) onda taj citat treba staviti u navodnike i napisati na kojoj stranici izvornika se nalazi.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor traži stranicu uz doslovni citat; za parafrazu to ne navodi."
+    },
+    {
+      "ruleId": "unizd-psihologija-zavrsni--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Sažetak i ključne riječi (hrvatski i engleski)",
+        "Uvod",
+        "Cilj",
+        "Problemi",
+        "Hipoteze",
+        "Metodologija istraživanja",
+        "Rezultati",
+        "Rasprava",
+        "Zaključak",
+        "Literatura"
+      ],
+      "category": "structure",
+      "label": "Obvezne cjeline rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-psihologija-upute",
+      "sourcePage": "Odjeljak 2 \"Izgled završnog rada\"",
+      "quote": "Treba sadržavati sljedeće cjeline: sažetak i ključne riječi na hrvatskom i engleskom jeziku, uvod (koji slijedi princip lijevka te na kraju kojeg se navodi polazište u istraživanje),",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat ne pokriva sve stavke (popis se nastavlja na sljedećoj stranici izvora): \"cilj, probleme i hipoteze, opisanu metodologiju istraživanja, rezultate, raspravu, zaključak i literaturu, i to navedenim redoslijedom\". Prilozi, ako postoje, navode se nakon popisa literature."
     }
   ],
   "generatedAt": "2026-07-02"

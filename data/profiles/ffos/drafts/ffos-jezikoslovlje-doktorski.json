@@ -129,6 +129,67 @@
       "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash.",
       "autoFixable": true,
       "fixerId": "alignment-fixer"
+    },
+    {
+      "ruleId": "ffos-jezikoslovlje-doktorski--element-caption-rules",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpisi tablica i slikovnih prikaza",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffos-jezikoslovlje-upute-doktorski-2021",
+      "sourcePage": "PDF str. 8, odjeljak \"Tablice i slikovni prikazi\"",
+      "quote": "Naslov tablice stavlja se iznad tablice, a naslov slikovnoga prikaza ispod slikovnoga prikaza.",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Citat prepisan s renderiranog PDF-a (rečenica prelazi u novi redak); provjeriti doslovnost."
+    },
+    {
+      "ruleId": "ffos-jezikoslovlje-doktorski--required-sections",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "required-sections",
+      "value": [
+        "naslovnice",
+        "izjava o akademskoj čestitosti",
+        "sadržaj rada",
+        "uvod",
+        "teorijska i empirijska polazišta provedenoga istraživanja",
+        "cilj istraživanja, istraživačka pitanja i hipoteze",
+        "opis metodologije istraživanja",
+        "prikaz rezultata istraživanja",
+        "rasprava",
+        "zaključak",
+        "popis literature",
+        "sažetak rada i ključne riječi",
+        "životopis autora rada"
+      ],
+      "category": "structure",
+      "label": "Dijelovi doktorskog rada (u pravilu)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffos-jezikoslovlje-upute-doktorski-2021",
+      "sourcePage": "PDF str. 3, odjeljak 3. Struktura doktorskoga rada, sadržaj i oblikovanje dijelova rada",
+      "quote": "Doktorski rad u polju jezikoslovlja obuhvaća, u pravilu, sljedeće dijelove:",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Izvor kaže \"u pravilu\" (ublažen modalitet, odluka čovjeka) i da se dijelovi ne poistovjećuju s naslovima odjeljaka; citat je uvodna rečenica popisa, stavke su zasebni odlomci."
     }
   ]
 }
