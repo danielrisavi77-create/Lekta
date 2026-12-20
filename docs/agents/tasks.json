@@ -610,17 +610,17 @@
     {
       "id": "T56",
       "title": "Mrtvi i dupli kod: knip + jscpd kao savjetodavni CI korak s ratchetom",
-      "status": "ready",
+      "status": "done",
       "dependsOn": [],
-      "note": "knip (neiskoristene datoteke, exporti, ovisnosti) i jscpd (duplikati) u zasebnom CI jobu koji ne obara PR, ali ratchet (brojevi u docs/generated ili tests) ne smije rasti; uklanjanje u malim PR-ovima po modulu; light/standard, nezasticeno; bez novih runtime ovisnosti."
+      "note": "knip (neiskoristene datoteke, exporti, ovisnosti) i jscpd (duplikati) u zasebnom CI jobu koji ne obara PR, ali ratchet (brojevi u docs/generated ili tests) ne smije rasti; uklanjanje u malim PR-ovima po modulu; light/standard, nezasticeno; bez novih runtime ovisnosti. Zatvoreno 2026-12-20 provjerom: vec rijeseno na masteru. scripts/lean-report.mjs pokrece knip i jscpd s JSON izlazom (parsira, nepotpun izlaz baca), ratchet docs/generated/lean-baseline.json, --check pada kad metrika naraste, tests/lean-ratchet.test.ts (12 testova), savjetodavni job lean-report u .github/workflows/check.yml."
     },
     {
       "id": "T57",
       "title": "Mjera brzine analize: p95 vremena po dokumentu nad fiksnim fixturama s ratchetom",
-      "status": "ready",
+      "status": "in_review",
       "owner": null,
       "dependsOn": [],
-      "note": "benchmark test nad postojecim korpusnim fixturama (tests/fixtures, real-corpus harness), vrijeme po dokumentu, p95 i medijan, ratchet kao kod budzeta bajtova; tolerancija za CI varijancu; ne mijenja analizator; standard mode. ODGODJENO odlukom vlasnika 2026-10-04 (fokus na betu); ne uzima se prije bete. Status ostaje ready jer gard ne dopusta blocked bez nedovrsene ovisnosti."
+      "note": "benchmark test nad postojecim korpusnim fixturama (tests/fixtures, real-corpus harness), vrijeme po dokumentu, p95 i medijan, ratchet kao kod budzeta bajtova; tolerancija za CI varijancu; ne mijenja analizator; standard mode. ODGODJENO odlukom vlasnika 2026-10-04 (fokus na betu); ne uzima se prije bete. Status ostaje ready jer gard ne dopusta blocked bez nedovrsene ovisnosti. 2026-12-20: mjera i ratchet vec na masteru (scripts/analysis-speed-core.mts, scripts/measure-analysis-speed.mts, docs/generated/analysis-speed.json, tests/analysis-speed.test.ts). Nedostajao je savjetodavni CI job: grana wf/t57-brzina dodaje .github/workflows/analysis-speed.yml (tjedno i workflow_dispatch, continue-on-error) i test da pad fixture ili prazan popis obara mjerenje."
     },
     {
       "id": "T58",
@@ -666,11 +666,11 @@
     {
       "id": "T63",
       "title": "Razdvajanje podataka od koda: data/profiles, data/sources, data/verification i dossieri u zaseban privatni repozitorij",
-      "status": "blocked",
+      "status": "ready",
       "dependsOn": [
         "T56"
       ],
-      "note": "Vlasnik 2026-09-26: repo ostaje javan (privatni repo na free planu = 2.000 CI min/mj, Lekta trosi ~25.000). Audit 22.9. bloker #1 (tajna baza pravila javna) rjesava se razdvajanjem: privatni repo lekta-data (bez CI-ja), javni CI i Netlify build dohvacaju podatke jednim korakom kroz deploy token (secret), bundle vec dohvaca pravila s mreze pa korisnici ne vide promjenu; nakon prijenosa jednokratno ciscenje javne povijesti od data/ (vlasnikov OK + GitHub purge). Koraci: (1) popis staza po data/classification.json koje idu u privatni repo, (2) skripta dohvata + gard da build pada bez podataka umjesto tiho, (3) CI/Netlify tajna, (4) migracija povijesti, (5) provjera da nijedan test ne ovisi o javnoj kopiji. Puni workflow (podaci + CI = zasticeno). Preduvjet: PR #127 (CI cache) i wf/ci-single-run-per-pr. AUDIT 27.9.: #12 ne pokretati dok T73 ne odluci o stacku #132, #146, #147 (iste putanje data/profiles, data/sources, data/verification)."
+      "note": "Vlasnik 2026-09-26: repo ostaje javan (privatni repo na free planu = 2.000 CI min/mj, Lekta trosi ~25.000). Audit 22.9. bloker #1 (tajna baza pravila javna) rjesava se razdvajanjem: privatni repo lekta-data (bez CI-ja), javni CI i Netlify build dohvacaju podatke jednim korakom kroz deploy token (secret), bundle vec dohvaca pravila s mreze pa korisnici ne vide promjenu; nakon prijenosa jednokratno ciscenje javne povijesti od data/ (vlasnikov OK + GitHub purge). Koraci: (1) popis staza po data/classification.json koje idu u privatni repo, (2) skripta dohvata + gard da build pada bez podataka umjesto tiho, (3) CI/Netlify tajna, (4) migracija povijesti, (5) provjera da nijedan test ne ovisi o javnoj kopiji. Puni workflow (podaci + CI = zasticeno). Preduvjet: PR #127 (CI cache) i wf/ci-single-run-per-pr. AUDIT 27.9.: #12 ne pokretati dok T73 ne odluci o stacku #132, #146, #147 (iste putanje data/profiles, data/sources, data/verification). 2026-12-20: ovisnost T56 zatvorena, status ready po pravilu reda; pokretanje i dalje trazi vlasnikovu odluku (repo ostaje javan, AUDIT 27.9. #12)."
     },
     {
       "id": "T64",
@@ -715,16 +715,16 @@
     {
       "id": "T69",
       "title": "Serverski put popravka prenosi skippedActions (repair-docx Edge, repair-client, app.ts izvjestaj)",
-      "status": "ready",
+      "status": "in_review",
       "dependsOn": [],
-      "note": "Follow-up T65. Trazi dokaz deploya Edge funkcije po supabase/CLAUDE.md."
+      "note": "Follow-up T65. Trazi dokaz deploya Edge funkcije po supabase/CLAUDE.md. 2026-12-20: kod spojen (#427, #446): repair-docx report-extras, repair-client parseSkippedActions, server-repair-delivery i izvjestaj u app.ts. Otvoren samo dokaz deploya repair-docx Edge funkcije po supabase/CLAUDE.md (vlasnik)."
     },
     {
       "id": "T70",
       "title": "Flaky mobile-webkit test tests/ux/workspace-entry.spec.ts (profileSheet / wizardView vidljivost)",
       "status": "in_review",
       "dependsOn": [],
-      "note": "Pao na masteru f7d1eb8f (browser-matrix, :227) i na PR #143 push runu (:350); prolazi na retry. Uzrok 28. 9.: proces Playwrightova WebKita se rusi (Target crashed) tijekom obrade uploada na Windowsu; utrka handlera, istodobno citanje bajtova i DecompressionStream iskljuceni. Izvjestaj docs/agents/reports/T70_WEBKIT_CRASH.md, poznata iznimka u docs/verification/AGENT_VERIFICATION.md. Samostalna reprodukcija bez Lektina koda 0 od 60, pa upstream issue nije otvoren (ponovno tek uz reprodukciju koja se rusi)."
+      "note": "Pao na masteru f7d1eb8f (browser-matrix, :227) i na PR #143 push runu (:350); prolazi na retry. Uzrok 28. 9.: proces Playwrightova WebKita se rusi (Target crashed) tijekom obrade uploada na Windowsu; utrka handlera, istodobno citanje bajtova i DecompressionStream iskljuceni. Izvjestaj docs/agents/reports/T70_WEBKIT_CRASH.md, poznata iznimka u docs/verification/AGENT_VERIFICATION.md. Samostalna reprodukcija bez Lektina koda 0 od 60, pa upstream issue nije otvoren (ponovno tek uz reprodukciju koja se rusi). 2026-12-20: #509 zamijenio natrag.click() s klikniBezSkrolUtrke (WebKit smooth-scroll utrka, oba izmjerena pada bila su desktop [webkit] na :357). Lokalno mobile-chromium --repeat-each=20: 200 passed; WebKit lokalno nedostupan. Zatvoriti nakon 5 do 10 zavrsenih browser-matrix runova na masteru bez pada workspace-entry."
     },
     {
       "id": "T71",
@@ -751,18 +751,18 @@
     {
       "id": "T74",
       "title": "Otisak koda popravka samo nad produkcijskim .ts u src/repair uz degradaciju umjesto bacanja, s mutacijom u gate-mutations",
-      "status": "ready",
+      "status": "done",
       "dependsOn": [],
-      "note": "Zasticeno: src/repair. Razred: standard. scripts/lib/repair-source-hash.mjs hashira samo produkcijske .ts datoteke (bez .test.ts, CLAUDE.md i ostalog); kod manifest-stale-repair publish-ai-rules degradira na legacy pravila umjesto bacanja; mutacija u tests/gate-mutations.test.ts dokazuje da izmjena ne-produkcijske datoteke ne zastarijeva manifest, a izmjena produkcijskog .ts zastarijeva. AUDIT 27.9.: T73 (a)"
+      "note": "Zasticeno: src/repair. Razred: standard. scripts/lib/repair-source-hash.mjs hashira samo produkcijske .ts datoteke (bez .test.ts, CLAUDE.md i ostalog); kod manifest-stale-repair publish-ai-rules degradira na legacy pravila umjesto bacanja; mutacija u tests/gate-mutations.test.ts dokazuje da izmjena ne-produkcijske datoteke ne zastarijeva manifest, a izmjena produkcijskog .ts zastarijeva. AUDIT 27.9.: T73 (a) Zatvoreno 2026-12-20 provjerom: isRepairProductionSource u scripts/lib/repair-source-hash.mjs hashira samo produkcijske .ts u src/repair, repairSourceFreshness ne baca, gard i mutacija repair-hash/claude-md-zastarijeva-manifeste u tests/gate-mutations.test.ts. Dio o degradaciji publish-ai-rules nema predmet: datoteka ne postoji na masteru (AI-stack grane zatvorene po T73 NO-GO); degradacija ide uz buduceg potrosaca repairSourceFreshness."
     },
     {
       "id": "T75",
       "title": "Svjeza ovjera realnog korpusa s repairSourceHash i vlasnikovim potpisom",
-      "status": "blocked",
+      "status": "ready",
       "dependsOn": [
         "T74"
       ],
-      "note": "Razred: full. Treba Word lokalno. Novo mjerenje stvarnog korpusa nad stablom nakon T74, ovjera s repairSourceHash i vlasnikovim potpisom; tek u istom commitu uvesti obvezu hasha u attestationProblems. Hash se ne smije upisati unatrag (src/repair promijenjen u 33 datoteke od starog mjerenja). AUDIT 27.9.: T73 (b)"
+      "note": "Razred: full. Treba Word lokalno. Novo mjerenje stvarnog korpusa nad stablom nakon T74, ovjera s repairSourceHash i vlasnikovim potpisom; tek u istom commitu uvesti obvezu hasha u attestationProblems. Hash se ne smije upisati unatrag (src/repair promijenjen u 33 datoteke od starog mjerenja). AUDIT 27.9.: T73 (b) 2026-12-20: T74 zatvoren, status ready; izvodi se samo na radnoj stanici s Wordom uz vlasnikov potpis."
     },
     {
       "id": "T76",
