@@ -320,6 +320,22 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-ekologija-zavrsni--citation-style",
+      "checkId": "citation-style",
+      "value": "harvard",
+      "category": "citation",
+      "label": "Stil citiranja (modificirani harvardski)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-ekologija-upute",
+      "sourcePage": "Prilog 2, Izgled završnog rada",
+      "quote": "Literatura se navodi sažeto abecedno (modificirani harvardski stil)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; TUMACENJE: izvor kaze 'modificirani harvardski stil', upisan najblizi token harvard"
     }
   ]
 }

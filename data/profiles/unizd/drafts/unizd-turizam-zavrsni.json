@@ -264,6 +264,34 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Vrijedi samo za prikaze preuzete iz drugih izvora; font izvora 10 pt."
+    },
+    {
+      "ruleId": "unizd-turizam-zavrsni--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Sadržaj",
+        "Uvod",
+        "Razrada teme",
+        "Zaključak",
+        "Sažetak",
+        "Sažetak na stranom jeziku",
+        "Literatura",
+        "Popis tablica",
+        "Popis ilustracija",
+        "Prilozi",
+        "Životopis"
+      ],
+      "category": "structure",
+      "label": "Obvezne cjeline rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-turizam-upute",
+      "sourcePage": "odjeljak 1.1.3. Osnovne cjeline završnog rada",
+      "quote": "Završni rad treba sadržavati sljedeće cjeline:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je samo uvodni redak popisa. Izvor: Sažetak na stranom jeziku (engleski, njemački, talijanski ili francuski); Popis tablica (ukoliko ih ima); Popis ilustracija (ukoliko ih ima); Prilozi (ako ih ima)."
     }
   ],
   "generatedAt": "2026-07-02"

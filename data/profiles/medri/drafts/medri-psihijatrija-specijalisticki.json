@@ -171,6 +171,23 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "medri-psihijatrija-specijalisticki--citation-style",
+      "checkId": "citation-style",
+      "scope": "whole",
+      "value": "vancouver",
+      "category": "citation",
+      "label": "Stil citiranja (Vancouver)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "medri-naputak-psihijatrija-2021",
+      "sourcePage": "4. Dijelovi završnog rada",
+      "quote": "Literatura se citira po Vankuverskom načinu.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze 'Vankuverski način', upisan najbliži token vancouver."
     }
   ]
 }

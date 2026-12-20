@@ -184,6 +184,23 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Vrijedi samo za preuzete ilustracije i tablice."
+    },
+    {
+      "ruleId": "medri-farmacija-diplomski--citation-style",
+      "checkId": "citation-style",
+      "scope": "whole",
+      "value": "vancouver",
+      "category": "citation",
+      "label": "Stil citiranja (Vancouver)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "medri-naputak-diplomski-farmacija-2025",
+      "sourcePage": "III. Tehničke upute, Sadržaj diplomskog rada",
+      "quote": "U području biomedicine i zdravstva najčešći je Vancouverski stil koji se koristi i na Medicinskom fakultetu Sveučilišta u Rijeci.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze da je Vancouverski stil 'najčešći' i da se koristi na fakultetu (opisno, ne izričita naredba); modalitet upisuje čovjek."
     }
   ],
   "generatedAt": "2026-07-02"

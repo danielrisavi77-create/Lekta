@@ -345,6 +345,37 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izričito se odnosi na slike i tablice preuzete s interneta; za internetske izvore u literaturi primjer ima 'pristupljeno 15.4.2011.'."
+    },
+    {
+      "ruleId": "vuka-strojarski-zavrsni--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "obrazac sa zadatkom",
+        "izjava",
+        "sazetak",
+        "summary",
+        "sadrzaj",
+        "popis slika",
+        "popis tablica",
+        "popis oznaka",
+        "uvod",
+        "teoretske osnove",
+        "razrada zadatka - prakticni dio",
+        "analiza rezultata",
+        "zakljucak",
+        "literatura"
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi rada",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vuka-strojarski-upute-2025",
+      "sourcePage": "PDF str. 3",
+      "quote": "Nakon toga se pišu osnovna poglavlja završnog rada:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je uvodni redak popisa glavnih poglavlja (1. do 5., LITERATURA); prednji dijelovi (obrazac sa zadatkom do popis oznaka) uvedeni su retkom 'POGLAVLJA: nakon naslovnica, stranice idu kako slijedi:' (PDF str. 2). PRILOZI su izostavljeni jer izvor kaze 'ako ih ima'. Modalitet: izvor ne kaze izrijekom 'obavezno'."
     }
   ]
 }

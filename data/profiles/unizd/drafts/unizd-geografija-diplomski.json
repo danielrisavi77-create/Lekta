@@ -208,6 +208,54 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; odnosi se na citat iz djela (primjeri s brojem stranice)"
+    },
+    {
+      "ruleId": "unizd-geografija-diplomski--citation-style",
+      "checkId": "citation-style",
+      "value": "harvard",
+      "category": "citation",
+      "label": "Stil referiranja u tekstu (harvardski)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-geografija-upute-2015",
+      "sourcePage": "Odjeljak A, 4. Obrada teme rada s raspravom, Referiranje u glavnom poglavlju",
+      "quote": "U tekstu se koristi harvardski sustav referiranja",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; TUMACENJE: izvor kaze 'harvardski sustav referiranja' za tekst, a za popis literature 'najcesce po harvardskom sustavu ili Chicago Manual Styleu (ili njihovim inacicama)'"
+    },
+    {
+      "ruleId": "unizd-geografija-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Naslovnica",
+        "Temeljna dokumentacijska kartica",
+        "Basic Documentation Card",
+        "Sadržaj",
+        "Izvadak (Abstract)",
+        "Ključne riječi (Key words)",
+        "Predgovor",
+        "Uvod",
+        "Objekt, ciljevi i metodologija istraživanja",
+        "Prethodna istraživanja",
+        "Obrada teme rada s raspravom",
+        "Zaključak",
+        "Izvori",
+        "Literatura",
+        "Sažetak (Summary)"
+      ],
+      "category": "structure",
+      "label": "Struktura rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-geografija-upute-2015",
+      "sourcePage": "Odjeljak A, Struktura rada",
+      "quote": "Struktura rada",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; citat pokriva samo naslov popisa, ne sve stavke; izvor ne kaze izricito koje su stavke obvezne (npr. Predgovor, Izvori), pregledati pri potpisu"
     }
   ]
 }

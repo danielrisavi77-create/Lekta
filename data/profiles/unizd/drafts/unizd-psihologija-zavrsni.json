@@ -337,6 +337,33 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor traži stranicu uz doslovni citat; za parafrazu to ne navodi."
+    },
+    {
+      "ruleId": "unizd-psihologija-zavrsni--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Sažetak i ključne riječi (hrvatski i engleski)",
+        "Uvod",
+        "Cilj",
+        "Problemi",
+        "Hipoteze",
+        "Metodologija istraživanja",
+        "Rezultati",
+        "Rasprava",
+        "Zaključak",
+        "Literatura"
+      ],
+      "category": "structure",
+      "label": "Obvezne cjeline rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-psihologija-upute",
+      "sourcePage": "Odjeljak 2 \"Izgled završnog rada\"",
+      "quote": "Treba sadržavati sljedeće cjeline: sažetak i ključne riječi na hrvatskom i engleskom jeziku, uvod (koji slijedi princip lijevka te na kraju kojeg se navodi polazište u istraživanje),",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat ne pokriva sve stavke (popis se nastavlja na sljedećoj stranici izvora): \"cilj, probleme i hipoteze, opisanu metodologiju istraživanja, rezultate, raspravu, zaključak i literaturu, i to navedenim redoslijedom\". Prilozi, ako postoje, navode se nakon popisa literature."
     }
   ],
   "generatedAt": "2026-07-02"

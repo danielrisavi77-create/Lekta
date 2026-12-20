@@ -163,6 +163,22 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor to trazi samo za teorijski dio."
+    },
+    {
+      "ruleId": "vuka-prehrambena-zavrsni--citation-style",
+      "checkId": "citation-style",
+      "value": "custom",
+      "category": "citation",
+      "label": "Stil citiranja (Prezime, godina)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vuka-prehrambena-upute-2025",
+      "sourcePage": "poglavlje Literatura",
+      "quote": "jedan autor (Marković, 2019), dva autora (Perić i Marković, 2019) i više od dva autora (Marković i sur., 2019)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze citiranje u tekstu (Prezime, godina), popis abecednim redom; stil nije imenovan pa custom."
     }
   ]
 }

@@ -345,6 +345,31 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izričito se odnosi na slike i tablice preuzete s interneta; za internetske izvore u literaturi primjer ima 'pristupljeno 15.4.2011.'."
+    },
+    {
+      "ruleId": "vuka-strojarski-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "obrazac sa zadatkom",
+        "izjava",
+        "sazetak",
+        "summary",
+        "sadrzaj",
+        "popis slika",
+        "popis tablica",
+        "popis oznaka"
+      ],
+      "category": "structure",
+      "label": "Obvezni prednji dijelovi rada",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vuka-strojarski-upute-2025",
+      "sourcePage": "PDF str. 2",
+      "quote": "POGLAVLJA: nakon naslovnica, stranice idu kako slijedi:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je uvodni redak popisa. Popis glavnih poglavlja (uvod, teoretske osnove ...) izvor uvodi retkom 'osnovna poglavlja završnog rada', pa nije upisan za diplomski. Modalitet: izvor ne kaze izrijekom 'obavezno'."
     }
   ]
 }

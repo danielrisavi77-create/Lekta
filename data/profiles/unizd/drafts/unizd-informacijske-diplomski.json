@@ -173,6 +173,37 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-informacijske-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Korice",
+        "Naslovnica",
+        "Izjava o akademskoj čestitosti",
+        "Kratki sažetak rada i ključne riječi na hrvatskom jeziku",
+        "Kazalo sadržaja",
+        "Kazalo tablica/grafikona/crteža/slika",
+        "Uvod",
+        "Razrada teme (pregled literature)",
+        "Metodologija istraživanja",
+        "Rezultati istraživanja",
+        "Rasprava",
+        "Zaključak",
+        "Literatura",
+        "Naslov, sažetak rada i ključne riječi na engleskom jeziku"
+      ],
+      "category": "structure",
+      "label": "Formalni elementi i sadržajne cjeline",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-informacijske-upute-2020",
+      "sourcePage": "Odjeljak 1.3 Upute za pisanje i oblikovanje diplomskog rada",
+      "quote": "Diplomski rad sadržava sljedeće formalne elemente i sadržajne cjeline:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; citat pokriva samo uvodni redak popisa, ne sve stavke; izostavljeni nije obvezni dijelovi (Zahvala/Posveta, Popis kratica, Predgovor, Prilozi); Rezultati i Rasprava mogu se spojiti ('Rezultati i rasprava'), a Metodologija se opisuje 'ukoliko je riječ o empirijskom istraživanju'; pregledati pri potpisu"
     }
   ]
 }

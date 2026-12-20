@@ -278,6 +278,33 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Oblik reference za harvardski sustav; za sustav bilježaka izvor također navodi \"datum pristupa dokumentu\" (Jedinica s interneta)."
+    },
+    {
+      "ruleId": "unizd-ucitelji-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Izjava o akademskoj čestitosti",
+        "Sažetak i ključne riječi",
+        "Naslov rada, sažetak i ključne riječi na engleskom jeziku",
+        "Uvod",
+        "Razrada teme",
+        "Zaključak",
+        "Literatura",
+        "Životopis",
+        "Popis tablica",
+        "Popis ilustracija"
+      ],
+      "category": "structure",
+      "label": "Obvezne cjeline rada",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-ucitelji-pravila-2018",
+      "sourcePage": "Odjeljak \"Osnovne cjeline diplomskog rada\"",
+      "quote": "Diplomski rad treba sadržavati sljedeće cjeline:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je samo uvodni redak popisa. Popis tablica i Popis ilustracija: \"ukoliko ih ima\"."
     }
   ]
 }

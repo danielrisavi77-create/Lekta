@@ -302,6 +302,26 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-francuski-seminarski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Uvod",
+        "Razrada problema",
+        "Zaključak"
+      ],
+      "category": "structure",
+      "label": "Osnovni dijelovi seminarskog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-francuski-upute-seminarski-2023",
+      "sourcePage": "Odjeljak 2 Dijelovi seminarskog rada",
+      "quote": "Sadržajno se u cjelini teksta moraju razlikovati osnovni dijelovi: uvod, razrada problema i zaključak.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; izvor: 'Oni ne moraju biti doslovno tako naslovljeni', dijelovi se moraju razlikovati tematski, metodoloski i stilski"
     }
   ],
   "generatedAt": "2026-12-09"

@@ -179,6 +179,29 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; odnosi se na citate"
+    },
+    {
+      "ruleId": "unizd-hispanistika-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Sadržaj (automatski, TOC)",
+        "Uvod",
+        "Teorijski okvir i metodologija",
+        "Razrada teme",
+        "Zaključak",
+        "Bibliografija"
+      ],
+      "category": "structure",
+      "label": "Struktura diplomskog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-hispanistika-upute-2022",
+      "sourcePage": "Odjeljak 2.1 Struktura diplomskog rada",
+      "quote": "Diplomski rad treba imati automatski sadržaj (Table of Contents, TOC), uvod, teorijski okvir i metodologiju, razradu teme, zaključak, bibliografiju i, prema potrebi, priloge.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; modalitet izvora: 'treba imati'; Prilozi izostavljeni jer su 'prema potrebi'"
     }
   ]
 }

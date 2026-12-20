@@ -241,6 +241,52 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet izvora: 'Preporučljivi opseg'. Gornja granica 50 nije upisana jer izvor kaze 'opseg može biti i veći, ali nikako manji'."
+    },
+    {
+      "ruleId": "vuka-poslovni-zavrsni--citation-style",
+      "checkId": "citation-style",
+      "value": "custom",
+      "category": "citation",
+      "label": "Bibliografske pozivne bilješke (fusnote)",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vuka-poslovni-upute",
+      "sourcePage": "PDF str. 8, odjeljak 3.2 Pozivna bilješka",
+      "quote": "obavezno se moraju koristiti bibliografske pozivne bilješke, a koristi se europski sustav pozivnih bilježaka ispod teksta (fusnote)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze 'europski sustav pozivnih bilježaka ispod teksta (fusnote)' bez imenovanog stila (nije Chicago ni pravo-fusnote), pa custom. Izvor to izrijekom propisuje za 'završne radove'."
+    },
+    {
+      "ruleId": "vuka-poslovni-zavrsni--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "naslov",
+        "ime i prezime autora",
+        "naziv visokog ucilista",
+        "sadrzaj",
+        "sazetak",
+        "prijevod sazetka na engleski jezik",
+        "uvod",
+        "razrada teme",
+        "slucajevi iz prakse",
+        "zakljucak",
+        "literatura",
+        "popisi ilustracija",
+        "prilozi"
+      ],
+      "category": "structure",
+      "label": "Bitni elementi rada",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vuka-poslovni-upute",
+      "sourcePage": "PDF str. 20, odjeljak 3.4",
+      "quote": "Bitni elementi završnog/diplomskog rada su: naslov, ime i prezime autora, naziv visokog učilišta, sadržaj, sažetak, prijevod sažetka na engleski",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je prekinut prelomom stranice i ne pokriva stavke od 'jezik, uvod' do 'prilozi, itd.'. Modalitet: 'moraju sadržavati minimum osnovnih elementa'; popis zavrsava s 'itd.' i izvor kaze 'Svako djelo ima svoju strukturu koja ovisi o vrsti i namjeni djela' (slucajevi iz prakse, prilozi nisu nuzno obvezni). Stavke naslov/autor/naziv ucilista su elementi naslovnice."
     }
   ]
 }
