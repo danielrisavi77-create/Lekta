@@ -23157,8 +23157,7 @@
       },
       "paperSizes": [
         "A4"
-      ],
-      "requireElementSources": true
+      ]
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Sveučilište u Zadru, Sveučilište u Zadru), čitano izravno. Citat CUSTOM byte-verificirano: Upute nude DVA sustava (Harvardski ILI europski fusnotni) uz izbor 'u dogovoru s mentorom' pa se stil ne pina. Field-sampled 3 rada (2026-07-04).",
@@ -23259,8 +23258,7 @@
       "paperSizes": [
         "A4"
       ],
-      "pageMin": 70,
-      "requireElementSources": true
+      "pageMin": 70
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Sveučilište u Zadru, Sveučilište u Zadru), čitano izravno. Citat CUSTOM byte-verificirano: Upute nude DVA sustava (Harvardski ILI europski fusnotni) uz izbor 'u dogovoru s mentorom' pa se stil ne pina. Field-sampled 3 rada (2026-07-04).",
@@ -49760,8 +49758,7 @@
           "figure": "Slika"
         },
         "sourceRequired": true
-      },
-      "requireElementSources": true
+      }
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 14 od 14 pravila. Izvor je sluzbeni Naputak o izradi seminarskog rada fakulteta (2016.), noviji od uputa iz 2014. s drugim fontom.",
