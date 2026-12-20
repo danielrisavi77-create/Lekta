@@ -316,16 +316,10 @@
       "sourceId": "pfri-upute-zavrsni-2025",
       "sourcePage": "4.5. Literatura, internetski izvori",
       "quote": "6. datum pristupa podacima u zagradi.",
-      "status": "verified",
+      "status": "draft",
       "scored": false,
-      "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
-      "modality": "recommendation",
-      "modalitySource": "human",
-      "scope": "bibliography",
-      "verifiedHash": "2b6ab8d65a527cce5338a9bdc26ab6b7c104027d74ffb86dedafafccdef25859",
-      "lastVerified": "2026-12-20",
-      "confirmedVia": "ai-1pass-batch"
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     }
   ],
   "generatedAt": "2026-07-02"

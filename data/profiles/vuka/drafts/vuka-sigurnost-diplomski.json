@@ -243,16 +243,10 @@
       "sourceId": "vuka-sigurnost-upute-2026",
       "sourcePage": null,
       "quote": "web stranica (Autor: Naziv članka, Internet stranica, pristupljeno, dd.mm.gg.)",
-      "status": "verified",
+      "status": "draft",
       "scored": false,
-      "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Lokator (nepotvrden): odjeljak 3.7. Literatura. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
-      "modality": "recommendation",
-      "modalitySource": "human",
-      "scope": "bibliography",
-      "verifiedHash": "53f81d674eab02246a2fdca11e8c440fe55b3713de085b3a4910793a96608245",
-      "lastVerified": "2026-12-20",
-      "confirmedVia": "ai-1pass-batch"
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Lokator (nepotvrden): odjeljak 3.7. Literatura. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "vuka-sigurnost-diplomski--abstract-length",

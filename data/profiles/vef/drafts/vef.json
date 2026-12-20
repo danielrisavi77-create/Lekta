@@ -339,16 +339,10 @@
         "sourceId": "vef-naputak-diplomski-2024",
         "sourcePage": "Tehničke upute, Literatura",
         "quote": "datum zadnjeg ažuriranja i citiranja mrežne stranice",
-        "status": "verified",
+        "status": "draft",
         "scored": false,
-        "verifiedBy": "Daniel Risavi",
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (TUMACENJE: izvor navodi datum citiranja kao brojčani podatak u referenci mrežne stranice; primjeri uz njega imaju datum u zagradi) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
-        "modality": "recommendation",
-        "modalitySource": "human",
-        "scope": "bibliography",
-        "verifiedHash": "de34916f3ddac1bb5b6140b957a8ad9ca27662650d6498c0c1e2bfbf3a8f4ece",
-        "lastVerified": "2026-12-20",
-        "confirmedVia": "ai-1pass-batch"
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (TUMACENJE: izvor navodi datum citiranja kao brojčani podatak u referenci mrežne stranice; primjeri uz njega imaju datum u zagradi) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
       }
     ]
   },

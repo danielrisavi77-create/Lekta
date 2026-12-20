@@ -256,16 +256,10 @@
       "sourceId": "rgnf-predlozak-2022",
       "sourcePage": "Predložak, 4.2. Popis literature",
       "quote": "uz ostalo sadrže i URL adresu stranice te datum pristupa",
-      "status": "verified",
+      "status": "draft",
       "scored": false,
-      "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
-      "modality": "recommendation",
-      "modalitySource": "human",
-      "scope": "bibliography",
-      "verifiedHash": "1773255a260cb9605b38b69acbc64296411f95d298b11cc1adb957b01984bd35",
-      "lastVerified": "2026-12-20",
-      "confirmedVia": "ai-1pass-batch"
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "rgnf-diplomski--element-caption-rules-table",

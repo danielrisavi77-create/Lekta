@@ -309,16 +309,10 @@
       "sourceId": "unizd-povijest-umj-upute-diplomski-2019",
       "sourcePage": "Naputci o navođenju literature i citiranju",
       "quote": "navesti izvor (http://) i datum učitavanja",
-      "status": "verified",
+      "status": "draft",
       "scored": false,
-      "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. TUMACENJE: izvor kaze \"datum učitavanja\", čitano kao datum pristupa mrežnom izvoru. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
-      "modality": "recommendation",
-      "modalitySource": "human",
-      "scope": "bibliography",
-      "verifiedHash": "084bbd032bd8cba8394dae06bc4e15be28e6ec79c8db997276e8bb55059a40c4",
-      "lastVerified": "2026-12-20",
-      "confirmedVia": "ai-1pass-batch"
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. TUMACENJE: izvor kaze \"datum učitavanja\", čitano kao datum pristupa mrežnom izvoru. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "unizd-povijest-umj-diplomski--citation-style",

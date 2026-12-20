@@ -295,16 +295,10 @@
       "sourceId": "apuri-pravilnik-diplomski-2025",
       "sourcePage": "Upute za citiranje, Web izvori",
       "quote": "potpuna http adresa i datum pristupa dokumentu",
-      "status": "verified",
-      "scored": true,
-      "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
-      "modality": "directive",
-      "modalitySource": "human",
-      "scope": "bibliography",
-      "verifiedHash": "6ca953a7deac52d9d7272367a25f99a1e9ed135fa4b23425091e5ee09d86ea56",
-      "lastVerified": "2026-12-20",
-      "confirmedVia": "ai-1pass-batch"
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "apuri-diplomski--quote-locator",

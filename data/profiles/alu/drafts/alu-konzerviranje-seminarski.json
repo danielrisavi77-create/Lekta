@@ -289,16 +289,10 @@
       "sourceId": "alu-okiru-upute-seminarski-2025",
       "sourcePage": "odjeljak 4 (članak na internetu)",
       "quote": "Datum (mjesec i godina) kada je članku pristupljeno.",
-      "status": "verified",
-      "scored": true,
-      "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Isto za internetsku stranicu koja nije članak: \"Datum (mjesec i godina) kada je stranici pristupljeno.\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
-      "modality": "directive",
-      "modalitySource": "human",
-      "scope": "bibliography",
-      "verifiedHash": "fd2b0a520f3af4d7c5de0e1a2ffb641e18a5638c1fc08ebde8ca884b7dc6a177",
-      "lastVerified": "2026-12-20",
-      "confirmedVia": "ai-1pass-batch"
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Isto za internetsku stranicu koja nije članak: \"Datum (mjesec i godina) kada je stranici pristupljeno.\" Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "alu-konzerviranje-seminarski--quote-locator",

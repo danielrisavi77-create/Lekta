@@ -306,16 +306,10 @@
       "sourceId": "geoteh-upute-diplomski-2026",
       "sourcePage": "Citiranje literature: Podaci s Interneta",
       "quote": "Datum skidanja sadržaja s Interneta",
-      "status": "verified",
+      "status": "draft",
       "scored": false,
-      "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor kaze 'Datum skidanja sadržaja s Interneta', primjer koristi 'Datum pristupa' Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
-      "modality": "recommendation",
-      "modalitySource": "human",
-      "scope": "bibliography",
-      "verifiedHash": "893f1da69651e46e27f320db41a23b7a0cc5fd766909b608bd39d2425afd13c9",
-      "lastVerified": "2026-12-20",
-      "confirmedVia": "ai-1pass-batch"
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor kaze 'Datum skidanja sadržaja s Interneta', primjer koristi 'Datum pristupa' Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     }
   ]
 }

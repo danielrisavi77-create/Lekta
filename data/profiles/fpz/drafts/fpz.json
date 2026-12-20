@@ -286,16 +286,10 @@
         "sourceId": "fpz-upute-2026",
         "sourcePage": "Prilog 20 (objašnjenje)",
         "quote": "[Pristupljeno: Datum pristupa]",
-        "status": "verified",
+        "status": "draft",
         "scored": false,
-        "verifiedBy": "Daniel Risavi",
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
-        "modality": "recommendation",
-        "modalitySource": "human",
-        "scope": "bibliography",
-        "verifiedHash": "3328794a2b9b7963f80af701a01b43ceb10002798f70da52bc5f77af55806880",
-        "lastVerified": "2026-12-20",
-        "confirmedVia": "ai-1pass-batch"
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
       }
     ],
     "fpz-diplomski": [
@@ -584,16 +578,10 @@
         "sourceId": "fpz-upute-2026",
         "sourcePage": "Prilog 20 (objašnjenje)",
         "quote": "[Pristupljeno: Datum pristupa]",
-        "status": "verified",
+        "status": "draft",
         "scored": false,
-        "verifiedBy": "Daniel Risavi",
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
-        "modality": "recommendation",
-        "modalitySource": "human",
-        "scope": "bibliography",
-        "verifiedHash": "3328794a2b9b7963f80af701a01b43ceb10002798f70da52bc5f77af55806880",
-        "lastVerified": "2026-12-20",
-        "confirmedVia": "ai-1pass-batch"
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
       }
     ]
   },

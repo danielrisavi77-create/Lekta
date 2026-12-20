@@ -281,16 +281,10 @@
       "sourceId": "ufri-upute-diplomski-2024",
       "sourcePage": "Literatura: Mrežno dostupni radovi",
       "quote": "Pribavljeno 01.01.2001., sa http://potpuna.www.adresa.tog.teksta",
-      "status": "verified",
-      "scored": true,
-      "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor kaze 'Pribavljeno [datum]' Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
-      "modality": "directive",
-      "modalitySource": "human",
-      "scope": "bibliography",
-      "verifiedHash": "197d276efb3a25664922b84926d371776fb2619882b1ee8f4a9992347e145145",
-      "lastVerified": "2026-12-20",
-      "confirmedVia": "ai-1pass-batch"
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor kaze 'Pribavljeno [datum]' Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     }
   ],
   "generatedAt": "2026-07-03"

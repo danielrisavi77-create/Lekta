@@ -299,16 +299,10 @@
       "sourceId": "vkjs-pravilnik-zavrsni-radovi-2019",
       "sourcePage": "Prilog 6, 2.10. Literatura, Internetski izvori",
       "quote": "kraj takvog izvora na kraju navodi i internetska stranica i datum pristupa",
-      "status": "verified",
+      "status": "draft",
       "scored": false,
-      "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet: \"u pravilu\" (rečenica počinje \"Internetski izvori se u pravilu ne razlikuju od drugih izvora\"); citat je u izvoru podijeljen u dva retka Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
-      "modality": "recommendation",
-      "modalitySource": "human",
-      "scope": "bibliography",
-      "verifiedHash": "dc70b004c0cd39251e645fdfe99c6e47924043eda26994aace9cf330f4250208",
-      "lastVerified": "2026-12-20",
-      "confirmedVia": "ai-1pass-batch"
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet: \"u pravilu\" (rečenica počinje \"Internetski izvori se u pravilu ne razlikuju od drugih izvora\"); citat je u izvoru podijeljen u dva retka Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "vkjs-seminarski--required-sections",

@@ -322,16 +322,10 @@
         "sourceId": "pmf-geog-upute-diplomski-2026",
         "sourcePage": "odjeljak Citiranje",
         "quote": "puna referenca mora sadržavati ime institucije, tvrtke ili izdavača, godinu objave (ako je dostupna), puni naziv publikacije, internetski izvor (link) i datum učitavanja",
-        "status": "verified",
+        "status": "draft",
         "scored": false,
-        "verifiedBy": "Daniel Risavi",
-        "note": "nacrt pravila za pisanje, val 2, 2026-12-19; TUMACENJE: izvor kaze \"datum učitavanja\" (u primjerima datum u zagradi uz poveznicu), tumačeno kao datum pristupa Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
-        "modality": "recommendation",
-        "modalitySource": "human",
-        "scope": "bibliography",
-        "verifiedHash": "bef096b5167bde781d833fa92d850022e8bc7abcf63168f798810a1afac941b1",
-        "lastVerified": "2026-12-20",
-        "confirmedVia": "ai-1pass-batch"
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 2, 2026-12-19; TUMACENJE: izvor kaze \"datum učitavanja\" (u primjerima datum u zagradi uz poveznicu), tumačeno kao datum pristupa Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
       }
     ]
   },

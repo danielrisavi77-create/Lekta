@@ -8951,8 +8951,7 @@
       "paperSizes": [
         "A4"
       ],
-      "justify": true,
-      "accessDate": true
+      "justify": true
     },
     "facts": [
       "Format A-4, pismo Times New Roman 12 pt, prored 1,5 i iskljucivanje na puni format navedeni su kao cvrsta specifikacija oblikovanja (scored).",
@@ -10040,7 +10039,6 @@
         }
       },
       "requireElementSources": true,
-      "accessDate": true,
       "quoteLocatorRequired": true
     },
     "facts": [
@@ -10208,7 +10206,6 @@
         }
       },
       "requireElementSources": true,
-      "accessDate": true,
       "quoteLocatorRequired": true
     },
     "facts": [
@@ -11531,8 +11528,7 @@
           "table": "below",
           "figure": "below"
         }
-      },
-      "accessDate": true
+      }
     },
     "facts": [
       "Rad se piše fontom Times New Roman, tijelo teksta veličine 12 pt, prored 1,5 (imperativ, scored).",
@@ -12350,8 +12346,7 @@
       "requirePageNumbers": true,
       "requireToc": true,
       "recommendedCitation": "harvard",
-      "keywordMax": 6,
-      "accessDate": true
+      "keywordMax": 6
     },
     "facts": [
       "Rad se piše fontom Times New Roman veličine 12, prored 1,5 (imperativ, scored).",
@@ -17671,8 +17666,7 @@
           "figure": "below"
         }
       },
-      "requireElementSources": true,
-      "accessDate": true
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Građevinski i arhitektonski fakultet Osijek, Sveučilište Josipa Jurja Strossmayera u Osijeku), čitano izravno. Citat IEEE iz Smjernica 2022 (numerira arapskim brojevima u uglatim zagradama). Validacija blokirana: GFOS repozitorij nema otvorenih radova (embargo).",
@@ -17738,8 +17732,7 @@
           "figure": "below"
         }
       },
-      "requireElementSources": true,
-      "accessDate": true
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Građevinski i arhitektonski fakultet Osijek, Sveučilište Josipa Jurja Strossmayera u Osijeku), čitano izravno. Citat IEEE iz Smjernica 2022. Validacija blokirana: GFOS nema otvorenih radova (embargo).",
@@ -19724,7 +19717,6 @@
       "keywordMax": 6,
       "abstractMaxWordsHr": 300,
       "requireElementSources": true,
-      "accessDate": true,
       "quoteLocatorRequired": true
     },
     "facts": [],
@@ -21453,8 +21445,7 @@
           "table": "above"
         }
       },
-      "quoteLocatorRequired": true,
-      "accessDate": true
+      "quoteLocatorRequired": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Učiteljski fakultet u Rijeci), čitano izravno.",
@@ -22658,8 +22649,7 @@
           "figure": "above"
         }
       },
-      "requireElementSources": true,
-      "accessDate": true
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje iz Uputa za formalni izgled rada (aktualna verzija 2025-11; TNR 12, prored 1,5, obostrano, margine 30 mm gore/dolje/lijevo i 20 mm desno, A4). Citiranje: autor-godina u zagradama u tekstu ('Izvori citata ili parafraza u samom tekstu navode se u zagradi, npr. (Dujanic, 2020, 55)'), fusnote izričito samo objasnidbene, stil neimenovan -> harvard. Opseg po Pravilniku 4.3.2025 čl. 13 (min 30/40 str.).",
@@ -22766,8 +22756,7 @@
           "figure": "above"
         }
       },
-      "requireElementSources": true,
-      "accessDate": true
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje iz Uputa za formalni izgled rada (aktualna verzija 2025-11; TNR 12, prored 1,5, obostrano, margine 30 mm gore/dolje/lijevo i 20 mm desno, A4). Citiranje: autor-godina u zagradama u tekstu ('Izvori citata ili parafraza u samom tekstu navode se u zagradi, npr. (Dujanic, 2020, 55)'), fusnote izričito samo objasnidbene, stil neimenovan -> harvard. Opseg po Pravilniku 4.3.2025 čl. 13 (min 30/40 str.).",
@@ -22868,7 +22857,6 @@
           "figure": "below"
         }
       },
-      "accessDate": true,
       "requireElementSources": true
     },
     "facts": [],
@@ -23429,8 +23417,7 @@
       "pageMin": 20,
       "pageMax": 35,
       "abstractMaxWordsHr": 250,
-      "requireElementSources": true,
-      "accessDate": true
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Veleučilište u Virovitici), čitano izravno.",
@@ -23510,8 +23497,7 @@
       "pageMin": 35,
       "pageMax": 60,
       "abstractMaxWordsHr": 250,
-      "requireElementSources": true,
-      "accessDate": true
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Veleučilište u Virovitici), čitano izravno.",
@@ -26116,7 +26102,6 @@
       "requireA4": true,
       "checkMargins": false,
       "requirePageNumbers": true,
-      "accessDate": true,
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above"
@@ -26724,7 +26709,6 @@
           "figure": "below"
         }
       },
-      "accessDate": true,
       "requireElementSources": true
     },
     "facts": [],
@@ -26808,7 +26792,6 @@
       },
       "keywordMin": 3,
       "keywordMax": 10,
-      "accessDate": true,
       "requireElementSources": true
     },
     "facts": [],
@@ -26968,7 +26951,6 @@
         }
       },
       "requireElementSources": true,
-      "accessDate": true,
       "quoteLocatorRequired": true
     },
     "facts": [],
@@ -28016,7 +27998,6 @@
         "left": 2.5
       },
       "justify": true,
-      "accessDate": true,
       "quoteLocatorRequired": true
     },
     "facts": [],
@@ -28666,8 +28647,7 @@
           "figure": "below"
         }
       },
-      "requireElementSources": true,
-      "accessDate": true
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Odjel ne objavljuje javnu uputu o oblikovanju/citiranju (provjereno na odjelnim stranicama). Format-pravila su OPĆI hrvatski akademski baseline, NISU odjelni propis (odjel ne objavljuje javnu uputu o oblikovanju); koristi upute mentora/odjela.",
@@ -28744,8 +28724,7 @@
           "figure": "below"
         }
       },
-      "requireElementSources": true,
-      "accessDate": true
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Odjel ne objavljuje javnu uputu o oblikovanju/citiranju (provjereno na odjelnim stranicama). Format-pravila su OPĆI hrvatski akademski baseline, NISU odjelni propis (odjel ne objavljuje javnu uputu o oblikovanju); koristi upute mentora/odjela.",
@@ -29108,8 +29087,7 @@
         "right": 2.5,
         "bottom": 2.5,
         "left": 2.5
-      },
-      "accessDate": true
+      }
     },
     "note": "Upute za pisanje završnog rada na strucnom prijediplomskom studiju Sestrinstvo (Odjel za zdravstvene studije): 'rad se piše veličinom slova 12, prored 1,5, margine rada trebaju iznositi 2,5 cm, vrsta slova može biti Times New Roman ili Arial, tekst treba biti formatiran u blok (justify)'. Odjeljak nosi naslov 'Preporuke za tehničko oblikovanje' ali su formulacije direktivne (se pise/trebaju/treba). A4 nije izrijekom naveden. Citiranje NIJE pinano: 'Student sam odabire (ili u dogovoru sa svojim mentorom) koji ce način citiranja koristiti' (opisani Harvard i Vancouver) - posten strop.",
     "sources": [
@@ -29642,8 +29620,7 @@
           "table": "above",
           "figure": "below"
         }
-      },
-      "accessDate": true
+      }
     },
     "facts": [],
     "note": "Upute za pisanje završnog rada SES (srpanj 2025): A4, TNR 12, obostrano, prored 1,5, lijeva margina 30 mm (uvez) a ostale 25 mm, najmanje 20 referenci. Citiranje: 'Literatura se navodi Vancouverskim stilom citiranja' (okrugla zagrada (1)) -> vancouver.",
@@ -30946,7 +30923,6 @@
         }
       },
       "requireElementSources": true,
-      "accessDate": true,
       "keywordMax": 5,
       "requireBilingualAbstracts": true
     },
@@ -31047,8 +31023,7 @@
           "table": "above"
         }
       },
-      "requireElementSources": true,
-      "accessDate": true
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Citat FUSNOTE MANDIRANE: odjelne Upute doslovno 'obavezno se moraju koristiti bibliografske pozivne bilješke... europski sustav pozivnih biljezaka ispod teksta (fusnote)' (byte-level verificirano) -> mod notes (token chicago-notes). Format: Arial/TNR 12, prored 1,5, margine 2,54. Krovni Pravilnik 2025 delegira na odjelne Upute.",
@@ -36811,7 +36786,6 @@
         }
       },
       "requireElementSources": true,
-      "accessDate": true,
       "quoteLocatorRequired": true
     },
     "facts": [],
@@ -37635,8 +37609,7 @@
           ]
         }
       ],
-      "requireToc": true,
-      "accessDate": true
+      "requireToc": true
     },
     "facts": [],
     "note": "Završni i diplomski rad sastoje se od praktičnog umjetničkog rada i pisanog dijela; provjerava se samo pisani dio. Pravilnik ne propisuje imenovani stil citiranja (upute traže fusnotni sustav bez imenovanog standarda), pa se citiranje ne boduje. Za završni rad opseg je propisan \"u pravilu\" (2 do 10 stranica) pa se ne boduje kao tvrdo pravilo.",
@@ -41052,7 +41025,6 @@
           "figure": "below"
         }
       },
-      "accessDate": true,
       "quoteLocatorRequired": true
     },
     "facts": [],
@@ -41838,8 +41810,7 @@
       "recommendedCitation": "chicago-notes",
       "requirePageNumbers": true,
       "footnoteSize": 10,
-      "footnoteSpacing": 1,
-      "accessDate": true
+      "footnoteSpacing": 1
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 10 od 10 pravila. Opseg: Odjel za povijest FHS-a, seminarski rad iz podrucja stare i moderne povijesti (dokument iz 2013.). Novije fakultetske upute FHS-a (2021.-2026.) odnose se na zavrsni i diplomski rad, ne na seminarski, pa ne nadjacavaju ovaj izvor. Margine imaju kvalifikator \"uglavnom\" u citatu; opseg 15-20 stranica odnosi se samo na pisani tekst (bez sadrzaja, priloga i literature). Dokument jednom spominje diplomski rad (kopirani predlozak).",
@@ -41926,8 +41897,7 @@
             "Literatura"
           ]
         }
-      ],
-      "accessDate": true
+      ]
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 14 od 14 pravila. Izvor je fakultetska uputa (Fakultet za odgojne i obrazovne znanosti), odjeljak o seminarskom radu.",
@@ -42415,8 +42385,7 @@
           "table": "above",
           "figure": "above"
         }
-      },
-      "accessDate": true
+      }
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Opseg: preddiplomski strucni studij Racunovodstvo i financije (naslovnica izvora). Proturjecje rijeseno po odluci vlasnika (najnoviji vrijedi): inacica 2017-11 nadmasuje 2014 (desna margina 2 cm) i ima desnu marginu 2,5 cm. Opseg rada (broj stranica) odredjuje predmetni nastavnik, pa page-count nije draftan. Required-sections nije draftan (dijelovi nabrojani u zasebnim odlomcima). Ostala pravila (fusnote 10, margine) citirana iz iste inacice.",
@@ -42484,8 +42453,7 @@
           "table": "above",
           "figure": "above"
         }
-      },
-      "accessDate": true
+      }
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Opseg: izvor 2017-09 na naslovnici navodi i specijalisticki diplomski strucni studij Korporativne financije; vrijednosti formatiranja identicne inacici 2017-11 za preddiplomski. Opseg rada odredjuje predmetni nastavnik, page-count nije draftan.",
@@ -42550,8 +42518,7 @@
           "figure": "below"
         }
       },
-      "requireElementSources": true,
-      "accessDate": true
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 8 od 8 pravila. Opseg: SAMO Odsjek za kulturu, medije i menadzment (dokument \"Upute za pisanje studentskih radova (seminarski, zavrsni i diplomski radovi) na Odsjeku za kulturu, medije i menadzment\", objavljen 2019-10-27 na stranici Akademije). Ne vrijedi automatski za druge odsjeke AUK. Isti dokument vrijedi za zavrsni i diplomski.",
@@ -42839,7 +42806,6 @@
           "figure": "below"
         }
       },
-      "accessDate": true,
       "requireElementSources": true
     },
     "facts": [],
@@ -42905,7 +42871,6 @@
           "figure": "below"
         }
       },
-      "accessDate": true,
       "requireElementSources": true
     },
     "facts": [],
@@ -43018,8 +42983,7 @@
       ],
       "pageMin": 10,
       "pageMax": 20,
-      "requireElementSources": true,
-      "accessDate": true
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 10 od 10 pravila. Opseg: 'Osnovni parametri za pisanje seminarskog rada' (t. 2.1) za stručni prijediplomski i stručni diplomski studij. Proturjecje s inacicom 2022/23 nema u vrijednostima, vrijedi 2025 (novija). Citiranje (autor-godina:stranica, APA za nepokrivene primjere) nije draftano kao citation-style. Required-sections nije draftan (struktura je numerirani popis).",
@@ -43079,7 +43043,6 @@
       "footnoteSize": 10,
       "footnoteSpacing": 1,
       "checkPageNumberStartAtIntro": true,
-      "accessDate": true,
       "quoteLocatorRequired": true
     },
     "facts": [],
@@ -43233,7 +43196,6 @@
       "keywordMin": 3,
       "keywordMax": 5,
       "requireElementSources": true,
-      "accessDate": true,
       "quoteLocatorRequired": true
     },
     "facts": [],
@@ -43283,7 +43245,6 @@
       "requirePageNumbers": true,
       "recommendedCitation": "apa7",
       "pageMax": 150,
-      "accessDate": true,
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above"
@@ -43949,8 +43910,7 @@
           "table": "above"
         }
       },
-      "requireElementSources": true,
-      "accessDate": true
+      "requireElementSources": true
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (9). Izvor 'Upute za pisanje seminarskih i zavrsnih radova, Poslovni odjel' izrijekom imenuje specijalisticki diplomski strucni studij Poslovno upravljanje (opseg 60 do 80 stranica kao PREPORUKA, naslovna stranica zavrsnog rada specijalistickog studija). Opseg: samo Poslovni odjel; Strojarski odjel i Odjel sigurnosti i zastite u svojim uputama govore samo o 'diplomskom' studiju pa ih ovaj profil ne pokriva (T76).",

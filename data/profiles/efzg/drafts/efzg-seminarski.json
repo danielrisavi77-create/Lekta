@@ -327,16 +327,10 @@
       "sourceId": "efzg-upute-diplomski-seminarski",
       "sourcePage": "odjeljak 6.1. Oznake izvora podataka",
       "quote": "datum kada je članak čitan s Interneta",
-      "status": "verified",
+      "status": "draft",
       "scored": false,
-      "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvor su Upute 2003; navedeno kao sastavni dio navoda mrežnog članka) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
-      "modality": "recommendation",
-      "modalitySource": "human",
-      "scope": "bibliography",
-      "verifiedHash": "a9144962b6935e040a6138550d51e606917884f8f1b3c216bef6fc212e3f5eda",
-      "lastVerified": "2026-12-20",
-      "confirmedVia": "ai-1pass-batch"
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvor su Upute 2003; navedeno kao sastavni dio navoda mrežnog članka) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     }
   ],
   "generatedAt": "2026-08-01"

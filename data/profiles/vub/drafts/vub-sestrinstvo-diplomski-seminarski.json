@@ -314,16 +314,10 @@
       "sourceId": "vub-sestrinstvo-diplomski-upute-seminarski-2024",
       "sourcePage": "4. Obrada teksta, Citiranje i navođenje literature",
       "quote": "Za internetske izvore u seminarskom radu potrebno je navesti tip medija (online, elektronička knjiga ili brošura, elektronički časopis itd.), poveznicu i datum zadnjeg pristupa",
-      "status": "verified",
-      "scored": true,
-      "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
-      "modality": "directive",
-      "modalitySource": "human",
-      "scope": "bibliography",
-      "verifiedHash": "433158752390621de450b0526f1de65f1d7bf4441edd61a9c13e31116efc6bd3",
-      "lastVerified": "2026-12-20",
-      "confirmedVia": "ai-1pass-batch"
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "vub-sestrinstvo-diplomski-seminarski--element-sources",

@@ -264,16 +264,10 @@
       "sourceId": "fhs-povijest-upute-seminarski-2013",
       "sourcePage": "1. Bilješke, Tekstovi s Interneta",
       "quote": "Obavezno navesti puno ime web stranice, link i datum preuzimanja podataka.",
-      "status": "verified",
-      "scored": true,
-      "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
-      "modality": "directive",
-      "modalitySource": "human",
-      "scope": "bibliography",
-      "verifiedHash": "c34f54d8b00c3ace098c28f6bc4b0c45c0711d45d436fb2e7f0718d536d42c85",
-      "lastVerified": "2026-12-20",
-      "confirmedVia": "ai-1pass-batch"
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "fhs-povijest-seminarski--element-sources",

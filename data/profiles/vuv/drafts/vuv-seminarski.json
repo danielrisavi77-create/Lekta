@@ -318,16 +318,10 @@
       "sourceId": "vuv-upute-seminarski-2025",
       "sourcePage": "2.5.1. Tablice, grafikoni i slike",
       "quote": "Ukoliko je izvor iz internetskog izvora pored riječi „Izvor:“ piše se naziv stranice, link na kojem je dostupan (ne duži od tri reda) i datum posjećenosti.",
-      "status": "verified",
-      "scored": true,
-      "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; odnosi se na izvor ispod tablice, grafikona i slike; u popisu literature primjeri navode \"datum pristupa\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
-      "modality": "directive",
-      "modalitySource": "human",
-      "scope": "bibliography",
-      "verifiedHash": "45c25ab80cef759e43a0d9c90329565a6c4b39443b82f921d151fa509ecd8cd7",
-      "lastVerified": "2026-12-20",
-      "confirmedVia": "ai-1pass-batch"
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; odnosi se na izvor ispod tablice, grafikona i slike; u popisu literature primjeri navode \"datum pristupa\" Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "vuv-seminarski--citation-style",

@@ -321,16 +321,10 @@
       "sourceId": "grafos-smjernice-2022",
       "sourcePage": "3.4. Citiranje i uređivanje popisa literature",
       "quote": "datum pristupanja mrežnom izvoru",
-      "status": "verified",
-      "scored": true,
-      "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; navedeno u obliku zapisa za internetski sadržaj Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
-      "modality": "directive",
-      "modalitySource": "human",
-      "scope": "bibliography",
-      "verifiedHash": "6916e4f1620c6187e79db4a06c9ba23d49fa35e330481e26bbe94282fdf307b3",
-      "lastVerified": "2026-12-20",
-      "confirmedVia": "ai-1pass-batch"
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; navedeno u obliku zapisa za internetski sadržaj Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     },
     {
       "ruleId": "grafos-diplomski--citation-style",

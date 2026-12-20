@@ -391,16 +391,10 @@
       "sourceId": "fdmri-naputak-zavrsni-2024",
       "sourcePage": "Naputak, 3. Tehničke upute, Literatura",
       "quote": "datum zadnjeg ažuriranja i citiranja mrežne stranice",
-      "status": "verified",
+      "status": "draft",
       "scored": false,
-      "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: stavka popisa brojčanih podataka koje referenca donosi; primjeri u izvoru imaju \"[pristupljeno ...]\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
-      "modality": "recommendation",
-      "modalitySource": "human",
-      "scope": "bibliography",
-      "verifiedHash": "59f5eccc12445e1a7b9595ac1b88b7e0530b66ed35988d09cb89ac38678ad0df",
-      "lastVerified": "2026-12-20",
-      "confirmedVia": "ai-1pass-batch"
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: stavka popisa brojčanih podataka koje referenca donosi; primjeri u izvoru imaju \"[pristupljeno ...]\" Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
     }
   ],
   "generatedAt": "2026-07-16"
