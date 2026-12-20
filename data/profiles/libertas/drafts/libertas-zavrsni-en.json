@@ -98,6 +98,78 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit"
+    },
+    {
+      "ruleId": "libertas-zavrsni-en--page-count",
+      "checkId": "page-count",
+      "value": {
+        "min": 30,
+        "max": 60
+      },
+      "category": "scope",
+      "label": "Opseg rada",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "libertas-pravilnik-zavrsni-2024",
+      "sourcePage": "Članak 7.",
+      "quote": "Preporuča se opseg od 30 do 60 stranica.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet doslovno: \"Preporuča se\"; izvor je isti pravilnik (rad na engleskom iznimno uz odobrenje rektora)"
+    },
+    {
+      "ruleId": "libertas-zavrsni-en--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      },
+      "category": "format",
+      "label": "Naslov tablice, slike i grafikona iznad prikaza",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "libertas-pravilnik-zavrsni-2024",
+      "sourcePage": "Članak 7.",
+      "quote": "Tablice, slike i grafikoni moraju iznad prikaza imati odgovarajući naslov i biti numerirane, a ispod prikaza navedeni izvori.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "libertas-zavrsni-en--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor ispod tablice, slike i grafikona",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "libertas-pravilnik-zavrsni-2024",
+      "sourcePage": "Članak 7.",
+      "quote": "Tablice, slike i grafikoni moraju iznad prikaza imati odgovarajući naslov i biti numerirane, a ispod prikaza navedeni izvori.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "libertas-zavrsni-en--citation-style",
+      "checkId": "citation-style",
+      "value": "harvard",
+      "category": "citation",
+      "label": "Stil citiranja literature",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "libertas-pravilnik-zavrsni-2024",
+      "sourcePage": "Članak 7.",
+      "quote": "Prijedlog citiranja literature je \"Harvardski stil\" citiranja bibliografije",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet doslovno: \"Prijedlog\"; izvor dopušta i drugi standardni stil (npr. APA) uz strogo poštivanje njegovih pravila"
     }
   ]
 }

@@ -201,6 +201,77 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "verifiedHash": "e65363cbefec01e79e410e053d952e8856b4c739559f0e7954a5037c1e2c204d"
+    },
+    {
+      "ruleId": "ffri-psihologija-diplomski--page-count",
+      "scope": "whole",
+      "modality": "obligation",
+      "modalitySource": "agent-read",
+      "checkId": "page-count",
+      "value": {
+        "min": 30
+      },
+      "category": "scope",
+      "label": "Opseg rada (stranice)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffri-psihologija-brosura-2022",
+      "sourcePage": "str. 9, odjeljak 6. Kako mora izgledati diplomski rad?",
+      "quote": "Tekst diplomskoga rada po opsegu mora imati najmanje 30 stranica (1 stranica = 30 redaka).",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "ffri-psihologija-diplomski--citation-style",
+      "scope": "whole",
+      "modality": "directive",
+      "modalitySource": "agent-read",
+      "checkId": "citation-style",
+      "value": "apa7",
+      "category": "citation",
+      "label": "Stil citiranja",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffri-psihologija-brosura-2022",
+      "sourcePage": "str. 10, odjeljak 6.3.5 Literatura",
+      "quote": "popisuje u skladu sa standardom navođenja literature u znanstvenim radovima (vidi APA priručnik i časopis Psihologijske teme)",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika; izvor imenuje APA bez izdanja; TUMACENJE kao apa7 (isti postupak kao 2026-08-30)."
+    },
+    {
+      "ruleId": "ffri-psihologija-diplomski--required-sections",
+      "scope": "whole",
+      "modality": "obligation",
+      "modalitySource": "agent-read",
+      "checkId": "required-sections",
+      "value": [
+        "Izjava o autorstvu",
+        "Sadržaj",
+        "Sažetak s ključnim riječima",
+        "Tekst rada",
+        "Literatura"
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffri-psihologija-brosura-2022",
+      "sourcePage": "str. 10, odjeljak 6.3 Dijelovi rada",
+      "quote": "Dijelovi rada su ovim redom:",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
     }
   ]
 }

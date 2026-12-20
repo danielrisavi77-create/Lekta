@@ -4,6 +4,22 @@
   "profiles": {
     "fpzg-politologija-diplomski": [
       {
+        "ruleId": "fpzg-politologija-diplomski--reference-count", "checkId": "reference-count", "value": 15,
+        "category": "scope", "label": "Najmanje 15 klasičnih znanstvenih izvora", "machineCheckable": true,
+        "authority": "program-page", "sourceId": "fpzg-upute-akademski-radovi", "sourcePage": "Popis literature",
+        "quote": "Temeljna literatura za izradu diplomskog, odnosno završnog specijalističkog rada sadrži najmanje 15 klasičnih znanstvenih izvora (knjige, poglavlja u zbornicima, članci u časopisima), od čega najmanje tri knjige.",
+        "status": "draft", "scored": false, "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Broji se samo \"klasične znanstvene izvore\" (knjige, poglavlja u zbornicima, članci u časopisima), uz uvjet \"od čega najmanje tri knjige\"; oblik reference-count ne razlikuje vrste izvora. Pravilo je dano kao \"temeljna literatura\"."
+      },
+      {
+        "ruleId": "fpzg-politologija-diplomski--element-sources", "checkId": "element-sources", "value": true,
+        "category": "format", "label": "Izvor ispod svake ilustracije", "machineCheckable": true,
+        "authority": "program-page", "sourceId": "fpzg-upute-akademski-radovi", "sourcePage": "Popis ilustracija",
+        "quote": "Ispod svake je ilustracije obavezno navesti izvor, prema pravilima za citiranje.",
+        "status": "draft", "scored": false, "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Opće upute za akademske radove na FPZG-u; ako je autor rada ujedno autor ilustracije, piše se \"Izvor: autor\"."
+      },
+      {
         "ruleId": "fpzg-politologija-diplomski--font",
         "modality": "directive",
         "scope": "body",
@@ -132,11 +148,13 @@
         "sourceId": "fpzg-upute-akademski-radovi",
         "sourcePage": "str. 14, odjeljak 'FORMAT I OPREMA RADA' (Format rada)",
         "quote": "Ne smije sadrzavati manje od 10.000 ni vise od 12.000 rijeci (diplomski rad na studiju politologije).",
-        "status": "verified",
+        "status": "retired",
         "verifiedBy": "Daniel Risavi",
         "confirmedVia": "ai-1pass-batch",
         "lastVerified": "2026-07-02",
-        "verifiedHash": "8d003172c9ca69b2491816848e17affe2522ea4c8f94f7abfd5678322fc26c0c"
+        "verifiedHash": "8d003172c9ca69b2491816848e17affe2522ea4c8f94f7abfd5678322fc26c0c",
+        "scored": false,
+        "note": "zamijenjeno izvorom fpzg-pravilnik-diplomski-politologija-2022 (2022.), odluka vlasnika 2026-12-19: obvezujuci pravilnik ima prednost pred Uputama (docs/decisions/2026-12-19-pravilnik-ima-prednost.md); vise ne boduje."
       },
       {
         "ruleId": "fpzg-politologija-diplomski--word-count-pravilnik-2022",
@@ -156,7 +174,7 @@
         "status": "draft",
         "scored": false,
         "verifiedBy": null,
-        "note": "Cl. 9. st. 2. Pravilnika 2022. Skenirani izvor bez ocrTranscript potvrde. Modalitet (\"u pravilu\" znaci ublazeno) upisuje samo covjek. PROTURJECJE, ceka vlasnika: postojece potpisano pravilo (fpzg-politologija-diplomski--word-count, Upute str. 14) kaze 10.000 do 12.000 rijeci i ostaje na snazi dok vlasnik ne presudi. Po hijerarhiji (obvezujuci pravilnik, novije) vjerojatno vrijedi 10000 do 15000, ali presudu i potpis daje vlasnik."
+        "note": "Cl. 9. st. 2. Pravilnika 2022. Skenirani izvor bez ocrTranscript potvrde. Modalitet (\"u pravilu\" znaci ublazeno) upisuje samo covjek. Proturjecje s Uputama (10.000 do 12.000) vlasnik je presudio 2026-12-19: vrijedi ovaj Pravilnik (docs/decisions/2026-12-19-pravilnik-ima-prednost.md), a pravilo iz Uputa je umirovljeno. Ostaje draft i ne boduje dok vlasnik ne potvrdi ocrTranscript cl. 9. st. 2. i modalitet (\"u pravilu\")."
       },
       {
         "ruleId": "fpzg-politologija-diplomski--toc",
@@ -415,6 +433,22 @@
       }
     ],
     "fpzg-nacionalna-sigurnost-diplomski": [
+      {
+        "ruleId": "fpzg-nacionalna-sigurnost-diplomski--reference-count", "checkId": "reference-count", "value": 15,
+        "category": "scope", "label": "Najmanje 15 klasičnih znanstvenih izvora", "machineCheckable": true,
+        "authority": "program-page", "sourceId": "fpzg-upute-akademski-radovi", "sourcePage": "Popis literature",
+        "quote": "Temeljna literatura za izradu diplomskog, odnosno završnog specijalističkog rada sadrži najmanje 15 klasičnih znanstvenih izvora (knjige, poglavlja u zbornicima, članci u časopisima), od čega najmanje tri knjige.",
+        "status": "draft", "scored": false, "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Broji se samo \"klasične znanstvene izvore\" (knjige, poglavlja u zbornicima, članci u časopisima), uz uvjet \"od čega najmanje tri knjige\"; oblik reference-count ne razlikuje vrste izvora. Pravilo je dano kao \"temeljna literatura\"."
+      },
+      {
+        "ruleId": "fpzg-nacionalna-sigurnost-diplomski--element-sources", "checkId": "element-sources", "value": true,
+        "category": "format", "label": "Izvor ispod svake ilustracije", "machineCheckable": true,
+        "authority": "program-page", "sourceId": "fpzg-upute-akademski-radovi", "sourcePage": "Popis ilustracija",
+        "quote": "Ispod svake je ilustracije obavezno navesti izvor, prema pravilima za citiranje.",
+        "status": "draft", "scored": false, "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Opće upute za akademske radove na FPZG-u; ako je autor rada ujedno autor ilustracije, piše se \"Izvor: autor\"."
+      },
       {
         "ruleId": "fpzg-nacionalna-sigurnost-diplomski--font",
         "modality": "directive",
@@ -808,6 +842,22 @@
     ],
     "fpzg-novinarstvo-diplomski": [
       {
+        "ruleId": "fpzg-novinarstvo-diplomski--reference-count", "checkId": "reference-count", "value": 15,
+        "category": "scope", "label": "Najmanje 15 klasičnih znanstvenih izvora", "machineCheckable": true,
+        "authority": "program-page", "sourceId": "fpzg-upute-akademski-radovi", "sourcePage": "Popis literature",
+        "quote": "Temeljna literatura za izradu diplomskog, odnosno završnog specijalističkog rada sadrži najmanje 15 klasičnih znanstvenih izvora (knjige, poglavlja u zbornicima, članci u časopisima), od čega najmanje tri knjige.",
+        "status": "draft", "scored": false, "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Broji se samo \"klasične znanstvene izvore\" (knjige, poglavlja u zbornicima, članci u časopisima), uz uvjet \"od čega najmanje tri knjige\"; oblik reference-count ne razlikuje vrste izvora. Pravilo je dano kao \"temeljna literatura\"."
+      },
+      {
+        "ruleId": "fpzg-novinarstvo-diplomski--element-sources", "checkId": "element-sources", "value": true,
+        "category": "format", "label": "Izvor ispod svake ilustracije", "machineCheckable": true,
+        "authority": "program-page", "sourceId": "fpzg-upute-akademski-radovi", "sourcePage": "Popis ilustracija",
+        "quote": "Ispod svake je ilustracije obavezno navesti izvor, prema pravilima za citiranje.",
+        "status": "draft", "scored": false, "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Opće upute za akademske radove na FPZG-u; ako je autor rada ujedno autor ilustracije, piše se \"Izvor: autor\"."
+      },
+      {
         "ruleId": "fpzg-novinarstvo-diplomski--font",
         "modality": "directive",
         "scope": "body",
@@ -1199,6 +1249,22 @@
       }
     ],
     "fpzg-specijalisticki-odnosi-s-javnoscu": [
+      {
+        "ruleId": "fpzg-specijalisticki-odnosi-s-javnoscu--reference-count", "checkId": "reference-count", "value": 15,
+        "category": "scope", "label": "Najmanje 15 klasičnih znanstvenih izvora", "machineCheckable": true,
+        "authority": "program-page", "sourceId": "fpzg-upute-akademski-radovi", "sourcePage": "Popis literature",
+        "quote": "Temeljna literatura za izradu diplomskog, odnosno završnog specijalističkog rada sadrži najmanje 15 klasičnih znanstvenih izvora (knjige, poglavlja u zbornicima, članci u časopisima), od čega najmanje tri knjige.",
+        "status": "draft", "scored": false, "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Broji se samo \"klasične znanstvene izvore\" (knjige, poglavlja u zbornicima, članci u časopisima), uz uvjet \"od čega najmanje tri knjige\"; oblik reference-count ne razlikuje vrste izvora. Pravilo je dano kao \"temeljna literatura\"."
+      },
+      {
+        "ruleId": "fpzg-specijalisticki-odnosi-s-javnoscu--element-sources", "checkId": "element-sources", "value": true,
+        "category": "format", "label": "Izvor ispod svake ilustracije", "machineCheckable": true,
+        "authority": "program-page", "sourceId": "fpzg-upute-akademski-radovi", "sourcePage": "Popis ilustracija",
+        "quote": "Ispod svake je ilustracije obavezno navesti izvor, prema pravilima za citiranje.",
+        "status": "draft", "scored": false, "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Opće upute za akademske radove na FPZG-u; ako je autor rada ujedno autor ilustracije, piše se \"Izvor: autor\"."
+      },
       {
         "ruleId": "fpzg-specijalisticki-odnosi-s-javnoscu--font",
         "modality": "directive",
@@ -1592,6 +1658,22 @@
     ],
     "fpzg-specijalisticki-prilagodba-eu": [
       {
+        "ruleId": "fpzg-specijalisticki-prilagodba-eu--reference-count", "checkId": "reference-count", "value": 15,
+        "category": "scope", "label": "Najmanje 15 klasičnih znanstvenih izvora", "machineCheckable": true,
+        "authority": "program-page", "sourceId": "fpzg-upute-akademski-radovi", "sourcePage": "Popis literature",
+        "quote": "Temeljna literatura za izradu diplomskog, odnosno završnog specijalističkog rada sadrži najmanje 15 klasičnih znanstvenih izvora (knjige, poglavlja u zbornicima, članci u časopisima), od čega najmanje tri knjige.",
+        "status": "draft", "scored": false, "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Broji se samo \"klasične znanstvene izvore\" (knjige, poglavlja u zbornicima, članci u časopisima), uz uvjet \"od čega najmanje tri knjige\"; oblik reference-count ne razlikuje vrste izvora. Pravilo je dano kao \"temeljna literatura\"."
+      },
+      {
+        "ruleId": "fpzg-specijalisticki-prilagodba-eu--element-sources", "checkId": "element-sources", "value": true,
+        "category": "format", "label": "Izvor ispod svake ilustracije", "machineCheckable": true,
+        "authority": "program-page", "sourceId": "fpzg-upute-akademski-radovi", "sourcePage": "Popis ilustracija",
+        "quote": "Ispod svake je ilustracije obavezno navesti izvor, prema pravilima za citiranje.",
+        "status": "draft", "scored": false, "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Opće upute za akademske radove na FPZG-u; ako je autor rada ujedno autor ilustracije, piše se \"Izvor: autor\"."
+      },
+      {
         "ruleId": "fpzg-specijalisticki-prilagodba-eu--font",
         "modality": "directive",
         "scope": "body",
@@ -1984,6 +2066,22 @@
     ],
     "fpzg-specijalisticki-sigurnosna-politika-rh": [
       {
+        "ruleId": "fpzg-specijalisticki-sigurnosna-politika-rh--reference-count", "checkId": "reference-count", "value": 15,
+        "category": "scope", "label": "Najmanje 15 klasičnih znanstvenih izvora", "machineCheckable": true,
+        "authority": "program-page", "sourceId": "fpzg-upute-akademski-radovi", "sourcePage": "Popis literature",
+        "quote": "Temeljna literatura za izradu diplomskog, odnosno završnog specijalističkog rada sadrži najmanje 15 klasičnih znanstvenih izvora (knjige, poglavlja u zbornicima, članci u časopisima), od čega najmanje tri knjige.",
+        "status": "draft", "scored": false, "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Broji se samo \"klasične znanstvene izvore\" (knjige, poglavlja u zbornicima, članci u časopisima), uz uvjet \"od čega najmanje tri knjige\"; oblik reference-count ne razlikuje vrste izvora. Pravilo je dano kao \"temeljna literatura\"."
+      },
+      {
+        "ruleId": "fpzg-specijalisticki-sigurnosna-politika-rh--element-sources", "checkId": "element-sources", "value": true,
+        "category": "format", "label": "Izvor ispod svake ilustracije", "machineCheckable": true,
+        "authority": "program-page", "sourceId": "fpzg-upute-akademski-radovi", "sourcePage": "Popis ilustracija",
+        "quote": "Ispod svake je ilustracije obavezno navesti izvor, prema pravilima za citiranje.",
+        "status": "draft", "scored": false, "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Opće upute za akademske radove na FPZG-u; ako je autor rada ujedno autor ilustracije, piše se \"Izvor: autor\"."
+      },
+      {
         "ruleId": "fpzg-specijalisticki-sigurnosna-politika-rh--font",
         "modality": "directive",
         "scope": "body",
@@ -2375,6 +2473,22 @@
       }
     ],
     "fpzg-specijalisticki-vanjska-politika-diplomacija": [
+      {
+        "ruleId": "fpzg-specijalisticki-vanjska-politika-diplomacija--reference-count", "checkId": "reference-count", "value": 15,
+        "category": "scope", "label": "Najmanje 15 klasičnih znanstvenih izvora", "machineCheckable": true,
+        "authority": "program-page", "sourceId": "fpzg-upute-akademski-radovi", "sourcePage": "Popis literature",
+        "quote": "Temeljna literatura za izradu diplomskog, odnosno završnog specijalističkog rada sadrži najmanje 15 klasičnih znanstvenih izvora (knjige, poglavlja u zbornicima, članci u časopisima), od čega najmanje tri knjige.",
+        "status": "draft", "scored": false, "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Broji se samo \"klasične znanstvene izvore\" (knjige, poglavlja u zbornicima, članci u časopisima), uz uvjet \"od čega najmanje tri knjige\"; oblik reference-count ne razlikuje vrste izvora. Pravilo je dano kao \"temeljna literatura\"."
+      },
+      {
+        "ruleId": "fpzg-specijalisticki-vanjska-politika-diplomacija--element-sources", "checkId": "element-sources", "value": true,
+        "category": "format", "label": "Izvor ispod svake ilustracije", "machineCheckable": true,
+        "authority": "program-page", "sourceId": "fpzg-upute-akademski-radovi", "sourcePage": "Popis ilustracija",
+        "quote": "Ispod svake je ilustracije obavezno navesti izvor, prema pravilima za citiranje.",
+        "status": "draft", "scored": false, "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Opće upute za akademske radove na FPZG-u; ako je autor rada ujedno autor ilustracije, piše se \"Izvor: autor\"."
+      },
       {
         "ruleId": "fpzg-specijalisticki-vanjska-politika-diplomacija--font",
         "modality": "directive",
@@ -2936,6 +3050,14 @@
     ],
     "fpzg-politologija-zavrsni": [
       {
+        "ruleId": "fpzg-politologija-zavrsni--element-sources", "checkId": "element-sources", "value": true,
+        "category": "format", "label": "Izvor ispod svake ilustracije", "machineCheckable": true,
+        "authority": "program-page", "sourceId": "fpzg-upute-akademski-radovi", "sourcePage": "Popis ilustracija",
+        "quote": "Ispod svake je ilustracije obavezno navesti izvor, prema pravilima za citiranje.",
+        "status": "draft", "scored": false, "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Opće upute za akademske radove na FPZG-u; ako je autor rada ujedno autor ilustracije, piše se \"Izvor: autor\"."
+      },
+      {
         "ruleId": "fpzg-politologija-zavrsni--citation-style",
         "modality": "directive",
         "scope": "whole",
@@ -3318,6 +3440,14 @@
       }
     ],
     "fpzg-novinarstvo-zavrsni-tekst": [
+      {
+        "ruleId": "fpzg-novinarstvo-zavrsni-tekst--element-sources", "checkId": "element-sources", "value": true,
+        "category": "format", "label": "Izvor ispod svake ilustracije", "machineCheckable": true,
+        "authority": "program-page", "sourceId": "fpzg-upute-akademski-radovi", "sourcePage": "Popis ilustracija",
+        "quote": "Ispod svake je ilustracije obavezno navesti izvor, prema pravilima za citiranje.",
+        "status": "draft", "scored": false, "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Opće upute za akademske radove na FPZG-u; ako je autor rada ujedno autor ilustracije, piše se \"Izvor: autor\"."
+      },
       {
         "ruleId": "fpzg-novinarstvo-zavrsni-tekst--citation-style",
         "modality": "directive",

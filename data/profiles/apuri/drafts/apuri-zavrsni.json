@@ -197,6 +197,44 @@
       "verifiedBy": "Daniel",
       "reviewedBy": "Daniel",
       "confirmedVia": "harvest+ocr-verify"
+    },
+    {
+      "ruleId": "apuri-zavrsni--page-count",
+      "checkId": "page-count",
+      "value": {
+        "min": 2,
+        "max": 10
+      },
+      "category": "scope",
+      "label": "Opseg pisanog rada (2 do 10 stranica)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "apuri-pravilnik-zavrsni-2025",
+      "sourcePage": "čl. 7.",
+      "quote": "Očekivani opseg teksta završnoga rada iznosi u pravilu od 2 do 10 stranica, ne uključujući korice i fotografije u privitku.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"u pravilu\")"
+    },
+    {
+      "ruleId": "apuri-zavrsni--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "prozirne folije i meke straznje korice",
+        "naslovna stranica"
+      ],
+      "category": "structure",
+      "label": "Formalni elementi završnog rada",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "apuri-pravilnik-zavrsni-2025",
+      "sourcePage": "čl. 8.",
+      "quote": "Završni rad treba sadržavati sljedeće formalne elemente i sadržajne cjeline:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (popis u izvoru (OCR) ima samo dvije stavke; citat sadrži samo uvodni redak)"
     }
   ]
 }

@@ -172,6 +172,123 @@
       "lastVerified": "2026-12-09",
       "reviewedBy": null,
       "verifiedHash": "643ce92660cc024a58671ee7c52a9d6a2945d5fe8b92f5efa91c27b33d643b92"
+    },
+    {
+      "ruleId": "fesb-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Uvod",
+        "Zaključak",
+        "Literatura",
+        "Sažetak",
+        "Ključne riječi",
+        "Summary",
+        "Keywords"
+      ],
+      "category": "structure",
+      "label": "Struktura diplomskog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fesb-upute-diplomski-2017",
+      "sourcePage": "odjeljak STRUKTURA DIPLOMSKOG RADA (.doc bez stranica)",
+      "quote": "Diplomski rad je potrebno podijeliti na poglavlja sa sljedećom strukturom:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo uvodni redak popisa; izostavljeni uvjetni dijelovi \"Popis oznaka i kratica (po potrebi ...)\" i \"Dodatak A, B, ... (po potrebi)\" te Title (naslov na engleskom); između Uvoda i Zaključka izvor navodi poglavlja bez fiksnih naziva"
+    },
+    {
+      "ruleId": "fesb-diplomski--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Ključne riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fesb-upute-diplomski-2017",
+      "sourcePage": "odjeljak STRUKTURA DIPLOMSKOG RADA (.doc bez stranica)",
+      "quote": "3 do 5 riječi koje će olakšati pretraživanje rada u bibliografskim bazama",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "fesb-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Sažetak i sažetak na engleskom jeziku",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fesb-upute-diplomski-2017",
+      "sourcePage": "odjeljak STRUKTURA DIPLOMSKOG RADA (.doc bez stranica)",
+      "quote": "sažetak na engleskom jeziku",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi opseg sažetka \"do jedne stranice\" (u stranicama, ne u riječima), pa je upisana samo dvojezičnost; u izvoru stoji stavka \"Summary\" uz opis \"sažetak na engleskom jeziku\""
+    },
+    {
+      "ruleId": "fesb-diplomski--element-caption-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Naslov tablice iznad tablice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fesb-upute-diplomski-2017",
+      "sourcePage": "odjeljak TEHNIČKE UPUTE ZA IZRADU PISANOG DIJELA RADA (.doc bez stranica), Tablice",
+      "quote": "Naslov tablice dolazi iznad nje.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "fesb-diplomski--element-caption-figure",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Naslov slike ispod slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fesb-upute-diplomski-2017",
+      "sourcePage": "odjeljak TEHNIČKE UPUTE ZA IZRADU PISANOG DIJELA RADA (.doc bez stranica), Slike",
+      "quote": "Naslov slike dolazi ispod nje i svaka slika mora biti numerirana.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "fesb-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Referenca uz preuzetu sliku",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fesb-upute-diplomski-2017",
+      "sourcePage": "odjeljak TEHNIČKE UPUTE ZA IZRADU PISANOG DIJELA RADA (.doc bez stranica), Slike",
+      "quote": "Ako se slika preuzima iz literature, na kraju naziva potrebno je navesti referencu odakle je slika preuzeta",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor traži referencu samo za sliku preuzetu iz literature (za tablicu stoji \"poželjno\")"
     }
   ]
 }

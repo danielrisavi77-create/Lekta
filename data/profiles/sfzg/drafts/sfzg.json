@@ -241,6 +241,62 @@
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "verifiedHash": "830c7620b5aa595225f90ee90a18df64455bf39ff840824bba423d68d7f5bd6f"
+      },
+      {
+        "ruleId": "sfzg-diplomski--abstract-length",
+        "checkId": "abstract-length",
+        "value": {
+          "hrMax": 250,
+          "bilingual": true
+        },
+        "category": "scope",
+        "label": "Najveća duljina sažetka (riječi)",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "sfzg-naputak-diplomski-2024",
+        "sourcePage": "Uvodne stranice, IV. Četvrta stranica",
+        "quote": "Sažetak mora sadržavati sve bitne činjenice i opsegom ne smije prijeći 250 riječi.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; granica je navedena za hrvatski sažetak, engleski sažetak (Summary) je prijevod hrvatskog, za njega zasebna granica nije navedena; citat je u izvoru podijeljen u dva retka"
+      },
+      {
+        "ruleId": "sfzg-diplomski--element-caption-rules",
+        "checkId": "element-caption-rules",
+        "value": {
+          "captionPosition": {
+            "table": "above",
+            "figure": "below"
+          }
+        },
+        "category": "format",
+        "label": "Položaj naslova tablice i slike",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "sfzg-naputak-diplomski-2024",
+        "sourcePage": "Ilustracije",
+        "quote": "Brojevi i naslovi tablica nalaze se uvijek iznad tablica. Brojevi i naslovi slika nalaze se uvijek ispod slika.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      },
+      {
+        "ruleId": "sfzg-diplomski--element-sources",
+        "checkId": "element-sources",
+        "value": true,
+        "category": "format",
+        "label": "Izvor uz ilustraciju koja nije autorova",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "sfzg-naputak-diplomski-2024",
+        "sourcePage": "Ilustracije",
+        "quote": "Ukoliko ilustracija nije izvorni doprinos autora diplomskog rada, obavezno je navođenje izvora",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; vrijedi i za ilustracije s interneta; citat je u izvoru podijeljen u dva retka"
       }
     ]
   },

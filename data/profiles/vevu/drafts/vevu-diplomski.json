@@ -153,6 +153,117 @@
       "verifiedHash": "8bc9008e9fcc705c1cbcb74a3608acbc4d3b36eab00d6a070819d0aa5f35d026",
       "autoFixable": true,
       "fixerId": "alignment-fixer"
+    },
+    {
+      "ruleId": "vevu-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj natpisa tablice i slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vevu-prilog4-diplomski",
+      "sourcePage": "Numeracije",
+      "quote": "Sve oznake (broj i naslov) tabela treba postaviti direktno iznad tabele na koju se odnose, dok se numeričke oznake i opis (naslov) slika i grafikona stavljaju direktno ispod slike ili grafikona.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor je Prilog 4 za završni/diplomski rad"
+    },
+    {
+      "ruleId": "vevu-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz tablicu i sliku",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vevu-prilog4-diplomski",
+      "sourcePage": "Citiranje literature",
+      "quote": "Sve slike i tabele u radu moraju imati naveden izvor u zagradi na kraju naziva slike ili tabele.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; za vlastite prikaze izvor traži oznaku \"izrada autora\""
+    },
+    {
+      "ruleId": "vevu-diplomski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum posjeta mrežnom izvoru",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vevu-prilog4-diplomski",
+      "sourcePage": "Citiranje literature, Mrežna stranica",
+      "quote": "Naslov stranice. Dostupno na: URL adresa [datum posjeta stranici]",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor daje obrazac navođenja s poljem [datum posjeta stranici], ne zasebnu rečenicu o obvezi"
+    },
+    {
+      "ruleId": "vevu-diplomski--citation-style",
+      "checkId": "citation-style",
+      "value": "custom",
+      "category": "citation",
+      "label": "Stil citiranja (prezime autora, godina)",
+      "machineCheckable": false,
+      "authority": "program-page",
+      "sourceId": "vevu-prilog4-diplomski",
+      "sourcePage": "Citiranje literature",
+      "quote": "U tekstu rada nakon citiranog dijela u zagradi se upisuje prezime autora, godina izdanja izvora.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor ne imenuje stil, opisuje vlastiti oblik (prezime, godina u tekstu, popis abecedno i numeriran arapskim brojevima)"
+    },
+    {
+      "ruleId": "vevu-diplomski--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vevu-prilog4-diplomski",
+      "sourcePage": "Struktura završnog/diplomskog rada, Ključne riječi",
+      "quote": "Potrebno je izdvojiti nekoliko (3-5) ključnih riječi.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "vevu-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Sažetak",
+        "Ključne riječi",
+        "Uvod",
+        "Centralni dio",
+        "Zaključak",
+        "Popis literature"
+      ],
+      "category": "structure",
+      "label": "Struktura završnog/diplomskog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vevu-prilog4-diplomski",
+      "sourcePage": "Kako treba izgledati rad, Struktura završnog/diplomskog rada",
+      "quote": "STRUKTURA ZAVRŠNOG/DIPLOMSKOG RADA",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo naslov odjeljka, popis dijelova je u sljedećim odlomcima; izvor dodatno navodi Popis tablica, slika i grafikona (potreban ako ih je više od 20), Priloge (\"nije obavezan\") i Životopis, koji nisu upisani"
     }
   ]
 }

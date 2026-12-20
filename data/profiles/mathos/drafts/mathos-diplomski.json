@@ -173,6 +173,59 @@
       "verifiedHash": "8d280764934c41a5890a3ca090bb66002603d24618823b6a8a29abdf770873d7",
       "autoFixable": true,
       "fixerId": "paper-size-fixer"
+    },
+    {
+      "ruleId": "mathos-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "below",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpis slike i tablice ispod prikaza",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "mathos-pravilnik-diplomski-2023",
+      "sourcePage": "Prilog 1 (Upute za izradu diplomskog rada), II. Izgled diplomskog rada",
+      "quote": "Opis slike i tablice stavlja se neposredno ispod slike odnosno ispod tablice.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "mathos-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz preuzetu sliku ili strukturu",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "mathos-pravilnik-diplomski-2023",
+      "sourcePage": "Prilog 1 (Upute za izradu diplomskog rada), II. Izgled diplomskog rada",
+      "quote": "Ako je slika ili neka od prethodno navedenih struktura preuzeta iz neke literature, obvezno ju treba citirati.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor traži citiranje samo za sliku ili strukturu preuzetu iz literature, ne za svaku sliku"
+    },
+    {
+      "ruleId": "mathos-diplomski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Stranica uz navod knjige",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "mathos-pravilnik-diplomski-2023",
+      "sourcePage": "Prilog 1 (Upute za izradu diplomskog rada), II. Izgled diplomskog rada",
+      "quote": "Pri pozivanju na knjigu korisno je uz redni broj knjige navesti i broj stranice knjige, primjerice: vidi [2, str. 138].",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet doslovno: \"korisno je\""
     }
   ]
 }

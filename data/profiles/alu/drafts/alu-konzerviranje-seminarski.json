@@ -250,6 +250,86 @@
       "scored": false,
       "reviewedBy": null,
       "note": "Ostaje draft: citat opisuje sustav fusnota bez imenovanog stila, vrijednost \"custom\" nije kanonski token citatnog motora."
+    },
+    {
+      "ruleId": "alu-konzerviranje-seminarski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj naslova tablica i slika",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "alu-okiru-upute-seminarski-2025",
+      "sourcePage": "bilješka 3, odjeljak 3 (Grafičko oblikovanje naslova)",
+      "quote": "Riječ je o tekstu koji se piše ispod slike ili iznad tablice unutar rada.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Isto navodi odlomak o naslovima tablica (\"Naslovi tablica pišu se iznad tablica\")."
+    },
+    {
+      "ruleId": "alu-konzerviranje-seminarski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa internetskom izvoru",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "alu-okiru-upute-seminarski-2025",
+      "sourcePage": "odjeljak 4 (članak na internetu)",
+      "quote": "Datum (mjesec i godina) kada je članku pristupljeno.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Isto za internetsku stranicu koja nije članak: \"Datum (mjesec i godina) kada je stranici pristupljeno.\""
+    },
+    {
+      "ruleId": "alu-konzerviranje-seminarski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Broj stranice uz navod u fusnoti",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "alu-okiru-upute-seminarski-2025",
+      "sourcePage": "odjeljak 4 (navođenje izvora fusnotama)",
+      "quote": "U fusnotama se uz navod literature pišu brojevi stranica s kojih je preuzet citat, podatak ili ideja.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika."
+    },
+    {
+      "ruleId": "alu-konzerviranje-seminarski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "naslovna stranica",
+        "sadrzaj",
+        "uvod",
+        "razrada teme",
+        "zakljucak",
+        "popis literature",
+        "popis kratica i simbola",
+        "popis slika",
+        "popis tablica",
+        "prilozi"
+      ],
+      "category": "structure",
+      "label": "Dijelovi seminarskog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "alu-okiru-upute-seminarski-2025",
+      "sourcePage": "odjeljak 5",
+      "quote": "Dijelovi seminarskog rada su:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je samo uvodni redak; stavke su u zasebnim recima izvora. Izvor ne kaže izričito koji su dijelovi uvjetni (popis kratica i simbola, popisi slika i tablica, prilozi vjerojatno samo ako ih rad ima: \"ukoliko ih rad ima\" stoji uz smještaj priloga); odluku o obveznosti donosi čovjek."
     }
   ]
 }

@@ -107,6 +107,65 @@
       "verifiedHash": "2231b462e7c855817d3471ec0719cb447adb3a82329a79b0fa38ff15c5940575",
       "autoFixable": true,
       "fixerId": "margins-fixer"
+    },
+    {
+      "ruleId": "ffos-germanistika-zavrsni--element-caption-rules",
+      "modality": "obligation",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpisi tablica i slika",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "ffos-germanistika-upute-2025",
+      "sourcePage": "PDF str. 10 (tiskana str. 9), S4.3 \"Abbildungen und Tabellen\"",
+      "quote": "Abbildungen müssen durchgängig nummeriert und beschriftet werden (unter dem Bild). Tabellen müssen durchgängig nummeriert und beschriftet werden (über der Tabelle).",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Citat prepisan s renderiranog PDF-a (nije strojno izvučen); provjeriti doslovnost."
+    },
+    {
+      "ruleId": "ffos-germanistika-zavrsni--required-sections",
+      "modality": "obligation",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "required-sections",
+      "value": [
+        "Titelblatt",
+        "Erklärung über die eigenständige Erstellung der Arbeit",
+        "Zusammenfassung und Schlüsselwörter in deutscher Sprache",
+        "Inhaltsverzeichnis",
+        "Einführung",
+        "Hauptteil",
+        "Schlusswort",
+        "Literaturverzeichnis",
+        "Tabellenverzeichnis, Abbildungsverzeichnis (wenn diese erforderlich sind)",
+        "Anhang (wenn dieser erforderlich ist)",
+        "Zusammenfassung und Schlüsselwörter in kroatischer Sprache"
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi rada (Allgemeine Hauptteile der Arbeit)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "ffos-germanistika-upute-2025",
+      "sourcePage": "PDF str. 2 (tiskana str. 1), S1 \"Allgemeine Hauptteile der Arbeit\"",
+      "quote": "Ihre Arbeit muss folgende formale Teile beinhalten.",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Izvor navodi da se izrazi ne smiju shvatiti kao naslovi poglavlja (\"nicht als Kapitelüberschriften verstanden werden\"); vrijednosti su nazivi dijelova na njemačkom kako ih izvor navodi, stavke su zasebni odlomci. Dio stavki je uvjetan (\"wenn ... erforderlich\")."
     }
   ]
 }

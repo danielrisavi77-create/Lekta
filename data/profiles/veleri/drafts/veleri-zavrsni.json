@@ -223,6 +223,141 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit"
+    },
+    {
+      "ruleId": "veleri-zavrsni--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "korice",
+        "druga unutarnja stranica",
+        "sazetak i kljucne rijeci",
+        "sadrzaj",
+        "uvod",
+        "razrada teme",
+        "zakljucak",
+        "popis literature i drugih izvora podataka",
+        "popis pokrata",
+        "popis tablica, grafikona i slika",
+        "popis priloga"
+      ],
+      "category": "structure",
+      "label": "Sastavni dijelovi rada",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "veleri-upute-formalni-izgled",
+      "sourcePage": "odjeljak 1. Sastavni dijelovi završnog/diplomskog rada",
+      "quote": "Završni/diplomski rad sastoji se od:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (citat sadrži samo uvodni redak; popis pokrata, popis tablica, grafikona i slika te popis priloga navedeni su kao uvjetni (\"ako su korištene\", \"ako postoje\"))"
+    },
+    {
+      "ruleId": "veleri-zavrsni--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 200
+      },
+      "category": "scope",
+      "label": "Sažetak do 200 riječi",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "veleri-upute-formalni-izgled",
+      "sourcePage": "odjeljak 4. Sažetak rada i ključne riječi",
+      "quote": "Sažetak se piše u jednom odlomku i obuhvaća najviše 200 riječi.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "veleri-zavrsni--keywords",
+      "checkId": "keywords",
+      "value": {
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Ključne riječi (najviše pet)",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "veleri-upute-formalni-izgled",
+      "sourcePage": "odjeljak 4. Sažetak rada i ključne riječi",
+      "quote": "Na kraju sažetka navode se ključne riječi u radu (najviše pet ključnih riječi).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "veleri-zavrsni--heading-rules",
+      "checkId": "heading-rules",
+      "value": {
+        "maxLevel": 4
+      },
+      "category": "structure",
+      "label": "Najviše četiri razine naslova",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "veleri-upute-formalni-izgled",
+      "sourcePage": "odjeljak 3. Tehničko uređivanje teksta",
+      "quote": "Ne preporučuje se korištenje više od 4 razine naslova u radu.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"Ne preporučuje se korištenje više od 4 razine naslova\")"
+    },
+    {
+      "ruleId": "veleri-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      },
+      "category": "format",
+      "label": "Broj i naslov iznad tablice, grafikona i slike",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "veleri-upute-formalni-izgled",
+      "sourcePage": "odjeljak 11. Tablice, grafikoni, slike",
+      "quote": "Broj i naslov navodi se iznad tablice, grafikona, shema, fotografija i sl.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "veleri-zavrsni--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor podataka uz tablice, grafikone i slike",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "veleri-upute-formalni-izgled",
+      "sourcePage": "odjeljak 11. Tablice, grafikoni, slike",
+      "quote": "Pored broja i naziva moraju imati izvor podataka.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvor se navodi ispod elementa)"
+    },
+    {
+      "ruleId": "veleri-zavrsni--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa mrežnoj stranici",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "veleri-upute-formalni-izgled",
+      "sourcePage": "odjeljak 10. Popis literature",
+      "quote": "web-stranica i datum pristupa",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
     }
   ],
   "generatedAt": "2026-07-03"

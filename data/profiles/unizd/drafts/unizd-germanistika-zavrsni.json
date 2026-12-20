@@ -153,6 +153,68 @@
       "lastVerified": "2026-07-28",
       "confirmedVia": "ai-1pass-batch",
       "verifiedHash": "00ad15be8d8a95b0dd3f66fa1ee2f8bce54b11e9c2864499b4c2c51124680dbf"
+    },
+    {
+      "ruleId": "unizd-germanistika-zavrsni--page-count",
+      "checkId": "page-count",
+      "value": {
+        "min": 25
+      },
+      "category": "scope",
+      "label": "Najmanji opseg rada (25 stranica)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-germanistika-pravilnik-zavrsni-2020",
+      "sourcePage": "Članak 5., st. 4",
+      "quote": "Završni rad ima minimalno 25 stranica",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; izvor: broji se od Uvoda do kraja rada, u pravilu 1.800 znakova po stranici"
+    },
+    {
+      "ruleId": "unizd-germanistika-zavrsni--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa internetskom izvoru",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-germanistika-pravilnik-zavrsni-2020",
+      "sourcePage": "Prilog 2, Internetski izvori",
+      "quote": "In: URL adresa (datum pristupa dokumentu). Prije datuma u zadnje vrijeme stavljaju se riječi: Stand ili Letzter Zugriff.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-germanistika-zavrsni--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Prva (vanjska) naslovna stranica",
+        "Druga (unutarnja) naslovna stranica",
+        "Izjava o akademskoj čestitosti",
+        "Sadržaj",
+        "Uvod",
+        "Obrada teme",
+        "Zaključak",
+        "Popis literature",
+        "Zusammenfassung",
+        "Sažetak",
+        "Summary"
+      ],
+      "category": "structure",
+      "label": "Dijelovi završnog rada",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-germanistika-pravilnik-zavrsni-2020",
+      "sourcePage": "Prilog 2",
+      "quote": "Dijelovi završnog rada:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; citat pokriva samo uvodni redak popisa, ne sve stavke; izostavljeni Prilozi (ako postoje)"
     }
   ]
 }

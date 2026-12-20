@@ -117,6 +117,7 @@
       "note": "odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1; izvor kaze preporuka, modalitet obligation po odluci vlasnika.",
       "autoFixable": true,
       "fixerId": "line-spacing-fixer"
-    }
+    },
+    {"ruleId": "mefst-doktorski--abstract-length", "checkId": "abstract-length", "value": {"enMax": 200}, "category": "scope", "label": "Sažetak na engleskom do 200 riječi", "machineCheckable": true, "authority": "program-page", "sourceId": "mefst-naputak-doktorski", "sourcePage": null, "quote": "Kratki sažetak i naslov (doktorskog rada) na engleskom jeziku (do 200 riječi)", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; granica je navedena samo za engleski sažetak; naputak razlikuje tri tipa disertacije (monografski, sustavni pregled, objedinjeni članci) pa required-sections nije upisan"}
   ]
 }

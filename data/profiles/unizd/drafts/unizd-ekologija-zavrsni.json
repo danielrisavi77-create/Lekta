@@ -249,6 +249,93 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "verifiedHash": "fd76f1f3416ffefa085dc206b72206ade3c15ca79698b58dd05f3aaa59ae71f0"
+    },
+    {
+      "ruleId": "unizd-ekologija-zavrsni--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 10
+      },
+      "category": "scope",
+      "label": "Broj kljucnih rijeci",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-ekologija-upute",
+      "sourcePage": "Prilog 2, Pisanje završnog rada, Sažetak",
+      "quote": "Iza sažetka treba navesti minimalno 3 do 10 ključnih riječi/key words.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-ekologija-zavrsni--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 250,
+        "enMax": 250,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Duljina sazetka (hr i en)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-ekologija-upute",
+      "sourcePage": "Prilog 2, Pisanje završnog rada, Sažetak",
+      "quote": "Poželjan opseg sažetka je do 250 riječi. Sažetak mora biti strukturiran sukladno strukturi završnog rada (bez podnaslova). Sažetak se piše na hrvatskom i engleskom jeziku.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; modalitet izvora: 'Poželjan opseg sažetka je do 250 riječi'; granica je navedena za sažetak opcenito, enMax je tumacenje"
+    },
+    {
+      "ruleId": "unizd-ekologija-zavrsni--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa mreznom izvoru",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-ekologija-upute",
+      "sourcePage": "Prilog 2, Popis literature, Rad objavljen na web stranicama",
+      "quote": "Prezime autora, inicijal imena (godina objavljivanja): Naslov rada, web. Stranica objavljivanja, datum pristupanja informaciji",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-ekologija-zavrsni--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz tablicu, crtez, sliku i grafikon",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-ekologija-upute",
+      "sourcePage": "Prilog 2, Tablice, crteži, slike i grafikoni",
+      "quote": "Njihov naslov mora ukratko sadržavati odgovor na pitanja što se njima želi pokazati te se uz njih, mora naznačiti i izvor iz kojeg su preuzeti.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-ekologija-zavrsni--citation-style",
+      "checkId": "citation-style",
+      "value": "harvard",
+      "category": "citation",
+      "label": "Stil citiranja (modificirani harvardski)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-ekologija-upute",
+      "sourcePage": "Prilog 2, Izgled završnog rada",
+      "quote": "Literatura se navodi sažeto abecedno (modificirani harvardski stil)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; TUMACENJE: izvor kaze 'modificirani harvardski stil', upisan najblizi token harvard"
     }
   ]
 }

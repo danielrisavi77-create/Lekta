@@ -119,7 +119,15 @@ export class RepairWorkflowController<TRequest, TResult> {
     }
     if (this.isStale(runId, token)) return this.getState(); // zakasnjeli rezultat stare sesije: odbacen
     this.go('verifying');
-    const verified = await this.adapter.verify(result);
+    let verified: Awaited<ReturnType<RepairWorkflowAdapter<TRequest, TResult>['verify']>>;
+    try {
+      verified = await this.adapter.verify(result);
+    } catch (error) {
+      if (this.isStale(runId, token)) return this.getState();
+      this.state = { ...this.state, result, lastError: error instanceof Error ? error.message : String(error) };
+      this.go('failed');
+      return this.getState();
+    }
     if (this.isStale(runId, token)) return this.getState();
     if (verified.ok) {
       this.state = { ...this.state, result };

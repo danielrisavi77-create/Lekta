@@ -3,9 +3,6 @@
   "entries": [
     {
       "ruleId": "vuka-poslovni-diplomski--font-size",
-      "modality": "directive",
-      "scope": "body",
-      "modalitySource": "mechanical",
       "modality": "obligation",
       "scope": "body",
       "modalitySource": "mechanical",
@@ -32,9 +29,6 @@
     },
     {
       "ruleId": "vuka-poslovni-diplomski--line-spacing",
-      "modality": "directive",
-      "scope": "body",
-      "modalitySource": "mechanical",
       "modality": "obligation",
       "scope": "body",
       "modalitySource": "mechanical",
@@ -59,9 +53,6 @@
     },
     {
       "ruleId": "vuka-poslovni-diplomski--footnote-size",
-      "modality": "directive",
-      "scope": "footnote",
-      "modalitySource": "mechanical",
       "modality": "obligation",
       "scope": "footnote",
       "modalitySource": "agent-read",
@@ -86,9 +77,6 @@
     },
     {
       "ruleId": "vuka-poslovni-diplomski--heading-rules",
-      "modality": "directive",
-      "scope": "heading",
-      "modalitySource": "mechanical",
       "modality": "obligation",
       "scope": "heading",
       "modalitySource": "agent-read",
@@ -127,6 +115,108 @@
       "confirmedVia": "human",
       "verifiedHash": "cdd389a04f661585bb47dd26b7d36bb2c4ff3fce7a00ddf87091a9a485fbd64f",
       "note": "Izvor imenuje dijelove rada rijecima (glave / poglavlja / potpoglavlja); vezanje na Wordove razine naslova 1/2/3 je CITANJE, ne prijepis. Isto citanje koristi 18 profila koji vec imaju headingRules.levels."
+    },
+    {
+      "ruleId": "vuka-poslovni-diplomski--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Položaj natpisa tablice",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vuka-poslovni-upute",
+      "sourcePage": "PDF str. 15, odjeljak 3.3.1 Tablice",
+      "quote": "Naslov se piše iznad tablice uobičajeno štampanim ili podebljanim pisanim slovima.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet 'uobičajeno' odnosi se na oblik slova; položaj iznad tablice izvor navodi bez kvalifikatora. Odjeljak 3.3 govori o 'seminarskim i završnim radovima'."
+    },
+    {
+      "ruleId": "vuka-poslovni-diplomski--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "above"
+        }
+      },
+      "category": "format",
+      "label": "Položaj natpisa grafikona i ostalih prikaza",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vuka-poslovni-upute",
+      "sourcePage": "PDF str. 16, odjeljak 3.3.2 Grafikoni",
+      "quote": "Naslov se piše iznad grafikona štampanim ili podebljanim pisanim slovima",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze iznad grafikona; za crteze (str. 18), fotografije (str. 19) i sheme broj i naslov takoder iznad prikaza, izvor ispod; 'figure' je preslikan na te prikaze."
+    },
+    {
+      "ruleId": "vuka-poslovni-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor podataka uz tablicu i grafikon",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vuka-poslovni-upute",
+      "sourcePage": "PDF str. 15, odjeljak 3.3.1 Tablice",
+      "quote": "Ispod tablice mora se navesti izvor podataka sa svim bitnim elementima.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor se piše ispod prikaza; isto za grafikon (str. 16), crtež, fotografiju, shemu i kartu."
+    },
+    {
+      "ruleId": "vuka-poslovni-diplomski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa mrežnom izvoru",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vuka-poslovni-upute",
+      "sourcePage": "PDF str. 40, odjeljak 3.5.7 Literatura",
+      "quote": "navesti naziv institucije čiji se podaci preuzimaju, zatim URL adresu te datum pristupa",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "vuka-poslovni-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "naslov",
+        "ime i prezime autora",
+        "naziv visokog ucilista",
+        "sadrzaj",
+        "sazetak",
+        "prijevod sazetka na engleski jezik",
+        "uvod",
+        "razrada teme",
+        "slucajevi iz prakse",
+        "zakljucak",
+        "literatura",
+        "popisi ilustracija",
+        "prilozi"
+      ],
+      "category": "structure",
+      "label": "Bitni elementi rada",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vuka-poslovni-upute",
+      "sourcePage": "PDF str. 20, odjeljak 3.4",
+      "quote": "Bitni elementi završnog/diplomskog rada su: naslov, ime i prezime autora, naziv visokog učilišta, sadržaj, sažetak, prijevod sažetka na engleski",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je prekinut prelomom stranice i ne pokriva stavke od 'jezik, uvod' do 'prilozi, itd.'. Modalitet: 'moraju sadržavati minimum osnovnih elementa'; popis zavrsava s 'itd.' i izvor kaze 'Svako djelo ima svoju strukturu koja ovisi o vrsti i namjeni djela' (slucajevi iz prakse, prilozi nisu nuzno obvezni). Stavke naslov/autor/naziv ucilista su elementi naslovnice."
     }
   ]
 }

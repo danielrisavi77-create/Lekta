@@ -96,6 +96,22 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit"
+    },
+    {
+      "ruleId": "fizri-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": ["Korice", "Potkorice", "Sadržaj", "Sažetak i ključne riječi", "Uvod, razrada teme i zaključak", "Popis literature i drugih izvora", "Popis priloga"],
+      "category": "structure",
+      "label": "Sastavni dijelovi diplomskog rada",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "fizri-pravilnik-radovi-2023",
+      "sourcePage": "Pravilnik, čl. 8",
+      "quote": "Diplomski rad sastoji se od:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Citat je samo uvodni redak popisa (7 stavki u čl. 8). Stavka 5 spaja Uvod, razradu teme i zaključak u jednu stavku."
     }
   ],
   "generatedAt": "2026-07-03"

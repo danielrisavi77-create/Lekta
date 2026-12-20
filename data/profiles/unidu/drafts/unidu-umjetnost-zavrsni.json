@@ -154,6 +154,143 @@
       "verifiedHash": "e10113ff0d155a61d73928d06cb7d8bbfaf68dcfd5133338f8a247c870efa398",
       "autoFixable": true,
       "fixerId": "alignment-fixer"
+    },
+    {
+      "ruleId": "unidu-umjetnost-zavrsni--citation-style",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "citation-style",
+      "value": "chicago-notes",
+      "category": "citation",
+      "label": "Stil citiranja (fusnotni)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unidu-umjetnost-naputak-zavrsni",
+      "sourcePage": "III. Upute za navodjenje bibliografskih i drugih izvora (str. 6)",
+      "quote": "Ovaj nastavni materijal temelji se na fusnotnom stilu citiranja",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Izvor kaze 'temelji se na' (nastavni materijal), ne imperativ; modalitet mora odrediti covjek. Popis literature u istom dokumentu koristi oblik s godinom u zagradi (npr. Wouters 2005a), vidi izvjestaj; izvor kaze fusnotni stil citiranja; TUMACENJE kao chicago-notes; vlasnik odlucuje."
+    },
+    {
+      "ruleId": "unidu-umjetnost-zavrsni--element-caption-figure",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Redni broj i opis slike ispod slike",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unidu-umjetnost-naputak-zavrsni",
+      "sourcePage": "II.II. Tehnicko uredjivanje (str. 6)",
+      "quote": "Redni broj i opis piše se ispod svake slike",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Odvojen unos od tablice (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno."
+    },
+    {
+      "ruleId": "unidu-umjetnost-zavrsni--element-caption-table",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Numeracija i opis tablice iznad tablice",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unidu-umjetnost-naputak-zavrsni",
+      "sourcePage": "II.II. Tehnicko uredjivanje (str. 6)",
+      "quote": "Svaka tablica u radu treba biti numerirana i opisana, što se piše iznad tablice",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Odvojen unos od slike (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno."
+    },
+    {
+      "ruleId": "unidu-umjetnost-zavrsni--required-sections",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "required-sections",
+      "value": [
+        {
+          "key": "abstractHr",
+          "label": "Sažetak",
+          "terms": [
+            "Sažetak",
+            "Sažetak i ključne riječi"
+          ]
+        },
+        {
+          "key": "abstractEn",
+          "label": "Sažetak na engleskom jeziku",
+          "terms": [
+            "Abstract",
+            "Summary"
+          ]
+        },
+        {
+          "key": "toc",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "intro",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "conclusion",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "references",
+          "label": "Literatura",
+          "terms": [
+            "Literatura"
+          ]
+        }
+      ],
+      "category": "structure",
+      "label": "Elementi rada",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unidu-umjetnost-naputak-zavrsni",
+      "sourcePage": "II.I Elementi rada (str. 4)",
+      "quote": "Rad sadrži:",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Popis u izvoru: sazetak i kljucne rijeci (na hrvatskom i engleskom jeziku), sadrzaj, uvod, izlaganje tematike i razrada teme, zakljucak, literatura, popis slika/tablica/grafikona, prilozi (ako ih ima). Izostavljeno: razrada teme (naslov nije fiksan), popis slika/tablica/grafikona i prilozi (izvor ne navodi uvjet za popis). Termini za engleski sazetak su pretpostavka za provjeru."
     }
   ]
 }

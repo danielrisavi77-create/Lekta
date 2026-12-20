@@ -124,6 +124,114 @@
       "verifiedHash": "25b8f2fd0c8dfb3da6b603654d567318aacae9feb3fb1f4664c51f1b78bd539b",
       "autoFixable": true,
       "fixerId": "alignment-fixer"
+    },
+    {
+      "ruleId": "unizd-ekologija-diplomski--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 10
+      },
+      "category": "scope",
+      "label": "Broj kljucnih rijeci",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-ekologija-upute-diplomski",
+      "sourcePage": "Prilog 2, Pisanje diplomskog rada, Sažetak",
+      "quote": "Iza sažetka treba navesti minimalno 3 do 10 ključnih riječi/key words.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-ekologija-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 250,
+        "enMax": 250,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Duljina sazetka (hr i en)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-ekologija-upute-diplomski",
+      "sourcePage": "Prilog 2, Pisanje diplomskog rada, Sažetak",
+      "quote": "Poželjan opseg sažetka je do 250 riječi. Sažetak mora biti strukturiran sukladno strukturi diplomskog rada (bez podnaslova). Sažetak se piše na hrvatskom i engleskom jeziku.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; modalitet izvora: 'Poželjan opseg sažetka je do 250 riječi'; granica je navedena za sažetak opcenito, enMax je tumacenje"
+    },
+    {
+      "ruleId": "unizd-ekologija-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Polozaj naslova tablice i slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-ekologija-upute-diplomski",
+      "sourcePage": "Prilog 2, Tablice, crteži, slike i grafikoni",
+      "quote": "Naslov tablice se piše iznad tablice, a slike i grafikona i dr. ispod u veličini pisma 12.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-ekologija-diplomski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa mreznom izvoru",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-ekologija-upute-diplomski",
+      "sourcePage": "Prilog 2, Popis literature, Rad objavljen na web stranicama",
+      "quote": "Prezime autora, inicijal imena (godina objavljivanja): Naslov rada, web. Stranica objavljivanja, datum pristupanja informaciji",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-ekologija-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz tablicu, crtez, sliku i grafikon",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-ekologija-upute-diplomski",
+      "sourcePage": "Prilog 2, Tablice, crteži, slike i grafikoni",
+      "quote": "Njihov naslov mora ukratko sadržavati odgovor na pitanja što se njima želi pokazati te se uz njih, mora naznačiti i izvor iz kojeg su preuzeti.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-ekologija-diplomski--citation-style",
+      "checkId": "citation-style",
+      "value": "harvard",
+      "category": "citation",
+      "label": "Stil citiranja (modificirani harvardski)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-ekologija-upute-diplomski",
+      "sourcePage": "Prilog 2, Izgled diplomskog rada",
+      "quote": "Literatura se navodi sažeto abecedno (modificirani harvardski stil)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; TUMACENJE: izvor kaze 'modificirani harvardski stil', upisan najblizi token harvard"
     }
   ]
 }

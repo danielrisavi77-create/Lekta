@@ -129,6 +129,143 @@
       "note": "Odluka vlasnika 2026-12-09 (odluka 6): bodovano; citat doslovno potvrdjen u snimci, verifiedHash = snapshotHash.",
       "autoFixable": true,
       "fixerId": "alignment-fixer"
+    },
+    {
+      "ruleId": "ffos-pedagogija-doktorski--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Natpis tablice iznad tablice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffos-pedagogija-upute-doktorski-2022",
+      "sourcePage": "odjeljak 2, Ilustracije (tablice i slike)",
+      "quote": "Brojevi i naslovi tablica nalaze se uvijek iznad tablica.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "ffos-pedagogija-doktorski--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpis slike ispod slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffos-pedagogija-upute-doktorski-2022",
+      "sourcePage": "odjeljak 2, Ilustracije (tablice i slike)",
+      "quote": "Brojevi i naslovi slika i grafikona nalaze se uvijek ispod slika.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "ffos-pedagogija-doktorski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz ilustraciju",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffos-pedagogija-upute-doktorski-2022",
+      "sourcePage": "odjeljak 2, Ilustracije (tablice i slike)",
+      "quote": "Ako ilustracija nije izvoran doprinos autora obavezno je navođenje izvora (ako je ilustracija već objavljena), odnosno autora (ako ilustracija još nije objavljena) od kojeg je preuzeta. Izvor se navodi neposredno ispod ilustracije.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Uvjet: samo kad ilustracija nije izvoran doprinos autora"
+    },
+    {
+      "ruleId": "ffos-pedagogija-doktorski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Stranica uz citat ili upućivanje na dio djela",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffos-pedagogija-upute-doktorski-2022",
+      "sourcePage": "odjeljak 3, Navodi i citati u tekstu rada",
+      "quote": "Ako se citira neki specifični dio teksta djela ili se upućuje, primjerice, na slikovni prikaz, tada je uz prezime i godinu potrebno navesti i stranicu ili stranice",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "ffos-pedagogija-doktorski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMaxChars": 1800,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Opseg sažetka (obično 1 kartica)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffos-pedagogija-upute-doktorski-2022",
+      "sourcePage": "odjeljak 3, Sažetak i ključne riječi",
+      "quote": "Sažetak ne treba biti predugačak (obično obuhvaća 1 karticu teksta).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet: \"obično obuhvaća 1 karticu teksta\"; TUMACENJE: 1 kartica = 1800 znakova prema odjeljku 2 izvora; dvojezičnost iz retka \"Sažetak rada i ključne riječi pišu se na hrvatskom jeziku i na engleskom jeziku\""
+    },
+    {
+      "ruleId": "ffos-pedagogija-doktorski--citation-style",
+      "checkId": "citation-style",
+      "value": "apa7",
+      "category": "citation",
+      "label": "Stil citiranja APA 7",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffos-pedagogija-upute-doktorski-2022",
+      "sourcePage": "odjeljak 3, Struktura doktorskoga rada (stilovi referiranja)",
+      "quote": "koji doktorand treba dosljedno primjenjivati u svom radu. U ovim Uputama za izradu i oblikovanje doktorskoga rada pružaju se primjeri citiranja i referiranja prema stilu APA opisanom u Publication Manual of the American Psychological Association (7. izdanje, 2019)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet: \"najčešće se primjenjuje stil APA (American Psychological Association) koji doktorand treba dosljedno primjenjivati u svom radu\"; TUMACENJE: izvor navodi APA 7. izdanje kao stil primjera u uputama"
+    },
+    {
+      "ruleId": "ffos-pedagogija-doktorski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Naslovnice",
+        "Izjava o akademskoj čestitosti",
+        "Stranica s informacijama o mentoru/mentorima",
+        "Zahvale (neobavezno)",
+        "Sažetak na jeziku na kojemu je rad napisan",
+        "Ključne riječi",
+        "Sadržaj",
+        "Tekst rada (počevši s Uvodom)",
+        "Zaključak",
+        "Popis literature",
+        "Prilozi (neobavezno)",
+        "Životopis autora s popisom objavljenih djela",
+        "Izjava lektora"
+      ],
+      "category": "structure",
+      "label": "Dijelovi doktorskoga rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffos-pedagogija-upute-doktorski-2022",
+      "sourcePage": "odjeljak 3, Struktura doktorskoga rada, sadržaj i oblikovanje dijelova rada",
+      "quote": "Doktorski rad u polju pedagogije obuhvaća, u pravilu, sljedeće dijelove:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet: \"u pravilu\"; citat pokriva samo uvodni redak popisa, stavke su preuzete iz popisa ispod njega; stavke \"Zahvale\" i \"Prilozi\" u izvoru su označene kao neobavezne"
     }
   ]
 }

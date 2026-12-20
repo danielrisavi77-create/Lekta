@@ -369,6 +369,22 @@
       "verifiedHash": "01b9c7fee2baef8b1f364cc043437acdd0b2f85c45fe1e5db2bbd01441ac007e",
       "confirmedVia": "ai-1pass-batch",
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+    },
+    {
+      "ruleId": "fetpu-seminarski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor podataka ispod svakog prikaza",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fet-naputak-seminarski-2016",
+      "sourcePage": "3.2. Tablice, grafikoni i slike",
+      "quote": "Ispod svakog prikaza mora se neizostavno označiti izvor podataka.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
     }
   ]
 }

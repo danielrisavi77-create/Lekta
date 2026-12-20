@@ -353,7 +353,10 @@ test('/rad/ faza carobnjaka: kroz cijeli tok je vidljiv TOCNO jedan prikaz', asy
   // propust jednog poziva ostavljao dva vidljiva. Sada ide kroz `renderView`.
   const natrag = page.locator('#resultBackProfile');
   if (await natrag.count()) {
-    await natrag.click();
+    // `renderResult` zove `scrollIntoView({behavior:'smooth'})`, pa je u WebKitu stranica jos u
+    // glatkom skrolu kad nalaz postane vidljiv; obicni `click()` zavrsi nad drugim elementom i
+    // rukovatelj se ne pozove (`#wizardView` ostaje `hidden`). Vidi `stabilan-skrol.ts`.
+    await klikniBezSkrolUtrke(page, natrag);
     await expect(page.locator('#wizardView')).toBeVisible();
     expect(await jedan('poslije povratka s nalaza')).toBe('wizardView');
   }

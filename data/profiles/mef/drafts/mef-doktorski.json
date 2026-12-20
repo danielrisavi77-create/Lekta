@@ -229,6 +229,45 @@
       "lastVerified": "2026-08-24",
       "confirmedVia": "human",
       "verifiedHash": "8cad70ffeb947004dab365200762be290a065d2d4b3337226f745b6bbd056303"
+    },
+    {
+      "ruleId": "mef-doktorski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj naslova tablice i slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "mef-naputci-tehnicka-obrada-doktorski-2022",
+      "sourcePage": "točka 7",
+      "quote": "naslov slike piše se ispod slike, a naslov tablice piše se iznad tablice",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "mef-doktorski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "enMax": 200
+      },
+      "category": "scope",
+      "label": "Najveća duljina engleskog sažetka (riječi)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "mef-naputci-tehnicka-obrada-doktorski-2022",
+      "sourcePage": "točka 5, poglavlje 9",
+      "quote": "Kratki sadržaj i naslov doktorskog rada na engleskom jeziku ime i prezime te godina obrane doktorskog rada do (200 riječi)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor navodi \"do (200 riječi)\" na kraju stavke o engleskom kratkom sadržaju, za hrvatski kratki sadržaj duljina nije navedena; citat je podijeljen u dva retka izvora"
     }
   ]
 }

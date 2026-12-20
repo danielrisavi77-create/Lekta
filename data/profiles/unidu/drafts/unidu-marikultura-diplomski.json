@@ -121,6 +121,110 @@
       "verifiedHash": "b8e5ee56c2504e975326d0de450cef712618b0fe6da6fbe8afdfc43e5ea1a0b5",
       "autoFixable": true,
       "fixerId": "alignment-fixer"
+    },
+    {
+      "ruleId": "unidu-marikultura-diplomski--element-caption-rules",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Opis slike ispod, opis tablice iznad",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unidu-marikultura-upute-diplomski",
+      "sourcePage": "Upute, 1. Opce upute o nacinu pisanja rada (str. 1)",
+      "quote": "Opis slike je ispod prikaza slike, a opis tablice je iznad prikaza tablice (prilog 4.).",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika."
+    },
+    {
+      "ruleId": "unidu-marikultura-diplomski--required-sections",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "required-sections",
+      "value": [
+        {
+          "key": "toc",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "abstract",
+          "label": "Sažetak",
+          "terms": [
+            "Sažetak"
+          ]
+        },
+        {
+          "key": "intro",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "methods",
+          "label": "Materijal i metode",
+          "terms": [
+            "Materijal i metode"
+          ]
+        },
+        {
+          "key": "results",
+          "label": "Rezultati",
+          "terms": [
+            "Rezultati"
+          ]
+        },
+        {
+          "key": "discussion",
+          "label": "Rasprava",
+          "terms": [
+            "Rasprava"
+          ]
+        },
+        {
+          "key": "conclusion",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "references",
+          "label": "Literatura",
+          "terms": [
+            "Literatura"
+          ]
+        }
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi diplomskog rada",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unidu-marikultura-upute-diplomski",
+      "sourcePage": "Upute, 2. Kompozicija rada (str. 1)",
+      "quote": "Diplomski rad mora sadržavati sljedeće dijelove: naslovnu stranicu, iskaz o izvedbi rada, Sadržaj, Sažetak, Uvod, Materijal i metode, Rezultate, Raspravu, Zaključak i citiranu Literaturu.",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Naslovna stranica i iskaz o izvedbi rada (zasebni list, Prilog 2) nisu upisani jer nisu naslovi koji se provjeravaju. Izvor trazi i da sazetak bude na hrvatskom i engleskom jeziku (str. 2); to nije izrazeno kao zaseban dio u citiranoj recenici."
     }
   ]
 }

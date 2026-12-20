@@ -153,6 +153,88 @@
       "verifiedHash": "fc53b369a046936973cdde96faa0affacd68f2124336b9691b044b93e3cff2de",
       "autoFixable": true,
       "fixerId": "alignment-fixer"
+    },
+    {
+      "ruleId": "unizd-etnologija-diplomski--char-count",
+      "checkId": "char-count",
+      "value": {
+        "min": 63000,
+        "max": 90000
+      },
+      "category": "scope",
+      "label": "Opseg rada (35 do 50 kartica)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-etnologija-upute-2021",
+      "sourcePage": "Odjeljak 4 \"Tehnicka obradba i izgled diplomskog rada\"",
+      "quote": "Diplomski rad mora imati najmanje 35, a najavise 50 kartica teksta, ne racunajuci naslovnu stranicu, Izjavu o akademskoj cestitosti, sadrzaj, sazetke, popis literature i priloge (kartica iznosi 1800 znakova s razmacima, s uracunatim biljeskama).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; izvorni oblik: najmanje 35, najvise 50 kartica (1 kartica = 1800 znakova s razmacima, s biljeskama); citat je dijakriticki sveden kao u postojecim unosima jer je tekstualna snimka .doc izgubila dijakritike"
+    },
+    {
+      "ruleId": "unizd-etnologija-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Polozaj naslova tablice i slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-etnologija-upute-2021",
+      "sourcePage": "Odjeljak 10 Prilozi",
+      "quote": "Broj i naslov tablice stavlja se iznad same tablice, dok se broj i naslov slike navode ispod slike.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; citat dijakriticki sveden (snimka .doc bez dijakritika)"
+    },
+    {
+      "ruleId": "unizd-etnologija-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Biljeska o izvoru uz tablicu i sliku",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-etnologija-upute-2021",
+      "sourcePage": "Odjeljak 10 Prilozi",
+      "quote": "Svaka tablica i slika mora imati naslov i biljesku o izvoru (iz literature ili od autora rada).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; odjeljak 4 isto trazi izvor ispod prikaza preuzetog iz drugih izvora (uvjetno); citat dijakriticki sveden"
+    },
+    {
+      "ruleId": "unizd-etnologija-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Naslovnica",
+        "Izjava o akademskoj čestitosti",
+        "Sadržaj",
+        "Sažetak i ključne riječi",
+        "Uvod",
+        "Prezentiranje građe prikupljene na temelju provedenog istraživanja",
+        "Sinteza i analiza prezentirane građe",
+        "Zaključak",
+        "Popis korištene literature i popis kazivača/sugovornika"
+      ],
+      "category": "structure",
+      "label": "Elementi diplomskoga rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-etnologija-upute-2021",
+      "sourcePage": "Odjeljak 5 \"Elementi diplomskoga rada\"",
+      "quote": "Elementi diplomskoga rada",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; citat pokriva samo uvodni redak popisa, ne sve stavke; stavka 10 Prilozi (ako postoje) izostavljena jer nije obvezna; stavke 6 i 7 skracene iz izvora"
     }
   ]
 }

@@ -2,6 +2,7 @@ import { buildHeadingNumberingPlan } from './heading-numbering';
 import type { HeadingNumberingPlan } from './heading-numbering';
 import { analyzeParagraphFormatting } from './paragraph-structure';
 import { normalizeAnchorText } from '../repair/anchor-text';
+import { headingNumberPrefix } from '../core/text.ts';
 import { headingStyleRejects } from '../repair/heading-style-fixer-guard';
 
 /**
@@ -105,9 +106,8 @@ function numberInfo(text: string, romanAllowed: boolean): { level: number; prefi
   return { level, prefix };
 }
 
-export function headingNumberPrefix(text: string): string | null {
-  return text.match(/^\s*((?:(?:\d+\.){1,8}\d*|[IVXLCDM]+)(?:[.)])?)\s+/i)?.[1] ?? null;
-}
+/** L1 (DAN-1629): jedini izvor je zajednicka jezgra; ponovni izvoz zbog postojecih potrosaca. */
+export { headingNumberPrefix } from '../core/text.ts';
 
 function runStats(paragraph: HeadingStructureParagraph): { boldShare: number; maxSize: number | null; italicShare: number } {
   const runs = (paragraph.runs ?? []).filter((run) => (run.text ?? '').trim());

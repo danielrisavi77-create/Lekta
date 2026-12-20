@@ -261,6 +261,64 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
       "note": "Nalog vlasnika u sesiji 2026-12-09 (odluka 4): \"Boduj i FFOS po novom pravilniku\"; odluka 1: vrijedi najnoviji izvor jednakog ili viseg autoriteta. Pravilnik je fakultetski akt i vrijedi za sve zavrsne i diplomske radove FFOS-a; cl. 8(1): \"Završni i diplomski rad potrebno je pisati prema uputama na kraju ovoga Pravilnika i prema uputama mentora.\" OCR prijepis snimke pripremio je i vizualno provjerio agent po nalogu vlasnika od 2026-12-09 (odluka 4): svaka citirana recenica usporedjena je s renderom stranice PDF-a.  Authority program-page, reviewedBy nije upisan (vlasnik: drugi pregledatelj ne treba, \"ti si dovoljan\"). Citat je doslovan podniz jednog odlomka OCR prijepisa (ocrTranscript u registru); vlasnik potvrdjuje pri spajanju."
+    },
+    {
+      "ruleId": "ffos-povijest-diplomski--element-caption-rules",
+      "modality": "obligation",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpisi tablica i slika",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "ffos-pravilnik-radovi-2025",
+      "sourcePage": "PDF str. 12, Prilog 3, II. Izgled diplomskog rada",
+      "quote": "Kratak opis slike stavlja se neposredno ispod slike, a kratak opis tablice iznad tablice.",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika."
+    },
+    {
+      "ruleId": "ffos-povijest-diplomski--required-sections",
+      "modality": "obligation",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "required-sections",
+      "value": [
+        "Naslovnica",
+        "Izjava o akademskoj čestitosti",
+        "Sažetak",
+        "Ključne riječi",
+        "Sadržaj",
+        "Uvod",
+        "Glavni dio rada",
+        "Zaključak",
+        "Popis literature",
+        "Prilozi"
+      ],
+      "category": "structure",
+      "label": "Obvezne cjeline diplomskog rada",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "ffos-pravilnik-radovi-2025",
+      "sourcePage": "PDF str. 12, Prilog 3, I. Osnovne cjeline diplomskog rada",
+      "quote": "Ostale cjeline diplomskog rada treba poredati kako slijedi:",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Citat je uvodna rečenica popisa, stavke su zasebni odlomci. Prilozi su uvjetni (\"ukoliko ih ima\"); naslovnica je navedena u odlomku prije popisa."
     }
   ],
   "generatedAt": "2026-08-24"

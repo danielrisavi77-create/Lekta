@@ -146,6 +146,38 @@
       "verifiedBy": "owner-bulk-approval",
       "reviewedBy": null,
       "verifiedHash": "1f107aa41b7ada99964f2163c486a0e455d15c3059ce4fbeb6b8392a5b2f4493"
+    },
+    {
+      "ruleId": "efos-opci-akademski-rad--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {"captionPosition": {"table": "above", "figure": "below"}},
+      "category": "format",
+      "label": "Položaj naslova tablice i slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "efos-upute-studentski-2023",
+      "sourcePage": "Opće upute za oblikovanje rada",
+      "quote": "Broj i kratak opis stavlja se iznad tablice, a ispod slike i grafikona.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "efos-opci-akademski-rad--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Stranica uz citat",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "efos-upute-studentski-2023",
+      "sourcePage": "Stil citiranja, parafraziranja, interpretiranja i navođenja literature",
+      "quote": "Pri tome je bitno preuzeti tekst ili izgovorene riječi označiti navodnim znakovima kako bi se jasno izdvojili od autorova teksta i navesti stranicu s koje je preuzet citat.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; odnosi se na doslovni citat; za parafrazu izvor kaže \"po mogućnosti stranica(e)\""
     }
   ]
 }

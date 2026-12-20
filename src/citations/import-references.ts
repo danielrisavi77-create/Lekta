@@ -192,7 +192,12 @@ function mapCsl(item: any): ImportedRef {
   const y = (Array.isArray(yParts) && yParts[0]) || item?.issued?.year || '';
   if (y) fields.year = year4(String(y));
   const accessed = item?.accessed?.['date-parts']?.[0];
-  if (Array.isArray(accessed) && accessed.length) fields.accessed = accessed.join('. ') + '.';
+  // CSL `date-parts` su poredani godina, mjesec, dan; hrvatski prikaz je dan. mjesec. godina. (i djelomican datum).
+  if (Array.isArray(accessed) && accessed.length) {
+    const parts = accessed.slice(0, 3).map((part) => String(part ?? '').trim()).filter(Boolean)
+      .map((part) => (/^\d+$/.test(part) ? String(Number(part)) : part));
+    if (parts.length) fields.accessed = parts.reverse().join('. ') + '.';
+  }
   return { fields, type, source: 'csl' };
 }
 

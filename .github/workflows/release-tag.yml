@@ -21,6 +21,10 @@
 # bez spremljenih vjerodajnica; tag i release se stvaraju API pozivom s GITHUB_TOKEN-om. Kod koji se
 # izvrsava je kod s mastera (workflow_run uvijek vrti workflow s defaultne grane).
 #
+# PAKETI PRAVILA (L3 DAN-1630). Uz svaki stvoreni release ide asset `paketi.tar.gz` (+ `.sha256`) i
+# `manifest.json` iz scripts/rule-packages.mjs nad oznacenim commitom; paketi se ne commitaju u repo.
+# Bez taga nema ni paketa.
+#
 # Gard: tests/helpers/release-tag-workflow.ts, baseline tests/release-tag.test.ts, mutacije
 # tests/gate-mutations-release-tag.test.ts.
 name: release-tag
@@ -111,3 +115,21 @@ jobs:
           gh api -X POST "repos/$REPO/git/refs" -f ref="refs/tags/$TAG" -f sha="$SHA" > /dev/null
           gh api -X POST "repos/$REPO/releases" -f tag_name="$TAG" -f name="$TAG" -F body=@"$RUNNER_TEMP/notes.md" > /dev/null
           echo "oznaka $TAG na $SHA"
+
+      # L3 (DAN-1630): paketi pravila po profilu (+ naslovnice, izjave, citatni stilovi) kao asseti
+      # upravo stvorenog releasea. Generator se vrti nad stablom OZNACENOG commita (ne vrha mastera),
+      # deterministicki; arhiva je bez vremena i vlasnika, pa isti commit daje isti SHA-256.
+      - name: Paketi pravila uz izdanje
+        if: steps.plan.outputs.tag != ''
+        env:
+          SHA: ${{ steps.sha.outputs.sha }}
+          TAG: ${{ steps.plan.outputs.tag }}
+        run: |
+          set -eu
+          git worktree add --detach "$RUNNER_TEMP/izvor" "$SHA"
+          node scripts/rule-packages.mjs --lekta "$RUNNER_TEMP/izvor" --out "$RUNNER_TEMP/paketi-out" --commit "$SHA" --version "${TAG#v}"
+          tar --sort=name --mtime=@0 --owner=0 --group=0 --numeric-owner -C "$RUNNER_TEMP/paketi-out" -cf - paketi | gzip -n > "$RUNNER_TEMP/paketi.tar.gz"
+          cp "$RUNNER_TEMP/paketi-out/manifest.json" "$RUNNER_TEMP/manifest.json"
+          (cd "$RUNNER_TEMP" && sha256sum paketi.tar.gz > paketi.tar.gz.sha256)
+          gh release upload "$TAG" "$RUNNER_TEMP/paketi.tar.gz" "$RUNNER_TEMP/paketi.tar.gz.sha256" "$RUNNER_TEMP/manifest.json" --repo "$REPO"
+          echo "paketi pravila uz $TAG: $(cat "$RUNNER_TEMP/paketi.tar.gz.sha256")"

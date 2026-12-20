@@ -240,6 +240,65 @@
       "verifiedBy": "owner-bulk-approval",
       "reviewedBy": null,
       "verifiedHash": "aa87190f7f1f28ff1aabcff1e92858edbe044e9bc2298f5cf7c90bf2c0383982"
+    },
+    {
+      "ruleId": "kif-specijalisticki--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 300,
+        "enMax": 300,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Najveća duljina sažetka (riječi)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "kif-upute-diplomski-2023",
+      "sourcePage": "struktura diplomskog/specijalističkog diplomskog rada, sažetak",
+      "quote": "slijedi stranica na kojoj se nalaze naslovi, sažeci (250 – 300 riječi) i ključne riječi, na hrvatskom i engleskom jeziku",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi raspon 250 - 300 riječi, donja granica nije upisana jer oblik vrijednosti nema min; odjeljak je naslovljen za diplomski/specijalistički diplomski rad"
+    },
+    {
+      "ruleId": "kif-specijalisticki--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 5,
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "kif-upute-diplomski-2023",
+      "sourcePage": "struktura diplomskog/specijalističkog diplomskog rada, sažetak",
+      "quote": "Na kraju sažetka navode se ključne riječi/Keywords (pet ključnih riječi)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; odjeljak je naslovljen za diplomski/specijalistički diplomski rad"
+    },
+    {
+      "ruleId": "kif-specijalisticki--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj natpisa slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "kif-upute-diplomski-2023",
+      "sourcePage": "Kako navoditi materijale koji nisu tekstualni, Slike",
+      "quote": "imaju naziv, Time New Roman, 12 pt, 1,5 proredom, kurziv, sredina (ispod slike u sredini)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; položaj natpisa tablice izvor izričito ne navodi pa nije upisan; u izvoru je citat podijeljen u dva retka"
     }
   ],
   "generatedAt": "2026-08-01"

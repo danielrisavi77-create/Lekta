@@ -100,6 +100,162 @@
       "verifiedHash": "8435a47e0f77ff754c1c9c64b92414e00c29e62d80f751288753d30fd0861226",
       "autoFixable": true,
       "fixerId": "paper-size-fixer"
+    },
+    {
+      "ruleId": "unizd-geografija-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 150,
+        "enMax": 150,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Duljina izvatka (hr i en)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-geografija-upute-2015",
+      "sourcePage": "Odjeljak A, Temeljna dokumentacijska kartica",
+      "quote": "U nekoliko kraćih rečenica (maksimalno do 150 riječi) daje se izvadak iz rada.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; za englesku karticu obrazac navodi 'oko 150 riječi' (enMax je tumacenje); izvor: kartica se pise na hrvatskom i na zasebnoj stranici na engleskom jeziku; sazetak (Summary) na kraju rada je zaseban dio, 1 kartica"
+    },
+    {
+      "ruleId": "unizd-geografija-diplomski--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Polozaj naslova grafickih priloga",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-geografija-upute-2015",
+      "sourcePage": "Odjeljak B, 2. Grafički prilozi",
+      "quote": "Naslovi grafičkih priloga (karte, fotografije, dijagrami i sl.). pišu se ispod istih",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-geografija-diplomski--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Polozaj naslova tablica",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-geografija-upute-2015",
+      "sourcePage": "Odjeljak B, 3. Tablice",
+      "quote": "Naslovi tablica pišu se iznad dotične tablice.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-geografija-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz tudje karte, dijagrame i tablice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-geografija-upute-2015",
+      "sourcePage": "Odjeljak A, 4. Obrada teme rada s raspravom, Referiranje u glavnom poglavlju",
+      "quote": "Kada se koriste tuđe karte, dijagrami, tablice i dr. obavezno je i nadasve potrebno navesti izvor",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; odjeljak B dodatno trazi izvor ispod tablice i uz graficki prilog koji nije autorov"
+    },
+    {
+      "ruleId": "unizd-geografija-diplomski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum preuzimanja mreznog izvora",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-geografija-upute-2015",
+      "sourcePage": "Odjeljak A, 7. Literatura, primjer f)",
+      "quote": "U popisu literature iza kratice URL navodi se cijela web adresa s datumom preuzimanja podataka",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "unizd-geografija-diplomski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Stranica uz citat",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-geografija-upute-2015",
+      "sourcePage": "Odjeljak A, 4. Obrada teme rada s raspravom, Referiranje u glavnom poglavlju",
+      "quote": "Ako se koristi citat iz nekog djela, onda uz prezime i godinu treba pisati i stranicu",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; odnosi se na citat iz djela (primjeri s brojem stranice)"
+    },
+    {
+      "ruleId": "unizd-geografija-diplomski--citation-style",
+      "checkId": "citation-style",
+      "value": "harvard",
+      "category": "citation",
+      "label": "Stil referiranja u tekstu (harvardski)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-geografija-upute-2015",
+      "sourcePage": "Odjeljak A, 4. Obrada teme rada s raspravom, Referiranje u glavnom poglavlju",
+      "quote": "U tekstu se koristi harvardski sustav referiranja",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; TUMACENJE: izvor kaze 'harvardski sustav referiranja' za tekst, a za popis literature 'najcesce po harvardskom sustavu ili Chicago Manual Styleu (ili njihovim inacicama)'"
+    },
+    {
+      "ruleId": "unizd-geografija-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Naslovnica",
+        "Temeljna dokumentacijska kartica",
+        "Basic Documentation Card",
+        "Sadržaj",
+        "Izvadak (Abstract)",
+        "Ključne riječi (Key words)",
+        "Predgovor",
+        "Uvod",
+        "Objekt, ciljevi i metodologija istraživanja",
+        "Prethodna istraživanja",
+        "Obrada teme rada s raspravom",
+        "Zaključak",
+        "Izvori",
+        "Literatura",
+        "Sažetak (Summary)"
+      ],
+      "category": "structure",
+      "label": "Struktura rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-geografija-upute-2015",
+      "sourcePage": "Odjeljak A, Struktura rada",
+      "quote": "Struktura rada",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; citat pokriva samo naslov popisa, ne sve stavke; izvor ne kaze izricito koje su stavke obvezne (npr. Predgovor, Izvori), pregledati pri potpisu"
     }
   ]
 }

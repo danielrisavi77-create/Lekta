@@ -199,6 +199,70 @@
       "lastVerified": "2026-07-28",
       "confirmedVia": "ai-1pass-batch",
       "verifiedHash": "14a33841c9b5799a374ed235e973485928a58b9c832b21f464625044c5e872ac"
+    },
+    {
+      "ruleId": "alu-konzerviranje-diplomski--char-count",
+      "checkId": "char-count",
+      "value": {
+        "min": 43500
+      },
+      "category": "scope",
+      "label": "Opseg pisanog dijela (min. 30 autorskih kartica)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "alu-okiru-upute-2015",
+      "sourcePage": null,
+      "quote": "najmanje 30 kartica teksta /autorsku karticu čini 1450 slovnih mjesta, slovna mjesta sa praznim prostorom",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvorni oblik: najmanje 30 kartica, autorska kartica = 1450 slovnih mjesta s razmacima (30 x 1450 = 43500); izvor sam definira karticu, pa nije primijenjeno 1800. Tekst bez slikovnih, fotografskih i grafičkih priloga."
+    },
+    {
+      "ruleId": "alu-konzerviranje-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "temeljna dokumentacijska kartica",
+        "sazetak / summary",
+        "sadrzaj",
+        "uvod",
+        "identifikacija materijala / stratigrafska analiza",
+        "konzervatorsko-restauratorska istrazivanja",
+        "konzervatorsko-restauratorski radovi",
+        "zakljucak",
+        "popis literature",
+        "kratki zivotopis",
+        "izjava o autorstvu",
+        "prilozi",
+        "zahvala"
+      ],
+      "category": "structure",
+      "label": "Poglavlja pisanog dijela diplomskog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "alu-okiru-upute-2015",
+      "sourcePage": null,
+      "quote": "Diplomski rad u pisanom obliku sastoji se od slijedećih poglavlja:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je samo uvodni redak; stavke popisa (1 do 10, s podpoglavljem 4.1 Rezultati) su u zasebnim recima izvora. Upute istodobno navode da je rasprava neobavezna i da povjerenstvo na prijedlog mentora smije odobriti manje izmjene naziva ili sadrzaja poglavlja."
+    },
+    {
+      "ruleId": "alu-konzerviranje-diplomski--citation-style",
+      "checkId": "citation-style",
+      "value": "custom",
+      "category": "citation",
+      "label": "Oblik popisa literature i bilješki (opisno)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "alu-okiru-upute-2015",
+      "sourcePage": null,
+      "quote": "Ime (Inicijala) PREZIME autora, Naslov članka",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze oblik popisa literature (Ime (Inicijala) PREZIME autora, Naslov clanka, Naziv (strucnog) izdanja-publikacije-godisnjaka, Grad, godina) i bilješke u fusnotama (Ime (Inicijala) PREZIME autora, godina Naslov clanka, Naziv (strucnog) izdanja, Grad) bez imenovanog stila; najblizi token je custom."
     }
   ]
 }

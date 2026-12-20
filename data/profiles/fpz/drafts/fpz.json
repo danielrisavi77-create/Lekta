@@ -176,7 +176,12 @@
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "verifiedHash": "3328794a2b9b7963f80af701a01b43ceb10002798f70da52bc5f77af55806880"
-      }
+      },
+      {"ruleId": "fpz-zavrsni--abstract-length", "checkId": "abstract-length", "value": {"hrMax": 150}, "category": "scope", "label": "Najveća duljina sažetka", "machineCheckable": true, "authority": "general", "sourceId": "fpz-upute-2026", "sourcePage": "odjeljak 6.2.", "quote": "Sažetak sadrži do 150 riječi i ne sadrži formule ni bibliografiju", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"},
+      {"ruleId": "fpz-zavrsni--keywords", "checkId": "keywords", "value": {"min": 3, "max": 5}, "category": "scope", "label": "Broj ključnih riječi", "machineCheckable": true, "authority": "general", "sourceId": "fpz-upute-2026", "sourcePage": "odjeljak 6.2.", "quote": "Izdvaja se nekoliko (3 – 5) ključnih riječi", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"},
+      {"ruleId": "fpz-zavrsni--element-caption-rules", "checkId": "element-caption-rules", "value": {"captionPosition": {"table": "above", "figure": "below"}}, "category": "format", "label": "Položaj opisa tablice i slike", "machineCheckable": true, "authority": "general", "sourceId": "fpz-upute-2026", "sourcePage": "odjeljak 6.5.3.", "quote": "Naslov slike i grafa piše se ispod slike, a naslov tablice iznad.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"},
+      {"ruleId": "fpz-zavrsni--element-sources", "checkId": "element-sources", "value": true, "category": "format", "label": "Izvor uz tuđe tablice i slike", "machineCheckable": true, "authority": "general", "sourceId": "fpz-upute-2026", "sourcePage": "odjeljak 6.5.2.", "quote": "Kada se upotrebljavaju tuđe karte, dijagrami, tablice i dr., obvezno", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat se u izvoru nastavlja 'navesti izvor.'"},
+      {"ruleId": "fpz-zavrsni--access-date", "checkId": "access-date", "value": true, "category": "citation", "label": "Datum pristupa mrežnom izvoru", "machineCheckable": true, "authority": "general", "sourceId": "fpz-upute-2026", "sourcePage": "Prilog 20 (objašnjenje)", "quote": "[Pristupljeno: Datum pristupa]", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"}
     ],
     "fpz-diplomski": [
       {
@@ -354,7 +359,12 @@
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "verifiedHash": "3328794a2b9b7963f80af701a01b43ceb10002798f70da52bc5f77af55806880"
-      }
+      },
+      {"ruleId": "fpz-diplomski--abstract-length", "checkId": "abstract-length", "value": {"hrMax": 150}, "category": "scope", "label": "Najveća duljina sažetka", "machineCheckable": true, "authority": "general", "sourceId": "fpz-upute-2026", "sourcePage": "odjeljak 6.2.", "quote": "Sažetak sadrži do 150 riječi i ne sadrži formule ni bibliografiju", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"},
+      {"ruleId": "fpz-diplomski--keywords", "checkId": "keywords", "value": {"min": 3, "max": 5}, "category": "scope", "label": "Broj ključnih riječi", "machineCheckable": true, "authority": "general", "sourceId": "fpz-upute-2026", "sourcePage": "odjeljak 6.2.", "quote": "Izdvaja se nekoliko (3 – 5) ključnih riječi", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"},
+      {"ruleId": "fpz-diplomski--element-caption-rules", "checkId": "element-caption-rules", "value": {"captionPosition": {"table": "above", "figure": "below"}}, "category": "format", "label": "Položaj opisa tablice i slike", "machineCheckable": true, "authority": "general", "sourceId": "fpz-upute-2026", "sourcePage": "odjeljak 6.5.3.", "quote": "Naslov slike i grafa piše se ispod slike, a naslov tablice iznad.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"},
+      {"ruleId": "fpz-diplomski--element-sources", "checkId": "element-sources", "value": true, "category": "format", "label": "Izvor uz tuđe tablice i slike", "machineCheckable": true, "authority": "general", "sourceId": "fpz-upute-2026", "sourcePage": "odjeljak 6.5.2.", "quote": "Kada se upotrebljavaju tuđe karte, dijagrami, tablice i dr., obvezno", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat se u izvoru nastavlja 'navesti izvor.'"},
+      {"ruleId": "fpz-diplomski--access-date", "checkId": "access-date", "value": true, "category": "citation", "label": "Datum pristupa mrežnom izvoru", "machineCheckable": true, "authority": "general", "sourceId": "fpz-upute-2026", "sourcePage": "Prilog 20 (objašnjenje)", "quote": "[Pristupljeno: Datum pristupa]", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"}
     ]
   },
   "generatedAt": "2026-07-02",

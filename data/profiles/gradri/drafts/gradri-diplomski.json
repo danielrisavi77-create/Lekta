@@ -140,6 +140,81 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "note": "Odjeljak 3.1 uvodi popis kao preporuku. Samo za ručnu procjenu dobrovoljnog zahvata. Izuzeća su naslovi, opisi slika i tablica te bilješke."
+    },
+    {
+      "ruleId": "gradri-diplomski--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 5,
+        "max": 8
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "gradri-upute-2022",
+      "sourcePage": null,
+      "quote": "Uz sažetak treba navesti 5-8 ključnih riječi.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; upute su zajedničke za završni i diplomski rad Lokator (nepotvrden): 2.1.2. Sažetak i ključne riječi / Abstract and Keywords."
+    },
+    {
+      "ruleId": "gradri-diplomski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa internetskom izvoru",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "gradri-upute-2022",
+      "sourcePage": null,
+      "quote": "Internetski izvori pišu se na sljedeći način: Prezime, Ime: Naziv članka, adresa izvora, datum pristupa (preuzimanja).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika Lokator (nepotvrden): 2.2.4. Literatura i izvori, e) Internetski izvori."
+    },
+    {
+      "ruleId": "gradri-diplomski--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Položaj naslova tablice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "gradri-upute-2022",
+      "sourcePage": null,
+      "quote": "Naslov tablice dolazi iznad nje.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika Lokator (nepotvrden): 3.4. Tablice."
+    },
+    {
+      "ruleId": "gradri-diplomski--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj naslova slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "gradri-upute-2022",
+      "sourcePage": null,
+      "quote": "Naslov slike dolazi ispod nje i svaka slika mora biti numerirana.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika Lokator (nepotvrden): 3.5. Slike."
     }
   ]
 }

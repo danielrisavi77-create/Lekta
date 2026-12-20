@@ -7,8 +7,10 @@
  * uskladene s landing/usporedba/citat stranicama; MoR provider preracunava po valuti).
  */
 
-/** Naplatne vrste rada (cjenovni tierovi). Razliciti od profilskih WorkType oznaka. */
-export type ReportWorkType = 'seminarski' | 'zavrsni' | 'diplomski' | 'specijalisticki' | 'doktorski';
+import { isReportWorkType, type ReportWorkType } from './work-types.ts';
+
+// Vrste rada i provjera zive u work-types.ts (analiza ih treba bez cjenika); ovdje se ponovno izvoze.
+export { isReportWorkType, type ReportWorkType };
 
 export interface WorkTypeTier {
   workType: ReportWorkType;
@@ -35,10 +37,6 @@ export const WORK_TYPE_TIERS: Record<ReportWorkType, WorkTypeTier> = {
 
 /** Vrste rada u redoslijedu cjenika (rastuca cijena); izbornik i testovi ih citaju odavde. */
 export const WORK_TYPE_ORDER: readonly ReportWorkType[] = ['seminarski', 'zavrsni', 'diplomski', 'specijalisticki', 'doktorski'];
-
-export function isReportWorkType(value: unknown): value is ReportWorkType {
-  return typeof value === 'string' && value in WORK_TYPE_TIERS;
-}
 
 /** Tier za naplatnu vrstu rada, ili undefined. */
 export function tierFor(workType: string): WorkTypeTier | undefined {

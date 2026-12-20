@@ -178,6 +178,79 @@
         "verifiedBy": null,
         "reviewedBy": null,
         "note": "Autorska uputa ZEMRIS-a, odjeljak 3.3. Nije potvrđen opseg za cijeli fakultet. Samo kandidat za dobrovoljnu preporuku."
+      },
+      {
+        "ruleId": "fer-diplomski--element-caption-rules",
+        "checkId": "element-caption-rules",
+        "value": {
+          "captionPosition": {
+            "table": "above",
+            "figure": "below"
+          }
+        },
+        "category": "format",
+        "label": "Položaj opisa tablice i slike",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fer-upute-diplomski-zemris",
+        "sourcePage": null,
+        "quote": "Naslov slike treba staviti ispod slike, ali zajedno uz sliku (ne da samo naslov „pobjegne“ na iduću stranicu). Naslov tablice treba staviti iznad tablice (prije same tablice).",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika Lokator (nepotvrden): odjeljak 3.4. Slike i tablice."
+      },
+      {
+        "ruleId": "fer-diplomski--heading-rules",
+        "checkId": "heading-rules",
+        "value": {
+          "maxLevel": 4
+        },
+        "category": "structure",
+        "label": "Najveća dubina naslova",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fer-upute-diplomski-zemris",
+        "sourcePage": null,
+        "quote": "Izbjegavati korištenje potpoglavlja 4. razine, dok poglavlja niže razine (5. i niže) ne koristiti.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: Izbjegavati korištenje potpoglavlja 4. razine (5. i niže ne koristiti) Lokator (nepotvrden): odjeljak 3.2. Naslovi poglavlja i potpoglavlja."
+      },
+      {
+        "ruleId": "fer-diplomski--keywords",
+        "checkId": "keywords",
+        "value": {
+          "min": 3
+        },
+        "category": "scope",
+        "label": "Broj ključnih riječi",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fer-upute-diplomski-zemris",
+        "sourcePage": null,
+        "quote": "ali navesti barem 3-4 pojma.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: barem 3-4 pojma (upisana donja granica 3) Lokator (nepotvrden): Sažetak."
+      },
+      {
+        "ruleId": "fer-diplomski--access-date",
+        "checkId": "access-date",
+        "value": true,
+        "category": "citation",
+        "label": "Datum provjere mrežnog izvora",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fer-upute-diplomski-zemris",
+        "sourcePage": null,
+        "quote": "Web adresa rada i datum zadnje provjere adrese (ako je rad dostupan na Webu)",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: bi se trebala sastojati; TUMACENJE: izvor kaze datum zadnje provjere adrese Lokator (nepotvrden): Literatura."
       }
     ],
     "fer-zavrsni": [
@@ -358,6 +431,79 @@
         "verifiedBy": null,
         "reviewedBy": null,
         "note": "Autorska uputa ZEMRIS-a, odjeljak 3.3. Nije potvrđen opseg za cijeli fakultet. Samo kandidat za dobrovoljnu preporuku."
+      },
+      {
+        "ruleId": "fer-zavrsni--element-caption-rules",
+        "checkId": "element-caption-rules",
+        "value": {
+          "captionPosition": {
+            "table": "above",
+            "figure": "below"
+          }
+        },
+        "category": "format",
+        "label": "Položaj opisa tablice i slike",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fer-upute-diplomski-zemris",
+        "sourcePage": null,
+        "quote": "Naslov slike treba staviti ispod slike, ali zajedno uz sliku (ne da samo naslov „pobjegne“ na iduću stranicu). Naslov tablice treba staviti iznad tablice (prije same tablice).",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika Lokator (nepotvrden): odjeljak 3.4. Slike i tablice."
+      },
+      {
+        "ruleId": "fer-zavrsni--heading-rules",
+        "checkId": "heading-rules",
+        "value": {
+          "maxLevel": 4
+        },
+        "category": "structure",
+        "label": "Najveća dubina naslova",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fer-upute-diplomski-zemris",
+        "sourcePage": null,
+        "quote": "Izbjegavati korištenje potpoglavlja 4. razine, dok poglavlja niže razine (5. i niže) ne koristiti.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: Izbjegavati korištenje potpoglavlja 4. razine (5. i niže ne koristiti) Lokator (nepotvrden): odjeljak 3.2. Naslovi poglavlja i potpoglavlja."
+      },
+      {
+        "ruleId": "fer-zavrsni--keywords",
+        "checkId": "keywords",
+        "value": {
+          "min": 3
+        },
+        "category": "scope",
+        "label": "Broj ključnih riječi",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fer-upute-diplomski-zemris",
+        "sourcePage": null,
+        "quote": "ali navesti barem 3-4 pojma.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: barem 3-4 pojma (upisana donja granica 3) Lokator (nepotvrden): Sažetak."
+      },
+      {
+        "ruleId": "fer-zavrsni--access-date",
+        "checkId": "access-date",
+        "value": true,
+        "category": "citation",
+        "label": "Datum provjere mrežnog izvora",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fer-upute-diplomski-zemris",
+        "sourcePage": null,
+        "quote": "Web adresa rada i datum zadnje provjere adrese (ako je rad dostupan na Webu)",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: bi se trebala sastojati; TUMACENJE: izvor kaze datum zadnje provjere adrese Lokator (nepotvrden): Literatura."
       }
     ]
   },

@@ -137,6 +137,62 @@
       "reviewedBy": null,
       "recommendedFixerId": "line-spacing-fixer",
       "verifiedHash": "0a2be31042af3b9056b38f6035902cbc3838ee06dd38fb04267f98c0108b8642"
+    },
+    {
+      "ruleId": "unizd-povijest-diplomski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Stranica uz navedenu literaturu u bilješci",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-povijest-upute-2012-diplomski",
+      "sourcePage": "3. Upute za pisanje diplomskog rada, 5. Bilješke",
+      "quote": "U bilješkama se donosi literatura na temelju koje se ispisalo integralni tekst uz isticanje broja ili brojeva stranica.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika."
+    },
+    {
+      "ruleId": "unizd-povijest-diplomski--citation-style",
+      "checkId": "citation-style",
+      "value": "custom",
+      "category": "citation",
+      "label": "Stil citiranja (američki sustav, bilješke)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-povijest-upute-2012-diplomski",
+      "sourcePage": "3. Upute za pisanje diplomskog rada, 5. Bilješke",
+      "quote": "Danas se pretežno koristi tzv. američki",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze \"tzv. američki sustav navođenja literature i citiranja\" (oblik \"M. Kozličić, 1995c, str. 128\") u bilješkama uz popis literature; to nije kanonski token pa je upisan custom. Modalitet doslovno: \"Danas se pretežno koristi\"."
+    },
+    {
+      "ruleId": "unizd-povijest-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Naslovna stranica",
+        "Uvod",
+        "Izlaganje gradiva",
+        "Zaključak",
+        "Bilješke",
+        "Popis literature",
+        "Prilozi i druga ilustrativna građa"
+      ],
+      "category": "structure",
+      "label": "Dijelovi diplomskog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-povijest-upute-2012-diplomski",
+      "sourcePage": "3. Upute za pisanje diplomskog rada",
+      "quote": "Diplomski rad čine ovi dijelovi:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je uvodni redak popisa; stavke su numerirane točke ispod njega. Bilješke mogu biti ispod crte ili pod posebnim naslovom pri kraju rada; prilozi su u izvoru \"Rad može sadržavati\" (neobvezni)."
     }
   ]
 }

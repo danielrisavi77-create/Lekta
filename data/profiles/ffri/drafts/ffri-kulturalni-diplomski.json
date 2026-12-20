@@ -275,6 +275,58 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "verifiedHash": "5497e20bc8b063fce733ab100671956ea835898eaa8dd38ca43c2f1e9a9ca4dd"
+    },
+    {
+      "ruleId": "ffri-kulturalni-diplomski--reference-count",
+      "scope": "whole",
+      "modality": "obligation",
+      "modalitySource": "agent-read",
+      "checkId": "reference-count",
+      "value": 40,
+      "category": "scope",
+      "label": "Najmanji broj referenci",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffri-kulturalni-upute-2021",
+      "sourcePage": "str. 3, odjeljak 2. Diplomski rad",
+      "quote": "Diplomski rad mora imati najmanje 60 kartica teksta i 40 referenci.",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "ffri-kulturalni-diplomski--required-sections",
+      "scope": "whole",
+      "modality": "obligation",
+      "modalitySource": "agent-read",
+      "checkId": "required-sections",
+      "value": [
+        "Naslovna stranica",
+        "Unutarnja naslovna stranica",
+        "Izjava o autorstvu",
+        "Sadržaj",
+        "Sažetak i ključne riječi",
+        "Uvod",
+        "Glavni dio",
+        "Zaključak",
+        "Popis literature"
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffri-kulturalni-upute-2021",
+      "sourcePage": "str. 4, odjeljak 2. Diplomski rad (formalni elementi i sadržajne cjeline)",
+      "quote": "Diplomski rad treba sadržavati sljedeće formalne elemente i sadržajne cjeline:",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
     }
   ]
 }

@@ -74,6 +74,38 @@
       "scored": false,
       "reviewedBy": null,
       "note": "Ostaje draft: izvor je razina kolegija (authority mentor-or-course), a odlukom vlasnika 2026-12-09 boduju se samo program-page i general izvori."
+    },
+    {
+      "ruleId": "fer-seminarski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {"captionPosition": {"table": "above", "figure": "below"}},
+      "category": "format",
+      "label": "Položaj opisa tablice i slike",
+      "machineCheckable": true,
+      "authority": "mentor-or-course",
+      "sourceId": "fer-seminar-upute",
+      "sourcePage": null,
+      "quote": "Opis tablice stavlja se iznad, a opis slike ispod nje.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "fer-seminarski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa mrežnom izvoru",
+      "machineCheckable": true,
+      "authority": "mentor-or-course",
+      "sourceId": "fer-seminar-upute",
+      "sourcePage": null,
+      "quote": "potpuna http adresa, datum pristupa dokumentu.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
     }
   ]
 }

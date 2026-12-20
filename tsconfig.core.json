@@ -1,0 +1,21 @@
+{
+  // L1 (DAN-1629): zajednicka jezgra (src/core) mora se graditi bez DOM-a, workera i Supabasea.
+  // Namjerno bez "DOM" u lib i bez ikakvih types: svaki document, window, Worker ili fetch u jezgri pada ovdje.
+  // Pokrece ga tests/l1-core-granica.test.ts.
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "types": [],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "forceConsistentCasingInFileNames": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true
+  },
+  "include": ["src/core"]
+}

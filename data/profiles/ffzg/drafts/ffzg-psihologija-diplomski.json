@@ -232,6 +232,100 @@
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit",
       "verifiedHash": "ad885d20070f3349adae2f27ef0d08ea1223e7cf1322521e25a41f8b2d02fac4"
+    },
+    {
+      "ruleId": "ffzg-psihologija-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 300,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Opseg sažetka (200 do 300 riječi)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffzg-psihologija-diplomski-2024",
+      "sourcePage": "4. stranica, Sažetak",
+      "quote": "Sažetak treba biti opsega između 200 i 300 riječi.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvorni oblik: između 200 i 300 riječi (donja granica 200 nije izrazljiva u vrijednosti); granica za engleski sažetak izvor posebno ne navodi, dvojezičnost iz retka \"Naslov rada, Sažetak te Ključne riječi na hrvatskom i engleskom jeziku\""
+    },
+    {
+      "ruleId": "ffzg-psihologija-diplomski--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi (3 do 5)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffzg-psihologija-diplomski-2024",
+      "sourcePage": "4. stranica, Sažetak i ključne riječi",
+      "quote": "Treba navesti 3-5 ključnih riječi.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "ffzg-psihologija-diplomski--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Natpis tablice iznad tablice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffzg-psihologija-diplomski-2024",
+      "sourcePage": "Tablice, točka b",
+      "quote": "Redni broj i naslov tablice nalaze se iznad tablice.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "ffzg-psihologija-diplomski--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "above"
+        }
+      },
+      "category": "format",
+      "label": "Natpis slike iznad slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffzg-psihologija-diplomski-2024",
+      "sourcePage": "Grafički prikazi, točka b",
+      "quote": "Redni broj i naslov grafičkog prikaza (slike) nalazi se iznad grafičkog prikaza.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "ffzg-psihologija-diplomski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Stranica uz doslovni citat",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffzg-psihologija-diplomski-2024",
+      "sourcePage": "Navođenje autora u tekstu",
+      "quote": "onda taj citat treba staviti u navodnike i napisati na kojoj stranici izvornika se nalazi.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
     }
   ],
   "generatedAt": "2026-07-02"

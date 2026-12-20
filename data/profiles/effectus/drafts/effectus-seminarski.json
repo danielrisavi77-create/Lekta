@@ -247,6 +247,93 @@
       "verifiedBy": "owner-bulk-approval",
       "reviewedBy": null,
       "confirmedVia": "owner-bulk-approval"
+    },
+    {
+      "ruleId": "effectus-seminarski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 400
+      },
+      "category": "scope",
+      "label": "Sažetak do 400 riječi",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "effectus-pravilnik-2023",
+      "sourcePage": "Upute (Prilog 1), tč. 5.5. Sažetak / Abstract",
+      "quote": "Sažetak ne smije biti dulji od 400 riječi.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: granica vrijedi i za engleski sažetak, jer izvor traži sažetak i na engleskom; u seminarskom radu sažetak je neobavezan (Tablica 1), granica vrijedi ako ga rad ima, dvojezičnost nije upisana)"
+    },
+    {
+      "ruleId": "effectus-seminarski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      },
+      "category": "format",
+      "label": "Broj i naslov iznad slike, sheme i tablice",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "effectus-pravilnik-2023",
+      "sourcePage": "Upute (Prilog 1), tč. 5.8.2. Izvori slika, shema i tablica",
+      "quote": "Iznad slike/sheme/tablice navodi se broj slike/sheme/tablice i njezin naslov.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "effectus-seminarski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor ispod slike, sheme i tablice",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "effectus-pravilnik-2023",
+      "sourcePage": "Upute (Prilog 1), tč. 5.8.2. Izvori slika, shema i tablica",
+      "quote": "Izvor iz kojeg je preuzeta navodi se ispod slike/sheme/tablice.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvor se ne navodi ako je slika vlastiti rad autora)"
+    },
+    {
+      "ruleId": "effectus-seminarski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Stranica uz citat",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "effectus-pravilnik-2023",
+      "sourcePage": "Upute (Prilog 1), tč. 5.8.1. Citiranje literature",
+      "quote": "U citiranju je obavezno potrebno navesti broj stranice na kojoj se nalazi citat",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "effectus-seminarski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa internetskom izvoru",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "effectus-pravilnik-2023",
+      "sourcePage": "Upute (Prilog 1), tč. 5.8.1. Citiranje literature, točka (6)",
+      "quote": "Internet izvori: Autor, naslov rada, godina, točan link, datum pristupa web stranici.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
     }
   ],
   "generatedAt": "2026-08-01"

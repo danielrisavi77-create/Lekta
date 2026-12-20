@@ -127,6 +127,51 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit"
+    },
+    {
+      "ruleId": "ferit-zavrsni--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Uvod",
+        "Glavni dio",
+        "Zaključak",
+        "Popis upotrijebljene literature",
+        "Sažetak",
+        "Životopis",
+        "Prilozi"
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ferit-upute-zavrsni-2010",
+      "sourcePage": "2.4.",
+      "quote": "Rad mora sadržavati:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo uvodni redak popisa; izvor: glavni dio \"do najviše 4 poglavlja\", sažetak na hrvatskom i engleskom jeziku, prilozi \"(ako ih ima)\"; izvor je iz 2010."
+    },
+    {
+      "ruleId": "ferit-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj natpisa tablice i slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ferit-upute-zavrsni-2010",
+      "sourcePage": "2.6.",
+      "quote": "Numerička oznaka i opis slike pišu se neposredno ispod slike, a numerička oznaka i opis tablice iznad tablice",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor je iz 2010."
     }
   ],
   "generatedAt": "2026-07-02"

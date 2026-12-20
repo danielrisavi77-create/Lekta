@@ -259,6 +259,56 @@
         "reviewedBy": "Daniel Risavi",
         "verifiedHash": "0807863ff289516855c37afbc35be192a003cda41a641d633c0379b756533549",
         "confirmedVia": "human-audit"
+      },
+      {
+        "ruleId": "efzg-zavrsni--reference-count",
+        "checkId": "reference-count",
+        "value": 15,
+        "category": "scope",
+        "label": "Najmanji broj izvora literature",
+        "machineCheckable": true,
+        "authority": "binding",
+        "sourceId": "efzg-pravilnik-zavrsni-seminarski-2011",
+        "sourcePage": "čl. 14. st. 6",
+        "quote": "Ovaj dio rada temelji se na analizi minimalno 15 izvora literature značajnih za dogovorenu temu rada odnosno manje, ako to mentor studentu izričito predloži.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"minimalno 15 ... odnosno manje, ako to mentor studentu izričito predloži\")"
+      },
+      {
+        "ruleId": "efzg-zavrsni--heading-rules",
+        "checkId": "heading-rules",
+        "value": {
+          "maxLevel": 3
+        },
+        "category": "structure",
+        "label": "Sadržaj do tri razine",
+        "machineCheckable": true,
+        "authority": "binding",
+        "sourceId": "efzg-pravilnik-zavrsni-seminarski-2011",
+        "sourcePage": "čl. 14. st. 4",
+        "quote": "Sadržaj je popis poglavlja i potpoglavlja te brojeva stranica na kojima ona započinju. Treba biti razrađen na najviše tri razine.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: izvor ograničava razradu sadržaja na najviše tri razine, upisano kao dubina naslova)"
+      },
+      {
+        "ruleId": "efzg-zavrsni--element-sources",
+        "checkId": "element-sources",
+        "value": true,
+        "category": "format",
+        "label": "Izvor uz tablicu, sliku i graf",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "efzg-postupak-zavrsni",
+        "sourcePage": "odjeljak POSTUPAK IZRADE ZAVRŠNOG RADA",
+        "quote": "Svaka tablica, slika i graf moraju imati svoj broj, naziv i izvor, te biti objašnjeni u tekstu.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
       }
     ],
     "efzg-diplomski": [
@@ -499,6 +549,92 @@
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "verifiedHash": "36fc3fbd25ce0f3c8a7abac5460eebeb47f7ed848cf07773459ef47c7b618509"
+      },
+      {
+        "ruleId": "efzg-diplomski--reference-count",
+        "checkId": "reference-count",
+        "value": 15,
+        "category": "scope",
+        "label": "Najmanji broj izvora literature",
+        "machineCheckable": true,
+        "authority": "binding",
+        "sourceId": "efzg-pravilnik-diplomski-2012",
+        "sourcePage": "odjeljak 1.2. Struktura diplomskog rada (PDF str. 5), Središnji dio rada",
+        "quote": "Ovaj dio rada temelji se na analizi dovoljnog broja izvora literature (ne manje od 15).",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"dovoljnog broja izvora literature (ne manje od 15)\")"
+      },
+      {
+        "ruleId": "efzg-diplomski--keywords",
+        "checkId": "keywords",
+        "value": {
+          "max": 5
+        },
+        "category": "scope",
+        "label": "Ključne riječi (najviše pet)",
+        "machineCheckable": true,
+        "authority": "binding",
+        "sourceId": "efzg-pravilnik-diplomski-2012",
+        "sourcePage": "odjeljak 1.2. Struktura diplomskog rada (PDF str. 5), Sažetak i ključne riječi",
+        "quote": "Potom treba navesti do pet ključnih riječi na hrvatskom i jednom svjetskom jeziku.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      },
+      {
+        "ruleId": "efzg-diplomski--abstract-length",
+        "checkId": "abstract-length",
+        "value": {
+          "bilingual": true
+        },
+        "category": "scope",
+        "label": "Sažetak na hrvatskom i jednom svjetskom jeziku",
+        "machineCheckable": true,
+        "authority": "binding",
+        "sourceId": "efzg-pravilnik-diplomski-2012",
+        "sourcePage": "odjeljak 1.2. Struktura diplomskog rada (PDF str. 5), Sažetak i ključne riječi",
+        "quote": "Piše se na hrvatskom i jednom svjetskom jeziku.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvor navodi sažetak na najviše jednoj stranici (bez broja riječi), pa je upisana samo dvojezičnost)"
+      },
+      {
+        "ruleId": "efzg-diplomski--heading-rules",
+        "checkId": "heading-rules",
+        "value": {
+          "maxLevel": 3
+        },
+        "category": "structure",
+        "label": "Sadržaj do tri razine",
+        "machineCheckable": true,
+        "authority": "binding",
+        "sourceId": "efzg-pravilnik-diplomski-2012",
+        "sourcePage": "odjeljak 1.2. Struktura diplomskog rada (PDF str. 5), Sadržaj",
+        "quote": "Treba biti razrađen na najviše tri razine.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: izvor ograničava razradu sadržaja na najviše tri razine, upisano kao dubina naslova)"
+      },
+      {
+        "ruleId": "efzg-diplomski--element-sources",
+        "checkId": "element-sources",
+        "value": true,
+        "category": "format",
+        "label": "Izvor uz tablicu, sliku i grafikon",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "efzg-upute-diplomski-seminarski",
+        "sourcePage": "odjeljak 6.2. Tablice, grafikoni, crteži i slike",
+        "quote": "Uz svaku tablicu, grafikon, crtež i/ili sliku mora se neizostavno označiti izvor podataka.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvor su Upute 2003 (starije od Pravilnika 2012), vidi izvještaj)"
       }
     ],
     "efzg-specijalisticki": [
@@ -745,6 +881,116 @@
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "verifiedHash": "41b9dc41a63ecedd982c152060d699862cac08d1b1a0349737ab5580454d5055"
+      },
+      {
+        "ruleId": "efzg-specijalisticki--reference-count",
+        "checkId": "reference-count",
+        "value": 30,
+        "category": "scope",
+        "label": "Najmanji broj izvora literature",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "efzg-upute-specijalisticki-2021",
+        "sourcePage": "odjeljak 1.2., točka g) Središnji dio rada",
+        "quote": "ne manje od 30",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"(ne manje od 30)\" uz analizu dovoljnog broja izvora znanstvene i/ili stručne literature u teorijskim poglavljima)"
+      },
+      {
+        "ruleId": "efzg-specijalisticki--keywords",
+        "checkId": "keywords",
+        "value": {
+          "min": 3,
+          "max": 5
+        },
+        "category": "scope",
+        "label": "Ključne riječi (3 do 5)",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "efzg-upute-specijalisticki-2021",
+        "sourcePage": "odjeljak 1.2., točka c) Sažetak i ključne riječi",
+        "quote": "Poslije sažetka potrebno je navesti 3 do 5 ključnih riječi s kojima se rad može identificirati.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      },
+      {
+        "ruleId": "efzg-specijalisticki--abstract-length",
+        "checkId": "abstract-length",
+        "value": {
+          "hrMax": 250,
+          "enMax": 250,
+          "bilingual": true
+        },
+        "category": "scope",
+        "label": "Sažetak do 250 riječi, hrvatski i engleski",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "efzg-upute-specijalisticki-2021",
+        "sourcePage": "odjeljak 1.2., točka c) Sažetak i ključne riječi",
+        "quote": "Sažetak je jezgrovit prikaz sveučilišnog specijalističkog rada u kojemu se sažeto, u maksimalno 250 riječi, navode svrha i ciljevi rada, korištena metodologija i glavni zaključci rada.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: izvor navodi 250 riječi za sažetak i traži da engleski sažetak bude istovjetan hrvatskom, pa je enMax isti)"
+      },
+      {
+        "ruleId": "efzg-specijalisticki--element-caption-rules",
+        "checkId": "element-caption-rules",
+        "value": {
+          "captionPosition": {
+            "table": "above",
+            "figure": "above"
+          }
+        },
+        "category": "format",
+        "label": "Natpis iznad tablice i slike",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "efzg-upute-specijalisticki-2021",
+        "sourcePage": "odjeljak 1.2., Navođenje izvora i oblikovanje",
+        "quote": "svaka slika/grafikon i/ili tablica treba imati redni broj i naslov (navode se iznad slike/grafikona/tablice) te izvor (navodi se ispod slike/grafikona/tablice)",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      },
+      {
+        "ruleId": "efzg-specijalisticki--element-sources",
+        "checkId": "element-sources",
+        "value": true,
+        "category": "format",
+        "label": "Izvor uz tablicu, sliku i grafikon",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "efzg-upute-specijalisticki-2021",
+        "sourcePage": "odjeljak 1.2., Navođenje izvora i oblikovanje",
+        "quote": "svaka slika/grafikon i/ili tablica treba imati redni broj i naslov (navode se iznad slike/grafikona/tablice) te izvor (navodi se ispod slike/grafikona/tablice)",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      },
+      {
+        "ruleId": "efzg-specijalisticki--heading-rules",
+        "checkId": "heading-rules",
+        "value": {
+          "maxLevel": 4
+        },
+        "category": "structure",
+        "label": "Poglavlja do četvrte razine",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "efzg-upute-specijalisticki-2021",
+        "sourcePage": "odjeljak 1.2., točka g) Središnji dio rada",
+        "quote": "Središnji se dio rada dijeli na poglavlja druge, treće i/ili četvrte razine.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: izvor navodi razine druga, treća i/ili četvrta, najdublja je četvrta)"
       }
     ],
     "efzg-strucni-racunovodstvo": [
@@ -929,6 +1175,109 @@
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "verifiedHash": "14954929343ea328c5960f658f788148f10de65783dadc8cbbc25408984913ff"
+      },
+      {
+        "ruleId": "efzg-strucni-racunovodstvo--required-sections",
+        "checkId": "required-sections",
+        "value": [
+          "korice",
+          "naslovna stranica",
+          "sazetak i kljucne rijeci",
+          "izjava o akademskoj cestitosti",
+          "sadrzaj",
+          "uvod",
+          "sredisnji dio rada",
+          "zakljucak",
+          "popis literature",
+          "popis slika",
+          "popis tablica",
+          "zivotopis studenta",
+          "prilozi"
+        ],
+        "category": "structure",
+        "label": "Obvezne cjeline diplomskog rada",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "efzg-upute-strucni-diplomski-racunovodstvo",
+        "sourcePage": "odjeljak o strukturi diplomskog rada, točke 1) do 13)",
+        "quote": "Diplomski rad se sastoji od sljedećih dijelova:",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (citat sadrži samo uvodni redak popisa; stavke su preuzete iz točaka 1) do 13))"
+      },
+      {
+        "ruleId": "efzg-strucni-racunovodstvo--keywords",
+        "checkId": "keywords",
+        "value": {
+          "min": 3,
+          "max": 5
+        },
+        "category": "scope",
+        "label": "Ključne riječi (3 do 5)",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "efzg-upute-strucni-diplomski-racunovodstvo",
+        "sourcePage": "odjeljak o strukturi, točka 3) Sažetak i ključne riječi",
+        "quote": "Nakon sažetka potrebno je navesti tri do pet ključnih riječi s kojima se rad može identificirati.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      },
+      {
+        "ruleId": "efzg-strucni-racunovodstvo--abstract-length",
+        "checkId": "abstract-length",
+        "value": {
+          "hrMax": 250,
+          "enMax": 250,
+          "bilingual": true
+        },
+        "category": "scope",
+        "label": "Sažetak do 250 riječi, hrvatski i engleski",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "efzg-upute-strucni-diplomski-racunovodstvo",
+        "sourcePage": "odjeljak o strukturi, točka 3) Sažetak i ključne riječi",
+        "quote": "Sažetak je jezgrovit prikaz diplomskog rada u kojem se sažeto, u maksimalno 250 riječi, navode svrha i ciljevi rada, korištena metodologija i glavni zaključci rada.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: izvor navodi 250 riječi i traži da engleski sažetak bude istovjetan hrvatskom, pa je enMax isti)"
+      },
+      {
+        "ruleId": "efzg-strucni-racunovodstvo--element-sources",
+        "checkId": "element-sources",
+        "value": true,
+        "category": "format",
+        "label": "Izvor uz tablicu i sliku",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "efzg-upute-strucni-diplomski-racunovodstvo",
+        "sourcePage": "odjeljak o citiranju i oblikovanju teksta",
+        "quote": "Svaka slika i tablica koja se nalazi u tekstu diplomskog rada mora imati svoj redni broj, naslov i izvor",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      },
+      {
+        "ruleId": "efzg-strucni-racunovodstvo--heading-rules",
+        "checkId": "heading-rules",
+        "value": {
+          "maxLevel": 4
+        },
+        "category": "structure",
+        "label": "Potpoglavlja do četvrte razine",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "efzg-upute-strucni-diplomski-racunovodstvo",
+        "sourcePage": "odjeljak o strukturi, točka 7) Središnji dio rada",
+        "quote": "Središnji dio rada dijeli se na potpoglavlja druge i treće, te po potrebi, i četvrte razine.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: četvrta razina je dopuštena \"po potrebi\")"
       }
     ]
   },
