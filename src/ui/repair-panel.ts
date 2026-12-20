@@ -20,6 +20,7 @@ import { detectPassRegressions, dropStaleFieldRegressions, splitTemplateFillRegr
 import { DEEP_CAPABLE, selectedByDefault } from '../repair/default-selection';
 import { summarizeRepairOutcome, describeRepairOutcome, type RepairOutcome } from '../repair/repair-outcome';
 import { trackRepairResultOk } from '../analytics/repair-result';
+import { journeyContext } from '../analytics/journey-context';
 
 // Jedno mjesto za iste UI poruke i klase: manji pocetni JS graf bez mijenjanja ponasanja.
 const NO_SCORE = 'Ovaj profil ne daje bodovnu ocjenu, pa se popravak prikazuje samo kao popis iznad.';
@@ -799,7 +800,7 @@ export function renderRepairPanel(ctx: RepairPanelContext): RepairPanelHandle | 
       // T14: "repair_completed" je vezan uz ZAVRSENU PROVJERU (ponovna analiza), ne uz klik; bez provjere se ne salje.
       if (verdict.verified) {
         const v = verdict.verified;
-        ctx.trackEvent?.('repair_completed', { count: v.resolvedIds.length, total: v.resolvedIds.length + v.unresolvedIds.length + v.skippedIds.length, changes: execution?.appliedChangeCount ?? 0, kind: v.recommendRepairedCopy ? 'recommended' : 'demoted' });
+        ctx.trackEvent?.('repair_completed', { count: v.resolvedIds.length, total: v.resolvedIds.length + v.unresolvedIds.length + v.skippedIds.length, changes: execution?.appliedChangeCount ?? 0, kind: v.recommendRepairedCopy ? 'recommended' : 'demoted', ...journeyContext(ctx.opportunityContext?.profileId, ctx.opportunityContext?.workType) });
       }
       renderDelivery(summary, repairedBytes, verdict, ctx);
     }
