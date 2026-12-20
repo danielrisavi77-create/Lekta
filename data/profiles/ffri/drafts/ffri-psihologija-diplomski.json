@@ -245,6 +245,33 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika; izvor imenuje APA bez izdanja; TUMACENJE kao apa7 (isti postupak kao 2026-08-30)."
+    },
+    {
+      "ruleId": "ffri-psihologija-diplomski--required-sections",
+      "scope": "whole",
+      "modality": "obligation",
+      "modalitySource": "agent-read",
+      "checkId": "required-sections",
+      "value": [
+        "Izjava o autorstvu",
+        "Sadržaj",
+        "Sažetak s ključnim riječima",
+        "Tekst rada",
+        "Literatura"
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffri-psihologija-brosura-2022",
+      "sourcePage": "str. 10, odjeljak 6.3 Dijelovi rada",
+      "quote": "Dijelovi rada su ovim redom:",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
     }
   ]
 }

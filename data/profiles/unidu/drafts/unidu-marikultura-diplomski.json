@@ -147,6 +147,84 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika."
+    },
+    {
+      "ruleId": "unidu-marikultura-diplomski--required-sections",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "required-sections",
+      "value": [
+        {
+          "key": "toc",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "abstract",
+          "label": "Sažetak",
+          "terms": [
+            "Sažetak"
+          ]
+        },
+        {
+          "key": "intro",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "methods",
+          "label": "Materijal i metode",
+          "terms": [
+            "Materijal i metode"
+          ]
+        },
+        {
+          "key": "results",
+          "label": "Rezultati",
+          "terms": [
+            "Rezultati"
+          ]
+        },
+        {
+          "key": "discussion",
+          "label": "Rasprava",
+          "terms": [
+            "Rasprava"
+          ]
+        },
+        {
+          "key": "conclusion",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "references",
+          "label": "Literatura",
+          "terms": [
+            "Literatura"
+          ]
+        }
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi diplomskog rada",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unidu-marikultura-upute-diplomski",
+      "sourcePage": "Upute, 2. Kompozicija rada (str. 1)",
+      "quote": "Diplomski rad mora sadržavati sljedeće dijelove: naslovnu stranicu, iskaz o izvedbi rada, Sadržaj, Sažetak, Uvod, Materijal i metode, Rezultate, Raspravu, Zaključak i citiranu Literaturu.",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Naslovna stranica i iskaz o izvedbi rada (zasebni list, Prilog 2) nisu upisani jer nisu naslovi koji se provjeravaju. Izvor trazi i da sazetak bude na hrvatskom i engleskom jeziku (str. 2); to nije izrazeno kao zaseban dio u citiranoj recenici."
     }
   ]
 }

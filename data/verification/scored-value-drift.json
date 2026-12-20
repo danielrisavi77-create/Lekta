@@ -5,8 +5,8 @@
   "counts": {
     "citation:not-applied": 10,
     "citation:non-canonical-token": 2,
-    "citation:unbacked": 77,
-    "citation:pending": 35,
+    "citation:unbacked": 75,
+    "citation:pending": 38,
     "profilesDemoted": 0
   },
   "demotedByProfile": {},
@@ -874,23 +874,23 @@
     },
     {
       "profileId": "unidu-elektro-zavrsni",
-      "ruleId": null,
-      "kind": "unbacked",
-      "claimValue": null,
+      "ruleId": "unidu-elektro-zavrsni--citation-style",
+      "claimValue": "ieee",
       "liveValue": "custom",
       "scored": false,
-      "sourceId": null,
-      "sourcePage": null
+      "sourceId": "unidu-fepr-predlozak-ocjenski-2024",
+      "sourcePage": "PDF str. 9, odjeljak 2.1.1 Citiranje i referenciranje",
+      "kind": "pending"
     },
     {
       "profileId": "unidu-elektro-diplomski",
-      "ruleId": null,
-      "kind": "unbacked",
-      "claimValue": null,
+      "ruleId": "unidu-elektro-diplomski--citation-style",
+      "claimValue": "ieee",
       "liveValue": "custom",
       "scored": false,
-      "sourceId": null,
-      "sourcePage": null
+      "sourceId": "unidu-fepr-predlozak-ocjenski-2024",
+      "sourcePage": "PDF str. 9, odjeljak 2.1.1 Citiranje i referenciranje",
+      "kind": "pending"
     },
     {
       "profileId": "vevu-diplomski",
@@ -1254,6 +1254,16 @@
       "scored": false,
       "sourceId": "ffos-pedagogija-upute-doktorski-2022",
       "sourcePage": "odjeljak 3, Struktura doktorskoga rada (stilovi referiranja)",
+      "kind": "pending"
+    },
+    {
+      "profileId": "unidu-fepr-seminarski",
+      "ruleId": "unidu-fepr-seminarski--citation-style",
+      "claimValue": "ieee",
+      "liveValue": null,
+      "scored": false,
+      "sourceId": "unidu-fepr-predlozak-ocjenski-2024",
+      "sourcePage": "PDF str. 9, odjeljak 2.1.1 Citiranje i referenciranje",
       "kind": "pending"
     }
   ]

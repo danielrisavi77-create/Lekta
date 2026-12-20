@@ -220,6 +220,30 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "ffri-germanistika-diplomski--required-sections",
+      "scope": "whole",
+      "modality": "obligation",
+      "modalitySource": "agent-read",
+      "checkId": "required-sections",
+      "value": [
+        "Abstract",
+        "Schlüsselwörter-Verzeichnis"
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi rada (djelomičan popis)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffri-germanistika-leitfaden-2018",
+      "sourcePage": "S. 22, odjeljak 3.8 Weitere Hinweise für die formale Gestaltung",
+      "quote": "Ein Abstract und das Schlüsselwörter-Verzeichnis sind verbindliche Elemente von Bachelor- und Master-Arbeiten (Sprache: Deutsch).",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
     }
   ]
 }

@@ -221,6 +221,72 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika."
+    },
+    {
+      "ruleId": "unidu-komunikologija-diplomski--required-sections",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "required-sections",
+      "value": [
+        {
+          "key": "toc",
+          "label": "Sadržaj",
+          "terms": [
+            "Sadržaj"
+          ]
+        },
+        {
+          "key": "intro",
+          "label": "Uvod",
+          "terms": [
+            "Uvod"
+          ]
+        },
+        {
+          "key": "conclusion",
+          "label": "Zaključak",
+          "terms": [
+            "Zaključak"
+          ]
+        },
+        {
+          "key": "references",
+          "label": "Popis literature",
+          "terms": [
+            "Popis literature",
+            "Literatura"
+          ]
+        },
+        {
+          "key": "abstractHr",
+          "label": "Sažetak",
+          "terms": [
+            "Sažetak"
+          ]
+        },
+        {
+          "key": "abstractEn",
+          "label": "Sažetak na engleskom jeziku",
+          "terms": [
+            "Abstract",
+            "Summary"
+          ]
+        }
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi diplomskog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-komunikologija-upute-2025",
+      "sourcePage": "Upute, §3 Sadrzaj i struktura diplomskog rada (str. 3)",
+      "quote": "Diplomski se rad sastoji od sljedećih dijelova:",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Popis u izvoru: korica, unutarnja stranica (potkorica), sadrzaj, predgovor (nije obvezan), uvod, tekst, zakljucak, popis literature, popis tablica/slika/prikaza/priloga (ako ih ima), sazetka (na hrvatskom i engleskom jeziku). Izostavljeno: korice, potkorica, tekst, predgovor i uvjetni popis tablica. Termini za engleski sazetak su pretpostavka za provjeru."
     }
   ],
   "generatedAt": "2026-07-02"
