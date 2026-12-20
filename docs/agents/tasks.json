@@ -929,9 +929,9 @@
     {
       "id": "T97",
       "title": "#210 zamjena PyMuPDF (AGPL): korak 1 pin verzija u rule-claims.yml, docx-strict-open.yml, word-proof.yml; korak 2 scripts/lib/pdf_text.py nad pdfplumber 0.11.10 + pdfminer.six, migracija 11 skripti s usporedbom teksta, git grep fitz/pymupdf = 0",
-      "status": "in_review",
+      "status": "ready",
       "dependsOn": [],
-      "note": "Brief: issue #210. Korak 1 u PR #256. 2026-12-20: grana wf/t97-pdfplumber migrira preostale ocr_pdf.py, title-pages/*, training-pipeline (requirements, extract_documents, test) i dodaje gard tests/t97-bez-pymupdf.test.ts; git grep fitz/pymupdf = 0. Poznati ostatak: pdf2docx u training-pipeline/requirements.txt tranzitivno povlaci PyMuPDF (odluka vlasnika)."
+      "note": "Brief: issue #210. Korak 1 u PR #256."
     },
     {
       "id": "T98",
