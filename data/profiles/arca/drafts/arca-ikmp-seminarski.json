@@ -293,10 +293,16 @@
       "sourceId": "arca-seminarski-upute-2025",
       "sourcePage": "2.3.8. Citiranje izvora s interneta",
       "quote": "Naslov stranice. Potpuna URL adresa (pristupljeno datum posjeta stranici).",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Isto vrijedi za članke u elektroničkom časopisu (\"pristupljeno datum posjeta stranici\"). Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Isto vrijedi za članke u elektroničkom časopisu (\"pristupljeno datum posjeta stranici\"). Potpisano po odluci vlasnika 2026-12-20 (datum pristupa, nakon uskladjivanja conformance testa); ne boduje se.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "d7b4aaedae2744ff0c0441bf6591abb603aee87ead6a8d7df738ab2451276d31",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

@@ -323,10 +323,17 @@
       "sourceId": "zsem-pravilnik-diplomski-2023",
       "sourcePage": "Članak 31., Popis literature",
       "quote": "datum posjete toj internetskoj stranici",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; navedeno u opisu oblika zapisa za izvore s internetskih stranica; broj članka nije potvrđen Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; navedeno u opisu oblika zapisa za izvore s internetskih stranica; broj članka nije potvrđen Potpisano po odluci vlasnika 2026-12-20 (datum pristupa, nakon uskladjivanja conformance testa); reviewedBy po nalogu vlasnika za skupno odobrenje; ne boduje se.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "14cbc4cdbbffae19d900bb8cc806a69bb20c8615b005b9e29ec040554108e7f0",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch",
+      "reviewedBy": "Daniel Risavi"
     }
   ],
   "generatedAt": "2026-07-02"

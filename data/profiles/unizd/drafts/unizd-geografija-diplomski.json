@@ -212,10 +212,16 @@
       "sourceId": "unizd-geografija-upute-2015",
       "sourcePage": "Odjeljak A, 7. Literatura, primjer f)",
       "quote": "U popisu literature iza kratice URL navodi se cijela web adresa s datumom preuzimanja podataka",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (datum pristupa, nakon uskladjivanja conformance testa).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "8435a47e0f77ff754c1c9c64b92414e00c29e62d80f751288753d30fd0861226",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-geografija-diplomski--quote-locator",

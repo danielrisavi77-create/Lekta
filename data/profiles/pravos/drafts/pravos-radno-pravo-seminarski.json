@@ -248,10 +248,16 @@
       "sourceId": "pravos-radno-pravo-seminar-2025",
       "sourcePage": "3.5. Tehničke upute za pisanje, g. Prijedlog primjene pravila citiranja, iv.",
       "quote": "Mrežni izvori: naslov, adresa stranica, datum posljednjeg pristupa.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Modalitet: točka g. glasi \"Prijedlog primjene pravila citiranja\". Izvor je razina kolegija. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Modalitet: točka g. glasi \"Prijedlog primjene pravila citiranja\". Izvor je razina kolegija. Potpisano po odluci vlasnika 2026-12-20 (datum pristupa, nakon uskladjivanja conformance testa); ne boduje se.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "6216cd491e9565281162372f95e3cc07efaa00ff801da819dd17f6c142186cac",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pravos-radno-pravo-seminarski--quote-locator",

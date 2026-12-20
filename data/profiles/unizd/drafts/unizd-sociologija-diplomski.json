@@ -289,10 +289,17 @@
       "sourceId": "unizd-sociologija-upute-dipr-2014",
       "sourcePage": "Odjeljak 6 \"Naputci o navođenju literature i citiranju\"",
       "quote": "Za radove dostupne na internetu potrebno je, nakon osnovnih referenci (autora, naslova itd.), navesti izvor (http://) i datum učitavanja (osim za rad/članak koji je pronađen u bazi podataka).",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izuzetak: rad/članak pronađen u bazi podataka. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izuzetak: rad/članak pronađen u bazi podataka. Potpisano po odluci vlasnika 2026-12-20 (datum pristupa, nakon uskladjivanja conformance testa); reviewedBy po nalogu vlasnika za skupno odobrenje.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "c3f752c507987d27234252d983bafd94bce739249433dec5311fc57dc383b03e",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch",
+      "reviewedBy": "Daniel Risavi"
     },
     {
       "ruleId": "unizd-sociologija-diplomski--quote-locator",

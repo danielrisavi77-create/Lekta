@@ -4234,10 +4234,10 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. Odabrani profil ne zahtijeva datum pristupa za svaki URL",
+        "detail": "Nije moguće utvrditi: U literaturi nije pronađen nijedan mrežni izvor (URL), pa datum pristupa nije bilo moguće provjeriti.",
         "earned": 0,
         "max": 0,
-        "status": "informational",
+        "status": "unmeasurable",
         "title": "Datumi pristupa mrežnim izvorima",
       },
       {
@@ -4832,10 +4832,10 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. Odabrani profil ne zahtijeva datum pristupa za svaki URL",
+        "detail": "Nije moguće utvrditi: U literaturi nije pronađen nijedan mrežni izvor (URL), pa datum pristupa nije bilo moguće provjeriti.",
         "earned": 0,
         "max": 0,
-        "status": "informational",
+        "status": "unmeasurable",
         "title": "Datumi pristupa mrežnim izvorima",
       },
       {

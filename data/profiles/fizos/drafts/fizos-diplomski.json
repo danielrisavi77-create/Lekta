@@ -163,10 +163,16 @@
       "sourceId": "fizos-opce-upute-diplomski",
       "sourcePage": "Primjeri citiranja u popisu literature, Mrežna stranica",
       "quote": "Prezime i inicijali imena autora stranice/institucije, naslov teksta, naslov cijele stranice, adresa stranice i datum pristupa.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (citat bez dijakritika jer tekstni sloj PDF-a ne sadrži č, ć, š, ž; stavka je navedena \"ako su poznati\" podatci) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (citat bez dijakritika jer tekstni sloj PDF-a ne sadrži č, ć, š, ž; stavka je navedena \"ako su poznati\" podatci) Potpisano po odluci vlasnika 2026-12-20 (datum pristupa, nakon uskladjivanja conformance testa); ne boduje se.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "d28861ec52fa0f83c4ba6e9716b07e0ff614aa37659cbb328aaa8c78378f424f",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

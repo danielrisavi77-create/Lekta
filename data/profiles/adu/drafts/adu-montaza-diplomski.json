@@ -214,10 +214,17 @@
       "sourceId": "adu-montaza-diplomski",
       "sourcePage": "Prilog 2 - Upute za citiranje, d) www izvori",
       "quote": "potpuna http adresa te datum pristupa dokumentu.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Pravilo je u Prilogu 2 (Upute za citiranje), a odjeljak 2.3 prepusta izbor stila (harvardski, APA) ili upute mentora; zato citation-style nije upisan. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Pravilo je u Prilogu 2 (Upute za citiranje), a odjeljak 2.3 prepusta izbor stila (harvardski, APA) ili upute mentora; zato citation-style nije upisan. Potpisano po odluci vlasnika 2026-12-20 (datum pristupa, nakon uskladjivanja conformance testa); reviewedBy po nalogu vlasnika za skupno odobrenje; ne boduje se.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "f6f86b249872d10a6dcb4bab96500efdccde29dc0b016e41075126915b966998",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch",
+      "reviewedBy": "Daniel Risavi"
     },
     {
       "ruleId": "adu-montaza-diplomski--required-sections",

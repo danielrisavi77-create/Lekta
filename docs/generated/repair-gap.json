@@ -388,6 +388,7 @@
       "profileId": "ufri-katedra-druzstvenih-seminarski",
       "kind": "rule-shape-unusable",
       "scoredCheckIds": [
+        "access-date",
         "element-caption-rules",
         "element-sources",
         "quote-locator"
@@ -418,7 +419,7 @@
     "rule-shape-unusable": 8,
     "total": 54
   },
-  "generatedAt": "2026-12-20T03:37:45.587Z",
-  "generatedFromCommit": "ff364a4794d7e746b31983a8ddd4a8f15fec5da7",
+  "generatedAt": "2026-12-20T04:18:52.854Z",
+  "generatedFromCommit": "667ce088f0ff944b7a016bdd2bacbc8c3a5bd638",
   "generator": "npm run repair-gap"
 }

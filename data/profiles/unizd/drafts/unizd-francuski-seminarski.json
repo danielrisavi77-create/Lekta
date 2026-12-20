@@ -300,10 +300,16 @@
       "sourceId": "unizd-francuski-upute-seminarski-2023",
       "sourcePage": "Odjeljak 2 Navođenje izvora unutar teksta",
       "quote": "navedete sve izvore koje ste koristili za izradu seminara (uključujući i sve konzultirane internetske stranice s navedenim datumom pristupa)",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (datum pristupa, nakon uskladjivanja conformance testa).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "f7ea1f7ae3fc00c6a98865669a833b11ba4a58d21723891f72abc6227ac8f15a",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-francuski-seminarski--quote-locator",

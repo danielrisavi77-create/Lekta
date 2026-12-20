@@ -292,10 +292,16 @@
       "sourceId": "oss-upute-drustveni",
       "sourcePage": "Popis literature, oblik navođenja",
       "quote": "Oznaka sveska/godišta/volumena (broj), str. početna-završna, web stranica [datum pristupa]",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; datum pristupa stoji u predlošku oblika navođenja (\"Popis literature piše se kako slijedi\") Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; datum pristupa stoji u predlošku oblika navođenja (\"Popis literature piše se kako slijedi\") Potpisano po odluci vlasnika 2026-12-20 (datum pristupa, nakon uskladjivanja conformance testa); ne boduje se.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "68690a8d965192f85e8b7c64bc83b6206bec34f252581588bb45d7e205e66d73",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-16"

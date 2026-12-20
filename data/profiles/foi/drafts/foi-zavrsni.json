@@ -348,10 +348,16 @@
       "sourceId": "foi-preporuke-citiranja-apa",
       "sourcePage": "PDF str. 10",
       "quote": "Datum preuzimanja informacije s Interneta – navodi se kratak (ili dugi) datum nakon fraze „preuzeto“ ili „pristupano“",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Odnosi se na APA preporuke; stil citiranja profila je advisory (APA ili IEEE). Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer bi provjera datuma pristupa dala nalaze na uskladenim radovima conformance matrice; potpis nakon prilagodbe fixtura."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Odnosi se na APA preporuke; stil citiranja profila je advisory (APA ili IEEE). Potpisano po odluci vlasnika 2026-12-20 (datum pristupa, nakon uskladjivanja conformance testa); ne boduje se.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "9c293fbbdda869dec80831a92d2330270a4d0ebaa61b93c5f17df07cc210bedd",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "foi-zavrsni--quote-locator",
