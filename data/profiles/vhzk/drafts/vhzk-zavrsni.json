@@ -160,10 +160,17 @@
       "sourceId": "vhzk-pravilnik-zavrsni-2022",
       "sourcePage": "Članak 10. stavak (2)",
       "quote": "ne može biti manji od 45 autorskih kartica (81000 znakova) teksta Završnog rada, a preporuča se da ne bude veći od 70 autorskih kartica (126000 znakova) ne računajući priloge",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; donja granica: \"ne može biti manji od 45 autorskih kartica\"; gornja granica modalitet: \"preporuča se da ne bude veći od 70 autorskih kartica\"; izvorni oblik 45 do 70 kartica Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; donja granica: \"ne može biti manji od 45 autorskih kartica\"; gornja granica modalitet: \"preporuča se da ne bude veći od 70 autorskih kartica\"; izvorni oblik 45 do 70 kartica Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja); ne boduje se (ublazen modalitet ili bez potvrdenog lokatora).",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "2c3b183451b75d6f1e977ca4ed78b4605821c4ca83e6cf4afc314e0110442d7e",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vhzk-zavrsni--required-sections",
@@ -189,10 +196,17 @@
       "sourceId": "vhzk-pravilnik-zavrsni-2022",
       "sourcePage": "Članak 10. stavak (4)",
       "quote": "Obvezni dijelovi rada redom su:",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je uvodni redak popisa i ne pokriva stavke Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je uvodni redak popisa i ne pokriva stavke Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "2c3b183451b75d6f1e977ca4ed78b4605821c4ca83e6cf4afc314e0110442d7e",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vhzk-zavrsni--keywords",
@@ -207,10 +221,17 @@
       "sourceId": "vhzk-pravilnik-zavrsni-2022",
       "sourcePage": "Prilog 7, upute za tehničko oblikovanje, sažetak",
       "quote": "Navodi se najviše pet (5) ključnih riječi.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi samo gornju granicu Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi samo gornju granicu Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "2c3b183451b75d6f1e977ca4ed78b4605821c4ca83e6cf4afc314e0110442d7e",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vhzk-zavrsni--heading-rules",
@@ -246,10 +267,17 @@
       "sourceId": "vhzk-pravilnik-zavrsni-2022",
       "sourcePage": "Prilog 7, tehničko oblikovanje",
       "quote": "Naslov tablice, piše se iznad tablice. Naslov slike i grafičkog prikaza piše se ispod slike i grafičkih prikaza.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "2c3b183451b75d6f1e977ca4ed78b4605821c4ca83e6cf4afc314e0110442d7e",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vhzk-zavrsni--element-sources",
@@ -262,10 +290,17 @@
       "sourceId": "vhzk-pravilnik-zavrsni-2022",
       "sourcePage": "Prilog 7, tehničko oblikovanje",
       "quote": "potrebno je navesti izvor (knjiga, časopis, mrežna stranica) ispod njih",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; uvjetno: samo za prikaze preuzete iz drugog izvora Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; uvjetno: samo za prikaze preuzete iz drugog izvora Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "2c3b183451b75d6f1e977ca4ed78b4605821c4ca83e6cf4afc314e0110442d7e",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-03"

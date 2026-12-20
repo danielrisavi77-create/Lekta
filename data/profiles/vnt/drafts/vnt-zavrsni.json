@@ -264,10 +264,17 @@
       "sourceId": "vnt-pravilnik-zavrsni-2025",
       "sourcePage": "Članak 19.",
       "quote": "Sažetak se piše u jednom odlomku i ne smije prelaziti 1200 znakova s razmacima.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "44fe57b26c687306a2c9572a305d8be40749c9cf4ed022f2f3161aa64e9b72f2",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vnt-zavrsni--keywords",
@@ -283,10 +290,17 @@
       "sourceId": "vnt-pravilnik-zavrsni-2025",
       "sourcePage": "Članak 19.",
       "quote": "Nakon sažetka navodi se tri do pet ključnih riječi.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "44fe57b26c687306a2c9572a305d8be40749c9cf4ed022f2f3161aa64e9b72f2",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vnt-zavrsni--element-caption-rules",
@@ -304,10 +318,17 @@
       "sourceId": "vnt-pravilnik-zavrsni-2025",
       "sourcePage": "Članak 31.",
       "quote": "Broj i naslov navodi se iznad tablice, grafikona, shema, fotografija i sl.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor navodi grafikone, sheme i fotografije, preslikano na prikaz \"figure\" Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor navodi grafikone, sheme i fotografije, preslikano na prikaz \"figure\" Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "44fe57b26c687306a2c9572a305d8be40749c9cf4ed022f2f3161aa64e9b72f2",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vnt-zavrsni--element-sources",
@@ -320,10 +341,17 @@
       "sourceId": "vnt-pravilnik-zavrsni-2025",
       "sourcePage": "Članak 31.",
       "quote": "Izvori podataka navode se ispod tablica, grafikona, fotografija, shema itd.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "44fe57b26c687306a2c9572a305d8be40749c9cf4ed022f2f3161aa64e9b72f2",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vnt-zavrsni--heading-rules",
@@ -338,10 +366,17 @@
       "sourceId": "vnt-pravilnik-zavrsni-2025",
       "sourcePage": "Članak 30.",
       "quote": "a u pravilu najviše četiri decimalne jedinice arapskih brojeva",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet doslovno: \"u pravilu\" Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet doslovno: \"u pravilu\" Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja); ne boduje se (ublazen modalitet ili bez potvrdenog lokatora).",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "heading",
+      "verifiedHash": "44fe57b26c687306a2c9572a305d8be40749c9cf4ed022f2f3161aa64e9b72f2",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-17"

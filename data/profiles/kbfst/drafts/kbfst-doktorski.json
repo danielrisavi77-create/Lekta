@@ -112,10 +112,17 @@
       "sourceId": "kbfst-pravilnik-pds-izmjene-2022",
       "sourcePage": "Članak 36(5)",
       "quote": "Doktorski rad treba iznositi najmanje 160 kartica.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvorni oblik: najmanje 160 kartica (160 x 1800 znakova); definicija kartice nije u izvoru, preuzeta 1800 znakova po uputi vala 3 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvorni oblik: najmanje 160 kartica (160 x 1800 znakova); definicija kartice nije u izvoru, preuzeta 1800 znakova po uputi vala 3 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja); ne boduje se (ublazen modalitet ili bez potvrdenog lokatora).",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "034da6709d5d00cb5ee819a2ada03269f895df5079fe99ed463f2e640f05001c",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

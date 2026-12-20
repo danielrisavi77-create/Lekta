@@ -188,11 +188,17 @@
       "sourceId": "ffri-pravilnik-zavrsni-2026",
       "sourcePage": "Članak 8., stavak 3.",
       "quote": "Očekivani opseg teksta završnoga rada iznosi u pravilu od 20 do 30 stranica, ne uključujući korice.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja); ne boduje se (ublazen modalitet ili bez potvrdenog lokatora).",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "2d34e70f1497f6bd1e5b14a5291cf427a0b0f9bab1aed20e50b922bc7a3bcc80",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ffri-zavrsni--required-sections",
@@ -215,11 +221,17 @@
       "sourceId": "ffri-pravilnik-zavrsni-2026",
       "sourcePage": "Članak 10., stavak 1.",
       "quote": "Završni rad treba sadržavati sljedeće formalne elemente i sadržajne cjeline:",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "2d34e70f1497f6bd1e5b14a5291cf427a0b0f9bab1aed20e50b922bc7a3bcc80",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

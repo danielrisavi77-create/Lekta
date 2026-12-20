@@ -226,11 +226,17 @@
       "sourceId": "ffos-pravilnik-radovi-2025",
       "sourcePage": "PDF str. 10, Prilog 1, II. Izgled završnog rada",
       "quote": "Kratak opis slike stavlja se neposredno ispod slike, a kratak opis tablice iznad tablice.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "eeb985fe742f0ffff2e2e9a3421515737c09f79a63bcccf31206b097a56b327a",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ffos-informatologija-zavrsni--required-sections",
@@ -254,11 +260,17 @@
       "sourceId": "ffos-pravilnik-radovi-2025",
       "sourcePage": "PDF str. 10, Prilog 1, I. Osnovne cjeline završnog rada",
       "quote": "Ostale cjeline završnog rada treba poredati kako slijedi:",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Citat je uvodna rečenica popisa, stavke su zasebni odlomci. Prilozi su uvjetni (\"ukoliko ih ima\"); naslovnica je navedena u odlomku prije popisa. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Citat je uvodna rečenica popisa, stavke su zasebni odlomci. Prilozi su uvjetni (\"ukoliko ih ima\"); naslovnica je navedena u odlomku prije popisa. Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja); ne boduje se (ublazen modalitet ili bez potvrdenog lokatora).",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "eeb985fe742f0ffff2e2e9a3421515737c09f79a63bcccf31206b097a56b327a",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

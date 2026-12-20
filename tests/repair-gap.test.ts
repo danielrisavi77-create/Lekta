@@ -119,11 +119,11 @@ describe('commitani izvjestaj', () => {
   it('zatecena podjela ostaje vidljiva', () => {
     expect(baked.summary.total).toBe(54);
     // 2026-12-20: potpis nacrta pravila pisanja (docs/decisions/2026-12-20-potpis-nacrta-pravila-pisanja.md)
-    // dao je bodovana pravila za jos jedan profil bez bodovanih osi; podjela se pomaknula 31/9/8/6 -> 30/10/7/7.
-    expect(baked.summary['no-scored-rules']).toBe(30);
+    // dao je bodovana pravila za jos jedan profil bez bodovanih osi; podjela se pomaknula 31/9/8/6 -> 30/10/7/7, a potpis obvezujucih pravila (isti dan) -> 29/10/7/8.
+    expect(baked.summary['no-scored-rules']).toBe(29);
     expect(baked.summary['assisted-profile-gated']).toBe(10);
     expect(baked.summary['not-repairable-by-nature']).toBe(7);
-    expect(baked.summary['rule-shape-unusable']).toBe(7);
+    expect(baked.summary['rule-shape-unusable']).toBe(8);
   });
 
   it('nakon povlačenja preporuka zadržava točan razlog za svaku od četiri promjene', () => {

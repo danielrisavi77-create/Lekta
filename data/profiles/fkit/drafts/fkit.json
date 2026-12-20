@@ -95,10 +95,17 @@
         "sourceId": "fkit-pravilnik-2023",
         "sourcePage": "Članak 11.",
         "quote": "Diplomski rad treba sadržavati sljedeća poglavlja:",
-        "status": "draft",
+        "status": "verified",
         "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je samo uvodni redak popisa; izostavljeni Prilozi (po potrebi); izvor navodi da se poglavlja Rezultati i Rasprava mogu spojiti u jedno poglavlje Rezultati i rasprava; podaci iz OCR snimke Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je samo uvodni redak popisa; izostavljeni Prilozi (po potrebi); izvor navodi da se poglavlja Rezultati i Rasprava mogu spojiti u jedno poglavlje Rezultati i rasprava; podaci iz OCR snimke Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja); ne boduje se (ublazen modalitet ili bez potvrdenog lokatora).",
+        "modality": "recommendation",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "9b26902c83bfa669b3cb723dc93fcd42a71ea08d4c9c3ef1eea859ed532d097b",
+        "lastVerified": "2026-12-20",
+        "reviewedBy": "Daniel Risavi",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "fkit-diplomski--abstract-length",
@@ -113,10 +120,17 @@
         "sourceId": "fkit-pravilnik-2023",
         "sourcePage": "Članak 11.",
         "quote": "SAŽETAK RADA (na hrvatskom i engleskom jeziku): svrha zadatka, temeljna ideja, bitni zaključci i ključne riječi",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor ne navodi najveću duljinu sažetka, samo dvojezičnost; podaci iz OCR snimke Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor ne navodi najveću duljinu sažetka, samo dvojezičnost; podaci iz OCR snimke Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "9b26902c83bfa669b3cb723dc93fcd42a71ea08d4c9c3ef1eea859ed532d097b",
+        "lastVerified": "2026-12-20",
+        "reviewedBy": "Daniel Risavi",
+        "confirmedVia": "ai-1pass-batch"
       }
     ],
     "fkit-zavrsni": [
@@ -214,10 +228,17 @@
         "sourceId": "fkit-pravilnik-2023",
         "sourcePage": "Članak 10.",
         "quote": "Završni rad treba sadržavati sljedeća poglavlja:",
-        "status": "draft",
+        "status": "verified",
         "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je samo uvodni redak popisa; izostavljeni Prilozi (po potrebi); izvor navodi da se poglavlja Rezultati i Rasprava mogu spojiti u jedno poglavlje Rezultati i rasprava; podaci iz OCR snimke Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je samo uvodni redak popisa; izostavljeni Prilozi (po potrebi); izvor navodi da se poglavlja Rezultati i Rasprava mogu spojiti u jedno poglavlje Rezultati i rasprava; podaci iz OCR snimke Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja); ne boduje se (ublazen modalitet ili bez potvrdenog lokatora).",
+        "modality": "recommendation",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "9b26902c83bfa669b3cb723dc93fcd42a71ea08d4c9c3ef1eea859ed532d097b",
+        "lastVerified": "2026-12-20",
+        "reviewedBy": "Daniel Risavi",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "fkit-zavrsni--abstract-length",
@@ -232,10 +253,17 @@
         "sourceId": "fkit-pravilnik-2023",
         "sourcePage": "Članak 10.",
         "quote": "SAŽETAK RADA (na hrvatskom i engleskom jeziku): svrha zadatka, temeljna ideja, bitni zaključci i ključne riječi",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor ne navodi najveću duljinu sažetka, samo dvojezičnost; podaci iz OCR snimke Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor ne navodi najveću duljinu sažetka, samo dvojezičnost; podaci iz OCR snimke Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "9b26902c83bfa669b3cb723dc93fcd42a71ea08d4c9c3ef1eea859ed532d097b",
+        "lastVerified": "2026-12-20",
+        "reviewedBy": "Daniel Risavi",
+        "confirmedVia": "ai-1pass-batch"
       }
     ]
   },

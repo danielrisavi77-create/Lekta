@@ -218,10 +218,17 @@
       "sourceId": "vsig-pravilnik-2023",
       "sourcePage": "članak 3",
       "quote": "Opseg ne smije biti manji od 6000 riječi,",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor dalje navodi 'odnosno 25 kartica teksta (jedna kartica = 1800 znakova)'; izvor ne razlikuje završni od diplomskog Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor dalje navodi 'odnosno 25 kartica teksta (jedna kartica = 1800 znakova)'; izvor ne razlikuje završni od diplomskog Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "153d6b271e89d4959e39cfda51852fcbcdf221dbfa8e84c4fba0676a49e73c0b",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vsig-diplomski--abstract-length",

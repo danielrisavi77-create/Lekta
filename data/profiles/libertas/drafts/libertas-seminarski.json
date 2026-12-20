@@ -125,10 +125,17 @@
       "sourceId": "libertas-pravilnik-seminarski-2016",
       "sourcePage": "Članak 4.",
       "quote": "Sastojci seminarskog rada su:",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je samo uvodni redak popisa; stavke popisa u izvoru: Naslovnica, Sadržaj, Uvod, Razrada teme, Zaključak, Literatura, Popis tablica, slika i grafikona Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je samo uvodni redak popisa; stavke popisa u izvoru: Naslovnica, Sadržaj, Uvod, Razrada teme, Zaključak, Literatura, Popis tablica, slika i grafikona Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "21db8e08439680e7ad51dd69676f166f104e243344680a10df5e44c73555803e",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "libertas-seminarski--quote-locator",
@@ -141,10 +148,17 @@
       "sourceId": "libertas-pravilnik-seminarski-2016",
       "sourcePage": "Članak 4.",
       "quote": "te broj stranice na kojoj se nalazi korišteni tekst",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "body",
+      "verifiedHash": "21db8e08439680e7ad51dd69676f166f104e243344680a10df5e44c73555803e",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "libertas-seminarski--citation-style",

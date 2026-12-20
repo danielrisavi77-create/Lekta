@@ -191,11 +191,17 @@
       "sourceId": "unidu-umjetnost-naputak-zavrsni",
       "sourcePage": "II.II. Tehnicko uredjivanje (str. 6)",
       "quote": "Redni broj i opis piše se ispod svake slike",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Odvojen unos od tablice (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Odvojen unos od tablice (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno. Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "e10113ff0d155a61d73928d06cb7d8bbfaf68dcfd5133338f8a247c870efa398",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unidu-umjetnost-zavrsni--element-caption-table",
@@ -212,11 +218,17 @@
       "sourceId": "unidu-umjetnost-naputak-zavrsni",
       "sourcePage": "II.II. Tehnicko uredjivanje (str. 6)",
       "quote": "Svaka tablica u radu treba biti numerirana i opisana, što se piše iznad tablice",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Odvojen unos od slike (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Odvojen unos od slike (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno. Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "e10113ff0d155a61d73928d06cb7d8bbfaf68dcfd5133338f8a247c870efa398",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unidu-umjetnost-zavrsni--required-sections",
@@ -274,11 +286,17 @@
       "sourceId": "unidu-umjetnost-naputak-zavrsni",
       "sourcePage": "II.I Elementi rada (str. 4)",
       "quote": "Rad sadrži:",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Popis u izvoru: sazetak i kljucne rijeci (na hrvatskom i engleskom jeziku), sadrzaj, uvod, izlaganje tematike i razrada teme, zakljucak, literatura, popis slika/tablica/grafikona, prilozi (ako ih ima). Izostavljeno: razrada teme (naslov nije fiksan), popis slika/tablica/grafikona i prilozi (izvor ne navodi uvjet za popis). Termini za engleski sazetak su pretpostavka za provjeru. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Popis u izvoru: sazetak i kljucne rijeci (na hrvatskom i engleskom jeziku), sadrzaj, uvod, izlaganje tematike i razrada teme, zakljucak, literatura, popis slika/tablica/grafikona, prilozi (ako ih ima). Izostavljeno: razrada teme (naslov nije fiksan), popis slika/tablica/grafikona i prilozi (izvor ne navodi uvjet za popis). Termini za engleski sazetak su pretpostavka za provjeru. Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "e10113ff0d155a61d73928d06cb7d8bbfaf68dcfd5133338f8a247c870efa398",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

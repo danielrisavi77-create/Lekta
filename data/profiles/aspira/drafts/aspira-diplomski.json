@@ -185,10 +185,17 @@
       "sourceId": "aspira-pravilnik-izgled-2023",
       "sourcePage": "Članak 15. st. 1.",
       "quote": "diplomski rad treba sadržavati najmanje 50, a najviše 120 stranica.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "cfda1be75091c18aed69322d2902ddf0943d48faacbe6073bc5b8dfaa0850f11",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "aspira-diplomski--required-sections",
@@ -215,10 +222,17 @@
       "sourceId": "aspira-pravilnik-izgled-2023",
       "sourcePage": "Članak 12.",
       "quote": "Diplomski rad sastoji se od sljedećih dijelova:",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je samo uvodni redak popisa; izostavljene Zahvale (u izvoru \"opcionalno\"); u izvoru stoji \"Sažetak na hrvatskom i engleskom jeziku\" Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je samo uvodni redak popisa; izostavljene Zahvale (u izvoru \"opcionalno\"); u izvoru stoji \"Sažetak na hrvatskom i engleskom jeziku\" Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "cfda1be75091c18aed69322d2902ddf0943d48faacbe6073bc5b8dfaa0850f11",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "aspira-diplomski--keywords",
@@ -234,10 +248,17 @@
       "sourceId": "aspira-pravilnik-izgled-2023",
       "sourcePage": "Članak 5. st. 5. (na diplomski rad primjenjuje se prema članku 15.)",
       "quote": "ključne riječi (5-7 riječi/pojmova)",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor u članku 15. proširuje odredbe o završnom radu na diplomski osim članka 6. st. 10. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor u članku 15. proširuje odredbe o završnom radu na diplomski osim članka 6. st. 10. Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "cfda1be75091c18aed69322d2902ddf0943d48faacbe6073bc5b8dfaa0850f11",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "aspira-diplomski--abstract-length",
@@ -253,10 +274,17 @@
       "sourceId": "aspira-pravilnik-izgled-2023",
       "sourcePage": "Članak 5. st. 5. (na diplomski rad primjenjuje se prema članku 15.)",
       "quote": "Sažetak završnog rada iznosi 300 – 500 riječi",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi i donju granicu 300 riječi (shema je ne podržava); TUMACENJE: izvor ne kaže odnosi li se opseg na svaki jezik; dvojezičnost iz članka 12. (\"Sažetak na hrvatskom i engleskom jeziku\"); primjena na diplomski rad prema članku 15. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi i donju granicu 300 riječi (shema je ne podržava); TUMACENJE: izvor ne kaže odnosi li se opseg na svaki jezik; dvojezičnost iz članka 12. (\"Sažetak na hrvatskom i engleskom jeziku\"); primjena na diplomski rad prema članku 15. Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "cfda1be75091c18aed69322d2902ddf0943d48faacbe6073bc5b8dfaa0850f11",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "aspira-diplomski--element-caption-table",
@@ -273,10 +301,17 @@
       "sourceId": "aspira-pravilnik-izgled-2023",
       "sourcePage": "Članak 9. st. 2. (na diplomski rad primjenjuje se prema članku 15.)",
       "quote": "Kod tablica numeracija se piše iznad, a izvor preuzimanja ispod tablice.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "cfda1be75091c18aed69322d2902ddf0943d48faacbe6073bc5b8dfaa0850f11",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "aspira-diplomski--element-caption-figure",
@@ -293,10 +328,17 @@
       "sourceId": "aspira-pravilnik-izgled-2023",
       "sourcePage": "Članak 9. st. 3. (na diplomski rad primjenjuje se prema članku 15.)",
       "quote": "Kod grafikona, slika i crteža numeracija se piše ispod sadržaja označavanja.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "cfda1be75091c18aed69322d2902ddf0943d48faacbe6073bc5b8dfaa0850f11",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "aspira-diplomski--element-sources",
@@ -309,10 +351,17 @@
       "sourceId": "aspira-pravilnik-izgled-2023",
       "sourcePage": "Članak 9. st. 5. (na diplomski rad primjenjuje se prema članku 15.)",
       "quote": "Preuzeta tablica, grafikon, slika ili crtež se označava na način da se ispod sadržaja navodi izvor.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "cfda1be75091c18aed69322d2902ddf0943d48faacbe6073bc5b8dfaa0850f11",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

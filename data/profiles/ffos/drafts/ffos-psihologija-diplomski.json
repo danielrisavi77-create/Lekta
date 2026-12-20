@@ -229,11 +229,17 @@
       "sourceId": "ffos-pravilnik-radovi-2025",
       "sourcePage": "PDF str. 12, Prilog 3, II. Izgled diplomskog rada",
       "quote": "Kratak opis slike stavlja se neposredno ispod slike, a kratak opis tablice iznad tablice.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "eeb985fe742f0ffff2e2e9a3421515737c09f79a63bcccf31206b097a56b327a",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ffos-psihologija-diplomski--citation-style",

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "audited": 3093,
-  "unreadable": 34,
+  "audited": 3306,
+  "unreadable": 42,
   "findings": [
     {
       "profileId": "adu-snimanje-diplomski",
@@ -485,6 +485,28 @@
       "quote": "Lijeva i desna margina: 2,5 cm Gornja i donja margina: 2,5 cm",
       "problems": [
         "citat odsjecen, recenica se nastavlja: Rubovi korica (margine): Font (tip pisma): obavezna potpora svih hrvatskih znakova – Arial Veličina pisma: 16 "
+      ]
+    },
+    {
+      "profileId": "unizd-zdravstvo-diplomski",
+      "ruleId": "unizd-zdravstvo-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "sourceId": "unizd-zdravstvo-pravilnik-2022-diplomski",
+      "snapshot": "data/sources/unizd/unizd-zdravstvo-pravilnik-diplomski-2022.pdf",
+      "quote": "Sažetak- najviše 250 riječi na hrvatskom i engleskom jeziku.",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'najvise'"
+      ]
+    },
+    {
+      "profileId": "unizd-zdravstvo-zavrsni",
+      "ruleId": "unizd-zdravstvo-zavrsni--abstract-length",
+      "checkId": "abstract-length",
+      "sourceId": "unizd-zdravstvo-pravilnik-2022",
+      "snapshot": "data/sources/unizd/unizd-zdravstvo-pravilnik-zavrsni-2022.pdf",
+      "quote": "Sažetak- najviše 250 riječi na hrvatskom i engleskom jeziku.",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'najvise'"
       ]
     },
     {

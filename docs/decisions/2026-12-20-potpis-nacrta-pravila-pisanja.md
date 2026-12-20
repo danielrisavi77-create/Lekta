@@ -16,3 +16,7 @@ Datum: 2026-12-20. Odluka vlasnika (Daniel Risavi) u sesiji: nacrte pravila pisa
 - citation-style koji se ne slaze sa stilom koji motor danas koristi (naslijedeni `recommendedCitation`) ostaje nacrt: promjenu citatnog motora odobrava vlasnik zasebno.
 
 Sve presude su u `note` unosa ("Potpisano po odluci vlasnika 2026-12-20" ili "Provjera 2026-12-20: ostaje nacrt").
+
+## Dopuna: obvezujuca pravila (isti dan)
+
+Vlasnik je izricito nalozio da vrijede i nacrti iz obvezujucih izvora (pravilnika), koje gate pusta samo uz `reviewedBy`. Upisan je `reviewedBy: "Daniel Risavi"` po tom nalogu za skupno odobrenje; pojedinacnog ljudskog citanja nije bilo, sto pise u `note` svakog unosa. Bodovano je samo ono sto je provjera oznacila kao izricitu obvezu s lokatorom; datum pristupa i neprovjereni ostaju nacrt.

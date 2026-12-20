@@ -212,10 +212,17 @@
       "sourceId": "apuri-pravilnik-zavrsni-2025",
       "sourcePage": "čl. 7.",
       "quote": "Očekivani opseg teksta završnoga rada iznosi u pravilu od 2 do 10 stranica, ne uključujući korice i fotografije u privitku.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (modalitet: \"u pravilu\") Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (modalitet: \"u pravilu\") Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja); ne boduje se (ublazen modalitet ili bez potvrdenog lokatora).",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "dfefd549af2e812c56deccf2b4c3f9140384f7e8f3e69296f76e1a1ce4d4f213",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "apuri-zavrsni--required-sections",

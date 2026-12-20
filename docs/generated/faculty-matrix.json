@@ -14151,10 +14151,10 @@
         "uncoveredCount": 68,
         "resolvedCount": 16,
         "byReason": {
-          "profil-ne-propisuje-os": 44,
+          "profil-ne-propisuje-os": 42,
           "univerzalna-higijena-bez-dokaza": 12,
           "closed-loop-nije-rijesio": 0,
-          "nema-dokaza": 0,
+          "nema-dokaza": 2,
           "ceka-ljudski-odabir": 6,
           "trazi-ulaz-izvan-dokumenta": 6
         }
@@ -14203,10 +14203,10 @@
             "uncoveredCount": 23,
             "resolvedCount": 5,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
+              "profil-ne-propisuje-os": 14,
               "univerzalna-higijena-bez-dokaza": 4,
               "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 0,
+              "nema-dokaza": 1,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -14256,10 +14256,10 @@
             "uncoveredCount": 23,
             "resolvedCount": 5,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
+              "profil-ne-propisuje-os": 14,
               "univerzalna-higijena-bez-dokaza": 4,
               "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 0,
+              "nema-dokaza": 1,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -25655,10 +25655,10 @@
         "uncoveredCount": 24,
         "resolvedCount": 4,
         "byReason": {
-          "profil-ne-propisuje-os": 16,
+          "profil-ne-propisuje-os": 15,
           "univerzalna-higijena-bez-dokaza": 4,
           "closed-loop-nije-rijesio": 0,
-          "nema-dokaza": 0,
+          "nema-dokaza": 1,
           "ceka-ljudski-odabir": 2,
           "trazi-ulaz-izvan-dokumenta": 2
         }
@@ -25705,10 +25705,10 @@
             "uncoveredCount": 24,
             "resolvedCount": 4,
             "byReason": {
-              "profil-ne-propisuje-os": 16,
+              "profil-ne-propisuje-os": 15,
               "univerzalna-higijena-bez-dokaza": 4,
               "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 0,
+              "nema-dokaza": 1,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -35922,10 +35922,10 @@
     "uncoveredCount": 11700,
     "resolvedCount": 2281,
     "byReason": {
-      "profil-ne-propisuje-os": 7470,
+      "profil-ne-propisuje-os": 7467,
       "univerzalna-higijena-bez-dokaza": 2002,
       "closed-loop-nije-rijesio": 0,
-      "nema-dokaza": 228,
+      "nema-dokaza": 231,
       "ceka-ljudski-odabir": 1000,
       "trazi-ulaz-izvan-dokumenta": 1000
     }

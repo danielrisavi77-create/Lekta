@@ -190,10 +190,17 @@
       "sourceId": "mathos-pravilnik-zavrsni-2026",
       "sourcePage": "Prilog 1 (Upute za izradu završnog rada), II. Izgled završnog rada",
       "quote": "Opis slike i tablice stavlja se neposredno ispod slike odnosno ispod tablice.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "587634d10fc5e9e54b5f1135297bf3a6f4a67d43373a159317d14d4f4fac8d7d",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "mathos-zavrsni--element-sources",
@@ -206,10 +213,17 @@
       "sourceId": "mathos-pravilnik-zavrsni-2026",
       "sourcePage": "Prilog 1 (Upute za izradu završnog rada), II. Izgled završnog rada",
       "quote": "Ako je slika ili neka od prethodno navedenih struktura preuzeta iz neke literature, obvezno ju treba citirati.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor traži citiranje samo za sliku ili strukturu preuzetu iz literature, ne za svaku sliku Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor traži citiranje samo za sliku ili strukturu preuzetu iz literature, ne za svaku sliku Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "587634d10fc5e9e54b5f1135297bf3a6f4a67d43373a159317d14d4f4fac8d7d",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "mathos-zavrsni--quote-locator",
@@ -222,10 +236,17 @@
       "sourceId": "mathos-pravilnik-zavrsni-2026",
       "sourcePage": "Prilog 1 (Upute za izradu završnog rada), II. Izgled završnog rada",
       "quote": "Pri pozivanju na knjigu korisno je uz redni broj knjige navesti i broj stranice knjige, primjerice: vidi [2, str. 138].",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet doslovno: \"korisno je\" Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet doslovno: \"korisno je\" Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja); ne boduje se (ublazen modalitet ili bez potvrdenog lokatora).",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "body",
+      "verifiedHash": "587634d10fc5e9e54b5f1135297bf3a6f4a67d43373a159317d14d4f4fac8d7d",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

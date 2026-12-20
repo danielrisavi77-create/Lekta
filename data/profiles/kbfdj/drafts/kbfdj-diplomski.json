@@ -144,10 +144,17 @@
       "sourceId": "kbfdj-pravilnik-diplomski-2025",
       "sourcePage": "Prilog 2 \"Upute za izradu diplomskoga rada\", str. 18",
       "quote": "treba imati najmanje 30, a najviše 60 kartica (kartica= 1800 slovnih mjesta: znakova s prazninama) ne računajući sažetak, sadržaj, popis literature i priloge.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Izvorni oblik: 30 do 60 kartica (kartica = 1800 znakova s prazninama), bez sažetka, sadržaja, popisa literature i priloga. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Izvorni oblik: 30 do 60 kartica (kartica = 1800 znakova s prazninama), bez sažetka, sadržaja, popisa literature i priloga. Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "5da56e41ec69a6c6e5fcf56ee100e43c6f67b8d4cc30f47446d1c66f9dcc5f33",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "kbfdj-diplomski--keywords",
@@ -163,10 +170,17 @@
       "sourceId": "kbfdj-pravilnik-diplomski-2025",
       "sourcePage": "Prilog 2 \"Upute za izradu diplomskoga rada\", str. 18",
       "quote": "sažetak od 250 riječi i 3 do 5 ključnih riječi, i to navedenim redoslijedom",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "5da56e41ec69a6c6e5fcf56ee100e43c6f67b8d4cc30f47446d1c66f9dcc5f33",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "kbfdj-diplomski--element-caption-rules",
@@ -200,10 +214,17 @@
       "sourceId": "kbfdj-pravilnik-diplomski-2025",
       "sourcePage": "Prilog 2 \"Upute za izradu diplomskoga rada\", I. Osnovne cjeline",
       "quote": "Pri navođenju slika, tablica i ostalih podataka preuzetih iz literature potrebno je citirati upotrijebljenu literaturu.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "5da56e41ec69a6c6e5fcf56ee100e43c6f67b8d4cc30f47446d1c66f9dcc5f33",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "kbfdj-diplomski--required-sections",
@@ -222,10 +243,17 @@
       "sourceId": "kbfdj-pravilnik-diplomski-2025",
       "sourcePage": "Prilog 2 \"Upute za izradu diplomskoga rada\", I. Osnovne cjeline",
       "quote": "treba sadržavati sljedeće cjeline: uvod, glavni dio, zaključak, popis literature i sadržaj.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Isti popis je u čl. o diplomskom radu (str. 3). Uz to: naslov rada, sažetak i ključne riječi na hrvatskom i engleskom jeziku. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Isti popis je u čl. o diplomskom radu (str. 3). Uz to: naslov rada, sažetak i ključne riječi na hrvatskom i engleskom jeziku. Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "5da56e41ec69a6c6e5fcf56ee100e43c6f67b8d4cc30f47446d1c66f9dcc5f33",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

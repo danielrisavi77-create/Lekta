@@ -124,11 +124,17 @@
       "sourceId": "ffos-germanistika-upute-diplomski-2025",
       "sourcePage": "PDF str. 11 (tiskana str. 10), S4.3 \"Abbildungen und Tabellen\"",
       "quote": "Abbildungen müssen durchgängig nummeriert und beschriftet werden (unter dem Bild). Tabellen müssen durchgängig nummeriert und beschriftet werden (über der Tabelle).",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Citat prepisan s renderiranog PDF-a (nije strojno izvučen); provjeriti doslovnost. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Citat prepisan s renderiranog PDF-a (nije strojno izvučen); provjeriti doslovnost. Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "bedb441d957c29a9b0293572fb6bad96bcf2d7c9473e86f7b583cb4ff830157a",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ffos-germanistika-diplomski--required-sections",
@@ -153,11 +159,17 @@
       "sourceId": "ffos-germanistika-upute-diplomski-2025",
       "sourcePage": "PDF str. 2 (tiskana str. 1), S1 \"Allgemeine Hauptteile der Arbeit\"",
       "quote": "Ihre Arbeit muss folgende formale Teile beinhalten.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Izvor navodi da se izrazi ne smiju shvatiti kao naslovi poglavlja (\"nicht als Kapitelüberschriften verstanden werden\"); vrijednosti su nazivi dijelova na njemačkom kako ih izvor navodi, stavke su zasebni odlomci. Dio stavki je uvjetan (\"wenn ... erforderlich\"). Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Izvor navodi da se izrazi ne smiju shvatiti kao naslovi poglavlja (\"nicht als Kapitelüberschriften verstanden werden\"); vrijednosti su nazivi dijelova na njemačkom kako ih izvor navodi, stavke su zasebni odlomci. Dio stavki je uvjetan (\"wenn ... erforderlich\"). Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "bedb441d957c29a9b0293572fb6bad96bcf2d7c9473e86f7b583cb4ff830157a",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

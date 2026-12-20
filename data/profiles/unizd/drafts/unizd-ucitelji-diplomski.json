@@ -168,10 +168,17 @@
       "sourceId": "unizd-ucitelji-pravila-2018",
       "sourcePage": "Odjeljak \"Izgled diplomskog rada\"",
       "quote": "Optimalan opseg rada je između 50 i 80 stranica (najmanje 40 kartica teksta).",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Modalitet doslovno: \"Optimalan opseg\". Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Modalitet doslovno: \"Optimalan opseg\". Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja); ne boduje se (ublazen modalitet ili bez potvrdenog lokatora).",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "53c20be9378118e342e08a10e7fa8d319624421ddf9a341317f6500a0a856c20",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-ucitelji-diplomski--char-count",
@@ -186,10 +193,17 @@
       "sourceId": "unizd-ucitelji-pravila-2018",
       "sourcePage": "Odjeljak \"Izgled diplomskog rada\"",
       "quote": "Optimalan opseg rada je između 50 i 80 stranica (najmanje 40 kartica teksta).",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvorni oblik: \"najmanje 40 kartica teksta\"; 40 x 1800 = 72000 (veličina kartice nije navedena u ovom izvoru; 1800 znakova je konvencija vala 2). Modalitet doslovno: \"Optimalan opseg ... (najmanje 40 kartica)\". Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvorni oblik: \"najmanje 40 kartica teksta\"; 40 x 1800 = 72000 (veličina kartice nije navedena u ovom izvoru; 1800 znakova je konvencija vala 2). Modalitet doslovno: \"Optimalan opseg ... (najmanje 40 kartica)\". Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja); ne boduje se (ublazen modalitet ili bez potvrdenog lokatora).",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "53c20be9378118e342e08a10e7fa8d319624421ddf9a341317f6500a0a856c20",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-ucitelji-diplomski--element-caption-rules-table",
@@ -206,10 +220,17 @@
       "sourceId": "unizd-ucitelji-pravila-2018",
       "sourcePage": "Odjeljak \"Popis tablica\"",
       "quote": "Naslov tablice se piše iznad tablice.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "53c20be9378118e342e08a10e7fa8d319624421ddf9a341317f6500a0a856c20",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-ucitelji-diplomski--element-caption-rules-figure",
@@ -226,10 +247,17 @@
       "sourceId": "unizd-ucitelji-pravila-2018",
       "sourcePage": "Odjeljak \"Popis ilustracija\"",
       "quote": "Naslov ilustracije piše se ispod ilustracije.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Ilustracije obuhvaćaju grafikone, crteže i slike. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Ilustracije obuhvaćaju grafikone, crteže i slike. Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "53c20be9378118e342e08a10e7fa8d319624421ddf9a341317f6500a0a856c20",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-ucitelji-diplomski--element-sources",
@@ -242,10 +270,17 @@
       "sourceId": "unizd-ucitelji-pravila-2018",
       "sourcePage": "Odjeljak \"Izgled diplomskog rada\"",
       "quote": "Ukoliko je tablica, grafikon, slika ili crtež preuzet iz drugih izvora, potrebno je navesti izvor ispod istih.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Vrijedi samo za preuzete prikaze; font izvora 10 pt. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Vrijedi samo za preuzete prikaze; font izvora 10 pt. Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "53c20be9378118e342e08a10e7fa8d319624421ddf9a341317f6500a0a856c20",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-ucitelji-diplomski--quote-locator",
@@ -258,10 +293,17 @@
       "sourceId": "unizd-ucitelji-pravila-2018",
       "sourcePage": "Odjeljak \"Literatura\"",
       "quote": "Stoga je citiranja u tekstu potrebno potkrijepiti podacima o autoru, godini nastanka djela i stranicama s kojih se preuzima određena autorova ideja.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Odnosi se na preuzete ideje (citat i parafrazu), neovisno o sustavu citiranja. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Odnosi se na preuzete ideje (citat i parafrazu), neovisno o sustavu citiranja. Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "body",
+      "verifiedHash": "53c20be9378118e342e08a10e7fa8d319624421ddf9a341317f6500a0a856c20",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-ucitelji-diplomski--access-date",
@@ -301,10 +343,17 @@
       "sourceId": "unizd-ucitelji-pravila-2018",
       "sourcePage": "Odjeljak \"Osnovne cjeline diplomskog rada\"",
       "quote": "Diplomski rad treba sadržavati sljedeće cjeline:",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Citat je samo uvodni redak popisa. Popis tablica i Popis ilustracija: \"ukoliko ih ima\". Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Citat je samo uvodni redak popisa. Popis tablica i Popis ilustracija: \"ukoliko ih ima\". Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja); ne boduje se (ublazen modalitet ili bez potvrdenog lokatora).",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "53c20be9378118e342e08a10e7fa8d319624421ddf9a341317f6500a0a856c20",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

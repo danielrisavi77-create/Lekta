@@ -200,10 +200,17 @@
       "sourceId": "ffst-pravilnik-zavrsni-diplomski-2024",
       "sourcePage": "Članak 8.",
       "quote": "Ocjenski rad sadržava sljedeće formalne elemente:",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat pokriva samo uvodni redak popisa, stavke su skraćene iz numeriranog popisa 1. do 11. (rad na stranom jeziku: sažetak i ključne riječi na hrvatskom i jeziku izrade) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat pokriva samo uvodni redak popisa, stavke su skraćene iz numeriranog popisa 1. do 11. (rad na stranom jeziku: sažetak i ključne riječi na hrvatskom i jeziku izrade) Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "3667bb569d505cacc8bddfa99a4af3f3ea9a5d8c7d698431b2e950cb9611c510",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ffst-diplomski--keywords",
@@ -219,10 +226,17 @@
       "sourceId": "ffst-pravilnik-zavrsni-diplomski-2024",
       "sourcePage": "Članak 8.",
       "quote": "ključne riječi (3 – 5) na hrvatskom i engleskom jeziku",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "3667bb569d505cacc8bddfa99a4af3f3ea9a5d8c7d698431b2e950cb9611c510",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ffst-diplomski--abstract-length",

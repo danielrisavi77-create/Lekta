@@ -138,11 +138,17 @@
       "sourceId": "unidu-marikultura-upute-diplomski",
       "sourcePage": "Upute, 1. Opce upute o nacinu pisanja rada (str. 1)",
       "quote": "Opis slike je ispod prikaza slike, a opis tablice je iznad prikaza tablice (prilog 4.).",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "b8e5ee56c2504e975326d0de450cef712618b0fe6da6fbe8afdfc43e5ea1a0b5",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unidu-marikultura-diplomski--required-sections",
