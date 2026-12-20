@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "audited": 2826,
-  "unreadable": 301,
+  "audited": 3093,
+  "unreadable": 34,
   "findings": [
     {
       "profileId": "adu-snimanje-diplomski",
@@ -254,6 +254,17 @@
       "quote": "prilikom navođenja literature koristi se APA standard",
       "problems": [
         "citat odsjecen, recenica se nastavlja: 3 Upute za navođenje literature prema APA standardu  Popis literature na kraju svakog rada dokumentira taj ra"
+      ]
+    },
+    {
+      "profileId": "fhs-povijest-seminarski",
+      "ruleId": "fhs-povijest-seminarski--citation-style",
+      "checkId": "citation-style",
+      "sourceId": "fhs-povijest-upute-seminarski-2013",
+      "snapshot": "data/sources/fhs/fhs-povijest-upute-seminarski-2013.doc",
+      "quote": "Bilješke moraju biti ujednačene i pisane znanstvenim oblikom Chicago stila",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja: koji se danas najčešće upotrebljava u radovima stare povijesti (detaljnije vidi na: http://www.chicagomanualof"
       ]
     },
     {
@@ -518,6 +529,39 @@
       "quote": "Preporučuje se veličina slova 12, font Times New Roman, prored 1,5 te poravnanje uz oba ruba stranice.",
       "problems": [
         "kvalifikator u citatu bodovanog pravila: 'preporucuje'"
+      ]
+    },
+    {
+      "profileId": "vub-sestrinstvo-diplomski-seminarski",
+      "ruleId": "vub-sestrinstvo-diplomski-seminarski--abstract-length",
+      "checkId": "abstract-length",
+      "sourceId": "vub-sestrinstvo-diplomski-upute-seminarski-2024",
+      "snapshot": "data/sources/vub/vub-upute-seminarski-diplomski-sestrinstvo-2024.doc",
+      "quote": "Sažetak nije Zaključak i ne smije biti predug (od 100 do najviše 300 riječi).",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'najvise'"
+      ]
+    },
+    {
+      "profileId": "vub-sestrinstvo-seminarski",
+      "ruleId": "vub-sestrinstvo-seminarski--abstract-length",
+      "checkId": "abstract-length",
+      "sourceId": "vub-sestrinstvo-upute-seminarski-2022",
+      "snapshot": "data/sources/vub/vub-upute-seminarski-2022.doc",
+      "quote": "Sažetak nije Zaključak i ne smije biti predug (od 100 do najviše 300 riječi).",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'najvise'"
+      ]
+    },
+    {
+      "profileId": "vub-zavrsni-sestrinstvo",
+      "ruleId": "vub-zavrsni-sestrinstvo--abstract-length",
+      "checkId": "abstract-length",
+      "sourceId": "vub-sestrinstvo-upute-zavrsni",
+      "snapshot": "data/sources/vub/vub-sestrinstvo-upute-zavrsni.doc",
+      "quote": "Sažetak nije Zaključak i ne smije biti predug (od 100 do najviše 300 riječi).",
+      "problems": [
+        "kvalifikator u citatu bodovanog pravila: 'najvise'"
       ]
     },
     {
