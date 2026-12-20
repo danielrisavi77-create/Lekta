@@ -31,9 +31,9 @@ const lekta = seeded.filter((s) => isSoldByLektaCheckout(s.product.id));
 
 describe('katalog iz migracija (generator)', () => {
   it('parser nalazi cijeli sijani katalog, ne djelomican', () => {
-    // 0002 (16 redaka), 0010 (2), 0017 (2), 0071 (3), 0207 (3). Pad ovog broja znaci da je parser
+    // 0002 (16 redaka), 0010 (2), 0017 (2), 0071 (3), 0207 (3), 0216 (2). Pad ovog broja znaci da je parser
     // nesto preskocio, sto bi ostatak ovog testa ucinilo praznim.
-    expect(seeded.length).toBeGreaterThanOrEqual(26);
+    expect(seeded.length).toBeGreaterThanOrEqual(28);
     expect(new Set(seeded.map((s) => s.file))).toEqual(
       new Set([
         '0002_products_catalog.sql',
@@ -41,6 +41,7 @@ describe('katalog iz migracija (generator)', () => {
         '0017_thesis_pass.sql',
         '0071_katedra_pass_products.sql',
         '0207_monetizacija_v1.sql',
+        '0216_katedra_pass_specijalisticki_doktorski.sql',
       ]),
     );
   });
@@ -48,7 +49,9 @@ describe('katalog iz migracija (generator)', () => {
   it('ciljani razred postoji: tudji proizvod koji bi bez granice prosao kao obican retail', () => {
     expect(foreign.map((s) => s.product.id).sort()).toEqual([
       'katedra_pass_diplomski',
+      'katedra_pass_doktorski',
       'katedra_pass_seminarski',
+      'katedra_pass_specijalisticki',
       'katedra_pass_zavrsni',
     ]);
     for (const { product } of foreign) {
