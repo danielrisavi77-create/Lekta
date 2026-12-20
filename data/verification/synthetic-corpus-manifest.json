@@ -6690,7 +6690,8 @@
         "requireA4": false,
         "justify": true,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -6729,6 +6730,7 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "apa7"
       }
     },
@@ -6768,6 +6770,7 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "apa7"
       }
     },
@@ -7229,7 +7232,8 @@
         "requireA4": true,
         "justify": true,
         "requireToc": false,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "requiredSections": []
       }
     },
     {
@@ -7266,7 +7270,8 @@
         "requireA4": true,
         "justify": true,
         "requireToc": false,
-        "requirePageNumbers": false
+        "requirePageNumbers": false,
+        "requiredSections": []
       }
     },
     {
@@ -18117,7 +18122,8 @@
         ],
         "requireA4": false,
         "requireToc": false,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "requiredSections": []
       }
     },
     {
@@ -27395,6 +27401,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "harvard"
       }
     },
@@ -27539,7 +27546,8 @@
         },
         "requireA4": true,
         "requireToc": true,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "requiredSections": []
       }
     },
     {
@@ -27611,6 +27619,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
+        "requiredSections": [],
         "recommendedCitation": "apa7"
       }
     },
@@ -31516,7 +31525,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-19T23:47:18.271Z",
-  "generatedFromCommit": "943d495ced637a8543ffe5fe769d7c51a0cf2219",
+  "generatedAt": "2026-12-20T00:38:18.128Z",
+  "generatedFromCommit": "52ab3205c73b42cb396fb29b1e1fe7c08a565c34",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

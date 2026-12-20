@@ -171,6 +171,31 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "medri-promocija-zdravlja-specijalisticki--required-sections",
+      "checkId": "required-sections",
+      "scope": "whole",
+      "value": [
+        "Uvod i pregled područja istraživanja",
+        "Cilj istraživanja",
+        "Materijal i metode (ili Ispitanici i metode)",
+        "Rezultati",
+        "Rasprava",
+        "Zaključak (ili: Zaključci)",
+        "Literatura (referencije)"
+      ],
+      "category": "structure",
+      "label": "Obvezatni dijelovi rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "medri-naputak-promocija-zdravlja-2021",
+      "sourcePage": "4. Dijelovi završnog rada",
+      "quote": "Obvezatni dijelovi rada koji slijede su:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je uvodni redak popisa."
     }
   ]
 }

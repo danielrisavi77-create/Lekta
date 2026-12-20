@@ -201,6 +201,48 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "medri-doktorski--citation-style",
+      "checkId": "citation-style",
+      "scope": "whole",
+      "value": "vancouver",
+      "category": "citation",
+      "label": "Stil citiranja (Vancouver)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "medri-doktorski-2026",
+      "sourcePage": "A. Oblikovanje doktorskog rada, 4. Dijelovi doktorskog rada",
+      "quote": "Literaturni navodi se pišu Vancouverskim stilom tako da se u popisu reference nižu redoslijedom pojavljivanja u tekstu",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "medri-doktorski--required-sections",
+      "checkId": "required-sections",
+      "scope": "whole",
+      "value": [
+        "Uvod i pregled područja istraživanja",
+        "Cilj istraživanja",
+        "Materijal i metode (ili: Ispitanici i metode)",
+        "Rezultati",
+        "Rasprava",
+        "Zaključak (ili: Zaključci)",
+        "Literatura"
+      ],
+      "category": "structure",
+      "label": "Obvezatni dijelovi rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "medri-doktorski-2026",
+      "sourcePage": "A. Oblikovanje doktorskog rada, 4. Dijelovi doktorskog rada",
+      "quote": "Obvezatni dijelovi rada su:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je uvodni redak popisa. Upisano je 7 numeriranih dijelova; u istom popisu izvor navodi i nenumerirane stavke (Ilustracije, Životopis) te Popis pokrata i Privitke 'prema potrebi', koje nisu upisane."
     }
   ]
 }

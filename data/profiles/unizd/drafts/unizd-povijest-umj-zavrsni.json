@@ -287,6 +287,52 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze \"datum učitavanja\", čitano kao datum pristupa mrežnom izvoru."
+    },
+    {
+      "ruleId": "unizd-povijest-umj-zavrsni--citation-style",
+      "checkId": "citation-style",
+      "value": "harvard",
+      "category": "citation",
+      "label": "Stil citiranja (Harvardski uz podnožne bilješke)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-povijest-umj-upute-2019",
+      "sourcePage": "Naputci o navođenju literature i citiranju",
+      "quote": "Oblikovanje popisa korištene literature i izvora prema tzv. Harvardskom stilu (AUTOR, GODINA, str.) ali s podnožnim bilješkama",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze \"tzv. Harvardski stil ... ali s podnožnim bilješkama (fusnotama, ne tekstnotama)\"; upisan najbliži token harvard, ali izvor traži fusnote, ne citate u tekstu."
+    },
+    {
+      "ruleId": "unizd-povijest-umj-zavrsni--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Korice",
+        "Naslovna stranica",
+        "Izjava o akademskoj čestitosti",
+        "Sadržaj",
+        "Naslov rada i sažetak na hrvatskom jeziku, ključne riječi",
+        "Uvod",
+        "Pregled dosadašnjih istraživanja / historiografija",
+        "Ciljevi",
+        "Razrada teme i rasprava",
+        "Zaključak",
+        "Literatura",
+        "Naslov rada i sažetak na engleskom jeziku, ključne riječi",
+        "Prilozi"
+      ],
+      "category": "structure",
+      "label": "Orijentacijska struktura rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-povijest-umj-upute-2019",
+      "sourcePage": "6. Upute za pisanje završnoga rada",
+      "quote": "Orijentacijska struktura završnoga rada:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet doslovno: \"Orijentacijska\". Citat je uvodni redak popisa; stavke su u zasebnim recima. Prilozi su u izvoru uz grafičke priloge i tablice, bez oznake obveznosti."
     }
   ],
   "generatedAt": "2026-07-02"

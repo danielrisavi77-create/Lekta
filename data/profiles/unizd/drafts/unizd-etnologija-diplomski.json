@@ -209,6 +209,32 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; odjeljak 4 isto trazi izvor ispod prikaza preuzetog iz drugih izvora (uvjetno); citat dijakriticki sveden"
+    },
+    {
+      "ruleId": "unizd-etnologija-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Naslovnica",
+        "Izjava o akademskoj čestitosti",
+        "Sadržaj",
+        "Sažetak i ključne riječi",
+        "Uvod",
+        "Prezentiranje građe prikupljene na temelju provedenog istraživanja",
+        "Sinteza i analiza prezentirane građe",
+        "Zaključak",
+        "Popis korištene literature i popis kazivača/sugovornika"
+      ],
+      "category": "structure",
+      "label": "Elementi diplomskoga rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-etnologija-upute-2021",
+      "sourcePage": "Odjeljak 5 \"Elementi diplomskoga rada\"",
+      "quote": "Elementi diplomskoga rada",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; citat pokriva samo uvodni redak popisa, ne sve stavke; stavka 10 Prilozi (ako postoje) izostavljena jer nije obvezna; stavke 6 i 7 skracene iz izvora"
     }
   ]
 }

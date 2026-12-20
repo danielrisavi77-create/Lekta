@@ -208,6 +208,45 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika."
+    },
+    {
+      "ruleId": "unizd-klasicna-filologija-zavrsni--citation-style",
+      "checkId": "citation-style",
+      "value": "custom",
+      "category": "citation",
+      "label": "Stil citiranja (bilješke: prezime, godina: stranica)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-klasicna-filologija-upute-2021",
+      "sourcePage": "Pisanje bilješki (fusnoti)",
+      "quote": "bilješka treba sadržavati samo prezime autora, godinu objavljivanja i stranicu na kojoj je određeni podatak objavljen",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor ne imenuje stil, opisuje bilješke oblika \"Kombol, 1961: 72\" uz abecedni popis literature s godinom iza autora, pa je upisan custom."
+    },
+    {
+      "ruleId": "unizd-klasicna-filologija-zavrsni--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Naslovnica",
+        "Izjava o akademskoj čestitosti",
+        "Sažetak na hrvatskome i engleskome",
+        "Tablica sadržaja",
+        "Tekst rada (uvod, tijelo rada, zaključak)",
+        "Popis literature"
+      ],
+      "category": "structure",
+      "label": "Dijelovi završnog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-klasicna-filologija-upute-2021",
+      "sourcePage": "Dijelovi rada",
+      "quote": "Dijelovi seminarskoga / završnoga / diplomskoga rada:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je uvodni redak popisa; stavke su u zasebnim recima. Izjava i sažetak označeni su u izvoru \"(završni i diplomski)\"; uvod, tijelo rada i zaključak u izvoru su označeni zvjezdicom, a naslov \"tijelo rada\" izvor zabranjuje."
     }
   ]
 }

@@ -127,6 +127,34 @@
       "reviewedBy": null,
       "confirmedVia": "ai-1pass-batch",
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+    },
+    {
+      "ruleId": "ffzg-etnologija-seminarski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Naslov",
+        "Podaci o autoru",
+        "Sažetak",
+        "Ključne riječi",
+        "Uvod",
+        "Izlaganje/razrada teme",
+        "Zaključak",
+        "Popis priloga",
+        "Popis literature"
+      ],
+      "category": "structure",
+      "label": "Elementi seminarskog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ffzg-etnologija-upute-seminarski",
+      "sourcePage": "PDF str. 1",
+      "quote": "Elementi seminarskog rada",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
     }
   ]
 }

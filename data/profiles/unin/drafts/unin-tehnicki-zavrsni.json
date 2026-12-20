@@ -286,6 +286,38 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor traži stranicu samo za izravno navođenje (doslovni citat), ne za parafrazu."
+    },
+    {
+      "ruleId": "unin-tehnicki-zavrsni--required-sections",
+      "checkId": "required-sections",
+      "scope": "whole",
+      "value": [
+        "Vanjska stranica",
+        "Prazna stranica",
+        "Naslovna stranica",
+        "Scan Prijave završnog/diplomskog rada",
+        "Predgovor",
+        "Sažetak na hrvatskom jeziku",
+        "Sažetak na engleskom jeziku",
+        "Popis korištenih kratica",
+        "Sadržaj",
+        "Uvod",
+        "Teorijski dio rada",
+        "Zaključak",
+        "Popis literature",
+        "Prilozi"
+      ],
+      "category": "structure",
+      "label": "Dijelovi završnog/diplomskog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unin-upute-radovi-2026",
+      "sourcePage": "Upute za tehničko oblikovanje, popis dijelova",
+      "quote": "Završni/diplomski rad sadrži sljedeće dijelove:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je uvodni redak popisa. Izostavljene su stavke koje izvor označava uvjetno: empirijski dio rada, rezultati, rasprava, popis slika, popis tablica, popis grafikona. Stavka 'prilozi' u izvoru nema uvjet, ali je zadnja u popisu uvjetnih stavki; provjeriti."
     }
   ],
   "generatedAt": "2026-07-03"

@@ -58,6 +58,33 @@
       "reviewedBy": null,
       "verifiedHash": "7e3a91958a1f6497be3e4cadbf9c83736845514faa99b7846bfd0a3fdb1678af",
       "note": "Primjena preporuke je zaustavljena dok se ne potvrdi snimka koja odgovara otisku izvora."
+    },
+    {
+      "ruleId": "unizd-talijanistika-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Naslovnica",
+        "Sadržaj",
+        "Uvod",
+        "Razrada teme",
+        "Zaključak",
+        "Bibliografija",
+        "Sažetci",
+        "Ključne riječi"
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi diplomskog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-talijanistika-stranica",
+      "sourcePage": "Stranica \"diplomski-rad\"",
+      "quote": "Rad sadrži naslovnicu, sadržaj, uvod, razradu teme, zaključak, bibliografiju, naslove, sažetke i ključne riječi na talijanskom, engleskom i hrvatskom jeziku.",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
     }
   ]
 }

@@ -1592,6 +1592,16 @@
     "pageMin": 35,
     "pageMax": 50,
     "charMin": 40000,
+    "sections": [
+     "naslovni list",
+     "sadrzaj",
+     "uvod",
+     "razrada teme",
+     "zakljucak",
+     "prilozi",
+     "popis literature",
+     "zivotopis"
+    ],
     "writing": {
      "accessDate": true
     }
@@ -1671,6 +1681,7 @@
     }
    ],
    "draft": {
+    "citation": "custom",
     "sections": [
      "sadrzaj",
      "uvod",
@@ -2223,7 +2234,22 @@
     }
    ],
    "draft": {
-    "charMin": 43500
+    "citation": "custom",
+    "charMin": 43500,
+    "sections": [
+     "temeljna dokumentacijska kartica",
+     "sazetak / summary",
+     "sadrzaj",
+     "uvod",
+     "identifikacija materijala / stratigrafska analiza",
+     "konzervatorsko-restauratorska istrazivanja",
+     "konzervatorsko-restauratorski radovi",
+     "zakljucak",
+     "popis literature",
+     "kratki zivotopis",
+     "izjava o autorstvu",
+     "prilozi"
+    ]
    }
   },
   {
@@ -2256,6 +2282,18 @@
     }
    ],
    "draft": {
+    "sections": [
+     "naslovna stranica",
+     "sadrzaj",
+     "uvod",
+     "razrada teme",
+     "zakljucak",
+     "popis literature",
+     "popis kratica i simbola",
+     "popis slika",
+     "popis tablica",
+     "prilozi"
+    ],
     "writing": {
      "quoteLocator": true,
      "accessDate": true,
@@ -5336,6 +5374,18 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Naslovnica",
+     "Izjava o akademskoj čestitosti",
+     "Sažetak",
+     "Ključne riječi",
+     "Sadržaj",
+     "Uvod",
+     "Glavni dio rada",
+     "Zaključak",
+     "Popis literature",
+     "Prilozi"
+    ],
     "writing": {
      "captions": {
       "table": "above",
@@ -5378,6 +5428,19 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Titelblatt",
+     "Erklärung über die eigenständige Erstellung der Arbeit",
+     "Zusammenfassung und Schlüsselwörter in deutscher Sprache",
+     "Inhaltsverzeichnis",
+     "Einführung",
+     "Hauptteil",
+     "Schlusswort",
+     "Literaturverzeichnis",
+     "Tabellenverzeichnis, Abbildungsverzeichnis (wenn diese erforderlich sind)",
+     "Anhang (wenn dieser erforderlich ist)",
+     "Zusammenfassung und Schlüsselwörter in kroatischer Sprache"
+    ],
     "writing": {
      "captions": {
       "table": "above",
@@ -5420,6 +5483,19 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Titelblatt",
+     "Erklärung über die eigenständige Erstellung der Arbeit",
+     "Zusammenfassung und Schlüsselwörter in deutscher Sprache",
+     "Inhaltsverzeichnis",
+     "Einführung",
+     "Hauptteil",
+     "Schlusswort",
+     "Literaturverzeichnis",
+     "Tabellenverzeichnis, Abbildungsverzeichnis (wenn diese erforderlich sind)",
+     "Anhang (wenn dieser erforderlich ist)",
+     "Zusammenfassung und Schlüsselwörter in kroatischer Sprache"
+    ],
     "writing": {
      "captions": {
       "table": "above",
@@ -5463,6 +5539,18 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Naslovnica",
+     "Izjava o akademskoj čestitosti",
+     "Sažetak",
+     "Ključne riječi",
+     "Sadržaj",
+     "Uvod",
+     "Glavni dio rada",
+     "Zaključak",
+     "Popis literature",
+     "Prilozi"
+    ],
     "writing": {
      "captions": {
       "table": "above",
@@ -5540,6 +5628,18 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Naslovnica",
+     "Izjava o akademskoj čestitosti",
+     "Sažetak",
+     "Ključne riječi",
+     "Sadržaj",
+     "Uvod",
+     "Glavni dio rada",
+     "Zaključak",
+     "Popis literature",
+     "Prilozi"
+    ],
     "writing": {
      "captions": {
       "table": "above",
@@ -5573,6 +5673,20 @@
     }
    ],
    "draft": {
+    "sections": [
+     "naslovnice",
+     "izjava o akademskoj čestitosti",
+     "sadržaj rada",
+     "uvod",
+     "teorijska i empirijska polazišta provedenoga istraživanja",
+     "cilj istraživanja, istraživačka pitanja i hipoteze",
+     "opis metodologije istraživanja",
+     "prikaz rezultata istraživanja",
+     "rasprava",
+     "zaključak",
+     "popis literature",
+     "sažetak rada i ključne riječi"
+    ],
     "writing": {
      "captions": {
       "table": "above",
@@ -5606,6 +5720,17 @@
     }
    ],
    "draft": {
+    "sections": [
+     "naslovnice",
+     "izjava o akademskoj čestitosti",
+     "sadržaj rada",
+     "tekst disertacije (uvod; teorijska i empirijska polazišta provedenoga istraživanja; cilj istraživanja, istraživačka pitanja i hipoteze; opis metodologije istraživanja; rasprava; zaključak)",
+     "popis literature",
+     "prilozi (ako ih ima)",
+     "sažetak rada, prošireni sažetak i ključne riječi",
+     "životopis autora rada",
+     "izjava lektora"
+    ],
     "writing": {
      "captions": {
       "table": "above",
@@ -5639,6 +5764,21 @@
     }
    ],
    "draft": {
+    "citation": "apa7",
+    "sections": [
+     "Naslovnice",
+     "Izjava o akademskoj čestitosti",
+     "Stranica s informacijama o mentoru/mentorima",
+     "Zahvale (neobavezno)",
+     "Sažetak na jeziku na kojemu je rad napisan",
+     "Ključne riječi",
+     "Sadržaj",
+     "Tekst rada (počevši s Uvodom)",
+     "Zaključak",
+     "Popis literature",
+     "Prilozi (neobavezno)",
+     "Životopis autora s popisom objavljenih djela"
+    ],
     "writing": {
      "bilingualAbstract": true,
      "quoteLocator": true,
@@ -5684,6 +5824,18 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Naslovnica",
+     "Izjava o akademskoj čestitosti",
+     "Sažetak",
+     "Ključne riječi",
+     "Sadržaj",
+     "Uvod",
+     "Glavni dio rada",
+     "Zaključak",
+     "Popis literature",
+     "Prilozi"
+    ],
     "writing": {
      "captions": {
       "table": "above",
@@ -5726,6 +5878,18 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Naslovnica",
+     "Izjava o akademskoj čestitosti",
+     "Sažetak",
+     "Ključne riječi",
+     "Sadržaj",
+     "Uvod",
+     "Glavni dio rada",
+     "Zaključak",
+     "Popis literature",
+     "Prilozi"
+    ],
     "writing": {
      "captions": {
       "table": "above",
@@ -5769,6 +5933,18 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Naslovnica",
+     "Izjava o akademskoj čestitosti",
+     "Sažetak",
+     "Ključne riječi",
+     "Sadržaj",
+     "Uvod",
+     "Glavni dio rada",
+     "Zaključak",
+     "Popis literature",
+     "Prilozi"
+    ],
     "writing": {
      "captions": {
       "table": "above",
@@ -5811,6 +5987,18 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Naslovnica",
+     "Izjava o akademskoj čestitosti",
+     "Sažetak",
+     "Ključne riječi",
+     "Sadržaj",
+     "Uvod",
+     "Glavni dio rada",
+     "Zaključak",
+     "Popis literature",
+     "Prilozi"
+    ],
     "writing": {
      "captions": {
       "table": "above",
@@ -5848,6 +6036,18 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Naslovnica",
+     "Izjava o akademskoj čestitosti",
+     "Sažetak",
+     "Ključne riječi",
+     "Sadržaj",
+     "Uvod",
+     "Glavni dio rada",
+     "Zaključak",
+     "Popis literature",
+     "Prilozi"
+    ],
     "writing": {
      "captions": {
       "table": "above",
@@ -5953,7 +6153,18 @@
    ],
    "draft": {
     "pageMin": 30,
-    "pageMax": 60
+    "pageMax": 60,
+    "sections": [
+     "Naslovna stranica",
+     "Unutarnja naslovna stranica",
+     "Izjava o autorstvu",
+     "Sadržaj",
+     "Sažetak i ključne riječi",
+     "Uvod",
+     "Glavni dio",
+     "Zaključak",
+     "Popis literature"
+    ]
    }
   },
   {
@@ -6013,7 +6224,11 @@
    ],
    "draft": {
     "pageMin": 40,
-    "pageMax": 60
+    "pageMax": 60,
+    "sections": [
+     "Abstract",
+     "Schlüsselwörter-Verzeichnis"
+    ]
    }
   },
   {
@@ -6076,7 +6291,11 @@
    ],
    "draft": {
     "pageMin": 20,
-    "pageMax": 40
+    "pageMax": 40,
+    "sections": [
+     "Abstract",
+     "Schlüsselwörter-Verzeichnis"
+    ]
    }
   },
   {
@@ -6110,7 +6329,21 @@
     }
    ],
    "draft": {
-    "charMin": 54000
+    "charMin": 54000,
+    "sections": [
+     "omotna ili vanjska stranica",
+     "unutarnja naslovna stranica",
+     "Izjava o izvornosti zavrsnoga rada",
+     "Sadrzaj/Kazalo",
+     "Uvod",
+     "Metodologija",
+     "izlaganje teme",
+     "Zakljucak",
+     "Popis literature",
+     "Prilozi (slikovni, graficki i zvucni zapisi)",
+     "Sazetak i kljucne rijeci (na hrvatskome jeziku)",
+     "Naslov i kljucne rijeci (na engleskom jeziku)"
+    ]
    }
   },
   {
@@ -6145,7 +6378,18 @@
     }
    ],
    "draft": {
-    "minReferences": 40
+    "minReferences": 40,
+    "sections": [
+     "Naslovna stranica",
+     "Unutarnja naslovna stranica",
+     "Izjava o autorstvu",
+     "Sadržaj",
+     "Sažetak i ključne riječi",
+     "Uvod",
+     "Glavni dio",
+     "Zaključak",
+     "Popis literature"
+    ]
    }
   },
   {
@@ -6285,7 +6529,14 @@
     }
    ],
    "draft": {
-    "pageMin": 30
+    "pageMin": 30,
+    "sections": [
+     "Izjava o autorstvu",
+     "Sadržaj",
+     "Sažetak s ključnim riječima",
+     "Tekst rada",
+     "Literatura"
+    ]
    }
   },
   {
@@ -6319,7 +6570,18 @@
    ],
    "draft": {
     "pageMin": 20,
-    "pageMax": 30
+    "pageMax": 30,
+    "sections": [
+     "Naslovna stranica",
+     "Unutarnja naslovna stranica",
+     "Izjava o autorstvu",
+     "Sadržaj",
+     "Uvod",
+     "Glavni dio",
+     "Zaključak",
+     "Popis literature",
+     "Sažetak i ključne riječi"
+    ]
    }
   },
   {
@@ -6798,7 +7060,20 @@
      "t": "Upute za pisanje seminarskog rada (Filozofski fakultet, Odsjek za etnologiju i kulturnu antropologiju)",
      "u": "https://etno.ffzg.unizg.hr/wp-content/uploads/2013/10/UPUTE-SEMINARSKI-RAD-EKA.pdf"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Naslov",
+     "Podaci o autoru",
+     "Sažetak",
+     "Ključne riječi",
+     "Uvod",
+     "Izlaganje/razrada teme",
+     "Zaključak",
+     "Popis priloga",
+     "Popis literature"
+    ]
+   }
   },
   {
    "id": "ffzg-filozofija-diplomski",
@@ -9712,6 +9987,11 @@
     }
    ],
    "draft": {
+    "sections": [
+     "uvod",
+     "zakljucak",
+     "literatura"
+    ],
     "writing": {
      "displaySources": true,
      "captions": {
@@ -9748,6 +10028,12 @@
     }
    ],
    "draft": {
+    "citation": "custom",
+    "sections": [
+     "uvod",
+     "zakljucak",
+     "literatura"
+    ],
     "writing": {
      "accessDate": true,
      "displaySources": true,
@@ -9776,6 +10062,21 @@
     }
    ],
    "draft": {
+    "citation": "custom",
+    "sections": [
+     "predgovor",
+     "sazetak rada na hrvatskom jeziku",
+     "sazetak na engleskom jeziku",
+     "kljucne rijeci",
+     "popis oznaka",
+     "popis slika",
+     "popis tablica",
+     "uvod",
+     "razrada problema",
+     "zakljucak",
+     "literatura",
+     "kratki zivotopis"
+    ],
     "writing": {
      "keywords": {
       "max": 10
@@ -12497,6 +12798,16 @@
     {}
    ],
    "draft": {
+    "citation": "vancouver",
+    "sections": [
+     "Uvod i pregled područja istraživanja",
+     "Cilj istraživanja",
+     "Materijal i metode (ili: Ispitanici i metode)",
+     "Rezultati",
+     "Rasprava",
+     "Zaključak (ili: Zaključci)",
+     "Literatura"
+    ],
     "writing": {
      "keywords": {
       "min": 3,
@@ -12611,6 +12922,15 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Uvod i pregled područja istraživanja",
+     "Cilj istraživanja",
+     "Materijal i metode (ili: Ispitanici i metode)",
+     "Rezultati",
+     "Rasprava",
+     "Zaključak (ili: Zaključci)",
+     "Literatura (referencije)"
+    ],
     "writing": {
      "abstractMaxWords": {
       "hr": 250
@@ -12646,6 +12966,15 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Uvod i pregled područja istraživanja",
+     "Cilj istraživanja",
+     "Materijal i metode (ili Ispitanici i metode)",
+     "Rezultati",
+     "Rasprava",
+     "Zaključak (ili: Zaključci)",
+     "Literatura (referencije)"
+    ],
     "writing": {
      "abstractMaxWords": {
       "hr": 250
@@ -12681,6 +13010,7 @@
     }
    ],
    "draft": {
+    "citation": "vancouver",
     "writing": {
      "abstractMaxWords": {
       "hr": 250
@@ -17954,7 +18284,17 @@
    "draft": {
     "pageMin": 40,
     "pageMax": 60,
-    "minReferences": 20
+    "minReferences": 20,
+    "sections": [
+     "Sažetak",
+     "Sažetak na engleskom jeziku",
+     "Sadržaj",
+     "Uvod",
+     "Zaključak",
+     "Literatura",
+     "Prilozi",
+     "Izjava o autorstvu i izvornosti rada"
+    ]
    }
   },
   {
@@ -17985,7 +18325,17 @@
    "draft": {
     "pageMin": 30,
     "pageMax": 40,
-    "minReferences": 20
+    "minReferences": 20,
+    "sections": [
+     "Sažetak",
+     "Sažetak na engleskom jeziku",
+     "Sadržaj",
+     "Uvod",
+     "Zaključak",
+     "Literatura",
+     "Prilozi",
+     "Izjava o autorstvu i izvornosti rada"
+    ]
    }
   },
   {
@@ -18010,6 +18360,10 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Sažetak",
+     "Sažetak na engleskom jeziku"
+    ],
     "writing": {
      "headingMaxLevel": 4
     }
@@ -18063,6 +18417,7 @@
     }
    ],
    "draft": {
+    "citation": "ieee",
     "writing": {
      "headingMaxLevel": 4,
      "captions": {
@@ -18101,6 +18456,14 @@
    "draft": {
     "pageMin": 50,
     "pageMax": 70,
+    "sections": [
+     "Sadržaj",
+     "Uvod",
+     "Zaključak",
+     "Popis literature",
+     "Sažetak",
+     "Sažetak na engleskom jeziku"
+    ],
     "writing": {
      "headingMaxLevel": 4
     }
@@ -18138,7 +18501,13 @@
    ],
    "draft": {
     "pageMin": 15,
-    "pageMax": 20
+    "pageMax": 20,
+    "sections": [
+     "Sadržaj",
+     "Uvod",
+     "Zaključak",
+     "Popis korištene i citirane literature"
+    ]
    }
   },
   {
@@ -18166,6 +18535,16 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Sadržaj",
+     "Sažetak",
+     "Uvod",
+     "Materijal i metode",
+     "Rezultati",
+     "Rasprava",
+     "Zaključak",
+     "Literatura"
+    ],
     "writing": {
      "captions": {
       "table": "above",
@@ -18201,6 +18580,15 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Izjava o autorstvu rada",
+     "Sadržaj",
+     "Uvod",
+     "Zaključak",
+     "Sažetak",
+     "Sažetak na engleskom jeziku (Summary)",
+     "Popis literature"
+    ],
     "writing": {
      "captions": {
       "table": "above",
@@ -18280,6 +18668,14 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Sažetak",
+     "Sažetak na engleskom jeziku",
+     "Sadržaj",
+     "Uvod",
+     "Zaključak",
+     "Literatura"
+    ],
     "writing": {
      "captions": {
       "table": "above",
@@ -18323,6 +18719,14 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Sažetak",
+     "Sažetak na engleskom jeziku",
+     "Sadržaj",
+     "Uvod",
+     "Zaključak",
+     "Literatura"
+    ],
     "writing": {
      "captions": {
       "table": "above",
@@ -18361,6 +18765,20 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Vanjska stranica",
+     "Prazna stranica",
+     "Naslovna stranica",
+     "Scan Prijave završnog/diplomskog rada",
+     "Predgovor",
+     "Sažetak na hrvatskom jeziku",
+     "Sažetak na engleskom jeziku",
+     "Popis korištenih kratica",
+     "Sadržaj",
+     "Uvod",
+     "Teorijski dio rada",
+     "Zaključak"
+    ],
     "writing": {
      "keywords": {
       "min": 3,
@@ -18410,6 +18828,20 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Vanjska stranica",
+     "Prazna stranica",
+     "Naslovna stranica",
+     "Scan Prijave završnog/diplomskog rada",
+     "Predgovor",
+     "Sažetak na hrvatskom jeziku",
+     "Sažetak na engleskom jeziku",
+     "Popis korištenih kratica",
+     "Sadržaj",
+     "Uvod",
+     "Teorijski dio rada",
+     "Zaključak"
+    ],
     "writing": {
      "keywords": {
       "min": 3,
@@ -18453,6 +18885,14 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Sažetak",
+     "Sadržaj",
+     "Uvod",
+     "Razrada doktorskog rada",
+     "Zaključak",
+     "Literatura"
+    ],
     "writing": {
      "displaySources": true,
      "captions": {
@@ -18492,6 +18932,20 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Vanjska stranica",
+     "Prazna stranica",
+     "Naslovna stranica",
+     "Scan Prijave završnog/diplomskog rada",
+     "Predgovor",
+     "Sažetak na hrvatskom jeziku",
+     "Sažetak na engleskom jeziku",
+     "Popis korištenih kratica",
+     "Sadržaj",
+     "Uvod",
+     "Teorijski dio rada",
+     "Zaključak"
+    ],
     "writing": {
      "keywords": {
       "min": 3,
@@ -18541,6 +18995,20 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Vanjska stranica",
+     "Prazna stranica",
+     "Naslovna stranica",
+     "Scan Prijave završnog/diplomskog rada",
+     "Predgovor",
+     "Sažetak na hrvatskom jeziku",
+     "Sažetak na engleskom jeziku",
+     "Popis korištenih kratica",
+     "Sadržaj",
+     "Uvod",
+     "Teorijski dio rada",
+     "Zaključak"
+    ],
     "writing": {
      "keywords": {
       "min": 3,
@@ -18590,6 +19058,20 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Vanjska stranica",
+     "Prazna stranica",
+     "Naslovna stranica",
+     "Scan Prijave završnog/diplomskog rada",
+     "Predgovor",
+     "Sažetak na hrvatskom jeziku",
+     "Sažetak na engleskom jeziku",
+     "Popis korištenih kratica",
+     "Sadržaj",
+     "Uvod",
+     "Teorijski dio rada",
+     "Zaključak"
+    ],
     "writing": {
      "keywords": {
       "min": 3,
@@ -18639,6 +19121,20 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Vanjska stranica",
+     "Prazna stranica",
+     "Naslovna stranica",
+     "Scan Prijave završnog/diplomskog rada",
+     "Predgovor",
+     "Sažetak na hrvatskom jeziku",
+     "Sažetak na engleskom jeziku",
+     "Popis korištenih kratica",
+     "Sadržaj",
+     "Uvod",
+     "Teorijski dio rada",
+     "Zaključak"
+    ],
     "writing": {
      "keywords": {
       "min": 3,
@@ -18920,6 +19416,13 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Sažetak",
+     "Uvod",
+     "Središnja poglavlja",
+     "Zaključak",
+     "Literatura"
+    ],
     "writing": {
      "headingMaxLevel": 3
     }
@@ -18955,6 +19458,12 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Uvod",
+     "Središnja poglavlja",
+     "Zaključak",
+     "Literatura"
+    ],
     "writing": {
      "headingMaxLevel": 3
     }
@@ -19044,6 +19553,7 @@
     }
    ],
    "draft": {
+    "citation": "harvard",
     "writing": {
      "keywords": {
       "min": 3,
@@ -19134,6 +19644,17 @@
    "draft": {
     "charMin": 63000,
     "charMax": 90000,
+    "sections": [
+     "Naslovnica",
+     "Izjava o akademskoj čestitosti",
+     "Sadržaj",
+     "Sažetak i ključne riječi",
+     "Uvod",
+     "Prezentiranje građe prikupljene na temelju provedenog istraživanja",
+     "Sinteza i analiza prezentirane građe",
+     "Zaključak",
+     "Popis korištene literature i popis kazivača/sugovornika"
+    ],
     "writing": {
      "displaySources": true,
      "captions": {
@@ -19164,7 +19685,17 @@
      "t": "Preporuke Strucnog vijeca Odjela za filozofiju o izgledu i opsegu diplomskog rada",
      "u": "https://filozofija.unizd.hr/novosti/upute-za-izradu-diplomskog-rada"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Sažetak",
+     "Ključne riječi",
+     "Uvod",
+     "Razrada teme (poglavlja i podpoglavlja)",
+     "Zaključak",
+     "Literatura"
+    ]
+   }
   },
   {
    "id": "unizd-filozofija-zavrsni",
@@ -19183,7 +19714,17 @@
      "t": "Upute za izradu zavrsnog rada (Odjel za filozofiju, Zadar)",
      "u": "https://filozofija.unizd.hr/novosti/upute-za-izradu-zavrsnog-rada"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Sažetak",
+     "Ključne riječi",
+     "Uvod",
+     "Razrada teme (poglavlja i podpoglavlja)",
+     "Zaključak",
+     "Literatura"
+    ]
+   }
   },
   {
    "id": "unizd-francuski-diplomski",
@@ -19208,8 +19749,19 @@
     }
    ],
    "draft": {
+    "citation": "apa7",
     "charMin": 90000,
     "charMax": 180000,
+    "sections": [
+     "Vanjska i unutarnja naslovnica",
+     "Izjava o akademskoj čestitosti",
+     "Kazalo",
+     "Uvod",
+     "Razrada teme",
+     "Zaključak",
+     "Popis literature",
+     "Sažetci na francuskome, hrvatskome i engleskome jeziku"
+    ],
     "writing": {
      "keywords": {
       "min": 3,
@@ -19248,6 +19800,11 @@
    "draft": {
     "charMin": 18000,
     "charMax": 27000,
+    "sections": [
+     "Uvod",
+     "Razrada problema",
+     "Zaključak"
+    ],
     "writing": {
      "keywords": {
       "max": 5
@@ -19280,6 +19837,20 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Naslovnica",
+     "Temeljna dokumentacijska kartica",
+     "Basic Documentation Card",
+     "Sadržaj",
+     "Izvadak (Abstract)",
+     "Ključne riječi (Key words)",
+     "Predgovor",
+     "Uvod",
+     "Objekt, ciljevi i metodologija istraživanja",
+     "Prethodna istraživanja",
+     "Obrada teme rada s raspravom",
+     "Zaključak"
+    ],
     "writing": {
      "abstractMaxWords": {
       "hr": 150,
@@ -19323,6 +19894,19 @@
    ],
    "draft": {
     "charMin": 90000,
+    "sections": [
+     "Prva (vanjska) naslovna stranica",
+     "Druga (unutarnja) naslovna stranica",
+     "Izjava o akademskoj čestitosti",
+     "Sadržaj",
+     "Uvod",
+     "Obrada teme",
+     "Zaključak",
+     "Popis literature",
+     "Zusammenfassung",
+     "Sažetak",
+     "Summary"
+    ],
     "writing": {
      "accessDate": true
     }
@@ -19360,6 +19944,19 @@
    ],
    "draft": {
     "pageMin": 25,
+    "sections": [
+     "Prva (vanjska) naslovna stranica",
+     "Druga (unutarnja) naslovna stranica",
+     "Izjava o akademskoj čestitosti",
+     "Sadržaj",
+     "Uvod",
+     "Obrada teme",
+     "Zaključak",
+     "Popis literature",
+     "Zusammenfassung",
+     "Sažetak",
+     "Summary"
+    ],
     "writing": {
      "accessDate": true
     }
@@ -19396,6 +19993,14 @@
    ],
    "draft": {
     "charMin": 72000,
+    "sections": [
+     "Sadržaj (automatski, TOC)",
+     "Uvod",
+     "Teorijski okvir i metodologija",
+     "Razrada teme",
+     "Zaključak",
+     "Bibliografija"
+    ],
     "writing": {
      "quoteLocator": true,
      "accessDate": true
@@ -19431,6 +20036,20 @@
    ],
    "draft": {
     "pageMin": 50,
+    "sections": [
+     "Korice",
+     "Naslovnica",
+     "Izjava o akademskoj čestitosti",
+     "Kratki sažetak rada i ključne riječi na hrvatskom jeziku",
+     "Kazalo sadržaja",
+     "Kazalo tablica/grafikona/crteža/slika",
+     "Uvod",
+     "Razrada teme (pregled literature)",
+     "Metodologija istraživanja",
+     "Rezultati istraživanja",
+     "Rasprava",
+     "Zaključak"
+    ],
     "writing": {
      "keywords": {
       "min": 3,
@@ -19475,6 +20094,14 @@
    "draft": {
     "pageMin": 16,
     "pageMax": 30,
+    "sections": [
+     "Uvod",
+     "Glavni dio",
+     "Zaključak",
+     "Popis literature",
+     "Naslov, sažetak rada i ključne riječi na engleskom jeziku",
+     "Prilozi"
+    ],
     "writing": {
      "keywords": {
       "min": 3,
@@ -19513,7 +20140,16 @@
     }
    ],
    "draft": {
+    "citation": "custom",
     "charMin": 54000,
+    "sections": [
+     "Naslovnica",
+     "Izjava o akademskoj čestitosti",
+     "Sažetak na hrvatskome i engleskome",
+     "Tablica sadržaja",
+     "Tekst rada (uvod, tijelo rada, zaključak)",
+     "Popis literature"
+    ],
     "writing": {
      "quoteLocator": true,
      "captions": {
@@ -19550,7 +20186,16 @@
     }
    ],
    "draft": {
+    "citation": "custom",
     "charMin": 18000,
+    "sections": [
+     "Naslovnica",
+     "Izjava o akademskoj čestitosti",
+     "Sažetak na hrvatskome i engleskome",
+     "Tablica sadržaja",
+     "Tekst rada (uvod, tijelo rada, zaključak)",
+     "Popis literature"
+    ],
     "writing": {
      "quoteLocator": true,
      "captions": {
@@ -19648,6 +20293,20 @@
    ],
    "draft": {
     "pageMin": 35,
+    "sections": [
+     "Korice i naslovnica",
+     "Izjava o akademskoj čestitosti (nepotpisana inačica)",
+     "Sadržaj",
+     "Uvod",
+     "Teorijski dio rada",
+     "Metodologija istraživanja (predmet, cilj, zadaci, hipoteze i postupak istraživanja)",
+     "Analiza i interpretacija rezultata",
+     "Zaključak",
+     "Literatura",
+     "Popis tablica i popis slika",
+     "Prilozi",
+     "Naslov, Sažetak i Ključne riječi / Title, Summary & Key words"
+    ],
     "writing": {
      "keywords": {
       "min": 3,
@@ -19688,6 +20347,7 @@
     }
    ],
    "draft": {
+    "citation": "harvard",
     "writing": {
      "keywords": {
       "min": 3,
@@ -19733,6 +20393,7 @@
     }
    ],
    "draft": {
+    "citation": "harvard",
     "writing": {
      "keywords": {
       "min": 3,
@@ -19781,6 +20442,16 @@
     }
    ],
    "draft": {
+    "citation": "custom",
+    "sections": [
+     "Naslovna stranica",
+     "Uvod",
+     "Izlaganje gradiva",
+     "Zaključak",
+     "Bilješke",
+     "Popis literature",
+     "Prilozi i druga ilustrativna građa"
+    ],
     "writing": {
      "quoteLocator": true
     }
@@ -19813,6 +20484,20 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Korice",
+     "Naslovna stranica",
+     "Izjava o akademskoj čestitosti",
+     "Sadržaj",
+     "Naslov rada i sažetak na hrvatskom jeziku, ključne riječi",
+     "Uvod",
+     "Pregled dosadašnjih istraživanja / historiografija",
+     "Ciljevi",
+     "Razrada teme i rasprava",
+     "Zaključak",
+     "Literatura",
+     "Naslov rada i sažetak na engleskom jeziku, ključne riječi"
+    ],
     "writing": {
      "keywords": {
       "min": 3,
@@ -19856,6 +20541,20 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Korice",
+     "Naslovna stranica",
+     "Izjava o akademskoj čestitosti",
+     "Sadržaj",
+     "Naslov rada i sažetak na hrvatskom jeziku, ključne riječi",
+     "Uvod",
+     "Pregled dosadašnjih istraživanja / historiografija",
+     "Ciljevi",
+     "Razrada teme i rasprava",
+     "Zaključak",
+     "Literatura",
+     "Naslov rada i sažetak na engleskom jeziku, ključne riječi"
+    ],
     "writing": {
      "keywords": {
       "min": 3,
@@ -19903,6 +20602,16 @@
     }
    ],
    "draft": {
+    "citation": "custom",
+    "sections": [
+     "Naslovna stranica",
+     "Uvod",
+     "Izlaganje gradiva",
+     "Zaključak",
+     "Bilješke",
+     "Popis literature",
+     "Prilozi i druga ilustrativna građa"
+    ],
     "writing": {
      "quoteLocator": true
     }
@@ -19934,6 +20643,18 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Sažetak i ključne riječi (hrvatski i engleski)",
+     "Uvod",
+     "Cilj",
+     "Problemi",
+     "Hipoteze",
+     "Metodologija istraživanja",
+     "Rezultati",
+     "Rasprava",
+     "Zaključak",
+     "Literatura"
+    ],
     "writing": {
      "keywords": {
       "min": 3,
@@ -19980,6 +20701,18 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Sažetak i ključne riječi (hrvatski i engleski)",
+     "Uvod",
+     "Cilj",
+     "Problemi",
+     "Hipoteze",
+     "Metodologija istraživanja",
+     "Rezultati",
+     "Rasprava",
+     "Zaključak",
+     "Literatura"
+    ],
     "writing": {
      "keywords": {
       "min": 3,
@@ -20043,6 +20776,7 @@
     }
    ],
    "draft": {
+    "citation": "harvard",
     "charMin": 115200,
     "charMax": 144000,
     "writing": {
@@ -20100,7 +20834,19 @@
      "t": "Diplomski rad, upute (Odjel za talijanistiku, stranica studija)",
      "u": "https://talijanistika.unizd.hr/studij/diplomski-rad"
     }
-   ]
+   ],
+   "draft": {
+    "sections": [
+     "Naslovnica",
+     "Sadržaj",
+     "Uvod",
+     "Razrada teme",
+     "Zaključak",
+     "Bibliografija",
+     "Sažetci",
+     "Ključne riječi"
+    ]
+   }
   },
   {
    "id": "unizd-tko-diplomski",
@@ -20178,6 +20924,19 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Sadržaj",
+     "Uvod",
+     "Razrada teme",
+     "Zaključak",
+     "Sažetak",
+     "Sažetak na stranom jeziku",
+     "Literatura",
+     "Popis tablica",
+     "Popis ilustracija",
+     "Prilozi",
+     "Životopis"
+    ],
     "writing": {
      "displaySources": true
     }
@@ -20211,6 +20970,19 @@
    "draft": {
     "pageMin": 35,
     "pageMax": 50,
+    "sections": [
+     "Sadržaj",
+     "Uvod",
+     "Razrada teme",
+     "Zaključak",
+     "Sažetak",
+     "Sažetak na stranom jeziku",
+     "Literatura",
+     "Popis tablica",
+     "Popis ilustracija",
+     "Prilozi",
+     "Životopis"
+    ],
     "writing": {
      "displaySources": true
     }
@@ -20245,6 +21017,18 @@
     "pageMin": 50,
     "pageMax": 80,
     "charMin": 72000,
+    "sections": [
+     "Izjava o akademskoj čestitosti",
+     "Sažetak i ključne riječi",
+     "Naslov rada, sažetak i ključne riječi na engleskom jeziku",
+     "Uvod",
+     "Razrada teme",
+     "Zaključak",
+     "Literatura",
+     "Životopis",
+     "Popis tablica",
+     "Popis ilustracija"
+    ],
     "writing": {
      "quoteLocator": true,
      "accessDate": true,
@@ -20279,6 +21063,18 @@
     }
    ],
    "draft": {
+    "sections": [
+     "Sažetak na hrvatskom jeziku",
+     "Sažetak na engleskom jeziku",
+     "Uvod",
+     "Razrada teme (pregledni rad) ili Materijali i metode istraživanja (istraživački rad)",
+     "Rezultati",
+     "Rasprava",
+     "Zaključak",
+     "Literatura",
+     "Prilozi",
+     "Životopis"
+    ],
     "writing": {
      "keywords": {
       "min": 2,
@@ -20327,6 +21123,18 @@
    ],
    "draft": {
     "charMin": 28800,
+    "sections": [
+     "Sažetak na hrvatskom jeziku",
+     "Sažetak na engleskom jeziku",
+     "Uvod",
+     "Razrada teme (pregledni rad) ili Materijali i metode istraživanja (istraživački rad)",
+     "Rezultati",
+     "Rasprava",
+     "Zaključak",
+     "Literatura",
+     "Prilozi",
+     "Životopis"
+    ],
     "writing": {
      "keywords": {
       "min": 2,
@@ -21716,6 +22524,16 @@
     }
    ],
    "draft": {
+    "citation": "custom",
+    "sections": [
+     "naslovna stranica",
+     "sadrzaj",
+     "uvod",
+     "razrada teme",
+     "zakljucak",
+     "literatura",
+     "popis priloga"
+    ],
     "writing": {
      "captions": {
       "table": "above",
@@ -21779,6 +22597,20 @@
     }
    ],
    "draft": {
+    "sections": [
+     "naslov",
+     "ime i prezime autora",
+     "naziv visokog ucilista",
+     "sadrzaj",
+     "sazetak",
+     "prijevod sazetka na engleski jezik",
+     "uvod",
+     "razrada teme",
+     "slucajevi iz prakse",
+     "zakljucak",
+     "literatura",
+     "popisi ilustracija"
+    ],
     "writing": {
      "accessDate": true,
      "displaySources": true,
@@ -21888,6 +22720,20 @@
    ],
    "draft": {
     "pageMin": 40,
+    "sections": [
+     "naslov",
+     "ime i prezime autora",
+     "naziv visokog ucilista",
+     "sadrzaj",
+     "sazetak",
+     "prijevod sazetka na engleski jezik",
+     "uvod",
+     "razrada teme",
+     "slucajevi iz prakse",
+     "zakljucak",
+     "literatura",
+     "popisi ilustracija"
+    ],
     "writing": {
      "keywords": {
       "max": 5
@@ -22032,6 +22878,16 @@
     }
    ],
    "draft": {
+    "sections": [
+     "obrazac sa zadatkom",
+     "izjava",
+     "sazetak",
+     "summary",
+     "sadrzaj",
+     "popis slika",
+     "popis tablica",
+     "popis oznaka"
+    ],
     "writing": {
      "keywords": {
       "min": 3,
@@ -22076,6 +22932,20 @@
     }
    ],
    "draft": {
+    "sections": [
+     "obrazac sa zadatkom",
+     "izjava",
+     "sazetak",
+     "summary",
+     "sadrzaj",
+     "popis slika",
+     "popis tablica",
+     "popis oznaka",
+     "uvod",
+     "teoretske osnove",
+     "razrada zadatka - prakticni dio",
+     "analiza rezultata"
+    ],
     "writing": {
      "keywords": {
       "min": 3,

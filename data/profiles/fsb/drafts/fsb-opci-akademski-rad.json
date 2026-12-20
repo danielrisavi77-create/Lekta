@@ -190,6 +190,26 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: zahtjev proizlazi iz primjera navoda internetske stranice, ne iz zasebne odredbe."
+    },
+    {
+      "ruleId": "fsb-opci-akademski-rad--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "uvod",
+        "zakljucak",
+        "literatura"
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi rada",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "fsb-upute-radovi-2020",
+      "sourcePage": "odjeljak Način pisanja",
+      "quote": "Svaki rad započinje uvodom, a završava zaključkom i pregledom literature, te eventualno prilogom",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. 'Pregled literature' upisan kao literatura; prilog je 'eventualno'."
     }
   ]
 }

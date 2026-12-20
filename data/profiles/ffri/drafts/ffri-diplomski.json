@@ -190,6 +190,37 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "ffri-diplomski--required-sections",
+      "scope": "whole",
+      "modality": "obligation",
+      "modalitySource": "agent-read",
+      "checkId": "required-sections",
+      "value": [
+        "Naslovna stranica",
+        "Unutarnja naslovna stranica",
+        "Izjava o autorstvu",
+        "Sadržaj",
+        "Sažetak i ključne riječi",
+        "Uvod",
+        "Glavni dio",
+        "Zaključak",
+        "Popis literature"
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi rada",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "ffri-pravilnik-diplomski-2023",
+      "sourcePage": "Članak 13., stavak 1.",
+      "quote": "Diplomski rad treba sadržavati sljedeće formalne elemente i sadržajne cjeline:",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
     }
   ],
   "generatedAt": "2026-07-02"

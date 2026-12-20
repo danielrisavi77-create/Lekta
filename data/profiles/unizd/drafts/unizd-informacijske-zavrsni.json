@@ -156,6 +156,29 @@
       "scored": false,
       "verifiedBy": null,
       "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet doslovno: \"potrebno je navesti\"."
+    },
+    {
+      "ruleId": "unizd-informacijske-zavrsni--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Uvod",
+        "Glavni dio",
+        "Zaključak",
+        "Popis literature",
+        "Naslov, sažetak rada i ključne riječi na engleskom jeziku",
+        "Prilozi"
+      ],
+      "category": "structure",
+      "label": "Obvezni dijelovi završnog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unizd-informacijske-upute-2020-zavrsni",
+      "sourcePage": "1.3 Upute za pisanje i oblikovanje završnog rada, točka 6",
+      "quote": "Završni rad mora sadržavati sve elemente znanstvenog i stručnog rada:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je uvodni redak popisa; stavke su u zasebnim recima i citat ih ne pokriva. Uz popis izvor traži i korice, naslovnicu, Izjavu o akademskoj čestitosti, sadržaj te sažetak i ključne riječi na hrvatskom (točke 1 do 5), koji nisu u vrijednosti. Prilozi su u izvoru uvedeni s \"npr.\"; za istraživački rad izvor dodaje Cilj i svrhu istraživanja, Metode, Rezultate i Raspravu."
     }
   ]
 }

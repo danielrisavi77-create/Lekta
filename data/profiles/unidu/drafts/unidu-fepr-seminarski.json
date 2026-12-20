@@ -155,6 +155,27 @@
       "verifiedBy": null,
       "reviewedBy": null,
       "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Isti odlomak kaze da je razrada na 4. razinu najcesce nepotrebna na radovima preddiplomske i diplomske razine, ali se uz dogovor s mentorom smije koristiti."
+    },
+    {
+      "ruleId": "unidu-fepr-seminarski--citation-style",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "mechanical",
+      "checkId": "citation-style",
+      "value": "ieee",
+      "category": "citation",
+      "label": "Stil citiranja (IEEE)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "unidu-fepr-predlozak-ocjenski-2024",
+      "sourcePage": "PDF str. 9, odjeljak 2.1.1 Citiranje i referenciranje",
+      "quote": "Na kraju rada u poglavlju s popisom literature trebaju se navesti svi citirani izvori prema redosljedu citiranja u tekstu rada, korištenjem pravila IEEE sustava referenciranja [1].",
+      "status": "draft",
+      "scored": false,
+      "lastVerified": null,
+      "verifiedBy": null,
+      "reviewedBy": null,
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika; izvor imenuje IEEE; kanonski token ieee."
     }
   ]
 }
