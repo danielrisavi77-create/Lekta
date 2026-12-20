@@ -156,7 +156,10 @@
     {
       "ruleId": "ktfst-diplomski--abstract-length",
       "checkId": "abstract-length",
-      "value": {"hrMaxChars": 1800, "bilingual": true},
+      "value": {
+        "hrMaxChars": 1800,
+        "bilingual": true
+      },
       "category": "scope",
       "label": "Najveća duljina sažetka (znakovi s razmacima)",
       "machineCheckable": true,
@@ -164,15 +167,24 @@
       "sourceId": "ktf-prilog4-diplomski",
       "sourcePage": "Temeljna dokumentacijska kartica",
       "quote": "Sažetak: (do 1800 znakova uključujući razmake)",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; granica je navedena na kartici (HR \"do 1800 znakova uključujući razmake\", EN \"max. 1800 characters with spaces\"); ne odnosi se izričito na sažetak u tijelu rada"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; granica je navedena na kartici (HR \"do 1800 znakova uključujući razmake\", EN \"max. 1800 characters with spaces\"); ne odnosi se izričito na sažetak u tijelu rada Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "356334c6e4a9d935e7ae6980d1d0a4976751061fff597f02bb8aa9bdd257e4fa",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ktfst-diplomski--keywords",
       "checkId": "keywords",
-      "value": {"min": 3, "max": 6},
+      "value": {
+        "min": 3,
+        "max": 6
+      },
       "category": "scope",
       "label": "Broj ključnih riječi",
       "machineCheckable": true,
@@ -180,10 +192,16 @@
       "sourceId": "ktf-prilog4-diplomski",
       "sourcePage": "Sažetak (predložak)",
       "quote": "Ključne riječi: (3-6 riječi)",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "356334c6e4a9d935e7ae6980d1d0a4976751061fff597f02bb8aa9bdd257e4fa",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

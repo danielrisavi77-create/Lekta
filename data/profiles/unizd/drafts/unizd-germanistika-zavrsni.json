@@ -170,7 +170,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; izvor: broji se od Uvoda do kraja rada, u pravilu 1.800 znakova po stranici"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; izvor: broji se od Uvoda do kraja rada, u pravilu 1.800 znakova po stranici Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-germanistika-zavrsni--access-date",
@@ -186,7 +186,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-germanistika-zavrsni--required-sections",
@@ -214,7 +214,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; citat pokriva samo uvodni redak popisa, ne sve stavke; izostavljeni Prilozi (ako postoje)"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; citat pokriva samo uvodni redak popisa, ne sve stavke; izostavljeni Prilozi (ako postoje) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     }
   ]
 }

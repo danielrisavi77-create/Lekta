@@ -150,7 +150,12 @@
     {
       "ruleId": "efos-opci-akademski-rad--element-caption-rules",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above", "figure": "below"}},
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
       "category": "format",
       "label": "Položaj naslova tablice i slike",
       "machineCheckable": true,
@@ -158,10 +163,16 @@
       "sourceId": "efos-upute-studentski-2023",
       "sourcePage": "Opće upute za oblikovanje rada",
       "quote": "Broj i kratak opis stavlja se iznad tablice, a ispod slike i grafikona.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "1f107aa41b7ada99964f2163c486a0e455d15c3059ce4fbeb6b8392a5b2f4493",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "efos-opci-akademski-rad--quote-locator",
@@ -174,10 +185,16 @@
       "sourceId": "efos-upute-studentski-2023",
       "sourcePage": "Stil citiranja, parafraziranja, interpretiranja i navođenja literature",
       "quote": "Pri tome je bitno preuzeti tekst ili izgovorene riječi označiti navodnim znakovima kako bi se jasno izdvojili od autorova teksta i navesti stranicu s koje je preuzet citat.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; odnosi se na doslovni citat; za parafrazu izvor kaže \"po mogućnosti stranica(e)\""
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; odnosi se na doslovni citat; za parafrazu izvor kaže \"po mogućnosti stranica(e)\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "body",
+      "verifiedHash": "1f107aa41b7ada99964f2163c486a0e455d15c3059ce4fbeb6b8392a5b2f4493",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

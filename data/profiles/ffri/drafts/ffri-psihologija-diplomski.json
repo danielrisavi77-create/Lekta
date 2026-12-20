@@ -228,8 +228,8 @@
     {
       "ruleId": "ffri-psihologija-diplomski--citation-style",
       "scope": "whole",
-      "modality": "directive",
-      "modalitySource": "agent-read",
+      "modality": "recommendation",
+      "modalitySource": "human",
       "checkId": "citation-style",
       "value": "apa7",
       "category": "citation",
@@ -239,18 +239,20 @@
       "sourceId": "ffri-psihologija-brosura-2022",
       "sourcePage": "str. 10, odjeljak 6.3.5 Literatura",
       "quote": "popisuje u skladu sa standardom navođenja literature u znanstvenim radovima (vidi APA priručnik i časopis Psihologijske teme)",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-20",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika; izvor imenuje APA bez izdanja; TUMACENJE kao apa7 (isti postupak kao 2026-08-30)."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; izvor imenuje APA bez izdanja; TUMACENJE kao apa7 (isti postupak kao 2026-08-30). Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "verifiedHash": "e65363cbefec01e79e410e053d952e8856b4c739559f0e7954a5037c1e2c204d",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ffri-psihologija-diplomski--required-sections",
       "scope": "whole",
-      "modality": "obligation",
-      "modalitySource": "agent-read",
+      "modality": "directive",
+      "modalitySource": "human",
       "checkId": "required-sections",
       "value": [
         "Izjava o autorstvu",
@@ -266,12 +268,14 @@
       "sourceId": "ffri-psihologija-brosura-2022",
       "sourcePage": "str. 10, odjeljak 6.3 Dijelovi rada",
       "quote": "Dijelovi rada su ovim redom:",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-20",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "verifiedHash": "e65363cbefec01e79e410e053d952e8856b4c739559f0e7954a5037c1e2c204d",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

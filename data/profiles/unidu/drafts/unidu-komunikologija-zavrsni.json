@@ -179,9 +179,6 @@
     },
     {
       "ruleId": "unidu-komunikologija-zavrsni--page-count",
-      "modality": "directive",
-      "scope": "whole",
-      "modalitySource": "mechanical",
       "checkId": "page-count",
       "value": {
         "min": 15,
@@ -196,10 +193,9 @@
       "quote": "Ovisno o temi, preporuča se obim od 15 do 20 stranica teksta",
       "status": "draft",
       "scored": false,
-      "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Izvor kaze 'preporuca se' (preporuka, ne imperativ): modalitet i authority mora odrediti covjek. Dokument se zove Upute za izradu projekta prijediplomskog studija (bakalaureatski rad), ne izricito 'zavrsni rad'."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Izvor kaze 'preporuca se' (preporuka, ne imperativ): modalitet i authority mora odrediti covjek. Dokument se zove Upute za izradu projekta prijediplomskog studija (bakalaureatski rad), ne izricito 'zavrsni rad'. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unidu-komunikologija-zavrsni--required-sections",

@@ -143,10 +143,16 @@
       "sourceId": "pmfst-upute-diplomski",
       "sourcePage": "točka 5. Temeljna dokumentacijska kartica",
       "quote": "Sažetak se piše u jednom odlomku i ne smije biti duži od 150 riječi.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: engleska kartica (točka 6) ima \"isti podatci\" kao hrvatska, pa vrijedi i za engleski sažetak)"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (TUMACENJE: engleska kartica (točka 6) ima \"isti podatci\" kao hrvatska, pa vrijedi i za engleski sažetak) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "85445a5da9944d5e6dfbd3a988b8465b29630bbea97ed02d1395539b21911957",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pmfst-diplomski--keywords",
@@ -161,10 +167,16 @@
       "sourceId": "pmfst-upute-diplomski",
       "sourcePage": "Prilog 2. Temeljna dokumentacijska kartica",
       "quote": "Ključne riječi: ( do 7)",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvor navodi granicu samo u predlošku kartice (Prilog 2))"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvor navodi granicu samo u predlošku kartice (Prilog 2)) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "85445a5da9944d5e6dfbd3a988b8465b29630bbea97ed02d1395539b21911957",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pmfst-diplomski--element-caption-rules",
@@ -182,10 +194,16 @@
       "sourceId": "pmfst-upute-diplomski",
       "sourcePage": "točka 3. Rezultati",
       "quote": "Opis slike (podrazumijeva: slike, fotografije, sheme, grafikoni, histogrami, dijagrami) piše se ispod slike (Prilog 4), a opis tablice iznad tablice (Prilog 4).",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "85445a5da9944d5e6dfbd3a988b8465b29630bbea97ed02d1395539b21911957",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pmfst-diplomski--element-sources",
@@ -198,10 +216,16 @@
       "sourceId": "pmfst-upute-diplomski",
       "sourcePage": "točka 3. Rezultati",
       "quote": "Ako ilustracija nije izvoran doprinos autora obavezno je navođenje izvora odnosno autora od kojeg je preuzeta.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvor se navodi neposredno ispod ilustracije; vrijedi za ilustracije koje nisu izvoran doprinos autora)"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvor se navodi neposredno ispod ilustracije; vrijedi za ilustracije koje nisu izvoran doprinos autora) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "85445a5da9944d5e6dfbd3a988b8465b29630bbea97ed02d1395539b21911957",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pmfst-diplomski--access-date",
@@ -214,10 +238,16 @@
       "sourceId": "pmfst-upute-diplomski",
       "sourcePage": "Primjeri citiranja u popisu literature, Mrežna stranica",
       "quote": "Naslov cijele stranice. Adresa stranice. Datum pristupa.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "85445a5da9944d5e6dfbd3a988b8465b29630bbea97ed02d1395539b21911957",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

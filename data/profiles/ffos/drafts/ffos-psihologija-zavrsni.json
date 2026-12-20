@@ -183,7 +183,7 @@
       "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. PROTURJECJE: odsjecne upute 2014 (ffos-psihologija-zavrsni-2014) stavljaju opis i slike iznad slike; vidi izvještaj, nije razriješeno."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. PROTURJECJE: odsjecne upute 2014 (ffos-psihologija-zavrsni-2014) stavljaju opis i slike iznad slike; vidi izvještaj, nije razriješeno. Provjera 2026-12-20: ostaje nacrt (Isti pravilnik vrijedi za Psihologiju, ali stariji odsječni dokument (2014) stavlja opis iznad slike: proturječje u izvorima nije razriješeno.)."
     },
     {
       "ruleId": "ffos-psihologija-zavrsni--citation-style",
@@ -204,7 +204,7 @@
       "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Dokument iz 2014.; Pravilnik 2025 stil prepušta struci odnosno mentoru (nije izravno proturječje), ali je izdanje APA staro; izvor navodi APA 6. izdanje; motor nema token za APA 6, TUMACENJE kao apa7 jer dijele autor-godina oblik u tekstu; vlasnik odlucuje."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Dokument iz 2014.; Pravilnik 2025 stil prepušta struci odnosno mentoru (nije izravno proturječje), ali je izdanje APA staro; izvor navodi APA 6. izdanje; motor nema token za APA 6, TUMACENJE kao apa7 jer dijele autor-godina oblik u tekstu; vlasnik odlucuje. Provjera 2026-12-20: ostaje nacrt (Izvor navodi APA 6. izdanje, a vrijednost je apa7; izdanje se ne podudara, a Pravilnik 2025 stil prepušta struci ili mentoru.)."
     },
     {
       "ruleId": "ffos-psihologija-zavrsni--required-sections",
@@ -236,7 +236,7 @@
       "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Pravilnik je fakultetski akt koji vrijedi i za Psihologiju (Prilog 5); odsjecni popis cjelina (2014) se razlikuje, vidi izvještaj. Citat je uvodna rečenica popisa; prilozi su uvjetni."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Pravilnik je fakultetski akt koji vrijedi i za Psihologiju (Prilog 5); odsjecni popis cjelina (2014) se razlikuje, vidi izvještaj. Citat je uvodna rečenica popisa; prilozi su uvjetni. Provjera 2026-12-20: ostaje nacrt (Odsječni popis cjelina za Psihologiju (2014) razlikuje se od popisa u Pravilniku 2025, proturječje nije razriješeno.)."
     }
   ]
 }

@@ -145,10 +145,15 @@
       "sourceId": "medri-naputak-psihijatrija-2021",
       "sourcePage": "3. Sažetak",
       "quote": "Slijede strukturirani Sažetak rada na hrvatskom jeziku (jedna stranica teksta, uobičajeno 200-250 riječi)",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet doslovno: 'uobičajeno 200-250 riječi'. Granica je navedena samo za hrvatski sažetak."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Modalitet doslovno: 'uobičajeno 200-250 riječi'. Granica je navedena samo za hrvatski sažetak. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "verifiedHash": "1d09be4d6e0b5127db5a354590225be959ed45d3f7f01c2a668796cd81f1aafc",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "medri-psihijatrija-specijalisticki--element-caption-rules",
@@ -167,15 +172,19 @@
       "sourceId": "medri-naputak-psihijatrija-2021",
       "sourcePage": "5. Prilozi",
       "quote": "Naslovi slika nalaze se uvijek ispod tijela slika, a naslovi tablica nalaze se uvijek iznad tijela tablice.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "verifiedHash": "1d09be4d6e0b5127db5a354590225be959ed45d3f7f01c2a668796cd81f1aafc",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "medri-psihijatrija-specijalisticki--citation-style",
       "checkId": "citation-style",
-      "scope": "whole",
       "value": "vancouver",
       "category": "citation",
       "label": "Stil citiranja (Vancouver)",
@@ -187,7 +196,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze 'Vankuverski način', upisan najbliži token vancouver."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. TUMACENJE: izvor kaze 'Vankuverski način', upisan najbliži token vancouver. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer motor danas koristi korisnikov odabir stila; promjenu stila odobrava vlasnik."
     }
   ]
 }

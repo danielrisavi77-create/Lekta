@@ -181,12 +181,16 @@
       "sourceId": "ffri-povum-upute-diplomski",
       "sourcePage": "str. 14 dokumenta (snimka str. 2), odjeljak Izgled diplomskog rada, parametri OPU",
       "quote": "OPU utvrđuje opseg i duljinu diplomskog rada s minimalno 50, a maksimalno 100 stranica teksta",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-20",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "verifiedHash": "50c1ac2c1e8211bc91f6e7a29db4860031eb07c7bcab5775104d78294fbd0a3d",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

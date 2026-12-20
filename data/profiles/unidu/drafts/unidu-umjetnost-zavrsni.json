@@ -174,13 +174,10 @@
       "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Izvor kaze 'temelji se na' (nastavni materijal), ne imperativ; modalitet mora odrediti covjek. Popis literature u istom dokumentu koristi oblik s godinom u zagradi (npr. Wouters 2005a), vidi izvjestaj; izvor kaze fusnotni stil citiranja; TUMACENJE kao chicago-notes; vlasnik odlucuje."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Izvor kaze 'temelji se na' (nastavni materijal), ne imperativ; modalitet mora odrediti covjek. Popis literature u istom dokumentu koristi oblik s godinom u zagradi (npr. Wouters 2005a), vidi izvjestaj; izvor kaze fusnotni stil citiranja; TUMACENJE kao chicago-notes; vlasnik odlucuje. Provjera 2026-12-20: ostaje nacrt (Izvor samo opisuje fusnotni stil bez imena stila (Chicago se ne spominje), pa je naziv tumačenje.)."
     },
     {
       "ruleId": "unidu-umjetnost-zavrsni--element-caption-figure",
-      "modality": "directive",
-      "scope": "whole",
-      "modalitySource": "mechanical",
       "checkId": "element-caption-rules",
       "value": {
         "captionPosition": {
@@ -196,16 +193,12 @@
       "quote": "Redni broj i opis piše se ispod svake slike",
       "status": "draft",
       "scored": false,
-      "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Odvojen unos od tablice (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Odvojen unos od tablice (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unidu-umjetnost-zavrsni--element-caption-table",
-      "modality": "directive",
-      "scope": "whole",
-      "modalitySource": "mechanical",
       "checkId": "element-caption-rules",
       "value": {
         "captionPosition": {
@@ -221,16 +214,12 @@
       "quote": "Svaka tablica u radu treba biti numerirana i opisana, što se piše iznad tablice",
       "status": "draft",
       "scored": false,
-      "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Odvojen unos od slike (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Odvojen unos od slike (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unidu-umjetnost-zavrsni--required-sections",
-      "modality": "directive",
-      "scope": "whole",
-      "modalitySource": "mechanical",
       "checkId": "required-sections",
       "value": [
         {
@@ -287,10 +276,9 @@
       "quote": "Rad sadrži:",
       "status": "draft",
       "scored": false,
-      "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Popis u izvoru: sazetak i kljucne rijeci (na hrvatskom i engleskom jeziku), sadrzaj, uvod, izlaganje tematike i razrada teme, zakljucak, literatura, popis slika/tablica/grafikona, prilozi (ako ih ima). Izostavljeno: razrada teme (naslov nije fiksan), popis slika/tablica/grafikona i prilozi (izvor ne navodi uvjet za popis). Termini za engleski sazetak su pretpostavka za provjeru."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Popis u izvoru: sazetak i kljucne rijeci (na hrvatskom i engleskom jeziku), sadrzaj, uvod, izlaganje tematike i razrada teme, zakljucak, literatura, popis slika/tablica/grafikona, prilozi (ako ih ima). Izostavljeno: razrada teme (naslov nije fiksan), popis slika/tablica/grafikona i prilozi (izvor ne navodi uvjet za popis). Termini za engleski sazetak su pretpostavka za provjeru. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     }
   ]
 }

@@ -151,10 +151,9 @@
       "quote": "Pojedini dijelovi rada navode se u Sadržaju i izlažu u radu po poglavljima (1, 2, 3 itd.) i podpoglavljima (1.1., 1.2., 1.1.1. itd.).",
       "status": "draft",
       "scored": false,
-      "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unizd-arheologija-zavrsni--required-sections",
@@ -174,10 +173,9 @@
       "quote": "Uvod: objašnjenje teme i prezentacija njene građe uz isticanje cilja rada",
       "status": "draft",
       "scored": false,
-      "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     }
   ]
 }

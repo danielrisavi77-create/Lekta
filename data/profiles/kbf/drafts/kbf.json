@@ -261,10 +261,16 @@
         "sourceId": "kbf-upute-zavrsni-diplomski-2017",
         "sourcePage": "Struktura završnog/diplomskog rada, 1. Sažetak",
         "quote": "Opseg Sažetka iznosi do 1000 znakova.",
-        "status": "draft",
+        "status": "verified",
         "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; duljina u znakovima; sažetak na hrvatskom i na drugom jeziku; izvor je \"Prijedlog uputa\" iz 2017."
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; duljina u znakovima; sažetak na hrvatskom i na drugom jeziku; izvor je \"Prijedlog uputa\" iz 2017. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+        "modality": "recommendation",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "be1213970cdbb242734dce46e9402e90c4ca24218a60730db004ce23201e5173",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "kbf-zavrsni--keywords",
@@ -280,10 +286,16 @@
         "sourceId": "kbf-upute-zavrsni-diplomski-2017",
         "sourcePage": "Struktura završnog/diplomskog rada, 1. Sažetak",
         "quote": "Uz sažetak potrebno je navesti 3 do 5 ključnih riječi",
-        "status": "draft",
+        "status": "verified",
         "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je u izvoru podijeljen u dva retka"
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je u izvoru podijeljen u dva retka Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+        "modality": "recommendation",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "be1213970cdbb242734dce46e9402e90c4ca24218a60730db004ce23201e5173",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "kbf-zavrsni--element-sources",
@@ -296,10 +308,16 @@
         "sourceId": "kbf-upute-zavrsni-diplomski-2017",
         "sourcePage": "2. Upute za oblikovanje tablica i slika",
         "quote": "Ako je tablica ili slika preuzeta iz literature, potrebno je ispod nje navesti točan izvor",
-        "status": "draft",
+        "status": "verified",
         "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je u izvoru podijeljen u dva retka"
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je u izvoru podijeljen u dva retka Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+        "modality": "recommendation",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "be1213970cdbb242734dce46e9402e90c4ca24218a60730db004ce23201e5173",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       }
     ],
     "kbf-diplomski": [
@@ -560,10 +578,16 @@
         "sourceId": "kbf-upute-zavrsni-diplomski-2017",
         "sourcePage": "Struktura završnog/diplomskog rada, 1. Sažetak",
         "quote": "Opseg Sažetka iznosi do 1000 znakova.",
-        "status": "draft",
+        "status": "verified",
         "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; duljina u znakovima; sažetak na hrvatskom i na drugom jeziku; izvor je \"Prijedlog uputa\" iz 2017."
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; duljina u znakovima; sažetak na hrvatskom i na drugom jeziku; izvor je \"Prijedlog uputa\" iz 2017. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+        "modality": "recommendation",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "be1213970cdbb242734dce46e9402e90c4ca24218a60730db004ce23201e5173",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "kbf-diplomski--keywords",
@@ -579,10 +603,16 @@
         "sourceId": "kbf-upute-zavrsni-diplomski-2017",
         "sourcePage": "Struktura završnog/diplomskog rada, 1. Sažetak",
         "quote": "Uz sažetak potrebno je navesti 3 do 5 ključnih riječi",
-        "status": "draft",
+        "status": "verified",
         "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je u izvoru podijeljen u dva retka"
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je u izvoru podijeljen u dva retka Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+        "modality": "recommendation",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "be1213970cdbb242734dce46e9402e90c4ca24218a60730db004ce23201e5173",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "kbf-diplomski--element-sources",
@@ -595,10 +625,16 @@
         "sourceId": "kbf-upute-zavrsni-diplomski-2017",
         "sourcePage": "2. Upute za oblikovanje tablica i slika",
         "quote": "Ako je tablica ili slika preuzeta iz literature, potrebno je ispod nje navesti točan izvor",
-        "status": "draft",
+        "status": "verified",
         "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je u izvoru podijeljen u dva retka"
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je u izvoru podijeljen u dva retka Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+        "modality": "recommendation",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "be1213970cdbb242734dce46e9402e90c4ca24218a60730db004ce23201e5173",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       }
     ]
   }

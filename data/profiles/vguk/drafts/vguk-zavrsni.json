@@ -152,10 +152,127 @@
       "lastVerified": "2026-07-27",
       "confirmedVia": "ai-1pass-batch"
     },
-    {"ruleId": "vguk-zavrsni--keywords", "checkId": "keywords", "value": {"min": 3}, "category": "scope", "label": "Najmanji broj ključnih riječi", "machineCheckable": true, "authority": "general", "sourceId": "vguk-smjernice-2026", "sourcePage": "Sažetak", "quote": "najmanje tri ključne riječi koje opisuju", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"},
-    {"ruleId": "vguk-zavrsni--element-caption-rules-table", "checkId": "element-caption-rules", "value": {"captionPosition": {"table": "above"}}, "category": "format", "label": "Položaj opisa tablice", "machineCheckable": true, "authority": "general", "sourceId": "vguk-smjernice-2026", "sourcePage": "Tablice, grafikoni, slike, sheme", "quote": "TABLICE - REDNI BROJ I NASLOV iznad tablice", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; ruleId sufiks -table: opis slike je u zasebnom retku izvora"},
-    {"ruleId": "vguk-zavrsni--element-caption-rules-figure", "checkId": "element-caption-rules", "value": {"captionPosition": {"figure": "below"}}, "category": "format", "label": "Položaj opisa slike", "machineCheckable": true, "authority": "general", "sourceId": "vguk-smjernice-2026", "sourcePage": "Tablice, grafikoni, slike, sheme", "quote": "SLIKE, SHEME I GRAFIKONI - REDNI BROJ I NASLOV ispod slike, sheme ili grafikona, kao i izvor.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; ruleId sufiks -figure"},
-    {"ruleId": "vguk-zavrsni--element-sources", "checkId": "element-sources", "value": true, "category": "format", "label": "Izvor uz tablice, grafikone, slike i sheme", "machineCheckable": true, "authority": "general", "sourceId": "vguk-smjernice-2026", "sourcePage": "Tablice, grafikoni, slike, sheme", "quote": "mora biti naveden izvor tablice,", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor se ne navodi za rezultate vlastitog istraživanja; citat se u izvoru nastavlja 'grafikona, slike i shema'; tekst izvora je u stupcima"},
-    {"ruleId": "vguk-zavrsni--page-count", "checkId": "page-count", "value": {"min": 25}, "category": "scope", "label": "Najmanji opseg završnog rada (25 stranica)", "machineCheckable": true, "authority": "general", "sourceId": "vguk-smjernice-2026", "sourcePage": "Tehničke upute", "quote": "Završni rad bi trebao imati minimalno 25 stranica.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: bi trebao imati"}
+    {
+      "ruleId": "vguk-zavrsni--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3
+      },
+      "category": "scope",
+      "label": "Najmanji broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vguk-smjernice-2026",
+      "sourcePage": "Sažetak",
+      "quote": "najmanje tri ključne riječi koje opisuju",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "f9c219728ec92f68199a5973d33d9730451bab3e7db9e1b5ff4b89f3ee735b34",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
+      "ruleId": "vguk-zavrsni--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Položaj opisa tablice",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vguk-smjernice-2026",
+      "sourcePage": "Tablice, grafikoni, slike, sheme",
+      "quote": "TABLICE - REDNI BROJ I NASLOV iznad tablice",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; ruleId sufiks -table: opis slike je u zasebnom retku izvora Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "f9c219728ec92f68199a5973d33d9730451bab3e7db9e1b5ff4b89f3ee735b34",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
+      "ruleId": "vguk-zavrsni--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj opisa slike",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vguk-smjernice-2026",
+      "sourcePage": "Tablice, grafikoni, slike, sheme",
+      "quote": "SLIKE, SHEME I GRAFIKONI - REDNI BROJ I NASLOV ispod slike, sheme ili grafikona, kao i izvor.",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; ruleId sufiks -figure Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "f9c219728ec92f68199a5973d33d9730451bab3e7db9e1b5ff4b89f3ee735b34",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
+      "ruleId": "vguk-zavrsni--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz tablice, grafikone, slike i sheme",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vguk-smjernice-2026",
+      "sourcePage": "Tablice, grafikoni, slike, sheme",
+      "quote": "mora biti naveden izvor tablice,",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor se ne navodi za rezultate vlastitog istraživanja; citat se u izvoru nastavlja 'grafikona, slike i shema'; tekst izvora je u stupcima Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "f9c219728ec92f68199a5973d33d9730451bab3e7db9e1b5ff4b89f3ee735b34",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
+      "ruleId": "vguk-zavrsni--page-count",
+      "checkId": "page-count",
+      "value": {
+        "min": 25
+      },
+      "category": "scope",
+      "label": "Najmanji opseg završnog rada (25 stranica)",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vguk-smjernice-2026",
+      "sourcePage": "Tehničke upute",
+      "quote": "Završni rad bi trebao imati minimalno 25 stranica.",
+      "status": "verified",
+      "scored": false,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet: bi trebao imati Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "f9c219728ec92f68199a5973d33d9730451bab3e7db9e1b5ff4b89f3ee735b34",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
+    }
   ]
 }

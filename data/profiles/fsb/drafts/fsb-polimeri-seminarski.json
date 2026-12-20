@@ -168,10 +168,16 @@
       "sourceId": "fsb-upute-radovi-2021",
       "sourcePage": "PDF str. 3",
       "quote": "Naziv tablice piše se iznad tablice.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "a7845943261f7f6fbc9d303c6da0ded25e8b3599ff1e06ff99e7c5b126fda4a7",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fsb-polimeri-seminarski--element-caption-rules-figure",
@@ -188,10 +194,16 @@
       "sourceId": "fsb-upute-radovi-2021",
       "sourcePage": "PDF str. 3",
       "quote": "Slike treba centrirati, naziv slike piše se ispod slike.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "a7845943261f7f6fbc9d303c6da0ded25e8b3599ff1e06ff99e7c5b126fda4a7",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fsb-polimeri-seminarski--element-sources",
@@ -204,10 +216,16 @@
       "sourceId": "fsb-upute-radovi-2021",
       "sourcePage": "PDF str. 3",
       "quote": "Svaka tablica u natpisu mora imati naznačen literaturni navod iz kojega je preuzeta.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Isto za slike: 'Svaka slika u potpisu mora imati naznačen literaturni navod iz kojega je preuzeta.'"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Isto za slike: 'Svaka slika u potpisu mora imati naznačen literaturni navod iz kojega je preuzeta.' Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "a7845943261f7f6fbc9d303c6da0ded25e8b3599ff1e06ff99e7c5b126fda4a7",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fsb-polimeri-seminarski--access-date",
@@ -220,10 +238,16 @@
       "sourceId": "fsb-upute-radovi-2021",
       "sourcePage": "PDF str. 2",
       "quote": "(datum pristupa toj internet stranici)",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: zahtjev proizlazi iz primjera navoda internetske stranice ('6. 10. 2003. (datum pristupa toj internet stranici)'), ne iz zasebne odredbe."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. TUMACENJE: zahtjev proizlazi iz primjera navoda internetske stranice ('6. 10. 2003. (datum pristupa toj internet stranici)'), ne iz zasebne odredbe. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "a7845943261f7f6fbc9d303c6da0ded25e8b3599ff1e06ff99e7c5b126fda4a7",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fsb-polimeri-seminarski--required-sections",
@@ -240,10 +264,16 @@
       "sourceId": "fsb-upute-radovi-2021",
       "sourcePage": "PDF str. 1",
       "quote": "Svaki rad započinje uvodom, a završava zaključkom i pregledom literature, te eventualno prilogom",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. 'Pregled literature' upisan kao literatura; prilog je 'eventualno' pa nije u popisu."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. 'Pregled literature' upisan kao literatura; prilog je 'eventualno' pa nije u popisu. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "a7845943261f7f6fbc9d303c6da0ded25e8b3599ff1e06ff99e7c5b126fda4a7",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fsb-polimeri-seminarski--citation-style",
@@ -259,7 +289,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze brojcano navodenje u uglatim zagradama po redu pojavljivanja, stil nije imenovan pa custom (isti postupak kao u ostalim FSB unosima)."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze brojcano navodenje u uglatim zagradama po redu pojavljivanja, stil nije imenovan pa custom (isti postupak kao u ostalim FSB unosima). Provjera 2026-12-20: ostaje nacrt (Stil citiranja nije imenovan (brojevi u uglatoj zagradi), pa je custom samo opis.)."
     }
   ]
 }

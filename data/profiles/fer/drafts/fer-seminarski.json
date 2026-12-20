@@ -78,7 +78,12 @@
     {
       "ruleId": "fer-seminarski--element-caption-rules",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above", "figure": "below"}},
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
       "category": "format",
       "label": "Položaj opisa tablice i slike",
       "machineCheckable": true,
@@ -86,10 +91,16 @@
       "sourceId": "fer-seminar-upute",
       "sourcePage": null,
       "quote": "Opis tablice stavlja se iznad, a opis slike ispod nje.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); ne boduje se jer nema potvrdenog lokatora ili je obvezujuci izvor bez drugog para ociju.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "b17762314ba94f11003e994eb68ffd94b2facaaa38d93e34831c20ea25b9da15",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fer-seminarski--access-date",
@@ -102,10 +113,16 @@
       "sourceId": "fer-seminar-upute",
       "sourcePage": null,
       "quote": "potpuna http adresa, datum pristupa dokumentu.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "b17762314ba94f11003e994eb68ffd94b2facaaa38d93e34831c20ea25b9da15",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

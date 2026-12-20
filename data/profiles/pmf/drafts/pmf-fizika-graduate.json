@@ -207,10 +207,16 @@
       "sourceId": "pmf-phy-upute-diplomski-2014",
       "sourcePage": "odjeljak Formatiranje teksta",
       "quote": "Svaka slika, grafički prikaz i tablica treba imati redni broj i kratki opis. Opis se piše ispod.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; izvor navodi opis ispod slike, grafičkog prikaza i tablice"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; izvor navodi opis ispod slike, grafičkog prikaza i tablice Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "e7fc10240bac403404d760e3275708aaff546e123ef3625e4202bbc275e48683",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pmf-fizika-graduate--access-date",
@@ -223,10 +229,16 @@
       "sourceId": "pmf-phy-upute-diplomski-2014",
       "sourcePage": "Prilog br. 5, Pravila za citiranje literature",
       "quote": "Ako se citiraju online izdanja knjiga, zbornika, članaka iz časopisa ili dr. na kraju citata treba staviti potpuni URL i datum pristupa dokumentu.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "e7fc10240bac403404d760e3275708aaff546e123ef3625e4202bbc275e48683",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

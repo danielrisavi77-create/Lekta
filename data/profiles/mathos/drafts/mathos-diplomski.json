@@ -193,7 +193,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "mathos-diplomski--element-sources",
@@ -209,7 +209,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor traži citiranje samo za sliku ili strukturu preuzetu iz literature, ne za svaku sliku"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor traži citiranje samo za sliku ili strukturu preuzetu iz literature, ne za svaku sliku Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "mathos-diplomski--quote-locator",
@@ -225,7 +225,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet doslovno: \"korisno je\""
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet doslovno: \"korisno je\" Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     }
   ]
 }

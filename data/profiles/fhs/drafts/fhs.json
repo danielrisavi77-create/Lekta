@@ -256,10 +256,16 @@
         "sourceId": "fhs-upute-diplomski-2026",
         "sourcePage": "predložak stranice Sažetak",
         "quote": "[U opsegu od 200 do 250 riječi navesti cilj istraživanja, opis uzorka sudionika, mjerni",
-        "status": "draft",
+        "status": "verified",
         "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi raspon 200 - 250 riječi (donja granica nije upisana jer oblik nema min), u predlošku za empirijski rad; sažetak na jeziku rada i na engleskom"
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi raspon 200 - 250 riječi (donja granica nije upisana jer oblik nema min), u predlošku za empirijski rad; sažetak na jeziku rada i na engleskom Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+        "modality": "recommendation",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "8807628d8863819448f91e61efff4d58e41747bc3d2d5db98e0a5521b748e2a6",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "fhs-diplomski--keywords",
@@ -275,10 +281,16 @@
         "sourceId": "fhs-upute-diplomski-2026",
         "sourcePage": "predložak stranice Sažetak",
         "quote": "Ključne riječi: [3-5 najrelevantnijih pojmova vezanih uz temu diplomskoga rada]",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "8807628d8863819448f91e61efff4d58e41747bc3d2d5db98e0a5521b748e2a6",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "fhs-diplomski--element-caption-rules-table",
@@ -295,10 +307,16 @@
         "sourceId": "fhs-upute-diplomski-2026",
         "sourcePage": "Upute za tablično i grafičko prikazivanje, Tablice",
         "quote": "naslov tablice nalazi se iznad tablice",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; položaj naslova slike je u zasebnom odlomku izvora (unos --element-caption-rules-figure)"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; položaj naslova slike je u zasebnom odlomku izvora (unos --element-caption-rules-figure) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "8807628d8863819448f91e61efff4d58e41747bc3d2d5db98e0a5521b748e2a6",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "fhs-diplomski--element-caption-rules-figure",
@@ -315,10 +333,16 @@
         "sourceId": "fhs-upute-diplomski-2026",
         "sourcePage": "Upute za tablično i grafičko prikazivanje, Grafički prikazi",
         "quote": "Redni broj i naslov grafičkoga prikaza (slike) nalazi se ispod grafičkoga prikaza.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "8807628d8863819448f91e61efff4d58e41747bc3d2d5db98e0a5521b748e2a6",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "fhs-diplomski--quote-locator",
@@ -331,10 +355,16 @@
         "sourceId": "fhs-upute-diplomski-2026",
         "sourcePage": "Upute o citiranju, doslovni citat",
         "quote": "Ako se radi o doslovnom citatu, potrebno ga je staviti pod navodne znakove, i navesti stranu rada na kojoj se nalazi",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor traži stranicu uz doslovni citat, za parafrazu je navođenje stranice samo moguće"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor traži stranicu uz doslovni citat, za parafrazu je navođenje stranice samo moguće Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "body",
+        "verifiedHash": "8807628d8863819448f91e61efff4d58e41747bc3d2d5db98e0a5521b748e2a6",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       }
     ],
     "fhs-zavrsni": [

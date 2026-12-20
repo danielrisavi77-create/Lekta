@@ -188,7 +188,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "aspira-diplomski-en--keywords",
@@ -207,7 +207,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor u članku 15. proširuje odredbe o završnom radu na diplomski osim članka 6. st. 10."
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor u članku 15. proširuje odredbe o završnom radu na diplomski osim članka 6. st. 10. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "aspira-diplomski-en--abstract-length",
@@ -226,7 +226,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi i donju granicu 300 riječi (shema je ne podržava); TUMACENJE: izvor ne kaže odnosi li se opseg na svaki jezik; dvojezičnost iz članka 12. (\"Sažetak na hrvatskom i engleskom jeziku\"); primjena na diplomski rad prema članku 15."
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi i donju granicu 300 riječi (shema je ne podržava); TUMACENJE: izvor ne kaže odnosi li se opseg na svaki jezik; dvojezičnost iz članka 12. (\"Sažetak na hrvatskom i engleskom jeziku\"); primjena na diplomski rad prema članku 15. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "aspira-diplomski-en--element-caption-table",
@@ -246,7 +246,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "aspira-diplomski-en--element-caption-figure",
@@ -266,7 +266,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "aspira-diplomski-en--element-sources",
@@ -282,7 +282,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     }
   ]
 }

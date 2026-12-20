@@ -213,10 +213,16 @@
       "sourceId": "mvi-upute-pismeni-radovi-2025",
       "sourcePage": "Bibliografija, odjeljak o internetskim izvorima",
       "quote": "U slučaju da taj podatak nije naveden, potrebno je navesti kada je sadržaju zadnji put pristupljeno u toku pisanja rada.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Uvjetno: datum pristupa traži se kad nije naveden datum objave ili zadnjeg ažuriranja sadržaja. Upute vrijede za sve pismene radove Centra, ne razlikuju vrstu rada."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Uvjetno: datum pristupa traži se kad nije naveden datum objave ili zadnjeg ažuriranja sadržaja. Upute vrijede za sve pismene radove Centra, ne razlikuju vrstu rada. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "9a00bf590aa0e183368391942bf51d6433f9cf57a0a58387ad1d72af17b1a61e",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

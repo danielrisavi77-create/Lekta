@@ -252,7 +252,10 @@
       {
         "ruleId": "ffrz-diplomski--abstract-length",
         "checkId": "abstract-length",
-        "value": {"hrMax": 500, "bilingual": true},
+        "value": {
+          "hrMax": 500,
+          "bilingual": true
+        },
         "category": "scope",
         "label": "Najveća duljina sažetka (riječi)",
         "machineCheckable": true,
@@ -260,15 +263,24 @@
         "sourceId": "ffrz-oblikovanje-diplomski-2021",
         "sourcePage": "Upute za formalno oblikovanje diplomskoga rada, uvod",
         "quote": "sažetak do 500 riječi te ključne riječi na engleskom i hrvatskom, tj. jeziku različitom od onoga na kojemu je rad napisan",
-        "status": "draft",
+        "status": "verified",
         "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi i da je sažetak na jeziku rada i na drugom jeziku, ali granicu za engleski sažetak ne navodi posebno; drugdje \"Sažetak obuhvaća pola kartice teksta\""
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi i da je sažetak na jeziku rada i na drugom jeziku, ali granicu za engleski sažetak ne navodi posebno; drugdje \"Sažetak obuhvaća pola kartice teksta\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+        "modality": "recommendation",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "224b21163df97c8c9c5a11f9c39a3131f6809ffac2104c9014200bd6aa70d00d",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "ffrz-diplomski--keywords",
         "checkId": "keywords",
-        "value": {"min": 3, "max": 5},
+        "value": {
+          "min": 3,
+          "max": 5
+        },
         "category": "scope",
         "label": "Broj ključnih riječi",
         "machineCheckable": true,
@@ -276,15 +288,23 @@
         "sourceId": "ffrz-oblikovanje-diplomski-2021",
         "sourcePage": "Rad mora sadržavati, Sažetak",
         "quote": "Na kraju sažetka nalaze se ključne riječi (3-5) koje upućuju na sadržaj rada.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "224b21163df97c8c9c5a11f9c39a3131f6809ffac2104c9014200bd6aa70d00d",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "ffrz-diplomski--heading-rules",
         "checkId": "heading-rules",
-        "value": {"maxLevel": 3},
+        "value": {
+          "maxLevel": 3
+        },
         "category": "structure",
         "label": "Najveća dubina naslova",
         "machineCheckable": true,
@@ -292,15 +312,26 @@
         "sourceId": "ffrz-oblikovanje-diplomski-2021",
         "sourcePage": "Upute za formalno oblikovanje diplomskoga rada, uvod",
         "quote": "do najviše tri razine",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; cijela rečenica izvora: \"Tekst rada treba biti uređen u ubrojčana poglavlja i podpoglavlaj do najviše tri razine: 1.; 1.1; 1.1.1.\""
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; cijela rečenica izvora: \"Tekst rada treba biti uređen u ubrojčana poglavlja i podpoglavlaj do najviše tri razine: 1.; 1.1; 1.1.1.\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "heading",
+        "verifiedHash": "224b21163df97c8c9c5a11f9c39a3131f6809ffac2104c9014200bd6aa70d00d",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "ffrz-diplomski--element-caption-rules",
         "checkId": "element-caption-rules",
-        "value": {"captionPosition": {"table": "above", "figure": "below"}},
+        "value": {
+          "captionPosition": {
+            "table": "above",
+            "figure": "below"
+          }
+        },
         "category": "format",
         "label": "Položaj naslova tablice i slike",
         "machineCheckable": true,
@@ -308,10 +339,16 @@
         "sourceId": "ffrz-oblikovanje-diplomski-2021",
         "sourcePage": "Ilustracije (tablice i slike)",
         "quote": "Brojevi i naslovi tablica nalaze se uvijek iznad tablica. Brojevi i naslovi slika nalaze se uvijek ispod slika.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "224b21163df97c8c9c5a11f9c39a3131f6809ffac2104c9014200bd6aa70d00d",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "ffrz-diplomski--element-sources",
@@ -324,10 +361,16 @@
         "sourceId": "ffrz-oblikovanje-diplomski-2021",
         "sourcePage": "Ilustracije (tablice i slike)",
         "quote": "Ako ilustracija nije izvoran doprinos autora, obavezno je navesti izvor (ako je ilustracija već objavljena), odnosno autora od kojega je preuzeta (ako ilustracija još nije objavljena).",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; uvjetno: samo za ilustracije koje nisu autorov doprinos; izvor se navodi neposredno ispod ilustracije"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; uvjetno: samo za ilustracije koje nisu autorov doprinos; izvor se navodi neposredno ispod ilustracije Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "224b21163df97c8c9c5a11f9c39a3131f6809ffac2104c9014200bd6aa70d00d",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "ffrz-diplomski--access-date",
@@ -340,10 +383,16 @@
         "sourceId": "ffrz-oblikovanje-diplomski-2021",
         "sourcePage": "Popis literature",
         "quote": "Za internetske izvore potrebno je u popisu literature navesti DOI ili URL s datumom pristupa u zagradama.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "bibliography",
+        "verifiedHash": "224b21163df97c8c9c5a11f9c39a3131f6809ffac2104c9014200bd6aa70d00d",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "ffrz-diplomski--quote-locator",
@@ -356,10 +405,16 @@
         "sourceId": "ffrz-oblikovanje-diplomski-2021",
         "sourcePage": "Citiranje u tekstu",
         "quote": "Unutartekstna citatnica skraćeni je podatak o bibliografskoj jedinici u popisu literature, a sadržava: prezime (prvog) autora, godinu izdanja te stranicu ili sub voce u citiranom izvoru",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "body",
+        "verifiedHash": "224b21163df97c8c9c5a11f9c39a3131f6809ffac2104c9014200bd6aa70d00d",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       }
     ],
     "ffrz-bakalaureatski": [
@@ -614,7 +669,10 @@
       {
         "ruleId": "ffrz-bakalaureatski--abstract-length",
         "checkId": "abstract-length",
-        "value": {"hrMax": 500, "bilingual": true},
+        "value": {
+          "hrMax": 500,
+          "bilingual": true
+        },
         "category": "scope",
         "label": "Najveća duljina sažetka (riječi)",
         "machineCheckable": true,
@@ -622,15 +680,24 @@
         "sourceId": "ffrz-oblikovanje-bakalaureatski-2021",
         "sourcePage": "Upute za formalno oblikovanje bakalaureatskoga rada, uvod",
         "quote": "sažetak do 500 riječi te ključne riječi na engleskom i hrvatskom, tj. jeziku različitom od onoga na kojemu je rad napisan",
-        "status": "draft",
+        "status": "verified",
         "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi i da je sažetak na jeziku rada i na drugom jeziku, ali granicu za engleski sažetak ne navodi posebno; drugdje \"Sažetak obuhvaća pola kartice teksta\""
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi i da je sažetak na jeziku rada i na drugom jeziku, ali granicu za engleski sažetak ne navodi posebno; drugdje \"Sažetak obuhvaća pola kartice teksta\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+        "modality": "recommendation",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "4e0e81a72bdadd5bb0e216c423e3183f98c1b3c7b1fed921f85ed84d669786ea",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "ffrz-bakalaureatski--keywords",
         "checkId": "keywords",
-        "value": {"min": 3, "max": 5},
+        "value": {
+          "min": 3,
+          "max": 5
+        },
         "category": "scope",
         "label": "Broj ključnih riječi",
         "machineCheckable": true,
@@ -638,15 +705,23 @@
         "sourceId": "ffrz-oblikovanje-bakalaureatski-2021",
         "sourcePage": "Rad mora sadržavati, Sažetak",
         "quote": "Na kraju sažetka nalaze se ključne riječi (3-5) koje upućuju na sadržaj rada.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "4e0e81a72bdadd5bb0e216c423e3183f98c1b3c7b1fed921f85ed84d669786ea",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "ffrz-bakalaureatski--heading-rules",
         "checkId": "heading-rules",
-        "value": {"maxLevel": 3},
+        "value": {
+          "maxLevel": 3
+        },
         "category": "structure",
         "label": "Najveća dubina naslova",
         "machineCheckable": true,
@@ -654,15 +729,26 @@
         "sourceId": "ffrz-oblikovanje-bakalaureatski-2021",
         "sourcePage": "Upute za formalno oblikovanje bakalaureatskoga rada, uvod",
         "quote": "do najviše tri razine",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor: \"Tekst rada treba biti uređen u ubrojčana poglavlja i potpoglavlja do najviše tri razine: 1.; 1.1.; 1.1.1.\""
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor: \"Tekst rada treba biti uređen u ubrojčana poglavlja i potpoglavlja do najviše tri razine: 1.; 1.1.; 1.1.1.\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "heading",
+        "verifiedHash": "4e0e81a72bdadd5bb0e216c423e3183f98c1b3c7b1fed921f85ed84d669786ea",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "ffrz-bakalaureatski--element-caption-rules",
         "checkId": "element-caption-rules",
-        "value": {"captionPosition": {"table": "above", "figure": "below"}},
+        "value": {
+          "captionPosition": {
+            "table": "above",
+            "figure": "below"
+          }
+        },
         "category": "format",
         "label": "Položaj naslova tablice i slike",
         "machineCheckable": true,
@@ -670,10 +756,16 @@
         "sourceId": "ffrz-oblikovanje-bakalaureatski-2021",
         "sourcePage": "Ilustracije (tablice i slike)",
         "quote": "Brojevi i naslovi tablica nalaze se uvijek iznad tablica. Brojevi i naslovi slika nalaze se uvijek ispod slika.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "4e0e81a72bdadd5bb0e216c423e3183f98c1b3c7b1fed921f85ed84d669786ea",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "ffrz-bakalaureatski--element-sources",
@@ -686,10 +778,16 @@
         "sourceId": "ffrz-oblikovanje-bakalaureatski-2021",
         "sourcePage": "Ilustracije (tablice i slike)",
         "quote": "Ako ilustracija nije izvoran doprinos autora, obavezno je navesti izvor (ako je ilustracija već objavljena), odnosno autora od kojega je preuzeta (ako ilustracija još nije objavljena).",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; uvjetno: samo za ilustracije koje nisu autorov doprinos; izvor se navodi neposredno ispod ilustracije"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; uvjetno: samo za ilustracije koje nisu autorov doprinos; izvor se navodi neposredno ispod ilustracije Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "4e0e81a72bdadd5bb0e216c423e3183f98c1b3c7b1fed921f85ed84d669786ea",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "ffrz-bakalaureatski--access-date",
@@ -702,10 +800,16 @@
         "sourceId": "ffrz-oblikovanje-bakalaureatski-2021",
         "sourcePage": "Popis literature",
         "quote": "Za internetske izvore potrebno je u popisu literature navesti DOI ili URL s datumom pristupa u zagradama.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "bibliography",
+        "verifiedHash": "4e0e81a72bdadd5bb0e216c423e3183f98c1b3c7b1fed921f85ed84d669786ea",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "ffrz-bakalaureatski--quote-locator",
@@ -718,10 +822,16 @@
         "sourceId": "ffrz-oblikovanje-bakalaureatski-2021",
         "sourcePage": "Citiranje u tekstu",
         "quote": "Unutartekstna citatnica skraćeni je podatak o bibliografskoj jedinici u popisu literature, a sadržava: prezime (prvog) autora, godinu izdanja te stranicu ili sub voce u citiranom izvoru",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "body",
+        "verifiedHash": "4e0e81a72bdadd5bb0e216c423e3183f98c1b3c7b1fed921f85ed84d669786ea",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       }
     ]
   },

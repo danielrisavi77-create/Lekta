@@ -141,10 +141,15 @@
       "sourceId": "medri-naputak-diplomski-farmacija-2025",
       "sourcePage": "III. Tehničke upute, Sadržaj diplomskog rada",
       "quote": "Sažetak se nalazi iza zaključka i ukratko (na jednoj stranici, najviše 250 riječi) prikazuje najbitnije činjenice / rezultate diplomskog rada.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor navodi granicu samo za hrvatski sažetak; za Summary navodi samo da je prijevod sažetka."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvor navodi granicu samo za hrvatski sažetak; za Summary navodi samo da je prijevod sažetka. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "verifiedHash": "ea0173f92c1e687c8ce60f8867784639145672ba1b73050904f905a163b28801",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "medri-farmacija-diplomski--element-caption-rules",
@@ -163,10 +168,15 @@
       "sourceId": "medri-naputak-diplomski-farmacija-2025",
       "sourcePage": "III. Tehničke upute, Privitci",
       "quote": "Naslovi slika nalaze se uvijek ISPOD tijela slika, a naslovi tablica nalaze se uvijek IZNAD tijela tablica.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "verifiedHash": "ea0173f92c1e687c8ce60f8867784639145672ba1b73050904f905a163b28801",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "medri-farmacija-diplomski--element-sources",
@@ -180,10 +190,15 @@
       "sourceId": "medri-naputak-diplomski-farmacija-2025",
       "sourcePage": "III. Tehničke upute, Privitci",
       "quote": "Ako se u radu koriste ilustracije ili tablice preuzete iz publikacija drugih autora, OBVEZNO je u tom slučaju navesti točan izvor (zaštita autorskih prava)",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Vrijedi samo za preuzete ilustracije i tablice."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Vrijedi samo za preuzete ilustracije i tablice. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "verifiedHash": "ea0173f92c1e687c8ce60f8867784639145672ba1b73050904f905a163b28801",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "medri-farmacija-diplomski--citation-style",
@@ -197,10 +212,15 @@
       "sourceId": "medri-naputak-diplomski-farmacija-2025",
       "sourcePage": "III. Tehničke upute, Sadržaj diplomskog rada",
       "quote": "U području biomedicine i zdravstva najčešći je Vancouverski stil koji se koristi i na Medicinskom fakultetu Sveučilišta u Rijeci.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze da je Vancouverski stil 'najčešći' i da se koristi na fakultetu (opisno, ne izričita naredba); modalitet upisuje čovjek."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. TUMACENJE: izvor kaze da je Vancouverski stil 'najčešći' i da se koristi na fakultetu (opisno, ne izričita naredba); modalitet upisuje čovjek. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "verifiedHash": "ea0173f92c1e687c8ce60f8867784639145672ba1b73050904f905a163b28801",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

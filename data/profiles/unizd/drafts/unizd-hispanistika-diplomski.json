@@ -143,10 +143,16 @@
       "sourceId": "unizd-hispanistika-upute-2022",
       "sourcePage": "Odjeljak 1, članak 11.",
       "quote": "Opseg diplomskog rada iznosi minimalno 40 kartica teksta (kartica = 1800 znakova s razmacima;",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; izvorni oblik: minimalno 40 kartica (kartica = 1800 znakova s razmacima); izvor se odnosi na diplomski studij hispanistike (opci smjer)"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; izvorni oblik: minimalno 40 kartica (kartica = 1800 znakova s razmacima); izvor se odnosi na diplomski studij hispanistike (opci smjer) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "67f0a554a61bddab2cb84b995bc98d468731cb041ac7ca70894c7e00d102ac1d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-hispanistika-diplomski--access-date",
@@ -159,10 +165,16 @@
       "sourceId": "unizd-hispanistika-upute-2022",
       "sourcePage": "Odjeljak 2.1.1 Bibliografija",
       "quote": "Za sva elektronička izdanja potrebno je navesti URL i datum posljednjeg pristupa domeni.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "67f0a554a61bddab2cb84b995bc98d468731cb041ac7ca70894c7e00d102ac1d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-hispanistika-diplomski--quote-locator",
@@ -175,10 +187,16 @@
       "sourceId": "unizd-hispanistika-upute-2022",
       "sourcePage": "Odjeljak 2.2 Navođenje u tekstu, Citati",
       "quote": "Bibliografsku referencu navesti nakon citata (Prezime autora godina: broj stranice), prije točke.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; odnosi se na citate"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; odnosi se na citate Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "body",
+      "verifiedHash": "67f0a554a61bddab2cb84b995bc98d468731cb041ac7ca70894c7e00d102ac1d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-hispanistika-diplomski--required-sections",
@@ -198,10 +216,16 @@
       "sourceId": "unizd-hispanistika-upute-2022",
       "sourcePage": "Odjeljak 2.1 Struktura diplomskog rada",
       "quote": "Diplomski rad treba imati automatski sadržaj (Table of Contents, TOC), uvod, teorijski okvir i metodologiju, razradu teme, zaključak, bibliografiju i, prema potrebi, priloge.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; modalitet izvora: 'treba imati'; Prilozi izostavljeni jer su 'prema potrebi'"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; modalitet izvora: 'treba imati'; Prilozi izostavljeni jer su 'prema potrebi' Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "67f0a554a61bddab2cb84b995bc98d468731cb041ac7ca70894c7e00d102ac1d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

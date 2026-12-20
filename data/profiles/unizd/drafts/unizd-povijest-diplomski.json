@@ -149,10 +149,16 @@
       "sourceId": "unizd-povijest-upute-2012-diplomski",
       "sourcePage": "3. Upute za pisanje diplomskog rada, 5. Bilješke",
       "quote": "U bilješkama se donosi literatura na temelju koje se ispisalo integralni tekst uz isticanje broja ili brojeva stranica.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "body",
+      "verifiedHash": "0a2be31042af3b9056b38f6035902cbc3838ee06dd38fb04267f98c0108b8642",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-povijest-diplomski--citation-style",
@@ -168,7 +174,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze \"tzv. američki sustav navođenja literature i citiranja\" (oblik \"M. Kozličić, 1995c, str. 128\") u bilješkama uz popis literature; to nije kanonski token pa je upisan custom. Modalitet doslovno: \"Danas se pretežno koristi\"."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze \"tzv. američki sustav navođenja literature i citiranja\" (oblik \"M. Kozličić, 1995c, str. 128\") u bilješkama uz popis literature; to nije kanonski token pa je upisan custom. Modalitet doslovno: \"Danas se pretežno koristi\". Provjera 2026-12-20: ostaje nacrt (Izvor opisuje 'tzv. američki sustav' bez imenovanog stila, pa je custom samo tumačenje opisa.)."
     },
     {
       "ruleId": "unizd-povijest-diplomski--required-sections",
@@ -192,7 +198,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je uvodni redak popisa; stavke su numerirane točke ispod njega. Bilješke mogu biti ispod crte ili pod posebnim naslovom pri kraju rada; prilozi su u izvoru \"Rad može sadržavati\" (neobvezni)."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je uvodni redak popisa; stavke su numerirane točke ispod njega. Bilješke mogu biti ispod crte ili pod posebnim naslovom pri kraju rada; prilozi su u izvoru \"Rad može sadržavati\" (neobvezni). Provjera 2026-12-20: ostaje nacrt (Bilješke mogu biti i ispod crte pa nisu obvezno zaseban dio, a Prilozi su neobvezni ('rad može sadržavati'), pa popis ne odgovara obvezama.)."
     }
   ]
 }

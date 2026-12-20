@@ -247,7 +247,9 @@
     {
       "ruleId": "evtos-zavrsni--abstract-length",
       "checkId": "abstract-length",
-      "value": {"hrMax": 250},
+      "value": {
+        "hrMax": 250
+      },
       "category": "scope",
       "label": "Sažetak od 250 riječi",
       "machineCheckable": true,
@@ -258,12 +260,15 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. TUMACENJE: izvor kaže \"sažetak od 250 riječi\" (ne \"do\"); upisano kao najveća duljina. U točki I. istih Uputa stoji i \"U sažetku treba u 10-15 redaka opisati sadržaj završnog rada\"; dvije mjere nisu usklađene, čovjek odlučuje."
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. TUMACENJE: izvor kaže \"sažetak od 250 riječi\" (ne \"do\"); upisano kao najveća duljina. U točki I. istih Uputa stoji i \"U sažetku treba u 10-15 redaka opisati sadržaj završnog rada\"; dvije mjere nisu usklađene, čovjek odlučuje. Provjera 2026-12-20: ostaje nacrt (Izvor je proturječan: sažetak od 250 riječi na jednom mjestu, a 10 do 15 redaka na drugom.)."
     },
     {
       "ruleId": "evtos-zavrsni--keywords",
       "checkId": "keywords",
-      "value": {"min": 3, "max": 5},
+      "value": {
+        "min": 3,
+        "max": 5
+      },
       "category": "scope",
       "label": "Ključne riječi (3 do 5)",
       "machineCheckable": true,
@@ -271,15 +276,26 @@
       "sourceId": "evtos-pravilnik-zavrsni-diplomski",
       "sourcePage": "Upute za pisanje i opremanje završnih i diplomskih radova, II. Izgled završnog rada",
       "quote": "Na drugoj stranici završnog rada treba biti sažetak od 250 riječi i 3 do 5 ključnih riječi (sve na jeziku rada).",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "0a5a726ed889907a5cd212498768ae2e1f5b5d2cd45c3d1714cbaa138e7fc8f1",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "evtos-zavrsni--element-caption-rules",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above", "figure": "below"}},
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
       "category": "format",
       "label": "Opis slike ispod, opis tablice iznad",
       "machineCheckable": true,
@@ -287,10 +303,16 @@
       "sourceId": "evtos-pravilnik-zavrsni-diplomski",
       "sourcePage": "Upute za pisanje i opremanje završnih i diplomskih radova, II. Izgled završnog rada",
       "quote": "Kratak opis slike stavlja se neposredno ispod slike, a kratak opis tablice iznad tablice.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "0a5a726ed889907a5cd212498768ae2e1f5b5d2cd45c3d1714cbaa138e7fc8f1",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-17"

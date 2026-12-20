@@ -205,9 +205,76 @@
       "note": "Advisory: dualno/ambiguozno u izvoru (vidi quote).",
       "verifiedHash": "153d6b271e89d4959e39cfda51852fcbcdf221dbfa8e84c4fba0676a49e73c0b"
     },
-    {"ruleId": "vsig-zavrsni--word-count", "checkId": "word-count", "value": {"min": 6000}, "category": "scope", "label": "Najmanji opseg rada (6000 riječi)", "machineCheckable": true, "authority": "binding", "sourceId": "vsig-pravilnik-2023", "sourcePage": "članak 3", "quote": "Opseg ne smije biti manji od 6000 riječi,", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor dalje navodi 'odnosno 25 kartica teksta (jedna kartica = 1800 znakova)'; izvor ne razlikuje završni od diplomskog"},
-    {"ruleId": "vsig-zavrsni--abstract-length", "checkId": "abstract-length", "value": {"hrMax": 300, "enMax": 300, "bilingual": true}, "category": "scope", "label": "Duljina sažetka (250 do 300 riječi)", "machineCheckable": true, "authority": "general", "sourceId": "vsig-pravilnik-2023", "sourcePage": "Prilog Upute: oblikovanje", "quote": "sažeci (250 — 300 riječi) i ključne riječi, na hrvatskom i engleskom jeziku.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvorni oblik: 250 do 300 riječi (donja granica nema ključa u shemi)"},
-    {"ruleId": "vsig-zavrsni--element-caption-rules", "checkId": "element-caption-rules", "value": {"captionPosition": {"figure": "below"}}, "category": "format", "label": "Položaj opisa slike", "machineCheckable": true, "authority": "general", "sourceId": "vsig-pravilnik-2023", "sourcePage": "Prilog Upute: Kako navoditi slike?", "quote": "kurziv, sredina (ispod slike u sredini)", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; položaj opisa tablice izvor ne navodi izričito (samo primjer)"}
+    {
+      "ruleId": "vsig-zavrsni--word-count",
+      "checkId": "word-count",
+      "value": {
+        "min": 6000
+      },
+      "category": "scope",
+      "label": "Najmanji opseg rada (6000 riječi)",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "vsig-pravilnik-2023",
+      "sourcePage": "članak 3",
+      "quote": "Opseg ne smije biti manji od 6000 riječi,",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor dalje navodi 'odnosno 25 kartica teksta (jedna kartica = 1800 znakova)'; izvor ne razlikuje završni od diplomskog Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+    },
+    {
+      "ruleId": "vsig-zavrsni--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 300,
+        "enMax": 300,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Duljina sažetka (250 do 300 riječi)",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vsig-pravilnik-2023",
+      "sourcePage": "Prilog Upute: oblikovanje",
+      "quote": "sažeci (250 — 300 riječi) i ključne riječi, na hrvatskom i engleskom jeziku.",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvorni oblik: 250 do 300 riječi (donja granica nema ključa u shemi) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "153d6b271e89d4959e39cfda51852fcbcdf221dbfa8e84c4fba0676a49e73c0b",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
+      "ruleId": "vsig-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj opisa slike",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "vsig-pravilnik-2023",
+      "sourcePage": "Prilog Upute: Kako navoditi slike?",
+      "quote": "kurziv, sredina (ispod slike u sredini)",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; položaj opisa tablice izvor ne navodi izričito (samo primjer) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "153d6b271e89d4959e39cfda51852fcbcdf221dbfa8e84c4fba0676a49e73c0b",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
+    }
   ],
   "generatedAt": "2026-07-17"
 }

@@ -232,10 +232,16 @@
       "sourceId": "unizd-turizam-upute",
       "sourcePage": "odjeljak 2.1. Izgled diplomskog rada",
       "quote": "Ukoliko je tablica, grafikon, slika ili crtež preuzet iz drugih izvora, potrebno je navesti izvor ispod istih.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Vrijedi samo za prikaze preuzete iz drugih izvora; font izvora 10 pt."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Vrijedi samo za prikaze preuzete iz drugih izvora; font izvora 10 pt. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "96d4895ec69f1dd6648ca946f324eb7032cc25ed6a3184e55ef7b5e64c7b5728",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-turizam-diplomski--required-sections",
@@ -260,10 +266,16 @@
       "sourceId": "unizd-turizam-upute",
       "sourcePage": "odjeljak 2.2. Osnovne cjeline diplomskog rada",
       "quote": "Diplomski rad treba sadržavati sljedeće cjeline:",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je samo uvodni redak popisa. Izvor: Sažetak na stranom jeziku (engleski, njemački, talijanski ili francuski); Popis tablica (ukoliko ih ima); Popis ilustracija (ukoliko ih ima); Prilozi (ako ih ima)."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Citat je samo uvodni redak popisa. Izvor: Sažetak na stranom jeziku (engleski, njemački, talijanski ili francuski); Popis tablica (ukoliko ih ima); Popis ilustracija (ukoliko ih ima); Prilozi (ako ih ima). Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "96d4895ec69f1dd6648ca946f324eb7032cc25ed6a3184e55ef7b5e64c7b5728",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

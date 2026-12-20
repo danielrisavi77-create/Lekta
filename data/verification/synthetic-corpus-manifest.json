@@ -2288,7 +2288,64 @@
         "requireA4": false,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
+        "requiredSections": [
+          {
+            "key": "Uvod",
+            "label": "Uvod",
+            "terms": [
+              "Uvod"
+            ]
+          },
+          {
+            "key": "Cilj rada",
+            "label": "Cilj rada",
+            "terms": [
+              "Cilj rada"
+            ]
+          },
+          {
+            "key": "Materijali i metode",
+            "label": "Materijali i metode",
+            "terms": [
+              "Materijali i metode"
+            ]
+          },
+          {
+            "key": "Rezultati",
+            "label": "Rezultati",
+            "terms": [
+              "Rezultati"
+            ]
+          },
+          {
+            "key": "Rasprava",
+            "label": "Rasprava",
+            "terms": [
+              "Rasprava"
+            ]
+          },
+          {
+            "key": "Zaključak",
+            "label": "Zaključak",
+            "terms": [
+              "Zaključak"
+            ]
+          },
+          {
+            "key": "Literatura",
+            "label": "Literatura",
+            "terms": [
+              "Literatura"
+            ]
+          },
+          {
+            "key": "Životopis",
+            "label": "Životopis",
+            "terms": [
+              "Životopis"
+            ]
+          }
+        ],
         "recommendedCitation": "vancouver"
       }
     },
@@ -2790,7 +2847,57 @@
         "requireA4": false,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": []
+        "requiredSections": [
+          {
+            "key": "Naslov rada",
+            "label": "Naslov rada",
+            "terms": [
+              "Naslov rada"
+            ]
+          },
+          {
+            "key": "Sažetak",
+            "label": "Sažetak",
+            "terms": [
+              "Sažetak"
+            ]
+          },
+          {
+            "key": "Uvod",
+            "label": "Uvod",
+            "terms": [
+              "Uvod"
+            ]
+          },
+          {
+            "key": "Glavni dio",
+            "label": "Glavni dio",
+            "terms": [
+              "Glavni dio"
+            ]
+          },
+          {
+            "key": "Zaključak",
+            "label": "Zaključak",
+            "terms": [
+              "Zaključak"
+            ]
+          },
+          {
+            "key": "Popis literature",
+            "label": "Popis literature",
+            "terms": [
+              "Popis literature"
+            ]
+          },
+          {
+            "key": "Prilog",
+            "label": "Prilog",
+            "terms": [
+              "Prilog"
+            ]
+          }
+        ]
       }
     },
     {
@@ -3345,7 +3452,148 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": []
+        "requiredSections": [
+          {
+            "key": "naslovnica",
+            "label": "naslovnica",
+            "terms": [
+              "naslovnica"
+            ]
+          },
+          {
+            "key": "naslovnica na engleskom jeziku",
+            "label": "naslovnica na engleskom jeziku",
+            "terms": [
+              "naslovnica na engleskom jeziku"
+            ]
+          },
+          {
+            "key": "izjava",
+            "label": "izjava",
+            "terms": [
+              "izjava"
+            ]
+          },
+          {
+            "key": "temeljna dokumentacijska kartica na hrvatskom jeziku",
+            "label": "temeljna dokumentacijska kartica na hrvatskom jeziku",
+            "terms": [
+              "temeljna dokumentacijska kartica na hrvatskom jeziku"
+            ]
+          },
+          {
+            "key": "temeljna dokumentacijska kartica na engleskom jeziku",
+            "label": "temeljna dokumentacijska kartica na engleskom jeziku",
+            "terms": [
+              "temeljna dokumentacijska kartica na engleskom jeziku"
+            ]
+          },
+          {
+            "key": "sazetak i kljucne rijeci",
+            "label": "sazetak i kljucne rijeci",
+            "terms": [
+              "sazetak i kljucne rijeci"
+            ]
+          },
+          {
+            "key": "abstract and keywords",
+            "label": "abstract and keywords",
+            "terms": [
+              "abstract and keywords"
+            ]
+          },
+          {
+            "key": "sadrzaj",
+            "label": "sadrzaj",
+            "terms": [
+              "sadrzaj"
+            ]
+          },
+          {
+            "key": "uvod",
+            "label": "uvod",
+            "terms": [
+              "uvod"
+            ]
+          },
+          {
+            "key": "teorijska podloga i prethodna istrazivanja",
+            "label": "teorijska podloga i prethodna istrazivanja",
+            "terms": [
+              "teorijska podloga i prethodna istrazivanja"
+            ]
+          },
+          {
+            "key": "metodologija rada",
+            "label": "metodologija rada",
+            "terms": [
+              "metodologija rada"
+            ]
+          },
+          {
+            "key": "opis istrazivanja i rezultati istrazivanja",
+            "label": "opis istrazivanja i rezultati istrazivanja",
+            "terms": [
+              "opis istrazivanja i rezultati istrazivanja"
+            ]
+          },
+          {
+            "key": "rasprava",
+            "label": "rasprava",
+            "terms": [
+              "rasprava"
+            ]
+          },
+          {
+            "key": "zakljucak",
+            "label": "zakljucak",
+            "terms": [
+              "zakljucak"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "literatura",
+            "terms": [
+              "literatura"
+            ]
+          },
+          {
+            "key": "popis tablica",
+            "label": "popis tablica",
+            "terms": [
+              "popis tablica"
+            ]
+          },
+          {
+            "key": "popis slika",
+            "label": "popis slika",
+            "terms": [
+              "popis slika"
+            ]
+          },
+          {
+            "key": "popis grafikona",
+            "label": "popis grafikona",
+            "terms": [
+              "popis grafikona"
+            ]
+          },
+          {
+            "key": "popis kratica i simbola",
+            "label": "popis kratica i simbola",
+            "terms": [
+              "popis kratica i simbola"
+            ]
+          },
+          {
+            "key": "prilozi",
+            "label": "prilozi",
+            "terms": [
+              "prilozi"
+            ]
+          }
+        ]
       }
     },
     {
@@ -3419,7 +3667,127 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
+        "requiredSections": [
+          {
+            "key": "naslovnica",
+            "label": "naslovnica",
+            "terms": [
+              "naslovnica"
+            ]
+          },
+          {
+            "key": "naslovnica na engleskom jeziku",
+            "label": "naslovnica na engleskom jeziku",
+            "terms": [
+              "naslovnica na engleskom jeziku"
+            ]
+          },
+          {
+            "key": "izjava o akademskoj cestitosti",
+            "label": "izjava o akademskoj cestitosti",
+            "terms": [
+              "izjava o akademskoj cestitosti"
+            ]
+          },
+          {
+            "key": "sazetak i kljucne rijeci",
+            "label": "sazetak i kljucne rijeci",
+            "terms": [
+              "sazetak i kljucne rijeci"
+            ]
+          },
+          {
+            "key": "abstract and keywords",
+            "label": "abstract and keywords",
+            "terms": [
+              "abstract and keywords"
+            ]
+          },
+          {
+            "key": "sadrzaj",
+            "label": "sadrzaj",
+            "terms": [
+              "sadrzaj"
+            ]
+          },
+          {
+            "key": "uvod",
+            "label": "uvod",
+            "terms": [
+              "uvod"
+            ]
+          },
+          {
+            "key": "teorijska podloga i prethodna istrazivanja",
+            "label": "teorijska podloga i prethodna istrazivanja",
+            "terms": [
+              "teorijska podloga i prethodna istrazivanja"
+            ]
+          },
+          {
+            "key": "metodologija rada",
+            "label": "metodologija rada",
+            "terms": [
+              "metodologija rada"
+            ]
+          },
+          {
+            "key": "opis istrazivanja i rezultati istrazivanja",
+            "label": "opis istrazivanja i rezultati istrazivanja",
+            "terms": [
+              "opis istrazivanja i rezultati istrazivanja"
+            ]
+          },
+          {
+            "key": "rasprava",
+            "label": "rasprava",
+            "terms": [
+              "rasprava"
+            ]
+          },
+          {
+            "key": "zakljucak",
+            "label": "zakljucak",
+            "terms": [
+              "zakljucak"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "literatura",
+            "terms": [
+              "literatura"
+            ]
+          },
+          {
+            "key": "popis tablica",
+            "label": "popis tablica",
+            "terms": [
+              "popis tablica"
+            ]
+          },
+          {
+            "key": "popis slika",
+            "label": "popis slika",
+            "terms": [
+              "popis slika"
+            ]
+          },
+          {
+            "key": "popis grafikona",
+            "label": "popis grafikona",
+            "terms": [
+              "popis grafikona"
+            ]
+          },
+          {
+            "key": "prilozi",
+            "label": "prilozi",
+            "terms": [
+              "prilozi"
+            ]
+          }
+        ],
         "recommendedCitation": "harvard"
       }
     },
@@ -4141,7 +4509,6 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": true,
-        "requiredSections": [],
         "recommendedCitation": "apa7"
       }
     },
@@ -4996,7 +5363,6 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
         "recommendedCitation": "apa7"
       }
     },
@@ -5756,7 +6122,6 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
         "recommendedCitation": "vancouver"
       }
     },
@@ -6082,8 +6447,7 @@
         },
         "requireA4": true,
         "requireToc": true,
-        "requirePageNumbers": true,
-        "requiredSections": []
+        "requirePageNumbers": true
       }
     },
     {
@@ -6120,7 +6484,6 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
         "recommendedCitation": "custom"
       }
     },
@@ -6158,7 +6521,6 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
         "recommendedCitation": "custom"
       }
     },
@@ -6308,7 +6670,6 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": true,
-        "requiredSections": [],
         "recommendedCitation": "custom"
       }
     },
@@ -6347,7 +6708,6 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": true,
-        "requiredSections": [],
         "recommendedCitation": "custom"
       }
     },
@@ -6690,8 +7050,7 @@
         "requireA4": false,
         "justify": true,
         "requireToc": false,
-        "requirePageNumbers": false,
-        "requiredSections": []
+        "requirePageNumbers": false
       }
     },
     {
@@ -9548,7 +9907,6 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
         "recommendedCitation": "chicago-author"
       }
     },
@@ -9587,7 +9945,6 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
         "recommendedCitation": "chicago-author"
       }
     },
@@ -10008,7 +10365,6 @@
         "requireA4": true,
         "requireToc": true,
         "requirePageNumbers": true,
-        "requiredSections": [],
         "recommendedCitation": "apa7"
       }
     },
@@ -13575,7 +13931,6 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
         "recommendedCitation": "custom"
       }
     },
@@ -13616,7 +13971,6 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
         "recommendedCitation": "custom"
       }
     },
@@ -15567,7 +15921,6 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
         "recommendedCitation": "custom"
       }
     },
@@ -15605,7 +15958,6 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
         "recommendedCitation": "custom"
       }
     },
@@ -18123,7 +18475,57 @@
         "requireA4": false,
         "requireToc": false,
         "requirePageNumbers": true,
-        "requiredSections": []
+        "requiredSections": [
+          {
+            "key": "Uvod i pregled područja istraživanja",
+            "label": "Uvod i pregled područja istraživanja",
+            "terms": [
+              "Uvod i pregled područja istraživanja"
+            ]
+          },
+          {
+            "key": "Cilj istraživanja",
+            "label": "Cilj istraživanja",
+            "terms": [
+              "Cilj istraživanja"
+            ]
+          },
+          {
+            "key": "Materijal i metode (ili: Ispitanici i metode)",
+            "label": "Materijal i metode (ili: Ispitanici i metode)",
+            "terms": [
+              "Materijal i metode (ili: Ispitanici i metode)"
+            ]
+          },
+          {
+            "key": "Rezultati",
+            "label": "Rezultati",
+            "terms": [
+              "Rezultati"
+            ]
+          },
+          {
+            "key": "Rasprava",
+            "label": "Rasprava",
+            "terms": [
+              "Rasprava"
+            ]
+          },
+          {
+            "key": "Zaključak (ili: Zaključci)",
+            "label": "Zaključak (ili: Zaključci)",
+            "terms": [
+              "Zaključak (ili: Zaključci)"
+            ]
+          },
+          {
+            "key": "Literatura (referencije)",
+            "label": "Literatura (referencije)",
+            "terms": [
+              "Literatura (referencije)"
+            ]
+          }
+        ]
       }
     },
     {
@@ -18402,7 +18804,82 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
+        "requiredSections": [
+          {
+            "key": "uvod",
+            "label": "Uvod",
+            "terms": [
+              "uvod"
+            ]
+          },
+          {
+            "key": "cilj",
+            "label": "Cilj",
+            "terms": [
+              "cilj",
+              "ciljevi"
+            ]
+          },
+          {
+            "key": "materijal-i-metode",
+            "label": "Materijal i metode",
+            "terms": [
+              "materijal i metode",
+              "ispitanici i metode"
+            ]
+          },
+          {
+            "key": "rezultati",
+            "label": "Rezultati",
+            "terms": [
+              "rezultati"
+            ]
+          },
+          {
+            "key": "rasprava",
+            "label": "Rasprava",
+            "terms": [
+              "rasprava"
+            ]
+          },
+          {
+            "key": "zakljucak",
+            "label": "Zaključak",
+            "terms": [
+              "zaključak",
+              "zaključci"
+            ]
+          },
+          {
+            "key": "sazetak",
+            "label": "Sažetak",
+            "terms": [
+              "sažetak"
+            ]
+          },
+          {
+            "key": "summary",
+            "label": "Summary",
+            "terms": [
+              "summary"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "Literatura",
+            "terms": [
+              "literatura",
+              "referencije"
+            ]
+          },
+          {
+            "key": "zivotopis",
+            "label": "Životopis",
+            "terms": [
+              "životopis"
+            ]
+          }
+        ],
         "recommendedCitation": "vancouver"
       }
     },
@@ -18441,7 +18918,82 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
+        "requiredSections": [
+          {
+            "key": "uvod",
+            "label": "Uvod",
+            "terms": [
+              "uvod"
+            ]
+          },
+          {
+            "key": "cilj",
+            "label": "Cilj",
+            "terms": [
+              "cilj",
+              "ciljevi"
+            ]
+          },
+          {
+            "key": "materijal-i-metode",
+            "label": "Materijal i metode",
+            "terms": [
+              "materijal i metode",
+              "ispitanici i metode"
+            ]
+          },
+          {
+            "key": "rezultati",
+            "label": "Rezultati",
+            "terms": [
+              "rezultati"
+            ]
+          },
+          {
+            "key": "rasprava",
+            "label": "Rasprava",
+            "terms": [
+              "rasprava"
+            ]
+          },
+          {
+            "key": "zakljucak",
+            "label": "Zaključak",
+            "terms": [
+              "zaključak",
+              "zaključci"
+            ]
+          },
+          {
+            "key": "sazetak",
+            "label": "Sažetak",
+            "terms": [
+              "sažetak"
+            ]
+          },
+          {
+            "key": "summary",
+            "label": "Summary",
+            "terms": [
+              "summary"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "Literatura",
+            "terms": [
+              "literatura",
+              "referencije"
+            ]
+          },
+          {
+            "key": "zivotopis",
+            "label": "Životopis",
+            "terms": [
+              "životopis"
+            ]
+          }
+        ],
         "recommendedCitation": "vancouver"
       }
     },
@@ -18658,7 +19210,78 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
+        "requiredSections": [
+          {
+            "key": "UVOD",
+            "label": "UVOD",
+            "terms": [
+              "UVOD"
+            ]
+          },
+          {
+            "key": "CILJ ISTRAŽIVANJA",
+            "label": "CILJ ISTRAŽIVANJA",
+            "terms": [
+              "CILJ ISTRAŽIVANJA"
+            ]
+          },
+          {
+            "key": "MATERIJALI I METODE",
+            "label": "MATERIJALI I METODE",
+            "terms": [
+              "MATERIJALI I METODE"
+            ]
+          },
+          {
+            "key": "REZULTATI",
+            "label": "REZULTATI",
+            "terms": [
+              "REZULTATI"
+            ]
+          },
+          {
+            "key": "RASPRAVA",
+            "label": "RASPRAVA",
+            "terms": [
+              "RASPRAVA"
+            ]
+          },
+          {
+            "key": "ZAKLJUČCI",
+            "label": "ZAKLJUČCI",
+            "terms": [
+              "ZAKLJUČCI"
+            ]
+          },
+          {
+            "key": "LITERATURA",
+            "label": "LITERATURA",
+            "terms": [
+              "LITERATURA"
+            ]
+          },
+          {
+            "key": "SAŽETAK",
+            "label": "SAŽETAK",
+            "terms": [
+              "SAŽETAK"
+            ]
+          },
+          {
+            "key": "SUMMARY",
+            "label": "SUMMARY",
+            "terms": [
+              "SUMMARY"
+            ]
+          },
+          {
+            "key": "ŽIVOTOPIS",
+            "label": "ŽIVOTOPIS",
+            "terms": [
+              "ŽIVOTOPIS"
+            ]
+          }
+        ],
         "recommendedCitation": "vancouver"
       }
     },
@@ -21122,7 +21745,71 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
+        "requiredSections": [
+          {
+            "key": "Sažetak/Summary",
+            "label": "Sažetak/Summary",
+            "terms": [
+              "Sažetak/Summary"
+            ]
+          },
+          {
+            "key": "Sadržaj",
+            "label": "Sadržaj",
+            "terms": [
+              "Sadržaj"
+            ]
+          },
+          {
+            "key": "Uvod",
+            "label": "Uvod",
+            "terms": [
+              "Uvod"
+            ]
+          },
+          {
+            "key": "Razradu teme",
+            "label": "Razradu teme",
+            "terms": [
+              "Razradu teme"
+            ]
+          },
+          {
+            "key": "Zaključak",
+            "label": "Zaključak",
+            "terms": [
+              "Zaključak"
+            ]
+          },
+          {
+            "key": "Literaturu",
+            "label": "Literaturu",
+            "terms": [
+              "Literaturu"
+            ]
+          },
+          {
+            "key": "Popis tablica (ukoliko ih ima)",
+            "label": "Popis tablica (ukoliko ih ima)",
+            "terms": [
+              "Popis tablica (ukoliko ih ima)"
+            ]
+          },
+          {
+            "key": "Popis grafikona (ukoliko ih ima)",
+            "label": "Popis grafikona (ukoliko ih ima)",
+            "terms": [
+              "Popis grafikona (ukoliko ih ima)"
+            ]
+          },
+          {
+            "key": "Prilog (ukoliko ih ima)",
+            "label": "Prilog (ukoliko ih ima)",
+            "terms": [
+              "Prilog (ukoliko ih ima)"
+            ]
+          }
+        ],
         "recommendedCitation": "chicago-notes"
       }
     },
@@ -21158,7 +21845,71 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
+        "requiredSections": [
+          {
+            "key": "Sažetak/Summary",
+            "label": "Sažetak/Summary",
+            "terms": [
+              "Sažetak/Summary"
+            ]
+          },
+          {
+            "key": "Sadržaj",
+            "label": "Sadržaj",
+            "terms": [
+              "Sadržaj"
+            ]
+          },
+          {
+            "key": "Uvod",
+            "label": "Uvod",
+            "terms": [
+              "Uvod"
+            ]
+          },
+          {
+            "key": "Razradu teme",
+            "label": "Razradu teme",
+            "terms": [
+              "Razradu teme"
+            ]
+          },
+          {
+            "key": "Zaključak",
+            "label": "Zaključak",
+            "terms": [
+              "Zaključak"
+            ]
+          },
+          {
+            "key": "Literaturu",
+            "label": "Literaturu",
+            "terms": [
+              "Literaturu"
+            ]
+          },
+          {
+            "key": "Popis tablica (ukoliko ih ima)",
+            "label": "Popis tablica (ukoliko ih ima)",
+            "terms": [
+              "Popis tablica (ukoliko ih ima)"
+            ]
+          },
+          {
+            "key": "Popis grafikona (ukoliko ih ima)",
+            "label": "Popis grafikona (ukoliko ih ima)",
+            "terms": [
+              "Popis grafikona (ukoliko ih ima)"
+            ]
+          },
+          {
+            "key": "Prilog (ukoliko ih ima)",
+            "label": "Prilog (ukoliko ih ima)",
+            "terms": [
+              "Prilog (ukoliko ih ima)"
+            ]
+          }
+        ],
         "recommendedCitation": "chicago-notes"
       }
     },
@@ -21317,7 +22068,71 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
+        "requiredSections": [
+          {
+            "key": "Druga ili unutarnja naslovna stranica",
+            "label": "Druga ili unutarnja naslovna stranica",
+            "terms": [
+              "Druga ili unutarnja naslovna stranica"
+            ]
+          },
+          {
+            "key": "Sažetak/Abstract",
+            "label": "Sažetak/Abstract",
+            "terms": [
+              "Sažetak/Abstract"
+            ]
+          },
+          {
+            "key": "Ključne riječi/Keywords",
+            "label": "Ključne riječi/Keywords",
+            "terms": [
+              "Ključne riječi/Keywords"
+            ]
+          },
+          {
+            "key": "Sadržaj",
+            "label": "Sadržaj",
+            "terms": [
+              "Sadržaj"
+            ]
+          },
+          {
+            "key": "Uvod",
+            "label": "Uvod",
+            "terms": [
+              "Uvod"
+            ]
+          },
+          {
+            "key": "Obrada teme",
+            "label": "Obrada teme",
+            "terms": [
+              "Obrada teme"
+            ]
+          },
+          {
+            "key": "Zaključak",
+            "label": "Zaključak",
+            "terms": [
+              "Zaključak"
+            ]
+          },
+          {
+            "key": "Popis literature i drugih izvora podataka",
+            "label": "Popis literature i drugih izvora podataka",
+            "terms": [
+              "Popis literature i drugih izvora podataka"
+            ]
+          },
+          {
+            "key": "Prilozi",
+            "label": "Prilozi",
+            "terms": [
+              "Prilozi"
+            ]
+          }
+        ],
         "recommendedCitation": "custom"
       }
     },
@@ -21681,7 +22496,36 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
+        "requiredSections": [
+          {
+            "key": "uvod",
+            "label": "uvod",
+            "terms": [
+              "uvod"
+            ]
+          },
+          {
+            "key": "razrada teme",
+            "label": "razrada teme",
+            "terms": [
+              "razrada teme"
+            ]
+          },
+          {
+            "key": "sazetak",
+            "label": "sazetak",
+            "terms": [
+              "sazetak"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "literatura",
+            "terms": [
+              "literatura"
+            ]
+          }
+        ],
         "recommendedCitation": "harvard"
       }
     },
@@ -22508,8 +23352,7 @@
         },
         "requireA4": true,
         "requireToc": false,
-        "requirePageNumbers": true,
-        "requiredSections": []
+        "requirePageNumbers": true
       }
     },
     {
@@ -22546,7 +23389,85 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": []
+        "requiredSections": [
+          {
+            "key": "Naslovna stranica (korice)",
+            "label": "Naslovna stranica (korice)",
+            "terms": [
+              "Naslovna stranica (korice)"
+            ]
+          },
+          {
+            "key": "Naslovna stranica na engleskom jeziku",
+            "label": "Naslovna stranica na engleskom jeziku",
+            "terms": [
+              "Naslovna stranica na engleskom jeziku"
+            ]
+          },
+          {
+            "key": "Naslovna stranica (druga stranica)",
+            "label": "Naslovna stranica (druga stranica)",
+            "terms": [
+              "Naslovna stranica (druga stranica)"
+            ]
+          },
+          {
+            "key": "Sažetak i ključne riječi na hrvatskom",
+            "label": "Sažetak i ključne riječi na hrvatskom",
+            "terms": [
+              "Sažetak i ključne riječi na hrvatskom"
+            ]
+          },
+          {
+            "key": "Sažetak i ključne riječi na engleskom",
+            "label": "Sažetak i ključne riječi na engleskom",
+            "terms": [
+              "Sažetak i ključne riječi na engleskom"
+            ]
+          },
+          {
+            "key": "Sadržaj",
+            "label": "Sadržaj",
+            "terms": [
+              "Sadržaj"
+            ]
+          },
+          {
+            "key": "Uvod",
+            "label": "Uvod",
+            "terms": [
+              "Uvod"
+            ]
+          },
+          {
+            "key": "Središnji dio rada",
+            "label": "Središnji dio rada",
+            "terms": [
+              "Središnji dio rada"
+            ]
+          },
+          {
+            "key": "Zaključak",
+            "label": "Zaključak",
+            "terms": [
+              "Zaključak"
+            ]
+          },
+          {
+            "key": "Literatura",
+            "label": "Literatura",
+            "terms": [
+              "Literatura"
+            ]
+          },
+          {
+            "key": "Prilozi",
+            "label": "Prilozi",
+            "terms": [
+              "Prilozi"
+            ]
+          }
+        ]
       }
     },
     {
@@ -22583,7 +23504,85 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": []
+        "requiredSections": [
+          {
+            "key": "Naslovna stranica (korice)",
+            "label": "Naslovna stranica (korice)",
+            "terms": [
+              "Naslovna stranica (korice)"
+            ]
+          },
+          {
+            "key": "Naslovna stranica na engleskom jeziku",
+            "label": "Naslovna stranica na engleskom jeziku",
+            "terms": [
+              "Naslovna stranica na engleskom jeziku"
+            ]
+          },
+          {
+            "key": "Naslovna stranica (druga stranica)",
+            "label": "Naslovna stranica (druga stranica)",
+            "terms": [
+              "Naslovna stranica (druga stranica)"
+            ]
+          },
+          {
+            "key": "Sažetak i ključne riječi na hrvatskom",
+            "label": "Sažetak i ključne riječi na hrvatskom",
+            "terms": [
+              "Sažetak i ključne riječi na hrvatskom"
+            ]
+          },
+          {
+            "key": "Sažetak i ključne riječi na engleskom",
+            "label": "Sažetak i ključne riječi na engleskom",
+            "terms": [
+              "Sažetak i ključne riječi na engleskom"
+            ]
+          },
+          {
+            "key": "Sadržaj",
+            "label": "Sadržaj",
+            "terms": [
+              "Sadržaj"
+            ]
+          },
+          {
+            "key": "Uvod",
+            "label": "Uvod",
+            "terms": [
+              "Uvod"
+            ]
+          },
+          {
+            "key": "Središnji dio rada",
+            "label": "Središnji dio rada",
+            "terms": [
+              "Središnji dio rada"
+            ]
+          },
+          {
+            "key": "Zaključak",
+            "label": "Zaključak",
+            "terms": [
+              "Zaključak"
+            ]
+          },
+          {
+            "key": "Literatura",
+            "label": "Literatura",
+            "terms": [
+              "Literatura"
+            ]
+          },
+          {
+            "key": "Prilozi",
+            "label": "Prilozi",
+            "terms": [
+              "Prilozi"
+            ]
+          }
+        ]
       }
     },
     {
@@ -23997,7 +24996,43 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
+        "requiredSections": [
+          {
+            "key": "Sadržaj",
+            "label": "Sadržaj",
+            "terms": [
+              "Sadržaj"
+            ]
+          },
+          {
+            "key": "Uvod",
+            "label": "Uvod",
+            "terms": [
+              "Uvod"
+            ]
+          },
+          {
+            "key": "Zaključak",
+            "label": "Zaključak",
+            "terms": [
+              "Zaključak"
+            ]
+          },
+          {
+            "key": "Literatura",
+            "label": "Literatura",
+            "terms": [
+              "Literatura"
+            ]
+          },
+          {
+            "key": "Sažetak i ključne riječi na hrvatskom i engleskom jeziku",
+            "label": "Sažetak i ključne riječi na hrvatskom i engleskom jeziku",
+            "terms": [
+              "Sažetak i ključne riječi na hrvatskom i engleskom jeziku"
+            ]
+          }
+        ],
         "recommendedCitation": "custom"
       }
     },
@@ -24033,7 +25068,43 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
+        "requiredSections": [
+          {
+            "key": "Sadržaj",
+            "label": "Sadržaj",
+            "terms": [
+              "Sadržaj"
+            ]
+          },
+          {
+            "key": "Uvod",
+            "label": "Uvod",
+            "terms": [
+              "Uvod"
+            ]
+          },
+          {
+            "key": "Zaključak",
+            "label": "Zaključak",
+            "terms": [
+              "Zaključak"
+            ]
+          },
+          {
+            "key": "Literatura",
+            "label": "Literatura",
+            "terms": [
+              "Literatura"
+            ]
+          },
+          {
+            "key": "Sažetak i ključne riječi na hrvatskom i engleskom jeziku",
+            "label": "Sažetak i ključne riječi na hrvatskom i engleskom jeziku",
+            "terms": [
+              "Sažetak i ključne riječi na hrvatskom i engleskom jeziku"
+            ]
+          }
+        ],
         "recommendedCitation": "custom"
       }
     },
@@ -27547,7 +28618,50 @@
         "requireA4": true,
         "requireToc": true,
         "requirePageNumbers": true,
-        "requiredSections": []
+        "requiredSections": [
+          {
+            "key": "Sažetak",
+            "label": "Sažetak",
+            "terms": [
+              "Sažetak"
+            ]
+          },
+          {
+            "key": "Sadržaj",
+            "label": "Sadržaj",
+            "terms": [
+              "Sadržaj"
+            ]
+          },
+          {
+            "key": "Uvod",
+            "label": "Uvod",
+            "terms": [
+              "Uvod"
+            ]
+          },
+          {
+            "key": "Razrada doktorskog rada",
+            "label": "Razrada doktorskog rada",
+            "terms": [
+              "Razrada doktorskog rada"
+            ]
+          },
+          {
+            "key": "Zaključak",
+            "label": "Zaključak",
+            "terms": [
+              "Zaključak"
+            ]
+          },
+          {
+            "key": "Literatura",
+            "label": "Literatura",
+            "terms": [
+              "Literatura"
+            ]
+          }
+        ]
       }
     },
     {
@@ -27619,7 +28733,106 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
+        "requiredSections": [
+          {
+            "key": "Vanjska stranica",
+            "label": "Vanjska stranica",
+            "terms": [
+              "Vanjska stranica"
+            ]
+          },
+          {
+            "key": "Prazna stranica",
+            "label": "Prazna stranica",
+            "terms": [
+              "Prazna stranica"
+            ]
+          },
+          {
+            "key": "Naslovna stranica",
+            "label": "Naslovna stranica",
+            "terms": [
+              "Naslovna stranica"
+            ]
+          },
+          {
+            "key": "Scan Prijave završnog/diplomskog rada",
+            "label": "Scan Prijave završnog/diplomskog rada",
+            "terms": [
+              "Scan Prijave završnog/diplomskog rada"
+            ]
+          },
+          {
+            "key": "Predgovor",
+            "label": "Predgovor",
+            "terms": [
+              "Predgovor"
+            ]
+          },
+          {
+            "key": "Sažetak na hrvatskom jeziku",
+            "label": "Sažetak na hrvatskom jeziku",
+            "terms": [
+              "Sažetak na hrvatskom jeziku"
+            ]
+          },
+          {
+            "key": "Sažetak na engleskom jeziku",
+            "label": "Sažetak na engleskom jeziku",
+            "terms": [
+              "Sažetak na engleskom jeziku"
+            ]
+          },
+          {
+            "key": "Popis korištenih kratica",
+            "label": "Popis korištenih kratica",
+            "terms": [
+              "Popis korištenih kratica"
+            ]
+          },
+          {
+            "key": "Sadržaj",
+            "label": "Sadržaj",
+            "terms": [
+              "Sadržaj"
+            ]
+          },
+          {
+            "key": "Uvod",
+            "label": "Uvod",
+            "terms": [
+              "Uvod"
+            ]
+          },
+          {
+            "key": "Teorijski dio rada",
+            "label": "Teorijski dio rada",
+            "terms": [
+              "Teorijski dio rada"
+            ]
+          },
+          {
+            "key": "Zaključak",
+            "label": "Zaključak",
+            "terms": [
+              "Zaključak"
+            ]
+          },
+          {
+            "key": "Popis literature",
+            "label": "Popis literature",
+            "terms": [
+              "Popis literature"
+            ]
+          },
+          {
+            "key": "Prilozi",
+            "label": "Prilozi",
+            "terms": [
+              "Prilozi"
+            ]
+          }
+        ],
         "recommendedCitation": "apa7"
       }
     },
@@ -28366,7 +29579,6 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
         "recommendedCitation": "harvard"
       }
     },
@@ -28405,7 +29617,6 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
         "recommendedCitation": "harvard"
       }
     },
@@ -28740,7 +29951,6 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
         "recommendedCitation": "harvard"
       }
     },
@@ -28776,7 +29986,6 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
         "recommendedCitation": "harvard"
       }
     },
@@ -29325,7 +30534,6 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
         "recommendedCitation": "apa7"
       }
     },
@@ -29437,8 +30645,7 @@
         "requireA4": true,
         "justify": true,
         "requireToc": false,
-        "requirePageNumbers": false,
-        "requiredSections": []
+        "requirePageNumbers": false
       }
     },
     {
@@ -29665,7 +30872,57 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": []
+        "requiredSections": [
+          {
+            "key": "Naslovna stranica",
+            "label": "Naslovna stranica",
+            "terms": [
+              "Naslovna stranica"
+            ]
+          },
+          {
+            "key": "Unutarnja stranica",
+            "label": "Unutarnja stranica",
+            "terms": [
+              "Unutarnja stranica"
+            ]
+          },
+          {
+            "key": "Sadržaj",
+            "label": "Sadržaj",
+            "terms": [
+              "Sadržaj"
+            ]
+          },
+          {
+            "key": "Uvod",
+            "label": "Uvod",
+            "terms": [
+              "Uvod"
+            ]
+          },
+          {
+            "key": "Tekst rada",
+            "label": "Tekst rada",
+            "terms": [
+              "Tekst rada"
+            ]
+          },
+          {
+            "key": "Zaključak",
+            "label": "Zaključak",
+            "terms": [
+              "Zaključak"
+            ]
+          },
+          {
+            "key": "Popis literature",
+            "label": "Popis literature",
+            "terms": [
+              "Popis literature"
+            ]
+          }
+        ]
       }
     },
     {
@@ -30256,7 +31513,6 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
         "recommendedCitation": "vancouver"
       }
     },
@@ -31027,7 +32283,92 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
+        "requiredSections": [
+          {
+            "key": "korice",
+            "label": "korice",
+            "terms": [
+              "korice"
+            ]
+          },
+          {
+            "key": "unutrašnja naslovnica (podkorice)",
+            "label": "unutrašnja naslovnica (podkorice)",
+            "terms": [
+              "unutrašnja naslovnica (podkorice)"
+            ]
+          },
+          {
+            "key": "zadatak (originalno potpisan)",
+            "label": "zadatak (originalno potpisan)",
+            "terms": [
+              "zadatak (originalno potpisan)"
+            ]
+          },
+          {
+            "key": "sažetak na hrvatskom i engleskom jeziku (Abstract) s popisom ključnih riječi na hrvatskom i engleskom jeziku",
+            "label": "sažetak na hrvatskom i engleskom jeziku (Abstract) s popisom ključnih riječi na hrvatskom i engleskom jeziku",
+            "terms": [
+              "sažetak na hrvatskom i engleskom jeziku (Abstract) s popisom ključnih riječi na hrvatskom i engleskom jeziku"
+            ]
+          },
+          {
+            "key": "sadržaj (automatski generiran)",
+            "label": "sadržaj (automatski generiran)",
+            "terms": [
+              "sadržaj (automatski generiran)"
+            ]
+          },
+          {
+            "key": "uvod",
+            "label": "uvod",
+            "terms": [
+              "uvod"
+            ]
+          },
+          {
+            "key": "razradu teme",
+            "label": "razradu teme",
+            "terms": [
+              "razradu teme"
+            ]
+          },
+          {
+            "key": "zaključak",
+            "label": "zaključak",
+            "terms": [
+              "zaključak"
+            ]
+          },
+          {
+            "key": "popis korištene literature",
+            "label": "popis korištene literature",
+            "terms": [
+              "popis korištene literature"
+            ]
+          },
+          {
+            "key": "potvrda mentora o završenom radu",
+            "label": "potvrda mentora o završenom radu",
+            "terms": [
+              "potvrda mentora o završenom radu"
+            ]
+          },
+          {
+            "key": "izjava o samostalnoj izradi rada s osobnim potpisom studenta",
+            "label": "izjava o samostalnoj izradi rada s osobnim potpisom studenta",
+            "terms": [
+              "izjava o samostalnoj izradi rada s osobnim potpisom studenta"
+            ]
+          },
+          {
+            "key": "CD s cijelim radom u editabilnom formatu",
+            "label": "CD s cijelim radom u editabilnom formatu",
+            "terms": [
+              "CD s cijelim radom u editabilnom formatu"
+            ]
+          }
+        ],
         "recommendedCitation": "custom"
       }
     },
@@ -31058,7 +32399,92 @@
         "requireA4": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "requiredSections": [],
+        "requiredSections": [
+          {
+            "key": "korice",
+            "label": "korice",
+            "terms": [
+              "korice"
+            ]
+          },
+          {
+            "key": "unutrašnja naslovnica (podkorice)",
+            "label": "unutrašnja naslovnica (podkorice)",
+            "terms": [
+              "unutrašnja naslovnica (podkorice)"
+            ]
+          },
+          {
+            "key": "zadatak (originalno potpisan)",
+            "label": "zadatak (originalno potpisan)",
+            "terms": [
+              "zadatak (originalno potpisan)"
+            ]
+          },
+          {
+            "key": "sažetak na hrvatskom i engleskom jeziku (Abstract) s popisom ključnih riječi na hrvatskom i engleskom jeziku",
+            "label": "sažetak na hrvatskom i engleskom jeziku (Abstract) s popisom ključnih riječi na hrvatskom i engleskom jeziku",
+            "terms": [
+              "sažetak na hrvatskom i engleskom jeziku (Abstract) s popisom ključnih riječi na hrvatskom i engleskom jeziku"
+            ]
+          },
+          {
+            "key": "sadržaj (automatski generiran)",
+            "label": "sadržaj (automatski generiran)",
+            "terms": [
+              "sadržaj (automatski generiran)"
+            ]
+          },
+          {
+            "key": "uvod",
+            "label": "uvod",
+            "terms": [
+              "uvod"
+            ]
+          },
+          {
+            "key": "razradu teme",
+            "label": "razradu teme",
+            "terms": [
+              "razradu teme"
+            ]
+          },
+          {
+            "key": "zaključak",
+            "label": "zaključak",
+            "terms": [
+              "zaključak"
+            ]
+          },
+          {
+            "key": "popis korištene literature",
+            "label": "popis korištene literature",
+            "terms": [
+              "popis korištene literature"
+            ]
+          },
+          {
+            "key": "potvrda mentora o završenom radu",
+            "label": "potvrda mentora o završenom radu",
+            "terms": [
+              "potvrda mentora o završenom radu"
+            ]
+          },
+          {
+            "key": "izjava o samostalnoj izradi rada s osobnim potpisom studenta",
+            "label": "izjava o samostalnoj izradi rada s osobnim potpisom studenta",
+            "terms": [
+              "izjava o samostalnoj izradi rada s osobnim potpisom studenta"
+            ]
+          },
+          {
+            "key": "CD s cijelim radom u editabilnom formatu",
+            "label": "CD s cijelim radom u editabilnom formatu",
+            "terms": [
+              "CD s cijelim radom u editabilnom formatu"
+            ]
+          }
+        ],
         "recommendedCitation": "custom"
       }
     },
@@ -31525,7 +32951,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-20T00:38:18.128Z",
-  "generatedFromCommit": "52ab3205c73b42cb396fb29b1e1fe7c08a565c34",
+  "generatedAt": "2026-12-20T01:33:54.813Z",
+  "generatedFromCommit": "7fd2b5bc25a3b61df0df85de9236a67e095f43b3",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

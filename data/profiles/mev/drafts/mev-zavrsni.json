@@ -197,10 +197,16 @@
       "sourceId": "mev-upute-zavrsni",
       "sourcePage": "Upute, Osnovni dijelovi završnog rada",
       "quote": "Osnovni dijelovi završnog rada su:",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo uvodni redak popisa; Prilozi su u izvoru dani bez rednog broja"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je samo uvodni redak popisa; Prilozi su u izvoru dani bez rednog broja Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "422c25447635bea9a9ad696a0e5d4aac688d7161ecf573780ff25aa153b07adc",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "mev-zavrsni--keywords",
@@ -216,10 +222,16 @@
       "sourceId": "mev-upute-zavrsni",
       "sourcePage": "Upute, Sažetak",
       "quote": "Preporučen broj ključnih riječi je od 5-7.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet doslovno: \"Preporučen\""
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet doslovno: \"Preporučen\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "422c25447635bea9a9ad696a0e5d4aac688d7161ecf573780ff25aa153b07adc",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "mev-zavrsni--element-caption-table",
@@ -236,10 +248,16 @@
       "sourceId": "mev-upute-zavrsni",
       "sourcePage": "Upute, Preporuke za tehničko oblikovanje rada, t. 17",
       "quote": "Nazivi tablica se numeriraju (arapskim rednim brojevima) i pišu iznad njih, a ispod se piše izvor iz kojeg su preuzeti.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; odjeljak je naslovljen \"Preporuke za tehničko oblikovanje rada\"; položaj natpisa slike izvor ostavlja izboru (iznad ili ispod, uz dogovor s mentorom) pa nije upisan"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; odjeljak je naslovljen \"Preporuke za tehničko oblikovanje rada\"; položaj natpisa slike izvor ostavlja izboru (iznad ili ispod, uz dogovor s mentorom) pa nije upisan Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "422c25447635bea9a9ad696a0e5d4aac688d7161ecf573780ff25aa153b07adc",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "mev-zavrsni--element-sources",
@@ -252,10 +270,16 @@
       "sourceId": "mev-upute-zavrsni",
       "sourcePage": "Upute, Preporuke za tehničko oblikovanje rada, t. 17",
       "quote": "Nazivi tablica se numeriraju (arapskim rednim brojevima) i pišu iznad njih, a ispod se piše izvor iz kojeg su preuzeti.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; odjeljak je naslovljen \"Preporuke za tehničko oblikovanje rada\""
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; odjeljak je naslovljen \"Preporuke za tehničko oblikovanje rada\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "422c25447635bea9a9ad696a0e5d4aac688d7161ecf573780ff25aa153b07adc",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-03"

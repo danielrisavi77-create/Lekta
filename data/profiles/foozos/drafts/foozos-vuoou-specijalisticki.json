@@ -199,7 +199,23 @@
     {
       "ruleId": "foozos-vuoou-specijalisticki--required-sections",
       "checkId": "required-sections",
-      "value": ["naslov specijalistickoga rada", "sazetak na hrvatskom jeziku", "kljucne rijeci", "naslov i sazetak rada na engleskom jeziku", "kljucne rijeci na engleskom jeziku", "sadrzaj", "uvod", "pregled relevantne literature/dosadasnjih istrazivanja", "metodologija", "rezultati istrazivanja i interpretacija", "rasprava", "zakljucak", "popis literature", "prilozi", "izjava o samostalnoj izradi rada"],
+      "value": [
+        "naslov specijalistickoga rada",
+        "sazetak na hrvatskom jeziku",
+        "kljucne rijeci",
+        "naslov i sazetak rada na engleskom jeziku",
+        "kljucne rijeci na engleskom jeziku",
+        "sadrzaj",
+        "uvod",
+        "pregled relevantne literature/dosadasnjih istrazivanja",
+        "metodologija",
+        "rezultati istrazivanja i interpretacija",
+        "rasprava",
+        "zakljucak",
+        "popis literature",
+        "prilozi",
+        "izjava o samostalnoj izradi rada"
+      ],
       "category": "structure",
       "label": "Struktura specijalističkoga rada",
       "machineCheckable": true,
@@ -210,12 +226,15 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je uvodni redak popisa i ne pokriva stavke; izvor kaže da elementi strukture \"ne čine zadani popis naslova i poglavlja\""
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je uvodni redak popisa i ne pokriva stavke; izvor kaže da elementi strukture \"ne čine zadani popis naslova i poglavlja\" Provjera 2026-12-20: ostaje nacrt (Izvor izričito kaže da elementi strukture \"ne čine zadani popis naslova i poglavlja\", pa popis ne može biti obvezan.)."
     },
     {
       "ruleId": "foozos-vuoou-specijalisticki--keywords",
       "checkId": "keywords",
-      "value": {"min": 3, "max": 5},
+      "value": {
+        "min": 3,
+        "max": 5
+      },
       "category": "scope",
       "label": "Broj ključnih riječi",
       "machineCheckable": true,
@@ -223,10 +242,16 @@
       "sourceId": "foozos-upute-specijalisticki-2026",
       "sourcePage": "Ključne riječi",
       "quote": "Preporučuje se da se u popisu ključnih riječi navodi od 3 do 5 zaista ključnih riječi poredanih abecednim redom.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: \"Preporučuje se\""
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet: \"Preporučuje se\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "97c237b564c36cbeebee97d4cdc3d8c91b839aeb54df506793a28fc6dced7c1f",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "foozos-vuoou-specijalisticki--access-date",
@@ -239,15 +264,25 @@
       "sourceId": "foozos-upute-specijalisticki-2026",
       "sourcePage": "Popis literature",
       "quote": "Ukoliko se neki od korištenih izvora preuzimaju s interneta, onda je potrebno navesti mrežnu stranicu i datum pristupanja istoj",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "97c237b564c36cbeebee97d4cdc3d8c91b839aeb54df506793a28fc6dced7c1f",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "foozos-vuoou-specijalisticki--element-caption-rules-table",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above"}},
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
       "category": "format",
       "label": "Položaj naslova tablice",
       "machineCheckable": true,
@@ -255,15 +290,25 @@
       "sourceId": "foozos-upute-specijalisticki-2026",
       "sourcePage": "Rezultati istraživanja i interpretacija",
       "quote": "Naslovi tablica nalaze se iznad tablica i počinju oznakom i numeracijom: Tablica 1., Tablica 2., Tablica X.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; isti odlomak navodi i položaj naslova slike (zasebni unos)"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; isti odlomak navodi i položaj naslova slike (zasebni unos) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "97c237b564c36cbeebee97d4cdc3d8c91b839aeb54df506793a28fc6dced7c1f",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "foozos-vuoou-specijalisticki--element-caption-rules-figure",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"figure": "below"}},
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
       "category": "format",
       "label": "Položaj naslova slike",
       "machineCheckable": true,
@@ -271,10 +316,16 @@
       "sourceId": "foozos-upute-specijalisticki-2026",
       "sourcePage": "Rezultati istraživanja i interpretacija",
       "quote": "Naslovi slika (grafova, dijagrama, crteža, fotografija) nalaze se ispod slike i počinju oznakom i numeracijom: Slika 1., Slika 2., Slika X.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; isti odlomak navodi i položaj naslova tablice (zasebni unos)"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; isti odlomak navodi i položaj naslova tablice (zasebni unos) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "97c237b564c36cbeebee97d4cdc3d8c91b839aeb54df506793a28fc6dced7c1f",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

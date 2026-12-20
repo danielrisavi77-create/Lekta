@@ -236,7 +236,12 @@
     {
       "ruleId": "arca-ikmp-seminarski--element-caption-rules",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above", "figure": "above"}},
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      },
       "category": "format",
       "label": "Broj i naziv tablice, slike i grafikona iznad",
       "machineCheckable": true,
@@ -244,10 +249,16 @@
       "sourceId": "arca-seminarski-upute-2025",
       "sourcePage": "1.5.6. Tablice, slike, grafikoni",
       "quote": "Broj i naziv navode se iznad tablice, slike ili grafikona.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Izvor dodaje: ako se naziv slike ili grafikona nalazi na samoj slici, iznad se piše samo broj."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Izvor dodaje: ako se naziv slike ili grafikona nalazi na samoj slici, iznad se piše samo broj. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "d7b4aaedae2744ff0c0441bf6591abb603aee87ead6a8d7df738ab2451276d31",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "arca-ikmp-seminarski--element-sources",
@@ -260,10 +271,16 @@
       "sourceId": "arca-seminarski-upute-2025",
       "sourcePage": "1.5.6. Tablice, slike, grafikoni",
       "quote": "Izvor se navodi ispod tablice veličinom slova 10.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. TUMACENJE: izvor to izričito kaže za tablice; primjeri u uputama imaju \"Izvor:\" i uz grafikone."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. TUMACENJE: izvor to izričito kaže za tablice; primjeri u uputama imaju \"Izvor:\" i uz grafikone. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "d7b4aaedae2744ff0c0441bf6591abb603aee87ead6a8d7df738ab2451276d31",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "arca-ikmp-seminarski--access-date",
@@ -276,10 +293,16 @@
       "sourceId": "arca-seminarski-upute-2025",
       "sourcePage": "2.3.8. Citiranje izvora s interneta",
       "quote": "Naslov stranice. Potpuna URL adresa (pristupljeno datum posjeta stranici).",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Isto vrijedi za članke u elektroničkom časopisu (\"pristupljeno datum posjeta stranici\")."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Isto vrijedi za članke u elektroničkom časopisu (\"pristupljeno datum posjeta stranici\"). Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "d7b4aaedae2744ff0c0441bf6591abb603aee87ead6a8d7df738ab2451276d31",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

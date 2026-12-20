@@ -274,7 +274,7 @@
         "status": "draft",
         "scored": false,
         "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"minimalno 15 ... odnosno manje, ako to mentor studentu izričito predloži\")"
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (modalitet: \"minimalno 15 ... odnosno manje, ako to mentor studentu izričito predloži\") Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
       },
       {
         "ruleId": "efzg-zavrsni--heading-rules",
@@ -292,7 +292,7 @@
         "status": "draft",
         "scored": false,
         "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: izvor ograničava razradu sadržaja na najviše tri razine, upisano kao dubina naslova)"
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (TUMACENJE: izvor ograničava razradu sadržaja na najviše tri razine, upisano kao dubina naslova) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
       },
       {
         "ruleId": "efzg-zavrsni--element-sources",
@@ -305,10 +305,16 @@
         "sourceId": "efzg-postupak-zavrsni",
         "sourcePage": "odjeljak POSTUPAK IZRADE ZAVRŠNOG RADA",
         "quote": "Svaka tablica, slika i graf moraju imati svoj broj, naziv i izvor, te biti objašnjeni u tekstu.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "0807863ff289516855c37afbc35be192a003cda41a641d633c0379b756533549",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       }
     ],
     "efzg-diplomski": [
@@ -564,7 +570,7 @@
         "status": "draft",
         "scored": false,
         "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"dovoljnog broja izvora literature (ne manje od 15)\")"
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (modalitet: \"dovoljnog broja izvora literature (ne manje od 15)\") Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
       },
       {
         "ruleId": "efzg-diplomski--keywords",
@@ -582,7 +588,7 @@
         "status": "draft",
         "scored": false,
         "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
       },
       {
         "ruleId": "efzg-diplomski--abstract-length",
@@ -600,7 +606,7 @@
         "status": "draft",
         "scored": false,
         "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvor navodi sažetak na najviše jednoj stranici (bez broja riječi), pa je upisana samo dvojezičnost)"
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvor navodi sažetak na najviše jednoj stranici (bez broja riječi), pa je upisana samo dvojezičnost) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
       },
       {
         "ruleId": "efzg-diplomski--heading-rules",
@@ -618,7 +624,7 @@
         "status": "draft",
         "scored": false,
         "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: izvor ograničava razradu sadržaja na najviše tri razine, upisano kao dubina naslova)"
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (TUMACENJE: izvor ograničava razradu sadržaja na najviše tri razine, upisano kao dubina naslova) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
       },
       {
         "ruleId": "efzg-diplomski--element-sources",
@@ -631,10 +637,16 @@
         "sourceId": "efzg-upute-diplomski-seminarski",
         "sourcePage": "odjeljak 6.2. Tablice, grafikoni, crteži i slike",
         "quote": "Uz svaku tablicu, grafikon, crtež i/ili sliku mora se neizostavno označiti izvor podataka.",
-        "status": "draft",
+        "status": "verified",
         "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvor su Upute 2003 (starije od Pravilnika 2012), vidi izvještaj)"
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvor su Upute 2003 (starije od Pravilnika 2012), vidi izvještaj) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+        "modality": "recommendation",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "a9144962b6935e040a6138550d51e606917884f8f1b3c216bef6fc212e3f5eda",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       }
     ],
     "efzg-specijalisticki": [
@@ -893,10 +905,16 @@
         "sourceId": "efzg-upute-specijalisticki-2021",
         "sourcePage": "odjeljak 1.2., točka g) Središnji dio rada",
         "quote": "ne manje od 30",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"(ne manje od 30)\" uz analizu dovoljnog broja izvora znanstvene i/ili stručne literature u teorijskim poglavljima)"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (modalitet: \"(ne manje od 30)\" uz analizu dovoljnog broja izvora znanstvene i/ili stručne literature u teorijskim poglavljima) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "bibliography",
+        "verifiedHash": "41b9dc41a63ecedd982c152060d699862cac08d1b1a0349737ab5580454d5055",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "efzg-specijalisticki--keywords",
@@ -912,10 +930,16 @@
         "sourceId": "efzg-upute-specijalisticki-2021",
         "sourcePage": "odjeljak 1.2., točka c) Sažetak i ključne riječi",
         "quote": "Poslije sažetka potrebno je navesti 3 do 5 ključnih riječi s kojima se rad može identificirati.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "41b9dc41a63ecedd982c152060d699862cac08d1b1a0349737ab5580454d5055",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "efzg-specijalisticki--abstract-length",
@@ -932,10 +956,16 @@
         "sourceId": "efzg-upute-specijalisticki-2021",
         "sourcePage": "odjeljak 1.2., točka c) Sažetak i ključne riječi",
         "quote": "Sažetak je jezgrovit prikaz sveučilišnog specijalističkog rada u kojemu se sažeto, u maksimalno 250 riječi, navode svrha i ciljevi rada, korištena metodologija i glavni zaključci rada.",
-        "status": "draft",
+        "status": "verified",
         "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: izvor navodi 250 riječi za sažetak i traži da engleski sažetak bude istovjetan hrvatskom, pa je enMax isti)"
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (TUMACENJE: izvor navodi 250 riječi za sažetak i traži da engleski sažetak bude istovjetan hrvatskom, pa je enMax isti) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+        "modality": "recommendation",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "41b9dc41a63ecedd982c152060d699862cac08d1b1a0349737ab5580454d5055",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "efzg-specijalisticki--element-caption-rules",
@@ -953,10 +983,16 @@
         "sourceId": "efzg-upute-specijalisticki-2021",
         "sourcePage": "odjeljak 1.2., Navođenje izvora i oblikovanje",
         "quote": "svaka slika/grafikon i/ili tablica treba imati redni broj i naslov (navode se iznad slike/grafikona/tablice) te izvor (navodi se ispod slike/grafikona/tablice)",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "41b9dc41a63ecedd982c152060d699862cac08d1b1a0349737ab5580454d5055",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "efzg-specijalisticki--element-sources",
@@ -969,10 +1005,16 @@
         "sourceId": "efzg-upute-specijalisticki-2021",
         "sourcePage": "odjeljak 1.2., Navođenje izvora i oblikovanje",
         "quote": "svaka slika/grafikon i/ili tablica treba imati redni broj i naslov (navode se iznad slike/grafikona/tablice) te izvor (navodi se ispod slike/grafikona/tablice)",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "41b9dc41a63ecedd982c152060d699862cac08d1b1a0349737ab5580454d5055",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "efzg-specijalisticki--heading-rules",
@@ -987,10 +1029,16 @@
         "sourceId": "efzg-upute-specijalisticki-2021",
         "sourcePage": "odjeljak 1.2., točka g) Središnji dio rada",
         "quote": "Središnji se dio rada dijeli na poglavlja druge, treće i/ili četvrte razine.",
-        "status": "draft",
+        "status": "verified",
         "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: izvor navodi razine druga, treća i/ili četvrta, najdublja je četvrta)"
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (TUMACENJE: izvor navodi razine druga, treća i/ili četvrta, najdublja je četvrta) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+        "modality": "recommendation",
+        "modalitySource": "human",
+        "scope": "heading",
+        "verifiedHash": "41b9dc41a63ecedd982c152060d699862cac08d1b1a0349737ab5580454d5055",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       }
     ],
     "efzg-strucni-racunovodstvo": [
@@ -1201,10 +1249,16 @@
         "sourceId": "efzg-upute-strucni-diplomski-racunovodstvo",
         "sourcePage": "odjeljak o strukturi diplomskog rada, točke 1) do 13)",
         "quote": "Diplomski rad se sastoji od sljedećih dijelova:",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (citat sadrži samo uvodni redak popisa; stavke su preuzete iz točaka 1) do 13))"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (citat sadrži samo uvodni redak popisa; stavke su preuzete iz točaka 1) do 13)) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "14954929343ea328c5960f658f788148f10de65783dadc8cbbc25408984913ff",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "efzg-strucni-racunovodstvo--keywords",
@@ -1220,10 +1274,16 @@
         "sourceId": "efzg-upute-strucni-diplomski-racunovodstvo",
         "sourcePage": "odjeljak o strukturi, točka 3) Sažetak i ključne riječi",
         "quote": "Nakon sažetka potrebno je navesti tri do pet ključnih riječi s kojima se rad može identificirati.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "14954929343ea328c5960f658f788148f10de65783dadc8cbbc25408984913ff",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "efzg-strucni-racunovodstvo--abstract-length",
@@ -1240,10 +1300,16 @@
         "sourceId": "efzg-upute-strucni-diplomski-racunovodstvo",
         "sourcePage": "odjeljak o strukturi, točka 3) Sažetak i ključne riječi",
         "quote": "Sažetak je jezgrovit prikaz diplomskog rada u kojem se sažeto, u maksimalno 250 riječi, navode svrha i ciljevi rada, korištena metodologija i glavni zaključci rada.",
-        "status": "draft",
+        "status": "verified",
         "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: izvor navodi 250 riječi i traži da engleski sažetak bude istovjetan hrvatskom, pa je enMax isti)"
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (TUMACENJE: izvor navodi 250 riječi i traži da engleski sažetak bude istovjetan hrvatskom, pa je enMax isti) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+        "modality": "recommendation",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "14954929343ea328c5960f658f788148f10de65783dadc8cbbc25408984913ff",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "efzg-strucni-racunovodstvo--element-sources",
@@ -1256,10 +1322,16 @@
         "sourceId": "efzg-upute-strucni-diplomski-racunovodstvo",
         "sourcePage": "odjeljak o citiranju i oblikovanju teksta",
         "quote": "Svaka slika i tablica koja se nalazi u tekstu diplomskog rada mora imati svoj redni broj, naslov i izvor",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "14954929343ea328c5960f658f788148f10de65783dadc8cbbc25408984913ff",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "efzg-strucni-racunovodstvo--heading-rules",
@@ -1274,10 +1346,16 @@
         "sourceId": "efzg-upute-strucni-diplomski-racunovodstvo",
         "sourcePage": "odjeljak o strukturi, točka 7) Središnji dio rada",
         "quote": "Središnji dio rada dijeli se na potpoglavlja druge i treće, te po potrebi, i četvrte razine.",
-        "status": "draft",
+        "status": "verified",
         "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: četvrta razina je dopuštena \"po potrebi\")"
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (TUMACENJE: četvrta razina je dopuštena \"po potrebi\") Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+        "modality": "recommendation",
+        "modalitySource": "human",
+        "scope": "heading",
+        "verifiedHash": "14954929343ea328c5960f658f788148f10de65783dadc8cbbc25408984913ff",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       }
     ]
   },

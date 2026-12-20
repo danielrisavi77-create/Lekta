@@ -243,10 +243,16 @@
         "sourceId": "vef-naputak-diplomski-2024",
         "sourcePage": "Tehničke upute, Poglavlja diplomskog rada, točke 8. i 9.",
         "quote": "SAŽETAK: sadržava 150 – 300 riječi i 3 – 5 ključnih riječi.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvor navodi raspon od 150 do 300 riječi, upisana je samo gornja granica; Summary na engleskom ima isti raspon)"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvor navodi raspon od 150 do 300 riječi, upisana je samo gornja granica; Summary na engleskom ima isti raspon) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "de34916f3ddac1bb5b6140b957a8ad9ca27662650d6498c0c1e2bfbf3a8f4ece",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "vef-diplomski--keywords",
@@ -262,10 +268,16 @@
         "sourceId": "vef-naputak-diplomski-2024",
         "sourcePage": "Tehničke upute, Poglavlja diplomskog rada, točka 8.",
         "quote": "SAŽETAK: sadržava 150 – 300 riječi i 3 – 5 ključnih riječi.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "de34916f3ddac1bb5b6140b957a8ad9ca27662650d6498c0c1e2bfbf3a8f4ece",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "vef-diplomski--element-caption-rules",
@@ -283,10 +295,16 @@
         "sourceId": "vef-naputak-diplomski-2024",
         "sourcePage": "Tehničke upute, Prilozi uz tekst",
         "quote": "Pritom se nazivi i opisi slika uvijek pišu ispod slike, a nazivi i opisi tablica iznad tablice.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "de34916f3ddac1bb5b6140b957a8ad9ca27662650d6498c0c1e2bfbf3a8f4ece",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "vef-diplomski--element-sources",
@@ -299,10 +317,16 @@
         "sourceId": "vef-naputak-diplomski-2024",
         "sourcePage": "Tehničke upute, Važna napomena (autorska prava)",
         "quote": "Ako se u radu koriste ilustracije ili tablice preuzete iz publikacija drugih autora",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (vrijedi za ilustracije i tablice preuzete od drugih autora; izvor navodi kao NUŽNO (rečenica se u tekstu nastavlja: \"NUŽNO je navesti točan izvor\"))"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (vrijedi za ilustracije i tablice preuzete od drugih autora; izvor navodi kao NUŽNO (rečenica se u tekstu nastavlja: \"NUŽNO je navesti točan izvor\")) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "de34916f3ddac1bb5b6140b957a8ad9ca27662650d6498c0c1e2bfbf3a8f4ece",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "vef-diplomski--access-date",
@@ -315,10 +339,16 @@
         "sourceId": "vef-naputak-diplomski-2024",
         "sourcePage": "Tehničke upute, Literatura",
         "quote": "datum zadnjeg ažuriranja i citiranja mrežne stranice",
-        "status": "draft",
+        "status": "verified",
         "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: izvor navodi datum citiranja kao brojčani podatak u referenci mrežne stranice; primjeri uz njega imaju datum u zagradi)"
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (TUMACENJE: izvor navodi datum citiranja kao brojčani podatak u referenci mrežne stranice; primjeri uz njega imaju datum u zagradi) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+        "modality": "recommendation",
+        "modalitySource": "human",
+        "scope": "bibliography",
+        "verifiedHash": "de34916f3ddac1bb5b6140b957a8ad9ca27662650d6498c0c1e2bfbf3a8f4ece",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       }
     ]
   },

@@ -65,10 +65,16 @@
       "sourceId": "cps-ekoinzenjerstvo-upute-zavrsni-2009",
       "sourcePage": "str. 1, Elementi završnog rada",
       "quote": "Sažetak rada treba sadržavati najkraći opis rada do 250 riječi.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "87d832686662d46cedbf0e41de33bbd7ece267b33cdb64d336d00666c1140fdb",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "cps-ekoinzenjerstvo-specijalisticki--required-sections",
@@ -89,10 +95,16 @@
       "sourceId": "cps-ekoinzenjerstvo-upute-zavrsni-2009",
       "sourcePage": "str. 1, Elementi završnog rada",
       "quote": "Završni rad mora imati: naslov rada, sažetak, uvod, glavni dio, zaključak, popis literature i prilog",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor stariji (naslovnica 2005., PDF 2009.)"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor stariji (naslovnica 2005., PDF 2009.) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "87d832686662d46cedbf0e41de33bbd7ece267b33cdb64d336d00666c1140fdb",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

@@ -245,8 +245,77 @@
       "lastVerified": "2026-12-09",
       "verifiedHash": "1edff69085d117284d67d72c15786e072394dbabd228f5398a7ccd25e8ed8e99"
     },
-    {"ruleId": "geoteh-zavrsni--abstract-length", "checkId": "abstract-length", "value": {"hrMax": 250, "bilingual": true}, "category": "scope", "label": "Duljina sažetka", "machineCheckable": true, "authority": "program-page", "sourceId": "geoteh-upute-zavrsni-2026", "sourcePage": "Elementi rada: Sažetak", "quote": "Sažetak uključuje ime i prezime autora, naslov rada i najkraći opis rada do 250 riječi.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; bilingual: izvor kaze 'potrebno je dodati i sažetak i ključne riječi na engleskom jeziku' (rad na hrvatskom) i obrnuto; granica 250 riječi nije izričito vezana uz jezik"},
-    {"ruleId": "geoteh-zavrsni--keywords", "checkId": "keywords", "value": {"min": 3, "max": 5}, "category": "scope", "label": "Broj ključnih riječi", "machineCheckable": true, "authority": "program-page", "sourceId": "geoteh-upute-zavrsni-2026", "sourcePage": "Elementi rada: Ključne riječi", "quote": "Ključne riječi: 3 do 5 ključnih riječi koje najbolje prezentiraju temu završnog rada.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"},
-    {"ruleId": "geoteh-zavrsni--access-date", "checkId": "access-date", "value": true, "category": "citation", "label": "Datum pristupa mrežnom izvoru", "machineCheckable": true, "authority": "program-page", "sourceId": "geoteh-upute-zavrsni-2026", "sourcePage": "Citiranje literature: Podaci s Interneta", "quote": "Datum skidanja sadržaja s Interneta", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor kaze 'Datum skidanja sadržaja s Interneta', primjer koristi 'Datum pristupa'"}
+    {
+      "ruleId": "geoteh-zavrsni--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 250,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Duljina sažetka",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "geoteh-upute-zavrsni-2026",
+      "sourcePage": "Elementi rada: Sažetak",
+      "quote": "Sažetak uključuje ime i prezime autora, naslov rada i najkraći opis rada do 250 riječi.",
+      "status": "verified",
+      "scored": false,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; bilingual: izvor kaze 'potrebno je dodati i sažetak i ključne riječi na engleskom jeziku' (rad na hrvatskom) i obrnuto; granica 250 riječi nije izričito vezana uz jezik Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "1edff69085d117284d67d72c15786e072394dbabd228f5398a7ccd25e8ed8e99",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
+      "ruleId": "geoteh-zavrsni--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "geoteh-upute-zavrsni-2026",
+      "sourcePage": "Elementi rada: Ključne riječi",
+      "quote": "Ključne riječi: 3 do 5 ključnih riječi koje najbolje prezentiraju temu završnog rada.",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "1edff69085d117284d67d72c15786e072394dbabd228f5398a7ccd25e8ed8e99",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
+      "ruleId": "geoteh-zavrsni--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa mrežnom izvoru",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "geoteh-upute-zavrsni-2026",
+      "sourcePage": "Citiranje literature: Podaci s Interneta",
+      "quote": "Datum skidanja sadržaja s Interneta",
+      "status": "verified",
+      "scored": false,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor kaze 'Datum skidanja sadržaja s Interneta', primjer koristi 'Datum pristupa' Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "1edff69085d117284d67d72c15786e072394dbabd228f5398a7ccd25e8ed8e99",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
+    }
   ]
 }

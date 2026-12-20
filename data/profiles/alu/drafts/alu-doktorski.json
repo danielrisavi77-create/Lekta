@@ -169,10 +169,16 @@
       "sourceId": "alu-pravilnik-doktorski-2025",
       "sourcePage": null,
       "quote": "Naslov, sažetak i ključne riječi doktorskoga rada moraju biti napisani na hrvatskom i na engleskom jeziku.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat iz OCR snimke (alu-pravilnik-doktorski-2025.snapshot-ocr.txt). Izvor ne navodi najvecu duljinu sazetka. Modalitet: \"moraju\". Lokator (nepotvrden): Članak 35. st. 2 (PDF str. 12)."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Citat iz OCR snimke (alu-pravilnik-doktorski-2025.snapshot-ocr.txt). Izvor ne navodi najvecu duljinu sazetka. Modalitet: \"moraju\". Lokator (nepotvrden): Članak 35. st. 2 (PDF str. 12). Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); ne boduje se jer nema potvrdenog lokatora ili je obvezujuci izvor bez drugog para ociju.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "7baf3aae76f8c9b19d1430a36dda4d87d5f9ab9d195e240e002bf38d54661e2a",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

@@ -380,10 +380,16 @@
       "sourceId": "fooz-upute-seminarski-2023",
       "sourcePage": "IZVORI S INTERNETA",
       "quote": "Datum preuzimanja informacije s Interneta – navodi se datum nakon izraza Pristupljeno",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "foozpu-seminarski--quote-locator",
@@ -396,10 +402,16 @@
       "sourceId": "fooz-upute-seminarski-2023",
       "sourcePage": "CITIRANJE I REFERENCIRANJE KNJIGA",
       "quote": "Kada se u tekstu citiraju dijelovi teksta iz knjiga drugih autora, potrebno je navesti i broj stranice na kojoj (kojima) se nalazi preuzeti tekst.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"potrebno je\"; odnosi se na knjige)"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (modalitet: \"potrebno je\"; odnosi se na knjige) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "body",
+      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "foozpu-seminarski--element-sources",
@@ -412,10 +424,16 @@
       "sourceId": "fooz-upute-seminarski-2023",
       "sourcePage": "SLIKE (ILUSTRACIJE, FOTOGRAFIJE, MAPE, GRAFIKONI)",
       "quote": "Naziv slike, koji se uobičajeno navodi ispod slike, treba sadržavati i referencu",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "foozpu-seminarski--element-caption-rules",
@@ -432,10 +450,16 @@
       "sourceId": "fooz-upute-seminarski-2023",
       "sourcePage": "SLIKE (ILUSTRACIJE, FOTOGRAFIJE, MAPE, GRAFIKONI)",
       "quote": "Naziv slike, koji se uobičajeno navodi ispod slike",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"uobičajeno\"; izvor ne propisuje položaj naslova tablice)"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (modalitet: \"uobičajeno\"; izvor ne propisuje položaj naslova tablice) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "foozpu-seminarski--char-count",
@@ -451,10 +475,16 @@
       "sourceId": "fooz-upute-seminarski-2023",
       "sourcePage": "PISANI DIO SEMINARSKOG RADA",
       "quote": "preporučuje se opseg rada od 12 do 15 stranica, odnosno 21.600 do 27.000 slovnih mjesta uključujući razmake",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"preporučuje se\"; izvorni oblik: 21.600 do 27.000 slovnih mjesta uključujući razmake, bez ilustracija)"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (modalitet: \"preporučuje se\"; izvorni oblik: 21.600 do 27.000 slovnih mjesta uključujući razmake, bez ilustracija) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

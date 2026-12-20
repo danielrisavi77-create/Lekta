@@ -172,13 +172,13 @@
       "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Izvor kaze 'temelji se na' (nastavni materijal), ne imperativ; modalitet mora odrediti covjek. Popis literature u istom dokumentu koristi oblik s godinom u zagradi (npr. Wouters 2005a), vidi izvjestaj; izvor kaze fusnotni stil citiranja; TUMACENJE kao chicago-notes; vlasnik odlucuje."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Izvor kaze 'temelji se na' (nastavni materijal), ne imperativ; modalitet mora odrediti covjek. Popis literature u istom dokumentu koristi oblik s godinom u zagradi (npr. Wouters 2005a), vidi izvjestaj; izvor kaze fusnotni stil citiranja; TUMACENJE kao chicago-notes; vlasnik odlucuje. Provjera 2026-12-20: ostaje nacrt (Izvor samo opisuje fusnotni stil bez imena stila (Chicago se ne spominje), pa je naziv tumačenje.)."
     },
     {
       "ruleId": "unidu-umjetnost-diplomski--element-caption-figure",
       "modality": "directive",
       "scope": "whole",
-      "modalitySource": "mechanical",
+      "modalitySource": "human",
       "checkId": "element-caption-rules",
       "value": {
         "captionPosition": {
@@ -192,18 +192,20 @@
       "sourceId": "unidu-umjetnost-naputak",
       "sourcePage": "Naputak, §II.II Tehnicko uredjivanje (str. 6)",
       "quote": "Redni broj i opis piše se ispod svake slike",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-20",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Odvojen unos od tablice (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Odvojen unos od tablice (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "verifiedHash": "b32d0ccdbeee0feee481322968511f37442c5a1caec3df968cb568ffbf1ef138",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unidu-umjetnost-diplomski--element-caption-table",
       "modality": "directive",
       "scope": "whole",
-      "modalitySource": "mechanical",
+      "modalitySource": "human",
       "checkId": "element-caption-rules",
       "value": {
         "captionPosition": {
@@ -217,12 +219,14 @@
       "sourceId": "unidu-umjetnost-naputak",
       "sourcePage": "Naputak, §II.II Tehnicko uredjivanje (str. 6)",
       "quote": "Svaka tablica u radu treba biti numerirana i opisana, što se piše iznad tablice",
-      "status": "draft",
-      "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "status": "verified",
+      "scored": true,
+      "lastVerified": "2026-12-20",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Odvojen unos od slike (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Odvojen unos od slike (isti checkId): poznata napomena iz elektro-zavrsni da compiler zamjenjuje vrijednost, pa spajanje treba rijesiti odvojeno. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "verifiedHash": "b32d0ccdbeee0feee481322968511f37442c5a1caec3df968cb568ffbf1ef138",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unidu-umjetnost-diplomski--required-sections",

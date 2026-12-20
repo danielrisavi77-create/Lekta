@@ -264,10 +264,16 @@
       "sourceId": "unizd-ekologija-upute",
       "sourcePage": "Prilog 2, Pisanje završnog rada, Sažetak",
       "quote": "Iza sažetka treba navesti minimalno 3 do 10 ključnih riječi/key words.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "fd76f1f3416ffefa085dc206b72206ade3c15ca79698b58dd05f3aaa59ae71f0",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-ekologija-zavrsni--abstract-length",
@@ -284,10 +290,16 @@
       "sourceId": "unizd-ekologija-upute",
       "sourcePage": "Prilog 2, Pisanje završnog rada, Sažetak",
       "quote": "Poželjan opseg sažetka je do 250 riječi. Sažetak mora biti strukturiran sukladno strukturi završnog rada (bez podnaslova). Sažetak se piše na hrvatskom i engleskom jeziku.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; modalitet izvora: 'Poželjan opseg sažetka je do 250 riječi'; granica je navedena za sažetak opcenito, enMax je tumacenje"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; modalitet izvora: 'Poželjan opseg sažetka je do 250 riječi'; granica je navedena za sažetak opcenito, enMax je tumacenje Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "fd76f1f3416ffefa085dc206b72206ade3c15ca79698b58dd05f3aaa59ae71f0",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-ekologija-zavrsni--access-date",
@@ -300,10 +312,16 @@
       "sourceId": "unizd-ekologija-upute",
       "sourcePage": "Prilog 2, Popis literature, Rad objavljen na web stranicama",
       "quote": "Prezime autora, inicijal imena (godina objavljivanja): Naslov rada, web. Stranica objavljivanja, datum pristupanja informaciji",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "fd76f1f3416ffefa085dc206b72206ade3c15ca79698b58dd05f3aaa59ae71f0",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-ekologija-zavrsni--element-sources",
@@ -316,10 +334,16 @@
       "sourceId": "unizd-ekologija-upute",
       "sourcePage": "Prilog 2, Tablice, crteži, slike i grafikoni",
       "quote": "Njihov naslov mora ukratko sadržavati odgovor na pitanja što se njima želi pokazati te se uz njih, mora naznačiti i izvor iz kojeg su preuzeti.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "fd76f1f3416ffefa085dc206b72206ade3c15ca79698b58dd05f3aaa59ae71f0",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-ekologija-zavrsni--citation-style",
@@ -335,7 +359,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; TUMACENJE: izvor kaze 'modificirani harvardski stil', upisan najblizi token harvard"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; TUMACENJE: izvor kaze 'modificirani harvardski stil', upisan najblizi token harvard Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer motor danas koristi korisnikov odabir stila; promjenu stila odobrava vlasnik."
     }
   ]
 }

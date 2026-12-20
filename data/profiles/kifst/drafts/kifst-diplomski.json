@@ -154,7 +154,11 @@
     {
       "ruleId": "kifst-diplomski--abstract-length",
       "checkId": "abstract-length",
-      "value": {"hrMax": 300, "enMax": 300, "bilingual": true},
+      "value": {
+        "hrMax": 300,
+        "enMax": 300,
+        "bilingual": true
+      },
       "category": "scope",
       "label": "Sažetak do 300 riječi (hrvatski i engleski)",
       "machineCheckable": true,
@@ -162,15 +166,26 @@
       "sourceId": "kifst-upute-diplomski-2022",
       "sourcePage": "Predložak: SAŽETAK i ABSTRACT",
       "quote": "Sažetak mora sadržavati do maksimalno 300 riječi.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Za engleski sažetak izvor kaže: \"Sažetak na engleskom jeziku koji mora sadržavati do maksimalno 300 riječi\". Naslov izvora je \"Upute za izradu diplomskog rada stručna tema\"; ne razlikuje se je li predložak i za znanstveno-istraživačku temu."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Za engleski sažetak izvor kaže: \"Sažetak na engleskom jeziku koji mora sadržavati do maksimalno 300 riječi\". Naslov izvora je \"Upute za izradu diplomskog rada stručna tema\"; ne razlikuje se je li predložak i za znanstveno-istraživačku temu. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "3e8c1c64d65d5427dade6c25e0bf4a7df0535a56309f5270afff7d4d52533a0a",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "kifst-diplomski--element-caption-rules",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above", "figure": "below"}},
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
       "category": "format",
       "label": "Opis tablice iznad, opis slike i grafikona ispod",
       "machineCheckable": true,
@@ -178,10 +193,16 @@
       "sourceId": "kifst-upute-diplomski-2022",
       "sourcePage": "Izgled diplomskog rada",
       "quote": "Kratak opis slike ili grafikona stavlja se ispod slike odnosno grafikona, a opis tablice stavlja se neposredno iznad tablice.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "3e8c1c64d65d5427dade6c25e0bf4a7df0535a56309f5270afff7d4d52533a0a",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "kifst-diplomski--quote-locator",
@@ -194,10 +215,16 @@
       "sourceId": "kifst-upute-diplomski-2022",
       "sourcePage": "Navođenje literature, literatura u tekstu",
       "quote": "citat treba staviti u navodnike i napisati na kojoj stranici izvornika se nalazi",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Odnosi se na doslovno prepisivanje (citiranje)."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Odnosi se na doslovno prepisivanje (citiranje). Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "body",
+      "verifiedHash": "3e8c1c64d65d5427dade6c25e0bf4a7df0535a56309f5270afff7d4d52533a0a",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-03"

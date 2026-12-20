@@ -218,7 +218,11 @@
     {
       "ruleId": "riteh-zavrsni--element-caption-rules-table",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above"}},
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
       "category": "format",
       "label": "Položaj natpisa tablice",
       "machineCheckable": true,
@@ -226,15 +230,25 @@
       "sourceId": "riteh-upute-radovi-2025",
       "sourcePage": "PDF str. 4",
       "quote": "Naslov tablice dolazi iznad nje.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "017dda8a9896c3a7e61d4d44b00c9a209640e79eb5716742590b3a6167f8f2db",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "riteh-zavrsni--element-caption-rules-figure",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"figure": "below"}},
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
       "category": "format",
       "label": "Položaj natpisa slike",
       "machineCheckable": true,
@@ -242,10 +256,16 @@
       "sourceId": "riteh-upute-radovi-2025",
       "sourcePage": "PDF str. 5",
       "quote": "Naslov slike dolazi ispod nje i svaka slika mora biti numerirana.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "017dda8a9896c3a7e61d4d44b00c9a209640e79eb5716742590b3a6167f8f2db",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "riteh-zavrsni--element-sources",
@@ -258,15 +278,27 @@
       "sourceId": "riteh-upute-radovi-2025",
       "sourcePage": "PDF str. 5",
       "quote": "Ako se slika preuzima iz literature, na kraju naziva potrebno je navesti referencu odakle je slika preuzeta",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Za tablice izvor kaže \"poželjno je navesti referencu\" (str. 4)."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Za tablice izvor kaže \"poželjno je navesti referencu\" (str. 4). Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "017dda8a9896c3a7e61d4d44b00c9a209640e79eb5716742590b3a6167f8f2db",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "riteh-zavrsni--required-sections",
       "checkId": "required-sections",
-      "value": ["Sadržaj", "Uvod", "Zaključak", "Literatura", "Sažetak i ključne riječi na hrvatskom i engleskom jeziku"],
+      "value": [
+        "Sadržaj",
+        "Uvod",
+        "Zaključak",
+        "Literatura",
+        "Sažetak i ključne riječi na hrvatskom i engleskom jeziku"
+      ],
       "category": "structure",
       "label": "Obvezni dijelovi rada",
       "machineCheckable": true,
@@ -274,10 +306,16 @@
       "sourceId": "riteh-upute-radovi-2025",
       "sourcePage": "PDF str. 2",
       "quote": "Rad je potrebno podijeliti na poglavlja sa sljedećom strukturom:",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Citat je samo uvodni redak popisa. Izostavljeni su \"Poglavlja\" (slobodni naslovi) te \"Popis oznaka i kratica (po potrebi)\" i \"Dodatak A, B, ... (po potrebi)\"."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Citat je samo uvodni redak popisa. Izostavljeni su \"Poglavlja\" (slobodni naslovi) te \"Popis oznaka i kratica (po potrebi)\" i \"Dodatak A, B, ... (po potrebi)\". Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "017dda8a9896c3a7e61d4d44b00c9a209640e79eb5716742590b3a6167f8f2db",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-03"

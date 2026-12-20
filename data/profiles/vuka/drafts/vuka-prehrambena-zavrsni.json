@@ -85,10 +85,16 @@
       "sourceId": "vuka-prehrambena-upute-2025",
       "sourcePage": "poglavlje Struktura završnog rada",
       "quote": "Sažetak mora biti napisan na hrvatskom i engleskom jeziku.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "e34ef7c2c471f8ad43c0d3ce25d249fe8c3a28e5491dc2ca452c002ffadd4310",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuka-prehrambena-zavrsni--page-count",
@@ -103,10 +109,16 @@
       "sourceId": "vuka-prehrambena-upute-2025",
       "sourcePage": "poglavlje Struktura završnog rada",
       "quote": "Preporuča se da završni rad sadržava minimalno 30 stranica, s 1800 znakova po stranici",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet izvora: 'Preporuča se'. Izvor dalje kaze 'odnosno oko 25 stranica rada bez dodataka'."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Modalitet izvora: 'Preporuča se'. Izvor dalje kaze 'odnosno oko 25 stranica rada bez dodataka'. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "e34ef7c2c471f8ad43c0d3ce25d249fe8c3a28e5491dc2ca452c002ffadd4310",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuka-prehrambena-zavrsni--element-caption-rules-table",
@@ -123,10 +135,16 @@
       "sourceId": "vuka-prehrambena-upute-2025",
       "sourcePage": "poglavlje Rezultati",
       "quote": "Naziv tablice se piše iznad tablice.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "e34ef7c2c471f8ad43c0d3ce25d249fe8c3a28e5491dc2ca452c002ffadd4310",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuka-prehrambena-zavrsni--element-caption-rules-figure",
@@ -143,10 +161,16 @@
       "sourceId": "vuka-prehrambena-upute-2025",
       "sourcePage": "poglavlje Rezultati",
       "quote": "Naziv slikovnog prikaza se piše ispod slike.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "e34ef7c2c471f8ad43c0d3ce25d249fe8c3a28e5491dc2ca452c002ffadd4310",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuka-prehrambena-zavrsni--element-sources",
@@ -159,10 +183,16 @@
       "sourceId": "vuka-prehrambena-upute-2025",
       "sourcePage": "poglavlje Rezultati",
       "quote": "Nazivi slika i tablica u teorijskom dijelu moraju biti popraćeni odgovarajućim literaturnim citatom.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor to trazi samo za teorijski dio."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvor to trazi samo za teorijski dio. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "e34ef7c2c471f8ad43c0d3ce25d249fe8c3a28e5491dc2ca452c002ffadd4310",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vuka-prehrambena-zavrsni--citation-style",
@@ -178,7 +208,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze citiranje u tekstu (Prezime, godina), popis abecednim redom; stil nije imenovan pa custom."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze citiranje u tekstu (Prezime, godina), popis abecednim redom; stil nije imenovan pa custom. Provjera 2026-12-20: ostaje nacrt (Izvor ne imenuje stil citiranja (fusnote odnosno Prezime, godina); custom nije dopušten.)."
     }
   ]
 }

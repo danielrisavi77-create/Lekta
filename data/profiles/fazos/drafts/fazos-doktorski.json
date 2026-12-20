@@ -100,7 +100,10 @@
     {
       "ruleId": "fazos-doktorski--page-count",
       "checkId": "page-count",
-      "value": {"min": 100, "max": 200},
+      "value": {
+        "min": 100,
+        "max": 200
+      },
       "category": "scope",
       "label": "Opseg (100 do 200 stranica)",
       "machineCheckable": true,
@@ -108,15 +111,34 @@
       "sourceId": "fazos-obrazac13-doktorski-2024",
       "sourcePage": "Obrazac 13, odjeljak 1. UVOD (opseg i oblikovanje doktorskog rada)",
       "quote": "Opseg doktorskog rada ne propisuje se precizno, ali u pravilu ne treba biti manji od 100 niti veći od 200 stranica",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Modalitet doslovno: \"ne propisuje se precizno, ali u pravilu ne treba biti manji od 100 niti veći od 200 stranica\"."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Modalitet doslovno: \"ne propisuje se precizno, ali u pravilu ne treba biti manji od 100 niti veći od 200 stranica\". Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "8b044709605bafbeed44595e8b039dff62cab86542268b16380579d4608b42ad",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fazos-doktorski--required-sections",
       "checkId": "required-sections",
-      "value": ["Uvod", "Pregled literature", "Cilj istraživanja", "Materijal i metode rada", "Rezultati istraživanja", "Rasprava", "Zaključci", "Literatura", "Sažetak", "Summary", "Prilog", "Životopis"],
+      "value": [
+        "Uvod",
+        "Pregled literature",
+        "Cilj istraživanja",
+        "Materijal i metode rada",
+        "Rezultati istraživanja",
+        "Rasprava",
+        "Zaključci",
+        "Literatura",
+        "Sažetak",
+        "Summary",
+        "Prilog",
+        "Životopis"
+      ],
       "category": "structure",
       "label": "Obvezni dijelovi doktorskog rada",
       "machineCheckable": true,
@@ -124,10 +146,16 @@
       "sourceId": "fazos-obrazac13-doktorski-2024",
       "sourcePage": "Obrazac 13, odjeljak 1. UVOD (opseg i oblikovanje doktorskog rada)",
       "quote": "Doktorski rad mora sadržavati slijedeće dijelove: Uvod, Pregled literature, Cilj istraživanja, Materijal i metode rada, Rezultate istraživanja, Raspravu, Zaključke, Literaturu, Sažetak, Summary, (Prilog) i Životopis.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Prilog je u izvoru u zagradi (neobvezan); nazivi su u izvoru u akuzativu (Rezultate, Raspravu, Zaključke, Literaturu), ovdje u nominativu. Izvor dodaje: \"Struktura navedenih dijelova prikazana u ovom obrascu je prijedlog, ona može biti i ponešto izmijenjena.\""
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Prilog je u izvoru u zagradi (neobvezan); nazivi su u izvoru u akuzativu (Rezultate, Raspravu, Zaključke, Literaturu), ovdje u nominativu. Izvor dodaje: \"Struktura navedenih dijelova prikazana u ovom obrascu je prijedlog, ona može biti i ponešto izmijenjena.\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "8b044709605bafbeed44595e8b039dff62cab86542268b16380579d4608b42ad",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

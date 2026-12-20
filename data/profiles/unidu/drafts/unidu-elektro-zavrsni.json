@@ -173,9 +173,9 @@
     },
     {
       "ruleId": "unidu-elektro-zavrsni--heading-rules",
-      "modality": "directive",
+      "modality": "recommendation",
       "scope": "whole",
-      "modalitySource": "mechanical",
+      "modalitySource": "human",
       "checkId": "heading-rules",
       "value": {
         "maxLevel": 4
@@ -187,18 +187,17 @@
       "sourceId": "unidu-fepr-predlozak-ocjenski-2024",
       "sourcePage": "PDF str. 8, Napomene uz poglavlje 1 Uvod",
       "quote": "Razradu sadržaja poglavlja na 5. i dublje razine ne treba koristiti!",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "lastVerified": null,
-      "verifiedBy": null,
+      "lastVerified": "2026-12-20",
+      "verifiedBy": "Daniel Risavi",
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika. Isti odlomak kaze da je razrada na 4. razinu najcesce nepotrebna na radovima preddiplomske i diplomske razine, ali se uz dogovor s mentorom smije koristiti."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Isti odlomak kaze da je razrada na 4. razinu najcesce nepotrebna na radovima preddiplomske i diplomske razine, ali se uz dogovor s mentorom smije koristiti. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "verifiedHash": "b92cf07e281f7aea71cfdcb93b5b9b44d755fd61143ea5f64a8d489cf5b3f203",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unidu-elektro-zavrsni--citation-style",
-      "modality": "directive",
-      "scope": "whole",
-      "modalitySource": "mechanical",
       "checkId": "citation-style",
       "value": "ieee",
       "category": "citation",
@@ -210,10 +209,9 @@
       "quote": "Na kraju rada u poglavlju s popisom literature trebaju se navesti svi citirani izvori prema redosljedu citiranja u tekstu rada, korištenjem pravila IEEE sustava referenciranja [1].",
       "status": "draft",
       "scored": false,
-      "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika; izvor imenuje IEEE; kanonski token ieee."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; izvor imenuje IEEE; kanonski token ieee. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer motor danas koristi drugi stil (custom); promjenu stila odobrava vlasnik."
     }
   ]
 }

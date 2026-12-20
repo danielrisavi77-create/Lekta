@@ -297,7 +297,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaže \"minimalan broj ... 35 - 40\"; upisana je donja vrijednost 35 kao min, bez max (izvor gornju granicu ne postavlja). Čovjek treba odlučiti je li min 35 ili 40."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaže \"minimalan broj ... 35 - 40\"; upisana je donja vrijednost 35 kao min, bez max (izvor gornju granicu ne postavlja). Čovjek treba odlučiti je li min 35 ili 40. Provjera 2026-12-20: ostaje nacrt (Izvor kaže 'minimalan broj stranica 35 - 40', pa nije jasno je li minimum 35 ili 40.)."
     },
     {
       "ruleId": "unizd-pedagogija-diplomski--keywords",
@@ -313,10 +313,16 @@
       "sourceId": "unizd-pedagogija-upute-2019",
       "sourcePage": "10. Sažetak i Ključne riječi/Summary & Key words",
       "quote": "ključne riječi/key words (3 do 6 riječi)",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor traži da se navode abecednim redom, na hrvatskom i engleskom jeziku. Modalitet doslovno: \"mora sadržavati\"."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvor traži da se navode abecednim redom, na hrvatskom i engleskom jeziku. Modalitet doslovno: \"mora sadržavati\". Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "380e2f937442f9fd06470b6f03f23b28dbd957b32df38405e0681d3647903ac1",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-pedagogija-diplomski--abstract-length",
@@ -331,10 +337,16 @@
       "sourceId": "unizd-pedagogija-upute-2019",
       "sourcePage": "10. Sažetak i Ključne riječi/Summary & Key words",
       "quote": "Sažetak treba iznositi između 200 i 300 riječi.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor navodi i donju granicu 200 riječi (oblik vrijednosti je ne dopušta) te ne kaže izričito vrijedi li raspon i za engleski sažetak. Modalitet doslovno: \"treba iznositi\"."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvor navodi i donju granicu 200 riječi (oblik vrijednosti je ne dopušta) te ne kaže izričito vrijedi li raspon i za engleski sažetak. Modalitet doslovno: \"treba iznositi\". Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "380e2f937442f9fd06470b6f03f23b28dbd957b32df38405e0681d3647903ac1",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-pedagogija-diplomski--element-sources",
@@ -347,10 +359,16 @@
       "sourceId": "unizd-pedagogija-upute-2019",
       "sourcePage": "11. Opće upute",
       "quote": "Tablice i slike moraju imati naznaku (Tablica, Slika i sl.), odgovarajući redni broj, naslov i izvor podataka (izuzev u slučaju originalno kreiranih grafičkih prikaza).",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izuzetak: originalno kreirani grafički prikazi."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izuzetak: originalno kreirani grafički prikazi. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "380e2f937442f9fd06470b6f03f23b28dbd957b32df38405e0681d3647903ac1",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-pedagogija-diplomski--access-date",
@@ -363,10 +381,16 @@
       "sourceId": "unizd-pedagogija-upute-2019",
       "sourcePage": "7. Popis literature",
       "quote": "web stranicu i datum pristupa mrežnoj stranici",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Isto za mrežnu stranicu bez autora: \"datum pristupa mrežnoj stranici\"."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Isto za mrežnu stranicu bez autora: \"datum pristupa mrežnoj stranici\". Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "380e2f937442f9fd06470b6f03f23b28dbd957b32df38405e0681d3647903ac1",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-pedagogija-diplomski--quote-locator",
@@ -379,10 +403,16 @@
       "sourceId": "unizd-pedagogija-upute-2019",
       "sourcePage": "11. Opće upute",
       "quote": "U slučaju izravnog navođenja, tj. citiranja navodi se izvor podataka u zagradama i to prezime autora, godina izdanja, dvotočka te stranica na kojoj se nalazi navedeni podatak.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor traži stranicu uz izravno navođenje (citat); za parafrazu navodi samo prezime i godinu."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvor traži stranicu uz izravno navođenje (citat); za parafrazu navodi samo prezime i godinu. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "body",
+      "verifiedHash": "380e2f937442f9fd06470b6f03f23b28dbd957b32df38405e0681d3647903ac1",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-pedagogija-diplomski--required-sections",
@@ -411,7 +441,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je naslov popisa; stavke su u zasebnim recima. Modalitet doslovno: \"Okvirna\". Izvor (11. Opće upute) kaže da se kod neempirijskog rada metodologija smješta iza uvoda, a prije teorijske razrade; Metodologija i Analiza vrijede samo za empirijski rad."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je naslov popisa; stavke su u zasebnim recima. Modalitet doslovno: \"Okvirna\". Izvor (11. Opće upute) kaže da se kod neempirijskog rada metodologija smješta iza uvoda, a prije teorijske razrade; Metodologija i Analiza vrijede samo za empirijski rad. Provjera 2026-12-20: ostaje nacrt (Izvor navodi 'okvirnu' strukturu, a Metodologija, Analiza i Popis tablica i slika ovise o empirijskom radu ili nisu obvezni.)."
     }
   ],
   "generatedAt": "2026-07-02"

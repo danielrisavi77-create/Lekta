@@ -169,7 +169,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor kaže \"ICMJE (ranije Vancouverski stil)\", upisan najbliži token vancouver; citat je u izvoru podijeljen u retke"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor kaže \"ICMJE (ranije Vancouverski stil)\", upisan najbliži token vancouver; citat je u izvoru podijeljen u retke Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer motor danas koristi korisnikov odabir stila; promjenu stila odobrava vlasnik."
     },
     {
       "ruleId": "hks-medicinski-specijalisticki--abstract-length",
@@ -185,10 +185,16 @@
       "sourceId": "hks-upute-oblikovanje-specijalisticki-2025",
       "sourcePage": "Uvodne stranice, 4. stranica Sažetak i ključne riječi",
       "quote": "Sažetak na hrvatskom jeziku mora sadržavati sve bitne činjenice iznesene u radu i opsegom ne smije prijeći 250 riječi.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; granica je navedena za hrvatski sažetak, engleski sažetak (Summary) je prijevod hrvatskog, za njega zasebna granica nije navedena; citat je u izvoru podijeljen u dva retka"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; granica je navedena za hrvatski sažetak, engleski sažetak (Summary) je prijevod hrvatskog, za njega zasebna granica nije navedena; citat je u izvoru podijeljen u dva retka Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "22fdb1fa4a4373a5f35a5937b98a1c77217d4134496a663b13d57d995efc8e7a",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "hks-medicinski-specijalisticki--keywords",
@@ -204,10 +210,16 @@
       "sourceId": "hks-upute-oblikovanje-specijalisticki-2025",
       "sourcePage": "Uvodne stranice, 4. stranica Sažetak i ključne riječi",
       "quote": "Ispod sažetka se navodi 3 do 6 ključnih riječi koje najbolje opisuju rad.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "22fdb1fa4a4373a5f35a5937b98a1c77217d4134496a663b13d57d995efc8e7a",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "hks-medicinski-specijalisticki--element-caption-rules",
@@ -225,10 +237,16 @@
       "sourceId": "hks-upute-oblikovanje-specijalisticki-2025",
       "sourcePage": "Ilustracije",
       "quote": "Brojevi i naslovi tablica nalaze se uvijek iznad tablica. Brojevi i naslovi slika nalaze se uvijek ispod slika.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "22fdb1fa4a4373a5f35a5937b98a1c77217d4134496a663b13d57d995efc8e7a",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "hks-medicinski-specijalisticki--element-sources",
@@ -241,10 +259,16 @@
       "sourceId": "hks-upute-oblikovanje-specijalisticki-2025",
       "sourcePage": "Ilustracije",
       "quote": "Ukoliko ilustracija nije izvorni doprinos autora specijalističkog rada, obavezno je navođenje izvora",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; vrijedi i za ilustracije s interneta; citat je u izvoru podijeljen u dva retka"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; vrijedi i za ilustracije s interneta; citat je u izvoru podijeljen u dva retka Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "22fdb1fa4a4373a5f35a5937b98a1c77217d4134496a663b13d57d995efc8e7a",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

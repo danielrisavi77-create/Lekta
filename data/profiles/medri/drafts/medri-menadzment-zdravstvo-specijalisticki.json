@@ -145,10 +145,15 @@
       "sourceId": "medri-naputak-menadzment-zdravstvo-2021",
       "sourcePage": "3. Sažetak",
       "quote": "Slijede strukturirani Sažetak rada na hrvatskom jeziku (jedna stranica teksta, uobičajeno 200-250 riječi)",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet doslovno: 'uobičajeno 200-250 riječi'. Granica je navedena samo za hrvatski sažetak."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Modalitet doslovno: 'uobičajeno 200-250 riječi'. Granica je navedena samo za hrvatski sažetak. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "verifiedHash": "f925a46f7e16c712f8a047b333b04cee78c736ba9d4145bc4262d3d3d5ae3ef0",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "medri-menadzment-zdravstvo-specijalisticki--element-caption-rules",
@@ -167,10 +172,15 @@
       "sourceId": "medri-naputak-menadzment-zdravstvo-2021",
       "sourcePage": "5. Prilozi",
       "quote": "Naslovi slika nalaze se uvijek ispod tijela slika, a naslovi tablica nalaze se uvijek iznad tijela tablica.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "verifiedHash": "f925a46f7e16c712f8a047b333b04cee78c736ba9d4145bc4262d3d3d5ae3ef0",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "medri-menadzment-zdravstvo-specijalisticki--required-sections",
@@ -192,10 +202,15 @@
       "sourceId": "medri-naputak-menadzment-zdravstvo-2021",
       "sourcePage": "4. Dijelovi završnog rada",
       "quote": "Obvezatni dijelovi rada koji slijede su:",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Citat je uvodni redak popisa."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Citat je uvodni redak popisa. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "verifiedHash": "f925a46f7e16c712f8a047b333b04cee78c736ba9d4145bc4262d3d3d5ae3ef0",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

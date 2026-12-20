@@ -238,7 +238,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvorni oblik: najmanje 25 autorskih kartica (45.000 znakova), preporuča se najviše 70 (126.000 znakova); modalitet donje granice: \"ne može biti manji\", gornje: \"preporuča se\"; opseg se odnosi na razradu rada)"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvorni oblik: najmanje 25 autorskih kartica (45.000 znakova), preporuča se najviše 70 (126.000 znakova); modalitet donje granice: \"ne može biti manji\", gornje: \"preporuča se\"; opseg se odnosi na razradu rada) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "securus-zavrsni--keywords",
@@ -256,7 +256,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "securus-zavrsni--heading-rules",
@@ -274,7 +274,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: ograničenje se odnosi na strukturu sadržaja, upisano kao dubina naslova)"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (TUMACENJE: ograničenje se odnosi na strukturu sadržaja, upisano kao dubina naslova) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "securus-zavrsni--element-caption-rules",
@@ -295,7 +295,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "securus-zavrsni--element-sources",
@@ -311,7 +311,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (vrijedi za prikaze kojima student nije autor; za izvorni prilog autora izvor se navodi kao \"Izvor: ...\")"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (vrijedi za prikaze kojima student nije autor; za izvorni prilog autora izvor se navodi kao \"Izvor: ...\") Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     }
   ],
   "generatedAt": "2026-07-17"

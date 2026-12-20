@@ -1146,7 +1146,7 @@
       "integrityFailure": null
     }
   ],
-  "generatedAt": "2026-12-12T17:09:39.872Z",
-  "generatedFromCommit": "57abbcfda4fdf708b212212e74aa5d6c988d4baa",
+  "generatedAt": "2026-12-20T02:00:05.202Z",
+  "generatedFromCommit": "7fd2b5bc25a3b61df0df85de9236a67e095f43b3",
   "generator": "npm run repair-net -- --write"
 }

@@ -227,10 +227,16 @@
       "sourceId": "pmf-biol-upute-diplomski-2026",
       "sourcePage": "odjeljak Dijelovi diplomskog rada, 5) Temeljna dokumentacijska kartica",
       "quote": "Sažetak se piše u jednom odlomku i ne smije biti duži od 200 riječi.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; sažetak je dio Temeljne dokumentacijske kartice; Basic documentation card sadrži iste podatke na engleskom, ali engleska granica nije izričito navedena pa enMax nije upisan"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; sažetak je dio Temeljne dokumentacijske kartice; Basic documentation card sadrži iste podatke na engleskom, ali engleska granica nije izričito navedena pa enMax nije upisan Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "ee15276e21d30ee18c921eed75a144a111a51e913f411047b7d122ab67bbc641",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pmf-biologija-graduate--keywords",
@@ -246,10 +252,16 @@
       "sourceId": "pmf-biol-upute-diplomski-2026",
       "sourcePage": "odjeljak Dijelovi diplomskog rada, 5) Temeljna dokumentacijska kartica",
       "quote": "od 3 do 6 pojmova, navode se ispod sažetka",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "ee15276e21d30ee18c921eed75a144a111a51e913f411047b7d122ab67bbc641",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pmf-biologija-graduate--element-caption-rules",
@@ -267,10 +279,16 @@
       "sourceId": "pmf-biol-upute-diplomski-2026",
       "sourcePage": "odjeljak Dijelovi diplomskog rada, Rezultati",
       "quote": "Naslov slike (grafički prikazi su također slike) piše se ispod slike, a naslov tablice navodi se iznad tablice",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "ee15276e21d30ee18c921eed75a144a111a51e913f411047b7d122ab67bbc641",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "pmf-biologija-graduate--element-sources",
@@ -283,10 +301,16 @@
       "sourceId": "pmf-biol-upute-diplomski-2026",
       "sourcePage": "odjeljak Dijelovi diplomskog rada, 9) Uvod",
       "quote": "a uz svaki slikovni prikaz potrebno je navesti izvor",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika; TUMACENJE: izvor to traži za slike i slikovne prikaze preuzete iz drugih izvora; za tablice izvor ne navodi izričito"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; TUMACENJE: izvor to traži za slike i slikovne prikaze preuzete iz drugih izvora; za tablice izvor ne navodi izričito Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "ee15276e21d30ee18c921eed75a144a111a51e913f411047b7d122ab67bbc641",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

@@ -145,10 +145,16 @@
       "sourceId": "ffos-pedagogija-upute-doktorski-2022",
       "sourcePage": "odjeljak 2, Ilustracije (tablice i slike)",
       "quote": "Brojevi i naslovi tablica nalaze se uvijek iznad tablica.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "30ff44a6c1e1a7dfdec5600ab084ab15e1fefb495cbdb6d91d59e9158f9ea4f7",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ffos-pedagogija-doktorski--element-caption-rules-figure",
@@ -165,10 +171,16 @@
       "sourceId": "ffos-pedagogija-upute-doktorski-2022",
       "sourcePage": "odjeljak 2, Ilustracije (tablice i slike)",
       "quote": "Brojevi i naslovi slika i grafikona nalaze se uvijek ispod slika.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "30ff44a6c1e1a7dfdec5600ab084ab15e1fefb495cbdb6d91d59e9158f9ea4f7",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ffos-pedagogija-doktorski--element-sources",
@@ -181,10 +193,16 @@
       "sourceId": "ffos-pedagogija-upute-doktorski-2022",
       "sourcePage": "odjeljak 2, Ilustracije (tablice i slike)",
       "quote": "Ako ilustracija nije izvoran doprinos autora obavezno je navođenje izvora (ako je ilustracija već objavljena), odnosno autora (ako ilustracija još nije objavljena) od kojeg je preuzeta. Izvor se navodi neposredno ispod ilustracije.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Uvjet: samo kad ilustracija nije izvoran doprinos autora"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Uvjet: samo kad ilustracija nije izvoran doprinos autora Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "30ff44a6c1e1a7dfdec5600ab084ab15e1fefb495cbdb6d91d59e9158f9ea4f7",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ffos-pedagogija-doktorski--quote-locator",
@@ -197,10 +215,16 @@
       "sourceId": "ffos-pedagogija-upute-doktorski-2022",
       "sourcePage": "odjeljak 3, Navodi i citati u tekstu rada",
       "quote": "Ako se citira neki specifični dio teksta djela ili se upućuje, primjerice, na slikovni prikaz, tada je uz prezime i godinu potrebno navesti i stranicu ili stranice",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "body",
+      "verifiedHash": "30ff44a6c1e1a7dfdec5600ab084ab15e1fefb495cbdb6d91d59e9158f9ea4f7",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ffos-pedagogija-doktorski--abstract-length",
@@ -216,10 +240,16 @@
       "sourceId": "ffos-pedagogija-upute-doktorski-2022",
       "sourcePage": "odjeljak 3, Sažetak i ključne riječi",
       "quote": "Sažetak ne treba biti predugačak (obično obuhvaća 1 karticu teksta).",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet: \"obično obuhvaća 1 karticu teksta\"; TUMACENJE: 1 kartica = 1800 znakova prema odjeljku 2 izvora; dvojezičnost iz retka \"Sažetak rada i ključne riječi pišu se na hrvatskom jeziku i na engleskom jeziku\""
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Modalitet: \"obično obuhvaća 1 karticu teksta\"; TUMACENJE: 1 kartica = 1800 znakova prema odjeljku 2 izvora; dvojezičnost iz retka \"Sažetak rada i ključne riječi pišu se na hrvatskom jeziku i na engleskom jeziku\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "30ff44a6c1e1a7dfdec5600ab084ab15e1fefb495cbdb6d91d59e9158f9ea4f7",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ffos-pedagogija-doktorski--citation-style",
@@ -235,7 +265,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet: \"najčešće se primjenjuje stil APA (American Psychological Association) koji doktorand treba dosljedno primjenjivati u svom radu\"; TUMACENJE: izvor navodi APA 7. izdanje kao stil primjera u uputama"
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Modalitet: \"najčešće se primjenjuje stil APA (American Psychological Association) koji doktorand treba dosljedno primjenjivati u svom radu\"; TUMACENJE: izvor navodi APA 7. izdanje kao stil primjera u uputama Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer motor danas koristi korisnikov odabir stila; promjenu stila odobrava vlasnik."
     },
     {
       "ruleId": "ffos-pedagogija-doktorski--required-sections",
@@ -262,10 +292,16 @@
       "sourceId": "ffos-pedagogija-upute-doktorski-2022",
       "sourcePage": "odjeljak 3, Struktura doktorskoga rada, sadržaj i oblikovanje dijelova rada",
       "quote": "Doktorski rad u polju pedagogije obuhvaća, u pravilu, sljedeće dijelove:",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet: \"u pravilu\"; citat pokriva samo uvodni redak popisa, stavke su preuzete iz popisa ispod njega; stavke \"Zahvale\" i \"Prilozi\" u izvoru su označene kao neobavezne"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Modalitet: \"u pravilu\"; citat pokriva samo uvodni redak popisa, stavke su preuzete iz popisa ispod njega; stavke \"Zahvale\" i \"Prilozi\" u izvoru su označene kao neobavezne Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "30ff44a6c1e1a7dfdec5600ab084ab15e1fefb495cbdb6d91d59e9158f9ea4f7",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

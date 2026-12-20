@@ -157,7 +157,9 @@
     {
       "ruleId": "fdmz-diplomski--page-count",
       "checkId": "page-count",
-      "value": {"min": 20},
+      "value": {
+        "min": 20
+      },
       "category": "scope",
       "label": "Opseg (najmanje 20 stranica)",
       "machineCheckable": true,
@@ -165,15 +167,25 @@
       "sourceId": "fdmz-upute-2025",
       "sourcePage": "Oblikovanje rada (pismo i tekst)",
       "quote": "Diplomski rad treba imati najmanje 20 računalno ispisanih stranica",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Izvor dodaje: ne računajući naslovnu stranicu, sažetak, sadržaj, popis literature i priloge."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Izvor dodaje: ne računajući naslovnu stranicu, sažetak, sadržaj, popis literature i priloge. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "e6d87da6fc9ce038d24dec223a7ec9d94ed75dfe99e17e633144c5f1721d93ee",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fdmz-diplomski--abstract-length",
       "checkId": "abstract-length",
-      "value": {"hrMax": 250, "enMax": 350, "bilingual": true},
+      "value": {
+        "hrMax": 250,
+        "enMax": 350,
+        "bilingual": true
+      },
       "category": "scope",
       "label": "Sažetak do 250 riječi (hrvatski), do 350 (engleski)",
       "machineCheckable": true,
@@ -181,15 +193,24 @@
       "sourceId": "fdmz-upute-2025",
       "sourcePage": "2.7. Sažetak (Summary)",
       "quote": "Duljina sažetka na hrvatskome jeziku ne smije prelaziti 250 riječi.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Za engleski sažetak (zaseban odlomak, isti odjeljak) izvor kaže: \"Sažetak na engleskome jeziku može biti nešto dulji, ali ne više od 350 riječi.\""
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Za engleski sažetak (zaseban odlomak, isti odjeljak) izvor kaže: \"Sažetak na engleskome jeziku može biti nešto dulji, ali ne više od 350 riječi.\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "e6d87da6fc9ce038d24dec223a7ec9d94ed75dfe99e17e633144c5f1721d93ee",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fdmz-diplomski--keywords",
       "checkId": "keywords",
-      "value": {"min": 3, "max": 7},
+      "value": {
+        "min": 3,
+        "max": 7
+      },
       "category": "scope",
       "label": "Ključne riječi (3 do 7)",
       "machineCheckable": true,
@@ -197,15 +218,33 @@
       "sourceId": "fdmz-upute-2025",
       "sourcePage": "2.7. Sažetak (Summary)",
       "quote": "navodi se niz od tri do sedam ključnih riječi napisanih na hrvatskome jeziku",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Broj se odnosi na ključne riječi na hrvatskom; za engleski sažetak izvor navodi ključne riječi bez broja."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Broj se odnosi na ključne riječi na hrvatskom; za engleski sažetak izvor navodi ključne riječi bez broja. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "e6d87da6fc9ce038d24dec223a7ec9d94ed75dfe99e17e633144c5f1721d93ee",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fdmz-diplomski--required-sections",
       "checkId": "required-sections",
-      "value": ["Uvod", "Cilj", "Materijal i metode", "Rezultati", "Rasprava", "Zaključak", "Sažetak", "Summary", "Literatura", "Životopis", "Prilozi"],
+      "value": [
+        "Uvod",
+        "Cilj",
+        "Materijal i metode",
+        "Rezultati",
+        "Rasprava",
+        "Zaključak",
+        "Sažetak",
+        "Summary",
+        "Literatura",
+        "Životopis",
+        "Prilozi"
+      ],
       "category": "structure",
       "label": "Obvezni dijelovi istraživačkog rada",
       "machineCheckable": true,
@@ -213,15 +252,26 @@
       "sourceId": "fdmz-upute-2025",
       "sourcePage": "1. Opće upute (obvezni dijelovi rada)",
       "quote": "Znanstveni ili stručni istraživački rad ima sljedeće obvezne dijelove (redoslijedom kako je navedeno):",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Citat je uvodni redak popisa; stavke 1 do 11 stoje u zasebnim odlomcima izvora. Izvor dopušta inačice naziva (Cilj ili Ciljevi; Materijal i metode, Ispitanici i metode ili Bolesnici i metode; Zaključak ili Zaključci). Prilozi su u popisu bez oznake neobveznosti, ali na drugom mjestu stoji \"Ako postoje, posebni prilozi\". Odnosi se na istraživački rad, a ne na stručnu temu."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Citat je uvodni redak popisa; stavke 1 do 11 stoje u zasebnim odlomcima izvora. Izvor dopušta inačice naziva (Cilj ili Ciljevi; Materijal i metode, Ispitanici i metode ili Bolesnici i metode; Zaključak ili Zaključci). Prilozi su u popisu bez oznake neobveznosti, ali na drugom mjestu stoji \"Ako postoje, posebni prilozi\". Odnosi se na istraživački rad, a ne na stručnu temu. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "e6d87da6fc9ce038d24dec223a7ec9d94ed75dfe99e17e633144c5f1721d93ee",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fdmz-diplomski--element-caption-rules",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above", "figure": "below"}},
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
       "category": "format",
       "label": "Opis tablice iznad, opis slike ispod",
       "machineCheckable": true,
@@ -229,10 +279,16 @@
       "sourceId": "fdmz-upute-2025",
       "sourcePage": "2.11. Tablice, grafikoni, slike",
       "quote": "Opisi tablica nalaze se uvijek iznad tijela tablice, a opisi slika ispod tijela slika.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "e6d87da6fc9ce038d24dec223a7ec9d94ed75dfe99e17e633144c5f1721d93ee",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fdmz-diplomski--element-sources",
@@ -245,10 +301,16 @@
       "sourceId": "fdmz-upute-2025",
       "sourcePage": "2.11. Tablice, grafikoni, slike",
       "quote": "U opisu tablica i slika iz drugih izvora koje se koriste u radu, a uz pribavljeno dopuštenje, obvezno se navodi izvor.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Pravilo vrijedi samo za tablice i slike preuzete iz drugih izvora; vlastite slike imaju opis \"fotografirao autor\" ili slično."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Pravilo vrijedi samo za tablice i slike preuzete iz drugih izvora; vlastite slike imaju opis \"fotografirao autor\" ili slično. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "e6d87da6fc9ce038d24dec223a7ec9d94ed75dfe99e17e633144c5f1721d93ee",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "fdmz-diplomski--citation-style",
@@ -261,10 +323,16 @@
       "sourceId": "fdmz-upute-2025",
       "sourcePage": "2.8. Literatura (reference)",
       "quote": "Literatura se obvezno navodi vankuverskim stilom",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. TUMACENJE: izvor kaže \"vankuverskim stilom\" (hrvatski naziv za Vancouver stil), reference se nižu redoslijedom pojavljivanja u tekstu."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. TUMACENJE: izvor kaže \"vankuverskim stilom\" (hrvatski naziv za Vancouver stil), reference se nižu redoslijedom pojavljivanja u tekstu. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "e6d87da6fc9ce038d24dec223a7ec9d94ed75dfe99e17e633144c5f1721d93ee",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

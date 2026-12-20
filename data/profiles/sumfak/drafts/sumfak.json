@@ -274,7 +274,9 @@
       {
         "ruleId": "sumfak-diplomski--abstract-length",
         "checkId": "abstract-length",
-        "value": {"hrMaxChars": 1000},
+        "value": {
+          "hrMaxChars": 1000
+        },
         "category": "scope",
         "label": "Opseg sažetka",
         "machineCheckable": true,
@@ -282,15 +284,24 @@
         "sourceId": "sumfak-upute-zavrsni-diplomski-2024",
         "sourcePage": "odjeljak Struktura i sadržaj završnoga i diplomskoga rada (docx bez stranica)",
         "quote": "Opseg je sažetka do 1000 znakova s razmacima.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "sumfak-diplomski--keywords",
         "checkId": "keywords",
-        "value": {"min": 3, "max": 5},
+        "value": {
+          "min": 3,
+          "max": 5
+        },
         "category": "scope",
         "label": "Broj ključnih riječi",
         "machineCheckable": true,
@@ -298,15 +309,25 @@
         "sourceId": "sumfak-upute-zavrsni-diplomski-2024",
         "sourcePage": "odjeljak Struktura i sadržaj završnoga i diplomskoga rada (docx bez stranica)",
         "quote": "Na kraju sažetka potrebno je navesti 3 – 5 ključnih riječi.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "sumfak-diplomski--element-caption-rules-table",
         "checkId": "element-caption-rules",
-        "value": {"captionPosition": {"table": "above"}},
+        "value": {
+          "captionPosition": {
+            "table": "above"
+          }
+        },
         "category": "format",
         "label": "Položaj natpisa tablice",
         "machineCheckable": true,
@@ -314,15 +335,25 @@
         "sourceId": "sumfak-upute-zavrsni-diplomski-2024",
         "sourcePage": "odjeljak Preporuke za tehničko oblikovanje rada (docx bez stranica)",
         "quote": "naslov tablice piše se iznad tablice",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Stavka je u popisu pod naslovom \"Preporuke za tehničko oblikovanje rada\"; modalitet odjeljka je preporuka, a sama rečenica je izjavna."
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Stavka je u popisu pod naslovom \"Preporuke za tehničko oblikovanje rada\"; modalitet odjeljka je preporuka, a sama rečenica je izjavna. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "sumfak-diplomski--element-caption-rules-figure",
         "checkId": "element-caption-rules",
-        "value": {"captionPosition": {"figure": "below"}},
+        "value": {
+          "captionPosition": {
+            "figure": "below"
+          }
+        },
         "category": "format",
         "label": "Položaj natpisa slike",
         "machineCheckable": true,
@@ -330,10 +361,16 @@
         "sourceId": "sumfak-upute-zavrsni-diplomski-2024",
         "sourcePage": "odjeljak Preporuke za tehničko oblikovanje rada (docx bez stranica)",
         "quote": "naslov slike ili grafa piše se ispod slike ili grafa",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Stavka je u popisu pod naslovom \"Preporuke za tehničko oblikovanje rada\"; modalitet odjeljka je preporuka, a sama rečenica je izjavna."
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Stavka je u popisu pod naslovom \"Preporuke za tehničko oblikovanje rada\"; modalitet odjeljka je preporuka, a sama rečenica je izjavna. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "sumfak-diplomski--element-sources",
@@ -346,10 +383,16 @@
         "sourceId": "sumfak-upute-zavrsni-diplomski-2024",
         "sourcePage": "odjeljak Preporuke za tehničko oblikovanje rada (docx bez stranica)",
         "quote": "ako je tablica, slika ili graf preuzet iz drugoga izvora, potrebno je navesti izvor ispod njih",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Stavka je u popisu pod naslovom \"Preporuke za tehničko oblikovanje rada\"."
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Stavka je u popisu pod naslovom \"Preporuke za tehničko oblikovanje rada\". Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       }
     ],
     "sumfak-zavrsni": [
@@ -605,7 +648,9 @@
       {
         "ruleId": "sumfak-zavrsni--abstract-length",
         "checkId": "abstract-length",
-        "value": {"hrMaxChars": 1000},
+        "value": {
+          "hrMaxChars": 1000
+        },
         "category": "scope",
         "label": "Opseg sažetka",
         "machineCheckable": true,
@@ -613,15 +658,24 @@
         "sourceId": "sumfak-upute-zavrsni-diplomski-2024",
         "sourcePage": "odjeljak Struktura i sadržaj završnoga i diplomskoga rada (docx bez stranica)",
         "quote": "Opseg je sažetka do 1000 znakova s razmacima.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "sumfak-zavrsni--keywords",
         "checkId": "keywords",
-        "value": {"min": 3, "max": 5},
+        "value": {
+          "min": 3,
+          "max": 5
+        },
         "category": "scope",
         "label": "Broj ključnih riječi",
         "machineCheckable": true,
@@ -629,15 +683,25 @@
         "sourceId": "sumfak-upute-zavrsni-diplomski-2024",
         "sourcePage": "odjeljak Struktura i sadržaj završnoga i diplomskoga rada (docx bez stranica)",
         "quote": "Na kraju sažetka potrebno je navesti 3 – 5 ključnih riječi.",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "whole",
+        "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "sumfak-zavrsni--element-caption-rules-table",
         "checkId": "element-caption-rules",
-        "value": {"captionPosition": {"table": "above"}},
+        "value": {
+          "captionPosition": {
+            "table": "above"
+          }
+        },
         "category": "format",
         "label": "Položaj natpisa tablice",
         "machineCheckable": true,
@@ -645,15 +709,25 @@
         "sourceId": "sumfak-upute-zavrsni-diplomski-2024",
         "sourcePage": "odjeljak Preporuke za tehničko oblikovanje rada (docx bez stranica)",
         "quote": "naslov tablice piše se iznad tablice",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Stavka je u popisu pod naslovom \"Preporuke za tehničko oblikovanje rada\"; modalitet odjeljka je preporuka, a sama rečenica je izjavna."
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Stavka je u popisu pod naslovom \"Preporuke za tehničko oblikovanje rada\"; modalitet odjeljka je preporuka, a sama rečenica je izjavna. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "sumfak-zavrsni--element-caption-rules-figure",
         "checkId": "element-caption-rules",
-        "value": {"captionPosition": {"figure": "below"}},
+        "value": {
+          "captionPosition": {
+            "figure": "below"
+          }
+        },
         "category": "format",
         "label": "Položaj natpisa slike",
         "machineCheckable": true,
@@ -661,10 +735,16 @@
         "sourceId": "sumfak-upute-zavrsni-diplomski-2024",
         "sourcePage": "odjeljak Preporuke za tehničko oblikovanje rada (docx bez stranica)",
         "quote": "naslov slike ili grafa piše se ispod slike ili grafa",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Stavka je u popisu pod naslovom \"Preporuke za tehničko oblikovanje rada\"; modalitet odjeljka je preporuka, a sama rečenica je izjavna."
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Stavka je u popisu pod naslovom \"Preporuke za tehničko oblikovanje rada\"; modalitet odjeljka je preporuka, a sama rečenica je izjavna. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       },
       {
         "ruleId": "sumfak-zavrsni--element-sources",
@@ -677,10 +757,16 @@
         "sourceId": "sumfak-upute-zavrsni-diplomski-2024",
         "sourcePage": "odjeljak Preporuke za tehničko oblikovanje rada (docx bez stranica)",
         "quote": "ako je tablica, slika ili graf preuzet iz drugoga izvora, potrebno je navesti izvor ispod njih",
-        "status": "draft",
-        "scored": false,
-        "verifiedBy": null,
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Stavka je u popisu pod naslovom \"Preporuke za tehničko oblikovanje rada\"."
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "Daniel Risavi",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Stavka je u popisu pod naslovom \"Preporuke za tehničko oblikovanje rada\". Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "modality": "directive",
+        "modalitySource": "human",
+        "scope": "caption",
+        "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
+        "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
       }
     ]
   }

@@ -133,7 +133,10 @@
     {
       "ruleId": "kbfdj-diplomski--char-count",
       "checkId": "char-count",
-      "value": {"min": 54000, "max": 108000},
+      "value": {
+        "min": 54000,
+        "max": 108000
+      },
       "category": "scope",
       "label": "Opseg rada (30 do 60 kartica)",
       "machineCheckable": true,
@@ -144,12 +147,15 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Izvorni oblik: 30 do 60 kartica (kartica = 1800 znakova s prazninama), bez sažetka, sadržaja, popisa literature i priloga."
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Izvorni oblik: 30 do 60 kartica (kartica = 1800 znakova s prazninama), bez sažetka, sadržaja, popisa literature i priloga. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "kbfdj-diplomski--keywords",
       "checkId": "keywords",
-      "value": {"min": 3, "max": 5},
+      "value": {
+        "min": 3,
+        "max": 5
+      },
       "category": "scope",
       "label": "Broj ključnih riječi",
       "machineCheckable": true,
@@ -160,12 +166,17 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "kbfdj-diplomski--element-caption-rules",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above", "figure": "below"}},
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
       "category": "format",
       "label": "Položaj natpisa tablice i slike",
       "machineCheckable": true,
@@ -176,7 +187,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika Provjera 2026-12-20: ostaje nacrt (Izvor je u sebi proturječan: uz opis slike ispod slike traži i da se iznad prikaza (slike, tablice, grafikoni) napiše redni broj i naslov.)."
     },
     {
       "ruleId": "kbfdj-diplomski--element-sources",
@@ -192,12 +203,18 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "kbfdj-diplomski--required-sections",
       "checkId": "required-sections",
-      "value": ["Uvod", "Glavni dio", "Zaključak", "Popis literature", "Sadržaj"],
+      "value": [
+        "Uvod",
+        "Glavni dio",
+        "Zaključak",
+        "Popis literature",
+        "Sadržaj"
+      ],
       "category": "structure",
       "label": "Obvezne cjeline rada",
       "machineCheckable": true,
@@ -208,7 +225,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Isti popis je u čl. o diplomskom radu (str. 3). Uz to: naslov rada, sažetak i ključne riječi na hrvatskom i engleskom jeziku."
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Isti popis je u čl. o diplomskom radu (str. 3). Uz to: naslov rada, sažetak i ključne riječi na hrvatskom i engleskom jeziku. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     }
   ]
 }

@@ -231,10 +231,16 @@
       "sourceId": "rgnf-upute-doktorski-2025",
       "sourcePage": "odjeljak 2.5. Opseg doktorskoga rada",
       "quote": "Doktorski rad u obliku monografije ne bi trebao sadržavati više od 300 kartica teksta (kartica = 1500 znakova uključujući razmake).",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvorni oblik: najviše 300 kartica, kartica = 1500 znakova s razmacima; vrijedi za monografiju, a izvor navodi da ne postoje stroge norme; modalitet: \"ne bi trebao\")"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvorni oblik: najviše 300 kartica, kartica = 1500 znakova s razmacima; vrijedi za monografiju, a izvor navodi da ne postoje stroge norme; modalitet: \"ne bi trebao\") Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "175818dcf2a0f362f24c9dead643e962ec563ed8c2328e762ff881297196c194",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "rgnf-doktorski--element-caption-rules",
@@ -252,10 +258,16 @@
       "sourceId": "rgnf-upute-doktorski-2025",
       "sourcePage": "odjeljak 2.3., Ilustracije",
       "quote": "Naslov tablice stavlja se iznad tablice, a naslov slike ispod slike, s početkom na lijevoj margini.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "175818dcf2a0f362f24c9dead643e962ec563ed8c2328e762ff881297196c194",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "rgnf-doktorski--element-sources",
@@ -268,10 +280,16 @@
       "sourceId": "rgnf-upute-doktorski-2025",
       "sourcePage": "odjeljak 2.3., Ilustracije",
       "quote": "Ako ilustracija nije izvoran doprinos autora, u naslovu je obvezatno navođenje izvora",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (vrijedi samo za ilustracije koje nisu izvoran doprinos autora)"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (vrijedi samo za ilustracije koje nisu izvoran doprinos autora) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "175818dcf2a0f362f24c9dead643e962ec563ed8c2328e762ff881297196c194",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "rgnf-doktorski--abstract-length",
@@ -287,10 +305,16 @@
       "sourceId": "rgnf-upute-doktorski-2025",
       "sourcePage": "odjeljak 2.3., Sažetak i ključne riječi",
       "quote": "Sažetak mora biti napisan na jednoj kartici teksta i sadržavati ključne riječi.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: kartica = 1500 znakova s razmacima prema odjeljku 2.5 istih Uputa; dvojezičnost iz naslova \"Sažetak i ključne riječi na hrvatskom i engleskom jeziku\")"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (TUMACENJE: kartica = 1500 znakova s razmacima prema odjeljku 2.5 istih Uputa; dvojezičnost iz naslova \"Sažetak i ključne riječi na hrvatskom i engleskom jeziku\") Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "175818dcf2a0f362f24c9dead643e962ec563ed8c2328e762ff881297196c194",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

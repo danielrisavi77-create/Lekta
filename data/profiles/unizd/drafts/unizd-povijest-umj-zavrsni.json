@@ -212,10 +212,16 @@
       "sourceId": "unizd-povijest-umj-upute-2019",
       "sourcePage": "6. Upute za pisanje završnoga rada",
       "quote": "Sažetak na hrvatskom, do 250 riječi",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor kaže da je engleski Abstract \"identičan sažetku na hrvatskom\"."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvor kaže da je engleski Abstract \"identičan sažetku na hrvatskom\". Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "27ff705e1b96ca518f15bf0cdb2b19c87b585a23788efb157415b7dc1c9c8ac6",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-povijest-umj-zavrsni--keywords",
@@ -231,10 +237,16 @@
       "sourceId": "unizd-povijest-umj-upute-2019",
       "sourcePage": "6. Upute za pisanje završnoga rada",
       "quote": "Ključne riječi na hrvatskom, 3-5 pojmova",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Isto za engleske Keywords: \"3-5 pojmova\"."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Isto za engleske Keywords: \"3-5 pojmova\". Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "27ff705e1b96ca518f15bf0cdb2b19c87b585a23788efb157415b7dc1c9c8ac6",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-povijest-umj-zavrsni--element-caption-rules",
@@ -251,10 +263,16 @@
       "sourceId": "unizd-povijest-umj-upute-2019",
       "sourcePage": "Oblikovanje likovnih priloga, tablica i sl.",
       "quote": "Naslov tablice stavlja se iznad, a izvor ispod nje.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Samo tablica; za slike izvor ne određuje položaj naslova (legende se prilažu zasebno)."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Samo tablica; za slike izvor ne određuje položaj naslova (legende se prilažu zasebno). Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "27ff705e1b96ca518f15bf0cdb2b19c87b585a23788efb157415b7dc1c9c8ac6",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-povijest-umj-zavrsni--element-sources",
@@ -267,10 +285,16 @@
       "sourceId": "unizd-povijest-umj-upute-2019",
       "sourcePage": "Oblikovanje likovnih priloga, tablica i sl.",
       "quote": "Naslov tablice stavlja se iznad, a izvor ispod nje.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Za likovne priloge izvor traži uvjetno (\"u slučaju da su preuzeti iz drugih publikacija\")."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Za likovne priloge izvor traži uvjetno (\"u slučaju da su preuzeti iz drugih publikacija\"). Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "27ff705e1b96ca518f15bf0cdb2b19c87b585a23788efb157415b7dc1c9c8ac6",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-povijest-umj-zavrsni--access-date",
@@ -283,10 +307,16 @@
       "sourceId": "unizd-povijest-umj-upute-2019",
       "sourcePage": "Naputci o navođenju literature i citiranju",
       "quote": "navesti izvor (http://) i datum učitavanja",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze \"datum učitavanja\", čitano kao datum pristupa mrežnom izvoru."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. TUMACENJE: izvor kaze \"datum učitavanja\", čitano kao datum pristupa mrežnom izvoru. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "27ff705e1b96ca518f15bf0cdb2b19c87b585a23788efb157415b7dc1c9c8ac6",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-povijest-umj-zavrsni--citation-style",
@@ -302,7 +332,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze \"tzv. Harvardski stil ... ali s podnožnim bilješkama (fusnotama, ne tekstnotama)\"; upisan najbliži token harvard, ali izvor traži fusnote, ne citate u tekstu."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze \"tzv. Harvardski stil ... ali s podnožnim bilješkama (fusnotama, ne tekstnotama)\"; upisan najbliži token harvard, ali izvor traži fusnote, ne citate u tekstu. Provjera 2026-12-20: ostaje nacrt (Izvor traži 'tzv. harvardski stil' ali s podnožnim bilješkama, ne s citatima u tekstu, pa token harvard proturječi uputi.)."
     },
     {
       "ruleId": "unizd-povijest-umj-zavrsni--required-sections",
@@ -329,10 +359,16 @@
       "sourceId": "unizd-povijest-umj-upute-2019",
       "sourcePage": "6. Upute za pisanje završnoga rada",
       "quote": "Orijentacijska struktura završnoga rada:",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet doslovno: \"Orijentacijska\". Citat je uvodni redak popisa; stavke su u zasebnim recima. Prilozi su u izvoru uz grafičke priloge i tablice, bez oznake obveznosti."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Modalitet doslovno: \"Orijentacijska\". Citat je uvodni redak popisa; stavke su u zasebnim recima. Prilozi su u izvoru uz grafičke priloge i tablice, bez oznake obveznosti. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "27ff705e1b96ca518f15bf0cdb2b19c87b585a23788efb157415b7dc1c9c8ac6",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

@@ -140,10 +140,16 @@
       "sourceId": "unizd-pomorski-pravilnik-upute",
       "sourcePage": "Pisanje diplomskog rada, Sažetak",
       "quote": "Poželjan opseg sažetka je do 250 riječi.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet doslovno: \"Poželjan opseg\". Izvor kaže da se sažetak piše na hrvatskom i engleskom jeziku; 250 za oba jezika je tumačenje."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Modalitet doslovno: \"Poželjan opseg\". Izvor kaže da se sažetak piše na hrvatskom i engleskom jeziku; 250 za oba jezika je tumačenje. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "565b7562713a2be746c20ad556cc95e8106eb7c5cab8bf7407013b46d3e7e420",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-pomorski-diplomski--keywords",
@@ -159,10 +165,16 @@
       "sourceId": "unizd-pomorski-pravilnik-upute",
       "sourcePage": "Pisanje diplomskog rada, Sažetak",
       "quote": "Iza sažetka treba navesti minimalno 3 do 10 ključnih riječi/keywords.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Modalitet doslovno: \"treba navesti\"."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Modalitet doslovno: \"treba navesti\". Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "565b7562713a2be746c20ad556cc95e8106eb7c5cab8bf7407013b46d3e7e420",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-pomorski-diplomski--element-caption-rules",
@@ -180,10 +192,16 @@
       "sourceId": "unizd-pomorski-pravilnik-upute",
       "sourcePage": "Tablice, crteži, slike i grafikoni",
       "quote": "Naslov tablice se piše iznad tablice, a slike i grafikona i dr. ispod",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "565b7562713a2be746c20ad556cc95e8106eb7c5cab8bf7407013b46d3e7e420",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-pomorski-diplomski--element-sources",
@@ -196,10 +214,16 @@
       "sourceId": "unizd-pomorski-pravilnik-upute",
       "sourcePage": "Tablice, crteži, slike i grafikoni",
       "quote": "te se uz njih, mora naznačiti i izvor iz kojeg su preuzeti",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Izvor traži izvor za prikaze koji su preuzeti."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvor traži izvor za prikaze koji su preuzeti. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "565b7562713a2be746c20ad556cc95e8106eb7c5cab8bf7407013b46d3e7e420",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-pomorski-diplomski--access-date",
@@ -212,10 +236,16 @@
       "sourceId": "unizd-pomorski-pravilnik-upute",
       "sourcePage": "Popis literature, 4. Rad objavljen na web stranicama",
       "quote": "datum pristupanja informaciji",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. Obrazac za web izvor u popisu literature sadrži datum pristupanja informaciji."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Obrazac za web izvor u popisu literature sadrži datum pristupanja informaciji. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "565b7562713a2be746c20ad556cc95e8106eb7c5cab8bf7407013b46d3e7e420",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-pomorski-diplomski--citation-style",
@@ -231,7 +261,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: izvor kaze \"modificirani harvardski stil\" (bez izdanja), upisan najbliži token harvard."
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. TUMACENJE: izvor kaze \"modificirani harvardski stil\" (bez izdanja), upisan najbliži token harvard. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer motor danas koristi korisnikov odabir stila; promjenu stila odobrava vlasnik."
     }
   ]
 }

@@ -124,9 +124,6 @@
     },
     {
       "ruleId": "unidu-marikultura-diplomski--element-caption-rules",
-      "modality": "directive",
-      "scope": "whole",
-      "modalitySource": "mechanical",
       "checkId": "element-caption-rules",
       "value": {
         "captionPosition": {
@@ -143,10 +140,9 @@
       "quote": "Opis slike je ispod prikaza slike, a opis tablice je iznad prikaza tablice (prilog 4.).",
       "status": "draft",
       "scored": false,
-      "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19; čeka potpis vlasnika."
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
     },
     {
       "ruleId": "unidu-marikultura-diplomski--required-sections",

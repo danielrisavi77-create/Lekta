@@ -167,10 +167,16 @@
       "sourceId": "bak-uputa-2025",
       "sourcePage": "Tehničko oblikovanje rada (str. 8)",
       "quote": "minimalno 45 000 znakova3 ili 72 000 znakova4",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; \"3\" i \"4\" u citatu su oznake bilješki: 3 \"Za stručni prijediplomski studij.\", 4 \"Za stručni diplomski studij.\"; mjeri se Uvod do Zaključak bez poglavlja Literatura; kontrolni list u izvoru: \"završni rad minimalno 45 000 znakova te diplomski rad minimalno 72.000\""
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; \"3\" i \"4\" u citatu su oznake bilješki: 3 \"Za stručni prijediplomski studij.\", 4 \"Za stručni diplomski studij.\"; mjeri se Uvod do Zaključak bez poglavlja Literatura; kontrolni list u izvoru: \"završni rad minimalno 45 000 znakova te diplomski rad minimalno 72.000\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "610d21961b9e402dd31d3fdf2e45ea84080cf97097429c7d277b50e70fec8b8d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "bak-diplomski--abstract-length",
@@ -185,10 +191,16 @@
       "sourceId": "bak-uputa-2025",
       "sourcePage": "Sažetak (str. 12)",
       "quote": "Sažetak sadrži do 250 riječi.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; Abstract je prijevod sažetka na engleski"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; Abstract je prijevod sažetka na engleski Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "610d21961b9e402dd31d3fdf2e45ea84080cf97097429c7d277b50e70fec8b8d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "bak-diplomski--keywords",
@@ -204,10 +216,16 @@
       "sourceId": "bak-uputa-2025",
       "sourcePage": "Sažetak (str. 12)",
       "quote": "Napisati 3 – 5 ključnih riječi na hrvatskom jeziku, poredano abecednim redom.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "610d21961b9e402dd31d3fdf2e45ea84080cf97097429c7d277b50e70fec8b8d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "bak-diplomski--citation-style",
@@ -223,7 +241,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor kaže \"APA stil navođenja literature (6. izdanje)\", a kanonski token je apa7"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor kaže \"APA stil navođenja literature (6. izdanje)\", a kanonski token je apa7 Provjera 2026-12-20: ostaje nacrt (Izvor traži APA stil, 6. izdanje, a vrijednost apa7 ne odgovara izdanju.)."
     },
     {
       "ruleId": "bak-diplomski--quote-locator",
@@ -236,10 +254,16 @@
       "sourceId": "bak-uputa-2025",
       "sourcePage": "Tehničko oblikovanje rada (str. 8)",
       "quote": "OBAVEZNO je dodati stranice ili raspon stranica kod svih navedenih izvora u tekstu (i citati i parafraze)",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "body",
+      "verifiedHash": "610d21961b9e402dd31d3fdf2e45ea84080cf97097429c7d277b50e70fec8b8d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "bak-diplomski--access-date",
@@ -255,7 +279,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: ostaje nacrt jer bi dao lazni nalaz na poznato ispravnom radu ili profil drzi ranija odluka vlasnika."
     },
     {
       "ruleId": "bak-diplomski--element-caption-table",
@@ -272,10 +296,16 @@
       "sourceId": "bak-uputa-2025",
       "sourcePage": "Prilog 1. Citiranje literature, Citiranje ilustracija, Tablice",
       "quote": "Iznad tablice se navodi riječ",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; položaj naslova slike nije upisan jer je izvor unutarnje proturječan (vidi izvještaj)"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; položaj naslova slike nije upisan jer je izvor unutarnje proturječan (vidi izvještaj) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "610d21961b9e402dd31d3fdf2e45ea84080cf97097429c7d277b50e70fec8b8d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "bak-diplomski--element-sources",
@@ -288,10 +318,16 @@
       "sourceId": "bak-uputa-2025",
       "sourcePage": "Tehničko oblikovanje rada (str. 7)",
       "quote": "dok je navedeni izvor ispod objekta centriran",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "610d21961b9e402dd31d3fdf2e45ea84080cf97097429c7d277b50e70fec8b8d",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

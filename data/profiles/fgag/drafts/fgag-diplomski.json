@@ -102,7 +102,12 @@
     {
       "ruleId": "fgag-diplomski--element-caption-rules",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above", "figure": "below"}},
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
       "category": "format",
       "label": "Položaj natpisa tablice i slike",
       "machineCheckable": true,
@@ -110,10 +115,16 @@
       "sourceId": "fgag-predlozak-diplomski-2026",
       "sourcePage": "Predložak, odjeljak Označavanje grafičkih priloga i tablica",
       "quote": "Pritom se legenda postavlja ispod grafičkih priloga i iznad tablice",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. TUMACENJE: grafički prilozi (slike, dijagrami itd.) preslikani na ključ figure."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. TUMACENJE: grafički prilozi (slike, dijagrami itd.) preslikani na ključ figure. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "848e2c85abc382be29a2da19f1af0a796acc75ee84a3781e11007fcdda9155a7",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

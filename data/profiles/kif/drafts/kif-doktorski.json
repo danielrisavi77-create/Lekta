@@ -231,10 +231,16 @@
       "sourceId": "kif-drsc08-oblikovanje-doktorski-2025",
       "sourcePage": "Ilustracije (tablice i slike)",
       "quote": "Brojevi i naslovi tablica nalaze se uvijek iznad tablica. Brojevi i naslovi slika nalaze se uvijek ispod slika.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; tekst .doc izvora nema strojno izvučen tekst s dijakriticima, citat prepisan s ispravnim dijakriticima, provjeriti na snimci"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; tekst .doc izvora nema strojno izvučen tekst s dijakriticima, citat prepisan s ispravnim dijakriticima, provjeriti na snimci Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "fceee5de0245a45ee633e7fa918cbef6c968a83f5458fd78c45026d9b877694b",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "kif-doktorski--element-sources",
@@ -247,10 +253,16 @@
       "sourceId": "kif-drsc08-oblikovanje-doktorski-2025",
       "sourcePage": "Ilustracije (tablice i slike)",
       "quote": "Ako ilustracija nije izvoran doprinos autora obavezno je navođenje izvora",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; dijakritici u citatu rekonstruirani, provjeriti na snimci"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; dijakritici u citatu rekonstruirani, provjeriti na snimci Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "fceee5de0245a45ee633e7fa918cbef6c968a83f5458fd78c45026d9b877694b",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "kif-doktorski--abstract-length",
@@ -266,10 +278,16 @@
       "sourceId": "kif-drsc08-oblikovanje-doktorski-2025",
       "sourcePage": "Rad mora sadržavati, točka Sažetak i ključne riječi",
       "quote": "Sažetak mora biti napisan na jednoj kartici teksta",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor kaže \"jedna kartica teksta\", upisano kao 1800 znakova (kartica po uputi vlasnika briefa); dvojezičnost iz iste točke (\"na hrvatskom i engleskom jeziku\"); dijakritici u citatu rekonstruirani, provjeriti na snimci"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor kaže \"jedna kartica teksta\", upisano kao 1800 znakova (kartica po uputi vlasnika briefa); dvojezičnost iz iste točke (\"na hrvatskom i engleskom jeziku\"); dijakritici u citatu rekonstruirani, provjeriti na snimci Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "fceee5de0245a45ee633e7fa918cbef6c968a83f5458fd78c45026d9b877694b",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

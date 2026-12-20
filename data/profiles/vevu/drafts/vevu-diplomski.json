@@ -170,10 +170,16 @@
       "sourceId": "vevu-prilog4-diplomski",
       "sourcePage": "Numeracije",
       "quote": "Sve oznake (broj i naslov) tabela treba postaviti direktno iznad tabele na koju se odnose, dok se numeričke oznake i opis (naslov) slika i grafikona stavljaju direktno ispod slike ili grafikona.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor je Prilog 4 za završni/diplomski rad"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor je Prilog 4 za završni/diplomski rad Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "8bc9008e9fcc705c1cbcb74a3608acbc4d3b36eab00d6a070819d0aa5f35d026",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vevu-diplomski--element-sources",
@@ -186,10 +192,16 @@
       "sourceId": "vevu-prilog4-diplomski",
       "sourcePage": "Citiranje literature",
       "quote": "Sve slike i tabele u radu moraju imati naveden izvor u zagradi na kraju naziva slike ili tabele.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; za vlastite prikaze izvor traži oznaku \"izrada autora\""
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; za vlastite prikaze izvor traži oznaku \"izrada autora\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "8bc9008e9fcc705c1cbcb74a3608acbc4d3b36eab00d6a070819d0aa5f35d026",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vevu-diplomski--access-date",
@@ -202,10 +214,16 @@
       "sourceId": "vevu-prilog4-diplomski",
       "sourcePage": "Citiranje literature, Mrežna stranica",
       "quote": "Naslov stranice. Dostupno na: URL adresa [datum posjeta stranici]",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor daje obrazac navođenja s poljem [datum posjeta stranici], ne zasebnu rečenicu o obvezi"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor daje obrazac navođenja s poljem [datum posjeta stranici], ne zasebnu rečenicu o obvezi Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "8bc9008e9fcc705c1cbcb74a3608acbc4d3b36eab00d6a070819d0aa5f35d026",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vevu-diplomski--citation-style",
@@ -221,7 +239,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor ne imenuje stil, opisuje vlastiti oblik (prezime, godina u tekstu, popis abecedno i numeriran arapskim brojevima)"
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor ne imenuje stil, opisuje vlastiti oblik (prezime, godina u tekstu, popis abecedno i numeriran arapskim brojevima) Provjera 2026-12-20: ostaje nacrt (Izvor ne imenuje stil citiranja nego opisuje vlastiti oblik (prezime, godina), vrijednost custom nije dokaziva kao imenovani stil.)."
     },
     {
       "ruleId": "vevu-diplomski--keywords",
@@ -237,10 +255,16 @@
       "sourceId": "vevu-prilog4-diplomski",
       "sourcePage": "Struktura završnog/diplomskog rada, Ključne riječi",
       "quote": "Potrebno je izdvojiti nekoliko (3-5) ključnih riječi.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "8bc9008e9fcc705c1cbcb74a3608acbc4d3b36eab00d6a070819d0aa5f35d026",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vevu-diplomski--required-sections",
@@ -260,10 +284,16 @@
       "sourceId": "vevu-prilog4-diplomski",
       "sourcePage": "Kako treba izgledati rad, Struktura završnog/diplomskog rada",
       "quote": "STRUKTURA ZAVRŠNOG/DIPLOMSKOG RADA",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo naslov odjeljka, popis dijelova je u sljedećim odlomcima; izvor dodatno navodi Popis tablica, slika i grafikona (potreban ako ih je više od 20), Priloge (\"nije obavezan\") i Životopis, koji nisu upisani"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je samo naslov odjeljka, popis dijelova je u sljedećim odlomcima; izvor dodatno navodi Popis tablica, slika i grafikona (potreban ako ih je više od 20), Priloge (\"nije obavezan\") i Životopis, koji nisu upisani Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "8bc9008e9fcc705c1cbcb74a3608acbc4d3b36eab00d6a070819d0aa5f35d026",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

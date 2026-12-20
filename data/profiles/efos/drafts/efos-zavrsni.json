@@ -131,7 +131,10 @@
     {
       "ruleId": "efos-zavrsni--page-count",
       "checkId": "page-count",
-      "value": {"min": 20, "max": 30},
+      "value": {
+        "min": 20,
+        "max": 30
+      },
       "category": "scope",
       "label": "Opseg rada (stranice)",
       "machineCheckable": true,
@@ -139,15 +142,23 @@
       "sourceId": "efos-upute-studentski-2023",
       "sourcePage": "Završni rad na sveučilišnom prijediplomskom studiju i stručnom prijediplomskom studiju",
       "quote": "Obujam rada nije strogo definiran. Preporučuje se da završni rad ima između 20 i 30 stranica ne računajući sažetak, sadržaj, popis literature i priloge.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: \"Preporučuje se\"; ne računaju se sažetak, sadržaj, popis literature i prilozi"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; modalitet: \"Preporučuje se\"; ne računaju se sažetak, sadržaj, popis literature i prilozi Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "1f107aa41b7ada99964f2163c486a0e455d15c3059ce4fbeb6b8392a5b2f4493",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "efos-zavrsni--abstract-length",
       "checkId": "abstract-length",
-      "value": {"hrMax": 250},
+      "value": {
+        "hrMax": 250
+      },
       "category": "scope",
       "label": "Najveća duljina sažetka (riječi)",
       "machineCheckable": true,
@@ -155,15 +166,24 @@
       "sourceId": "efos-upute-studentski-2023",
       "sourcePage": "Završni rad, dijelovi koje treba sadržavati",
       "quote": "Sažetak (200-250 riječi) i ključne riječi (3-5 riječi) na hrvatskom jeziku",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi i donju granicu 200 riječi (nije upisana); za engleski sažetak izvor u ovom retku ne navodi duljinu"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi i donju granicu 200 riječi (nije upisana); za engleski sažetak izvor u ovom retku ne navodi duljinu Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "1f107aa41b7ada99964f2163c486a0e455d15c3059ce4fbeb6b8392a5b2f4493",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "efos-zavrsni--keywords",
       "checkId": "keywords",
-      "value": {"min": 3, "max": 5},
+      "value": {
+        "min": 3,
+        "max": 5
+      },
       "category": "scope",
       "label": "Broj ključnih riječi",
       "machineCheckable": true,
@@ -171,15 +191,38 @@
       "sourceId": "efos-upute-studentski-2023",
       "sourcePage": "Završni rad, dijelovi koje treba sadržavati",
       "quote": "Sažetak (200-250 riječi) i ključne riječi (3-5 riječi) na hrvatskom jeziku",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "1f107aa41b7ada99964f2163c486a0e455d15c3059ce4fbeb6b8392a5b2f4493",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "efos-zavrsni--required-sections",
       "checkId": "required-sections",
-      "value": ["naslovnica", "naslovnica na engleskom jeziku", "izjava o akademskoj cestitosti", "sazetak i kljucne rijeci", "abstract and keywords", "sadrzaj", "uvod", "teorijska podloga i prethodna istrazivanja", "metodologija rada", "opis istrazivanja i rezultati istrazivanja", "rasprava", "zakljucak", "literatura", "popis tablica", "popis slika", "popis grafikona"],
+      "value": [
+        "naslovnica",
+        "naslovnica na engleskom jeziku",
+        "izjava o akademskoj cestitosti",
+        "sazetak i kljucne rijeci",
+        "abstract and keywords",
+        "sadrzaj",
+        "uvod",
+        "teorijska podloga i prethodna istrazivanja",
+        "metodologija rada",
+        "opis istrazivanja i rezultati istrazivanja",
+        "rasprava",
+        "zakljucak",
+        "literatura",
+        "popis tablica",
+        "popis slika",
+        "popis grafikona"
+      ],
       "category": "structure",
       "label": "Obvezni dijelovi rada",
       "machineCheckable": true,
@@ -187,10 +230,16 @@
       "sourceId": "efos-upute-studentski-2023",
       "sourcePage": "Završni rad, dijelovi koje treba sadržavati",
       "quote": "Dijelovi koje OBVEZNO treba sadržavati završni rad su:",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je uvodni redak popisa i ne pokriva stavke"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je uvodni redak popisa i ne pokriva stavke Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "1f107aa41b7ada99964f2163c486a0e455d15c3059ce4fbeb6b8392a5b2f4493",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "efos-zavrsni--citation-style",
@@ -203,15 +252,26 @@
       "sourceId": "efos-upute-studentski-2023",
       "sourcePage": "Opće upute za oblikovanje rada",
       "quote": "upotrijebljenu literaturu treba na kraju rada popisati abecednim redom (prezimena autora) i to u skladu s pravilima odgovarajućega stila citiranja, parafraziranja i interpretiranja u struci, odnosno prema harvardskom stilu citiranja i referenciranja",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor kaže \"harvardski stil\" bez izdanja; drugdje u izvoru stoji \"preporučujemo ... koristiti harvardski stil navođenja literature\""
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor kaže \"harvardski stil\" bez izdanja; drugdje u izvoru stoji \"preporučujemo ... koristiti harvardski stil navođenja literature\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "1f107aa41b7ada99964f2163c486a0e455d15c3059ce4fbeb6b8392a5b2f4493",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "efos-zavrsni--element-caption-rules",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above", "figure": "below"}},
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
       "category": "format",
       "label": "Položaj naslova tablice i slike",
       "machineCheckable": true,
@@ -219,10 +279,16 @@
       "sourceId": "efos-upute-studentski-2023",
       "sourcePage": "Opće upute za oblikovanje rada",
       "quote": "Broj i kratak opis stavlja se iznad tablice, a ispod slike i grafikona.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "1f107aa41b7ada99964f2163c486a0e455d15c3059ce4fbeb6b8392a5b2f4493",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "efos-zavrsni--element-sources",
@@ -235,10 +301,16 @@
       "sourceId": "efos-upute-studentski-2023",
       "sourcePage": "Opće upute za oblikovanje rada",
       "quote": "Ako su tablica ili slika preuzete od drugih autora, potrebno je uz naslov tablice ili slike staviti referencu na izvornik.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; uvjetno: samo za preuzete prikaze"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; uvjetno: samo za preuzete prikaze Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "1f107aa41b7ada99964f2163c486a0e455d15c3059ce4fbeb6b8392a5b2f4493",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "efos-zavrsni--quote-locator",
@@ -251,10 +323,16 @@
       "sourceId": "efos-upute-studentski-2023",
       "sourcePage": "Stil citiranja, parafraziranja, interpretiranja i navođenja literature",
       "quote": "Pri tome je bitno preuzeti tekst ili izgovorene riječi označiti navodnim znakovima kako bi se jasno izdvojili od autorova teksta i navesti stranicu s koje je preuzet citat.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; odnosi se na doslovni citat; za parafrazu izvor kaže \"po mogućnosti stranica(e)\""
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; odnosi se na doslovni citat; za parafrazu izvor kaže \"po mogućnosti stranica(e)\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "body",
+      "verifiedHash": "1f107aa41b7ada99964f2163c486a0e455d15c3059ce4fbeb6b8392a5b2f4493",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

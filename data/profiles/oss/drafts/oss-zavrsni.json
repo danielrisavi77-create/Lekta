@@ -235,7 +235,12 @@
     {
       "ruleId": "oss-zavrsni--element-caption-rules",
       "checkId": "element-caption-rules",
-      "value": {"captionPosition": {"table": "above", "figure": "above"}},
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      },
       "category": "format",
       "label": "Položaj naslova tablice i slike",
       "machineCheckable": true,
@@ -243,10 +248,16 @@
       "sourceId": "oss-upute-drustveni",
       "sourcePage": "2. Izgled završnog rada, popis tablica, slika i grafikona",
       "quote": "Tablice, grafikoni i slike u završnom radu se numeriraju i opisuju i to iznad tablice, grafikona ili slike.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor stavlja i naslov slike iznad slike (za razliku od drugih fakulteta)"
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor stavlja i naslov slike iznad slike (za razliku od drugih fakulteta) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "68690a8d965192f85e8b7c64bc83b6206bec34f252581588bb45d7e205e66d73",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "oss-zavrsni--element-sources",
@@ -259,10 +270,16 @@
       "sourceId": "oss-upute-drustveni",
       "sourcePage": "2. Izgled završnog rada, popis tablica, slika i grafikona",
       "quote": "Svaka tablica, grafikon i slika moraju imati svoj izvor iz kojeg su preuzeti, a navode se ispod same tablice, grafikona ili slike.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; ako nisu preuzeti, izvor je \"izračun autora/autorice prema podacima iz...\""
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; ako nisu preuzeti, izvor je \"izračun autora/autorice prema podacima iz...\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "68690a8d965192f85e8b7c64bc83b6206bec34f252581588bb45d7e205e66d73",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "oss-zavrsni--access-date",
@@ -275,10 +292,16 @@
       "sourceId": "oss-upute-drustveni",
       "sourcePage": "Popis literature, oblik navođenja",
       "quote": "Oznaka sveska/godišta/volumena (broj), str. početna-završna, web stranica [datum pristupa]",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; datum pristupa stoji u predlošku oblika navođenja (\"Popis literature piše se kako slijedi\")"
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; datum pristupa stoji u predlošku oblika navođenja (\"Popis literature piše se kako slijedi\") Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "bibliography",
+      "verifiedHash": "68690a8d965192f85e8b7c64bc83b6206bec34f252581588bb45d7e205e66d73",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-16"
