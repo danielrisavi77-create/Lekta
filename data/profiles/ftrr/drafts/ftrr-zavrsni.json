@@ -144,10 +144,17 @@
       "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
       "sourcePage": "čl. 12. st. 3",
       "quote": "Rad bez priloga bi trebao sadržavati, na prijediplomskim studijima najmanje 20 stranica i ne više od 40, a na diplomskim studijima najmanje 40 stranica i ne više od 50, od Uvoda do Zaključka.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (modalitet: \"bi trebao\"; vrijednost za prijediplomski studij; mjeri se od Uvoda do Zaključka, bez priloga) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (modalitet: \"bi trebao\"; vrijednost za prijediplomski studij; mjeri se od Uvoda do Zaključka, bez priloga) Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja); ne boduje se (ublazen modalitet ili bez potvrdenog lokatora).",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "022952e068eb6cfc45cfad4300a99c64f2f11200a8623e6656894d5300d46bdf",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ftrr-zavrsni--abstract-length",
@@ -164,10 +171,17 @@
       "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
       "sourcePage": "čl. 12. st. 2.",
       "quote": "sažetka (od 100 do 300 riječi) i ključnih riječi (od 3 do 5 ključnih riječi) na hrvatskom i engleskom ili njemačkom jeziku",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvor navodi raspon 100 do 300 riječi, upisana je samo gornja granica; drugi jezik je engleski ili njemački; enMax je TUMACENJE (isti raspon za sažetak na drugom jeziku)) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvor navodi raspon 100 do 300 riječi, upisana je samo gornja granica; drugi jezik je engleski ili njemački; enMax je TUMACENJE (isti raspon za sažetak na drugom jeziku)) Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja); ne boduje se (ublazen modalitet ili bez potvrdenog lokatora).",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "022952e068eb6cfc45cfad4300a99c64f2f11200a8623e6656894d5300d46bdf",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ftrr-zavrsni--keywords",
@@ -183,10 +197,17 @@
       "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
       "sourcePage": "čl. 12. st. 2.",
       "quote": "sažetka (od 100 do 300 riječi) i ključnih riječi (od 3 do 5 ključnih riječi) na hrvatskom i engleskom ili njemačkom jeziku",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "022952e068eb6cfc45cfad4300a99c64f2f11200a8623e6656894d5300d46bdf",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ftrr-zavrsni--citation-style",
@@ -199,10 +220,17 @@
       "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
       "sourcePage": "čl. 23. st. 1.",
       "quote": "Student u tekstu završnog/diplomskog rada obvezno navodi izvor korištene literature harvardskim načinom citiranja",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "022952e068eb6cfc45cfad4300a99c64f2f11200a8623e6656894d5300d46bdf",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ftrr-zavrsni--element-caption-rules",
@@ -220,10 +248,17 @@
       "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
       "sourcePage": "čl. 24. st. 5.",
       "quote": "Naslov tablice, slike, sheme, grafikona i formule se piše iznad same tablice, izvor ispod.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "022952e068eb6cfc45cfad4300a99c64f2f11200a8623e6656894d5300d46bdf",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ftrr-zavrsni--element-sources",
@@ -236,10 +271,17 @@
       "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
       "sourcePage": "čl. 23. st. 2.",
       "quote": "Kada je student autor tablica, slika, shema, grafikona, formula i priloga, kao izvor navodi se",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "022952e068eb6cfc45cfad4300a99c64f2f11200a8623e6656894d5300d46bdf",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "ftrr-zavrsni--heading-rules",
@@ -254,10 +296,17 @@
       "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
       "sourcePage": "čl. 18. st. 2.",
       "quote": "ali najviše do tri decimalne jedinice arapskih brojeva",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "heading",
+      "verifiedHash": "022952e068eb6cfc45cfad4300a99c64f2f11200a8623e6656894d5300d46bdf",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

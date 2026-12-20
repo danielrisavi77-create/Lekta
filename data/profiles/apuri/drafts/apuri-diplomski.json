@@ -239,10 +239,17 @@
       "sourceId": "apuri-pravilnik-diplomski-2025",
       "sourcePage": "čl. 9. st. 2",
       "quote": "Obim teorijskog pisanog dijela mora biti od 30 do 70 kartica pisanoga teksta (1 kartica = 1.800 znakova s razmacima)",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvorni oblik: 30 do 70 kartica, kartica = 1.800 znakova s razmacima; bez ilustracija) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvorni oblik: 30 do 70 kartica, kartica = 1.800 znakova s razmacima; bez ilustracija) Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "6ca953a7deac52d9d7272367a25f99a1e9ed135fa4b23425091e5ee09d86ea56",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "apuri-diplomski--abstract-length",

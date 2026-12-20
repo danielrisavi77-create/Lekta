@@ -116,10 +116,17 @@
       "sourceId": "fizri-pravilnik-radovi-2023",
       "sourcePage": "Pravilnik, čl. 8",
       "quote": "Diplomski rad sastoji se od:",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Citat je samo uvodni redak popisa (7 stavki u čl. 8). Stavka 5 spaja Uvod, razradu teme i zaključak u jednu stavku. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Citat je samo uvodni redak popisa (7 stavki u čl. 8). Stavka 5 spaja Uvod, razradu teme i zaključak u jednu stavku. Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "ef5ebc353a6db86a8770f32975e599cda1bb219aaf9103c183e68fcbc66c94bb",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-03"

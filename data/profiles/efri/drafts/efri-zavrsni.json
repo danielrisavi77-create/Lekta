@@ -220,10 +220,17 @@
       "sourceId": "efri-pravilnik-zavrsni-2014",
       "sourcePage": "Članak 3.",
       "quote": "Obavezni dijelovi završnog rada su: naslovnica, sažetak s ključnim riječima, sadržaj, uvod, glavna poglavlja, zaključak, literatura, popis tablica, shema, grafikona (i ostalih ilustracija), popis priloga (ako postoji) i izjava, a navedeni dijelovi rada moraju se navesti tim redoslijedom.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "76d4b8d90d66a37b14e646251e7817fdfe622eb7b5314df24069c72e7ee683d2",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "efri-zavrsni--keywords",
@@ -239,10 +246,17 @@
       "sourceId": "efri-pravilnik-zavrsni-2014",
       "sourcePage": "Članak 4., st. 2.",
       "quote": "Sažetak mora imati minimalno 500, a maksimalno 1800 znakova te tri do pet ključnih riječi.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "76d4b8d90d66a37b14e646251e7817fdfe622eb7b5314df24069c72e7ee683d2",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "efri-zavrsni--abstract-length",
@@ -257,10 +271,17 @@
       "sourceId": "efri-pravilnik-zavrsni-2014",
       "sourcePage": "Članak 4., st. 2.",
       "quote": "Sažetak mora imati minimalno 500, a maksimalno 1800 znakova",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi i donju granicu od 500 znakova koju shema ne nosi Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi i donju granicu od 500 znakova koju shema ne nosi Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "76d4b8d90d66a37b14e646251e7817fdfe622eb7b5314df24069c72e7ee683d2",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "efri-zavrsni--heading-rules",
@@ -275,10 +296,17 @@
       "sourceId": "efri-pravilnik-zavrsni-2014",
       "sourcePage": "Članak 6., st. 2.",
       "quote": "numeriraju s dvoznamenkastim odnosno troznamenkastim brojevima (primjer 2., 2.1., 2.2., 2.2.1., 2.2.2. itd.), ali ne više od toga.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor kaze 'dvoznamenkastim odnosno troznamenkastim' brojevima za podpoglavlja, to je razina 3 u brojanju poglavlje=1 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; TUMACENJE: izvor kaze 'dvoznamenkastim odnosno troznamenkastim' brojevima za podpoglavlja, to je razina 3 u brojanju poglavlje=1 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja); ne boduje se (ublazen modalitet ili bez potvrdenog lokatora).",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "heading",
+      "verifiedHash": "76d4b8d90d66a37b14e646251e7817fdfe622eb7b5314df24069c72e7ee683d2",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "efri-zavrsni--element-sources",
@@ -291,10 +319,17 @@
       "sourceId": "efri-pravilnik-zavrsni-2014",
       "sourcePage": "Članak 5., st. 4.",
       "quote": "Ispod ilustracije treba navesti i izvor podataka.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "76d4b8d90d66a37b14e646251e7817fdfe622eb7b5314df24069c72e7ee683d2",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

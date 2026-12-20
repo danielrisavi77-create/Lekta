@@ -9,15 +9,15 @@
     "E": "nema bodovanih pravila iz sluzbenog izvora"
   },
   "counts": {
-    "E": 37,
-    "D": 41,
+    "E": 36,
+    "D": 42,
     "B": 384,
     "C": 8,
     "A": 33
   },
   "countsByRegistry": {
-    "E": 37,
-    "D": 38,
+    "E": 36,
+    "D": 39,
     "B": 384,
     "C": 8,
     "A": 33
@@ -168,7 +168,7 @@
     "efos-zavrsni": "B",
     "efri-diplomski": "B",
     "efri-doktorski": "B",
-    "efri-specijalisticki": "E",
+    "efri-specijalisticki": "D",
     "efri-zavrsni": "B",
     "efst-diplomski": "B",
     "efst-opci-akademski-rad": "B",

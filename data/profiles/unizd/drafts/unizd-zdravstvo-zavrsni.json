@@ -169,10 +169,17 @@
       "sourceId": "unizd-zdravstvo-pravilnik-2022",
       "sourcePage": "Članak 8.",
       "quote": "Završni rad, bez priloga, treba sadržavati najmanje 16 kartica ispisanih fontom Times New Roman 12 Pt, ne računajući naslovnu stranicu, sadržaj, sažetke, popis literature i priloge (kartica iznosi u prosjeku 1800 znakova s razmacima).",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvorni oblik: \"najmanje 16 kartica\" (kartica u prosjeku 1800 znakova s razmacima); ne računaju se naslovna stranica, sadržaj, sažeci, popis literature i prilozi. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Izvorni oblik: \"najmanje 16 kartica\" (kartica u prosjeku 1800 znakova s razmacima); ne računaju se naslovna stranica, sadržaj, sažeci, popis literature i prilozi. Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja); ne boduje se (ublazen modalitet ili bez potvrdenog lokatora).",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "8daaa26933e050582a2253681f943a9caf765cd12760de91ebd283b84097d3c7",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-zdravstvo-zavrsni--abstract-length",
@@ -189,10 +196,17 @@
       "sourceId": "unizd-zdravstvo-pravilnik-2022",
       "sourcePage": "Prilog 4. Kako bi rad trebao tehnički izgledati",
       "quote": "Sažetak- najviše 250 riječi na hrvatskom i engleskom jeziku.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "8daaa26933e050582a2253681f943a9caf765cd12760de91ebd283b84097d3c7",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-zdravstvo-zavrsni--keywords",
@@ -208,10 +222,17 @@
       "sourceId": "unizd-zdravstvo-pravilnik-2022",
       "sourcePage": "Prilog 4. Kako bi rad trebao tehnički izgledati",
       "quote": "navesti 2-6 ključnih riječi karakterističnih za glavnu temu rada također na hrvatskom odnosno engleskom jeziku.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "8daaa26933e050582a2253681f943a9caf765cd12760de91ebd283b84097d3c7",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-zdravstvo-zavrsni--element-sources",
@@ -224,10 +245,17 @@
       "sourceId": "unizd-zdravstvo-pravilnik-2022",
       "sourcePage": "Prilog 4. Kako bi rad trebao tehnički izgledati",
       "quote": "Za reprodukcije slika i tablica iz drugih izvora naznačiti njihove autore.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Vrijedi samo za reprodukcije iz drugih izvora. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Vrijedi samo za reprodukcije iz drugih izvora. Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "8daaa26933e050582a2253681f943a9caf765cd12760de91ebd283b84097d3c7",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-zdravstvo-zavrsni--required-sections",
@@ -251,10 +279,17 @@
       "sourceId": "unizd-zdravstvo-pravilnik-2022",
       "sourcePage": "Prilog 4. Kako bi rad trebao tehnički izgledati",
       "quote": "Rad podijeliti ovako: Sažetak na hrvatskom jeziku, Sažetak na engleskom jeziku s navedenim naslovom na engleskom jeziku, Uvod, Razrada teme( za pregledni rad)/ Materijali i metode istraživanja (Ispitanici i postupci- za istraživački rad), Rezultati, Rasprava, Zaključak, Literatura, Prilozi, Životopis.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Razrada teme vrijedi za pregledni rad, Materijali i metode za istraživački rad; sažetak na engleskom s naslovom rada na engleskom. Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Razrada teme vrijedi za pregledni rad, Materijali i metode za istraživački rad; sažetak na engleskom s naslovom rada na engleskom. Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "8daaa26933e050582a2253681f943a9caf765cd12760de91ebd283b84097d3c7",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

@@ -149,11 +149,17 @@
       "sourceId": "unizd-arheologija-pravilnik-2016",
       "sourcePage": "Članak 7 (Izgled završnog rada)",
       "quote": "Pojedini dijelovi rada navode se u Sadržaju i izlažu u radu po poglavljima (1, 2, 3 itd.) i podpoglavljima (1.1., 1.2., 1.1.1. itd.).",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja); ne boduje se (ublazen modalitet ili bez potvrdenog lokatora).",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "heading",
+      "verifiedHash": "1e4dd44b50b056a5a94243ec86efcee21853ca15a2e617ca2ce4428bedcb330f",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-arheologija-zavrsni--required-sections",
@@ -171,11 +177,17 @@
       "sourceId": "unizd-arheologija-pravilnik-2016",
       "sourcePage": "Članak 8 (Struktura rada)",
       "quote": "Uvod: objašnjenje teme i prezentacija njene građe uz isticanje cilja rada",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "verifiedBy": "Daniel Risavi",
+      "reviewedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 1, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja); ne boduje se (ublazen modalitet ili bez potvrdenog lokatora).",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "1e4dd44b50b056a5a94243ec86efcee21853ca15a2e617ca2ce4428bedcb330f",
+      "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

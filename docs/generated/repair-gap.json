@@ -91,7 +91,9 @@
       "profileId": "vsite-diplomski",
       "kind": "assisted-profile-gated",
       "scoredCheckIds": [
+        "abstract-length",
         "page-count",
+        "required-sections",
         "toc"
       ],
       "gates": [
@@ -102,7 +104,9 @@
       "profileId": "vsite-zavrsni",
       "kind": "assisted-profile-gated",
       "scoredCheckIds": [
+        "abstract-length",
         "page-count",
+        "required-sections",
         "toc"
       ],
       "gates": [
@@ -153,12 +157,6 @@
     },
     {
       "profileId": "ebus-zavrsni",
-      "kind": "no-scored-rules",
-      "scoredCheckIds": [],
-      "gates": []
-    },
-    {
-      "profileId": "efri-specijalisticki",
       "kind": "no-scored-rules",
       "scoredCheckIds": [],
       "gates": []
@@ -354,6 +352,14 @@
       "gates": []
     },
     {
+      "profileId": "efri-specijalisticki",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "element-sources"
+      ],
+      "gates": []
+    },
+    {
       "profileId": "ffri-pedagogija-seminarski",
       "kind": "rule-shape-unusable",
       "scoredCheckIds": [
@@ -406,13 +412,13 @@
     }
   ],
   "summary": {
-    "no-scored-rules": 30,
+    "no-scored-rules": 29,
     "assisted-profile-gated": 10,
     "not-repairable-by-nature": 7,
-    "rule-shape-unusable": 7,
+    "rule-shape-unusable": 8,
     "total": 54
   },
-  "generatedAt": "2026-12-20T02:56:30.657Z",
-  "generatedFromCommit": "edc90978d1be1517095fecd928ac7b2ba8b73249",
+  "generatedAt": "2026-12-20T03:37:45.587Z",
+  "generatedFromCommit": "ff364a4794d7e746b31983a8ddd4a8f15fec5da7",
   "generator": "npm run repair-gap"
 }

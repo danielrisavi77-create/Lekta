@@ -167,10 +167,17 @@
       "sourceId": "unizd-germanistika-pravilnik-diplomski-2017",
       "sourcePage": "Članak 5., st. 3",
       "quote": "Diplomski rad ima najmanje pedeset (50) stranica tj. najmanje 90.000 slovnih znakova",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; izvorni oblik: najmanje 50 stranica, tj. 90.000 slovnih znakova (broji se od Uvoda do kraja rada; u pravilu 1.800 znakova po stranici) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; izvorni oblik: najmanje 50 stranica, tj. 90.000 slovnih znakova (broji se od Uvoda do kraja rada; u pravilu 1.800 znakova po stranici) Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "8cfdb80c95223bd8b974014d1e3c528b0e74acec6c3c77c23606087d74ef1fc5",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-germanistika-diplomski--access-date",
@@ -211,10 +218,17 @@
       "sourceId": "unizd-germanistika-pravilnik-diplomski-2017",
       "sourcePage": "Prilog 2",
       "quote": "Dijelovi diplomskog rada:",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; citat pokriva samo uvodni redak popisa, ne sve stavke; izostavljeni Methodisch-didaktischer Vorschlag (cl. 4: 'može ali ne mora', samo nastavnicki smjer) i Prilozi (ako postoje) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; citat pokriva samo uvodni redak popisa, ne sve stavke; izostavljeni Methodisch-didaktischer Vorschlag (cl. 4: 'može ali ne mora', samo nastavnicki smjer) i Prilozi (ako postoje) Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja); ne boduje se (ublazen modalitet ili bez potvrdenog lokatora).",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "8cfdb80c95223bd8b974014d1e3c528b0e74acec6c3c77c23606087d74ef1fc5",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

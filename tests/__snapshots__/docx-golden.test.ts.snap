@@ -4474,11 +4474,27 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
+        "detail": "Nije prepoznato: korica diplomskog rada, naslovna stranica diplomskog rada, sažetak s ključnim riječima, sadržaj, glavna poglavlja, popis korištene literature, popis tablica, shema, grafikona (i ostalih ilustracija), popis priloga (ako postoji), izjava",
+        "earned": 1,
+        "max": 7,
+        "status": "warn",
+        "title": "Dijelovi verificiranog profila",
+      },
+      {
+        "category": "structure",
         "detail": "Informativno: ne ulazi u službenu ocjenu. Profil navodi najmanje 40 stranica. Spremljeni broj stranica (3) može biti zastario i uključivati naslovnicu ili priloge.",
         "earned": 0,
         "max": 0,
         "status": "informational",
         "title": "Opseg u stranicama",
+      },
+      {
+        "category": "structure",
+        "detail": "HR: nije prepoznato · EN: nije prepoznato · očekivano 5-undefined",
+        "earned": 1,
+        "max": 3,
+        "status": "warn",
+        "title": "Ključne riječi u samom radu",
       },
       {
         "category": "structure",
@@ -4651,10 +4667,24 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
+        "detail": "korica diplomskog rada, naslovna stranica diplomskog rada, sažetak s ključnim riječima, sadržaj, glavna poglavlja, popis korištene literature, popis tablica, shema, grafikona (i ostalih ilustracija), popis priloga (ako postoji), izjava",
+        "severity": "warning",
+        "title": "Nedostaju mogući obvezni dijelovi verificiranog profila",
+        "where": "Struktura rada",
+      },
+      {
+        "category": "structure",
         "detail": "Profil navodi najmanje 40 stranica. Spremljeni broj stranica (3) može biti zastario i uključivati naslovnicu ili priloge.",
         "severity": "info",
         "title": "Informativno: Spremljeni broj stranica je izvan profilnog raspona",
         "where": "Svojstva dokumenta",
+      },
+      {
+        "category": "structure",
+        "detail": "U samom radu ključne riječi trebaju biti jasno označene i odvojene zarezima ili točkom sa zarezom. Za zaseban dokument nakon obrane može vrijediti drugi raspon.",
+        "severity": "warning",
+        "title": "Provjeri ključne riječi u samom radu",
+        "where": "Prednji listovi",
       },
       {
         "category": "citations",
@@ -4667,7 +4697,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
     "profile": "EFRI, diplomski rad",
     "profileFingerprint": null,
     "profileStatus": "partial",
-    "score": 54,
+    "score": 50,
     "stats": {
       "characters": 4088,
       "citations": 0,

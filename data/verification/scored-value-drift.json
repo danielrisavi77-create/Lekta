@@ -5,7 +5,7 @@
   "counts": {
     "citation:not-applied": 10,
     "citation:non-canonical-token": 2,
-    "citation:pending": 66,
+    "citation:pending": 63,
     "citation:unbacked": 56,
     "profilesDemoted": 0
   },
@@ -743,16 +743,6 @@
       "kind": "pending"
     },
     {
-      "profileId": "unizd-psihologija-diplomski",
-      "ruleId": "unizd-psihologija-diplomski--citation-style",
-      "claimValue": "apa7",
-      "liveValue": "apa7",
-      "scored": false,
-      "sourceId": "unizd-psihologija-upute-diplomski",
-      "sourcePage": "Odjeljak 1 \"Izgled diplomskog rada\"; odjeljak 3 \"Navođenje literature\"",
-      "kind": "pending"
-    },
-    {
       "profileId": "unizd-povijest-umj-diplomski",
       "ruleId": "unizd-povijest-umj-diplomski--citation-style",
       "claimValue": "harvard",
@@ -931,26 +921,6 @@
       "scored": false,
       "sourceId": null,
       "sourcePage": null
-    },
-    {
-      "profileId": "ftrr-zavrsni",
-      "ruleId": "ftrr-zavrsni--citation-style",
-      "claimValue": "harvard",
-      "liveValue": "harvard",
-      "scored": false,
-      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
-      "sourcePage": "čl. 23. st. 1.",
-      "kind": "pending"
-    },
-    {
-      "profileId": "ftrr-diplomski",
-      "ruleId": "ftrr-diplomski--citation-style",
-      "claimValue": "harvard",
-      "liveValue": "harvard",
-      "scored": false,
-      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
-      "sourcePage": "čl. 23. st. 1.",
-      "kind": "pending"
     },
     {
       "profileId": "adu-snimanje-diplomski",

@@ -114,10 +114,17 @@
       "sourceId": "vus-pravilnik-zavrsni-diplomski-2023",
       "sourcePage": "2. Razrada teme/sadržaja (upute uz Pravilnik)",
       "quote": "Završni rad stručnog prijediplomskog studija treba imati minimalno 30 stranica, a diplomski rad stručnog diplomskog studija treba imati minimalno 40 stranica.",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; broji se od Uvoda do uključivo Zaključka, bez literature i priloga Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; broji se od Uvoda do uključivo Zaključka, bez literature i priloga Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja); ne boduje se (ublazen modalitet ili bez potvrdenog lokatora).",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "4c7c9268c917b41f32be6043babf3bd82c142e3f5112083156e4063fd2d720e2",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vus-zavrsni--abstract-length",
@@ -132,10 +139,17 @@
       "sourceId": "vus-pravilnik-zavrsni-diplomski-2023",
       "sourcePage": "Prilog III. Temeljna dokumentacijska kartica",
       "quote": "Sažetak rada (opseg do 300 riječi)",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; granica je navedena na obrascu Temeljne dokumentacijske kartice Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; granica je navedena na obrascu Temeljne dokumentacijske kartice Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "4c7c9268c917b41f32be6043babf3bd82c142e3f5112083156e4063fd2d720e2",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vus-zavrsni--keywords",
@@ -151,10 +165,17 @@
       "sourceId": "vus-pravilnik-zavrsni-diplomski-2023",
       "sourcePage": "Prilog III. Temeljna dokumentacijska kartica",
       "quote": "Ključne riječi: (tri do pet riječi)",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; granica je navedena na obrascu Temeljne dokumentacijske kartice Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; granica je navedena na obrascu Temeljne dokumentacijske kartice Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "4c7c9268c917b41f32be6043babf3bd82c142e3f5112083156e4063fd2d720e2",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "vus-zavrsni--element-caption-rules-table",
@@ -171,10 +192,17 @@
       "sourceId": "vus-pravilnik-zavrsni-diplomski-2023",
       "sourcePage": "3.2. Tablice (upute uz Pravilnik)",
       "quote": "Naslov tablice dolazi iznad nje",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; položaj naslova slike izvor ne navodi izričito Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; položaj naslova slike izvor ne navodi izričito Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "caption",
+      "verifiedHash": "4c7c9268c917b41f32be6043babf3bd82c142e3f5112083156e4063fd2d720e2",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

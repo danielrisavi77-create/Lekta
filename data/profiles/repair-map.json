@@ -1114,6 +1114,32 @@
       "autoFixable": true,
       "sourcePage": "Clanak 6., stavci 4-9 (str. 2 od 5)",
       "lastVerified": "2026-07-27"
+    },
+    {
+      "ruleId": "aspira-diplomski--element-caption-table",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "aspira-pravilnik-izgled-2023",
+      "sourcePage": "Članak 9. st. 2. (na diplomski rad primjenjuje se prema članku 15.)",
+      "quote": "Kod tablica numeracija se piše iznad, a izvor preuzimanja ispod tablice.",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      }
+    },
+    {
+      "ruleId": "aspira-diplomski--element-caption-figure",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "aspira-pravilnik-izgled-2023",
+      "sourcePage": "Članak 9. st. 3. (na diplomski rad primjenjuje se prema članku 15.)",
+      "quote": "Kod grafikona, slika i crteža numeracija se piše ispod sadržaja označavanja.",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      }
     }
   ],
   "aspira-diplomski-en": [
@@ -1166,6 +1192,32 @@
       "autoFixable": true,
       "sourcePage": "Clanak 6., stavci 4-9 (str. 2 od 5)",
       "lastVerified": "2026-07-27"
+    },
+    {
+      "ruleId": "aspira-diplomski-en--element-caption-table",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "aspira-pravilnik-izgled-2023",
+      "sourcePage": "Članak 9. st. 2. (na diplomski rad primjenjuje se prema članku 15.)",
+      "quote": "Kod tablica numeracija se piše iznad, a izvor preuzimanja ispod tablice.",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      }
+    },
+    {
+      "ruleId": "aspira-diplomski-en--element-caption-figure",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "aspira-pravilnik-izgled-2023",
+      "sourcePage": "Članak 9. st. 3. (na diplomski rad primjenjuje se prema članku 15.)",
+      "quote": "Kod grafikona, slika i crteža numeracija se piše ispod sadržaja označavanja.",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      }
     }
   ],
   "aspira-zavrsni": [
@@ -1218,6 +1270,32 @@
       "autoFixable": true,
       "sourcePage": "Clanak 6., stavci 4-9 (str. 2 od 5)",
       "lastVerified": "2026-07-27"
+    },
+    {
+      "ruleId": "aspira-zavrsni--element-caption-table",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "aspira-pravilnik-izgled-2023",
+      "sourcePage": "Članak 9. st. 2.",
+      "quote": "Kod tablica numeracija se piše iznad, a izvor preuzimanja ispod tablice.",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      }
+    },
+    {
+      "ruleId": "aspira-zavrsni--element-caption-figure",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "aspira-pravilnik-izgled-2023",
+      "sourcePage": "Članak 9. st. 3.",
+      "quote": "Kod grafikona, slika i crteža numeracija se piše ispod sadržaja označavanja.",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      }
     }
   ],
   "aspira-zavrsni-en": [
@@ -1270,6 +1348,32 @@
       "autoFixable": true,
       "sourcePage": "Clanak 6., stavci 4-9 (str. 2 od 5)",
       "lastVerified": "2026-07-27"
+    },
+    {
+      "ruleId": "aspira-zavrsni-en--element-caption-table",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "aspira-pravilnik-izgled-2023",
+      "sourcePage": "Članak 9. st. 2.",
+      "quote": "Kod tablica numeracija se piše iznad, a izvor preuzimanja ispod tablice.",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      }
+    },
+    {
+      "ruleId": "aspira-zavrsni-en--element-caption-figure",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "aspira-pravilnik-izgled-2023",
+      "sourcePage": "Članak 9. st. 3.",
+      "quote": "Kod grafikona, slika i crteža numeracija se piše ispod sadržaja označavanja.",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      }
     }
   ],
   "bak-diplomski": [
@@ -1472,6 +1576,20 @@
       "autoFixable": true,
       "sourcePage": "Prilog \"Upute za izradu diplomskog rada\", str. 5",
       "lastVerified": "2026-07-27"
+    },
+    {
+      "ruleId": "biolos-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "biolos-pravilnik-diplomski-2023",
+      "sourcePage": "Upute: Rezultati",
+      "quote": "Naslov tablice piše se iznad tablice, a naslov slike ispod slike uz centralno poravnanje.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     }
   ],
   "biolos-zavrsni": [
@@ -1524,6 +1642,20 @@
       "autoFixable": true,
       "sourcePage": "Prilog \"Upute za izradu zavrsnog rada\", str. 4",
       "lastVerified": "2026-07-27"
+    },
+    {
+      "ruleId": "biolos-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "biolos-pravilnik-zavrsni-2023",
+      "sourcePage": "Upute: Rezultati",
+      "quote": "Naslov tablice piše se iznad tablice, a naslov slike ispod slike uz centralno poravnanje.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     }
   ],
   "biotech-diplomski": [
@@ -1694,6 +1826,20 @@
       "autoFixable": true,
       "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
       "lastVerified": "2026-07-02"
+    },
+    {
+      "ruleId": "effectus-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "effectus-pravilnik-2023",
+      "sourcePage": "Upute (Prilog 1), tč. 5.8.2. Izvori slika, shema i tablica",
+      "quote": "Iznad slike/sheme/tablice navodi se broj slike/sheme/tablice i njezin naslov.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      }
     }
   ],
   "effectus-seminarski": [
@@ -1756,6 +1902,20 @@
       "autoFixable": true,
       "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
       "lastVerified": "2026-08-01"
+    },
+    {
+      "ruleId": "effectus-seminarski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "effectus-pravilnik-2023",
+      "sourcePage": "Upute (Prilog 1), tč. 5.8.2. Izvori slika, shema i tablica",
+      "quote": "Iznad slike/sheme/tablice navodi se broj slike/sheme/tablice i njezin naslov.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      }
     }
   ],
   "effectus-zavrsni": [
@@ -1818,6 +1978,20 @@
       "autoFixable": true,
       "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
       "lastVerified": "2026-07-02"
+    },
+    {
+      "ruleId": "effectus-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "effectus-pravilnik-2023",
+      "sourcePage": "Upute (Prilog 1), tč. 5.8.2. Izvori slika, shema i tablica",
+      "quote": "Iznad slike/sheme/tablice navodi se broj slike/sheme/tablice i njezin naslov.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      }
     }
   ],
   "efos-diplomski": [
@@ -4519,6 +4693,20 @@
       "autoFixable": true,
       "sourcePage": "PDF str. 12, Prilog 3, II. Izgled diplomskog rada",
       "lastVerified": "2026-12-09"
+    },
+    {
+      "ruleId": "ffos-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "ffos-pravilnik-radovi-2025",
+      "sourcePage": "PDF str. 12, Prilog 3, II. Izgled diplomskog rada",
+      "quote": "Kratak opis slike stavlja se neposredno ispod slike, a kratak opis tablice iznad tablice.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     }
   ],
   "ffos-germanistika-diplomski": [
@@ -4561,6 +4749,20 @@
       "autoFixable": true,
       "sourcePage": "S2.2 \"Allgemeine Textformatierung\"",
       "lastVerified": "2026-07-28"
+    },
+    {
+      "ruleId": "ffos-germanistika-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "ffos-germanistika-upute-diplomski-2025",
+      "sourcePage": "PDF str. 11 (tiskana str. 10), S4.3 \"Abbildungen und Tabellen\"",
+      "quote": "Abbildungen müssen durchgängig nummeriert und beschriftet werden (unter dem Bild). Tabellen müssen durchgängig nummeriert und beschriftet werden (über der Tabelle).",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     }
   ],
   "ffos-germanistika-zavrsni": [
@@ -4603,6 +4805,20 @@
       "autoFixable": true,
       "sourcePage": "S2.2 \"Allgemeine Textformatierung\"",
       "lastVerified": "2026-07-28"
+    },
+    {
+      "ruleId": "ffos-germanistika-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "ffos-germanistika-upute-2025",
+      "sourcePage": "PDF str. 10 (tiskana str. 9), S4.3 \"Abbildungen und Tabellen\"",
+      "quote": "Abbildungen müssen durchgängig nummeriert und beschriftet werden (unter dem Bild). Tabellen müssen durchgängig nummeriert und beschriftet werden (über der Tabelle).",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     }
   ],
   "ffos-informatologija-diplomski": [
@@ -4666,6 +4882,20 @@
       "autoFixable": true,
       "sourcePage": "PDF str. 12, Prilog 3, II. Izgled diplomskog rada",
       "lastVerified": "2026-12-09"
+    },
+    {
+      "ruleId": "ffos-informatologija-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "ffos-pravilnik-radovi-2025",
+      "sourcePage": "PDF str. 12, Prilog 3, II. Izgled diplomskog rada",
+      "quote": "Kratak opis slike stavlja se neposredno ispod slike, a kratak opis tablice iznad tablice.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     }
   ],
   "ffos-informatologija-seminarski": [
@@ -4785,6 +5015,20 @@
       "autoFixable": true,
       "sourcePage": "PDF str. 10, Prilog 1, II. Izgled završnog rada",
       "lastVerified": "2026-12-09"
+    },
+    {
+      "ruleId": "ffos-informatologija-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "ffos-pravilnik-radovi-2025",
+      "sourcePage": "PDF str. 10, Prilog 1, II. Izgled završnog rada",
+      "quote": "Kratak opis slike stavlja se neposredno ispod slike, a kratak opis tablice iznad tablice.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     }
   ],
   "ffos-jezikoslovlje-doktorski": [
@@ -5057,6 +5301,20 @@
       "autoFixable": true,
       "sourcePage": "PDF str. 12, Prilog 3, II. Izgled diplomskog rada",
       "lastVerified": "2026-12-09"
+    },
+    {
+      "ruleId": "ffos-povijest-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "ffos-pravilnik-radovi-2025",
+      "sourcePage": "PDF str. 12, Prilog 3, II. Izgled diplomskog rada",
+      "quote": "Kratak opis slike stavlja se neposredno ispod slike, a kratak opis tablice iznad tablice.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     }
   ],
   "ffos-povijest-zavrsni": [
@@ -5109,6 +5367,20 @@
       "autoFixable": true,
       "sourcePage": "PDF str. 10, Prilog 1, II. Izgled završnog rada",
       "lastVerified": "2026-12-09"
+    },
+    {
+      "ruleId": "ffos-povijest-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "ffos-pravilnik-radovi-2025",
+      "sourcePage": "PDF str. 10, Prilog 1, II. Izgled završnog rada",
+      "quote": "Kratak opis slike stavlja se neposredno ispod slike, a kratak opis tablice iznad tablice.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     }
   ],
   "ffos-psihologija-diplomski": [
@@ -5171,6 +5443,20 @@
       "autoFixable": true,
       "sourcePage": "PDF str. 12, Prilog 3, II. Izgled diplomskog rada",
       "lastVerified": "2026-12-09"
+    },
+    {
+      "ruleId": "ffos-psihologija-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "ffos-pravilnik-radovi-2025",
+      "sourcePage": "PDF str. 12, Prilog 3, II. Izgled diplomskog rada",
+      "quote": "Kratak opis slike stavlja se neposredno ispod slike, a kratak opis tablice iznad tablice.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     }
   ],
   "ffos-psihologija-zavrsni": [
@@ -5275,6 +5561,20 @@
       "autoFixable": true,
       "sourcePage": "PDF str. 10, Prilog 1, II. Izgled završnog rada",
       "lastVerified": "2026-12-09"
+    },
+    {
+      "ruleId": "ffos-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "ffos-pravilnik-radovi-2025",
+      "sourcePage": "PDF str. 10, Prilog 1, II. Izgled završnog rada",
+      "quote": "Kratak opis slike stavlja se neposredno ispod slike, a kratak opis tablice iznad tablice.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     }
   ],
   "ffpu-diplomski": [
@@ -10717,6 +11017,20 @@
       "autoFixable": true,
       "sourcePage": "Clanak 12., stavak 1",
       "lastVerified": "2026-07-27"
+    },
+    {
+      "ruleId": "ftrr-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourcePage": "čl. 24. st. 5.",
+      "quote": "Naslov tablice, slike, sheme, grafikona i formule se piše iznad same tablice, izvor ispod.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      }
     }
   ],
   "ftrr-seminarski": [
@@ -10821,6 +11135,20 @@
       "autoFixable": true,
       "sourcePage": "Clanak 12., stavak 1",
       "lastVerified": "2026-07-27"
+    },
+    {
+      "ruleId": "ftrr-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "sourcePage": "čl. 24. st. 5.",
+      "quote": "Naslov tablice, slike, sheme, grafikona i formule se piše iznad same tablice, izvor ispod.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      }
     }
   ],
   "fzsri-diplomski": [
@@ -12059,6 +12387,20 @@
       "recommended": true,
       "value": true,
       "sourcePage": "word/document.xml → w:sectPr/w:pgSz w:w=\"11906\" w:h=\"16838\" (A4)"
+    },
+    {
+      "ruleId": "iv-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "iv-pravilnik-2025",
+      "sourcePage": "t. 4 Tablice, slike i grafikoni (str. 3)",
+      "quote": "tablice iznad centrirano, a slike ispod centrirano (font 10 pt)",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     }
   ],
   "iv-zavrsni": [
@@ -12111,6 +12453,20 @@
       "recommended": true,
       "value": true,
       "sourcePage": "word/document.xml → w:sectPr/w:pgSz w:w=\"11906\" w:h=\"16838\" (A4)"
+    },
+    {
+      "ruleId": "iv-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "iv-pravilnik-2025",
+      "sourcePage": "t. 4 Tablice, slike i grafikoni (str. 3)",
+      "quote": "tablice iznad centrirano, a slike ispod centrirano (font 10 pt)",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     }
   ],
   "kbf-diplomski": [
@@ -13212,6 +13568,20 @@
       "autoFixable": true,
       "sourcePage": "clanak o oblikovanju diplomskog rada",
       "lastVerified": "2026-07-02"
+    },
+    {
+      "ruleId": "libertas-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "libertas-pravilnik-diplomski-2024",
+      "sourcePage": "Članak 3.",
+      "quote": "Tablice, slike i grafikoni moraju iznad prikaza imati odgovarajući naslov i biti numerirane, a ispod prikaza navedeni izvori.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      }
     }
   ],
   "libertas-diplomski-en": [
@@ -13264,6 +13634,20 @@
       "autoFixable": true,
       "sourcePage": "clanak o oblikovanju diplomskog rada",
       "lastVerified": "2026-07-02"
+    },
+    {
+      "ruleId": "libertas-diplomski-en--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "libertas-pravilnik-diplomski-2024",
+      "sourcePage": "Članak 3.",
+      "quote": "Tablice, slike i grafikoni moraju iznad prikaza imati odgovarajući naslov i biti numerirane, a ispod prikaza navedeni izvori.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      }
     }
   ],
   "libertas-seminarski": [
@@ -13338,6 +13722,20 @@
       "autoFixable": true,
       "sourcePage": "clanak o oblikovanju zavrsnog rada",
       "lastVerified": "2026-07-02"
+    },
+    {
+      "ruleId": "libertas-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "libertas-pravilnik-zavrsni-2024",
+      "sourcePage": "Članak 7.",
+      "quote": "Tablice, slike i grafikoni moraju iznad prikaza imati odgovarajući naslov i biti numerirane, a ispod prikaza navedeni izvori.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      }
     }
   ],
   "libertas-zavrsni-en": [
@@ -13380,6 +13778,20 @@
       "autoFixable": true,
       "sourcePage": "clanak o oblikovanju zavrsnog rada",
       "lastVerified": "2026-07-02"
+    },
+    {
+      "ruleId": "libertas-zavrsni-en--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "libertas-pravilnik-zavrsni-2024",
+      "sourcePage": "Članak 7.",
+      "quote": "Tablice, slike i grafikoni moraju iznad prikaza imati odgovarajući naslov i biti numerirane, a ispod prikaza navedeni izvori.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      }
     }
   ],
   "logri-diplomski": [
@@ -13664,6 +14076,20 @@
       "autoFixable": true,
       "sourcePage": "mathos.cls (Prilog 1)",
       "lastVerified": "2026-07-28"
+    },
+    {
+      "ruleId": "mathos-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "mathos-pravilnik-diplomski-2023",
+      "sourcePage": "Prilog 1 (Upute za izradu diplomskog rada), II. Izgled diplomskog rada",
+      "quote": "Opis slike i tablice stavlja se neposredno ispod slike odnosno ispod tablice.",
+      "value": {
+        "captionPosition": {
+          "table": "below",
+          "figure": "below"
+        }
+      }
     }
   ],
   "mathos-zavrsni": [
@@ -13696,6 +14122,20 @@
       "autoFixable": true,
       "sourcePage": "mathos.cls (Prilog 1)",
       "lastVerified": "2026-07-28"
+    },
+    {
+      "ruleId": "mathos-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "mathos-pravilnik-zavrsni-2026",
+      "sourcePage": "Prilog 1 (Upute za izradu završnog rada), II. Izgled završnog rada",
+      "quote": "Opis slike i tablice stavlja se neposredno ispod slike odnosno ispod tablice.",
+      "value": {
+        "captionPosition": {
+          "table": "below",
+          "figure": "below"
+        }
+      }
     }
   ],
   "medri-doktorski": [
@@ -17618,6 +18058,32 @@
       "autoFixable": true,
       "sourcePage": "Članak 18. (Tehnicko uredivanje teksta)",
       "lastVerified": "2026-07-02"
+    },
+    {
+      "ruleId": "pvzg-specijalisticki--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "pvzg-pravilnik-zavrsni-2018",
+      "sourcePage": "Čl. 19., str. 8 (OCR snimka)",
+      "quote": "Brojevi i naslovi tablica stavljaju se iznad tablica.",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      }
+    },
+    {
+      "ruleId": "pvzg-specijalisticki--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "pvzg-pravilnik-zavrsni-2018",
+      "sourcePage": "Čl. 19., str. 8 (OCR snimka)",
+      "quote": "Broj i naslov grafikona, slike, shematskog prikaza i fotografije navodi se uvijek ispod istih.",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      }
     }
   ],
   "pvzg-zavrsni": [
@@ -17680,6 +18146,32 @@
       "autoFixable": true,
       "sourcePage": "Članak 18. (Tehnicko uredivanje teksta)",
       "lastVerified": "2026-07-02"
+    },
+    {
+      "ruleId": "pvzg-zavrsni--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "pvzg-pravilnik-zavrsni-2018",
+      "sourcePage": "Čl. 19., str. 8 (OCR snimka)",
+      "quote": "Brojevi i naslovi tablica stavljaju se iznad tablica.",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      }
+    },
+    {
+      "ruleId": "pvzg-zavrsni--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "pvzg-pravilnik-zavrsni-2018",
+      "sourcePage": "Čl. 19., str. 8 (OCR snimka)",
+      "quote": "Broj i naslov grafikona, slike, shematskog prikaza i fotografije navodi se uvijek ispod istih.",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      }
     }
   ],
   "rgnf-diplomski": [
@@ -18310,6 +18802,20 @@
       "autoFixable": true,
       "sourcePage": "Članak 11. stavak 3.",
       "lastVerified": "2026-07-17"
+    },
+    {
+      "ruleId": "securus-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "securus-pravilnik-zavrsni-2023",
+      "sourcePage": "čl. 18. st. 2.",
+      "quote": "Naslovi slika i tablica pišu se iznad ovih ilustracija.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      }
     }
   ],
   "sfzg-diplomski": [
@@ -20111,6 +20617,20 @@
       "autoFixable": true,
       "sourcePage": "Upute, str. 1 (uz Pravilnik Cl.4(1) file=2121)",
       "lastVerified": "2026-07-28"
+    },
+    {
+      "ruleId": "unidu-marikultura-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "unidu-marikultura-upute-diplomski",
+      "sourcePage": "Upute, 1. Opce upute o nacinu pisanja rada (str. 1)",
+      "quote": "Opis slike je ispod prikaza slike, a opis tablice je iznad prikaza tablice (prilog 4.).",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     }
   ],
   "unidu-povijest-zavrsni": [
@@ -20420,6 +20940,32 @@
       "autoFixable": true,
       "sourcePage": "II.II. Tehnicko uredjivanje, str. 5",
       "lastVerified": "2026-07-28"
+    },
+    {
+      "ruleId": "unidu-umjetnost-zavrsni--element-caption-figure",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "unidu-umjetnost-naputak-zavrsni",
+      "sourcePage": "II.II. Tehnicko uredjivanje (str. 6)",
+      "quote": "Redni broj i opis piše se ispod svake slike",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      }
+    },
+    {
+      "ruleId": "unidu-umjetnost-zavrsni--element-caption-table",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "unidu-umjetnost-naputak-zavrsni",
+      "sourcePage": "II.II. Tehnicko uredjivanje (str. 6)",
+      "quote": "Svaka tablica u radu treba biti numerirana i opisana, što se piše iznad tablice",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      }
     }
   ],
   "unin-biomedicina-diplomski": [
@@ -22827,6 +23373,32 @@
       "autoFixable": true,
       "sourcePage": "Odjeljak 1 \"Izgled diplomskog rada\"",
       "lastVerified": "2026-07-28"
+    },
+    {
+      "ruleId": "unizd-psihologija-diplomski--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "unizd-psihologija-upute-diplomski",
+      "sourcePage": "Odjeljak 4 \"Načela tabličnog i grafičkog prikazivanja rezultata\", Tablice",
+      "quote": "Naslov tablice nalazi se iznad tablice, centriran.",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      }
+    },
+    {
+      "ruleId": "unizd-psihologija-diplomski--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "unizd-psihologija-upute-diplomski",
+      "sourcePage": "Odjeljak 4 \"Načela tabličnog i grafičkog prikazivanja rezultata\", Grafički prikazi",
+      "quote": "Redni broj i naslov grafičkog prikaza (slike) nalazi se ispod grafičkog prikaza.",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      }
     }
   ],
   "unizd-psihologija-zavrsni": [
@@ -23007,6 +23579,32 @@
       "autoFixable": true,
       "sourcePage": "Odjeljak 5, \"Upute za pisanje diplomskoga rada\"",
       "lastVerified": "2026-07-28"
+    },
+    {
+      "ruleId": "unizd-sociologija-diplomski--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "unizd-sociologija-upute-dipr-2014",
+      "sourcePage": "Odjeljak 7.1 Tablice",
+      "quote": "Broj i naslov tablice nalaze se iznad tablice (vidi primjer ispod).",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      }
+    },
+    {
+      "ruleId": "unizd-sociologija-diplomski--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "unizd-sociologija-upute-dipr-2014",
+      "sourcePage": "Odjeljak 7.2 Grafički prikazi",
+      "quote": "Broj i naslov grafičkog prikaza (slike) nalaze se ispod grafičkog prikaza.",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      }
     }
   ],
   "unizd-tko-diplomski": [
@@ -23411,6 +24009,32 @@
       "autoFixable": true,
       "sourcePage": "Odjeljak \"Izgled diplomskog rada\"",
       "lastVerified": "2026-07-28"
+    },
+    {
+      "ruleId": "unizd-ucitelji-diplomski--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "unizd-ucitelji-pravila-2018",
+      "sourcePage": "Odjeljak \"Popis tablica\"",
+      "quote": "Naslov tablice se piše iznad tablice.",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      }
+    },
+    {
+      "ruleId": "unizd-ucitelji-diplomski--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "unizd-ucitelji-pravila-2018",
+      "sourcePage": "Odjeljak \"Popis ilustracija\"",
+      "quote": "Naslov ilustracije piše se ispod ilustracije.",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      }
     }
   ],
   "unizd-zdravstvo-diplomski": [
@@ -23443,6 +24067,32 @@
       "autoFixable": true,
       "sourcePage": "Clanak 7 + Prilog 4",
       "lastVerified": "2026-07-28"
+    },
+    {
+      "ruleId": "unizd-zdravstvo-diplomski--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "unizd-zdravstvo-pravilnik-2022-diplomski",
+      "sourcePage": "Prilog 4. Kako bi rad trebao tehnički izgledati",
+      "quote": "Tablice- izraditi s rednim brojem i naslovom iznad tablice.",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      }
+    },
+    {
+      "ruleId": "unizd-zdravstvo-diplomski--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "unizd-zdravstvo-pravilnik-2022-diplomski",
+      "sourcePage": "Prilog 4. Kako bi rad trebao tehnički izgledati",
+      "quote": "Slike i crteže- izraditi s rednim brojem i naslovom te opisom ispod slike.",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      }
     }
   ],
   "unizd-zdravstvo-zavrsni": [
@@ -24349,6 +24999,20 @@
       "autoFixable": true,
       "sourcePage": "Prilog 7, tehnicko oblikovanje",
       "lastVerified": "2026-07-02"
+    },
+    {
+      "ruleId": "vhzk-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "vhzk-pravilnik-zavrsni-2022",
+      "sourcePage": "Prilog 7, tehničko oblikovanje",
+      "quote": "Naslov tablice, piše se iznad tablice. Naslov slike i grafičkog prikaza piše se ispod slike i grafičkih prikaza.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     }
   ],
   "vkjs-diplomski": [
@@ -24629,6 +25293,20 @@
       "autoFixable": true,
       "sourcePage": "Članak 30. (PDF str. 8), odjeljak '4.1. Način pisanja završnog rada/diplomskog rada'",
       "lastVerified": "2026-07-17"
+    },
+    {
+      "ruleId": "vnt-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "vnt-pravilnik-zavrsni-2025",
+      "sourcePage": "Članak 31.",
+      "quote": "Broj i naslov navodi se iznad tablice, grafikona, shema, fotografija i sl.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      }
     }
   ],
   "vnt-seminarski": [
@@ -24723,6 +25401,20 @@
       "autoFixable": true,
       "sourcePage": "Članak 30. (PDF str. 8), odjeljak '4.1. Način pisanja završnog rada/diplomskog rada'",
       "lastVerified": "2026-07-17"
+    },
+    {
+      "ruleId": "vnt-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "vnt-pravilnik-zavrsni-2025",
+      "sourcePage": "Članak 31.",
+      "quote": "Broj i naslov navodi se iznad tablice, grafikona, shema, fotografija i sl.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      }
     }
   ],
   "vsig-diplomski": [
@@ -25959,6 +26651,19 @@
       "autoFixable": true,
       "sourcePage": "Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD'",
       "lastVerified": "2026-07-27"
+    },
+    {
+      "ruleId": "vus-diplomski--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "vus-pravilnik-zavrsni-diplomski-2023",
+      "sourcePage": "3.2. Tablice (upute uz Pravilnik)",
+      "quote": "Naslov tablice dolazi iznad nje",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      }
     }
   ],
   "vus-zavrsni": [
@@ -26001,6 +26706,19 @@
       "autoFixable": true,
       "sourcePage": "Prilog I. (Upute za izradu zavrsnog i diplomskog rada), odjeljak '1. UVOD'",
       "lastVerified": "2026-07-27"
+    },
+    {
+      "ruleId": "vus-zavrsni--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "vus-pravilnik-zavrsni-diplomski-2023",
+      "sourcePage": "3.2. Tablice (upute uz Pravilnik)",
+      "quote": "Naslov tablice dolazi iznad nje",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      }
     }
   ],
   "vuv-diplomski": [
@@ -26301,6 +27019,20 @@
       "autoFixable": true,
       "sourcePage": "Clanak 28. (Tehnicko uredenje rada)",
       "lastVerified": "2026-07-02"
+    },
+    {
+      "ruleId": "zsem-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "zsem-pravilnik-diplomski-2023",
+      "sourcePage": "Članak 28.",
+      "quote": "Naslovi tablica, grafikona i slika: iznad tablice, grafikona ili slike, centrirano na sredinu.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "above"
+        }
+      }
     }
   ],
   "zsem-zavrsni": [
@@ -26447,6 +27179,20 @@
       "autoFixable": true,
       "sourcePage": "Članak 4.",
       "lastVerified": "2026-07-02"
+    },
+    {
+      "ruleId": "zvu-specijalisticki--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "zvu-pravilnik-zavrsni-2015",
+      "sourcePage": "Prilog 2, Tehničko oblikovanje rada",
+      "quote": "Naslov tablice, ili grafa piše se iznad tablice ili grafa. Naslov slike piše se ispod slike.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     }
   ],
   "zvu-zavrsni": [
@@ -26489,6 +27235,20 @@
       "autoFixable": true,
       "sourcePage": "Članak 4.",
       "lastVerified": "2026-07-02"
+    },
+    {
+      "ruleId": "zvu-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "zvu-pravilnik-zavrsni-2015",
+      "sourcePage": "Prilog 2, Tehničko oblikovanje rada",
+      "quote": "Naslov tablice, ili grafa piše se iznad tablice ili grafa. Naslov slike piše se ispod slike.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     }
   ]
 }

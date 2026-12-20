@@ -192,10 +192,17 @@
       "sourceId": "sois-ft-pravilnik-zavrsni-diplomski-2025",
       "sourcePage": "Clanak 10(2)",
       "quote": "ključne riječi (tri do pet riječi) na hrvatskom i engleskom jeziku",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "04f0516d78c27cd15f2952e85bff8add691bcc3213ccec2b756f414b34a8da24",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "sois-ft-vojno-inzenjerstvo-diplomski--abstract-length",
@@ -210,10 +217,17 @@
       "sourceId": "sois-ft-pravilnik-zavrsni-diplomski-2025",
       "sourcePage": "Clanak 10(2)",
       "quote": "sažetak na hrvatskom i engleskom jeziku",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor ne navodi najveću duljinu sažetka Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor ne navodi najveću duljinu sažetka Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "04f0516d78c27cd15f2952e85bff8add691bcc3213ccec2b756f414b34a8da24",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "sois-ft-vojno-inzenjerstvo-diplomski--required-sections",
@@ -280,10 +294,17 @@
       "sourceId": "sois-ft-pravilnik-zavrsni-diplomski-2025",
       "sourcePage": "Clanak 10(2)",
       "quote": "Rad treba sadržavati naslovnicu, sadržaj, uvodni dio, glavni dio, zaključak, sažetak na hrvatskom i engleskom jeziku, ključne riječi (tri do pet riječi) na hrvatskom i engleskom jeziku kao i naslov rada na hrvatskom i engleskom jeziku, popis literature i ostalih izvora podataka.",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat pokriva sve stavke popisa Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat pokriva sve stavke popisa Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "04f0516d78c27cd15f2952e85bff8add691bcc3213ccec2b756f414b34a8da24",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }

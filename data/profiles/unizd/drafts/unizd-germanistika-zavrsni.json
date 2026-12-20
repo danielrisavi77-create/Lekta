@@ -167,10 +167,17 @@
       "sourceId": "unizd-germanistika-pravilnik-zavrsni-2020",
       "sourcePage": "Članak 5., st. 4",
       "quote": "Završni rad ima minimalno 25 stranica",
-      "status": "draft",
-      "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; izvor: broji se od Uvoda do kraja rada, u pravilu 1.800 znakova po stranici Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; izvor: broji se od Uvoda do kraja rada, u pravilu 1.800 znakova po stranici Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "00ad15be8d8a95b0dd3f66fa1ee2f8bce54b11e9c2864499b4c2c51124680dbf",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-germanistika-zavrsni--access-date",
@@ -211,10 +218,17 @@
       "sourceId": "unizd-germanistika-pravilnik-zavrsni-2020",
       "sourcePage": "Prilog 2",
       "quote": "Dijelovi završnog rada:",
-      "status": "draft",
+      "status": "verified",
       "scored": false,
-      "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; citat pokriva samo uvodni redak popisa, ne sve stavke; izostavljeni Prilozi (ako postoje) Provjera 2026-12-20: vrijednost potvrdena, ali ostaje nacrt jer obvezujuci izvor trazi drugi par ociju (reviewedBy) vlasnika."
+      "verifiedBy": "Daniel Risavi",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19; citat pokriva samo uvodni redak popisa, ne sve stavke; izostavljeni Prilozi (ako postoje) Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja); ne boduje se (ublazen modalitet ili bez potvrdenog lokatora).",
+      "modality": "recommendation",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "00ad15be8d8a95b0dd3f66fa1ee2f8bce54b11e9c2864499b4c2c51124680dbf",
+      "lastVerified": "2026-12-20",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     }
   ]
 }
