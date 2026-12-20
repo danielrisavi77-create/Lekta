@@ -172,6 +172,10 @@
       "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null
-    }
+    },
+    {"ruleId": "biolos-zavrsni--abstract-length", "checkId": "abstract-length", "value": {"hrMax": 150}, "category": "scope", "label": "Najveća duljina sažetka", "machineCheckable": true, "authority": "binding", "sourceId": "biolos-pravilnik-zavrsni-2023", "sourcePage": "Upute: Temeljna dokumentacijska kartica", "quote": "Sažetak se piše u jednom odlomku i ne smije biti duži od 150 riječi.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"},
+    {"ruleId": "biolos-zavrsni--keywords", "checkId": "keywords", "value": {"max": 5}, "category": "scope", "label": "Broj ključnih riječi", "machineCheckable": true, "authority": "binding", "sourceId": "biolos-pravilnik-zavrsni-2023", "sourcePage": "Upute: Temeljna dokumentacijska kartica", "quote": "odabrati do 5 ključnih riječi vezanih za problematiku koja se obrađuje u završnom radu.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"},
+    {"ruleId": "biolos-zavrsni--element-caption-rules", "checkId": "element-caption-rules", "value": {"captionPosition": {"table": "above", "figure": "below"}}, "category": "format", "label": "Položaj opisa tablice i slike", "machineCheckable": true, "authority": "binding", "sourceId": "biolos-pravilnik-zavrsni-2023", "sourcePage": "Upute: Rezultati", "quote": "Naslov tablice piše se iznad tablice, a naslov slike ispod slike uz centralno poravnanje.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"},
+    {"ruleId": "biolos-zavrsni--element-sources", "checkId": "element-sources", "value": true, "category": "format", "label": "Izvor uz sliku", "machineCheckable": true, "authority": "binding", "sourceId": "biolos-pravilnik-zavrsni-2023", "sourcePage": "Upute: Rezultati", "quote": "Uz slike se obavezno navodi i izvor, ukoliko slika nije izravan doprinos autora diplomskog rada.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; odnosi se na slike, ne na tablice"}
   ]
 }

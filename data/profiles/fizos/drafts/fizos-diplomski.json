@@ -151,6 +151,22 @@
       "lastVerified": "2026-07-27",
       "confirmedVia": "ai-1pass-batch",
       "verifiedHash": "d28861ec52fa0f83c4ba6e9716b07e0ff614aa37659cbb328aaa8c78378f424f"
+    },
+    {
+      "ruleId": "fizos-diplomski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa mrežnoj stranici",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fizos-opce-upute-diplomski",
+      "sourcePage": "Primjeri citiranja u popisu literature, Mrežna stranica",
+      "quote": "Prezime i inicijali imena autora stranice/institucije, naslov teksta, naslov cijele stranice, adresa stranice i datum pristupa.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (citat bez dijakritika jer tekstni sloj PDF-a ne sadrži č, ć, š, ž; stavka je navedena \"ako su poznati\" podatci)"
     }
   ]
 }

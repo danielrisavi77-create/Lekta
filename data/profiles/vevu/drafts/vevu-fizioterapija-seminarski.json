@@ -93,6 +93,46 @@
       "fixerId": "line-spacing-fixer",
       "reviewedBy": null,
       "note": "Ostaje draft: izvor je razina kolegija (authority mentor-or-course), a odlukom vlasnika 2026-12-09 boduju se samo program-page i general izvori."
+    },
+    {
+      "ruleId": "vevu-fizioterapija-seminarski--element-caption-rules-figure",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj natpisa slike",
+      "machineCheckable": true,
+      "authority": "mentor-or-course",
+      "sourceId": "vevu-fizioterapija-upute-seminarski-2012",
+      "sourcePage": "Tehničke karakteristike rada",
+      "quote": "i piše se ispod slike",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; tekst .doc izvora nema ispravne dijakritike u strojnom izvlačenju, citat prepisan s ispravnim dijakriticima, provjeriti na snimci"
+    },
+    {
+      "ruleId": "vevu-fizioterapija-seminarski--element-caption-rules-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Položaj natpisa tablice",
+      "machineCheckable": true,
+      "authority": "mentor-or-course",
+      "sourceId": "vevu-fizioterapija-upute-seminarski-2012",
+      "sourcePage": "Tehničke karakteristike rada",
+      "quote": "Ukoliko se koriste tablice, ili grafikoni oni se označavaju isto kao i slike, ali se piše iznad.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi i grafikone (iznad); dijakritici u citatu rekonstruirani, provjeriti na snimci"
     }
   ]
 }

@@ -170,6 +170,119 @@
       "reviewedBy": "Daniel Risavi",
       "lastVerified": "2026-07-27",
       "confirmedVia": "ai-1pass-batch"
+    },
+    {
+      "ruleId": "aspira-diplomski-en--page-count",
+      "checkId": "page-count",
+      "value": {
+        "min": 50,
+        "max": 120
+      },
+      "category": "scope",
+      "label": "Opseg rada",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "aspira-pravilnik-izgled-2023",
+      "sourcePage": "Članak 15. st. 1.",
+      "quote": "diplomski rad treba sadržavati najmanje 50, a najviše 120 stranica.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "aspira-diplomski-en--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 5,
+        "max": 7
+      },
+      "category": "scope",
+      "label": "Ključne riječi",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "aspira-pravilnik-izgled-2023",
+      "sourcePage": "Članak 5. st. 5. (na diplomski rad primjenjuje se prema članku 15.)",
+      "quote": "ključne riječi (5-7 riječi/pojmova)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor u članku 15. proširuje odredbe o završnom radu na diplomski osim članka 6. st. 10."
+    },
+    {
+      "ruleId": "aspira-diplomski-en--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 500,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Duljina sažetka",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "aspira-pravilnik-izgled-2023",
+      "sourcePage": "Članak 5. st. 5. (na diplomski rad primjenjuje se prema članku 15.)",
+      "quote": "Sažetak završnog rada iznosi 300 – 500 riječi",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi i donju granicu 300 riječi (shema je ne podržava); TUMACENJE: izvor ne kaže odnosi li se opseg na svaki jezik; dvojezičnost iz članka 12. (\"Sažetak na hrvatskom i engleskom jeziku\"); primjena na diplomski rad prema članku 15."
+    },
+    {
+      "ruleId": "aspira-diplomski-en--element-caption-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Numeracija tablice iznad, izvor ispod",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "aspira-pravilnik-izgled-2023",
+      "sourcePage": "Članak 9. st. 2. (na diplomski rad primjenjuje se prema članku 15.)",
+      "quote": "Kod tablica numeracija se piše iznad, a izvor preuzimanja ispod tablice.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "aspira-diplomski-en--element-caption-figure",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Numeracija slike ispod sadržaja",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "aspira-pravilnik-izgled-2023",
+      "sourcePage": "Članak 9. st. 3. (na diplomski rad primjenjuje se prema članku 15.)",
+      "quote": "Kod grafikona, slika i crteža numeracija se piše ispod sadržaja označavanja.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "aspira-diplomski-en--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz preuzeti prikaz",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "aspira-pravilnik-izgled-2023",
+      "sourcePage": "Članak 9. st. 5. (na diplomski rad primjenjuje se prema članku 15.)",
+      "quote": "Preuzeta tablica, grafikon, slika ili crtež se označava na način da se ispod sadržaja navodi izvor.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
     }
   ]
 }

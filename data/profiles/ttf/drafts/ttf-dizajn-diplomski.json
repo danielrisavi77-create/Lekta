@@ -190,6 +190,82 @@
       "verifiedBy": "owner-bulk-approval",
       "reviewedBy": null,
       "verifiedHash": "a56354fe4ac7435f101d47bd4259a5ea3a6d81a0e7d180b8032c6c774c6e3500"
+    },
+    {
+      "ruleId": "ttf-dizajn-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 250,
+        "enMax": 250,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Sažetak do 250 riječi, hrvatski i engleski",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ttf-upute-zavrsni-diplomski",
+      "sourcePage": "Struktura završnog/diplomskog rada",
+      "quote": "Poželjno je da sažetak nema više od 250 riječi",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"Poželjno je\"; sažetak i ključne riječi na hrvatskom i engleskom jeziku na zasebnim stranicama)"
+    },
+    {
+      "ruleId": "ttf-dizajn-diplomski--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Ključne riječi (3 do 5)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ttf-upute-zavrsni-diplomski",
+      "sourcePage": "Struktura završnog/diplomskog rada",
+      "quote": "te da je istaknuto tri (3) do pet (5) ključnih riječi",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"Poželjno je da ... je istaknuto tri (3) do pet (5) ključnih riječi\")"
+    },
+    {
+      "ruleId": "ttf-dizajn-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Naslov iznad tablice, ispod slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ttf-upute-zavrsni-diplomski",
+      "sourcePage": "Tablice, slike i formule",
+      "quote": "Brojevi i naslovi tablica nalaze se uvijek iznad tablica. Brojevi i naslovi slika nalaze se uvijek ispod slika.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "ttf-dizajn-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz preuzetu ilustraciju",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ttf-upute-zavrsni-diplomski",
+      "sourcePage": "Tablice, slike i formule",
+      "quote": "Ako ilustracija nije izvoran doprinos autora obavezno je navođenje izvora",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (vrijedi za ilustracije koje nisu izvoran doprinos autora; izvor se navodi neposredno ispod ilustracije)"
     }
   ]
 }

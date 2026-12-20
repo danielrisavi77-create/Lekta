@@ -105,6 +105,62 @@
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
       "note": "Izvor kaze preporuka (modalitet izvora: recommendation); bodovano kao obveza po odluci vlasnika 2026-12-09 (ODLUKE 6). Izvor je obvezujuci pravilnik; bodovano kao program-page bez reviewedBy po odluci 4."
+    },
+    {
+      "ruleId": "libertas-seminarski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Naslovnica",
+        "Sadržaj",
+        "Uvod",
+        "Razrada teme",
+        "Zaključak",
+        "Literatura",
+        "Popis tablica, slika i grafikona"
+      ],
+      "category": "structure",
+      "label": "Sastojci seminarskog rada",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "libertas-pravilnik-seminarski-2016",
+      "sourcePage": "Članak 4.",
+      "quote": "Sastojci seminarskog rada su:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo uvodni redak popisa; stavke popisa u izvoru: Naslovnica, Sadržaj, Uvod, Razrada teme, Zaključak, Literatura, Popis tablica, slika i grafikona"
+    },
+    {
+      "ruleId": "libertas-seminarski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Broj stranice uz citirani izvor",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "libertas-pravilnik-seminarski-2016",
+      "sourcePage": "Članak 4.",
+      "quote": "te broj stranice na kojoj se nalazi korišteni tekst",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "libertas-seminarski--citation-style",
+      "checkId": "citation-style",
+      "value": "harvard",
+      "category": "citation",
+      "label": "Stil citiranja literature",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "libertas-pravilnik-seminarski-2016",
+      "sourcePage": "Članak 4.",
+      "quote": "Prijedlog citiranja literature je po uzoru na \"Harvardski stil\" citiranja bibliografije",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet doslovno: \"Prijedlog\" i \"po uzoru na\"; izvor dopušta i drugi standardni stil (npr. APA) uz strogo poštivanje njegovih pravila"
     }
   ]
 }

@@ -153,6 +153,145 @@
       "verifiedHash": "610d21961b9e402dd31d3fdf2e45ea84080cf97097429c7d277b50e70fec8b8d",
       "autoFixable": true,
       "fixerId": "alignment-fixer"
+    },
+    {
+      "ruleId": "bak-diplomski--char-count",
+      "checkId": "char-count",
+      "value": {
+        "min": 72000
+      },
+      "category": "scope",
+      "label": "Najmanja duljina rada u znakovima",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "bak-uputa-2025",
+      "sourcePage": "Tehničko oblikovanje rada (str. 8)",
+      "quote": "minimalno 45 000 znakova3 ili 72 000 znakova4",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; \"3\" i \"4\" u citatu su oznake bilješki: 3 \"Za stručni prijediplomski studij.\", 4 \"Za stručni diplomski studij.\"; mjeri se Uvod do Zaključak bez poglavlja Literatura; kontrolni list u izvoru: \"završni rad minimalno 45 000 znakova te diplomski rad minimalno 72.000\""
+    },
+    {
+      "ruleId": "bak-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 250
+      },
+      "category": "scope",
+      "label": "Najveća duljina sažetka",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "bak-uputa-2025",
+      "sourcePage": "Sažetak (str. 12)",
+      "quote": "Sažetak sadrži do 250 riječi.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; Abstract je prijevod sažetka na engleski"
+    },
+    {
+      "ruleId": "bak-diplomski--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Ključne riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "bak-uputa-2025",
+      "sourcePage": "Sažetak (str. 12)",
+      "quote": "Napisati 3 – 5 ključnih riječi na hrvatskom jeziku, poredano abecednim redom.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "bak-diplomski--citation-style",
+      "checkId": "citation-style",
+      "value": "apa7",
+      "category": "citation",
+      "label": "Stil citiranja APA",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "bak-uputa-2025",
+      "sourcePage": "Tehničko oblikovanje rada (str. 8)",
+      "quote": "Koristiti APA stil navođenja literature (6. izdanje)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor kaže \"APA stil navođenja literature (6. izdanje)\", a kanonski token je apa7"
+    },
+    {
+      "ruleId": "bak-diplomski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Stranica uz svaki citat i parafrazu",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "bak-uputa-2025",
+      "sourcePage": "Tehničko oblikovanje rada (str. 8)",
+      "quote": "OBAVEZNO je dodati stranice ili raspon stranica kod svih navedenih izvora u tekstu (i citati i parafraze)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "bak-diplomski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa mrežnom izvoru",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "bak-uputa-2025",
+      "sourcePage": "Prilog 1. Citiranje literature, Popis literature (str. 36)",
+      "quote": "Datum pristupa izvoru (za mrežne izvore).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "bak-diplomski--element-caption-table",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "category": "format",
+      "label": "Naslov tablice iznad tablice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "bak-uputa-2025",
+      "sourcePage": "Prilog 1. Citiranje literature, Citiranje ilustracija, Tablice",
+      "quote": "Iznad tablice se navodi riječ",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; položaj naslova slike nije upisan jer je izvor unutarnje proturječan (vidi izvještaj)"
+    },
+    {
+      "ruleId": "bak-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor ispod tablice, slike i grafikona",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "bak-uputa-2025",
+      "sourcePage": "Tehničko oblikovanje rada (str. 7)",
+      "quote": "dok je navedeni izvor ispod objekta centriran",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
     }
   ]
 }

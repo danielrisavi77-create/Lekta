@@ -368,6 +368,93 @@
       "verifiedHash": "a1e273dbb25df236c81fba2fec3def3626acc9403a7532b94aac0d3fa31da920",
       "confirmedVia": "ai-1pass-batch",
       "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6, boduj sve nacrte vala 2)."
+    },
+    {
+      "ruleId": "foozpu-seminarski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum preuzimanja mrežnog izvora",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fooz-upute-seminarski-2023",
+      "sourcePage": "IZVORI S INTERNETA",
+      "quote": "Datum preuzimanja informacije s Interneta – navodi se datum nakon izraza Pristupljeno",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "foozpu-seminarski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Stranica uz tekst preuzet iz knjige",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fooz-upute-seminarski-2023",
+      "sourcePage": "CITIRANJE I REFERENCIRANJE KNJIGA",
+      "quote": "Kada se u tekstu citiraju dijelovi teksta iz knjiga drugih autora, potrebno je navesti i broj stranice na kojoj (kojima) se nalazi preuzeti tekst.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"potrebno je\"; odnosi se na knjige)"
+    },
+    {
+      "ruleId": "foozpu-seminarski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Referenca izvora uz sliku",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fooz-upute-seminarski-2023",
+      "sourcePage": "SLIKE (ILUSTRACIJE, FOTOGRAFIJE, MAPE, GRAFIKONI)",
+      "quote": "Naziv slike, koji se uobičajeno navodi ispod slike, treba sadržavati i referencu",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "foozpu-seminarski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Naziv slike ispod slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fooz-upute-seminarski-2023",
+      "sourcePage": "SLIKE (ILUSTRACIJE, FOTOGRAFIJE, MAPE, GRAFIKONI)",
+      "quote": "Naziv slike, koji se uobičajeno navodi ispod slike",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"uobičajeno\"; izvor ne propisuje položaj naslova tablice)"
+    },
+    {
+      "ruleId": "foozpu-seminarski--char-count",
+      "checkId": "char-count",
+      "value": {
+        "min": 21600,
+        "max": 27000
+      },
+      "category": "scope",
+      "label": "Opseg (21.600 do 27.000 znakova)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fooz-upute-seminarski-2023",
+      "sourcePage": "PISANI DIO SEMINARSKOG RADA",
+      "quote": "preporučuje se opseg rada od 12 do 15 stranica, odnosno 21.600 do 27.000 slovnih mjesta uključujući razmake",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (modalitet: \"preporučuje se\"; izvorni oblik: 21.600 do 27.000 slovnih mjesta uključujući razmake, bez ilustracija)"
     }
   ]
 }

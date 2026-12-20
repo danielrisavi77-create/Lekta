@@ -241,6 +241,100 @@
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "verifiedHash": "8807628d8863819448f91e61efff4d58e41747bc3d2d5db98e0a5521b748e2a6"
+      },
+      {
+        "ruleId": "fhs-diplomski--abstract-length",
+        "checkId": "abstract-length",
+        "value": {
+          "hrMax": 250,
+          "bilingual": true
+        },
+        "category": "scope",
+        "label": "Najveća duljina sažetka (riječi)",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "fhs-upute-diplomski-2026",
+        "sourcePage": "predložak stranice Sažetak",
+        "quote": "[U opsegu od 200 do 250 riječi navesti cilj istraživanja, opis uzorka sudionika, mjerni",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi raspon 200 - 250 riječi (donja granica nije upisana jer oblik nema min), u predlošku za empirijski rad; sažetak na jeziku rada i na engleskom"
+      },
+      {
+        "ruleId": "fhs-diplomski--keywords",
+        "checkId": "keywords",
+        "value": {
+          "min": 3,
+          "max": 5
+        },
+        "category": "scope",
+        "label": "Broj ključnih riječi",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "fhs-upute-diplomski-2026",
+        "sourcePage": "predložak stranice Sažetak",
+        "quote": "Ključne riječi: [3-5 najrelevantnijih pojmova vezanih uz temu diplomskoga rada]",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      },
+      {
+        "ruleId": "fhs-diplomski--element-caption-rules-table",
+        "checkId": "element-caption-rules",
+        "value": {
+          "captionPosition": {
+            "table": "above"
+          }
+        },
+        "category": "format",
+        "label": "Položaj naslova tablice",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "fhs-upute-diplomski-2026",
+        "sourcePage": "Upute za tablično i grafičko prikazivanje, Tablice",
+        "quote": "naslov tablice nalazi se iznad tablice",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; položaj naslova slike je u zasebnom odlomku izvora (unos --element-caption-rules-figure)"
+      },
+      {
+        "ruleId": "fhs-diplomski--element-caption-rules-figure",
+        "checkId": "element-caption-rules",
+        "value": {
+          "captionPosition": {
+            "figure": "below"
+          }
+        },
+        "category": "format",
+        "label": "Položaj naslova slike",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "fhs-upute-diplomski-2026",
+        "sourcePage": "Upute za tablično i grafičko prikazivanje, Grafički prikazi",
+        "quote": "Redni broj i naslov grafičkoga prikaza (slike) nalazi se ispod grafičkoga prikaza.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      },
+      {
+        "ruleId": "fhs-diplomski--quote-locator",
+        "checkId": "quote-locator",
+        "value": true,
+        "category": "citation",
+        "label": "Stranica uz doslovni citat",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "fhs-upute-diplomski-2026",
+        "sourcePage": "Upute o citiranju, doslovni citat",
+        "quote": "Ako se radi o doslovnom citatu, potrebno ga je staviti pod navodne znakove, i navesti stranu rada na kojoj se nalazi",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor traži stranicu uz doslovni citat, za parafrazu je navođenje stranice samo moguće"
       }
     ],
     "fhs-zavrsni": [

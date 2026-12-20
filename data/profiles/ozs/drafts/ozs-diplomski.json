@@ -215,7 +215,8 @@
       "verifiedBy": "Daniel",
       "reviewedBy": "Daniel",
       "confirmedVia": "workflow-harvest+adversarial-verify"
-    }
+    },
+    {"ruleId": "ozs-diplomski--keywords", "checkId": "keywords", "value": {"min": 4}, "category": "scope", "label": "Najmanje 4 ključne riječi", "machineCheckable": true, "authority": "program-page", "sourceId": "ozs-tpl-diplomski", "sourcePage": null, "quote": "najmanje 4 ključne riječi", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor je predložak (uputa u temeljnoj dokumentacijskoj kartici)"}
   ],
   "generatedAt": "2026-07-16"
 }

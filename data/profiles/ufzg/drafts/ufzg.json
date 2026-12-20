@@ -329,6 +329,38 @@
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "verifiedHash": "83f5b025467e448db1ec530edb224a29cfed924f4241a5c2f5fd79b28d69e26d"
+      },
+      {
+        "ruleId": "ufzg-zavrsni--abstract-length",
+        "checkId": "abstract-length",
+        "value": {"hrMax": 300, "enMax": 300, "bilingual": true},
+        "category": "scope",
+        "label": "Sažetak 250 do 300 riječi (hrvatski i engleski)",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "ufzg-upute-zavrsni-diplomski-2026",
+        "sourcePage": "odjeljak 1.1. Struktura stručnog rada; odjeljak 1.2. Struktura empirijskog rada",
+        "quote": "Sažetak treba imati između 250 i 300 riječi",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Donja granica od 250 riječi nije u obliku abstract-length. Izvor: ako je rad pisan na hrvatskom, sažetak se piše na hrvatskom i engleskom; granica se navodi jednom. Izvor je zajednički za završni i diplomski rad."
+      },
+      {
+        "ruleId": "ufzg-zavrsni--keywords",
+        "checkId": "keywords",
+        "value": {"min": 3, "max": 5},
+        "category": "scope",
+        "label": "Ključne riječi (3 do 5)",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "ufzg-upute-zavrsni-diplomski-2026",
+        "sourcePage": "odjeljak 1.1. Struktura stručnog rada; odjeljak 1.2. Struktura empirijskog rada",
+        "quote": "a ispod sažetka navodi se tri do pet ključnih riječi",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Izvor je zajednički za završni i diplomski rad."
       }
     ],
     "ufzg-diplomski": [
@@ -686,6 +718,38 @@
         "reviewedBy": "Daniel Risavi",
         "verifiedHash": "83f5b025467e448db1ec530edb224a29cfed924f4241a5c2f5fd79b28d69e26d",
         "confirmedVia": "human-audit"
+      },
+      {
+        "ruleId": "ufzg-diplomski--abstract-length",
+        "checkId": "abstract-length",
+        "value": {"hrMax": 300, "enMax": 300, "bilingual": true},
+        "category": "scope",
+        "label": "Sažetak 250 do 300 riječi (hrvatski i engleski)",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "ufzg-upute-zavrsni-diplomski-2026",
+        "sourcePage": "odjeljak 1.1. Struktura stručnog rada; odjeljak 1.2. Struktura empirijskog rada",
+        "quote": "Sažetak treba imati između 250 i 300 riječi",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Donja granica od 250 riječi nije u obliku abstract-length. Izvor: ako je rad pisan na hrvatskom, sažetak se piše na hrvatskom i engleskom; granica se navodi jednom. Izvor je zajednički za završni i diplomski rad."
+      },
+      {
+        "ruleId": "ufzg-diplomski--keywords",
+        "checkId": "keywords",
+        "value": {"min": 3, "max": 5},
+        "category": "scope",
+        "label": "Ključne riječi (3 do 5)",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "ufzg-upute-zavrsni-diplomski-2026",
+        "sourcePage": "odjeljak 1.1. Struktura stručnog rada; odjeljak 1.2. Struktura empirijskog rada",
+        "quote": "a ispod sažetka navodi se tri do pet ključnih riječi",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Izvor je zajednički za završni i diplomski rad."
       }
     ]
   },

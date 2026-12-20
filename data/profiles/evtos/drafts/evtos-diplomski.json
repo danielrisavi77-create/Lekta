@@ -243,6 +243,22 @@
       "verifiedBy": "Daniel",
       "reviewedBy": "Daniel",
       "confirmedVia": "workflow-harvest+adversarial-verify"
+    },
+    {
+      "ruleId": "evtos-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {"captionPosition": {"table": "above", "figure": "below"}},
+      "category": "format",
+      "label": "Opis slike ispod, opis tablice iznad",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "evtos-pravilnik-zavrsni-diplomski",
+      "sourcePage": "Upute za pisanje i opremanje završnih i diplomskih radova, II. Izgled završnog rada",
+      "quote": "Kratak opis slike stavlja se neposredno ispod slike, a kratak opis tablice iznad tablice.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika. Odlomak je u zajedničkim Uputama za završne i diplomske radove; sam odlomak ne imenuje vrstu rada."
     }
   ],
   "generatedAt": "2026-07-17"

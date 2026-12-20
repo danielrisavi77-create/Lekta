@@ -262,6 +262,65 @@
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "verifiedHash": "12d97e98cfdf78455d0b67d48f272f8d74c108e8c4d444498fa948eb3e84e583"
+      },
+      {
+        "ruleId": "kif-diplomski--abstract-length",
+        "checkId": "abstract-length",
+        "value": {
+          "hrMax": 300,
+          "enMax": 300,
+          "bilingual": true
+        },
+        "category": "scope",
+        "label": "Najveća duljina sažetka (riječi)",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "kif-upute-oblikovanje-diplomski",
+        "sourcePage": "Prilog 1. Upute za oblikovanje diplomskog rada, stranica sa sažetkom",
+        "quote": "slijedi stranica na kojoj se nalaze naslovi, sažeci (250 – 300 riječi) i ključne riječi, na hrvatskom i engleskom jeziku",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi raspon 250 - 300 riječi, donja granica nije upisana jer oblik vrijednosti nema min"
+      },
+      {
+        "ruleId": "kif-diplomski--keywords",
+        "checkId": "keywords",
+        "value": {
+          "min": 5,
+          "max": 5
+        },
+        "category": "scope",
+        "label": "Broj ključnih riječi",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "kif-upute-diplomski-2023",
+        "sourcePage": "struktura diplomskog/specijalističkog diplomskog rada, sažetak",
+        "quote": "Na kraju sažetka navode se ključne riječi/Keywords (pet ključnih riječi)",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+      },
+      {
+        "ruleId": "kif-diplomski--element-caption-rules",
+        "checkId": "element-caption-rules",
+        "value": {
+          "captionPosition": {
+            "figure": "below"
+          }
+        },
+        "category": "format",
+        "label": "Položaj natpisa slike",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "kif-upute-oblikovanje-diplomski",
+        "sourcePage": "Prilog 1. Upute za oblikovanje diplomskog rada, odjeljak Slike",
+        "quote": "imaju naziv, Time New Roman, 12, 1,5 proredom, kurziv, sredina (ispod slike u sredini)",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; položaj natpisa tablice izvor izričito ne navodi pa nije upisan"
       }
     ]
   },

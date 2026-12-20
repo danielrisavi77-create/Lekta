@@ -245,6 +245,118 @@
       "lastVerified": null,
       "verifiedBy": null,
       "reviewedBy": null
+    },
+    {
+      "ruleId": "vss-zavrsni--page-count",
+      "checkId": "page-count",
+      "value": {
+        "min": 25,
+        "max": 40
+      },
+      "category": "scope",
+      "label": "Opseg rada (stranice teksta)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vss-upute-zavrsni-2023",
+      "sourcePage": "1.1. Opće upute, opseg rada",
+      "quote": "Optimalan opseg rada je između 25 i 40 stranica teksta",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: \"Optimalan\"; ne računajući vanjsku i naslovnu stranicu, izjavu o akademskoj čestitosti, sažetak i sadržaj"
+    },
+    {
+      "ruleId": "vss-zavrsni--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 250,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Najveća duljina sažetka (riječi)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vss-upute-zavrsni-2023",
+      "sourcePage": "1.2.3. Sažetak (i ključne riječi)",
+      "quote": "Sadrži minimalno 150 riječi (do maksimalno 250 riječi)",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi i najmanje 150 riječi (donja granica nije upisana jer oblik nema min); sažetak na hrvatskom i jednom od stranih jezika; citat je u izvoru podijeljen u dva retka"
+    },
+    {
+      "ruleId": "vss-zavrsni--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vss-upute-zavrsni-2023",
+      "sourcePage": "1.2.3. Sažetak (i ključne riječi)",
+      "quote": "navode se 3–5 ključnih riječi",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "vss-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj naslova tablice i slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vss-upute-zavrsni-2023",
+      "sourcePage": "1.1. Opće upute",
+      "quote": "Naslov tablice piše se iznad tablice, a naslov slike ispod slike",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "vss-zavrsni--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz preuzetu tablicu ili sliku",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vss-upute-zavrsni-2023",
+      "sourcePage": "1.1. Opće upute",
+      "quote": "Dozvoljeno je napraviti vlastitu preradu slika, grafikona ili tablica tako da se zadrži isti smisao sadržaja, ali promijeni izgled. U takvim se slučajevima također obvezno u nazivu navodi referenca izvornog djela",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi izvor uz tablicu \"(ako se preuzima iz literature)\", a za vlastito izrađen prikaz \"izvor se ne navodi\"; citat je u izvoru podijeljen u retke"
+    },
+    {
+      "ruleId": "vss-zavrsni--heading-rules",
+      "checkId": "heading-rules",
+      "value": {
+        "maxLevel": 3
+      },
+      "category": "structure",
+      "label": "Dubina podjele poglavlja",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vss-upute-zavrsni-2023",
+      "sourcePage": "Numeriranje i naslovi poglavlja",
+      "quote": "Preporučeno je poglavlje razdijeliti do treće razine (npr. 2.1.1.).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: \"Preporučeno\""
     }
   ]
 }

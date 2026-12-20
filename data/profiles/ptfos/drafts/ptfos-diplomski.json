@@ -155,6 +155,139 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit"
+    },
+    {
+      "ruleId": "ptfos-diplomski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 200,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Najveća duljina sažetka (riječi)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ptfos-upute-diplomski-2020",
+      "sourcePage": "Uvodni dio, II. Temeljna dokumentacijska kartica",
+      "quote": "Sažetak uključuje osnovne zadatke, metode rada i zaključke u maksimalno 200 riječi",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; kartica se prevodi na engleski (stranica III), ali zasebna granica za engleski sažetak nije navedena; citat je u izvoru podijeljen u dva retka"
+    },
+    {
+      "ruleId": "ptfos-diplomski--keywords",
+      "checkId": "keywords",
+      "value": {
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ptfos-upute-diplomski-2020",
+      "sourcePage": "Uvodni dio, II. Temeljna dokumentacijska kartica",
+      "quote": "Poslije sažetka valja navesti do pet ključnih riječi",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi samo gornju granicu"
+    },
+    {
+      "ruleId": "ptfos-diplomski--page-count",
+      "checkId": "page-count",
+      "value": {
+        "min": 30,
+        "max": 50
+      },
+      "category": "scope",
+      "label": "Opseg rada (stranice)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ptfos-upute-diplomski-2020",
+      "sourcePage": "Oblikovanje teksta, opseg rada",
+      "quote": "Preporučljiv opseg diplomskog rada je 30 – 50 stranica ispisanih jednostrano.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: \"Preporučljiv\""
+    },
+    {
+      "ruleId": "ptfos-diplomski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj naslova tablice i slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ptfos-upute-diplomski-2020",
+      "sourcePage": "Slike, tablice, formule, mjerne jedinice",
+      "quote": "Naslov tablice piše se iznad same tablice, a naslov slike ispod slike.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je u izvoru podijeljen u dva retka"
+    },
+    {
+      "ruleId": "ptfos-diplomski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Citat uz naslov preuzete slike ili tablice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ptfos-upute-diplomski-2020",
+      "sourcePage": "Slike, tablice, formule, mjerne jedinice",
+      "quote": "Naslovi slika i tablica preuzetih iz stručne literature moraju biti popraćeni odgovarajućim literaturnim citatom",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je u izvoru podijeljen u dva retka"
+    },
+    {
+      "ruleId": "ptfos-diplomski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa mrežnom izvoru",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ptfos-upute-diplomski-2020",
+      "sourcePage": "Literatura, Mrežni izvori",
+      "quote": "potpuna www adresa [datum pristupa: dan.mjesec.godina].",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor daje obrazac navođenja s poljem [datum pristupa], ne zasebnu rečenicu o obvezi; citat je u izvoru podijeljen u dva retka"
+    },
+    {
+      "ruleId": "ptfos-diplomski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Uvod",
+        "Teorijski dio",
+        "Eksperimentalni dio",
+        "Rezultati",
+        "Rasprava",
+        "Zaključci",
+        "Literatura"
+      ],
+      "category": "structure",
+      "label": "Poglavlja osnovnog dijela rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ptfos-upute-diplomski-2020",
+      "sourcePage": "Osnovni dio",
+      "quote": "Osnovni dio diplomskog rada treba sadržavati sljedeća poglavlja:",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor dodaje Priloge \"(po potrebi)\" i potpoglavlja Zadatak i Materijali i metode unutar Eksperimentalnog dijela; \"Po potrebi se poglavlja Rezultati i Rasprava mogu objediniti u poglavlje Rezultati i rasprava\""
     }
   ],
   "generatedAt": "2026-07-02"

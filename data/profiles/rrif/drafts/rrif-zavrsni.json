@@ -176,6 +176,81 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit"
+    },
+    {
+      "ruleId": "rrif-zavrsni--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 150,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Sažetak do 150 riječi, hrvatski i engleski",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "rrif-upute-zavrsni",
+      "sourcePage": "odjeljak 3.4.7. Sažetak i ključne riječi",
+      "quote": "Sažetak treba sadržavati 100-150 riječi.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvor navodi raspon 100-150 riječi, upisana je samo gornja granica; sažetak i ključne riječi treba napisati i na engleskom)"
+    },
+    {
+      "ruleId": "rrif-zavrsni--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Ključne riječi (3 do 5)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "rrif-upute-zavrsni",
+      "sourcePage": "odjeljak 3.4.7. Sažetak i ključne riječi",
+      "quote": "Nakon sažetka navodi se 3-5 ključnih riječi.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "rrif-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "below",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Broj, naziv i izvor ispod tablice, slike i grafikona",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "rrif-upute-zavrsni",
+      "sourcePage": "odjeljak 3.4.9. Tablice, slike, grafikoni",
+      "quote": "Broj, naziv i izvor navode se ispod tablice, slike ili grafikona",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "rrif-zavrsni--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz tablicu, sliku i grafikon",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "rrif-upute-zavrsni",
+      "sourcePage": "odjeljak 3.4.9. Tablice, slike, grafikoni",
+      "quote": "Broj, naziv i izvor navode se ispod tablice, slike ili grafikona",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
     }
   ],
   "generatedAt": "2026-07-02"

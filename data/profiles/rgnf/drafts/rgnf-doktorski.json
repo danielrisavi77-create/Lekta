@@ -217,6 +217,80 @@
       "status": "draft",
       "scored": false,
       "note": "Nije bodovano: citat je samo naslov popisa ('... sadrzavati:'), sam popis nije u citatu."
+    },
+    {
+      "ruleId": "rgnf-doktorski--char-count",
+      "checkId": "char-count",
+      "value": {
+        "max": 450000
+      },
+      "category": "scope",
+      "label": "Opseg monografije (najviše 300 kartica)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "rgnf-upute-doktorski-2025",
+      "sourcePage": "odjeljak 2.5. Opseg doktorskoga rada",
+      "quote": "Doktorski rad u obliku monografije ne bi trebao sadržavati više od 300 kartica teksta (kartica = 1500 znakova uključujući razmake).",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (izvorni oblik: najviše 300 kartica, kartica = 1500 znakova s razmacima; vrijedi za monografiju, a izvor navodi da ne postoje stroge norme; modalitet: \"ne bi trebao\")"
+    },
+    {
+      "ruleId": "rgnf-doktorski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Natpis iznad tablice, ispod slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "rgnf-upute-doktorski-2025",
+      "sourcePage": "odjeljak 2.3., Ilustracije",
+      "quote": "Naslov tablice stavlja se iznad tablice, a naslov slike ispod slike, s početkom na lijevoj margini.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
+    },
+    {
+      "ruleId": "rgnf-doktorski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz preuzetu ilustraciju",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "rgnf-upute-doktorski-2025",
+      "sourcePage": "odjeljak 2.3., Ilustracije",
+      "quote": "Ako ilustracija nije izvoran doprinos autora, u naslovu je obvezatno navođenje izvora",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (vrijedi samo za ilustracije koje nisu izvoran doprinos autora)"
+    },
+    {
+      "ruleId": "rgnf-doktorski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMaxChars": 1500,
+        "bilingual": true
+      },
+      "category": "scope",
+      "label": "Sažetak na jednoj kartici, hrvatski i engleski",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "rgnf-upute-doktorski-2025",
+      "sourcePage": "odjeljak 2.3., Sažetak i ključne riječi",
+      "quote": "Sažetak mora biti napisan na jednoj kartici teksta i sadržavati ključne riječi.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika (TUMACENJE: kartica = 1500 znakova s razmacima prema odjeljku 2.5 istih Uputa; dvojezičnost iz naslova \"Sažetak i ključne riječi na hrvatskom i engleskom jeziku\")"
     }
   ]
 }

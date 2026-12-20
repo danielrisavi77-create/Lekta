@@ -120,6 +120,42 @@
         "note": "Naputak 13.7.2026. zamjenjuje naputak 2000 (odluka vlasnika 22, 2026-12-09); stari unos iste osi je povucen (retired). Obuhvaca diplomski, magistarski i doktorski rad. Autor-godina i abecedni popis (Harvard-tip), ali naputak ne imenuje stil. odluka vlasnika u sesiji 2026-12-09: boduj nacrte vala 1.",
         "lastVerified": "2026-12-09",
         "verifiedHash": "9dc111f480a11830d9f72e3abc9c39ff7ea9d1a41412feaa6615f9777f997441"
+      },
+      {
+        "ruleId": "geof-diplomski--abstract-length",
+        "checkId": "abstract-length",
+        "value": {
+          "hrMax": 300,
+          "enMax": 300,
+          "bilingual": true
+        },
+        "category": "scope",
+        "label": "Sažetak i abstract do 300 riječi",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "geof-naputak-ocjenski-2026",
+        "sourcePage": "PDF str. 1",
+        "quote": "Sažetak (hrvatski, do 300 riječi).",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; drugi doslovni citat iz istog izvora: \"Abstract (engleski, do 300 riječi).\"; oba dijela označena su zvjezdicom, tj. obvezatna su; naputak obuhvaća diplomski, magistarski i doktorski rad"
+      },
+      {
+        "ruleId": "geof-diplomski--access-date",
+        "checkId": "access-date",
+        "value": true,
+        "category": "citation",
+        "label": "Poveznica i datum pristupa mrežnom izvoru",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "geof-naputak-ocjenski-2026",
+        "sourcePage": "PDF str. 2",
+        "quote": "Ako je puni tekst bilo koje bibliografske jedinice dostupan na mreži, na kraju treba dodati poveznicu na tekst i datum pristupa.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika"
       }
     ],
     "geof-doktorski": [
@@ -334,6 +370,42 @@
         "verifiedBy": null,
         "reviewedBy": null,
         "note": "Provjeriti čl. 16. st. 5. i čl. 25. pravilnika doktorskog studija GEOF iz 2025. Za skandinavski model postoje i posebne upute. DR.08 iz 2025. Korice, naslovne stranice i dvojni doktorat zahtijevaju zasebnu provjeru."
+      },
+      {
+        "ruleId": "geof-doktorski--abstract-length",
+        "checkId": "abstract-length",
+        "value": {
+          "hrMax": 300,
+          "enMax": 300,
+          "bilingual": true
+        },
+        "category": "scope",
+        "label": "Sažetak i abstract do 300 riječi",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "geof-naputak-ocjenski-2026",
+        "sourcePage": null,
+        "quote": "Sažetak (hrvatski, do 300 riječi).",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; drugi doslovni citat iz istog izvora: \"Abstract (engleski, do 300 riječi).\"; naputak izričito navodi doktorsku disertaciju među vrstama rada (naslovna stranica); doktorski profil inače koristi izvor doktorskog studija Lokator (nepotvrden): PDF str. 1."
+      },
+      {
+        "ruleId": "geof-doktorski--access-date",
+        "checkId": "access-date",
+        "value": true,
+        "category": "citation",
+        "label": "Poveznica i datum pristupa mrežnom izvoru",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "geof-naputak-ocjenski-2026",
+        "sourcePage": null,
+        "quote": "Ako je puni tekst bilo koje bibliografske jedinice dostupan na mreži, na kraju treba dodati poveznicu na tekst i datum pristupa.",
+        "status": "draft",
+        "scored": false,
+        "verifiedBy": null,
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika Lokator (nepotvrden): PDF str. 2."
       }
     ]
   },

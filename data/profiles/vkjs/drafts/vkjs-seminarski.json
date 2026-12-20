@@ -151,6 +151,152 @@
       "verifiedBy": "Daniel Risavi",
       "confirmedVia": "ai-1pass-batch",
       "note": "Bodovanje po nalogu vlasnika (odluke 6, 7 i 10, 2026-12-09). Citat je doslovan podniz odlomka snimke Priloga 6 Pravilnika o zavrsnim radovima (pročišćeni tekst, rujan 2019.), stranica potvrdena u tekstnom sloju PDF-a. Upute 2024 uređuju samo zavrsni/diplomski rad i ne zamjenjuju Prilog 6 za seminarski (iste vrijednosti)."
+    },
+    {
+      "ruleId": "vkjs-seminarski--abstract-length",
+      "checkId": "abstract-length",
+      "value": {
+        "hrMax": 250
+      },
+      "category": "scope",
+      "label": "Najveća duljina sažetka (riječi)",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vkjs-pravilnik-zavrsni-radovi-2019",
+      "sourcePage": "Prilog 6, 2.5. Sažetak",
+      "quote": "Sažetak: na hrvatskom jeziku od 200 do 250 riječi",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor navodi raspon 200 - 250 riječi (donja granica nije upisana jer oblik nema min), sažetak samo na hrvatskom; Prilog 6 je naslovljen za seminarski i završni rad"
+    },
+    {
+      "ruleId": "vkjs-seminarski--keywords",
+      "checkId": "keywords",
+      "value": {
+        "min": 3,
+        "max": 6
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vkjs-pravilnik-zavrsni-radovi-2019",
+      "sourcePage": "Prilog 6, 2.5. Sažetak",
+      "quote": "Ispod sažetka pišu se ključne riječi kojih treba biti najmanje tri, a najviše šest.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je u izvoru podijeljen u dva retka"
+    },
+    {
+      "ruleId": "vkjs-seminarski--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "value": {
+        "captionPosition": {
+          "table": "below",
+          "figure": "below"
+        }
+      },
+      "category": "format",
+      "label": "Položaj naslova tablice i slike",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vkjs-pravilnik-zavrsni-radovi-2019",
+      "sourcePage": "Prilog 6, 1.16.",
+      "quote": "Redni broj i naslov tablice i slike stavlja se ispod njih.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor za tablicu i sliku navodi isti položaj (ispod), što se razlikuje od Uputa 2024 za završni/diplomski rad (tablica iznad); citat je u izvoru podijeljen u dva retka"
+    },
+    {
+      "ruleId": "vkjs-seminarski--element-sources",
+      "checkId": "element-sources",
+      "value": true,
+      "category": "format",
+      "label": "Izvor uz preuzetu tablicu ili sliku",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vkjs-pravilnik-zavrsni-radovi-2019",
+      "sourcePage": "Prilog 6, 1.16.",
+      "quote": "Ako je tablica ili slika preuzeta iz literature, točan izvor potrebno je navesti u popisu literature.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor traži navođenje izvora u popisu literature (oblik \"Slika 1. prilagođeno prema: izvor\"), ne nužno uz sam prikaz; citat je u izvoru podijeljen u dva retka"
+    },
+    {
+      "ruleId": "vkjs-seminarski--citation-style",
+      "checkId": "citation-style",
+      "value": "harvard",
+      "category": "citation",
+      "label": "Harvardski stil citiranja",
+      "machineCheckable": false,
+      "authority": "program-page",
+      "sourceId": "vkjs-pravilnik-zavrsni-radovi-2019",
+      "sourcePage": "Prilog 6, 3.1. Citiranje (navođenje) i parafraziranje u tekstu",
+      "quote": "Pri izradi rada studenti trebaju koristiti harvardski stil citiranja.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor kaže \"harvardski stil citiranja\" bez izdanja"
+    },
+    {
+      "ruleId": "vkjs-seminarski--quote-locator",
+      "checkId": "quote-locator",
+      "value": true,
+      "category": "citation",
+      "label": "Broj stranice uz citat u tekstu",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vkjs-pravilnik-zavrsni-radovi-2019",
+      "sourcePage": "Prilog 6, 3.1. Citiranje (navođenje) i parafraziranje u tekstu",
+      "quote": "Citiranje u tekstu navodi se u zagradama koje moraju sadržavati prezime/prezimena autora, godinu izdanja rada i broj stranice s koje je citat preuzet.",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je u izvoru podijeljen u dva retka"
+    },
+    {
+      "ruleId": "vkjs-seminarski--access-date",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa internetskom izvoru",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vkjs-pravilnik-zavrsni-radovi-2019",
+      "sourcePage": "Prilog 6, 2.10. Literatura, Internetski izvori",
+      "quote": "kraj takvog izvora na kraju navodi i internetska stranica i datum pristupa",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; modalitet: \"u pravilu\" (rečenica počinje \"Internetski izvori se u pravilu ne razlikuju od drugih izvora\"); citat je u izvoru podijeljen u dva retka"
+    },
+    {
+      "ruleId": "vkjs-seminarski--required-sections",
+      "checkId": "required-sections",
+      "value": [
+        "Izjava o autorstvu",
+        "Sažetak",
+        "Sadržaj",
+        "Uvod",
+        "Razrada teme",
+        "Zaključak",
+        "Literatura"
+      ],
+      "category": "structure",
+      "label": "Struktura seminarskog i završnog rada",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vkjs-pravilnik-zavrsni-radovi-2019",
+      "sourcePage": "Prilog 6, 2. Struktura seminarskog i završnog rada",
+      "quote": "2. Struktura seminarskog i završnog rada",
+      "status": "draft",
+      "scored": false,
+      "verifiedBy": null,
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; citat je samo naslov odjeljka, popis (točke 2.1 do 2.10) je u sljedećim odlomcima; izvor navodi i korice te stranicu sa zahvalama (\"ova stranica je proizvoljna\"), koje nisu upisane"
     }
   ],
   "generatedAt": "2026-12-09"

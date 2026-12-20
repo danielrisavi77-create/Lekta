@@ -146,7 +146,8 @@
       "verifiedBy": "Daniel Risavi",
       "reviewedBy": "Daniel Risavi",
       "confirmedVia": "human-audit"
-    }
+    },
+    {"ruleId": "zsem-zavrsni--abstract-length", "checkId": "abstract-length", "value": {"bilingual": true}, "category": "scope", "label": "Sažetak na hrvatskom i engleskom jeziku", "machineCheckable": true, "authority": "binding", "sourceId": "zsem-pravilnik-zavrsni-2023", "sourcePage": "Članak 11.", "quote": "Naziv teme, sažetak i ključne riječi završnog rada, osim na hrvatskom obvezno je napisati i na engleskom jeziku.", "status": "draft", "scored": false, "verifiedBy": null, "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; izvor ne propisuje duljinu sažetka"}
   ],
   "generatedAt": "2026-07-02"
 }
