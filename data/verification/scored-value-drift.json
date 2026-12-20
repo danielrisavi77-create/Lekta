@@ -3,10 +3,10 @@
   "kanarinac": "LEKTA-KANARINAC-PROPRIETARY-DATA-43381f0d95ad",
   "schemaVersion": 1,
   "counts": {
-    "citation:not-applied": 29,
+    "citation:not-applied": 10,
     "citation:non-canonical-token": 2,
     "citation:unbacked": 77,
-    "citation:value-mismatch": 2,
+    "citation:pending": 35,
     "profilesDemoted": 0
   },
   "demotedByProfile": {},
@@ -71,6 +71,16 @@
       "scored": false,
       "sourceId": null,
       "sourcePage": null
+    },
+    {
+      "profileId": "medri-farmacija-diplomski",
+      "ruleId": "medri-farmacija-diplomski--citation-style",
+      "claimValue": "vancouver",
+      "liveValue": "vancouver",
+      "scored": false,
+      "sourceId": "medri-naputak-diplomski-farmacija-2025",
+      "sourcePage": "III. Tehničke upute, Sadržaj diplomskog rada",
+      "kind": "pending"
     },
     {
       "profileId": "fmtu-zavrsni",
@@ -253,6 +263,16 @@
       "sourcePage": null
     },
     {
+      "profileId": "unizd-povijest-umj-zavrsni",
+      "ruleId": "unizd-povijest-umj-zavrsni--citation-style",
+      "claimValue": "harvard",
+      "liveValue": "harvard",
+      "scored": false,
+      "sourceId": "unizd-povijest-umj-upute-2019",
+      "sourcePage": "Naputci o navođenju literature i citiranju",
+      "kind": "pending"
+    },
+    {
       "profileId": "unidu-povijest-zavrsni",
       "ruleId": null,
       "kind": "unbacked",
@@ -263,14 +283,44 @@
       "sourcePage": null
     },
     {
-      "profileId": "medri-sanitarno-diplomski",
-      "ruleId": "medri-sanitarno-diplomski--citation-style",
-      "claimValue": "vancouver",
-      "liveValue": null,
+      "profileId": "unidu-ekonomija-zavrsni",
+      "ruleId": "unidu-ekonomija-zavrsni--citation-style",
+      "claimValue": "harvard",
+      "liveValue": "harvard",
       "scored": false,
-      "sourceId": "medri-sanitarno-diplomski-2025-26",
-      "sourcePage": "7. Literatura",
-      "kind": "not-applied"
+      "sourceId": "unidu-ekonomija-prirucnik-2024",
+      "sourcePage": "Prirucnik, Kako citirati koristene izvore i napraviti popis literature? (str. 12)",
+      "kind": "pending"
+    },
+    {
+      "profileId": "unidu-ekonomija-diplomski",
+      "ruleId": "unidu-ekonomija-diplomski--citation-style",
+      "claimValue": "harvard",
+      "liveValue": "harvard",
+      "scored": false,
+      "sourceId": "unidu-ekonomija-prirucnik-2024",
+      "sourcePage": "Prirucnik, Kako citirati koristene izvore i napraviti popis literature? (str. 12)",
+      "kind": "pending"
+    },
+    {
+      "profileId": "unidu-umjetnost-diplomski",
+      "ruleId": "unidu-umjetnost-diplomski--citation-style",
+      "claimValue": "chicago-notes",
+      "liveValue": "chicago-notes",
+      "scored": false,
+      "sourceId": "unidu-umjetnost-naputak",
+      "sourcePage": "Naputak, §III Upute za navodjenje bibliografskih i drugih izvora (str. 6)",
+      "kind": "pending"
+    },
+    {
+      "profileId": "medri-medicina-diplomski",
+      "ruleId": "medri-medicina-diplomski--citation-style",
+      "claimValue": "vancouver",
+      "liveValue": "vancouver",
+      "scored": false,
+      "sourceId": "medri-naputak-diplomski-2026",
+      "sourcePage": "Sadržaj diplomskog rada, Literatura",
+      "kind": "pending"
     },
     {
       "profileId": "fzsri-zavrsni",
@@ -403,6 +453,16 @@
       "sourcePage": null
     },
     {
+      "profileId": "ffri-psihologija-diplomski",
+      "ruleId": "ffri-psihologija-diplomski--citation-style",
+      "claimValue": "apa7",
+      "liveValue": "apa7",
+      "scored": false,
+      "sourceId": "ffri-psihologija-brosura-2022",
+      "sourcePage": "str. 10, odjeljak 6.3.5 Literatura",
+      "kind": "pending"
+    },
+    {
       "profileId": "ffri-povum-zavrsni",
       "ruleId": null,
       "kind": "unbacked",
@@ -471,6 +531,26 @@
       "scored": false,
       "sourceId": null,
       "sourcePage": null
+    },
+    {
+      "profileId": "ffos-psihologija-zavrsni",
+      "ruleId": "ffos-psihologija-zavrsni--citation-style",
+      "claimValue": "apa7",
+      "liveValue": "apa7",
+      "scored": false,
+      "sourceId": "ffos-psihologija-zavrsni-2014",
+      "sourcePage": "PDF str. 2, odjeljak \"Rad\"",
+      "kind": "pending"
+    },
+    {
+      "profileId": "ffos-psihologija-diplomski",
+      "ruleId": "ffos-psihologija-diplomski--citation-style",
+      "claimValue": "apa7",
+      "liveValue": "apa7",
+      "scored": false,
+      "sourceId": "ffos-psihologija-diplomski-2015",
+      "sourcePage": "PDF str. 1, uvodni dio uputa",
+      "kind": "pending"
     },
     {
       "profileId": "ffos-informatologija-zavrsni",
@@ -593,6 +673,16 @@
       "sourcePage": null
     },
     {
+      "profileId": "unizd-ekologija-diplomski",
+      "ruleId": "unizd-ekologija-diplomski--citation-style",
+      "claimValue": "harvard",
+      "liveValue": "harvard",
+      "scored": false,
+      "sourceId": "unizd-ekologija-upute-diplomski",
+      "sourcePage": "Prilog 2, Izgled diplomskog rada",
+      "kind": "pending"
+    },
+    {
       "profileId": "unizd-ekologija-zavrsni",
       "ruleId": "unizd-ekologija-zavrsni--citation-style",
       "claimValue": "harvard",
@@ -600,7 +690,7 @@
       "scored": false,
       "sourceId": "unizd-ekologija-upute",
       "sourcePage": "Prilog 2, Izgled završnog rada",
-      "kind": "not-applied"
+      "kind": "pending"
     },
     {
       "profileId": "unizd-etnologija-diplomski",
@@ -611,6 +701,16 @@
       "scored": false,
       "sourceId": null,
       "sourcePage": null
+    },
+    {
+      "profileId": "unizd-geografija-diplomski",
+      "ruleId": "unizd-geografija-diplomski--citation-style",
+      "claimValue": "harvard",
+      "liveValue": "harvard",
+      "scored": false,
+      "sourceId": "unizd-geografija-upute-2015",
+      "sourcePage": "Odjeljak A, 4. Obrada teme rada s raspravom, Referiranje u glavnom poglavlju",
+      "kind": "pending"
     },
     {
       "profileId": "unizd-zdravstvo-zavrsni",
@@ -660,7 +760,7 @@
       "scored": false,
       "sourceId": "unizd-klasicna-filologija-upute-2021",
       "sourcePage": "Pisanje bilješki (fusnoti)",
-      "kind": "not-applied"
+      "kind": "pending"
     },
     {
       "profileId": "unizd-klasicna-filologija-diplomski",
@@ -670,7 +770,7 @@
       "scored": false,
       "sourceId": "unizd-klasicna-filologija-upute-2021",
       "sourcePage": "Pisanje bilješki (fusnoti)",
-      "kind": "not-applied"
+      "kind": "pending"
     },
     {
       "profileId": "unizd-francuski-diplomski",
@@ -680,7 +780,7 @@
       "scored": false,
       "sourceId": "unizd-francuski-upute-2018",
       "sourcePage": "Odjeljak III",
-      "kind": "not-applied"
+      "kind": "pending"
     },
     {
       "profileId": "unizd-povijest-zavrsni",
@@ -690,7 +790,7 @@
       "scored": false,
       "sourceId": "unizd-povijest-upute-2012",
       "sourcePage": "3. Upute za pisanje završnog rada, 5. Bilješke",
-      "kind": "not-applied"
+      "kind": "pending"
     },
     {
       "profileId": "unizd-povijest-diplomski",
@@ -700,7 +800,7 @@
       "scored": false,
       "sourceId": "unizd-povijest-upute-2012-diplomski",
       "sourcePage": "3. Upute za pisanje diplomskog rada, 5. Bilješke",
-      "kind": "not-applied"
+      "kind": "pending"
     },
     {
       "profileId": "unizd-sociologija-diplomski",
@@ -710,7 +810,7 @@
       "scored": false,
       "sourceId": "unizd-sociologija-upute-dipr-2014",
       "sourcePage": "Odjeljak 5 \"Upute za pisanje diplomskoga rada\"; odjeljak 6",
-      "kind": "not-applied"
+      "kind": "pending"
     },
     {
       "profileId": "unizd-pomorski-zavrsni",
@@ -720,7 +820,7 @@
       "scored": false,
       "sourceId": "unizd-pomorski-pravilnik-upute-zavrsni",
       "sourcePage": "Izgled završnog rada",
-      "kind": "not-applied"
+      "kind": "pending"
     },
     {
       "profileId": "unizd-pomorski-diplomski",
@@ -730,7 +830,27 @@
       "scored": false,
       "sourceId": "unizd-pomorski-pravilnik-upute",
       "sourcePage": "Izgled diplomskog rada",
-      "kind": "not-applied"
+      "kind": "pending"
+    },
+    {
+      "profileId": "unizd-psihologija-diplomski",
+      "ruleId": "unizd-psihologija-diplomski--citation-style",
+      "claimValue": "apa7",
+      "liveValue": "apa7",
+      "scored": false,
+      "sourceId": "unizd-psihologija-upute-diplomski",
+      "sourcePage": "Odjeljak 1 \"Izgled diplomskog rada\"; odjeljak 3 \"Navođenje literature\"",
+      "kind": "pending"
+    },
+    {
+      "profileId": "unizd-povijest-umj-diplomski",
+      "ruleId": "unizd-povijest-umj-diplomski--citation-style",
+      "claimValue": "harvard",
+      "liveValue": "harvard",
+      "scored": false,
+      "sourceId": "unizd-povijest-umj-upute-diplomski-2019",
+      "sourcePage": "Naputci o navođenju literature i citiranju",
+      "kind": "pending"
     },
     {
       "profileId": "unidu-marikultura-diplomski",
@@ -741,6 +861,16 @@
       "scored": false,
       "sourceId": null,
       "sourcePage": null
+    },
+    {
+      "profileId": "unidu-umjetnost-zavrsni",
+      "ruleId": "unidu-umjetnost-zavrsni--citation-style",
+      "claimValue": "chicago-notes",
+      "liveValue": "chicago-notes",
+      "scored": false,
+      "sourceId": "unidu-umjetnost-naputak-zavrsni",
+      "sourcePage": "III. Upute za navodjenje bibliografskih i drugih izvora (str. 6)",
+      "kind": "pending"
     },
     {
       "profileId": "unidu-elektro-zavrsni",
@@ -840,7 +970,7 @@
       "scored": false,
       "sourceId": "vuka-poslovni-upute",
       "sourcePage": "PDF str. 8, odjeljak 3.2 Pozivna bilješka",
-      "kind": "value-mismatch"
+      "kind": "pending"
     },
     {
       "profileId": "vuka-poslovni-diplomski",
@@ -860,7 +990,7 @@
       "scored": false,
       "sourceId": "vuka-prehrambena-upute-2025",
       "sourcePage": "poglavlje Literatura",
-      "kind": "value-mismatch"
+      "kind": "pending"
     },
     {
       "profileId": "vuka-lovstvo-zavrsni",
@@ -900,7 +1030,7 @@
       "scored": false,
       "sourceId": "adu-pravilnik-snimanje-2024",
       "sourcePage": "Prilog 1, cl. 4.5",
-      "kind": "not-applied"
+      "kind": "pending"
     },
     {
       "profileId": "alu-konzerviranje-diplomski",
@@ -910,7 +1040,7 @@
       "scored": false,
       "sourceId": "alu-okiru-upute-2015",
       "sourcePage": null,
-      "kind": "not-applied"
+      "kind": "pending"
     },
     {
       "profileId": "pmf-geofizika-graduate",
@@ -1047,16 +1177,6 @@
       "kind": "not-applied"
     },
     {
-      "profileId": "pmf-biologija-zavrsni",
-      "ruleId": "pmf-biologija-zavrsni--citation-style",
-      "claimValue": "harvard",
-      "liveValue": null,
-      "scored": false,
-      "sourceId": "pmf-biol-upute-zavrsni-2024",
-      "sourcePage": "PRILOG, Primjeri citiranja literature",
-      "kind": "not-applied"
-    },
-    {
       "profileId": "medri-doktorski",
       "ruleId": "medri-doktorski--citation-style",
       "claimValue": "vancouver",
@@ -1064,7 +1184,27 @@
       "scored": false,
       "sourceId": "medri-doktorski-2026",
       "sourcePage": "A. Oblikovanje doktorskog rada, 4. Dijelovi doktorskog rada",
-      "kind": "not-applied"
+      "kind": "pending"
+    },
+    {
+      "profileId": "alu-konzerviranje-seminarski",
+      "ruleId": "alu-konzerviranje-seminarski--citation-style",
+      "claimValue": "custom",
+      "liveValue": "custom",
+      "scored": false,
+      "sourceId": "alu-okiru-upute-seminarski-2025",
+      "sourcePage": "PDF str. 9",
+      "kind": "pending"
+    },
+    {
+      "profileId": "ffos-informatologija-seminarski",
+      "ruleId": "ffos-informatologija-seminarski--citation-style",
+      "claimValue": "apa7",
+      "liveValue": "apa7",
+      "scored": false,
+      "sourceId": "ffos-informatologija-upute",
+      "sourcePage": "II. dio, Upute za citiranje",
+      "kind": "pending"
     },
     {
       "profileId": "fsb-polimeri-seminarski",
@@ -1074,7 +1214,7 @@
       "scored": false,
       "sourceId": "fsb-upute-radovi-2021",
       "sourcePage": "PDF str. 2",
-      "kind": "not-applied"
+      "kind": "pending"
     },
     {
       "profileId": "vuka-lovstvo-seminarski",
@@ -1084,7 +1224,7 @@
       "scored": false,
       "sourceId": "vuka-lovstvo-upute-2022",
       "sourcePage": "poglavlje Razrada teme",
-      "kind": "not-applied"
+      "kind": "pending"
     },
     {
       "profileId": "fsb-specijalisticki",
@@ -1094,7 +1234,7 @@
       "scored": false,
       "sourceId": "fsb-obveze-specijalisticki-web",
       "sourcePage": null,
-      "kind": "not-applied"
+      "kind": "pending"
     },
     {
       "profileId": "medri-psihijatrija-specijalisticki",
@@ -1104,7 +1244,7 @@
       "scored": false,
       "sourceId": "medri-naputak-psihijatrija-2021",
       "sourcePage": "4. Dijelovi završnog rada",
-      "kind": "not-applied"
+      "kind": "pending"
     },
     {
       "profileId": "ffos-pedagogija-doktorski",
@@ -1114,7 +1254,7 @@
       "scored": false,
       "sourceId": "ffos-pedagogija-upute-doktorski-2022",
       "sourcePage": "odjeljak 3, Struktura doktorskoga rada (stilovi referiranja)",
-      "kind": "not-applied"
+      "kind": "pending"
     }
   ]
 }

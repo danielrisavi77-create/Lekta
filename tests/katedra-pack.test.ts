@@ -104,5 +104,35 @@ describe('katedra-pack: drift + korektnost', () => {
     expect(byId.get('nacrt')).not.toHaveProperty('charMin');
     expect(byId.get('nacrt')).not.toHaveProperty('writing');
   });
+
+  it('citat u paketu je jedan stil ili nista, nikad popis (forenzika-diplomski, 2026-12-19)', () => {
+    const base = { unitId: 'x', profileLabel: 'X', status: 'verified', workTypes: ['graduate'] };
+    const profiles = [
+      { ...base, id: 'popis', rules: { recommendedCitation: ['apa', 'vancouver'] } },
+      { ...base, id: 'jedan', rules: { recommendedCitation: 'apa7' } },
+    ] as unknown as Parameters<typeof buildKatedraPack>[0];
+    const byId = new Map(buildKatedraPack(profiles, [], {}).profiles.map((p) => [p.id, p]));
+    expect(byId.get('popis')).not.toHaveProperty('citation');
+    // Negativna kontrola: jedan stil prolazi.
+    expect(byId.get('jedan')).toMatchObject({ citation: 'apa7' });
+  });
+
+  it('nacrti idu u odvojen sloj draft, samo za ono sto potpisani sloj nema (2026-12-20)', () => {
+    const base = { unitId: 'x', profileLabel: 'X', status: 'verified', workTypes: ['graduate'], rules: { wordMin: 1000 } };
+    const profiles = [{ ...base, id: 'p', ruleEntries: [
+      { ruleId: 'a', checkId: 'keywords', value: { min: 3, max: 5 }, status: 'draft' },
+      { ruleId: 'b', checkId: 'char-count', value: { min: 45000 }, status: 'draft' },
+      { ruleId: 'c', checkId: 'citation-style', value: 'apa7', status: 'draft' },
+      { ruleId: 'd', checkId: 'access-date', value: true, status: 'verified' },
+    ] }] as unknown as Parameters<typeof buildKatedraPack>[0];
+    const p = buildKatedraPack(profiles, [], {}).profiles[0] as unknown as Record<string, any>;
+    expect(p.citation).toBeUndefined();
+    expect(p.writing).toEqual({ accessDate: true });
+    // Opseg vec postoji u potpisanom sloju (wordMin), pa nacrt znakova ne ide; kljucne rijeci i stil idu.
+    expect(p.draft).toEqual({ citation: 'apa7', writing: { keywords: { min: 3, max: 5 } } });
+    // Negativna kontrola: profil bez nacrta nema sloj draft.
+    const plain = buildKatedraPack([{ ...base, id: 'q' }] as unknown as Parameters<typeof buildKatedraPack>[0], [], {}).profiles[0];
+    expect(plain).not.toHaveProperty('draft');
+  });
 });
 

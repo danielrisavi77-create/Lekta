@@ -21443,8 +21443,7 @@
         ],
         "requireA4": true,
         "requireToc": false,
-        "requirePageNumbers": true,
-        "requiredSections": []
+        "requirePageNumbers": true
       }
     },
     {
@@ -31446,7 +31445,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-19T23:13:46.022Z",
-  "generatedFromCommit": "ee14e19820f96233929ccfee533df307dea21a0f",
+  "generatedAt": "2026-12-20T00:05:53.537Z",
+  "generatedFromCommit": "c261d56697b94de9ae27a56d3ca2775e975911c0",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

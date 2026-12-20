@@ -1578,8 +1578,7 @@
   "pmf-biologija-zavrsni": [
     "font",
     "justify",
-    "toc",
-    "required-sections"
+    "toc"
   ],
   "pmf-doktorski": [
     "font",
