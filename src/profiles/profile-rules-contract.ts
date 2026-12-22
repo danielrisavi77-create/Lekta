@@ -73,14 +73,6 @@ export function profileRulesResponse(profileId: string, entry: ProfileRulesServe
   };
 }
 
-/**
- * Odgovor na `?v=1&meta=version`: samo verzija skupa koju posluzitelj drzi. Cita je post-deploy smoke i
- * usporedjuje s buildom. Ne nosi nijedno pravilo, pa ne trosi dnevni slot i ne upisuje nista u bazu.
- */
-export function profileRulesVersionResponse(artifact: Pick<ProfileRulesServerArtifact, 'datasetVersion'>): { v: typeof PROFILE_RULES_CONTRACT_V; datasetVersion: string } {
-  return { v: PROFILE_RULES_CONTRACT_V, datasetVersion: artifact.datasetVersion };
-}
-
 /** Projekcija heavy profila na isporucena polja (vidi zaglavlje). */
 export function selectServedProfileFields(full: Record<string, unknown>): Record<string, unknown> {
   const out: Record<string, unknown> = {};
