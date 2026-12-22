@@ -45,7 +45,7 @@ import { resolveRequestParams, staleFormattingRequest, type ParamSource } from '
 import { isBillableWorkType, billableMismatch } from '../../../src/report/billable-work-type.ts';
 import { readAccessRows, type AccessDb } from '../../../src/report/entitlement-access.ts';
 import { isRepairFree } from '../../../src/report/billing-mode.ts';
-import { decideReportAccess, REPAIR_RECHECK_SLOT_DAILY_CAP } from '../../../src/report/slot-logic.ts';
+import { decideReportAccess, PAID_CAP_STATUSES, REPAIR_RECHECK_SLOT_DAILY_CAP } from '../../../src/report/slot-logic.ts';
 import { coverageTierForStatus } from '../../../src/report/guarantee.ts';
 import { resolveDailyCap } from '../../../src/report/partner.ts';
 import { estimateWorkType } from '../../../src/report/work-type-estimate.ts';
@@ -546,10 +546,8 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
         // supabase-js klijent je strukturni nadskup AccessDb, ali je njegov tip predubok za izravnu
         // usporedbu (TS2589), pa ide kroz unknown.
         readAccessRows(admin as unknown as AccessDb, user.id, workType, now, { excludeRewards: true }),
-        // Placeni strop broji samo provedene popravke. Besplatni iz bete i odbijeni zahtjevi ne smiju kupcu
-        // potrositi dan (2026-12-22); odbijeni ionako staju prije applyFixers.
         admin.from('report_generations').select('id', { count: 'exact', head: true })
-          .eq('user_id', user.id).in('status', ['new_slot', 'recheck', 'repair_failed']).gt('created_at', since24h),
+          .eq('user_id', user.id).in('status', PAID_CAP_STATUSES).gt('created_at', since24h),
         // H1: ponovni pristupi po slotu u 24h, za strop ponovnih popravaka po slotu.
         admin.from('report_generations').select('slot_id')
           .eq('user_id', user.id).eq('status', 'recheck').gt('created_at', since24h),

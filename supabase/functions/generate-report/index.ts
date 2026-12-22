@@ -15,7 +15,7 @@ import { computeFingerprint } from '../../../src/fingerprint/fingerprint.ts';
 import { isBillableWorkType } from '../../../src/report/billable-work-type.ts';
 import { readAccessRows, type AccessDb } from '../../../src/report/entitlement-access.ts';
 import { buildFullReport } from '../../../src/report/report.ts';
-import { decideReportAccess } from '../../../src/report/slot-logic.ts';
+import { decideReportAccess, PAID_CAP_STATUSES } from '../../../src/report/slot-logic.ts';
 import { isRepairFree } from '../../../src/report/billing-mode.ts';
 import { resolveDailyCap } from '../../../src/report/partner.ts';
 import { coverageTierForStatus } from '../../../src/report/guarantee.ts';
@@ -112,6 +112,7 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
       .from('report_generations')
       .select('id', { count: 'exact', head: true })
       .eq('user_id', user.id)
+      .in('status', PAID_CAP_STATUSES)
       .gt('created_at', new Date(Date.now() - 24 * 3600 * 1000).toISOString()),
   ]);
 
