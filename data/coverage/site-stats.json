@@ -53,7 +53,7 @@
     },
     "btho": {
       "kratica": "BTHO",
-      "naziv": "Biotehnicki odjel (UNISB)"
+      "naziv": "Biotehnički odjel (UNISB)"
     },
     "cps": {
       "kratica": "CPS",
@@ -61,7 +61,7 @@
     },
     "ebus": {
       "kratica": "EBUS",
-      "naziv": "Europska poslovna skola Zagreb"
+      "naziv": "Europska poslovna škola Zagreb"
     },
     "effectus": {
       "kratica": "Effectus",
@@ -149,7 +149,7 @@
     },
     "fgag": {
       "kratica": "FGAG",
-      "naziv": "Fakultet gradevinarstva, arhitekture i geodezije u Splitu"
+      "naziv": "Fakultet građevinarstva, arhitekture i geodezije u Splitu"
     },
     "fhs": {
       "kratica": "FHS",
@@ -189,7 +189,7 @@
     },
     "forenzika": {
       "kratica": "Forenzika",
-      "naziv": "Fakultet za forenzicke znanosti"
+      "naziv": "Fakultet za forenzičke znanosti"
     },
     "fpz": {
       "kratica": "FPZ",
@@ -209,7 +209,7 @@
     },
     "ftrr": {
       "kratica": "FTRR",
-      "naziv": "Fakultet turizma i ruralnog razvoja u Pozegi"
+      "naziv": "Fakultet turizma i ruralnog razvoja u Požegi"
     },
     "fzsri": {
       "kratica": "FZSRI",
@@ -233,7 +233,7 @@
     },
     "grafos": {
       "kratica": "GRAFOS",
-      "naziv": "Gradevinski i arhitektonski fakultet Osijek"
+      "naziv": "Građevinski i arhitektonski fakultet Osijek"
     },
     "grf": {
       "kratica": "GRF",
@@ -261,7 +261,7 @@
     },
     "kbfdj": {
       "kratica": "KBFDJ",
-      "naziv": "Katolicki bogoslovni fakultet u Djakovu"
+      "naziv": "Katolički bogoslovni fakultet u Đakovu"
     },
     "kbfst": {
       "kratica": "KBFST",
@@ -277,7 +277,7 @@
     },
     "kifos": {
       "kratica": "KIFOS",
-      "naziv": "Kinezioloski fakultet Osijek"
+      "naziv": "Kineziološki fakultet Osijek"
     },
     "kifst": {
       "kratica": "KIFST",
@@ -349,7 +349,7 @@
     },
     "oss": {
       "kratica": "OSS",
-      "naziv": "Sveucilisni odjel za strucne studije (Split)"
+      "naziv": "Sveučilišni odjel za stručne studije (Split)"
     },
     "ozs": {
       "kratica": "OZS",
@@ -377,7 +377,7 @@
     },
     "pmfst": {
       "kratica": "PMFST",
-      "naziv": "Prirodoslovno-matematicki fakultet u Splitu"
+      "naziv": "Prirodoslovno-matematički fakultet u Splitu"
     },
     "pravo": {
       "kratica": "PRAVO",
@@ -433,11 +433,11 @@
     },
     "simet": {
       "kratica": "SIMET",
-      "naziv": "Metalurski fakultet"
+      "naziv": "Metalurški fakultet"
     },
     "sois-ft": {
       "kratica": "SOIS-FT",
-      "naziv": "Sveuciliste obrane i sigurnosti \"Dr. Franjo Tudjman\""
+      "naziv": "Sveučilište obrane i sigurnosti \"Dr. Franjo Tuđman\""
     },
     "sumfak": {
       "kratica": "SUMFAK",
@@ -445,11 +445,11 @@
     },
     "teho": {
       "kratica": "TEHO",
-      "naziv": "Tehnicki odjel (UNISB)"
+      "naziv": "Tehnički odjel (UNISB)"
     },
     "tfpu": {
       "kratica": "TFPU",
-      "naziv": "Tehnicki fakultet u Puli"
+      "naziv": "Tehnički fakultet u Puli"
     },
     "ttf": {
       "kratica": "TTF",
@@ -473,7 +473,7 @@
     },
     "umas": {
       "kratica": "UMAS",
-      "naziv": "Umjetnicka akademija u Splitu"
+      "naziv": "Umjetnička akademija u Splitu"
     },
     "unidu": {
       "kratica": "UNIDU",
