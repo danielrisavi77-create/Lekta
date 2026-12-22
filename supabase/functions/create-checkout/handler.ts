@@ -40,6 +40,8 @@ export interface CheckoutDeps {
   stripePublishableKey: string;
   /** Dnevni limit kreiranja checkouta po korisniku (SEC-06, AUD-23/35). */
   dailyCap: number;
+  /** Je li popravak jos besplatan (REPAIR_FREE_MODE); tada se nista ne prodaje. */
+  repairFree: boolean;
   allowedOrigins: string[];
   /** Samo testovi: zamjena za globalni fetch i sat. */
   fetchImpl?: typeof fetch;
@@ -65,6 +67,13 @@ export function createCheckoutHandler(deps: CheckoutDeps): (req: Request) => Pro
   const { data: userData } = await asUser.auth.getUser();
   const user = userData?.user;
   if (!user) return json({ error: 'unauthorized' }, 401);
+  // Prodaja i besplatan popravak ne smiju raditi istodobno: ista tajna otvara jedno i zatvara drugo, pa
+  // zaboravljena zastavica ne moze naplatiti ono sto svi ostali dobivaju besplatno (src/report/billing-mode.ts).
+  // Nakon provjere prijave, da poziv bez tokena i dalje dobije 401 (post-deploy-smoke).
+  if (deps.repairFree) {
+    console.error('[create-checkout] prodaja odbijena: REPAIR_FREE_MODE=true, popravak je jos besplatan');
+    return json({ error: 'sales_closed' }, 503);
+  }
   // Placanje samo s racunom koji ima e-mail (audit naplate M2). Anonimna sesija (signInAnonymously)
   // je valjan JWT, ali kupljeno pravo tada visi na racunu bez kontakta i bez nacina oporavka na
   // drugom uredjaju, a potvrda placanja nema kamo otici. Fail-closed: odbija se `is_anonymous`

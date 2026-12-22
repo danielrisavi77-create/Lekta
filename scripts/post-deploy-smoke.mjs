@@ -169,6 +169,32 @@ export function assertRequiresAuth(obs, name) {
   return bad(`${name} bez tokena: HTTP ${obs.status}, ocekivano 401`);
 }
 
+/**
+ * SKUP PRAVILA: posluzitelj mora nositi ISTU verziju kao objavljena stranica.
+ *
+ * `profile-rules` pravila pece u svoj paket, pa klijent objavljen bez nje radi po starim pravilima. Do
+ * 2026-12-22 nista to nije mjerilo: objava je smjela izostaviti tu funkciju, a smoke je provjeravao samo
+ * `repair-docx` i `create-checkout`. Funkcija starija od ove provjere na `meta=version` vraca 400, sto je
+ * isti nalaz: na posluzitelju nije ovo izdanje.
+ */
+export function assertRulesVersion(obs, expected) {
+  if (obs.status !== 200) return bad(`profile-rules: HTTP ${obs.status} na upit verzije (funkcija nije iz ovog izdanja?)`);
+  let body;
+  try { body = JSON.parse(obs.text || ''); } catch { return bad('profile-rules: odgovor o verziji nije JSON'); }
+  const live = String(body?.datasetVersion ?? '');
+  if (live !== expected) {
+    return bad(`profile-rules nosi skup pravila ${live.slice(0, 12) || '?'}, a stranica ${expected.slice(0, 12)}; objavi profile-rules iz istog commita`);
+  }
+  return ok();
+}
+
+/** Verzija skupa pravila iz `build-info.json`; `null` za objavu stariju od tog polja ili los oblik. */
+export function buildInfoRulesVersion(obs) {
+  if (!assertBuildInfo(obs).ok) return null;
+  const v = JSON.parse(obs.text).rulesVersion;
+  return /^[0-9a-f]{64}$/.test(String(v ?? '')) ? v : null;
+}
+
 // ---------------------------------------------------------------------------
 // MREZA
 // ---------------------------------------------------------------------------
@@ -373,6 +399,14 @@ export async function runSmoke({ site, functions, observeImpl = observe }) {
   const checkout = await observeImpl(`${functions}/create-checkout`, { method: 'POST', body: '{}' });
   zapisi('auth:create-checkout', 'functions', checkout, () => assertRequiresAuth(checkout, 'create-checkout'));
 
+  // 5. Skup pravila. Bez verzije u build-info (objava starija od polja) nema s cime usporediti, pa nalaza
+  //    nema; provjera KONKRETNE objave (--strict-commit) na izostanak pada u CLI-ju.
+  const ocekivanaPravila = buildInfo.transport ? null : buildInfoRulesVersion(buildInfo);
+  if (ocekivanaPravila) {
+    const pravila = await observeImpl(`${functions}/profile-rules?v=1&meta=version`);
+    zapisi('rules-version', 'functions', pravila, () => assertRulesVersion(pravila, ocekivanaPravila));
+  }
+
   return nalazi;
 }
 
@@ -464,6 +498,8 @@ const MUTACIJE = [
   ['health uvijek 200 (OPS-01 regresija)', () => assertHealthRejectsPost({ status: 200 })],
   ['popravak radi bez tokena', () => assertRequiresAuth({ status: 200 }, 'repair-docx')],
   ['popravak puca prije autha', () => assertRequiresAuth({ status: 500 }, 'repair-docx')],
+  ['profile-rules nosi drugi skup pravila', () => assertRulesVersion({ status: 200, text: JSON.stringify({ v: 1, datasetVersion: 'b'.repeat(64) }) }, 'a'.repeat(64))],
+  ['profile-rules starija od upita verzije (400)', () => assertRulesVersion({ status: 400, text: '{"error":"bad_request"}' }, 'a'.repeat(64))],
   // Identitet builda (vanjski audit 2026-09-08, nalaz 3).
   ['build-info nedostaje (lanac bez write-build-info)', () => assertBuildInfo({ status: 404, text: '' })],
   ['build-info nije JSON (SPA fallback vratio HTML)', () => assertBuildInfo({ status: 200, text: '<html>x</html>' })],
@@ -544,6 +580,7 @@ const BASELINE = [
   ['health', () => assertHealth({ status: 200, text: ZDRAV_HEALTH })],
   ['health POST', () => assertHealthRejectsPost({ status: 405 })],
   ['auth', () => assertRequiresAuth({ status: 401 }, 'repair-docx')],
+  ['skup pravila', () => assertRulesVersion({ status: 200, text: JSON.stringify({ v: 1, datasetVersion: 'a'.repeat(64) }) }, 'a'.repeat(64))],
   ['build-info', () => assertBuildInfo({ status: 200, text: JSON.stringify({ commit: 'a'.repeat(40), builtAt: '2026-09-09T00:00:00.000Z' }) })],
 ];
 
@@ -655,6 +692,12 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
     else if (identitet.verdict === 'warn') console.log(`::warning::${identitet.detail}`);
     else if (identitet.verdict === 'fail') {
       console.error(`[post-deploy-smoke] FAIL: ${identitet.detail}`);
+      kod = 1;
+      identitetPao = true;
+    }
+    // Provjera konkretne objave mora imati i dokaz o skupu pravila; izostanak nije prolaz.
+    if (strictCommit && !nalazi.some((n) => n.id === 'rules-version')) {
+      console.error('[post-deploy-smoke] FAIL: strogi nadzor (--strict-commit): build-info.json nema rulesVersion, pa se skup pravila posluzitelja ne moze usporediti s buildom.');
       kod = 1;
       identitetPao = true;
     }

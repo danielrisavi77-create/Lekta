@@ -66,6 +66,7 @@ async function run(
     keys?: { secret: string; publishable: string };
     /** Auth korisnik; zadano prijavljen korisnik s e-mailom. */
     user?: Record<string, unknown>;
+    repairFree?: boolean;
   } = {},
 ) {
   const db = fakeAdmin((c) => {
@@ -82,6 +83,7 @@ async function run(
     stripeSecretKey: opts.keys?.secret ?? FAKE_SK,
     stripePublishableKey: opts.keys?.publishable ?? FAKE_PK,
     dailyCap: 20,
+    repairFree: opts.repairFree ?? false,
     allowedOrigins: ['https://lektahr.netlify.app'],
     now: () => NOW_MS,
     fetchImpl: (async (url: string, init: RequestInit) => {
@@ -141,6 +143,17 @@ describe('create-checkout handler', () => {
       product_id: 'slot_diplomski',
       consented_at: new Date(NOW_MS).toISOString(),
     });
+  });
+
+  // Odluka vlasnika 2026-12-22: prodaja i besplatan popravak ne rade istodobno. Zaboravljena zastavica zato ne
+  // naplati nista; isti zahtjev uz ugasenu zastavicu prolazi (test iznad).
+  it('dok je popravak besplatan prodaja je zatvorena, bez Stripe poziva i bez zapisa pristanka', async () => {
+    const err = vi.spyOn(console, 'error').mockImplementation(() => undefined);
+    const { res, out, stripeCalls, calls } = await run({ productId: 'slot_diplomski', consent: CONSENT }, { repairFree: true });
+    expect([res.status, out]).toEqual([503, { error: 'sales_closed' }]);
+    expect(stripeCalls).toHaveLength(0);
+    expect(calls).toEqual([]);
+    err.mockRestore();
   });
 
   // Audit naplate M2: anonimna sesija ima valjan JWT, ali ne smije platiti. Odbija se PRIJE

@@ -40,7 +40,7 @@ export interface AccessContext {
   fingerprint: DocumentFingerprint;
   activeSlots: SlotRow[];
   entitlements: EntitlementRow[];
-  /** Broj generacija korisnika u zadnjih 24h (za rate limit). */
+  /** Broj generacija korisnika u zadnjih 24h sa statusom iz PAID_CAP_STATUSES (za rate limit). */
   recentGenerationCount: number;
   /**
    * Besplatni ponovni pristupi ('recheck') po slotu u zadnjih 24h (samo `match: 'repair'`). Bez
@@ -63,6 +63,12 @@ export interface AccessOptions {
   /** Najvise besplatnih ponovnih pristupa po slotu u 24h za `match: 'repair'` (zadano REPAIR_RECHECK_SLOT_DAILY_CAP). */
   recheckDailyCap?: number;
 }
+
+/**
+ * Statusi `report_generations` koje broji placeni dnevni strop (repair-docx i generate-report): samo obavljen rad.
+ * Besplatni popravci iz bete i odbijeni zahtjevi ne smiju kupcu potrositi dan (2026-12-22).
+ */
+export const PAID_CAP_STATUSES = ['new_slot', 'recheck', 'repair_failed'];
 
 /** Zadani dnevni strop ponovnih popravaka po slotu (H1 2026-12). */
 export const REPAIR_RECHECK_SLOT_DAILY_CAP = 10;

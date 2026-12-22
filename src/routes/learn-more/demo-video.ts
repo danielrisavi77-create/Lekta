@@ -1,50 +1,7 @@
-// Korektorski stol: ponasanja dekora landinga (index-only, uvozi ga src/main.ts).
-// Default "radna lampa" tema postavlja se u ui-boot.ts (dijeljeno za sve stranice).
-import { createFrameCoalescer } from '../shared/frame-coalescer';
-import { videoViewportAction } from './video-loading-policy';
-import { progressPercent, scrollRange } from './scroll-state';
-
-// Ovdje: traka napretka citanja (3px crvena, fixed top) + sekcijske scene + demo video
-// + "oznaci rijeseno". Dekorativna lampa ostaje staticna da scroll ne pokrece repaint velike
-// radijalne povrsine.
-
-function prefersReduced(): boolean {
-  return typeof window.matchMedia === 'function'
-    && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-}
-
-function setupDesk(): void {
-  const bar = document.querySelector<HTMLElement>('.ks-progress > i');
-  if (!bar) return;
-  let availableScroll = 0;
-  const measureScrollRange = () => {
-    availableScroll = scrollRange(document.documentElement.scrollHeight, window.innerHeight);
-  };
-  measureScrollRange();
-  window.addEventListener('resize', measureScrollRange, { passive: true });
-  if (typeof ResizeObserver === 'function') {
-    new ResizeObserver(measureScrollRange).observe(document.body);
-  }
-  const renderScrollState = () => {
-    bar.style.width = progressPercent(window.scrollY, availableScroll) + '%';
-  };
-  const scheduleScroll = createFrameCoalescer<void>(renderScrollState);
-  let scrollIdleTimer = 0;
-  const onScroll = () => {
-    document.body.classList.add('is-scrolling');
-    if (scrollIdleTimer) window.clearTimeout(scrollIdleTimer);
-    scrollIdleTimer = window.setTimeout(() => {
-      document.body.classList.remove('is-scrolling');
-      scrollIdleTimer = 0;
-    }, 120);
-    scheduleScroll.schedule(undefined);
-  };
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
-}
-
-// Sekcijske scene vezu se na /saznaj-vise/ (src/shared/section-scenes.ts), gdje im je markup.
-// Gumb "Otvori puni izvjestaj" je bio mrtav (element koji je klikao nije postojao nigdje); zamijenila ga je poveznica.
+// Demo video na /saznaj-vise/. Do 2026-12 je zivio u `src/ui/korektorski.ts`, koji je uvozio samo
+// `src/main.ts`, a taj ulaz nakon reza ruta nije ucitavala nijedna stranica: gumb za pokretanje je
+// bio vidljiv, a klik nije radio nista.
+import { videoViewportAction } from '../../ui/video-loading-policy';
 
 // Kvalitete demo videa (isti sadrzaj, razlicit enkod); JS prebacuje src cuvajuci poziciju.
 const Q_MAP: Record<string, { webm: string; mp4: string }> = {
@@ -62,10 +19,12 @@ function fmtTime(s: number): string {
 // klik na video). Kontrolna traka (play/pauza, +-10s, seek, glasnoca, brzina, kvaliteta, fullscreen)
 // pojavi se tek kad demo krene. Protiv stekanja: preload ostaje none sve do eksplicitnog playa;
 // izlazak iz vidokruga pauzira, povratak nastavlja samo ako je
-// vec sviralo. Na kraju umjesto restarta zavrsni ekran (pecat + ponovi / CTA sa "kreni ovdje" spotom).
-function setupVideo(): void {
+// vec sviralo. Na kraju umjesto restarta zavrsni ekran (pecat + ponovi / CTA).
+export function mountDemoVideo(): void {
   const v = document.querySelector<HTMLVideoElement>('.ks-video');
   if (!v) return;
+  // HTML nosi `controls` i skriven gumb, pa bez JS-a ostaje obican video; vlastite kontrole ih zamjenjuju.
+  v.controls = false;
   const stage = v.closest<HTMLElement>('.ks-video-stage');
   const playOverlay = document.getElementById('ksVideoPlay');
   const endOverlay = document.getElementById('ksVideoEnd');
@@ -82,8 +41,21 @@ function setupVideo(): void {
     if (videoViewportAction(true) === 'resume') v.play().catch(() => { v.controls = true; });
   };
 
+  // Poster je ispod prvog zaslona, a `poster` preglednik skida odmah; zato ga HTML nosi u `data-poster`.
+  const setPoster = () => { if (v.dataset.poster) v.poster = v.dataset.poster; };
+  if (noIO) setPoster();
+  else {
+    const near = new IntersectionObserver((entries) => {
+      if (!entries.some((e) => e.isIntersecting)) return;
+      near.disconnect();
+      setPoster();
+    }, { rootMargin: '800px 0px' });
+    near.observe(v);
+  }
+
+  showPlay(true);
   playOverlay?.addEventListener('click', start);
-  v.addEventListener('click', () => { if (v.paused || v.ended) start(); else v.pause(); });
+  v.addEventListener('click', () => { if (v.controls) return; if (v.paused || v.ended) start(); else v.pause(); });
   // Prvi play aktivira kontrolnu traku; pauza samo mijenja ikonu (veliki overlay se vise ne vraca).
   v.addEventListener('play', () => {
     stage?.classList.add('ks-playing', 'ks-vc-on');
@@ -98,17 +70,6 @@ function setupVideo(): void {
   endOverlay?.querySelector('[data-video-replay]')?.addEventListener('click', () => {
     v.currentTime = 0;
     start();
-  });
-  endOverlay?.querySelectorAll<HTMLAnchorElement>('[data-video-cta]').forEach((a) => {
-    a.addEventListener('click', (e) => {
-      const target = document.getElementById('analyzer');
-      if (target && !prefersReduced()) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
-      const dz = document.getElementById('dropzone');
-      if (!dz) return;
-      dz.classList.remove('ks-spot');
-      window.setTimeout(() => dz.classList.add('ks-spot'), 400);
-      window.setTimeout(() => dz.classList.remove('ks-spot'), 4400);
-    });
   });
 
   // Custom kontrolna traka
@@ -214,59 +175,3 @@ function setupVideo(): void {
   }, { threshold: 0.35 });
   io.observe(v);
 }
-
-// Mini toast u postojeci #toastWrap (isti izgled kao app.ts toast, ali neovisan modul).
-function ksToast(msg: string): void {
-  const wrap = document.getElementById('toastWrap');
-  if (!wrap) return;
-  const n = document.createElement('div');
-  n.className = 'toast';
-  n.textContent = msg;
-  wrap.append(n);
-  window.setTimeout(() => n.remove(), 2600);
-}
-
-// "Oznaci rijeseno": prezentacijski sloj nad issue retcima koje renderira app.ts.
-// #issuesList se ponovno renderira innerHTML-om pri svakoj promjeni filtra, pa
-// MutationObserver (childList, bez subtree: vlastiti appendi ne okidaju petlju)
-// nakon svakog rendera ponovno doda gumb. Stanje zivi u memoriji: popis vrijedi
-// za konkretnu analizu i namjerno se ne sprema.
-function setupResolve(): void {
-  const list = document.getElementById('issuesList');
-  if (!list) return;
-  const resolved = new Set<string>();
-  const keyOf = (art: Element) => art.querySelector('h4')?.textContent || '';
-  const augment = () => {
-    list.querySelectorAll<HTMLElement>('article.issue').forEach((art) => {
-      const done = resolved.has(keyOf(art));
-      art.classList.toggle('ks-done', done);
-      let btn = art.querySelector<HTMLButtonElement>('.ks-resolve');
-      if (!btn) {
-        btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'ks-resolve';
-        art.append(btn);
-      }
-      btn.textContent = done ? '✓ Riješeno' : 'Označi riješeno';
-      btn.setAttribute('aria-pressed', done ? 'true' : 'false');
-    });
-  };
-  list.addEventListener('click', (e) => {
-    const btn = (e.target as HTMLElement).closest<HTMLElement>('.ks-resolve');
-    if (!btn) return;
-    const art = btn.closest('article.issue');
-    if (!art) return;
-    const key = keyOf(art);
-    const nowDone = !resolved.has(key);
-    if (nowDone) resolved.add(key); else resolved.delete(key);
-    augment();
-    if (nowDone) ksToast('Problem je označen kao riješen. Tako se slaže plan ispravaka.');
-  });
-  new MutationObserver(augment).observe(list, { childList: true });
-  augment();
-}
-
-function boot(): void { setupDesk(); setupVideo(); setupResolve(); }
-
-if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
-else boot();

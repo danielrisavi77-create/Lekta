@@ -246,13 +246,13 @@
     {
       "profileId": "grafos-diplomski",
       "unitId": "grafos",
-      "facultyLabel": "Gradevinski i arhitektonski fakultet Osijek",
+      "facultyLabel": "Građevinski i arhitektonski fakultet Osijek",
       "offeredOptionCount": 6
     },
     {
       "profileId": "grafos-zavrsni",
       "unitId": "grafos",
-      "facultyLabel": "Gradevinski i arhitektonski fakultet Osijek",
+      "facultyLabel": "Građevinski i arhitektonski fakultet Osijek",
       "offeredOptionCount": 6
     },
     {
@@ -354,31 +354,31 @@
     {
       "profileId": "sois-ft-vojno-inzenjerstvo-diplomski",
       "unitId": "sois-ft",
-      "facultyLabel": "Sveuciliste obrane i sigurnosti \"Dr. Franjo Tudjman\"",
+      "facultyLabel": "Sveučilište obrane i sigurnosti \"Dr. Franjo Tuđman\"",
       "offeredOptionCount": 6
     },
     {
       "profileId": "sois-ft-vojno-inzenjerstvo-zavrsni",
       "unitId": "sois-ft",
-      "facultyLabel": "Sveuciliste obrane i sigurnosti \"Dr. Franjo Tudjman\"",
+      "facultyLabel": "Sveučilište obrane i sigurnosti \"Dr. Franjo Tuđman\"",
       "offeredOptionCount": 6
     },
     {
       "profileId": "sois-ft-vojno-pomorstvo-diplomski",
       "unitId": "sois-ft",
-      "facultyLabel": "Sveuciliste obrane i sigurnosti \"Dr. Franjo Tudjman\"",
+      "facultyLabel": "Sveučilište obrane i sigurnosti \"Dr. Franjo Tuđman\"",
       "offeredOptionCount": 6
     },
     {
       "profileId": "sois-ft-vojno-vodjenje-diplomski",
       "unitId": "sois-ft",
-      "facultyLabel": "Sveuciliste obrane i sigurnosti \"Dr. Franjo Tudjman\"",
+      "facultyLabel": "Sveučilište obrane i sigurnosti \"Dr. Franjo Tuđman\"",
       "offeredOptionCount": 6
     },
     {
       "profileId": "sois-ft-vojno-vodjenje-zavrsni",
       "unitId": "sois-ft",
-      "facultyLabel": "Sveuciliste obrane i sigurnosti \"Dr. Franjo Tudjman\"",
+      "facultyLabel": "Sveučilište obrane i sigurnosti \"Dr. Franjo Tuđman\"",
       "offeredOptionCount": 6
     },
     {
@@ -978,7 +978,7 @@
     {
       "profileId": "forenzika-diplomski",
       "unitId": "forenzika",
-      "facultyLabel": "Fakultet za forenzicke znanosti",
+      "facultyLabel": "Fakultet za forenzičke znanosti",
       "offeredOptionCount": 5
     },
     {
@@ -1062,19 +1062,19 @@
     {
       "profileId": "ftrr-diplomski",
       "unitId": "ftrr",
-      "facultyLabel": "Fakultet turizma i ruralnog razvoja u Pozegi",
+      "facultyLabel": "Fakultet turizma i ruralnog razvoja u Požegi",
       "offeredOptionCount": 5
     },
     {
       "profileId": "ftrr-seminarski",
       "unitId": "ftrr",
-      "facultyLabel": "Fakultet turizma i ruralnog razvoja u Pozegi",
+      "facultyLabel": "Fakultet turizma i ruralnog razvoja u Požegi",
       "offeredOptionCount": 5
     },
     {
       "profileId": "ftrr-zavrsni",
       "unitId": "ftrr",
-      "facultyLabel": "Fakultet turizma i ruralnog razvoja u Pozegi",
+      "facultyLabel": "Fakultet turizma i ruralnog razvoja u Požegi",
       "offeredOptionCount": 5
     },
     {
@@ -1146,7 +1146,7 @@
     {
       "profileId": "kbfdj-diplomski",
       "unitId": "kbfdj",
-      "facultyLabel": "Katolicki bogoslovni fakultet u Djakovu",
+      "facultyLabel": "Katolički bogoslovni fakultet u Đakovu",
       "offeredOptionCount": 5
     },
     {
@@ -1182,13 +1182,13 @@
     {
       "profileId": "kifos-diplomski",
       "unitId": "kifos",
-      "facultyLabel": "Kinezioloski fakultet Osijek",
+      "facultyLabel": "Kineziološki fakultet Osijek",
       "offeredOptionCount": 5
     },
     {
       "profileId": "kifos-zavrsni",
       "unitId": "kifos",
-      "facultyLabel": "Kinezioloski fakultet Osijek",
+      "facultyLabel": "Kineziološki fakultet Osijek",
       "offeredOptionCount": 5
     },
     {
@@ -1296,13 +1296,13 @@
     {
       "profileId": "oss-diplomski",
       "unitId": "oss",
-      "facultyLabel": "Sveucilisni odjel za strucne studije (Split)",
+      "facultyLabel": "Sveučilišni odjel za stručne studije (Split)",
       "offeredOptionCount": 5
     },
     {
       "profileId": "oss-zavrsni",
       "unitId": "oss",
-      "facultyLabel": "Sveucilisni odjel za strucne studije (Split)",
+      "facultyLabel": "Sveučilišni odjel za stručne studije (Split)",
       "offeredOptionCount": 5
     },
     {
@@ -1332,13 +1332,13 @@
     {
       "profileId": "pmfst-diplomski",
       "unitId": "pmfst",
-      "facultyLabel": "Prirodoslovno-matematicki fakultet u Splitu",
+      "facultyLabel": "Prirodoslovno-matematički fakultet u Splitu",
       "offeredOptionCount": 5
     },
     {
       "profileId": "pmfst-zavrsni",
       "unitId": "pmfst",
-      "facultyLabel": "Prirodoslovno-matematicki fakultet u Splitu",
+      "facultyLabel": "Prirodoslovno-matematički fakultet u Splitu",
       "offeredOptionCount": 5
     },
     {
@@ -1476,13 +1476,13 @@
     {
       "profileId": "tfpu-diplomski",
       "unitId": "tfpu",
-      "facultyLabel": "Tehnicki fakultet u Puli",
+      "facultyLabel": "Tehnički fakultet u Puli",
       "offeredOptionCount": 5
     },
     {
       "profileId": "tfpu-zavrsni",
       "unitId": "tfpu",
-      "facultyLabel": "Tehnicki fakultet u Puli",
+      "facultyLabel": "Tehnički fakultet u Puli",
       "offeredOptionCount": 5
     },
     {
@@ -1854,13 +1854,13 @@
     {
       "profileId": "fgag-diplomski",
       "unitId": "fgag",
-      "facultyLabel": "Fakultet gradevinarstva, arhitekture i geodezije u Splitu",
+      "facultyLabel": "Fakultet građevinarstva, arhitekture i geodezije u Splitu",
       "offeredOptionCount": 4
     },
     {
       "profileId": "fgag-zavrsni",
       "unitId": "fgag",
-      "facultyLabel": "Fakultet gradevinarstva, arhitekture i geodezije u Splitu",
+      "facultyLabel": "Fakultet građevinarstva, arhitekture i geodezije u Splitu",
       "offeredOptionCount": 4
     },
     {
@@ -2010,7 +2010,7 @@
     {
       "profileId": "oss-specijalisticki",
       "unitId": "oss",
-      "facultyLabel": "Sveucilisni odjel za strucne studije (Split)",
+      "facultyLabel": "Sveučilišni odjel za stručne studije (Split)",
       "offeredOptionCount": 4
     },
     {
@@ -2136,13 +2136,13 @@
     {
       "profileId": "unisb-btho-diplomski",
       "unitId": "btho",
-      "facultyLabel": "Biotehnicki odjel (UNISB)",
+      "facultyLabel": "Biotehnički odjel (UNISB)",
       "offeredOptionCount": 4
     },
     {
       "profileId": "unisb-btho-zavrsni",
       "unitId": "btho",
-      "facultyLabel": "Biotehnicki odjel (UNISB)",
+      "facultyLabel": "Biotehnički odjel (UNISB)",
       "offeredOptionCount": 4
     },
     {
@@ -2172,13 +2172,13 @@
     {
       "profileId": "unisb-teho-diplomski",
       "unitId": "teho",
-      "facultyLabel": "Tehnicki odjel (UNISB)",
+      "facultyLabel": "Tehnički odjel (UNISB)",
       "offeredOptionCount": 4
     },
     {
       "profileId": "unisb-teho-zavrsni",
       "unitId": "teho",
-      "facultyLabel": "Tehnicki odjel (UNISB)",
+      "facultyLabel": "Tehnički odjel (UNISB)",
       "offeredOptionCount": 4
     },
     {
@@ -2478,7 +2478,7 @@
     {
       "profileId": "simet-zavrsni",
       "unitId": "simet",
-      "facultyLabel": "Metalurski fakultet",
+      "facultyLabel": "Metalurški fakultet",
       "offeredOptionCount": 3
     },
     {
@@ -2544,7 +2544,7 @@
     {
       "profileId": "fgag-doktorski",
       "unitId": "fgag",
-      "facultyLabel": "Fakultet gradevinarstva, arhitekture i geodezije u Splitu",
+      "facultyLabel": "Fakultet građevinarstva, arhitekture i geodezije u Splitu",
       "offeredOptionCount": 2
     },
     {
@@ -2730,13 +2730,13 @@
     {
       "profileId": "ebus-diplomski",
       "unitId": "ebus",
-      "facultyLabel": "Europska poslovna skola Zagreb",
+      "facultyLabel": "Europska poslovna škola Zagreb",
       "offeredOptionCount": 0
     },
     {
       "profileId": "ebus-zavrsni",
       "unitId": "ebus",
-      "facultyLabel": "Europska poslovna skola Zagreb",
+      "facultyLabel": "Europska poslovna škola Zagreb",
       "offeredOptionCount": 0
     },
     {
@@ -2850,13 +2850,13 @@
     {
       "profileId": "umas-diplomski",
       "unitId": "umas",
-      "facultyLabel": "Umjetnicka akademija u Splitu",
+      "facultyLabel": "Umjetnička akademija u Splitu",
       "offeredOptionCount": 0
     },
     {
       "profileId": "umas-zavrsni",
       "unitId": "umas",
-      "facultyLabel": "Umjetnicka akademija u Splitu",
+      "facultyLabel": "Umjetnička akademija u Splitu",
       "offeredOptionCount": 0
     },
     {

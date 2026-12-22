@@ -44,14 +44,15 @@ import {
 import { resolveRequestParams, staleFormattingRequest, type ParamSource } from '../../../src/repair/param-authority.ts';
 import { isBillableWorkType, billableMismatch } from '../../../src/report/billable-work-type.ts';
 import { readAccessRows, type AccessDb } from '../../../src/report/entitlement-access.ts';
-import { decideReportAccess, REPAIR_RECHECK_SLOT_DAILY_CAP } from '../../../src/report/slot-logic.ts';
+import { isRepairFree } from '../../../src/report/billing-mode.ts';
+import { decideReportAccess, PAID_CAP_STATUSES, REPAIR_RECHECK_SLOT_DAILY_CAP } from '../../../src/report/slot-logic.ts';
 import { coverageTierForStatus } from '../../../src/report/guarantee.ts';
 import { resolveDailyCap } from '../../../src/report/partner.ts';
 import { estimateWorkType } from '../../../src/report/work-type-estimate.ts';
 import { applyFixers, FIXER_IDS, type FixerRequest } from '../../../src/repair/apply-fixers.ts';
 import { TERMS_VERSION } from '../../../src/legal/terms-version.ts';
 import { runCorpusCheck, corpusConfigFromEnv } from '../_shared/corpus-check.ts';
-import { ConcurrencyGate, storageQuotaExceeded } from '../../../src/report/repair-limits.ts';
+import { ConcurrencyGate, resolveCap, resolveOptionalCap, storageQuotaExceeded } from '../../../src/report/repair-limits.ts';
 import { decideCorpusContribution } from '../../../src/legal/corpus-consent.ts';
 import { corpusObjectPath, prepareCorpusCopy } from '../../../src/corpus/contribution.ts';
 import { parseRepairConfirmationReceipts } from '../../../src/repair/local-runner/confirmation-receipts.ts';
@@ -62,14 +63,15 @@ import { settleRepairStorageHandoff, type RepairStorageResult } from '../../../s
 import { localRepairFlagEnabled } from '../../../src/repair/local-runner/feature-flag.ts';
 import { acquireRepairSlot } from './global-slot.ts';
 import { attemptCapStatus, dropAttempt, finishAttempt, reserveAttempt } from './attempt-cap.ts';
+import { freePersonalStatus, freeTotalStatus } from './free-total-cap.ts';
 import { repairReportExtras } from './report-extras.ts';
 
 const SUPABASE_URL = Deno.env.get('SUPABASE_URL')!;
 const SERVICE_ROLE = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!;
-const DAILY_CAP = Number(Deno.env.get('DAILY_CAP') ?? '30');
+const DAILY_CAP = resolveCap(Deno.env.get('DAILY_CAP'), 30);
 // H1 (2026-12): strop besplatnih ponovnih popravaka po slotu u 24h. Broji sve 'recheck' zapise
 // slota u report_generations (i ponovne izvjestaje istog slota), jer oba su besplatna upotreba slota.
-const RECHECK_SLOT_DAILY_CAP = Number(Deno.env.get('REPAIR_RECHECK_SLOT_DAILY_CAP') ?? String(REPAIR_RECHECK_SLOT_DAILY_CAP));
+const RECHECK_SLOT_DAILY_CAP = resolveCap(Deno.env.get('REPAIR_RECHECK_SLOT_DAILY_CAP'), REPAIR_RECHECK_SLOT_DAILY_CAP);
 const IP_HASH_SALT = Deno.env.get('IP_HASH_SALT') ?? '';
 const ALLOWED_ORIGINS = (Deno.env.get('ALLOWED_ORIGIN') ?? 'https://lektahr.netlify.app')
   .split(',').map((s) => s.trim()).filter(Boolean);
@@ -89,13 +91,14 @@ const LOCAL_REPAIR_LIFETIME_MS = 24 * 60 * 60 * 1_000;
 // Concurrency (AUDIT_MASTER.md poglavlje 9): repair-docx je imao file-size + dnevni cap po
 // korisniku/IP-u, ali nikakvu branu na PARALELNE teske zahtjeve unutar iste tople instance.
 // Best-effort po izolatu (ConcurrencyGate dokumentira zasto nije globalno atomican).
-const REPAIR_GATE = new ConcurrencyGate(Number(Deno.env.get('REPAIR_MAX_CONCURRENT') ?? '4'));
+const REPAIR_MAX_CONCURRENT = resolveOptionalCap(Deno.env.get('REPAIR_MAX_CONCURRENT'), 4);
+const REPAIR_GATE = new ConcurrencyGate(REPAIR_MAX_CONCURRENT);
 
 // Storage-kvota (AUDIT_MASTER.md poglavlje 9): globalni dnevni strop broja NOVIH repair_jobs
 // redaka. Pri dosegnutoj kvoti popravak i dalje radi (korisnik dobiva docx), samo se
 // preskace pohrana u "Moji popravci" (isto fail-open ponasanje kao vec postojeci null-storage
 // slucajevi), da neograničen upis u Storage ne postane trosak/DoS povrsina.
-const REPAIR_STORAGE_DAILY_CAP = Number(Deno.env.get('REPAIR_STORAGE_DAILY_CAP') ?? '500');
+const REPAIR_STORAGE_DAILY_CAP = resolveOptionalCap(Deno.env.get('REPAIR_STORAGE_DAILY_CAP'), 500);
 
 // Gornja granica uploada (sirovi docx). Base64 odgovor ~+33%; Edge memorija 256MB. Velik docx s
 // puno medija drzi na oku (WS-3 rizik).
@@ -103,7 +106,7 @@ const REPAIR_STORAGE_DAILY_CAP = Number(Deno.env.get('REPAIR_STORAGE_DAILY_CAP')
 // Vrijednost se UVOZI iz src/repair/docx-budget.ts, ne ponavlja kao literal: prije je ovdje stajao
 // vlastiti `20 * 1024 * 1024` uz komentar "Uskladi s klijentskim uploadMaxBytes", dakle uskladjenost
 // je ovisila o tome da se netko sjeti promijeniti dva mjesta. Env override ostaje za hitne zahvate.
-const MAX_DOCX_BYTES = Number(Deno.env.get('REPAIR_MAX_DOCX_BYTES') ?? String(DOCX_MAX_UPLOAD_BYTES));
+const MAX_DOCX_BYTES = resolveCap(Deno.env.get('REPAIR_MAX_DOCX_BYTES'), DOCX_MAX_UPLOAD_BYTES);
 /** Granica `meta` dijela multiparta; zajednicka s klijentom i obrazlozena u docx-budget.ts (REPAIR_META_MAX_BYTES). */
 const META_MAX_BYTES = REPAIR_META_MAX_BYTES;
 
@@ -120,12 +123,15 @@ const CORPUS_CONFIG = corpusConfigFromEnv(Deno.env);
 // slota), ali auth, consent, upload, popravak, POHRANA ("Moji popravci") i rate-limit po korisniku OSTAJU.
 // Prijelaz na naplatu = ukloni zastavicu (bez ijedne klijentske izmjene). REPAIR_FREE_DAILY_CAP ogranicava
 // broj besplatnih popravaka po korisniku u 24h (obrana od zlouporabe; broji se iz report_generations).
-const FREE_MODE = Deno.env.get('REPAIR_FREE_MODE') === 'true';
-const FREE_DAILY_CAP = Number(Deno.env.get('REPAIR_FREE_DAILY_CAP') ?? '10');
+const FREE_MODE = isRepairFree(Deno.env.get('REPAIR_FREE_MODE'));
+const FREE_DAILY_CAP = resolveCap(Deno.env.get('REPAIR_FREE_DAILY_CAP'), 10);
 // Limit po IP-u: nuzan otkad anonimna prijava daje novi user_id u jednom pozivu, pa je limit po
 // korisniku sam po sebi bezvrijedan protiv farmanja. Prag je namjerno visi od korisnickog da
 // dijeljeni izlaz (faks, studentski dom) ne padne zbog nekoliko urednih korisnika.
-const FREE_IP_DAILY_CAP = Number(Deno.env.get('REPAIR_FREE_IP_DAILY_CAP') ?? '40');
+const FREE_IP_DAILY_CAP = resolveCap(Deno.env.get('REPAIR_FREE_IP_DAILY_CAP'), 40);
+// Ukupna dnevna granica za SVE korisnike zajedno: jedina omedjuje trosak vlasnika (free-total-cap.ts).
+// 0 = nijedan besplatni popravak; prazna ili neispravna vrijednost = zadana granica, nikad bez granice.
+const FREE_TOTAL_DAILY_CAP = resolveCap(Deno.env.get('REPAIR_FREE_TOTAL_DAILY_CAP'), 200);
 
 // ZIVI fixeri: strukturni K5/K6/K7 su UPALJENI 2026-07-19 nakon vlasnicke Word/LibreOffice validacije
 // (WS-4): SECTION_INSERT_LIVE / TOC_FIELD_LIVE = true u repair-items.ts, TOC je SDT sadrzaj-kontrola.
@@ -153,17 +159,17 @@ function toBase64(bytes: Uint8Array): string {
 const DOCX_MIME = 'application/vnd.openxmlformats-officedocument.wordprocessingml.document';
 
 /** Koliko dugo slot vrijedi ako ga nitko ne oslobodi (proces umro, runtime presjekao). */
-const REPAIR_SLOT_LEASE_SECONDS = Number(Deno.env.get('REPAIR_SLOT_LEASE_SECONDS') ?? '300');
+const REPAIR_SLOT_LEASE_SECONDS = resolveCap(Deno.env.get('REPAIR_SLOT_LEASE_SECONDS'), 300);
 
 /** Najvise istodobnih popravaka po korisniku (T84 RD-3); 0 iskljucuje limit. */
-const REPAIR_MAX_PER_USER = Number(Deno.env.get('REPAIR_MAX_PER_USER') ?? '1');
+const REPAIR_MAX_PER_USER = resolveOptionalCap(Deno.env.get('REPAIR_MAX_PER_USER'), 1);
 
 /**
  * Dnevni strop ishoda koji NE trose kvotu ni slot (T84 RD-2): popravak bez izmjena i odbijena
  * isporuka na vratima integriteta. Korisnik za njih ne placa, ali svaki je puni rad (citanje do
  * 20 MB, readZip, applyFixers), pa bez stropa jedan racun moze ponavljati isti dokument bez kraja.
  */
-const REPAIR_UNCOUNTED_DAILY_CAP = Number(Deno.env.get('REPAIR_UNCOUNTED_DAILY_CAP') ?? '30');
+const REPAIR_UNCOUNTED_DAILY_CAP = resolveOptionalCap(Deno.env.get('REPAIR_UNCOUNTED_DAILY_CAP'), 30);
 
 // WS-6: pohrani original + rezultat vezano uz korisnika (retencija "do brisanja"). Migracija
 // 0026_repair_jobs.sql daje tablicu repair_jobs (RLS select-own) + privatni bucket 'repair'.
@@ -312,7 +318,7 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
     // T84 RD-3: uz globalni limit i limit po korisniku, da jedan racun ne zauzme sve slotove.
     const globalSlot = await acquireRepairSlot(admin, {
       userId: user.id,
-      maxGlobal: Number(Deno.env.get('REPAIR_MAX_CONCURRENT') ?? '4'),
+      maxGlobal: REPAIR_MAX_CONCURRENT,
       maxPerUser: REPAIR_MAX_PER_USER,
       leaseSeconds: REPAIR_SLOT_LEASE_SECONDS,
     });
@@ -325,10 +331,37 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
     const attemptCap = await attemptCapStatus(admin, user.id, REPAIR_UNCOUNTED_DAILY_CAP);
     if (attemptCap === 'error') return json({ error: 'unavailable' }, 503);
     if (attemptCap === 'over') return json({ error: 'rate_limited', reason: 'attempts_daily' }, 429);
+    const ipHash = await hashClientIpSalted(req.headers, IP_HASH_SALT, SERVICE_ROLE);
+    // Besplatne granice po korisniku i po IP-u, takodjer PRIJE tijela: do 2026-12-22 odbijao ih je tek kod
+    // nakon citanja do 20 MB i readZip-a, a takav zahtjev ne broji nijedan strop. Prije rezervacije, pa
+    // odbijen zahtjev ni nakratko ne zauzima mjesto u ukupnoj granici.
+    if (FREE_MODE) {
+      const personal = await freePersonalStatus(admin, user.id, ipHash, { user: FREE_DAILY_CAP, ip: FREE_IP_DAILY_CAP });
+      if (personal !== 'ok') {
+        // Zapis citaju zbrojevi u admin sucelju. Dokument nije procitan pa otiska nema; stupac je NOT NULL, a
+        // vrijednost mu nitko ne cita, pa ide prazan objekt.
+        await admin.from('report_generations')
+          .insert({ user_id: user.id, slot_id: null, doc_fingerprint: {}, ip_hash: ipHash, status: 'rate_limited' });
+        // RE-33: razlog, da poruka ne tvrdi da je korisnik potrosio svoje kad je posrijedi dijeljeni IP.
+        return json({ error: 'rate_limited', reason: personal }, 429);
+      }
+    }
     // Rezervacija PRIJE tijela (Codex R3 na #294): skupi rad ispod uvijek ima zapis koji strop broji,
     // pa ni neuspjelo dopisivanje ishoda na kraju ne ostavlja ga nezabiljezenog.
-    const attempt = await reserveAttempt(admin, user.id, REPAIR_UNCOUNTED_DAILY_CAP);
+    // U besplatnom nacinu se rezervira i kad je strop po korisniku iskljucen, jer ukupna granica broji rezervacije.
+    const attempt = await reserveAttempt(admin, user.id, FREE_MODE ? 1 : REPAIR_UNCOUNTED_DAILY_CAP);
     if (!attempt) return json({ error: 'unavailable' }, 503);
+    // Ukupna dnevna granica besplatnog popravka: nakon vlastite rezervacije (zato je istodobni zahtjevi ne
+    // mogu preci), a prije citanja tijela. Odbijen zahtjev vraca rezervaciju, pa se ne broji.
+    if (FREE_MODE) {
+      const freeTotal = await freeTotalStatus(admin, FREE_TOTAL_DAILY_CAP);
+      if (freeTotal !== 'ok') {
+        await dropAttempt(admin, attempt);
+        return freeTotal === 'over'
+          ? json({ error: 'rate_limited', reason: 'free_total' }, 429)
+          : json({ error: 'unavailable' }, 503);
+      }
+    }
     /**
      * Odbijanje RECEPTA prije rada (readZip, applyFixers) vraca rezervaciju pokusaja.
      *
@@ -481,7 +514,6 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
     } catch (_e) {
       return json({ error: 'invalid_docx' }, 422);
     }
-    const ipHash = await hashClientIpSalted(req.headers, IP_HASH_SALT, SERVICE_ROLE);
     // Svaki zapis u report_generations broji drugi strop (besplatna kvota ili placeni dnevni), pa se
     // rezervacija u repair_attempt_log tada brise da se isti pokusaj ne broji dvaput (T84 RD-2).
     const log = async (status: string, sId: string | null) => {
@@ -497,34 +529,9 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
     // placeni slot ni besplatnu dnevnu kvotu bez ijedne stvarne izmjene.
     let commit: () => Promise<{ slotId: string | null; entitlementFailed?: boolean }>;
     if (FREE_MODE) {
-      // Besplatna beta: bez naplate i bez slota (slot_id null), ali rate-limit OSTAJE, i to DVOSTRUK.
-      //
-      // Po korisniku NIJE dovoljno otkad su anonimne prijave ukljucene: anonimni racun se dobiva
-      // jednim pozivom, pa se limit po user_id resetira ciscenjem preglednika. Zato uz njega ide i
-      // limit po IP-u (isti ip_hash koji vec biljezimo), s vecim pragom da legitimni dijeljeni
-      // izlaz (faks, dom, knjiznica) ne padne. Oba su fail-open na gresci upita: radije propusti
-      // nego da srusi popravak, jer ovo nije sigurnosna granica nego zastita od farmanja.
-      //
-      // BROJI SE SAMO POTROSNJA OVOG PROIZVODA, i to samo pokusaji koji su stigli do popravka:
-      //  - 'rate_limited' retke MORAMO iskljuciti, inace svaki blokiran pokusaj sam sebi produzuje
-      //    blokadu (korisnik koji pokusava nikad ne izadje iz limita),
-      //  - statusi izvjestaja ('new_slot', 'recheck', 'denied') pripadaju generate-reportu koji pise u
-      //    ISTU tablicu, pa bi generirani izvjestaji trosili besplatne popravke,
-      //  - 'free' se biljezi TEK nakon uspjesnog popravka s >0 izmjena (7a), a 'repair_failed'
-      //    vrijedi jedan pokusaj (RE-17 catch grana ispod); nula-izmjena (RE-32) se NE biljezi
-      //    uopce, ne trosi kvotu jer korisnik nista nije dobio ali ni izgubio.
-      const since = new Date(Date.now() - 24 * 3600 * 1000).toISOString();
-      const COUNTED = ['free', 'repair_failed'];
-      const [{ count: recentUser }, { count: recentIp }] = await Promise.all([
-        admin.from('report_generations').select('id', { count: 'exact', head: true })
-          .eq('user_id', user.id).in('status', COUNTED).gt('created_at', since),
-        admin.from('report_generations').select('id', { count: 'exact', head: true })
-          .eq('ip_hash', ipHash).in('status', COUNTED).gt('created_at', since),
-      ]);
-      // RE-33: 429 nosi razlog, da klijent ne mora tvrditi "besplatnih" i kad je posrijedi
-      // dijeljeni IP-cap (korisnik osobno nije potrosio nista) ili placeni dnevni strop.
-      if ((recentUser ?? 0) >= FREE_DAILY_CAP) { await log('rate_limited', null); return json({ error: 'rate_limited', reason: 'free_user' }, 429); }
-      if ((recentIp ?? 0) >= FREE_IP_DAILY_CAP) { await log('rate_limited', null); return json({ error: 'rate_limited', reason: 'free_ip' }, 429); }
+      // Besplatna beta: bez naplate i bez slota (slot_id null). Granice (ukupna, po korisniku i po IP-u)
+      // provjerene su prije citanja tijela. 'free' se biljezi TEK nakon uspjesnog popravka s >0 izmjena
+      // (7a), a 'repair_failed' vrijedi jedan pokusaj (RE-17 catch grana ispod).
       commit = async () => { await log('free', null); return { slotId: null }; };
     } else {
       const { data: partner } = await admin
@@ -532,14 +539,15 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
       const dailyCap = resolveDailyCap(
         partner ? { status: (partner as any).status, dailyCap: (partner as any).daily_cap } : null, DAILY_CAP);
 
-      // Slotovi i prava zajednickim citanjem (entitlement-access.ts, snapshot prozora s prava).
+      // Slotovi i prava zajednickim citanjem (entitlement-access.ts, snapshot prozora s prava). Nagrada bez
+      // uplate ne otkljucava popravak: kad naplata radi, besplatnog popravka nema ni za koga (2026-12-22).
       const since24h = new Date(Date.now() - 24 * 3600 * 1000).toISOString();
-      const [access, { count: recent }, rechecks] = await Promise.all([
+      const [access, recent, rechecks] = await Promise.all([
         // supabase-js klijent je strukturni nadskup AccessDb, ali je njegov tip predubok za izravnu
         // usporedbu (TS2589), pa ide kroz unknown.
-        readAccessRows(admin as unknown as AccessDb, user.id, workType, now),
+        readAccessRows(admin as unknown as AccessDb, user.id, workType, now, { excludeRewards: true }),
         admin.from('report_generations').select('id', { count: 'exact', head: true })
-          .eq('user_id', user.id).gt('created_at', since24h),
+          .eq('user_id', user.id).in('status', PAID_CAP_STATUSES).gt('created_at', since24h),
         // H1: ponovni pristupi po slotu u 24h, za strop ponovnih popravaka po slotu.
         admin.from('report_generations').select('slot_id')
           .eq('user_id', user.id).eq('status', 'recheck').gt('created_at', since24h),
@@ -549,6 +557,11 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
       // Nista jos nije potroseno, pa se odgovara 500 bez biljezenja pokusaja.
       if (!access.ok) {
         console.error('[repair-docx] entitlement_lookup_failed', access.error);
+        return json({ error: 'internal' }, 500);
+      }
+      // Isto za placeni dnevni strop: necitljiv broj nije nula.
+      if (recent.error || typeof recent.count !== 'number') {
+        console.error('[repair-docx] paid_count_failed', recent.error);
         return json({ error: 'internal' }, 500);
       }
       // Nepoznat broj ponovnih popravaka nije nula (fail-closed): bez njega se strop ne moze primijeniti.
@@ -565,7 +578,7 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
         now, workType, fingerprint,
         activeSlots: access.activeSlots,
         entitlements: access.entitlements,
-        recentGenerationCount: recent ?? 0,
+        recentGenerationCount: recent.count,
         recheckCountBySlot,
       }, { dailyCap, match: 'repair', recheckDailyCap: RECHECK_SLOT_DAILY_CAP });
 
@@ -776,7 +789,7 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
     const corpusTask = corpusDecision === 'accepted' ? (async () => {
       try {
         // Dnevni strop, fail-open kao i za "Moji popravci": strop ne rusi popravak, samo preskace prilog.
-        const cap = Number(Deno.env.get('CORPUS_CONTRIBUTION_DAILY_CAP') ?? '200');
+        const cap = resolveCap(Deno.env.get('CORPUS_CONTRIBUTION_DAILY_CAP'), 200);
         const since = new Date(Date.now() - 24 * 3600 * 1000).toISOString();
         const { count } = await admin.from('corpus_contributions').select('id', { count: 'exact', head: true }).gte('created_at', since);
         if (typeof count === 'number' && count >= cap) { console.warn('[repair-docx] corpus contribution skipped: daily cap'); return; }

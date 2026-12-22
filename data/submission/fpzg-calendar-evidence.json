@@ -1,7 +1,7 @@
 {
   "checkedAt": "2026-12-22",
-  "confirmed": false,
-  "note": "Odluke su skenirani PDF-ovi bez tekstnog sloja: citati su procitani sa slike stranice, bez ljudske potvrde. Hash odluka jednak je snimkama u data/sources/fpzg (source-registry).",
+  "confirmed": true,
+  "note": "Odluke su skenirani PDF-ovi bez tekstnog sloja: citati su procitani sa slike stranice. Vlasnik je 2026-12-22 potvrdio popis datuma; pocetak posebnog razdoblja 6. 9. 2027. ostaje ocitan iz okvira u kalendaru. Hash odluka jednak je snimkama u data/sources/fpzg (source-registry).",
   "documents": {
     "zavrsni": {
       "title": "Odluka o rokovima obrana završnih radova 2026/2027., KLASA 007-04/26-02/02, URBROJ 251-73/02-26-3, 22. 10. 2026.",

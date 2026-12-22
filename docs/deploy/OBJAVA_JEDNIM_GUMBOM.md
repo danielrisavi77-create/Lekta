@@ -1,14 +1,19 @@
 # Objava jednim gumbom
 
-Workflow `.github/workflows/release.yml` objavljuje klijent (Netlify) i Edge funkcije
-`repair-docx` i `create-checkout` iz istog commita mastera, zajedno, prvo na staging, a na
+Workflow `.github/workflows/release.yml` objavljuje klijent (Netlify) i Edge funkcije iz istog
+commita mastera, zajedno: uvijek `repair-docx`, `create-checkout` i `profile-rules`, te svaku drugu
+funkciju čiji se paket promijenio od žive verzije. Ide prvo na staging, a na
 produkciju tek kad vlasnik odobri u GitHub environmentu `production`. Odluka vlasnika 2026-10-08.
 
 ## Zasto
 
-Klijent i te dvije funkcije dijele ugovor o privoli (`termsVersion`). Klijent objavljen bez njih
+Klijent, `repair-docx` i `create-checkout` dijele ugovor o privoli (`termsVersion`). Klijent objavljen bez njih
 dobiva `400 consent_required` na popravku i kupnji (`docs/GO_LIVE_REPAIR.md`). Prije ovog workflowa
 klijent i funkcije objavljivali su se odvojeno; sada release workflow čuva njihov zajednički redoslijed.
+
+`profile-rules` skup pravila nosi u svom paketu. Do 22. 12. 2026. nije bila u popisu, pa bi objava
+ostavila poslužitelj na starim pravilima uz novi klijent. Klijent sada uspoređuje verziju skupa i
+razliku ne boduje, nego otvoreno prelazi na opću provjeru (`src/report/profile-rules-client.ts`).
 
 ## Redoslijed (u svakoj okolini)
 
@@ -16,8 +21,10 @@ klijent i funkcije objavljivali su se odvojeno; sada release workflow čuva njih
    checkoutan i predak `origin/master`. Commit s grane tako ne moze zamijeniti ni samu provjeru.
 1. `scripts/release-inputs.mjs`: commit je 40-znamenkasti SHA, upravo checkoutan i na
    `origin/master`; svaka funkcija postoji u `supabase/functions`; svaka migracija postoji u
-   `supabase/migrations`; obje funkcije ugovora o privoli (`repair-docx`, `create-checkout`) su u
-   popisu; migracije koje funkcija trazi (`repair-docx` 0209, `create-checkout` 0207) ne smiju
+   `supabase/migrations`; `repair-docx`, `create-checkout` i `profile-rules` su u popisu; u popisu
+   je i svaka funkcija čiji se ulazi (uvozi iz `src/` i `data/`, `deno.json`, `verify_jwt`) razlikuju
+   od commita koji cilj i produkcija poslužuju (`scripts/release-functions.mjs`), osim one koje
+   produkcija uopće nema (404); svaka ima izričit `verify_jwt` u `supabase/config.toml`; migracije koje funkcija trazi (`repair-docx` 0209, `create-checkout` 0207) ne smiju
    ispasti iz popisa; `SUPABASE_PROJECT_REF`, `NETLIFY_SITE_ID` i `SITE_ORIGIN` moraju biti tocno
    kanonske vrijednosti cilja (`TARGETS` u skripti), a produkcijski ref i onaj iz
    `src/config/deployment.ts`; anon kljuc (staging iz vars, produkcija iz izvora) nosi `ref`
@@ -39,11 +46,13 @@ klijent i funkcije objavljivali su se odvojeno; sada release workflow čuva njih
    (`docs/deploy/EDGE_DEPLOY_T20.md`, val 0). Nepoznato stanje je pad.
 5. Klijent se ucita na Netlify kao neobjavljeni deploy (`deploy` bez `--prod`). Pad uploada
    zaustavlja objavu prije nego se Edge funkcije promijene.
-6. `supabase functions deploy <funkcije> --project-ref <ref> --use-api`.
+6. `supabase functions deploy <funkcije> --project-ref <ref> --use-api`. `verify_jwt` svake funkcije
+   CLI čita iz `supabase/config.toml`; `--no-verify-jwt` je u workflowu zabranjen gardom.
 7. Tek tada se ucitani deploy objavi (`api restoreSiteDeploy`), pa klijent i funkcije stizu
    zajedno.
 8. `post-deploy-smoke --require-build-info --expect-commit <sha> --strict-commit`: posluzeno je
-   bas ovo izdanje, a `repair-docx` i `create-checkout` bez tokena vracaju 401 (funkcija postoji).
+   bas ovo izdanje, `repair-docx` i `create-checkout` bez tokena vracaju 401 (funkcija postoji), a
+   `profile-rules` javlja istu verziju skupa pravila kao `build-info.json`.
 9. Samo nakon pada ili prekida izmedju Edge deploya i objave klijenta: `scripts/release-edge-rollback.mjs`
    procita commit zivog klijenta (`build-info.json`) i vrati funkcije na taj commit, jer deploy
    vise funkcija nije transakcija. Necitljiv commit je NE ZNAM i povrat ide rucno.
@@ -55,6 +64,14 @@ Approve.
 Workflow namjerno NE primjenjuje migracije na produkciju, ne
 mijenja tajne i ne dira Supabase ni Netlify postavke. Gard: `tests/release-workflow.test.ts`,
 mutacije u `tests/gate-mutations-release.test.ts`.
+
+Dokaz izdanja na produkciji vrijedi iako Netlify takav deploy označi kao `deploy-preview`: oznaka
+dolazi od uploada bez `--prod`, koji se tek zatim objavi. `[context.deploy-preview]` iz
+`netlify.toml` vrijedi samo kad gradi Netlify, a ovdje gradi runner uz
+`LEKTA_REQUIRE_RELEASE_PROOF=1`, i ta se mapa šalje s `--no-build`.
+
+Što provjera popisa ne vidi: funkciju koja je na produkciji bila stara već prije žive verzije
+klijenta. To pokazuje samo `npm run deploy-drift`, pa ga pokreni prije objave.
 
 Preostali rizik: `netlify-cli` i `supabase` se izvrsavaju uz token u vlasnikovu kontroliranom release workflowu
 (`docs/quality/dependency-decisions.md`). Verzije su prikovane.
@@ -86,7 +103,7 @@ to je ispravno, ne zaobilazi se.
 ## Pokretanje
 
 Actions, `release`, Run workflow: upisi SHA mastera. Popis funkcija i migracija ima zadane
-vrijednosti. Staging job ide odmah; produkcijski ceka odobrenje.
+vrijednosti; ako neka promijenjena funkcija nedostaje, prvi korak pada i imenuje je. Staging job ide odmah; produkcijski ceka odobrenje.
 
 ## Povrat
 
