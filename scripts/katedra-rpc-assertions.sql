@@ -433,6 +433,20 @@ select pg_temp.eq(public.katedra_pass_purchase_state('e0000000-0000-4000-8000-00
 select pg_temp.pada($$select pg_temp.brava('cs_smoke_e1')$$, '23514', 'ponovna kupnja: ponovljen stari dogadaj ne vraca bravu');
 select pg_temp.eq(pg_temp.brava('cs_smoke_e4'), 'cs_smoke_e4', 'ponovna kupnja: potrosen Pass prepusta projekt');
 select pg_temp.eq(pg_temp.pass_e1('cs_smoke_e4'), 'active', 'ponovna kupnja: dodatni Pass');
+-- Uplata koja drzi bravu, a Pass nikad ne nastane: svjeza drzi, vracena ili starija od 4 dana ne.
+reset role; savepoint bez_passa;
+delete from public.entitlements where order_id = 'cs_smoke_e4'; select pg_temp.kao('service_role');
+select pg_temp.pada($$select pg_temp.brava('cs_smoke_e7')$$, '23514', 'uplata bez Passa: svjeza drzi bravu');
+reset role; savepoint vracena;
+insert into public.katedra_pass_refunds (session_id, user_id, project_id, payment_intent_id, amount, currency, refund_id, status) values ('cs_smoke_e4', 'e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001', 'pi_smoke_e4', 2990, 'eur', 're_smoke_e4', 'pending');
+select pg_temp.kao('service_role');
+select pg_temp.pada($$select pg_temp.brava('cs_smoke_e7')$$, '23514', 'uplata bez Passa: povrat u tijeku jos drzi bravu');
+reset role; update public.katedra_pass_refunds set status = 'succeeded' where session_id = 'cs_smoke_e4'; select pg_temp.kao('service_role');
+select pg_temp.eq(pg_temp.brava('cs_smoke_e7'), 'cs_smoke_e7', 'uplata bez Passa: vracena otpusta bravu');
+reset role; rollback to savepoint vracena;
+update public.katedra_project_locks set updated_at = now() - interval '4 days 1 minute' where payment_id = 'cs_smoke_e4'; select pg_temp.kao('service_role');
+select pg_temp.eq(pg_temp.brava('cs_smoke_e7'), 'cs_smoke_e7', 'uplata bez Passa: nakon 4 dana otpusta bravu');
+reset role; rollback to savepoint bez_passa; select pg_temp.kao('service_role');
 -- Gasenje: po pi, po cs, ponovljeno, prije dodjele.
 select pg_temp.eq(public.katedra_bind_pass_payment('cs_smoke_e4', 'pi_smoke_e4') ->> 'status', 'bound', 'gasenje: veza oznaka');
 select pg_temp.eq(public.katedra_bind_pass_payment('cs_smoke_e4', 'pi_smoke_e4') ->> 'status', 'bound', 'gasenje: ponovljena veza');
@@ -447,6 +461,14 @@ select pg_temp.eq(pg_temp.pass_e1('cs_smoke_e5'), 'active', 'gasenje: veza jos n
 select pg_temp.eq(public.katedra_bind_pass_payment('cs_smoke_e5', 'pi_smoke_e5') ->> 'status', 'revoked', 'gasenje: vezanje dovrsava raniji povrat');
 select pg_temp.eq(public.katedra_revoke_pass('cs_smoke_e6', null, 'refund') ->> 'status', 'recorded', 'gasenje: sesija bez Passa');
 select pg_temp.eq(pg_temp.pass_e1('cs_smoke_e6'), 'refunded', 'gasenje: kasna dodjela nastaje ugasena');
+-- Dobiven spor: rucni postupak iz zaglavlja 0227 prezivi ponovljen dogadaj; samo status ga ne prezivi.
+reset role; update public.entitlements set status = 'active' where order_id = 'cs_smoke_e4'; select pg_temp.kao('service_role');
+select pg_temp.eq(public.katedra_bind_pass_payment('cs_smoke_e4', 'pi_smoke_e4') ->> 'status', 'revoked', 'dobiven spor: samo status nije dovoljan');
+reset role;
+delete from public.katedra_pass_revocations where payment_ref in ('cs_smoke_e4', 'pi_smoke_e4');
+update public.entitlements set status = 'active' where provider = 'stripe' and order_id = 'cs_smoke_e4';
+select pg_temp.kao('service_role');
+select pg_temp.eq(public.katedra_bind_pass_payment('cs_smoke_e4', 'pi_smoke_e4') ->> 'status', 'bound', 'dobiven spor: oba koraka vracaju Pass trajno');
 select pg_temp.pada($$select public.katedra_revoke_pass(null, null, 'refund')$$, '22023', 'gasenje: bez oznake');
 select pg_temp.pada($$select public.katedra_revoke_pass('cs_x', null, 'zelja')$$, '22023', 'gasenje: nepoznat razlog');
 

@@ -59,6 +59,7 @@ Napomene:
 ## Otvorena pitanja za vlasnika
 
 - Rok arhive naplate odlucen (najvise 1 godina od dogadaja, odluka vlasnika 2026-12-09). Otvoreno: tko i kada brise zapise kojima je `retain_until` prosao (0212 nema posao ciscenja), popis cuvanih zapisa i smije li `consent_text` ostati.
+- `katedra_pass_payments` i `katedra_pass_revocations` (0227) nose samo oznake uplate (`cs_`, `pi_`), bez korisnika, i `retain_until` od jedne godine. Ni njih ni arhivu po isteku jos ne brise nitko.
 - `webhook_events.raw_payload` nema FK na korisnika i moze sadrzavati osobne podatke; nije obuhvaceno.
 - Katedrine tablice iz raspona 0104 do 0199 s `user_id` i prefiksom iz koraka 3 koje ova migracija ne brise
   izricito srusit ce finalize (fail-closed) dok se ne dodaju u brisanje ili ne dobiju kaskadu.

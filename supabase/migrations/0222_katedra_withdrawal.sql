@@ -5,6 +5,8 @@
 -- Rezervacija: jedan zahtjev po (korisnik, referenca); najvise 3 u 10 minuta po korisniku (isti iznosi kao
 -- Katedrin lib/security/withdrawal-limit.js); najam 5 minuta, pa srusen zahtjev ne blokira korisnika trajno.
 
+set local lock_timeout = '5s';
+
 create table if not exists public.withdrawal_requests (
   id              uuid primary key default gen_random_uuid(),
   user_id         uuid not null references auth.users(id) on delete cascade,

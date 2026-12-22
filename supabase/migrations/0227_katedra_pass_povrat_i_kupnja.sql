@@ -6,23 +6,37 @@
 --   katedra_bind_pass_payment(cs, pi)          Katedra zove nakon dodjele: veza dviju oznaka
 --   katedra_revoke_pass(cs, pi, razlog)        gasi Pass po bilo kojoj od njih, idempotentno
 -- Povrat koji stigne PRIJE dodjele se pamti, pa se Pass upise vec ugasen (okidac na entitlements).
--- Gasi se samo puni povrat ili spor; djelomican povrat pozivatelj ne smije slati. Dobiveni spor vraca
--- vlasnik rucno.
+-- Gasi se samo puni povrat ili spor; djelomican povrat pozivatelj ne smije slati.
+-- DOBIVEN SPOR vraca vlasnik rucno, i to OBA koraka u jednoj transakciji. Bez brisanja zapisa o gasenju bi
+-- ponovljen dogadaj uplate (katedra_bind_pass_payment) Pass opet ugasio:
+--   delete from public.katedra_pass_revocations where payment_ref in ('<cs_...>', '<pi_...>');
+--   update public.entitlements set status = 'active' where provider = 'stripe' and order_id = '<cs_...>';
 --
 -- PONOVNA KUPNJA. lock_paid_project (0074) odbijao je svaku drugu uplatu za isti projekt, i kad je Pass
 -- istekao, vracen ili potrosen. Sada nova uplata preuzima zakljucavanje samo ako je Pass koji ga drzi
 -- zavrsen; tema, vrsta rada i proizvod moraju ostati isti. Dok Pass prethodne uplate tek nastaje ili
 -- vrijedi, druga uplata se i dalje odbija (i Katedra je vraca).
+-- UPLATA BEZ PASSA. Ako uplata uzme bravu, a Pass se nikad ne upise, brava bi zauvijek odbijala svaku novu
+-- kupnju. Zato je nova uplata smije preuzeti kad je ona vracena (0221) ili ugasena, ili nakon 4 dana: Stripe
+-- dogadaj ponavlja najvise 3 dana. Takvu uplatu vlasnik mora i sam naci (upit u opisu PR-a), jer je novac uzet.
+--
+-- ROK CUVANJA: retain_until od jedne godine, isti kao billing_retention_archive (0212). Kao ni ondje, brisanje
+-- po isteku jos ne provodi nitko; to je otvorena odluka vlasnika.
+
+-- Okidac na entitlements trazi kratko zakljucavanje; ako ga nema u 5 sekundi, migracija pada bez promjene.
+set local lock_timeout = '5s';
 
 create table if not exists public.katedra_pass_payments (
   session_id        text primary key check (session_id ~ '^cs_[A-Za-z0-9_]{1,250}$'),
   payment_intent_id text not null unique check (payment_intent_id ~ '^pi_[A-Za-z0-9_]{1,250}$'),
-  created_at        timestamptz not null default now()
+  created_at        timestamptz not null default now(),
+  retain_until      date not null default (now() + interval '1 year')::date
 );
 create table if not exists public.katedra_pass_revocations (
   payment_ref text primary key check (payment_ref ~ '^(cs|pi)_[A-Za-z0-9_]{1,250}$'),
   reason      text not null check (reason in ('refund', 'dispute')),
-  revoked_at  timestamptz not null default now()
+  revoked_at  timestamptz not null default now(),
+  retain_until date not null default (now() + interval '1 year')::date
 );
 alter table public.katedra_pass_payments enable row level security;
 alter table public.katedra_pass_revocations enable row level security;
@@ -231,11 +245,17 @@ begin
       raise exception 'Paid project lock snapshot does not match' using errcode = '23514';
     end if;
     if l.payment_id <> p_payment_id then
-      -- Preuzimanje samo kad je Pass prethodne uplate POSTOJAO i zavrsio, a nova uplata jos nije iskoristena
+      -- Preuzimanje samo kad je Pass prethodne uplate POSTOJAO i zavrsio (ili ta uplata vise ne moze
+      -- dobiti Pass), a nova uplata jos nije iskoristena
       -- (ponovljen stari dogadaj ne smije vratiti bravu na staru uplatu).
-      if not exists (
-           select 1 from public.entitlements e
-           where e.provider = 'stripe' and e.user_id = p_user_id and e.order_id = l.payment_id)
+      if not (exists (
+             select 1 from public.entitlements e
+             where e.provider = 'stripe' and e.user_id = p_user_id and e.order_id = l.payment_id)
+           or l.updated_at < now() - interval '4 days'
+           or exists (
+             select 1 from public.katedra_pass_refunds f where f.session_id = l.payment_id and f.status = 'succeeded')
+           or exists (
+             select 1 from public.katedra_pass_revocations r where r.payment_ref = l.payment_id))
          or exists (select 1 from public.entitlements e where e.provider = 'stripe' and e.order_id = p_payment_id)
          or public.katedra_pass_purchase_state(p_user_id, p_project_id) ->> 'status' = 'active' then
         raise exception 'Paid project lock snapshot does not match' using errcode = '23514';
