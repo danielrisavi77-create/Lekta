@@ -38,7 +38,7 @@ import { displayName } from '../catalog/display-names.mjs';
 import { attachSelectSearch } from './select-search';
 import { workTypesForSelection, defaultWorkTypeForProgram, languageForDefinition, isLanguageLocked, visibleProgramsForUnit, eligibleDefinitionsFor, resolveDefinition } from './work-selection';
 import { fieldValidationCardsHtml, fieldValidationText, studentValidation } from './profile-validation-view';
-import { renderProfileCard, requireStudyChoice, profileAction } from './profile-card';
+import { PRAVILA_SE_AZURIRAJU, renderProfileCard, requireStudyChoice, profileAction } from './profile-card';
 import { authIntroCopy, paywallCopy, tierMismatchCopy } from './billing-copy';
 import { procedureStatus, submissionGateHtml, type GateStatus } from './submission-gate-view';
 import { documentIssuesOf, splitIssues } from './readiness-scope';
@@ -793,6 +793,8 @@ function countUpOnReveal(container: any){const A=_animate();if(motionReduced()||
 // serveru bez backenda (npm run dev, Playwright). Gate je import.meta.env.DEV build
 // konstanta NAMJERNO: u produkcijskom buildu se grana tree-shakea pa heavy i
 // repair-map chunkovi NESTAJU iz dista (bundleSizeGuard to sada i dokazuje).
+// Profili cija pravila posluzitelj drzi iz druge objave: ishod je i dalje opca provjera, ali uz uputu sto uciniti.
+const _rulesOutdated=new Set<string>();
 let _rulesProviderMode: 'network'|'local'|null=null;
 function wireProfileRulesProvider(){
  const ep=String(productionConfig.profileRulesEndpoint||'');
@@ -803,6 +805,7 @@ function wireProfileRulesProvider(){
   // Bearer se salje SAMO ako sesija vec postoji; besplatni tok ne forsira prijavu.
   const token=await resolveAccessToken();
   const out=await fetchProfileRulesWithRetry({endpoint:ep},profileId,token);
+  if(out.kind==='unavailable'&&out.reason==='rules_version_mismatch')_rulesOutdated.add(profileId);else _rulesOutdated.delete(profileId);
   if(out.kind==='ok')return{kind:'ok',profile:out.record.profile as any,repairEntries:out.record.repairEntries,evidenceEntries:out.record.evidenceEntries};
   if(out.kind==='rate_limited')toast('Dosegnuta je dnevna granica dohvata pravila profila; analiza ide po općoj provjeri.');
   return{kind:'failed',reason:out.kind};
@@ -832,7 +835,7 @@ function currentProfile(){
  if(lightBaseline&&!override){base.note='Opća provjera za seminarski, projektni ili istraživački rad: oblikovanje i citiranje provjeravaju se prema općem hrvatskom akademskom baselineu, a opseg, struktura i sadržaj (npr. Sadržaj) ovise o silabusu i pisanoj uputi nastavnika. Nije fakultetski propis.';base.advisoryScope=uniqueStrings([...(base.advisoryScope||[]),'opseg, struktura i sadržaj ovise o silabusu i uputi nastavnika','oblikovanje i citiranje su opća preporuka, nije fakultetski propis']);}
  // Postena degradacija (odluka vlasnika 2026-08-23): kvar dohvata pravila NIKAD ne boduje
  // tiho po light stubu nego izricito prelazi na opcu provjeru, s vidljivom oznakom.
- if(_rulesFailed){base.rulesUnavailable=true;base.name+=' · opća provjera (pravila fakulteta nisu učitana)';base.note='Pravila fakultetskog profila trenutačno nisu dostupna (poslužitelj nije odgovorio), pa je primijenjena opća provjera. Rezultat NIJE prema pravilima fakulteta; pokušaj ponovno kako bi se analiza izvela po profilu fakulteta. '+base.note;}
+ if(_rulesFailed){base.rulesUnavailable=true;base.rulesOutdated=_rulesOutdated.has(_rawDefinition!.id);base.name+=' · opća provjera (pravila fakulteta nisu učitana)';base.note=(base.rulesOutdated?PRAVILA_SE_AZURIRAJU+' Do tada je':'Pravila fakultetskog profila trenutačno nisu dostupna (poslužitelj nije odgovorio), pa je')+' primijenjena opća provjera. Rezultat NIJE prema pravilima fakulteta; pokušaj ponovno kako bi se analiza izvela po profilu fakulteta. '+base.note;}
  base.selection={country:'Hrvatska',city:'Zagreb',institution:g.name,unit:u.name,program:$('#programSelect').value,department:department?.name||null,workType,workVariant:definition?.variantLabel||null,methodology:methodologyId==='none'?null:methodologyLabel(methodologyId),citationStyle:cit.label,mentorOverride:override,mentorNotes:$('#mentorNotes').value.trim()};base.readiness=profileReadiness(base);base.fingerprint=profileFingerprint(base);
  // SCOPE-01: razina dokaza (A-E) je DRUGA os od statusa pravila. Ide na kraj, nakon svih izmjena
  // biljeske (lightBaseline, _rulesFailed), da je nijedna grana ne pregazi. Kad pravila nisu
@@ -885,7 +888,7 @@ function renderAnalyzeSummary(p: any){syncLevelHint();
  el.innerHTML=renderProfileCard({
   naslov:displayName(sel.unit||sel.institution||''),studij:displayName(sel.program||''),vrsta:workTypeLabel(sel.workType),
   citiranje:citations.summary(sel.citationStyle),akademskaGodina:p.verifiedAt?academicYearFromDate(p.verifiedAt):null,
-  statusKey:p.statusKey,statusLabel:natpisStatusa(sm.label,p.statusKey,p.definitionId),conflict:profileConflict,needsStudy:needsStudy(),nesiguran:!!selectedDocx&&!confirmed(),pretpostavke:assumed(),pravilaNedostupna:!!p.rulesUnavailable,
+  statusKey:p.statusKey,statusLabel:natpisStatusa(sm.label,p.statusKey,p.definitionId),conflict:profileConflict,needsStudy:needsStudy(),nesiguran:!!selectedDocx&&!confirmed(),pretpostavke:assumed(),pravilaNedostupna:!!p.rulesUnavailable,pravilaSeAzuriraju:!!p.rulesOutdated,
  },escapeHtml);
 }
 // Intake gate sloj 2: pred-run potvrda za sumnjiv dokument (malo rijeci po docProps/app.xml).
@@ -1010,7 +1013,7 @@ async function startSpeculativeAnalysis(){
  _spec={key,promise,file,pct:0,msg:'',adopted:false};
  promise.catch(()=>{if(_spec.promise===promise&&!_spec.adopted)clearSpec()}); // cancel/greska: stvarni run ce gresku ponoviti korisniku
 }
-async function runAnalysis(){if(!selectedDocx||!checkStudy())return;if(!browserSupportsDocxAnalysis(selectedDocx)){const err=$('#dropError'),msg='Ovaj preglednik ne podržava čitanje datoteka potrebno za analizu. Ažuriraj preglednik ili otvori aplikaciju u novijem Chromeu, Safariju ili Firefoxu.';if(err){err.textContent=msg;err.classList.remove('hidden')}$('#dropzone')?.classList.add('has-error');toast(msg);return}if(_intake.file===selectedDocx&&_intake.promise){const _iv=_intake.verdict||await _intake.promise;if(!selectedDocx||_intake.file!==selectedDocx)return;if(_iv.kind==='reject'){toast(_iv.message);return}}await ensureRulesForCurrentSelection(currentDefinitionId,ensureProfileRules);const {id,p}=currentProfile(),settings=buildAnalysisSettings(id,p);if(p.rulesUnavailable)toast('Pravila fakulteta nisu učitana; analiza ide po općoj provjeri, ne po pravilima fakulteta.');if(assumed().faculty||needsProfileConfirmation(p.statusKey,confirmed())){renderAnalyzeSummary(p);$('#analyzeProfile')?.scrollIntoView({behavior:'smooth',block:'center'});toast('Potvrdi profil prije analize: provjeri fakultet i studij.');return}const _dgv=_intake.file===selectedDocx?_intake.verdict:null;if(_dgv&&_dgv.kind==='ok'&&_dgv.suspicious&&!_intake.confirmedSuspicious){renderDocGateConfirm(_dgv);$('#analyzeProfile')?.scrollIntoView({behavior:'smooth',block:'center'});toast('Provjeri je li učitan pravi rad prije analize.');return}const _specHit=!!(_spec.promise&&_spec.file===selectedDocx&&_spec.key===specKey(selectedDocx,settings));if(_specHit)_spec.adopted=true;else invalidateSpeculative();const token=++_analyzeToken,analyzeBtn=$('#analyzeBtn'),docxFile=selectedDocx;if(analyzeBtn)analyzeBtn.disabled=true;withViewTransition(()=>{renderView('analiza')});startLiveAnalysis(p);{const fn=$('#progressFileName');if(fn){fn.textContent=docxFile?.name||'';fn.title=docxFile?.name||''}}progress(0,'Pripremam paketnu analizu');_netProbe=startNetworkProbe();if(_specHit)progress(Math.max(_spec.pct||0,4),_spec.msg||'Analiza već radi u pozadini');$('#progressView')?.scrollIntoView({behavior:'smooth',block:'start'});void trackEvent('analysis_started',{profileStatus:p.statusKey||'generic',workType:settings.workType||''});try{
+async function runAnalysis(){if(!selectedDocx||!checkStudy())return;if(!browserSupportsDocxAnalysis(selectedDocx)){const err=$('#dropError'),msg='Ovaj preglednik ne podržava čitanje datoteka potrebno za analizu. Ažuriraj preglednik ili otvori aplikaciju u novijem Chromeu, Safariju ili Firefoxu.';if(err){err.textContent=msg;err.classList.remove('hidden')}$('#dropzone')?.classList.add('has-error');toast(msg);return}if(_intake.file===selectedDocx&&_intake.promise){const _iv=_intake.verdict||await _intake.promise;if(!selectedDocx||_intake.file!==selectedDocx)return;if(_iv.kind==='reject'){toast(_iv.message);return}}await ensureRulesForCurrentSelection(currentDefinitionId,ensureProfileRules);const {id,p}=currentProfile(),settings=buildAnalysisSettings(id,p);if(p.rulesUnavailable)toast(p.rulesOutdated?PRAVILA_SE_AZURIRAJU:'Pravila fakulteta nisu učitana; analiza ide po općoj provjeri, ne po pravilima fakulteta.');if(assumed().faculty||needsProfileConfirmation(p.statusKey,confirmed())){renderAnalyzeSummary(p);$('#analyzeProfile')?.scrollIntoView({behavior:'smooth',block:'center'});toast('Potvrdi profil prije analize: provjeri fakultet i studij.');return}const _dgv=_intake.file===selectedDocx?_intake.verdict:null;if(_dgv&&_dgv.kind==='ok'&&_dgv.suspicious&&!_intake.confirmedSuspicious){renderDocGateConfirm(_dgv);$('#analyzeProfile')?.scrollIntoView({behavior:'smooth',block:'center'});toast('Provjeri je li učitan pravi rad prije analize.');return}const _specHit=!!(_spec.promise&&_spec.file===selectedDocx&&_spec.key===specKey(selectedDocx,settings));if(_specHit)_spec.adopted=true;else invalidateSpeculative();const token=++_analyzeToken,analyzeBtn=$('#analyzeBtn'),docxFile=selectedDocx;if(analyzeBtn)analyzeBtn.disabled=true;withViewTransition(()=>{renderView('analiza')});startLiveAnalysis(p);{const fn=$('#progressFileName');if(fn){fn.textContent=docxFile?.name||'';fn.title=docxFile?.name||''}}progress(0,'Pripremam paketnu analizu');_netProbe=startNetworkProbe();if(_specHit)progress(Math.max(_spec.pct||0,4),_spec.msg||'Analiza već radi u pozadini');$('#progressView')?.scrollIntoView({behavior:'smooth',block:'start'});void trackEvent('analysis_started',{profileStatus:p.statusKey||'generic',workType:settings.workType||''});try{
  // Pomocne datoteke (PDF, metapodaci) NE smiju obarati glavnu analizu: neuspjeh se biljezi
  // kao stavka, a glavni .docx se svejedno analizira (F1).
  currentPdfAudit=selectedPdf?await safeAux(()=>analyzePdfFile(selectedPdf),'PDF preflight'):null;
