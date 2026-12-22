@@ -44,6 +44,19 @@ describe('carobnjak: zatecено ponasanje', () => {
     expect(pocetno.korak, 'pocetni korak').toBe('1');
     expect(pocetno.vidljivo, 'na pocetku je vidljiv samo carobnjak').toEqual(['wizardView']);
 
+    // Obrazac nema zadani fakultet: bez odabira se do provjere ne moze.
+    document.getElementById('stepToProfile')!.click();
+    document.getElementById('stepToAnalyze')!.click();
+    expect(stanje().korak, 'bez fakulteta nema koraka provjere').toBe('2');
+    document.getElementById('closeProfileSheet')!.click();
+    for (const [id, vrijednost] of [
+      ['institutionSelect', 'unizg'], ['unitSelect', 'fpzg'], ['programSelect', 'Diplomski studij Politologija'],
+    ]) {
+      const izbornik = document.getElementById(id) as HTMLSelectElement;
+      izbornik.value = vrijednost;
+      izbornik.dispatchEvent(new Event('change', { bubbles: true }));
+    }
+
     for (const [gumb, ocekivaniKorak] of OCEKIVANI_PRIJELAZI) {
       const el = document.getElementById(gumb) as HTMLElement | null;
       expect(el, `${gumb} mora postojati u stvarnoj stranici`).toBeTruthy();
