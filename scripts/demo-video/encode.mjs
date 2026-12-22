@@ -1,12 +1,13 @@
 // Enkodira demo u 3 kvalitete x (webm VP9+Opus, mp4 H264+AAC) iz frames/ + ambient zvuk.
 // Zvuk generira iz ambient.filter (ako ambient.wav ne postoji). Pokreni iz ovog direktorija:
 //   node encode.mjs
-// Trazi ffmpeg na PATH-u ili u env FFMPEG. Izlaz: demo-{720,1080,1440}.{webm,mp4} + demo-poster.jpg.
+// Trazi ffmpeg na PATH-u ili u env FFMPEG. Izlaz: demo-{720,1080,1440}.{webm,mp4} + demo-poster-<sha8>.webp.
 // Izlazi su u .gitignore; u repo ide samo izvor + gotov video u ../../public/assets/.
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { dirname, join } from 'node:path';
-import { statSync, existsSync } from 'node:fs';
+import { basename, dirname, join } from 'node:path';
+import { createHash } from 'node:crypto';
+import { existsSync, readFileSync, renameSync, statSync } from 'node:fs';
 
 const FF = process.env.FFMPEG || 'ffmpeg';
 const here = dirname(fileURLToPath(import.meta.url));
@@ -50,7 +51,11 @@ for (const q of Q) {
 }
 
 // 3) Poster iz sredine (kadar 870 = ~14.5s, KORAK 2 s karticama nalaza).
-const poster = join(here, 'demo-poster.jpg');
-run(['-y', '-v', 'error', '-i', join(here, 'frames', '00870.png'), '-vf', 'scale=1280:-2', '-q:v', '3', poster]);
-console.log(`demo-poster.jpg ${mb(poster)} MB`);
-console.log('ENCODE DONE -> kopiraj demo-*.{webm,mp4} + demo-poster.jpg u ../../public/assets/');
+// Mediji se posluzuju uz `immutable` (public/_headers), pa ime nosi sazetak sadrzaja: nova slika je nova
+// adresa. Gard: tests/public-media-names.test.ts.
+const privremeni = join(here, 'demo-poster.webp');
+run(['-y', '-v', 'error', '-i', join(here, 'frames', '00870.png'), '-vf', 'scale=1280:-2', '-c:v', 'libwebp', '-quality', '80', privremeni]);
+const poster = join(here, `demo-poster-${createHash('sha256').update(readFileSync(privremeni)).digest('hex').slice(0, 8)}.webp`);
+renameSync(privremeni, poster);
+console.log(`${basename(poster)} ${mb(poster)} MB`);
+console.log('ENCODE DONE -> kopiraj demo-*.{webm,mp4} + demo-poster-*.webp u ../../public/assets/ i upisi novo ime u saznaj-vise/index.html i generate-faculty-pages.mjs');

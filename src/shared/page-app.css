@@ -1018,6 +1018,8 @@ input[type="checkbox"]:focus-visible{outline:2px solid var(--scan,var(--brand));
 .ks-vc-list button:hover{background:rgba(237,231,220,.08);color:#E4573D}
 .ks-vc-list button.on{color:#E4573D;font-weight:700}
 @media(max-width:640px){.ks-vc-volbar{display:none}.ks-vctrl{gap:4px;padding:22px 8px 9px}.ks-vc-btn[data-vc=back],.ks-vc-btn[data-vc=fwd]{display:none}.ks-vc-mbtn{min-width:0;padding:7px 5px}}
+/* Traka je na uskom zaslonu bila sira od prozora, pa je gumb za cijeli zaslon ispao iz njega. */
+@media(max-width:400px){.ks-vc-time{display:none}}
 @media(prefers-reduced-motion:reduce){.ks-vctrl{transition:none}}
 /* "kreni ovdje" spot na dropzoni nakon video CTA (papirni kontekst, pa tamnija crvena) */
 .dropzone.ks-spot{position:relative;border-color:var(--red-deep);animation:ksSpotPulse 1.1s var(--ease) 2}
