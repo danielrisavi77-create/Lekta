@@ -159,6 +159,17 @@ function frontZones(paragraphs: readonly FrontParagraph[]): FrontZones {
     return -1;
   };
   const doubt = (from: number, to: number) => { for (let i = from; i < to; i++) if (isTitleLike(paragraphs[i])) uncertain.add(i); };
+  /** Stranicu naslova zatvara redak naslovnice (mjesto, godina, mentor): to je naslovnica, koliko god recenica imala. */
+  const closedByCoverLine = (heading: number): boolean => {
+    let line = -1;
+    for (let i = heading + 1; i < n && !paragraphs[i].pageStart && !endsPage(paragraphs[i - 1]); i++) {
+      if (startKind(paragraphs[i]) !== null) break;
+      if (paragraphs[i].text) line = i;
+    }
+    if (line < 0) return false;
+    const p = paragraphs[line];
+    return p.headingLevel == null && !isProse(p) && (isPlaceYear(p.text) || isCoverLine(p) || /^\p{Lu}[\p{L} -]{2,30}$/u.test(p.text.trim()));
+  };
   /**
    * Ima li naslov iza sebe tekst na istoj stranici: recenicu, a uz `body` vise nego sto stane na naslovnicu.
    * Bez njega na omedjenoj stranici nije poglavlje: naslov rada ispod recenice i engleski naslov na zasebnoj
@@ -166,6 +177,7 @@ function frontZones(paragraphs: readonly FrontParagraph[]): FrontZones {
    * tekst iza podnaslova, ali ne iza uvoda.
    */
   const hasText = (heading: number, own: boolean, body: boolean): boolean => {
+    if (body && closedByCoverLine(heading)) return false;
     let prose = 0;
     let words = 0;
     for (let i = heading + 1; i < n; i++) {
