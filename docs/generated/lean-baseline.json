@@ -1,15 +1,15 @@
 {
   "metrike": {
-    "knipDatoteke": 184,
-    "knipExporti": 191,
-    "knipTipovi": 342,
-    "knipOvisnosti": 8,
+    "knipDatoteke": 174,
+    "knipExporti": 182,
+    "knipTipovi": 339,
+    "knipOvisnosti": 7,
     "knipNenavedene": 0,
     "knipNerazrijesene": 0,
-    "jscpdDupliciraniRetci": 3534,
-    "jscpdKlonovi": 344
+    "jscpdDupliciraniRetci": 3446,
+    "jscpdKlonovi": 340
   },
-  "generatedAt": "2026-09-27T15:09:48.273Z",
-  "generatedFromCommit": "ee3479c7f4b8427d477f2247389e28298ca458eb",
+  "generatedAt": "2026-12-22T03:43:35.132Z",
+  "generatedFromCommit": "988549c2d08ed2c5c4ac927b5ad3c6b1058ff2a8",
   "generator": "npm run lean:report"
 }

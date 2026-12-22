@@ -9,7 +9,7 @@
  * Vrijednosti korisnika se tijekom ciscenja zamjenjuju jednim znakom, pa pravila ne mogu dirati
  * njegov tekst. Potpuno ispunjen predlozak prolazi netaknut (tests/citation-tools-golden.test.ts).
  */
-export const TEMPLATE_KEYS = [
+const TEMPLATE_KEYS = [
   'authors', 'authorsShort', 'year', 'title', 'container', 'editor', 'place', 'publisher', 'volume',
   'issue', 'pages', 'url', 'doi', 'doiUrl', 'link', 'accessed', 'institution', 'n',
 ];
