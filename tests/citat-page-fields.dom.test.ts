@@ -80,6 +80,14 @@ describe('citat.html: polja i podaci', () => {
     expect(lines.map((l: string) => l.slice(0, 7))).toEqual(['Anić, A', 'Anić, Z', 'Zakon o']);
   });
 
+  it('uvoz javlja da BibTeX zapis ne navodi sve autore', async () => {
+    $('#bulk-entries').innerHTML = ''; $('#bulk-input').value = '';
+    const bib = '@book{x, author={Horvat, Ivan and others}, title={Naslov}, year={2020}}';
+    Object.defineProperty($('#bulk-import'), 'files', { value: [new File([bib], 'a.bib')], configurable: true });
+    $('#bulk-import').dispatchEvent(new Event('change'));
+    await vi.waitFor(() => expect($('.bulk-card-rest')?.textContent).toBe('Datoteka ne navodi sve autore (piše „and others”). Dopuni popis prema izvoru.'));
+  });
+
   it('uvoz trazi provjeru autora za kojeg se ne zna je li osoba, a popis ide po zamjeni za autora', async () => {
     set('#f-faculty', 'pbf', 'change');
     $('#bulk-entries').innerHTML = ''; $('#bulk-input').value = '';

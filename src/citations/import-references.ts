@@ -19,6 +19,8 @@ export interface ImportedRef {
   source: 'bibtex' | 'ris' | 'csl';
   /** Autori za koje iz zapisa nije jasno jesu li osoba ili ustanova; korisnik ih mora provjeriti. */
   check: string[];
+  /** Popisi koje zapis sam oznacava skracenima ("and others"); citat bi inace izgledao potpun. */
+  incomplete?: Array<'autore' | 'urednike'>;
 }
 
 export type ImportFormat = 'bibtex' | 'ris' | 'csl' | 'auto';
@@ -241,7 +243,8 @@ const FOREIGN_BODY = /\b(?:organi[sz]ation|agency|institute|university|council|c
 const isLocalBody = (name: string) => /(?:^|\s)(?:banka|matica)(?=\s|$)/i.test(name) && /\s\p{Ll}{4}/u.test(name);
 const PARTICLE = String.raw`(?:(?:van|von|der|den|de|di|da|do|dos|das|du|del|della|la|le|el|al|ten|ter|zu|zum|bin|ibn)\s+|d['’])`;
 const WORD = String.raw`\p{Lu}[\p{L}'’-]*`;
-const LAST_FIRST = new RegExp(String.raw`^${PARTICLE}*${WORD}(?:\s+${PARTICLE}*${WORD})*,\s*\p{Lu}[\p{L}.'’-]*(?:\s+(?:${PARTICLE}*\p{Lu}[\p{L}.'’-]*|van|von|de|da|di|der|den))*$`, 'u');
+// Cestice bez rijeci iza sebe smiju stajati samo na kraju: inace se "de B" cita na dva nacina, eksponencijalno.
+const LAST_FIRST = new RegExp(String.raw`^${PARTICLE}*${WORD}(?:\s+${PARTICLE}*${WORD})*,\s*\p{Lu}[\p{L}.'’-]*(?:\s+${PARTICLE}*\p{Lu}[\p{L}.'’-]*)*(?:\s+(?:van|von|de|da|di|der|den))*$`, 'u');
 const FIRST_LAST = new RegExp(String.raw`^(?:${WORD}\.?\s+)+${PARTICLE}*${WORD}$`, 'u');
 const LAST_INITIALS = new RegExp(String.raw`^(${PARTICLE}*${WORD}(?:\s+${PARTICLE}*${WORD})*)\s+((?:\p{Lu}\.?[\s-]?){1,3})$`, 'u');
 
@@ -257,8 +260,10 @@ function looseName(raw: string, check: string[]): string {
 }
 
 /** Sadrzaj dvostrukih zagrada: ustanova, osim kad je ocito popis osoba ("Horvat, Ivan and Anić, Ana"). */
-function bracedNames(raw: string, check: string[]): string {
-  const name = raw.replace(/\s+/g, ' ').trim().replace(/\s+and\s+others$/i, ''); // "and others" je "i dr."
+function bracedNames(raw: string, check: string[], onOthers: () => void): string {
+  const full = raw.replace(/\s+/g, ' ').trim();
+  const name = full.replace(/\s+and\s+others$/i, ''); // "and others" je "i dr."
+  if (name !== full) onOthers();
   if (FOREIGN_BODY.test(name)) return institution(name);
   const people = name.split(/\s+and\s+/i);
   const inverted = people.filter((p) => LAST_FIRST.test(p)).length;
@@ -273,7 +278,7 @@ function bracedNames(raw: string, check: string[]): string {
 
 /** BibTeX imena: " and " dijeli samo izvan zagrada, a "{Naziv}" u cjelini je ustanova. Radi nad
  *  sirovom vrijednosti jer decodeLatex skida zagrade zajedno s tom oznakom. */
-function bibtexNames(raw: string, check: string[]): string {
+function bibtexNames(raw: string, check: string[], onOthers: () => void): string {
   const names: string[] = [];
   let depth = 0;
   let from = 0;
@@ -286,12 +291,12 @@ function bibtexNames(raw: string, check: string[]): string {
     if (sep) { from = i + sep[0].length; i = from - 1; }
   }
   return joinNames(names.map((name) => {
-    if (/^others$/i.test(name)) return '';
-    return name.startsWith('{') && readBraced(name, 0)[1] === name.length ? bracedNames(decodeLatex(name), check) : decodeLatex(name);
+    if (/^\{?others\}?$/i.test(name)) { onOthers(); return ''; }
+    return name.startsWith('{') && readBraced(name, 0)[1] === name.length ? bracedNames(decodeLatex(name), check, onOthers) : decodeLatex(name);
   }));
 }
 
-function parseBibtexFields(body: string, check: string[]): Record<string, string> {
+function parseBibtexFields(body: string, check: string[], incomplete: Set<'autore' | 'urednike'>): Record<string, string> {
   const out: Record<string, string> = {};
   let i = 0;
   const n = body.length;
@@ -315,7 +320,7 @@ function parseBibtexFields(body: string, check: string[]): Record<string, string
       value = (m ? m[0] : '').trim();
       j += (m ? m[0].length : 0);
     }
-    if (name) out[name] = name === 'author' || name === 'editor' ? bibtexNames(value, name === 'author' ? check : []) : decodeLatex(value);
+    if (name) out[name] = name === 'author' || name === 'editor' ? bibtexNames(value, name === 'author' ? check : [], () => incomplete.add(name === 'author' ? 'autore' : 'urednike')) : decodeLatex(value);
     // Preskoci do iza sljedeceg zareza.
     const comma = body.indexOf(',', j);
     i = comma < 0 ? n : comma + 1;
@@ -359,7 +364,9 @@ function parseBibtex(text: string): ImportedRef[] {
     const firstComma = body.indexOf(',');
     if (firstComma < 0) continue;
     const check: string[] = [];
-    const ref = mapBibtex(entryType, parseBibtexFields(body.slice(firstComma + 1), check), check);
+    const incomplete = new Set<'autore' | 'urednike'>();
+    const ref = mapBibtex(entryType, parseBibtexFields(body.slice(firstComma + 1), check, incomplete), check);
+    if (incomplete.size) ref.incomplete = [...incomplete];
     if (Object.keys(ref.fields).length > 0) out.push(ref);
     re.lastIndex = re.lastIndex - 1 + body.length + 2; // preskoci preko procitanog tijela
   }

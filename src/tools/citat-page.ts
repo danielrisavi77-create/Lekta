@@ -388,6 +388,7 @@ async function importReferencesFromFile(file: File): Promise<void> {
     Object.keys(ref.fields).forEach((k) => { values[k] = (ref.fields as any)[k]; });
     renderBulkCard(fields, values);
     if (ref.check.length) addCardWarning(card, `Provjeri autora: ${ref.check.map((n) => `„${n}”`).join(', ')}. Iz datoteke nije jasno je li osoba ili ustanova.`);
+    if (ref.incomplete) addCardWarning(card, `Datoteka ne navodi sve ${ref.incomplete.join(' ni ')} (piše „and others”). Dopuni popis prema izvoru.`);
   });
   reattachManualCards(box, kept, refs.length);
   updateBulkTabCount();
