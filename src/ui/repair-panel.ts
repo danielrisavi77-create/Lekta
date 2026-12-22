@@ -8,6 +8,8 @@ import type { FixerId } from '../repair/apply-fixers';
 import { bindRepairWorkflow, type RepairWorkflowBinding } from './repair-workflow-binding';
 import { verifiedOutcomeFrom, type VerifiedRepairOutcome } from '../repair/repair-outcome-verified';
 import { repairOutcomeHtml } from './results/repair-outcome-view';
+import { isIgnoredRepair } from './results/ignored-repair';
+import { imaSluzbenaPravila } from './official-score';
 import type { ApplyFixersResult } from '../repair/apply-fixers';
 import type { HeadingCandidate, HeadingStructureWarning } from '../analysis/heading-structure';
 import type { HeadingNumberingPlan } from '../analysis/heading-numbering';
@@ -524,7 +526,7 @@ export function buildRepairItemList(items: readonly RepairableItem[], copy: Repa
     li.className = 'lekta-repair-panel__item';
     li.dataset.ruleId = item.ruleId;
     const badgeText = item.recommended ? 'Preporučeno' : isViolated ? 'Možemo ovo popraviti umjesto tebe' : 'Uskladi s profilom';
-    li.innerHTML = `<label><input type="checkbox" ${selectedByDefault(item) ? 'checked' : ''} data-idx="${idx}" /><span>${escapeHtml(item.label)}</span></label><span class="lekta-repair-panel__badge">${badgeText}</span>`;
+    li.innerHTML = `<label><input type="checkbox" ${selectedByDefault(item) && !isIgnoredRepair(item) ? 'checked' : ''} data-idx="${idx}" /><span>${escapeHtml(item.label)}</span></label><span class="lekta-repair-panel__badge">${badgeText}</span>`;
     list.appendChild(li);
   });
   return list;
@@ -1907,7 +1909,10 @@ async function renderRecheck(
     el.appendChild(note);
     return { unavailable: true, regressions: 0, outcome: null, verified: null };
   }
-  const box = buildBeforeAfter(before, after);
+  // Bez sluzbenih bodovanih pravila ocjena se ne prikazuje nigdje, pa ni kao "prije i poslije".
+  const box = imaSluzbenaPravila(ctx.opportunityContext?.profileId)
+    ? buildBeforeAfter(before, after)
+    : buildBeforeAfter({ ...before, score: null }, after);
   // Ustajalo TOC polje nije steta: Word ga regenerira pri otvaranju. Z36: ni predlozak zapisa koji je
   // umetnuo isti popravak; on postaje kratka stavka za popunu (splitTemplateFillRegressions).
   const split = splitTemplateFillRegressions(before.checks && after.checks

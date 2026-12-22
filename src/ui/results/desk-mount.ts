@@ -27,6 +27,8 @@ export interface DeskDocument {
 export interface DeskMountOptions {
   readonly items: readonly DeskItem<VisualFindingModel>[];
   readonly repairAvailable: boolean;
+  /** Stoji li iza nalaza provjereno pravilo; bez njega pogreska nije "Kritično" nego provjera. */
+  readonly authoritative?: boolean;
   readonly esc: (v: string) => string;
   readonly mountDocument: (host: HTMLElement, signal: AbortSignal) => Promise<DeskDocument | null>;
   /** HTML plana ispravaka; bez njega stol nema drugi nacin rada i gumb se ne nudi. */
@@ -111,7 +113,7 @@ export function mountDesk(section: HTMLElement, o: DeskMountOptions): DeskHandle
   let prikaz: 'waiting' | 'loading' | 'ready' | 'error' = 'waiting';
   const odveziMete: Array<() => void> = [];
 
-  section.innerHTML = deskHtml(o.items[index] ?? null, deskNav(o.items.length, index), o.repairAvailable, o.esc, o.items, !!o.planHtml);
+  section.innerHTML = deskHtml(o.items[index] ?? null, deskNav(o.items.length, index), o.repairAvailable, o.esc, o.items, !!o.planHtml, o.authoritative);
 
   const nacrtajPlocu = (): void => {
     const stara = section.querySelector<HTMLElement>('[data-desk-pane]');
@@ -119,7 +121,7 @@ export function mountDesk(section: HTMLElement, o: DeskMountOptions): DeskHandle
     const nova = section.ownerDocument.createElement('div');
     nova.innerHTML = nacin === 'plan' && o.planHtml
       ? deskPlanPaneHtml(o.planHtml)
-      : deskPaneHtml(o.items[index] ?? null, deskNav(o.items.length, index), o.repairAvailable, o.esc, o.items, !!o.planHtml);
+      : deskPaneHtml(o.items[index] ?? null, deskNav(o.items.length, index), o.repairAvailable, o.esc, o.items, !!o.planHtml, o.authoritative);
     const zamjena = nova.firstElementChild;
     if (zamjena) stara.replaceWith(zamjena);
   };

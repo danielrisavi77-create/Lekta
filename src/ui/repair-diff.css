@@ -1,6 +1,10 @@
 /* "Sto je popravljeno": popis promjena + faksimil prije/poslije. Lazy chunk (uz repair-diff.ts). */
 
-.modal--diff { max-width: min(1180px, 96vw); width: 100%; }
+.modal--diff { max-width: 1180px; width: 100%; }
+/* Bez ovoga mrezni stupac raste do sadrzaja, pa na 390 px dijalog dodiruje desni rub zaslona. */
+#repairDiff { grid-template-columns: minmax(0, 1fr); }
+/* Zatvaranje nosi rijec, ne ikonu, pa ne smije dobiti kvadrat od 35 px iz `.modal-close`. */
+.modal--diff .modal-close { display: inline-flex; align-items: center; width: auto; height: auto; min-height: 44px; }
 
 /* Oblikovne promjene (cijeli dokument) */
 .lekta-diff-formatting { margin: 0 0 14px; }

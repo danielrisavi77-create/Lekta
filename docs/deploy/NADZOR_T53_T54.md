@@ -47,13 +47,13 @@ pokrenuti provjeru ni citanje brojki.
 
 ## B. Brojanje posjeta
 
-Redoslijed je bitan: prvo pravni tekst, pa ID. Obrnuto build namjerno pada.
+Build namjerno pada ako je ID postavljen, a pravni tekst ne imenuje Umami.
 
 1. **umami.is** > Get started > plan **Hobby**. Pri otvaranju odaberi regiju **EU** (poslije se ne mijenja
    sama). Karticu ne upisuj i ne prelazi na Pro.
 2. Settings > Websites > **Add website**: ime `Lekta`, domena `lekta.hr`. Prepisi **Website ID** (javan je).
 3. Procitaj i prihvati ugovor o obradi podataka: `https://umami.is/dpa`.
-4. Odobri pravni tekst ispod; ulazi u `src/legal/legal-content.ts` zasebnim PR-om.
+4. Pravni tekst je odobren i unesen (nize).
 5. GitHub > Settings > Environments > **production** > Environment variables: `WEB_ANALYTICS_ID` =
    Website ID. Ne dodaj je u `staging`.
 6. Objavi klijent kroz release workflow i otvori lekta.hr; posjet se vidi u Umamiju za minutu.
@@ -64,23 +64,9 @@ Trosak: 0 EUR. Website ID je javan, pa netko moze slati lazne posjete. Tada se k
 100 000 dogadjaja mjesecno brojanje staje do iduceg mjeseca. Racun ne moze nastati dok je plan Hobby;
 na planu Pro prekoracenje se naplacuje.
 
-### Prijedlog pravnog teksta (nije unesen)
+### Pravni tekst (unesen)
 
-Kolacici, odjeljak 3, novi prvi odlomak:
-
-> Posjete stranicama brojimo bez kolačića i bez spremanja ičega na tvoj uređaj. Pri otvaranju
-> stranice Lekta šalje servisu Umami (Umami Software, Inc., podaci u EU regiji) adresu stranice bez
-> osobnih dijelova, domenu s koje dolaziš i oznaku kampanje ako je ima. Naziv i sadržaj rada, e-mail i
-> račun ne šalju se. Umami pritom, kao i svaki poslužitelj, prima IP adresu i vrstu preglednika i iz
-> njih računa oznaku koja se mijenja svaki dan. Brojanje se ne izvodi ako je u pregledniku uključen
-> Do Not Track ili Global Privacy Control.
-
-Privatnost, uz popis izvrsitelja obrade:
-
-> Umami Software, Inc.: zbirna statistika posjeta. Pravna osnova je legitimni interes (razumjeti
-> koliko se stranica koristi). Podaci se čuvaju do 6 mjeseci. Prigovor možeš poslati na našu
-> kontaktnu adresu ili uključiti Do Not Track.
-
-Usto uskladi: naslov odjeljka 3 ("Analitika samo uz privolu" vrijedi samo za dogadjaje koristenja),
-meta opis stranice o kolacicima i datum izmjene. Prije objave provjeri pravni naziv tvrtke u DPA-u i
-sprema li Umami IP adresu; to ovdje nije potvrdjeno.
+Vlasnik ga je odobrio 22. 12. 2026. Nalazi se u `src/legal/legal-content.ts`: Kolacici, odjeljak 3, te
+Privatnost, odjeljci 5 i 7. Izvor za tvrdnje: `umami.is/dpa` i `umami.is/privacy`, procitano istog dana.
+Umami ne sprema IP adresu u statistiku, ali se ona moze naci u operativnim i sigurnosnim zapisima.
+`TERMS_VERSION` nije podignut jer se uvjeti i privole nisu promijenili.

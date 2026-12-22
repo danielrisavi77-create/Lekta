@@ -241,6 +241,8 @@ jobs:
           LEKTA_SITE_ORIGIN: ${{ vars.SITE_ORIGIN }}
           VITE_LEKTA_ENV: production
           VITE_TURNSTILE_SITE_KEY: ${{ vars.TURNSTILE_SITE_KEY }}
+          # T53: javni ID brojaca posjeta. Prazno = brojac se ne ugradjuje.
+          LEKTA_WEB_ANALYTICS_ID: ${{ vars.WEB_ANALYTICS_ID }}
         run: node scripts/build-production.mjs
 
       - name: Migracije primijenjene na cilju
