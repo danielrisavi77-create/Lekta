@@ -1,0 +1,127 @@
+[
+  {
+    "raw": "Zakon o radu, Narodne novine, 93/14, 127/17, 98/19.",
+    "type": "propis",
+    "fields": {
+      "title": "Zakon o radu",
+      "container": "Narodne novine",
+      "issue": "93/14"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Zakon o radu. Narodne novine, 93/14.",
+    "type": "propis",
+    "fields": {
+      "title": "Zakon o radu",
+      "container": "Narodne novine",
+      "issue": "93/14"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Ivić, I. (2020). Naslov knjige. Zagreb: Izdavač.",
+    "type": "knjiga",
+    "fields": {
+      "year": "2020",
+      "authors": "Ivić, I.",
+      "title": "Naslov knjige",
+      "place": "Zagreb",
+      "publisher": "Izdavač"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Horvat, A. (2019). Naslov članka. Časopis, 28(3), 45-67.",
+    "type": "clanak",
+    "fields": {
+      "year": "2019",
+      "authors": "Horvat, A.",
+      "title": "Naslov članka",
+      "container": "Časopis",
+      "volume": "28",
+      "issue": "3",
+      "pages": "45-67"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Kovač, M. (2021). Naslov poglavlja. U: A. Urednik (ur.), Naslov zbornika (str. 33-50). Zagreb: Naklada.",
+    "type": "poglavlje",
+    "fields": {
+      "year": "2021",
+      "authors": "Kovač, M.",
+      "title": "Naslov poglavlja",
+      "editor": "A. Urednik",
+      "pages": "33-50",
+      "container": "Naslov zbornika",
+      "place": "Zagreb",
+      "publisher": "Naklada"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Ivić, I. (2022). Naslov stranice. https://primjer.hr/a (pristupljeno 3. 7. 2026.)",
+    "type": "mrezni",
+    "fields": {
+      "url": "https://primjer.hr/a",
+      "year": "2022",
+      "authors": "Ivić, I.",
+      "title": "Naslov stranice"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Ivić, I. (2018). Naslov rada (diplomski rad). Zagreb: Fakultet političkih znanosti.",
+    "type": "zavrsni",
+    "fields": {
+      "year": "2018",
+      "authors": "Ivić, I.",
+      "title": "Naslov rada (diplomski rad)",
+      "institution": "Zagreb, Fakultet političkih znanosti"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Horvat A, Ivić I. Naslov članka. Lijec Vjesn. 2019;141(3):45-52.",
+    "type": "clanak",
+    "fields": {
+      "authors": "Horvat, A.; Ivić, I.",
+      "year": "2019",
+      "volume": "141",
+      "issue": "3",
+      "pages": "45-52",
+      "title": "Naslov članka",
+      "container": "Lijec Vjesn"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "A. Horvat and I. Ivić, \"Naslov rada,\" IEEE Trans. Test, vol. 5, no. 2, pp. 10-20, 2019.",
+    "type": "clanak",
+    "fields": {
+      "title": "Naslov rada",
+      "authors": "Horvat, A.; Ivić, I.",
+      "year": "2019",
+      "volume": "5",
+      "issue": "2",
+      "pages": "10-20",
+      "container": "IEEE Trans. Test"
+    },
+    "lowConfidence": false
+  },
+  {
+    "raw": "Horvat, Ana. \"Naslov članka.\" Časopis 12, no. 3 (2019): 45-67.",
+    "type": "clanak",
+    "fields": {
+      "year": "2019",
+      "title": "Naslov članka",
+      "authors": "Horvat, Ana",
+      "container": "Časopis",
+      "volume": "12",
+      "issue": "3",
+      "pages": "45-67"
+    },
+    "lowConfidence": false
+  }
+]
