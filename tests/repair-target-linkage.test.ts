@@ -245,7 +245,8 @@ describe('stavka popravka imenuje provjeru koju popravlja', () => {
   });
 
   it('MUTANT: ciscenje bez izuzetih naslova dira sazetak', async () => {
-    const doc = '<w:body><w:p><w:pPr><w:pStyle w:val="Heading1"/><w:jc w:val="center"/></w:pPr><w:r><w:t>Sažetak</w:t></w:r></w:p></w:body>';
+    // Ispred sazetka stoji poglavlje: sazetak na pocetku dokumenta stiti vec granica naslovnice.
+    const doc = '<w:body><w:p><w:pPr><w:pStyle w:val="Heading1"/></w:pPr><w:r><w:t>1. Uvod</w:t></w:r></w:p><w:p><w:pPr><w:pStyle w:val="Heading1"/><w:jc w:val="center"/></w:pPr><w:r><w:t>Sažetak</w:t></w:r></w:p></w:body>';
     const out = await withMutants([{
       relative: 'src/repair/xml-patch.ts', mutate: (s) => once(s, ' || isFrontMatterHeading(p.text)) continue;', ') continue;'),
     }], (mod) => mod.clearDirectHeadingAlignment(doc, LEFT_STYLES, [1]).xml);

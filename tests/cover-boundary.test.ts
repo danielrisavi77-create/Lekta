@@ -321,8 +321,9 @@ describe('pocetak rada', () => {
     ['redak naslovnice bez prijeloma', 'return coverEvidence(paragraphs.slice(0, mark)).last >= 0 || coverEvidence(own).last >= 0;', 'return true;', [row(1, 'OKVIR', { ...h, numbered: true }), row(2, 'Kratko.'), row(3, 'ANALIZA', { ...h, numbered: true }), row(4, BODY)]],
     ['tekst poglavlja na prvoj stranici', 'prose.length >= MAX_COVER_PROSE || ', '', [row(1, '1. OKVIR', h), ...[2, 3, 4, 5].map((i) => row(i, 'Ovo je jedna kratka recenica.', { pageEnd: i === 5 })), row(6, 'OKVIR', h)]],
     ['duljina recenica na prvoj stranici', '0) > MAX_COVER_WORDS', '0) > 9999', [row(1, '1. OKVIR', h), row(2, LONG, { pageEnd: true }), row(3, 'OKVIR', h)]],
-    ['sazetak ispred naslova rada', 'if (!ambiguous && !titled && before.last < 0)', 'if (false)', [row(1, 'Sažetak', h), row(2, 'Kratko.'), row(3, 'NASLOV', h), row(4, BODY), row(5, '1. UVOD', h)]],
-    ['sazetak iza naslova rada', 'if (!ambiguous && !titled && before.last < 0)', 'if (!ambiguous)', [row(1, 'NASLOV', h), row(2, 'Sažetak', h), row(3, BODY), row(4, 'OKVIR', h), row(5, BODY)]],
+    ['sazetak ispred naslova rada', 'if (!ambiguous && !titled && before.last < 0 && ', 'if (false && ', [row(1, 'Sažetak', h), row(2, 'Kratko.'), row(3, 'NASLOV', h), row(4, BODY), row(5, '1. UVOD', h)]],
+    ['sazetak iza naslova rada', 'if (!ambiguous && !titled && before.last < 0 && ', 'if (!ambiguous && ', [row(1, 'NASLOV', h), row(2, 'Sažetak', h), row(3, BODY), row(4, 'OKVIR', h), row(5, BODY)]],
+    ['naslov i autor kao obicni reci ispred sazetka', ' && paragraphs.slice(0, mark).filter((p) => p.text).length <= 1', '', [row(1, 'Ustavno sudovanje'), row(2, 'Ana Primjer'), row(3, 'Sažetak', h), row(4, BODY), row(5, 'OKVIR', h), row(6, BODY)]],
     ['poglavlje iza nesigurnog naslova na istoj stranici', 'else if (end < firstPageEnd)', 'else if (false)', [row(1, 'Fakultet'), row(2, '1. SVJETSKI RAT', h), row(3, 'Zagreb'), row(4, 'OKVIR', h), row(5, BODY)]],
     ['abstract na stranici ispred naslovnice', "startKind(p) !== 'section' && hasText(", 'hasText(', [row(1, 'Sažetak', h), row(2, BODY, { pageEnd: true }), row(3, 'Abstract', h), row(4, BODY, { pageEnd: true }), ...COVER.map((p) => ({ ...p, index: p.index + 4 })), row(8, '1. UVOD', { ...h, pageStart: true })]],
   ])('MUTANT: %s', async (_name, from, to, paragraphs) => {

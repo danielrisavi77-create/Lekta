@@ -208,8 +208,9 @@ function frontZones(paragraphs: readonly FrontParagraph[]): FrontZones {
     const titled = before.placeYear >= 0 || next(0, isTitleLike, mark) >= 0;
     if (markKind === 'section') {
       ambiguous = after.last >= 0;
-      if (!ambiguous && !titled && before.last < 0) {
+      if (!ambiguous && !titled && before.last < 0 && paragraphs.slice(0, mark).filter((p) => p.text).length <= 1) {
         // Sazetak ispred naslovnice: naslov rada tek slijedi, a prvi naslov iza sazetka moze biti upravo on.
+        // Vise redaka ispred sazetka vec jest naslovnica (naslov, autor), iako nije oblikovan kao naslov.
         ambiguous = true;
         const heading = next(mark + 1, (p) => isTitleLike(p) && startKind(p) === null, end);
         if (heading >= 0) end = heading + 1;
