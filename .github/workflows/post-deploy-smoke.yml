@@ -56,6 +56,14 @@ jobs:
           # brzo dovela do toga da se ovaj workflow ignorira.
           if [ "$code" = "2" ]; then
             echo "::warning::post-deploy-smoke neuvjerljiv (runner nije dosao do produkcije), ne tvrdi se nista o ispravnosti."
+            echo "neuvjerljivo=1" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           exit $code
+
+      # Run je i tada zelen, pa bi ga dojava vlasniku (ops-alarm.yml) procitala kao oporavak. Ime
+      # koraka je ugovor sa scripts/ops-alarm.mjs: izveden korak = ishod se ne racuna.
+      - name: Neuvjerljiv ishod
+        if: steps.smoke.outputs.neuvjerljivo == '1'
+        run: echo "Runner nije dosao do produkcije; ovaj run nije dokaz ispravnosti."
+

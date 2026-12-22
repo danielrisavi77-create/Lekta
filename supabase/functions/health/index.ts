@@ -13,6 +13,12 @@
 //   - odgovor nosi verziju i commit, pa se iz ispada moze odmah reci sto je bilo deployano;
 //   - kad ovisnost padne, HTTP status je 503, jer 200 uz `status: 'degraded'` u tijelu vecina
 //     monitora ne gleda i ispad bi opet prosao neopazeno.
+//
+// `?ops=1` (T54) uz to vraca brojke za dojavu vlasniku. Trazi `Authorization: Bearer
+// <OPS_STATUS_TOKEN>`; bez postavljene ili uz prekratku tajnu uvijek je 401 i baza se ne dira.
+// Javni odgovor bez tog parametra je nepromijenjen.
+import { isCronAuthorized } from '../_shared/cron-auth.ts';
+import { readOpsStatus, type OpsStatus } from '../_shared/ops-status.ts';
 
 const CORS = {
   'Access-Control-Allow-Origin': '*',
@@ -24,6 +30,10 @@ const ANON_KEY = Deno.env.get('SUPABASE_ANON_KEY') ?? '';
 /** Postavlja ih deploy; prazno znaci "nepoznato", nikad izmisljena vrijednost. */
 const RELEASE = Deno.env.get('LEKTA_RELEASE') ?? '';
 const COMMIT = Deno.env.get('LEKTA_COMMIT') ?? '';
+
+/** Tajna kraca od 32 znaka vrijedi kao nepostavljena (fail-closed). */
+const OPS_TOKEN = Deno.env.get('OPS_STATUS_TOKEN') ?? '';
+const OPS_TOKEN_MIN = 32;
 
 /** Kratak timeout: health koji visi je jednako beskoristan kao health koji uvijek kaze ok. */
 const DEP_TIMEOUT_MS = 3000;
@@ -63,6 +73,21 @@ async function checkDatabase(): Promise<DepResult> {
   }
 }
 
+/** Klijent sa service role kljucem nastaje samo ovdje, nakon provjere tajne; javni put ga nema. */
+async function opsStatus(): Promise<OpsStatus | null> {
+  try {
+    const { createClient } = await import('npm:@supabase/supabase-js@2.110.2');
+    const admin = createClient(SUPABASE_URL, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY') ?? '', { auth: { persistSession: false } });
+    return await readOpsStatus(admin, {
+      freeMode: Deno.env.get('REPAIR_FREE_MODE') === 'true',
+      freeTotalCap: Deno.env.get('REPAIR_FREE_TOTAL_DAILY_CAP'),
+    }, Date.now());
+  } catch (e) {
+    console.error('[health] ops', e);
+    return null;
+  }
+}
+
 Deno.serve(async (req: Request) => {
   if (req.method === 'OPTIONS') return new Response('ok', { headers: CORS });
 
@@ -70,6 +95,14 @@ Deno.serve(async (req: Request) => {
     return new Response(JSON.stringify({ status: 'error', error: 'method_not_allowed' }), {
       status: 405,
       headers: { ...CORS, 'content-type': 'application/json', allow: 'GET, HEAD, OPTIONS' },
+    });
+  }
+
+  const wantsOps = new URL(req.url).searchParams.get('ops') === '1';
+  if (wantsOps && !isCronAuthorized(req, OPS_TOKEN.length >= OPS_TOKEN_MIN ? OPS_TOKEN : '')) {
+    return new Response(JSON.stringify({ status: 'error', error: 'unauthorized' }), {
+      status: 401,
+      headers: { ...CORS, 'content-type': 'application/json', 'cache-control': 'no-store' },
     });
   }
 
@@ -83,6 +116,7 @@ Deno.serve(async (req: Request) => {
     commit: COMMIT || null,
     dependencies: { database },
     time: new Date().toISOString(),
+    ...(wantsOps ? { ops: healthy ? await opsStatus() : null } : {}),
   };
 
   return new Response(JSON.stringify(body), {

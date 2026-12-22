@@ -169,7 +169,11 @@
       "requiredSecrets": [
         "LEKTA_COMMIT",
         "LEKTA_RELEASE",
+        "OPS_STATUS_TOKEN",
+        "REPAIR_FREE_MODE",
+        "REPAIR_FREE_TOTAL_DAILY_CAP",
         "SUPABASE_ANON_KEY",
+        "SUPABASE_SERVICE_ROLE_KEY",
         "SUPABASE_URL"
       ],
       "domain": "operacije",
@@ -463,7 +467,7 @@
       "reason": null
     }
   ],
-  "generatedAt": "2026-12-09T03:06:55.714Z",
-  "generatedFromCommit": "eb757c797d2851051b7fed5b64d4c61718243ab2",
+  "generatedAt": "2026-12-22T02:52:21.616Z",
+  "generatedFromCommit": "8f77c4736025d2703f366e2a3095ab5b60fc9b8c",
   "generator": "npm run deploy-manifest"
 }

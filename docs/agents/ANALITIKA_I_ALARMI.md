@@ -1,12 +1,36 @@
 # Analitika i alarmi: odluka za T53 i T54
 
-Status: prijedlog odluke za vlasnika (26. 9. 2026). Dokument ne mijenja kod, CSP ni bazu; svaki
-korak plana je zaseban zadatak s vlastitim dokazom.
+Status: prijedlog odluke za vlasnika (26. 9. 2026), izveden 22. 12. 2026. uz izmjene u odjeljku
+"Izvedeno". Gdje se plan nize razlikuje od njega, vrijedi "Izvedeno".
 
 Oznaka **[neprovjereno]** znaci da podatak dolazi od dobavljaca i nije potvrdjen u ovoj sesiji
 (mreza sesije blokira umami.is i developers.cloudflare.com). Takav podatak se provjerava na
 sluzbenoj stranici prije ugradnje; ako se razlikuje, vrijedi sluzbena stranica i ovaj dokument
 se ispravlja.
+
+## Izvedeno (22. 12. 2026.)
+
+Koraci za vlasnika i postupak kad dojava stigne: `docs/deploy/NADZOR_T53_T54.md`.
+
+**T53.** Umami Cloud, besplatni Hobby plan, EU regija, ali bez Umamijeve skripte i bez Netlify
+rewritea. Posjet salje nas `posjeti.js` od nekoliko redaka (`scripts/lib/visit-counter.mjs`), pa se u CSP dodaje samo
+`https://gateway.umami.is` u `connect-src`, a `script-src` ostaje netaknut. Razlozi: tudja skripta bi
+na `/rad/` imala pristup stranici s otvorenim radom i slala naslov i punu adresu, a rewrite bi svaki
+posjet vodio kroz Netlify promet koji placa vlasnik. Ugradnja je korak `web-analytics` u
+`scripts/build-production.mjs`. Bez `LEKTA_WEB_ANALYTICS_ID` nema ni skripte ni CSP hosta; uz njega
+build pada dok pravni tekst ne imenuje Umami.
+
+Uvjeti iz preporuke, procitani na sluzbenim stranicama 22. 12. 2026.: Hobby je 0 USD, 100 000 dogadjaja mjesecno,
+jedna stranica, cuvanje 6 mjeseci, a preko granice se brojanje pauzira do iduceg mjeseca, bez
+naplate (umami.is/pricing); regija EU ili SAD bira se pri otvaranju racuna i poslije se ne mijenja
+sama, a DPA postoji (docs.umami.is/docs/cloud/faq); oblik zahtjeva je na
+docs.umami.is/docs/api/sending-stats. Tekst DPA-a nije pregledan.
+
+**T54.** Telegram, bez nove Edge funkcije, pg_crona i migracije: `.github/workflows/ops-alarm.yml` svakih 30 min i
+nakon svake redovite provjere produkcije. Brojke daje `health?ops=1` uz tajnu `OPS_STATUS_TOKEN`, a stanje dojava
+zivi u GitHub predmemoriji. Pokriveno: stranica, posluzitelj i baza, pad `post-deploy-smoke`, porast
+klijentskih gresaka, ukupna granica besplatnih popravaka i uplate koje cekaju covjeka. Nije
+pokriveno: 5xx Edge funkcija iz Supabase logova i pg_cron podsjetnika na rokove.
 
 ## T53: web analitika bez kolacica
 
