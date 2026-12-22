@@ -26,10 +26,11 @@
 import type { EntitlementRow, SlotRow } from './slot-logic.ts';
 import type { DocumentFingerprint } from '../fingerprint/fingerprint.ts';
 import { isBillableWorkType, type BillableWorkType } from './billable-work-type.ts';
+import { isUnpaidReward } from './billing-mode.ts';
 
 /** Stupci prava za odluku o pristupu; ugradnja proizvoda s eksplicitnim hintom veze. */
 export const ENTITLEMENT_ACCESS_SELECT =
-  'id, work_type, status, slots_used, slots_total, purchase_expires_at, slot_window_days, products!product_id(slot_window_days)';
+  'id, work_type, status, slots_used, slots_total, purchase_expires_at, slot_window_days, provider, order_id, products!product_id(slot_window_days)';
 
 /** Redak kako ga vraca PostgREST za ENTITLEMENT_ACCESS_SELECT. */
 export interface EntitlementAccessDbRow {
@@ -40,6 +41,8 @@ export interface EntitlementAccessDbRow {
   slots_total: number;
   purchase_expires_at: string;
   slot_window_days?: number | null;
+  provider?: string;
+  order_id?: string;
   products?: { slot_window_days?: number | null } | null;
 }
 
@@ -114,12 +117,16 @@ function slotRowFromDb(row: unknown, activeEntitlementIds: ReadonlySet<string>):
  * Greska BILO kojeg od dva upita vraca `ok: false`. Pozivatelj tada odgovara 500 i nista ne trosi:
  * prazan rezultat zbog greske nije "nema prava" (placeni korisnik bi inace dobio 402 i ponudu da
  * plati ponovno). Izvrsni test: tests/monetizacija-v1-potrosnja.test.ts.
+ *
+ * `excludeRewards` (repair-docx): pravo dobiveno kao nagrada, bez uplate, ne otkljucava popravak. Izostavlja se
+ * ovdje, pa s njim otpada i slot vezan uz njega. generate-report ga ne trazi: izvjestaj nagrade i dalje priznaje.
  */
 export async function readAccessRows(
   admin: AccessDb,
   userId: string,
   workType: BillableWorkType,
   nowIso: string,
+  options: { excludeRewards?: boolean } = {},
 ): Promise<AccessRows> {
   const [slots, entitlements] = await Promise.all([
     admin
@@ -140,7 +147,8 @@ export async function readAccessRows(
     return { ok: false, error: errorMessage(slots.error ?? entitlements.error) };
   }
   const slotRows = Array.isArray(slots.data) ? slots.data : [];
-  const entitlementRows = Array.isArray(entitlements.data) ? (entitlements.data as EntitlementAccessDbRow[]) : [];
+  const allRows = Array.isArray(entitlements.data) ? (entitlements.data as EntitlementAccessDbRow[]) : [];
+  const entitlementRows = options.excludeRewards ? allRows.filter((r) => !isUnpaidReward(r)) : allRows;
   const prava = entitlementRowsFromDb(entitlementRows);
   // Upit prava je vec suzen na status 'active'; provjera ovdje ne vjeruje samo filtru upita.
   const aktivna = new Set(prava.filter((e) => e.status === 'active').map((e) => e.id));

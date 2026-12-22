@@ -23,6 +23,7 @@ vi.mock('npm:@supabase/supabase-js@2.110.2', () => ({
     const { admin, calls } = fakeAdmin((c: FakeCall): FakeResult | undefined => {
       if (c.table === 'rpc:try_acquire_repair_slot_for_user') return { data: [{ slot_id: 's-1', reason: 'ok' }] };
       if (c.table === 'repair_attempt_log') return writeOp(c) === 'insert' ? { data: { id: 'r-1' } } : { count: 0 };
+      if (c.table === 'report_generations') return { count: 0 };
       return undefined;
     });
     state.calls = calls;
@@ -106,7 +107,8 @@ describe('Povučeni zahvat iz ranije analize', () => {
     expect(tables).toContain('rpc:try_acquire_repair_slot_for_user');
     expect(tables.filter(t => t === 'rpc:release_repair_slot')).toHaveLength(1);
     expect(tables).not.toContain('rpc:consume_slot_and_bind');
-    expect(tables).not.toContain('report_generations');
+    // Ukupna granica besplatnih popravaka tablicu CITA; odbijen zahvat u nju ne smije nista upisati.
+    expect(harness.calls().filter(c => c.table === 'report_generations' && writeOp(c) !== 'select')).toEqual([]);
   });
 });
 
