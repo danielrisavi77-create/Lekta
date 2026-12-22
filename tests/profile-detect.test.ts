@@ -5,7 +5,7 @@
  * Koristi pravi normalize (isti kao runtime), pa tekst sadrzi nazive doslovno da se poklope.
  */
 import { describe, it, expect } from 'vitest';
-import { allUnits } from '../src/catalog/catalog-loader';
+import { allUnits, ZAGREB_CATALOG } from '../src/catalog/catalog-loader';
 import { VERIFIED_PROFILE_REGISTRY } from '../src/profiles/profile-registry';
 import { visibleProgramsForUnit, workTypesForSelection } from '../src/ui/work-selection';
 import { detectContextFromText, needsProfileConfirmation, isConfidentDetection, type DetectUnit } from '../src/ui/profile-detect';
@@ -257,5 +257,87 @@ describe('Odabir na temelju naslovnice', () => {
       expect(detect('Arheologija Disertacija')?.program).toBe(programs[0]);
       expect(isConfidentDetection(detect('Arheologija'))).toBe(false);
     }
+  });
+});
+
+/** Jedinice kako ih `app.ts` daje detektoru: uz id i ime ustanove. */
+const CATALOG: DetectUnit[] = ZAGREB_CATALOG.flatMap((g) => g.units.map((u) => ({
+  id: u.id, name: u.name, programs: u.programs, institutionId: g.id, institutionName: g.name,
+})));
+
+/** Ime kako stoji na naslovnici ispod sveucilista: bez grada, zagrade i pridruzenog sveucilista. */
+const CITY_TAIL = /,\s*Sveučilište u \S+$|,?\s+(?:u\s+)?(?:Zagreb|Rijeka|Split|Osijek|Zadar|Pula|Opatija|Rijeci|Splitu|Osijeku|Puli|Pozegi|Djakovu|Slavonskom Brodu)$|\s*\([^)]*\)$/;
+const cover = (institution: string, unit: string): string =>
+  `${institution.toUpperCase()} ${unit.toUpperCase()} Ana Primjer NASLOV RADA O NEČEMU DIPLOMSKI RAD Mjesto, 2026.`;
+const isMultiUnit = (u: DetectUnit): boolean => CATALOG.filter((x) => x.institutionId === u.institutionId).length > 1;
+
+describe('sveučilište s naslovnice odlučuje o fakultetu', () => {
+  const unitOf = (text: string) => detectContextFromText(CATALOG, text)?.unitId ?? null;
+
+  it.each(CATALOG.map((u) => [u.id, u] as const))('%s: ustanova + ime bez grada', (id, u) => {
+    const short = isMultiUnit(u) ? u.name.replace(CITY_TAIL, '') : u.name;
+    const found = detectContextFromText(CATALOG, cover(u.institutionName!, short));
+    expect(found?.unitId).toBe(id);
+    expect(found?.institutionId).toBe(u.institutionId);
+    expect(found?.unitAssumed).toBeUndefined();
+  });
+
+  it('negativna kontrola: isto ime pod drugim sveučilištem nikad ne daje jedinicu prvog', () => {
+    const wrong: string[] = [];
+    let pairs = 0;
+    const universities = ZAGREB_CATALOG.filter((g) => g.units.length > 1);
+    for (const u of CATALOG.filter(isMultiUnit)) {
+      for (const g of universities) {
+        if (g.id === u.institutionId) continue;
+        pairs++;
+        for (const name of [u.name, u.name.replace(CITY_TAIL, '')]) {
+          const found = detectContextFromText(CATALOG, cover(g.name, name));
+          if (found && found.institutionId !== g.id) wrong.push(`${g.name} / ${name} -> ${found.unitId}`);
+        }
+      }
+    }
+    expect(pairs).toBeGreaterThan(300);
+    expect(wrong).toEqual([]);
+  }, 30_000);
+
+  it.each([
+    ['Medicinski fakultet Sveučilišta u Rijeci, diplomski rad', 'medri'],
+    ['Rad obranjen na Pravnom fakultetu u Splitu', 'pravst'],
+    ['SVEUČILIŠTE J. J. STROSSMAYERA U OSIJEKU PRAVNI FAKULTET', 'pravos'],
+    ['SVEUČILIŠTE U SPLITU FESB ZAVRŠNI RAD', 'fesb'],
+    ['KATOLIČKI BOGOSLOVNI FAKULTET U ĐAKOVU', 'kbfdj'],
+    ['Sveučilište obrane i sigurnosti "Dr. Franjo Tuđman"', 'sois-ft'],
+    ['Fakultet zdravstvenih studija, Hrvatsko katoličko sveučilište', 'hks'],
+    ['EKONOMSKI FAKULTET Ana Primjer NASLOV ZAVRŠNI RAD Rijeka, lipanj 2026.', 'efri'],
+    ['SVEUČILIŠTE U ZAGREBU EKONOMSKI FAKULTET SPLIT KAO TURISTIČKA DESTINACIJA', 'efzg'],
+    ['Sadržaj 1. Uvod 3 2. Razrada 7 Literatura 23 SVEUČILIŠTE U SPLITU PRAVNI FAKULTET Diplomski rad', 'pravst'],
+  ])('%s', (text, id) => {
+    expect(unitOf(text)).toBe(id);
+  });
+
+  it.each([
+    ['spomen u uvodu', 'SVEUČILIŠTE U ZAGREBU MEDICINSKI FAKULTET Diplomski rad Zagreb, 2026. Uvod Istraživanje je provedeno na Sveučilištu u Splitu, na Fakultetu elektrotehnike i računarstva.', 'mef'],
+    ['spomen u sažetku, bez sveučilišta na naslovnici', 'FAKULTET POLITIČKIH ZNANOSTI Diplomski rad Sažetak Anketa na Sveučilištu u Splitu', 'fpzg'],
+    ['mentor s drugog fakulteta', 'SVEUČILIŠTE U RIJECI PRAVNI FAKULTET Diplomski rad Mentor: X, Fakultet organizacije i informatike, Sveučilište u Zagrebu', 'pravri'],
+    ['samo mentorov fakultet uz nepoznatu sastavnicu', 'SVEUČILIŠTE U SPLITU Odjel za nešto Diplomski rad Mentor: X, Medicinski fakultet', null],
+    ['ustanova samo u uvodu', 'Seminarski rad Ana Primjer Uvod Istraživanje na Medicinskom fakultetu u Splitu', null],
+    ['zajednički studij dvaju sveučilišta', 'SVEUČILIŠTE U ZAGREBU SVEUČILIŠTE U SPLITU PRAVNI FAKULTET', null],
+    ['proturječan grad', 'SVEUČILIŠTE U ZAGREBU PRAVNI FAKULTET U SPLITU', null],
+    ['odjel bez sveučilišta', 'Odjel za fiziku, završni rad', null],
+    ['ime koje dijele Rijeka i Split', 'POMORSKI FAKULTET Završni rad', null],
+  ])('lažni pogodak: %s', (_, text, id) => {
+    expect(unitOf(text)).toBe(id);
+  });
+
+  it('ime bez sveučilišta i grada ostaje pretpostavka i ne preskače pitanje korisniku', () => {
+    const program = CATALOG.find((u) => u.id === 'mef')!.programs!.find((p) => !/^Opći/.test(p))!;
+    const bare = detectContextFromText(UNITS, 'FILOZOFSKI FAKULTET Filozofija Diplomski rad');
+    expect(bare).toMatchObject({ unitId: 'ffzg', program: 'Filozofija', unitAssumed: true });
+    expect(isConfidentDetection(bare)).toBe(false);
+    expect(detectContextFromText(CATALOG, 'MEDICINSKI FAKULTET ' + program)).toMatchObject({ unitId: 'mef', unitAssumed: true });
+    const mentor = 'Diplomski rad Mentor: X, Sveučilište u Zagrebu, Filozofski fakultet, Filozofija';
+    expect(isConfidentDetection(detectContextFromText(UNITS, mentor))).toBe(false);
+    const placed = detectContextFromText(UNITS, 'FILOZOFSKI FAKULTET Filozofija Diplomski rad Zagreb, 2026.');
+    expect(isConfidentDetection(placed)).toBe(true);
   });
 });
