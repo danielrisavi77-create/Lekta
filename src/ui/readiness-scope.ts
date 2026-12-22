@@ -30,7 +30,7 @@ export function documentIssuesOf<T extends object>(issues: readonly T[], finding
  * Do 2026-12-22 su ta tri mjesta brojila `issues.length`, pa je isti rad na vrhu imao manje nalaza
  * nego u povijesti i preuzetom izvjestaju.
  */
-export function splitIssues<T>(issues: readonly T[] | null | undefined, findings: readonly KindedFinding[]): ScopedIssues<T> {
+export function splitIssues<T extends object>(issues: readonly T[] | null | undefined, findings: readonly KindedFinding[]): ScopedIssues<T> {
   const all = issues ?? [];
   const document = documentIssuesOf(all, findings);
   const dokument = new Set(document);
