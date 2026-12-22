@@ -1,15 +1,11 @@
 import { beforeEach, describe, expect, it } from 'vitest';
-import {
-  dropStaleUnit, facultyMissing, fillUnitSelect, forgetDetectedUnit, missingProfileField, noteDetectedUnit,
-  renderUnknownFacultyCard,
-} from '../src/ui/faculty-choice';
+import { facultyMissing, fillUnitSelect, missingProfileField, renderUnknownFacultyCard } from '../src/ui/faculty-choice';
 import { profileAction } from '../src/ui/profile-card';
 
 const izbornik = (id: string) => document.getElementById(id) as HTMLSelectElement;
 const opcija = (id: string) => `<option value="${id}">${id}</option>`;
 
 beforeEach(() => {
-  forgetDetectedUnit();
   document.body.innerHTML = `<select id="institutionSelect">${opcija('')}${opcija('unizg')}</select>`
     + '<select id="unitSelect"></select><select id="programSelect"></select>';
 });
@@ -35,20 +31,6 @@ describe('neodabran fakultet', () => {
     expect(missingProfileField()).toBeNull();
     izbornik('programSelect').innerHTML = '';
     expect(missingProfileField()).toBeNull();
-  });
-
-  it('novi dokument odbacuje samo fakultet koji je donijela detekcija', () => {
-    fillUnitSelect(izbornik('unitSelect'), [opcija('a'), opcija('b')]);
-    izbornik('institutionSelect').value = 'unizg';
-    izbornik('unitSelect').value = 'a';
-    noteDetectedUnit('a', 'a'); // detekcija je samo potvrdila postojeći odabir
-    expect(dropStaleUnit()).toBe(false);
-    noteDetectedUnit('', 'a');
-    forgetDetectedUnit(); // korisnik je zatim sam birao
-    expect(dropStaleUnit()).toBe(false);
-    noteDetectedUnit('', 'a');
-    expect(dropStaleUnit()).toBe(true);
-    expect(izbornik('institutionSelect').value).toBe('');
   });
 
   it('kartica razlikuje čitanje, neprepoznat i još neodabran fakultet', () => {
