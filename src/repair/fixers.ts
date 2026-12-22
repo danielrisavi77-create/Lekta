@@ -52,6 +52,7 @@ import {
   patchParagraphTargets,
   type ParagraphStyleFormattingRule,
   type ParagraphFormattingTarget,
+  decodeXmlText,
 } from './xml-patch.ts';
 import { upperCaseHeadings } from './heading-case.ts';
 import { dominantBodyRunProperty, stripDirectFormatting, type RunLevelResult } from './run-level.ts';
@@ -60,6 +61,7 @@ import { stripOrphanedEmptyParagraphs } from './paragraph-cleanup.ts';
 import { freezeFixedBoxParagraphs } from './fixed-box-guard.ts';
 import { insertChildInSchemaOrder } from './ooxml-child-order.ts';
 import { normalize, sectionName } from '../utils/helpers.ts';
+import { lostTitlePageText } from '../shared/title-page-carry.ts';
 import { type ElementCaptionFixParams } from './element-caption-fixer.ts';
 import { type BibliographyRepairParams } from './bibliography-repair-fixer.ts';
 import { type CitationBibliographySyncParams } from './citation-bibliography-sync-fixer.ts';
@@ -819,7 +821,13 @@ function patchTitlePageSection(section: string, margins?: TitlePageRepairTarget[
   return insertChildInSchemaOrder(out, 'sectPr', '<w:titlePg/>', 'titlePg') ?? out;
 }
 
-/** Kontrolirano regenerira samo prvu stranicu po strukturiranom profilu. */
+/** Vidljivi tekst odlomka; tabulator i prijelom retka razdvajaju rijeci. */
+function titlePageVisibleText(paragraphXml: string): string {
+  return [...paragraphXml.matchAll(/<w:t(?:\s[^>]*)?>([^<]*)<\/w:t>|<w:(?:tab|br|cr|noBreakHyphen)\b[^>]*>/g)]
+    .map((match) => match[1] === undefined ? ' ' : decodeXmlText(match[1])).join('');
+}
+
+/** Kontrolirano regenerira samo prvu stranicu po strukturiranom profilu; postojeci tekst mora ostati. */
 export function titlePageFixer(parts: DocxXmlParts, target: TitlePageRepairTarget): FixerOutput {
   if (!parts.documentXml || !Number.isInteger(target?.paragraphCount) || target.paragraphCount < 1 || target.paragraphCount > 80) return NO_OP(parts, 'invalid-params');
   if (!Array.isArray(target.lines) || target.lines.length < 1 || target.lines.length > 40) return NO_OP(parts, 'invalid-params');
@@ -858,8 +866,11 @@ export function titlePageFixer(parts: DocxXmlParts, target: TitlePageRepairTarge
   if (ranges.length < target.paragraphCount) return NO_OP(parts, 'invalid-params');
   const selected = ranges.slice(0, target.paragraphCount);
   const selectedXml = selected.map((range) => parts.documentXml.slice(range.start, range.end));
-  if (selectedXml.some((xml, index) => /<w:(?:drawing|pict|object|fldSimple|instrText|sdt|ins|del)\b/.test(xml) || (index < selectedXml.length - 1 && (sectionBreak.test(xml) || pageBreak.test(xml))))) return NO_OP(parts, 'unsupported-structure');
+  if (selectedXml.some((xml, index) => /<w:(?:drawing|pict|object|fldSimple|instrText|sdt|ins|del|sym|footnoteReference|endnoteReference|commentReference)\b|<m:t\b/.test(xml) || (index < selectedXml.length - 1 && (sectionBreak.test(xml) || pageBreak.test(xml))))) return NO_OP(parts, 'unsupported-structure');
   if (selectedXml.some((xml) => /<w:(?:tbl|txbxContent|sectPrChange|pPrChange)\b/.test(xml))) return NO_OP(parts, 'unsupported-structure');
+
+  // Tekst koji novi retci ne nose bio bi izbrisan, pa se naslovnica tada ne dira.
+  if (lostTitlePageText(selectedXml.map(titlePageVisibleText), lines.map((line) => line.text)).length) return NO_OP(parts, 'unsupported-structure');
 
   const lastSelected = selectedXml[selectedXml.length - 1];
   const lastSectPr = sectionBreak.test(lastSelected);

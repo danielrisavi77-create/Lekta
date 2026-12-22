@@ -74,7 +74,8 @@ function formatYear(year: string): string {
 
 function placeYear(place: string, year: string): string {
   const y = year ? formatYear(year) : '';
-  if (place && y) return `${place}, ${y}`;
+  // "Zagreb, rujan" vec ima zarez ispred datuma: "Zagreb, rujan 2026.".
+  if (place && y) return place.includes(',') ? `${place} ${y}` : `${place}, ${y}`;
   return place || y;
 }
 

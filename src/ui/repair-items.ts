@@ -17,6 +17,7 @@ import { normalizeAnchorText } from '../repair/anchor-text';
 import type { HeadingCandidate, HeadingStructureWarning } from '../analysis/heading-structure';
 import { headingNumberingRules } from '../analysis/heading-numbering';
 import type { HeadingNumberingPlan } from '../analysis/heading-numbering';
+import { lostTitlePageText } from '../shared/title-page-carry';
 import { buildTitlePageRepairPlan, type TitlePageRepairValues } from '../analysis/title-page-repair';
 import { buildTitlePage } from '../tools/title-page';
 import type { TitlePageTemplate } from '../title-pages/template-schema';
@@ -796,7 +797,7 @@ function titlePageFields(plan: ReturnType<typeof buildTitlePageRepairPlan>, temp
   if (!plan) return [];
   const values = plan.values as Record<string, unknown>;
   return TITLE_PAGE_FIELD_ORDER.flatMap((key) => {
-    const role = key === 'workType' ? 'worktype' : key;
+    const role = key === 'workType' ? 'worktype' : key === 'place' || key === 'year' ? 'placeyear' : key;
     const elements = template.elements.filter((element) => element.role === role);
     const required = elements.some((element) => element.required);
     const isRelevant = elements.length > 0 || Boolean(String(values[key] ?? '').trim()) || (key === 'studentId' && template.notes?.match(/jmbag|mati(?:č|c)ni broj/i));
@@ -809,25 +810,39 @@ export function titlePageRepairableItem(result: any, profile: any, template: Tit
   const plan = buildTitlePageRepairPlan(result, profile, template);
   if (!plan || !template) return [];
   const fields = titlePageFields(plan, template);
-  const buildParams = (values: Record<string, string>): Record<string, unknown> => {
-    const model = buildTitlePage({ ...plan.values, ...values } as TitlePageRepairValues, template);
+  const preview = (values: Record<string, string>): { lines: string[]; problems: string[] } => {
+    const lines = buildTitlePage({ ...plan.values, ...values } as TitlePageRepairValues, template).lines.map((line) => line.text);
+    const empty = fields.filter((field) => field.required && !String(values[field.key] ?? '').trim()).map((field) => field.label);
+    const lost = lostTitlePageText(plan.currentLines, lines);
     return {
-      paragraphCount: plan.paragraphCount,
-      lines: model.lines,
-      ensureTitlePageNoNumber: true,
-      ...(template.marginsCm ? { marginsCm: template.marginsCm } : {}),
+      lines,
+      problems: [
+        ...(empty.length ? [`Popuni obvezna polja naslovnice: ${empty.join(', ')}.`] : []),
+        ...(lost.length ? [`Ovaj tekst ne bi ostao na naslovnici: ${lost.map((line) => `„${line}”`).join(', ')}. Upiši ga u odgovarajuće polje ili naslovnicu uredi u Wordu.`] : []),
+      ],
     };
   };
+  const buildParams = (values: Record<string, string>): Record<string, unknown> => ({
+    paragraphCount: plan.paragraphCount,
+    // Nepotpun obrazac nema sto primijeniti: prazne retke odbijaju i ugovor zahtjeva i fixer.
+    lines: preview(values).problems.length ? [] : buildTitlePage({ ...plan.values, ...values } as TitlePageRepairValues, template).lines,
+    ensureTitlePageNoNumber: true,
+    ...(template.marginsCm ? { marginsCm: template.marginsCm } : {}),
+  });
+  const initial = Object.fromEntries(fields.map((field) => [field.key, field.value]));
   return [{
     ruleId: 'title-page-repair-assisted',
     fixerId: 'title-page-fixer',
     label: 'Naslovnica: primijeni službeni raspored',
-    params: buildParams(Object.fromEntries(fields.map((field) => [field.key, field.value]))),
+    params: buildParams(initial),
     violated: true,
     requiresConfirmation: true,
     confirmationText: 'Potvrdi podatke u obrascu. Zamijenit će se samo omeđena prva stranica; tekst rada, tablice i slike izvan nje ostaju netaknuti.',
     titlePageForm: {
       fields,
+      currentLines: plan.currentLines,
+      preview,
+      ...preview(initial),
       warnings: plan.warnings,
       buildParams,
     },

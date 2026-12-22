@@ -112,7 +112,7 @@ async function buildCases(): Promise<DispatchCase[]> {
   const tocDoc = await packageDoc({ documentXml: documentXml(`${paragraph('Naslovnica')}<w:p><w:pPr><w:pStyle w:val="Heading1"/></w:pPr><w:r><w:t>Sadrzaj</w:t></w:r></w:p>${paragraph('Uvod........ 1')}${paragraph('Uvod')}`) });
   cases.push({ fixerId: 'toc-field-fixer', params: { target: { sadrzajParagraphIndex: 2 } }, bytes: tocDoc });
 
-  const titleDoc = await packageDoc({ documentXml: documentXml(`${paragraph('Stari naslov')}<w:p><w:r><w:t>Stari podnaslov</w:t></w:r></w:p>`) });
+  const titleDoc = await packageDoc({ documentXml: documentXml(`${paragraph('SVEUCILISTE')}<w:p><w:r><w:t>Naslov rada</w:t></w:r></w:p>`) });
   cases.push({ fixerId: 'title-page-fixer', params: { paragraphCount: 2, lines: [{ text: 'Sveuciliste', style: { align: 'center', bold: true, sizePt: 16 } }, { text: 'Naslov rada', group: 1, style: { align: 'center', sizePt: 14 } }], ensureTitlePageNoNumber: true }, bytes: titleDoc });
 
   const captionTable = `<w:tbl ${WORD_NS}><w:tblPr/><w:tblGrid><w:gridCol w:w="4500"/></w:tblGrid><w:tr><w:tc><w:p><w:r><w:t>Podatak</w:t></w:r></w:p></w:tc></w:tr></w:tbl>`;
