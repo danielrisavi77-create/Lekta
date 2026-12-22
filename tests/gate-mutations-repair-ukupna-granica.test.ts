@@ -5,8 +5,8 @@
  */
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { fakeAdmin } from './helpers/fake-supabase';
-import { freeTotalProblems } from './helpers/repair-free-total-handler';
-import { fakeApply, loadFreeTotalHarness, type FreeTotalState } from './helpers/repair-free-total-harness';
+import { freePersonalProblems, freeTotalProblems } from './helpers/repair-free-total-handler';
+import { FREE_ENV, fakeApply, loadFreeTotalHarness, type FreeTotalState } from './helpers/repair-free-total-harness';
 
 const state = vi.hoisted((): FreeTotalState => ({ db: null, applied: 0, outcome: 'changed' }));
 
@@ -35,6 +35,7 @@ async function problemsWith(mutate: (real: Mod) => Partial<Mod>): Promise<string
 
 afterEach(() => {
   vi.doUnmock(CAP);
+  vi.doUnmock('../src/report/repair-limits.ts');
   vi.resetModules();
 });
 
@@ -68,5 +69,26 @@ describe('mutacije: ukupna dnevna granica besplatnog popravka', () => {
     expect(problems).toContain('ishod no_change: nakon 5 popravaka ocekivano 429 free_total, dobiveno 200');
     expect(problems).toContain('ishod integrity: nakon 5 popravaka ocekivano 429 free_total, dobiveno 200 integrity_failed');
     expect(problems).toContain('istodobno: uz 2 preostalih mjesta provedeno 4 od 4 popravka');
+  }, 30_000);
+
+  const personal = () => freePersonalProblems((env) => loadFreeTotalHarness(state, { ...FREE_ENV, ...env }));
+
+  it('MUTANT "osobne granice ugasene": korisnik i IP preko granice prolaze', async () => {
+    vi.doMock(CAP, async (orig) => ({ ...(await orig<Mod>()), freePersonalStatus: async () => 'ok' }));
+    const problems = await personal();
+    expect(problems).toContain('korisnik na granici (postavljena): ocekivano 429 rate_limited free_user, dobiveno 200');
+    expect(problems).toContain('IP na granici (postavljena): ocekivano 429 rate_limited free_ip, dobiveno 200');
+  }, 30_000);
+
+  it('MUTANT "Number()": neispravna granica je NaN i nestane, a prazna je 0 i blokira sve', async () => {
+    vi.doMock('../src/report/repair-limits.ts', async (orig) => ({
+      ...(await orig<typeof import('../src/report/repair-limits.ts')>()),
+      resolveCap: (raw: string | undefined, fallback: number) => Number(raw ?? fallback),
+    }));
+    const problems = await personal();
+    expect(problems).toContain('korisnik na granici (neispravna): ocekivano 429 rate_limited free_user, dobiveno 200');
+    expect(problems).toContain('IP na granici (neispravna): ocekivano 429 rate_limited free_ip, dobiveno 200');
+    expect(problems).toContain('korisnik ispod granice (prazna): ocekivano 200, dobiveno 429 rate_limited free_user');
+    expect(problems.filter((p) => p.includes('(postavljena)'))).toEqual([]);
   }, 30_000);
 });

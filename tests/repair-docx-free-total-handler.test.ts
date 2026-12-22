@@ -6,9 +6,9 @@
  */
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { fakeAdmin } from './helpers/fake-supabase';
-import { describeResponse, freeRequest, freeTotalProblems } from './helpers/repair-free-total-handler';
+import { describeResponse, freePersonalProblems, freeRequest, freeTotalProblems } from './helpers/repair-free-total-handler';
 import { FREE_ENV, fakeApply, loadFreeTotalHarness, type FreeTotalState } from './helpers/repair-free-total-harness';
-import { resolveFreeTotalCap } from '../supabase/functions/repair-docx/free-total-cap';
+import { resolveCap } from '../src/report/repair-limits';
 
 const state = vi.hoisted((): FreeTotalState => ({ db: null, applied: 0, outcome: 'changed' }));
 
@@ -51,7 +51,7 @@ describe('ukupna dnevna granica besplatnog popravka', () => {
   });
 
   it('placeni nacin: granica se ne cita ni kad je davno prijedjena, popravak prolazi', async () => {
-    const h = await loadFreeTotalHarness(state, { ...FREE_ENV, REPAIR_FREE_MODE: 'false' });
+    const h = await loadFreeTotalHarness(state, { ...FREE_ENV, REPAIR_FREE_MODE: 'false', REPAIR_FREE_DAILY_CAP: '0', REPAIR_FREE_IP_DAILY_CAP: '0' });
     const db = h.reset();
     h.setOutcome('no_change');
     for (let i = 0; i < 50; i += 1) db.seed('generations', { status: 'free' });
@@ -65,6 +65,28 @@ describe('ukupna dnevna granica besplatnog popravka', () => {
     expect(db.totalReads).toBe(0);
   });
 
+  it('granice po korisniku i IP-u: prije tijela, uz zapis, i sa zadanom vrijednoscu kad je postavka neispravna', async () => {
+    expect(await freePersonalProblems((env) => loadFreeTotalHarness(state, { ...FREE_ENV, ...env }))).toEqual([]);
+  }, 30_000);
+
+  it.each([['abc', 4, 300, 1], ['', 4, 300, 1], ['0', 0, 0, 0], ['-1', 0, 300, 0]])(
+    'slotovi uz vrijednost %j: globalno %i, lease %i, po korisniku %i', async (raw, max, lease, perUser) => {
+      const h = await loadFreeTotalHarness(state, { ...FREE_ENV, REPAIR_MAX_CONCURRENT: raw, REPAIR_SLOT_LEASE_SECONDS: raw, REPAIR_MAX_PER_USER: raw });
+      const db = h.reset();
+      const real = db.resolve.bind(db);
+      let args: unknown;
+      db.resolve = (c) => { if (c.table === 'rpc:try_acquire_repair_slot_for_user') args = c.ops[0]?.args[1]; return real(c); };
+      await h.handle(await freeRequest('u-1'));
+      expect(args).toMatchObject({ p_max: max, p_lease_seconds: lease, p_max_per_user: perUser });
+    });
+
+  it.each([['abc', '429 rate_limited attempts_daily'], ['0', '200']])('strop pokusaja uz vrijednost %j: %s', async (raw, expected) => {
+    const h = await loadFreeTotalHarness(state, { ...FREE_ENV, REPAIR_FREE_TOTAL_DAILY_CAP: '1000', REPAIR_UNCOUNTED_DAILY_CAP: raw });
+    const db = h.reset();
+    for (let i = 0; i < 30; i += 1) db.seed('attempts', { user_id: 'u-1', outcome: 'no_change' });
+    expect(await describeResponse(await h.handle(await freeRequest('u-1')))).toBe(expected);
+  });
+
   it.each([[undefined, 200], ['', 200], ['  ', 200], ['abc', 200], ['-1', 200], ['1.5', 200], ['Infinity', 200], ['99999999999999999999', 200], ['0', 0], [' 350 ', 350]])(
-    'vrijednost %j daje granicu %i', (raw, cap) => { expect(resolveFreeTotalCap(raw, 200)).toBe(cap); });
+    'vrijednost %j daje granicu %i', (raw, cap) => { expect(resolveCap(raw, 200)).toBe(cap); });
 });

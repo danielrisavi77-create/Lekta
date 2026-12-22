@@ -26,17 +26,6 @@ const DAY_MS = 24 * 3600 * 1000;
 /** Statusi report_generations koji znace besplatan popravak u koji je ulozen rad. */
 const FREE_COUNTED_STATUSES = ['free', 'repair_failed'];
 
-/**
- * Vrijednost varijable. Nema vrijednosti koja granicu iskljucuje: prazno, negativno, razlomljeno ili
- * necitljivo daje zadanu granicu, a 0 znaci "nijedan besplatni popravak".
- */
-export function resolveFreeTotalCap(raw: string | undefined, fallback: number): number {
-  const text = (raw ?? '').trim();
-  if (!/^\d+$/.test(text)) return fallback;
-  const value = Number(text);
-  return Number.isSafeInteger(value) ? value : fallback;
-}
-
 export type FreeTotalStatus = 'ok' | 'over' | 'error';
 
 /** Poziva se NAKON uspjesne rezervacije, pa broj ukljucuje i ovaj zahtjev. */
@@ -62,4 +51,28 @@ export async function freeTotalStatus(admin: any, cap: number, now: number = Dat
     console.error('[repair-docx] ukupna granica besplatnih popravaka necitljiva, odbijam', e);
     return 'error';
   }
+}
+
+export type FreePersonalStatus = 'ok' | 'free_user' | 'free_ip';
+
+/**
+ * Granice po korisniku i po IP-u, provjerene prije citanja tijela. Po korisniku NIJE dovoljno otkad su
+ * anonimne prijave ukljucene (novi racun je jedan poziv), pa uz nju ide i granica po IP-u s visim pragom,
+ * da legitimni dijeljeni izlaz (faks, dom, knjiznica) ne padne.
+ *
+ * FAIL-OPEN na gresci upita, namjerno: ovo je zastita od farmanja, a trosak i tada omedjuje ukupna
+ * granica, koja je fail-closed. Broje se samo popravci ovog proizvoda: 'rate_limited' bi blokiranom
+ * korisniku produzivao blokadu, a statusi izvjestaja pripadaju generate-reportu koji pise u istu tablicu.
+ */
+export async function freePersonalStatus(
+  admin: any, userId: string, ipKey: string, caps: { user: number; ip: number }, now: number = Date.now(),
+): Promise<FreePersonalStatus> {
+  const since = new Date(now - DAY_MS).toISOString();
+  const count = (column: string, value: string) => admin.from('report_generations')
+    .select('id', { count: 'exact', head: true })
+    .eq(column, value).in('status', FREE_COUNTED_STATUSES).gt('created_at', since);
+  const [byUser, byIp] = await Promise.all([count('user_id', userId), count('ip_hash', ipKey)]);
+  if ((byUser.count ?? 0) >= caps.user) return 'free_user';
+  if ((byIp.count ?? 0) >= caps.ip) return 'free_ip';
+  return 'ok';
 }

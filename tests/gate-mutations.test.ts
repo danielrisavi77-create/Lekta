@@ -5174,6 +5174,9 @@ const MUTATIONS: Mutation[] = [
     ['t84/repair-dvostruko-brojanje', 'zapis u report_generations ne brise rezervaciju, pa uspjesan ili odbijen pokusaj puni i strop pokusaja',
       '      if (!written.error) await dropAttempt(admin, attempt);\n', '',
       'repair-docx: zapis u report_generations ne brise rezervaciju (dvostruko brojanje)'],
+    ['granica/repair-env-nan', 'granica se opet cita s Number(), pa neispravna vrijednost daje NaN i gasi je',
+      "resolveCap(Deno.env.get('REPAIR_FREE_DAILY_CAP'), 10)", "Number(Deno.env.get('REPAIR_FREE_DAILY_CAP') ?? '10')",
+      'repair-docx: brojcana granica se cita bez resolveCap'],
   ] as const).map(([id, imitates, from, to, problem]) => ({
     id,
     imitates: `T84: ${imitates}.`,
@@ -5194,6 +5197,19 @@ const MUTATIONS: Mutation[] = [
       const bodyLineEnd = without.indexOf('\n', without.indexOf('    const bounded = await readFormDataBounded(')) + 1;
       const mut = without.slice(0, bodyLineEnd) + block + without.slice(bodyLineEnd);
       return mut !== src && repairCostGuardProblems(mut).includes('repair-docx: strop ishoda bez potrosnje nije prije citanja tijela');
+    },
+    cleanBefore: () => repairCostGuardProblems(readTextLf(resolve(process.cwd(), 'supabase', 'functions', 'repair-docx', 'index.ts'))).length === 0,
+  },
+  {
+    id: 'granica/repair-osobne-nakon-tijela',
+    imitates: 'Besplatne granice po korisniku i IP-u iza citanja tijela: odbijen zahtjev bez stropa trosi citanje do 20 MB (zateceno do 2026-12-22).',
+    caught: () => {
+      const src = readTextLf(resolve(process.cwd(), 'supabase', 'functions', 'repair-docx', 'index.ts'));
+      const line = src.split('\n').find((l) => l.includes('const personal = await freePersonalStatus(')) ?? '';
+      const without = src.replace(`${line}\n`, '');
+      const bodyLineEnd = without.indexOf('\n', without.indexOf('    const bounded = await readFormDataBounded(')) + 1;
+      const mut = `${without.slice(0, bodyLineEnd)}${line}\n${without.slice(bodyLineEnd)}`;
+      return line !== '' && mut !== src && repairCostGuardProblems(mut).includes('repair-docx: besplatne granice po korisniku i IP-u nisu prije citanja tijela');
     },
     cleanBefore: () => repairCostGuardProblems(readTextLf(resolve(process.cwd(), 'supabase', 'functions', 'repair-docx', 'index.ts'))).length === 0,
   },

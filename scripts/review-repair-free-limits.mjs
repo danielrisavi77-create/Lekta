@@ -16,11 +16,11 @@ function sourceLine(source, symbol) {
 
 function readNumericDefault(source, envName, symbol) {
   const line = sourceLine(source, symbol);
-  const match = line?.match(/Deno\.env\.get\(['"]([A-Z0-9_]+)['"]\)\s*(?:\?\?\s*(['"])(\d+)\2|,\s*(\d+)\s*\))/);
+  const match = line?.match(/Deno\.env\.get\(['"]([A-Z0-9_]+)['"]\),\s*(\d+)\s*\)/);
   if (!match || match[1] !== envName) {
     throw new Error('Could not read code default for ' + envName + ' from repair-docx/index.ts');
   }
-  const value = Number(match[3] ?? match[4]);
+  const value = Number(match[2]);
   if (!Number.isSafeInteger(value) || value < 0) {
     throw new Error('Invalid code default for ' + envName);
   }

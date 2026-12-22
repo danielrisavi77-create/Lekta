@@ -68,7 +68,7 @@ export interface FreeTotalHarness {
   handle(req: Request): Promise<Response>;
 }
 
-export async function freeRequest(user: string): Promise<Request> {
+export async function freeRequest(user: string, ip = '203.0.113.7'): Promise<Request> {
   const form = new FormData();
   form.append('file', new Blob([await tinyDocx() as Uint8Array<ArrayBuffer>]), 'rad.docx');
   form.append('meta', JSON.stringify({
@@ -76,7 +76,7 @@ export async function freeRequest(user: string): Promise<Request> {
     confirmedMismatch: true, sourceCheckSeparate: true, fileName: 'rad.docx',
     requests: [{ fixerId: 'font-fixer', ruleId: 'font', params: { fontName: 'Arial' } }],
   }));
-  return new Request('http://lazni/repair-docx', { method: 'POST', headers: { Authorization: `Bearer ${user}`, 'cf-connecting-ip': '203.0.113.7' }, body: form });
+  return new Request('http://lazni/repair-docx', { method: 'POST', headers: { Authorization: `Bearer ${user}`, 'cf-connecting-ip': ip }, body: form });
 }
 
 export async function describeResponse(res: Response): Promise<string> {
@@ -153,6 +153,60 @@ export async function freeTotalProblems(h: FreeTotalHarness): Promise<string[]> 
       if (res.answer !== '503 unavailable' || res.applied !== 0 || res.read) problems.push(`necitljiv broj (${table}, ${label}): ocekivano 503 prije tijela, dobiveno ${res.answer}`);
       else if (db.used() !== 0) problems.push(`necitljiv broj (${table}, ${label}): odbijen pokusaj je ubrojen`);
     }
+  }
+  return problems;
+}
+
+/**
+ * Granice po korisniku i po IP-u: odbijanje prije tijela, uz zapis 'rate_limited', i zadana vrijednost kad je
+ * postavka neispravna. `load` ucitava svjez handler s dodatnim envom.
+ */
+export async function freePersonalProblems(load: (env: Record<string, string>) => Promise<FreeTotalHarness>): Promise<string[]> {
+  const problems: string[] = [];
+  const seedFree = (db: MemoryDb, n: number, fields: Record<string, unknown>) => {
+    for (let i = 0; i < n; i += 1) db.seed('generations', { status: 'free', ...fields });
+  };
+  const expectAnswer = async (h: FreeTotalHarness, db: MemoryDb, label: string, user: string, ip: string, expected: string) => {
+    const req = await freeRequest(user, ip);
+    const usedBefore = db.used();
+    const applied = h.applyCount();
+    const answer = await describeResponse(await h.handle(req));
+    if (answer !== expected) { problems.push(`${label}: ocekivano ${expected}, dobiveno ${answer}`); return; }
+    if (expected === '200') {
+      // Kontrola mjerila: dopusten zahtjev MORA procitati tijelo, inace "nije procitano" nista ne znaci.
+      if (!req.bodyUsed || h.applyCount() !== applied + 1) problems.push(`${label}: dopusten zahtjev nije obradjen`);
+      return;
+    }
+    if (req.bodyUsed || h.applyCount() !== applied) problems.push(`${label}: tijelo je procitano prije odbijanja`);
+    if (db.used() !== usedBefore) problems.push(`${label}: blokiran pokusaj je ubrojen`);
+    const rows = db.generations.filter((r) => r.status === 'rate_limited');
+    if (rows.length !== 1 || rows[0]?.user_id !== user || !rows[0]?.ip_hash || rows[0]?.doc_fingerprint == null) problems.push(`${label}: nema valjanog zapisa rate_limited`);
+  };
+
+  // IP hash se uzima iz zapisa stvarnog popravka, da test ne ponavlja soljenje.
+  const probe = await load({});
+  const probeDb = probe.reset();
+  probe.setOutcome('changed');
+  await probe.handle(await freeRequest('u-hash'));
+  const ipHash = String(probeDb.generations[0]?.ip_hash);
+
+  const CASES = [
+    // [oznaka, env, granica koja mora vrijediti]
+    ['postavljena', { REPAIR_FREE_DAILY_CAP: '2', REPAIR_FREE_IP_DAILY_CAP: '3' }, 2, 3],
+    ['prazna', { REPAIR_FREE_DAILY_CAP: '', REPAIR_FREE_IP_DAILY_CAP: '' }, 10, 40],
+    ['neispravna', { REPAIR_FREE_DAILY_CAP: 'abc', REPAIR_FREE_IP_DAILY_CAP: 'abc' }, 10, 40],
+  ] as const;
+  for (const [label, env, userCap, ipCap] of CASES) {
+    const h = await load({ REPAIR_FREE_TOTAL_DAILY_CAP: '1000', ...env });
+    h.setOutcome('changed');
+    let db = h.reset();
+    seedFree(db, userCap - 1, { user_id: 'u-1' });
+    await expectAnswer(h, db, `korisnik ispod granice (${label})`, 'u-1', '198.51.100.1', '200');
+    await expectAnswer(h, db, `korisnik na granici (${label})`, 'u-1', '198.51.100.1', '429 rate_limited free_user');
+    db = h.reset();
+    seedFree(db, ipCap - 1, { ip_hash: ipHash });
+    await expectAnswer(h, db, `IP ispod granice (${label})`, 'u-2', '203.0.113.7', '200');
+    await expectAnswer(h, db, `IP na granici (${label})`, 'u-3', '203.0.113.7', '429 rate_limited free_ip');
   }
   return problems;
 }

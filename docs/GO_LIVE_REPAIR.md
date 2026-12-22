@@ -150,6 +150,16 @@ Nove za repair:
   `0` = nijedan besplatni popravak, a prazna ili neispravna vrijednost = 200; vrijednosti koja granicu
   iskljucuje nema. Preko granice: 429 `reason:'free_total'` i redak `UKUPNA DNEVNA GRANICA BESPLATNIH
   POPRAVAKA DOSEGNUTA` u logu funkcije. Necitljiv broj: 503 `unavailable`.
+  Poznate granice (prihvaceno, ublazava ih captcha na prijavi, `docs/deploy/AUTH_CAPTCHA.md`, jer obje
+  traze mnogo racuna; potpuno zatvaranje trazi migraciju):
+  (1) brisanje racuna brise i njegove zapise, pa oslobadja mjesta u ukupnom broju;
+  (2) neispravna tijela se broje (do `REPAIR_UNCOUNTED_DAILY_CAP` po racunu), pa netko s vise anonimnih
+  racuna moze namjerno potrositi dnevnu granicu. Trosak ostaje omedjen, ali besplatni popravak tada
+  stane svima do isteka prozora.
+- [ ] Brojcane granice funkcije `repair-docx`: prazna ili neispravna vrijednost daje zadanu. `0` ili
+  negativno iskljucuje samo `REPAIR_MAX_CONCURRENT`, `REPAIR_MAX_PER_USER`, `REPAIR_STORAGE_DAILY_CAP` i
+  `REPAIR_UNCOUNTED_DAILY_CAP`. Kod `REPAIR_FREE_DAILY_CAP`, `REPAIR_FREE_IP_DAILY_CAP`,
+  `REPAIR_FREE_TOTAL_DAILY_CAP` i `DAILY_CAP` `0` znaci "nijedan", ne "bez granice".
 - [ ] `REPAIR_CLEANUP_CRON_SECRET` = nasumična tajna (`openssl rand -hex 32`). Koristi je
   i pg_cron u koraku C. Bez nje `cleanup-orphan-repairs` fail-closed vraća 401.
 - [ ] (opcijski) `REPAIR_MAX_DOCX_BYTES` (default 20MB), `REPAIR_CLEANUP_GRACE_MINUTES` (default 60).

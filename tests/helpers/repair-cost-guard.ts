@@ -35,6 +35,10 @@ export function repairCostGuardProblems(src: string): string[] {
   if (!/const log = async \(status: string, sId: string \| null\) => \{[\s\S]*?if \(!written\.error\) await dropAttempt\(admin, attempt\);/.test(src)) {
     out.push('repair-docx: zapis u report_generations ne brise rezervaciju (dvostruko brojanje)');
   }
+  const personal = src.indexOf('const personal = await freePersonalStatus(');
+  if (personal < 0 || (body >= 0 && personal > body)) out.push('repair-docx: besplatne granice po korisniku i IP-u nisu prije citanja tijela');
+  // Number('abc') je NaN, a usporedba s NaN uvijek false: tipfeler u postavci bi ugasio granicu.
+  if (/Number\(\s*Deno\.env/.test(src)) out.push('repair-docx: brojcana granica se cita bez resolveCap');
   if (/log\('(no_change|integrity_failed)'/.test(src)) out.push('repair-docx: ishod bez potrosnje ide u report_generations');
   return out;
 }

@@ -44,7 +44,7 @@ describe('free repair limits review', () => {
 
   it('fails closed if a limit moves or its environment expression changes', () => {
     const sourceWithoutIpCap = REPAIR_SOURCE.replace(
-      "const FREE_IP_DAILY_CAP = Number(Deno.env.get('REPAIR_FREE_IP_DAILY_CAP') ?? '40');",
+      "const FREE_IP_DAILY_CAP = resolveCap(Deno.env.get('REPAIR_FREE_IP_DAILY_CAP'), 40);",
       '',
     );
 
