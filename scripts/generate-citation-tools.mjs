@@ -355,7 +355,7 @@ const TOOL_JS = String.raw`
     if (!byAppearance) items.sort(function (a, b) { return C.compareReferences(a.inp, b.inp); });
     var listText = items.map(function (x) { return x.text; }).join('\n');
     el('bulk-output').innerHTML =
-      '<label for="bulk-result">Literatura (' + (byAppearance ? 'redoslijedom pojavljivanja' : 'abecedno') + ', ' + items.length + ') <a href="#" id="bulk-copy">kopiraj</a></label>' +
+      '<label for="bulk-result">Literatura (abecedno, ' + items.length + ') <a href="#" id="bulk-copy">kopiraj</a></label>' +
       '<textarea id="bulk-result" rows="' + Math.min(20, Math.max(4, items.length + 1)) + '"></textarea>' +
       warnings.map(function (w) { return '<div class="cit-missing">' + esc(w) + '</div>'; }).join('');
     el('bulk-result').value = listText;
