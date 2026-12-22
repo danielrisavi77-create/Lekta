@@ -35,6 +35,8 @@ import {
   findParagraphEndAfterMatch,
   patchHeadingFormat,
   clearDirectHeadingAlignment,
+  headingStyleAlignment,
+  protectedHeadingParagraphs,
   patchHeadingParagraphs,
   ensureHeadingStyles,
   markTocFieldsDirty,
@@ -636,13 +638,20 @@ export function headingFormatFixer(parts: DocxXmlParts, targets: HeadingLevelTar
   const afterBits: string[] = [];
   let sawFound = false; // barem jedna razina je pronadjena vec na cilju (already-ok signal)
 
-  const patched = targets.map((t) => {
+  const guarded = protectedHeadingParagraphs(parts.documentXml, stylesXml);
+  const patched = targets.map((target) => {
+    // Stil bez ijednog zapisa poravnanja vec je lijevo. Novi zapis bi naslovu rada na naslovnici
+    // promijenio "nije zapisano" u "lijevo", sto raspored naslovnice boduje kao odstupanje.
+    const t = target.alignLeft && guarded.inheritedCoverLevels.has(target.level) && headingStyleAlignment(stylesXml, target.level) === null ? { ...target, alignLeft: false } : target;
+    if (t !== target) sawFound = true;
     const res = patchHeadingFormat(stylesXml, t.level, t);
     if (res.applied) stylesXml = res.xml;
     else if (Object.values(res.found ?? {}).some(Boolean)) sawFound = true;
     return { t, res };
   });
-  const direct = clearDirectHeadingAlignment(parts.documentXml, stylesXml, targets.filter((t) => t.alignLeft).map((t) => t.level));
+  // Promjena stila ne smije stici do naslovnice ni promijeniti poravnanje izuzetih naslova.
+  const frozenXml = freezeFixedBoxParagraphs(parts.documentXml, parts.stylesXml, stylesXml, guarded).xml;
+  const direct = clearDirectHeadingAlignment(frozenXml, stylesXml, targets.filter((t) => t.alignLeft).map((t) => t.level));
 
   for (const { t, res } of patched) {
     const cleared = direct.byLevel.get(t.level) ?? 0;
@@ -1352,8 +1361,7 @@ const TOC_HEADING_TERMS = ['sadrzaj', 'contents', 'tableofcontents'];
 //    koji ne osvjezavaju polja na otvaranju (LibreOffice, Google Docs) i dalje prikazu placeholder
 //    tekst dok korisnik rucno ne osvjezi.
 //  - Ako "Sadrzaj" postoji SAMO ugnjezden (tablica/okvir), sidro se ne nadje na razini tijela pa je
-//    NO_OP (analyzeDocx sadrzajParagraphIndex broji i ugnjezdene odlomke pa repair-items ga svejedno
-//    moze ponuditi; ishod je siguran no-op, ne kriva izmjena).
+//    NO_OP; analyzeDocx tada ne daje sadrzajParagraphIndex, pa se stavka ni ne nudi.
 export function tocFieldFixer(parts: DocxXmlParts, target: TocFieldTarget): FixerOutput {
   if (!target || typeof target.sadrzajParagraphIndex !== 'number' || target.sadrzajParagraphIndex < 1) {
     return NO_OP(parts);

@@ -141,6 +141,21 @@ function readRun(xml: string, rPr: Node | undefined, prop: RunProp): { attr: str
   return null;
 }
 
+/** Podebljano i kurziv su prekidaci: element bez `w:val` znaci ukljuceno. Vrijedi najblizi zapis u lancu. */
+const TOGGLES = ['w:b', 'w:i'] as const;
+function readToggle(xml: string, rPr: Node | undefined, name: string): boolean | null {
+  const el = child(rPr, name);
+  return el ? !/^(?:0|false|off)$/.test(attr(xml, el, 'w:val') ?? '1') : null;
+}
+
+function resolveToggle(index: StyleIndex, runStyleId: string | null, paraStyleId: string | null, name: string): boolean {
+  for (const s of [...styleChain(index, runStyleId), ...styleChain(index, paraStyleId)]) {
+    const v = readToggle(index.xml, styleOwnRPr(s), name);
+    if (v !== null) return v;
+  }
+  return readToggle(index.xml, index.docDefaultRPr, name) ?? false;
+}
+
 function styleOwnPPr(style: Node): Node | undefined { return child(style, 'w:pPr'); }
 function styleOwnRPr(style: Node): Node | undefined { return child(style, 'w:rPr'); }
 
@@ -175,6 +190,12 @@ export function inheritedHeadingAlignments(original: string, aligned: string) {
   return changes.sort((a, b) => a.start - b.start);
 }
 
+/** Djelotvorno poravnanje stila odlomka (`null` kad ga nijedna razina ne zapisuje). */
+export function styleAlignmentResolver(stylesXml: string): (styleId: string | null) => string | null {
+  const index = indexStyles(stylesXml);
+  return (styleId) => resolvePara(index, styleId ?? index.defaultParagraphId, ALIGNMENT)?.[0] ?? null;
+}
+
 function resolveRun(index: StyleIndex, runStyleId: string | null, paraStyleId: string | null, prop: RunProp): { attr: string; value: string } | null {
   for (const s of [...styleChain(index, runStyleId), ...styleChain(index, paraStyleId)]) {
     const v = readRun(index.xml, styleOwnRPr(s), prop);
@@ -193,6 +214,11 @@ function isFixedFrame(xml: string, p: Node): boolean {
 function insideTextBox(p: Node): boolean {
   for (let a = p.parent; a; a = a.parent) if (a.name === 'w:txbxContent') return true;
   return false;
+}
+
+function ownerParagraph(n: Node): Node | null {
+  for (let a = n.parent; a; a = a.parent) if (a.name === 'w:p') return a;
+  return null;
 }
 
 /**
@@ -261,21 +287,31 @@ export interface FixedBoxFreezeResult {
   frozenParagraphs: number;
 }
 
+/** Dodatni zasticeni odlomci po pocetku u `documentXml`: cijeli izgled ili samo poravnanje. */
+export interface ProtectedParagraphs { full: ReadonlySet<number>; alignment: ReadonlySet<number> }
+
 /**
  * Zamrzni djelotvorna svojstva odlomaka okvira fiksne velicine koja bi promjena `stylesBefore`
  * u `stylesAfter` promijenila. Bez promjene stilova ili bez okvira vraca ISTI niz.
  */
-export function freezeFixedBoxParagraphs(documentXml: string, stylesBefore: string, stylesAfter: string): FixedBoxFreezeResult {
-  if (stylesBefore === stylesAfter || !/<w:txbxContent\b|<w:framePr\b|<wp:anchor\b|position\s*:\s*absolute/i.test(documentXml)) return { xml: documentXml, frozenParagraphs: 0 };
+export function freezeFixedBoxParagraphs(documentXml: string, stylesBefore: string, stylesAfter: string, extra?: ProtectedParagraphs): FixedBoxFreezeResult {
+  if (stylesBefore === stylesAfter) return { xml: documentXml, frozenParagraphs: 0 };
+  if (!extra?.full.size && !extra?.alignment.size && !/<w:txbxContent\b|<w:framePr\b|<wp:anchor\b|position\s*:\s*absolute/i.test(documentXml)) return { xml: documentXml, frozenParagraphs: 0 };
   const tree = parseTree(documentXml);
-  const paragraphs = fixedBoxParagraphs(documentXml, tree);
+  // Bez `extra` stite se okviri; s njim SAMO navedeni odlomci (popravak naslova okvire inace ne stiti).
+  const paragraphs: Array<{ p: Node; ownOnly: boolean; alignOnly?: boolean; toggles?: boolean }> = extra ? [] : fixedBoxParagraphs(documentXml, tree);
+  if (extra) walk(tree, (n) => {
+    if (n.name !== 'w:p' || n.selfClosing) return;
+    const full = extra.full.has(n.start);
+    if (full || extra.alignment.has(n.start)) paragraphs.push({ p: n, ownOnly: !full, alignOnly: !full, toggles: full });
+  });
   if (!paragraphs.length) return { xml: documentXml, frozenParagraphs: 0 };
   const before = indexStyles(stylesBefore);
   const after = indexStyles(stylesAfter);
   const edits: Edit[] = [];
   let frozen = 0;
 
-  for (const { p, ownOnly } of paragraphs) {
+  for (const { p, ownOnly, alignOnly, toggles } of paragraphs) {
     const pPr = child(p, 'w:pPr');
     const ownStyle = attr(documentXml, child(pPr, 'w:pStyle'), 'w:val');
     const styleBefore = ownStyle ?? before.defaultParagraphId;
@@ -284,11 +320,13 @@ export function freezeFixedBoxParagraphs(documentXml: string, stylesBefore: stri
 
     // Svojstva odlomka; numerirani odlomak ima razinu numeracije izmedju stila i izravnog.
     const paraValues: Values = new Map();
-    if (!child(pPr, 'w:numPr')) {
-      for (const prop of PARA_PROPS) {
+    if (extra || !child(pPr, 'w:numPr')) {
+      for (const prop of extra ? [ALIGNMENT] : PARA_PROPS) {
         if (readPara(documentXml, pPr, prop)) continue;
         const was = resolvePara(before, styleBefore, prop);
         const now = resolvePara(after, styleAfter, prop);
+        // Naslov bez zapisanog poravnanja vec je lijevo: izravni zapis bi bio suvisan.
+        if (extra && !was) continue;
         if ((was ?? []).join('|') === (now ?? []).join('|')) continue;
         const value = was ?? [...prop.fallback];
         addValue(paraValues, prop.element, prop.attrs.map((a, i) => [a, value[i]] as [string, string]).filter(([, v]) => v !== ''));
@@ -298,9 +336,10 @@ export function freezeFixedBoxParagraphs(documentXml: string, stylesBefore: stri
     // Svojstva oznake odlomka (`w:pPr/w:rPr`): o njima ovisi visina praznog retka u okviru.
     const markValues: Values = new Map();
     const markRPr = child(pPr, 'w:rPr');
-    for (const prop of RUN_PROPS) {
+    for (const prop of alignOnly ? [] : RUN_PROPS) {
       if (readRun(documentXml, markRPr, prop)) continue;
       const was = resolveRun(before, null, styleBefore, prop);
+      if (extra && !was) continue;
       const now = resolveRun(after, null, styleAfter, prop);
       if (was?.attr === now?.attr && was?.value === now?.value) continue;
       addValue(markValues, prop.element, [[was?.attr ?? prop.attrs[prop.attrs.length - 1], was?.value ?? prop.fallback]]);
@@ -323,7 +362,7 @@ export function freezeFixedBoxParagraphs(documentXml: string, stylesBefore: stri
     // Runovi odlomka (i oni u hipervezama, poljima i ugnijezdenim kontrolama). `w:rPr` je po shemi
     // prvo dijete `w:r`, pa novi ide odmah iza otvarajuceg taga.
     if (!ownOnly) walk(p, (r) => {
-      if (r.name !== 'w:r' || r.selfClosing) return;
+      if (r.name !== 'w:r' || r.selfClosing || (extra && ownerParagraph(r) !== p)) return;
       const rPr = child(r, 'w:rPr');
       const runStyle = attr(documentXml, child(rPr, 'w:rStyle'), 'w:val');
       const values: Values = new Map();
@@ -331,8 +370,15 @@ export function freezeFixedBoxParagraphs(documentXml: string, stylesBefore: stri
         if (readRun(documentXml, rPr, prop)) continue;
         const was = resolveRun(before, runStyle, styleBefore, prop);
         const now = resolveRun(after, runStyle, styleAfter, prop);
+        // Vrijednost koju dokument nije zapisao ne izmislja se na naslovnici.
+        if (extra && !was) continue;
         if (was?.attr === now?.attr && was?.value === now?.value) continue;
         addValue(values, prop.element, [[was?.attr ?? prop.attrs[prop.attrs.length - 1], was?.value ?? prop.fallback]]);
+      }
+      for (const name of toggles ? TOGGLES : []) {
+        if (readToggle(documentXml, rPr, name) !== null) continue;
+        const was = resolveToggle(before, runStyle, styleBefore, name);
+        if (was !== resolveToggle(after, runStyle, styleAfter, name)) addValue(values, name, [['w:val', was ? '1' : '0']]);
       }
       if (!values.size) return;
       edits.push(rPr
