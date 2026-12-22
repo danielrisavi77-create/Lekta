@@ -19,9 +19,10 @@ import { runClosedLoopCase } from './helpers/closed-loop-runner';
 const WORD_NS = 'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"';
 const stylesXml = `<w:styles ${WORD_NS}><w:style w:type="paragraph" w:styleId="Normal"><w:name w:val="Normal"/></w:style><w:style w:type="paragraph" w:styleId="Heading1"><w:name w:val="heading 1"/></w:style></w:styles>`;
 
-// Nepotpuna/pogresna naslovnica: 2 odlomka (drugi nosi w:br type="page" da firstPageParagraphs
+// Nepotpuna naslovnica bez ustanove i vrste rada (zadnji redak nosi w:br type="page" da firstPageParagraphs
 // prepozna kraj prve stranice kao "confident"), zatim Uvod na drugoj stranici.
-const brokenBody = `${paragraph('Nepotpuna naslovnica')}<w:p><w:r><w:t>Stari redak</w:t><w:br w:type="page"/></w:r></w:p>${paragraph('Uvod', 'Heading1')}${paragraph('Tijelo teksta rada nakon naslovnice.')}`;
+const FRONT = ['Studentica: Ana Primjer', 'Sveučilišni diplomski studij politologije', 'Ustavno sudovanje', 'Mentorica: prof. dr. sc. Iva Uzorak', 'Zagreb, rujan 2026.'];
+const brokenBody = `${paragraph(FRONT[0])}${paragraph(FRONT[1])}${paragraph(FRONT[2], 'Heading1')}${paragraph(FRONT[3])}<w:p><w:r><w:t>${FRONT[4]}</w:t><w:br w:type="page"/></w:r></w:p>${paragraph('Uvod', 'Heading1')}${paragraph('Tijelo teksta rada nakon naslovnice.')}`;
 
 const CASES: Array<{ profileId: string; level: string }> = [
   { profileId: 'fpzg-politologija-diplomski', level: 'graduate' },
@@ -38,14 +39,14 @@ describe('Repair Engine closed-loop: title-page-fixer (sluzbeni FPZG predlosci)'
       buildBrokenDocx: () => packageDoc({ documentXml: documentXml(brokenBody), stylesXml }),
       buildItems: (before, p) => titlePageRepairableItem(before, p, template),
       // Fixer REGENERIRA cijelu omedjenu prvu stranicu prema sluzbenom rasporedu - ocekivana
-      // promjena teksta (jedini nacin da "nepotpuna"/pogresna naslovnica postane ispravna).
+      // promjena teksta: redci predloska se dodaju, a svaki postojeci mora ostati (isResolved).
       allowTextChange: true,
       targetTitles: [],
       // Dokaz uspjeha: regenerirana prva stranica sadrzi sluzbeni element predloska (naziv
-      // sveucilista) koji "nepotpuna naslovnica" ulaz nikad nije imao.
+      // sveucilista) koji nepotpuni ulaz nije imao, i svaki redak koji jest.
       isResolved: (after) => {
-        const front = (after?.preview?.paragraphs ?? []).slice(0, 4).map((p: any) => p.text).join(' ');
-        return /sveučilište/i.test(front);
+        const front = (after?.preview?.paragraphs ?? []).slice(0, 9).map((p: any) => p.text);
+        return /sveučilište/i.test(front.slice(0, 4).join(' ')) && FRONT.every((line) => front.includes(line));
       },
     });
   }, 30000);

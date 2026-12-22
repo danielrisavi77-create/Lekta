@@ -13,6 +13,7 @@
 import { makeCheck, unmeasurableCheck, issue, type Check } from '../checks.ts';
 import { near } from '../../audits/metrics.ts';
 import { normalize } from '../../utils/helpers.ts';
+import { alignmentLabel, hrNumber } from './display.ts';
 import { dominantGap, type CoverageMode } from './dominant-coverage.ts';
 
 /** Polja slozenog profila koja propisuju oblik fusnota. */
@@ -59,8 +60,8 @@ export function evaluateFootnoteFormat(d: FootnoteDominants, footnoteCount: numb
   const r = footnoteRules(profile);
   const dims: Array<{ label: string; want: string; v: Verdict }> = [];
   if (r.fonts.length) dims.push({ label: 'font', want: r.fonts.join(' ili '), v: verdict(d.font, (v) => r.fonts.some((x) => normalize(x) === normalize(v))) });
-  if (r.sizes.length) dims.push({ label: 'veličina', want: `${r.sizes.join(' ili ')} pt`, v: verdict(d.size, (v) => r.sizes.some((x) => near(Number(v), x, 0.1))) });
-  if (r.spacing != null) { const want = r.spacing; dims.push({ label: 'prored', want: `prored ${want}`, v: verdict(d.spacing, (v) => near(Number(v), want, 0.12)) }); }
+  if (r.sizes.length) dims.push({ label: 'veličina', want: `${r.sizes.map((x) => hrNumber(x)).join(' ili ')} pt`, v: verdict(d.size, (v) => r.sizes.some((x) => near(Number(v), x, 0.1))) });
+  if (r.spacing != null) { const want = r.spacing; dims.push({ label: 'prored', want: `prored ${hrNumber(want)}`, v: verdict(d.spacing, (v) => near(Number(v), want, 0.12)) }); }
   if (r.justify) dims.push({ label: 'poravnanje', want: 'obostrano poravnanje', v: verdict(d.align, (v) => v === 'both' || v === 'distribute') });
   if (!dims.length) return null;
   if (!(footnoteCount > 0)) return unmeasurableCheck('formatting', TITLE, 'Dokument nema nijednu Word fusnotu, pa oblikovanje fusnota nije bilo moguće izmjeriti.');
@@ -71,7 +72,7 @@ export function evaluateFootnoteFormat(d: FootnoteDominants, footnoteCount: numb
   const max = round2((FULL * measured.length) / dims.length);
   const ok = !bad.length;
   const sp = Number(d.spacing.value);
-  const detail = `font ${d.font.value || 'nije očitan'} · ${d.size.value || '?'} pt · prored ${d.spacing.value ? sp.toFixed(2) : '?'} · poravnanje ${d.align.value || '?'}` + (unknown.length ? ` · nije izmjereno: ${unknown.map((x) => x.label).join(', ')}` : '');
+  const detail = `font ${d.font.value || 'nije očitan'} · ${d.size.value ? hrNumber(d.size.value) : '?'} pt · prored ${d.spacing.value ? hrNumber(sp, 2) : '?'} · poravnanje ${d.align.value ? alignmentLabel(d.align.value) : '?'}` + (unknown.length ? ` · nije izmjereno: ${unknown.map((x) => x.label).join(', ')}` : '');
   const title = profile.legalFootnoteProfile ? 'Fusnote odstupaju od pravnog profila' : 'Fusnote odstupaju od profila';
   return makeCheck('formatting', TITLE, ok ? 'pass' : 'warn', ok ? max : round2(max / 3), max, detail,
     ok ? null : issue('warning', 'formatting', title, `Profil očekuje: ${dims.map((x) => x.want).join(', ')}. Odstupa: ${bad.map((x) => x.label).join(', ')}.`, 'Fusnote'));

@@ -9447,8 +9447,8 @@
       "automaticTestSummary": {
         "profileCoveragePassCount": 15,
         "profileCoverageFailCount": 0,
-        "realCorpusPassCount": 0,
-        "realCorpusReviewCount": 1,
+        "realCorpusPassCount": 1,
+        "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
         "syntheticClosedLoopPassCount": 15,
@@ -9549,7 +9549,7 @@
           "realDocxSampleCount": 1,
           "automaticTests": {
             "profileCoverage": "pass",
-            "realCorpus": "review",
+            "realCorpus": "pass",
             "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
@@ -9568,7 +9568,7 @@
             }
           },
           "realCorpusOutcomes": {
-            "review": 1
+            "pass": 1
           },
           "manualReviewReasons": [
             "stvarni-docx-trazi-rucni-pregled"
@@ -19471,8 +19471,8 @@
       "automaticTestSummary": {
         "profileCoveragePassCount": 2,
         "profileCoverageFailCount": 0,
-        "realCorpusPassCount": 0,
-        "realCorpusReviewCount": 1,
+        "realCorpusPassCount": 1,
+        "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
         "syntheticClosedLoopPassCount": 2,
@@ -19575,7 +19575,7 @@
           "realDocxSampleCount": 1,
           "automaticTests": {
             "profileCoverage": "pass",
-            "realCorpus": "review",
+            "realCorpus": "pass",
             "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
@@ -19594,7 +19594,7 @@
             }
           },
           "realCorpusOutcomes": {
-            "review": 1
+            "pass": 1
           },
           "manualReviewReasons": [
             "stvarni-docx-trazi-rucni-pregled"
@@ -22288,8 +22288,8 @@
       "automaticTestSummary": {
         "profileCoveragePassCount": 10,
         "profileCoverageFailCount": 0,
-        "realCorpusPassCount": 0,
-        "realCorpusReviewCount": 2,
+        "realCorpusPassCount": 2,
+        "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
         "syntheticClosedLoopPassCount": 10,
@@ -22501,7 +22501,7 @@
           "realDocxSampleCount": 2,
           "automaticTests": {
             "profileCoverage": "pass",
-            "realCorpus": "review",
+            "realCorpus": "pass",
             "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
@@ -22520,7 +22520,7 @@
             }
           },
           "realCorpusOutcomes": {
-            "review": 2
+            "pass": 2
           },
           "manualReviewReasons": [
             "stvarni-docx-trazi-rucni-pregled"
@@ -27149,8 +27149,8 @@
       "automaticTestSummary": {
         "profileCoveragePassCount": 5,
         "profileCoverageFailCount": 0,
-        "realCorpusPassCount": 0,
-        "realCorpusReviewCount": 1,
+        "realCorpusPassCount": 1,
+        "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
         "syntheticClosedLoopPassCount": 5,
@@ -27206,7 +27206,7 @@
           "realDocxSampleCount": 1,
           "automaticTests": {
             "profileCoverage": "pass",
-            "realCorpus": "review",
+            "realCorpus": "pass",
             "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
@@ -27225,7 +27225,7 @@
             }
           },
           "realCorpusOutcomes": {
-            "review": 1
+            "pass": 1
           },
           "manualReviewReasons": [
             "stvarni-docx-trazi-rucni-pregled"
@@ -35905,8 +35905,8 @@
     "facultiesWithoutRealDocx": 132,
     "profilesWithoutRealDocx": 495,
     "profileCoverageFailCount": 0,
-    "realCorpusPassCount": 0,
-    "realCorpusReviewCount": 5,
+    "realCorpusPassCount": 5,
+    "realCorpusReviewCount": 0,
     "realCorpusNoOpCount": 2,
     "realCorpusFailCount": 0,
     "syntheticClosedLoopPassCount": 457,
