@@ -1,5 +1,6 @@
 import { extractBodyParagraphs } from './typography-structure.ts';
 import { anchorTextOfXml } from '../repair/anchor-text.ts';
+import { hasTocLeader, matchPageTail } from '../repair/page-tail.ts';
 // L1 (DAN-1629): normalizacija i matcher aliasa zive u zajednickoj jezgri, jedan izvor za .docx analizu i jezgru.
 import { matchesAlias, normalize, normalizedWithoutLeadingNumber } from '../core/text.ts';
 
@@ -244,11 +245,6 @@ export function rangesByParagraphIndex(
   return byIndex;
 }
 
-/** Vodilica sadrzaja: tri ili vise tocaka ili trotocki, pa najvise broj stranice do kraja. */
-const TOC_LEADER = /[.…]{3,}[\s.…]*\d{0,4}\s*$/u;
-/** "Naslov 3": tekst sa slovom, razmak i broj stranice na kraju (oblik nakon zamjene tabulatora). */
-const TOC_PAGE_TAIL = /^(.*\p{L}.*?)\s+\d{1,4}\s*$/u;
-
 /**
  * Indeksi odlomaka koji su STAVKE SADRZAJA, rucnog ili Wordova polja. Takav odlomak nije naslov
  * dijela, nije trazeni "Uvod" i nikad nije sidro za umetanje.
@@ -277,12 +273,12 @@ export function tocEntryParagraphIndices(paragraphs: readonly ParagraphLike[], x
   const out = new Set<number>();
   for (const paragraph of paragraphs) {
     const text = paragraph.text;
-    if (/<w:pStyle\b[^>]*w:val=["']TOC[1-9]["']/i.test(xmlOf(paragraph.index)) || TOC_ENTRY_TAIL.test(text) || TOC_LEADER.test(text)) { out.add(paragraph.index); continue; }
+    if (/<w:pStyle\b[^>]*w:val=["']TOC[1-9]["']/i.test(xmlOf(paragraph.index)) || TOC_ENTRY_TAIL.test(text) || hasTocLeader(text)) { out.add(paragraph.index); continue; }
     // Odlomak s razinom ili stilom naslova je naslov, ne stavka: "Sažetak" i "Sažetak 3" kao dva
     // naslova moraju ostati DVOJBA (test "pregazena oznaka ne smije ugasiti zastitu ...").
     if (typeof paragraph.headingLevel === 'number' && paragraph.headingLevel >= 1) continue;
     if (/<w:pStyle\b[^>]*w:val=["'](?:Heading|Naslov)[1-9]["']/i.test(xmlOf(paragraph.index))) continue;
-    const tail = text.match(TOC_PAGE_TAIL);
+    const tail = matchPageTail(text);
     if (tail && keys.has(normalizedWithoutLeadingNumber(tail[1]))) out.add(paragraph.index);
   }
   return out;
