@@ -5,6 +5,9 @@ import { categorySummaryHtml } from './category-summary';
 import { priorityFindingsHtml } from './priority-findings';
 import { findingSummary, findingSummaryHtml, type FindingSummary } from './finding-summary';
 import { pluralHr } from './plural-hr';
+import { NEMA_SLUZBENIH_PRAVILA } from '../official-score';
+import { syncIgnoredRepairs } from './ignored-repair';
+import { ignoredFindingsHtml } from './ignored-findings';
 import { bindDocumentDna, documentDnaHtml } from './document-dna';
 import type { DocumentDnaModel } from '../../results/document-dna-model';
 import type { RepairOutlookModel } from './repair-outlook';
@@ -126,7 +129,7 @@ function primaryAction(model: VisualResultModel, repairAvailable: boolean): Resu
     //
     // CITA SE CIJELI `findings.document`, ne `findings.top`: prva izvedba Z8 je gledala samo prva
     // tri nalaza, pa je dokument kojem je popravljiv tek cetvrti ostajao bez mete (i bez ulaza).
-    const target = model.findings.document.find((finding) => finding.capabilities.repair);
+    const target = model.findings.document.find((finding) => finding.capabilities.repair && finding.status !== 'ignored');
     const meta = target ? { findingId: target.id } : {};
     // Interni naziv simulate-repair ostaje kompatibilan ulaz u pregled mogucnosti,
     // ne obecanje simulacije ni automatskog izvrsenja.
@@ -156,6 +159,10 @@ function findingIdAttr(action: ResultsCockpitAction | null): string {
 }
 
 function statusCopy(model: VisualResultModel): { label: string; description: string; tone: string } {
+  // Bez sluzbenih pravila cist prolaz nije potvrda spremnosti, pa nema ni zelenog tona ni presude.
+  if (model.readiness.kind === 'clear' && model.score.kind === 'unscored' && model.score.noOfficialRules) {
+    return { label: model.score.label, description: model.score.reason, tone: 'manual-review' };
+  }
   if (model.readiness.kind === 'blocked') return { label: model.readiness.label || 'Nije spremno za predaju', description: model.readiness.description, tone: 'blocked' };
   if (model.readiness.kind === 'needs-work') return { label: model.readiness.label || 'Treba doraditi prije predaje', description: model.readiness.description, tone: 'needs-work' };
   if (model.readiness.kind === 'manual-review') return { label: model.readiness.label || 'Potrebna je ručna provjera', description: model.readiness.description, tone: 'manual-review' };
@@ -246,7 +253,9 @@ function marksHtml(model: VisualResultModel): string {
   const natpis = potvrden ? 'Izvori pravila potvrđeni' : 'Provjeri izvore pravila';
   const dokaz = model.header.evidenceClaim;
   const opis = dokaz?.proof === 'direct' ? 'Popravak je testiran na ovom profilu'
-    : dokaz?.proof === 'inherited' ? 'Dokaz o popravku preuzet je sa srodnog profila' : dokaz?.label;
+    : dokaz?.proof === 'inherited' ? 'Dokaz o popravku preuzet je sa srodnog profila'
+      // Natpis uz prsten vec kaze da sluzbenih pravila nema; ista recenica dvaput bila bi sum.
+      : dokaz?.claim === 'E' ? 'Nalazi dolaze iz opće provjere' : dokaz?.label;
   return '<p class="cockpit-marks">'
     + `<span class="cockpit-mark${potvrden ? ' cockpit-mark--confirmed' : ''}">`
     + `<span aria-hidden="true">${potvrden ? '✓' : 'ℹ'}</span> ${escapeHtml(natpis)}</span>`
@@ -286,12 +295,14 @@ const PECAT: Readonly<Partial<Record<string, string>>> = {
 function verdictRingHtml(sazetak: FindingSummary, tone: string, marks = '', authoritative = true): string {
   const ocjena = sazetak.ocjena;
   const udio = ocjena ? Math.max(0, Math.min(100, Math.round((ocjena.vrijednost / ocjena.od) * 100))) : 0;
-  const broj = ocjena ? ocjena.vrijednost : sazetak.provjerenoPravila;
+  // Bez sluzbenih pravila u prstenu nema NIJEDNOG broja: i broj provjera bi se citao kao ocjena.
+  const bez = sazetak.bezSluzbenihPravila === true;
+  const broj = ocjena ? ocjena.vrijednost : bez ? 'bez ocjene' : sazetak.provjerenoPravila;
   const pravila = `${sazetak.provjerenoPravila} ${pluralHr(sazetak.provjerenoPravila, ['pravilo', 'pravila', 'pravila'])}`;
   const opis = ocjena
     ? `Tehnička ocjena ${ocjena.vrijednost} od ${ocjena.od}`
-    : `Provjereno ${pravila}, ovaj profil ne boduje`;
-  const natpis = ocjena ? 'tehnička ocjena / 100' : `Provjereno ${pravila} · ovaj profil ne boduje`;
+    : bez ? NEMA_SLUZBENIH_PRAVILA : `Provjereno ${pravila}, ovaj profil ne boduje`;
+  const natpis = ocjena ? 'tehnička ocjena / 100' : bez ? NEMA_SLUZBENIH_PRAVILA : `Provjereno ${pravila} · ovaj profil ne boduje`;
   // PECAT SE NE CRTA KAD PREDLOZAK NEMA NATPIS ZA OVAJ TON: izmisljen natpis je gori od
   // izostanka pecata, jer H1 vec izrice presudu punim tekstom.
   const pecatNatpis = authoritative ? PECAT[tone] : undefined;
@@ -300,7 +311,7 @@ function verdictRingHtml(sazetak: FindingSummary, tone: string, marks = '', auth
       + `${escapeHtml(pecatNatpis)}</p>`
     : '';
   return '<div class="cockpit-ring-wrap">'
-    + `<div class="cockpit-ring${ocjena ? '' : ' cockpit-ring--nema'}" data-cockpit-score="${ocjena ? 'scored' : 'none'}"`
+    + `<div class="cockpit-ring${ocjena ? '' : ' cockpit-ring--nema'}${bez ? ' cockpit-ring--bez' : ''}" data-cockpit-score="${ocjena ? 'scored' : 'none'}"`
     + ` data-verdict-tone="${tone}" style="--ck-ring:${udio}" role="img" aria-label="${escapeHtml(opis)}">`
     + `<span class="cockpit-ring__core">${broj}</span></div>`
     + `<span class="cockpit-ring__label">${escapeHtml(natpis)}</span>`
@@ -329,6 +340,8 @@ export function renderResultsCockpit(mount: HTMLElement, model: VisualResultMode
     _rlUvoz?: { readonly kljuc: string; readonly rok: number; timer: number };
   };
   // POLOZAJ PREZIVLJAVA ponovnu montazu; vidi `startIndex` u `desk-mount.ts`.
+  syncIgnoredRepairs(model.repairItems, model.findings.document);
+  const zanemareniOtvoreni = mount.querySelector<HTMLDetailsElement>('[data-cockpit-ignored]')?.open === true;
   const prethodniIndex = drzac._desk?.index ?? 0;
   drzac._desk?.dispose();
   drzac._desk = null;
@@ -364,7 +377,7 @@ export function renderResultsCockpit(mount: HTMLElement, model: VisualResultMode
   const sazetak = findingSummary(model.signals, model.score, model.readiness.authoritative, options.repairAvailable);
   // STROP SE UZIMA SAMO KAD JE POZNAT. `unavailable` model (profil bez bodovanih provjera) nema
   // sto obecati, pa se druga polovica recenice izostavlja umjesto da se izmisli brojka.
-  const strop = (sazetak.automatski ?? 0) > 0 && options.repairOutlook?.kind === 'available' ? options.repairOutlook.ceilingScore : null;
+  const strop = model.score.kind === 'scored' && (sazetak.automatski ?? 0) > 0 && options.repairOutlook?.kind === 'available' ? options.repairOutlook.ceilingScore : null;
   // OCJENA IDE I U TRAKU (Z15). Kokpit je jedino mjesto koje je vec zna, pa je ovo uzak izlaz
   // prema traki; bez montirane trake je no-op, pa kokpit ne mora znati na kojoj je ruti.
   // NEBODOVAN MODEL NEMA STO POKAZATI U TRAKI: `unscored` (profil bez bodovanih provjera) daje
@@ -433,7 +446,10 @@ export function renderResultsCockpit(mount: HTMLElement, model: VisualResultMode
     // Z34 dobiva isti domacin (`data-desk-host`), da ulaz "ima li stola" ostane jedan ugovor.
     stol
       ? `<div data-desk-host${live ? ' data-rl-host' : ''}></div>`
-      : priorityFindingsHtml(model.findings.top, options.repairAvailable),
+      : sazetak.bezSluzbenihPravila && !model.findings.top.length
+        ? '<div class="cockpit-empty">Opća provjera nema što prikazati.</div>'
+        : priorityFindingsHtml(model.findings.top, options.repairAvailable, model.readiness.authoritative),
+    ignoredFindingsHtml(model.findings.document, model.readiness.authoritative, zanemareniOtvoreni),
     '</section>',
     // SEKUNDARNI LISTOVI: DNA i kategorije u JEDNOM redu ispod stola, prigusenim tonom. Oba su
     // pregled, ne radnja, pa ne smiju tezinom konkurirati presudi i stolu iznad.
@@ -465,6 +481,7 @@ export function renderResultsCockpit(mount: HTMLElement, model: VisualResultMode
         items: stol.items,
         startIndex: prethodniIndex,
         repairAvailable: options.repairAvailable,
+        authoritative: model.readiness.authoritative,
         esc: escapeHtml,
         // Prazan plan se ne nudi: gumb koji vodi na "nema zahvata" je losiji od izostanka gumba.
         planHtml: plan.prazan ? null : repairPlanHtml(plan, escapeHtml),
@@ -588,6 +605,13 @@ export function renderResultsCockpit(mount: HTMLElement, model: VisualResultMode
   }));
   mount.querySelectorAll<HTMLButtonElement>('[data-finding-reopen]').forEach((button) => button.addEventListener('click', () => {
     const findingId = button.closest<HTMLElement>('[data-finding-id]')?.dataset.findingId;
-    if (findingId) options.onAction?.({ kind: 'reopen', findingId });
+    if (!findingId) return;
+    options.onAction?.({ kind: 'reopen', findingId });
+    // Kokpit se ponovno nacrtao pa je gumb nestao: fokus ide na popis, a bez njega na naslov stola.
+    const doc = mount.ownerDocument;
+    if (doc.activeElement && doc.activeElement !== doc.body && doc.activeElement.isConnected) return;
+    const cilj = mount.querySelector<HTMLElement>('[data-cockpit-ignored] summary') ?? mount.querySelector<HTMLElement>('#cockpitPriorityTitle');
+    if (cilj?.id) cilj.tabIndex = -1;
+    cilj?.focus();
   }));
 }

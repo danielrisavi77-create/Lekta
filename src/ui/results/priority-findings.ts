@@ -1,14 +1,10 @@
 import type { FindingScope } from '../finding-view-model';
 import type { VisualFindingModel } from './visual-result-model';
 import { escapeHtml } from '../../utils/helpers';
+import { razinaNalaza } from './finding-level';
 
 function categoryLabel(category: string): string {
   return ({ formatting: 'Oblikovanje', structure: 'Struktura', citations: 'Citiranje', elements: 'Elementi', submission: 'Predaja', scope: 'Opseg' } as Record<string, string>)[category] ?? 'Provjera';
-}
-function severityLabel(severity: VisualFindingModel['severity']): string {
-  if (severity === 'error') return 'Kriti\u010Dno';
-  if (severity === 'warning') return 'Va\u017Eno';
-  return 'Informativno';
 }
 function scopeLabel(scope: FindingScope): string {
   if (scope.kind === 'anchor') return scope.footnoteId != null ? 'Bilje\u0161ka ' + scope.footnoteId : 'Odlomak ' + scope.paragraphIndex;
@@ -58,14 +54,14 @@ export function evidenceHtml(finding: VisualFindingModel): string {
  * `ordinal` je REDOSLIJED U POPISU (1, 2, 3), ne `finding.priorityRank`. Rank je interna ljestvica
  * 0 do 4 pa je uz preskocene razine na ekranu ispisivao "02, 04, 04", sto se cita kao broj nalaza.
  */
-export function priorityFindingHtml(finding: VisualFindingModel, repairAvailable: boolean, ordinal = 1): string {
+export function priorityFindingHtml(finding: VisualFindingModel, repairAvailable: boolean, ordinal = 1, autoritativno = true): string {
   const action = findingAction(finding, repairAvailable);
   const measured = finding.measured ? '<div class="cockpit-finding__answer"><strong>Izmjereno</strong><p>' + escapeHtml(finding.measured) + '</p></div>' : '';
   const expected = finding.expected ? '<div class="cockpit-finding__answer"><strong>O\u010Dekivano</strong><p>' + escapeHtml(finding.expected) + '</p></div>' : '';
   return [
     '<article class="cockpit-finding cockpit-finding--', escapeHtml(finding.severity), ' cockpit-finding--', escapeHtml(finding.status), '" data-cockpit-finding data-cockpit-priority-card data-finding-id="', escapeHtml(finding.id), '">',
     '<div class="cockpit-finding__index">', String(ordinal).padStart(2, '0'), '</div><div class="cockpit-finding__body">',
-    '<div class="cockpit-finding__meta"><span>', severityLabel(finding.severity), '</span><span>', categoryLabel(finding.category), '</span></div><h3>', escapeHtml(finding.title), '</h3>',
+    '<div class="cockpit-finding__meta"><span>', razinaNalaza(finding.severity, autoritativno).kratko, '</span><span>', categoryLabel(finding.category), '</span></div><h3>', escapeHtml(finding.title), '</h3>',
     '<div class="cockpit-finding__answer"><strong>Za\u0161to</strong><p>', escapeHtml(finding.explanation), '</p></div>',
     '<div class="cockpit-finding__answer"><strong>\u0160to napraviti</strong><p>', recommendation(finding, repairAvailable), '</p></div>',
     measured, expected, locationHtml(finding), evidenceHtml(finding),
@@ -73,12 +69,12 @@ export function priorityFindingHtml(finding: VisualFindingModel, repairAvailable
     decisionHtml(finding), '</div></div></article>',
   ].join('');
 }
-export function priorityFindingsHtml(findings: readonly VisualFindingModel[], repairAvailable: boolean): string {
+export function priorityFindingsHtml(findings: readonly VisualFindingModel[], repairAvailable: boolean, autoritativno = true): string {
   if (!findings.length) return '<div class="cockpit-empty">Nema otvorenih nalaza za prikaz.</div>';
   // Kartice idu u VLASTITI omotac, ne izravno u sekciju: bez njega su one 2., 3. i 4. dijete
   // sekcije (prvo je naslov), pa nijedan `:nth-child(1..3)` selektor ne pogodi nista, a razmak
   // medju karticama nema na cemu zivjeti.
   return '<div class="cockpit-priority__list">'
-    + findings.slice(0, 3).map((finding, index) => priorityFindingHtml(finding, repairAvailable, index + 1)).join('')
+    + findings.slice(0, 3).map((finding, index) => priorityFindingHtml(finding, repairAvailable, index + 1, autoritativno)).join('')
     + '</div>';
 }

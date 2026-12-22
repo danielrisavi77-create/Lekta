@@ -297,7 +297,7 @@ export function buildIndexPage(pages, catalog, unitMeta) {
   const relPath = '/alati/naslovnica/index.html';
   const canonical = `${SITE_ORIGIN}${relPath}`;
   const title = 'Naslovnica po fakultetu | Lekta';
-  const description = 'Sluzbeni raspored naslovnice po fakultetu, s izvorom i besplatnim generatorom. Odaberi svoju ustanovu.';
+  const description = 'Službeni raspored naslovnice po fakultetu, s izvorom i besplatnim generatorom. Odaberi svoju ustanovu.';
   const byUnit = new Map();
   for (const p of pages) {
     if (!byUnit.has(p.unitId)) byUnit.set(p.unitId, []);

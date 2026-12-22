@@ -1,0 +1,87 @@
+# Dojava vlasniku na Telegram (T54): stranica, posluzitelj, redovita provjera produkcije, greske
+# korisnika, ukupna granica besplatnih popravaka i uplate koje cekaju. Postavljanje i postupak kad
+# dojava stigne: docs/deploy/NADZOR_T53_T54.md.
+#
+# Bez TELEGRAM_* tajni run zavrsi zeleno i nista ne provjerava. Nista ne upisuje u produkciju.
+name: ops-alarm
+
+on:
+  schedule:
+    # Svakih 30 min: na javnom repozitoriju je besplatno, a i na privatnom (oko 1500 min mjesecno)
+    # ostaje unutar besplatnih 2000 min. GitHub zakazani run smije zakasniti.
+    - cron: '11,41 * * * *'
+  # Pad redovite provjere se javlja odmah, ne tek u sljedecem krugu.
+  workflow_run:
+    workflows: [post-deploy-smoke]
+    types: [completed]
+    branches: [master]
+  workflow_dispatch:
+    inputs:
+      proba:
+        description: 'Posalji samo probnu poruku'
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  actions: read
+
+# Dva kruga istodobno bi citala isto stanje i poslala istu dojavu dvaput.
+concurrency:
+  group: ops-alarm
+  cancel-in-progress: false
+
+jobs:
+  dojava:
+    if: github.repository == 'danielrisavi77-create/Lekta'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: master
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+
+      - name: Probna poruka
+        if: github.event_name == 'workflow_dispatch' && inputs.proba
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node scripts/ops-alarm.mjs --proba
+
+      # Stanje (koji je kvar vec javljen i kada) zivi u predmemoriji: bez baze i bez migracije. U njemu
+      # su samo kljucevi dojava i vremena. Ako nestane, aktivan kvar se javi jos jednom.
+      - name: Prethodno stanje
+        if: ${{ !inputs.proba }}
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: ops-alarm-state.json
+          key: ops-alarm-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: ops-alarm-
+
+      - name: Provjera i dojava
+        id: krug
+        if: ${{ !inputs.proba }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          OPS_STATUS_TOKEN: ${{ secrets.OPS_STATUS_TOKEN }}
+        run: |
+          prije="$(sha256sum ops-alarm-state.json 2>/dev/null || true)"
+          kod=0
+          node scripts/ops-alarm.mjs --state ops-alarm-state.json || kod=$?
+          if [ "$(sha256sum ops-alarm-state.json 2>/dev/null || true)" != "$prije" ]; then
+            echo "promijenjeno=1" >> "$GITHUB_OUTPUT"
+          fi
+          exit "$kod"
+
+      - name: Novo stanje
+        if: ${{ always() && steps.krug.outputs.promijenjeno == '1' }}
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: ops-alarm-state.json
+          key: ops-alarm-${{ github.run_id }}-${{ github.run_attempt }}

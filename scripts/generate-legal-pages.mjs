@@ -6,9 +6,9 @@
 // i stranica ne mogu divergirati. Pokrece se POSLIJE `vite build` (vite prazni
 // dist/), wiran u netlify.toml command lanac.
 //
-// CSP: stranice namjerno NEMAJU nijedan inline <script> (public/_headers hasha
-// samo FOUC skriptu glavnih stranica); inline <style> je dopusten (style-src
-// 'unsafe-inline'). Bez teme/JS-a: cisti staticni dokumenti.
+// CSP: jedini inline <script> je prekidac teme, bajt-identican onome iz index.html jer
+// public/_headers dopusta samo njegov hash (`scripts/lib/theme-boot.mjs`); inline <style>
+// je dopusten (style-src 'unsafe-inline'). Ostalo je cisti staticni dokument.
 //
 // Identitet i status registracije dolaze iz data/legal/provider.json; providerRegistered je
 // eksplicitan i ne izvodi se iz OIB-a, adrese ili telefona.
@@ -20,6 +20,7 @@ import esbuild from 'esbuild';
 import { loadEnv } from 'vite';
 
 import { SITE_ORIGIN } from './site-origin.mjs';
+import { themeBootTag } from './lib/theme-boot.mjs';
 import { fallbackFaces, ubaciU404, webfontFaces } from './lib/legal-webfonts.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -51,7 +52,7 @@ async function loadLegal() {
 }
 
 // Brand tipografija (Z7 opcija a, odluka vlasnika 2026-09-26): Instrument Serif za h1/h4 i Geist
-// Mono za oznake, BEZ design-system.css/JS-a (stranice su namjerno skriptless, vidi CSP komentar na
+// Mono za oznake, BEZ design-system.css i aplikacijskog JS-a (vidi CSP komentar na
 // vrhu). Ponovno koristi VEC izgradjene woff2 iz glavnog Vite bundlea preko @font-face + apsolutne
 // /assets/ putanje (isti vendorirani izvor kao `src/assets/fonts/fonts.css`, ista datoteka, pa je
 // cache pogodak ako je posjetitelj vec bio na ulazu); latin + latin-ext (hrvatska dijakritika je u
@@ -141,6 +142,7 @@ function pageShell(doc, allDocs) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+${themeBootTag(ROOT)}
 <title>${esc(doc.title)} - Lekta</title>
 <meta name="description" content="${esc(doc.description)}">
 <link rel="canonical" href="${SITE_ORIGIN}/${doc.slug}.html">

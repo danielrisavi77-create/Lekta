@@ -488,7 +488,6 @@ export default defineConfig(({ command }) => {
     rad: resolve(__dirname, 'rad', 'index.html'),
     saznajVise: resolve(__dirname, 'saznaj-vise', 'index.html'),
     mojiRadovi: resolve(__dirname, 'moji-radovi', 'index.html'),
-    demo: resolve(__dirname, 'demo.html'),
     usporedba: resolve(__dirname, 'landing_usporedba.html'),
     benchmark: resolve(__dirname, 'landing_benchmark.html'),
     citatiLiteratura: resolve(__dirname, 'citati-i-literatura.html'),
@@ -507,7 +506,12 @@ export default defineConfig(({ command }) => {
   // sigurnosna granica je posve poslužiteljska (JWT + admin_users, admin-stats/index.ts) - skrivanje
   // iza devTools flaga ovdje ne bi bilo prava sigurnost, samo nezgoda. noindex meta u admin.html
   // sprjecava indeksiranje/sitemap unatoc tome sto je stranica u buildu.
-  if (devTools) input.verification = resolve(__dirname, 'verification.html');
+  // demo.html (noindex, bez ijedne poveznice prema njemu) je razvojna scena s istim pravilom: na dev
+  // posluzitelju i u testovima radi iz korijena repoa, a javni build je ne nosi.
+  if (devTools) {
+    input.verification = resolve(__dirname, 'verification.html');
+    input.demo = resolve(__dirname, 'demo.html');
+  }
   return {
     plugins: [htmlCharsetUtf8(), siteOriginHtml(siteOrigin), citationTools(), fixHunspellNanoid(), stripRuntimeDeadProvenance(devTools), stripDevOnlyHtml(devTools), fontPreload(), cspAllowlist(), classificationGuard(devTools, __dirname), bundleSizeGuard(devTools), assertSafeBuild(devTools)],
     define: { __DEV_TOOLS__: JSON.stringify(devTools) },
@@ -534,7 +538,7 @@ export default defineConfig(({ command }) => {
        * radu: prva analiza nakon `npm run dev` krece bez cekanja.
        */
       warmup: {
-        clientFiles: ['./src/main.ts', './src/analysis/analyze-docx.worker.ts', './src/analysis/analyze-docx-client.ts'],
+        clientFiles: ['./src/routes/workspace/main.ts', './src/analysis/analyze-docx.worker.ts', './src/analysis/analyze-docx-client.ts'],
       },
     },
     // NAPOMENA (audit performance-05, ODBIJENO nakon mjerenja): `json.stringify:true` bi veliki JSON

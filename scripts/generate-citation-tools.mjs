@@ -23,6 +23,7 @@ import { fileURLToPath } from 'node:url';
 import esbuild from 'esbuild';
 import { SITE_ORIGIN } from './site-origin.mjs';
 import { recommendedCitationOf } from './citation-effective-rules.mjs';
+import { displayName } from '../src/catalog/display-names.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -721,7 +722,7 @@ function buildFaculties(engine, specs) {
         .sort((a, b) => tokens[b].count - tokens[a].count)
         .map((tok) => {
           const m = engine.citationMeta(tok);
-          const progs = [...tokens[tok].programs].slice(0, 2).join(', ');
+          const progs = [...tokens[tok].programs].slice(0, 2).map(displayName).join(', ');
           const spec = specForBucket(specs.get(`${u}:${tok}`) ?? null, tokens[tok].programs);
           return {
             token: tok,
@@ -745,6 +746,17 @@ function buildFaculties(engine, specs) {
 
   // Prikazno ime za H1/<title> statickih stranica (dvosmislena imena dobivaju sveuciliste);
   // izbornik ostaje na kratkom imenu jer optgroup po sveucilistu vec disambiguira.
+  // Dva stila istog fakulteta s istom kratkom oznakom ("Prema posebnim uputama" na PFRI) dala bi dvije
+  // stranice s istim naslovom i opisom: tada razliku nosi naziv iz specifikacije, bez zagrade s izvorom.
+  for (const f of faculties) {
+    const oznake = f.styles.map((s) => s.shortLabel);
+    for (const s of f.styles) {
+      if (s.fullSpec && oznake.filter((o) => o === s.shortLabel).length > 1) {
+        s.shortLabel = s.fullSpec.label.replace(/\s*\([^()]*\)\s*$/, '');
+      }
+    }
+  }
+
   const displayNames = buildDisplayNames(faculties);
   for (const f of faculties) f.displayName = displayNames.get(f.id) || f.name;
 
@@ -1067,6 +1079,7 @@ async function main() {
   const faculties = buildFaculties(engine, specs);
   const catalog = loadJson(CATALOG_PATH);
 
+  const naslovi = new Map(); // <title> -> slug; dvije stranice s istim naslovom obaraju build
   fs.mkdirSync(CITATI_OUT_DIR, { recursive: true });
 
   // Engine + TOOL_JS su IDENTICNI na svakoj stranici (samo LEKTA_TOOL_CONFIG varira po
@@ -1095,7 +1108,14 @@ async function main() {
       const slug = slugFor(f, s);
       if (seen.has(slug)) continue;
       seen.add(slug);
-      fs.writeFileSync(path.join(CITATI_OUT_DIR, `${slug}.html`), buildFacultyStylePage(f, s, engine), 'utf-8');
+      const html = buildFacultyStylePage(f, s, engine);
+      const naslov = html.match(/<title>([^<]*)<\/title>/)[1];
+      if (naslovi.has(naslov)) {
+        console.error(`[generate-citation-tools] FAIL: ${slug} i ${naslovi.get(naslov)} imaju isti <title> "${naslov}".`);
+        process.exit(1);
+      }
+      naslovi.set(naslov, slug);
+      fs.writeFileSync(path.join(CITATI_OUT_DIR, `${slug}.html`), html, 'utf-8');
       // Genericke (bez speca) stranice su noindex (vidi buildFacultyStylePage) - ne salju se u
       // sitemap, jer navodjenje noindex URL-ova u sitemapu je bespotreban crawl-budget signal.
       if (s.spec) sitemapUrls.push({ loc: `${SITE_ORIGIN}/alati/citati/${slug}.html`, lastmod: s.spec?.verifiedAt ?? undefined });

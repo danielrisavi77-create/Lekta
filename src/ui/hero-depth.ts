@@ -18,10 +18,17 @@ import './hero-depth.css';
 
 const TILT_MAX_DEG = 1.8;
 const MOTE_COUNT = 90;
+/** Petlja se gasi ovoliko nakon zadnjeg pomaka pokazivaca; lampa se dotle smiri, prasina ostane na mjestu. */
+const IDLE_MS = 4000;
 
 function prefersReduced(): boolean {
   return typeof window.matchMedia === 'function'
     && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+
+/** Dodirni zaslon: nema kursora koji bi lampa pratila, pa trajna petlja samo trosi bateriju. */
+function touchFirst(): boolean {
+  return typeof window.matchMedia === 'function' && window.matchMedia('(pointer: coarse)').matches;
 }
 
 /* ---- Crvena olovka ISPISUJE podcrtu ---------------------------------------
@@ -83,7 +90,7 @@ function compile(gl: WebGLRenderingContext, type: number, src: string): WebGLSha
   return sh;
 }
 
-interface DustHandle { render: (lx: number, ly: number) => void; resize: () => void; dispose: () => void }
+interface DustHandle { render: (lx: number, ly: number, seconds: number) => void; resize: () => void; dispose: () => void }
 
 function createDust(canvas: HTMLCanvasElement): DustHandle | null {
   const gl = (canvas.getContext('webgl', { alpha: true, antialias: false, depth: false, premultipliedAlpha: false })
@@ -130,13 +137,12 @@ function createDust(canvas: HTMLCanvasElement): DustHandle | null {
   };
   resize();
 
-  const start = performance.now();
   return {
     resize,
-    render: (lx, ly) => {
+    render: (lx, ly, seconds) => {
       gl.clearColor(0, 0, 0, 0);
       gl.clear(gl.COLOR_BUFFER_BIT);
-      gl.uniform1f(uTime, (performance.now() - start) / 1000);
+      gl.uniform1f(uTime, seconds);
       gl.uniform2f(uLight, lx, ly);
       gl.drawArrays(gl.POINTS, 0, MOTE_COUNT);
     },
@@ -202,20 +208,38 @@ function setup(): void {
     return;
   }
 
+  if (touchFirst()) {
+    // Jedan miran kadar. Promjena velicine brise platno, pa se isti kadar tada crta ponovno.
+    dust?.render(lightX, lightY, 0);
+    window.addEventListener('resize', () => { dust?.resize(); dust?.render(lightX, lightY, 0); }, { passive: true });
+    return;
+  }
+
   let raf = 0;
-  let visible = true;
+  let onScreen = true;
+  let lastActivity = performance.now();
+  // Vrijeme prasine tece samo dok petlja radi, inace bi cestice pri nastavku preskocile na novo mjesto.
+  let dustSeconds = 0;
+  let lastFrame = 0;
   const frame = (): void => {
     raf = 0;
+    const now = performance.now();
+    if (lastFrame) dustSeconds += (now - lastFrame) / 1000;
+    lastFrame = now;
     // Svjetlo stize do kursora s inercijom: lampa ima masu, ne teleportira se.
     const ease = pointerInside ? 0.08 : 0.03;
     lightX += (targetX - lightX) * ease;
     lightY += (targetY - lightY) * ease;
     applyLight();
-    dust?.render(lightX, lightY);
-    if (visible) raf = window.requestAnimationFrame(frame);
+    dust?.render(lightX, lightY, dustSeconds);
+    if (now - lastActivity < IDLE_MS) raf = window.requestAnimationFrame(frame);
+    else lastFrame = 0;
   };
-  const wake = (): void => { if (!raf && visible) raf = window.requestAnimationFrame(frame); };
-  const sleep = (): void => { if (raf) window.cancelAnimationFrame(raf); raf = 0; };
+  const resume = (): void => {
+    if (!raf && onScreen && !document.hidden) raf = window.requestAnimationFrame(frame);
+  };
+  const wake = (): void => { lastActivity = performance.now(); resume(); };
+  const sleep = (): void => { if (raf) window.cancelAnimationFrame(raf); raf = 0; lastFrame = 0; };
 
   const surface = host.closest<HTMLElement>('.lek-top-grid') ?? host;
   surface.addEventListener('pointermove', (event) => {
@@ -229,16 +253,17 @@ function setup(): void {
   }, { passive: true });
   surface.addEventListener('pointerleave', () => { pointerInside = false; targetX = 0.78; targetY = 0.06; wake(); }, { passive: true });
 
-  // Baterija: petlja stoji kad je hero izvan vidnog polja ili je kartica skrivena.
+  // Baterija: petlja stoji kad je hero izvan vidnog polja, kad je kartica skrivena i kad se
+  // pokazivac smiri. Vidljivost i polozaj se pamte odvojeno: povratak na karticu ne smije
+  // pokrenuti petlju za hero koji je odskrolan.
   if (typeof IntersectionObserver === 'function') {
     new IntersectionObserver((entries) => {
-      visible = entries.some((e) => e.isIntersecting);
-      if (visible) wake(); else sleep();
+      onScreen = entries[entries.length - 1]?.isIntersecting ?? false;
+      if (onScreen) wake(); else sleep();
     }, { threshold: 0.05 }).observe(host);
   }
   document.addEventListener('visibilitychange', () => {
-    visible = !document.hidden;
-    if (visible) wake(); else sleep();
+    if (document.hidden) sleep(); else wake();
   });
   window.addEventListener('resize', () => { dust?.resize(); wake(); }, { passive: true });
   wake();
