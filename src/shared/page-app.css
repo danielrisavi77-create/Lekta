@@ -851,6 +851,9 @@ input[type="checkbox"]:focus-visible{outline:2px solid var(--scan,var(--brand));
 .spinner::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--scan);box-shadow:0 0 10px 2px color-mix(in srgb,var(--scan) 50%,transparent);animation:ksScan 1.8s var(--ease) infinite}
 .progress-view h3{font-family:var(--display-serif);font-weight:400;font-size:28px;margin:0 0 10px;--emph-weight:400;--emph-style:italic}
 #progressMessage{font:12px var(--sans);color:var(--paper-muted)}
+#progressMessage:not(.sr-only){margin:4px 0 14px;font-size:14px;text-align:center;color:inherit}
+/* Cijeli prikaz dobiva fokus samo programski (tabindex -1), pa okvir oko njega ne znaci nista. */
+:is(#wizardView,#progressView,#resultView):focus-visible{box-shadow:none}
 .progress-track{width:min(420px,100%);height:5px;background:var(--paper-2);border-radius:0;overflow:hidden;margin:24px 0 10px}
 #progressBar{background:var(--red-deep);border-radius:0}
 #progressPercent{font:10.5px var(--sans);letter-spacing:.1em;color:var(--paper-muted)}

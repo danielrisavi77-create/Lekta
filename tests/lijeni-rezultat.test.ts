@@ -37,9 +37,14 @@ describe('dohvat lijenog dijela', () => {
     expect(okvir.textContent).toContain('Poruka.');
     expect(okvir.classList.contains('hidden')).toBe(false);
     expect(osvjezavanje()).toBeNull();
-    okvir.querySelector<HTMLButtonElement>('[data-part-retry]')!.click();
-    expect(ponovi).toHaveBeenCalledTimes(1);
-    expect(okvir.classList.contains('hidden')).toBe(true);
+    const gumb = okvir.querySelector<HTMLButtonElement>('[data-part-retry]')!;
+    gumb.focus();
+    gumb.click();
+    gumb.click();
+    expect(ponovi, 'drugi klik dok pokusaj traje ne pokrece novi').toHaveBeenCalledTimes(1);
+    expect(okvir.classList.contains('hidden'), 'znak ucitavanja ostaje vidljiv').toBe(false);
+    expect(okvir.textContent).toContain('Ponovno učitavam');
+    expect(document.activeElement).toBe(gumb);
     showPartFailure('Poruka.', ponovi);
     expect(osvjezavanje()).not.toBeNull();
     partLoaded();
