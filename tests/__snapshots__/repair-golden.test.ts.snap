@@ -21289,7 +21289,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
   },
   "word-veliki-neuredan.docx": {
     "__kombinirano": {
-      "applied": 10,
+      "applied": 11,
       "changelog": [
         {
           "after": "Polja označena za osvježavanje pri otvaranju",
@@ -21331,13 +21331,17 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
           "after": "Umetnuto automatsko TOC polje (Word ga osvježi pri otvaranju); ručno upisane stavke sadržaja ispod možeš obrisati",
           "before": "Sadržaj: ručno upisane stavke (bez živog TOC polja)",
         },
+        {
+          "after": "5 elemenata naslovnice složeno prema službenom profilu, naslovnica bez broja stranice",
+          "before": "Postojeći sadržaj naslovnice",
+        },
       ],
       "markers": {
         "directFormatting": {
           "directLeftJc": 0,
           "directLine": 0,
-          "runFonts": 0,
-          "runSz": 0,
+          "runFonts": 5,
+          "runSz": 5,
         },
         "docDefaults": {
           "ascii": "Times New Roman",
@@ -21379,7 +21383,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
               "h": "16838",
               "w": "11906",
             },
-            "titlePg": false,
+            "titlePg": true,
           },
           {
             "pgMar": {
@@ -21430,7 +21434,6 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
         "consistency-fixer-rule",
         "table-figure-rescue-fixer-rule",
         "empty-paragraph-fixer-rule",
-        "title-page-fixer-rule",
       ],
     },
     "alignment-fixer": {
@@ -23287,10 +23290,107 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       ],
     },
     "title-page-fixer": {
-      "applied": false,
-      "changelog": [],
-      "markers": null,
-      "noOpBitIdentican": true,
+      "applied": true,
+      "changelog": [
+        {
+          "after": "5 elemenata naslovnice složeno prema službenom profilu, naslovnica bez broja stranice",
+          "before": "Postojeći sadržaj naslovnice",
+        },
+      ],
+      "markers": {
+        "directFormatting": {
+          "directLeftJc": 0,
+          "directLine": 0,
+          "runFonts": 5,
+          "runSz": 5,
+        },
+        "docDefaults": {
+          "ascii": null,
+          "hAnsi": null,
+          "sz": "22",
+        },
+        "footer": {
+          "footerRefs": 3,
+          "parts": [
+            {
+              "hasPage": false,
+              "name": "word/footer1.xml",
+            },
+            {
+              "hasPage": true,
+              "name": "word/footer2.xml",
+            },
+            {
+              "hasPage": false,
+              "name": "word/footer3.xml",
+            },
+          ],
+        },
+        "normal": {
+          "jc": null,
+          "line": "240",
+          "lineRule": "auto",
+        },
+        "sectPr": [
+          {
+            "pgMar": {
+              "bottom": "1440",
+              "left": "1440",
+              "right": "1440",
+              "top": "1440",
+            },
+            "pgNumType": null,
+            "pgSz": {
+              "h": "15840",
+              "w": "12240",
+            },
+            "titlePg": true,
+          },
+          {
+            "pgMar": {
+              "bottom": "1440",
+              "left": "1440",
+              "right": "1440",
+              "top": "1440",
+            },
+            "pgNumType": null,
+            "pgSz": {
+              "h": "15840",
+              "w": "12240",
+            },
+            "titlePg": false,
+          },
+          {
+            "pgMar": {
+              "bottom": "1440",
+              "left": "1440",
+              "right": "1440",
+              "top": "1440",
+            },
+            "pgNumType": null,
+            "pgSz": {
+              "h": "15840",
+              "w": "12240",
+            },
+            "titlePg": false,
+          },
+          {
+            "pgMar": {
+              "bottom": "1440",
+              "left": "1440",
+              "right": "1440",
+              "top": "1440",
+            },
+            "pgNumType": null,
+            "pgSz": {
+              "h": "12240",
+              "w": "15840",
+            },
+            "titlePg": false,
+          },
+        ],
+      },
+      "noOpBitIdentican": false,
       "params": {
         "ensureTitlePageNoNumber": true,
         "lines": [
@@ -23341,11 +23441,9 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
             "text": "Zagreb,, 2026.",
           },
         ],
-        "paragraphCount": 19,
+        "paragraphCount": 18,
       },
-      "skipped": [
-        "title-page-fixer-rule",
-      ],
+      "skipped": [],
     },
     "toc-field-fixer": {
       "applied": true,

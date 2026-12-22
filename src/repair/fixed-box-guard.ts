@@ -196,6 +196,31 @@ export function styleAlignmentResolver(stylesXml: string): (styleId: string | nu
   return (styleId) => resolvePara(index, styleId ?? index.defaultParagraphId, ALIGNMENT)?.[0] ?? null;
 }
 
+/** Ostala svojstva stila o kojima ovisi granica naslovnice; `null` kad ih nijedna razina ne zapisuje. */
+export interface StyleFrontFlags { pageBreakBefore: boolean | null; numbered: boolean | null; level: number | null }
+export function styleFrontResolver(stylesXml: string): (styleId: string | null) => StyleFrontFlags {
+  const index = indexStyles(stylesXml);
+  const cache = new Map<string | null, StyleFrontFlags>();
+  return (styleId) => {
+    const id = styleId ?? index.defaultParagraphId;
+    const known = cache.get(id);
+    if (known) return known;
+    const chain = styleChain(index, id);
+    const layers = [...chain.map(styleOwnPPr), index.docDefaultPPr];
+    const nearest = (name: string) => child(layers.find((pPr) => child(pPr, name)), name);
+    const num = nearest('w:numPr');
+    const named = (attr(index.xml, child(chain[0], 'w:name'), 'w:val') ?? id ?? '').match(/(?:heading|naslov)\s*([1-9])(?![0-9])/i);
+    const outline = attr(index.xml, nearest('w:outlineLvl'), 'w:val');
+    const flags: StyleFrontFlags = {
+      pageBreakBefore: nearest('w:pageBreakBefore') ? readToggle(index.xml, layers.find((pPr) => child(pPr, 'w:pageBreakBefore')), 'w:pageBreakBefore') : null,
+      numbered: num ? attr(index.xml, child(num, 'w:numId'), 'w:val') !== '0' : null,
+      level: named ? Number(named[1]) : outline !== null && /^[0-8]$/.test(outline) ? Number(outline) + 1 : null,
+    };
+    cache.set(id, flags);
+    return flags;
+  };
+}
+
 function resolveRun(index: StyleIndex, runStyleId: string | null, paraStyleId: string | null, prop: RunProp): { attr: string; value: string } | null {
   for (const s of [...styleChain(index, runStyleId), ...styleChain(index, paraStyleId)]) {
     const v = readRun(index.xml, styleOwnRPr(s), prop);

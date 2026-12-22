@@ -16,35 +16,103 @@ import { sectionName } from '../utils/helpers.ts';
  */
 export const TITLE_PAGE_MAX_PARAGRAPHS = 5;
 
-export interface FrontParagraph { index: number; text: string; pageBreakAfter?: boolean; headingLevel?: number | null }
+/**
+ * Odlomak kako ga vidi granica naslovnice. Analiza (DOM) i popravak (XML zapis) pune ista polja, pa
+ * oboje dobivaju istu granicu; istovjetnost cuva `tests/cover-boundary.test.ts`.
+ */
+export interface FrontParagraph {
+  index: number;
+  text: string;
+  headingLevel?: number | null;
+  /** Prijelom bilo gdje u odlomku; vrijedi kao kraj stranice kad `pageEnd` nije zadan (stari zapis). */
+  pageBreakAfter?: boolean;
+  /** Odlomak zapocinje stranicu: `w:pageBreakBefore` (izravno ili iz stila) ili prijelom ispred teksta. */
+  pageStart?: boolean;
+  /** Odlomak zavrsava stranicu: prijelom iza teksta ili kraj odjeljka koji nije `continuous`. */
+  pageEnd?: boolean;
+  /** Automatska numeracija (`w:numPr`, izravno ili iz stila). */
+  numbered?: boolean;
+  align?: string | null;
+  pProps?: { align?: string | null };
+}
+
+type PageParagraph = Pick<FrontParagraph, 'text' | 'pageBreakAfter' | 'pageStart' | 'pageEnd'>;
+const endsPage = (p: PageParagraph): boolean => p.pageEnd ?? p.pageBreakAfter === true;
 
 /** Odlomci do prvog prijeloma stranice; `confident` je lazan kad pouzdanog prijeloma nema. */
-export function firstPageParagraphs<T extends { text: string; pageBreakAfter?: boolean }>(paragraphs: readonly T[]): T[] & { confident: boolean } {
+export function firstPageParagraphs<T extends PageParagraph>(paragraphs: readonly T[]): T[] & { confident: boolean } {
   const out: T[] = [];
   let nonempty = 0;
   let confident = false;
   for (const p of paragraphs) {
+    if (p.pageStart && nonempty >= 2) { confident = true; break; }
     out.push(p);
     if (p.text) nonempty++;
-    if (p.pageBreakAfter && nonempty >= 2) { confident = true; break; }
+    if (endsPage(p) && nonempty >= 2) { confident = true; break; }
     if (out.length >= 55) break;
   }
   return Object.assign(out, { confident });
 }
 
-/** Naslov koji sigurno pripada tijelu rada: uvod ili numerirano poglavlje ("1. ", "2.1. ", "IV. "). */
-function isChapterHeading(p: FrontParagraph): boolean {
-  return p.headingLevel != null && (/^\s*(?:\d+(?:\.\d+)*|[IVXLCDM]+)\.\s/.test(p.text) || /^(?:uvod|introduction)/.test(sectionName(p.text)));
+/** Pocetak sazetka, sadrzaja ili uvoda, i kad nije u stilu naslova. Tocan naziv: "Uvodenje eura" je naslov rada. */
+const BODY_SECTIONS = new Set(['uvod', 'introduction', 'sadrzaj', 'contents', 'tableofcontents', 'sazetak', 'abstract', 'summary', 'kljucnerijeci', 'keywords']);
+/** Dijelovi izmedju naslovnice i sadrzaja: njihov tekst nije pocetak rada. */
+const PRELIMINARY = /^(?:zahval|posvet|predgovor|izjava|acknowledg|preface|foreword)/;
+
+function startsBody(p: FrontParagraph): boolean {
+  const name = sectionName(p.text);
+  if (BODY_SECTIONS.has(name) || /^\s*(?:sažetak|abstract|summary)\s*:/i.test(p.text)) return true;
+  if (p.headingLevel == null) return false;
+  return p.numbered === true || /^uvodn/.test(name)
+    || /^\s*(?:(?:\d+(?:\.\d+)*|[IVX]+)\.\s|1\s|(?:uvod\s+(?:i|u\s+rad)|poglavlje|chapter)\s)/i.test(p.text);
+}
+
+/** Tekuci tekst: cijela recenica od barem 12 rijeci koja nije centrirana ni desno. */
+function isRunningText(p: FrontParagraph): boolean {
+  const align = p.align ?? p.pProps?.align ?? null;
+  return p.headingLevel == null && !['center', 'right', 'end'].includes(align ?? '')
+    && /[.!?][)"”»]?\s*$/.test(p.text) && p.text.trim().split(/\s+/).length >= 12;
 }
 
 /**
- * Indeksi odlomaka naslovnice, istom granicom kojom se boduje njezin raspored (`title.layout`). Dijele ih
- * provjera poravnanja naslova i popravak, da naslov rada na naslovnici nijedno ne vuce ulijevo. Bez
- * pouzdanog prijeloma nema ni naslovnice, a rad koji pocinje poglavljem ne izuzima to poglavlje.
+ * Mjesto (u polju) na kojem pocinje rad: prvo poglavlje, sazetak, sadrzaj ili tekuci tekst; -1 kad ga nema.
+ * Naslov neposredno iznad tekuceg teksta, na istoj stranici, pripada tom tekstu.
+ */
+function bodyStart(paragraphs: readonly FrontParagraph[]): number {
+  let heading = -1;
+  let preliminary = false;
+  for (let i = 0; i < paragraphs.length; i++) {
+    const p = paragraphs[i];
+    if (p.pageStart || (i > 0 && endsPage(paragraphs[i - 1]))) heading = -1;
+    if (!p.text) continue;
+    if (startsBody(p)) return i;
+    if (PRELIMINARY.test(sectionName(p.text))) { preliminary = true; heading = -1; continue; }
+    if (p.headingLevel != null) { preliminary = false; if (heading < 0) heading = i; continue; }
+    if (!preliminary && isRunningText(p)) return heading < 0 ? i : heading;
+    heading = -1;
+  }
+  return -1;
+}
+
+/**
+ * Naslovnica ciji se raspored boduje (`title.layout`): prva stranica, ali nikad dalje od pocetka rada.
+ * Uvijek je podskup `coverParagraphIndices`, pa popravak ne moze pomaknuti ono sto se ovdje mjeri.
+ */
+export function titlePageParagraphs<T extends FrontParagraph>(paragraphs: readonly T[]): T[] & { confident: boolean } {
+  const front = firstPageParagraphs(paragraphs);
+  const start = bodyStart(paragraphs);
+  const page = start < 0 ? [...front] : front.slice(0, start);
+  return Object.assign(page, { confident: front.confident && page.filter((p) => p.text).length >= 2 });
+}
+
+/**
+ * Indeksi svih odlomaka ispred pocetka rada (korice, naslovna stranica, zahvala). Naslove ondje pravila za
+ * poglavlja ne mjere, a popravak ih ne dira. Granica ne trazi prijelom stranice; tek kad se pocetak rada ne
+ * prepozna, vrijedi pouzdano omedjena prva stranica.
  */
 export function coverParagraphIndices(paragraphs: readonly FrontParagraph[]): Set<number> {
+  const start = bodyStart(paragraphs);
+  if (start >= 0) return new Set(paragraphs.slice(0, start).map((p) => p.index));
   const front = firstPageParagraphs(paragraphs);
-  if (!front.confident) return new Set();
-  const chapter = front.findIndex(isChapterHeading);
-  return new Set((chapter < 0 ? front : front.slice(0, chapter)).map((p) => p.index));
+  return new Set(front.confident ? front.map((p) => p.index) : []);
 }

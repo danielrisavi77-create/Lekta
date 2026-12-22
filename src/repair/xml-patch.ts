@@ -23,9 +23,9 @@
 
 import { HEADING_STYLE_NAME_RE, headingStyleLevels, paragraphHeadingLevel } from './heading-case.ts';
 import { isFrontMatterHeading } from '../audits/metrics.ts';
-import { inheritedHeadingAlignments, styleAlignmentResolver } from './fixed-box-guard.ts';
+import { inheritedHeadingAlignments, styleAlignmentResolver, styleFrontResolver } from './fixed-box-guard.ts';
 import { elementTokens } from './ooxml-child-order.ts';
-import { coverParagraphIndices, TITLE_PAGE_MAX_PARAGRAPHS } from '../shared/cover-section.ts';
+import { coverParagraphIndices, TITLE_PAGE_MAX_PARAGRAPHS, type FrontParagraph } from '../shared/cover-section.ts';
 import { resolveTarget } from './target-constraint.ts';
 import { balancedRanges, readRunProperty } from './run-level.ts';
 import { displayedLatinFont, footnoteRunPattern } from './footnote-run.ts';
@@ -1528,30 +1528,70 @@ export function headingStyleAlignment(stylesXml: string, level: number): string 
   return id === undefined ? undefined : styleAlignmentResolver(stylesXml)(id);
 }
 
-interface HeadingScan { start: number; end: number; index: number; text: string; headingLevel: number | null; pageBreakAfter: boolean; bidi: boolean; inTextBox: boolean; ownAlignment: boolean }
+interface HeadingScan { start: number; end: number; index: number; text: string; headingLevel: number | null; front: Omit<FrontParagraph, 'index' | 'text'>; bidi: boolean; inTextBox: boolean; ownAlignment: boolean }
+
+const isOff = (tag: string) => /w:val="(?:0|false|off)"/.test(tag);
+
+/** Pocinje li odlomak stranicu ili je zavrsava prijelomom u tekstu; ista podjela kao `pageEdges` u analizi. */
+function breakEdges(xml: string): { pageStart: boolean; pageEnd: boolean } {
+  let seen = false;
+  const breaks: boolean[] = [];
+  for (const m of xml.matchAll(/<w:t(?:\s[^>]*)?>([^<]*)<\/w:t>|<w:br\b[^>]*w:type="page"|<w:lastRenderedPageBreak\b/g)) {
+    if (m[1] === undefined) breaks.push(seen);
+    else if (m[1].trim()) seen = true;
+  }
+  return { pageStart: seen && breaks.includes(false), pageEnd: seen ? breaks.includes(true) : breaks.length > 0 };
+}
 
 /** Odlomci istim redom i indeksom kao u analizi (`bodyParagraphs`, bez potisnute `mc:Fallback` grane). */
 function scanHeadingParagraphs(documentXml: string, stylesXml: string): HeadingScan[] {
   const styleLevels = headingStyleLevels(stylesXml);
+  const styleFlags = styleFrontResolver(stylesXml);
+  const styleAlignment = styleAlignmentResolver(stylesXml);
   const fallbacks = documentXml.includes('<mc:Choice') ? balancedRanges(documentXml, 'mc:Fallback') : [];
   const textBoxes = balancedRanges(documentXml, 'w:txbxContent');
   const inside = (list: ReadonlyArray<readonly [number, number]>, at: number) => list.some(([open, close]) => at > open && at < close);
+  // Vrstu prijeloma na kraju odjeljka odredjuje SLJEDECI `w:sectPr`.
+  const sections = [...maskAll(documentXml, ['w:sectPrChange']).matchAll(/<w:sectPr\b[^>]*?(?:\/>|>[\s\S]*?<\/w:sectPr>)/g)]
+    .map((m) => ({ at: m.index, samePage: /<w:type\b[^>]*w:val="(?:continuous|nextColumn)"/.test(m[0]) }));
   return paragraphRanges(documentXml).filter((range) => !inside(fallbacks, range.start)).map((range, i) => {
     const xml = documentXml.slice(range.start, range.end);
-    const own = withoutTextBoxes(xml).block;
-    const bidi = maskAll(own, ['w:pPrChange']).match(/<w:bidi\b[^>]*>/)?.[0];
+    const own = maskAll(withoutTextBoxes(xml).block, ['w:pPrChange']);
+    const tag = (name: string) => own.match(new RegExp(`<${name}\\b[^>]*>`))?.[0];
+    const styleId = tag('w:pStyle')?.match(/w:val="([^"]*)"/)?.[1] ?? null;
+    const flags = styleFlags(styleId);
+    const bidi = tag('w:bidi');
+    const breakBefore = tag('w:pageBreakBefore');
+    const outline = tag('w:outlineLvl')?.match(/w:val="([0-8])"/)?.[1];
+    const numPr = own.match(/<w:numPr\b[^>]*?(?:\/>|>[\s\S]*?<\/w:numPr>)/)?.[0];
+    const section = /<w:sectPr\b/.test(own) ? sections.findIndex((x) => x.at > range.start && x.at < range.end) : -1;
+    const edges = breakEdges(xml);
     return {
       ...range,
       index: i + 1,
       text: [...own.matchAll(/<w:t(?:\s[^>]*)?>([^<]*)<\/w:t>|<w:(?:tab|br|cr)\b/g)].map((m) => (m[1] === undefined ? ' ' : decodeXmlText(m[1]))).join('').trim(),
+      // Popravak dira samo pouzdano prepoznate naslove; granica cita razinu siroko, kao analiza.
       headingLevel: paragraphHeadingLevel(own, styleLevels),
-      pageBreakAfter: /<w:br\b[^>]*w:type="page"|<w:lastRenderedPageBreak\b/.test(xml),
-      bidi: !!bidi && !/w:val="(?:0|false|off)"/.test(bidi),
+      front: {
+        headingLevel: flags.level ?? (outline === undefined ? null : Number(outline) + 1),
+        pageStart: edges.pageStart || (breakBefore ? !isOff(breakBefore) : flags.pageBreakBefore === true),
+        pageEnd: edges.pageEnd || (section >= 0 && !sections[section + 1]?.samePage),
+        numbered: numPr ? !/<w:numId\b[^>]*w:val="0"/.test(numPr) : flags.numbered === true,
+        align: tag('w:jc')?.match(/w:val="([^"]*)"/)?.[1] ?? styleAlignment(styleId),
+      },
+      bidi: !!bidi && !isOff(bidi),
       inTextBox: inside(textBoxes, range.start),
-      ownAlignment: /<w:jc\b/.test(maskAll(own, ['w:pPrChange'])),
+      ownAlignment: !!tag('w:jc'),
     };
   });
 }
+
+/** Granica naslovnice nad XML zapisom; izvoz sluzi i testu istovjetnosti s analizom. */
+export function coverIndicesOfXml(documentXml: string, stylesXml: string): Set<number> {
+  return coverOf(scanHeadingParagraphs(documentXml, stylesXml));
+}
+const coverOf = (paragraphs: readonly HeadingScan[]): Set<number> =>
+  coverParagraphIndices(paragraphs.map((p) => ({ index: p.index, text: p.text, ...p.front })));
 
 /** Odlomak bez ugnijezdenih okvira (zamjenske oznake) i funkcija koja ih vraca netaknute. */
 function withoutTextBoxes(xml: string): { block: string; restore: (out: string) => string } {
@@ -1568,7 +1608,7 @@ function withoutTextBoxes(xml: string): { block: string; restore: (out: string) 
  */
 export function protectedHeadingParagraphs(documentXml: string, stylesXml: string): { full: Set<number>; alignment: Set<number>; inheritedCoverLevels: Set<number | null> } {
   const paragraphs = scanHeadingParagraphs(documentXml, stylesXml);
-  const cover = coverParagraphIndices(paragraphs);
+  const cover = coverOf(paragraphs);
   const full = new Set(paragraphs.filter((p) => cover.has(p.index)).map((p) => p.start));
   const alignment = new Set(paragraphs.filter((p) => !cover.has(p.index) && (p.bidi || isFrontMatterHeading(p.text))).map((p) => p.start));
   const inheritedCoverLevels = new Set(paragraphs.filter((p) => cover.has(p.index) && !p.ownAlignment).map((p) => p.headingLevel));
@@ -1591,7 +1631,7 @@ export function clearDirectHeadingAlignment(
   const byLevel = new Map<number, number>();
   if (!levels.length) return { xml: documentXml, byLevel };
   const paragraphs = scanHeadingParagraphs(documentXml, stylesXml);
-  const cover = coverParagraphIndices(paragraphs);
+  const cover = coverOf(paragraphs);
   const styleAlignment = styleAlignmentResolver(stylesXml);
   let xml = documentXml;
   for (const p of paragraphs.reverse()) {

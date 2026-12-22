@@ -1,4 +1,4 @@
-import { firstPageParagraphs } from '../audits/structure';
+import { titlePageParagraphs } from '../shared/cover-section';
 import { buildTitlePage, type TitlePageInput, type TitlePageModel } from '../tools/title-page';
 import type { TitlePageTemplate } from '../title-pages/template-schema';
 
@@ -45,7 +45,7 @@ function placeFrom(lines: string[], year: string): string {
 }
 
 function inferValues(result: any, profile: any): TitlePageRepairValues {
-  const front = firstPageParagraphs(result?.preview?.paragraphs ?? [])
+  const front = titlePageParagraphs<any>(result?.preview?.paragraphs ?? [])
     .filter((paragraph: any) => paragraph && typeof paragraph.text === 'string' && paragraph.text.trim())
     .map((paragraph: any) => clean(paragraph.text));
   const joined = front.join(' ');
@@ -89,7 +89,7 @@ export function buildTitlePageRepairPlan(
   if (!template || template.status !== 'verified' || template.provenance.status !== 'official') return null;
   if (profile?.checkTitlePage !== true) return null;
 
-  const paragraphs = firstPageParagraphs(result?.preview?.paragraphs ?? []);
+  const paragraphs = titlePageParagraphs<any>(result?.preview?.paragraphs ?? []);
   const textParagraphs = paragraphs.filter((paragraph: any) => paragraph && typeof paragraph.text === 'string' && paragraph.text.trim());
   if (!paragraphs.length || !textParagraphs.length || !paragraphs.confident) return null;
   if (paragraphs.some((paragraph: any) => paragraph?.cell)) return null;
