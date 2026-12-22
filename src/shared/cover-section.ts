@@ -134,16 +134,19 @@ function frontZones(paragraphs: readonly FrontParagraph[]): FrontZones {
     return -1;
   };
   const doubt = (from: number, to: number) => { for (let i = from; i < to; i++) if (isTitleLike(paragraphs[i])) uncertain.add(i); };
-  /** Stranicu naslova zatvara redak naslovnice (mjesto, godina, mentor): to je naslovnica, koliko god recenica imala. */
+  /**
+   * Iza zadnje recenice na stranici naslova stoji redak naslovnice (mjesto, godina, mentor): to je naslovnica,
+   * koliko god recenica imala. Ispod njega smije biti i redak za potpis.
+   */
   const closedByCoverLine = (heading: number): boolean => {
-    let line = -1;
+    let closed = false;
     for (let i = heading + 1; i < n && !paragraphs[i].pageStart && !endsPage(paragraphs[i - 1]); i++) {
-      if (startKind(paragraphs[i]) !== null) break;
-      if (paragraphs[i].text) line = i;
+      const p = paragraphs[i];
+      if (startKind(p) !== null) break;
+      if (p.headingLevel != null || isProse(p)) closed = false;
+      else if (isPlaceYear(p.text) || isCoverLine(p) || /^\p{Lu}[\p{L} -]{2,30}$/u.test(p.text.trim())) closed = true;
     }
-    if (line < 0) return false;
-    const p = paragraphs[line];
-    return p.headingLevel == null && !isProse(p) && (isPlaceYear(p.text) || isCoverLine(p) || /^\p{Lu}[\p{L} -]{2,30}$/u.test(p.text.trim()));
+    return closed;
   };
   /**
    * Ima li naslov iza sebe tekst na istoj stranici: recenicu, a uz `body` vise nego sto stane na naslovnicu.
