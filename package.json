@@ -31,6 +31,7 @@
     "generate-faculty-pages": "node scripts/generate-faculty-pages.mjs",
     "generate-title-page-tools": "node scripts/generate-title-page-tools.mjs",
     "generate-competitor-pages": "node scripts/generate-competitor-pages.mjs",
+    "web-analytics": "node scripts/web-analytics.mjs",
     "extract-citation-sections": "node scripts/extract-citation-sections.mjs",
     "citation-dossiers": "vite-node scripts/citation-spec-dossier.mts",
     "approve-citation-spec": "node scripts/approve-citation-spec.mjs",

@@ -173,6 +173,34 @@ describe('mutacije: objava jednim gumbom', () => {
     expect(releaseWorkflowProblems(m)).toEqual(['job staging nema korak faze master']);
   });
 
+  it('produkcijski build bez provjere dist/ (dokaz se tada ne mjeri) obara gard', () => {
+    const problem = ['job production: build nije cijeli lanac s provjerom dist/ (node scripts/build-production.mjs, bez uvjeta i continue-on-error)'];
+    const skip = mutiraj(/(Build klijenta \(produkcija\)[\s\S]*?run: node scripts\/build-production\.mjs)\n/, '$1 --skip-verify\n');
+    expect(releaseWorkflowProblems(skip)).toEqual(problem);
+    const guta = mutiraj('      - name: Build klijenta (produkcija)\n', '      - name: Build klijenta (produkcija)\n        continue-on-error: true\n');
+    expect(releaseWorkflowProblems(guta)).toEqual(problem);
+  });
+
+  it('upload koji gradi ponovno na Netlifyju (ondje je dokaz mek) obara gard', () => {
+    const m = mutiraj(/(\n {2}production:[\s\S]*?) --no-build/, '$1');
+    expect(releaseWorkflowProblems(m)).toEqual(['job production: upload ne salje provjereni dist (--dir dist --no-build)']);
+  });
+
+  it('produljena starost dokaza u workflowu obara gard', () => {
+    const m = mutiraj(/(Build klijenta \(produkcija\)\n {8}env:\n)/, "$1          LEKTA_PROOF_MAX_AGE_DAYS: '365'\n");
+    expect(releaseWorkflowProblems(m)).toEqual(['workflow mijenja dopustenu starost dokaza izdanja']);
+  });
+
+  it('deploy koji nadjacava verify_jwt iz config.toml obara gard', () => {
+    const m = mutiraj(/(\n {2}production:[\s\S]*?supabase functions deploy \$RELEASE_FUNCTIONS)/, '$1 --no-verify-jwt');
+    expect(releaseWorkflowProblems(m)).toEqual(['job production: deploy funkcija nije "npx supabase functions deploy $RELEASE_FUNCTIONS --project-ref "$PROJECT_REF" --use-api"']);
+  });
+
+  it('zadani popis bez profile-rules (stanje do 2026-12-22) obara gard', () => {
+    const m = mutiraj(/default: 'repair-docx create-checkout [^']*'/, "default: 'repair-docx create-checkout'");
+    expect(releaseWorkflowProblems(m)).toEqual(['zadani popis funkcija ne nosi: profile-rules']);
+  });
+
   it('push okidac obara gard', () => {
     const m = mutiraj('on:\n  workflow_dispatch:\n', 'on:\n  push:\n    branches: [master]\n  workflow_dispatch:\n');
     expect(releaseWorkflowProblems(m)).toEqual(['okidaci nisu samo workflow_dispatch: push, workflow_dispatch']);

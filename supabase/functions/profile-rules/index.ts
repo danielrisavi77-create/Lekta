@@ -36,7 +36,7 @@ import { createClient } from 'npm:@supabase/supabase-js@2.110.2';
 
 import { corsHeadersFor } from '../_shared/cors.ts';
 import { hashClientIpSalted, requireTrustedClientIp } from '../_shared/hash-ip.ts';
-import { profileRulesResponse, type ProfileRulesServerArtifact } from '../../../src/profiles/profile-rules-contract.ts';
+import { profileRulesResponse, profileRulesVersionResponse, type ProfileRulesServerArtifact } from '../../../src/profiles/profile-rules-contract.ts';
 import artifactRaw from '../../../data/generated/profile-rules-server.json' with { type: 'json' };
 
 const ARTIFACT = artifactRaw as unknown as ProfileRulesServerArtifact;
@@ -77,6 +77,10 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
 
     const url = new URL(req.url);
     if (url.searchParams.get('v') !== '1') return json({ error: 'bad_version' }, 400);
+    // Verzija skupa za smoke objave: bez pravila, bez baze i bez slota.
+    if (url.searchParams.get('meta') === 'version') {
+      return json(profileRulesVersionResponse(ARTIFACT), 200, { 'Cache-Control': 'no-store' });
+    }
     const profileId = url.searchParams.get('profileId') ?? '';
     if (!PROFILE_ID_RE.test(profileId)) return json({ error: 'bad_request' }, 400);
 

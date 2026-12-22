@@ -19,6 +19,12 @@
 # job-level `if` dopusta samo vlasnikov dispatch i re-run; svaki drugi pokretac preskace oba joba
 # prije nego runner vidi ijednu tajnu (Codex na #339).
 #
+# POPIS FUNKCIJA nije na povjerenje: `release-inputs.mjs` iz uvoza izvodi koje su se funkcije promijenile
+# od commita koji cilj i produkcija posluzuju i pada ako ijedna nije u popisu (osim one koje produkcija
+# uopce nema: njezino prvo ukljucivanje je zasebna odluka). `profile-rules` je uvijek
+# obvezna, jer smoke trazi da posluzitelj i klijent nose isti skup pravila. `verify_jwt` svake funkcije
+# dolazi iz supabase/config.toml, zato deploy nikad ne nosi `--no-verify-jwt`.
+#
 # STAGING PRVI, PRODUKCIJA IZA ODOBRENJA. Job `production` ovisi o zelenom `staging` jobu i trazi
 # GitHub environment `production`, ciji required reviewer (vlasnik) mora kliknuti Approve. Bez
 # tog klika nista ne ide u produkciju. Tajne i refovi su po environmentu, pa staging job ne vidi
@@ -38,7 +44,7 @@ on:
       functions:
         description: 'Edge funkcije koje idu uz klijent (razmakom odvojene)'
         required: true
-        default: 'repair-docx create-checkout'
+        default: 'repair-docx create-checkout profile-rules generate-report webhook-mor source-check analytics-event health'
       migrations:
         description: 'Migracije koje moraju biti primijenjene na cilju prije deploya funkcija'
         required: true
@@ -151,6 +157,12 @@ jobs:
 
       # Objava vec ucitanog deploya (isto sto i "Publish deploy" u Netlify sucelju); radi i kad je
       # auto publishing zakljucan.
+      # Paket i posluzitelj moraju biti u istom nacinu naplate, inace se klijent ne objavljuje.
+      - name: Nacin naplate (paket i posluzitelj)
+        run: >-
+          node scripts/check-billing-mode.mjs --dist dist
+          --functions "https://$PROJECT_REF.supabase.co/functions/v1"
+
       - name: Klijent objavljen
         id: objava
         env:
@@ -253,6 +265,12 @@ jobs:
 
       # Objava vec ucitanog deploya (isto sto i "Publish deploy" u Netlify sucelju); radi i kad je
       # auto publishing zakljucan.
+      # Paket i posluzitelj moraju biti u istom nacinu naplate, inace se klijent ne objavljuje.
+      - name: Nacin naplate (paket i posluzitelj)
+        run: >-
+          node scripts/check-billing-mode.mjs --dist dist
+          --functions "https://$PROJECT_REF.supabase.co/functions/v1"
+
       - name: Klijent objavljen
         id: objava
         env:
