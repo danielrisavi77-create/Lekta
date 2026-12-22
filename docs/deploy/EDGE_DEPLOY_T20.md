@@ -125,6 +125,8 @@ Plus CORS proba iz tablice za `faculty-request` i rucni tok popravka u privatnom
 
 ## Povrat
 
-Funkcija: ponovni deploy s prethodnog commita (`git checkout <stari commit> -- supabase/functions`
-u odvojenom stablu, zatim `npx supabase functions deploy <ime> --project-ref <ref>`).
+Funkcija: ponovni deploy iz CIJELOG stabla prethodnog commita (`git worktree add --detach <mapa>
+<stari commit>`, zatim `npx supabase --workdir <mapa> functions deploy <ime> --project-ref <ref>
+--use-api`). Vratiti samo `supabase/functions` nije dovoljno: funkcije uvoze `src/` i `data/`, pa bi
+stari `index.ts` ponio novi kod.
 Migracija 0209 je aditivna: stari RPC ostaje netaknut, pa povrat koda ne trazi povrat baze.

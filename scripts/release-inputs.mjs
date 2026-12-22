@@ -17,6 +17,8 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
+import { changedFunctions, declaredVerifyJwt } from './release-functions.mjs';
+
 /**
  * Migracije bez kojih funkcija u objavi ne radi. Ulaz `migrations` ih smije prosiriti, ali ne i
  * izostaviti (Codex na #339): bez 0209 `repair-docx` vraca 503 na svaki popravak, a bez 0207
@@ -32,6 +34,12 @@ export const REQUIRED_MIGRATIONS = {
  * inace novi klijent ode van uz stare funkcije i smoke prolazi na njihovom 401 (Codex na #339).
  */
 export const CONTRACT_FUNCTIONS = ['repair-docx', 'create-checkout'];
+
+/**
+ * `profile-rules` nosi peceni skup pravila, a klijent odbija bodovati po skupu druge verzije
+ * (src/report/profile-rules-client.ts). Objava klijenta bez nje spustila bi sve na opcu provjeru.
+ */
+export const RULES_FUNCTION = 'profile-rules';
 
 /**
  * Kanonski ciljevi objave. Environment varijable moraju se poklopiti s njima, pa kopiran ili
@@ -113,6 +121,23 @@ export function releaseInputProblems(f) {
   for (const fn of CONTRACT_FUNCTIONS) {
     if (!fns.includes(fn)) out.push(`objava mora nositi funkciju "${fn}" (dijeli ugovor o privoli s klijentom)`);
   }
+  if (!fns.includes(RULES_FUNCTION)) {
+    out.push(`objava mora nositi funkciju "${RULES_FUNCTION}" (skup pravila mora biti iz istog commita kao klijent)`);
+  }
+  // Bez izricite vrijednosti CLI deployu namece `verify_jwt = true` i tiho zatvori javni endpoint.
+  for (const fn of fns) {
+    if (f.functionDirs.includes(fn) && !f.verifyJwt.has(fn)) out.push(`funkcija "${fn}" nema izricit verify_jwt u supabase/config.toml`);
+  }
+  // Popis mora pokriti svaku funkciju ciji se paket razlikuje od onoga sto cilj i produkcija sada vrte.
+  // Iznimka je samo funkcija koje na produkciji NEMA (izmjereno 404): ondje nema stare verzije, a njezino
+  // prvo ukljucivanje je zasebna odluka vlasnika, ne nuspojava objave.
+  for (const b of f.baselines) {
+    if (!b.changed) {
+      out.push(`NE ZNAM: ${b.problem}`);
+      continue;
+    }
+    for (const c of b.changed.filter((x) => !fns.includes(x.fn) && !f.notInProduction.includes(x.fn))) out.push(`funkcija "${c.fn}" promijenjena je od ${b.commit.slice(0, 12)} (${b.origin}), a nije u popisu: ${c.because}`);
+  }
   const t = TARGETS[f.target];
   if (!t) {
     out.push(`nepoznat cilj objave "${f.target}"`);
@@ -139,7 +164,7 @@ export function releaseInputProblems(f) {
 }
 
 function git(args) {
-  return execFileSync('git', args, { encoding: 'utf8' }).trim();
+  return execFileSync('git', args, { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }).trim();
 }
 
 function isOnMaster(sha) {
@@ -152,12 +177,55 @@ function isOnMaster(sha) {
   }
 }
 
+/**
+ * Sto se promijenilo od commita koji `origin` sada posluzuje. Neprocitan commit je NE ZNAM, dakle pad:
+ * bez njega se ne zna koje funkcije zaostaju. Provjerava se i produkcija dok se objavljuje na staging,
+ * da popis koji ne valja padne prije ijednog deploya, a ne tek nakon odobrenja.
+ */
+async function baselineOf(origin, root, sha, toml) {
+  let commit = null;
+  try {
+    const res = await fetch(`${origin}/build-info.json?objava=${Date.now()}`, { cache: 'no-store' });
+    if (res.ok) commit = String((await res.json())?.commit ?? '');
+  } catch {
+    commit = null;
+  }
+  if (!/^[0-9a-f]{40}$/.test(commit ?? '')) return { origin, problem: `commit koji posluzuje ${origin} nije procitan (build-info.json)` };
+  try {
+    const changedFiles = git(['-c', 'core.quotepath=off', 'diff', '--name-only', '--no-renames', commit, sha]).split('\n').filter(Boolean);
+    const baselineToml = git(['show', `${commit}:supabase/config.toml`]);
+    return { origin, commit, changed: changedFunctions({ root, changedFiles, baselineToml, toml }) };
+  } catch {
+    return { origin, problem: `usporedba s ${commit.slice(0, 12)} (${origin}) nije uspjela; commita nema u povijesti ovog klona` };
+  }
+}
+
+/** Funkcije koje produkcijski projekt nema: gateway na `OPTIONS` vraca 404. Bez odgovora = smatra se da postoji. */
+async function absentInProduction(names) {
+  const absent = await Promise.all(names.map(async (fn) => {
+    try {
+      return (await fetch(`https://${TARGETS.production.projectRef}.supabase.co/functions/v1/${fn}`, { method: 'OPTIONS' })).status === 404;
+    } catch {
+      return false;
+    }
+  }));
+  return names.filter((_, i) => absent[i]);
+}
+
 async function main() {
   const root = process.cwd();
   const fnDir = join(root, 'supabase', 'functions');
   const deploymentTs = readFileSync(join(root, 'src', 'config', 'deployment.ts'), 'utf8');
   // Bez normalizacije: isti RELEASE_SHA ide kasnije u `--expect-commit`, koji usporedjuje doslovno.
   const sha = process.env.RELEASE_SHA ?? '';
+  const toml = readFileSync(join(root, 'supabase', 'config.toml'), 'utf8');
+  const target = (process.env.RELEASE_TARGET ?? '').trim();
+  const origins = [...new Set([TARGETS[target]?.siteOrigin, TARGETS.production.siteOrigin].filter(Boolean))];
+  const baselines = await Promise.all(origins.map((o) => baselineOf(o, root, sha, toml)));
+  const listed = (process.env.RELEASE_FUNCTIONS ?? '').split(/\s+/);
+  const unlisted = [...new Set(baselines.flatMap((b) => (b.changed ?? []).map((c) => c.fn)))].filter((fn) => !listed.includes(fn));
+  const notInProduction = await absentInProduction(unlisted);
+  if (notInProduction.length > 0) console.log(`[release-inputs] Promijenjene, ali ih produkcija nema i ne idu uz objavu: ${notInProduction.join(', ')}`);
   const facts = {
     sha,
     head: git(['rev-parse', 'HEAD']),
@@ -171,7 +239,10 @@ async function main() {
     projectRef: (process.env.PROJECT_REF ?? '').trim(),
     siteOrigin: (process.env.SITE_ORIGIN ?? '').trim(),
     netlifySiteId: (process.env.NETLIFY_SITE_ID ?? '').trim(),
-    target: (process.env.RELEASE_TARGET ?? '').trim(),
+    target,
+    verifyJwt: declaredVerifyJwt(toml),
+    baselines,
+    notInProduction,
     canonicalProdRef: canonicalProductionRef(deploymentTs),
     anonKey: (process.env.SUPABASE_ANON_KEY ?? '').trim(),
     prodAnonKey: canonicalProductionAnonKey(deploymentTs),

@@ -119,6 +119,7 @@ async function checkout(umetni?: (headers: Record<string, string>) => Record<str
     stripeSecretKey: FAKE_SK,
     stripePublishableKey: FAKE_PK,
     dailyCap: 20,
+    repairFree: false,
     allowedOrigins: ['https://lektahr.netlify.app'],
     now: () => NOW_MS,
     fetchImpl: (async (_url: string, init: RequestInit) => {
@@ -165,6 +166,7 @@ async function webhook(payload: Record<string, unknown>) {
     admin: () => db.admin,
     webhookSecret: WHSEC,
     allowTestMode: false,
+    rewardsEnabled: true,
     now: () => NOW_MS,
     grantReferrerReward: (async () => undefined) as never,
   });

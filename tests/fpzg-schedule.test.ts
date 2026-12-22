@@ -100,10 +100,10 @@ describe('FPZG rokovi', () => {
     for (const t of ['final', 'graduate'] as const) expect(claims.get(`${t}.topicDeadline`)?.quote).toContain(hrLongDate(calendar[t].topicDeadline));
   });
 
-  it('registar podsjetnika ima iste krajnje rokove kao kalendar, oznacene kao neprovjerene rukom', () => {
+  it('registar podsjetnika ima iste krajnje rokove kao kalendar, s potvrdom vlasnika', () => {
     const nadolazeci = findUpcomingDeadline({ facultyId: 'fpzg', workType: 'diplomski' }, deadlines as AcademicDeadlineEntry[], new Date('2026-12-22T12:00:00Z'));
     expect(nadolazeci?.deadlineDate).toBe('2027-01-29');
-    expect(nadolazeci?.confirmed).toBe(false);
+    expect(nadolazeci?.confirmed).toBe(true);
     const novi = new Set(deadlines.filter((x) => x.facultyId === 'fpzg' && x.academicYear === '2026/2027').map((x) => x.deadlineDate));
     expect([...novi].sort()).toEqual(calendar.graduate.sessions.map((x) => x.cutoff!.slice(0, 10)).sort());
   });

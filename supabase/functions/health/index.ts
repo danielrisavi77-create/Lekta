@@ -20,6 +20,8 @@
 import { isCronAuthorized } from '../_shared/cron-auth.ts';
 import { readOpsStatus, type OpsStatus } from '../_shared/ops-status.ts';
 
+import { isRepairFree } from '../../../src/report/billing-mode.ts';
+
 const CORS = {
   'Access-Control-Allow-Origin': '*',
   'Access-Control-Allow-Methods': 'GET, HEAD, OPTIONS',
@@ -30,6 +32,14 @@ const ANON_KEY = Deno.env.get('SUPABASE_ANON_KEY') ?? '';
 /** Postavlja ih deploy; prazno znaci "nepoznato", nikad izmisljena vrijednost. */
 const RELEASE = Deno.env.get('LEKTA_RELEASE') ?? '';
 const COMMIT = Deno.env.get('LEKTA_COMMIT') ?? '';
+
+/**
+ * Nacin naplate, da objava moze usporediti posluzitelja s paketom (scripts/check-billing-mode.mjs). Javno je
+ * ionako vidljivo iz ponasanja; vrijednosti kljuceva se ne odaju, samo jesu li postavljeni.
+ */
+const REPAIR_FREE = isRepairFree(Deno.env.get('REPAIR_FREE_MODE'));
+const STRIPE_READY = ['STRIPE_SECRET_KEY', 'STRIPE_PUBLISHABLE_KEY', 'STRIPE_WEBHOOK_SECRET']
+  .every((k) => (Deno.env.get(k) ?? '').trim() !== '');
 
 /** Tajna kraca od 32 znaka vrijedi kao nepostavljena (fail-closed). */
 const OPS_TOKEN = Deno.env.get('OPS_STATUS_TOKEN') ?? '';
@@ -79,7 +89,7 @@ async function opsStatus(): Promise<OpsStatus | null> {
     const { createClient } = await import('npm:@supabase/supabase-js@2.110.2');
     const admin = createClient(SUPABASE_URL, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY') ?? '', { auth: { persistSession: false } });
     return await readOpsStatus(admin, {
-      freeMode: Deno.env.get('REPAIR_FREE_MODE') === 'true',
+      freeMode: REPAIR_FREE,
       freeTotalCap: Deno.env.get('REPAIR_FREE_TOTAL_DAILY_CAP'),
     }, Date.now());
   } catch (e) {
@@ -115,6 +125,7 @@ Deno.serve(async (req: Request) => {
     release: RELEASE || null,
     commit: COMMIT || null,
     dependencies: { database },
+    billing: { repair: REPAIR_FREE ? 'free' : 'paid', checkout: !REPAIR_FREE && STRIPE_READY ? 'open' : 'closed' },
     time: new Date().toISOString(),
     ...(wantsOps ? { ops: healthy ? await opsStatus() : null } : {}),
   };

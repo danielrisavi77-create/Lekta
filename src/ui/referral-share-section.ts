@@ -10,6 +10,7 @@
 import { findUpcomingDeadline } from '../submission/deadline-registry';
 import type { AcademicDeadlineEntry } from '../submission/types';
 import { tierFor } from '../report/pricing';
+import { DEFAULT_PRODUCTION_CONFIG, paidOffersLive } from '../config/production-config';
 
 export interface ReferralShareContext {
   supabaseUrl: string;
@@ -54,6 +55,16 @@ function deadlineNoteHtml(entry: AcademicDeadlineEntry | null): string {
   return `<p class="lekta-referral-share__deadline">Rok za predaju (${esc(workLabel)}) je ${when}, ${esc(formatDateHr(entry.deadlineDate))}. Kolege s tvog studija vjerojatno predaju u isto vrijeme — pošalji im link.</p>`;
 }
 
+/**
+ * Sto preporuka donosi. Uz naplatu se nagrade ne dodjeljuju (odluka vlasnika 2026-12-22), pa se ne obecavaju:
+ * ostaje samo ono sto je i tada istina, besplatna lokalna provjera. Mijenja se samo, prema isporucenoj ponudi.
+ */
+export function referralShareCopy(paid: boolean): { title: string; reward: string } {
+  return paid
+    ? { title: 'Preporuči Lektu kolegama', reward: 'Lokalna provjera forme je besplatna i ne traži prijavu.' }
+    : { title: 'Pomogni kolegi, dobiva prvu provjeru besplatno', reward: 'Ti dobivaš besplatan seminarski slot čim prijatelj kupi svoju prvu provjeru.' };
+}
+
 export async function renderReferralShareSection(ctx: ReferralShareContext): Promise<void> {
   if (!ctx.supabaseUrl || !ctx.anonKey || !ctx.accessToken || !ctx.mountEl) return;
   const base = ctx.supabaseUrl.replace(/\/+$/, '') + '/rest/v1';
@@ -84,17 +95,19 @@ export async function renderReferralShareSection(ctx: ReferralShareContext): Pro
     : null;
 
   const link = `${ctx.appBaseUrl.replace(/\/+$/, '')}/?ref=${encodeURIComponent(code)}`;
+  const paid = paidOffersLive(DEFAULT_PRODUCTION_CONFIG);
+  const copy = referralShareCopy(paid);
   const section = document.createElement('div');
   section.className = 'lekta-referral-share';
   section.innerHTML = `
     ${deadlineNoteHtml(deadlineEntry)}
-    <strong class="lekta-referral-share__title">Pomogni kolegi, dobiva prvu provjeru besplatno</strong>
-    <p class="lekta-referral-share__reward">Ti dobivaš besplatan seminarski slot čim prijatelj kupi svoju prvu provjeru.</p>
+    <strong class="lekta-referral-share__title">${copy.title}</strong>
+    <p class="lekta-referral-share__reward">${copy.reward}</p>
     <div class="lekta-referral-share__link-row">
       <input type="text" readonly value="${esc(link)}" class="lekta-referral-share__input" />
       <button type="button" class="lekta-referral-share__copy">Kopiraj link</button>
     </div>
-    ${total > 0 ? `<p class="lekta-referral-share__status">${total} prijatelja se prijavilo, ${rewarded} nagradeno</p>` : ''}
+    ${total > 0 && !paid ? `<p class="lekta-referral-share__status">${total} prijatelja se prijavilo, ${rewarded} nagradeno</p>` : ''}
   `;
 
   const copyBtn = section.querySelector('.lekta-referral-share__copy') as HTMLButtonElement;

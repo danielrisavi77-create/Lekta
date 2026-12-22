@@ -15,7 +15,8 @@ import { computeFingerprint } from '../../../src/fingerprint/fingerprint.ts';
 import { isBillableWorkType } from '../../../src/report/billable-work-type.ts';
 import { readAccessRows, type AccessDb } from '../../../src/report/entitlement-access.ts';
 import { buildFullReport } from '../../../src/report/report.ts';
-import { decideReportAccess } from '../../../src/report/slot-logic.ts';
+import { decideReportAccess, PAID_CAP_STATUSES } from '../../../src/report/slot-logic.ts';
+import { isRepairFree } from '../../../src/report/billing-mode.ts';
 import { resolveDailyCap } from '../../../src/report/partner.ts';
 import { coverageTierForStatus } from '../../../src/report/guarantee.ts';
 import { friendRewardCaller, tryGrantFriendReferralReward } from '../_shared/grant-friend-referral-reward.ts';
@@ -24,6 +25,8 @@ import { hashClientIpSalted, requireTrustedClientIp } from '../_shared/hash-ip.t
 const SUPABASE_URL = Deno.env.get('SUPABASE_URL')!;
 const SERVICE_ROLE = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!;
 const DAILY_CAP = Number(Deno.env.get('DAILY_CAP') ?? '30');
+// Nagrade se dodjeljuju samo dok naplata ne radi (odluka vlasnika 2026-12-22, src/report/billing-mode.ts).
+const REWARDS_ENABLED = isRepairFree(Deno.env.get('REPAIR_FREE_MODE'));
 // Soljeni IP hash: isti salt kao redeem-referral-signup, da anti-fraud usporedba u
 // grant-referrer-reward (referred_ip_hash vs report_generations.ip_hash) uopce moze pogoditi.
 // Bez dediciranog IP_HASH_SALT derivira se stabilan salt iz service-role kljuca (hash-ip.ts),
@@ -101,7 +104,7 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
   // dohvat konteksta + odluka; re-runnable jer friend referral moze stvoriti entitlement pa se ponovi
   const decide = async () => {
   // Slotovi i prava zajednickim citanjem (entitlement-access.ts, snapshot prozora s prava).
-  const [access, { count: recent }] = await Promise.all([
+  const [access, recent] = await Promise.all([
     // supabase-js klijent je strukturni nadskup AccessDb, ali je njegov tip predubok za izravnu
     // usporedbu (TS2589), pa ide kroz unknown.
     readAccessRows(admin as unknown as AccessDb, user.id, workType, now),
@@ -109,6 +112,7 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
       .from('report_generations')
       .select('id', { count: 'exact', head: true })
       .eq('user_id', user.id)
+      .in('status', PAID_CAP_STATUSES)
       .gt('created_at', new Date(Date.now() - 24 * 3600 * 1000).toISOString()),
   ]);
 
@@ -118,6 +122,11 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
     throw new Error(`entitlement_lookup_failed: ${access.error}`);
   }
 
+  // Necitljiv broj nije nula (fail-closed): bez njega se dnevni strop ne moze primijeniti.
+  if (recent.error || typeof recent.count !== 'number') {
+    throw new Error(`paid_count_failed: ${recent.error?.message ?? 'count null'}`);
+  }
+
   return decideReportAccess(
     {
       now,
@@ -125,7 +134,7 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
       fingerprint,
       activeSlots: access.activeSlots,
       entitlements: access.entitlements,
-      recentGenerationCount: recent ?? 0,
+      recentGenerationCount: recent.count,
     },
     { dailyCap },
   );
@@ -135,7 +144,7 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
   // Referral (pozovi-prijatelja, 0013): prijatelj s aktivnim signupom dobiva prvu provjeru
   // besplatno (interni entitlement), pa se odluka PONOVI (sad postoji slot). Bez signupa ostaje
   // payment_required. Nagrada NIJE coupon_grant nego entitlement (generate-report gleda samo te).
-  if (decision.decision === 'payment_required') {
+  if (REWARDS_ENABLED && decision.decision === 'payment_required') {
     const friend = await tryGrantFriendReferralReward(admin, user.id, workType, friendRewardCaller(user));
     if (friend.granted) decision = await decide();
   }
