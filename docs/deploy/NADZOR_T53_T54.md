@@ -13,7 +13,7 @@ repozitorij, PR ni chat. Odluka i razlozi: `docs/agents/ANALITIKA_I_ALARMI.md`.
    `TELEGRAM_BOT_TOKEN` i `TELEGRAM_CHAT_ID`.
 4. **Proba:** GitHub > Actions > **ops-alarm** > Run workflow, kvacica "probna poruka" ostaje
    ukljucena. Poruka mora stici na mobitel. Od sada rade dojave za stranicu, posluzitelj i redovitu provjeru.
-5. **Objavi `health`:** kroz release workflow, u polje funkcija upisi i `health`
+5. **Objavi `health`:** Actions > release, u polje funkcija upisi `repair-docx create-checkout health`
    (`docs/deploy/OBJAVA_JEDNIM_GUMBOM.md`).
 6. **Tajna za brojke:** u upravitelju lozinki napravi lozinku od 64 slova i brojke. Istu vrijednost
    upisi na dva mjesta pod imenom `OPS_STATUS_TOKEN`:
