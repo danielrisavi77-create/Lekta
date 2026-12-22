@@ -268,3 +268,13 @@ describe('kontrast crvenih kontrola', () => {
     for (const sel of users) expect(scoped.some((s) => sel.startsWith(s + ' ')), sel).toBe(true);
   });
 });
+
+describe('slika demo prikaza', () => {
+  it('zadrzava omjer kad je sirina ogranicena stupcem', () => {
+    // Atribut height="608" bez `height: auto` u CSS-u razvuce sliku cim je stupac uzi od 1080 px.
+    const html = pageShell({ title: 'T | Lekta', description: 'd', canonical: 'https://x.test/', bodyHtml: '', jsonLd: {}, shell: { headAssets: '', header: '', footer: '', bootScripts: '' } });
+    const pravilo = html.match(/\.lekta-demo img \{([^}]*)\}/)?.[1] ?? '';
+    expect(pravilo).toMatch(/width:\s*100%/);
+    expect(pravilo).toMatch(/height:\s*auto/);
+  });
+});

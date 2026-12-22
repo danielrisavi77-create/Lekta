@@ -30,6 +30,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { SITE_ORIGIN } from './site-origin.mjs';
 import { loadSiteChromeShell } from './lib/site-chrome-shell.mjs';
 import { publicSourceUrl } from '../src/shared/source-url.mjs';
+import { displayName } from '../src/catalog/display-names.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -213,6 +214,12 @@ function programLabel(p) {
   return base.replace(/\((?:diplomski|završni|zavrsni|preddiplomski|prijediplomski)\s+rad,\s*([^()]+)\)/i, '($1)');
 }
 
+// Ispis studija. Adresa stranice i dalje nastaje iz `programLabel` (kljuc), pa ispravak dijakritike
+// ne mijenja nijedan URL ("Gradjevinarstvo" -> gradjevinarstvo, a ne gra-evinarstvo).
+function programDisplay(p) {
+  return displayName(programLabel(p));
+}
+
 function slugify(input) {
   return String(input)
     .toLowerCase()
@@ -311,7 +318,7 @@ export function computeFactRows(group) {
       rows.push({
         label: spec.label,
         uniform: false,
-        byProgram: group.map((p, i) => ({ program: programLabel(p), value: values[i] ?? 'nije javno potvrđeno' })),
+        byProgram: group.map((p, i) => ({ program: programDisplay(p), value: values[i] ?? 'nije javno potvrđeno' })),
       });
     }
   }
@@ -403,7 +410,7 @@ function deadlineUrgencyLead(days) {
 }
 
 const OG_IMAGE = `${SITE_ORIGIN}/og-image.png`;
-const DEMO_IMAGE = `${SITE_ORIGIN}/assets/demo-poster.jpg`;
+const DEMO_IMAGE = `${SITE_ORIGIN}/assets/demo-poster-2cdfefc1.webp`;
 
 // Ista vizualna obitelj kao citation-tools generator ("Korektorski stol": tamni stol, crvena
 // jedini akcent, list papira svijetao u obje teme) - vidi CLAUDE.md/memoriju design-identity.
@@ -449,7 +456,7 @@ const PAGE_STYLE = `
   ul.check-list li { margin: 0.35rem 0; }
   .deviation-note { font-size: 0.9rem; background: var(--paper-2); border: 1px solid var(--paper-line); border-left: 3px solid var(--red-deep); border-radius: 0 2px 2px 0; padding: 0.6rem 0.8rem; margin: 0.6rem 0; }
   .lekta-demo { margin: 1.1rem 0; }
-  .lekta-demo img { width: 100%; border-radius: 2px; border: 1px solid var(--paper-line); display: block; }
+  .lekta-demo img { width: 100%; height: auto; border-radius: 2px; border: 1px solid var(--paper-line); display: block; }
   .lekta-demo figcaption { font-size: 0.8rem; color: var(--paper-muted); margin-top: 0.4rem; }
   .lekta-cta-box { margin: 1.6rem 0; padding: 1.1rem 1.2rem; background: var(--paper-2); border: 1px solid var(--paper-line); border-radius: 2px; text-align: center; }
   .lekta-cta-box a.btn { display: inline-block; margin-top: 0.5rem; padding: 0.65rem 1.3rem; background: var(--red-deep); color: var(--on-red); font-weight: 700; text-decoration: none; border-radius: 2px; }
@@ -710,9 +717,9 @@ function buildFacultyPage(unitId, workType, group, unitMeta, statusMeta, program
   // koju ne mozemo pouzdano izvesti za proizvoljna imena ustanova; dvotocka/zarez izbjegava
   // gramaticki problem umjesto da rizicira pogresan padez.
   const programNote = programQualifier
-    ? `<p class="lekta-lead">Vrijedi za studij: ${escapeHtml(group.map(programLabel).join(', '))}. ${escapeHtml(meta.name)} ima više studijskih programa s različitim pravilima; <a href="/${unitId}/${wt.slug}/">popis svih programa je ovdje</a>.</p>`
+    ? `<p class="lekta-lead">Vrijedi za studij: ${escapeHtml(group.map(programDisplay).join(', '))}. ${escapeHtml(meta.name)} ima više studijskih programa s različitim pravilima; <a href="/${unitId}/${wt.slug}/">popis svih programa je ovdje</a>.</p>`
     : multiProgram
-      ? `<p class="lekta-lead">Obuhvaćeni profili (${group.length}) · ${escapeHtml(group.map(programLabel).join(', '))}.</p>`
+      ? `<p class="lekta-lead">Obuhvaćeni profili (${group.length}) · ${escapeHtml(group.map(programDisplay).join(', '))}.</p>`
       : '';
 
   const factsSection = showFacts
@@ -977,7 +984,7 @@ function runGenerationPass(groups, splitKeys, slugOverrides, unitMeta, statusMet
     const siblings = existenceForSiblings ? siblingsFor(existenceForSiblings, unitId, workType) : [];
     const page = buildFacultyPage(
       unitId, workType, group, unitMeta, statusMeta,
-      splitKey ? programLabel(group[0]) : undefined,
+      splitKey ? programDisplay(group[0]) : undefined,
       splitKey ? slugOverrides.get(key) : undefined,
       siblings,
       deadlines, todayIso,
@@ -997,7 +1004,7 @@ function runGenerationPass(groups, splitKeys, slugOverrides, unitMeta, statusMet
     written++;
     if (splitKey) {
       if (!hubSubPages.has(splitKey)) hubSubPages.set(splitKey, []);
-      hubSubPages.get(splitKey).push({ path: page.path, programLabel: programLabel(group[0]) });
+      hubSubPages.get(splitKey).push({ path: page.path, programLabel: programDisplay(group[0]) });
     } else {
       recordExistence(unitId, workType, page.path);
     }
