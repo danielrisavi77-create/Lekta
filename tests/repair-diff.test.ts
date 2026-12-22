@@ -90,3 +90,56 @@ describe('openRepairDiff', () => {
     expect(modal.textContent).toContain('oblikovne');
   });
 });
+
+describe('usporedba je pravi dijalog', () => {
+  const s = { before: model([para(1, 'a')]), after: model([para(1, 'b')]), changelog: [] };
+  const bez = { before: null as never, after: null as never, changelog: [] };
+  const okidac = (): HTMLButtonElement => {
+    document.body.innerHTML = '<main><button id="okidac">Pokaži</button></main>';
+    const b = document.querySelector<HTMLButtonElement>('#okidac')!;
+    b.focus();
+    return b;
+  };
+  const cekaj = () => new Promise((r) => setTimeout(r, 45));
+  const escape = () => document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }));
+
+  // Oba puta kroz funkciju: s usporedbom i rani izlaz bez odlomaka.
+  it.each([['s usporedbom', s], ['bez usporedbe', bez]])('%s: ime, fokus unutra, Escape i povrat fokusa', async (_ime, opts) => {
+    const b = okidac();
+    openRepairDiff(opts);
+    const d = document.getElementById('repairDiff')!;
+    expect(d.getAttribute('role')).toBe('dialog');
+    expect(d.getAttribute('aria-modal')).toBe('true');
+    expect(document.getElementById(d.getAttribute('aria-labelledby')!)?.textContent).toBe('Što je popravljeno');
+    expect(document.querySelector('main')!.hasAttribute('inert')).toBe(true);
+    await cekaj();
+    expect(document.activeElement?.textContent).toBe('Zatvori');
+    escape();
+    expect(document.getElementById('repairDiff')).toBeNull();
+    expect(document.querySelector('main')!.hasAttribute('inert')).toBe(false);
+    expect(document.activeElement).toBe(b);
+  });
+
+  it('gumb i klik na pozadinu vracaju fokus isto kao Escape', () => {
+    for (const zatvori of [
+      (d: HTMLElement) => d.querySelector<HTMLElement>('.modal-close')!.click(),
+      (d: HTMLElement) => d.click(),
+    ]) {
+      const b = okidac();
+      openRepairDiff(s);
+      zatvori(document.getElementById('repairDiff')!);
+      expect(document.getElementById('repairDiff')).toBeNull();
+      expect(document.activeElement).toBe(b);
+    }
+  });
+
+  it('ponovno otvaranje ne ostavlja pozadinu inertnom', () => {
+    okidac();
+    openRepairDiff(s);
+    openRepairDiff(s);
+    expect(document.querySelectorAll('#repairDiff')).toHaveLength(1);
+    escape();
+    expect(document.getElementById('repairDiff')).toBeNull();
+    expect(document.querySelector('main')!.hasAttribute('inert')).toBe(false);
+  });
+});
