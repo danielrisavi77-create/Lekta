@@ -40,7 +40,7 @@ import { documentIssuesOf } from './readiness-scope';
 import { trustSourcesHtml, datumIzvora, isoDatumHr, reportSourceLine, type TrustEntry } from './trust-sources';
 import { showAnalysisFailure } from './analysis-failure';
 import { syncLevelHint } from './level-mismatch';
-import { renderView, showWizardStep } from './wizard-view';
+import { renderView, showWizardStep, stanjeSada } from './wizard-view';
 import { INSTITUTIONAL_COVERAGE_MATRIX, COVERAGE_STATUS_META, CORPUS_STATS } from '../coverage/coverage-loader';
 import { FPZG_SUBMISSION_CALENDAR, ACADEMIC_DEADLINES } from '../submission/submission-loader';
 import { renderDeadlineReminderToggleIfAvailable } from './deadline-reminder-toggle';
@@ -203,7 +203,7 @@ import { deskItems } from './results/desk-model';
 import { privacyPrijelazHtml } from './privacy-state';
 import { repairDoneHtml, repairDoneModel } from './results/repair-done';
 import { SERVER_DELIVERY_PENDING_HTML, labelLookup, renderServerRepairDelivery, serverNoChangeSummaryHtml, serverRepairReportHtml, type ServerDeliveryVerdict } from './server-repair-delivery';
-import { enterRepairPhase, wireRepairPhase } from './repair-phase';
+import { enterRepairPhase, leaveRepairPhase, wireRepairPhase } from './repair-phase';
 import { repairRateLimitMessage } from '../report/repair-rate-limit-message';
 
 
@@ -218,7 +218,7 @@ const $=(s: string,r: any=runtimeDocument()): any=>r.querySelector(s), $$=(s: st
  * HTML-om i bez ijednog klika, dakle ranije nego iznimka koju zamjenjuje.
  */
 function ctl(sel: string,root?: any): any{return $(sel,root??runtimeDocument())??{}}
-let selectedDocx: any=null,selectedPdf: any=null,selectedMetadataDocx: any=null,selectedAvFile: any=null,currentPdfAudit: any=null,currentMetadataAudit: any=null,currentResult: any=null;
+let selectedDocx: any=null,selectedPdf: any=null,selectedMetadataDocx: any=null,selectedAvFile: any=null,currentPdfAudit: any=null,currentMetadataAudit: any=null,currentResult: any=null,resultFile: any=null;
 let _repairClientPromise: Promise<typeof import('../report/repair-client')>|null=null;
 function loadRepairClient(){return _repairClientPromise??=import('../report/repair-client')}
 let _sourceCheckClientPromise: Promise<typeof import('../report/source-check-client')>|null=null;
@@ -448,6 +448,11 @@ function revealAnalyzerForm(_pick?: any){if(!_engagedTracked){_engagedTracked=tr
 // sam gasi `#resultView` i pali `#wizardView`. Dva `classList` poziva ovdje bila su tocno ona
 // disciplina pozivatelja koju `wizard-view.ts` u svom uvodu navodi kao razlog svog postojanja.
 function backToWizardFromResult(step: any){setWizardStep(step,true);document.querySelector('#analyzer')?.scrollIntoView({behavior:'smooth'});void startSpeculativeAnalysis()}
+// Povijest preglednika (`routes/workspace/view-history`): 0 priprema, 1 rezultat, 2 plan popravka.
+export const workspaceViews={
+ available:(level: number)=>!level||!!currentResult&&(!!currentResult.demo||resultFile===selectedDocx),
+ show(level: number){const doc=runtimeDocument();if(!level){renderView(selectedDocx?'profil':'dokument',doc);return}if(stanjeSada()==='popravak'){leaveRepairPhase(doc);return}renderView('rezultat',doc);if(level===2)enterRepairPhase(null,doc)},
+};
 function setFile(file: any,programmatic=false){
   if(file!==selectedDocx)findingStates.clear();
   const err=$('#dropError'),clearErr=()=>{if(err){err.textContent='';err.classList.add('hidden')}$('#dropzone').classList.remove('has-error')};
@@ -1007,7 +1012,7 @@ async function runAnalysis(){if(!selectedDocx||!checkStudy())return;if(!browserS
 // marginama, a upravo on govori da CIJELI izvjestaj nije reprezentativan (ako dokument nije
 // rad, odstupanje fonta je sum). Ne oduzima bodove (nije check). Uvjet je uzak (postRunSuspicion:
 // <1000 rijeci I nula naslova u Word stilovima) pa je lazna uzbuna na stvarnom radu neizgledna.
- if(_gw){result.issues=result.issues||[];result.issues.unshift(issue('error','structure','Dokument ne izgleda kao završni ili diplomski rad',`${_gw} Provjeri je li učitana prava datoteka; rezultat provjere za ovakav dokument nije reprezentativan.`,'Cijeli dokument'))}}await revealLiveAnalysis(result);if(token!==_analyzeToken||selectedDocx!==docxFile)return;currentResult=result;analyzedProfile=p;restoreFindingDecisions(findingStates,result);emitAnalyzerResultReady({file:docxFile,result});void trackEvent('analysis_completed',{profileStatus:p.statusKey||'generic',workType:settings.workType||'',issueCount:result.issues?.length||0});emitAnalysisOpportunitySignals(trackEvent,result,p.statusKey||'generic');withViewTransition(()=>renderResult(currentResult));saveAnalysisHistory(currentResult)}catch(e: any){if(token!==_analyzeToken||isAnalysisCancelled(e))return;if(_specHit)clearSpec();console.error(e);currentResult=null;analyzedProfile=null;currentPdfAudit=null;currentMetadataAudit=null;showAnalysisFailure(analysisErrorMessage(e));renderView('dokument')}finally{if(token===_analyzeToken&&analyzeBtn)analyzeBtn.disabled=false}}
+ if(_gw){result.issues=result.issues||[];result.issues.unshift(issue('error','structure','Dokument ne izgleda kao završni ili diplomski rad',`${_gw} Provjeri je li učitana prava datoteka; rezultat provjere za ovakav dokument nije reprezentativan.`,'Cijeli dokument'))}}await revealLiveAnalysis(result);if(token!==_analyzeToken||selectedDocx!==docxFile)return;currentResult=result;resultFile=docxFile;analyzedProfile=p;restoreFindingDecisions(findingStates,result);emitAnalyzerResultReady({file:docxFile,result});void trackEvent('analysis_completed',{profileStatus:p.statusKey||'generic',workType:settings.workType||'',issueCount:result.issues?.length||0});emitAnalysisOpportunitySignals(trackEvent,result,p.statusKey||'generic');withViewTransition(()=>renderResult(currentResult));saveAnalysisHistory(currentResult)}catch(e: any){if(token!==_analyzeToken||isAnalysisCancelled(e))return;if(_specHit)clearSpec();console.error(e);currentResult=null;analyzedProfile=null;currentPdfAudit=null;currentMetadataAudit=null;showAnalysisFailure(analysisErrorMessage(e));renderView('dokument')}finally{if(token===_analyzeToken&&analyzeBtn)analyzeBtn.disabled=false}}
 function cancelAnalysis(){if($('#progressView').classList.contains('hidden'))return;_analyzeToken++;cancelActiveAnalysis();clearSpec();void trackEvent('analysis_cancelled',{});const b=$('#analyzeBtn');if(b)b.disabled=!selectedDocx;withViewTransition(()=>{renderView('provjera')});progress(0,'Pripremam analizu');toast('Analiza je prekinuta.');setTimeout(()=>{try{$('#analyzeBtn')?.focus()}catch(e: any){}},0)}
 // Izvrsi pomocnu analizu (aux datoteka); nikad ne baca - neuspjeh vrati null i zabiljezi u konzolu.
 async function safeAux(fn: any,label: any){try{return await fn()}catch(e: any){console.warn(`Pomoćna analiza (${label}) nije uspjela:`,e);return null}}
