@@ -52,7 +52,7 @@ describe('build-production: jedan lanac za oba potrosaca', () => {
     expect(buildCommandLine()).toBe(
       'npm run build && npm run build-info && npm run generate-citation-tools && npm run generate-legal-pages'
       + ' && npm run generate-coverage-page && npm run generate-faculty-pages && npm run generate-title-page-tools'
-      + ' && npm run generate-competitor-pages && node scripts/verify-deploy-dist.mjs',
+      + ' && npm run generate-competitor-pages && npm run web-analytics && node scripts/verify-deploy-dist.mjs',
     );
     expect(buildCommandLine({ verify: false })).not.toContain('verify-deploy-dist');
     expect(BUILD_STEPS[0]).toBe('build');

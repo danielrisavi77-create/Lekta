@@ -18,6 +18,8 @@ import { collectReleaseGate, gateSummaryLine } from './release-gate-core.mjs';
 import { cspHeaderProblems } from './lib/csp-headers.mjs';
 import { enforceCommerceProviderRegistration } from './deploy-gate-provider.mjs';
 import { sitemapDistProblems } from './sitemap-integrity.mjs';
+import { resolveVisitId, visitCounterProblems } from './lib/visit-counter.mjs';
+import { readVisitDist } from './web-analytics.mjs';
 
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const fail = (msg) => { console.error(`[verify-deploy-dist] FAIL: ${msg}`); process.exit(1); };
@@ -465,6 +467,12 @@ if (fs.existsSync(naslovnicaDir)) {
   // form-action, Stripe hostove na tocnim direktivama (F18) i da form-action nema Stripe hosta.
   const problems = cspHeaderProblems(headers);
   if (problems.length) fail(`dist/_headers CSP: ${problems.join('; ')}`);
+}
+
+// Brojac posjeta (T53): bez ID-a nijedan trag, uz ID svugdje i samo uz pravni tekst koji ga opisuje.
+{
+  const problems = visitCounterProblems({ id: resolveVisitId(process.env.LEKTA_WEB_ANALYTICS_ID), ...readVisitDist(DIST) });
+  if (problems.length) fail(`brojac posjeta: ${problems.join('; ')}`);
 }
 
 // DOKAZ O IZVEDENIM RAZINAMA PROVJERE (audit P0-13, P0-12) se od 2026-09-13 izvodi u koraku 0 na vrhu

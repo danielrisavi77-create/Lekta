@@ -25,6 +25,8 @@ export const BUILD_STEPS = Object.freeze([
   'generate-faculty-pages',
   'generate-title-page-tools',
   'generate-competitor-pages',
+  // Iza svih generatora: ugradjuje brojac posjeta u gotove stranice; bez ID-a je no-op (T53).
+  'web-analytics',
 ]);
 export const VERIFY_STEP = 'node scripts/verify-deploy-dist.mjs';
 
