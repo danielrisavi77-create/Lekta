@@ -110,6 +110,10 @@
             <li><b>Ocjenu forme</b>, ne sadržaja</li>
             <li><b>Plan popravka</b> s izborom zahvata</li>
           </ul>
+          <!-- ODBIJEN DOKUMENT SE JAVLJA NA LISTU, iznad gumba: poruka zauzme mjesto uvoda i tocaka
+               (intake.css), pa gumb za novi pokusaj ostaje na prvom zaslonu. -->
+          <p class="intake-error" id="intakeError" role="alert" hidden></p>
+          <button class="intake-memory-action" id="intakeMemoryAction" type="button" hidden>Otvori korektorski stol bez spremanja</button>
           <!-- LINIJA SKENIRANJA: vidljiva samo dok ulaz cita dokument; pomice se `transform`om,
                konacan broj ponavljanja, i staje izvan pogleda (`data-motion-offscreen`, ui-boot). -->
           <div class="intake-sken" aria-hidden="true" data-motion-offscreen><i></i></div>
@@ -202,8 +206,6 @@
          Granica uploada OSTAJE u njemu (`data-upload-limit`, gard tests/intake-entry-boundary.test.ts). -->
     <p class="intake-meta" id="intakeMeta">.docx · do <strong data-upload-limit>dopuštene veličine</strong> · bez prijave · <a href="/saznaj-vise/#how">Kako radi?</a></p>
     <p class="intake-status" id="intakeStatus" aria-live="polite" aria-atomic="true"></p>
-    <p class="intake-error" id="intakeError" role="alert" hidden></p>
-    <button class="intake-memory-action" id="intakeMemoryAction" type="button" hidden>Otvori korektorski stol bez spremanja</button>
     <p class="intake-continue" id="intakeContinue" hidden></p>
   </div>
 </section>
