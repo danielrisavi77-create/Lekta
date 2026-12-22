@@ -100,10 +100,13 @@ export function isFailingCheck(check: OutcomeCheckLike | undefined): boolean {
   return (check.max ?? 0) > 0 && (check.earned ?? 0) < (check.max ?? 0);
 }
 
-/** Nebodovana provjera se ne moze "razrijesiti"; bodovana je razrijesena kad je earned === max. */
+/**
+ * Razrijesena je samo IZMJERENA, bodovana provjera s earned === max. Provjera koja poslije popravka
+ * nema bodova (0/0) ili je `unmeasurable` nije dokazano rijesena.
+ */
 export function isResolvedCheck(check: OutcomeCheckLike | undefined): boolean {
-  if (!check) return false;
-  return (check.max ?? 0) === 0 || (check.earned ?? 0) >= (check.max ?? 0);
+  if (!check || check.status === 'unmeasurable') return false;
+  return (check.max ?? 0) > 0 && (check.earned ?? 0) >= (check.max ?? 0);
 }
 
 /** Indeks provjera po stabilnom id-u; naslov je fallback samo za neregistrirane provjere. */
