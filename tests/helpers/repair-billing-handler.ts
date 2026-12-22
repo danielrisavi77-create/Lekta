@@ -46,13 +46,13 @@ async function longDocx(): Promise<Uint8Array> {
 
 type Load = (env: Record<string, string>) => Promise<FreeTotalHarness>;
 
-function world(db: MemoryDb, rights: Record<string, unknown>[], slots: Record<string, unknown>[] = []): { bound: unknown[] } {
+function world(db: MemoryDb, rights: Record<string, unknown>[], slots: Record<string, unknown>[] = [], partner = true): { bound: unknown[] } {
   const real = db.resolve.bind(db);
   const seen = { bound: [] as unknown[] };
   db.resolve = (c: FakeCall): FakeResult | undefined => {
     if (c.table === 'entitlements') return { data: rights };
     if (c.table === 'document_slots') return { data: slots };
-    if (c.table === 'partner_accounts') return { data: { status: 'active', daily_cap: 500 } };
+    if (c.table === 'partner_accounts') return { data: partner ? { status: 'active', daily_cap: 500 } : null };
     if (c.table === 'rpc:consume_slot_and_bind') {
       seen.bound.push((c.ops[0].args[1] as { p_fingerprint: unknown }).p_fingerprint);
       return { data: { id: 'slot-1' } };
@@ -115,7 +115,21 @@ export async function noFreeRepairProblems(load: Load): Promise<string[]> {
   world(h.reset(), [right({ slots_used: 1, provider: 'internal', order_id: 'reward:referral:1' })], [slot]);
   expectAnswer('ponovni popravak na slotu nagrade', await send(h, 'prijavljen'), REFUSED);
 
-  // 5. Beta ostaje kakva jest: bez prava, besplatno.
+  // 5. Placeno pravo nakon bete: besplatni i odbijeni zahtjevi iz istog dana ne trose placeni strop (30), a
+  // provedeni popravci ga trose svi, pa placeno pravo ne daje neogranicen rad.
+  const seeded = async (rows: Array<[string, number]>) => {
+    const db = h.reset();
+    world(db, [right({})], [], false);
+    for (const [status, n] of rows) for (let i = 0; i < n; i += 1) db.seed('generations', { status, user_id: 'prijavljen' });
+    return send(h, 'prijavljen');
+  };
+  expectAnswer('placeno pravo nakon bete', await seeded([['free', 10], ['rate_limited', 20], ['denied', 20]]), DONE);
+  for (const status of ['new_slot', 'recheck', 'repair_failed']) {
+    expectAnswer(`placeni strop, ${status} ispod`, await seeded([[status, 29]]), DONE);
+    expectAnswer(`placeni strop, ${status} na granici`, await seeded([[status, 30]]), '429 rate_limited paid_daily, popravaka 0');
+  }
+
+  // 6. Beta ostaje kakva jest: bez prava, besplatno.
   const beta = await load(envFor('true'));
   beta.setOutcome('changed');
   world(beta.reset(), []);
