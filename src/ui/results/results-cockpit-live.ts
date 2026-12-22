@@ -2,6 +2,7 @@ import type { LiveHandle, LiveStanje, mountResultLive } from '../result-live/res
 import type { ResultsCockpitAction, ResultsCockpitDesk, ResultsCockpitOptions } from './results-cockpit';
 import type { VisualResultModel } from './visual-result-model';
 import { escapeHtml } from '../../utils/helpers';
+import { zanemareniZahvati } from './ignored-repair';
 
 const ROK_UVOZA_STOLA = 6_000;
 type RazlogPovratka = 'rok' | 'uvoz' | 'montaza';
@@ -101,6 +102,7 @@ export function upgradeResultCockpit(args: UpgradeResultCockpitArgs): void {
       const handle = mountFn(mount, domacin, {
         items: desk.items,
         planItems: desk.planItems ?? [],
+        zanemareni: zanemareniZahvati(desk.planItems ?? [], model.findings.document),
         repairAvailable: options.repairAvailable,
         authoritative: model.readiness.authoritative,
         score: model.score.kind === 'scored' ? model.score.value : null,

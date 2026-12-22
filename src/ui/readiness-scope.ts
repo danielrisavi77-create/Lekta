@@ -6,13 +6,19 @@
  * sazetak kokpita (`visual-result-model.ts`) brojio samo nalaze dokumenta. Rezultat u istom
  * sazetku: "1 ručna provjera u dokumentu" uz "ostale su 4 ručne provjere". Ogranicenja alata nisu
  * nalaz o radu (`finding-view-model.ts`), pa spremnost broji samo nalaze dokumenta.
+ *
+ * ZANEMARENI ostaju u skupu, ali OZNACENI (`ignored`): kartice i filtri ih vise ne broje, pa ih ni
+ * spremnost ne smije brojati kao otvorene, a ne smije ih ni precutati kao da su rijeseni.
  */
 export interface KindedFinding {
   readonly kind: string;
   readonly originalIndex: number;
+  readonly status?: string;
 }
 
-export function documentIssuesOf<T>(issues: readonly T[], findings: readonly KindedFinding[]): T[] {
+export function documentIssuesOf<T extends object>(issues: readonly T[], findings: readonly KindedFinding[]): Array<T & { ignored?: boolean }> {
   const dokument = new Set(findings.filter((f) => f.kind === 'document').map((f) => f.originalIndex));
-  return issues.filter((_, index) => dokument.has(index));
+  const zanemareni = new Set(findings.filter((f) => f.status === 'ignored').map((f) => f.originalIndex));
+  return issues.flatMap((issue, index) => !dokument.has(index) ? []
+    : [zanemareni.has(index) ? { ...issue, ignored: true } : issue]);
 }

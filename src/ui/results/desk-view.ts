@@ -97,13 +97,14 @@ export function deskPaneHtml(
   // OBAVEZAN, bez zadane vrijednosti: red cekanja nabraja SVE nalaze, a ne samo prikazani.
   svi: readonly DeskItem<VisualFindingModel>[],
   planDostupan = false,
+  autoritativno = true,
 ): string {
   if (!item) return '<div class="desk-pane" data-desk-pane><p class="desk-prazno">Nema otvorenih nalaza.</p></div>';
   const traka = deskTraka(item);
   const detalj = (traka ? `<p class="desk-traka" data-desk-traka>${esc(traka)}</p>` : '')
     // `nav.index + 1` je REDOSLIJED NA STOLU, isti broj koji stoji u pageru ("3 od 9").
     // Kad se dvije brojke na istom ekranu ne slazu, korisnik to cita kao kvar.
-    + priorityFindingHtml(item.finding, repairAvailable, nav.index + 1);
+    + priorityFindingHtml(item.finding, repairAvailable, nav.index + 1, autoritativno);
   // ULAZ U PLAN STOJI UZ NALAZE, jer se ondje i donosi odluka da se nesto popravi. Do 2026-09-08
   // je jedini ulaz bio CTA uz ocjenu, koji vodi na panel skriven u kartici "Spremnost za predaju";
   // kod je uz taj CTA sam pisao da ga "ni autor aplikacije nije nasao".
@@ -120,7 +121,7 @@ export function deskPaneHtml(
     + deskNavHtml(nav, esc)
     + detalj
     + uPlan
-    + queueHtml(queueRedci(svi, repairAvailable), nav.index, esc)
+    + queueHtml(queueRedci(svi, repairAvailable, autoritativno), nav.index, esc)
     + '</div>';
 }
 
@@ -151,6 +152,7 @@ export function deskHtml(
   esc: (v: string) => string,
   svi: readonly DeskItem<VisualFindingModel>[],
   planDostupan = false,
+  autoritativno = true,
 ): string {
   return '<section class="desk" data-desk aria-label="Korektorski stol">'
     // `tabindex` i `role` NISU ukras: pano ima vlastiti skrol, pa bez njih korisnik tipkovnice
@@ -159,6 +161,6 @@ export function deskHtml(
     // `role="region"`, inace citac ekrana najavi podrucje koje nema ime.
     + '<div class="desk-doc" data-desk-doc tabindex="0" role="region" aria-label="Dokument">'
     + '<p class="desk-doc__cekanje">Pripremam prikaz dokumenta…</p></div>'
-    + deskPaneHtml(item, nav, repairAvailable, esc, svi, planDostupan)
+    + deskPaneHtml(item, nav, repairAvailable, esc, svi, planDostupan, autoritativno)
     + '</section>';
 }

@@ -161,6 +161,14 @@ export function pocetniOdabir(zahvati: readonly ZahvatPlana[]): Set<string> {
   return new Set(zahvati.filter((z) => z.vrsta === 'siguran').map((z) => z.ruleId));
 }
 
+/**
+ * Ono sto plan stvarno salje: korisnikov odabir BEZ zanemarenih zahvata. Odabir se pritom ne mijenja,
+ * pa ponistavanje zanemarivanja vraca tocno ono sto je bilo u planu.
+ */
+export function bezZanemarenih(odabir: ReadonlySet<string>, zanemareni: ReadonlySet<string>): Set<string> {
+  return new Set([...odabir].filter((id) => !zanemareni.has(id)));
+}
+
 type UlogaNalaza =
   | { readonly kind: 'zahvat'; readonly ruleIds: readonly string[]; readonly label: string }
   | { readonly kind: 'rucno' }
