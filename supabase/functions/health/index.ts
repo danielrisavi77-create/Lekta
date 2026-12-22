@@ -14,6 +14,8 @@
 //   - kad ovisnost padne, HTTP status je 503, jer 200 uz `status: 'degraded'` u tijelu vecina
 //     monitora ne gleda i ispad bi opet prosao neopazeno.
 
+import { isRepairFree } from '../../../src/report/billing-mode.ts';
+
 const CORS = {
   'Access-Control-Allow-Origin': '*',
   'Access-Control-Allow-Methods': 'GET, HEAD, OPTIONS',
@@ -24,6 +26,14 @@ const ANON_KEY = Deno.env.get('SUPABASE_ANON_KEY') ?? '';
 /** Postavlja ih deploy; prazno znaci "nepoznato", nikad izmisljena vrijednost. */
 const RELEASE = Deno.env.get('LEKTA_RELEASE') ?? '';
 const COMMIT = Deno.env.get('LEKTA_COMMIT') ?? '';
+
+/**
+ * Nacin naplate, da objava moze usporediti posluzitelja s paketom (scripts/check-billing-mode.mjs). Javno je
+ * ionako vidljivo iz ponasanja; vrijednosti kljuceva se ne odaju, samo jesu li postavljeni.
+ */
+const REPAIR_FREE = isRepairFree(Deno.env.get('REPAIR_FREE_MODE'));
+const STRIPE_READY = ['STRIPE_SECRET_KEY', 'STRIPE_PUBLISHABLE_KEY', 'STRIPE_WEBHOOK_SECRET']
+  .every((k) => (Deno.env.get(k) ?? '').trim() !== '');
 
 /** Kratak timeout: health koji visi je jednako beskoristan kao health koji uvijek kaze ok. */
 const DEP_TIMEOUT_MS = 3000;
@@ -82,6 +92,7 @@ Deno.serve(async (req: Request) => {
     release: RELEASE || null,
     commit: COMMIT || null,
     dependencies: { database },
+    billing: { repair: REPAIR_FREE ? 'free' : 'paid', checkout: !REPAIR_FREE && STRIPE_READY ? 'open' : 'closed' },
     time: new Date().toISOString(),
   };
 

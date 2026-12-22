@@ -7209,7 +7209,7 @@ const MUTATIONS: Mutation[] = [
     imitates: 'krug 2: repair-docx cita entitlements vlastitim inline upitom pokraj readAccessRows, pa izvrseni test zajednickog citanja ne dokazuje nista o stvarnom putu',
     caught: () => {
       const src = repairDocxSource();
-      const mutated = src.replace('readAccessRows(admin as unknown as AccessDb, user.id, workType, now),', "admin.from('entitlements').select(ENTITLEMENT_ACCESS_SELECT),");
+      const mutated = src.replace('readAccessRows(admin as unknown as AccessDb, user.id, workType, now, { excludeRewards: true }),', "admin.from('entitlements').select(ENTITLEMENT_ACCESS_SELECT),");
       if (mutated === src) return false;
       return entitlementConsumerProblems({ 'repair-docx': mutated }).some((p) => p.includes('zajednickim citanjem readAccessRows'));
     },
@@ -7571,7 +7571,7 @@ const MUTATIONS: Mutation[] = [
     imitates: 'F21 (1) strana radnika do 2026-09-27: process-bonus-outbox zove tryGrantReferrerReward izravno, bez citanja oznake povrata, pa isplacuje nagradu za vracen novac',
     caught: () => {
       const index = bonusOutboxIndexSource();
-      const mutated = index.replace('await runReferrerRewardObligation(admin as unknown as ReferrerRewardDb, row);', "await tryGrantReferrerReward(admin, row.user_id, 'diplomski', row.order_id);");
+      const mutated = index.replace(/await runReferrerRewardObligation\(\s*admin as unknown as ReferrerRewardDb, row, REWARDS_ENABLED \? undefined : declineReferrerReward\);/, "await tryGrantReferrerReward(admin, row.user_id, 'diplomski', row.order_id);");
       if (mutated === index) return false;
       return bonusOutboxWorkerProblems(bonusOutboxModuleSource(), mutated).some((p) => p.includes('mimo runReferrerRewardObligation'));
     },

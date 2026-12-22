@@ -22,9 +22,8 @@ klijentske izmjene.
   F, G. Korak D (naplata preko Stripea) se PRESKACE. Server preskace naplatu ali sve ostalo (auth, consent,
   upload, pohrana, "Moji popravci", brisanje, rate-limit) radi normalno. **Provjera izvora u
   korpusu ide u istu fazu** (odluka vlasnika): u beti vozi besplatno zajedno s popravkom.
-- **Faza 2 (naplata):** odradi korak D, pa u Edge tajnama makni `REPAIR_FREE_MODE` (ili `false`) i
-  postavi `checkoutEndpoint` (korak E). Klijent i pravne stranice se NE mijenjaju. Repair-panel
-  ionako ne prikazuje cijenu, pa beta ne zavarava.
+- **Faza 2 (naplata):** odradi korak D, zatim točan postupak iz `docs/GO_LIVE_NAPLATA.md` §6a (`REPAIR_FREE_MODE`,
+  `checkoutEndpoint` i tekstovi besplatne bete idu zajedno). Tada besplatnog popravka nema ni za koga.
 
 VAZNO: i besplatna beta je privatnosni zaokret (dokument se uploada i pohranjuje). Zato i za betu
 moraju biti zive pravne stranice + consent (korak E: Netlify redeploy) i cleanup cron (korak C).
@@ -336,6 +335,9 @@ server vraća 402 (paywall) pa repair ne radi dok checkout i Stripe nisu živi.
 ---
 
 ## G. Rollback (trenutačan)
+
+**Uz uključenu naplatu ne prazni `repairEndpoint`:** popravak se gasi tajnom `REPAIR_DISABLED=true`
+(`docs/deploy/REPAIR_DISABLED.md`), a lokalni besplatni put tada je zatvoren. Dok traje beta:
 
 Vrati `repairEndpoint:''` (i `checkoutEndpoint:''`) u `DEFAULT_PRODUCTION_CONFIG`,
 `npm run check`, commit, Netlify deploy. Repair se odmah vraća na lokalni/besplatni put;

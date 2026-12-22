@@ -74,6 +74,7 @@
       "requiredSecrets": [
         "ALLOWED_ORIGIN",
         "CHECKOUT_DAILY_CAP",
+        "REPAIR_FREE_MODE",
         "STRIPE_PUBLISHABLE_KEY",
         "STRIPE_SECRET_KEY",
         "SUPABASE_ANON_KEY",
@@ -154,6 +155,7 @@
         "ALLOWED_ORIGIN",
         "DAILY_CAP",
         "IP_HASH_SALT",
+        "REPAIR_FREE_MODE",
         "SUPABASE_SERVICE_ROLE_KEY",
         "SUPABASE_URL"
       ],
@@ -169,6 +171,7 @@
       "requiredSecrets": [
         "LEKTA_COMMIT",
         "LEKTA_RELEASE",
+        "REPAIR_FREE_MODE",
         "SUPABASE_ANON_KEY",
         "SUPABASE_URL"
       ],
@@ -263,6 +266,7 @@
         "BONUS_OUTBOX_BATCH",
         "BONUS_OUTBOX_CRON_SECRET",
         "BONUS_OUTBOX_MAX_ATTEMPTS",
+        "REPAIR_FREE_MODE",
         "SUPABASE_SERVICE_ROLE_KEY",
         "SUPABASE_URL"
       ],
@@ -439,6 +443,7 @@
       "verifyJwt": false,
       "declaredInConfig": true,
       "requiredSecrets": [
+        "REPAIR_FREE_MODE",
         "STRIPE_ALLOW_TEST_MODE",
         "STRIPE_WEBHOOK_SECRET",
         "SUPABASE_SERVICE_ROLE_KEY",
@@ -464,7 +469,7 @@
       "reason": null
     }
   ],
-  "generatedAt": "2026-12-22T02:17:59.180Z",
-  "generatedFromCommit": "4c323cde656ceaac14c8b84fa0d1f39e667495d4",
+  "generatedAt": "2026-12-22T03:17:11.235Z",
+  "generatedFromCommit": "cff2856b285f5d4d84c31f6d35c830e044b41b3e",
   "generator": "npm run deploy-manifest"
 }

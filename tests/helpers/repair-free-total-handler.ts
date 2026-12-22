@@ -68,9 +68,9 @@ export interface FreeTotalHarness {
   handle(req: Request): Promise<Response>;
 }
 
-export async function freeRequest(user: string, ip = '203.0.113.7'): Promise<Request> {
+export async function freeRequest(user: string, ip = '203.0.113.7', docx?: Uint8Array): Promise<Request> {
   const form = new FormData();
-  form.append('file', new Blob([await tinyDocx() as Uint8Array<ArrayBuffer>]), 'rad.docx');
+  form.append('file', new Blob([(docx ?? await tinyDocx()) as Uint8Array<ArrayBuffer>]), 'rad.docx');
   form.append('meta', JSON.stringify({
     workType: 'zavrsni', consentVersion: TERMS_VERSION, signals: { words: null, titleMarker: null },
     confirmedMismatch: true, sourceCheckSeparate: true, fileName: 'rad.docx',

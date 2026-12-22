@@ -16,6 +16,7 @@ import { isBillableWorkType } from '../../../src/report/billable-work-type.ts';
 import { readAccessRows, type AccessDb } from '../../../src/report/entitlement-access.ts';
 import { buildFullReport } from '../../../src/report/report.ts';
 import { decideReportAccess } from '../../../src/report/slot-logic.ts';
+import { isRepairFree } from '../../../src/report/billing-mode.ts';
 import { resolveDailyCap } from '../../../src/report/partner.ts';
 import { coverageTierForStatus } from '../../../src/report/guarantee.ts';
 import { friendRewardCaller, tryGrantFriendReferralReward } from '../_shared/grant-friend-referral-reward.ts';
@@ -24,6 +25,8 @@ import { hashClientIpSalted, requireTrustedClientIp } from '../_shared/hash-ip.t
 const SUPABASE_URL = Deno.env.get('SUPABASE_URL')!;
 const SERVICE_ROLE = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!;
 const DAILY_CAP = Number(Deno.env.get('DAILY_CAP') ?? '30');
+// Nagrade se dodjeljuju samo dok naplata ne radi (odluka vlasnika 2026-12-22, src/report/billing-mode.ts).
+const REWARDS_ENABLED = isRepairFree(Deno.env.get('REPAIR_FREE_MODE'));
 // Soljeni IP hash: isti salt kao redeem-referral-signup, da anti-fraud usporedba u
 // grant-referrer-reward (referred_ip_hash vs report_generations.ip_hash) uopce moze pogoditi.
 // Bez dediciranog IP_HASH_SALT derivira se stabilan salt iz service-role kljuca (hash-ip.ts),
@@ -135,7 +138,7 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
   // Referral (pozovi-prijatelja, 0013): prijatelj s aktivnim signupom dobiva prvu provjeru
   // besplatno (interni entitlement), pa se odluka PONOVI (sad postoji slot). Bez signupa ostaje
   // payment_required. Nagrada NIJE coupon_grant nego entitlement (generate-report gleda samo te).
-  if (decision.decision === 'payment_required') {
+  if (REWARDS_ENABLED && decision.decision === 'payment_required') {
     const friend = await tryGrantFriendReferralReward(admin, user.id, workType, friendRewardCaller(user));
     if (friend.granted) decision = await decide();
   }

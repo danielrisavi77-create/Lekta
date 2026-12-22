@@ -26,6 +26,7 @@
 // Odluke (potpis, parsiranje, klasifikacija, rok, kupon) su u testiranom coreu src/report/webhook.ts.
 import { createClient } from 'npm:@supabase/supabase-js@2.110.2';
 import { createWebhookHandler } from './handler.ts';
+import { isRepairFree } from '../../../src/report/billing-mode.ts';
 
 // Obrada dogadjaja zivi u ./handler.ts; ovdje su samo okolina i Supabase klijent.
 const SUPABASE_URL = Deno.env.get('SUPABASE_URL')!;
@@ -44,5 +45,6 @@ Deno.serve(
     admin: () => createClient(SUPABASE_URL, SERVICE_ROLE, { auth: { persistSession: false } }),
     webhookSecret: WEBHOOK_SECRET,
     allowTestMode: Deno.env.get('STRIPE_ALLOW_TEST_MODE') === '1',
+    rewardsEnabled: isRepairFree(Deno.env.get('REPAIR_FREE_MODE')),
   }),
 );

@@ -44,6 +44,7 @@ import {
 import { resolveRequestParams, staleFormattingRequest, type ParamSource } from '../../../src/repair/param-authority.ts';
 import { isBillableWorkType, billableMismatch } from '../../../src/report/billable-work-type.ts';
 import { readAccessRows, type AccessDb } from '../../../src/report/entitlement-access.ts';
+import { isRepairFree } from '../../../src/report/billing-mode.ts';
 import { decideReportAccess, REPAIR_RECHECK_SLOT_DAILY_CAP } from '../../../src/report/slot-logic.ts';
 import { coverageTierForStatus } from '../../../src/report/guarantee.ts';
 import { resolveDailyCap } from '../../../src/report/partner.ts';
@@ -122,7 +123,7 @@ const CORPUS_CONFIG = corpusConfigFromEnv(Deno.env);
 // slota), ali auth, consent, upload, popravak, POHRANA ("Moji popravci") i rate-limit po korisniku OSTAJU.
 // Prijelaz na naplatu = ukloni zastavicu (bez ijedne klijentske izmjene). REPAIR_FREE_DAILY_CAP ogranicava
 // broj besplatnih popravaka po korisniku u 24h (obrana od zlouporabe; broji se iz report_generations).
-const FREE_MODE = Deno.env.get('REPAIR_FREE_MODE') === 'true';
+const FREE_MODE = isRepairFree(Deno.env.get('REPAIR_FREE_MODE'));
 const FREE_DAILY_CAP = resolveCap(Deno.env.get('REPAIR_FREE_DAILY_CAP'), 10);
 // Limit po IP-u: nuzan otkad anonimna prijava daje novi user_id u jednom pozivu, pa je limit po
 // korisniku sam po sebi bezvrijedan protiv farmanja. Prag je namjerno visi od korisnickog da
@@ -538,12 +539,13 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
       const dailyCap = resolveDailyCap(
         partner ? { status: (partner as any).status, dailyCap: (partner as any).daily_cap } : null, DAILY_CAP);
 
-      // Slotovi i prava zajednickim citanjem (entitlement-access.ts, snapshot prozora s prava).
+      // Slotovi i prava zajednickim citanjem (entitlement-access.ts, snapshot prozora s prava). Nagrada bez
+      // uplate ne otkljucava popravak: kad naplata radi, besplatnog popravka nema ni za koga (2026-12-22).
       const since24h = new Date(Date.now() - 24 * 3600 * 1000).toISOString();
       const [access, { count: recent }, rechecks] = await Promise.all([
         // supabase-js klijent je strukturni nadskup AccessDb, ali je njegov tip predubok za izravnu
         // usporedbu (TS2589), pa ide kroz unknown.
-        readAccessRows(admin as unknown as AccessDb, user.id, workType, now),
+        readAccessRows(admin as unknown as AccessDb, user.id, workType, now, { excludeRewards: true }),
         admin.from('report_generations').select('id', { count: 'exact', head: true })
           .eq('user_id', user.id).gt('created_at', since24h),
         // H1: ponovni pristupi po slotu u 24h, za strop ponovnih popravaka po slotu.

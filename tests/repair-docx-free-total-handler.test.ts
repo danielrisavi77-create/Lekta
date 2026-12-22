@@ -57,7 +57,7 @@ describe('ukupna dnevna granica besplatnog popravka', () => {
     for (let i = 0; i < 50; i += 1) db.seed('generations', { status: 'free' });
     const real = db.resolve.bind(db);
     db.resolve = (c) => (c.table === 'entitlements'
-      ? { data: [{ id: 'e-1', work_type: 'zavrsni', status: 'active', slots_used: 0, slots_total: 1, purchase_expires_at: '2999-01-01T00:00:00Z', slot_window_days: 90 }] }
+      ? { data: [{ id: 'e-1', work_type: 'zavrsni', status: 'active', slots_used: 0, slots_total: 1, purchase_expires_at: '2999-01-01T00:00:00Z', slot_window_days: 90, provider: 'stripe', order_id: 'pi_1' }] }
       : c.table === 'document_slots' ? { data: [] } : real(c));
     const before = h.applyCount();
     expect(await describeResponse(await h.handle(await freeRequest('placa')))).toBe('200');
