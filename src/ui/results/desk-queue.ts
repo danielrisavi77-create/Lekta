@@ -13,9 +13,10 @@
  * vec kaze. REDNI BROJ je polozaj iz "3 od 9"; dvije brojke koje se ne slazu citaju se kao kvar.
  */
 import type { DeskItem } from './desk-model';
+import { razinaNalaza, type RazinaTon } from './finding-level';
 import type { VisualFindingModel } from './visual-result-model';
 
-export type QueueTon = 'blok' | 'dorada' | 'provjera';
+export type QueueTon = RazinaTon;
 
 export interface QueueRedak {
   readonly redni: number;
@@ -31,30 +32,19 @@ export interface QueueRedak {
   readonly automatski: boolean | null;
 }
 
-function ton(severity: VisualFindingModel['severity']): QueueTon {
-  if (severity === 'error') return 'blok';
-  if (severity === 'warning') return 'dorada';
-  return 'provjera';
-}
-
-const OZNAKA: Readonly<Record<QueueTon, string>> = {
-  blok: 'KRITIČNO',
-  dorada: 'VAŽNO',
-  provjera: 'PROVJERI',
-};
-
 export function queueRedci(
   items: readonly DeskItem<VisualFindingModel>[],
   popravakDostupan: boolean,
+  autoritativno = true,
 ): QueueRedak[] {
   return items.map((it, i) => {
-    const t = ton(it.finding.severity);
+    const razina = razinaNalaza(it.finding.severity, autoritativno);
     return {
       redni: i + 1,
       id: it.finding.id,
       naslov: it.finding.title,
-      ton: t,
-      oznaka: OZNAKA[t],
+      ton: razina.ton,
+      oznaka: razina.oznaka,
       automatski: popravakDostupan ? it.finding.capabilities.repair === true : null,
     };
   });

@@ -17,7 +17,14 @@ export interface ResultReadiness {
    * (genericki profil ili profil u istrazivanju), pa se ne smije zvati "blokatorom".
    */
   authoritative: boolean;
+  /** Zanemareni nalazi: NISU u brojevima iznad i NISU rijeseni. Izostavljeno kad ih nema. */
+  ignored?: number;
+  /** Koliko je zanemarenih bilo pogresaka (blokatora na provjerenom profilu). */
+  ignoredBlockers?: number;
 }
+
+/** Nalaz s korisnikovom odlukom; `ignored` postavlja `documentIssuesOf`. */
+export type ReadinessIssue = Issue & { readonly ignored?: boolean };
 
 /** Autoritet pravila iza rezultata; isti izvor koji `ruleConfidence` u report.ts vec cita. */
 export interface ReadinessAuthority {
@@ -75,7 +82,26 @@ function slozeno(
   return `${plural(n, ...glagol)} ${n} ${plural(n, ...imenica)}`;
 }
 
-export function resultReadiness(issues: readonly Issue[] = [], authority?: ReadinessAuthority): ResultReadiness {
+export function resultReadiness(all: readonly ReadinessIssue[] = [], authority?: ReadinessAuthority): ResultReadiness {
+  const ignored = all.filter((item) => item.ignored === true);
+  const base = openReadiness(all.filter((item) => item.ignored !== true), authority);
+  if (!ignored.length) return base;
+  const ignoredBlockers = ignored.filter((item) => item.severity === 'error').length;
+  const counts = { ignored: ignored.length, ignoredBlockers };
+  const note = `${slozeno(ignored.length, ['Zanemaren je', 'Zanemarena su', 'Zanemareno je'], ['nalaz', 'nalaza', 'nalaza'])}. Zanemareno ne znači riješeno.`;
+  // ZANEMAREN NALAZ NIJE RIJESEN: bez otvorenih blokatora i dorada presuda se ne smije procitati kao
+  // "sve je u redu" ako je ozbiljan nalaz samo maknut s popisa. Zanemarena napomena to ne mijenja.
+  const serious = ignored.some((item) => item.severity === 'error' || item.severity === 'warning');
+  if (serious && (base.kind === 'clear' || base.kind === 'manual-review')) {
+    const open = base.manualReviews > 0
+      ? ` Uz to ${slozeno(base.manualReviews, ['ostala je', 'ostale su', 'ostalo je'], ['ručna provjera', 'ručne provjere', 'ručnih provjera'])}.`
+      : '';
+    return { ...base, ...counts, kind: 'manual-review', label: 'Zanemareni nalazi nisu riješeni', description: note + open };
+  }
+  return { ...base, ...counts, description: `${base.description} ${note}` };
+}
+
+function openReadiness(issues: readonly Issue[], authority?: ReadinessAuthority): ResultReadiness {
   const blockers = issues.filter((item) => item.severity === 'error').length;
   const improvements = issues.filter((item) => item.severity === 'warning').length;
   const manualReviews = issues.filter((item) => item.severity !== 'error' && item.severity !== 'warning').length;

@@ -8,12 +8,14 @@ import { selectedByDefault } from '../../repair/default-selection';
  *     requiresConfirmation === true                 ->  TREBA ODLUKU
  *     violated === false && recommended === true    ->  TREBA ODLUKU (preporuka fakulteta)
  *     violated === false, bez preporuke             ->  NE ULAZI ("uskladi sve" opt-in)
+ *     zanemaren nalaz (svi koje stavka pokriva)     ->  TREBA ODLUKU (nikad predodabrano)
  *     nalaz koji nijedna stavka ne pokriva          ->  RUCNO
  *
  * Prva dva reda su POSTOJECA pravila (`default-selection.ts`), pa plan ne smije imati vlastito:
  * inace obecava jedno, a motor radi drugo. RUCNO izvodi iz NALAZA, jer to nije vrsta popravka
  * nego ODSUTNOST popravka. Sve tri skupine drzi `tests/repair-plan.test.ts`.
  */
+import { zahvatZanemaren } from './ignored-repair';
 import type { VisualFindingModel } from './visual-result-model';
 
 /** Minimalni oblik stavke popravka; `RepairableItem` iz `repair-panel.ts` ga zadovoljava. */
@@ -37,6 +39,8 @@ export interface PlanStavka {
   readonly potvrda: string | null;
   /** Preporuka fakulteta, ne bodovan propis: nikad predodabrana. */
   readonly preporuka: boolean;
+  /** Korisnik je zanemario nalaz: zahvat se nudi, ali nikad nije unaprijed odabran. */
+  readonly zanemareno: boolean;
 }
 
 export interface PlanRucno {
@@ -76,6 +80,7 @@ function uStavku(stavka: PlanItemInput, findings: readonly VisualFindingModel[])
     poslije: nalaz?.expected ?? null,
     potvrda: stavka.confirmationText ?? null,
     preporuka: stavka.recommended === true,
+    zanemareno: zahvatZanemaren(stavka, findings),
   };
 }
 
@@ -91,7 +96,11 @@ export function buildRepairPlan(
   const odluka: PlanStavka[] = [];
   for (const it of items) {
     if (it.requiresConfirmation === true) { odluka.push(uStavku(it, findings)); continue; }
-    if (selectedByDefault(it)) { sigurni.push(uStavku(it, findings)); continue; }
+    if (selectedByDefault(it)) {
+      const s = uStavku(it, findings);
+      (s.zanemareno ? odluka : sigurni).push(s);
+      continue;
+    }
     // PREPORUKA FAKULTETA je izbor, pa pripada odluci.
     if (it.recommended === true) { odluka.push(uStavku(it, findings)); continue; }
     // OSTALO NE ULAZI (ispravak 2026-09-08, nadjen na snimci): stavke koje nisu prekrsene ni

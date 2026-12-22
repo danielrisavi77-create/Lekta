@@ -99,7 +99,9 @@
 
 .cockpit-sheet {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  /* Desni stupac ima GORNJU granicu: `auto` bi se rastegnuo na recenicu iz `cockpit-marks` u jednom
+     retku i stisnuo presudu na dvjestotinjak piksela. */
+  grid-template-columns: minmax(0, 1fr) minmax(0, 15rem);
   align-items: start;
   gap: clamp(1.5rem, 4vw, 3rem);
 }
@@ -113,7 +115,15 @@
   letter-spacing: .08em;
   line-height: 1.5;
 }
-.cockpit-marks { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; }
+.cockpit-marks { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; min-width: 0; margin: 0; }
+.cockpit-mark__explanation {
+  flex-basis: 100%;
+  color: var(--ck-muted);
+  font-size: .78rem;
+  line-height: 1.45;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
 .cockpit-mark {
   display: inline-flex;
   align-items: center;
@@ -220,6 +230,7 @@
 .cockpit-ring[data-verdict-tone='clear'] { --ring-tone: var(--ck-green); }
 /* Nebodovan profil: luk je prazan, pa se vidi da brojka NIJE ocjena. */
 .cockpit-ring--nema .cockpit-ring__core { font-size: 2.4rem; }
+.cockpit-ring--bez .cockpit-ring__core { padding: 0 .5rem; font-size: 1.25rem; line-height: 1.2; text-align: center; }
 .cockpit-ring__label {
   max-width: 16ch;
   color: var(--ck-muted);
@@ -731,6 +742,8 @@ button.cockpit-finding__location:hover { text-decoration-thickness: 2px; }
   .cockpit-sheet__lead { justify-items: stretch; }
   /* Prsten ide POD presudu, lijevo poravnat s tekstom: centriran bi na 360 px razbio stupac. */
   .cockpit-ring-wrap { justify-items: start; }
+  .cockpit-marks { justify-content: flex-start; }
+  .cockpit-mark__explanation { text-align: left; }
   .cockpit-stamp { justify-self: start; }
   .cockpit-sheet__actions .cockpit-primary { flex: 1 1 100%; justify-content: center; }
   .cockpit-secondary { grid-template-columns: minmax(0, 1fr); }
@@ -904,6 +917,12 @@ button.cockpit-finding__location:hover { text-decoration-thickness: 2px; }
   --emph-weight: 400;
   --emph-style: italic;
 }
+.fsum-zanemareno {
+  margin: 10px 0 0; font: 400 14px/1.45 var(--display-serif, system-ui); color: var(--paper-muted, #6E6558);
+  --emph-weight: 400;
+  --emph-style: italic;
+}
+.fsum-zanemareno b { font-family: var(--mono); font-variant-numeric: tabular-nums; font-weight: 600; --emph-weight: 600; --emph-style: normal }
 .fsum-auto span { color: var(--paper-muted, #6E6558); font-size: 13px }
 .fsum-auto b { font-family: var(--mono); font-variant-numeric: tabular-nums; font-weight: 700; color: var(--pass, #2E8B5F);--emph-weight:600;--emph-style:normal }
 
@@ -1201,3 +1220,20 @@ summary.mt-kicker:focus-visible { outline: 2px solid var(--ck-accent, #c8102e); 
 .fsum-jedinica { margin: 4px 0 0; color: var(--paper-muted, #6E6558) }
 .fsum-jedinica small { font-size: 12px; line-height: 1.4 }
 .result-trust__sources { margin: 4px 0 8px; padding-left: 18px }
+
+/* Zanemareni nalazi: izvan stola, prigušeno, ali uvijek dohvatljivo i s putem natrag. */
+.cockpit-ignored { margin-top: 18px; padding: 4px 16px; border: 1px solid var(--paper-line, #E0D8C8); border-radius: 3px; color: var(--paper-ink, #23201B) }
+.cockpit-ignored summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-size: .92rem }
+.cockpit-ignored summary::before { content: '+'; width: 1.2rem; font-family: var(--mono) }
+.cockpit-ignored[open] summary::before { content: '\2212' }
+.cockpit-ignored p, .cockpit-ignored small { color: var(--paper-muted, #6E6558); font-size: .85rem; line-height: 1.45 }
+.cockpit-ignored p { margin: 0 0 8px }
+.cockpit-ignored ul { margin: 0; padding: 0; list-style: none }
+.cockpit-ignored li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2px 16px; padding: 10px 0; border-top: 1px solid var(--paper-line, #E0D8C8) }
+.cockpit-ignored li strong { font-family: var(--mono); font-weight: 600; --emph-weight: 600; --emph-style: normal; font-size: .95rem; overflow-wrap: anywhere }
+.cockpit-ignored li small { grid-column: 1; overflow-wrap: anywhere }
+.cockpit-ignored li button { grid-column: 2; grid-row: 1 / span 2; min-height: 44px }
+@media (max-width: 780px) {
+  .cockpit-ignored li { grid-template-columns: minmax(0, 1fr) }
+  .cockpit-ignored li button { grid-column: 1; grid-row: auto; justify-self: start }
+}

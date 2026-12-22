@@ -12,6 +12,8 @@ import {
 } from '../finding-view-model';
 import { resultReadiness, type ReadinessAuthority, type ResultReadiness } from '../result-readiness';
 import { profileClaimFor, type ProfileClaim } from '../profile-claim';
+import { imaSluzbenaPravila, NEMA_SLUZBENIH_PRAVILA } from '../official-score';
+import { documentIssuesOf } from '../readiness-scope';
 import type { InspectionAnalyzer, InspectionCoverage, InspectionStructureKind } from '../../analysis/inspection-coverage';
 
 export type VisualAuthorityKind = 'verified' | 'limited' | 'generic';
@@ -30,6 +32,9 @@ export interface VisualReadinessSignals {
   automaticFixes: number;
   informationalChecks: number;
   totalChecks: number;
+  /** Zanemareni nalazi dokumenta; izostavljeno kad ih nema. Nisu dio brojeva iznad. */
+  ignored?: number;
+  ignoredBlockers?: number;
 }
 
 export interface VisualResultHeaderModel {
@@ -44,7 +49,8 @@ export interface VisualResultHeaderModel {
 
 export type VisualScoreModel =
   | { kind: 'scored'; value: number; max: 100; scoredChecks: number; authority: VisualAuthorityKind }
-  | { kind: 'unscored'; label: string; reason: string };
+  /** `noOfficialRules`: motor ima broj, ali profil nema nijedno sluzbeno pravilo koje bi ga potkrijepilo. */
+  | { kind: 'unscored'; label: string; reason: string; noOfficialRules?: true };
 
 export interface VisualCategoryInput { earned?: number; max?: number; }
 export interface VisualCategoryModel { id: string; label: string; earned: number; max: number; percentage: number; }
@@ -161,6 +167,8 @@ export interface VisualResultModel {
   categories: VisualCategoryModel[];
   capabilities: VisualResultCapabilities;
   inspectionCoverage: VisualInspectionCoverageModel | null;
+  /** ISTI objekti stavki koje drzi panel popravka; kokpit po njima javlja sto je zanemareno. */
+  repairItems: readonly VisualRepairSignal[];
   contentFreeMetadata: VisualResultContentFreeMetadata;
 }
 
@@ -276,6 +284,12 @@ function scoreModel(result: VisualResultInput, authority: VisualAuthorityKind): 
   if (typeof result.score !== 'number' || !Number.isFinite(result.score)) {
     return { kind: 'unscored', label: 'Nije bodovano', reason: 'Rezultat nema bodovanu tehničku ocjenu.' };
   }
+  if (!imaSluzbenaPravila(result.details?.profileDefinitionId)) {
+    return {
+      kind: 'unscored', label: NEMA_SLUZBENIH_PRAVILA, noOfficialRules: true,
+      reason: 'Za ovaj profil nema bodovanih pravila iz službenog izvora, pa nalazi dolaze iz opće provjere.',
+    };
+  }
   const scoredChecks = scoredCheckCount(result);
   if (scoredChecks <= 0) {
     return { kind: 'unscored', label: 'Nije bodovano', reason: 'Za ovaj rezultat nisu dostupne bodovane provjere.' };
@@ -327,15 +341,17 @@ function nonNegativeCount(value: unknown): number {
   return typeof value === 'number' && Number.isFinite(value) && value >= 0 ? Math.floor(value) : 0;
 }
 
-function readinessSignals(result: VisualResultInput, readiness: ResultReadiness): VisualReadinessSignals {
+function readinessSignals(result: VisualResultInput, readiness: ResultReadiness, ignoredAuto: number): VisualReadinessSignals {
   const checks = Array.isArray(result.checks) ? result.checks : [];
   return {
     blockers: readiness.blockers,
     warnings: readiness.improvements,
     manualReviews: readiness.manualReviews,
-    automaticFixes: nonNegativeCount(result.details?.triage?.counts?.auto),
+    // Zanemaren nalaz nije otvoren, pa ne ulazi ni u "od toga N mogu popraviti automatski".
+    automaticFixes: Math.max(0, nonNegativeCount(result.details?.triage?.counts?.auto) - ignoredAuto),
     informationalChecks: checks.filter((check) => check.max === 0).length,
     totalChecks: checks.length,
+    ...(readiness.ignored ? { ignored: readiness.ignored, ignoredBlockers: readiness.ignoredBlockers ?? 0 } : {}),
   };
 }
 
@@ -404,15 +420,15 @@ export function buildVisualResultModel(result: VisualResultInput, options: Visua
   const visualDocument = documentFindings.map(toVisualFinding);
   const visualLimitations = limitationFindings.map(toVisualFinding);
   const visualTop = topFindings(documentFindings, 3).map((finding) => visualById.get(finding.id) ?? toVisualFinding(finding));
-  const documentIssueIndexes = new Set(documentFindings.map((finding) => finding.originalIndex));
-  const documentIssues = (Array.isArray(result.issues) ? result.issues : []).filter((_, index) => documentIssueIndexes.has(index));
+  const documentIssues = documentIssuesOf(Array.isArray(result.issues) ? result.issues : [], findings);
   const readinessAuthority = authorityInput(result);
   const readiness = resultReadiness(documentIssues, readinessAuthority);
   const authority = authorityKind(readinessAuthority);
   const score = scoreModel(result, authority);
-  const signals = readinessSignals(result, readiness);
+  const signals = readinessSignals(result, readiness, documentFindings.filter((f) => f.status === 'ignored' && f.fixability === 'auto').length);
   const header = headerModel(result, authority);
-  const categories = categoryModels(result.categories);
+  // Bodovi po kategorijama su ista ocjena u dijelovima, pa bez sluzbenih pravila ne izlaze ni oni.
+  const categories = score.kind === 'unscored' && score.noOfficialRules ? [] : categoryModels(result.categories);
   const capabilities: VisualResultCapabilities = {
     preview: result.capabilities?.preview === true,
     repair: visualDocument.some((finding) => finding.capabilities.repair),
@@ -433,6 +449,7 @@ export function buildVisualResultModel(result: VisualResultInput, options: Visua
     categories,
     capabilities,
     inspectionCoverage: inspectionCoverageModel(result.details?.inspectionCoverage),
+    repairItems: options.repairItems ?? [],
     contentFreeMetadata: {
       score: contentFreeScore(score),
       readinessKind: readiness.kind,
