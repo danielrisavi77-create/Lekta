@@ -109,6 +109,34 @@ function coverEvidence(page: readonly FrontParagraph[]): { last: number; placeYe
 
 const isTitleLike = (p: FrontParagraph): boolean => p.headingLevel != null && !!p.text && !PRELIMINARY.test(sectionName(p.text));
 
+/** Redni broj na pocetku naslova ("2. Razrada", "II. Razrada"); bez njega 0. */
+function ordinal(text: string): number {
+  const m = text.match(/^\s*(?:(\d+)|([IVX]+))\.\s/);
+  return m ? (m[1] ? Number(m[1]) : ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'].indexOf(m[2])) : 0;
+}
+
+/** Najvise rijeci u recenicama naslovnice (izjava o svrsi rada). Stranica poglavlja ima vise. */
+const MAX_COVER_WORDS = 120;
+
+/**
+ * Moze li numerirani naslov ispred kojeg naslova rada jos nema biti naslov rada: do `end` (sljedeci naslov ili
+ * kraj prve stranice, `pageEnd`) nema dovoljno teksta za poglavlje, a sljedeci naslov ne nastavlja njegov broj
+ * niti mu je podnaslov. Unutar iste stranice treba i redak naslovnice.
+ */
+function isLoneTitle(paragraphs: readonly FrontParagraph[], mark: number, end: number, pageEnd: number): boolean {
+  const own = paragraphs.slice(mark + 1, end);
+  const prose = own.filter(isProse);
+  if (prose.length >= MAX_COVER_PROSE || prose.reduce((sum, p) => sum + p.text.trim().split(/\s+/).length, 0) > MAX_COVER_WORDS) return false;
+  const following = paragraphs.slice(end).find((p) => isTitleLike(p));
+  if (!following) return pageEnd >= 0;
+  const number = ordinal(following.text);
+  if (number > 1 && number === ordinal(paragraphs[mark].text) + 1 || /^\s*\d+\.\d/.test(following.text)) return false;
+  if (pageEnd >= 0) return true;
+  const deeper = (following.headingLevel ?? 0) > (paragraphs[mark].headingLevel ?? 0);
+  if (deeper && !INTRO.has(sectionName(following.text)) && number !== 1) return false;
+  return coverEvidence(paragraphs.slice(0, mark)).last >= 0 || coverEvidence(own).last >= 0;
+}
+
 interface FrontZones { start: number; uncertain: Set<number>; ambiguous: boolean; firstPageEnd: number }
 
 /**
@@ -142,7 +170,7 @@ function frontZones(paragraphs: readonly FrontParagraph[]): FrontZones {
   };
   /** Prvi naslov koji ima tekst je poglavlje; oni ispred njega su nesigurni. */
   const firstChapter = (from: number, to: number, own: boolean): number => {
-    const start = next(from, (p, i) => isTitleLike(p) && hasText(i, own), to);
+    const start = next(from, (p, i) => isTitleLike(p) && startKind(p) !== 'section' && hasText(i, own), to);
     doubt(from, start < 0 ? to : start);
     return start;
   };
@@ -156,18 +184,34 @@ function frontZones(paragraphs: readonly FrontParagraph[]): FrontZones {
 
   let mark = next(0, (p) => startKind(p) !== null);
   let ambiguous = false;
+  let end = 0;
   const markKind = mark < 0 ? null : startKind(paragraphs[mark]);
   if (mark >= 0 && mark < front.length) {
     // "Sadrzaj" ispred naslovnice ili naslov rada nalik poglavlju ("1. svjetski rat"): oznaka je okruzena naslovnicom.
     const chapter = next(mark + 1, (p) => startKind(p) === 'chapter');
-    const end = Math.min(front.length, chapter < 0 ? n : chapter);
+    end = Math.min(front.length, chapter < 0 ? n : chapter);
+    const before = coverEvidence(paragraphs.slice(0, mark));
     const after = coverEvidence(paragraphs.slice(mark + 1, end));
-    ambiguous = markKind === 'section'
-      ? after.last >= 0
-      : front.confident && after.placeYear >= 0 && coverEvidence(paragraphs.slice(0, mark)).last >= 0;
+    const titled = before.placeYear >= 0 || next(0, isTitleLike, mark) >= 0;
+    if (markKind === 'section') {
+      ambiguous = after.last >= 0;
+      if (!ambiguous && !titled && before.last < 0) {
+        // Sazetak ispred naslovnice: naslov rada tek slijedi, a prvi naslov iza sazetka moze biti upravo on.
+        ambiguous = true;
+        const heading = next(mark + 1, (p) => isTitleLike(p) && startKind(p) === null, end);
+        if (heading >= 0) end = heading + 1;
+      }
+    } else {
+      ambiguous = front.confident && after.placeYear >= 0 && before.last >= 0;
+      if (!ambiguous && !titled && !INTRO.has(sectionName(paragraphs[mark].text))) {
+        const heading = next(mark + 1, isTitleLike, end);
+        if (heading >= 0) end = heading;
+        ambiguous = isLoneTitle(paragraphs, mark, end, front.confident && end === front.length ? front.length : -1);
+      }
+    }
     if (ambiguous) {
       doubt(0, end);
-      mark = next(end, (p) => startKind(p) !== null);
+      mark = next(end, (p) => (markKind === 'section' && after.last < 0 ? startKind(p) === 'chapter' : startKind(p) !== null));
     }
   }
   const firstPageEnd = Math.min(front.length, mark < 0 ? n : mark);
@@ -184,22 +228,25 @@ function frontZones(paragraphs: readonly FrontParagraph[]): FrontZones {
       else if (!closed || next(last + 1, isProse, firstPageEnd) >= 0) start = undecided(last + 1, firstPageEnd);
     }
     if (start >= 0) return result(start, false, Math.min(firstPageEnd, start));
+  } else if (end < firstPageEnd) {
+    const start = firstChapter(end, firstPageEnd, false);
+    if (start >= 0) return result(start, true, end);
   }
 
   const coverTitles = new Set(paragraphs.slice(0, position).filter(isTitleLike).map((p) => normalize(p.text)));
   while (position < n && position !== mark) {
-    let end = position + 1;
-    while (end < n && end !== mark && !paragraphs[end].pageStart && !endsPage(paragraphs[end - 1])) end++;
-    const page = paragraphs.slice(position, end);
+    let pageEnd = position + 1;
+    while (pageEnd < n && pageEnd !== mark && !paragraphs[pageEnd].pageStart && !endsPage(paragraphs[pageEnd - 1])) pageEnd++;
+    const page = paragraphs.slice(position, pageEnd);
     const lines = page.filter((p) => p.headingLevel == null);
     const evidence = coverEvidence(lines);
-    const bounded = end < n || endsPage(paragraphs[n - 1]);
+    const bounded = pageEnd < n || endsPage(paragraphs[n - 1]);
     const cover = bounded && (evidence.placeYear >= 0 || (evidence.last >= 0 && !page.some(isProse))
       || page.some((p) => isTitleLike(p) && coverTitles.has(normalize(p.text))));
     // Prvi naslov na stranici iza naslovnice je pocetak rada, i kad je odlomak ispod njega kratak.
-    const heading = cover ? -1 : firstChapter(position, end, false);
+    const heading = cover ? -1 : firstChapter(position, pageEnd, false);
     if (heading >= 0) return result(heading, ambiguous, firstPageEnd);
-    position = end;
+    position = pageEnd;
   }
   return result(mark, ambiguous, firstPageEnd);
 }

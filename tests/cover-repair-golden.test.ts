@@ -74,35 +74,35 @@ it('ishod popravka po rasporedu pocetka dokumenta', async () => {
       velika slova: USTAVNO SUDOVANJE 1. UVOD
       nesigurno: -
     rucni broj bez godine
-      popravak: 1. Svjetski rat[L] 1. Uvod[L]
+      popravak: 1. Svjetski rat[C] 1. Uvod[L]
       velika slova: 1. SVJETSKI RAT 1. UVOD
-      nesigurno: -
+      nesigurno: odlomak 2: 1. Svjetski rat
     rucni broj uz recenicu
-      popravak: 1. Svjetski rat[L] 1. Uvod[L]
+      popravak: 1. Svjetski rat[C] 1. Uvod[L]
       velika slova: 1. SVJETSKI RAT 1. UVOD
-      nesigurno: -
+      nesigurno: odlomak 2: 1. Svjetski rat
     rucni broj u prvom retku
-      popravak: 1. Svjetski rat[L] 1. Uvod[L]
+      popravak: 1. Svjetski rat[C] 1. Uvod[L]
       velika slova: 1. SVJETSKI RAT 1. UVOD
-      nesigurno: -
+      nesigurno: odlomak 1: 1. Svjetski rat
     rucni broj bez prijeloma
-      popravak: 1. Svjetski rat[L] 1. Uvod[L]
+      popravak: 1. Svjetski rat[C] 1. Uvod[L]
       velika slova: 1. SVJETSKI RAT 1. UVOD
-      nesigurno: -
+      nesigurno: odlomak 2: 1. Svjetski rat
     rucni broj, nenumerirano poglavlje
-      popravak: 1. Svjetski rat[L] Teorijski okvir[L]
+      popravak: 1. Svjetski rat[C] Teorijski okvir[L]
       velika slova: 1. SVJETSKI RAT TEORIJSKI OKVIR
-      nesigurno: -
+      nesigurno: odlomak 2: 1. Svjetski rat
     w:numPr bez godine
-      popravak: Ustavno sudovanje[L] 1. Uvod[L]
+      popravak: Ustavno sudovanje[C] 1. Uvod[L]
       velika slova: USTAVNO SUDOVANJE 1. UVOD
-      nesigurno: -
+      nesigurno: odlomak 2: Ustavno sudovanje
     sazetak u prvom retku
-      popravak: Sažetak[L] Ustavno sudovanje[L] 1. Uvod[L]
+      popravak: Sažetak[L] Ustavno sudovanje[C] 1. Uvod[L]
       velika slova: SAŽETAK USTAVNO SUDOVANJE 1. UVOD
-      nesigurno: -
+      nesigurno: odlomak 3: Ustavno sudovanje
     sazetak na stranici ispred naslovnice
-      popravak: Sažetak[L] Ustavno sudovanje[L] 1. Uvod[L]
+      popravak: Sažetak[L] Ustavno sudovanje[C] 1. Uvod[L]
       velika slova: SAŽETAK USTAVNO SUDOVANJE 1. UVOD
       nesigurno: -
     poglavlja bez naslovnice
