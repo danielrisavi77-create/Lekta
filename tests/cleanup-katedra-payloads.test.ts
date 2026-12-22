@@ -1,0 +1,52 @@
+// @vitest-environment node
+/** Edge funkcija cleanup-katedra-payloads: redoslijed baza, Storage, potvrda i nijedan lazni uspjeh. */
+import { describe, expect, it } from 'vitest';
+import { cleanupKatedraPayloads, type CleanupClient } from '../supabase/functions/cleanup-katedra-payloads/handler';
+
+const red = (i: number, bucket = 'katedra-temporary-materials') =>
+  ({ manifest_id: `m${i}`, storage_bucket: bucket, storage_path: `p${i}`, manifest_path: `p${i}.manifest.json` });
+
+function klijent(opt: { redovi?: ReturnType<typeof red>[]; storageGreska?: boolean; ostaje?: boolean; listGreska?: boolean }) {
+  const pozivi: string[] = [];
+  let uRedu = opt.redovi ?? [];
+  const db: CleanupClient = {
+    rpc: async (ime, p) => {
+      pozivi.push(ime);
+      if (ime === 'list_pending_agent_payload_deletions') return { data: uRedu, error: opt.listGreska ? {} : null };
+      const ids = p.p_manifest_ids as string[];
+      if (!opt.ostaje) uRedu = uRedu.filter((r) => !ids.includes(r.manifest_id));
+      return { data: [{ deleted: opt.ostaje ? 0 : ids.length }], error: null };
+    },
+    storage: { from: () => ({ remove: async (putevi) => { pozivi.push(`remove:${putevi.join(',')}`); return { error: opt.storageGreska ? {} : null }; } }) },
+  };
+  return { db, pozivi };
+}
+
+describe('cleanup-katedra-payloads', () => {
+  it('brise tijelo i manifest, pa tek onda potvrduje', async () => {
+    const { db, pozivi } = klijent({ redovi: [red(1)] });
+    expect(await cleanupKatedraPayloads(db)).toEqual({ ok: true, listed: 1, deleted: 1 });
+    expect(pozivi).toEqual(['list_pending_agent_payload_deletions', 'remove:p1,p1.manifest.json', 'finalize_agent_payload_deletions']);
+  });
+  it('prazan red ne dira Storage', async () => {
+    const { db, pozivi } = klijent({});
+    expect(await cleanupKatedraPayloads(db)).toEqual({ ok: true, listed: 0, deleted: 0 });
+    expect(pozivi).toHaveLength(1);
+  });
+  it('pad Storagea ne potvrduje brisanje', async () => {
+    const { db, pozivi } = klijent({ redovi: [red(1)], storageGreska: true });
+    expect(await cleanupKatedraPayloads(db)).toMatchObject({ ok: false, error: 'remove_failed', deleted: 0 });
+    expect(pozivi).not.toContain('finalize_agent_payload_deletions');
+  });
+  it('datoteka koja je ostala nije uspjeh i ne vrti petlju', async () => {
+    const { db, pozivi } = klijent({ redovi: [red(1)], ostaje: true });
+    expect(await cleanupKatedraPayloads(db)).toMatchObject({ ok: false, error: 'finalize_failed' });
+    expect(pozivi).toHaveLength(3);
+  });
+  it('nedostupan red i tudi bucket padaju zatvoreno', async () => {
+    expect(await cleanupKatedraPayloads(klijent({ listGreska: true }).db)).toMatchObject({ ok: false, error: 'list_failed' });
+    const tudi = klijent({ redovi: [red(1, 'repair')] });
+    expect(await cleanupKatedraPayloads(tudi.db)).toMatchObject({ ok: false });
+    expect(tudi.pozivi).toHaveLength(1);
+  });
+});

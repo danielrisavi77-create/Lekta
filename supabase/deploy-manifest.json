@@ -32,6 +32,20 @@
       "reason": null
     },
     {
+      "function": "cleanup-katedra-payloads",
+      "verifyJwt": false,
+      "declaredInConfig": true,
+      "requiredSecrets": [
+        "KATEDRA_PAYLOAD_CLEANUP_CRON_SECRET",
+        "SUPABASE_SERVICE_ROLE_KEY",
+        "SUPABASE_URL"
+      ],
+      "domain": "integracija",
+      "impactIfDown": "privremene kopije studenata ostaju dulje od obecanih 72 sata; tiho",
+      "intentionalExclusion": null,
+      "reason": null
+    },
+    {
       "function": "cleanup-orphan-repairs",
       "verifyJwt": false,
       "declaredInConfig": true,
@@ -472,7 +486,7 @@
       "reason": null
     }
   ],
-  "generatedAt": "2026-12-22T03:44:50.478Z",
-  "generatedFromCommit": "b32975b5de0f4205ef73185b42a119279876f577",
+  "generatedAt": "2026-12-22T06:20:03.030Z",
+  "generatedFromCommit": "249a5550e1edb2f5503ea9b84911fc4a02849b96",
   "generator": "npm run deploy-manifest"
 }
