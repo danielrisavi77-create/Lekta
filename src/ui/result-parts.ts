@@ -12,6 +12,7 @@
  */
 import { DEMO_VARIANTS, demoResult } from './demo-results';
 import { createLanguagePanels } from './results/language-panels';
+import { renderValidationSummary } from './results/validation-summary';
 import { buildSourceCheckHtml } from './source-check-view';
 import { buildTeaser, redactParagraphQuotes } from '../report/report';
 import { createSubmissionReadiness } from './submission-readiness';
@@ -56,7 +57,7 @@ import '../preflight/preflight-panel.css';
 import './referral-share-section.css';
 
 export const resultParts = {
-  createLanguagePanels,
+  createLanguagePanels, renderValidationSummary,
   mountMentorTasks,
   DEMO_VARIANTS, demoResult,
   buildSourceCheckHtml,
