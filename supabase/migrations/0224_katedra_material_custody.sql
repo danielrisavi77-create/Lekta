@@ -16,18 +16,10 @@
 -- Fizicko brisanje dokazuje storage.objects, ne tvrdnja pozivatelja. Upload bez potvrde (srusen
 -- proces) priprema se za brisanje tek 15 minuta nakon pocetka, kad zahtjev vise ne moze biti u tijeku.
 
--- Baza koja vec ima siri agentni ugovor (0104 do 0113 iz #57, rucno primijenjen na stagingu) ne smije
--- dobiti ovu uzu inacicu istih funkcija: stani glasno, prije ijedne promjene.
-do $$
-begin
-  if exists (
-    select 1 from pg_attribute a
-    where a.attrelid = 'public.agent_runs'::regclass and a.attname = 'snapshot_consent_version'
-      and not a.attisdropped
-  ) then
-    raise exception 'KATEDRA_MATERIJALI: baza vec ima agentni ugovor iz PR-a #57 (agent_runs.snapshot_consent_version); 0224 bi ga suzila. Vidi opis PR-a.';
-  end if;
-end $$;
+-- Baza s ugovorom iz #57 zaustavljena je vec u 0218.
+-- Tablica agent_payload_manifests i storage.objects traze kratko iskljucivo zakljucavanje: primijeni u
+-- mirno doba. Ako ga nema unutar 5 sekundi, migracija pada bez promjene i smije se ponoviti.
+set local lock_timeout = '5s';
 
 alter table public.agent_payload_manifests
   add column if not exists material_consent_version text,
@@ -75,6 +67,22 @@ set search_path = ''
 as $$
   select count(*) from storage.objects o
   where o.bucket_id = p_bucket and o.name in (p_storage_path, p_manifest_path)
+$$;
+
+-- Upload bez potvrde mladi od 15 minuta jos moze zavrsiti: dotad se brisanje ne smije potvrditi.
+create or replace function public.katedra_payload_upload_in_progress(p_manifest_id uuid)
+returns boolean
+language sql
+stable
+security definer
+set search_path = ''
+as $$
+  select exists (
+    select 1 from public.agent_payload_upload_intents u
+    where u.manifest_id = p_manifest_id
+      and u.state <> 'uploaded'
+      and u.started_at > now() - interval '15 minutes'
+  )
 $$;
 
 -- Aktivan Pass tocno zakljucanog proizvoda projekta, isto pravilo kao 0080 uz provider 'stripe'.
@@ -164,26 +172,9 @@ create trigger material_payload_custody_guard
 before insert or update on public.agent_payload_manifests
 for each row execute function public.guard_material_payload_custody();
 
--- Redak je jedini trag do objekta u Storageu: dok objekt postoji, brisanje retka (i kaskada s
--- projekta) staje, inace bi datoteka ostala bez roka. Brisanje racuna (0212) prvo prazni Storage.
-create or replace function public.guard_material_payload_delete()
-returns trigger
-language plpgsql
-security definer
-set search_path = ''
-as $$
-begin
-  if old.material_consent_version is not null and old.content_deleted_at is null
-     and public.katedra_payload_objects(old.storage_bucket, old.storage_path, old.manifest_path) > 0 then
-    raise exception 'Physical payload cleanup must finish before removing its evidence' using errcode = '40901';
-  end if;
-  return old;
-end $$;
-
-drop trigger if exists material_payload_delete_guard on public.agent_payload_manifests;
-create trigger material_payload_delete_guard
-before delete on public.agent_payload_manifests
-for each row execute function public.guard_material_payload_delete();
+-- Brisanje projekta ili korisnika sa zivim materijalom NIJE zabranjeno: kaskada makne redak, pristup
+-- odmah prestaje (can_read_agent_payload trazi redak), a datoteku bez retka pokupi sljedeci prolaz
+-- cleanup-katedra-payloads (0225, find_orphan_katedra_payload_objects).
 
 -- Zatecen kvar (0072, 0216): isti okidac stoji na agent_runs i agent_payload_manifests, a cita new.mode,
 -- stupac koji manifesti nemaju. Zato je SVAKI upis manifesta padao, i kroz register_agent_payload.
@@ -555,12 +546,7 @@ begin
   where m.manifest_id = any (coalesce(p_manifest_ids, '{}'::uuid[]))
     and m.deleted_at is not null
     and m.content_deleted_at is null
-    and not exists (
-      select 1 from public.agent_payload_upload_intents u
-      where u.manifest_id = m.manifest_id
-        and u.state <> 'uploaded'
-        and u.started_at > now() - interval '15 minutes'
-    );
+    and not public.katedra_payload_upload_in_progress(m.manifest_id);
 end $$;
 
 create or replace function public.finalize_agent_payload_deletions(
@@ -586,7 +572,7 @@ begin
 end $$;
 
 -- 0067 uz dodanu potvrdu: Katedra prvo brise objekte pa zove ovu funkciju. Potvrdu dobiva samo redak
--- ciji su objekti stvarno nestali.
+-- ciji su objekti stvarno nestali i kojemu nijedan upload vise nije u tijeku.
 create or replace function public.cleanup_expired_agent_payloads(
   p_now timestamptz default now()
 ) returns table (
@@ -608,7 +594,8 @@ begin
   set deleted_at = p_now,
       updated_at = p_now,
       content_deleted_at = case
-        when public.katedra_payload_objects(m.storage_bucket, m.storage_path, m.manifest_path) = 0 then p_now
+        when public.katedra_payload_objects(m.storage_bucket, m.storage_path, m.manifest_path) = 0
+          and not public.katedra_payload_upload_in_progress(m.manifest_id) then p_now
         else m.content_deleted_at end
   where m.deleted_at is null and m.expires_at <= p_now
   returning m.manifest_id, m.storage_bucket, m.storage_path, m.manifest_path;
@@ -659,8 +646,8 @@ begin
     'katedra_payload_objects(text, text, text)',
     'katedra_has_exact_pass(uuid, uuid)',
     'katedra_is_material_id(text)',
-    'guard_material_payload_custody()',
-    'guard_material_payload_delete()'
+    'katedra_payload_upload_in_progress(uuid)',
+    'guard_material_payload_custody()'
   ] loop
     execute format('alter function public.%s owner to postgres', f);
     execute format('revoke all on function public.%s from public, anon, authenticated', f);

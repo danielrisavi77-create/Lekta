@@ -7,12 +7,14 @@
 -- katedra_authorize_project_ai(p_user, p_project_id) -> jsonb
 --   { status: 'allowed', balance }              aktivan Pass projekta ili preostali starter
 --   { status: 'insufficient_balance', balance } starter je potrosen
---   { status: 'no_grant', balance: 0 }          racun nema pravo na starter (anonimni racun)
+--   { status: 'no_grant', balance: 0 }          racun nema pravo na starter: anonimni racun, ili je vec
+--                                               iskoristio katedra_billing_settings.starter_projects
 --   greska 42501                                tudi, obrisani ili nepostojeci projekt, kriva uloga
 --
 -- Starter od 5000 jedinica (FREE_STARTER_TOKENS u Katedrinom lib/katedra-free-starter.js) dodjeljuje se
 -- ovdje, idempotentno, istim kljucem 'free:<projekt>' kao Katedrin stari put: uz ugovor v2/v3 Katedra ga
--- sama vise ne dodjeljuje. Preostalo = 5000 minus naplate TOG projekta, nikad vise od novcanika.
+-- sama vise ne dodjeljuje. Broj startera po racunu broji se iz katedra_topups, koji korisnik ne moze
+-- brisati, pa brisanje i ponovno stvaranje projekta ne daje novi. Preostalo = 5000 minus naplate TOG projekta, nikad vise od novcanika.
 -- Dva istodobna zahtjeva istog projekta zaustavlja rezervacija (0219, ugovor v3), jer ovaj poziv ne
 -- nosi request_id.
 
@@ -46,6 +48,7 @@ begin
 
   -- Isti kljuc kao katedra_reserve_request: dodjela i citanje ne preklapaju se s rezervacijom.
   perform pg_advisory_xact_lock(hashtext(p_user::text));
+  perform public.katedra_close_stale_pending(p_user);
 
   if exists (
     select 1 from public.entitlements e
@@ -70,6 +73,13 @@ begin
   end if;
 
   v_session := 'free:' || p_project_id::text;
+  if (
+    select count(*) from public.katedra_topups t
+    where t.user_id = p_user and t.stripe_session_id like 'free:%' and t.stripe_session_id <> v_session
+  ) >= (select s.starter_projects from public.katedra_billing_settings s)
+  and not exists (select 1 from public.katedra_topups t where t.stripe_session_id = v_session) then
+    return jsonb_build_object('status', 'no_grant', 'balance', 0);
+  end if;
   perform public.katedra_grant(p_user, c_starter, v_session, 0);
   if not exists (
     select 1 from public.katedra_topups t where t.stripe_session_id = v_session and t.user_id = p_user

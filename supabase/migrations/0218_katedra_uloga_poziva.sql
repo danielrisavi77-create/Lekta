@@ -13,6 +13,19 @@
 --
 -- Idempotentno: drugi prolaz ne nalazi stari izraz i ne mijenja nista.
 
+-- Baza koja vec ima siri agentni ugovor (0104 do 0113 iz PR-a #57, rucno primijenjen na stagingu) staje
+-- OVDJE, prije ijedne promjene iz niza 0218 do 0227, da nijedna ne prode na pola.
+do $$
+begin
+  if exists (
+    select 1 from pg_attribute a
+    where a.attrelid = to_regclass('public.agent_runs') and a.attname = 'snapshot_consent_version'
+      and not a.attisdropped
+  ) then
+    raise exception 'KATEDRA_0218: baza vec ima agentni ugovor iz PR-a #57 (agent_runs.snapshot_consent_version); niz 0218 do 0227 bi ga suzio. Vidi opis PR-a #535.';
+  end if;
+end $$;
+
 create or replace function public.katedra_request_role()
 returns text
 language sql

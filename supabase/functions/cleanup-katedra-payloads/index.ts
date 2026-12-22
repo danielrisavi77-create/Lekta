@@ -18,7 +18,7 @@ Deno.serve(async (req: Request) => {
       auth: { persistSession: false },
     });
     const result = await cleanupKatedraPayloads(admin as unknown as CleanupClient);
-    if (!result.ok) console.error('[cleanup-katedra-payloads]', result.error, result.listed, result.deleted);
+    if (!result.ok) console.error('[cleanup-katedra-payloads]', result.error, result.listed, result.deleted, result.orphans);
     return json(result, result.ok ? 200 : 502);
   } catch (e) {
     console.error('[cleanup-katedra-payloads]', e instanceof Error ? e.name : 'unknown');

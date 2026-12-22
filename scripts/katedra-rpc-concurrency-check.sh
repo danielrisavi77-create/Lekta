@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Dvije stvarne istodobne sesije nad 0218 do 0225 (jedna transakcija to ne moze dokazati).
+# Dvije stvarne istodobne sesije nad 0218 do 0227 (jedna transakcija to ne moze dokazati).
 # Trazi zivu psql vezu (PGHOST, PGPORT, PGUSER). Radi u vlastitoj bacivoj bazi koju na kraju brise.
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"; cd "$ROOT"
@@ -12,7 +12,8 @@ run() { psql -X -q -At -v ON_ERROR_STOP=1 -d "$DB" "$@"; }
 A=a0000000-0000-4000-8000-000000000001; P=a1000000-0000-4000-8000-000000000001; S=a2000000-0000-4000-8000-000000000002
 { echo 'begin;'; echo '\i scripts/katedra-rpc-setup.sql'
   for m in 0218_katedra_uloga_poziva 0219_katedra_pass_budget 0220_katedra_authorize_project_ai 0221_katedra_pass_refunds \
-           0222_katedra_withdrawal 0223_katedra_brisanje_racuna_dopuna 0224_katedra_material_custody 0225_katedra_payload_retention; do
+           0222_katedra_withdrawal 0223_katedra_brisanje_racuna_dopuna 0224_katedra_material_custody 0225_katedra_payload_retention \
+           0226_katedra_naplata_poravnanje 0227_katedra_pass_povrat_i_kupnja; do
     echo "\\i supabase/migrations/$m.sql"; done
   cat <<SQL
 insert into auth.users (id) values ('$A');
@@ -60,4 +61,18 @@ RA="select 'ISHOD:' || (public.katedra_reserve_withdrawal('$A', 'r1') ->> 'statu
 par 'raskid: ista referenca jednom' 'ISHOD:duplicate,ISHOD:reserved' "$RA" "$RA"
 zak() { echo "select 'ISHOD:zakljucano' from public.lock_paid_project('$A', '$P', 't', 'seminarski', 'seminarski', '$1', now())"; }
 par 'dvije uplate istog projekta: samo jedna zakljucava' 'ERROR:  Paid project lock snapshot does not match,ISHOD:zakljucano' "$(zak cs_a)" "$(zak cs_b)"
+run -c "delete from public.katedra_project_locks where project_id = '$P'; insert into public.katedra_project_locks (user_id, project_id, topic, work_type, product_key, payment_id) values ('$A', '$P', 't', 'seminarski', 'seminarski', 'cs_a'); update public.entitlements set purchase_expires_at = now() - interval '1 day'" > /dev/null
+par 'ponovna kupnja istekla Passa: samo jedna od dvije uplate' 'ERROR:  Paid project lock snapshot does not match,ISHOD:zakljucano' "$(zak cs_x)" "$(zak cs_y)"
+run -c "insert into public.katedra_billing_attempts (request_id, user_id, project_id, model, input_tokens, output_tokens, charged, status) values ('n5', '$A', '$P', 'm', 0, 0, 50000, 'pending_reconciliation')" > /dev/null
+PRIJE="$(run -c "select balance from public.katedra_wallets")"
+KAS="select 'ISHOD:' || (public.katedra_consume('$A', '$P', 'n5', 100, 'm', 10, 10) ->> 'status')"
+par 'kasna stvarna potrosnja: jedno terecenje' 'ISHOD:already_settled,ISHOD:settled' "$KAS" "$KAS"
+[ "$(run -c "select $PRIJE - balance from public.katedra_wallets")" = 100 ] || { echo 'FAIL dvostruko terecenje' >&2; exit 1; }
+DOD="insert into public.entitlements (user_id, work_type, slots_total, product_id, order_id, provider, purchase_expires_at, academic_project_id) values ('$A', 'seminarski', 1, 'katedra_pass_seminarski', 'cs_z', 'stripe', now() + interval '9 days', '$P') returning 'ISHOD:dodjela'"
+GAS="select 'ISHOD:' || (public.katedra_revoke_pass('cs_z', null, 'refund') ->> 'status')"
+par 'povrat i dodjela istodobno: povrat vidi dodjelu' 'ISHOD:dodjela,ISHOD:revoked' "$DOD" "$GAS"
+[ "$(run -c "select status from public.entitlements where order_id = 'cs_z'")" = refunded ] || { echo 'FAIL vracen Pass je ostao aktivan' >&2; exit 1; }
+run -c "delete from public.entitlements where order_id = 'cs_z'; delete from public.katedra_pass_revocations" > /dev/null
+par 'povrat pa dodjela: dodjela nastaje ugasena' 'ISHOD:dodjela,ISHOD:recorded' "$GAS" "$DOD"
+[ "$(run -c "select status from public.entitlements where order_id = 'cs_z'")" = refunded ] || { echo 'FAIL vracen Pass je ostao aktivan' >&2; exit 1; }
 echo 'katedra-rpc-concurrency-check: sve tvrdnje prosle'

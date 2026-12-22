@@ -4,7 +4,8 @@
 -- placeni Pass ne nastaje. Ostale cetiri funkcije vode povrat druge uplate za isti projekt:
 -- claim (najam od 5 min, samo jedan radnik), mark (namjera prije poziva Stripea), record (ishod),
 -- list (dospjeli povrati, najvise 25). 'succeeded' je konacan; identitet uplate je nepromjenjiv.
--- Porijeklo: 0108 iz PR-a #57 (nespojen), tijela nepromijenjena osim izvora uloge (0218).
+-- Porijeklo: 0108 iz PR-a #57 (nespojen), tijela nepromijenjena osim izvora uloge (0218) i
+-- jednog uvjeta: povrat se moze zabiljeziti i kad je projekt vec obrisan.
 --
 -- Trajni identitet povrata zivi u kanonskoj bazi, ne u logu ili Stripe cacheu.
 -- Samo serverski proces smije mijenjati stanje. Ovaj ugovor ne izvrsava povrat.
@@ -56,7 +57,9 @@ begin
   perform pg_advisory_xact_lock(hashtext('katedra-refund:'||p_session_id));
   select * into item from public.katedra_pass_refunds where session_id=p_session_id for update;
   if not found then
-    if not exists(select 1 from public.academic_projects where id=p_project_id and user_id=p_user_id) then
+    -- Projekt koji je kupac u meduvremenu trajno obrisao ne smije sprijeciti povrat njegova novca;
+    -- postojeci projekt DRUGOG korisnika i dalje se odbija.
+    if exists(select 1 from public.academic_projects where id=p_project_id and user_id<>p_user_id) then
       raise exception 'Refund project owner mismatch' using errcode='42501';
     end if;
     insert into public.katedra_pass_refunds(session_id,user_id,project_id,payment_intent_id,amount,currency)

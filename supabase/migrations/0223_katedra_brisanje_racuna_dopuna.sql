@@ -1,9 +1,11 @@
 -- Brisanje racuna (0212) mora poznavati tablice iz 0221 i 0222.
 --
 -- Bez ovoga bi academic_account_deletion_finalize pao na vlastitom dokazu iz kataloga cim korisnik ima
--- redak u katedra_pass_refunds ili katedra_withdrawal_reservations. Tri funkcije iz 0212 prepisane su
--- doslovno; dodano je samo:
---   1. unreconciled_billing: povrat koji nije 'succeeded' zaustavlja brisanje (novac jos nije vracen);
+-- redak u katedra_pass_refunds ili katedra_withdrawal_reservations. Tri funkcije prepisane su doslovno iz
+-- ZADNJE definicije (finalize iz 0213, ostale dvije iz 0212); promijenjeno je samo:
+--   1. unreconciled_billing: povrat koji nije 'succeeded' zaustavlja brisanje (novac jos nije vracen), a
+--      rezervacija broji se samo mlada od 24 sata, kao u 0219: starija je trag srusenog procesa i bez ovoga
+--      bi zauvijek blokirala brisanje;
 --   2. manual_review: nerijesen zahtjev za raskid zaustavlja brisanje (isto kao otvorena garancija);
 --   3. finalize: arhiva povrata i rijesenih raskida bez osobnih podataka, pa brisanje triju tablica.
 
@@ -18,7 +20,8 @@ as $$
     (select count(*) from public.katedra_billing_attempts a
       where a.user_id = p_user_id and a.status in ('reserved', 'pending_reconciliation'))
     + (select count(*) from public.katedra_request_reservations r
-      where r.user_id = p_user_id and r.status = 'reserved')
+      where r.user_id = p_user_id and r.status = 'reserved'
+        and r.created_at >= now() - interval '24 hours')
     + (select count(*) from public.katedra_pass_refunds f
       where f.user_id = p_user_id and f.status <> 'succeeded')
 $$;
@@ -255,7 +258,7 @@ begin
     'academic_sources', 'academic_source_chunks', 'academic_section_sources',
     'academic_ruleset_snapshots', 'academic_generation_runs', 'academic_audit_findings',
     'academic_audit_runs', 'academic_policy_attestations', 'academic_deletion_queue',
-    'academic_demo_usage', 'repair_inflight', 'repair_attempt_log',
+    'academic_demo_usage', 'repair_inflight', 'repair_attempt_log', 'katedra_manuscript_sync', 'katedra_manuscript_sync_optout',
     'katedra_pass_refunds', 'katedra_withdrawal_reservations', 'withdrawal_requests'
   ] loop
     if to_regclass('public.' || v_tbl) is not null then

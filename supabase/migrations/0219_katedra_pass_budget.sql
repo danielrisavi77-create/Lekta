@@ -55,18 +55,99 @@ alter table public.katedra_pass_budgets enable row level security;
 revoke all on table public.katedra_pass_budgets from public, anon, authenticated;
 grant all privileges on table public.katedra_pass_budgets to service_role;
 
--- on delete set null, NE cascade: korisnik smije obrisati vlastiti projekt (0035, 0038), a
--- rezervacije su povijest zastite od zloupotrebe (concurrency, rate, dnevni strop). Kaskada bi
--- brisanjem i ponovnim stvaranjem projekta resetirala ta ogranicenja. Brisanje racuna (0212)
--- ih i dalje brise izravno po user_id.
+-- Povijest potrosnje mora prezivjeti brisanje projekta. Korisnik smije trajno obrisati vlastiti projekt
+-- (0038), a 0068 je naplate vezao s on delete cascade: brisanjem projekta nestajala je stvarna naplata,
+-- dnevni zbroj padao je na nulu, a novi projekt opet dobivao starter. Zato oba project_id ostaju kao
+-- vrijednost BEZ stranog kljuca (set null bi izgubio identitet, pa bi ponovno stvoren projekt s istim
+-- id-om krenuo od nule). Brisanje racuna (0212, 0223) obje tablice brise izravno po user_id.
+set local lock_timeout = '5s';
+alter table public.katedra_billing_attempts
+  drop constraint if exists katedra_billing_attempts_project_id_fkey;
+alter table public.katedra_billing_attempts
+  add column if not exists estimated_charge bigint,
+  add column if not exists settlement_basis text check (settlement_basis in ('usage', 'unproven'));
 alter table public.katedra_request_reservations
-  add column if not exists project_id uuid references public.academic_projects(id) on delete set null;
+  add column if not exists project_id uuid;
 alter table public.katedra_request_reservations
   add column if not exists pass_entitlement_id uuid references public.entitlements(id) on delete set null;
+
+-- ODLUKA VLASNIKA (prijedlog, jedan redak): koliko projekata po racunu dobiva besplatni starter, i kako
+-- se zatvara naplata ciju stvarnu potrosnju provider nikad nije javio (vidi katedra_close_stale_pending).
+--   update public.katedra_billing_settings set starter_projects = <n>;
+create table if not exists public.katedra_billing_settings (
+  only_row               boolean primary key default true check (only_row),
+  starter_projects       integer not null default 3 check (starter_projects between 0 and 100),
+  unproven_after_hours   integer not null default 24 check (unproven_after_hours between 1 and 720),
+  unproven_charge_percent integer not null default 25 check (unproven_charge_percent between 1 and 100)
+);
+insert into public.katedra_billing_settings default values on conflict do nothing;
+alter table public.katedra_billing_settings enable row level security;
+revoke all on table public.katedra_billing_settings from public, anon, authenticated;
+grant all privileges on table public.katedra_billing_settings to service_role;
 
 create index if not exists katedra_request_reservations_pass_idx
   on public.katedra_request_reservations (pass_entitlement_id)
   where pass_entitlement_id is not null;
+
+-- Zatvaranje naplata koje cekaju poravnanje dulje od unproven_after_hours. Pravilo:
+--   * stvarna potrosnja je poznata (novcanik nije imao dovoljno): naplacuje se cijela, novcanik ide
+--     najnize do nule, a proracun Passa i starter pamte puni iznos;
+--   * potrosnja nije poznata (samo procjena): naplacuje se unproven_charge_percent procjene. Procjena
+--     racuna puni dopusteni izlaz s tezinom 5, pa je cetvrtina priblizno njezin ulazni dio. Nije nula,
+--     jer bi prekinut zahtjev inace bio besplatan; nije puna, jer bi student trajno placao procjenu.
+-- Ako stvarna potrosnja stigne i kasnije, katedra_consume (0226) ispravlja iznos.
+-- Zove se pri svakoj rezervaciji korisnika i iz pg_crona (0226), zato nema provjeru uloge, ali ni
+-- pravo izvrsavanja ni za jednu ulogu API-ja.
+create or replace function public.katedra_close_stale_pending(p_user uuid default null)
+returns integer
+language plpgsql
+security definer
+set search_path = ''
+as $$
+declare
+  a public.katedra_billing_attempts%rowtype;
+  v_hours integer;
+  v_percent integer;
+  v_charge bigint;
+  v_proven boolean;
+  v_n integer := 0;
+begin
+  select s.unproven_after_hours, s.unproven_charge_percent into v_hours, v_percent
+  from public.katedra_billing_settings s;
+  if v_hours is null then
+    raise exception 'katedra_billing_settings is empty' using errcode = 'P0001';
+  end if;
+  for a in
+    select * from public.katedra_billing_attempts b
+    where b.status = 'pending_reconciliation'
+      and (p_user is null or b.user_id = p_user)
+      and b.created_at < now() - make_interval(hours => v_hours)
+    order by b.request_id
+    limit 500
+    for update skip locked
+  loop
+    v_proven := a.input_tokens > 0 or a.output_tokens > 0;
+    v_charge := case when v_proven then a.charged
+      else ceil(coalesce(a.estimated_charge, a.charged) * v_percent / 100.0)::bigint end;
+    update public.katedra_wallets w
+    set balance = greatest(w.balance - v_charge, 0), updated_at = now()
+    where w.user_id = a.user_id;
+    if v_proven then
+      insert into public.katedra_usage (user_id, model, input_tokens, output_tokens, charged)
+      values (a.user_id, a.model, a.input_tokens, a.output_tokens, v_charge);
+    end if;
+    update public.katedra_billing_attempts b
+    set status = 'settled', charged = v_charge, settled_at = now(), updated_at = now(),
+        estimated_charge = case when v_proven then b.estimated_charge else coalesce(b.estimated_charge, b.charged) end,
+        settlement_basis = case when v_proven then 'usage' else 'unproven' end
+    where b.request_id = a.request_id;
+    v_n := v_n + 1;
+  end loop;
+  return v_n;
+end $$;
+
+alter function public.katedra_close_stale_pending(uuid) owner to postgres;
+revoke all on function public.katedra_close_stale_pending(uuid) from public, anon, authenticated, service_role;
 
 -- 4. Stari ugovor: isti potpis, isti povrat; dnevni zbroj bez rezervacija vezanih uz Pass.
 create or replace function public.katedra_reserve_request(
@@ -93,6 +174,7 @@ begin
   end if;
 
   perform pg_advisory_xact_lock(hashtext(p_user::text));
+  perform public.katedra_close_stale_pending(p_user);
   select * into existing
   from public.katedra_request_reservations r
   where r.request_id = p_request_id
@@ -283,6 +365,7 @@ begin
 
   -- Isti kljuc kao stari ugovor: stari i novi poziv istog korisnika ne mogu se preklopiti.
   perform pg_advisory_xact_lock(hashtext(p_user::text));
+  perform public.katedra_close_stale_pending(p_user);
   select * into existing
   from public.katedra_request_reservations r
   where r.request_id = p_request_id

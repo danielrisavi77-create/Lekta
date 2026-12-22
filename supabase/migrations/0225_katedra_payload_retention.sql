@@ -44,12 +44,7 @@ begin
     from public.agent_payload_manifests m
     where m.content_deleted_at is null
       and (m.deleted_at is not null or m.expires_at <= p_now)
-      and not exists (
-        select 1 from public.agent_payload_upload_intents u
-        where u.manifest_id = m.manifest_id
-          and u.state <> 'uploaded'
-          and u.started_at > now() - interval '15 minutes'
-      )
+      and not public.katedra_payload_upload_in_progress(m.manifest_id)
     order by m.expires_at, m.manifest_id
     limit 500
     for update skip locked
@@ -64,5 +59,40 @@ end $$;
 alter function public.list_pending_agent_payload_deletions(timestamptz) owner to postgres;
 revoke all on function public.list_pending_agent_payload_deletions(timestamptz) from public, anon, authenticated;
 grant execute on function public.list_pending_agent_payload_deletions(timestamptz) to service_role;
+
+-- Datoteke bez zivog retka: ostaci prije 0224, obrisani projekt ili korisnik, upload koji je stigao nakon
+-- potvrde brisanja. Red iznad ih ne vidi jer polazi od manifesta. Prag od 60 minuta pokriva upload koji
+-- je krenuo prije nego sto je redak zapisan (stari agentni put). Oznaceno istekle retke vodi red iznad.
+create or replace function public.find_orphan_katedra_payload_objects(
+  p_grace_minutes integer default 60,
+  p_limit integer default 500
+) returns table (object_name text)
+language plpgsql
+stable
+security definer
+set search_path = ''
+as $$
+begin
+  if public.katedra_request_role() <> 'service_role' then
+    raise exception 'Only service role may list orphan payload objects' using errcode = '42501';
+  end if;
+  return query
+  select o.name::text
+  from storage.objects o
+  where o.bucket_id = 'katedra-temporary-materials'
+    and o.created_at < now() - make_interval(mins => greatest(coalesce(p_grace_minutes, 60), 15))
+    and not exists (
+      select 1 from public.agent_payload_manifests m
+      where m.storage_bucket = o.bucket_id
+        and o.name in (m.storage_path, m.manifest_path)
+        and m.content_deleted_at is null
+    )
+  order by o.created_at, o.name
+  limit least(greatest(coalesce(p_limit, 500), 1), 1000);
+end $$;
+
+alter function public.find_orphan_katedra_payload_objects(integer, integer) owner to postgres;
+revoke all on function public.find_orphan_katedra_payload_objects(integer, integer) from public, anon, authenticated;
+grant execute on function public.find_orphan_katedra_payload_objects(integer, integer) to service_role;
 
 notify pgrst, 'reload schema';

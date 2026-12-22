@@ -1,4 +1,4 @@
--- Tvrdnje za 0218 do 0225. Pokrece ih katedra-rpc-smoke.sql (goli postgres), a nad SVJEZOM lokalnom
+-- Tvrdnje za 0218 do 0227. Pokrece ih katedra-rpc-smoke.sql (goli postgres), a nad SVJEZOM lokalnom
 -- Supabase bazom: psql "$DB_URL" -v ON_ERROR_STOP=1 -c 'begin' ... -f ovo -c 'rollback' (jedna sesija).
 -- Uloga se glumi oblikom koji daje noviji PostgREST: SET ROLE i request.jwt.claims.
 
@@ -49,7 +49,9 @@ declare
     'katedra_commit_withdrawal', 'reserve_material_payload', 'begin_agent_payload_upload',
     'finish_agent_payload_upload', 'complete_material_payload', 'agent_payload_deletion_ready',
     'finalize_agent_payload_deletions', 'cleanup_expired_agent_payloads', 'list_pending_agent_payload_deletions', 'katedra_payload_objects',
-    'katedra_has_exact_pass', 'guard_material_payload_custody', 'guard_material_payload_delete', 'lock_paid_project',
+    'katedra_has_exact_pass', 'guard_material_payload_custody', 'katedra_payload_upload_in_progress', 'find_orphan_katedra_payload_objects',
+    'katedra_close_stale_pending', 'katedra_billing_owner_ok', 'katedra_revoke_pass', 'katedra_bind_pass_payment',
+    'katedra_pass_purchase_state', 'guard_revoked_katedra_pass', 'lock_paid_project',
     'academic_account_deletion_finalize', 'academic_account_manual_review', 'academic_account_unreconciled_billing'];
 begin
   foreach r in array samo_posluzitelj loop
@@ -184,6 +186,7 @@ update najam set t = (public.claim_katedra_pass_refund('a0000000-0000-4000-8000-
 select public.record_katedra_pass_refund('cs_dup', (select t from najam), 're_smoke1', 'succeeded', null);
 select pg_temp.eq(public.claim_katedra_pass_refund('a0000000-0000-4000-8000-000000000001', 'a1000000-0000-4000-8000-000000000001', 'cs_dup', 'pi_dup', 2990, 'eur') ->> 'refund_id', 're_smoke1', 'povrat: uspjeh je konacan, bez novog povrata');
 select pg_temp.eq(public.read_katedra_pass_refund('cs_dup') ->> 'status', 'succeeded', 'povrat: webhook vidi ishod');
+select pg_temp.eq(public.claim_katedra_pass_refund('b0000000-0000-4000-8000-000000000002', 'ffffffff-0000-4000-8000-000000000009', 'cs_obrisan', 'pi_obrisan', 2990, 'eur') ->> 'status', 'requested', 'povrat: obrisan projekt ne sprjecava povrat');
 select pg_temp.pada($$update public.katedra_pass_refunds set amount = 1$$, '42501', 'povrat: ni service_role ne pise izravno');
 
 -- ---------------------------------------------------------------- 0222: raskid
@@ -257,7 +260,6 @@ select pg_temp.eq((select cleanup from public.list_material_payload_privacy('a00
 select pg_temp.kao('service_role');
 select pg_temp.eq((select count(*)::text from public.agent_payload_deletion_ready(array[(select manifest_id from mat)])), '1', 'materijal: spreman za brisanje');
 select pg_temp.eq((select deleted::text from public.finalize_agent_payload_deletions(array[(select manifest_id from mat)])), '0', 'materijal: potvrda bez stvarnog brisanja ne prolazi');
-select pg_temp.pada($$delete from public.agent_payload_manifests where manifest_id = (select manifest_id from mat)$$, '40901', 'materijal: redak ostaje dok objekt postoji');
 select pg_temp.pada($$update public.agent_payload_manifests set deleted_at = null where manifest_id = (select manifest_id from mat)$$, '40901', 'materijal: povucen se ne otvara');
 reset role;
 select set_config('storage.allow_delete_query', 'true', true);
@@ -277,6 +279,13 @@ select public.finalize_agent_payload_deletions(array[(select manifest_id from ma
 create temp table mat3 on commit drop as select * from public.reserve_material_payload('a0000000-0000-4000-8000-000000000001', 'a1000000-0000-4000-8000-000000000001', null, 'd3000000-0000-4000-8000-000000000003', 'material-storage-v1');
 select pg_temp.eq((select count(*)::text from public.cleanup_expired_agent_payloads(now() + interval '73 hours')), '1', 'materijal: istek');
 select pg_temp.eq((select (content_deleted_at is not null)::text from public.agent_payload_manifests where manifest_id = (select manifest_id from mat3)), 'true', 'materijal: istekli bez objekta je potvrden');
+
+create temp table mat4 on commit drop as select * from public.reserve_material_payload('a0000000-0000-4000-8000-000000000001', 'a1000000-0000-4000-8000-000000000001', null, 'd4000000-0000-4000-8000-000000000004', 'material-storage-v1');
+select public.begin_agent_payload_upload((select manifest_id from mat4), 'body', 'f4000000-0000-4000-8000-000000000004', repeat('d', 64), 3);
+select public.cleanup_expired_agent_payloads(now() + interval '73 hours');
+select pg_temp.eq((select (deleted_at is not null)::text || (content_deleted_at is null)::text from public.agent_payload_manifests where manifest_id = (select manifest_id from mat4)), 'truetrue', 'materijal: istek dok upload traje ne potvrduje brisanje');
+reset role; update public.agent_payload_upload_intents set started_at = now() - interval '16 minutes'; select pg_temp.kao('service_role');
+select public.finalize_agent_payload_deletions(array[(select manifest_id from mat4)]);
 
 -- ---------------------------------------------------------------- 0225: red za brisanje
 -- Istekla (kontekst runa, bez pristanka na materijal), povucena s neuspjelim brisanjem i ziva kopija.
@@ -303,12 +312,154 @@ select pg_temp.kao('service_role');
 select public.finalize_agent_payload_deletions(array['90000000-0000-4000-8000-000000000001', '90000000-0000-4000-8000-000000000002']::uuid[]);
 select pg_temp.eq((select count(*)::text from public.list_pending_agent_payload_deletions()), '0', 'red brisanja: potvrdeno izlazi iz reda');
 select pg_temp.eq((select (deleted_at is null)::text from public.agent_payload_manifests where manifest_id = '90000000-0000-4000-8000-000000000003'), 'true', 'red brisanja: ziva kopija netaknuta');
+-- Datoteke bez zivog retka: stara bez manifesta, zaostala nakon potvrde, svjeza bez manifesta i ziva.
+reset role;
+insert into storage.objects (bucket_id, name, created_at) values
+  ('katedra-temporary-materials', 'siroce/bez-manifesta', now() - interval '10 days'),
+  ('katedra-temporary-materials', 'siroce/svjeze', now() - interval '10 minutes'),
+  ('repair', 'siroce/tudi-bucket', now() - interval '10 days');
+insert into storage.objects (bucket_id, name, created_at) select 'katedra-temporary-materials', storage_path, now() - interval '2 hours' from mat;
+update storage.objects set created_at = now() - interval '3 days' where name in (select put || '.json' from red where n = 3);
+select pg_temp.kao('service_role');
+select pg_temp.eq((select string_agg(object_name, ',' order by object_name) from public.find_orphan_katedra_payload_objects()), (select storage_path || ',siroce/bez-manifesta' from mat), 'sirocad: bez zivog retka da; svjeza, ziva i tudi bucket ne');
+-- Projekt sa zivim materijalom: brisanje prolazi, a datoteka postaje siroce (ne ostaje bez vlasnika).
+reset role;
+insert into public.agent_payload_manifests (manifest_id, user_id, project_id, run_id, material_id, storage_bucket, storage_path, manifest_path, expires_at)
+select '90000000-0000-4000-8000-000000000009', user_id, project_id, run_id, 'agent-result:z:1', storage_bucket, regexp_replace(storage_path, '[^/]+$', 'z.json'), regexp_replace(storage_path, '[^/]+$', 'z.manifest.json'), now() + interval '1 day'
+from public.agent_payload_manifests where manifest_id = '90000000-0000-4000-8000-000000000003';
+insert into storage.objects (bucket_id, name, created_at) select storage_bucket, storage_path, now() - interval '2 hours' from public.agent_payload_manifests where manifest_id = '90000000-0000-4000-8000-000000000009';
+select pg_temp.kao('service_role');
+select pg_temp.eq((select count(*)::text from public.find_orphan_katedra_payload_objects() where object_name like '%/z.json'), '0', 'brisanje projekta: prije je datoteka ziva');
+reset role; savepoint projekt; delete from public.academic_projects where id = 'a1000000-0000-4000-8000-000000000001'; select pg_temp.kao('service_role');
+select pg_temp.eq((select count(*)::text from public.find_orphan_katedra_payload_objects() where object_name like '%/z.json'), '1', 'brisanje projekta: prolazi, datoteka ide u ciscenje');
+reset role; rollback to savepoint projekt;
+delete from storage.objects where name like 'siroce/%' or name like '%/z.json' or name in (select storage_path from mat);
+
 reset role; delete from storage.objects where name in (select put || '.json' from red); select pg_temp.kao('service_role');
+
+-- ---------------------------------------------------------------- 0219, 0220, 0226: brisanje projekta i poravnanje
+reset role;
+insert into auth.users (id, email, is_anonymous) values ('e0000000-0000-4000-8000-000000000005', 'smoke-e@example.test', false);
+select pg_temp.kao('service_role');
+do $$
+declare p uuid; s text; v_potroseno bigint := 0; v_dodijeljeno int := 0; e constant uuid := 'e0000000-0000-4000-8000-000000000005';
+begin
+  for i in 1..30 loop
+    -- Svaki drugi krug isti id projekta: ni ponovno stvaranje istog id-a ne smije dati novi starter.
+    p := case when i % 2 = 0 then 'e9000000-0000-4000-8000-000000000009'::uuid else gen_random_uuid() end;
+    perform set_config('role', 'none', true);
+    insert into public.academic_projects (id, user_id, work_type) values (p, e, 'seminar');
+    perform set_config('role', 'service_role', true);
+    if public.katedra_authorize_project_ai(e, p) ->> 'status' = 'allowed' then
+      v_dodijeljeno := v_dodijeljeno + 1;
+      if public.katedra_reserve_request(e, 'krug-' || i, 5000, p) ->> 'status' = 'reserved' then
+        s := public.katedra_consume(e, p, 'krug-' || i, 5000, 'm', 10, 10) ->> 'status';
+        if s = 'settled' then v_potroseno := v_potroseno + 5000; end if;
+        perform public.katedra_release_request(e, 'krug-' || i);
+      end if;
+    end if;
+    perform set_config('role', 'none', true);
+    delete from public.academic_projects where id = p;
+    update public.katedra_request_reservations set created_at = created_at - interval '2 minutes' where user_id = e;
+    perform set_config('role', 'service_role', true);
+  end loop;
+  perform pg_temp.eq(v_potroseno::text, '15000', 'besplatni AI: 30 krugova stvori i obrisi daje najvise 3 startera');
+  perform pg_temp.eq(v_dodijeljeno::text, '3', 'besplatni AI: broj startera po racunu');
+  perform pg_temp.eq(public.katedra_daily_charge(e)::text, '15000', 'besplatni AI: naplata prezivi brisanje projekta');
+end $$;
+-- Projekt obrisan dok odgovor tece: naplata prolazi; bez rezervacije ne.
+reset role;
+insert into public.academic_projects (id, user_id, work_type) values
+  ('e1000000-0000-4000-8000-000000000001', 'e0000000-0000-4000-8000-000000000005', 'seminar'),
+  ('e2000000-0000-4000-8000-000000000002', 'e0000000-0000-4000-8000-000000000005', 'seminar');
+update public.katedra_wallets set balance = 500000 where user_id = 'e0000000-0000-4000-8000-000000000005';
+select pg_temp.kao('service_role');
+select pg_temp.eq(public.katedra_reserve_request('e0000000-0000-4000-8000-000000000005', 'usred', 5000, 'e2000000-0000-4000-8000-000000000002') ->> 'status', 'reserved', 'usred odgovora: rezervacija');
+reset role; delete from public.academic_projects where id = 'e2000000-0000-4000-8000-000000000002'; select pg_temp.kao('service_role');
+select pg_temp.eq(public.katedra_consume('e0000000-0000-4000-8000-000000000005', 'e2000000-0000-4000-8000-000000000002', 'usred', 3000, 'm', 10, 10) ->> 'status', 'settled', 'usred odgovora: obrisan projekt ne ponistava naplatu');
+select pg_temp.pada($$select public.katedra_consume('e0000000-0000-4000-8000-000000000005', 'e2000000-0000-4000-8000-000000000002', 'bez-rez', 3000, 'm', 10, 10)$$, '42501', 'usred odgovora: bez rezervacije nema naplate');
+select public.katedra_release_request('e0000000-0000-4000-8000-000000000005', 'usred');
+
+-- Poravnanje: Pass od 1000000 na E1.
+reset role;
+insert into public.entitlements (user_id, work_type, slots_total, product_id, order_id, provider, purchase_expires_at, academic_project_id)
+values ('e0000000-0000-4000-8000-000000000005', 'seminarski', 1, 'katedra_pass_seminarski', 'cs_smoke_e1', 'stripe', now() + interval '100 days', 'e1000000-0000-4000-8000-000000000001');
+create function pg_temp.potroseno() returns text language sql as $$ select public.katedra_pass_spent(id)::text from public.entitlements where order_id = 'cs_smoke_e1' $$;
+create function pg_temp.novcanik() returns text language sql as $$ select balance::text from public.katedra_wallets where user_id = 'e0000000-0000-4000-8000-000000000005' $$;
+select pg_temp.kao('service_role');
+select public.katedra_reserve_request('e0000000-0000-4000-8000-000000000005', 'n1', 77000, 'e1000000-0000-4000-8000-000000000001');
+select public.katedra_mark_pending('e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001', 'n1', 77000, 'm');
+select pg_temp.eq(pg_temp.potroseno(), '77000', 'poravnanje: dok se ne zna, vrijedi procjena');
+select pg_temp.eq(public.katedra_consume('e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001', 'n1', 10, 'm', 5, 1) ->> 'status', 'settled', 'poravnanje: stvarna potrosnja stigla');
+select pg_temp.eq(pg_temp.potroseno(), '10', 'poravnanje: vrijedi stvarni iznos');
+select pg_temp.eq(pg_temp.novcanik(), '496990', 'poravnanje: novcanik tereti stvarni iznos jednom');
+select pg_temp.eq(public.katedra_consume('e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001', 'n1', 900, 'm', 5, 1) ->> 'status', 'already_settled', 'poravnanje: dokazana potrosnja se ne mijenja');
+-- Potrosnja nikad ne stigne: nakon 24 sata cetvrtina procjene, ni puna ni nula.
+select public.katedra_reserve_request('e0000000-0000-4000-8000-000000000005', 'n2', 77000, 'e1000000-0000-4000-8000-000000000001');
+select public.katedra_mark_pending('e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001', 'n2', 77000, 'm');
+reset role; select public.katedra_close_stale_pending();
+select pg_temp.eq(pg_temp.potroseno(), '77010', 'poravnanje: svjeza procjena se ne zatvara');
+update public.katedra_billing_attempts set created_at = now() - interval '25 hours' where request_id = 'n2';
+update public.entitlements set created_at = now() - interval '9 days' where order_id = 'cs_smoke_e1';
+update public.katedra_request_reservations set created_at = now() - interval '25 hours' where user_id = 'e0000000-0000-4000-8000-000000000005';
+select pg_temp.kao('service_role');
+select pg_temp.eq(public.katedra_reserve_request('e0000000-0000-4000-8000-000000000005', 'n3', 1, 'e1000000-0000-4000-8000-000000000001') ->> 'spent', '19261', 'poravnanje: sljedeca rezervacija zatvara staru na cetvrtinu');
+select pg_temp.eq(pg_temp.novcanik(), '477740', 'poravnanje: nedokazana potrosnja nije besplatna');
+select pg_temp.eq(public.katedra_consume('e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001', 'n2', 60000, 'm', 5, 1) ->> 'status', 'settled', 'poravnanje: kasna stvarna potrosnja ispravlja');
+select pg_temp.eq(pg_temp.novcanik(), '436990', 'poravnanje: tereti se samo razlika');
+select pg_temp.eq(public.katedra_consume('e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001', 'n2', 60000, 'm', 5, 1) ->> 'status', 'already_settled', 'poravnanje: ispravak samo jednom');
+
+-- ---------------------------------------------------------------- 0227: ponovna kupnja i gasenje
+create function pg_temp.brava(uplata text) returns text language sql as $$
+  select payment_id from public.lock_paid_project('e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001', 'T', 'seminarski', 'seminarski', uplata, now()) $$;
+create function pg_temp.pass_e1(uplata text) returns text language sql as $$
+  insert into public.entitlements (user_id, work_type, slots_total, product_id, order_id, provider, purchase_expires_at, academic_project_id)
+  values ('e0000000-0000-4000-8000-000000000005', 'seminarski', 1, 'katedra_pass_seminarski', uplata, 'stripe', now() + interval '100 days', 'e1000000-0000-4000-8000-000000000001') returning status $$;
+select pg_temp.eq(pg_temp.brava('cs_smoke_e1'), 'cs_smoke_e1', 'ponovna kupnja: prva uplata');
+select pg_temp.eq(public.katedra_pass_purchase_state('e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001') ->> 'status', 'active', 'ponovna kupnja: aktivan');
+select pg_temp.pada($$select pg_temp.brava('cs_smoke_e2')$$, '23514', 'ponovna kupnja: dok Pass vrijedi, druga uplata se odbija');
+reset role; update public.entitlements set purchase_expires_at = now() - interval '1 day' where order_id = 'cs_smoke_e1'; select pg_temp.kao('service_role');
+select pg_temp.eq(public.katedra_pass_purchase_state('e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001') ->> 'status', 'none', 'ponovna kupnja: istekao');
+select pg_temp.eq(pg_temp.brava('cs_smoke_e2'), 'cs_smoke_e2', 'ponovna kupnja: istekao Pass prepusta projekt');
+select pg_temp.pada($$select pg_temp.brava('cs_smoke_e3')$$, '23514', 'ponovna kupnja: dok dodjela traje, treca uplata se odbija');
+select pg_temp.eq(pg_temp.pass_e1('cs_smoke_e2'), 'active', 'ponovna kupnja: novi Pass');
+select pg_temp.pada($$select pg_temp.brava('cs_smoke_e1')$$, '23514', 'ponovna kupnja: ponovljen stari dogadaj ne vraca bravu');
+reset role;
+insert into public.katedra_billing_attempts (request_id, user_id, project_id, model, input_tokens, output_tokens, charged, status)
+values ('n9', 'e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001', 'm', 1, 1, 950000, 'settled');
+select pg_temp.kao('service_role');
+select pg_temp.eq(public.katedra_pass_purchase_state('e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001') ->> 'status', 'spent', 'ponovna kupnja: potrosen');
+select pg_temp.eq(pg_temp.brava('cs_smoke_e4'), 'cs_smoke_e4', 'ponovna kupnja: potrosen Pass prepusta projekt');
+select pg_temp.eq(pg_temp.pass_e1('cs_smoke_e4'), 'active', 'ponovna kupnja: dodatni Pass');
+-- Gasenje: po pi, po cs, ponovljeno, prije dodjele.
+select pg_temp.eq(public.katedra_bind_pass_payment('cs_smoke_e4', 'pi_smoke_e4') ->> 'status', 'bound', 'gasenje: veza oznaka');
+select pg_temp.eq(public.katedra_bind_pass_payment('cs_smoke_e4', 'pi_smoke_e4') ->> 'status', 'bound', 'gasenje: ponovljena veza');
+select pg_temp.pada($$select public.katedra_bind_pass_payment('cs_smoke_e4', 'pi_smoke_drugi')$$, '23505', 'gasenje: veza je nepromjenjiva');
+select pg_temp.eq(public.katedra_revoke_pass(null, 'pi_smoke_e4', 'refund') ->> 'status', 'revoked', 'gasenje: po PaymentIntentu');
+select pg_temp.eq(public.katedra_revoke_pass(null, 'pi_smoke_e4', 'refund') ->> 'status', 'already_revoked', 'gasenje: ponovljeno');
+select pg_temp.eq((select status from public.entitlements where order_id = 'cs_smoke_e2'), 'active', 'gasenje: drugi Pass netaknut');
+select pg_temp.eq(public.katedra_revoke_pass('cs_smoke_e2', null, 'dispute') ->> 'status', 'revoked', 'gasenje: po Checkout sesiji');
+select pg_temp.eq(pg_temp.brava('cs_smoke_e5'), 'cs_smoke_e5', 'ponovna kupnja: vracen Pass prepusta projekt');
+select pg_temp.eq(public.katedra_revoke_pass(null, 'pi_smoke_e5', 'refund') ->> 'status', 'recorded', 'gasenje: povrat prije dodjele se pamti');
+select pg_temp.eq(pg_temp.pass_e1('cs_smoke_e5'), 'active', 'gasenje: veza jos nije poznata');
+select pg_temp.eq(public.katedra_bind_pass_payment('cs_smoke_e5', 'pi_smoke_e5') ->> 'status', 'revoked', 'gasenje: vezanje dovrsava raniji povrat');
+select pg_temp.eq(public.katedra_revoke_pass('cs_smoke_e6', null, 'refund') ->> 'status', 'recorded', 'gasenje: sesija bez Passa');
+select pg_temp.eq(pg_temp.pass_e1('cs_smoke_e6'), 'refunded', 'gasenje: kasna dodjela nastaje ugasena');
+select pg_temp.pada($$select public.katedra_revoke_pass(null, null, 'refund')$$, '22023', 'gasenje: bez oznake');
+select pg_temp.pada($$select public.katedra_revoke_pass('cs_x', null, 'zelja')$$, '22023', 'gasenje: nepoznat razlog');
 
 -- ---------------------------------------------------------------- 0223: brisanje racuna s novim tablicama
 select pg_temp.eq(public.academic_account_deletion_begin('a0000000-0000-4000-8000-000000000001') ->> 'reason', 'manual_review_required', 'brisanje racuna: nerijesen raskid zaustavlja');
 update public.withdrawal_requests set status = 'processed' where user_id = 'a0000000-0000-4000-8000-000000000001';
+reset role;
+insert into public.katedra_request_reservations (request_id, user_id, estimated_charge, status, created_at) values ('smoke-svjeza', 'a0000000-0000-4000-8000-000000000001', 1, 'reserved', now());
+select pg_temp.kao('service_role');
+select pg_temp.eq(public.academic_account_deletion_begin('a0000000-0000-4000-8000-000000000001') ->> 'reason', 'billing_unreconciled', 'brisanje racuna: otvorena rezervacija zaustavlja');
+reset role;
+update public.katedra_request_reservations set created_at = now() - interval '200 days' where request_id = 'smoke-svjeza';
+select pg_temp.kao('service_role');
 select pg_temp.eq(public.academic_account_deletion_begin('a0000000-0000-4000-8000-000000000001') ->> 'status', 'storage_pending', 'brisanje racuna: pocetak');
+select pg_temp.eq((select (prosrc like '%katedra_manuscript_sync%')::text from pg_proc where oid = 'public.academic_account_deletion_finalize(uuid)'::regprocedure), 'true', 'brisanje racuna: 0213 (sinkronizirani rukopis) nije izgubljen');
 select pg_temp.eq(public.academic_account_deletion_finalize('a0000000-0000-4000-8000-000000000001') ->> 'status', 'ready_for_identity_deletion', 'brisanje racuna: dovrseno uz povrat i raskid');
 reset role;
 select pg_temp.eq((select string_agg(source_table, ',' order by source_table) from public.billing_retention_archive where source_table in ('katedra_pass_refunds', 'withdrawal_requests')), 'katedra_pass_refunds,withdrawal_requests', 'brisanje racuna: arhiva povrata i raskida');

@@ -18,7 +18,7 @@ grant usage on schema auth to anon, authenticated, service_role;
 
 create schema storage;
 create table storage.buckets (id text primary key, name text, public boolean, file_size_limit bigint);
-create table storage.objects (id uuid primary key default gen_random_uuid(), bucket_id text, name text, unique (bucket_id, name));
+create table storage.objects (id uuid primary key default gen_random_uuid(), bucket_id text, name text, created_at timestamptz not null default now(), unique (bucket_id, name));
 alter table storage.objects enable row level security;
 create function storage.foldername(name text) returns text[] language sql immutable as
   $$ select (string_to_array(name, '/'))[1:array_length(string_to_array(name, '/'), 1) - 1] $$;
@@ -81,6 +81,7 @@ begin
   return v_balance;
 end $$;
 revoke all on function public.katedra_grant(uuid, bigint, text, numeric) from public, anon, authenticated;
+create table public.katedra_manuscript_sync (user_id uuid, project_key text);
 -- Tablice koje cita arhiva u finalize (0212).
 create table public.manual_orders (id uuid primary key default gen_random_uuid(), user_id uuid);
 create table public.checkout_consents (id uuid primary key default gen_random_uuid(), user_id uuid);
