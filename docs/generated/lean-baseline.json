@@ -1,6 +1,6 @@
 {
   "metrike": {
-    "knipDatoteke": 174,
+    "knipDatoteke": 173,
     "knipExporti": 182,
     "knipTipovi": 339,
     "knipOvisnosti": 7,
@@ -9,7 +9,7 @@
     "jscpdDupliciraniRetci": 3446,
     "jscpdKlonovi": 340
   },
-  "generatedAt": "2026-12-22T03:43:35.132Z",
-  "generatedFromCommit": "988549c2d08ed2c5c4ac927b5ad3c6b1058ff2a8",
+  "generatedAt": "2026-12-22T04:19:52.392Z",
+  "generatedFromCommit": "654605ece62baa680f52002611e47aaf0b4139bf",
   "generator": "npm run lean:report"
 }

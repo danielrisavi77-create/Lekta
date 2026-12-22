@@ -203,18 +203,5 @@
     "lucide": "^1.86.0",
     "motion": "^14.0.0",
     "open-props": "^1.7.23"
-  },
-  "knip": {
-    "entry": [
-      "{index,cli,main}.{js,cjs,mjs,jsx,ts,cts,mts,tsx}",
-      "src/{index,cli,main}.{js,cjs,mjs,jsx,ts,cts,mts,tsx}",
-      "ops/agent-control-plane/function/index.ts"
-    ],
-    "ignoreDependencies": [
-      "jsr",
-      "npm",
-      "postgres",
-      "word-extractor"
-    ]
   }
 }

@@ -8,18 +8,18 @@
  * eval-om cita citationMeta/engineStyleFor pri gradnji mape fakultet -> stil. Bez duplog
  * odrzavanja logike formatiranja.
  */
-import { formatCitation, parseAuthors, SOURCE_TYPE_FIELDS } from '../tools/citation';
+import { formatCitation, SOURCE_TYPE_FIELDS } from '../tools/citation';
 import type { CitationStyle, SourceType } from '../tools/citation';
 import { citationMeta } from './citation-meta';
 import { splitReferences } from './parse-reference';
 import { parseForReview } from './parse-for-review';
 import { compareReferences, resultHint, visibleFields } from './card-model';
 import { WORK_KINDS } from './spec-render';
-import { formatFromSpec, validateCitationSpec, authorsFromOptions, renderTemplate } from './citation-spec';
+import { formatFromSpec, validateCitationSpec } from './citation-spec';
 
 export {
-  formatCitation, parseAuthors, citationMeta, parseForReview, splitReferences,
-  formatFromSpec, validateCitationSpec, authorsFromOptions, renderTemplate,
+  formatCitation, citationMeta, parseForReview, splitReferences,
+  formatFromSpec, validateCitationSpec,
   compareReferences, resultHint, visibleFields, WORK_KINDS,
 };
 

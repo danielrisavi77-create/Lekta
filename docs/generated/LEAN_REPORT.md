@@ -6,7 +6,7 @@ Ratchet: `docs/generated/lean-baseline.json`, gard `tests/lean-ratchet.test.ts` 
 
 | Metrika | Izmjereno | Baseline |
 |---|---:|---:|
-| knip: neiskoristene datoteke | 174 | 174 |
+| knip: neiskoristene datoteke | 173 | 173 |
 | knip: neiskoristeni exporti | 182 | 182 |
 | knip: neiskoristeni tipovi i clanovi | 339 | 339 |
 | knip: neiskoristene ovisnosti (dependencies + devDependencies) | 7 | 7 |
@@ -15,7 +15,7 @@ Ratchet: `docs/generated/lean-baseline.json`, gard `tests/lean-ratchet.test.ts` 
 | jscpd: duplicirani retci | 3446 | 3446 |
 | jscpd: klonovi | 340 | 340 |
 
-Duplicirano: 2.19 % od 157048 redaka (informativno, nije u ratchetu).
+Duplicirano: 2.19 % od 157111 redaka (informativno, nije u ratchetu).
 
 ## Top 10 datoteka po knip nalazima (exporti, tipovi, ovisnosti)
 
