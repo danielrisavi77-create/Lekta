@@ -39,3 +39,7 @@ declare module 'open-props/easings';
 
 // Build-flag (vite/vitest define): dev alati (QA konzola, setup modal) postoje samo kad je true.
 declare const __DEV_TOOLS__: boolean;
+
+// Build-konstanta (samo `vite build`): verzija skupa pravila iz data/generated/profile-rules-server.json.
+// Prazna u dev posluzitelju, nedefinirana u vitestu; citaj je samo iza `typeof` provjere.
+declare const __LEKTA_RULES_VERSION__: string | undefined;
