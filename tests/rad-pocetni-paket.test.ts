@@ -48,7 +48,7 @@ describe('pocetni paket /rad/', () => {
   it('budzet ulaza je tik iznad izmjerenog, pa ga povratak lijenog dijela rusi', () => {
     const cfg = readFileSync(resolve(ROOT, 'vite.config.ts'), 'utf8').replace(/\r\n?/g, '\n');
     const budzet = Number(cfg.match(/^\s*rad: (\d+) \* 1024,$/m)?.[1]) * 1024;
-    const IZMJERENO = 562_000;
+    const IZMJERENO = 531_000;
     const REPAIR_PANEL = 77_366;
     const bundle = (kod: number) => ({ 'rad.js': { type: 'chunk', name: 'rad', isEntry: true, code: 'x'.repeat(kod), imports: [] } });
     expect(checkEntryBudgets(bundle(IZMJERENO), { rad: budzet })).toEqual([]);
