@@ -657,6 +657,10 @@ Redoslijed:
    tajna; i ako ijedna stranica još obećava besplatnu betu.
 5. Objavi paket i kupi jedan popravak.
 
+Ako objava padne nakon koraka 3, odmah vrati besplatnu betu na istom projektu:
+`npx supabase secrets set REPAIR_FREE_MODE=true --project-ref <ref>`. Na stranici je tada još stari paket bez kupnje,
+pa bez te tajne popravak ne može dobiti nitko. Tajnu ukloni ponovno tek kad ponavljaš objavu.
+
 Ako se korak 3 zaboravi, `create-checkout` svaku kupnju odbija s `503 sales_closed`: nitko ne može platiti ono što je
 drugima besplatno. Povratak u betu ide obrnuto: najprije paket bez `checkoutEndpoint`, zatim `REPAIR_FREE_MODE=true`.
 Povratak u betu odmah gasi i prodaju.
