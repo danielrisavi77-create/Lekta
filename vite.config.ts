@@ -8,6 +8,7 @@ import { classificationGuard } from './scripts/security/classification-guard.mjs
 import { substituteCspTokens } from './scripts/lib/csp-headers.mjs';
 import { rewritePublicSeo } from './scripts/site-origin.mjs';
 import { bakedRulesVersion } from './scripts/write-build-info.mjs';
+import { awaitedChunkPreloads } from './src/build/awaited-chunks';
 import { checkEntryBudgets, type BundleLike } from './src/build/bundle-entry-graph';
 
 // Vite dev i preview posluzuju HTML kao 'text/html' bez charseta i oslanjaju se na
@@ -388,6 +389,26 @@ function fontPreload() {
   };
 }
 
+// Podaci koje pocetni graf CEKA na vrhu modula (`await import(...)` u profile-registry, profile-claim i
+// profile-runtime-maps). Vite ih ne vidi kao staticke, pa ih preglednik otkrije tek kad skine i pokrene
+// cijeli `rad`: jos jedan krug mreze prije nego je gumb upotrebljiv. Preload ih trazi odmah, bez ijednog
+// dodatnog bajta. Racun i sentinel: src/build/awaited-chunks.ts, tests/awaited-chunks.test.ts.
+function awaitedPreload() {
+  return {
+    name: 'lekta-awaited-preload',
+    apply: 'build' as const,
+    transformIndexHtml: {
+      order: 'post' as const,
+      handler(html: string, ctx: { bundle?: BundleLike; chunk?: { fileName: string } }) {
+        if (!ctx.bundle || !ctx.chunk) return html;
+        const links = awaitedChunkPreloads(ctx.bundle, ctx.chunk.fileName)
+          .map((f) => `<link rel="modulepreload" crossorigin href="/${f}">`).join('');
+        return links ? html.replace('</head>', links + '</head>') : html;
+      },
+    },
+  };
+}
+
 // Citatni alati po fakultetu (/alati/citati/**, /alati/brojac-kartica.html) NISU Vite ulazi
 // nego build-time IZLAZ generatora u dist/ (SEO: ~178 pred-renderanih stranica, ne stavljaju
 // se kao ulazi da ne zatrpaju dev graf). Posljedica je da ih `npm run dev` sam po sebi ne
@@ -516,7 +537,7 @@ export default defineConfig(({ command }) => {
     input.demo = resolve(__dirname, 'demo.html');
   }
   return {
-    plugins: [htmlCharsetUtf8(), siteOriginHtml(siteOrigin), citationTools(), fixHunspellNanoid(), stripRuntimeDeadProvenance(devTools), stripDevOnlyHtml(devTools), fontPreload(), cspAllowlist(), classificationGuard(devTools, __dirname), bundleSizeGuard(devTools), assertSafeBuild(devTools)],
+    plugins: [htmlCharsetUtf8(), siteOriginHtml(siteOrigin), citationTools(), fixHunspellNanoid(), stripRuntimeDeadProvenance(devTools), stripDevOnlyHtml(devTools), fontPreload(), awaitedPreload(), cspAllowlist(), classificationGuard(devTools, __dirname), bundleSizeGuard(devTools), assertSafeBuild(devTools)],
     // Verzija skupa pravila s kojom build nastaje; klijent je usporedjuje s odgovorom posluzitelja. Dev je
     // ne nosi: lokalno stablo smije biti ispred udaljenog backenda.
     define: { __DEV_TOOLS__: JSON.stringify(devTools), __LEKTA_RULES_VERSION__: JSON.stringify(command === 'build' ? bakedRulesVersion() : '') },
