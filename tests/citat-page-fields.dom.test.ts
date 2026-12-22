@@ -23,13 +23,22 @@ describe('citat.html: polja i podaci', () => {
   beforeEach(() => { $('#c-clear').click(); });
   afterEach(() => { vi.unstubAllGlobals(); });
 
-  it('skriveni DOI ne ostaje u citatu nakon promjene vrste izvora', () => {
-    set('#f-type', 'clanak', 'change');
-    set('#f-authors', 'Ivić, Ivan'); set('#f-title', 'Naslov'); set('#f-doi', '10.1234/abc');
-    expect($('#out').textContent).toContain('10.1234/abc');
-    const hidden = ['knjiga', 'poglavlje', 'mrezni', 'zavrsni', 'propis'].filter((type) => { set('#f-type', type, 'change'); return !shown('doi'); });
-    expect(hidden.length).toBeGreaterThan(0);
-    for (const type of hidden) { set('#f-type', type, 'change'); expect($('#out').textContent, type).not.toContain('10.1234/abc'); }
+  it('skriveni DOI ne ostaje u citatu nakon promjene vrste izvora, ni u jednom stilu', () => {
+    const leaks: string[] = [];
+    let hidden = 0;
+    for (const faculty of [...$('#f-faculty').options].map((o: any) => o.value)) {
+      set('#f-faculty', faculty, 'change');
+      set('#f-type', 'clanak', 'change');
+      set('#f-authors', 'Ivić, Ivan'); set('#f-title', 'Naslov'); set('#f-doi', '10.1234/abc');
+      for (const type of ['knjiga', 'poglavlje', 'mrezni', 'zavrsni', 'propis']) {
+        set('#f-type', type, 'change');
+        if (shown('doi')) continue;
+        hidden++;
+        if ($('#out').textContent.includes('10.1234/abc')) leaks.push(`${faculty} ${type}`);
+      }
+    }
+    expect(hidden).toBeGreaterThan(50);
+    expect(leaks).toEqual([]);
   });
 
   it('novi DOI zamjenjuje sve podatke starog izvora, bez HTML oznaka', async () => {
