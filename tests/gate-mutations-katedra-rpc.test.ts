@@ -59,7 +59,7 @@ const mutanti: Array<[string, string, string, string, string]> = [
   ['tudi projekt kroz rezervaciju', N, "where r.request_id = p_request_id and r.user_id = p_user\n        and (r.project_id = p_project_id or r.project_id is null)\n", 'where true\n', 'usred odgovora: bez rezervacije'],
   ['stvarna potrosnja ne ispravlja procjenu', N, "if existing.status not in ('settled', 'pending_reconciliation') then", 'if true then', 'poravnanje: stvarna potrosnja stigla'],
   ['ispravak tereti dvaput', N, "if existing.status = 'settled' then v_paid := existing.charged; end if;", '', 'poravnanje: tereti se samo razlika'],
-  ['druga uplata preuzima aktivan Pass', P, "or public.katedra_pass_purchase_state(p_user_id, p_project_id) ->> 'status' = 'active' then", 'or false then', 'dok Pass vrijedi, druga uplata'],
+  ['druga uplata preuzima aktivan Pass', P, "or public.katedra_pass_purchase_state(p_user_id, p_project_id) ->> 'status' = 'active' then", 'or false then', 'Pass: druga uplata za isti projekt ne zakljucava'],
   ['druga uplata preuzima bravu usred dodjele', P, "if not exists (\n           select 1 from public.entitlements e\n           where e.provider = 'stripe' and e.user_id = p_user_id and e.order_id = l.payment_id)", 'if false', 'dok dodjela traje'],
   ['stari dogadaj vraca bravu', P, "or exists (select 1 from public.entitlements e where e.provider = 'stripe' and e.order_id = p_payment_id)", '', 'ponovljen stari dogadaj'],
   ['povrat po PaymentIntentu ne nalazi Pass', P, 'where p.session_id = p_session_id or p.payment_intent_id = p_payment_intent_id', 'where false', 'gasenje: po PaymentIntentu'],

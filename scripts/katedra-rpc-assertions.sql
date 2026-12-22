@@ -423,12 +423,14 @@ select pg_temp.eq(public.katedra_pass_purchase_state('e0000000-0000-4000-8000-00
 select pg_temp.eq(pg_temp.brava('cs_smoke_e2'), 'cs_smoke_e2', 'ponovna kupnja: istekao Pass prepusta projekt');
 select pg_temp.pada($$select pg_temp.brava('cs_smoke_e3')$$, '23514', 'ponovna kupnja: dok dodjela traje, treca uplata se odbija');
 select pg_temp.eq(pg_temp.pass_e1('cs_smoke_e2'), 'active', 'ponovna kupnja: novi Pass');
-select pg_temp.pada($$select pg_temp.brava('cs_smoke_e1')$$, '23514', 'ponovna kupnja: ponovljen stari dogadaj ne vraca bravu');
+select pg_temp.pada($$select pg_temp.brava('cs_smoke_e1')$$, '23514', 'ponovna kupnja: stari dogadaj uz aktivan Pass');
 reset role;
 insert into public.katedra_billing_attempts (request_id, user_id, project_id, model, input_tokens, output_tokens, charged, status)
 values ('n9', 'e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001', 'm', 1, 1, 950000, 'settled');
 select pg_temp.kao('service_role');
 select pg_temp.eq(public.katedra_pass_purchase_state('e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001') ->> 'status', 'spent', 'ponovna kupnja: potrosen');
+-- Brava je sad slobodna za NOVU uplatu, ali ne za vec iskoristenu: samo je taj uvjet moze zaustaviti.
+select pg_temp.pada($$select pg_temp.brava('cs_smoke_e1')$$, '23514', 'ponovna kupnja: ponovljen stari dogadaj ne vraca bravu');
 select pg_temp.eq(pg_temp.brava('cs_smoke_e4'), 'cs_smoke_e4', 'ponovna kupnja: potrosen Pass prepusta projekt');
 select pg_temp.eq(pg_temp.pass_e1('cs_smoke_e4'), 'active', 'ponovna kupnja: dodatni Pass');
 -- Gasenje: po pi, po cs, ponovljeno, prije dodjele.
