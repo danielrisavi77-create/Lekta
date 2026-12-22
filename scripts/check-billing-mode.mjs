@@ -69,7 +69,26 @@ export async function readBilling(functions, fetchImpl = fetch) {
   return body.billing ?? null;
 }
 
-export async function main(argv, { fetchImpl = fetch, log = console.log, error = console.error } = {}) {
+const ATTEMPTS = 5;
+const PAUSE_MS = 5_000;
+
+/**
+ * Odmah nakon deploya jos moze odgovoriti stara funkcija ili mreza zakazati, pa se i odgovor bez `billing` i pad
+ * citaju ponovno. Zadnji pokusaj presudjuje: ostane li polje prazno vraca null, ostane li pad, baca.
+ */
+export async function readBillingWithRetry(functions, { fetchImpl = fetch, sleep = (ms) => new Promise((r) => setTimeout(r, ms)) } = {}) {
+  for (let attempt = 1; ; attempt += 1) {
+    try {
+      const billing = await readBilling(functions, fetchImpl);
+      if (billing || attempt >= ATTEMPTS) return billing;
+    } catch (e) {
+      if (attempt >= ATTEMPTS) throw e;
+    }
+    await sleep(PAUSE_MS);
+  }
+}
+
+export async function main(argv, { fetchImpl = fetch, sleep, log = console.log, error = console.error } = {}) {
   const arg = (name) => { const i = argv.indexOf(name); return i < 0 ? '' : String(argv[i + 1] ?? ''); };
   const dist = arg('--dist');
   const functions = arg('--functions');
@@ -79,7 +98,7 @@ export async function main(argv, { fetchImpl = fetch, log = console.log, error =
   }
   try {
     const { shipped, beta } = readDist(dist);
-    const billing = await readBilling(functions, fetchImpl);
+    const billing = await readBillingWithRetry(functions, { fetchImpl, sleep });
     const problems = billingModeProblems({ shipped, billing, beta });
     if (problems.length) {
       for (const p of problems) error(`[billing-mode] NESKLAD: ${p}`);

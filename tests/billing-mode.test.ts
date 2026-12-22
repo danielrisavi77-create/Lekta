@@ -7,7 +7,7 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { billingModeProblems, main } from '../scripts/check-billing-mode.mjs';
+import { billingModeProblems, main, readBillingWithRetry } from '../scripts/check-billing-mode.mjs';
 import { declineReferrerReward, referrerRewardSettlement } from '../supabase/functions/_shared/grant-referrer-reward';
 import { fakeAdmin, writeOp, type FakeCall } from './helpers/fake-supabase';
 import { runReferrerRewardObligation, type ReferrerRewardDb } from '../supabase/functions/process-bonus-outbox/referrer-reward';
@@ -50,6 +50,7 @@ describe('paket i posluzitelj u istom nacinu naplate', () => {
         seen.length = 0;
         return main(args, {
           fetchImpl: (async () => { if (billing === 'pad') throw new Error('nedostupno'); return new Response(JSON.stringify({ service: 'lekta', billing })); }) as typeof fetch,
+          sleep: async () => {},
           log: (l: string) => seen.push(l), error: (l: string) => seen.push(l),
         });
       };
@@ -64,6 +65,27 @@ describe('paket i posluzitelj u istom nacinu naplate', () => {
       expect(seen.join('\n')).toContain('uvjeti.html');
       expect(await run(paid, [])).toBe(2);
     } finally { rmSync(dist, { recursive: true, force: true }); }
+  });
+
+  it.each([
+    ['stari health pa novi', [null, null, paid], paid, 3],
+    ['pad pa novi', ['pad', paid], paid, 2],
+    ['odmah novi', [free, paid], free, 1],
+    ['stari health do kraja', [null], null, 5],
+    ['pad do kraja', ['pad'], 'pad', 5],
+  ])('ponavlja citanje nakon deploya: %s', async (_name, answers, expected, reads) => {
+    let calls = 0;
+    const pauses: number[] = [];
+    const fetchImpl = (async () => {
+      const billing = answers[Math.min(calls, answers.length - 1)];
+      calls += 1;
+      if (billing === 'pad') throw new Error('nedostupno');
+      return new Response(JSON.stringify({ service: 'lekta', ...(billing ? { billing } : {}) }));
+    }) as typeof fetch;
+    const got = readBillingWithRetry('https://f.test/functions/v1', { fetchImpl, sleep: async (ms: number) => { pauses.push(ms); } });
+    if (expected === 'pad') await expect(got).rejects.toThrow('nedostupno'); else expect(await got).toEqual(expected);
+    expect(calls).toBe(reads);
+    expect(pauses).toEqual(Array(reads - 1).fill(5_000));
   });
 
   it.each([
