@@ -29,7 +29,7 @@ node probe.mjs        # opcionalno: vizualna kontrola prije pune snimke
 node capture.mjs      # ~18 min: 1560 PNG-ova u frames/
 node encode.mjs       # zvuk + 6 video datoteka + poster (VP9 je spor, par min)
 
-# pa kopiraj demo-*.{webm,mp4} + demo-poster.jpg u ../../public/assets/
+# pa kopiraj demo-*.{webm,mp4} + demo-poster-<sha8>.webp u ../../public/assets/
 ```
 
 Izlazi (`frames/`, `*.webm`, `*.mp4`, `*.wav`, `*.png`) se NE commitaju (vidi
@@ -45,5 +45,5 @@ Gotov video ide u `public/assets/`.
   (encode.mjs ga preskace generirati ako vec postoji). Za provjeru: spektrogram
   `ffmpeg -i ambient.wav -lavfi showspectrumpic=s=900x420:legend=1 spectro.png`.
 - **Kvalitete / kompresija**: `Q` polje u `encode.mjs` (rezolucije + CRF). Player u
-  `src/ui/korektorski.ts` (`Q_MAP`) i `index.html` (`data-q` gumbi) moraju pratiti
+  `src/routes/learn-more/demo-video.ts` (`Q_MAP`) i `saznaj-vise/index.html` (`data-q` gumbi) moraju pratiti
   iste nazive kvaliteta.

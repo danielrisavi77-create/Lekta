@@ -3013,7 +3013,7 @@
     },
     {
       "unitId": "btho",
-      "facultyLabel": "Biotehnicki odjel (UNISB)",
+      "facultyLabel": "Biotehnički odjel (UNISB)",
       "catalogStatus": "partial",
       "profileCount": 2,
       "profileIds": [
@@ -3272,7 +3272,7 @@
     },
     {
       "unitId": "ebus",
-      "facultyLabel": "Europska poslovna skola Zagreb",
+      "facultyLabel": "Europska poslovna škola Zagreb",
       "catalogStatus": "research",
       "profileCount": 2,
       "profileIds": [
@@ -10269,7 +10269,7 @@
     },
     {
       "unitId": "fgag",
-      "facultyLabel": "Fakultet gradevinarstva, arhitekture i geodezije u Splitu",
+      "facultyLabel": "Fakultet građevinarstva, arhitekture i geodezije u Splitu",
       "catalogStatus": "partial",
       "profileCount": 3,
       "profileIds": [
@@ -12373,7 +12373,7 @@
     },
     {
       "unitId": "forenzika",
-      "facultyLabel": "Fakultet za forenzicke znanosti",
+      "facultyLabel": "Fakultet za forenzičke znanosti",
       "catalogStatus": "partial",
       "profileCount": 1,
       "profileIds": [
@@ -14096,7 +14096,7 @@
     },
     {
       "unitId": "ftrr",
-      "facultyLabel": "Fakultet turizma i ruralnog razvoja u Pozegi",
+      "facultyLabel": "Fakultet turizma i ruralnog razvoja u Požegi",
       "catalogStatus": "partial",
       "profileCount": 3,
       "profileIds": [
@@ -15400,7 +15400,7 @@
     },
     {
       "unitId": "grafos",
-      "facultyLabel": "Gradevinski i arhitektonski fakultet Osijek",
+      "facultyLabel": "Građevinski i arhitektonski fakultet Osijek",
       "catalogStatus": "partial",
       "profileCount": 2,
       "profileIds": [
@@ -16689,7 +16689,7 @@
     },
     {
       "unitId": "kbfdj",
-      "facultyLabel": "Katolicki bogoslovni fakultet u Djakovu",
+      "facultyLabel": "Katolički bogoslovni fakultet u Đakovu",
       "catalogStatus": "partial",
       "profileCount": 1,
       "profileIds": [
@@ -17359,7 +17359,7 @@
     },
     {
       "unitId": "kifos",
-      "facultyLabel": "Kinezioloski fakultet Osijek",
+      "facultyLabel": "Kineziološki fakultet Osijek",
       "catalogStatus": "partial",
       "profileCount": 2,
       "profileIds": [
@@ -21076,7 +21076,7 @@
     },
     {
       "unitId": "oss",
-      "facultyLabel": "Sveucilisni odjel za strucne studije (Split)",
+      "facultyLabel": "Sveučilišni odjel za stručne studije (Split)",
       "catalogStatus": "partial",
       "profileCount": 3,
       "profileIds": [
@@ -22841,7 +22841,7 @@
     },
     {
       "unitId": "pmfst",
-      "facultyLabel": "Prirodoslovno-matematicki fakultet u Splitu",
+      "facultyLabel": "Prirodoslovno-matematički fakultet u Splitu",
       "catalogStatus": "partial",
       "profileCount": 2,
       "profileIds": [
@@ -26055,7 +26055,7 @@
     },
     {
       "unitId": "simet",
-      "facultyLabel": "Metalurski fakultet",
+      "facultyLabel": "Metalurški fakultet",
       "catalogStatus": "partial",
       "profileCount": 1,
       "profileIds": [
@@ -26157,7 +26157,7 @@
     },
     {
       "unitId": "sois-ft",
-      "facultyLabel": "Sveuciliste obrane i sigurnosti \"Dr. Franjo Tudjman\"",
+      "facultyLabel": "Sveučilište obrane i sigurnosti \"Dr. Franjo Tuđman\"",
       "catalogStatus": "partial",
       "profileCount": 5,
       "profileIds": [
@@ -26759,7 +26759,7 @@
     },
     {
       "unitId": "teho",
-      "facultyLabel": "Tehnicki odjel (UNISB)",
+      "facultyLabel": "Tehnički odjel (UNISB)",
       "catalogStatus": "partial",
       "profileCount": 2,
       "profileIds": [
@@ -26922,7 +26922,7 @@
     },
     {
       "unitId": "tfpu",
-      "facultyLabel": "Tehnicki fakultet u Puli",
+      "facultyLabel": "Tehnički fakultet u Puli",
       "catalogStatus": "partial",
       "profileCount": 2,
       "profileIds": [
@@ -28113,7 +28113,7 @@
     },
     {
       "unitId": "umas",
-      "facultyLabel": "Umjetnicka akademija u Splitu",
+      "facultyLabel": "Umjetnička akademija u Splitu",
       "catalogStatus": "partial",
       "profileCount": 2,
       "profileIds": [
