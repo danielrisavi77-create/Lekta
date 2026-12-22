@@ -272,10 +272,10 @@ test('Z32: fakultet potvrdjen na / (?unit=fer, bez studija) stize na /rad/ potvr
   const zapis = await page.evaluate(() => JSON.parse(localStorage.getItem('lekta.intake.v1') ?? 'null'));
   expect(zapis.potvrda).toMatchObject({ unit: 'fer', program: null, sesija });
   // Kartica profila na /rad/ nosi potvrdjeni FER. Ovaj dokument detekcija ne prepoznaje, pa
-  // kartica istinito trazi samo STUDIJ (nije ga prepoznala), ne fakultet.
+  // kartica istinito trazi samo STUDIJ (nije ga prepoznala), ne fakultet, i kaze da vrstu rada pretpostavlja.
   await expect(page.locator('#analyzeProfile .ap-ustanova')).toHaveText('Fakultet elektrotehnike i računarstva', { timeout: 30_000 });
   await expect(page.locator('#unitSelect')).toHaveValue('fer');
-  await expect(page.locator('#analyzeProfile .ap-upozorenje')).toHaveText(/^Nisam prepoznao studij/);
+  await expect(page.locator('#analyzeProfile .ap-upozorenje')).toHaveText([/^Nisam prepoznao studij/, /^Vrsta rada nije pronađena u dokumentu\./]);
   await expect(page.locator('#detectBadge')).not.toContainText('Prepoznato iz dokumenta');
 });
 
