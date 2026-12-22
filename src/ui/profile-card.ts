@@ -34,8 +34,9 @@ export interface ProfileCardData {
   readonly pravilaNedostupna?: boolean;
 }
 
-export function profileAction(reading: boolean, missingStudy: boolean, conflict: boolean, confirmed: boolean, repeat: boolean): string {
+export function profileAction(reading: boolean, missingStudy: boolean, conflict: boolean, confirmed: boolean, repeat: boolean, missingFaculty = false): string {
   if (reading) return 'Čitam profil…';
+  if (missingFaculty) return 'Odaberi fakultet →';
   if (missingStudy) return 'Odaberi studij →';
   if (conflict) return 'Razriješi odabir →';
   if (!confirmed) return 'Potvrdi profil i provjeri →';

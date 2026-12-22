@@ -12,6 +12,12 @@ export async function potvrdiProfil(page: Page, timeout = 30_000, tipkovnica = f
   if (!(await studij.inputValue()) || (await potvrda.textContent())?.includes('Razriješi odabir')) {
     await klikniBezSkrolUtrke(page, potvrda);
     await expect(studij).toBeVisible();
+    // Bez prepoznatog fakulteta obrazac ne nudi nijedan kao zadan: testni korisnik bira FPZG.
+    const fakultet = page.locator('#unitSelect');
+    if (!(await fakultet.inputValue())) {
+      await page.locator('#institutionSelect').selectOption('unizg');
+      await fakultet.selectOption('fpzg');
+    }
     if (!(await studij.inputValue())) {
       const odabir = await studij.locator('option[value]:not([value=""])').evaluateAll((options) => {
         const values = options.map((el) => (el as HTMLOptionElement).value);
