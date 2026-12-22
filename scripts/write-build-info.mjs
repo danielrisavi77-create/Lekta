@@ -8,7 +8,8 @@
 // Razlika "javno naspram master" se tako vidjela samo usporedbom ponasanja u pregledniku.
 //
 // Datoteka je javna i nosi samo sha commita, vrijeme i zastavicu ima li build captcha site key
-// (T89, bez samog kljuca); sve je vec javno.
+// (T89, bez samog kljuca) i verziju skupa pravila (sha256, isti koji profile-rules salje u svakom odgovoru);
+// sve je vec javno.
 // `COMMIT_REF` postavlja Netlify; lokalno se cita `git rev-parse HEAD`. Bez ijednog od ta dva izvora
 // skripta PADA, jer `build-info.json` s izmisljenim commitom bi bio gori od nikakvog.
 import { execSync } from 'node:child_process';
@@ -33,13 +34,24 @@ export function resolveCommit(env = process.env, exec = (cmd) => execSync(cmd, {
 }
 
 /**
+ * Verzija skupa pravila iz pecenog artefakta koji nosi `profile-rules`. Klijent je dobiva kroz vite
+ * `define`, a smoke kroz build-info, pa obje strane usporedjuju isti broj s posluziteljem. Artefakt bez
+ * valjane verzije baca: build koji ne zna svoju verziju ne bi mogao otkriti razliku.
+ */
+export function bakedRulesVersion(file = path.join(ROOT, 'data', 'generated', 'profile-rules-server.json')) {
+  const v = JSON.parse(fs.readFileSync(file, 'utf8'))?.datasetVersion;
+  if (!/^[0-9a-f]{64}$/.test(String(v ?? ''))) throw new Error('build-info: profile-rules-server.json nema valjan datasetVersion');
+  return v;
+}
+
+/**
  * `captchaSiteKey` (T89): je li build dobio VITE_TURNSTILE_SITE_KEY. Samo da ili ne, nikad kljuc.
  * Prije ukljucivanja captche na Supabase Authu `curl .../build-info.json` mora pokazati `true`,
  * inace deployani build ne salje token i prijave pucaju (docs/deploy/AUTH_CAPTCHA.md).
  */
-export function buildInfo(commit, now = new Date(), env = process.env) {
+export function buildInfo(commit, now = new Date(), env = process.env, rules = bakedRulesVersion()) {
   if (!commit || !SHA.test(commit)) throw new Error('build-info: commit nije 40-znamenkasti sha (nema COMMIT_REF ni gita)');
-  return { commit, builtAt: now.toISOString(), captchaSiteKey: String(env.VITE_TURNSTILE_SITE_KEY ?? '').trim() !== '' };
+  return { commit, builtAt: now.toISOString(), rulesVersion: rules, captchaSiteKey: String(env.VITE_TURNSTILE_SITE_KEY ?? '').trim() !== '' };
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {

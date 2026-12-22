@@ -11,6 +11,11 @@
  *      objave vraca funkcije na commit zivog klijenta (release-edge-rollback). Pokrece samo vlasnik;
  *   4. produkcijski build trazi tvrdi dokaz izdanja; migracije (`supabase db push`) workflow primjenjuje
  *      SAMO na staging (odluka vlasnika 2026-10-08), poslije builda i prije provjere migracija i Edgea.
+ *      Tvrdi dokaz vrijedi samo ako se dist koji se ucitava doista provjerava: build je cijeli lanac (bez
+ *      `--skip-verify`), bez zaobilaska pada, a upload ne gradi ponovno (`--no-build`). Netlify za takav
+ *      upload sam postavi oznaku konteksta `deploy-preview`, jer nije `--prod`; ona je naljepnica, a
+ *      `[context.*]` iz netlify.toml vrijedi samo kad gradi Netlify, sto ovdje nije slucaj;
+ *   5. zadani popis funkcija nosi sve obvezne, a deploy ne dira `verify_jwt` (dolazi iz config.toml).
  *      Prije db push Katedrine verzije samo u bazi dobivaju privremeni placeholder
  *      (scripts/release-staging-history.mjs). Produkcijske migracije ostaju vlasnikov rucni korak.
  *
@@ -20,9 +25,11 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'yaml';
 
+import { CONTRACT_FUNCTIONS, RULES_FUNCTION } from '../../scripts/release-inputs.mjs';
+
 export const RELEASE_WORKFLOW_PATH = join(import.meta.dirname, '..', '..', '.github', 'workflows', 'release.yml');
 
-interface Step { name?: string; id?: string; if?: string; run?: string; uses?: string; env?: Record<string, unknown> }
+interface Step { name?: string; id?: string; if?: string; run?: string; uses?: string; env?: Record<string, unknown>; 'continue-on-error'?: unknown }
 interface Job { needs?: string | string[]; if?: string; environment?: string | { name?: string }; steps?: Step[] }
 interface Workflow { on?: unknown; jobs?: Record<string, Job> }
 
@@ -45,6 +52,9 @@ const DB_PUSH = /\bsupabase\s+db\s+push\b/;
 const ROLLBACK = /\bnode scripts\/release-edge-rollback\.mjs\b/;
 const ROLLBACK_IF = "(failure() || cancelled()) && steps.edge.outcome != 'skipped' && steps.objava.outcome != 'success'";
 const HISTORY = /\bnode scripts\/release-staging-history\.mjs\b/;
+
+const BUILD_RUN = 'node scripts/build-production.mjs';
+const EDGE_RUN = 'npx supabase functions deploy $RELEASE_FUNCTIONS --project-ref "$PROJECT_REF" --use-api';
 
 function envName(job: Job): string | undefined {
   return typeof job.environment === 'string' ? job.environment : job.environment?.name;
@@ -84,6 +94,14 @@ function jobProblems(name: string, job: Job | undefined, expectedEnv: string): s
     || steps[at('edge')]?.id !== 'edge' || steps[at('objava')]?.id !== 'objava') {
     out.push(`job ${name} nema povrat Edge funkcija nakon pada (id edge i objava, uvjet ${ROLLBACK_IF})`);
   }
+  const build = steps[at('build')];
+  if (build && (build.run?.trim() !== BUILD_RUN || build.if !== undefined || build['continue-on-error'] !== undefined)) {
+    out.push(`job ${name}: build nije cijeli lanac s provjerom dist/ (${BUILD_RUN}, bez uvjeta i continue-on-error)`);
+  }
+  const upload = runs[at('upload')];
+  if (upload !== undefined && !/ deploy --dir dist --no-build /.test(upload)) out.push(`job ${name}: upload ne salje provjereni dist (--dir dist --no-build)`);
+  const edge = runs[at('edge')];
+  if (edge !== undefined && edge.trim() !== EDGE_RUN) out.push(`job ${name}: deploy funkcija nije "${EDGE_RUN}"`);
   runs.forEach((r) => { if (FORBIDDEN_RUN.test(r)) out.push(`job ${name} mijenja bazu ili tajne: "${r.trim()}"`); });
   const pushes = runs.map((r, i) => (DB_PUSH.test(r) ? i : -1)).filter((i) => i >= 0);
   if (name !== 'staging') {
@@ -113,6 +131,11 @@ export function releaseWorkflowProblems(text: string = readFileSync(RELEASE_WORK
   const out: string[] = [];
   const on = triggers(wf.on);
   if (on.length !== 1 || on[0] !== 'workflow_dispatch') out.push(`okidaci nisu samo workflow_dispatch: ${on.join(', ')}`);
+  const inputs = (wf.on as { workflow_dispatch?: { inputs?: Record<string, { default?: string }> } } | undefined)?.workflow_dispatch?.inputs;
+  const defaults = (inputs?.functions?.default ?? '').split(/\s+/);
+  const missing = [...CONTRACT_FUNCTIONS, RULES_FUNCTION].filter((fn) => !defaults.includes(fn));
+  if (missing.length > 0) out.push(`zadani popis funkcija ne nosi: ${missing.join(', ')}`);
+  if (/LEKTA_PROOF_MAX_AGE_DAYS/.test(text)) out.push('workflow mijenja dopustenu starost dokaza izdanja');
   const jobs = wf.jobs ?? {};
   const extra = Object.keys(jobs).filter((j) => j !== 'staging' && j !== 'production');
   if (extra.length > 0) out.push(`neocekivani jobovi: ${extra.join(', ')}`);

@@ -7,6 +7,7 @@ import { resolveDevTools } from './scripts/dev-console.mjs';
 import { classificationGuard } from './scripts/security/classification-guard.mjs';
 import { substituteCspTokens } from './scripts/lib/csp-headers.mjs';
 import { rewritePublicSeo } from './scripts/site-origin.mjs';
+import { bakedRulesVersion } from './scripts/write-build-info.mjs';
 import { checkEntryBudgets, type BundleLike } from './src/build/bundle-entry-graph';
 
 // Vite dev i preview posluzuju HTML kao 'text/html' bez charseta i oslanjaju se na
@@ -514,7 +515,9 @@ export default defineConfig(({ command }) => {
   }
   return {
     plugins: [htmlCharsetUtf8(), siteOriginHtml(siteOrigin), citationTools(), fixHunspellNanoid(), stripRuntimeDeadProvenance(devTools), stripDevOnlyHtml(devTools), fontPreload(), cspAllowlist(), classificationGuard(devTools, __dirname), bundleSizeGuard(devTools), assertSafeBuild(devTools)],
-    define: { __DEV_TOOLS__: JSON.stringify(devTools) },
+    // Verzija skupa pravila s kojom build nastaje; klijent je usporedjuje s odgovorom posluzitelja. Dev je
+    // ne nosi: lokalno stablo smije biti ispred udaljenog backenda.
+    define: { __DEV_TOOLS__: JSON.stringify(devTools), __LEKTA_RULES_VERSION__: JSON.stringify(command === 'build' ? bakedRulesVersion() : '') },
     // hunspell-asm se ne pre-bundla u dev-u da fixHunspellNanoid transform (Vite plugin) stigne do
     // njega; inace bi ga esbuild optimizer pre-bundlao mimo plugina i nanoid poziv bi pao u dev-u.
     optimizeDeps: { exclude: ['hunspell-asm'] },
