@@ -2,7 +2,7 @@
  * Closed-loop-lite provjera submission-metadata-fixer-a (Batch 6, zadnji fixer).
  *
  * Arhitektonski poseban slucaj: result.details.crossFileSubmissionConsistency racuna SAMO
- * src/ui/app.ts (buildCrossFileSubmissionConsistency, UI sloj lijeno pozvan iz "Moji popravci"
+ * src/submission/cross-file-input.ts (buildCrossFileSubmissionConsistency, UI sloj lijeno pozvan iz "Moji popravci"
  * toka), NIKAD src/analysis/analyze-docx.ts - pa analyzeFixture(file,{profileId}) preko golden-entry.ts
  * ovo nikad ne populira, neovisno o profilu. Isto ogranicenje kao legal-footnote-repair-fixer u
  * repair-closed-loop-citations.test.ts: rucno konstruiramo "before" nalaz (isti oblik kao

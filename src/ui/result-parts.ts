@@ -14,11 +14,11 @@ import { DEMO_VARIANTS, demoResult } from './demo-results';
 import { createLanguagePanels } from './results/language-panels';
 import { buildSourceCheckHtml } from './source-check-view';
 import { buildTeaser, redactParagraphQuotes } from '../report/report';
-import { procedureStatus, submissionGateHtml } from './submission-gate-view';
+import { createSubmissionReadiness } from './submission-readiness';
+import { buildCrossFileSubmissionConsistency } from '../submission/cross-file-input';
 import { buildStandaloneReport } from './standalone-report';
 import { repairedReportLabel, showRepairedReport } from './repaired-report';
 import { renderDeadlineReminderToggleIfAvailable } from './deadline-reminder-toggle';
-import { addFpzgProcedure } from '../submission/fpzg-procedure';
 import { renderRepairPanel, advancedFormFor, DEEP_TOGGLE_HTML, DEEP_CAPABLE, buildRepairItemList, buildRepairPanelHandle } from './repair-panel';
 import { serverRepairRequest } from './server-repair-request';
 import { bindRepairWorkflow } from './repair-workflow-binding';
@@ -61,11 +61,10 @@ export const resultParts = {
   DEMO_VARIANTS, demoResult,
   buildSourceCheckHtml,
   buildTeaser, redactParagraphQuotes,
-  procedureStatus, submissionGateHtml,
+  createSubmissionReadiness, buildCrossFileSubmissionConsistency,
   buildStandaloneReport,
   repairedReportLabel, showRepairedReport,
   renderDeadlineReminderToggleIfAvailable,
-  addFpzgProcedure,
   renderRepairPanel, advancedFormFor, DEEP_TOGGLE_HTML, DEEP_CAPABLE, buildRepairItemList, buildRepairPanelHandle,
   serverRepairRequest,
   bindRepairWorkflow,
