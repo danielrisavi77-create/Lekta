@@ -84,6 +84,9 @@ export function isPlaceYear(text: string): boolean {
   return words <= 7 && /^\s*\p{Lu}[^\d]*(?:\d{1,2}\.\s*[^\d]*)?(?:19|20)\d{2}\.?(?:\s*godin[ae]\.?)?\s*$/u.test(text) && (words <= 3 || text.includes(','));
 }
 
+/** Datum bez mjesta na dnu naslovnice: "2026.", "rujan 2026.", "Akademska godina 2025./2026.". */
+const isDateLine = (text: string): boolean => /^\s*(?:\p{L}+\.?\s+){0,2}(?:19|20)\d{2}(?:\.?\s*\/\s*(?:\d{2}|\d{4}))?\.?\s*$/u.test(text);
+
 /** Redak koji navodi ustanovu, vrstu rada, mentora ili studenta. */
 export function isCoverLine(p: FrontParagraph): boolean {
   if (!p.text || p.text.trim().split(/\s+/).length > 14 || /[.!?]\s*$/.test(p.text) && !/:/.test(p.text)) return false;
@@ -118,9 +121,13 @@ function coverEvidence(page: readonly FrontParagraph[]): { last: number; placeYe
 
 const isTitleLike = (p: FrontParagraph): boolean => p.headingLevel != null && !!p.text && !PRELIMINARY.test(sectionName(p.text));
 
-/** Redni broj na pocetku naslova ("2. Razrada", "II. Razrada"); bez njega 0. */
+/** Podnaslov naslova `title`: dublja razina bez broja. Numerirani su potpoglavlje. */
+const isSubtitle = (p: FrontParagraph, title: FrontParagraph): boolean =>
+  (p.headingLevel ?? 0) > (title.headingLevel ?? 0) && p.numbered !== true && !/^\s*\d/.test(p.text);
+
+/** Redni broj na pocetku naslova ("2. Razrada", "2 Razrada", "II. Razrada"); bez njega 0. */
 function ordinal(text: string): number {
-  const m = text.match(/^\s*(?:(\d+)|([IVX]+))\.\s/);
+  const m = text.match(/^\s*(?:(\d+)\.?|([IVX]+)\.)\s/);
   return m ? (m[1] ? Number(m[1]) : ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'].indexOf(m[2])) : 0;
 }
 
@@ -137,10 +144,13 @@ function isLoneTitle(paragraphs: readonly FrontParagraph[], mark: number, end: n
   if (!following) return pageEnd >= 0;
   const number = ordinal(following.text);
   if (number > 1 && number === ordinal(paragraphs[mark].text) + 1 || /^\s*\d+\.\d/.test(following.text)) return false;
+  const covered = coverEvidence(paragraphs.slice(0, mark)).last >= 0 || coverEvidence(own).last >= 0;
+  // Dva automatski numerirana naslova iste razine bez retka naslovnice dva su poglavlja.
+  if (!covered && paragraphs[mark].numbered && following.numbered && following.headingLevel === paragraphs[mark].headingLevel) return false;
   if (pageEnd >= 0) return true;
   const deeper = (following.headingLevel ?? 0) > (paragraphs[mark].headingLevel ?? 0);
   if (deeper && !INTRO.has(sectionName(following.text)) && number !== 1) return false;
-  return coverEvidence(paragraphs.slice(0, mark)).last >= 0 || coverEvidence(own).last >= 0;
+  return covered;
 }
 
 interface FrontZones { start: number; uncertain: Set<number>; ambiguous: boolean; firstPageEnd: number }
@@ -163,13 +173,13 @@ function frontZones(paragraphs: readonly FrontParagraph[]): FrontZones {
    * Iza zadnje recenice na stranici naslova stoji redak naslovnice (mjesto, godina, mentor): to je naslovnica,
    * koliko god recenica imala. Ispod njega smije biti i redak za potpis.
    */
-  const closedByCoverLine = (heading: number): boolean => {
+  const closedByCoverLine = (heading: number, to = n): boolean => {
     let closed = false;
-    for (let i = heading + 1; i < n && !paragraphs[i].pageStart && !endsPage(paragraphs[i - 1]); i++) {
+    for (let i = heading + 1; i < to && !paragraphs[i].pageStart && !endsPage(paragraphs[i - 1]); i++) {
       const p = paragraphs[i];
       if (startKind(p) !== null) break;
       if (p.headingLevel != null || isProse(p)) closed = false;
-      else if (isPlaceYear(p.text) || isCoverLine(p) || /^\p{Lu}[\p{L} -]{2,30}$/u.test(p.text.trim())) closed = true;
+      else if (isPlaceYear(p.text) || isCoverLine(p) || /^\p{Lu}[\p{L} -]{2,30}$/u.test(p.text.trim()) || isDateLine(p.text)) closed = true;
     }
     return closed;
   };
@@ -208,11 +218,38 @@ function frontZones(paragraphs: readonly FrontParagraph[]): FrontZones {
     doubt(from, prose < 0 ? to : prose);
     return prose < 0 ? -1 : firstChapter(prose, to, true, body);
   };
+  let ambiguous = false;
+  let end = 0;
+  /**
+   * Iza naslovnice moze stajati jos naslovnih stranica s numeriranim naslovom: ponovljena (isti naslov) ili
+   * engleska (zatvara je redak naslovnice, bez teksta i drugog naslova). Njihov naslov nije pocetak rada.
+   */
+  const skipTitlePages = (from: number): number => {
+    let at = from;
+    while (at >= 0 && startKind(paragraphs[at]) === 'chapter' && !INTRO.has(sectionName(paragraphs[at].text))) {
+      const title = paragraphs[at];
+      let stop = at + 1;
+      while (stop < n && !(isTitleLike(paragraphs[stop]) && !isSubtitle(paragraphs[stop], title)) && !paragraphs[stop].pageStart && !endsPage(paragraphs[stop - 1])) stop++;
+      if (stop === n && !endsPage(paragraphs[n - 1])) break;
+      const own = paragraphs.slice(at + 1, stop);
+      const prose = own.filter((p) => isProse(p) && !isSubmission(p.text));
+      const short = prose.length < MAX_COVER_PROSE && prose.reduce((sum, p) => sum + wordCount(p.text), 0) <= MAX_COVER_WORDS;
+      const repeated = paragraphs.slice(0, at).some((p, i) => (i < front.length || isTitleLike(p)) && normalize(p.text) === normalize(title.text));
+      const closed = closedByCoverLine(at, stop);
+      const bounded = stop === n || paragraphs[stop].pageStart || endsPage(paragraphs[stop - 1]);
+      // Bez prijeloma stranice: iza numeriranog naslova bez teksta brojanje prestaje ili pocinje ispocetka, pa to nije bilo poglavlje.
+      const restarts = !prose.length && stop < n && (startKind(paragraphs[stop]) !== 'chapter' || INTRO.has(sectionName(paragraphs[stop].text)) || ordinal(paragraphs[stop].text) === 1);
+      const foreign = closed && (bounded ? !prose.length || (short && coverEvidence(own).placeYear >= 0) : restarts);
+      if (!foreign && !(repeated && (closed || short))) break;
+      doubt(at, stop);
+      if (ambiguous) end = stop;
+      at = next(stop, (p) => startKind(p) !== null);
+    }
+    return at;
+  };
   const result = (start: number, ambiguous = false, firstPageEnd = front.length): FrontZones => ({ start, uncertain, ambiguous, firstPageEnd });
 
   let mark = next(0, (p) => startKind(p) !== null);
-  let ambiguous = false;
-  let end = 0;
   const markKind = mark < 0 ? null : startKind(paragraphs[mark]);
   if (mark >= 0 && mark < front.length) {
     // "Sadrzaj" ispred naslovnice ili naslov rada nalik poglavlju ("1. svjetski rat"): oznaka je okruzena naslovnicom.
@@ -233,7 +270,12 @@ function frontZones(paragraphs: readonly FrontParagraph[]): FrontZones {
     } else {
       ambiguous = front.confident && after.placeYear >= 0 && before.last >= 0;
       if (!ambiguous && !titled && !INTRO.has(sectionName(paragraphs[mark].text))) {
-        const heading = next(mark + 1, isTitleLike, end);
+        // Podnaslov na naslovnici koju zatvara njezin redak ("Zagreb") ne prekida naslovnicu.
+        // Bez prijeloma stranice redak naslovnice mora stajati ispred prve recenice.
+        const prose = next(mark + 1, isProse, end);
+        const closed = before.last >= 0 && (front.confident || prose < 0 ? closedByCoverLine(mark)
+          : next(mark + 1, (p) => p.headingLevel == null && !isProse(p) && (isPlaceYear(p.text) || isCoverLine(p)), prose) >= 0);
+        const heading = next(mark + 1, (p) => isTitleLike(p) && !(closed && isSubtitle(p, paragraphs[mark])), end);
         if (heading >= 0) end = heading;
         const pageEnd = front.confident && end === front.length ? end : -1;
         ambiguous = isLoneTitle(paragraphs, mark, end, pageEnd, pageEnd >= 0 && before.last >= 0 && closedByCoverLine(mark));
@@ -241,9 +283,9 @@ function frontZones(paragraphs: readonly FrontParagraph[]): FrontZones {
     }
     if (ambiguous) {
       doubt(0, end);
-      mark = next(end, (p) => (markKind === 'section' && after.last < 0 ? startKind(p) === 'chapter' : startKind(p) !== null));
+      mark = skipTitlePages(next(end, (p) => (markKind === 'section' && after.last < 0 ? startKind(p) === 'chapter' : startKind(p) !== null)));
     }
-  }
+  } else if (front.confident && coverEvidence(front).last >= 0) mark = skipTitlePages(mark);
   const firstPageEnd = Math.min(front.length, mark < 0 ? n : mark);
   let position = firstPageEnd;
   const whole = front.confident && firstPageEnd === front.length;

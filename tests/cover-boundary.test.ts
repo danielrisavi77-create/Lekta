@@ -38,7 +38,7 @@ function stylesFor(brk: Break, fromStyle: boolean): string {
     + `<w:pPr>${brk === 'before-style' ? '<w:pageBreakBefore/>' : ''}${fromStyle ? JC : ''}</w:pPr><w:rPr><w:sz w:val="36"/></w:rPr></w:style></w:styles>`;
 }
 
-interface Para { text: string; heading?: boolean; center?: boolean; numbered?: boolean }
+interface Para { text: string; heading?: boolean; center?: boolean; numbered?: boolean; level2?: boolean }
 
 /** Slaze stranice u odlomke; `brk` odvaja svaku stranicu od prethodne. */
 function build(pages: Para[][], brk: Break, trace: boolean, fromStyle: boolean): DocSpec {
@@ -48,7 +48,7 @@ function build(pages: Para[][], brk: Break, trace: boolean, fromStyle: boolean):
     const before = starts && brk === 'before' ? '<w:pageBreakBefore/>'
       : starts && brk === 'before-style' && !p.heading ? '<w:pageBreakBefore/>'
         : !starts && brk === 'before-style' && p.heading ? '<w:pageBreakBefore w:val="0"/>' : '';
-    const pPr = `${p.heading ? '<w:pStyle w:val="Heading1"/>' : ''}${before}${p.numbered ? '<w:numPr><w:ilvl w:val="0"/><w:numId w:val="1"/></w:numPr>' : ''}`
+    const pPr = `${p.heading ? `<w:pStyle w:val="Heading${p.level2 ? 2 : 1}"/>` : ''}${before}${p.numbered ? '<w:numPr><w:ilvl w:val="0"/><w:numId w:val="1"/></w:numPr>' : ''}`
       + `${p.center && !(p.heading && fromStyle) ? JC : ''}`
       + (ends && brk === 'section' ? '<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1418" w:right="1418" w:bottom="1418" w:left="1418"/></w:sectPr>' : '');
     return {
@@ -56,7 +56,8 @@ function build(pages: Para[][], brk: Break, trace: boolean, fromStyle: boolean):
       raw: `<w:p><w:pPr>${pPr}</w:pPr><w:r>${starts && trace ? '<w:lastRenderedPageBreak/>' : ''}<w:t>${p.text}</w:t></w:r>${ends && brk === 'br' ? '<w:r><w:br w:type="page"/></w:r>' : ''}</w:p>`,
     };
   }));
-  return { stylesXml: stylesFor(brk, fromStyle), paragraphs };
+  const level2 = pages.flat().some((p) => p.level2) ? '<w:style w:type="paragraph" w:styleId="Heading2"><w:name w:val="heading 2"/><w:basedOn w:val="Normal"/></w:style>' : '';
+  return { stylesXml: stylesFor(brk, fromStyle).replace('</w:styles>', `${level2}</w:styles>`), paragraphs };
 }
 
 const H = (text: string, numbered = false): Para => ({ text, heading: true, center: true, numbered });
@@ -165,6 +166,23 @@ describe('naslovnica, poglavlje ili nesigurno', () => {
       [`${kind}, naslov u prvom retku`, [[H(name, numbered), C('Ana Primjer')], [H('TEORIJSKI OKVIR'), ...text(6)]], 'before', 'TEORIJSKI OKVIR', true],
       [`${kind}, bez prijeloma i bez godine`, [[F, H(name, numbered), C('Zagreb')], [H('TEORIJSKI OKVIR'), ...text(6)]], 'none', 'TEORIJSKI OKVIR', true],
     ]),
+    ...([['w:numPr', true, TITLE], ['rucni broj', false, `1. ${TITLE}`]] as const).flatMap(([kind, numbered, name]) => {
+      const sub: Para = { ...H('Studija slučaja'), level2: true };
+      return ['Zagreb', 'Zagreb, 2026.'].flatMap((last): Array<[string, Para[][], Break, string, boolean]> => [
+        [`${kind}, korice i unutarnja stranica, "${last}"`, [[F, H(name, numbered), C(last)], [F, H(name, numbered), C('Mentor: Iva Uzorak'), C(last)], CHAPTER], 'br', '1. UVOD', true],
+        [`${kind}, korice s obicnim naslovom, "${last}"`, [[F, C(name), C(last)], [F, H(name, numbered), C(last)], CHAPTER], 'section', '1. UVOD', true],
+        [`${kind}, engleska stranica s autorom i mjestom, "${last}"`, [[F, H(name, numbered), C(last)], [H(`${name} (EN)`, numbered), C('Ana Primjer'), C('Zagreb')], CHAPTER], 'br', '1. UVOD', true],
+        [`${kind}, engleska stranica s izjavom o predaji, "${last}"`, [[F, T, C(last)], [H(`${name} (EN)`, numbered), THESIS, C('Ana Primjer'), C('Zagreb')], CHAPTER], 'before', '1. UVOD', true],
+        [`${kind}, podnaslov druge razine, "${last}"`, [[F, H(name, numbered), sub, C(last)], CHAPTER], 'br', '1. UVOD', true],
+        [`${kind}, podnaslov druge razine na obje stranice, "${last}"`, [[F, H(name, numbered), sub, C(last)], [F, H(name, numbered), sub, C(last)], CHAPTER], 'br', '1. UVOD', true],
+      ]);
+    }),
+    ['bez prijeloma: numerirani naslov s podnaslovom, ponovljen', [[F, H(`1. ${TITLE}`), { ...H('Studija slučaja'), level2: true }, Z, F, H(`1. ${TITLE}`), Z, H('TEORIJSKI OKVIR'), ...text(6)]], 'none', 'TEORIJSKI OKVIR', true],
+    ['bez prijeloma: engleski numerirani naslov', [[F, H(`1. ${TITLE}`), Z, H(`1. ${TITLE} (EN)`), C('Ana Primjer'), C('Zagreb'), H('TEORIJSKI OKVIR'), ...text(6)]], 'none', 'TEORIJSKI OKVIR', true],
+    ['podnaslov druge razine, zadnji redak je mjesec i godina', [[F, H(`1. ${TITLE}`), { ...H('Studija slučaja'), level2: true }, C('rujan 2026.')], CHAPTER], 'br', '1. UVOD', true],
+    ['redni broj bez tocke, bez naslovnice', [[H('1 OKVIR'), short], [H('2 RAZRADA'), ...text(6)]], 'br', '1 OKVIR', false],
+    ['dva automatski numerirana poglavlja bez naslovnice', [[H('OKVIR', true), short], [H('RAZRADA', true), ...text(6)]], 'br', 'OKVIR', false],
+    ['poglavlje iza naslovnice istog naziva kao naslov rada', [[F, T, Z], [H(`1. ${TITLE.slice(0, 9)}`), ...text(6)]], 'br', `1. ${TITLE.slice(0, 9)}`, false],
     ['sazetak u prvom retku naslovnice', [[H('Sažetak'), short, H(TITLE), ...text(1), C('Ana Primjer')], CHAPTER], 'br', '1. UVOD', true],
     ['sazetak u prvom retku, bez prijeloma', [[H('Sažetak'), short, H(TITLE), C('Ana Primjer')], [H('TEORIJSKI OKVIR'), ...text(6)]], 'none', 'TEORIJSKI OKVIR', true],
     ['sazetak i abstract na stranicama ispred naslovnice', [[H('Sažetak'), ...text(1)], [H('Abstract'), ...text(1)], [F, T, Z], CHAPTER], 'br', '1. UVOD', false],
@@ -323,11 +341,19 @@ describe('pocetak rada', () => {
     ['naslov rada nalik poglavlju', 'ambiguous = front.confident && after.placeYear >= 0', 'ambiguous = false', [row(1, 'Fakultet'), row(2, 'RATOVI', h), row(3, '1. SVJETSKI RAT', h), row(4, 'Zagreb, 2026.', { pageEnd: true }), row(5, '1. UVOD', h)]],
     ['numerirani naslov rada bez godine', 'ambiguous = isLoneTitle(', 'ambiguous = false && isLoneTitle(', NUMBERED],
     ['poglavlje iza naslova rada u polju', "if (!ambiguous && !titled && !INTRO", 'if (!ambiguous && !INTRO', [...COVER, row(4, '1. OKVIR', { ...h, pageEnd: true }), row(5, 'OKVIR', h)]],
-    ['opsirna naslovnica numeriranog naslova', 'before.last >= 0 && closedByCoverLine(mark)', 'false', [...NUMBERED.slice(0, 2), row(3, LONG), row(4, 'Zagreb', { pageEnd: true }), row(5, '1. UVOD', h)]],
+    ['opsirna naslovnica numeriranog naslova', 'pageEnd >= 0 && before.last >= 0 && closedByCoverLine(mark)', 'false', [...NUMBERED.slice(0, 2), row(3, LONG), row(4, 'Zagreb', { pageEnd: true }), row(5, '1. UVOD', h)]],
+    ['ponovljena stranica s numeriranim naslovom', 'if (!foreign && !(repeated && (closed || short))) break;', 'if (!foreign) break;', [...NUMBERED.slice(0, 3), row(4, 'Sveučilište'), row(5, '1. SVJETSKI RAT', h), row(6, 'autorica rada', { pageEnd: true }), row(7, '1. UVOD', h)]],
+    ['engleska stranica s numeriranim naslovom', 'if (!foreign && !(', 'if (!(', [...NUMBERED.slice(0, 3), row(4, '1. WORLD WAR', h), row(5, 'Zagreb', { pageEnd: true }), row(6, '1. UVOD', h)]],
+    ['datum na dnu naslovnice', ' || isDateLine(p.text)) closed', ') closed', [...NUMBERED.slice(0, 2), row(3, 'Studija', { headingLevel: 2 }), row(4, 'rujan 2026.', { pageEnd: true }), row(5, '1. UVOD', h)]],
+    ['engleska stranica bez prijeloma', ': restarts);', ': false);', [row(1, 'Fakultet'), row(2, '1. SVJETSKI RAT', h), row(3, 'Zagreb'), row(4, '1. WORLD WAR', h), row(5, 'Zagreb'), row(6, '1. UVOD', h)]],
+    ['podnaslov bez prijeloma', 'front.confident || prose < 0 ? closedByCoverLine(mark)', 'front.confident || prose < 0 ? false', [...NUMBERED.slice(0, 2), row(3, 'Studija', { headingLevel: 2 }), row(4, 'Zagreb'), row(5, '1. UVOD', h)]],
+    ['podnaslov na naslovnici', '!(closed && isSubtitle(p, paragraphs[mark]))', 'true', [...NUMBERED.slice(0, 2), row(3, 'Studija', { headingLevel: 2 }), row(4, 'Zagreb'), row(5, '1. UVOD', h)]],
+    ['dva automatski numerirana poglavlja', 'if (!covered && ', 'if (false && ', [row(1, 'OKVIR', { ...h, numbered: true }), row(2, 'Kratko.', { pageEnd: true }), row(3, 'RAZRADA', { ...h, numbered: true })]],
+    ['redni broj bez tocke', '(?:(\\d+)\\.?|', '(?:(\\d+)\\.|', [row(1, '1 OKVIR', h), row(2, 'Kratko.', { pageEnd: true }), row(3, '2 RAZRADA', h)]],
     ['nastavak brojeva', 'number > 1 && number === ordinal(paragraphs[mark].text) + 1 || ', '', [row(1, '1. OKVIR', h), row(2, 'Kratko.', { pageEnd: true }), row(3, '2. RAZRADA', h)]],
     ['podnaslov', '|| /^\\s*\\d+\\.\\d/.test(following.text)) return false;', ') return false;', [row(1, 'Fakultet'), row(2, '1. OKVIR', h), row(3, '1.1. Pojam', h), row(4, BODY)]],
     ['dublja razina', 'if (deeper && ', 'if (false && ', [row(1, 'Fakultet'), row(2, 'OKVIR', { ...h, numbered: true }), row(3, 'Pojam', { headingLevel: 2, numbered: true }), row(4, BODY)]],
-    ['redak naslovnice bez prijeloma', 'return coverEvidence(paragraphs.slice(0, mark)).last >= 0 || coverEvidence(own).last >= 0;', 'return true;', [row(1, 'OKVIR', { ...h, numbered: true }), row(2, 'Kratko.'), row(3, 'ANALIZA', { ...h, numbered: true }), row(4, BODY)]],
+    ['redak naslovnice bez prijeloma', 'return covered;', 'return true;', [row(1, 'OKVIR', { ...h, numbered: true }), row(2, 'Kratko.'), row(3, 'ANALIZA', h), row(4, BODY)]],
     ['tekst poglavlja na prvoj stranici', 'prose.length >= MAX_COVER_PROSE || ', '', [row(1, '1. OKVIR', h), ...[2, 3, 4, 5].map((i) => row(i, 'Ovo je jedna kratka recenica.', { pageEnd: i === 5 })), row(6, 'OKVIR', h)]],
     ['duljina recenica na prvoj stranici', '0) > MAX_COVER_WORDS', '0) > 9999', [row(1, '1. OKVIR', h), row(2, LONG, { pageEnd: true }), row(3, 'OKVIR', h)]],
     ['sazetak ispred naslova rada', 'if (!ambiguous && !titled && before.last < 0 && ', 'if (false && ', [row(1, 'Sažetak', h), row(2, 'Kratko.'), row(3, 'NASLOV', h), row(4, BODY), row(5, '1. UVOD', h)]],
