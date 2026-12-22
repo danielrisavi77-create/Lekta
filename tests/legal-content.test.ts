@@ -109,6 +109,20 @@ describe('legal-content', () => {
     expect(izvrsitelji).toContain('<strong>Cloudflare, Inc.</strong> (Turnstile, zaštita od zlouporabe pri prijavi; obrada i u Sjedinjenim Američkim Državama)');
   });
 
+  it('T53: brojanje posjeta imenuje primatelja, sto se salje i kako se iskljucuje', () => {
+    const kolacici = docs.cookies.html;
+    expect(kolacici).toContain('Pri otvaranju stranice Lekta šalje servisu Umami adresu stranice bez osobnih dijelova');
+    expect(kolacici).toContain('Umami pritom prima IP adresu i vrstu preglednika');
+    expect(kolacici).toContain('Do Not Track ili Global Privacy Control');
+    // Brojanje radi bez privole, pa naslov ni opis ne smiju tvrditi da je sva analitika uz privolu.
+    expect(kolacici).not.toContain('Analitika samo uz privolu');
+    expect(docs.cookies.description).toContain('brojanja posjeta bez kolačića');
+    const html = docs.privacy.html;
+    const izvrsitelji = html.slice(html.indexOf('<h4>5. Izvršitelji obrade</h4>'), html.indexOf('<h4>6. Rok čuvanja</h4>'));
+    expect(izvrsitelji).toContain('<strong>Umami Software, Inc.</strong> (SAD)');
+    expect(izvrsitelji).toContain('Pravna osnova je legitimni interes');
+  });
+
   it('WS-6: privacy i processing objavljuju server-side popravak s pohranom-do-brisanja i pravom brisanja', () => {
     for (const kind of ['privacy', 'processing'] as const) {
       const html = docs[kind].html;
