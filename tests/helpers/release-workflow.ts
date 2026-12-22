@@ -6,7 +6,7 @@
  *   1. pokrece ga samo covjek (`workflow_dispatch`), nikad push, PR ni raspored;
  *   2. produkcija ide tek iza zelenog staginga i iza GitHub environmenta `production` (odobrenje);
  *   3. u svakoj okolini redoslijed je ulazi, build, migracije (citanje), upload klijenta (neobjavljen),
- *      Edge, objava klijenta, strogi smoke, pa klijent nikad ne ode van bez funkcija s kojima dijeli
+ *      Edge, provjera nacina naplate, objava klijenta, strogi smoke, pa klijent nikad ne ode van bez funkcija s kojima dijeli
  *      ugovor o privoli, a pad uploada ne ostavlja nove funkcije uz stari klijent. Pad izmedju Edgea i
  *      objave vraca funkcije na commit zivog klijenta (release-edge-rollback). Pokrece samo vlasnik;
  *   4. produkcijski build trazi tvrdi dokaz izdanja; migracije (`supabase db push`) workflow primjenjuje
@@ -33,6 +33,8 @@ interface Step { name?: string; id?: string; if?: string; run?: string; uses?: s
 interface Job { needs?: string | string[]; if?: string; environment?: string | { name?: string }; steps?: Step[] }
 interface Workflow { on?: unknown; jobs?: Record<string, Job> }
 
+const BILLING_RUN = 'node scripts/check-billing-mode.mjs --dist dist --functions "https://$PROJECT_REF.supabase.co/functions/v1"';
+
 /** Faze objave redom kojim moraju doci; svaka se prepoznaje po naredbi, ne po imenu koraka. */
 const PHASES: { id: string; test: (run: string) => boolean }[] = [
   { id: 'master', test: (r) => /\bgit merge-base --is-ancestor "\$RELEASE_SHA" origin\/master\b/.test(r) },
@@ -42,6 +44,7 @@ const PHASES: { id: string; test: (run: string) => boolean }[] = [
   { id: 'migracije', test: (r) => /\bnode scripts\/release-migration-check\.mjs\b/.test(r) },
   { id: 'upload', test: (r) => /\bnetlify-cli@[\d.]+ deploy\b/.test(r) && !/--prod\b/.test(r) },
   { id: 'edge', test: (r) => /\bsupabase functions deploy\b/.test(r) },
+  { id: 'naplata', test: (r) => r.trim().replace(/\s+/g, ' ') === BILLING_RUN },
   { id: 'objava', test: (r) => /\bnetlify-cli@[\d.]+ api restoreSiteDeploy\b/.test(r) },
   { id: 'smoke', test: (r) => /\bscripts\/post-deploy-smoke\.mjs\b/.test(r) && /--strict-commit\b/.test(r) },
 ];
@@ -97,6 +100,10 @@ function jobProblems(name: string, job: Job | undefined, expectedEnv: string): s
   const build = steps[at('build')];
   if (build && (build.run?.trim() !== BUILD_RUN || build.if !== undefined || build['continue-on-error'] !== undefined)) {
     out.push(`job ${name}: build nije cijeli lanac s provjerom dist/ (${BUILD_RUN}, bez uvjeta i continue-on-error)`);
+  }
+  const billing = steps[at('naplata')];
+  if (billing && (billing.if !== undefined || billing['continue-on-error'] !== undefined)) {
+    out.push(`job ${name}: provjera nacina naplate ima uvjet ili continue-on-error, pa ne zaustavlja objavu`);
   }
   const upload = runs[at('upload')];
   if (upload !== undefined && !/ deploy --dir dist --no-build /.test(upload)) out.push(`job ${name}: upload ne salje provjereni dist (--dir dist --no-build)`);
