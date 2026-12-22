@@ -94,6 +94,15 @@ export function isCoverLine(p: FrontParagraph): boolean {
 /** Od cetvrte recenice odsjecak je tekst (rad ili upute), ne naslovnica. */
 const MAX_COVER_PROSE = 4;
 
+/** Najvise rijeci u recenicama naslovnice; stranica poglavlja ima vise. */
+const MAX_COVER_WORDS = 120;
+
+const wordCount = (text: string): number => text.trim().split(/\s+/).length;
+
+/** Izjava o predaji na engleskoj naslovnoj stranici, ustaljena formula ("Thesis submitted to ... in partial fulfilment"). */
+const isSubmission = (text: string): boolean =>
+  /inpartialfulfil|^(?:this|a)?(?:bachelor|master|final|diploma|graduate|undergraduate|doctoral)?s?(?:thesis|dissertation)(?:is|was)?(?:submitted|presented)/.test(normalize(text));
+
 /** Zadnji redak naslovnice u odsjecku. */
 function coverEvidence(page: readonly FrontParagraph[]): { last: number; placeYear: number } {
   let last = -1;
@@ -126,31 +135,38 @@ function frontZones(paragraphs: readonly FrontParagraph[]): FrontZones {
   };
   const doubt = (from: number, to: number) => { for (let i = from; i < to; i++) if (isTitleLike(paragraphs[i])) uncertain.add(i); };
   /**
-   * Ima li naslov iza sebe recenicu teksta na istoj stranici. Bez nje na omedjenoj stranici nije poglavlje:
-   * naslov rada ispod recenice i engleski naslov na zasebnoj stranici izgledaju jednako. `own`: tekst mora
-   * biti ispred sljedeceg naslova (prva stranica); inace broji i tekst iza podnaslova, ali ne iza uvoda.
+   * Ima li naslov iza sebe tekst na istoj stranici: recenicu, a uz `body` vise nego sto stane na naslovnicu.
+   * Bez njega na omedjenoj stranici nije poglavlje: naslov rada ispod recenice i engleski naslov na zasebnoj
+   * stranici izgledaju jednako. `own`: tekst mora biti ispred sljedeceg naslova (prva stranica); inace broji i
+   * tekst iza podnaslova, ali ne iza uvoda.
    */
-  const hasText = (heading: number, own: boolean): boolean => {
+  const hasText = (heading: number, own: boolean, body: boolean): boolean => {
+    let prose = 0;
+    let words = 0;
     for (let i = heading + 1; i < n; i++) {
       const p = paragraphs[i];
       if (p.pageStart || endsPage(paragraphs[i - 1])) return false;
-      if (isProse(p)) return true;
+      if (isProse(p)) {
+        prose++;
+        words += wordCount(p.text);
+        if (!body || prose >= MAX_COVER_PROSE || words > MAX_COVER_WORDS) return true;
+      }
       const subheading = /^\s*\d+\.\d/.test(p.text) || (p.headingLevel ?? 0) > (paragraphs[heading].headingLevel ?? 0);
       if (INTRO.has(sectionName(p.text)) || (p.headingLevel != null && !subheading && (own || /^\s*[1I]\.?\s/.test(p.text)))) return false;
     }
-    return !endsPage(paragraphs[n - 1]);
+    return !body && !endsPage(paragraphs[n - 1]);
   };
   /** Prvi naslov koji ima tekst je poglavlje; oni ispred njega su nesigurni. */
-  const firstChapter = (from: number, to: number, own: boolean): number => {
-    const start = next(from, (p, i) => isTitleLike(p) && hasText(i, own), to);
+  const firstChapter = (from: number, to: number, own: boolean, body = false): number => {
+    const start = next(from, (p, i) => isTitleLike(p) && hasText(i, own, body), to);
     doubt(from, start < 0 ? to : start);
     return start;
   };
   /** Naslovi do prve recenice su nesigurni, prvi naslov s tekstom iza nje je poglavlje. */
-  const undecided = (from: number, to: number): number => {
+  const undecided = (from: number, to: number, body: boolean): number => {
     const prose = next(from, isProse, to);
     doubt(from, prose < 0 ? to : prose);
-    return prose < 0 ? -1 : firstChapter(prose, to, true);
+    return prose < 0 ? -1 : firstChapter(prose, to, true, body);
   };
   const result = (start: number, ambiguous = false, firstPageEnd = front.length): FrontZones => ({ start, uncertain, ambiguous, firstPageEnd });
 
@@ -177,16 +193,18 @@ function frontZones(paragraphs: readonly FrontParagraph[]): FrontZones {
     const closed = front.confident || firstPageEnd === mark;
     const { last, placeYear } = coverEvidence(page);
     const later = next(last + 1, isTitleLike, firstPageEnd);
+    const whole = front.confident && firstPageEnd === front.length;
     let start = -1;
-    if (last < 0) start = undecided(0, firstPageEnd);
+    if (last < 0) start = undecided(0, firstPageEnd, whole);
     else if (later >= 0) {
-      if (placeYear === last && next(0, isTitleLike, last) >= 0) start = firstChapter(later, firstPageEnd, false);
-      else if (!closed || next(last + 1, isProse, firstPageEnd) >= 0) start = undecided(last + 1, firstPageEnd);
+      if (placeYear === last && next(0, isTitleLike, last) >= 0) start = firstChapter(later, firstPageEnd, false, whole);
+      else if (!closed || next(last + 1, isProse, firstPageEnd) >= 0) start = undecided(last + 1, firstPageEnd, closed);
     }
     if (start >= 0) return result(start, false, Math.min(firstPageEnd, start));
   }
 
   const coverTitles = new Set(paragraphs.slice(0, position).filter(isTitleLike).map((p) => normalize(p.text)));
+  const coverLines = new Set(paragraphs.slice(0, position).filter((p) => p.headingLevel == null && p.text).map((p) => normalize(p.text)));
   while (position < n && position !== mark) {
     let end = position + 1;
     while (end < n && end !== mark && !paragraphs[end].pageStart && !endsPage(paragraphs[end - 1])) end++;
@@ -197,7 +215,9 @@ function frontZones(paragraphs: readonly FrontParagraph[]): FrontZones {
     const cover = bounded && (evidence.placeYear >= 0 || (evidence.last >= 0 && !page.some(isProse))
       || page.some((p) => isTitleLike(p) && coverTitles.has(normalize(p.text))));
     // Prvi naslov na stranici iza naslovnice je pocetak rada, i kad je odlomak ispod njega kratak.
-    const heading = cover ? -1 : firstChapter(position, end, false);
+    // Engleska naslovna stranica s recenicom: redak naslovnice, izjava o predaji ili redak s prve stranice (autor).
+    const titlePage = bounded && (evidence.last >= 0 || lines.some((p) => isSubmission(p.text) || (!isProse(p) && wordCount(p.text) >= 2 && coverLines.has(normalize(p.text)))));
+    const heading = cover ? -1 : firstChapter(position, end, false, titlePage);
     if (heading >= 0) return result(heading, ambiguous, firstPageEnd);
     position = end;
   }
