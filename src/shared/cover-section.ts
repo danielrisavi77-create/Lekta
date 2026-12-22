@@ -291,6 +291,15 @@ export function coverParagraphIndices(paragraphs: readonly FrontParagraph[]): Se
   return new Set(paragraphs.filter((_p, i) => i < end || zones.uncertain.has(i)).map((p) => p.index));
 }
 
+/**
+ * Indeksi naslova koji jesu ili bi mogli biti naslov rada: naslovi iz `coverParagraphIndices` bez prednjih
+ * dijelova ("Sazetak", "Zahvala"). Njihov se tekst ne mijenja.
+ */
+export function coverTitleIndices(paragraphs: readonly FrontParagraph[]): Set<number> {
+  const cover = coverParagraphIndices(paragraphs);
+  return new Set(paragraphs.filter((p) => cover.has(p.index) && isTitleLike(p) && startKind(p) !== 'section').map((p) => p.index));
+}
+
 /** Indeksi naslova za koje se ne zna jesu li naslov rada ili poglavlje; podskup `coverParagraphIndices`. */
 export function uncertainHeadingIndices(paragraphs: readonly FrontParagraph[]): Set<number> {
   return new Set([...frontZones(paragraphs).uncertain].map((i) => paragraphs[i].index));

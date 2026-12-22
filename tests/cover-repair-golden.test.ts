@@ -71,39 +71,39 @@ it('ishod popravka po rasporedu pocetka dokumenta', async () => {
   expect(lines.join('\n')).toMatchInlineSnapshot(`
     "naslov rada, mjesto i godina
       popravak: Ustavno sudovanje[C] 1. Uvod[L]
-      velika slova: USTAVNO SUDOVANJE 1. UVOD
+      velika slova: Ustavno sudovanje 1. UVOD
       nesigurno: -
     rucni broj bez godine
       popravak: 1. Svjetski rat[C] 1. Uvod[L]
-      velika slova: 1. SVJETSKI RAT 1. UVOD
+      velika slova: 1. Svjetski rat 1. UVOD
       nesigurno: odlomak 2: 1. Svjetski rat
     rucni broj uz recenicu
       popravak: 1. Svjetski rat[C] 1. Uvod[L]
-      velika slova: 1. SVJETSKI RAT 1. UVOD
+      velika slova: 1. Svjetski rat 1. UVOD
       nesigurno: odlomak 2: 1. Svjetski rat
     rucni broj u prvom retku
       popravak: 1. Svjetski rat[C] 1. Uvod[L]
-      velika slova: 1. SVJETSKI RAT 1. UVOD
+      velika slova: 1. Svjetski rat 1. UVOD
       nesigurno: odlomak 1: 1. Svjetski rat
     rucni broj bez prijeloma
       popravak: 1. Svjetski rat[C] 1. Uvod[L]
-      velika slova: 1. SVJETSKI RAT 1. UVOD
+      velika slova: 1. Svjetski rat 1. UVOD
       nesigurno: odlomak 2: 1. Svjetski rat
     rucni broj, nenumerirano poglavlje
       popravak: 1. Svjetski rat[C] Teorijski okvir[L]
-      velika slova: 1. SVJETSKI RAT TEORIJSKI OKVIR
+      velika slova: 1. Svjetski rat TEORIJSKI OKVIR
       nesigurno: odlomak 2: 1. Svjetski rat
     w:numPr bez godine
       popravak: Ustavno sudovanje[C] 1. Uvod[L]
-      velika slova: USTAVNO SUDOVANJE 1. UVOD
+      velika slova: Ustavno sudovanje 1. UVOD
       nesigurno: odlomak 2: Ustavno sudovanje
     sazetak u prvom retku
       popravak: Sažetak[L] Ustavno sudovanje[C] 1. Uvod[L]
-      velika slova: SAŽETAK USTAVNO SUDOVANJE 1. UVOD
+      velika slova: SAŽETAK Ustavno sudovanje 1. UVOD
       nesigurno: odlomak 3: Ustavno sudovanje
     sazetak na stranici ispred naslovnice
       popravak: Sažetak[L] Ustavno sudovanje[C] 1. Uvod[L]
-      velika slova: SAŽETAK USTAVNO SUDOVANJE 1. UVOD
+      velika slova: SAŽETAK Ustavno sudovanje 1. UVOD
       nesigurno: -
     poglavlja bez naslovnice
       popravak: 1. Okvir[L] 2. Razrada[L]
@@ -123,7 +123,7 @@ it('ishod popravka po rasporedu pocetka dokumenta', async () => {
       nesigurno: -
     nesiguran naslov lijevo, malim slovima
       popravak: Ustavno sudovanje[L] 1. Uvod[L]
-      velika slova: USTAVNO SUDOVANJE 1. UVOD
+      velika slova: Ustavno sudovanje 1. UVOD
       nesigurno: -
     nesiguran naslov lijevo, bez broja
       popravak: USTAVNO SUDOVANJE[L] 1. Uvod[L]

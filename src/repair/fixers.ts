@@ -53,6 +53,7 @@ import {
   type ParagraphStyleFormattingRule,
   type ParagraphFormattingTarget,
   decodeXmlText,
+  coverTitleStarts,
 } from './xml-patch.ts';
 import { upperCaseHeadings } from './heading-case.ts';
 import { dominantBodyRunProperty, stripDirectFormatting, type RunLevelResult } from './run-level.ts';
@@ -605,10 +606,11 @@ export function paragraphSpacingFixer(parts: DocxXmlParts, deepOrOptions: boolea
 
 /**
  * Velika slova naslova. JEDINI fixer koji mijenja AUTOROV TEKST, pa ga UI nikad ne stavlja pod
- * "Popravi sve" nego iskljucivo uz izricitu privolu za tu stavku (requiresConfirmation).
+ * "Popravi sve" nego iskljucivo uz izricitu privolu za tu stavku (requiresConfirmation). Naslov rada na
+ * naslovnici i nesiguran naslov ostaju kako su napisani: pravilo o velikim slovima vrijedi za poglavlja.
  */
 export function headingCaseFixer(parts: DocxXmlParts, levels: number[]): FixerOutput {
-  const res = upperCaseHeadings(parts.documentXml, levels, parts.stylesXml);
+  const res = upperCaseHeadings(parts.documentXml, levels, parts.stylesXml, coverTitleStarts(parts.documentXml, parts.stylesXml));
   if (!res.applied) return NO_OP(parts);
   return {
     parts: { ...parts, documentXml: res.xml },

@@ -322,6 +322,14 @@ describe('granica u XML zapisu za svaku vrstu prijeloma', () => {
     expect(mutated).not.toEqual([1, 2, 3]);
   });
 
+  it('MUTANT: velika slova bez izuzetka za naslov rada', async () => {
+    const [documentXml, stylesXml] = xmlOf('br', false);
+    const parts = { documentXml: documentXml.replace(TITLE, 'Ustavno sudovanje').replace('OKVIR', 'Okvir'), stylesXml };
+    const run = (mutate: (s: string) => string) => withMutants([{ relative: 'src/repair/fixers.ts', mutate }], (mod) => visible(mod.headingCaseFixer(parts, [1]).parts.documentXml));
+    expect(await run((s) => s)).toContain('Ustavno sudovanjeZagrebOKVIR');
+    expect(await run((s) => once(s, ', coverTitleStarts(parts.documentXml, parts.stylesXml))', ')'))).toContain('USTAVNO SUDOVANJE');
+  });
+
   it('vrstu prijeloma odredjuje sljedeci odjeljak: continuous ne zavrsava stranicu', () => {
     const [xml, styles] = xmlOf('section', false);
     expect([...coverIndicesOfXml(xml.replace('<w:sectPr/></w:body>', '<w:sectPr><w:type w:val="continuous"/></w:sectPr></w:body>'), styles)]).toEqual([2, 4]);

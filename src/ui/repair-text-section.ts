@@ -1,5 +1,19 @@
 import { headingCaseSuggestions } from '../repair/heading-case';
+import { coverTitleIndices, type FrontParagraph } from '../shared/cover-section';
 import { escapeHtml } from '../utils/helpers';
+
+/** Naslovi koje popravak velikih slova dira: bez naslova rada na naslovnici i bez nesigurnih naslova. */
+function changeableHeadings(r: TextSectionResult): Array<{ level: number; text: string }> {
+ const paragraphs = r.preview?.paragraphs ?? [];
+ const titles = coverTitleIndices(paragraphs);
+ const inPreview = paragraphs.filter((p) => p.headingLevel);
+ return (r.documentStructure?.headings ?? []).filter((_h, i) => !inPreview[i] || !titles.has(inPreview[i].index)).map((h) => ({ level: h.level, text: h.text }));
+}
+
+interface TextSectionResult {
+ documentStructure?: { headings?: Array<{ level: number; text: string }> };
+ preview?: { paragraphs?: FrontParagraph[] };
+}
 
 /* Sekcija "zahvati u tekst rada": stavke koje mijenjaju AUTOROV TEKST. Namjerno izvan "Popravi
    sve" i s dvije ravnopravne opcije, jer je odluka o sadrzaju korisnikova, ne nasa:
@@ -8,7 +22,7 @@ import { escapeHtml } from '../utils/helpers';
    Prijedlog se racuna lokalno iz vec analizirane strukture, pa ne treba ni server ni upload. */
 export function renderTextItemsSection(
  host: HTMLElement,
- r: { documentStructure?: { headings?: Array<{ level: number; text: string }> } },
+ r: TextSectionResult,
  textItems: Array<{ ruleId: string; label: string; confirmationText?: string; params?: { levels?: number[] } }>,
  trackEvent: (name: string, detail: Record<string, unknown>) => unknown,
 ){
@@ -21,7 +35,7 @@ export function renderTextItemsSection(
   const prev=row.querySelector<HTMLElement>('.lekta-repair-text__preview')!;
   row.querySelector('[data-text-preview]')?.addEventListener('click',()=>{
    if(!prev.hidden){prev.hidden=true;return}
-   const headings=(r.documentStructure?.headings||[]).map((h)=>({level:h.level,text:h.text}));
+   const headings=changeableHeadings(r);
    const levels=(it.params?.levels||[]) as number[];
    const sug=headingCaseSuggestions(headings,levels);
    prev.innerHTML=sug.length
