@@ -144,6 +144,12 @@ Nove za repair:
 
 - [ ] **Besplatna beta:** `REPAIR_FREE_MODE=true` (preskace naplatu; sve ostalo radi). Za Fazu 2
   (naplata) ukloni je ili postavi na bilo sto osim `true`. Opcijski `REPAIR_FREE_DAILY_CAP` (default 10).
+- [ ] (opcijski) `REPAIR_FREE_TOTAL_DAILY_CAP` (default 200) = ukupna granica besplatnih popravaka SVIH
+  korisnika zajedno u kliznih 24 h; vrijedi samo uz `REPAIR_FREE_MODE=true`, placeni popravak je ne cita.
+  Broji i popravke bez izmjena, odbijene isporuke i prekinute pokusaje; odbijeni zahtjevi se ne broje.
+  `0` = nijedan besplatni popravak, a prazna ili neispravna vrijednost = 200; vrijednosti koja granicu
+  iskljucuje nema. Preko granice: 429 `reason:'free_total'` i redak `UKUPNA DNEVNA GRANICA BESPLATNIH
+  POPRAVAKA DOSEGNUTA` u logu funkcije. Necitljiv broj: 503 `unavailable`.
 - [ ] `REPAIR_CLEANUP_CRON_SECRET` = nasumična tajna (`openssl rand -hex 32`). Koristi je
   i pg_cron u koraku C. Bez nje `cleanup-orphan-repairs` fail-closed vraća 401.
 - [ ] (opcijski) `REPAIR_MAX_DOCX_BYTES` (default 20MB), `REPAIR_CLEANUP_GRACE_MINUTES` (default 60).

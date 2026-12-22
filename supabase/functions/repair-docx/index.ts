@@ -62,6 +62,7 @@ import { settleRepairStorageHandoff, type RepairStorageResult } from '../../../s
 import { localRepairFlagEnabled } from '../../../src/repair/local-runner/feature-flag.ts';
 import { acquireRepairSlot } from './global-slot.ts';
 import { attemptCapStatus, dropAttempt, finishAttempt, reserveAttempt } from './attempt-cap.ts';
+import { freeTotalStatus, resolveFreeTotalCap } from './free-total-cap.ts';
 import { repairReportExtras } from './report-extras.ts';
 
 const SUPABASE_URL = Deno.env.get('SUPABASE_URL')!;
@@ -126,6 +127,9 @@ const FREE_DAILY_CAP = Number(Deno.env.get('REPAIR_FREE_DAILY_CAP') ?? '10');
 // korisniku sam po sebi bezvrijedan protiv farmanja. Prag je namjerno visi od korisnickog da
 // dijeljeni izlaz (faks, studentski dom) ne padne zbog nekoliko urednih korisnika.
 const FREE_IP_DAILY_CAP = Number(Deno.env.get('REPAIR_FREE_IP_DAILY_CAP') ?? '40');
+// Ukupna dnevna granica za SVE korisnike zajedno: jedina omedjuje trosak vlasnika (free-total-cap.ts).
+// 0 = nijedan besplatni popravak; prazna ili neispravna vrijednost = zadana granica, nikad bez granice.
+const FREE_TOTAL_DAILY_CAP = resolveFreeTotalCap(Deno.env.get('REPAIR_FREE_TOTAL_DAILY_CAP'), 200);
 
 // ZIVI fixeri: strukturni K5/K6/K7 su UPALJENI 2026-07-19 nakon vlasnicke Word/LibreOffice validacije
 // (WS-4): SECTION_INSERT_LIVE / TOC_FIELD_LIVE = true u repair-items.ts, TOC je SDT sadrzaj-kontrola.
@@ -327,8 +331,20 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
     if (attemptCap === 'over') return json({ error: 'rate_limited', reason: 'attempts_daily' }, 429);
     // Rezervacija PRIJE tijela (Codex R3 na #294): skupi rad ispod uvijek ima zapis koji strop broji,
     // pa ni neuspjelo dopisivanje ishoda na kraju ne ostavlja ga nezabiljezenog.
-    const attempt = await reserveAttempt(admin, user.id, REPAIR_UNCOUNTED_DAILY_CAP);
+    // U besplatnom nacinu se rezervira i kad je strop po korisniku iskljucen, jer ukupna granica broji rezervacije.
+    const attempt = await reserveAttempt(admin, user.id, FREE_MODE ? 1 : REPAIR_UNCOUNTED_DAILY_CAP);
     if (!attempt) return json({ error: 'unavailable' }, 503);
+    // Ukupna dnevna granica besplatnog popravka: nakon vlastite rezervacije (zato je istodobni zahtjevi ne
+    // mogu preci), a prije citanja tijela. Odbijen zahtjev vraca rezervaciju, pa se ne broji.
+    if (FREE_MODE) {
+      const freeTotal = await freeTotalStatus(admin, FREE_TOTAL_DAILY_CAP);
+      if (freeTotal !== 'ok') {
+        await dropAttempt(admin, attempt);
+        return freeTotal === 'over'
+          ? json({ error: 'rate_limited', reason: 'free_total' }, 429)
+          : json({ error: 'unavailable' }, 503);
+      }
+    }
     /**
      * Odbijanje RECEPTA prije rada (readZip, applyFixers) vraca rezervaciju pokusaja.
      *
@@ -503,7 +519,8 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
       // jednim pozivom, pa se limit po user_id resetira ciscenjem preglednika. Zato uz njega ide i
       // limit po IP-u (isti ip_hash koji vec biljezimo), s vecim pragom da legitimni dijeljeni
       // izlaz (faks, dom, knjiznica) ne padne. Oba su fail-open na gresci upita: radije propusti
-      // nego da srusi popravak, jer ovo nije sigurnosna granica nego zastita od farmanja.
+      // nego da srusi popravak, jer ovo nije sigurnosna granica nego zastita od farmanja. Trosak i tada
+      // omedjuje ukupna granica (free-total-cap.ts), koja je fail-closed i provjerena je prije tijela.
       //
       // BROJI SE SAMO POTROSNJA OVOG PROIZVODA, i to samo pokusaji koji su stigli do popravka:
       //  - 'rate_limited' retke MORAMO iskljuciti, inace svaki blokiran pokusaj sam sebi produzuje

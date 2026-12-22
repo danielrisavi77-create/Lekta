@@ -24,7 +24,7 @@ export function repairCostGuardProblems(src: string): string[] {
   if (over < 0 || (body >= 0 && over > body)) out.push('repair-docx: strop ishoda ne vraca 429 attempts_daily prije citanja tijela');
   const err = src.indexOf("if (attemptCap === 'error') return json({ error: 'unavailable' }, 503);");
   if (err < 0 || (body >= 0 && err > body)) out.push('repair-docx: necitljiv dnevnik pokusaja ne vraca 503 prije citanja tijela');
-  const reserve = src.indexOf('const attempt = await reserveAttempt(admin, user.id, REPAIR_UNCOUNTED_DAILY_CAP);');
+  const reserve = src.indexOf('const attempt = await reserveAttempt(admin, user.id, FREE_MODE ? 1 : REPAIR_UNCOUNTED_DAILY_CAP);');
   const reserveFail = src.indexOf("if (!attempt) return json({ error: 'unavailable' }, 503);");
   if (reserve < 0 || (body >= 0 && reserve > body)) out.push('repair-docx: pokusaj se ne rezervira prije citanja tijela');
   if (reserveFail < 0 || reserveFail < reserve || (body >= 0 && reserveFail > body)) {

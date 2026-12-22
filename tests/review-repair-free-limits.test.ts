@@ -30,6 +30,11 @@ describe('free repair limits review', () => {
         scope: 'statusi free i repair_failed po IP adresi u pomičnom prozoru od 24 sata',
       },
       {
+        name: 'REPAIR_FREE_TOTAL_DAILY_CAP',
+        value: 200,
+        scope: 'svi besplatni pokušaji svih korisnika zajedno u pomičnom prozoru od 24 sata; 0 znači nijedan',
+      },
+      {
         name: 'REPAIR_UNCOUNTED_DAILY_CAP',
         value: 30,
         scope: 'ishodi bez potrošnje kvote po korisniku u pomičnom prozoru od 24 sata',

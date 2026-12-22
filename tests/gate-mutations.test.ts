@@ -5166,7 +5166,7 @@ const MUTATIONS: Mutation[] = [
       "      await finishAttempt(admin, attempt, 'integrity_failed');\n", '',
       'repair-docx: odbijena isporuka se ne dopisuje na rezervaciju'],
     ['t84/repair-bez-rezervacije', 'pokusaj se ne rezervira prije tijela, pa neuspjeli upis na kraju ostavlja skupi rad nezabiljezen (Codex R3 runda 2 na #294)',
-      '    const attempt = await reserveAttempt(admin, user.id, REPAIR_UNCOUNTED_DAILY_CAP);\n', "    const attempt = { kind: 'off' } as const;\n",
+      '    const attempt = await reserveAttempt(admin, user.id, FREE_MODE ? 1 : REPAIR_UNCOUNTED_DAILY_CAP);\n', "    const attempt = { kind: 'off' } as const;\n",
       'repair-docx: pokusaj se ne rezervira prije citanja tijela'],
     ['t84/repair-rezervacija-fail-open', 'neuspjela rezervacija se ne odbija, pa skupi rad tece bez zapisa (Codex R3 runda 2 na #294)',
       "    if (!attempt) return json({ error: 'unavailable' }, 503);\n", '',

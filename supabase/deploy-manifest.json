@@ -336,6 +336,7 @@
         "REPAIR_FREE_DAILY_CAP",
         "REPAIR_FREE_IP_DAILY_CAP",
         "REPAIR_FREE_MODE",
+        "REPAIR_FREE_TOTAL_DAILY_CAP",
         "REPAIR_LOCAL_DISABLED",
         "REPAIR_LOCAL_ENABLED",
         "REPAIR_MAX_CONCURRENT",
@@ -463,7 +464,7 @@
       "reason": null
     }
   ],
-  "generatedAt": "2026-12-09T03:06:55.714Z",
-  "generatedFromCommit": "eb757c797d2851051b7fed5b64d4c61718243ab2",
+  "generatedAt": "2026-12-22T02:07:17.392Z",
+  "generatedFromCommit": "7bae80d6d4117e3857afd7db331e63f2c7d01551",
   "generator": "npm run deploy-manifest"
 }

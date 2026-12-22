@@ -18,6 +18,15 @@ describe('repairRateLimitMessage', () => {
     expect(msg).toContain('Novo pravo nije potrošeno');
   });
 
+  it('free_total kaze da su besplatni popravci za danas potroseni, a analiza i dokument su dostupni', () => {
+    const msg = repairRateLimitMessage('free_total');
+    expect(msg).toContain('Besplatni popravci za danas su potrošeni');
+    expect(msg).toContain('sutra');
+    expect(msg).toContain('Analiza i dalje radi');
+    expect(msg).toContain('dokument nije izgubljen');
+    expect(msg).not.toMatch(/[\u2013\u2014]/);
+  });
+
   it('ostali razlozi zadrzavaju dosadasnje poruke', () => {
     expect(repairRateLimitMessage('paid_daily')).toContain('Dnevni limit zahtjeva');
     expect(repairRateLimitMessage('free_ip')).toContain('mrežu/uređaj');
