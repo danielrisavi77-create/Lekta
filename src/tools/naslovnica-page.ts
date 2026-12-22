@@ -16,6 +16,7 @@ import { workTypeLabel } from '../config/config-loader';
 import { parseTitlePageParams, serializeTitlePageParams } from '../title-pages/title-page-params';
 import { readFacultyContext, saveFacultyContext, offerWorkspaceProfile } from './faculty-context';
 import { programSelection } from '../catalog/program-selection';
+import { displayName } from '../catalog/display-names.mjs';
 import type { WorkType } from '../profiles/profile-schema';
 import { renderTemplateSheet } from '../title-pages/render-sheet';
 
@@ -216,7 +217,7 @@ const hrSort = (a: { name: string }, b: { name: string }) => a.name.localeCompar
 function fillSelect(el: any, placeholder: string, items: Array<{ id?: string; name: string }>, useName = false) {
   if (!el) return;
   el.innerHTML = `<option value="">${escapeHtml(placeholder)}</option>` + items
-    .map((it) => `<option value="${escapeHtml(useName ? it.name : it.id || '')}">${escapeHtml(it.name)}</option>`)
+    .map((it) => `<option value="${escapeHtml(useName ? it.name : it.id || '')}">${escapeHtml(displayName(it.name))}</option>`)
     .join('');
 }
 
@@ -343,9 +344,9 @@ function onUnitChange() {
 }
 
 /** Kataloski nazivi programa znaju nositi sufiks u zagradama ("(zavrsni rad, ...)");
- *  za redak studija na naslovnici sufiks se skida (prezentacijski, katalog ostaje). */
+ *  za redak studija na naslovnici sufiks se skida i vraca se dijakritika (ispis, katalog ostaje). */
 function studyTextForProgram(program: string): string {
-  return program.replace(/\s*\([^)]*\)\s*$/, '').trim();
+  return displayName(program.replace(/\s*\([^)]*\)\s*$/, '').trim());
 }
 
 function onProgramChange() {

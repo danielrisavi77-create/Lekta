@@ -5,6 +5,7 @@
 // (semestar traje mjesecima), pa je localStorage, ne sessionStorage.
 import { safeStorageGet, STORAGE_KEYS } from '../shared/browser-storage';
 import kratice from '../../data/coverage/unit-kratice.json';
+import { displayName } from '../catalog/display-names.mjs';
 import type { WorkType } from '../profiles/profile-schema';
 
 export interface ToolFacultyContext {
@@ -94,7 +95,7 @@ export function offerWorkspaceProfile(
   button.type = 'button';
   button.className = 'btn btn-ghost btn-sm';
   button.dataset.workspaceProfile = unitId;
-  button.textContent = 'Primijeni ' + [alias, ctx.program].filter(Boolean).join(' · ');
+  button.textContent = 'Primijeni ' + [alias, ctx.program && displayName(ctx.program)].filter(Boolean).join(' · ');
   button.addEventListener('click', () => {
     apply({ ...ctx, unitId });
     select.focus();
