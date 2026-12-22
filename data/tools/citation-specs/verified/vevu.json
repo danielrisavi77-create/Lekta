@@ -49,12 +49,11 @@
         }
       },
       "clanak": {
-        "template": "{container} ({year}) {title}. {publisher}[[, {volume}]][[ ({issue})]][[, str. {pages}]].",
+        "template": "{container} ({year}) {title}. {publisher}[[, {published}]][[, str. {pages}]].",
         "provenance": {
           "kind": "rule-text",
           "quoteRaw": "Naslov novina (godina izdavanja) Naslov napisa: podnaslov. Nakladnik, datum, str. od-do.",
-          "sourcePage": "str. 12",
-          "note": "Izvor na mjestu iza nakladnika trazi datum, za koji obrazac nema polje; ondje se ispisuju svezak i broj ako su upisani."
+          "sourcePage": "str. 12"
         }
       },
       "mrezni": {
@@ -62,7 +61,7 @@
         "provenance": {
           "kind": "rule-text",
           "quoteRaw": "Naslov: podnaslov (godina izdanja). Dostupno na: URL [datum posjeta stranici]",
-          "sourcePage": "str. 12",
+          "sourcePage": "str. 13",
           "note": "Bez godine isti predlozak daje oblik za mreznu stranicu: 'Naslov stranice. Dostupno na: URL adresa [datum posjeta stranici]'."
         }
       }

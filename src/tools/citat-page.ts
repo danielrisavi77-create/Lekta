@@ -24,7 +24,7 @@ function esc(s: string): string {
 }
 
 // Sva opcionalna tekstualna polja (za readForm/clear/sample petlje).
-const TEXT_FIELDS = ['authors', 'title', 'container', 'editor', 'year', 'publisher', 'place', 'volume', 'issue', 'pages', 'url', 'doi', 'accessed', 'institution', 'workKind'];
+const TEXT_FIELDS = ['authors', 'title', 'container', 'editor', 'year', 'publisher', 'place', 'volume', 'issue', 'pages', 'url', 'doi', 'accessed', 'published', 'institution', 'workKind'];
 
 // Genericki izbor stila (kad fakultet nije odabran). Cuva se da se moze vratiti iz faculty-modea.
 const GENERIC_STYLE_HTML = `<option value="autor-godina">Autor-godina (društvene znanosti)</option>
@@ -688,7 +688,7 @@ function init() {
     set('#f-authors', 'Ivić, Ivan; Horvat, Ana');
     set('#f-title', 'Ustavno pravo Republike Hrvatske');
     set('#f-year', '2020'); set('#f-place', 'Zagreb'); set('#f-publisher', 'Narodne novine');
-    for (const key of ['container', 'editor', 'volume', 'issue', 'pages', 'url', 'doi', 'accessed', 'institution', 'workKind']) set('#f-' + key, '');
+    for (const key of ['container', 'editor', 'volume', 'issue', 'pages', 'url', 'doi', 'accessed', 'published', 'institution', 'workKind']) set('#f-' + key, '');
     if ($('#f-authors-org')) $('#f-authors-org').checked = false;
     syncVisibleFields();
     render();

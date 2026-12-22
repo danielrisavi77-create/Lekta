@@ -123,7 +123,7 @@ export interface CitationSpec {
 
 const PLACEHOLDERS = new Set([
   'authors', 'authorsShort', 'year', 'title', 'container', 'editor', 'place', 'publisher',
-  'volume', 'issue', 'pages', 'url', 'doi', 'doiUrl', 'link', 'accessed', 'institution', 'n',
+  'volume', 'issue', 'pages', 'url', 'doi', 'doiUrl', 'link', 'accessed', 'published', 'institution', 'n',
 ]);
 const SOURCE_TYPES_ALL: SourceType[] = ['knjiga', 'poglavlje', 'clanak', 'mrezni', 'zavrsni', 'propis'];
 
@@ -277,14 +277,17 @@ const RECOMMENDED_FALLBACK: Record<SourceType, string[]> = {
   propis: ['title', 'container'],
 };
 
+const templateKeys = (template: string) => [...template.matchAll(/\{(\w+)\}/g)].map((m) => m[1]);
+const requiredKeys = (template: string) => templateKeys(template.replace(/\[\[.*?\]\]/g, ''));
+
 /** Polja koja predlozak te vrste izvora obvezno ispisuje; obrazac ih mora ponuditi i kad ih opci
  *  popis (SOURCE_TYPE_FIELDS) nema, npr. mjesto kod zavrsnog rada ili donositelja kod propisa. */
 export function specFields(spec: CitationSpec, type: SourceType): Array<keyof CitationInput> {
   const st = spec.sourceTypes.find((t) => t.type === type);
   if (!st) return [];
-  // Oblik za izvor bez autora moze traziti svoje polje (vevu clanak: nakladnik).
-  const required = `${st.template} ${spec.noAuthor?.forms?.[type]?.template ?? ''}`.replace(/\[\[.*?\]\]/g, '');
-  const keys = [...required.matchAll(/\{(\w+)\}/g)].map((m) => m[1]);
+  // Oblik za izvor bez autora ima i polja koja opci popis nema (vevu: urednik knjige, datum objave);
+  // nude se i kad su neobavezna, jer se inace nigdje ne bi mogla upisati.
+  const keys = [...requiredKeys(st.template), ...templateKeys(spec.noAuthor?.forms?.[type]?.template ?? '')];
   // Kod zavrsnog rada container nosi vrstu rada; za nju postoji vlastito polje.
   return [...new Set(keys)].filter((k) => k in FIELD_NAMES && !(type === 'zavrsni' && k === 'container')) as Array<keyof CitationInput>;
 }
@@ -297,7 +300,7 @@ export function formatFromSpec(spec: CitationSpec, inp: CitationInput): Citation
   const list = parseAuthors(inp.authors);
 
   const values: Record<string, string> = {};
-  for (const k of ['year', 'title', 'container', 'editor', 'place', 'publisher', 'volume', 'issue', 'pages', 'url', 'doi', 'accessed', 'institution'] as const) {
+  for (const k of ['year', 'title', 'container', 'editor', 'place', 'publisher', 'volume', 'issue', 'pages', 'url', 'doi', 'accessed', 'published', 'institution'] as const) {
     values[k] = String(inp[k] ?? '').trim();
   }
   const kind = inp.type === 'zavrsni' ? String(inp.workKind ?? '').trim() : '';
@@ -320,7 +323,7 @@ export function formatFromSpec(spec: CitationSpec, inp: CitationInput): Citation
     // Popis se slaze po onome sto stvarno stoji na pocetku zapisa.
     const lead = form?.template.match(/\{(\w+)\}/)?.[1];
     sortAs = substitute || (lead ? values[lead] : '') || undefined;
-    values.authorsShort = rule?.inText || substitute || values.title;
+    values.authorsShort = rule?.inText || sortAs || values.title; // isti pocetak kao u popisu
     if (st.template.includes('{authors}')) {
       notes.push(substitute
         ? `Autor nije upisan, pa prema uputi fakulteta stoji „${substitute}”.`
@@ -341,7 +344,8 @@ export function formatFromSpec(spec: CitationSpec, inp: CitationInput): Citation
     }
   }
 
-  const req = st.requiredFields ?? RECOMMENDED_FALLBACK[inp.type] ?? [];
+  // Poseban oblik ima svoja obvezna polja: ne preporucuj svezak koji se u njemu ne ispisuje.
+  const req = form ? ['authors', ...requiredKeys(form.template)] : st.requiredFields ?? RECOMMENDED_FALLBACK[inp.type] ?? [];
   const missing = req
     .filter((f) => !(f === 'container' && kindInContainer))
     .filter((f) => !String((inp as unknown as Record<string, unknown>)[f] ?? '').trim())
@@ -349,11 +353,14 @@ export function formatFromSpec(spec: CitationSpec, inp: CitationInput): Citation
   const printsKind = kindInContainer || hasWorkKind(st.template);
   if (inp.type === 'zavrsni' && printsKind && !kind && !values.container) missing.push(fieldName('workKind'));
 
-  const used = new Set([...template.matchAll(/\{(\w+)\}/g)].map((m) => m[1]));
+  const used = new Set(templateKeys(template));
   if (used.has('doiUrl') || used.has('link')) used.add('doi');
   if (used.has('link')) used.add('url');
   if (printsKind) used.add('workKind');
   if (inp.type === 'propis' && !lawYear(inp)) used.add('year'); // godina je vec u broju glasila
+  if (form && used.has('published') && !values.published && (values.volume || values.issue)) {
+    notes.push('Uputa fakulteta umjesto sveska i broja traži datum objave: upiši ga u to polje.');
+  }
   notes.push(...unprintedNote(Object.keys(FIELD_NAMES).filter((k) =>
     !used.has(k) && String((inp as unknown as Record<string, unknown>)[k] ?? '').trim() !== '')));
 

@@ -236,23 +236,39 @@ function readBraced(s: string, open: number): [string, number] {
 // Rijeci po kojima se strani naziv tijela razlikuje od osobe; koristi ih samo uvoz, ne analiza.
 const FOREIGN_BODY = /\b(?:organi[sz]ation|agency|institute|university|council|commission|committee|association|department|ministry|office|bank|foundation|society|cent(?:re|er)|group|union|nations|forum|authority|executive|federation|network|programme|board|service|court|parliament)\b/i;
 
+// Domace tijelo koje zajednicki popis ustanova nema: "Hrvatska narodna banka", "Matica hrvatska".
+// Trazi se i rijec malim slovom, jer su Matica i Banka i prezimena.
+const isLocalBody = (name: string) => /(?:^|\s)(?:banka|matica)(?=\s|$)/i.test(name) && /\s\p{Ll}{4}/u.test(name);
+const PARTICLE = String.raw`(?:(?:van|von|der|den|de|di|da|do|dos|das|du|del|della|la|le|el|al|ten|ter|zu|zum|bin|ibn)\s+|d['’])`;
+const WORD = String.raw`\p{Lu}[\p{L}'’-]*`;
+const LAST_FIRST = new RegExp(String.raw`^${PARTICLE}*${WORD}(?:\s+${PARTICLE}*${WORD})*,\s*\p{Lu}[\p{L}.'’-]*(?:\s+(?:${PARTICLE}*\p{Lu}[\p{L}.'’-]*|van|von|de|da|di|der|den))*$`, 'u');
+const FIRST_LAST = new RegExp(String.raw`^(?:${WORD}\.?\s+)+${PARTICLE}*${WORD}$`, 'u');
+const LAST_INITIALS = new RegExp(String.raw`^(${PARTICLE}*${WORD}(?:\s+${PARTICLE}*${WORD})*)\s+((?:\p{Lu}\.?[\s-]?){1,3})$`, 'u');
+
 /** Ime bez zareza u RIS-u: oblik je dvosmislen, pa se rasporedi razumno i uvijek prijavi. */
 function looseName(raw: string, check: string[]): string {
   const name = raw.replace(/\s+/g, ' ').trim();
   if (!name || /,/.test(name) || !/\s/.test(name) || institution(name) === name) return name;
+  if (isLocalBody(name)) return asInstitution(name);
   check.push(name);
   if (FOREIGN_BODY.test(name)) return asInstitution(name);
-  const short = name.match(/^(\p{Lu}[\p{L}'’-]+(?: \p{Lu}[\p{L}'’-]+)?) (\p{Lu}{1,3})$/u); // "Horvat I", "Horvat IA"
-  return short ? `${short[1]}, ${[...short[2]].map((c) => `${c}.`).join(' ')}` : name;
+  const short = name.match(LAST_INITIALS); // "Horvat I", "Horvat I. A.", "van der Berg J"
+  return short ? `${short[1]}, ${[...short[2].replace(/[^\p{Lu}]/gu, '')].map((c) => `${c}.`).join(' ')}` : name;
 }
 
 /** Sadrzaj dvostrukih zagrada: ustanova, osim kad je ocito popis osoba ("Horvat, Ivan and Anić, Ana"). */
-function bracedNames(name: string, check: string[]): string {
+function bracedNames(raw: string, check: string[]): string {
+  const name = raw.replace(/\s+/g, ' ').trim().replace(/\s+and\s+others$/i, ''); // "and others" je "i dr."
+  if (FOREIGN_BODY.test(name)) return institution(name);
   const people = name.split(/\s+and\s+/i);
-  const person = /^\p{Lu}[\p{L}'’ -]*,\s*\p{Lu}[\p{L}.'’-]*(?:\s\p{Lu}[\p{L}.'’-]*){0,2}$/u;
-  if (!people.every((p) => person.test(p)) || FOREIGN_BODY.test(name)) return institution(name);
-  if (people.length === 1) check.push(name);
-  return people.join('; ');
+  const inverted = people.filter((p) => LAST_FIRST.test(p)).length;
+  if (inverted < people.length && !people.every((p) => LAST_FIRST.test(p) || FIRST_LAST.test(p))) return institution(name);
+  // Samo cisti popis "Prezime, Ime and Prezime, Ime" je siguran; sve ostalo korisnik mora vidjeti.
+  if (people.length === 1 || inverted < people.length) {
+    if (people.length === 1 && !inverted) return institution(name);
+    check.push(name);
+  }
+  return inverted ? people.join('; ') : institution(name);
 }
 
 /** BibTeX imena: " and " dijeli samo izvan zagrada, a "{Naziv}" u cjelini je ustanova. Radi nad

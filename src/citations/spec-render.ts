@@ -11,7 +11,7 @@
  */
 const TEMPLATE_KEYS = [
   'authors', 'authorsShort', 'year', 'title', 'container', 'editor', 'place', 'publisher', 'volume',
-  'issue', 'pages', 'url', 'doi', 'doiUrl', 'link', 'accessed', 'institution', 'n',
+  'issue', 'pages', 'url', 'doi', 'doiUrl', 'link', 'accessed', 'institution', 'n', 'published',
 ];
 const MOVED = '\uE1FF'; // staro mjesto naslova koji je preuzeo mjesto autora
 const full = (key: string) => String.fromCharCode(0xe000 + TEMPLATE_KEYS.indexOf(key));

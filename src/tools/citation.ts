@@ -37,6 +37,8 @@ export interface CitationInput {
   doi?: string;
   /** Datum pristupa mreznom izvoru, slobodan format (npr. "2. 7. 2026."). */
   accessed?: string;
+  /** Datum objave novinskog clanka, slobodan format; nudi ga samo stil koji ga ispisuje. */
+  published?: string;
   institution?: string;
   /** Vrsta zavrsnog rada kao izvora, npr. "diplomski rad" (izbor u obrascu: WORK_KINDS). */
   workKind?: string;
@@ -900,6 +902,7 @@ export const FIELD_NAMES: Partial<Record<keyof CitationInput, string>> = {
   url: 'poveznica',
   doi: 'DOI',
   accessed: 'datum pristupa',
+  published: 'datum objave',
   institution: 'ustanova',
   workKind: 'vrsta rada',
 };

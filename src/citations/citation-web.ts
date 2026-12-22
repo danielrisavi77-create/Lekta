@@ -67,6 +67,7 @@ const FIELD_LABEL: Record<string, string> = {
   doi: 'DOI (neobavezno)',
   url: 'Poveznica (URL)',
   accessed: 'Datum pristupa',
+  published: 'Datum objave (npr. 3. 5. 2019.)',
   institution: 'Ustanova',
   workKind: 'Vrsta rada',
 };

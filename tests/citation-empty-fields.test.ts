@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { describe, it, expect } from 'vitest';
 import { formatFromSpec, renderTemplate, validateCitationSpec, type CitationSpec } from '../src/citations/citation-spec';
-import { formatCitation, tidy, SOURCE_TYPE_FIELDS, type CitationInput, type CitationStyle, type SourceType } from '../src/tools/citation';
+import { fieldName, formatCitation, tidy, SOURCE_TYPE_FIELDS, type CitationInput, type CitationStyle, type SourceType } from '../src/tools/citation';
 
 const DIR = path.resolve(__dirname, '../data/tools/citation-specs/verified');
 const SPECS = fs.readdirSync(DIR).filter((f) => f.endsWith('.json')).sort()
@@ -18,7 +18,7 @@ const STYLES: CitationStyle[] = ['autor-godina', 'apa', 'harvard', 'chicago-auth
 const VALUES: Record<string, string> = {
   authors: 'Ivić, Ivan', title: 'Naslov', container: 'Zbornik', editor: 'M. Kovač', year: '2022', publisher: 'Naklada',
   place: 'Zagreb', volume: '12', issue: '37', pages: '10-20', url: 'https://primjer.hr/a', doi: '10.1234/abc',
-  accessed: '2. srpnja 2026', institution: 'Fakultet',
+  accessed: '2. srpnja 2026', published: '3. 5. 2019', institution: 'Fakultet',
 };
 
 function defects(output: string, template = ''): string[] {
@@ -53,12 +53,20 @@ describe('citat s praznim poljima', () => {
     const problems = new Map<string, string>();
     let checked = 0;
     for (const { file, spec } of SPECS) for (const st of spec.sourceTypes) {
-      const keys = [...new Set([...st.template.matchAll(/\{(\w+)\}/g)].map((m) => (m[1] === 'doiUrl' ? 'doi' : m[1])))];
+      const form = spec.noAuthor?.forms?.[st.type]?.template ?? '';
+      const keys = [...new Set([...`${st.template} ${form}`.matchAll(/\{(\w+)\}/g)].map((m) => (m[1] === 'doiUrl' ? 'doi' : m[1])))];
       for (const input of subsets(keys)) {
         checked++;
         const r = formatFromSpec(spec, { type: st.type, ...input } as CitationInput);
         const all = [
-          ...defects(r.citation, st.template), ...lost(r.citation, input),
+          ...defects(r.citation, st.template),
+          // Polje mora biti u citatu; ako ga primijenjeni oblik nema, mora biti imenovano u poruci.
+          ...lost(r.citation, input).filter((d) => {
+            const key = d.split(': ')[1];
+            const template = form && !input.authors ? form : st.template;
+            const printed = template.includes(`{${key}}`) || (key === 'doi' && /\{(?:doiUrl|link)\}/.test(template));
+            return printed || !r.notes.join().includes(fieldName(key));
+          }),
           ...(r.inText ? defects(r.inText, `${spec.inText.template}${spec.inText.withPagesTemplate ?? ''}`) : []).map((d) => `u tekstu: ${d}`),
         ];
         for (const d of all) {

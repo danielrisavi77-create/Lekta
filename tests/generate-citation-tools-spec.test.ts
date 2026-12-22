@@ -16,7 +16,7 @@ const TYPES: SourceType[] = ['knjiga', 'poglavlje', 'clanak', 'mrezni', 'zavrsni
 const FULL = {
   authors: 'Ivić, Ivan; Horvat, Ana; Anić, Ana; Babić, B.', title: 'Naslov', container: 'Zbornik', editor: 'M. Kovač', year: '2022',
   publisher: 'Naklada', place: 'Zagreb', volume: '12', issue: '3', pages: '10-20', url: 'https://primjer.hr/a', doi: '10.1234/abc',
-  accessed: '2. 7. 2026.', institution: 'Fakultet',
+  accessed: '2. 7. 2026.', published: '3. 5. 2019.', institution: 'Fakultet',
 };
 
 describe('generate-citation-tools: spec na statickoj stranici', () => {

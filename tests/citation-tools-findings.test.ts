@@ -244,4 +244,50 @@ describe('neovisni pregled PR-a 531', () => {
     parseForReview('Zakon ' + '(a, '.repeat(20_000));
     expect(performance.now() - start).toBeLessThan(10_000);
   }, 120_000);
+
+  it('zagrade: cestice, "and others" i imena bez zareza', () => {
+    const berg = { last: 'van der Berg', first: 'Jan' }; const horvat = { last: 'Horvat', first: 'Ivan' };
+    const cases: Array<[string, unknown[], string[]]> = [
+      ['{van der Berg, Jan and Horvat, Ivan}', [berg, horvat], []],
+      ['{Horvat, Ivan and Anić, Ana and others}', [horvat, { last: 'Anić', first: 'Ana' }], []],
+      ['{Berg, Jan van der and Horvat, Ivan}', [{ last: 'Berg', first: 'Jan van der' }, horvat], []],
+      ['{Ivan Horvat and Ana Anić}', [{ last: 'Ivan Horvat and Ana Anić', first: '' }], ['Ivan Horvat and Ana Anić']],
+      ['{Horvat, Ivan and Ana Anić}', [horvat, { last: 'Anić', first: 'Ana' }], ['Horvat, Ivan and Ana Anić']],
+      ['{Marks and Spencer}', [{ last: 'Marks and Spencer', first: '' }], []],
+      ['{World Health Organization and others}', [{ last: 'World Health Organization', first: '' }], []],
+      ['{Matica hrvatska}', [{ last: 'Matica hrvatska', first: '' }], []],
+    ];
+    for (const [author, people, check] of cases) {
+      expect(parseAuthors(bib(author).fields.authors), author).toEqual(people);
+      expect(bib(author).check, author).toEqual(check);
+    }
+  });
+
+  it('RIS: inicijali s tockom, cestice i domaca tijela', () => {
+    for (const [raw, last, first] of [['Horvat I.', 'Horvat', 'I.'], ['Horvat I. A.', 'Horvat', 'I. A.'], ['van der Berg J', 'van der Berg', 'J.']]) {
+      expect(parseAuthors(ris(raw).fields.authors), raw).toEqual([{ last, first }]);
+      expect(ris(raw).check, raw).toEqual([raw]);
+    }
+    for (const org of ['Hrvatska narodna banka', 'Matica hrvatska']) {
+      expect(parseAuthors(ris(org).fields.authors), org).toEqual([{ last: org, first: '' }]);
+      expect(ris(org).check, org).toEqual([]);
+    }
+    expect(ris('Matica Ivan').check).toEqual(['Matica Ivan']);
+  });
+
+  it('VEVU bez autora: polja su dostupna, a na mjestu datuma stoji samo datum', () => {
+    const vevu = spec('vevu');
+    expect(visibleFields('knjiga', vevu)).toContain('editor');
+    expect(visibleFields('clanak', vevu)).toEqual(expect.arrayContaining(['publisher', 'published']));
+    expect(visibleFields('clanak', spec('pbf'))).not.toContain('published');
+    const article: CitationInput = { type: 'clanak', title: 'Naslov', container: 'Vjesnik', year: '2019', publisher: 'Naklada', pages: '3-4', volume: '12', issue: '5' };
+    const plain = cite('vevu', article);
+    expect(plain.citation).toBe('Vjesnik (2019) Naslov. Naklada, str. 3-4.');
+    expect(plain.missing).toEqual(['autor']);
+    expect(plain.inText).toBe('(Vjesnik, 2019)');
+    expect(plain.notes.join(' ')).toMatch(/traži datum objave.*ne ispisuje: godište\/svezak, broj/);
+    expect(cite('vevu', { ...article, published: '3. 5. 2019.' }).citation).toBe('Vjesnik (2019) Naslov. Naklada, 3. 5. 2019., str. 3-4.');
+    expect(cite('vevu', { ...article, pages: '', published: '3. 5. 2019.' }).citation).toBe('Vjesnik (2019) Naslov. Naklada, 3. 5. 2019.');
+    expect(vevu.noAuthor?.forms?.mrezni?.provenance.sourcePage).toBe('str. 13');
+  });
 });
