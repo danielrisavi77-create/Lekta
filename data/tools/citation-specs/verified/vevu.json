@@ -38,6 +38,15 @@
   "bibliography": {
     "sort": "alphabetical"
   },
+  "noAuthor": {
+    "titleEnd": ".",
+    "provenance": {
+      "kind": "rule-text",
+      "quoteRaw": "kod knjiga koje nemaju podatak o autoru navodi se: Naslov. (godina izdavanja) urednik: Prezime i ime. Mjesto izdavanja: Nakladnik.",
+      "sourcePage": "str. 1",
+      "note": "Izvor je prilog iste ustanove, vevu-prilog4-diplomski."
+    }
+  },
   "sourceTypes": [
     {
       "type": "knjiga",
@@ -116,7 +125,7 @@
     },
     {
       "type": "zavrsni",
-      "template": "{authors} ({year}) {title} (zavrsni rad). {place}: {institution}.",
+      "template": "{authors} ({year}) {title} (završni rad). {place}: {institution}.",
       "requiredFields": [
         "authors",
         "title",

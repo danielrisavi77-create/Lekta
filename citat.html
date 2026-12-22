@@ -51,6 +51,9 @@
 .out.empty{color:var(--muted);font-style:italic;text-indent:0;padding-left:0}
 .out-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
 .out-hint{font-size:13px;margin:12px 0 0}
+.field label.check{display:flex;align-items:center;gap:8px;min-height:44px;margin:4px 0 0;font-size:13px;font-weight:500;color:var(--muted);cursor:pointer}
+.field label.check input{width:18px;height:18px;margin:0;flex:none}
+.bulk-notes{padding-left:18px}
 .out-hint.warn{color:var(--warn)}.out-hint.ok{color:var(--ok)}
 .out-intext{margin:12px 0 0;font-size:14px;color:var(--text)}
 .out-intext-label{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-right:6px}
@@ -239,6 +242,7 @@
       <div class="field" data-field="authors">
         <label for="f-authors">Autor(i)</label>
         <textarea id="f-authors" placeholder="Ivić, Ivan; Horvat, Ana (jedan po retku ili odvojeno ;)"></textarea>
+        <label class="check" for="f-authors-org"><input id="f-authors-org" type="checkbox"> Autor je ustanova ili organizacija</label>
         <p class="sub" id="f-authors-preview" aria-live="polite" hidden></p>
       </div>
       <div class="field" data-field="title">
@@ -282,6 +286,18 @@
           <label for="f-publisher">Izdavač</label>
           <input id="f-publisher" type="text" placeholder="Narodne novine">
         </div>
+      </div>
+      <div class="field" data-field="workKind" style="display:none">
+        <label for="f-workKind">Vrsta rada</label>
+        <select id="f-workKind">
+          <option value="">Nije odabrano</option>
+          <option value="završni rad">završni rad</option>
+          <option value="diplomski rad">diplomski rad</option>
+          <option value="specijalistički rad">specijalistički rad</option>
+          <option value="magistarski rad">magistarski rad</option>
+          <option value="doktorski rad">doktorski rad</option>
+          <option value="doktorska disertacija">doktorska disertacija</option>
+        </select>
       </div>
       <div class="field" data-field="institution" style="display:none">
         <label for="f-institution">Ustanova (za završni rad)</label>

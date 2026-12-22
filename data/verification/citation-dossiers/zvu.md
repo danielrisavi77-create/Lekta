@@ -47,7 +47,7 @@ NAPOMENA: Prilog 3 (Navodjenje popisa literature) prikazuje samo tri oblika natu
 ## zavrsni  [str. 2] (derived)
 Otvori PDF: `data/sources/zvu/zvu-pravilnik-zavrsni-2015.pdf#page=2`
 ```
-TEMPLATE: {authors}. {title} [zavrsni rad].[[ {place}:]] {institution}; {year}.
+TEMPLATE: {authors}. {title} [završni rad].[[ {place}:]] {institution}; {year}.
 QUOTE   : Završni rad je samostalni pisani rad studenta u kojem student pod vodstvom mentora   [grep: OK]
 IZVOR   : (nema worked-examplea; provjeri template rucno protiv pravila u PDF-u)
 NAPOMENA: Prilog 3 ne prikazuje kako se zavrsni/diplomski rad NAVODI kao izvor u popisu literature (obuhvaca knjigu, clanak, zbornik). Predlozak je izveden iz oblika za knjigu: izdavac zamijenjen ustanovom, dodana oznaka vrste rada '[zavrsni rad]'. Potvrditi ili oboriti pri verifikaciji.

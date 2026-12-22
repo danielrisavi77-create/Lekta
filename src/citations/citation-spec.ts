@@ -13,9 +13,10 @@
  * ISKLJUCIVO verified/ (gate u generatoru + tests/citation-specs.test.ts).
  */
 import {
-  parseAuthors, tidy, doiUrl, initials,
+  parseAuthors, tidy, doiUrl, initials, fieldName, unprintedNote, FIELD_NAMES,
   type CitationInput, type CitationResult, type SourceType, type ParsedAuthor,
 } from '../tools/citation';
+import { hasWorkKind, renderSpecTemplate, titleInsteadOfAuthor, withWorkKind } from './spec-render';
 
 export interface AuthorFormatOptions {
   /** family-first: "Prezime, I."; given-first: "I. Prezime". */
@@ -97,6 +98,16 @@ export interface CitationSpec {
   /** Za style-pin: dokaz da izvor PROPISUJE standardni stil (quoteRaw + sourcePage).
    *  Pin ne nosi vlastite predloske; renderira obiteljski motor, spec dodaje provenijenciju. */
   evidence?: SpecProvenance | null;
+  /** Izvor bez autora, SAMO kad ga sluzbena uputa izricito propisuje; inace naslov preuzima mjesto
+   *  autora (spec-render.ts). `text` zamjenjuje autora u popisu za navedene vrste ("Anonymous"),
+   *  `inText` u tekstu, a `titleEnd` je znak izmedju naslova i godine kad naslov stoji prvi. */
+  noAuthor?: {
+    text?: string;
+    types?: SourceType[];
+    inText?: string;
+    titleEnd?: string;
+    provenance: SpecProvenance;
+  } | null;
   /** Kontradikcije/nesigurnosti za covjeka (draft faza). */
   contradictions?: string[];
   /** Facultet-siroki facultyId (npr. "unizd") moze agregirati profile iz VISE odjela pod
@@ -223,6 +234,12 @@ export function validateCitationSpec(spec: unknown): string[] {
       }
     }
   }
+  if (s.noAuthor && !s.noAuthor.provenance?.quoteRaw) errs.push('noAuthor bez provenance.quoteRaw');
+  if (s.noAuthor && s.status === 'verified' && s.noAuthor.provenance?.sourcePage == null) {
+    errs.push('noAuthor: verified spec s sourcePage=null');
+  }
+  if (JSON.stringify([s.authorFormat, s.inText?.template, (s.sourceTypes ?? []).map((t) => [t.template, t.example])] )
+    .includes('\uFFFD')) errs.push('oblik ili primjer sadrzi osteceni znak U+FFFD');
   if (s.outcome === 'style-pin') {
     if (!s.evidence || !s.evidence.quoteRaw) errs.push('style-pin bez evidence.quoteRaw (dokaz da izvor propisuje stil)');
   }
@@ -253,42 +270,78 @@ const RECOMMENDED_FALLBACK: Record<SourceType, string[]> = {
   zavrsni: ['authors', 'title', 'year', 'institution'],
   propis: ['title', 'container'],
 };
-const FIELD_LABEL: Record<string, string> = {
-  authors: 'autor', title: 'naslov', container: 'izvor (časopis/zbornik/službeni list)',
-  editor: 'urednik', year: 'godina', publisher: 'izdavač', url: 'poveznica', institution: 'ustanova',
-};
+
+/** Polja koja predlozak te vrste izvora obvezno ispisuje; obrazac ih mora ponuditi i kad ih opci
+ *  popis (SOURCE_TYPE_FIELDS) nema, npr. mjesto kod zavrsnog rada ili donositelja kod propisa. */
+export function specFields(spec: CitationSpec, type: SourceType): Array<keyof CitationInput> {
+  const st = spec.sourceTypes.find((t) => t.type === type);
+  if (!st) return [];
+  const required = st.template.replace(/\[\[.*?\]\]/g, '');
+  const keys = [...required.matchAll(/\{(\w+)\}/g)].map((m) => m[1]);
+  // Kod zavrsnog rada container nosi vrstu rada; za nju postoji vlastito polje.
+  return [...new Set(keys)].filter((k) => k in FIELD_NAMES && !(type === 'zavrsni' && k === 'container')) as Array<keyof CitationInput>;
+}
 
 /** Vjeran render po verificiranom specu. Isti CitationResult ugovor kao formatCitation.
  *  Style-pin specovi nemaju predloske (renderira ih obiteljski motor) - guard vraca prazno. */
 export function formatFromSpec(spec: CitationSpec, inp: CitationInput): CitationResult {
   const st = spec.sourceTypes.find((t) => t.type === inp.type) ?? spec.sourceTypes[0];
-  if (!st) return { citation: '', inText: '', missing: [] };
+  if (!st) return { citation: '', inText: '', missing: [], notes: [] };
   const list = parseAuthors(inp.authors);
 
   const values: Record<string, string> = {};
   for (const k of ['year', 'title', 'container', 'editor', 'place', 'publisher', 'volume', 'issue', 'pages', 'url', 'doi', 'accessed', 'institution'] as const) {
     values[k] = String(inp[k] ?? '').trim();
   }
+  const kind = inp.type === 'zavrsni' ? String(inp.workKind ?? '').trim() : '';
+  const kindInContainer = inp.type === 'zavrsni' && st.template.includes('{container}');
+  if (kindInContainer && !values.container) values.container = kind;
   values.authors = authorsFromOptions(list, spec.authorFormat);
   values.authorsShort = authorsShortFrom(list, spec.inText.authorsShort);
   values.doiUrl = doiUrl(inp.doi);
   values.link = values.doiUrl || values.url;
 
-  const citation = tidy(renderTemplate(st.template, values));
+  let template = withWorkKind(st.template, kind);
+  const notes: string[] = [];
+  if (!list.length && values.title) {
+    const rule = spec.noAuthor;
+    const substitute = rule?.text && (!rule.types || rule.types.includes(st.type)) ? rule.text : '';
+    if (substitute) values.authors = substitute;
+    else template = titleInsteadOfAuthor(template, rule?.titleEnd);
+    values.authorsShort = rule?.inText || substitute || values.title;
+    if (st.template.includes('{authors}')) {
+      notes.push(substitute
+        ? `Autor nije upisan, pa prema uputi fakulteta stoji „${substitute}”.`
+        : 'Autor nije upisan, pa je naslov na njegovom mjestu.');
+    }
+  }
+
+  const citation = tidy(renderSpecTemplate(template, values));
 
   let inText = '';
   if ((spec.inText.mode === 'author-year' || spec.inText.mode === 'author-page') && spec.inText.template) {
     const tpl = values.pages && spec.inText.withPagesTemplate ? spec.inText.withPagesTemplate : spec.inText.template;
-    if (values.authorsShort || values.year) {
-      if (!values.year) values.year = 'bez dat.';
-      inText = tidy(renderTemplate(tpl, values));
+    if (values.authorsShort) {
+      // Propis se prepoznaje po nazivu; "bez dat." uz zakon bio bi netocan podatak.
+      const year = values.year || (inp.type === 'propis' && !list.length ? '' : 'bez dat.');
+      inText = tidy(renderSpecTemplate(tpl, { ...values, year }));
     }
   }
 
   const req = st.requiredFields ?? RECOMMENDED_FALLBACK[inp.type] ?? [];
   const missing = req
+    .filter((f) => !(f === 'container' && kindInContainer))
     .filter((f) => !String((inp as unknown as Record<string, unknown>)[f] ?? '').trim())
-    .map((f) => FIELD_LABEL[f] ?? f);
+    .map(fieldName);
+  const printsKind = kindInContainer || hasWorkKind(st.template);
+  if (inp.type === 'zavrsni' && printsKind && !kind && !values.container) missing.push(fieldName('workKind'));
 
-  return { citation, inText, missing };
+  const used = new Set([...template.matchAll(/\{(\w+)\}/g)].map((m) => m[1]));
+  if (used.has('doiUrl') || used.has('link')) used.add('doi');
+  if (used.has('link')) used.add('url');
+  if (printsKind) used.add('workKind');
+  notes.push(...unprintedNote(Object.keys(FIELD_NAMES).filter((k) =>
+    !used.has(k) && String((inp as unknown as Record<string, unknown>)[k] ?? '').trim() !== '')));
+
+  return { citation, inText, missing, notes };
 }

@@ -12,7 +12,7 @@ QUOTE   : Željko MARDEŠIĆ, Rascjep u svetome, Zagreb, 2007.   [grep: OK]
 IZVOR   : Zeljko MARDESI, Rascjep u svetome, Zagreb, 2007.
 RENDER  : Zeljko MARDESI, Rascjep u svetome, Zagreb, 2007.
 VERDIKT : MATCH (uz dijakriticku normalizaciju)
-NAPOMENA: Prvo navodenje u biljesci: Ime PREZIME (prezime verzalom), naslov, mjesto, godina; IZDAVAC SE NE NAVODI. Drugi primjer: 'Theodor SCHNITZLER, O znacenju sakramenata, Zagreb, 1998.' Vise autora: 'Angelo SCOLA � Gilfredo MARENGO � Javier P. L�PEZ, Covjek kao osoba. Teoloska antropologija, Zagreb, 2003.' (str. 9); znak izmedu autora ostecen u ekstrakciji. Prezime se unosi velikim slovima u polju autora jer authorFormat nema opciju verzala.
+NAPOMENA: Prvo navodenje u biljesci: Ime PREZIME (prezime verzalom), naslov, mjesto, godina; IZDAVAC SE NE NAVODI. Drugi primjer: 'Theodor SCHNITZLER, O znacenju sakramenata, Zagreb, 1998.' Vise autora: 'Angelo SCOLA – Gilfredo MARENGO – Javier P. LÓPEZ, Covjek kao osoba. Teoloska antropologija, Zagreb, 2003.' (str. 9). Prezime se unosi velikim slovima u polju autora jer authorFormat nema opciju verzala.
 ```
 
 ## poglavlje  [str. 9] (derived)
@@ -29,8 +29,8 @@ Otvori PDF: `data/sources/kbf/kbf-upute-zavrsni-diplomski-2017.pdf#page=10`
 ```
 TEMPLATE: {authors}, {title}, u: {container}, {year}.
 QUOTE   : Christoph SCHÖNBORN, Finding design in nature, u: The New York Times, 7.   [grep: OK]
-IZVOR   : Christoph SCH�NBORN, Finding design in nature, u: The New York Times, 7. VII. 2005.
-RENDER  : Christoph SCH�NBORN, Finding design in nature, u: The New York Times, 7. VII. 2005.
+IZVOR   : Christoph SCHÖNBORN, Finding design in nature, u: The New York Times, 7. VII. 2005.
+RENDER  : Christoph SCHÖNBORN, Finding design in nature, u: The New York Times, 7. VII. 2005.
 VERDIKT : MATCH (uz dijakriticku normalizaciju)
 NAPOMENA: Primjer je novinski clanak, prelomljen u izvoru: '... The New York Times, 7. VII. 2005.' Puni datum ide u polje year (bez zavrsne tocke, dodaje je predlozak). Oblik za clanak u znanstvenom casopisu (godiste, broj, raspon stranica) NIJE uhvacen ekstrakcijom; pri verifikaciji dopuniti iz uputa Bogoslovske smotre.
 ```
@@ -67,7 +67,7 @@ NAPOMENA: Ni ekstrakcija ni vidljivi dio uputa Bogoslovske smotre ne donose prim
 ## Kontradikcije / otvorena pitanja
 - PRIOR iz profila je chicago-notes, a izvor ne imenuje Chicago: propisuje pravila casopisa Bogoslovska smotra (vlastiti fusnotni stil s primjerima), pa custom-spec zamjenjuje prior; smjer (fusnote) je isti, stil nije Chicago.
 - Radovi iz podrucja povijesti moraju slijediti upute casopisa Croatica christiana periodica (str. 8); te upute nisu donesene u ekstrakciji i NISU pokrivene ovim nacrtom.
-- Separator izmedu vise autora je u ekstrakciji ostecen znak (' � ', vjerojatno crtica); ostavljen doslovno, utvrditi stvarni glif iz PDF-a pri verifikaciji.
+- Separator izmedu vise autora bio je u nacrtu ostecen znak; u snapshotu (str. 9) je crtica: 'Angelo SCOLA – Gilfredo MARENGO – Javier P. LÓPEZ'.
 - Primjeri su oblik PRVOG navodenja u biljesci (Ime PREZIME); popis Literatura je numeriran i abecedan po prezimenu autora (str. 6), ali oblik retka u popisu nije prikazan u ekstrakciji, potvrditi pri verifikaciji sortira li se i preslaguje li se ime.
 - Prezime se u izvoru pise verzalom (velikim slovima); authorFormat nema opciju verzala pa se prezime unosi velikim slovima u polju autora.
 - Ponovljeno navodenje ('2. Pri ponovnome navoenju nekoga djela...', str. 10) postoji u izvoru ali je sadrzaj odrezan u ekstrakciji; izvan dosega generatora.

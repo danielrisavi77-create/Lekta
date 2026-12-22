@@ -82,11 +82,11 @@ grf.json clanak | I. Ivić, A. Horvat, Zbornik radova, 12 (2022), 10-20. |
 grf.json mrezni | I. Ivić, A. Horvat, Naslov djela, https://primjer.hr/a, 2. 7. 2026. | 
 grf.json zavrsni | I. Ivić, A. Horvat, Naslov djela, diplomski rad, Fakultet, Zagreb, 2022. | 
 grf.json propis | Naslov djela, Zbornik radova, 3. | 
-kbf.json knjiga | Ivan Ivić � Ana Horvat, Naslov djela, Zagreb, 2022. | 
-kbf.json poglavlje | Ivan Ivić � Ana Horvat, Naslov djela, u: M. Kovač (ur.), Zbornik radova, Zagreb, 2022. | 
-kbf.json clanak | Ivan Ivić � Ana Horvat, Naslov djela, u: Zbornik radova, 2022. | 
-kbf.json mrezni | Ivan Ivić � Ana Horvat, Naslov djela (2022), u: https://primjer.hr/a (2. 7. 2026.). | 
-kbf.json zavrsni | Ivan Ivić � Ana Horvat, Naslov djela, Fakultet, Zagreb, 2022. | 
+kbf.json knjiga | Ivan Ivić – Ana Horvat, Naslov djela, Zagreb, 2022. | 
+kbf.json poglavlje | Ivan Ivić – Ana Horvat, Naslov djela, u: M. Kovač (ur.), Zbornik radova, Zagreb, 2022. | 
+kbf.json clanak | Ivan Ivić – Ana Horvat, Naslov djela, u: Zbornik radova, 2022. | 
+kbf.json mrezni | Ivan Ivić – Ana Horvat, Naslov djela (2022), u: https://primjer.hr/a (2. 7. 2026.). | 
+kbf.json zavrsni | Ivan Ivić – Ana Horvat, Naslov djela, Fakultet, Zagreb, 2022. | 
 kbf.json propis | Naslov djela, u: Zbornik radova, br. 3, 2022. | 
 kemos.json knjiga | I. Ivić, A. Horvat, Naslov djela, Naklada, Zagreb, 2022, p. 10-20. | 
 kemos.json poglavlje | I. Ivić, A. Horvat, Naslov djela, u: Zbornik radova, Naklada, Zagreb, 2022, p. 10-20. | 
@@ -134,13 +134,13 @@ mev-harvard.json knjiga | Ivić, I.; Horvat, A. (2022). Naslov djela. 12. izd. Z
 mev-harvard.json poglavlje | Ivić, I.; Horvat, A. (2022). Naslov djela. U: M. Kovač (ur.), Zbornik radova. Zagreb, Naklada. 10-20. | (Ivić i Horvat, 2022)
 mev-harvard.json clanak | Ivić, I.; Horvat, A. (2022). "Naslov djela", Zbornik radova, vol. 12(3), 10-20. | (Ivić i Horvat, 2022)
 mev-harvard.json mrezni | Ivić, I.; Horvat, A. Naslov djela. https://primjer.hr/a (2. 7. 2026.) | (Ivić i Horvat, 2022)
-mev-harvard.json zavrsni | Ivić, I.; Horvat, A. (2022). Naslov djela. Zavrsni rad. Zagreb, Fakultet. | (Ivić i Horvat, 2022)
+mev-harvard.json zavrsni | Ivić, I.; Horvat, A. (2022). Naslov djela. Završni rad. Zagreb, Fakultet. | (Ivić i Horvat, 2022)
 mev-harvard.json propis | Naslov djela (2022). Zbornik radova, 3. | (Ivić i Horvat, 2022)
 mev-vancouver.json knjiga | Ivić, I.; Horvat, A. (2022). Naslov djela. 12. izd. Zagreb, Naklada. | 
 mev-vancouver.json poglavlje | Ivić, I.; Horvat, A. (2022). Naslov djela. U: M. Kovač (ur.), Zbornik radova. Zagreb, Naklada. 10-20. | 
 mev-vancouver.json clanak | Ivić, I.; Horvat, A. (2022). "Naslov djela", Zbornik radova, vol. 12(3), 10-20. | 
 mev-vancouver.json mrezni | Ivić, I.; Horvat, A. Naslov djela. https://primjer.hr/a (2. 7. 2026.) | 
-mev-vancouver.json zavrsni | Ivić, I.; Horvat, A. (2022). Naslov djela. Zavrsni rad. Zagreb, Fakultet. | 
+mev-vancouver.json zavrsni | Ivić, I.; Horvat, A. (2022). Naslov djela. Završni rad. Zagreb, Fakultet. | 
 mev-vancouver.json propis | Naslov djela (2022). Zbornik radova, 3. | 
 pbf.json knjiga | Ivić, I., Horvat, A. (2022) Naslov djela, 12. izd., Naklada, Zagreb. | (Ivić i Horvat, 2022)
 pbf.json poglavlje | Ivić, I., Horvat, A. (2022) Naslov djela. U: M. Kovač (ur.) Zbornik radova, 12. izd., Naklada, Zagreb, str. 10-20. | (Ivić i Horvat, 2022)
@@ -242,7 +242,7 @@ unipu-harvard.json knjiga | IVIĆ, I. i HORVAT, A. (2022.) Naslov djela. 12. Zag
 unipu-harvard.json poglavlje | IVIĆ, I. i HORVAT, A. (2022.) Naslov djela. U: M. Kovač (ur.) Zbornik radova (str. 10-20). Zagreb: Naklada. | (Ivić i Horvat, 2022., str. 10-20)
 unipu-harvard.json clanak | IVIĆ, I. i HORVAT, A. (2022.) Naslov djela. Zbornik radova. 12 (3). str. 10-20. | (Ivić i Horvat, 2022., str. 10-20)
 unipu-harvard.json mrezni | IVIĆ, I. i HORVAT, A. (2022.) Naslov djela. Zbornik radova. [Online] 12 (3). str.10-20. Dostupno na: https://primjer.hr/a. [Pristupljeno: 2. 7. 2026.] | (Ivić i Horvat, 2022., str. 10-20)
-unipu-harvard.json zavrsni | IVIĆ, I. i HORVAT, A. (2022.) Naslov djela. Zavrsni rad. Zagreb: Fakultet. | (Ivić i Horvat, 2022., str. 10-20)
+unipu-harvard.json zavrsni | IVIĆ, I. i HORVAT, A. (2022.) Naslov djela. Završni rad. Zagreb: Fakultet. | (Ivić i Horvat, 2022., str. 10-20)
 unipu-harvard.json propis | Naslov djela (2022.) Zbornik radova 3. | (Ivić i Horvat, 2022., str. 10-20)
 unizd-fusnote.json knjiga | Ivić, I., Horvat, A. Naslov djela. 12. Zagreb: Naklada, 2022., str. 10-20. | 
 unizd-fusnote.json poglavlje | Ivić, I., Horvat, A. Naslov djela. // Zbornik radova / M. Kovač. 12. Zagreb: Naklada, 2022. str. 10-20. | 
@@ -260,7 +260,7 @@ veleknin.json knjiga | Ivić, I., Horvat, A. (2022): Naslov djela. Naklada, Zagr
 veleknin.json poglavlje | Ivić, I., Horvat, A. (2022): Naslov djela. U: M. Kovač (ur.), Zbornik radova. Naklada, Zagreb. | (Ivić i Horvat, 2022)
 veleknin.json clanak | Ivić, I., Horvat, A. (2022): Naslov djela. Zbornik radova, 12(3): 10-20. | (Ivić i Horvat, 2022)
 veleknin.json mrezni | Ivić, I., Horvat, A. (2022): Naslov djela. Dostupno na: https://primjer.hr/a (pristupljeno 2. 7. 2026.). | (Ivić i Horvat, 2022)
-veleknin.json zavrsni | Ivić, I., Horvat, A. (2022): Naslov djela. Zavrsni rad. Fakultet, Zagreb. | (Ivić i Horvat, 2022)
+veleknin.json zavrsni | Ivić, I., Horvat, A. (2022): Naslov djela. Završni rad. Fakultet, Zagreb. | (Ivić i Horvat, 2022)
 veleknin.json propis | Naslov djela (2022): Zbornik radova, 3. | (Ivić i Horvat, 2022)
 veleri.json knjiga | Ivić, I., Horvat, A., Naslov djela, 12, Naklada, Zagreb, 2022. | (Ivić, Horvat, 2022, 10-20)
 veleri.json poglavlje | Ivić, I., Horvat, A., Naslov djela, Zbornik radova, Naklada, Zagreb, 2022., str. 10-20. | (Ivić, Horvat, 2022, 10-20)
@@ -272,25 +272,25 @@ vevu.json knjiga | Ivić, I. et al (2022) Naslov djela. Zagreb: Naklada. | (Ivi�
 vevu.json poglavlje | Ivić, I. et al (2022) Naslov djela. U: M. Kovač (ur.) Zbornik radova (str. 10-20). Zagreb: Naklada. | (Ivić i Horvat, 2022)
 vevu.json clanak | Ivić, I. et al (2022) Naslov djela. Zbornik radova 12(3): 10-20. | (Ivić i Horvat, 2022)
 vevu.json mrezni | Ivić, I. et al (2022) Naslov djela. https://primjer.hr/a Pristupljeno 2. 7. 2026. | (Ivić i Horvat, 2022)
-vevu.json zavrsni | Ivić, I. et al (2022) Naslov djela (zavrsni rad). Zagreb: Fakultet. | (Ivić i Horvat, 2022)
+vevu.json zavrsni | Ivić, I. et al (2022) Naslov djela (završni rad). Zagreb: Fakultet. | (Ivić i Horvat, 2022)
 vevu.json propis | Naslov djela. Zbornik radova 3. | (Ivić i Horvat, 2022)
 vhzk.json knjiga | Ivić, I. i Horvat, A., (2022), Naslov djela, 12, Zagreb: Naklada. | (Ivić i Horvat, 2022)
 vhzk.json poglavlje | Ivić, I. i Horvat, A., (2022), Naslov djela, u: M. Kovač (ur.), Zbornik radova, 12, Zagreb: Naklada. | (Ivić i Horvat, 2022)
 vhzk.json clanak | Ivić, I. i Horvat, A., (2022), Naslov djela, Zbornik radova, 12(3), str. 10-20. | (Ivić i Horvat, 2022)
 vhzk.json mrezni | Ivić, I. i Horvat, A., (2022), Naslov djela, dostupno na: https://primjer.hr/a (pristupljeno: 2. 7. 2026.). | (Ivić i Horvat, 2022)
-vhzk.json zavrsni | Ivić, I. i Horvat, A., (2022), Naslov djela (zavrsni rad), Zagreb: Fakultet. | (Ivić i Horvat, 2022)
+vhzk.json zavrsni | Ivić, I. i Horvat, A., (2022), Naslov djela (završni rad), Zagreb: Fakultet. | (Ivić i Horvat, 2022)
 vhzk.json propis | Naslov djela, Zbornik radova, br. 3. | (Ivić i Horvat, 2022)
 vkjs.json knjiga | Ivić, I., & Horvat, A. (2022). Naslov djela. Zagreb: Naklada. | (Ivić i Horvat, 2022, 10-20)
 vkjs.json poglavlje | Ivić, I., & Horvat, A. (2022). Naslov djela. U: M. Kovač (ur.), Zbornik radova (str. 10-20). Zagreb: Naklada. | (Ivić i Horvat, 2022, 10-20)
 vkjs.json clanak | Ivić, I., & Horvat, A. (2022). Naslov djela. Zbornik radova, 12(3), 10-20. | (Ivić i Horvat, 2022, 10-20)
 vkjs.json mrezni | Ivić, I., & Horvat, A. (2022). Naslov djela. Preuzeto s https://primjer.hr/a | (Ivić i Horvat, 2022, 10-20)
-vkjs.json zavrsni | Ivić, I., & Horvat, A. (2022). Naslov djela (zavrsni rad). Zagreb: Fakultet. | (Ivić i Horvat, 2022, 10-20)
+vkjs.json zavrsni | Ivić, I., & Horvat, A. (2022). Naslov djela (završni rad). Zagreb: Fakultet. | (Ivić i Horvat, 2022, 10-20)
 vkjs.json propis | Naslov djela, Zbornik radova 3 | (Ivić i Horvat, 2022, 10-20)
 vuv.json knjiga | Ivić, I. i Horvat, A. (2022). Naslov djela. Zagreb, Naklada. | (Ivić i Horvat, 2022:10-20)
 vuv.json poglavlje | Ivić, I. i Horvat, A. (2022). Naslov djela. U: M. Kovač (ur.), Zbornik radova (str. 10-20). Zagreb, Naklada. | (Ivić i Horvat, 2022:10-20)
 vuv.json clanak | Ivić, I. i Horvat, A. (2022). Naslov djela. Zbornik radova, 12(3), str. 10-20. | (Ivić i Horvat, 2022:10-20)
 vuv.json mrezni | Ivić, I. i Horvat, A. (2022). Naslov djela. Dostupno na: https://primjer.hr/a (2. 7. 2026.). | (Ivić i Horvat, 2022:10-20)
-vuv.json zavrsni | Ivić, I. i Horvat, A. (2022). Naslov djela, Fakultet, neobjavljeni zavrsni rad, str. 10-20. | (Ivić i Horvat, 2022:10-20)
+vuv.json zavrsni | Ivić, I. i Horvat, A. (2022). Naslov djela, Fakultet, neobjavljeni završni rad, str. 10-20. | (Ivić i Horvat, 2022:10-20)
 vuv.json propis | Naslov djela, Zbornik radova 3. | (Ivić i Horvat, 2022:10-20)
 vvg.json knjiga | Ivić, Ivan; Horvat, Ana: Naslov djela, Naklada, 2022. | 
 vvg.json poglavlje | Ivić, Ivan; Horvat, Ana: Naslov djela, U: M. Kovač (ur.), Zbornik radova, Naklada, 2022. | 
@@ -302,13 +302,13 @@ zsem.json knjiga | Ivić, Ivan, Horvat, Ana, (2022), Naslov djela, Zagreb: Nakla
 zsem.json poglavlje | Ivić, Ivan, Horvat, Ana, (2022), Naslov djela. U: M. Kovač (ur.), Zbornik radova, Zagreb: Naklada. | (Ivić i Horvat, 2022:10-20)
 zsem.json clanak | Ivić, Ivan, Horvat, Ana, (2022), "Naslov djela", Zbornik radova; 3, 12, 10-20. | (Ivić i Horvat, 2022:10-20)
 zsem.json mrezni | Ivić, Ivan, Horvat, Ana, (2022), "Naslov djela", Zbornik radova, 12, 10-20, https://primjer.hr/a, 2. 7. 2026. | (Ivić i Horvat, 2022:10-20)
-zsem.json zavrsni | Ivić, Ivan, Horvat, Ana, (2022), Naslov djela (neobjavljen zavrsni rad), Zagreb: Fakultet. | (Ivić i Horvat, 2022:10-20)
+zsem.json zavrsni | Ivić, Ivan, Horvat, Ana, (2022), Naslov djela (neobjavljen završni rad), Zagreb: Fakultet. | (Ivić i Horvat, 2022:10-20)
 zsem.json propis | Naslov djela (2022), Zbornik radova, br. 3. | (Ivić i Horvat, 2022:10-20)
 zvu.json knjiga | Ivić I, Horvat A. Naslov djela. 12. izdanje. Zagreb: Naklada; 2022. | 
 zvu.json poglavlje | Ivić I, Horvat A. Naslov djela. U: M. Kovač, ur. Zbornik radova. Zagreb: Naklada; 2022. 10-20. | 
 zvu.json clanak | Ivić I, Horvat A. Naslov djela. Zbornik radova. 2022;12(3):10-20. | 
 zvu.json mrezni | Ivić I, Horvat A. Naslov djela. Dostupno na: https://primjer.hr/a (2. 7. 2026.). | 
-zvu.json zavrsni | Ivić I, Horvat A. Naslov djela [zavrsni rad]. Zagreb: Fakultet; 2022. | 
+zvu.json zavrsni | Ivić I, Horvat A. Naslov djela [završni rad]. Zagreb: Fakultet; 2022. | 
 zvu.json propis | Naslov djela. Zbornik radova, 3. | 
 autor-godina knjiga | Ivić, I., & Horvat, A. (2022). Naslov djela. Zagreb: Naklada. | (Ivić i Horvat, 2022)
 autor-godina poglavlje | Ivić, I., & Horvat, A. (2022). Naslov djela. U: M. Kovač (ur.), Zbornik radova (str. 10-20). Zagreb: Naklada. | (Ivić i Horvat, 2022)
@@ -337,18 +337,18 @@ chicago-author-date propis | Ivić, Ivan, and Ana Horvat. 2022. Naslov djela. Zb
 fusnota knjiga | Ivić, Ivan i Ana Horvat. Naslov djela. Zagreb: Naklada, 2022. | 
 fusnota poglavlje | Ivić, Ivan i Ana Horvat. "Naslov djela." u: M. Kovač (ur.), Zbornik radova, Zagreb: Naklada, 2022. str. 10-20. | 
 fusnota clanak | Ivić, Ivan i Ana Horvat. "Naslov djela." Zbornik radova 12, br. 3 (2022): 10-20. https://doi.org/10.1234/abc. | 
-fusnota mrezni | Ivić, Ivan i Ana Horvat. "Naslov djela." Naklada. https://doi.org/10.1234/abc (pristupljeno 2. 7. 2026.). | 
+fusnota mrezni | Ivić, Ivan i Ana Horvat. "Naslov djela." Naklada, 2022. https://doi.org/10.1234/abc (pristupljeno 2. 7. 2026.). | 
 fusnota zavrsni | Ivić, Ivan i Ana Horvat. Naslov djela. Završni rad, Fakultet. 2022. | 
-fusnota propis | Ivić, Ivan i Ana Horvat. Naslov djela. Zbornik radova, 3. | 
+fusnota propis | Ivić, Ivan i Ana Horvat. Naslov djela. Zbornik radova, 3, 2022. | 
 ieee knjiga | I. Ivić and A. Horvat, Naslov djela. Zagreb: Naklada, 2022. | 
 ieee poglavlje | I. Ivić and A. Horvat, "Naslov djela," in Zbornik radova, M. Kovač, Ed. Zagreb: Naklada, 2022, pp. 10-20. | 
 ieee clanak | I. Ivić and A. Horvat, "Naslov djela," Zbornik radova, vol. 12, no. 3, pp. 10-20, 2022. https://doi.org/10.1234/abc. | 
-ieee mrezni | I. Ivić and A. Horvat, "Naslov djela," Naklada. https://doi.org/10.1234/abc (accessed 2. 7. 2026.). | 
+ieee mrezni | I. Ivić and A. Horvat, "Naslov djela," Naklada, 2022. https://doi.org/10.1234/abc (accessed 2. 7. 2026.). | 
 ieee zavrsni | I. Ivić and A. Horvat, Naslov djela. Neobjavljeni završni rad, Fakultet, 2022. | 
-ieee propis | I. Ivić and A. Horvat, Naslov djela. Zbornik radova, 3. | 
+ieee propis | I. Ivić and A. Horvat, Naslov djela. Zbornik radova, 3, 2022. | 
 vancouver knjiga | Ivić I, Horvat A. Naslov djela. Zagreb: Naklada; 2022. | 
 vancouver poglavlje | Ivić I, Horvat A. Naslov djela. In: M. Kovač, editor. Zbornik radova. Zagreb: Naklada; 2022. p. 10-20. | 
 vancouver clanak | Ivić I, Horvat A. Naslov djela. Zbornik radova. 2022;12(3):10-20. https://doi.org/10.1234/abc. | 
 vancouver mrezni | Ivić I, Horvat A. Naslov djela [Internet]. Naklada; 2022. [cited 2. 7. 2026.]. Available from: https://doi.org/10.1234/abc | 
 vancouver zavrsni | Ivić I, Horvat A. Naslov djela [završni rad]. Fakultet; 2022. | 
-vancouver propis | Ivić I, Horvat A. Naslov djela. Zbornik radova, 3. | 
+vancouver propis | Ivić I, Horvat A. Naslov djela. Zbornik radova, 3, 2022. | 

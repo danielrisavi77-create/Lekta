@@ -10,7 +10,7 @@
  * Diferencijator: uvezenu referencu Lekta zatim renderira u TOCNOM stilu fakulteta
  * (formatForFaculty), sto Zotero/Mendeley ne znaju za hrvatska sveucilista.
  */
-import type { CitationInput, SourceType } from '../tools/citation';
+import { asInstitution, parseAuthors, type CitationInput, type SourceType } from '../tools/citation';
 
 export interface ImportedRef {
   fields: Partial<CitationInput>;
@@ -133,12 +133,22 @@ export function decodeLatex(raw: string): string {
 // --- Autori: u ";"-odvojen oblik koji parseAuthors (citation.ts) ocekuje ------
 
 /** CSL/Crossref author objekt {family, given, literal} -> "Prezime, Ime" (ili doslovno za ustanovu). */
+/** Ustanova iz strukturiranog zapisa dobiva oznaku samo kad je parseAuthors sam ne bi prepoznao. */
+function institution(name: string): string {
+  const clean = name.replace(/[{}]/g, '').replace(/\s+/g, ' ').trim();
+  const parsed = parseAuthors(clean);
+  return parsed.length === 1 && parsed[0].last === clean ? clean : asInstitution(clean);
+}
+
+/** Urednik se ispisuje doslovno, pa oznaka ustanove ondje nema sto raditi. */
+const plain = (names: string) => names.replace(/[{}]/g, '');
+
 function cslNames(list: unknown): string {
   if (!Array.isArray(list)) return '';
   return list
     .map((a: any) => {
       const literal = String(a?.literal || '').trim();
-      if (literal) return literal;
+      if (literal) return institution(literal);
       const family = String(a?.family || '').trim();
       const given = String(a?.given || '').trim();
       if (!family && !given) return '';
@@ -171,7 +181,7 @@ function mapCsl(item: any): ImportedRef {
   const authors = cslNames(item?.author);
   if (authors) fields.authors = authors;
   const editor = cslNames(item?.editor);
-  if (editor) fields.editor = editor;
+  if (editor) fields.editor = plain(editor);
   const set = (k: Exclude<keyof CitationInput, 'type'>, v: unknown) => {
     const s = (Array.isArray(v) ? v[0] : v);
     const str = s == null ? '' : String(s).trim();
@@ -221,6 +231,26 @@ function readBraced(s: string, open: number): [string, number] {
   return [s.slice(open + 1), s.length];
 }
 
+/** BibTeX imena: " and " dijeli samo izvan zagrada, a "{Naziv}" u cjelini je ustanova. Radi nad
+ *  sirovom vrijednosti jer decodeLatex skida zagrade zajedno s tom oznakom. */
+function bibtexNames(raw: string): string {
+  const names: string[] = [];
+  let depth = 0;
+  let from = 0;
+  for (let i = 0; i <= raw.length; i++) {
+    if (raw[i] === '{') depth++;
+    else if (raw[i] === '}') depth--;
+    const sep = depth === 0 ? raw.slice(i).match(/^\s+and\s+/i) : null;
+    if (i < raw.length && !sep) continue;
+    names.push(raw.slice(from, i).trim());
+    if (sep) { from = i + sep[0].length; i = from - 1; }
+  }
+  return joinNames(names.map((name) => {
+    if (/^others$/i.test(name)) return '';
+    return name.startsWith('{') && readBraced(name, 0)[1] === name.length ? institution(decodeLatex(name)) : decodeLatex(name);
+  }));
+}
+
 function parseBibtexFields(body: string): Record<string, string> {
   const out: Record<string, string> = {};
   let i = 0;
@@ -245,7 +275,7 @@ function parseBibtexFields(body: string): Record<string, string> {
       value = (m ? m[0] : '').trim();
       j += (m ? m[0].length : 0);
     }
-    if (name) out[name] = decodeLatex(value);
+    if (name) out[name] = name === 'author' || name === 'editor' ? bibtexNames(value) : decodeLatex(value);
     // Preskoci do iza sljedeceg zareza.
     const comma = body.indexOf(',', j);
     i = comma < 0 ? n : comma + 1;
@@ -256,8 +286,9 @@ function parseBibtexFields(body: string): Record<string, string> {
 function mapBibtex(entryType: string, f: Record<string, string>): ImportedRef {
   const type = BIBTEX_TYPE[entryType] || 'knjiga';
   const fields: Partial<CitationInput> = {};
-  if (f.author) fields.authors = joinNames(f.author.split(/\s+and\s+/i));
-  if (f.editor) fields.editor = joinNames(f.editor.split(/\s+and\s+/i));
+  if (f.author) fields.authors = f.author;
+  if (f.editor) fields.editor = plain(f.editor);
+  if (entryType === 'phdthesis') fields.workKind = 'doktorska disertacija';
   if (f.title) fields.title = f.title;
   // Casopis vs zbornik/knjiga po tipu izvora.
   const container = f.journal || f.journaltitle || f.booktitle || f.series;
@@ -302,7 +333,8 @@ function mapRis(tags: Record<string, string[]>): ImportedRef {
   const type = RIS_TYPE[(first('TY') || '').toUpperCase()] || 'knjiga';
   const fields: Partial<CitationInput> = {};
   const authors = [...(tags.AU || []), ...(tags.A1 || [])];
-  if (authors.length) fields.authors = joinNames(authors);
+  // RIS propisuje "Prezime, Ime"; ime bez zareza u tom formatu je ustanova.
+  if (authors.length) fields.authors = joinNames(authors.map((a) => (/,/.test(a) || !/\s/.test(a.trim()) ? a : institution(a))));
   const editors = [...(tags.ED || []), ...(tags.A2 || [])];
   if (editors.length) fields.editor = joinNames(editors);
   const title = first('TI') || first('T1') || first('BT');

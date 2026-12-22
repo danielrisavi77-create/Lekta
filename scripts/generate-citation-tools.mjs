@@ -217,7 +217,7 @@ const TOOL_JS = String.raw`
   function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   var current = null;
 
-  function typeDef(t) { return C.SOURCE_TYPES.filter(function (s) { return s.type === t; })[0] || C.SOURCE_TYPES[0]; }
+  function currentSpec() { return current && current.spec && !current.spec.pin ? current.spec : null; }
 
   // Napuni karticu izvora: <select.card-type> + polja. values nosi type + vrijednosti polja.
   function renderCard(card, values) {
@@ -227,10 +227,15 @@ const TOOL_JS = String.raw`
     var opts = C.SOURCE_TYPES.map(function (s) {
       return '<option value="' + s.type + '"' + (s.type === type ? ' selected' : '') + '>' + esc(s.label) + '</option>';
     }).join('');
-    var fieldsHtml = typeDef(type).fields.map(function (f) {
-      if (f.key === 'accessed' && current && current.accessDate === false) return '';
-      var v = values[f.key] != null ? values[f.key] : '';
-      return '<label>' + esc(f.label) + '<input type="text" data-key="' + f.key + '" value="' + esc(v) + '"></label>';
+    var fieldsHtml = C.visibleFields(type, currentSpec(), values).map(function (key) {
+      var v = values[key] != null ? values[key] : '';
+      if (key === 'accessed' && current && current.accessDate === false && !v) return '';
+      if (key === 'workKind') {
+        return '<label>' + esc(C.fieldLabel(type, key)) + '<select data-key="workKind">' + [''].concat(C.WORK_KINDS).map(function (k) {
+          return '<option value="' + esc(k) + '"' + (k === v ? ' selected' : '') + '>' + esc(k || 'Nije odabrano') + '</option>';
+        }).join('') + '</select></label>';
+      }
+      return '<label>' + esc(C.fieldLabel(type, key)) + '<input type="text" data-key="' + key + '" value="' + esc(v) + '"></label>';
     }).join('');
     card.innerHTML = '<label class="card-type-label">Vrsta izvora<select class="card-type">' + opts + '</select></label>' + fieldsHtml;
     card.querySelector('.card-type').addEventListener('change', function () { renderCard(card, readCard(card)); });
@@ -241,13 +246,8 @@ const TOOL_JS = String.raw`
     if (!sel) return { type: C.SOURCE_TYPES[0].type };
     var out = { type: sel.value };
     card.setAttribute('data-type', out.type);
-    card.querySelectorAll('input[data-key]').forEach(function (i) { out[i.getAttribute('data-key')] = i.value; });
+    card.querySelectorAll('[data-key]').forEach(function (i) { out[i.getAttribute('data-key')] = i.value; });
     return out;
-  }
-
-  function sortKeyOf(inp) {
-    var a = C.parseAuthors(inp.authors || '');
-    return ((a.length ? a[0].last : (inp.title || '')) || '').toLowerCase();
   }
 
   // Vjeran spec (verificiran iz sluzbenih uputa) ima prednost pred obiteljskim motorom.
@@ -299,7 +299,8 @@ const TOOL_JS = String.raw`
       : '<div class="cit-empty">Popuni polja pa klikni Generiraj.</div>';
     if (res.citation) html += '<div class="cit-copy"><a href="#" id="single-copy">kopiraj citat</a></div>';
     if (res.inText) html += '<div class="cit-intext">U tekstu: ' + esc(res.inText) + ' <a href="#" id="single-copy-intext">kopiraj</a></div>';
-    if (res.missing && res.missing.length) html += '<div class="cit-missing">Nedostaje (preporučeno): ' + res.missing.map(esc).join(', ') + '</div>';
+    var hint = C.resultHint(res);
+    if (res.citation && !hint.complete) html += '<div class="cit-missing">' + esc(hint.text) + '</div>';
     el('citation-output').innerHTML = html;
     var c1 = el('single-copy');
     if (c1) c1.addEventListener('click', function (e) { e.preventDefault(); copyPlain(lastSingle.citation, c1); });
@@ -314,7 +315,7 @@ const TOOL_JS = String.raw`
     box.innerHTML = '';
     if (!refs.length) { el('bulk-generate').style.display = 'none'; el('bulk-output').innerHTML = ''; return; }
     refs.forEach(function (raw, i) {
-      var p = C.parseReference(raw);
+      var p = C.parseForReview(raw);
       var card = document.createElement('div');
       card.className = 'bulk-card' + (p.lowConfidence ? ' low-conf' : '');
       var head = document.createElement('div');
@@ -328,6 +329,12 @@ const TOOL_JS = String.raw`
       var values = { type: p.type };
       Object.keys(p.fields).forEach(function (k) { values[k] = p.fields[k]; });
       renderCard(fields, values);
+      if (p.unparsed.length) {
+        var rest = document.createElement('div');
+        rest.className = 'cit-missing';
+        rest.textContent = 'Nije raspoređeno: ' + p.unparsed.join(' · ') + '. Ako pripada citatu, upiši u odgovarajuće polje.';
+        card.appendChild(rest);
+      }
     });
     el('bulk-generate').style.display = '';
     el('bulk-output').innerHTML = '';
@@ -336,18 +343,21 @@ const TOOL_JS = String.raw`
   function generateBulk() {
     if (!current || (!current.engineStyle && !current.spec)) return;
     var items = [];
-    el('bulk-entries').querySelectorAll('.bulk-card-fields').forEach(function (card) {
+    var warnings = [];
+    el('bulk-entries').querySelectorAll('.bulk-card-fields').forEach(function (card, i) {
       var inp = readCard(card);
       var res = formatWithCurrent(inp);
-      if (res.citation) items.push({ key: sortKeyOf(inp), text: res.citation });
+      if (res.citation) items.push({ inp: inp, text: res.citation });
+      if (res.notes.length) warnings.push('Referenca ' + (i + 1) + ': ' + res.notes.join(' '));
     });
     // Redoslijed literature: abecedno osim ako verificirani spec propisuje redoslijed pojavljivanja.
     var byAppearance = current.spec && current.spec.bibliography && current.spec.bibliography.sort === 'appearance';
-    if (!byAppearance) items.sort(function (a, b) { return a.key.localeCompare(b.key, 'hr'); });
+    if (!byAppearance) items.sort(function (a, b) { return C.compareReferences(a.inp, b.inp); });
     var listText = items.map(function (x) { return x.text; }).join('\n');
     el('bulk-output').innerHTML =
-      '<label for="bulk-result">Literatura (abecedno, ' + items.length + ') <a href="#" id="bulk-copy">kopiraj</a></label>' +
-      '<textarea id="bulk-result" rows="' + Math.min(20, Math.max(4, items.length + 1)) + '"></textarea>';
+      '<label for="bulk-result">Literatura (' + (byAppearance ? 'redoslijedom pojavljivanja' : 'abecedno') + ', ' + items.length + ') <a href="#" id="bulk-copy">kopiraj</a></label>' +
+      '<textarea id="bulk-result" rows="' + Math.min(20, Math.max(4, items.length + 1)) + '"></textarea>' +
+      warnings.map(function (w) { return '<div class="cit-missing">' + esc(w) + '</div>'; }).join('');
     el('bulk-result').value = listText;
     el('bulk-copy').addEventListener('click', function (e) {
       e.preventDefault();
