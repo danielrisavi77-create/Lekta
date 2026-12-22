@@ -161,6 +161,7 @@ describe('naslovnica, poglavlje ili nesigurno', () => {
     ...([['w:numPr', true, TITLE], ['rucni broj', false, `1. ${TITLE}`]] as const).flatMap(([kind, numbered, name]): Array<[string, Para[][], Break, string, boolean]> => [
       [`${kind}, naslovnica bez godine`, [[F, H(name, numbered), C('Zagreb')], CHAPTER], 'br', '1. UVOD', true],
       [`${kind}, recenica ispod naslova, bez godine`, [[F, H(name, numbered), { text: CLAUSE }, C('Zagreb')], CHAPTER], 'section', '1. UVOD', true],
+      [`${kind}, opsirna naslovnica bez godine`, [[F, H(name, numbered), ...text(5), C('Zagreb')], CHAPTER], 'br', '1. UVOD', true],
       [`${kind}, naslov u prvom retku`, [[H(name, numbered), C('Ana Primjer')], [H('TEORIJSKI OKVIR'), ...text(6)]], 'before', 'TEORIJSKI OKVIR', true],
       [`${kind}, bez prijeloma i bez godine`, [[F, H(name, numbered), C('Zagreb')], [H('TEORIJSKI OKVIR'), ...text(6)]], 'none', 'TEORIJSKI OKVIR', true],
     ]),
@@ -319,6 +320,7 @@ describe('pocetak rada', () => {
     ['naslov rada nalik poglavlju', 'ambiguous = front.confident && after.placeYear >= 0', 'ambiguous = false', [row(1, 'Fakultet'), row(2, 'RATOVI', h), row(3, '1. SVJETSKI RAT', h), row(4, 'Zagreb, 2026.', { pageEnd: true }), row(5, '1. UVOD', h)]],
     ['numerirani naslov rada bez godine', 'ambiguous = isLoneTitle(', 'ambiguous = false && isLoneTitle(', NUMBERED],
     ['poglavlje iza naslova rada u polju', "if (!ambiguous && !titled && !INTRO", 'if (!ambiguous && !INTRO', [...COVER, row(4, '1. OKVIR', { ...h, pageEnd: true }), row(5, 'OKVIR', h)]],
+    ['opsirna naslovnica numeriranog naslova', 'before.last >= 0 && closedByCoverLine(mark)', 'false', [...NUMBERED.slice(0, 2), row(3, LONG), row(4, 'Zagreb', { pageEnd: true }), row(5, '1. UVOD', h)]],
     ['nastavak brojeva', 'number > 1 && number === ordinal(paragraphs[mark].text) + 1 || ', '', [row(1, '1. OKVIR', h), row(2, 'Kratko.', { pageEnd: true }), row(3, '2. RAZRADA', h)]],
     ['podnaslov', '|| /^\\s*\\d+\\.\\d/.test(following.text)) return false;', ') return false;', [row(1, 'Fakultet'), row(2, '1. OKVIR', h), row(3, '1.1. Pojam', h), row(4, BODY)]],
     ['dublja razina', 'if (deeper && ', 'if (false && ', [row(1, 'Fakultet'), row(2, 'OKVIR', { ...h, numbered: true }), row(3, 'Pojam', { headingLevel: 2, numbered: true }), row(4, BODY)]],

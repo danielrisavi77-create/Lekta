@@ -127,12 +127,12 @@ function ordinal(text: string): number {
 /**
  * Moze li numerirani naslov ispred kojeg naslova rada jos nema biti naslov rada: do `end` (sljedeci naslov ili
  * kraj prve stranice, `pageEnd`) nema dovoljno teksta za poglavlje, a sljedeci naslov ne nastavlja njegov broj
- * niti mu je podnaslov. Unutar iste stranice treba i redak naslovnice.
+ * niti mu je podnaslov. `closed`: stranicu ustanove zatvara redak naslovnice, pa kolicina teksta nije bitna. Unutar iste stranice treba i redak naslovnice.
  */
-function isLoneTitle(paragraphs: readonly FrontParagraph[], mark: number, end: number, pageEnd: number): boolean {
+function isLoneTitle(paragraphs: readonly FrontParagraph[], mark: number, end: number, pageEnd: number, closed: boolean): boolean {
   const own = paragraphs.slice(mark + 1, end);
   const prose = own.filter(isProse);
-  if (prose.length >= MAX_COVER_PROSE || prose.reduce((sum, p) => sum + wordCount(p.text), 0) > MAX_COVER_WORDS) return false;
+  if (!closed && (prose.length >= MAX_COVER_PROSE || prose.reduce((sum, p) => sum + wordCount(p.text), 0) > MAX_COVER_WORDS)) return false;
   const following = paragraphs.slice(end).find((p) => isTitleLike(p));
   if (!following) return pageEnd >= 0;
   const number = ordinal(following.text);
@@ -232,7 +232,8 @@ function frontZones(paragraphs: readonly FrontParagraph[]): FrontZones {
       if (!ambiguous && !titled && !INTRO.has(sectionName(paragraphs[mark].text))) {
         const heading = next(mark + 1, isTitleLike, end);
         if (heading >= 0) end = heading;
-        ambiguous = isLoneTitle(paragraphs, mark, end, front.confident && end === front.length ? front.length : -1);
+        const pageEnd = front.confident && end === front.length ? end : -1;
+        ambiguous = isLoneTitle(paragraphs, mark, end, pageEnd, pageEnd >= 0 && before.last >= 0 && closedByCoverLine(mark));
       }
     }
     if (ambiguous) {
