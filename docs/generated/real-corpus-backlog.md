@@ -145,7 +145,7 @@ Ukupno profila bez uzorka: **495/500**.
 - **fzsri-diplomski** — 6 ponudjenih opcija
 - **fzsri-zavrsni** — 6 ponudjenih opcija
 
-## Gradevinski i arhitektonski fakultet Osijek (grafos)
+## Građevinski i arhitektonski fakultet Osijek (grafos)
 
 - **grafos-diplomski** — 6 ponudjenih opcija
 - **grafos-zavrsni** — 6 ponudjenih opcija
@@ -227,7 +227,7 @@ Ukupno profila bez uzorka: **495/500**.
 - **rrif-seminarski** — 5 ponudjenih opcija
 - **rrif-specijalisticki-seminarski** — 5 ponudjenih opcija
 
-## Sveuciliste obrane i sigurnosti "Dr. Franjo Tudjman" (sois-ft)
+## Sveučilište obrane i sigurnosti "Dr. Franjo Tuđman" (sois-ft)
 
 - **sois-ft-vojno-inzenjerstvo-diplomski** — 6 ponudjenih opcija
 - **sois-ft-vojno-inzenjerstvo-zavrsni** — 6 ponudjenih opcija
@@ -459,7 +459,7 @@ Ukupno profila bez uzorka: **495/500**.
 - **foozpu-seminarski** — 5 ponudjenih opcija
 - **foozpu-zavrsni** — 5 ponudjenih opcija
 
-## Fakultet za forenzicke znanosti (forenzika)
+## Fakultet za forenzičke znanosti (forenzika)
 
 - **forenzika-diplomski** — 5 ponudjenih opcija
 
@@ -493,7 +493,7 @@ Ukupno profila bez uzorka: **495/500**.
 - **fsb-specijalisticki** — 3 ponudjenih opcija
 - **fsb-zavrsni** — 3 ponudjenih opcija
 
-## Fakultet turizma i ruralnog razvoja u Pozegi (ftrr)
+## Fakultet turizma i ruralnog razvoja u Požegi (ftrr)
 
 - **ftrr-diplomski** — 5 ponudjenih opcija
 - **ftrr-seminarski** — 5 ponudjenih opcija
@@ -523,7 +523,7 @@ Ukupno profila bez uzorka: **495/500**.
 - **kbf-zavrsni** — 5 ponudjenih opcija
 - **kbf-doktorski** — 4 ponudjenih opcija
 
-## Katolicki bogoslovni fakultet u Djakovu (kbfdj)
+## Katolički bogoslovni fakultet u Đakovu (kbfdj)
 
 - **kbfdj-diplomski** — 5 ponudjenih opcija
 
@@ -538,7 +538,7 @@ Ukupno profila bez uzorka: **495/500**.
 - **kif-doktorski** — 5 ponudjenih opcija
 - **kif-specijalisticki** — 5 ponudjenih opcija
 
-## Kinezioloski fakultet Osijek (kifos)
+## Kineziološki fakultet Osijek (kifos)
 
 - **kifos-diplomski** — 5 ponudjenih opcija
 - **kifos-zavrsni** — 5 ponudjenih opcija
@@ -595,7 +595,7 @@ Ukupno profila bez uzorka: **495/500**.
 - **mvi-prijediplomski** — 5 ponudjenih opcija
 - **mvi-seminarski** — 5 ponudjenih opcija
 
-## Sveucilisni odjel za strucne studije (Split) (oss)
+## Sveučilišni odjel za stručne studije (Split) (oss)
 
 - **oss-diplomski** — 5 ponudjenih opcija
 - **oss-zavrsni** — 5 ponudjenih opcija
@@ -608,7 +608,7 @@ Ukupno profila bez uzorka: **495/500**.
 - **pfri-doktorski** — 3 ponudjenih opcija
 - **pfri-seminarski** — 0 ponudjenih opcija
 
-## Prirodoslovno-matematicki fakultet u Splitu (pmfst)
+## Prirodoslovno-matematički fakultet u Splitu (pmfst)
 
 - **pmfst-diplomski** — 5 ponudjenih opcija
 - **pmfst-zavrsni** — 5 ponudjenih opcija
@@ -639,7 +639,7 @@ Ukupno profila bez uzorka: **495/500**.
 - **sfzg-diplomski** — 5 ponudjenih opcija
 - **sfzg-doktorski** — 4 ponudjenih opcija
 
-## Tehnicki fakultet u Puli (tfpu)
+## Tehnički fakultet u Puli (tfpu)
 
 - **tfpu-diplomski** — 5 ponudjenih opcija
 - **tfpu-zavrsni** — 5 ponudjenih opcija
@@ -726,7 +726,7 @@ Ukupno profila bez uzorka: **495/500**.
 - **fbf-doktorski** — 4 ponudjenih opcija
 - **fbf-specijalisticki** — 4 ponudjenih opcija
 
-## Fakultet gradevinarstva, arhitekture i geodezije u Splitu (fgag)
+## Fakultet građevinarstva, arhitekture i geodezije u Splitu (fgag)
 
 - **fgag-diplomski** — 4 ponudjenih opcija
 - **fgag-zavrsni** — 4 ponudjenih opcija
@@ -779,7 +779,7 @@ Ukupno profila bez uzorka: **495/500**.
 
 - **securus-zavrsni** — 4 ponudjenih opcija
 
-## Biotehnicki odjel (UNISB) (btho)
+## Biotehnički odjel (UNISB) (btho)
 
 - **unisb-btho-diplomski** — 4 ponudjenih opcija
 - **unisb-btho-zavrsni** — 4 ponudjenih opcija
@@ -794,7 +794,7 @@ Ukupno profila bez uzorka: **495/500**.
 - **unisb-sfsb-diplomski** — 4 ponudjenih opcija
 - **unisb-sfsb-zavrsni** — 4 ponudjenih opcija
 
-## Tehnicki odjel (UNISB) (teho)
+## Tehnički odjel (UNISB) (teho)
 
 - **unisb-teho-diplomski** — 4 ponudjenih opcija
 - **unisb-teho-zavrsni** — 4 ponudjenih opcija
@@ -852,7 +852,7 @@ Ukupno profila bez uzorka: **495/500**.
 - **mathos-diplomski** — 3 ponudjenih opcija
 - **mathos-zavrsni** — 3 ponudjenih opcija
 
-## Metalurski fakultet (simet)
+## Metalurški fakultet (simet)
 
 - **simet-zavrsni** — 3 ponudjenih opcija
 
@@ -875,7 +875,7 @@ Ukupno profila bez uzorka: **495/500**.
 
 - **agromed-zavrsni** — 0 ponudjenih opcija
 
-## Europska poslovna skola Zagreb (ebus)
+## Europska poslovna škola Zagreb (ebus)
 
 - **ebus-diplomski** — 0 ponudjenih opcija
 - **ebus-zavrsni** — 0 ponudjenih opcija
@@ -900,7 +900,7 @@ Ukupno profila bez uzorka: **495/500**.
 - **pravst-diplomski** — 0 ponudjenih opcija
 - **pravst-zavrsni** — 0 ponudjenih opcija
 
-## Umjetnicka akademija u Splitu (umas)
+## Umjetnička akademija u Splitu (umas)
 
 - **umas-diplomski** — 0 ponudjenih opcija
 - **umas-zavrsni** — 0 ponudjenih opcija
