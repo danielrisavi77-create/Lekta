@@ -23,7 +23,7 @@
     "id": "agr-final",
     "unitId": "agr",
     "level": "final",
-    "name": "Agronomski fakultet: zavrsni rad",
+    "name": "Agronomski fakultet: završni rad",
     "provenance": {
       "status": "official"
     },
@@ -73,7 +73,7 @@
     "id": "aspira",
     "unitId": "aspira",
     "level": null,
-    "name": "Veleuciliste Aspira: naslovnica",
+    "name": "Veleučilište Aspira: naslovnica",
     "provenance": {
       "status": "official"
     },
@@ -83,7 +83,7 @@
     "id": "bak-final",
     "unitId": "bak",
     "level": "final",
-    "name": "Veleuciliste Baltazar Zapresic: završni rad",
+    "name": "Veleučilište Baltazar Zaprešić: završni rad",
     "provenance": {
       "status": "derived"
     },
@@ -93,7 +93,7 @@
     "id": "biolos-final",
     "unitId": "biolos",
     "level": "final",
-    "name": "Odjel za biologiju, Sveuciliste u Osijeku: završni rad",
+    "name": "Odjel za biologiju, Sveučilište u Osijeku: završni rad",
     "provenance": {
       "status": "derived"
     },
@@ -103,7 +103,7 @@
     "id": "biolos-graduate",
     "unitId": "biolos",
     "level": "graduate",
-    "name": "Odjel za biologiju, Sveuciliste u Osijeku: diplomski rad",
+    "name": "Odjel za biologiju, Sveučilište u Osijeku: diplomski rad",
     "provenance": {
       "status": "derived"
     },
@@ -113,7 +113,7 @@
     "id": "biotech-final",
     "unitId": "biotech",
     "level": "final",
-    "name": "Fakultet biotehnologije i razvoja lijekova, Rijeka: zavrsni rad",
+    "name": "Fakultet biotehnologije i razvoja lijekova, Rijeka: završni rad",
     "provenance": {
       "status": "official"
     },
@@ -213,7 +213,7 @@
     "id": "efri-final",
     "unitId": "efri",
     "level": "final",
-    "name": "Ekonomski fakultet u Rijeci: zavrsni rad",
+    "name": "Ekonomski fakultet u Rijeci: završni rad",
     "provenance": {
       "status": "official"
     },
@@ -313,7 +313,7 @@
     "id": "fazos-final",
     "unitId": "fazos",
     "level": "final",
-    "name": "Fakultet agrobiotehnickih znanosti Osijek: zavrsni rad",
+    "name": "Fakultet agrobiotehničkih znanosti Osijek: završni rad",
     "provenance": {
       "status": "official"
     },
@@ -323,7 +323,7 @@
     "id": "fazos-graduate",
     "unitId": "fazos",
     "level": "graduate",
-    "name": "Fakultet agrobiotehnickih znanosti Osijek: diplomski rad",
+    "name": "Fakultet agrobiotehničkih znanosti Osijek: diplomski rad",
     "provenance": {
       "status": "official"
     },
@@ -383,7 +383,7 @@
     "id": "ferit-final",
     "unitId": "ferit",
     "level": "final",
-    "name": "Fakultet elektrotehnike, racunarstva i informacijskih tehnologija Osijek: zavrsni rad",
+    "name": "Fakultet elektrotehnike, računarstva i informacijskih tehnologija Osijek: završni rad",
     "provenance": {
       "status": "official"
     },
@@ -393,7 +393,7 @@
     "id": "ferit-graduate",
     "unitId": "ferit",
     "level": "graduate",
-    "name": "Fakultet elektrotehnike, racunarstva i informacijskih tehnologija Osijek: diplomski rad",
+    "name": "Fakultet elektrotehnike, računarstva i informacijskih tehnologija Osijek: diplomski rad",
     "provenance": {
       "status": "official"
     },
@@ -413,7 +413,7 @@
     "id": "fetpu-final",
     "unitId": "fetpu",
     "level": "final",
-    "name": "Fakultet ekonomije i turizma Dr. Mijo Mirkovic, Pula: završni rad",
+    "name": "Fakultet ekonomije i turizma Dr. Mijo Mirković, Pula: završni rad",
     "provenance": {
       "status": "derived"
     },
@@ -423,7 +423,7 @@
     "id": "fetpu-graduate",
     "unitId": "fetpu",
     "level": "graduate",
-    "name": "Fakultet ekonomije i turizma Dr. Mijo Mirkovic, Pula: diplomski rad",
+    "name": "Fakultet ekonomije i turizma Dr. Mijo Mirković, Pula: diplomski rad",
     "provenance": {
       "status": "derived"
     },
@@ -463,7 +463,7 @@
     "id": "ffri-final",
     "unitId": "ffri",
     "level": "final",
-    "name": "Filozofski fakultet u Rijeci: zavrsni rad",
+    "name": "Filozofski fakultet u Rijeci: završni rad",
     "provenance": {
       "status": "official"
     },
@@ -493,7 +493,7 @@
     "id": "ffrz-final",
     "unitId": "ffrz",
     "level": "final",
-    "name": "Fakultet filozofije i religijskih znanosti: bakalaureatski (zavrsni) rad",
+    "name": "Fakultet filozofije i religijskih znanosti: bakalaureatski (završni) rad",
     "provenance": {
       "status": "official"
     },
@@ -553,7 +553,7 @@
     "id": "fgag-final",
     "unitId": "fgag",
     "level": "final",
-    "name": "Fakultet gradevinarstva, arhitekture i geodezije u Splitu: završni rad",
+    "name": "Fakultet građevinarstva, arhitekture i geodezije u Splitu: završni rad",
     "provenance": {
       "status": "derived"
     },
@@ -563,7 +563,7 @@
     "id": "fgag-graduate",
     "unitId": "fgag",
     "level": "graduate",
-    "name": "Fakultet gradevinarstva, arhitekture i geodezije u Splitu: diplomski rad",
+    "name": "Fakultet građevinarstva, arhitekture i geodezije u Splitu: diplomski rad",
     "provenance": {
       "status": "derived"
     },
@@ -613,7 +613,7 @@
     "id": "fizos-graduate",
     "unitId": "fizos",
     "level": "graduate",
-    "name": "Odjel za fiziku, Sveuciliste u Osijeku: diplomski rad",
+    "name": "Odjel za fiziku, Sveučilište u Osijeku: diplomski rad",
     "provenance": {
       "status": "derived"
     },
@@ -663,7 +663,7 @@
     "id": "fmtu-final",
     "unitId": "fmtu",
     "level": "final",
-    "name": "Fakultet za menadzment u turizmu i ugostiteljstvu, Opatija: zavrsni rad",
+    "name": "Fakultet za menadžment u turizmu i ugostiteljstvu, Opatija: završni rad",
     "provenance": {
       "status": "official"
     },
@@ -673,7 +673,7 @@
     "id": "fmtu-graduate",
     "unitId": "fmtu",
     "level": "graduate",
-    "name": "Fakultet za menadzment u turizmu i ugostiteljstvu, Opatija: diplomski rad",
+    "name": "Fakultet za menadžment u turizmu i ugostiteljstvu, Opatija: diplomski rad",
     "provenance": {
       "status": "official"
     },
@@ -713,7 +713,7 @@
     "id": "fpz-final",
     "unitId": "fpz",
     "level": "final",
-    "name": "Fakultet prometnih znanosti: zavrsni rad",
+    "name": "Fakultet prometnih znanosti: završni rad",
     "provenance": {
       "status": "official"
     },
@@ -823,7 +823,7 @@
     "id": "ftrr-final",
     "unitId": "ftrr",
     "level": "final",
-    "name": "Fakultet turizma i ruralnog razvoja u Pozegi: završni rad",
+    "name": "Fakultet turizma i ruralnog razvoja u Požegi: završni rad",
     "provenance": {
       "status": "derived"
     },
@@ -923,7 +923,7 @@
     "id": "grafos",
     "unitId": "grafos",
     "level": null,
-    "name": "Gradevinski i arhitektonski fakultet Osijek: naslovnica",
+    "name": "Građevinski i arhitektonski fakultet Osijek: naslovnica",
     "provenance": {
       "status": "official"
     },
@@ -1013,7 +1013,7 @@
     "id": "kbfdj-graduate",
     "unitId": "kbfdj",
     "level": "graduate",
-    "name": "Katolicki bogoslovni fakultet u Djakovu: diplomski rad",
+    "name": "Katolički bogoslovni fakultet u Đakovu: diplomski rad",
     "provenance": {
       "status": "derived"
     },
@@ -1033,7 +1033,7 @@
     "id": "kemos-final",
     "unitId": "kemos",
     "level": "final",
-    "name": "Odjel za kemiju, Sveuciliste u Osijeku: zavrsni rad",
+    "name": "Odjel za kemiju, Sveučilište u Osijeku: završni rad",
     "provenance": {
       "status": "official"
     },
@@ -1043,7 +1043,7 @@
     "id": "kemos-graduate",
     "unitId": "kemos",
     "level": "graduate",
-    "name": "Odjel za kemiju, Sveuciliste u Osijeku: diplomski rad",
+    "name": "Odjel za kemiju, Sveučilište u Osijeku: diplomski rad",
     "provenance": {
       "status": "official"
     },
@@ -1093,7 +1093,7 @@
     "id": "ktfst-final",
     "unitId": "ktfst",
     "level": "final",
-    "name": "Kemijsko-tehnoloski fakultet u Splitu: završni rad",
+    "name": "Kemijsko-tehnološki fakultet u Splitu: završni rad",
     "provenance": {
       "status": "derived"
     },
@@ -1103,7 +1103,7 @@
     "id": "ktfst-graduate",
     "unitId": "ktfst",
     "level": "graduate",
-    "name": "Kemijsko-tehnoloski fakultet u Splitu: diplomski rad",
+    "name": "Kemijsko-tehnološki fakultet u Splitu: diplomski rad",
     "provenance": {
       "status": "derived"
     },
@@ -1163,7 +1163,7 @@
     "id": "mefos-final",
     "unitId": "mefos",
     "level": "final",
-    "name": "Medicinski fakultet Osijek: zavrsni rad",
+    "name": "Medicinski fakultet Osijek: završni rad",
     "provenance": {
       "status": "official"
     },
@@ -1213,7 +1213,7 @@
     "id": "muza",
     "unitId": "muza",
     "level": null,
-    "name": "Muzicka akademija: naslovnica",
+    "name": "Muzička akademija: naslovnica",
     "provenance": {
       "status": "official"
     },
@@ -1223,7 +1223,7 @@
     "id": "odhz-final",
     "unitId": "odhz",
     "level": "final",
-    "name": "Odjel drustveno-humanistickih znanosti (UNISB): završni rad",
+    "name": "Odjel društveno-humanističkih znanosti (UNISB): završni rad",
     "provenance": {
       "status": "derived"
     },
@@ -1233,7 +1233,7 @@
     "id": "odhz-graduate",
     "unitId": "odhz",
     "level": "graduate",
-    "name": "Odjel drustveno-humanistickih znanosti (UNISB): diplomski rad",
+    "name": "Odjel društveno-humanističkih znanosti (UNISB): diplomski rad",
     "provenance": {
       "status": "derived"
     },
@@ -1263,7 +1263,7 @@
     "id": "pfri-final",
     "unitId": "pfri",
     "level": "final",
-    "name": "Pomorski fakultet u Rijeci: zavrsni rad",
+    "name": "Pomorski fakultet u Rijeci: završni rad",
     "provenance": {
       "status": "official"
     },
@@ -1313,7 +1313,7 @@
     "id": "pmfst-final",
     "unitId": "pmfst",
     "level": "final",
-    "name": "Prirodoslovno-matematicki fakultet u Splitu: zavrsni rad",
+    "name": "Prirodoslovno-matematički fakultet u Splitu: završni rad",
     "provenance": {
       "status": "official"
     },
@@ -1323,7 +1323,7 @@
     "id": "pmfst-graduate",
     "unitId": "pmfst",
     "level": "graduate",
-    "name": "Prirodoslovno-matematicki fakultet u Splitu: diplomski rad",
+    "name": "Prirodoslovno-matematički fakultet u Splitu: diplomski rad",
     "provenance": {
       "status": "official"
     },
@@ -1373,7 +1373,7 @@
     "id": "pravos-final",
     "unitId": "pravos",
     "level": "final",
-    "name": "Pravni fakultet Osijek: zavrsni rad",
+    "name": "Pravni fakultet Osijek: završni rad",
     "provenance": {
       "status": "official"
     },
@@ -1393,7 +1393,7 @@
     "id": "pravri-final",
     "unitId": "pravri",
     "level": "final",
-    "name": "Pravni fakultet u Rijeci: zavrsni rad",
+    "name": "Pravni fakultet u Rijeci: završni rad",
     "provenance": {
       "status": "official"
     },
@@ -1423,7 +1423,7 @@
     "id": "pravri-specialist",
     "unitId": "pravri",
     "level": "specialist",
-    "name": "Pravni fakultet u Rijeci: zavrsni rad specijalistickog studija",
+    "name": "Pravni fakultet u Rijeci: završni rad specijalističkog studija",
     "provenance": {
       "status": "official"
     },
@@ -1433,7 +1433,7 @@
     "id": "ptfos-graduate",
     "unitId": "ptfos",
     "level": "graduate",
-    "name": "Prehrambeno-tehnoloski fakultet Osijek: diplomski rad",
+    "name": "Prehrambeno-tehnološki fakultet Osijek: diplomski rad",
     "provenance": {
       "status": "official"
     },
@@ -1563,7 +1563,7 @@
     "id": "teho-final",
     "unitId": "teho",
     "level": "final",
-    "name": "Tehnicki odjel (UNISB): završni rad",
+    "name": "Tehnički odjel (UNISB): završni rad",
     "provenance": {
       "status": "derived"
     },
@@ -1573,7 +1573,7 @@
     "id": "tfpu-final",
     "unitId": "tfpu",
     "level": "final",
-    "name": "Tehnicki fakultet u Puli: završni rad",
+    "name": "Tehnički fakultet u Puli: završni rad",
     "provenance": {
       "status": "derived"
     },
@@ -1583,7 +1583,7 @@
     "id": "tfpu-graduate",
     "unitId": "tfpu",
     "level": "graduate",
-    "name": "Tehnicki fakultet u Puli: diplomski rad",
+    "name": "Tehnički fakultet u Puli: diplomski rad",
     "provenance": {
       "status": "derived"
     },
@@ -1623,7 +1623,7 @@
     "id": "tvz",
     "unitId": "tvz",
     "level": null,
-    "name": "Tehnicko veleuciliste u Zagrebu: naslovnica",
+    "name": "Tehničko veleučilište u Zagrebu: naslovnica",
     "provenance": {
       "status": "official"
     },
@@ -1693,7 +1693,7 @@
     "id": "unidu-povijest-final",
     "unitId": "unidu",
     "level": "final",
-    "name": "Sveuciliste u Dubrovniku: zavrsni rad (Odjel za humanisticke studije)",
+    "name": "Sveučilište u Dubrovniku: završni rad (Odjel za humanističke studije)",
     "provenance": {
       "status": "official"
     },
@@ -1703,7 +1703,7 @@
     "id": "unidu-umjetnost-graduate",
     "unitId": "unidu",
     "level": "graduate",
-    "name": "Sveuciliste u Dubrovniku: diplomski rad (Odjel za umjetnost i restauraciju)",
+    "name": "Sveučilište u Dubrovniku: diplomski rad (Odjel za umjetnost i restauraciju)",
     "provenance": {
       "status": "official"
     },
@@ -1713,7 +1713,7 @@
     "id": "unin-final",
     "unitId": "unin",
     "level": "final",
-    "name": "Sveuciliste Sjever: završni rad",
+    "name": "Sveučilište Sjever: završni rad",
     "provenance": {
       "status": "derived"
     },
@@ -1723,7 +1723,7 @@
     "id": "unin-graduate",
     "unitId": "unin",
     "level": "graduate",
-    "name": "Sveuciliste Sjever: diplomski rad",
+    "name": "Sveučilište Sjever: diplomski rad",
     "provenance": {
       "status": "derived"
     },
@@ -1733,7 +1733,7 @@
     "id": "unizd-final",
     "unitId": "unizd",
     "level": "final",
-    "name": "Sveuciliste u Zadru: zavrsni rad",
+    "name": "Sveučilište u Zadru: završni rad",
     "provenance": {
       "status": "official"
     },
@@ -1743,7 +1743,7 @@
     "id": "unizd-graduate",
     "unitId": "unizd",
     "level": "graduate",
-    "name": "Sveuciliste u Zadru: diplomski rad",
+    "name": "Sveučilište u Zadru: diplomski rad",
     "provenance": {
       "status": "official"
     },
@@ -1773,7 +1773,7 @@
     "id": "veleknin-final",
     "unitId": "veleknin",
     "level": "final",
-    "name": "Veleuciliste Marko Marulic u Kninu: zavrsni rad",
+    "name": "Veleučilište Marko Marulić u Kninu: završni rad",
     "provenance": {
       "status": "official"
     },
@@ -1783,7 +1783,7 @@
     "id": "veleri-final",
     "unitId": "veleri",
     "level": "final",
-    "name": "Veleuciliste u Rijeci: zavrsni rad",
+    "name": "Veleučilište u Rijeci: završni rad",
     "provenance": {
       "status": "official"
     },
@@ -1793,7 +1793,7 @@
     "id": "veleri-graduate",
     "unitId": "veleri",
     "level": "graduate",
-    "name": "Veleuciliste u Rijeci: diplomski rad",
+    "name": "Veleučilište u Rijeci: diplomski rad",
     "provenance": {
       "status": "official"
     },
@@ -1813,7 +1813,7 @@
     "id": "vevu-final",
     "unitId": "vevu",
     "level": "final",
-    "name": "Veleuciliste Lavoslav Ruzicka u Vukovaru: zavrsni rad",
+    "name": "Veleučilište Lavoslav Ružička u Vukovaru: završni rad",
     "provenance": {
       "status": "official"
     },
@@ -1823,7 +1823,7 @@
     "id": "vevu-graduate",
     "unitId": "vevu",
     "level": "graduate",
-    "name": "Veleuciliste Lavoslav Ruzicka u Vukovaru: diplomski rad",
+    "name": "Veleučilište Lavoslav Ružička u Vukovaru: diplomski rad",
     "provenance": {
       "status": "derived"
     },
@@ -1833,7 +1833,7 @@
     "id": "vguk-final",
     "unitId": "vguk",
     "level": "final",
-    "name": "Veleuciliste u Krizevcima: završni rad",
+    "name": "Veleučilište u Križevcima: završni rad",
     "provenance": {
       "status": "derived"
     },
@@ -1843,7 +1843,7 @@
     "id": "vhzk-final",
     "unitId": "vhzk",
     "level": "final",
-    "name": "Veleuciliste Hrvatsko zagorje Krapina: zavrsni rad",
+    "name": "Veleučilište Hrvatsko zagorje Krapina: završni rad",
     "provenance": {
       "status": "official"
     },
@@ -1873,7 +1873,7 @@
     "id": "vss",
     "unitId": "vss",
     "level": null,
-    "name": "Veleuciliste studija sigurnosti: naslovnica",
+    "name": "Veleučilište studija sigurnosti: naslovnica",
     "provenance": {
       "status": "derived"
     },
@@ -1883,7 +1883,7 @@
     "id": "vub-final",
     "unitId": "vub",
     "level": "final",
-    "name": "Veleuciliste u Bjelovaru: završni rad",
+    "name": "Veleučilište u Bjelovaru: završni rad",
     "provenance": {
       "status": "derived"
     },
@@ -1893,7 +1893,7 @@
     "id": "vub-graduate",
     "unitId": "vub",
     "level": "graduate",
-    "name": "Veleuciliste u Bjelovaru: diplomski rad",
+    "name": "Veleučilište u Bjelovaru: diplomski rad",
     "provenance": {
       "status": "official"
     },
@@ -1903,7 +1903,7 @@
     "id": "vuka-final",
     "unitId": "vuka",
     "level": "final",
-    "name": "Veleuciliste u Karlovcu: završni rad",
+    "name": "Veleučilište u Karlovcu: završni rad",
     "provenance": {
       "status": "derived"
     },
@@ -1913,7 +1913,7 @@
     "id": "vuka-graduate",
     "unitId": "vuka",
     "level": "graduate",
-    "name": "Veleuciliste u Karlovcu: diplomski rad",
+    "name": "Veleučilište u Karlovcu: diplomski rad",
     "provenance": {
       "status": "derived"
     },
@@ -1923,7 +1923,7 @@
     "id": "vus-final",
     "unitId": "vus",
     "level": "final",
-    "name": "Veleuciliste u Sibeniku: završni rad",
+    "name": "Veleučilište u Šibeniku: završni rad",
     "provenance": {
       "status": "derived"
     },
@@ -1933,7 +1933,7 @@
     "id": "vuv-final",
     "unitId": "vuv",
     "level": "final",
-    "name": "Veleuciliste u Virovitici: završni rad",
+    "name": "Veleučilište u Virovitici: završni rad",
     "provenance": {
       "status": "derived"
     },
@@ -1943,7 +1943,7 @@
     "id": "vuv-graduate",
     "unitId": "vuv",
     "level": "graduate",
-    "name": "Veleuciliste u Virovitici: diplomski rad",
+    "name": "Veleučilište u Virovitici: diplomski rad",
     "provenance": {
       "status": "derived"
     },
@@ -1953,7 +1953,7 @@
     "id": "vvg",
     "unitId": "vvg",
     "level": null,
-    "name": "Veleuciliste Velika Gorica: zavrsni i diplomski rad",
+    "name": "Veleučilište Velika Gorica: završni i diplomski rad",
     "provenance": {
       "status": "official"
     },

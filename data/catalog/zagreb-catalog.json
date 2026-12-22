@@ -468,7 +468,7 @@
       },
       {
         "id": "simet",
-        "name": "Metalurski fakultet",
+        "name": "Metalurški fakultet",
         "family": "stem",
         "status": "partial",
         "programs": [
@@ -1220,7 +1220,7 @@
       },
       {
         "id": "fgag",
-        "name": "Fakultet gradevinarstva, arhitekture i geodezije u Splitu",
+        "name": "Fakultet građevinarstva, arhitekture i geodezije u Splitu",
         "family": "stem",
         "status": "partial",
         "programs": [
@@ -1231,7 +1231,7 @@
       },
       {
         "id": "forenzika",
-        "name": "Fakultet za forenzicke znanosti",
+        "name": "Fakultet za forenzičke znanosti",
         "family": "stem",
         "status": "partial",
         "programs": [
@@ -1297,7 +1297,7 @@
       },
       {
         "id": "oss",
-        "name": "Sveucilisni odjel za strucne studije (Split)",
+        "name": "Sveučilišni odjel za stručne studije (Split)",
         "family": "mixed",
         "status": "partial",
         "programs": [
@@ -1330,7 +1330,7 @@
       },
       {
         "id": "pmfst",
-        "name": "Prirodoslovno-matematicki fakultet u Splitu",
+        "name": "Prirodoslovno-matematički fakultet u Splitu",
         "family": "stem",
         "status": "partial",
         "programs": [
@@ -1350,7 +1350,7 @@
       },
       {
         "id": "umas",
-        "name": "Umjetnicka akademija u Splitu",
+        "name": "Umjetnička akademija u Splitu",
         "family": "arts",
         "status": "partial",
         "programs": [
@@ -1481,7 +1481,7 @@
       },
       {
         "id": "ftrr",
-        "name": "Fakultet turizma i ruralnog razvoja u Pozegi",
+        "name": "Fakultet turizma i ruralnog razvoja u Požegi",
         "family": "social",
         "status": "partial",
         "programs": [
@@ -1492,7 +1492,7 @@
       },
       {
         "id": "grafos",
-        "name": "Gradevinski i arhitektonski fakultet Osijek",
+        "name": "Građevinski i arhitektonski fakultet Osijek",
         "family": "stem",
         "status": "partial",
         "programs": [
@@ -1502,7 +1502,7 @@
       },
       {
         "id": "kbfdj",
-        "name": "Katolicki bogoslovni fakultet u Djakovu",
+        "name": "Katolički bogoslovni fakultet u Đakovu",
         "family": "social",
         "status": "partial",
         "programs": [
@@ -1521,7 +1521,7 @@
       },
       {
         "id": "kifos",
-        "name": "Kinezioloski fakultet Osijek",
+        "name": "Kineziološki fakultet Osijek",
         "family": "social",
         "status": "partial",
         "programs": [
@@ -1692,7 +1692,7 @@
       },
       {
         "id": "tfpu",
-        "name": "Tehnicki fakultet u Puli",
+        "name": "Tehnički fakultet u Puli",
         "family": "stem",
         "status": "partial",
         "programs": [
@@ -2094,7 +2094,7 @@
       },
       {
         "id": "teho",
-        "name": "Tehnicki odjel (UNISB)",
+        "name": "Tehnički odjel (UNISB)",
         "family": "stem",
         "status": "partial",
         "programs": [
@@ -2104,7 +2104,7 @@
       },
       {
         "id": "btho",
-        "name": "Biotehnicki odjel (UNISB)",
+        "name": "Biotehnički odjel (UNISB)",
         "family": "stem",
         "status": "partial",
         "programs": [
@@ -2228,11 +2228,11 @@
   },
   {
     "id": "sois-ft",
-    "name": "Sveuciliste obrane i sigurnosti \"Dr. Franjo Tudjman\"",
+    "name": "Sveučilište obrane i sigurnosti \"Dr. Franjo Tuđman\"",
     "units": [
       {
         "id": "sois-ft",
-        "name": "Sveuciliste obrane i sigurnosti \"Dr. Franjo Tudjman\"",
+        "name": "Sveučilište obrane i sigurnosti \"Dr. Franjo Tuđman\"",
         "family": "mixed",
         "programs": [
           "Vojno inzenjerstvo (prijediplomski)",
@@ -2248,11 +2248,11 @@
   },
   {
     "id": "ebus",
-    "name": "Europska poslovna skola Zagreb",
+    "name": "Europska poslovna škola Zagreb",
     "units": [
       {
         "id": "ebus",
-        "name": "Europska poslovna skola Zagreb",
+        "name": "Europska poslovna škola Zagreb",
         "family": "mixed",
         "status": "research",
         "programs": [
