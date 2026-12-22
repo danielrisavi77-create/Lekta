@@ -32,6 +32,8 @@ export interface FindingSessionState {
 
 export interface FindingViewModel {
   id: string;
+  /** Identitet provjere iz koje je nalaz nastao; `id` nalaza nosi naslov, pa se mijenja s tekstom. */
+  checkId?: string;
   originalIndex: number;
   category: string;
   severity: FindingSeverity;
@@ -196,6 +198,7 @@ export function buildFindingViewModels(
     const tool = suggestTool(issue, sctx);
     return {
       id,
+      ...(check?.id ? { checkId: check.id } : {}),
       originalIndex,
       category: issue.category,
       severity: severity(issue.severity),
