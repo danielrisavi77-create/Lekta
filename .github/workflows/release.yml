@@ -44,7 +44,7 @@ on:
       functions:
         description: 'Edge funkcije koje idu uz klijent (razmakom odvojene)'
         required: true
-        default: 'repair-docx create-checkout profile-rules generate-report webhook-mor source-check analytics-event'
+        default: 'repair-docx create-checkout profile-rules generate-report webhook-mor source-check analytics-event health'
       migrations:
         description: 'Migracije koje moraju biti primijenjene na cilju prije deploya funkcija'
         required: true
