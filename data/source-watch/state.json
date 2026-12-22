@@ -580,6 +580,12 @@
    "sha": "32faad3150c6528ca699ea618e1b52628f23c6c85b022386b8c77b77386cef44",
    "status": "isto"
   },
+  "fgag-obrazac1-tehnicka-obrada-doktorski-2016": {
+   "etag": "\"508912837bb5d11:0\"",
+   "lastModified": "Tue, 24 May 2016 05:17:05 GMT",
+   "sha": "2067b7a3d1e4daab529c146fdbd045c58b0e383c06cde6f7651594657faa6c54",
+   "status": "promijenjeno"
+  },
   "fgag-pravilnik-doktorski-2024-sken": {
    "etag": "\"1a4f23c55a8da1:0\"",
    "lastModified": "Fri, 17 May 2024 12:23:39 GMT",
@@ -1394,8 +1400,8 @@
    "status": "isto"
   },
   "pravo-katedra-sociologija-upute": {
-   "etag": "\"99c2-6633093a28c5a;6630e859898fa",
-   "lastModified": "Tue, 22 Dec 2026 03:29:06 GMT",
+   "etag": "\"99be-6633289441fdc;6630e859898fa",
+   "lastModified": "Tue, 22 Dec 2026 05:49:22 GMT",
    "sha": "9b10b5de3433a995f1e7a68bec9b722d6536169f9b77ed2a54d02c2edbe5fbe0",
    "status": "promijenjeno"
   },
@@ -1460,8 +1466,8 @@
    "status": "isto"
   },
   "pravo-zavrsni-diplomski-postupak": {
-   "etag": "\"5c01-66330aa75dd62;6630e859898fa",
-   "lastModified": "Tue, 22 Dec 2026 03:35:29 GMT",
+   "etag": "\"5bfd-6633282dc7eb9;6630e859898fa",
+   "lastModified": "Tue, 22 Dec 2026 05:47:35 GMT",
    "sha": "e914e381ad91838945416418e9808484d0748d9d79086478ae147cdd7f7a8b37",
    "status": "promijenjeno"
   },
@@ -2110,22 +2116,10 @@
    "sha": "153ebd3a4ca91368779de04f2c583c0facb08ef141c4f25587aef3ecfb517def",
    "status": "isto"
   },
-  "vub-sestrinstvo-upute-zavrsni": {
-   "etag": null,
-   "lastModified": "Wed, 16 Jul 2025 12:03:04 GMT",
-   "sha": "8a7313e1f4aada0b0c5d567c6408187fb4c2c117f71e037a344fc80deb9ff559",
-   "status": "isto"
-  },
   "vub-tehnicki-upute-zavrsni": {
    "etag": null,
    "lastModified": "Wed, 16 Jul 2025 12:03:03 GMT",
    "sha": "7f8f563f810296031468437757e51393a0a567abb672a076f96393574d6d939c",
-   "status": "isto"
-  },
-  "vub-upute-diplomski-2025": {
-   "etag": null,
-   "lastModified": "Mon, 03 Nov 2025 11:58:54 GMT",
-   "sha": "bd6702cb3ca775fb6f967f0a684f99cea9f48b15c05b1b82993ce0f95ad10773",
    "status": "isto"
   },
   "vuka-lovstvo-upute-2022": {
@@ -2218,33 +2212,40 @@
      "years": [
       2025,
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.uaos.unios.hr/wp-content/uploads/2025/12/Odluka-o-nastavnom-kalendaru-25-26.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "http://www.uaos.unios.hr/wp-content/uploads/2024/09/20240913114912.pdf",
      "kind": "kalendar",
      "years": [
       2024
-     ]
+     ],
+     "named": []
     },
     {
      "url": "http://www.uaos.unios.hr/wp-content/uploads/2023/07/Nastavni-kalendar-za-akademsku-2023.-2024..pdf",
      "kind": "kalendar",
      "years": [
       2023
-     ]
+     ],
+     "named": []
     },
     {
      "url": "http://www.uaos.unios.hr/wp-content/uploads/2022/07/2022-Odluka-o-akademskom-nastavnom-kalendaru-za-akademsku-2022.-2023..pdf",
      "kind": "kalendar",
      "years": [
+      2022
+     ],
+     "named": [
       2022
      ]
     },
@@ -2253,7 +2254,8 @@
      "kind": "kalendar",
      "years": [
       2021
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -2264,17 +2266,24 @@
     {
      "url": "https://www.uaos.unios.hr/wp-content/uploads/2024/12/HODOGRAM-obrana-zavrs%CC%8Cih-i-diplomskih-radova-22-11-2024.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2024
+     ]
     },
     {
      "url": "https://www.uaos.unios.hr/wp-content/uploads/2024/06/Pravilnik-o-zavrsnim-i-diplomskim-radovima-i-ispitima-pro%C4%8Di%C5%A1%C4%87eni-tekst-lipanj-2024.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2024
+     ]
     },
     {
      "url": "https://www.uaos.unios.hr/wp-content/uploads/2026/02/10.1.-Izmjene-Pravilnika-o-diplomskim-i-zavr%C5%A1nim-radovima.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -2287,21 +2296,24 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://effectus.com.hr/wp-content/uploads/2026/07/Akademski-kalendar_RAZLIKOVNI_2026_2027_FINAL.pdf",
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://effectus.com.hr/wp-content/uploads/2025/09/Akademski-kalendar_Eff_2025_26.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -2314,7 +2326,8 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -2327,19 +2340,22 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://fdmri.uniri.hr/wp-content/uploads/2024/09/Akademski-kalendar.pdf",
      "kind": "kalendar",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://fdmri.uniri.hr/wp-content/uploads/2023/06/KALENDAR-nastave-23-24.-akad.-godina.pdf",
      "kind": "kalendar",
      "years": [
       2023
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -2350,73 +2366,100 @@
     {
      "url": "https://fdmri.uniri.hr/wp-content/uploads/2026/03/Raspored-diplomskih-ispita-i-obrana-diplomskih-radova-2026.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2026
+     ]
     },
     {
      "url": "https://fdmri.uniri.hr/wp-content/uploads/2026/04/Raspored-zavrsnih-radova-2026.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2026
+     ]
     },
     {
      "url": "https://fdmri.uniri.hr/wp-content/uploads/2026/11/Naputak-o-oblikovanju-zavrsnog-rada-DH-25-26-s-obranom.pdf",
      "kind": "upute",
-     "years": []
+     "years": [
+      2025
+     ],
+     "named": []
     },
     {
      "url": "https://fdmri.uniri.hr/wp-content/uploads/2026/11/Naputak-o-oblikovanju-zavrsnog-rada-DT-25-26-s-obranom.pdf",
      "kind": "upute",
-     "years": []
+     "years": [
+      2025
+     ],
+     "named": []
     },
     {
      "url": "https://fdmri.uniri.hr/wp-content/uploads/2026/11/Prilog-2.-suglasnost-mentora-o-zavrsetku-zavrsnog-rada.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://fdmri.uniri.hr/wp-content/uploads/2026/11/Naputak-o-oblikovanju-diplomskog-rada-25-26.pdf",
      "kind": "upute",
-     "years": []
+     "years": [
+      2025
+     ],
+     "named": []
     },
     {
      "url": "https://fdmri.uniri.hr/wp-content/uploads/2023/11/Naputak-o-oblikovanju-diplomskog-rada-2023-24-NAJNOVIJE-2.pdf",
      "kind": "upute",
      "years": [
       2023
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://fdmri.uniri.hr/wp-content/uploads/2026/04/Obrazac-2.-suglasnost-mentora-zavrsni-rad-DH-1.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://fdmri.uniri.hr/wp-content/uploads/2023/11/Obrazac-3.-ocjena-zavrsnog-rada-DH.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://fdmri.uniri.hr/wp-content/uploads/2023/11/Naputak-o-oblikovanju-zavrsnog-rada-2023-24-NAJNOVIJE-2.pdf",
      "kind": "upute",
      "years": [
       2023
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://fdmri.uniri.hr/wp-content/uploads/2023/02/Obrazac-3.-ocjena-rada-2022.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2022
+     ]
     },
     {
      "url": "https://fdmri.uniri.hr/wp-content/uploads/2023/02/Naputak-o-oblikovanju-zavrsnog-rada-2022-23.pdf",
      "kind": "upute",
      "years": [
       2022
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://fdmri.uniri.hr/wp-content/uploads/2023/02/Obrazac-3.-ocjena-zavrsnog-rada-DH.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2022
+     ]
     }
    ]
   },
@@ -2429,35 +2472,40 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://ffri.uniri.hr/wp-content/uploads/Kalendar_nastave-2025_2026.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://ffri.uniri.hr/wp-content/uploads/Kalendar_nastave-2024_2025.pdf",
      "kind": "kalendar",
      "years": [
       2024
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://ffri.uniri.hr/wp-content/uploads/Kalendar_nastave-2023_2024.pdf",
      "kind": "kalendar",
      "years": [
       2023
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://ffri.uniri.hr/wp-content/uploads/2022/07/2022-2023-Kalendar-nastave.pdf",
      "kind": "kalendar",
      "years": [
       2022
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -2468,12 +2516,14 @@
     {
      "url": "https://forenzika.unist.hr/wp-content/uploads/2026/10/UPUTE-DIPLOMSKI-RADOVI.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://forenzika.unist.hr/wp-content/uploads/2026/03/Pravilnik-o-diplomskom-ispitu.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -2486,35 +2536,40 @@
      "kind": "kalendar",
      "years": [
       2022
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://fthm.uniri.hr/wp-content/uploads/2023/07/Kalendar-nastave-23_24.pdf",
      "kind": "kalendar",
      "years": [
       2023
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://fthm.uniri.hr/wp-content/uploads/2024/09/Kalendar-nastave-24_25.pdf",
      "kind": "kalendar",
      "years": [
       2024
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://fthm.uniri.hr/wp-content/uploads/2025/12/Kalendar-nastave-25_26_NOVI.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://fthm.uniri.hr/wp-content/uploads/2026/04/Kalendar-nastave-26_27.pdf",
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -2527,35 +2582,40 @@
      "kind": "kalendar",
      "years": [
       2022
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://fthm.uniri.hr/wp-content/uploads/2023/07/Kalendar-nastave-23_24.pdf",
      "kind": "kalendar",
      "years": [
       2023
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://fthm.uniri.hr/wp-content/uploads/2024/09/Kalendar-nastave-24_25.pdf",
      "kind": "kalendar",
      "years": [
       2024
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://fthm.uniri.hr/wp-content/uploads/2025/12/Kalendar-nastave-25_26_NOVI.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://fthm.uniri.hr/wp-content/uploads/2026/04/Kalendar-nastave-26_27.pdf",
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -2578,14 +2638,16 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://fzz.unist.hr/Portals/0/Kalendar%20nastave%20u%20akademskoj%20godini%202025-2026.pdf?ver=o25-1N7c7ZQITe68aK5nDg%3d%3d",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -2603,7 +2665,8 @@
      "kind": "rokovi",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -2621,24 +2684,32 @@
      "kind": "upute",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://gradri.uniri.hr/wp-content/uploads/2026/06/Odluka-Nacin-izvedbe-diplomski-rad-dipl.-sveuc.-i-dipl-strucni-studij-2025_2026.pdf",
      "kind": "upute",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://gradri.uniri.hr/wp-content/uploads/2022/06/GF-Zavrsni-i-Diplomski-rad-upute-2022.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2022
+     ]
     },
     {
      "url": "https://gradri.uniri.hr/wp-content/uploads/2022/06/Obrasci_za_diplomski_i_zavrsni_rad_studenti_2022.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2022
+     ]
     }
    ]
   },
@@ -2649,12 +2720,16 @@
     {
      "url": "https://gradst.unist.hr/Portals/9/docs/Referada/Obavijesti/Odluka%20-%20popis%20kolegija%20i%20mentora%20za%20izradu%20zavrsnog%20rada-odluka%20FV%2010_.pdf?ver=-y8_PgI33QYnZxvDD2Uqvg%3d%3d",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://gradst.unist.hr/Portals/9/docs/Referada/Obavijesti/obrazac%20-%20evidencija%20o%20radu%20demonstratora%202026.pdf?ver=hONILxC_T7VqAqG4Gxw-8Q%3d%3d",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2026
+     ]
     }
    ]
   },
@@ -2667,63 +2742,72 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://gradst.unist.hr/Portals/9/docs/Referada/Ispitni_rokovi/Kalendar%20nastavne%20djelatnosti_%202025-2026-FGAG%20FV%208_.pdf?ver=8jbUU8aeGLRo3EI7WQJXww%3d%3d",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://gradst.unist.hr/Portals/9/docs/Referada/Ispitni_rokovi/ljetni%20i%20jesenski%2023-24/Kalendar%20nastavne%20djelatnosti_%202024-2025-FGAG.pdf?ver=5n6vWcYgDunw6XDRcCd3WA%3d%3d",
      "kind": "kalendar",
      "years": [
       2024
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://gradst.unist.hr/Portals/9/docs/Referada/Ispitni_rokovi/Kalendar%20nastavne%20djelatnosti_%202022-2023_prijedlog-finalno.pdf",
      "kind": "kalendar",
      "years": [
       2022
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://gradst.unist.hr/Portals/9/docs/Referada/Ispitni_rokovi/Kalendar%20nastavne%20djelatnosti_%202021-2022_FGAG_web_2.pdf",
      "kind": "kalendar",
      "years": [
       2021
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://gradst.unist.hr/Portals/9/docs/Referada/Ispitni_rokovi/Kalendar%20nastavne%20djelatnosti-prijedlog%20Fakulteta_%202019_2020-FGAG-novo-rezerva.pdf",
      "kind": "kalendar",
      "years": [
       2019
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://gradst.unist.hr/Portals/9/docs/Referada/Ispitni_rokovi/Kalendar%20nastavne%20djelatnosti-prijedlog%20Fakulteta_%202018_2019-FGAG.pdf",
      "kind": "kalendar",
      "years": [
       2018
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://gradst.unist.hr/Portals/9/docs/Referada/Ispitni_rokovi/Kalendar%20nastavne%20djelatnosti%202016_-2017.pdf",
      "kind": "kalendar",
      "years": [
       2016
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://gradst.unist.hr/Portals/9/docs/Referada/Ispitni_rokovi/Kalendar%20nastavne%20djelatnosti-prijedlog%20Fakulteta_%202015_2016.pdf",
      "kind": "kalendar",
      "years": [
       2015
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -2734,52 +2818,74 @@
     {
      "url": "https://gradst.unist.hr/Portals/9/docs/Referada/Zavrsni_Diplomski/Protokol%20o%20zavrsnom%20radu.pdf?ver=ZXAhuRRDaNZwjlsY2Lozkg%3d%3d",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://gradst.unist.hr/Portals/9/docs/Referada/Obavijesti/Izmjena%20i%20dopuna%20Protokola%20o%20zavrsnom%20radu%20FV%2011_i_Obrazac_7.pdf?ver=EIPVmXAXq4ZVV4mo2oxJbw%3d%3d",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://gradst.unist.hr/Portals/9/docs/Referada/Obavijesti/Obrazac%202%20-%20Zadatak%20za%20zavrsni%20rad__NOVO_2026.docx?ver=Jvwdu8v8ufYRmVIrTrF7_w%3d%3d",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2026
+     ]
     },
     {
      "url": "https://gradst.unist.hr/Portals/9/docs/Referada/Obavijesti/Obrazac%203%20-%20Misljenje%20mentora%20o%20zavrsnom%20radu__NOVO_2026.docx?ver=WWDmc0hwGC_pdVrVpHxHcA%3d%3d",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2026
+     ]
     },
     {
      "url": "https://gradst.unist.hr/Portals/9/docs/Referada/Obavijesti/Predlozak%20zavrsnog%20rada%20NOVO%202026.docx?ver=iQVXjHcUFLehoVHXqrr_Rw%3d%3d",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2026
+     ]
     },
     {
      "url": "https://gradst.unist.hr/Portals/9/docs/Referada/Obavijesti/DSG%20Obrazac%202%20-%20Zadatak%20za%20diplomski%20rad__NOVO_2026.docx?ver=CMqbKMSNGD9BMGKyHV8cSQ%3d%3d",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2026
+     ]
     },
     {
      "url": "https://gradst.unist.hr/Portals/9/docs/Referada/Obavijesti/DSG%20Obrazac%203%20-%20Misljenje%20mentora%20o%20diplomskom%20radu__NOVO%202026.docx?ver=tTzGEcQAyYOior_vhFCG2A%3d%3d",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2026
+     ]
     },
     {
      "url": "https://gradst.unist.hr/Portals/9/docs/Referada/Obavijesti/Predlozak%20diplomskog%20rada%20NOVO%20SP%202026.docx?ver=eWGw5_R-T00jMAsmDSIMMg%3d%3d",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2026
+     ]
     },
     {
      "url": "https://gradst.unist.hr/Portals/9/docs/Referada/Zavrsni_Diplomski/Protokol%20o%20zavrsnom%20radu%20na%20preddiplomskom%20arhitekture.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://gradst.unist.hr/Portals/9/docs/Akti_Fakulteta/Protokol%20o%20diplomskom%20radu%20na%20diplomskom%20studiju%20Arhitektura%20i%20urbanizam.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -2795,17 +2901,24 @@
     {
      "url": "https://logri.uniri.hr/wp-content/uploads/2025/12/Pravilnik-o-diplomskom-radu-na-diplomskom-sveucilisnom-studiju-LOGRI_pdf-1.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://logri.uniri.hr/wp-content/uploads/2025/12/Upute-za-izradu-diplomskog-rada-25-26.pdf",
      "kind": "upute",
-     "years": []
+     "years": [
+      2025
+     ],
+     "named": []
     },
     {
      "url": "https://logri.uniri.hr/wp-content/uploads/2026/12/Hodogram-prijave-izrade-i-obrane-diplomskog-rada-25-26.pdf",
      "kind": "upute",
-     "years": []
+     "years": [
+      2025
+     ],
+     "named": []
     }
    ]
   },
@@ -2818,14 +2931,16 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://logri.uniri.hr/wp-content/uploads/2025/10/8_Donosenje-odluke-o-usvajanju-akademskog-kalendara-za-2025_2026_kal.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -2836,67 +2951,78 @@
     {
      "url": "https://math.uniri.hr/wp-content/uploads/2023/12/Pravilnik-o-zavrsnom-radu-na-sveucilisnim-prijediplomskim-studijima-Fakulteta-za-matematiku.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://math.uniri.hr/wp-content/uploads/2024/01/Obrazac-za-prijavu-zavrsnog-rada.doc",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://math.uniri.hr/wp-content/uploads/2024/01/Upute-za-prijavu-obrane-zavrsnog-diplomskog-rada.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://math.uniri.hr/wp-content/uploads/2024/01/Upute_za_samopohranjivanje_radova.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://math.uniri.hr/wp-content/uploads/2023/12/Pravilnik-o-diplomskom-radu-na-sveucilisnim-diplomskim-studijima-Fakulteta-za-matematiku.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://math.uniri.hr/wp-content/uploads/2024/01/Obrazac-za-prijavu-diplomskog-rada.doc",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://math.uniri.hr/wp-content/uploads/2026/05/Kalendar-nastave-2026_2027_FMRI.pdf",
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://math.uniri.hr/wp-content/uploads/2025/09/Kalendar-nastave-2025_2026.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://math.uniri.hr/wp-content/uploads/2024/09/Kalendar-nastave-2024_2025.pdf",
      "kind": "kalendar",
      "years": [
       2024
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://math.uniri.hr/wp-content/uploads/2026/09/Seminar-zavrsnog-rada_izvedbeni_2026_2027.pdf",
      "kind": "upute",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://math.uniri.hr/wp-content/uploads/2026/09/Seminar-diplomskog-rada-Izvedbeni-2026-2027.pdf",
      "kind": "upute",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -2909,14 +3035,16 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://phy.uniri.hr/wp-content/uploads/2025/11/Kalendar-nastave-2025_2026.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -2929,7 +3057,8 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -2940,18 +3069,25 @@
     {
      "url": "https://phy.uniri.hr/wp-content/uploads/2026/10/Pravilnik_o_diplomskom_i_zavrsnom_radu_FIZRI_procisceni_tekst_2023.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2023
+     ]
     },
     {
      "url": "https://phy.uniri.hr/files/nastava/zavrsni_i_diplomski_radovi/Izjava_troskovi_izrade_rada.doc",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://phy.uniri.hr/files/nastava/zavrsni_i_diplomski_radovi/2024_2025/Zavrsetak_studija_2025.pdf",
      "kind": "upute",
      "years": [
       2024
+     ],
+     "named": [
+      2025
      ]
     }
    ]
@@ -2965,14 +3101,16 @@
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://pravri.uniri.hr/wp-content/uploads/2026/06/Akalendar26.pdf",
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -2993,42 +3131,52 @@
     {
      "url": "https://pvzg.hr/wp-content/uploads/2026/12/Pravilnik-o-ZR-i-DR-prosinac-2026-final.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2026
+     ]
     },
     {
      "url": "https://pvzg.hr/wp-content/uploads/2024/06/Prilog-3A-1.-Prijava-obrane-ZR-.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://pvzg.hr/wp-content/uploads/2024/06/Prilog-3B-1.-Prijava-obrane-DR-.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://pvzg.hr/wp-content/uploads/2023/07/Prilog-5B.-Korice-diplomskog-rada-SDS-s-naslovnicom.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://pvzg.hr/wp-content/uploads/2023/07/Prilog-6A.-Unutarnja-naslovnica-SPS.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://pvzg.hr/wp-content/uploads/2023/07/Prilog-6B.-Unutarnja-naslovnica-SDS.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://pvzg.hr/wp-content/uploads/2026/12/Izjava-studenta-prilog-7A-zavrsni-rad-final.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://pvzg.hr/wp-content/uploads/2026/12/Izjava-studenta-prilog-7B-diplomski-rad-final.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -3039,7 +3187,10 @@
     {
      "url": "https://rvs.hr/media/8054/protokol-izrade-i-obrane-diplomskog-rada_2024.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2024
+     ]
     }
    ]
   },
@@ -3060,7 +3211,10 @@
     {
      "url": "https://rvs.hr/media/8053/protokol-izrade-i-obrane-zavrsnog-rada_2024.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2024
+     ]
     }
    ]
   },
@@ -3083,55 +3237,64 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://ufri.uniri.hr/files/nastava/2025/040226_Akademski_kalendar.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://ufri.uniri.hr/files/nastava/akademski_kalendar/Akademski_kalendar_2024_2025.pdf",
      "kind": "kalendar",
      "years": [
       2024
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://ufri.uniri.hr/files/nastava/akademski_kalendar/1__Akademski_kalendar_2023_2024.pdf",
      "kind": "kalendar",
      "years": [
       2023
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://ufri.uniri.hr/files/nastava/2022/1__Akademski_kalendar_2022_2023.pdf",
      "kind": "kalendar",
      "years": [
       2022
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://ufri.uniri.hr/files/fakultet/statut_i_opci_akti/seminarski_radovi.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "http://www.ufri.uniri.hr/files/fakultet/statut_i_opci_akti/upute_za_izradu_zavrsnog_rada.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://ufri.uniri.hr/files/nastava/Upute_za_izradu_rada/240417_Upute_za_izradu_dipl_rada.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://ufri.uniri.hr/files/nastava/Upute_za_izradu_rada/Upute_za_studente_Turnitin.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -3169,14 +3332,16 @@
      "kind": "kalendar",
      "years": [
       2024
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://vern.hr/wp-content/uploads/2026/10/TERMINI-OBRANA-ZAVRSNIH-RADOVA-U-AKADEMSKOJ-GODINI-2026_27.pdf",
      "kind": "rokovi",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -3187,22 +3352,26 @@
     {
      "url": "https://vsig.hr/web/wp-content/uploads/2018/11/Pravilnik-o-zavrsnom-i-diplomskom-radu.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://vsig.hr/web/wp-content/uploads/2018/11/OBRAZAC-S22-Izjava-o-akademskoj-cestitosti-2.doc",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://vsig.hr/web/wp-content/uploads/2018/11/OBRAZAC-S24-Izjava-o-pohranjivanju-rada-2.doc",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://vsig.hr/web/wp-content/uploads/2018/11/OBRAZAC-S25-Zapisnik-o-obrani-rada-2.doc",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -3215,7 +3384,8 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -3226,22 +3396,26 @@
     {
      "url": "https://vub.hr/wp-content/uploads/2025/10/Postupci-prije-obrane-zavrsnog-rada.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://vub.hr/wp-content/uploads/2021/12/kriteriji_za_ocjenjivanje_zavrsnog_rada_-_mehatronika_i_racunarstvo.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://vub.hr/wp-content/uploads/2024/12/Predlozak-zavrsnog-rada-Mehatronika-2.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://vub.hr/wp-content/uploads/2021/12/03_zavrsni_rad-1.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -3252,42 +3426,50 @@
     {
      "url": "https://vub.hr/wp-content/uploads/2025/10/Postupci-prije-obrane-zavrsnog-rada.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://vub.hr/wp-content/uploads/2024/12/Kriteriji-za-ocjenjivanje-zavrsnog-rada-Sestrinstvo.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://vub.hr/wp-content/uploads/2025/07/Upute_za_pisanje_zavrsnog_rada-ses_072025.doc",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://vub.hr/wp-content/uploads/2024/09/Upute_za_izradu_ppt_prezentacije_zavrsnog_rada-ses.doc",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://vub.hr/wp-content/uploads/2024/12/Predlozak-zavrsnog-rada-Sestrinstvo-strucni-2.doc",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://vub.hr/wp-content/uploads/2024/12/Predlozak-zavrsnog-rada-Sestrinstvo-pregledni-2.doc",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://vub.hr/wp-content/uploads/2024/12/Predlozak-zavrsnog-rada-Sestrinstvo-istrazivacki-2.doc",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://vub.hr/wp-content/uploads/2022/01/zavrsni_rad.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -3300,7 +3482,8 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -3318,21 +3501,24 @@
      "kind": "rokovi",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://vuv.hr/wp-content/uploads/2026/06/RokoviZaZavrsneRadove_2025-2026_izmjene.pdf",
      "kind": "rokovi",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://vuv.hr/wp-content/uploads/2024/10/RokoviZaZavrsneRadove_2024-2025-.pdf",
      "kind": "rokovi",
      "years": [
       2024
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -3343,22 +3529,30 @@
     {
      "url": "https://vuv.hr/wp-content/uploads/2023/10/Pravilnik-o-zavr%C5%A1nom-i-diplomskom-radu.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://vuv.hr/wp-content/uploads/2026/07/Izmjene-i-dopune-zavr%C5%A1ni-rad.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://vuv.hr/wp-content/uploads/2025/04/UPUTE-ZA-PRIPREMU-I-PISANJE-ZAVR%C5%A0NOG-RADA-2025-final-korekcija.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2025
+     ]
     },
     {
      "url": "https://vuv.hr/wp-content/uploads/2024/03/Upute-za-pripremu-i-pisanje-zavr%C5%A1nog-rada-tehni%C4%8Dke-znanosti_rujan-2023_c.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2023
+     ]
     }
    ]
   },
@@ -3374,21 +3568,21 @@
   },
   "https://www.agr.unizg.hr/hr/group/129/Zavr%C5%A1ni+rad+-+Hodogram+aktivnosti": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 04:42:48 GMT",
+   "lastModified": "Tue, 22 Dec 2026 05:54:30 GMT",
    "documents": []
   },
   "https://www.agr.unizg.hr/hr/group/135/Diplomski+rad+-+Hodogram+aktivnosti": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 04:43:03 GMT",
+   "lastModified": "Tue, 22 Dec 2026 05:54:46 GMT",
    "documents": []
   },
   "https://www.alu.unizg.hr/aktualnosti/rokovi-za-prijavu-diplomskog-rada-te-pristup-ocjeni-i-obrani-diplomskog-rada-u-akademskoj-godini-2026-2027": {
-   "etag": "W/\"76cbd4a69dd382e67d7ec02b56122519-gzip\"",
+   "etag": "W/\"f63c780be2de8037f618a4b103af0994-gzip\"",
    "lastModified": null,
    "documents": []
   },
   "https://www.alu.unizg.hr/studenti/nastava": {
-   "etag": "W/\"9dc50c447d0851e4004ecab2c0ae83c5-gzip\"",
+   "etag": "W/\"99131273c21b152c2bb1f5d8e9fbf4ea-gzip\"",
    "lastModified": null,
    "documents": [
     {
@@ -3396,7 +3590,8 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -3412,27 +3607,42 @@
     {
      "url": "https://www.bak.hr/wp-content/uploads/2026/10/Pravilnik-o-zavrsnim-i-diplomskim-radovima-na-VBZ-22.09.2026.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2026
+     ]
     },
     {
      "url": "https://www.bak.hr/wp-content/uploads/2025/04/Protokol-za-izradu-zavrsnih-i-diplomskih-radova-2025.-31.01.2025.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2025
+     ]
     },
     {
      "url": "https://www.bak.hr/wp-content/uploads/2025/02/Uputa-za-izradu-zavrsnih-i-diplomskih-radova-2025.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2025
+     ]
     },
     {
      "url": "https://www.bak.hr/wp-content/uploads/2026/09/PREDLOZ%CC%8CAK-i-NASLOVNE-STRANICE_Zavrs%CC%8Cni-i-diplomski-radovi-2026.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2026
+     ]
     },
     {
      "url": "https://www.bak.hr/wp-content/uploads/2025/02/Obrazac-DR5-Obrazac-za-pohranu-zavrsnih-i-diplomskih-radova-2025.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2025
+     ]
     }
    ]
   },
@@ -3450,98 +3660,112 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_akademski_kalendar_2025-26.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_akademski_kalendar_2024-25.pdf",
      "kind": "kalendar",
      "years": [
       2024
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_akademski_kalendar_2023-24.pdf",
      "kind": "kalendar",
      "years": [
       2023
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_akademski_kalendar_2022-23.pdf",
      "kind": "kalendar",
      "years": [
       2022
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_akademski_kalendar_2021-22.pdf",
      "kind": "kalendar",
      "years": [
       2021
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_akademski_kalendar_2020-21.pdf",
      "kind": "kalendar",
      "years": [
       2020
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_akademski_kalendar_2019-20.pdf",
      "kind": "kalendar",
      "years": [
       2019
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_akademski_kalendar_2018-19.pdf",
      "kind": "kalendar",
      "years": [
       2018
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_akademski_kalendar_2017-18.pdf",
      "kind": "kalendar",
      "years": [
       2017
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_akademski_kalendar_2016-17.pdf",
      "kind": "kalendar",
      "years": [
       2016
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_akademski_kalendar_2015-16_izmjena.pdf",
      "kind": "kalendar",
      "years": [
       2015
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_akademski_kalendar_2014-15.pdf",
      "kind": "kalendar",
      "years": [
       2014
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_akademski_kalendar_2013-14.pdf",
      "kind": "kalendar",
      "years": [
       2013
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -3552,17 +3776,20 @@
     {
      "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_obrazac3_prijava_polaganja_diplomskog_ispita.dotx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_upute_za_pisanje_sazetka_diplomskog_rada.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_upute_za_pisanje_diplomskog_rada.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -3575,7 +3802,8 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -3588,7 +3816,8 @@
      "kind": "kalendar",
      "years": [
       2020
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -3604,42 +3833,60 @@
     {
      "url": "https://www.fazos.unios.hr/media/Dokumenti/opci%20akti/studenti/Pravilnik%20o%20zavrsnim%20i%20diplomskim%20radovima.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.fazos.unios.hr/storage/Dokumenti/Obrasci%20za%20studente/Pravilnik%20o%20zavrs%CC%8Cnim%20i%20diplomskim%20radovima%20-%202024.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2024
+     ]
     },
     {
      "url": "https://www.fazos.unios.hr/storage/Dokumenti/upute/Upute%20za%20izradu%20zavr%C5%A1nog%20rada_4.8.2024.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2024
+     ]
     },
     {
      "url": "https://www.fazos.unios.hr/storage/Dokumenti/upute/Upute%20za%20izradu%20diplomskog%20rada_4.8.2024.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2024
+     ]
     },
     {
      "url": "https://www.fazos.unios.hr/storage/Dokumenti/upute/Predlo%C5%BEak_ISTRA%C5%BDIVA%C4%8CKOG_zavr%C5%A1nog%20rada_22_5_2025.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2025
+     ]
     },
     {
      "url": "https://www.fazos.unios.hr/storage/Dokumenti/upute/Predlo%C5%BEak_PREGLEDNOG_zavr%C5%A1nog%20rada_22_05_2025.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2025
+     ]
     },
     {
      "url": "https://www.fazos.unios.hr/storage/Dokumenti/upute/Template%20za%20izradu%20istra%C5%BEiva%C4%8Dkog%20diplomskog%20rada.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.fazos.unios.hr/storage/Dokumenti/upute/Template%20za%20izradu%20preglednog%20diplomskog%20rada.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -3650,7 +3897,7 @@
   },
   "https://www.ferit.unios.hr/studenti/diplomski-zavrsni-radovi": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 04:42:23 GMT",
+   "lastModified": "Tue, 22 Dec 2026 05:54:40 GMT",
    "documents": []
   },
   "https://www.fesb.unist.hr/studenti/": {
@@ -3662,63 +3909,72 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://data.fesb.unist.hr/public/documents/eLearning/FESB_kalendar_nastave_2025_2026.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://data.fesb.unist.hr/public/documents/eLearning/FESB_kalendar_nastave_2024_2025.pdf",
      "kind": "kalendar",
      "years": [
       2024
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://data.fesb.unist.hr/public/documents/eLearning/Kalendar%20nastave%202023-2024.pdf",
      "kind": "kalendar",
      "years": [
       2023
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://data.fesb.unist.hr/public/documents/eLearning/Kalendar%20nastave%202022-2023.pdf",
      "kind": "kalendar",
      "years": [
       2022
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://data.fesb.unist.hr/public/documents/eLearning/Kalendar%20nastave%202021-2022.pdf",
      "kind": "kalendar",
      "years": [
       2021
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://data.fesb.unist.hr/public/documents/eLearning/Kalendar%20nastave%202020-2021.pdf",
      "kind": "kalendar",
      "years": [
       2020
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://data.fesb.unist.hr/public/documents/eLearning/Kalendar%20nastave%202019-2020.pdf",
      "kind": "kalendar",
      "years": [
       2019
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://data.fesb.unist.hr/public/documents/merlin/Kalendar-2025-2026.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -3734,22 +3990,26 @@
     {
      "url": "https://www.ffst.unist.hr/_download/repository/Obrazac%20Izjava%20o%20izvornosti%20zavrsnog_diplomskog%20rada.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.ffst.unist.hr/_download/repository/Obrazac%20Prijava%20obrane%20zavr%C5%A1nog_diplomskog%20rada.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.ffst.unist.hr/_download/repository/PREDLOZAK%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.ffst.unist.hr/_download/repository/UPUTE%20ZA%20PISANJE%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -3762,14 +4022,16 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.ffzg.unizg.hr/api/downloads/69eb6ec1-2d0d-40ce-a202-6aeefe936a7d?filename=odluka%20-%20akademski%20kalendar%202026-27.pdf",
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -3785,7 +4047,8 @@
     {
      "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/akademski-kalendar.pdf",
      "kind": "kalendar",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -3798,14 +4061,16 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.fkit.unizg.hr/_download/repository/Kalendar%20nastave%202025._2026.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -3818,21 +4083,24 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.foi.unizg.hr/sites/default/files/foi_akademski_kalendar_2025-2026_prijedlog_v2.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.foi.unizg.hr/sites/default/files/FOI_Akademski_kalendar_2026-2027.pdf",
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -3845,47 +4113,54 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.foi.unizg.hr/sites/default/files/foi_akademski_kalendar_2025-2026_prijedlog_v2.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.foi.unizg.hr/sites/default/files/FOI_Akademski_kalendar_2026-2027.pdf",
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
   "https://www.foozos.hr/hr/nastavni-kalendar/diplomski-i-zavrsni-radovi-upute/": {
-   "etag": null,
-   "lastModified": null,
+   "etag": "\"28d42-6633286edc7b9-gzip\"",
+   "lastModified": "Tue, 22 Dec 2026 05:48:43 GMT",
    "documents": [
     {
      "url": "https://www.foozos.hr/wp-content/uploads/2024/11/UPUTE-ZA-PRIJAVU-I-OBRANU-DIPLOMSKOG-RADA-24.6.pdf",
      "kind": "upute",
      "years": [
       2023
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.foozos.hr/wp-content/uploads/2024/11/UPUTE-ZA-PRIJAVU-I-OBRANU-DIPLOMSKOG-RADA_2023_2.pdf",
      "kind": "upute",
      "years": [
       2022
+     ],
+     "named": [
+      2023
      ]
     }
    ]
   },
   "https://www.foozos.hr/hr/nastavni-kalendar/nastavni-materijali/": {
-   "etag": "\"293ba-663316f52a02c-gzip\"",
-   "lastModified": "Tue, 22 Dec 2026 04:30:32 GMT",
+   "etag": "\"293ba-66332860f9dd8-gzip\"",
+   "lastModified": "Tue, 22 Dec 2026 05:48:28 GMT",
    "documents": []
   },
   "https://www.fpz.unizg.hr/hr/naslovna/novost/akademski-kalendar-fakulteta-za-akademsku-godinu-20262027-9680": {
@@ -3897,7 +4172,8 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -3908,22 +4184,26 @@
     {
      "url": "https://www.fpz.unizg.hr/file/7e391d32128c43f810f98d347c942b10.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.fpz.unizg.hr/file/af35f6f4ae29575cba52758f99c1aaf9.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.fpz.unizg.hr/file/4ca0d1b197d8165dbcb68c7a9c6cf8cc.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.fpz.unizg.hr/file/80f849810511f88289baf1043ebfb841.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -3934,17 +4214,20 @@
     {
      "url": "https://www.fpz.unizg.hr/file/4e3a9fa7f04e1bbc01b7624a4f261a25.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.fpz.unizg.hr/file/688510c810f19a8a9eead0c69e01a3c7.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.fpz.unizg.hr/file/d3eee5f0dc06e78ae5912ed6c31819d2.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -3955,31 +4238,38 @@
     {
      "url": "https://www.fpzg.unizg.hr/images/50442907/Upute_za_pisanje_akademskih_radova_na_Fakultetu_politickih_znanosti.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.fpzg.unizg.hr/images/50442907/Akademsko%20pisanje__smjernice%20za%20nastavnike%20i%20studente.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20zavr%C5%A1nih%20radova%202026-27.pdf",
      "kind": "rokovi",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20diplomskih%20radova%202026-27.pdf",
      "kind": "rokovi",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.fpzg.unizg.hr/_download/repository/5.%20Odluka_rokovi%20prijave%20i%20obrane%20diplomskih%20radova%202025.pdf",
      "kind": "rokovi",
      "years": [
+      2025
+     ],
+     "named": [
       2025
      ]
     },
@@ -3988,60 +4278,83 @@
      "kind": "rokovi",
      "years": [
       2025
+     ],
+     "named": [
+      2025
      ]
     },
     {
      "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka%20o%20rokovima%20obrana%20zavr%C5%A1nih%20radova%20na%20pds%20Politologija%20i%20pds%20Novinarstvo%202025[2].pdf",
      "kind": "rokovi",
-     "years": []
+     "years": [],
+     "named": [
+      2025
+     ]
     },
     {
      "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka%20o%20rokovima%20obrana%20diplomskih%20radova,%2024.10.2024.pdf",
      "kind": "rokovi",
-     "years": []
+     "years": [],
+     "named": [
+      2024,
+      2025
+     ]
     },
     {
      "url": "https://www.fpzg.unizg.hr/_download/repository/Rokovi%20prijave%20i%20obrane%20diplomskih%20radova%202023-2024.pdf",
      "kind": "rokovi",
      "years": [
       2023
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.fpzg.unizg.hr/_download/repository/9c._odluka_o_rokovima_obrane_diplomskog_rada_POLITOLOGIJA_SMJER_NS_2022_2023[1].pdf",
      "kind": "rokovi",
      "years": [
       2022
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.fpzg.unizg.hr/_download/repository/9b._odluka_o_rokovima_obrane_diplomskog_rada_POLITOLOGIJA_2022_2023[1].pdf",
      "kind": "rokovi",
      "years": [
       2022
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.fpzg.unizg.hr/_download/repository/9a._odluka_o_rokovima_obrane_diplomskog_rada_NOVINARSTVO_2022_2023[1].pdf",
      "kind": "rokovi",
      "years": [
       2022
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka_o_rokovima_obrane_diplomskog_rada_Novinarstvo_21_22.pdf",
      "kind": "rokovi",
-     "years": []
+     "years": [
+      2021
+     ],
+     "named": []
     },
     {
      "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka_o_rokovima_obrane_diplomskog_rada_Politologija_21_22.pdf",
      "kind": "rokovi",
-     "years": []
+     "years": [
+      2021
+     ],
+     "named": []
     },
     {
      "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka_o_rokovima_obrane_diplomskog_rada_Nacionalna_sigurnost_21_22.pdf",
      "kind": "rokovi",
-     "years": []
+     "years": [
+      2021
+     ],
+     "named": []
     }
    ]
   },
@@ -4054,89 +4367,110 @@
      "kind": "rokovi",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_zavrsni.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Naputak_za_prijavu_i_obranu_zavrsnog__rada.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/IZJAVA_o_objavljivanju_cjelovitog_teksta_zavrsnog_i_diplomskog_rada_2026.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2026
+     ]
     },
     {
      "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Upute_pohrana_zavrsnih_i_diplomskih_radova_Dabar.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Upute_za_izradu_zavrsnog_rada.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/2026/5_-_odl._FV_-_plan_obrane_diplomskih_radova.pdf",
      "kind": "rokovi",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_za_diplomski.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Izvadak_iz_Pravilnika_o_zavretku_diplomskog_studija_-_VANO.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Naputak__za_prijavu_i_obranu_diplomskog__rada.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Upute_za_izradu_diplomskog_rada.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/23_04_2018__28935_20042018121554.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
   "https://www.ftrr.hr/component/gridbox/propisi/pravilnik-o-zavrsnom-diplomskom-radu?Itemid=101": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 04:42:18 GMT",
+   "lastModified": "Tue, 22 Dec 2026 05:54:36 GMT",
    "documents": [
     {
      "url": "https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/pravilnik-o-zavrsnom-diplomskom-radu---24-11-2026.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2026
+     ]
     },
     {
      "url": "https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
   "https://www.ftrr.hr/studenti/zavrsni-i-diplomski-radovi": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 04:42:01 GMT",
+   "lastModified": "Tue, 22 Dec 2026 05:54:17 GMT",
    "documents": [
     {
      "url": "https://www.ftrr.hr/images/Dokumenti/2026/15-10/Odluka_o_prihva%C4%87anju_rokova_za_prijavu_i_obranu_zavr%C5%A1nih_radova_za_26-27.pdf",
      "kind": "rokovi",
-     "years": []
+     "years": [
+      2026
+     ],
+     "named": []
     }
    ]
   },
@@ -4152,46 +4486,66 @@
     {
      "url": "https://www.gfos.unios.hr/download/termini-obrana-rujan.pdf",
      "kind": "rokovi",
-     "years": []
+     "years": [],
+     "named": [
+      2026
+     ]
     },
     {
      "url": "https://www.gfos.unios.hr/download/travanj-2026.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2026
+     ]
     },
     {
      "url": "https://www.gfos.unios.hr/download/kalendar-diplomskih-2025-26.docx",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.gfos.unios.hr/download/kalendar-rokova-2024-25-1.docx",
      "kind": "kalendar",
      "years": [
       2024
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.gfos.unios.hr/download/obrana-diplomskih-radova-rujan-2024.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2024
+     ]
     },
     {
      "url": "https://www.gfos.unios.hr/download/obrana-diplomskih-radova-veljaca-2024.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2024
+     ]
     },
     {
      "url": "https://www.gfos.unios.hr/download/smjernice-za-izradu-zavrsnih-i-diplomskih-radova-01-10-2022.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2022
+     ]
     },
     {
      "url": "https://www.gfos.unios.hr/download/pravilnik-o-zavrsnim-i-diplomskim-radovima-2026.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2026
+     ]
     }
    ]
   },
@@ -4202,17 +4556,24 @@
     {
      "url": "https://www.gfos.unios.hr/download/smjernice-za-izradu-zavrsnih-i-diplomskih-radova-01-10-2022.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2022
+     ]
     },
     {
      "url": "https://www.gfos.unios.hr/download/predaja-zavrsnog-rada-obavijest-1-1.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.gfos.unios.hr/download/pravilnik-o-zavrsnim-i-diplomskim-radovima-2026.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2026
+     ]
     }
    ]
   },
@@ -4235,131 +4596,150 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.grf.unizg.hr/wp-content/uploads/2025/07/Akademski-kalendar-2025_26.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.grf.unizg.hr/wp-content/uploads/2025/05/Akademski-kalendar-2024_25.pdf",
      "kind": "kalendar",
      "years": [
       2024
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.grf.unizg.hr/wp-content/uploads/2023/09/Pages-from-Odluka-usvaja-se-akademski-kalendar-za-2023.-2024.pdf",
      "kind": "kalendar",
      "years": [
       2023
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.grf.unizg.hr/wp-content/uploads/2022/10/Akademski-kalendar-2022_2023-zadnje.pdf",
      "kind": "kalendar",
      "years": [
       2022
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.grf.unizg.hr/wp-content/uploads/2021/10/Akademski-kalendar-2021_22.pdf",
      "kind": "kalendar",
      "years": [
       2021
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.grf.unizg.hr/wp-content/uploads/2020/07/Akademski-kalendar-2020_21-1.pdf",
      "kind": "kalendar",
      "years": [
       2020
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.grf.unizg.hr/wp-content/uploads/2019/12/Akademski-kalendar-2019_20-s-promjenama-datuma.pdf",
      "kind": "kalendar",
      "years": [
       2019
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.grf.unizg.hr/wp-content/uploads/2018/06/Akademski-kalendar-2018_19-1.pdf",
      "kind": "kalendar",
      "years": [
       2018
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.grf.unizg.hr/wp-content/uploads/2010/10/Akademski-kalendar-2017_18.pdf",
      "kind": "kalendar",
      "years": [
       2017
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.grf.unizg.hr/wp-content/uploads/2010/10/Prijedlog_Akademski-kalendar-2016_17.pdf",
      "kind": "kalendar",
      "years": [
       2016
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.grf.unizg.hr/wp-content/uploads/2010/10/Izmjena-kalendara_Odluka-Senata.pdf",
      "kind": "kalendar",
      "years": [
       2015
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.grf.unizg.hr/wp-content/uploads/2010/10/Akademski-kalendar-KORIGIRANI.pdf",
      "kind": "kalendar",
      "years": [
       2015
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.grf.unizg.hr/wp-content/uploads/2010/10/Akademski-kalendar-2014_15.pdf",
      "kind": "kalendar",
      "years": [
       2014
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.grf.unizg.hr/wp-content/uploads/2010/10/SBG_2013_14_Akademski_kalendar_2013_14.pdf",
      "kind": "kalendar",
      "years": [
       2013
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.grf.unizg.hr/wp-content/uploads/2010/10/SBG_2012_13_Akademski_kalendar_2012_13.pdf",
      "kind": "kalendar",
      "years": [
       2012
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.grf.unizg.hr/wp-content/uploads/2010/10/SBG_Akademski_kalendar_2011_12.pdf",
      "kind": "kalendar",
      "years": [
       2011
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.grf.unizg.hr/wp-content/uploads/2010/10/SBG_Ak_kalendari_promjena_akademskog_kalendara.pdf",
      "kind": "kalendar",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.grf.unizg.hr/wp-content/uploads/2010/10/SBG_Akademski_kalendar_2010_11.pdf",
      "kind": "kalendar",
      "years": [
       2010
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -4370,123 +4750,162 @@
   },
   "https://www.inf.uniri.hr/nastava/kalendar-nastave": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 04:42:20 GMT",
+   "lastModified": "Tue, 22 Dec 2026 05:54:32 GMT",
    "documents": [
     {
      "url": "https://www.inf.uniri.hr/images/nastava/kalendar/Kalendar_nastave_2026_2027.pdf",
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.inf.uniri.hr/images/nastava/kalendar/Kalendar_nastave_2025_2026.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     }
    ]
   },
   "https://www.inf.uniri.hr/nastava/zavrsni-i-diplomski-radovi": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 04:42:35 GMT",
+   "lastModified": "Tue, 22 Dec 2026 05:54:49 GMT",
    "documents": [
     {
      "url": "https://www.inf.uniri.hr/images/dokumenti/pravilnici/Pravilnik_o_zavrsnom_radu_INF_2024.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2024
+     ]
     },
     {
      "url": "https://www.inf.uniri.hr/images/dokumenti/pravilnici/Pravilnik_o_diplomskom_radu_INF_2024.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2024
+     ]
     },
     {
      "url": "https://www.inf.uniri.hr/images/nastava/zavrsni_diplomski/ZR_2027_-_uputa_o_rokovima.pdf",
      "kind": "rokovi",
-     "years": []
+     "years": [],
+     "named": [
+      2027
+     ]
     },
     {
      "url": "https://www.inf.uniri.hr/images/nastava/zavrsni_diplomski/DR_2027_-_uputa_o_rokovima.pdf",
      "kind": "rokovi",
-     "years": []
+     "years": [],
+     "named": [
+      2027
+     ]
     }
    ]
   },
   "https://www.inf.uniri.hr/studiji/doktorski-studij/pravilnik-i-program": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 04:43:02 GMT",
+   "lastModified": "Tue, 22 Dec 2026 05:55:18 GMT",
    "documents": [
     {
      "url": "https://www.inf.uniri.hr/images/studiji/poslijediplomski/pravilnik/Pravilnik_o_doktorskom_studiju_Informatika_FIDIT_2024.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2024
+     ]
     },
     {
      "url": "https://www.inf.uniri.hr/images/studiji/poslijediplomski/pravilnik/NPP_Doktorski_studij_Informatika_FIDIT_2022_promjene_2024.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2022,
+      2024
+     ]
     },
     {
      "url": "https://www.inf.uniri.hr/images/studiji/poslijediplomski/pravilnik/OIRI_Pravilnik_o_doktorskom_studiju_2021.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2021
+     ]
     },
     {
      "url": "https://www.inf.uniri.hr/images/studiji/poslijediplomski/pravilnik/Odluka_o_izmjenama_i_dopunama_doktorskog_studija_7_2022.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2022
+     ]
     },
     {
      "url": "https://www.inf.uniri.hr/images/studiji/poslijediplomski/pravilnik/Odluka_Pravilnik_DS.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.inf.uniri.hr/images/studiji/poslijediplomski/pravilnik/NPP_Doktorski_studij_Informatika_FIDIT_2022.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2022
+     ]
     },
     {
      "url": "https://www.inf.uniri.hr/images/studiji/poslijediplomski/pravilnik/Informatika_program_poslijediplomski_2019_konacna.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.inf.uniri.hr/images/studiji/poslijediplomski/pravilnik/Pravilnik%20o%20doktorskom%20studiju%202016.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.inf.uniri.hr/images/studiji/poslijediplomski/pravilnik/Odluka_o_izmjenama_i_dopunama_Pravilnika_o_doktorskom_studiju_Informatika.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.inf.uniri.hr/images/studiji/poslijediplomski/pravilnik/Odluka_o_korekciji_nastavnih_obaveza_2019.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.inf.uniri.hr/images/studiji/poslijediplomski/pravilnik/Program_doktorskog_studija_INFORMATIKA_2018.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.inf.uniri.hr/images/studiji/poslijediplomski/pravilnik/Pravilnik%20o%20doktorskom%20studiju%202012.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.inf.uniri.hr/images/datoteke/majam/Doktorski%20studij/odluka_o_izmjenama_i_dopunama_pravilnika_o_pds_informatika_2_2014.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.inf.uniri.hr/images/studiji/poslijediplomski/pravilnik/Program%20doktorskog%20studija%202016.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -4499,42 +4918,48 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.iv.hr/wp-content/uploads/2025/04/Akademski-kalendar-2025.-2026._IV.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.iv.hr/wp-content/uploads/2024/07/Kalendar-nastave-ak.god_._2024_2025.pdf",
      "kind": "kalendar",
      "years": [
       2024
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.iv.hr/wp-content/uploads/2023/05/Kalendar-nastave-ak.-god.-2023.2024.pdf",
      "kind": "kalendar",
      "years": [
       2023
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.iv.hr/wp-content/uploads/2023/01/Kalendar-nastave-za-akademsku-godinu-2022.-2023..pdf",
      "kind": "kalendar",
      "years": [
       2022
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://iv.hr/wp-content/uploads/2022/02/kalendar_nastave_akgod2021-2022.pdf",
      "kind": "kalendar",
      "years": [
       2021
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -4545,17 +4970,20 @@
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2026/10/Obrazac-FTS-1-Prijava-diplomskoga-rada.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2026/10/Obrazac-FTS-2-Ocjena-Diplomskoga-rada.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2026/10/Obrazac-FTS-3-Prijava-Diplomskog-ispita.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -4566,52 +4994,62 @@
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2024/04/Obrazac-ICG4-GP-1-Prijava-zavrsnog-ispita-GLAZBENA-PEDAGOGIJA.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2025/01/Obrazac-ICG-GP-1a-Prijava-OBRANE-zavrsnog-rada-.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2024/04/Obrazac-ICG4-GP-2-Ocjena-zavrsnoga-rada.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2025/01/Obrazac-ICG4-GP-3-Zapisnik-zavrsnog-ispita.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2024/04/Obrazac-ICG4-O-1-Prijava-zavrsnog-ispita-ORGULJE.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2024/04/Obrazac-ICG4-O-2-Prijava-programa-zavrsnog-ispita-ORGULJE.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2024/04/Obrazac-ICG4-O-3-Odjava-zavrsnog-ispita-ORGULJE.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2024/07/Obrazac-ICG1-GP-4-Prijava-OBRANE-diplomskog-rada1-.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2024/04/Obrazac-ICG1-GP-5-Ocjena-diplomskog-rada.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2024/04/Obrazac-ICG1-GR-5-Ocjena-diplomskog-rada.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -4629,63 +5067,72 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2026/06/1206_Kalendar-nastave-i-ispita_2025-2026_jednolist.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2025/03/Kalendar-nastave-i-ispita_2024-2025_jednolist3103-1.pdf",
      "kind": "kalendar",
      "years": [
       2024
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2023/09/Kalendar-nastave-i-ispita_2023-2024_jednolist.pdf",
      "kind": "kalendar",
      "years": [
       2023
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2022/11/Kalendar-nastave-i-ispita_2022-2023_jednolist.pdf",
      "kind": "kalendar",
      "years": [
       2022
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2021/10/Kalendar-nastave-i-ispita_2021-2022_jednolist-2.pdf",
      "kind": "kalendar",
      "years": [
       2021
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2021/03/Kalendar-nastave-i-ispita-za-ak.-god.-2020.2021.-jednolist.pdf",
      "kind": "kalendar",
      "years": [
       2020
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2020/01/2019-KBF_Kalendar-nastave-i-ispita-2019-20-jednolist.pdf",
      "kind": "kalendar",
      "years": [
       2019
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2019/05/KBF-Kalendar-nastave-i-ispita-2018_19-jednolist.pdf",
      "kind": "kalendar",
      "years": [
       2018
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -4696,27 +5143,32 @@
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2026/10/Obrazac-TRZ3-1-Prijava-Zavrsnoga-rada.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2026/10/Obrazac-TRZ3-2-Ocjena-Zavrsnoga-rada.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2026/10/Obrazac-TRZ3-3-Prijava-Zavrsnoga-ispita.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2026/10/Obrazac-TRZ3-4-Odjava-Zavrsnoga-ispita.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.kbf.unizg.hr/wp-content/uploads/2026/12/Obrazac-TRZ3-5-Zapisnik-zavrsnoga-ispita.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -4729,7 +5181,8 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -4742,7 +5195,8 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -4755,17 +5209,22 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.kemija.unios.hr/wp-content/uploads/2025/01/PRAVILNIK-o-zavrsnom-i-diplomskom-radu-2024-1.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2024
+     ]
     },
     {
      "url": "https://www.kemija.unios.hr/wp-content/uploads/2025/01/PRILOG-4-UPUTE-ZA-PISANJE-ZAVRSNOG-DIPLOMSKOG-RADA.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -4776,7 +5235,10 @@
     {
      "url": "https://www.kif.unizg.hr/_download/repository/OBRAZAC%20PRIJAVE%20ZAVR%C5%A0NOG%20ISPITA%202025.doc",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2025
+     ]
     }
    ]
   },
@@ -4787,7 +5249,10 @@
     {
      "url": "https://www.kif.unizg.hr/_download/repository/OBRAZAC%20PRIJAVE%20ZAVR%C5%A0NOG%20ISPITA%202025%20%286%29.doc",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2025
+     ]
     }
    ]
   },
@@ -4798,17 +5263,22 @@
     {
      "url": "https://www.kif.unizg.hr/_download/repository/ODLUKA_O_IZRADI_DIPLOMSKOG_RADA_2020.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2020
+     ]
     },
     {
      "url": "https://www.kif.unizg.hr/_download/repository/Kinezioloski-dizajn-upute-diplomski-zavrsni-rad.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.kif.unizg.hr/_download/repository/TIJEK%20PRIJAVE.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -4821,26 +5291,30 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.kifos.hr/wp-content/uploads/2023/07/Nastavni-kalendar-za-2023.2024.pdf",
      "kind": "kalendar",
      "years": [
       2023
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.kifos.hr/wp-content/uploads/2023/07/Nastavni-kalendar-za-2022.2023.pdf",
      "kind": "kalendar",
      "years": [
       2022
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.kifos.hr/wp-content/uploads/2021/07/Nastavni_-kalendar.pdf",
      "kind": "kalendar",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -4851,7 +5325,8 @@
     {
      "url": "https://www.kifos.hr/wp-content/uploads/2026/03/Pravilnik-o-zavrsnim-i-diplomskim-radovima-1.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -4862,86 +5337,98 @@
     {
      "url": "https://www.kifos.hr/wp-content/uploads/2024/03/UPUTE-ZA-IZRADU-ZAVRSNIH-I-DIPLOMSKIH-RADOVA.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.kifos.hr/wp-content/uploads/2026/03/Pravilnik-o-zavrsnim-i-diplomskim-radovima-1.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.kifos.hr/wp-content/uploads/2024/03/PRAVILNIK-O-ZAVRSNIM-I-DIPLOMSKIM-RADOVIMA.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
   "https://www.ktf.unist.hr/za-studente/referada_menu/datumi-obrana-zavr%C5%A1nih-i-diplomskih-radova": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 04:42:26 GMT",
+   "lastModified": "Tue, 22 Dec 2026 05:54:40 GMT",
    "documents": []
   },
   "https://www.ktf.unist.hr/za-studente/referada_menu/datumi-obrana-zavr%C5%A1nih-i-diplomskih-radova/9506-vizija-kemijsko-tehnolo%C5%A1kog-fakulteta": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 04:44:12 GMT",
+   "lastModified": "Tue, 22 Dec 2026 05:56:33 GMT",
    "documents": []
   },
   "https://www.mefos.unios.hr/index.php/hr/studenti/zavrsetak-studija": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 04:43:07 GMT",
+   "lastModified": "Tue, 22 Dec 2026 05:55:26 GMT",
    "documents": [
     {
      "url": "https://www.mefos.unios.hr/images/studenti/zavrsetak-studija/05102026/datum-predaje-materijala-na-ozzid-2026-27.pdf",
      "kind": "rokovi",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.mefos.unios.hr/images/studenti/zavrsetak-studija/upute-ozzid-2025-nove_.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2025
+     ]
     }
    ]
   },
   "https://www.mefos.unios.hr/index.php/hr/studijski-programi/akademski-kalendar": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 04:42:10 GMT",
+   "lastModified": "Tue, 22 Dec 2026 05:54:26 GMT",
    "documents": [
     {
      "url": "https://www.mefos.unios.hr/images/studijski_programi/Akademski_kalendari/2026_2027_nastavni_kalendar.pdf",
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.mefos.unios.hr/images/studijski_programi/Akademski_kalendari/akademski_kalendar_2025_2026.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.mefos.unios.hr/images/studijski_programi/Akademski_kalendari/odluka-senata-nastavni-kalendar-2024_2025.pdf",
      "kind": "kalendar",
      "years": [
       2024
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.mefos.unios.hr/images/studijski_programi/Akademski_kalendari/kalendar-2023-2024.pdf",
      "kind": "kalendar",
      "years": [
       2023
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.mefos.unios.hr/images/studijski_programi/Akademski_kalendari/kalendar-2022-2023.pdf",
      "kind": "kalendar",
      "years": [
       2022
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -4959,36 +5446,42 @@
      "kind": "rokovi",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.mev.hr/wp-content/uploads/2026/09/Obrane-zavrsnih-diplomskih-radova-u-jesenskom-roku-akademske-godine-2025-2026-obavijest-2.pdf",
      "kind": "upute",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.mev.hr/wp-content/uploads/2026/02/Pravilnik-o-izmjeni-Pravilnika-o-zavrsnom-i-diplomskom-radu.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.mev.hr/wp-content/uploads/2025/10/Odluka-o-definiranim-terminima-obrane-zavrsnog_diplomskog-rada-u-akademskoj-godini-2025.2026.pdf",
      "kind": "rokovi",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.mev.hr/wp-content/uploads/2024/09/Pravilnik-o-zavrsnom-i-diplomskom-radu.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.mev.hr/wp-content/uploads/2024/10/Prilog-4-Zapisnik-o-obrani-zavrsnog-diplomskog-rada-ozivljeni.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -5001,77 +5494,88 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.oss.unist.hr/Portals/0/adam/Contents/tS3-waylXkKf1zcUs4e_pg/Text/Kalendar%20nastave%202025_2026.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.oss.unist.hr/Portals/0/adam/Contents/tS3-waylXkKf1zcUs4e_pg/Text/KALENDAR%20NASTAVE%202024_2025.pdf",
      "kind": "kalendar",
      "years": [
       2024
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.oss.unist.hr/Portals/0/adam/Contents/tS3-waylXkKf1zcUs4e_pg/Link/Kalendar%20nastavne%20aktivnosti%202023_2024.pdf",
      "kind": "kalendar",
      "years": [
       2023
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.oss.unist.hr/Portals/0/EvotivaDocuments/Kalendar%20nastavne%20aktivnosti/20212022/KALENDAR%20NASTAVE%20za%202021.-2022..pdf?ver=dwzg896HoIcfH3-h_pTf2g%3d%3d",
      "kind": "kalendar",
      "years": [
       2021
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.oss.unist.hr/sites/default/files/dokumenti/o-odjelu/Kalendar_nastavne_aktivnosti_2020._2021..pdf",
      "kind": "kalendar",
      "years": [
       2020
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.oss.unist.hr/sites/default/files/dokumenti/o-odjelu/SOSS%20Kalendar%20nastave%20u%20akademskoj%202019-2020.pdf",
      "kind": "kalendar",
      "years": [
       2019
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.oss.unist.hr/sites/default/files/dokumenti/o-odjelu/KALENDAR%20NASTAVNE%20DJELATNOSTI%202018_2019.pdf",
      "kind": "kalendar",
      "years": [
       2018
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.oss.unist.hr/sites/default/files/dokumenti/o-odjelu/KALENDAR_NASTAVNE_DJELATNOSTI_2017_2018-SOSS_verzija.pdf",
      "kind": "kalendar",
      "years": [
       2017
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.oss.unist.hr/sites/default/files/dokumenti/o-odjelu/KALENDAR_NASTAVNE_DJELATNOSTI_SOSS_2016_2017.pdf",
      "kind": "kalendar",
      "years": [
       2016
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.oss.unist.hr/sites/default/files/dokumenti/kalendar_nastavne_djelatnosti/Kalendar%202015%202016.pdf",
      "kind": "kalendar",
      "years": [
       2015
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -5089,6 +5593,9 @@
      "kind": "kalendar",
      "years": [
       2025
+     ],
+     "named": [
+      2025
      ]
     },
     {
@@ -5096,7 +5603,8 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -5109,28 +5617,32 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.pmfst.unist.hr/wp-content/uploads/2026/09/kalendar-nastave-2026-2027-model-integrirane-nastave-i-kon.-vrjednovanja-studenata.pdf",
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.pmfst.unist.hr/wp-content/uploads/2025/09/kalendar-nastavne-djelatnosti-2025_2026-standardni.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.pmfst.unist.hr/wp-content/uploads/2025/09/kalendar-nastavne-djelatnosti-2025_2026-integrirani.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -5140,21 +5652,22 @@
    "documents": []
   },
   "https://www.pravo.unizg.hr/fakultet/akademski-kalendar/": {
-   "etag": "\"5b5f-66330b1b6a7a9;6630e859898fa",
-   "lastModified": "Tue, 22 Dec 2026 03:37:31 GMT",
+   "etag": "\"5b60-6633223dbf9fa;6630e859898fa",
+   "lastModified": "Tue, 22 Dec 2026 05:21:01 GMT",
    "documents": [
     {
      "url": "https://www.pravo.unizg.hr/wp-content/uploads/2026/07/Akademski-kalendar-2026-27.pdf",
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
   "https://www.pravo.unizg.hr/studenti/zavrsni-diplomski-rad/": {
-   "etag": "\"5c01-66330aa75dd62;6630e859898fa",
-   "lastModified": "Tue, 22 Dec 2026 03:35:29 GMT",
+   "etag": "\"5bfd-6633282dc7eb9;6630e859898fa",
+   "lastModified": "Tue, 22 Dec 2026 05:47:35 GMT",
    "documents": []
   },
   "https://www.ptfos.unios.hr/index.php/studenti/pravilnici-i-upute": {
@@ -5164,111 +5677,130 @@
     {
      "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/obrazac-priznavanje_akademskog_naziva.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Odluke/odluka-o-nastavnom-kalendaru-za-ak-g--2026-2027.pdf",
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Obrasci/pravilnik-o-zavrsnim-i-diplomskim-radovima-te-diplomskim-ispitima.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2025
+     ]
     }
    ]
   },
   "https://www.rgn.unizg.hr/hr/naslovnica/rgnf/kalendar-akademski-kalendar": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 04:42:26 GMT",
+   "lastModified": "Tue, 22 Dec 2026 05:54:34 GMT",
    "documents": [
     {
      "url": "https://www.rgn.unizg.hr/images/akademski_kalendar/26-27/Akademski_kalendar_RGNf_2026-2027.pdf",
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.rgn.unizg.hr/images/akademski_kalendar/26-27/Sveu%C4%8Dili%C5%A1ni_Akademski_kalendar_2026_2027.pdf",
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
   "https://www.rgn.unizg.hr/hr/studiji/preddiplomski-studij/zavrsni-radovi/upute-i-predlosci": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 04:42:41 GMT",
+   "lastModified": "Tue, 22 Dec 2026 05:54:50 GMT",
    "documents": [
     {
      "url": "https://www.rgn.unizg.hr/images/studentska_referada/2025/Uputa_za_izradu_i_obranu_zavr%C5%A1nog_i_diplomskog_rada_202511.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.rgn.unizg.hr/images/studentska_referada/2022/Predlo%C5%BEak_zavr%C5%A1nog_ili_diplomskog_rada.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.rgn.unizg.hr/images/studentska_referada/2023/Predlo%C5%BEak_zavr%C5%A1nog_ili_diplomskog_rada_ENG.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
   "https://www.rgn.unizg.hr/hr/studiji/studenti-i-nastavnici/studentska-referada/upute-pravilnici-i-odluke": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 04:44:06 GMT",
+   "lastModified": "Tue, 22 Dec 2026 05:56:20 GMT",
    "documents": [
     {
      "url": "https://www.rgn.unizg.hr/images/studentska_referada/Pravilnik_o_dodiplomskom_studiju.doc",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.rgn.unizg.hr/images/studentska_referada/Pravilnik%20o%20izjednacavanju%20strucnih%20i%20akademskih%20naziva.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.rgn.unizg.hr/images/studentska_referada/2022/Predlo%C5%BEak_zavr%C5%A1nog_ili_diplomskog_rada.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.rgn.unizg.hr/images/studentska_referada/2023/Predlo%C5%BEak_zavr%C5%A1nog_ili_diplomskog_rada_ENG.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.rgn.unizg.hr/images/studentska_referada/2025/Uputa_za_izradu_i_obranu_zavr%C5%A1nog_i_diplomskog_rada_202511.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.rgn.unizg.hr/images/studentska_referada/2025/PRAVILNIK_O_IZRADI_I_OBRANI_ZAVRSNOG_I_DIPLOMSKOG_RADA_202511.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.rgn.unizg.hr/images/interni_dokumenti/Odluka_o_prihva%C4%87anju_izmjene_akademskog_kalendara.pdf",
      "kind": "kalendar",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.rgn.unizg.hr/images/studentska_referada/2025/PRAVILNIK_O_IZRADI_I_OBRANI_ZAVRSNOG_I_DIPLOMSKOG_RADA.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -5281,14 +5813,16 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.sfzg.unizg.hr/_images/50340341/250518%20Kalendar%202025-2026%20SFZG.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -5299,78 +5833,98 @@
     {
      "url": "https://www.sfzg.unizg.hr/_download/repository/Obrazac_prijave_za_obranu_diplomskog_rada%202024.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2024
+     ]
     },
     {
      "url": "https://www.sfzg.unizg.hr/_download/repository/Rok_za_predaju_diplomskog_rada_ak.god.2025-26.pdf",
      "kind": "rokovi",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.sfzg.unizg.hr/_download/repository/Rok_za_predaju_diplomskog_rada_u_jesenskom_roku_ak%202024-2025docx.pdf",
      "kind": "rokovi",
      "years": [
       2024
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.sfzg.unizg.hr/_download/repository/Rok_za_predaju_diplomskog_rada_u_jljetnom_roku_ak%202024-2025.pdf",
      "kind": "rokovi",
      "years": [
       2024
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.sfzg.unizg.hr/_download/repository/Rok_za_predaju_diplomskog_rada_u_ljetnom_roku_ak%202023-2024.pdf",
      "kind": "rokovi",
      "years": [
       2023
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.sfzg.unizg.hr/_download/repository/Rok_za_predaju_diplomskog_rada_u_jesenskom_roku_ak%202023-2024.pdf",
      "kind": "rokovi",
      "years": [
       2023
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.sfzg.unizg.hr/_download/repository/Rok_za_predaju_diplomskog_rada_ak.god._2022.-23.pdf",
      "kind": "rokovi",
      "years": [
       2022
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.sfzg.unizg.hr/_download/repository/Rok_za_predaju_diplomskog_rada_u_jesenskom_roku_ak.pdf",
      "kind": "rokovi",
      "years": [
       2022
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.sfzg.unizg.hr/_download/repository/Hodogram%20izrade%20diplomskog%20rada%202024.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2024
+     ]
     },
     {
      "url": "https://www.sfzg.unizg.hr/_download/repository/Naputak%20za%20oblikovanje%20diplomskog%202024.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2024
+     ]
     },
     {
      "url": "https://www.sfzg.unizg.hr/_download/repository/Primjer%20Diplomskog%20rada%202024.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2024
+     ]
     },
     {
      "url": "https://www.sfzg.unizg.hr/_download/repository/Uputa_za_postupak_predaje_i_obrane_diplomskog_rada_u_akademskoj_2021-2022.docx",
      "kind": "upute",
      "years": [
       2021
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -5383,26 +5937,32 @@
      "kind": "rokovi",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.sfzg.unizg.hr/_download/repository/Rok%20za_predaju_diplomskog_rada_ak.god.2025-26%20(1).pdf",
      "kind": "rokovi",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.sfzg.unizg.hr/_download/repository/Naputak%20za%20oblikovanje%20diplomskog%202025.pdf",
      "kind": "upute",
      "years": [
       2026
+     ],
+     "named": [
+      2025
      ]
     },
     {
      "url": "https://www.sfzg.unizg.hr/_download/repository/Primjer%20Diplomskog%20rada.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.sfzg.unizg.hr/_download/repository/Hodogram%20izrade%20diplomskog%20rada%202025-26.pdf",
@@ -5410,23 +5970,25 @@
      "years": [
       2026,
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.sfzg.unizg.hr/_download/repository/Obrazac%20prijave%20za%20obranu%20diplomskog%20rada.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
   "https://www.simet.unizg.hr/hr/nastava/sveucilisni-prijediplomski-metalurgija/kalendar-nastave-i-ispita-pds-metalurgija": {
-   "etag": "\"1797853162-gzip\"",
-   "lastModified": "Mon, 21 Dec 2026 11:39:22 GMT",
+   "etag": "\"1797918430-gzip\"",
+   "lastModified": "Tue, 22 Dec 2026 05:47:10 GMT",
    "documents": []
   },
   "https://www.simet.unizg.hr/hr/nastava/sveucilisni-prijediplomski-sigurnost-zdravlje-na-radu-i-radni-okolis/kalendar-nastave-i": {
-   "etag": "\"1797891778-gzip\"",
-   "lastModified": "Mon, 21 Dec 2026 22:22:58 GMT",
+   "etag": "\"1797918449-gzip\"",
+   "lastModified": "Tue, 22 Dec 2026 05:47:29 GMT",
    "documents": []
   },
   "https://www.sumfak.unizg.hr/hr/studiji/studij-sumarstva/diplomski-smjer-uzgajanje-i-uredjivanje-suma-s-lovnim-gospodarenjem/akademski-kalendar/": {
@@ -5438,14 +6000,16 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.sumfak.unizg.hr/site/assets/files/3749/akademski_kalendar_2026_2027-1.pdf",
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -5458,20 +6022,22 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.sumfak.unizg.hr/site/assets/files/3749/akademski_kalendar_2026_2027-1.pdf",
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
   "https://www.tvz.hr/akademski-kalendar/": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 00:50:27 GMT",
+   "lastModified": "Tue, 22 Dec 2026 05:47:09 GMT",
    "documents": []
   },
   "https://www.tvz.hr/bs/akademski-kalendar-bs/": {
@@ -5488,7 +6054,8 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -5501,7 +6068,8 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -5514,7 +6082,8 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -5532,7 +6101,8 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -5545,7 +6115,8 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -5556,14 +6127,16 @@
     {
      "url": "https://www.unicath.hr/sites/default/files/2025-04/Pravilnik%20o%20radu%20Hrvatskoga%20katoli%C4%8Dkog%20sveu%C4%8Dili%C5%A1ta_0.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.unicath.hr/sites/default/files/2026-09/Akademski%20kalendar%202026-2027_web.pdf",
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -5574,22 +6147,30 @@
     {
      "url": "https://www.unin.hr/wp-content/uploads/Odluka-o-diplomskom-radu-na-diplomskim-sveu%C4%8Dili%C5%A1nim-studijima111.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.unin.hr/wp-content/uploads/Upute-za-prijavu-diplomskog-rada-Odjel-za-strojarstvo-09.2025..pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2025
+     ]
     },
     {
      "url": "https://www.unin.hr/wp-content/uploads/Upute-za-oblikovanje-zavr%C5%A1nog-i-diplomskog-rada_2026.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2026
+     ]
     },
     {
      "url": "https://www.unin.hr/wp-content/uploads/Pravilnik-o-zavr%C5%A1nom-diplomskom-i-specijalisti%C4%8Dkom-radu-na-studijskim-programima-Sveu%C4%8Dili%C5%A1ta-Sjever2.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -5605,12 +6186,16 @@
     {
      "url": "https://www.unin.hr/wp-content/uploads/UNIN-Akademski-kalendar-2024-20251.pdf",
      "kind": "kalendar",
-     "years": []
+     "years": [],
+     "named": [
+      2024
+     ]
     },
     {
      "url": "https://www.unin.hr/wp-content/uploads/Akademski-kalendar-25_261.pdf",
      "kind": "kalendar",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -5628,21 +6213,24 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.unipu.hr/_download/repository/Sveucilisni%20kalendar%20za%20akademsku%20godinu%202025_2026.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.unipu.hr/_download/repository/Sveu%C4%8Dili%C5%A1ni%20kalendar%20za%202024._2025..pdf",
      "kind": "kalendar",
      "years": [
       2024
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -5660,14 +6248,16 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.unizd.hr/Portals/0/docs/akkalendari/2025_26_kalendar_nastavnih_aktivnosti.pdf?ver=8oWdmKoDnVVlyiA59Mh8gg%3d%3d",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -5683,19 +6273,26 @@
     {
      "url": "https://www.vef.unizg.hr/wp-content/uploads/2022/11/DATUMI-VEZANI-UZ-OBRANU-DIPLOMSKOG-RADA-16.4.2024_ispravna.pdf",
      "kind": "rokovi",
-     "years": []
+     "years": [],
+     "named": [
+      2024
+     ]
     },
     {
      "url": "https://www.vef.unizg.hr/wp-content/uploads/2022/11/Datumi-vezani-uz-obranu-diplomskih-radova-u-lj.-sem.-ak.-god.-2024.-2025.pdf",
      "kind": "rokovi",
      "years": [
       2024
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.vef.unizg.hr/wp-content/uploads/2022/11/N-A-P-U-T-A-K-za-prijavu-pisanje-i-oblikovanje-diplomskig-rada-odobren-Fakultetsko-vijece-24.1.2024.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2024
+     ]
     }
    ]
   },
@@ -5706,21 +6303,24 @@
     {
      "url": "https://www.vef.unizg.hr/wp-content/uploads/2026/07/Odluka-FV-Kalendar-nastave-26.-27.pdf",
      "kind": "kalendar",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.vef.unizg.hr/wp-content/uploads/2022/11/Odluka-FV-Kalendar-nastave-u-akademskoj-2025.-2026.-godini.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.vef.unizg.hr/wp-content/uploads/2022/11/kalendar-nastave-2024-2025.pdf",
      "kind": "kalendar",
      "years": [
       2024
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -5731,22 +6331,26 @@
     {
      "url": "https://www.veleri.hr/sites/default/files/2025-11/1._Pravilnik_o_zavrsnom_i_diplomskom_radu.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.veleri.hr/sites/default/files/2025-11/2.Odluka-o-Terminskom-planu-zavrsnih-i-diplomskih-radova-i-Terminski-plan-zavrsnih-i-diplomskih-radova.pdf",
      "kind": "rokovi",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.veleri.hr/sites/default/files/2025-11/6._Turnitin_upute_za_nastavnike.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.veleri.hr/sites/default/files/2026-11/7._Hodogram_pisanja_i_prijave_zavrsnog_i_diplomskog_rada.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -5762,12 +6366,14 @@
     {
      "url": "https://vevu.hr/wp-content/uploads/2021/08/50Pravilnik-o-zavrsnom-diplomskom-radu-2016.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://vevu.hr/wp-content/uploads/2021/08/4750P-r-i-l-o-g-3-Z-A-P-I-S-N-I-K-obrane-zavrsnog-diplomskog-rada-pada...-3.doc",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -5778,17 +6384,20 @@
     {
      "url": "https://vevu.hr/wp-content/uploads/2021/08/50Pravilnik-o-zavrsnom-diplomskom-radu-2016.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://vevu.hr/wp-content/uploads/2021/08/50P-r-i-l-o-g-2-Z-A-H-T-J-E-V-za-pokretanje-postupka-ocjene-i-obrane-diplomskog-rada.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://vevu.hr/wp-content/uploads/2021/08/50P-r-i-l-o-g-3-Z-A-P-I-S-N-I-K-diplomskog-rada.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -5799,33 +6408,35 @@
     {
      "url": "https://vevu.hr/wp-content/uploads/2021/08/50Pravilnik-o-zavrsnom-diplomskom-radu-2016.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://vevu.hr/wp-content/uploads/2021/08/4750P-r-i-l-o-g-3-Z-A-P-I-S-N-I-K-obrane-zavrsnog-diplomskog-rada-pada...-3.doc",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
   "https://www.vguk.hr/hr/1919/Zavr%C5%A1ni+rad+-+ispitni+rokovi": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 04:42:55 GMT",
+   "lastModified": "Tue, 22 Dec 2026 05:55:15 GMT",
    "documents": []
   },
   "https://www.vguk.hr/hr/1921/Diplomski+rad+-+ispitni+rokovi": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 04:43:22 GMT",
+   "lastModified": "Tue, 22 Dec 2026 05:55:43 GMT",
    "documents": []
   },
   "https://www.vguk.hr/hr/group/113/Zavr%C5%A1ni+rad": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 04:41:57 GMT",
+   "lastModified": "Tue, 22 Dec 2026 05:54:12 GMT",
    "documents": []
   },
   "https://www.vguk.hr/hr/group/72/Diplomski+rad": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 04:42:14 GMT",
+   "lastModified": "Tue, 22 Dec 2026 05:54:31 GMT",
    "documents": []
   },
   "https://www.vhzk.hr/Static.aspx?categoryId=76&staticId=82": {
@@ -5837,7 +6448,8 @@
      "kind": "kalendar",
      "years": [
       2019
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -5855,28 +6467,32 @@
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.vuka.hr/_download/repository/Radni_kalendar_2026-2027.pdf",
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.vuka.hr/_download/repository/QO%207.5-03-01_Radni_kalendar_2025-2026%5B1%5D.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.vuka.hr/_download/repository/Akademski%20kalendar%202025%20-%202026.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -5887,27 +6503,38 @@
     {
      "url": "https://www.vuka.hr/_download/repository/UPUTE_seminarski_zavrsni_rad%282%29.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     },
     {
      "url": "https://www.vuka.hr/_download/repository/template%20PT%20zavrsni%20rad%202025.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2025
+     ]
     },
     {
      "url": "https://www.vuka.hr/_download/repository/2025_Upute_za_pisanje_zavrs%CC%8Cnog_rada.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2025
+     ]
     },
     {
      "url": "https://www.vuka.hr/_download/repository/Upute_zavrs%CC%8Cni_diplomski_rad_SIZ-2026.docx",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": [
+      2026
+     ]
     },
     {
      "url": "https://www.vuka.hr/_download/repository/Upute_za_pisanje_seminarskih_i_zavrsnih_radova_PO.pdf",
      "kind": "upute",
-     "years": []
+     "years": [],
+     "named": []
     }
    ]
   },
@@ -5925,42 +6552,48 @@
      "kind": "kalendar",
      "years": [
       2023
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.vus.hr/_download/repository/odlukaakademskikalendar20222023.pdf",
      "kind": "kalendar",
      "years": [
       2022
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.vus.hr/_download/repository/odlukaoakademskomkalendaruvuaza2122merged.pdf",
      "kind": "kalendar",
      "years": [
       2021
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.vus.hr/_download/repository/ODLUKA%20o%20Akademskom%20kalendaru%20za%20akademsku%20godinu%202024.2025..pdf",
      "kind": "kalendar",
      "years": [
       2024
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.vus.hr/_download/repository/Odluka%20o%20akademskom%20kalendaru%20za%20ak.god.%202025-2026%20%281%29.pdf",
      "kind": "kalendar",
      "years": [
       2025
-     ]
+     ],
+     "named": []
     },
     {
      "url": "https://www.vus.hr/_download/repository/ODLUKA%20O%20AKADEMSKOM%20KALENDARU%20ZA%20AKADEMSKU%20GODINU%202026.-2027..pdf",
      "kind": "kalendar",
      "years": [
       2026
-     ]
+     ],
+     "named": []
     }
    ]
   },
@@ -6051,6 +6684,10 @@
    "etag": null,
    "lastModified": null
   },
+  "https://www.bak.hr/wp-content/uploads/2026/10/kalendar_datumioutline_2027.pdf": {
+   "etag": "\"4a582-65d1712e18f5c\"",
+   "lastModified": "Mon, 05 Oct 2026 12:32:22 GMT"
+  },
   "https://www.erf.unizg.hr/_download/repository/erfunizg_akademski_kalendar_2026-27.pdf": {
    "etag": null,
    "lastModified": "Wed, 26 Aug 2026 11:04:58 GMT"
@@ -6058,6 +6695,10 @@
   "https://www.etvos.hr/wp-content/uploads/2026/06/Akademski-kalendar-2026_2027.pdf": {
    "etag": "\"8da5e-6550ec35b85dd\"",
    "lastModified": "Thu, 25 Jun 2026 07:15:55 GMT"
+  },
+  "https://www.fhs.unizg.hr/_news/45662/5.3.%20odluka_prijave%20diplomskih%20radova.pdf": {
+   "etag": null,
+   "lastModified": "Mon, 21 Sep 2026 12:50:23 GMT"
   },
   "https://www.fkit.unizg.hr/_download/repository/Kalendar_nastave_2026-2027[1].pdf": {
    "etag": null,
@@ -6079,9 +6720,29 @@
    "etag": null,
    "lastModified": null
   },
+  "https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20diplomskih%20radova%202026-27.pdf": {
+   "etag": null,
+   "lastModified": "Tue, 27 Oct 2026 07:56:24 GMT"
+  },
+  "https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20zavr%C5%A1nih%20radova%202026-27.pdf": {
+   "etag": null,
+   "lastModified": "Tue, 27 Oct 2026 07:57:04 GMT"
+  },
   "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/2026/4_-_odl._FV_-_plan_obrane_zavrsnih_radova_prijediplomskih_studija_ak.god._2026.2027..pdf": {
    "etag": "\"6b2ef-65a543a6cc56d\"",
    "lastModified": "Mon, 31 Aug 2026 09:14:24 GMT"
+  },
+  "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/2026/5_-_odl._FV_-_plan_obrane_diplomskih_radova.pdf": {
+   "etag": "\"c1134-657d35d0b76dd\"",
+   "lastModified": "Thu, 30 Jul 2026 12:39:31 GMT"
+  },
+  "https://www.ftrr.hr/images/Dokumenti/2026/15-10/Odluka_o_prihva%C4%87anju_rokova_za_prijavu_i_obranu_zavr%C5%A1nih_radova_za_26-27.pdf": {
+   "etag": null,
+   "lastModified": "Thu, 15 Oct 2026 09:20:21 GMT"
+  },
+  "https://www.gfos.unios.hr/download/termini-obrana-rujan.pdf": {
+   "etag": null,
+   "lastModified": "Wed, 16 Sep 2026 08:07:57 GMT"
   },
   "https://www.grf.unizg.hr/wp-content/uploads/2026/07/Akademski-kalendar-2026_27.pdf": {
    "etag": "\"28e2f-6568b5337e4f0\"",
@@ -6090,6 +6751,14 @@
   "https://www.inf.uniri.hr/images/nastava/kalendar/Kalendar_nastave_2026_2027.pdf": {
    "etag": "\"1fc79-65576db1ec2d7\"",
    "lastModified": "Tue, 30 Jun 2026 11:27:10 GMT"
+  },
+  "https://www.inf.uniri.hr/images/nastava/zavrsni_diplomski/DR_2027_-_uputa_o_rokovima.pdf": {
+   "etag": "\"4e8c0-65e55625a898f\"",
+   "lastModified": "Wed, 21 Oct 2026 08:17:55 GMT"
+  },
+  "https://www.inf.uniri.hr/images/nastava/zavrsni_diplomski/ZR_2027_-_uputa_o_rokovima.pdf": {
+   "etag": "\"484e8-65e5560d1e819\"",
+   "lastModified": "Wed, 21 Oct 2026 08:17:29 GMT"
   },
   "https://www.iv.hr/wp-content/uploads/2026/09/Akademski-kalendar-2026-2027.pdf": {
    "etag": null,
@@ -6186,6 +6855,10 @@
   "https://www.unizd.hr/Portals/0/docs/akkalendari/2026_27_Kalendar_nastavnih_aktivnosti_20260529.pdf?ver=F1sQrL0NkqyFCRgUUSjbbg%3d%3d": {
    "etag": "\"b41bee6e6aefdc1:0\"",
    "lastModified": "Fri, 29 May 2026 12:55:32 GMT"
+  },
+  "https://www.veleri.hr/sites/default/files/2025-11/2.Odluka-o-Terminskom-planu-zavrsnih-i-diplomskih-radova-i-Terminski-plan-zavrsnih-i-diplomskih-radova.pdf": {
+   "etag": "\"5113e-644035c4dbd81\"",
+   "lastModified": "Thu, 20 Nov 2025 09:31:24 GMT"
   },
   "https://www.vhzk.hr/Uploads/Akademski_kalendar_2026-2027.pdf": {
    "etag": "\"0581bb3f44bdd1:0\"",

@@ -6,44 +6,42 @@
  *   npm run source-watch                          svi fakulteti, zapis u data/source-watch
  *   npm run source-watch -- --fakultet fsb,fpzg   samo neki
  *   npm run source-watch -- --istrazi             ponovno trazi stranice i ondje gdje je jedna vec poznata
- *   npm run source-watch -- --odluke <mapa>       prenesi odluke s otvorene grane pregleda
+ *   npm run source-watch -- --polaz <mapa>        polazi od spojenog stanja mastera i otvorene grane (grana.mjs)
  */
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { dirname, extname, join } from 'node:path';
+import { existsSync, readFileSync } from 'node:fs';
+import { extname, join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { scoredRulesBySource } from '../verify-source-hashes.mjs';
 import {
-  belongsTo, carryConfirmed, compareSource, coverage, crawlScore, decoded, downloadUrl, isShareable, mergePages, mergeProposals, newDocuments, pageKey,
-  pageKind, proposalProblems, PROPOSALS_VERSION, relevantDocuments, renderReport, ruleImpact, siteOf,
+  belongsTo, compareSource, coverage, crawlScore, decoded, downloadUrl, isShareable, mergeProposals, newDocuments, pageKey,
+  proposalProblems, PROPOSALS_VERSION, relevantDocuments, renderReport, ruleImpact, siteOf,
 } from './core.mjs';
-import { mentionedYears, proposeDeadlines, quoteForm, sha256, targetYears, yearLabel } from './extract.mjs';
+import { mentionedYears, quoteForm, sha256, targetYears, yearLabel } from './extract.mjs';
 import { createFetcher, resolveUrl } from './fetcher.mjs';
-import { FILES, readUnits, ROOT } from './files.mjs';
-import { documentFormat, readDocument, zipMember } from './read.mjs';
+import { readResult, readUnits, ROOT, writeResult } from './files.mjs';
+import { documentFormat, zipMember } from './read.mjs';
+import { createReader } from './reader.mjs';
 
 const EXPLORE_PAGES = 10;
 const DOCUMENTS_PER_FACULTY = 10;
 const PAGES_PER_KIND = 2;
 
-const readJson = (root, path, fallback) => (existsSync(join(root, path)) ? JSON.parse(readFileSync(join(root, path), 'utf8')) : fallback);
+const readJson = (path) => JSON.parse(readFileSync(join(ROOT, path), 'utf8'));
 const EMPTY = { schemaVersion: PROPOSALS_VERSION, proposals: [], manual: [], rejectedIds: [] };
 
-async function readSafely(input) {
-  try { return await readDocument(input); } catch { return null; }
-}
-
 /** Snimka s diska istim citacem kao i svjezi dokument, inace bi usporedba mjerila citac. */
-async function readSnapshot(source) {
+async function readSnapshot(source, ctx) {
   const path = join(ROOT, source.snapshotPath);
   if (!existsSync(path)) return null;
   const html = /^\.html?$/.test(extname(path));
-  return readSafely({ url: source.url, contentType: html ? 'text/html' : '', bytes: new Uint8Array(readFileSync(path)) });
+  return (await ctx.read({ input: { url: source.url, contentType: html ? 'text/html' : '', bytes: new Uint8Array(readFileSync(path)) } })).value;
 }
 
 const remember = (result, extra) => ({ etag: result.etag ?? null, lastModified: result.lastModified ?? null, ...extra });
 
 async function checkSource(source, ctx) {
   const known = ctx.state.sources[source.id];
+  const accepted = ctx.accepted.sources[source.id];
   // Uvjetni dohvat samo dok je izvor `isto`: promijenjenom treba tekst, da se vidi stoje li citati pravila.
   const result = await ctx.get(downloadUrl(source.url), known?.status === 'isto' ? known : undefined);
   if (source.archiveMember && result.kind === 'dohvaceno') {
@@ -57,7 +55,12 @@ async function checkSource(source, ctx) {
   let format = null;
   if (result.kind === 'dohvaceno') {
     format = documentFormat(result.url, result.contentType, result.bytes);
-    if (sha256(result.bytes) !== source.snapshotHash) [fresh, snapshot] = [await readSafely(result), await readSnapshot(source)];
+    if (sha256(result.bytes) !== source.snapshotHash) {
+      const { value, reason } = await ctx.read({ input: result });
+      if (value) [fresh, snapshot] = [value, await readSnapshot(source, ctx)];
+      // Datoteka koja se ne moze obraditi nije dokaz promjene; ide na rucni pregled.
+      else if (format !== 'other') Object.assign(result, { kind: 'nedostupno', reason });
+    }
   }
   const verdict = compareSource({
     result, snapshotHash: source.snapshotHash, knownSha: known?.sha, format, snapshotFormat: snapshot?.format,
@@ -73,7 +76,8 @@ async function checkSource(source, ctx) {
   const rules = status === 'promijenjeno' || status === 'nestalo' ? ruleImpact(ctx.rules.get(source.id) ?? [], fresh?.text, snapshot?.text, fresh?.partial) : [];
   return {
     id: source.id, facultyId: ctx.facultyOf(source), url: source.url, status, reason: verdict.reason, note: verdict.note, rules,
-    fresh: known ? (reached || status === 'nestalo') && (known.status !== status || (reached && known.sha !== sha)) : false,
+    fresh: accepted ? (reached || status === 'nestalo') && (accepted.status !== status || (reached && accepted.sha !== sha)) : false,
+    manual: format && result.kind === 'nedostupno' ? [{ facultyId: ctx.facultyOf(source), url: source.url, reasons: [result.reason] }] : [],
   };
 }
 
@@ -83,18 +87,21 @@ async function explore(id, entry, hosts, ctx) {
   const seen = new Set([pageKey(entry.homepage)]);
   const found = [];
   const documents = [];
+  let partial = false;
   for (let n = 0; n < EXPLORE_PAGES && queue.length; n += 1) {
     queue.sort((a, b) => b.score - a.score || a.depth - b.depth);
     const item = queue.shift();
     const result = await ctx.get(item.url);
-    if (item.depth === 0 && result.kind !== 'dohvaceno') return { found, documents, problem: result.reason };
+    if (item.depth === 0 && result.kind !== 'dohvaceno') return { found, documents, problem: result.reason, partial: result.kind === 'nedostupno' };
+    partial ||= result.kind === 'nedostupno';
     if (result.kind !== 'dohvaceno') continue;
-    const doc = await readSafely(result);
+    const { value: doc } = await ctx.read({ input: result, kindYears: ctx.years, today: ctx.today, docYears: [] });
+    partial ||= !doc;
     if (doc?.format !== 'html') continue;
     const here = relevantDocuments(doc.links, result.url, hosts);
     documents.push(...here);
     const dated = here.filter((d) => d.years.some((y) => ctx.years.includes(y))).map((d) => d.kind);
-    const kind = item.depth === 0 ? null : pageKind(doc, result.url, ctx.years) ?? ['rokovi', 'kalendar'].find((k) => dated.includes(k)) ?? null;
+    const kind = item.depth === 0 ? null : doc.kind ?? ['rokovi', 'kalendar'].find((k) => dated.includes(k)) ?? null;
     if (kind && isShareable('', result.url) && !found.some((p) => pageKey(p.page.url) === pageKey(result.url))) {
       found.push({ page: { url: result.url, kind, status: 'kandidat', foundOn: item.from }, result, doc });
     }
@@ -109,7 +116,7 @@ async function explore(id, entry, hosts, ctx) {
     }
   }
   const kept = ['rokovi', 'kalendar', 'upute'].flatMap((kind) => found.filter((p) => p.page.kind === kind).slice(0, PAGES_PER_KIND));
-  return { found: kept, documents };
+  return { found: kept, documents, partial };
 }
 
 async function checkFaculty(id, entry, ctx) {
@@ -120,19 +127,25 @@ async function checkFaculty(id, entry, ctx) {
     carryProposals(url);
     out.manual.push(...ctx.previous.manual.filter((m) => m.url === url && m.facultyId === id));
   };
-  const read = (url, doc, sourceSha256, years) => {
-    const { proposals, reasons, past } = proposeDeadlines(doc, { todayIso: ctx.today, docYears: years });
+  // Izvori koji su ovaj put stvarno procitani ili uklonjeni; prijedlozi ostalih prezive kvar mreze.
+  const settled = new Set();
+  let partial = false;
+  const read = (url, doc, sourceSha256) => {
+    settled.add(url);
+    const { proposals, reasons, past } = doc.found;
     out.proposals.push(...proposals.map((p) => ({ ...p, facultyId: id, sourceUrl: url, sourceSha256, fetchedAt: ctx.today })));
     return { reasons, empty: !proposals.length && !past };
   };
   const candidates = [];
-  const usePage = (page, result, doc, known) => {
+  // Novost se mjeri prema prihvacenom stanju mastera, a ne prema grani: nespojeni nalaz ostaje na popisu.
+  const propose = (documents, pageUrl) => candidates.push(...newDocuments(documents, ctx.accepted.pages[pageUrl]?.documents.map((d) => d.url) ?? null, ctx.years, Object.keys(ctx.accepted.documents)));
+  const usePage = (page, result, doc) => {
     const documents = relevantDocuments(doc.links, result.url, ctx.hostsOf(id));
     ctx.next.pages[page.url] = remember(result, { documents });
-    candidates.push(...newDocuments(documents, known?.documents.map((d) => d.url), ctx.years));
+    propose(documents, page.url);
     if (page.kind === 'upute') return;
     // Naslov stranice cesto nosi staru godinu, pa se ovdje ne uzima kao ogranicenje; datum je potpun.
-    const { reasons, empty } = read(page.url, doc, sha256(result.bytes), []);
+    const { reasons, empty } = read(page.url, doc, sha256(result.bytes));
     if (reasons.length) flag(page.url, ...reasons);
     else if (empty && page.kind === 'rokovi') flag(page.url, 'stranica o rokovima bez jednoznačnog datuma predaje rada');
   };
@@ -147,63 +160,69 @@ async function checkFaculty(id, entry, ctx) {
     const result = await ctx.get(page.url, known);
     if (result.kind === 'isto' && known) {
       ctx.next.pages[page.url] = known;
-      candidates.push(...newDocuments(known.documents, known.documents.map((d) => d.url), ctx.years));
+      propose(known.documents, page.url);
+      settled.add(page.url);
       carry(page.url);
       continue;
     }
     if (result.kind !== 'dohvaceno') {
-      if (known) ctx.next.pages[page.url] = known;
+      if (known) { ctx.next.pages[page.url] = known; propose(known.documents, page.url); }
       // Kvar mreze ne brise prijedlog koji ceka odluku; uklonjena stranica ga brise.
-      if (result.kind === 'nedostupno') carryProposals(page.url);
+      if (result.kind === 'nedostupno') partial = true;
+      else settled.add(page.url);
       flag(page.url, `stranica ${result.kind === 'nestalo' ? 'više ne postoji' : 'je nedostupna'} (${result.reason ?? 'bez razloga'})`);
       continue;
     }
-    const doc = await readSafely(result);
-    if (!doc) { flag(page.url, 'sadržaj se ne može pročitati'); continue; }
-    usePage(page, result, doc, known);
+    const { value: doc, reason } = await ctx.read({ input: result, today: ctx.today, docYears: [] });
+    if (!doc) { partial = true; flag(page.url, reason); continue; }
+    usePage(page, result, doc);
   }
 
   const active = out.pages.filter((p) => p.status !== 'odbaceno');
   if (entry.homepage && (ctx.explore || !active.some((p) => p.kind === 'rokovi'))) {
-    const { found, documents, problem } = await explore(id, entry, ctx.hostsOf(id), ctx);
+    const { found, documents, problem, partial: cut } = await explore(id, entry, ctx.hostsOf(id), ctx);
+    partial ||= cut;
     if (problem) flag(entry.homepage, `početna stranica nije dostupna (${problem})`);
     for (const { page, result, doc } of found) {
       if (out.pages.some((p) => pageKey(p.url) === pageKey(page.url)) || out.pages.filter((p) => p.kind === page.kind).length >= PAGES_PER_KIND) continue;
       out.pages.push(page);
       usePage(page, result, doc);
     }
-    candidates.push(...newDocuments(documents, null, ctx.years));
+    propose(documents, null);
   }
 
-  const unique = [...new Map(candidates.map((d) => [d.url, d])).values()].filter((d) => !ctx.sourceUrls.has(d.url));
+  const unique = [...new Map(candidates.map((d) => [d.url, d])).values()].filter((d) => d.kind !== 'upute' || !ctx.sourceUrls.has(d.url));
   out.documents.push(...unique.map((d) => ({ facultyId: id, url: d.url, kind: d.kind, why: d.why })));
   const toRead = unique.filter((d) => d.kind !== 'upute');
-  for (const d of toRead.slice(DOCUMENTS_PER_FACULTY)) flag(d.url, 'previše dokumenata u jednom krugu');
+  for (const d of toRead.slice(DOCUMENTS_PER_FACULTY)) { partial = true; flag(d.url, 'previše dokumenata u jednom krugu'); }
   for (const d of toRead.slice(0, DOCUMENTS_PER_FACULTY)) {
     const known = ctx.state.documents[d.url];
     const result = await ctx.get(d.url, known);
-    if (result.kind === 'isto' && known) { ctx.next.documents[d.url] = known; carry(d.url); continue; }
+    if (result.kind === 'isto' && known) { ctx.next.documents[d.url] = known; settled.add(d.url); carry(d.url); continue; }
     if (result.kind !== 'dohvaceno') {
       if (known) ctx.next.documents[d.url] = known;
-      if (result.kind === 'nedostupno') carryProposals(d.url);
+      if (result.kind === 'nedostupno') partial = true;
+      else settled.add(d.url);
       flag(d.url, `dokument nije dohvaćen (${result.reason ?? result.kind})`);
       continue;
     }
     ctx.next.documents[d.url] = remember(result, {});
-    const doc = await readSafely(result);
-    if (!doc) flag(d.url, 'sadržaj se ne može pročitati');
-    else if (doc.scanned) flag(d.url, 'skenirani dokument bez teksta');
+    const { value: doc, reason } = await ctx.read({ input: result, today: ctx.today, docYears: d.years.length ? d.years : null });
+    if (!doc) { partial = true; flag(d.url, reason); }
+    else if (doc.scanned) { settled.add(d.url); flag(d.url, 'skenirani dokument bez teksta'); }
     else {
-      const { reasons, empty } = read(d.url, doc, sha256(result.bytes), d.years.length ? d.years : mentionedYears(doc.text.slice(0, 600)));
+      const { reasons, empty } = read(d.url, doc, sha256(result.bytes));
       if (reasons.length) flag(d.url, ...reasons);
       else if (empty && d.kind === 'rokovi') flag(d.url, 'dokument o rokovima bez jednoznačnog datuma predaje rada');
     }
   }
+  // Nepotpun krug: prijedlog ciji izvor ovaj put nije procitan ceka dalje, s istom oznakom.
+  if (partial) for (const url of new Set(ctx.previous.proposals.filter((p) => p.facultyId === id).map((p) => p.sourceUrl))) if (!settled.has(url)) carryProposals(url);
   return out;
 }
 
 /** Cijeli krug nad zadanim ulazom; `get` je ubaciv radi testa bez mreze. */
-export async function runWatch({ get, today, pages, state, previous, registry, sources, rules, only = null, explore: forced = false, log = () => {} }) {
+export async function runWatch({ get, today, pages, state, accepted = state, previous, registry, sources, rules, only = null, explore: forced = false, log = () => {}, reader = createReader() }) {
   const ids = Object.keys(pages).filter((id) => !only || only.includes(id));
   const bySite = new Map(Object.entries(pages).flatMap(([id, e]) => (e.homepage ? [[siteOf(new URL(e.homepage).hostname), id]] : [])));
   const facultyOf = (s) => {
@@ -216,7 +235,7 @@ export async function runWatch({ get, today, pages, state, previous, registry, s
   const next = { sources: {}, pages: {}, documents: {} };
   if (only) Object.assign(next, structuredClone(state));
   const ctx = {
-    get, today, state, next, previous, rules, facultyOf, explore: forced, years: targetYears(today),
+    get, read: reader.read, today, state, accepted, next, previous, rules, facultyOf, explore: forced, years: targetYears(today),
     hostsOf: (id) => [...hosts.get(id)], sourceUrls: new Set(sources.map((s) => s.url)),
   };
   let done = 0;
@@ -224,14 +243,15 @@ export async function runWatch({ get, today, pages, state, previous, registry, s
     Promise.all(wanted.map((s) => checkSource(s, ctx))),
     Promise.all(ids.map(async (id) => { const r = await checkFaculty(id, pages[id], ctx); done += 1; log(`${done}/${ids.length} ${id}`); return [id, r]; })),
   ]);
+  await reader.close();
   const results = facultyResults.map(([, r]) => r);
   const nextPages = { ...pages };
   for (const [id, r] of facultyResults) nextPages[id] = { ...pages[id], pages: r.pages };
   const kept = (rows, key) => (only ? rows.filter((x) => !only.includes(x[key])) : []);
   const file = {
     schemaVersion: PROPOSALS_VERSION, checkedAt: today,
-    proposals: mergeProposals([...kept(previous.proposals, 'facultyId'), ...results.flatMap((r) => r.proposals)].filter((p) => p.deadlineDate >= today), { registry, rejectedIds: previous.rejectedIds }),
-    manual: [...kept(previous.manual, 'facultyId'), ...results.flatMap((r) => r.manual)],
+    proposals: mergeProposals([...kept(previous.proposals, 'facultyId'), ...results.flatMap((r) => r.proposals)].filter((p) => p.deadlineDate >= today), { registry, rejectedIds: previous.rejectedIds, previous: previous.proposals }),
+    manual: [...kept(previous.manual, 'facultyId'), ...results.flatMap((r) => r.manual), ...sourceResults.flatMap((s) => s.manual)],
     rejectedIds: previous.rejectedIds,
   };
   const count = (status) => sourceResults.filter((s) => s.status === status).length;
@@ -243,38 +263,29 @@ export async function runWatch({ get, today, pages, state, previous, registry, s
   };
 }
 
-const sortKeys = (o) => Object.fromEntries(Object.entries(o).sort(([a], [b]) => (a < b ? -1 : 1)));
-
 async function main(argv) {
   const option = (name) => { const i = argv.indexOf(name); return i < 0 ? null : argv[i + 1] ?? null; };
   const only = option('--fakultet')?.split(',') ?? null;
-  const decisions = option('--odluke');
-  const pagesFile = readJson(ROOT, FILES.pages);
-  const faculties = mergePages(pagesFile.faculties, decisions ? readJson(decisions, FILES.pages, { faculties: {} }).faculties : {});
+  // `polaz` je spojeno stanje mastera i otvorene grane; bez njega se polazi od datoteka u stablu.
+  const start = readResult(option('--polaz') ?? ROOT);
+  const accepted = readResult(ROOT).state ?? { sources: {}, pages: {}, documents: {} };
+  const pagesFile = start.pages;
+  const faculties = pagesFile.faculties;
   if (only?.some((id) => !faculties[id])) throw new Error(`nepoznat fakultet: ${only.filter((id) => !faculties[id]).join(', ')}`);
-  const previous = readJson(ROOT, FILES.proposals, EMPTY);
-  const branch = decisions ? readJson(decisions, FILES.proposals, EMPTY) : EMPTY;
-  const master = readJson(ROOT, FILES.registry, []);
-  const registry = carryConfirmed(master, decisions ? readJson(decisions, FILES.registry, []) : []);
   const fetcher = createFetcher();
   const started = Date.now();
   const result = await runWatch({
     get: fetcher.get, today: new Date().toISOString().slice(0, 10), pages: faculties,
-    state: readJson(ROOT, FILES.state, { sources: {}, pages: {}, documents: {} }),
-    previous: { ...previous, rejectedIds: [...new Set([...previous.rejectedIds, ...branch.rejectedIds])].sort() },
-    registry, sources: readJson(ROOT, 'data/sources/source-registry.json'), rules: scoredRulesBySource(), only,
+    state: start.state ?? accepted, accepted, previous: start.file ?? EMPTY, registry: start.registry,
+    sources: readJson('data/sources/source-registry.json'), rules: scoredRulesBySource(), only,
     explore: argv.includes('--istrazi'), log: (line) => console.error(line),
   });
   const problems = proposalProblems(result.file);
   if (problems.length) throw new Error(`prijedlozi nisu valjani: ${problems.join('; ')}`);
   const names = Object.fromEntries(readUnits().map((u) => [u.id, u.name]));
-  const write = (path, text) => { mkdirSync(dirname(join(ROOT, path)), { recursive: true }); writeFileSync(join(ROOT, path), text); };
-  const json = (value) => `${JSON.stringify(value, null, 2)}\n`;
-  write(FILES.pages, json({ ...pagesFile, faculties: result.pages }));
-  write(FILES.state, `${JSON.stringify({ checkedAt: result.state.checkedAt, sources: sortKeys(result.state.sources), pages: sortKeys(result.state.pages), documents: sortKeys(result.state.documents) }, null, 1)}\n`);
-  write(FILES.proposals, json(result.file));
-  write(FILES.report, renderReport({ ...result, proposals: result.file.proposals, manual: result.file.manual, faculties: result.pages, names }));
-  if (registry.length !== master.length) write(FILES.registry, json(registry));
+  const report = renderReport({ ...result, proposals: result.file.proposals, manual: result.file.manual, faculties: result.pages, names });
+  // Registar rokova pregled samo cita; u njega pise iskljucivo korak odluke.
+  writeResult(ROOT, { pages: { ...pagesFile, faculties: result.pages }, state: result.state, file: result.file, report });
   const groups = Object.entries(result.coverageGroups).map(([k, v]) => `${k} ${v.length}`).join(', ');
   console.log(`izvori: ${JSON.stringify(result.summary.sources)}; prijedlozi ${result.file.proposals.length}; dokumenti ${result.documents.length}; rucno ${result.file.manual.length}; pokrivenost: ${groups}; zahtjeva ${fetcher.requestCount()}; ${Math.round((Date.now() - started) / 1000)} s`);
 }

@@ -7,27 +7,32 @@ Akademska godina: 2026/2027.
 
 | Izvori iz registra | Broj |
 | --- | --- |
-| isto | 346 |
-| promijenjeno | 16 |
+| isto | 344 |
+| promijenjeno | 17 |
 | nestalo | 11 |
-| nedostupno | 38 |
+| nedostupno | 39 |
 
-Prijedlozi rokova: 3. Dokumenti za novu godinu: 66. Za ručni pregled: 63.
+Prijedlozi rokova: 3. Dokumenti za novu godinu: 76. Za ručni pregled: 72.
 
 ## 1. Prijedlozi rokova predaje (čekaju tvoju potvrdu)
 
+Svi prijedlozi odjednom, Fakultet strojarstva i brodogradnje: `fsb-svi-1e5abd25`
+
 - **Fakultet strojarstva i brodogradnje**, diplomski, 2026/2027: **28. 1. 2027.**
   - oznaka: `fsb-diplomski-2027-01-28-cabcd6`
-  - citat: `Datum predaje diplomskog rada ¦ 28. 1. 2027.` (tablica 3, redak 3, stupac 4)
+  - citat: `Datum predaje diplomskog rada ¦ 28. 1. 2027.` (`tablica 3, redak 3, stupac 4`)
   - izvor: <https://www.fsb.unizg.hr/index.php?alias=diplomski_ispiti>
+  - pazi: `uvjet u izvoru: isključivo na dan, do 13 h`
 - **Fakultet strojarstva i brodogradnje**, diplomski, 2026/2027: **13. 5. 2027.**
   - oznaka: `fsb-diplomski-2027-05-13-cabcd6`
-  - citat: `Datum predaje diplomskog rada ¦ 13. 5. 2027.` (tablica 3, redak 4, stupac 4)
+  - citat: `Datum predaje diplomskog rada ¦ 13. 5. 2027.` (`tablica 3, redak 4, stupac 4`)
   - izvor: <https://www.fsb.unizg.hr/index.php?alias=diplomski_ispiti>
+  - pazi: `uvjet u izvoru: isključivo na dan, do 13 h`
 - **Fakultet strojarstva i brodogradnje**, diplomski, 2026/2027: **15. 7. 2027.**
   - oznaka: `fsb-diplomski-2027-07-15-cabcd6`
-  - citat: `Datum predaje diplomskog rada ¦ 15. 7. 2027.` (tablica 3, redak 5, stupac 4)
+  - citat: `Datum predaje diplomskog rada ¦ 15. 7. 2027.` (`tablica 3, redak 5, stupac 4`)
   - izvor: <https://www.fsb.unizg.hr/index.php?alias=diplomski_ispiti>
+  - pazi: `uvjet u izvoru: isključivo na dan, do 13 h`
 
 ## 2. Promijenjeni ili uklonjeni dokumenti na kojima počivaju bodovana pravila
 
@@ -86,13 +91,16 @@ Pravila se ne mijenjaju sama. Dokument treba pročitati i po potrebi ispraviti p
 - **Filozofski fakultet Osijek**, `ffos-informatologija-upute`: promijenjeno
   - <https://www.ffos.unios.hr/odsjek-za-informacijske-znanosti/studenti/upute-za-pisanje-seminarskih-radova/>
   - profil `ffos-informatologija-seminarski`: 7 pravila; citat i dalje stoji: 7; citat nije pronađen: 0; nije strojno provjerljivo: 0
-- **Sveuciliste obrane i sigurnosti "Dr. Franjo Tudjman"**, `sois-ft-pravilnik-zavrsni-diplomski-2025`: nestalo
+- **Sveučilište obrane i sigurnosti "Dr. Franjo Tuđman"**, `sois-ft-pravilnik-zavrsni-diplomski-2025`: nestalo
   - <https://www.sois-ft.hr/_download/repository/Pravilnik_o%20zavrsnom%20i%20diplomskom%20radu%20za%20studijske%20programe%20koji%20se%20izvode%20na%20SOIS%20FT.pdf>
   - profil `sois-ft-vojno-inzenjerstvo-diplomski`: 4 pravila; citat i dalje stoji: 0; citat nije pronađen: 0; nije strojno provjerljivo: 4
   - profil `sois-ft-vojno-inzenjerstvo-zavrsni`: 4 pravila; citat i dalje stoji: 0; citat nije pronađen: 0; nije strojno provjerljivo: 4
   - profil `sois-ft-vojno-pomorstvo-diplomski`: 4 pravila; citat i dalje stoji: 0; citat nije pronađen: 0; nije strojno provjerljivo: 4
   - profil `sois-ft-vojno-vodjenje-diplomski`: 4 pravila; citat i dalje stoji: 0; citat nije pronađen: 0; nije strojno provjerljivo: 4
   - profil `sois-ft-vojno-vodjenje-zavrsni`: 4 pravila; citat i dalje stoji: 0; citat nije pronađen: 0; nije strojno provjerljivo: 4
+- **Fakultet građevinarstva, arhitekture i geodezije u Splitu**, `fgag-obrazac1-tehnicka-obrada-doktorski-2016`: promijenjeno
+  - <https://gradst.unist.hr/LinkClick.aspx?fileticket=QWnMWNdOx4E%3d&tabid=736&portalid=9&mid=6642>
+  - profil `fgag-doktorski`: 3 pravila; citat i dalje stoji: 0; citat nije pronađen: 0; nije strojno provjerljivo: 3
 
 ## 3. Ostali promijenjeni ili uklonjeni izvori (10)
 
@@ -107,9 +115,10 @@ Pravila se ne mijenjaju sama. Dokument treba pročitati i po potrebi ispraviti p
 - Fakultet elektrotehnike i računarstva, `fer-seminar-upute`: promijenjeno, <https://www.fer.unizg.hr/predmet/seminar/upute>
 - Geotehnički fakultet, `geoteh-hodogram-doktorski-2026`: nestalo, <https://www.gfv.unizg.hr/upload/document/30/Hodogram%202026.pdf>
 
-## 4. Dokumenti za novu akademsku godinu (66)
+## 4. Dokumenti za novu akademsku godinu (76)
 
 - Akademija likovnih umjetnosti, kalendar, nosi novu akademsku godinu: <https://www.alu.unizg.hr/akademija/dokumenti/685/Kalendarij_2026_2027.pdf>
+- Veleučilište Baltazar Zaprešić, kalendar, u nazivu ima godinu koja može pripadati novoj akademskoj godini: <https://www.bak.hr/wp-content/uploads/2026/10/kalendar_datumioutline_2027.pdf>
 - EFFECTUS veleučilište, kalendar, nosi novu akademsku godinu: <https://effectus.com.hr/wp-content/uploads/2026/07/Akademski-kalendar_Eff_2026_2027_FINAL.pdf>
 - EFFECTUS veleučilište, kalendar, nosi novu akademsku godinu: <https://effectus.com.hr/wp-content/uploads/2026/07/Akademski-kalendar_RAZLIKOVNI_2026_2027_FINAL.pdf>
 - Edukacijsko-rehabilitacijski fakultet, kalendar, nosi novu akademsku godinu: <https://www.erf.unizg.hr/_download/repository/erfunizg_akademski_kalendar_2026-27.pdf>
@@ -120,9 +129,10 @@ Pravila se ne mijenjaju sama. Dokument treba pročitati i po potrebi ispraviti p
 - Filozofski fakultet u Rijeci, kalendar, nosi novu akademsku godinu: <https://ffri.uniri.hr/wp-content/uploads/Kalendar_nastave-2026_2027.pdf>
 - Filozofski fakultet, kalendar, nosi novu akademsku godinu: <https://www.ffzg.unizg.hr/api/downloads/2a50a5cf-8bf9-4ca5-a569-3ed4216181b1?filename=FF_kalendar_2026-2027.pdf>
 - Filozofski fakultet, kalendar, nosi novu akademsku godinu: <https://www.ffzg.unizg.hr/api/downloads/69eb6ec1-2d0d-40ce-a202-6aeefe936a7d?filename=odluka%20-%20akademski%20kalendar%202026-27.pdf>
-- Fakultet gradevinarstva, arhitekture i geodezije u Splitu, kalendar, nosi novu akademsku godinu: <https://gradst.unist.hr/Portals/9/docs/Referada/Ispitni_rokovi/Kalendar%20nastavne%20djelatnosti_%202026-2027-FGAG-Kolegij-novo.pdf?ver=dfzetdSklI6iVuVJcWMuJA%3d%3d>
+- Fakultet građevinarstva, arhitekture i geodezije u Splitu, kalendar, nosi novu akademsku godinu: <https://gradst.unist.hr/Portals/9/docs/Referada/Ispitni_rokovi/Kalendar%20nastavne%20djelatnosti_%202026-2027-FGAG-Kolegij-novo.pdf?ver=dfzetdSklI6iVuVJcWMuJA%3d%3d>
 - Fakultet hrvatskih studija, upute, nosi novu akademsku godinu: <https://www.fhs.unizg.hr/images/50043974/Upute%20za%20prijavu%20i%20predaju%20zavrsnoga%20rada%202026-2027%202%20(4).pdf>
 - Fakultet hrvatskih studija, upute, nosi novu akademsku godinu: <https://www.fhs.unizg.hr/images/50043974/Upute%20za%20izradu%20i%20obranu%20diplomskoga%20rada%202026-2027.pdf>
+- Fakultet hrvatskih studija, rokovi, prvi put viđen dokument o rokovima: <https://www.fhs.unizg.hr/_news/45662/5.3.%20odluka_prijave%20diplomskih%20radova.pdf>
 - Fakultet za fiziku u Rijeci, kalendar, nosi novu akademsku godinu: <https://phy.uniri.hr/wp-content/uploads/2026/09/Kalendar-nastave-2026_2027.pdf>
 - Fakultet kemijskog inženjerstva i tehnologije, kalendar, nosi novu akademsku godinu: <https://www.fkit.unizg.hr/_download/repository/Kalendar_nastave_2026-2027[1].pdf>
 - Fakultet za menadžment u turizmu i ugostiteljstvu, Opatija, kalendar, nosi novu akademsku godinu: <https://fthm.uniri.hr/wp-content/uploads/2026/04/Kalendar-nastave-26_27.pdf>
@@ -130,27 +140,34 @@ Pravila se ne mijenjaju sama. Dokument treba pročitati i po potrebi ispraviti p
 - Fakultet organizacije i informatike, kalendar, nosi novu akademsku godinu: <https://www.foi.unizg.hr/sites/default/files/FOI_Akademski_kalendar_2026-2027.pdf>
 - Fakultet za odgojne i obrazovne znanosti Osijek, kalendar, nosi novu akademsku godinu: <https://www.foozos.hr/wp-content/uploads/2026/07/NastavniKalendar26-27.pdf>
 - Fakultet prometnih znanosti, kalendar, nosi novu akademsku godinu: <https://www.fpz.unizg.hr/file/165f36e347af1eea5b4d174013575dcb.pdf>
+- Fakultet političkih znanosti, rokovi, nosi novu akademsku godinu: <https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20zavr%C5%A1nih%20radova%202026-27.pdf>
+- Fakultet političkih znanosti, rokovi, nosi novu akademsku godinu: <https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20diplomskih%20radova%202026-27.pdf>
 - Fakultet prirodnih znanosti u Puli, kalendar, nosi novu akademsku godinu: <https://www.unipu.hr/_download/repository/Sveu%C4%8Dili%C5%A1ni%20kalendar%20za%20akademsku%20godinu%202026.-2027.%20.pdf>
 - Fakultet strojarstva i brodogradnje, rokovi, nosi novu akademsku godinu: <https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/2026/4_-_odl._FV_-_plan_obrane_zavrsnih_radova_prijediplomskih_studija_ak.god._2026.2027..pdf>
+- Fakultet strojarstva i brodogradnje, rokovi, prvi put viđen dokument o rokovima: <https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/2026/5_-_odl._FV_-_plan_obrane_diplomskih_radova.pdf>
+- Fakultet turizma i ruralnog razvoja u Požegi, rokovi, nosi novu akademsku godinu: <https://www.ftrr.hr/images/Dokumenti/2026/15-10/Odluka_o_prihva%C4%87anju_rokova_za_prijavu_i_obranu_zavr%C5%A1nih_radova_za_26-27.pdf>
+- Građevinski i arhitektonski fakultet Osijek, rokovi, u nazivu ima godinu koja može pripadati novoj akademskoj godini: <https://www.gfos.unios.hr/download/termini-obrana-rujan.pdf>
 - Grafički fakultet, kalendar, nosi novu akademsku godinu: <https://www.grf.unizg.hr/wp-content/uploads/2026/07/Akademski-kalendar-2026_27.pdf>
 - Hrvatsko katoličko sveučilište, kalendar, nosi novu akademsku godinu: <https://www.unicath.hr/sites/default/files/2026-09/Akademski%20kalendar%202026-2027_web.pdf>
 - Fakultet informatike i digitalnih tehnologija, Rijeka, kalendar, nosi novu akademsku godinu: <https://www.inf.uniri.hr/images/nastava/kalendar/Kalendar_nastave_2026_2027.pdf>
+- Fakultet informatike i digitalnih tehnologija, Rijeka, rokovi, u nazivu ima godinu koja može pripadati novoj akademskoj godini: <https://www.inf.uniri.hr/images/nastava/zavrsni_diplomski/ZR_2027_-_uputa_o_rokovima.pdf>
+- Fakultet informatike i digitalnih tehnologija, Rijeka, rokovi, u nazivu ima godinu koja može pripadati novoj akademskoj godini: <https://www.inf.uniri.hr/images/nastava/zavrsni_diplomski/DR_2027_-_uputa_o_rokovima.pdf>
 - Istarsko veleučilište (Universita Istriana), Pula, kalendar, nosi novu akademsku godinu: <https://www.iv.hr/wp-content/uploads/2026/09/Akademski-kalendar-2026-2027.pdf>
 - Katolički bogoslovni fakultet, kalendar, nosi novu akademsku godinu: <https://www.kbf.unizg.hr/wp-content/uploads/2026/08/Kalendar-nastave-i-ispita_2026-2027_jednolist.pdf>
 - Odjel za kemiju, Sveučilište u Osijeku, kalendar, nosi novu akademsku godinu: <https://www.kemija.unios.hr/wp-content/uploads/2026/07/nastavni-kalendar-20262027.pdf>
-- Kinezioloski fakultet Osijek, kalendar, nosi novu akademsku godinu: <https://www.kifos.hr/wp-content/uploads/2026/09/Akademski-kalendar-2026-2027.pdf>
+- Kineziološki fakultet Osijek, kalendar, nosi novu akademsku godinu: <https://www.kifos.hr/wp-content/uploads/2026/09/Akademski-kalendar-2026-2027.pdf>
 - Fakultet za logopediju Rijeka, kalendar, nosi novu akademsku godinu: <https://logri.uniri.hr/wp-content/uploads/2026/09/Kalendar-nastave-i-ispitnih-rokova-2026_2027.pdf>
 - Fakultet za matematiku u Rijeci, kalendar, nosi novu akademsku godinu: <https://math.uniri.hr/wp-content/uploads/2026/05/Kalendar-nastave-2026_2027_FMRI.pdf>
 - Fakultet za matematiku u Rijeci, upute, nosi novu akademsku godinu: <https://math.uniri.hr/wp-content/uploads/2026/09/Seminar-zavrsnog-rada_izvedbeni_2026_2027.pdf>
 - Fakultet za matematiku u Rijeci, upute, nosi novu akademsku godinu: <https://math.uniri.hr/wp-content/uploads/2026/09/Seminar-diplomskog-rada-Izvedbeni-2026-2027.pdf>
 - Medicinski fakultet Osijek, rokovi, nosi novu akademsku godinu: <https://www.mefos.unios.hr/images/studenti/zavrsetak-studija/05102026/datum-predaje-materijala-na-ozzid-2026-27.pdf>
 - Medicinski fakultet Osijek, kalendar, nosi novu akademsku godinu: <https://www.mefos.unios.hr/images/studijski_programi/Akademski_kalendari/2026_2027_nastavni_kalendar.pdf>
-- Sveucilisni odjel za strucne studije (Split), kalendar, nosi novu akademsku godinu: <https://www.oss.unist.hr/Portals/0/adam/Contents/tS3-waylXkKf1zcUs4e_pg/Text/SOSS_Kalendar%20nastave%20u%20ak%20god%202026_2027.pdf>
+- Sveučilišni odjel za stručne studije (Split), kalendar, nosi novu akademsku godinu: <https://www.oss.unist.hr/Portals/0/adam/Contents/tS3-waylXkKf1zcUs4e_pg/Text/SOSS_Kalendar%20nastave%20u%20ak%20god%202026_2027.pdf>
 - Fakultet zdravstvenih znanosti (Split), rokovi, nosi novu akademsku godinu: <https://fzz.unist.hr/Portals/0/adam/Documents/82aXxsd2R0qLvnHzJ4Yohg/Files/Odluka%20o%20ispitnim%20rokovima%20za%20zavr%C5%A1ne%20i%20diplomske%20radove%202026_2027.pdf>
 - Fakultet zdravstvenih znanosti (Split), kalendar, nosi novu akademsku godinu: <https://fzz.unist.hr/Portals/0/adam/ContentBlocks/Ti2AIXLOqUWZfzW_DjJxVQ/Body/Nastava%20kalendarske%20godine%202026-2027.pdf>
 - Prehrambeno-biotehnološki fakultet, kalendar, nosi novu akademsku godinu: <https://www.pbf.unizg.hr/_download/repository/Akademski%20kalendar%202026_2027_ispitni%20tjedan.pdf>
-- Prirodoslovno-matematicki fakultet u Splitu, kalendar, nosi novu akademsku godinu: <https://www.pmfst.unist.hr/wp-content/uploads/2026/07/kalendar-nastave-2026-2027-standardni-nastavni-model.pdf>
-- Prirodoslovno-matematicki fakultet u Splitu, kalendar, nosi novu akademsku godinu: <https://www.pmfst.unist.hr/wp-content/uploads/2026/09/kalendar-nastave-2026-2027-model-integrirane-nastave-i-kon.-vrjednovanja-studenata.pdf>
+- Prirodoslovno-matematički fakultet u Splitu, kalendar, nosi novu akademsku godinu: <https://www.pmfst.unist.hr/wp-content/uploads/2026/07/kalendar-nastave-2026-2027-standardni-nastavni-model.pdf>
+- Prirodoslovno-matematički fakultet u Splitu, kalendar, nosi novu akademsku godinu: <https://www.pmfst.unist.hr/wp-content/uploads/2026/09/kalendar-nastave-2026-2027-model-integrirane-nastave-i-kon.-vrjednovanja-studenata.pdf>
 - Pravni fakultet, kalendar, nosi novu akademsku godinu: <https://www.pravo.unizg.hr/wp-content/uploads/2026/07/Akademski-kalendar-2026-27.pdf>
 - Pravni fakultet u Rijeci, kalendar, nosi novu akademsku godinu: <https://pravri.uniri.hr/wp-content/uploads/2026/06/Akalendar26.pdf>
 - Prehrambeno-tehnološki fakultet Osijek, kalendar, nosi novu akademsku godinu: <https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Odluke/odluka-o-nastavnom-kalendaru-za-ak-g--2026-2027.pdf>
@@ -159,14 +176,15 @@ Pravila se ne mijenjaju sama. Dokument treba pročitati i po potrebi ispraviti p
 - Stomatološki fakultet, upute, nosi novu akademsku godinu: <https://www.sfzg.unizg.hr/_download/repository/Naputak%20za%20oblikovanje%20diplomskog%202025.pdf>
 - Stomatološki fakultet, upute, nosi novu akademsku godinu: <https://www.sfzg.unizg.hr/_download/repository/Hodogram%20izrade%20diplomskog%20rada%202025-26.pdf>
 - Stomatološki fakultet, kalendar, nosi novu akademsku godinu: <https://www.sfzg.unizg.hr/_images/50340341/Akademski%20kalendar%202026-2027%20SFZG.pdf>
-- Metalurski fakultet, kalendar, nosi novu akademsku godinu: <https://www.simet.unizg.hr/sites/default/files/Dokumenti/Kalendar%20nastave%20i%20ispita%202026-2027.pdf>
+- Metalurški fakultet, kalendar, nosi novu akademsku godinu: <https://www.simet.unizg.hr/sites/default/files/Dokumenti/Kalendar%20nastave%20i%20ispita%202026-2027.pdf>
 - Fakultet šumarstva i drvne tehnologije, kalendar, nosi novu akademsku godinu: <https://www.sumfak.unizg.hr/site/assets/files/3749/akademski_kalendar_2026_2027.pdf>
 - Fakultet šumarstva i drvne tehnologije, kalendar, nosi novu akademsku godinu: <https://www.sumfak.unizg.hr/site/assets/files/3749/akademski_kalendar_2026_2027-1.pdf>
 - Akademija za umjetnost i kulturu u Osijeku, kalendar, nosi novu akademsku godinu: <https://www.uaos.unios.hr/wp-content/uploads/2026/07/Odluka-o-nastavnom-kalendaru-2026_2027.pdf>
 - Učiteljski fakultet u Rijeci, kalendar, nosi novu akademsku godinu: <https://ufri.uniri.hr/wp-content/uploads/2026/09/1.-Akademski-kalendar-2026_2027.pdf>
 - Učiteljski fakultet, kalendar, nosi novu akademsku godinu: <https://www.ufzg.unizg.hr/wp-content/uploads/2026/09/Akademski-kalendar_-UF_2026_2027.pdf>
-- Umjetnicka akademija u Splitu, kalendar, nosi novu akademsku godinu: <https://www.umas.unist.hr/Portals/0/Dokumenti/Referada/Referada/Kalendar%20rada%20i%20nastavnih%20aktivnosti/LIKOVNA%20KULTURA%20I%20LIKOVNA%20UMJETNOST%20-%20RASPORED%20ZIMSKI%20SEMESTAR%202026-27%20v11.pdf?ver=QbYzPj_BVVyE7OsQusp1Vg%3d%3d>
+- Umjetnička akademija u Splitu, kalendar, nosi novu akademsku godinu: <https://www.umas.unist.hr/Portals/0/Dokumenti/Referada/Referada/Kalendar%20rada%20i%20nastavnih%20aktivnosti/LIKOVNA%20KULTURA%20I%20LIKOVNA%20UMJETNOST%20-%20RASPORED%20ZIMSKI%20SEMESTAR%202026-27%20v11.pdf?ver=QbYzPj_BVVyE7OsQusp1Vg%3d%3d>
 - Sveučilište u Zadru, kalendar, nosi novu akademsku godinu: <https://www.unizd.hr/Portals/0/docs/akkalendari/2026_27_Kalendar_nastavnih_aktivnosti_20260529.pdf?ver=F1sQrL0NkqyFCRgUUSjbbg%3d%3d>
+- Veleučilište u Rijeci, rokovi, prvi put viđen dokument o rokovima: <https://www.veleri.hr/sites/default/files/2025-11/2.Odluka-o-Terminskom-planu-zavrsnih-i-diplomskih-radova-i-Terminski-plan-zavrsnih-i-diplomskih-radova.pdf>
 - Sveučilište VERN', rokovi, nosi novu akademsku godinu: <https://vern.hr/wp-content/uploads/2026/10/TERMINI-OBRANA-ZAVRSNIH-RADOVA-U-AKADEMSKOJ-GODINI-2026_27.pdf>
 - Veleučilište Hrvatsko zagorje Krapina, kalendar, nosi novu akademsku godinu: <https://www.vhzk.hr/Uploads/Akademski_kalendar_2026-2027.pdf>
 - Veleučilište u Bjelovaru, kalendar, nosi novu akademsku godinu: <https://vub.hr/wp-content/uploads/2026/04/7._Akademski-kalendar-2026._2027._signed.pdf>
@@ -176,13 +194,13 @@ Pravila se ne mijenjaju sama. Dokument treba pročitati i po potrebi ispraviti p
 - Veleučilište u Virovitici, rokovi, nosi novu akademsku godinu: <https://vuv.hr/wp-content/uploads/2026/10/RokoviZaZavrsneRadove_2026-2027.pdf>
 - Veleučilište u Virovitici, kalendar, nosi novu akademsku godinu: <https://vuv.hr/wp-content/uploads/2026/07/Kalendar-nastave-2026-2027.pdf>
 
-## 5. Za ručni pregled (63)
+## 5. Za ručni pregled (72)
 
 Alat ovdje nije ništa pretpostavio.
 
 - Sveučilište Algebra Bernays: početna stranica nije dostupna (HTTP 403). <https://www.algebra.hr/>
 - Akademija likovnih umjetnosti: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.alu.unizg.hr/aktualnosti/rokovi-za-prijavu-diplomskog-rada-te-pristup-ocjeni-i-obrani-diplomskog-rada-u-akademskoj-godini-2026-2027>
-- Europska poslovna skola Zagreb: početna stranica nije dostupna (HTTP 500). <http://ebus.hr/>
+- Europska poslovna škola Zagreb: početna stranica nije dostupna (HTTP 500). <http://ebus.hr/>
 - Ekonomski fakultet: početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT). <https://www.efzg.unizg.hr/>
 - Edukacijsko-rehabilitacijski fakultet: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.erf.unizg.hr/studiranje/akademski_zivot/nastava/diplomski_rad>
 - Farmaceutsko-biokemijski fakultet: početna stranica nije dostupna (prazan odgovor). <https://fbf.pharma.hr/>
@@ -190,21 +208,29 @@ Alat ovdje nije ništa pretpostavio.
 - Filozofski fakultet u Splitu: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.ffst.unist.hr/za_studente/studentska_sluzba>
 - Filozofski fakultet: dokument nije dohvaćen (robots.txt ne dopušta). <https://www.ffzg.unizg.hr/api/downloads/2a50a5cf-8bf9-4ca5-a569-3ed4216181b1?filename=FF_kalendar_2026-2027.pdf>
 - Filozofski fakultet: dokument nije dohvaćen (robots.txt ne dopušta). <https://www.ffzg.unizg.hr/api/downloads/69eb6ec1-2d0d-40ce-a202-6aeefe936a7d?filename=odluka%20-%20akademski%20kalendar%202026-27.pdf>
-- Fakultet gradevinarstva, arhitekture i geodezije u Splitu: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://gradst.unist.hr/ustroj-fakulteta/referada>
+- Fakultet građevinarstva, arhitekture i geodezije u Splitu: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://gradst.unist.hr/ustroj-fakulteta/referada>
+- Fakultet hrvatskih studija: skenirani dokument bez teksta. <https://www.fhs.unizg.hr/_news/45662/5.3.%20odluka_prijave%20diplomskih%20radova.pdf>
 - Fakultet prometnih znanosti: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.fpz.unizg.hr/hr/studiranje-na-fpz/zavrsni-rad/>
 - Fakultet prometnih znanosti: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.fpz.unizg.hr/hr/studiranje-na-fpz/diplomski-rad/>
 - Fakultet političkih znanosti: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.fpzg.unizg.hr/studenti/obrane_diplomskih_radova>
+- Fakultet političkih znanosti: skenirani dokument bez teksta. <https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20zavr%C5%A1nih%20radova%202026-27.pdf>
+- Fakultet političkih znanosti: skenirani dokument bez teksta. <https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20diplomskih%20radova%202026-27.pdf>
 - Fakultet strojarstva i brodogradnje: više datuma, raspon ili datum bez godine. <https://www.fsb.unizg.hr/index.php?alias=diplomski_ispiti>
 - Fakultet strojarstva i brodogradnje: dokument o rokovima bez jednoznačnog datuma predaje rada. <https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/2026/4_-_odl._FV_-_plan_obrane_zavrsnih_radova_prijediplomskih_studija_ak.god._2026.2027..pdf>
+- Fakultet strojarstva i brodogradnje: dokument o rokovima bez jednoznačnog datuma predaje rada. <https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/2026/5_-_odl._FV_-_plan_obrane_diplomskih_radova.pdf>
+- Fakultet turizma i ruralnog razvoja u Požegi: dokument o rokovima bez jednoznačnog datuma predaje rada. <https://www.ftrr.hr/images/Dokumenti/2026/15-10/Odluka_o_prihva%C4%87anju_rokova_za_prijavu_i_obranu_zavr%C5%A1nih_radova_za_26-27.pdf>
 - Građevinski fakultet u Rijeci: odlomak možda sadrži osobne podatke. <https://gradri.uniri.hr/student-info/zavrsni-diplomski-radovi/>
 - Građevinski fakultet u Rijeci: odlomak možda sadrži osobne podatke; stupac uz predaju rada spominje i drugi korak (prijava, obrana, zahtjev). <https://gradri.uniri.hr/student-info/kalendar-nastave/>
-- Gradevinski i arhitektonski fakultet Osijek: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.gfos.unios.hr/diplomski-radovi>
+- Građevinski i arhitektonski fakultet Osijek: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.gfos.unios.hr/diplomski-radovi>
+- Građevinski i arhitektonski fakultet Osijek: dokument o rokovima bez jednoznačnog datuma predaje rada. <https://www.gfos.unios.hr/download/termini-obrana-rujan.pdf>
 - Grafički fakultet: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.grf.unizg.hr/category/referada/>
+- Fakultet informatike i digitalnih tehnologija, Rijeka: skenirani dokument bez teksta. <https://www.inf.uniri.hr/images/nastava/zavrsni_diplomski/ZR_2027_-_uputa_o_rokovima.pdf>
+- Fakultet informatike i digitalnih tehnologija, Rijeka: skenirani dokument bez teksta. <https://www.inf.uniri.hr/images/nastava/zavrsni_diplomski/DR_2027_-_uputa_o_rokovima.pdf>
 - Katolički bogoslovni fakultet: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/ispiti/>
 - Katolički bogoslovni fakultet: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/icg-zavrsni-rad-i-zavrsni-ispit/>
 - Odjel za kemiju, Sveučilište u Osijeku: stupac uz predaju rada spominje i drugi korak (prijava, obrana, zahtjev). <https://www.kemija.unios.hr/zavrsetak-studija/>
 - Kineziološki fakultet: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.kif.unizg.hr/studiji/sveucilisni_studiji/diplomski_rad>
-- Kinezioloski fakultet Osijek: skenirani dokument bez teksta. <https://www.kifos.hr/wp-content/uploads/2026/09/Akademski-kalendar-2026-2027.pdf>
+- Kineziološki fakultet Osijek: skenirani dokument bez teksta. <https://www.kifos.hr/wp-content/uploads/2026/09/Akademski-kalendar-2026-2027.pdf>
 - Kemijsko-tehnološki fakultet u Splitu: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.ktf.unist.hr/za-studente/referada_menu/datumi-obrana-zavr%C5%A1nih-i-diplomskih-radova>
 - Kemijsko-tehnološki fakultet u Splitu: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.ktf.unist.hr/za-studente/referada_menu/datumi-obrana-zavr%C5%A1nih-i-diplomskih-radova/9506-vizija-kemijsko-tehnolo%C5%A1kog-fakulteta>
 - Medicinski fakultet Osijek: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.mefos.unios.hr/index.php/hr/studenti/zavrsetak-studija>
@@ -222,12 +248,13 @@ Alat ovdje nije ništa pretpostavio.
 - Veleučilište menadžmenta i sigurnosti Securus (Pula): početna stranica nije dostupna (HTTP 503). <https://www.vs-securus.hr/>
 - Stomatološki fakultet: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.sfzg.unizg.hr/studiji/sveucilisni_integrirani_studij/diplomski_rad>
 - Stomatološki fakultet: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.sfzg.unizg.hr/studenti/referada/diplomski_rad>
-- Metalurski fakultet: skenirani dokument bez teksta. <https://www.simet.unizg.hr/sites/default/files/Dokumenti/Kalendar%20nastave%20i%20ispita%202026-2027.pdf>
+- Metalurški fakultet: skenirani dokument bez teksta. <https://www.simet.unizg.hr/sites/default/files/Dokumenti/Kalendar%20nastave%20i%20ispita%202026-2027.pdf>
 - Akademija za umjetnost i kulturu u Osijeku: skenirani dokument bez teksta. <https://www.uaos.unios.hr/wp-content/uploads/2026/07/Odluka-o-nastavnom-kalendaru-2026_2027.pdf>
 - Učiteljski fakultet u Rijeci: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://ufri.uniri.hr/studiranje/studenti/>
 - Sveučilište u Zadru: skenirani dokument bez teksta. <https://www.unizd.hr/Portals/0/docs/akkalendari/2026_27_Kalendar_nastavnih_aktivnosti_20260529.pdf?ver=F1sQrL0NkqyFCRgUUSjbbg%3d%3d>
 - Veterinarski fakultet: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.vef.unizg.hr/studiranje/integrirani-preddiplomski-i-diplomski-sveucilisni-studij/diplomski-rad/>
 - Veterinarski fakultet: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.vef.unizg.hr/referada/ispitni-rokovi/rokovi-zavrsnog-ispita-u-zimskom-semestru-akademske-godine-2026-2027-za-sveucilisni-integrirani-prijediplomski-i-diplomski-studij-veterinarska-medicina/>
+- Veleučilište u Rijeci: dokument o rokovima bez jednoznačnog datuma predaje rada. <https://www.veleri.hr/sites/default/files/2025-11/2.Odluka-o-Terminskom-planu-zavrsnih-i-diplomskih-radova-i-Terminski-plan-zavrsnih-i-diplomskih-radova.pdf>
 - Sveučilište VERN': stranica o rokovima bez jednoznačnog datuma predaje rada. <https://vern.hr/prijediplomski/odnosi-s-javnoscu-i-studij-medija/>
 - Sveučilište VERN': dokument o rokovima bez jednoznačnog datuma predaje rada. <https://vern.hr/wp-content/uploads/2026/10/TERMINI-OBRANA-ZAVRSNIH-RADOVA-U-AKADEMSKOJ-GODINI-2026_27.pdf>
 - Veleučilište Lavoslav Ružička u Vukovaru: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://www.vevu.hr/studij-trgovine/zavrsni-rad/>
@@ -238,13 +265,13 @@ Alat ovdje nije ništa pretpostavio.
 - Veleučilište u Šibeniku: skenirani dokument bez teksta. <https://www.vus.hr/_download/repository/ODLUKA%20O%20AKADEMSKOM%20KALENDARU%20ZA%20AKADEMSKU%20GODINU%202026.-2027..pdf>
 - Veleučilište u Virovitici: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://vuv.hr/nastava/zavrsni-rad/rokovi-za-zavrsne-radove/>
 - Veleučilište u Virovitici: odlomak možda sadrži osobne podatke; više datuma, raspon ili datum bez godine; nije jasno na koju se vrstu rada rok odnosi. <https://vuv.hr/smjernice-za-zavrsne-i-diplomske-radove-u-izvanrednim-situacijama/>
-- Veleučilište u Virovitici: odlomak uz predaju rada spominje i drugi korak (prijava, obrana, zahtjev). <https://vuv.hr/wp-content/uploads/2026/10/RokoviZaZavrsneRadove_2026-2027.pdf>
+- Veleučilište u Virovitici: odlomak možda sadrži osobne podatke. <https://vuv.hr/wp-content/uploads/2026/10/RokoviZaZavrsneRadove_2026-2027.pdf>
 - Veleučilište u Virovitici: skenirani dokument bez teksta. <https://vuv.hr/wp-content/uploads/2026/07/Kalendar-nastave-2026-2027.pdf>
 - Veleučilište Velika Gorica: početna stranica nije dostupna (HTTP 403). <https://vvg.hr/>
 - Zagrebačka škola ekonomije i managementa: stranica o rokovima bez jednoznačnog datuma predaje rada. <https://zsem.hr/katedre/termini-obrana-zavrsnih-i-diplomskih-radova/>
 - Zdravstveno veleučilište: početna stranica nije dostupna (prazan odgovor). <https://www.zvu.hr/>
 
-## 6. Nedostupno pri ovom pregledu (38)
+## 6. Nedostupno pri ovom pregledu (39)
 
 Nije dokaz da se išta promijenilo; alat će pokušati ponovno.
 
@@ -253,7 +280,6 @@ Nije dokaz da se išta promijenilo; alat će pokušati ponovno.
 - Akademija dramske umjetnosti: robots.txt ne dopušta (9)
 - Ekonomski fakultet: mreža: UND_ERR_CONNECT_TIMEOUT (6)
 - Fakultet dentalne medicine Rijeka: umjesto dokumenta vraćena je mrežna stranica (2)
-- Fakultet gradevinarstva, arhitekture i geodezije u Splitu: preuzeta datoteka nije u obliku koji se može usporediti sa snimkom (1)
 - Fakultet hrvatskih studija: HTTP 403 (1)
 - Fakultet primijenjene matematike i informatike (Osijek): robots.txt ne dopušta (6)
 - Fakultet za logopediju Rijeka: umjesto dokumenta vraćena je mrežna stranica (1)
@@ -262,7 +288,8 @@ Nije dokaz da se išta promijenilo; alat će pokušati ponovno.
 - Rudarsko-geološko-naftni fakultet: umjesto dokumenta vraćena je mrežna stranica (1)
 - Sveučilište Algebra Bernays: mreža: UND_ERR_CONNECT_TIMEOUT (1)
 - Sveučilište u Dubrovniku: umjesto dokumenta vraćena je mrežna stranica (2)
-- Umjetnicka akademija u Splitu: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Umjetnička akademija u Splitu: mreža: UND_ERR_CONNECT_TIMEOUT (1)
+- Veleučilište u Bjelovaru: umjesto dokumenta vraćena je mrežna stranica (2)
 - unisb: robots.txt ne dopušta (1)
 - unizg: umjesto dokumenta vraćena je mrežna stranica (2)
 
@@ -275,9 +302,9 @@ Nije dokaz da se išta promijenilo; alat će pokušati ponovno.
 | samo upute ili pravilnik | 57 |
 | ništa | 9 |
 
-Samo upute: Akademija dramske umjetnosti (`adu`); Agronomski fakultet (`agr`); Agromediteranski fakultet (`agromed`); Sveučilište Algebra Bernays (`algebra`); Akademija primijenjenih umjetnosti u Rijeci (`apuri`); Veleučilište Arca (Split) (`arca`); Arhitektonski fakultet (`arh`); Veleučilište Aspira (`aspira`); Veleučilište Baltazar Zaprešić (`bak`); Odjel za biologiju, Sveučilište u Osijeku (`biolos`); Fakultet biotehnologije i razvoja lijekova, Rijeka (`biotech`); Centar za poslijediplomske studije (`cps`); Europska poslovna skola Zagreb (`ebus`); Ekonomski fakultet u Osijeku (`efos`); Ekonomski fakultet u Rijeci (`efri`); Ekonomski fakultet (`efzg`); Farmaceutsko-biokemijski fakultet (`fbf`); Fakultet za dentalnu medicinu i zdravstvo Osijek (`fdmz`); Fakultet elektrotehnike, računarstva i informacijskih tehnologija Osijek (`ferit`); Fakultet ekonomije i turizma Dr. Mijo Mirković, Pula (`fetpu`); Fakultet filozofije i religijskih znanosti (`ffrz`); Fakultet za odgojne i obrazovne znanosti, Pula (`foozpu`); Fakultet za forenzicke znanosti (`forenzika`); Fakultet turizma i ruralnog razvoja u Pozegi (`ftrr`); Geodetski fakultet (`geof`); Građevinski fakultet (`grad`); Katolicki bogoslovni fakultet u Djakovu (`kbfdj`); Katolički bogoslovni fakultet u Splitu (`kbfst`); Sveučilište Libertas (`libertas`); Fakultet primijenjene matematike i informatike (Osijek) (`mathos`); Medicinski fakultet u Rijeci (`medri`); Medicinski fakultet (`mef`); Medicinski fakultet u Splitu (`mefst`); Fakultet znanosti o moru (`more`); Muzička akademija (`muza`); Teološki fakultet Matija Vlačić Ilirik (`mvi`); Veleučilište PAR (`par`); Pomorski fakultet u Rijeci (`pfri`); Pomorski fakultet u Splitu (`pfst`); Prirodoslovno-matematički fakultet (`pmf`); Pravni fakultet Osijek (`pravos`); Pravni fakultet u Splitu (`pravst`); Tehnički fakultet u Rijeci (`riteh`); Veleučilište menadžmenta i sigurnosti Securus (Pula) (`securus`); Strojarski fakultet u Slavonskom Brodu (`sfsb`); Sveuciliste obrane i sigurnosti "Dr. Franjo Tudjman" (`sois-ft`); Tehnicki fakultet u Puli (`tfpu`); Tekstilno-tehnološki fakultet (`ttf`); Sveučilište u Dubrovniku (`unidu`); Veleučilište Marko Marulić u Kninu (`veleknin`); Veleučilište u Rijeci (`veleri`); Veleučilište kriminalistike i javne sigurnosti (`vkjs`); Veleučilište Ivanić-Grad (`vsig`); Veleučilište suvremenih informacijskih tehnologija (`vsite`); Veleučilište studija sigurnosti (`vss`); Veleučilište Velika Gorica (`vvg`); Zdravstveno veleučilište (`zvu`).
+Samo upute: Akademija dramske umjetnosti (`adu`); Agronomski fakultet (`agr`); Agromediteranski fakultet (`agromed`); Sveučilište Algebra Bernays (`algebra`); Akademija primijenjenih umjetnosti u Rijeci (`apuri`); Veleučilište Arca (Split) (`arca`); Arhitektonski fakultet (`arh`); Veleučilište Aspira (`aspira`); Veleučilište Baltazar Zaprešić (`bak`); Odjel za biologiju, Sveučilište u Osijeku (`biolos`); Fakultet biotehnologije i razvoja lijekova, Rijeka (`biotech`); Centar za poslijediplomske studije (`cps`); Europska poslovna škola Zagreb (`ebus`); Ekonomski fakultet u Osijeku (`efos`); Ekonomski fakultet u Rijeci (`efri`); Ekonomski fakultet (`efzg`); Farmaceutsko-biokemijski fakultet (`fbf`); Fakultet za dentalnu medicinu i zdravstvo Osijek (`fdmz`); Fakultet elektrotehnike, računarstva i informacijskih tehnologija Osijek (`ferit`); Fakultet ekonomije i turizma Dr. Mijo Mirković, Pula (`fetpu`); Fakultet filozofije i religijskih znanosti (`ffrz`); Fakultet za odgojne i obrazovne znanosti, Pula (`foozpu`); Fakultet za forenzičke znanosti (`forenzika`); Fakultet turizma i ruralnog razvoja u Požegi (`ftrr`); Geodetski fakultet (`geof`); Građevinski fakultet (`grad`); Katolički bogoslovni fakultet u Đakovu (`kbfdj`); Katolički bogoslovni fakultet u Splitu (`kbfst`); Sveučilište Libertas (`libertas`); Fakultet primijenjene matematike i informatike (Osijek) (`mathos`); Medicinski fakultet u Rijeci (`medri`); Medicinski fakultet (`mef`); Medicinski fakultet u Splitu (`mefst`); Fakultet znanosti o moru (`more`); Muzička akademija (`muza`); Teološki fakultet Matija Vlačić Ilirik (`mvi`); Veleučilište PAR (`par`); Pomorski fakultet u Rijeci (`pfri`); Pomorski fakultet u Splitu (`pfst`); Prirodoslovno-matematički fakultet (`pmf`); Pravni fakultet Osijek (`pravos`); Pravni fakultet u Splitu (`pravst`); Tehnički fakultet u Rijeci (`riteh`); Veleučilište menadžmenta i sigurnosti Securus (Pula) (`securus`); Strojarski fakultet u Slavonskom Brodu (`sfsb`); Sveučilište obrane i sigurnosti "Dr. Franjo Tuđman" (`sois-ft`); Tehnički fakultet u Puli (`tfpu`); Tekstilno-tehnološki fakultet (`ttf`); Sveučilište u Dubrovniku (`unidu`); Veleučilište Marko Marulić u Kninu (`veleknin`); Veleučilište u Rijeci (`veleri`); Veleučilište kriminalistike i javne sigurnosti (`vkjs`); Veleučilište Ivanić-Grad (`vsig`); Veleučilište suvremenih informacijskih tehnologija (`vsite`); Veleučilište studija sigurnosti (`vss`); Veleučilište Velika Gorica (`vvg`); Zdravstveno veleučilište (`zvu`).
 
-Ništa: Biotehnicki odjel (UNISB) (`btho`); Filozofski fakultet u Puli (`ffpu`); Fakultet informatike u Puli (`fipu`); Samostalni sveučilišni studij Hotelijerstvo i gastronomija (`hig`); Muzička akademija u Puli (`mapu`); Medicinski fakultet u Puli (`mfpu`); Odjel društveno-humanističkih znanosti (UNISB) (`odhz`); RIT Croatia — Zagreb (`rit`); Tehnicki odjel (UNISB) (`teho`).
+Ništa: Biotehnički odjel (UNISB) (`btho`); Filozofski fakultet u Puli (`ffpu`); Fakultet informatike u Puli (`fipu`); Samostalni sveučilišni studij Hotelijerstvo i gastronomija (`hig`); Muzička akademija u Puli (`mapu`); Medicinski fakultet u Puli (`mfpu`); Odjel društveno-humanističkih znanosti (UNISB) (`odhz`); RIT Croatia — Zagreb (`rit`); Tehnički odjel (UNISB) (`teho`).
 
 ### Stranice koje čekaju potvrdu
 
@@ -298,8 +325,8 @@ Ništa: Biotehnicki odjel (UNISB) (`btho`); Filozofski fakultet u Puli (`ffpu`);
 - Filozofski fakultet u Rijeci, kalendar: <https://ffri.uniri.hr/studiranje/postojeci-studenti/nastava/>
 - Filozofski fakultet u Splitu, rokovi: <https://www.ffst.unist.hr/za_studente/studentska_sluzba>
 - Filozofski fakultet, kalendar: <https://www.ffzg.unizg.hr/hr/akademski-kalendar>
-- Fakultet gradevinarstva, arhitekture i geodezije u Splitu, rokovi: <https://gradst.unist.hr/ustroj-fakulteta/referada>
-- Fakultet gradevinarstva, arhitekture i geodezije u Splitu, kalendar: <https://gradst.unist.hr/ustroj-fakulteta/referada/kalendar-nastavne-djelatnosti>
+- Fakultet građevinarstva, arhitekture i geodezije u Splitu, rokovi: <https://gradst.unist.hr/ustroj-fakulteta/referada>
+- Fakultet građevinarstva, arhitekture i geodezije u Splitu, kalendar: <https://gradst.unist.hr/ustroj-fakulteta/referada/kalendar-nastavne-djelatnosti>
 - Fakultet hrvatskih studija, kalendar: <https://www.fhs.unizg.hr/studiji/akademski_kalendar>
 - Odjel za fiziku, Sveučilište u Osijeku, kalendar: <https://www.fizika.unios.hr/index.php/akademski-kalendar/>
 - Fakultet za fiziku u Rijeci, kalendar: <https://phy.uniri.hr/nastava/kalendar-nastave/>
@@ -320,7 +347,7 @@ Ništa: Biotehnicki odjel (UNISB) (`btho`); Filozofski fakultet u Puli (`ffpu`);
 - Geotehnički fakultet, kalendar: <https://www.gfv.unizg.hr/static/diplomski-studij-kalendar>
 - Građevinski fakultet u Rijeci, rokovi: <https://gradri.uniri.hr/student-info/zavrsni-diplomski-radovi/>
 - Građevinski fakultet u Rijeci, kalendar: <https://gradri.uniri.hr/student-info/kalendar-nastave/>
-- Gradevinski i arhitektonski fakultet Osijek, rokovi: <https://www.gfos.unios.hr/diplomski-radovi>
+- Građevinski i arhitektonski fakultet Osijek, rokovi: <https://www.gfos.unios.hr/diplomski-radovi>
 - Grafički fakultet, rokovi: <https://www.grf.unizg.hr/category/referada/>
 - Grafički fakultet, kalendar: <https://www.grf.unizg.hr/akademski-kalendar/>
 - Hrvatsko katoličko sveučilište, kalendar: <https://www.unicath.hr/aktivnosti-profesora>
@@ -334,7 +361,7 @@ Ništa: Biotehnicki odjel (UNISB) (`btho`); Filozofski fakultet u Puli (`ffpu`);
 - Odjel za kemiju, Sveučilište u Osijeku, kalendar: <https://www.kemija.unios.hr/odbor-za-zavrsne-i-diplomske-ispite/>
 - Odjel za kemiju, Sveučilište u Osijeku, kalendar: <https://www.kemija.unios.hr/sveucilisni-diplomski-studij-kemija-smjer-nastavnicki/>
 - Kineziološki fakultet, rokovi: <https://www.kif.unizg.hr/studiji/sveucilisni_studiji/diplomski_rad>
-- Kinezioloski fakultet Osijek, kalendar: <https://www.kifos.hr/studenti/nastavni-kalendar/>
+- Kineziološki fakultet Osijek, kalendar: <https://www.kifos.hr/studenti/nastavni-kalendar/>
 - Kineziološki fakultet u Splitu, kalendar: <https://web.kifst.unist.hr/studenti/kalendar-nastave/>
 - Kemijsko-tehnološki fakultet u Splitu, rokovi: <https://www.ktf.unist.hr/za-studente/referada_menu/datumi-obrana-zavr%C5%A1nih-i-diplomskih-radova>
 - Kemijsko-tehnološki fakultet u Splitu, rokovi: <https://www.ktf.unist.hr/za-studente/referada_menu/datumi-obrana-zavr%C5%A1nih-i-diplomskih-radova/9506-vizija-kemijsko-tehnolo%C5%A1kog-fakulteta>
@@ -344,13 +371,13 @@ Ništa: Biotehnicki odjel (UNISB) (`btho`); Filozofski fakultet u Puli (`ffpu`);
 - Medicinski fakultet Osijek, kalendar: <https://www.mefos.unios.hr/index.php/hr/studijski-programi/akademski-kalendar>
 - Međimursko veleučilište u Čakovcu, rokovi: <https://www.mev.hr/studenti/zavrsni-rad/>
 - Međimursko veleučilište u Čakovcu, kalendar: <https://www.mev.hr/studenti/kalendar-nastave/>
-- Sveucilisni odjel za strucne studije (Split), kalendar: <https://www.oss.unist.hr/odjel/kalendar-nastavne-aktivnosti>
+- Sveučilišni odjel za stručne studije (Split), kalendar: <https://www.oss.unist.hr/odjel/kalendar-nastavne-aktivnosti>
 - Fakultet zdravstvenih znanosti (Split), rokovi: <https://fzz.unist.hr/studiji-i-studenti/zavrsni-i-diplomski-rad/odluka-o-terminima-ispitnih-rokova-za-pristup-obrani-zavrsnih-i-diplomskih-radova-u-akademskoj-godini-2026-2027>
 - Fakultet zdravstvenih znanosti (Split), rokovi: <https://fzz.unist.hr/studiji-i-studenti/zavrsni-i-diplomski-rad>
 - Fakultet zdravstvenih znanosti (Split), kalendar: <https://fzz.unist.hr/nastavnici-i-nastava/organizacija-nastave/kalendar-nastave>
 - Fakultet zdravstvenih znanosti (Split), kalendar: <https://fzz.unist.hr/nastavnici-i-nastava/organizacija-nastave/kalendar-nastave/kalendar-nastavne-djelatnosti>
 - Prehrambeno-biotehnološki fakultet, kalendar: <https://www.pbf.unizg.hr/studiji/rasporedi/akademski-kalendar>
-- Prirodoslovno-matematicki fakultet u Splitu, kalendar: <https://www.pmfst.unist.hr/kalendar/>
+- Prirodoslovno-matematički fakultet u Splitu, kalendar: <https://www.pmfst.unist.hr/kalendar/>
 - Pravni fakultet, kalendar: <https://www.pravo.unizg.hr/fakultet/akademski-kalendar/>
 - Pravni fakultet u Rijeci, kalendar: <https://pravri.uniri.hr/studiji/>
 - Prehrambeno-tehnološki fakultet Osijek, rokovi: <https://www.ptfos.unios.hr/index.php/studenti/pravilnici-i-upute>
@@ -361,8 +388,8 @@ Ništa: Biotehnicki odjel (UNISB) (`btho`); Filozofski fakultet u Puli (`ffpu`);
 - Stomatološki fakultet, rokovi: <https://www.sfzg.unizg.hr/studiji/sveucilisni_integrirani_studij/diplomski_rad>
 - Stomatološki fakultet, rokovi: <https://www.sfzg.unizg.hr/studenti/referada/diplomski_rad>
 - Stomatološki fakultet, kalendar: <https://www.sfzg.unizg.hr/studenti/akademski_kalendar>
-- Metalurski fakultet, kalendar: <https://www.simet.unizg.hr/hr/nastava/sveucilisni-prijediplomski-metalurgija/kalendar-nastave-i-ispita-pds-metalurgija>
-- Metalurski fakultet, kalendar: <https://www.simet.unizg.hr/hr/nastava/sveucilisni-prijediplomski-sigurnost-zdravlje-na-radu-i-radni-okolis/kalendar-nastave-i>
+- Metalurški fakultet, kalendar: <https://www.simet.unizg.hr/hr/nastava/sveucilisni-prijediplomski-metalurgija/kalendar-nastave-i-ispita-pds-metalurgija>
+- Metalurški fakultet, kalendar: <https://www.simet.unizg.hr/hr/nastava/sveucilisni-prijediplomski-sigurnost-zdravlje-na-radu-i-radni-okolis/kalendar-nastave-i>
 - Fakultet šumarstva i drvne tehnologije, kalendar: <https://www.sumfak.unizg.hr/hr/studiji/studij-sumarstva/preddiplomski/akademski-kalendar/>
 - Fakultet šumarstva i drvne tehnologije, kalendar: <https://www.sumfak.unizg.hr/hr/studiji/studij-sumarstva/diplomski-smjer-uzgajanje-i-uredjivanje-suma-s-lovnim-gospodarenjem/akademski-kalendar/>
 - Tehničko veleučilište u Zagrebu, kalendar: <https://www.tvz.hr/akademski-kalendar/>
@@ -372,8 +399,8 @@ Ništa: Biotehnicki odjel (UNISB) (`btho`); Filozofski fakultet u Puli (`ffpu`);
 - Učiteljski fakultet u Rijeci, kalendar: <https://ufri.uniri.hr/studiranje/nastava/>
 - Učiteljski fakultet, kalendar: <https://www.ufzg.unizg.hr/savjetovaliste-za-studente/>
 - Učiteljski fakultet, kalendar: <https://www.ufzg.unizg.hr/studenti-s-invaliditetom/>
-- Umjetnicka akademija u Splitu, kalendar: <https://www.umas.unist.hr/Referada/Referada/Kalendar-rada-i-nastavnih-aktivnosti>
-- Umjetnicka akademija u Splitu, kalendar: <https://www.umas.unist.hr/Referada/Referada/Kalendar-rada-i-nastavnih-aktivnosti/Rasporedi-odrzavanja-nastave-2026-2027>
+- Umjetnička akademija u Splitu, kalendar: <https://www.umas.unist.hr/Referada/Referada/Kalendar-rada-i-nastavnih-aktivnosti>
+- Umjetnička akademija u Splitu, kalendar: <https://www.umas.unist.hr/Referada/Referada/Kalendar-rada-i-nastavnih-aktivnosti/Rasporedi-odrzavanja-nastave-2026-2027>
 - Sveučilište Sjever, kalendar: <https://www.unin.hr/kalendar-nastave/>
 - Sveučilište Sjever, kalendar: <https://www.unin.hr/kalendar-nastave-diplomski-studiji/>
 - Sveučilište u Zadru, kalendar: <https://www.unizd.hr/studiji-i-studenti/akademski-kalendar>

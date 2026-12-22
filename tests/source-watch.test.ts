@@ -1,18 +1,24 @@
 // @vitest-environment node
-import { readdirSync, readFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { deflateRawSync } from 'node:zlib';
+import { deflateRawSync, deflateSync } from 'node:zlib';
 import { parse } from 'yaml';
-import { describe, expect, it } from 'vitest';
+import { afterAll, describe, expect, it } from 'vitest';
 import {
-  carryConfirmed, compareSource, coverage, decide, isShareable, linkKind, mergePages, mergeProposals, newDocuments, pageKey,
+  carryConfirmed, compareSource, coverage, decide, groupId, isShareable, linkKind, mergeProposals, mergeResults, newDocuments, pageKey,
   proposalProblems, registryProblems, relevantDocuments, renderReport, reportAfterDecision, reportProblems, ruleImpact, safeLink, safeText,
 } from '../scripts/source-watch/core.mjs';
 import { findDates, mentionedYears, proposeDeadlines, sha256, targetYears } from '../scripts/source-watch/extract.mjs';
-import { classifyHttpStatus, createFetcher, isPublicHttpUrl, parseRobots, USER_AGENT } from '../scripts/source-watch/fetcher.mjs';
-import { buildBody, hasNews, publish, resultProblems } from '../scripts/source-watch/objavi.mjs';
+import { classifyHttpStatus, createFetcher, isPrivateAddress, isPublicHttpUrl, parseRobots, retryAfterMs, USER_AGENT } from '../scripts/source-watch/fetcher.mjs';
+import { gitIn, readBranch, BOT_EMAIL } from '../scripts/source-watch/grana.mjs';
+import { readHtml } from '../scripts/source-watch/html.mjs';
+import { buildBody, hasNews, publish, pushResult, resultProblems, weeklyResult } from '../scripts/source-watch/objavi.mjs';
+import { FILES, writeResult } from '../scripts/source-watch/files.mjs';
 import { runWatch } from '../scripts/source-watch/pregled.mjs';
 import { readDocument, zipMember } from '../scripts/source-watch/read.mjs';
+import { createReader } from '../scripts/source-watch/reader.mjs';
 import { findUpcomingDeadline, isDeadlineTrusted } from '../src/submission/deadline-registry';
 import type { AcademicDeadlineEntry } from '../src/submission/types';
 
@@ -125,6 +131,30 @@ describe('dohvat', () => {
     expect([rules.allows('/a.pdf'), rules.allows('/a.pdf?x')]).toEqual([false, true]);
   });
 
+  it('ime koje pokazuje na privatnu adresu se ne dohvaca; javno ime prolazi', async () => {
+    const calls: string[] = [];
+    const get = (address: string) => createFetcher({ sleep: async () => {}, resolveHost: async () => [{ address }], fetchImpl: async (url: string) => { calls.push(url); return new Response('x', { headers: { 'content-type': 'text/plain' } }); } }).get('https://a.example.hr/x');
+    expect(await get('10.1.2.3')).toMatchObject({ kind: 'nedostupno', reason: 'domaćin pokazuje na privatnu adresu' });
+    expect(calls).toEqual([]);
+    expect((await get('161.53.1.1')).kind).toBe('dohvaceno');
+    for (const ip of ['127.0.0.1', '169.254.169.254', '::1', '::ffff:10.0.0.1', 'fd00::1', '100.64.0.1']) expect(isPrivateAddress(ip), ip).toBe(true);
+    for (const url of ['http://a.example.hr./', 'http://a.example.hr:22/']) expect(isPublicHttpUrl(url), url).toBe(false);
+  });
+
+  it('429 i 5xx se ponavljaju nakon trazene pauze, a preduga pauza zatvara domacina', async () => {
+    const run = async (retryAfter: string) => {
+      const waits: number[] = [];
+      let n = 0;
+      const { get } = createFetcher({ sleep: async (ms: number) => { waits.push(ms); }, fetchImpl: async (url: string) => (url.endsWith('robots.txt') ? new Response('', { status: 404 }) : (n += 1) === 1 ? new Response('', { status: 429, headers: { 'retry-after': retryAfter } }) : new Response('x')) });
+      return { first: (await get('https://a.example.hr/1')).kind, second: await get('https://a.example.hr/2'), waits, n };
+    };
+    const short = await run('7');
+    expect(short.first).toBe('dohvaceno');
+    expect(short.waits).toContain(7000);
+    expect(await run('3600')).toMatchObject({ first: 'nedostupno', second: { reason: 'domaćin nedostupan' }, n: 1 });
+    expect(retryAfterMs('Tue, 22 Dec 2026 00:00:10 GMT', Date.parse('2026-12-22T00:00:00Z'))).toBe(10_000);
+  });
+
   it('istom domacinu ide jedan po jedan zahtjev, s razmakom', async () => {
     let active = 0;
     let peak = 0;
@@ -154,11 +184,34 @@ describe('prijedlozi rokova', () => {
     ['drugi korak', 'Prijava obrane i predaja diplomskog rada do 15. 2. 2027.'],
     ['dvije vrste rada', 'Predaja završnog rada i diplomskog rada do 15. 2. 2027.'],
     ['tudji datum u istom retku', 'Predaja diplomskog rada Početak nastave 1. 3. 2027.'],
+    ['nacrt', 'Rok za predaju prijedloga diplomskog rada je 15. 1. 2027.'],
+    ['prva verzija', 'Rok za predaju prve verzije diplomskog rada je 15. 1. 2027.'],
+    ['sazetak', 'Predaja sažetka diplomskog rada do 15. 1. 2027.'],
+    ['naslov', 'Predaja naslova diplomskog rada do 15. 1. 2027.'],
+    ['nepoznat dio rada', 'Predaja uvodnog poglavlja diplomskog rada do 15. 1. 2027.'],
+    ['otkazan rok', 'Otkazuje se rok za predaju diplomskog rada 15. 1. 2027.'],
+    ['ime iza datuma', 'Rok za predaju diplomskog rada je 15. 1. 2027. (Zdenko Izmišljenić)'],
+    ['rok jedne osobe', 'Rok za predaju diplomskog rada je 15. 1. 2027. za studenticu Dunju Izmišljenić'],
     ['osobni podaci', 'Predaja diplomskog rada do 15. 2. 2027., mentor prof. dr. sc. N. N.'],
   ])('%s ide na rucni pregled, ne u prijedlog', async (_name, sentence) => {
     const { proposals, reasons } = await propose(`<p>${sentence}</p>`);
     expect(proposals).toEqual([]);
     expect(reasons.length).toBeGreaterThan(0);
+  });
+
+  it('ime iz celije ni iz ostatka odlomka ne ulazi u citat ni u razlog', async () => {
+    const cell = await propose('<table><tr><th>Rok</th><th>Predaja diplomskog rada</th></tr><tr><td>1.</td><td>15. 1. 2027. Zdenko Izmišljenić</td></tr></table>');
+    expect(cell.proposals).toEqual([]);
+    expect(JSON.stringify(cell)).not.toMatch(/Zdenko|Izmi/);
+    const long = await propose('<p>Referada javlja da je rok za predaju diplomskog rada 15. 1. 2027. uz napomenu.</p>');
+    expect(long.proposals.map((p: { quote: string }) => p.quote)).toEqual(['rok za predaju diplomskog rada 15. 1. 2027.']);
+  });
+
+  it('uvjet uz rok ide u napomenu, i kad stoji u zasebnoj recenici', async () => {
+    const own = await propose('<p>Rok za predaju diplomskog rada je 15. 1. 2027. do 13 h.</p>');
+    expect(own.proposals[0].notes).toEqual(['uvjet u izvoru: do 13 h']);
+    const apart = await propose('<p>Rok za predaju diplomskog rada je 15. 1. 2027.</p><p>Diplomski rad se predaje isključivo na dan naveden u planu, do 13 h.</p><p>Završni rad se predaje do 9 h.</p>');
+    expect(apart.proposals[0].notes).toEqual(['uvjet u izvoru: isključivo na dan, do 13 h']);
   });
 
   it('termin obrane nije rok predaje; spojene celije i pogresna godina idu na rucni pregled', async () => {
@@ -221,9 +274,16 @@ describe('prijedlog ne ulazi u aplikaciju bez potvrde', () => {
     expect(lookup(done.registry)?.deadlineDate).toBe('2027-01-28');
     expect(lookup(done.registry, 'Bilo koji program')?.deadlineDate).toBe('2027-01-28');
     expect(lookup([{ ...done.registry[0], programId: 'Drugi' }], 'Bilo koji program')).toBeNull();
-    expect(decide({ file: file(), registry: [], confirmIds: ['fsb'] }).registry).toHaveLength(1);
     expect(() => decide({ file: file(), registry: [], confirmIds: [id, 'fsb-krivo'] })).toThrow('nepoznat prijedlog');
     expect(() => decide({ file: file(), registry: [], confirmIds: [id], rejectIds: [id] })).toThrow();
+  });
+
+  it('skupna oznaka vrijedi samo za prijedloge iz izvjestaja koji je vlasnik vidio', () => {
+    const seen = groupId('fsb', file().proposals);
+    expect(decide({ file: file(), registry: [], confirmIds: [seen] }).registry).toHaveLength(1);
+    const more = { ...file(), proposals: mergeProposals([found, { ...found, deadlineDate: '2027-05-13' }], { registry: [], rejectedIds: [] }) };
+    expect(() => decide({ file: more, registry: [], confirmIds: [seen] })).toThrow('prijedlozi su se promijenili');
+    expect(() => decide({ file: more, registry: [], confirmIds: ['fsb'] })).toThrow('nije dovoljna');
   });
 
   it('odbijen i vec upisan rok se vise ne predlaze', () => {
@@ -258,12 +318,25 @@ describe('poveznice i javni ispis', () => {
       { href: '/odluka-o-rokovima-obrane-diplomskih-radova-2026-27.pdf', text: 'Odluka o rokovima' },
       { href: 'https://drugi.example.com/odluka-o-rokovima-obrane-diplomskih-radova.pdf', text: 'Odluka' },
     ];
-    expect(relevantDocuments(links, 'https://f.example.hr/', ['f.example.hr'])).toEqual([{ url: 'https://f.example.hr/odluka-o-rokovima-obrane-diplomskih-radova-2026-27.pdf', kind: 'rokovi', years: [2026] }]);
+    expect(relevantDocuments(links, 'https://f.example.hr/', ['f.example.hr'])).toEqual([{ url: 'https://f.example.hr/odluka-o-rokovima-obrane-diplomskih-radova-2026-27.pdf', kind: 'rokovi', years: [2026], named: [] }]);
     expect(isShareable('', 'https://f.example.hr/dogadanja/obrana-diplomskog-rada-izmisljena-osobic/')).toBe(false);
   });
 
+  it('jedna godina u nazivu je kandidat, a rokovi se pri prvom vidjenju javljaju', () => {
+    const docs = (href: string) => relevantDocuments([{ href, text: 'Rokovi za završni rad' }], 'https://f.example.hr/2026/10/', ['f.example.hr']);
+    const why = (href: string, known: string[] | null = []) => newDocuments(docs(href), known, [2026]).map((d: { why: string }) => d.why);
+    expect(why('/2026/10/ZR_2027_-_uputa_o_rokovima.pdf')).toEqual([expect.stringContaining('u nazivu ima godinu')]);
+    expect(why('/2026/10/ZR_2024_-_uputa_o_rokovima.pdf')).toEqual([]);
+    // Kratki oblik godine: stari se ne javlja kao nov, a nova godina se prepoznaje.
+    expect(why('/a/Odluka_o_rokovima_obrane_21_22.pdf', null)).toEqual([]);
+    expect(why('/a/Odluka_o_rokovima_za_26-27.pdf', null)).toEqual(['nosi novu akademsku godinu']);
+    expect(relevantDocuments([{ href: '/a/Izjava-studenta-zavrsni-rad.docx', text: 'Izjava studenta' }], 'https://f.example.hr/', ['f.example.hr'])).toHaveLength(1);
+    expect(why('/2026/10/uputa_o_rokovima.pdf', null)).toEqual(['prvi put viđen dokument o rokovima']);
+    expect(why('/2026/10/uputa_o_rokovima.pdf', ['https://f.example.hr/2026/10/uputa_o_rokovima.pdf'])).toEqual([]);
+  });
+
   it('novi su dokument trazene godine i nova poveznica, stari poznati nije', () => {
-    const doc = (url: string, years: number[]) => ({ url, kind: 'rokovi', years });
+    const doc = (url: string, years: number[]) => ({ url, kind: 'kalendar', years });
     const docs = [doc('a', [2026]), doc('b', []), doc('c', []), doc('d', [2024])];
     expect(newDocuments(docs, ['b'], [2026]).map((d: { url: string }) => d.url)).toEqual(['a', 'c']);
     expect(newDocuments(docs, null, [2026]).map((d: { url: string }) => d.url)).toEqual(['a']);
@@ -278,11 +351,9 @@ describe('poveznice i javni ispis', () => {
     expect(safeLink('javascript:alert(1)')).toMatch(/^`/);
   });
 
-  it('ista stranica pod vise adresa ima jedan kljuc, a oznaka vlasnika pobjedjuje kandidata', () => {
+  it('ista stranica pod vise adresa ima jedan kljuc, a odbacena se ne broji u pokrivenost', () => {
     expect(pageKey('http://www.f.example.hr/a/?page=3&@=')).toBe(pageKey('https://f.example.hr/a'));
     const page = (status: string) => ({ f: { homepage: null, pages: [{ url: 'u', kind: 'rokovi', status }] } });
-    expect(mergePages(page('kandidat'), page('odbaceno')).f.pages[0].status).toBe('odbaceno');
-    expect(mergePages(page('potvrdjeno'), page('kandidat')).f.pages[0].status).toBe('potvrdjeno');
     expect(coverage(page('odbaceno'), new Set())).toMatchObject({ rokovi: [], nista: ['f'] });
   });
 
@@ -305,6 +376,26 @@ describe('poveznice i javni ispis', () => {
     expect(zipMember(zip([old, old]), 'Upute zavrsnog.doc')).toBeNull();
     expect(zipMember(zip([old]), 'Drugo.doc')).toBeNull();
   });
+});
+
+describe('teski dokumenti', () => {
+  it('PDF koji se raspakira u gigabajte prekida se, a sljedeci dokument se i dalje cita', async () => {
+    const stream = deflateSync(Buffer.alloc(600 * 1024 * 1024));
+    const head = Buffer.from(`%PDF-1.4\n1 0 obj<</Type/Catalog/Pages 2 0 R>>endobj\n2 0 obj<</Type/Pages/Count 1/Kids[3 0 R]>>endobj\n3 0 obj<</Type/Page/Parent 2 0 R/MediaBox[0 0 9 9]/Contents 4 0 R>>endobj\n4 0 obj<</Filter/FlateDecode/Length ${stream.length}>>stream\n`);
+    const bytes = new Uint8Array(Buffer.concat([head, stream, Buffer.from('\nendstream endobj\ntrailer<</Root 1 0 R>>\n%%EOF')]));
+    const reader = createReader({ timeoutMs: 3000, maxGrowthMb: 300 });
+    try {
+      expect(await reader.read({ input: { url: 'https://f.example.hr/a.pdf', bytes } })).toEqual({ value: null, reason: expect.stringContaining('vremenu ili memoriji') });
+      const next = await reader.read({ input: { url: 'https://f.example.hr/', contentType: 'text/html', bytes: enc(html('<p>Tekst</p>')) } });
+      expect(next.value.text).toBe('Tekst');
+    } finally { await reader.close(); }
+  }, 30_000);
+
+  it('HTML citac raste linearno na nezatvorenim i nesparenim oznakama', () => {
+    const time = (text: string) => { const t = performance.now(); readHtml(text); return performance.now() - t; };
+    // Kvadratni rast na ovim duljinama traje vise sekundi (izmjereno prije popravka).
+    for (const text of ['<p>x'.repeat(200_000), `${'<b>'.repeat(200_000)}${'</i>'.repeat(200_000)}`, '<a =">'.repeat(100_000), '<table><tr><td>x</table>'.repeat(50_000)]) expect(time(text), text.slice(0, 12)).toBeLessThan(2500);
+  }, 60_000);
 });
 
 describe('cijeli krug bez mreze', () => {
@@ -348,9 +439,132 @@ describe('cijeli krug bez mreze', () => {
     expect((await again({ status: 404 })).file.proposals).toEqual([]);
   });
 
+  it('nespojeni prijedlog prezivi pad stranice i zadrzava oznaku, a prihvaceno stanje ostaje masterovo', async () => {
+    const first = await run(fakeWeb(routes).get);
+    const known = { pages: first.pages, state: first.state, accepted: empty, previous: first.file };
+    const down = await run(fakeWeb({ ...routes, [HOME]: netError(), [PAGE]: netError() }).get, known);
+    expect(down.file.proposals).toEqual(first.file.proposals);
+    expect(down.documents).toEqual(first.documents);
+    // Stranica vise nije na popisu, a pocetna je pala: izvor nije procitan, pa prijedlog ceka dalje.
+    const lost = await run(fakeWeb({ ...routes, [HOME]: netError() }).get, { ...known, pages });
+    expect(lost.file.proposals).toEqual(first.file.proposals);
+  });
+
+  it('dokument o rokovima koji je i u registru izvora cita se; sken ide na rucni pregled', async () => {
+    const scan = 'https://f.example.hr/odluka-o-rokovima-obrane-zavrsnih-radova-2026-27.pdf';
+    const result = await run(fakeWeb({ ...routes, [PAGE]: { body: html(`<a href="${scan}">Odluka</a>`, 'Rokovi obrane') }, [scan]: { body: pdf(['']) as Uint8Array } }).get, { sources: [{ ...sources[0], url: scan }] });
+    expect(result.documents.map((d: { url: string }) => d.url)).toEqual([scan]);
+    expect(result.file.manual).toContainEqual({ facultyId: 'ftest', url: scan, reasons: ['skenirani dokument bez teksta'] });
+  });
+
+  it('dokument koji se ne moze obraditi ide na rucni pregled, a krug se nastavlja', async () => {
+    const reader = createReader();
+    const heavy = { ...reader, read: (job: { input: { url: string } }) => (job.input.url.endsWith('.pdf') ? Promise.resolve({ value: null, reason: 'prespor' }) : reader.read(job)) };
+    const result = await run(fakeWeb({ ...routes, [DOWN]: { body: pdf(['x']) as Uint8Array } }).get, { reader: heavy });
+    expect(result.summary.sources).toMatchObject({ promijenjeno: 0, nedostupno: 1 });
+    expect(result.file.manual.map((m: { reasons: string[] }) => m.reasons)).toEqual([['prespor'], ['prespor']]);
+    expect(result.file.proposals).toHaveLength(1);
+  });
+
   it('uklonjen izvor navodi pravila i profile', async () => {
     const result = await run(fakeWeb({ ...routes, [DOWN]: { status: 404 } }).get);
     expect(result.sources[0]).toMatchObject({ status: 'nestalo', rules: [{ profileId: 'p', ruleId: 'r' }] });
+  });
+});
+
+describe('grana pregleda', () => {
+  const dirs: string[] = [];
+  afterAll(() => { for (const dir of dirs) rmSync(dir, { recursive: true, force: true }); });
+  const PAGE = 'https://f.example.hr/rokovi';
+  const proposal = mergeProposals([{ facultyId: 'fsb', workType: 'diplomski', academicYear: '2026/2027', deadlineDate: '2027-01-28', quote: 'Predaja diplomskog rada | 28. 1. 2027.', locator: 'tablica 1', sourceUrl: PAGE, sourceSha256: sha256('x'), fetchedAt: TODAY, notes: [] }], { registry: [], rejectedIds: [] })[0];
+  type View = ReturnType<typeof mergeResults>;
+  const view = (over: Record<string, unknown> = {}) => ({
+    pages: { version: 1, faculties: { fsb: { homepage: null as string | null, pages: [{ url: PAGE, kind: 'rokovi', status: 'potvrdjeno', foundOn: null }] } } },
+    state: { checkedAt: '2026-12-01', sources: {}, pages: {}, documents: {} }, file: { schemaVersion: 1, checkedAt: '2026-12-01', proposals: [], manual: [], rejectedIds: [] }, registry: [],
+    report: '# x\n\nPrijedlozi rokova: 0.\n\n## 1. Prijedlozi rokova predaje (čekaju tvoju potvrdu)\n\nNema.\n\n## 2. Promijenjeni\n', ...over,
+  }) as unknown as View;
+  const withProposal = () => view({ state: { checkedAt: TODAY, sources: {}, pages: {}, documents: {} }, file: { schemaVersion: 1, checkedAt: TODAY, proposals: [proposal], manual: [], rejectedIds: [] } });
+
+  /** Pravi git: udaljeni repo, master s polaznim datotekama i radna kopija posla. */
+  function repo() {
+    const dir = mkdtempSync(join(tmpdir(), 'grana-'));
+    dirs.push(dir);
+    const env = (email: string) => ({ ...process.env, GIT_AUTHOR_NAME: 't', GIT_AUTHOR_EMAIL: email, GIT_COMMITTER_NAME: 't', GIT_COMMITTER_EMAIL: email, GIT_CONFIG_GLOBAL: '/dev/null' });
+    const sh = (cwd: string, email: string, ...args: string[]) => execFileSync('git', args, { cwd, env: env(email), encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
+    const [origin, work, owner] = ['origin.git', 'work', 'owner'].map((n) => join(dir, n));
+    sh(dir, 'o@example.com', 'init', '-q', '--bare', '-b', 'master', origin);
+    sh(dir, 'o@example.com', 'clone', '-q', origin, owner);
+    sh(owner, 'o@example.com', 'checkout', '-q', '-b', 'master');
+    const commit = (change: () => void, branch: string, email = 'o@example.com') => { change(); sh(owner, email, 'add', '.'); sh(owner, email, 'commit', '-q', '-m', 'x'); sh(owner, email, 'push', '-q', 'origin', `HEAD:${branch}`); };
+    commit(() => writeResult(owner, view()), 'master');
+    sh(dir, 'o@example.com', 'clone', '-q', origin, work);
+    const git = gitIn(work);
+    Object.assign(process.env, { GIT_AUTHOR_NAME: 'bot', GIT_AUTHOR_EMAIL: BOT_EMAIL, GIT_COMMITTER_NAME: 'bot', GIT_COMMITTER_EMAIL: BOT_EMAIL });
+    const onBranch = (change: () => void) => { sh(owner, 'o@example.com', 'fetch', '-q'); sh(owner, 'o@example.com', 'checkout', '-q', '-B', 'rad', 'origin/bot/godisnji-pregled'); commit(change, 'bot/godisnji-pregled'); };
+    const onMaster = (change: () => void) => { sh(owner, 'o@example.com', 'checkout', '-q', 'master'); commit(change, 'master'); sh(work, 'o@example.com', 'pull', '-q'); };
+    const edit = (path: string, from: string, to: string) => { const text = readFileSync(join(owner, path), 'utf8'); expect(text).toContain(from); writeFileSync(join(owner, path), text.replace(from, to)); };
+    return { git, work, owner, onBranch, onMaster, edit, publishFirst: () => pushResult({ git, compute: () => withProposal() }) };
+  }
+
+  it('nema grane nije isto sto i grana koja se ne moze procitati', () => {
+    const { git } = repo();
+    expect(readBranch(git).tip).toBeNull();
+    git.run(['remote', 'set-url', 'origin', '/nema/takvog/repoa']);
+    expect(() => readBranch(git)).toThrow('git ls-remote');
+  });
+
+  it('rucne izmjene stranica na grani i novije stanje mastera prezive novi krug', () => {
+    const r = repo();
+    r.publishFirst();
+    const start = readBranch(r.git).view;
+    r.onBranch(() => { r.edit(FILES.pages, '"homepage": null', '"homepage": "https://novi.example.hr/"'); r.edit(FILES.pages, 'potvrdjeno', 'odbaceno'); });
+    r.onMaster(() => writeResult(r.owner, { state: { checkedAt: '2026-12-02', sources: { s1: { status: 'isto', sha: 'novi' } }, pages: {}, documents: {} } } as never));
+    // Krug je poceo prije obiju izmjena i nosi svoj nalaz.
+    const found = { ...start, state: { ...start.state, checkedAt: '2026-12-23', documents: { d: { etag: null } } }, registry: [] };
+    const { result } = pushResult({ git: r.git, compute: weeklyResult({ start, found, names: {} }) });
+    const after = readBranch(r.git).view;
+    expect(after.pages.faculties.fsb).toMatchObject({ homepage: 'https://novi.example.hr/', pages: [{ status: 'odbaceno' }] });
+    expect(after.state).toMatchObject({ sources: { s1: { sha: 'novi' } }, documents: { d: {} } });
+    expect(result.file.proposals).toHaveLength(1);
+  });
+
+  it('rucno promijenjena druga datoteka na grani zaustavlja posao i imenuje je', () => {
+    const r = repo();
+    r.publishFirst();
+    r.onBranch(() => { mkdirSync(join(r.owner, 'docs')); writeFileSync(join(r.owner, 'docs/moje.md'), 'x'); });
+    expect(() => readBranch(r.git)).toThrow('docs/moje.md');
+    const other = repo();
+    other.publishFirst();
+    other.onBranch(() => other.edit(FILES.report, '# x', '# moja biljeska'));
+    expect(() => readBranch(other.git)).toThrow(FILES.report);
+  });
+
+  it('odluka donesena dok krug traje ne nestaje: odbijeno guranje racuna se ponovno', () => {
+    const r = repo();
+    r.publishFirst();
+    const start = readBranch(r.git).view;
+    const weekly = weeklyResult({ start, found: { ...start, state: { ...start.state, checkedAt: '2026-12-23' }, registry: [] }, names: {} });
+    let runs = 0;
+    const { result } = pushResult({ git: r.git, compute: (current: View) => {
+      runs += 1;
+      // Utrka: potvrda stigne na granu tocno izmedju citanja grane i guranja.
+      if (runs === 1) pushResult({ git: gitIn(r.work), compute: (now: View) => ({ ...now, ...decide({ file: now.file, registry: now.registry, confirmIds: [proposal.id] }) }) });
+      return weekly(current);
+    } });
+    expect(runs).toBe(2);
+    expect(result.registry).toMatchObject([{ facultyId: 'fsb', deadlineDate: '2027-01-28', confirmed: true }]);
+    expect(result.file.proposals).toEqual([]);
+    expect(readBranch(r.git).view.registry).toHaveLength(1);
+  });
+
+  it('krug ne moze donijeti rok, a suprotne odluke o istoj stranici traze covjeka', () => {
+    const entry = decide({ file: withProposal().file, registry: [], confirmIds: [proposal.id] }).registry;
+    expect(() => weeklyResult({ start: view(), found: view({ registry: entry }), names: {} })).toThrow('nije došao iz koraka odluke');
+    const status = (value: string) => { const v = view(); v.pages.faculties.fsb.pages[0].status = value; return v; };
+    expect(() => mergeResults(status('kandidat'), status('potvrdjeno'), status('odbaceno'))).toThrow('različito mijenjaju');
+    expect(mergeResults(status('potvrdjeno'), status('potvrdjeno'), status('odbaceno')).pages.faculties.fsb.pages[0].status).toBe('odbaceno');
+    // Rok koji je vlasnik u meduvremenu maknuo s mastera ne vraca se s grane.
+    expect(mergeResults(view({ registry: entry }), view(), view({ registry: entry })).registry).toEqual([]);
   });
 });
 
@@ -370,6 +584,10 @@ describe('objava', () => {
     expect(await publish({ api: reuse.api, repo, body: 'b' })).toEqual({ kind: 'issue', number: 3 });
     expect(await publish({ api: api({ ...denied, 'GET /issues': { status: 200, data: [] } }).api, repo, body: 'b' })).toEqual({ kind: 'issue', number: 4 });
     await expect(publish({ api: api({ 'GET /pulls': { status: 200, data: [] }, 'POST /pulls': { status: 500 } }).api, repo, body: 'b' })).rejects.toThrow('HTTP 500');
+    // Dva posla istodobno: drugi dobije 422, nadje PR prvoga i azurira njega umjesto da otvori issue.
+    let listed = 0;
+    const race = await publish({ repo, body: 'b', api: async (method: string, path: string) => (method === 'GET' ? { status: 200, data: (listed += 1) === 1 ? [] : [{ number: 8 }] } : method === 'POST' && path.endsWith('/pulls') ? { status: 422, data: null } : { status: 200, data: { number: 8 } }) });
+    expect(race).toEqual({ kind: 'pr', number: 8 });
     expect([...open.calls, ...reuse.calls].some((c) => c.includes('merge'))).toBe(false);
   });
 
@@ -380,20 +598,27 @@ describe('objava', () => {
     expect(body.length).toBeLessThan(65_536);
     expect(body).toContain('\nNeto redaka: +1/-0\nNove ovisnosti: nema\n');
     expect(resultProblems({ file, registry: [], masterRegistry: [], report: '# x' })).toEqual([]);
+    const nasty = { ...mergeProposals([{ facultyId: 'fsb', workType: 'diplomski', academicYear: '2026/2027', deadlineDate: '2027-01-28', quote: 'q', locator: 'tablica 1', sourceUrl: 'https://a.hr/', sourceSha256: sha256('x'), fetchedAt: TODAY, notes: [] }], { registry: [], rejectedIds: [] })[0], notes: ['[klik](https://zlo.example) @netko'] };
+    expect(resultProblems({ file: { ...file, proposals: [{ ...nasty, locator: 't @netko <img src=x>' }] }, registry: [], masterRegistry: [], report: '# x' })).toEqual([expect.stringContaining('lokator')]);
+    const shown = buildBody({ file: { ...file, proposals: [nasty] }, report: '', names: {}, lines: [], repo, confirmed: 0 });
+    expect(shown).toContain('pazi: `[klik](https://zlo.example) @netko`');
+    expect(() => buildBody({ file, report: '\n## 2. A\n@netko\n## 3. B', names: {}, lines: [], repo, confirmed: 0 })).toThrow('opis PR-a');
     expect(resultProblems({ file: null, registry: [{ confirmed: false }], masterRegistry: [], report: '@netko' })).toHaveLength(3);
   });
 
   it('workflow: citanje weba nema pravo pisanja, pisanje nema npm, ulazi idu samo kroz env', () => {
     const raw = readFileSync(join(ROOT, '.github/workflows/source-watch.yml'), 'utf8');
     const doc = parse(raw) as { permissions: object; jobs: Record<string, { if?: string; permissions: Record<string, string>; steps: { run?: string; uses?: string }[] }> };
-    const { pregled, objava } = doc.jobs;
+    const { pregled, objava, odluka } = doc.jobs;
     expect(doc.permissions).toEqual({});
     expect(pregled.permissions).toEqual({ contents: 'read' });
-    expect(pregled.if).toContain('github.repository_owner');
+    expect(odluka.if).toContain('github.triggering_actor == github.repository_owner');
+    // GitHub u redu za istu grupu cuva samo jedan posao, pa odluka ne smije cekati ni u kojoj.
+    expect([Object.hasOwn(doc, 'concurrency'), Object.hasOwn(odluka, 'concurrency'), Object.hasOwn(pregled, 'concurrency')]).toEqual([false, false, true]);
     const runs = (job: typeof pregled) => job.steps.map((s) => s.run ?? '').join('\n');
-    expect(runs(objava)).not.toMatch(/npm|curl|pregled\.mjs/);
-    expect(`${runs(pregled)}${runs(objava)}`).not.toMatch(/\$\{\{|merge\b(?!-base)/);
-    for (const step of [...pregled.steps, ...objava.steps]) if (step.uses) expect(step.uses).toMatch(/@[0-9a-f]{40}$/);
+    expect(`${runs(objava)}${runs(odluka)}`).not.toMatch(/npm|curl|pregled\.mjs/);
+    expect(`${runs(pregled)}${runs(objava)}${runs(odluka)}`).not.toMatch(/\$\{\{|merge\b(?!-base)/);
+    for (const step of [...pregled.steps, ...objava.steps, ...odluka.steps]) if (step.uses) expect(step.uses).toMatch(/@[0-9a-f]{40}$/);
     // Posao s pravom pisanja nema npm pakete, pa njegov lanac uvoza smije biti samo node: i vlastite datoteke.
     const seen = new Set<string>();
     const walk = (path: string) => {

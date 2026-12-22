@@ -2,7 +2,7 @@
  * Ciste odluke godisnjeg pregleda: usporedba izvora, izbor poveznica, prijedlozi, potvrda, pokrivenost.
  * Bez mreze i diska; pokrece ih `pregled.mjs`, a pokriva `tests/source-watch.test.ts`.
  */
-import { looksPersonal, mentionedYears, quoteForm, sha256 } from './extract.mjs';
+import { looksPersonal, mentionedYears, namedYears, namesPerson, quoteForm, sha256, shortYears } from './extract.mjs';
 import { fold, mightNamePerson, squash } from './text.mjs';
 
 export const PROPOSALS_VERSION = 1;
@@ -81,18 +81,26 @@ export function relevantDocuments(links, baseUrl, hosts) {
     if (!/^https?:$/.test(url.protocol) || !belongsTo(url.hostname, hosts)) continue;
     const kind = FILE_RE.test(url.pathname) || /download|fileticket|get_file/i.test(url.href) ? linkKind(link.text, url.href) : null;
     if (!kind || !isShareable(link.text, url.href) || out.has(url.href)) continue;
-    out.set(url.href, { url: url.href, kind, years: mentionedYears(`${link.text} ${decoded(url.href)}`) });
+    out.set(url.href, { url: url.href, kind, years: [...new Set([...mentionedYears(`${link.text} ${decoded(url.href)}`), ...shortYears(decoded(url.href))])], named: namedYears(decoded(url.href), link.text) });
   }
   return [...out.values()];
 }
 
-/** Novo = nosi trazenu akademsku godinu ili ga na toj stranici nije bilo pri zadnjem prihvacenom pregledu. */
-export function newDocuments(documents, knownUrls, years) {
+/**
+ * Novo = nosi trazenu akademsku godinu, nosi jednu godinu koja joj moze pripadati (`DR_2027`), ili ga pri
+ * zadnjem prihvacenom pregledu nije bilo. `knownUrls` null = stranica se vidi prvi put: tada se od
+ * dokumenata bez godine javljaju samo rokovi. `tracked` su dokumenti koje pregled vec cita iz kruga u krug.
+ */
+export function newDocuments(documents, knownUrls, years, tracked = []) {
   return documents.flatMap((doc) => {
-    const named = doc.years.filter((y) => years.includes(y));
-    if (named.length) return [{ ...doc, why: 'nosi novu akademsku godinu' }];
-    if (doc.years.length || !knownUrls || knownUrls.includes(doc.url)) return [];
-    return [{ ...doc, why: 'nova poveznica od zadnjeg pregleda' }];
+    if (doc.years.some((y) => years.includes(y))) return [{ ...doc, why: 'nosi novu akademsku godinu' }];
+    if (doc.years.length) return [];
+    const named = doc.named ?? [];
+    if (doc.kind !== 'upute' && named.some((y) => years.includes(y) || years.includes(y - 1))) return [{ ...doc, why: 'u nazivu ima godinu koja može pripadati novoj akademskoj godini' }];
+    if (named.length && Math.max(...named) < Math.min(...years)) return [];
+    if (tracked.includes(doc.url)) return [{ ...doc, why: 'praćen od ranijeg pregleda' }];
+    if (!knownUrls) return doc.kind === 'rokovi' ? [{ ...doc, why: 'prvi put viđen dokument o rokovima' }] : [];
+    return knownUrls.includes(doc.url) ? [] : [{ ...doc, why: 'nova poveznica od zadnjeg pregleda' }];
   });
 }
 
@@ -154,16 +162,19 @@ function proposalId(p) {
  * Jedan prijedlog po fakultetu, vrsti rada i datumu. Vec upisani i vec odbijeni se ne vracaju, a
  * drugi datum uz vec upisane rokove iste godine nosi napomenu.
  */
-export function mergeProposals(found, { registry, rejectedIds }) {
+export function mergeProposals(found, { registry, rejectedIds, previous = [] }) {
   const out = new Map();
-  for (const p of found) {
+  // Isti rok s dva izvora zadrzava izvor iz proslog izvjestaja, da oznaka koju je vlasnik vidio i dalje vrijedi.
+  const before = new Set(previous.map((p) => p.id));
+  const ordered = [...found].sort((a, b) => Number(before.has(proposalId(b))) - Number(before.has(proposalId(a))));
+  for (const p of ordered) {
     const same = registry.filter((e) => e.facultyId === p.facultyId && e.workType === p.workType);
     if (same.some((e) => e.deadlineDate === p.deadlineDate)) continue;
     const id = proposalId(p);
     const key = `${p.facultyId}|${p.workType}|${p.deadlineDate}`;
     if (rejectedIds.includes(id) || out.has(key)) continue;
     const notes = [...p.notes];
-    if (same.some((e) => e.academicYear === p.academicYear)) notes.push('registar za istu godinu već ima druge datume');
+    if (same.some((e) => e.academicYear === p.academicYear) && !notes.includes(OTHER_DATES)) notes.push(OTHER_DATES);
     out.set(key, {
       id, facultyId: p.facultyId, programId: null, workType: p.workType, academicYear: p.academicYear,
       deadlineDate: p.deadlineDate, quote: p.quote, locator: p.locator, sourceUrl: p.sourceUrl,
@@ -173,6 +184,7 @@ export function mergeProposals(found, { registry, rejectedIds }) {
   return [...out.values()].sort((a, b) => a.id.localeCompare(b.id));
 }
 
+const OTHER_DATES = 'registar za istu godinu već ima druge datume';
 const PROPOSAL_KEYS = ['id', 'facultyId', 'programId', 'workType', 'academicYear', 'deadlineDate', 'quote', 'locator', 'sourceUrl', 'sourceSha256', 'fetchedAt', 'confirmed', 'notes'];
 
 /** Prijedlog nikad ne nosi potvrdu ni `verification`: aplikacija bi ga inace smjela prikazati. */
@@ -189,10 +201,19 @@ export function proposalProblems(file) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(p?.deadlineDate ?? '')) problems.push(`${id}: datum nije ISO`);
     if (!p?.quote || !p?.locator || !/^[a-f0-9]{64}$/.test(p?.sourceSha256 ?? '')) problems.push(`${id}: nedostaje citat, lokator ili sažetak izvora`);
     if (!/^https?:\/\//.test(p?.sourceUrl ?? '')) problems.push(`${id}: izvor nije http(s) adresa`);
-    if (looksPersonal(p?.quote ?? '')) problems.push(`${id}: citat možda sadrži osobne podatke`);
+    if (!/^(?:odlomak|stranica|tablica) \d+(?:, redak \d+(?:, stupac \d+)?)?$/.test(p?.locator ?? '')) problems.push(`${id}: lokator nema očekivani oblik`);
+    if (!/^[a-z0-9-]{2,80}$/.test(id)) problems.push('oznaka prijedloga nema očekivani oblik');
+    if (!Array.isArray(p?.notes) || p.notes.some((n) => typeof n !== 'string' || n.length > 300)) problems.push(`${id}: napomene nemaju očekivani oblik`);
+    if (namesPerson(p?.quote ?? '')) problems.push(`${id}: citat možda sadrži osobne podatke`);
   }
   if (new Set(file.proposals.map((p) => p.id)).size !== file.proposals.length) problems.push('ponovljen id prijedloga');
   return problems;
+}
+
+/** Oznaka za sve prijedloge jednog fakulteta; mijenja se cim se promijeni ijedan od njih. */
+export function groupId(facultyId, proposals) {
+  const own = proposals.filter((p) => p.facultyId === facultyId).map((p) => [p.id, p.quote, p.notes]);
+  return `${facultyId}-svi-${sha256(JSON.stringify(own.sort())).slice(0, 8)}`;
 }
 
 /**
@@ -203,8 +224,13 @@ export function decide({ file, registry, confirmIds = [], rejectIds = [], progra
   const problems = proposalProblems(file);
   if (problems.length) throw new Error(problems.join('; '));
   if (!confirmIds.length && !rejectIds.length) throw new Error('nije naveden nijedan prijedlog');
-  // Sama oznaka fakulteta znaci sve njegove prijedloge.
-  const expand = (ids) => ids.flatMap((id) => { const own = file.proposals.filter((p) => p.facultyId === id).map((p) => p.id); return own.length ? own : [id]; });
+  // Skupna oznaka vrijedi samo za tocno onaj skup prijedloga koji je pisao u izvjestaju.
+  const groups = new Map([...new Set(file.proposals.map((p) => p.facultyId))].map((f) => [groupId(f, file.proposals), file.proposals.filter((p) => p.facultyId === f).map((p) => p.id)]));
+  const expand = (ids) => ids.flatMap((id) => {
+    if (file.proposals.some((p) => p.facultyId === id)) throw new Error(`oznaka fakulteta "${id}" nije dovoljna; upiši skupnu oznaku iz izvještaja (${id}-svi-...)`);
+    if (/-svi-[a-f0-9]{8}$/.test(id) && !groups.has(id)) throw new Error(`prijedlozi su se promijenili od izvještaja koji si vidio: ${id}`);
+    return groups.get(id) ?? [id];
+  });
   confirmIds = expand(confirmIds);
   rejectIds = expand(rejectIds);
   const byId = new Map(file.proposals.map((p) => [p.id, p]));
@@ -215,7 +241,7 @@ export function decide({ file, registry, confirmIds = [], rejectIds = [], progra
     const p = byId.get(id);
     return {
       facultyId: p.facultyId, programId, workType: p.workType, academicYear: p.academicYear, deadlineDate: p.deadlineDate,
-      source: `"${p.quote}" (${p.locator}); ${p.sourceUrl}`, fetchedAt: p.fetchedAt, confirmed: true,
+      source: [`"${p.quote}" (${p.locator})`, ...p.notes.filter((n) => n.startsWith('uvjet u izvoru:')), p.sourceUrl].join('; '), fetchedAt: p.fetchedAt, confirmed: true,
     };
   });
   const decided = new Set([...confirmIds, ...rejectIds]);
@@ -249,13 +275,65 @@ export function registryProblems(before, after) {
   return after.slice(before.length).flatMap((e) => (e?.confirmed === true && Object.keys(e).every((k) => ENTRY_KEYS.includes(k)) && /^\d{4}-\d{2}-\d{2}$/.test(e.deadlineDate) ? [] : ['novi rok nije potvrđen ili nema očekivani oblik']));
 }
 
-/** Vlasnikova oznaka stranice (`potvrdjeno`, `odbaceno`) pobjedjuje kandidata s bilo koje strane. */
-export function mergePages(faculties, other = {}) {
-  return Object.fromEntries(Object.entries(faculties).map(([id, entry]) => {
-    const pages = new Map(entry.pages.map((p) => [p.url, p]));
-    for (const p of other[id]?.pages ?? []) if (!pages.has(p.url) || pages.get(p.url).status === 'kandidat') pages.set(p.url, p);
-    return [id, { ...entry, pages: [...pages.values()] }];
-  }));
+// --- Spajanje masterova stanja, grane pregleda i novog rezultata ----------------------------------
+
+const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+
+/** Trostrano spajanje mape po kljucevima; `resolve` odlucuje samo kad su obje strane promijenile isti kljuc. */
+function merge3(base, ours, theirs, resolve) {
+  const out = {};
+  for (const key of new Set([...Object.keys(ours), ...Object.keys(theirs)])) {
+    const [b, o, t] = [base[key], ours[key], theirs[key]];
+    const value = same(o, t) || same(b, t) ? o : same(b, o) ? t : resolve(key, b, o, t);
+    if (value !== undefined) out[key] = value;
+  }
+  return out;
+}
+
+/** Vlasnikove oznake i adrese s obje strane ostaju; dvije razlicite odluke o istom polju ruse posao. */
+function mergeFaculties(base, ours, theirs) {
+  const conflict = (where) => { throw new Error(`master i grana pregleda različito mijenjaju ${where}; uskladi ručno`); };
+  return merge3(base, ours, theirs, (id, b, o, t) => {
+    if (!o || !t) return o ?? t;
+    const byUrl = (entry) => Object.fromEntries((entry?.pages ?? []).map((p) => [p.url, p]));
+    const { pages: _b, ...baseFields } = b ?? {};
+    const { pages: _o, ...ourFields } = o;
+    const { pages: _t, ...theirFields } = t;
+    const pages = merge3(byUrl(b), byUrl(o), byUrl(t), (url, pb, po, pt) => {
+      if (!po || !pt) return po ?? pt;
+      return merge3(pb ?? {}, po, pt, (key, _base, x, y) => {
+        if (key !== 'status') return x;
+        if (x === 'kandidat' || y === 'kandidat') return x === 'kandidat' ? y : x;
+        return conflict(`status stranice ${url}`);
+      });
+    });
+    const fields = merge3(baseFields, ourFields, theirFields, (key, _base, x) => (key === 'homepage' ? conflict(`početnu stranicu fakulteta ${id}`) : x));
+    return { ...fields, pages: Object.values(pages) };
+  });
+}
+
+const EMPTY_FILE = { schemaVersion: PROPOSALS_VERSION, proposals: [], manual: [], rejectedIds: [] };
+const EMPTY_STATE = { sources: {}, pages: {}, documents: {} };
+
+/** Jedan skup datoteka pregleda: { pages, state, file, registry, report }. `theirs` je noviji rezultat ili grana. */
+export function mergeResults(base, ours, theirs) {
+  const states = [base, ours, theirs].map((x) => x.state ?? EMPTY_STATE);
+  const files = [base, ours, theirs].map((x) => x.file ?? EMPTY_FILE);
+  const newer = (states[1].checkedAt ?? '') > (states[2].checkedAt ?? '') ? 1 : 2;
+  const section = (key) => merge3(...states.map((x) => x[key] ?? {}), (_key, _base, o, t) => (newer === 1 ? o : t));
+  const byId = (file) => Object.fromEntries(file.proposals.map((p) => [p.id, p]));
+  // Rok koji je u meduvremenu maknut s mastera ne vraca se s grane.
+  const older = new Set((base.registry ?? []).map(entryKey));
+  const registry = carryConfirmed(ours.registry, theirs.registry.filter((e) => !older.has(entryKey(e))));
+  const rejectedIds = [...new Set([...files[1].rejectedIds, ...files[2].rejectedIds])].sort();
+  const proposals = Object.values(merge3(...files.map(byId), (_id, _base, o, t) => (o && t ? (newer === 1 ? o : t) : undefined)));
+  return {
+    pages: { ...ours.pages, faculties: mergeFaculties(...[base, ours, theirs].map((x) => x.pages?.faculties ?? {})) },
+    state: { checkedAt: states[newer].checkedAt, sources: section('sources'), pages: section('pages'), documents: section('documents') },
+    file: { ...files[newer], proposals: mergeProposals(proposals, { registry, rejectedIds, previous: proposals }), rejectedIds },
+    registry,
+    report: [ours, theirs][newer - 1].report || ours.report || theirs.report,
+  };
 }
 
 // --- Pokrivenost ------------------------------------------------------------------------------
@@ -294,14 +372,15 @@ const pad = (iso) => iso.split('-').reverse().map(Number).join('. ') + '.';
 /** Popis prijedloga; isti ispis u izvjestaju, u opisu PR-a i nakon odluke. */
 export function proposalLines(proposals, name) {
   if (!proposals.length) return ['Nema prijedloga koje je alat mogao pročitati bez pogađanja.', ''];
-  return proposals.flatMap((p) => [
+  const all = [...new Set(proposals.map((p) => p.facultyId))].filter((f) => proposals.filter((p) => p.facultyId === f).length > 1);
+  return [...all.map((f) => `Svi prijedlozi odjednom, ${name(f)}: \`${groupId(f, proposals)}\``), ...(all.length ? [''] : []), ...proposals.flatMap((p) => [
     `- **${name(p.facultyId)}**, ${p.workType}, ${p.academicYear}: **${pad(p.deadlineDate)}**`,
-    `  - oznaka: \`${p.id}\``, `  - citat: ${safeText(p.quote, 400)} (${p.locator})`, `  - izvor: ${safeLink(p.sourceUrl)}`,
-    ...(p.notes.length ? [`  - pazi: ${p.notes.join('; ')}`] : []),
-  ]);
+    `  - oznaka: \`${p.id}\``, `  - citat: ${safeText(p.quote, 400)} (${safeText(p.locator)})`, `  - izvor: ${safeLink(p.sourceUrl)}`,
+    ...(p.notes.length ? [`  - pazi: ${p.notes.map((n) => safeText(n)).join('; ')}`] : []),
+  ])];
 }
 
-const SECTION_1 = '## 1. Prijedlozi rokova predaje (čekaju tvoju potvrdu)';
+export const SECTION_1 = '## 1. Prijedlozi rokova predaje (čekaju tvoju potvrdu)';
 
 /** Nakon odluke u izvjestaju ostaju samo prijedlozi koji jos cekaju; ostala poglavlja su nalaz pregleda. */
 export function reportAfterDecision(report, proposals, name) {

@@ -24,16 +24,26 @@ function decodeEntities(text) {
   });
 }
 
-/** Kraj oznake: `>` izvan navodnika. Nezatvoren navodnik ne smije progutati ostatak stranice. */
-function tagEnd(html, from) {
-  let quote = '';
-  const limit = Math.min(html.length, from + 20_000);
-  for (let i = from; i < limit; i += 1) {
-    const c = html[i];
-    if (quote) { if (c === quote) quote = ''; } else if (c === '>') return i;
-    else if ((c === '"' || c === "'") && html[i - 1] === '=') quote = c;
-  }
-  return html.indexOf('>', from);
+const MAX_TAG = 20_000;
+
+/**
+ * Kraj oznake: `>` izvan navodnika. Nezatvoren navodnik ne smije progutati ostatak stranice, a nakon prvog
+ * takvog promasaja isti se odsjecak vise ne pretrazuje, pa trajanje raste linearno s duljinom stranice.
+ */
+function tagEndFinder(html) {
+  let plainUntil = 0;
+  return (from) => {
+    if (from < plainUntil) return html.indexOf('>', from);
+    let quote = '';
+    const limit = Math.min(html.length, from + MAX_TAG);
+    for (let i = from; i < limit; i += 1) {
+      const c = html[i];
+      if (quote) { if (c === quote) quote = ''; } else if (c === '>') return i;
+      else if ((c === '"' || c === "'") && html[i - 1] === '=') quote = c;
+    }
+    plainUntil = limit;
+    return html.indexOf('>', from);
+  };
 }
 
 function attribute(source, name) {
@@ -44,21 +54,23 @@ function attribute(source, name) {
 /** `blocks` i `tables` nose `folded` kad su u dijelu koji se na stranici otvara tek klikom. */
 export function readHtml(html) {
   const lower = html.toLowerCase();
+  const tagEnd = tagEndFinder(html);
+  const depth = new Map();
   const links = [];
   const tables = [];
-  let blocks = [];
+  const blocks = [];
   const open = [];
   const frames = [];
   let buffer = '';
   let title = null;
   let link = null;
-  const folded = () => open.some((e) => e.hides);
+  const folded = () => open.at(-1)?.hides ?? false;
   const flush = () => {
     const text = squash(buffer);
     if (text) blocks.push({ text, folded: folded() });
     buffer = '';
   };
-  const endLink = () => { if (link) links.push({ href: link.href, text: squash(link.text) }); link = null; };
+  const endLink = () => { if (link) links.push({ href: link.href, text: squash(link.text).slice(0, 300) }); link = null; };
   const addText = (raw) => {
     const text = decodeEntities(raw);
     if (title?.open) { title.text += text; return; }
@@ -78,14 +90,14 @@ export function readHtml(html) {
     // Tablica koja sadrzi drugu tablicu samo slaze stranicu, pa ostaje obican tekst.
     if (frame.nested) return;
     tables.push({ rows: frame.rows, merged: frame.merged, folded: folded(), locator: `tablica ${tables.length + 1}` });
-    blocks = blocks.slice(0, frame.blocksBefore);
+    blocks.length = frame.blocksBefore;
     if (frame.rows.length) blocks.push({ text: frame.rows.map((r) => r.join(' | ')).join('\n'), folded: folded(), table: true });
   };
   const startTag = (name, source) => {
     if (name === 'title' && title === null) { title = { text: '', open: true }; return; }
     if (!INLINE.has(name)) flush();
     const frame = frames.at(-1);
-    if (name === 'a') { endLink(); const href = attribute(source, 'href'); if (href) link = { href, text: '' }; }
+    if (name === 'a') { endLink(); const href = attribute(source, 'href'); if (href && href.length <= 2000) link = { href, text: '' }; }
     if (name === 'table') frames.push({ rows: [], row: null, cell: null, merged: false, nested: false, blocksBefore: blocks.length });
     else if (frame && name === 'tr') { endRow(frame); frame.row = []; }
     else if (frame && (name === 'td' || name === 'th')) {
@@ -96,7 +108,9 @@ export function readHtml(html) {
     } else if (!INLINE.has(name)) { if (frame?.cell) frame.cell.text += ' '; if (link) link.text += ' '; }
     if (VOID.has(name) || source.endsWith('/')) return;
     const hides = /(?:^|\s)hidden(?:\s|=|$)/i.test(source) || /display\s*:\s*none/i.test(attribute(source, 'style') ?? '');
-    open.push({ name, hides });
+    // `hides` se nasljeduje od roditelja; `depth` broji otvorene oznake, pa nesparena zavrsna ne pretrazuje sve.
+    open.push({ name, hides: hides || folded() });
+    depth.set(name, (depth.get(name) ?? 0) + 1);
   };
   const endTag = (name) => {
     if (name === 'title') { if (title) title.open = false; return; }
@@ -106,8 +120,8 @@ export function readHtml(html) {
     if (name === 'table') endTable();
     else if (frame && name === 'tr') endRow(frame);
     else if (frame && (name === 'td' || name === 'th')) endCell(frame);
-    const at = open.findLastIndex((e) => e.name === name);
-    if (at >= 0) open.length = at;
+    if (!depth.get(name)) return;
+    for (let e = null; e?.name !== name;) { e = open.pop(); depth.set(e.name, depth.get(e.name) - 1); }
   };
 
   let at = 0;
@@ -127,7 +141,7 @@ export function readHtml(html) {
       else { addText('<'); at = tag + 1; }
       continue;
     }
-    const end = tagEnd(html, tag + m[0].length);
+    const end = tagEnd(tag + m[0].length);
     if (end < 0) break;
     at = end + 1;
     const name = m[2].toLowerCase();

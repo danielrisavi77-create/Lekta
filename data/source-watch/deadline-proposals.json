@@ -15,7 +15,9 @@
       "sourceSha256": "b45ed003a22aea4a46fab17ee405093672a17a72131b63cb911f5c22c39b417e",
       "fetchedAt": "2026-12-22",
       "confirmed": false,
-      "notes": []
+      "notes": [
+        "uvjet u izvoru: isključivo na dan, do 13 h"
+      ]
     },
     {
       "id": "fsb-diplomski-2027-05-13-cabcd6",
@@ -30,7 +32,9 @@
       "sourceSha256": "b45ed003a22aea4a46fab17ee405093672a17a72131b63cb911f5c22c39b417e",
       "fetchedAt": "2026-12-22",
       "confirmed": false,
-      "notes": []
+      "notes": [
+        "uvjet u izvoru: isključivo na dan, do 13 h"
+      ]
     },
     {
       "id": "fsb-diplomski-2027-07-15-cabcd6",
@@ -45,7 +49,9 @@
       "sourceSha256": "b45ed003a22aea4a46fab17ee405093672a17a72131b63cb911f5c22c39b417e",
       "fetchedAt": "2026-12-22",
       "confirmed": false,
-      "notes": []
+      "notes": [
+        "uvjet u izvoru: isključivo na dan, do 13 h"
+      ]
     }
   ],
   "manual": [
@@ -127,6 +133,13 @@
       ]
     },
     {
+      "facultyId": "fhs",
+      "url": "https://www.fhs.unizg.hr/_news/45662/5.3.%20odluka_prijave%20diplomskih%20radova.pdf",
+      "reasons": [
+        "skenirani dokument bez teksta"
+      ]
+    },
+    {
       "facultyId": "fpz",
       "url": "https://www.fpz.unizg.hr/hr/studiranje-na-fpz/zavrsni-rad/",
       "reasons": [
@@ -148,6 +161,20 @@
       ]
     },
     {
+      "facultyId": "fpzg",
+      "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20zavr%C5%A1nih%20radova%202026-27.pdf",
+      "reasons": [
+        "skenirani dokument bez teksta"
+      ]
+    },
+    {
+      "facultyId": "fpzg",
+      "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20diplomskih%20radova%202026-27.pdf",
+      "reasons": [
+        "skenirani dokument bez teksta"
+      ]
+    },
+    {
       "facultyId": "fsb",
       "url": "https://www.fsb.unizg.hr/index.php?alias=diplomski_ispiti",
       "reasons": [
@@ -157,6 +184,20 @@
     {
       "facultyId": "fsb",
       "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/2026/4_-_odl._FV_-_plan_obrane_zavrsnih_radova_prijediplomskih_studija_ak.god._2026.2027..pdf",
+      "reasons": [
+        "dokument o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "fsb",
+      "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/2026/5_-_odl._FV_-_plan_obrane_diplomskih_radova.pdf",
+      "reasons": [
+        "dokument o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "ftrr",
+      "url": "https://www.ftrr.hr/images/Dokumenti/2026/15-10/Odluka_o_prihva%C4%87anju_rokova_za_prijavu_i_obranu_zavr%C5%A1nih_radova_za_26-27.pdf",
       "reasons": [
         "dokument o rokovima bez jednoznačnog datuma predaje rada"
       ]
@@ -184,10 +225,31 @@
       ]
     },
     {
+      "facultyId": "grafos",
+      "url": "https://www.gfos.unios.hr/download/termini-obrana-rujan.pdf",
+      "reasons": [
+        "dokument o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
       "facultyId": "grf",
       "url": "https://www.grf.unizg.hr/category/referada/",
       "reasons": [
         "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "inf",
+      "url": "https://www.inf.uniri.hr/images/nastava/zavrsni_diplomski/ZR_2027_-_uputa_o_rokovima.pdf",
+      "reasons": [
+        "skenirani dokument bez teksta"
+      ]
+    },
+    {
+      "facultyId": "inf",
+      "url": "https://www.inf.uniri.hr/images/nastava/zavrsni_diplomski/DR_2027_-_uputa_o_rokovima.pdf",
+      "reasons": [
+        "skenirani dokument bez teksta"
       ]
     },
     {
@@ -387,6 +449,13 @@
       ]
     },
     {
+      "facultyId": "veleri",
+      "url": "https://www.veleri.hr/sites/default/files/2025-11/2.Odluka-o-Terminskom-planu-zavrsnih-i-diplomskih-radova-i-Terminski-plan-zavrsnih-i-diplomskih-radova.pdf",
+      "reasons": [
+        "dokument o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
       "facultyId": "vern",
       "url": "https://vern.hr/prijediplomski/odnosi-s-javnoscu-i-studij-medija/",
       "reasons": [
@@ -462,7 +531,7 @@
       "facultyId": "vuv",
       "url": "https://vuv.hr/wp-content/uploads/2026/10/RokoviZaZavrsneRadove_2026-2027.pdf",
       "reasons": [
-        "odlomak uz predaju rada spominje i drugi korak (prijava, obrana, zahtjev)"
+        "odlomak možda sadrži osobne podatke"
       ]
     },
     {

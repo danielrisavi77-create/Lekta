@@ -22,15 +22,18 @@ U izvještaju ([data/source-watch/report.md](../data/source-watch/report.md)) pi
 
 ## Što potvrdiš i kako
 
-**Rokovi.** Otvori poveznicu i usporedi datum s citatom. Zatim na GitHubu: Actions, `source-watch`,
+**Rokovi.** Otvori poveznicu i usporedi datum s citatom i s napomenom „uvjet u izvoru” (npr. do koliko
+sati), ako je ima; napomena ostaje zapisana uz potvrđeni rok. Zatim na GitHubu: Actions, `source-watch`,
 Run workflow.
 
-- `potvrdi`: oznake iz izvještaja odvojene zarezom (npr. `fsb-diplomski-2027-01-28-cabcd6`) ili samo
-  oznaka fakulteta (`fsb`) za sve njegove prijedloge
+- `potvrdi`: oznake iz izvještaja odvojene zarezom (npr. `fsb-diplomski-2027-01-28-cabcd6`) ili
+  skupna oznaka fakulteta iz izvještaja (npr. `fsb-svi-1e5abd25`). Skupna oznaka vrijedi samo dok su
+  prijedlozi isti kao u izvještaju koji gledaš; ako su se promijenili, posao stane i ništa ne potvrdi
 - `odbij`: isto, za prijedloge koji nisu točni; više se ne predlažu
 - `program`: samo ako rok vrijedi za jedan program, točan naziv iz kataloga
 
-Polja ostavi prazna za novi pregled odmah. Nakon potvrde isti PR sadrži i promjenu u
+Polja ostavi prazna za novi pregled odmah. Potvrda ne čeka da tjedni pregled završi i ne može se izgubiti
+ako se dogode istodobno. Nakon potvrde isti PR sadrži i promjenu u
 `data/submission/academic-deadlines.json`. Rok vide studenti tek kad PR spojiš i aplikacija se objavi.
 
 **Spajanje.** Provjere na PR-u koji je otvorio Actions ponekad čekaju tvoje dopuštenje: klikni
@@ -41,6 +44,7 @@ koji se razlikuju od snimke u registru ostaju u 2. poglavlju dok se registar ne 
 **Stranice.** Alat stranice s rokovima nalazi sam i vodi ih kao `kandidat` u
 `data/source-watch/faculty-pages.json`. Na grani PR-a možeš promijeniti `status` u `potvrdjeno` ili
 `odbaceno`; odbačena se više ne prati. Ondje možeš dodati i početnu stranicu fakulteta koji je nema.
+Novi pregled te izmjene čuva. Druge datoteke na toj grani ne mijenjaj ručno: posao tada stane i navede ih.
 
 **Pravila oblikovanja.** Alat ih nikad ne mijenja. Kad u 2. poglavlju piše da citat nije pronađen ili
 da je dokument uklonjen, zadaj provjeru tog profila prema novom dokumentu.
@@ -51,6 +55,7 @@ da je dokument uklonjen, zadaj provjeru tog profila prema novom dokumentu.
   potpunim datumom. Rok objavljen samo na slici, iza prijave ili kao termin obrane nećeš dobiti kao prijedlog.
 - Alat poštuje `robots.txt`, šalje jedan zahtjev po poslužitelju u isto vrijeme i ne prijavljuje se nigdje.
 - Poveznice i odlomci koji mogu imenovati osobu izostavljaju se iz javnog izvještaja.
+- Dokument koji se ne može obraditi u 20 sekundi ili traži previše memorije ide na ručni pregled, a krug se nastavlja.
 - Tuđi dokumenti se ne spremaju, samo adresa, sažetak i kratak citat uz prijedlog.
 
 ## Pokretanje na računalu

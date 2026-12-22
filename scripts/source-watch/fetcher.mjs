@@ -5,24 +5,42 @@
  * velicine. Nikad ne salje kolacice ni prijavu. Svaki neuspjeh je `nedostupno` s razlogom: mrezni kvar
  * NIJE dokaz da se izvor promijenio (`promijenjeno`) ni da je uklonjen (`nestalo`, samo 404 i 410).
  */
-import { isIP } from 'node:net';
+import { lookup } from 'node:dns/promises';
+import { BlockList, isIP } from 'node:net';
 
 const AGENT_TOKEN = 'source-watch';
 export const USER_AGENT = `${AGENT_TOKEN}/1.0 (tjedna provjera javnih stranica)`;
 
 const DEFAULTS = {
   delayMs: 1000, timeoutMs: 30_000, maxBytes: 40 * 1024 * 1024, globalLimit: 12, hostFailLimit: 3,
-  maxRedirects: 5, maxCrawlDelayMs: 10_000, budgetMs: 45 * 60_000, retryMs: 3000,
+  maxRedirects: 5, maxCrawlDelayMs: 10_000, budgetMs: 45 * 60_000, retryMs: 3000, maxRetryAfterMs: 60_000,
 };
+
+const PRIVATE = new BlockList();
+for (const [net, bits] of [['0.0.0.0', 8], ['10.0.0.0', 8], ['100.64.0.0', 10], ['127.0.0.0', 8], ['169.254.0.0', 16], ['172.16.0.0', 12], ['192.0.0.0', 24], ['192.168.0.0', 16], ['198.18.0.0', 15], ['224.0.0.0', 3]]) PRIVATE.addSubnet(net, bits, 'ipv4');
+for (const [net, bits] of [['::', 127], ['64:ff9b::', 96], ['fc00::', 7], ['fe80::', 10], ['ff00::', 8]]) PRIVATE.addSubnet(net, bits, 'ipv6');
+
+export function isPrivateAddress(address) {
+  const mapped = /^::ffff:(\d+\.\d+\.\d+\.\d+)$/i.exec(address)?.[1];
+  const ip = mapped ?? address;
+  return !isIP(ip) || PRIVATE.check(ip, isIP(ip) === 6 ? 'ipv6' : 'ipv4');
+}
+
+/** Sekunde ili datum iz Retry-After; null kad ga nema ili nije citljiv. */
+export function retryAfterMs(value, now = Date.now()) {
+  if (!value) return null;
+  const ms = /^\d+$/.test(value.trim()) ? Number(value) * 1000 : Date.parse(value) - now;
+  return Number.isFinite(ms) ? Math.max(0, ms) : null;
+}
 
 /** Samo javne http(s) adrese: preusmjerenje s fakultetske stranice ne smije voditi u privatnu mrezu. */
 export function isPublicHttpUrl(value) {
   let url;
   try { url = new URL(value); } catch { return false; }
   if (url.protocol !== 'https:' && url.protocol !== 'http:') return false;
-  if (url.username || url.password) return false;
+  if (url.username || url.password || url.port) return false;
   const host = url.hostname.replace(/^\[|\]$/g, '');
-  return isIP(host) === 0 && host.includes('.') && !/\.(local|internal|localhost|lan)$/i.test(host);
+  return isIP(host) === 0 && host.includes('.') && !host.endsWith('.') && !/\.(local|internal|localhost|lan)$/i.test(host);
 }
 
 /** RFC 9309: grupa za nas agent ili `*`; pobjedjuje najdulje pravilo, a kod izjednacenja Allow. */
@@ -101,6 +119,7 @@ export function createFetcher(options = {}) {
   const cfg = { ...DEFAULTS, ...options };
   const fetchImpl = options.fetchImpl ?? fetch;
   const sleep = options.sleep ?? ((ms) => new Promise((resolve) => setTimeout(resolve, ms)));
+  const resolveHost = options.resolveHost ?? (options.fetchImpl ? async () => [] : (name) => lookup(name, { all: true }));
   const startedAt = Date.now();
   const hosts = new Map();
   let active = 0;
@@ -117,6 +136,12 @@ export function createFetcher(options = {}) {
     else active += 1;
   };
   const release = () => { const next = waiting.shift(); if (next) next(); else active -= 1; };
+
+  /** Javno ime smije pokazivati samo na javne adrese. Ime koje se ne moze razrijesiti prijavit ce sam dohvat. */
+  async function addressProblem(url) {
+    const found = await resolveHost(new URL(url).hostname).catch(() => []);
+    return found.some(({ address }) => isPrivateAddress(address)) ? 'domaćin pokazuje na privatnu adresu' : null;
+  }
 
   async function once(url, headers) {
     requests += 1;
@@ -136,6 +161,9 @@ export function createFetcher(options = {}) {
     const run = host.chain.then(async () => {
       if (host.failures >= cfg.hostFailLimit) return { failed: 'domaćin nedostupan' };
       if (Date.now() - startedAt > cfg.budgetMs) return { failed: 'isteklo ukupno vrijeme pregleda' };
+      host.address ??= addressProblem(url);
+      const problem = await host.address;
+      if (problem) return { failed: problem };
       const gap = Math.max(cfg.delayMs, Math.min(host.robots?.delayMs ?? 0, cfg.maxCrawlDelayMs));
       await acquire();
       try {
@@ -144,6 +172,14 @@ export function createFetcher(options = {}) {
           if (wait > 0) await sleep(wait);
           try {
             const result = await once(url, headers);
+            if (result.status === 429 || result.status >= 500) {
+              const asked = retryAfterMs(result.headers.get('retry-after'));
+              // Dulja trazena pauza od nase granice znaci: ovaj krug ga vise ne diramo.
+              if (asked !== null && asked > cfg.maxRetryAfterMs) { host.failures = cfg.hostFailLimit; return result; }
+              if (attempt === 0) { host.last = Date.now(); await sleep(Math.max(asked ?? 0, cfg.retryMs)); continue; }
+              if (result.status === 429 || result.status === 503) host.failures += 1;
+              return result;
+            }
             host.failures = 0;
             return result;
           } catch (error) {
