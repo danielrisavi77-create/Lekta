@@ -7,6 +7,7 @@ import { resolveDevTools } from './scripts/dev-console.mjs';
 import { classificationGuard } from './scripts/security/classification-guard.mjs';
 import { substituteCspTokens } from './scripts/lib/csp-headers.mjs';
 import { rewritePublicSeo } from './scripts/site-origin.mjs';
+import { bakedRulesVersion } from './scripts/write-build-info.mjs';
 import { checkEntryBudgets, type BundleLike } from './src/build/bundle-entry-graph';
 
 // Vite dev i preview posluzuju HTML kao 'text/html' bez charseta i oslanjaju se na
@@ -488,7 +489,6 @@ export default defineConfig(({ command }) => {
     rad: resolve(__dirname, 'rad', 'index.html'),
     saznajVise: resolve(__dirname, 'saznaj-vise', 'index.html'),
     mojiRadovi: resolve(__dirname, 'moji-radovi', 'index.html'),
-    demo: resolve(__dirname, 'demo.html'),
     usporedba: resolve(__dirname, 'landing_usporedba.html'),
     benchmark: resolve(__dirname, 'landing_benchmark.html'),
     citatiLiteratura: resolve(__dirname, 'citati-i-literatura.html'),
@@ -507,10 +507,17 @@ export default defineConfig(({ command }) => {
   // sigurnosna granica je posve poslužiteljska (JWT + admin_users, admin-stats/index.ts) - skrivanje
   // iza devTools flaga ovdje ne bi bilo prava sigurnost, samo nezgoda. noindex meta u admin.html
   // sprjecava indeksiranje/sitemap unatoc tome sto je stranica u buildu.
-  if (devTools) input.verification = resolve(__dirname, 'verification.html');
+  // demo.html (noindex, bez ijedne poveznice prema njemu) je razvojna scena s istim pravilom: na dev
+  // posluzitelju i u testovima radi iz korijena repoa, a javni build je ne nosi.
+  if (devTools) {
+    input.verification = resolve(__dirname, 'verification.html');
+    input.demo = resolve(__dirname, 'demo.html');
+  }
   return {
     plugins: [htmlCharsetUtf8(), siteOriginHtml(siteOrigin), citationTools(), fixHunspellNanoid(), stripRuntimeDeadProvenance(devTools), stripDevOnlyHtml(devTools), fontPreload(), cspAllowlist(), classificationGuard(devTools, __dirname), bundleSizeGuard(devTools), assertSafeBuild(devTools)],
-    define: { __DEV_TOOLS__: JSON.stringify(devTools) },
+    // Verzija skupa pravila s kojom build nastaje; klijent je usporedjuje s odgovorom posluzitelja. Dev je
+    // ne nosi: lokalno stablo smije biti ispred udaljenog backenda.
+    define: { __DEV_TOOLS__: JSON.stringify(devTools), __LEKTA_RULES_VERSION__: JSON.stringify(command === 'build' ? bakedRulesVersion() : '') },
     // hunspell-asm se ne pre-bundla u dev-u da fixHunspellNanoid transform (Vite plugin) stigne do
     // njega; inace bi ga esbuild optimizer pre-bundlao mimo plugina i nanoid poziv bi pao u dev-u.
     optimizeDeps: { exclude: ['hunspell-asm'] },
@@ -534,7 +541,7 @@ export default defineConfig(({ command }) => {
        * radu: prva analiza nakon `npm run dev` krece bez cekanja.
        */
       warmup: {
-        clientFiles: ['./src/main.ts', './src/analysis/analyze-docx.worker.ts', './src/analysis/analyze-docx-client.ts'],
+        clientFiles: ['./src/routes/workspace/main.ts', './src/analysis/analyze-docx.worker.ts', './src/analysis/analyze-docx-client.ts'],
       },
     },
     // NAPOMENA (audit performance-05, ODBIJENO nakon mjerenja): `json.stringify:true` bi veliki JSON

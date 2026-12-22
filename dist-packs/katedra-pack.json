@@ -145,7 +145,7 @@
   },
   {
    "id": "btho",
-   "name": "Biotehnicki odjel (UNISB)",
+   "name": "Biotehnički odjel (UNISB)",
    "inst": "Sveučilište u Slavonskom Brodu",
    "profiles": [
     "unisb-btho-diplomski",
@@ -405,7 +405,7 @@
   },
   {
    "id": "fgag",
-   "name": "Fakultet gradevinarstva, arhitekture i geodezije u Splitu",
+   "name": "Fakultet građevinarstva, arhitekture i geodezije u Splitu",
    "inst": "Sveučilište u Splitu",
    "profiles": [
     "fgag-diplomski",
@@ -502,7 +502,7 @@
   },
   {
    "id": "forenzika",
-   "name": "Fakultet za forenzicke znanosti",
+   "name": "Fakultet za forenzičke znanosti",
    "inst": "Sveučilište u Splitu",
    "profiles": [
     "forenzika-diplomski"
@@ -562,7 +562,7 @@
   },
   {
    "id": "ftrr",
-   "name": "Fakultet turizma i ruralnog razvoja u Pozegi",
+   "name": "Fakultet turizma i ruralnog razvoja u Požegi",
    "inst": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
    "profiles": [
     "ftrr-diplomski",
@@ -622,7 +622,7 @@
   },
   {
    "id": "grafos",
-   "name": "Gradevinski i arhitektonski fakultet Osijek",
+   "name": "Građevinski i arhitektonski fakultet Osijek",
    "inst": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
    "profiles": [
     "grafos-diplomski",
@@ -687,7 +687,7 @@
   },
   {
    "id": "kbfdj",
-   "name": "Katolicki bogoslovni fakultet u Djakovu",
+   "name": "Katolički bogoslovni fakultet u Đakovu",
    "inst": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
    "profiles": [
     "kbfdj-diplomski"
@@ -723,7 +723,7 @@
   },
   {
    "id": "kifos",
-   "name": "Kinezioloski fakultet Osijek",
+   "name": "Kineziološki fakultet Osijek",
    "inst": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
    "profiles": [
     "kifos-diplomski",
@@ -897,7 +897,7 @@
   },
   {
    "id": "oss",
-   "name": "Sveucilisni odjel za strucne studije (Split)",
+   "name": "Sveučilišni odjel za stručne studije (Split)",
    "inst": "Sveučilište u Splitu",
    "profiles": [
     "oss-diplomski",
@@ -971,7 +971,7 @@
   },
   {
    "id": "pmfst",
-   "name": "Prirodoslovno-matematicki fakultet u Splitu",
+   "name": "Prirodoslovno-matematički fakultet u Splitu",
    "inst": "Sveučilište u Splitu",
    "profiles": [
     "pmfst-diplomski",
@@ -1105,7 +1105,7 @@
   },
   {
    "id": "simet",
-   "name": "Metalurski fakultet",
+   "name": "Metalurški fakultet",
    "inst": "Sveučilište u Zagrebu",
    "profiles": [
     "simet-zavrsni"
@@ -1113,8 +1113,8 @@
   },
   {
    "id": "sois-ft",
-   "name": "Sveuciliste obrane i sigurnosti \"Dr. Franjo Tudjman\"",
-   "inst": "Sveuciliste obrane i sigurnosti \"Dr. Franjo Tudjman\"",
+   "name": "Sveučilište obrane i sigurnosti \"Dr. Franjo Tuđman\"",
+   "inst": "Sveučilište obrane i sigurnosti \"Dr. Franjo Tuđman\"",
    "profiles": [
     "sois-ft-vojno-inzenjerstvo-diplomski",
     "sois-ft-vojno-inzenjerstvo-zavrsni",
@@ -1135,7 +1135,7 @@
   },
   {
    "id": "teho",
-   "name": "Tehnicki odjel (UNISB)",
+   "name": "Tehnički odjel (UNISB)",
    "inst": "Sveučilište u Slavonskom Brodu",
    "profiles": [
     "unisb-teho-diplomski",
@@ -1144,7 +1144,7 @@
   },
   {
    "id": "tfpu",
-   "name": "Tehnicki fakultet u Puli",
+   "name": "Tehnički fakultet u Puli",
    "inst": "Sveučilište Jurja Dobrile u Puli",
    "profiles": [
     "tfpu-diplomski",
@@ -1195,7 +1195,7 @@
   },
   {
    "id": "umas",
-   "name": "Umjetnicka akademija u Splitu",
+   "name": "Umjetnička akademija u Splitu",
    "inst": "Sveučilište u Splitu",
    "profiles": [
     "umas-diplomski",

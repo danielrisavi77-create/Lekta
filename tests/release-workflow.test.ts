@@ -4,12 +4,14 @@ import { describe, expect, it } from 'vitest';
 
 import { releaseWorkflowProblems } from './helpers/release-workflow';
 import { anonKeyClaims, anonKeyLiveProblem, canonicalProductionAnonKey, canonicalProductionRef, releaseInputProblems, TARGETS } from '../scripts/release-inputs.mjs';
+import { declaredVerifyJwt } from '../scripts/release-functions.mjs';
 import { rollbackPlan } from '../scripts/release-edge-rollback.mjs';
 import { isKatedraVersion, stagingHistoryPlan } from '../scripts/release-staging-history.mjs';
 import { migrationKey, missingMigrations, parseArgs } from '../scripts/release-migration-check.mjs';
 
 const root = join(import.meta.dirname, '..');
 const SHA = 'a'.repeat(40);
+const CONFIG_TOML = readFileSync(join(root, 'supabase', 'config.toml'), 'utf8');
 const DEPLOYMENT_TS = readFileSync(join(root, 'src', 'config', 'deployment.ts'), 'utf8');
 
 /** Nepotpisan JWT s danim tvrdnjama; gard cita samo `ref` i `role`. */
@@ -18,12 +20,14 @@ function jwt(claims: object): string {
 }
 const STAGING_ANON = jwt({ ref: 'bnyemcnsphlitjradrst', role: 'anon' });
 
+type Baseline = { origin: string; commit?: string; changed?: { fn: string; because: string }[]; problem?: string };
+
 function facts(over: Partial<Parameters<typeof releaseInputProblems>[0]> = {}) {
   return {
     sha: SHA,
     head: SHA,
     onMaster: true,
-    functions: 'repair-docx create-checkout',
+    functions: 'repair-docx create-checkout profile-rules',
     migrations: '0207_monetizacija_v1 0209_repair_limit_po_korisniku',
     functionDirs: readdirSync(join(root, 'supabase', 'functions')).filter((d) => d !== '_shared' && !d.includes('.')),
     migrationFiles: readdirSync(join(root, 'supabase', 'migrations')),
@@ -34,6 +38,9 @@ function facts(over: Partial<Parameters<typeof releaseInputProblems>[0]> = {}) {
     canonicalProdRef: 'zrrjttizjyfcxmcpgzml',
     anonKey: STAGING_ANON,
     prodAnonKey: canonicalProductionAnonKey(DEPLOYMENT_TS),
+    verifyJwt: declaredVerifyJwt(CONFIG_TOML),
+    baselines: [] as Baseline[],
+    notInProduction: [] as string[],
     ...over,
   };
 }
@@ -43,6 +50,8 @@ describe('objava jednim gumbom: workflow', () => {
     expect(releaseWorkflowProblems()).toEqual([]);
   });
 });
+
+const BEZ_PRAVILA = 'objava mora nositi funkciju "profile-rules" (skup pravila mora biti iz istog commita kao klijent)';
 
 describe('objava jednim gumbom: ulazi (scripts/release-inputs.mjs)', () => {
   it('zadani ulazi nad stvarnim stablom su valjani', () => {
@@ -57,10 +66,10 @@ describe('objava jednim gumbom: ulazi (scripts/release-inputs.mjs)', () => {
     expect(releaseInputProblems(facts({ head: 'b'.repeat(40) }))).toEqual([`checkoutan je ${'b'.repeat(40)}, a trazen ${SHA}`]);
     expect(releaseInputProblems(facts({ onMaster: false }))).toEqual([`commit ${SHA} nije na origin/master`]);
     const bezUgovora = (fn: string) => `objava mora nositi funkciju "${fn}" (dijeli ugovor o privoli s klijentom)`;
-    expect(releaseInputProblems(facts({ functions: 'repair-docx create-checkout ; rm -rf /' })))
+    expect(releaseInputProblems(facts({ functions: 'repair-docx create-checkout profile-rules ; rm -rf /' })))
       .toEqual(['funkcija ";" ne postoji u supabase/functions', 'funkcija "rm" ne postoji u supabase/functions', 'funkcija "-rf" ne postoji u supabase/functions', 'funkcija "/" ne postoji u supabase/functions']);
-    expect(releaseInputProblems(facts({ functions: 'repair-docx create-checkout _shared' }))).toEqual(['funkcija "_shared" ne postoji u supabase/functions']);
-    expect(releaseInputProblems(facts({ functions: ' ' }))).toEqual(['popis funkcija je prazan', bezUgovora('repair-docx'), bezUgovora('create-checkout')]);
+    expect(releaseInputProblems(facts({ functions: 'repair-docx create-checkout profile-rules _shared' }))).toEqual(['funkcija "_shared" ne postoji u supabase/functions']);
+    expect(releaseInputProblems(facts({ functions: ' ' }))).toEqual(['popis funkcija je prazan', bezUgovora('repair-docx'), bezUgovora('create-checkout'), BEZ_PRAVILA]);
     expect(releaseInputProblems(facts({ migrations: '0207_monetizacija_v1 0209_repair_limit_po_korisniku 0299_ne_postoji' })))
       .toEqual(['migracija "0299_ne_postoji" ne postoji u supabase/migrations']);
     expect(releaseInputProblems(facts({ projectRef: '' }))).toEqual(['vars.SUPABASE_PROJECT_REF "" nije kanonski staging ref bnyemcnsphlitjradrst']);
@@ -77,8 +86,28 @@ describe('objava jednim gumbom: ulazi (scripts/release-inputs.mjs)', () => {
 
   it('objava nosi obje funkcije ugovora o privoli (Codex na #339)', () => {
     expect(releaseInputProblems(facts({ functions: 'health' })))
-      .toEqual(['objava mora nositi funkciju "repair-docx" (dijeli ugovor o privoli s klijentom)', 'objava mora nositi funkciju "create-checkout" (dijeli ugovor o privoli s klijentom)']);
-    expect(releaseInputProblems(facts({ functions: 'repair-docx create-checkout health' }))).toEqual([]);
+      .toEqual(['objava mora nositi funkciju "repair-docx" (dijeli ugovor o privoli s klijentom)', 'objava mora nositi funkciju "create-checkout" (dijeli ugovor o privoli s klijentom)', BEZ_PRAVILA]);
+    expect(releaseInputProblems(facts({ functions: 'repair-docx create-checkout profile-rules health' }))).toEqual([]);
+  });
+
+  it('objava bez profile-rules pada: klijent bi radio po starim pravilima', () => {
+    expect(releaseInputProblems(facts({ functions: 'repair-docx create-checkout' }))).toEqual([BEZ_PRAVILA]);
+  });
+
+  it('svaka funkcija promijenjena od zivog commita mora biti u popisu; neprocitan commit je NE ZNAM', () => {
+    const origin = 'https://lekta.hr';
+    const changed = [{ fn: 'webhook-mor', because: 'src/report/pricing.ts' }, { fn: 'profile-rules', because: 'data/x.json' }];
+    expect(releaseInputProblems(facts({ baselines: [{ origin, commit: 'c'.repeat(40), changed }] })))
+      .toEqual(['funkcija "webhook-mor" promijenjena je od cccccccccccc (https://lekta.hr), a nije u popisu: src/report/pricing.ts']);
+    expect(releaseInputProblems(facts({ functions: 'repair-docx create-checkout profile-rules webhook-mor', baselines: [{ origin, commit: 'c'.repeat(40), changed }] }))).toEqual([]);
+    // Funkcija koje na produkciji nema nije zaostala: prvo ukljucivanje odlucuje vlasnik.
+    expect(releaseInputProblems(facts({ notInProduction: ['webhook-mor'], baselines: [{ origin, commit: 'c'.repeat(40), changed }] }))).toEqual([]);
+    expect(releaseInputProblems(facts({ baselines: [{ origin, problem: 'commit nije procitan' }] }))).toEqual(['NE ZNAM: commit nije procitan']);
+  });
+
+  it('funkcija bez izricitog verify_jwt ne smije u objavu', () => {
+    const verifyJwt = declaredVerifyJwt(CONFIG_TOML.replace(/(\[functions\.profile-rules\]\s*\n)verify_jwt = false/, '$1'));
+    expect(releaseInputProblems(facts({ verifyJwt }))).toEqual(['funkcija "profile-rules" nema izricit verify_jwt u supabase/config.toml']);
   });
 
   it('svaki cilj je vezan za kanonski projekt, site i origin (Codex na #339)', () => {

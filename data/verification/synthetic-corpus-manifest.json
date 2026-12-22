@@ -2692,7 +2692,7 @@
     {
       "id": "btho--final--prijediplomski",
       "unitId": "btho",
-      "unitName": "Biotehnicki odjel (UNISB)",
+      "unitName": "Biotehnički odjel (UNISB)",
       "family": "stem",
       "workType": "final",
       "level": "prijediplomski",
@@ -2729,7 +2729,7 @@
     {
       "id": "btho--graduate--diplomski",
       "unitId": "btho",
-      "unitName": "Biotehnicki odjel (UNISB)",
+      "unitName": "Biotehnički odjel (UNISB)",
       "family": "stem",
       "workType": "graduate",
       "level": "diplomski",
@@ -2762,7 +2762,7 @@
     {
       "id": "btho--seminar--diplomski",
       "unitId": "btho",
-      "unitName": "Biotehnicki odjel (UNISB)",
+      "unitName": "Biotehnički odjel (UNISB)",
       "family": "stem",
       "workType": "seminar",
       "level": "diplomski",
@@ -2799,7 +2799,7 @@
     {
       "id": "btho--seminar--poslijediplomski",
       "unitId": "btho",
-      "unitName": "Biotehnicki odjel (UNISB)",
+      "unitName": "Biotehnički odjel (UNISB)",
       "family": "stem",
       "workType": "seminar",
       "level": "poslijediplomski",
@@ -2836,7 +2836,7 @@
     {
       "id": "btho--seminar--prijediplomski",
       "unitId": "btho",
-      "unitName": "Biotehnicki odjel (UNISB)",
+      "unitName": "Biotehnički odjel (UNISB)",
       "family": "stem",
       "workType": "seminar",
       "level": "prijediplomski",
@@ -3132,7 +3132,7 @@
     {
       "id": "ebus--final--prijediplomski",
       "unitId": "ebus",
-      "unitName": "Europska poslovna skola Zagreb",
+      "unitName": "Europska poslovna škola Zagreb",
       "family": "mixed",
       "workType": "final",
       "level": "prijediplomski",
@@ -3150,7 +3150,7 @@
     {
       "id": "ebus--graduate--diplomski",
       "unitId": "ebus",
-      "unitName": "Europska poslovna skola Zagreb",
+      "unitName": "Europska poslovna škola Zagreb",
       "family": "mixed",
       "workType": "graduate",
       "level": "diplomski",
@@ -3168,7 +3168,7 @@
     {
       "id": "ebus--seminar--diplomski",
       "unitId": "ebus",
-      "unitName": "Europska poslovna skola Zagreb",
+      "unitName": "Europska poslovna škola Zagreb",
       "family": "mixed",
       "workType": "seminar",
       "level": "diplomski",
@@ -3205,7 +3205,7 @@
     {
       "id": "ebus--seminar--poslijediplomski",
       "unitId": "ebus",
-      "unitName": "Europska poslovna skola Zagreb",
+      "unitName": "Europska poslovna škola Zagreb",
       "family": "mixed",
       "workType": "seminar",
       "level": "poslijediplomski",
@@ -3242,7 +3242,7 @@
     {
       "id": "ebus--seminar--prijediplomski",
       "unitId": "ebus",
-      "unitName": "Europska poslovna skola Zagreb",
+      "unitName": "Europska poslovna škola Zagreb",
       "family": "mixed",
       "workType": "seminar",
       "level": "prijediplomski",
@@ -9258,7 +9258,7 @@
     {
       "id": "fgag--doctoral--poslijediplomski",
       "unitId": "fgag",
-      "unitName": "Fakultet gradevinarstva, arhitekture i geodezije u Splitu",
+      "unitName": "Fakultet građevinarstva, arhitekture i geodezije u Splitu",
       "family": "stem",
       "workType": "doctoral",
       "level": "poslijediplomski",
@@ -9282,7 +9282,7 @@
     {
       "id": "fgag--final--prijediplomski",
       "unitId": "fgag",
-      "unitName": "Fakultet gradevinarstva, arhitekture i geodezije u Splitu",
+      "unitName": "Fakultet građevinarstva, arhitekture i geodezije u Splitu",
       "family": "stem",
       "workType": "final",
       "level": "prijediplomski",
@@ -9310,7 +9310,7 @@
     {
       "id": "fgag--graduate--diplomski",
       "unitId": "fgag",
-      "unitName": "Fakultet gradevinarstva, arhitekture i geodezije u Splitu",
+      "unitName": "Fakultet građevinarstva, arhitekture i geodezije u Splitu",
       "family": "stem",
       "workType": "graduate",
       "level": "diplomski",
@@ -9338,7 +9338,7 @@
     {
       "id": "fgag--seminar--diplomski",
       "unitId": "fgag",
-      "unitName": "Fakultet gradevinarstva, arhitekture i geodezije u Splitu",
+      "unitName": "Fakultet građevinarstva, arhitekture i geodezije u Splitu",
       "family": "stem",
       "workType": "seminar",
       "level": "diplomski",
@@ -9375,7 +9375,7 @@
     {
       "id": "fgag--seminar--poslijediplomski",
       "unitId": "fgag",
-      "unitName": "Fakultet gradevinarstva, arhitekture i geodezije u Splitu",
+      "unitName": "Fakultet građevinarstva, arhitekture i geodezije u Splitu",
       "family": "stem",
       "workType": "seminar",
       "level": "poslijediplomski",
@@ -9412,7 +9412,7 @@
     {
       "id": "fgag--seminar--prijediplomski",
       "unitId": "fgag",
-      "unitName": "Fakultet gradevinarstva, arhitekture i geodezije u Splitu",
+      "unitName": "Fakultet građevinarstva, arhitekture i geodezije u Splitu",
       "family": "stem",
       "workType": "seminar",
       "level": "prijediplomski",
@@ -11677,7 +11677,7 @@
     {
       "id": "forenzika--final--prijediplomski",
       "unitId": "forenzika",
-      "unitName": "Fakultet za forenzicke znanosti",
+      "unitName": "Fakultet za forenzičke znanosti",
       "family": "stem",
       "workType": "final",
       "level": "prijediplomski",
@@ -11714,7 +11714,7 @@
     {
       "id": "forenzika--graduate--diplomski",
       "unitId": "forenzika",
-      "unitName": "Fakultet za forenzicke znanosti",
+      "unitName": "Fakultet za forenzičke znanosti",
       "family": "stem",
       "workType": "graduate",
       "level": "diplomski",
@@ -11830,7 +11830,7 @@
     {
       "id": "forenzika--seminar--diplomski",
       "unitId": "forenzika",
-      "unitName": "Fakultet za forenzicke znanosti",
+      "unitName": "Fakultet za forenzičke znanosti",
       "family": "stem",
       "workType": "seminar",
       "level": "diplomski",
@@ -11867,7 +11867,7 @@
     {
       "id": "forenzika--seminar--poslijediplomski",
       "unitId": "forenzika",
-      "unitName": "Fakultet za forenzicke znanosti",
+      "unitName": "Fakultet za forenzičke znanosti",
       "family": "stem",
       "workType": "seminar",
       "level": "poslijediplomski",
@@ -11904,7 +11904,7 @@
     {
       "id": "forenzika--seminar--prijediplomski",
       "unitId": "forenzika",
-      "unitName": "Fakultet za forenzicke znanosti",
+      "unitName": "Fakultet za forenzičke znanosti",
       "family": "stem",
       "workType": "seminar",
       "level": "prijediplomski",
@@ -13429,7 +13429,7 @@
     {
       "id": "ftrr--final--prijediplomski",
       "unitId": "ftrr",
-      "unitName": "Fakultet turizma i ruralnog razvoja u Pozegi",
+      "unitName": "Fakultet turizma i ruralnog razvoja u Požegi",
       "family": "social",
       "workType": "final",
       "level": "prijediplomski",
@@ -13463,7 +13463,7 @@
     {
       "id": "ftrr--graduate--diplomski",
       "unitId": "ftrr",
-      "unitName": "Fakultet turizma i ruralnog razvoja u Pozegi",
+      "unitName": "Fakultet turizma i ruralnog razvoja u Požegi",
       "family": "social",
       "workType": "graduate",
       "level": "diplomski",
@@ -13497,7 +13497,7 @@
     {
       "id": "ftrr--seminar--diplomski",
       "unitId": "ftrr",
-      "unitName": "Fakultet turizma i ruralnog razvoja u Pozegi",
+      "unitName": "Fakultet turizma i ruralnog razvoja u Požegi",
       "family": "social",
       "workType": "seminar",
       "level": "diplomski",
@@ -13534,7 +13534,7 @@
     {
       "id": "ftrr--seminar--poslijediplomski",
       "unitId": "ftrr",
-      "unitName": "Fakultet turizma i ruralnog razvoja u Pozegi",
+      "unitName": "Fakultet turizma i ruralnog razvoja u Požegi",
       "family": "social",
       "workType": "seminar",
       "level": "poslijediplomski",
@@ -13571,7 +13571,7 @@
     {
       "id": "ftrr--seminar--prijediplomski",
       "unitId": "ftrr",
-      "unitName": "Fakultet turizma i ruralnog razvoja u Pozegi",
+      "unitName": "Fakultet turizma i ruralnog razvoja u Požegi",
       "family": "social",
       "workType": "seminar",
       "level": "prijediplomski",
@@ -14783,7 +14783,7 @@
     {
       "id": "grafos--final--prijediplomski",
       "unitId": "grafos",
-      "unitName": "Gradevinski i arhitektonski fakultet Osijek",
+      "unitName": "Građevinski i arhitektonski fakultet Osijek",
       "family": "stem",
       "workType": "final",
       "level": "prijediplomski",
@@ -14823,7 +14823,7 @@
     {
       "id": "grafos--graduate--diplomski",
       "unitId": "grafos",
-      "unitName": "Gradevinski i arhitektonski fakultet Osijek",
+      "unitName": "Građevinski i arhitektonski fakultet Osijek",
       "family": "stem",
       "workType": "graduate",
       "level": "diplomski",
@@ -14863,7 +14863,7 @@
     {
       "id": "grafos--seminar--diplomski",
       "unitId": "grafos",
-      "unitName": "Gradevinski i arhitektonski fakultet Osijek",
+      "unitName": "Građevinski i arhitektonski fakultet Osijek",
       "family": "stem",
       "workType": "seminar",
       "level": "diplomski",
@@ -14900,7 +14900,7 @@
     {
       "id": "grafos--seminar--poslijediplomski",
       "unitId": "grafos",
-      "unitName": "Gradevinski i arhitektonski fakultet Osijek",
+      "unitName": "Građevinski i arhitektonski fakultet Osijek",
       "family": "stem",
       "workType": "seminar",
       "level": "poslijediplomski",
@@ -14937,7 +14937,7 @@
     {
       "id": "grafos--seminar--prijediplomski",
       "unitId": "grafos",
-      "unitName": "Gradevinski i arhitektonski fakultet Osijek",
+      "unitName": "Građevinski i arhitektonski fakultet Osijek",
       "family": "stem",
       "workType": "seminar",
       "level": "prijediplomski",
@@ -16505,7 +16505,7 @@
     {
       "id": "kbfdj--final--prijediplomski",
       "unitId": "kbfdj",
-      "unitName": "Katolicki bogoslovni fakultet u Djakovu",
+      "unitName": "Katolički bogoslovni fakultet u Đakovu",
       "family": "social",
       "workType": "final",
       "level": "prijediplomski",
@@ -16542,7 +16542,7 @@
     {
       "id": "kbfdj--graduate--diplomski",
       "unitId": "kbfdj",
-      "unitName": "Katolicki bogoslovni fakultet u Djakovu",
+      "unitName": "Katolički bogoslovni fakultet u Đakovu",
       "family": "social",
       "workType": "graduate",
       "level": "diplomski",
@@ -16612,7 +16612,7 @@
     {
       "id": "kbfdj--seminar--diplomski",
       "unitId": "kbfdj",
-      "unitName": "Katolicki bogoslovni fakultet u Djakovu",
+      "unitName": "Katolički bogoslovni fakultet u Đakovu",
       "family": "social",
       "workType": "seminar",
       "level": "diplomski",
@@ -16649,7 +16649,7 @@
     {
       "id": "kbfdj--seminar--poslijediplomski",
       "unitId": "kbfdj",
-      "unitName": "Katolicki bogoslovni fakultet u Djakovu",
+      "unitName": "Katolički bogoslovni fakultet u Đakovu",
       "family": "social",
       "workType": "seminar",
       "level": "poslijediplomski",
@@ -16686,7 +16686,7 @@
     {
       "id": "kbfdj--seminar--prijediplomski",
       "unitId": "kbfdj",
-      "unitName": "Katolicki bogoslovni fakultet u Djakovu",
+      "unitName": "Katolički bogoslovni fakultet u Đakovu",
       "family": "social",
       "workType": "seminar",
       "level": "prijediplomski",
@@ -17368,7 +17368,7 @@
     {
       "id": "kifos--final--prijediplomski",
       "unitId": "kifos",
-      "unitName": "Kinezioloski fakultet Osijek",
+      "unitName": "Kineziološki fakultet Osijek",
       "family": "social",
       "workType": "final",
       "level": "prijediplomski",
@@ -17447,7 +17447,7 @@
     {
       "id": "kifos--graduate--diplomski",
       "unitId": "kifos",
-      "unitName": "Kinezioloski fakultet Osijek",
+      "unitName": "Kineziološki fakultet Osijek",
       "family": "social",
       "workType": "graduate",
       "level": "diplomski",
@@ -17526,7 +17526,7 @@
     {
       "id": "kifos--seminar--diplomski",
       "unitId": "kifos",
-      "unitName": "Kinezioloski fakultet Osijek",
+      "unitName": "Kineziološki fakultet Osijek",
       "family": "social",
       "workType": "seminar",
       "level": "diplomski",
@@ -17563,7 +17563,7 @@
     {
       "id": "kifos--seminar--poslijediplomski",
       "unitId": "kifos",
-      "unitName": "Kinezioloski fakultet Osijek",
+      "unitName": "Kineziološki fakultet Osijek",
       "family": "social",
       "workType": "seminar",
       "level": "poslijediplomski",
@@ -17600,7 +17600,7 @@
     {
       "id": "kifos--seminar--prijediplomski",
       "unitId": "kifos",
-      "unitName": "Kinezioloski fakultet Osijek",
+      "unitName": "Kineziološki fakultet Osijek",
       "family": "social",
       "workType": "seminar",
       "level": "prijediplomski",
@@ -21814,7 +21814,7 @@
     {
       "id": "oss--final--prijediplomski",
       "unitId": "oss",
-      "unitName": "Sveucilisni odjel za strucne studije (Split)",
+      "unitName": "Sveučilišni odjel za stručne studije (Split)",
       "family": "mixed",
       "workType": "final",
       "level": "prijediplomski",
@@ -21888,7 +21888,7 @@
     {
       "id": "oss--graduate--diplomski",
       "unitId": "oss",
-      "unitName": "Sveucilisni odjel za strucne studije (Split)",
+      "unitName": "Sveučilišni odjel za stručne studije (Split)",
       "family": "mixed",
       "workType": "graduate",
       "level": "diplomski",
@@ -21962,7 +21962,7 @@
     {
       "id": "oss--seminar--diplomski",
       "unitId": "oss",
-      "unitName": "Sveucilisni odjel za strucne studije (Split)",
+      "unitName": "Sveučilišni odjel za stručne studije (Split)",
       "family": "mixed",
       "workType": "seminar",
       "level": "diplomski",
@@ -21999,7 +21999,7 @@
     {
       "id": "oss--seminar--poslijediplomski",
       "unitId": "oss",
-      "unitName": "Sveucilisni odjel za strucne studije (Split)",
+      "unitName": "Sveučilišni odjel za stručne studije (Split)",
       "family": "mixed",
       "workType": "seminar",
       "level": "poslijediplomski",
@@ -22036,7 +22036,7 @@
     {
       "id": "oss--seminar--prijediplomski",
       "unitId": "oss",
-      "unitName": "Sveucilisni odjel za strucne studije (Split)",
+      "unitName": "Sveučilišni odjel za stručne studije (Split)",
       "family": "mixed",
       "workType": "seminar",
       "level": "prijediplomski",
@@ -22073,7 +22073,7 @@
     {
       "id": "oss--specialist--poslijediplomski",
       "unitId": "oss",
-      "unitName": "Sveucilisni odjel za strucne studije (Split)",
+      "unitName": "Sveučilišni odjel za stručne studije (Split)",
       "family": "mixed",
       "workType": "specialist",
       "level": "poslijediplomski",
@@ -23622,7 +23622,7 @@
     {
       "id": "pmfst--final--prijediplomski",
       "unitId": "pmfst",
-      "unitName": "Prirodoslovno-matematicki fakultet u Splitu",
+      "unitName": "Prirodoslovno-matematički fakultet u Splitu",
       "family": "stem",
       "workType": "final",
       "level": "prijediplomski",
@@ -23689,7 +23689,7 @@
     {
       "id": "pmfst--graduate--diplomski",
       "unitId": "pmfst",
-      "unitName": "Prirodoslovno-matematicki fakultet u Splitu",
+      "unitName": "Prirodoslovno-matematički fakultet u Splitu",
       "family": "stem",
       "workType": "graduate",
       "level": "diplomski",
@@ -23726,7 +23726,7 @@
     {
       "id": "pmfst--seminar--diplomski",
       "unitId": "pmfst",
-      "unitName": "Prirodoslovno-matematicki fakultet u Splitu",
+      "unitName": "Prirodoslovno-matematički fakultet u Splitu",
       "family": "stem",
       "workType": "seminar",
       "level": "diplomski",
@@ -23763,7 +23763,7 @@
     {
       "id": "pmfst--seminar--poslijediplomski",
       "unitId": "pmfst",
-      "unitName": "Prirodoslovno-matematicki fakultet u Splitu",
+      "unitName": "Prirodoslovno-matematički fakultet u Splitu",
       "family": "stem",
       "workType": "seminar",
       "level": "poslijediplomski",
@@ -23800,7 +23800,7 @@
     {
       "id": "pmfst--seminar--prijediplomski",
       "unitId": "pmfst",
-      "unitName": "Prirodoslovno-matematicki fakultet u Splitu",
+      "unitName": "Prirodoslovno-matematički fakultet u Splitu",
       "family": "stem",
       "workType": "seminar",
       "level": "prijediplomski",
@@ -27276,7 +27276,7 @@
     {
       "id": "simet--final--prijediplomski",
       "unitId": "simet",
-      "unitName": "Metalurski fakultet",
+      "unitName": "Metalurški fakultet",
       "family": "stem",
       "workType": "final",
       "level": "prijediplomski",
@@ -27353,7 +27353,7 @@
     {
       "id": "simet--graduate--diplomski",
       "unitId": "simet",
-      "unitName": "Metalurski fakultet",
+      "unitName": "Metalurški fakultet",
       "family": "stem",
       "workType": "graduate",
       "level": "diplomski",
@@ -27390,7 +27390,7 @@
     {
       "id": "simet--seminar--diplomski",
       "unitId": "simet",
-      "unitName": "Metalurski fakultet",
+      "unitName": "Metalurški fakultet",
       "family": "stem",
       "workType": "seminar",
       "level": "diplomski",
@@ -27427,7 +27427,7 @@
     {
       "id": "simet--seminar--poslijediplomski",
       "unitId": "simet",
-      "unitName": "Metalurski fakultet",
+      "unitName": "Metalurški fakultet",
       "family": "stem",
       "workType": "seminar",
       "level": "poslijediplomski",
@@ -27464,7 +27464,7 @@
     {
       "id": "simet--seminar--prijediplomski",
       "unitId": "simet",
-      "unitName": "Metalurski fakultet",
+      "unitName": "Metalurški fakultet",
       "family": "stem",
       "workType": "seminar",
       "level": "prijediplomski",
@@ -27501,7 +27501,7 @@
     {
       "id": "sois-ft--final--prijediplomski",
       "unitId": "sois-ft",
-      "unitName": "Sveuciliste obrane i sigurnosti \"Dr. Franjo Tudjman\"",
+      "unitName": "Sveučilište obrane i sigurnosti \"Dr. Franjo Tuđman\"",
       "family": "mixed",
       "workType": "final",
       "level": "prijediplomski",
@@ -27590,7 +27590,7 @@
     {
       "id": "sois-ft--graduate--diplomski",
       "unitId": "sois-ft",
-      "unitName": "Sveuciliste obrane i sigurnosti \"Dr. Franjo Tudjman\"",
+      "unitName": "Sveučilište obrane i sigurnosti \"Dr. Franjo Tuđman\"",
       "family": "mixed",
       "workType": "graduate",
       "level": "diplomski",
@@ -27627,7 +27627,7 @@
     {
       "id": "sois-ft--seminar--diplomski",
       "unitId": "sois-ft",
-      "unitName": "Sveuciliste obrane i sigurnosti \"Dr. Franjo Tudjman\"",
+      "unitName": "Sveučilište obrane i sigurnosti \"Dr. Franjo Tuđman\"",
       "family": "mixed",
       "workType": "seminar",
       "level": "diplomski",
@@ -27664,7 +27664,7 @@
     {
       "id": "sois-ft--seminar--poslijediplomski",
       "unitId": "sois-ft",
-      "unitName": "Sveuciliste obrane i sigurnosti \"Dr. Franjo Tudjman\"",
+      "unitName": "Sveučilište obrane i sigurnosti \"Dr. Franjo Tuđman\"",
       "family": "mixed",
       "workType": "seminar",
       "level": "poslijediplomski",
@@ -27701,7 +27701,7 @@
     {
       "id": "sois-ft--seminar--prijediplomski",
       "unitId": "sois-ft",
-      "unitName": "Sveuciliste obrane i sigurnosti \"Dr. Franjo Tudjman\"",
+      "unitName": "Sveučilište obrane i sigurnosti \"Dr. Franjo Tuđman\"",
       "family": "mixed",
       "workType": "seminar",
       "level": "prijediplomski",
@@ -27958,7 +27958,7 @@
     {
       "id": "teho--final--prijediplomski",
       "unitId": "teho",
-      "unitName": "Tehnicki odjel (UNISB)",
+      "unitName": "Tehnički odjel (UNISB)",
       "family": "stem",
       "workType": "final",
       "level": "prijediplomski",
@@ -27995,7 +27995,7 @@
     {
       "id": "teho--graduate--diplomski",
       "unitId": "teho",
-      "unitName": "Tehnicki odjel (UNISB)",
+      "unitName": "Tehnički odjel (UNISB)",
       "family": "stem",
       "workType": "graduate",
       "level": "diplomski",
@@ -28028,7 +28028,7 @@
     {
       "id": "teho--seminar--diplomski",
       "unitId": "teho",
-      "unitName": "Tehnicki odjel (UNISB)",
+      "unitName": "Tehnički odjel (UNISB)",
       "family": "stem",
       "workType": "seminar",
       "level": "diplomski",
@@ -28065,7 +28065,7 @@
     {
       "id": "teho--seminar--poslijediplomski",
       "unitId": "teho",
-      "unitName": "Tehnicki odjel (UNISB)",
+      "unitName": "Tehnički odjel (UNISB)",
       "family": "stem",
       "workType": "seminar",
       "level": "poslijediplomski",
@@ -28102,7 +28102,7 @@
     {
       "id": "teho--seminar--prijediplomski",
       "unitId": "teho",
-      "unitName": "Tehnicki odjel (UNISB)",
+      "unitName": "Tehnički odjel (UNISB)",
       "family": "stem",
       "workType": "seminar",
       "level": "prijediplomski",
@@ -28139,7 +28139,7 @@
     {
       "id": "tfpu--final--prijediplomski",
       "unitId": "tfpu",
-      "unitName": "Tehnicki fakultet u Puli",
+      "unitName": "Tehnički fakultet u Puli",
       "family": "stem",
       "workType": "final",
       "level": "prijediplomski",
@@ -28175,7 +28175,7 @@
     {
       "id": "tfpu--graduate--diplomski",
       "unitId": "tfpu",
-      "unitName": "Tehnicki fakultet u Puli",
+      "unitName": "Tehnički fakultet u Puli",
       "family": "stem",
       "workType": "graduate",
       "level": "diplomski",
@@ -28211,7 +28211,7 @@
     {
       "id": "tfpu--seminar--diplomski",
       "unitId": "tfpu",
-      "unitName": "Tehnicki fakultet u Puli",
+      "unitName": "Tehnički fakultet u Puli",
       "family": "stem",
       "workType": "seminar",
       "level": "diplomski",
@@ -28248,7 +28248,7 @@
     {
       "id": "tfpu--seminar--poslijediplomski",
       "unitId": "tfpu",
-      "unitName": "Tehnicki fakultet u Puli",
+      "unitName": "Tehnički fakultet u Puli",
       "family": "stem",
       "workType": "seminar",
       "level": "poslijediplomski",
@@ -28285,7 +28285,7 @@
     {
       "id": "tfpu--seminar--prijediplomski",
       "unitId": "tfpu",
-      "unitName": "Tehnicki fakultet u Puli",
+      "unitName": "Tehnički fakultet u Puli",
       "family": "stem",
       "workType": "seminar",
       "level": "prijediplomski",
@@ -29505,7 +29505,7 @@
     {
       "id": "umas--final--prijediplomski",
       "unitId": "umas",
-      "unitName": "Umjetnicka akademija u Splitu",
+      "unitName": "Umjetnička akademija u Splitu",
       "family": "arts",
       "workType": "final",
       "level": "prijediplomski",
@@ -29579,7 +29579,7 @@
     {
       "id": "umas--graduate--diplomski",
       "unitId": "umas",
-      "unitName": "Umjetnicka akademija u Splitu",
+      "unitName": "Umjetnička akademija u Splitu",
       "family": "arts",
       "workType": "graduate",
       "level": "diplomski",
@@ -29653,7 +29653,7 @@
     {
       "id": "umas--seminar--diplomski",
       "unitId": "umas",
-      "unitName": "Umjetnicka akademija u Splitu",
+      "unitName": "Umjetnička akademija u Splitu",
       "family": "arts",
       "workType": "seminar",
       "level": "diplomski",
@@ -29690,7 +29690,7 @@
     {
       "id": "umas--seminar--poslijediplomski",
       "unitId": "umas",
-      "unitName": "Umjetnicka akademija u Splitu",
+      "unitName": "Umjetnička akademija u Splitu",
       "family": "arts",
       "workType": "seminar",
       "level": "poslijediplomski",
@@ -29727,7 +29727,7 @@
     {
       "id": "umas--seminar--prijediplomski",
       "unitId": "umas",
-      "unitName": "Umjetnicka akademija u Splitu",
+      "unitName": "Umjetnička akademija u Splitu",
       "family": "arts",
       "workType": "seminar",
       "level": "prijediplomski",
@@ -34384,7 +34384,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-20T03:37:07.949Z",
-  "generatedFromCommit": "ff364a4794d7e746b31983a8ddd4a8f15fec5da7",
+  "generatedAt": "2026-12-22T02:22:37.296Z",
+  "generatedFromCommit": "7bae80d6d4117e3857afd7db331e63f2c7d01551",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

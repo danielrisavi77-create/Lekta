@@ -4,6 +4,7 @@ import { renderPricingReceipt } from '../../shared/pricing-receipt';
 import { renderPricingLetter } from '../../shared/pricing-letter';
 import { loadProductionConfig, paidOffersLive } from '../../config/production-config';
 import { bindSectionScenes } from '../../shared/section-scenes';
+import { mountDemoVideo } from './demo-video';
 import '../../shared/ui-boot';
 import '../../shared/page-chrome.css';
 import '../../shared/page-app.css';
@@ -11,8 +12,8 @@ import '../../shared/page-app.css';
 /**
  * ULAZ RUTE `/saznaj-vise/`.
  *
- * Stranicu cini devet landing sekcija, a samo DVIJE trebaju JS: popis provjera (`#checkGrid`) i
- * cjenik (`#pricingReceipt` + `#pricingLetter`). Ostalih sedam je staticki sadrzaj i ne dira se.
+ * Stranicu cini devet landing sekcija, a samo TRI trebaju JS: popis provjera (`#checkGrid`),
+ * cjenik (`#pricingReceipt` + `#pricingLetter`) i demo video. Ostalih sest je staticki sadrzaj i ne dira se.
  *
  * NE UVOZI `src/ui/app.ts`. To je cijela poanta ove rute: analizator nosi svoje modulsko stanje,
  * intake gate, Web Worker i pola megabajta grafa, a ovoj stranici treba popis provjera i cjenik.
@@ -58,6 +59,7 @@ function start(): void {
   if (checks) renderChecks(checks);
 
   bindSectionScenes(document);
+  mountDemoVideo();
 
   // Konfiguracija se cita JEDNOM i prosljedjuje: funkcije je primaju kao argument bas zato da
   // dvije strane ne mogu vidjeti razlicito stanje.
