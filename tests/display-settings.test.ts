@@ -957,7 +957,7 @@ describe('Z6 ugovor s pre-paint skriptom i CSS-om', () => {
   const RUTE = [
     'src/routes/intake/main.ts', 'src/routes/workspace/main.ts',
     'src/routes/learn-more/main.ts', 'src/routes/my-work/main.ts',
-    'src/main.ts', 'src/shared/page-boot.ts',
+    'src/shared/page-boot.ts',
   ] as const;
   const UVOZ_UCINKA = "import './display-settings.css'";
 
