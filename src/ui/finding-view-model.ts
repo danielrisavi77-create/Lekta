@@ -106,7 +106,8 @@ function severity(value: string): FindingSeverity {
 }
 
 function matchingCheck(issue: Issue, checks: Check[]): Check | undefined {
-  return checks.find((check) => check.issue === issue || check.issue?.title === issue.title || check.title === issue.title);
+  const linked = issue.checkId ? checks.find((check) => check.id === issue.checkId) : undefined;
+  return linked ?? checks.find((check) => check.issue === issue || check.issue?.title === issue.title || check.title === issue.title);
 }
 
 function matchingTriage(issue: Issue, check: Check | undefined, triage: TriageModel | undefined): TriageFinding | undefined {
@@ -186,7 +187,8 @@ export function buildFindingViewModels(
   return issues.map((issue, originalIndex) => {
     const check = matchingCheck(issue, checks);
     const triage = matchingTriage(issue, check, result.details?.triage);
-    const manual = check?.id === 'structure.sections.profile' && sectionTargets === 0;
+    // Margine same naslovnice popravak namjerno ne dira (`buildRepairableItems`), pa ni kartica ne nudi.
+    const manual = check?.coverOnly === true || (check?.id === 'structure.sections.profile' && sectionTargets === 0);
     const fixability = manual ? 'manual' : triage?.fixability || 'manual';
     const base = `finding:${slug(issue.category)}:${slug(issue.title)}`;
     const duplicate = used.get(base) || 0;
@@ -207,7 +209,7 @@ export function buildFindingViewModels(
       scope: scopeFor(issue, triage, check?.id),
       fixability,
       autoRepairable: !manual && !!triage?.fixId,
-      matchKeys: [...new Set([issue.title, check?.title].filter((v): v is string => !!v))],
+      matchKeys: [...new Set([issue.title, check?.coverOnly ? undefined : check?.title].filter((v): v is string => !!v))],
       ...(tool ? { tool } : {}),
       status: state.status,
       ...(state.ignoredReason ? { ignoredReason: state.ignoredReason } : {}),

@@ -145,6 +145,16 @@ function findCheckForDimension(checks: AnalyzedCheck[], dimension: string): Anal
 }
 
 /**
+ * Naslov provjere kojom se stavka veze uz nalaz i ishod. Provjera iz rezultata ima prednost pred
+ * `CHECK_TITLE`, jer format papira ima dinamican naslov kojeg ondje nema: bez toga se A4 popravio,
+ * a izvjestaj ga je istodobno vodio pod "ostaje za rucnu provjeru".
+ */
+function matchKeysFor(dimension: string, checks: AnalyzedCheck[]): { matchKeys?: string[] } {
+  const title = findCheckForDimension(checks, dimension)?.title ?? CHECK_TITLE[dimension];
+  return title ? { matchKeys: [title] } : {};
+}
+
+/**
  * Dokaz uz pravilo (stranica upute + datum provjere), kad ga pecena mapa nosi.
  *
  * Vraca `{}` kad nema nijednog podatka, da stavka ne dobije prazan `provenance` objekt koji bi
@@ -241,7 +251,7 @@ export function buildRepairableItems(
         // korisnik ne razlikuje fakultetsku preporuku od nase opce higijene.
         authority: 'faculty-recommendation',
         ...provenanceOf(e),
-        ...(CHECK_TITLE[e.checkId] ? { matchKeys: [CHECK_TITLE[e.checkId]] } : {}),
+        ...matchKeysFor(e.checkId, checks),
       }));
       continue;
     }
@@ -261,7 +271,7 @@ export function buildRepairableItems(
       // Verificirano pravilo fakulteta: jedina kategorija koja ulazi u ocjenu.
       authority: 'faculty-rule',
       ...provenanceOf(e),
-      ...(CHECK_TITLE[e.checkId] ? { matchKeys: [CHECK_TITLE[e.checkId]] } : {}),
+      ...matchKeysFor(e.checkId, checks),
     }));
   }
   return out;
@@ -696,8 +706,9 @@ export function headingFormatRepairableItem(checks: AnalyzedCheck[], profile: an
       fixerId: 'heading-format-fixer',
       label: 'Oblikovanje naslova po razinama',
       params: { targets },
-      violated: isViolated('heading-format', checks),
-      matchKeys: [CHECK_TITLE['heading-format']],
+      // Poravnanje naslova je zasebna provjera, a postavlja ga isti fixer.
+      violated: isViolated('heading-format', checks) || (alignLeft && isViolated('heading-align', checks)),
+      matchKeys: alignLeft ? [CHECK_TITLE['heading-format'], CHECK_TITLE['heading-align']] : [CHECK_TITLE['heading-format']],
     },
   ];
 }
@@ -1684,9 +1695,9 @@ export function tocFieldItem(result: any, profile: any): RepairableItem[] {
       label: 'Sadržaj: pretvori u živo TOC polje (Word ga sam ažurira)',
       params: { target: { sadrzajParagraphIndex: sadrzajIdx } },
       violated: true,
-      // Namjerno BEZ matchKeys: ova stavka se nudi neovisno o tome je li "Sadrzaj dokumenta"
-      // check prekrsen (cesto je vec 'pass', jer paragraf "Sadrzaj" vec postoji), pa nema
-      // pojedinacan nalaz na kartici rezultata kojem bi je trebalo vezati (RESULT-03).
+      // Stavka se nudi i kad "Sadrzaj dokumenta" prolazi (rucni sadrzaj); tada nema nalaza kojem bi
+      // je trebalo vezati (RESULT-03). Kad provjera pada, ovaj je zahvat rjesava, pa se veze.
+      ...(isViolated('toc', result?.checks ?? []) ? { matchKeys: [CHECK_TITLE.toc] } : {}),
     },
   ];
 }

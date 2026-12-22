@@ -4,8 +4,8 @@
     "root": "tests/fixtures/docx",
     "excludesSynthetic": true,
     "contentStored": false,
-    "targetedCheckCount": 0,
-    "measuresRepairEffectiveness": false,
+    "targetedCheckCount": 5,
+    "measuresRepairEffectiveness": true,
     "detectsRepairRegression": true
   },
   "manifest": [
@@ -117,7 +117,8 @@
       ],
       "visibleTextProblems": [],
       "error": null,
-      "statusChanges": []
+      "statusChanges": [],
+      "untargetedResolvedChecks": []
     },
     {
       "documentId": "fer-diplomski-uskladjen",
@@ -169,7 +170,8 @@
       ],
       "visibleTextProblems": [],
       "error": null,
-      "statusChanges": []
+      "statusChanges": [],
+      "untargetedResolvedChecks": []
     },
     {
       "documentId": "ffzg-filozofija-diplomski",
@@ -177,7 +179,7 @@
       "profileId": "ffzg-filozofija-diplomski",
       "holdout": false,
       "expectationProvenance": "derived",
-      "outcome": "review",
+      "outcome": "pass",
       "before": {
         "checkCount": 19,
         "passCount": 12,
@@ -199,65 +201,8 @@
       "changedFixerIds": [
         "toc-field-fixer"
       ],
-      "targetedCheckCount": 0,
-      "targetedResolvedCount": 0,
-      "targetedUnresolvedCount": 0,
-      "autoUnresolvedCount": 0,
-      "autoUnresolvedChecks": [],
-      "assistedUnresolvedCount": 0,
-      "assistedUnresolvedChecks": [],
-      "awaitingConfirmationCount": 0,
-      "manualOnlyCount": 3,
-      "unmappedMatchKeys": [],
-      "passRegressionCount": 0,
-      "passRegressionChecks": [],
-      "outputReadable": true,
-      "packageWellFormed": true,
-      "malformedParts": [],
-      "secondPassNoOp": true,
-      "integrityFailure": null,
-      "manualReviewRequired": true,
-      "manualReviewReasons": [
-        "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
-        "postoji-asistirana-stavka-koja-traži-potvrdu"
-      ],
-      "visibleTextProblems": [],
-      "error": null,
-      "statusChanges": [
-        "toc.present:fail->pass"
-      ]
-    },
-    {
-      "documentId": "mef-doktorski-disertacija",
-      "fileName": "mef-doktorski-disertacija.docx",
-      "profileId": "mef-doktorski",
-      "holdout": false,
-      "expectationProvenance": "derived",
-      "outcome": "review",
-      "before": {
-        "checkCount": 19,
-        "passCount": 8,
-        "score": 80
-      },
-      "after": {
-        "checkCount": 19,
-        "passCount": 9,
-        "score": 91
-      },
-      "beforeEntryCount": 4,
-      "afterEntryCount": 4,
-      "droppedEntryCount": 0,
-      "removedByFixers": [],
-      "offeredFixerIds": [
-        "section-insert-fixer",
-        "toc-field-fixer",
-        "consistency-fixer"
-      ],
-      "changedFixerIds": [
-        "toc-field-fixer"
-      ],
-      "targetedCheckCount": 0,
-      "targetedResolvedCount": 0,
+      "targetedCheckCount": 1,
+      "targetedResolvedCount": 1,
       "targetedUnresolvedCount": 0,
       "autoUnresolvedCount": 0,
       "autoUnresolvedChecks": [],
@@ -282,40 +227,40 @@
       "error": null,
       "statusChanges": [
         "toc.present:fail->pass"
-      ]
+      ],
+      "untargetedResolvedChecks": []
     },
     {
-      "documentId": "pmf-matematika-uskladjen",
-      "fileName": "pmf-matematika-uskladjen.docx",
-      "profileId": "pmf-matematika-graduate",
+      "documentId": "mef-doktorski-disertacija",
+      "fileName": "mef-doktorski-disertacija.docx",
+      "profileId": "mef-doktorski",
       "holdout": false,
       "expectationProvenance": "derived",
-      "outcome": "review",
+      "outcome": "pass",
       "before": {
         "checkCount": 19,
-        "passCount": 9,
-        "score": 90
+        "passCount": 8,
+        "score": 80
       },
       "after": {
         "checkCount": 19,
-        "passCount": 10,
-        "score": 100
+        "passCount": 9,
+        "score": 91
       },
       "beforeEntryCount": 4,
       "afterEntryCount": 4,
       "droppedEntryCount": 0,
       "removedByFixers": [],
       "offeredFixerIds": [
-        "line-spacing-fixer",
-        "margins-fixer",
+        "section-insert-fixer",
         "toc-field-fixer",
         "consistency-fixer"
       ],
       "changedFixerIds": [
         "toc-field-fixer"
       ],
-      "targetedCheckCount": 0,
-      "targetedResolvedCount": 0,
+      "targetedCheckCount": 1,
+      "targetedResolvedCount": 1,
       "targetedUnresolvedCount": 0,
       "autoUnresolvedCount": 0,
       "autoUnresolvedChecks": [],
@@ -340,7 +285,67 @@
       "error": null,
       "statusChanges": [
         "toc.present:fail->pass"
-      ]
+      ],
+      "untargetedResolvedChecks": []
+    },
+    {
+      "documentId": "pmf-matematika-uskladjen",
+      "fileName": "pmf-matematika-uskladjen.docx",
+      "profileId": "pmf-matematika-graduate",
+      "holdout": false,
+      "expectationProvenance": "derived",
+      "outcome": "pass",
+      "before": {
+        "checkCount": 19,
+        "passCount": 9,
+        "score": 90
+      },
+      "after": {
+        "checkCount": 19,
+        "passCount": 10,
+        "score": 100
+      },
+      "beforeEntryCount": 4,
+      "afterEntryCount": 4,
+      "droppedEntryCount": 0,
+      "removedByFixers": [],
+      "offeredFixerIds": [
+        "line-spacing-fixer",
+        "margins-fixer",
+        "toc-field-fixer",
+        "consistency-fixer"
+      ],
+      "changedFixerIds": [
+        "toc-field-fixer"
+      ],
+      "targetedCheckCount": 1,
+      "targetedResolvedCount": 1,
+      "targetedUnresolvedCount": 0,
+      "autoUnresolvedCount": 0,
+      "autoUnresolvedChecks": [],
+      "assistedUnresolvedCount": 0,
+      "assistedUnresolvedChecks": [],
+      "awaitingConfirmationCount": 0,
+      "manualOnlyCount": 0,
+      "unmappedMatchKeys": [],
+      "passRegressionCount": 0,
+      "passRegressionChecks": [],
+      "outputReadable": true,
+      "packageWellFormed": true,
+      "malformedParts": [],
+      "secondPassNoOp": true,
+      "integrityFailure": null,
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
+        "postoji-asistirana-stavka-koja-traži-potvrdu"
+      ],
+      "visibleTextProblems": [],
+      "error": null,
+      "statusChanges": [
+        "toc.present:fail->pass"
+      ],
+      "untargetedResolvedChecks": []
     },
     {
       "documentId": "pmf-matematika-zasticeni-odlomci",
@@ -348,7 +353,7 @@
       "profileId": "pmf-matematika-graduate",
       "holdout": false,
       "expectationProvenance": "derived",
-      "outcome": "review",
+      "outcome": "pass",
       "before": {
         "checkCount": 19,
         "passCount": 9,
@@ -373,8 +378,65 @@
       "changedFixerIds": [
         "toc-field-fixer"
       ],
-      "targetedCheckCount": 0,
-      "targetedResolvedCount": 0,
+      "targetedCheckCount": 1,
+      "targetedResolvedCount": 1,
+      "targetedUnresolvedCount": 0,
+      "autoUnresolvedCount": 0,
+      "autoUnresolvedChecks": [],
+      "assistedUnresolvedCount": 0,
+      "assistedUnresolvedChecks": [],
+      "awaitingConfirmationCount": 0,
+      "manualOnlyCount": 0,
+      "unmappedMatchKeys": [],
+      "passRegressionCount": 0,
+      "passRegressionChecks": [],
+      "outputReadable": true,
+      "packageWellFormed": true,
+      "malformedParts": [],
+      "secondPassNoOp": true,
+      "integrityFailure": null,
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
+        "postoji-asistirana-stavka-koja-traži-potvrdu"
+      ],
+      "visibleTextProblems": [],
+      "error": null,
+      "statusChanges": [
+        "toc.present:fail->pass"
+      ],
+      "untargetedResolvedChecks": []
+    },
+    {
+      "documentId": "ttf-diplomski-arial",
+      "fileName": "ttf-diplomski-arial.docx",
+      "profileId": "ttf-diplomski",
+      "holdout": false,
+      "expectationProvenance": "derived",
+      "outcome": "pass",
+      "before": {
+        "checkCount": 19,
+        "passCount": 13,
+        "score": 89
+      },
+      "after": {
+        "checkCount": 19,
+        "passCount": 14,
+        "score": 95
+      },
+      "beforeEntryCount": 4,
+      "afterEntryCount": 4,
+      "droppedEntryCount": 0,
+      "removedByFixers": [],
+      "offeredFixerIds": [
+        "toc-field-fixer",
+        "consistency-fixer"
+      ],
+      "changedFixerIds": [
+        "toc-field-fixer"
+      ],
+      "targetedCheckCount": 1,
+      "targetedResolvedCount": 1,
       "targetedUnresolvedCount": 0,
       "autoUnresolvedCount": 0,
       "autoUnresolvedChecks": [],
@@ -399,69 +461,14 @@
       "error": null,
       "statusChanges": [
         "toc.present:fail->pass"
-      ]
-    },
-    {
-      "documentId": "ttf-diplomski-arial",
-      "fileName": "ttf-diplomski-arial.docx",
-      "profileId": "ttf-diplomski",
-      "holdout": false,
-      "expectationProvenance": "derived",
-      "outcome": "review",
-      "before": {
-        "checkCount": 19,
-        "passCount": 13,
-        "score": 89
-      },
-      "after": {
-        "checkCount": 19,
-        "passCount": 14,
-        "score": 95
-      },
-      "beforeEntryCount": 4,
-      "afterEntryCount": 4,
-      "droppedEntryCount": 0,
-      "removedByFixers": [],
-      "offeredFixerIds": [
-        "toc-field-fixer",
-        "consistency-fixer"
       ],
-      "changedFixerIds": [
-        "toc-field-fixer"
-      ],
-      "targetedCheckCount": 0,
-      "targetedResolvedCount": 0,
-      "targetedUnresolvedCount": 0,
-      "autoUnresolvedCount": 0,
-      "autoUnresolvedChecks": [],
-      "assistedUnresolvedCount": 0,
-      "assistedUnresolvedChecks": [],
-      "awaitingConfirmationCount": 0,
-      "manualOnlyCount": 2,
-      "unmappedMatchKeys": [],
-      "passRegressionCount": 0,
-      "passRegressionChecks": [],
-      "outputReadable": true,
-      "packageWellFormed": true,
-      "malformedParts": [],
-      "secondPassNoOp": true,
-      "integrityFailure": null,
-      "manualReviewRequired": true,
-      "manualReviewReasons": [
-        "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
-        "postoji-asistirana-stavka-koja-traži-potvrdu"
-      ],
-      "visibleTextProblems": [],
-      "error": null,
-      "statusChanges": [
-        "toc.present:fail->pass"
-      ]
+      "untargetedResolvedChecks": []
     }
   ],
   "summary": {
     "documentCount": 7,
-    "passCount": 0,
-    "reviewCount": 5,
+    "passCount": 5,
+    "reviewCount": 0,
     "failCount": 0,
     "integrityFailureCount": 0,
     "noOpCount": 2,
@@ -469,13 +476,13 @@
     "manualReviewCount": 7,
     "passRegressionCount": 0,
     "passRegressionChecks": [],
-    "targetedCheckCount": 0,
-    "targetedResolvedCount": 0,
+    "targetedCheckCount": 5,
+    "targetedResolvedCount": 5,
     "autoUnresolvedCount": 0,
     "autoUnresolvedChecks": [],
     "assistedUnresolvedCount": 0,
     "awaitingConfirmationCount": 0,
-    "manualOnlyCount": 15,
+    "manualOnlyCount": 10,
     "holdoutCount": 0,
     "independentlyConfirmedCount": 0
   },
@@ -532,7 +539,8 @@
       ],
       "visibleTextProblems": [],
       "error": null,
-      "statusChanges": []
+      "statusChanges": [],
+      "untargetedResolvedChecks": []
     },
     {
       "documentId": "fpzg-novinarstvo-bibliografija",
@@ -602,7 +610,8 @@
         "format.justify.body:warn->pass",
         "format.size.body:fail->pass",
         "format.spacing.body:fail->pass"
-      ]
+      ],
+      "untargetedResolvedChecks": []
     },
     {
       "documentId": "grf-diplomski-neuskladjen",
@@ -635,15 +644,15 @@
         "margins-fixer",
         "paper-size-fixer"
       ],
-      "targetedCheckCount": 3,
-      "targetedResolvedCount": 3,
+      "targetedCheckCount": 4,
+      "targetedResolvedCount": 4,
       "targetedUnresolvedCount": 0,
       "autoUnresolvedCount": 0,
       "autoUnresolvedChecks": [],
       "assistedUnresolvedCount": 0,
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
-      "manualOnlyCount": 4,
+      "manualOnlyCount": 3,
       "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
@@ -663,7 +672,8 @@
         "format.size.body:fail->pass",
         "page.margins:fail->pass",
         "page.size.a4-list:warn->pass"
-      ]
+      ],
+      "untargetedResolvedChecks": []
     },
     {
       "documentId": "lo-fpzg-zavrsni-neuskladjen",
@@ -703,15 +713,15 @@
         "paper-size-fixer",
         "alignment-fixer"
       ],
-      "targetedCheckCount": 4,
-      "targetedResolvedCount": 4,
+      "targetedCheckCount": 5,
+      "targetedResolvedCount": 5,
       "targetedUnresolvedCount": 0,
       "autoUnresolvedCount": 0,
       "autoUnresolvedChecks": [],
       "assistedUnresolvedCount": 0,
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
-      "manualOnlyCount": 5,
+      "manualOnlyCount": 4,
       "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
@@ -733,7 +743,8 @@
         "format.size.body:fail->pass",
         "format.spacing.body:fail->pass",
         "page.size.a4:warn->pass"
-      ]
+      ],
+      "untargetedResolvedChecks": []
     },
     {
       "documentId": "lo-fpzg-zavrsni-uskladjen",
@@ -787,7 +798,8 @@
       ],
       "visibleTextProblems": [],
       "error": null,
-      "statusChanges": []
+      "statusChanges": [],
+      "untargetedResolvedChecks": []
     },
     {
       "documentId": "pravo-integrirani-fusnote",
@@ -868,7 +880,8 @@
         "format.size.body:fail->pass",
         "format.spacing.body:fail->pass",
         "format.spacing.paragraph:warn->pass"
-      ]
+      ],
+      "untargetedResolvedChecks": []
     },
     {
       "documentId": "pravo-socijalni-rad-fusnote",
@@ -944,7 +957,8 @@
         "page.margins:fail->pass",
         "page.numbers.position:warn->pass",
         "structure.heading.format:warn->pass"
-      ]
+      ],
+      "untargetedResolvedChecks": []
     },
     {
       "documentId": "synthetic-formula-omath",
@@ -994,7 +1008,8 @@
       "manualReviewReasons": [],
       "visibleTextProblems": [],
       "error": null,
-      "statusChanges": []
+      "statusChanges": [],
+      "untargetedResolvedChecks": []
     },
     {
       "documentId": "synthetic-fpzg-zavrsni-verzija-2",
@@ -1048,7 +1063,8 @@
       ],
       "visibleTextProblems": [],
       "error": null,
-      "statusChanges": []
+      "statusChanges": [],
+      "untargetedResolvedChecks": []
     },
     {
       "documentId": "synthetic-hrvatski-naslov1-heading",
@@ -1106,7 +1122,8 @@
       ],
       "visibleTextProblems": [],
       "error": null,
-      "statusChanges": []
+      "statusChanges": [],
+      "untargetedResolvedChecks": []
     },
     {
       "documentId": "synthetic-libreoffice-standard-default",
@@ -1170,7 +1187,8 @@
         "format.justify.body:warn->pass",
         "format.size.body:fail->pass",
         "format.spacing.body:fail->pass"
-      ]
+      ],
+      "untargetedResolvedChecks": []
     },
     {
       "documentId": "synthetic-mentor-komentari",
@@ -1210,15 +1228,15 @@
         "paper-size-fixer",
         "alignment-fixer"
       ],
-      "targetedCheckCount": 4,
-      "targetedResolvedCount": 4,
+      "targetedCheckCount": 5,
+      "targetedResolvedCount": 5,
       "targetedUnresolvedCount": 0,
       "autoUnresolvedCount": 0,
       "autoUnresolvedChecks": [],
       "assistedUnresolvedCount": 0,
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
-      "manualOnlyCount": 5,
+      "manualOnlyCount": 4,
       "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
@@ -1240,7 +1258,8 @@
         "format.size.body:fail->pass",
         "format.spacing.body:fail->pass",
         "page.size.a4:warn->pass"
-      ]
+      ],
+      "untargetedResolvedChecks": []
     },
     {
       "documentId": "typografija-i-literatura",
@@ -1283,15 +1302,15 @@
         "paper-size-fixer",
         "alignment-fixer"
       ],
-      "targetedCheckCount": 4,
-      "targetedResolvedCount": 4,
+      "targetedCheckCount": 5,
+      "targetedResolvedCount": 5,
       "targetedUnresolvedCount": 0,
       "autoUnresolvedCount": 0,
       "autoUnresolvedChecks": [],
       "assistedUnresolvedCount": 0,
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
-      "manualOnlyCount": 9,
+      "manualOnlyCount": 8,
       "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
@@ -1313,7 +1332,8 @@
         "format.size.body:fail->pass",
         "format.spacing.body:fail->pass",
         "page.size.a4:warn->pass"
-      ]
+      ],
+      "untargetedResolvedChecks": []
     },
     {
       "documentId": "word-veliki-neuredan",
@@ -1355,15 +1375,15 @@
         "alignment-fixer",
         "toc-field-fixer"
       ],
-      "targetedCheckCount": 4,
-      "targetedResolvedCount": 4,
+      "targetedCheckCount": 6,
+      "targetedResolvedCount": 6,
       "targetedUnresolvedCount": 0,
       "autoUnresolvedCount": 0,
       "autoUnresolvedChecks": [],
       "assistedUnresolvedCount": 0,
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
-      "manualOnlyCount": 10,
+      "manualOnlyCount": 8,
       "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
@@ -1386,7 +1406,8 @@
         "format.spacing.body:fail->pass",
         "page.size.a4:warn->pass",
         "toc.present:fail->pass"
-      ]
+      ],
+      "untargetedResolvedChecks": []
     }
   ],
   "syntheticSummary": {
@@ -1400,15 +1421,15 @@
     "manualReviewCount": 13,
     "passRegressionCount": 0,
     "passRegressionChecks": [],
-    "targetedCheckCount": 43,
-    "targetedResolvedCount": 41,
+    "targetedCheckCount": 49,
+    "targetedResolvedCount": 47,
     "autoUnresolvedCount": 2,
     "autoUnresolvedChecks": [
       "structure.heading.format"
     ],
     "assistedUnresolvedCount": 0,
     "awaitingConfirmationCount": 0,
-    "manualOnlyCount": 77,
+    "manualOnlyCount": 71,
     "holdoutCount": 3,
     "independentlyConfirmedCount": 0
   },
@@ -1451,15 +1472,15 @@
         "margins-fixer",
         "alignment-fixer"
       ],
-      "targetedCheckCount": 5,
-      "targetedResolvedCount": 5,
+      "targetedCheckCount": 6,
+      "targetedResolvedCount": 6,
       "targetedUnresolvedCount": 0,
       "autoUnresolvedCount": 0,
       "autoUnresolvedChecks": [],
       "assistedUnresolvedCount": 0,
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
-      "manualOnlyCount": 3,
+      "manualOnlyCount": 2,
       "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
@@ -1483,6 +1504,7 @@
         "page.margins:fail->pass",
         "page.size.a4:warn->pass"
       ],
+      "untargetedResolvedChecks": [],
       "intendedChecks": [
         "font",
         "font-size",
@@ -1491,15 +1513,14 @@
         "margins",
         "paper-size"
       ],
-      "intendedUntargeted": [
-        "paper-size"
-      ],
+      "intendedUntargeted": [],
       "expectedTransitions": [
         "font:fail->pass",
         "font-size:fail->pass",
         "justify:warn->pass",
         "line-spacing:fail->pass",
-        "margins:fail->pass"
+        "margins:fail->pass",
+        "paper-size:warn->pass"
       ],
       "transitionMismatches": [],
       "needsAssistance": [],
@@ -1543,15 +1564,15 @@
         "alignment-fixer",
         "line-spacing-fixer"
       ],
-      "targetedCheckCount": 5,
-      "targetedResolvedCount": 5,
+      "targetedCheckCount": 6,
+      "targetedResolvedCount": 6,
       "targetedUnresolvedCount": 0,
       "autoUnresolvedCount": 0,
       "autoUnresolvedChecks": [],
       "assistedUnresolvedCount": 0,
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
-      "manualOnlyCount": 3,
+      "manualOnlyCount": 2,
       "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
@@ -1575,6 +1596,7 @@
         "page.margins:fail->pass",
         "page.size.a4-list:warn->pass"
       ],
+      "untargetedResolvedChecks": [],
       "intendedChecks": [
         "font",
         "font-size",
@@ -1583,15 +1605,14 @@
         "margins",
         "paper-size"
       ],
-      "intendedUntargeted": [
-        "paper-size"
-      ],
+      "intendedUntargeted": [],
       "expectedTransitions": [
         "font:fail->pass",
         "font-size:fail->pass",
         "justify:warn->pass",
         "line-spacing:fail->pass",
-        "margins:fail->pass"
+        "margins:fail->pass",
+        "paper-size:warn->pass"
       ],
       "transitionMismatches": [],
       "needsAssistance": [],
@@ -1635,15 +1656,15 @@
         "alignment-fixer",
         "margins-fixer"
       ],
-      "targetedCheckCount": 5,
-      "targetedResolvedCount": 5,
+      "targetedCheckCount": 6,
+      "targetedResolvedCount": 6,
       "targetedUnresolvedCount": 0,
       "autoUnresolvedCount": 0,
       "autoUnresolvedChecks": [],
       "assistedUnresolvedCount": 0,
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
-      "manualOnlyCount": 5,
+      "manualOnlyCount": 4,
       "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
@@ -1667,6 +1688,7 @@
         "page.margins:fail->pass",
         "page.size.a4-list:warn->pass"
       ],
+      "untargetedResolvedChecks": [],
       "intendedChecks": [
         "font",
         "font-size",
@@ -1675,15 +1697,14 @@
         "margins",
         "paper-size"
       ],
-      "intendedUntargeted": [
-        "paper-size"
-      ],
+      "intendedUntargeted": [],
       "expectedTransitions": [
         "font:fail->pass",
         "font-size:fail->pass",
         "justify:warn->pass",
         "line-spacing:fail->pass",
-        "margins:fail->pass"
+        "margins:fail->pass",
+        "paper-size:warn->pass"
       ],
       "transitionMismatches": [],
       "needsAssistance": [],
@@ -1727,15 +1748,15 @@
         "paper-size-fixer",
         "alignment-fixer"
       ],
-      "targetedCheckCount": 5,
-      "targetedResolvedCount": 5,
+      "targetedCheckCount": 6,
+      "targetedResolvedCount": 6,
       "targetedUnresolvedCount": 0,
       "autoUnresolvedCount": 0,
       "autoUnresolvedChecks": [],
       "assistedUnresolvedCount": 0,
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
-      "manualOnlyCount": 4,
+      "manualOnlyCount": 3,
       "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
@@ -1759,6 +1780,7 @@
         "page.margins:fail->pass",
         "page.size.a4-list:warn->pass"
       ],
+      "untargetedResolvedChecks": [],
       "intendedChecks": [
         "font",
         "font-size",
@@ -1767,15 +1789,14 @@
         "margins",
         "paper-size"
       ],
-      "intendedUntargeted": [
-        "paper-size"
-      ],
+      "intendedUntargeted": [],
       "expectedTransitions": [
         "font:fail->pass",
         "font-size:fail->pass",
         "justify:warn->pass",
         "line-spacing:fail->pass",
-        "margins:fail->pass"
+        "margins:fail->pass",
+        "paper-size:warn->pass"
       ],
       "transitionMismatches": [],
       "needsAssistance": [],
@@ -1819,15 +1840,15 @@
         "line-spacing-fixer",
         "alignment-fixer"
       ],
-      "targetedCheckCount": 5,
-      "targetedResolvedCount": 5,
+      "targetedCheckCount": 6,
+      "targetedResolvedCount": 6,
       "targetedUnresolvedCount": 0,
       "autoUnresolvedCount": 0,
       "autoUnresolvedChecks": [],
       "assistedUnresolvedCount": 0,
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
-      "manualOnlyCount": 4,
+      "manualOnlyCount": 3,
       "unmappedMatchKeys": [],
       "passRegressionCount": 0,
       "passRegressionChecks": [],
@@ -1851,6 +1872,7 @@
         "page.margins:fail->pass",
         "page.size.a4-list:warn->pass"
       ],
+      "untargetedResolvedChecks": [],
       "intendedChecks": [
         "font",
         "font-size",
@@ -1859,15 +1881,14 @@
         "margins",
         "paper-size"
       ],
-      "intendedUntargeted": [
-        "paper-size"
-      ],
+      "intendedUntargeted": [],
       "expectedTransitions": [
         "font:fail->pass",
         "font-size:fail->pass",
         "justify:warn->pass",
         "line-spacing:fail->pass",
-        "margins:fail->pass"
+        "margins:fail->pass",
+        "paper-size:warn->pass"
       ],
       "transitionMismatches": [],
       "needsAssistance": [],
@@ -1876,15 +1897,15 @@
   ],
   "witnessSummary": {
     "documents": 5,
-    "targetedCheckCount": 25,
-    "resolved": 25,
+    "targetedCheckCount": 30,
+    "resolved": 30,
     "needsAssistance": 0,
     "regressions": 0,
     "secondPassNoOp": 5,
     "unexplainedUnresolved": 0,
-    "intendedUntargeted": 5,
+    "intendedUntargeted": 0,
     "failToPass": 20,
-    "warnToPass": 5,
+    "warnToPass": 10,
     "transitionMismatches": 0
   }
 }

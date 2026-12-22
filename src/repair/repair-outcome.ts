@@ -77,7 +77,10 @@ export interface RepairOutcome {
    * ponuda, 0 promjena na 116 dokumenata).
    */
   awaitingConfirmation: string[];
-  /** Padalo prije popravka, a nijedna odabrana stavka ga ne cilja: izvan granice popravka. */
+  /**
+   * Padalo prije popravka i i dalje pada, a nijedna odabrana stavka ga ne cilja: izvan granice
+   * popravka. Nalaz koji je nestao usput nije obveza, pa ni bez veze na stavku ne ulazi ovamo.
+   */
   manualOnly: string[];
   /**
    * `matchKeys` naslovi koje registar ne poznaje. Takav naslov analiza nikad ne emitira, pa je
@@ -160,7 +163,7 @@ export function summarizeRepairOutcome(input: {
   // `awaiting` se iskljucuje i odavde: takav nalaz NIJE izvan granice popravka (alat ga zna
   // popraviti cim covjek odabere), pa bi ga `manualOnly` krivo prikazao kao rucni posao.
   const manualOnly = [...beforeById.entries()]
-    .filter(([id, check]) => isFailingCheck(check) && !auto.has(id) && !assisted.has(id) && !awaiting.has(id))
+    .filter(([id, check]) => isFailingCheck(check) && !isResolvedCheck(afterById.get(id)) && !auto.has(id) && !assisted.has(id) && !awaiting.has(id))
     .map(([id]) => id)
     .sort();
 
