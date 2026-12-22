@@ -67,3 +67,23 @@ export function storageQuotaExceeded(recentJobCount: number, dailyCap: number): 
   if (dailyCap <= 0) return false; // 0 ili negativno = bez ogranicenja
   return recentJobCount >= dailyCap;
 }
+
+/**
+ * Brojcana granica iz varijable okruzenja. Prazno, negativno, razlomljeno ili necitljivo daje zadanu
+ * vrijednost: `Number('abc')` je NaN i svaka usporedba s njim je false, pa bi tipfeler tiho ugasio
+ * granicu, a `Number('')` je 0. Nula ostaje nula i znaci ono sto znaci pozivatelju.
+ */
+export function resolveCap(raw: string | undefined, fallback: number): number {
+  const text = (raw ?? '').trim();
+  if (!/^\d+$/.test(text)) return fallback;
+  const value = Number(text);
+  return Number.isSafeInteger(value) ? value : fallback;
+}
+
+/**
+ * Isto, za granice kojima dokumentirano "0 ili negativno iskljucuje ogranicenje" (istodobni popravci,
+ * slotovi po korisniku, pohrana, strop pokusaja bez potrosnje): negativan cijeli broj daje 0.
+ */
+export function resolveOptionalCap(raw: string | undefined, fallback: number): number {
+  return /^-\d+$/.test((raw ?? '').trim()) ? 0 : resolveCap(raw, fallback);
+}

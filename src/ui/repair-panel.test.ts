@@ -3,6 +3,7 @@ import { finalDocumentInspectorRepairableItem } from './repair-items';
 import { renderCitationBibliographySyncControls, renderRepairPanel, type LegalFootnoteRepairFormDefinition, type FinalDocumentInspectorFormDefinition, type RepairableItem } from './repair-panel';
 import { singleSectionDocx } from '../../tests/helpers/synthetic-docx';
 import type { Check } from '../scoring/checks';
+import { DEFAULT_PRODUCTION_CONFIG } from '../config/production-config';
 
 function chk(title: string, status: string, earned: number, max: number): Check {
   return { category: 'formatting', title, status, earned, max, detail: '', issue: null, scored: max > 0 };
@@ -33,6 +34,23 @@ function mount(): HTMLElement {
   document.body.appendChild(el);
   return el;
 }
+
+describe('lokalni popravak i naplata', () => {
+  it('kad paket prodaje, lokalnog besplatnog popravka nema; dok ne prodaje, panel je kakav je bio', () => {
+    const ctx = () => ({ items: [item({})], getDocxBytes: async () => new Uint8Array(), originalFileName: 'rad.docx', mountEl: mount() });
+    const before = DEFAULT_PRODUCTION_CONFIG.checkoutEndpoint;
+    try {
+      DEFAULT_PRODUCTION_CONFIG.checkoutEndpoint = 'https://pay.example/x';
+      const paid = ctx();
+      expect(renderRepairPanel(paid)).toBeNull();
+      expect(paid.mountEl.textContent).toContain('trenutačno nije dostupan');
+      expect(paid.mountEl.querySelector('button, input')).toBeNull();
+    } finally { DEFAULT_PRODUCTION_CONFIG.checkoutEndpoint = before; }
+    const beta = ctx();
+    expect(renderRepairPanel(beta)).not.toBeNull();
+    expect(beta.mountEl.querySelector('[data-testid="repair-workflow"]')).not.toBeNull();
+  });
+});
 
 /** Ledger je od ovog vala UVIJEK jedini vidljivi prikaz (list ostaje skriveni izvor istine za
  *  checkboxove) - otvori ga kao korisnik: klik na "Prilagodi popravke ->". */

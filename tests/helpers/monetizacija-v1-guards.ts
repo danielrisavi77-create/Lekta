@@ -298,9 +298,13 @@ export function entitlementConsumerProblems(sources: Record<string, string>): st
     if (/isReportWorkType\(/.test(src) || !/isBillableWorkType\((body|meta)\.workType\)/.test(src)) {
       problems.push(`${ime}: vrsta rada se provjerava klijentskim popisom (specijalisticki pravo nije moguce potrositi)`);
     }
-    const citanje = src.indexOf('readAccessRows(admin as unknown as AccessDb, user.id, workType, now)');
+    const citanje = src.indexOf('readAccessRows(admin as unknown as AccessDb, user.id, workType, now');
     if (citanje < 0 || src.includes(".from('entitlements')") || src.includes('.select(ENTITLEMENT_ACCESS_SELECT)')) {
       problems.push(`${ime}: pravo se ne cita zajednickim citanjem readAccessRows (snapshot prozora, provjera greske)`);
+    }
+    // Popravak ne priznaje nagradu bez uplate; izvrseno u helpers/repair-billing-handler.ts.
+    if (ime === 'repair-docx' && !src.includes('workType, now, { excludeRewards: true })')) {
+      problems.push(`${ime}: nagrada bez uplate otkljucava popravak`);
     }
     if (/products\(slot_window_days\)/.test(src)) {
       problems.push(`${ime}: ugradnja products(...) bez hinta veze`);

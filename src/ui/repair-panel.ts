@@ -23,6 +23,7 @@ import { DEEP_CAPABLE, selectedByDefault } from '../repair/default-selection';
 import { summarizeRepairOutcome, describeRepairOutcome, type RepairOutcome } from '../repair/repair-outcome';
 import { trackRepairResultOk } from '../analytics/repair-result';
 import { journeyContext } from '../analytics/journey-context';
+import { DEFAULT_PRODUCTION_CONFIG, paidOffersLive } from '../config/production-config';
 
 // Jedno mjesto za iste UI poruke i klase: manji pocetni JS graf bez mijenjanja ponasanja.
 const NO_SCORE = 'Ovaj profil ne daje bodovnu ocjenu, pa se popravak prikazuje samo kao popis iznad.';
@@ -608,6 +609,13 @@ export function advancedFormFor(item: RepairableItem): AdvancedFormDescriptor | 
 
 export function renderRepairPanel(ctx: RepairPanelContext): RepairPanelHandle | null {
   if (ctx.items.length === 0) return null; // nema autoFixable stavki za ovaj rad
+  // Lokalni popravak je besplatan put (prazan repairEndpoint). Kad paket prodaje, besplatnog popravka nema ni za
+  // koga (odluka vlasnika 2026-12-22), pa prazan endpoint smije znaciti samo "nedostupno". Gleda se isporucena
+  // konfiguracija, ne ona spremljena u pregledniku. Lokalna analiza ostaje besplatna.
+  if (paidOffersLive(DEFAULT_PRODUCTION_CONFIG)) {
+    ctx.mountEl.innerHTML = '<div class="lekta-repair-panel"><p>Automatski popravak trenutačno nije dostupan. Provjera i upute iznad i dalje vrijede.</p></div>';
+    return null;
+  }
 
   const container = document.createElement('div');
   container.className = 'lekta-repair-panel';

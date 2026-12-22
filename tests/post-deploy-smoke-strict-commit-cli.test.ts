@@ -22,6 +22,10 @@ import { LEGAL_PAGES } from '../scripts/lib/legal-pages.mjs';
 const SCRIPT = resolve(process.cwd(), 'scripts', 'post-deploy-smoke.mjs');
 const OBJAVLJEN = 'a'.repeat(40);
 const DRUGI = 'b'.repeat(40);
+const PRAVILA = 'd'.repeat(64);
+/** Sto posluzitelj i build javljaju o skupu pravila; test ih mijenja da podmetne razliku. */
+let pravilaPosluzitelja = PRAVILA;
+let pravilaBuilda: string | undefined = PRAVILA;
 const HEADERS = {
   'content-type': 'text/html; charset=utf-8',
   'content-security-policy': "default-src 'self'; script-src 'self' 'sha256-x'",
@@ -37,13 +41,18 @@ beforeAll(async () => {
     const url = new URL(req.url ?? '/', 'http://x');
     if (url.pathname === '/build-info.json') {
       res.writeHead(200, { 'content-type': 'application/json' });
-      res.end(JSON.stringify({ commit: OBJAVLJEN, builtAt: '2026-09-13T00:00:00.000Z' }));
+      res.end(JSON.stringify({ commit: OBJAVLJEN, builtAt: '2026-09-13T00:00:00.000Z', rulesVersion: pravilaBuilda }));
       return;
     }
     if (url.pathname.endsWith('/health')) {
       if (req.method === 'POST') { res.writeHead(405); res.end(); return; }
       res.writeHead(200, { 'content-type': 'application/json' });
       res.end(JSON.stringify({ status: 'ok', dependencies: { database: { ok: true } } }));
+      return;
+    }
+    if (url.pathname.endsWith('/profile-rules')) {
+      res.writeHead(url.searchParams.get('meta') === 'version' ? 200 : 400, { 'content-type': 'application/json' });
+      res.end(JSON.stringify({ v: 1, datasetVersion: pravilaPosluzitelja }));
       return;
     }
     if (url.pathname.endsWith('/repair-docx') || url.pathname.endsWith('/create-checkout')) { res.writeHead(401); res.end(); return; }
@@ -84,6 +93,26 @@ describe('post-deploy-smoke: objavljena verzija naspram ocekivane', () => {
     expect(r.out).toContain(OBJAVLJEN.slice(0, 12));
     expect(r.out).toContain(DRUGI.slice(0, 12));
     expect(r.code, r.out).toBe(1);
+  }, 90_000);
+
+  it('MUTACIJA: pravi commit, ali posluzitelj nosi stari skup pravila, je PAD', async () => {
+    pravilaPosluzitelja = 'e'.repeat(64);
+    try {
+      const r = await run('--require-build-info', '--expect-commit', OBJAVLJEN, '--strict-commit');
+      expect(r.out).toContain('profile-rules nosi skup pravila eeeeeeeeeeee, a stranica dddddddddddd');
+      expect(r.code, r.out).toBe(1);
+    } finally { pravilaPosluzitelja = PRAVILA; }
+  }, 90_000);
+
+  it('build bez rulesVersion: strogi mod pada, blagi (cron nad starom objavom) prolazi', async () => {
+    pravilaBuilda = undefined;
+    try {
+      const strogo = await run('--expect-commit', OBJAVLJEN, '--strict-commit');
+      expect(strogo.out).toContain('build-info.json nema rulesVersion');
+      expect(strogo.code, strogo.out).toBe(1);
+      const blago = await run('--expect-commit', OBJAVLJEN);
+      expect(blago.code, blago.out).toBe(0);
+    } finally { pravilaBuilda = PRAVILA; }
   }, 90_000);
 
   it('KONTROLA U SUPROTNOM SMJERU: isti sha BEZ stroge zastavice ostaje upozorenje, izlaz 0', async () => {

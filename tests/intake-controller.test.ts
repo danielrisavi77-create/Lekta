@@ -118,7 +118,9 @@ describe('intake controller', () => {
     const controller = mountIntakeController(document, deps);
 
     await controller.selectFile(makeFile('rad.pdf'));
-    expect(document.querySelector('#intakeError')?.textContent).toMatch(/\.docx/i);
+    expect(document.querySelector('#intakeError')?.textContent).toMatch(/^PDF .*spremi ga kao \.docx/);
+    await controller.selectFile(makeFile('rad.doc'));
+    expect(document.querySelector('#intakeError')?.textContent).toMatch(/^Treba nam Word.*spremi ga kao \.docx/);
 
     await controller.selectFile(makeFile('prevelik.docx', 129));
     expect(document.querySelector('#intakeError')?.textContent).toMatch(/velik|MB/i);
@@ -181,6 +183,26 @@ describe('intake controller', () => {
     expect(deps.navigate).toHaveBeenCalledWith(WORKSPACE_WITHOUT_SESSION);
     expect(deps.navigate).not.toHaveBeenCalledWith(expect.stringContaining('#session='));
     expect(document.querySelector('#intakeStatus')?.textContent).toMatch(/kartic/i);
+  });
+
+  it('gumb za rad bez pohrane stoji na listu, a njegov klik i Enter ne otvaraju odabir datoteke', async () => {
+    const deps = dependencies({ persistentStore: storageFailure('unavailable') });
+    const controller = mountIntakeController(document, deps);
+    const dropzone = document.querySelector<HTMLElement>('#intakeDropzone')!;
+    const action = document.querySelector<HTMLButtonElement>('#intakeMemoryAction')!;
+    dropzone.append(action);
+    const picker = vi.spyOn(document.querySelector<HTMLInputElement>('#intakeFile')!, 'click').mockImplementation(() => undefined);
+    await controller.selectFile(makeFile());
+
+    const enter = new KeyboardEvent('keydown', { key: 'Enter', bubbles: true, cancelable: true });
+    action.dispatchEvent(enter);
+    expect(enter.defaultPrevented, 'Enter na gumbu mora ostati njegov').toBe(false);
+    action.click();
+    expect(deps.navigate).toHaveBeenCalledOnce();
+    expect(picker).not.toHaveBeenCalled();
+    // KONTROLA: klik na samu plohu i dalje otvara odabir.
+    dropzone.click();
+    expect(picker).toHaveBeenCalledOnce();
   });
 
   it('nastavak bez pohrane NE radi kad pohrana nije odbila zapis', async () => {

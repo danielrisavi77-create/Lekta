@@ -5166,7 +5166,7 @@ const MUTATIONS: Mutation[] = [
       "      await finishAttempt(admin, attempt, 'integrity_failed');\n", '',
       'repair-docx: odbijena isporuka se ne dopisuje na rezervaciju'],
     ['t84/repair-bez-rezervacije', 'pokusaj se ne rezervira prije tijela, pa neuspjeli upis na kraju ostavlja skupi rad nezabiljezen (Codex R3 runda 2 na #294)',
-      '    const attempt = await reserveAttempt(admin, user.id, REPAIR_UNCOUNTED_DAILY_CAP);\n', "    const attempt = { kind: 'off' } as const;\n",
+      '    const attempt = await reserveAttempt(admin, user.id, FREE_MODE ? 1 : REPAIR_UNCOUNTED_DAILY_CAP);\n', "    const attempt = { kind: 'off' } as const;\n",
       'repair-docx: pokusaj se ne rezervira prije citanja tijela'],
     ['t84/repair-rezervacija-fail-open', 'neuspjela rezervacija se ne odbija, pa skupi rad tece bez zapisa (Codex R3 runda 2 na #294)',
       "    if (!attempt) return json({ error: 'unavailable' }, 503);\n", '',
@@ -5174,6 +5174,9 @@ const MUTATIONS: Mutation[] = [
     ['t84/repair-dvostruko-brojanje', 'zapis u report_generations ne brise rezervaciju, pa uspjesan ili odbijen pokusaj puni i strop pokusaja',
       '      if (!written.error) await dropAttempt(admin, attempt);\n', '',
       'repair-docx: zapis u report_generations ne brise rezervaciju (dvostruko brojanje)'],
+    ['granica/repair-env-nan', 'granica se opet cita s Number(), pa neispravna vrijednost daje NaN i gasi je',
+      "resolveCap(Deno.env.get('REPAIR_FREE_DAILY_CAP'), 10)", "Number(Deno.env.get('REPAIR_FREE_DAILY_CAP') ?? '10')",
+      'repair-docx: brojcana granica se cita bez resolveCap'],
   ] as const).map(([id, imitates, from, to, problem]) => ({
     id,
     imitates: `T84: ${imitates}.`,
@@ -5194,6 +5197,19 @@ const MUTATIONS: Mutation[] = [
       const bodyLineEnd = without.indexOf('\n', without.indexOf('    const bounded = await readFormDataBounded(')) + 1;
       const mut = without.slice(0, bodyLineEnd) + block + without.slice(bodyLineEnd);
       return mut !== src && repairCostGuardProblems(mut).includes('repair-docx: strop ishoda bez potrosnje nije prije citanja tijela');
+    },
+    cleanBefore: () => repairCostGuardProblems(readTextLf(resolve(process.cwd(), 'supabase', 'functions', 'repair-docx', 'index.ts'))).length === 0,
+  },
+  {
+    id: 'granica/repair-osobne-nakon-tijela',
+    imitates: 'Besplatne granice po korisniku i IP-u iza citanja tijela: odbijen zahtjev bez stropa trosi citanje do 20 MB (zateceno do 2026-12-22).',
+    caught: () => {
+      const src = readTextLf(resolve(process.cwd(), 'supabase', 'functions', 'repair-docx', 'index.ts'));
+      const line = src.split('\n').find((l) => l.includes('const personal = await freePersonalStatus(')) ?? '';
+      const without = src.replace(`${line}\n`, '');
+      const bodyLineEnd = without.indexOf('\n', without.indexOf('    const bounded = await readFormDataBounded(')) + 1;
+      const mut = `${without.slice(0, bodyLineEnd)}${line}\n${without.slice(bodyLineEnd)}`;
+      return line !== '' && mut !== src && repairCostGuardProblems(mut).includes('repair-docx: besplatne granice po korisniku i IP-u nisu prije citanja tijela');
     },
     cleanBefore: () => repairCostGuardProblems(readTextLf(resolve(process.cwd(), 'supabase', 'functions', 'repair-docx', 'index.ts'))).length === 0,
   },
@@ -7193,7 +7209,7 @@ const MUTATIONS: Mutation[] = [
     imitates: 'krug 2: repair-docx cita entitlements vlastitim inline upitom pokraj readAccessRows, pa izvrseni test zajednickog citanja ne dokazuje nista o stvarnom putu',
     caught: () => {
       const src = repairDocxSource();
-      const mutated = src.replace('readAccessRows(admin as unknown as AccessDb, user.id, workType, now),', "admin.from('entitlements').select(ENTITLEMENT_ACCESS_SELECT),");
+      const mutated = src.replace('readAccessRows(admin as unknown as AccessDb, user.id, workType, now, { excludeRewards: true }),', "admin.from('entitlements').select(ENTITLEMENT_ACCESS_SELECT),");
       if (mutated === src) return false;
       return entitlementConsumerProblems({ 'repair-docx': mutated }).some((p) => p.includes('zajednickim citanjem readAccessRows'));
     },
@@ -7555,7 +7571,7 @@ const MUTATIONS: Mutation[] = [
     imitates: 'F21 (1) strana radnika do 2026-09-27: process-bonus-outbox zove tryGrantReferrerReward izravno, bez citanja oznake povrata, pa isplacuje nagradu za vracen novac',
     caught: () => {
       const index = bonusOutboxIndexSource();
-      const mutated = index.replace('await runReferrerRewardObligation(admin as unknown as ReferrerRewardDb, row);', "await tryGrantReferrerReward(admin, row.user_id, 'diplomski', row.order_id);");
+      const mutated = index.replace(/await runReferrerRewardObligation\(\s*admin as unknown as ReferrerRewardDb, row, REWARDS_ENABLED \? undefined : declineReferrerReward\);/, "await tryGrantReferrerReward(admin, row.user_id, 'diplomski', row.order_id);");
       if (mutated === index) return false;
       return bonusOutboxWorkerProblems(bonusOutboxModuleSource(), mutated).some((p) => p.includes('mimo runReferrerRewardObligation'));
     },
@@ -11086,7 +11102,7 @@ describe('mutacije: zivi list na ulazu (Z32)', () => {
     expect(bezBrave).not.toBe(fak);
     expect(detekcijaFakultetaProblemi(app, bezBrave, main)).toContain('primjena fakulteta ne postavlja bravu');
     // Kvar: obrazac se ne postavi prije brave, pa brava cita stari izbornik (iz postavki).
-    const rano = fak.replace('  postaviObrazac(ids);\n  return zakljucajFakultet', '  return zakljucajFakultet');
+    const rano = fak.replace('  postaviObrazac(ids);\n', '');
     expect(rano).not.toBe(fak);
     expect(detekcijaFakultetaProblemi(app, rano, main)).toContain('brava se postavlja prije nego obrazac prihvati fakultet');
     // Kvar: fakultet bez studija ostavi `_profileConfirmed` iz postavki, pa nepotvrdjen studij prolazi kao potvrdjen.

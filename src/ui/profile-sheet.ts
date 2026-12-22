@@ -6,6 +6,7 @@
 //
 // Izdvojeno iz src/ui/app.ts (2026-11-21) jer app.ts ima ratchet velicine
 // (tests/ui-module-budget.test.ts): nova logika ide u zaseban modul, ne u app.ts.
+import { missingProfileField } from './faculty-choice';
 import { trapModal, releaseModal } from './modal-utils';
 
 const profileTrigger = (): Element | null => document.querySelector('[data-site-chrome-profile]');
@@ -18,8 +19,17 @@ function setProfileSheet(open: boolean): void {
   else releaseModal(sheet);
 }
 
+/** Fokus na izbornik koji jos trazi odabir; `false` kad je profil potpun. */
+export function focusMissingProfileField(): boolean {
+  const field = missingProfileField();
+  field?.focus();
+  return !!field;
+}
+
 export function openProfileSheet(): void {
   setProfileSheet(true);
+  // `trapModal` za 30 ms fokusira gumb za zatvaranje; isti rok zadan poslije njega dolazi iza.
+  setTimeout(focusMissingProfileField, 30);
 }
 
 export function closeProfileSheet(): void {

@@ -69,6 +69,46 @@ const BATCHES = [
     },
   },
   {
+    facultyId: 'fpzg',
+    workType: 'diplomski',
+    academicYear: '2026/2027',
+    programs: [
+      'Diplomski studij Politologija',
+      `Diplomski studij Politologija ${EN_DASH} Nacionalna sigurnost`,
+      'Diplomski studij Novinarstvo',
+    ],
+    fetchedAt: '2026-12-22',
+    confirmed: false,
+    // Doslovni citati i lokatori po terminu: data/submission/fpzg-calendar-evidence.json
+    terms: [
+      { deadlineDate: '2027-01-29', obrana: 'veljaci 2027 (obrane 15.-19.02.2027.)' },
+      { deadlineDate: '2027-05-21', obrana: 'lipnju 2027 (obrane 07.-11.06.2027.)' },
+      { deadlineDate: '2027-06-18', obrana: 'srpnju 2027 (obrane 28.06.-02.07.2027.)' },
+      { deadlineDate: '2027-09-01', obrana: 'rujnu 2027 (obrane 06.-17.09.2027.)' },
+    ],
+    sourceCitation:
+      "FPZG Odluka o rokovima obrana diplomskih radova 2026/2027. (KLASA 007-04/26-02/02, URBROJ 251-73/02-26-4, 22.10.2026), t. I. do IV., rok 'zakljucava se popis radova' za obranu u",
+    sourceUrl:
+      'https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20diplomskih%20radova%202026-27.pdf',
+    verification: {
+      autoVerified: true,
+      passes: 3,
+      checkedAt: '2026-12-22',
+      sources: [
+        'https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20diplomskih%20radova%202026-27.pdf',
+        'https://www.fpzg.unizg.hr/studenti/obrane_diplomskih_radova',
+      ],
+      note:
+        "3 lece: (1) ekstrakcija sa slike stranica 1 i 2 skenirane Odluke (22.10.2026), t. I. do IV.; " +
+        "(2) adversarijalno: 'zakljucava se popis radova' = rok za D2, uvezan rad i dokumentaciju " +
+        "(nije datum obrane), ak. god. 2026/2027 i sva tri diplomska studija navedeni su u naslovu, " +
+        "a sluzbena stranica rokova na isti dan jos veze ovaj dokument kao najnoviji; (3) interna " +
+        "konzistentnost: rok je radni dan i prije pocetka pripadne obrane (29.01<15.02, 21.05<07.06, " +
+        "18.06<28.06, 01.09<06.09). OPREZ: datumi postoje SAMO u PDF Odluci, dakle jedan mjerodavan " +
+        "izvor bez nezavisne druge potvrde -> ceka zavrsnu rucnu potvrdu.",
+    },
+  },
+  {
     facultyId: 'fsb',
     workType: 'diplomski',
     academicYear: '2025/2026',

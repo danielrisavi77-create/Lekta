@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { ULAZ_CSS, provjeriZamjenuNatpisa } from '../helpers/intake-touch-hint-guard';
 import { expect, test, type Locator, type Page } from '@playwright/test';
+import { cekajApp } from './app-ready';
 
 /**
  * UX SPECOVI ULAZA `/`. Zaseban od `free-tools-audit`, i to nije uredovanje nego posljedica garda.
@@ -271,10 +272,10 @@ test('Z32: fakultet potvrdjen na / (?unit=fer, bez studija) stize na /rad/ potvr
   const zapis = await page.evaluate(() => JSON.parse(localStorage.getItem('lekta.intake.v1') ?? 'null'));
   expect(zapis.potvrda).toMatchObject({ unit: 'fer', program: null, sesija });
   // Kartica profila na /rad/ nosi potvrdjeni FER. Ovaj dokument detekcija ne prepoznaje, pa
-  // kartica istinito trazi samo STUDIJ (nije ga prepoznala), ne fakultet.
+  // kartica istinito trazi samo STUDIJ (nije ga prepoznala), ne fakultet, i kaze da vrstu rada pretpostavlja.
   await expect(page.locator('#analyzeProfile .ap-ustanova')).toHaveText('Fakultet elektrotehnike i računarstva', { timeout: 30_000 });
   await expect(page.locator('#unitSelect')).toHaveValue('fer');
-  await expect(page.locator('#analyzeProfile .ap-upozorenje')).toHaveText(/^Nisam prepoznao studij/);
+  await expect(page.locator('#analyzeProfile .ap-upozorenje')).toHaveText([/^Nisam prepoznao studij/, /^Vrsta rada nije pronađena u dokumentu\./]);
   await expect(page.locator('#detectBadge')).not.toContainText('Prepoznato iz dokumenta');
 });
 
@@ -674,5 +675,76 @@ test.describe('A-09: gard zamjene natpisa i njegove mutacije izvora stila', () =
     expect(await provjeriZamjenuNatpisa(ULAZ_CSS() + '\n.intake-hint{display:block}\n')).toEqual([
       'dodir: .intake-hint vidljiv=true, ocekivano false',
     ]);
+  });
+});
+
+/**
+ * ODBIJEN DOKUMENT SE VIDI ODMAH. Poruka je stajala ispod pribora: izmjereno 1215 px uz zaslon od
+ * 850 px i 1380 px uz 664 px, bez pomaka i fokusa, pa je odbijen PDF izgledao kao da se nista nije
+ * dogodilo. Mjeri se da su i poruka i gumb za novi pokusaj CIJELI u vidljivom dijelu zaslona.
+ */
+test.describe('odbijen dokument: poruka je na listu, u vidljivom dijelu zaslona', () => {
+  const PDF = { name: 'rad.pdf', mimeType: 'application/pdf', buffer: Buffer.from('%PDF-1.7') };
+  const greska = (page: Page) => page.locator('#intakeError');
+
+  async function vidiSe(page: Page, sel: string): Promise<void> {
+    await expect.poll(() => page.locator(sel).evaluate((el) => {
+      const r = el.getBoundingClientRect();
+      const traka = document.querySelector('.site-chrome')?.getBoundingClientRect().bottom ?? 0;
+      return r.height > 0 && r.top >= Math.max(0, traka) && r.bottom <= window.innerHeight && r.left >= 0 && r.right <= window.innerWidth;
+    }), { message: `${sel} nije cijeli u vidljivom dijelu zaslona` }).toBe(true);
+  }
+
+  for (const [width, height] of [[1366, 850], [390, 664], [360, 640], [320, 640]]) {
+    test(`odabran PDF na ${width}x${height}: poruka i gumb zajedno na prvom zaslonu, bez pomaka`, async ({ page }) => {
+      await page.setViewportSize({ width, height });
+      await page.goto('/');
+      await cekajApp(page);
+      await page.evaluate(async () => { await document.fonts.ready; });
+      const prije = await page.evaluate(() => window.scrollY);
+      await page.locator('#intakeFile').setInputFiles(PDF);
+      await expect(greska(page)).toContainText('spremi ga kao .docx');
+      await vidiSe(page, '#intakeError');
+      await vidiSe(page, '.intake-cta');
+      expect(await page.evaluate(() => window.scrollY), 'stranica je skocila').toBe(prije);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+      await expect(page.locator('[data-intake-pecat]')).toHaveText('Nije učitano');
+      // Citac ekrana je cuje jednom: jedna uloga alert s tekstom, a zivi status je prazan.
+      await expect(page.locator('[role="alert"]').filter({ hasText: /\S/ })).toHaveCount(1);
+      await expect(page.locator('#intakeStatus')).toBeEmpty();
+    });
+  }
+
+  test('ispustanje s pomaknute stranice dovodi poruku u vid, a nova datoteka je uklanja', async ({ page }) => {
+    await page.goto('/');
+    await cekajApp(page);
+    await page.evaluate(() => window.scrollTo({ top: 1600, behavior: 'instant' }));
+    await page.evaluate(() => {
+      const dt = new DataTransfer();
+      dt.items.add(new File(['x'], 'rad.docx'));
+      document.querySelector('.intake-seo')!.dispatchEvent(new DragEvent('drop', { dataTransfer: dt, bubbles: true, cancelable: true }));
+    });
+    await expect(greska(page)).toContainText('premalena');
+    await vidiSe(page, '#intakeError');
+    await page.locator('#intakeFile').setInputFiles(DOCX);
+    await expect(greska(page)).toBeHidden();
+    await page.waitForURL(/\/rad\/#session=/);
+  });
+
+  test('greska pohrane: poruka i nastavak bez spremanja su na listu, a nastavak radi tipkovnicom', async ({ page }) => {
+    await page.addInitScript(() => {
+      if (location.pathname === '/') IDBObjectStore.prototype.put = () => { throw new DOMException('puno', 'QuotaExceededError'); };
+    });
+    await page.goto('/');
+    await cekajApp(page);
+    await page.locator('#intakeFile').setInputFiles(DOCX);
+    await expect(greska(page)).toContainText('nema dovoljno prostora');
+    await vidiSe(page, '#intakeError');
+    await vidiSe(page, '#intakeMemoryAction');
+    const ozbiljno = (await new AxeBuilder({ page }).include('#intakeDropzone').analyze()).violations
+      .filter((v) => v.impact === 'critical' || v.impact === 'serious').map((v) => v.id);
+    expect(ozbiljno).toEqual([]);
+    await page.locator('#intakeMemoryAction').press('Enter');
+    await page.waitForURL(/\/rad\/$/);
   });
 });
