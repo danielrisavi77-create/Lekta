@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { ULAZ_CSS, provjeriZamjenuNatpisa } from '../helpers/intake-touch-hint-guard';
 import { expect, test, type Locator, type Page } from '@playwright/test';
+import { cekajApp } from './app-ready';
 
 /**
  * UX SPECOVI ULAZA `/`. Zaseban od `free-tools-audit`, i to nije uredovanje nego posljedica garda.
@@ -698,6 +699,7 @@ test.describe('odbijen dokument: poruka je na listu, u vidljivom dijelu zaslona'
     test(`odabran PDF na ${width}x${height}: poruka i gumb zajedno na prvom zaslonu, bez pomaka`, async ({ page }) => {
       await page.setViewportSize({ width, height });
       await page.goto('/');
+      await cekajApp(page);
       await page.evaluate(async () => { await document.fonts.ready; });
       const prije = await page.evaluate(() => window.scrollY);
       await page.locator('#intakeFile').setInputFiles(PDF);
@@ -715,6 +717,7 @@ test.describe('odbijen dokument: poruka je na listu, u vidljivom dijelu zaslona'
 
   test('ispustanje s pomaknute stranice dovodi poruku u vid, a nova datoteka je uklanja', async ({ page }) => {
     await page.goto('/');
+    await cekajApp(page);
     await page.evaluate(() => window.scrollTo({ top: 1600, behavior: 'instant' }));
     await page.evaluate(() => {
       const dt = new DataTransfer();
@@ -733,6 +736,7 @@ test.describe('odbijen dokument: poruka je na listu, u vidljivom dijelu zaslona'
       if (location.pathname === '/') IDBObjectStore.prototype.put = () => { throw new DOMException('puno', 'QuotaExceededError'); };
     });
     await page.goto('/');
+    await cekajApp(page);
     await page.locator('#intakeFile').setInputFiles(DOCX);
     await expect(greska(page)).toContainText('nema dovoljno prostora');
     await vidiSe(page, '#intakeError');
