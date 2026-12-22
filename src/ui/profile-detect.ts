@@ -5,14 +5,13 @@
  * golden rizika: ovo je iskljucivo pred-popunjavanje UI izbornika, uvijek ispravljivo.
  */
 import { detectTitleWorkTypeMarker } from '../report/work-title';
-import { normalize } from '../utils/helpers';
+import { detectWords, phraseOccurs, wordsMatch } from './detect-words';
+import { detectUnitOnCover, type CoverUnit } from './unit-detect';
 
-export interface DetectUnit {
-  id: string;
-  name: string;
+export { detectWords };
+
+export interface DetectUnit extends CoverUnit {
   programs?: string[];
-  institutionId?: string;
-  institutionName?: string;
 }
 
 export interface DetectedContext {
@@ -22,92 +21,14 @@ export interface DetectedContext {
   unitName: string;
   program: string | null;
   workType: string | null;
+  /**
+   * Jedinica je PRETPOSTAVLJENA: ime dijeli vise sveucilista (ili mu fakultet pripada samo bez grada),
+   * a naslovnica ne kaze koje. Izbornik se smije pretpopuniti, ali `isConfidentDetection` ne preskace
+   * pitanje korisniku.
+   */
+  unitAssumed?: true;
 }
 
-/**
- * SKLONIDBA NASLOVNICE. Naslovnica gotovo nikad ne pise naziv u nominativu: "na Fakultetu
- * politickih znanosti", "Filozofskog fakulteta u Rijeci", "studij Politologije". Doslovna
- * usporedba s katalogom takav tekst promasuje, a `normalize` uz to slijepi rijeci pa se padez ne
- * moze skinuti po rijeci. Zato ovdje zivi vlastita, RIJEC-PO-RIJEC normalizacija.
- *
- * Nije stemmer opce namjene i ne pokusava biti: pokriva imenicke i pridjevske nastavke koji se
- * pojavljuju u nazivima ustanova i studija, i nista vise.
- */
-const CASE_ENDINGS = [
-  'ovima', 'evima', 'ijama', 'ima', 'ama', 'oga', 'ome', 'omu', 'ega', 'emu',
-  // `oj` je zenski pridjev u dativu i lokativu ("Muzickoj akademiji", "Zagrebackoj skoli").
-  // Bez njega su cetiri jedinice bile neprepoznatljive u najcescoj recenici naslovnice
-  // ("Rad obranjen NA Muzickoj akademiji"): muza, zsem, umas, mapu. Promaklo je jer je raniji
-  // pokus lokativ tvorio samo muskim obrascem (`-om`), pa ta klasa nikad nije ni nastala.
-  'oj', 'ih', 'im', 'og', 'om', 'em', 'um', 'ju', 'a', 'e', 'i', 'o', 'u',
-];
-
-/** Najkraci korijen koji jos nosi znacenje; ispod toga se razliciti nazivi pocinju spajati. */
-const MIN_STEM = 4;
-
-/** Rijeci teksta bez dijakritike i interpunkcije, ali S OCUVANIM granicama rijeci. */
-export function detectWords(raw: string): string[] {
-  return String(raw || '')
-    .replace(/[đĐ]/g, 'd')
-    .normalize('NFD')
-    .replace(/[̀-ͯ]/g, '')
-    .toLowerCase()
-    .split(/[^a-z0-9]+/)
-    .filter(Boolean);
-}
-
-/**
- * Korijeni jedne rijeci: osnovni (bez padeznog nastavka) i, kad je primjenjiva, varijanta bez
- * glasovne promjene. Sibilarizacija je razlog: "Rijeka" u lokativu daje "Rijeci", pa se `k` mijenja
- * u `c` i puko skidanje nastavka ta dva oblika NE spaja. Isto vrijedi za g/z i h/s.
- */
-function stemVariants(word: string): string[] {
-  let stem = word;
-  for (const end of CASE_ENDINGS) {
-    if (word.length - end.length >= MIN_STEM && word.endsWith(end)) {
-      stem = word.slice(0, word.length - end.length);
-      break;
-    }
-  }
-  const out = [stem];
-  const last = stem.slice(-1);
-  if (last === 'c') out.push(stem.slice(0, -1) + 'k');
-  else if (last === 'z') out.push(stem.slice(0, -1) + 'g');
-  else if (last === 's') out.push(stem.slice(0, -1) + 'h');
-  return out;
-}
-
-/** Podudaraju li se dvije rijeci do padeza (dijele barem jedan korijen). */
-function wordsMatch(a: string, b: string): boolean {
-  if (a === b) return true;
-  const va = stemVariants(a);
-  const vb = stemVariants(b);
-  return va.some((x) => vb.includes(x));
-}
-
-/**
- * Pojavljuje li se naziv (niz rijeci) u tekstu kao SUSJEDAN niz, do padeza. Susjednost je namjerna:
- * bez nje bi "Filozofski fakultet u Rijeci" pogadjao svaki tekst koji negdje spominje "filozofski"
- * i negdje "fakultet".
- */
-function phraseOccurs(textWords: string[], nameWords: string[]): boolean {
-  if (!nameWords.length || nameWords.length > textWords.length) return false;
-  for (let i = 0; i + nameWords.length <= textWords.length; i++) {
-    let ok = true;
-    for (let j = 0; j < nameWords.length; j++) {
-      if (!wordsMatch(textWords[i + j], nameWords[j])) { ok = false; break; }
-    }
-    if (ok) return true;
-  }
-  return false;
-}
-
-/**
- * Heuristicki pogodi (institucija, fakultet, studij, vrsta rada) iz teksta dokumenta preko SVIH
- * jedinica kataloga. Longest-match po normaliziranom nazivu jedinice (guard duljine 6, cuva najduzi
- * pogodak) da kratki/genericki nazivi ne daju lazni pozitiv. Vraca null ako nista ne prepozna
- * (nikad ne baca, nikad ne blokira analizu).
- */
 /**
  * Razina studija iz naziva ili teksta. "Preddiplomski" i "prijediplomski" su ISTA razina zapisana
  * dvama pravopisnim oblicima; bez toga bi naslovnica koja pise jedan oblik promasila katalog koji
@@ -151,22 +72,17 @@ function programCore(name: string): string[] {
   return w.slice(i + 1);
 }
 
+/**
+ * Heuristicki pogodi (institucija, fakultet, studij, vrsta rada) iz teksta dokumenta preko SVIH
+ * jedinica kataloga. Jedinicu bira `detectUnitOnCover` (ime + sveuciliste + grad s naslovnice).
+ * Vraca null ako nista ne prepozna ili ako naslovnica proturjeci (nikad ne baca, nikad ne blokira
+ * analizu).
+ */
 export function detectContextFromText(units: DetectUnit[], rawText: string): DetectedContext | null {
-  const n = normalize(rawText || '');
-  if (!n) return null;
+  const found = detectUnitOnCover(units, rawText);
+  if (!found) return null;
+  const unit = found.unit;
   const textWords = detectWords(rawText);
-  let unit: DetectUnit | null = null;
-  let best = 0;
-  for (const u of units) {
-    const key = normalize(u.name);
-    if (key.length < 6 || key.length <= best) continue;
-    // Prvo doslovno (brzo i nepromijenjeno ponasanje), pa tek onda do padeza.
-    if (n.includes(key) || phraseOccurs(textWords, detectWords(u.name))) {
-      unit = u;
-      best = key.length;
-    }
-  }
-  if (!unit) return null;
   const workType = detectTitleWorkTypeMarker(rawText);
   // Studij se bira po RAZLIKOVNOM dijelu naziva, uz razinu kao razrjesitelja. Dva studija istog
   // imena razlikuje samo razina ("Prijediplomski studij Politologija" i "Diplomski studij
@@ -213,6 +129,7 @@ export function detectContextFromText(units: DetectUnit[], rawText: string): Det
     unitName: unit.name,
     program,
     workType,
+    ...(found.assumed ? { unitAssumed: true as const } : {}),
   };
 }
 
@@ -230,8 +147,9 @@ export function needsProfileConfirmation(statusKey: string, confirmed: boolean):
  * eksplicitne radnje. Samo kad je studij (program) stvarno prepoznat iz teksta dokumenta: kad
  * detekcija pogodi ustanovu/fakultet ali ne i program, izbornik studija ostaje na proizvoljnom
  * (alfabetski prvom) fallbacku iz populatePrograms, pa taj slucaj NE smije tiho ugasiti
- * needsProfileConfirmation gate za verificirane profile (AUDIT_MASTER.md, poglavlje 7).
+ * needsProfileConfirmation gate za verificirane profile (AUDIT_MASTER.md, poglavlje 7). Isto vrijedi
+ * za pretpostavljenu jedinicu: "Medicinski fakultet" bez sveucilista postoji u vise gradova.
  */
 export function isConfidentDetection(ctx: DetectedContext | null): boolean {
-  return !!ctx?.program;
+  return !!ctx?.program && !ctx.unitAssumed;
 }
