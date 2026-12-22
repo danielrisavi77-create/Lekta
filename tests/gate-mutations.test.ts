@@ -11086,7 +11086,7 @@ describe('mutacije: zivi list na ulazu (Z32)', () => {
     expect(bezBrave).not.toBe(fak);
     expect(detekcijaFakultetaProblemi(app, bezBrave, main)).toContain('primjena fakulteta ne postavlja bravu');
     // Kvar: obrazac se ne postavi prije brave, pa brava cita stari izbornik (iz postavki).
-    const rano = fak.replace('  postaviObrazac(ids);\n  return zakljucajFakultet', '  return zakljucajFakultet');
+    const rano = fak.replace('  postaviObrazac(ids);\n', '');
     expect(rano).not.toBe(fak);
     expect(detekcijaFakultetaProblemi(app, rano, main)).toContain('brava se postavlja prije nego obrazac prihvati fakultet');
     // Kvar: fakultet bez studija ostavi `_profileConfirmed` iz postavki, pa nepotvrdjen studij prolazi kao potvrdjen.

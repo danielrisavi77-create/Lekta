@@ -32,30 +32,6 @@ export function missingProfileField(doc: Document = document): HTMLSelectElement
   return program && program.options.length > 1 && !program.value ? program : null;
 }
 
-let detected = '';
-
-/** Pamti fakultet koji je u obrazac donijela samo detekcija; ostali izvori ga ne biljeze. */
-export function noteDetectedUnit(previous: string, unit: string): void {
-  if (previous !== unit) detected = unit;
-}
-
-/**
- * Fakultet koji je ostao iz prethodnog dokumenta, bez ijedne potvrde korisnika, ne vrijedi za novi
- * rad: prazni ustanovu i vraca `true`, a pozivatelj ponovno puni fakultete.
- */
-export function dropStaleUnit(doc: Document = document): boolean {
-  const institution = doc.querySelector('#institutionSelect') as Izbornik;
-  if (!detected || !institution || (doc.querySelector('#unitSelect') as Izbornik)?.value !== detected) return false;
-  detected = '';
-  institution.value = '';
-  return true;
-}
-
-/** Izricit odabir u izborniku nadjacava porijeklo iz detekcije. */
-export function forgetDetectedUnit(): void {
-  detected = '';
-}
-
 /** Sazetak u listu profila dok fakultet nije odabran. */
 const UNKNOWN_FACULTY_NOTE = '<div class="pcard-label">Tvoj profil</div>'
   + '<p>Fakultet još nije odabran. Upiši njegov naziv ili ga pronađi na popisu.</p>';
@@ -87,12 +63,13 @@ export function showUnknownFaculty(reading: boolean, doc: Document = document): 
   return true;
 }
 
-/** Znacka u listu profila s onim sto je detekcija prepoznala; vraca istu recenicu za obavijest. */
-export function showDetectedContext(parts: ReadonlyArray<string | null>, doc: Document = document): string {
-  const sentence = `Prepoznato iz dokumenta: ${parts.filter(Boolean).join(' · ')}.`;
+/** Znacka u listu profila s prepoznatim i s pretpostavkom; vraca istu recenicu za obavijest. */
+export function showDetectedContext(parts: ReadonlyArray<string | null>, note: string, doc: Document = document): string {
+  const known = parts.filter(Boolean).join(' · ');
+  const sentence = [known && `Prepoznato iz dokumenta: ${known}.`, note && `${note} Potvrdi ili promijeni profil.`].filter(Boolean).join(' ');
   const badge = doc.querySelector('#detectBadge');
   if (badge) {
-    badge.innerHTML = `<i data-lucide="info"></i> ${escapeHtml(sentence)} Provjeri i ispravi po potrebi.`;
+    badge.innerHTML = `<i data-lucide="info"></i> ${escapeHtml(sentence)}${note ? '' : ' Provjeri i ispravi po potrebi.'}`;
     badge.classList.remove('hidden');
     window.__lektaIcons?.();
   }

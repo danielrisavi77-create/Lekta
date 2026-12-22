@@ -1,5 +1,6 @@
 import { CITATION_TOKENS } from '../citations/citation-meta';
 import { emitProfileConfirmed } from './profile-confirmed-events';
+import { confirmField } from './profile-origin';
 import { readSelectionIds, type SelectionIds } from './profile-selection-ids';
 import { citationForDefinition, isCitationLocked, type DefinitionLike } from './work-selection';
 
@@ -18,6 +19,7 @@ export class ProfileCitationSelection {
   private readonly score: HTMLInputElement;
   private profileId: string | null = null;
   private defaultStyle: string;
+  private recommended = false;
   private confirmed: string | null = null;
   private hasDocument = false;
   private pendingRestore = false;
@@ -44,6 +46,7 @@ export class ProfileCitationSelection {
   sync(profile: Profile, changed: boolean, saved?: Snapshot, session = false): void {
     this.profileId = profile?.id ?? null;
     const recommendation = citationForDefinition(profile);
+    this.recommended = this.known(recommendation);
     this.defaultStyle = this.known(recommendation) ? recommendation : this.formDefault();
     this.style.disabled = isCitationLocked(profile);
     this.doc.getElementById('citationLockNote')?.classList.toggle('hidden', !this.style.disabled);
@@ -111,7 +114,14 @@ export class ProfileCitationSelection {
     });
   }
 
+  /** Stil je pocetna vrijednost obrasca: profil ga ne propisuje, a provjere ga ipak boduju. */
+  get assumed(): boolean {
+    return !this.style.disabled && !this.recommended && !this.requiresChoice(this.profileId)
+      && this.style.value === this.formDefault();
+  }
+
   private choose(include: boolean): void {
+    if (include) confirmField('#citationStyle', this.doc);
     this.confirmed = include && this.canScore() ? choiceKey(this.profileId, readSelectionIds(this.doc)) : null;
     this.render();
     if (this.hasDocument) this.saveProfile();

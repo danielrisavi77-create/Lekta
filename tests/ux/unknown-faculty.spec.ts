@@ -84,33 +84,115 @@ test('neprepoznat fakultet se ne imenuje i analiza čeka odabir', async ({ page 
   expect(await pokretanja(page)).toBeGreaterThan(0);
 });
 
-test('zamjena dokumenta ne prenosi neprepoznatost ni tuđi fakultet', async ({ page }) => {
-  await page.goto('/rad/');
+async function otvori(page: Page, adresa = '/rad/') {
+  await page.goto(adresa);
   await cekajApp(page);
-  const kartica = page.locator('#analyzeProfile .ap-ustanova');
+  await page.locator('#analyticsDecline').click({ timeout: 3_000 }).catch(() => {});
+}
+
+const FER = ['Sveučilište u Zagrebu', 'Fakultet elektrotehnike i računarstva'];
+const NIJE_U_DOKUMENTU = 'Fakultet nije pronađen u dokumentu. Ponuđen je prethodni odabir: ';
+
+test('fakultet iz prethodnog dokumenta je samo prijedlog za novi', async ({ page }) => {
+  await otvori(page);
+  const kartica = page.locator('#analyzeProfile');
   const gumb = page.locator('#analyzeBtn');
   await ucitaj(page, rad('Prvi.docx'));
-  await expect(kartica).toHaveText('Fakultet nije prepoznat');
+  await expect(kartica.locator('.ap-ustanova')).toHaveText('Fakultet nije prepoznat');
   // Prepoznat fakultet bez studija ostaje na postojećem koraku.
-  await ucitaj(page, rad('Drugi.docx', ['Sveučilište u Zagrebu', 'Fakultet elektrotehnike i računarstva']));
-  await expect(kartica).toHaveText('Fakultet elektrotehnike i računarstva');
+  await ucitaj(page, rad('Drugi.docx', FER));
+  await expect(kartica.locator('.ap-ustanova')).toHaveText('Fakultet elektrotehnike i računarstva');
+  await expect(kartica).not.toContainText('nije pronađen u dokumentu. Ponuđen');
   await expect(gumb).toHaveText('Odaberi studij →');
   await ucitaj(page, rad('Treci.docx'));
-  await expect(kartica).toHaveText('Fakultet nije prepoznat');
-  await expect(gumb).toHaveText('Odaberi fakultet →');
+  await expect(kartica).toContainText(`${NIJE_U_DOKUMENTU}Fakultet elektrotehnike i računarstva.`);
+  await expect(gumb).toHaveText('Odaberi studij →');
 });
 
-test('zapamćen fakultet i poveznica fakulteta imaju prednost pred neprepoznatim', async ({ page }) => {
-  await page.goto('/rad/?unit=fer');
-  await cekajApp(page);
+test('zapamćen profil čeka jedan klik, a nova verzija nakon potvrde ne', async ({ page }, info) => {
+  // Stari zadani FPZG je mogao ostati u postavkama i bez ijedne odluke korisnika.
+  await page.addInitScript(() => localStorage.setItem('lekta.preferences.v2', JSON.stringify({
+    institution: 'unizg', unit: 'fpzg', program: 'Diplomski studij Politologija', workType: 'graduate',
+  })));
+  await otvori(page);
+  await ucitaj(page, rad('Zapamceno.docx', ['Diplomski rad']));
+  const kartica = page.locator('#analyzeProfile');
+  const gumb = page.locator('#analyzeBtn');
+  await expect(kartica).toContainText(`${NIJE_U_DOKUMENTU}Fakultet političkih znanosti.`);
+  await expect(kartica).not.toContainText('Vrsta rada nije pronađena');
+  await expect(gumb).toHaveText('Potvrdi profil i provjeri →');
+  await page.waitForTimeout(900);
+  expect(await pokretanja(page)).toBe(0);
+  // Promjena vrste rada pokreće odgođenu analizu, ali nije potvrda fakulteta.
+  await page.locator('#workType').evaluate((el: HTMLSelectElement) => {
+    el.value = 'seminar'; el.dispatchEvent(new Event('change', { bubbles: true }));
+  });
+  await page.waitForTimeout(900);
+  expect(await pokretanja(page)).toBe(0);
+  await expect(gumb).toHaveText('Potvrdi profil i provjeri →');
+  await kartica.scrollIntoViewIfNeeded();
+  await page.screenshot({ path: info.outputPath('zapamcen-profil.png') });
+
+  await klikniBezSkrolUtrke(page, gumb);
+  await expect(page.locator('#resultView')).toBeVisible({ timeout: 35_000 });
+  const nakonPotvrde = await pokretanja(page);
+  expect(nakonPotvrde).toBe(1);
+
+  await page.locator('#fileInput').setInputFiles(rad('Zapamceno-v2.docx'));
+  await expect(page.locator('#selectedName')).toHaveText('Zapamceno-v2.docx');
+  await expect(kartica).not.toContainText('nije pronađen');
+  await expect.poll(() => pokretanja(page)).toBeGreaterThan(nakonPotvrde ?? 0);
+});
+
+test('fakultet bez sveučilišta traži potvrdu pretpostavljenog sveučilišta', async ({ page }, info) => {
+  await otvori(page);
+  await ucitaj(page, rad('Pretpostavka.docx', ['FILOZOFSKI FAKULTET', 'Diplomski studij Filozofija', 'Diplomski rad']));
+  const recenica = 'Sveučilište nije navedeno u dokumentu. Pretpostavljeno je: Sveučilište u Zagrebu.';
+  const kartica = page.locator('#analyzeProfile');
+  await expect(page.locator('#toastWrap')).toContainText(recenica);
+  await expect(kartica).toContainText(recenica);
+  await expect(page.locator('#detectBadge')).toContainText(recenica);
+  await expect(page.locator('#analyzeBtn')).toHaveText('Potvrdi profil i provjeri →');
+  await page.waitForTimeout(900);
+  expect(await pokretanja(page)).toBe(0);
+  await kartica.scrollIntoViewIfNeeded();
+  await page.screenshot({ path: info.outputPath('pretpostavljeno-sveuciliste.png') });
+  await klikniBezSkrolUtrke(page, page.locator('#analyzeBtn'));
+  await expect(page.locator('#resultView')).toBeVisible({ timeout: 35_000 });
+});
+
+test('zadana vrsta rada i stil piše kao pretpostavka, a pročitana vrsta ne', async ({ page }, info) => {
+  const naslovnica = ['SVEUČILIŠTE U SPLITU', 'FILOZOFSKI FAKULTET'];
+  await otvori(page);
+  await ucitaj(page, rad('Bez-vrste.docx', naslovnica));
+  await page.locator('#programSelect').evaluate((el: HTMLSelectElement) => {
+    el.value = [...el.options].find((o) => o.value)!.value; el.dispatchEvent(new Event('change', { bubbles: true }));
+  });
+  const kartica = page.locator('#analyzeProfile');
+  await expect(kartica).toContainText('Vrsta rada nije pronađena u dokumentu. Pretpostavljeno je: ');
+  await expect(kartica).toContainText('Pravila profila ne određuju stil citiranja. Pretpostavljeno je: Harvard');
+  await expect(kartica.locator('.ap-vrsta')).toContainText('· pretpostavka');
+  await expect(page.locator('#analyzeBtn')).toHaveText('Potvrdi profil i provjeri →');
+  await kartica.scrollIntoViewIfNeeded();
+  await page.screenshot({ path: info.outputPath('pretpostavljena-vrsta-i-stil.png') });
+
+  await ucitaj(page, rad('S-vrstom.docx', [...naslovnica, 'Završni rad']));
+  await expect(page.locator('#workType')).toHaveValue('final');
+  await expect(kartica).not.toContainText('Vrsta rada nije pronađena');
+});
+
+test('poveznica fakulteta vrijedi kao odabir, a zapamćen fakultet kao prijedlog', async ({ page }) => {
+  await otvori(page, '/rad/?unit=fer');
   await ucitaj(page, rad('Poveznica.docx'));
-  await expect(page.locator('#analyzeProfile .ap-ustanova')).toHaveText('Fakultet elektrotehnike i računarstva');
+  const kartica = page.locator('#analyzeProfile');
+  await expect(kartica.locator('.ap-ustanova')).toHaveText('Fakultet elektrotehnike i računarstva');
+  await expect(kartica).not.toContainText('prethodni odabir');
   await expect(page.locator('#analyzeBtn')).toHaveText('Odaberi studij →');
 
   await page.evaluate(() => localStorage.setItem('lekta.preferences.v2', JSON.stringify({ unit: 'efzg' })));
-  await page.goto('/rad/?work=zavrsni');
-  await cekajApp(page);
+  await otvori(page, '/rad/?work=zavrsni');
   await ucitaj(page, rad('Zapamceno.docx'));
   await expect(page.locator('#unitSelect')).toHaveValue('efzg');
+  await expect(kartica).toContainText(NIJE_U_DOKUMENTU);
   await expect(page.locator('#analyzeBtn')).toHaveText('Odaberi studij →');
 });

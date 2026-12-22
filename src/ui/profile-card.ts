@@ -11,6 +11,8 @@
  * potvrda se pojavljivala samo kad profil nije verificiran.
  */
 
+import type { Assumptions } from './profile-origin';
+
 export interface ProfileCardData {
   /** Fakultet ili akademija; kad ga nema, ustanova (sveuciliste). */
   readonly naslov: string;
@@ -32,6 +34,8 @@ export interface ProfileCardData {
   readonly conflict?: string;
   /** Dohvat pravila fakulteta je pao; provjera ide po općim pravilima (`profileRulesFailed`). */
   readonly pravilaNedostupna?: boolean;
+  /** Sto nije ni iz dokumenta ni od korisnika; potvrduje se istim klikom kao i profil. */
+  readonly pretpostavke?: Assumptions;
 }
 
 export function profileAction(reading: boolean, missingStudy: boolean, conflict: boolean, confirmed: boolean, repeat: boolean, missingFaculty = false): string {
@@ -62,18 +66,20 @@ export function renderProfileCard(data: ProfileCardData, escapeHtml: Escape): st
   const redak = (oznaka: string, vrijednost: string | null | undefined): string => (vrijednost
     ? `<div class="ap-red"><span>${escapeHtml(oznaka)}</span><b>${escapeHtml(String(vrijednost))}</b></div>`
     : '');
+  const { faculty = '', work = '', style = '' } = data.pretpostavke ?? {};
+  const pretpostavke = [faculty, work, style].filter(Boolean);
   return `<div class="ap-kartica${data.nesiguran ? ' ap-nesigurno' : ''}">`
     + `<div class="ap-head"><span class="profile-status ${escapeHtml(data.statusKey)}">`
     + `${data.statusKey === 'verified' ? '✓' : '●'} ${escapeHtml(data.statusLabel)}</span></div>`
     + '<div class="ap-tijelo">'
     + `<div class="ap-ustanova">${escapeHtml(data.naslov)}</div>`
     + (data.studij ? `<div class="ap-studij">${escapeHtml(data.studij)}</div>` : '')
-    + `<div class="ap-vrsta">${escapeHtml(data.vrsta)}</div>`
+    + `<div class="ap-vrsta">${escapeHtml(data.vrsta)}${work ? ' · pretpostavka' : ''}</div>`
     // Godina se IZOSTAVLJA kad je nema, umjesto da se napise nesto priblizno: `verifiedAt` je datum
     // kad je covjek citao izvor, a "ak. godina verifikacije" NE znaci "pravila vrijede za tu
     // godinu" (vidi biljesku uz `academicYear` u `profile-schema.ts`).
     + redak('Pravila provjerena', data.statusKey === 'verified' ? data.akademskaGodina : null)
-    + redak('Citiranje', data.citiranje)
+    + redak('Citiranje', style && data.citiranje ? `${data.citiranje} · pretpostavka` : data.citiranje)
     + '</div>'
     // Redak "Pravila provjerena" je gore samo za potvrdjen profil: za djelomican ili neprovjeren bi
     // tvrdio provjeru izvora, a sazetak uz njega kaze da pravila nisu potvrdjena.
@@ -85,9 +91,12 @@ export function renderProfileCard(data: ProfileCardData, escapeHtml: Escape): st
       ? `<p class="ap-upozorenje" role="status">${escapeHtml(data.conflict)} Pregledaj profil i potvrdi odabir.</p>`
       : data.needsStudy
       ? '<p class="ap-upozorenje" role="status">Nisam prepoznao studij. Odaberi svoj studij prije provjere.</p>'
-      : data.nesiguran
+      : data.nesiguran && !pretpostavke.length
       ? '<p class="ap-upozorenje">Nisam prepoznao studij iz dokumenta, pa je ovo zadani odabir.'
         + ' Provjeri ga prije provjere, inače rezultat neće odgovarati tvojoj ustanovi.</p>'
+      : '')
+    + (pretpostavke.length
+      ? `<p class="ap-upozorenje" role="status">${escapeHtml(pretpostavke.join(' '))} Potvrdi ili promijeni profil.</p>`
       : '')
     + '<div class="ap-akcije">'
     + '<button class="btn btn-ghost btn-sm" type="button" data-change-profile>Promijeni profil</button>'
