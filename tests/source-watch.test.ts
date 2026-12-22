@@ -214,6 +214,16 @@ describe('prijedlozi rokova', () => {
     expect(apart.proposals[0].notes).toEqual(['uvjet u izvoru: isključivo na dan, do 13 h']);
   });
 
+  it('predugacka napomena se krati uz najavu, a ne rusi krug', async () => {
+    const hours = Array.from({ length: 60 }, (_, i) => `<p>Diplomski rad se predaje do ${i % 24}:${String(i).padStart(2, '0')}.</p>`).join('');
+    const { proposals } = await propose(`<p>Rok za predaju diplomskog rada je 15. 1. 2027. do 13 h.</p>${hours}`);
+    const note = proposals[0].notes[0];
+    expect(note.length).toBeLessThanOrEqual(300);
+    expect(note).toMatch(/^uvjet u izvoru: do 13 h, .*:\d\d; ima i drugih uvjeta, pogledaj izvor$/);
+    const merged = mergeProposals([{ ...proposals[0], facultyId: 'fsb', sourceUrl: 'https://f.example.hr/', sourceSha256: sha256('x'), fetchedAt: TODAY }], { registry: [], rejectedIds: [] });
+    expect(proposalProblems({ schemaVersion: 1, proposals: merged, manual: [], rejectedIds: [] })).toEqual([]);
+  });
+
   it('termin obrane nije rok predaje; spojene celije i pogresna godina idu na rucni pregled', async () => {
     expect((await propose('<p>Obrana diplomskog rada održat će se 15. 2. 2027.</p>')).proposals).toEqual([]);
     const merged = await propose('<table><tr><th>Rok</th><th>Predaja diplomskog rada</th></tr><tr><td colspan="2">15. 2. 2027.</td></tr></table>');
@@ -286,6 +296,19 @@ describe('prijedlog ne ulazi u aplikaciju bez potvrde', () => {
     expect(() => decide({ file: more, registry: [], confirmIds: ['fsb'] })).toThrow('nije dovoljna');
   });
 
+  it('skupna oznaka ispisana nakon potvrde vrijedi u sljedecem poslu', () => {
+    const three = mergeProposals(['2027-01-28', '2027-05-13', '2027-07-15'].map((deadlineDate) => ({ ...found, deadlineDate })), { registry: [], rejectedIds: [] });
+    const first = decide({ file: { ...file(), proposals: three }, registry: [], confirmIds: [three[0].id] });
+    const shown = groupId('fsb', first.file.proposals);
+    // Sljedeci posao isto stanje cita kroz spajanje s registrom.
+    const next = { ...first.file, proposals: mergeProposals(first.file.proposals, { registry: first.registry, rejectedIds: [], previous: first.file.proposals }) };
+    expect(groupId('fsb', next.proposals)).toBe(shown);
+    expect(decide({ file: next, registry: first.registry, confirmIds: [shown] }).registry).toHaveLength(3);
+    // Vlasnik odmah vidi istu napomenu koju bi pokazao sljedeci krug, a promjena iz izvora i dalje mijenja oznaku.
+    expect(first.file.proposals).toEqual(next.proposals);
+    expect(groupId('fsb', next.proposals.map((p: { notes: string[] }) => ({ ...p, notes: ['uvjet u izvoru: do 9 h'] })))).not.toBe(shown);
+  });
+
   it('odbijen i vec upisan rok se vise ne predlaze', () => {
     expect(decide({ file: file(), registry: [], rejectIds: [id] })).toMatchObject({ registry: [], file: { proposals: [], rejectedIds: [id] } });
     expect(file([id]).proposals).toEqual([]);
@@ -320,6 +343,12 @@ describe('poveznice i javni ispis', () => {
     ];
     expect(relevantDocuments(links, 'https://f.example.hr/', ['f.example.hr'])).toEqual([{ url: 'https://f.example.hr/odluka-o-rokovima-obrane-diplomskih-radova-2026-27.pdf', kind: 'rokovi', years: [2026], named: [] }]);
     expect(isShareable('', 'https://f.example.hr/dogadanja/obrana-diplomskog-rada-izmisljena-osobic/')).toBe(false);
+  });
+
+  it('jedno prezime u nazivu datoteke ne izlazi kao poveznica; sluzbeni nazivi izlaze', () => {
+    const urls = (href: string) => relevantDocuments([{ href, text: 'Diplomski rad' }], 'https://fesb.example.hr/', ['fesb.example.hr']).length;
+    for (const name of ['rada-izmisljenic.pdf', 'RokPredajeZdenkoIzmisljenic.pdf', 'diplomski-rad-Matic.pdf', 'diplomski_rad_OSOBAC2.pdf', 'get?filename=diplomski-rad-osobac.pdf']) expect(urls(`/${name}`), name).toBe(0);
+    for (const name of ['FESB_kalendar_nastave_2026_2027.pdf', 'Protokol-o-diplomskom-radu.pdf', 'file/165f36e347af1eea5b4d174013575dcb.pdf']) expect(urls(`/${name}`), name).toBe(1);
   });
 
   it('jedna godina u nazivu je kandidat, a rokovi se pri prvom vidjenju javljaju', () => {
@@ -466,6 +495,19 @@ describe('cijeli krug bez mreze', () => {
     expect(result.file.proposals).toHaveLength(1);
   });
 
+  it('dokument s mogucim imenom u nazivu ide na rucni pregled bez poveznice, i kad je stranica ista', async () => {
+    const bad = 'https://f.example.hr/rokovi-diplomskog-rada-osobac.pdf';
+    const get = fakeWeb({ ...routes, [PAGE]: { body: html(`<a href="${bad}">Rokovi za diplomski rad</a>`, 'Rokovi obrane') } }).get;
+    const first = await run(get);
+    const line = { facultyId: 'ftest', url: null, reasons: [expect.stringContaining('možda sadrži ime osobe: 1;')] };
+    expect(first.file.manual).toContainEqual(line);
+    const report = renderReport({ ...first, proposals: [], manual: first.file.manual, faculties: first.pages, names: { ftest: 'Izmišljeni fakultet' } });
+    expect(report).toMatch(/- Izmišljeni fakultet: izostavljeno poveznica .*stranicu fakulteta\.$/m);
+    expect(JSON.stringify([first, report])).not.toContain('osobac');
+    const again = await run(fakeWeb({ ...routes, [PAGE]: { status: 304 } }).get, { pages: first.pages, state: first.state, previous: first.file });
+    expect(again.file.manual).toContainEqual(line);
+  });
+
   it('uklonjen izvor navodi pravila i profile', async () => {
     const result = await run(fakeWeb({ ...routes, [DOWN]: { status: 404 } }).get);
     expect(result.sources[0]).toMatchObject({ status: 'nestalo', rules: [{ profileId: 'p', ruleId: 'r' }] });
@@ -537,6 +579,33 @@ describe('grana pregleda', () => {
     other.publishFirst();
     other.onBranch(() => other.edit(FILES.report, '# x', '# moja biljeska'));
     expect(() => readBranch(other.git)).toThrow(FILES.report);
+  });
+
+  it('vracena strana i vracena vlastita datoteka vise ne zaustavljaju posao', () => {
+    const r = repo();
+    r.publishFirst();
+    r.onBranch(() => { writeFileSync(join(r.owner, 'moje.md'), 'x'); r.edit(FILES.report, '# x', '# moja biljeska'); });
+    expect(() => readBranch(r.git)).toThrow('ručno su promijenjene');
+    r.onBranch(() => { rmSync(join(r.owner, 'moje.md')); r.edit(FILES.report, '# moja biljeska', '# x'); });
+    expect(readBranch(r.git).view.file.proposals).toHaveLength(1);
+  });
+
+  it('rok maknut s mastera ne vraca se s grane koja je spojena squashom i nije obrisana', () => {
+    const r = repo();
+    r.publishFirst();
+    const confirm = (now: View) => ({ ...now, ...decide({ file: now.file, registry: now.registry, confirmIds: [proposal.id] }) });
+    const { result } = pushResult({ git: r.git, compute: confirm });
+    // Negativna kontrola: dok PR nije spojen, potvrda s grane mora ostati.
+    expect(readBranch(r.git).view.registry).toHaveLength(1);
+    r.onMaster(() => writeResult(r.owner, result));
+    r.onMaster(() => writeResult(r.owner, { registry: [] } as never));
+    r.onBranch(() => r.edit(FILES.pages, 'potvrdjeno', 'odbaceno'));
+    const { tip, view: now } = readBranch(r.git);
+    expect(now.registry).toEqual([]);
+    // Izmjena koju je vlasnik na istoj grani napravio poslije spajanja ostaje, i grana se i dalje moze pomaknuti naprijed.
+    expect(now.pages.faculties.fsb.pages[0].status).toBe('odbaceno');
+    expect(tip).not.toBeNull();
+    expect(pushResult({ git: r.git, compute: (x: View) => x }).commit).not.toBeNull();
   });
 
   it('odluka donesena dok krug traje ne nestaje: odbijeno guranje racuna se ponovno', () => {

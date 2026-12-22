@@ -20,6 +20,12 @@ U izvještaju ([data/source-watch/report.md](../data/source-watch/report.md)) pi
 6. što je bilo nedostupno; to nije dokaz promjene
 7. pokrivenost: koji fakulteti imaju stranicu s rokovima, a koji samo kalendar ili upute
 
+## Postavka na GitHubu (jednom)
+
+Settings, Actions, General, „Workflow permissions”: uključi „Allow GitHub Actions to create and approve
+pull requests”. Postavka vrijedi za sve workflowe u repozitoriju, ne samo za ovaj. Bez nje sve radi isto,
+ali umjesto nacrta PR-a stiže issue s poveznicom za otvaranje PR-a.
+
 ## Što potvrdiš i kako
 
 **Rokovi.** Otvori poveznicu i usporedi datum s citatom i s napomenom „uvjet u izvoru” (npr. do koliko
@@ -41,10 +47,14 @@ ako se dogode istodobno. Nakon potvrde isti PR sadrži i promjenu u
 Spajanjem prihvaćaš i trenutačno stanje izvora, pa se iste novosti više ne javljaju kao nove. Dokumenti
 koji se razlikuju od snimke u registru ostaju u 2. poglavlju dok se registar ne ispravi.
 
+Nakon spajanja obriši granu `bot/godisnji-pregled` (gumb „Delete branch” na PR-u). Ako
+ostane, alat u pravilu prepoznaje da je već spojena, ali brisanje je sigurnije.
+
 **Stranice.** Alat stranice s rokovima nalazi sam i vodi ih kao `kandidat` u
 `data/source-watch/faculty-pages.json`. Na grani PR-a možeš promijeniti `status` u `potvrdjeno` ili
 `odbaceno`; odbačena se više ne prati. Ondje možeš dodati i početnu stranicu fakulteta koji je nema.
-Novi pregled te izmjene čuva. Druge datoteke na toj grani ne mijenjaj ručno: posao tada stane i navede ih.
+Novi pregled te izmjene čuva. Druge datoteke na toj grani ne mijenjaj ručno: posao tada stane i navede ih,
+a nastavlja čim ih vratiš na prethodno stanje.
 
 **Pravila oblikovanja.** Alat ih nikad ne mijenja. Kad u 2. poglavlju piše da citat nije pronađen ili
 da je dokument uklonjen, zadaj provjeru tog profila prema novom dokumentu.
@@ -54,7 +64,8 @@ da je dokument uklonjen, zadaj provjeru tog profila prema novom dokumentu.
 - Prijedlog nastaje samo iz odlomka ili stupca koji govori o predaji rada, jedne vrste rada, s jednim
   potpunim datumom. Rok objavljen samo na slici, iza prijave ili kao termin obrane nećeš dobiti kao prijedlog.
 - Alat poštuje `robots.txt`, šalje jedan zahtjev po poslužitelju u isto vrijeme i ne prijavljuje se nigdje.
-- Poveznice i odlomci koji mogu imenovati osobu izostavljaju se iz javnog izvještaja.
+- Poveznice i odlomci koji mogu imenovati osobu izostavljaju se iz javnog izvještaja. Za dokumente s
+  nepoznatom riječju u nazivu 5. poglavlje navodi samo fakultet i broj takvih poveznica.
 - Dokument koji se ne može obraditi u 20 sekundi ili traži previše memorije ide na ručni pregled, a krug se nastavlja.
 - Tuđi dokumenti se ne spremaju, samo adresa, sažetak i kratak citat uz prijedlog.
 

@@ -3,7 +3,7 @@
  * Bez mreze i diska; pokrece ih `pregled.mjs`, a pokriva `tests/source-watch.test.ts`.
  */
 import { looksPersonal, mentionedYears, namedYears, namesPerson, quoteForm, sha256, shortYears } from './extract.mjs';
-import { fold, mightNamePerson, squash } from './text.mjs';
+import { fileMightNamePerson, fold, mightNamePerson, squash } from './text.mjs';
 
 export const PROPOSALS_VERSION = 1;
 const PAGE_KINDS = ['rokovi', 'kalendar', 'upute'];
@@ -71,19 +71,26 @@ export function linkKind(text, url) {
   return null;
 }
 
-/** Vazne poveznice s praćene stranice: samo isti fakultet i samo dokumenti (datoteke). */
-export function relevantDocuments(links, baseUrl, hosts) {
+/** Vazne poveznice s praćene stranice: samo isti fakultet i samo dokumenti (datoteke) cija se adresa smije objaviti. */
+export const relevantDocuments = (links, baseUrl, hosts) => sortDocuments(links, baseUrl, hosts).documents;
+
+/** `withheld`: koliko je poveznica izostavljeno jer naziv mozda sadrzi ime; stari dokumenti se ne broje. */
+export function sortDocuments(links, baseUrl, hosts, years = []) {
   const out = new Map();
+  const withheld = new Set();
   for (const link of links) {
     let url;
     try { url = new URL(link.href, baseUrl); } catch { continue; }
     url.hash = '';
     if (!/^https?:$/.test(url.protocol) || !belongsTo(url.hostname, hosts)) continue;
     const kind = FILE_RE.test(url.pathname) || /download|fileticket|get_file/i.test(url.href) ? linkKind(link.text, url.href) : null;
-    if (!kind || !isShareable(link.text, url.href) || out.has(url.href)) continue;
-    out.set(url.href, { url: url.href, kind, years: [...new Set([...mentionedYears(`${link.text} ${decoded(url.href)}`), ...shortYears(decoded(url.href))])], named: namedYears(decoded(url.href), link.text) });
+    if (!kind || out.has(url.href)) continue;
+    const own = [...new Set([...mentionedYears(`${link.text} ${decoded(url.href)}`), ...shortYears(decoded(url.href))])];
+    const named = namedYears(decoded(url.href), link.text);
+    if (isShareable(link.text, url.href) && !fileMightNamePerson(url.href)) out.set(url.href, { url: url.href, kind, years: own, named });
+    else if (own.length ? own.some((y) => years.includes(y)) : !named.length || Math.max(...named) >= Math.min(...years)) withheld.add(url.href);
   }
-  return [...out.values()];
+  return { documents: [...out.values()], withheld: withheld.size };
 }
 
 /**
@@ -210,9 +217,12 @@ export function proposalProblems(file) {
   return problems;
 }
 
-/** Oznaka za sve prijedloge jednog fakulteta; mijenja se cim se promijeni ijedan od njih. */
+/**
+ * Oznaka za sve prijedloge jednog fakulteta; mijenja se cim se promijeni ijedan od njih. Napomena izvedena
+ * iz registra ne ulazi: mijenja je sama potvrda, a ne izvor.
+ */
 export function groupId(facultyId, proposals) {
-  const own = proposals.filter((p) => p.facultyId === facultyId).map((p) => [p.id, p.quote, p.notes]);
+  const own = proposals.filter((p) => p.facultyId === facultyId).map((p) => [p.id, p.quote, p.notes.filter((n) => n !== OTHER_DATES)]);
   return `${facultyId}-svi-${sha256(JSON.stringify(own.sort())).slice(0, 8)}`;
 }
 
@@ -245,14 +255,11 @@ export function decide({ file, registry, confirmIds = [], rejectIds = [], progra
     };
   });
   const decided = new Set([...confirmIds, ...rejectIds]);
-  return {
-    registry: carryConfirmed(registry, entries),
-    file: {
-      ...file,
-      proposals: file.proposals.filter((p) => !decided.has(p.id)),
-      rejectedIds: [...new Set([...file.rejectedIds, ...rejectIds])].sort(),
-    },
-  };
+  const nextRegistry = carryConfirmed(registry, entries);
+  const rejectedIds = [...new Set([...file.rejectedIds, ...rejectIds])].sort();
+  const left = file.proposals.filter((p) => !decided.has(p.id));
+  // Isto spajanje kao u sljedecem poslu, da izvjestaj odmah pokaze konacne napomene.
+  return { registry: nextRegistry, file: { ...file, proposals: mergeProposals(left, { registry: nextRegistry, rejectedIds, previous: left }), rejectedIds } };
 }
 
 const entryKey = (e) => JSON.stringify([e.facultyId, e.programId ?? null, e.workType, e.deadlineDate]);
@@ -376,7 +383,7 @@ export function proposalLines(proposals, name) {
   return [...all.map((f) => `Svi prijedlozi odjednom, ${name(f)}: \`${groupId(f, proposals)}\``), ...(all.length ? [''] : []), ...proposals.flatMap((p) => [
     `- **${name(p.facultyId)}**, ${p.workType}, ${p.academicYear}: **${pad(p.deadlineDate)}**`,
     `  - oznaka: \`${p.id}\``, `  - citat: ${safeText(p.quote, 400)} (${safeText(p.locator)})`, `  - izvor: ${safeLink(p.sourceUrl)}`,
-    ...(p.notes.length ? [`  - pazi: ${p.notes.map((n) => safeText(n)).join('; ')}`] : []),
+    ...(p.notes.length ? [`  - pazi: ${p.notes.map((n) => safeText(n, 300)).join('; ')}`] : []),
   ])];
 }
 
@@ -428,7 +435,7 @@ export function renderReport(data) {
   const other = changed.filter((s) => !s.rules.length);
   lines.push('', `## 3. Ostali promijenjeni ili uklonjeni izvori (${other.length})`, '', ...other.map((s) => `- ${name(s.facultyId)}, \`${s.id}\`: ${s.status}, ${safeLink(s.url)}`));
   lines.push('', `## 4. Dokumenti za novu akademsku godinu (${documents.length})`, '', ...documents.map((d) => `- ${name(d.facultyId)}, ${d.kind}, ${d.why}: ${safeLink(d.url)}`));
-  lines.push('', `## 5. Za ručni pregled (${manual.length})`, '', 'Alat ovdje nije ništa pretpostavio.', '', ...manual.map((m) => `- ${name(m.facultyId)}: ${m.reasons.join('; ')}. ${safeLink(m.url)}`));
+  lines.push('', `## 5. Za ručni pregled (${manual.length})`, '', 'Alat ovdje nije ništa pretpostavio.', '', ...manual.map((m) => `- ${name(m.facultyId)}: ${m.reasons.join('; ')}.${m.url ? ` ${safeLink(m.url)}` : ''}`));
   const down = sources.filter((s) => s.status === 'nedostupno');
   lines.push('', `## 6. Nedostupno pri ovom pregledu (${down.length})`, '', 'Nije dokaz da se išta promijenilo; alat će pokušati ponovno.', '');
   const byReason = new Map();

@@ -36,12 +36,24 @@ export function readBranch(git) {
   const tip = found.out.split(/\s/)[0];
   git.run(['fetch', '--no-tags', 'origin', REF]);
   if (git.run(['merge-base', '--is-ancestor', tip, 'HEAD'], [0, 1]).code === 0) return { tip: null, master, view: master };
-  const base = git.text('merge-base', 'HEAD', tip);
+  const blob = (sha, path) => git.run(['rev-parse', '--verify', '--quiet', `${sha}:${path}`], [0, 1]).out.trim();
+  const fork = git.text('merge-base', 'HEAD', tip);
+  // PR spojen squashom ne ostavlja zajednickog pretka. Prepoznaje se po datotekama koje pise samo pregled: ako
+  // ih je neki masterov commit preuzeo s grane, polazi se od tog commita grane, pa se ono sto je na masteru
+  // poslije maknuto ne vraca. Najstariji takav commit, da kasnija vlasnikova izmjena na grani ostane izmjena.
+  const own = [FILES.state, FILES.file, FILES.report];
+  const print = (sha) => own.map((path) => blob(sha, path)).join();
+  const onMaster = new Set(lines(git.text('log', '--format=%H', `${fork}..HEAD`, '--', ...own)).map(print));
+  const base = lines(git.text('log', '--topo-order', '--reverse', '--format=%H', `${fork}..${tip}`)).find((sha) => print(sha) !== print(fork) && onMaster.has(print(sha))) ?? fork;
   const allowed = Object.values(FILES);
   const foreign = lines(git.text('diff', '--name-only', base, tip)).filter((path) => !allowed.includes(path));
   // Rucno se na grani uredjuju samo stranice; ostalo bi novi krug tiho prepisao.
-  const manual = lines(git.text('log', '--format=%H %ae', tip, '--not', 'HEAD')).map((l) => l.split(' ')).filter(([, email]) => email !== BOT_EMAIL)
-    .flatMap(([sha]) => lines(git.text('diff-tree', '--no-commit-id', '--name-only', '-r', '--cc', sha))).filter((path) => path !== FILES.pages);
+  const commits = lines(git.text('log', '--topo-order', '--format=%H %ae', tip, '--not', 'HEAD')).map((l) => l.split(' '));
+  const lastOwn = commits.find(([, email]) => email === BOT_EMAIL)?.[0] ?? base;
+  const manual = commits.filter(([, email]) => email !== BOT_EMAIL)
+    .flatMap(([sha]) => lines(git.text('diff-tree', '--no-commit-id', '--name-only', '-r', '--cc', sha)))
+    // Vraceno na stanje posla vise nije izmjena, iako commit ostaje u povijesti.
+    .filter((path) => path !== FILES.pages && allowed.includes(path) && blob(tip, path) !== blob(lastOwn, path));
   const stray = [...new Set([...foreign, ...manual])];
   if (stray.length) throw new Error(`na grani ${BRANCH} ručno su promijenjene datoteke koje pregled ne prenosi: ${stray.join(', ')}. Prenesi ih zasebnim PR-om i vrati na grani.`);
   return { tip, master, view: mergeResults(at(base), master, at(tip)) };

@@ -14,7 +14,7 @@ import { pathToFileURL } from 'node:url';
 import { scoredRulesBySource } from '../verify-source-hashes.mjs';
 import {
   belongsTo, compareSource, coverage, crawlScore, decoded, downloadUrl, isShareable, mergeProposals, newDocuments, pageKey,
-  proposalProblems, PROPOSALS_VERSION, relevantDocuments, renderReport, ruleImpact, siteOf,
+  proposalProblems, PROPOSALS_VERSION, renderReport, ruleImpact, siteOf, sortDocuments,
 } from './core.mjs';
 import { mentionedYears, quoteForm, sha256, targetYears, yearLabel } from './extract.mjs';
 import { createFetcher, resolveUrl } from './fetcher.mjs';
@@ -87,18 +87,20 @@ async function explore(id, entry, hosts, ctx) {
   const seen = new Set([pageKey(entry.homepage)]);
   const found = [];
   const documents = [];
+  const withheldOn = new Map();
   let partial = false;
   for (let n = 0; n < EXPLORE_PAGES && queue.length; n += 1) {
     queue.sort((a, b) => b.score - a.score || a.depth - b.depth);
     const item = queue.shift();
     const result = await ctx.get(item.url);
-    if (item.depth === 0 && result.kind !== 'dohvaceno') return { found, documents, problem: result.reason, partial: result.kind === 'nedostupno' };
+    if (item.depth === 0 && result.kind !== 'dohvaceno') return { found, documents, withheld: 0, problem: result.reason, partial: result.kind === 'nedostupno' };
     partial ||= result.kind === 'nedostupno';
     if (result.kind !== 'dohvaceno') continue;
     const { value: doc } = await ctx.read({ input: result, kindYears: ctx.years, today: ctx.today, docYears: [] });
     partial ||= !doc;
     if (doc?.format !== 'html') continue;
-    const here = relevantDocuments(doc.links, result.url, hosts);
+    const { documents: here, withheld } = sortDocuments(doc.links, result.url, hosts, ctx.years);
+    withheldOn.set(pageKey(result.url), withheld);
     documents.push(...here);
     const dated = here.filter((d) => d.years.some((y) => ctx.years.includes(y))).map((d) => d.kind);
     const kind = item.depth === 0 ? null : doc.kind ?? ['rokovi', 'kalendar'].find((k) => dated.includes(k)) ?? null;
@@ -116,7 +118,9 @@ async function explore(id, entry, hosts, ctx) {
     }
   }
   const kept = ['rokovi', 'kalendar', 'upute'].flatMap((kind) => found.filter((p) => p.page.kind === kind).slice(0, PAGES_PER_KIND));
-  return { found: kept, documents, partial };
+  // Zadrzane stranice broji checkFaculty, ovdje ostaje samo ono sto se vidjelo usput.
+  for (const { page } of kept) withheldOn.delete(pageKey(page.url));
+  return { found: kept, documents, withheld: [...withheldOn.values()].reduce((a, b) => a + b, 0), partial };
 }
 
 async function checkFaculty(id, entry, ctx) {
@@ -130,6 +134,7 @@ async function checkFaculty(id, entry, ctx) {
   // Izvori koji su ovaj put stvarno procitani ili uklonjeni; prijedlozi ostalih prezive kvar mreze.
   const settled = new Set();
   let partial = false;
+  let withheld = 0;
   const read = (url, doc, sourceSha256) => {
     settled.add(url);
     const { proposals, reasons, past } = doc.found;
@@ -140,8 +145,10 @@ async function checkFaculty(id, entry, ctx) {
   // Novost se mjeri prema prihvacenom stanju mastera, a ne prema grani: nespojeni nalaz ostaje na popisu.
   const propose = (documents, pageUrl) => candidates.push(...newDocuments(documents, ctx.accepted.pages[pageUrl]?.documents.map((d) => d.url) ?? null, ctx.years, Object.keys(ctx.accepted.documents)));
   const usePage = (page, result, doc) => {
-    const documents = relevantDocuments(doc.links, result.url, ctx.hostsOf(id));
-    ctx.next.pages[page.url] = remember(result, { documents });
+    const sorted = sortDocuments(doc.links, result.url, ctx.hostsOf(id), ctx.years);
+    const { documents } = sorted;
+    withheld += sorted.withheld;
+    ctx.next.pages[page.url] = remember(result, { documents, ...(sorted.withheld ? { withheld: sorted.withheld } : {}) });
     propose(documents, page.url);
     if (page.kind === 'upute') return;
     // Naslov stranice cesto nosi staru godinu, pa se ovdje ne uzima kao ogranicenje; datum je potpun.
@@ -161,12 +168,13 @@ async function checkFaculty(id, entry, ctx) {
     if (result.kind === 'isto' && known) {
       ctx.next.pages[page.url] = known;
       propose(known.documents, page.url);
+      withheld += known.withheld ?? 0;
       settled.add(page.url);
       carry(page.url);
       continue;
     }
     if (result.kind !== 'dohvaceno') {
-      if (known) { ctx.next.pages[page.url] = known; propose(known.documents, page.url); }
+      if (known) { ctx.next.pages[page.url] = known; propose(known.documents, page.url); withheld += known.withheld ?? 0; }
       // Kvar mreze ne brise prijedlog koji ceka odluku; uklonjena stranica ga brise.
       if (result.kind === 'nedostupno') partial = true;
       else settled.add(page.url);
@@ -180,8 +188,9 @@ async function checkFaculty(id, entry, ctx) {
 
   const active = out.pages.filter((p) => p.status !== 'odbaceno');
   if (entry.homepage && (ctx.explore || !active.some((p) => p.kind === 'rokovi'))) {
-    const { found, documents, problem, partial: cut } = await explore(id, entry, ctx.hostsOf(id), ctx);
+    const { found, documents, withheld: aside, problem, partial: cut } = await explore(id, entry, ctx.hostsOf(id), ctx);
     partial ||= cut;
+    withheld += aside;
     if (problem) flag(entry.homepage, `početna stranica nije dostupna (${problem})`);
     for (const { page, result, doc } of found) {
       if (out.pages.some((p) => pageKey(p.url) === pageKey(page.url)) || out.pages.filter((p) => p.kind === page.kind).length >= PAGES_PER_KIND) continue;
@@ -216,6 +225,8 @@ async function checkFaculty(id, entry, ctx) {
       else if (empty && d.kind === 'rokovi') flag(d.url, 'dokument o rokovima bez jednoznačnog datuma predaje rada');
     }
   }
+  // Javno ide samo broj: ni naziv ni adresa takvog dokumenta ne smiju u izvjestaj.
+  if (withheld) flag(null, `izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: ${withheld}; pogledaj stranicu fakulteta`);
   // Nepotpun krug: prijedlog ciji izvor ovaj put nije procitan ceka dalje, s istom oznakom.
   if (partial) for (const url of new Set(ctx.previous.proposals.filter((p) => p.facultyId === id).map((p) => p.sourceUrl))) if (!settled.has(url)) carryProposals(url);
   return out;

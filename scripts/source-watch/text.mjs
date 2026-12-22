@@ -34,10 +34,35 @@ const FIRST_NAMES = new Set(('ana ante antonio barbara bruno dario david domagoj
 /** Osobno ime samo za sebe dovoljno je da se tekst ne objavi. */
 export const hasFirstName = (text) => fold(text.normalize('NFC')).split(/[^a-z]+/).some((w) => FIRST_NAMES.has(w));
 
+/** "RokPredajeZdenkoPeric" su cetiri rijeci, a ne jedna koja pocinje poznatim "rok". */
+const splitCamel = (text) => text.normalize('NFC').replace(/(\p{Ll})(?=\p{Lu})/gu, '$1 ');
+
+// Rijeci i kratice ustanova iz stvarnih naziva dokumenata koje KNOWN ne pokriva; samo cijela rijec.
+const FILE_WORDS = new Set(('akalendar akgod cestitosti dabar datumi definiranim demonstratora dizajn dodiplomskom donosenje dotx dsg eff eng erfunizg evidencija fdmri fesb fgag fidit fizri fmri foi from fts icg inf ispravna izjednacavanju '
+  + 'izvadak izvornosti jljetnom kal katolickog kbf kon konacna korekcija korekciji korice korigirani kriteriji link click linkclick logri merged misljenje nacin nacionalna naziva nim nove najnovije npp obaveza odjava odl odlukaoakademskomkalendaruvuaza oiri orgulje osnovno ozivljeni ozzid pada pages pds '
+  + 'pohrana pohranjivanju pohranu pokretanje polaganja popis ppt prihvacanju pripremu priznavanje promjena promjenama promjene protokol protokola razlikovni rezerva rgnf samopohranjivanje sazetka sbg sds sem senata ses sfzg siz sjever soss sps '
+  + 'stranice suglasnost template tijek travanj troskovi trz turnitin unin unutarnja usvaja usvajanju vano vbz vezani vijece zadnje zapisnik zavretku').split(' '));
+
+/**
+ * Stroze pravilo za naziv datoteke, koji cijeli izlazi u javnu poveznicu: dovoljna je jedna rijec koja nije
+ * ni poznata ni kratica domacina. Prezimena na -ic ne prolaze ni kad pocinju poznatim slovima ("Matic").
+ */
+export function fileMightNamePerson(url) {
+  const { hostname, pathname, searchParams } = new URL(url);
+  let last = pathname.split('/').at(-1);
+  try { last = decodeURIComponent(last); } catch { /* neispravno kodiranje ostaje kakvo jest */ }
+  const names = [last, ...[...searchParams.values()].filter((v) => /\.[a-z]{3,4}$/i.test(v))];
+  const labels = hostname.split('.');
+  return names.filter((name) => !/^[a-f0-9-]{20,}(?:\.\w+)?$/i.test(name)).some((name) => fold(splitCamel(name)).split(/[^a-z\u00c0-\u024f]+/)
+    .some((w) => w.length > 2 && !FILE_WORDS.has(w) && !labels.includes(w) && (/..ic$/.test(w) || !KNOWN.test(w))));
+}
+
 /** Rijeci od tri ili vise slova; oznake s brojkama (sazeci, id) nisu imena. */
 export function mightNamePerson(text) {
   // Jedan dio adrese u isto vrijeme: "referada/dokumenti" nisu susjedne rijeci istog naziva.
-  const folded = fold(text.normalize('NFC'));
+  // Parametri adrese su cesto nasumicne oznake; rastavljanje bi od njih napravilo lazne rijeci.
+  const [path, ...query] = text.split('?');
+  const folded = fold([splitCamel(path), ...query].join('?').normalize('NFC'));
   // "Obrana diplomskog rada ..." u jednini najavljuje jednu osobu; opci dokumenti pisu "obrane radova".
   if (hasFirstName(folded) || /(?<!(?:rok|termin|datum|plan|izrad|upute)\w*\W+(?:i\W+|za\W+)?)\bobran[aeiu]\W+(?:zavrsnog|diplomskog|doktorskog|doktorske)\W+(?:rada|disertacije)\W+(?!i\W|u\W|na\W|za\W|\d|pdf|docx?|html?)[a-z]/.test(folded.replace(/_/g, ' '))) return true;
   return folded.split(/[/?&=]+/).some((part) => {

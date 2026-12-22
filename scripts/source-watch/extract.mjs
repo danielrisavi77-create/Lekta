@@ -125,6 +125,14 @@ function submissionQuote(quote) {
 const CONDITION = /za\s+(?:redovit|izvanredn)\p{L}+\s+student\p{L}*|isključivo(?:\s+(?:na dan|osobno|elektronički|u referadi))?|(?<!\p{L})(?:najkasnije\s+)?(?:do|od|u)\s+\d{1,2}(?:[.:]\d{2})?\s*(?:h|sati|sata)(?!\p{L})|(?<!\p{L})(?:do|od|u)\s+\d{1,2}:\d{2}(?!\d)/giu;
 const conditionsOf = (text) => [...new Set((text.match(CONDITION) ?? []).map((c) => squash(c).toLowerCase()))];
 
+/** Napomena stane u 300 znakova; sto ne stane, najavi se umjesto da se presuti. */
+function conditionNote(all) {
+  const text = `uvjet u izvoru: ${all.join(', ')}`;
+  if (text.length <= 300) return text;
+  const more = '; ima i drugih uvjeta, pogledaj izvor';
+  return `${text.slice(0, text.lastIndexOf(', ', 300 - more.length))}${more}`;
+}
+
 /** Moze li odlomak imenovati osobu: vezivne rijeci i datumi ne broje se kao nepoznate. */
 export const namesPerson = (text) => looksPersonal(text) || ONE_STUDENT.test(text) || INITIAL.test(text)
   || mightNamePerson(text.normalize('NFC').replace(/[|/]/g, ' 0 ').replace(/\p{L}+/gu, (w) => (GAP_WORD.test(fold(w)) || SENTENCE_WORD.test(fold(w)) ? '0' : w)));
@@ -185,7 +193,7 @@ export function proposeDeadlines(doc, { todayIso, docYears = [] }) {
     const weekday = new Date(`${p.deadlineDate}T00:00:00Z`).getUTCDay();
     const { folded, conditions, ...rest } = p;
     const all = [...new Set([...conditions, ...general.filter((g) => !g.workType || g.workType === p.workType).flatMap((g) => g.found)])];
-    const notes = [...(weekday % 6 === 0 ? ['datum pada u vikend'] : []), ...(folded ? ['na stranici je u sklopljenom dijelu, vidi se tek nakon klika'] : []), ...(all.length ? [`uvjet u izvoru: ${all.join(', ')}`] : [])];
+    const notes = [...(weekday % 6 === 0 ? ['datum pada u vikend'] : []), ...(folded ? ['na stranici je u sklopljenom dijelu, vidi se tek nakon klika'] : []), ...(all.length ? [conditionNote(all)] : [])];
     proposals.push({ ...rest, academicYear: yearLabel(start), notes });
   };
   for (const block of doc.blocks) for (const s of sentences(block.text)) accept(readSegment(s, { locator: block.locator, folded: block.folded }));
