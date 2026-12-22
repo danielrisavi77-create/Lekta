@@ -93,7 +93,7 @@ describe('mutacije: brana kandidata naslova (heading-style-fixer-guard)', () => 
   }, 60_000);
 
   it('MUTANT "vodilica": stavka s vodilicom od tocaka prolazi', async () => {
-    expect(await heading((s) => once(s, '    if (TOC_LEADER.test(text)) { out.add(paragraph.index); continue; }\n', ''))).toEqual([
+    expect(await heading((s) => once(s, '    if (hasTocLeader(text)) { out.add(paragraph.index); continue; }\n', ''))).toEqual([
       'vodilice od tocaka i godina kao broj: ocekivano ["4 2. Agenda 2030"], dobiveno ["1 1. UVOD..............................................................","2 2.1. Naslov ……………………………………………..3","4 2. Agenda 2030"]',
     ]);
   }, 60_000);

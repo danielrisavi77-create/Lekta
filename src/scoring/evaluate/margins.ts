@@ -1,6 +1,7 @@
 import { near } from '../../audits/metrics.ts';
 import { TITLE_PAGE_MAX_PARAGRAPHS } from '../../shared/cover-section.ts';
 import { issue, makeCheck, unmeasurableCheck } from '../checks.ts';
+import { hrNumber, MARGIN_SIDE_LABEL } from './display.ts';
 import type { SectionMeasurement } from './measurements.ts';
 
 const sides = ['top', 'right', 'bottom', 'left'] as const;
@@ -52,7 +53,7 @@ export function evaluateMargins(sections: readonly SectionMeasurement[], profile
       const got = margins[side];
       if (got == null || !Number.isFinite(got)) continue;
       if (!fits(got, profile.margins[side])) {
-        (isCover ? coverBad : bad).push(`${i + 1}. sekcija: ${side} ${got.toFixed(2)} cm`);
+        (isCover ? coverBad : bad).push(`${i + 1}. sekcija: ${MARGIN_SIDE_LABEL[side]} ${hrNumber(got, 2)} cm`);
       }
     }
   });
@@ -76,9 +77,11 @@ export function evaluateMargins(sections: readonly SectionMeasurement[], profile
       coverBad.slice(0, 8).join('; ') + ' · mnoge upute naslovnicu izuzimaju, pa ovo nije pad nego napomena', 'Postavke stranice'));
   }
   if (maximum != null && sides.every((k) => profile.margins[k] === profile.margins.top)) {
-    detail += ` · Dopušteno od ${String(profile.margins.top).replace('.', ',')} do ${String(maximum).replace('.', ',')} cm`;
+    detail += ` · Dopušteno od ${hrNumber(profile.margins.top)} do ${hrNumber(maximum)} cm`;
   }
   const check = makeCheck('formatting', title, earned === 6 ? 'pass' : earned >= 3 ? 'warn' : 'fail', earned, 6, detail);
-  if (!bad.length && coverBad.length) Object.assign(check, { coverOnly: true });
+  if (!bad.length && coverBad.length) check.coverOnly = true;
+  // Nalaz ide izravno u popis (redoslijed je ugovor), pa vezu s provjerom nosi `checkId`.
+  for (const found of issues) found.checkId = check.id;
   return { check, issues };
 }
