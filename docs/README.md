@@ -29,6 +29,7 @@ korijenu mora biti naveden ovdje; `tests/docs-index.test.ts` obara build za nein
 - [VERIFICATION_PIPELINE.md](VERIFICATION_PIPELINE.md): pipeline verifikacije pravila.
 - [DISCOVERY_PIPELINE.md](DISCOVERY_PIPELINE.md): discovery prije verifikacije.
 - [AUTO_PROVJERA_ROKOVA.md](AUTO_PROVJERA_ROKOVA.md): auto-provjera rokova i pravila.
+- [GODISNJI_PREGLED.md](GODISNJI_PREGLED.md): tjedni pregled službenih izvora i potvrda rokova za novu godinu.
 - [FACULTY_MATRIX.md](FACULTY_MATRIX.md): fakultetska matrica popravka.
 - [DATA_EXTRACTION.md](DATA_EXTRACTION.md): registri iz koda u `data/**`.
 - [OCR_BACKLOG.md](OCR_BACKLOG.md): OCR i nedohvatljivi izvori.
