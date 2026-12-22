@@ -155,7 +155,9 @@ function bajtova(rel: string): number {
 // FPZG-a iz app.ts u src/submission/fpzg-schedule.ts, fpzg-procedure.ts i
 // src/ui/deadline-calendar-view.ts (346097); ostatak je najveca izmjerena vrijednost niza iste grane
 // (odluke o nalazima, povijest preglednika, izvjestaj popravljenog rada, jednak broj nalaza).
-const BUDZET_APP = 348837;
+// Na kraju niza spusteno na izmjereno: prikaz spremnosti i provjere profila iz app.ts u
+// src/ui/submission-gate-view.ts i src/ui/profile-validation-view.ts, dakle 348837 -> 346620.
+const BUDZET_APP = 346620;
 // UKUPNI BUDZET `src/ui` JE UKINUT 2026-09-09, odlukom vlasnika. Ovo je zapis zasto, jer bi bez
 // njega sljedeca sesija guard vratila.
 //
