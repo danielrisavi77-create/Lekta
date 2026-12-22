@@ -22,9 +22,8 @@ klijentske izmjene.
   F, G. Korak D (naplata preko Stripea) se PRESKACE. Server preskace naplatu ali sve ostalo (auth, consent,
   upload, pohrana, "Moji popravci", brisanje, rate-limit) radi normalno. **Provjera izvora u
   korpusu ide u istu fazu** (odluka vlasnika): u beti vozi besplatno zajedno s popravkom.
-- **Faza 2 (naplata):** odradi korak D, pa u Edge tajnama makni `REPAIR_FREE_MODE` (ili `false`) i
-  postavi `checkoutEndpoint` (korak E). Klijent i pravne stranice se NE mijenjaju. Repair-panel
-  ionako ne prikazuje cijenu, pa beta ne zavarava.
+- **Faza 2 (naplata):** odradi korak D, zatim točan postupak iz `docs/GO_LIVE_NAPLATA.md` §6a (`REPAIR_FREE_MODE`,
+  `checkoutEndpoint` i tekstovi besplatne bete idu zajedno). Tada besplatnog popravka nema ni za koga.
 
 VAZNO: i besplatna beta je privatnosni zaokret (dokument se uploada i pohranjuje). Zato i za betu
 moraju biti zive pravne stranice + consent (korak E: Netlify redeploy) i cleanup cron (korak C).
@@ -144,6 +143,22 @@ Nove za repair:
 
 - [ ] **Besplatna beta:** `REPAIR_FREE_MODE=true` (preskace naplatu; sve ostalo radi). Za Fazu 2
   (naplata) ukloni je ili postavi na bilo sto osim `true`. Opcijski `REPAIR_FREE_DAILY_CAP` (default 10).
+- [ ] (opcijski) `REPAIR_FREE_TOTAL_DAILY_CAP` (default 200) = ukupna granica besplatnih popravaka SVIH
+  korisnika zajedno u kliznih 24 h; vrijedi samo uz `REPAIR_FREE_MODE=true`, placeni popravak je ne cita.
+  Broji i popravke bez izmjena, odbijene isporuke i prekinute pokusaje; odbijeni zahtjevi se ne broje.
+  `0` = nijedan besplatni popravak, a prazna ili neispravna vrijednost = 200; vrijednosti koja granicu
+  iskljucuje nema. Preko granice: 429 `reason:'free_total'` i redak `UKUPNA DNEVNA GRANICA BESPLATNIH
+  POPRAVAKA DOSEGNUTA` u logu funkcije. Necitljiv broj: 503 `unavailable`.
+  Poznate granice (prihvaceno, ublazava ih captcha na prijavi, `docs/deploy/AUTH_CAPTCHA.md`, jer obje
+  traze mnogo racuna; potpuno zatvaranje trazi migraciju):
+  (1) brisanje racuna brise i njegove zapise, pa oslobadja mjesta u ukupnom broju;
+  (2) neispravna tijela se broje (do `REPAIR_UNCOUNTED_DAILY_CAP` po racunu), pa netko s vise anonimnih
+  racuna moze namjerno potrositi dnevnu granicu. Trosak ostaje omedjen, ali besplatni popravak tada
+  stane svima do isteka prozora.
+- [ ] Brojcane granice funkcije `repair-docx`: prazna ili neispravna vrijednost daje zadanu. `0` ili
+  negativno iskljucuje samo `REPAIR_MAX_CONCURRENT`, `REPAIR_MAX_PER_USER`, `REPAIR_STORAGE_DAILY_CAP` i
+  `REPAIR_UNCOUNTED_DAILY_CAP`. Kod `REPAIR_FREE_DAILY_CAP`, `REPAIR_FREE_IP_DAILY_CAP`,
+  `REPAIR_FREE_TOTAL_DAILY_CAP` i `DAILY_CAP` `0` znaci "nijedan", ne "bez granice".
 - [ ] `REPAIR_CLEANUP_CRON_SECRET` = nasumična tajna (`openssl rand -hex 32`). Koristi je
   i pg_cron u koraku C. Bez nje `cleanup-orphan-repairs` fail-closed vraća 401.
 - [ ] (opcijski) `REPAIR_MAX_DOCX_BYTES` (default 20MB), `REPAIR_CLEANUP_GRACE_MINUTES` (default 60).
@@ -320,6 +335,9 @@ server vraća 402 (paywall) pa repair ne radi dok checkout i Stripe nisu živi.
 ---
 
 ## G. Rollback (trenutačan)
+
+**Uz uključenu naplatu ne prazni `repairEndpoint`:** popravak se gasi tajnom `REPAIR_DISABLED=true`
+(`docs/deploy/REPAIR_DISABLED.md`), a lokalni besplatni put tada je zatvoren. Dok traje beta:
 
 Vrati `repairEndpoint:''` (i `checkoutEndpoint:''`) u `DEFAULT_PRODUCTION_CONFIG`,
 `npm run check`, commit, Netlify deploy. Repair se odmah vraća na lokalni/besplatni put;

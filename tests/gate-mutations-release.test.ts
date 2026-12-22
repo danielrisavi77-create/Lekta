@@ -7,6 +7,7 @@ import { describe, expect, it } from 'vitest';
 
 import { RELEASE_WORKFLOW_PATH, releaseWorkflowProblems } from './helpers/release-workflow';
 
+const BILLING_STEP = 'Nacin naplate (paket i posluzitelj)';
 const SOURCE = readFileSync(RELEASE_WORKFLOW_PATH, 'utf8').replace(/\r\n?/g, '\n');
 
 function mutiraj(from: string | RegExp, to: string): string {
@@ -42,12 +43,28 @@ describe('mutacije: objava jednim gumbom', () => {
 
   it('objava klijenta prije Edge funkcija (consent_required prozor) obara gard', () => {
     const edge = stepBlock(SOURCE, 'production', 'Edge funkcije');
+    const naplata = stepBlock(SOURCE, 'production', BILLING_STEP);
     const objava = stepBlock(SOURCE, 'production', 'Klijent objavljen');
     // Koraci su u oba joba doslovno isti, pa se zamjenjuje ZADNJE pojavljivanje (produkcija).
-    const at = SOURCE.lastIndexOf(edge + objava);
+    const at = SOURCE.lastIndexOf(edge + naplata + objava);
     expect(at).toBeGreaterThan(SOURCE.indexOf('\n  production:\n'));
-    const m = SOURCE.slice(0, at) + objava + edge + SOURCE.slice(at + edge.length + objava.length);
-    expect(releaseWorkflowProblems(m)).toEqual(['job production: faza objava dolazi prije faze edge']);
+    const m = SOURCE.slice(0, at) + objava + edge + naplata + SOURCE.slice(at + edge.length + naplata.length + objava.length);
+    expect(releaseWorkflowProblems(m)).toEqual(['job production: faza objava dolazi prije faze naplata']);
+  });
+
+  it.each(['staging', 'production'])('%s bez provjere nacina naplate, iza objave ili bez ucinka obara gard', (job) => {
+    const naplata = stepBlock(SOURCE, job, BILLING_STEP);
+    const objava = stepBlock(SOURCE, job, 'Klijent objavljen');
+    const at = SOURCE.indexOf(naplata + objava, SOURCE.indexOf(`\n  ${job}:\n`));
+    expect(at).toBeGreaterThan(0);
+    const swap = (to: string) => SOURCE.slice(0, at) + to + SOURCE.slice(at + naplata.length + objava.length);
+    expect(releaseWorkflowProblems(swap(objava))).toEqual([`job ${job} nema korak faze naplata`]);
+    expect(releaseWorkflowProblems(swap(objava + naplata))).toEqual([`job ${job}: faza objava dolazi prije faze naplata`]);
+    const ignored = naplata.replace('        run:', '        continue-on-error: true\n        run:');
+    expect(releaseWorkflowProblems(swap(ignored + objava)))
+      .toEqual([`job ${job}: provjera nacina naplate ima uvjet ili continue-on-error, pa ne zaustavlja objavu`]);
+    const swallowed = naplata.replace('/functions/v1"', '/functions/v1" || true');
+    expect(releaseWorkflowProblems(swap(swallowed + objava))).toEqual([`job ${job} nema korak faze naplata`]);
   });
 
   it('izravna objava klijenta (--prod) umjesto uploada obara gard', () => {

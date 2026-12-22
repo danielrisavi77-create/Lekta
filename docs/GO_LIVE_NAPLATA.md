@@ -632,6 +632,44 @@ Dvije opcije, iste vrijednosti:
 Kad su `supabaseUrl` + `supabaseAnonKey` postavljeni, klijent traži prijavu e-mailom (OTP)
 prije checkouta i punog izvještaja te šalje pravi JWT. Bez njih se ponaša kao dosad (bez naplate).
 
+## 6a. Dan uključivanja naplate: točan postupak
+
+Odluka vlasnika 2026-12-22: dok naplate nema, popravak je besplatan i sve dnevne granice ostaju. Kad naplata krene,
+besplatnog popravka nema ni za koga, a dnevne granice besplatnog popravka više se ne čitaju.
+
+Mijenjaju se **točno dvije stvari**:
+
+| Što | Gdje | Beta (danas) | Naplata |
+| --- | --- | --- | --- |
+| `REPAIR_FREE_MODE` | Supabase Edge tajna | `true` | ukloniti |
+| `checkoutEndpoint` | `DEFAULT_PRODUCTION_CONFIG` u `src/config/production-config.ts` | `''` | URL funkcije `create-checkout` |
+
+Redoslijed:
+
+1. Preduvjeti: Stripe tajne i webhook (odjeljak 4), `providerRegistered` i ostali uvjeti iz `docs/PRE_LAUNCH.md`.
+2. PR koji postavlja `checkoutEndpoint` i miče tekst besplatne bete (popis ispiše provjera iz koraka 4).
+3. Neposredno prije objave, najprije na stagingu pa na produkciji:
+   `npx supabase secrets unset REPAIR_FREE_MODE --project-ref <ref>`. Djeluje odmah, bez deploya. Do objave paketa
+   popravak vraća 402, a kupnje još nema; zato ovo radi tik prije objave, ne dan ranije.
+4. Provjera prije objave paketa:
+   `node scripts/check-billing-mode.mjs --dist dist --functions https://<ref>.supabase.co/functions/v1`.
+   Pada ako paket prodaje, a popravak je još besplatan; ako je beta ugašena, a paket ne prodaje; ako nedostaje Stripe
+   tajna; i ako ijedna stranica još obećava besplatnu betu.
+5. Objavi paket i kupi jedan popravak.
+
+Ako objava padne nakon koraka 3, odmah vrati besplatnu betu na istom projektu:
+`npx supabase secrets set REPAIR_FREE_MODE=true --project-ref <ref>`. Na stranici je tada još stari paket bez kupnje,
+pa bez te tajne popravak ne može dobiti nitko. Tajnu ukloni ponovno tek kad ponavljaš objavu.
+
+Ako se korak 3 zaboravi, `create-checkout` svaku kupnju odbija s `503 sales_closed`: nitko ne može platiti ono što je
+drugima besplatno. Povratak u betu ide obrnuto: najprije paket bez `checkoutEndpoint`, zatim `REPAIR_FREE_MODE=true`.
+Povratak u betu odmah gasi i prodaju.
+
+Što uz naplatu daje popravak: samo aktivno pravo koje nije nagrada. Nagrade (`provider = 'internal'`, `order_id`
+`reward:...`: preporuke i rulebook) ne otključavaju popravak ni kad su dodijeljene ranije, a nove za preporuke se ne
+dodjeljuju. Ponovni popravak istog rada na plaćenom slotu i dalje je uključen u cijenu. Ručno dodijeljeno pravo radi;
+nemoj mu davati `order_id` koji počinje s `reward:`.
+
 ## 7. Provjera prije objave (smoke)
 
 1. `?setup=1` → popuni endpointe + Supabase → Spremi.

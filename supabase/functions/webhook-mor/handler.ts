@@ -33,7 +33,7 @@ import {
   semesterStart,
   REFERRAL_WELCOME_DISCOUNT,
 } from '../../../src/report/referral.ts';
-import { referrerRewardSettlement, tryGrantReferrerReward } from '../_shared/grant-referrer-reward.ts';
+import { declineReferrerReward, referrerRewardSettlement, tryGrantReferrerReward } from '../_shared/grant-referrer-reward.ts';
 import {
   mapUpgradeSourceRow,
   quoteUpgrade,
@@ -71,6 +71,8 @@ export interface WebhookDeps {
   webhookSecret: string;
   /** Testni (livemode=false) dogadjaji se prihvacaju samo uz izricitu zastavicu. */
   allowTestMode: boolean;
+  /** Dodjeljuju li se nagrade za preporuku; `false` kad naplata radi (odluka vlasnika 2026-12-22). */
+  rewardsEnabled: boolean;
   /** Sat u milisekundama; samo testovi ga zamjenjuju. */
   now?: () => number;
   /** Nagrada preporucitelju (0013); samo testovi je zamjenjuju. */
@@ -116,7 +118,7 @@ async function resolveReferrer(admin: any, code: string): Promise<string | null>
 }
 
 // Atribucija referala (sekcija 8): tek uz TEK kreiran entitlement (pozivatelj to jamci).
-async function attributeReferral(admin: any, ev: StripeEvent): Promise<void> {
+async function attributeReferral(admin: any, ev: StripeEvent, rewardsEnabled: boolean): Promise<void> {
   const referrerUserId = await resolveReferrer(admin, ev.referralCode);
   if (!referrerUserId) return; // nepoznat kod
 
@@ -175,8 +177,9 @@ async function attributeReferral(admin: any, ev: StripeEvent): Promise<void> {
   if (!refId) return; // bez referral.id nema stabilnog kljuca nagrade; ne kreiraj nista
 
   // nagrada referreru: interni entitlement (1 seminarski slot); unique(provider,order_id) stiti od duplog
+  // Uz naplatu se pravo ne izdaje; atribucija i zapis kupona ostaju, jer ne daju ni slot ni popravak.
   const reward = referralRewardEntitlement(refId);
-  const { error: rewardErr } = await admin.from('entitlements').insert({
+  const { error: rewardErr } = !rewardsEnabled ? { error: null } : await admin.from('entitlements').insert({
     user_id: referrerUserId,
     work_type: reward.workType,
     slots_total: reward.slotsTotal,
@@ -1313,7 +1316,9 @@ export function createWebhookHandler(deps: WebhookDeps): (req: Request) => Promi
   } else {
     // Ishod se CITA (Codex pregled PR #217, M2): prolazan pad (`grant_failed`, `error`) ostavlja
     // obvezu `pending` pa je radnik ponovi; trajna odluka je zatvara s razlogom.
-    const nagrada = await (deps.grantReferrerReward ?? tryGrantReferrerReward)(admin, ev.userId, product.workType, ev.orderId);
+    const nagrada = deps.rewardsEnabled
+      ? await (deps.grantReferrerReward ?? tryGrantReferrerReward)(admin, ev.userId, product.workType, ev.orderId)
+      : await declineReferrerReward();
     const zatvaranje = referrerRewardSettlement(nagrada);
     if (!zatvaranje.settled) {
       console.error('webhook-mor referrer_reward_retry', { orderId: ev.orderId, reason: zatvaranje.reason });
@@ -1348,7 +1353,7 @@ export function createWebhookHandler(deps: WebhookDeps): (req: Request) => Promi
   // referral atribucija (sekcija 6.6 / 8): samo uz tek kreiran entitlement (duplikat je vec izasao gore)
   if (ev.referralCode) {
     try {
-      await attributeReferral(admin, ev);
+      await attributeReferral(admin, ev, deps.rewardsEnabled);
       await markBonusDone(admin, ev.orderId, 'referral_attribution');
     } catch (e) {
       // Redak ostaje `pending`: radnik ga ponovi.

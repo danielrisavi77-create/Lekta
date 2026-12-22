@@ -240,8 +240,8 @@ export const ENTITLEMENT_POLL_DELAYS_MS: readonly number[] = [800, 1200, 2000, 3
  * opet vidio gumb za kupnju (uz rizik druge naplate, jer novi klik stvara novi PaymentIntent).
  *
  * Pita se izravno tablica `entitlements` kroz PostgREST (RLS `entitlements_select_own`), a ne
- * generate-report: svaki odbijeni poziv generate-reporta se biljezi u `report_generations` i
- * trosi dnevni cap korisnika, pa bi cekanje kroz njega kaznjavalo upravo onoga tko je platio.
+ * generate-report: svaki odbijeni poziv generate-reporta je puna obrada zahtjeva i redak `denied`
+ * u `report_generations`, pa bi cekanje kroz njega punilo dnevnik odbijanjima onoga tko je platio.
  * Greska mreze ili odgovor koji nije 2xx ne prekida cekanje; broji se samo nadjen redak.
  */
 export async function waitForEntitlement(
