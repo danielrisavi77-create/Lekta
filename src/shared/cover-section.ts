@@ -120,16 +120,37 @@ function frontZones(paragraphs: readonly FrontParagraph[]): FrontZones {
   const n = paragraphs.length;
   const uncertain = new Set<number>();
   const front = firstPageParagraphs(paragraphs);
-  const next = (from: number, test: (p: FrontParagraph) => boolean, to = n): number => {
-    for (let i = from; i < to; i++) if (test(paragraphs[i])) return i;
+  const next = (from: number, test: (p: FrontParagraph, i: number) => boolean, to = n): number => {
+    for (let i = from; i < to; i++) if (test(paragraphs[i], i)) return i;
     return -1;
   };
   const doubt = (from: number, to: number) => { for (let i = from; i < to; i++) if (isTitleLike(paragraphs[i])) uncertain.add(i); };
-  /** Naslovi do prve recenice su nesigurni, prvi naslov iza nje je poglavlje. */
+  /**
+   * Ima li naslov iza sebe recenicu teksta na istoj stranici. Bez nje na omedjenoj stranici nije poglavlje:
+   * naslov rada ispod recenice i engleski naslov na zasebnoj stranici izgledaju jednako. `own`: tekst mora
+   * biti ispred sljedeceg naslova (prva stranica); inace broji i tekst iza podnaslova, ali ne iza uvoda.
+   */
+  const hasText = (heading: number, own: boolean): boolean => {
+    for (let i = heading + 1; i < n; i++) {
+      const p = paragraphs[i];
+      if (p.pageStart || endsPage(paragraphs[i - 1])) return false;
+      if (isProse(p)) return true;
+      const subheading = /^\s*\d+\.\d/.test(p.text) || (p.headingLevel ?? 0) > (paragraphs[heading].headingLevel ?? 0);
+      if (INTRO.has(sectionName(p.text)) || (p.headingLevel != null && !subheading && (own || /^\s*[1I]\.?\s/.test(p.text)))) return false;
+    }
+    return !endsPage(paragraphs[n - 1]);
+  };
+  /** Prvi naslov koji ima tekst je poglavlje; oni ispred njega su nesigurni. */
+  const firstChapter = (from: number, to: number, own: boolean): number => {
+    const start = next(from, (p, i) => isTitleLike(p) && hasText(i, own), to);
+    doubt(from, start < 0 ? to : start);
+    return start;
+  };
+  /** Naslovi do prve recenice su nesigurni, prvi naslov s tekstom iza nje je poglavlje. */
   const undecided = (from: number, to: number): number => {
     const prose = next(from, isProse, to);
     doubt(from, prose < 0 ? to : prose);
-    return prose < 0 ? -1 : next(prose, isTitleLike, to);
+    return prose < 0 ? -1 : firstChapter(prose, to, true);
   };
   const result = (start: number, ambiguous = false, firstPageEnd = front.length): FrontZones => ({ start, uncertain, ambiguous, firstPageEnd });
 
@@ -159,7 +180,7 @@ function frontZones(paragraphs: readonly FrontParagraph[]): FrontZones {
     let start = -1;
     if (last < 0) start = undecided(0, firstPageEnd);
     else if (later >= 0) {
-      if (placeYear === last && next(0, isTitleLike, last) >= 0) start = later;
+      if (placeYear === last && next(0, isTitleLike, last) >= 0) start = firstChapter(later, firstPageEnd, false);
       else if (!closed || next(last + 1, isProse, firstPageEnd) >= 0) start = undecided(last + 1, firstPageEnd);
     }
     if (start >= 0) return result(start, false, Math.min(firstPageEnd, start));
@@ -175,8 +196,8 @@ function frontZones(paragraphs: readonly FrontParagraph[]): FrontZones {
     const bounded = end < n || endsPage(paragraphs[n - 1]);
     const cover = bounded && (evidence.placeYear >= 0 || (evidence.last >= 0 && !page.some(isProse))
       || page.some((p) => isTitleLike(p) && coverTitles.has(normalize(p.text))));
-    // Prvi naslov na stranici iza naslovnice je pocetak rada, i kad je tekst ispod njega kratak.
-    const heading = cover ? -1 : next(position, isTitleLike, end);
+    // Prvi naslov na stranici iza naslovnice je pocetak rada, i kad je odlomak ispod njega kratak.
+    const heading = cover ? -1 : firstChapter(position, end, false);
     if (heading >= 0) return result(heading, ambiguous, firstPageEnd);
     position = end;
   }

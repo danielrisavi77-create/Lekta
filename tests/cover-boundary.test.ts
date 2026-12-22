@@ -150,6 +150,10 @@ describe('naslovnica, poglavlje ili nesigurno', () => {
     ['kratko poglavlje bez prijeloma', [[F, T, Z], [H('TEORIJSKI OKVIR'), short, ...text(6)]], 'none', 'TEORIJSKI OKVIR', false],
     ['izjava pa druga naslovnica', [[F, T, Z], [{ text: 'Izjavljujem pod punom moralnom odgovornošću da sam ovaj rad izradio samostalno.' }, { text: 'Potpis' }], [F, T, Z], CHAPTER], 'br', '1. UVOD', false],
     ['sadrzaj ispred naslovnice', [[H('Sadržaj'), { text: '1. Uvod 3' }, F, T, Z], CHAPTER], 'br', '1. UVOD', true],
+    ...['Zagreb', 'rujan 2026.', 'Akademska godina 2025./2026.'].map((last): [string, Para[][], Break, string, boolean] => (
+      [`recenica iznad naslova, zadnji redak "${last}"`, [[F, { text: CLAUSE }, T, C(last)], CHAPTER], 'br', '1. UVOD', true])),
+    ['cetiri kratke recenice iznad naslova', [[F, ...['Katedri za ustavno pravo', 'mentorici u rujnu', 'odboru za ocjenu', 'knjižnici na čuvanje'].map((x) => ({ text: `Rad je predan ${x}.` })), T, Z], CHAPTER], 'section', '1. UVOD', true],
+    ['engleska naslovna stranica bez ustanove i godine', [[F, T, Z], [H(`${TITLE} (EN)`), C('Ana Primjer')], [H('TEORIJSKI OKVIR'), ...text(6)]], 'br', 'TEORIJSKI OKVIR', true],
     ['naslov bez naslovnice', [[H(TITLE), short, ...text(2), H('ANALIZA PRAKSE'), ...text(6)]], 'none', 'ANALIZA PRAKSE', true],
   ];
   it.each(cases)('%s', async (_name, pages, brk, chapter, doubt) => {
@@ -236,12 +240,13 @@ describe('pocetak rada', () => {
     ['pocetak stranice', 'if (p.pageStart && nonempty >= 2)', 'if (false)', [...COVER, row(4, 'OKVIR', { ...h, pageStart: true })]],
     ['kraj stranice', 'if (endsPage(p) && nonempty >= 2)', 'if (false)', [...COVER.slice(0, 2), row(3, 'Zagreb', { pageEnd: true }), row(4, 'OKVIR', h)]],
     ['automatska numeracija', 'p.numbered === true || ', '', [row(1, 'OKVIR', { ...h, numbered: true }), row(2, 'Kratko.'), row(3, 'Sažetak', h)]],
-    ['tekst iza naslova', 'prose < 0 ? -1 : next(prose, isTitleLike, to)', '-1', [row(1, 'OKVIR', h), row(2, BODY), row(3, 'REZULTATI', h)]],
+    ['tekst iza naslova', 'prose < 0 ? -1 : firstChapter(prose, to, true)', '-1', [row(1, 'OKVIR', h), row(2, BODY), row(3, 'REZULTATI', h)]],
     ['prednji dijelovi', '&& !PRELIMINARY.test(sectionName(p.text))', '', [...COVER, row(4, 'ZAHVALA', { ...h, pageStart: true }), row(5, BODY), row(6, 'SAŽETAK', h)]],
     ['sazetak i sadrzaj', 'FRONT_SECTIONS.has(name) || ', '', [...COVER, row(4, 'Sadržaj'), row(5, 'OKVIR', h), row(6, '1. UVOD', h)]],
-    ['recenica medju elementima naslovnice', 'if (last < 0) start', 'if (page.some(isProse)) start', [row(1, 'Fakultet'), row(2, BODY), row(3, 'NASLOV', h), row(4, 'Zagreb, 2026.', { pageEnd: true }), row(5, '1. UVOD', h)]],
+    ['recenica medju elementima naslovnice', 'if (last < 0) start', 'if (page.some(isProse)) start', [row(1, 'Fakultet'), row(2, BODY), row(3, 'NASLOV', h), row(4, BODY), row(5, 'Zagreb, 2026.', { pageEnd: true }), row(6, '1. UVOD', h)]],
     ['prvi naslov iza naslovnice', 'if (heading >= 0) return', 'if (false) return', [...COVER, row(4, 'OKVIR', { ...h, pageStart: true }), row(5, 'Kratko.'), row(6, '1.1. Pojam', h)]],
-    ['druga naslovnica', 'const cover = bounded &&', 'const cover = false &&', [...COVER, row(4, 'NASLOV', { ...h, pageStart: true }), row(5, 'Zagreb, 2026.', { pageEnd: true }), row(6, 'OKVIR', h)]],
+    ['naslov bez teksta do kraja stranice', 'if (p.pageStart || endsPage(paragraphs[i - 1])) return false;', '', [...COVER, row(4, 'TITLE', { ...h, pageStart: true }), row(5, 'Ana Primjer', { pageEnd: true }), row(6, 'OKVIR', h), row(7, BODY)]],
+    ['druga naslovnica', 'const cover = bounded &&', 'const cover = false &&', [...COVER, row(4, 'NASLOV', { ...h, pageStart: true }), row(5, BODY), row(6, 'Zagreb, 2026.', { pageEnd: true }), row(7, 'OKVIR', h)]],
     ['sadrzaj ispred naslovnice', '? after.last >= 0', '? false', [row(1, 'Sadržaj', h), row(2, 'Fakultet'), row(3, 'NASLOV', h), row(4, 'Zagreb, 2026.', { pageEnd: true }), row(5, '1. UVOD', h)]],
     ['naslov rada nalik poglavlju', ': front.confident && after.placeYear >= 0', ': false', [row(1, 'Fakultet'), row(2, '1. SVJETSKI RAT', h), row(3, 'Zagreb, 2026.', { pageEnd: true }), row(4, '1. UVOD', h)]],
   ])('MUTANT: %s', async (_name, from, to, paragraphs) => {
