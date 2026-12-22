@@ -8,10 +8,11 @@ const REPAIR_SOURCE = readFileSync(
   resolve(process.cwd(), 'supabase/functions/repair-docx/index.ts'),
   'utf8',
 );
+const BILLING_SOURCE = readFileSync(resolve(process.cwd(), 'src/report/billing-mode.ts'), 'utf8');
 
 describe('free repair limits review', () => {
   it('reads defaults and scopes from the repair function source', () => {
-    const limits = extractRepairFreeLimitDefaults(REPAIR_SOURCE);
+    const limits = extractRepairFreeLimitDefaults(REPAIR_SOURCE, BILLING_SOURCE);
 
     expect(limits).toEqual([
       {
@@ -48,11 +49,26 @@ describe('free repair limits review', () => {
       '',
     );
 
-    expect(() => extractRepairFreeLimitDefaults(sourceWithoutIpCap)).toThrow('REPAIR_FREE_IP_DAILY_CAP');
+    expect(() => extractRepairFreeLimitDefaults(sourceWithoutIpCap, BILLING_SOURCE)).toThrow('REPAIR_FREE_IP_DAILY_CAP');
+  });
+
+  it.each([
+    ['poziv s negacijom', "isRepairFree(Deno.env.get('REPAIR_FREE_MODE'))", "!isRepairFree(Deno.env.get('REPAIR_FREE_MODE'))", REPAIR_SOURCE, 'repair-docx/index.ts'],
+    ['zadana vrijednost u pozivu', "Deno.env.get('REPAIR_FREE_MODE')", "Deno.env.get('REPAIR_FREE_MODE') ?? 'true'", REPAIR_SOURCE, 'repair-docx/index.ts'],
+    ['uvoz iz druge datoteke', 'src/report/billing-mode.ts', 'src/report/drugo.ts', REPAIR_SOURCE, 'repair-docx/index.ts'],
+    ['labavija usporedba', "return raw === 'true';", "return raw !== 'false';", BILLING_SOURCE, 'billing-mode.ts'],
+    ['dodan drugi uvjet', "return raw === 'true';", "return raw === 'true' || raw === '1';", BILLING_SOURCE, 'billing-mode.ts'],
+  ])('fails closed if the exact-true mode changes: %s', (_name, from, to, original, where) => {
+    const changed = original.replace(from, () => to);
+    expect(changed).not.toBe(original);
+    const run = original === REPAIR_SOURCE
+      ? () => extractRepairFreeLimitDefaults(changed, BILLING_SOURCE)
+      : () => extractRepairFreeLimitDefaults(REPAIR_SOURCE, changed);
+    expect(run).toThrow(`exact-true behavior in ${where}`);
   });
 
   it('labels the report as code defaults and does not claim live values', () => {
-    const report = formatReport(extractRepairFreeLimitDefaults(REPAIR_SOURCE));
+    const report = formatReport(extractRepairFreeLimitDefaults(REPAIR_SOURCE, BILLING_SOURCE));
 
     expect(report).toContain('a ne žive Supabase vrijednosti');
     expect(report).toContain('Skripta ne čita tajne');

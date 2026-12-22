@@ -27,11 +27,21 @@ function readNumericDefault(source, envName, symbol) {
   return value;
 }
 
-export function extractRepairFreeLimitDefaults(source) {
-  const modeLine = sourceLine(source, 'FREE_MODE');
-  if (!modeLine || !/Deno\.env\.get\(['"]REPAIR_FREE_MODE['"]\)\s*===\s*['"]true['"]/.test(modeLine)) {
+/** Odluka je u billing-mode.ts, pa se provjerava oboje: točan poziv i tijelo funkcije koju zove. */
+function assertExactTrueMode(source, billingSource) {
+  if (sourceLine(source, 'FREE_MODE')?.trim() !== "const FREE_MODE = isRepairFree(Deno.env.get('REPAIR_FREE_MODE'));"
+    || !/^import \{[^}]*\bisRepairFree\b(?! as)[^}]*\} from '[./]+\/src\/report\/billing-mode\.ts';/m.test(source)) {
     throw new Error('Could not verify REPAIR_FREE_MODE exact-true behavior in repair-docx/index.ts');
   }
+  const body = billingSource.replace(/\r\n?/g, '\n')
+    .match(/^export function isRepairFree\(raw: string \| null \| undefined\): boolean \{\n([\s\S]*?)\n\}$/m)?.[1];
+  if (body?.trim() !== "return raw === 'true';") {
+    throw new Error('Could not verify REPAIR_FREE_MODE exact-true behavior in billing-mode.ts');
+  }
+}
+
+export function extractRepairFreeLimitDefaults(source, billingSource) {
+  assertExactTrueMode(source, billingSource);
 
   return [
     {
@@ -62,7 +72,8 @@ export function formatReport(limits) {
 function main() {
   const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
   const source = readFileSync(resolve(root, 'supabase/functions/repair-docx/index.ts'), 'utf8');
-  console.log(formatReport(extractRepairFreeLimitDefaults(source)));
+  const billingSource = readFileSync(resolve(root, 'src/report/billing-mode.ts'), 'utf8');
+  console.log(formatReport(extractRepairFreeLimitDefaults(source, billingSource)));
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main();
