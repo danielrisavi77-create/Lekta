@@ -43,7 +43,6 @@ import type { ResultParts } from './result-parts';
 import { syncLevelHint } from './level-mismatch';
 import type { RepairedReport } from './repaired-report';
 import { renderView, showWizardStep, stanjeSada } from './wizard-view';
-import { CORPUS_STATS } from '../coverage/coverage-loader';
 import { FPZG_SUBMISSION_CALENDAR, ACADEMIC_DEADLINES } from '../submission/submission-loader';
 import { analyzeMetadataDocx, docxCoreMetadata } from '../submission/auxiliary-docx';
 import { readFacultyContext } from '../tools/faculty-context';
@@ -355,7 +354,7 @@ export function toast(msg: any){const doc=runtimeDocument(),wrap=$('#toastWrap')
 function initLegacy(doc: Document,signal: AbortSignal){
  productionConfig=loadProductionConfig();wireProfileRulesProvider();captureReferralCode();installErrorTracking();initCatalog();void ensureRetailCatalog();restorePreferences();applyFacultyContext();syncProfileContext();applyUnitFromUrl();updateRepairHistoryButton();wireRepairPhase(doc,signal);if(adminMode){location.replace('/admin.html');return}
  citations.bind(updateProfile,signal);
- bind();updateProfile();updateHistoryBadge();updatePackageUi();if(__DEV_TOOLS__)$('#qaBtn')?.classList.toggle('hidden',!qaMode);renderConsentBanner();renderHeroCoverage();wireNoFaculty();if(!paidOffersLive())$('#orderFromResult')?.classList.add('hidden');renderAuthEntry();
+ bind();updateProfile();updateHistoryBadge();updatePackageUi();if(__DEV_TOOLS__)$('#qaBtn')?.classList.toggle('hidden',!qaMode);renderConsentBanner();wireNoFaculty();if(!paidOffersLive())$('#orderFromResult')?.classList.add('hidden');renderAuthEntry();
  // Cjenik copy: dok su placene tarife "Uskoro" (soft-launch), staticni HTML nosi besplatnu poruku;
  // kad naplata proradi (paidOffersLive), vrati se placeni jamstveni/disclaimer copy s payment info.
  if(paidOffersLive()){const _gn=$('#guaranteeNote');if(_gn)_gn.innerHTML='✓ <strong>Jamstvo pokrivenosti:</strong> za profile označene kao potvrđeni, dakle ne za generičke ni savjetodavne, ako ti referada vrati rad zbog pravila koje je Lekta označila ispravnim, vraćamo novac i besplatno ručno popravimo. Prijava u roku od 30 dana od kupnje, uz dokaz i sporno pravilo. Jamčimo točnost provjere prema pravilniku, a ne ocjenu, prihvaćanje rada ni izvornost teksta (nije provjera plagijata).';const _pd=$('#pricingDisclaimer');if(_pd)_pd.textContent='Usluga provjerava oblikovanje, strukturu, opseg i citatnu tehniku prema dostupnim pravilima. Nije provjera plagijata ni sličnosti teksta (nije Turnitin) i ne jamči prihvaćanje rada, ocjenu, akademsku kvalitetu sadržaja ni odluku mentora ili povjerenstva. Plaćanje se provodi na sigurnoj stranici konfiguriranog payment providera.'}
@@ -728,18 +727,6 @@ function hrPlural(n: any,one: any,few: any,many: any){const a=Math.abs(n)%100,b=
 // Ziva institucijska pokrivenost: broji profile i zbroj stvarnih (javnih PDF + DOCX) audita za ustanovu.
 // Samoazurira se iz registra pa se ne tvrdo-kodira po profilu. Vraca null za ustanove bez profila.
 function institutionCoverage(u: any){const profs=VERIFIED_PROFILE_REGISTRY.filter((d: any)=>d.unitId===u.id);if(!profs.length)return null;const works=profs.reduce((n: any,d: any)=>n+((d.fieldValidation?.sample?.publicPdfAudits||0)+(d.fieldValidation?.sample?.docxAudits||0)),0);const pPart=`${profs.length} ${hrPlural(profs.length,'studijski profil','studijska profila','studijskih profila')}`;const wPart=works?`, ${works} ${hrPlural(works,'stvarni verificirani rad','stvarna verificirana rada','stvarnih verificiranih radova')} iz službenih repozitorija`:'';return{status:'institution-covered',label:'Pokrivenost ustanove',note:`${u.name}: pokriveno ${pPart}${wPart}.`}}
-// Globalni hero signal pokrivenosti: zivo iz registra (samoazurira se), sakriven ako nema profila.
-function renderHeroCoverage(){const el=$('#heroCoverage');if(!el)return;const profs=VERIFIED_PROFILE_REGISTRY;if(!profs.length){el.hidden=true;return}const units=new Set(profs.map((p: any)=>p.unitId));const insts=ZAGREB_CATALOG.filter((g: any)=>(g.units||[]).some((u: any)=>units.has(u.id))).length;
- // "Javnih radova" je snapshot M4 korpusa (Hrcak+Dabar, scripts/gen-corpus-stats.mjs), NE
- // fieldValidation audit-uzorak (taj mjeri nesto drugo: institutionCoverage nize ga i dalje
- // koristi za "stvarni verificirani rad").
- const corpusWorks=CORPUS_STATS.works;
- el.innerHTML=`<div class="cov-stats"><div class="cov-stat"><b data-cu="${profs.length}">${profs.length}</b><span>${hrPlural(profs.length,'studijski profil','studijska profila','studijskih profila')}</span></div><div class="cov-stat"><b data-cu="${insts}">${insts}</b><span>${hrPlural(insts,'ustanova','ustanove','ustanova')}</span></div><div class="cov-stat"><b data-cu="${corpusWorks}">${fmt(corpusWorks)}</b><span>${hrPlural(corpusWorks,'javni rad','javna rada','javnih radova')}</span></div></div><span class="cov-note">Utemeljeno na stvarnim javnim radovima iz službenih repozitorija.</span>`;el.hidden=false;countUpOnReveal(el)}
-// Count-up landing brojki (marketing: statistike "ozive" na ulasku u viewport = djeluju
-// kredibilnije i drze paznju iznad folda). Finalna vrijednost je VEC u DOM-u (ispravno za no-JS i
-// reduced-motion); animiramo 0->cilj tek kad strip ude u vidno polje. Mijenja se samo PRIKAZ brojke,
-// izvor podatka je isti (VERIFIED_PROFILE_REGISTRY / CORPUS_STATS), pa tocnost/privatnost netaknuti.
-function countUpOnReveal(container: any){const A=_animate();if(motionReduced()||typeof A!=='function')return;const nodes=Array.prototype.slice.call(container.querySelectorAll('[data-cu]'));if(!nodes.length)return;nodes.forEach((n: any)=>{n.textContent=fmt(0)});const run=()=>nodes.forEach((n: any)=>{const t=Number(n.dataset.cu);if(isFinite(t))countUp(n,t,fmt)});if(typeof IntersectionObserver!=='function'){run();return}const io=new IntersectionObserver((ents: any,obs: any)=>{for(const e of ents){if(e.isIntersecting){run();obs.disconnect();break}}},{threshold:.4});io.observe(container)}
 // Rules-on-demand wiring (faza B3, tvrdi rez): produkcija/staging koriste ISKLJUCIVO
 // profile-rules endpoint; lokalni provider iz lazy chunkova postoji jos samo u DEV
 // serveru bez backenda (npm run dev, Playwright). Gate je import.meta.env.DEV build
