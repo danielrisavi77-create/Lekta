@@ -10,6 +10,8 @@ import { profileClaimFor } from './profile-claim';
 import { eligibleDefinitionsFor, resolveDefinition, type RoutableProfile } from './work-selection';
 
 export const NEMA_SLUZBENIH_PRAVILA = 'Nema službenih pravila za ocjenu';
+/** Pravila odabranog profila nisu se ucitala, pa je motor racunao broj po opcim pravilima. */
+export const OPCA_PROVJERA = 'Opća provjera, bez službene ocjene';
 
 export function imaSluzbenaPravila(profileId: string | null | undefined): boolean {
   return profileClaimFor(profileId)?.claim !== 'E';
@@ -34,27 +36,45 @@ export function profilIzOdabira(
   return resolveDefinition(eligibleDefinitionsFor(registar, ids.unit, ids.program, ids.workType), ids.variant ?? 'default')?.id ?? null;
 }
 
-interface OcijenjenRezultat { score?: unknown; details?: { profileDefinitionId?: string | null } | null }
+interface OcijenjenRezultat {
+  score?: unknown;
+  details?: { profileDefinitionId?: string | null } | null;
+  settings?: { rulesUnavailable?: boolean } | null;
+}
 
 /** Rezultat analize po profilu koji nema nijedno bodovano pravilo iz sluzbenog izvora. */
 export function bezSluzbenihPravila(r: OcijenjenRezultat | null | undefined): boolean {
   return !imaSluzbenaPravila(r?.details?.profileDefinitionId);
 }
 
-/** Ocjena rezultata za SVAKI prikaz, dijeljenje i izvoz; `r.score` se ispisuje samo kroz ovo. */
+/** Ocjena rezultata za prikaz na stranici rezultata; `r.score` se ispisuje samo kroz ovo. */
 export function ocjenaRezultata(r: OcijenjenRezultat | null | undefined): number | null {
   return ocjenaZaPrikaz(r?.score, r?.details?.profileDefinitionId);
 }
 
-/** Ocjena spremljenog zapisa povijesti. Zapis se ne mijenja; odabir bez profila nema sluzbenih pravila. */
+/** Zasto broj ne smije napustiti stranicu rezultata (povijest, izvoz, dijeljenje); `null` kad smije. */
+export function razlogBezOcjene(r: OcijenjenRezultat | null | undefined): string | null {
+  return r?.settings?.rulesUnavailable ? OPCA_PROVJERA : bezSluzbenihPravila(r) ? NEMA_SLUZBENIH_PRAVILA : null;
+}
+
+/** Ocjena koja se dijeli, izvozi i usporeduje s ranijim provjerama. */
+export function sluzbenaOcjena(r: OcijenjenRezultat | null | undefined): number | null {
+  return razlogBezOcjene(r) ? null : ocjenaRezultata(r);
+}
+
+/**
+ * Ocjena spremljenog zapisa povijesti. Zapis se ne mijenja; odabir bez profila nema sluzbenih pravila,
+ * a `opcaProvjera` nosi provjera kojoj se pravila nisu ucitala. Stariji zapisi oznaku nemaju.
+ */
 export function ocjenaZapisa(
-  registar: RoutableProfile[], x: { score?: unknown; selectionIds?: Parameters<typeof profilIzOdabira>[1] },
+  registar: RoutableProfile[], x: { score?: unknown; opcaProvjera?: boolean; selectionIds?: Parameters<typeof profilIzOdabira>[1] },
 ): number | null {
   const id = profilIzOdabira(registar, x.selectionIds);
-  return id === null ? null : ocjenaZaPrikaz(x.score, id);
+  return id === null || x.opcaProvjera ? null : ocjenaZaPrikaz(x.score, id);
 }
 
 /** Kopija za preuzimanje: broj koji sucelje ne pokazuje ne smije stajati ni u datoteci. Mijenja predani objekt. */
 export function ocjenaZaIzvoz<T extends object>(kopija: T, r: OcijenjenRezultat): T {
-  return bezSluzbenihPravila(r) ? Object.assign(kopija, { score: null, scoreLabel: NEMA_SLUZBENIH_PRAVILA }) : kopija;
+  const razlog = razlogBezOcjene(r);
+  return razlog ? Object.assign(kopija, { score: null, scoreLabel: razlog }) : kopija;
 }
