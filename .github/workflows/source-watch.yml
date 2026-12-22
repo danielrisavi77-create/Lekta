@@ -46,6 +46,7 @@ jobs:
         with:
           node-version: '24'
           cache: npm
+      # Namjerno mimo setup-deps: posao cita tudje datoteke pa ne smije puniti dijeljeni node_modules kes.
       - run: npm ci --ignore-scripts
 
       # Stanje otvorene grane (potvrde, odbijanja, oznake stranica) spojeno s masterom. Ako se grana ne
