@@ -33,3 +33,28 @@ export function profilIzOdabira(
   if (!ids?.unit || !ids.program || !ids.workType) return null;
   return resolveDefinition(eligibleDefinitionsFor(registar, ids.unit, ids.program, ids.workType), ids.variant ?? 'default')?.id ?? null;
 }
+
+interface OcijenjenRezultat { score?: unknown; details?: { profileDefinitionId?: string | null } | null }
+
+/** Rezultat analize po profilu koji nema nijedno bodovano pravilo iz sluzbenog izvora. */
+export function bezSluzbenihPravila(r: OcijenjenRezultat | null | undefined): boolean {
+  return !imaSluzbenaPravila(r?.details?.profileDefinitionId);
+}
+
+/** Ocjena rezultata za SVAKI prikaz, dijeljenje i izvoz; `r.score` se ispisuje samo kroz ovo. */
+export function ocjenaRezultata(r: OcijenjenRezultat | null | undefined): number | null {
+  return ocjenaZaPrikaz(r?.score, r?.details?.profileDefinitionId);
+}
+
+/** Ocjena spremljenog zapisa povijesti. Zapis se ne mijenja; odabir bez profila nema sluzbenih pravila. */
+export function ocjenaZapisa(
+  registar: RoutableProfile[], x: { score?: unknown; selectionIds?: Parameters<typeof profilIzOdabira>[1] },
+): number | null {
+  const id = profilIzOdabira(registar, x.selectionIds);
+  return id === null ? null : ocjenaZaPrikaz(x.score, id);
+}
+
+/** Kopija za preuzimanje: broj koji sucelje ne pokazuje ne smije stajati ni u datoteci. Mijenja predani objekt. */
+export function ocjenaZaIzvoz<T extends object>(kopija: T, r: OcijenjenRezultat): T {
+  return bezSluzbenihPravila(r) ? Object.assign(kopija, { score: null, scoreLabel: NEMA_SLUZBENIH_PRAVILA }) : kopija;
+}

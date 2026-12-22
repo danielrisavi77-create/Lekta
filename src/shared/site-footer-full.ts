@@ -9,7 +9,7 @@
  * MARKUP JE STATICAN (isti razlog kao traka, vidi zaglavlje `site-chrome.ts`): kolofon, stupci i
  * poveznice su u HTML-u i rade bez JavaScripta. Ovaj modul samo:
  *
- *   1. upisuje "Stanje stola" iz IZVORA: zadnji rad i ocjena iz lokalne povijesti provjera
+ *   1. upisuje "Stanje stola" iz IZVORA: zadnji rad iz lokalne povijesti provjera
  *      (`lekta.history.v2`, kroz `safeStorageGet`, bez novog pristupa pohrani), verzija pravila,
  *      broj profila i datum provjere izvora iz PECENOG `data/coverage/site-stats.json`. Nijedna
  *      brojka nije prepisana u kod ni u markup; bez JavaScripta blok ostaje skriven, jer tvrdnju
@@ -42,17 +42,18 @@ export const SITE_STATS_DESK: DeskStats = {
 export const DESK_NO_WORK = 'nijedan u ovom pregledniku';
 
 /**
- * ZADNJI RAD I OCJENA iz zapisa povijesti. Povijest je polje, NAJNOVIJI zapis prvi
+ * ZADNJI RAD iz zapisa povijesti. Povijest je polje, NAJNOVIJI zapis prvi
  * (`saveAnalysisHistory` u `src/ui/app.ts` dodaje na pocetak). Sve sto nije zapis s imenom
- * datoteke daje zamjenski redak, ne prazninu i ne pogodjenu vrijednost; ocjena bez broja izostaje.
+ * datoteke daje zamjenski redak, ne prazninu i ne pogodjenu vrijednost. Ocjena se ne pise: zapis ne kaze
+ * ima li profil sluzbena pravila, a registar profila podnozje svih stranica ne smije vuci.
  */
 export function deskLastWork(zapis: unknown): string {
   if (!Array.isArray(zapis) || zapis.length === 0) return DESK_NO_WORK;
   const prvi: unknown = zapis[0];
   if (typeof prvi !== 'object' || prvi === null) return DESK_NO_WORK;
-  const { fileName, score } = prvi as { fileName?: unknown; score?: unknown };
+  const { fileName } = prvi as { fileName?: unknown };
   if (typeof fileName !== 'string' || fileName.trim() === '') return DESK_NO_WORK;
-  return typeof score === 'number' && Number.isFinite(score) ? `${fileName} · ${Math.round(score)}` : fileName;
+  return fileName;
 }
 
 /**

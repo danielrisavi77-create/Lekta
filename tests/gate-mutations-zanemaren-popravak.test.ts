@@ -73,6 +73,8 @@ function ocjenaProblems(m: typeof ocjena): string[] {
   if (m.ocjenaZaPrikaz(100, 'fer-diplomski') !== null) out.push('E ima ocjenu');
   if (m.ocjenaZaPrikaz(100, 'fpzg-zavrsni') !== 100 && m.imaSluzbenaPravila('fpzg-zavrsni')) out.push('sluzbeni profil bez ocjene');
   if (m.ocjenaZaPrikaz(100, null) !== 100) out.push('nepoznat profil bez ocjene');
+  if (m.ocjenaZapisa([], { score: 100 }) !== null) out.push('zapis bez profila ima ocjenu');
+  if ((m.ocjenaZaIzvoz({ score: 100 }, { details: { profileDefinitionId: 'fer-diplomski' } }) as { score: unknown }).score !== null) out.push('E ima ocjenu u izvozu');
   return out;
 }
 
@@ -89,7 +91,9 @@ const REDCI: Red[] = [
   [VEZA, vezaProblems as never, 'onIgnoredRepairsChanged(uskladiZanemarene)', 'onIgnoredRepairsChanged(() => {})', ['kasno zanemareno', 'ponistavanje ne vraca']],
   [VEZA, vezaProblems as never, 'if (zanemaren === zanemareniOdabir.has(id)) continue;', 'if (!zanemaren && !zanemareniOdabir.has(id)) continue;', ['izricit odabir pregazen']],
   ['src/ui/result-live/result-live-model.ts', liveProblems as never, '!zanemareni.has(id)', 'true', ['ladica']],
-  ['src/ui/official-score.ts', ocjenaProblems as never, "?.claim !== 'E'", "?.claim !== 'X'", ['E ima ocjenu']],
+  ['src/ui/official-score.ts', ocjenaProblems as never, "?.claim !== 'E'", "?.claim !== 'X'", ['E ima ocjenu', 'E ima ocjenu u izvozu']],
+  ['src/ui/official-score.ts', ocjenaProblems as never, 'id === null ? null : ocjenaZaPrikaz(x.score, id)', 'ocjenaZaPrikaz(x.score, id)', ['zapis bez profila ima ocjenu']],
+  ['src/ui/official-score.ts', ocjenaProblems as never, 'return bezSluzbenihPravila(r) ? Object', 'return false ? Object', ['E ima ocjenu u izvozu']],
   ['src/ui/official-score.ts', ocjenaProblems as never, "?.claim !== 'E'", "?.claim === 'A'", ['nepoznat profil bez ocjene']],
 ];
 
