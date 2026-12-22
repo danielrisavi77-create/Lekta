@@ -10,7 +10,7 @@ import {
   type FpzgCalendar, type FpzgDeadlineEntry, type FpzgScheduleType,
 } from './fpzg-schedule';
 
-export interface FpzgProfileKind { type: FpzgScheduleType; label: string; mode: 'text' | 'av' }
+interface FpzgProfileKind { type: FpzgScheduleType; label: string; mode: 'text' | 'av' }
 
 export interface ProcedureInput {
   profileId: string;

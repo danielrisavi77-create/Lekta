@@ -32,7 +32,7 @@ export interface FpzgCalendar {
   graduate: { topicDeadline: string; sessions: FpzgDeadlineEntry[] };
 }
 
-export type DeadlineStateKey = 'closed' | 'active' | 'cutoff' | 'upcoming';
+type DeadlineStateKey = 'closed' | 'active' | 'cutoff' | 'upcoming';
 export interface DeadlineState { key: DeadlineStateKey; label: string }
 
 export const NEMA_ROKOVA = 'Za ovu akademsku godinu nema unesenih rokova. Datume provjeri u Studentskoj referadi.';
