@@ -49,6 +49,19 @@ export function runPageNumber(text: string): number | null {
   return LETTER.test(lastLine) ? Number(tail[1]) : null;
 }
 
+/** Isto sto i `/\t[.\s…]*\d+\s*$/`: tabulator, pa samo tocke i razmaci, pa broj stranice. */
+export function hasTocEntryTail(text: string): boolean {
+  const trimmed = text.trimEnd();
+  let end = digitsStart(trimmed);
+  if (end === trimmed.length) return false;
+  for (; end > 0; end--) {
+    const ch = trimmed[end - 1];
+    if (ch === '\t') return true;
+    if (ch !== '.' && ch !== '…' && ch.trim() !== '') return false;
+  }
+  return false;
+}
+
 /** Isto sto i `/[.…]{3,}[\s.…]*\d{0,4}\s*$/u`: tri tocke ili trotocke zaredom, pa najvise broj. */
 export function hasTocLeader(text: string): boolean {
   const trimmed = text.trimEnd();

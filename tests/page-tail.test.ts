@@ -4,22 +4,23 @@
  * duljini odlomka. Referenca su DOSLOVNI stari izrazi: svaka razlika u ishodu je pad.
  */
 import { describe, expect, it } from 'vitest';
-import { hasTocLeader, matchPageTail, runPageNumber } from '../src/repair/page-tail';
+import { hasTocEntryTail, hasTocLeader, matchPageTail, runPageNumber } from '../src/repair/page-tail';
 
 const OLD_PAGE_TAIL = /^(.*\p{L}.*?)\s+(\d{1,4})\s*$/u;
 const OLD_RUN_PAGE_TAIL = /\p{L}.*?\s+(\d{1,3})\s*$/u;
 const OLD_TOC_LEADER = /[.…]{3,}[\s.…]*\d{0,4}\s*$/u;
+const OLD_TOC_ENTRY_TAIL = /\t[.\s…]*\d+\s*$/;
 
-type Impl = { page: (s: string) => readonly string[] | null; run: (s: string) => number | null; leader: (s: string) => boolean };
-const REAL: Impl = { page: matchPageTail, run: runPageNumber, leader: hasTocLeader };
+type Impl = { page: (s: string) => readonly string[] | null; run: (s: string) => number | null; leader: (s: string) => boolean; entry: (s: string) => boolean };
+const REAL: Impl = { page: matchPageTail, run: runPageNumber, leader: hasTocLeader, entry: hasTocEntryTail };
 
 function differences(impl: Impl, inputs: Iterable<string>): string[] {
   const out: string[] = [];
   for (const text of inputs) {
     const page = text.match(OLD_PAGE_TAIL);
     const run = text.match(OLD_RUN_PAGE_TAIL);
-    const got = [impl.page(text)?.slice(1) ?? null, impl.run(text), impl.leader(text)];
-    const want = [page ? [page[1], page[2]] : null, run ? Number(run[1]) : null, OLD_TOC_LEADER.test(text)];
+    const got = [impl.page(text)?.slice(1) ?? null, impl.run(text), impl.leader(text), impl.entry(text)];
+    const want = [page ? [page[1], page[2]] : null, run ? Number(run[1]) : null, OLD_TOC_LEADER.test(text), OLD_TOC_ENTRY_TAIL.test(text)];
     if (JSON.stringify(got) !== JSON.stringify(want)) out.push(`${JSON.stringify(text)}: ${JSON.stringify(got)} umjesto ${JSON.stringify(want)}`);
   }
   return out;
@@ -63,7 +64,7 @@ describe('page-tail: isti ishod kao stari izrazi', () => {
 
   it('korpus stvarno pogadja oba ishoda svakog izraza', () => {
     const all = [...corpus()];
-    for (const re of [OLD_PAGE_TAIL, OLD_RUN_PAGE_TAIL, OLD_TOC_LEADER]) {
+    for (const re of [OLD_PAGE_TAIL, OLD_RUN_PAGE_TAIL, OLD_TOC_LEADER, OLD_TOC_ENTRY_TAIL]) {
       const hits = all.filter((s) => re.test(s)).length;
       expect(hits).toBeGreaterThan(500);
       expect(all.length - hits).toBeGreaterThan(500);
@@ -77,6 +78,8 @@ describe('page-tail: isti ishod kao stari izrazi', () => {
     expect(differences({ ...REAL, run: (s) => { const m = matchPageTail(s.replace(/[\n\r\u2028]/g, ' ')); return m && m[2].length <= 3 ? Number(m[2]) : null; } }, corpus())).not.toEqual([]);
     // Tri tocke razdvojene razmakom nisu vodilica.
     expect(differences({ ...REAL, leader: (s) => /(?:[.…]\s*){3}\d{0,4}\s*$/u.test(s) }, corpus())).not.toEqual([]);
+    // Obican razmak nije tabulator.
+    expect(differences({ ...REAL, entry: (s) => /\s[.\s…]*\d+\s*$/.test(s) }, corpus())).not.toEqual([]);
   });
 });
 
@@ -92,10 +95,12 @@ describe('page-tail: dug odlomak', () => {
     ['tocke pa tekst', '.'.repeat(N) + ' (potpis)'],
     ['razmaci', 'a' + ' '.repeat(N) + 'b'],
     ['znamenke', 'a ' + '1'.repeat(N)],
+    ['tabulatori', 'a' + '\t'.repeat(N) + 'b'],
     ['prijelomi retka', 'a\n'.repeat(N / 2) + '- 3'],
   ])('%s: linearno', (_ime, text) => {
     expect(matchPageTail(text)).toBeNull();
     expect(runPageNumber(text)).toBeNull();
     expect(hasTocLeader(text)).toBe(false);
+    expect(hasTocEntryTail(text)).toBe(false);
   });
 });

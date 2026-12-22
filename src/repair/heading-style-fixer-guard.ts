@@ -9,7 +9,7 @@
  *      `looksLikeBibliographyEntry` (src/analysis/heading-structure.ts) trazi inicijale, DOI, URL
  *      ili "(2019)", cega oblik "Prezime, Ime." nema. Posljedica: `reference.min-count` gubi zapis
  *      (3 dokumenta), `structure.heading.word-styles` pada (2 dokumenta), bod 98 -> 96.
- *   2. STAVKA RUCNOG SADRZAJA. "1. Uvod<tab>3" iskljucuje `TOC_ENTRY_TAIL`, ali tek dok tabulator
+ *   2. STAVKA RUCNOG SADRZAJA. "1. Uvod<tab>3" iskljucuje `hasTocEntryTail`, ali tek dok tabulator
  *      postoji. Kad ga prvi prolaz popravka pretvori u razmak, drugi prolaz nakon ponovne analize
  *      vidi "1. Uvod 3" i upisuje ga kao Heading1 (izmjereno na 11 dokumenata: drugi prolaz nije
  *      bio no-op). Isto vrijedi za vodilice od tocaka ("2.1. Naslov ......... 3").
