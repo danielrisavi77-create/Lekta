@@ -19,6 +19,8 @@ import { summarizeRepairOutcome } from '../src/repair/repair-outcome';
 import { verifiedOutcomeFrom } from '../src/repair/repair-outcome-verified';
 import { clearDirectHeadingAlignment } from '../src/repair/xml-patch';
 import { CHECK_ID_BY_TITLE, stableCheckId } from '../src/scoring/check-id-registry';
+import { coverParagraphIndices } from '../src/shared/cover-section';
+import { headingFormatFixer } from '../src/repair/fixers';
 import { buildAllRepairableItems } from '../src/ui/repair-item-assembly';
 import * as repairItems from '../src/ui/repair-items';
 import { buildFindingViewModels, findingCardHtml } from '../src/ui/finding-view-model';
@@ -153,10 +155,99 @@ describe('stavka popravka imenuje provjeru koju popravlja', () => {
     expect(run(p('Moj', center, '1.1. Metode'), [1])).toBe(p('Moj', center, '1.1. Metode'));
   });
 
+  const styles = (h1: string) => '<w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
+    + '<w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/><w:rPr><w:sz w:val="24"/></w:rPr></w:style>'
+    + `<w:style w:type="paragraph" w:styleId="Heading1"><w:name w:val="heading 1"/><w:basedOn w:val="Normal"/>${h1}</w:style></w:styles>`;
+  const JC = '<w:jc w:val="center"/>';
+  const TITLE = 'USTAVNO SUDOVANJE U NOVIJOJ PRAKSI';
+  const rawP = (text: string, pPr: string, brk = '') => ({ text, raw: `<w:p><w:pPr>${pPr}</w:pPr><w:r><w:t>${text}</w:t></w:r>${brk}</w:p>` });
+  const H1 = '<w:pStyle w:val="Heading1"/>';
+  const coverDoc = (jc: string, chapterJc = jc): DocSpec['paragraphs'] => [
+    rawP('Sveučilište u Zagrebu, Pravni fakultet', JC), rawP(TITLE, H1 + jc), rawP('Zagreb, 2026.', JC, '<w:r><w:br w:type="page"/></w:r>'),
+    rawP('SAŽETAK', H1 + jc), rawP('1. UVOD', H1 + chapterJc), ...body(6),
+  ];
+  const paragraphOf = (xml: string, text: string) => xml.match(/<w:p>(?:(?!<\/w:p>)[\s\S])*<\/w:p>/g)!.find((p) => p.includes(text))!;
+  const verified = (r: Awaited<ReturnType<typeof repair>>) => verifiedOutcomeFrom({ before: r.before.checks, after: r.after.checks, selected: defaultSelectedItems(r.items), skippedRuleIds: [], integrity: 'passed' });
+  const check = (r: any, id: string) => { const c = r.checks.find((x: any) => x.id === id); return [c.status, c.earned, c.max]; };
+
+  it.each([
+    ['izravno na odlomku', styles(''), JC, JC],
+    ['iz stila koji se mijenja', styles(`<w:pPr>${JC}</w:pPr>`), '', ''],
+  ])('naslov rada na naslovnici ostaje centriran: %s', async (_ime, stylesXml, jc, chapterJc) => {
+    const r = await repair({ stylesXml, paragraphs: coverDoc(jc, chapterJc) }, 'pravo-integrirani-diplomski');
+    expect(check(r.before, 'title.layout')).toEqual(['pass', 3, 3]);
+    expect(check(r.before, 'structure.heading.align')).toEqual(['warn', 1, 3]);
+    expect(check(r.after, 'structure.heading.align')).toEqual(['pass', 3, 3]);
+    expect(check(r.after, 'title.layout')).toEqual(['pass', 3, 3]);
+    expect(verified(r)).toMatchObject({ regressedIds: [], recommendRepairedCopy: true });
+    expect(paragraphOf(r.documentXml, TITLE)).toContain(JC);
+    expect(paragraphOf(r.documentXml, 'SAŽETAK')).toContain(JC);
+    expect(paragraphOf(r.documentXml, '1. UVOD')).not.toContain(JC);
+  });
+
+  it('centriran je samo naslov na naslovnici: nema prekrsaja ni ponude poravnanja', async () => {
+    const r = await repair({ stylesXml: styles(''), paragraphs: coverDoc(JC, '') }, 'pravo-integrirani-diplomski');
+    expect(check(r.before, 'structure.heading.align')).toEqual(['pass', 3, 3]);
+    expect(paragraphOf(r.documentXml, TITLE)).toContain(JC);
+  });
+
+  it('bez pouzdanog prijeloma naslov je nesiguran, a rad koji pocinje poglavljem nema izuzeca', () => {
+    const p = (index: number, text: string, headingLevel: number | null, pageBreakAfter = false) => ({ index, text, headingLevel, pageBreakAfter });
+    expect([...coverParagraphIndices([p(1, 'Fakultet', null), p(2, 'NASLOV', 1), p(3, 'Zagreb', null, true), p(4, '1. UVOD', 1)])]).toEqual([1, 2, 3]);
+    expect([...coverParagraphIndices([p(1, 'Fakultet', null), p(2, 'NASLOV', 1), p(3, 'Zagreb', null)])]).toEqual([2]);
+    expect([...coverParagraphIndices([p(1, '1. UVOD', 1), p(2, 'Tekst', null, true)])]).toEqual([]);
+    expect([...coverParagraphIndices([p(1, 'Uvod', 1), p(2, 'Tekst', null, true)])]).toEqual([]);
+  });
+
+  it('naslovnica zadrzava velicinu i isticanje kad se stil mijenja; stil bez poravnanja ga ne dobiva', () => {
+    const wrap = (ps: DocSpec['paragraphs']) => `<w:body>${ps.map((p) => p.raw ?? `<w:p><w:r><w:t>${p.text}</w:t></w:r></w:p>`).join('')}</w:body>`;
+    const parts = { documentXml: wrap(coverDoc('')), stylesXml: styles('<w:rPr><w:sz w:val="36"/></w:rPr>') };
+    const targets = [{ level: 1, sizeHalfPoints: 24, bold: true, alignLeft: true }];
+    const out = headingFormatFixer(parts as never, targets);
+    expect(paragraphOf(out.parts.documentXml, TITLE)).toMatch(/<w:b w:val="0"\/>.*<w:sz w:val="36"\/>/);
+    expect(paragraphOf(out.parts.documentXml, '1. UVOD')).not.toContain('<w:sz');
+    expect(out.parts.stylesXml).not.toContain('<w:jc');
+    expect(headingFormatFixer(out.parts, targets)).toMatchObject({ applied: false, reason: 'already-ok' });
+  });
+
+  it('zadrzana velicina naslova na naslovnici ne ostavlja oblikovanje nepopravljenim', async () => {
+    const r = await repair({ stylesXml: styles('<w:rPr><w:sz w:val="36"/></w:rPr>'), paragraphs: coverDoc(JC, '') }, 'pravo-integrirani-diplomski');
+    expect(check(r.before, 'structure.heading.format')).toEqual(['warn', 5, 6]);
+    expect(check(r.after, 'structure.heading.format')).toEqual(['pass', 6, 6]);
+    expect(verified(r).regressedIds).toEqual([]);
+    expect(paragraphOf(r.documentXml, TITLE)).toContain('<w:sz w:val="36"/>');
+    expect(paragraphOf(r.documentXml, '1. UVOD')).not.toContain('<w:sz');
+  });
+
+  it('naslov zdesna nalijevo ostaje kakav jest', () => {
+    const doc = (extra: string) => `<w:body><w:p><w:pPr>${H1}${extra}${JC}</w:pPr><w:r><w:t>1. Naslov</w:t></w:r></w:p></w:body>`;
+    expect(clearDirectHeadingAlignment(doc('<w:bidi/>'), LEFT_STYLES, [1]).xml).toBe(doc('<w:bidi/>'));
+    expect(clearDirectHeadingAlignment(doc('<w:bidi w:val="0"/>'), LEFT_STYLES, [1]).xml).not.toContain(JC);
+  });
+
+  it('MUTANT: bez zastite naslovnice popravak pomice naslov rada', async () => {
+    const wrap = (ps: DocSpec['paragraphs']) => `<w:body>${ps.map((p) => p.raw ?? '').join('')}</w:body>`;
+    const targets = [{ level: 1, alignLeft: true }];
+    const direct = { documentXml: wrap(coverDoc(JC)), stylesXml: styles('') };
+    const styled = { documentXml: wrap(coverDoc('')), stylesXml: styles(`<w:pPr>${JC}</w:pPr>`) };
+    const run = (mod: any, parts: object) => paragraphOf(mod.headingFormatFixer(parts, targets).parts.documentXml, TITLE).includes(JC);
+    for (const parts of [direct, styled]) expect(run({ headingFormatFixer }, parts)).toBe(true);
+    expect(await withMutants([{ relative: 'src/repair/fixers.ts' }, { relative: 'src/repair/xml-patch.ts', mutate: (s) => once(s, ' || cover.has(p.index)) continue;', ') continue;') }], (mod) => run(mod, direct))).toBe(false);
+    expect(await withMutants([{ relative: 'src/repair/fixers.ts', mutate: (s) => once(s, 'stylesXml, guarded).xml', 'parts.stylesXml, guarded).xml') }], (mod) => run(mod, styled))).toBe(false);
+  });
+
+  it('sadrzaj samo u tablici: nema sidra, pa ni ponude', async () => {
+    const raw = '<w:tbl><w:tr><w:tc><w:p><w:r><w:t>Sadržaj</w:t></w:r></w:p></w:tc></w:tr></w:tbl>';
+    const { before, items } = await repair({ paragraphs: [{ text: '', raw }, ...body(6)] }, 'fpzg-politologija-diplomski');
+    expect(before.details.sadrzajParagraphIndex).toBeNull();
+    expect(items.some((i) => i.fixerId === 'toc-field-fixer')).toBe(false);
+    expect(buildFindingViewModels(before).find((f) => f.title === 'Nije pronađen sadržaj')?.autoRepairable).toBe(false);
+  });
+
   it('MUTANT: ciscenje bez izuzetih naslova dira sazetak', async () => {
     const doc = '<w:body><w:p><w:pPr><w:pStyle w:val="Heading1"/><w:jc w:val="center"/></w:pPr><w:r><w:t>Sažetak</w:t></w:r></w:p></w:body>';
     const out = await withMutants([{
-      relative: 'src/repair/xml-patch.ts', mutate: (s) => once(s, '|| isFrontMatterHeading(text)', ''),
+      relative: 'src/repair/xml-patch.ts', mutate: (s) => once(s, ' || isFrontMatterHeading(p.text)) continue;', ') continue;'),
     }], (mod) => mod.clearDirectHeadingAlignment(doc, LEFT_STYLES, [1]).xml);
     expect(clearDirectHeadingAlignment(doc, LEFT_STYLES, [1]).xml).toBe(doc);
     expect(out).not.toBe(doc);

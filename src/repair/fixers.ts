@@ -35,6 +35,8 @@ import {
   findParagraphEndAfterMatch,
   patchHeadingFormat,
   clearDirectHeadingAlignment,
+  headingStyleAlignment,
+  protectedHeadingParagraphs,
   patchHeadingParagraphs,
   ensureHeadingStyles,
   markTocFieldsDirty,
@@ -50,6 +52,7 @@ import {
   patchParagraphTargets,
   type ParagraphStyleFormattingRule,
   type ParagraphFormattingTarget,
+  decodeXmlText,
 } from './xml-patch.ts';
 import { upperCaseHeadings } from './heading-case.ts';
 import { dominantBodyRunProperty, stripDirectFormatting, type RunLevelResult } from './run-level.ts';
@@ -58,6 +61,7 @@ import { stripOrphanedEmptyParagraphs } from './paragraph-cleanup.ts';
 import { freezeFixedBoxParagraphs } from './fixed-box-guard.ts';
 import { insertChildInSchemaOrder } from './ooxml-child-order.ts';
 import { normalize, sectionName } from '../utils/helpers.ts';
+import { lostTitlePageText } from '../shared/title-page-carry.ts';
 import { type ElementCaptionFixParams } from './element-caption-fixer.ts';
 import { type BibliographyRepairParams } from './bibliography-repair-fixer.ts';
 import { type CitationBibliographySyncParams } from './citation-bibliography-sync-fixer.ts';
@@ -636,13 +640,20 @@ export function headingFormatFixer(parts: DocxXmlParts, targets: HeadingLevelTar
   const afterBits: string[] = [];
   let sawFound = false; // barem jedna razina je pronadjena vec na cilju (already-ok signal)
 
-  const patched = targets.map((t) => {
+  const guarded = protectedHeadingParagraphs(parts.documentXml, stylesXml);
+  const patched = targets.map((target) => {
+    // Stil bez ijednog zapisa poravnanja vec je lijevo. Novi zapis bi naslovu rada na naslovnici
+    // promijenio "nije zapisano" u "lijevo", sto raspored naslovnice boduje kao odstupanje.
+    const t = target.alignLeft && guarded.inheritedCoverLevels.has(target.level) && headingStyleAlignment(stylesXml, target.level) === null ? { ...target, alignLeft: false } : target;
+    if (t !== target) sawFound = true;
     const res = patchHeadingFormat(stylesXml, t.level, t);
     if (res.applied) stylesXml = res.xml;
     else if (Object.values(res.found ?? {}).some(Boolean)) sawFound = true;
     return { t, res };
   });
-  const direct = clearDirectHeadingAlignment(parts.documentXml, stylesXml, targets.filter((t) => t.alignLeft).map((t) => t.level));
+  // Promjena stila ne smije stici do naslovnice ni promijeniti poravnanje izuzetih naslova.
+  const frozenXml = freezeFixedBoxParagraphs(parts.documentXml, parts.stylesXml, stylesXml, guarded).xml;
+  const direct = clearDirectHeadingAlignment(frozenXml, stylesXml, targets.filter((t) => t.alignLeft).map((t) => t.level));
 
   for (const { t, res } of patched) {
     const cleared = direct.byLevel.get(t.level) ?? 0;
@@ -810,7 +821,13 @@ function patchTitlePageSection(section: string, margins?: TitlePageRepairTarget[
   return insertChildInSchemaOrder(out, 'sectPr', '<w:titlePg/>', 'titlePg') ?? out;
 }
 
-/** Kontrolirano regenerira samo prvu stranicu po strukturiranom profilu. */
+/** Vidljivi tekst odlomka; tabulator i prijelom retka razdvajaju rijeci. */
+function titlePageVisibleText(paragraphXml: string): string {
+  return [...paragraphXml.matchAll(/<w:t(?:\s[^>]*)?>([^<]*)<\/w:t>|<w:(?:tab|br|cr|noBreakHyphen)\b[^>]*>/g)]
+    .map((match) => match[1] === undefined ? ' ' : decodeXmlText(match[1])).join('');
+}
+
+/** Kontrolirano regenerira samo prvu stranicu po strukturiranom profilu; postojeci tekst mora ostati. */
 export function titlePageFixer(parts: DocxXmlParts, target: TitlePageRepairTarget): FixerOutput {
   if (!parts.documentXml || !Number.isInteger(target?.paragraphCount) || target.paragraphCount < 1 || target.paragraphCount > 80) return NO_OP(parts, 'invalid-params');
   if (!Array.isArray(target.lines) || target.lines.length < 1 || target.lines.length > 40) return NO_OP(parts, 'invalid-params');
@@ -849,8 +866,11 @@ export function titlePageFixer(parts: DocxXmlParts, target: TitlePageRepairTarge
   if (ranges.length < target.paragraphCount) return NO_OP(parts, 'invalid-params');
   const selected = ranges.slice(0, target.paragraphCount);
   const selectedXml = selected.map((range) => parts.documentXml.slice(range.start, range.end));
-  if (selectedXml.some((xml, index) => /<w:(?:drawing|pict|object|fldSimple|instrText|sdt|ins|del)\b/.test(xml) || (index < selectedXml.length - 1 && (sectionBreak.test(xml) || pageBreak.test(xml))))) return NO_OP(parts, 'unsupported-structure');
+  if (selectedXml.some((xml, index) => /<w:(?:drawing|pict|object|fldSimple|instrText|sdt|ins|del|sym|footnoteReference|endnoteReference|commentReference)\b|<m:t\b/.test(xml) || (index < selectedXml.length - 1 && (sectionBreak.test(xml) || pageBreak.test(xml))))) return NO_OP(parts, 'unsupported-structure');
   if (selectedXml.some((xml) => /<w:(?:tbl|txbxContent|sectPrChange|pPrChange)\b/.test(xml))) return NO_OP(parts, 'unsupported-structure');
+
+  // Tekst koji novi retci ne nose bio bi izbrisan, pa se naslovnica tada ne dira.
+  if (lostTitlePageText(selectedXml.map(titlePageVisibleText), lines.map((line) => line.text)).length) return NO_OP(parts, 'unsupported-structure');
 
   const lastSelected = selectedXml[selectedXml.length - 1];
   const lastSectPr = sectionBreak.test(lastSelected);
@@ -1352,8 +1372,7 @@ const TOC_HEADING_TERMS = ['sadrzaj', 'contents', 'tableofcontents'];
 //    koji ne osvjezavaju polja na otvaranju (LibreOffice, Google Docs) i dalje prikazu placeholder
 //    tekst dok korisnik rucno ne osvjezi.
 //  - Ako "Sadrzaj" postoji SAMO ugnjezden (tablica/okvir), sidro se ne nadje na razini tijela pa je
-//    NO_OP (analyzeDocx sadrzajParagraphIndex broji i ugnjezdene odlomke pa repair-items ga svejedno
-//    moze ponuditi; ishod je siguran no-op, ne kriva izmjena).
+//    NO_OP; analyzeDocx tada ne daje sadrzajParagraphIndex, pa se stavka ni ne nudi.
 export function tocFieldFixer(parts: DocxXmlParts, target: TocFieldTarget): FixerOutput {
   if (!target || typeof target.sadrzajParagraphIndex !== 'number' || target.sadrzajParagraphIndex < 1) {
     return NO_OP(parts);
