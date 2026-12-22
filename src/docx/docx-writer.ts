@@ -275,7 +275,7 @@ const TITLE_GROUPS: TitleRole[][] = [
   ['university', 'faculty', 'study', 'course'],
   ['author', 'studentId', 'title', 'subtitle', 'worktype'],
   ['mentor', 'comentor'],
-  ['placeyear'],
+  ['academicyear', 'placeyear'],
 ];
 
 /** Tipografija po ulozi retka naslovnice (sve je centrirano; naslov vece i bold). */

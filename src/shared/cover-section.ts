@@ -79,7 +79,7 @@ export function isProse(p: FrontParagraph): boolean {
 }
 
 /** Redak "Zagreb, 2026.": kraj naslovnice. */
-function isPlaceYear(text: string): boolean {
+export function isPlaceYear(text: string): boolean {
   const words = text.trim().split(/\s+/).length;
   return words <= 7 && /^\s*\p{Lu}[^\d]*(?:\d{1,2}\.\s*[^\d]*)?(?:19|20)\d{2}\.?(?:\s*godin[ae]\.?)?\s*$/u.test(text) && (words <= 3 || text.includes(','));
 }
