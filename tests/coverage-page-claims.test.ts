@@ -31,7 +31,7 @@ describe('stranica pokrivenosti: tvrdnja dolazi iz ledgera', () => {
     const dir = mkdtempSync(resolve(tmpdir(), 'lekta-coverage-'));
     const win = new Window({ url: 'https://lekta.test/pokrivenost.html', settings: { disableJavaScriptFileLoading: true } });
     try {
-      for (const name of [GENERATOR, 'scripts/site-origin.mjs', 'data/catalog/zagreb-catalog.json',
+      for (const name of [GENERATOR, 'scripts/site-origin.mjs', 'scripts/lib/theme-boot.mjs', 'src/catalog/display-names.mjs', 'index.html', 'data/catalog/zagreb-catalog.json',
         'data/coverage/scored-coverage.json', 'data/work-type-labels.json', 'docs/generated/completion-ledger.json',
         'data/profiles/verified-profiles-index.json', 'data/profiles/legal-departments.json']) {
         const out = resolve(dir, name);

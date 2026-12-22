@@ -23,6 +23,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SITE_ORIGIN } from './site-origin.mjs';
+import { themeBootTag } from './lib/theme-boot.mjs';
+import { displayName } from '../src/catalog/display-names.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -109,16 +111,16 @@ const rows = allProfiles.filter((p) => p.workTypes?.length).map((p) => {
   const tier = tierFor(cell);
   const info = unitInfo.get(p.unitId) || { institutionName: 'Nepoznata ustanova', unitName: p.unitId };
   const workTypeText = (p.workTypes ?? []).map((w) => workTypeLabels[w] || w).join(' / ') || '-';
-  const programText = [(p.programs ?? []).join('; '), p.variantLabel, p.name].filter(Boolean).join(' · ');
+  const programText = [(p.programs ?? []).map(displayName).join('; '), p.variantLabel, p.name].filter(Boolean).join(' · ');
   return {
     id: p.id,
     institutionName: info.institutionName,
     unitName: info.unitName,
     unitId: p.unitId,
     programText,
-    programs: p.programs ?? [],
+    programs: (p.programs ?? []).map(displayName),
     workTypes: p.workTypes,
-    extra: [p.variantLabel, p.name].filter(Boolean).join(' '),
+    extra: displayName([p.variantLabel, p.name].filter(Boolean).join(' ')),
     workTypeText,
     tier,
     scored: cell?.scoredMachineCheckable ?? 0,
@@ -305,6 +307,7 @@ const html = `<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+${themeBootTag(ROOT)}
 <title>Pokrivenost profila - Lekta</title>
 <meta name="description" content="Pretraži Lektin katalog po studiju i vrsti rada. Pogledaj koja se pravila boduju, gdje postoje preporuke i gdje još nema posebnog profila.">
 <link rel="canonical" href="${SITE_ORIGIN}/pokrivenost.html">
