@@ -124,11 +124,11 @@ it('ishod popravka po rasporedu pocetka dokumenta', async () => {
     nesiguran naslov lijevo, malim slovima
       popravak: Ustavno sudovanje[L] 1. Uvod[L]
       velika slova: Ustavno sudovanje 1. UVOD
-      nesigurno: -
+      nesigurno: odlomak 3: Ustavno sudovanje
     nesiguran naslov lijevo, bez broja
       popravak: USTAVNO SUDOVANJE[L] 1. Uvod[L]
       velika slova: USTAVNO SUDOVANJE 1. UVOD
-      nesigurno: -
+      nesigurno: odlomak 3: USTAVNO SUDOVANJE
     nesiguran naslov lijevo, po pravilu
       popravak: 1. SVJETSKI RAT[L] 1. Uvod[L]
       velika slova: 1. SVJETSKI RAT 1. UVOD

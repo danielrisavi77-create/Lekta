@@ -7,6 +7,7 @@ import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { analyzeFixture, resolveProfile } from '../src/analysis/golden-entry';
+import { auditHeadingRules } from '../src/audits/structure';
 import { ZipReader } from '../src/docx/parser';
 import { ensureRepairMapHeavy, repairEntriesFor } from '../src/profiles/profile-runtime-maps';
 import { applyFixers } from '../src/repair/apply-fixers';
@@ -209,6 +210,32 @@ it('stranica s cetiri recenice nije naslovnica ciji se raspored boduje', () => {
   const page = (sentences: number) => [row(1, 'Sveučilište Sjever'), row(2, 'UPUTE', { headingLevel: 1 }),
     ...Array.from({ length: sentences }, (_, i) => row(3 + i, BODY, { pageEnd: i === sentences - 1 })), row(20, '1. UVOD', { headingLevel: 1 })];
   expect([3, 4].map((n) => titlePageParagraphs(page(n)).confident)).toEqual([true, false]);
+});
+
+describe('kartica za nesiguran naslov', () => {
+  const heading = (text: string, run: Record<string, unknown> = {}, pProps: Record<string, unknown> = {}) => ({ index: 2, text, headingLevel: 1, pProps, runs: [{ text, size: 12, ...run }] });
+  const card = (audit: typeof auditHeadingRules, rules: object, h: object) => {
+    const checks = audit([h, { ...heading('1. UVOD', { bold: true, italic: true }), index: 9 }], rules, new Set([2]), new Set([2]));
+    expect(checks.filter((c: any) => c.max > 0 && c.earned < c.max)).toEqual([]);
+    return checks.some((c: any) => c.title === 'Naslov nesigurnog položaja');
+  };
+  const RULES: Array<[string, object, object, object]> = [
+    ['velika slova', { levels: { 1: { uppercase: true } } }, heading('Ustav'), heading('USTAV')],
+    ['podebljano', { levels: { 1: { bold: true } } }, heading('Ustav'), heading('Ustav', { bold: true })],
+    ['kurziv', { levels: { 1: { italic: true } } }, heading('Ustav'), heading('Ustav', { italic: true })],
+    ['velicina', { size: 12 }, heading('Ustav', { size: 18 }), heading('Ustav')],
+    ['broj', { numberRequired: true }, heading('Ustav'), heading('Ustav', {}, { num: { id: '1' } })],
+    ['zavrsna tocka', { trailingDot: true }, heading('1 Ustav'), heading('1. Ustav')],
+    ['poravnanje', { align: 'left' }, heading('Ustav', {}, { align: 'center' }), heading('Ustav')],
+    ['poravnanje koje profil ne propisuje', { size: 12 }, heading('Ustav', { size: 18 }), heading('Ustav', {}, { align: 'center' })],
+  ];
+  it.each(RULES)('%s: izlazi samo kad naslov odstupa', (_name, rules, wrong, right) => {
+    expect([card(auditHeadingRules, rules, wrong), card(auditHeadingRules, rules, right)]).toEqual([true, false]);
+  });
+  it.each([['isticanje', '(meta.total > 0 && !formatOk) || ', '', 0], ['numeriranje', '|| !numberOk ||', '||', 4]] as const)('MUTANT: %s', async (_name, from, to, row) => {
+    const [, rules, wrong] = RULES[row];
+    expect(await withMutants([{ relative: 'src/audits/structure.ts', mutate: (s) => once(s, from, to) }], (mod) => card(mod.auditHeadingRules, rules, wrong))).toBe(false);
+  });
 });
 
 describe('istovjetnost granice u analizi i popravku', () => {
