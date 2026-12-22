@@ -31,7 +31,7 @@ export function setupSkipLink(doc: Document = document): HTMLAnchorElement | nul
     // href sam pomice viewport, ali fokus mora eksplicitno na <main> (inace ostaje na linku).
     main.focus();
     if (typeof main.scrollIntoView === 'function') main.scrollIntoView();
-    try { history.replaceState(null, '', `#${main.id}`); } catch { /* history odbijen */ }
+    try { history.replaceState(history.state, '', `#${main.id}`); } catch { /* history odbijen */ }
   });
   if (doc.body) doc.body.insertBefore(link, doc.body.firstChild);
   return link;

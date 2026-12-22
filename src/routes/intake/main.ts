@@ -126,6 +126,8 @@ function start(): void {
   void offerContinuation(document, store);
   // Promo ispod ulaza je neovisan o kontroleru; montira se zadnji jer nista od ulaza ne ceka na njega.
   mountPromoVideo(document);
+  // Isti marker kao na `/rad/` i u alatu za citate: slusaci su vezani, odabrana datoteka se ne gubi.
+  document.documentElement.setAttribute('data-lekta-ready', '1');
 }
 
 start();
