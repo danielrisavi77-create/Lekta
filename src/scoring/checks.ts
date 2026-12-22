@@ -14,6 +14,11 @@ export interface Issue {
   title: string;
   detail: string;
   where: string;
+  /**
+   * `check.id` provjere koja je proizvela nalaz, kad nalaz NIJE upisan u `check.issue`. Bez jedne od
+   * te dvije veze sucelje ne zna ni sto je izmjereno ni postoji li popravak.
+   */
+  checkId?: string | null;
 }
 
 export interface Check {
@@ -57,6 +62,8 @@ export interface Check {
    * predlozaka kad su oni JEDINI razlog nepotpunosti. Izostaje inace, pa golden snapshoti ostaju isti.
    */
   unfilledTemplates?: string[];
+  /** Samo `page.margins`: tijelo rada odgovara profilu, odstupa jedino zasebna naslovnica. */
+  coverOnly?: boolean;
 }
 
 /** Status provjere ciju vrijednost dokument nije zapisao, pa se NIJE MOGLA izmjeriti. */

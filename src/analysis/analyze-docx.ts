@@ -41,7 +41,7 @@ import { analyzeFieldIntegrity, scanDocumentFields, manualTocCandidates, isBodyC
 import { analyzeTypographyStructure } from './typography-structure';
 import { analyzeConsistencyStructure } from './consistency-structure';
 import { analyzeRequiredSectionsStructure } from './required-sections-structure';
-import { detectScoredSections } from './scored-sections';
+import { BASIC_SECTION_LABEL, detectScoredSections } from './scored-sections';
 import { analyzeLinkDoiStructure } from './link-doi-structure';
 import { inspectionCoverageFromPackage, inspectionCoverageUnavailable } from './inspection-coverage';
 import { citationMeta } from '../citations/citation-meta';
@@ -311,7 +311,7 @@ async function analyzeDocxInternal(file: File,profile: any,settings: any,onProgr
  const { basic: struct, required: requiredProfile } = detectScoredSections(
    paragraphs, settings.language, profile.requiredSections || [], _docFields.some((f)=>f.kind==='toc'&&f.part==='word/document.xml') ? _bodyParas : undefined, _bodyToc
  );
- const missing = struct.required.filter(k => !struct.found[k]);
+ const missing = struct.required.filter(k => !struct.found[k]).map(k => BASIC_SECTION_LABEL[k]);
  checks.push(makeCheck('structure','Osnovni dijelovi rada',profile.scoreStructure===false?'pass':missing.length?'warn':'pass',profile.scoreStructure===false?0:(missing.length?Math.max(1,6-missing.length*2):6),profile.scoreStructure===false?0:6,missing.length?`Nije prepoznato: ${missing.join(', ')}`:'Uvod, zaključak i literatura su prepoznati',missing.length?issue('warning','structure','Nisu prepoznati svi osnovni dijelovi rada',`Nedostaje ili nije jasno naslovljeno: ${missing.join(', ')}.`):null));
  const missingProfile = requiredProfile.filter(x => !x.found);
  if(requiredProfile.length)checks.push(makeCheck('structure','Dijelovi verificiranog profila',missingProfile.length?'warn':'pass',missingProfile.length?Math.max(1,7-missingProfile.length):7,7,missingProfile.length?`Nije prepoznato: ${missingProfile.map(x=>x.label).join(', ')}`:'Prepoznati su svi automatizirano provjerljivi dijelovi profila',missingProfile.length?issue('warning','structure','Nedostaju mogući obvezni dijelovi verificiranog profila',missingProfile.map(x=>x.label).join(', '),'Struktura rada'):null));
