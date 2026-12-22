@@ -113,6 +113,13 @@ function formatBytes(bytes: number): string {
   return `${mb >= 10 ? Math.round(mb) : Math.round(mb * 10) / 10} MB`;
 }
 
+/** Datoteka koja nije .docx: poruka kaze sto napraviti, jer sam razlog studentu ne pomaze. */
+function wrongTypeMessage(name: string): string {
+  return /\.pdf$/i.test(name)
+    ? 'PDF nije moguće provjeriti. Otvori rad u Wordu, spremi ga kao .docx i odaberi tu datoteku.'
+    : 'Treba nam Word dokument s nastavkom .docx. Otvori rad u Wordu, spremi ga kao .docx i odaberi tu datoteku.';
+}
+
 function delay(ms: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
@@ -150,6 +157,9 @@ export function mountIntakeController(
     elements.status.textContent = '';
     elements.error.textContent = message;
     elements.error.hidden = false;
+    // Poruka stoji na listu, ali je odabir ili ispustanje moglo krenuti s pomaknute stranice.
+    // `nearest` ne pomice nista kad se poruka vec vidi, a fokus se ne dira: cita je `role="alert"`.
+    elements.error.scrollIntoView?.({ block: 'nearest' });
   };
 
   const resetStorageChoice = (): void => {
@@ -171,11 +181,11 @@ export function mountIntakeController(
     if (fileSize) fileSize.textContent = formatBytes(file.size);
 
     if (!/\.docx$/i.test(file.name)) {
-      showError('Odaberi Word dokument s nastavkom .docx.');
+      showError(wrongTypeMessage(file.name));
       return;
     }
     if (file.size > dependencies.maxUploadBytes) {
-      showError(`Datoteka je prevelika. Najveća dopuštena veličina je ${formatBytes(dependencies.maxUploadBytes)}.`);
+      showError(`Datoteka je prevelika. Najveća dopuštena veličina je ${formatBytes(dependencies.maxUploadBytes)}. Smanji slike u Wordu i spremi rad ponovno.`);
       return;
     }
 
@@ -260,15 +270,19 @@ export function mountIntakeController(
     return false;
   };
 
-  const openPicker = (): void => {
-    if (!accepts()) return;
+  // Gumb za rad bez pohrane stoji NA listu, pa njegov klik i tipka stizu i do plohe; ondje ne
+  // smiju otvoriti odabir datoteke ni (kroz `preventDefault`) ponistiti radnju samog gumba.
+  const fromMemoryAction = (event: Event): boolean => event.target === elements.memoryAction;
+
+  const openPicker = (event: Event): void => {
+    if (fromMemoryAction(event) || !accepts()) return;
     elements.input.click();
   };
 
   const onDropzoneKeydown = (event: KeyboardEvent): void => {
-    if (event.key !== 'Enter' && event.key !== ' ') return;
+    if (fromMemoryAction(event) || (event.key !== 'Enter' && event.key !== ' ')) return;
     event.preventDefault();
-    openPicker();
+    openPicker(event);
   };
 
   const onInputChange = (): void => {

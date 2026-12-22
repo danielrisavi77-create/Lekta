@@ -132,7 +132,7 @@
 .intake-file-input{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
 /* --- ispod papira ------------------------------------------------------------------------- */
-.intake-meta,.intake-status,.intake-error,.intake-continue{max-width:60ch;margin:0 auto}
+.intake-meta,.intake-status,.intake-continue{max-width:60ch;margin:0 auto}
 /* Redak ispod papira je na STOLU, ne na papiru, pa ide na `--muted`. Glas je `--ui`, ne mono:
    odluka 2026-09-20 (pregled Z7) mono ne dodaje na ulaz ni kao treci glas (vidi biljesku uz
    `.intake-cta`); do Z7 su ovo bila dva odvojena retka. */
@@ -146,15 +146,21 @@
 .intake-meta a{color:var(--desk-ink);text-underline-offset:4px}
 .intake-meta a:hover,.intake-meta a:focus-visible{color:var(--brand)}
 .intake-status:not(:empty){margin-top:10px;color:var(--text);font-family:var(--ui);font-weight:600;font-size:var(--fs-ui)}
+/* ODBIJEN DOKUMENT: poruka je NA LISTU, iznad gumba, pa ide na `--paper-ink` (ugovor 1). Uvod i
+   tocke joj ustupe mjesto: gumb ostaje gdje je bio, a oboje stane na prvi zaslon i na mobitelu.
+   `scroll-margin` drzi poruku ispod trake i ostavlja mjesta za gumb kad je kontroler dovede u vid. */
 .intake-error:not([hidden]){
-  display:block;width:fit-content;margin-top:12px;padding:9px 14px;
-  border:1px solid color-mix(in srgb,var(--brand) 30%,transparent);border-radius:var(--radius-btn);
-  background:color-mix(in srgb,var(--brand) 9%,transparent);color:var(--text);
-  font-family:var(--ui);font-size:var(--fs-ui);font-weight:600;
+  display:block;box-sizing:border-box;width:100%;max-width:52ch;margin:18px 0 0;padding:12px 16px;
+  scroll-margin:80px 0 96px;overflow-wrap:anywhere;text-align:left;
+  border:1.5px solid var(--red);border-radius:2px;
+  background:color-mix(in srgb,var(--red) 7%,var(--paper));color:var(--paper-ink);
+  font-family:var(--ui);font-size:var(--fs-ui);line-height:1.5;font-weight:600;
 }
+.intake-poziv:has(.intake-error:not([hidden])) :is(.intake-lead,.intake-tocke){display:none}
+.intake-poziv:has(.intake-error:not([hidden])) .intake-akcija{margin-top:20px}
 .intake-memory-action:not([hidden]){
-  display:inline-block;margin-top:12px;padding:10px 16px;
-  border:1px solid var(--line);border-radius:var(--radius-btn);background:var(--panel);color:var(--text);
+  display:inline-block;margin-top:12px;padding:10px 16px;min-height:44px;
+  border:1px solid var(--paper-ink);border-radius:var(--radius-btn);background:transparent;color:var(--paper-ink);
   font:inherit;font-weight:650;font-size:var(--fs-ui);cursor:pointer;
 }
 .intake-memory-action:hover,.intake-memory-action:focus-visible{border-color:var(--brand)}
