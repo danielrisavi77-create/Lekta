@@ -22,7 +22,7 @@ const documentXml = async (bytes: Uint8Array) => String(await new ZipReader(byte
 const split = (xml: string) => { const at = xml.indexOf('<w:p><w:pPr><w:pStyle w:val="Heading1"/></w:pPr><w:r><w:t>1. Uvod'); expect(at).toBeGreaterThan(0); return [xml.slice(0, at), xml.slice(at)]; };
 const describeLine = (xml: string) => {
   const text = [...xml.matchAll(/<w:t(?:\s[^>]*)?>([^<]*)/g)].map((m) => m[1]).join('');
-  const marks = [xml.match(/<w:jc w:val="(\w+)"/)?.[1], xml.match(/<w:sz w:val="(\d+)"/)?.[1], /<w:b\/>/.test(xml) && 'b', /<w:i\/>/.test(xml) && 'i', /<w:caps\/>/.test(xml) && 'caps', /w:type="page"|<w:sectPr/.test(xml) && 'kraj stranice'];
+  const marks = [xml.match(/<w:jc w:val="(\w+)"/)?.[1], xml.match(/<w:sz w:val="(\d+)"/)?.[1], /<w:b\/>/.test(xml) && 'b', /<w:i\/>/.test(xml) && 'i', xml.match(/w:before="(\d+)"/)?.[0], /<w:caps\/>/.test(xml) && 'caps', /w:type="page"|<w:sectPr/.test(xml) && 'kraj stranice'];
   return `${text || '(prazno)'} [${marks.filter(Boolean).join(' ')}]`;
 };
 
@@ -69,15 +69,15 @@ it('dopunjen obrazac zamijeni prvu stranicu, ostatak rada ostaje isti', async ()
         ],
       },
       "front": [
-        "Sveučilište u Zagrebu [24]",
-        "Fakultet političkih znanosti [24]",
-        "Sveučilišni diplomski studij politologije [24]",
-        "Ustavno sudovanje u novijoj praksi [caps]",
-        "Diplomski rad [24 caps]",
-        "Mentorica: prof. dr. sc. Iva Uzorak []",
-        "Student: Ana Primjer [24]",
-        "Akademska godina 2025./2026. []",
-        "Zagreb, rujan 2026. [24 kraj stranice]",
+        "Sveučilište u Zagrebu [left 24]",
+        "Fakultet političkih znanosti [left 24]",
+        "Sveučilišni diplomski studij politologije [left 24]",
+        "Ustavno sudovanje u novijoj praksi [left w:before="120" caps]",
+        "Diplomski rad [left 24 w:before="120" caps]",
+        "Mentorica: prof. dr. sc. Iva Uzorak [left w:before="120"]",
+        "Student: Ana Primjer [left 24]",
+        "Akademska godina 2025./2026. [left w:before="120"]",
+        "Zagreb, rujan 2026. [left 24 kraj stranice]",
       ],
       "prefilled": {
         "academicYear": "Akademska godina 2025./2026.",
@@ -98,5 +98,43 @@ it('dopunjen obrazac zamijeni prvu stranicu, ostatak rada ostaje isti', async ()
         "before": "<w:sectPr><w:pgSz w:w="11907" w:h="16840"/><w:pgMar w:top="1418" w:right="1418" w:bottom="1418" w:left="1418"/></w:sectPr>",
       },
     }
+  `);
+});
+
+it('središnje složena naslovnica zadržava poravnanje, razmake i isticanje koje predložak ne propisuje', async () => {
+  await ensureTemplatesHeavy();
+  const c = '<w:jc w:val="center"/>';
+  const r = (text: string, pPr: string, rPr = '', rest = '') => ({ text, raw: `<w:p><w:pPr>${pPr}</w:pPr><w:r>${rPr && `<w:rPr>${rPr}</w:rPr>`}<w:t>${text}</w:t></w:r>${rest}</w:p>` });
+  const blank = { text: '', raw: `<w:p><w:pPr>${c}</w:pPr></w:p>` };
+  // Bez akademske godine: taj redak nema izvora.
+  const bytes = buildDocx({ paragraphs: [r(FRONT[0], c), r(FRONT[1], c), r(FRONT[2], c), blank, blank, blank, r('Student: Ana Primjer', '<w:jc w:val="right"/>'),
+    r(FRONT[5], `<w:spacing w:before="480"/>${c}`, '<w:b/><w:sz w:val="36"/>'), r(FRONT[6], c), blank, r('Mentorica: prof. dr. sc. Iva Uzorak', '<w:jc w:val="right"/>', '<w:i/><w:sz w:val="26"/>'), blank, blank,
+    r(FRONT[10], c, '', '<w:r><w:br w:type="page"/></w:r>'), ...BODY] });
+  const analyze = (data: Uint8Array): Promise<any> => analyzeFixture(new File([data as BlobPart], 'rad.docx'), { profileId: PROFILE });
+  const [item] = titlePageRepairableItem(await analyze(bytes), resolveProfile(PROFILE), findTitlePageTemplate('fpzg', 'graduate'));
+  const form = item.titlePageForm!;
+  const params = form.buildParams({ ...Object.fromEntries(form.fields.map((f) => [f.key, f.value])), title: FRONT[5], academicYear: 'Akademska godina 2025./2026.' });
+  const apply = (data: Uint8Array) => applyFixers(data, [{ fixerId: 'title-page-fixer', ruleId: item.ruleId, params }]);
+  const applied = await apply(bytes);
+  expect(applied.integrityFailure ?? null).toBeNull();
+  const xml = await documentXml(applied.docxBytes);
+  expect(await documentXml((await apply(applied.docxBytes)).docxBytes)).toBe(xml);
+  expect((split(xml)[0].match(/<w:p[ >][\s\S]*?<\/w:p>/g) ?? []).map(describeLine)).toMatchInlineSnapshot(`
+    [
+      "Sveučilište u Zagrebu [center 24]",
+      "Fakultet političkih znanosti [center 24]",
+      "Sveučilišni diplomski studij politologije [center 24]",
+      "Ustavno sudovanje u novijoj praksi [center 36 b w:before="480" caps]",
+      "Diplomski rad [center 24 w:before="120" caps]",
+      "(prazno) [center]",
+      "Mentorica: prof. dr. sc. Iva Uzorak [right 26 i]",
+      "(prazno) [center]",
+      "(prazno) [center]",
+      "Student: Ana Primjer [right 24]",
+      "Akademska godina 2025./2026. [center w:before="120"]",
+      "(prazno) [center]",
+      "(prazno) [center]",
+      "Zagreb, rujan 2026. [center 24 kraj stranice]",
+    ]
   `);
 });
