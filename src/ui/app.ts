@@ -40,6 +40,7 @@ import { documentIssuesOf } from './readiness-scope';
 import { trustSourcesHtml, datumIzvora, isoDatumHr, reportSourceLine, type TrustEntry } from './trust-sources';
 import { showAnalysisFailure } from './analysis-failure';
 import { syncLevelHint } from './level-mismatch';
+import { repairedReportLabel, showRepairedReport, type RepairedReport } from './repaired-report';
 import { renderView, showWizardStep, stanjeSada } from './wizard-view';
 import { INSTITUTIONAL_COVERAGE_MATRIX, COVERAGE_STATUS_META, CORPUS_STATS } from '../coverage/coverage-loader';
 import { FPZG_SUBMISSION_CALENDAR, ACADEMIC_DEADLINES } from '../submission/submission-loader';
@@ -1007,12 +1008,26 @@ async function runAnalysis(){if(!selectedDocx||!checkStudy())return;if(!browserS
  const result=_specHit&&_spec.promise?await _spec.promise:await analyzeDocxOffThread(docxFile,p,settings,progress);
  if(token!==_analyzeToken||selectedDocx!==docxFile)return; // pokrenuta je novija analiza; odbaci zastarjeli rezultat
  if(_specHit)clearSpec();
+ await presentResult(result,{p,settings,docxFile,core},token,true);
+ }catch(e: any){if(token!==_analyzeToken||isAnalysisCancelled(e))return;if(_specHit)clearSpec();console.error(e);currentResult=null;analyzedProfile=null;currentPdfAudit=null;currentMetadataAudit=null;showAnalysisFailure(analysisErrorMessage(e));renderView('dokument')}finally{if(token===_analyzeToken&&analyzeBtn)analyzeBtn.disabled=false}}
+// Gotov rezultat postaje glavni: isti put za novu analizu i za izvjestaj popravljenog rada.
+async function presentResult(result: any,{p,settings,docxFile,core}: any,token: number,live: boolean){
  result.details=result.details||{};result.details.docxCore=core;result.details.pdfPreflight=currentPdfAudit;result.details.metadataDocument=currentMetadataAudit;result.details.avFile=selectedAvFile?{name:selectedAvFile.name,size:selectedAvFile.size,type:selectedAvFile.type}:null;result.details.submissionPhase=settings.submissionPhase;if(!result.demo){const { postRunSuspicion }=await import('../docx/intake-gate');const _gw=postRunSuspicion({words:result.stats?.words,headings:result.stats?.headings});// Severity 'error' + unshift NAMJERNO: renderResultGuide sortira po severityju (error prije
 // warning) pa reze na top 4; kao 'warning' bi ovaj nalaz zavrsio ispod nalaza o fontu i
 // marginama, a upravo on govori da CIJELI izvjestaj nije reprezentativan (ako dokument nije
 // rad, odstupanje fonta je sum). Ne oduzima bodove (nije check). Uvjet je uzak (postRunSuspicion:
 // <1000 rijeci I nula naslova u Word stilovima) pa je lazna uzbuna na stvarnom radu neizgledna.
- if(_gw){result.issues=result.issues||[];result.issues.unshift(issue('error','structure','Dokument ne izgleda kao završni ili diplomski rad',`${_gw} Provjeri je li učitana prava datoteka; rezultat provjere za ovakav dokument nije reprezentativan.`,'Cijeli dokument'))}}await revealLiveAnalysis(result);if(token!==_analyzeToken||selectedDocx!==docxFile)return;currentResult=result;resultFile=docxFile;analyzedProfile=p;restoreFindingDecisions(findingStates,result);emitAnalyzerResultReady({file:docxFile,result});void trackEvent('analysis_completed',{profileStatus:p.statusKey||'generic',workType:settings.workType||'',issueCount:result.issues?.length||0});emitAnalysisOpportunitySignals(trackEvent,result,p.statusKey||'generic');withViewTransition(()=>renderResult(currentResult));saveAnalysisHistory(currentResult)}catch(e: any){if(token!==_analyzeToken||isAnalysisCancelled(e))return;if(_specHit)clearSpec();console.error(e);currentResult=null;analyzedProfile=null;currentPdfAudit=null;currentMetadataAudit=null;showAnalysisFailure(analysisErrorMessage(e));renderView('dokument')}finally{if(token===_analyzeToken&&analyzeBtn)analyzeBtn.disabled=false}}
+ if(_gw){result.issues=result.issues||[];result.issues.unshift(issue('error','structure','Dokument ne izgleda kao završni ili diplomski rad',`${_gw} Provjeri je li učitana prava datoteka; rezultat provjere za ovakav dokument nije reprezentativan.`,'Cijeli dokument'))}}if(live)await revealLiveAnalysis(result);if(token!==_analyzeToken||selectedDocx!==docxFile)return;currentResult=result;resultFile=docxFile;analyzedProfile=p;restoreFindingDecisions(findingStates,result);emitAnalyzerResultReady({file:docxFile,result});void trackEvent('analysis_completed',{profileStatus:p.statusKey||'generic',workType:settings.workType||'',issueCount:result.issues?.length||0});emitAnalysisOpportunitySignals(trackEvent,result,p.statusKey||'generic');withViewTransition(()=>renderResult(currentResult));saveAnalysisHistory(currentResult)}
+// Prikaz izvjestaja popravljenog rada: redoslijed i razlozi su u `repaired-report.ts`.
+async function presentRepairedReport(report: RepairedReport,r: any,p: any){
+ await showRepairedReport(report,{
+  clearAttachments:()=>['pdf','metadata','av'].forEach(x=>setAuxFile(x,null)),
+  confirmProfile:()=>{if(r.settings?.selectionIds)applyConfirmedProfileSelection(r.settings.selectionIds)},
+  adopt:({file,result})=>{_spec={key:specKey(file,r.settings),promise:Promise.resolve(result),file,pct:100,msg:'',adopted:false}},
+  admit:loadAnalyzerDocument,
+  present:async({file,result})=>{const token=++_analyzeToken;await presentResult(result,{p,settings:r.settings,docxFile:file,core:await safeAux(()=>docxCoreMetadata(file),'metapodaci')||{}},token,false)},
+ });
+}
 function cancelAnalysis(){if($('#progressView').classList.contains('hidden'))return;_analyzeToken++;cancelActiveAnalysis();clearSpec();void trackEvent('analysis_cancelled',{});const b=$('#analyzeBtn');if(b)b.disabled=!selectedDocx;withViewTransition(()=>{renderView('provjera')});progress(0,'Pripremam analizu');toast('Analiza je prekinuta.');setTimeout(()=>{try{$('#analyzeBtn')?.focus()}catch(e: any){}},0)}
 // Izvrsi pomocnu analizu (aux datoteka); nikad ne baca - neuspjeh vrati null i zabiljezi u konzolu.
 async function safeAux(fn: any,label: any){try{return await fn()}catch(e: any){console.warn(`Pomoćna analiza (${label}) nije uspjela:`,e);return null}}
@@ -2097,7 +2112,9 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
     // Ponovna analiza traje nekoliko sekundi, pa mora imati vidljiv status: bez njega se rezultat
     // i gumb za usporedbu pojave niotkuda, a pri gresci korisnik nikad ne sazna da usporedba postoji.
     const recheck=addHtml('<p class="muted">Provjeravam popravljeni dokument…</p>');
+    let repaired: RepairedReport|null=null;const analyzed=analyzedProfile;
     try{const f=new File([out.docxBytes as Uint8Array<ArrayBuffer>],out.fileName,{type:DOCX_MIME});const res: any=await analyzeDocxOffThread(f,analyzedProfile,r.settings,()=>{},{skipFinalDelay:true});
+     if(res)repaired={file:f,result:res};
      if(res&&res.score!=null&&r.score!=null){
       const d=res.score-r.score;
       // RE-40: "Popravljeno" gore govori o PRIMIJENJENIM izmjenama (cinjenica); ovdje se posebno
@@ -2149,8 +2166,8 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
     // RE-37 razlog ostaje, ali ovo je IZLAZ (rusi ekran s tablicom prije/poslije), ne druga radnja.
     const reloadBtn=document.createElement('button');
     reloadBtn.type='button';reloadBtn.className='lekta-repair-panel__izlaz';
-    reloadBtn.textContent='Prikaži novi izvještaj kao glavni';
-    reloadBtn.onclick=()=>{const f=new File([out.docxBytes as Uint8Array<ArrayBuffer>],out.fileName,{type:DOCX_MIME});resetAnalyzer();setFile(f)};
+    reloadBtn.textContent=repairedReportLabel(repaired);
+    reloadBtn.onclick=()=>{if(!repaired){const f=new File([out.docxBytes as Uint8Array<ArrayBuffer>],out.fileName,{type:DOCX_MIME});resetAnalyzer();setFile(f);return}reloadBtn.disabled=true;void presentRepairedReport(repaired,r,analyzed).finally(()=>{reloadBtn.disabled=false})};
     summary.appendChild(reloadBtn);
     btn.textContent='Popravak gotov ✓';
    } else if(out.kind==='stale_profile_rule'){
