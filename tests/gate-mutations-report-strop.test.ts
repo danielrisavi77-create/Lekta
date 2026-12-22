@@ -5,7 +5,7 @@
  */
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { fakeAdmin, type FakeCall, type FakeResult } from './helpers/fake-supabase';
-import { describeResponse, MemoryDb } from './helpers/repair-free-total-handler';
+import { describeResponse, MemoryDb, UNREADABLE_COUNT } from './helpers/repair-free-total-handler';
 
 const state = vi.hoisted((): { resolve: (c: FakeCall) => FakeResult | undefined } => ({ resolve: () => undefined }));
 
@@ -16,6 +16,8 @@ vi.mock('npm:@supabase/supabase-js@2.110.2', () => ({
   }),
 }));
 
+/** Mutant `count ?? 0`: necitljiv broj stize do odluke kao nula. */
+const readAsZero = { on: false };
 const SLOT = '../src/report/slot-logic.ts';
 const mutateStatuses = (statuses: string[]) => vi.doMock(SLOT, async (orig) => ({ ...(await orig<object>()), PAID_CAP_STATUSES: statuses }));
 
@@ -24,14 +26,15 @@ const PAID_RIGHT = {
   purchase_expires_at: '2999-01-01T00:00:00Z', slot_window_days: 90, provider: 'stripe', order_id: 'pi_1',
 };
 
-async function load(): Promise<(rows: Array<[string, number]>) => Promise<string>> {
+async function load(): Promise<(rows: Array<[string, number]>, broken?: FakeResult) => Promise<string>> {
   vi.resetModules();
   let handler: ((req: Request) => Promise<Response>) | undefined;
   const env: Record<string, string> = { SUPABASE_URL: 'http://lazni.supabase', SUPABASE_SERVICE_ROLE_KEY: 'lazni-kljuc' };
   vi.stubGlobal('Deno', { env: { get: (k: string) => env[k] }, serve: (h: typeof handler) => { handler = h; } });
   await import('../supabase/functions/generate-report/index.ts');
-  return async (rows) => {
+  return async (rows, broken) => {
     const db = new MemoryDb();
+    db.brokenUserCount = broken ? (readAsZero.on ? { count: 0 } : broken) : null;
     for (const [status, n] of rows) for (let i = 0; i < n; i += 1) db.seed('generations', { status, user_id: 'kupac' });
     state.resolve = (c) => {
       if (c.table === 'entitlements') return { data: [PAID_RIGHT] };
@@ -55,13 +58,19 @@ async function problems(): Promise<string[]> {
     check(`${status} ispod stropa`, await send([[status, 29]]), '200');
     check(`${status} na stropu`, await send([[status, 30]]), '429 rate_limited');
   }
+  for (const [name, broken] of UNREADABLE_COUNT) check(`necitljiv broj, ${name}`, await send([], broken), '500 internal');
   return out;
 }
 
-afterEach(() => { vi.doUnmock(SLOT); vi.unstubAllGlobals(); vi.resetModules(); });
+afterEach(() => { readAsZero.on = false; vi.doUnmock(SLOT); vi.unstubAllGlobals(); vi.resetModules(); });
 
 describe('generate-report: placeni dnevni strop', () => {
   it('cisto: beta i odbijeni ne trose strop, obavljen rad ga trosi', async () => { expect(await problems()).toEqual([]); });
+
+  it('MUTANT "necitljiv broj je nula": kvar upita iskljucuje strop', async () => {
+    readAsZero.on = true;
+    expect(await problems()).toEqual(['greska upita', 'count null'].map((n) => `necitljiv broj, ${n}: ocekivano 500 internal, dobiveno 200`));
+  });
 
   it('MUTANT "strop broji sve retke": kupnja nakon bete dobiva 429', async () => {
     mutateStatuses(['new_slot', 'recheck', 'repair_failed', 'free', 'rate_limited', 'denied']);

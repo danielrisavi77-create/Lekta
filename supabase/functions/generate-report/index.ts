@@ -104,7 +104,7 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
   // dohvat konteksta + odluka; re-runnable jer friend referral moze stvoriti entitlement pa se ponovi
   const decide = async () => {
   // Slotovi i prava zajednickim citanjem (entitlement-access.ts, snapshot prozora s prava).
-  const [access, { count: recent }] = await Promise.all([
+  const [access, recent] = await Promise.all([
     // supabase-js klijent je strukturni nadskup AccessDb, ali je njegov tip predubok za izravnu
     // usporedbu (TS2589), pa ide kroz unknown.
     readAccessRows(admin as unknown as AccessDb, user.id, workType, now),
@@ -122,6 +122,11 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
     throw new Error(`entitlement_lookup_failed: ${access.error}`);
   }
 
+  // Necitljiv broj nije nula (fail-closed): bez njega se dnevni strop ne moze primijeniti.
+  if (recent.error || typeof recent.count !== 'number') {
+    throw new Error(`paid_count_failed: ${recent.error?.message ?? 'count null'}`);
+  }
+
   return decideReportAccess(
     {
       now,
@@ -129,7 +134,7 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
       fingerprint,
       activeSlots: access.activeSlots,
       entitlements: access.entitlements,
-      recentGenerationCount: recent ?? 0,
+      recentGenerationCount: recent.count,
     },
     { dailyCap },
   );

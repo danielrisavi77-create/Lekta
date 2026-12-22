@@ -542,7 +542,7 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
       // Slotovi i prava zajednickim citanjem (entitlement-access.ts, snapshot prozora s prava). Nagrada bez
       // uplate ne otkljucava popravak: kad naplata radi, besplatnog popravka nema ni za koga (2026-12-22).
       const since24h = new Date(Date.now() - 24 * 3600 * 1000).toISOString();
-      const [access, { count: recent }, rechecks] = await Promise.all([
+      const [access, recent, rechecks] = await Promise.all([
         // supabase-js klijent je strukturni nadskup AccessDb, ali je njegov tip predubok za izravnu
         // usporedbu (TS2589), pa ide kroz unknown.
         readAccessRows(admin as unknown as AccessDb, user.id, workType, now, { excludeRewards: true }),
@@ -559,6 +559,11 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
         console.error('[repair-docx] entitlement_lookup_failed', access.error);
         return json({ error: 'internal' }, 500);
       }
+      // Isto za placeni dnevni strop: necitljiv broj nije nula.
+      if (recent.error || typeof recent.count !== 'number') {
+        console.error('[repair-docx] paid_count_failed', recent.error);
+        return json({ error: 'internal' }, 500);
+      }
       // Nepoznat broj ponovnih popravaka nije nula (fail-closed): bez njega se strop ne moze primijeniti.
       if (rechecks.error || !Array.isArray(rechecks.data)) {
         console.error('[repair-docx] recheck_count_failed', rechecks.error);
@@ -573,7 +578,7 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
         now, workType, fingerprint,
         activeSlots: access.activeSlots,
         entitlements: access.entitlements,
-        recentGenerationCount: recent ?? 0,
+        recentGenerationCount: recent.count,
         recheckCountBySlot,
       }, { dailyCap, match: 'repair', recheckDailyCap: RECHECK_SLOT_DAILY_CAP });
 

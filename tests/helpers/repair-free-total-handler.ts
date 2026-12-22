@@ -18,6 +18,8 @@ export class MemoryDb {
   generations: Row[] = [];
   /** Kvar ukupnog brojaca nad zadanom tablicom. */
   broken: { table: string; result: FakeResult } | null = null;
+  /** Kvar brojenja (`head: true`) redaka jednog korisnika u report_generations. */
+  brokenUserCount: FakeResult | null = null;
   /** Poziva se nakon sto je prvi dio ukupnog broja procitan. */
   afterFirstTotalRead: (() => void) | null = null;
   totalReads = 0;
@@ -43,6 +45,8 @@ export class MemoryDb {
         : o.op === 'in' ? (o.args[1] as unknown[]).includes(r[String(o.args[0])]) : true));
     if (op === 'delete') { this[key] = this[key].filter((r) => !match(r)); return {}; }
     if (op === 'update') { for (const r of this[key].filter(match)) Object.assign(r, argOf(c, 'update')); return {}; }
+    if (this.brokenUserCount && key === 'generations' && 'user_id' in eqs(c)
+      && c.ops.some((o) => o.op === 'select' && (o.args[1] as { head?: boolean } | undefined)?.head)) return this.brokenUserCount;
     // Ukupan broj je jedini upit bez korisnika i bez IP-a.
     const isTotal = !('user_id' in eqs(c)) && !('ip_hash' in eqs(c));
     if (isTotal) {
@@ -59,6 +63,11 @@ export class MemoryDb {
     return this.attempts.length + this.generations.filter((r) => r.status === 'free' || r.status === 'repair_failed').length;
   }
 }
+
+/** Dva oblika necitljivog broja: greska upita i odgovor bez broja. */
+export const UNREADABLE_COUNT: Array<[string, FakeResult]> = [
+  ['greska upita', { error: { message: 'pad baze' }, count: null }], ['count null', { count: null }],
+];
 
 export interface FreeTotalHarness {
   /** Prazna baza za sljedeci scenarij. */

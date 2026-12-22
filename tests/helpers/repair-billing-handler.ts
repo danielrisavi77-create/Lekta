@@ -7,7 +7,7 @@
 import { writeZip } from '../../src/repair/zip-codec';
 import type { FakeCall, FakeResult } from './fake-supabase';
 import { FREE_ENV } from './repair-free-total-harness';
-import { describeResponse, freeRequest, type FreeTotalHarness, type MemoryDb } from './repair-free-total-handler';
+import { describeResponse, freeRequest, UNREADABLE_COUNT, type FreeTotalHarness, type MemoryDb } from './repair-free-total-handler';
 
 /** Tko zove: token je i id korisnika. Nijedna vrsta racuna nema prolaz mimo placenog prava. */
 export const CALLERS: Record<string, Record<string, unknown>> = {
@@ -117,8 +117,9 @@ export async function noFreeRepairProblems(load: Load): Promise<string[]> {
 
   // 5. Placeno pravo nakon bete: besplatni i odbijeni zahtjevi iz istog dana ne trose placeni strop (30), a
   // provedeni popravci ga trose svi, pa placeno pravo ne daje neogranicen rad.
-  const seeded = async (rows: Array<[string, number]>) => {
+  const seeded = async (rows: Array<[string, number]>, broken: FakeResult | null = null) => {
     const db = h.reset();
+    db.brokenUserCount = broken;
     world(db, [right({})], [], false);
     for (const [status, n] of rows) for (let i = 0; i < n; i += 1) db.seed('generations', { status, user_id: 'prijavljen' });
     return send(h, 'prijavljen');
@@ -127,6 +128,10 @@ export async function noFreeRepairProblems(load: Load): Promise<string[]> {
   for (const status of ['new_slot', 'recheck', 'repair_failed']) {
     expectAnswer(`placeni strop, ${status} ispod`, await seeded([[status, 29]]), DONE);
     expectAnswer(`placeni strop, ${status} na granici`, await seeded([[status, 30]]), '429 rate_limited paid_daily, popravaka 0');
+  }
+
+  for (const [name, broken] of UNREADABLE_COUNT) {
+    expectAnswer(`placeni strop necitljiv, ${name}`, await seeded([], broken), '500 internal, popravaka 0');
   }
 
   // 6. Beta ostaje kakva jest: bez prava, besplatno.

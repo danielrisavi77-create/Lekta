@@ -10,9 +10,12 @@ import { fakeApply, loadFreeTotalHarness, type FreeTotalState } from './helpers/
 
 const state = vi.hoisted((): FreeTotalState => ({ db: null, applied: 0, outcome: 'changed' }));
 
+/** Mutant `count ?? 0`: necitljiv broj stize do odluke kao nula. */
+const read = vi.hoisted((): { zero: boolean } => ({ zero: false }));
+
 vi.mock('npm:@supabase/supabase-js@2.110.2', () => ({
   createClient: () => ({
-    ...fakeAdmin((c) => state.db?.resolve(c)).admin,
+    ...fakeAdmin((c) => { const r = state.db?.resolve(c); return read.zero && state.db?.brokenUserCount && r === state.db.brokenUserCount ? { count: 0 } : r; }).admin,
     auth: { getUser: async (token: string) => ({ data: { user: CALLERS[token] ?? null } }) },
   }),
 }));
@@ -30,7 +33,7 @@ const SLOT = '../src/report/slot-logic.ts';
 const mutateStatuses = (statuses: string[]) => vi.doMock(SLOT, async (orig) => ({ ...(await orig<object>()), PAID_CAP_STATUSES: statuses }));
 const problems = () => noFreeRepairProblems((env) => loadFreeTotalHarness(state, env));
 
-afterEach(() => { vi.doUnmock(SLOT); vi.doUnmock(BILLING); vi.doUnmock(ACCESS); vi.resetModules(); });
+afterEach(() => { read.zero = false; vi.doUnmock(SLOT); vi.doUnmock(BILLING); vi.doUnmock(ACCESS); vi.resetModules(); });
 
 describe('mutacije: popravak bez placenog prava', () => {
   it('cisto prije mutacija', async () => { expect(await problems()).toEqual([]); }, 60_000);
@@ -55,6 +58,11 @@ describe('mutacije: popravak bez placenog prava', () => {
   it('MUTANT "besplatno dok nije izricito false": zaboravljena ili krivo upisana tajna daje besplatan popravak', async () => {
     vi.doMock(BILLING, async (orig) => ({ ...(await orig<Billing>()), isRepairFree: (raw: string | null | undefined) => raw !== 'false' }));
     expect((await problems()).filter((x) => x.startsWith('REPAIR_FREE_MODE='))).toHaveLength(4);
+  }, 60_000);
+
+  it('MUTANT "necitljiv broj je nula": kvar upita iskljucuje placeni strop', async () => {
+    read.zero = true;
+    expect(await problems()).toEqual(['greska upita', 'count null'].map((n) => `placeni strop necitljiv, ${n}: ocekivano 500 internal, popravaka 0, dobiveno 200, popravaka 1`));
   }, 60_000);
 
   it('MUTANT "placeni strop broji sve retke": kupnja nakon bete dobiva 429', async () => {
