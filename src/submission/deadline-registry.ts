@@ -9,6 +9,7 @@
 // Kad fakultet objavljuje vise termina po godini, u registru je vise unosa za isti
 // (facultyId, workType, programId). Tada vracamo NAJSKORIJI BUDUCI rok
 // (deadlineDate >= danas), jer proslu obranu nema smisla nuditi za podsjetnik.
+// Unos bez programa (programId null) vrijedi za cijeli fakultet, pa ga vidi i student s odabranim programom.
 // `now` je injektabilan zbog determinizma u testu.
 
 import type { AcademicDeadlineEntry } from './types';
@@ -38,7 +39,7 @@ export function findUpcomingDeadline(
       isDeadlineTrusted(entry) &&
       entry.facultyId === input.facultyId &&
       entry.workType === input.workType &&
-      (input.programId ? entry.programId === input.programId : true) &&
+      (!input.programId || entry.programId == null || entry.programId === input.programId) &&
       entry.deadlineDate >= todayIso,
   );
 
