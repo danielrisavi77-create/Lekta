@@ -151,7 +151,11 @@ function bajtova(rel: string): number {
 // PR #368 NAKON SPAJANJA S MASTEROM (2026-11-21): 357398 -> 356940, dakle -458 B, izmjereno (bez CR).
 //   spojeni app.ts (master + redizajn ulaza, aria-expanded okidaca profila)          357560
 //   list profila i okidac iz app.ts u src/ui/profile-sheet.ts                        -620 -> 356940
-const BUDZET_APP = 356940;
+// TOK STUDENTA (2026-12-22): 356940 -> 348837, dakle -8103 B, izmjereno (bez CR). Rokovi i postupak
+// FPZG-a iz app.ts u src/submission/fpzg-schedule.ts, fpzg-procedure.ts i
+// src/ui/deadline-calendar-view.ts (346097); ostatak je najveca izmjerena vrijednost niza iste grane
+// (odluke o nalazima, povijest preglednika, izvjestaj popravljenog rada, jednak broj nalaza).
+const BUDZET_APP = 348837;
 // UKUPNI BUDZET `src/ui` JE UKINUT 2026-09-09, odlukom vlasnika. Ovo je zapis zasto, jer bi bez
 // njega sljedeca sesija guard vratila.
 //

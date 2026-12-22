@@ -1,14 +1,14 @@
 /**
  * FPZG kalendar predaje (CLAUDE.md backlog 1 i 3). Hidrira
  * data/submission/fpzg-calendar.json. Engine ga cita dinamicki (rokovi po vrsti
- * rada), pa tip ostaje labav dok traje split.
+ * rada); oblik drzi `FpzgCalendar`, pa krivo ime polja rusi tsc.
  */
 import rawCalendar from '../../data/submission/fpzg-calendar.json';
 import rawDeadlines from '../../data/submission/academic-deadlines.json';
-import type { SubmissionCalendar } from '../profiles/profile-schema';
+import type { FpzgCalendar } from './fpzg-schedule';
 import type { AcademicDeadlineEntry } from './types';
 
-export const FPZG_SUBMISSION_CALENDAR = rawCalendar as unknown as SubmissionCalendar;
+export const FPZG_SUBMISSION_CALENDAR: FpzgCalendar = rawCalendar;
 
 /**
  * Registar potvrdenih rokova predaje (data/submission/academic-deadlines.json).

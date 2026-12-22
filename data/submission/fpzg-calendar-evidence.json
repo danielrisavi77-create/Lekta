@@ -1,0 +1,99 @@
+{
+  "checkedAt": "2026-12-22",
+  "confirmed": false,
+  "note": "Odluke su skenirani PDF-ovi bez tekstnog sloja: citati su procitani sa slike stranice, bez ljudske potvrde. Hash odluka jednak je snimkama u data/sources/fpzg (source-registry).",
+  "documents": {
+    "zavrsni": {
+      "title": "Odluka o rokovima obrana završnih radova 2026/2027., KLASA 007-04/26-02/02, URBROJ 251-73/02-26-3, 22. 10. 2026.",
+      "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20zavr%C5%A1nih%20radova%202026-27.pdf",
+      "sha256": "f911013e8d17cefe9070bd4a2194c3706e9e418c930a153b5a66d3a0e55b1062",
+      "sourceRegistryId": "fpzg-odluka-zavrsni-rokovi-2026-27"
+    },
+    "diplomski": {
+      "title": "Odluka o rokovima obrana diplomskih radova 2026/2027., KLASA 007-04/26-02/02, URBROJ 251-73/02-26-4, 22. 10. 2026.",
+      "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20diplomskih%20radova%202026-27.pdf",
+      "sha256": "f8e06e80e5bbdf5d07b4f67950f95fe26e05b0d5389837911efb0542a3488fdd",
+      "sourceRegistryId": "fpzg-odluka-diplomski-rokovi-2026-27"
+    },
+    "kalendar": {
+      "title": "Akademski kalendar FPZG-a 2026./2027. (15. 5. 2026.)",
+      "url": "https://www.fpzg.unizg.hr/_download/repository/Akademski%20kalendar%20za%202026_2027_15.5.2026%5B1%5D.pdf",
+      "sha256": "cca58aa6272ff7f57edaf18462f1d9678b6de5e41a759a3d7fd7947192540b81"
+    }
+  },
+  "claims": [
+    {
+      "target": "final.topicDeadline",
+      "document": "zavrsni",
+      "locator": "str. 2, t. IV.",
+      "quote": "Studenti koji žele braniti završni rad u tekućoj akademskoj godini moraju do 23. siječnja 2027. imati dogovorenu temu završnog rada i odobrenu prijavu mentora u aplikaciji."
+    },
+    {
+      "target": "final.windows.cohorts",
+      "document": "zavrsni",
+      "locator": "str. 1, t. I.",
+      "quote": "Za studente koji su upisali završni rad u akademskoj godini 2026./2027. obrane se održavaju tijekom drugog dijela integriranog ispitnog roka, ljetnog i jesenskog ispitnog roka, kao i posebnog dijela jesenskog roka za obrane završnih radova sukladno akademskom kalendaru."
+    },
+    {
+      "target": "final-2027-integrated-1",
+      "document": "kalendar",
+      "locator": "str. 1, siječanj i veljača 2027.",
+      "quote": "25. Početak 1. dijela integriranog ispitnog roka; 19. Završetak 1. dijela integriranog ispitnog roka"
+    },
+    {
+      "target": "final-2027-integrated-2",
+      "document": "kalendar",
+      "locator": "str. 1, lipanj 2027.",
+      "quote": "7. Početak 2. dijela integriranog ispitnog roka; 25. Završetak 2. dijela integriranog ispitnog roka"
+    },
+    {
+      "target": "final-2027-summer",
+      "document": "kalendar",
+      "locator": "str. 1, lipanj i srpanj 2027.",
+      "quote": "28. Početak ljetnog ispitnog roka; 9. Završetak ljetnog ispitnog roka"
+    },
+    {
+      "target": "final-2027-autumn",
+      "document": "kalendar",
+      "locator": "str. 1, kolovoz i rujan 2027.",
+      "quote": "23. Početak jesenskog ispitnog roka; 3. Završetak jesenskog ispitnog roka"
+    },
+    {
+      "target": "final-2027-special",
+      "document": "kalendar",
+      "locator": "str. 1, rujan 2027.",
+      "quote": "16. Završetak roka obrane završnih radova",
+      "note": "Početak 6. rujna nije napisan rečenicom: očitan je iz okvira oko dana 6. do 16. rujna, istog okvira koji nosi redak o završetku roka."
+    },
+    {
+      "target": "graduate.topicDeadline",
+      "document": "diplomski",
+      "locator": "str. 2, t. V.",
+      "quote": "Studenti koji žele braniti diplomski rad u tekućoj akademskoj godini moraju do 24. ožujka 2027. imati dogovorenu temu diplomskog rada i od mentora potpisan elektronički obrazac za prijavu teme diplomskog rada (D1)."
+    },
+    {
+      "target": "grad-2027-february",
+      "document": "diplomski",
+      "locator": "str. 1, t. I.",
+      "quote": "Na dan 29. siječnja 2027. godine u 13:00 sati zaključava se popis radova koji se brane u veljači 2027. godine. (...) Obrane će se održavati u radnom tjednu od 15. do 19. veljače 2027."
+    },
+    {
+      "target": "grad-2027-june",
+      "document": "diplomski",
+      "locator": "str. 1, t. II.",
+      "quote": "Na dan 21. svibnja 2027. godine u 13:00 sati zaključava se popis radova koji se brane u lipnju 2027. godine. (...) Obrane će se održavati u radnom tjednu od 7. do 11. lipnja 2027."
+    },
+    {
+      "target": "grad-2027-july",
+      "document": "diplomski",
+      "locator": "str. 2, t. III.",
+      "quote": "Na dan 18. lipnja 2027. godine u 13:00 sati zaključava se popis radova koji se brane u srpnju 2027. godine. (...) Obrane će se održavati u radnom tjednu od 28. lipnja do 2. srpnja 2027."
+    },
+    {
+      "target": "grad-2027-september",
+      "document": "diplomski",
+      "locator": "str. 2, t. IV.",
+      "quote": "Studenti koji žele braniti diplomski rad u rujnu 2027., dužni su do zaključno 19. lipnja 2027. godine, mentoru dostaviti završnu radnu verziju diplomskog rada. (...) Na dan 1. rujna 2027. godine u 13:00 sati zaključava se popis radova koji se brane u rujnu 2027. godine. (...) Obrane će se održavati u radnim tjednima od 6. do 17. rujna 2027."
+    }
+  ]
+}
