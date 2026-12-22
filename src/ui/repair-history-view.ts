@@ -70,7 +70,7 @@ export async function renderRepairHistoryView(el: HTMLElement, deps: RepairHisto
     }
     if (!deps.isCurrent()) return false;
     if (!jobs.length) {
-      el.innerHTML = '<div class="empty">Još nemaš spremljenih popravaka. Pojave se ovdje nakon "Popravi sve".</div>';
+      el.innerHTML = '<div class="empty">Još nemaš spremljenih popravaka. Pojave se ovdje nakon što dokument pošalješ na popravak.</div>';
       return true;
     }
     el.innerHTML = jobsHtml(jobs, corpusByJob, deps);

@@ -22,6 +22,7 @@ import {
 } from '../repair/workflow-controller';
 
 import { selectedByDefault } from '../repair/default-selection';
+import { isIgnoredRepair, onIgnoredRepairsChanged } from './results/ignored-repair';
 
 export interface WorkflowItemLike {
   requiresConfirmation?: boolean;
@@ -78,8 +79,15 @@ export function bindRepairWorkflow<TResult>(opts: RepairWorkflowBindingOptions<T
     },
     opts.sessionToken,
   );
-  // Zadani odabir je isti kao dosadasnji DOM default: prekrseno je predodabrano, ostalo opt-in.
-  controller.plan(items.map((i) => i.ruleId), items.filter(selectedByDefault).map((i) => i.ruleId));
+  // Zadani odabir je isti kao DOM default: prekrseno je predodabrano, ostalo (i zanemareno) opt-in.
+  controller.plan(
+    items.map((i) => i.ruleId),
+    items.filter((i) => selectedByDefault(i) && !isIgnoredRepair(i)).map((i) => i.ruleId),
+  );
+  /** Zanemareni zahvati i odgovor na pitanje "je li bio odabran", da ponistavanje vrati samo to. */
+  const zanemareniOdabir = new Map<string, boolean>(
+    items.filter(isIgnoredRepair).map((i) => [i.ruleId, selectedByDefault(i)]),
+  );
 
   // C6: promjena se javlja po USPOREDBI serijaliziranog skupa, ne po dogadjaju. Ledger salje
   // `change` i kad kontroler odbije (izvrsenje u tijeku) pa se checkbox vrati, a `applySelection`
@@ -113,6 +121,30 @@ export function bindRepairWorkflow<TResult>(opts: RepairWorkflowBindingOptions<T
     }
     notifyIfChanged();
   }
+
+  /**
+   * Zanemarivanje mijenja odabir SAMO na prijelazu, pa izricito ukljucivanje zanemarenog zahvata
+   * prezivi daljnja crtanja. Kad kontroler odbije (posao traje), prijelaz se ne biljezi i ceka
+   * sljedecu dojavu.
+   */
+  function uskladiZanemarene(): void {
+    syncFromList();
+    for (const item of items) {
+      const id = item.ruleId;
+      const zanemaren = isIgnoredRepair(item);
+      if (zanemaren === zanemareniOdabir.has(id)) continue;
+      const bio = controller.getState().selection.has(id);
+      if (zanemaren) {
+        if (!bio || controller.setSelected(id, false)) zanemareniOdabir.set(id, bio);
+      } else if (bio || !zanemareniOdabir.get(id) || controller.setSelected(id, true)) {
+        zanemareniOdabir.delete(id);
+      }
+    }
+    if (serialize() === lastSerialized) return;
+    reflect();
+    notifyIfChanged();
+  }
+  const odjaviZanemarene = onIgnoredRepairsChanged(uskladiZanemarene);
 
   const onChange = (event: Event) => {
     const cb = event.target as HTMLInputElement | null;
@@ -150,6 +182,7 @@ export function bindRepairWorkflow<TResult>(opts: RepairWorkflowBindingOptions<T
     },
     dispose: () => {
       listEl.removeEventListener('change', onChange);
+      odjaviZanemarene();
       // Bez brisanja pretplata bi stari panel, kroz `applySelection` iz plana, i dalje javljao
       // promjene i prepisivao odabir novog panela u sesiji.
       listeners.clear();

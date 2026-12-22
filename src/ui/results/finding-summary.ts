@@ -54,6 +54,11 @@ export interface FindingSummary {
    * nebodovan rezultat izgledao kao da provjera nije ni napravljena, a jest, samo se ne boduje.
    */
   readonly provjerenoPravila: number;
+  /** Zanemareni nalazi: izvan zbroja `razine`, jer nisu otvoreni, ali nisu ni rijeseni. */
+  readonly zanemareno?: { readonly broj: number; readonly pogresaka: number };
+  /** Profil nema nijedno sluzbeno bodovano pravilo; nalazi su iz opce provjere, a ocjene nema. */
+  readonly bezSluzbenihPravila?: true;
+  readonly autoritativno: boolean;
 }
 
 
@@ -88,6 +93,9 @@ export function findingSummary(
     automatski: popravakDostupan ? Math.max(0, signals.automaticFixes) : null,
     ocjena: score.kind === 'scored' ? { vrijednost: score.value, od: score.max } : null,
     provjerenoPravila: Math.max(0, signals.totalChecks),
+    autoritativno,
+    ...(signals.ignored ? { zanemareno: { broj: signals.ignored, pogresaka: signals.ignoredBlockers ?? 0 } } : {}),
+    ...(score.kind === 'unscored' && score.noOfficialRules ? { bezSluzbenihPravila: true as const } : {}),
   };
 }
 
@@ -102,6 +110,25 @@ const JEDINICA_POPRAVKA = 'Plan popravka broji pojedinačne zahvate, pa se njego
 export function summaryNaslov(ukupno: number): string {
   if (ukupno === 0) return 'Nema otvorenih nalaza';
   return `${ukupno} ${pluralHr(ukupno, ['stvar traži', 'stvari traže', 'stvari traži'])} tvoju pažnju`;
+}
+
+function naslov(s: FindingSummary): string {
+  if (s.ukupno > 0) return summaryNaslov(s.ukupno);
+  // "Nema otvorenih nalaza" bi ovdje zvucalo kao potvrda pravila koja nemamo ili kao rijeseno.
+  if (s.bezSluzbenihPravila) return `Opća provjera nije pronašla ${s.zanemareno ? 'drugih ' : ''}odstupanja`;
+  return s.zanemareno ? 'Nema drugih otvorenih nalaza' : summaryNaslov(0);
+}
+
+function zanemarenoHtml(s: FindingSummary): string {
+  if (!s.zanemareno) return '';
+  const { broj, pogresaka } = s.zanemareno;
+  // Zanemaren blokator se imenuje, ali samo kad je izvor provjeren (isto pravilo kao `razine`).
+  const vrsta = s.autoritativno ? ['blokira', 'blokiraju', 'blokira'] as const : null;
+  const od = pogresaka > 0
+    ? `, od toga <b>${pogresaka}</b> ${vrsta ? pluralHr(pogresaka, vrsta) + ' predaju' : pluralHr(pogresaka, ['traži', 'traže', 'traži']) + ' provjeru prije predaje'}`
+    : '';
+  return `<p class="fsum-zanemareno" data-summary-ignored="${broj}"><b>${broj}</b> ${pluralHr(broj, ['zanemaren nalaz', 'zanemarena nalaza', 'zanemarenih nalaza'])}${od}. `
+    + 'Nije riješeno i ne ulazi u brojeve iznad.</p>';
 }
 
 /**
@@ -151,13 +178,13 @@ export function findingSummaryHtml(
   const ocjenaTile = s.ocjena === null
     ? `<div class="fsum-ocjena fsum-ocjena--nema" data-cockpit-score="none"><b>${s.provjerenoPravila}</b>`
       + `<span>Provjereno ${s.provjerenoPravila} ${pluralHr(s.provjerenoPravila, ['pravilo', 'pravila', 'pravila'])}</span>`
-      + '<small>ovaj profil ne boduje</small></div>'
+      + `<small>${s.bezSluzbenihPravila ? 'nema službenih pravila za ocjenu' : 'ovaj profil ne boduje'}</small></div>`
     : `<div class="fsum-ocjena" data-cockpit-score="scored"><b>${s.ocjena.vrijednost}</b><span>/ ${s.ocjena.od}</span><small>tehnička ocjena</small></div>`;
   const ocjena = prikaz.ocjena === false ? '' : ocjenaTile;
   // NASLOV SAZETKA JE H2, ne H3: od Z8 presuda iznad njega je H1, pa bi H3 preskocio razinu i
   // citac ekrana bi prijavio rupu u hijerarhiji. Razred ostaje isti, pa stilovi i mjere stoje.
   return `<div class="fsum" data-finding-summary>`
-    + `<div class="fsum-glavno"><h2 class="fsum-naslov">${esc(summaryNaslov(s.ukupno))}</h2>`
+    + `<div class="fsum-glavno"><h2 class="fsum-naslov">${esc(naslov(s))}</h2>`
     + (razine ? `<ul class="fsum-razine">${razine}</ul>` : '')
-    + auto + '</div>' + ocjena + '</div>';
+    + auto + zanemarenoHtml(s) + '</div>' + ocjena + '</div>';
 }
