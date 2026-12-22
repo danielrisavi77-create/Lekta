@@ -21,16 +21,31 @@ const CASE_ENDINGS = [
 /** Najkraci korijen koji jos nosi znacenje; ispod toga se razliciti nazivi pocinju spajati. */
 const MIN_STEM = 4;
 
-/** Rijeci teksta bez dijakritike i interpunkcije, s ocuvanim velikim i malim slovima. */
-export function rawWords(raw: string): string[] {
-  return String(raw || '')
+export interface RawToken {
+  /** Rijec bez dijakritike, s ocuvanim velikim i malim slovima. */
+  text: string;
+  /** Sve izmedju prethodne rijeci i ove (razmak, interpunkcija, prijelom retka). */
+  gap: string;
+}
+
+/** Rijeci teksta s razdjelnikom ispred svake. */
+export function rawTokens(raw: string): RawToken[] {
+  const plain = String(raw || '')
     .replace(/đ/g, 'd')
     .replace(/Đ/g, 'D')
     .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .split(/[^a-zA-Z0-9]+/)
-    .filter(Boolean);
+    .replace(/[\u0300-\u036f]/g, '');
+  const out: RawToken[] = [];
+  let end = 0;
+  for (const m of plain.matchAll(/[a-zA-Z0-9]+/g)) {
+    out.push({ text: m[0], gap: plain.slice(end, m.index) });
+    end = m.index + m[0].length;
+  }
+  return out;
 }
+
+/** Rijeci teksta bez dijakritike i interpunkcije, s ocuvanim velikim i malim slovima. */
+export const rawWords = (raw: string): string[] => rawTokens(raw).map((t) => t.text);
 
 /** Rijeci teksta bez dijakritike i interpunkcije, ali S OCUVANIM granicama rijeci. */
 export function detectWords(raw: string): string[] {
