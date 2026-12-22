@@ -11,12 +11,9 @@
  * grafu ulaza vraca sve natrag u pocetni paket; gard: `tests/rad-pocetni-paket.test.ts`.
  */
 import { DEMO_VARIANTS, demoResult } from './demo-results';
-import { VERDICT_BADGE, existenceCellHtml, existenceEventProps, summarizeVerification, restoreVerificationFocus } from '../citations/verify-badges';
+import { createLanguagePanels } from './results/language-panels';
 import { buildSourceCheckHtml } from './source-check-view';
 import { buildTeaser, redactParagraphQuotes } from '../report/report';
-import { KIND_LABELS_HR, KIND_DOCUMENT_WIDE } from '../tools/typo-lint';
-import { SUBMISSION_LABELS_HR } from '../audits/submission-lint';
-import { GRAMMAR_KIND_LABELS } from '../audits/grammar-hr-labels';
 import { procedureStatus, submissionGateHtml } from './submission-gate-view';
 import { buildStandaloneReport } from './standalone-report';
 import { repairedReportLabel, showRepairedReport } from './repaired-report';
@@ -59,14 +56,11 @@ import '../preflight/preflight-panel.css';
 import './referral-share-section.css';
 
 export const resultParts = {
+  createLanguagePanels,
   mountMentorTasks,
   DEMO_VARIANTS, demoResult,
-  VERDICT_BADGE, existenceCellHtml, existenceEventProps, summarizeVerification, restoreVerificationFocus,
   buildSourceCheckHtml,
   buildTeaser, redactParagraphQuotes,
-  KIND_LABELS_HR, KIND_DOCUMENT_WIDE,
-  SUBMISSION_LABELS_HR,
-  GRAMMAR_KIND_LABELS,
   procedureStatus, submissionGateHtml,
   buildStandaloneReport,
   repairedReportLabel, showRepairedReport,

@@ -162,7 +162,7 @@ function bajtova(rel: string): number {
 // 328392 -> 331214: ocjena samo uz sluzbena pravila, nazivi s kvacicama, zanemareni nalazi i poruka o
 // azuriranju pravila, +2822 B.
 // Oznaka opce provjere u povijesti (logika u official-score.ts) i prazna faza popravka (repair-empty.ts).
-const BUDZET_APP = 329885;
+const BUDZET_APP = 311358;
 // UKUPNI BUDZET `src/ui` JE UKINUT 2026-09-09, odlukom vlasnika. Ovo je zapis zasto, jer bi bez
 // njega sljedeca sesija guard vratila.
 //

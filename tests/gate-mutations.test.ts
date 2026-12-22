@@ -13615,13 +13615,13 @@ describe('mutacije: T98 stvarno ozicenje UI funkcija', () => {
     expect(result.problems.some((p) => p.startsWith('(c)'))).toBe(true);
   });
   it('uklonjen stvarni prikaz analizatora gubi oznaku', async () => {
-    const before = 'cell.innerHTML=RP.existenceCellHtml(res,escapeHtml)';
+    const before = 'cell.innerHTML=existenceCellHtml(res,escapeHtml)';
     expect(analyzerSource()).toContain(before);
     const result = await retractionUiProblems(undefined, (s) => s.replace(before, "cell.innerHTML=''"));
     expect(result.problems.some((p) => p.startsWith('(a)'))).toBe(true);
   });
   it('uklonjen stvarni event payload gubi brojac', async () => {
-    const before = "trackEvent('references_existence_checked',RP.existenceEventProps(results))";
+    const before = "trackEvent('references_existence_checked',existenceEventProps(results))";
     expect(analyzerSource()).toContain(before);
     const result = await retractionUiProblems(undefined, (s) => s.replace(before, "trackEvent('references_existence_checked',{})"));
     expect(result.problems.some((p) => p.startsWith('(e)'))).toBe(true);
