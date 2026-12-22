@@ -140,6 +140,9 @@ describe('naslovnica, poglavlje ili nesigurno', () => {
   const CLAUSE = 'Diplomski rad predložen Geološkom odsjeku Prirodoslovno-matematičkog fakulteta Sveučilišta u Zagrebu radi stjecanja akademskog stupnja sveučilišni magistar geologije.';
   const [F, T, Z] = pagesOf('naslovnica').pages[0];
   const short = { text: 'Pojam prava je širok.' };
+  const LED = { text: 'Rad je izrađen pod vodstvom prof. dr. sc. Ive Uzorak.' };
+  const EN = H(`${TITLE} (EN)`);
+  const THESIS = { text: 'Thesis submitted to the department in partial fulfilment of the degree.' };
   // Zastavica `fixed`: naslov koji popravak mora poravnati lijevo. `doubt`: naslov rada je nesiguran, dakle rucna provjera.
   const cases: Array<[string, Para[][], Break, string, boolean]> = [
     ['recenica ispod naslova rada', [[F, T, { text: CLAUSE }, Z], CHAPTER], 'br', '1. UVOD', false],
@@ -167,6 +170,18 @@ describe('naslovnica, poglavlje ili nesigurno', () => {
     ['kratko prvo poglavlje iza naslovnice bez prijeloma', [[F, C(TITLE), C('Zagreb'), H('1. OKVIR'), short, H('2. RAZRADA'), ...text(6)]], 'none', '1. OKVIR', false],
     ['poglavlje s podnaslovom na prvoj stranici', [[F, C(TITLE), C('Zagreb'), H('1. OKVIR'), H('1.1. Pojam'), ...text(3)], [H('2. RAZRADA'), ...text(6)]], 'br', '1. OKVIR', false],
     ['poglavlje s tekstom na prvoj stranici', [[F, C(TITLE), C('Zagreb'), H('OKVIR RADA', true), ...text(4)], [H('RAZRADA', true), ...text(6)]], 'br', 'OKVIR RADA', false],
+    ...['Zagreb', 'rujan 2026.', 'Ana Primjer'].map((last): [string, Para[][], Break, string, boolean] => (
+      [`recenica iznad i ispod naslova, zadnji redak "${last}"`, [[F, { text: CLAUSE }, T, LED, C(last)], CHAPTER], 'br', '1. UVOD', true])),
+    ['tri recenice iznad i jedna ispod naslova', [[F, ...['Katedri za ustavno pravo', 'mentorici u rujnu', 'odboru za ocjenu'].map((x) => ({ text: `Rad je predan ${x}.` })), T, LED, C('Zagreb 2026')], CHAPTER], 'section', '1. UVOD', true],
+    ['naslov i podnaslov kao naslovi medju recenicama', [[F, { text: CLAUSE }, T, H(`${TITLE}: podnaslov`), LED, C('Zagreb')], [H('TEORIJSKI OKVIR'), ...text(6)]], 'before', 'TEORIJSKI OKVIR', true],
+    ['recenica iznad i ispod naslova bez retka ustanove', [[{ text: CLAUSE }, T, LED, C('Zagreb')], CHAPTER], 'br', '1. UVOD', true],
+    ['engleska stranica s ustanovom i recenicom', [[F, T, Z], [C('University of Zagreb'), EN, THESIS, C('Zagreb')], CHAPTER], 'br', '1. UVOD', true],
+    ['engleska stranica s recenicom, bez ustanove', [[F, T, Z], [EN, THESIS, C('Ana Primjer')], [H('TEORIJSKI OKVIR'), ...text(6)]], 'section', 'TEORIJSKI OKVIR', true],
+    ['engleska stranica s nepoznatom recenicom i autorom s naslovnice', [[F, T, C('Ana Primjer'), Z], [EN, { text: 'This work was written under the guidance of Iva Uzorak.' }, C('Ana Primjer')], CHAPTER], 'br', '1. UVOD', true],
+    ['kratko poglavlje spominje mentora i fakultet', [[F, T, Z], [H('TEORIJSKI OKVIR'), { text: 'Mentor i Pravni fakultet Sveučilišta u Zagrebu određuju okvir rada.' }], [H('REZULTATI'), ...text(6)]], 'br', 'TEORIJSKI OKVIR', false],
+    ['poglavlje s retkom ustanove i mentora na svojoj stranici', [[F, T, Z], [H('TEORIJSKI OKVIR'), ...text(2), { text: 'Pravni fakultet' }, { text: 'Mentor: uloga i odgovornost' }, ...text(3)], [H('REZULTATI'), ...text(6)]], 'br', 'TEORIJSKI OKVIR', false],
+    ['poglavlje iza naslovnice na istoj omedjenoj stranici', [[F, T, C('Zagreb'), { text: CLAUSE }, H('TEORIJSKI OKVIR'), ...text(6)], [H('REZULTATI'), ...text(6)]], 'br', 'TEORIJSKI OKVIR', true],
+    ['numerirani naslov, engleski naslov i recenica na istoj stranici', [[F, H(`1. ${TITLE}`), EN, THESIS, C('Ana Primjer')], CHAPTER], 'br', '1. UVOD', true],
     ['naslov bez naslovnice', [[H(TITLE), short, ...text(2), H('ANALIZA PRAKSE'), ...text(6)]], 'none', 'ANALIZA PRAKSE', true],
   ];
   it.each(cases)('%s', async (_name, pages, brk, chapter, doubt) => {
@@ -228,6 +243,8 @@ describe('istovjetnost granice u analizi i popravku', () => {
 const row = (index: number, rowText: string, extra: Partial<FrontParagraph> = {}): FrontParagraph => ({ index, text: rowText, headingLevel: null, ...extra });
 const h = { headingLevel: 1 };
 const NUMBERED = [row(1, 'Fakultet'), row(2, '1. SVJETSKI RAT', { headingLevel: 1 }), row(3, 'Zagreb', { pageEnd: true }), row(4, '1. UVOD', { headingLevel: 1 })];
+const LONG = Array(10).fill(BODY).join(' ');
+const BETWEEN = [row(1, 'Fakultet'), row(2, BODY), row(3, 'NASLOV', { headingLevel: 1 }), row(4, BODY, { pageEnd: true }), row(5, '1. UVOD', { headingLevel: 1 })];
 const COVER = [row(1, 'Fakultet'), row(2, 'NASLOV', h), row(3, 'Zagreb')];
 
 describe('pocetak rada', () => {
@@ -254,13 +271,19 @@ describe('pocetak rada', () => {
     ['pocetak stranice', 'if (p.pageStart && nonempty >= 2)', 'if (false)', [...COVER, row(4, 'OKVIR', { ...h, pageStart: true })]],
     ['kraj stranice', 'if (endsPage(p) && nonempty >= 2)', 'if (false)', [...COVER.slice(0, 2), row(3, 'Zagreb', { pageEnd: true }), row(4, 'OKVIR', h)]],
     ['automatska numeracija', 'p.numbered === true || ', '', [row(1, 'OKVIR', { ...h, numbered: true }), row(2, 'Kratko.'), row(3, 'Sažetak', h)]],
-    ['tekst iza naslova', 'prose < 0 ? -1 : firstChapter(prose, to, true)', '-1', [row(1, 'OKVIR', h), row(2, BODY), row(3, 'REZULTATI', h)]],
+    ['tekst iza naslova', 'prose < 0 ? -1 : firstChapter(prose, to, true, body)', '-1', [row(1, 'OKVIR', h), row(2, BODY), row(3, 'REZULTATI', h)]],
     ['prednji dijelovi', '&& !PRELIMINARY.test(sectionName(p.text))', '', [...COVER, row(4, 'ZAHVALA', { ...h, pageStart: true }), row(5, BODY), row(6, 'SAŽETAK', h)]],
     ['sazetak i sadrzaj', 'FRONT_SECTIONS.has(name) || ', '', [...COVER, row(4, 'Sadržaj'), row(5, 'OKVIR', h), row(6, '1. UVOD', h)]],
-    ['recenica medju elementima naslovnice', 'if (last < 0) start', 'if (page.some(isProse)) start', [row(1, 'Fakultet'), row(2, BODY), row(3, 'NASLOV', h), row(4, BODY), row(5, 'Zagreb, 2026.', { pageEnd: true }), row(6, '1. UVOD', h)]],
+    ['recenica medju elementima naslovnice', 'if (last < 0) start', 'if (page.some(isProse)) start', [row(1, 'Fakultet'), row(2, BODY), row(3, 'NASLOV', h), row(4, LONG), row(5, 'Zagreb, 2026.', { pageEnd: true }), row(6, '1. UVOD', h)]],
     ['prvi naslov iza naslovnice', 'if (heading >= 0) return', 'if (false) return', [...COVER, row(4, 'OKVIR', { ...h, pageStart: true }), row(5, 'Kratko.'), row(6, '1.1. Pojam', h)]],
     ['naslov bez teksta do kraja stranice', 'if (p.pageStart || endsPage(paragraphs[i - 1])) return false;', '', [...COVER, row(4, 'TITLE', { ...h, pageStart: true }), row(5, 'Ana Primjer', { pageEnd: true }), row(6, 'OKVIR', h), row(7, BODY)]],
-    ['druga naslovnica', 'const cover = bounded &&', 'const cover = false &&', [...COVER, row(4, 'NASLOV', { ...h, pageStart: true }), row(5, BODY), row(6, 'Zagreb, 2026.', { pageEnd: true }), row(7, 'OKVIR', h)]],
+    ['druga naslovnica', 'const cover = bounded &&', 'const cover = false &&', [...COVER, row(4, 'NASLOV', { ...h, pageStart: true }), row(5, LONG), row(6, 'Zagreb, 2026.', { pageEnd: true }), row(7, 'OKVIR', h)]],
+    ['tekst duzi od naslovnice', 'if (!body || prose', 'if (true || prose', BETWEEN],
+    ['broj recenica poglavlja', 'prose >= MAX_COVER_PROSE || words', 'words', [...BETWEEN.slice(0, 3), ...[4, 5, 6, 7].map((i) => row(i, 'Ovo je jedna kratka recenica.', { pageEnd: i === 7 })), row(8, '1. UVOD', h)]],
+    ['duljina recenica poglavlja', ' || words > MAX_COVER_WORDS', '', [...BETWEEN.slice(0, 3), row(4, LONG, { pageEnd: true }), row(5, '1. UVOD', h)]],
+    ['redak ustanove na sljedecoj stranici', 'bounded && (evidence.last >= 0 || ', 'bounded && (', [...COVER, row(4, 'TITLE', { ...h, pageStart: true }), row(5, 'University of Zagreb'), row(6, BODY, { pageEnd: true }), row(7, 'OKVIR', h)]],
+    ['izjava o predaji na engleskom', 'isSubmission(p.text) || ', '', [...COVER, row(4, 'TITLE', { ...h, pageStart: true }), row(5, 'Thesis submitted to the department for the degree.', { pageEnd: true }), row(6, 'OKVIR', h)]],
+    ['autor s prve stranice', 'coverLines.has(normalize(p.text))', 'false', [...COVER.slice(0, 2), row(3, 'Ana Primjer', { pageEnd: true }), row(4, 'TITLE', h), row(5, BODY), row(6, 'Ana Primjer', { pageEnd: true }), row(7, 'OKVIR', h)]],
     ['sadrzaj ispred naslovnice', 'ambiguous = after.last >= 0;', 'ambiguous = false;', [row(1, 'Pravni fakultet'), row(2, 'Sadržaj', h), row(3, 'NASLOV', h), row(4, 'Zagreb, 2026.', { pageEnd: true }), row(5, '1. UVOD', h)]],
     ['naslov rada nalik poglavlju', 'ambiguous = front.confident && after.placeYear >= 0', 'ambiguous = false', [row(1, 'Fakultet'), row(2, 'RATOVI', h), row(3, '1. SVJETSKI RAT', h), row(4, 'Zagreb, 2026.', { pageEnd: true }), row(5, '1. UVOD', h)]],
     ['numerirani naslov rada bez godine', 'ambiguous = isLoneTitle(', 'ambiguous = false && isLoneTitle(', NUMBERED],
@@ -270,11 +293,11 @@ describe('pocetak rada', () => {
     ['dublja razina', 'if (deeper && ', 'if (false && ', [row(1, 'Fakultet'), row(2, 'OKVIR', { ...h, numbered: true }), row(3, 'Pojam', { headingLevel: 2, numbered: true }), row(4, BODY)]],
     ['redak naslovnice bez prijeloma', 'return coverEvidence(paragraphs.slice(0, mark)).last >= 0 || coverEvidence(own).last >= 0;', 'return true;', [row(1, 'OKVIR', { ...h, numbered: true }), row(2, 'Kratko.'), row(3, 'ANALIZA', { ...h, numbered: true }), row(4, BODY)]],
     ['tekst poglavlja na prvoj stranici', 'prose.length >= MAX_COVER_PROSE || ', '', [row(1, '1. OKVIR', h), ...[2, 3, 4, 5].map((i) => row(i, 'Ovo je jedna kratka recenica.', { pageEnd: i === 5 })), row(6, 'OKVIR', h)]],
-    ['duljina recenica na prvoj stranici', '> MAX_COVER_WORDS', '> 9999', [row(1, '1. OKVIR', h), row(2, Array(10).fill(BODY).join(' '), { pageEnd: true }), row(3, 'OKVIR', h)]],
+    ['duljina recenica na prvoj stranici', '0) > MAX_COVER_WORDS', '0) > 9999', [row(1, '1. OKVIR', h), row(2, LONG, { pageEnd: true }), row(3, 'OKVIR', h)]],
     ['sazetak ispred naslova rada', 'if (!ambiguous && !titled && before.last < 0)', 'if (false)', [row(1, 'Sažetak', h), row(2, 'Kratko.'), row(3, 'NASLOV', h), row(4, BODY), row(5, '1. UVOD', h)]],
     ['sazetak iza naslova rada', 'if (!ambiguous && !titled && before.last < 0)', 'if (!ambiguous)', [row(1, 'NASLOV', h), row(2, 'Sažetak', h), row(3, BODY), row(4, 'OKVIR', h), row(5, BODY)]],
     ['poglavlje iza nesigurnog naslova na istoj stranici', 'else if (end < firstPageEnd)', 'else if (false)', [row(1, 'Fakultet'), row(2, '1. SVJETSKI RAT', h), row(3, 'Zagreb'), row(4, 'OKVIR', h), row(5, BODY)]],
-    ['abstract na stranici ispred naslovnice', "startKind(p) !== 'section' && hasText(i, own)", 'hasText(i, own)', [row(1, 'Sažetak', h), row(2, BODY, { pageEnd: true }), row(3, 'Abstract', h), row(4, BODY, { pageEnd: true }), ...COVER.map((p) => ({ ...p, index: p.index + 4 })), row(8, '1. UVOD', { ...h, pageStart: true })]],
+    ['abstract na stranici ispred naslovnice', "startKind(p) !== 'section' && hasText(", 'hasText(', [row(1, 'Sažetak', h), row(2, BODY, { pageEnd: true }), row(3, 'Abstract', h), row(4, BODY, { pageEnd: true }), ...COVER.map((p) => ({ ...p, index: p.index + 4 })), row(8, '1. UVOD', { ...h, pageStart: true })]],
   ])('MUTANT: %s', async (_name, from, to, paragraphs) => {
     const mutated = await withMutants([{ relative: 'src/shared/cover-section.ts', mutate: (s) => once(s, from, to) }], (mod) => [...mod.coverParagraphIndices(paragraphs)]);
     expect(mutated).not.toEqual([...coverParagraphIndices(paragraphs)]);
