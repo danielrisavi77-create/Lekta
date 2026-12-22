@@ -37,6 +37,9 @@
     "sort": "alphabetical"
   },
   "noAuthor": {
+    "types": [
+      "knjiga"
+    ],
     "titleEnd": ".",
     "provenance": {
       "kind": "worked-example",

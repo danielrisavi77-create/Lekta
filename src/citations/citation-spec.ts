@@ -13,7 +13,7 @@
  * ISKLJUCIVO verified/ (gate u generatoru + tests/citation-specs.test.ts).
  */
 import {
-  parseAuthors, tidy, doiUrl, initials, fieldName, unprintedNote, FIELD_NAMES,
+  parseAuthors, tidy, doiUrl, initials, fieldName, lawYear, unprintedNote, FIELD_NAMES,
   type CitationInput, type CitationResult, type SourceType, type ParsedAuthor,
 } from '../tools/citation';
 import { hasWorkKind, renderSpecTemplate, titleInsteadOfAuthor, withWorkKind } from './spec-render';
@@ -99,11 +99,13 @@ export interface CitationSpec {
    *  Pin ne nosi vlastite predloske; renderira obiteljski motor, spec dodaje provenijenciju. */
   evidence?: SpecProvenance | null;
   /** Izvor bez autora, SAMO kad ga sluzbena uputa izricito propisuje; inace naslov preuzima mjesto
-   *  autora (spec-render.ts). `text` zamjenjuje autora u popisu za navedene vrste ("Anonymous"),
-   *  `inText` u tekstu, a `titleEnd` je znak izmedju naslova i godine kad naslov stoji prvi. */
+   *  autora (spec-render.ts). `types` su vrste izvora na koje se uputa odnosi i vrijede za sve tri
+   *  zamjene: `text` stoji umjesto autora u popisu ("Anonymous"), `inText` u tekstu, a `titleEnd` je
+   *  znak izmedju naslova i godine. `forms` je poseban predlozak kad uputa mijenja cijeli oblik. */
   noAuthor?: {
     text?: string;
     types?: SourceType[];
+    forms?: Partial<Record<SourceType, { template: string; provenance: SpecProvenance }>>;
     inText?: string;
     titleEnd?: string;
     provenance: SpecProvenance;
@@ -234,9 +236,13 @@ export function validateCitationSpec(spec: unknown): string[] {
       }
     }
   }
-  if (s.noAuthor && !s.noAuthor.provenance?.quoteRaw) errs.push('noAuthor bez provenance.quoteRaw');
-  if (s.noAuthor && s.status === 'verified' && s.noAuthor.provenance?.sourcePage == null) {
-    errs.push('noAuthor: verified spec s sourcePage=null');
+  if (s.noAuthor) {
+    const { text, inText, titleEnd, types, forms, provenance } = s.noAuthor;
+    if ((text || inText || titleEnd) && !types?.length) errs.push('noAuthor bez popisa vrsta izvora (types)');
+    for (const p of [provenance, ...Object.values(forms ?? {}).map((f) => f.provenance)]) {
+      if (!p?.quoteRaw) errs.push('noAuthor bez provenance.quoteRaw');
+      if (s.status === 'verified' && p?.sourcePage == null) errs.push('noAuthor: verified spec s sourcePage=null');
+    }
   }
   if (JSON.stringify([s.authorFormat, s.inText?.template, (s.sourceTypes ?? []).map((t) => [t.template, t.example])] )
     .includes('\uFFFD')) errs.push('oblik ili primjer sadrzi osteceni znak U+FFFD');
@@ -276,7 +282,8 @@ const RECOMMENDED_FALLBACK: Record<SourceType, string[]> = {
 export function specFields(spec: CitationSpec, type: SourceType): Array<keyof CitationInput> {
   const st = spec.sourceTypes.find((t) => t.type === type);
   if (!st) return [];
-  const required = st.template.replace(/\[\[.*?\]\]/g, '');
+  // Oblik za izvor bez autora moze traziti svoje polje (vevu clanak: nakladnik).
+  const required = `${st.template} ${spec.noAuthor?.forms?.[type]?.template ?? ''}`.replace(/\[\[.*?\]\]/g, '');
   const keys = [...required.matchAll(/\{(\w+)\}/g)].map((m) => m[1]);
   // Kod zavrsnog rada container nosi vrstu rada; za nju postoji vlastito polje.
   return [...new Set(keys)].filter((k) => k in FIELD_NAMES && !(type === 'zavrsni' && k === 'container')) as Array<keyof CitationInput>;
@@ -301,18 +308,24 @@ export function formatFromSpec(spec: CitationSpec, inp: CitationInput): Citation
   values.doiUrl = doiUrl(inp.doi);
   values.link = values.doiUrl || values.url;
 
-  let template = withWorkKind(st.template, kind);
+  const form = list.length ? undefined : spec.noAuthor?.forms?.[st.type];
+  let template = withWorkKind(form?.template ?? st.template, kind);
+  let sortAs: string | undefined;
   const notes: string[] = [];
   if (!list.length && values.title) {
-    const rule = spec.noAuthor;
-    const substitute = rule?.text && (!rule.types || rule.types.includes(st.type)) ? rule.text : '';
+    const rule = spec.noAuthor?.types?.includes(st.type) ? spec.noAuthor : undefined;
+    const substitute = rule?.text ?? '';
     if (substitute) values.authors = substitute;
-    else template = titleInsteadOfAuthor(template, rule?.titleEnd);
+    else if (!form) template = titleInsteadOfAuthor(template, rule?.titleEnd);
+    // Popis se slaze po onome sto stvarno stoji na pocetku zapisa.
+    const lead = form?.template.match(/\{(\w+)\}/)?.[1];
+    sortAs = substitute || (lead ? values[lead] : '') || undefined;
     values.authorsShort = rule?.inText || substitute || values.title;
     if (st.template.includes('{authors}')) {
       notes.push(substitute
         ? `Autor nije upisan, pa prema uputi fakulteta stoji „${substitute}”.`
-        : 'Autor nije upisan, pa je naslov na njegovom mjestu.');
+        : form ? 'Autor nije upisan, pa je primijenjen oblik iz upute fakulteta za izvor bez autora.'
+          : 'Autor nije upisan, pa je naslov na njegovom mjestu.');
     }
   }
 
@@ -340,8 +353,9 @@ export function formatFromSpec(spec: CitationSpec, inp: CitationInput): Citation
   if (used.has('doiUrl') || used.has('link')) used.add('doi');
   if (used.has('link')) used.add('url');
   if (printsKind) used.add('workKind');
+  if (inp.type === 'propis' && !lawYear(inp)) used.add('year'); // godina je vec u broju glasila
   notes.push(...unprintedNote(Object.keys(FIELD_NAMES).filter((k) =>
     !used.has(k) && String((inp as unknown as Record<string, unknown>)[k] ?? '').trim() !== '')));
 
-  return { citation, inText, missing, notes };
+  return { citation, inText, missing, notes, ...(sortAs ? { sortAs } : {}) };
 }

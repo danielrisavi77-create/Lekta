@@ -168,3 +168,80 @@ describe('godina u opcim stilovima bez nje', () => {
     }
   });
 });
+
+describe('neovisni pregled PR-a 531', () => {
+  const bib = (author: string) => parseReferenceFile(`@book{a, author = {${author}}, title = {T}, year = {2020}}`)[0];
+  const ris = (author: string) => parseReferenceFile(`TY  - BOOK\nAU  - ${author}\nTI  - T\nER  - `)[0];
+
+  it('dvostruke zagrade oko popisa osoba nisu ustanova', () => {
+    expect(parseAuthors(bib('{Horvat, Ivan and Anić, Ana}').fields.authors)).toEqual([{ last: 'Horvat', first: 'Ivan' }, { last: 'Anić', first: 'Ana' }]);
+    for (const org of ['Državni zavod za statistiku', 'Health and Safety Executive', 'Food and Agriculture Organization', 'Health, Safety and Environment Agency']) {
+      expect(parseAuthors(bib(`{${org}}`).fields.authors), org).toEqual([{ last: org, first: '' }]);
+      expect(bib(`{${org}}`).check, org).toEqual([]);
+    }
+    expect(bib('{Horvat, Ivan}').check).toEqual(['Horvat, Ivan']);
+  });
+
+  it('RIS ime bez zareza nije tiho ustanova', () => {
+    expect(parseAuthors(ris('Ivan Horvat').fields.authors)).toEqual([{ last: 'Horvat', first: 'Ivan' }]);
+    expect(parseAuthors(ris('Horvat I').fields.authors)).toEqual([{ last: 'Horvat', first: 'I.' }]);
+    expect([ris('Ivan Horvat').check, ris('Horvat I').check]).toEqual([['Ivan Horvat'], ['Horvat I']]);
+    expect(ris('World Health Organization').check).toEqual(['World Health Organization']);
+    expect(ris('Horvat, Ivan').check).toEqual([]);
+    expect(ris('Državni zavod za statistiku')).toMatchObject({ fields: { authors: 'Državni zavod za statistiku' }, check: [] });
+  });
+
+  it('popis se slaze po ispisanoj zamjeni za autora', () => {
+    const inputs = [{ title: 'Zebra', year: '2001' }, { title: 'Auti', year: '2020' }, { title: 'Bor', year: '2020' }, { authors: 'Babić, Ana', title: 'M', year: '2020' }, { authors: 'Abić, Ana', title: 'N', year: '2020' }];
+    const order = inputs.map((x) => ({ ...x, sortAs: cite('pbf', { type: 'mrezni', url: 'https://a.hr', ...x }).sortAs })).sort(compareReferences).map((x) => x.title);
+    expect(order).toEqual(['N', 'Zebra', 'Auti', 'Bor', 'M']);
+  });
+
+  it('pravilo bez autora vrijedi samo za vrste koje izvor navodi', () => {
+    const base = { title: 'Naslov', year: '2020', container: 'Vjesnik', publisher: 'Naklada', place: 'Zagreb', url: 'https://a.hr', accessed: '1. 2. 2026.' };
+    expect(cite('vevu', { type: 'knjiga', ...base, editor: 'Horvat Ana' }).citation).toBe('Naslov. (2020) urednik: Horvat Ana. Zagreb: Naklada.');
+    expect(cite('vevu', { type: 'knjiga', ...base }).citation).toBe('Naslov. (2020) Zagreb: Naklada.');
+    expect(cite('vevu', { type: 'clanak', ...base, pages: '3-4' }).citation).toBe('Vjesnik (2020) Naslov. Naklada, str. 3-4.');
+    expect(cite('vevu', { type: 'clanak', ...base }).sortAs).toBe('Vjesnik');
+    expect(cite('vevu', { type: 'mrezni', ...base }).citation).toBe('Naslov (2020). Dostupno na: https://a.hr [1. 2. 2026.]');
+    expect(cite('vevu', { type: 'mrezni', ...base, year: '' }).citation).toBe('Naslov. Dostupno na: https://a.hr [1. 2. 2026.]');
+    expect(cite('unin-apa7', { type: 'mrezni', ...base }).citation).toMatch(/^Naslov \(2020\)/);
+    expect(cite('rgnf', { type: 'propis', title: 'Zakon', container: 'Narodne novine', issue: '1/20' }).inText).not.toContain('anon');
+  });
+
+  it('datum pristupa ispred poveznice ne kvari naslov', () => {
+    expect(parseForReview('WHO (2020). Report. Retrieved March 3, 2021, from https://who.int/a'))
+      .toMatchObject({ fields: { title: 'Report', accessed: 'March 3, 2021', url: 'https://who.int/a' }, unparsed: [] });
+  });
+
+  it('vrsta rada stoji samo u svom polju', () => {
+    for (const raw of [
+      'Ivić, I. (2018). Naslov rada (diplomski rad). Zagreb: Fakultet političkih znanosti.',
+      'Ivić, I. (2018). Naslov rada. Diplomski rad. Zagreb: Fakultet političkih znanosti.',
+      'Ivić, I. (2018). Naslov rada. Zagreb: Fakultet političkih znanosti, diplomski rad.',
+      'Ivić I. Naslov rada [diplomski rad]. Zagreb: Fakultet političkih znanosti; 2018.',
+    ]) {
+      const p = parseForReview(raw);
+      expect(p.type, raw).toBe('zavrsni');
+      expect(p.fields.workKind, raw).toBe('diplomski rad');
+      expect([p.fields.title, p.fields.institution, p.fields.place, p.fields.publisher].join('|'), raw).not.toMatch(/diplomski/i);
+      expect(p.fields.institution, raw).toContain('Fakultet političkih znanosti');
+      expect(cite('vhzk', { type: 'zavrsni', ...p.fields }).citation.match(/diplomski rad/gi), raw).toHaveLength(1);
+    }
+  });
+
+  it('poruka o neispisanom polju je tocna', () => {
+    const law: CitationInput = { type: 'propis', title: 'Zakon o radu', container: 'Narodne novine', issue: '93/14', year: '2014' };
+    expect(cite('vhzk', law).notes.join()).not.toContain('godina');
+    expect(cite('vhzk', { ...law, year: '2015' }).notes.join()).toContain('godina');
+    const thesis = { type: 'zavrsni', authors: 'Ivić, Ivan', title: 'N', year: '2020', institution: 'Sveučilište u Splitu', place: 'Split' } as const;
+    expect(formatCitation(thesis, 'autor-godina').notes.join()).toContain('mjesto');
+    expect(formatCitation({ ...thesis, place: '', workKind: 'završni rad' }, 'autor-godina').notes).toEqual([]);
+  });
+
+  it('patoloski unos ne blokira stranicu', () => {
+    const start = performance.now();
+    parseForReview('Zakon ' + '(a, '.repeat(20_000));
+    expect(performance.now() - start).toBeLessThan(10_000);
+  }, 120_000);
+});

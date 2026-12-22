@@ -37,6 +37,13 @@
     "sort": "alphabetical"
   },
   "noAuthor": {
+    "types": [
+      "knjiga",
+      "poglavlje",
+      "clanak",
+      "mrezni",
+      "zavrsni"
+    ],
     "inText": "anon.",
     "provenance": {
       "kind": "rule-text",

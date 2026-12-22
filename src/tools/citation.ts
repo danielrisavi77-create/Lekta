@@ -232,7 +232,7 @@ function unpublished(inp: CitationInput): string {
 }
 
 /** Godina propisa stoji vec u broju glasila ("93/14", "150/2011"); ne ponavlja se. */
-function lawYear(inp: CitationInput): string {
+export function lawYear(inp: CitationInput): string {
   const year = (inp.year || '').trim();
   const issue = inp.issue || '';
   return year && ![...issue.matchAll(/\/\s*(\d{2,4})(?!\d)/g)].some((m) => year.endsWith(m[1])) ? year : '';
@@ -783,6 +783,8 @@ export interface CitationResult {
   missing: string[];
   /** Sto korisnik mora znati o ispisu: nema autora, ili upisani podatak koji stil ne ispisuje. */
   notes: string[];
+  /** Pocetak zapisa u popisu kad autora nema, a uputa propisuje sto stoji umjesto njega. */
+  sortAs?: string;
 }
 
 /** Strukturne rijeci in-text oblika po stilu. Vjerni stilovi (apa/harvard/chicago) koriste
@@ -911,34 +913,32 @@ export function unprintedNote(keys: string[]): string[] {
   return keys.length ? [`Ovaj stil ne ispisuje: ${keys.map(fieldName).join(', ')}.`] : [];
 }
 
-/** Upisana polja kojih nema u gotovom citatu (opci stilovi nemaju predlozak koji bi to rekao). */
-function unprintedFields(inp: CitationInput, citation: string): string[] {
-  const text = tidy(citation).toLowerCase();
-  const seen = (value: string) => text.includes(tidy(value).replace(/[.,]+$/, '').toLowerCase());
+function renderGeneric(inp: CitationInput, style: CitationStyle): string {
+  switch (style) {
+    case 'fusnota': return closeCitation(formatFusnota(inp));
+    case 'ieee': return closeCitation(formatIeee(inp));
+    case 'vancouver': return closeCitation(formatVancouver(inp));
+    case 'apa': return closeCitation(formatApa(inp));
+    case 'harvard': return closeCitation(formatHarvard(inp));
+    case 'chicago-author-date': return closeCitation(formatChicagoAuthorDate(inp));
+    default: return closeCitation(formatAutorGodina(inp));
+  }
+}
+
+/** Upisana polja koja stil ne koristi. Opci stilovi nemaju predlozak koji bi to rekao, a usporedba po
+ *  tekstu vara ("Split" je i u "Sveučilište u Splitu"): polje je ispisano ako njegova promjena mijenja
+ *  citat. */
+function unprintedFields(inp: CitationInput, style: CitationStyle, citation: string): string[] {
   return (Object.keys(FIELD_NAMES) as Array<keyof CitationInput>).filter((key) => {
-    const value = String(inp[key] ?? '').trim();
-    if (!value || key === 'authors' || key === 'title') return false;
-    if (key === 'doi') return !seen(doiUrl(value));
-    if (key === 'url') return !seen(value) && !(inp.doi && seen(doiUrl(inp.doi)));
-    if (key === 'pages') return !seen(value.split(/\s*[-–]/)[0]);
-    if (key === 'editor') return !seen(value.split(';')[0]);
+    if (!String(inp[key] ?? '').trim() || key === 'authors' || key === 'title') return false;
     if (key === 'year' && inp.type === 'propis' && !lawYear(inp)) return false;
-    return !seen(value);
+    if (key === 'url' && inp.doi && citation.includes(doiUrl(inp.doi))) return false; // DOI je poveznica
+    return renderGeneric({ ...inp, [key]: '\uE000' }, style) === citation;
   });
 }
 
 export function formatCitation(inp: CitationInput, style: CitationStyle): CitationResult {
-  let citation: string;
-  switch (style) {
-    case 'fusnota': citation = formatFusnota(inp); break;
-    case 'ieee': citation = formatIeee(inp); break;
-    case 'vancouver': citation = formatVancouver(inp); break;
-    case 'apa': citation = formatApa(inp); break;
-    case 'harvard': citation = formatHarvard(inp); break;
-    case 'chicago-author-date': citation = formatChicagoAuthorDate(inp); break;
-    default: citation = formatAutorGodina(inp);
-  }
-  citation = closeCitation(citation);
+  const citation = renderGeneric(inp, style);
   // Autor-datum stilovi imaju in-text (veznik/oznake po stilu). Fusnota i numericki koriste
   // broj biljeske/[n] pa je in-text prazan.
   const cfg = IN_TEXT[style];
@@ -949,7 +949,7 @@ export function formatCitation(inp: CitationInput, style: CitationStyle): Citati
     .map(fieldName);
   const englishKind = style === 'harvard' || style === 'chicago-author-date'; // "Thesis" za svaku vrstu
   if (inp.type === 'zavrsni' && !englishKind && !inp.workKind?.trim()) missing.push(fieldName('workKind'));
-  const notes = unprintedNote(unprintedFields(inp, citation));
+  const notes = unprintedNote(unprintedFields(inp, style, citation));
   if (!list.length && inp.title?.trim() && inp.type !== 'propis') {
     notes.unshift('Autor nije upisan, pa je naslov na njegovom mjestu.');
   }

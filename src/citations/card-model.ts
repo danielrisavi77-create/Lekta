@@ -29,11 +29,13 @@ export function resultHint(result: CitationResult): { text: string; complete: bo
 
 const hr = new Intl.Collator('hr', { numeric: true });
 
-/** Abecedni red literature: prezime, ime (redom po autorima), godina od starije, pa naslov. */
-export function compareReferences(a: Partial<CitationInput>, b: Partial<CitationInput>): number {
-  const people = (inp: Partial<CitationInput>) => {
+type SortItem = Partial<CitationInput> & Pick<CitationResult, 'sortAs'>;
+
+/** Abecedni red literature: prezime (ili ono sto je ispisano umjesto autora), ime (redom po autorima), godina od starije, pa naslov. */
+export function compareReferences(a: SortItem, b: SortItem): number {
+  const people = (inp: SortItem) => {
     const list = parseAuthors(inp.authors);
-    return (list.length ? list.flatMap((p) => [p.last, p.first]) : [inp.title ?? '', '']).map((x) => x.toLocaleLowerCase('hr-HR'));
+    return (list.length ? list.flatMap((p) => [p.last, p.first]) : [inp.sortAs ?? inp.title ?? '', '']).map((x) => x.toLocaleLowerCase('hr-HR'));
   };
   const left = people(a);
   const right = people(b);

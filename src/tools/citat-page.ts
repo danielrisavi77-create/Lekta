@@ -280,6 +280,13 @@ function updateBulkTabCount(): void {
   tab.textContent = n ? `${_tabBulkBase} (${n})` : _tabBulkBase;
 }
 
+function addCardWarning(card: HTMLElement, text: string): void {
+  const line = document.createElement('p');
+  line.className = 'bulk-card-rest out-hint warn';
+  line.textContent = text;
+  card.appendChild(line);
+}
+
 function parseBulk() {
   const refs = splitReferences($('#bulk-input').value);
   const box = $('#bulk-entries');
@@ -317,10 +324,7 @@ function parseBulk() {
     Object.keys(p.fields).forEach((k) => { values[k] = (p.fields as any)[k]; });
     renderBulkCard(fields, values);
     if (p.unparsed.length) {
-      const rest = document.createElement('p');
-      rest.className = 'bulk-card-rest out-hint warn';
-      rest.textContent = `Nije raspoređeno: ${p.unparsed.join(' · ')}. Ako pripada citatu, upiši u odgovarajuće polje.`;
-      card.appendChild(rest);
+      addCardWarning(card, `Nije raspoređeno: ${p.unparsed.join(' · ')}. Ako pripada citatu, upiši u odgovarajuće polje.`);
     }
   });
   reattachManualCards(box, kept, refs.length);
@@ -383,6 +387,7 @@ async function importReferencesFromFile(file: File): Promise<void> {
     const values: any = { type: ref.type };
     Object.keys(ref.fields).forEach((k) => { values[k] = (ref.fields as any)[k]; });
     renderBulkCard(fields, values);
+    if (ref.check.length) addCardWarning(card, `Provjeri autora: ${ref.check.map((n) => `„${n}”`).join(', ')}. Iz datoteke nije jasno je li osoba ili ustanova.`);
   });
   reattachManualCards(box, kept, refs.length);
   updateBulkTabCount();
@@ -455,7 +460,7 @@ function generateBulk() {
   $('#bulk-entries').querySelectorAll('.bulk-card-fields').forEach((card: any, i: number) => {
     const inp = readBulkCard(card);
     const res = formatWithCurrent(inp);
-    if (res.citation) items.push({ inp, text: res.citation });
+    if (res.citation) items.push({ inp: { ...inp, sortAs: res.sortAs }, text: res.citation });
     if (res.notes.length) warnings.push(`Referenca ${i + 1}: ${res.notes.join(' ')}`);
   });
   // Redoslijed literature: abecedno, osim ako verificirani fakultetski spec propisuje pojavljivanje.

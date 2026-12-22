@@ -79,4 +79,18 @@ describe('citat.html: polja i podaci', () => {
     const lines = $('#bulk-result').value.split('\n');
     expect(lines.map((l: string) => l.slice(0, 7))).toEqual(['Anić, A', 'Anić, Z', 'Zakon o']);
   });
+
+  it('uvoz trazi provjeru autora za kojeg se ne zna je li osoba, a popis ide po zamjeni za autora', async () => {
+    set('#f-faculty', 'pbf', 'change');
+    $('#bulk-entries').innerHTML = ''; $('#bulk-input').value = '';
+    const ris = ['AU  - Horvat I\nTI  - Prvi', 'AU  - Babić, Ana\nTI  - Drugi', 'TI  - Zebra'].map((x) => `TY  - ELEC\n${x}\nPY  - 2020\nUR  - https://a.hr\nER  - \n`).join('');
+    Object.defineProperty($('#bulk-import'), 'files', { value: [new File([ris], 'a.ris')], configurable: true });
+    $('#bulk-import').dispatchEvent(new Event('change'));
+    await vi.waitFor(() => expect(document.querySelectorAll('#bulk-entries .bulk-card')).toHaveLength(3));
+    expect([...document.querySelectorAll('.bulk-card-rest')].map((e) => e.textContent)).toEqual([expect.stringContaining('Provjeri autora: „Horvat I”')]);
+    // happy-dom ne postuje atribut selected na <option>; preglednik ovdje vec ima 'mrezni'.
+    document.querySelectorAll('#bulk-entries .card-type').forEach((el: any) => { el.value = 'mrezni'; });
+    $('#bulk-generate').click();
+    expect($('#bulk-result').value.split('\n').map((l: string) => l.slice(0, 5))).toEqual(['Anony', 'Babić', 'Horva']);
+  });
 });

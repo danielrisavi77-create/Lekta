@@ -35,7 +35,7 @@ const REGISTRY_PATH = path.join(ROOT, 'data/sources/source-registry.json');
 // Verificirani per-fakultet citatni specovi (data/tools/citation-specs/README tok):
 // build cita ISKLJUCIVO verified/; drafts/ nikad ne izlazi u dist.
 const SPECS_VERIFIED_DIR = path.join(ROOT, 'data/tools/citation-specs/verified');
-const OUT_DIR = path.join(ROOT, 'dist/alati');
+const OUT_DIR = process.env.LEKTA_ALATI_OUT || path.join(ROOT, 'dist/alati'); // test pise u privremenu mapu
 const CITATI_OUT_DIR = path.join(OUT_DIR, 'citati');
 
 // SITE_ORIGIN dolazi iz scripts/site-origin.mjs (jedan izvor, fallback lekta.hr od T49).
@@ -348,7 +348,7 @@ const TOOL_JS = String.raw`
     el('bulk-entries').querySelectorAll('.bulk-card-fields').forEach(function (card, i) {
       var inp = readCard(card);
       var res = formatWithCurrent(inp);
-      if (res.citation) items.push({ inp: inp, text: res.citation });
+      if (res.citation) items.push({ inp: Object.assign({}, inp, { sortAs: res.sortAs }), text: res.citation });
       if (res.notes.length) warnings.push('Referenca ' + (i + 1) + ': ' + res.notes.join(' '));
     });
     // Redoslijed literature: abecedno osim ako verificirani spec propisuje redoslijed pojavljivanja.
@@ -611,6 +611,7 @@ function loadVerifiedSpecs(engine) {
 }
 
 // Klijentu treba samo render-podskup speca (bez provenijencije/examples), stranica ostaje lagana.
+// Novo polje koje renderer cita mora i ovamo: tests/generate-citation-tools-spec.test.ts.
 function clientSpec(spec) {
   if (spec.outcome === 'style-pin') {
     // pin: obiteljski motor + provenijencija; ne nosi (i ne mora imati) vlastite predloske
@@ -634,6 +635,12 @@ function clientSpec(spec) {
       authorsShort: spec.inText.authorsShort,
     },
     bibliography: spec.bibliography,
+    accessDate: spec.accessDate,
+    noAuthor: spec.noAuthor && {
+      text: spec.noAuthor.text, types: spec.noAuthor.types, inText: spec.noAuthor.inText, titleEnd: spec.noAuthor.titleEnd,
+      forms: spec.noAuthor.forms && Object.fromEntries(
+        Object.entries(spec.noAuthor.forms).map(([type, form]) => [type, { template: form.template }])),
+    },
     sourceTypes: (spec.sourceTypes ?? []).map((t) => ({
       type: t.type, template: t.template, requiredFields: t.requiredFields,
     })),

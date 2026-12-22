@@ -16,8 +16,13 @@ export interface ReviewReference extends ParsedReference {
 
 const DATE = String.raw`(?:\d{1,2}\.\s*(?:\d{1,2}\.|\p{L}+\.?)\s*(?:19|20)\d{2}\.?(?:\s*(?:godine|god\.|g\.))?|(?:19|20)\d{2}-\d{2}-\d{2}|\p{L}+ \d{1,2}, (?:19|20)\d{2}|\d{1,2} \p{L}+ (?:19|20)\d{2})`;
 const ACCESS_RE = new RegExp(
-  String.raw`[(\[]?\s*(?:datum\s+pristupa|pristupljeno|pristup|zadnji\s+pristup|posjećeno|preuzeto|citirano|accessed(?:\s+on)?|retrieved(?:\s+on)?|cited)\s*:?\s*(?:dana\s+)?(${DATE})\s*[)\]]?`, 'iu');
-const GAZETTE_RE = /^(.+?)[.,(]*\s*(?:narodne novine|\bnn\b)\.?\s*[:,]?\s*(?:br(?:oj|\.)?\s*)?(\d+\/\d+(?:\s*(?:,|;|\bi\b)\s*(?:br\.\s*)?\d+\/\d+)*)/i;
+  String.raw`[(\[]?\s*(?:datum\s+pristupa|pristupljeno|pristup|zadnji\s+pristup|posjećeno|preuzeto|citirano|accessed(?:\s+on)?|retrieved(?:\s+on)?|cited)\s*:?\s*(?:dana\s+)?(${DATE})\s*(?:,?\s*(?:from|sa?)\s*:?\s*(?=https?:|www\.|$))?[)\]]?`, 'iu');
+const GAZETTE_RE = /^(.+?)[.,(]{0,3}\s?(?:narodne novine|\bnn\b)\.?\s*[:,]?\s*(?:br(?:oj|\.)?\s*)?(\d+\/\d+(?:\s*(?:,|;|\bi\b)\s*(?:br\.\s*)?\d+\/\d+)*)/i;
+
+const KIND = String.raw`(?:neobjavljen\p{L}*\s+)?(?:(?:zavr[sš]ni|diplomski|specijalisti[cč]ki|magistarski|doktorski)\s+rad|doktorska\s+disertacija)`;
+const KIND_ANYWHERE = new RegExp(String.raw`[(\[]?(?<!\p{L})${KIND}(?!\p{L})[)\]]?`, 'giu');
+// U naslovu samo kao dodatak na kraju: "Kako napisati diplomski rad" je naslov, ne oznaka.
+const KIND_AT_TITLE_END = new RegExp(String.raw`(?:\s*[(\[]\s*${KIND}\s*[)\]]|[.,;:]\s*${KIND})\s*$`, 'iu');
 
 // Rijeci koje samo povezuju dijelove reference; same po sebi ne nose podatak.
 const GLUE = new Set((
@@ -74,6 +79,12 @@ export function parseForReview(raw: string, style: BulkStyle = 'auto'): ReviewRe
     const low = rest.toLowerCase().replace('zavrsni', 'završni').replace('specijalisticki', 'specijalistički');
     const kind = WORK_KINDS.find((k) => low.includes(k));
     if (kind) fields.workKind = kind;
+    // Vrsta rada ima svoje polje; ostavljena i u ustanovi ili naslovu ispisala bi se dvaput.
+    for (const key of ['institution', 'publisher', 'place', 'container'] as const) {
+      const value = (fields[key] ?? '').replace(KIND_ANYWHERE, ' ').replace(/\s+([.,;:])/g, '$1').replace(/^[\s.,;:]+|[\s.,;:]+$/g, '').replace(/([.,;:])(?:\s*[.,;:])+/g, '$1').replace(/\s+/g, ' ');
+      if (value) fields[key] = value; else delete fields[key];
+    }
+    if (fields.title) fields.title = fields.title.replace(KIND_AT_TITLE_END, '').trim() || fields.title;
   }
   const body = rest.replace(/^\s*(?:\[\d+\]|\(\d+\)|\d+[.)])\s*/, '');
   return { ...parsed, fields, unparsed: leftovers(body.replace(/zavrsni/gi, 'završni'), fields) };

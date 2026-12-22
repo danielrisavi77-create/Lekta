@@ -29,7 +29,7 @@ const LABEL_BEFORE: Record<string, string> = {
   url: '(?:dostupno(?: na(?: adresi)?)?:|raspoloživo na:|url:|online:|preuzeto s|sa|u:)',
   accessed: '(?:pristupljeno:?|pristup:|citirano|datum pristupa:|pribavljeno|postavljeno)',
   doi: 'doi:',
-  editor: '(?:ur|ed)\\.',
+  editor: '(?:(?:ur|ed)\\.|urednik:)',
 };
 
 const RULES: Array<[RegExp, string]> = [

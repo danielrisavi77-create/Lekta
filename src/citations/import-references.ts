@@ -17,6 +17,8 @@ export interface ImportedRef {
   type: SourceType;
   /** Format iz kojeg je izvučeno ('bibtex' | 'ris' | 'csl'), za dijagnostiku/UI. */
   source: 'bibtex' | 'ris' | 'csl';
+  /** Autori za koje iz zapisa nije jasno jesu li osoba ili ustanova; korisnik ih mora provjeriti. */
+  check: string[];
 }
 
 export type ImportFormat = 'bibtex' | 'ris' | 'csl' | 'auto';
@@ -208,7 +210,7 @@ function mapCsl(item: any): ImportedRef {
       .map((part) => (/^\d+$/.test(part) ? String(Number(part)) : part));
     if (parts.length) fields.accessed = parts.reverse().join('. ') + '.';
   }
-  return { fields, type, source: 'csl' };
+  return { fields, type, source: 'csl', check: [] };
 }
 
 function parseCsl(text: string): ImportedRef[] {
@@ -231,9 +233,31 @@ function readBraced(s: string, open: number): [string, number] {
   return [s.slice(open + 1), s.length];
 }
 
+// Rijeci po kojima se strani naziv tijela razlikuje od osobe; koristi ih samo uvoz, ne analiza.
+const FOREIGN_BODY = /\b(?:organi[sz]ation|agency|institute|university|council|commission|committee|association|department|ministry|office|bank|foundation|society|cent(?:re|er)|group|union|nations|forum|authority|executive|federation|network|programme|board|service|court|parliament)\b/i;
+
+/** Ime bez zareza u RIS-u: oblik je dvosmislen, pa se rasporedi razumno i uvijek prijavi. */
+function looseName(raw: string, check: string[]): string {
+  const name = raw.replace(/\s+/g, ' ').trim();
+  if (!name || /,/.test(name) || !/\s/.test(name) || institution(name) === name) return name;
+  check.push(name);
+  if (FOREIGN_BODY.test(name)) return asInstitution(name);
+  const short = name.match(/^(\p{Lu}[\p{L}'’-]+(?: \p{Lu}[\p{L}'’-]+)?) (\p{Lu}{1,3})$/u); // "Horvat I", "Horvat IA"
+  return short ? `${short[1]}, ${[...short[2]].map((c) => `${c}.`).join(' ')}` : name;
+}
+
+/** Sadrzaj dvostrukih zagrada: ustanova, osim kad je ocito popis osoba ("Horvat, Ivan and Anić, Ana"). */
+function bracedNames(name: string, check: string[]): string {
+  const people = name.split(/\s+and\s+/i);
+  const person = /^\p{Lu}[\p{L}'’ -]*,\s*\p{Lu}[\p{L}.'’-]*(?:\s\p{Lu}[\p{L}.'’-]*){0,2}$/u;
+  if (!people.every((p) => person.test(p)) || FOREIGN_BODY.test(name)) return institution(name);
+  if (people.length === 1) check.push(name);
+  return people.join('; ');
+}
+
 /** BibTeX imena: " and " dijeli samo izvan zagrada, a "{Naziv}" u cjelini je ustanova. Radi nad
  *  sirovom vrijednosti jer decodeLatex skida zagrade zajedno s tom oznakom. */
-function bibtexNames(raw: string): string {
+function bibtexNames(raw: string, check: string[]): string {
   const names: string[] = [];
   let depth = 0;
   let from = 0;
@@ -247,11 +271,11 @@ function bibtexNames(raw: string): string {
   }
   return joinNames(names.map((name) => {
     if (/^others$/i.test(name)) return '';
-    return name.startsWith('{') && readBraced(name, 0)[1] === name.length ? institution(decodeLatex(name)) : decodeLatex(name);
+    return name.startsWith('{') && readBraced(name, 0)[1] === name.length ? bracedNames(decodeLatex(name), check) : decodeLatex(name);
   }));
 }
 
-function parseBibtexFields(body: string): Record<string, string> {
+function parseBibtexFields(body: string, check: string[]): Record<string, string> {
   const out: Record<string, string> = {};
   let i = 0;
   const n = body.length;
@@ -275,7 +299,7 @@ function parseBibtexFields(body: string): Record<string, string> {
       value = (m ? m[0] : '').trim();
       j += (m ? m[0].length : 0);
     }
-    if (name) out[name] = name === 'author' || name === 'editor' ? bibtexNames(value) : decodeLatex(value);
+    if (name) out[name] = name === 'author' || name === 'editor' ? bibtexNames(value, name === 'author' ? check : []) : decodeLatex(value);
     // Preskoci do iza sljedeceg zareza.
     const comma = body.indexOf(',', j);
     i = comma < 0 ? n : comma + 1;
@@ -283,7 +307,7 @@ function parseBibtexFields(body: string): Record<string, string> {
   return out;
 }
 
-function mapBibtex(entryType: string, f: Record<string, string>): ImportedRef {
+function mapBibtex(entryType: string, f: Record<string, string>, check: string[]): ImportedRef {
   const type = BIBTEX_TYPE[entryType] || 'knjiga';
   const fields: Partial<CitationInput> = {};
   if (f.author) fields.authors = f.author;
@@ -304,7 +328,7 @@ function mapBibtex(entryType: string, f: Record<string, string>): ImportedRef {
   if (f.url) fields.url = f.url;
   if (f.school || f.institution) fields.institution = f.school || f.institution;
   if (f.urldate) fields.accessed = f.urldate;
-  return { fields, type, source: 'bibtex' };
+  return { fields, type, source: 'bibtex', check };
 }
 
 function parseBibtex(text: string): ImportedRef[] {
@@ -318,8 +342,8 @@ function parseBibtex(text: string): ImportedRef[] {
     // Prvi zarez odvaja citekey od polja; bez zareza (nevaljan unos) preskoci.
     const firstComma = body.indexOf(',');
     if (firstComma < 0) continue;
-    const f = parseBibtexFields(body.slice(firstComma + 1));
-    const ref = mapBibtex(entryType, f);
+    const check: string[] = [];
+    const ref = mapBibtex(entryType, parseBibtexFields(body.slice(firstComma + 1), check), check);
     if (Object.keys(ref.fields).length > 0) out.push(ref);
     re.lastIndex = re.lastIndex - 1 + body.length + 2; // preskoci preko procitanog tijela
   }
@@ -333,8 +357,8 @@ function mapRis(tags: Record<string, string[]>): ImportedRef {
   const type = RIS_TYPE[(first('TY') || '').toUpperCase()] || 'knjiga';
   const fields: Partial<CitationInput> = {};
   const authors = [...(tags.AU || []), ...(tags.A1 || [])];
-  // RIS propisuje "Prezime, Ime"; ime bez zareza u tom formatu je ustanova.
-  if (authors.length) fields.authors = joinNames(authors.map((a) => (/,/.test(a) || !/\s/.test(a.trim()) ? a : institution(a))));
+  const check: string[] = [];
+  if (authors.length) fields.authors = joinNames(authors.map((a) => looseName(a, check)));
   const editors = [...(tags.ED || []), ...(tags.A2 || [])];
   if (editors.length) fields.editor = joinNames(editors);
   const title = first('TI') || first('T1') || first('BT');
@@ -353,7 +377,7 @@ function mapRis(tags: Record<string, string[]>): ImportedRef {
   if (first('DO')) fields.doi = first('DO').replace(/^https?:\/\/(dx\.)?doi\.org\//i, '');
   const url = first('UR') || first('L1') || first('L2');
   if (url) fields.url = url;
-  return { fields, type, source: 'ris' };
+  return { fields, type, source: 'ris', check };
 }
 
 function parseRis(text: string): ImportedRef[] {
