@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildStandaloneReport } from '../src/ui/app';
+import { buildStandaloneReport } from '../src/ui/standalone-report';
 
 /**
  * XSS U IZVEZENOM IZVJESTAJU (PRE_LAUNCH_CHECKLIST, sekcija 5, P0).

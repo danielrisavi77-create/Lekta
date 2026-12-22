@@ -1,7 +1,7 @@
 /** Vrh, Detalji, Povijest i izvoz broje iste nalaze; ogranicenja analize stoje zasebno. */
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { buildStandaloneReport } from '../src/ui/app';
+import { buildStandaloneReport } from '../src/ui/standalone-report';
 import { buildFindingViewModels } from '../src/ui/finding-view-model';
 import { buildVisualResultModel } from '../src/ui/results/visual-result-model';
 import { splitIssues } from '../src/ui/readiness-scope';
