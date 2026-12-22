@@ -214,6 +214,7 @@ import { privacyPrijelazHtml } from './privacy-state';
 import { repairDoneHtml, repairDoneModel } from './results/repair-done';
 import { SERVER_DELIVERY_PENDING_HTML, labelLookup, renderServerRepairDelivery, serverNoChangeSummaryHtml, serverRepairReportHtml, type ServerDeliveryVerdict } from './server-repair-delivery';
 import { enterRepairPhase, leaveRepairPhase, wireRepairPhase } from './repair-phase';
+import { imaPonuduPopravka, razlogBezPopravka, renderRepairEmpty } from './repair-empty';
 import { repairRateLimitMessage } from '../report/repair-rate-limit-message';
 
 
@@ -1091,7 +1092,7 @@ function offerFor(r: unknown){return currentRepairOffer(r,repairPanelHandle&&rep
 function findingsFor(r: any): FindingViewModel[]{return buildFindingViewModels(r,findingStates,availableSections(offerFor(r).items))}
 // Sve o radu osim zanemarenog; ogranicenja analize ostaju, jer oznake u pregledu nose i njih.
 function openIssuesOf(r: any): any[]{const s=splitIssues<any>(r?.issues,r?findingsFor(r):[]),van=new Set(s.ignored);return (r?.issues||[]).filter((x: any)=>!van.has(x))}
-function repairAvailableFor(r: any){return !r?.demo&&!!$('#repairPanelMount')?.childElementCount}
+function repairAvailableFor(r: any){return !r?.demo&&imaPonuduPopravka($('#repairPanelMount'))}
 function wireFindingCards(root: any,r: any){
   root?.querySelectorAll('[data-finding-id]').forEach((card: any)=>{
     const id=String(card.dataset.findingId),finding=findingsFor(r).find(x=>x.id===id);if(!finding)return;
@@ -1364,7 +1365,7 @@ function renderPhaseFourTrust(r: any){
 function renderRepairCta(r: any){
   const el=$('#repairEntry'); if(!el) return;
   const mount=$('#repairPanelMount');
-  const available=!r?.demo&&!!mount?.childElementCount;
+  const available=!r?.demo&&imaPonuduPopravka(mount);
   if(!available){el.classList.add('hidden');el.innerHTML='';return}
   el.classList.remove('hidden');
   // RE-34: renderPhaseThreeRepairEntry pise u ISTI element odmah ispod, pa je posebna verzija
@@ -1882,6 +1883,7 @@ async function renderRepairSection(r: any){
   // se prvi put zove SINKRONO odmah nakon poziva ove funkcije (renderResult), dok je mount jos prazan
   // -> #repairEntry ostajao trajno skriven i kad panel ispod stvarno ima sadrzaj. try/finally hvata
   // SVAKI izlaz iz ove funkcije (i rane return-ove kad nema stavki, gdje ponovni izracun ostaje no-op).
+  if(r===currentResult&&!r?.demo&&!mount.childElementCount)renderRepairEmpty(mount,razlogBezPopravka(r),()=>{backToWizardFromResult(2);openProfileSheet()});
   if(r===currentResult){renderRepairCta(r);renderResultsCockpitForResult(r);}
  }
 }

@@ -10,7 +10,8 @@ import { resolve } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { STORAGE_KEYS } from '../src/shared/browser-storage';
 import { buildStandaloneReport } from '../src/ui/standalone-report';
-import { OPCA_PROVJERA, ocjenaRezultata, ocjenaZaIzvoz, ocjenaZapisa, sluzbenaOcjena } from '../src/ui/official-score';
+import { NEMA_SLUZBENIH_PRAVILA, OPCA_PROVJERA, ocjenaRezultata, ocjenaZaIzvoz, ocjenaZapisa, sluzbenaOcjena } from '../src/ui/official-score';
+import { imaPonuduPopravka, razlogBezPopravka, renderRepairEmpty } from '../src/ui/repair-empty';
 import { VERIFIED_PROFILE_REGISTRY } from '../src/profiles/profile-registry';
 import { ubaciStranicu } from './helpers/dom-fixture';
 
@@ -57,17 +58,24 @@ afterEach(() => { vi.unstubAllGlobals(); localStorage.clear(); document.body.inn
 const kartica = () => { document.querySelector<HTMLButtonElement>('#historyBtn')!.click(); return document.querySelector('.history-card')!; };
 
 describe('analiza na /rad/', () => {
-  it('pravila nedostupna: zapis nosi oznaku, povijest bez broja', async () => {
+  it('pravila nedostupna: zapis nosi oznaku, povijest bez broja, popravak ima sljedeci korak', async () => {
     const zapis = await analiziraj('nedostupna');
     expect(zapis.opcaProvjera).toBe(true);
     expect(kartica().textContent).toContain(OPCA_PROVJERA);
     expect(kartica().querySelector('.history-score')).toBeNull();
+    const mount = document.querySelector('#repairPanelMount')!;
+    await vi.waitFor(() => expect(mount.textContent).toContain('Pravila tvog fakulteta nisu se učitala'), 10_000);
+    expect(imaPonuduPopravka(mount)).toBe(false);
+    mount.querySelector('button')!.click();
+    expect(document.querySelector('#wizardView')!.classList.contains('hidden')).toBe(false);
+    expect(document.querySelector('#profileSheet')!.classList.contains('hidden')).toBe(false);
   }, 90_000);
 
-  it('KONTROLA, pravila ucitana: bez oznake, s ocjenom', async () => {
+  it('KONTROLA, pravila ucitana: bez oznake, s ocjenom i ponudom popravka', async () => {
     const zapis = await analiziraj('ucitana');
     expect(zapis).not.toHaveProperty('opcaProvjera');
     expect(kartica().querySelector('.history-score')!.textContent).toBe(String(zapis.score));
+    await vi.waitFor(() => expect(imaPonuduPopravka(document.querySelector('#repairPanelMount'))).toBe(true), 10_000);
   }, 90_000);
 });
 
@@ -96,5 +104,24 @@ describe('izvoz, dijeljenje i stari zapisi', () => {
     const bezOznake = [selectionIds, { ...selectionIds, variant: 'default' }].map((s) => ocjenaZapisa(reg, { score: 77, selectionIds: s }));
     expect(bezOznake).toContain(77);
     expect(ocjenaZapisa(reg, { score: 77, opcaProvjera: true, selectionIds })).toBeNull();
+  });
+});
+
+describe('prazna faza popravka', () => {
+  it.each([
+    [{ details: { profileDefinitionId: null } }, 'Odaberi fakultet'],
+    [{ details: {}, settings: { rulesUnavailable: true } }, 'Vrati se na profil'],
+    [{ details: { profileDefinitionId: 'fpzg-zavrsni' } }, null],
+  ] as const)('%j', (rez, gumb) => {
+    const mount = document.createElement('div');
+    const naProfil = vi.fn();
+    renderRepairEmpty(mount, razlogBezPopravka(rez), naProfil);
+    expect(mount.querySelector('button')?.textContent ?? null).toBe(gumb);
+    mount.querySelector('button')?.click();
+    expect(naProfil).toHaveBeenCalledTimes(gumb ? 1 : 0);
+    expect(imaPonuduPopravka(mount)).toBe(false);
+    mount.append(document.createElement('div'));
+    expect(imaPonuduPopravka(mount)).toBe(true);
+    expect(mount.textContent).not.toContain(NEMA_SLUZBENIH_PRAVILA);
   });
 });
