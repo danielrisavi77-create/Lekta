@@ -41,6 +41,8 @@ const YEAR = /\b(?:19|20)\d{2}\b/;
 const ACADEMIC_YEAR = /\b((?:19|20)\d{2})\.?\s*[/\u2013\u2014-]\s*((?:19|20)\d{2}|\d{2})(?!\d)\.?/;
 const ACADEMIC_LABEL = /^(?:\p{L}+,?\s+)?(?:akademsk\p{L}*|akad\.|ak\.|školsk\p{L}*|škol\.|šk\.|studijsk\p{L}*)\s*(?:godin\p{L}*|god\.?|g\.)\s*:?$/iu;
 const MONTH = /^(?:\d{1,2}\.\s*)?(?:siječ|velja|ožu|trav|svib|lip|srp|kolovoz|ruj|listopad|stude|prosin)\p{L}*$/iu;
+/** Sjedista visokih ucilista; drugi redak iznad datuma moze biti smjer ili predmet. */
+const CITY = /^(?:zagreb|split|rijeka|osijek|zadar|pula|dubrovnik|varaždin|koprivnica|karlovac|šibenik|požega|slavonski brod|vukovar|knin|čakovec|bjelovar|gospić|krapina|križevci|opatija|velika gorica|virovitica|zaprešić|petrinja|sisak)$/iu;
 
 const isWorkLine = (text: string): boolean => isCoverLine({ index: 0, text, headingLevel: null });
 const coverLinesOnly = (front: any[]): string[] => front.filter((paragraph) => paragraph.headingLevel == null).map((paragraph) => clean(paragraph.text));
@@ -69,7 +71,7 @@ function nameBelongsBelow(lines: string[], label: number): boolean {
 
 /** Je li ime u retku `at` vec vrijednost oznake iznad sebe ("Student:" pa "Ana Primjer"). */
 function isLabelled(lines: string[], at: number): boolean {
-  return PERSON_LABEL.test(lines[at - 1] ?? '') && (lines[at - 1].endsWith(':') || !isPersonName(lines[at - 2] ?? '') || isLabelled(lines, at - 2));
+  return PERSON_LABEL.test(lines[at - 1] ?? '') && !new RegExp(`^(?:${STUDENT_ID})`, 'iu').test(lines[at - 1]) && (lines[at - 1].endsWith(':') || !isPersonName(lines[at - 2] ?? '') || isLabelled(lines, at - 2));
 }
 
 /**
@@ -125,24 +127,24 @@ function academicYearFrom(lines: string[]): string {
 
 /**
  * Mjesto i godina s dna naslovnice ("Zagreb, 2026.", "Zagreb" pa "rujan 2026."). Redak iznad vrste rada, studenta ili
- * mentora ("Izbori 2024") dio je naslova, a datum obrane nije datum predaje.
+ * mentora ("Izbori 2024") dio je naslova, a datum obrane nije datum predaje. Ispod smiju biti samo potpis i ime.
  */
 function placeYearFrom(all: string[], academicYear: string): { place: string; year: string } {
   const lines = all.slice(all.map(isWorkLine).lastIndexOf(true) + 1)
-    .filter((line) => line !== academicYear && !/:|^(?:obran|predan|datum|upis)|akad|\bak\.|školsk/iu.test(line));
+    .filter((line) => line !== academicYear && !/:|^(?:obran|predan|datum|upis)|akad|\bak\.|školsk|^\(|^[^\p{L}\d]*$/iu.test(line) && !isPersonName(line));
   const placed = (line: string): boolean => ACADEMIC_YEAR.test(line) && /^\p{Lu}[\p{L} ]*,\s*$/u.test(line.replace(ACADEMIC_YEAR, '')) && line.split(' ').length <= 3;
   const at = [
-    (line: string) => isPlaceYear(line) && !ACADEMIC_YEAR.test(line),
+    (line: string, i: number) => i === lines.length - 1 && isPlaceYear(line) && !ACADEMIC_YEAR.test(line),
     placed,
-    (line: string, i: number) => i >= lines.length - 2 && /^(?:[\p{L}\d. ]{0,30}\s)?(?:19|20)\d{2}\.?$/u.test(line) && line.split(' ').length <= 4,
+    (line: string, i: number) => i === lines.length - 1 && /^(?:[\p{L}\d. ]{0,30}\s)?(?:19|20)\d{2}\.?$/u.test(line) && line.split(' ').length <= 4,
   ].map((test) => lines.map(test).lastIndexOf(true)).find((i) => i >= 0) ?? -1;
   if (at < 0) return { place: '', year: '' };
   const year = (placed(lines[at]) ? lines[at].match(ACADEMIC_YEAR) : lines[at].match(YEAR))![0];
   const place = clean(lines[at].slice(0, lines[at].indexOf(year)).replace(/[\s,.\-]+$/, ''));
   if (!MONTH.test(place)) return { year, place };
-  // Mjesec nije mjesto; mjesto je u retku iznad ili ga upisuje korisnik.
+  // Mjesec nije mjesto; mjesto je u retku iznad ako je to poznat grad, inace ga upisuje korisnik.
   const above = lines[at - 1] ?? '';
-  return { year, place: /^\p{Lu}[\p{L}-]+(?: \p{Lu}[\p{L}-]+)?$/u.test(above) && !isPersonName(above) ? `${above}, ${place}` : '' };
+  return { year, place: CITY.test(above) ? `${above}, ${place}` : '' };
 }
 
 /**
@@ -167,7 +169,9 @@ function inferValues(front: any[], result: any, profile: any): TitlePageRepairVa
   const place = foundPlace || (placeHint && new RegExp(placeHint, 'i').test(all.join(' ')) ? placeHint : '');
   const workTerms: unknown[] = Array.isArray(profile?.titleWorkTerms) ? profile.titleWorkTerms : [];
   const workType = workTerms.map(matching).find(Boolean) || clean(workTerms[0]) || clean(result?.details?.titlePageWorkType);
-  const student = labelled(lines, STUDENT, !!title);
+  const labelledStudent = labelled(lines, STUDENT, !!title);
+  // Nastavnicko zvanje ispod oznake studenta: ime je mentorovo.
+  const student = labelledStudent?.below && /\b(?:prof|doc)\./i.test(labelledStudent.value) ? null : labelledStudent;
   const known = matching(result?.documentStructure?.author);
   // Oznaka ("Student:") ostaje uz ime i kad je u svojem retku.
   const author = student && (!known || normalize(known) === normalize(student.value))
@@ -176,7 +180,7 @@ function inferValues(front: any[], result: any, profile: any): TitlePageRepairVa
   /** Ime ispod oznake moze biti i student bez oznake: kad je jedino ime na naslovnici, ne zna se cije je. */
   const other = (label: string) => {
     const found = labelled(lines, label, !!title);
-    const sure = !found?.below || normalize(found.value) !== normalize(known) && (!!author || lines.some((line) => line !== found.value && isPersonName(line)));
+    const sure = !found?.below || normalize(found.value) !== normalize(known) && (!!author || lines.some((line) => line !== found.value && line !== line.toUpperCase() && isPersonName(line)));
     return found && sure ? found : null;
   };
   const mentor = other(MENTOR);

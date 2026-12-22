@@ -36,7 +36,8 @@ describe.each(LABELS)('prazna oznaka "%s"', (label, key, others) => {
     expect(NOT_A_PERSON.filter((next) => read(next, colon))).toEqual([]);
   });
   it.each([':', ''])('dvotočka "%s": ime iz sljedećeg retka se preuzima', (colon) => {
-    expect(PERSON.map((next) => read(next, colon))).toEqual(PERSON.map((name) => (key === 'author' ? `${label}: ${name}` : name)));
+    const names = key === 'author' ? PERSON.filter((name) => !/prof|doc/.test(name)) : PERSON;
+    expect(names.map((next) => read(next, colon))).toEqual(names.map((name) => (key === 'author' ? `${label}: ${name}` : name)));
   });
 });
 
@@ -46,6 +47,8 @@ it.each<[string, string[], Partial<TitlePageRepairPlan['values']>]>([
   ['oznaka s dvotočkom pa ime s oznakom ispod', ['Mentorica:', 'Ana Primjer', 'Studentica'], { author: '', mentor: '' }],
   ['oznake bez dvotočke iznad imena', ['Kandidat', 'Ana Primjer', 'Mentor', 'Iva Uzorak'], { author: 'Kandidat: Ana Primjer', mentor: 'Iva Uzorak' }],
   ['jedino ime uz mentora može biti student', ['Mentor:', 'Ana Primjer'], { author: '', mentor: '' }],
+  ['ime iznad oznake, ispod praznog JMBAG-a', ['JMBAG:', 'Iva Uzorak', 'Mentorica', 'Ana Primjer'], { mentor: '' }],
+  ['zvanje ispod oznake studenta', ['Studentica:', 'prof. dr. sc. Iva Uzorak'], { author: '' }],
   ['mentor rada', ['Student: Ana Primjer', 'Mentor rada: Iva Uzorak'], { mentor: 'Iva Uzorak', mentorLabel: 'Mentor rada' }],
   ['mentor i komentor zajedno', ['Student: Ana Primjer', 'Mentor i komentor: Iva Uzorak'], { mentor: '', comentor: '' }],
   ['ime i prezime mentora nije student', ['Ime i prezime mentora: Iva Uzorak'], { author: '', mentor: 'Iva Uzorak' }],
@@ -73,9 +76,12 @@ describe('akademska godina, mjesto i godina', () => {
   it.each<[string, string[], string, string]>([
     ['mjesec bez mjesta', ['rujan 2026.'], '', '2026'],
     ['mjesto pa mjesec', ['Zagreb', 'rujan 2026.'], 'Zagreb, rujan', '2026'],
+    ['smjer pa mjesec', ['Politologija', 'rujan 2026.'], '', '2026'],
     ['mjesec uz mjesto', ['Osijek, rujan 2026.'], 'Osijek, rujan', '2026'],
     ['obrana iza mjesta', ['Zagreb, 2026.', 'Obranjeno, 2027.'], 'Zagreb', '2026'],
     ['bez godine', ['Zagreb'], '', ''],
+    ['ponovljen naslov s godinom ispod mentora', ['Izbori 2024', 'Zagreb'], '', ''],
+    ['potpis ispod mjesta', ['Zagreb, 2026.', '____________', '(potpis)', 'Ana Primjer'], 'Zagreb', '2026'],
   ])('%s', (_name, end, place, year) => {
     expect(values([...TOP, 'Izbori 2024', 'Hrvatska, 1991.', 'Diplomski rad', 'Student: Ana Primjer', ...end])).toMatchObject({ place, year });
   });
