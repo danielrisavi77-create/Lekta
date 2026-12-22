@@ -553,6 +553,9 @@ export default defineConfig(({ command }) => {
     // mobitelu. Pravi lijek je performance-01/02 (maknuti podatke iz runtime grafa), ne stringify.
     build: {
       target: 'es2022',
+      // Font nikad ne ide u CSS kao data: URI: list koji ga nosi blokira prvo crtanje, CSP ga ne
+      // dopusta, a pravne stranice i 404 trebaju datoteku. Mali hrvatski rezovi su ispod Viteova praga.
+      assetsInlineLimit: (datoteka: string) => (datoteka.endsWith('.woff2') ? false : undefined),
       rollupOptions: {
         input,
         output: {
