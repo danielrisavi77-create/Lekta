@@ -208,12 +208,13 @@ export function styleFrontResolver(stylesXml: string): (styleId: string | null) 
     const chain = styleChain(index, id);
     const layers = [...chain.map(styleOwnPPr), index.docDefaultPPr];
     const nearest = (name: string) => child(layers.find((pPr) => child(pPr, name)), name);
-    const num = nearest('w:numPr');
+    const num = layers.map((pPr) => child(child(pPr, 'w:numPr'), 'w:numId')).find((node) => node && attr(index.xml, node, 'w:val'));
     const named = (attr(index.xml, child(chain[0], 'w:name'), 'w:val') ?? id ?? '').match(/(?:heading|naslov)\s*([1-9])(?![0-9])/i);
-    const outline = attr(index.xml, nearest('w:outlineLvl'), 'w:val');
+    // Kao analiza (`parseStyles`): razina se cita iz samog stila i zadanih svojstava, ne kroz `w:basedOn`.
+    const outline = attr(index.xml, child(chain[0] && styleOwnPPr(chain[0]), 'w:outlineLvl') ?? child(index.docDefaultPPr, 'w:outlineLvl'), 'w:val');
     const flags: StyleFrontFlags = {
       pageBreakBefore: nearest('w:pageBreakBefore') ? readToggle(index.xml, layers.find((pPr) => child(pPr, 'w:pageBreakBefore')), 'w:pageBreakBefore') : null,
-      numbered: num ? attr(index.xml, child(num, 'w:numId'), 'w:val') !== '0' : null,
+      numbered: num ? attr(index.xml, num, 'w:val') !== '0' : null,
       level: named ? Number(named[1]) : outline !== null && /^[0-8]$/.test(outline) ? Number(outline) + 1 : null,
     };
     cache.set(id, flags);

@@ -1,4 +1,4 @@
-import { sectionName } from '../utils/helpers.ts';
+import { normalize, sectionName } from '../utils/helpers.ts';
 
 /**
  * Koliko odlomaka smije obuhvatiti PRVA sekcija da bi se jos smatrala naslovnicom.
@@ -54,44 +54,133 @@ export function firstPageParagraphs<T extends PageParagraph>(paragraphs: readonl
   return Object.assign(out, { confident });
 }
 
-/** Pocetak sazetka, sadrzaja ili uvoda, i kad nije u stilu naslova. Tocan naziv: "Uvodenje eura" je naslov rada. */
-const BODY_SECTIONS = new Set(['uvod', 'introduction', 'sadrzaj', 'contents', 'tableofcontents', 'sazetak', 'abstract', 'summary', 'kljucnerijeci', 'keywords']);
-/** Dijelovi izmedju naslovnice i sadrzaja: njihov tekst nije pocetak rada. */
+/** Nazivi prednjih dijelova i uvoda. Tocan naziv: "Uvodenje eura" i "Sadrzaj vitamina C" su naslovi rada. */
+const FRONT_SECTIONS = new Set(['sadrzaj', 'contents', 'tableofcontents', 'sazetak', 'abstract', 'summary', 'kljucnerijeci', 'keywords']);
+const INTRO = new Set(['uvod', 'introduction']);
+/** Dijelovi izmedju naslovnice i sadrzaja: njihov naslov nije pocetak rada. */
 const PRELIMINARY = /^(?:zahval|posvet|predgovor|izjava|acknowledg|preface|foreword)/;
 
-function startsBody(p: FrontParagraph): boolean {
+/** Oznaka koja sama po sebi zapocinje rad: poglavlje (uvod, broj, `w:numPr`) ili sazetak odnosno sadrzaj. */
+function startKind(p: FrontParagraph): 'chapter' | 'section' | null {
+  if (!p.text) return null;
   const name = sectionName(p.text);
-  if (BODY_SECTIONS.has(name) || /^\s*(?:sažetak|abstract|summary)\s*:/i.test(p.text)) return true;
-  if (p.headingLevel == null) return false;
+  if (INTRO.has(name)) return 'chapter';
+  if (FRONT_SECTIONS.has(name) || /^\s*(?:sažetak|abstract|summary)\s*:/i.test(p.text)) return 'section';
+  if (p.headingLevel == null) return null;
   return p.numbered === true || /^uvodn/.test(name)
-    || /^\s*(?:(?:\d+(?:\.\d+)*|[IVX]+)\.\s|1\s|(?:uvod\s+(?:i|u\s+rad)|poglavlje|chapter)\s)/i.test(p.text);
+    || /^\s*(?:(?:\d+(?:\.\d+)*|[IVX]+)\.\s|1\s|(?:uvod\s+(?:i|u\s+rad)|poglavlje|chapter)\s)/i.test(p.text) ? 'chapter' : null;
 }
 
-/** Tekuci tekst: cijela recenica od barem 12 rijeci koja nije centrirana ni desno. */
-function isRunningText(p: FrontParagraph): boolean {
+/** Recenica teksta: barem pet rijeci sa zavrsnim znakom, nije naslov ni centrirana. Raspored naslovnice je ne mjeri. */
+export function isProse(p: FrontParagraph): boolean {
   const align = p.align ?? p.pProps?.align ?? null;
   return p.headingLevel == null && !['center', 'right', 'end'].includes(align ?? '')
-    && /[.!?][)"”»]?\s*$/.test(p.text) && p.text.trim().split(/\s+/).length >= 12;
+    && /[.!?:][)"”»]?\s*$/.test(p.text) && !isPlaceYear(p.text) && p.text.trim().split(/\s+/).length >= 5;
 }
 
-/**
- * Mjesto (u polju) na kojem pocinje rad: prvo poglavlje, sazetak, sadrzaj ili tekuci tekst; -1 kad ga nema.
- * Naslov neposredno iznad tekuceg teksta, na istoj stranici, pripada tom tekstu.
- */
-function bodyStart(paragraphs: readonly FrontParagraph[]): number {
-  let heading = -1;
-  let preliminary = false;
-  for (let i = 0; i < paragraphs.length; i++) {
-    const p = paragraphs[i];
-    if (p.pageStart || (i > 0 && endsPage(paragraphs[i - 1]))) heading = -1;
-    if (!p.text) continue;
-    if (startsBody(p)) return i;
-    if (PRELIMINARY.test(sectionName(p.text))) { preliminary = true; heading = -1; continue; }
-    if (p.headingLevel != null) { preliminary = false; if (heading < 0) heading = i; continue; }
-    if (!preliminary && isRunningText(p)) return heading < 0 ? i : heading;
-    heading = -1;
+/** Redak "Zagreb, 2026.": kraj naslovnice. */
+function isPlaceYear(text: string): boolean {
+  const words = text.trim().split(/\s+/).length;
+  return words <= 7 && /^\s*\p{Lu}[^\d]*(?:\d{1,2}\.\s*[^\d]*)?(?:19|20)\d{2}\.?(?:\s*godin[ae]\.?)?\s*$/u.test(text) && (words <= 3 || text.includes(','));
+}
+
+/** Redak koji navodi ustanovu, vrstu rada, mentora ili studenta. */
+export function isCoverLine(p: FrontParagraph): boolean {
+  if (!p.text || p.text.trim().split(/\s+/).length > 14 || /[.!?]\s*$/.test(p.text) && !/:/.test(p.text)) return false;
+  return /sveucilist|veleucilist|fakultet|akademij|visokaskola|university|faculty|polytechnic/.test(normalize(p.text))
+    || /^(?:zavrsni|diplomski|doktorski|seminarski|specijalisticki|magistarski)(?:ispecijalisticki)?rad$|^(?:doktorska)?disertacija$|^(?:ko)?mentor|^student|^jmbag|^pristupni/.test(normalize(p.text));
+}
+
+/** Od cetvrte recenice odsjecak je tekst (rad ili upute), ne naslovnica. */
+const MAX_COVER_PROSE = 4;
+
+/** Zadnji redak naslovnice u odsjecku. */
+function coverEvidence(page: readonly FrontParagraph[]): { last: number; placeYear: number } {
+  let last = -1;
+  let placeYear = -1;
+  let prose = 0;
+  for (let i = 0; i < page.length && prose < MAX_COVER_PROSE; i++) {
+    if (isProse(page[i])) prose++;
+    else if (page[i].headingLevel == null && isPlaceYear(page[i].text)) { last = i; placeYear = i; }
+    else if (isCoverLine(page[i])) last = i;
   }
-  return -1;
+  return { last, placeYear };
+}
+
+const isTitleLike = (p: FrontParagraph): boolean => p.headingLevel != null && !!p.text && !PRELIMINARY.test(sectionName(p.text));
+
+interface FrontZones { start: number; uncertain: Set<number>; ambiguous: boolean; firstPageEnd: number }
+
+/**
+ * Tri ishoda za naslove na pocetku dokumenta: naslovnica (ispred `start`), poglavlje (od `start`) i
+ * nesigurno (`uncertain`, mjesta u polju). Nesiguran naslov popravak nikad ne pomice, a analiza ga pokazuje
+ * za rucnu provjeru: pogresno pomaknut naslov rada je gori od neponudjenog popravka.
+ */
+function frontZones(paragraphs: readonly FrontParagraph[]): FrontZones {
+  const n = paragraphs.length;
+  const uncertain = new Set<number>();
+  const front = firstPageParagraphs(paragraphs);
+  const next = (from: number, test: (p: FrontParagraph) => boolean, to = n): number => {
+    for (let i = from; i < to; i++) if (test(paragraphs[i])) return i;
+    return -1;
+  };
+  const doubt = (from: number, to: number) => { for (let i = from; i < to; i++) if (isTitleLike(paragraphs[i])) uncertain.add(i); };
+  /** Naslovi do prve recenice su nesigurni, prvi naslov iza nje je poglavlje. */
+  const undecided = (from: number, to: number): number => {
+    const prose = next(from, isProse, to);
+    doubt(from, prose < 0 ? to : prose);
+    return prose < 0 ? -1 : next(prose, isTitleLike, to);
+  };
+  const result = (start: number, ambiguous = false, firstPageEnd = front.length): FrontZones => ({ start, uncertain, ambiguous, firstPageEnd });
+
+  let mark = next(0, (p) => startKind(p) !== null);
+  let ambiguous = false;
+  const markKind = mark < 0 ? null : startKind(paragraphs[mark]);
+  if (mark >= 0 && mark < front.length) {
+    // "Sadrzaj" ispred naslovnice ili naslov rada nalik poglavlju ("1. svjetski rat"): oznaka je okruzena naslovnicom.
+    const chapter = next(mark + 1, (p) => startKind(p) === 'chapter');
+    const end = Math.min(front.length, chapter < 0 ? n : chapter);
+    const after = coverEvidence(paragraphs.slice(mark + 1, end));
+    ambiguous = markKind === 'section'
+      ? after.last >= 0
+      : front.confident && after.placeYear >= 0 && coverEvidence(paragraphs.slice(0, mark)).last >= 0;
+    if (ambiguous) {
+      doubt(0, end);
+      mark = next(end, (p) => startKind(p) !== null);
+    }
+  }
+  const firstPageEnd = Math.min(front.length, mark < 0 ? n : mark);
+  let position = firstPageEnd;
+  if (!ambiguous) {
+    const page = paragraphs.slice(0, firstPageEnd);
+    const closed = front.confident || firstPageEnd === mark;
+    const { last, placeYear } = coverEvidence(page);
+    const later = next(last + 1, isTitleLike, firstPageEnd);
+    let start = -1;
+    if (last < 0) start = undecided(0, firstPageEnd);
+    else if (later >= 0) {
+      if (placeYear === last && next(0, isTitleLike, last) >= 0) start = later;
+      else if (!closed || next(last + 1, isProse, firstPageEnd) >= 0) start = undecided(last + 1, firstPageEnd);
+    }
+    if (start >= 0) return result(start, false, Math.min(firstPageEnd, start));
+  }
+
+  const coverTitles = new Set(paragraphs.slice(0, position).filter(isTitleLike).map((p) => normalize(p.text)));
+  while (position < n && position !== mark) {
+    let end = position + 1;
+    while (end < n && end !== mark && !paragraphs[end].pageStart && !endsPage(paragraphs[end - 1])) end++;
+    const page = paragraphs.slice(position, end);
+    const lines = page.filter((p) => p.headingLevel == null);
+    const evidence = coverEvidence(lines);
+    const bounded = end < n || endsPage(paragraphs[n - 1]);
+    const cover = bounded && (evidence.placeYear >= 0 || (evidence.last >= 0 && !page.some(isProse))
+      || page.some((p) => isTitleLike(p) && coverTitles.has(normalize(p.text))));
+    // Prvi naslov na stranici iza naslovnice je pocetak rada, i kad je tekst ispod njega kratak.
+    const heading = cover ? -1 : next(position, isTitleLike, end);
+    if (heading >= 0) return result(heading, ambiguous, firstPageEnd);
+    position = end;
+  }
+  return result(mark, ambiguous, firstPageEnd);
 }
 
 /**
@@ -99,20 +188,25 @@ function bodyStart(paragraphs: readonly FrontParagraph[]): number {
  * Uvijek je podskup `coverParagraphIndices`, pa popravak ne moze pomaknuti ono sto se ovdje mjeri.
  */
 export function titlePageParagraphs<T extends FrontParagraph>(paragraphs: readonly T[]): T[] & { confident: boolean } {
-  const front = firstPageParagraphs(paragraphs);
-  const start = bodyStart(paragraphs);
-  const page = start < 0 ? [...front] : front.slice(0, start);
-  return Object.assign(page, { confident: front.confident && page.filter((p) => p.text).length >= 2 });
+  const zones = frontZones(paragraphs);
+  const page = paragraphs.slice(0, zones.firstPageEnd);
+  const prose = page.filter(isProse).length;
+  const confident = firstPageParagraphs(paragraphs).confident && !zones.ambiguous && page.filter((p) => p.text).length >= 2
+    && prose < (coverEvidence(page).last >= 0 ? MAX_COVER_PROSE : 1);
+  return Object.assign(page, { confident });
 }
 
 /**
- * Indeksi svih odlomaka ispred pocetka rada (korice, naslovna stranica, zahvala). Naslove ondje pravila za
- * poglavlja ne mjere, a popravak ih ne dira. Granica ne trazi prijelom stranice; tek kad se pocetak rada ne
- * prepozna, vrijedi pouzdano omedjena prva stranica.
+ * Indeksi odlomaka koje popravak naslova ne dira: sve ispred pocetka rada (korice, naslovna stranica,
+ * zahvala) i nesigurni naslovi. Kad se pocetak rada ne prepozna, vrijedi pouzdano omedjena prva stranica.
  */
 export function coverParagraphIndices(paragraphs: readonly FrontParagraph[]): Set<number> {
-  const start = bodyStart(paragraphs);
-  if (start >= 0) return new Set(paragraphs.slice(0, start).map((p) => p.index));
-  const front = firstPageParagraphs(paragraphs);
-  return new Set(front.confident ? front.map((p) => p.index) : []);
+  const zones = frontZones(paragraphs);
+  const end = zones.start >= 0 ? zones.start : firstPageParagraphs(paragraphs).confident ? zones.firstPageEnd : 0;
+  return new Set(paragraphs.filter((_p, i) => i < end || zones.uncertain.has(i)).map((p) => p.index));
+}
+
+/** Indeksi naslova za koje se ne zna jesu li naslov rada ili poglavlje; podskup `coverParagraphIndices`. */
+export function uncertainHeadingIndices(paragraphs: readonly FrontParagraph[]): Set<number> {
+  return new Set([...frontZones(paragraphs).uncertain].map((i) => paragraphs[i].index));
 }

@@ -1191,7 +1191,7 @@ function removeDirectParagraphProperties(paragraphXml: string, clearAlignment?: 
   );
 }
 
-function decodeXmlText(value: string): string {
+export function decodeXmlText(value: string): string {
   return value
     .replace(/&lt;/g, '<')
     .replace(/&gt;/g, '>')
@@ -1563,7 +1563,7 @@ function scanHeadingParagraphs(documentXml: string, stylesXml: string): HeadingS
     const bidi = tag('w:bidi');
     const breakBefore = tag('w:pageBreakBefore');
     const outline = tag('w:outlineLvl')?.match(/w:val="([0-8])"/)?.[1];
-    const numPr = own.match(/<w:numPr\b[^>]*?(?:\/>|>[\s\S]*?<\/w:numPr>)/)?.[0];
+    const numId = own.match(/<w:numPr\b[^>]*>(?:(?!<\/w:numPr>)[\s\S])*?<w:numId\b[^>]*w:val="([^"]+)"/)?.[1];
     const section = /<w:sectPr\b/.test(own) ? sections.findIndex((x) => x.at > range.start && x.at < range.end) : -1;
     const edges = breakEdges(xml);
     return {
@@ -1576,7 +1576,7 @@ function scanHeadingParagraphs(documentXml: string, stylesXml: string): HeadingS
         headingLevel: flags.level ?? (outline === undefined ? null : Number(outline) + 1),
         pageStart: edges.pageStart || (breakBefore ? !isOff(breakBefore) : flags.pageBreakBefore === true),
         pageEnd: edges.pageEnd || (section >= 0 && !sections[section + 1]?.samePage),
-        numbered: numPr ? !/<w:numId\b[^>]*w:val="0"/.test(numPr) : flags.numbered === true,
+        numbered: numId !== undefined ? numId !== '0' : flags.numbered === true,
         align: tag('w:jc')?.match(/w:val="([^"]*)"/)?.[1] ?? styleAlignment(styleId),
       },
       bidi: !!bidi && !isOff(bidi),

@@ -191,10 +191,10 @@ describe('stavka popravka imenuje provjeru koju popravlja', () => {
     expect(paragraphOf(r.documentXml, TITLE)).toContain(JC);
   });
 
-  it('bez pouzdanog prijeloma i na radu koji pocinje poglavljem nista se ne izuzima', () => {
+  it('bez pouzdanog prijeloma naslov je nesiguran, a rad koji pocinje poglavljem nema izuzeca', () => {
     const p = (index: number, text: string, headingLevel: number | null, pageBreakAfter = false) => ({ index, text, headingLevel, pageBreakAfter });
     expect([...coverParagraphIndices([p(1, 'Fakultet', null), p(2, 'NASLOV', 1), p(3, 'Zagreb', null, true), p(4, '1. UVOD', 1)])]).toEqual([1, 2, 3]);
-    expect([...coverParagraphIndices([p(1, 'Fakultet', null), p(2, 'NASLOV', 1), p(3, 'Zagreb', null)])]).toEqual([]);
+    expect([...coverParagraphIndices([p(1, 'Fakultet', null), p(2, 'NASLOV', 1), p(3, 'Zagreb', null)])]).toEqual([2]);
     expect([...coverParagraphIndices([p(1, '1. UVOD', 1), p(2, 'Tekst', null, true)])]).toEqual([]);
     expect([...coverParagraphIndices([p(1, 'Uvod', 1), p(2, 'Tekst', null, true)])]).toEqual([]);
   });

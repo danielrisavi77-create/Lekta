@@ -3,6 +3,8 @@
  * Granica naslovnice kroz cijeli popravak: vrsta prijeloma x Wordov trag x izvor centriranja x raspored
  * prednjih stranica. Kvar koji cuva: naslov rada je tiho presao ulijevo cim granica nije bila `w:br`.
  */
+import { execFileSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { analyzeFixture, resolveProfile } from '../src/analysis/golden-entry';
 import { ZipReader } from '../src/docx/parser';
@@ -11,7 +13,8 @@ import { applyFixers } from '../src/repair/apply-fixers';
 import { buildDefaultRepairRequests, defaultSelectedItems } from '../src/repair/default-selection';
 import { verifiedOutcomeFrom } from '../src/repair/repair-outcome-verified';
 import { coverIndicesOfXml } from '../src/repair/xml-patch';
-import { coverParagraphIndices, titlePageParagraphs, type FrontParagraph } from '../src/shared/cover-section';
+import { coverParagraphIndices, titlePageParagraphs, uncertainHeadingIndices, type FrontParagraph } from '../src/shared/cover-section';
+import { buildFindingViewModels } from '../src/ui/finding-view-model';
 import { buildAllRepairableItems } from '../src/ui/repair-item-assembly';
 import { buildDocx, type DocSpec } from './helpers/docx-builder';
 import { once, withMutants } from './helpers/source-mutant';
@@ -133,6 +136,78 @@ describe('automatska numeracija iz stila', () => {
   });
 });
 
+describe('naslovnica, poglavlje ili nesigurno', () => {
+  const CLAUSE = 'Diplomski rad predložen Geološkom odsjeku Prirodoslovno-matematičkog fakulteta Sveučilišta u Zagrebu radi stjecanja akademskog stupnja sveučilišni magistar geologije.';
+  const [F, T, Z] = pagesOf('naslovnica').pages[0];
+  const short = { text: 'Pojam prava je širok.' };
+  // Zastavica `fixed`: naslov koji popravak mora poravnati lijevo. `doubt`: naslov rada je nesiguran, dakle rucna provjera.
+  const cases: Array<[string, Para[][], Break, string, boolean]> = [
+    ['recenica ispod naslova rada', [[F, T, { text: CLAUSE }, Z], CHAPTER], 'br', '1. UVOD', false],
+    ['recenica iznad naslova rada', [[F, { text: CLAUSE }, T, Z], CHAPTER], 'br', '1. UVOD', false],
+    ['poglavlje s kratkim prvim odlomkom', [[F, T, Z], [H('TEORIJSKI OKVIR'), short, ...text(6)]], 'br', 'TEORIJSKI OKVIR', false],
+    ['poglavlje s uvodom u popis', [[F, T, Z], [H('TEORIJSKI OKVIR'), { text: 'Obrađuju se sljedeća važna pitanja:' }, { text: 'pojam ustava' }, ...text(6)]], 'section', 'TEORIJSKI OKVIR', false],
+    ['poglavlje pa podnaslov 1.1', [[F, T, Z], [H('TEORIJSKI OKVIR'), H('1.1. Pojam'), ...text(6)]], 'br', 'TEORIJSKI OKVIR', false],
+    ['kratko poglavlje bez prijeloma', [[F, T, Z], [H('TEORIJSKI OKVIR'), short, ...text(6)]], 'none', 'TEORIJSKI OKVIR', false],
+    ['izjava pa druga naslovnica', [[F, T, Z], [{ text: 'Izjavljujem pod punom moralnom odgovornošću da sam ovaj rad izradio samostalno.' }, { text: 'Potpis' }], [F, T, Z], CHAPTER], 'br', '1. UVOD', false],
+    ['sadrzaj ispred naslovnice', [[H('Sadržaj'), { text: '1. Uvod 3' }, F, T, Z], CHAPTER], 'br', '1. UVOD', true],
+    ['naslov bez naslovnice', [[H(TITLE), short, ...text(2), H('ANALIZA PRAKSE'), ...text(6)]], 'none', 'ANALIZA PRAKSE', true],
+  ];
+  it.each(cases)('%s', async (_name, pages, brk, chapter, doubt) => {
+    const bytes = buildDocx(build(pages, brk, false, false));
+    const before = await analyze(bytes);
+    const items = buildAllRepairableItems({ result: before, profile: resolveProfile(PROFILE), entries: repairEntriesFor(PROFILE), titleTemplate: null });
+    const requests = buildDefaultRepairRequests(items);
+    const applied = await applyFixers(bytes, requests);
+    expect((await applyFixers(applied.docxBytes, requests)).changelog).toEqual([]);
+    const xml = await part(applied.docxBytes, 'word/document.xml');
+    const after = await analyze(applied.docxBytes);
+    expect(verifiedOutcomeFrom({ before: before.checks, after: after.checks, selected: defaultSelectedItems(items), skippedRuleIds: [], integrity: 'passed' }).regressedIds).toEqual([]);
+    for (const p of blocks(xml).filter((x) => x.includes(TITLE))) expect(p).toContain(JC);
+    expect(blocks(xml).find((p) => p.includes(chapter))).not.toContain(JC);
+    expect(score(after, 'structure.heading.align')).toEqual([3, 3]);
+    await coverOf(before, bytes);
+    for (const r of [before, after]) {
+      const card = buildFindingViewModels(r).find((f) => f.checkId === 'structure.heading.uncertain');
+      expect(card && [card.fixability, card.autoRepairable, card.explanation.includes(TITLE)]).toEqual(doubt ? ['manual', false, true] : undefined);
+    }
+  });
+});
+
+it('stranica s cetiri recenice nije naslovnica ciji se raspored boduje', () => {
+  const page = (sentences: number) => [row(1, 'Sveučilište Sjever'), row(2, 'UPUTE', { headingLevel: 1 }),
+    ...Array.from({ length: sentences }, (_, i) => row(3 + i, BODY, { pageEnd: i === sentences - 1 })), row(20, '1. UVOD', { headingLevel: 1 })];
+  expect([3, 4].map((n) => titlePageParagraphs(page(n)).confident)).toEqual([true, false]);
+});
+
+describe('istovjetnost granice u analizi i popravku', () => {
+  it('za svaki .docx u repozitoriju', async () => {
+    const files = execFileSync('git', ['ls-files', '*.docx'], { encoding: 'utf8' }).split('\n').filter(Boolean);
+    expect(files.length).toBeGreaterThan(100);
+    const different: string[] = [];
+    let compared = 0;
+    for (const file of files) {
+      const bytes = new Uint8Array(readFileSync(file));
+      const result = await analyze(bytes).catch(() => null);
+      if (!result || result.preview.truncated) continue; // namjerno pokvaren paket ili skracen pregled
+      compared++;
+      const xml = [...coverIndicesOfXml(await part(bytes, 'word/document.xml'), await part(bytes, 'word/styles.xml'))];
+      if (JSON.stringify(xml) !== JSON.stringify([...coverParagraphIndices(result.preview.paragraphs)])) different.push(file);
+    }
+    expect(different).toEqual([]);
+    expect(compared).toBeGreaterThan(100);
+  }, 300000);
+
+  it('w:numPr bez w:numId nije numeracija, a razina se ne nasljeduje kroz w:basedOn', async () => {
+    const spec = build([[C('Fakultet'), H(TITLE), C('Zagreb')], [{ text: 'OKVIR' }, { text: 'Kratko.' }]], 'br', false, false);
+    spec.paragraphs[1].raw = spec.paragraphs[1].raw!.replace('<w:jc', '<w:numPr><w:ilvl w:val="0"/></w:numPr><w:jc');
+    spec.paragraphs[3].raw = spec.paragraphs[3].raw!.replace('<w:pPr>', '<w:pPr><w:pStyle w:val="Potomak"/>');
+    spec.stylesXml = spec.stylesXml!.replace('</w:styles>', '<w:style w:type="paragraph" w:styleId="Predak"><w:name w:val="Predak"/><w:pPr><w:outlineLvl w:val="0"/></w:pPr></w:style>'
+      + '<w:style w:type="paragraph" w:styleId="Potomak"><w:name w:val="Potomak"/><w:basedOn w:val="Predak"/></w:style></w:styles>');
+    const bytes = buildDocx(spec);
+    expect(await coverOf(await analyze(bytes), bytes)).toEqual([1, 2, 3]);
+  });
+});
+
 const row = (index: number, rowText: string, extra: Partial<FrontParagraph> = {}): FrontParagraph => ({ index, text: rowText, headingLevel: null, ...extra });
 const h = { headingLevel: 1 };
 const COVER = [row(1, 'Fakultet'), row(2, 'NASLOV', h), row(3, 'Zagreb')];
@@ -142,15 +217,18 @@ describe('pocetak rada', () => {
     ['naslov koji pocinje s "Uvod" nije uvod', [row(1, 'Fakultet'), row(2, 'Uvođenje eura u Hrvatskoj', h), row(3, 'Uvod u pravo', h), row(4, '1. Uvod', h)], [1, 2, 3]],
     ['rimska oznaka i broj', [...COVER, row(4, 'II. RAZRADA', h)], [1, 2, 3]],
     ['godina na pocetku naslova nije broj poglavlja', [row(1, '1990. i poslije', {}), row(2, '25 GODINA USTAVA', h), row(3, 'Uvod', h)], [1, 2]],
-    ['nenumerirano poglavlje iznad tekuceg teksta', [row(1, 'TEORIJSKI OKVIR', h), row(2, BODY), row(3, 'Sažetak', h)], []],
+    ['naslov iznad teksta na pocetku rada bez naslovnice je nesiguran', [row(1, 'TEORIJSKI OKVIR', h), row(2, BODY), row(3, 'REZULTATI', h)], [1, 2]],
     ['naslov na zasebnoj stranici ne pripada tekstu ispod', [row(1, 'Fakultet'), row(2, 'NASLOV', h), row(3, BODY, { pageStart: true })], [1, 2]],
     ['centrirana recenica na naslovnici nije tekuci tekst', [row(1, BODY, { align: 'center' }), row(2, 'NASLOV', h), row(3, 'Sadržaj')], [1, 2]],
     ['zahvala ispred sazetka', [...COVER, row(4, 'ZAHVALA', { ...h, pageStart: true }), row(5, BODY), row(6, 'SAŽETAK', h)], [1, 2, 3, 4, 5]],
     ['bez prepoznatog pocetka vrijedi prva stranica', [...COVER, row(4, 'OKVIR', { ...h, pageStart: true }), row(5, 'Kratko.')], [1, 2, 3]],
-    ['bez pocetka i bez prijeloma nema izuzeca', [...COVER, row(4, 'OKVIR', h)], []],
+    ['bez pocetka i bez prijeloma naslovi su nesigurni', [...COVER, row(4, 'OKVIR', h)], [2, 4]],
+    ['naslov iza mjesta i godine je poglavlje i bez prijeloma', [...COVER.slice(0, 2), row(3, 'Zagreb, 2026.'), row(4, 'OKVIR', h), row(5, 'Kratko.')], [1, 2, 3]],
+    ['unutarnja naslovna stranica bez mjesta: isti naslov', [...COVER, row(4, 'NASLOV', { ...h, pageStart: true }), row(5, 'Ime Prezime', { pageEnd: true }), row(6, 'OKVIR', h)], [1, 2, 3, 4, 5]],
   ])('%s', (_name, paragraphs, expected) => {
     expect([...coverParagraphIndices(paragraphs)]).toEqual(expected);
     const page = titlePageParagraphs(paragraphs);
+    expect(expected).toEqual(expect.arrayContaining([...uncertainHeadingIndices(paragraphs)]));
     if (page.confident) expect(expected).toEqual(expect.arrayContaining(page.map((p) => p.index)));
   });
 
@@ -158,9 +236,14 @@ describe('pocetak rada', () => {
     ['pocetak stranice', 'if (p.pageStart && nonempty >= 2)', 'if (false)', [...COVER, row(4, 'OKVIR', { ...h, pageStart: true })]],
     ['kraj stranice', 'if (endsPage(p) && nonempty >= 2)', 'if (false)', [...COVER.slice(0, 2), row(3, 'Zagreb', { pageEnd: true }), row(4, 'OKVIR', h)]],
     ['automatska numeracija', 'p.numbered === true || ', '', [row(1, 'OKVIR', { ...h, numbered: true }), row(2, 'Kratko.'), row(3, 'Sažetak', h)]],
-    ['tekuci tekst', 'if (!preliminary && isRunningText(p))', 'if (false)', [row(1, 'OKVIR', h), row(2, BODY), row(3, 'Sažetak', h)]],
-    ['prednji dijelovi', '{ preliminary = true;', '{ preliminary = false;', [...COVER, row(4, 'ZAHVALA', h), row(5, BODY), row(6, 'SAŽETAK', h)]],
-    ['sazetak i sadrzaj', 'BODY_SECTIONS.has(name) || ', '', [...COVER, row(4, 'Sadržaj'), row(5, 'OKVIR', h), row(6, '1. UVOD', h)]],
+    ['tekst iza naslova', 'prose < 0 ? -1 : next(prose, isTitleLike, to)', '-1', [row(1, 'OKVIR', h), row(2, BODY), row(3, 'REZULTATI', h)]],
+    ['prednji dijelovi', '&& !PRELIMINARY.test(sectionName(p.text))', '', [...COVER, row(4, 'ZAHVALA', { ...h, pageStart: true }), row(5, BODY), row(6, 'SAŽETAK', h)]],
+    ['sazetak i sadrzaj', 'FRONT_SECTIONS.has(name) || ', '', [...COVER, row(4, 'Sadržaj'), row(5, 'OKVIR', h), row(6, '1. UVOD', h)]],
+    ['recenica medju elementima naslovnice', 'if (last < 0) start', 'if (page.some(isProse)) start', [row(1, 'Fakultet'), row(2, BODY), row(3, 'NASLOV', h), row(4, 'Zagreb, 2026.', { pageEnd: true }), row(5, '1. UVOD', h)]],
+    ['prvi naslov iza naslovnice', 'if (heading >= 0) return', 'if (false) return', [...COVER, row(4, 'OKVIR', { ...h, pageStart: true }), row(5, 'Kratko.'), row(6, '1.1. Pojam', h)]],
+    ['druga naslovnica', 'const cover = bounded &&', 'const cover = false &&', [...COVER, row(4, 'NASLOV', { ...h, pageStart: true }), row(5, 'Zagreb, 2026.', { pageEnd: true }), row(6, 'OKVIR', h)]],
+    ['sadrzaj ispred naslovnice', '? after.last >= 0', '? false', [row(1, 'Sadržaj', h), row(2, 'Fakultet'), row(3, 'NASLOV', h), row(4, 'Zagreb, 2026.', { pageEnd: true }), row(5, '1. UVOD', h)]],
+    ['naslov rada nalik poglavlju', ': front.confident && after.placeYear >= 0', ': false', [row(1, 'Fakultet'), row(2, '1. SVJETSKI RAT', h), row(3, 'Zagreb, 2026.', { pageEnd: true }), row(4, '1. UVOD', h)]],
   ])('MUTANT: %s', async (_name, from, to, paragraphs) => {
     const mutated = await withMutants([{ relative: 'src/shared/cover-section.ts', mutate: (s) => once(s, from, to) }], (mod) => [...mod.coverParagraphIndices(paragraphs)]);
     expect(mutated).not.toEqual([...coverParagraphIndices(paragraphs)]);
@@ -169,7 +252,7 @@ describe('pocetak rada', () => {
 
 describe('granica u XML zapisu za svaku vrstu prijeloma', () => {
   const xmlOf = (brk: Break, trace: boolean) => {
-    const spec = build([pagesOf('naslovnica').pages[0], [H('OKVIR'), { text: 'Kratko.' }]], brk, trace, false);
+    const spec = build([[...pagesOf('naslovnica').pages[0].slice(0, 2), C('Zagreb')], [H('OKVIR'), { text: 'Kratko.' }]], brk, trace, false);
     return [`<w:body>${spec.paragraphs.map((p) => p.raw).join('')}<w:sectPr/></w:body>`, spec.stylesXml!] as const;
   };
   it.each<[string, Break, boolean, string, string]>([
@@ -187,6 +270,6 @@ describe('granica u XML zapisu za svaku vrstu prijeloma', () => {
 
   it('vrstu prijeloma odredjuje sljedeci odjeljak: continuous ne zavrsava stranicu', () => {
     const [xml, styles] = xmlOf('section', false);
-    expect([...coverIndicesOfXml(xml.replace('<w:sectPr/></w:body>', '<w:sectPr><w:type w:val="continuous"/></w:sectPr></w:body>'), styles)]).toEqual([]);
+    expect([...coverIndicesOfXml(xml.replace('<w:sectPr/></w:body>', '<w:sectPr><w:type w:val="continuous"/></w:sectPr></w:body>'), styles)]).toEqual([2, 4]);
   });
 });
