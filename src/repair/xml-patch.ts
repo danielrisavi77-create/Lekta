@@ -21,7 +21,8 @@
 // pa je rizik realno ogranicen na rucno/adversarijalno sastavljen docx, ne na prave studentske
 // radove. Puno rjesenje (kontekst navodnika kroz cijelu datoteku) je izvan opsega Faze 2.
 
-import { HEADING_STYLE_NAME_RE } from './heading-case.ts';
+import { HEADING_STYLE_NAME_RE, headingStyleLevels, paragraphHeadingLevel } from './heading-case.ts';
+import { isFrontMatterHeading } from '../audits/metrics.ts';
 import { inheritedHeadingAlignments } from './fixed-box-guard.ts';
 import { elementTokens } from './ooxml-child-order.ts';
 import { TITLE_PAGE_MAX_PARAGRAPHS } from '../shared/cover-section.ts';
@@ -1518,6 +1519,50 @@ export function patchHeadingFormat(stylesXml: string, level: number, spec: Headi
   for (const k of Object.keys(after)) foundAttrs[k] = true;
   if (!changed) return { ...NO_OP, xml: stylesXml, found: foundAttrs };
   return { xml: stylesXml.slice(0, found.start) + block + stylesXml.slice(found.end), applied: true, before, after, found: foundAttrs };
+}
+
+/**
+ * Izravno poravnanje (`w:jc` u odlomku) naslova zadanih razina, koje nadjacava stil i kad je stil vec lijevo.
+ *
+ * Dira samo naslove koje mjeri `auditHeadingRules`: izuzeti (sadrzaj, sazetak, literatura) i odlomci u
+ * tekstualnim okvirima ostaju kakvi jesu. Izravni zapis se brise kad je stil odlomka vec poravnat lijevo;
+ * inace se postavlja lijevo, jer bi brisanje otkrilo poravnanje stila koji popravak nije dirao.
+ */
+export function clearDirectHeadingAlignment(
+  documentXml: string,
+  stylesXml: string,
+  levels: readonly number[],
+): { xml: string; byLevel: Map<number, number> } {
+  const byLevel = new Map<number, number>();
+  const styleLevels = headingStyleLevels(stylesXml);
+  const textBoxes = balancedRanges(documentXml, 'w:txbxContent');
+  let xml = documentXml;
+  for (const range of paragraphRanges(documentXml).reverse()) {
+    const original = documentXml.slice(range.start, range.end);
+    if (!original.includes('<w:jc') || textBoxes.some(([open, close]) => range.start > open && range.start < close)) continue;
+    const nested = balancedRanges(original, 'w:txbxContent').map(([open, close]) => original.slice(open, close));
+    let block = original;
+    nested.forEach((box, index) => { block = block.replace(box, () => `<lekta-okvir-${index}/>`); });
+    const level = paragraphHeadingLevel(block, styleLevels);
+    if (level === null || !levels.includes(level)) continue;
+    const text = [...block.matchAll(/<w:t(?:\s[^>]*)?>([^<]*)<\/w:t>/g)].map((m) => decodeXmlText(m[1])).join('');
+    if (!text.trim() || isFrontMatterHeading(text)) continue;
+    const styleId = maskAll(block, ['w:pPrChange']).match(/<w:pStyle\b[^>]*w:val="([^"]*)"/)?.[1];
+    const style = styleId === undefined ? null : findStyleBlock(stylesXml, styleId);
+    const styleJc = style ? findDirectChild(style.block, 'w:jc', ['w:rPr', 'w:pPrChange'])?.tag : undefined;
+    const styleLeft = /w:val="(?:left|start)"/.test(styleJc ?? '');
+    const result = withContainer(block, 'w:pPr', ['w:pPr'], ['w:rPr'], (inner) => {
+      const same = { inner, changed: false, before: {}, after: {} };
+      const jc = findDirectChild(inner, 'w:jc', ['w:rPr', 'w:pPrChange']);
+      if (!jc || /w:val="(?:left|start)"/.test(jc.tag) || !/w:val="[^"]+"/.test(jc.tag)) return same;
+      return { ...same, inner: inner.slice(0, jc.start) + (styleLeft ? '' : '<w:jc w:val="left"/>') + inner.slice(jc.end), changed: true };
+    });
+    if (!result.changed) continue;
+    const next = result.inner.replace(/<lekta-okvir-(\d+)\/>/g, (_m, index: string) => nested[Number(index)]);
+    xml = xml.slice(0, range.start) + next + xml.slice(range.end);
+    byLevel.set(level, (byLevel.get(level) ?? 0) + 1);
+  }
+  return { xml, byLevel };
 }
 
 /**

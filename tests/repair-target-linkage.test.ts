@@ -14,11 +14,14 @@ import { classifyFixabilityById, dimensionForCheckId } from '../src/analysis/che
 import { ensureRepairMapHeavy, repairEntriesFor } from '../src/profiles/profile-runtime-maps';
 import { applyFixers } from '../src/repair/apply-fixers';
 import { buildDefaultRepairRequests, defaultSelectedItems } from '../src/repair/default-selection';
+import { ZipReader } from '../src/docx/parser';
 import { summarizeRepairOutcome } from '../src/repair/repair-outcome';
+import { verifiedOutcomeFrom } from '../src/repair/repair-outcome-verified';
+import { clearDirectHeadingAlignment } from '../src/repair/xml-patch';
 import { CHECK_ID_BY_TITLE, stableCheckId } from '../src/scoring/check-id-registry';
 import { buildAllRepairableItems } from '../src/ui/repair-item-assembly';
 import * as repairItems from '../src/ui/repair-items';
-import { buildFindingViewModels } from '../src/ui/finding-view-model';
+import { buildFindingViewModels, findingCardHtml } from '../src/ui/finding-view-model';
 import { buildDocx, type DocSpec } from './helpers/docx-builder';
 import { once, withMutants } from './helpers/source-mutant';
 import { untargetedResolvedChecks } from './real-corpus/harness';
@@ -71,11 +74,12 @@ async function repair(spec: DocSpec, profileId: string) {
   const requests = buildDefaultRepairRequests(items);
   const applied = await applyFixers(bytes, requests);
   expect(applied.integrityFailure ?? null).toBeNull();
+  const unzip = (b: Uint8Array) => new ZipReader(b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength) as ArrayBuffer).text('word/document.xml');
   const second = await applyFixers(applied.docxBytes, requests);
   expect(second.changelog).toEqual([]);
   const after: any = await analyze(applied.docxBytes);
   const outcome = summarizeRepairOutcome({ before: before.checks, after: after.checks, selected: defaultSelectedItems(items) });
-  return { before, after, items, outcome };
+  return { before, after, items, outcome, changelog: applied.changelog, documentXml: String(await unzip(applied.docxBytes)) };
 }
 
 const body = (n: number) => Array.from({ length: n }, (_, i) => ({ text: `Običan odlomak rada broj ${i} s dovoljno teksta za mjerenje.`, font: 'Times New Roman', sizePt: 12, jc: 'both' as const, spacing15: true }));
@@ -114,6 +118,62 @@ describe('stavka popravka imenuje provjeru koju popravlja', () => {
     expect(classifyFixabilityById('structure.heading.align')).toMatchObject({ fixability: 'assisted', fixId: 'heading-format-fixer' });
   });
 
+  const LEFT_STYLES = '<w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
+    + '<w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/></w:style>'
+    + '<w:style w:type="paragraph" w:styleId="Heading1"><w:name w:val="heading 1"/><w:basedOn w:val="Normal"/><w:pPr><w:jc w:val="left"/></w:pPr></w:style>'
+    + '<w:style w:type="paragraph" w:styleId="Moj"><w:name w:val="Naslov 2"/><w:pPr><w:jc w:val="right"/></w:pPr></w:style></w:styles>';
+
+  it('poravnanje zapisano izravno na naslovu: ocisceno, a izuzeti naslov i velicina ostaju', async () => {
+    const heading = (text: string) => ({ text, styleId: 'Heading1', jc: 'center' as const, font: 'Times New Roman', sizePt: 12 });
+    const { before, after, items, outcome, changelog, documentXml } = await repair({ stylesXml: LEFT_STYLES, paragraphs: [heading('SAŽETAK'), heading('1. UVOD'), ...body(6)] }, 'pravo-integrirani-diplomski');
+    const align = (r: any) => { const c = r.checks.find((x: any) => x.id === 'structure.heading.align'); return [c.status, c.earned, c.max]; };
+    expect(align(before)).toEqual(['warn', 1, 3]);
+    expect(before.checks.find((c: any) => c.id === 'structure.heading.format').status).toBe('pass');
+    const item = items.find((i) => i.fixerId === 'heading-format-fixer')!;
+    expect((item.params.targets as object[]).every((t) => Object.keys(t).join() === 'level,alignLeft')).toBe(true);
+    expect(align(after)).toEqual(['pass', 3, 3]);
+    expect(outcome.resolved).toContain('structure.heading.align');
+    const change = changelog.find((c: any) => c.fixerId === 'heading-format-fixer');
+    expect(JSON.stringify(change)).toContain('slijeva');
+    expect(JSON.stringify(change)).not.toMatch(/\d pt|podebljano/);
+    // Od dva centrirana naslova ostaje centriran samo izuzeti.
+    const centered = documentXml.match(/<w:p>(?:(?!<\/w:p>)[\s\S])*<w:jc w:val="center"\/>[\s\S]*?<\/w:p>/g) ?? [];
+    expect(centered).toHaveLength(1);
+    expect(centered[0]).toContain('SAŽETAK');
+  });
+
+  it('ciscenje izravnog poravnanja: stil koji nije lijevo, okvir, stara revizija i druga razina', () => {
+    const p = (style: string, jc: string, text: string, extra = '') => `<w:p><w:pPr><w:pStyle w:val="${style}"/>${jc}${extra}</w:pPr><w:r><w:t>${text}</w:t></w:r></w:p>`;
+    const center = '<w:jc w:val="center"/>';
+    const run = (xml: string, levels = [1, 2]) => clearDirectHeadingAlignment(`<w:body>${xml}</w:body>`, LEFT_STYLES, levels).xml.slice(8, -9);
+    expect(run(p('Heading1', center, '1. Uvod'))).toBe(p('Heading1', '', '1. Uvod'));
+    expect(run(p('Moj', center, '1.1. Metode'))).toBe(p('Moj', '<w:jc w:val="left"/>', '1.1. Metode'));
+    const revision = `<w:pPrChange w:id="1"><w:pPr>${center}</w:pPr></w:pPrChange>`;
+    for (const same of [p('Heading1', '', '1. Uvod', revision), p('Normal', center, 'Citat'), p('Heading1', center, 'Sa&#382;etak'), `<w:p><w:r><w:txbxContent>${p('Heading1', center, 'Okvir')}</w:txbxContent></w:r></w:p>`]) expect(run(same)).toBe(same);
+    expect(run(p('Moj', center, '1.1. Metode'), [1])).toBe(p('Moj', center, '1.1. Metode'));
+  });
+
+  it('MUTANT: ciscenje bez izuzetih naslova dira sazetak', async () => {
+    const doc = '<w:body><w:p><w:pPr><w:pStyle w:val="Heading1"/><w:jc w:val="center"/></w:pPr><w:r><w:t>Sažetak</w:t></w:r></w:p></w:body>';
+    const out = await withMutants([{
+      relative: 'src/repair/xml-patch.ts', mutate: (s) => once(s, '|| isFrontMatterHeading(text)', ''),
+    }], (mod) => mod.clearDirectHeadingAlignment(doc, LEFT_STYLES, [1]).xml);
+    expect(clearDirectHeadingAlignment(doc, LEFT_STYLES, [1]).xml).toBe(doc);
+    expect(out).not.toBe(doc);
+  });
+
+  it('sadrzaj: kartica nudi popravak tocno kad stavka postoji', async () => {
+    const run = async (paragraphs: DocSpec['paragraphs']) => {
+      const { before, items } = await repair({ paragraphs: [...paragraphs, ...body(6)] }, 'fpzg-politologija-diplomski');
+      const finding = buildFindingViewModels(before).find((f) => f.title === 'Nije pronađen sadržaj')!;
+      const item = repairItems.pickTargetItem(finding.matchKeys, items);
+      const button = findingCardHtml(finding, true).includes('data-finding-repair');
+      return [item?.fixerId, finding.fixability, finding.autoRepairable, button];
+    };
+    expect(await run([{ text: 'Sadržaj', styleId: 'Heading1' }])).toEqual(['toc-field-fixer', 'auto', true, true]);
+    expect(await run([])).toEqual([undefined, 'manual', false, false]);
+  });
+
   it('sadrzaj: stavka se veze uz provjeru samo kad provjera pada', () => {
     const check = (status: string, earned: number) => ({ id: 'toc.present', title: 'Sadržaj dokumenta', status, max: 5, earned });
     const item = (c: object) => repairItems.tocFieldItem({ checks: [c], details: { sadrzajParagraphIndex: 3 } }, { requireToc: true })[0];
@@ -129,6 +189,18 @@ describe('ishod: nalaz koji je nestao usput nije rucna obveza', () => {
     expect(run([{ ...failing, status: 'pass', earned: 3 }])).toEqual([]);
     expect(run([failing])).toEqual(['page.size.a4']);
     expect(run([])).toEqual(['page.size.a4']);
+  });
+
+  it.each([
+    ['0/0', { status: 'warn', earned: 0, max: 0 }],
+    ['0/0 pass', { status: 'pass', earned: 0, max: 0 }],
+    ['unmeasurable', { status: 'unmeasurable', earned: 0, max: 0 }],
+  ])('neizmjereno poslije popravka (%s) nije rijeseno ni u jednom ishodu', (_ime, state) => {
+    const after = [{ ...failing, ...state }];
+    const selected = [{ ruleId: 'r', matchKeys: ['Format stranice A4'] }];
+    expect(summarizeRepairOutcome({ before: [failing], after, selected: [] }).manualOnly).toEqual(['page.size.a4']);
+    expect(summarizeRepairOutcome({ before: [failing], after, selected })).toMatchObject({ kind: 'none', resolved: [], unresolved: ['page.size.a4'] });
+    expect(verifiedOutcomeFrom({ before: [failing], after, selected, skippedRuleIds: [], integrity: 'passed' })).toMatchObject({ resolvedIds: [], unresolvedIds: ['page.size.a4'], regressedIds: [] });
   });
 
   it('mjerac nad korpusom prijavljuje rijesenu, a neciljanu provjeru', () => {

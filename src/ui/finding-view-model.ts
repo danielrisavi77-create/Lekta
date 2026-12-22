@@ -4,6 +4,7 @@ import type { Fixability, TriageFinding, TriageModel } from '../analysis/triage'
 import { collectFootnoteAnchors, collectIssueAnchors } from '../preview/preview-anchors';
 import { safeHref } from '../utils/helpers';
 import { publicSourceUrl } from '../shared/source-url.mjs';
+import { TOC_FIELD_LIVE, tocFieldAnchor } from './toc-offer';
 import { suggestTool, type ToolSuggestion } from './tool-suggestions';
 
 export type FindingSeverity = 'error' | 'warning' | 'info';
@@ -81,6 +82,9 @@ export interface FindingResultInput {
     sources?: Array<{ title?: string; url?: string }>;
     documentDate?: string;
     verifiedAt?: string;
+    /** Sidro i stanje TOC polja: o njima ovisi postoji li stavka popravka sadrzaja. */
+    sadrzajParagraphIndex?: number | null;
+    hasTocField?: boolean;
     /** Hash pravila stvarno primijenjenih pri analizi (app.ts profileFingerprint); koristi ga
      * LektaResult v1 (src/integrations/lekta-result.ts) kao rulesetVersion. */
     profileFingerprint?: string;
@@ -189,7 +193,9 @@ export function buildFindingViewModels(
     const triage = matchingTriage(issue, check, result.details?.triage);
     // Margine same naslovnice popravak namjerno ne dira (`buildRepairableItems`), pa ni kartica ne nudi.
     const manual = check?.coverOnly === true || (check?.id === 'structure.sections.profile' && sectionTargets === 0);
-    const fixability = manual ? 'manual' : triage?.fixability || 'manual';
+    // Popravak sadrzaja postoji samo uz naslov "Sadrzaj" kao sidro, pa ponudu odreduje stavka, ne mapa.
+    const tocOffered = TOC_FIELD_LIVE && check?.id === 'toc.present' && check.max > 0 && tocFieldAnchor(result.details) !== null;
+    const fixability = manual ? 'manual' : tocOffered ? 'auto' : triage?.fixability || 'manual';
     const base = `finding:${slug(issue.category)}:${slug(issue.title)}`;
     const duplicate = used.get(base) || 0;
     used.set(base, duplicate + 1);
@@ -208,7 +214,7 @@ export function buildFindingViewModels(
       ...(source ? { source } : {}),
       scope: scopeFor(issue, triage, check?.id),
       fixability,
-      autoRepairable: !manual && !!triage?.fixId,
+      autoRepairable: !manual && (tocOffered || !!triage?.fixId),
       matchKeys: [...new Set([issue.title, check?.coverOnly ? undefined : check?.title].filter((v): v is string => !!v))],
       ...(tool ? { tool } : {}),
       status: state.status,

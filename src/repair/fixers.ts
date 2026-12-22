@@ -34,6 +34,7 @@ import {
   documentHasTocField,
   findParagraphEndAfterMatch,
   patchHeadingFormat,
+  clearDirectHeadingAlignment,
   patchHeadingParagraphs,
   ensureHeadingStyles,
   markTocFieldsDirty,
@@ -621,7 +622,8 @@ export interface HeadingLevelTarget extends HeadingFormatSpec { level: number }
  *
  * Popravlja se kroz ugradjene stilove `HeadingN`, jedno po razini, i to ATOMSKI po razini:
  * razina bez odgovarajuceg stila u dokumentu se tiho preskace (nema naslova te razine), a fixer
- * kao cjelina uspije ako je popravio bar jednu razinu.
+ * kao cjelina uspije ako je popravio bar jednu razinu. Izravno poravnanje na odlomku nadjacava stil,
+ * pa se uz `alignLeft` cisti i ono (`clearDirectHeadingAlignment`).
  *
  * IZVAN OPSEGA (svjesno): velika slova i numeriranje naslova. Oboje mijenja ILI TEKST ILI
  * znacenje: velika slova bi trazila prepisivanje teksta (w:caps mijenja samo prikaz, a provjera
@@ -634,27 +636,36 @@ export function headingFormatFixer(parts: DocxXmlParts, targets: HeadingLevelTar
   const afterBits: string[] = [];
   let sawFound = false; // barem jedna razina je pronadjena vec na cilju (already-ok signal)
 
-  for (const t of targets) {
+  const patched = targets.map((t) => {
     const res = patchHeadingFormat(stylesXml, t.level, t);
-    if (!res.applied) {
-      if (Object.values(res.found ?? {}).some(Boolean)) sawFound = true;
-      continue;
-    }
-    stylesXml = res.xml;
+    if (res.applied) stylesXml = res.xml;
+    else if (Object.values(res.found ?? {}).some(Boolean)) sawFound = true;
+    return { t, res };
+  });
+  const direct = clearDirectHeadingAlignment(parts.documentXml, stylesXml, targets.filter((t) => t.alignLeft).map((t) => t.level));
+
+  for (const { t, res } of patched) {
+    const cleared = direct.byLevel.get(t.level) ?? 0;
+    if (!res.applied && !cleared) continue;
     doneLevels.push(String(t.level));
     const desc: string[] = [];
     if (res.after['velicina']) desc.push(`${Number(res.after['velicina']) / 2} pt`);
     if (res.after['podebljano']) desc.push('podebljano');
     if (res.after['kurziv']) desc.push('kurziv');
-    if (res.after['poravnanje']) desc.push('slijeva');
+    if (res.after['poravnanje'] || cleared) desc.push('slijeva');
     if (desc.length) afterBits.push(`razina ${t.level}: ${desc.join(', ')}`);
     const wasSize = res.before['velicina'];
-    beforeBits.push(`razina ${t.level}: ${wasSize ? `${Number(wasSize) / 2} pt` : UNSET_LABEL}`);
+    // Bez promjene velicine i isticanja jedini je opis prijasnjeg stanja poravnanje.
+    const onlyAlign = !res.after['velicina'] && !res.after['podebljano'] && !res.after['kurziv'];
+    const was = wasSize ? `${Number(wasSize) / 2} pt`
+      : onlyAlign && (cleared || res.before['poravnanje']) ? `poravnanje ${cleared ? 'izravno na naslovu' : ALIGNMENT_LABELS[res.before['poravnanje']] ?? res.before['poravnanje']}`
+        : UNSET_LABEL;
+    beforeBits.push(`razina ${t.level}: ${was}`);
   }
 
   if (!doneLevels.length) return NO_OP(parts, sawFound ? 'already-ok' : 'no-target');
   return {
-    parts: { ...parts, stylesXml },
+    parts: { ...parts, stylesXml, documentXml: direct.xml },
     applied: true,
     beforeLabel: `Naslovi (${beforeBits.join('; ')})`,
     afterLabel: `Naslovi (${afterBits.join('; ')})`,
