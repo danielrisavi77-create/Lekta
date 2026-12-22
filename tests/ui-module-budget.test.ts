@@ -165,7 +165,8 @@ function bajtova(rel: string): number {
 // 329885 -> 265534 (2026-12-22), -64351 B, izmjereno (bez CR): jezik i citati (results/language-panels.ts),
 // spremnost za predaju (submission-readiness.ts), kartica profila (profile-note.ts), QA i postavke
 // (registry-diagnostics.ts, setup-form.ts).
-const BUDZET_APP = 265347;
+// 265347 -> 265324: ishod istoga rada u src/ui/same-paper-outcome.ts, literatura u server-repair-request.ts.
+const BUDZET_APP = 265324;
 // UKUPNI BUDZET `src/ui` JE UKINUT 2026-09-09, odlukom vlasnika. Ovo je zapis zasto, jer bi bez
 // njega sljedeca sesija guard vratila.
 //

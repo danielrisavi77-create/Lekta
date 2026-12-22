@@ -6,19 +6,34 @@
  */
 import { describe, expect, it, vi } from 'vitest';
 import {
-  otkljucavanje, provjeraLokalnogPopravka, provjeraServerskogPopravka, skokNaNalaz, slanjeMaknutog, trakaPreporuke,
+  otkljucavanje, otkljucavanjeIstogRada, popravakIstogRada, provjeraCekaAnalizu, provjeraLokalnogPopravka, provjeraServerskogPopravka, skokNaNalaz, slanjeMaknutog, trakaPreporuke,
   type Izmjena,
 } from './helpers/zastarjeli-rad';
 
 vi.mock('../src/shared/ui-boot', () => ({}));
 
-const TOKOVI: ReadonlyArray<readonly [ime: string, tok: (i?: Izmjena) => Promise<string[]>, izmjena: Izmjena, problem: string]> = [
+const TOKOVI: ReadonlyArray<readonly [ime: string, tok: (i?: Izmjena) => Promise<string[]>, izmjena: Izmjena, problem: string | string[]]> = [
   ['otkljucani izvjestaj ostaje uz svoj rad', otkljucavanje,
-    ["r.fullReport=out.report;r.fullReportSlotId=out.slotId||null;if(r===currentResult){renderResult(r);", 'currentResult.fullReport=out.report;currentResult.fullReportSlotId=out.slotId||null;if(currentResult){renderResult(currentResult);'],
+    ["r.fullReport=out.report;r.fullReportSlotId=out.slotId||null;if(r===currentResult&&$('#progressView').classList.contains('hidden')){renderResult(r);", 'currentResult.fullReport=out.report;currentResult.fullReportSlotId=out.slotId||null;if(currentResult){renderResult(currentResult);'],
     'izvjestaj prvoga rada prikazan uz drugi'],
   ['maknuti rad se ne salje na popravak', slanjeMaknutog,
-    ['   if(r!==currentResult||selectedDocx!==file)return; // rad je u medjuvremenu maknut: ne salje se\n', ''],
+    ['   if(poslan.result!==currentResult||selectedDocx!==poslan.file)return; // rad je u medjuvremenu maknut: ne salje se\n', ''],
     'maknuti rad je poslan na popravak'],
+  ['otkljucani izvjestaj prelazi na novi rezultat istoga rada', otkljucavanjeIstogRada,
+    ["m=n&&n!==r?await RP.takeUnlockedReport(n,resultFile):''", "m=''"],
+    ['izvjestaj nije prikazan na novom rezultatu', 'nema poruke o otkljucanom izvjestaju']],
+  ['otkljucani izvjestaj ceka novu analizu istoga rada', (i) => otkljucavanjeIstogRada(i, 'tijekom nove analize'),
+    ['const otkljucan=await RP.takeUnlockedReport(result,docxFile);', "const otkljucan='';"],
+    ['izvjestaj nije prikazan na novom rezultatu', 'nema poruke o otkljucanom izvjestaju']],
+  ['isti rad ne dobiva drugi popravak dok prvi traje', popravakIstogRada,
+    [' const poslan=r===currentResult?await RP.sentRepairFor<any,RepairPanelHandle>(selectedDocx):null;', ' const poslan: any=null;'],
+    ['novi panel nudi slanje ispocetka']],
+  ['popravak gotov tijekom nove analize ostaje dostupan', (i) => popravakIstogRada(i, 'tijekom nove analize'),
+    ["RP.settleSentRepair(poslan,!repairOutcomeUnknown&&poslan.result===currentResult&&!$('#resultView').classList.contains('hidden'));", 'RP.settleSentRepair(poslan,true);'],
+    ['novi panel nudi slanje ispocetka']],
+  ['provjera popravka ne prekida glavnu analizu', provjeraCekaAnalizu,
+    ['    await Promise.allSettled([_glavna,_spec.promise]); // ne prekidaj analizu koju korisnik ceka\n', ''],
+    ['provjera popravka krenula je usred glavne analize']],
   ['serverski popravak se provjerava profilom svojeg izvjestaja', provjeraServerskogPopravka,
     ['analyzeDocxOffThread(f,analyzed,r.settings,()=>{},{skipFinalDelay:true})', 'analyzeDocxOffThread(f,analyzedProfile,r.settings,()=>{},{skipFinalDelay:true})'],
     'popravljeni rad provjeren tudjim profilom'],
@@ -36,7 +51,16 @@ const TOKOVI: ReadonlyArray<readonly [ime: string, tok: (i?: Izmjena) => Promise
 describe('rad se promijeni dok tok jos traje', () => {
   it.each(TOKOVI)('%s', async (_ime, tok, izmjena, problem) => {
     expect(await tok(), 'stvarni kod').toEqual([]);
-    expect(await tok(izmjena), 'vracen stari kod').toEqual([problem]);
+    expect(await tok(izmjena), 'vracen stari kod').toEqual([problem].flat());
+  }, 120_000);
+
+  it('izvjestaj po drugim postavkama ne prelazi na novi rezultat, nego trazi novi klik', async () => {
+    expect(await otkljucavanjeIstogRada(undefined, 'poslije nove analize', 'graduate')).toEqual([]);
+    expect(await otkljucavanjeIstogRada(undefined, 'tijekom nove analize', 'graduate')).toEqual([]);
+  }, 120_000);
+
+  it('drugi rad ne dobiva tudji popravak, a prvi ga po povratku ima', async () => {
+    expect(await popravakIstogRada(undefined, 'poslije nove analize', true)).toEqual([]);
   }, 120_000);
 
   it('kontrola: bez promjene rada izvjestaj se prikaze, rad se posalje, a skok oznaci nalaz', async () => {

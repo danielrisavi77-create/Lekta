@@ -12,7 +12,6 @@ import { setSiteChromePlate } from '../shared/site-chrome';
 // pa njegov kod ispada iz landing chunka.
 import { issue, scoreMeta } from '../scoring/checks';
 import { toReportWorkType } from '../report/report-work-type';
-import { REPAIR_MAX_REFERENCES } from '../report/repair-contract';
 import { tierFor } from '../report/pricing';
 import { estimateWorkType, workTypeMismatchLevel, TIER_RANK } from '../report/work-type-estimate';
 import { fetchRetailCatalog, liveRetailSlot, liveSlotWindowDays } from '../catalog/products-catalog';
@@ -59,6 +58,7 @@ import { expire } from './rad-entry';
 import { profileClaimFor, claimSentence } from './profile-claim';
 import { decideFinding, documentKey, pruneFindingDecisions, restoreFindingDecisions } from './finding-decisions';
 import { buildFindingViewModels, findingCardHtml, topFindings, type FindingSessionState, type FindingViewModel } from './finding-view-model';
+import { pluralHr } from './results/plural-hr';
 import { beginResultRender, settleResultRenderAfter } from './result-ready-signal';
 import { renderProgressScan, startLiveAnalysis, revealLiveAnalysis } from './progress-scan';
 import { NEMA_SLUZBENIH_PRAVILA, OPCA_PROVJERA, bezSluzbenihPravila, natpisStatusa, ocjenaRezultata, ocjenaZaIzvoz, ocjenaZapisa, razlogBezOcjene, sluzbenaOcjena } from './official-score';
@@ -859,6 +859,7 @@ async function startSpeculativeAnalysis(){
  _spec={key,promise,file,pct:0,msg:'',adopted:false};
  promise.catch(()=>{if(_spec.promise===promise&&!_spec.adopted)clearSpec()}); // cancel/greska: stvarni run ce gresku ponoviti korisniku
 }
+let _glavna: Promise<any>|null=null;
 async function runAnalysis(){const trazen=selectedDocx;if(!trazen||!checkStudy())return;if(!browserSupportsDocxAnalysis(selectedDocx)){const err=$('#dropError'),msg='Ovaj preglednik ne podržava čitanje datoteka potrebno za analizu. Ažuriraj preglednik ili otvori aplikaciju u novijem Chromeu, Safariju ili Firefoxu.';if(err){err.textContent=msg;err.classList.remove('hidden')}$('#dropzone')?.classList.add('has-error');toast(msg);return}if(_intake.file===selectedDocx&&_intake.promise){const _iv=_intake.verdict||await _intake.promise;if(!selectedDocx||_intake.file!==selectedDocx)return;if(_iv.kind==='reject'){toast(_iv.message);return}}await ensureRulesForCurrentSelection(currentDefinitionId,ensureProfileRules);if(selectedDocx!==trazen)return;const {id,p}=currentProfile(),settings=buildAnalysisSettings(id,p);if(p.rulesUnavailable)toast(p.rulesOutdated?PRAVILA_SE_AZURIRAJU:'Pravila fakulteta nisu učitana; analiza ide po općoj provjeri, ne po pravilima fakulteta.');if(assumed().faculty||needsProfileConfirmation(p.statusKey,confirmed())){renderAnalyzeSummary(p);$('#analyzeProfile')?.scrollIntoView({behavior:'smooth',block:'center'});toast('Potvrdi profil prije analize: provjeri fakultet i studij.');return}const _dgv=_intake.file===selectedDocx?_intake.verdict:null;if(_dgv&&_dgv.kind==='ok'&&_dgv.suspicious&&!_intake.confirmedSuspicious){renderDocGateConfirm(_dgv);$('#analyzeProfile')?.scrollIntoView({behavior:'smooth',block:'center'});toast('Provjeri je li učitan pravi rad prije analize.');return}const _specHit=!!(_spec.promise&&_spec.file===selectedDocx&&_spec.key===specKey(selectedDocx,settings));if(_specHit)_spec.adopted=true;else invalidateSpeculative();const token=++_analyzeToken,analyzeBtn=$('#analyzeBtn'),docxFile=selectedDocx;if(analyzeBtn)analyzeBtn.disabled=true;clearPartFailure(runtimeDocument());withViewTransition(()=>{renderView('analiza')});startLiveAnalysis(p);{const fn=$('#progressFileName');if(fn){fn.textContent=docxFile?.name||'';fn.title=docxFile?.name||''}}progress(0,'Pripremam paketnu analizu');_netProbe=startNetworkProbe();if(_specHit)progress(Math.max(_spec.pct||0,4),_spec.msg||'Analiza već radi u pozadini');$('#progressView')?.scrollIntoView({behavior:'smooth',block:'start'});void trackEvent('analysis_started',{profileStatus:p.statusKey||'generic',workType:settings.workType||''});try{
  // Pomocne datoteke (PDF, metapodaci) NE smiju obarati glavnu analizu: neuspjeh se biljezi
  // kao stavka, a glavni .docx se svejedno analizira (F1).
@@ -868,7 +869,7 @@ async function runAnalysis(){const trazen=selectedDocx;if(!trazen||!checkStudy()
  const core=await safeAux(()=>docxCoreMetadata(docxFile),'metapodaci')||{};
  if(token!==_analyzeToken||selectedDocx!==docxFile)return; // prilozi prekinutog rada ne smiju prepisati priloge novoga
  currentPdfAudit=pdfAudit;currentMetadataAudit=metadataAudit;
- const result=_specHit&&_spec.promise?await _spec.promise:await analyzeDocxOffThread(docxFile,p,settings,progress);
+ const result=await(_glavna=_specHit&&_spec.promise?_spec.promise:analyzeDocxOffThread(docxFile,p,settings,progress));
  if(token!==_analyzeToken||selectedDocx!==docxFile)return; // pokrenuta je novija analiza; odbaci zastarjeli rezultat
  if(_specHit)clearSpec();
  await presentResult(result,{p,settings,docxFile,core},token,true);
@@ -887,7 +888,7 @@ async function presentResult(result: any,ulaz: any,token: number,live: boolean){
 // marginama, a upravo on govori da CIJELI izvjestaj nije reprezentativan (ako dokument nije
 // rad, odstupanje fonta je sum). Ne oduzima bodove (nije check). Uvjet je uzak (postRunSuspicion:
 // <1000 rijeci I nula naslova u Word stilovima) pa je lazna uzbuna na stvarnom radu neizgledna.
- if(_gw){result.issues=result.issues||[];result.issues.unshift(issue('error','structure','Dokument ne izgleda kao završni ili diplomski rad',`${_gw} Provjeri je li učitana prava datoteka; rezultat provjere za ovakav dokument nije reprezentativan.`,'Cijeli dokument'))}}if(live&&token===_analyzeToken&&selectedDocx===docxFile)await revealLiveAnalysis(result);if(token!==_analyzeToken||selectedDocx!==docxFile)return;currentResult=result;resultFile=docxFile;analyzedProfile=p;restoreFindingDecisions(findingStates,result);emitAnalyzerResultReady({file:docxFile,result});void trackEvent('analysis_completed',{profileStatus:p.statusKey||'generic',workType:settings.workType||'',issueCount:result.issues?.length||0});emitAnalysisOpportunitySignals(trackEvent,result,p.statusKey||'generic');withViewTransition(()=>{renderResult(currentResult);keepFocus('resultView',runtimeDocument())});saveAnalysisHistory(currentResult)}
+ if(_gw){result.issues=result.issues||[];result.issues.unshift(issue('error','structure','Dokument ne izgleda kao završni ili diplomski rad',`${_gw} Provjeri je li učitana prava datoteka; rezultat provjere za ovakav dokument nije reprezentativan.`,'Cijeli dokument'))}}if(live&&token===_analyzeToken&&selectedDocx===docxFile)await revealLiveAnalysis(result);const otkljucan=await RP.takeUnlockedReport(result,docxFile);if(token!==_analyzeToken||selectedDocx!==docxFile)return;currentResult=result;resultFile=docxFile;analyzedProfile=p;restoreFindingDecisions(findingStates,result);emitAnalyzerResultReady({file:docxFile,result});void trackEvent('analysis_completed',{profileStatus:p.statusKey||'generic',workType:settings.workType||'',issueCount:result.issues?.length||0});emitAnalysisOpportunitySignals(trackEvent,result,p.statusKey||'generic');withViewTransition(()=>{renderResult(currentResult);keepFocus('resultView',runtimeDocument())});if(otkljucan)toast(otkljucan);saveAnalysisHistory(currentResult)}
 // Ponovni pokusaj nakon pada dohvata. Rezultat vrijedi samo za profil po kojem je izracunat, pa se uz
 // promijenjen odabir rad analizira ponovno.
 function ponoviPrikaz(result: any,ulaz: any,token: number){
@@ -1585,7 +1586,7 @@ let _retailCatalog: any=null;
 async function ensureRetailCatalog(force?: any){if(_retailCatalog&&!force)return _retailCatalog;if(!paidOffersLive())return null;/* naplata OFF: ne diraj products tablicu (izbjegni 404 kad monetizacija nije deployana) */const supabaseUrl=String(productionConfig?.supabaseUrl||'').trim(),anonKey=String(productionConfig?.supabaseAnonKey||'').trim();if(!supabaseUrl||!anonKey)return null;try{_retailCatalog=await fetchRetailCatalog({supabaseUrl,anonKey})}catch(e: any){_retailCatalog=null}return _retailCatalog}
 function livePriceEur(workType: any){const p=liveRetailSlot(_retailCatalog,workType);return p&&isFinite(p.priceEur)?p.priceEur:null}
 function showPaywall(workType: any){const tier=tierFor(workType),price=tier?(livePriceEur(tier.workType)??tier.priceEur):0,label=tier?`${tier.label} (${eurLabel(price)})`:workType,ub=$('#unlockReport');if(checkoutConfigured()&&tier&&ub){ub.classList.remove('hidden');ub.disabled=false;ub.textContent=`Kupi paket: ${tier.label} · ${eurLabel(price)} →`;ub.onclick=()=>startReportCheckout(tier.workType);toast(`Za puni izvještaj potreban je paket: ${label}.`)}else{toast(`Za puni izvještaj potreban je paket: ${label}.`);document.querySelector('#pricing')?.scrollIntoView({behavior:'smooth'})}}
-async function handleUnlockReport(){const r=currentResult;if(!r)return;if(!reportEndpointConfigured()){toast('Puni izvještaj nije konfiguriran u ovom okruženju.');return;}const ub=$('#unlockReport');if(ub)ub.disabled=true;const token: any=await resolveAccessToken();if(authConfigured()&&!token){if(ub)ub.disabled=false;openAuth(()=>handleUnlockReport());return}try{const cfg={endpoint:String(productionConfig.reportEndpoint).trim()},workType=r.settings?.workType||$('#workType')?.value||'final';const out=await unlockReportRequest(r,workType,cfg,token);if(out.kind==='ok'){r.fullReport=out.report;r.fullReportSlotId=out.slotId||null;if(r===currentResult){renderResult(r);toast('Puni izvještaj je otključan.')}trackEvent('full_report_unlocked',{profileId:r.details?.profileDefinitionId||''});trackEvent('purchase_completed',{profileId:r.details?.profileDefinitionId||'',workType})}else if(out.kind==='paywall'){showPaywall(out.workType)}else if(out.kind==='unauthorized'){expire(openAuth,handleUnlockReport)}else if(out.kind==='rate_limited'){toast('Previše zahtjeva u kratko vrijeme. Pokušaj kasnije.')}else{toast('Puni izvještaj trenutačno nije dostupan.')}}catch(e: any){toast('Greška pri otključavanju izvještaja.')}finally{if(ub)ub.disabled=false}}
+async function handleUnlockReport(){const r=currentResult,file=resultFile;if(!r)return;if(!reportEndpointConfigured()){toast('Puni izvještaj nije konfiguriran u ovom okruženju.');return;}const ub=$('#unlockReport');if(ub)ub.disabled=true;const token: any=await resolveAccessToken();if(authConfigured()&&!token){if(ub)ub.disabled=false;openAuth(()=>handleUnlockReport());return}try{const cfg={endpoint:String(productionConfig.reportEndpoint).trim()},workType=r.settings?.workType||$('#workType')?.value||'final';const out=await unlockReportRequest(r,workType,cfg,token);if(out.kind==='ok'){r.fullReport=out.report;r.fullReportSlotId=out.slotId||null;if(r===currentResult&&$('#progressView').classList.contains('hidden')){renderResult(r);toast('Puni izvještaj je otključan.')}else{RP.holdUnlockedReport(r,file);const n=currentResult,m=n&&n!==r?await RP.takeUnlockedReport(n,resultFile):'';if(m&&n===currentResult){renderResult(n);toast(m)}}trackEvent('full_report_unlocked',{profileId:r.details?.profileDefinitionId||''});trackEvent('purchase_completed',{profileId:r.details?.profileDefinitionId||'',workType})}else if(out.kind==='paywall'){showPaywall(out.workType)}else if(out.kind==='unauthorized'){expire(openAuth,handleUnlockReport)}else if(out.kind==='rate_limited'){toast('Previše zahtjeva u kratko vrijeme. Pokušaj kasnije.')}else{toast('Puni izvještaj trenutačno nije dostupan.')}}catch(e: any){toast('Greška pri otključavanju izvještaja.')}finally{if(ub)ub.disabled=false}}
 // Prikaz punog izvjestaja: banner se pojavi tek kad server vrati fullReport (coverageTier +
 // traceToken). Do tada je skriven; teaser rezultat ostaje potpuno lokalan i besplatan.
 function renderFullReportBanner(r: any){const el=$('#fullReportBanner');if(!el)return;const fr=r&&r.fullReport;if(!fr){el.classList.add('hidden');el.innerHTML='';return}const tier=Number(fr.coverageTier)||0,labels=['Osnovna pokrivenost','Proširena pokrivenost','Verificirana pokrivenost (garancija)','Potpuna pokrivenost (garancija)'],tierLabel=labels[tier]||`Razina ${tier}`,token=fr.traceToken?`<span class="frb-token">trag: ${escapeHtml(String(fr.traceToken))}</span>`:'';const checks=Array.isArray(fr.checks)?fr.checks:[],cnt=(k: any)=>checks.filter((c: any)=>c&&c.confidence===k).length,scored=typeof fr.scoredCount==='number'?fr.scoredCount:checks.length-cnt('informational'),unver=typeof fr.unverifiedCount==='number'?fr.unverifiedCount:cnt('informational'),high=cnt('high'),med=cnt('medium'),low=cnt('low'),conf=`<span class="frb-conf">Bodovano: ${scored}${high||med||low?` (visoka ${high}, srednja ${med}, niska ${low})`:''}</span><span class="frb-conf frb-unver">Nepotvrđeno: ${unver}</span>`;el.classList.remove('hidden');const guaranteeBtn=guaranteeEligible()?`<button class="btn btn-secondary btn-sm" type="button" id="guaranteeOpen">Garancija točnosti (T2/T3) →</button>`:'';el.innerHTML=`<span class="frb-title"><i data-lucide="badge-check"></i> Puni izvještaj otključan</span><span class="frb-tier">${escapeHtml(tierLabel)}</span>${conf}${token}${guaranteeBtn}<p class="frb-note">Bodovana pravila nose oznaku pouzdanosti prema statusu profila; nepotvrđene stavke prikazuju se informativno i ne ulaze u ocjenu. Puni izvještaj je serverski potvrđen i bez vodenog žiga.${guaranteeEligible()?' Garancija pokriva točnost verificiranih bodovanih pravila, ne prihvaćanje rada.':''}</p>`;const _gb=$('#guaranteeOpen');if(_gb)_gb.onclick=openGuarantee;window.__lektaIcons?.()}
@@ -1625,6 +1626,8 @@ async function renderRepairSection(r: any){
  repairPanelForResult=null; repairPanelHandle=null; // dok se panel ne izgradi, nema sto pamtiti
  repairPanelItems=[]; repairPanelTextItems=[];
  try{
+ const poslan=r===currentResult?await RP.sentRepairFor<any,RepairPanelHandle>(selectedDocx):null;
+ if(poslan){if(r!==currentResult)return;RP.showSentRepair(poslan,mount,r,selectedDocx);({items:repairPanelItems,textItems:repairPanelTextItems,handle:repairPanelHandle}=poslan);repairPanelForResult=r;return}
  const defId=r.details?.profileDefinitionId; if(!defId) return;
  if(r!==currentResult||!analyzedProfile) return; // demo, zastarjeli rezultat ili nema snapshota
  await RP.ensureTemplatesHeavy();
@@ -1688,20 +1691,7 @@ async function renderRepairSection(r: any){
 // -> auth -> uploadRepair (repair-docx) -> preuzmi vraceni docx + lokalni recheck spremnosti.
 // Doslovni tekst rada ne ide u meta (samo otisak-struktura + sanitizirani signali). Fixer DEEP flag
 // se salje kao param (server pokrene ISTE fixere, tamne K5/K6/K7 sam preskace dok WS-4 ne prodje).
-// Hrvatska sklonidba uz broj: 1 izmjena, 2-4 izmjene, 5+ izmjena (iznimka 11-14 -> izmjena).
-function _plIzmjena(n: number){const d=n%10,dd=n%100;if(d===1&&dd!==11)return`${n} izmjena`;if(d>=2&&d<=4&&!(dd>=12&&dd<=14))return`${n} izmjene`;return`${n} izmjena`}
-// K4: literatura za provjeru postojanja u hrvatskom korpusu (placeni dodatak uz popravak). Naslov se
-// izvlaci ISTIM parserom kao besplatna CrossRef provjera, pa oba puta gledaju isti podatak. Reference
-// bez naslova ispadaju ODMAH ovdje, jer server indeksira pogotke po poziciji u POSLANOM nizu: kad bi
-// se filtriralo tek u buildRepairMeta, prikaz bi „tvoj navod” vezao uz krivu referencu.
-async function repairReferencesFrom(r: any){
- const {parseReference}=await import('../citations/parse-reference');
- return (r.details?.references||[])
-  .filter((x: any)=>x&&x.raw&&String(x.raw).trim())
-  .map((x: any)=>{const f: any=parseReference(String(x.raw),'auto').fields;const y=Number(f.year??x.year);return{title:String(f.title||'').trim(),year:Number.isFinite(y)?y:null,raw:String(x.raw)}})
-  .filter((x: any)=>x.title)
-  .slice(0,REPAIR_MAX_REFERENCES);
-}
+function _plIzmjena(n: number){return`${n} ${pluralHr(n,['izmjena','izmjene','izmjena'])}`}
 // Gornja granica uploada za popravak, USKLADJENA sa serverskim REPAIR_MAX_DOCX_BYTES (20 MB).
 // Bez ovoga korisnik potvrdi privolu, otvori se sesija i cijeli se dokument prenese uzalud da bi
 // tek server vratio 413. `uploadMaxBytes` iz konfiguracije NE vrijedi ovdje (gejta samo narudzbe).
@@ -1793,6 +1783,7 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
  // RE-20. Oba gumba blokiraju dvostruko slanje prije prvog awaita.
  let inFlight=false;
  let repairOutcomeUnknown=false;
+ const poslan: any={file,wrap,items,textItems,result:r};
  const localRepairConfirmations=new Map<string,{confirmationText:string;confirmedAt:string}>();
  async function go(confirmedMismatch: boolean, recoveryRetry=false){
   if(lockButton||inFlight||(repairOutcomeUnknown&&!recoveryRetry))return;
@@ -1820,7 +1811,7 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
    const chosen=[...chosenItems,...textItems.filter((it: any)=>okTextIds.has(it.ruleId))];
    // Mentorova iznimka putuje kao oznaka zahtjeva (server-repair-request.ts).
    const requests=chosen.map((it: any)=>RP.serverRepairRequest(it,deep));
-   const refsForCorpus=await repairReferencesFrom(r);
+   const refsForCorpus=await RP.repairReferencesFrom(r);
    const {buildRepairMeta}=await loadRepairClient();
    const {collectLocalRepairConfirmationReceipts}=await import('./local-repair-confirmation-flow');
    const confirmations=collectLocalRepairConfirmationReceipts(chosen,localRepairConfirmations);
@@ -1837,7 +1828,8 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
    // Kad provjeru vodi zaseban poziv, popis literature se uz dokument ne salje i server ju preskace.
    const meta=buildRepairMeta({references:refsForCorpus.map((x: any)=>({title:x.title,year:x.year})),sourceCheckSeparate,workType:toReportWorkType(r.settings?.workType||r.selection?.workType||'final'),requests,confirmations,words:r.stats?.officialWords||r.stats?.words||null,titleMarker:r.details?.titlePageWorkType||null,profileStatus:r.profileStatus||null,profileRef:r.details?.profileDefinitionId||null,fileName:r.file?.name||file.name||'rad.docx',confirmedMismatch,corpusConsent:corpusRow.checked()});
    const bytes=new Uint8Array(await file.arrayBuffer());
-   if(r!==currentResult||selectedDocx!==file)return; // rad je u medjuvremenu maknut: ne salje se
+   if(poslan.result!==currentResult||selectedDocx!==poslan.file)return; // rad je u medjuvremenu maknut: ne salje se
+   RP.holdSentRepair(poslan);
    // Krajnji rok: bez njega zaglavljen zahtjev drzi gumb u "Saljem" bez izlaza. Prekid se u
    // repair-clientu prevodi u citljivu poruku, ne u "mreznu gresku".
    const ac=new AbortController(),timer=setTimeout(()=>ac.abort(),REPAIR_TIMEOUT_MS);
@@ -1908,6 +1900,7 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
     // i gumb za usporedbu pojave niotkuda, a pri gresci korisnik nikad ne sazna da usporedba postoji.
     const recheck=addHtml('<p class="muted">Provjeravam popravljeni dokument…</p>');
     let repaired: RepairedReport|null=null;
+    await Promise.allSettled([_glavna,_spec.promise]); // ne prekidaj analizu koju korisnik ceka
     try{const f=new File([out.docxBytes as Uint8Array<ArrayBuffer>],out.fileName,{type:DOCX_MIME});const res: any=await analyzeDocxOffThread(f,analyzed,r.settings,()=>{},{skipFinalDelay:true});
      if(res)repaired={file:f,result:res};
      if(res&&res.score!=null&&r.score!=null){
@@ -2009,6 +2002,7 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
    clearTimeout(authTimer);
    inFlight=false;
    if(!lockButton){btn.textContent=orig;binding.controller.backToPlan();btn.disabled=repairOutcomeUnknown}
+   RP.settleSentRepair(poslan,!repairOutcomeUnknown&&poslan.result===currentResult&&!$('#resultView').classList.contains('hidden'));
   }
  }
  // Potvrdni korak i receipt stanje zive u lijeno ucitanom modulu.
@@ -2016,7 +2010,7 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
   const {confirmRepairSelection}=await import('./local-repair-confirmation-flow');
   confirmRepairSelection({consent,consentHint,consentRow,wrap,textItems,getCheckedItems,confirmBox,confirmations:localRepairConfirmations,onConfirmed:()=>void go(false)});
  };
- return RP.buildRepairPanelHandle(binding,items,deepToggle,wrap); // C6: isti ugovor handlea kao lokalni panel (dispose, onSelectionChange, deep)
+ poslan.handle=RP.buildRepairPanelHandle(binding,items,deepToggle,wrap);return poslan.handle; // C6: isti ugovor handlea kao lokalni panel (dispose, onSelectionChange, deep)
 }
 
 // Provjera prije predaje: cloud forenzika izvornosti. Sekcija (i tab) postoje

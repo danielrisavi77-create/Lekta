@@ -21,7 +21,8 @@ import { buildStandaloneReport } from './standalone-report';
 import { repairedReportLabel, showRepairedReport } from './repaired-report';
 import { renderDeadlineReminderToggleIfAvailable } from './deadline-reminder-toggle';
 import { renderRepairPanel, advancedFormFor, DEEP_TOGGLE_HTML, DEEP_CAPABLE, buildRepairItemList, buildRepairPanelHandle } from './repair-panel';
-import { serverRepairRequest } from './server-repair-request';
+import { repairReferencesFrom, serverRepairRequest } from './server-repair-request';
+import { holdSentRepair, holdUnlockedReport, sentRepairFor, settleSentRepair, showSentRepair, takeUnlockedReport } from './same-paper-outcome';
 import { bindRepairWorkflow } from './repair-workflow-binding';
 import { recoveryFor } from '../repair/recovery-policy';
 import { renderRepairRecovery } from './repair-recovery-view';
@@ -96,5 +97,7 @@ export const resultParts = {
   repairDoneHtml, repairDoneModel,
   SERVER_DELIVERY_PENDING_HTML, labelLookup, renderServerRepairDelivery, serverNoChangeSummaryHtml, serverRepairReportHtml,
   imaPonuduPopravka, razlogBezPopravka, renderRepairEmpty,
+  repairReferencesFrom,
+  holdSentRepair, holdUnlockedReport, sentRepairFor, settleSentRepair, showSentRepair, takeUnlockedReport,
 };
 export type ResultParts = typeof resultParts;

@@ -56,6 +56,9 @@ async function uveziApp(izmjena?: Izmjena): Promise<App> {
 }
 
 interface Otvaranje {
+  vrsta?: string;
+  /** Rad je na redu za analizu, prije nego sto je rezultat prikazan. */
+  tijekom?: () => Promise<void> | void;
   naknadno?: (f: File) => void;
 }
 interface Radna { app: App; analize: unknown[][]; otvori: (bajtovi: Uint8Array, ime: string, o?: Otvaranje) => Promise<void> }
@@ -76,7 +79,8 @@ async function digni(izmjena: Izmjena | undefined, konfiguracija: Record<string,
     mora((await app.loadAnalyzerDocument(file)).kind === 'accepted', `${ime} nije prihvacen`);
     await kad(() => mora(!$<HTMLButtonElement>('#analyzeBtn').disabled, 'gumb je zakljucan'));
     odaberi('#institutionSelect', 'unizg'); odaberi('#unitSelect', 'fpzg');
-    odaberi('#programSelect', 'Prijediplomski studij Novinarstvo'); odaberi('#workType', 'final');
+    odaberi('#programSelect', 'Prijediplomski studij Novinarstvo'); odaberi('#workType', o.vrsta ?? 'final');
+    await o.tijekom?.();
     await vi.waitFor(() => {
       if (!skriven('#resultView')) return;
       if (skriven('#progressView')) $('#analyzeBtn').click();
@@ -101,6 +105,7 @@ async function uOkruzenju(rad: () => Promise<string[]>): Promise<string[]> {
 const POPRAVLJENO = { kind: 'ok', docxBytes: RAD_A, fileName: 'prvi-popravljeno.docx', changelog: [{ ruleId: 'x', beforeLabel: 'a', afterLabel: 'b' }], skipped: [], unknownFixers: [], jobId: null, storagePending: false, sourceCheck: null, localRepair: null };
 const OTKLJUCANO = { kind: 'ok', report: { traceToken: 'trag-prvi', coverageTier: 1, checks: [] }, slotId: null };
 const banner = () => !skriven('#fullReportBanner') && $('#fullReportBanner').textContent!.includes('trag-prvi');
+const poruke = () => $('#toastWrap').textContent!;
 
 /** Otkljucani izvjestaj prvoga rada ne smije se prikazati uz drugi. `promijeni=false` je kontrola. */
 export const otkljucavanje = (izmjena?: Izmjena, promijeni = true) => uOkruzenju(async () => {
@@ -224,4 +229,83 @@ export const skokNaNalaz = (izmjena?: Izmjena, zatvori = true) => uOkruzenju(asy
   const oznaceno = !!document.querySelector('#previewDoc .lekta-flag--active');
   if (!oznaceno) return ['skok nije oznacio nalaz'];
   return skokova.length === 1 ? [] : ['stari skok izveden je u novom pregledu'];
+});
+
+export type Trenutak = 'poslije nove analize' | 'tijekom nove analize';
+
+/** Isti rad ponovno analiziran dok otkljucavanje traje: izvjestaj ide na novi rezultat ako za njega vrijedi. */
+export const otkljucavanjeIstogRada = (izmjena?: Izmjena, trenutak: Trenutak = 'poslije nove analize', vrsta = 'final') => uOkruzenju(async () => {
+  const odgovor = zadrzano<unknown>();
+  let zatrazeno = 0;
+  vi.doMock('../../src/report/report-client', async (orig) => ({ ...await orig<object>(), unlockFullReport: () => { zatrazeno += 1; return odgovor.obecanje; } }));
+  const r = await digni(izmjena, { reportEndpoint: 'https://example.test/report' });
+  await r.otvori(RAD_A, 'prvi.docx');
+  $('#unlockReport').click();
+  await kad(() => mora(zatrazeno === 1, 'otkljucavanje nije zatrazeno'));
+  const pusti = async () => { odgovor.pusti(OTKLJUCANO); await mirno(); };
+  await r.otvori(RAD_A, 'prvi.docx', { vrsta, tijekom: trenutak === 'tijekom nove analize' ? pusti : undefined });
+  await pusti();
+  const vrijedi = vrsta === 'final', problemi: string[] = [];
+  if (banner() !== vrijedi) problemi.push(vrijedi ? 'izvjestaj nije prikazan na novom rezultatu' : 'izvjestaj prikazan uz druge postavke');
+  if (!poruke().includes(vrijedi ? 'Puni izvještaj je otključan.' : 'Izvještaj je otključan, klikni ponovno.')) problemi.push('nema poruke o otkljucanom izvjestaju');
+  return problemi;
+});
+
+const paneli = () => document.querySelectorAll('#repairPanelMount [data-testid="repair-workflow"]');
+const gumbSlanja = () => $<HTMLButtonElement>('#repairPanelMount .lekta-repair-panel__download');
+const stigao = () => !!document.querySelector('#repairPanelMount [data-server-delivery],#repairPanelMount .lekta-repair-panel__izlaz');
+
+/**
+ * Isti rad ponovno analiziran dok serverski popravak traje: jedan panel, bez drugog slanja i s gotovim radom.
+ * `preko` u medjuvremenu otvori drugi rad, koji tudji ishod ne smije dobiti.
+ */
+export const popravakIstogRada = (izmjena?: Izmjena, trenutak: Trenutak = 'poslije nove analize', preko = false) => uOkruzenju(async () => {
+  const odgovor = zadrzano<unknown>();
+  let poslano = 0;
+  const { r, posalji } = await posaljiNaPopravak(izmjena, () => { poslano += 1; return odgovor.obecanje; });
+  const problemi: string[] = [];
+  await r.otvori(RAD_A, 'prvi.docx');
+  await posalji();
+  await kad(() => mora(poslano === 1, 'popravak nije poslan'));
+  const pusti = async () => { odgovor.pusti(POPRAVLJENO); await mirno(200); };
+  if (preko) {
+    await r.otvori(RAD_B, 'drugi.docx');
+    await kad(() => mora(paneli().length, 'drugi rad nema panel'));
+    if (gumbSlanja().disabled) problemi.push('drugi rad ne moze na popravak');
+    await pusti();
+    if (stigao() || $('#repairPanelMount').querySelector('[data-repair-earlier]')) problemi.push('drugi rad dobio je tudji ishod');
+  }
+  await r.otvori(RAD_A, 'prvi.docx', { tijekom: trenutak === 'tijekom nove analize' ? pusti : undefined });
+  await kad(() => mora(paneli().length, 'panel nije izgraden'));
+  await mirno(200);
+  if (paneli().length !== 1) problemi.push('dva panela');
+  if (!gumbSlanja().disabled) { problemi.push('novi panel nudi slanje ispocetka'); return problemi; }
+  await pusti();
+  await vi.waitFor(() => mora(stigao(), 'ceka'), { timeout: 15_000 }).catch(() => { problemi.push('popravljeni rad nije stigao u panel'); });
+  if (poslano !== 1) problemi.push('popravak je poslan dvaput');
+  return problemi;
+});
+
+/** Provjera popravljenog rada ceka analizu koju korisnik gleda; klijent bi je inace prekinuo. */
+export const provjeraCekaAnalizu = (izmjena?: Izmjena) => uOkruzenju(async () => {
+  const odgovor = zadrzano<unknown>(), analiza = zadrzano<void>();
+  let poslano = 0;
+  const { r, posalji } = await posaljiNaPopravak(izmjena, () => { poslano += 1; return odgovor.obecanje; });
+  await r.otvori(RAD_A, 'prvi.docx');
+  await posalji();
+  await kad(() => mora(poslano === 1, 'popravak nije poslan'));
+  const klijent = await import('../../src/analysis/analyze-docx-client');
+  const dosad = vi.mocked(klijent.analyzeDocxOffThread).getMockImplementation()!;
+  let glavna = false;
+  vi.mocked(klijent.analyzeDocxOffThread).mockImplementationOnce(async (...a) => { glavna = true; const x = dosad(...a); await analiza.obecanje; return x; });
+  const drugi = r.otvori(RAD_B, 'drugi.docx');
+  await kad(() => mora(glavna, 'glavna analiza nije krenula'));
+  const prije = r.analize.length;
+  odgovor.pusti(POPRAVLJENO);
+  await mirno(300);
+  const problemi = r.analize.length > prije ? ['provjera popravka krenula je usred glavne analize'] : [];
+  analiza.pusti();
+  await drugi;
+  await kad(() => mora(r.analize.length > prije, 'popravljeni rad nije provjeren'));
+  return problemi;
 });
