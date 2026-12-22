@@ -11596,7 +11596,7 @@ describe('Opportunity Report V3 gardovi (Codex V3-04 na #163)', () => {
       'repair-panel.ts: pozivatelj bez ctx.opportunityContext',
     ]);
 
-    const server = src.app.replace('trackRepairResultOk(trackEvent,out.skippedReasons,opportunityContextFor(r))', 'trackRepairResultOk(trackEvent,out.skippedReasons,{})');
+    const server = src.app.replace('RP.trackRepairResultOk(trackEvent,out.skippedReasons,RP.opportunityContextFor(r))', 'RP.trackRepairResultOk(trackEvent,out.skippedReasons,{})');
     expect(server).not.toBe(src.app);
     expect(opportunityWiringProblems({ ...src, app: server }))
       .toEqual(['app.ts: serverski repair ne salje profileId/workType rezultata']);
@@ -13615,13 +13615,13 @@ describe('mutacije: T98 stvarno ozicenje UI funkcija', () => {
     expect(result.problems.some((p) => p.startsWith('(c)'))).toBe(true);
   });
   it('uklonjen stvarni prikaz analizatora gubi oznaku', async () => {
-    const before = 'cell.innerHTML=existenceCellHtml(res,escapeHtml)';
+    const before = 'cell.innerHTML=RP.existenceCellHtml(res,escapeHtml)';
     expect(analyzerSource()).toContain(before);
     const result = await retractionUiProblems(undefined, (s) => s.replace(before, "cell.innerHTML=''"));
     expect(result.problems.some((p) => p.startsWith('(a)'))).toBe(true);
   });
   it('uklonjen stvarni event payload gubi brojac', async () => {
-    const before = "trackEvent('references_existence_checked',existenceEventProps(results))";
+    const before = "trackEvent('references_existence_checked',RP.existenceEventProps(results))";
     expect(analyzerSource()).toContain(before);
     const result = await retractionUiProblems(undefined, (s) => s.replace(before, "trackEvent('references_existence_checked',{})"));
     expect(result.problems.some((p) => p.startsWith('(e)'))).toBe(true);

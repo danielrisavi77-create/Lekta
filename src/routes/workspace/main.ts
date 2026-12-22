@@ -16,7 +16,7 @@ import { readSelectionIds } from '../../ui/profile-selection-ids';
 import { primijeniFakultetUlaza, primijeniProfilUlaza, zakljucajObnovljeniFakultet } from '../../ui/confirmed-faculty';
 import { createRepairSelectionMemory } from './repair-selection';
 import { createSaveIndicator } from './save-indicator';
-import { mountMentorTasks } from '../../ui/results/mentor-tasks';
+import { loadResultParts } from '../../ui/result-parts-loader';
 import { mountConsentReveal } from '../../ui/consent-reveal';
 import {
   openWorkspace, persistAcceptedDocument, restoreDocument, afterDocumentAccepted, afterPersist,
@@ -214,8 +214,8 @@ async function start(): Promise<void> {
     // T13: komentari iz paketa postaju lokalni zadaci; bez komentara sekcija ostaje skrivena. Citanje paketa je lokalno.
     const mentorMount = document.getElementById('mentorTasks');
     if (mentorMount && event.file) {
-      void event.file.arrayBuffer()
-        .then((buf) => mountMentorTasks(mentorMount, new Uint8Array(buf), ((event.result as { checks?: unknown[] } | null)?.checks ?? []) as never))
+      void Promise.all([event.file.arrayBuffer(), loadResultParts()])
+        .then(([buf, { mountMentorTasks }]) => mountMentorTasks(mentorMount, new Uint8Array(buf), ((event.result as { checks?: unknown[] } | null)?.checks ?? []) as never))
         .catch((error) => { console.warn('Mentorovi komentari:', error); mentorMount.classList.add('hidden'); });
     }
   });

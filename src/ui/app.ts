@@ -12,18 +12,11 @@ import { setSiteChromePlate } from '../shared/site-chrome';
 // BL-P0-05-4: DOCX parser se uvozi LIJENO (dinamicki import) tek nakon odabira datoteke,
 // pa njegov kod ispada iz landing chunka.
 import { issue, scoreMeta } from '../scoring/checks';
-import { DEMO_VARIANTS, demoResult } from './demo-results';
-import { VERDICT_BADGE, existenceCellHtml, existenceEventProps, summarizeVerification, restoreVerificationFocus } from '../citations/verify-badges';
 import { toReportWorkType } from '../report/report-work-type';
 import { REPAIR_MAX_REFERENCES } from '../report/repair-contract';
-import { buildSourceCheckHtml } from './source-check-view';
-import { buildTeaser, redactParagraphQuotes } from '../report/report';
 import { tierFor } from '../report/pricing';
 import { estimateWorkType, workTypeMismatchLevel, TIER_RANK } from '../report/work-type-estimate';
 import { fetchRetailCatalog, liveRetailSlot, liveSlotWindowDays } from '../catalog/products-catalog';
-import { KIND_LABELS_HR, KIND_DOCUMENT_WIDE } from '../tools/typo-lint';
-import { SUBMISSION_LABELS_HR } from '../audits/submission-lint';
-import { GRAMMAR_KIND_LABELS } from '../audits/grammar-hr-labels';
 import { slotProductForWorkType } from '../report/rulebook';
 import { VERIFIED_PROFILE_REGISTRY, LEGAL_DEPARTMENT_REGISTRY, PROFILE_STATUS, PROFILE_AUTHORITY, ensureProfileRules, setProfileRulesProvider, profileRulesLoaded, profileRulesFailed } from '../profiles/profile-registry';
 import { ensureRulesForCurrentSelection } from '../profiles/ensure-current-rules';
@@ -40,31 +33,23 @@ import { workTypesForSelection, defaultWorkTypeForProgram, languageForDefinition
 import { fieldValidationCardsHtml, fieldValidationText, studentValidation } from './profile-validation-view';
 import { PRAVILA_SE_AZURIRAJU, renderProfileCard, requireStudyChoice, profileAction } from './profile-card';
 import { authIntroCopy, paywallCopy, tierMismatchCopy } from './billing-copy';
-import { procedureStatus, submissionGateHtml, type GateStatus } from './submission-gate-view';
+import type { GateStatus } from './submission-gate-view';
 import { documentIssuesOf, splitIssues } from './readiness-scope';
-import { buildStandaloneReport } from './standalone-report';
 import { trustSourcesHtml, datumIzvora, isoDatumHr } from './trust-sources';
 import { showAnalysisFailure } from './analysis-failure';
+import { PORUKA_DIO_NIJE_UCITAN, PORUKA_PRIJEM_NIJE_UCITAN, PORUKA_PRIMJER_NIJE_UCITAN, loadResultParts, partLoaded, prefetchResultParts, showPartFailure } from './result-parts-loader';
+import type { ResultParts } from './result-parts';
 import { syncLevelHint } from './level-mismatch';
-import { repairedReportLabel, showRepairedReport, type RepairedReport } from './repaired-report';
+import type { RepairedReport } from './repaired-report';
 import { renderView, showWizardStep, stanjeSada } from './wizard-view';
 import { INSTITUTIONAL_COVERAGE_MATRIX, COVERAGE_STATUS_META, CORPUS_STATS } from '../coverage/coverage-loader';
 import { FPZG_SUBMISSION_CALENDAR, ACADEMIC_DEADLINES } from '../submission/submission-loader';
-import { renderDeadlineReminderToggleIfAvailable } from './deadline-reminder-toggle';
 import { readFacultyContext } from '../tools/faculty-context';
 import { findUpcomingDeadline } from '../submission/deadline-registry';
 import { chosenDeadline, deadlineState, hrDate, openDeadlines } from '../submission/fpzg-schedule';
-import { addFpzgProcedure } from '../submission/fpzg-procedure';
 import { deadlineBoard, deadlineBoardHtml, renderDeadlineFields } from './deadline-calendar-view';
-import { renderRepairPanel, advancedFormFor, DEEP_TOGGLE_HTML, DEEP_CAPABLE, buildRepairItemList, buildRepairPanelHandle, type RepairPanelHandle } from './repair-panel';
-import { serverRepairRequest } from './server-repair-request';
+import type { RepairPanelHandle } from './repair-panel';
 import { trackProfileUpdate } from './profile-update-signal';
-import { bindRepairWorkflow } from './repair-workflow-binding';
-import { recoveryFor } from '../repair/recovery-policy';
-import { renderRepairRecovery } from './repair-recovery-view';
-import { verifiedOutcomeFrom } from '../repair/repair-outcome-verified';
-import { repairOutcomeHtml, outcomeSentenceHtml } from './results/repair-outcome-view';
-import { renderRepairLedgerModal } from './repair-price-slider';
 import { trapModal, releaseModal } from './modal-utils';
 import { openProfileSheet, closeProfileSheet, wireProfileTrigger, focusMissingProfileField } from './profile-sheet';
 import { facultyMissing, fillUnitSelect, missingProfileField, placeholderOption, showUnknownFaculty, showDetectedContext } from './faculty-choice';
@@ -74,35 +59,18 @@ import { expire } from './rad-entry';
 import { profileClaimFor, claimSentence, claimBadgeHtml } from './profile-claim';
 import { decideFinding, documentKey, pruneFindingDecisions, restoreFindingDecisions } from './finding-decisions';
 import { buildFindingViewModels, findingCardHtml, topFindings, type FindingSessionState, type FindingViewModel } from './finding-view-model';
-import { collectAllPreviewFlags } from '../preview/preview-anchors';
-import { resultReadiness, repairCeiling } from './result-readiness';
 import { beginResultRender, settleResultRenderAfter } from './result-ready-signal';
 import { renderProgressScan, startLiveAnalysis, revealLiveAnalysis } from './progress-scan';
 import { NEMA_SLUZBENIH_PRAVILA, OPCA_PROVJERA, bezSluzbenihPravila, imaSluzbenaPravila, natpisStatusa, ocjenaRezultata, ocjenaZaIzvoz, ocjenaZapisa, razlogBezOcjene, sluzbenaOcjena } from './official-score';
-import { buildVisualResultModel } from './results/visual-result-model';
-import { isGeneralRepairEntry, renderResultsCockpit, resultAnalysisKey, resultRendererFor, type ResultsCockpitAction } from './results/results-cockpit';
-import { buildDocumentDnaModel } from '../results/document-dna-model';
+import type { ResultsCockpitAction } from './results/results-cockpit';
+import { resultRendererFor } from './results/result-renderer';
 import { profileStatusForEvent } from './profile-status-event';
 import { emitAnalysisOpportunitySignals } from '../analytics/opportunity-emit';
-import { opportunityContextFor, trackRepairResultOk } from '../analytics/repair-result';
 import { journeyContextFor } from '../analytics/journey-context';
-import { buildExactEvidence } from './results/exact-evidence';
-import { buildRepairOutlook } from './results/repair-outlook';
-import { availableSections, currentRepairOffer, hasRepairTarget } from './results/repair-offer';
-import { detectPassRegressions, dropStaleFieldRegressions, splitTemplateFillRegressions, tocFieldWillRefresh } from '../analysis/repair-regression';
-import { summarizeRepairOutcome } from '../repair/repair-outcome';
-import { scoringChangeNote } from './scoring-change-note';
 import { startNetworkProbe, networkProofMessage, type NetworkProbe } from './network-proof';
-import { pickTargetItem } from './repair-items';
-import { buildAllRepairableItems, splitSeparateConsentItems } from './repair-item-assembly';
-import { ensureTemplatesHeavy, selectTemplate } from '../title-pages/template-loader';
 // Direktan import (ne preko template-loader): level-slugs.ts je namjerno odvojen da ovaj
 // (glavni bundle) modul ne povuce ~0,5 MB templates.json samo za slug<->WorkType mapiranje.
 import { workTypeFromSlug } from '../title-pages/level-slugs';
-import { buildLektaResult } from '../integrations/lekta-result';
-import { renderTextItemsSection } from './repair-text-section';
-import './repair-panel.css';
-import '../preflight/preflight-panel.css';
 import { WORK_TYPE_LABELS } from '../config/config-loader';
 import { STORAGE_KEYS, safeStorageGet, safeStorageSet } from '../shared/browser-storage';
 import { repairHistoryConfigFrom } from '../report/repair-history-config';
@@ -133,7 +101,6 @@ import { cellCoverage, detectWaitlist } from '../waitlist/waitlist-detect';
 import { mountWaitlistBar } from '../waitlist/waitlist-bar';
 import { submitUnknownFaculty } from '../waitlist/waitlist-client';
 import { TERMS_VERSION } from '../legal/terms-version';
-import { buildCorpusConsentRow } from './corpus-consent-row';
 import { canonicalConsentText } from '../legal/consent-text';
 import type { PreflightPanel } from '../preflight/preflight-panel';
 import { academicYearFromDate } from '../profiles/academic-year';
@@ -141,7 +108,6 @@ import { setProgressValue } from '../shared/premium-visuals';
 import { computeFingerprint } from '../fingerprint/fingerprint';
 import { analyzeCrossFileSubmission, crossFileFingerprint } from '../analysis/cross-file-submission-consistency';
 import { activeDocumentProgress, describeProgress } from '../history/progress';
-import './referral-share-section.css';
 declare global { interface Window { __lektaIcons?: any; __lektaAnimate?: any; __lektaReveal?: any; } }
 /**
  * GRANICA ANALIZATORA.
@@ -209,12 +175,9 @@ export function loadAnalyzerDocument(file: File): Promise<AnalyzerDocumentAdmiss
 
 import { emitAnalyzerDocumentSettled, subscribeAnalyzerDocumentSettled, emitAnalyzerResultReady, emitRepairPanelReady } from './analyzer-document-events';
 import { coarsePointer, deviceMemoryGb, effectiveUploadCap, isLikelyMobile, motionReduced, withViewTransition } from './environment-signals';
-import { deskItems } from './results/desk-model';
 import { privacyPrijelazHtml } from './privacy-state';
-import { repairDoneHtml, repairDoneModel } from './results/repair-done';
-import { SERVER_DELIVERY_PENDING_HTML, labelLookup, renderServerRepairDelivery, serverNoChangeSummaryHtml, serverRepairReportHtml, type ServerDeliveryVerdict } from './server-repair-delivery';
+import type { ServerDeliveryVerdict } from './server-repair-delivery';
 import { enterRepairPhase, leaveRepairPhase, wireRepairPhase } from './repair-phase';
-import { imaPonuduPopravka, razlogBezPopravka, renderRepairEmpty } from './repair-empty';
 import { repairRateLimitMessage } from '../report/repair-rate-limit-message';
 
 
@@ -229,6 +192,9 @@ const $=(s: string,r: any=runtimeDocument()): any=>r.querySelector(s), $$=(s: st
  * HTML-om i bez ijednog klika, dakle ranije nego iznimka koju zamjenjuje.
  */
 function ctl(sel: string,root?: any): any{return $(sel,root??runtimeDocument())??{}}
+// Kod rezultata i popravka dolazi lijeno (`result-parts.ts`); `RP` je postavljen prije prvog crtanja rezultata.
+let RP!: ResultParts;
+async function dijeloviSpremni(): Promise<boolean>{try{RP=await loadResultParts();partLoaded();return true}catch(e: any){console.warn('Prikaz rezultata nije ucitan:',e);return false}}
 let selectedDocx: any=null,selectedPdf: any=null,selectedMetadataDocx: any=null,selectedAvFile: any=null,currentPdfAudit: any=null,currentMetadataAudit: any=null,currentResult: any=null,resultFile: any=null;
 let _repairClientPromise: Promise<typeof import('../report/repair-client')>|null=null;
 function loadRepairClient(){return _repairClientPromise??=import('../report/repair-client')}
@@ -415,6 +381,8 @@ function bind(){
  /* Tema i mobilni izbornik su sada u shared/ui-boot (jedan izvor za sve stranice). */
  ctl('#browseBtn').onclick=(e: any)=>{e.stopPropagation();$('#fileInput')?.click()};ctl('#dropzone').onclick=(e: any)=>{if(!e.target.closest('button'))$('#fileInput')?.click()};
  ctl('#fileInput').onchange=(e: any)=>setFile(e.target.files[0]);ctl('#browsePdf').onclick=()=>$('#pdfInput')?.click();ctl('#pdfInput').onchange=(e: any)=>setAuxFile('pdf',e.target.files[0]);ctl('#removePdf').onclick=()=>setAuxFile('pdf',null);ctl('#browseMetadata').onclick=()=>$('#metadataInput')?.click();ctl('#metadataInput').onchange=(e: any)=>setAuxFile('metadata',e.target.files[0]);ctl('#removeMetadata').onclick=()=>setAuxFile('metadata',null);ctl('#browseAv').onclick=()=>$('#avInput')?.click();ctl('#avInput').onchange=(e: any)=>setAuxFile('av',e.target.files[0]);ctl('#removeAv').onclick=()=>setAuxFile('av',null);
+ // Kod rezultata krece cim korisnik posegne za datotekom, da ga prva analiza ne ceka.
+ for(const ev of ['pointerdown','dragenter','focusin'])$('#dropzone')?.addEventListener(ev,prefetchResultParts);
  for(const ev of ['dragenter','dragover'])$('#dropzone')?.addEventListener(ev,(e: any)=>{e.preventDefault();$('#dropzone')?.classList.add('drag')});
  for(const ev of ['dragleave','drop'])$('#dropzone')?.addEventListener(ev,(e: any)=>{e.preventDefault();$('#dropzone')?.classList.remove('drag')});
  $('#dropzone')?.addEventListener('drop',(e: any)=>setFile(e.dataTransfer.files[0]));ctl('#removeFile').onclick=(e: any)=>{e.stopPropagation();setFile(null)};
@@ -474,7 +442,7 @@ function setFile(file: any,programmatic=false){
  if(file!==selectedDocx)citations.fileChanged(file,programmatic);
  clearErr();skrijNapomenu();$('#detectBadge')?.replaceChildren();profileConflict='';readingProfile=!!file;_detectToken++;
  selectedDocx=file||null;$('#dropEmpty').classList.toggle('hidden',!!file);$('#selectedFile').classList.toggle('hidden',!file);$('#dropzone').classList.toggle('has-file',!!file);$('#analyzeBtn').disabled=true;setWizardStep(file?2:1,!!file);
- if(file){$('#selectedName').textContent=file.name;$('#selectedMeta').textContent=`${(file.size/1024/1024).toFixed(2)} MB · spremno za lokalnu analizu`;void trackEvent('file_selected',{sizeBucket:file.size<1024*1024?'under_1mb':file.size<5*1024*1024?'1_5mb':'over_5mb'});updateQuickStats(file);updateProfile();void admitFile(file)}else{$('#fileInput').value='';invalidateSpeculative()}
+ if(file){prefetchResultParts();$('#selectedName').textContent=file.name;$('#selectedMeta').textContent=`${(file.size/1024/1024).toFixed(2)} MB · spremno za lokalnu analizu`;void trackEvent('file_selected',{sizeBucket:file.size<1024*1024?'under_1mb':file.size<5*1024*1024?'1_5mb':'over_5mb'});updateQuickStats(file);updateProfile();void admitFile(file)}else{$('#fileInput').value='';invalidateSpeculative()}
 }
 // Intake gate sloj 1: trijaza datoteke PRIJE detekcije konteksta i spekulativne analize.
 // Odbijanje dokumenta (format, oštećenje, makronaredbe ili prazan sadržaj)
@@ -485,17 +453,17 @@ async function admitFile(file: any){
  const token=++_intakeToken;
  const intake=await import('../docx/intake-gate').catch(()=>null);
  if(token!==_intakeToken||selectedDocx!==file){emitAnalyzerDocumentSettled({kind:'superseded',file});return}
- const promise=intake ? intake.inspectDocxIntake(file) : Promise.resolve({
-  kind:'reject' as const,message:'Ne mogu učitati provjeru dokumenta. Osvježi stranicu i pokušaj ponovno.'
- });
+ const promise=intake ? intake.inspectDocxIntake(file) : Promise.resolve({kind:'reject' as const,message:PORUKA_PRIJEM_NIJE_UCITAN});
+ if(intake)partLoaded();
  _intake={file,promise,verdict:null,confirmedSuspicious:false};
  const v=await promise;
  if(token!==_intakeToken||selectedDocx!==file){emitAnalyzerDocumentSettled({kind:'superseded',file});return}
  _intake.verdict=v;
  if(v.kind==='reject'){
   setFile(null);
-  const err=$('#dropError');if(err){err.textContent=v.message;err.classList.remove('hidden')}
-  $('#dropzone')?.classList.add('has-error');toast(v.message);
+  if(intake){const err=$('#dropError');if(err){err.textContent=v.message;err.classList.remove('hidden')}$('#dropzone')?.classList.add('has-error')}
+  else showPartFailure(v.message,()=>setFile(file),runtimeDocument());
+  toast(v.message);
   emitAnalyzerDocumentSettled({kind:'rejected',file,message:String(v.message||'')});
   return;
  }
@@ -633,7 +601,7 @@ const PREVIEW_CAPTIONS: any={
   citljivo:'Ovo je Lektin prikaz teksta, ne Microsoft Word. Crvene i žute oznake pokazuju mjesta koja Lekta može točno locirati; pravila koja vrijede za cijeli dokument navedena su desno.',
   faksimil:'Ovo je Lektin vjeran prikaz oblikovanja (font, poravnanje, margine), ne Microsoft Word: prijelomi stranica i točan razmještaj mogu se razlikovati. Crvene i žute oznake pokazuju mjesta koja Lekta može točno locirati; pravila za cijeli dokument navedena su desno.',
 };
-async function openPreview(){const r=currentResult;if(!r||!r.preview?.paragraphs?.length){toast('Pregled nije dostupan za ovaj rezultat.');return}const legend=$('#previewLegend');const existence=_existenceVerdicts&&_existenceVerdicts.result===r?_existenceVerdicts.verdicts:null;_previewCtx={r,flags:collectAllPreviewFlags({...r,issues:openIssuesOf(r)},existence),mode:'citljivo',scroll:{},zoomState:null,zoomApi:null,anchorSelector:null};if(legend)legend.innerHTML=`<span class="pv-key"><span class="pv-swatch pv-swatch--error"></span> Treba ispraviti</span><span class="pv-key"><span class="pv-swatch pv-swatch--warning"></span> Provjeri</span><span class="pv-key"><span class="pv-swatch pv-swatch--info"></span> Informativno</span>`;$('#previewModal').classList.remove('hidden');trapModal($('#previewModal'));await renderPreviewMode();trackEvent('preview_opened',{profileId:r.details?.profileDefinitionId||''})}
+async function openPreview(){const r=currentResult;if(!r||!r.preview?.paragraphs?.length){toast('Pregled nije dostupan za ovaj rezultat.');return}const legend=$('#previewLegend');const existence=_existenceVerdicts&&_existenceVerdicts.result===r?_existenceVerdicts.verdicts:null;_previewCtx={r,flags:RP.collectAllPreviewFlags({...r,issues:openIssuesOf(r)},existence),mode:'citljivo',scroll:{},zoomState:null,zoomApi:null,anchorSelector:null};if(legend)legend.innerHTML=`<span class="pv-key"><span class="pv-swatch pv-swatch--error"></span> Treba ispraviti</span><span class="pv-key"><span class="pv-swatch pv-swatch--warning"></span> Provjeri</span><span class="pv-key"><span class="pv-swatch pv-swatch--info"></span> Informativno</span>`;$('#previewModal').classList.remove('hidden');trapModal($('#previewModal'));await renderPreviewMode();trackEvent('preview_opened',{profileId:r.details?.profileDefinitionId||''})}
 // Prebaci mod prikaza (citljivo/faksimil) bez zatvaranja modala; ista bocna lista, drugi renderer.
 function savePreviewViewport(){const ctx=_previewCtx,docEl=$('#previewDoc');if(!ctx||!docEl)return;ctx.scroll[ctx.mode]={top:docEl.scrollTop,left:docEl.scrollLeft};if(ctx.zoomApi)ctx.zoomState=ctx.zoomApi.getState()}
 function setPreviewMode(mode: any){if(!_previewCtx||_previewCtx.mode===mode)return;savePreviewViewport();_previewCtx.zoomApi?.destroy?.();_previewCtx.zoomApi=null;_previewCtx.mode=mode;void renderPreviewMode()}
@@ -724,7 +692,7 @@ function katedraHandoffUrl(r: any){
  if(!katedraIntegrationEnabled())return'';
  const profileId=resultDefinitionId(r);
  if(!profileId)return'';
- const result=buildLektaResult(r,{projectId:currentProjectId,profileId},findingStates);
+ const result=RP.buildLektaResult(r,{projectId:currentProjectId,profileId},findingStates);
  try{
   const u=new URL(KATEDRA_URL);
   const payload=btoa(unescape(encodeURIComponent(JSON.stringify(result))));
@@ -957,7 +925,7 @@ function profileSubmissionBlueprint(r: any){
  if(unit==='fpzg'&&kind){
   const before=['before','full'].includes(phase),after=['after','full'].includes(phase);
   files.pdf=before;if(kind.type==='final'){files.av=before&&kind.mode==='av';files.avAdvisory=kind.mode==='av'}else files.pdfa=before;
-  addFpzgProcedure({profileId,kind,calendar:FPZG_SUBMISSION_CALENDAR,deadline,before,after},add);
+  RP.addFpzgProcedure({profileId,kind,calendar:FPZG_SUBMISSION_CALENDAR,deadline,before,after},add);
  }else if(unit==='pravo'){
   const isFinal=['final','graduate'].includes(work);files.pdf=isFinal&&(phase!=='after'||unit==='pravo');
   if(['before','full'].includes(phase)){add('pravo-studomat','Termin obrane prijavljen je na Studomatu','Student ne može pristupiti obrani ako termin nije prijavljen.');add('pravo-student-mail','Koristi se službena adresa iz domene student@pravo.hr','Službena komunikacija studenta odvija se s fakultetske adrese.');add('pravo-obligations','Položeni su svi ispiti i dovršene ostale obveze','Studentska služba provjerava uvjete za pristup obrani.');add('pravo-mentor-48','Mentor je najavio obranu najmanje 48 sati ranije','Mentor Studentskoj službi šalje elektronički popunjeni obrazac.');add('pravo-turnitin','Student i mentor proveli su provjeru u Turnitinu','Mentor potvrđuje autentičnost rada u zapisniku.');}
@@ -976,11 +944,11 @@ function submissionAssessment(r: any){
  if(bp.files.docx&&!selectedDocx&&!r.file?.name)fileBlockers.push('Nedostaje Word dokument.');if(bp.files.pdf&&!selectedPdf)fileBlockers.push('Nedostaje konačni PDF.');if(selectedPdf&&currentPdfAudit&&!currentPdfAudit.valid)fileBlockers.push('PDF nije valjan ili je šifriran.');if(bp.files.pdfa&&selectedPdf&&currentPdfAudit?.pdfa?.detected===false)fileWarnings.push('PDF/A oznaka nije potvrđena lokalnim preflightom; provjeri datoteku službenim PDF/A validatorom.');if(bp.files.metadata&&!selectedMetadataDocx)fileBlockers.push('Nedostaje zasebni Word dokument s metapodatcima.');if(bp.files.av&&!selectedAvFile)fileWarnings.push('Audiovizualna datoteka nije lokalno evidentirana. Format i kanal predaje moraju se potvrditi s mentorom i administratorom.');
  if(selectedPdf&&currentPdfAudit){for(const n of currentPdfAudit.notes||[]){if(n.level==='error')fileBlockers.push(n.text);else if(n.level==='warning')fileWarnings.push(n.text)}if(!currentPdfAudit.pageCount)fileWarnings.push('Broj PDF stranica nije moguće pouzdano očitati.')}if(bp.files.metadata&&currentMetadataAudit&&!currentMetadataAudit.complete)fileBlockers.push('Zasebni Word nema sve prepoznate dvojezične elemente.');if(bp.files.metadata&&currentMetadataAudit?.complete&&!currentMetadataAudit.compliant)fileBlockers.push('Zasebni Word ne zadovoljava prepoznati raspon: do 20 rečenica i 6-8 ključnih riječi po jeziku.');
  if(bp.selectedDeadline&&['before','full'].includes(bp.phase)){const state=deadlineState(bp.selectedDeadline);if(state.key==='cutoff')fileWarnings.push(`Krajnji rok prijave za „${bp.selectedDeadline.label}” je prošao; status može biti spreman samo ako je prijava već pravodobno predana.`);if(bp.selectedDeadline.mentorDraftDeadline&&Date.now()>new Date(bp.selectedDeadline.mentorDraftDeadline).getTime())fileWarnings.push(`Rok za dostavu završne radne verzije mentoru za „${bp.selectedDeadline.label}” bio je ${hrDate(bp.selectedDeadline.mentorDraftDeadline)}; ručno potvrdi da je obveza ispunjena.`)}
- const incomplete=bp.items.filter(x=>x.blocking&&!manual[x.id]),procedure=procedureStatus(bp.items,incomplete);const fileStatus: GateStatus=fileBlockers.length?'blocked':fileWarnings.length?'conditional':'ready',overall: GateStatus=(docStatus==='blocked'||fileStatus==='blocked')?'blocked':(fileStatus==='conditional'||procedure==='conditional')?'conditional':'ready';
+ const incomplete=bp.items.filter(x=>x.blocking&&!manual[x.id]),procedure=RP.procedureStatus(bp.items,incomplete);const fileStatus: GateStatus=fileBlockers.length?'blocked':fileWarnings.length?'conditional':'ready',overall: GateStatus=(docStatus==='blocked'||fileStatus==='blocked')?'blocked':(fileStatus==='conditional'||procedure==='conditional')?'conditional':'ready';
  return{blueprint:bp,manual,document:{status:docStatus,errors:docErrors.length},files:{status:fileStatus,blockers:fileBlockers,warnings:fileWarnings,av:selectedAvFile?{name:selectedAvFile.name,size:selectedAvFile.size,type:selectedAvFile.type}:null},procedure:{status:procedure,incomplete},overall};
 }
 function renderPdfPreflight(){const el=$('#pdfPreflightSummary');if(!el)return;if(!selectedPdf){el.innerHTML='<div class="preflight"><div class="preflight-head"><h3>PDF preflight</h3><span class="file-state warn">PDF nije učitan</span></div><div class="preflight-notes"><div class="preflight-note">Dodaj konačni PDF kako bi se provjerili zaglavlje, zaštita, PDF/A oznaka, stranice, A4 i sigurnosne značajke.</div></div></div>';return}if(!currentPdfAudit){el.innerHTML='<div class="preflight"><div class="preflight-head"><h3>PDF preflight</h3><span class="file-state">čeka analizu</span></div></div>';return}const p=currentPdfAudit,notes=(p.notes||[]).map((n: any)=>`<div class="preflight-note"><strong>${n.level==='error'?'Važno':n.level==='warning'?'Provjeri':'Napomena'}:</strong> ${escapeHtml(n.text)}</div>`).join('');el.innerHTML=`<div class="preflight"><div class="preflight-head"><h3>PDF preflight · ${escapeHtml(p.name)}</h3><span class="file-state ${p.valid?'ready':'fail'}">${p.valid?'valjan PDF':'problem'}</span></div><div class="preflight-grid"><div class="preflight-cell"><span>VERZIJA</span><b>${escapeHtml(p.version||'?')}</b></div><div class="preflight-cell"><span>STRANICE</span><b>${p.pageCount||'nepoznato'}</b></div><div class="preflight-cell"><span>PDF/A OZNAKA</span><b>${p.pdfa.detected?`da · ${escapeHtml(p.pdfa.part||'?')}${escapeHtml(p.pdfa.conformance||'')}`:'nije potvrđena'}</b></div><div class="preflight-cell"><span>A4 STRANICE</span><b>${p.a4Share==null?'nepoznato':Math.round(p.a4Share*100)+'%'}</b></div><div class="preflight-cell"><span>ŠIFRIRANJE</span><b>${p.encrypted?'da':'ne'}</b></div><div class="preflight-cell"><span>UGRAĐENI FONTOVI</span><b>${p.fontObjects?`${p.embeddedFontFiles}/${p.fontObjects}`:'nepoznato'}</b></div><div class="preflight-cell"><span>AKTIVNI SADRŽAJ</span><b>${p.hasJavascript?'JavaScript':'nije pronađen'}</b></div><div class="preflight-cell"><span>VELIČINA</span><b>${(p.size/1024/1024).toFixed(2)} MB</b></div></div><div class="preflight-notes"><div class="preflight-note"><strong>Napomena:</strong> .docx daje punu strukturnu provjeru (oblikovanje, stilovi, fusnote, citiranje). PDF preflight je ograničen na tehničku ispravnost datoteke (format, zaštita, PDF/A, stranice), ne na sadržajno oblikovanje.</div>${notes||'<div class="preflight-note"><strong>U redu:</strong> Nisu pronađeni očiti tehnički problemi.</div>'}</div></div>`}
-function renderSubmissionGate(r: any){const el=$('#submissionGate');if(!el)return;const a=submissionAssessment(r);el.innerHTML=submissionGateHtml(a);return a}
+function renderSubmissionGate(r: any){const el=$('#submissionGate');if(!el)return;const a=submissionAssessment(r);el.innerHTML=RP.submissionGateHtml(a);return a}
 function downloadSubmissionReport(){if(!currentResult)return;const a=submissionAssessment(currentResult);if(paywallGateActive()){downloadBlob(JSON.stringify({watermark:true,note:'Besplatni sažetak s vodenim žigom. Puni predajni izvještaj je dio serverski potvrđenog punog izvještaja.',profile:currentResult.profile,phase:a.blueprint.phase,status:a.overall,document:{status:a.document.status},files:{status:a.files.status},procedure:{status:a.procedure.status}},null,2),'application/json',`Lekta-predaja-sazetak-${(currentResult.file?.name||'rad').replace(/\.docx$/i,'')}.json`);trackEvent('report_downloaded',{source:'submission-teaser',profileId:currentResult.details?.profileDefinitionId||''});return}const payload={appVersion:APP_VERSION,generatedAt:new Date().toISOString(),profile:currentResult.profile,profileFingerprint:currentResult.profileFingerprint,phase:a.blueprint.phase,status:a.overall,document:a.document,files:a.files,procedure:{status:a.procedure.status,incomplete:a.procedure.incomplete.map(x=>x.label)},pdf:currentPdfAudit,metadataDocument:currentMetadataAudit,avFile:selectedAvFile?{name:selectedAvFile.name,size:selectedAvFile.size,type:selectedAvFile.type}:null,deadline:a.blueprint.selectedDeadline||null,manualChecks:a.manual,sourceDate:a.blueprint.sourceDate,sources:a.blueprint.sources||[]};downloadBlob(JSON.stringify(payload,null,2),'application/json',`Lekta-predaja-${(currentResult.file?.name||'rad').replace(/\.docx$/i,'')}.json`)}
 
 // Feature detection (P0 6): bez File.arrayBuffer ili DOMParsera analiza ne moze proci; umjesto
@@ -1027,6 +995,7 @@ async function runAnalysis(){if(!selectedDocx||!checkStudy())return;if(!browserS
  }catch(e: any){if(token!==_analyzeToken||isAnalysisCancelled(e))return;if(_specHit)clearSpec();console.error(e);currentResult=null;analyzedProfile=null;currentPdfAudit=null;currentMetadataAudit=null;showAnalysisFailure(analysisErrorMessage(e));renderView('dokument')}finally{if(token===_analyzeToken&&analyzeBtn)analyzeBtn.disabled=false}}
 // Gotov rezultat postaje glavni: isti put za novu analizu i za izvjestaj popravljenog rada.
 async function presentResult(result: any,{p,settings,docxFile,core}: any,token: number,live: boolean){
+ if(!await dijeloviSpremni()){if(token===_analyzeToken&&selectedDocx===docxFile){showPartFailure(PORUKA_DIO_NIJE_UCITAN,()=>{void presentResult(result,{p,settings,docxFile,core},token,false)},runtimeDocument());renderView('dokument')}return}
  result.details=result.details||{};result.details.docxCore=core;result.details.pdfPreflight=currentPdfAudit;result.details.metadataDocument=currentMetadataAudit;result.details.avFile=selectedAvFile?{name:selectedAvFile.name,size:selectedAvFile.size,type:selectedAvFile.type}:null;result.details.submissionPhase=settings.submissionPhase;if(!result.demo){const { postRunSuspicion }=await import('../docx/intake-gate');const _gw=postRunSuspicion({words:result.stats?.words,headings:result.stats?.headings});// Severity 'error' + unshift NAMJERNO: renderResultGuide sortira po severityju (error prije
 // warning) pa reze na top 4; kao 'warning' bi ovaj nalaz zavrsio ispod nalaza o fontu i
 // marginama, a upravo on govori da CIJELI izvjestaj nije reprezentativan (ako dokument nije
@@ -1035,7 +1004,7 @@ async function presentResult(result: any,{p,settings,docxFile,core}: any,token: 
  if(_gw){result.issues=result.issues||[];result.issues.unshift(issue('error','structure','Dokument ne izgleda kao završni ili diplomski rad',`${_gw} Provjeri je li učitana prava datoteka; rezultat provjere za ovakav dokument nije reprezentativan.`,'Cijeli dokument'))}}if(live)await revealLiveAnalysis(result);if(token!==_analyzeToken||selectedDocx!==docxFile)return;currentResult=result;resultFile=docxFile;analyzedProfile=p;restoreFindingDecisions(findingStates,result);emitAnalyzerResultReady({file:docxFile,result});void trackEvent('analysis_completed',{profileStatus:p.statusKey||'generic',workType:settings.workType||'',issueCount:result.issues?.length||0});emitAnalysisOpportunitySignals(trackEvent,result,p.statusKey||'generic');withViewTransition(()=>renderResult(currentResult));saveAnalysisHistory(currentResult)}
 // Prikaz izvjestaja popravljenog rada: redoslijed i razlozi su u `repaired-report.ts`.
 async function presentRepairedReport(report: RepairedReport,r: any,p: any){
- await showRepairedReport(report,{
+ await RP.showRepairedReport(report,{
   clearAttachments:()=>['pdf','metadata','av'].forEach(x=>setAuxFile(x,null)),
   confirmProfile:()=>{if(r.settings?.selectionIds)applyConfirmedProfileSelection(r.settings.selectionIds)},
   adopt:({file,result})=>{_spec={key:specKey(file,r.settings),promise:Promise.resolve(result),file,pct:100,msg:'',adopted:false}},
@@ -1048,12 +1017,12 @@ function cancelAnalysis(){if($('#progressView').classList.contains('hidden'))ret
 async function safeAux(fn: any,label: any){try{return await fn()}catch(e: any){console.warn(`Pomoćna analiza (${label}) nije uspjela:`,e);return null}}
 // Razlikovanje uzroka greske glavne analize u citljivu poruku (F5).
 function analysisErrorMessage(e: any){const m=String(e&&e.message||'');if(/dekompresijska bomba|sigurnosnu granicu|previše odlomaka|trajala predugo/i.test(m))return m+(isLikelyMobile()?' Na ovom uređaju granica je niža radi memorije; za velike dokumente pokušaj na računalu.':'');if(/DTD/i.test(m))return'Dokument sadrži nedopuštenu XML deklaraciju i odbijen je iz sigurnosnih razloga.';if(/ZIP\/DOCX arhiva|Oštećen lokalni zapis|glavni Word dokument|DataView|out of bounds|Offset is outside/i.test(m))return'Datoteka je oštećena ili nije valjan .docx. Ponovno je izvezi iz Worda (Spremi kao .docx).';if(/kompresija/i.test(m))return'Ovaj oblik .docx kompresije nije podržan. Ponovno spremi dokument iz Worda.';return m||'Dokument nije moguće analizirati.'}
-function runDemo(kind='fpzg'){void trackEvent('demo_played',{kind});document.querySelector('.lek-col-form')?.classList.add('lek-engaged');currentResult=demoResult(kind);analyzedProfile=null;findingStates.clear();withViewTransition(()=>{renderView('rezultat');renderResult(currentResult)});toast((DEMO_VARIANTS[kind]||DEMO_VARIANTS.fpzg).toast);document.querySelector('#analyzer')?.scrollIntoView({behavior:'smooth'})}
+async function runDemo(kind='fpzg'){if(!await dijeloviSpremni()){showPartFailure(PORUKA_PRIMJER_NIJE_UCITAN,()=>{void runDemo(kind)},runtimeDocument());return}void trackEvent('demo_played',{kind});document.querySelector('.lek-col-form')?.classList.add('lek-engaged');currentResult=RP.demoResult(kind);analyzedProfile=null;findingStates.clear();withViewTransition(()=>{renderView('rezultat');renderResult(currentResult)});toast((RP.DEMO_VARIANTS[kind]||RP.DEMO_VARIANTS.fpzg).toast);document.querySelector('#analyzer')?.scrollIntoView({behavior:'smooth'})}
 // UX 3.2: demo traka iznad primjera rezultata: jasno "ovo je uzorak, ne tvoj dokument",
 // prebacivanje tri demo profila i posteno objasnjenje sto je besplatno, a sto u punom
 // izvjestaju (copy ovisi o tome je li paywall uopce konfiguriran; soft-launch je sve besplatno).
 function renderDemoBar(r: any){const el=$('#demoBar');if(!el)return;if(!r?.demo){el.classList.add('hidden');el.innerHTML='';return}
- const active=r.demoKind||'fpzg',chips=Object.entries(DEMO_VARIANTS).map(([k,v]: any)=>`<button class="demo-chip" type="button" data-demo-kind="${k}" aria-pressed="${k===active?'true':'false'}">${escapeHtml(v.label)}</button>`).join('');
+ const active=r.demoKind||'fpzg',chips=Object.entries(RP.DEMO_VARIANTS).map(([k,v]: any)=>`<button class="demo-chip" type="button" data-demo-kind="${k}" aria-pressed="${k===active?'true':'false'}">${escapeHtml(v.label)}</button>`).join('');
  // Copy o cijeni je "za tvoj stvarni rad" (uzorak iznad prikazuje puni izvjestaj), a grana ovisi
  // o STVARNO ozicenim ponudama: puni izvjestaj (reportEndpoint) > samo rucno sredjivanje
  // (paidOffersLive) > soft-launch (sve besplatno). Time nema kontradikcije "uskoro" vs zivi order.
@@ -1088,11 +1057,11 @@ function scoreBreakdownHtml(r: any): string{
   return `<details class="score-why"><summary>Zašto ${r.score}?</summary><p class="sw-head">${head}</p>${lost.length?`<ul class="sw-list">${rows}</ul>`:''}<p class="sw-note">Ocjena mjeri samo automatski provjerljiva pravila (oblikovanje, struktura, citatnice). Ne ocjenjuje sadržaj, argument ni hoće li rad biti prihvaćen.</p></details>`;
 }
 // Jedna UI projekcija za vrh rezultata, plan ispravaka i puni popis. Engineov rezultat ostaje isti.
-function offerFor(r: unknown){return currentRepairOffer(r,repairPanelHandle&&repairPanelForResult,repairPanelItems,repairPanelTextItems)}
-function findingsFor(r: any): FindingViewModel[]{return buildFindingViewModels(r,findingStates,availableSections(offerFor(r).items))}
+function offerFor(r: unknown){return RP.currentRepairOffer(r,repairPanelHandle&&repairPanelForResult,repairPanelItems,repairPanelTextItems)}
+function findingsFor(r: any): FindingViewModel[]{return buildFindingViewModels(r,findingStates,RP.availableSections(offerFor(r).items))}
 // Sve o radu osim zanemarenog; ogranicenja analize ostaju, jer oznake u pregledu nose i njih.
 function openIssuesOf(r: any): any[]{const s=splitIssues<any>(r?.issues,r?findingsFor(r):[]),van=new Set(s.ignored);return (r?.issues||[]).filter((x: any)=>!van.has(x))}
-function repairAvailableFor(r: any){return !r?.demo&&imaPonuduPopravka($('#repairPanelMount'))}
+function repairAvailableFor(r: any){return !r?.demo&&RP.imaPonuduPopravka($('#repairPanelMount'))}
 function wireFindingCards(root: any,r: any){
   root?.querySelectorAll('[data-finding-id]').forEach((card: any)=>{
     const id=String(card.dataset.findingId),finding=findingsFor(r).find(x=>x.id===id);if(!finding)return;
@@ -1109,7 +1078,7 @@ function wireFindingCards(root: any,r: any){
 function renderReadinessHeader(r: any){
   // Autoritet ulazi u verdikt: "blokator" se izgovara samo kad iza nalaza stoji VERIFICIRAN
   // fakultetski izvor. Za genericki profil isti nalaz ostaje "moguce odstupanje" (RE-63).
-  const readiness=resultReadiness(documentIssuesOf(r?.issues||[],findingsFor(r)),{profileStatus:r?.profileStatus??null,ruleAuthority:r?.details?.ruleAuthority??null}),el=$('#resultReadiness'),scoreLabel=$('#scoreLabel'),subtitle=$('#resultSubtitle'),stamp=$('#readyStamp');
+  const readiness=RP.resultReadiness(documentIssuesOf(r?.issues||[],findingsFor(r)),{profileStatus:r?.profileStatus??null,ruleAuthority:r?.details?.ruleAuthority??null}),el=$('#resultReadiness'),scoreLabel=$('#scoreLabel'),subtitle=$('#resultSubtitle'),stamp=$('#readyStamp');
   if(scoreLabel)scoreLabel.textContent=ocjenaRezultata(r)!=null?'Automatska tehnička ocjena':bezSluzbenihPravila(r)?NEMA_SLUZBENIH_PRAVILA:'Automatska provjera';
   if(subtitle)subtitle.textContent=`Profil: ${r?.profile||'nije odabran'}.`;
   if(el){el.className=`result-readiness result-readiness--${readiness.kind}`;el.innerHTML=`<strong>${escapeHtml(readiness.label)}</strong><span>${escapeHtml(readiness.description)}</span>`}
@@ -1173,7 +1142,7 @@ function handleResultsCockpitAction(r: any,action: ResultsCockpitAction,opener?:
   if(action.kind==='open-findings'){setResultsCockpitAdvanced(true);openTab('issues');$('#issuesList')?.scrollIntoView({behavior:'smooth',block:'start'});return}
   if(action.kind==='plan-opened'){void trackEvent('repair_plan_opened',{profileId:r?.details?.profileDefinitionId||''});return}
   const finding=findingsFor(r).find(x=>x.id===action.findingId);
-  if(isGeneralRepairEntry(action)){scrollToRepairPanel(r,undefined,opener);if(repairPanelForResult===r&&'ruleIds' in action&&action.ruleIds)repairPanelHandle?.applySelection(action.ruleIds);return}
+  if(RP.isGeneralRepairEntry(action)){scrollToRepairPanel(r,undefined,opener);if(repairPanelForResult===r&&'ruleIds' in action&&action.ruleIds)repairPanelHandle?.applySelection(action.ruleIds);return}
   if(!finding)return;
   if(action.kind==='preview'){
     void trackEvent('finding_opened',{category:finding.category});
@@ -1218,8 +1187,8 @@ function renderResultsCockpitForResult(r: any){
   // razlike traka bi tvrdila da se moze skociti u dio rada koji uopce nije ucitan.
   const _m=r?.details?.measurements,_pv=r?.preview;
   const _pvParas=Array.isArray(_pv?.paragraphs)?_pv.paragraphs:[];
-  const _dnaReadiness=resultReadiness(documentIssuesOf(Array.isArray(r?.issues)?r.issues:[],findingsFor(r)),{profileStatus:r?.profileStatus??null,ruleAuthority:r?.details?.ruleAuthority??null});
-  const _dna=buildDocumentDnaModel({
+  const _dnaReadiness=RP.resultReadiness(documentIssuesOf(Array.isArray(r?.issues)?r.issues:[],findingsFor(r)),{profileStatus:r?.profileStatus??null,ruleAuthority:r?.details?.ruleAuthority??null});
+  const _dna=RP.buildDocumentDnaModel({
     totalParagraphs:Number(_m?.counts?.paragraphs)||0,
     lastPreviewedParagraph:_pvParas.length?(Number(_pvParas[_pvParas.length-1]?.index)||null):null,
     previewTruncated:_pv?.truncated===true,
@@ -1234,16 +1203,16 @@ function renderResultsCockpitForResult(r: any){
   // pune se u razlicitim trenucima, pa bi oslanjanje na jedan od njih tiho izgubilo drugi.
   // Id se cita iz REZULTATA, ne iz DOM-a: odabir se u medjuvremenu mogao promijeniti, a dokaz
   // mora pripadati profilu po kojem je rad ZAISTA mjeren.
-  const _evidence=buildExactEvidence(
+  const _evidence=RP.buildExactEvidence(
     r?.checks,
     r?.issues,
     [...(analyzedProfile?.ruleEntries||[]), ...evidenceEntriesFor(r?.details?.profileDefinitionId)],
   );
   const offer=offerFor(r);
-  const _outlook=r?.demo?undefined:buildRepairOutlook(
-    r?.checks,r?.score,offer.preselected,availableSections(offer.items),
+  const _outlook=r?.demo?undefined:RP.buildRepairOutlook(
+    r?.checks,r?.score,offer.preselected,RP.availableSections(offer.items),
   );
-  const model=buildVisualResultModel({
+  const model=RP.buildVisualResultModel({
     ...r,
     capabilities:{preview:true,repair:!r?.demo,exactEvidence:Object.keys(_evidence).length>0},
   },{
@@ -1255,14 +1224,14 @@ function renderResultsCockpitForResult(r: any){
   // KOREKTORSKI STOL. Nalazi idu u PRIORITETNOM redoslijedu (isti `topFindings` koji je birao
   // tri kartice, samo bez rezanja), jer "1 / 6" mora poceti od onoga sto je najvaznije.
   // Zastavice se skupljaju samo kad pregled uopce postoji; bez odlomaka nema sto oznaciti.
-  const _deskFlags=r?.preview?.paragraphs?.length?collectAllPreviewFlags(r,(_existenceVerdicts&&_existenceVerdicts.result===r)?_existenceVerdicts.verdicts:null):[];
+  const _deskFlags=r?.preview?.paragraphs?.length?RP.collectAllPreviewFlags(r,(_existenceVerdicts&&_existenceVerdicts.result===r)?_existenceVerdicts.verdicts:null):[];
   // `renderFacsimile` se ucitava LIJENO i tek kad je pano stvarno vidljiv (ljuska to provjerava),
   // pa uzak ekran ne placa crtanje A4 listova koje nitko nece vidjeti.
   // `topFindings` VEC izbacuje zanemarene i sortira po prioritetu; drugo filtriranje ovdje bilo bi
   // drugo mjesto koje odrzava isto pravilo.
-  const _deskItems=deskItems(topFindings(model.findings.document,model.findings.document.length),_deskFlags);
-  const _desk=_deskItems.length?{items:_deskItems,planItems:offer.items,live:{preview:r.preview,storedPages:r?.stats?.storedPages,checks:r?.checks,analysisKey:resultAnalysisKey(r)},mountDocument:async(host: HTMLElement,signal: AbortSignal)=>(await import('./results/desk-document')).mountFacsimileInto(host,r.preview,_deskFlags,signal)}:undefined;
-  renderResultsCockpit(mount,model,{
+  const _deskItems=RP.deskItems(topFindings(model.findings.document,model.findings.document.length),_deskFlags);
+  const _desk=_deskItems.length?{items:_deskItems,planItems:offer.items,live:{preview:r.preview,storedPages:r?.stats?.storedPages,checks:r?.checks,analysisKey:RP.resultAnalysisKey(r)},mountDocument:async(host: HTMLElement,signal: AbortSignal)=>(await import('./results/desk-document')).mountFacsimileInto(host,r.preview,_deskFlags,signal)}:undefined;
+  RP.renderResultsCockpit(mount,model,{
     desk:_desk,
     repairAvailable:!r?.demo,
     documentDna:_dna,
@@ -1365,7 +1334,7 @@ function renderPhaseFourTrust(r: any){
 function renderRepairCta(r: any){
   const el=$('#repairEntry'); if(!el) return;
   const mount=$('#repairPanelMount');
-  const available=!r?.demo&&imaPonuduPopravka(mount);
+  const available=!r?.demo&&RP.imaPonuduPopravka(mount);
   if(!available){el.classList.add('hidden');el.innerHTML='';return}
   el.classList.remove('hidden');
   // RE-34: renderPhaseThreeRepairEntry pise u ISTI element odmah ispod, pa je posebna verzija
@@ -1414,7 +1383,7 @@ function scrollToRepairPanel(r: any,finding?: any,opener?: HTMLElement){
   if(m){
     m.classList.remove('repair-flash');void (m as any).offsetWidth;m.classList.add('repair-flash');
     if(finding){
-      const target=pickTargetItem(finding.matchKeys,offerFor(r).items);
+      const target=RP.pickTargetItem(finding.matchKeys,offerFor(r).items);
       if(target){
         // Glavne stavke zive SAMO kao ledger redak (list je skriven), pa se ledger mora otvoriti
         // PRIJE trazenja retka. Tekstualne stavke su izvan ledgera i idu starim putem.
@@ -1543,7 +1512,7 @@ function renderWaitlistBar(){mountWaitlistBar($('#waitlistBar'),currentWaitlistD
 // Stanje C: "Nema mog fakulteta na popisu" (fakultet izvan kataloga). Feature-gate kao traka.
 function wireNoFaculty(){const btn=$('#noFacultyBtn'),panel=$('#noFacultyPanel'),submit=$('#noFacultySubmit');if(btn){btn.classList.toggle('hidden',!waitlistConfig().endpoint);btn.onclick=()=>{if(panel)panel.hidden=!panel.hidden}}if(submit)submit.onclick=submitNoFaculty}
 async function submitNoFaculty(){const name=String($('#noFacultyName')?.value||'').trim(),msg=$('#noFacultyMsg');if(name.length<3){if(msg)msg.textContent='Upiši naziv fakulteta (barem 3 znaka).';return}const email=String($('#noFacultyEmail')?.value||'').trim(),btn=$('#noFacultySubmit');if(btn)btn.disabled=true;if(msg)msg.textContent='';try{const token=await resolveAccessToken(),out=await submitUnknownFaculty(waitlistConfig(),{name,workType:$('#workType').value,email},token||'');if(out.kind==='ok'){const panel=$('#noFacultyPanel');if(panel)panel.innerHTML=`<div class="wl-title">Hvala. Zabilježili smo tvoj fakultet.${email?' Javit ćemo ti se e-mailom kad bude gotov.':''}</div>`}else{if(msg)msg.textContent='Nije uspjelo poslati. Pokušaj kasnije.';if(btn)btn.disabled=false}}catch(e: any){if(msg)msg.textContent='Nije uspjelo poslati. Pokušaj kasnije.';const b2=$('#noFacultySubmit');if(b2)b2.disabled=false}}
-function renderResult(r: any){beginResultRender(runtimeDocument());const _rvWasHidden=$('#resultView').classList.contains('hidden');renderView('rezultat');$('#resultView').scrollIntoView({behavior:'smooth',block:'start'});resetUnlockButton();{const f=$('#resultFileName');if(f){f.textContent=selectedDocx?.name||'';f.title=selectedDocx?.name||''}}const ocjena=ocjenaRezultata(r),neboduje=bezSluzbenihPravila(r),m=ocjena!=null?scoreMeta(ocjena):neboduje?{label:NEMA_SLUZBENIH_PRAVILA,color:'var(--muted)',text:'Za ovaj profil nema bodovanih pravila iz službenog izvora, pa nalazi dolaze iz opće provjere.'}:{label:'Nije bodovano',color:'var(--muted)',text:'Ovaj profil ne daje bodovnu ocjenu; prikazane provjere su informativne.'};$('#scoreRing').style.setProperty('--score-color',m.color);animateScore($('#scoreRing'),$('#scoreValue'),ocjena);$('#scoreLabel').textContent=m.label;const _scnEl=$('#scoringChangeNote'),_scn=ocjena!=null?scoringChangeNote():null;if(_scnEl){_scnEl.textContent=_scn||'';_scnEl.classList.toggle('hidden',!_scn)}const _ready=(ocjena??0)>=90&&!(r.issues||[]).some((x: any)=>x.severity==='error'),_stamp=$('#readyStamp');if(_stamp){_stamp.classList.toggle('hidden',!_ready);_stamp.classList.remove('stamp-in');if(_ready&&!motionReduced()){void _stamp.offsetWidth;_stamp.classList.add('stamp-in')}}$('#resultTitle').textContent=r.file.name;focusResult($('#resultTitle'));const methodText=r.details?.methodologyAudit?.profileLabel?` Metodologija: ${r.details.methodologyAudit.profileLabel}.`:'';$('#resultSubtitle').textContent=`${m.text} Profil: ${r.profile}.${methodText}`;const _nalazi=splitIssues(r.issues,findingsFor(r)).document;countUp($('#metricIssues'),_nalazi.length);countUp($('#metricWords'),r.stats.officialWords||r.stats.words,fmt);countUp($('#metricRefs'),r.stats.references,fmt);countUp($('#metricCitations'),r.stats.citations,fmt);$('#issueTabCount').textContent=`(${_nalazi.length})`;$('#categoryGrid').innerHTML=Object.entries(r.categories).map(([k,v]: any)=>{const p=v.max?Math.round(v.earned/v.max*100):0,names: any={formatting:'Oblikovanje',structure:'Struktura',citations:'Citatnice',elements:'Elementi'},tabMap: any={formatting:'formatting',structure:'structure',citations:'citations',elements:'structure'},jt=tabMap[k]||'overview';return`<article class="category-card" data-cat-tab="${jt}" role="button" tabindex="0" aria-label="Prikaži detalje: ${escapeHtml(names[k]||k)}"><div class="category-head"><h3>${names[k]||k}</h3><b>${neboduje?'Ne boduje se':`${p}%`}</b></div>${neboduje?'':`<div class="bar"><i style="width:0%" data-fill="${p}"></i></div>`}<span class="cat-jump" aria-hidden="true">Detalji →</span></article>`}).join('');animateBars();const authorityNote=r.details?.ruleAuthority==='official-recommended-mentor-priority'?' Kod ovog profila drukčija pisana uputa mentora ima prednost pred općom preporukom.':'';const _mm=workTypeMismatchNote(r),_mmHtml=_mm?`<div style="padding:10px 12px;background:#fff7e6;border:1px solid #ecd9a8;border-radius:10px;margin-bottom:10px;font-weight:600">⚠ ${escapeHtml(_mm)}</div>`:'';const _rc=ruleChangeNotice(r),_rcHtml=_rc?`<div style="padding:10px 12px;background:#eef2ff;border:1px solid #c7d2fe;border-radius:10px;margin-bottom:10px">ℹ ${escapeHtml(_rc)}</div>`:'';const _checksN=r.checks.length,_issuesN=_nalazi.length,_leadSummary=_checksN?`Lekta je provjerila <strong>${fmt(_checksN)} ${_checksN===1?'pravilo':'pravila'}</strong> za ovaj profil i pronašla <strong>${fmt(_issuesN)} ${_issuesN===1?'nalaz':'nalaza'}</strong> u dokumentu (pravilo je jedna provjera profila, nalaz jedno odstupanje u radu). `:'';
+function renderResult(r: any){beginResultRender(runtimeDocument());const _rvWasHidden=$('#resultView').classList.contains('hidden');renderView('rezultat');$('#resultView').scrollIntoView({behavior:'smooth',block:'start'});resetUnlockButton();{const f=$('#resultFileName');if(f){f.textContent=selectedDocx?.name||'';f.title=selectedDocx?.name||''}}const ocjena=ocjenaRezultata(r),neboduje=bezSluzbenihPravila(r),m=ocjena!=null?scoreMeta(ocjena):neboduje?{label:NEMA_SLUZBENIH_PRAVILA,color:'var(--muted)',text:'Za ovaj profil nema bodovanih pravila iz službenog izvora, pa nalazi dolaze iz opće provjere.'}:{label:'Nije bodovano',color:'var(--muted)',text:'Ovaj profil ne daje bodovnu ocjenu; prikazane provjere su informativne.'};$('#scoreRing').style.setProperty('--score-color',m.color);animateScore($('#scoreRing'),$('#scoreValue'),ocjena);$('#scoreLabel').textContent=m.label;const _scnEl=$('#scoringChangeNote'),_scn=ocjena!=null?RP.scoringChangeNote():null;if(_scnEl){_scnEl.textContent=_scn||'';_scnEl.classList.toggle('hidden',!_scn)}const _ready=(ocjena??0)>=90&&!(r.issues||[]).some((x: any)=>x.severity==='error'),_stamp=$('#readyStamp');if(_stamp){_stamp.classList.toggle('hidden',!_ready);_stamp.classList.remove('stamp-in');if(_ready&&!motionReduced()){void _stamp.offsetWidth;_stamp.classList.add('stamp-in')}}$('#resultTitle').textContent=r.file.name;focusResult($('#resultTitle'));const methodText=r.details?.methodologyAudit?.profileLabel?` Metodologija: ${r.details.methodologyAudit.profileLabel}.`:'';$('#resultSubtitle').textContent=`${m.text} Profil: ${r.profile}.${methodText}`;const _nalazi=splitIssues(r.issues,findingsFor(r)).document;countUp($('#metricIssues'),_nalazi.length);countUp($('#metricWords'),r.stats.officialWords||r.stats.words,fmt);countUp($('#metricRefs'),r.stats.references,fmt);countUp($('#metricCitations'),r.stats.citations,fmt);$('#issueTabCount').textContent=`(${_nalazi.length})`;$('#categoryGrid').innerHTML=Object.entries(r.categories).map(([k,v]: any)=>{const p=v.max?Math.round(v.earned/v.max*100):0,names: any={formatting:'Oblikovanje',structure:'Struktura',citations:'Citatnice',elements:'Elementi'},tabMap: any={formatting:'formatting',structure:'structure',citations:'citations',elements:'structure'},jt=tabMap[k]||'overview';return`<article class="category-card" data-cat-tab="${jt}" role="button" tabindex="0" aria-label="Prikaži detalje: ${escapeHtml(names[k]||k)}"><div class="category-head"><h3>${names[k]||k}</h3><b>${neboduje?'Ne boduje se':`${p}%`}</b></div>${neboduje?'':`<div class="bar"><i style="width:0%" data-fill="${p}"></i></div>`}<span class="cat-jump" aria-hidden="true">Detalji →</span></article>`}).join('');animateBars();const authorityNote=r.details?.ruleAuthority==='official-recommended-mentor-priority'?' Kod ovog profila drukčija pisana uputa mentora ima prednost pred općom preporukom.':'';const _mm=workTypeMismatchNote(r),_mmHtml=_mm?`<div style="padding:10px 12px;background:#fff7e6;border:1px solid #ecd9a8;border-radius:10px;margin-bottom:10px;font-weight:600">⚠ ${escapeHtml(_mm)}</div>`:'';const _rc=ruleChangeNotice(r),_rcHtml=_rc?`<div style="padding:10px 12px;background:#eef2ff;border:1px solid #c7d2fe;border-radius:10px;margin-bottom:10px">ℹ ${escapeHtml(_rc)}</div>`:'';const _checksN=r.checks.length,_issuesN=_nalazi.length,_leadSummary=_checksN?`Lekta je provjerila <strong>${fmt(_checksN)} ${_checksN===1?'pravilo':'pravila'}</strong> za ovaj profil i pronašla <strong>${fmt(_issuesN)} ${_issuesN===1?'nalaz':'nalaza'}</strong> u dokumentu (pravilo je jedna provjera profila, nalaz jedno odstupanje u radu). `:'';
 const _dlFacultyId=r.settings?.selectionIds?.unit||null,_dlWorkType=_dlFacultyId?toReportWorkType(r.settings?.workType||r.selection?.workType||'final'):null,_dlEntry=_dlFacultyId&&_dlWorkType?findUpcomingDeadline({facultyId:_dlFacultyId,workType:_dlWorkType},ACADEMIC_DEADLINES):null,_dlDays=_dlEntry?Math.round((Date.parse(_dlEntry.deadlineDate)-Date.parse(new Date().toISOString().slice(0,10)))/86400000):null,_dlWhen=_dlDays==null?'':_dlDays<=0?'danas':_dlDays===1?'sutra':`za ${_dlDays} dana`,_dlNote=_dlEntry?`Rok za predaju je ${_dlWhen} (${new Date(_dlEntry.deadlineDate+'T00:00:00').toLocaleDateString('hr-HR',{day:'numeric',month:'long',year:'numeric'})}). `:'';
 $('#summaryNote').innerHTML=currentProgressBanner(r)+_rcHtml+_mmHtml+_leadSummary+_dlNote+`Automatska analiza obuhvatila je <strong>${fmt(r.stats.paragraphs)} odlomaka</strong>${r.stats.officialWords?`, profilni opseg procijenjen je na <strong>${fmt(r.stats.officialWords)} riječi</strong>${r.stats.footnoteWords?` (uključujući ${fmt(r.stats.footnoteWords)} riječi u fusnotama)`:''}`:''}, <strong>${r.stats.headings} naslova</strong>, <strong>${r.stats.tables} tablica</strong> i <strong>${r.stats.images} grafičkih elemenata</strong>. ${neboduje?`${NEMA_SLUZBENIH_PRAVILA}: nalazi dolaze iz opće provjere.`:'Bodovna ocjena odnosi se samo na automatizirana pravila odabranog profila; informativne i predajne stavke ne utječu na rezultat.'}${escapeHtml(authorityNote)}`;renderCheckTable('formattingChecks',r.checks.filter((c: any)=>c.category==='formatting'),neboduje);renderTypoLint(r);renderSpellcheckHr(r);renderRegisterLint(r);renderGrammarHr(r);renderSubmissionLint(r);renderCheckTable('citationChecks',r.checks.filter((c: any)=>c.category==='citations'),neboduje);renderLegalCitationSummary(r);renderReferencesExistence(r);renderCheckTable('structureChecks',r.checks.filter((c: any)=>['structure','elements'].includes(c.category)),neboduje);renderValidationSummary(r);renderSubmissionChecklist(r);renderFullReportBanner(r);renderDemoBar(r);renderTriage(r);renderRepairCta(r);renderNetworkProof();$('#nextSteps')?.classList.add('hidden');try{renderPreflightSection(r)}catch(e: any){console.error('Preflight panel:',e)}wireLockCtas();$('#tabDetails')?.setAttribute('hidden','');$('#detailsToggle')?.classList.remove('open');$('#detailsToggle')?.setAttribute('aria-expanded','false');$('#resultDetails')?.setAttribute('hidden','');openTab('overview');window.__lektaIcons?.();celebrateReady(r);try{renderWaitlistBar()}catch(e: any){}try{void renderReferralShareBar(r)}catch(e: any){}applyResultEntrance(_rvWasHidden);ensureResultScrollProgress();if(_rvWasHidden)void trackEvent('result_shown',{score:r.score??null,demo:!!r.demo,profileId:r.details?.profileDefinitionId||''})}
 // Reading-progress traka rezultata (marketing: sitni orijentir "koliko je ostalo" na dugoj stranici
@@ -1569,7 +1538,7 @@ function renderValidationSummary(r: any){const el=$('#validationSummary'),fv=r.d
 // Brief za rucno (ljudsko) uredjivanje: sazetak NALAZA analize (naslovi problema), ne tekst
 // rada. Dokument se prilaze tek u narudzbi, uz izricitu privolu (postojeci #orderConsent).
 function downloadBlob(content: any,type: any,name: any){const blob=new Blob([content],{type}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
-function downloadHtmlReport(){if(!currentResult)return;const exportResult=structuredClone(currentResult);exportResult.submission=submissionAssessment(currentResult);exportResult.details.pdfPreflight=currentPdfAudit;exportResult.details.metadataDocument=currentMetadataAudit;let _nalazi: FindingViewModel[]|undefined=findingsFor(exportResult);const _prog=currentDocumentProgress(currentResult);if(_prog)exportResult.progressLine=describeProgress(_prog);if(paywallGateActive()){const {document:nalazi}=splitIssues(exportResult.issues,_nalazi);_nalazi=undefined;exportResult.watermark=true;exportResult.issueTotal=nalazi.length;exportResult.checks=[];exportResult.issues=nalazi.slice(0,TEASER_SAMPLE)}else if(!recipeUnlocked())stripRecipeForExport(exportResult);downloadBlob(buildStandaloneReport(exportResult,[...(analyzedProfile?.ruleEntries||[]),...evidenceEntriesFor(currentResult.details?.profileDefinitionId)],_nalazi),'text/html;charset=utf-8',`Lekta-izvjestaj-${currentResult.file.name.replace(/\.docx$/i,'')}.html`);trackEvent('report_downloaded',{source:paywallGateActive()?'html-teaser':'html',profileId:currentResult.details?.profileDefinitionId||''})}
+function downloadHtmlReport(){if(!currentResult)return;const exportResult=structuredClone(currentResult);exportResult.submission=submissionAssessment(currentResult);exportResult.details.pdfPreflight=currentPdfAudit;exportResult.details.metadataDocument=currentMetadataAudit;let _nalazi: FindingViewModel[]|undefined=findingsFor(exportResult);const _prog=currentDocumentProgress(currentResult);if(_prog)exportResult.progressLine=describeProgress(_prog);if(paywallGateActive()){const {document:nalazi}=splitIssues(exportResult.issues,_nalazi);_nalazi=undefined;exportResult.watermark=true;exportResult.issueTotal=nalazi.length;exportResult.checks=[];exportResult.issues=nalazi.slice(0,TEASER_SAMPLE)}else if(!recipeUnlocked())stripRecipeForExport(exportResult);downloadBlob(RP.buildStandaloneReport(exportResult,[...(analyzedProfile?.ruleEntries||[]),...evidenceEntriesFor(currentResult.details?.profileDefinitionId)],_nalazi),'text/html;charset=utf-8',`Lekta-izvjestaj-${currentResult.file.name.replace(/\.docx$/i,'')}.html`);trackEvent('report_downloaded',{source:paywallGateActive()?'html-teaser':'html',profileId:currentResult.details?.profileDefinitionId||''})}
 function profileManifest(){const coverage=coverageSnapshot();return{appVersion:APP_VERSION,generatedAt:new Date().toISOString(),coverage:{verifiedAt:INSTITUTIONAL_COVERAGE_MATRIX.verifiedAt,summary:coverage.counts,programs:coverage.rows.map(x=>({id:x.id,unitId:x.unitId,name:x.name,level:x.level,scope:x.scope,expectedWorkTypes:x.expectedWorkTypes,status:x.evaluation.status,gaps:x.evaluation.gaps,profileIds:x.evaluation.profiles.map((p: any)=>p.id),source:x.source}))},profiles:VERIFIED_PROFILE_REGISTRY.map(p=>({id:p.id,unitId:p.unitId,programs:p.programs,workTypes:p.workTypes,status:p.status,variant:p.variant||null,verifiedAt:p.verifiedAt||null,ruleAuthority:p.ruleAuthority||null,sources:(p.sources||[]).map(x=>x.url)})),departments:LEGAL_DEPARTMENT_REGISTRY.map(d=>({id:d.id,name:d.name,programs:d.programs,workTypes:d.workTypes,status:d.status,ruleAuthority:d.ruleAuthority,sources:(d.sources||[]).map(x=>x.url)}))}}
 function runRegistryDiagnostics(){const rows: any[]=[],add=(level: any,title: any,detail: any)=>rows.push({level,title,detail});const profileIds=VERIFIED_PROFILE_REGISTRY.map(x=>x.id),departmentIds=LEGAL_DEPARTMENT_REGISTRY.map(x=>x.id),unitMap=new Map(allUnits().map(x=>[x.id,x]));for(const [label,ids]of ([['Profil',profileIds],['Katedarski profil',departmentIds]] as [string, any][])){const dup=[...new Set(ids.filter((x: any,i: any)=>ids.indexOf(x)!==i))];add(dup.length?'fail':'pass',`${label}: jedinstveni ID-jevi`,dup.length?`Duplikati: ${dup.join(', ')}`:`${ids.length} jedinstvenih zapisa`)}for(const p of VERIFIED_PROFILE_REGISTRY){const unit=unitMap.get(p.unitId);if(!unit){add('fail',p.id,`Nepostojeći unitId: ${p.unitId}`);continue}const missingPrograms=(p.programs||[]).filter(x=>!unit.programs.includes(x));if(missingPrograms.length)add('fail',p.id,`Program nije u katalogu: ${missingPrograms.join(', ')}`);const badTypes=(p.workTypes||[]).filter(x=>!VALID_WORK_TYPES.has(x));if(badTypes.length)add('fail',p.id,`Nepoznata vrsta rada: ${badTypes.join(', ')}`);if(!p.rules||typeof p.rules!=='object')add('fail',p.id,'Nedostaje rules objekt');const badSources=(p.sources||[]).filter(x=>!/^https:\/\//.test(x.url||''));if(badSources.length)add('warn',p.id,`${badSources.length} izvora nije HTTPS`);const citation=p.rules?.recommendedCitation;if(citation&&!VALID_CITATION_IDS.has(citation as any))add('fail',p.id,`Nepoznat citatni profil: ${citation}`)}const pravo=unitMap.get('pravo');for(const d of LEGAL_DEPARTMENT_REGISTRY){const missing=(d.programs||[]).filter(x=>!pravo?.programs.includes(x));if(missing.length)add('fail',d.id,`Program nije u katalogu Pravnog fakulteta: ${missing.join(', ')}`);const bad=(d.workTypes||[]).filter(x=>!VALID_WORK_TYPES.has(x));if(bad.length)add('fail',d.id,`Nepoznata vrsta rada: ${bad.join(', ')}`);if(!(d.sources||[]).length)add('warn',d.id,'Nema službenog izvora')}const coveredFpzg=['fpzg-politologija-zavrsni','fpzg-novinarstvo-zavrsni-tekst','fpzg-novinarstvo-zavrsni-av','fpzg-politologija-diplomski','fpzg-nacionalna-sigurnost-diplomski','fpzg-novinarstvo-diplomski'];const missingFpzg=coveredFpzg.filter(id=>!VERIFIED_PROFILE_REGISTRY.some(p=>p.id===id));add(missingFpzg.length?'fail':'pass','FPZG v2.2.2 predajni profili',missingFpzg.length?`Nedostaju: ${missingFpzg.join(', ')}`:'6/6 odvojenih profila povezano s godišnjim kalendarom 2025./2026.');const matrixRows=coverageSnapshot().rows,matrixIds=matrixRows.map(x=>x.id),matrixDup=[...new Set(matrixIds.filter((x,i)=>matrixIds.indexOf(x)!==i))];add(matrixDup.length?'fail':'pass','Institucionalna matrica: jedinstveni ID-jevi',matrixDup.length?`Duplikati: ${matrixDup.join(', ')}`:`${matrixIds.length} jedinstvenih programa`);for(const unitId of ['fpzg','pravo']){const unit=unitMap.get(unitId),matrixPrograms=matrixRows.filter(x=>x.unitId===unitId).map(x=>x.name),catalogPrograms=(unit?.programs||[]).filter(x=>!/^Opći/.test(x));const absent=matrixPrograms.filter(x=>!catalogPrograms.includes(x)),unmapped=catalogPrograms.filter(x=>!matrixPrograms.includes(x));add(absent.length||unmapped.length?'fail':'pass',`${unitId.toUpperCase()}: katalog ↔ matrica`,absent.length||unmapped.length?`Nema u katalogu: ${absent.join(', ')||'?'}; nema u matrici: ${unmapped.join(', ')||'?'}`:`${matrixPrograms.length} programa u potpunosti mapirano`)}const matrixGaps=matrixRows.filter(x=>['missing','partial','published'].includes(x.evaluation.status));add(matrixGaps.length?'warn':'pass','Preostali razvojni jaz',matrixGaps.length?`${matrixGaps.length} internih programa još nije na statusu potpune spremnosti.`:'Svi interni programi imaju potpuni profil.');const externalRows=matrixRows.filter(x=>x.evaluation.status==='external');add('pass','Partnerski i združeni programi',`${externalRows.length} programa odvojeno označeno kao vanjsko upravljanje pravilima.`);const ps=productionStatus();add(ps.active?'pass':'warn','Produkcijska predaja',ps.active?`Aktivna: ${ps.endpoint}`:'Nije aktivirana; koristi se lokalni fallback.');add(ps.links?'pass':'warn','Payment linkovi',ps.links?'Payment link za ručnu obradu je konfiguriran.':'Payment link za ručnu obradu nije konfiguriran.');add(productionConfig.contactEmail?'pass':'warn','Kontakt privatnosti',productionConfig.contactEmail||'Kontakt e-mail nije konfiguriran.');if(productionConfig.analyticsEndpoint)add(safeStorageGet(STORAGE_KEYS.analyticsConsent)?'pass':'warn','Klijentska analitika','Endpoint postoji; privola se prikuplja u sučelju.');else add('pass','Klijentska analitika','Nije uključena; nema klijentskog praćenja.');const noSource=VERIFIED_PROFILE_REGISTRY.filter(p=>!(p.sources||[]).length);add(noSource.length?'warn':'pass','Shipani profili: izvor pravila',noSource.length?`${noSource.length} profila bez navedenog izvora (npr. ${noSource.slice(0,3).map(p=>p.id).join(', ')}). Prije launcha svaki shipani profil treba izvor.`:`Svih ${VERIFIED_PROFILE_REGISTRY.length} profila ima barem jedan izvor.`);const noDate=VERIFIED_PROFILE_REGISTRY.filter(p=>!p.verifiedAt&&!p.documentDate);add(noDate.length?'warn':'pass','Shipani profili: datum verifikacije',noDate.length?`${noDate.length} profila bez datuma verifikacije ni dokumenta.`:'Svi profili imaju datum verifikacije ili dokumenta.');if(!rows.some(x=>x.level==='fail'))add('pass','Usmjeravanje profila','Nisu pronađene blokirajuće pogreške u registrima.');return rows}
 function openQa(){const rows=runRegistryDiagnostics(),pass=rows.filter(x=>x.level==='pass').length,warn=rows.filter(x=>x.level==='warn').length,fail=rows.filter(x=>x.level==='fail').length,cov=coverageSnapshot().counts;$('#qaResults').innerHTML=`<div class="qa-summary"><div class="qa-stat"><span>PROGRAMI</span><b>${cov.total}</b></div><div class="qa-stat"><span>SPREMNO</span><b>${cov.ready}</b></div><div class="qa-stat"><span>PROFILI</span><b>${VERIFIED_PROFILE_REGISTRY.length}</b></div><div class="qa-stat"><span>UPOZORENJA</span><b>${warn}</b></div><div class="qa-stat"><span>POGREŠKE</span><b>${fail}</b></div></div><div class="qa-list">${rows.map(x=>`<div class="qa-row ${x.level}"><span>${x.level==='pass'?'<i data-lucide="check-circle"></i>':x.level==='fail'?'<i data-lucide="alert-circle"></i>':'<i data-lucide="alert-triangle"></i>'}</span><div><strong>${escapeHtml(x.title)}</strong><p>${escapeHtml(x.detail)}</p></div></div>`).join('')}</div><p class="profile-note"><strong>Rezultat:</strong> ${pass} prolaznih provjera, ${warn} upozorenja i ${fail} blokirajućih pogrešaka. QA konzola provjerava strukturu registra, ne sadržaj službenih dokumenata.</p>`;window.__lektaIcons?.();$('#qaModal').classList.remove('hidden');trapModal($('#qaModal'))}
@@ -1604,10 +1573,10 @@ function paywallGateActive(){return reportEndpointConfigured()&&!!currentResult&
 function recipeUnlocked(){return!!currentResult&&(!!currentResult.fullReport||!!currentResult.demo)}
 // Redaktiraj doslovni citat rada ugradjen u opis nalaza ("odlomak N: <tekst>" -> "odlomak N")
 // osim kad je recept otkljucan. Za nizove/brojace/naslove je no-op.
-function diagText(s: any){return recipeUnlocked()?s:(redactParagraphQuotes(s)||s)}
+function diagText(s: any){return recipeUnlocked()?s:(RP.redactParagraphQuotes(s)||s)}
 // Ukloni recept-polja (isjecak/uputa) iz KLONA rezultata prije lokalnog izvoza u dijagnostickom
 // modu; zadrzava strukturu (vrsta, lokacija, brojaci), brise samo copy-paste sadrzaj.
-function stripRecipeForExport(x: any){if(!x)return x;const rd=(s: any)=>redactParagraphQuotes(s)||s;(x.issues||[]).forEach((i: any)=>{if(i&&i.detail)i.detail=rd(i.detail)});(x.checks||[]).forEach((c: any)=>{if(!c)return;if(c.detail)c.detail=rd(c.detail);if(c.issue&&c.issue.detail)c.issue.detail=rd(c.issue.detail)});const d=x.details||{};const strip=(coll: any,fields: string[])=>{if(coll&&Array.isArray(coll.findings))coll.findings=coll.findings.map((f: any)=>{const g={...f};fields.forEach(k=>delete g[k]);return g})};strip(d.typoLint,['excerpt','suggestion']);strip(d.submissionLint,['excerpt','message']);strip(d.registerLint,['excerpt','suggestion']);if(d.legalCitationEngine&&Array.isArray(d.legalCitationEngine.problems))d.legalCitationEngine.problems=d.legalCitationEngine.problems.map((p: any)=>{const g={...p};delete g.message;return g});return x}
+function stripRecipeForExport(x: any){if(!x)return x;const rd=(s: any)=>RP.redactParagraphQuotes(s)||s;(x.issues||[]).forEach((i: any)=>{if(i&&i.detail)i.detail=rd(i.detail)});(x.checks||[]).forEach((c: any)=>{if(!c)return;if(c.detail)c.detail=rd(c.detail);if(c.issue&&c.issue.detail)c.issue.detail=rd(c.issue.detail)});const d=x.details||{};const strip=(coll: any,fields: string[])=>{if(coll&&Array.isArray(coll.findings))coll.findings=coll.findings.map((f: any)=>{const g={...f};fields.forEach(k=>delete g[k]);return g})};strip(d.typoLint,['excerpt','suggestion']);strip(d.submissionLint,['excerpt','message']);strip(d.registerLint,['excerpt','suggestion']);if(d.legalCitationEngine&&Array.isArray(d.legalCitationEngine.problems))d.legalCitationEngine.problems=d.legalCitationEngine.problems.map((p: any)=>{const g={...p};delete g.message;return g});return x}
 function doObraneProduct(workType: any){if(!_retailCatalog)return null;return _retailCatalog.find((x: any)=>x.id===`slot_${workType}_do_obrane`&&x.kind==='slot'&&x.audience==='retail'&&x.active)||null}
 let _paywallViewedFor: any=null;
 // Vise mjesta na stranici moze renderirati zakljucani panel za ISTI rezultat (typo-lint,
@@ -1729,8 +1698,7 @@ async function handleUnlockReport(){if(!currentResult)return;if(!reportEndpointC
 function renderFullReportBanner(r: any){const el=$('#fullReportBanner');if(!el)return;const fr=r&&r.fullReport;if(!fr){el.classList.add('hidden');el.innerHTML='';return}const tier=Number(fr.coverageTier)||0,labels=['Osnovna pokrivenost','Proširena pokrivenost','Verificirana pokrivenost (garancija)','Potpuna pokrivenost (garancija)'],tierLabel=labels[tier]||`Razina ${tier}`,token=fr.traceToken?`<span class="frb-token">trag: ${escapeHtml(String(fr.traceToken))}</span>`:'';const checks=Array.isArray(fr.checks)?fr.checks:[],cnt=(k: any)=>checks.filter((c: any)=>c&&c.confidence===k).length,scored=typeof fr.scoredCount==='number'?fr.scoredCount:checks.length-cnt('informational'),unver=typeof fr.unverifiedCount==='number'?fr.unverifiedCount:cnt('informational'),high=cnt('high'),med=cnt('medium'),low=cnt('low'),conf=`<span class="frb-conf">Bodovano: ${scored}${high||med||low?` (visoka ${high}, srednja ${med}, niska ${low})`:''}</span><span class="frb-conf frb-unver">Nepotvrđeno: ${unver}</span>`;el.classList.remove('hidden');const guaranteeBtn=guaranteeEligible()?`<button class="btn btn-secondary btn-sm" type="button" id="guaranteeOpen">Garancija točnosti (T2/T3) →</button>`:'';el.innerHTML=`<span class="frb-title"><i data-lucide="badge-check"></i> Puni izvještaj otključan</span><span class="frb-tier">${escapeHtml(tierLabel)}</span>${conf}${token}${guaranteeBtn}<p class="frb-note">Bodovana pravila nose oznaku pouzdanosti prema statusu profila; nepotvrđene stavke prikazuju se informativno i ne ulaze u ocjenu. Puni izvještaj je serverski potvrđen i bez vodenog žiga.${guaranteeEligible()?' Garancija pokriva točnost verificiranih bodovanih pravila, ne prihvaćanje rada.':''}</p>`;const _gb=$('#guaranteeOpen');if(_gb)_gb.onclick=openGuarantee;window.__lektaIcons?.()}
 // Tipografska provjera (typo-lint): deterministicka mehanicka provjera, NE ulazi u ocjenu
 // i nije zamjena za ljudsku lekturu. Vizualno dijeli legal-engine klase (bez novog CSS-a).
-const TYPO_KIND_LABELS: any=KIND_LABELS_HR;
-function renderTypoLint(r: any){const el=$('#typoLintSummary'),tl=r.details?.typoLint;if(!el)return;if(!tl||!tl.summary){el.classList.add('hidden');el.innerHTML='';return}el.classList.remove('hidden');const chips=Object.entries(tl.summary.byKind||{}).sort((a: any,b: any)=>b[1]-a[1]).map(([k,n]: any)=>`<span class="legal-type-chip"><strong>${escapeHtml(TYPO_KIND_LABELS[k]||k)}</strong> · ${KIND_DOCUMENT_WIDE.has(k)?'otkriveno u dokumentu':n}</span>`).join('');const shown=(tl.findings||[]).slice(0,50),rows=shown.map((f: any)=>`<div class="legal-problem"><strong>Odlomak ${f.paragraphIndex+1} · ${escapeHtml(TYPO_KIND_LABELS[f.kind]||f.kind)}</strong>${recipeUnlocked()?`${escapeHtml(f.suggestion)}${f.excerpt?`<br><small>…${escapeHtml(f.excerpt)}…</small>`:''}`:''}</div>`).join(''),more=(tl.findings||[]).length>shown.length||tl.truncated?`<div class="legal-engine-note">Prikazano prvih ${shown.length} nalaza${tl.truncated?' (popis je skraćen pri analizi)':''}.</div>`:'';const gated=paywallGateActive(),body=tl.summary.total?(gated?`<div class="legal-type-list">${chips}</div>${paywallLockHtml('Pojedinačni tipografski nalazi s mjestom i prijedlogom ispravka')}`:`<div class="legal-type-list">${chips}</div><div class="legal-problem-list">${rows}</div>${more}`):'<div class="legal-engine-note">Nisu pronađena tipografska odstupanja.</div>';el.innerHTML=`<section class="legal-engine"><div class="legal-engine-head"><div><h3>Tipografska provjera</h3><p>Mehanička provjera razmaka, interpunkcije, crtica, navodnika i brojeva. Ne ulazi u bodovnu ocjenu i nije zamjena za ljudsku lekturu.</p></div><span class="legal-engine-badge">${tl.summary.total} ${tl.summary.total===1?'nalaz':'nalaza'}</span></div>${body}</section>`;if(gated)wireLockCtas()}
+function renderTypoLint(r: any){const el=$('#typoLintSummary'),tl=r.details?.typoLint;if(!el)return;if(!tl||!tl.summary){el.classList.add('hidden');el.innerHTML='';return}el.classList.remove('hidden');const chips=Object.entries(tl.summary.byKind||{}).sort((a: any,b: any)=>b[1]-a[1]).map(([k,n]: any)=>`<span class="legal-type-chip"><strong>${escapeHtml((RP.KIND_LABELS_HR as any)[k]||k)}</strong> · ${RP.KIND_DOCUMENT_WIDE.has(k)?'otkriveno u dokumentu':n}</span>`).join('');const shown=(tl.findings||[]).slice(0,50),rows=shown.map((f: any)=>`<div class="legal-problem"><strong>Odlomak ${f.paragraphIndex+1} · ${escapeHtml((RP.KIND_LABELS_HR as any)[f.kind]||f.kind)}</strong>${recipeUnlocked()?`${escapeHtml(f.suggestion)}${f.excerpt?`<br><small>…${escapeHtml(f.excerpt)}…</small>`:''}`:''}</div>`).join(''),more=(tl.findings||[]).length>shown.length||tl.truncated?`<div class="legal-engine-note">Prikazano prvih ${shown.length} nalaza${tl.truncated?' (popis je skraćen pri analizi)':''}.</div>`:'';const gated=paywallGateActive(),body=tl.summary.total?(gated?`<div class="legal-type-list">${chips}</div>${paywallLockHtml('Pojedinačni tipografski nalazi s mjestom i prijedlogom ispravka')}`:`<div class="legal-type-list">${chips}</div><div class="legal-problem-list">${rows}</div>${more}`):'<div class="legal-engine-note">Nisu pronađena tipografska odstupanja.</div>';el.innerHTML=`<section class="legal-engine"><div class="legal-engine-head"><div><h3>Tipografska provjera</h3><p>Mehanička provjera razmaka, interpunkcije, crtica, navodnika i brojeva. Ne ulazi u bodovnu ocjenu i nije zamjena za ljudsku lekturu.</p></div><span class="legal-engine-badge">${tl.summary.total} ${tl.summary.total===1?'nalaz':'nalaza'}</span></div>${body}</section>`;if(gated)wireLockCtas()}
 // Hrvatski PRAVOPIS (opt-in, savjetodavno): PRAVI Hunspell (WASM) + hrvatski rjecnik, 100% lokalno.
 // Cita tekst iz r.preview.paragraphs (lokalno; analiza .docx ovo NE zove pa golden i renderNetworkProof
 // ostaju netaknuti). Rjecnik: Denis Lackovic (LGPL/SISSL), lijeno ucitan tek na klik (zaseban chunk).
@@ -1772,12 +1740,11 @@ async function runSpellcheckHrUi(paras: any[]){
 // Registar i jasnoca (Faza 3, odluka B): read-only, ne-generativne zastavice. INFORMATIVNO,
 // ne ulazi u bodovnu ocjenu i ne prepisuje tekst. Vizualno dijeli legal-engine klase (bez CSS-a).
 const REGISTER_KIND_LABELS: any={'duga-recenica':'Duge rečenice','od-strane':'Konstrukcija „od strane“','kolokvijalizam':'Kolokvijalizmi','prvo-lice':'Prvo lice jednine'};
-const SUBMISSION_KIND_LABELS: any=SUBMISSION_LABELS_HR;
-function renderSubmissionLint(r: any){const el=$('#submissionLintSummary'),sl=r.details?.submissionLint;if(!el)return;if(!sl||!sl.summary||!sl.summary.total){el.classList.add('hidden');el.innerHTML='';return}el.classList.remove('hidden');const chips=Object.entries(sl.summary.byKind||{}).sort((a: any,b: any)=>b[1]-a[1]).map(([k,n]: any)=>`<span class="legal-type-chip"><strong>${escapeHtml(SUBMISSION_KIND_LABELS[k]||k)}</strong> · ${n}</span>`).join('');const shown=(sl.findings||[]).slice(0,50),rows=shown.map((f: any)=>`<div class="legal-problem"><strong>${f.paragraphIndex>0?`Odlomak ${f.paragraphIndex} · `:''}${escapeHtml(SUBMISSION_KIND_LABELS[f.kind]||f.kind)}</strong>${recipeUnlocked()?`${escapeHtml(f.message||'')}${f.excerpt?`<br><small>…${escapeHtml(f.excerpt)}…</small>`:''}`:''}</div>`).join(''),more=(sl.findings||[]).length>shown.length||sl.truncated?`<div class="legal-engine-note">Prikazano prvih ${shown.length} nalaza.</div>`:'';const gated=paywallGateActive(),listBody=gated?paywallLockHtml('Pojedinačni nalazi predaje s mjestom i uputom'):`<div class="legal-problem-list">${rows}</div>${more}`;el.innerHTML=`<section class="legal-engine"><div class="legal-engine-head"><div><h3>Česte greške pri predaji (informativno)</h3><p>Read-only savjeti: naslov s točkom, izravni citat bez stranice, gole poveznice u tekstu, nesklad autor-godina, nevaljan ISBN/DOI i slično. Ne ulaze u ocjenu.</p></div><span class="legal-engine-badge">${sl.summary.total} ${sl.summary.total===1?'nalaz':'nalaza'}</span></div><div class="legal-type-list">${chips}</div>${listBody}</section>`;if(gated)wireLockCtas()}
+function renderSubmissionLint(r: any){const el=$('#submissionLintSummary'),sl=r.details?.submissionLint;if(!el)return;if(!sl||!sl.summary||!sl.summary.total){el.classList.add('hidden');el.innerHTML='';return}el.classList.remove('hidden');const chips=Object.entries(sl.summary.byKind||{}).sort((a: any,b: any)=>b[1]-a[1]).map(([k,n]: any)=>`<span class="legal-type-chip"><strong>${escapeHtml((RP.SUBMISSION_LABELS_HR as any)[k]||k)}</strong> · ${n}</span>`).join('');const shown=(sl.findings||[]).slice(0,50),rows=shown.map((f: any)=>`<div class="legal-problem"><strong>${f.paragraphIndex>0?`Odlomak ${f.paragraphIndex} · `:''}${escapeHtml((RP.SUBMISSION_LABELS_HR as any)[f.kind]||f.kind)}</strong>${recipeUnlocked()?`${escapeHtml(f.message||'')}${f.excerpt?`<br><small>…${escapeHtml(f.excerpt)}…</small>`:''}`:''}</div>`).join(''),more=(sl.findings||[]).length>shown.length||sl.truncated?`<div class="legal-engine-note">Prikazano prvih ${shown.length} nalaza.</div>`:'';const gated=paywallGateActive(),listBody=gated?paywallLockHtml('Pojedinačni nalazi predaje s mjestom i uputom'):`<div class="legal-problem-list">${rows}</div>${more}`;el.innerHTML=`<section class="legal-engine"><div class="legal-engine-head"><div><h3>Česte greške pri predaji (informativno)</h3><p>Read-only savjeti: naslov s točkom, izravni citat bez stranice, gole poveznice u tekstu, nesklad autor-godina, nevaljan ISBN/DOI i slično. Ne ulaze u ocjenu.</p></div><span class="legal-engine-badge">${sl.summary.total} ${sl.summary.total===1?'nalaz':'nalaza'}</span></div><div class="legal-type-list">${chips}</div>${listBody}</section>`;if(gated)wireLockCtas()}
 function renderRegisterLint(r: any){const el=$('#registerLintSummary'),rl=r.details?.registerLint;if(!el)return;if(!rl||!rl.summary){el.classList.add('hidden');el.innerHTML='';return}el.classList.remove('hidden');const chips=Object.entries(rl.summary.byKind||{}).sort((a: any,b: any)=>b[1]-a[1]).map(([k,n]: any)=>`<span class="legal-type-chip"><strong>${escapeHtml(REGISTER_KIND_LABELS[k]||k)}</strong> · ${n}</span>`).join('');const shown=(rl.findings||[]).slice(0,50),rows=shown.map((f: any)=>`<div class="legal-problem"><strong>Odlomak ${f.paragraphIndex+1} · ${escapeHtml(REGISTER_KIND_LABELS[f.kind]||f.kind)}</strong>${recipeUnlocked()?`${escapeHtml(f.suggestion)}${f.excerpt?`<br><small>…${escapeHtml(f.excerpt)}…</small>`:''}`:''}</div>`).join(''),more=(rl.findings||[]).length>shown.length||rl.truncated?`<div class="legal-engine-note">Prikazano prvih ${shown.length} nalaza${rl.truncated?' (popis je skraćen pri analizi)':''}.</div>`:'';const gated=paywallGateActive(),body=rl.summary.total?(gated?`<div class="legal-type-list">${chips}</div>${paywallLockHtml('Pojedinačni prijedlozi registra i jasnoće s mjestom u tekstu')}`:`<div class="legal-type-list">${chips}</div><div class="legal-problem-list">${rows}</div>${more}`):'<div class="legal-engine-note">Nema zapažanja o registru i jasnoći.</div>';el.innerHTML=`<section class="legal-engine"><div class="legal-engine-head"><div><h3>Registar i jasnoća (informativno)</h3><p>Read-only prijedlozi za akademski ton i čitljivost (duge rečenice, „od strane“, kolokvijalizmi, prvo lice). Forma izraza, ne sadržaj. Ne ulazi u ocjenu, ne prepisujemo tekst i ne ocjenjujemo argument.</p></div><span class="legal-engine-badge">${rl.summary.total} ${rl.summary.total===1?'nalaz':'nalaza'}</span></div>${body}</section>`;if(gated)wireLockCtas()}
 // Gramatika i stil (informativno): savjetodavne provjere cestih hr pogresaka (grammar-hr.ts). Kao
 // registerLint - read-only, ne ulazi u ocjenu, ne prepisuje tekst. BESPLATNO (akvizicija), bez paywalla.
-function renderGrammarHr(r: any){const el=$('#grammarLintSummary'),gl=r.details?.grammarLint;if(!el)return;if(!gl||!gl.summary||!gl.summary.total){el.classList.add('hidden');el.innerHTML='';return}el.classList.remove('hidden');const chips=Object.entries(gl.summary.byKind||{}).sort((a: any,b: any)=>b[1]-a[1]).map(([k,n]: any)=>`<span class="legal-type-chip"><strong>${escapeHtml(GRAMMAR_KIND_LABELS[k]||k)}</strong> · ${n}</span>`).join('');const shown=(gl.findings||[]).slice(0,60),rows=shown.map((f: any)=>`<div class="legal-problem"><strong>Odlomak ${f.paragraphIndex+1} · ${escapeHtml(GRAMMAR_KIND_LABELS[f.kind]||f.kind)}</strong> ${escapeHtml(f.suggestion)}${f.excerpt?`<br><small>…${escapeHtml(f.excerpt)}…</small>`:''}</div>`).join(''),more=(gl.findings||[]).length>shown.length||gl.truncated?`<div class="legal-engine-note">Prikazano prvih ${shown.length} nalaza${gl.truncated?' (popis je skraćen pri analizi)':''}.</div>`:'';el.innerHTML=`<section class="legal-engine"><div class="legal-engine-head"><div><h3>Gramatika i stil (informativno)</h3><p>Savjetodavne provjere čestih hrvatskih pogrešaka (nijek „ne”, kondicional, ije/je, zarez ispred „ali”, „s obzirom”, „je li”, s/sa, nestandardni oblici, pleonazmi, administrativizmi i anglizmi). Potpuno lokalno, ne ulazi u ocjenu i ne prepisuje tekst; provjeri prijedloge jer neki mogu biti okvirni.</p></div><span class="legal-engine-badge">${gl.summary.total} ${gl.summary.total===1?'nalaz':'nalaza'}</span></div><div class="legal-type-list">${chips}</div><div class="legal-problem-list">${rows}</div>${more}</section>`}
+function renderGrammarHr(r: any){const el=$('#grammarLintSummary'),gl=r.details?.grammarLint;if(!el)return;if(!gl||!gl.summary||!gl.summary.total){el.classList.add('hidden');el.innerHTML='';return}el.classList.remove('hidden');const chips=Object.entries(gl.summary.byKind||{}).sort((a: any,b: any)=>b[1]-a[1]).map(([k,n]: any)=>`<span class="legal-type-chip"><strong>${escapeHtml(RP.GRAMMAR_KIND_LABELS[k]||k)}</strong> · ${n}</span>`).join('');const shown=(gl.findings||[]).slice(0,60),rows=shown.map((f: any)=>`<div class="legal-problem"><strong>Odlomak ${f.paragraphIndex+1} · ${escapeHtml(RP.GRAMMAR_KIND_LABELS[f.kind]||f.kind)}</strong> ${escapeHtml(f.suggestion)}${f.excerpt?`<br><small>…${escapeHtml(f.excerpt)}…</small>`:''}</div>`).join(''),more=(gl.findings||[]).length>shown.length||gl.truncated?`<div class="legal-engine-note">Prikazano prvih ${shown.length} nalaza${gl.truncated?' (popis je skraćen pri analizi)':''}.</div>`:'';el.innerHTML=`<section class="legal-engine"><div class="legal-engine-head"><div><h3>Gramatika i stil (informativno)</h3><p>Savjetodavne provjere čestih hrvatskih pogrešaka (nijek „ne”, kondicional, ije/je, zarez ispred „ali”, „s obzirom”, „je li”, s/sa, nestandardni oblici, pleonazmi, administrativizmi i anglizmi). Potpuno lokalno, ne ulazi u ocjenu i ne prepisuje tekst; provjeri prijedloge jer neki mogu biti okvirni.</p></div><span class="legal-engine-badge">${gl.summary.total} ${gl.summary.total===1?'nalaz':'nalaza'}</span></div><div class="legal-type-list">${chips}</div><div class="legal-problem-list">${rows}</div>${more}</section>`}
 function renderLegalCitationSummary(r: any){const el=$('#legalCitationSummary'),engine=r.details?.legalCitationEngine;if(!engine){el.classList.add('hidden');el.innerHTML='';return}el.classList.remove('hidden');const labels=LEGAL_SOURCE_LABELS;const chips=Object.entries(engine.typeCounts||{}).filter(([,n]: any)=>n>0).sort((a: any,b: any)=>b[1]-a[1]).map(([k,n]: any)=>`<span class="legal-type-chip"><strong>${escapeHtml(labels[k]||k)}</strong> · ${n}</span>`).join('');const _lcGated=paywallGateActive();const problems=_lcGated?((engine.problems||[]).length?paywallLockHtml(`${(engine.problems||[]).length} citatnih mjesta za ručni pregled s obrazloženjem`):''):(engine.problems||[]).slice(0,6).map((p: any)=>`<div class="legal-problem"><strong>Bilješka ${escapeHtml(p.note)}</strong>${recipeUnlocked()?escapeHtml(p.message):''}</div>`).join('');const coverage=Math.round((engine.coverage||0)*100);el.innerHTML=`<section class="legal-engine"><div class="legal-engine-head"><div><h3>Provjera pravnih citata</h3><p>Heuristički povezuje prva i ponovljena navođenja, propise, sudsku praksu i bibliografiju. Rezultat treba potvrditi u kontekstu rada.</p></div><span class="legal-engine-badge">${coverage}% klasificirano</span></div><div class="legal-engine-grid"><div class="legal-engine-card"><span>Fusnote</span><b>${fmt(engine.summary?.footnotes||0)}</b></div><div class="legal-engine-card"><span>op. cit. / Ibid. / id.</span><b>${fmt((engine.summary?.opCit||0)+(engine.summary?.ibid||0)+(engine.summary?.id||0))}</b></div><div class="legal-engine-card"><span>Pravni akti</span><b>${fmt(engine.summary?.legalActs||0)}</b></div><div class="legal-engine-card"><span>Sudske odluke</span><b>${fmt(engine.summary?.cases||0)}</b></div></div><div class="legal-type-list">${chips||'<span class="legal-type-chip">Nema klasificiranih izvora</span>'}</div>${problems?`<div class="legal-problem-list">${problems}</div>`:''}<div class="legal-engine-note">Povezivanje je konzervativno: nepoznat ili složen navod označava se za ručni pregled umjesto da se automatski proglasi pogrešnim.</div></section>`}
 // Opt-in ONLINE provjera POSTOJANJA navedenih izvora (protiv izmisljenih/haluciniranih referenci).
 // Analiza ostaje 100% lokalna; ovo je ZASEBAN, post-analiza, eksplicitni klik s vidljivom disclosure.
@@ -1789,7 +1756,7 @@ let _existCheckRunning=false;
 // Preview ih sidri na odlomke literature preko .p (collectExistenceFlags).
 let _existenceVerdicts: { result: any; verdicts: Array<{ p: number; verdict: string }> } | null = null;
 function renderReferencesExistence(r: any){const el=$('#referencesExistence');if(!el)return;if(_existenceVerdicts&&_existenceVerdicts.result!==r)_existenceVerdicts=null;const refs=(r.details?.references||[]).filter((x: any)=>x&&x.raw&&String(x.raw).trim());if(!refs.length){el.classList.add('hidden');el.innerHTML='';return}el.classList.remove('hidden');const list=refs.map((x: any,i: number)=>`<li class="legal-problem" data-exist="${i}"><span class="exist-badge" style="font-weight:700"></span> <small>${escapeHtml(String(x.raw).slice(0,180))}${String(x.raw).length>180?'…':''}</small></li>`).join('');el.innerHTML=`<section class="legal-engine"><div class="legal-engine-head"><div><h3>Postoje li navedeni izvori (online)</h3><p>Neobavezna provjera protiv baze CrossRef, protiv izmišljenih (haluciniranih) referenci. Šalje samo autore, naslove, DOI i godinu tvojih referenci; naslov rada i tijelo teksta se ne šalju. Ishod je okvirni: za domaće izvore (Hrčak, Dabar) CrossRef često nema zapis pa „nije pronađeno” ne znači da izvor ne postoji.</p></div><span class="legal-engine-badge">${refs.length} ${refs.length===1?'referenca':'referenci'}</span></div><div style="margin:10px 0"><button class="btn btn-secondary btn-sm" id="verifyExistence" type="button"${_existCheckRunning?' disabled':''}>Provjeri postoje li izvori (online)</button></div><div class="sr-only" id="existenceStatus" role="status" aria-live="polite"></div><ol class="legal-problem-list" id="existenceList">${list}</ol><div class="legal-engine-note">Provjera postojanja ne ulazi u ocjenu; služi kao znak za ručni pregled sumnjivih navoda.</div></section>`;const btn=$('#verifyExistence');if(btn)btn.onclick=()=>{void runExistenceCheck(refs,r)}}
-async function runExistenceCheck(refs: any[],resultRef?: any){if(_existCheckRunning)return;if(!$('#verifyExistence'))return;const focusButton=$('#verifyExistence');const wasFocused=document.activeElement===focusButton;_existCheckRunning=true;const orig='Provjeri postoje li izvori (online)';const setBtn=(t: string,dis?: boolean)=>{const b=$('#verifyExistence');if(b){b.textContent=t;if(dis!==undefined)b.disabled=dis}};const announce=(m: string)=>{const s=$('#existenceStatus');if(s)s.textContent=m};setBtn('Provjeravam…',true);announce('Provjeravam postojanje izvora…');try{const [{parseReference},{verifyReferences}]=await Promise.all([import('../citations/parse-reference'),import('../citations/verify-existence')]);const inputs=refs.map((x: any)=>parseReference(x.raw,'auto').fields);const mailto=productionConfig?.contactEmail||undefined;const results=await verifyReferences(inputs,{mailto,onProgress:(done: number,total: number)=>setBtn(`Provjeravam… ${done}/${total}`)});results.forEach((res: any,i: number)=>{const meta=(VERDICT_BADGE as any)[res.verdict]||VERDICT_BADGE.unchecked;const cell=document.querySelector(`#existenceList li[data-exist="${i}"] .exist-badge`) as any;if(cell){cell.style.color=meta.color;cell.innerHTML=existenceCellHtml(res,escapeHtml)}});_existenceVerdicts={result:resultRef||currentResult,verdicts:refs.map((x: any,i: number)=>({p:Number(x&&x.p),verdict:String((results[i]&&results[i].verdict)||'unchecked')})).filter((v: any)=>Number.isInteger(v.p)&&v.p>=1)};announce(summarizeVerification(results));void trackEvent('references_existence_checked',existenceEventProps(results))}catch(e: any){announce('Provjera nije uspjela (mreža). Pokušaj ponovno.')}finally{_existCheckRunning=false;setBtn(orig,false);restoreVerificationFocus(focusButton,wasFocused)}}
+async function runExistenceCheck(refs: any[],resultRef?: any){if(_existCheckRunning)return;if(!$('#verifyExistence'))return;const focusButton=$('#verifyExistence');const wasFocused=document.activeElement===focusButton;_existCheckRunning=true;const orig='Provjeri postoje li izvori (online)';const setBtn=(t: string,dis?: boolean)=>{const b=$('#verifyExistence');if(b){b.textContent=t;if(dis!==undefined)b.disabled=dis}};const announce=(m: string)=>{const s=$('#existenceStatus');if(s)s.textContent=m};setBtn('Provjeravam…',true);announce('Provjeravam postojanje izvora…');try{const [{parseReference},{verifyReferences}]=await Promise.all([import('../citations/parse-reference'),import('../citations/verify-existence')]);const inputs=refs.map((x: any)=>parseReference(x.raw,'auto').fields);const mailto=productionConfig?.contactEmail||undefined;const results=await verifyReferences(inputs,{mailto,onProgress:(done: number,total: number)=>setBtn(`Provjeravam… ${done}/${total}`)});results.forEach((res: any,i: number)=>{const meta=(RP.VERDICT_BADGE as any)[res.verdict]||RP.VERDICT_BADGE.unchecked;const cell=document.querySelector(`#existenceList li[data-exist="${i}"] .exist-badge`) as any;if(cell){cell.style.color=meta.color;cell.innerHTML=RP.existenceCellHtml(res,escapeHtml)}});_existenceVerdicts={result:resultRef||currentResult,verdicts:refs.map((x: any,i: number)=>({p:Number(x&&x.p),verdict:String((results[i]&&results[i].verdict)||'unchecked')})).filter((v: any)=>Number.isInteger(v.p)&&v.p>=1)};announce(RP.summarizeVerification(results));void trackEvent('references_existence_checked',RP.existenceEventProps(results))}catch(e: any){announce('Provjera nije uspjela (mreža). Pokušaj ponovno.')}finally{_existCheckRunning=false;setBtn(orig,false);RP.restoreVerificationFocus(focusButton,wasFocused)}}
 function renderSubmissionChecklist(r: any){
  const a: any=renderSubmissionGate(r),bp=a.blueprint,manual=a.manual,deadlineHtml=deadlineBoardHtml(bp.deadlineCalendar,bp.profileLabel);renderPdfPreflight();const count=bp.items.length+a.files.blockers.length+a.files.warnings.length;$('#submissionTabCount').textContent=count?`(${count})`:'';
  const blockers=[...a.files.blockers.map((x: any)=>`<div class="crossfile-warning"><strong>Blokira predaju:</strong> ${escapeHtml(x)}</div>`),...a.files.warnings.map((x: any)=>`<div class="crossfile-warning"><strong>Treba potvrditi:</strong> ${escapeHtml(x)}</div>`)].join('');
@@ -1800,7 +1767,7 @@ function renderSubmissionChecklist(r: any){
  // potvrden rok u ACADEMIC_DEADLINES i kad je korisnik prijavljen; inace no-op (registar je prazan
  // dok se ne unesu rokovi, a auth je OFF dok supabaseUrl/anon nisu postavljeni).
  const _sess=authConfigured()?authStore.load():null;
- renderDeadlineReminderToggleIfAvailable({facultyId:r.settings?.selectionIds?.unit||null,programId:r.selection?.program||null,workType:toReportWorkType(r.settings?.workType||r.selection?.workType||'final'),deadlineRegistry:ACADEMIC_DEADLINES,config:authConfig(),accessToken:_sess?.accessToken||'',userId:_sess?.userId||'',mountEl:$('#deadlineReminderMount')});
+ RP.renderDeadlineReminderToggleIfAvailable({facultyId:r.settings?.selectionIds?.unit||null,programId:r.selection?.program||null,workType:toReportWorkType(r.settings?.workType||r.selection?.workType||'final'),deadlineRegistry:ACADEMIC_DEADLINES,config:authConfig(),accessToken:_sess?.accessToken||'',userId:_sess?.userId||'',mountEl:$('#deadlineReminderMount')});
  // Panel za isti rezultat se ne gradi dvaput: ponovna gradnja bi obrisala korisnikov odabir.
  // Signal spremnosti na oba izlaza: vidi src/ui/result-ready-signal.ts.
  settleResultRenderAfter(runtimeDocument,r&&repairPanelForResult===r?null:()=>renderRepairSection(r).catch((e: any)=>console.error('Repair panel:',e)));
@@ -1832,7 +1799,7 @@ async function renderRepairSection(r: any){
  try{
  const defId=r.details?.profileDefinitionId; if(!defId) return;
  if(r!==currentResult||!analyzedProfile) return; // demo, zastarjeli rezultat ili nema snapshota
- await ensureTemplatesHeavy();
+ await RP.ensureTemplatesHeavy();
  // Faza B: repair unosi profila stizu s pravilima (ensureProfileRules ih prime-a u
  // profile-runtime-maps); za povijest/stale rezultate ovo dohvaca i profil rezultata.
  await ensureProfileRules(defId);
@@ -1847,11 +1814,11 @@ async function renderRepairSection(r: any){
  const entries=repairEntriesFor(defId);
  analyzedProfile.ruleEntries=entries;
  if(!r.details?.crossFileSubmissionConsistency) r.details.crossFileSubmissionConsistency=buildCrossFileSubmissionConsistency(r,analyzedProfile,r.details?.docxCore,r.details?.pdfPreflight,currentResult?.file,selectedPdf);
- const templateSelection=selectTemplate(r.settings?.selectionIds?.unit||r.selection?.unit, r.settings?.workType||r.selection?.workType||'final');
+ const templateSelection=RP.selectTemplate(r.settings?.selectionIds?.unit||r.selection?.unit, r.settings?.workType||r.selection?.workType||'final');
  const teaser=paywallGateActive();
  // Zahvati u TEKST rada (heading-case) se drze odvojeno od "Popravi sve": zasebna privola i opcija
  // "samo prijedlog". Teaser ih ne nabraja (kao ni prije E2): nudi samo ono sto ide bez privole.
- const {items,textItems}=splitSeparateConsentItems(buildAllRepairableItems({result:r,profile:analyzedProfile,entries,titleTemplate:templateSelection.template,includeNonViolated:!teaser}).filter(hasRepairTarget));
+ const {items,textItems}=RP.splitSeparateConsentItems(RP.buildAllRepairableItems({result:r,profile:analyzedProfile,entries,titleTemplate:templateSelection.template,includeNonViolated:!teaser}).filter(RP.hasRepairTarget));
  if(teaser){
   // Teaser: samo prekrseno (Opcija A); "uskladi sve" + dubinsko ciscenje je placeni dio (Feature B).
   if(!items.length) return;
@@ -1874,7 +1841,7 @@ async function renderRepairSection(r: any){
  // readZip, dakle upravo ono lazno obecanje koje je zastita trebala ukloniti.
  if(!renderRepairCapabilityBlock(mount,r)){repairPanelForResult=r;return}
  if(repairServerConfigured()){repairPanelHandle=renderServerRepairPanel(mount,r,items,file,textItems);repairPanelForResult=r;emitRepairPanelReady({handle:repairPanelHandle,items});return}
- repairPanelHandle=renderRepairPanel({items,getDocxBytes:async()=>new Uint8Array(await file.arrayBuffer()),originalFileName:r.file?.name||'rad.docx',mountEl:mount,sessionToken:`${file?.name}:${file?.size}:${file?.lastModified}`,trackEvent:(e: string,d?: Record<string,unknown>)=>{void trackEvent(e,d||{})},opportunityContext:opportunityContextFor(r),beforeScore:{score:r.score,categories:r.categories,checks:r.checks},fieldRenderEndpoint:String(productionConfig?.fieldRenderEndpoint||'').trim(),getAccessToken:async()=>String(await resolveAccessToken()||''),reanalyze:async(bytes: Uint8Array)=>{const f=new File([bytes as Uint8Array<ArrayBuffer>],r.file?.name||'rad.docx',{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});const res: any=await analyzeDocxOffThread(f,analyzedProfile,r.settings,()=>{});return res?{score:res.score,categories:res.categories,checks:res.checks,tocFieldWillRefresh:tocFieldWillRefresh(res)}:null}});
+ repairPanelHandle=RP.renderRepairPanel({items,getDocxBytes:async()=>new Uint8Array(await file.arrayBuffer()),originalFileName:r.file?.name||'rad.docx',mountEl:mount,sessionToken:`${file?.name}:${file?.size}:${file?.lastModified}`,trackEvent:(e: string,d?: Record<string,unknown>)=>{void trackEvent(e,d||{})},opportunityContext:RP.opportunityContextFor(r),beforeScore:{score:r.score,categories:r.categories,checks:r.checks},fieldRenderEndpoint:String(productionConfig?.fieldRenderEndpoint||'').trim(),getAccessToken:async()=>String(await resolveAccessToken()||''),reanalyze:async(bytes: Uint8Array)=>{const f=new File([bytes as Uint8Array<ArrayBuffer>],r.file?.name||'rad.docx',{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});const res: any=await analyzeDocxOffThread(f,analyzedProfile,r.settings,()=>{});return res?{score:res.score,categories:res.categories,checks:res.checks,tocFieldWillRefresh:RP.tocFieldWillRefresh(res)}:null}});
  // Panel za isti rezultat se ne gradi dvaput: ponovna gradnja bi obrisala korisnikov odabir.
  repairPanelForResult=r;
  if(repairPanelHandle)emitRepairPanelReady({handle:repairPanelHandle,items}); // C6: ruta vraca zapamceni odabir i pretplacuje pisca
@@ -1883,7 +1850,7 @@ async function renderRepairSection(r: any){
   // se prvi put zove SINKRONO odmah nakon poziva ove funkcije (renderResult), dok je mount jos prazan
   // -> #repairEntry ostajao trajno skriven i kad panel ispod stvarno ima sadrzaj. try/finally hvata
   // SVAKI izlaz iz ove funkcije (i rane return-ove kad nema stavki, gdje ponovni izracun ostaje no-op).
-  if(r===currentResult&&!r?.demo&&!mount.childElementCount)renderRepairEmpty(mount,razlogBezPopravka(r),()=>{backToWizardFromResult(2);openProfileSheet()});
+  if(r===currentResult&&!r?.demo&&!mount.childElementCount)RP.renderRepairEmpty(mount,RP.razlogBezPopravka(r),()=>{backToWizardFromResult(2);openProfileSheet()});
   if(r===currentResult){renderRepairCta(r);renderResultsCockpitForResult(r);}
  }
 }
@@ -1944,24 +1911,24 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
  // (advisory, recommended:true) - uvijek opt-in, uvijek ponudjena (nije bodovana pa "prekrseno"
  // nema smisla za nju), u vlastitoj skupini s jasnom "Preporučeno" oznakom.
  // Isti graditelj liste kao lokalni panel (repair-panel.ts); ovdje neprekrsene idu ispred preporuka.
- const list=buildRepairItemList(items,{order:'extra-first',extra:(n)=>n?'Sve prepoznato je usklađeno. Po želji dodatno uskladi:':'Uskladi i ostalo (trenutno nije prekršeno):',recommended:()=>'Preporučeno, nije obavezno (institucija to ne propisuje):'});
+ const list=RP.buildRepairItemList(items,{order:'extra-first',extra:(n)=>n?'Sve prepoznato je usklađeno. Po želji dodatno uskladi:':'Uskladi i ostalo (trenutno nije prekršeno):',recommended:()=>'Preporučeno, nije obavezno (institucija to ne propisuje):'});
  wrap.appendChild(list);
  // Ledger+modal je SADA uvijek jedini vidljivi prikaz (list ostaje checkbox izvor istine za
  // getCheckedItems, ali skriven) - isti mehanizam kao lokalni panel (repair-panel.ts).
  list.hidden=true;
- wrap.appendChild(renderRepairLedgerModal({items,listEl:list,advancedFormFor}));
+ wrap.appendChild(RP.renderRepairLedgerModal({items,listEl:list,advancedFormFor:RP.advancedFormFor}));
  // T08: kontroler toka je vlasnik odabira i faza; `pending` nosi zahtjev koji go() slozi PRIJE start().
  let pending: any=null;
- const binding=bindRepairWorkflow<any>({items,listEl:list,sessionToken:`${file?.name}:${file?.size}:${file?.lastModified}`,
+ const binding=RP.bindRepairWorkflow<any>({items,listEl:list,sessionToken:`${file?.name}:${file?.size}:${file?.lastModified}`,
   run:async()=>{const p=pending;if(!p)throw new Error('zahtjev nije pripremljen');const {uploadRepair}=await loadRepairClient();return uploadRepair(repairConfig(),p.token,p.bytes,p.meta,fetch,{signal:p.signal})},
   verify:async(out: any)=>out?.kind==='ok'?{ok:true}:{ok:false,error:String(out?.kind||'nepoznat ishod')}});
  // Isti v2 dubinski preklopnik i disclosure recenica kao lokalni panel (RE-35: prije je serverski
  // put PRISILNO ukljucivao deep bez ijedne rijeci u copyju).
- const deepAvailable=items.some((i: any)=>DEEP_CAPABLE.has(i.fixerId));
+ const deepAvailable=items.some((i: any)=>RP.DEEP_CAPABLE.has(i.fixerId));
  let deepToggle: any=null;
  if(deepAvailable){
   const deepRow=document.createElement('label');deepRow.className='lekta-repair-panel__deep';
-  deepRow.innerHTML=DEEP_TOGGLE_HTML;
+  deepRow.innerHTML=RP.DEEP_TOGGLE_HTML;
   wrap.appendChild(deepRow);
   deepToggle=deepRow.querySelector('input');
  }
@@ -1976,7 +1943,7 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
  const consentHint=document.createElement('p');consentHint.className='lekta-repair-panel__consent-hint';consentHint.hidden=true;consentHint.textContent='Prvo označi privolu iznad, pa klikni ponovno.';
  wrap.appendChild(consentHint);
  // Kanal A: zasebna kucica, samo kad je znacajka ukljucena i racun ima e-mail (anonimni ne mogu povuci privolu).
- const corpusRow=buildCorpusConsentRow({enabled:productionConfig?.corpusContribution===true,hasEmailAccount:!!authSessionActive()});if(corpusRow.row)wrap.appendChild(corpusRow.row);
+ const corpusRow=RP.buildCorpusConsentRow({enabled:productionConfig?.corpusContribution===true,hasEmailAccount:!!authSessionActive()});if(corpusRow.row)wrap.appendChild(corpusRow.row);
  const btn=document.createElement('button');btn.type='button';btn.className='lekta-repair-panel__download';btn.textContent='Pošalji na popravak';
  wrap.appendChild(btn);
  // RE-19: potvrdni korak za stavke koje traze potvrdu lokacije (K6 section-insert), isti obrazac
@@ -1986,7 +1953,7 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
  const summary=document.createElement('div');summary.className='lekta-repair-panel__summary';summary.hidden=true;
  wrap.appendChild(summary);
  mount.appendChild(wrap);
- renderTextItemsSection(wrap,r,textItems,trackEvent);
+ RP.renderTextItemsSection(wrap,r,textItems,trackEvent);
  const consent: any=consentRow.querySelector('input');
  const setSummary=(html: string)=>{summary.hidden=false;summary.innerHTML=html};
  consent.addEventListener('change',()=>{if(consent.checked){consentHint.hidden=true;consentRow.classList.remove('lekta-repair-panel__deep--alert')}});
@@ -2022,7 +1989,7 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
    const deep=deepToggle?.checked===true;
    const chosen=[...chosenItems,...textItems.filter((it: any)=>okTextIds.has(it.ruleId))];
    // Mentorova iznimka putuje kao oznaka zahtjeva (server-repair-request.ts).
-   const requests=chosen.map((it: any)=>serverRepairRequest(it,deep));
+   const requests=chosen.map((it: any)=>RP.serverRepairRequest(it,deep));
    const refsForCorpus=await repairReferencesFrom(r);
    const {buildRepairMeta}=await loadRepairClient();
    const {collectLocalRepairConfirmationReceipts}=await import('./local-repair-confirmation-flow');
@@ -2053,13 +2020,13 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
    const uploadMs=Math.round(performance.now()-tUpload);
    if(out.kind==='error'&&out.status===undefined)repairOutcomeUnknown=true;
    else if(recoveryRetry)repairOutcomeUnknown=false;
-   if(out.kind==='ok')trackRepairResultOk(trackEvent,out.skippedReasons,opportunityContextFor(r));
+   if(out.kind==='ok')RP.trackRepairResultOk(trackEvent,out.skippedReasons,RP.opportunityContextFor(r));
    if(out.kind==='ok'&&out.changelog.length===0){
     // RE-32: server namjerno NIJE trosio slot/kvotu ni pohranio posao kad nema stvarnih izmjena
     // (vidi repair-docx/index.ts korak 7a); gumb NIJE zakljucan (lockButton ostaje false) jer
     // korisnik moze smisleno pokusati ponovno s drugim odabirom stavki.
     // T69: naslov kao na lokalnom putu; uz namjerno preskocenu akciju ne tvrdi "nije bilo potrebnih izmjena".
-    setSummary(`${serverNoChangeSummaryHtml(out,labelLookup([...items,...textItems]),escapeHtml)}${unknownFixerNote(out)}`);
+    setSummary(`${RP.serverNoChangeSummaryHtml(out,RP.labelLookup([...items,...textItems]),escapeHtml)}${unknownFixerNote(out)}`);
    } else if(out.kind==='ok'){
     lockButton=true;
     // Preuzimanje NE krece automatski: a.click() nakon await-a preglednik cesto blokira (nema
@@ -2074,7 +2041,7 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
     // preuzimanje je ono sto sigurno imas. Tekstovi (i M4) zive u repairStorageNoteHtml.
     const stored=(await loadRepairClient()).repairStorageNoteHtml(out);
     // Gumb za preuzimanje dolazi tek nakon provjere (server-repair-delivery.ts); dotad vrijedi "nije provjereno".
-    setSummary(`<strong>Popravljeno na serveru (${_plIzmjena(out.changelog.length)}).</strong>${SERVER_DELIVERY_PENDING_HTML}${stored}${serverRepairReportHtml(out,labelLookup([...items,...textItems]),escapeHtml)}${unknownFixerNote(out)}`);
+    setSummary(`<strong>Popravljeno na serveru (${_plIzmjena(out.changelog.length)}).</strong>${RP.SERVER_DELIVERY_PENDING_HTML}${stored}${RP.serverRepairReportHtml(out,RP.labelLookup([...items,...textItems]),escapeHtml)}${unknownFixerNote(out)}`);
     let verdict: ServerDeliveryVerdict={kind:'unverified'};
     if(out.localRepair){
      const {renderLocalRepairRunnerOffer,localRepairRunnerConfig}=await import('../report/local-repair-runner-download');
@@ -2095,7 +2062,7 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
      void sourceCheckPromise.then((res: any)=>{
       const result=res&&res.kind==='ok'?res.result:null;
       try{
-       const html=buildSourceCheckHtml(result,refsForCorpus);
+       const html=RP.buildSourceCheckHtml(result,refsForCorpus);
        // Bez rezultata sekcija NESTAJE umjesto da tvrdi bilo sto: nedostupna provjera nije nalaz.
        if(html){scBox.innerHTML=html;if(result)void trackEvent('repair_source_check',{found:result.found.length,checked:result.checked,total:result.total})}
        else scBox.remove();
@@ -2104,7 +2071,7 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
     } else {
      // Naslijedjeni put (stari server ili nema referenci): sourceCheck je stigao uz popravak. Kad je
      // izostao, buildSourceCheckHtml vrati prazan string pa sekcije naprosto nema.
-     try{const sc=buildSourceCheckHtml(out.sourceCheck,refsForCorpus);if(sc){addHtml(sc);if(out.sourceCheck)void trackEvent('repair_source_check',{found:out.sourceCheck.found.length,checked:out.sourceCheck.checked,total:out.sourceCheck.total})}}catch(e: any){console.error('Provjera izvora:',e)}
+     try{const sc=RP.buildSourceCheckHtml(out.sourceCheck,refsForCorpus);if(sc){addHtml(sc);if(out.sourceCheck)void trackEvent('repair_source_check',{found:out.sourceCheck.found.length,checked:out.sourceCheck.checked,total:out.sourceCheck.total})}}catch(e: any){console.error('Provjera izvora:',e)}
     }
     // Ponovna analiza traje nekoliko sekundi, pa mora imati vidljiv status: bez njega se rezultat
     // i gumb za usporedbu pojave niotkuda, a pri gresci korisnik nikad ne sazna da usporedba postoji.
@@ -2127,25 +2094,25 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
       // je ponovna analiza upravo dokazala da je nesto srusio.
       // Ustajalo TOC polje nije steta: Word ga regenerira pri otvaranju (dropStaleFieldRegressions). Z36: ni predlozak
       // zapisa koji je umetnuo isti popravak; on je kratka stavka za popunu, kao i u lokalnom panelu.
-      const fillSplit=(r.checks&&res.checks)?splitTemplateFillRegressions(dropStaleFieldRegressions(detectPassRegressions(r.checks,res.checks),res),res.checks):null;
+      const fillSplit=(r.checks&&res.checks)?RP.splitTemplateFillRegressions(RP.dropStaleFieldRegressions(RP.detectPassRegressions(r.checks,res.checks),res),res.checks):null;
       const regressions=fillSplit?fillSplit.regressions:null;
       if(regressions)verdict={kind:'verified',regressions:regressions.length};
       const fillHtml=fillSplit?.fill?`<p class="lekta-repair-panel__fill">${escapeHtml(fillSplit.fill)}</p>`:'';
       // ISHOD: koliko je od CILJANOG stvarno razrijeseno. Isti izracun koji koristi lokalni panel
       // (src/repair/repair-outcome.ts); prije je serverski put znao samo broj izmjena i deltu
       // ocjene, pa je dokument s dvije od sest razrijesenih ciljanih provjera izgledao dovrseno.
-      const outcome=(r.checks&&res.checks)?summarizeRepairOutcome({before:r.checks,after:res.checks,selected:chosen}):null;
+      const outcome=(r.checks&&res.checks)?RP.summarizeRepairOutcome({before:r.checks,after:res.checks,selected:chosen}):null;
       // T10: provjereni ishod (rijeseno / nerijeseno / preskoceno / regresija / integritet) iz ISTE ponovne analize.
-      const verified=(r.checks&&res.checks)?verifiedOutcomeFrom({before:r.checks,after:res.checks,selected:chosen,skippedRuleIds:out.skipped||[],integrity:'passed'}):null;
+      const verified=(r.checks&&res.checks)?RP.verifiedOutcomeFrom({before:r.checks,after:res.checks,selected:chosen,skippedRuleIds:out.skipped||[],integrity:'passed'}):null;
       const titles=new Map<string,string>();for(const c of [...(r.checks||[]),...(res.checks||[])])if(c.id&&c.title&&!titles.has(c.id))titles.set(c.id,c.title);
       if(verified)void trackEvent('repair_completed',{count:verified.resolvedIds.length,total:verified.resolvedIds.length+verified.unresolvedIds.length+verified.skippedIds.length,changes:out.changelog.length,kind:verified.recommendRepairedCopy?'recommended':'demoted',...journeyContextFor(r)});
-      const outcomeHtml=outcomeSentenceHtml(outcome,escapeHtml)+(verified?repairOutcomeHtml({outcome:verified,titleOf:(id)=>titles.get(id)??id,manualOnlyIds:outcome?.manualOnly??[],appliedChangeCount:out.changelog.length},escapeHtml):'');
+      const outcomeHtml=RP.outcomeSentenceHtml(outcome,escapeHtml)+(verified?RP.repairOutcomeHtml({outcome:verified,titleOf:(id)=>titles.get(id)??id,manualOnlyIds:outcome?.manualOnly??[],appliedChangeCount:out.changelog.length},escapeHtml):'');
       const regressionHtml=regressions?.length?`<div class="lekta-repair-panel__regression"><p><strong>Pozor: ${regressions.length===1?'jedna provjera koja je prije prolazila sada ne prolazi':`${regressions.length} provjere koje su prije prolazile sada ne prolaze`}.</strong></p><ul>${regressions.map((x: any)=>`<li>${escapeHtml(x.title)}${x.after?` (sada: ${escapeHtml(x.after)})`:' (provjere više nema u rezultatu)'}</li>`).join('')}</ul><p>Preporučujemo izvorni dokument dok to ne razriješiš.</p><button type="button" class="btn btn-primary" data-repair-original>Preuzmi izvorni dokument</button></div>`:'';
       // Strop: isti izracun i isti uvjeti kao lokalni panel (buildRepairCeilingNote). Do sada je
       // objasnjenje "zasto 97 nije nedovrsen posao" postojalo SAMO na besplatnom putu.
-      const ceiling=res.checks?repairCeiling(res.checks):null;
+      const ceiling=res.checks?RP.repairCeiling(res.checks):null;
       const ceilingHtml=(ocjenjuje&&res.score<100&&ceiling&&ceiling.hasManualGap&&res.score===ceiling.maxScore)?`<div class="lekta-repair-panel__ceiling"><p><strong>${res.score}/100 je maksimalna ocjena koju automatski popravak može jamčiti</strong> za ovaj profil. Preostale stavke traže tvoju sadržajnu provjeru - alat ih namjerno ne smije mijenjati bez tebe:</p><ul>${ceiling.items.map((x: any)=>`<li>${escapeHtml(x.title)} (−${x.lostPoints})</li>`).join('')}</ul></div>`:'';
-      recheck.innerHTML=repairDoneHtml(repairDoneModel({outcome,regresije:regressions,changelog:out.changelog}),escapeHtml)+scoreLine+outcomeHtml+fillHtml+regressionHtml+ceilingHtml+flatNote;
+      recheck.innerHTML=RP.repairDoneHtml(RP.repairDoneModel({outcome,regresije:regressions,changelog:out.changelog}),escapeHtml)+scoreLine+outcomeHtml+fillHtml+regressionHtml+ceilingHtml+flatNote;
      }else{recheck.remove()}
      /* "Pokaži što je popravljeno": faksimil prije/poslije. Radi SAMO kad oba modela postoje;
         inace se gumb ne prikazuje umjesto da otvori prazan prozor. Wordove revizije namjerno NE
@@ -2157,13 +2124,13 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
      }}catch(e: any){console.error('Provjera popravljenog dokumenta:',e);
      // `regresije:null` je NE ZNAM, ne nula.
      verdict={kind:'unverified'};
-     recheck.innerHTML=repairDoneHtml(repairDoneModel({outcome:null,regresije:null,changelog:out.changelog}),escapeHtml)}
+     recheck.innerHTML=RP.repairDoneHtml(RP.repairDoneModel({outcome:null,regresije:null,changelog:out.changelog}),escapeHtml)}
     // ISPORUKA tek sada, nakon ponovne analize i provjere regresija (ili njihova pada).
-    renderServerRepairDelivery(summary,verdict,{fixed:()=>{void trackEvent('repair_download_started',{kind:'server'});downloadBlob(out.docxBytes,DOCX_MIME,out.fileName)},original:()=>downloadBlob(bytes,DOCX_MIME,r.file?.name||file.name||'rad.docx')});
+    RP.renderServerRepairDelivery(summary,verdict,{fixed:()=>{void trackEvent('repair_download_started',{kind:'server'});downloadBlob(out.docxBytes,DOCX_MIME,out.fileName)},original:()=>downloadBlob(bytes,DOCX_MIME,r.file?.name||file.name||'rad.docx')});
     // RE-37 razlog ostaje, ali ovo je IZLAZ (rusi ekran s tablicom prije/poslije), ne druga radnja.
     const reloadBtn=document.createElement('button');
     reloadBtn.type='button';reloadBtn.className='lekta-repair-panel__izlaz';
-    reloadBtn.textContent=repairedReportLabel(repaired);
+    reloadBtn.textContent=RP.repairedReportLabel(repaired);
     reloadBtn.onclick=()=>{if(!repaired){const f=new File([out.docxBytes as Uint8Array<ArrayBuffer>],out.fileName,{type:DOCX_MIME});resetAnalyzer();setFile(f);return}reloadBtn.disabled=true;void presentRepairedReport(repaired,r,analyzed).finally(()=>{reloadBtn.disabled=false})};
     summary.appendChild(reloadBtn);
     btn.textContent='Popravak gotov ✓';
@@ -2200,13 +2167,13 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
    // ranije su sve zavrsavale u genericnom toastu i korisnik nije imao sto uciniti.
    // T10: oporavak po recovery-policy.ts (prekid nakon slanja: prvo provjera posla).
    else if(out.kind==='error'){
-    const recovery=recoveryFor(out,'after-send');
+    const recovery=RP.recoveryFor(out,'after-send');
     if(recovery.action==='check-existing-job')repairOutcomeUnknown=true;
-    renderRepairRecovery(summary,recovery,{retry:()=>go(confirmedMismatch,recovery.action==='check-existing-job'),openJobs:recovery.action==='check-existing-job'?openRepairHistory:(authSessionActive()?openRepairHistory:null)},escapeHtml)
+    RP.renderRepairRecovery(summary,recovery,{retry:()=>go(confirmedMismatch,recovery.action==='check-existing-job'),openJobs:recovery.action==='check-existing-job'?openRepairHistory:(authSessionActive()?openRepairHistory:null)},escapeHtml)
    }
    else{setSummary('Popravak trenutačno nije dostupan. Pokušaj ponovno za koji trenutak.')}
    }catch(e: any){console.error('Server repair:',e);setSummary('Greška pri popravku na serveru. Ručne upute iznad i dalje vrijede.')}
-  }catch(e: any){console.error('Provjera prijave za popravak:',e);if(authController.signal.aborted){const recovery=repairOutcomeUnknown?{action:'check-existing-job' as const,retryAllowed:false,message:'Provjera prijave trajala je predugo. Prethodni popravak možda je još u obradi. Prvo učitaj Moje popravke prije novog pokušaja.'}:{action:'retry' as const,retryAllowed:true,message:'Provjera prijave trajala je predugo. Popravak nije poslan; provjeri vezu i pokušaj ponovno.'};renderRepairRecovery(summary,recovery,{retry:()=>go(confirmedMismatch,repairOutcomeUnknown),openJobs:repairOutcomeUnknown?openRepairHistory:null},escapeHtml)}else setSummary('Provjera prijave nije uspjela. Provjeri vezu i pokušaj ponovno.')}
+  }catch(e: any){console.error('Provjera prijave za popravak:',e);if(authController.signal.aborted){const recovery=repairOutcomeUnknown?{action:'check-existing-job' as const,retryAllowed:false,message:'Provjera prijave trajala je predugo. Prethodni popravak možda je još u obradi. Prvo učitaj Moje popravke prije novog pokušaja.'}:{action:'retry' as const,retryAllowed:true,message:'Provjera prijave trajala je predugo. Popravak nije poslan; provjeri vezu i pokušaj ponovno.'};RP.renderRepairRecovery(summary,recovery,{retry:()=>go(confirmedMismatch,repairOutcomeUnknown),openJobs:repairOutcomeUnknown?openRepairHistory:null},escapeHtml)}else setSummary('Provjera prijave nije uspjela. Provjeri vezu i pokušaj ponovno.')}
   finally{
    clearTimeout(authTimer);
    inFlight=false;
@@ -2218,7 +2185,7 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
   const {confirmRepairSelection}=await import('./local-repair-confirmation-flow');
   confirmRepairSelection({consent,consentHint,consentRow,wrap,textItems,getCheckedItems,confirmBox,confirmations:localRepairConfirmations,onConfirmed:()=>void go(false)});
  };
- return buildRepairPanelHandle(binding,items,deepToggle,wrap); // C6: isti ugovor handlea kao lokalni panel (dispose, onSelectionChange, deep)
+ return RP.buildRepairPanelHandle(binding,items,deepToggle,wrap); // C6: isti ugovor handlea kao lokalni panel (dispose, onSelectionChange, deep)
 }
 
 // Provjera prije predaje: cloud forenzika izvornosti. Sekcija (i tab) postoje
@@ -2262,7 +2229,7 @@ function renderCheckTable(id: any,items: any,neboduje=false){const el=$('#'+id);
 function revealDetails(){const d=$('#tabDetails');if(d&&d.hasAttribute('hidden')){d.removeAttribute('hidden');$('#detailsToggle')?.classList.add('open');$('#detailsToggle')?.setAttribute('aria-expanded','true')}}
 function openTab(id: any){$$('.tab').forEach(b=>{const on=b.dataset.tab===id;b.classList.toggle('active',on);b.setAttribute('aria-selected',on?'true':'false');b.setAttribute('tabindex',on?'0':'-1')});$$('.tab-panel').forEach(p=>p.classList.toggle('active',p.id===`tab-${id}`))}
 function resetAnalyzer(){currentResult=null;analyzedProfile=null;if(preflightPanel){preflightPanel.dispose();preflightPanel=null;preflightPanelForResult=null}resetUnlockButton();withViewTransition(()=>{renderView('dokument')});setFile(null);setAuxFile('pdf',null);setAuxFile('metadata',null);setAuxFile('av',null);progress(0,'Pripremam analizu');document.querySelector('#analyzer')?.scrollIntoView({behavior:'smooth'})}
-function downloadResult(){if(!currentResult)return;if(paywallGateActive()){const t=ocjenaZaIzvoz(buildTeaser({...currentResult,issues:splitIssues(currentResult.issues,findingsFor(currentResult)).document as any},{sampleSize:TEASER_SAMPLE}),currentResult);if(razlogBezOcjene(currentResult))t.categoryScores=[];downloadBlob(JSON.stringify({watermark:true,note:'Besplatni sažetak s vodenim žigom. Puni podaci su dio serverski potvrđenog izvještaja.',file:currentResult.file,profile:currentResult.profile,generatedAt:currentResult.generatedAt,appVersion:currentResult.appVersion,teaser:t},null,2),'application/json',`Lekta-sazetak-${currentResult.file.name.replace(/\.docx$/i,'')}.json`);trackEvent('report_downloaded',{source:'json-teaser',profileId:currentResult.details?.profileDefinitionId||''});return}const exportResult=structuredClone(currentResult);delete exportResult.preview;for(const k of ['fieldValidation','departmentValidation'])exportResult.details[k]=studentValidation(exportResult.details[k]);exportResult.submission=submissionAssessment(currentResult);exportResult.details.pdfPreflight=currentPdfAudit;exportResult.details.metadataDocument=currentMetadataAudit;if(!recipeUnlocked())stripRecipeForExport(exportResult);downloadBlob(JSON.stringify(ocjenaZaIzvoz(exportResult,currentResult),null,2),'application/json',`Lekta-izvjestaj-${currentResult.file.name.replace(/\.docx$/i,'')}.json`);trackEvent('report_downloaded',{source:'json',profileId:currentResult.details?.profileDefinitionId||''})}
+function downloadResult(){if(!currentResult)return;if(paywallGateActive()){const t=ocjenaZaIzvoz(RP.buildTeaser({...currentResult,issues:splitIssues(currentResult.issues,findingsFor(currentResult)).document as any},{sampleSize:TEASER_SAMPLE}),currentResult);if(razlogBezOcjene(currentResult))t.categoryScores=[];downloadBlob(JSON.stringify({watermark:true,note:'Besplatni sažetak s vodenim žigom. Puni podaci su dio serverski potvrđenog izvještaja.',file:currentResult.file,profile:currentResult.profile,generatedAt:currentResult.generatedAt,appVersion:currentResult.appVersion,teaser:t},null,2),'application/json',`Lekta-sazetak-${currentResult.file.name.replace(/\.docx$/i,'')}.json`);trackEvent('report_downloaded',{source:'json-teaser',profileId:currentResult.details?.profileDefinitionId||''});return}const exportResult=structuredClone(currentResult);delete exportResult.preview;for(const k of ['fieldValidation','departmentValidation'])exportResult.details[k]=studentValidation(exportResult.details[k]);exportResult.submission=submissionAssessment(currentResult);exportResult.details.pdfPreflight=currentPdfAudit;exportResult.details.metadataDocument=currentMetadataAudit;if(!recipeUnlocked())stripRecipeForExport(exportResult);downloadBlob(JSON.stringify(ocjenaZaIzvoz(exportResult,currentResult),null,2),'application/json',`Lekta-izvjestaj-${currentResult.file.name.replace(/\.docx$/i,'')}.json`);trackEvent('report_downloaded',{source:'json',profileId:currentResult.details?.profileDefinitionId||''})}
 function openOrder(brief?: any){if(!paidOffersLive()){toast('Ručno uređivanje bit će uskoro dostupno. Za rani upit: '+(productionConfig.contactEmail||'kontakt uskoro'));return}clearOrderStatus();$('#orderConsent').checked=false;renderProductionState();updateOrderFileMeta();const _notes=$('#orderNotes');if(brief&&_notes&&!_notes.value.trim())_notes.value=brief;$('#orderModal').classList.remove('hidden');trapModal($('#orderModal'));trackEvent('order_opened',{provider:productionConfig.paymentProvider});setTimeout(()=>$('#orderName').focus(),50)}function closeOrder(){$('#orderModal')?.classList.add('hidden');releaseModal($('#orderModal'))}
 async function submitOrder(){const name=$('#orderName').value.trim(),email=$('#orderEmail').value.trim(),file=selectedOrderFile(),consent=$('#orderConsent').checked;if(!name||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){toast('Upiši ime i valjanu e-mail adresu.');return}if(!consent){toast('Za slanje narudžbe potrebno je prihvatiti uvjete i obavijest o privatnosti.');return}if(file&&(!file.name.toLowerCase().endsWith('.docx')||file.size>productionConfig.uploadMaxBytes)){setOrderStatus('error',`Dokument mora biti .docx i ne smije biti veći od ${Math.round(productionConfig.uploadMaxBytes/1024/1024)} MB. Narudžbu možeš poslati bez datoteke i naknadno dogovoriti drugi siguran kanal.`);return}await ensureRulesForCurrentSelection(currentDefinitionId,ensureProfileRules);const orderId=makeOrderId(),profile=currentProfile().p,order={orderId,createdAt:new Date().toISOString(),customer:{name,email},deadline:$('#orderDeadline').value||null,notes:$('#orderNotes').value.trim(),marketingConsent:$('#orderMarketing').checked,termsVersion:TERMS_VERSION,document:file?{name:file.name,size:file.size,type:file.type}:null,analysis:currentResult?{file:currentResult.file.name,score:currentResult.score,profile:currentResult.profile,profileStatus:currentResult.profileStatus,fingerprint:currentResult.profileFingerprint||null,selection:currentResult.selection}:null,requestedProfile:profile.selection,status:'PENDING'};trackEvent('order_submit_attempt',{profileId:profile.definitionId||profile.id,workType:profile.selection.workType,provider:productionConfig.paymentProvider});const button=$('#submitOrder');button.disabled=true;button.textContent='Šaljem…';setOrderStatus('pending','Pripremam sigurnu predaju narudžbe…');try{if(!productionStatus().active){order.status='LOCAL_DRAFT';downloadBlob(JSON.stringify(order,null,2),'application/json',`Lekta-narudzba-${orderId}.json`);saveOrderReceipt(order);setOrderStatus('success',`<strong>Testni zapis je izrađen.</strong> Narudžba ${escapeHtml(orderId)} nije poslana niti je dokument prenesen. Preuzeta je lokalna JSON datoteka za provjeru integracije.`);toast('Testna narudžba spremljena je lokalno.');return}const fd=new FormData();fd.append('form-name','lekta-orders');fd.append('order_id',orderId);fd.append('name',name);fd.append('email',email);fd.append('deadline',order.deadline||'');fd.append('notes',order.notes);fd.append('profile',JSON.stringify(order.requestedProfile));fd.append('fingerprint',order.analysis?.fingerprint||'');fd.append('marketing_consent',String(order.marketingConsent));fd.append('terms_version',TERMS_VERSION);if(file)fd.append('document',file,file.name);const response=await fetch(productionConfig.orderEndpoint,{method:'POST',body:fd,headers:{Accept:'application/json, text/plain, */*'}});if(!response.ok)throw new Error(`HTTP ${response.status}`);order.status='RECEIVED';saveOrderReceipt(order);const payBase=productionConfig.paymentLinks?.default||'',payUrl=buildPaymentUrl(payBase,email,orderId,'manual'),payment=payUrl?`<div class="payment-action"><a class="btn btn-primary btn-sm" id="paymentContinue" href="${escapeHtml(safeHref(payUrl))}" target="_blank" rel="noopener">Nastavi na sigurno plaćanje →</a></div>`:`<div class="payment-action"><strong>Plaćanje još nije povezano.</strong> Potvrda i upute bit će poslane na navedeni e-mail.</div>`;setOrderStatus('success',`<strong>Narudžba ${escapeHtml(orderId)} je zaprimljena.</strong> ${file?'Dokument je uključen u sigurnu predaju.':'Narudžba je zaprimljena bez dokumenta.'}${payment}`);trackEvent('order_submitted',{profileId:profile.definitionId||profile.id,provider:productionConfig.paymentProvider});setTimeout(()=>{const a=$('#paymentContinue');if(a)a.onclick=()=>trackEvent('payment_redirect',{provider:productionConfig.paymentProvider})},0)}catch(err: any){order.status='FAILED';setOrderStatus('error',`Narudžbu nije bilo moguće poslati (${escapeHtml(err.message||'mrežna pogreška')}). Dokument nije označen kao zaprimljen. Pokušaj ponovno ili kontaktiraj ${escapeHtml(productionConfig.contactEmail||'podršku nakon konfiguracije kontakta')}.`)}finally{button.disabled=false;button.textContent='Pošalji narudžbu'}}
 /**

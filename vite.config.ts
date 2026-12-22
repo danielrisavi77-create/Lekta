@@ -267,7 +267,7 @@ function bundleSizeGuard(devTools: boolean) {
    * dokument, taj ulaz mjeri ~8 KB i prolazi zauvijek, a analizator (ulaz `rad`) ostaje bez ijedne
    * mjere. Brojke su iz stvarnog builda toga dana, zaokruzene navise kao red velicine:
    *
-   *     rad         analizator, app chunk 687 KB raw               -> 960 KB (stari budzet, ista mjera)
+   *     rad         analizator, app chunk 687 KB raw               -> 960 KB (2026-12-22 spusteno, nize)
    *     index       do reza isti graf kao rad; poslije ~25 KB       -> 960 KB, spusta se u rezu
    *     saznajVise  ui-boot + page.css, 21 KB raw                   -> 128 KB
    *     mojiRadovi  ui-boot + session store + history, 30 KB raw    -> 128 KB
@@ -277,7 +277,9 @@ function bundleSizeGuard(devTools: boolean) {
    * Budzet od 128 KB je ono sto tu regresiju cini VIDLJIVOM: da je budzet bio 960 KB, prosla bi.
    */
   const ENTRY_BUDGETS: Readonly<Record<string, number>> = {
-    rad: 960 * 1024,
+    // 2026-12-22: rezultat i popravak su lijeni (`src/ui/result-parts.ts`), pa je graf pao s oko 900 na
+    // 550 KB. Budzet prati tu mjeru: povratak samo `repair-panel.ts` (77 KB) ovdje mora pasti.
+    rad: 580 * 1024,
     // REZ NASLOVNICE (2026-09-05): `/` je cisti ulaz za dokument. Izmjereno na prvom buildu poslije
     // reza: entry 6 KB + ui-boot + hero-depth + IndexedDB store, intake gate lijen. Budzet je
     // namjerno tijesan: povratak analizatora na `/` (uvoz `src/ui/app.ts`) dodaje 687 KB i pada

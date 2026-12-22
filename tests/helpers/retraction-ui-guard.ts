@@ -56,7 +56,8 @@ export async function retractionUiProblems(citat: Mutate = (s) => s, analyzer: M
     if (renderStart < 0 || renderEnd < 0) throw new Error('actual analyzer render missing');
     const js = transformSync(source.slice(renderStart, renderEnd) + '\n' + actual, { loader: 'ts', target: 'es2022' }).code;
     let event: unknown;
-    const args = { $, document, VERDICT_BADGE, existenceCellHtml, existenceEventProps, summarizeVerification, restoreVerificationFocus, escapeHtml,
+    const args = { $, document, escapeHtml,
+      RP: { VERDICT_BADGE, existenceCellHtml, existenceEventProps, summarizeVerification, restoreVerificationFocus },
       productionConfig: {}, parseReferenceStub: () => ({ fields: {} }), verifyReferencesStub: verifyReferences,
       currentResult: {}, trackEvent: async (_: string, payload: unknown) => { event = payload; } };
     const render = new Function(...Object.keys(args), 'let _existCheckRunning=false,_existenceVerdicts;\n' + js + '\nreturn renderReferencesExistence;')(...Object.values(args)) as (r: unknown) => void;
