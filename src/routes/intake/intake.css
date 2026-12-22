@@ -148,10 +148,11 @@
 .intake-status:not(:empty){margin-top:10px;color:var(--text);font-family:var(--ui);font-weight:600;font-size:var(--fs-ui)}
 /* ODBIJEN DOKUMENT: poruka je NA LISTU, iznad gumba, pa ide na `--paper-ink` (ugovor 1). Uvod i
    tocke joj ustupe mjesto: gumb ostaje gdje je bio, a oboje stane na prvi zaslon i na mobitelu.
-   `scroll-margin` drzi poruku ispod trake i ostavlja mjesta za gumb kad je kontroler dovede u vid. */
+   `scroll-margin` drzi poruku ispod trake i ostavlja mjesta za gumb (razmak 20 + visina 48 + 8) kad je kontroler dovede u vid.
+   Vise od toga pomicalo je 320x640 za 2 px iako su se i poruka i gumb vec vidjeli. */
 .intake-error:not([hidden]){
   display:block;box-sizing:border-box;width:100%;max-width:52ch;margin:18px 0 0;padding:12px 16px;
-  scroll-margin:80px 0 96px;overflow-wrap:anywhere;text-align:left;
+  scroll-margin:80px 0 76px;overflow-wrap:anywhere;text-align:left;
   border:1.5px solid var(--red);border-radius:2px;
   background:color-mix(in srgb,var(--red) 7%,var(--paper));color:var(--paper-ink);
   font-family:var(--ui);font-size:var(--fs-ui);line-height:1.5;font-weight:600;
