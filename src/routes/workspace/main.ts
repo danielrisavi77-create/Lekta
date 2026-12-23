@@ -1,5 +1,5 @@
 import {
-  initAnalyzerApp, loadAnalyzerDocument, trackWorkspaceEvent, applyConfirmedProfileSelection, applyFacultyIds,
+  initAnalyzerApp, loadAnalyzerDocument, trackWorkspaceEvent, applyConfirmedProfileSelection, applyFacultyIds, selectedDocument,
   subscribeAnalyzerDocumentAccepted, subscribeAnalyzerDocumentSettled, workspaceViews,
   toast, setAuthStatus, maybeRedeemReferral, afterAuthChange,
 } from '../../ui/app';
@@ -16,7 +16,7 @@ import { readSelectionIds } from '../../ui/profile-selection-ids';
 import { primijeniFakultetUlaza, primijeniProfilUlaza, zakljucajObnovljeniFakultet } from '../../ui/confirmed-faculty';
 import { createRepairSelectionMemory } from './repair-selection';
 import { createSaveIndicator } from './save-indicator';
-import { mountMentorTasks } from '../../ui/results/mentor-tasks';
+import { loadResultParts } from '../../ui/result-parts-loader';
 import { mountConsentReveal } from '../../ui/consent-reveal';
 import {
   openWorkspace, persistAcceptedDocument, restoreDocument, afterDocumentAccepted, afterPersist,
@@ -209,14 +209,16 @@ async function start(): Promise<void> {
   // stize kroz `onOutcome` kao i inace, pa indikator ostaje na `saving` dok zapis stvarno ne prodje;
   // "saving koje nikad ne zavrsi" tako nikad ne postane "spremljeno".
   window.addEventListener('pagehide', () => { void profil.flush(); void odabir.flush(); });
+  let mentorPrikaz = 0;
   subscribeAnalyzerResultReady((event) => {
     revisions.onResult(event.result);
+    const ovaj = ++mentorPrikaz;
     // T13: komentari iz paketa postaju lokalni zadaci; bez komentara sekcija ostaje skrivena. Citanje paketa je lokalno.
     const mentorMount = document.getElementById('mentorTasks');
     if (mentorMount && event.file) {
-      void event.file.arrayBuffer()
-        .then((buf) => mountMentorTasks(mentorMount, new Uint8Array(buf), ((event.result as { checks?: unknown[] } | null)?.checks ?? []) as never))
-        .catch((error) => { console.warn('Mentorovi komentari:', error); mentorMount.classList.add('hidden'); });
+      void Promise.all([event.file.arrayBuffer(), loadResultParts()])
+        .then(([buf, { mountMentorTasks }]) => mountMentorTasks(mentorMount, new Uint8Array(buf), ((event.result as { checks?: unknown[] } | null)?.checks ?? []) as never, { isCurrent: () => ovaj === mentorPrikaz }))
+        .catch((error) => { console.warn('Mentorovi komentari:', error); if (ovaj === mentorPrikaz) mentorMount.classList.add('hidden'); });
     }
   });
   wireDocumentBar((file) => {
@@ -230,6 +232,7 @@ async function start(): Promise<void> {
     // pokazuje tudju ocjenu (proslog dokumenta) dok Lekta cita novi, sto je tvrdnja koja u tom
     // trenutku nije istinita.
     setSiteChromeScore(document, null);
+    mentorPrikaz += 1;
     upisi(afterDocumentAccepted(context));
     if (restoredFile !== null && event.file === restoredFile) {
       upisi(afterPersist(context, true));
@@ -263,7 +266,8 @@ async function start(): Promise<void> {
   showStatus(outcome.notice);
   upisi(outcome.context);
 
-  if (outcome.session) {
+  // Citanje pohrane i lijeni uvoz ispod traju: rad koji je korisnik u medjuvremenu sam ucitao ima prednost.
+  if (outcome.session && !selectedDocument()) {
     sessionId = outcome.session.id;
     // Spremljen verdikt je samo predmemorija: dokument ide PONOVNO kroz prijem, pa se odbijanje
     // postuje umjesto da se vjeruje zapisu.
@@ -285,6 +289,7 @@ async function start(): Promise<void> {
     // Dinamicki uvoz: intake-confirmation vuce intake-choice + deadline-stamp; ne smiju u
     // pocetni staticki graf ulaza `rad` (bundle-guard 960 KB).
     const { primijeniPotvrduUlaza } = await import('./intake-confirmation');
+    if (selectedDocument()) return;
     primijeniPotvrduUlaza({
       sessionId: outcome.session.id,
       sessionHasProfile: Boolean(outcome.session.profile),

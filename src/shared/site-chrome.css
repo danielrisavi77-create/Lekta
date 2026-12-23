@@ -716,6 +716,7 @@ body:has(.site-command-dialog[open]) { overflow: hidden; }
   gap: 8px 14px;
   margin-top: 14px;
 }
+.rad-doc-new-version { margin-left: .5rem; }
 /* Na mobitelu dokumentov red je zbijen (mobilni audit 2026-09-28, PR 2; odluka vlasnika 2026-10-03): zaglavlje je
    imalo cetiri retka i list je na 390 px pocinjao na 174 px. "Spremljeno" i znacka "Lokalno" su sitniji i staju u
    jedan redak, a gumb nove verzije je vizualno nizak (28 px) uz dodirnu metu od 44 px: `::after` siri podrucje

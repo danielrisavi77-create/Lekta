@@ -1150,7 +1150,6 @@ button.cockpit-finding__location:hover { text-decoration-thickness: 2px; }
 .rs-skupina--rijeseno h4 { color: var(--ck-green-text, #1a7f5a); }
 .rs-skupina--novo h4 { color: var(--ck-accent, #c8102e); }
 .rs--pitanje p { margin: .3rem 0; }
-.rad-doc-new-version { margin-left: .5rem; }
 
 /* T13: mentorovi komentari kao zadaci (mentor-tasks.ts). Dva statusa, vizualno odvojena: korisnikov i strojni. */
 .mentor-tasks { margin: .8rem 0 0; }

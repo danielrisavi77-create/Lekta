@@ -143,11 +143,13 @@ export async function mountMentorTasks(
   mount: HTMLElement,
   bytes: Uint8Array,
   checks: readonly MentorCheckLike[],
-  opts: { uzak?: boolean; medij?: UskiMedij | null } = {},
+  opts: { uzak?: boolean; medij?: UskiMedij | null; isCurrent?: () => boolean } = {},
 ): Promise<boolean> {
+  const parts = await readCommentParts(bytes);
+  // Dok se paket citao, korisnik je mogao otvoriti drugi rad.
+  if (opts.isCurrent && !opts.isCurrent()) return false;
   odjavaMedija.get(mount)?.();
   odjavaMedija.delete(mount);
-  const parts = await readCommentParts(bytes);
   if (!parts) { mount.innerHTML = ''; mount.classList.add('hidden'); return false; }
   let tasks = buildMentorTasks({ ...parts, checks });
   const formal = toFormal(checks);

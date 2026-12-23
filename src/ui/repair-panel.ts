@@ -8,6 +8,7 @@ import type { FixerId } from '../repair/apply-fixers';
 import { bindRepairWorkflow, type RepairWorkflowBinding } from './repair-workflow-binding';
 import { verifiedOutcomeFrom, type VerifiedRepairOutcome } from '../repair/repair-outcome-verified';
 import { repairOutcomeHtml } from './results/repair-outcome-view';
+import { hasAdvancedForm } from './advanced-form-kind';
 import { isIgnoredRepair } from './results/ignored-repair';
 import { imaSluzbenaPravila } from './official-score';
 import type { ApplyFixersResult } from '../repair/apply-fixers';
@@ -562,6 +563,7 @@ export function isSimpleItem(item: RepairableItem): boolean {
  * renderServerRepairPanel (isti raspored, ne duplicirati odluku po tier-u na dva mjesta).
  */
 export function advancedFormFor(item: RepairableItem): AdvancedFormDescriptor | null {
+  if (!hasAdvancedForm(item)) return null;
   if (item.headingCandidates?.length || item.headingNumberingPlan?.mappings?.length) {
     const count = item.headingCandidates?.length || item.headingNumberingPlan?.mappings?.length || 0;
     return { tier: 'A', label: 'Naslovi', count, render: (c) => renderHeadingCandidateControls(c, item) };

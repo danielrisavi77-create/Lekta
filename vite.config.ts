@@ -8,6 +8,7 @@ import { classificationGuard } from './scripts/security/classification-guard.mjs
 import { substituteCspTokens } from './scripts/lib/csp-headers.mjs';
 import { rewritePublicSeo } from './scripts/site-origin.mjs';
 import { bakedRulesVersion } from './scripts/write-build-info.mjs';
+import { awaitedChunkPreloads } from './src/build/awaited-chunks';
 import { checkEntryBudgets, type BundleLike } from './src/build/bundle-entry-graph';
 
 // Vite dev i preview posluzuju HTML kao 'text/html' bez charseta i oslanjaju se na
@@ -267,7 +268,7 @@ function bundleSizeGuard(devTools: boolean) {
    * dokument, taj ulaz mjeri ~8 KB i prolazi zauvijek, a analizator (ulaz `rad`) ostaje bez ijedne
    * mjere. Brojke su iz stvarnog builda toga dana, zaokruzene navise kao red velicine:
    *
-   *     rad         analizator, app chunk 687 KB raw               -> 960 KB (stari budzet, ista mjera)
+   *     rad         analizator, app chunk 687 KB raw               -> 960 KB (2026-12-22 spusteno, nize)
    *     index       do reza isti graf kao rad; poslije ~25 KB       -> 960 KB, spusta se u rezu
    *     saznajVise  ui-boot + page.css, 21 KB raw                   -> 128 KB
    *     mojiRadovi  ui-boot + session store + history, 30 KB raw    -> 128 KB
@@ -277,7 +278,9 @@ function bundleSizeGuard(devTools: boolean) {
    * Budzet od 128 KB je ono sto tu regresiju cini VIDLJIVOM: da je budzet bio 960 KB, prosla bi.
    */
   const ENTRY_BUDGETS: Readonly<Record<string, number>> = {
-    rad: 960 * 1024,
+    // 2026-12-22: rezultat i popravak su lijeni (`src/ui/result-parts.ts`), pa je graf pao s oko 900 na
+    // 550 KB. Budzet prati tu mjeru: povratak samo `repair-panel.ts` (77 KB) ovdje mora pasti.
+    rad: 580 * 1024,
     // REZ NASLOVNICE (2026-09-05): `/` je cisti ulaz za dokument. Izmjereno na prvom buildu poslije
     // reza: entry 6 KB + ui-boot + hero-depth + IndexedDB store, intake gate lijen. Budzet je
     // namjerno tijesan: povratak analizatora na `/` (uvoz `src/ui/app.ts`) dodaje 687 KB i pada
@@ -381,6 +384,26 @@ function fontPreload() {
           .map((f) => `<link rel="preload" as="font" type="font/woff2" crossorigin href="/${f}">`)
           .join('');
         return links ? html.replace('</title>', '</title>' + links) : html;
+      },
+    },
+  };
+}
+
+// Podaci koje pocetni graf CEKA na vrhu modula (`await import(...)` u profile-registry, profile-claim i
+// profile-runtime-maps). Vite ih ne vidi kao staticke, pa ih preglednik otkrije tek kad skine i pokrene
+// cijeli `rad`: jos jedan krug mreze prije nego je gumb upotrebljiv. Preload ih trazi odmah, bez ijednog
+// dodatnog bajta. Racun i sentinel: src/build/awaited-chunks.ts, tests/awaited-chunks.test.ts.
+function awaitedPreload() {
+  return {
+    name: 'lekta-awaited-preload',
+    apply: 'build' as const,
+    transformIndexHtml: {
+      order: 'post' as const,
+      handler(html: string, ctx: { bundle?: BundleLike; chunk?: { fileName: string } }) {
+        if (!ctx.bundle || !ctx.chunk) return html;
+        const links = awaitedChunkPreloads(ctx.bundle, ctx.chunk.fileName)
+          .map((f) => `<link rel="modulepreload" crossorigin href="/${f}">`).join('');
+        return links ? html.replace('</head>', links + '</head>') : html;
       },
     },
   };
@@ -514,7 +537,7 @@ export default defineConfig(({ command }) => {
     input.demo = resolve(__dirname, 'demo.html');
   }
   return {
-    plugins: [htmlCharsetUtf8(), siteOriginHtml(siteOrigin), citationTools(), fixHunspellNanoid(), stripRuntimeDeadProvenance(devTools), stripDevOnlyHtml(devTools), fontPreload(), cspAllowlist(), classificationGuard(devTools, __dirname), bundleSizeGuard(devTools), assertSafeBuild(devTools)],
+    plugins: [htmlCharsetUtf8(), siteOriginHtml(siteOrigin), citationTools(), fixHunspellNanoid(), stripRuntimeDeadProvenance(devTools), stripDevOnlyHtml(devTools), fontPreload(), awaitedPreload(), cspAllowlist(), classificationGuard(devTools, __dirname), bundleSizeGuard(devTools), assertSafeBuild(devTools)],
     // Verzija skupa pravila s kojom build nastaje; klijent je usporedjuje s odgovorom posluzitelja. Dev je
     // ne nosi: lokalno stablo smije biti ispred udaljenog backenda.
     define: { __DEV_TOOLS__: JSON.stringify(devTools), __LEKTA_RULES_VERSION__: JSON.stringify(command === 'build' ? bakedRulesVersion() : '') },
@@ -551,6 +574,9 @@ export default defineConfig(({ command }) => {
     // mobitelu. Pravi lijek je performance-01/02 (maknuti podatke iz runtime grafa), ne stringify.
     build: {
       target: 'es2022',
+      // Font nikad ne ide u CSS kao data: URI: list koji ga nosi blokira prvo crtanje, CSP ga ne
+      // dopusta, a pravne stranice i 404 trebaju datoteku. Mali hrvatski rezovi su ispod Viteova praga.
+      assetsInlineLimit: (datoteka: string) => (datoteka.endsWith('.woff2') ? false : undefined),
       rollupOptions: {
         input,
         output: {

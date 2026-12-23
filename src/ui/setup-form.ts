@@ -1,0 +1,13 @@
+/** Obrazac testne produkcijske konfiguracije: postavke u polja i natrag. Spremanje i ucinci su u `app.ts`. */
+import { escapeHtml } from '../utils/helpers';
+
+type Query = (selector: string) => any;
+type QueryAll = (selector: string) => any[];
+
+export function fillSetupForm($: Query, c: any): void {
+ $('#setupEnabled').value=String(!!c.enabled);$('#setupProvider').value=c.paymentProvider||'stripe';$('#setupOrderEndpoint').value=c.orderEndpoint||'';$('#setupBusinessName').value=c.businessName||'';$('#setupContactEmail').value=c.contactEmail||'';$('#setupRetentionDays').value=c.retentionDays||30;$('#setupUploadMb').value=Math.round((c.uploadMaxBytes||8*1024*1024)/1024/1024);$('#setupAnalyticsEndpoint').value=c.analyticsEndpoint||'';$('#setupErrorEndpoint')&&($('#setupErrorEndpoint').value=c.errorEndpoint||'');$('#setupReportEndpoint').value=c.reportEndpoint||'';$('#setupRepairEndpoint')&&($('#setupRepairEndpoint').value=c.repairEndpoint||'');$('#setupCheckoutEndpoint').value=c.checkoutEndpoint||'';$('#setupGuaranteeEndpoint')&&($('#setupGuaranteeEndpoint').value=c.guaranteeEndpoint||'');$('#setupSupabaseUrl')&&($('#setupSupabaseUrl').value=c.supabaseUrl||'');$('#setupSupabaseAnon')&&($('#setupSupabaseAnon').value=c.supabaseAnonKey||'');$('#setupPaymentLinks').innerHTML=`<div class="field full"><label for="setupPay-default">Payment link (ručna obrada)</label><input class="input setup-payment" id="setupPay-default" data-package="default" value="${escapeHtml(c.paymentLinks?.default||'')}" placeholder="https://…"></div>`;
+}
+
+export function readSetupForm($: Query, $$: QueryAll, productionConfig: any): any {
+ const paymentLinks: any={};$$('.setup-payment').forEach(x=>paymentLinks[x.dataset.package]=x.value.trim());return{...productionConfig,enabled:$('#setupEnabled').value==='true',paymentProvider:$('#setupProvider').value,orderEndpoint:$('#setupOrderEndpoint').value.trim(),businessName:$('#setupBusinessName').value.trim()||'Lekta',contactEmail:$('#setupContactEmail').value.trim(),privacyController:$('#setupBusinessName').value.trim()||'Lekta',retentionDays:Number($('#setupRetentionDays').value)||30,uploadMaxBytes:(Number($('#setupUploadMb').value)||8)*1024*1024,analyticsEndpoint:$('#setupAnalyticsEndpoint').value.trim(),errorEndpoint:($('#setupErrorEndpoint')?.value||'').trim(),reportEndpoint:$('#setupReportEndpoint').value.trim(),repairEndpoint:($('#setupRepairEndpoint')?.value||'').trim(),checkoutEndpoint:$('#setupCheckoutEndpoint').value.trim(),guaranteeEndpoint:($('#setupGuaranteeEndpoint')?.value||'').trim(),supabaseUrl:($('#setupSupabaseUrl')?.value||'').trim(),supabaseAnonKey:($('#setupSupabaseAnon')?.value||'').trim(),paymentLinks};
+}

@@ -6083,7 +6083,7 @@ const MUTATIONS: Mutation[] = [
     imitates:
       'Vite promijeni obrazac imena asseta (hash ispred imena): obrasci generatora ne pogadjaju nista, ' +
       'a stari generator je tada tiho pisao pravne stranice bez ijednog glasa proizvoda.',
-    caught: () => webfontFaces(z7aDatoteke().names.filter((n) => n.endsWith('.woff2')).map((n) => `Ab12Cd34-${n}`)).problemi.length === 4,
+    caught: () => webfontFaces(z7aDatoteke().names.filter((n) => n.endsWith('.woff2')).map((n) => `Ab12Cd34-${n}`)).problemi.length === 6,
     cleanBefore: () => webfontFaces(z7aDatoteke().names.filter((n) => n.endsWith('.woff2')).map((n) => n.replace(/\.woff2$/, '-Ab12Cd34.woff2'))).problemi.length === 0,
   },
   {
@@ -11596,7 +11596,7 @@ describe('Opportunity Report V3 gardovi (Codex V3-04 na #163)', () => {
       'repair-panel.ts: pozivatelj bez ctx.opportunityContext',
     ]);
 
-    const server = src.app.replace('trackRepairResultOk(trackEvent,out.skippedReasons,opportunityContextFor(r))', 'trackRepairResultOk(trackEvent,out.skippedReasons,{})');
+    const server = src.app.replace('RP.trackRepairResultOk(trackEvent,out.skippedReasons,RP.opportunityContextFor(r))', 'RP.trackRepairResultOk(trackEvent,out.skippedReasons,{})');
     expect(server).not.toBe(src.app);
     expect(opportunityWiringProblems({ ...src, app: server }))
       .toEqual(['app.ts: serverski repair ne salje profileId/workType rezultata']);

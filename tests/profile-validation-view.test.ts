@@ -31,8 +31,8 @@ describe('provjera profila za studenta', () => {
     expect(fieldValidationText(null)).toContain('nije isproban');
   });
 
-  it('app.ts ne ispisuje polja s biljeskama', () => {
-    const app = readFileSync('src/ui/app.ts', 'utf8');
+  it('app.ts, kartica profila i sazetak provjera ne ispisuju polja s biljeskama', () => {
+    const app = ['app.ts', 'profile-note.ts', 'results/validation-summary.ts'].map((f) => readFileSync(`src/ui/${f}`, 'utf8')).join('\n');
     expect(/\b(?:fv|dfv|fieldValidation|departmentValidation)\??\.(?:scope|productDecision|confirmed|observedDeviations|note)\b/.test(app)).toBe(false);
     expect(/escapeHtml\(p\.validationNote/.test(app)).toBe(false);
   });
