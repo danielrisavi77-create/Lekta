@@ -408,13 +408,21 @@ export function readPPr(pPr: any): any {
   // apsolutne tocke (20-tine) i NISU usporedivi s profilnim omjerom (npr. 1.5), pa ih
   // ostavljamo null (prored "nije pouzdano ocitljiv") umjesto laznog pada. Vidi AUD-01.
   if (sp && attr(sp, 'w:line')) { const v = Number(attr(sp, 'w:line')), rule = attr(sp, 'w:lineRule') || 'auto'; if (rule === 'auto') line = v / 240; }
-  return { styleId: attr(ps, 'w:val') || null, line, lineRule: attr(sp, 'w:lineRule') || null, before: sp && attr(sp, 'w:before') ? Number(attr(sp, 'w:before')) / 20 : null, after: sp && attr(sp, 'w:after') ? Number(attr(sp, 'w:after')) / 20 : null, align: attr(jc, 'w:val') || null, outline: ol ? Number(attr(ol, 'w:val')) : null, num: !!numPr, numId: numPr ? (attr(direct(numPr, 'w:numId'), 'w:val') || null) : null, numIlvl: numPr && attr(direct(numPr, 'w:ilvl'), 'w:val') != null ? Number(attr(direct(numPr, 'w:ilvl'), 'w:val')) : null };
+  // Prekidaci ulaze samo kad su zapisani, da izostanak ne ponisti vrijednost iz stila.
+  const flags: { pageBreakBefore?: boolean; numbered?: boolean } = {};
+  const pbb = direct(pPr, 'w:pageBreakBefore');
+  if (pbb) flags.pageBreakBefore = !/^(?:0|false|off)$/.test(attr(pbb, 'w:val') ?? '');
+  const ownNumId = numPr ? attr(direct(numPr, 'w:numId'), 'w:val') : null; // samo `w:ilvl` nije numeracija
+  if (ownNumId) flags.numbered = ownNumId !== '0';
+  return { ...flags, styleId: attr(ps, 'w:val') || null, line, lineRule: attr(sp, 'w:lineRule') || null, before: sp && attr(sp, 'w:before') ? Number(attr(sp, 'w:before')) / 20 : null, after: sp && attr(sp, 'w:after') ? Number(attr(sp, 'w:after')) / 20 : null, align: attr(jc, 'w:val') || null, outline: ol ? Number(attr(ol, 'w:val')) : null, num: !!numPr, numId: numPr ? (attr(direct(numPr, 'w:numId'), 'w:val') || null) : null, numIlvl: numPr && attr(direct(numPr, 'w:ilvl'), 'w:val') != null ? Number(attr(direct(numPr, 'w:ilvl'), 'w:val')) : null };
 }
 
 /** Spoji vise objekata preskacuci falsy (kaskada stilova). */
 export function merge(...objs: any[]): any { return Object.assign({}, ...objs.filter(Boolean)); }
 
 interface ParagraphProperties {
+  pageBreakBefore?: boolean;
+  numbered?: boolean;
   line?: number | null;
   lineRule?: string | null;
   align?: string | null;

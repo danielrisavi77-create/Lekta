@@ -1,4 +1,6 @@
 // @vitest-environment happy-dom
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { describe, expect, it, vi } from 'vitest';
 import { renderRepairHistoryView, type RepairHistoryViewDeps } from '../src/ui/repair-history-view';
 import type { RepairJob } from '../src/report/repair-history';
@@ -85,5 +87,28 @@ describe('renderRepairHistoryView', () => {
     } finally {
       vi.useRealTimers();
     }
+  });
+});
+
+describe('Moji popravci govore istinu o cuvanju', () => {
+  const citaj = (rel: string): string => readFileSync(resolve(__dirname, '..', rel), 'utf8');
+
+  it('rok za rad bez prijave u prozoru, privoli i poslu ciscenja je isti', () => {
+    const rok = /REPAIR_ANON_RETENTION_DAYS'\) \?\? '(\d+)'/.exec(citaj('supabase/functions/cleanup-orphan-repairs/index.ts'))?.[1];
+    expect(rok).toBe('30');
+    const prozor = /id="repairHistoryModal"[\s\S]*?<p class="history-privacy">([\s\S]*?)<\/p>/.exec(citaj('rad/index.html'))?.[1] ?? '';
+    expect(prozor).toContain(`Bez prijave e-mailom automatski se brišu ${rok} dana nakon popravka`);
+    expect(citaj('src/ui/privacy-state.ts')).toContain(`automatski se brišu nakon ${rok} dana`);
+  });
+
+  it('prazno stanje ne upucuje na gumb kojeg nema', async () => {
+    const el = document.createElement('div');
+    await renderRepairHistoryView(el, {
+      isCurrent: () => true, authConfigured: true, ensureAccessToken: async () => 'jwt', openAuth: async () => true,
+      fetchJobs: async () => [], includeCorpusContributions: false, fetchCorpusContributions: async () => [],
+      tierLabel: () => '', formatChanges: () => '', escape: (v) => v, refreshIcons: () => {},
+    });
+    expect(el.textContent).not.toContain('Popravi sve');
+    expect(el.textContent).toContain('nakon što dokument pošalješ na popravak');
   });
 });

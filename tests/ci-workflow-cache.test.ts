@@ -51,9 +51,20 @@ describe('composite akcija setup-deps postoji i stvarno kesira node_modules', ()
 });
 
 describe('svaki job koji instalira npm ovisnosti ide kroz setup-deps', () => {
-  // Poslovi koji NAMJERNO rade cistu instalaciju mimo composite akcije, uz razlog. Prazno je
-  // namjerno: nijedan poznat posao trenutno ne treba zaobici kes.
-  const CISTA_INSTALACIJA_DOPUSTENA: ReadonlyArray<{ file: string; job: string }> = [];
+  // Poslovi koji NAMJERNO rade cistu instalaciju mimo composite akcije, uz razlog.
+  const CISTA_INSTALACIJA_DOPUSTENA: ReadonlyArray<{ file: string; job: string }> = [
+    // Obradjuje tudje PDF, DOCX i HTML datoteke: ne smije puniti node_modules kes koji dijele poslovi
+    // s vecim ovlastima, a instalacijske skripte paketa mu ne trebaju (--ignore-scripts).
+    { file: 'source-watch.yml', job: 'pregled' },
+  ];
+
+  it('svaka iznimka i dalje postoji i instalira bez skripti paketa', () => {
+    for (const { file, job } of CISTA_INSTALACIJA_DOPUSTENA) {
+      const text = readText(join(WORKFLOWS_DIR, file));
+      expect(jobsWithBareNpmCi(text)).toContain(job);
+      expect(text.match(/npm ci\b.*/g)?.every((x) => x.includes('--ignore-scripts'))).toBe(true);
+    }
+  });
 
   for (const file of workflowFiles()) {
     it(`${file}: nijedan job ne zove "npm ci" mimo setup-deps`, () => {

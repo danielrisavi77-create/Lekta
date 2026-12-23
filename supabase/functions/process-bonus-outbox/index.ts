@@ -24,10 +24,14 @@
 import { createClient } from 'npm:@supabase/supabase-js@2.110.2';
 import { isCronAuthorized } from '../_shared/cron-auth.ts';
 import { runReferrerRewardObligation, type ReferrerRewardDb } from './referrer-reward.ts';
+import { declineReferrerReward } from '../_shared/grant-referrer-reward.ts';
+import { isRepairFree } from '../../../src/report/billing-mode.ts';
 
 const SUPABASE_URL = Deno.env.get('SUPABASE_URL')!;
 const SERVICE_ROLE = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!;
 const CRON_SECRET = Deno.env.get('BONUS_OUTBOX_CRON_SECRET');
+// Nagrade se dodjeljuju samo dok naplata ne radi (src/report/billing-mode.ts).
+const REWARDS_ENABLED = isRepairFree(Deno.env.get('REPAIR_FREE_MODE'));
 
 // Nakon toliko pokusaja obveza se prestaje ponavljati i ceka covjeka. Uz eksponencijalni odmak iz
 // 0100 (2, 4, 8, 16 ... minuta) to je vise od pola dana pokusavanja, sto je daleko iznad svake
@@ -76,7 +80,8 @@ Deno.serve(async (req: Request) => {
           // prije i poslije dodjele; kod povrata sam otkazuje redak (samo dok je jos `pending`).
           // Supabase klijent je nadskup ReferrerRewardDb; strukturna usporedba cijelog tipa klijenta
           // je za tsc preduboka (TS2589), pa se suzava na granici.
-          const ishod = await runReferrerRewardObligation(admin as unknown as ReferrerRewardDb, row);
+          const ishod = await runReferrerRewardObligation(
+            admin as unknown as ReferrerRewardDb, row, REWARDS_ENABLED ? undefined : declineReferrerReward);
           // Trajna odluka bez dodjele (Codex PR #217, M2): modul je redak vec zatvorio kao `done`
           // uz razlog. Prolazan pad dodjele modul BACA, pa redak ostaje `pending` (catch nize).
           if (ishod === 'declined') {

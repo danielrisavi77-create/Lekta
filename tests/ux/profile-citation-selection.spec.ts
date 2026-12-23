@@ -16,6 +16,8 @@ async function otvoriProfil(page: Page) {
   await expect(page).toHaveURL(/#session=/, { timeout: 20_000 });
   await expect(page.locator('#analyzeProfile .ap-kartica')).toBeVisible({ timeout: 20_000 });
   await klikniBezSkrolUtrke(page, page.locator('[data-change-profile]'));
+  // Dokument nema naslovnicu, pa fakultet nije zadan; popis fakulteta se puni po sveučilištu.
+  await page.locator('#institutionSelect').selectOption('unizg');
 }
 
 test('DAN-1615 · doktorski rad bez preporuke ne preuzima stil prethodnog fakulteta', async ({ page }) => {

@@ -9,6 +9,7 @@ import {
   REPAIR_MAX_REFERENCES,
   type RepairMeta,
 } from '../src/report/repair-client';
+import { recoveryFor } from '../src/repair/recovery-policy';
 import { TERMS_VERSION } from '../src/legal/legal-content';
 
 const config = { endpoint: 'https://edge/repair-docx' };
@@ -286,11 +287,19 @@ describe('uploadRepair', () => {
 
   // RE-33: 429 nosi razlog da poruka ne tvrdi "besplatnih" i kad je posrijedi placeni strop ili
   // dijeljeni IP-cap (korisnik osobno nije nista potrosio).
-  it('429 nosi reason kad ga server posalje (free_user/free_ip/paid_daily/attempts_daily)', async () => {
-    for (const reason of ['free_user', 'free_ip', 'paid_daily', 'attempts_daily'] as const) {
+  it('429 nosi reason kad ga server posalje (free_user/free_ip/free_total/paid_daily/attempts_daily)', async () => {
+    for (const reason of ['free_user', 'free_ip', 'free_total', 'paid_daily', 'attempts_daily'] as const) {
       const out = await uploadRepair(config, 'j', new Uint8Array([1]), meta(), async () => res(429, { reason }));
       expect(out).toEqual({ kind: 'rate_limited', reason });
     }
+  });
+
+  it('503 unavailable je privremena poruka s ponovnim pokusajem, ne "neocekivani odgovor"', async () => {
+    const out = await uploadRepair(config, 'j', new Uint8Array([1]), meta(), async () => res(503, { error: 'unavailable' }));
+    expect(out).toMatchObject({ kind: 'error', status: 503, code: 'unavailable' });
+    const recovery = recoveryFor(out, 'after-send');
+    expect(recovery).toMatchObject({ action: 'retry', retryAllowed: true });
+    expect(recovery.message).toContain('privremeno nije dostupan');
   });
 
   it('429 bez reason (stari server) -> reason undefined, ne baca', async () => {

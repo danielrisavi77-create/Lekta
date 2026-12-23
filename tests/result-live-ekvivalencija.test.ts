@@ -236,7 +236,7 @@ describe('Z34 prema Z8 nad istim rezultatom (Codex R10)', () => {
         expect(k.izvor, `${ime}: izvor`).toBe(z.izvor);
         expect(k.odluke, `${ime}: odluke`).toEqual(z.odluke);
         // NAMJERNO ('ozbiljnost-copy'): ista ljestvica, drugi natpis.
-        const ton = { 'cockpit-finding--error': m.readiness.authoritative ? 'blok' : 'dorada', 'cockpit-finding--warning': 'dorada', 'cockpit-finding--info': 'provjera' }[z.ozbiljnost ?? ''];
+        const ton = { 'cockpit-finding--error': m.readiness.authoritative ? 'blok' : 'provjera', 'cockpit-finding--warning': 'dorada', 'cockpit-finding--info': 'provjera' }[z.ozbiljnost ?? ''];
         expect(k.ton, `${ime}: ozbiljnost`).toBe(ton);
         // NAMJERNO ('natpis-ocekivano'): "Pravilnik" samo uz verificiran citat.
         if (k.ocekivano) expect(k.natpisOcekivano, ime).toBe(f.exactEvidence ? 'Pravilnik' : 'Očekivano');

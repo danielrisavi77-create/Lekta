@@ -67,6 +67,14 @@ export function renderView(stanje: WizardState, doc: Document = document): void 
   renderRail(phaseFor(stanje), doc);
   setSiteChromeStage(doc, stanje === 'rezultat' ? 'findings' : stanje === 'popravak' ? 'plan' : 'scanning');
   trenutno = stanje;
+  for (const listener of [...slusaci]) listener(stanje);
+}
+
+/** Obavijest o svakom nacrtanom prikazu; koristi je povijest preglednika (`routes/workspace/view-history`). */
+const slusaci = new Set<(stanje: WizardState) => void>();
+export function subscribeViewRendered(listener: (stanje: WizardState) => void): () => void {
+  slusaci.add(listener);
+  return () => { slusaci.delete(listener); };
 }
 
 /**

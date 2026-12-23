@@ -36,6 +36,18 @@
   "bibliography": {
     "sort": "alphabetical"
   },
+  "noAuthor": {
+    "text": "Anonymous",
+    "types": [
+      "mrezni"
+    ],
+    "provenance": {
+      "kind": "rule-text",
+      "quoteRaw": "cijela referenca; ako autor nije poznat u tekstu se navodi Anonymous i godina kada je web stranica",
+      "sourcePage": "str. 7",
+      "note": "Isti oblik u popisu literature: 'Anonymous (2002) Sirovine i sastojci energetskih pločica' (str. 8)."
+    }
+  },
   "sourceTypes": [
     {
       "type": "knjiga",

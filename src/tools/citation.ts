@@ -8,6 +8,8 @@
 //
 // Namjerno konzervativno: bez em/en crtica, bez nagadanja polja koja korisnik nije dao.
 
+import { withWorkKind } from '../citations/spec-render.ts';
+
 export type SourceType = 'knjiga' | 'poglavlje' | 'clanak' | 'mrezni' | 'zavrsni' | 'propis';
 // autor-godina (APA/Harvard obitelj), fusnota (Chicago/pravne biljeske), te dva numericka
 // stila (IEEE, Vancouver) koja Lekta profili stvarno koriste (recommendedCitation tokeni).
@@ -35,7 +37,11 @@ export interface CitationInput {
   doi?: string;
   /** Datum pristupa mreznom izvoru, slobodan format (npr. "2. 7. 2026."). */
   accessed?: string;
+  /** Datum objave novinskog clanka, slobodan format; nudi ga samo stil koji ga ispisuje. */
+  published?: string;
   institution?: string;
+  /** Vrsta zavrsnog rada kao izvora, npr. "diplomski rad" (izbor u obrascu: WORK_KINDS). */
+  workKind?: string;
 }
 
 /** Normaliziran DOI kao https://doi.org/... ili prazno. Prihvaca goli DOI i puni URL.
@@ -68,10 +74,8 @@ const ORG_STEM = [
   'republik', 'udruženj', 'udruzenj', 'knjižnic', 'knjiznic', 'društv', 'drustv',
   'agencij', 'komisij', 'zaklad', 'muzej', 'nakladn', 'škol', 'skol',
 ];
-// Poznato ogranicenje: ENGLESKI grupni autori bez zareza (World Health Organization, United
-// Nations...) jos se ne prepoznaju pa ispadaju kao osoba ("Organization, W. H."). Detekcija je
-// u dijeljenom parseAuthors (koristi ga i citation-spec renderer), pa se ne prosiruje ovdje
-// bez sireg testiranja; hrvatski institucijski nazivi (ministarstv/sveucilis/...) su pokriveni.
+// ENGLESKI grupni autori bez zareza (World Health Organization) ne prepoznaju se po rijecima; za
+// njih korisnik ili uvoz izricito oznacava ustanovu viticastim zagradama (asInstitution).
 const ORG_FULL = [
   'vlada', 'vlade', 'vladi', 'vladu', 'zavod', 'ured', 'odbor', 'centar',
   'savez', 'udruga', 'udruge', 'komora', 'komore', 'sabor', 'sabora',
@@ -81,15 +85,35 @@ const ORG_KEYWORDS = new RegExp(
   'iu',
 );
 
+/** Podijeli po ";" i novom retku, ali ne unutar viticastih zagrada ustanove. */
+function splitAuthors(raw: string): string[] {
+  return raw.match(/(?:\{[^{}\n]*\}|[^;\n])+/g) ?? [];
+}
+
+/** Ustanova kao autor: "{World Health Organization}" (isti zapis kao u BibTeX-u). */
+export function asInstitution(name: string): string {
+  const clean = name.replace(/[{}]/g, '').replace(/\s+/g, ' ').trim();
+  return clean ? `{${clean}}` : '';
+}
+
+/** Oznaci sve upisane autore kao ustanove, ili makni oznaku. */
+export function markInstitutions(raw: string, on: boolean): string {
+  if (!on) return raw.replace(/[{}]/g, '');
+  return splitAuthors(raw).map(asInstitution).filter(Boolean).join('; ');
+}
+
 /** Razbije slobodan unos autora u strukturu prezime/ime. Prazni unosi se odbacuju.
  *  Ustanova/tijelo (bez zareza, s organizacijskom rijeci) ostaje doslovno, bez inicijala. */
 export function parseAuthors(raw: string | undefined): ParsedAuthor[] {
   if (!raw) return [];
-  return raw
-    .split(/[;\n]/)
+  return splitAuthors(raw)
     .map((s) => s.trim())
     .filter(Boolean)
-    .flatMap((chunk): ParsedAuthor[] => {
+    .flatMap((part): ParsedAuthor[] => {
+      // Izricito oznacena ustanova ostaje doslovna: bez prezimena, inicijala i dijeljenja po zarezu.
+      const chunk = part.replace(/[{}]/g, '').trim();
+      if (!chunk) return [];
+      if (/^\{.*\}$/.test(part)) return [{ last: chunk, first: '' }];
       if (!chunk.includes(',') && ORG_KEYWORDS.test(chunk)) {
         return [{ last: chunk, first: '' }];
       }
@@ -205,19 +229,45 @@ function quoted(title: string): string {
   return /[.!?]$/.test(t) ? `"${t}"` : `"${t}."`;
 }
 
+function unpublished(inp: CitationInput): string {
+  return withWorkKind('Neobjavljeni završni rad', inp.workKind);
+}
+
+/** Godina propisa stoji vec u broju glasila ("93/14", "150/2011"); ne ponavlja se. */
+export function lawYear(inp: CitationInput): string {
+  const year = (inp.year || '').trim();
+  const issue = inp.issue || '';
+  return year && ![...issue.matchAll(/\/\s*(\d{2,4})(?!\d)/g)].some((m) => year.endsWith(m[1])) ? year : '';
+}
+
+/** Prvi postojeci podatak ne smije poceti razdjelnikom podatka koji nedostaje (", 10-20"). */
+function trimLead(s: string): string {
+  return s.replace(/^[\s,;:]+/, '');
+}
+
+/** Citat ne zavrsava zarezom ako iza njega nema nicega ("I. Ivić," ili "Naslov,"). */
+function closeCitation(s: string): string {
+  return s.replace(/,(["'”’])\.?$/, '.$1').replace(/[\s,;:]+$/, '.');
+}
+
 function withDot(s: string | undefined): string {
   const t = (s || '').trim();
   if (!t) return '';
   return /[.!?]$/.test(t) ? t : `${t}.`;
 }
 
+/** Autor-datum stilovi bez autora: naslov preuzima njegovo mjesto, a iza godine se vise ne pise. */
+function leadAndTitle(authors: string, title: string | undefined): { lead: string; title: string } {
+  return authors ? { lead: authors, title: title || '' } : { lead: title || '', title: '' };
+}
+
 function formatAutorGodina(inp: CitationInput): string {
   const A = authorsAuthorYear(parseAuthors(inp.authors));
+  const { lead: who, title: t } = leadAndTitle(A, inp.title);
   // (bez dat.) kad autor postoji a godine nema (APA-slicno "n.d."); bez autora ne dodajemo.
   const year = inp.year ? `(${inp.year}).` : (A ? '(bez dat.).' : '');
-  const t = inp.title || '';
   const parts: string[] = [];
-  const lead = [A, year].filter(Boolean).join(' ');
+  const lead = [A || withDot(who), year].filter(Boolean).join(' ');
   if (lead) parts.push(withDot(lead)); // tocka iza autora i kad nema inicijala/godine (kao fusnota)
 
   switch (inp.type) {
@@ -225,7 +275,7 @@ function formatAutorGodina(inp: CitationInput): string {
     case 'zavrsni': {
       parts.push(withDot(t));
       if (inp.type === 'zavrsni') {
-        const kind = inp.institution ? `Neobjavljeni završni rad. ${inp.institution}` : 'Neobjavljeni završni rad';
+        const kind = inp.institution ? `${unpublished(inp)}. ${inp.institution}` : unpublished(inp);
         parts.push(withDot(kind));
       } else {
         const pub = [inp.place, inp.publisher].filter(Boolean).join(': ');
@@ -248,7 +298,8 @@ function formatAutorGodina(inp: CitationInput): string {
       const vol = [inp.container, inp.volume].filter(Boolean).join(', ');
       const iss = inp.issue ? `(${inp.issue})` : '';
       const pg = inp.pages ? `, ${inp.pages}` : '';
-      parts.push(withDot(`${vol}${iss}${pg}`));
+      const src = trimLead(`${vol}${iss}${pg}`);
+      if (src) parts.push(withDot(src));
       const doi = doiUrl(inp.doi);
       if (doi) parts.push(doi);
       break;
@@ -333,18 +384,18 @@ function chicagoPages(p?: string): string {
 function formatApa(inp: CitationInput): string {
   const A = authorsApa(parseAuthors(inp.authors));
   const year = inp.year ? `(${inp.year}).` : (A ? '(n.d.).' : '');
-  const t = inp.title || '';
+  const { lead: who, title: t } = leadAndTitle(A, inp.title);
   const doi = doiUrl(inp.doi);
   const parts: string[] = [];
   // Element autora zavrsava tockom prije godine ("Autor. (Godina).") i za grupnog autora
   // (osobni ju dobiva "gratis" od zavrsnog inicijala; ustanova bez zareza nema inicijal).
-  const lead = [A ? withDot(A) : '', year].filter(Boolean).join(' ');
+  const lead = [withDot(who), year].filter(Boolean).join(' ');
   if (lead) parts.push(withDot(lead));
   switch (inp.type) {
     case 'clanak': {
       parts.push(withDot(t));
       const pgs = collapsePages(inp.pages);
-      const vi = `${[inp.container, inp.volume].filter(Boolean).join(', ')}${inp.issue ? `(${inp.issue})` : ''}${pgs ? `, ${pgs}` : ''}`;
+      const vi = trimLead(`${[inp.container, inp.volume].filter(Boolean).join(', ')}${inp.issue ? `(${inp.issue})` : ''}${pgs ? `, ${pgs}` : ''}`);
       if (vi) parts.push(withDot(vi));
       if (doi) parts.push(doi);
       else if (inp.url) parts.push(inp.url); // mrezni clanak bez DOI-a: URL na kraju (Hrcak/Srce)
@@ -353,7 +404,7 @@ function formatApa(inp: CitationInput): string {
     case 'knjiga':
     case 'zavrsni': {
       parts.push(withDot(t));
-      if (inp.type === 'zavrsni') parts.push(withDot(inp.institution ? `[Neobjavljeni završni rad, ${inp.institution}]` : '[Neobjavljeni završni rad]'));
+      if (inp.type === 'zavrsni') parts.push(withDot(inp.institution ? `[${unpublished(inp)}, ${inp.institution}]` : `[${unpublished(inp)}]`));
       else if (inp.publisher) parts.push(withDot(inp.publisher)); // APA7 ISPUSTA mjesto
       if (doi) parts.push(doi);
       break;
@@ -391,9 +442,9 @@ function formatApa(inp: CitationInput): string {
 function formatHarvard(inp: CitationInput): string {
   const A = authorsHarvard(parseAuthors(inp.authors));
   const year = inp.year ? `(${inp.year})` : (A ? '(no date)' : '');
-  const t = inp.title || '';
+  const { lead: who, title: t } = leadAndTitle(A, inp.title);
   const doi = doiUrl(inp.doi);
-  const lead = [A, year].filter(Boolean).join(' ');
+  const lead = [who, year].filter(Boolean).join(' ');
   const parts: string[] = [];
   switch (inp.type) {
     case 'clanak': {
@@ -401,7 +452,7 @@ function formatHarvard(inp: CitationInput): string {
       const loc = [inp.container, volIss].filter(Boolean).join(', ');
       const pgs = collapsePages(inp.pages);
       const pg = pgs ? `, ${/[-–]/.test(pgs) ? 'pp.' : 'p.'} ${pgs}` : ''; // cite-them-right: p. jedna, pp. raspon
-      parts.push(withDot(`${lead} ${quotedTrailingComma(t)} ${loc}${pg}`.trim()));
+      parts.push(withDot(`${lead} ${quotedTrailingComma(t)} ${trimLead(loc + pg)}`.trim()));
       if (doi) parts.push(withDot(`Available at: ${doi}`));
       else if (inp.url) { // online clanak bez DOI-a: Available at URL (+ Accessed datum)
         const acc = inp.accessed ? ` (Accessed: ${inp.accessed})` : '';
@@ -424,7 +475,7 @@ function formatHarvard(inp: CitationInput): string {
         const e = joinEditors(inp.editor, 'and', false); // CTR: "A and B" (bez Oxford zareza)
         ed = `${e.text} (${e.multi ? 'eds' : 'ed.'}) `;
       }
-      parts.push(withDot(`${lead} ${quotedTrailingComma(t)} in ${ed}${inp.container || ''}`.trim()));
+      parts.push(withDot(`${lead} ${quotedTrailingComma(t)}${ed || inp.container ? ` in ${ed}${inp.container || ''}` : ''}`.trim()));
       const pub = [inp.place, inp.publisher].filter(Boolean).join(': ');
       const tail = [pub, inp.pages ? `pp. ${inp.pages}` : ''].filter(Boolean).join(', ');
       if (tail) parts.push(withDot(tail));
@@ -451,10 +502,10 @@ function formatHarvard(inp: CitationInput): string {
 function formatChicagoAuthorDate(inp: CitationInput): string {
   const A = authorsChicagoAD(parseAuthors(inp.authors));
   const year = inp.year || 'n.d.';
-  const t = inp.title || '';
+  const { lead: who, title: t } = leadAndTitle(A, inp.title);
   const doi = doiUrl(inp.doi);
   const parts: string[] = [];
-  if (A) parts.push(withDot(A));
+  if (who) parts.push(withDot(who));
   if (A || inp.year) parts.push(withDot(year));
   switch (inp.type) {
     case 'clanak': {
@@ -463,7 +514,7 @@ function formatChicagoAuthorDate(inp: CitationInput): string {
       // Broj bez sveska nosi oznaku "no." iza zareza (CMOS 15.48); uz svezak ide u zagradi.
       const volPart = inp.volume ? ` ${inp.volume}` : '';
       const issPart = inp.issue ? (inp.volume ? ` (${inp.issue})` : `, no. ${inp.issue}`) : '';
-      const loc = `${inp.container || ''}${volPart}${issPart}${pgs ? `: ${pgs}` : ''}`;
+      const loc = trimLead(`${inp.container || ''}${volPart}${issPart}${pgs ? `: ${pgs}` : ''}`);
       if (loc.trim()) parts.push(withDot(loc));
       if (doi) parts.push(withDot(doi));
       else if (inp.url) parts.push(withDot(inp.url)); // clanak bez DOI-a: URL na kraju
@@ -519,7 +570,7 @@ function formatFusnota(inp: CitationInput): string {
     case 'zavrsni': {
       parts.push(withDot(`${title}`));
       if (inp.type === 'zavrsni') {
-        parts.push(withDot(inp.institution ? `Završni rad, ${inp.institution}` : 'Završni rad'));
+        parts.push(withDot(inp.institution ? `${withWorkKind('Završni rad', inp.workKind)}, ${inp.institution}` : withWorkKind('Završni rad', inp.workKind)));
         if (inp.year) parts.push(withDot(inp.year));
       } else {
         const pub = [inp.place, inp.publisher].filter(Boolean).join(': ');
@@ -544,14 +595,16 @@ function formatFusnota(inp: CitationInput): string {
       const iss = inp.issue ? `, br. ${inp.issue}` : '';
       const yr = inp.year ? ` (${inp.year})` : '';
       const pg = inp.pages ? `: ${inp.pages}` : '';
-      parts.push(withDot(`${loc}${iss}${yr}${pg}`));
+      const src = trimLead(`${loc}${iss}${yr}${pg}`);
+      if (src) parts.push(withDot(src));
       const doi = doiUrl(inp.doi);
       if (doi) parts.push(withDot(doi));
       break;
     }
     case 'mrezni': {
       parts.push(quoted(title));
-      if (inp.publisher) parts.push(withDot(inp.publisher));
+      const pub = [inp.publisher, inp.year].filter(Boolean).join(', ');
+      if (pub) parts.push(withDot(pub));
       const doi = doiUrl(inp.doi);
       const link = doi || inp.url;
       if (link) {
@@ -562,7 +615,7 @@ function formatFusnota(inp: CitationInput): string {
     }
     case 'propis': {
       parts.push(withDot(title));
-      const src = [inp.container, inp.issue].filter(Boolean).join(', ');
+      const src = [inp.container, inp.issue, lawYear(inp)].filter(Boolean).join(', ');
       if (src) parts.push(withDot(src));
       break;
     }
@@ -615,7 +668,7 @@ function formatIeee(inp: CitationInput): string {
     }
     case 'zavrsni': {
       if (t) parts.push(withDot(t));
-      const kind = inp.institution ? `Neobjavljeni završni rad, ${inp.institution}` : 'Neobjavljeni završni rad';
+      const kind = inp.institution ? `${unpublished(inp)}, ${inp.institution}` : unpublished(inp);
       parts.push(withDot([kind, inp.year].filter(Boolean).join(', ')));
       break;
     }
@@ -642,7 +695,8 @@ function formatIeee(inp: CitationInput): string {
     }
     case 'mrezni': {
       if (t) parts.push(quotedTrailingComma(t));
-      if (inp.publisher) parts.push(withDot(inp.publisher));
+      const pub = [inp.publisher, inp.year].filter(Boolean).join(', ');
+      if (pub) parts.push(withDot(pub));
       const link = doiUrl(inp.doi) || inp.url;
       if (link) {
         const acc = inp.accessed ? ` (accessed ${inp.accessed})` : '';
@@ -652,7 +706,7 @@ function formatIeee(inp: CitationInput): string {
     }
     case 'propis': {
       if (t) parts.push(withDot(t));
-      const src = [inp.container, inp.issue].filter(Boolean).join(', ');
+      const src = [inp.container, inp.issue, lawYear(inp)].filter(Boolean).join(', ');
       if (src) parts.push(withDot(src));
       break;
     }
@@ -675,7 +729,7 @@ function formatVancouver(inp: CitationInput): string {
       break;
     }
     case 'zavrsni': {
-      if (t) parts.push(withDot(`${t} [završni rad]`));
+      if (t) parts.push(withDot(`${t} [${withWorkKind('završni rad', inp.workKind)}]`));
       const tail = [inp.institution, inp.year].filter(Boolean).join('; ');
       if (tail) parts.push(withDot(tail));
       break;
@@ -683,7 +737,7 @@ function formatVancouver(inp: CitationInput): string {
     case 'clanak': {
       if (t) parts.push(withDot(t));
       if (inp.container) parts.push(withDot(inp.container));
-      const vi = `${inp.year || ''}${inp.volume ? ';' + inp.volume : ''}${inp.issue ? '(' + inp.issue + ')' : ''}${inp.pages ? ':' + inp.pages : ''}`;
+      const vi = trimLead(`${inp.year || ''}${inp.volume ? ';' + inp.volume : ''}${inp.issue ? '(' + inp.issue + ')' : ''}${inp.pages ? ':' + inp.pages : ''}`);
       if (vi) parts.push(withDot(vi));
       const doi = doiUrl(inp.doi);
       if (doi) parts.push(withDot(doi));
@@ -714,7 +768,7 @@ function formatVancouver(inp: CitationInput): string {
     }
     case 'propis': {
       if (t) parts.push(withDot(t));
-      const src = [inp.container, inp.issue].filter(Boolean).join(', ');
+      const src = [inp.container, inp.issue, lawYear(inp)].filter(Boolean).join(', ');
       if (src) parts.push(withDot(src));
       break;
     }
@@ -729,6 +783,10 @@ export interface CitationResult {
   inText: string;
   /** Polja koja nedostaju a preporucena su za dani tip izvora. */
   missing: string[];
+  /** Sto korisnik mora znati o ispisu: nema autora, ili upisani podatak koji stil ne ispisuje. */
+  notes: string[];
+  /** Pocetak zapisa u popisu kad autora nema, a uputa propisuje sto stoji umjesto njega. */
+  sortAs?: string;
 }
 
 /** Strukturne rijeci in-text oblika po stilu. Vjerni stilovi (apa/harvard/chicago) koriste
@@ -744,14 +802,18 @@ const IN_TEXT: Record<string, InTextStyle> = {
 
 /** In-text oblik autor-godina: 1 autor (Prezime), 2 (A i/and/& B), 3+ (A i sur./et al.).
  *  cfg razlikuje veznik, oznaku "vise autora", oznaku bez godine i zarez pred godinom. */
-function inTextAuthorYear(list: ParsedAuthor[], year: string, cfg: InTextStyle): string {
-  if (!list.length) return '';
-  const yr = year || cfg.noDate;
+function inTextAuthorYear(list: ParsedAuthor[], inp: CitationInput, cfg: InTextStyle): string {
+  const title = (inp.title || '').trim();
+  if (!list.length && !title) return '';
+  // Propis se prepoznaje po nazivu; oznaka "bez datuma" uz zakon bila bi netocan podatak.
+  const yr = (inp.year || '').trim() || (inp.type === 'propis' && !list.length ? '' : cfg.noDate);
   const sur = (a: ParsedAuthor) => a.last; // institucija ima cijeli naziv u "last"
   let who: string;
-  if (list.length === 1) who = sur(list[0]);
+  if (!list.length) who = title; // bez autora: naslov, isto kao u popisu literature
+  else if (list.length === 1) who = sur(list[0]);
   else if (list.length === 2) who = `${sur(list[0])}${cfg.two}${sur(list[1])}`;
   else who = `${sur(list[0])}${cfg.etAl}`;
+  if (!yr) return `(${who})`;
   return cfg.comma ? `(${who}, ${yr})` : `(${who} ${yr})`;
 }
 
@@ -807,6 +869,7 @@ export const SOURCE_TYPE_FIELDS: Record<SourceType, SourceTypeFieldSpec[]> = {
   zavrsni: [
     { key: 'authors', recommended: true },
     { key: 'title', recommended: true },
+    { key: 'workKind' },
     { key: 'institution', recommended: true },
     { key: 'year', recommended: true },
   ],
@@ -824,38 +887,74 @@ const RECOMMENDED: Record<SourceType, Array<keyof CitationInput>> = Object.fromE
   ),
 ) as Record<SourceType, Array<keyof CitationInput>>;
 
-const FIELD_LABEL: Partial<Record<keyof CitationInput, string>> = {
+/** Naziv polja u recenici ("Preporučeno dodati: ..."); jedini popis za opce stilove i specove. */
+export const FIELD_NAMES: Partial<Record<keyof CitationInput, string>> = {
   authors: 'autor',
   title: 'naslov',
   container: 'izvor (časopis/zbornik/službeni list)',
   editor: 'urednik',
   year: 'godina',
+  place: 'mjesto',
   publisher: 'izdavač',
-  url: 'poveznica',
-  institution: 'ustanova',
-  accessed: 'datum pristupa',
+  volume: 'godište/svezak',
   issue: 'broj',
+  pages: 'stranice',
+  url: 'poveznica',
+  doi: 'DOI',
+  accessed: 'datum pristupa',
+  published: 'datum objave',
+  institution: 'ustanova',
+  workKind: 'vrsta rada',
 };
 
-export function formatCitation(inp: CitationInput, style: CitationStyle): CitationResult {
-  let citation: string;
+export function fieldName(key: string): string {
+  return FIELD_NAMES[key as keyof CitationInput] ?? key;
+}
+
+/** Upisani podatak koji odabrani stil nema kamo staviti ne smije nestati bez poruke. */
+export function unprintedNote(keys: string[]): string[] {
+  return keys.length ? [`Ovaj stil ne ispisuje: ${keys.map(fieldName).join(', ')}.`] : [];
+}
+
+function renderGeneric(inp: CitationInput, style: CitationStyle): string {
   switch (style) {
-    case 'fusnota': citation = formatFusnota(inp); break;
-    case 'ieee': citation = formatIeee(inp); break;
-    case 'vancouver': citation = formatVancouver(inp); break;
-    case 'apa': citation = formatApa(inp); break;
-    case 'harvard': citation = formatHarvard(inp); break;
-    case 'chicago-author-date': citation = formatChicagoAuthorDate(inp); break;
-    default: citation = formatAutorGodina(inp);
+    case 'fusnota': return closeCitation(formatFusnota(inp));
+    case 'ieee': return closeCitation(formatIeee(inp));
+    case 'vancouver': return closeCitation(formatVancouver(inp));
+    case 'apa': return closeCitation(formatApa(inp));
+    case 'harvard': return closeCitation(formatHarvard(inp));
+    case 'chicago-author-date': return closeCitation(formatChicagoAuthorDate(inp));
+    default: return closeCitation(formatAutorGodina(inp));
   }
+}
+
+/** Upisana polja koja stil ne koristi. Opci stilovi nemaju predlozak koji bi to rekao, a usporedba po
+ *  tekstu vara ("Split" je i u "Sveučilište u Splitu"): polje je ispisano ako njegova promjena mijenja
+ *  citat. */
+function unprintedFields(inp: CitationInput, style: CitationStyle, citation: string): string[] {
+  return (Object.keys(FIELD_NAMES) as Array<keyof CitationInput>).filter((key) => {
+    if (!String(inp[key] ?? '').trim() || key === 'authors' || key === 'title') return false;
+    if (key === 'year' && inp.type === 'propis' && !lawYear(inp)) return false;
+    if (key === 'url' && inp.doi && citation.includes(doiUrl(inp.doi))) return false; // DOI je poveznica
+    return renderGeneric({ ...inp, [key]: '\uE000' }, style) === citation;
+  });
+}
+
+export function formatCitation(inp: CitationInput, style: CitationStyle): CitationResult {
+  const citation = renderGeneric(inp, style);
   // Autor-datum stilovi imaju in-text (veznik/oznake po stilu). Fusnota i numericki koriste
   // broj biljeske/[n] pa je in-text prazan.
   const cfg = IN_TEXT[style];
-  const inText = cfg
-    ? inTextAuthorYear(parseAuthors(inp.authors), (inp.year || '').trim(), cfg)
-    : '';
+  const list = parseAuthors(inp.authors);
+  const inText = cfg ? inTextAuthorYear(list, inp, cfg) : '';
   const missing = (RECOMMENDED[inp.type] || [])
     .filter((f) => !(inp[f] && String(inp[f]).trim()))
-    .map((f) => FIELD_LABEL[f] || String(f));
-  return { citation, inText, missing };
+    .map(fieldName);
+  const englishKind = style === 'harvard' || style === 'chicago-author-date'; // "Thesis" za svaku vrstu
+  if (inp.type === 'zavrsni' && !englishKind && !inp.workKind?.trim()) missing.push(fieldName('workKind'));
+  const notes = unprintedNote(unprintedFields(inp, style, citation));
+  if (!list.length && inp.title?.trim() && inp.type !== 'propis') {
+    notes.unshift('Autor nije upisan, pa je naslov na njegovom mjestu.');
+  }
+  return { citation, inText, missing, notes };
 }

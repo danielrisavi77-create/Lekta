@@ -24,7 +24,7 @@ export function repairCostGuardProblems(src: string): string[] {
   if (over < 0 || (body >= 0 && over > body)) out.push('repair-docx: strop ishoda ne vraca 429 attempts_daily prije citanja tijela');
   const err = src.indexOf("if (attemptCap === 'error') return json({ error: 'unavailable' }, 503);");
   if (err < 0 || (body >= 0 && err > body)) out.push('repair-docx: necitljiv dnevnik pokusaja ne vraca 503 prije citanja tijela');
-  const reserve = src.indexOf('const attempt = await reserveAttempt(admin, user.id, REPAIR_UNCOUNTED_DAILY_CAP);');
+  const reserve = src.indexOf('const attempt = await reserveAttempt(admin, user.id, FREE_MODE ? 1 : REPAIR_UNCOUNTED_DAILY_CAP);');
   const reserveFail = src.indexOf("if (!attempt) return json({ error: 'unavailable' }, 503);");
   if (reserve < 0 || (body >= 0 && reserve > body)) out.push('repair-docx: pokusaj se ne rezervira prije citanja tijela');
   if (reserveFail < 0 || reserveFail < reserve || (body >= 0 && reserveFail > body)) {
@@ -35,6 +35,10 @@ export function repairCostGuardProblems(src: string): string[] {
   if (!/const log = async \(status: string, sId: string \| null\) => \{[\s\S]*?if \(!written\.error\) await dropAttempt\(admin, attempt\);/.test(src)) {
     out.push('repair-docx: zapis u report_generations ne brise rezervaciju (dvostruko brojanje)');
   }
+  const personal = src.indexOf('const personal = await freePersonalStatus(');
+  if (personal < 0 || (body >= 0 && personal > body)) out.push('repair-docx: besplatne granice po korisniku i IP-u nisu prije citanja tijela');
+  // Number('abc') je NaN, a usporedba s NaN uvijek false: tipfeler u postavci bi ugasio granicu.
+  if (/Number\(\s*Deno\.env/.test(src)) out.push('repair-docx: brojcana granica se cita bez resolveCap');
   if (/log\('(no_change|integrity_failed)'/.test(src)) out.push('repair-docx: ishod bez potrosnje ide u report_generations');
   return out;
 }

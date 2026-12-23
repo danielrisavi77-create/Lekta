@@ -5,9 +5,11 @@
  * Koristi pravi normalize (isti kao runtime), pa tekst sadrzi nazive doslovno da se poklope.
  */
 import { describe, it, expect } from 'vitest';
-import { allUnits } from '../src/catalog/catalog-loader';
+import { allUnits, ZAGREB_CATALOG } from '../src/catalog/catalog-loader';
 import { VERIFIED_PROFILE_REGISTRY } from '../src/profiles/profile-registry';
 import { visibleProgramsForUnit, workTypesForSelection } from '../src/ui/work-selection';
+import { COVER_ACRONYMS } from '../src/ui/unit-detect';
+import siteStats from '../data/coverage/site-stats.json';
 import { detectContextFromText, needsProfileConfirmation, isConfidentDetection, type DetectUnit } from '../src/ui/profile-detect';
 
 const UNITS: DetectUnit[] = [
@@ -256,6 +258,181 @@ describe('Odabir na temelju naslovnice', () => {
       expect(detect('Arheologija Diplomski rad')?.program).toBe('Arheologija');
       expect(detect('Arheologija Disertacija')?.program).toBe(programs[0]);
       expect(isConfidentDetection(detect('Arheologija'))).toBe(false);
+    }
+  });
+});
+
+/** Jedinice kako ih `app.ts` daje detektoru: uz id i ime ustanove. */
+const CATALOG: DetectUnit[] = ZAGREB_CATALOG.flatMap((g) => g.units.map((u) => ({
+  id: u.id, name: u.name, programs: u.programs, institutionId: g.id, institutionName: g.name,
+})));
+
+/** Ime kako stoji na naslovnici ispod sveucilista: bez grada, zagrade i pridruzenog sveucilista. */
+const CITY_TAIL = /,\s*Sveučilište u \S+$|,?\s+(?:u\s+)?(?:Zagreb|Rijeka|Split|Osijek|Zadar|Pula|Opatija|Rijeci|Splitu|Osijeku|Puli|Pozegi|Djakovu|Slavonskom Brodu)$|\s*\([^)]*\)$/;
+const cover = (institution: string, unit: string): string =>
+  `${institution.toUpperCase()} ${unit.toUpperCase()} Ana Primjer NASLOV RADA O NEČEMU DIPLOMSKI RAD Mjesto, 2026.`;
+const isMultiUnit = (u: DetectUnit): boolean => CATALOG.filter((x) => x.institutionId === u.institutionId).length > 1;
+
+describe('sveučilište s naslovnice odlučuje o fakultetu', () => {
+  const unitOf = (text: string) => detectContextFromText(CATALOG, text)?.unitId ?? null;
+
+  it.each(CATALOG.map((u) => [u.id, u] as const))('%s: ustanova + ime bez grada', (id, u) => {
+    const short = isMultiUnit(u) ? u.name.replace(CITY_TAIL, '') : u.name;
+    const found = detectContextFromText(CATALOG, cover(u.institutionName!, short));
+    expect(found?.unitId).toBe(id);
+    expect(found?.institutionId).toBe(u.institutionId);
+    expect(found?.unitAssumed).toBeUndefined();
+  });
+
+  it('negativna kontrola: isto ime pod drugim sveučilištem nikad ne daje jedinicu prvog', () => {
+    const wrong: string[] = [];
+    let pairs = 0;
+    const universities = ZAGREB_CATALOG.filter((g) => g.units.length > 1);
+    for (const u of CATALOG.filter(isMultiUnit)) {
+      for (const g of universities) {
+        if (g.id === u.institutionId) continue;
+        pairs++;
+        for (const name of [u.name, u.name.replace(CITY_TAIL, '')]) {
+          const found = detectContextFromText(CATALOG, cover(g.name, name));
+          // Jedina iznimka: Strojarski u Slavonskom Brodu bio je osjecki do osnutka UNISB-a.
+          if (g.id === 'unios' && name.endsWith('u Slavonskom Brodu') && found?.unitId === 'sfsb') continue;
+          if (found && found.institutionId !== g.id) wrong.push(`${g.name} / ${name} -> ${found.unitId}`);
+        }
+      }
+    }
+    expect(pairs).toBeGreaterThan(300);
+    expect(wrong).toEqual([]);
+  }, 30_000);
+
+  it.each([
+    ['Medicinski fakultet Sveučilišta u Rijeci, diplomski rad', 'medri'],
+    ['Rad obranjen na Pravnom fakultetu u Splitu', 'pravst'],
+    ['SVEUČILIŠTE J. J. STROSSMAYERA U OSIJEKU PRAVNI FAKULTET', 'pravos'],
+    ['SVEUČILIŠTE U SPLITU FESB ZAVRŠNI RAD', 'fesb'],
+    ['KATOLIČKI BOGOSLOVNI FAKULTET U ĐAKOVU', 'kbfdj'],
+    ['Sveučilište obrane i sigurnosti "Dr. Franjo Tuđman"', 'sois-ft'],
+    ['Fakultet zdravstvenih studija, Hrvatsko katoličko sveučilište', 'hks'],
+    ['EKONOMSKI FAKULTET Ana Primjer NASLOV ZAVRŠNI RAD Rijeka, lipanj 2026.', 'efri'],
+    ['SVEUČILIŠTE U ZAGREBU EKONOMSKI FAKULTET SPLIT KAO TURISTIČKA DESTINACIJA', 'efzg'],
+    ['Sadržaj 1. Uvod 3 2. Razrada 7 Literatura 23 SVEUČILIŠTE U SPLITU PRAVNI FAKULTET Diplomski rad', 'pravst'],
+  ])('%s', (text, id) => {
+    expect(unitOf(text)).toBe(id);
+  });
+
+  it.each([
+    ['spomen u uvodu', 'SVEUČILIŠTE U ZAGREBU MEDICINSKI FAKULTET Diplomski rad Zagreb, 2026. Uvod Istraživanje je provedeno na Sveučilištu u Splitu, na Fakultetu elektrotehnike i računarstva.', 'mef'],
+    ['spomen u sažetku, bez sveučilišta na naslovnici', 'FAKULTET POLITIČKIH ZNANOSTI Diplomski rad Sažetak Anketa na Sveučilištu u Splitu', 'fpzg'],
+    ['mentor s drugog fakulteta', 'SVEUČILIŠTE U RIJECI PRAVNI FAKULTET Diplomski rad Mentor: X, Fakultet organizacije i informatike, Sveučilište u Zagrebu', 'pravri'],
+    ['samo mentorov fakultet uz nepoznatu sastavnicu', 'SVEUČILIŠTE U SPLITU Odjel za nešto Diplomski rad Mentor: X, Medicinski fakultet', null],
+    ['ustanova samo u uvodu', 'Seminarski rad Ana Primjer Uvod Istraživanje na Medicinskom fakultetu u Splitu', null],
+    ['zajednički studij dvaju sveučilišta', 'SVEUČILIŠTE U ZAGREBU SVEUČILIŠTE U SPLITU PRAVNI FAKULTET', null],
+    ['proturječan grad', 'SVEUČILIŠTE U ZAGREBU PRAVNI FAKULTET U SPLITU', null],
+    ['odjel bez sveučilišta', 'Odjel za fiziku, završni rad', null],
+    ['ime koje dijele Rijeka i Split', 'POMORSKI FAKULTET Završni rad', null],
+  ])('lažni pogodak: %s', (_, text, id) => {
+    expect(unitOf(text)).toBe(id);
+  });
+
+  it('ime bez sveučilišta i grada ostaje pretpostavka i ne preskače pitanje korisniku', () => {
+    const program = CATALOG.find((u) => u.id === 'mef')!.programs!.find((p) => !/^Opći/.test(p))!;
+    const bare = detectContextFromText(UNITS, 'FILOZOFSKI FAKULTET Filozofija Diplomski rad');
+    expect(bare).toMatchObject({ unitId: 'ffzg', program: 'Filozofija', unitAssumed: true });
+    expect(isConfidentDetection(bare)).toBe(false);
+    expect(detectContextFromText(CATALOG, 'MEDICINSKI FAKULTET ' + program)).toMatchObject({ unitId: 'mef', unitAssumed: true });
+    const mentor = 'Diplomski rad Mentor: X, Sveučilište u Zagrebu, Filozofski fakultet, Filozofija';
+    expect(isConfidentDetection(detectContextFromText(UNITS, mentor))).toBe(false);
+    const placed = detectContextFromText(UNITS, 'FILOZOFSKI FAKULTET Filozofija Diplomski rad Zagreb, 2026.');
+    expect(isConfidentDetection(placed)).toBe(true);
+  });
+});
+
+/**
+ * KLASE NASLOVNICA iz neovisnog mjerenja 2026-12-22. Redak je `|`; svaki se slucaj provjerava i s
+ * prijelomima redaka i spojen razmakom. `null` su negativne kontrole iste klase.
+ */
+const COVER_CLASSES: Record<string, Array<[string, string | null]>> = {
+  'strano sveučilište': [
+    ['SVEUČILIŠTE U MOSTARU|FILOZOFSKI FAKULTET|Diplomski rad|Mostar, 2024.', null],
+    ['UNIVERZITET U SARAJEVU|EKONOMSKI FAKULTET|Završni rad', null],
+    ['UNIVERZITET U BANJOJ LUCI|PRAVNI FAKULTET', null],
+    ['Univerza v Ljubljani|Filozofska fakulteta|Diplomsko delo', null],
+    ['Pravni fakultet Univerziteta u Beogradu|Master rad', null],
+    ['Filozofski fakultet u Sarajevu|Diplomski rad', null],
+    ['Medicinski fakultet|Diplomski rad|Mostar, 2023.', null],
+    ['SVEUČILIŠTE U NEPOZNATOM GRADU|PRAVNI FAKULTET', null],
+    ['Technische Universität Wien|Diplomarbeit|Mentor: X, Fakultet strojarstva i brodogradnje, Sveučilište u Zagrebu', null],
+    ['SVEUČILIŠTE U MOSTARU|Završni rad|Mentor: X, Agronomski fakultet, Sveučilište u Zagrebu', null],
+    ['Mašinski fakultet Univerziteta u Sarajevu|Rad|Mentor: X, Fakultet strojarstva i brodogradnje, Sveučilište u Zagrebu', null],
+    ['SVEUČILIŠTE U ZAGREBU|FAKULTET POLITIČKIH ZNANOSTI|Usporedba sa Sveučilištem u Mostaru|Diplomski rad', 'fpzg'],
+    ['SVEUČILIŠTE U ZAGREBU|UNIVERSITY OF ZAGREB|PRAVNI FAKULTET', 'pravo'],
+  ],
+  'popis literature': [
+    ['Ana Primjer|Umjetnost|Esej|LITERATURA|Horvat, I. Knjiga. Zagreb: Filozofski fakultet Sveučilišta u Zagrebu.', null],
+    ['Ana Primjer|Umjetnost|Esej|LITERATURA|Horvat, I. Knjiga. Filozofski fakultet Sveučilišta u Zagrebu, 2010.', null],
+    ['Ana Primjer|Esej|Popis literature|Horvat, I. Pravni fakultet Sveučilišta u Zagrebu.', null],
+    ['Ana Primjer|Esej|Izvori i literatura|Horvat, I. Pravni fakultet Sveučilišta u Zagrebu.', null],
+    ['Ana Primjer|Esej|Horvat, I. Knjiga. Zagreb: Filozofski fakultet Sveučilišta u Zagrebu.', null],
+    ['Hrvatska književnost|Literatura i film|FILOZOFSKI FAKULTET SVEUČILIŠTA U ZAGREBU|Esej', 'ffzg'],
+  ],
+  'fakultet u naslovu rada': [
+    ['Sustav za evidenciju na Fakultetu elektrotehnike i računarstva: studija slučaja|Ivo Primjer|Diplomski rad|Fakultet organizacije i informatike|Sveučilište u Zagrebu|Varaždin', 'foi'],
+    ['Stavovi studenata Fakulteta političkih znanosti|Ivo Primjer|Diplomski rad|Filozofski fakultet|Sveučilište u Zagrebu', 'ffzg'],
+    ['Zadovoljstvo studenata na Pravnom fakultetu u Splitu|Ivo Primjer|EKONOMSKI FAKULTET U RIJECI', 'efri'],
+    ['Zadovoljstvo studenata na Pravnom fakultetu u Splitu|Ivo Primjer|SVEUČILIŠTE U ZAGREBU', null],
+    ['Rad obranjen na Muzičkoj akademiji', 'muza'],
+    ['Rad izrađen na Medicinskom fakultetu u Rijeci|Mentor: X, Fakultet strojarstva i brodogradnje', 'medri'],
+  ],
+  'službena kratica': [
+    ['FER, Zagreb|Ivo Primjer|Seminarski rad', 'fer'],
+    ['FOI|Ivo Primjer|Seminarski rad', 'foi'],
+    ['Ivo Primjer|FERIT|Završni rad|Osijek, 2024.', 'ferit'],
+    ['TVZ|Ivo Primjer|Završni rad', 'tvz'],
+    ['FPZG|Ivo Primjer|Mentor: X, Filozofski fakultet', 'fpzg'],
+    ['FAKULTET POLITIČKIH ZNANOSTI|Seminarski rad|FER', 'fpzg'],
+    ['SVEUČILIŠTE U SPLITU|FER', null],
+    ['FER, Split|Seminarski rad', null],
+    ['JE LI TRŽIŠTE FER PREMA MALIMA|Ivo Primjer|Seminarski rad', null],
+    ['Cijena plina na TTF tržištu|Ivo Primjer|Seminarski rad', null],
+    ['Je li to fer, Ivane|Ivo Primjer', null],
+    ['Diplomski rad|Mentor: X, FER', null],
+    ['VAŽAN GRAD|MORE|PRAVO|PAR', null],
+  ],
+  'red riječi i prednik': [
+    ['LIBERTAS MEĐUNARODNO SVEUČILIŠTE|Diplomski rad', 'libertas'],
+    ['VELEUČILIŠTE EFFECTUS|Završni rad', 'effectus'],
+    ['POGLED NA SJEVER|SVEUČILIŠTE U ZAGREBU|PRAVNI FAKULTET', 'pravo'],
+    ['SVEUČILIŠTE J. J. STROSSMAYERA U OSIJEKU|STROJARSKI FAKULTET U SLAVONSKOM BRODU', 'sfsb'],
+    ['Sveučilište Josipa Jurja Strossmayera u Osijeku|Strojarski fakultet|Slavonski Brod, 2015.', 'sfsb'],
+    ['SVEUČILIŠTE JOSIPA JURJA STROSSMAYERA U OSIJEKU|STROJARSKI FAKULTET', null],
+    ['SVEUČILIŠTE U ZAGREBU|STROJARSKI FAKULTET U SLAVONSKOM BRODU', null],
+    ['University of Split|School of Medicine', null],
+  ],
+};
+
+describe.each(Object.entries(COVER_CLASSES))('naslovnica: %s', (_, cases) => {
+  it.each(cases)('%s -> %s', (text, id) => {
+    for (const joint of ['\n', ' ']) {
+      expect(detectContextFromText(CATALOG, text.split('|').join(joint))?.unitId ?? null).toBe(id);
+    }
+  });
+});
+
+describe('snaga dokaza s naslovnice', () => {
+  const assumed = (text: string) => detectContextFromText(CATALOG, text)?.unitAssumed ?? false;
+
+  it('kratica i fakultet iz naslova rada traže potvrdu, a kratica uz svoje sveučilište ne', () => {
+    expect(assumed('FER, Zagreb\nSeminarski rad')).toBe(true);
+    expect(assumed('Stavovi studenata na Fakultetu političkih znanosti\nIvo Primjer')).toBe(true);
+    expect(assumed('SVEUČILIŠTE U ZAGREBU\nFER\nDiplomski rad')).toBe(false);
+    expect(assumed('Rad obranjen na Fakultetu političkih znanosti')).toBe(false);
+  });
+
+  it('popis kratica slijedi katalog i `kratica` iz site-stats, bez dviju istih', () => {
+    const units = siteStats.units as Record<string, { kratica: string }>;
+    const drift = [...COVER_ACRONYMS].filter((id) => units[id]?.kratica !== id.toUpperCase() || !CATALOG.some((u) => u.id === id));
+    expect(drift).toEqual([]);
+    for (const word of ['grad', 'pravo', 'more', 'muza', 'par', 'vuka', 'pmf', 'mef', 'kif', 'fpz']) {
+      expect(COVER_ACRONYMS.has(word)).toBe(false);
     }
   });
 });

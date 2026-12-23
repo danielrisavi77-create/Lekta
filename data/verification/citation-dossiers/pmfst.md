@@ -20,8 +20,8 @@ Otvori PDF: `data/sources/pmfst/pmfst-upute-zavrsni.pdf#page=5`
 ```
 TEMPLATE: {authors} ({year}). {title}. U: {editor} (ur.) {container}. {place}, {publisher}[[, str. {pages}]].
 QUOTE   : Gaines, G., Elbrächter, M. (1987). Heterotrophic nutrition. U: Taylor, F. J. R. (ur.) The biology of   [grep: OK]
-IZVOR   : Gaines, G., Elbr�chter, M. (1987). Heterotrophic nutrition. U: Taylor, F. J. R. (ur.) The biology of the dinoflagellates. Oxford, Blackwell Scientific Publications, str. 224-268.
-RENDER  : Gaines, G., Elbr�chter, M. (1987). Heterotrophic nutrition. U: Taylor, F. J. R. (ur.) The biology of the dinoflagellates. Oxford, Blackwell Scientific Publications, str. 224-268.
+IZVOR   : Gaines, G., Elbrächter, M. (1987). Heterotrophic nutrition. U: Taylor, F. J. R. (ur.) The biology of the dinoflagellates. Oxford, Blackwell Scientific Publications, str. 224-268.
+RENDER  : Gaines, G., Elbrächter, M. (1987). Heterotrophic nutrition. U: Taylor, F. J. R. (ur.) The biology of the dinoflagellates. Oxford, Blackwell Scientific Publications, str. 224-268.
 VERDIKT : MATCH (uz dijakriticku normalizaciju)
 NAPOMENA: Urednik u obliku 'Prezime, I.' pa '(ur.)' S tockom, bez zareza iza '(ur.)'; kod poglavlja mjesto ide PRIJE izdavaca ('Oxford, Blackwell Scientific Publications'), obratno od knjige; stranice 'str. 224-268'. Znak � u prezimenu urednika je pdftotext artefakt (u PDF-u dijakritika).
 ```

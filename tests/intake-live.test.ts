@@ -122,9 +122,10 @@ describe('Z32 vrata ubacivanja', () => {
 });
 
 describe('Z32 pecat provjere', () => {
-  it('"Čeka provjeru" dok ulaz ne cita, "Čitam" dok cita; ocjene na ulazu nema', () => {
-    expect(['idle', 'error', 'memory-only', undefined].map(tekstPecataProvjere)).toEqual(Array(4).fill('Čeka provjeru'));
+  it('"Čeka provjeru" dok ulaz ne cita, "Čitam" dok cita, "Nije učitano" kad je odbijen; ocjene na ulazu nema', () => {
+    expect(['idle', 'memory-only', undefined].map(tekstPecataProvjere)).toEqual(Array(3).fill('Čeka provjeru'));
     expect(['checking', 'saving', 'ready'].map(tekstPecataProvjere)).toEqual(Array(3).fill('Čitam'));
+    expect(tekstPecataProvjere('error')).toBe('Nije učitano');
   });
 });
 
@@ -1139,7 +1140,7 @@ describe('Z32 zivi list nad stvarnim index.html', () => {
     expect(rokZaSesiju('s-31')).toEqual({ datum: '2026-10-27', neznam: false });
   });
 
-  it('pecat provjere prati stanje kontrolera: "Čeka provjeru" -> "Čitam"', async () => {
+  it('pecat provjere prati stanje kontrolera: "Čeka provjeru" -> "Čitam" -> "Nije učitano"', async () => {
     ulaz();
     live = mountIntakeLive(document, { search: '', danas });
     // Zastita od happy-dom-a (vidi `zadrziPromatrace`), pa PRISILNI GC: bez zastite ovdje promatrac
@@ -1153,7 +1154,7 @@ describe('Z32 zivi list nad stvarnim index.html', () => {
     await vi.waitFor(() => expect(pecat.textContent).toBe('Čitam'));
     prisilniGc();
     document.getElementById('intakeStage')!.dataset.intakeState = 'error';
-    await vi.waitFor(() => expect(pecat.textContent).toBe('Čeka provjeru'));
+    await vi.waitFor(() => expect(pecat.textContent).toBe('Nije učitano'));
     expect(drzi.length).toBeGreaterThan(0);
   });
 

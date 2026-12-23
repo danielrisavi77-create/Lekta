@@ -15,6 +15,7 @@
 // 3D Secureom, Apple Pay i Google Pay (Z36) dovrsavaju se u okviru na stranici.
 import { createClient } from 'npm:@supabase/supabase-js@2.110.2';
 import { createCheckoutHandler } from './handler.ts';
+import { isRepairFree } from '../../../src/report/billing-mode.ts';
 
 // Obrada zahtjeva zivi u ./handler.ts; ovdje su samo okolina i Supabase klijenti.
 const SUPABASE_URL = Deno.env.get('SUPABASE_URL')!;
@@ -46,6 +47,7 @@ Deno.serve(
     stripeSecretKey: STRIPE_SECRET_KEY,
     stripePublishableKey: STRIPE_PUBLISHABLE_KEY,
     dailyCap: CHECKOUT_DAILY_CAP,
+    repairFree: isRepairFree(Deno.env.get('REPAIR_FREE_MODE')),
     allowedOrigins: ALLOWED_ORIGINS,
   }),
 );

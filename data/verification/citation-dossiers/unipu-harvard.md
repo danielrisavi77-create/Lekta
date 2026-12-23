@@ -49,7 +49,7 @@ NAPOMENA: Harvard dio ekstrakcije preskace stavke 3-6 popisa literature (str. 10
 ## zavrsni  [str. 10] (derived)
 Otvori PDF: `data/sources/unipu/fet-naputak-radovi.pdf#page=10`
 ```
-TEMPLATE: {authors} ({year}.) {title}. Zavrsni rad. {place}: {institution}.
+TEMPLATE: {authors} ({year}.) {title}. Završni rad. {place}: {institution}.
 QUOTE   : PREZIME, Inicijal imena. (godina izdanja.) Naslov knjige italic slovima. Izdanje knjige   [grep: NEMA EKSTRAKCIJE]
 IZVOR   : (nema worked-examplea; provjeri template rucno protiv pravila u PDF-u)
 NAPOMENA: Naputak ne obraduje citiranje zavrsnih/diplomskih radova u popisu literature. Predlozak je izveden iz oblika za knjigu (izdavac zamijenjen ustanovom, dodana oznaka vrste rada 'Zavrsni rad.'). Potvrditi ili oboriti pri verifikaciji.

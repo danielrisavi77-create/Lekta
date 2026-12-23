@@ -202,3 +202,27 @@ describe('rubni slucajevi', () => {
     expect(parseReferenceFile('@book{x, title={Y}}', 'ris')).toEqual([]);
   });
 });
+
+describe('BibTeX "and others": skracen popis se prijavi', () => {
+  const uvezi = (polja: string) => parseReferenceFile(`@book{x, ${polja}, title={Naslov}, year={2020}}`)[0];
+
+  it.each([
+    ['author={Horvat, Ivan and others}', 'Horvat, Ivan', undefined, ['autore']],
+    ['author={Horvat, Ivan and Anić, Ana and others}', 'Horvat, Ivan; Anić, Ana', undefined, ['autore']],
+    ['author={{Horvat, Ivan and Anić, Ana and others}}', 'Horvat, Ivan; Anić, Ana', undefined, ['autore']],
+    ['author={Horvat, Ivan}, editor={Anić, Ana and others}', 'Horvat, Ivan', 'Anić, Ana', ['urednike']],
+    ['author={Horvat, Ivan and Anić, Ana}', 'Horvat, Ivan; Anić, Ana', undefined, undefined],
+  ])('%s', (polja, autori, urednik, nepotpuno) => {
+    const ref = uvezi(polja);
+    expect(ref.fields.authors).toBe(autori);
+    expect(ref.fields.editor).toBe(urednik);
+    expect(ref.incomplete).toEqual(nepotpuno);
+  });
+
+  it('cestice u imenu ne vode u eksponencijalno vracanje', () => {
+    const t0 = performance.now();
+    uvezi(`author={{A, B${' de B'.repeat(40)} x}}`);
+    expect(performance.now() - t0).toBeLessThan(500);
+    expect(uvezi('author={{Berg, Jan van der and Horvat, Ivan de}}').fields.authors).toBe('Berg, Jan van der; Horvat, Ivan de');
+  });
+});

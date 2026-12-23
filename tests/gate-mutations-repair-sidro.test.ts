@@ -33,6 +33,7 @@ async function withMutant(mutate: (src: string) => string): Promise<string[]> {
     const src = mutate(IZVOR)
       .replace("'./typography-structure.ts'", abs('./typography-structure.ts'))
       .replace("'../repair/anchor-text.ts'", abs('../repair/anchor-text.ts'))
+      .replace("'../repair/page-tail.ts'", abs('../repair/page-tail.ts'))
       .replace("'./heading-structure.ts'", abs('./heading-structure.ts'))
       // L1 (DAN-1629): normalizacija i matcher aliasa zive u zajednickoj jezgri.
       .replace("'../core/text.ts'", abs('../core/text.ts'));

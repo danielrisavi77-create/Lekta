@@ -2728,7 +2728,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
   },
   "fpzg-novinarstvo-bibliografija.docx": {
     "__kombinirano": {
-      "applied": 9,
+      "applied": 8,
       "changelog": [
         {
           "after": "Polja označena za osvježavanje pri otvaranju",
@@ -2762,17 +2762,13 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
           "after": "1 strukturnih dijelova umetnuto",
           "before": "1 nedostajućih dijelova",
         },
-        {
-          "after": "7 elemenata naslovnice složeno prema službenom profilu, naslovnica bez broja stranice",
-          "before": "Postojeći sadržaj naslovnice",
-        },
       ],
       "markers": {
         "directFormatting": {
           "directLeftJc": 0,
           "directLine": 0,
-          "runFonts": 7,
-          "runSz": 5,
+          "runFonts": 0,
+          "runSz": 0,
         },
         "docDefaults": {
           "ascii": "Times New Roman",
@@ -2820,6 +2816,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
         "final-document-inspector-fixer-rule",
         "citation-bibliography-sync-fixer-rule",
         "empty-paragraph-fixer-rule",
+        "title-page-fixer-rule",
       ],
     },
     "alignment-fixer": {
@@ -4021,130 +4018,18 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "params": "nema-stavke-za-ovaj-dokument",
     },
     "title-page-fixer": {
-      "applied": true,
-      "changelog": [
-        {
-          "after": "7 elemenata naslovnice složeno prema službenom profilu, naslovnica bez broja stranice",
-          "before": "Postojeći sadržaj naslovnice",
-        },
-      ],
-      "markers": {
-        "directFormatting": {
-          "directLeftJc": 0,
-          "directLine": 0,
-          "runFonts": 7,
-          "runSz": 5,
-        },
-        "docDefaults": {
-          "ascii": "Calibri",
-          "hAnsi": "Calibri",
-          "sz": "22",
-        },
-        "footer": {
-          "footerRefs": 1,
-          "parts": [
-            {
-              "hasPage": true,
-              "name": "word/footer1.xml",
-            },
-          ],
-        },
-        "normal": {
-          "jc": "left",
-          "line": "259",
-          "lineRule": "auto",
-        },
-        "sectPr": [
-          {
-            "pgMar": {
-              "bottom": "1417",
-              "left": "1701",
-              "right": "1417",
-              "top": "1417",
-            },
-            "pgNumType": {
-              "fmt": "decimal",
-              "start": "1",
-            },
-            "pgSz": {
-              "h": "16838",
-              "w": "11906",
-            },
-            "titlePg": true,
-          },
-        ],
-      },
-      "noOpBitIdentican": false,
+      "applied": false,
+      "changelog": [],
+      "markers": null,
+      "noOpBitIdentican": true,
       "params": {
         "ensureTitlePageNoNumber": true,
-        "lines": [
-          {
-            "group": 0,
-            "role": "university",
-            "style": {
-              "font": "Times New Roman",
-              "sizePt": 12,
-            },
-            "text": "Sveučilište u Zagrebu",
-          },
-          {
-            "group": 0,
-            "role": "faculty",
-            "style": {
-              "font": "Times New Roman",
-              "sizePt": 12,
-            },
-            "text": "Fakultet političkih znanosti",
-          },
-          {
-            "group": 1,
-            "role": "title",
-            "style": {
-              "font": "Times New Roman",
-              "uppercase": true,
-            },
-            "text": "Radni naslov iz predloska",
-          },
-          {
-            "group": 2,
-            "role": "worktype",
-            "style": {
-              "font": "Times New Roman",
-              "sizePt": 12,
-              "uppercase": true,
-            },
-            "text": "diplomski rad",
-          },
-          {
-            "group": 3,
-            "role": "mentor",
-            "style": {
-              "font": "Times New Roman",
-            },
-            "text": "Mentor: doc. dr. sc. Ime Mentora",
-          },
-          {
-            "group": 3,
-            "role": "author",
-            "style": {
-              "font": "Times New Roman",
-              "sizePt": 12,
-            },
-            "text": "Ime Prezime",
-          },
-          {
-            "group": 4,
-            "role": "placeyear",
-            "style": {
-              "font": "Times New Roman",
-              "sizePt": 12,
-            },
-            "text": "Zagreb,, 2026.",
-          },
-        ],
+        "lines": [],
         "paragraphCount": 9,
       },
-      "skipped": [],
+      "skipped": [
+        "title-page-fixer-rule",
+      ],
     },
     "toc-field-fixer": {
       "params": "nema-stavke-za-ovaj-dokument",
@@ -7558,7 +7443,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
   },
   "pravo-integrirani-fusnote.docx": {
     "__kombinirano": {
-      "applied": 11,
+      "applied": 10,
       "changelog": [
         {
           "after": "Polja označena za osvježavanje pri otvaranju",
@@ -7600,17 +7485,13 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
           "after": "Naslovi: velikim slovima (4 naslova)",
           "before": "Naslovi: kako ih je autor napisao",
         },
-        {
-          "after": "7 elemenata naslovnice složeno prema službenom profilu, naslovnica bez broja stranice",
-          "before": "Postojeći sadržaj naslovnice",
-        },
       ],
       "markers": {
         "directFormatting": {
           "directLeftJc": 0,
           "directLine": 0,
-          "runFonts": 7,
-          "runSz": 7,
+          "runFonts": 0,
+          "runSz": 0,
         },
         "docDefaults": {
           "ascii": "Times New Roman",
@@ -7644,7 +7525,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
               "h": "16838",
               "w": "11906",
             },
-            "titlePg": true,
+            "titlePg": false,
           },
         ],
       },
@@ -7652,6 +7533,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
         "consistency-fixer-rule",
         "final-document-inspector-fixer-rule",
         "empty-paragraph-fixer-rule",
+        "title-page-fixer-rule",
       ],
     },
     "alignment-fixer": {
@@ -8773,142 +8655,18 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "params": "nema-stavke-za-ovaj-dokument",
     },
     "title-page-fixer": {
-      "applied": true,
-      "changelog": [
-        {
-          "after": "7 elemenata naslovnice složeno prema službenom profilu, naslovnica bez broja stranice",
-          "before": "Postojeći sadržaj naslovnice",
-        },
-      ],
-      "markers": {
-        "directFormatting": {
-          "directLeftJc": 0,
-          "directLine": 0,
-          "runFonts": 7,
-          "runSz": 7,
-        },
-        "docDefaults": {
-          "ascii": "Calibri",
-          "hAnsi": "Calibri",
-          "sz": "22",
-        },
-        "footer": {
-          "footerRefs": 1,
-          "parts": [
-            {
-              "hasPage": true,
-              "name": "word/footer1.xml",
-            },
-          ],
-        },
-        "normal": {
-          "jc": "left",
-          "line": "259",
-          "lineRule": "auto",
-        },
-        "sectPr": [
-          {
-            "pgMar": {
-              "bottom": "1417",
-              "left": "1701",
-              "right": "1417",
-              "top": "1417",
-            },
-            "pgNumType": null,
-            "pgSz": {
-              "h": "16838",
-              "w": "11906",
-            },
-            "titlePg": true,
-          },
-        ],
-      },
-      "noOpBitIdentican": false,
+      "applied": false,
+      "changelog": [],
+      "markers": null,
+      "noOpBitIdentican": true,
       "params": {
         "ensureTitlePageNoNumber": true,
-        "lines": [
-          {
-            "group": 0,
-            "role": "university",
-            "style": {
-              "align": "center",
-              "bold": true,
-              "font": "Times New Roman",
-              "sizePt": 12,
-              "uppercase": true,
-            },
-            "text": "SVEUČILIŠTE U ZAGREBU",
-          },
-          {
-            "group": 0,
-            "role": "faculty",
-            "style": {
-              "align": "center",
-              "font": "Times New Roman",
-              "sizePt": 12,
-              "uppercase": true,
-            },
-            "text": "PRAVNI FAKULTET",
-          },
-          {
-            "group": 1,
-            "role": "author",
-            "style": {
-              "align": "center",
-              "bold": true,
-              "font": "Times New Roman",
-              "sizePt": 12,
-            },
-            "text": "Ime Prezime",
-          },
-          {
-            "group": 2,
-            "role": "worktype",
-            "style": {
-              "align": "center",
-              "font": "Times New Roman",
-              "sizePt": 12,
-              "uppercase": true,
-            },
-            "text": "diplomski rad",
-          },
-          {
-            "group": 3,
-            "role": "title",
-            "style": {
-              "align": "center",
-              "bold": true,
-              "font": "Times New Roman",
-              "sizePt": 20,
-            },
-            "text": "Radni naslov iz predloska",
-          },
-          {
-            "group": 4,
-            "role": "mentor",
-            "style": {
-              "align": "center",
-              "bold": true,
-              "font": "Times New Roman",
-              "sizePt": 12,
-            },
-            "text": "Mentor: prof. dr. sc. Ime Mentora",
-          },
-          {
-            "group": 5,
-            "role": "placeyear",
-            "style": {
-              "align": "center",
-              "bold": true,
-              "font": "Times New Roman",
-              "sizePt": 12,
-            },
-            "text": "Zagreb,, 2026.",
-          },
-        ],
+        "lines": [],
         "paragraphCount": 9,
       },
-      "skipped": [],
+      "skipped": [
+        "title-page-fixer-rule",
+      ],
     },
     "toc-field-fixer": {
       "params": "nema-stavke-za-ovaj-dokument",
@@ -8916,7 +8674,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
   },
   "pravo-socijalni-rad-fusnote.docx": {
     "__kombinirano": {
-      "applied": 9,
+      "applied": 8,
       "changelog": [
         {
           "after": "Polja označena za osvježavanje pri otvaranju",
@@ -8950,17 +8708,13 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
           "after": "Fusnote: 10 pt; izravno formatiranje uklonjeno u 3 odlomaka (fusnote)",
           "before": "Fusnote: 9 pt",
         },
-        {
-          "after": "7 elemenata naslovnice složeno prema službenom profilu, naslovnica bez broja stranice",
-          "before": "Postojeći sadržaj naslovnice",
-        },
       ],
       "markers": {
         "directFormatting": {
           "directLeftJc": 0,
           "directLine": 0,
-          "runFonts": 7,
-          "runSz": 7,
+          "runFonts": 0,
+          "runSz": 0,
         },
         "docDefaults": {
           "ascii": "Times New Roman",
@@ -8994,7 +8748,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
               "h": "16838",
               "w": "11906",
             },
-            "titlePg": true,
+            "titlePg": false,
           },
         ],
       },
@@ -9004,6 +8758,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
         "final-document-inspector-fixer-rule",
         "section-insert-fixer-rule",
         "empty-paragraph-fixer-rule",
+        "title-page-fixer-rule",
       ],
     },
     "alignment-fixer": {
@@ -9936,142 +9691,18 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "params": "nema-stavke-za-ovaj-dokument",
     },
     "title-page-fixer": {
-      "applied": true,
-      "changelog": [
-        {
-          "after": "7 elemenata naslovnice složeno prema službenom profilu, naslovnica bez broja stranice",
-          "before": "Postojeći sadržaj naslovnice",
-        },
-      ],
-      "markers": {
-        "directFormatting": {
-          "directLeftJc": 0,
-          "directLine": 0,
-          "runFonts": 7,
-          "runSz": 7,
-        },
-        "docDefaults": {
-          "ascii": "Calibri",
-          "hAnsi": "Calibri",
-          "sz": "22",
-        },
-        "footer": {
-          "footerRefs": 1,
-          "parts": [
-            {
-              "hasPage": true,
-              "name": "word/footer1.xml",
-            },
-          ],
-        },
-        "normal": {
-          "jc": "left",
-          "line": "259",
-          "lineRule": "auto",
-        },
-        "sectPr": [
-          {
-            "pgMar": {
-              "bottom": "1417",
-              "left": "1701",
-              "right": "1417",
-              "top": "1417",
-            },
-            "pgNumType": null,
-            "pgSz": {
-              "h": "16838",
-              "w": "11906",
-            },
-            "titlePg": true,
-          },
-        ],
-      },
-      "noOpBitIdentican": false,
+      "applied": false,
+      "changelog": [],
+      "markers": null,
+      "noOpBitIdentican": true,
       "params": {
         "ensureTitlePageNoNumber": true,
-        "lines": [
-          {
-            "group": 0,
-            "role": "university",
-            "style": {
-              "align": "center",
-              "bold": true,
-              "font": "Times New Roman",
-              "sizePt": 12,
-              "uppercase": true,
-            },
-            "text": "SVEUČILIŠTE U ZAGREBU",
-          },
-          {
-            "group": 0,
-            "role": "faculty",
-            "style": {
-              "align": "center",
-              "font": "Times New Roman",
-              "sizePt": 12,
-              "uppercase": true,
-            },
-            "text": "PRAVNI FAKULTET",
-          },
-          {
-            "group": 1,
-            "role": "author",
-            "style": {
-              "align": "center",
-              "bold": true,
-              "font": "Times New Roman",
-              "sizePt": 12,
-            },
-            "text": "Ime Prezime",
-          },
-          {
-            "group": 2,
-            "role": "worktype",
-            "style": {
-              "align": "center",
-              "font": "Times New Roman",
-              "sizePt": 12,
-              "uppercase": true,
-            },
-            "text": "diplomski rad",
-          },
-          {
-            "group": 3,
-            "role": "title",
-            "style": {
-              "align": "center",
-              "bold": true,
-              "font": "Times New Roman",
-              "sizePt": 20,
-            },
-            "text": "Radni naslov iz predloska",
-          },
-          {
-            "group": 4,
-            "role": "mentor",
-            "style": {
-              "align": "center",
-              "bold": true,
-              "font": "Times New Roman",
-              "sizePt": 12,
-            },
-            "text": "Mentor: prof. dr. sc. Ime Mentora",
-          },
-          {
-            "group": 5,
-            "role": "placeyear",
-            "style": {
-              "align": "center",
-              "bold": true,
-              "font": "Times New Roman",
-              "sizePt": 12,
-            },
-            "text": "Zagreb,, 2026.",
-          },
-        ],
+        "lines": [],
         "paragraphCount": 9,
       },
-      "skipped": [],
+      "skipped": [
+        "title-page-fixer-rule",
+      ],
     },
     "toc-field-fixer": {
       "params": "nema-stavke-za-ovaj-dokument",
@@ -23293,55 +22924,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "noOpBitIdentican": true,
       "params": {
         "ensureTitlePageNoNumber": true,
-        "lines": [
-          {
-            "group": 0,
-            "role": "university",
-            "style": {
-              "font": "Times New Roman",
-              "sizePt": 12,
-            },
-            "text": "Sveučilište u Zagrebu",
-          },
-          {
-            "group": 0,
-            "role": "faculty",
-            "style": {
-              "font": "Times New Roman",
-              "sizePt": 12,
-            },
-            "text": "Fakultet političkih znanosti",
-          },
-          {
-            "group": 2,
-            "role": "worktype",
-            "style": {
-              "font": "Times New Roman",
-              "sizePt": 12,
-              "uppercase": true,
-            },
-            "text": "diplomski rad",
-          },
-          {
-            "group": 3,
-            "role": "author",
-            "style": {
-              "font": "Times New Roman",
-              "sizePt": 12,
-            },
-            "text": "PC",
-          },
-          {
-            "group": 4,
-            "role": "placeyear",
-            "style": {
-              "font": "Times New Roman",
-              "sizePt": 12,
-            },
-            "text": "Zagreb,, 2026.",
-          },
-        ],
-        "paragraphCount": 19,
+        "lines": [],
+        "paragraphCount": 18,
       },
       "skipped": [
         "title-page-fixer-rule",

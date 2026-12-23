@@ -131,11 +131,11 @@ export type ClaimLevel = 'A' | 'B' | 'C' | 'D' | 'E';
 export const STROP_RAZINE_A = 'strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova';
 
 export const CLAIM_LADDER: Record<ClaimLevel, string> = {
-  A: 'provjereno i popravljano prema sluzbenim uputama, dokazano na stvarnom radu',
-  B: 'provjerava i popravlja prema sluzbenim uputama (dokazano na generiranom dokumentu)',
-  C: 'ima sluzbena pravila i automatski popravak, ali popravak jos nije dokazan na dokumentu',
-  D: 'provjerava prema sluzbenim uputama; automatski popravak pokriva samo opcu higijenu dokumenta',
-  E: 'nema bodovanih pravila iz sluzbenog izvora',
+  A: 'provjereno i popravljano prema službenim uputama, dokazano na stvarnom radu',
+  B: 'provjerava i popravlja prema službenim uputama (dokazano na generiranom dokumentu)',
+  C: 'ima službena pravila i automatski popravak, ali popravak još nije dokazan na dokumentu',
+  D: 'provjerava prema službenim uputama; automatski popravak pokriva samo opću higijenu dokumenta',
+  E: 'nema bodovanih pravila iz službenog izvora',
 };
 
 /**
@@ -148,7 +148,7 @@ export type PdfClaimLevel = 'A-pdf';
 /** Os dokaza na javnom radu pretvorenom iz PDF-a; odvojena od `ProofAxis`. */
 type PdfProofAxis = 'pdf-docx-pass';
 export const CLAIM_LABEL_A_PDF =
-  'provjereno i popravljano prema sluzbenim uputama, dokazano na javnom radu pretvorenom iz PDF-a, ne na izvornom Word dokumentu';
+  'provjereno i popravljano prema službenim uputama, dokazano na javnom radu pretvorenom iz PDF-a, ne na izvornom Word dokumentu';
 
 export interface LedgerRow {
   profileId: string | null;

@@ -108,7 +108,7 @@ function baseResolver(over: (c: FakeCall) => FakeResult | undefined = () => unde
   };
 }
 
-async function run(req: Request, resolve = baseResolver(), extra: { allowTestMode?: boolean } = {}) {
+async function run(req: Request, resolve = baseResolver(), extra: { allowTestMode?: boolean; rewardsEnabled?: boolean } = {}) {
   const db = fakeAdmin(resolve);
   let adminBuilt = 0;
   const granted: string[] = [];
@@ -119,6 +119,7 @@ async function run(req: Request, resolve = baseResolver(), extra: { allowTestMod
     },
     webhookSecret: SECRET,
     allowTestMode: extra.allowTestMode ?? false,
+    rewardsEnabled: extra.rewardsEnabled ?? true,
     now: () => NOW_MS,
     grantReferrerReward: (async (_a: unknown, _u: string, _w: string, orderId: string) => {
       granted.push(orderId);
@@ -1466,6 +1467,23 @@ describe('webhook-mor handler: ponovljena dostava nakon promjene cijene', () => 
     expect(err.mock.calls.map((c) => String(c[0]))).not.toContain('webhook-mor needs_manual_review');
   });
 
+  it.each([[true, 1, 1], [false, 0, 0]])('nagrade za preporuku uz rewardsEnabled=%s: %i pravo preporucitelju, %i nagrada po signupu', async (rewardsEnabled, rights, signup) => {
+    const req = signedRequest(succeeded({}, { user_id: 'user-1', product_id: 'slot_diplomski', referral_code: 'REF1' }));
+    const { res, calls, granted } = await run(req, baseResolver((c) => {
+      if (c.table === 'partner_accounts') return { data: { user_id: 'partner-1' } };
+      if (c.table === 'referrals' && writeOp(c) === 'upsert') return { data: [{ id: 'ref-1' }] };
+      return c.table === 'entitlements' && writeOp(c) === 'select' ? { count: 0 } : undefined;
+    }), { rewardsEnabled });
+    expect(res.status).toBe(200);
+    const inserted = calls.filter((c) => c.table === 'entitlements' && writeOp(c) === 'insert').map((c) => argOf(c, 'insert') as Record<string, unknown>);
+    // Kupcevo placeno pravo nastaje u oba nacina.
+    expect(inserted.filter((r) => r.provider === 'stripe')).toHaveLength(1);
+    expect(inserted.filter((r) => r.provider === 'internal')).toHaveLength(rights);
+    expect(granted).toHaveLength(signup);
+    const closed = calls.filter((c) => c.table === 'bonus_outbox' && writeOp(c) === 'update').map((c) => argOf(c, 'update') as Record<string, unknown>);
+    expect(closed.some((u) => u.done_reason === 'rewards_disabled')).toBe(!rewardsEnabled);
+  });
+
   it('pass kupnja s referral kodom: obveze bonusa su iste kao prije promjene cijene', async () => {
     vi.spyOn(console, 'error').mockImplementation(() => undefined);
     const req = signedRequest(succeeded({}, { user_id: 'user-1', product_id: 'pass_diplomski', referral_code: 'REF1' }));
@@ -1617,6 +1635,7 @@ describe('webhook-mor handler: povrat stigne dok uplata izdaje bonuse', () => {
       admin: () => db.admin,
       webhookSecret: SECRET,
       allowTestMode: false,
+      rewardsEnabled: true,
       now: () => NOW_MS,
       grantReferrerReward: (async () => {
         await grant();
@@ -2432,6 +2451,7 @@ describe('webhook-mor handler: ishod nagrade preporucitelju (M2)', () => {
       admin: () => db.admin,
       webhookSecret: SECRET,
       allowTestMode: false,
+      rewardsEnabled: true,
       now: () => NOW_MS,
       grantReferrerReward: (async () => rezultat) as never,
     });

@@ -8,6 +8,8 @@ import type { FixerId } from '../repair/apply-fixers';
 import { bindRepairWorkflow, type RepairWorkflowBinding } from './repair-workflow-binding';
 import { verifiedOutcomeFrom, type VerifiedRepairOutcome } from '../repair/repair-outcome-verified';
 import { repairOutcomeHtml } from './results/repair-outcome-view';
+import { isIgnoredRepair } from './results/ignored-repair';
+import { imaSluzbenaPravila } from './official-score';
 import type { ApplyFixersResult } from '../repair/apply-fixers';
 import type { HeadingCandidate, HeadingStructureWarning } from '../analysis/heading-structure';
 import type { HeadingNumberingPlan } from '../analysis/heading-numbering';
@@ -21,6 +23,7 @@ import { DEEP_CAPABLE, selectedByDefault } from '../repair/default-selection';
 import { summarizeRepairOutcome, describeRepairOutcome, type RepairOutcome } from '../repair/repair-outcome';
 import { trackRepairResultOk } from '../analytics/repair-result';
 import { journeyContext } from '../analytics/journey-context';
+import { DEFAULT_PRODUCTION_CONFIG, paidOffersLive } from '../config/production-config';
 
 // Jedno mjesto za iste UI poruke i klase: manji pocetni JS graf bez mijenjanja ponasanja.
 const NO_SCORE = 'Ovaj profil ne daje bodovnu ocjenu, pa se popravak prikazuje samo kao popis iznad.';
@@ -36,6 +39,11 @@ export interface TitlePageFormField {
 export interface TitlePageFormDefinition {
   fields: TitlePageFormField[];
   warnings: string[];
+  /** Tekst koji je sada na naslovnici i tekst nakon popravka; `problems` neprazan znaci da se ne smije primijeniti. */
+  currentLines: string[];
+  lines: string[];
+  problems: string[];
+  preview: (values: Record<string, string>) => { lines: string[]; problems: string[] };
   buildParams: (values: Record<string, string>) => Record<string, unknown>;
 }
 
@@ -523,7 +531,7 @@ export function buildRepairItemList(items: readonly RepairableItem[], copy: Repa
     li.className = 'lekta-repair-panel__item';
     li.dataset.ruleId = item.ruleId;
     const badgeText = item.recommended ? 'Preporučeno' : isViolated ? 'Možemo ovo popraviti umjesto tebe' : 'Uskladi s profilom';
-    li.innerHTML = `<label><input type="checkbox" ${selectedByDefault(item) ? 'checked' : ''} data-idx="${idx}" /><span>${escapeHtml(item.label)}</span></label><span class="lekta-repair-panel__badge">${badgeText}</span>`;
+    li.innerHTML = `<label><input type="checkbox" ${selectedByDefault(item) && !isIgnoredRepair(item) ? 'checked' : ''} data-idx="${idx}" /><span>${escapeHtml(item.label)}</span></label><span class="lekta-repair-panel__badge">${badgeText}</span>`;
     list.appendChild(li);
   });
   return list;
@@ -606,6 +614,13 @@ export function advancedFormFor(item: RepairableItem): AdvancedFormDescriptor | 
 
 export function renderRepairPanel(ctx: RepairPanelContext): RepairPanelHandle | null {
   if (ctx.items.length === 0) return null; // nema autoFixable stavki za ovaj rad
+  // Lokalni popravak je besplatan put (prazan repairEndpoint). Kad paket prodaje, besplatnog popravka nema ni za
+  // koga (odluka vlasnika 2026-12-22), pa prazan endpoint smije znaciti samo "nedostupno". Gleda se isporucena
+  // konfiguracija, ne ona spremljena u pregledniku. Lokalna analiza ostaje besplatna.
+  if (paidOffersLive(DEFAULT_PRODUCTION_CONFIG)) {
+    ctx.mountEl.innerHTML = '<div class="lekta-repair-panel"><p>Automatski popravak trenutačno nije dostupan. Provjera i upute iznad i dalje vrijede.</p></div>';
+    return null;
+  }
 
   const container = document.createElement('div');
   container.className = 'lekta-repair-panel';
@@ -823,6 +838,13 @@ export function renderRepairPanel(ctx: RepairPanelContext): RepairPanelHandle | 
   return buildRepairPanelHandle(binding, ctx.items, deepToggle, container);
 }
 
+/** Naslovnica sada i nakon popravka, s razlozima zbog kojih se popravak jos ne moze primijeniti. */
+function titlePageComparisonHtml(definition: TitlePageFormDefinition): string {
+  const column = (title: string, lines: string[]) => `<div><strong>${title}</strong>${lines.map((line) => `<p>${escapeHtml(line)}</p>`).join('')}</div>`;
+  return column('Sada na naslovnici', definition.currentLines) + column('Nakon popravka', definition.lines)
+    + definition.problems.map((problem) => `<p class="lekta-repair-panel__title-page-problem">${escapeHtml(problem)}</p>`).join('');
+}
+
 export function renderTitlePageControls(li: HTMLElement, item: RepairableItem): void {
   const definition = item.titlePageForm;
   if (!definition) return;
@@ -832,6 +854,11 @@ export function renderTitlePageControls(li: HTMLElement, item: RepairableItem): 
   intro.textContent = 'Potvrdi podatke naslovnice. Lekta će zamijeniti samo kontroliranu prvu stranicu, bez spajanja DOCX predloška.';
   section.appendChild(intro);
   const values: Record<string, string> = Object.fromEntries(definition.fields.map((field) => [field.key, field.value]));
+  const comparison = document.createElement('div');
+  comparison.className = 'lekta-repair-panel__title-page-compare';
+  comparison.setAttribute('aria-live', 'polite');
+  const showComparison = () => { comparison.innerHTML = titlePageComparisonHtml(definition); };
+  showComparison();
   const form = document.createElement('div');
   form.className = 'lekta-repair-panel__title-page-fields';
   for (const field of definition.fields) {
@@ -844,12 +871,16 @@ export function renderTitlePageControls(li: HTMLElement, item: RepairableItem): 
     input.required = field.required === true;
     input.addEventListener('input', () => {
       values[field.key] = input.value;
+      field.value = input.value; // ponovno otvoren obrazac pokazuje ono sto ce se primijeniti
       item.params = definition.buildParams(values);
+      Object.assign(definition, definition.preview(values));
+      showComparison();
     });
     label.appendChild(input);
     form.appendChild(label);
   }
   section.appendChild(form);
+  section.appendChild(comparison);
   if (definition.warnings.length) {
     const warnings = document.createElement('div');
     warnings.className = 'lekta-repair-panel__title-page-warnings';
@@ -1695,10 +1726,18 @@ function renderHeadingNumberingPlan(li: HTMLElement, item: RepairableItem): void
  */
 export function renderConfirmation(box: HTMLElement, items: RepairableItem[], onConfirm: () => void): void {
   box.hidden = false;
+  // Isti korak imaju lokalni i serverski panel, pa nepotpuna naslovnica ne moze proci ni jednim.
+  const problems = items.flatMap((i) => i.titlePageForm?.problems ?? []);
+  if (problems.length) {
+    box.innerHTML = '<p><strong>Naslovnica još nije spremna za popravak:</strong></p>'
+      + problems.map((p) => `<p>${escapeHtml(p)}</p>`).join('') + '<p>Dopuni obrazac naslovnice ili ukloni tu stavku iz odabira.</p>';
+    return;
+  }
   const texts = items.map((i) => i.confirmationText || `Potvrdi popravak: ${i.label}`);
   box.innerHTML =
     '<p><strong>Potvrdi lokaciju prije popravka:</strong></p>' +
-    texts.map((t) => `<p>${escapeHtml(t)}</p>`).join('');
+    texts.map((t) => `<p>${escapeHtml(t)}</p>`).join('')
+    + items.map((i) => i.titlePageForm ? `<div class="lekta-repair-panel__title-page-compare">${titlePageComparisonHtml(i.titlePageForm)}</div>` : '').join('');
 
   const confirmBtn = document.createElement('button');
   confirmBtn.type = 'button';
@@ -1899,7 +1938,10 @@ async function renderRecheck(
     el.appendChild(note);
     return { unavailable: true, regressions: 0, outcome: null, verified: null };
   }
-  const box = buildBeforeAfter(before, after);
+  // Bez sluzbenih bodovanih pravila ocjena se ne prikazuje nigdje, pa ni kao "prije i poslije".
+  const box = imaSluzbenaPravila(ctx.opportunityContext?.profileId)
+    ? buildBeforeAfter(before, after)
+    : buildBeforeAfter({ ...before, score: null }, after);
   // Ustajalo TOC polje nije steta: Word ga regenerira pri otvaranju. Z36: ni predlozak zapisa koji je
   // umetnuo isti popravak; on postaje kratka stavka za popunu (splitTemplateFillRegressions).
   const split = splitTemplateFillRegressions(before.checks && after.checks

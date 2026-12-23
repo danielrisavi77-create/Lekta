@@ -45,7 +45,7 @@ describe('mutacije: popravak fusnota u stranom stilu', () => {
       'BodyText 12 pt pod 10 ili 11: velicina ocekivano 11, dobiveno 12',
       // FootnoteText se ipak patcha (prored), pa changelog nije prazan; BodyText odlomci ostaju 1,5 lijevo.
       'BodyText prored 1,5 lijevo pod 1,0 obostrano: prored ocekivano 1, dobiveno 1.5',
-      'BodyText prored 1,5 lijevo pod 1,0 obostrano: footnote.format nakon popravka warn (font Arial · 12 pt · prored 1.50 · poravnanje left)',
+      'BodyText prored 1,5 lijevo pod 1,0 obostrano: footnote.format nakon popravka warn (font Arial · 12 pt · prored 1,50 · poravnanje lijevo)',
     ]);
   }, 180_000);
 

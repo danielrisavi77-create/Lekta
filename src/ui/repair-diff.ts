@@ -23,6 +23,7 @@
  */
 
 import './repair-diff.css';
+import { releaseModal, trapModal } from './modal-utils.ts';
 import { renderFacsimile } from '../preview/render-facsimile.ts';
 import { attachFacsimileZoom, createZoomControls, type FacsimileZoom } from '../preview/facsimile-zoom.ts';
 import { buildDiffOps, type DiffOp, type WordToken } from './repair-diff-model.ts';
@@ -208,18 +209,43 @@ function buildList(ops: DiffOp[]): HTMLElement {
   return list;
 }
 
+/** Zatvarac otvorene usporedbe: ponovno otvaranje mora osloboditi fokus i pozadinu, ne samo maknuti cvor. */
+let zatvoriOtvorenu: (() => void) | null = null;
+
 export function openRepairDiff(opts: RepairDiffOptions): void {
-  document.getElementById('repairDiff')?.remove();
+  zatvoriOtvorenu?.();
 
   const backdrop = el('div', 'modal-backdrop');
   backdrop.id = 'repairDiff';
+  backdrop.setAttribute('role', 'dialog');
+  backdrop.setAttribute('aria-modal', 'true');
+  backdrop.setAttribute('aria-labelledby', 'repairDiffTitle');
   const modal = el('div', 'modal modal--diff');
 
   const head = el('div', 'modal-head');
-  head.appendChild(el('h3', undefined, 'Što je popravljeno'));
-  const close = el('button', 'btn btn-ghost btn-sm', 'Zatvori') as HTMLButtonElement;
+  const naslov = el('h3', undefined, 'Što je popravljeno');
+  naslov.id = 'repairDiffTitle';
+  head.appendChild(naslov);
+  // `modal-close` je i meta pocetnog fokusa (`trapModal`).
+  const close = el('button', 'btn btn-ghost btn-sm modal-close', 'Zatvori') as HTMLButtonElement;
   close.type = 'button';
-  close.onclick = () => backdrop.remove();
+  // Escape ide na `document`: WebKit gumb ne fokusira na klik, pa fokus zna ostati izvan modala.
+  const naEscape = (e: KeyboardEvent): void => { if (e.key === 'Escape') zatvori(); };
+  const zatvori = (): void => {
+    if (zatvoriOtvorenu !== zatvori) return;
+    zatvoriOtvorenu = null;
+    document.removeEventListener('keydown', naEscape);
+    releaseModal(backdrop);
+    backdrop.remove();
+  };
+  const otvori = (): void => {
+    backdrop.onclick = (e) => { if (e.target === backdrop) zatvori(); };
+    document.body.appendChild(backdrop);
+    document.addEventListener('keydown', naEscape);
+    zatvoriOtvorenu = zatvori;
+    trapModal(backdrop);
+  };
+  close.onclick = zatvori;
   head.appendChild(close);
   modal.appendChild(head);
 
@@ -255,8 +281,7 @@ export function openRepairDiff(opts: RepairDiffOptions): void {
     }
     modal.appendChild(body);
     backdrop.appendChild(modal);
-    backdrop.onclick = (e) => { if (e.target === backdrop) backdrop.remove(); };
-    document.body.appendChild(backdrop);
+    otvori();
     return;
   }
 
@@ -391,8 +416,7 @@ export function openRepairDiff(opts: RepairDiffOptions): void {
   modal.appendChild(body);
 
   backdrop.appendChild(modal);
-  backdrop.onclick = (e) => { if (e.target === backdrop) backdrop.remove(); };
-  document.body.appendChild(backdrop);
+  otvori();
 
   setMode(mode);
   if (mode === 'usporedba' && ops.length) requestAnimationFrame(() => jumpTo(ops[0]));

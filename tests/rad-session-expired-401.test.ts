@@ -40,6 +40,10 @@ async function mountWithResult(): Promise<typeof import('../src/ui/app')> {
   await vi.waitFor(() => expect(document.querySelector<HTMLButtonElement>('#analyzeBtn')!.disabled).toBe(false), { timeout: 60000 });
   const analyze = document.querySelector<HTMLButtonElement>('#analyzeBtn')!;
   analyze.click();
+  // Dokument nema naslovnicu, pa se fakulteti nude tek nakon odabira sveučilišta.
+  const institution = document.querySelector<HTMLSelectElement>('#institutionSelect')!;
+  institution.value = 'unizg';
+  institution.dispatchEvent(new Event('change', { bubbles: true }));
   const unit = document.querySelector<HTMLSelectElement>('#unitSelect')!;
   unit.value = 'fer';
   unit.dispatchEvent(new Event('change', { bubbles: true }));

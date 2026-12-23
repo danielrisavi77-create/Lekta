@@ -77,6 +77,10 @@ Deno.serve(requireTrustedClientIp(async (req: Request) => {
 
     const url = new URL(req.url);
     if (url.searchParams.get('v') !== '1') return json({ error: 'bad_version' }, 400);
+    // Verzija skupa za smoke objave (usporedjuje je s buildom): bez pravila, bez baze i bez slota.
+    if (url.searchParams.get('meta') === 'version') {
+      return json({ v: 1, datasetVersion: ARTIFACT.datasetVersion }, 200, { 'Cache-Control': 'no-store' });
+    }
     const profileId = url.searchParams.get('profileId') ?? '';
     if (!PROFILE_ID_RE.test(profileId)) return json({ error: 'bad_request' }, 400);
 

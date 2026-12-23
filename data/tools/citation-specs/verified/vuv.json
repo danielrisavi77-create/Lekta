@@ -127,7 +127,7 @@
     },
     {
       "type": "zavrsni",
-      "template": "{authors} ({year}). {title}, {institution}, neobjavljeni zavrsni rad[[, str. {pages}]].",
+      "template": "{authors} ({year}). {title}, {institution}, neobjavljeni završni rad[[, str. {pages}]].",
       "requiredFields": [
         "authors",
         "title",

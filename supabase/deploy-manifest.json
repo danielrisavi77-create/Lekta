@@ -74,6 +74,7 @@
       "requiredSecrets": [
         "ALLOWED_ORIGIN",
         "CHECKOUT_DAILY_CAP",
+        "REPAIR_FREE_MODE",
         "STRIPE_PUBLISHABLE_KEY",
         "STRIPE_SECRET_KEY",
         "SUPABASE_ANON_KEY",
@@ -154,6 +155,7 @@
         "ALLOWED_ORIGIN",
         "DAILY_CAP",
         "IP_HASH_SALT",
+        "REPAIR_FREE_MODE",
         "SUPABASE_SERVICE_ROLE_KEY",
         "SUPABASE_URL"
       ],
@@ -267,6 +269,7 @@
         "BONUS_OUTBOX_BATCH",
         "BONUS_OUTBOX_CRON_SECRET",
         "BONUS_OUTBOX_MAX_ATTEMPTS",
+        "REPAIR_FREE_MODE",
         "SUPABASE_SERVICE_ROLE_KEY",
         "SUPABASE_URL"
       ],
@@ -340,6 +343,7 @@
         "REPAIR_FREE_DAILY_CAP",
         "REPAIR_FREE_IP_DAILY_CAP",
         "REPAIR_FREE_MODE",
+        "REPAIR_FREE_TOTAL_DAILY_CAP",
         "REPAIR_LOCAL_DISABLED",
         "REPAIR_LOCAL_ENABLED",
         "REPAIR_MAX_CONCURRENT",
@@ -442,6 +446,7 @@
       "verifyJwt": false,
       "declaredInConfig": true,
       "requiredSecrets": [
+        "REPAIR_FREE_MODE",
         "STRIPE_ALLOW_TEST_MODE",
         "STRIPE_WEBHOOK_SECRET",
         "SUPABASE_SERVICE_ROLE_KEY",
@@ -467,7 +472,7 @@
       "reason": null
     }
   ],
-  "generatedAt": "2026-12-22T02:52:21.616Z",
-  "generatedFromCommit": "8f77c4736025d2703f366e2a3095ab5b60fc9b8c",
+  "generatedAt": "2026-12-22T08:47:34.651Z",
+  "generatedFromCommit": "13b0a0c22651b5533725148310416be7819aaf40",
   "generator": "npm run deploy-manifest"
 }

@@ -36,6 +36,18 @@
   "bibliography": {
     "sort": "alphabetical"
   },
+  "noAuthor": {
+    "text": "Anon.",
+    "types": [
+      "mrezni"
+    ],
+    "provenance": {
+      "kind": "worked-example",
+      "quoteRaw": "Anon. Stepinac, Alojzije, bl. U: Hrvatska enciklopedija. Leksikografski zavod Miroslav",
+      "sourcePage": "str. 7",
+      "note": "Primjer mrežnog izvora bez autora."
+    }
+  },
   "sourceTypes": [
     {
       "type": "knjiga",

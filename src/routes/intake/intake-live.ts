@@ -38,8 +38,12 @@ import { danaDoRoka, daniRijecju, pecatRoka, type RokStanje } from './deadline-s
 /** Stanja kontrolera (`data-intake-state`) u kojima ulaz stvarno cita dokument. */
 const STANJA_CITANJA = new Set(['checking', 'saving', 'ready']);
 
-/** Tekst pecata provjere za stanje kontrolera; tekstovi su doslovno iz predloska. */
+/**
+ * Tekst pecata provjere za stanje kontrolera; "Čeka provjeru" i "Čitam" su doslovno iz predloska.
+ * Odbijen dokument ne ceka provjeru, a "Nije učitano" vrijedi i kad ga je odbila pohrana.
+ */
 export function tekstPecataProvjere(stanje: string | undefined): string {
+  if (stanje === 'error') return 'Nije učitano';
   return stanje !== undefined && STANJA_CITANJA.has(stanje) ? 'Čitam' : 'Čeka provjeru';
 }
 

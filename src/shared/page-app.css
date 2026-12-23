@@ -1018,12 +1018,11 @@ input[type="checkbox"]:focus-visible{outline:2px solid var(--scan,var(--brand));
 .ks-vc-list button:hover{background:rgba(237,231,220,.08);color:#E4573D}
 .ks-vc-list button.on{color:#E4573D;font-weight:700}
 @media(max-width:640px){.ks-vc-volbar{display:none}.ks-vctrl{gap:4px;padding:22px 8px 9px}.ks-vc-btn[data-vc=back],.ks-vc-btn[data-vc=fwd]{display:none}.ks-vc-mbtn{min-width:0;padding:7px 5px}}
+/* Traka je na uskom zaslonu bila sira od prozora, pa je gumb za cijeli zaslon ispao iz njega. */
+@media(max-width:400px){.ks-vc-time{display:none}}
 @media(prefers-reduced-motion:reduce){.ks-vctrl{transition:none}}
-/* "kreni ovdje" spot na dropzoni nakon video CTA (papirni kontekst, pa tamnija crvena) */
-.dropzone.ks-spot{position:relative;border-color:var(--red-deep);animation:ksSpotPulse 1.1s var(--ease) 2}
-.dropzone.ks-spot::after{content:"kreni ovdje";position:absolute;top:-15px;right:16px;transform:rotate(3deg);font-family:var(--font-hand);font-size:24px;color:var(--red-deep);animation:ksVendIn .3s var(--ease) both;--emph-weight:400;--emph-style:italic}
 @media(max-width:520px){.ks-vstamp b{font-size:19px}.ks-vend-note{font-size:22px}.ks-vp-circle{width:60px;height:60px}.ks-vp-circle svg{width:24px;height:24px}.ks-vp-note{font-size:19px}.ks-video-end{gap:11px;padding:12px}.ks-vend-cta,.ks-vend-replay{padding:11px 14px;font-size:11.5px}}
-@media(prefers-reduced-motion:reduce){.ks-vstamp,.ks-vend-note,.ks-vend-actions,.dropzone.ks-spot,.dropzone.ks-spot::after{animation:none}.ks-vp-circle{transition:none}}
+@media(prefers-reduced-motion:reduce){.ks-vstamp,.ks-vend-note,.ks-vend-actions{animation:none}.ks-vp-circle{transition:none}}
 @media print{#video{display:none}}
 .ks-sec-head{display:flex;align-items:baseline;gap:20px;margin-bottom:44px;flex-wrap:wrap}
 .ks-sec-head h1,.ks-sec-head h2{font-family:var(--display-serif);font-weight:400;font-size:clamp(34px,4vw,54px);letter-spacing:-.02em;margin:0;color:var(--desk-ink);--emph-weight:400;--emph-style:italic}
@@ -1220,17 +1219,10 @@ a.ks-red-btn:hover{color:#F7F3E8}
 .issue{display:grid;grid-template-columns:44px 1fr auto auto;gap:14px;align-items:start}
 .issue h4{font-family:var(--display-serif);font-size:16.5px;font-weight:400;margin:0;letter-spacing:0;--emph-weight:400;--emph-style:italic}
 .issue p{font-family:var(--display-serif);font-size:14px;color:var(--paper-muted);line-height:1.6;margin:4px 0 0;--emph-weight:400;--emph-style:italic}
-.ks-resolve{white-space:nowrap;font:600 10px var(--sans);letter-spacing:.08em;text-transform:uppercase;border:1.5px solid var(--paper-line);color:var(--paper-muted);background:none;padding:7px 11px;align-self:center;cursor:pointer;border-radius:0}
-.ks-resolve:hover{border-color:var(--pass);color:var(--pass)}
-.issue.ks-done{opacity:.55}
-.issue.ks-done h4{text-decoration:line-through;text-decoration-color:var(--pass);text-decoration-thickness:2px}
-.issue.ks-done .issue-icon{color:var(--pass)}
-.issue.ks-done .ks-resolve{border-color:var(--pass);color:var(--pass)}
 .toast{display:flex;align-items:baseline;gap:10px;background:var(--paper);color:var(--paper-ink);border:0;border-radius:0;box-shadow:var(--paper-sh);font-family:var(--display-serif);font-size:14px;line-height:1.6;--emph-weight:400;--emph-style:italic}
 /* Status toasta nosi tocka, ne lijevi rub (Z3); markup ostaje goli tekst. */
 .toast::before{content:"";flex:none;width:7px;height:7px;border-radius:999px;background:var(--pass);translate:0 -1px}
-@media print{.ks-resolve{display:none}}
-@media(max-width:720px){.issue{grid-template-columns:35px 1fr}.issue .where{grid-column:2}.ks-resolve{grid-column:2;justify-self:start}}
+@media(max-width:720px){.issue{grid-template-columns:35px 1fr}.issue .where{grid-column:2}}
 @media(max-width:768px){.ks-video-note{right:0;top:-26px}}
 /* ===== LEK-MERGE: vrh = dokaz + upload (hero spojen u #analyzer) ===== */
 #analyzer{padding-top:16px}

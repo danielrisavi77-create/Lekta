@@ -83,6 +83,7 @@
  * ponovnom otvaranju ponovi kao i prije ovog popravka.
  */
 import { subscribeAnalyzerDocumentSettled } from './analyzer-document-events';
+import { confirmApplied } from './profile-origin';
 import { subscribeProfileConfirmed } from './profile-confirmed-events';
 
 /** Odluka studenta o napomeni za JEDAN rad: zadrzao je potvrdjeni ili prebacio na prepoznati. */
@@ -179,6 +180,7 @@ export function primijeniFakultetUlaza(
   doc: Document = document,
 ): boolean {
   postaviObrazac(ids);
+  confirmApplied(ids, doc); // razina s ulaza je potvrdjena, ne pretpostavljena
   return zakljucajFakultet(ids.unit, jedinicaUObrascu(doc), novoPamcenje);
 }
 

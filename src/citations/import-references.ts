@@ -10,13 +10,17 @@
  * Diferencijator: uvezenu referencu Lekta zatim renderira u TOCNOM stilu fakulteta
  * (formatForFaculty), sto Zotero/Mendeley ne znaju za hrvatska sveucilista.
  */
-import type { CitationInput, SourceType } from '../tools/citation';
+import { asInstitution, parseAuthors, type CitationInput, type SourceType } from '../tools/citation';
 
 export interface ImportedRef {
   fields: Partial<CitationInput>;
   type: SourceType;
   /** Format iz kojeg je izvučeno ('bibtex' | 'ris' | 'csl'), za dijagnostiku/UI. */
   source: 'bibtex' | 'ris' | 'csl';
+  /** Autori za koje iz zapisa nije jasno jesu li osoba ili ustanova; korisnik ih mora provjeriti. */
+  check: string[];
+  /** Popisi koje zapis sam oznacava skracenima ("and others"); citat bi inace izgledao potpun. */
+  incomplete?: Array<'autore' | 'urednike'>;
 }
 
 export type ImportFormat = 'bibtex' | 'ris' | 'csl' | 'auto';
@@ -133,12 +137,22 @@ export function decodeLatex(raw: string): string {
 // --- Autori: u ";"-odvojen oblik koji parseAuthors (citation.ts) ocekuje ------
 
 /** CSL/Crossref author objekt {family, given, literal} -> "Prezime, Ime" (ili doslovno za ustanovu). */
+/** Ustanova iz strukturiranog zapisa dobiva oznaku samo kad je parseAuthors sam ne bi prepoznao. */
+function institution(name: string): string {
+  const clean = name.replace(/[{}]/g, '').replace(/\s+/g, ' ').trim();
+  const parsed = parseAuthors(clean);
+  return parsed.length === 1 && parsed[0].last === clean ? clean : asInstitution(clean);
+}
+
+/** Urednik se ispisuje doslovno, pa oznaka ustanove ondje nema sto raditi. */
+const plain = (names: string) => names.replace(/[{}]/g, '');
+
 function cslNames(list: unknown): string {
   if (!Array.isArray(list)) return '';
   return list
     .map((a: any) => {
       const literal = String(a?.literal || '').trim();
-      if (literal) return literal;
+      if (literal) return institution(literal);
       const family = String(a?.family || '').trim();
       const given = String(a?.given || '').trim();
       if (!family && !given) return '';
@@ -171,7 +185,7 @@ function mapCsl(item: any): ImportedRef {
   const authors = cslNames(item?.author);
   if (authors) fields.authors = authors;
   const editor = cslNames(item?.editor);
-  if (editor) fields.editor = editor;
+  if (editor) fields.editor = plain(editor);
   const set = (k: Exclude<keyof CitationInput, 'type'>, v: unknown) => {
     const s = (Array.isArray(v) ? v[0] : v);
     const str = s == null ? '' : String(s).trim();
@@ -198,7 +212,7 @@ function mapCsl(item: any): ImportedRef {
       .map((part) => (/^\d+$/.test(part) ? String(Number(part)) : part));
     if (parts.length) fields.accessed = parts.reverse().join('. ') + '.';
   }
-  return { fields, type, source: 'csl' };
+  return { fields, type, source: 'csl', check: [] };
 }
 
 function parseCsl(text: string): ImportedRef[] {
@@ -221,7 +235,68 @@ function readBraced(s: string, open: number): [string, number] {
   return [s.slice(open + 1), s.length];
 }
 
-function parseBibtexFields(body: string): Record<string, string> {
+// Rijeci po kojima se strani naziv tijela razlikuje od osobe; koristi ih samo uvoz, ne analiza.
+const FOREIGN_BODY = /\b(?:organi[sz]ation|agency|institute|university|council|commission|committee|association|department|ministry|office|bank|foundation|society|cent(?:re|er)|group|union|nations|forum|authority|executive|federation|network|programme|board|service|court|parliament)\b/i;
+
+// Domace tijelo koje zajednicki popis ustanova nema: "Hrvatska narodna banka", "Matica hrvatska".
+// Trazi se i rijec malim slovom, jer su Matica i Banka i prezimena.
+const isLocalBody = (name: string) => /(?:^|\s)(?:banka|matica)(?=\s|$)/i.test(name) && /\s\p{Ll}{4}/u.test(name);
+const PARTICLE = String.raw`(?:(?:van|von|der|den|de|di|da|do|dos|das|du|del|della|la|le|el|al|ten|ter|zu|zum|bin|ibn)\s+|d['’])`;
+const WORD = String.raw`\p{Lu}[\p{L}'’-]*`;
+// Cestice bez rijeci iza sebe smiju stajati samo na kraju: inace se "de B" cita na dva nacina, eksponencijalno.
+const LAST_FIRST = new RegExp(String.raw`^${PARTICLE}*${WORD}(?:\s+${PARTICLE}*${WORD})*,\s*\p{Lu}[\p{L}.'’-]*(?:\s+${PARTICLE}*\p{Lu}[\p{L}.'’-]*)*(?:\s+(?:van|von|de|da|di|der|den))*$`, 'u');
+const FIRST_LAST = new RegExp(String.raw`^(?:${WORD}\.?\s+)+${PARTICLE}*${WORD}$`, 'u');
+const LAST_INITIALS = new RegExp(String.raw`^(${PARTICLE}*${WORD}(?:\s+${PARTICLE}*${WORD})*)\s+((?:\p{Lu}\.?[\s-]?){1,3})$`, 'u');
+
+/** Ime bez zareza u RIS-u: oblik je dvosmislen, pa se rasporedi razumno i uvijek prijavi. */
+function looseName(raw: string, check: string[]): string {
+  const name = raw.replace(/\s+/g, ' ').trim();
+  if (!name || /,/.test(name) || !/\s/.test(name) || institution(name) === name) return name;
+  if (isLocalBody(name)) return asInstitution(name);
+  check.push(name);
+  if (FOREIGN_BODY.test(name)) return asInstitution(name);
+  const short = name.match(LAST_INITIALS); // "Horvat I", "Horvat I. A.", "van der Berg J"
+  return short ? `${short[1]}, ${[...short[2].replace(/[^\p{Lu}]/gu, '')].map((c) => `${c}.`).join(' ')}` : name;
+}
+
+/** Sadrzaj dvostrukih zagrada: ustanova, osim kad je ocito popis osoba ("Horvat, Ivan and Anić, Ana"). */
+function bracedNames(raw: string, check: string[], onOthers: () => void): string {
+  const full = raw.replace(/\s+/g, ' ').trim();
+  const name = full.replace(/\s+and\s+others$/i, ''); // "and others" je "i dr."
+  if (name !== full) onOthers();
+  if (FOREIGN_BODY.test(name)) return institution(name);
+  const people = name.split(/\s+and\s+/i);
+  const inverted = people.filter((p) => LAST_FIRST.test(p)).length;
+  if (inverted < people.length && !people.every((p) => LAST_FIRST.test(p) || FIRST_LAST.test(p))) return institution(name);
+  // Samo cisti popis "Prezime, Ime and Prezime, Ime" je siguran; sve ostalo korisnik mora vidjeti.
+  if (people.length === 1 || inverted < people.length) {
+    if (people.length === 1 && !inverted) return institution(name);
+    check.push(name);
+  }
+  return inverted ? people.join('; ') : institution(name);
+}
+
+/** BibTeX imena: " and " dijeli samo izvan zagrada, a "{Naziv}" u cjelini je ustanova. Radi nad
+ *  sirovom vrijednosti jer decodeLatex skida zagrade zajedno s tom oznakom. */
+function bibtexNames(raw: string, check: string[], onOthers: () => void): string {
+  const names: string[] = [];
+  let depth = 0;
+  let from = 0;
+  for (let i = 0; i <= raw.length; i++) {
+    if (raw[i] === '{') depth++;
+    else if (raw[i] === '}') depth--;
+    const sep = depth === 0 ? raw.slice(i).match(/^\s+and\s+/i) : null;
+    if (i < raw.length && !sep) continue;
+    names.push(raw.slice(from, i).trim());
+    if (sep) { from = i + sep[0].length; i = from - 1; }
+  }
+  return joinNames(names.map((name) => {
+    if (/^\{?others\}?$/i.test(name)) { onOthers(); return ''; }
+    return name.startsWith('{') && readBraced(name, 0)[1] === name.length ? bracedNames(decodeLatex(name), check, onOthers) : decodeLatex(name);
+  }));
+}
+
+function parseBibtexFields(body: string, check: string[], incomplete: Set<'autore' | 'urednike'>): Record<string, string> {
   const out: Record<string, string> = {};
   let i = 0;
   const n = body.length;
@@ -245,7 +320,7 @@ function parseBibtexFields(body: string): Record<string, string> {
       value = (m ? m[0] : '').trim();
       j += (m ? m[0].length : 0);
     }
-    if (name) out[name] = decodeLatex(value);
+    if (name) out[name] = name === 'author' || name === 'editor' ? bibtexNames(value, name === 'author' ? check : [], () => incomplete.add(name === 'author' ? 'autore' : 'urednike')) : decodeLatex(value);
     // Preskoci do iza sljedeceg zareza.
     const comma = body.indexOf(',', j);
     i = comma < 0 ? n : comma + 1;
@@ -253,11 +328,12 @@ function parseBibtexFields(body: string): Record<string, string> {
   return out;
 }
 
-function mapBibtex(entryType: string, f: Record<string, string>): ImportedRef {
+function mapBibtex(entryType: string, f: Record<string, string>, check: string[]): ImportedRef {
   const type = BIBTEX_TYPE[entryType] || 'knjiga';
   const fields: Partial<CitationInput> = {};
-  if (f.author) fields.authors = joinNames(f.author.split(/\s+and\s+/i));
-  if (f.editor) fields.editor = joinNames(f.editor.split(/\s+and\s+/i));
+  if (f.author) fields.authors = f.author;
+  if (f.editor) fields.editor = plain(f.editor);
+  if (entryType === 'phdthesis') fields.workKind = 'doktorska disertacija';
   if (f.title) fields.title = f.title;
   // Casopis vs zbornik/knjiga po tipu izvora.
   const container = f.journal || f.journaltitle || f.booktitle || f.series;
@@ -273,7 +349,7 @@ function mapBibtex(entryType: string, f: Record<string, string>): ImportedRef {
   if (f.url) fields.url = f.url;
   if (f.school || f.institution) fields.institution = f.school || f.institution;
   if (f.urldate) fields.accessed = f.urldate;
-  return { fields, type, source: 'bibtex' };
+  return { fields, type, source: 'bibtex', check };
 }
 
 function parseBibtex(text: string): ImportedRef[] {
@@ -287,8 +363,10 @@ function parseBibtex(text: string): ImportedRef[] {
     // Prvi zarez odvaja citekey od polja; bez zareza (nevaljan unos) preskoci.
     const firstComma = body.indexOf(',');
     if (firstComma < 0) continue;
-    const f = parseBibtexFields(body.slice(firstComma + 1));
-    const ref = mapBibtex(entryType, f);
+    const check: string[] = [];
+    const incomplete = new Set<'autore' | 'urednike'>();
+    const ref = mapBibtex(entryType, parseBibtexFields(body.slice(firstComma + 1), check, incomplete), check);
+    if (incomplete.size) ref.incomplete = [...incomplete];
     if (Object.keys(ref.fields).length > 0) out.push(ref);
     re.lastIndex = re.lastIndex - 1 + body.length + 2; // preskoci preko procitanog tijela
   }
@@ -302,7 +380,8 @@ function mapRis(tags: Record<string, string[]>): ImportedRef {
   const type = RIS_TYPE[(first('TY') || '').toUpperCase()] || 'knjiga';
   const fields: Partial<CitationInput> = {};
   const authors = [...(tags.AU || []), ...(tags.A1 || [])];
-  if (authors.length) fields.authors = joinNames(authors);
+  const check: string[] = [];
+  if (authors.length) fields.authors = joinNames(authors.map((a) => looseName(a, check)));
   const editors = [...(tags.ED || []), ...(tags.A2 || [])];
   if (editors.length) fields.editor = joinNames(editors);
   const title = first('TI') || first('T1') || first('BT');
@@ -321,7 +400,7 @@ function mapRis(tags: Record<string, string[]>): ImportedRef {
   if (first('DO')) fields.doi = first('DO').replace(/^https?:\/\/(dx\.)?doi\.org\//i, '');
   const url = first('UR') || first('L1') || first('L2');
   if (url) fields.url = url;
-  return { fields, type, source: 'ris' };
+  return { fields, type, source: 'ris', check };
 }
 
 function parseRis(text: string): ImportedRef[] {

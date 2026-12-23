@@ -1,12 +1,15 @@
 import {
   initAnalyzerApp, loadAnalyzerDocument, trackWorkspaceEvent, applyConfirmedProfileSelection, applyFacultyIds,
-  subscribeAnalyzerDocumentAccepted, subscribeAnalyzerDocumentSettled,
+  subscribeAnalyzerDocumentAccepted, subscribeAnalyzerDocumentSettled, workspaceViews,
   toast, setAuthStatus, maybeRedeemReferral, afterAuthChange,
 } from '../../ui/app';
 import { browserGoogleSignInDeps, mountGoogleSignIn } from './google-sign-in';
 import { loadProductionConfig } from '../../config/production-config';
 import { subscribeAnalyzerResultReady, subscribeRepairPanelReady } from '../../ui/analyzer-document-events';
 import { subscribeProfileConfirmed } from '../../ui/profile-confirmed-events';
+import { createViewHistory, type ViewLevel } from './view-history';
+import { subscribeViewRendered } from '../../ui/wizard-view';
+import { phaseFor } from '../../ui/wizard-machine';
 import { createRevisions } from './revisions';
 import { createConfirmedProfile } from './confirmed-profile';
 import { readSelectionIds } from '../../ui/profile-selection-ids';
@@ -129,6 +132,11 @@ async function start(): Promise<void> {
     }));
   }
 
+  // Poslije prijave Googleom: njezin sinkroni dio cisti adresu, a povijest pamti konacnu.
+  const RAZINA: Record<ReturnType<typeof phaseFor>, ViewLevel> = { dokument: 0, provjera: 1, popravak: 2 };
+  const povijest = createViewHistory(window, workspaceViews);
+  subscribeViewRendered((stanje) => povijest.viewChanged(stanje === 'analiza' ? null : RAZINA[phaseFor(stanje)]));
+
   const storage = detectStorage();
   let sessionId: string | null = null;
   // C7: JEDAN indikator stanja zapisa za SVA cetiri proizvodjaca ishoda (dokument, revizije, profil,
@@ -242,9 +250,9 @@ async function start(): Promise<void> {
         : { kind: 'outcome', outcome: out.kind === 'persisted' ? { kind: 'written', revision: 0, at: Date.now() } : { kind: 'failed', reason: 'persist' } });
       if (out.kind !== 'persisted') { showStatus(out.notice); return; }
       sessionId = out.sessionId;
-      // `replaceState`, ne `pushState`: zapis sesije nije korisnikova navigacija, pa ne smije
+      // Zamjena adrese, ne novi korak: zapis sesije nije korisnikova navigacija, pa ne smije
       // dodati korak u povijest kroz koji se "natrag" vraca na praznu radnu povrsinu.
-      history.replaceState(history.state, '', location.pathname + location.search + out.fragment);
+      povijest.replaceUrl(location.pathname + location.search + out.fragment);
       showStatus(null);
       // Potvrda koja je stigla dok sesija jos nije imala adresu sada dobiva kamo ici.
       void profil.flush();

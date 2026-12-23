@@ -22,8 +22,9 @@ import { obradiIgnoreKlik, radnjaZaKlik } from '../results/desk-mount';
 import type { DeskItem } from '../results/desk-model';
 import type { ResultsCockpitAction } from '../results/results-cockpit';
 import type { VisualFindingModel } from '../results/visual-result-model';
+import { razinaNalaza } from '../results/finding-level';
 import {
-  filtriraj, izgledNakon, izgledSada, jezicakNalaza, jezicci, ladica, natpisMjesta, opsegMjerenja, oznakaTrake, pocetniOdabir,
+  bezZanemarenih, filtriraj, izgledNakon, izgledSada, jezicakNalaza, jezicci, ladica, natpisMjesta, opsegMjerenja, oznakaTrake, pocetniOdabir,
   polozaj, prebaci, prsten, rokTekst, stranicaNalaza, stranicaZaNalaz, trakaStranica, ulogaNalaza, uPlanu, vidljiviZahvati,
   zahvatiPlana, type IzgledStranice, type Jezicak, type LivePreview, type LiveStavka, type TrakaStranica, type ZahvatPlana,
 } from './result-live-model';
@@ -42,6 +43,8 @@ export interface LiveStanje {
 interface LiveOptions {
   readonly items: readonly DeskItem<VisualFindingModel>[];
   readonly planItems: readonly LiveStavka[];
+  /** `ruleId`-evi zahvata cije je nalaze korisnik zanemario; plan ih ne broji i ne salje. */
+  readonly zanemareni?: ReadonlySet<string>;
   readonly repairAvailable: boolean;
   readonly authoritative: boolean;
   readonly score: number | null;
@@ -66,14 +69,6 @@ export interface LiveHandle {
 const SIROKO = '(min-width: 900px)';
 const ZUM = 1.8;
 const STRANICA_CM = 21;
-
-/** Natpisi ozbiljnosti, doslovno iz predloska (`RL_SEV`). */
-function ozbiljnost(f: VisualFindingModel, autoritativno: boolean): { tekst: string; ton: 'blok' | 'dorada' | 'provjera' } {
-  // Bez verificiranog pravila nalaz ne smije tvrditi da blokira predaju (isto pravilo kao sazetak).
-  if (f.severity === 'error' && autoritativno) return { tekst: 'Blokira predaju', ton: 'blok' };
-  if (f.severity === 'warning' || f.severity === 'error') return { tekst: 'Treba doraditi', ton: 'dorada' };
-  return { tekst: 'Provjeri sam', ton: 'provjera' };
-}
 
 /** Ime pisma iz dokumenta ili parametara popravka; sve sto nije cisto ime pada na pismo rada. */
 function pismo(ime: string | null): string {
@@ -114,7 +109,9 @@ function postavi(mount: HTMLElement, host: HTMLElement, o: LiveOptions, ciscenja
   const preview = (typeof o.preview === 'object' && o.preview !== null ? o.preview : null) as LivePreview | null;
   const items = o.items;
   const nalazi = items.map((it) => it.finding);
-  const zahvati: ZahvatPlana[] = zahvatiPlana(o.planItems, o.repairAvailable);
+  const zanemareni = o.zanemareni ?? new Set<string>();
+  const sviZahvati: ZahvatPlana[] = zahvatiPlana(o.planItems, o.repairAvailable);
+  const zahvati = sviZahvati.filter((z) => !zanemareni.has(z.ruleId));
   const uloge = nalazi.map((f) => ulogaNalaza(f, zahvati));
   const traka: TrakaStranica = trakaStranica(preview, o.storedPages, items);
   const opseg = opsegMjerenja(o.checks);
@@ -125,7 +122,9 @@ function postavi(mount: HTMLElement, host: HTMLElement, o: LiveOptions, ciscenja
   const prije = o.stanje && o.stanje.kljuc === o.kljuc ? o.stanje : null;
   let cat: Jezicak = prije?.cat ?? 'all';
   let selId: string | null = prije?.selId ?? null;
-  let odabir = new Set<string>(prije?.odabir ?? pocetniOdabir(zahvati));
+  // Odabir pamti i zanemarene (da se ponistavanjem vrate); sve sto izlazi ide kroz `uPopravak`.
+  let odabir = new Set<string>(prije?.odabir ?? pocetniOdabir(sviZahvati));
+  const uPopravak = (): Set<string> => bezZanemarenih(odabir, zanemareni);
   let dirty = prije?.odabir != null;
   let mode: 'now' | 'after' = prije?.mode === 'after' && vidljivi.length ? 'after' : 'now';
   const odigrano = prije?.odigrano === true;
@@ -236,7 +235,7 @@ function postavi(mount: HTMLElement, host: HTMLElement, o: LiveOptions, ciscenja
     const f = nalazi[i];
     const lista = filtriraj(nalazi, cat);
     const pol = polozaj(lista, i);
-    const oz = ozbiljnost(f, o.authoritative);
+    const oz = razinaNalaza(f.severity, o.authoritative);
     const jez = jezicakNalaza(f.category) ?? 'Provjera';
     // MJERE NEOVISNO JEDNA O DRUGOJ (Codex R3): izmjereno bez ocekivanog se ne skriva. Precrtano je
     // samo kad postoji ocekivano s kojim se ne slaze. "Pravilnik" samo uz verificiran citat pravila;
@@ -260,7 +259,7 @@ function postavi(mount: HTMLElement, host: HTMLElement, o: LiveOptions, ciscenja
       + `<span class="rl-card__pos">Nalaz <span data-desk-count>${pol.oznaka}</span></span>`
       + `<span class="rl-card__nav">${gumb(pol.prethodni, 'prev', '←', 'Prethodni nalaz')}${gumb(pol.sljedeci, 'next', '→', 'Sljedeći nalaz')}</span>`
       + '</div>'
-      + `<p class="rl-card__eyebrow" data-ton="${oz.ton}"><span class="rl-dot" aria-hidden="true"></span>${oz.tekst} · ${esc(jez)}</p>`
+      + `<p class="rl-card__eyebrow" data-ton="${oz.ton}"><span class="rl-dot" aria-hidden="true"></span>${oz.natpis} · ${esc(jez)}</p>`
       + `<h3 class="rl-card__title" tabindex="-1">${esc(f.title)}</h3>`
       + mjera
       + (f.explanation ? `<p class="rl-card__why">${esc(f.explanation)}</p>` : '')
@@ -396,7 +395,7 @@ function postavi(mount: HTMLElement, host: HTMLElement, o: LiveOptions, ciscenja
     const nak = q<HTMLElement>('[data-rl-text="after"]');
     const page = q<HTMLElement>('[data-rl-page]');
     if (sad) varijableSloja(sad, sada);
-    const poslije = izgledNakon(sada, o.planItems, odabir);
+    const poslije = izgledNakon(sada, o.planItems, uPopravak());
     if (nak) varijableSloja(nak, poslije);
     page?.toggleAttribute('data-rl-broj', poslije.brojStranice);
     const v = preview?.page && typeof preview.page.size === 'object' && preview.page.size !== null
@@ -420,7 +419,7 @@ function postavi(mount: HTMLElement, host: HTMLElement, o: LiveOptions, ciscenja
   let ladicaEl: HTMLElement | null = null;
   const crtajLadicu = (): void => {
     if (!ladicaEl) return;
-    const l = ladica(odabir, zahvati, o.score, o.ceiling);
+    const l = ladica(uPopravak(), zahvati, o.score, o.ceiling);
     const n = ladicaEl.querySelector<HTMLElement>('[data-rl-tray-n]');
     const r = ladicaEl.querySelector<HTMLElement>('[data-rl-tray-r]');
     const go = ladicaEl.querySelector<HTMLButtonElement>('[data-rl-plan-go]');
@@ -666,7 +665,7 @@ function postavi(mount: HTMLElement, host: HTMLElement, o: LiveOptions, ciscenja
     const go = (e.target as HTMLElement | null)?.closest?.<HTMLElement>('[data-rl-plan-go]');
     if (!go) return;
     // Ladica uvijek salje SVOJ plan: broj koji pise u ladici je odabir koji ide u popravak.
-    o.onAction?.({ kind: 'repair-safe', ruleIds: [...odabir] }, go);
+    o.onAction?.({ kind: 'repair-safe', ruleIds: [...uPopravak()] }, go);
   };
   ladicaEl?.addEventListener('click', naLadicu);
 
@@ -682,7 +681,7 @@ function postavi(mount: HTMLElement, host: HTMLElement, o: LiveOptions, ciscenja
 
   return {
     stanje: () => ({ kljuc: o.kljuc, selId: nalazi[indeksOdabranog()]?.id ?? null, cat, odabir: dirty ? [...odabir] : null, mode, odigrano: true }),
-    odabir: () => (dirty ? [...odabir] : null),
+    odabir: () => (dirty ? [...uPopravak()] : null),
     dispose() {
       odbacen = true;
       ciscenja.forEach((c) => c());
