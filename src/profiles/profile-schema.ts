@@ -599,8 +599,6 @@ export interface SocialMethod {
 /** CHECK_ITEMS zapis (data/checks/check-items.json): [ikona, naslov, opis]. */
 export type CheckItem = [string, string, string];
 
-/** FPZG_SUBMISSION_CALENDAR (data/submission/fpzg-calendar.json). Cita se dinamicki. */
-export type SubmissionCalendar = Record<string, unknown>;
 
 /** Skupna pravila po obitelji studija (BASE_PROFILES) i FPZG_PARTIAL. */
 export type BaseProfiles = Record<string, Record<string, unknown>>;

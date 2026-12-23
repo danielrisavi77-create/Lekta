@@ -50,8 +50,8 @@ describe('DAN-1612: nasljeđivanje proreda i poravnanja u analizi DOCX-a', () =>
     'ffos-jezikoslovlje-doktorski', 'fpzg-specijalisticki-odnosi-s-javnoscu',
   ])('%s zadržava postavke roditelja kad dijete mijenja samo razmak nakon odlomka', async (id) => {
     const { line, align } = await measure({ id, child: after });
-    expect(line).toMatchObject({ status: 'pass', earned: 6, max: 6, detail: '1.50' });
-    expect(align).toMatchObject({ status: 'pass', earned: 4, max: 4, detail: 'both' });
+    expect(line).toMatchObject({ status: 'pass', earned: 6, max: 6, detail: '1,50' });
+    expect(align).toMatchObject({ status: 'pass', earned: 4, max: 4, detail: 'obostrano' });
   });
 
   it.each(['exact', 'atLeast'])('izravni %s ne smije preuzeti omjer iz stila', async (rule) => {
@@ -68,8 +68,8 @@ describe('DAN-1612: nasljeđivanje proreda i poravnanja u analizi DOCX-a', () =>
 
   it('izravni omjer i poravnanje imaju prednost pred naslijeđenima', async () => {
     const { line, align } = await measure({ child: spacing(480, 'exact') + both, direct: spacing(240) + left });
-    expect(line).toMatchObject({ status: 'fail', earned: 1, max: 6, detail: '1.00' });
-    expect(align).toMatchObject({ status: 'warn', earned: 2, max: 4, detail: 'left' });
+    expect(line).toMatchObject({ status: 'fail', earned: 1, max: 6, detail: '1,00' });
+    expect(align).toMatchObject({ status: 'warn', earned: 2, max: 4, detail: 'lijevo' });
   });
 
   it('prored iz docDefaults ostaje kad stil samo poravnava', async () => {

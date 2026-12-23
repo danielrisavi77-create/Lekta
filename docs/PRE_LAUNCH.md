@@ -29,7 +29,8 @@ Pošalji probni OTP na beta testni račun i potvrdi isporuku i uspješnu prijavu
       (`STRIPE_ALLOW_TEST_MODE` samo za smoke test; `STRIPE_ACCOUNT_ID` se ne postavlja, Connect se ne koristi).
 - [ ] Stripe webhook na `.../functions/v1/webhook-mor` (`payment_intent.succeeded`, `charge.refunded`).
 - [ ] Redeploy `create-checkout` (deployana verzija je starija od WS-5 `tier_mismatch` enforcementa).
-- [ ] Maknuti Edge tajnu `REPAIR_FREE_MODE` i postaviti `checkoutEndpoint` u `DEFAULT_PRODUCTION_CONFIG`.
+- [ ] Maknuti Edge tajnu `REPAIR_FREE_MODE` i postaviti `checkoutEndpoint` u `DEFAULT_PRODUCTION_CONFIG`, redom iz
+      `docs/GO_LIVE_NAPLATA.md` §6a; `node scripts/check-billing-mode.mjs` mora proći prije objave.
 - [ ] Uskladiti pravni tekst: rečenice "Tijekom besplatne bete popravak se ne naplaćuje" moraju otpasti.
 
 ## C. Pravni subjekt

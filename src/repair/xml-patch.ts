@@ -21,10 +21,11 @@
 // pa je rizik realno ogranicen na rucno/adversarijalno sastavljen docx, ne na prave studentske
 // radove. Puno rjesenje (kontekst navodnika kroz cijelu datoteku) je izvan opsega Faze 2.
 
-import { HEADING_STYLE_NAME_RE } from './heading-case.ts';
-import { inheritedHeadingAlignments } from './fixed-box-guard.ts';
+import { HEADING_STYLE_NAME_RE, headingStyleLevels, paragraphHeadingLevel } from './heading-case.ts';
+import { isFrontMatterHeading } from '../audits/metrics.ts';
+import { inheritedHeadingAlignments, styleAlignmentResolver, styleFrontResolver } from './fixed-box-guard.ts';
 import { elementTokens } from './ooxml-child-order.ts';
-import { TITLE_PAGE_MAX_PARAGRAPHS } from '../shared/cover-section.ts';
+import { coverParagraphIndices, TITLE_PAGE_MAX_PARAGRAPHS, type FrontParagraph } from '../shared/cover-section.ts';
 import { resolveTarget } from './target-constraint.ts';
 import { balancedRanges, readRunProperty } from './run-level.ts';
 import { displayedLatinFont, footnoteRunPattern } from './footnote-run.ts';
@@ -1190,7 +1191,7 @@ function removeDirectParagraphProperties(paragraphXml: string, clearAlignment?: 
   );
 }
 
-function decodeXmlText(value: string): string {
+export function decodeXmlText(value: string): string {
   return value
     .replace(/&lt;/g, '<')
     .replace(/&gt;/g, '>')
@@ -1518,6 +1519,139 @@ export function patchHeadingFormat(stylesXml: string, level: number, spec: Headi
   for (const k of Object.keys(after)) foundAttrs[k] = true;
   if (!changed) return { ...NO_OP, xml: stylesXml, found: foundAttrs };
   return { xml: stylesXml.slice(0, found.start) + block + stylesXml.slice(found.end), applied: true, before, after, found: foundAttrs };
+}
+
+/** Djelotvorno poravnanje stila koji `patchHeadingFormat` mijenja za razinu; `null` kad nije zapisano, `undefined` bez stila. */
+export function headingStyleAlignment(stylesXml: string, level: number): string | null | undefined {
+  const found = findStyleByIdOrName(stylesXml, `Heading${level}`, new RegExp(`^\\s*(?:heading|naslov)\\s*${level}\\s*$`, 'i'));
+  const id = found?.block.match(/w:styleId="([^"]*)"/)?.[1];
+  return id === undefined ? undefined : styleAlignmentResolver(stylesXml)(id);
+}
+
+interface HeadingScan { start: number; end: number; index: number; text: string; headingLevel: number | null; front: Omit<FrontParagraph, 'index' | 'text'>; bidi: boolean; inTextBox: boolean; ownAlignment: boolean }
+
+const isOff = (tag: string) => /w:val="(?:0|false|off)"/.test(tag);
+
+/** Pocinje li odlomak stranicu ili je zavrsava prijelomom u tekstu; ista podjela kao `pageEdges` u analizi. */
+function breakEdges(xml: string): { pageStart: boolean; pageEnd: boolean } {
+  let seen = false;
+  const breaks: boolean[] = [];
+  for (const m of xml.matchAll(/<w:t(?:\s[^>]*)?>([^<]*)<\/w:t>|<w:br\b[^>]*w:type="page"|<w:lastRenderedPageBreak\b/g)) {
+    if (m[1] === undefined) breaks.push(seen);
+    else if (m[1].trim()) seen = true;
+  }
+  return { pageStart: seen && breaks.includes(false), pageEnd: seen ? breaks.includes(true) : breaks.length > 0 };
+}
+
+/** Odlomci istim redom i indeksom kao u analizi (`bodyParagraphs`, bez potisnute `mc:Fallback` grane). */
+function scanHeadingParagraphs(documentXml: string, stylesXml: string): HeadingScan[] {
+  const styleLevels = headingStyleLevels(stylesXml);
+  const styleFlags = styleFrontResolver(stylesXml);
+  const styleAlignment = styleAlignmentResolver(stylesXml);
+  const fallbacks = documentXml.includes('<mc:Choice') ? balancedRanges(documentXml, 'mc:Fallback') : [];
+  const textBoxes = balancedRanges(documentXml, 'w:txbxContent');
+  const inside = (list: ReadonlyArray<readonly [number, number]>, at: number) => list.some(([open, close]) => at > open && at < close);
+  // Vrstu prijeloma na kraju odjeljka odredjuje SLJEDECI `w:sectPr`.
+  const sections = [...maskAll(documentXml, ['w:sectPrChange']).matchAll(/<w:sectPr\b[^>]*?(?:\/>|>[\s\S]*?<\/w:sectPr>)/g)]
+    .map((m) => ({ at: m.index, samePage: /<w:type\b[^>]*w:val="(?:continuous|nextColumn)"/.test(m[0]) }));
+  return paragraphRanges(documentXml).filter((range) => !inside(fallbacks, range.start)).map((range, i) => {
+    const xml = documentXml.slice(range.start, range.end);
+    const own = maskAll(withoutTextBoxes(xml).block, ['w:pPrChange']);
+    const tag = (name: string) => own.match(new RegExp(`<${name}\\b[^>]*>`))?.[0];
+    const styleId = tag('w:pStyle')?.match(/w:val="([^"]*)"/)?.[1] ?? null;
+    const flags = styleFlags(styleId);
+    const bidi = tag('w:bidi');
+    const breakBefore = tag('w:pageBreakBefore');
+    const outline = tag('w:outlineLvl')?.match(/w:val="([0-8])"/)?.[1];
+    const numId = own.match(/<w:numPr\b[^>]*>(?:(?!<\/w:numPr>)[\s\S])*?<w:numId\b[^>]*w:val="([^"]+)"/)?.[1];
+    const section = /<w:sectPr\b/.test(own) ? sections.findIndex((x) => x.at > range.start && x.at < range.end) : -1;
+    const edges = breakEdges(xml);
+    return {
+      ...range,
+      index: i + 1,
+      text: [...own.matchAll(/<w:t(?:\s[^>]*)?>([^<]*)<\/w:t>|<w:(?:tab|br|cr)\b/g)].map((m) => (m[1] === undefined ? ' ' : decodeXmlText(m[1]))).join('').trim(),
+      // Popravak dira samo pouzdano prepoznate naslove; granica cita razinu siroko, kao analiza.
+      headingLevel: paragraphHeadingLevel(own, styleLevels),
+      front: {
+        headingLevel: flags.level ?? (outline === undefined ? null : Number(outline) + 1),
+        pageStart: edges.pageStart || (breakBefore ? !isOff(breakBefore) : flags.pageBreakBefore === true),
+        pageEnd: edges.pageEnd || (section >= 0 && !sections[section + 1]?.samePage),
+        numbered: numId !== undefined ? numId !== '0' : flags.numbered === true,
+        align: tag('w:jc')?.match(/w:val="([^"]*)"/)?.[1] ?? styleAlignment(styleId),
+      },
+      bidi: !!bidi && !isOff(bidi),
+      inTextBox: inside(textBoxes, range.start),
+      ownAlignment: !!tag('w:jc'),
+    };
+  });
+}
+
+/** Granica naslovnice nad XML zapisom; izvoz sluzi i testu istovjetnosti s analizom. */
+export function coverIndicesOfXml(documentXml: string, stylesXml: string): Set<number> {
+  return coverOf(scanHeadingParagraphs(documentXml, stylesXml));
+}
+const coverOf = (paragraphs: readonly HeadingScan[]): Set<number> =>
+  coverParagraphIndices(paragraphs.map((p) => ({ index: p.index, text: p.text, ...p.front })));
+
+/** Odlomak bez ugnijezdenih okvira (zamjenske oznake) i funkcija koja ih vraca netaknute. */
+function withoutTextBoxes(xml: string): { block: string; restore: (out: string) => string } {
+  const nested = balancedRanges(xml, 'w:txbxContent').map(([open, close]) => xml.slice(open, close));
+  let block = xml;
+  nested.forEach((box, index) => { block = block.replace(box, () => `<lekta-okvir-${index}/>`); });
+  return { block, restore: (out) => out.replace(/<lekta-okvir-(\d+)\/>/g, (_m, index: string) => nested[Number(index)]) };
+}
+
+/**
+ * Odlomci do kojih promjena stila naslova ne smije stici: naslovnica (cijeli izgled) te izuzeti naslovi
+ * i naslovi zdesna nalijevo (`w:bidi`, gdje "left" znaci desno), kojima se cuva samo poravnanje.
+ * `inheritedCoverLevels` su razine naslova na naslovnici koji poravnanje nasljeduju iz stila.
+ */
+export function protectedHeadingParagraphs(documentXml: string, stylesXml: string): { full: Set<number>; alignment: Set<number>; inheritedCoverLevels: Set<number | null> } {
+  const paragraphs = scanHeadingParagraphs(documentXml, stylesXml);
+  const cover = coverOf(paragraphs);
+  const full = new Set(paragraphs.filter((p) => cover.has(p.index)).map((p) => p.start));
+  const alignment = new Set(paragraphs.filter((p) => !cover.has(p.index) && (p.bidi || isFrontMatterHeading(p.text))).map((p) => p.start));
+  const inheritedCoverLevels = new Set(paragraphs.filter((p) => cover.has(p.index) && !p.ownAlignment).map((p) => p.headingLevel));
+  return { full, alignment, inheritedCoverLevels };
+}
+
+/**
+ * Izravno poravnanje (`w:jc` u odlomku) naslova zadanih razina, koje nadjacava stil i kad je stil vec lijevo.
+ *
+ * Dira samo naslove koje mjeri `auditHeadingRules`: naslovnica, izuzeti naslovi (sadrzaj, sazetak,
+ * literatura), `w:bidi` i odlomci u tekstualnim okvirima ostaju kakvi jesu. Izravni zapis se brise kad je
+ * stil odlomka vec poravnat lijevo; inace se postavlja lijevo, jer bi brisanje otkrilo poravnanje stila
+ * koji popravak nije dirao.
+ */
+export function clearDirectHeadingAlignment(
+  documentXml: string,
+  stylesXml: string,
+  levels: readonly number[],
+): { xml: string; byLevel: Map<number, number> } {
+  const byLevel = new Map<number, number>();
+  if (!levels.length) return { xml: documentXml, byLevel };
+  const paragraphs = scanHeadingParagraphs(documentXml, stylesXml);
+  const cover = coverOf(paragraphs);
+  const styleAlignment = styleAlignmentResolver(stylesXml);
+  let xml = documentXml;
+  for (const p of paragraphs.reverse()) {
+    const level = p.headingLevel;
+    if (level === null || !levels.includes(level) || p.inTextBox || p.bidi || cover.has(p.index)) continue;
+    if (!p.text || isFrontMatterHeading(p.text)) continue;
+    const { block, restore } = withoutTextBoxes(documentXml.slice(p.start, p.end));
+    const styleId = maskAll(block, ['w:pPrChange']).match(/<w:pStyle\b[^>]*w:val="([^"]*)"/)?.[1] ?? null;
+    const styleLeft = ['left', 'start'].includes(styleAlignment(styleId) ?? 'left');
+    const result = withContainer(block, 'w:pPr', ['w:pPr'], ['w:rPr'], (inner) => {
+      const same = { inner, changed: false, before: {}, after: {} };
+      const jc = findDirectChild(inner, 'w:jc', ['w:rPr', 'w:pPrChange']);
+      if (!jc || /w:val="(?:left|start)"/.test(jc.tag) || !/w:val="[^"]+"/.test(jc.tag)) return same;
+      return { ...same, inner: inner.slice(0, jc.start) + (styleLeft ? '' : '<w:jc w:val="left"/>') + inner.slice(jc.end), changed: true };
+    });
+    if (!result.changed) continue;
+    xml = xml.slice(0, p.start) + restore(result.inner) + xml.slice(p.end);
+    byLevel.set(level, (byLevel.get(level) ?? 0) + 1);
+  }
+  return { xml, byLevel };
 }
 
 /**

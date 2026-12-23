@@ -44,7 +44,7 @@ const PARAGRAPH_RE = /<w:p(?:\s[^>]*[^/>])?>[\s\S]*?<\/w:p>/g;
 // jos uvijek prolaze; "NotHeading1Body" ili "Naslov1Caption" vise ne.
 export const HEADING_STYLE_NAME_RE = /^\s*(?:heading|naslov)\s*([1-9])\s*$/i;
 
-function headingStyleLevels(stylesXml: string): Map<string, number> {
+export function headingStyleLevels(stylesXml: string): Map<string, number> {
   const levels = new Map<string, number>();
   const re = /<w:style\b[^>]*\/>|<w:style\b[^>]*>[\s\S]*?<\/w:style>/g;
   let m: RegExpExecArray | null;
@@ -61,6 +61,39 @@ function headingStyleLevels(stylesXml: string): Map<string, number> {
     if (level) levels.set(idMatch[1], Number(level[1]));
   }
   return levels;
+}
+
+/**
+ * Stvarna razina naslova odlomka iz njegova stila, a bez prepoznatog stila iz izravnog `w:outlineLvl`.
+ * Dijele je popravak velikih slova i ciscenje izravnog poravnanja naslova.
+ */
+export function paragraphHeadingLevel(paragraph: string, styleLevels: ReadonlyMap<string, number>): number | null {
+  // RE-10: ukloni <w:pPrChange> (stari, VEC NEVAZECI snimak pPr iz track changes) prije trazenja
+  // pStyle. Bez ovoga, odlomak demotiran s HeadingN na Normal (sto Word cesto zapisuje kao
+  // IZOSTANAK pStyle elementa, jer je Normal zadani) moze pogresno "pronaci" stari pStyle=HeadingN
+  // zarobljen unutar pPrChange snimka kao jedini <w:pStyle> u cijelom odlomku, i tretirati vise
+  // ne-naslov tekst kao naslov (izvan opsega privole za ovaj popravak).
+  const withoutPPrChange = paragraph.replace(/<w:pPrChange\b[^>]*>[\s\S]*?<\/w:pPrChange>/, '');
+  const style = withoutPPrChange.match(/<w:pStyle\b[^>]*w:val="([^"]*)"/);
+  // Razrijesi STVARNU razinu odlomka (neovisno o tome je li trazena), pa je TEK NA KRAJU usporedi
+  // s wantedLevels. Bitno: outlineLvl je rezerva SAMO kad NEMA prepoznatog stila uopce, ne kad
+  // prepoznati stil postoji ali nije trazena razina (inace bi npr. Heading2 s "vise" izravnim
+  // outlineLvl=0 na istom odlomku pogresno ispao kao trazeni Heading1).
+  let resolvedLevel: number | null = null;
+  if (style) {
+    // Doslovni Wordov oblik uvijek prepoznat, neovisno o stylesXml (bez regresije na stare pozive).
+    const literal = style[1].match(/^Heading([1-9])$/);
+    if (literal) resolvedLevel = Number(literal[1]);
+    else if (styleLevels.has(style[1])) resolvedLevel = styleLevels.get(style[1])!;
+  }
+  if (resolvedLevel === null) {
+    // Bez prepoznatog stila: DIREKTAN w:outlineLvl na odlomku Word ISTO tretira kao naslov
+    // (outlineLvl je 0-indeksiran 0-8, razina = vrijednost + 1; isti raspon kao headingLevel).
+    const pPr = withoutPPrChange.match(/<w:pPr\b[^>]*>[\s\S]*?<\/w:pPr>/);
+    const outline = pPr?.[0].match(/<w:outlineLvl\b[^>]*w:val="([0-8])"(?!\d)/);
+    if (outline) resolvedLevel = Number(outline[1]) + 1;
+  }
+  return resolvedLevel;
 }
 
 /**
@@ -82,31 +115,7 @@ export function upperCaseHeadings(documentXml: string, levels: number[], stylesX
 
   let changed = 0;
   const xml = documentXml.replace(PARAGRAPH_RE, (paragraph) => {
-    // RE-10: ukloni <w:pPrChange> (stari, VEC NEVAZECI snimak pPr iz track changes) prije trazenja
-    // pStyle. Bez ovoga, odlomak demotiran s HeadingN na Normal (sto Word cesto zapisuje kao
-    // IZOSTANAK pStyle elementa, jer je Normal zadani) moze pogresno "pronaci" stari pStyle=HeadingN
-    // zarobljen unutar pPrChange snimka kao jedini <w:pStyle> u cijelom odlomku, i tretirati vise
-    // ne-naslov tekst kao naslov (izvan opsega privole za ovaj popravak).
-    const withoutPPrChange = paragraph.replace(/<w:pPrChange\b[^>]*>[\s\S]*?<\/w:pPrChange>/, '');
-    const style = withoutPPrChange.match(/<w:pStyle\b[^>]*w:val="([^"]*)"/);
-    // Razrijesi STVARNU razinu odlomka (neovisno o tome je li trazena), pa je TEK NA KRAJU usporedi
-    // s wantedLevels. Bitno: outlineLvl je rezerva SAMO kad NEMA prepoznatog stila uopce, ne kad
-    // prepoznati stil postoji ali nije trazena razina (inace bi npr. Heading2 s "vise" izravnim
-    // outlineLvl=0 na istom odlomku pogresno ispao kao trazeni Heading1).
-    let resolvedLevel: number | null = null;
-    if (style) {
-      // Doslovni Wordov oblik uvijek prepoznat, neovisno o stylesXml (bez regresije na stare pozive).
-      const literal = style[1].match(/^Heading([1-9])$/);
-      if (literal) resolvedLevel = Number(literal[1]);
-      else if (styleLevels.has(style[1])) resolvedLevel = styleLevels.get(style[1])!;
-    }
-    if (resolvedLevel === null) {
-      // Bez prepoznatog stila: DIREKTAN w:outlineLvl na odlomku Word ISTO tretira kao naslov
-      // (outlineLvl je 0-indeksiran 0-8, razina = vrijednost + 1; isti raspon kao headingLevel).
-      const pPr = withoutPPrChange.match(/<w:pPr\b[^>]*>[\s\S]*?<\/w:pPr>/);
-      const outline = pPr?.[0].match(/<w:outlineLvl\b[^>]*w:val="([0-8])"(?!\d)/);
-      if (outline) resolvedLevel = Number(outline[1]) + 1;
-    }
+    const resolvedLevel = paragraphHeadingLevel(paragraph, styleLevels);
     if (resolvedLevel === null || !wantedLevels.has(resolvedLevel)) return paragraph;
 
     // Tekst odlomka za odluku "je li vec veliko": bez toga bi se svaki prolaz brojao kao promjena.

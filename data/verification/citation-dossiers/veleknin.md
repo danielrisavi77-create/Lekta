@@ -47,7 +47,7 @@ NAPOMENA: Poglavlje u knjizi/zborniku nije prikazano u ekstrakciji (pada pod 'i 
 ## zavrsni  [str. 12] (derived)
 Otvori PDF: `data/sources/veleknin/veleknin.pdf#page=12`
 ```
-TEMPLATE: {authors} ({year}): {title}. Zavrsni rad. {institution}, {place}.
+TEMPLATE: {authors} ({year}): {title}. Završni rad. {institution}, {place}.
 QUOTE   : 6.2. Izrada popisa literature   [grep: OK]
 IZVOR   : (nema worked-examplea; provjeri template rucno protiv pravila u PDF-u)
 NAPOMENA: Upute NE obraduju citiranje zavrsnih/diplomskih radova kao izvora (dokument propisuje IZRADU zavrsnog rada, ne njegovo citiranje). Predlozak je izveden iz oblika za knjigu: izdavac zamijenjen ustanovom, dodana oznaka vrste rada 'Zavrsni rad.'. Potvrditi ili oboriti pri verifikaciji.

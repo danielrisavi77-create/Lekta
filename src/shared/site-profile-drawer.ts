@@ -199,7 +199,7 @@ export function openSiteProfileDrawer(
     }
     query.delete('unit');
     query.delete('work');
-    doc.defaultView?.history.replaceState(null, '', `${url.pathname}${url.search}${url.hash}`);
+    doc.defaultView?.history.replaceState(doc.defaultView.history.state, '', `${url.pathname}${url.search}${url.hash}`);
     onSaved({ unit: unit.value, program: program.value, workType: workType.value });
     zatvori();
   });
@@ -217,7 +217,7 @@ export function openSiteProfileDrawer(
     const url = new URL(doc.defaultView?.location.href ?? 'https://lekta.invalid/');
     url.searchParams.delete('unit');
     url.searchParams.delete('work');
-    doc.defaultView?.history.replaceState(null, '', `${url.pathname}${url.search}${url.hash}`);
+    doc.defaultView?.history.replaceState(doc.defaultView.history.state, '', `${url.pathname}${url.search}${url.hash}`);
     onSaved(null);
     zatvori();
   });

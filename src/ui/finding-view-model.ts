@@ -4,6 +4,7 @@ import type { Fixability, TriageFinding, TriageModel } from '../analysis/triage'
 import { collectFootnoteAnchors, collectIssueAnchors } from '../preview/preview-anchors';
 import { safeHref } from '../utils/helpers';
 import { publicSourceUrl } from '../shared/source-url.mjs';
+import { TOC_FIELD_LIVE, tocFieldAnchor } from './toc-offer';
 import { suggestTool, type ToolSuggestion } from './tool-suggestions';
 
 export type FindingSeverity = 'error' | 'warning' | 'info';
@@ -32,6 +33,8 @@ export interface FindingSessionState {
 
 export interface FindingViewModel {
   id: string;
+  /** Identitet provjere iz koje je nalaz nastao; `id` nalaza nosi naslov, pa se mijenja s tekstom. */
+  checkId?: string;
   originalIndex: number;
   category: string;
   severity: FindingSeverity;
@@ -81,6 +84,9 @@ export interface FindingResultInput {
     sources?: Array<{ title?: string; url?: string }>;
     documentDate?: string;
     verifiedAt?: string;
+    /** Sidro i stanje TOC polja: o njima ovisi postoji li stavka popravka sadrzaja. */
+    sadrzajParagraphIndex?: number | null;
+    hasTocField?: boolean;
     /** Hash pravila stvarno primijenjenih pri analizi (app.ts profileFingerprint); koristi ga
      * LektaResult v1 (src/integrations/lekta-result.ts) kao rulesetVersion. */
     profileFingerprint?: string;
@@ -106,7 +112,8 @@ function severity(value: string): FindingSeverity {
 }
 
 function matchingCheck(issue: Issue, checks: Check[]): Check | undefined {
-  return checks.find((check) => check.issue === issue || check.issue?.title === issue.title || check.title === issue.title);
+  const linked = issue.checkId ? checks.find((check) => check.id === issue.checkId) : undefined;
+  return linked ?? checks.find((check) => check.issue === issue || check.issue?.title === issue.title || check.title === issue.title);
 }
 
 function matchingTriage(issue: Issue, check: Check | undefined, triage: TriageModel | undefined): TriageFinding | undefined {
@@ -186,8 +193,11 @@ export function buildFindingViewModels(
   return issues.map((issue, originalIndex) => {
     const check = matchingCheck(issue, checks);
     const triage = matchingTriage(issue, check, result.details?.triage);
-    const manual = check?.id === 'structure.sections.profile' && sectionTargets === 0;
-    const fixability = manual ? 'manual' : triage?.fixability || 'manual';
+    // Margine same naslovnice popravak namjerno ne dira (`buildRepairableItems`), pa ni kartica ne nudi.
+    const manual = check?.coverOnly === true || (check?.id === 'structure.sections.profile' && sectionTargets === 0);
+    // Popravak sadrzaja postoji samo uz naslov "Sadrzaj" kao sidro, pa ponudu odreduje stavka, ne mapa.
+    const tocOffered = TOC_FIELD_LIVE && check?.id === 'toc.present' && check.max > 0 && tocFieldAnchor(result.details) !== null;
+    const fixability = manual ? 'manual' : tocOffered ? 'auto' : triage?.fixability || 'manual';
     const base = `finding:${slug(issue.category)}:${slug(issue.title)}`;
     const duplicate = used.get(base) || 0;
     used.set(base, duplicate + 1);
@@ -196,6 +206,7 @@ export function buildFindingViewModels(
     const tool = suggestTool(issue, sctx);
     return {
       id,
+      ...(check?.id ? { checkId: check.id } : {}),
       originalIndex,
       category: issue.category,
       severity: severity(issue.severity),
@@ -206,8 +217,8 @@ export function buildFindingViewModels(
       ...(source ? { source } : {}),
       scope: scopeFor(issue, triage, check?.id),
       fixability,
-      autoRepairable: !manual && !!triage?.fixId,
-      matchKeys: [...new Set([issue.title, check?.title].filter((v): v is string => !!v))],
+      autoRepairable: !manual && (tocOffered || !!triage?.fixId),
+      matchKeys: [...new Set([issue.title, check?.coverOnly ? undefined : check?.title].filter((v): v is string => !!v))],
       ...(tool ? { tool } : {}),
       status: state.status,
       ...(state.ignoredReason ? { ignoredReason: state.ignoredReason } : {}),

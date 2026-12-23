@@ -1,8 +1,9 @@
 import { describe, it, expect, beforeEach } from 'vitest';
 import { finalDocumentInspectorRepairableItem } from './repair-items';
-import { renderCitationBibliographySyncControls, renderRepairPanel, type LegalFootnoteRepairFormDefinition, type FinalDocumentInspectorFormDefinition, type RepairableItem } from './repair-panel';
+import { renderCitationBibliographySyncControls, renderConfirmation, renderRepairPanel, renderTitlePageControls, type LegalFootnoteRepairFormDefinition, type FinalDocumentInspectorFormDefinition, type RepairableItem } from './repair-panel';
 import { singleSectionDocx } from '../../tests/helpers/synthetic-docx';
 import type { Check } from '../scoring/checks';
+import { DEFAULT_PRODUCTION_CONFIG } from '../config/production-config';
 
 function chk(title: string, status: string, earned: number, max: number): Check {
   return { category: 'formatting', title, status, earned, max, detail: '', issue: null, scored: max > 0 };
@@ -33,6 +34,23 @@ function mount(): HTMLElement {
   document.body.appendChild(el);
   return el;
 }
+
+describe('lokalni popravak i naplata', () => {
+  it('kad paket prodaje, lokalnog besplatnog popravka nema; dok ne prodaje, panel je kakav je bio', () => {
+    const ctx = () => ({ items: [item({})], getDocxBytes: async () => new Uint8Array(), originalFileName: 'rad.docx', mountEl: mount() });
+    const before = DEFAULT_PRODUCTION_CONFIG.checkoutEndpoint;
+    try {
+      DEFAULT_PRODUCTION_CONFIG.checkoutEndpoint = 'https://pay.example/x';
+      const paid = ctx();
+      expect(renderRepairPanel(paid)).toBeNull();
+      expect(paid.mountEl.textContent).toContain('trenutačno nije dostupan');
+      expect(paid.mountEl.querySelector('button, input')).toBeNull();
+    } finally { DEFAULT_PRODUCTION_CONFIG.checkoutEndpoint = before; }
+    const beta = ctx();
+    expect(renderRepairPanel(beta)).not.toBeNull();
+    expect(beta.mountEl.querySelector('[data-testid="repair-workflow"]')).not.toBeNull();
+  });
+});
 
 /** Ledger je od ovog vala UVIJEK jedini vidljivi prikaz (list ostaje skriveni izvor istine za
  *  checkboxove) - otvori ga kao korisnik: klik na "Prilagodi popravke ->". */
@@ -827,5 +845,33 @@ describe('Z36 krug 4: tekst nedostajucih zapisa', () => {
       'Upiši puni zapis (predložak ovdje nije moguć)',
     ]);
     for (const text of [title ?? '', ...inputs.map((input) => input.placeholder)]) expect(text).not.toMatch(/[\u2013\u2014]/);
+  });
+});
+
+describe('naslovnica: prije i poslije, i brana na potvrdi', () => {
+  it('nepotpun obrazac nema gumb za potvrdu, a dopunjen pokazuje obje naslovnice', () => {
+    const preview = (values: Record<string, string>) => ({ lines: ['Fakultet', values.author].filter(Boolean), problems: values.author ? [] : ['Popuni obvezna polja naslovnice: Ime i prezime.'] });
+    const it0 = item({
+      fixerId: 'title-page-fixer', requiresConfirmation: true, confirmationText: 'Potvrdi podatke u obrascu.',
+      titlePageForm: { fields: [{ key: 'author', label: 'Ime i prezime', required: true, value: '' }], warnings: [], currentLines: ['Stara <naslovnica>'], preview, ...preview({}), buildParams: (values) => ({ lines: preview(values).lines }) },
+    });
+    const form = document.createElement('li');
+    renderTitlePageControls(form, it0);
+    const box = document.createElement('div');
+    let confirmed = 0;
+    renderConfirmation(box, [it0], () => { confirmed++; });
+    expect(box.querySelector('button')).toBeNull();
+    expect(box.textContent).toContain('Ime i prezime');
+    expect(form.textContent).toContain('Stara <naslovnica>');
+
+    const input = form.querySelector<HTMLInputElement>('[data-title-page-field="author"]')!;
+    input.value = 'Ana Primjer';
+    input.dispatchEvent(new Event('input', { bubbles: true }));
+    expect(form.querySelector('.lekta-repair-panel__title-page-problem')).toBeNull();
+    renderConfirmation(box, [it0], () => { confirmed++; });
+    expect(box.textContent).toContain('Sada na naslovnici');
+    expect(box.textContent).toContain('Ana Primjer');
+    box.querySelector<HTMLButtonElement>('.lekta-repair-panel__confirm')!.click();
+    expect(confirmed).toBe(1);
   });
 });

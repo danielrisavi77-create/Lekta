@@ -29,6 +29,10 @@ describe('Repair Engine real DOCX corpus', () => {
     expect(report.syntheticSummary.passRegressionCount).toBe(0);
     expect(report.syntheticSummary.integrityFailureCount).toBe(0);
     expect(report.syntheticResults.every((r) => r.outputReadable && r.secondPassNoOp)).toBe(true);
+    // Sto popravak rijesi, mora i ciljati: inace isti izvjestaj to vodi kao rucni posao.
+    expect([...report.results, ...report.syntheticResults, ...report.witnessResults]
+      .filter((r) => r.untargetedResolvedChecks.length > 0)
+      .map((r) => `${r.documentId}: ${r.untargetedResolvedChecks.join(', ')}`)).toEqual([]);
     expect(report.syntheticResults.flatMap((r) => r.malformedParts)).toEqual([]);
     // I dokaz da te tvrdnje NISU vakuumske: skup mora stvarno nesto mjeriti.
     expect(report.syntheticSummary.targetedCheckCount, 'sinteticki skup ne mjeri nista').toBeGreaterThan(0);

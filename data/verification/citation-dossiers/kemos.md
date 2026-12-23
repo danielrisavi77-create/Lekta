@@ -29,11 +29,11 @@ Otvori PDF: `data/sources/kemos/kemos-upute-radovi-2024.pdf#page=11`
 ```
 TEMPLATE: {authors}, {title}. {container} {year}, {volume}, {pages}.
 QUOTE   : 1. M. Martins-Costa, J. M. Anglada, J. S. Francisco M. Ruiz-López, The Aqueous Surface as   [grep: OK]
-IZVOR   : M. Martins-Costa, J. M. Anglada, J. S. Francisco M. Ruiz-L�pez, The Aqueous Surface as an Efficient Transient Stop for the Reactivity of Gaseous NO2 in Liquid Water. J. Am Chem. Soc. 2020, 142, 20937�20941.
-RENDER  : M. Martins-Costa, J. M. Anglada, J. S. Francisco, M. Ruiz-L�pez, The Aqueous Surface as an Efficient Transient Stop for the Reactivity of Gaseous NO2 in Liquid Water. J. Am Chem. Soc. 2020, 142, 20937�20941.
+IZVOR   : M. Martins-Costa, J. M. Anglada, J. S. Francisco M. Ruiz-López, The Aqueous Surface as an Efficient Transient Stop for the Reactivity of Gaseous NO2 in Liquid Water. J. Am Chem. Soc. 2020, 142, 20937–20941.
+RENDER  : M. Martins-Costa, J. M. Anglada, J. S. Francisco, M. Ruiz-López, The Aqueous Surface as an Efficient Transient Stop for the Reactivity of Gaseous NO2 in Liquid Water. J. Am Chem. Soc. 2020, 142, 20937–20941.
 VERDIKT : DIFF (deklariran)  <-- USPOREDI ZNAK PO ZNAK
-DEKLARIRANO: Ekstrakcija je izgubila zarez izmedju 3. i 4. autora (izvor: "J. S. Francisco M. Ruiz-L�pez"); proper autorski unos daje ispravan zarez pa render pise "J. S. Francisco, M. Ruiz-L�pez". Rijec je o given-first ACS obliku (inicijali ispred prezimena); potvrditi u PDF-u je li zarez doista izostao.
-NAPOMENA: Nastavak prelomljenih redaka u izvoru: 'an Efficient Transient Stop for the Reactivity of Gaseous NO2 in Liquid Water. J. Am Chem. Soc. 2020, 142, 20937�20941.'. Redni broj '1.' je pozicijska oznaka popisa i nije dio predloska. Kemijski oblik: naslov clanka pa tocka, casopis kraticom, godina, volumen, raspon stranica bez oznake 'str.'. Naziv casopisa u ekstrakciji glasi 'J. Am Chem. Soc.', vjerojatno 'J. Am. Chem. Soc.' s tockom izgubljenom na prijelomu retka. Autori se unose kao "Prezime, Inicijali" par po autoru (odvojeno tocka-zarezom); alat ih preslaguje u given-first oblik.
+DEKLARIRANO: Ekstrakcija je izgubila zarez izmedju 3. i 4. autora (izvor: "J. S. Francisco M. Ruiz-López"); proper autorski unos daje ispravan zarez pa render pise "J. S. Francisco, M. Ruiz-López". Rijec je o given-first ACS obliku (inicijali ispred prezimena); potvrditi u PDF-u je li zarez doista izostao.
+NAPOMENA: Nastavak prelomljenih redaka u izvoru: 'an Efficient Transient Stop for the Reactivity of Gaseous NO2 in Liquid Water. J. Am Chem. Soc. 2020, 142, 20937–20941.'. Redni broj '1.' je pozicijska oznaka popisa i nije dio predloska. Kemijski oblik: naslov clanka pa tocka, casopis kraticom, godina, volumen, raspon stranica bez oznake 'str.'. Naziv casopisa u ekstrakciji glasi 'J. Am Chem. Soc.', vjerojatno 'J. Am. Chem. Soc.' s tockom izgubljenom na prijelomu retka. Autori se unose kao "Prezime, Inicijali" par po autoru (odvojeno tocka-zarezom); alat ih preslaguje u given-first oblik.
 ```
 
 ## mrezni  [str. 11] (worked-example)
@@ -67,10 +67,10 @@ NAPOMENA: Izvor (prirodoslovne upute Odjela za kemiju) nigdje ne obraduje pravne
 
 ## Kontradikcije / otvorena pitanja
 - Prior profila predlaze ieee, ali upute ne imenuju nijedan standardni stil: pozivi [N] i redoslijed pojavljivanja jesu slicni IEEE-u, no bibliografski primjeri slijede kemijski oblik (casopis kraticom, godina iza casopisa, pa volumen i raspon stranica bez oznake str.), pa je izraden custom-spec umjesto style-pin ieee.
-- U primjeru clanka izmedu treceg i cetvrtog autora ('J. S. Francisco M. Ruiz-L�pez') u ekstrakciji nema zareza; separator ', ' je pretpostavljen za sve autore, moguci tipfeler u izvoru ili gubitak pri ekstrakciji.
+- U primjeru clanka izmedu treceg i cetvrtog autora ('J. S. Francisco M. Ruiz-López') u ekstrakciji nema zareza; separator ', ' je pretpostavljen za sve autore, moguci tipfeler u izvoru ili gubitak pri ekstrakciji.
 - Puni primjeri citata i biljeski su u Prilogu 3 uputa, koji NIJE u ekstrakciji; predlosci za poglavlje, zavrsni i propis su izvedeni (derived) i treba ih potvrditi prema Prilogu 3.
 - Popis literature u izvoru numeriran je oblikom 'N.' (broj s tockom), a pozivi u tekstu oblikom [N]; pozicijski redni brojevi nisu dio predlozaka i izostavljeni su iz example.expected.
-- Osteceni znakovi iz pdftotext ekstrakcije (Ruiz-L�pez, raspon 20937�20941, 'J. Am Chem. Soc.' bez tocke iza Am) zadrzani su doslovno u quoteRaw i example poljima, ne popravljati bez uvida u izvorni PDF.
+- Osteceni znakovi iz prijasnje ekstrakcije (Ruiz-López, raspon 20937–20941) ispravljeni su prema snapshotu PDF-a (str. 11). 'J. Am Chem. Soc.' bez tocke iza Am stoji tako u izvoru.
 
 ## Verifikacija
 VERIFICIRANO: Daniel Risavi (2026-07-10); verifiedHash `c4e0f565e130...` sidri na snapshot izvora.

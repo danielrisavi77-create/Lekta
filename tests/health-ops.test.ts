@@ -36,9 +36,10 @@ const counts = (c: FakeCall): FakeResult | undefined => {
 beforeEach(() => { state.calls = []; state.created = 0; state.resolve = (c) => counts(c as FakeCall); });
 
 describe('health?ops=1', () => {
-  it('javni odgovor ostaje isti i ne stvara service role klijent', async () => {
+  it('javni odgovor ima samo dogovorena polja, bez vrijednosti kljuceva, i ne stvara service role klijent', async () => {
     const body = await (await (await load({ OPS_STATUS_TOKEN: TOKEN }))('', TOKEN)).json();
-    expect(Object.keys(body)).toEqual(['status', 'service', 'release', 'commit', 'dependencies', 'time']);
+    expect(Object.keys(body)).toEqual(['status', 'service', 'release', 'commit', 'dependencies', 'billing', 'time']);
+    expect(body.billing).toEqual({ repair: 'paid', checkout: 'closed' });
     expect(state.created).toBe(0);
   });
 

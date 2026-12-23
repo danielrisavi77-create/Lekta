@@ -163,7 +163,7 @@ export type RepairOutcome =
   // osobno nije potrosio. Odsutan (stari server bez K-oznake) -> generic fallback tekst.
   // T84 RD-2: 'attempts_daily' je strop pokusaja BEZ izmjena (dokument vec uskladjen ili isporuka
   // odbijena); besplatna kvota tada NIJE potrosena, pa poruka to mora reci.
-  | { kind: 'rate_limited'; reason?: 'free_user' | 'free_ip' | 'paid_daily' | 'attempts_daily' | 'recheck_slot' }
+  | { kind: 'rate_limited'; reason?: 'free_user' | 'free_ip' | 'free_total' | 'paid_daily' | 'attempts_daily' | 'recheck_slot' }
   | { kind: 'unauthorized' }
   | { kind: 'too_large' }
   | { kind: 'no_live_fixers' }
@@ -182,7 +182,7 @@ export type RepairOutcome =
    * `code` (T87): 503 iz repair-docx nosi razlog. `disabled` = kill switch REPAIR_DISABLED (ponovni pokusaj ne
    * pomaze), `busy` = popunjen gate (pokusaj za minutu). Oba nastaju PRIJE ikakve obrade i naplate.
    */
-  | { kind: 'error'; status?: number; code?: 'disabled' | 'busy'; message: string };
+  | { kind: 'error'; status?: number; code?: 'disabled' | 'busy' | 'unavailable'; message: string };
 
 /** base64 -> Uint8Array (cisto, bez Node Buffera; `atob` je globalan u pregledniku/Deno/vitest). */
 import {
@@ -467,7 +467,7 @@ export async function uploadRepair(
   }
   if (res.status === 429) {
     const data = (await res.json().catch(() => ({}))) as { reason?: string };
-    const reason = data.reason === 'free_user' || data.reason === 'free_ip' || data.reason === 'paid_daily' || data.reason === 'attempts_daily' || data.reason === 'recheck_slot' ? data.reason : undefined;
+    const reason = data.reason === 'free_user' || data.reason === 'free_ip' || data.reason === 'free_total' || data.reason === 'paid_daily' || data.reason === 'attempts_daily' || data.reason === 'recheck_slot' ? data.reason : undefined;
     return { kind: 'rate_limited', reason };
   }
   if (res.status === 401) return { kind: 'unauthorized' };
@@ -503,6 +503,11 @@ export async function uploadRepair(
     }
     if (data?.error === 'busy') {
       return { kind: 'error', status: 503, code: 'busy', message: 'Poslužitelj je trenutačno zauzet drugim popravcima.' };
+    }
+    // Server je odbio prije citanja dokumenta jer granice ili slot nije mogao procitati (npr. ukupna
+    // dnevna granica besplatnih popravaka). Stanje je privremeno, pa je ponovni pokusaj u redu.
+    if (data?.error === 'unavailable') {
+      return { kind: 'error', status: 503, code: 'unavailable', message: 'Automatski popravak privremeno nije dostupan. Popravak nije pokrenut, a tvoj dokument nije mijenjan ni izgubljen. Pokušaj ponovno za nekoliko minuta; analiza i dalje radi.' };
     }
   }
   return { kind: 'error', status: res.status, message: `neocekivani odgovor ${res.status}` };

@@ -45,7 +45,7 @@ NAPOMENA: Format datuma pristupa '(pristupljeno: DATUM)' evidentiran je u ovoj r
 ## zavrsni  [str. 18] (derived)
 Otvori PDF: `data/sources/vhzk/vhzk.pdf#page=18`
 ```
-TEMPLATE: {authors}, ({year}), {title} (zavrsni rad), {place}: {institution}.
+TEMPLATE: {authors}, ({year}), {title} (završni rad), {place}: {institution}.
 QUOTE   : Osnovna karakteristika da se abecednim redom navode svi izvori prema prezimenu prvog autora ili   [grep: OK]
 IZVOR   : (nema worked-examplea; provjeri template rucno protiv pravila u PDF-u)
 NAPOMENA: Izvor ne obraduje citiranje zavrsnih/diplomskih radova kao izvora. Predlozak izveden iz oblika za knjigu (ustanova umjesto izdavaca, oznaka '(zavrsni rad)'); potvrditi ili oboriti pri verifikaciji.

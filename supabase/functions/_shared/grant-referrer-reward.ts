@@ -44,7 +44,15 @@ const isoAfterDays = (days: number) => new Date(Date.now() + days * 86_400_000).
  * povrat ne vidi. NIJE uvjet: da kupac nikad prije nije platio (MONETIZACIJA_V1.md odjeljak 21 i 0013
  * to ne traze); kupac s ranijom kupnjom koji tek kasnije iskoristi kod moze donijeti nagradu.
  */
-const TRAJNI_RAZLOZI = new Set(['no_pending_referral', 'ineligible_buyer', 'self_referral', 'ip_match_fraud', 'monthly_cap_reached']);
+const TRAJNI_RAZLOZI = new Set(['rewards_disabled', 'no_pending_referral', 'ineligible_buyer', 'self_referral', 'ip_match_fraud', 'monthly_cap_reached']);
+
+/**
+ * Dodjela kad naplata radi: nagrada se ne izdaje (odluka vlasnika 2026-12-22). Trajna odluka s razlogom, da se
+ * obveza ne ponavlja i da se u `done_reason` vidi zasto nagrade nema. Isti potpis kao tryGrantReferrerReward.
+ */
+export async function declineReferrerReward(): Promise<{ granted: boolean; reason?: string }> {
+  return { granted: false, reason: 'rewards_disabled' };
+}
 
 /**
  * Smije li se obveza nagrade zatvoriti. `grant_failed`, `error` i svaki nepoznat oblik rezultata NISU

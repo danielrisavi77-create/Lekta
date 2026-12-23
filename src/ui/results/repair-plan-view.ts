@@ -32,6 +32,7 @@ function stavkaHtml(s: PlanStavka, esc: (v: string) => string, kvacica: boolean,
     + '<span class="rp-tijelo">' + naziv
     + prijelaz
     + (s.preporuka ? '<small class="rp-napomena">Preporuka fakulteta, ne uvjet.</small>' : '')
+    + (s.zanemareno ? '<small class="rp-napomena">Nalaz je zanemaren, pa zahvat nije unaprijed odabran.</small>' : '')
     // Razlog zasto stavka nije predodabrana (uvjet, potvrda lokacije) stoji uz nju, ne tek na kraju.
     + (s.potvrda ? '<small class="rp-napomena">' + esc(s.potvrda) + '</small>' : '')
     + '</span></li>';

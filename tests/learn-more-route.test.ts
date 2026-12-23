@@ -18,7 +18,7 @@ import { resolve } from 'node:path';
 const ROOT = resolve(__dirname, '..');
 const STRANICA = readFileSync(resolve(ROOT, 'saznaj-vise', 'index.html'), 'utf8');
 const ULAZ = readFileSync(resolve(ROOT, 'src', 'routes', 'learn-more', 'main.ts'), 'utf8');
-const KOREKTORSKI = readFileSync(resolve(ROOT, 'src', 'ui', 'korektorski.ts'), 'utf8');
+const DEMO_VIDEO = readFileSync(resolve(ROOT, 'src', 'routes', 'learn-more', 'demo-video.ts'), 'utf8');
 const INDEX = readFileSync(resolve(ROOT, 'index.html'), 'utf8');
 const APP = readFileSync(resolve(ROOT, 'src', 'ui', 'app.ts'), 'utf8');
 
@@ -129,7 +129,7 @@ describe('ruta /saznaj-vise/', () => {
   it('B-01: nijedan gumb na ruti ne ceka #demoBtn, a CTA treceg koraka je poveznica s odredistem', () => {
     // Gumb "Otvori puni izvjestaj" klikao je #demoBtn kojeg nema ni na jednoj stranici, pa nije radio nista.
     expect(STRANICA).not.toContain('demoBtn');
-    expect(KOREKTORSKI).not.toContain('demoBtn');
+    expect(DEMO_VIDEO).not.toContain('demoBtn');
     expect(STRANICA).not.toMatch(/<button[^>]*ks-demo-link/);
     // Svaki crveni CTA je <a> s href-om, a ne gumb bez rukovatelja.
     const crveni = Array.from(STRANICA.matchAll(/<(a|button)\b[^>]*class="[^"]*\bks-red-btn\b[^"]*"[^>]*>/g));
