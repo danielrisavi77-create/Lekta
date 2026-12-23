@@ -47,7 +47,7 @@ NAPOMENA: Mrezni/organizacijski izvor: Autor. (godina). Naslov. Preuzeto s URL (
 ## zavrsni  [str. 7] (derived)
 Otvori PDF: `data/sources/vkjs/vkjs-upute-zavrsni-diplomski-2024.pdf#page=7`
 ```
-TEMPLATE: {authors} ({year}). {title} (zavrsni rad). {place}: {institution}.
+TEMPLATE: {authors} ({year}). {title} (završni rad). {place}: {institution}.
 QUOTE   : završnih/diplomskih radova na Veleučilištu kriminalistike i javne sigurnosti koristi se APA stil.   [grep: OK]
 IZVOR   : (nema worked-examplea; provjeri template rucno protiv pravila u PDF-u)
 NAPOMENA: Izvor NE daje worked-example za citiranje zavrsnog/diplomskog rada. Cijeli dokument propisuje APA stil (str. 7). Predlozak izveden iz standardnog APA oblika za neobjavljene radove 'Prezime, I. (godina). Naslov (zavrsni rad). Mjesto: Ustanova.'; potvrditi tocan naziv vrste rada i interpunkciju pri verifikaciji.

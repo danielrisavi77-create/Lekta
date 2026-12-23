@@ -119,6 +119,28 @@ describe('naslovnica-page: kaskada ustanova/fakultet/studij ne ostavlja zastarje
     expect($('#tp-success-cta-link').getAttribute('href')).toBe('/?unit=adu');
   });
 
+  it('upisani mentor kojeg predlozak ne prikazuje je imenovan u poruci, bez tvrdnje da je sve ispunjeno', async () => {
+    fireChange('#tp-unit', 'fer');
+    setVal('#tp-mentor', 'Ivo Mentor');
+    await vi.waitFor(() => expect($('#tp-hint').textContent).toContain('Ovaj predložak ne prikazuje: mentor'), 2000);
+    expect($('#tp-hint').textContent).not.toContain('Sva preporučena polja su ispunjena');
+    expect($('#tp-hint').className).toContain('warn');
+  });
+
+  it('samostalna ustanova bez predloska ne trazi fakultet koji ne postoji', async () => {
+    fireChange('#tp-institution', [...$('#tp-institution').options].map((o: any) => o.value).find((id) => {
+      fireChange('#tp-institution', id);
+      return [...$('#tp-unit').options].some((o: any) => o.value === 'ebus');
+    })!);
+    fireChange('#tp-unit', 'ebus');
+    await vi.waitFor(() => expect($('#tp-hint').textContent).toMatch(/ispunjena|dodati/), 2000);
+    await new Promise((r) => setTimeout(r, 700));
+    expect($('#tp-hint').textContent).not.toContain('fakultet');
+    fireChange('#tp-institution', 'unizg');
+    fireChange('#tp-unit', 'adu');
+    fireChange('#tp-program', 'Gluma');
+  });
+
   it('BUG: promjena fakulteta na drugi (bez odabira studija) vise NE ostavlja studij s prethodnog fakulteta', () => {
     // Regresija: onUnitChange je azurirao #tp-faculty ali je #tp-study (vezan uz stari
     // fakultet/program) ostajao "Gluma" - kombinacija koja bi tiho zavrsila u naslovnici.

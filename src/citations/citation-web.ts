@@ -8,15 +8,19 @@
  * eval-om cita citationMeta/engineStyleFor pri gradnji mape fakultet -> stil. Bez duplog
  * odrzavanja logike formatiranja.
  */
-import { formatCitation, parseAuthors, SOURCE_TYPE_FIELDS } from '../tools/citation';
+import { formatCitation, SOURCE_TYPE_FIELDS } from '../tools/citation';
 import type { CitationStyle, SourceType } from '../tools/citation';
 import { citationMeta } from './citation-meta';
-import { parseReference, splitReferences } from './parse-reference';
-import { formatFromSpec, validateCitationSpec, authorsFromOptions, renderTemplate } from './citation-spec';
+import { splitReferences } from './parse-reference';
+import { parseForReview } from './parse-for-review';
+import { compareReferences, resultHint, visibleFields } from './card-model';
+import { WORK_KINDS } from './spec-render';
+import { formatFromSpec, validateCitationSpec } from './citation-spec';
 
 export {
-  formatCitation, parseAuthors, citationMeta, parseReference, splitReferences,
-  formatFromSpec, validateCitationSpec, authorsFromOptions, renderTemplate,
+  formatCitation, citationMeta, parseForReview, splitReferences,
+  formatFromSpec, validateCitationSpec,
+  compareReferences, resultHint, visibleFields, WORK_KINDS,
 };
 
 /**
@@ -51,38 +55,40 @@ export interface SourceTypeForm {
 // Labele polja forme. Kljucevi odgovaraju CitationInput poljima (citation.ts); koji su polja
 // za koju vrstu izvora dolazi iz SOURCE_TYPE_FIELDS (citation.ts), ne odavde.
 const FIELD_LABEL: Record<string, string> = {
-  authors: 'Autor(i) — "Prezime, Ime", vise odvoji s ";"',
+  authors: 'Autor(i): "Prezime, Ime", više odvoji s ";", ustanovu stavi u { }',
   title: 'Naslov',
   year: 'Godina',
   place: 'Mjesto izdanja',
-  publisher: 'Izdavac',
+  publisher: 'Izdavač',
   editor: 'Urednik',
-  volume: 'Godiste / svezak',
+  volume: 'Godište / svezak',
   issue: 'Broj',
   pages: 'Stranice (npr. 145-170)',
   doi: 'DOI (neobavezno)',
-  url: 'URL',
+  url: 'Poveznica (URL)',
   accessed: 'Datum pristupa',
+  published: 'Datum objave (npr. 3. 5. 2019.)',
   institution: 'Ustanova',
+  workKind: 'Vrsta rada',
 };
 
 // "container" nosi razlicitu labelu ovisno o vrsti izvora (casopis/knjiga-zbornik/sluzbeni list).
 const CONTAINER_LABEL: Partial<Record<SourceType, string>> = {
-  clanak: 'Casopis',
+  clanak: 'Časopis',
   poglavlje: 'Naslov knjige/zbornika',
-  propis: 'Sluzbeni list (npr. Narodne novine)',
+  propis: 'Službeni list (npr. Narodne novine)',
 };
 
 const TYPE_LABEL: Record<SourceType, string> = {
   knjiga: 'Knjiga',
-  clanak: 'Clanak u casopisu',
+  clanak: 'Članak u časopisu',
   poglavlje: 'Poglavlje u knjizi/zborniku',
-  mrezni: 'Mrezni izvor',
-  zavrsni: 'Zavrsni / diplomski rad',
-  propis: 'Propis / sluzbeni akt',
+  mrezni: 'Mrežni izvor',
+  zavrsni: 'Završni / diplomski rad',
+  propis: 'Propis / službeni akt',
 };
 
-function fieldLabel(type: SourceType, key: string): string {
+export function fieldLabel(type: SourceType, key: string): string {
   return key === 'container' ? CONTAINER_LABEL[type] || 'Izvor' : FIELD_LABEL[key] || key;
 }
 
