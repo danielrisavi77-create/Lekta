@@ -110,6 +110,7 @@ export function upgradeResultCockpit(args: UpgradeResultCockpitArgs): void {
         preview: live.preview,
         storedPages: live.storedPages,
         checks: live.checks,
+        bezNaplate: live.bezNaplate,
         kljuc: key,
         stanje: stanjeZaZ34(),
         esc: escapeHtml,

@@ -1814,6 +1814,13 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "formatting",
+      "detail": "1. sekcija: gore 4,00 cm; 1. sekcija: desno 4,00 cm; 1. sekcija: dolje 4,00 cm; 1. sekcija: lijevo 4,00 cm · za ovaj profil nema potvrđene brojčane vrijednosti, pa provjeri upute svog studija",
+      "severity": "info",
+      "title": "Informativno: Margine su neuobičajene",
+      "where": "Postavke stranice",
+    },
+    {
+      "category": "formatting",
       "detail": "Odabrani profil očekuje obostrano poravnanje odlomaka.",
       "severity": "warning",
       "title": "Osnovni tekst nije dominantno obostrano poravnat",
