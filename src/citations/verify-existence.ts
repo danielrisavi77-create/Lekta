@@ -139,7 +139,7 @@ export function crossrefWorksUrl(doi: string): string {
 
 /** CrossRef bibliografski upit iz strukturirane reference (NE salje tijelo rada). */
 export function crossrefQueryUrl(inp: Partial<CitationInput>, mailto?: string): string {
-  const biblio = [inp.title, inp.authors, inp.year, inp.container].filter(Boolean).join(' ').replace(/\s+/g, ' ').trim();
+  const biblio = [inp.title, inp.authors?.replace(/[{}]/g, ''), inp.year, inp.container].filter(Boolean).join(' ').replace(/\s+/g, ' ').trim();
   const params = new URLSearchParams();
   params.set('query.bibliographic', biblio);
   params.set('rows', '5');

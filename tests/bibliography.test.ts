@@ -232,3 +232,10 @@ describe('detectIssues', () => {
     expect(detectIssues('Anić 2019')).toContain('vrlo kratak zapis, možda nepotpun');
   });
 });
+
+describe('isto prezime', () => {
+  it('alat za sredjivanje popisa razlikuje ime prije godine', () => {
+    const out = organizeBibliography('Anić, Z. (2010). Prvi.\nAnić, A. (2020). Drugi.\nAnić, A. (2015). Treći.').entries.map((e) => e.text);
+    expect(out).toEqual(['Anić, A. (2015). Treći.', 'Anić, A. (2020). Drugi.', 'Anić, Z. (2010). Prvi.']);
+  });
+});
