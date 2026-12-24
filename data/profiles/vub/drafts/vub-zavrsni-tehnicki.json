@@ -226,6 +226,28 @@
       "confirmedVia": "ai-1pass-batch"
     },
     {
+      "ruleId": "vub-zavrsni-tehnicki--keyword-languages",
+      "checkId": "keyword-languages",
+      "value": "hr+en",
+      "category": "scope",
+      "label": "Jezik ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vub-tehnicki-upute-zavrsni",
+      "sourcePage": "Poglavlje 1., točka 11.",
+      "quote": "Sažetak, naslov i ključne riječi na engleskom jeziku (Abstract, Title, Keywords).",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): jezik ključnih riječi upisuje se prema službenom izvoru; vlasnik izvor nije pojedinačno čitao.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "7f8f563f810296031468437757e51393a0a567abb672a076f96393574d6d939c",
+      "lastVerified": "2026-12-24",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
       "ruleId": "vub-zavrsni-tehnicki--element-caption-rules",
       "checkId": "element-caption-rules",
       "value": {

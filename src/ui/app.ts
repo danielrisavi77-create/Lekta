@@ -592,8 +592,8 @@ function closeLegal(){_legalOpenToken++;$('#legalModal')?.classList.add('hidden'
 // localStorage (saveAnalysisHistory sprema samo sažetak).
 let _previewCtx: any=null;
 const PREVIEW_CAPTIONS: any={
-  citljivo:'Ovo je Lektin prikaz teksta, ne Microsoft Word. Crvene i žute oznake pokazuju mjesta koja Lekta može točno locirati; pravila koja vrijede za cijeli dokument navedena su desno.',
-  faksimil:'Ovo je Lektin vjeran prikaz oblikovanja (font, poravnanje, margine), ne Microsoft Word: prijelomi stranica i točan razmještaj mogu se razlikovati. Crvene i žute oznake pokazuju mjesta koja Lekta može točno locirati; pravila za cijeli dokument navedena su desno.',
+  citljivo:'Lektin prikaz teksta, ne izgled iz Worda.',
+  faksimil:'Lektin prikaz oblikovanja, ne Word: prijelomi mogu biti drukčiji.',
 };
 async function openPreview(){const r=currentResult;if(!r||!r.preview?.paragraphs?.length){toast('Pregled nije dostupan za ovaj rezultat.');return}const legend=$('#previewLegend');const existence=jezik.existenceVerdictsFor(r);_previewCtx={r,flags:RP.collectAllPreviewFlags({...r,issues:openIssuesOf(r)},existence),mode:'citljivo',scroll:{},zoomState:null,zoomApi:null,anchorSelector:null};if(legend)legend.innerHTML=`<span class="pv-key"><span class="pv-swatch pv-swatch--error"></span> Treba ispraviti</span><span class="pv-key"><span class="pv-swatch pv-swatch--warning"></span> Provjeri</span><span class="pv-key"><span class="pv-swatch pv-swatch--info"></span> Informativno</span>`;$('#previewModal').classList.remove('hidden');trapModal($('#previewModal'));await renderPreviewMode();trackEvent('preview_opened',{profileId:r.details?.profileDefinitionId||''})}
 // Prebaci mod prikaza (citljivo/faksimil) bez zatvaranja modala; ista bocna lista, drugi renderer.

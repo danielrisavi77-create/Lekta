@@ -362,31 +362,31 @@
     },
     {
       "profileId": "bak-diplomski",
-      "scoredMachineCheckable": 12,
-      "scoredTotal": 12,
-      "machineCheckable": 14,
+      "scoredMachineCheckable": 13,
+      "scoredTotal": 13,
+      "machineCheckable": 15,
       "advisory": 2,
-      "ratio": 0.8571428571428571,
+      "ratio": 0.8666666666666667,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "bak-zavrsni",
-      "scoredMachineCheckable": 12,
-      "scoredTotal": 12,
-      "machineCheckable": 14,
+      "scoredMachineCheckable": 13,
+      "scoredTotal": 13,
+      "machineCheckable": 15,
       "advisory": 2,
-      "ratio": 0.8571428571428571,
+      "ratio": 0.8666666666666667,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "biolos-diplomski",
       "scoredMachineCheckable": 11,
       "scoredTotal": 11,
-      "machineCheckable": 12,
-      "advisory": 1,
-      "ratio": 0.9166666666666666,
+      "machineCheckable": 13,
+      "advisory": 2,
+      "ratio": 0.8461538461538461,
       "state": "scored",
       "lastVerified": "2026-12-20"
     },
@@ -394,21 +394,21 @@
       "profileId": "biolos-zavrsni",
       "scoredMachineCheckable": 10,
       "scoredTotal": 10,
-      "machineCheckable": 11,
-      "advisory": 1,
-      "ratio": 0.9090909090909091,
+      "machineCheckable": 12,
+      "advisory": 2,
+      "ratio": 0.8333333333333334,
       "state": "scored",
       "lastVerified": "2026-12-20"
     },
     {
       "profileId": "biotech-diplomski",
-      "scoredMachineCheckable": 6,
-      "scoredTotal": 6,
-      "machineCheckable": 7,
+      "scoredMachineCheckable": 7,
+      "scoredTotal": 7,
+      "machineCheckable": 8,
       "advisory": 1,
-      "ratio": 0.8571428571428571,
+      "ratio": 0.875,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "biotech-doktorski",
@@ -422,13 +422,13 @@
     },
     {
       "profileId": "biotech-zavrsni",
-      "scoredMachineCheckable": 5,
-      "scoredTotal": 5,
-      "machineCheckable": 6,
+      "scoredMachineCheckable": 6,
+      "scoredTotal": 6,
+      "machineCheckable": 7,
       "advisory": 1,
-      "ratio": 0.8333333333333334,
+      "ratio": 0.8571428571428571,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "cps-ekoinzenjerstvo-specijalisticki",
@@ -532,13 +532,13 @@
     },
     {
       "profileId": "efos-seminarski",
-      "scoredMachineCheckable": 13,
-      "scoredTotal": 14,
-      "machineCheckable": 14,
+      "scoredMachineCheckable": 14,
+      "scoredTotal": 15,
+      "machineCheckable": 15,
       "advisory": 1,
-      "ratio": 0.9285714285714286,
+      "ratio": 0.9333333333333333,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "efos-specijalisticki",
@@ -564,9 +564,9 @@
       "profileId": "efri-diplomski",
       "scoredMachineCheckable": 12,
       "scoredTotal": 13,
-      "machineCheckable": 12,
-      "advisory": 0,
-      "ratio": 1,
+      "machineCheckable": 13,
+      "advisory": 1,
+      "ratio": 0.9230769230769231,
       "state": "scored",
       "lastVerified": "2026-12-20"
     },
@@ -594,9 +594,9 @@
       "profileId": "efri-zavrsni",
       "scoredMachineCheckable": 12,
       "scoredTotal": 13,
-      "machineCheckable": 12,
-      "advisory": 0,
-      "ratio": 1,
+      "machineCheckable": 13,
+      "advisory": 1,
+      "ratio": 0.9230769230769231,
       "state": "scored",
       "lastVerified": "2026-12-20"
     },
@@ -762,23 +762,23 @@
     },
     {
       "profileId": "evtos-zavrsni",
-      "scoredMachineCheckable": 10,
-      "scoredTotal": 10,
-      "machineCheckable": 11,
+      "scoredMachineCheckable": 11,
+      "scoredTotal": 11,
+      "machineCheckable": 12,
       "advisory": 1,
-      "ratio": 0.9090909090909091,
+      "ratio": 0.9166666666666666,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "fazos-diplomski",
-      "scoredMachineCheckable": 11,
-      "scoredTotal": 12,
-      "machineCheckable": 11,
+      "scoredMachineCheckable": 12,
+      "scoredTotal": 13,
+      "machineCheckable": 12,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "fazos-doktorski",
@@ -792,13 +792,13 @@
     },
     {
       "profileId": "fazos-zavrsni",
-      "scoredMachineCheckable": 11,
-      "scoredTotal": 12,
-      "machineCheckable": 11,
+      "scoredMachineCheckable": 12,
+      "scoredTotal": 13,
+      "machineCheckable": 12,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "fbf-doktorski",
@@ -822,33 +822,33 @@
     },
     {
       "profileId": "fdmri-diplomski",
-      "scoredMachineCheckable": 12,
-      "scoredTotal": 12,
-      "machineCheckable": 13,
-      "advisory": 1,
-      "ratio": 0.9230769230769231,
-      "state": "scored",
-      "lastVerified": "2026-12-20"
-    },
-    {
-      "profileId": "fdmri-zavrsni",
       "scoredMachineCheckable": 13,
       "scoredTotal": 13,
       "machineCheckable": 14,
       "advisory": 1,
       "ratio": 0.9285714285714286,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "profileId": "fdmri-zavrsni",
+      "scoredMachineCheckable": 14,
+      "scoredTotal": 14,
+      "machineCheckable": 15,
+      "advisory": 1,
+      "ratio": 0.9333333333333333,
+      "state": "scored",
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "fdmz-diplomski",
-      "scoredMachineCheckable": 13,
-      "scoredTotal": 13,
-      "machineCheckable": 13,
+      "scoredMachineCheckable": 14,
+      "scoredTotal": 14,
+      "machineCheckable": 14,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "fer-diplomski",
@@ -1612,13 +1612,13 @@
     },
     {
       "profileId": "fmtu-diplomski",
-      "scoredMachineCheckable": 12,
-      "scoredTotal": 12,
-      "machineCheckable": 12,
+      "scoredMachineCheckable": 13,
+      "scoredTotal": 13,
+      "machineCheckable": 13,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "fmtu-doktorski",
@@ -1632,13 +1632,13 @@
     },
     {
       "profileId": "fmtu-zavrsni",
-      "scoredMachineCheckable": 12,
-      "scoredTotal": 12,
-      "machineCheckable": 12,
+      "scoredMachineCheckable": 13,
+      "scoredTotal": 13,
+      "machineCheckable": 13,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "foi-diplomski",
@@ -2152,23 +2152,23 @@
     },
     {
       "profileId": "grafos-diplomski",
-      "scoredMachineCheckable": 13,
-      "scoredTotal": 13,
-      "machineCheckable": 14,
+      "scoredMachineCheckable": 14,
+      "scoredTotal": 14,
+      "machineCheckable": 15,
       "advisory": 1,
-      "ratio": 0.9285714285714286,
+      "ratio": 0.9333333333333333,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "grafos-zavrsni",
-      "scoredMachineCheckable": 13,
-      "scoredTotal": 13,
-      "machineCheckable": 14,
+      "scoredMachineCheckable": 14,
+      "scoredTotal": 14,
+      "machineCheckable": 15,
       "advisory": 1,
-      "ratio": 0.9285714285714286,
+      "ratio": 0.9333333333333333,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "grf-diplomski",
@@ -2314,9 +2314,9 @@
       "profileId": "kbfdj-diplomski",
       "scoredMachineCheckable": 9,
       "scoredTotal": 9,
-      "machineCheckable": 10,
-      "advisory": 1,
-      "ratio": 0.9,
+      "machineCheckable": 11,
+      "advisory": 2,
+      "ratio": 0.8181818181818182,
       "state": "scored",
       "lastVerified": "2026-12-20"
     },
@@ -2432,13 +2432,13 @@
     },
     {
       "profileId": "ktfst-diplomski",
-      "scoredMachineCheckable": 8,
-      "scoredTotal": 8,
-      "machineCheckable": 8,
+      "scoredMachineCheckable": 9,
+      "scoredTotal": 9,
+      "machineCheckable": 9,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "ktfst-doktorski",
@@ -2452,13 +2452,13 @@
     },
     {
       "profileId": "ktfst-zavrsni",
-      "scoredMachineCheckable": 8,
-      "scoredTotal": 8,
-      "machineCheckable": 8,
+      "scoredMachineCheckable": 9,
+      "scoredTotal": 9,
+      "machineCheckable": 9,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "libertas-diplomski",
@@ -2692,23 +2692,23 @@
     },
     {
       "profileId": "mefos-diplomski",
-      "scoredMachineCheckable": 12,
-      "scoredTotal": 12,
-      "machineCheckable": 12,
+      "scoredMachineCheckable": 13,
+      "scoredTotal": 13,
+      "machineCheckable": 13,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "mefos-zavrsni",
-      "scoredMachineCheckable": 12,
-      "scoredTotal": 12,
-      "machineCheckable": 12,
+      "scoredMachineCheckable": 13,
+      "scoredTotal": 13,
+      "machineCheckable": 13,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "mefst-diplomski",
@@ -2742,13 +2742,13 @@
     },
     {
       "profileId": "mev-diplomski",
-      "scoredMachineCheckable": 12,
-      "scoredTotal": 12,
-      "machineCheckable": 13,
+      "scoredMachineCheckable": 13,
+      "scoredTotal": 13,
+      "machineCheckable": 14,
       "advisory": 1,
-      "ratio": 0.9230769230769231,
+      "ratio": 0.9285714285714286,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "mev-zavrsni",
@@ -2762,13 +2762,13 @@
     },
     {
       "profileId": "mev-zavrsni-drustveni",
-      "scoredMachineCheckable": 12,
-      "scoredTotal": 12,
-      "machineCheckable": 13,
+      "scoredMachineCheckable": 13,
+      "scoredTotal": 13,
+      "machineCheckable": 14,
       "advisory": 1,
-      "ratio": 0.9230769230769231,
+      "ratio": 0.9285714285714286,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "mfpu-diplomski",
@@ -3002,13 +3002,13 @@
     },
     {
       "profileId": "pmf-biologija-graduate",
-      "scoredMachineCheckable": 10,
-      "scoredTotal": 10,
-      "machineCheckable": 11,
+      "scoredMachineCheckable": 11,
+      "scoredTotal": 11,
+      "machineCheckable": 12,
       "advisory": 3,
-      "ratio": 0.9090909090909091,
+      "ratio": 0.9166666666666666,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "pmf-biologija-zavrsni",
@@ -3062,23 +3062,23 @@
     },
     {
       "profileId": "pmf-geologija-graduate",
-      "scoredMachineCheckable": 8,
-      "scoredTotal": 8,
-      "machineCheckable": 8,
+      "scoredMachineCheckable": 9,
+      "scoredTotal": 9,
+      "machineCheckable": 9,
       "advisory": 2,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "pmf-geologija-seminarski",
-      "scoredMachineCheckable": 7,
-      "scoredTotal": 7,
-      "machineCheckable": 7,
+      "scoredMachineCheckable": 8,
+      "scoredTotal": 8,
+      "machineCheckable": 8,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "pmf-geologija-zavrsni",
@@ -3292,13 +3292,13 @@
     },
     {
       "profileId": "pravri-diplomski",
-      "scoredMachineCheckable": 7,
-      "scoredTotal": 7,
-      "machineCheckable": 7,
+      "scoredMachineCheckable": 8,
+      "scoredTotal": 8,
+      "machineCheckable": 8,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "pravri-doktorski",
@@ -3332,13 +3332,13 @@
     },
     {
       "profileId": "pravri-zavrsni",
-      "scoredMachineCheckable": 8,
-      "scoredTotal": 8,
-      "machineCheckable": 8,
+      "scoredMachineCheckable": 9,
+      "scoredTotal": 9,
+      "machineCheckable": 9,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "pravst-diplomski",
@@ -4454,9 +4454,9 @@
       "profileId": "unizd-sociologija-diplomski",
       "scoredMachineCheckable": 15,
       "scoredTotal": 15,
-      "machineCheckable": 15,
-      "advisory": 1,
-      "ratio": 1,
+      "machineCheckable": 16,
+      "advisory": 2,
+      "ratio": 0.9375,
       "state": "scored",
       "lastVerified": "2026-12-20"
     },
@@ -4582,43 +4582,43 @@
     },
     {
       "profileId": "veleknin-zavrsni",
-      "scoredMachineCheckable": 12,
-      "scoredTotal": 12,
-      "machineCheckable": 12,
+      "scoredMachineCheckable": 13,
+      "scoredTotal": 13,
+      "machineCheckable": 13,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "veleri-diplomski",
-      "scoredMachineCheckable": 16,
-      "scoredTotal": 16,
-      "machineCheckable": 16,
+      "scoredMachineCheckable": 17,
+      "scoredTotal": 17,
+      "machineCheckable": 17,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "veleri-zavrsni",
-      "scoredMachineCheckable": 16,
-      "scoredTotal": 16,
-      "machineCheckable": 16,
+      "scoredMachineCheckable": 17,
+      "scoredTotal": 17,
+      "machineCheckable": 17,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "vevu-diplomski",
-      "scoredMachineCheckable": 11,
-      "scoredTotal": 11,
-      "machineCheckable": 11,
+      "scoredMachineCheckable": 12,
+      "scoredTotal": 12,
+      "machineCheckable": 12,
       "advisory": 1,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "vevu-fizioterapija-seminarski",
@@ -4652,13 +4652,13 @@
     },
     {
       "profileId": "vguk-zavrsni",
-      "scoredMachineCheckable": 11,
-      "scoredTotal": 11,
-      "machineCheckable": 11,
+      "scoredMachineCheckable": 12,
+      "scoredTotal": 12,
+      "machineCheckable": 12,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "vhzk-zavrsni",
@@ -4672,33 +4672,33 @@
     },
     {
       "profileId": "vkjs-diplomski",
-      "scoredMachineCheckable": 12,
-      "scoredTotal": 13,
-      "machineCheckable": 12,
+      "scoredMachineCheckable": 13,
+      "scoredTotal": 14,
+      "machineCheckable": 13,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "vkjs-seminarski",
-      "scoredMachineCheckable": 13,
-      "scoredTotal": 13,
-      "machineCheckable": 13,
+      "scoredMachineCheckable": 14,
+      "scoredTotal": 14,
+      "machineCheckable": 14,
       "advisory": 1,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "vkjs-zavrsni",
-      "scoredMachineCheckable": 12,
-      "scoredTotal": 13,
-      "machineCheckable": 12,
+      "scoredMachineCheckable": 13,
+      "scoredTotal": 14,
+      "machineCheckable": 13,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "vnt-diplomski",
@@ -4792,53 +4792,53 @@
     },
     {
       "profileId": "vub-diplomski",
-      "scoredMachineCheckable": 12,
-      "scoredTotal": 13,
-      "machineCheckable": 12,
+      "scoredMachineCheckable": 13,
+      "scoredTotal": 14,
+      "machineCheckable": 13,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "vub-sestrinstvo-diplomski-seminarski",
-      "scoredMachineCheckable": 13,
-      "scoredTotal": 14,
-      "machineCheckable": 13,
+      "scoredMachineCheckable": 14,
+      "scoredTotal": 15,
+      "machineCheckable": 14,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "vub-sestrinstvo-seminarski",
+      "scoredMachineCheckable": 14,
+      "scoredTotal": 15,
+      "machineCheckable": 14,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "profileId": "vub-zavrsni-sestrinstvo",
       "scoredMachineCheckable": 13,
-      "scoredTotal": 14,
+      "scoredTotal": 13,
       "machineCheckable": 13,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
-    },
-    {
-      "profileId": "vub-zavrsni-sestrinstvo",
-      "scoredMachineCheckable": 12,
-      "scoredTotal": 12,
-      "machineCheckable": 12,
-      "advisory": 0,
-      "ratio": 1,
-      "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "vub-zavrsni-tehnicki",
-      "scoredMachineCheckable": 12,
-      "scoredTotal": 12,
-      "machineCheckable": 12,
+      "scoredMachineCheckable": 13,
+      "scoredTotal": 13,
+      "machineCheckable": 13,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "vuka-lovstvo-seminarski",
@@ -4954,9 +4954,9 @@
       "profileId": "vus-diplomski",
       "scoredMachineCheckable": 8,
       "scoredTotal": 8,
-      "machineCheckable": 8,
-      "advisory": 0,
-      "ratio": 1,
+      "machineCheckable": 9,
+      "advisory": 1,
+      "ratio": 0.8888888888888888,
       "state": "scored",
       "lastVerified": "2026-12-20"
     },
@@ -4964,9 +4964,9 @@
       "profileId": "vus-zavrsni",
       "scoredMachineCheckable": 8,
       "scoredTotal": 8,
-      "machineCheckable": 8,
-      "advisory": 0,
-      "ratio": 1,
+      "machineCheckable": 9,
+      "advisory": 1,
+      "ratio": 0.8888888888888888,
       "state": "scored",
       "lastVerified": "2026-12-20"
     },
@@ -5054,9 +5054,9 @@
       "profileId": "zvu-specijalisticki",
       "scoredMachineCheckable": 12,
       "scoredTotal": 12,
-      "machineCheckable": 15,
-      "advisory": 3,
-      "ratio": 0.8,
+      "machineCheckable": 16,
+      "advisory": 4,
+      "ratio": 0.75,
       "state": "scored",
       "lastVerified": "2026-12-24"
     },
@@ -5064,15 +5064,15 @@
       "profileId": "zvu-zavrsni",
       "scoredMachineCheckable": 12,
       "scoredTotal": 12,
-      "machineCheckable": 15,
-      "advisory": 3,
-      "ratio": 0.8,
+      "machineCheckable": 16,
+      "advisory": 4,
+      "ratio": 0.75,
       "state": "scored",
       "lastVerified": "2026-12-24"
     }
   ],
-  "scoredMachineCheckable": 3947,
-  "scoredTotal": 4044,
+  "scoredMachineCheckable": 3986,
+  "scoredTotal": 4083,
   "scoredNonMachineCheckable": 97,
   "nonMachineCheckableByCheckId": {
     "citation-style": 66,

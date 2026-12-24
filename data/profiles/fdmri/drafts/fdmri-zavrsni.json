@@ -316,6 +316,28 @@
       "confirmedVia": "ai-1pass-batch"
     },
     {
+      "ruleId": "fdmri-zavrsni--keyword-languages",
+      "checkId": "keyword-languages",
+      "value": "hr+en",
+      "category": "scope",
+      "label": "Jezik ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fdmri-naputak-zavrsni-2024",
+      "sourcePage": "PDF str. 12",
+      "quote": "Ispod sažetka potrebno je navesti ključne riječi abecednim redom na engleskom jeziku.",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): jezik ključnih riječi upisuje se prema službenom izvoru; vlasnik izvor nije pojedinačno čitao.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "59f5eccc12445e1a7b9595ac1b88b7e0530b66ed35988d09cb89ac38678ad0df",
+      "lastVerified": "2026-12-24",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
       "ruleId": "fdmri-zavrsni--element-caption-rules",
       "checkId": "element-caption-rules",
       "value": {

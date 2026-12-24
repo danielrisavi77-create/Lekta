@@ -259,6 +259,21 @@
       "confirmedVia": "ai-1pass-batch"
     },
     {
+      "ruleId": "efri-zavrsni--keyword-languages",
+      "checkId": "keyword-languages",
+      "value": "work",
+      "category": "scope",
+      "label": "Jezik ključnih riječi",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "efri-pravilnik-zavrsni-2014",
+      "sourcePage": "Članak 3., st. 1.",
+      "quote": "Obavezni dijelovi završnog rada su: naslovnica, sažetak s ključnim riječima, sadržaj, uvod, glavna poglavlja, zaključak, literatura, popis tablica, shema, grafikona (i ostalih ilustracija), popis priloga (ako postoji) i izjava, a navedeni dijelovi rada moraju se navesti tim redoslijedom.",
+      "status": "draft",
+      "scored": false,
+      "note": "Nacrt 2026-12-24: izvor je obvezujući, a takvo pravilo smije bodovati tek kad ga potpiše i drugi čovjek (reviewedBy). Popis obveznih dijelova ne sadrži ključne riječi na engleskom."
+    },
+    {
       "ruleId": "efri-zavrsni--abstract-length",
       "checkId": "abstract-length",
       "value": {

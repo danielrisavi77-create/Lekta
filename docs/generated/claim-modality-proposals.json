@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "rules": 4044,
-  "units": 2767,
+  "rules": 4083,
+  "units": 2798,
   "proposals": [
     {
       "sourceId": "adu-montaza-diplomski",
@@ -4800,6 +4800,37 @@
     },
     {
       "sourceId": "bak-uputa-2025",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 13",
+      "value": "hr+en",
+      "quote": "Key words: Prijevod 3 – 5 ključnih riječi na engleski.",
+      "ruleCount": 2,
+      "profileIds": [
+        "bak-diplomski",
+        "bak-zavrsni"
+      ],
+      "ruleIds": [
+        "bak-diplomski--keyword-languages",
+        "bak-zavrsni--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "bak-uputa-2025",
       "checkId": "keywords",
       "sourcePage": "Sažetak (str. 12)",
       "value": {
@@ -5795,6 +5826,37 @@
       "needsHuman": true,
       "reasons": [
         "vise modalnih biljega u istoj recenici: obligation, directive"
+      ]
+    },
+    {
+      "sourceId": "biotech-upute-radovi",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 8",
+      "value": "hr+en",
+      "quote": "sažetak na engleskom jeziku s ključnim riječima",
+      "ruleCount": 2,
+      "profileIds": [
+        "biotech-diplomski",
+        "biotech-zavrsni"
+      ],
+      "ruleIds": [
+        "biotech-diplomski--keyword-languages",
+        "biotech-zavrsni--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
       ]
     },
     {
@@ -7326,6 +7388,35 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "efos-upute-studentski-2023",
+      "checkId": "keyword-languages",
+      "sourcePage": "Seminarski rad, popis obveznih dijelova",
+      "value": "work",
+      "quote": "Sažetak (200-250 riječi) i ključne riječi (3-5 riječi) na jeziku na kojem je rad napisan",
+      "ruleCount": 1,
+      "profileIds": [
+        "efos-seminarski"
+      ],
+      "ruleIds": [
+        "efos-seminarski--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
     },
     {
       "sourceId": "efos-upute-studentski-2023",
@@ -12914,6 +13005,39 @@
     },
     {
       "sourceId": "evtos-pravilnik-zavrsni-diplomski",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 7",
+      "value": "work",
+      "quote": "Završni rad treba sadržavati sljedeće cjeline: sažetak i ključne riječi na jeziku na kojem je rad napisan, uvod, glavni dio i literaturu, i to navedenim redoslijedom.",
+      "ruleCount": 1,
+      "profileIds": [
+        "evtos-zavrsni"
+      ],
+      "ruleIds": [
+        "evtos-zavrsni--keyword-languages"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "bibliography",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [
+        "bibliography"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'bibliography', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "evtos-pravilnik-zavrsni-diplomski",
       "checkId": "keywords",
       "sourcePage": "Upute za pisanje i opremanje završnih i diplomskih radova, II. Izgled završnog rada",
       "value": {
@@ -13670,6 +13794,35 @@
     },
     {
       "sourceId": "fazos-upute-diplomski-2024",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 4",
+      "value": "hr+en",
+      "quote": "Uz sažetak se navodi četiri do šest ključnih riječi (keywords).",
+      "ruleCount": 1,
+      "profileIds": [
+        "fazos-diplomski"
+      ],
+      "ruleIds": [
+        "fazos-diplomski--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "fazos-upute-diplomski-2024",
       "checkId": "keywords",
       "sourcePage": "Temeljna dokumentacijska kartica (sažetak i ključne riječi)",
       "value": {
@@ -14047,6 +14200,35 @@
       "needsHuman": true,
       "reasons": [
         "vise modalnih biljega u istoj recenici: directive, obligation"
+      ]
+    },
+    {
+      "sourceId": "fazos-upute-zavrsni-2024",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 4",
+      "value": "hr+en",
+      "quote": "Uz sažetak se navodi četiri do šest ključnih riječi (keywords).",
+      "ruleCount": 1,
+      "profileIds": [
+        "fazos-zavrsni"
+      ],
+      "ruleIds": [
+        "fazos-zavrsni--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
       ]
     },
     {
@@ -14691,6 +14873,35 @@
     },
     {
       "sourceId": "fdmri-naputak-diplomski-2025",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 10",
+      "value": "hr+en",
+      "quote": "Ispod sažetka potrebno je navesti ključne riječi abecednim redom na engleskom jeziku.",
+      "ruleCount": 1,
+      "profileIds": [
+        "fdmri-diplomski"
+      ],
+      "ruleIds": [
+        "fdmri-diplomski--keyword-languages"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fdmri-naputak-diplomski-2025",
       "checkId": "keywords",
       "sourcePage": "Naputak, 3. Tehničke upute, Tijelo diplomskog rada, Sažetak",
       "value": {
@@ -15067,6 +15278,35 @@
         "count": 1,
         "sources": [
           "mechanical"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fdmri-naputak-zavrsni-2024",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 12",
+      "value": "hr+en",
+      "quote": "Ispod sažetka potrebno je navesti ključne riječi abecednim redom na engleskom jeziku.",
+      "ruleCount": 1,
+      "profileIds": [
+        "fdmri-zavrsni"
+      ],
+      "ruleIds": [
+        "fdmri-zavrsni--keyword-languages"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
         ]
       },
       "resolved": true,
@@ -15592,6 +15832,35 @@
       "needsHuman": true,
       "reasons": [
         "vise modalnih biljega u istoj recenici: directive, obligation"
+      ]
+    },
+    {
+      "sourceId": "fdmz-upute-2025",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 10",
+      "value": "hr+en",
+      "quote": "Nakon sažetka na engleskome jeziku navode se ključne riječi na engleskome jeziku.",
+      "ruleCount": 1,
+      "profileIds": [
+        "fdmz-diplomski"
+      ],
+      "ruleIds": [
+        "fdmz-diplomski--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
       ]
     },
     {
@@ -29626,6 +29895,46 @@
     },
     {
       "sourceId": "fmtu-upute-diplomski-2025",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 10",
+      "value": "work",
+      "quote": "Rad mora sadržavati: Naslovnicu (unutarnju i vanjsku), Izjavu o autorstvu i o javnoj objavi rada, Sažetak (i ključne riječi), Sadržaj, Uvod, Osnovni tekst (s pripadajućim poglavljima i potpoglavljima), Zaključak, Bibliografiju ili Reference, Ilustracije (popis tablica i slika, ukoliko postoje u tekstu)",
+      "ruleCount": 1,
+      "profileIds": [
+        "fmtu-diplomski"
+      ],
+      "ruleIds": [
+        "fmtu-diplomski--keyword-languages"
+      ],
+      "proposedModality": "condition",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "obligation",
+        "condition"
+      ],
+      "namedScopes": [
+        "title-page",
+        "bibliography",
+        "table",
+        "heading",
+        "body"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "ublazavanje u citatu (condition): pripisivanje osi je citanje, ne uzorak",
+        "vise modalnih biljega u istoj recenici: obligation, condition",
+        "recenica imenuje vise dijelova rada: title-page, bibliography, table, heading, body"
+      ]
+    },
+    {
+      "sourceId": "fmtu-upute-diplomski-2025",
       "checkId": "keywords",
       "sourcePage": "8.3. Sažetak (i ključne riječi)",
       "value": {
@@ -30024,6 +30333,46 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "fmtu-upute-zavrsni-2025",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 10",
+      "value": "work",
+      "quote": "Rad mora sadržavati: Naslovnicu (unutarnju i vanjsku), Izjavu o autorstvu i o javnoj objavi rada, Sažetak (i ključne riječi), Sadržaj, Uvod, Osnovni tekst (s pripadajućim poglavljima i potpoglavljima), Zaključak, Bibliografiju ili Reference, Ilustracije (popis tablica i slika, ukoliko postoje u tekstu)",
+      "ruleCount": 1,
+      "profileIds": [
+        "fmtu-zavrsni"
+      ],
+      "ruleIds": [
+        "fmtu-zavrsni--keyword-languages"
+      ],
+      "proposedModality": "condition",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "obligation",
+        "condition"
+      ],
+      "namedScopes": [
+        "title-page",
+        "bibliography",
+        "table",
+        "heading",
+        "body"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "ublazavanje u citatu (condition): pripisivanje osi je citanje, ne uzorak",
+        "vise modalnih biljega u istoj recenici: obligation, condition",
+        "recenica imenuje vise dijelova rada: title-page, bibliography, table, heading, body"
+      ]
     },
     {
       "sourceId": "fmtu-upute-zavrsni-2025",
@@ -39106,6 +39455,41 @@
     },
     {
       "sourceId": "grafos-smjernice-2022",
+      "checkId": "keyword-languages",
+      "sourcePage": "2. Struktura rada",
+      "value": "hr+en",
+      "quote": "Sažetak (Summary), naslov rada i ključne riječi (Key words) moraju biti napisani na hrvatskom i engleskom jeziku.",
+      "ruleCount": 2,
+      "profileIds": [
+        "grafos-diplomski",
+        "grafos-zavrsni"
+      ],
+      "ruleIds": [
+        "grafos-diplomski--keyword-languages",
+        "grafos-zavrsni--keyword-languages"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "grafos-smjernice-2022",
       "checkId": "keywords",
       "sourcePage": "2. Struktura rada",
       "value": {
@@ -44510,6 +44894,35 @@
     },
     {
       "sourceId": "ktf-prilog3-zavrsni",
+      "checkId": "keyword-languages",
+      "sourcePage": "Prilog, obrazac engleskog sažetka",
+      "value": "hr+en",
+      "quote": "Keywords: (3-6 words)",
+      "ruleCount": 1,
+      "profileIds": [
+        "ktfst-zavrsni"
+      ],
+      "ruleIds": [
+        "ktfst-zavrsni--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "ktf-prilog3-zavrsni",
       "checkId": "keywords",
       "sourcePage": "Sažetak (predložak)",
       "value": {
@@ -44776,6 +45189,35 @@
       "needsHuman": true,
       "reasons": [
         "recenica imenuje 'heading', a os po naravi mjeri 'body'"
+      ]
+    },
+    {
+      "sourceId": "ktf-prilog4-diplomski",
+      "checkId": "keyword-languages",
+      "sourcePage": "Prilog, obrazac engleskog sažetka",
+      "value": "hr+en",
+      "quote": "Keywords: (3-6 words)",
+      "ruleCount": 1,
+      "profileIds": [
+        "ktfst-diplomski"
+      ],
+      "ruleIds": [
+        "ktfst-diplomski--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
       ]
     },
     {
@@ -50120,6 +50562,37 @@
     },
     {
       "sourceId": "mefos-upute-radovi-2025",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 9",
+      "value": "hr+en",
+      "quote": "Nakon sažetka na engleskom jeziku navode se ključne riječi na engleskom jeziku.",
+      "ruleCount": 2,
+      "profileIds": [
+        "mefos-diplomski",
+        "mefos-zavrsni"
+      ],
+      "ruleIds": [
+        "mefos-diplomski--keyword-languages",
+        "mefos-zavrsni--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "mefos-upute-radovi-2025",
       "checkId": "keywords",
       "sourcePage": "odjeljak 4.8. Sažetak (Summary)",
       "value": {
@@ -51179,6 +51652,37 @@
       "reasons": [
         "recenica imenuje vise dijelova rada: footnote, heading, body"
       ]
+    },
+    {
+      "sourceId": "mev-predlozak-prilog2",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 5",
+      "value": "hr+en",
+      "quote": "Sažetak i ključne riječi potrebno je prevesti na novoj stranici na engleski jezik.",
+      "ruleCount": 2,
+      "profileIds": [
+        "mev-diplomski",
+        "mev-zavrsni-drustveni"
+      ],
+      "ruleIds": [
+        "mev-diplomski--keyword-languages",
+        "mev-zavrsni-drustveni--keyword-languages"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
     },
     {
       "sourceId": "mev-predlozak-prilog2",
@@ -55168,6 +55672,35 @@
     },
     {
       "sourceId": "pmf-biol-upute-diplomski-2026",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 9",
+      "value": "hr+en",
+      "quote": "BASIC DOCUMENTATION CARD - sadrži iste podatke kao Temeljna dokumentacijska kartica, ali na engleskom jeziku.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pmf-biologija-graduate"
+      ],
+      "ruleIds": [
+        "pmf-biologija-graduate--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "pmf-biol-upute-diplomski-2026",
       "checkId": "keywords",
       "sourcePage": "odjeljak Dijelovi diplomskog rada, 5) Temeljna dokumentacijska kartica",
       "value": {
@@ -56056,6 +56589,35 @@
     },
     {
       "sourceId": "pmf-geol-seminar-iii-2024",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 3",
+      "value": "hr+en",
+      "quote": "Keywords: up to six words, ordered by significance according to the thesis content",
+      "ruleCount": 1,
+      "profileIds": [
+        "pmf-geologija-seminarski"
+      ],
+      "ruleIds": [
+        "pmf-geologija-seminarski--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "pmf-geol-seminar-iii-2024",
       "checkId": "keywords",
       "sourcePage": "Temeljna dokumentacijska kartica, Ključne riječi",
       "value": {
@@ -56301,6 +56863,35 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "pmf-geol-upute-diplomski-2024",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 5",
+      "value": "hr+en",
+      "quote": "Keywords: up to six words, ordered by significance according to the thesis subject",
+      "ruleCount": 1,
+      "profileIds": [
+        "pmf-geologija-graduate"
+      ],
+      "ruleIds": [
+        "pmf-geologija-graduate--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
     },
     {
       "sourceId": "pmf-geol-upute-diplomski-2024",
@@ -61079,6 +61670,41 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "pravri-upute-radovi-2023",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 5",
+      "value": "hr+en",
+      "quote": "Uz njega na stranici obvezatno stoje i ključne riječi na engl. jeziku, koje se smještaju nakon njega, pod podnaslovom Key words (3 do 5 riječi)",
+      "ruleCount": 2,
+      "profileIds": [
+        "pravri-diplomski",
+        "pravri-zavrsni"
+      ],
+      "ruleIds": [
+        "pravri-diplomski--keyword-languages",
+        "pravri-zavrsni--keyword-languages"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
+      ]
     },
     {
       "sourceId": "pravri-upute-radovi-2023",
@@ -83959,6 +84585,35 @@
     },
     {
       "sourceId": "veleknin-upute-zavrsni-2020",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 10",
+      "value": "hr+en",
+      "quote": "Sažetak i ključne riječi treba napisati i na engleskom jeziku.",
+      "ruleCount": 1,
+      "profileIds": [
+        "veleknin-zavrsni"
+      ],
+      "ruleIds": [
+        "veleknin-zavrsni--keyword-languages"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "veleknin-upute-zavrsni-2020",
       "checkId": "keywords",
       "sourcePage": "4.6. Sažetak",
       "value": {
@@ -84487,6 +85142,41 @@
     },
     {
       "sourceId": "veleri-upute-formalni-izgled",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 1",
+      "value": "work",
+      "quote": "Završni/diplomski rad sastoji se od: - korica završnog/diplomskog rada - druge unutarnje stranice - sažetka i ključnih riječi - sadržaja - uvoda - razrade teme - zaključka - popisa literature i drugih izvora podataka koji su korišteni u izradi rada",
+      "ruleCount": 2,
+      "profileIds": [
+        "veleri-diplomski",
+        "veleri-zavrsni"
+      ],
+      "ruleIds": [
+        "veleri-diplomski--keyword-languages",
+        "veleri-zavrsni--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [
+        "title-page",
+        "bibliography"
+      ],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata",
+        "recenica imenuje vise dijelova rada: title-page, bibliography"
+      ]
+    },
+    {
+      "sourceId": "veleri-upute-formalni-izgled",
       "checkId": "keywords",
       "sourcePage": "odjeljak 4. Sažetak rada i ključne riječi",
       "value": {
@@ -84886,6 +85576,35 @@
         "count": 1,
         "sources": [
           "mechanical"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "vevu-prilog4-diplomski",
+      "checkId": "keyword-languages",
+      "sourcePage": "Opće smjernice",
+      "value": "hr+en",
+      "quote": "Sažetak i ključne riječi također moraju biti prevedene na engleski jezik.",
+      "ruleCount": 1,
+      "profileIds": [
+        "vevu-diplomski"
+      ],
+      "ruleIds": [
+        "vevu-diplomski--keyword-languages"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
         ]
       },
       "resolved": true,
@@ -85596,6 +86315,35 @@
       "needsHuman": true,
       "reasons": [
         "recenica imenuje 'bibliography', a os po naravi mjeri 'body'"
+      ]
+    },
+    {
+      "sourceId": "vguk-smjernice-2026",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 6",
+      "value": "work",
+      "quote": "SUMMARY (samo za diplomski rad)",
+      "ruleCount": 1,
+      "profileIds": [
+        "vguk-zavrsni"
+      ],
+      "ruleIds": [
+        "vguk-zavrsni--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
       ]
     },
     {
@@ -86371,6 +87119,35 @@
     },
     {
       "sourceId": "vkjs-pravilnik-zavrsni-radovi-2019",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 15",
+      "value": "hr",
+      "quote": "Sažetak: na hrvatskom jeziku od 200 do 250 riječi kojim se na skraćeni način predstavlja sadržaj rada, opći prikaz teme, metodologija rada, postavljene teze i sl.",
+      "ruleCount": 1,
+      "profileIds": [
+        "vkjs-seminarski"
+      ],
+      "ruleIds": [
+        "vkjs-seminarski--keyword-languages"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "vkjs-pravilnik-zavrsni-radovi-2019",
       "checkId": "keywords",
       "sourcePage": "Prilog 6, 2.5. Sažetak",
       "value": {
@@ -86803,6 +87580,37 @@
         "count": 2,
         "sources": [
           "mechanical"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "vkjs-upute-zavrsni-diplomski-2024",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 6",
+      "value": "hr",
+      "quote": "Sažetak: na hrvatskom jeziku od 200 do 250 riječi kojim se na skraćeni način predstavlja sadržaj rada, opći prikaz teme, metodologija rada, postavljene teze i sl.",
+      "ruleCount": 2,
+      "profileIds": [
+        "vkjs-diplomski",
+        "vkjs-zavrsni"
+      ],
+      "ruleIds": [
+        "vkjs-diplomski--keyword-languages",
+        "vkjs-zavrsni--keyword-languages"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
         ]
       },
       "resolved": true,
@@ -88900,6 +89708,35 @@
     },
     {
       "sourceId": "vub-sestrinstvo-diplomski-upute-seminarski-2024",
+      "checkId": "keyword-languages",
+      "sourcePage": "Točka 11.",
+      "value": "hr+en",
+      "quote": "Sažetak i Ključne riječi na engleskom jeziku (Summary/keywords).",
+      "ruleCount": 1,
+      "profileIds": [
+        "vub-sestrinstvo-diplomski-seminarski"
+      ],
+      "ruleIds": [
+        "vub-sestrinstvo-diplomski-seminarski--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "vub-sestrinstvo-diplomski-upute-seminarski-2024",
       "checkId": "keywords",
       "sourcePage": "3. Struktura seminarskog rada, točka 10. Sažetak",
       "value": {
@@ -89341,6 +90178,35 @@
     },
     {
       "sourceId": "vub-sestrinstvo-upute-seminarski-2022",
+      "checkId": "keyword-languages",
+      "sourcePage": "Točka 11.",
+      "value": "hr+en",
+      "quote": "Sažetak i Ključne riječi na engleskom jeziku (Summary/keywords).",
+      "ruleCount": 1,
+      "profileIds": [
+        "vub-sestrinstvo-seminarski"
+      ],
+      "ruleIds": [
+        "vub-sestrinstvo-seminarski--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "vub-sestrinstvo-upute-seminarski-2022",
       "checkId": "keywords",
       "sourcePage": "3. Struktura seminarskog rada, točka 10. Sažetak",
       "value": {
@@ -89754,6 +90620,35 @@
     },
     {
       "sourceId": "vub-sestrinstvo-upute-zavrsni",
+      "checkId": "keyword-languages",
+      "sourcePage": "Poglavlje 1., točka 14.",
+      "value": "hr+en",
+      "quote": "Sažetak i Ključne riječi na engleskom jeziku (Summary/keywords).",
+      "ruleCount": 1,
+      "profileIds": [
+        "vub-zavrsni-sestrinstvo"
+      ],
+      "ruleIds": [
+        "vub-zavrsni-sestrinstvo--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "vub-sestrinstvo-upute-zavrsni",
       "checkId": "keywords",
       "sourcePage": "1. Struktura završnog rada, točka 13. Sažetak",
       "value": {
@@ -90144,6 +91039,38 @@
       "needsHuman": true,
       "reasons": [
         "recenica imenuje 'bibliography', a os po naravi mjeri 'body'"
+      ]
+    },
+    {
+      "sourceId": "vub-tehnicki-upute-zavrsni",
+      "checkId": "keyword-languages",
+      "sourcePage": "Poglavlje 1., točka 11.",
+      "value": "hr+en",
+      "quote": "Sažetak, naslov i ključne riječi na engleskom jeziku (Abstract, Title, Keywords).",
+      "ruleCount": 1,
+      "profileIds": [
+        "vub-zavrsni-tehnicki"
+      ],
+      "ruleIds": [
+        "vub-zavrsni-tehnicki--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "heading",
+      "modalityMarks": [],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata",
+        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
       ]
     },
     {
@@ -90577,6 +91504,35 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "vub-upute-diplomski-2025",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 21",
+      "value": "hr+en",
+      "quote": "Ispod sažetka na engleskom navodi se 3 do 5 ključnih riječi koje najbolje opisuju temu rada.",
+      "ruleCount": 1,
+      "profileIds": [
+        "vub-diplomski"
+      ],
+      "ruleIds": [
+        "vub-diplomski--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
     },
     {
       "sourceId": "vub-upute-diplomski-2025",
