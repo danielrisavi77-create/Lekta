@@ -13,7 +13,7 @@ import { PDF_GRANICE, pdfToDocx, PdfUvozGreska, type PdfImport } from '../src/im
 import { pdfToDocxUPozadini } from '../src/import/pdf/pdf-uvoz-client';
 import { opisiFont, prepoznajProgram, slozi, velicina } from '../src/import/pdf/fontovi';
 import { nemjerljivoZaRad, NEMJERLJIVO_UVIJEK } from '../src/import/pdf/nemjerljivo';
-import { izracunajProred, spojRedaka, type Rad } from '../src/import/pdf/raspored';
+import { izracunajProred, oznaciNaslove, spojRedaka, type Element, type Rad } from '../src/import/pdf/raspored';
 import { sloziDijakritike, uRetke } from '../src/import/pdf/retci';
 import { nadjiTablice } from '../src/import/pdf/tablice';
 import type { Okvir, SirovaStranica, Znak } from '../src/import/pdf/tipovi';
@@ -211,6 +211,21 @@ describe('uvoz PDF-a: pravila', () => {
     expect(spojRedaka('jedan dva', 'tri', o)).toEqual({ razmak: true, bezCrtice: false });
     expect(spojRedaka('https://example.org/zbirka/', 'rad.html', o).razmak).toBe(false);
     expect(spojRedaka('https://example.org/zbirka', '(pristupljeno 3. 5. 2026.)', o).razmak).toBe(true);
+  });
+
+  it('naslov nije stavka popisa, redak tablice, komad adrese ni podebljan uvod recenice', () => {
+    const odlomak = (...dijelovi: [string, boolean, number?][]): Element => ({
+      vrsta: 'p', tekst: dijelovi.map(([t]) => t).join(''), dijelovi: dijelovi.map(([t, bold, vel = 12]) => ({ t, bold, vel })),
+      naslov: 0, sadrzaj: 0, stranica: 3, poravnanje: 'left', uStupcima: false,
+    } as unknown as Element);
+    const obican = (): Element => odlomak(['Običan odlomak koji razdvaja naslove i zato je dovoljno dug da ne liči ni na što drugo.', false]);
+    const redci: Element[] = [odlomak(['1. Uvod', true, 14]), obican(), odlomak(['Tehnički SEO', true, 11]), obican(),
+      odlomak(['4. zastrašivanje stanovništva', true, 14]), obican(), odlomak(['III. završna', true]), obican(),
+      odlomak(['170 Synchrotron', true, 14]), obican(), odlomak(['3 Cijev 1 ST 2 Postolje 1 St 37', false, 14]), obican(),
+      odlomak(['of-Fixing-Defects [Pristupano 29.07.2024.]', true, 14]), obican(), odlomak(['Brzo odbacujuće prototipiranje ', true], ['koristi se', false]), obican(),
+      odlomak(['3.1. Prednosti', true])];
+    oznaciNaslove(redci, 12);
+    expect(redci.flatMap((e) => (e.vrsta === 'p' && e.naslov ? [`${e.naslov} ${e.tekst}`] : []))).toEqual(['1 1. Uvod', '2 Tehnički SEO', '2 3.1. Prednosti']);
   });
 
   it('prored: Wordov visekratnik i LaTeXov baselineskip', () => {
