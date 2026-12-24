@@ -99,7 +99,7 @@ describe('faza popravka', () => {
     };
     const panel = (): void => {
       document.getElementById('repairPanelMount')!.innerHTML =
-        '<div data-sazetak>Odabrano: 3</div><div data-privacy-prijelaz></div><button class="lekta-repair-panel__download">Popravi</button>';
+        '<div data-sazetak>Odabrano: 3<button class="lekta-repair-trigger__btn">Prilagodi</button></div><div data-privacy-prijelaz></div><button class="lekta-repair-panel__download">Popravi</button>';
     };
 
     it('uzak zaslon: vrh panela, da sazetak odabira ostane na ekranu; fokus ne skace na gumb ispod', () => {
@@ -108,7 +108,16 @@ describe('faza popravka', () => {
       const u = uredaj(true);
       try { enterRepairPhase(null, document); } finally { u.vrati(); }
       expect(u.doskocio).toEqual([[document.getElementById('repairView'), 'start']]);
-      expect(document.activeElement?.id).toBe('repairViewTitle');
+      expect(document.activeElement?.className).toBe('lekta-repair-trigger__btn');
+    });
+
+    it('uzak zaslon: skriveni checkboxi prije gumba ne progutaju fokus', () => {
+      renderView('rezultat', document);
+      panel();
+      document.getElementById('repairPanelMount')!.insertAdjacentHTML('afterbegin', '<input type="checkbox" style="display:none">');
+      const u = uredaj(true);
+      try { enterRepairPhase(null, document); } finally { u.vrati(); }
+      expect(document.activeElement?.className).toBe('lekta-repair-trigger__btn');
     });
 
     it('sirok zaslon: kao dosad, na privolu i glavni gumb', () => {

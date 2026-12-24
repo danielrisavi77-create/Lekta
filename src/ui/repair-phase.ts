@@ -50,14 +50,15 @@ export function enterRepairPhase(opener: HTMLElement | null = null, doc: Documen
 
   const glatko = doc.defaultView && motionReduced(doc.defaultView) ? 'auto' : 'smooth';
   // UZAK ZASLON slijece na VRH: privola je ondje toliko nisko da sazetak odabira ostane iznad
-  // ekrana, pa korisnik potvrdjuje nesto sto ne vidi. Fokus ide na naslov, ne na gumb izvan kadra
-  // i ne na prvi gumb popisa ("Uredi..."), sto je bio stari kvar.
+  // ekrana, pa korisnik potvrdjuje nesto sto ne vidi. Fokus ide na kontrolu uz sazetak, ne na
+  // gumb izvan kadra.
   const vrh = doc.getElementById('repairView');
-  const naslov = doc.getElementById('repairViewTitle');
-  if (vrh && naslov && uzakZaslon(doc.defaultView)) {
+  if (vrh && uzakZaslon(doc.defaultView)) {
     vrh.scrollIntoView({ behavior: glatko as ScrollBehavior, block: 'start' });
-    naslov.setAttribute('tabindex', '-1');
-    naslov.focus({ preventScroll: true });
+    // Gumb uz sazetak je u kadru. Ne "prva kontrola": panel pocinje skrivenim checkboxima.
+    const prva = mount.querySelector<HTMLElement>('.lekta-repair-trigger__btn:not(:disabled)') ?? repairLanding(mount).focus;
+    if (!prva) mount.setAttribute('tabindex', '-1');
+    (prva ?? (mount as HTMLElement)).focus({ preventScroll: true });
     return true;
   }
 
