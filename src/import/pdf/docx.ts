@@ -1,0 +1,118 @@
+/** Model rada u interni .docx. Ulaz je analize; korisnik ga nikad ne dobiva. */
+import { writeZip } from '../../repair/zip-codec';
+import type { Dio, Odsjecak, Rad } from './raspored';
+
+const W = 'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"';
+const GLAVA = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
+const SEKCIJA = 'application/vnd.openxmlformats-officedocument.wordprocessingml';
+const ODNOS = 'http://schemas.openxmlformats.org/officeDocument/2006/relationships';
+
+const xml = (t: string): string => [...t].filter((c) => { const k = c.codePointAt(0) ?? 0; return k === 9 || k === 10 || (k >= 32 && !(k >= 0xd800 && k <= 0xdfff) && k !== 0xfffe && k !== 0xffff); }).join('')
+  .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const cm = (x: number): number => Math.round(x * 567);
+const pt = (x: number): number => Math.round(x * 20);
+const font = (ime: string): string => (ime ? `<w:rFonts w:ascii="${xml(ime)}" w:hAnsi="${xml(ime)}" w:cs="${xml(ime)}"/>` : '');
+
+function run(d: Dio, osnova: { font: string; vel: number }): string {
+  if (d.fusnota !== undefined) return `<w:r><w:rPr><w:vertAlign w:val="superscript"/></w:rPr><w:footnoteReference w:id="${d.fusnota}"/></w:r>`;
+  if (!d.t) return '';
+  const p = font(d.font === osnova.font ? '' : d.font) + (d.bold ? '<w:b/>' : '') + (d.italic ? '<w:i/>' : '')
+    + (d.vel !== osnova.vel ? `<w:sz w:val="${Math.round(d.vel * 2)}"/>` : '') + (d.indeks ? '<w:vertAlign w:val="superscript"/>' : '');
+  return `<w:r>${p ? `<w:rPr>${p}</w:rPr>` : ''}<w:t xml:space="preserve">${xml(d.t)}</w:t></w:r>`;
+}
+
+const polje = (instr: string, sadrzaj: string): string =>
+  `<w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> ${instr} </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r>${sadrzaj}<w:r><w:fldChar w:fldCharType="end"/></w:r>`;
+
+export async function sloziDocx(rad: Rad): Promise<Uint8Array> {
+  const osnova = { font: '', vel: rad.velicina };
+  const [gore, desno, dolje, lijevo] = rad.margine;
+  const dio = rad.brojUZaglavlju ? 'header' : 'footer';
+  const imaBroj = rad.odsjecci.some((o) => o.oblik);
+  const sekt = (o: Odsjecak, prvi: boolean): string => {
+    const broj = o.oblik
+      ? `<w:${dio}Reference w:type="default" r:id="rIdBroj"/>` : imaBroj ? `<w:${dio}Reference w:type="default" r:id="rIdPrazno"/>` : '';
+    const nastavlja = prvi || o.pocetak === null;
+    return `<w:sectPr>${broj}<w:pgSz w:w="${pt(rad.format[0])}" w:h="${pt(rad.format[1])}"/>`
+      + `<w:pgMar w:top="${cm(gore)}" w:right="${cm(desno)}" w:bottom="${cm(dolje)}" w:left="${cm(lijevo)}" w:header="708" w:footer="708" w:gutter="0"/>`
+      + (o.oblik ? `<w:pgNumType w:fmt="${o.oblik}"${nastavlja && o.pocetak === 1 || !nastavlja ? ` w:start="${o.pocetak ?? 1}"` : ''}/>` : '') + '</w:sectPr>';
+  };
+
+  let tijelo = '';
+  let ods = 0;
+  let id = 0;
+  // Prijelom odsjecka ide u svojstva zadnjeg odlomka prije nove stranice.
+  const zatvoriOdsjecak = (): void => {
+    const s = sekt(rad.odsjecci[ods], ods === 0);
+    const kraj = tijelo.lastIndexOf('</w:pPr>');
+    const zadnjiP = tijelo.lastIndexOf('<w:p>');
+    if (tijelo.endsWith('</w:p>') && kraj > zadnjiP) tijelo = `${tijelo.slice(0, kraj)}${s}${tijelo.slice(kraj)}`;
+    else tijelo += `<w:p><w:pPr>${s}</w:pPr></w:p>`;
+    ods++;
+  };
+  const stavke = rad.elementi.flatMap((e, i) => (e.vrsta === 'p' && e.sadrzaj ? [i] : []));
+  // Polje sadrzaja obuhvaca prvi neprekinuti niz stavki (popisi slika su iza drugog naslova).
+  const pocetakToc = stavke[0] ?? -1;
+  let krajToc = pocetakToc;
+  while (stavke.includes(krajToc + 1)) krajToc++;
+
+  rad.elementi.forEach((e, i) => {
+    while (ods + 1 < rad.odsjecci.length && e.stranica >= rad.odsjecci[ods + 1].od && tijelo) zatvoriOdsjecak();
+    if (e.vrsta === 't') {
+      const n = Math.max(...e.tablica.redovi.map((r) => r.length));
+      const sir = Math.floor(9000 / n);
+      tijelo += `<w:tbl><w:tblPr><w:tblStyle w:val="TableGrid"/><w:tblW w:w="0" w:type="auto"/></w:tblPr><w:tblGrid>${`<w:gridCol w:w="${sir}"/>`.repeat(n)}</w:tblGrid>`
+        + e.tablica.redovi.map((r) => `<w:tr>${Array.from({ length: n }, (_v, c) => `<w:tc><w:tcPr><w:tcW w:w="${sir}" w:type="dxa"/></w:tcPr><w:p><w:pPr></w:pPr>${r[c] ? run({ t: r[c], font: '', vel: rad.velicina, bold: false, italic: false, indeks: false }, osnova) : ''}</w:p></w:tc>`).join('')}</w:tr>`).join('') + '</w:tbl>';
+      return;
+    }
+    if (e.vrsta === 's') {
+      id++;
+      const w = Math.round(e.w * 12700);
+      const h = Math.round(e.h * 12700);
+      tijelo += `<w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><wp:extent cx="${w}" cy="${h}"/><wp:docPr id="${id}" name="Slika ${id}"/></wp:inline></w:drawing></w:r></w:p>`;
+      return;
+    }
+    const stil = e.naslov ? `Heading${e.naslov}` : e.sadrzaj ? `TOC${e.sadrzaj}` : '';
+    const pPr = (stil ? `<w:pStyle w:val="${stil}"/>` : '') + (e.novaStranica ? '<w:pageBreakBefore/>' : '')
+      + (e.visecaUvlaka ? '<w:ind w:left="709" w:hanging="709"/>' : '') + `<w:jc w:val="${e.poravnanje}"/>`;
+    let runovi = e.dijelovi.map((d) => run(d, osnova)).join('');
+    if (e.sadrzaj && e.stranicaStavke) runovi += `<w:r><w:tab/><w:t>${xml(e.stranicaStavke)}</w:t></w:r>`;
+    if (i === pocetakToc && pocetakToc === krajToc) runovi = polje('TOC \\o "1-3"', runovi);
+    else if (i === pocetakToc) runovi = polje('TOC \\o "1-3"', runovi).replace(/<w:r><w:fldChar w:fldCharType="end"\/><\/w:r>$/, '');
+    else if (i === krajToc && pocetakToc >= 0) runovi += '<w:r><w:fldChar w:fldCharType="end"/></w:r>';
+    tijelo += `<w:p><w:pPr>${pPr}</w:pPr>${runovi}</w:p>`;
+  });
+  tijelo += sekt(rad.odsjecci[ods], ods === 0);
+
+  const naslovi = [1, 2, 3, 4, 5, 6].map((n) => `<w:style w:type="paragraph" w:styleId="Heading${n}"><w:name w:val="heading ${n}"/><w:basedOn w:val="Normal"/><w:pPr><w:outlineLvl w:val="${n - 1}"/></w:pPr></w:style>`).join('');
+  const stavkeStila = [1, 2, 3, 4].map((n) => `<w:style w:type="paragraph" w:styleId="TOC${n}"><w:name w:val="toc ${n}"/><w:basedOn w:val="Normal"/></w:style>`).join('');
+  const stilovi = `${GLAVA}<w:styles ${W}><w:docDefaults><w:rPrDefault><w:rPr>${font(rad.font)}<w:sz w:val="${Math.round(rad.velicina * 2)}"/></w:rPr></w:rPrDefault></w:docDefaults>`
+    + `<w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/><w:pPr><w:spacing w:line="${Math.round(rad.prored * 240)}" w:lineRule="auto"/></w:pPr></w:style>`
+    + `<w:style w:type="paragraph" w:styleId="FootnoteText"><w:name w:val="footnote text"/><w:basedOn w:val="Normal"/><w:pPr>${rad.proredFusnota ? `<w:spacing w:line="${Math.round(rad.proredFusnota * 240)}" w:lineRule="auto"/>` : ''}</w:pPr></w:style>`
+    + `<w:style w:type="table" w:styleId="TableGrid"><w:name w:val="Table Grid"/></w:style>${naslovi}${stavkeStila}</w:styles>`;
+  const biljeske = `${GLAVA}<w:footnotes ${W}><w:footnote w:type="separator" w:id="-1"><w:p><w:r><w:separator/></w:r></w:p></w:footnote><w:footnote w:type="continuationSeparator" w:id="0"><w:p><w:r><w:continuationSeparator/></w:r></w:p></w:footnote>`
+    + rad.fusnote.map((f) => `<w:footnote w:id="${f.id}"><w:p><w:pPr><w:pStyle w:val="FootnoteText"/></w:pPr><w:r><w:rPr><w:vertAlign w:val="superscript"/></w:rPr><w:footnoteRef/></w:r><w:r><w:t xml:space="preserve"> </w:t></w:r>${f.dijelovi.map((d) => run(d, osnova)).join('')}</w:p></w:footnote>`).join('') + '</w:footnotes>';
+  const oznaka = dio === 'header' ? 'hdr' : 'ftr';
+  const rubni = (sadrzaj: string): string => `${GLAVA}<w:${oznaka} ${W}><w:p><w:pPr><w:jc w:val="${rad.polozajBroja}"/></w:pPr>${sadrzaj}</w:p></w:${oznaka}>`;
+
+  const dijelovi: [string, string, string | null, string | null][] = [
+    ['word/document.xml', `${GLAVA}<w:document ${W}><w:body>${tijelo}</w:body></w:document>`, `${SEKCIJA}.document.main+xml`, null],
+    ['word/styles.xml', stilovi, `${SEKCIJA}.styles+xml`, 'styles'],
+    ['docProps/app.xml', `${GLAVA}<Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties"><Pages>${rad.stranica}</Pages></Properties>`, 'application/vnd.openxmlformats-officedocument.extended-properties+xml', null],
+  ];
+  if (rad.fusnote.length) dijelovi.push(['word/footnotes.xml', biljeske, `${SEKCIJA}.footnotes+xml`, 'footnotes']);
+  if (imaBroj) {
+    dijelovi.push([`word/${dio}1.xml`, rubni(polje('PAGE', '<w:r><w:t>1</w:t></w:r>')), `${SEKCIJA}.${dio}+xml`, dio]);
+    dijelovi.push([`word/${dio}2.xml`, rubni(''), `${SEKCIJA}.${dio}+xml`, dio]);
+  }
+  const idVeze = (ime: string): string => (/(?:header|footer)1/.test(ime) ? 'rIdBroj' : /(?:header|footer)2/.test(ime) ? 'rIdPrazno' : `rId${ime.replace(/\W/g, '')}`);
+  const tipovi = `${GLAVA}<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/>${dijelovi.map(([ime, , tip]) => `<Override PartName="/${ime}" ContentType="${tip}"/>`).join('')}</Types>`;
+  const veze = (popis: string): string => `${GLAVA}<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${popis}</Relationships>`;
+  const kodiraj = new TextEncoder();
+  return writeZip([
+    ['[Content_Types].xml', tipovi],
+    ['_rels/.rels', veze(`<Relationship Id="rId1" Type="${ODNOS}/officeDocument" Target="word/document.xml"/><Relationship Id="rId2" Type="${ODNOS}/extended-properties" Target="docProps/app.xml"/>`)],
+    ['word/_rels/document.xml.rels', veze(dijelovi.flatMap(([ime, , , vrsta]) => (vrsta ? [`<Relationship Id="${idVeze(ime)}" Type="${ODNOS}/${vrsta}" Target="${ime.replace('word/', '')}"/>`] : [])).join(''))],
+    ...dijelovi.map(([ime, sadrzaj]) => [ime, sadrzaj]),
+  ].map(([name, sadrzaj]) => ({ name, data: kodiraj.encode(sadrzaj) })));
+}
