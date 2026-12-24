@@ -261,10 +261,26 @@ cijelu stavku, pa je korisnik vidio samo rucni nalaz bez objasnjenja. Razlog sad
 kad profil nudi umetanje, a nijedan dio nema mjesto. Izvor: `src/analysis/required-section-reason.ts`. Gard:
 `tests/required-section-reason.test.ts`, mutacije u `tests/gate-mutations-repair-razlog-umetanja.test.ts`.
 
-**Popis na kraju rada kao susjed (OTVORENO, izmjereno 2026-12-24, nitko ne drzi):** susjed po redu profila ima
-prednost pred uvodom. Kad je "Popis slika" iza tijela rada, "Keywords" se nudi ispred njega, na kraju rada
-(npr. `fpzg--final--prijediplomski--uskladjen`, odlomak 161). Vidjeno samo kad se trazi svih 9 dijelova, ne u
-vlastitim profilima fixtura. Mjesto: `orderNeighbor` u `src/analysis/required-sections-structure.ts`.
+**Popis na kraju rada kao susjed: IZMJERENO 2026-12-24, kod se ne mijenja.** Pravilo "susjed samo s iste
+strane uvoda" pokvarilo bi ispravne ponude. Provjereni su svi profili s barem dva obvezna dijela i svi rasporedi
+u kojima je svaki dio izostavljen, ispred uvoda ili iza literature:
+
+    profili koji nude umetanje   sazetak uz popis ili priloge na kraju rada: 3 ponude u 2 profila
+                                 (`ffzg-arheologija-graduate` sazetak i abstract uz "Popis slika",
+                                 `ffzg-povijest-umjetnosti-diplomski` summary uz "Prilozi"). Izvor obaju
+                                 profila sazetak trazi na kraju rada, pa su sve 3 na dobrom mjestu.
+    profili bez pravila          isti raspored moguc je u 5 (`fsb-zavrsni`, `fsb-diplomski`, `erf-diplomski`,
+                                 `aspira-zavrsni`, `aspira-diplomski`), ali se korisniku ne nudi. Provjeriti
+                                 prije nego neki od njih dobije `required-section-rules`.
+    fixture, vlastiti profil     0
+
+**Prednji dijelovi idu ispred uvoda i kad ih izvor trazi na kraju (OTVORENO, izmjereno 2026-12-24, nitko ne
+drzi):** kad nema susjeda, mjesto je uvijek uvod, bez obzira na izvor. U radu koji ima samo uvod to je 26 ponuda
+u 14 profila, i nijedna se ne slaze s redom u citatu vlastitog pravila. Deset FPZG profila izricito kaze "Na
+samom kraju rada potrebno je napisati njegov sazetak"; `ffzg-povijest-umjetnosti-diplomski` kaze "Na kraju rada
+donosi se SUMMARY"; `ffzg-arheologija-graduate`, `ffzg-sociologija-diplomski` i `unizd-tko-diplomski` sazetak
+(arheologija i popis slika) nabrajaju iza zakljucka. Zatvoreni krug to danas tvrdi kao ispravno. Mjesto:
+`introPlace` i `findAnchor` u `src/analysis/required-sections-structure.ts`; strana bi morala doci iz profila.
 
 **Ostali fixeri s istim brojanjem: izmjereno pa zatvoreno u kodu 2026-12-24.**
 
