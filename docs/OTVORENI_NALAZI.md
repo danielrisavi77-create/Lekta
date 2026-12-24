@@ -247,12 +247,24 @@ davao je `stale-anchor` i cijeli je popravak izostao. Sada broji zajednickom enu
 okvirom daje bajtovno isti popravak kao bez njega. Gard: `tests/repair-box-fixers.test.ts`, mutacija u
 `tests/gate-mutations-repair-okvir-fixeri.test.ts`.
 
-**Umetanje obveznog dijela bez okvira, drugi korijen (OTVORENO, izmjereno 2026-12-24, nitko ne drzi):**
-(1) rad u kojem nema odlomka s rijeci "uvod" dobiva "Abstract" ISPRED zadnjeg odlomka s tekstom, dakle
-ispred zadnjeg zapisa literature; (2) naslov rada koji sadrzi rijec "uvod" ("Uvod u izmisljenu
-politologiju") uzima se kao uvod, pa dio zavrsi ispred naslovnice. Oboje bez upozorenja, uz pouzdanost
-`medium` i predodabir. Mjesto: `analyzeRequiredSectionsStructure`, izbor `intro` i zadnja mogucnost u
-`findAnchor`.
+**Umetanje obveznog dijela bez okvira, drugi korijen: ZATVORENO u kodu 2026-12-24.** Rad bez uvoda dobivao
+je "Abstract" ispred zadnjeg zapisa literature, a naslov rada "Uvod u izmisljenu politologiju" uzimao se kao
+uvod. Sada je uvod samo naslov kojem je to cijeli tekst, ili prvi naslov prve razine "Uvod u ..." iza jedinog
+sadrzaja; bez uvoda i bez susjednog obveznog dijela ne nudi se nista osim priloga na kraju rada, a razlog je u
+upozorenju kandidata. Na commitanim fixturama ostalo je 17 od 23 ponude, a svih 6 izgubljenih bilo je na
+proizvoljnom mjestu. Gard: `tests/required-section-safe-place.test.ts`, mutacije u
+`tests/gate-mutations-repair-sigurno-mjesto.test.ts`, umetanje u `tests/repair-closed-loop.test.ts`.
+
+**Razlog se ne vidi kad nijedan dio nema mjesto: ZATVORENO u kodu 2026-12-24.** `hasRepairTarget` tada izbaci
+cijelu stavku, pa je korisnik vidio samo rucni nalaz bez objasnjenja. Razlog sada pise u opisu nalaza
+"Dijelovi verificiranog profila", pa ga nose i kartica i popis rucnih stavki; bodovi su isti. Dodaje se samo
+kad profil nudi umetanje, a nijedan dio nema mjesto. Izvor: `src/analysis/required-section-reason.ts`. Gard:
+`tests/required-section-reason.test.ts`, mutacije u `tests/gate-mutations-repair-razlog-umetanja.test.ts`.
+
+**Popis na kraju rada kao susjed (OTVORENO, izmjereno 2026-12-24, nitko ne drzi):** susjed po redu profila ima
+prednost pred uvodom. Kad je "Popis slika" iza tijela rada, "Keywords" se nudi ispred njega, na kraju rada
+(npr. `fpzg--final--prijediplomski--uskladjen`, odlomak 161). Vidjeno samo kad se trazi svih 9 dijelova, ne u
+vlastitim profilima fixtura. Mjesto: `orderNeighbor` u `src/analysis/required-sections-structure.ts`.
 
 **Ostali fixeri s istim brojanjem: izmjereno pa zatvoreno u kodu 2026-12-24.**
 

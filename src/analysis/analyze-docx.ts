@@ -34,7 +34,7 @@ import { analyzeNumericConsistency } from '../audits/numeric-consistency';
 import { detectTitleWorkTypeMarker } from '../report/work-type-estimate';
 import { analyzeSectionStructure, readPageStart } from './section-structure';
 import { buildTriage } from './triage';
-import { announcementChecks, wholeWorkDoc } from './whole-work';
+import { announcementChecks, wholeWorkDoc, withElementMentions } from './whole-work';
 import { analyzeElementStructure } from './element-structure';
 import { withoutCaptionListEntries } from './caption-lists';
 import { analyzeBibliographyStructure, hasUnfilledTemplateField, unfilledTemplateLabels } from './bibliography-structure';
@@ -46,6 +46,7 @@ import { analyzeFieldIntegrity, scanDocumentFields, manualTocCandidates, isBodyC
 import { analyzeTypographyStructure } from './typography-structure';
 import { analyzeConsistencyStructure } from './consistency-structure';
 import { analyzeRequiredSectionsStructure } from './required-sections-structure';
+import { addMissingPlaceReason } from './required-section-reason';
 import { BASIC_SECTION_LABEL, detectScoredSections } from './scored-sections';
 import { analyzeLinkDoiStructure } from './link-doi-structure';
 import { inspectionCoverageFromPackage, inspectionCoverageUnavailable } from './inspection-coverage';
@@ -405,8 +406,8 @@ ok=!missingTitle.length;checks.push(makeCheck('structure','Elementi naslovne str
  const malformed=paragraphs.filter(p=>/(https?:\/\/\S*\s+\S*\.(com|org|hr|net)|https?:\/\/[^\s]*[<>{}])/i.test(p.text));checks.push(makeCheck('elements','Oblik poveznica',malformed.length?'warn':'pass',profile.scoreElements===false?0:(malformed.length?1:3),profile.scoreElements===false?0:3,malformed.length?`${malformed.length} potencijalno problematičnih poveznica`:'Nisu pronađene očito neispravne poveznice',malformed.length?atParagraphs(issue('warning','elements','Moguće neispravno zapisane poveznice',malformed.slice(0,5).map(p=>`odlomak ${p.index}`).join(', ')),malformed.map(p=>p.index)):null));
  for(const c of evaluateEmptyParagraphs(_structEval))checks.push(c);
  applyCitationChoice(checks, profile, settings);
- checks.push(...announcementChecks(wholeWorkDoc(paragraphs),settings));
- for(const c of checks)if(c.issue)issues.push(c.issue);onProgress(96,'Izračunavam ocjenu usklađenosti');const _typoAll=typoLint(paragraphs.map(p=>p.text),refData.start),_typoReport={summary:typoLintSummary(_typoAll),findings:_typoAll.slice(0,200),truncated:_typoAll.length>200};const _registerAll=registerLint(paragraphs.map(p=>p.text)),_registerReport={summary:registerLintSummary(_registerAll),findings:_registerAll.slice(0,200),truncated:_registerAll.length>200};const _grammarAll=grammarLint(paragraphs.map(p=>p.text)),_grammarReport={summary:grammarLintSummary(_grammarAll),findings:_grammarAll.slice(0,200),truncated:_grammarAll.length>200};const _submissionAll=submissionLint({paragraphs:paragraphs.map((p: any)=>({index:p.index,text:p.text,headingLevel:p.headingLevel})),citations,references:refs,referencesStart:refData.start,language:settings.language||'hr',currentYear:new Date().getFullYear()}),_submissionReport={summary:submissionLintSummary(_submissionAll),findings:_submissionAll.slice(0,200),truncated:_submissionAll.length>200};const _numericConsistency=analyzeNumericConsistency({paragraphs:citationParagraphs}),scoredChecks=checks.filter(c=>c.max>0),max=scoredChecks.reduce((s,c)=>s+c.max,0),earned=scoredChecks.reduce((s,c)=>s+c.earned,0),score=max?Math.round(earned/max*100):null;const categories: any=categoryTotals(scoredChecks);const _introParagraphIndex=paragraphs.find((p: any)=>['uvod','introduction'].includes(sectionName(p.text)))?.index??null;
+ const _wholeWork=wholeWorkDoc(paragraphs);checks.push(...announcementChecks(_wholeWork,settings));
+ for(const c of checks)if(c.issue)issues.push(c.issue);onProgress(96,'Izračunavam ocjenu usklađenosti');const _typoAll=typoLint(paragraphs.map(p=>p.text),refData.start),_typoReport={summary:typoLintSummary(_typoAll),findings:_typoAll.slice(0,200),truncated:_typoAll.length>200};const _registerAll=registerLint(paragraphs.map(p=>p.text)),_registerReport={summary:registerLintSummary(_registerAll),findings:_registerAll.slice(0,200),truncated:_registerAll.length>200};const _grammarAll=grammarLint(paragraphs.map(p=>p.text)),_grammarReport={summary:grammarLintSummary(_grammarAll),findings:_grammarAll.slice(0,200),truncated:_grammarAll.length>200};const _submissionAll=withElementMentions(submissionLint({paragraphs:paragraphs.map((p: any)=>({index:p.index,text:p.text,headingLevel:p.headingLevel})),citations,references:refs,referencesStart:refData.start,language:settings.language||'hr',currentYear:new Date().getFullYear()}),_wholeWork,footnotes,settings),_submissionReport={summary:submissionLintSummary(_submissionAll),findings:_submissionAll.slice(0,200),truncated:_submissionAll.length>200};const _numericConsistency=analyzeNumericConsistency({paragraphs:citationParagraphs}),scoredChecks=checks.filter(c=>c.max>0),max=scoredChecks.reduce((s,c)=>s+c.max,0),earned=scoredChecks.reduce((s,c)=>s+c.earned,0),score=max?Math.round(earned/max*100):null;const categories: any=categoryTotals(scoredChecks);const _introParagraphIndex=paragraphs.find((p: any)=>['uvod','introduction'].includes(sectionName(p.text)))?.index??null;
 // K7: sidro za umetanje TOC polja = odlomak naslova "Sadrzaj" (isti kriterij kao tocEntryParagraphs);
 // hasTocField = postoji li VEC zivo TOC polje (fldSimple/instrText/sdt docPartGallery) u sirovom XML-u
 // (docText je cijeli word/document.xml), da repair-items ne nudi umetanje kad polje vec postoji.
@@ -466,6 +467,7 @@ export async function analyzeDocx(file: File, profile: any, settings: any, onPro
       profileRequiredSections: profile.effectiveRules?.requiredSections || profile.advisorySections || profile.requiredSections,
       rules: profile.effectiveRules?.requiredSectionRules || profile.requiredSectionRules,
     });
+    addMissingPlaceReason(result, profile);
     result.details.linkDoiStructure = analyzeLinkDoiStructure({
       documentXml,
       documentRelsXml,

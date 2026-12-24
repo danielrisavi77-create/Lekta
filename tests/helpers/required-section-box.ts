@@ -111,7 +111,7 @@ export function anchorProblems(analyze: AnchorAnalyze, seenOverride?: string): s
   const problems: string[] = [];
   for (const c of BOX_CASES) {
     const xml = parityXml(c.body);
-    const paragraphs = bodyParagraphs(parseXml(xml)).map((p, i) => ({ index: i + 1, text: seenOverride ?? paragraphText(p) }));
+    const paragraphs = bodyParagraphs(parseXml(xml)).map((p, i) => ({ index: i + 1, text: seenOverride ? (i ? `Odlomak ${i}` : seenOverride) : paragraphText(p) }));
     const anchor = analyze({ documentXml: xml, paragraphs, profileRequiredSections: [{ key: 'abstract', label: 'Abstract' }] }).candidates[0].insertionAnchor;
     const want = c.place === 'none' || seenOverride ? undefined : 'uvod';
     if (anchor?.anchorText !== want) problems.push(`${c.name}: sidro "${anchor?.anchorText}"`);

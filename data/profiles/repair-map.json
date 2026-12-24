@@ -9692,6 +9692,20 @@
       }
     }
   ],
+  "fpzg-novinarstvo-zavrsni-av": [
+    {
+      "ruleId": "fpzg-novinarstvo-zavrsni-av--bibliography-rules",
+      "checkId": "bibliography-rules",
+      "status": "verified",
+      "sourceId": "fpzg-upute-akademski-radovi",
+      "sourcePage": "str. 6 (opca klauzula: svih vrsta proze, sve razine studija) i str. 18 (Popis literature)",
+      "quote": "Upute donose temeljne naputke za izradu svih vrsta akademske proze; studente svih razina studija upucuju se da ih prouce. Popis literature gradi se tako da se izvori redaju abecedno prema prezimenu autora i kronoloskim redom za radove istog autora. Ako se navodi vise radova istog autora koji imaju istu godinu izdanja, treba ih razlikovati slovima (a, b, c itd) iza godine izdanja.",
+      "value": {
+        "sort": "alphabetical",
+        "authorYearSuffixes": true
+      }
+    }
+  ],
   "fpzg-novinarstvo-zavrsni-tekst": [
     {
       "ruleId": "fpzg-novinarstvo-zavrsni-tekst--font",

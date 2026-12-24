@@ -289,7 +289,7 @@ export function tocEntryParagraphIndices(paragraphs: readonly ParagraphLike[], x
 
 interface NamedPlace { index: number; position: 'before' | 'after' }
 
-function findAnchor(named: readonly NamedPlace[], index: number, paragraphs: ParagraphLike[], byIndex: ReadonlyMap<number, IndexedRange>, tocEntries: ReadonlySet<number>, atEnd: boolean): RequiredSectionCandidate['insertionAnchor'] | undefined {
+function findAnchor(named: readonly NamedPlace[], paragraphs: ParagraphLike[], byIndex: ReadonlyMap<number, IndexedRange>, tocEntries: ReadonlySet<number>, atEnd: boolean): RequiredSectionCandidate['insertionAnchor'] | undefined {
   /**
    * Sidro ne smije potvrdjivati samo sebe: otisak i tekst citaju se iz XML-a, a mjesto je odabrano po
    * tekstu koji je vidjela ANALIZA. Kad se ta dva teksta razilaze, raspon nije taj odlomak.
@@ -318,10 +318,39 @@ function findAnchor(named: readonly NamedPlace[], index: number, paragraphs: Par
    */
   // Stavka sadrzaja nije sidro ni kao zadnja mogucnost (vidi `tocEntryParagraphIndices`).
   const hasText = (candidate: ParagraphLike): boolean => !tocEntries.has(candidate.index) && anchorAt(candidate, 'before') !== undefined;
-  const backward = [...paragraphs].reverse().find((p) => hasText(p));
-  // Kraj rada: iza zadnjeg odlomka s tekstom. "Ispred zadnjeg" je umetao priloge ispred zadnjeg zapisa literature.
-  const forward = atEnd ? undefined : paragraphs.find((p) => p.index >= index && hasText(p));
-  return forward ? anchorAt(forward, 'before') : anchorAt(backward, 'after');
+  // Zadnja mogucnost postoji samo za priloge: idu na kraj rada, iza zadnjeg odlomka s tekstom. Ostalim je
+  // dijelovima do 2026-12-24 sidro bio "zadnji odlomak", pa je "Abstract" u radu bez uvoda isao ispred
+  // zadnjeg zapisa literature. Bez imenovanog mjesta ne umece se nista.
+  return atEnd ? anchorAt([...paragraphs].reverse().find((p) => hasText(p)), 'after') : undefined;
+}
+
+/** Cijeli tekst naslova uvoda: "Uvod", "1. UVOD", "I. Uvod", "Introduction". "2.1. Uvod" je potpoglavlje. */
+const INTRO_TITLE = /^(?:(?:poglavlje|chapter|dio|part) )?(?:(?:\d+|[ivxlcdm]+|[a-z]) )?(?:uvod|introduction)$/;
+const TOC_TITLE = /^(?:sadrzaj|contents|table of contents)$/;
+export const NO_PLACE = 'u radu nije prepoznat naslov „Uvod” ni susjedni obvezni dio, pa mjesto umetanja nije sigurno; dodaj ovaj dio ručno';
+export const MANY_INTROS = 'u radu je više naslova „Uvod”, pa mjesto umetanja nije sigurno; dodaj ovaj dio ručno';
+
+/**
+ * Naslov ispred kojeg smiju doci prednji dijelovi rada, ili razlog zasto ga nema.
+ *
+ * Do 2026-12-24 uvod je bio prvi odlomak s rijeci "uvod" bilo gdje u tekstu: naslov rada "Uvod u
+ * politologiju", recenica ili zapis literature. Sada vrijedi samo naslov kojem je to CIJELI tekst.
+ * "Uvod u problematiku" dokazuje polozaj: jedini takav naslov prve razine, ispred kojeg iza jedinog
+ * "Sadrzaja" stoje najvise vec pronadjeni obvezni dijelovi, a isti tekst ne stoji i na naslovnici.
+ */
+function introPlace(paragraphs: readonly ParagraphLike[], tocEntries: ReadonlySet<number>, levelOf: (p: ParagraphLike) => number | null, found: ReadonlySet<number>): { index: number } | { reason: string } {
+  const body = paragraphs.filter((p) => !tocEntries.has(p.index));
+  const titles = body.filter((p) => INTRO_TITLE.test(normalize(p.text)));
+  const levels = titles.map((p) => levelOf(p) ?? Infinity);
+  const top = titles.filter((_, i) => levels[i] === Math.min(...levels));
+  if (top.length === 1) return { index: top[0].index };
+  if (top.length > 1) return { reason: MANY_INTROS };
+  const contents = body.filter((p) => TOC_TITLE.test(normalizedWithoutLeadingNumber(p.text)));
+  if (contents.length !== 1) return { reason: NO_PLACE };
+  const first = body.find((p) => p.index > contents[0].index && levelOf(p) !== null && !found.has(p.index));
+  const opens = first !== undefined && levelOf(first) === 1 && /^(?:uvod|introduction) /.test(normalizedWithoutLeadingNumber(first.text))
+    && body.filter((p) => normalizedWithoutLeadingNumber(p.text) === normalizedWithoutLeadingNumber(first.text)).length === 1;
+  return opens ? { index: first.index } : { reason: NO_PLACE };
 }
 
 /**
@@ -403,6 +432,12 @@ export function analyzeRequiredSectionsStructure(input: {
     if (matches.length === 1) foundKinds.set(kind, matches[0].index);
     else if (matches.length > 1) warnings.push(`${BUILTIN[kind].label}: pronađeno je više mogućih naslova`);
   }
+  const levelOf = (p: ParagraphLike): number | null => {
+    if (typeof p.headingLevel === 'number' && p.headingLevel >= 1) return p.headingLevel;
+    const style = byIndex.get(p.index)?.ownXml.match(/<w:pStyle\b[^>]*w:val=["'](?:Heading|Naslov)([1-9])["']/i);
+    return style ? Number(style[1]) : null;
+  };
+  const intro = introPlace(paragraphs, tocEntries, levelOf, new Set(foundKinds.values()));
   const candidates: RequiredSectionCandidate[] = [];
   for (const kind of order) {
     const profile = profileMap.get(kind);
@@ -420,11 +455,11 @@ export function analyzeRequiredSectionsStructure(input: {
     const evidence: string[] = present ? ['pronađen je jedinstveni naslov ili postojeća struktura'] : ['dio nije pronađen među body-level naslovima'];
     const candidateWarnings: string[] = [];
     if (!present) {
-      const intro = kind === 'appendices' ? undefined : paragraphs.find((p) => !tocEntries.has(p.index) && /\b(?:uvod|introduction)\b/i.test(normalize(p.text)));
+      const atEnd = kind === 'appendices';
       const neighbor = orderNeighbor(kind, order, foundKinds);
-      const named: NamedPlace[] = [...(neighbor ? [neighbor] : []), ...(intro ? [{ index: intro.index, position: 'before' as const }] : [])];
-      insertionAnchor = findAnchor(named, paragraphs.at(-1)?.index ?? 1, paragraphs, byIndex, tocEntries, kind === 'appendices');
-      if (!insertionAnchor) { confidence = 'low'; candidateWarnings.push('nije pronađeno sigurno body-level sidro za umetanje'); }
+      const named: NamedPlace[] = [...(neighbor ? [neighbor] : []), ...(!atEnd && 'index' in intro ? [{ index: intro.index, position: 'before' as const }] : [])];
+      insertionAnchor = findAnchor(named, paragraphs, byIndex, tocEntries, atEnd);
+      if (!insertionAnchor) { confidence = 'low'; candidateWarnings.push(!atEnd && !named.length && 'reason' in intro ? intro.reason : 'nije pronađeno sigurno body-level sidro za umetanje'); }
       /**
        * Upozorenje se pise UGRADJENOM oznakom (`BUILTIN[kind].label`), a ovdje je `label`
        * EFEKTIVNA (profil ju smije pregaziti preko `rules.labels`). Kad se razlikuju, zastita od

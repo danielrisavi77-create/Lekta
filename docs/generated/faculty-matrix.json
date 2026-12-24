@@ -12826,10 +12826,10 @@
         "uncoveredCount": 294,
         "resolvedCount": 70,
         "byReason": {
-          "profil-ne-propisuje-os": 154,
+          "profil-ne-propisuje-os": 153,
           "univerzalna-higijena-bez-dokaza": 52,
           "closed-loop-nije-rijesio": 0,
-          "nema-dokaza": 36,
+          "nema-dokaza": 37,
           "ceka-ljudski-odabir": 26,
           "trazi-ulaz-izvan-dokumenta": 26
         }
@@ -12971,10 +12971,10 @@
             "uncoveredCount": 27,
             "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 19,
+              "profil-ne-propisuje-os": 18,
               "univerzalna-higijena-bez-dokaza": 4,
               "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 0,
+              "nema-dokaza": 1,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -35926,10 +35926,10 @@
     "uncoveredCount": 11700,
     "resolvedCount": 2281,
     "byReason": {
-      "profil-ne-propisuje-os": 7463,
+      "profil-ne-propisuje-os": 7462,
       "univerzalna-higijena-bez-dokaza": 2002,
       "closed-loop-nije-rijesio": 0,
-      "nema-dokaza": 235,
+      "nema-dokaza": 236,
       "ceka-ljudski-odabir": 1000,
       "trazi-ulaz-izvan-dokumenta": 1000
     }

@@ -1782,13 +1782,13 @@
     },
     {
       "profileId": "fpzg-novinarstvo-zavrsni-av",
-      "scoredMachineCheckable": 1,
-      "scoredTotal": 1,
-      "machineCheckable": 1,
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-07-02"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "fpzg-novinarstvo-zavrsni-tekst",
@@ -5031,8 +5031,8 @@
       "lastVerified": "2026-12-24"
     }
   ],
-  "scoredMachineCheckable": 3912,
-  "scoredTotal": 4009,
+  "scoredMachineCheckable": 3913,
+  "scoredTotal": 4010,
   "scoredNonMachineCheckable": 97,
   "nonMachineCheckableByCheckId": {
     "citation-style": 66,

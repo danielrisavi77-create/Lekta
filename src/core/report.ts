@@ -15,7 +15,7 @@ export function runCore(doc: CoreDoc, rules: CoreRules): CoreReport {
     ...checkSections(doc, rules.requiredSections),
     ...checkScope(doc, rules.wordMin, rules.wordMax),
     ...checkContents(doc),
-    ...checkElements(doc),
+    ...checkElements(doc, { unreferenced: rules.unreferencedElements }),
     ...checkConsistency(doc),
     ...(rules.announcements === false ? [] : checkAnnouncements(doc)),
   ];
