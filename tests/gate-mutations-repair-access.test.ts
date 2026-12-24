@@ -5,7 +5,11 @@
  * prijava"), i kad posluzitelj nije radio. Prijava se otvara samo kad je uzrok potvrdjen; nepoznato nije
  * ni "potrebna prijava" ni uspjeh. Mjeri se prava stranica uz lazni Auth.
  */
+import { readFileSync } from 'node:fs';
+import { transformSync } from 'esbuild';
 import { beforeAll, describe, expect, it, vi } from 'vitest';
+import { awaitAbortable } from '../src/shared/await-abortable';
+import { accessCause } from '../src/ui/repair-history-view';
 import { slanjeUzAuth, type PokusajSlanja, type StanjeSlanja } from './helpers/zastarjeli-rad';
 
 vi.mock('../src/shared/ui-boot', () => ({}));
@@ -67,4 +71,49 @@ describe('slanje na popravak kad token nije dobiven', () => {
     const [s] = await slanjeUzAuth([{ odgovor: bezMreze }], ["if(failure==='sign_in_required'){openAuth(", 'if(failure){openAuth(']);
     expect(s).toMatchObject({ prijavaOtvorena: true, poruka: '' });
   }, 120_000);
+});
+
+/** Povlacenje privole je pravo korisnika: tvrdnja o uspjehu bez potvrde posluzitelja ne smije proci. */
+describe('povlacenje privole za korpus', () => {
+  const IZVOR = readFileSync('src/ui/repair-history-actions.ts', 'utf8').replace(/\r/g, '');
+  type Radnje = typeof import('../src/ui/repair-history-actions');
+  type Pristup = Awaited<ReturnType<Parameters<Radnje['handleRepairHistoryClick']>[1]['access']>>;
+
+  async function povuci(pristup: Pristup, odgovor: () => Promise<{ ok: boolean }>, [staro, novo] = ['', '']) {
+    if (staro) expect(IZVOR.split(staro)).toHaveLength(2);
+    const modul = { exports: {} as Radnje };
+    const uvozi: Record<string, unknown> = { '../shared/await-abortable': { awaitAbortable }, './repair-history-view': { accessCause } };
+    new Function('module', 'exports', 'require', 'confirm', transformSync(IZVOR.replace(staro, () => novo), { loader: 'ts', format: 'cjs' }).code)(modul, modul.exports, (p: string) => uvozi[p], () => true);
+    const gumb = document.createElement('button');
+    gumb.dataset.corpusWithdraw = 'c1';
+    const kartica = document.createElement('div');
+    kartica.append(gumb);
+    const toast = vi.fn(), reload = vi.fn(), openAuth = vi.fn(), withdrawConsent = vi.fn(odgovor);
+    await modul.exports.handleRepairHistoryClick({ target: gumb } as unknown as Event, {
+      access: async () => pristup, openAuth, reload, toast, withdrawConsent, signDownload: async () => '', deleteJob: async () => ({ ok: false }),
+    });
+    const propusti = [];
+    if (toast.mock.calls.length || reload.mock.calls.length) propusti.push('lazni uspjeh');
+    if (!kartica.querySelector('[role="alert"]')) propusti.push('bez poruke');
+    if (openAuth.mock.calls.length) propusti.push('prijava');
+    if (gumb.disabled) propusti.push('gumb zakljucan');
+    return propusti;
+  }
+
+  const TOKEN: Pristup = { token: 'jwt', failure: null };
+  const NEDOSTUPNO: Pristup = { token: null, failure: 'unavailable' };
+  const odbijeno = async () => ({ ok: false });
+  const puklo = async () => { throw new Error('chunk'); };
+
+  it('cisti baseline: neuspjeh ima poruku, bez tvrdnje o uspjehu, a gumb ostaje upotrebljiv', async () => {
+    expect(await povuci(TOKEN, odbijeno)).toEqual([]);
+    expect(await povuci(TOKEN, puklo)).toEqual([]);
+    expect(await povuci(NEDOSTUPNO, odbijeno)).toEqual([]);
+    expect(await povuci(TOKEN, async () => ({ ok: true })), 'kontrola: stvarni uspjeh se javlja').toContain('lazni uspjeh');
+  });
+
+  it('mutacije: uspjeh bez potvrde i prijava na svaki neuspjeh', async () => {
+    expect(await povuci(TOKEN, odbijeno, ['.ok === true;', '.ok !== undefined;'])).toContain('lazni uspjeh');
+    expect(await povuci(NEDOSTUPNO, odbijeno, ["if (failure === 'sign_in_required') ", ''])).toContain('prijava');
+  });
 });

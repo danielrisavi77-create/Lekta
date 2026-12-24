@@ -1794,7 +1794,7 @@ function noteRunTextWeight(run: string): number {
 /**
  * Dominantna DJELOTVORNA vrijednost teksta fusnota (velicina u half-pointima ili font), tezinom
  * duljine teksta kao analiza (`footnoteSizeMap`). Tekst bez izravne vrijednosti dobiva vrijednost
- * stila SVOG odlomka; odlomak bez `w:pStyle` cita `FootnoteText`, kao i dosadasnje mjerenje.
+ * stila SVOG odlomka; odlomak bez `w:pStyle` (Google Docs) cita zadani stil, kao Word i analiza.
  * `null` kad vrijednost nigdje nije zapisana.
  */
 export function dominantFootnoteRunProperty(
@@ -1807,12 +1807,13 @@ export function dominantFootnoteRunProperty(
     if (!inherited.has(id)) inherited.set(id, styleRunProperty(stylesXml, id, property));
     return inherited.get(id) ?? null;
   };
+  const defaultStyleId = resolveDefaultParagraphStyleId(stylesXml);
   const weights = new Map<string | null, number>();
   for (const p of footnoteContentParagraphs(footnotesXml)) {
     for (const run of p.xml.matchAll(footnoteRunPattern())) {
       const weight = noteRunTextWeight(run[0]);
       if (!weight) continue;
-      const value = readRunProperty(run[0], property) ?? fromStyle(p.styleId ?? 'FootnoteText');
+      const value = readRunProperty(run[0], property) ?? fromStyle(p.styleId ?? defaultStyleId);
       weights.set(value, (weights.get(value) ?? 0) + weight);
     }
   }
@@ -1868,7 +1869,8 @@ export interface ForeignFootnoteResult {
 
 /**
  * Upisi trazene dimenzije IZRAVNO u odlomke fusnota ciji `w:pStyle` nije `FootnoteText` (vidi
- * obrazlozenje iznad). Djelotvorna vrijednost racuna se iz `stylesXml` (pozivatelj salje VEC
+ * obrazlozenje iznad). Odlomak BEZ `w:pStyle` (Google Docs) cita zadani stil dokumenta, ne
+ * `FootnoteText`, pa mu popravljen stil fusnota ne pomaze i ide istim putem. Djelotvorna vrijednost racuna se iz `stylesXml` (pozivatelj salje VEC
  * popravljene stilove), pa drugi prolaz ne nalazi razliku i ne mijenja nista.
  */
 export function patchForeignStyledFootnotes(
@@ -1883,10 +1885,11 @@ export function patchForeignStyledFootnotes(
   let runsTouched = 0;
   const lower = (s: string) => s.trim().toLowerCase();
   const edits: Array<{ start: number; end: number; xml: string }> = [];
+  const defaultStyleId = resolveDefaultParagraphStyleId(stylesXml);
 
   for (const p of footnoteContentParagraphs(footnotesXml)) {
-    if (p.styleId === null || p.styleId === 'FootnoteText' || p.guarded) continue;
-    const styleId = p.styleId;
+    const styleId = p.styleId ?? defaultStyleId;
+    if (styleId === 'FootnoteText' || p.guarded) continue;
     let xml = p.xml;
 
     if (target.lineTwips !== undefined) {
@@ -2583,30 +2586,6 @@ function paragraphPlainText(documentXml: string, start: number, endPos: number):
     .replace(/&gt;/g, '>')
     .replace(/&quot;/g, '"')
     .replace(/&apos;/g, "'");
-}
-
-// Umetni prijelom sekcije (marker <w:p><w:pPr>{markerSectPr}</w:pPr></w:p>) NEPOSREDNO PRIJE prvog
-// odlomka NA RAZINI TIJELA ciji tekst zadovoljava matches() (npr. "Uvod"). Kao
-// insertSectionBreakBeforeParagraph, ali sidro se RE-DERIVIRA iz TRENUTNOG documentXml po tekstu,
-// ne iz anal-time indeksa (adversarial K6/K7 HIGH): raniji fixer u istoj bateriji -- npr.
-// empty-paragraph-fixer koji BRISE odlomke -- pomakne anal-time indeks pa bi prijelom pao na krivi
-// odlomak. "prevStart" je PRETHODNI odlomak NA RAZINI TIJELA (preskace ugnjezdene <w:p> iz okvira).
-//
-// applied:false kad: dokument ima <w:sectPrChange> (praceni sectPr); nema odlomka koji zadovoljava
-// matches() na razini tijela; taj odlomak je PRVI na razini tijela (nema prednjeg dijela za rimske
-// listove); sam ciljni odlomak VEC ima sectPr u pPr (idempotencija); ili odlomak neposredno PRIJE
-// njega vec ima sectPr (prijelom vec tocno prije Uvoda).
-export function insertSectionBreakBeforeHeading(
-  documentXml: string,
-  matches: (paragraphText: string) => boolean,
-  markerSectPr: string,
-): { xml: string; applied: boolean } {
-  if (/<w:sectPrChange\b/.test(documentXml)) return { xml: documentXml, applied: false };
-  const heading = locateBodyHeading(documentXml, matches);
-  // Bez ikakvog sadrzaja prije Uvoda, ili kad je prijelom vec na granici: no-op.
-  if (!heading?.hasFrontMatter || heading.ownsSectPr || heading.breakBefore) return { xml: documentXml, applied: false };
-  const marker = `<w:p><w:pPr>${markerSectPr}</w:pPr></w:p>`;
-  return { xml: documentXml.slice(0, heading.start) + marker + documentXml.slice(heading.start), applied: true };
 }
 
 /** Prvi odlomak na razini tijela ciji tekst zadovoljava matches(), s podacima o granici prije njega. */

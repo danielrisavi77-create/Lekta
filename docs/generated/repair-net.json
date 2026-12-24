@@ -3,7 +3,7 @@
   "note": "Mreza nad fixerima: koji je fixer zatrazen, koji je nesto promijenio, i zasto nije kad nije. Na sintetičkim ulazima test uključuje i pojedinačno odobrene zahvate. Ovo nije korisnički predodabir. Ulaz su `authored` fixture (synthetic: true), pa ovaj artefakt NE dira ljestvicu dokaza.",
   "summary": {
     "documentCount": 24,
-    "fixerCount": 13,
+    "fixerCount": 12,
     "deadCount": 2,
     "dead": [
       "citation-bibliography-sync-fixer",
@@ -170,13 +170,6 @@
       "deadOn": [
         "fpzg--final--prijediplomski--word.docx"
       ]
-    },
-    {
-      "fixerId": "section-surgery-fixer",
-      "requested": 5,
-      "changed": 5,
-      "reasons": {},
-      "deadOn": []
     },
     {
       "fixerId": "toc-field-fixer",
@@ -741,7 +734,6 @@
         "final-document-inspector-fixer",
         "link-doi-fixer",
         "required-section-fixer",
-        "section-surgery-fixer",
         "toc-field-fixer"
       ],
       "promijenili": [
@@ -749,7 +741,6 @@
         "empty-paragraph-fixer",
         "field-integrity-fixer",
         "required-section-fixer",
-        "section-surgery-fixer",
         "toc-field-fixer"
       ],
       "bezUcinka": [
@@ -791,14 +782,12 @@
         "field-integrity-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer",
-        "required-section-fixer",
-        "section-surgery-fixer"
+        "required-section-fixer"
       ],
       "promijenili": [
         "bibliography-repair-fixer",
         "field-integrity-fixer",
-        "required-section-fixer",
-        "section-surgery-fixer"
+        "required-section-fixer"
       ],
       "bezUcinka": [
         {
@@ -834,14 +823,12 @@
         "field-integrity-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer",
-        "required-section-fixer",
-        "section-surgery-fixer"
+        "required-section-fixer"
       ],
       "promijenili": [
         "bibliography-repair-fixer",
         "field-integrity-fixer",
-        "final-document-inspector-fixer",
-        "section-surgery-fixer"
+        "final-document-inspector-fixer"
       ],
       "bezUcinka": [
         {
@@ -879,13 +866,11 @@
         "consistency-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
-        "link-doi-fixer",
-        "section-surgery-fixer"
+        "link-doi-fixer"
       ],
       "promijenili": [
         "bibliography-repair-fixer",
-        "field-integrity-fixer",
-        "section-surgery-fixer"
+        "field-integrity-fixer"
       ],
       "bezUcinka": [
         {
@@ -924,13 +909,11 @@
         "consistency-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
-        "link-doi-fixer",
-        "section-surgery-fixer"
+        "link-doi-fixer"
       ],
       "promijenili": [
         "bibliography-repair-fixer",
-        "field-integrity-fixer",
-        "section-surgery-fixer"
+        "field-integrity-fixer"
       ],
       "bezUcinka": [
         {
@@ -1130,7 +1113,7 @@
       "integrityFailure": null
     }
   ],
-  "generatedAt": "2026-12-24T12:05:34.879Z",
-  "generatedFromCommit": "779bfccff3fa654e07deda468e5be263402407a9",
+  "generatedAt": "2026-12-24T14:01:05.874Z",
+  "generatedFromCommit": "999655497dfcf21157df6bf97b8617066f54e96e",
   "generator": "npm run repair-net -- --write"
 }

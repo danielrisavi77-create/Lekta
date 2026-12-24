@@ -1,4 +1,4 @@
-"""Izmisljeni radovi za matricu fakulteta: 5 oblika x 5 vrsta rada, uz engleski diplomski. Nisu izvor pravila.
+"""Izmisljeni radovi za matricu fakulteta: 7 oblika x 5 vrsta rada, uz engleski diplomski. Nisu izvor pravila.
 
   python scripts/fakultet-matrica/radovi.py <mapa>   (trazi python-docx)
 """
@@ -40,7 +40,7 @@ def footnotes(d,refs):
 def make(kind,wt,en):
     d=Document(); n=d.styles['Normal']; ok=kind!='stil'
     good=kind=='uskladen'
-    font,size,sp=('Times New Roman',12,1.5) if kind in('uskladen','direktno','tezak') else ('Calibri',11,1.15)
+    font,size,sp=('Times New Roman',12,1.5) if kind in('uskladen','direktno','tezak','brojevi','podnozje') else ('Calibri',11,1.15)
     n.font.name=font; n._element.rPr.rFonts.set(qn('w:eastAsia'),font); n._element.rPr.rFonts.set(qn('w:cs'),font); n.font.size=Pt(size)
     n.paragraph_format.line_spacing=sp; n.paragraph_format.space_after=Pt(0 if good else 8)
     if good: n.paragraph_format.alignment=A.JUSTIFY
@@ -69,7 +69,7 @@ def make(kind,wt,en):
         p.add_run('1. %s ........................ 3'%hs[0])
         for i,h in enumerate(hs[1:],2): d.add_paragraph('%d. %s ........................ %d'%(i,h,i*3))
     for i,h in enumerate(hs,1):
-        if good and i==1: d.add_page_break()
+        if (good or kind in('brojevi','podnozje')) and i==1: d.add_page_break()
         head(h,1,'%d. '%i)
         for j in range(9):
             p=d.add_paragraph()
@@ -102,6 +102,11 @@ def make(kind,wt,en):
         head('Izjava o autorstvu'); d.add_paragraph('Izjavljujem da sam rad napisao samostalno. Izmišljeni rad za provjeru programa.')
     if kind in('uskladen',): 
         p=d.sections[0].footer.paragraphs[0]; p.alignment=A.CENTER; fld(p,' PAGE ')
+    if kind=='brojevi':   # najcesci stvarni rad: broj od naslovnice nadalje, tekst u zaglavlju
+        p=d.sections[0].footer.paragraphs[0]; p.alignment=A.CENTER; fld(p,' PAGE ')
+        d.sections[0].header.paragraphs[0].text='Politicko sudjelovanje mladih'
+    if kind=='podnozje':  # podnozje s tekstom, bez broja stranice
+        d.sections[0].footer.paragraphs[0].text='Ivan Ogledni'
     footnotes(d,refs)
     d.save(OUT+'/%s__%s__%s.docx'%(kind,wt,'en' if en else 'hr'))
 OUT=sys.argv[1]; os.makedirs(OUT,exist_ok=True)
@@ -113,7 +118,7 @@ def hrvatski(name):
             x=a.read(i)
             if i.filename.startswith('word/') and i.filename.endswith('.xml'): x=re.sub(rb'"Heading([1-9])(Char)?"',lambda m:b'"Naslov'+m[1]+(m[2] or b'')+b'"',x).replace(b'"Caption"',b'"Opisslike"')
             b.writestr(i,x)
-for k in('uskladen','direktno','stil','tezak'):
+for k in('uskladen','direktno','stil','tezak','brojevi','podnozje'):
     for w in T: make(k,w,False)
     make(k,'graduate',True)
 for n in [w+'__hr' for w in T]+['graduate__en']: hrvatski(n)
