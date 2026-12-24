@@ -356,7 +356,7 @@ function bundleSizeGuard(devTools: boolean) {
 function fontPreload() {
   const WANTED = [
     /instrument-serif-latin-400-normal/,
-    /geist-mono-latin-wght-normal/,
+    /geist-latin-wght-normal/,
   ];
   type Asset = { source?: string | Uint8Array };
   return {

@@ -1,11 +1,16 @@
 /*
- * DVA GLASA PROIZVODA, SAMOSTALNO POSLUZENA (Z7 opcija a, odluka vlasnika 2026-09-26; Z31).
+ * TRI GLASA PROIZVODA, SAMOSTALNO POSLUZENA (Z7 opcija a, dopuna 2026-12-24; Z31).
  *
- *   Instrument Serif  GOVORI: naslovi, presuda, dugi opisi. Postoji SAMO rez 400 i kurziv.
- *   Geist Mono        OZNACAVA I MJERI: gumbi, navigacija, eyebrow, brojevi, sifre pravila.
+ *   Instrument Serif  SAMO naslovi i velike brojke od 20 px i vise, te logotip. Rez 400 i kurziv.
+ *   Geist             SAV ostali tekst sucelja: recenice, gumbi, oznake, polja, navigacija.
+ *   Geist Mono        samo strojno: kod, naziv datoteke, brojevi koji se poravnavaju.
  *
- * Georgia je treci, GOSTUJUCI glas (tudji tekst u faksimilu i isjecku pravilnika). Ona se NE
+ * Georgia je cetvrti, GOSTUJUCI glas (tudji tekst u faksimilu i isjecku pravilnika). Ona se NE
  * ucitava, zato je ovdje nema.
+ *
+ * GEIST. @fontsource-variable/geist@5.3.1, files/geist-latin{,-ext}-wght-normal.woff2, licenca SIL
+ * OFL 1.1 (`OFL-geist.txt`). Samo uspravni rez. Zamjena "Geist Fallback" racuna se iz upm 1000,
+ * ascender 1005, descender -295 i omjera sirina prema Arialu/Liberation Sansu i Robotu (105 %).
  *
  * PODRIJETLO DATOTEKA. Rezovi latin i latin-ext su doslovne kopije iz npm paketa, bez ikakve obrade:
  *   @fontsource/instrument-serif@5.3.0           files/instrument-serif-latin{,-ext}-400-{normal,italic}.woff2
@@ -99,6 +104,32 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
+/* ---- Geist (sans), varijabilan: glas sucelja ------------------------------------------- */
+@font-face {
+  font-family: "Geist";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./geist-latin-ext-wght-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Geist";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./geist-latin-hr-wght-normal.woff2") format("woff2");
+  unicode-range: U+0106-0107, U+010C-010D, U+0110-0111, U+0160-0161, U+017D-017E;
+}
+@font-face {
+  font-family: "Geist";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./geist-latin-wght-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 /* ---- Geist Mono, varijabilan (tezine 100 do 900) ----------------------------------------- */
 @font-face {
   font-family: "Geist Mono";
@@ -187,5 +218,15 @@
   size-adjust: 99.98%;
   ascent-override: 100.52%;
   descent-override: 29.5%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Geist Fallback";
+  font-style: normal;
+  font-weight: 100 900;
+  src: local("Arial"), local("ArialMT"), local("Roboto"), local("Liberation Sans");
+  size-adjust: 105%;
+  ascent-override: 95.71%;
+  descent-override: 28.1%;
   line-gap-override: 0%;
 }

@@ -22,15 +22,14 @@ pregledava. Tamna radna ploha ("radna lampa") je zadano stanje; svjetla tema ("d
 svjetlo") je alternativa koju korisnik uključi ručno. Sadržaj uvijek živi na "papiru"
 (svijetla ploha u OBJE teme), stol je okvir oko njega.
 
-Dva glasa i jedan gost, strogo po funkciji (odluka vlasnika 2026-09-26, zamjenjuje prijašnja četiri:
-Newsreader, Inter Tight, IBM Plex Mono, Source Serif; vidi handoff Z7, opcija a):
+Tri glasa i jedan gost, strogo po funkciji (odluka vlasnika 2026-09-26, Z7 opcija a; dopuna
+2026-12-24):
 
-- **Instrument Serif** (display serif, samo 400 + kurziv) GOVORI: naslovi, presuda, dugi
-  opisi, brojka u prstenu, cijena, tekstualne veze u kurzivu, korektorska bilješka na
-  faksimilu. Nikad za gumbe, oznake ni brojeve u tablici.
-- **Geist Mono** OZNAČAVA I MJERI: gumbi, navigacija, eyebrow, kodovi pravila (npr.
-  `page.margins`), brojevi, izmjereno → pravilnik, koraci, meta redovi, podnožje. Nikad za
-  rečenice duže od jednog retka.
+- **Instrument Serif** (samo 400 + kurziv): samo naslovi i velike brojke od 20 px i više, te
+  logotip.
+- **Geist**: sav ostali tekst sučelja (rečenice, gumbi, oznake, polja, navigacija). Najmanje 13 px.
+- **Geist Mono**: samo ono što je po naravi strojno (kod, naziv datoteke, brojevi koji se
+  poravnavaju).
 - **Georgia** (sistemski, ne učitava se) glumi TUĐI RAD: tekst korisnikova dokumenta u
   faksimilu i isječak pravilnika. Sloj "poslije" koristi Times New Roman jer ga pravilnik
   traži. Nikad u sučelju.

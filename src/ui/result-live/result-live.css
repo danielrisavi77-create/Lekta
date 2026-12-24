@@ -23,8 +23,8 @@
   align-items: center;
   gap: 10px;
   color: var(--ck-ink);
-  font-family: var(--mono, monospace);
-  font-size: .68rem;
+  font-family: var(--ui);
+  font-size: .8125rem;
   letter-spacing: .08em;
   line-height: 1.5;
   text-transform: uppercase;
@@ -44,8 +44,8 @@
   max-width: 22ch;
   margin: 0;
   color: var(--ck-muted);
-  font-family: var(--mono, monospace);
-  font-size: .66rem;
+  font-family: var(--ui);
+  font-size: .8125rem;
   line-height: 1.4;
 }
 .rl-legend__red { display: flex; align-items: baseline; gap: 6px }
@@ -82,7 +82,7 @@
   padding: 8px clamp(16px, 3.2vw, 3rem) 32px;
   background: var(--desk);
   color: var(--desk-ink);
-  font-family: var(--mono, monospace);
+  font-family: var(--ui);
 }
 
 .rl-tabs { display: flex; flex-wrap: wrap; gap: 4px; border-bottom: 1px solid var(--desk-line) }
@@ -98,7 +98,7 @@
   color: var(--desk-muted);
   cursor: pointer;
   font: inherit;
-  font-size: 12px;
+  font-size: 13px;
   letter-spacing: .04em;
   transition: opacity var(--dur-1, .18s) ease;
 }
@@ -106,7 +106,7 @@
 .rl-tab:hover:not([disabled]):not([aria-selected='true']) { color: var(--desk-ink) }
 .rl-tab:focus-visible { outline: 2px solid var(--desk-ink); outline-offset: -2px }
 .rl-tab[disabled] { cursor: default; color: var(--desk-faint) }
-.rl-tab__n { font-size: 11px; opacity: .75 }
+.rl-tab__n { font-size: 13px; opacity: .75 }
 .rl-tab[disabled] .rl-tab__n { color: var(--pass); opacity: 1 }
 /* Nemjerena kategorija (Codex R2): bez kvacice i bez zelene boje, jer nije potvrda da je uredno. */
 .rl-tab[disabled] .rl-tab__n--nemjereno { color: var(--desk-faint); letter-spacing: .02em }
@@ -122,7 +122,7 @@
 .rl-pagewrap { min-width: 0; position: sticky; top: 88px }
 .rl-pagecol { display: grid; gap: 12px; min-width: 0 }
 .rl-pagebar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px }
-.rl-label { color: var(--desk-faint); font-size: 11px; letter-spacing: .08em; text-transform: uppercase }
+.rl-label { color: var(--desk-faint); font-size: 13px; letter-spacing: .08em; text-transform: uppercase }
 .rl-mode { display: inline-flex; padding: 3px; border: 1px solid var(--desk-line); border-radius: var(--radius-pill, 999px) }
 /* Mete dodira najmanje 44 x 44 px (Codex R8); mjeri tests/ux/result-live.spec.ts. */
 .rl-mode button {
@@ -135,7 +135,7 @@
   color: var(--desk-muted);
   cursor: pointer;
   font: inherit;
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: .06em;
 }
 .rl-mode button[aria-pressed='true'] { background: var(--desk-ink); color: var(--desk) }
@@ -194,12 +194,10 @@
   padding: 10px 14px;
   background: color-mix(in srgb, var(--warn) 28%, var(--paper));
   color: var(--paper-ink);
-  font-family: var(--display-serif);
+  font-family: var(--ui);
   font-size: 17px;
-  font-style: italic;
+  
   line-height: 1.25;
-  --emph-weight: 400;
-  --emph-style: italic;
   box-shadow: var(--paper-sh-sm);
   transform: rotate(-1deg);
 }
@@ -233,7 +231,7 @@
   transition: none;
 }
 .result-cockpit .rl-card:hover { transform: none; box-shadow: var(--paper-sh-sm) }
-.rl-card__head { display: flex; justify-content: space-between; align-items: center; gap: 12px; color: var(--paper-muted); font-size: 11px; letter-spacing: .08em; text-transform: uppercase }
+.rl-card__head { display: flex; justify-content: space-between; align-items: center; gap: 12px; color: var(--paper-muted); font-size: 13px; letter-spacing: .08em; text-transform: uppercase }
 .rl-card__nav { display: inline-flex; gap: 6px }
 .rl-nav {
   display: grid;
@@ -251,7 +249,7 @@
 .rl-nav:hover:not([disabled]) { background: var(--paper) }
 .rl-nav[disabled] { opacity: .35; cursor: default }
 .rl-nav:focus-visible { outline: none; box-shadow: var(--focus) }
-.rl-card__eyebrow { display: inline-flex; align-items: center; gap: 8px; margin: 0; font-size: 11px; letter-spacing: .08em; text-transform: uppercase }
+.rl-card__eyebrow { display: inline-flex; align-items: center; gap: 8px; margin: 0; font-size: 13px; letter-spacing: .08em; text-transform: uppercase }
 .rl-card__eyebrow[data-ton='blok'] { color: var(--red-on-soft) }
 /* Kartica je papir, svijetao u OBJE teme, pa ton teksta ne smije uzeti --warn/--scan tamne teme
    (ugodjeni za stol): jantar i plava su paper-safe vrijednosti iz predloska (isto kao Z8). */
@@ -282,21 +280,19 @@
   overflow-wrap: anywhere;
 }
 .rl-mr--jedno { grid-template-columns: minmax(0, 1fr) }
-.rl-mr__k { display: block; color: var(--paper-muted); font-size: 10px; letter-spacing: .08em; text-transform: uppercase }
+.rl-mr__k { display: block; color: var(--paper-muted); font-size: 13px; letter-spacing: .08em; text-transform: uppercase }
 .rl-mr s { color: var(--red-on-soft); text-decoration-thickness: 1px }
 .rl-mr__arrow { color: var(--paper-muted) }
 .rl-card__why {
   margin: 0;
   color: var(--paper-ink);
-  font-family: var(--display-serif);
+  font-family: var(--ui);
   font-size: 17px;
   line-height: 1.4;
-  --emph-weight: 400;
-  --emph-style: italic;
   text-wrap: pretty;
 }
 .rl-card__do { margin: 0; color: var(--paper-ink); font-size: 13px; line-height: 1.5 }
-.rl-card__where .cockpit-finding__location { margin: 0; color: var(--paper-muted); font-size: 12px }
+.rl-card__where .cockpit-finding__location { margin: 0; color: var(--paper-muted); font-size: 13px }
 .rl-card__where button.cockpit-finding__location {
   min-height: 44px;
   padding: 0;
@@ -305,7 +301,7 @@
   color: var(--paper-ink);
   cursor: pointer;
   font: inherit;
-  font-size: 12px;
+  font-size: 13px;
   text-align: left;
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -313,9 +309,9 @@
 .rl-card__where button.cockpit-finding__location:focus-visible { outline: none; box-shadow: var(--focus) }
 .rl-card .cockpit-finding__evidence { color: var(--paper-ink); font-size: 13px }
 .rl-card .cockpit-finding__evidence summary { min-height: 44px; display: flex; align-items: center; cursor: pointer }
-.rl-card .cockpit-finding__evidence p { margin: 0 0 6px; font-family: var(--display-serif); font-size: 16px; font-style: italic; line-height: 1.4 }
+.rl-card .cockpit-finding__evidence p { margin: 0 0 6px; font-family: var(--ui); font-size: 16px;  line-height: 1.4 }
 .rl-card .cockpit-finding__evidence small { color: var(--paper-muted) }
-.rl-card .cockpit-finding__source { display: inline-flex; align-items: center; min-height: 44px; color: var(--paper-ink); font-size: 12px }
+.rl-card .cockpit-finding__source { display: inline-flex; align-items: center; min-height: 44px; color: var(--paper-ink); font-size: 13px }
 .rl-plan { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; padding-top: 4px }
 .rl-toggle {
   min-height: 44px;
@@ -330,14 +326,14 @@
 }
 .rl-toggle--on { border-color: var(--ok-on-soft); background: transparent; color: var(--ok-on-soft) }
 .rl-toggle:focus-visible { outline: none; box-shadow: var(--focus) }
-.rl-plan__note { color: var(--paper-muted); font-size: 12px }
-.rl-manual { margin: 0; padding: 12px 14px; background: color-mix(in srgb, #4A6CF0 10%, var(--paper-2)); color: #2F3F8F; font-size: 12px; line-height: 1.5 }
+.rl-plan__note { color: var(--paper-muted); font-size: 13px }
+.rl-manual { margin: 0; padding: 12px 14px; background: color-mix(in srgb, #4A6CF0 10%, var(--paper-2)); color: #2F3F8F; font-size: 13px; line-height: 1.5 }
 .rl-card__decide { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 10px; border-top: 1px solid var(--paper-line) }
 
 /* ---------------- traka stranica ---------------- */
 
 .rl-strip { display: grid; gap: 10px; padding-top: 18px }
-.rl-strip__head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; color: var(--desk-faint); font-size: 11px; letter-spacing: .08em; text-transform: uppercase }
+.rl-strip__head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; color: var(--desk-faint); font-size: 13px; letter-spacing: .08em; text-transform: uppercase }
 .rl-strip__line { height: 3px; background: var(--red-deep); opacity: .85 }
 .rl-strip__cells { display: grid; grid-template-columns: repeat(var(--rl-n, 1), minmax(0, 1fr)); gap: 2px }
 /* Celije su karta (aria-hidden), ne mete: mete su gumbi .rl-go ispod nje (Codex R8). */
@@ -358,14 +354,14 @@
   color: var(--desk-ink);
   cursor: pointer;
   font: inherit;
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: .06em;
   text-transform: uppercase;
 }
 .rl-go:not(.rl-go--skup) { border-color: var(--warn) }
 .rl-go--cur { background: var(--desk-ink); color: var(--desk) }
 .rl-go:focus-visible { outline: 2px solid var(--desk-ink); outline-offset: 2px }
-.rl-strip__legend { margin: 0; color: var(--desk-faint); font-size: 11px; line-height: 1.55 }
+.rl-strip__legend { margin: 0; color: var(--desk-faint); font-size: 13px; line-height: 1.55 }
 
 /* ---------------- ladica plana ---------------- */
 
@@ -383,18 +379,18 @@
   padding: 12px 12px 12px 22px;
   background: var(--paper);
   color: var(--paper-ink);
-  font-family: var(--mono, monospace);
+  font-family: var(--ui);
   box-shadow: var(--paper-sh);
   opacity: 0;
   transform: translate(-50%, 140%);
   transition: transform .35s var(--ease-spring), opacity .25s ease;
 }
 .rl-tray[data-open='true'] { opacity: 1; transform: translate(-50%, 0) }
-.rl-tray__k { color: var(--paper-muted); font-size: 11px; letter-spacing: .08em; text-transform: uppercase }
+.rl-tray__k { color: var(--paper-muted); font-size: 13px; letter-spacing: .08em; text-transform: uppercase }
 .rl-tray__n { font-family: var(--display-serif); font-size: 20px; --emph-weight: 400; --emph-style: italic }
 .rl-tray__r { font-size: 13px }
 .rl-tray__r b { color: var(--ok-on-soft); font-weight: 600 }
-.rl-tray__p { color: var(--paper-muted); font-size: 12px }
+.rl-tray__p { color: var(--paper-muted); font-size: 13px }
 .rl-tray__go {
   min-height: 44px;
   margin-left: auto;
@@ -421,11 +417,8 @@
   padding: 8px 12px;
   background: color-mix(in srgb, var(--warn) 28%, var(--paper));
   color: var(--paper-ink);
-  font-family: var(--display-serif);
+  font-family: var(--ui);
   font-size: 17px;
-  font-style: italic;
-  --emph-weight: 400;
-  --emph-style: italic;
   box-shadow: var(--paper-sh-sm);
   pointer-events: none;
 }

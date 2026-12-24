@@ -80,7 +80,7 @@ a{color:inherit}:focus-visible{outline:2px solid var(--brand);outline-offset:2px
 .tp-toolbar{display:flex;gap:9px;flex-wrap:wrap;margin-top:6px}
 .hero-back{margin-bottom:14px}
 .hero{padding:44px 0 6px;text-align:center}
-.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
 .eyebrow::before,.eyebrow::after{content:"";width:24px;height:1px;background:var(--line-strong)}
 .hero .sibling{margin:14px 0 0;font-size:13px;color:var(--muted)}
 .card .sub{color:var(--muted);font-size:13px;margin:0 0 16px}
@@ -89,14 +89,14 @@ a{color:inherit}:focus-visible{outline:2px solid var(--brand);outline-offset:2px
    su recenice (uputa ispod naslova kartice, podnaslov sekcije, poveznica na srodni alat), ne oznake.
    `.sec-sub` stoji ovdje jer ga svih pet alata definira jednako, a ovaj list dolazi POSLIJE
    inline bloka stranice. Gard: `tests/design-tokens.test.ts` (proza na stranicama). */
-.hero .sibling,.card .sub,.sec-sub{font-family:var(--display-serif);--emph-weight:400;--emph-style:italic}
+.hero .sibling,.card .sub,.sec-sub{font-family:var(--ui);}
 .cta p{color:var(--muted);margin:0 auto 18px;max-width:560px}
 .cta-upsell{margin:16px auto 0;font-size:13px;color:var(--muted)}
-.field label{display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:5px;text-transform:uppercase;letter-spacing:.05em}
+.field label{display:block;font-size:13px;font-weight:800;color:var(--muted);margin-bottom:5px;text-transform:uppercase;letter-spacing:.05em}
 /* Napomena je blok s tankom crtom IZNAD, nikad bocni akcent (border-left je zabranjen kanonom) i nikad crvena:
    crvena je rezervirana za brend akciju. Oznaka "Napomena" je mono (Geist Mono oznacava). */
-.note{margin-top:18px;padding:10px 0 0;border-top:1px solid var(--paper-line,var(--line));font-size:12.5px;color:var(--muted);line-height:1.55}
-.note .note-label{display:block;margin-bottom:4px;font-family:var(--mono);font-size:10.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.note{margin-top:18px;padding:10px 0 0;border-top:1px solid var(--paper-line,var(--line));font-size:13px;color:var(--muted);line-height:1.55}
+.note .note-label{display:block;margin-bottom:4px;font-family:var(--ui);font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .field select{max-width:100%;text-overflow:ellipsis}
 /* Mobitel: poveznice u retku "sibling" imaju metu od najmanje 44 px (13px tekst bez ovoga mjeri ~21 px). */
 @media(max-width:640px){.hero .sibling a{display:inline-block;padding:12px 6px}}
@@ -123,7 +123,7 @@ footer{padding:30px 0;border-top:1px solid var(--line)}
 ::selection{background:var(--red);color:#fff}
 h1,h2,h3,h4{font-family:var(--display-serif);font-weight:400;--emph-weight:400;--emph-style:italic}
 .logo{gap:12px;color:var(--desk-ink);font-family:var(--display-serif);--emph-weight:400;--emph-style:italic}
-.ks-mark{position:relative;width:30px;height:30px;flex:none;background:var(--desk-ink);color:var(--desk);display:grid;place-items:center;font-family:var(--display-serif);font-weight:400;font-size:19px;line-height:1;--emph-weight:400;--emph-style:italic}
+.ks-mark{position:relative;width:30px;height:30px;flex:none;background:var(--desk-ink);color:var(--desk);display:grid;place-items:center;font-family:var(--ui);font-weight:400;font-size:19px;line-height:1;}
 .ks-tick{position:absolute;right:-4px;bottom:-4px;width:13px;height:13px;background:var(--red);color:#F7F3E8;display:grid;place-items:center}
 .ks-tick svg{width:9px;height:9px;display:block}
 .logo-word{font-family:var(--display-serif);font-style:italic;font-weight:400;font-size:26px;letter-spacing:-.01em;color:var(--desk-ink);--emph-weight:400;--emph-style:italic}
@@ -138,7 +138,7 @@ footer .ks-tick{width:11px;height:11px}
 .btn-primary{background:var(--paper);color:var(--paper-ink);border:none;box-shadow:4px 4px 0 var(--red);transition:transform .15s var(--ease),box-shadow .15s var(--ease)}
 .btn-primary:hover{background:var(--paper);color:var(--paper-ink);transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--red)}
 .btn-primary:disabled{opacity:.45;transform:none;box-shadow:3px 3px 0 var(--desk-line)}
-.nav>.btn-primary{background:var(--red);color:var(--on-red);box-shadow:none;text-transform:uppercase;font-size:12.5px;letter-spacing:.05em;padding:11px 18px}
+.nav>.btn-primary{background:var(--red);color:var(--on-red);box-shadow:none;text-transform:uppercase;font-size:13px;letter-spacing:.05em;padding:11px 18px}
 .nav>.btn-primary:hover{background:var(--red-deep);color:#F7F3E8;transform:none;box-shadow:none}
 .btn-secondary{background:transparent;border:1.5px solid var(--line-strong);color:var(--text);border-radius:var(--radius-btn)}
 .btn-secondary:hover{border-color:var(--text);background:transparent;color:var(--text)}
@@ -158,12 +158,12 @@ footer .ks-tick{width:11px;height:11px}
 .eyebrow{font-family:var(--sans);font-weight:600;letter-spacing:.18em;color:var(--desk-muted)}
 .hero h1{font-family:var(--display-serif);font-weight:400;letter-spacing:-.02em;color:var(--desk-ink);--emph-weight:400;--emph-style:italic}
 .hero h1 .ink{font-style:italic;font-weight:400;color:var(--red)}
-.hero p.lead,.hero .lead{font-family:var(--display-serif);color:var(--desk-muted);--emph-weight:400;--emph-style:italic}
+.hero p.lead,.hero .lead{font-family:var(--ui);color:var(--desk-muted);}
 .backlink{font-family:var(--sans)}
 .backlink:hover{color:var(--red)}
 footer{border-top:1px solid var(--desk-line)}
 body{background:var(--desk);color:var(--desk-ink);font:15px/1.6 var(--ui);overflow-x:clip;position:relative}
-.card .field label{font:500 10px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--paper-muted)}
+.card .field label{font:500 13px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--paper-muted)}
 .card .btn-primary,.cta .btn-primary{background:var(--paper-ink);color:var(--paper);box-shadow:3px 3px 0 var(--red-deep)}
 .card .btn-primary:hover,.cta .btn-primary:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--red-deep);background:var(--paper-ink);color:var(--paper)}
 @media(max-width:720px){.lampa-txt{display:none}.lampa-btn{padding:8px 10px}}
@@ -211,9 +211,9 @@ body{background:var(--desk);color:var(--desk-ink);font:15px/1.6 var(--ui);overfl
    dvaput (i po specificnosti i po redoslijedu) i bio mrtav kod. Izmjereno: traka se i dalje
    crtala na svakoj ispisanoj stranici svih pet alata. */
 @media print{.lekta-consent-banner.is-visible{display:none}}
-.lekta-consent-banner p{margin:0;font-size:12.5px;color:var(--paper-muted);max-width:480px}
+.lekta-consent-banner p{margin:0;font-size:13px;color:var(--paper-muted);max-width:480px}
 .lekta-consent-actions{display:flex;gap:8px;flex:0 0 auto}
-.lekta-consent-actions button{border:0;border-radius:2px;padding:9px 13px;font:600 12.5px var(--sans);cursor:pointer;white-space:nowrap}
+.lekta-consent-actions button{border:0;border-radius:2px;padding:9px 13px;font:600 13px var(--sans);cursor:pointer;white-space:nowrap}
 .lekta-consent-actions button[data-consent="grant"]{background:var(--red-deep);color:#fff}
 .lekta-consent-actions button[data-consent="deny"]{background:transparent;border:1px solid var(--paper-line);color:var(--paper-ink)}
 /* TRAKA PRIVOLE NA MOBITELU STOJI U TOKU STRANICE (mobilni audit 2026-09-28, PR 3; odluka vlasnika 2026-10-03).
@@ -305,7 +305,7 @@ code,kbd,samp{font-family:var(--mono)}
 
 .cta p,
 .tools-grid .tool-card p,
-.lekta-consent-banner p{font-family:var(--display-serif);font-weight:400;--emph-weight:400;--emph-style:italic}
+.lekta-consent-banner p{font-family:var(--ui);font-weight:400;}
 
 /* Naglasak u serifnim blokovima je KURZIV, ne tezina: Instrument Serif rez iznad 400 nema.
    Globalno mono pravilo (`strong,b{font-weight:600}`) sada stoji u `design-system.css`
