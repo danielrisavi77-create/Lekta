@@ -47,6 +47,9 @@ export const clamp = (n: number, a: number, b: number): number => Math.max(a, Ma
 
 /** Formatiraj broj u hr-HR lokalu. */
 export const fmt = (n?: number): string => new Intl.NumberFormat('hr-HR').format(n || 0);
+/** Raspon za prikaz; bez jedne granice pise `najmanje`/`najvise`, ne `0` ili `?`. */
+export const rangeLabel = (min?: number | null, max?: number | null): string =>
+  min && max ? `${fmt(min)}-${fmt(max)}` : min ? `najmanje ${fmt(min)}` : `najviše ${fmt(max ?? 0)}`;
 
 /** Normaliziraj tekst za usporedbu bez dijakritike i interpunkcije (NFD, lowercase, alfanumerik).
  * \u0111/\u0110 nema NFD kanonsku dekompoziciju (za razliku od \u010d/\u0107/\u0161/\u017e), pa ga NFD korak ne dotakne; bez

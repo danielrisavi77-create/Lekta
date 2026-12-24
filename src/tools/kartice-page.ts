@@ -3,6 +3,7 @@
 // i .docx uvoz se raspakirava i cita LOKALNO (ZipReader + docx-text), nista se ne salje.
 import '../shared/ui-boot';
 import '../shared/premium.css'; // premium vizualizacije vise ne dolaze kroz ui-boot
+import '../config/network-browser';
 import './tool-analytics';
 import { countText, karticeFrom, ZNAKOVA_PO_KARTICI, ZNAKOVA_PO_KARTICI_BEZ_RAZMAKA, type TextMetrics } from './counter';
 import { extractDocxText } from './docx-text';

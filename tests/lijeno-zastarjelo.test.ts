@@ -206,7 +206,7 @@ describe('provjere i zadaci iz izvjestaja', () => {
 
   it.each([['drugi rad', false], ['isti rad (kontrola)', true]])('nalaz pravopisa ide samo u svoj izvjestaj: %s', async (_ime, isti) => {
     let zavrsi!: (v: unknown) => void;
-    vi.doMock('../src/audits/spellcheck-runner', () => ({ runHrSpellcheck: () => new Promise((r) => { zavrsi = r; }) }));
+    vi.doMock('../src/audits/spellcheck-lekta', () => ({ runHrSpellcheck: () => new Promise((r) => { zavrsi = r; }) }));
     const a = rezultat('a.docx'), b = rezultat('b.docx');
     let sad = a;
     const p = await panel(() => sad);
@@ -217,7 +217,7 @@ describe('provjere i zadaci iz izvjestaja', () => {
     zavrsi({ findings: [{ word: 'krivorijec', count: 1, suggestions: [], paragraphIndex: 1 }], summary: { flaggedDistinct: 1, checkedDistinct: 2, truncated: false } });
     await vi.waitFor(() => expect($<HTMLButtonElement>('#runSpellcheck').disabled).toBe(false));
     expect($('#spellcheckList').textContent!.includes('krivorijec')).toBe(isti);
-    vi.doUnmock('../src/audits/spellcheck-runner');
+    vi.doUnmock('../src/audits/spellcheck-lekta');
   });
 
   it.each([['drugi rad', false], ['isti rad (kontrola)', true]])('verdikt izvora ide samo u svoj izvjestaj: %s', async (_ime, isti) => {

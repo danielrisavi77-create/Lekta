@@ -232,15 +232,41 @@ odlomak iza udvojenog okvira, jer se ne zna kojim je brojanjem nastao. Gard:
 `tests/gate-mutations-repair-naslovi-enumeracija.test.ts`. Na samom corpus-0052 i u Wordu NIJE
 provjereno (rad nije dostupan u oblaku). Nijedna fixtura u `tests/fixtures/docx` nema `mc:Fallback`.
 
-**Isti korijen na drugim mjestima (OTVORENO, izmjereno istom sondom, nitko ne drzi):**
+**Obvezni dijelovi (`required-section-fixer`): zatvoreno u kodu 2026-12-24.** Bilo je TIHO KRIVO MJESTO:
+uz jedan okvir ispred zahvale "Sazetak" se umetao ispred zahvale umjesto ispred "Uvod", bez upozorenja,
+jer se sidro racunalo iz istog krivog odlomka i samo se potvrdilo. Sada `rangesByParagraphIndex` broji
+zajednickom enumeracijom, a sidro nastaje samo kad se tekst odlomka u XML-u slaze s tekstom koji je vidjela
+analiza. Uvod koji nije dokaziv (u content controlu ili samo u okviru) vise se ne zamjenjuje "prvim
+sljedecim odlomkom": ne nudi se nista, uz upozorenje "nije pronadeno sigurno body-level sidro". Popravak
+otisak prihvaca samo za odlomak s tekstom i bez istovjetnog blizanca, pa i zahtjev starijeg klijenta pada
+kao `stale-anchor`. Gard: `tests/repair-required-section-box.test.ts`, mutacije u
+`tests/gate-mutations-repair-okvir-umetanje.test.ts`. U Wordu i na stvarnim radovima NIJE provjereno.
 
-    required-section-fixer      TIHO KRIVO MJESTO. `rangesByParagraphIndex` broji i `mc:Fallback`, a
-                                `p.index` ne. Uz jedan okvir ispred zahvale "Sazetak" se umece ispred
-                                zahvale umjesto ispred "Uvod"; sidro se samo potvrdi, bez upozorenja.
-    bibliography-repair-fixer   jedan okvir ispred literature: `stale-anchor`, cijela literatura izostane;
-                                isti rad bez okvira prolazi.
-    citation-bibliography-sync  ista enumeracija u kodu (`paragraphRanges`); nije izmjereno.
-    element-caption, legal-footnote  vlastito, plosno brojanje odlomaka; nije izmjereno.
+**Literatura (`bibliography-repair-fixer`): zatvoreno u kodu 2026-12-24.** Jedan okvir ispred literature
+davao je `stale-anchor` i cijeli je popravak izostao. Sada broji zajednickom enumeracijom; isti rad s
+okvirom daje bajtovno isti popravak kao bez njega. Gard: `tests/repair-box-fixers.test.ts`, mutacija u
+`tests/gate-mutations-repair-okvir-fixeri.test.ts`.
+
+**Umetanje obveznog dijela bez okvira, drugi korijen (OTVORENO, izmjereno 2026-12-24, nitko ne drzi):**
+(1) rad u kojem nema odlomka s rijeci "uvod" dobiva "Abstract" ISPRED zadnjeg odlomka s tekstom, dakle
+ispred zadnjeg zapisa literature; (2) naslov rada koji sadrzi rijec "uvod" ("Uvod u izmisljenu
+politologiju") uzima se kao uvod, pa dio zavrsi ispred naslovnice. Oboje bez upozorenja, uz pouzdanost
+`medium` i predodabir. Mjesto: `analyzeRequiredSectionsStructure`, izbor `intro` i zadnja mogucnost u
+`findAnchor`.
+
+**Ostali fixeri s istim brojanjem: izmjereno pa zatvoreno u kodu 2026-12-24.**
+
+    citation-bibliography-sync  jedan okvir gasio je cijelu stavku (`invalid-params`); krivog umetanja nije
+                                bilo, otisak je drzao.
+    legal-footnote-repair       plosno brojanje: okvir s dva ili vise odlomaka gasio je stavku
+                                (`invalid-params`), a prazni odlomci isto (`unsupported-structure`).
+    element-caption             TIHO KRIVO MJESTO, i bez okvira. Unakrsna uputa trazila se nakon umetanja
+                                natpisa i bez provjere sadrzaja, pa je polje REF obuhvatilo slovo usred rijeci
+                                ("s br[o]jem 8") u drugom odlomku. Ponovljen zahtjev umotao je uputu dvaput.
+
+Uputa se sada upisuje u izvorni dokument prije natpisa, i to samo kad isti izraz kojim ju je analiza nasla
+nadje broj na istom rasponu; inace se preskace uz razlog. Gard: `tests/repair-box-fixers.test.ts`, mutacije u
+`tests/gate-mutations-repair-okvir-fixeri.test.ts`. U Wordu NIJE provjereno.
 
 **Poveznice (corpus-0008 i 0011): drugi korijen, zaseban zadatak.** `link-doi` na obje strane broji samo
 izravnu djecu `w:body` (`extractBodyParagraphs`), pa ga okvir ne pomice (izmjereno: isti rad s okvirom i

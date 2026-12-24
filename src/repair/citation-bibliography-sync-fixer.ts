@@ -1,6 +1,7 @@
 import { citationAnchorFingerprint, entryTemplateSource } from '../analysis/citation-bibliography-sync.ts';
 import { ENTRY_TEMPLATE_FIELDS, analyzeBibliographyStructure, bibliographyAnchorFingerprint } from '../analysis/bibliography-structure.ts';
 import { extractCitationOccurrences } from '../citations/author-year.ts';
+import { enumerateAnalysisParagraphs } from './paragraph-enumeration.ts';
 import type { DocxXmlParts, FixerOutput } from './fixers.ts';
 
 export interface CitationBibliographySyncParams {
@@ -102,23 +103,6 @@ function decodeXml(value: string): string {
 
 function encodeXml(value: string): string {
   return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
-}
-
-function paragraphRanges(xml: string): ParagraphRange[] {
-  const masked = xml.replace(/<!--[\s\S]*?-->|<!\[CDATA\[[\s\S]*?\]\]>|<\?[\s\S]*?\?>/g, (match) => ' '.repeat(match.length));
-  const token = /<w:p(?=[\s/>])[^>]*\/?>|<\/w:p\s*>/g;
-  const stack: number[] = [];
-  const ranges: ParagraphRange[] = [];
-  let match: RegExpExecArray | null;
-  while ((match = token.exec(masked))) {
-    if (/^<\/w:p/.test(match[0])) {
-      const start = stack.pop();
-      if (start !== undefined) ranges.push({ start, end: match.index + match[0].length, index: ranges.length + 1 });
-    } else if (/\/\s*>$/.test(match[0])) {
-      ranges.push({ start: match.index, end: match.index + match[0].length, index: ranges.length + 1 });
-    } else stack.push(match.index);
-  }
-  return ranges.sort((a, b) => a.start - b.start).map((range, index) => ({ ...range, index: index + 1 }));
 }
 
 function paragraphText(block: string): string {
@@ -302,7 +286,7 @@ function paragraphTemplate(block: string, replacement: string, sectPr = ''): str
 
 /** Prijelom sekcije u svojstvima odlomka `range` (apsolutni raspon u dokumentu), ili null. */
 function sectionBreak(xml: string, range: ParagraphRange): { xml: string; start: number; end: number } | null {
-  // Komentari se maskiraju razmacima iste duljine (kao u paragraphRanges): odmaci ostaju tocni, a
+  // Komentari se maskiraju razmacima iste duljine (kao u enumeraciji odlomaka): odmaci ostaju tocni, a
   // komentirani `</w:sectPr>` ne presijece prijelom koji prelazi na novi zapis (pregled, runda 4).
   const block = xml.slice(range.start, range.end).replace(NOT_MARKUP, (match) => ' '.repeat(match.length));
   const pPr = ownProperties(block);
@@ -493,7 +477,8 @@ function alphabeticalPosition(
 
 export function citationBibliographySyncFixer(parts: DocxXmlParts, params: CitationBibliographySyncParams): FixerOutput {
   if (!validateParams(params)) return noOp(parts, 'invalid-params');
-  const ranges = paragraphRanges(parts.documentXml);
+  // Indeksi iz plana su indeksi analize: udvojeni zapis okvira (`mc:Fallback`) se ne broji.
+  const ranges: ParagraphRange[] = enumerateAnalysisParagraphs(parts.documentXml).map(({ start, end }, i) => ({ start, end, index: i + 1 }));
   const blocks = new Map<number, string>();
   for (const range of ranges) blocks.set(range.index, parts.documentXml.slice(range.start, range.end));
   const knownEntryIds = new Set(params.entries.map((entry) => entry.id));

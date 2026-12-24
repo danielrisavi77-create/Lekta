@@ -30,7 +30,7 @@ const vml = (inner: string) => `<w:pict><v:shape><v:textbox><w:txbxContent>${inn
 const choice = (inner: string) => `<mc:Choice Requires="wps"><w:drawing><wps:txbx><w:txbxContent>${inner}</w:txbxContent></wps:txbx></w:drawing></mc:Choice>`;
 const fallback = (inner: string) => `<mc:Fallback>${vml(inner)}</mc:Fallback>`;
 /** Okvir kakav Word pise po zadanom: isti sadrzaj dvaput, DrawingML i VML. */
-const wordTextBox = (inner: string) => `<mc:AlternateContent ${NS}>${choice(inner)}${fallback(inner)}</mc:AlternateContent>`;
+export const wordTextBox = (inner: string) => `<mc:AlternateContent ${NS}>${choice(inner)}${fallback(inner)}</mc:AlternateContent>`;
 const boxParagraph = (inner: string) => `<w:p><w:r>${wordTextBox(inner)}</w:r></w:p>`;
 const table = (...cells: string[]) => `<w:tbl><w:tblPr/><w:tblGrid><w:gridCol w:w="4000"/></w:tblGrid>${cells.map((c) => `<w:tr><w:tc><w:tcPr/>${c}</w:tc></w:tr>`).join('')}</w:tbl>`;
 const sdt = (inner: string) => `<w:sdt><w:sdtPr><w:id w:val="77"/></w:sdtPr><w:sdtContent>${inner}</w:sdtContent></w:sdt>`;

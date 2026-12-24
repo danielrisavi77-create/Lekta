@@ -1,5 +1,6 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import { recoveryFor } from '../src/repair/recovery-policy';
+import { uploadRepair } from '../src/report/repair-client';
 import { renderRepairRecovery } from '../src/ui/repair-recovery-view';
 import { verifiedOutcomeFrom } from '../src/repair/repair-outcome-verified';
 import { repairOutcomeHtml } from '../src/ui/results/repair-outcome-view';
@@ -30,6 +31,45 @@ describe('recoveryFor', () => {
   it('odgovor servera (status) je poznat ishod: ponovni pokusaj siguran', () => {
     expect(recoveryFor({ kind: 'error', status: 500, message: 'neocekivani odgovor 500' }, 'after-send').action).toBe('retry');
     expect(recoveryFor({ kind: 'error', status: 200, message: 'nedostaje docxBase64' }, 'after-send').retryAllowed).toBe(true);
+  });
+
+  it('tehnicki opis odgovora posluzitelja ne dolazi do studenta, a poznate upute ostaju', () => {
+    for (const [status, message] of [[500, 'neocekivani odgovor 500'], [200, 'nedostaje docxBase64'], [200, 'Unexpected end of data'], [400, 'neispravan zahtjev']] as const) {
+      expect(recoveryFor({ kind: 'error', status, message }, 'after-send').message).toBe('Poslužitelj je vratio grešku, pa popravak nije isporučen. Pokušaj ponovno za koji trenutak.');
+    }
+    const uputa = 'Odabir popravka nije potvrđen. Osvježi stranicu i ponovi analizu.';
+    expect(recoveryFor({ kind: 'error', status: 409, message: uputa }, 'after-send').message).toBe(uputa);
+    expect(recoveryFor({ kind: 'error', status: 503, code: 'unavailable', message: 'privremeno' }, 'after-send').message).toBe('privremeno');
+  });
+
+  /** Pun put klijent -> politika: korisna uputa nijednog ishoda vrste `error` ne smije se izgubiti u genericnoj poruci. */
+  it.each([
+    [409, { error: 'nesto' }, /Osvježi stranicu i ponovi analizu/],
+    [400, { error: 'consent_required' }, /ponovno potvrdi privolu/],
+    [503, { error: 'disabled' }, /ispraviti sam u Wordu/],
+    [503, { error: 'busy' }, /Pokušaj ponovno za minutu/],
+    [503, { error: 'unavailable' }, /Popravak nije pokrenut, a tvoj dokument nije mijenjan/],
+  ])('uputa za %s %j stize do studenta', async (status, tijelo, uputa) => {
+    const impl = (async () => new Response(JSON.stringify(tijelo), { status })) as unknown as typeof fetch;
+    const out = await uploadRepair({ endpoint: 'https://edge/repair-docx' }, 'jwt', new Uint8Array([1]), { workType: 'final', requests: [] } as never, impl);
+    expect(out.kind).toBe('error');
+    expect(recoveryFor(out, 'after-send').message).toMatch(uputa);
+  });
+
+  it('prevelik zahtjev ima vlastitu vrstu ishoda s uputom, pa genericna poruka na njega ne djeluje', async () => {
+    const impl = (async () => new Response(JSON.stringify({ reason: 'meta_too_large' }), { status: 413 })) as unknown as typeof fetch;
+    const out = await uploadRepair({ endpoint: 'https://edge/repair-docx' }, 'jwt', new Uint8Array([1]), { workType: 'final', requests: [] } as never, impl);
+    expect(out).toMatchObject({ kind: 'request_too_large', message: expect.stringMatching(/Odznači dio/) });
+  });
+
+  it('bez pristupa: prije slanja ponovni pokusaj, a uz nepoznat ishod ranijeg slanja prvo provjera posla', () => {
+    for (const code of ['timeout', 'unavailable', 'rate_limited', 'captcha', 'unknown', 'nesto-novo']) {
+      expect(recoveryFor({ kind: 'access', code }, 'before-send'), code).toMatchObject({ action: 'retry', retryAllowed: true });
+      const poslije = recoveryFor({ kind: 'access', code }, 'after-send');
+      expect(poslije, code).toMatchObject({ action: 'check-existing-job', retryAllowed: false });
+      expect(poslije.message, code).toMatch(/Prethodni popravak možda je još u obradi/);
+      expect(poslije.message, code).not.toMatch(/nije poslan/);
+    }
   });
 
   it('istekla prava pristupa traze ponovnu prijavu; istekli uvjeti traze osvjezenje privole', () => {

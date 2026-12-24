@@ -91,6 +91,7 @@
       "offeredFixerIds": [
         "paper-size-fixer",
         "font-fixer",
+        "section-insert-fixer",
         "consistency-fixer"
       ],
       "changedFixerIds": [],
@@ -144,6 +145,7 @@
       "offeredFixerIds": [
         "paper-size-fixer",
         "font-fixer",
+        "section-insert-fixer",
         "consistency-fixer"
       ],
       "changedFixerIds": [],
@@ -195,6 +197,7 @@
       "droppedEntryCount": 0,
       "removedByFixers": [],
       "offeredFixerIds": [
+        "section-insert-fixer",
         "toc-field-fixer",
         "consistency-fixer"
       ],
@@ -429,6 +432,7 @@
       "droppedEntryCount": 0,
       "removedByFixers": [],
       "offeredFixerIds": [
+        "section-insert-fixer",
         "toc-field-fixer",
         "consistency-fixer"
       ],
@@ -511,6 +515,7 @@
       "offeredFixerIds": [
         "paper-size-fixer",
         "font-fixer",
+        "footnote-typography-fixer",
         "final-document-inspector-fixer",
         "field-integrity-fixer",
         "consistency-fixer"
@@ -567,12 +572,12 @@
         "font-fixer",
         "line-spacing-fixer",
         "alignment-fixer",
+        "section-insert-fixer",
         "bibliography-repair-fixer",
         "citation-bibliography-sync-fixer",
         "final-document-inspector-fixer",
         "field-integrity-fixer",
         "consistency-fixer",
-        "section-surgery-fixer",
         "required-section-fixer",
         "link-doi-fixer"
       ],
@@ -637,7 +642,8 @@
       "offeredFixerIds": [
         "font-fixer",
         "margins-fixer",
-        "paper-size-fixer"
+        "paper-size-fixer",
+        "section-insert-fixer"
       ],
       "changedFixerIds": [
         "font-fixer",
@@ -664,7 +670,8 @@
       "integrityFailure": null,
       "manualReviewRequired": true,
       "manualReviewReasons": [
-        "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu"
+        "vizualno-provjeriti-promjene-u-Wordu-ili-LibreOfficeu",
+        "postoji-asistirana-stavka-koja-traži-potvrdu"
       ],
       "visibleTextProblems": [],
       "error": null,
@@ -701,11 +708,11 @@
         "line-spacing-fixer",
         "paper-size-fixer",
         "alignment-fixer",
+        "section-insert-fixer",
         "bibliography-repair-fixer",
         "final-document-inspector-fixer",
         "field-integrity-fixer",
-        "consistency-fixer",
-        "section-surgery-fixer"
+        "consistency-fixer"
       ],
       "changedFixerIds": [
         "font-fixer",
@@ -768,11 +775,11 @@
       "droppedEntryCount": 0,
       "removedByFixers": [],
       "offeredFixerIds": [
+        "section-insert-fixer",
         "bibliography-repair-fixer",
         "final-document-inspector-fixer",
         "field-integrity-fixer",
-        "consistency-fixer",
-        "section-surgery-fixer"
+        "consistency-fixer"
       ],
       "changedFixerIds": [],
       "targetedCheckCount": 0,
@@ -910,6 +917,7 @@
         "margins-fixer",
         "paper-size-fixer",
         "page-number-alignment-fixer",
+        "section-insert-fixer",
         "heading-format-fixer",
         "footnote-typography-fixer",
         "final-document-inspector-fixer",
@@ -983,7 +991,8 @@
       "offeredFixerIds": [
         "paper-size-fixer",
         "font-fixer",
-        "empty-paragraph-fixer"
+        "empty-paragraph-fixer",
+        "section-insert-fixer"
       ],
       "changedFixerIds": [],
       "targetedCheckCount": 0,
@@ -1004,8 +1013,10 @@
       "malformedParts": [],
       "secondPassNoOp": true,
       "integrityFailure": null,
-      "manualReviewRequired": false,
-      "manualReviewReasons": [],
+      "manualReviewRequired": true,
+      "manualReviewReasons": [
+        "postoji-asistirana-stavka-koja-traži-potvrdu"
+      ],
       "visibleTextProblems": [],
       "error": null,
       "statusChanges": []
@@ -1032,11 +1043,11 @@
       "droppedEntryCount": 0,
       "removedByFixers": [],
       "offeredFixerIds": [
+        "section-insert-fixer",
         "bibliography-repair-fixer",
         "final-document-inspector-fixer",
         "field-integrity-fixer",
-        "consistency-fixer",
-        "section-surgery-fixer"
+        "consistency-fixer"
       ],
       "changedFixerIds": [],
       "targetedCheckCount": 0,
@@ -1088,6 +1099,7 @@
       "removedByFixers": [],
       "offeredFixerIds": [
         "margins-fixer",
+        "section-insert-fixer",
         "heading-format-fixer",
         "heading-case-fixer"
       ],
@@ -1149,6 +1161,7 @@
         "font-fixer",
         "line-spacing-fixer",
         "alignment-fixer",
+        "section-insert-fixer",
         "required-section-fixer"
       ],
       "changedFixerIds": [
@@ -1214,11 +1227,11 @@
         "line-spacing-fixer",
         "paper-size-fixer",
         "alignment-fixer",
+        "section-insert-fixer",
         "bibliography-repair-fixer",
         "final-document-inspector-fixer",
         "field-integrity-fixer",
-        "consistency-fixer",
-        "section-surgery-fixer"
+        "consistency-fixer"
       ],
       "changedFixerIds": [
         "font-fixer",
@@ -1285,6 +1298,7 @@
         "line-spacing-fixer",
         "paper-size-fixer",
         "alignment-fixer",
+        "section-insert-fixer",
         "bibliography-repair-fixer",
         "final-document-inspector-fixer",
         "field-integrity-fixer",
@@ -1358,7 +1372,9 @@
         "line-spacing-fixer",
         "paper-size-fixer",
         "alignment-fixer",
+        "section-insert-fixer",
         "toc-field-fixer",
+        "footnote-typography-fixer",
         "final-document-inspector-fixer",
         "field-integrity-fixer",
         "consistency-fixer",
@@ -1415,7 +1431,7 @@
     "integrityFailureCount": 0,
     "noOpCount": 4,
     "changedDocumentCount": 10,
-    "manualReviewCount": 13,
+    "manualReviewCount": 14,
     "passRegressionCount": 0,
     "passRegressionChecks": [],
     "targetedCheckCount": 49,
@@ -1458,6 +1474,7 @@
         "line-spacing-fixer",
         "margins-fixer",
         "alignment-fixer",
+        "section-insert-fixer",
         "final-document-inspector-fixer",
         "field-integrity-fixer",
         "consistency-fixer"
@@ -1734,6 +1751,7 @@
         "margins-fixer",
         "paper-size-fixer",
         "alignment-fixer",
+        "section-insert-fixer",
         "final-document-inspector-fixer",
         "field-integrity-fixer",
         "consistency-fixer"
