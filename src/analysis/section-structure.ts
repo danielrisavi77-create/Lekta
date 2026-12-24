@@ -1,4 +1,4 @@
-import { planIntroNumbering } from '../repair/intro-numbering';
+import { planIntroNumbering } from '../repair/intro-numbering.ts';
 import { attr } from '../utils/helpers.ts';
 
 export type SectionOrientation = 'portrait' | 'landscape' | 'unknown';
