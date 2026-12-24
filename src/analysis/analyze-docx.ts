@@ -46,6 +46,7 @@ import { analyzeFieldIntegrity, scanDocumentFields, manualTocCandidates, isBodyC
 import { analyzeTypographyStructure } from './typography-structure';
 import { analyzeConsistencyStructure } from './consistency-structure';
 import { analyzeRequiredSectionsStructure } from './required-sections-structure';
+import { addMissingPlaceReason } from './required-section-reason';
 import { BASIC_SECTION_LABEL, detectScoredSections } from './scored-sections';
 import { analyzeLinkDoiStructure } from './link-doi-structure';
 import { inspectionCoverageFromPackage, inspectionCoverageUnavailable } from './inspection-coverage';
@@ -466,6 +467,7 @@ export async function analyzeDocx(file: File, profile: any, settings: any, onPro
       profileRequiredSections: profile.effectiveRules?.requiredSections || profile.advisorySections || profile.requiredSections,
       rules: profile.effectiveRules?.requiredSectionRules || profile.requiredSectionRules,
     });
+    addMissingPlaceReason(result, profile);
     result.details.linkDoiStructure = analyzeLinkDoiStructure({
       documentXml,
       documentRelsXml,

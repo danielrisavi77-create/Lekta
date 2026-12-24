@@ -327,8 +327,8 @@ function findAnchor(named: readonly NamedPlace[], paragraphs: ParagraphLike[], b
 /** Cijeli tekst naslova uvoda: "Uvod", "1. UVOD", "I. Uvod", "Introduction". "2.1. Uvod" je potpoglavlje. */
 const INTRO_TITLE = /^(?:(?:poglavlje|chapter|dio|part) )?(?:(?:\d+|[ivxlcdm]+|[a-z]) )?(?:uvod|introduction)$/;
 const TOC_TITLE = /^(?:sadrzaj|contents|table of contents)$/;
-const NO_PLACE = 'u radu nije prepoznat naslov „Uvod” ni susjedni obvezni dio, pa mjesto umetanja nije sigurno; dodaj ovaj dio ručno';
-const MANY_INTROS = 'u radu je više naslova „Uvod”, pa mjesto umetanja nije sigurno; dodaj ovaj dio ručno';
+export const NO_PLACE = 'u radu nije prepoznat naslov „Uvod” ni susjedni obvezni dio, pa mjesto umetanja nije sigurno; dodaj ovaj dio ručno';
+export const MANY_INTROS = 'u radu je više naslova „Uvod”, pa mjesto umetanja nije sigurno; dodaj ovaj dio ručno';
 
 /**
  * Naslov ispred kojeg smiju doci prednji dijelovi rada, ili razlog zasto ga nema.

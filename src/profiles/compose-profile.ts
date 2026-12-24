@@ -17,7 +17,7 @@
  */
 import { BASE_PROFILES, FPZG_PARTIAL } from './profile-registry';
 import { normalizeCheckFlags } from './profile-baseline';
-import { applyBakedAdvisory } from './profile-runtime-maps';
+import { applyBakedAdvisory, offersSectionInsert } from './profile-runtime-maps';
 import { demotionProtectedBy } from './advisory-levers';
 import { citationMeta } from '../citations/citation-meta';
 import { accessDateDependsOnStyle, requiresCitationChoice } from '../citations/choice-policy';
@@ -155,6 +155,9 @@ export function composeAnalysisProfile(input: ComposeProfileInput): Record<strin
   // Izuzete su samo vrijednosti koje su zadali katedra ili mentor. Ostale preporuke
   // (npr. format papira ili numeriranje) i dalje ne utječu na ocjenu.
   if (definition) applyBakedAdvisory(base, definition.id, protectedIds);
+
+  // Analiza trci u workeru bez repair unosa, pa joj samo ovo kaze da se umetanje dijelova uopce nudi.
+  if (definition && offersSectionInsert(definition.id)) base.sectionInsertOffered = true;
 
   return base;
 }
