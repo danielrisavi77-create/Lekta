@@ -2991,6 +2991,110 @@
       "lastVerified": "2026-12-09"
     }
   ],
+  "efzg-integrirani-diplomski": [
+    {
+      "ruleId": "efzg-integrirani-diplomski--font",
+      "checkId": "font",
+      "label": "Vrsta slova",
+      "status": "verified",
+      "fixerId": "font-fixer",
+      "autoFixable": true,
+      "sourcePage": "pogl. 3. Osnovne tehničke upute za pisanje radova, PDF str. 12 (tiskana 10)",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "ruleId": "efzg-integrirani-diplomski--font-size",
+      "checkId": "font-size",
+      "label": "Veličina slova",
+      "status": "verified",
+      "fixerId": "font-fixer",
+      "autoFixable": true,
+      "sourcePage": "pogl. 3. Osnovne tehničke upute za pisanje radova, PDF str. 12 (tiskana 10)",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "ruleId": "efzg-integrirani-diplomski--line-spacing",
+      "checkId": "line-spacing",
+      "label": "Prored",
+      "status": "verified",
+      "fixerId": "line-spacing-fixer",
+      "autoFixable": true,
+      "sourcePage": "pogl. 3. Osnovne tehničke upute za pisanje radova, PDF str. 12 (tiskana 10)",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "ruleId": "efzg-integrirani-diplomski--margins",
+      "checkId": "margins",
+      "label": "Margine",
+      "status": "verified",
+      "fixerId": "margins-fixer",
+      "autoFixable": true,
+      "sourcePage": "pogl. 3. Osnovne tehničke upute za pisanje radova, PDF str. 12 (tiskana 10)",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "ruleId": "efzg-integrirani-diplomski--justify",
+      "checkId": "justify",
+      "label": "Obostrano poravnanje",
+      "status": "verified",
+      "fixerId": "alignment-fixer",
+      "autoFixable": true,
+      "sourcePage": "pogl. 3. Osnovne tehničke upute za pisanje radova, PDF str. 12 (tiskana 10)",
+      "lastVerified": "2026-12-24"
+    }
+  ],
+  "efzg-integrirani-seminarski": [
+    {
+      "ruleId": "efzg-integrirani-seminarski--font",
+      "checkId": "font",
+      "label": "Vrsta slova",
+      "status": "verified",
+      "fixerId": "font-fixer",
+      "autoFixable": true,
+      "sourcePage": "pogl. 3. Osnovne tehničke upute za pisanje radova, PDF str. 12 (tiskana 10)",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "ruleId": "efzg-integrirani-seminarski--font-size",
+      "checkId": "font-size",
+      "label": "Veličina slova",
+      "status": "verified",
+      "fixerId": "font-fixer",
+      "autoFixable": true,
+      "sourcePage": "pogl. 3. Osnovne tehničke upute za pisanje radova, PDF str. 12 (tiskana 10)",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "ruleId": "efzg-integrirani-seminarski--line-spacing",
+      "checkId": "line-spacing",
+      "label": "Prored",
+      "status": "verified",
+      "fixerId": "line-spacing-fixer",
+      "autoFixable": true,
+      "sourcePage": "pogl. 3. Osnovne tehničke upute za pisanje radova, PDF str. 12 (tiskana 10)",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "ruleId": "efzg-integrirani-seminarski--margins",
+      "checkId": "margins",
+      "label": "Margine",
+      "status": "verified",
+      "fixerId": "margins-fixer",
+      "autoFixable": true,
+      "sourcePage": "pogl. 3. Osnovne tehničke upute za pisanje radova, PDF str. 12 (tiskana 10)",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "ruleId": "efzg-integrirani-seminarski--justify",
+      "checkId": "justify",
+      "label": "Obostrano poravnanje",
+      "status": "verified",
+      "fixerId": "alignment-fixer",
+      "autoFixable": true,
+      "sourcePage": "pogl. 3. Osnovne tehničke upute za pisanje radova, PDF str. 12 (tiskana 10)",
+      "lastVerified": "2026-12-24"
+    }
+  ],
   "efzg-seminarski": [
     {
       "ruleId": "efzg-seminarski--font-size",

@@ -358,6 +358,19 @@
     "note": "Pravilnik (procisceni tekst, Zagreb ozujak 2012) o izradi pisanih radova na diplomskim studijima. Tehnicko oblikovanje je IMPERATIVNO: 'Margine stranica trebaju biti 2,5 cm sa svih strana (gore, dolje, lijevo, desno). Prored teksta treba biti 1,5, poravnanje na obje strane, tipografija Times New Roman ili Arial, velicina slova 12.' Struktura ('treba imati sljedece dijelove') je scored; opseg '40 do 60 stranica' ('u pravilu') i citatni stil ('Preporucuje se ... prema sustavu autor-godina, harvardskim ili APA stilom') su advisory. Skenirani PDF bez tekstualnog sloja; doslovni citati izvuceni OCR-om (scripts/ocr_pdf.py). Noviji imperativni izvor za diplomski koji zamjenjuje advisory Upute iz 2003 (efzg-upute-diplomski-seminarski)."
   },
   {
+    "id": "efzg-pravilnik-integrirani-2020",
+    "kind": "regulation",
+    "title": "Pravilnik o izradi pisanih radova na integriranom preddiplomskom i diplomskom sveučilišnom studiju (Ekonomski fakultet u Zagrebu, 28. 4. 2020.)",
+    "url": "https://www.efzg.unizg.hr/UserDocsImages/Dokumenti/Pravilnik%20o%20izradi%20pisanih%20radova%20na%20integriranom%20studiju.pdf",
+    "publisher": "Ekonomski fakultet Sveučilišta u Zagrebu",
+    "fetchedAt": "2026-12-24",
+    "snapshotPath": "data/sources/efzg/efzg-pravilnik-integrirani-2020.pdf",
+    "snapshotHash": "7a29e3b6de0aaa61178e68d5958cbfcc24b490d2b8f1d8f7280b281c78202874",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-24",
+    "note": "Klasa 021-01/03-20/44, Urbroj 251-56-01/20-1/310-1. Potpisani sken bez tekstualnog sloja; vrijednosti su pročitane s rendera stranica (PDF str. 4, 5, 6, 7, 9, 10, 11 i 12) i uspoređene s pretipkanim .docx-om koji fakultet objavljuje. Prijepis nije ljudski potvrđen. Vrijedi samo za integrirani studij; diplomski studiji po Bolonji imaju Pravilnik iz 2012."
+  },
+  {
     "id": "efzg-upute-specijalisticki-2021",
     "kind": "guidelines",
     "title": "Upute za izradu pisanih radova na sveucilisnom specijalistickom studiju (Ekonomski fakultet u Zagrebu, 2021)",

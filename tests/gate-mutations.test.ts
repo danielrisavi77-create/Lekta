@@ -1663,9 +1663,9 @@ const MUTATIONS: Mutation[] = [
   {
     id: 'upisnik/globalna-kompatibilnost-integriranog',
     imitates: 'Globalno dopustenje diplomskih profila dodaje kandidata kontrolnom integriranom programu',
-    cleanBefore: () => ['900', '915', '919', '2018', '2229', '2236', '2237', '2585'].every((code) => upisnikInventory().programs.find((row) => row.programCode === code)?.componentWorkTypeProfileIds.length === 0),
+    cleanBefore: () => ['900', '915', '919', '2018', '2229', '2585'].every((code) => upisnikInventory().programs.find((row) => row.programCode === code)?.componentWorkTypeProfileIds.length === 0),
     caught: () => {
-      const controls = new Set(['900', '915', '919', '2018', '2229', '2236', '2237', '2585']);
+      const controls = new Set(['900', '915', '919', '2018', '2229', '2585']);
       const report = upisnikInventory();
       const atRisk = report.programs.filter((row) => controls.has(row.programCode) &&
         Object.values(upisnikProfiles).some((profile) => row.componentIds.includes(profile.unitId) && profile.workTypes?.includes('graduate')));

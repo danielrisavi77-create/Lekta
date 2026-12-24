@@ -2286,10 +2286,16 @@ describe('integrated graduate coverage decision', () => {
     expect(changed[0]?.exactCandidateProfileIds).toEqual(['vef-diplomski']);
     expect(changed[0]?.componentWorkTypeProfileIds).toEqual(['vef-diplomski']);
     expect(after.summary.exactCandidatePrograms).toBe(before.summary.exactCandidatePrograms + 1);
-    for (const code of ['900', '915', '919', '2018', '2229', '2236', '2237', '2585']) {
+    for (const code of ['900', '915', '919', '2018', '2229', '2585']) {
       const row = after.programs.find((item) => item.programCode === code);
       expect(row?.exactCandidateProfileIds, code).toEqual([]);
       expect(row?.componentWorkTypeProfileIds, code).toEqual([]);
+    }
+    // EFZG ima vlastiti profil integriranog studija (Pravilnik 2020), a efzg-diplomski se i dalje ne nudi.
+    for (const code of ['2236', '2237']) {
+      const row = after.programs.find((item) => item.programCode === code);
+      expect(row?.exactCandidateProfileIds, code).toEqual([]);
+      expect(row?.componentWorkTypeProfileIds, code).toEqual(['efzg-integrirani-diplomski']);
     }
   });
   it('keeps its quoted evidence in the extracted source', () => {

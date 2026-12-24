@@ -1,7 +1,7 @@
 {
   "generatedFrom": "docs/generated/faculty-matrix.json",
-  "totalProfiles": 502,
-  "profilesWithoutSample": 497,
+  "totalProfiles": 504,
+  "profilesWithoutSample": 499,
   "entries": [
     {
       "profileId": "adu-snimanje-diplomski",
@@ -697,6 +697,18 @@
       "profileId": "efst-zavrsni",
       "unitId": "efst",
       "facultyLabel": "Ekonomski fakultet u Splitu",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "unitId": "efzg",
+      "facultyLabel": "Ekonomski fakultet",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "unitId": "efzg",
+      "facultyLabel": "Ekonomski fakultet",
       "offeredOptionCount": 5
     },
     {

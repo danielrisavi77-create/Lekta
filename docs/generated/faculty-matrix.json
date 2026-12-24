@@ -4716,17 +4716,19 @@
       "unitId": "efzg",
       "facultyLabel": "Ekonomski fakultet",
       "catalogStatus": "research",
-      "profileCount": 6,
+      "profileCount": 8,
       "profileIds": [
         "efzg-zavrsni",
         "efzg-specijalisticki",
         "efzg-strucni-racunovodstvo",
         "efzg-diplomski",
         "efzg-doktorski",
-        "efzg-seminarski"
+        "efzg-seminarski",
+        "efzg-integrirani-diplomski",
+        "efzg-integrirani-seminarski"
       ],
-      "offeredOptionCount": 34,
-      "mappedOptionCount": 34,
+      "offeredOptionCount": 44,
+      "mappedOptionCount": 44,
       "ruleIds": [
         "efzg-diplomski--font",
         "efzg-diplomski--font-size",
@@ -4738,6 +4740,16 @@
         "efzg-doktorski--line-spacing",
         "efzg-doktorski--margins",
         "efzg-doktorski--paper-size",
+        "efzg-integrirani-diplomski--font",
+        "efzg-integrirani-diplomski--font-size",
+        "efzg-integrirani-diplomski--justify",
+        "efzg-integrirani-diplomski--line-spacing",
+        "efzg-integrirani-diplomski--margins",
+        "efzg-integrirani-seminarski--font",
+        "efzg-integrirani-seminarski--font-size",
+        "efzg-integrirani-seminarski--justify",
+        "efzg-integrirani-seminarski--line-spacing",
+        "efzg-integrirani-seminarski--margins",
         "efzg-seminarski--font-size-pravilnik-2011",
         "efzg-seminarski--footnote-size",
         "efzg-seminarski--line-spacing",
@@ -4778,30 +4790,32 @@
         "efzg-strucni-racunovodstvo",
         "efzg-diplomski",
         "efzg-doktorski",
-        "efzg-seminarski"
+        "efzg-seminarski",
+        "efzg-integrirani-diplomski",
+        "efzg-integrirani-seminarski"
       ],
       "automaticTestSummary": {
-        "profileCoveragePassCount": 6,
+        "profileCoveragePassCount": 8,
         "profileCoverageFailCount": 0,
         "realCorpusPassCount": 0,
         "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
         "syntheticClosedLoopPassCount": 6,
-        "syntheticClosedLoopNotRunCount": 0
+        "syntheticClosedLoopNotRunCount": 2
       },
       "cellSummary": {
-        "cellCount": 186,
+        "cellCount": 248,
         "coveredCount": 53,
-        "uncoveredCount": 133,
+        "uncoveredCount": 195,
         "resolvedCount": 35,
         "byReason": {
-          "profil-ne-propisuje-os": 82,
-          "univerzalna-higijena-bez-dokaza": 24,
+          "profil-ne-propisuje-os": 104,
+          "univerzalna-higijena-bez-dokaza": 42,
           "closed-loop-nije-rijesio": 0,
-          "nema-dokaza": 3,
-          "ceka-ljudski-odabir": 12,
-          "trazi-ulaz-izvan-dokumenta": 12
+          "nema-dokaza": 17,
+          "ceka-ljudski-odabir": 16,
+          "trazi-ulaz-izvan-dokumenta": 16
         }
       },
       "manualReviewReasons": [
@@ -5134,6 +5148,114 @@
               "univerzalna-higijena-bez-dokaza": 4,
               "closed-loop-nije-rijesio": 0,
               "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "efzg-integrirani-diplomski",
+          "programs": [
+            "Integrirani prijediplomski i diplomski studij Ekonomija",
+            "Integrirani prijediplomski i diplomski studij Poslovna ekonomija"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 5,
+          "mappedOptionCount": 5,
+          "ruleIds": [
+            "efzg-integrirani-diplomski--font",
+            "efzg-integrirani-diplomski--font-size",
+            "efzg-integrirani-diplomski--justify",
+            "efzg-integrirani-diplomski--line-spacing",
+            "efzg-integrirani-diplomski--margins"
+          ],
+          "fixerIds": [
+            "alignment-fixer",
+            "font-fixer",
+            "line-spacing-fixer",
+            "margins-fixer"
+          ],
+          "templateIds": [
+            "basic-text-styles"
+          ],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 11,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 7,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "efzg-integrirani-seminarski",
+          "programs": [
+            "Integrirani prijediplomski i diplomski studij Ekonomija",
+            "Integrirani prijediplomski i diplomski studij Poslovna ekonomija"
+          ],
+          "workTypes": [
+            "seminar"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 5,
+          "mappedOptionCount": 5,
+          "ruleIds": [
+            "efzg-integrirani-seminarski--font",
+            "efzg-integrirani-seminarski--font-size",
+            "efzg-integrirani-seminarski--justify",
+            "efzg-integrirani-seminarski--line-spacing",
+            "efzg-integrirani-seminarski--margins"
+          ],
+          "fixerIds": [
+            "alignment-fixer",
+            "font-fixer",
+            "line-spacing-fixer",
+            "margins-fixer"
+          ],
+          "templateIds": [
+            "basic-text-styles"
+          ],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 11,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 7,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -36047,37 +36169,37 @@
   ],
   "summary": {
     "facultyCount": 138,
-    "profileCount": 502,
-    "offeredOptionCount": 2079,
-    "mappedOptionCount": 2079,
+    "profileCount": 504,
+    "offeredOptionCount": 2089,
+    "mappedOptionCount": 2089,
     "realDocxSampleCount": 7,
     "facultiesWithRealDocx": 5,
     "facultiesWithoutRealDocx": 133,
-    "profilesWithoutRealDocx": 497,
+    "profilesWithoutRealDocx": 499,
     "profileCoverageFailCount": 0,
     "realCorpusPassCount": 5,
     "realCorpusReviewCount": 0,
     "realCorpusNoOpCount": 2,
     "realCorpusFailCount": 0,
     "syntheticClosedLoopPassCount": 457,
-    "syntheticClosedLoopNotRunCount": 2,
-    "cellCount": 15562,
+    "syntheticClosedLoopNotRunCount": 4,
+    "cellCount": 15624,
     "coveredCellCount": 3800,
-    "uncoveredCellCount": 11762,
+    "uncoveredCellCount": 11824,
     "resolvedCellCount": 2281
   },
   "cellSummary": {
-    "cellCount": 15562,
+    "cellCount": 15624,
     "coveredCount": 3800,
-    "uncoveredCount": 11762,
+    "uncoveredCount": 11824,
     "resolvedCount": 2281,
     "byReason": {
-      "profil-ne-propisuje-os": 7496,
-      "univerzalna-higijena-bez-dokaza": 2020,
+      "profil-ne-propisuje-os": 7518,
+      "univerzalna-higijena-bez-dokaza": 2038,
       "closed-loop-nije-rijesio": 0,
-      "nema-dokaza": 238,
-      "ceka-ljudski-odabir": 1004,
-      "trazi-ulaz-izvan-dokumenta": 1004
+      "nema-dokaza": 252,
+      "ceka-ljudski-odabir": 1008,
+      "trazi-ulaz-izvan-dokumenta": 1008
     }
   }
 }
