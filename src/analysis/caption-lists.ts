@@ -188,7 +188,7 @@ export function captionListPosition(rows: readonly CaptionRow[], placement: 'aft
  * Kad `apply-fixers.ts` zahtjev bez elemenata pomakne iza sadrzaja, ovdje ide `true`; gard je u
  * `element-caption-list.test.ts`.
  */
-export const CAPTION_LIST_RUNS_AFTER_TOC: boolean = false;
+export const CAPTION_LIST_RUNS_AFTER_TOC: boolean = true;
 
 /** Imena sidara na koja upucuju polja i unutarnje poveznice. */
 export function referencedNames(instructions: readonly string[], anchors: readonly string[]): Set<string> {
