@@ -21,6 +21,7 @@ export const KIND_ADMINISTRATIVIZAM = 'administrativizam';
 export const KIND_IJE_JE = 'ije-je';
 export const KIND_ZAREZ = 'zarez';
 export const KIND_ANGLIZAM = 'anglizam';
+export const KIND_SROCNOST = 'srocnost';
 
 export const GRAMMAR_KIND_LABELS: Record<string, string> = {
   [KIND_NE_SPOJENO]: 'Nijek „ne” (rastavljeno)',
@@ -35,4 +36,5 @@ export const GRAMMAR_KIND_LABELS: Record<string, string> = {
   [KIND_IJE_JE]: 'Pisanje ije/je',
   [KIND_ZAREZ]: 'Zarez (veznik „ali”)',
   [KIND_ANGLIZAM]: 'Anglizam / kalk',
+  [KIND_SROCNOST]: 'Sročnost (djeca, braća)',
 };

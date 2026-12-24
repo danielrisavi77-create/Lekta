@@ -1,5 +1,5 @@
 import { awaitAbortable } from '../shared/await-abortable';
-import type { Session, SessionResult } from './session';
+import type { AccessFailure, Session, SessionResult } from './session';
 
 type Flight = {
   controller: AbortController;
@@ -9,6 +9,8 @@ type Flight = {
   invalidated: Promise<void>;
   releaseInvalidated: () => void;
   promise: Promise<Session | null>;
+  /** Uzrok neuspjeha ovog leta; vrijedi za sve koji ga cekaju. */
+  failure: AccessFailure | null;
 };
 
 /** Coalesce non-idempotent anonymous signup without tying it to one UI waiter's signal. */
@@ -44,13 +46,17 @@ export function createAnonymousSessionFlight(
       invalidated: new Promise<void>((resolve) => { releaseInvalidated = resolve; }),
       releaseInvalidated: () => releaseInvalidated(),
       promise: Promise.resolve(null),
+      failure: null,
     };
     flight.promise = Promise.resolve()
       .then(() => !flight.controller.signal.aborted && canStart()
         ? start(flight.controller.signal, () => { flight.submitted = true; })
         : null)
       .then((result) => {
-        if (!result?.ok) return null;
+        if (!result?.ok) {
+          if (result) flight.failure = result.reason ?? 'unknown';
+          return null;
+        }
         if (generation === flight.generation) persistFor(flight.generation, result.session);
         else if (canStart()) staleSession = result.session;
         else staleSession = null;
@@ -65,7 +71,7 @@ export function createAnonymousSessionFlight(
   };
 
   return {
-    run(signal?: AbortSignal): Promise<Session | null> {
+    run(signal?: AbortSignal, onFailure?: (reason: AccessFailure) => void): Promise<Session | null> {
       if (signal?.aborted) return Promise.resolve(null);
       if (!inFlight && staleSession) {
         const reusable = staleSession;
@@ -80,6 +86,7 @@ export function createAnonymousSessionFlight(
         ? awaitAbortable(flight.promise, signal).catch(() => null)
         : flight.promise;
       return Promise.race([waiting, flight.invalidated.then(() => null)]).then((session) => {
+        if (!session && flight.failure && generation === requestedGeneration) onFailure?.(flight.failure);
         if (!session || generation !== requestedGeneration) return null;
         persistFor(requestedGeneration, session);
         return session;
@@ -128,6 +135,26 @@ export async function resolveAccessTokenOrAnonymous(
   const latest = await resolve();
   const current = load();
   return latest || (session && current?.userId === session.userId ? session.accessToken : null);
+}
+
+export interface AccessAttempt {
+  token: string | null;
+  /** Uzrok kad tokena nema; `unknown` kad ga nitko nije javio. Uz token ili bez konfiguracije `null`. */
+  failure: AccessFailure | null;
+}
+
+/** Isti put kao `resolveAccessTokenOrAnonymous`, ali s uzrokom, da pozivatelj ne pretpostavi da treba prijava. */
+export async function accessTokenWithFailure(
+  configured: boolean,
+  resolve: (onFailure: (reason: AccessFailure) => void) => Promise<string | null>,
+  load: () => Session | null,
+  flight: { run: (signal?: AbortSignal, onFailure?: (reason: AccessFailure) => void) => Promise<Session | null> },
+  signal?: AbortSignal,
+): Promise<AccessAttempt> {
+  let failure: AccessFailure = 'unknown';
+  const onFailure = (reason: AccessFailure): void => { failure = reason; };
+  const token = await resolveAccessTokenOrAnonymous(configured, () => resolve(onFailure), load, (s) => flight.run(s, onFailure), signal);
+  return { token, failure: token || !configured ? null : failure };
 }
 
 /**

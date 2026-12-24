@@ -2,15 +2,17 @@
  * L2 (DAN-1628): mrezni pozivi kao ulaz u API umjesto zakrpe.
  *
  * Lekta iz preglednika zove mrezu na cetiri mjesta (provjera postojanja reference i obogacivanje literature
- * preko Crossrefa, domaci korpus i analitika alata). Ugradbeni potrosac (Ductura) ne smije ih zvati izravno:
- * prije je to radio zakrpom nad Lektinim izvorom (PRILAGODBE.patch). Ovaj registar to cini javnim ulazom:
+ * preko Crossrefa, domaci korpus i analitika alata). Ovaj modul sam ne poznaje nijedan mrezni poziv: zadano je
+ * ZATVORENO, za sve vrste, i one dodane kasnije (DAN-1660). Prijenos se bira ovim redom:
  *
- *   - zadano (nista postavljeno): `globalThis.fetch` u trenutku poziva, tocno kao do sada u Lekti;
- *   - `setNetworkTransport(vrsta, prijenos)`: poziv ide kroz zadani prijenos (npr. Ductura API sloj);
- *   - `setNetworkTransport(vrsta, 'disabled')`: bez mreze; svaki pozivatelj tada radi kao Lekta bez mreze
- *     (provjera postojanja 'unchecked', obogacivanje prazan popis, analitika ne salje i ne pita za privolu);
- *   - `setNetworkTransport(vrsta, null)`: povratak na zadano.
+ *   1. `setNetworkTransport(vrsta, prijenos | 'disabled')`: izricit izbor za vrstu;
+ *   2. `setNetworkDefault(prijenos | 'disabled')`: potrosacevo zadano stanje za sve vrste;
+ *   3. `registerPlatformNetwork(...)`: prijenos okoline, koji registriraju Lektini ulazi (network-browser.ts,
+ *      preglednikov `fetch` u trenutku poziva);
+ *   4. inace null.
  *
+ * `null` kao vrijednost uklanja izbor na toj razini. Bez prijenosa svaki pozivatelj radi kao Lekta bez mreze
+ * (provjera postojanja 'unchecked', obogacivanje prazan popis, analitika ne salje i ne pita za privolu).
  * Eksplicitni `fetchImpl` u opcijama pojedine funkcije i dalje ima prednost pred registrom.
  */
 
@@ -22,16 +24,28 @@ export type NetworkTransport = (url: string, init?: RequestInit) => Promise<Resp
 
 const overrides = new Map<NetworkTransportKind, NetworkTransport | 'disabled'>();
 
-/** Postavi prijenos za vrstu; `'disabled'` iskljucuje mrezu, `null` vraca zadani `globalThis.fetch`. */
+let consumerDefault: NetworkTransport | 'disabled' | null = null;
+let platformNetwork: (() => NetworkTransport | null) | null = null;
+
+/** Postavi prijenos za vrstu; `'disabled'` iskljucuje mrezu, `null` vraca zadano stanje. */
 export function setNetworkTransport(kind: NetworkTransportKind, transport: NetworkTransport | 'disabled' | null): void {
   if (transport === null) overrides.delete(kind);
   else overrides.set(kind, transport);
 }
 
-/** Prijenos za vrstu ili null kad je mreza iskljucena ili `fetch` ne postoji u okolini. */
+/** Zadano stanje za sve vrste bez vlastitog izbora; `'disabled'` ga zatvara i nakon Lektine registracije. */
+export function setNetworkDefault(transport: NetworkTransport | 'disabled' | null): void {
+  consumerDefault = transport;
+}
+
+/** Prijenos okoline (Lektini ulazi); nikad ne nadjacava `setNetworkTransport` ni `setNetworkDefault`. */
+export function registerPlatformNetwork(resolve: () => NetworkTransport | null): void {
+  platformNetwork = resolve;
+}
+
+/** Prijenos za vrstu ili null kad je mreza iskljucena ili ga nitko nije dao. */
 export function getNetworkTransport(kind: NetworkTransportKind): NetworkTransport | null {
-  const override = overrides.get(kind);
-  if (override === 'disabled') return null;
-  if (override) return override;
-  return typeof globalThis.fetch === 'function' ? globalThis.fetch : null;
+  const choice = overrides.get(kind) ?? consumerDefault;
+  if (choice === 'disabled') return null;
+  return choice ?? platformNetwork?.() ?? null;
 }

@@ -334,7 +334,10 @@ export function analyzeFieldIntegrity(input: FieldIntegrityInput): FieldIntegrit
     }
   }
   fields.sort((a, b) => a.part.localeCompare(b.part) || a.id.localeCompare(b.id));
-  const manual = manualTocCandidates(input.paragraphs);
+  // Spremljeni rezultat zivog polja izgleda kao rucni sadrzaj (tekst, tabulator, stranica), a nije: ne nudi se zamjena.
+  const slova = (text: string) => text.replace(/[^\p{L}\p{N}]+/gu, '');
+  const zivi = fields.filter((field) => field.kind === 'toc').map((field) => slova(field.cachedResult));
+  const manual = manualTocCandidates(input.paragraphs).filter((candidate) => !zivi.some((text) => text.includes(slova(candidate.rawText.split('\n')[0]))));
   const tocFields = fields.filter((field) => field.kind === 'toc').length;
   const pageFields = fields.filter((field) => field.kind === 'page' || field.kind === 'numpages').length;
   const sequenceFields = fields.filter((field) => field.kind === 'seq').length;
