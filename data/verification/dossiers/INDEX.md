@@ -2,8 +2,8 @@
 
 Audit masovno odobrenih (owner-bulk-approval) scored pravila. Otvori dosje profila, provjeri svako pravilo protiv izvora na lokatoru, pa u konzoli/rucno postavi verifiedBy=svoje ime.
 
-Profila sa scored: 469. Scored ukupno: 4093.
-Vec ljudski potvrdjeno: 4055. Za audit (bulk): 38. Needs-recheck: 16. Dosjea zapisano: 22.
+Profila sa scored: 469. Scored ukupno: 4083.
+Vec ljudski potvrdjeno: 4045. Za audit (bulk): 38. Needs-recheck: 16. Dosjea zapisano: 22.
 
 | Profil | Za audit (bulk) | Ljudski OK | Scored | Recheck | Dosje |
 |---|---:|---:|---:|---:|---|

@@ -188,16 +188,9 @@
       "sourceId": "vus-pravilnik-zavrsni-diplomski-2023",
       "sourcePage": "PDF str. 14",
       "quote": "Keywords: (three to five words)",
-      "status": "verified",
-      "scored": true,
-      "verifiedBy": "Daniel Risavi",
-      "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): jezik ključnih riječi upisuje se prema službenom izvoru; vlasnik izvor nije pojedinačno čitao. Redak engleske Temeljne dokumentacijske kartice (Prilog III.), koja je sastavni dio rada na hrvatskom i engleskom jeziku.",
-      "modality": "directive",
-      "modalitySource": "human",
-      "scope": "whole",
-      "verifiedHash": "4c7c9268c917b41f32be6043babf3bd82c142e3f5112083156e4063fd2d720e2",
-      "lastVerified": "2026-12-24",
-      "confirmedVia": "ai-1pass-batch"
+      "status": "draft",
+      "scored": false,
+      "note": "Nacrt 2026-12-24: izvor je obvezujući, a takvo pravilo smije bodovati tek kad ga potpiše i drugi čovjek (reviewedBy). Redak engleske Temeljne dokumentacijske kartice (Prilog III.), koja je sastavni dio rada na hrvatskom i engleskom jeziku."
     },
     {
       "ruleId": "vus-diplomski--element-caption-rules-table",

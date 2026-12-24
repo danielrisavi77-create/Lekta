@@ -60,7 +60,7 @@ describe('jezik ključnih riječi', () => {
   });
 });
 
-type Entry = { ruleId: string; checkId: string; value: string; sourceId?: string; sourcePage?: string | null; quote?: string; scored?: boolean };
+type Entry = { ruleId: string; checkId: string; value: string; sourceId?: string; sourcePage?: string | null; quote?: string; scored?: boolean; status?: string };
 function languageEntries(): Map<string, Entry> {
   const out = new Map<string, Entry>();
   const walk = (node: unknown): void => {
@@ -83,15 +83,15 @@ describe('podatak o jeziku ključnih riječi', () => {
   const live = new Map(VERIFIED_PROFILE_REGISTRY.flatMap((p) => p.rules.keywordLanguages ? [[p.id, p.rules.keywordLanguages] as const] : []));
 
   it('svaki upisani jezik ima citat, izvor i mjesto, i isti je u profilu', () => {
-    expect(new Map([...entries].map(([id, e]) => [id, e.value]))).toEqual(live);
-    expect([...entries.values()].filter((e) => !e.quote || !e.sourceId || !e.sourcePage || !e.scored)).toEqual([]);
+    // Nacrt (obvezujući izvor bez drugog potpisa) čuva citat, ali ne mijenja profil.
+    expect(new Map([...entries].flatMap(([id, e]) => e.status === 'verified' && e.scored ? [[id, e.value] as const] : []))).toEqual(live);
+    expect([...entries.values()].filter((e) => !e.quote || !e.sourceId || !e.sourcePage)).toEqual([]);
   });
 
   it('engleske se ne traže samo na pročitanim profilima', () => {
     expect([...live].filter(([, value]) => value !== 'hr+en').map(([id, value]) => `${id}: ${value}`).sort()).toEqual([
-      'efos-seminarski: work', 'efri-diplomski: work', 'efri-zavrsni: work', 'evtos-zavrsni: work', 'fmtu-diplomski: work', 'fmtu-zavrsni: work',
+      'efos-seminarski: work', 'evtos-zavrsni: work', 'fmtu-diplomski: work', 'fmtu-zavrsni: work',
       'veleri-diplomski: work', 'veleri-zavrsni: work', 'vguk-zavrsni: work', 'vkjs-diplomski: hr', 'vkjs-seminarski: hr', 'vkjs-zavrsni: hr',
-      'zvu-specijalisticki: work', 'zvu-zavrsni: work',
     ]);
   });
 });

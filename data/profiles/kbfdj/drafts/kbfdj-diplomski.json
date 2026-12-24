@@ -193,16 +193,9 @@
       "sourceId": "kbfdj-pravilnik-diplomski-2025",
       "sourcePage": "PDF str. 3",
       "quote": "Naslov rada, sažetak i ključne riječi trebaju biti navedene i na hrvatskom i na engleskom jeziku.",
-      "status": "verified",
-      "scored": true,
-      "verifiedBy": "Daniel Risavi",
-      "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): jezik ključnih riječi upisuje se prema službenom izvoru; vlasnik izvor nije pojedinačno čitao.",
-      "modality": "directive",
-      "modalitySource": "human",
-      "scope": "whole",
-      "verifiedHash": "5da56e41ec69a6c6e5fcf56ee100e43c6f67b8d4cc30f47446d1c66f9dcc5f33",
-      "lastVerified": "2026-12-24",
-      "confirmedVia": "ai-1pass-batch"
+      "status": "draft",
+      "scored": false,
+      "note": "Nacrt 2026-12-24: izvor je obvezujući, a takvo pravilo smije bodovati tek kad ga potpiše i drugi čovjek (reviewedBy)."
     },
     {
       "ruleId": "kbfdj-diplomski--element-caption-rules",
