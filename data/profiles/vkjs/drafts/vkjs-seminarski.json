@@ -202,6 +202,28 @@
       "confirmedVia": "ai-1pass-batch"
     },
     {
+      "ruleId": "vkjs-seminarski--keyword-languages",
+      "checkId": "keyword-languages",
+      "value": "hr",
+      "category": "scope",
+      "label": "Jezik ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vkjs-pravilnik-zavrsni-radovi-2019",
+      "sourcePage": "PDF str. 15",
+      "quote": "Sažetak: na hrvatskom jeziku od 200 do 250 riječi kojim se na skraćeni način predstavlja sadržaj rada, opći prikaz teme, metodologija rada, postavljene teze i sl.",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): jezik ključnih riječi upisuje se prema službenom izvoru; vlasnik izvor nije pojedinačno čitao. Ključne riječi stoje ispod tog sažetka, a potpuni popis dijelova rada u poglavlju 2. (Struktura) ne sadrži dio na engleskom.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "dc70b004c0cd39251e645fdfe99c6e47924043eda26994aace9cf330f4250208",
+      "lastVerified": "2026-12-24",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
       "ruleId": "vkjs-seminarski--element-caption-rules",
       "checkId": "element-caption-rules",
       "value": {

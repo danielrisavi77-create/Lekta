@@ -288,6 +288,28 @@
       "confirmedVia": "ai-1pass-batch"
     },
     {
+      "ruleId": "evtos-zavrsni--keyword-languages",
+      "checkId": "keyword-languages",
+      "value": "work",
+      "category": "scope",
+      "label": "Jezik ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "evtos-pravilnik-zavrsni-diplomski",
+      "sourcePage": "PDF str. 7",
+      "quote": "Završni rad treba sadržavati sljedeće cjeline: sažetak i ključne riječi na jeziku na kojem je rad napisan, uvod, glavni dio i literaturu, i to navedenim redoslijedom.",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): jezik ključnih riječi upisuje se prema službenom izvoru; vlasnik izvor nije pojedinačno čitao.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "0a5a726ed889907a5cd212498768ae2e1f5b5d2cd45c3d1714cbaa138e7fc8f1",
+      "lastVerified": "2026-12-24",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
       "ruleId": "evtos-zavrsni--element-caption-rules",
       "checkId": "element-caption-rules",
       "value": {

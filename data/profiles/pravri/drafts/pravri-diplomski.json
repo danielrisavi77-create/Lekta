@@ -176,6 +176,28 @@
       "verifiedHash": "1943a0cbb283419c152c8d42da42080384c73297d2f69ea643ce1251d74b1e08",
       "lastVerified": "2026-12-20",
       "confirmedVia": "ai-1pass-batch"
+    },
+    {
+      "ruleId": "pravri-diplomski--keyword-languages",
+      "checkId": "keyword-languages",
+      "value": "hr+en",
+      "category": "scope",
+      "label": "Jezik ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "pravri-upute-radovi-2023",
+      "sourcePage": "PDF str. 5",
+      "quote": "Uz njega na stranici obvezatno stoje i ključne riječi na engl. jeziku, koje se smještaju nakon njega, pod podnaslovom Key words (3 do 5 riječi)",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): jezik ključnih riječi upisuje se prema službenom izvoru; vlasnik izvor nije pojedinačno čitao.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "1943a0cbb283419c152c8d42da42080384c73297d2f69ea643ce1251d74b1e08",
+      "lastVerified": "2026-12-24",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

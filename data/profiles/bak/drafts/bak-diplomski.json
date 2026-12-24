@@ -228,6 +228,28 @@
       "confirmedVia": "ai-1pass-batch"
     },
     {
+      "ruleId": "bak-diplomski--keyword-languages",
+      "checkId": "keyword-languages",
+      "value": "hr+en",
+      "category": "scope",
+      "label": "Jezik ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "bak-uputa-2025",
+      "sourcePage": "PDF str. 13",
+      "quote": "Key words: Prijevod 3 – 5 ključnih riječi na engleski.",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): jezik ključnih riječi upisuje se prema službenom izvoru; vlasnik izvor nije pojedinačno čitao.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "610d21961b9e402dd31d3fdf2e45ea84080cf97097429c7d277b50e70fec8b8d",
+      "lastVerified": "2026-12-24",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
       "ruleId": "bak-diplomski--citation-style",
       "checkId": "citation-style",
       "value": "apa7",
