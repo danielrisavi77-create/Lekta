@@ -1,4 +1,5 @@
 import './result-visuals.css';
+import { SUFIKS_OPCE_PROVJERE } from './visual-result-model';
 import { claimBadgeHtml } from '../profile-claim';
 import type { VisualFindingModel, VisualResultModel } from './visual-result-model';
 import { categorySummaryHtml } from './category-summary';
@@ -193,20 +194,17 @@ function primaryButtonLabel(action: ResultsCockpitAction | null, uvoz?: UvozBezP
 }
 
 /**
- * Prvi redak lista presude. AUTORITET IZVORA ZIVI OVDJE: do Z8 ga je crtao zaseban blok
- * (`cockpit-authority`, kvacica i dvije recenice), koji je uz zaglavlje ponavljao istu tvrdnju.
- * Prazni dijelovi se izbacuju, jer " · · " bez sadrzaja izgleda kao kvar.
- *
- * TRECI DIO JE `model.authority.label`, ne `header.authorityLabel`. Prva izvedba Z8 je uzela ovo
- * drugo, pa je `model.authority` ostao bez ijednog citatelja u prikazu: s ekrana je nestala tvrdnja
- * o IZVORU PRAVILA ("Djelomicno provjeren izvor") i ostala samo tvrdnja o opsegu provjere. To su
- * dvije razlicite stvari i obje pripadaju ovom listu; opseg ide u ogradu ispod.
+ * Prvi redak lista presude: ime datoteke i profil. ISTA STVAR PISE SE JEDNOM: izvor pravila nosi
+ * ograda ispod sazetka (`caveatHtml`), pa ga ovaj redak ne ponavlja, ni kroz sufiks imena profila
+ * "opća provjera (...)". Ime datoteke stoji u vlastitom rasponu: kad ga traka dokumenta vec nosi,
+ * CSS ga na ekranu gasi (`page-app.css`), a u ispisu ostaje. Prazni dijelovi se izbacuju.
  */
 function eyebrowHtml(model: VisualResultModel): string {
-  const dijelovi = [model.header.documentName, model.header.profile ? 'Odabrani profil · ' + model.header.profile : '', model.authority.label]
-    .filter((v): v is string => typeof v === 'string' && v.trim().length > 0)
-    .map((v) => escapeHtml(v));
-  return `<p class="cockpit-eyebrow" data-cockpit-eyebrow>${dijelovi.join(' · ')}</p>`;
+  const profil = model.authority.kind === 'generic' ? model.header.profile.replace(SUFIKS_OPCE_PROVJERE, '') : model.header.profile;
+  const ime = model.header.documentName.trim();
+  return '<p class="cockpit-eyebrow" data-cockpit-eyebrow>'
+    + (ime ? `<span data-cockpit-doc>${escapeHtml(ime)}${profil.trim() ? ' · ' : ''}</span>` : '')
+    + `${escapeHtml(profil)}</p>`;
 }
 
 /**
@@ -214,8 +212,8 @@ function eyebrowHtml(model: VisualResultModel): string {
  * kod neprovjerenog ili ogradjenog profila kaze da su nalazi moguca odstupanja, a ne potvrdjeni
  * zahtjevi. Bez nje bi presuda tvrdila vise nego sto izvor nosi.
  *
- * Kod provjerenog izvora se umjesto nje pise OPSEG (`header.authorityLabel`): tamo je opis samo
- * druga formulacija naljepnice koja vec stoji u eyebrowu, pa bi ista tvrdnja stajala dvaput.
+ * Kod provjerenog izvora se umjesto nje pise OPSEG (`header.authorityLabel`). Ovo je JEDINO mjesto
+ * na ekranu koje tvrdi nesto o izvoru pravila.
  *
  * STOJI ISPOD SAZETKA (popravak drugog kruga), ne izmedju eyebrowa i H1: ograda ogranicava
  * TVRDNJU KOJU KORISNIK UPRAVO PROCITAO (presudu i sazetak), pa dolazi nakon nje, ne prije nje.
@@ -241,7 +239,8 @@ function inspectionLimitHtml(model: VisualResultModel): string {
   const parts: string[] = [];
   if (inspection.labels.length) parts.push(inspection.labels.map(escapeHtml).join(', '));
   if (inspection.analyzerLabels.length) {
-    parts.push('provjere koje nisu obuhvatile sve dijelove: ' + inspection.analyzerLabels.map(escapeHtml).join(', '));
+    // "Nije provjereno u cijelosti" vec kaze sve; rijec "provjere" treba samo da se odvoje od vrsta struktura.
+    parts.push((parts.length ? 'provjere: ' : '') + inspection.analyzerLabels.map(escapeHtml).join(', '));
   }
   const detail = parts.length ? parts.join('; ') : 'postoje složene Word strukture s ograničenom automatskom provjerom';
   return '<p class="cockpit-caveat cockpit-inspection-limit" data-cockpit-inspection-limit>'
@@ -249,9 +248,9 @@ function inspectionLimitHtml(model: VisualResultModel): string {
 }
 
 /**
- * Dva sitna cipa: je li profil potvrden i koja je razina dokaza. Oboje je zivjelo u zaglavlju
- * koje Z8 gasi, a nijedno nije ukras: prvo kaze mjeri li se po pravom profilu, drugo na cemu ta
- * pravila pocivaju. `claimBadgeHtml` je ISTA projekcija koju crta kartica profila.
+ * Sitni cipovi uz prsten: poziv na provjeru izvora (samo za ogradjen profil) i razina dokaza. Je li
+ * profil potvrden ili opci, kaze vec ograda u listu presude, pa se to ovdje ne ponavlja. Razina
+ * dokaza kaze na cemu pravila pocivaju. `claimBadgeHtml` je ISTA projekcija koju crta kartica profila.
  *
  * STOJI UZ PRSTEN (popravak drugog kruga), ne izmedju eyebrowa i H1: prva izvedba Z8 je marks
  * umetnula u tok teksta liste presude, pa je korisnik na dva cipa nailazio prije nego sto uopce
@@ -259,18 +258,15 @@ function inspectionLimitHtml(model: VisualResultModel): string {
  * mjeracu, ne kao recenicu u prici.
  */
 function marksHtml(model: VisualResultModel): string {
-  const potvrden = model.header.profileConfirmed;
-  const natpis = potvrden ? 'Izvori pravila potvrđeni' : 'Provjeri izvore pravila';
   const dokaz = model.header.evidenceClaim;
   const opis = dokaz?.proof === 'direct' ? 'Popravak je testiran na ovom profilu'
     : dokaz?.proof === 'inherited' ? 'Dokaz o popravku preuzet je sa srodnog profila'
-      // Natpis uz prsten vec kaze da sluzbenih pravila nema; ista recenica dvaput bila bi sum.
-      : dokaz?.claim === 'E' ? 'Nalazi dolaze iz opće provjere' : dokaz?.label;
+      // Natpis uz prsten i ograda vec kazu da sluzbenih pravila nema; ista recenica triput bila bi sum.
+      : dokaz?.claim === 'E' ? undefined : dokaz?.label;
   return '<p class="cockpit-marks">'
-    + `<span class="cockpit-mark${potvrden ? ' cockpit-mark--confirmed' : ''}">`
-    + `<span aria-hidden="true">${potvrden ? '✓' : 'ℹ'}</span> ${escapeHtml(natpis)}</span>`
+    + (model.authority.kind === 'limited' ? '<span class="cockpit-mark"><span aria-hidden="true">ℹ</span> Provjeri izvore pravila</span>' : '')
     + claimBadgeHtml(dokaz, escapeHtml)
-    + (opis ? `<span class="cockpit-mark__explanation">${escapeHtml(opis)}. Razina opisuje dokaze o profilu, a ne ocjenu rada.</span>` : '')
+    + (opis ? `<span class="cockpit-mark__explanation">${escapeHtml(opis)}.</span>` : '')
     + '</p>';
 }
 
@@ -431,10 +427,9 @@ export function renderResultsCockpit(mount: HTMLElement, model: VisualResultMode
     '<button type="button" class="cockpit-link" data-cockpit-action="open-findings">Pregledaj nalaze',
     ' <span aria-hidden="true">&#8595;</span></button>',
     '</div>',
+    // Uz `simulate-repair` NEMA druge ograde: da popravci nisu potvrdjeni, kaze vec sazetak iznad.
     options.uvoz
       ? '<p class="cockpit-caveat">Rad je učitan kao PDF, pa ga Lekta provjerava, ali ne mijenja. Nalaze ispravi u programu u kojem je pisan.</p>'
-      : action?.kind === 'simulate-repair'
-      ? '<p class="cockpit-caveat">Nema potvrđenih automatskih popravaka. Pregledaj dostupne mogućnosti. Oznaka AUTO znači da je zahvat dostupan za odabir, ne da je već odabran ili primijenjen.</p>'
       : '',
     '</div>',
     // MARKS UZ PRSTEN: `verdictRingHtml` prima model i crta oznake UNUTAR `cockpit-ring-wrap`,
