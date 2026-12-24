@@ -107,6 +107,23 @@ if (typeof document !== 'undefined') {
   });
 }
 
+/**
+ * Skok u pregledu dokumenta: odlomak (ili biljeska) u kadar, kratko oznacen i s fokusom, da
+ * tipkovnica i citac ekrana nastave ondje. Povratak na nalaz radi `releaseModal` pri zatvaranju.
+ * Fokus dolazi NAKON onog koji `trapModal` za 30 ms daje gumbu za zatvaranje.
+ */
+export function pokaziMjesto(doc: Element, selector: string): boolean {
+  const meta = doc.querySelector<HTMLElement>(selector);
+  if (!meta) return false;
+  const mirno = window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches === true;
+  meta.scrollIntoView({ block: 'center', behavior: mirno ? 'auto' : 'smooth' });
+  meta.setAttribute('tabindex', '-1');
+  meta.classList.add('lekta-flag--active');
+  setTimeout(() => meta.focus({ preventScroll: true }), 40);
+  setTimeout(() => meta.classList.remove('lekta-flag--active'), 1600);
+  return true;
+}
+
 export function modalFocusables(el: HTMLElement): HTMLElement[] {
   return [
     ...el.querySelectorAll<HTMLElement>(FOKUSABILNI),

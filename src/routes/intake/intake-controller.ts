@@ -1,3 +1,4 @@
+import { unsupportedUploadMessage, uploadKind } from '../../import/upload-format';
 import type { IntakeOk, IntakeVerdict } from '../../docx/intake-gate';
 import {
   sessionFragment,
@@ -34,6 +35,8 @@ import { buildHandoffQuery } from './handoff-query';
 export interface IntakeControllerDependencies {
   maxUploadBytes: number;
   inspectFile(file: File): Promise<IntakeVerdict>;
+  /** Lokalna pretvorba `.odt` i PDF-a u interni `.docx`; greska nosi poruku za studenta. */
+  prepareFile?(file: File): Promise<File>;
   createSession(file: File, intake: IntakeOk): Promise<LocalDocumentSessionV1>;
   persistentStore: Pick<LocalDocumentSessionStore, 'put' | 'delete'>;
   navigate(path: string): void;
@@ -113,13 +116,6 @@ function formatBytes(bytes: number): string {
   return `${mb >= 10 ? Math.round(mb) : Math.round(mb * 10) / 10} MB`;
 }
 
-/** Datoteka koja nije .docx: poruka kaze sto napraviti, jer sam razlog studentu ne pomaze. */
-function wrongTypeMessage(name: string): string {
-  return /\.pdf$/i.test(name)
-    ? 'PDF nije moguće provjeriti. Otvori rad u Wordu, spremi ga kao .docx i odaberi tu datoteku.'
-    : 'Treba nam Word dokument s nastavkom .docx. Otvori rad u Wordu, spremi ga kao .docx i odaberi tu datoteku.';
-}
-
 function delay(ms: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
@@ -168,7 +164,8 @@ export function mountIntakeController(
     elements.memoryAction.disabled = false;
   };
 
-  const selectFile = async (file: File): Promise<void> => {
+  const selectFile = async (chosen: File): Promise<void> => {
+    let file = chosen;
     const token = ++selectionToken;
     resetStorageChoice();
     clearError();
@@ -180,13 +177,24 @@ export function mountIntakeController(
     const fileSize = doc.getElementById('intakeFileSize');
     if (fileSize) fileSize.textContent = formatBytes(file.size);
 
-    if (!/\.docx$/i.test(file.name)) {
-      showError(wrongTypeMessage(file.name));
+    const kind = uploadKind(file.name);
+    if (kind === 'unsupported' || (kind !== 'docx' && !dependencies.prepareFile)) {
+      showError(unsupportedUploadMessage(file.name));
       return;
     }
     if (file.size > dependencies.maxUploadBytes) {
-      showError(`Datoteka je prevelika. Najveća dopuštena veličina je ${formatBytes(dependencies.maxUploadBytes)}. Smanji slike u Wordu i spremi rad ponovno.`);
+      showError(`Datoteka je prevelika. Najveća dopuštena veličina je ${formatBytes(dependencies.maxUploadBytes)}. Smanji slike u radu i spremi ga ponovno.`);
       return;
+    }
+    if (kind !== 'docx' && dependencies.prepareFile) {
+      setState('checking', kind === 'pdf' ? 'Čitam PDF na tvom uređaju.' : 'Pripremam LibreOffice dokument na tvom uređaju.');
+      try {
+        file = await dependencies.prepareFile(file);
+      } catch (error) {
+        if (token === selectionToken) showError(error instanceof Error && error.message ? error.message : 'Rad nije moguće pročitati. Izvezi ga kao .docx i pokušaj ponovno.');
+        return;
+      }
+      if (token !== selectionToken) return;
     }
 
     setState('checking', 'Provjeravam je li dokument siguran i spreman za lokalnu analizu.');

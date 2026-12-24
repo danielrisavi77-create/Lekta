@@ -427,7 +427,7 @@ export function buildVisualResultModel(result: VisualResultInput, options: Visua
       ...(exact ? { source: { title: exact.evidence.title, url: exact.evidence.url, exact: true }, exactEvidence: exact.evidence } : finding.source ? { source: finding.source } : {}),
       ...(exact?.expected ? { expected: exact.expected } : {}),
       capabilities: {
-        preview: result.capabilities?.preview === true && finding.scope.kind === 'anchor',
+        preview: result.capabilities?.preview === true && finding.scope.kind === 'anchor' && !finding.scope.outside,
         repair,
         exactEvidence: Boolean(exact),
       },

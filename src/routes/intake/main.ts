@@ -110,6 +110,10 @@ function start(): void {
       const { inspectDocxIntake } = await import('../../docx/intake-gate');
       return inspectDocxIntake(file);
     },
+    async prepareFile(file) {
+      const { prepareUpload } = await import('../../import/document-import');
+      return (await prepareUpload(file)).file;
+    },
     createSession: createLocalDocumentSession,
     persistentStore: store ?? refusingStore,
     // Kontekst sa SEO stranice fakulteta (`/?unit=...&utm_source=...`) putuje dalje na `/rad/`,
