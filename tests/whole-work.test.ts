@@ -8,6 +8,7 @@ import { analyzeFixture } from '../src/analysis/golden-entry';
 import { checkAnnouncements, checkElements, coreDocFromParagraphs, runCore } from '../src/core/index.ts';
 import { buildVisualResultModel } from '../src/ui/results/visual-result-model';
 import { buildDocxFile, type ParaSpec } from './helpers/docx-builder';
+import { superlinear } from './helpers/growth';
 import { odlomci, rad, tijelo } from './fixtures/cjelina/rad';
 
 const STYLES = '<?xml version="1.0"?><w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
@@ -108,18 +109,30 @@ describe('jezgra', () => {
         checkElements(doc);
         return performance.now() - t;
       };
-      mjeri(5_000);
-      // Kvadratni put bi na 200.000 ponavljanja trajao minutama.
-      expect(mjeri(200_000), o).toBeLessThan(5_000);
+      expect(superlinear(mjeri, 20_000), o).toBeNull();
     }
   }, 120_000);
 
   it('trajanje raste linearno i s brojem natpisa', () => {
     for (const n of [(i: number) => `Slika 1. A${i}`, (i: number) => `Slika ${i} A`, (i: number) => `Slika ${i}.1. A`]) {
-      const blokovi = coreDocFromParagraphs(odlomci(Array.from({ length: 40_000 }, (_x, i) => (i % 2 ? tijelo : n(i)))));
-      const t = performance.now();
-      checkElements(blokovi);
-      expect(performance.now() - t, n(1)).toBeLessThan(5_000);
+      const mjeri = (size: number) => {
+        const blokovi = coreDocFromParagraphs(odlomci(Array.from({ length: size }, (_x, i) => (i % 2 ? tijelo : n(i)))));
+        const t = performance.now();
+        checkElements(blokovi);
+        return performance.now() - t;
+      };
+      expect(superlinear(mjeri, 10_000), n(1)).toBeNull();
     }
   }, 60_000);
+
+  it('negativna kontrola: kvadratni rast mjera prijavljuje', () => {
+    const kvadratni = (n: number) => {
+      const t = performance.now();
+      let zbroj = 0;
+      for (let i = 0; i < n; i += 1) for (let j = 0; j < n; j += 1) zbroj += (i ^ j) & 1;
+      expect(zbroj).toBeGreaterThan(0);
+      return performance.now() - t;
+    };
+    expect(superlinear(kvadratni, 8_000)).not.toBeNull();
+  });
 });
