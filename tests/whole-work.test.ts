@@ -84,6 +84,12 @@ describe('numeriranje natpisa kroz analyzeDocx', () => {
 });
 
 describe('jezgra', () => {
+  it('"Tablica br. 1" je natpis kao i "Tablica 1"', () => {
+    const ids = (...n: string[]) => checkElements(coreDocFromParagraphs(odlomci(['# Rezultati', 'Podaci su u tablicama 1 do 3.', ...n.flatMap((x) => [x, '| a', tijelo])]))).map((f) => f.id);
+    expect(ids('Tablica br. 1. Dob', 'Tablica br 2. Spol')).toEqual(['elements-ok']);
+    expect(ids('Tablica br. 1. Dob', 'Tablica br. 3. Spol')).toEqual(['caption-number']);
+  });
+
   it('iskljucivanje u runCore', () => {
     const doc = coreDocFromParagraphs(odlomci(RAD));
     const ids = (rules: object) => runCore(doc, { wordMin: null, wordMax: null, requiredSections: [], ...rules }).findings.map((f) => f.id);

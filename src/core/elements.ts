@@ -8,7 +8,7 @@ import { normalize, normalizedWithoutLeadingNumber } from './text.ts';
 
 type Kind = 'table' | 'figure' | 'chart';
 const LABELS: Record<Kind, string[]> = { table: ['tablica', 'tabela', 'table'], figure: ['slika', 'figure'], chart: ['grafikon', 'chart'] };
-const CAPTION = /^\s*(Tablica|Tabela|Table|Slika|Figure|Grafikon|Chart)\s*(?:broj\s*)?(\d+(?:\.\d+)*)(?!\p{N})\s*([.:)\-\u2013]?)/iu;
+const CAPTION = /^\s*(Tablica|Tabela|Table|Slika|Figure|Grafikon|Chart)\s*(?:broj\s*|br\.?\s*)?(\d+(?:\.\d+)*)(?!\p{N})\s*([.:)\-\u2013]?)/iu;
 const KINDS = Object.keys(LABELS) as Kind[];
 const kindOf = (label: string): Kind | null => KINDS.find((k) => LABELS[k].includes(label.toLocaleLowerCase('hr'))) ?? null;
 
