@@ -309,3 +309,59 @@ export const provjeraCekaAnalizu = (izmjena?: Izmjena) => uOkruzenju(async () =>
   await kad(() => mora(r.analize.length > prije, 'popravljeni rad nije provjeren'));
   return problemi;
 });
+
+type Odgovor = () => Response | Promise<Response>;
+export interface PokusajSlanja { odgovor: Odgovor; sesija?: Record<string, unknown>; ponovi?: Odgovor }
+export interface StanjeSlanja {
+  prijavaOtvorena: boolean; poruka: string; poslano: number; poslanoNakonPonavljanja: number;
+  sacuvano: boolean; mozePonovno: boolean; authPutanje: string[];
+}
+
+/** Slanje na popravak kad Auth odgovori zadanim odgovorom: sto student vidi i sto ostaje sacuvano. */
+export async function slanjeUzAuth(p: PokusajSlanja, izmjena?: Izmjena): Promise<StanjeSlanja> {
+  let stanje!: StanjeSlanja;
+  await uOkruzenju(async () => {
+    let odgovor = p.odgovor, poslano = 0;
+    const authPutanje: string[] = [];
+    vi.stubGlobal('fetch', vi.fn(async (u: unknown) => {
+      const url = new URL(String(u), 'https://drugdje.test');
+      if (url.origin !== 'https://auth.test') throw new TypeError('bez mreze');
+      authPutanje.push(url.pathname + url.search);
+      return odgovor();
+    }));
+    vi.doMock('../../src/report/repair-client', async (orig) => ({ ...await orig<object>(), uploadRepair: async () => { poslano += 1; return { kind: 'invalid_docx' }; } }));
+    const r = await digni(izmjena, { repairEndpoint: 'https://example.test/repair', supabaseUrl: 'https://auth.test', supabaseAnonKey: 'test' });
+    await r.otvori(RAD_A, 'prvi.docx');
+    await kad(() => mora($('#repairPanelMount .lekta-repair-panel__download'), 'panel popravka nije izgraden'));
+    if (p.sesija) localStorage.setItem(STORAGE_KEYS.session, JSON.stringify(p.sesija));
+    const kucice = () => [...document.querySelectorAll<HTMLInputElement>('#repairPanelMount input[type=checkbox]')];
+    // Odabir se razlikuje od zadanog, da bi se vracanje na zadano vidjelo kao gubitak.
+    const iskljuciva = kucice().find((k) => k.checked);
+    mora(iskljuciva, 'nema odabrane stavke');
+    iskljuciva!.click();
+    $<HTMLInputElement>('[data-repair-consent]').click();
+    const snimka = () => JSON.stringify(kucice().map((k) => k.checked));
+    const prije = snimka();
+    mora(JSON.parse(prije).filter(Boolean).length > 1, 'uz privolu mora ostati barem jedna stavka');
+    authPutanje.length = 0;
+    gumbSlanja().click();
+    await mirno();
+    document.querySelector<HTMLButtonElement>('.lekta-repair-panel__confirm-box:not([hidden]) button')?.click();
+    const sazetak = () => $('#repairPanelMount .lekta-repair-panel__summary');
+    await kad(() => mora(poslano || !skriven('#authModal') || !sazetak().hidden, 'slanje nema ishoda'));
+    await kad(() => mora(!gumbSlanja().disabled, 'gumb je ostao zakljucan'));
+    stanje = {
+      prijavaOtvorena: !skriven('#authModal'), poruka: sazetak().textContent ?? '', poslano, poslanoNakonPonavljanja: poslano,
+      sacuvano: snimka() === prije, mozePonovno: !!document.querySelector('#repairPanelMount [data-repair-retry]:not([disabled])'), authPutanje: [...authPutanje],
+    };
+    if (p.ponovi) {
+      odgovor = p.ponovi;
+      mora(stanje.mozePonovno, 'nema gumba za ponovni pokusaj');
+      $('[data-repair-retry]').click();
+      await kad(() => mora(poslano > stanje.poslano, 'ponovni pokusaj nije poslan'));
+      stanje.poslanoNakonPonavljanja = poslano;
+    }
+    return [];
+  });
+  return stanje;
+}

@@ -6,11 +6,16 @@
  */
 import { describe, expect, it, vi } from 'vitest';
 import {
-  otkljucavanje, otkljucavanjeIstogRada, popravakIstogRada, provjeraCekaAnalizu, provjeraLokalnogPopravka, provjeraServerskogPopravka, skokNaNalaz, slanjeMaknutog, trakaPreporuke,
+  otkljucavanje, otkljucavanjeIstogRada, popravakIstogRada, provjeraCekaAnalizu, provjeraLokalnogPopravka, provjeraServerskogPopravka, skokNaNalaz, slanjeMaknutog, slanjeUzAuth, trakaPreporuke,
   type Izmjena,
 } from './helpers/zastarjeli-rad';
 
 vi.mock('../src/shared/ui-boot', () => ({}));
+
+const slanjeBezMreze = async (i?: Izmjena): Promise<string[]> => {
+  const s = await slanjeUzAuth({ odgovor: () => { throw new TypeError('Failed to fetch'); } }, i);
+  return s.prijavaOtvorena ? ['nedostupan posluzitelj prikazan kao potrebna prijava'] : [];
+};
 
 const TOKOVI: ReadonlyArray<readonly [ime: string, tok: (i?: Izmjena) => Promise<string[]>, izmjena: Izmjena, problem: string | string[]]> = [
   ['otkljucani izvjestaj ostaje uz svoj rad', otkljucavanje,
@@ -46,6 +51,9 @@ const TOKOVI: ReadonlyArray<readonly [ime: string, tok: (i?: Izmjena) => Promise
   ['skok na nalaz vrijedi samo za svoj pregled', skokNaNalaz,
     ["if(!doc||!ctx||_previewCtx!==ctx)return;", 'if(!doc||!ctx)return;'],
     'stari skok izveden je u novom pregledu'],
+  ['prijava se otvara samo kad je potvrdjeno potrebna', slanjeBezMreze,
+    ["if(failure==='sign_in_required'){openAuth(", 'if(failure){openAuth('],
+    'nedostupan posluzitelj prikazan kao potrebna prijava'],
 ];
 
 describe('rad se promijeni dok tok jos traje', () => {

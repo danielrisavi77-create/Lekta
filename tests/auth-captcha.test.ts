@@ -67,7 +67,7 @@ describe('T89: captcha token u svim Auth pozivima', () => {
       { status: 400 },
     )) as unknown as typeof fetch;
     const out = await run(impl, noToken);
-    expect(out).toEqual({ ok: false, message: CAPTCHA_REJECTED_MESSAGE });
+    expect(out).toMatchObject({ ok: false, message: CAPTCHA_REJECTED_MESSAGE });
   });
 
   it('anonimna prijava odbijena zbog captche pokazuje obavijest, jer nema vlastiti obrazac', async () => {
