@@ -36,7 +36,7 @@ async function keywords(id: string, hr: number | null, en: number | null, bounds
 }
 
 /** [profil, HR, EN, broj redaka izvan granice]; vrijednosti granica nose sami profili. */
-const MAX_ONLY = 'efzg-diplomski', MIN_ONLY = 'vguk-zavrsni', BOTH = 'mef-diplomski', NONE = 'fpzg-politologija-zavrsni';
+const MAX_ONLY = 'efzg-diplomski', MIN_ONLY = 'vguk-diplomski', BOTH = 'mef-diplomski', NONE = 'fpzg-politologija-zavrsni';
 const REAL = [
   [MAX_ONLY, 4, 4, 0], [MAX_ONLY, 5, 5, 0], [MAX_ONLY, 6, 6, 2], [MAX_ONLY, 6, 5, 1], [MAX_ONLY, 5, 6, 1], [MAX_ONLY, 1, 1, 0],
   [MIN_ONLY, 2, 2, 2], [MIN_ONLY, 3, 3, 0], [MIN_ONLY, 11, 11, 0], [MIN_ONLY, 2, 3, 1], [MIN_ONLY, 3, 2, 1],
@@ -98,7 +98,7 @@ describe('ključne riječi: mutacije granica', () => {
 
   it('nepropisana gornja granica opet obara radove na profilu s najmanjim brojem', async () => {
     expect(await mutant(BOUNDS, (s) => once(s, '(!max || count <= max)', 'count <= max!')))
-      .toEqual(['vguk-zavrsni 3/3', 'vguk-zavrsni 11/11']);
+      .toEqual(['vguk-diplomski 3/3', 'vguk-diplomski 11/11']);
   });
 
   it('izostavljena gornja granica propušta previše riječi', async () => {

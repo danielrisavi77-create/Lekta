@@ -253,6 +253,21 @@
       "confirmedVia": "ai-1pass-batch"
     },
     {
+      "ruleId": "unizd-sociologija-diplomski--keyword-languages",
+      "checkId": "keyword-languages",
+      "value": "hr+en",
+      "category": "scope",
+      "label": "Jezik ključnih riječi",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "unizd-sociologija-upute-dipr-2014",
+      "sourcePage": "PDF str. 7",
+      "quote": "Key words: (na engleskom, 3-5 pojmova, obostrano poravnanje)",
+      "status": "draft",
+      "scored": false,
+      "note": "Nacrt 2026-12-24: izvor je obvezujući, a takvo pravilo smije bodovati tek kad ga potpiše i drugi čovjek (reviewedBy)."
+    },
+    {
       "ruleId": "unizd-sociologija-diplomski--abstract-length",
       "checkId": "abstract-length",
       "value": {

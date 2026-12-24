@@ -178,6 +178,21 @@
       "confirmedVia": "ai-1pass-batch"
     },
     {
+      "ruleId": "vus-zavrsni--keyword-languages",
+      "checkId": "keyword-languages",
+      "value": "hr+en",
+      "category": "scope",
+      "label": "Jezik ključnih riječi",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "vus-pravilnik-zavrsni-diplomski-2023",
+      "sourcePage": "PDF str. 14",
+      "quote": "Keywords: (three to five words)",
+      "status": "draft",
+      "scored": false,
+      "note": "Nacrt 2026-12-24: izvor je obvezujući, a takvo pravilo smije bodovati tek kad ga potpiše i drugi čovjek (reviewedBy). Redak engleske Temeljne dokumentacijske kartice (Prilog III.), koja je sastavni dio rada na hrvatskom i engleskom jeziku."
+    },
+    {
       "ruleId": "vus-zavrsni--element-caption-rules-table",
       "checkId": "element-caption-rules",
       "value": {

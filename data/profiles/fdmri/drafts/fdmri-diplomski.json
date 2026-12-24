@@ -227,6 +227,28 @@
       "confirmedVia": "ai-1pass-batch"
     },
     {
+      "ruleId": "fdmri-diplomski--keyword-languages",
+      "checkId": "keyword-languages",
+      "value": "hr+en",
+      "category": "scope",
+      "label": "Jezik ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fdmri-naputak-diplomski-2025",
+      "sourcePage": "PDF str. 10",
+      "quote": "Ispod sažetka potrebno je navesti ključne riječi abecednim redom na engleskom jeziku.",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): jezik ključnih riječi upisuje se prema službenom izvoru; vlasnik izvor nije pojedinačno čitao.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "c78532eee79d38d3e83c40fb0c9ead33aeeb4f84248c7f269394efb6681bd794",
+      "lastVerified": "2026-12-24",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
       "ruleId": "fdmri-diplomski--element-caption-rules",
       "checkId": "element-caption-rules",
       "value": {
