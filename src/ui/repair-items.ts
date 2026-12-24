@@ -25,6 +25,7 @@ import { formatCitation, type CitationStyle } from '../tools/citation';
 import type { BibliographyEnrichmentCandidate } from '../citations/bibliography-enrichment';
 import { canonicalizeLinkForRepair } from '../analysis/link-doi-structure';
 import { submissionMetadataFingerprint } from '../analysis/cross-file-submission-consistency';
+import { CAPTION_LIST_RUNS_AFTER_TOC, type CaptionListOffer } from '../analysis/caption-lists';
 import { entryTemplateSource } from '../analysis/citation-bibliography-sync';
 import { WHITESPACE_ONLY_CATEGORIES } from '../analysis/typography-structure';
 import { mentorRepairSupported } from './mentor-repair-support';
@@ -879,12 +880,36 @@ export function asRecommendation(profile: any, checkId: string, items: Repairabl
   });
 }
 
+/**
+ * Popis tablica, slika ili grafikona koji upute traze, a rad ga nema iako ima natpise. Zasebna stavka, jer
+ * umece naslov popisa: nudi se samo uz propis iz provjerenog profila i samo uz potvrdu korisnika.
+ */
+function captionListRepairableItem(result: any, profile: any): RepairableItem[] {
+  if (profile?.requireListsWhenElements !== true || (profile.statusKey !== undefined && profile.statusKey !== 'verified')) return [];
+  const details = result?.details;
+  if (!CAPTION_LIST_RUNS_AFTER_TOC && details?.sadrzajParagraphIndex >= 1 && details.hasTocField !== true) return [];
+  const ready: CaptionListOffer[] = (details?.elementStructure?.captionLists ?? []).filter((entry: CaptionListOffer) => entry.state === 'ready');
+  if (!ready.length) return [];
+  const titles = ready.map((entry) => entry.title).join(', ');
+  return [{
+    ruleId: 'element-list-repair-assisted',
+    fixerId: 'element-caption-fixer',
+    label: titles,
+    params: { version: 1, elements: [], lists: ready.map((entry) => ({ kind: entry.kind, title: entry.title, placement: 'after-toc' })) },
+    violated: true,
+    requiresConfirmation: true,
+    confirmationText: `Upute traže popis, a rad ga nema. Iza sadržaja umeće se: ${ready.map((entry) => `${entry.title} (${entry.count})`).join(', ')}, s tekstom tvojih natpisa. Brojeve stranica upiše Word pri otvaranju. Tekst i brojevi natpisa ostaju isti.`,
+    matchKeys: ['Popisi slika i tablica'],
+  }];
+}
+
 /** Asistirani popravak natpisa. Pravila se nude samo kad profil ima strukturirano pravilo. */
 export function elementCaptionRepairableItem(result: any, profile: any): RepairableItem[] {
   const ruleEntry = (Array.isArray(profile?.ruleEntries) ? profile.ruleEntries : []).find((entry: any) => entry?.checkId === 'element-caption-rules' && ASSISTED_STATUSES.has(entry?.status) && entry?.sourceId && entry?.sourcePage && entry?.quote);
   const structure = result?.details?.elementStructure;
   const candidates = Array.isArray(structure?.candidates) ? structure.candidates : [];
   if (!Array.isArray(candidates) || candidates.length === 0) return [];
+  const listItems = captionListRepairableItem(result, profile);
   /**
    * RE-59: bez profilnog pravila popravak se i dalje NUDI, ali kao preporuka, ne kao prekrsaj.
    *
@@ -918,7 +943,7 @@ export function elementCaptionRepairableItem(result: any, profile: any): Repaira
       evidence: Array.isArray(candidate.evidence) ? candidate.evidence.map(String) : [],
       selected: candidate.confidence === 'high' && Boolean(candidate.existingCaption?.description),
     })),
-    lists: (['table', 'figure', 'chart'] as const).flatMap((kind) => rules.lists?.[kind] && !structure.lists?.[kind]
+    lists: (['table', 'figure', 'chart'] as const).flatMap((kind) => rules.lists?.[kind] && !structure.lists?.[kind] && !listItems.length
       ? [{ kind, title: `Popis ${kind === 'table' ? labels.table.toLocaleLowerCase('hr') : kind === 'figure' ? labels.figure.toLocaleLowerCase('hr') : labels.chart.toLocaleLowerCase('hr')}`, selected: false, placement: rules.listPlacement || 'after-toc' }]
       : []),
     references: Array.isArray(structure.references) ? structure.references.map((reference: any) => ({ ...reference, selected: false })) : [],
@@ -961,8 +986,8 @@ export function elementCaptionRepairableItem(result: any, profile: any): Repaira
       ? `Pronađeno je ${candidates.length} elemenata. Ovo nije zahtjev fakulteta nego tehnička ispravnost dokumenta: broj u tekstu veže se na tablicu ili sliku umjesto da je prepisan rukom. Ocjena se ne mijenja.`
       : `Pronađeno je ${candidates.length} elemenata. Potvrdi opise i izvore prije umetanja natpisa; popisi i unakrsne upute ostaju zasebni izbor.`,
     elementCaptionForm: form,
-    ...(universal ? {} : { matchKeys: ['Naslovi tablica', 'Naslovi slika i grafikona', 'Izvori ispod slika i tablica', 'Popisi slika i tablica'] }),
-  }];
+    ...(universal ? {} : { matchKeys: ['Naslovi tablica', 'Naslovi slika i grafikona', 'Izvori ispod slika i tablica', ...(listItems.length ? [] : ['Popisi slika i tablica'])] }),
+  }, ...listItems];
 }
 
 /** Vrijednost pravila sinkronizacije citata i literature sa statusom iz `statuses` i izvorom, ili undefined. */
