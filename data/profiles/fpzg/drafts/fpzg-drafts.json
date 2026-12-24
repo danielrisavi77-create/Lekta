@@ -4109,6 +4109,31 @@
         "confirmedVia": "ai-1pass-batch",
         "lastVerified": "2026-07-02",
         "verifiedHash": "56df35ca9ab16a3650f6599ca481928dfdc7a2d081321529ba3219a34fe9be9b"
+      },
+      {
+        "ruleId": "fpzg-novinarstvo-zavrsni-av--bibliography-rules",
+        "modality": "directive",
+        "scope": "bibliography",
+        "modalitySource": "human",
+        "checkId": "bibliography-rules",
+        "value": {
+          "sort": "alphabetical",
+          "authorYearSuffixes": true
+        },
+        "category": "citation",
+        "label": "Popis literature",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fpzg-upute-akademski-radovi",
+        "sourcePage": "str. 6 (opca klauzula: svih vrsta proze, sve razine studija) i str. 18 (Popis literature)",
+        "quote": "Upute donose temeljne naputke za izradu svih vrsta akademske proze; studente svih razina studija upucuju se da ih prouce. Popis literature gradi se tako da se izvori redaju abecedno prema prezimenu autora i kronoloskim redom za radove istog autora. Ako se navodi vise radova istog autora koji imaju istu godinu izdanja, treba ih razlikovati slovima (a, b, c itd) iza godine izdanja.",
+        "status": "verified",
+        "verifiedBy": "Daniel Risavi",
+        "reviewedBy": "Daniel Risavi",
+        "confirmedVia": "ai-1pass-batch",
+        "lastVerified": "2026-12-24",
+        "verifiedHash": "8d003172c9ca69b2491816848e17affe2522ea4c8f94f7abfd5678322fc26c0c",
+        "note": "Odluka vlasnika 2026-12-24: opca odredba FPZG Uputa o abecednom popisu literature vrijedi i za audiovizualni zavrsni rad (pisano obrazlozenje)."
       }
     ],
     "fpzg-mes-master-thesis": [
