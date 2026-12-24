@@ -19,7 +19,7 @@ export interface ImportModules {
 }
 
 const MODULES: ImportModules = {
-  odt: async () => (await import('./odt/odt-to-docx.ts')).odtToDocx,
+  odt: async () => (await import('./odt/index.ts')).odtToDocx,
   pdf: async () => (await import('./pdf/pdf-uvoz-client')).pdfToDocxUPozadini,
   addPart: async (docx, name, content) => {
     const { readZip, writeZip } = await import('../repair/zip-codec.ts');
