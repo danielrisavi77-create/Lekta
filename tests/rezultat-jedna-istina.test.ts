@@ -21,6 +21,9 @@ import { buildVisualResultModel, type VisualFindingModel } from '../src/ui/resul
 import { renderResultsCockpit } from '../src/ui/results/results-cockpit';
 import { deskItems } from '../src/ui/results/desk-model';
 import { ulogaNalaza, zahvatiPlana } from '../src/ui/result-live/result-live-model';
+import { buildFindingViewModels, findingCardHtml } from '../src/ui/finding-view-model';
+import { decisionHtml } from '../src/ui/results/priority-findings';
+import { razinaNalaza } from '../src/ui/results/finding-level';
 
 const PROFIL = 'fpzg-novinarstvo-diplomski';
 const SADRZAJ = 'Nije pronađen sadržaj';
@@ -104,5 +107,58 @@ describe('vrh rezultata i stol broje isti skup', () => {
     const lazna = { ...r, details: { ...r.details, triage: { ...r.details.triage, counts: { auto: 3, assisted: 0, manual: 0, total: 3 } } } };
     const m = buildVisualResultModel({ ...lazna, capabilities: { preview: true, repair: true } }, { repairItems: [] });
     expect(m.signals.automaticFixes).toBe(0);
+  });
+});
+
+describe('"Pregledaj nalaze" i plosnati popis govore isto sto i stol', () => {
+  const klik = (mount: HTMLElement) => mount.querySelector<HTMLButtonElement>('[data-cockpit-action="open-findings"]')!.click();
+
+  it('uz stol vodi na stol, a ne na drugi popis', () => {
+    const radnje: string[] = [];
+    const mount = document.createElement('section');
+    document.body.append(mount);
+    const m = model();
+    renderResultsCockpit(mount, m, {
+      repairAvailable: true,
+      onAction: (a) => radnje.push(a.kind),
+      desk: { items: deskItems(topFindings(m.findings.document, 99) as VisualFindingModel[], []), planItems: ponuda, mountDocument: async () => null },
+    });
+    const doskocio: Element[] = [];
+    const izvorno = Element.prototype.scrollIntoView;
+    Element.prototype.scrollIntoView = function (this: Element) { doskocio.push(this); };
+    try { klik(mount); } finally { Element.prototype.scrollIntoView = izvorno; }
+    expect(radnje).toEqual([]);
+    expect(doskocio).toEqual([mount.querySelector('.cockpit-priority--stol')]);
+    expect(mount.querySelector('.cockpit-priority--stol')!.contains(document.activeElement)).toBe(true);
+  });
+
+  it('bez stola ostaje put na plosnati popis', () => {
+    const radnje: string[] = [];
+    const mount = document.createElement('section');
+    renderResultsCockpit(mount, model(), { repairAvailable: true, onAction: (a) => radnje.push(a.kind) });
+    klik(mount);
+    expect(radnje).toEqual(['open-findings']);
+  });
+
+  const dom = (html: string): HTMLElement => Object.assign(document.createElement('div'), { innerHTML: html });
+  const natpis = (html: string): string => dom(html).querySelector('.finding-priority')!.textContent!;
+
+  it.each([true, false])('razina na plosnatom popisu je ona sa stola (autoritativno=%s)', (autoritativno) => {
+    const nalazi = buildFindingViewModels(r);
+    for (const severity of ['error', 'warning', 'info'] as const) {
+      const f = { ...nalazi[0], severity };
+      expect(natpis(findingCardHtml(f, false, autoritativno))).toBe(razinaNalaza(severity, autoritativno).natpis);
+    }
+  });
+
+  it('bez podatka o autoritetu nista ne "blokira predaju"', () => {
+    const f = { ...buildFindingViewModels(r)[0], severity: 'error' as const };
+    expect(natpis(findingCardHtml(f, false))).toBe('Provjeri prije predaje');
+  });
+
+  it('rucna potvrda ima jedan naziv na stolu i na popisu', () => {
+    const f = { ...buildFindingViewModels(r)[0], status: 'open' as const, autoRepairable: false };
+    const gumb = (html: string) => dom(html).querySelector('[data-finding-confirm]')!.textContent;
+    expect(gumb(findingCardHtml(f, false))).toBe(gumb(decisionHtml(model().findings.document[0])));
   });
 });

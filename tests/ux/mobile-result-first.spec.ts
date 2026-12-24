@@ -111,16 +111,16 @@ test('mobitel: rezultat je na prvom ekranu, a list nakon nalaza ne izlazi preko 
   expect(await page.evaluate(() => document.documentElement.scrollWidth), 'stranica nema vodoravni preljev').toBeLessThanOrEqual(SIRINA);
   await page.getByTestId('mentor-tasks').locator('summary.mt-kicker').click();
 
-  // F3: odmah nakon skoka na nalaze, bez vracanja skrola.
+  // F3: odmah nakon skoka na nalaze (stol), bez vracanja skrola.
   // Skok je gladak (oko 1 s, i uz smanjeni pokret, Codex F7 je zaseban zahvat) i krece kadar nakon klika, pa
   // mirovanje skrola samo po sebi moze proci prije pocetka. Cekamo stanje: nalazi stignu u vidno polje.
   await page.locator('#resultCockpit [data-cockpit-action="open-findings"]').click();
-  await expect.poll(() => page.locator('#issuesList').evaluate((el) => el.getBoundingClientRect().top), {
+  await expect.poll(() => page.locator('#resultCockpit .cockpit-priority--stol').evaluate((el) => el.getBoundingClientRect().top), {
     message: 'skok dovodi nalaze u vidno polje', timeout: 10_000,
   }).toBeLessThan(100);
   await cekajMirovanjeSkrola(page);
   expect(await page.evaluate(() => window.scrollX), 'skok na nalaze ne pomice stranicu vodoravno').toBe(0);
-  const nalazi = await page.locator('#issuesList').evaluate((el) => {
+  const nalazi = await page.locator('#resultCockpit .cockpit-priority--stol').evaluate((el) => {
     const r = el.getBoundingClientRect();
     return { left: r.left, right: r.right, top: r.top, w: window.innerWidth, h: window.innerHeight };
   });

@@ -63,9 +63,9 @@ test('desktop zadržava brz prijelaz, rezultat i puni faksimil alatni red', asyn
   // OD OVDJE SE MJERI "NAPREDNA PROVJERA", KOJA JE SKLOPLJENA. Redizajn cockpita seli SVE sto
   // stoji iza `#resultCockpit` u taj blok, pa `#resultTrust`, `#repairEntry`, `#orderFromResult`
   // i kartice s nalazima ondje imaju visinu 0 dok se ne otvori. Test zato radi ono sto radi i
-  // korisnik: pritisne "Pregledaj nalaze". Bez toga tvrdnje ispod ne padaju zbog sadrzaja nego
+  // korisnik: pritisne "Sve provjere (N)". Bez toga tvrdnje ispod ne padaju zbog sadrzaja nego
   // zbog sklopljenog pretka, sto je krivi razlog i krivi nalaz.
-  await page.locator('#resultCockpit [data-cockpit-action="open-findings"]').click();
+  await page.locator('#resultCockpit [data-cockpit-advanced]').click();
   await expect(page.locator('#resultTrust')).toBeVisible();
 
   await expect(page.locator('#resultTrust')).toContainText('Pravila i granice ove provjere');
@@ -104,9 +104,9 @@ test('desktop zadržava brz prijelaz, rezultat i puni faksimil alatni red', asyn
   await expect(page.locator('#repairEntry')).not.toContainText('jednim klikom');
   await expect(page.locator('#orderFromResult')).toContainText('Ručna obrada uz privolu');
 
-  // `#resultDetailsToggle` se OVDJE VISE NE PRITISCE. "Pregledaj nalaze" iznad vec poziva
+  // `#resultDetailsToggle` se OVDJE VISE NE PRITISCE. "Sve provjere" iznad vec poziva
   // `revealResultDetails()`, pa je detaljni dio otvoren; stari klik ga je od tada ZATVARAO.
-  // Izmjereno: nakon open-findings `#resultCockpitAdvancedContent` ima 4739 px i `#tabbtn-issues`
+  // Izmjereno: nakon otvaranja `#resultCockpitAdvancedContent` ima 4739 px i `#tabbtn-issues`
   // 45 px, a nakon tog klika 1899 px odnosno 0 px. Tvrdnja je zato bila lazno crvena.
   await expect(page.locator('#tabbtn-issues')).toBeVisible();
   await page.locator('#tabbtn-issues').click();

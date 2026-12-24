@@ -1,6 +1,7 @@
 import type { Check, Issue } from '../scoring/checks';
 import { scopeForCheckId } from '../scoring/finding-scope-map';
 import type { Fixability, TriageFinding, TriageModel } from '../analysis/triage';
+import { razinaNalaza } from './results/finding-level';
 import { collectFootnoteAnchors, collectIssueAnchors } from '../preview/preview-anchors';
 import { safeHref } from '../utils/helpers';
 import { publicSourceUrl } from '../shared/source-url.mjs';
@@ -255,7 +256,8 @@ function scopeHtml(scope: FindingScope): string {
   return `<span class="finding-scope finding-scope--muted">${esc(scope.reason)}</span>`;
 }
 
-export function findingCardHtml(finding: FindingViewModel, repairAvailable: boolean): string {
+/** `autoritativno` bez podatka je `false`: "Blokira predaju" trazi provjereno pravilo. */
+export function findingCardHtml(finding: FindingViewModel, repairAvailable: boolean, autoritativno = false): string {
   const statusLabel = finding.status === 'confirmed' ? 'Ručno provjereno' : finding.status === 'ignored' ? 'Zanemareno' : 'Otvoreno';
   // Profilni kontekst nije dokaz pojedinog pravila. Link se ovdje prikazuje samo
   // kad buduci model stvarno donese izravno povezani izvor.
@@ -286,7 +288,7 @@ export function findingCardHtml(finding: FindingViewModel, repairAvailable: bool
    * korisnika bez izlaza.
    */
   const decision = auto ? '' : finding.status === 'open'
-    ? '<button type="button" class="btn btn-ghost btn-sm" data-finding-confirm>Označi ručno provjereno</button><button type="button" class="btn btn-ghost btn-sm" data-finding-ignore>Zanemari uz razlog</button>'
+    ? '<button type="button" class="btn btn-ghost btn-sm" data-finding-confirm>Označi kao provjereno</button><button type="button" class="btn btn-ghost btn-sm" data-finding-ignore>Zanemari uz razlog</button>'
     : finding.status === 'confirmed'
       ? '<button type="button" class="btn btn-ghost btn-sm" data-finding-reopen>Poništi ručnu potvrdu</button>'
       : '<button type="button" class="btn btn-ghost btn-sm" data-finding-reopen>Vrati u otvorene nalaze</button>';
@@ -302,5 +304,5 @@ export function findingCardHtml(finding: FindingViewModel, repairAvailable: bool
   const tool = finding.tool
     ? `<a class="action-tool" href="${esc(safeHref(finding.tool.href))}" target="_blank" rel="noopener"><i data-lucide="wrench"></i> ${esc(finding.tool.label)} →</a>`
     : '';
-  return `<article class="finding-card finding-card--${finding.severity} finding-card--${finding.status}" data-finding-id="${esc(finding.id)}"><header><span class="finding-priority">${finding.severity === 'error' ? 'Kritično' : finding.severity === 'warning' ? 'Važno' : 'Provjeri'}</span><span class="finding-status">${statusLabel}</span></header><h4>${esc(finding.title)}</h4><p>${esc(finding.explanation)}</p>${measured}<div class="finding-location">${scopeHtml(finding.scope)}</div>${source}${reason}${confirmation}<div class="finding-actions">${auto}${decision}${tool}</div><div class="finding-ignore-form hidden"><label>Zašto zanemaruješ ovaj nalaz?<input type="text" maxlength="240" data-finding-ignore-reason><small>Zanemareni nalaz možeš kasnije vratiti u otvorene nalaze.</small></label><div class="finding-ignore-buttons"><button type="button" class="btn btn-secondary btn-sm" data-finding-ignore-save>Spremi razlog</button><button type="button" class="btn btn-ghost btn-sm" data-finding-ignore-cancel>Odustani</button></div></div></article>`;
+  return `<article class="finding-card finding-card--${finding.severity} finding-card--${finding.status}" data-finding-id="${esc(finding.id)}"><header><span class="finding-priority">${razinaNalaza(finding.severity, autoritativno).natpis}</span><span class="finding-status">${statusLabel}</span></header><h4>${esc(finding.title)}</h4><p>${esc(finding.explanation)}</p>${measured}<div class="finding-location">${scopeHtml(finding.scope)}</div>${source}${reason}${confirmation}<div class="finding-actions">${auto}${decision}${tool}</div><div class="finding-ignore-form hidden"><label>Zašto zanemaruješ ovaj nalaz?<input type="text" maxlength="240" data-finding-ignore-reason><small>Zanemareni nalaz možeš kasnije vratiti u otvorene nalaze.</small></label><div class="finding-ignore-buttons"><button type="button" class="btn btn-secondary btn-sm" data-finding-ignore-save>Spremi razlog</button><button type="button" class="btn btn-ghost btn-sm" data-finding-ignore-cancel>Odustani</button></div></div></article>`;
 }

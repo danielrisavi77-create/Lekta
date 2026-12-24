@@ -105,7 +105,7 @@ describe('FindingViewModel', () => {
     expect(documentHtml).toContain('Odnosi se na cijeli dokument');
     expect(documentHtml).toContain('Otvori mogućnost popravka');
     expect(anchorHtml).toContain('data-finding-jump');
-    expect(anchorHtml).toContain('Označi ručno provjereno');
+    expect(anchorHtml).toContain('Označi kao provjereno');
     expect(anchorHtml).toContain('Zanemari uz razlog');
     expect(anchorHtml).not.toContain('Kontekst profila');
   });

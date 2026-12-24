@@ -13,6 +13,7 @@ import type { DocumentDnaModel } from '../../results/document-dna-model';
 import type { RepairOutlookModel } from './repair-outlook';
 import { escapeHtml } from '../../utils/helpers';
 import { setSiteChromeScore } from '../../shared/site-chrome';
+import { pokretPrigusen } from '../../shared/display-prefs';
 import type { DeskItem } from './desk-model';
 import { mountDesk, type DeskDocument, type DeskHandle } from './desk-mount';
 import { buildRepairPlan, type PlanItemInput } from './repair-plan';
@@ -559,7 +560,15 @@ export function renderResultsCockpit(mount: HTMLElement, model: VisualResultMode
     if (action) options.onAction?.(action.kind === 'repair-safe' && odabir ? { ...action, ruleIds: odabir } : action, event.currentTarget as HTMLElement);
     else options.onAdvancedToggle?.(true);
   });
-  mount.querySelector<HTMLButtonElement>('[data-cockpit-action="open-findings"]')?.addEventListener('click', () => options.onAction?.({ kind: 'open-findings' }));
+  mount.querySelector<HTMLButtonElement>('[data-cockpit-action="open-findings"]')?.addEventListener('click', () => {
+    // NALAZI SU NA STOLU. Drugi popis s drugim nazivima razina ostaje samo kad stola nema.
+    const stol = mount.querySelector<HTMLElement>('.cockpit-priority--stol');
+    if (!stol) { options.onAction?.({ kind: 'open-findings' }); return; }
+    stol.scrollIntoView({ block: 'start', behavior: pokretPrigusen(mount.ownerDocument) ? 'auto' : 'smooth' });
+    const naslov = stol.querySelector<HTMLElement>('[data-desk-host] h3') ?? stol.querySelector<HTMLElement>('#cockpitPriorityTitle');
+    naslov?.setAttribute('tabindex', '-1');
+    naslov?.focus({ preventScroll: true });
+  });
   mount.querySelector<HTMLButtonElement>('[data-cockpit-advanced]')?.addEventListener('click', () => {
     const next = mount.dataset.advancedOpen !== 'true';
     mount.dataset.advancedOpen = String(next);

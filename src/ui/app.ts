@@ -959,6 +959,7 @@ function offerFor(r: unknown){return RP.currentRepairOffer(r,repairPanelHandle&&
 function findingsFor(r: any): FindingViewModel[]{return buildFindingViewModels(r,findingStates,RP.availableSections(offerFor(r).items))}
 // Sve o radu osim zanemarenog; ogranicenja analize ostaju, jer oznake u pregledu nose i njih.
 function openIssuesOf(r: any): any[]{const s=splitIssues<any>(r?.issues,r?findingsFor(r):[]),van=new Set(s.ignored);return (r?.issues||[]).filter((x: any)=>!van.has(x))}
+function autoritativniNalazi(r: any){return RP.resultReadiness([],{profileStatus:r?.profileStatus??null,ruleAuthority:r?.details?.ruleAuthority??null}).authoritative}
 function repairAvailableFor(r: any){return !r?.demo&&RP.imaPonuduPopravka($('#repairPanelMount'))}
 function wireFindingCards(root: any,r: any){
   root?.querySelectorAll('[data-finding-id]').forEach((card: any)=>{
@@ -1188,7 +1189,7 @@ function renderPhaseTwoResultViews(r: any){
   const triage=$('#triagePanel');
   if(triage){
     triage.classList.toggle('hidden',!top.length);
-    triage.innerHTML=top.length?`<h3 class="triage-head">Najvažniji nalazi</h3><div class="finding-list finding-list--top">${top.map(f=>findingCardHtml(f,repairAvailableFor(r))).join('')}</div>`:'';
+    triage.innerHTML=top.length?`<h3 class="triage-head">Najvažniji nalazi</h3><div class="finding-list finding-list--top">${top.map(f=>findingCardHtml(f,repairAvailableFor(r),autoritativniNalazi(r))).join('')}</div>`:'';
     wireFindingCards(triage,r);
   }
 
@@ -1206,7 +1207,7 @@ function renderPhaseTwoResultViews(r: any){
     return f.kind==='document'&&f.severity===active&&f.status!=='ignored';
   });
   const zanemareno=documentFindings.length-open.length;count.textContent=`${documentFindings.length} problema dokumenta${zanemareno?` (zanemareno: ${zanemareno})`:''}, ${limitations.length} ograničenja analize`;
-  list.innerHTML=selected.length?`<div class="finding-list">${selected.map(f=>findingCardHtml(f,repairAvailableFor(r))).join('')}</div>`:'<div class="empty"><p>Nema nalaza u ovom prikazu.</p></div>';
+  list.innerHTML=selected.length?`<div class="finding-list">${selected.map(f=>findingCardHtml(f,repairAvailableFor(r),autoritativniNalazi(r))).join('')}</div>`:'<div class="empty"><p>Nema nalaza u ovom prikazu.</p></div>';
   wireFindingCards(list,r);
   renderPhaseFourTrust(r);
 }
