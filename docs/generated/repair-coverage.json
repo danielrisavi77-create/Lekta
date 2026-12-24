@@ -127,11 +127,11 @@
     },
     {
       "profileId": "fsb-diplomski",
-      "offeredOptionCount": 3
+      "offeredOptionCount": 4
     },
     {
       "profileId": "fsb-zavrsni",
-      "offeredOptionCount": 3
+      "offeredOptionCount": 4
     },
     {
       "profileId": "fer-diplomski",
@@ -3213,51 +3213,67 @@
     },
     {
       "profileId": "fsb-diplomski",
-      "ruleId": "fsb-diplomski--font-size",
-      "fixerId": "font-fixer",
-      "checkId": "font-size",
-      "templateId": "basic-text-styles",
-      "recommended": true
-    },
-    {
-      "profileId": "fsb-diplomski",
-      "ruleId": "fsb-diplomski--font",
+      "ruleId": "fsb-diplomski--font-predlozak-2026",
       "fixerId": "font-fixer",
       "checkId": "font",
       "templateId": "basic-text-styles",
-      "recommended": true
+      "recommended": false
     },
     {
       "profileId": "fsb-diplomski",
-      "ruleId": "fsb-diplomski--line-spacing",
-      "fixerId": "line-spacing-fixer",
-      "checkId": "line-spacing",
-      "templateId": "basic-text-styles",
-      "recommended": true
-    },
-    {
-      "profileId": "fsb-zavrsni",
-      "ruleId": "fsb-zavrsni--font-size",
+      "ruleId": "fsb-diplomski--font-size-predlozak-2026",
       "fixerId": "font-fixer",
       "checkId": "font-size",
       "templateId": "basic-text-styles",
-      "recommended": true
+      "recommended": false
     },
     {
-      "profileId": "fsb-zavrsni",
-      "ruleId": "fsb-zavrsni--font",
-      "fixerId": "font-fixer",
-      "checkId": "font",
-      "templateId": "basic-text-styles",
-      "recommended": true
-    },
-    {
-      "profileId": "fsb-zavrsni",
-      "ruleId": "fsb-zavrsni--line-spacing",
+      "profileId": "fsb-diplomski",
+      "ruleId": "fsb-diplomski--line-spacing-predlozak-2026",
       "fixerId": "line-spacing-fixer",
       "checkId": "line-spacing",
       "templateId": "basic-text-styles",
-      "recommended": true
+      "recommended": false
+    },
+    {
+      "profileId": "fsb-diplomski",
+      "ruleId": "fsb-diplomski--justify-predlozak-2026",
+      "fixerId": "alignment-fixer",
+      "checkId": "justify",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "fsb-zavrsni",
+      "ruleId": "fsb-zavrsni--font-predlozak-2026",
+      "fixerId": "font-fixer",
+      "checkId": "font",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "fsb-zavrsni",
+      "ruleId": "fsb-zavrsni--font-size-predlozak-2026",
+      "fixerId": "font-fixer",
+      "checkId": "font-size",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "fsb-zavrsni",
+      "ruleId": "fsb-zavrsni--line-spacing-predlozak-2026",
+      "fixerId": "line-spacing-fixer",
+      "checkId": "line-spacing",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "fsb-zavrsni",
+      "ruleId": "fsb-zavrsni--justify-predlozak-2026",
+      "fixerId": "alignment-fixer",
+      "checkId": "justify",
+      "templateId": "basic-text-styles",
+      "recommended": false
     },
     {
       "profileId": "fer-diplomski",
@@ -18995,8 +19011,8 @@
   ],
   "summary": {
     "profileCount": 500,
-    "profileOptionCount": 2077,
-    "rowCount": 2077,
+    "profileOptionCount": 2079,
+    "rowCount": 2079,
     "fixerCount": 6,
     "registeredFixerCount": 31,
     "profileFixerCount": 5,

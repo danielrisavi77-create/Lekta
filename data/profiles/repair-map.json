@@ -10722,42 +10722,44 @@
   ],
   "fsb-diplomski": [
     {
-      "ruleId": "fsb-diplomski--font-size",
-      "checkId": "font-size",
-      "label": "Velicina slova · Katedra za preradu polimera",
-      "status": "advisory",
-      "fixerId": "font-fixer",
-      "recommended": true,
-      "value": [
-        12
-      ],
-      "sourcePage": "odjeljak Fontovi",
-      "lastVerified": "2026-07-02"
-    },
-    {
-      "ruleId": "fsb-diplomski--font",
+      "ruleId": "fsb-diplomski--font-predlozak-2026",
       "checkId": "font",
-      "label": "Vrsta slova · Katedra za preradu polimera",
-      "status": "advisory",
+      "label": "Vrsta slova",
+      "status": "verified",
       "fixerId": "font-fixer",
-      "recommended": true,
-      "value": [
-        "Times New Roman",
-        "Arial"
-      ],
-      "sourcePage": "odjeljak Fontovi",
-      "lastVerified": "2026-07-02"
+      "autoFixable": true,
+      "sourcePage": "word/styles.xml, docDefaults i stil TEKST",
+      "lastVerified": "2026-12-24"
     },
     {
-      "ruleId": "fsb-diplomski--line-spacing",
+      "ruleId": "fsb-diplomski--font-size-predlozak-2026",
+      "checkId": "font-size",
+      "label": "Veličina slova",
+      "status": "verified",
+      "fixerId": "font-fixer",
+      "autoFixable": true,
+      "sourcePage": "word/styles.xml, stil TEKST",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "ruleId": "fsb-diplomski--line-spacing-predlozak-2026",
       "checkId": "line-spacing",
-      "label": "Prored · Katedra za preradu polimera",
-      "status": "advisory",
+      "label": "Prored",
+      "status": "verified",
       "fixerId": "line-spacing-fixer",
-      "recommended": true,
-      "value": 1.5,
-      "sourcePage": "odjeljak Fontovi",
-      "lastVerified": "2026-07-02"
+      "autoFixable": true,
+      "sourcePage": "word/styles.xml, stil TEKST",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "ruleId": "fsb-diplomski--justify-predlozak-2026",
+      "checkId": "justify",
+      "label": "Obostrano poravnanje",
+      "status": "verified",
+      "fixerId": "alignment-fixer",
+      "autoFixable": true,
+      "sourcePage": "word/styles.xml, stil TEKST",
+      "lastVerified": "2026-12-24"
     }
   ],
   "fsb-doktorski": [
@@ -10971,42 +10973,44 @@
   ],
   "fsb-zavrsni": [
     {
-      "ruleId": "fsb-zavrsni--font-size",
-      "checkId": "font-size",
-      "label": "Velicina slova · Katedra za preradu polimera",
-      "status": "advisory",
-      "fixerId": "font-fixer",
-      "recommended": true,
-      "value": [
-        12
-      ],
-      "sourcePage": "odjeljak Fontovi",
-      "lastVerified": "2026-07-02"
-    },
-    {
-      "ruleId": "fsb-zavrsni--font",
+      "ruleId": "fsb-zavrsni--font-predlozak-2026",
       "checkId": "font",
-      "label": "Vrsta slova · Katedra za preradu polimera",
-      "status": "advisory",
+      "label": "Vrsta slova",
+      "status": "verified",
       "fixerId": "font-fixer",
-      "recommended": true,
-      "value": [
-        "Times New Roman",
-        "Arial"
-      ],
-      "sourcePage": "odjeljak Fontovi",
-      "lastVerified": "2026-07-02"
+      "autoFixable": true,
+      "sourcePage": "word/styles.xml, docDefaults i stil TEKST",
+      "lastVerified": "2026-12-24"
     },
     {
-      "ruleId": "fsb-zavrsni--line-spacing",
+      "ruleId": "fsb-zavrsni--font-size-predlozak-2026",
+      "checkId": "font-size",
+      "label": "Veličina slova",
+      "status": "verified",
+      "fixerId": "font-fixer",
+      "autoFixable": true,
+      "sourcePage": "word/styles.xml, stil TEKST",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "ruleId": "fsb-zavrsni--line-spacing-predlozak-2026",
       "checkId": "line-spacing",
-      "label": "Prored · Katedra za preradu polimera",
-      "status": "advisory",
+      "label": "Prored",
+      "status": "verified",
       "fixerId": "line-spacing-fixer",
-      "recommended": true,
-      "value": 1.5,
-      "sourcePage": "odjeljak Fontovi",
-      "lastVerified": "2026-07-02"
+      "autoFixable": true,
+      "sourcePage": "word/styles.xml, stil TEKST",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "ruleId": "fsb-zavrsni--justify-predlozak-2026",
+      "checkId": "justify",
+      "label": "Obostrano poravnanje",
+      "status": "verified",
+      "fixerId": "alignment-fixer",
+      "autoFixable": true,
+      "sourcePage": "word/styles.xml, stil TEKST",
+      "lastVerified": "2026-12-24"
     }
   ],
   "ftrr-diplomski": [
