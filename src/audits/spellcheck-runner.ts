@@ -1,33 +1,43 @@
 /**
- * Lijeni pokretac hrvatske pravopisne provjere za preglednik. Provjernik dolazi iz TVORNICE: zadano je Lektin
- * pogon (pravi Hunspell u WASM-u i vendorani rjecnik, spellcheck-default-loader.ts), koji se ucitava dinamicki
- * tek na opt-in klik, pa glavni bundle ostaje lagan, a analiza .docx ovo NIKAD ne zove. Sve je lokalno: doslovni
- * tekst rada nikad ne napusta preglednik.
+ * Lijeni pokretac hrvatske pravopisne provjere za preglednik. Provjernik dolazi iz TVORNICE, a ovaj modul ne
+ * poznaje nijedan pogon: Lektin (pravi Hunspell u WASM-u i vendorani rjecnik) registrira Lektin vlastiti ulaz
+ * spellcheck-lekta.ts, pa bundler ugradbenog potrosaca koji uvozi samo runner ne povlaci ni hr-dict ni WASM
+ * (DAN-1658). Sve je lokalno: doslovni tekst rada nikad ne napusta preglednik, a analiza .docx ovo NIKAD ne zove.
  *
- * L2 (DAN-1628): ugradbeni potrosac (Ductura) postavlja vlastitu tvornicu kroz `setHrCheckerFactory` umjesto
- * zakrpe nad ovim modulom; runner tada ne ucitava ni WASM ni rjecnik. `null` vraca zadani Lektin pogon.
+ * Koji provjernik vrijedi:
+ *   - `setHrCheckerFactory(tvornica)`: potrosaceva tvornica (L2, DAN-1628);
+ *   - `setHrCheckerFactory('disabled')`: pravopisa nema, ni kad je Lektin ulaz registrirao zadanu tvornicu;
+ *   - `setHrCheckerFactory(null)` ili nista: zadana tvornica iz `registerDefaultHrChecker`, ako postoji.
+ *
+ * Bez provjernika `runHrSpellcheck` i `loadHrChecker` ODBIJAJU obecanje; nikad ne vracaju prazan popis nalaza.
  */
 import { runSpellcheckHr, type SpellChecker, type SpellParagraph, type SpellResult, type SpellcheckOptions } from './spellcheck-hr';
 
 /** Tvornica provjernika; vraca gotov `SpellChecker` (npr. Hunspell, JS provjera ili poziv API-ja). */
 export type HrCheckerFactory = () => Promise<SpellChecker>;
 
-let _factory: HrCheckerFactory | null = null;
+let _factory: HrCheckerFactory | 'disabled' | null = null;
+let _defaultFactory: HrCheckerFactory | null = null;
 // Jednom ucitan provjernik ostaje u memoriji za ovu sesiju (ponovna provjera je trenutna).
 let _checker: SpellChecker | null = null;
 let _loading: Promise<SpellChecker> | null = null;
 
-/** Postavi tvornicu provjernika (null vraca zadani Lektin pogon); vec ucitan provjernik se odbacuje. */
-export function setHrCheckerFactory(factory: HrCheckerFactory | null): void {
+/** Postavi izbor potrosaca (vidi vrh datoteke); vec ucitan provjernik se odbacuje. */
+export function setHrCheckerFactory(factory: HrCheckerFactory | 'disabled' | null): void {
   _factory = factory;
   _checker = null;
   _loading = null;
 }
 
+/** Zadana tvornica okoline (Lektin ulaz); nikad ne nadjacava izbor iz `setHrCheckerFactory`. */
+export function registerDefaultHrChecker(factory: HrCheckerFactory): void {
+  _defaultFactory = factory;
+}
+
 async function buildChecker(): Promise<SpellChecker> {
-  if (_factory) return _factory();
-  const { buildDefaultHrChecker } = await import('./spellcheck-default-loader');
-  return buildDefaultHrChecker();
+  const factory = _factory ?? _defaultFactory;
+  if (!factory || factory === 'disabled') throw new Error('Pravopisna provjera nije dostupna.');
+  return factory();
 }
 
 /** Ucitaj (jednom) i vrati provjernik. Visestruki paralelni pozivi dijele isti loading promise. */

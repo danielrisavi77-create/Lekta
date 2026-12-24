@@ -5,7 +5,7 @@ import { focusResult } from '../shared/result-a11y'; // BL-P1-02: fokus + SR-naj
 import { createAnimationRegistry } from '../shared/animation-registry';
 import { awaitAbortable } from '../shared/await-abortable';
 import { createAuthCompletion } from '../auth/auth-completion';
-import { createAnonymousSessionFlight, resolveAccessTokenOrAnonymous, sessionCanCheckout, CHECKOUT_EMAIL_REQUIRED_MSG } from '../auth/anonymous-session-flight';
+import { accessTokenWithFailure, createAnonymousSessionFlight, resolveAccessTokenOrAnonymous, sessionCanCheckout, CHECKOUT_EMAIL_REQUIRED_MSG } from '../auth/anonymous-session-flight';
 import { renderRepairHistoryView } from './repair-history-view';
 import { setSiteChromePlate } from '../shared/site-chrome';
 // BL-P0-05-4: DOCX parser se uvozi LIJENO (dinamicki import) tek nakon odabira datoteke,
@@ -1787,6 +1787,7 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
  const poslan: any={file,wrap,items,textItems,result:r};
  const localRepairConfirmations=new Map<string,{confirmationText:string;confirmedAt:string}>();
  async function go(confirmedMismatch: boolean, recoveryRetry=false){
+  const noAccess=(code: string)=>RP.renderRepairRecovery(summary,RP.recoveryFor({kind:'access',code},repairOutcomeUnknown?'after-send':'before-send'),{retry:()=>go(confirmedMismatch,repairOutcomeUnknown),openJobs:repairOutcomeUnknown?openRepairHistory:null},escapeHtml);
   if(lockButton||inFlight||(repairOutcomeUnknown&&!recoveryRetry))return;
   inFlight=true;
   const orig=btn.textContent;
@@ -1801,9 +1802,10 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
   if(!chosenItems.length){setSummary('<strong>Odaberi barem jednu stavku za popravak.</strong>');return}
   // Bez trenja: anonimna sesija se otvara tiho. Pad na e-mail prijavu samo ako anonimne nisu ukljucene.
   btn.textContent='Provjeravam prijavu…';
-  const token: any=await awaitAbortable(ensureAccessToken(authController.signal),authController.signal);
+  const {token,failure}=await awaitAbortable(accessTokenWithFailure(authConfigured(),async f=>(await loadAuthClient()).getValidAccessToken(authConfig(),authStore,fetch,Date.now(),f),authStore.load,anonymousSessionFlight,authController.signal),authController.signal);
   clearTimeout(authTimer);
-  if(authConfigured()&&!token){openAuth(()=>go(confirmedMismatch,repairOutcomeUnknown));return}
+  if(failure==='sign_in_required'){openAuth(()=>go(confirmedMismatch,repairOutcomeUnknown));return}
+  if(failure){noAccess(failure);return}
   btn.textContent='Šaljem na server…';
   try{
    // Zahvat u tekst ide SAMO ako je korisnik za tu stavku izricito kvacnuo "Primijeni".
@@ -1998,7 +2000,7 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
    }
    else{setSummary('Popravak trenutačno nije dostupan. Pokušaj ponovno za koji trenutak.')}
    }catch(e: any){console.error('Server repair:',e);setSummary('Greška pri popravku na serveru. Ručne upute iznad i dalje vrijede.')}
-  }catch(e: any){console.error('Provjera prijave za popravak:',e);if(authController.signal.aborted){const recovery=repairOutcomeUnknown?{action:'check-existing-job' as const,retryAllowed:false,message:'Provjera prijave trajala je predugo. Prethodni popravak možda je još u obradi. Prvo učitaj Moje popravke prije novog pokušaja.'}:{action:'retry' as const,retryAllowed:true,message:'Provjera prijave trajala je predugo. Popravak nije poslan; provjeri vezu i pokušaj ponovno.'};RP.renderRepairRecovery(summary,recovery,{retry:()=>go(confirmedMismatch,repairOutcomeUnknown),openJobs:repairOutcomeUnknown?openRepairHistory:null},escapeHtml)}else setSummary('Provjera prijave nije uspjela. Provjeri vezu i pokušaj ponovno.')}
+  }catch(e: any){console.error('Provjera prijave za popravak:',e);if(authController.signal.aborted)noAccess('timeout');else setSummary('Provjera prijave nije uspjela. Provjeri vezu i pokušaj ponovno.')}
   finally{
    clearTimeout(authTimer);
    inFlight=false;

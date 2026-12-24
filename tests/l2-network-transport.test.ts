@@ -1,7 +1,8 @@
 // @vitest-environment happy-dom
 /**
- * L2 (DAN-1628): registar mreznog prijenosa (src/config/network.ts). Zadano je `globalThis.fetch` u trenutku
- * poziva (Lektino ponasanje se ne mijenja); postavljen prijenos preusmjerava poziv; `'disabled'` iskljucuje mrezu
+ * L2 (DAN-1628): registar mreznog prijenosa (src/config/network.ts). Sam registar je zadano zatvoren (DAN-1660);
+ * Lektini ulazi registriraju `globalThis.fetch` u trenutku poziva (network-browser.ts, pa se Lektino ponasanje ne
+ * mijenja); postavljen prijenos preusmjerava poziv; `'disabled'` iskljucuje mrezu
  * i svaki pozivatelj radi kao Lekta bez mreze; eksplicitni `fetchImpl` ima prednost. Uz to gard izvora.
  */
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
@@ -13,8 +14,9 @@ beforeEach(() => { vi.resetModules(); localStorage.clear(); document.body.innerH
 afterEach(() => { vi.unstubAllGlobals(); });
 
 describe('registar prijenosa', () => {
-  it('zadano: globalThis.fetch u trenutku poziva; null vraca zadano', async () => {
+  it('Lektin ulaz: globalThis.fetch u trenutku poziva; null vraca zadano', async () => {
     const net = await import('../src/config/network');
+    await import('../src/config/network-browser');
     const stub = vi.fn();
     vi.stubGlobal('fetch', stub);
     expect(net.getNetworkTransport('crossref-existence')).toBe(stub);
@@ -25,6 +27,34 @@ describe('registar prijenosa', () => {
     expect(net.getNetworkTransport('crossref-existence')).toBeNull();
     net.setNetworkTransport('crossref-existence', null);
     expect(net.getNetworkTransport('crossref-existence')).toBe(stub);
+  });
+});
+
+describe('zatvoreno zadano stanje (DAN-1660)', () => {
+  const VRSTE = ['crossref-existence', 'crossref-enrichment', 'domestic-corpus', 'tool-analytics', 'buduca-vrsta'] as never[];
+
+  it('bez Lektine registracije svaka je vrsta zatvorena i provjera javlja "unchecked"', async () => {
+    const net = await import('../src/config/network');
+    const { verifyReference } = await import('../src/citations/verify-existence');
+    const global = vi.fn();
+    vi.stubGlobal('fetch', global);
+    for (const v of VRSTE) expect(net.getNetworkTransport(v)).toBeNull();
+    expect((await verifyReference({ doi: '10.1/zatvoreno' })).verdict).toBe('unchecked');
+    expect(global).not.toHaveBeenCalled();
+  });
+
+  it("setNetworkDefault('disabled') vrijedi i kad se Lektin ulaz ucita kasnije; izbor za vrstu ima prednost", async () => {
+    const net = await import('../src/config/network');
+    net.setNetworkDefault('disabled');
+    await import('../src/config/network-browser');
+    vi.stubGlobal('fetch', vi.fn());
+    for (const v of VRSTE) expect(net.getNetworkTransport(v)).toBeNull();
+    const mine = vi.fn();
+    net.setNetworkTransport('domestic-corpus', mine as never);
+    expect(net.getNetworkTransport('domestic-corpus')).toBe(mine);
+    expect(net.getNetworkTransport('tool-analytics')).toBeNull();
+    net.setNetworkDefault(null);
+    expect(net.getNetworkTransport('tool-analytics')).toBe(globalThis.fetch);
   });
 });
 
