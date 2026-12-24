@@ -24,6 +24,12 @@ updates:
     ignore:
       - dependency-name: "supabase"
         update-types: ["version-update:semver-major", "version-update:semver-minor"]
+      # Node 20 je podrzan (`engines`, CI matrica 20 i 24). unpdf od 1.8 i vitest od 5 traze Node 22, pa su
+      # 2026-12-23 srusili master tek nakon spajanja. Gard: tests/node20-ovisnosti.test.ts.
+      - dependency-name: "unpdf"
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
+      - dependency-name: "vitest"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: "github-actions"
     directory: "/"
