@@ -238,6 +238,9 @@
       "ruleId": "ffzg-sociologija-diplomski--required-section-rules",
       "checkId": "required-section-rules",
       "value": {
+        "place": {
+          "summary-hr": "end"
+        },
         "order": [
           "appendices",
           "summary-hr"
