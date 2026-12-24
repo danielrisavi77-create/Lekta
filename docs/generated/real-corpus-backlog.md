@@ -487,11 +487,11 @@ Ukupno profila bez uzorka: **495/500**.
 ## Fakultet strojarstva i brodogradnje (fsb)
 
 - **fsb-opci-akademski-rad** — 5 ponudjenih opcija
+- **fsb-diplomski** — 4 ponudjenih opcija
 - **fsb-doktorski** — 4 ponudjenih opcija
 - **fsb-polimeri-seminarski** — 4 ponudjenih opcija
-- **fsb-diplomski** — 3 ponudjenih opcija
+- **fsb-zavrsni** — 4 ponudjenih opcija
 - **fsb-specijalisticki** — 3 ponudjenih opcija
-- **fsb-zavrsni** — 3 ponudjenih opcija
 
 ## Fakultet turizma i ruralnog razvoja u Požegi (ftrr)
 

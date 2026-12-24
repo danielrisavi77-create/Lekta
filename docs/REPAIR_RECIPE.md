@@ -28,7 +28,7 @@ pravilo nije vezano uz potvrdjen izvor - ne nagadja se.
 - profila: **500**
 - s popravkom po UPUTI FAKULTETA: **455**
 - samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **45**
-- ukupno stavki recepta: **3326**
+- ukupno stavki recepta: **3328**
 
 Sto se NE popravlja automatski: sadrzaj, argument, citati i literatura (osim provjere
 postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
@@ -2600,9 +2600,10 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Velicina slova · Katedra za preradu polimera | `font-fixer` | 12 pt | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | odjeljak Fontovi |
-| Vrsta slova · Katedra za preradu polimera | `font-fixer` | Times New Roman ili Arial | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | odjeljak Fontovi |
-| Prored · Katedra za preradu polimera | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | odjeljak Fontovi |
+| Vrsta slova | `font-fixer` | Times New Roman | [Predložak za pisanje diplomskog rada (FSB, 2026)](https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_za_diplomski.docx) | word/styles.xml, docDefaults i stil TEKST |
+| Veličina slova | `font-fixer` | 12 pt | [Predložak za pisanje diplomskog rada (FSB, 2026)](https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_za_diplomski.docx) | word/styles.xml, stil TEKST |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Predložak za pisanje diplomskog rada (FSB, 2026)](https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_za_diplomski.docx) | word/styles.xml, stil TEKST |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Predložak za pisanje diplomskog rada (FSB, 2026)](https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_za_diplomski.docx) | word/styles.xml, stil TEKST |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -2664,9 +2665,10 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Velicina slova · Katedra za preradu polimera | `font-fixer` | 12 pt | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | odjeljak Fontovi |
-| Vrsta slova · Katedra za preradu polimera | `font-fixer` | Times New Roman ili Arial | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | odjeljak Fontovi |
-| Prored · Katedra za preradu polimera | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)](https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc) | odjeljak Fontovi |
+| Vrsta slova | `font-fixer` | Times New Roman | [Predložak za pisanje završnog rada (FSB, 2026)](https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_zavrsni.docx) | word/styles.xml, docDefaults i stil TEKST |
+| Veličina slova | `font-fixer` | 12 pt | [Predložak za pisanje završnog rada (FSB, 2026)](https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_zavrsni.docx) | word/styles.xml, stil TEKST |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Predložak za pisanje završnog rada (FSB, 2026)](https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_zavrsni.docx) | word/styles.xml, stil TEKST |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Predložak za pisanje završnog rada (FSB, 2026)](https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_zavrsni.docx) | word/styles.xml, stil TEKST |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 

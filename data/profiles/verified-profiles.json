@@ -6861,8 +6861,8 @@
     ],
     "status": "partial",
     "profileLabel": "Fakultet strojarstva i brodogradnje, diplomski rad",
-    "verifiedAt": "2026-07-02",
-    "documentDate": "2020-07-15",
+    "verifiedAt": "2026-12-24",
+    "documentDate": "2026-05-22",
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-02",
@@ -6915,19 +6915,12 @@
     },
     "rules": {
       "font": [
-        "Times New Roman",
-        "Arial"
+        "Times New Roman"
       ],
       "size": [
         12
       ],
       "spacing": 1.5,
-      "margins": {
-        "top": 2,
-        "right": 2,
-        "bottom": 2,
-        "left": 2.5
-      },
       "checkJustify": true,
       "recommendedCitation": "custom",
       "requiredSections": [
@@ -7002,37 +6995,45 @@
           ]
         }
       ],
-      "pageMin": 50
+      "pageMin": 50,
+      "justify": true
     },
     "facts": [
-      "Font Times New Roman ili Arial veličine 12, prored 1,5 i poravnanje justified navedeni su kao specifikacija oblikovanja (advisory).",
-      "Katedra za preradu polimera navodi lijevu marginu od 2,5 cm, a ostale od 2 cm. Za svoj studij provjerite margine svake sekcije u predlošku FSB-a.",
-      "Numeracija stranica je izrijekom neobavezna ('Stranice se mogu obrojčavati prema želji').",
-      "Obavezne cjeline: sažetak, ključne riječi, uvod, zaključak, popis literature (imperativno u izvoru, ali izvor je autorski od jedne Katedre pa ostaje advisory).",
-      "Citiranje je numericko u uglatim zagradama [1] (IEEE-slicno, advisory)."
+      "FSB traži pisanje rada u službenom predlošku fakulteta.",
+      "Osnovni tekst u predlošku: Times New Roman 12, prored 1,5, obostrano poravnanje.",
+      "Margine u predlošku: tekst rada 2,5 cm, dvije početne stranice 3 cm. Lekta ih ne boduje jer predložak ima više različitih sekcija.",
+      "Stranice prije teksta u predlošku imaju rimske brojeve, a tekst arapske od 1. To je savjet i ne utječe na ocjenu.",
+      "Literatura se navodi po redu pojavljivanja u radu.",
+      "Diplomski rad mora imati najmanje 50 stranica."
     ],
-    "note": "Iz Uputa za pisanje seminarskog, završnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020). Dokument je autorski od jedne Katedre, ne faculty-wide pravilnik, pa je authority general i NIJEDNO pravilo se ne boduje (sve advisory). Faculty-wide Pravilnik (2018) je skeniran (OCR) i nema tehničkih pravila oblikovanja. Doktorski nije pokriven nijednim dohvacenim izvorom.",
+    "note": "Oblikovanje je iz obveznog predloška FSB-a, a obvezni dijelovi i navođenje literature iz fakultetskih Uputa za izradu rada. Upute pojedine katedre više se ne koriste za oblikovanje.",
     "sources": [
       {
-        "title": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, 2020)",
-        "url": "https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc"
+        "title": "Predložak za pisanje diplomskog rada (FSB, 2026)",
+        "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_za_diplomski.docx"
+      },
+      {
+        "title": "Upute za izradu diplomskog rada (FSB)",
+        "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Upute_za_izradu_diplomskog_rada.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Pravilnik o zavrsnim i diplomskim radovima te zavrsnim i diplomskim ispitima (FSB, 2018)",
-      "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)"
+      "Upute za izradu diplomskog rada (FSB)",
+      "Predložak za pisanje diplomskog rada (FSB, 2026)"
     ],
     "ruleAuthority": "official-program-guidelines",
-    "normativeScope": [],
+    "normativeScope": [
+      "Font",
+      "Veličina slova",
+      "Prored",
+      "Obostrano poravnanje",
+      "Obvezni dijelovi rada"
+    ],
     "advisoryScope": [
-      "font",
-      "veličina slova",
-      "prored",
-      "margine",
-      "poravnanje (justify)",
-      "numeracija stranica",
-      "stil citiranja",
-      "obvezne cjeline rada"
+      "Margine",
+      "Brojevi stranica",
+      "Stil citiranja",
+      "Opseg"
     ]
   },
   {
@@ -7046,8 +7047,8 @@
     ],
     "status": "partial",
     "profileLabel": "Fakultet strojarstva i brodogradnje, završni rad",
-    "verifiedAt": "2026-07-02",
-    "documentDate": "2020-07-15",
+    "verifiedAt": "2026-12-24",
+    "documentDate": "2026-05-22",
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-02",
@@ -7099,19 +7100,12 @@
     },
     "rules": {
       "font": [
-        "Times New Roman",
-        "Arial"
+        "Times New Roman"
       ],
       "size": [
         12
       ],
       "spacing": 1.5,
-      "margins": {
-        "top": 2,
-        "right": 2,
-        "bottom": 2,
-        "left": 2.5
-      },
       "checkJustify": true,
       "recommendedCitation": "custom",
       "requiredSections": [
@@ -7185,37 +7179,43 @@
             "literatura"
           ]
         }
-      ]
+      ],
+      "justify": true
     },
     "facts": [
-      "Font Times New Roman ili Arial veličine 12, prored 1,5 i poravnanje justified navedeni su kao specifikacija oblikovanja (advisory).",
-      "Katedra za preradu polimera navodi lijevu marginu od 2,5 cm, a ostale od 2 cm. Za svoj studij provjerite margine svake sekcije u predlošku FSB-a.",
-      "Numeracija stranica je izrijekom neobavezna ('Stranice se mogu obrojčavati prema želji').",
-      "Iste Upute izrijekom vrijede i za završni (i seminarski) rad.",
-      "Citiranje je numericko u uglatim zagradama [1] (IEEE-slicno, advisory)."
+      "FSB traži pisanje rada u službenom predlošku fakulteta.",
+      "Osnovni tekst u predlošku: Times New Roman 12, prored 1,5, obostrano poravnanje.",
+      "Margine u predlošku: tekst rada 2,5 cm, dvije početne stranice 3 cm. Lekta ih ne boduje jer predložak ima više različitih sekcija.",
+      "Stranice prije teksta u predlošku imaju rimske brojeve, a tekst arapske od 1. To je savjet i ne utječe na ocjenu.",
+      "Literatura se navodi po redu pojavljivanja u radu."
     ],
-    "note": "Iste Upute (FSB, Katedra za preradu polimera, 2020) izrijekom vrijede za seminarski, završni i diplomski rad. Dokument je autorski od jedne Katedre, ne faculty-wide pravilnik, pa je authority general i sve ostaje advisory (0 scored).",
+    "note": "Oblikovanje je iz obveznog predloška FSB-a, a obvezni dijelovi i navođenje literature iz fakultetskih Uputa za izradu rada. Upute pojedine katedre više se ne koriste za oblikovanje.",
     "sources": [
       {
-        "title": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, 2020)",
-        "url": "https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc"
+        "title": "Predložak za pisanje završnog rada (FSB, 2026)",
+        "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_zavrsni.docx"
+      },
+      {
+        "title": "Upute za izradu završnog rada (FSB)",
+        "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Upute_za_izradu_zavrsnog_rada.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Pravilnik o zavrsnim i diplomskim radovima te zavrsnim i diplomskim ispitima (FSB, 2018)",
-      "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)"
+      "Upute za izradu završnog rada (FSB)",
+      "Predložak za pisanje završnog rada (FSB, 2026)"
     ],
     "ruleAuthority": "official-program-guidelines",
-    "normativeScope": [],
+    "normativeScope": [
+      "Font",
+      "Veličina slova",
+      "Prored",
+      "Obostrano poravnanje",
+      "Obvezni dijelovi rada"
+    ],
     "advisoryScope": [
-      "font",
-      "veličina slova",
-      "prored",
-      "margine",
-      "poravnanje (justify)",
-      "numeracija stranica",
-      "stil citiranja",
-      "obvezne cjeline rada"
+      "Margine",
+      "Brojevi stranica",
+      "Stil citiranja"
     ]
   },
   {

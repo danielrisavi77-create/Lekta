@@ -1918,6 +1918,12 @@
       "offeredOptionCount": 4
     },
     {
+      "profileId": "fsb-diplomski",
+      "unitId": "fsb",
+      "facultyLabel": "Fakultet strojarstva i brodogradnje",
+      "offeredOptionCount": 4
+    },
+    {
       "profileId": "fsb-doktorski",
       "unitId": "fsb",
       "facultyLabel": "Fakultet strojarstva i brodogradnje",
@@ -1925,6 +1931,12 @@
     },
     {
       "profileId": "fsb-polimeri-seminarski",
+      "unitId": "fsb",
+      "facultyLabel": "Fakultet strojarstva i brodogradnje",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "fsb-zavrsni",
       "unitId": "fsb",
       "facultyLabel": "Fakultet strojarstva i brodogradnje",
       "offeredOptionCount": 4
@@ -2380,19 +2392,7 @@
       "offeredOptionCount": 3
     },
     {
-      "profileId": "fsb-diplomski",
-      "unitId": "fsb",
-      "facultyLabel": "Fakultet strojarstva i brodogradnje",
-      "offeredOptionCount": 3
-    },
-    {
       "profileId": "fsb-specijalisticki",
-      "unitId": "fsb",
-      "facultyLabel": "Fakultet strojarstva i brodogradnje",
-      "offeredOptionCount": 3
-    },
-    {
-      "profileId": "fsb-zavrsni",
       "unitId": "fsb",
       "facultyLabel": "Fakultet strojarstva i brodogradnje",
       "offeredOptionCount": 3

@@ -13043,20 +13043,14 @@
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman",
-          "Arial"
+          "Times New Roman"
         ],
         "size": [
           12
         ],
         "spacing": 1.5,
-        "margins": {
-          "top": 2,
-          "right": 2,
-          "bottom": 2,
-          "left": 2.5
-        },
         "requireA4": false,
+        "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
         "requiredSections": [
@@ -13150,20 +13144,14 @@
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman",
-          "Arial"
+          "Times New Roman"
         ],
         "size": [
           12
         ],
         "spacing": 1.5,
-        "margins": {
-          "top": 2,
-          "right": 2,
-          "bottom": 2,
-          "left": 2.5
-        },
         "requireA4": false,
+        "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
         "requiredSections": [
@@ -34394,7 +34382,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-24T17:27:37.625Z",
-  "generatedFromCommit": "9d0d3f54d01783fc46965844d47888988f9af810",
+  "generatedAt": "2026-12-24T18:49:22.063Z",
+  "generatedFromCommit": "2dd1465def06c80a54dfaf6d228a8853abe10f4f",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

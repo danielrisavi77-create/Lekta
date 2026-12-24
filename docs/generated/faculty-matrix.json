@@ -13709,12 +13709,13 @@
         "fsb-polimeri-seminarski",
         "fsb-specijalisticki"
       ],
-      "offeredOptionCount": 22,
-      "mappedOptionCount": 22,
+      "offeredOptionCount": 24,
+      "mappedOptionCount": 24,
       "ruleIds": [
-        "fsb-diplomski--font",
-        "fsb-diplomski--font-size",
-        "fsb-diplomski--line-spacing",
+        "fsb-diplomski--font-predlozak-2026",
+        "fsb-diplomski--font-size-predlozak-2026",
+        "fsb-diplomski--justify-predlozak-2026",
+        "fsb-diplomski--line-spacing-predlozak-2026",
         "fsb-doktorski--font-size",
         "fsb-doktorski--line-spacing",
         "fsb-doktorski--margins",
@@ -13731,9 +13732,10 @@
         "fsb-specijalisticki--font-size",
         "fsb-specijalisticki--line-spacing",
         "fsb-specijalisticki--paper-size",
-        "fsb-zavrsni--font",
-        "fsb-zavrsni--font-size",
-        "fsb-zavrsni--line-spacing"
+        "fsb-zavrsni--font-predlozak-2026",
+        "fsb-zavrsni--font-size-predlozak-2026",
+        "fsb-zavrsni--justify-predlozak-2026",
+        "fsb-zavrsni--line-spacing-predlozak-2026"
       ],
       "fixerIds": [
         "alignment-fixer",
@@ -13767,10 +13769,10 @@
         "uncoveredCount": 144,
         "resolvedCount": 24,
         "byReason": {
-          "profil-ne-propisuje-os": 95,
+          "profil-ne-propisuje-os": 93,
           "univerzalna-higijena-bez-dokaza": 24,
           "closed-loop-nije-rijesio": 0,
-          "nema-dokaza": 1,
+          "nema-dokaza": 3,
           "ceka-ljudski-odabir": 12,
           "trazi-ulaz-izvan-dokumenta": 12
         }
@@ -13788,14 +13790,16 @@
             "graduate"
           ],
           "profileStatus": "partial",
-          "offeredOptionCount": 3,
-          "mappedOptionCount": 3,
+          "offeredOptionCount": 4,
+          "mappedOptionCount": 4,
           "ruleIds": [
-            "fsb-diplomski--font",
-            "fsb-diplomski--font-size",
-            "fsb-diplomski--line-spacing"
+            "fsb-diplomski--font-predlozak-2026",
+            "fsb-diplomski--font-size-predlozak-2026",
+            "fsb-diplomski--justify-predlozak-2026",
+            "fsb-diplomski--line-spacing-predlozak-2026"
           ],
           "fixerIds": [
+            "alignment-fixer",
             "font-fixer",
             "line-spacing-fixer"
           ],
@@ -13815,10 +13819,10 @@
             "uncoveredCount": 25,
             "resolvedCount": 3,
             "byReason": {
-              "profil-ne-propisuje-os": 17,
+              "profil-ne-propisuje-os": 16,
               "univerzalna-higijena-bez-dokaza": 4,
               "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 0,
+              "nema-dokaza": 1,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -13837,14 +13841,16 @@
             "final"
           ],
           "profileStatus": "partial",
-          "offeredOptionCount": 3,
-          "mappedOptionCount": 3,
+          "offeredOptionCount": 4,
+          "mappedOptionCount": 4,
           "ruleIds": [
-            "fsb-zavrsni--font",
-            "fsb-zavrsni--font-size",
-            "fsb-zavrsni--line-spacing"
+            "fsb-zavrsni--font-predlozak-2026",
+            "fsb-zavrsni--font-size-predlozak-2026",
+            "fsb-zavrsni--justify-predlozak-2026",
+            "fsb-zavrsni--line-spacing-predlozak-2026"
           ],
           "fixerIds": [
+            "alignment-fixer",
             "font-fixer",
             "line-spacing-fixer"
           ],
@@ -13864,10 +13870,10 @@
             "uncoveredCount": 25,
             "resolvedCount": 3,
             "byReason": {
-              "profil-ne-propisuje-os": 17,
+              "profil-ne-propisuje-os": 16,
               "univerzalna-higijena-bez-dokaza": 4,
               "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 0,
+              "nema-dokaza": 1,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -35902,8 +35908,8 @@
   "summary": {
     "facultyCount": 137,
     "profileCount": 500,
-    "offeredOptionCount": 2077,
-    "mappedOptionCount": 2077,
+    "offeredOptionCount": 2079,
+    "mappedOptionCount": 2079,
     "realDocxSampleCount": 7,
     "facultiesWithRealDocx": 5,
     "facultiesWithoutRealDocx": 132,
@@ -35926,10 +35932,10 @@
     "uncoveredCount": 11700,
     "resolvedCount": 2281,
     "byReason": {
-      "profil-ne-propisuje-os": 7462,
+      "profil-ne-propisuje-os": 7460,
       "univerzalna-higijena-bez-dokaza": 2002,
       "closed-loop-nije-rijesio": 0,
-      "nema-dokaza": 236,
+      "nema-dokaza": 238,
       "ceka-ljudski-odabir": 1000,
       "trazi-ulaz-izvan-dokumenta": 1000
     }
