@@ -118,7 +118,8 @@ test('axe: cijeli tok od uploada do nalaza nema kriticnih ni ozbiljnih krsenja',
   await expect(page.locator('#resultView')).toBeVisible({ timeout: 120_000 });
   nalazi.push(...(await skeniraj(page, 'rezultat')));
 
-  await page.locator('#resultCockpit [data-cockpit-action="open-findings"]').click();
+  await page.locator('#resultCockpit [data-cockpit-advanced]').click();
+  await page.locator('#tabbtn-issues').click();
   nalazi.push(...(await skeniraj(page, 'nalazi otvoreni')));
 
   // Modal pregleda dokumenta: otvara ga skok s kartice nalaza, ako ga ta kartica nudi.

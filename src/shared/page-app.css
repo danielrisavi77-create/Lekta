@@ -630,7 +630,7 @@ body.is-scrolling .section *{box-shadow:none!important}
 .btn-secondary{background:transparent;border:1.5px solid var(--line-strong);color:var(--text);border-radius:var(--radius-btn)}
 .btn-secondary:hover{border-color:var(--text);background:transparent;color:var(--text)}
 /* Skrol na dio analize (klik "Analiziraj") i na rezultat ne smije zavuci ispod sticky topbara. */
-#progressView,#resultView{scroll-margin-top:84px}
+#progressView,#resultView,#repairView,.cockpit-priority--stol{scroll-margin-top:84px}
 /* Vodjeni rezultat: guide blok (najvaznije za popraviti + primarni CTA) + sklopivi detalji. */
 .result-guide{margin:20px 0 6px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:color-mix(in srgb,var(--paper,#fff) 97%,#000)}
 .guide-h{margin:0 0 12px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}

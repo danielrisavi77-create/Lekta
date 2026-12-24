@@ -243,3 +243,34 @@ describe('stvaran oblik zapisa iz profila (ne izmisljen testni)', () => {
     expect(chip.getAttribute('title')).toBe(dugo);
   });
 });
+
+describe('ledger: stavka bez prekrsaja to i kaze', () => {
+  it('oznaku nosi samo violated === false; undefined i preporuka ne', () => {
+    const items = [
+      safe('Font', { violated: false }),
+      safe('Sadrzaj', { violated: true }),
+      safe('Nepoznato'),
+      safe('Savjet', { violated: false, recommended: true }),
+      advanced('Naslovi', { violated: false }),
+    ];
+    const ledger = openLedger(items);
+    const oznake = Object.fromEntries([...ledger.querySelectorAll('.lekta-repair-ledger-row')].map((row) => [
+      row.querySelector('.lekta-repair-ledger-fill-label')!.textContent,
+      row.querySelector('.lekta-repair-ledger-badge')?.textContent ?? null,
+    ]));
+    expect(oznake).toEqual({
+      Font: 'Trenutno nije prekršeno',
+      Sadrzaj: null,
+      Nepoznato: null,
+      Savjet: 'Preporučeno',
+      Naslovi: 'Trenutno nije prekršeno',
+    });
+  });
+
+  it('oznaka ne dira odabir, brojac ni doseg klizaca', () => {
+    const ledger = openLedger([safe('Font', { violated: false }), safe('Sadrzaj', { violated: true })]);
+    expect(ledger.querySelectorAll('[role="checkbox"][aria-checked="true"]')).toHaveLength(2);
+    expect(ledger.querySelector('.lekta-repair-ledger-total small')?.textContent).toBe('Odabrano: 2 od 2 popravka');
+    expect(ledger.querySelector<HTMLInputElement>('.lekta-repair-ledger-range')?.max).toBe('2');
+  });
+});

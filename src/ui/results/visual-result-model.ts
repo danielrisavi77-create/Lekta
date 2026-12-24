@@ -1,3 +1,4 @@
+import { rjesavaSeSam } from './repair-kind';
 import { availableSections, hasRepairTarget, type SectionOfferItem } from './repair-offer';
 import { identifyFindings } from '../../integration/finding-identity';
 import type { RuleEntry } from '../../profiles/profile-schema';
@@ -14,6 +15,7 @@ import { resultReadiness, type ReadinessAuthority, type ResultReadiness } from '
 import { profileClaimFor, type ProfileClaim } from '../profile-claim';
 import { imaSluzbenaPravila, natpisBezOcjene, objasnjenjeBezOcjene } from '../official-score';
 import { documentIssuesOf } from '../readiness-scope';
+import { classifyFixabilityById } from '../../analysis/check-fixer-map';
 import type { InspectionAnalyzer, InspectionCoverage, InspectionStructureKind } from '../../analysis/inspection-coverage';
 
 export type VisualAuthorityKind = 'verified' | 'limited' | 'generic';
@@ -30,6 +32,8 @@ export interface VisualReadinessSignals {
   warnings: number;
   manualReviews: number;
   automaticFixes: number;
+  /** Zahvat rjesava i nalaz koji strop ocjene racuna kao rucni, pa se strop tada ne ispisuje. */
+  ceilingIncomplete?: boolean;
   informationalChecks: number;
   totalChecks: number;
   /** Zanemareni nalazi dokumenta; izostavljeno kad ih nema. Nisu dio brojeva iznad. */
@@ -342,14 +346,28 @@ function nonNegativeCount(value: unknown): number {
   return typeof value === 'number' && Number.isFinite(value) && value >= 0 ? Math.floor(value) : 0;
 }
 
-function readinessSignals(result: VisualResultInput, readiness: ResultReadiness, ignoredAuto: number): VisualReadinessSignals {
+/**
+ * Koliko OTVORENIH nalaza popravak rjesava sam. S ponudom se broji nad istim stavkama i istim
+ * pravilom kao na stolu (`repair-kind`), jer trijaza ne zna sto je doista ponudjeno (sadrzaj sa
+ * sidrom ona drzi rucnim). Bez ponude ostaje brojac trijaze umanjen za zanemarene.
+ */
+function automaticFindings(result: VisualResultInput, findings: readonly FindingViewModel[], items: readonly VisualRepairSignal[] | undefined): Pick<VisualReadinessSignals, 'automaticFixes' | 'ceilingIncomplete'> {
+  if (!items) {
+    const ignored = findings.filter((f) => f.status === 'ignored' && f.fixability === 'auto').length;
+    return { automaticFixes: Math.max(0, nonNegativeCount(result.details?.triage?.counts?.auto) - ignored) };
+  }
+  const sami = findings.filter((f) => f.status !== 'ignored' && rjesavaSeSam(f, items));
+  const rucniZaStrop = sami.some((f) => f.checkId && classifyFixabilityById(f.checkId).fixability === 'manual');
+  return { automaticFixes: sami.length, ...(rucniZaStrop ? { ceilingIncomplete: true } : {}) };
+}
+
+function readinessSignals(result: VisualResultInput, readiness: ResultReadiness, automatic: ReturnType<typeof automaticFindings>): VisualReadinessSignals {
   const checks = Array.isArray(result.checks) ? result.checks : [];
   return {
     blockers: readiness.blockers,
     warnings: readiness.improvements,
     manualReviews: readiness.manualReviews,
-    // Zanemaren nalaz nije otvoren, pa ne ulazi ni u "od toga N mogu popraviti automatski".
-    automaticFixes: Math.max(0, nonNegativeCount(result.details?.triage?.counts?.auto) - ignoredAuto),
+    ...automatic,
     informationalChecks: checks.filter((check) => check.max === 0).length,
     totalChecks: checks.length,
     ...(readiness.ignored ? { ignored: readiness.ignored, ignoredBlockers: readiness.ignoredBlockers ?? 0 } : {}),
@@ -426,7 +444,7 @@ export function buildVisualResultModel(result: VisualResultInput, options: Visua
   const readiness = resultReadiness(documentIssues, readinessAuthority);
   const authority = authorityKind(readinessAuthority);
   const score = scoreModel(result, authority);
-  const signals = readinessSignals(result, readiness, documentFindings.filter((f) => f.status === 'ignored' && f.fixability === 'auto').length);
+  const signals = readinessSignals(result, readiness, automaticFindings(result, documentFindings, options.repairItems ? repairItems : undefined));
   const header = headerModel(result, authority);
   // Bodovi po kategorijama su ista ocjena u dijelovima, pa bez sluzbenih pravila ne izlaze ni oni.
   const categories = score.kind === 'unscored' && score.noOfficialRules ? [] : categoryModels(result.categories);

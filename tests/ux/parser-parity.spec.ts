@@ -76,7 +76,7 @@ async function analiziraj(page: Page, bezWorkera: boolean): Promise<Ishod> {
   await expect(page.locator('#resultView')).toBeVisible({ timeout: 120_000 });
 
   // Nalazi zive iza sklopljenog bloka "Napredna provjera"; otvara se onako kako to radi korisnik.
-  await page.locator('#resultCockpit [data-cockpit-action="open-findings"]').click();
+  await page.locator('#resultCockpit [data-cockpit-advanced]').click();
 
   return page.evaluate(() => {
     const g = globalThis as unknown as Record<string, unknown>;
