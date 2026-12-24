@@ -2,11 +2,11 @@
  * Provjere cjeline rada (L10): jezgra (src/core) usporeduje ono sto rad sam navodi s njegovom gradom, a ovdje
  * se nalaz pretvara u zapis koji student vidi. Informativno: 0 bodova, bez utjecaja na ocjenu i popravak.
  *
- * Iskljucivanje: `settings.announcementCheck === false` i `settings.unreferencedCheck === false`. U samoj
- * jezgri isto rade `CoreRules.announcements` i `CoreRules.unreferencedElements`.
+ * Iskljucivanje: `settings.announcementCheck`, `settings.unreferencedCheck` i `settings.elementNumberingCheck` na `false`. U samoj
+ * jezgri isto rade `CoreRules.announcements`, `CoreRules.unreferencedElements` i `CoreRules.elementNumbering`.
  */
 import { checkAnnouncements, checkElements, coreDocFromParagraphs, type CoreDoc, type CoreFinding } from '../core/index.ts';
-import { KIND_ELEMENT_BEZ_REFERENCE, type SubmissionFinding } from '../audits/submission-lint';
+import { KIND_ELEMENT_BEZ_REFERENCE, KIND_ELEMENT_NUMERIRANJE, type SubmissionFinding } from '../audits/submission-lint';
 import { atParagraphs, issue, makeCheck, type Check } from '../scoring/checks';
 
 type AnalyzedParagraph = { index: number; text: string; headingLevel?: number | null; numbered?: boolean; cell?: unknown };
@@ -38,17 +38,26 @@ export function announcementChecks(doc: CoreDoc, settings: { announcementCheck?:
 
 const LABELS: Readonly<Record<string, string>> = { table: 'Tablica', figure: 'Slika', chart: 'Grafikon' };
 
-/**
- * Nalazi "slika ili tablica se ne spominje u tekstu" dolaze iz jezgre umjesto iz submissionLinta, na istom mjestu
- * u rezultatu. Linter ne cita kratice, raspone, brojeve po poglavljima ni popis tablica, pa je i lazno javljao i propustao.
- */
-export function withElementMentions(findings: readonly SubmissionFinding[], doc: CoreDoc, footnotes: readonly { text?: string }[], settings: { unreferencedCheck?: boolean } | null | undefined): SubmissionFinding[] {
-  const rest = findings.filter((f) => f.kind !== KIND_ELEMENT_BEZ_REFERENCE);
-  if (settings?.unreferencedCheck === false) return rest;
-  const own = checkElements(doc, { elsewhere: footnotes.map((f) => String(f.text ?? '')) }).filter((f) => f.id === 'caption-unreferenced');
-  const mine = own.map((f): SubmissionFinding => {
+const PLURALS: Readonly<Record<string, string>> = { table: 'tablica', figure: 'slika', chart: 'grafikona' };
+type ElementSettings = { unreferencedCheck?: boolean; elementNumberingCheck?: boolean } | null | undefined;
+
+/** Jedan nalaz po vrsti elementa, na prvom natpisu koji odstupa. */
+function numberingFindings(core: readonly CoreFinding[]): SubmissionFinding[] {
+  return Object.keys(LABELS).flatMap((kind) => {
+    const own = core.filter((f) => f.values.kind === kind && (f.id === 'caption-number' || f.id === 'caption-duplicate'));
+    if (!own.length) return [];
+    const first = own.reduce((a, b) => ((b.block ?? 0) < (a.block ?? 0) ? b : a));
+    const parts = [...new Set(own.map((f) => (f.id === 'caption-number' ? `ispred broja ${f.values.number} nedostaje ${f.values.expected}` : `broj ${f.values.number} upotrijebljen je više puta`)))];
+    return [{ paragraphIndex: first.block ?? 0, kind: KIND_ELEMENT_NUMERIRANJE, severity: 'info', excerpt: `${LABELS[kind]} ${first.values.number}`, message: `Numeriranje ${PLURALS[kind]}: ${parts.join('; ')}. Provjerite brojeve u natpisima.` }];
+  });
+}
+
+/** Nalazi o natpisima slika i tablica (numeriranje i spomen u tekstu) iz jezgre, medu ostalim nalazima submissionLinta. */
+export function withElementMentions(findings: readonly SubmissionFinding[], doc: CoreDoc, footnotes: readonly { text?: string }[], settings: ElementSettings): SubmissionFinding[] {
+  const core = checkElements(doc, { elsewhere: footnotes.map((f) => String(f.text ?? '')), unreferenced: settings?.unreferencedCheck, numbering: settings?.elementNumberingCheck });
+  const silent = core.filter((f) => f.id === 'caption-unreferenced').map((f): SubmissionFinding => {
     const name = `${LABELS[String(f.values.kind)]} ${f.values.number}`;
     return { paragraphIndex: f.block ?? 0, kind: KIND_ELEMENT_BEZ_REFERENCE, severity: 'info', excerpt: name, message: `${name}: u tekstu nije pronađen spomen. Provjerite upućuje li tekst na taj prikaz.` };
   });
-  return [...rest, ...mine].sort((a, b) => a.paragraphIndex - b.paragraphIndex);
+  return [...findings, ...numberingFindings(core), ...silent].sort((a, b) => a.paragraphIndex - b.paragraphIndex);
 }

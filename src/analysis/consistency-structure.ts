@@ -1,4 +1,5 @@
 import { editableNodes, extractBodyParagraphs, paragraphFingerprint, xmlDecode } from './typography-structure.ts';
+import { broj, oblik } from '../scoring/broj.ts';
 
 export type ConsistencyZone =
   | 'terminology'
@@ -276,5 +277,5 @@ export function analyzeConsistencyStructure(input: ConsistencyAnalysisInput): Co
   const low = groups.filter((group) => group.confidence === 'low').length;
   const variants = groups.reduce((total, group) => total + group.variants.length, 0);
   const occurrences = groups.reduce((total, group) => total + group.variants.reduce((sum, variant) => sum + variant.count, 0), 0);
-  return { version: 1, groups, metadataMismatches, skipped: body.skipped, summary: { groups: groups.length, variants, occurrences, high, medium, low, byZone, text: `${groups.length} grupa nedosljednosti, ${high} sigurnih, ${medium + low} traži potvrdu` } };
+  return { version: 1, groups, metadataMismatches, skipped: body.skipped, summary: { groups: groups.length, variants, occurrences, high, medium, low, byZone, text: `${broj(groups.length, ['grupa', 'grupe', 'grupa'])} nedosljednosti, ${broj(high, ['sigurna', 'sigurne', 'sigurnih'])}, ${medium + low} ${oblik(medium + low, ['traži', 'traže', 'traži'])} potvrdu` } };
 }

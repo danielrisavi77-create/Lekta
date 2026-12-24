@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "audited": 3356,
-  "unreadable": 42,
+  "audited": 3346,
+  "unreadable": 60,
   "findings": [
     {
       "profileId": "adu-snimanje-diplomski",

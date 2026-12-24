@@ -9700,18 +9700,19 @@
    "workTypes": [
     "graduate"
    ],
-   "verifiedAt": "2026-07-02",
+   "verifiedAt": "2026-12-24",
    "citation": "custom",
    "pageMin": 50,
    "font": "Times New Roman",
    "size": 12,
    "spacing": 1.5,
    "margins": {
-    "top": 2,
-    "right": 2,
-    "bottom": 2,
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
     "left": 2.5
    },
+   "justify": true,
    "sections": [
     "tekst zadatka",
     "sadrzaj",
@@ -9725,16 +9726,21 @@
     "literatura"
    ],
    "facts": [
-    "Font Times New Roman ili Arial veličine 12, prored 1,5 i poravnanje justified navedeni su kao specifikacija oblikovanja (advisory).",
-    "Katedra za preradu polimera navodi lijevu marginu od 2,5 cm, a ostale od 2 cm. Za svoj studij provjerite margine svake sekcije u predlošku FSB-a.",
-    "Numeracija stranica je izrijekom neobavezna ('Stranice se mogu obrojčavati prema želji').",
-    "Obavezne cjeline: sažetak, ključne riječi, uvod, zaključak, popis literature (imperativno u izvoru, ali izvor je autorski od jedne Katedre pa ostaje advisory).",
-    "Citiranje je numericko u uglatim zagradama [1] (IEEE-slicno, advisory)."
+    "FSB traži pisanje rada u službenom predlošku fakulteta.",
+    "Osnovni tekst u predlošku: Times New Roman 12, prored 1,5, obostrano poravnanje.",
+    "Margine u predlošku: tekst rada 2,5 cm, dvije početne stranice 3 cm. Lekta ih ne boduje jer predložak ima više različitih sekcija.",
+    "Stranice prije teksta u predlošku imaju rimske brojeve, a tekst arapske od 1. To je savjet i ne utječe na ocjenu.",
+    "Literatura se navodi po redu pojavljivanja u radu.",
+    "Diplomski rad mora imati najmanje 50 stranica."
    ],
    "sources": [
     {
-     "t": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, 2020)",
-     "u": "https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc"
+     "t": "Predložak za pisanje diplomskog rada (FSB, 2026)",
+     "u": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_za_diplomski.docx"
+    },
+    {
+     "t": "Upute za izradu diplomskog rada (FSB)",
+     "u": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Upute_za_izradu_diplomskog_rada.pdf"
     }
    ],
    "draft": {
@@ -9912,17 +9918,18 @@
    "workTypes": [
     "final"
    ],
-   "verifiedAt": "2026-07-02",
+   "verifiedAt": "2026-12-24",
    "citation": "custom",
    "font": "Times New Roman",
    "size": 12,
    "spacing": 1.5,
    "margins": {
-    "top": 2,
-    "right": 2,
-    "bottom": 2,
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
     "left": 2.5
    },
+   "justify": true,
    "sections": [
     "tekst zadatka",
     "sadrzaj",
@@ -9936,16 +9943,20 @@
     "literatura"
    ],
    "facts": [
-    "Font Times New Roman ili Arial veličine 12, prored 1,5 i poravnanje justified navedeni su kao specifikacija oblikovanja (advisory).",
-    "Katedra za preradu polimera navodi lijevu marginu od 2,5 cm, a ostale od 2 cm. Za svoj studij provjerite margine svake sekcije u predlošku FSB-a.",
-    "Numeracija stranica je izrijekom neobavezna ('Stranice se mogu obrojčavati prema želji').",
-    "Iste Upute izrijekom vrijede i za završni (i seminarski) rad.",
-    "Citiranje je numericko u uglatim zagradama [1] (IEEE-slicno, advisory)."
+    "FSB traži pisanje rada u službenom predlošku fakulteta.",
+    "Osnovni tekst u predlošku: Times New Roman 12, prored 1,5, obostrano poravnanje.",
+    "Margine u predlošku: tekst rada 2,5 cm, dvije početne stranice 3 cm. Lekta ih ne boduje jer predložak ima više različitih sekcija.",
+    "Stranice prije teksta u predlošku imaju rimske brojeve, a tekst arapske od 1. To je savjet i ne utječe na ocjenu.",
+    "Literatura se navodi po redu pojavljivanja u radu."
    ],
    "sources": [
     {
-     "t": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, 2020)",
-     "u": "https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc"
+     "t": "Predložak za pisanje završnog rada (FSB, 2026)",
+     "u": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_zavrsni.docx"
+    },
+    {
+     "t": "Upute za izradu završnog rada (FSB)",
+     "u": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Upute_za_izradu_zavrsnog_rada.pdf"
     }
    ],
    "draft": {
@@ -22854,15 +22865,16 @@
   {
    "id": "zvu-specijalisticki",
    "unitId": "zvu",
-   "label": "ZVU, specijalistički diplomski rad",
+   "label": "ZVU, diplomski rad (stručni diplomski studij)",
    "status": "partial",
    "workTypes": [
     "graduate"
    ],
-   "verifiedAt": "2026-07-02",
+   "verifiedAt": "2026-12-24",
    "pageMin": 25,
    "pageMax": 50,
    "minReferences": 15,
+   "font": "Times New Roman",
    "size": 12,
    "spacing": 1.5,
    "margins": {
@@ -22871,6 +22883,7 @@
     "bottom": 2.5,
     "left": 2.5
    },
+   "justify": true,
    "sections": [
     "Vanjska naslovna stranica",
     "Unutarnja naslovna stranica",
@@ -22897,10 +22910,16 @@
      "figure": "below"
     }
    },
+   "facts": [
+    "Font Arial, Times New Roman ili Calibri veličine 12, prored 1,5 i margine 2,5 cm sa svih strana (čl. 4.).",
+    "Opseg je u pravilu od 25 do 50 stranica, od sažetka do zaključka (čl. 4.). To je savjet i ne utječe na ocjenu.",
+    "Prilog 1 preporučuje obostrano poravnanje te broj stranice u donjem desnom kutu, s numeriranjem od uvoda. To su savjeti i ne utječu na ocjenu.",
+    "Članak 12. traži 3 do 5 ključnih riječi, a Prilog 1 najviše 5. Najsigurnije je navesti 3 do 5."
+   ],
    "sources": [
     {
-     "t": "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)",
-     "u": "https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf"
+     "t": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+     "u": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
     }
    ]
   },
@@ -22912,10 +22931,11 @@
    "workTypes": [
     "final"
    ],
-   "verifiedAt": "2026-07-02",
+   "verifiedAt": "2026-12-24",
    "pageMin": 25,
    "pageMax": 50,
    "minReferences": 15,
+   "font": "Times New Roman",
    "size": 12,
    "spacing": 1.5,
    "margins": {
@@ -22924,6 +22944,7 @@
     "bottom": 2.5,
     "left": 2.5
    },
+   "justify": true,
    "sections": [
     "Vanjska naslovna stranica",
     "Unutarnja naslovna stranica",
@@ -22950,10 +22971,16 @@
      "figure": "below"
     }
    },
+   "facts": [
+    "Font Arial, Times New Roman ili Calibri veličine 12, prored 1,5 i margine 2,5 cm sa svih strana (čl. 4.).",
+    "Opseg je u pravilu od 25 do 50 stranica, od sažetka do zaključka (čl. 4.). To je savjet i ne utječe na ocjenu.",
+    "Prilog 1 preporučuje obostrano poravnanje te broj stranice u donjem desnom kutu, s numeriranjem od uvoda. To su savjeti i ne utječu na ocjenu.",
+    "Članak 12. traži 3 do 5 ključnih riječi, a Prilog 1 najviše 5. Najsigurnije je navesti 3 do 5."
+   ],
    "sources": [
     {
-     "t": "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)",
-     "u": "https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf"
+     "t": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+     "u": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
     }
    ]
   }

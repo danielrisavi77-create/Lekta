@@ -22078,65 +22078,76 @@
     ],
     "items": [
       {
-        "ruleId": "fsb-diplomski--font-size",
+        "ruleId": "fsb-diplomski--font-predlozak-2026",
         "fixerId": "font-fixer",
-        "label": "Velicina slova · Katedra za preradu polimera",
+        "label": "Vrsta slova",
+        "scope": "profil",
+        "target": "Times New Roman",
+        "params": {
+          "fontName": "Times New Roman"
+        },
+        "source": {
+          "id": "fsb-predlozak-diplomski-2026",
+          "title": "Predložak za pisanje diplomskog rada (FSB, 2026)",
+          "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_za_diplomski.docx"
+        },
+        "sourcePage": "word/styles.xml, docDefaults i stil TEKST",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
+      },
+      {
+        "ruleId": "fsb-diplomski--font-size-predlozak-2026",
+        "fixerId": "font-fixer",
+        "label": "Veličina slova",
         "scope": "profil",
         "target": "12 pt",
         "params": {
           "fontSizePt": 12
         },
-        "recommended": true,
         "source": {
-          "id": "fsb-upute-radovi-2020",
-          "title": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)",
-          "url": "https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc"
+          "id": "fsb-predlozak-diplomski-2026",
+          "title": "Predložak za pisanje diplomskog rada (FSB, 2026)",
+          "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_za_diplomski.docx"
         },
-        "sourcePage": "odjeljak Fontovi",
-        "authority": "general",
-        "lastVerified": "2026-07-02"
+        "sourcePage": "word/styles.xml, stil TEKST",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
       },
       {
-        "ruleId": "fsb-diplomski--font",
-        "fixerId": "font-fixer",
-        "label": "Vrsta slova · Katedra za preradu polimera",
-        "scope": "profil",
-        "target": "Times New Roman ili Arial",
-        "params": {
-          "fontName": "Times New Roman",
-          "fontNameAllowed": [
-            "Times New Roman",
-            "Arial"
-          ]
-        },
-        "recommended": true,
-        "source": {
-          "id": "fsb-upute-radovi-2020",
-          "title": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)",
-          "url": "https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc"
-        },
-        "sourcePage": "odjeljak Fontovi",
-        "authority": "general",
-        "lastVerified": "2026-07-02"
-      },
-      {
-        "ruleId": "fsb-diplomski--line-spacing",
+        "ruleId": "fsb-diplomski--line-spacing-predlozak-2026",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored · Katedra za preradu polimera",
+        "label": "Prored",
         "scope": "profil",
         "target": "prored 1,5",
         "params": {
           "multiplier": 1.5
         },
-        "recommended": true,
         "source": {
-          "id": "fsb-upute-radovi-2020",
-          "title": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)",
-          "url": "https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc"
+          "id": "fsb-predlozak-diplomski-2026",
+          "title": "Predložak za pisanje diplomskog rada (FSB, 2026)",
+          "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_za_diplomski.docx"
         },
-        "sourcePage": "odjeljak Fontovi",
-        "authority": "general",
-        "lastVerified": "2026-07-02"
+        "sourcePage": "word/styles.xml, stil TEKST",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
+      },
+      {
+        "ruleId": "fsb-diplomski--justify-predlozak-2026",
+        "fixerId": "alignment-fixer",
+        "label": "Obostrano poravnanje",
+        "scope": "profil",
+        "target": "obostrano",
+        "params": {
+          "val": "both"
+        },
+        "source": {
+          "id": "fsb-predlozak-diplomski-2026",
+          "title": "Predložak za pisanje diplomskog rada (FSB, 2026)",
+          "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_za_diplomski.docx"
+        },
+        "sourcePage": "word/styles.xml, stil TEKST",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -22609,65 +22620,76 @@
     ],
     "items": [
       {
-        "ruleId": "fsb-zavrsni--font-size",
+        "ruleId": "fsb-zavrsni--font-predlozak-2026",
         "fixerId": "font-fixer",
-        "label": "Velicina slova · Katedra za preradu polimera",
+        "label": "Vrsta slova",
+        "scope": "profil",
+        "target": "Times New Roman",
+        "params": {
+          "fontName": "Times New Roman"
+        },
+        "source": {
+          "id": "fsb-predlozak-zavrsni-2026",
+          "title": "Predložak za pisanje završnog rada (FSB, 2026)",
+          "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_zavrsni.docx"
+        },
+        "sourcePage": "word/styles.xml, docDefaults i stil TEKST",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
+      },
+      {
+        "ruleId": "fsb-zavrsni--font-size-predlozak-2026",
+        "fixerId": "font-fixer",
+        "label": "Veličina slova",
         "scope": "profil",
         "target": "12 pt",
         "params": {
           "fontSizePt": 12
         },
-        "recommended": true,
         "source": {
-          "id": "fsb-upute-radovi-2020",
-          "title": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)",
-          "url": "https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc"
+          "id": "fsb-predlozak-zavrsni-2026",
+          "title": "Predložak za pisanje završnog rada (FSB, 2026)",
+          "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_zavrsni.docx"
         },
-        "sourcePage": "odjeljak Fontovi",
-        "authority": "general",
-        "lastVerified": "2026-07-02"
+        "sourcePage": "word/styles.xml, stil TEKST",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
       },
       {
-        "ruleId": "fsb-zavrsni--font",
-        "fixerId": "font-fixer",
-        "label": "Vrsta slova · Katedra za preradu polimera",
-        "scope": "profil",
-        "target": "Times New Roman ili Arial",
-        "params": {
-          "fontName": "Times New Roman",
-          "fontNameAllowed": [
-            "Times New Roman",
-            "Arial"
-          ]
-        },
-        "recommended": true,
-        "source": {
-          "id": "fsb-upute-radovi-2020",
-          "title": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)",
-          "url": "https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc"
-        },
-        "sourcePage": "odjeljak Fontovi",
-        "authority": "general",
-        "lastVerified": "2026-07-02"
-      },
-      {
-        "ruleId": "fsb-zavrsni--line-spacing",
+        "ruleId": "fsb-zavrsni--line-spacing-predlozak-2026",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored · Katedra za preradu polimera",
+        "label": "Prored",
         "scope": "profil",
         "target": "prored 1,5",
         "params": {
           "multiplier": 1.5
         },
-        "recommended": true,
         "source": {
-          "id": "fsb-upute-radovi-2020",
-          "title": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)",
-          "url": "https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc"
+          "id": "fsb-predlozak-zavrsni-2026",
+          "title": "Predložak za pisanje završnog rada (FSB, 2026)",
+          "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_zavrsni.docx"
         },
-        "sourcePage": "odjeljak Fontovi",
-        "authority": "general",
-        "lastVerified": "2026-07-02"
+        "sourcePage": "word/styles.xml, stil TEKST",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
+      },
+      {
+        "ruleId": "fsb-zavrsni--justify-predlozak-2026",
+        "fixerId": "alignment-fixer",
+        "label": "Obostrano poravnanje",
+        "scope": "profil",
+        "target": "obostrano",
+        "params": {
+          "val": "both"
+        },
+        "source": {
+          "id": "fsb-predlozak-zavrsni-2026",
+          "title": "Predložak za pisanje završnog rada (FSB, 2026)",
+          "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_zavrsni.docx"
+        },
+        "sourcePage": "word/styles.xml, stil TEKST",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -57696,7 +57718,7 @@
   },
   {
     "id": "zvu-specijalisticki",
-    "label": "ZVU, specijalistički diplomski rad",
+    "label": "ZVU, diplomski rad (stručni diplomski studij)",
     "unitId": "zvu",
     "status": "partial",
     "workTypes": [
@@ -57714,13 +57736,36 @@
           "h": 29.7
         },
         "source": {
-          "id": "zvu-pravilnik-zavrsni-2015",
-          "title": "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)",
-          "url": "https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf"
+          "id": "zvu-pravilnik-zavrsni-diplomski-2023",
+          "title": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+          "url": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
         },
-        "sourcePage": "Članak 4.",
+        "sourcePage": "Članak 4., PDF str. 2",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
+      },
+      {
+        "ruleId": "zvu-specijalisticki--font",
+        "fixerId": "font-fixer",
+        "label": "Font",
+        "scope": "profil",
+        "target": "Times New Roman ili Arial ili Calibri",
+        "params": {
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial",
+            "Calibri"
+          ]
+        },
+        "source": {
+          "id": "zvu-pravilnik-zavrsni-diplomski-2023",
+          "title": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+          "url": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
+        },
+        "sourcePage": "Članak 4., PDF str. 2",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "zvu-specijalisticki--font-size",
@@ -57732,13 +57777,13 @@
           "fontSizePt": 12
         },
         "source": {
-          "id": "zvu-pravilnik-zavrsni-2015",
-          "title": "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)",
-          "url": "https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf"
+          "id": "zvu-pravilnik-zavrsni-diplomski-2023",
+          "title": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+          "url": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
         },
-        "sourcePage": "Članak 4.",
+        "sourcePage": "Članak 4., PDF str. 2",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "zvu-specijalisticki--line-spacing",
@@ -57750,13 +57795,13 @@
           "multiplier": 1.5
         },
         "source": {
-          "id": "zvu-pravilnik-zavrsni-2015",
-          "title": "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)",
-          "url": "https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf"
+          "id": "zvu-pravilnik-zavrsni-diplomski-2023",
+          "title": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+          "url": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
         },
-        "sourcePage": "Članak 4.",
+        "sourcePage": "Članak 4., PDF str. 2",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "zvu-specijalisticki--margins",
@@ -57771,13 +57816,13 @@
           "left": 2.5
         },
         "source": {
-          "id": "zvu-pravilnik-zavrsni-2015",
-          "title": "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)",
-          "url": "https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf"
+          "id": "zvu-pravilnik-zavrsni-diplomski-2023",
+          "title": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+          "url": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
         },
-        "sourcePage": "Članak 4.",
+        "sourcePage": "Članak 4., PDF str. 2",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -57822,13 +57867,36 @@
           "h": 29.7
         },
         "source": {
-          "id": "zvu-pravilnik-zavrsni-2015",
-          "title": "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)",
-          "url": "https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf"
+          "id": "zvu-pravilnik-zavrsni-diplomski-2023",
+          "title": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+          "url": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
         },
-        "sourcePage": "Članak 4.",
+        "sourcePage": "Članak 4., PDF str. 2",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
+      },
+      {
+        "ruleId": "zvu-zavrsni--font",
+        "fixerId": "font-fixer",
+        "label": "Font",
+        "scope": "profil",
+        "target": "Times New Roman ili Arial ili Calibri",
+        "params": {
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial",
+            "Calibri"
+          ]
+        },
+        "source": {
+          "id": "zvu-pravilnik-zavrsni-diplomski-2023",
+          "title": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+          "url": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
+        },
+        "sourcePage": "Članak 4., PDF str. 2",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "zvu-zavrsni--font-size",
@@ -57840,13 +57908,13 @@
           "fontSizePt": 12
         },
         "source": {
-          "id": "zvu-pravilnik-zavrsni-2015",
-          "title": "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)",
-          "url": "https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf"
+          "id": "zvu-pravilnik-zavrsni-diplomski-2023",
+          "title": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+          "url": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
         },
-        "sourcePage": "Članak 4.",
+        "sourcePage": "Članak 4., PDF str. 2",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "zvu-zavrsni--line-spacing",
@@ -57858,13 +57926,13 @@
           "multiplier": 1.5
         },
         "source": {
-          "id": "zvu-pravilnik-zavrsni-2015",
-          "title": "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)",
-          "url": "https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf"
+          "id": "zvu-pravilnik-zavrsni-diplomski-2023",
+          "title": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+          "url": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
         },
-        "sourcePage": "Članak 4.",
+        "sourcePage": "Članak 4., PDF str. 2",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "zvu-zavrsni--margins",
@@ -57879,13 +57947,13 @@
           "left": 2.5
         },
         "source": {
-          "id": "zvu-pravilnik-zavrsni-2015",
-          "title": "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)",
-          "url": "https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf"
+          "id": "zvu-pravilnik-zavrsni-diplomski-2023",
+          "title": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+          "url": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
         },
-        "sourcePage": "Članak 4.",
+        "sourcePage": "Članak 4., PDF str. 2",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",

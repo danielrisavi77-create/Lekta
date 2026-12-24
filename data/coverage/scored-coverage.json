@@ -1892,13 +1892,13 @@
     },
     {
       "profileId": "fsb-diplomski",
-      "scoredMachineCheckable": 1,
-      "scoredTotal": 3,
-      "machineCheckable": 11,
-      "advisory": 12,
-      "ratio": 0.09090909090909091,
+      "scoredMachineCheckable": 5,
+      "scoredTotal": 7,
+      "machineCheckable": 17,
+      "advisory": 14,
+      "ratio": 0.29411764705882354,
       "state": "scored",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "fsb-doktorski",
@@ -1942,13 +1942,13 @@
     },
     {
       "profileId": "fsb-zavrsni",
-      "scoredMachineCheckable": 0,
-      "scoredTotal": 2,
-      "machineCheckable": 10,
-      "advisory": 12,
-      "ratio": 0,
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 6,
+      "machineCheckable": 16,
+      "advisory": 14,
+      "ratio": 0.25,
       "state": "scored",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "ftrr-diplomski",
@@ -5014,25 +5014,25 @@
       "profileId": "zvu-specijalisticki",
       "scoredMachineCheckable": 12,
       "scoredTotal": 12,
-      "machineCheckable": 12,
-      "advisory": 0,
-      "ratio": 1,
+      "machineCheckable": 15,
+      "advisory": 3,
+      "ratio": 0.8,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "zvu-zavrsni",
       "scoredMachineCheckable": 12,
       "scoredTotal": 12,
-      "machineCheckable": 12,
-      "advisory": 0,
-      "ratio": 1,
+      "machineCheckable": 15,
+      "advisory": 3,
+      "ratio": 0.8,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     }
   ],
-  "scoredMachineCheckable": 3913,
-  "scoredTotal": 4010,
+  "scoredMachineCheckable": 3921,
+  "scoredTotal": 4018,
   "scoredNonMachineCheckable": 97,
   "nonMachineCheckableByCheckId": {
     "citation-style": 66,

@@ -492,6 +492,11 @@ COMPOSITE_VOCABULARY: dict[tuple[str, str, str], list[str]] = {
     # "tako da brojka 1 bude na prvoj stranici uvoda"
     ("section-surgery-rules", "mainMatter.startAt", "1"): ["brojka 1", "broj 1", "od 1"],
 }
+# Mjesto dijela: "na samom kraju rada" ili popis u kojem je literatura medjas. Da dio stoji s prave strane
+# medjasa, dokazuje `tests/section-places.test.ts` redoslijedom u citatu.
+for _kind in ("summary-hr", "abstract", "keywords-hr", "keywords-en", "abbreviation-list", "figure-list", "table-list"):
+    COMPOSITE_VOCABULARY[("required-section-rules", f"place.{_kind}", '"end"')] = ["kraju rada", "literatur"]
+    COMPOSITE_VOCABULARY[("required-section-rules", f"place.{_kind}", '"before-references"')] = ["literatur"]
 
 
 def _leaves(value, prefix: str = "") -> list[tuple[str, object]]:
@@ -889,6 +894,18 @@ SELFTEST: list[tuple[str, object, str, bool]] = [
         {"order": ["summary-hr", "keywords-hr"],
          "labels": {"summary-hr": "Sažetak", "keywords-hr": "Ključne riječi"}},
         "Na samom kraju rada potrebno je napisati njegov sazetak.",
+        False,
+    ),
+    (   # mjesto dijela na kraju rada
+        "required-section-rules",
+        {"place": {"summary-hr": "end"}, "order": ["summary-hr"], "labels": {"summary-hr": "Sažetak"}},
+        "Na samom kraju rada potrebno je napisati njegov sazetak.",
+        True,
+    ),
+    (   # citat mjesto ne spominje
+        "required-section-rules",
+        {"place": {"summary-hr": "end"}, "order": ["summary-hr"], "labels": {"summary-hr": "Sažetak"}},
+        "Rad mora imati sazetak.",
         False,
     ),
     (   # sekcija bez natpisa: nema se sto traziti u citatu -> NEPROVJERIVO

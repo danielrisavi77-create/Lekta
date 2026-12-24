@@ -487,11 +487,11 @@ Ukupno profila bez uzorka: **495/500**.
 ## Fakultet strojarstva i brodogradnje (fsb)
 
 - **fsb-opci-akademski-rad** — 5 ponudjenih opcija
+- **fsb-diplomski** — 4 ponudjenih opcija
 - **fsb-doktorski** — 4 ponudjenih opcija
 - **fsb-polimeri-seminarski** — 4 ponudjenih opcija
-- **fsb-diplomski** — 3 ponudjenih opcija
+- **fsb-zavrsni** — 4 ponudjenih opcija
 - **fsb-specijalisticki** — 3 ponudjenih opcija
-- **fsb-zavrsni** — 3 ponudjenih opcija
 
 ## Fakultet turizma i ruralnog razvoja u Požegi (ftrr)
 
@@ -710,6 +710,11 @@ Ukupno profila bez uzorka: **495/500**.
 - **zsem-zavrsni-en** — 5 ponudjenih opcija
 - **zsem-diplomski** — 4 ponudjenih opcija
 
+## Zdravstveno veleučilište (zvu)
+
+- **zvu-specijalisticki** — 5 ponudjenih opcija
+- **zvu-zavrsni** — 5 ponudjenih opcija
+
 ## Arhitektonski fakultet (arh)
 
 - **arh-doktorski** — 4 ponudjenih opcija
@@ -812,11 +817,6 @@ Ukupno profila bez uzorka: **495/500**.
 
 - **vus-diplomski** — 4 ponudjenih opcija
 - **vus-zavrsni** — 4 ponudjenih opcija
-
-## Zdravstveno veleučilište (zvu)
-
-- **zvu-specijalisticki** — 4 ponudjenih opcija
-- **zvu-zavrsni** — 4 ponudjenih opcija
 
 ## Fakultet biotehnologije i razvoja lijekova, Rijeka (biotech)
 

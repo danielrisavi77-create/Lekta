@@ -1756,6 +1756,18 @@
       "offeredOptionCount": 5
     },
     {
+      "profileId": "zvu-specijalisticki",
+      "unitId": "zvu",
+      "facultyLabel": "Zdravstveno veleučilište",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "zvu-zavrsni",
+      "unitId": "zvu",
+      "facultyLabel": "Zdravstveno veleučilište",
+      "offeredOptionCount": 5
+    },
+    {
       "profileId": "agr-doktorski",
       "unitId": "agr",
       "facultyLabel": "Agronomski fakultet",
@@ -1906,6 +1918,12 @@
       "offeredOptionCount": 4
     },
     {
+      "profileId": "fsb-diplomski",
+      "unitId": "fsb",
+      "facultyLabel": "Fakultet strojarstva i brodogradnje",
+      "offeredOptionCount": 4
+    },
+    {
       "profileId": "fsb-doktorski",
       "unitId": "fsb",
       "facultyLabel": "Fakultet strojarstva i brodogradnje",
@@ -1913,6 +1931,12 @@
     },
     {
       "profileId": "fsb-polimeri-seminarski",
+      "unitId": "fsb",
+      "facultyLabel": "Fakultet strojarstva i brodogradnje",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "fsb-zavrsni",
       "unitId": "fsb",
       "facultyLabel": "Fakultet strojarstva i brodogradnje",
       "offeredOptionCount": 4
@@ -2260,18 +2284,6 @@
       "offeredOptionCount": 4
     },
     {
-      "profileId": "zvu-specijalisticki",
-      "unitId": "zvu",
-      "facultyLabel": "Zdravstveno veleučilište",
-      "offeredOptionCount": 4
-    },
-    {
-      "profileId": "zvu-zavrsni",
-      "unitId": "zvu",
-      "facultyLabel": "Zdravstveno veleučilište",
-      "offeredOptionCount": 4
-    },
-    {
       "profileId": "biotech-diplomski",
       "unitId": "biotech",
       "facultyLabel": "Fakultet biotehnologije i razvoja lijekova, Rijeka",
@@ -2380,19 +2392,7 @@
       "offeredOptionCount": 3
     },
     {
-      "profileId": "fsb-diplomski",
-      "unitId": "fsb",
-      "facultyLabel": "Fakultet strojarstva i brodogradnje",
-      "offeredOptionCount": 3
-    },
-    {
       "profileId": "fsb-specijalisticki",
-      "unitId": "fsb",
-      "facultyLabel": "Fakultet strojarstva i brodogradnje",
-      "offeredOptionCount": 3
-    },
-    {
-      "profileId": "fsb-zavrsni",
       "unitId": "fsb",
       "facultyLabel": "Fakultet strojarstva i brodogradnje",
       "offeredOptionCount": 3

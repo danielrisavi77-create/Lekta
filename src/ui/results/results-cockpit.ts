@@ -13,6 +13,7 @@ import type { DocumentDnaModel } from '../../results/document-dna-model';
 import type { RepairOutlookModel } from './repair-outlook';
 import { escapeHtml } from '../../utils/helpers';
 import { setSiteChromeScore } from '../../shared/site-chrome';
+import { pokretPrigusen } from '../../shared/display-prefs';
 import type { DeskItem } from './desk-model';
 import { mountDesk, type DeskDocument, type DeskHandle } from './desk-mount';
 import { buildRepairPlan, type PlanItemInput } from './repair-plan';
@@ -368,7 +369,7 @@ export function renderResultsCockpit(mount: HTMLElement, model: VisualResultMode
   const sazetak = findingSummary(model.signals, model.score, model.readiness.authoritative, options.repairAvailable);
   // STROP SE UZIMA SAMO KAD JE POZNAT. `unavailable` model (profil bez bodovanih provjera) nema
   // sto obecati, pa se druga polovica recenice izostavlja umjesto da se izmisli brojka.
-  const strop = model.score.kind === 'scored' && (sazetak.automatski ?? 0) > 0 && options.repairOutlook?.kind === 'available' ? options.repairOutlook.ceilingScore : null;
+  const strop = model.score.kind === 'scored' && (sazetak.automatski ?? 0) > 0 && !model.signals.ceilingIncomplete && options.repairOutlook?.kind === 'available' ? options.repairOutlook.ceilingScore : null;
   // OCJENA IDE I U TRAKU (Z15). Kokpit je jedino mjesto koje je vec zna, pa je ovo uzak izlaz
   // prema traki; bez montirane trake je no-op, pa kokpit ne mora znati na kojoj je ruti.
   // NEBODOVAN MODEL NEMA STO POKAZATI U TRAKI: `unscored` (profil bez bodovanih provjera) daje
@@ -559,7 +560,15 @@ export function renderResultsCockpit(mount: HTMLElement, model: VisualResultMode
     if (action) options.onAction?.(action.kind === 'repair-safe' && odabir ? { ...action, ruleIds: odabir } : action, event.currentTarget as HTMLElement);
     else options.onAdvancedToggle?.(true);
   });
-  mount.querySelector<HTMLButtonElement>('[data-cockpit-action="open-findings"]')?.addEventListener('click', () => options.onAction?.({ kind: 'open-findings' }));
+  mount.querySelector<HTMLButtonElement>('[data-cockpit-action="open-findings"]')?.addEventListener('click', () => {
+    // NALAZI SU NA STOLU. Drugi popis s drugim nazivima razina ostaje samo kad stola nema.
+    const stol = mount.querySelector<HTMLElement>('.cockpit-priority--stol');
+    if (!stol) { options.onAction?.({ kind: 'open-findings' }); return; }
+    stol.scrollIntoView({ block: 'start', behavior: pokretPrigusen(mount.ownerDocument) ? 'auto' : 'smooth' });
+    const naslov = stol.querySelector<HTMLElement>('[data-desk-host] h3') ?? stol.querySelector<HTMLElement>('#cockpitPriorityTitle');
+    naslov?.setAttribute('tabindex', '-1');
+    naslov?.focus({ preventScroll: true });
+  });
   mount.querySelector<HTMLButtonElement>('[data-cockpit-advanced]')?.addEventListener('click', () => {
     const next = mount.dataset.advancedOpen !== 'true';
     mount.dataset.advancedOpen = String(next);

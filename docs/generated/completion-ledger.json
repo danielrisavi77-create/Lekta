@@ -6444,27 +6444,27 @@
       "programIds": [],
       "program": "missing",
       "rules": "verified",
-      "repair": "universal-hygiene",
+      "repair": "faculty-specific",
       "proof": "synthetic-pass",
       "proofSource": null,
       "assets": "generic",
-      "claim": "D",
-      "claimLabel": "provjerava prema službenim uputama; automatski popravak pokriva samo opću higijenu dokumenta",
+      "claim": "B",
+      "claimLabel": "provjerava i popravlja prema službenim uputama (dokazano na generiranom dokumentu)",
       "assetDetail": {
         "titlePage": "exact-derived",
         "citation": "generic",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 1,
-        "scoredTotal": 3,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 7,
         "bulkPending": 0,
-        "offeredRepairOptions": 3,
-        "facultySpecificRepairOptions": 0,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "ponudjen je samo popravak opce higijene, bez fakultetskog zahtjeva"
+        "nema dokaza na stvarnom studentskom radu"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -6678,27 +6678,27 @@
       "programIds": [],
       "program": "missing",
       "rules": "verified",
-      "repair": "universal-hygiene",
+      "repair": "faculty-specific",
       "proof": "synthetic-pass",
       "proofSource": null,
       "assets": "generic",
-      "claim": "D",
-      "claimLabel": "provjerava prema službenim uputama; automatski popravak pokriva samo opću higijenu dokumenta",
+      "claim": "B",
+      "claimLabel": "provjerava i popravlja prema službenim uputama (dokazano na generiranom dokumentu)",
       "assetDetail": {
         "titlePage": "exact-derived",
         "citation": "generic",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 2,
+        "scoredMachineCheckable": 4,
+        "scoredTotal": 6,
         "bulkPending": 0,
-        "offeredRepairOptions": 3,
-        "facultySpecificRepairOptions": 0,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "ponudjen je samo popravak opce higijene, bez fakultetskog zahtjeva"
+        "nema dokaza na stvarnom studentskom radu"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -17413,8 +17413,8 @@
         "scoredMachineCheckable": 12,
         "scoredTotal": 12,
         "bulkPending": 0,
-        "offeredRepairOptions": 4,
-        "facultySpecificRepairOptions": 4,
+        "offeredRepairOptions": 5,
+        "facultySpecificRepairOptions": 5,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -17446,8 +17446,8 @@
         "scoredMachineCheckable": 12,
         "scoredTotal": 12,
         "bulkPending": 0,
-        "offeredRepairOptions": 4,
-        "facultySpecificRepairOptions": 4,
+        "offeredRepairOptions": 5,
+        "facultySpecificRepairOptions": 5,
         "realDocxSamples": 0
       },
       "blockedReasons": [],
@@ -17472,8 +17472,8 @@
       "none": 27
     },
     "byRepair": {
-      "faculty-specific": 439,
-      "universal-hygiene": 23,
+      "faculty-specific": 441,
+      "universal-hygiene": 21,
       "manual-only": 66
     },
     "byProof": {
@@ -17517,9 +17517,9 @@
     },
     "byClaim": {
       "A": 39,
-      "B": 392,
+      "B": 394,
       "C": 8,
-      "D": 47,
+      "D": 45,
       "E": 42
     },
     "byPdfClaim": {
@@ -17533,7 +17533,7 @@
     "nationalClaimBlockers": [
       "506 redaka nema evidentiran studijski program (sluzbeni Upisnik jos nije sinkroniziran)",
       "2 evidentiranih programa nema nijedan profil: fpzg: Združeni interdisciplinarni diplomski studij o jugoistočnoj Europi; pravo: Erasmus Mundus Joint Master – Redesigning the Post-Industrial City (MSc RePIC)",
-      "97 redaka nije na razini A ili B (popravak nije dokazan na dokumentu)"
+      "95 redaka nije na razini A ili B (popravak nije dokazan na dokumentu)"
     ]
   }
 }

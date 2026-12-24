@@ -977,11 +977,7 @@
     "required-sections"
   ],
   "fsb-diplomski": [
-    "font",
-    "font-size",
-    "line-spacing",
     "margins",
-    "justify",
     "paper-size",
     "toc",
     "page-numbers"
@@ -1017,11 +1013,7 @@
     "required-sections"
   ],
   "fsb-zavrsni": [
-    "font",
-    "font-size",
-    "line-spacing",
     "margins",
-    "justify",
     "paper-size",
     "toc",
     "page-numbers"
@@ -2636,13 +2628,11 @@
     "page-numbers"
   ],
   "zvu-specijalisticki": [
-    "font",
     "justify",
     "toc",
     "page-numbers"
   ],
   "zvu-zavrsni": [
-    "font",
     "justify",
     "toc",
     "page-numbers"

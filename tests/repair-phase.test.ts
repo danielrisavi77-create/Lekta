@@ -86,6 +86,50 @@ describe('faza popravka', () => {
     expect(document.activeElement?.id, 'fokus se ne vraca na CTA koji je fazu otvorio').toBe('probni-cta');
   });
 
+  describe('slijetanje po sirini zaslona', () => {
+    const uredaj = (uzak: boolean): { doskocio: Array<[Element, string | undefined]>; vrati: () => void } => {
+      const mediji = window.matchMedia;
+      const skok = Element.prototype.scrollIntoView;
+      const doskocio: Array<[Element, string | undefined]> = [];
+      window.matchMedia = ((q: string) => ({ matches: q === '(max-width: 720px)' && uzak })) as typeof window.matchMedia;
+      Element.prototype.scrollIntoView = function (this: Element, o?: boolean | ScrollIntoViewOptions) {
+        doskocio.push([this, typeof o === 'object' ? o.block : undefined]);
+      };
+      return { doskocio, vrati: () => { window.matchMedia = mediji; Element.prototype.scrollIntoView = skok; } };
+    };
+    const panel = (): void => {
+      document.getElementById('repairPanelMount')!.innerHTML =
+        '<div data-sazetak>Odabrano: 3<button class="lekta-repair-trigger__btn">Prilagodi</button></div><div data-privacy-prijelaz></div><button class="lekta-repair-panel__download">Popravi</button>';
+    };
+
+    it('uzak zaslon: vrh panela, da sazetak odabira ostane na ekranu; fokus ne skace na gumb ispod', () => {
+      renderView('rezultat', document);
+      panel();
+      const u = uredaj(true);
+      try { enterRepairPhase(null, document); } finally { u.vrati(); }
+      expect(u.doskocio).toEqual([[document.getElementById('repairView'), 'start']]);
+      expect(document.activeElement?.className).toBe('lekta-repair-trigger__btn');
+    });
+
+    it('uzak zaslon: skriveni checkboxi prije gumba ne progutaju fokus', () => {
+      renderView('rezultat', document);
+      panel();
+      document.getElementById('repairPanelMount')!.insertAdjacentHTML('afterbegin', '<input type="checkbox" style="display:none">');
+      const u = uredaj(true);
+      try { enterRepairPhase(null, document); } finally { u.vrati(); }
+      expect(document.activeElement?.className).toBe('lekta-repair-trigger__btn');
+    });
+
+    it('sirok zaslon: kao dosad, na privolu i glavni gumb', () => {
+      renderView('rezultat', document);
+      panel();
+      const u = uredaj(false);
+      try { enterRepairPhase(null, document); } finally { u.vrati(); }
+      expect(u.doskocio).toEqual([[document.querySelector('[data-privacy-prijelaz]'), 'center']]);
+      expect(document.activeElement?.className).toBe('lekta-repair-panel__download');
+    });
+  });
+
   it('gumb za povratak radi, i veze se uz AbortSignal', () => {
     const ac = new AbortController();
     wireRepairPhase(document, ac.signal);

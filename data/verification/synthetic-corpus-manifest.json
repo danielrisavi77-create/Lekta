@@ -13043,20 +13043,14 @@
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman",
-          "Arial"
+          "Times New Roman"
         ],
         "size": [
           12
         ],
         "spacing": 1.5,
-        "margins": {
-          "top": 2,
-          "right": 2,
-          "bottom": 2,
-          "left": 2.5
-        },
         "requireA4": false,
+        "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
         "requiredSections": [
@@ -13150,20 +13144,14 @@
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman",
-          "Arial"
+          "Times New Roman"
         ],
         "size": [
           12
         ],
         "spacing": 1.5,
-        "margins": {
-          "top": 2,
-          "right": 2,
-          "bottom": 2,
-          "left": 2.5
-        },
         "requireA4": false,
+        "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
         "requiredSections": [
@@ -34221,6 +34209,11 @@
       "wordTarget": 5500,
       "wordTargetSource": "default",
       "rules": {
+        "font": [
+          "Times New Roman",
+          "Arial",
+          "Calibri"
+        ],
         "size": [
           12
         ],
@@ -34254,6 +34247,11 @@
       "wordTarget": 11000,
       "wordTargetSource": "default",
       "rules": {
+        "font": [
+          "Times New Roman",
+          "Arial",
+          "Calibri"
+        ],
         "size": [
           12
         ],
@@ -34384,7 +34382,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-24T13:56:26.555Z",
-  "generatedFromCommit": "999655497dfcf21157df6bf97b8617066f54e96e",
+  "generatedAt": "2026-12-24T18:49:22.063Z",
+  "generatedFromCommit": "2dd1465def06c80a54dfaf6d228a8853abe10f4f",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }
