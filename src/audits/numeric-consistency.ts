@@ -6,7 +6,7 @@
  * specifican inzenjerski domen. Brojke o istrazivanju koje vrijede za sve struke (uzorak, intervjui,
  * razdoblje, udjeli, zbroj) izvlaci numeric-study-claims.ts. Cist, bez DOM-a, bez mreze, testabilan, kao submission-lint.ts.
  *
- * Modul jos nije pozvan iz analize; student ovaj rezultat ne vidi.
+ * Rezultat ide u `details.numericConsistency`; tekst za studenta slaze numeric-consistency-labels.ts.
  *
  * POSTENO: svaki nalaz je KANDIDAT za rucnu provjeru, ne presuda - razlika moze biti vec
  * obrazlozena u tekstu (npr. "razlika dolazi od kasnije izmjene projekta"). Ne ulazi u ocjenu.
@@ -42,6 +42,10 @@ export interface NumericConflictCandidate {
   unit: string;
   values: string[];
   occurrences: NumericOccurrence[];
+  /** Provjera o istrazivanju (uzorak, intervjui, razdoblje, udio, zbroj); samo se te prikazuju. */
+  study?: boolean;
+  /** Skupina kako stoji u radu ("medicinskih sestara"), kad je nalaz o velicini uzorka. */
+  subject?: string;
 }
 
 export interface NumericConsistencyResult {

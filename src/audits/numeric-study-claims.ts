@@ -127,6 +127,7 @@ interface Claim {
   value: string;
   numeric: number;
   to?: number;
+  subject?: string;
   occurrence: NumericOccurrence;
 }
 
@@ -179,6 +180,8 @@ interface PersonClaim {
   /** Pridjevi i dopuna koji suzavaju skupinu; prazno kad je imenica gola. */
   group: string;
   raw: string;
+  /** Imenica s pridjevima i dopunom, kako stoji u recenici. */
+  subject: string;
 }
 
 function personClaims(sentence: string): PersonClaim[] {
@@ -206,11 +209,12 @@ function personClaims(sentence: string): PersonClaim[] {
       (TOTAL_WORD_RE.test(before) && PARTICIPATION_RE.test(sentence));
     if (!total) continue;
     const lemma = PERSON_MATCHERS.find(([, re]) => re.test(m[4]))?.[0];
-    if (lemma) found.push({ lemma, group: group.join(' '), raw: m[2] });
+    const written = `${m[3]}${m[4]}${qualifier && !NOT_QUALIFIER_RE.test(qualifier[1]) ? qualifier[0] : ''}`;
+    if (lemma) found.push({ lemma, group: group.join(' '), raw: m[2], subject: written });
   }
   for (const re of [UZORAK_N_RE, TOTAL_NUMBER_RE]) {
     const n = re.exec(sentence);
-    if (n && !found.some((f) => toInt(f.raw) === toInt(n[1]))) found.push({ lemma: 'ispitanik', group: '', raw: n[1] });
+    if (n && !found.some((f) => toInt(f.raw) === toInt(n[1]))) found.push({ lemma: 'ispitanik', group: '', raw: n[1], subject: '' });
   }
   return found;
 }
@@ -244,7 +248,7 @@ export function analyzeStudyClaims(paragraphs: NumericConsistencyParagraph[], ex
   const addSingle = (kind: string, keyword: string, unit: string, values: string[], occurrence: NumericOccurrence) => {
     const base = `${kind}|p${occurrence.paragraphIndex}`;
     const taken = single.filter((c) => c.id === base || c.id.startsWith(`${base}:`)).length;
-    single.push({ id: taken ? `${base}:${taken}` : base, keyword, unit, values, occurrences: [occurrence] });
+    single.push({ id: taken ? `${base}:${taken}` : base, keyword, unit, values, occurrences: [occurrence], study: true });
   };
 
   for (const p of paragraphs) {
@@ -285,9 +289,9 @@ export function analyzeStudyClaims(paragraphs: NumericConsistencyParagraph[], ex
 
       const method = /intervju|fokus/iu.test(sentence) ? 'intervju' : /anket|upitni[kc]/iu.test(sentence) ? 'anketa' : '';
       if ((!mixed || method) && !PARTIAL_RE.test(sentence)) {
-        for (const { lemma, group, raw } of personClaims(sentence)) {
+        for (const { lemma, group, raw, subject } of personClaims(sentence)) {
           const key = mixed ? `uzorak|${lemma}|${method}` : `uzorak|${lemma}`;
-          samples.push({ key, group, keyword: group ? `${group} ${lemma}` : lemma, unit: 'osoba', value: raw, numeric: toInt(raw), occurrence: at(raw) });
+          samples.push({ key, group, subject, keyword: group ? `${group} ${lemma}` : lemma, unit: 'osoba', value: raw, numeric: toInt(raw), occurrence: at(raw) });
         }
       }
 
@@ -325,7 +329,8 @@ export function analyzeStudyClaims(paragraphs: NumericConsistencyParagraph[], ex
       const id = `${c.numeric}|${c.to ?? ''}`;
       if (!values.has(id)) values.set(id, c.value);
     }
-    conflicts.push({ id: key, keyword: group[0].keyword, unit: group[0].unit, values: [...values.values()], occurrences: group.map((c) => c.occurrence) });
+    const subject = group.find((c) => c.subject)?.subject;
+    conflicts.push({ id: key, keyword: group[0].keyword, unit: group[0].unit, values: [...values.values()], occurrences: group.map((c) => c.occurrence), study: true, subject });
   }
 
   return { conflicts: [...conflicts, ...single], totalMatches: samples.length + claims.length + single.length };
