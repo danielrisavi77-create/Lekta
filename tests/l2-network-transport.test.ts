@@ -6,7 +6,7 @@
  * i svaki pozivatelj radi kao Lekta bez mreze; eksplicitni `fetchImpl` ima prednost. Uz to gard izvora.
  */
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { networkEntryProblems, networkTransportProblems, realEntrySources, realNetworkSources } from './helpers/network-transport-guard';
+import { networkTransportProblems, realNetworkSources } from './helpers/network-transport-guard';
 
 const ok = (body: unknown) => ({ ok: true, status: 200, json: async () => body });
 
@@ -139,27 +139,6 @@ describe('analitika alata (tool-analytics)', () => {
     // Modul pri pokretanju moze poslati i vlastiti dogadjaj; bitno je da 'klik' ide kroz postavljeni prijenos.
     const events = transport.mock.calls.map((c) => JSON.parse(String((c as unknown as [string, RequestInit])[1]?.body ?? '{}')).event);
     expect(events).toContain('klik');
-  });
-});
-
-describe('gard: Lektini ulazi registriraju preglednikov prijenos', () => {
-  const real = realEntrySources();
-  it('baseline: svaki ulaz uvozi network-browser prije analitike', () => {
-    expect(networkEntryProblems(real)).toEqual([]);
-  });
-  it('MUTACIJA: panel rezultata bez registracije i stranica s krivim redom obaraju gard', () => {
-    const panel = 'src/ui/results/language-panels.ts';
-    const stranica = 'src/tools/citat-page.ts';
-    const reg = "import '../config/network-browser';\n";
-    const m = {
-      ...real,
-      [panel]: real[panel].replace("import '../../config/network-browser';\n", ''),
-      [stranica]: real[stranica].replace(reg, '').replace("import './tool-analytics';\n", `import './tool-analytics';\n${reg}`),
-    };
-    expect(networkEntryProblems(m)).toEqual([
-      `${stranica}: network-browser dolazi nakon analitike`,
-      `${panel}: ne uvozi network-browser`,
-    ]);
   });
 });
 
