@@ -13,7 +13,7 @@ describe('mutacija: razlog neumetanja obveznog dijela', () => {
   it('nemutirana kopija je cista', async () => expect(await problems()).toEqual([]));
 
   it.each<[string, string, string, string[]]>([
-    ['razlog se ne upise', 'issue.detail = `${listed}. ${text.join(\' \')}`;', '', ['dva dijela, isti razlog', 'jedan dio, vise uvoda', 'dva razlicita razloga']],
+    ['razlog se ne upise', 'issue.detail = [issue.detail, ...text].filter(Boolean).join(\' \');', '', ['dva dijela, isti razlog', 'jedan dio, vise uvoda', 'dva razlicita razloga']],
     ['razlog i kad dio ima mjesto', 'if (missing.some((c) => c.insertionAnchor)) return;', '', ['jedan dio ima mjesto']],
     ['razlog i bez ponude u profilu', 'if (profile.sectionInsertOffered !== true) return;', '', ['profil ne nudi umetanje']],
     ['imenuje dio kojeg nalaz ne spominje', '.filter((c) => listed.includes(c.label))', '', ['dio kojeg nalaz ne spominje']],

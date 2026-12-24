@@ -156,7 +156,7 @@ describe('DOCX-03: TOC polje se cita strukturno', () => {
     expect(c.status).toBe('pass');
     expect(c.earned).toBe(5);
     expect(c.detail).toContain('utipkan ručno');
-    expect(c.detail).toContain('3 stavki');
+    expect(c.detail).toContain('3 stavke');
   });
 
   it('stil imena "TOC 1" bez ijednog polja NE prolazi kao sadrzaj', async () => {

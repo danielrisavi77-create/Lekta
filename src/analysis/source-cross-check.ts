@@ -12,6 +12,7 @@ import { extractUniversalClaims } from './domains';
 import { buildSourceOverlapReport, type SourceOverlapOptions, type SourceOverlapReport } from './source-overlap';
 import { crossCheckClaims, type ClaimCrossCheckResult } from './source-claim-check';
 import type { SourceMaterialDoc } from './source-material-text';
+import { broj, oblik } from '../scoring/broj.ts';
 
 export interface SourceMaterialFileRef {
   fileName: string;
@@ -70,8 +71,8 @@ export function analyzeSourceCrossCheck(input: SourceCrossCheckInput): SourceCro
       claimsFound,
       claimsNotFound,
       text: claims.length
-        ? `${overlap.flaggedCount} odlomak(a) za provjeru citata · ${claimsNotFound} od ${claims.length} tvrdnji nije pronađeno u izvorima`
-        : `${overlap.flaggedCount} odlomak(a) za provjeru citata`,
+        ? `${broj(overlap.flaggedCount, ['odlomak', 'odlomka', 'odlomaka'])} za provjeru citata · ${claimsNotFound} od ${claims.length} ${oblik(claims.length, ['tvrdnje', 'tvrdnji', 'tvrdnji'])} nije pronađeno u izvorima`
+        : `${broj(overlap.flaggedCount, ['odlomak', 'odlomka', 'odlomaka'])} za provjeru citata`,
     },
   };
 }

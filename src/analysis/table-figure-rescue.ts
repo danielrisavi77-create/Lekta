@@ -1,6 +1,7 @@
 import { els, attr } from '../utils/helpers';
 import { anchorFingerprintForXml, type ElementCandidate, type ElementStructure } from './element-structure';
 import { hasMergedCellsXml, isMergeMarker } from './merged-cells';
+import { broj } from '../scoring/broj.ts';
 
 export interface RescueMediaInfo {
   widthPx?: number;
@@ -187,7 +188,7 @@ function tableMetrics(table: Element, candidate: ElementCandidate, availableWidt
   // analiza i popravak razisli bas na tablici koju popravak dira.
   const mergedCells = tableHasMergedCells(table);
   const wide = tableWidthEmu != null && availableWidthEmu != null && tableWidthEmu > availableWidthEmu;
-  const evidence = [`${rows.length} redaka`, `${columnCount} stupaca`];
+  const evidence = [broj(rows.length, ['redak', 'retka', 'redaka']), broj(columnCount, ['stupac', 'stupca', 'stupaca'])];
   if (tableWidthEmu != null) evidence.push('pronađena širina tablice');
   if (hasHeader) evidence.push('pronađeno zaglavlje');
   if (nested) evidence.push('ugniježđena tablica');

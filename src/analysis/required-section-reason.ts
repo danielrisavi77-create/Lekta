@@ -7,7 +7,7 @@
 import { BEFORE_REFERENCES, MANY_INTROS, NO_PLACE, type RequiredSectionsStructure } from './required-sections-structure';
 
 interface ReasonResult {
-  checks?: ReadonlyArray<{ id?: string; issue?: { detail?: string } | null }>;
+  checks?: ReadonlyArray<{ id?: string; detail?: string; issue?: { detail?: string } | null }>;
   details?: { requiredSectionsStructure?: RequiredSectionsStructure };
 }
 
@@ -21,8 +21,10 @@ const OTHER_REASON = 'u radu nije pronađeno pouzdano mjesto';
 /** Dopisuje razlog u nalaz (isti objekt je i u `issues`). Bez ponude u profilu ili uz ijedno mjesto ne mijenja nista. */
 export function addMissingPlaceReason(result: ReasonResult, profile: { sectionInsertOffered?: boolean }): void {
   if (profile.sectionInsertOffered !== true) return;
-  const issue = result.checks?.find((c) => c.id === 'structure.sections.profile')?.issue;
-  const listed = issue?.detail;
+  const check = result.checks?.find((c) => c.id === 'structure.sections.profile');
+  const issue = check?.issue;
+  // Popis dijelova stoji u detalju provjere; opis nalaza ga ne ponavlja.
+  const listed = check?.detail;
   if (!issue || !listed) return;
   const missing = (result.details?.requiredSectionsStructure?.candidates ?? []).filter((c) => !c.present);
   if (missing.some((c) => c.insertionAnchor)) return;
@@ -37,5 +39,5 @@ export function addMissingPlaceReason(result: ReasonResult, profile: { sectionIn
     const names = labels.length > 1 ? `${labels.slice(0, -1).join(', ')} i ${labels[labels.length - 1]}` : labels[0];
     return `${labels.length > 1 ? 'Naslove' : 'Naslov'} ${names} popravak ne umeće: ${reason}, pa mjesto umetanja nije sigurno. Dodaj ${labels.length > 1 ? 'ih' : 'ga'} ručno.`;
   });
-  issue.detail = `${listed}. ${text.join(' ')}`;
+  issue.detail = [issue.detail, ...text].filter(Boolean).join(' ');
 }
