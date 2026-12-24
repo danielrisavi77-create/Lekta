@@ -25,5 +25,6 @@ export const SERIES_CLEAN: CorpusDoc[] = [
   ok('etape', 'Druga etapa istraživanja provedena je 2024. godine.', 'Istraživanje je provedeno 2022. godine u prvoj etapi.'),
   ok('malo n kao dio', 'U istraživanju je sudjelovalo 90 ispitanika.', 'Među njima su pušači (n = 31 ispitanika).', 'Zaposleni (n = 52 ispitanika) odgovarali su češće.'),
   ok('N po spolu', 'U istraživanju je sudjelovalo 90 ispitanika.', 'Od toga žena N = 50 ispitanika.'),
+  ok('dnevni prosjek', 'Prosječno je anketirano 12 kupaca dnevno.', 'Ukupno su anketirana 84 kupca.'),
   ok('N jednak', 'Uzorak: N = 90 ispitanika.', 'U istraživanju je sudjelovalo 90 ispitanika.'),
 ];

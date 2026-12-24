@@ -146,7 +146,7 @@ const OWN_VERB_RE = /(?:^|[^\p{L}])(?:sam|smo) prove(?:o|la|li)/iu;
 const SUBGROUP_RE =
   /skupin|grup[aeiu]|podskup|(?:prv|drug|treć|četvrt|posljednj|zadnj|glavn|početn|uvodn|preliminarn)\p{L}*[ -](?:krug|faz|val|mjerenj|dio|dijel|etap)|(?:^|[^\p{L}])(?:krug|faz|val|mjerenj|dio|dijel|etap)\p{L}{0,3} (?:\d|[IVX]+(?!\p{L})|[A-C](?!\p{L}))|\d\. (?:krug|faz|val|mjerenj|dio|etap)|svak[aoi]|(?:^|[^\p{L}])po \p{Ll}+[iu](?![\p{L}])|pilot|predistraž|pretest|(?:prv|drug|treć)\p{L}* (?:istraživanj|val|faz|dijel)|(?:^|[^\p{L}])[Uu] (?:prvom|drugom|trećem)(?![\p{L}])/iu;
 /** Odgovori na pojedino pitanje ili u pojedinom mjestu nisu cijeli uzorak. */
-const PARTIAL_RE = /pitanj|čestic|tvrdnj|varijabl|(?:^|[^\p{L}])[Uu] \p{Lu}\p{Ll}+ (?:je|su)(?![\p{L}])/u;
+const PARTIAL_RE = /prosječno|dnevno|tjedno|mjesečno|pitanj|čestic|tvrdnj|varijabl|(?:^|[^\p{L}])[Uu] \p{Lu}\p{Ll}+ (?:je|su)(?![\p{L}])/u;
 const NAMED_STUDY_RE = /(?:istraživanj|studij)\p{L}* \p{Lu}\p{Ll}+/u;
 const NOT_FINAL_RE = /planira|predvi[dđ]|trebal|poslan|pozvan|zamoljen|distribuir|nakon|isključ|konačn|završn|valjan|odusta/iu;
 const SEVERAL_STUDIES_RE =
