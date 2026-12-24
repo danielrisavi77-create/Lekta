@@ -73,13 +73,14 @@ describe('brojke koje se ne slažu u proizvodu', () => {
     expect(text).toContain('Provjerite');
   });
 
-  it('bez otključanih nalaza ne pokazuje vrijednosti, a uz naplatu pokazuje zaključavanje', () => {
-    expect(panel(bad, { unlocked: false })!.textContent).not.toContain('120 (odlomak');
-    expect(panel(bad, { gated: true })!.querySelector('.lock')).not.toBeNull();
+  it('vrijednosti se vide besplatno, i uz naplatu', () => {
+    const shown = panel(bad, { unlocked: false, gated: true })!;
+    expect(shown.textContent).toContain('120 (odlomak');
+    expect(shown.querySelector('.lock')).toBeNull();
   });
 
   it('stranica ima mjesto za blok u kartici strukture', () => {
-    expect(readFileSync('rad/index.html', 'utf8')).toMatch(/id="tab-structure"[^]{0,300}id="numericConsistencySummary"/);
+    expect(readFileSync('rad/index.html', 'utf8').replace(/\r/g, '')).toMatch(/id="tab-structure"[^]{0,300}id="numericConsistencySummary"/);
   });
 
   it('ispravan rad nema bloka', async () => {
@@ -96,13 +97,10 @@ describe('brojke koje se ne slažu u proizvodu', () => {
     expect(r.conflicts.map(describeNumericConflict).filter(Boolean)).toEqual([]);
   });
 
-  it('mrežna kopija i zaključani izvoz ne nose rečenice rada', () => {
+  it('mrežna kopija ne nosi rečenice rada', () => {
     expect(JSON.stringify(sanitizeAnalysisResult(bad))).not.toContain('Lipa');
     expect(JSON.stringify(sanitizeAnalysisResult(bad))).not.toContain('numericConsistency');
     expect(JSON.stringify(bad.details.numericConsistency)).toContain('Lipa');
-    // stripRecipeForExport zivi u zatvorenju app.ts pa se mjeri nad izvorom: cijeli blok otpada.
-    const strip = readFileSync('src/ui/app.ts', 'utf8').split('\n').find((l) => l.startsWith('function stripRecipeForExport'));
-    expect(strip).toContain('delete d.numericConsistency;');
   });
 
   it('trošak na 1500 odlomaka ostaje mali', () => {

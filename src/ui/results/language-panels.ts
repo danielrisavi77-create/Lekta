@@ -93,16 +93,15 @@ async function runExistenceCheck(refs: any[],resultRef?: any){if(_existCheckRunn
 /** Verdikti vrijede samo za rezultat nad kojim su dobiveni; za svaki drugi je `null`. */
 function existenceVerdictsFor(r: any){return _existenceVerdicts&&_existenceVerdicts.result===r?_existenceVerdicts.verdicts:null}
 // Brojke koje se ne slazu (uzorak, intervjui, razdoblje, udio, zbroj). Bez nalaza nema bloka.
+// BESPLATNO, s vrijednostima (odluka vlasnika 2026-12-24): racuna se lokalno, bez troska.
 function renderNumericConsistency(r: any){
   // Mjesto je staticko u rad/index.html, kartica "Struktura i elementi".
   const el=$('#numericConsistencySummary');if(!el)return;
   const items=(r.details?.numericConsistency?.conflicts||[]).map(describeNumericConflict).filter(Boolean);
   if(!items.length){el.classList.add('hidden');el.innerHTML='';return}
   el.classList.remove('hidden');
-  const rows=items.slice(0,20).map((t: any)=>`<div class="legal-problem"><strong>Odlomak ${t.paragraphIndexes.join(', ')} · ${escapeHtml(t.title)}</strong>${recipeUnlocked()?escapeHtml(t.message):''}</div>`).join('');
-  const gated=paywallGateActive(),body=gated?paywallLockHtml('Pojedinačne brojke koje se ne slažu, s vrijednostima i mjestom'):`<div class="legal-problem-list">${rows}</div>`;
-  el.innerHTML=`<section class="legal-engine"><div class="legal-engine-head"><div><h3>${NUMERIC_CONSISTENCY_TITLE}</h3><p>Uspoređujemo brojeve o istraživanju na različitim mjestima u radu. Razlika može biti opravdana, zato je provjerite. Ne ulazi u ocjenu.</p></div><span class="legal-engine-badge">${items.length} ${items.length===1?'nalaz':'nalaza'}</span></div>${body}</section>`;
-  if(gated)wireLockCtas();
+  const rows=items.slice(0,20).map((t: any)=>`<div class="legal-problem"><strong>Odlomak ${t.paragraphIndexes.join(', ')} · ${escapeHtml(t.title)}</strong>${escapeHtml(t.message)}</div>`).join('');
+  el.innerHTML=`<section class="legal-engine"><div class="legal-engine-head"><div><h3>${NUMERIC_CONSISTENCY_TITLE}</h3><p>Uspoređujemo brojeve o istraživanju na različitim mjestima u radu. Razlika može biti opravdana, zato je provjerite. Ne ulazi u ocjenu.</p></div><span class="legal-engine-badge">${items.length} ${items.length===1?'nalaz':'nalaza'}</span></div><div class="legal-problem-list">${rows}</div></section>`;
 }
 function renderFormattingPanels(r: any){renderTypoLint(r);renderSpellcheckHr(r);renderRegisterLint(r);renderGrammarHr(r);renderSubmissionLint(r);renderNumericConsistency(r)}
 function renderCitationPanels(r: any){renderLegalCitationSummary(r);renderReferencesExistence(r)}
