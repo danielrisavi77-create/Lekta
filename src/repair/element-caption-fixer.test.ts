@@ -173,3 +173,28 @@ describe('element-caption-fixer: unakrsna uputa u recenici', () => {
     expect(sentence).toMatch(/fldCharType="separate"\/><\/w:r><w:r><w:t>1<\/w:t>/);
   });
 });
+
+describe('element-caption-fixer: stil natpisa iz hrvatskog Worda', () => {
+  const natpis = (rPr = '') => `<w:p><w:r>${rPr}<w:t>Tablica 1. Rezultati ankete</w:t></w:r></w:p>`;
+  const stil = '<w:style w:type="paragraph" w:styleId="Opisslike"><w:name w:val="caption"/><w:rPr><w:color w:val="4F81BD"/></w:rPr></w:style>';
+  const popravi = async (rPr?: string) => {
+    const enc = new TextEncoder();
+    const xml = documentXml.replace('<w:tbl>', `${natpis(rPr)}<w:tbl>`);
+    const bytes = await writeZip([{ name: 'word/document.xml', data: enc.encode(xml) }, { name: 'word/styles.xml', data: enc.encode(`<w:styles>${stil}</w:styles>`) }]);
+    const el = { ...target(), anchor: { bodyChildIndex: 2, tableIndex: 0 } };
+    const out = await readZip((await applyFixers(bytes, [{ fixerId: 'element-caption-fixer', ruleId: 'caption', params: { version: 1, elements: [el], labels: { table: 'Tablica' } } }])).docxBytes);
+    const dio = (ime: string) => new TextDecoder().decode(out.find((e) => e.name === ime)!.data);
+    return { xml: dio('word/document.xml'), styles: dio('word/styles.xml') };
+  };
+
+  it('koristi postojeci stil (Opisslike), ne dodaje drugi, a crni natpis ostaje crn', async () => {
+    const { xml, styles } = await popravi();
+    expect(xml).toContain('<w:pStyle w:val="Opisslike"/>');
+    expect(xml).toContain('<w:b/><w:color w:val="auto"/>');
+    expect(styles).not.toContain('w:styleId="Caption"');
+  });
+
+  it('natpis koji je vec imao boju ne dobiva automatsku', async () => {
+    expect((await popravi('<w:rPr><w:color w:val="4F81BD"/></w:rPr>')).xml).not.toContain('w:val="auto"');
+  });
+});

@@ -8619,6 +8619,7 @@
     "left": 2.5
    },
    "justify": true,
+   "pageNumbering": "od-uvoda",
    "sections": [
     "sažetak / abstract",
     "ključne riječi / keywords",

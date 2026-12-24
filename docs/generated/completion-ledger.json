@@ -5891,8 +5891,8 @@
         "declaration": "exact-official"
       },
       "evidence": {
-        "scoredMachineCheckable": 6,
-        "scoredTotal": 6,
+        "scoredMachineCheckable": 7,
+        "scoredTotal": 7,
         "bulkPending": 0,
         "offeredRepairOptions": 4,
         "facultySpecificRepairOptions": 4,
@@ -9666,41 +9666,6 @@
       },
       "blockedReasons": [
         "nema dokaza na stvarnom studentskom radu"
-      ],
-      "pdfProof": null,
-      "pdfClaim": null,
-      "pdfClaimLabel": null
-    },
-    {
-      "profileId": null,
-      "unitId": "fpzg",
-      "workType": "final",
-      "programIds": [
-        "fpzg-ba-vvu"
-      ],
-      "program": "unsupported",
-      "rules": "none",
-      "repair": "manual-only",
-      "proof": "not-run",
-      "proofSource": null,
-      "assets": "unknown",
-      "claim": "E",
-      "claimLabel": "nema bodovanih pravila iz službenog izvora",
-      "assetDetail": {
-        "titlePage": "unknown",
-        "citation": "unknown",
-        "declaration": "unknown"
-      },
-      "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 0,
-        "bulkPending": 0,
-        "offeredRepairOptions": 0,
-        "facultySpecificRepairOptions": 0,
-        "realDocxSamples": 0
-      },
-      "blockedReasons": [
-        "program \"Sveučilišni prijediplomski studij Vojno vođenje i upravljanje\" je evidentiran, ali nema nijedan profil"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -17492,84 +17457,83 @@
     }
   ],
   "summary": {
-    "rowCount": 529,
+    "rowCount": 528,
     "profileCount": 503,
     "byProgram": {
       "official": 0,
       "derived": 20,
       "missing": 506,
-      "unsupported": 3
+      "unsupported": 2
     },
     "byRules": {
       "verified": 478,
       "bulk-pending": 8,
       "advisory-only": 15,
-      "none": 28
+      "none": 27
     },
     "byRepair": {
       "faculty-specific": 439,
       "universal-hygiene": 23,
-      "manual-only": 67
+      "manual-only": 66
     },
     "byProof": {
       "real-docx-pass": 42,
       "synthetic-pass": 431,
       "review": 0,
-      "not-run": 56
+      "not-run": 55
     },
     "byProofSource": {
       "profile": 19,
       "unit-work-type": 23,
-      "none": 487
+      "none": 486
     },
     "byAssets": {
       "exact-official": 13,
       "exact-derived": 6,
       "reused": 4,
       "generic": 503,
-      "unknown": 3
+      "unknown": 2
     },
     "byTitlePage": {
       "exact-official": 215,
       "exact-derived": 133,
       "reused": 101,
       "generic": 77,
-      "unknown": 3
+      "unknown": 2
     },
     "byCitation": {
       "exact-official": 294,
       "exact-derived": 0,
       "reused": 0,
       "generic": 232,
-      "unknown": 3
+      "unknown": 2
     },
     "byDeclaration": {
       "exact-official": 52,
       "exact-derived": 0,
       "reused": 0,
       "generic": 474,
-      "unknown": 3
+      "unknown": 2
     },
     "byClaim": {
       "A": 39,
       "B": 392,
       "C": 8,
       "D": 47,
-      "E": 43
+      "E": 42
     },
     "byPdfClaim": {
       "A-pdf": 0
     },
     "programGaps": 506,
     "programsWithoutProfile": [
-      "fpzg: Sveučilišni prijediplomski studij Vojno vođenje i upravljanje",
       "fpzg: Združeni interdisciplinarni diplomski studij o jugoistočnoj Europi",
       "pravo: Erasmus Mundus Joint Master – Redesigning the Post-Industrial City (MSc RePIC)"
     ],
     "nationalClaimBlockers": [
       "506 redaka nema evidentiran studijski program (sluzbeni Upisnik jos nije sinkroniziran)",
-      "3 evidentiranih programa nema nijedan profil: fpzg: Sveučilišni prijediplomski studij Vojno vođenje i upravljanje; fpzg: Združeni interdisciplinarni diplomski studij o jugoistočnoj Europi; pravo: Erasmus Mundus Joint Master – Redesigning the Post-Industrial City (MSc RePIC)",
-      "98 redaka nije na razini A ili B (popravak nije dokazan na dokumentu)"
+      "2 evidentiranih programa nema nijedan profil: fpzg: Združeni interdisciplinarni diplomski studij o jugoistočnoj Europi; pravo: Erasmus Mundus Joint Master – Redesigning the Post-Industrial City (MSc RePIC)",
+      "97 redaka nije na razini A ili B (popravak nije dokazan na dokumentu)"
     ]
   }
 }

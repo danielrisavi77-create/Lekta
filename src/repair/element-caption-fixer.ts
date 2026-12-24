@@ -1,6 +1,6 @@
 import { anchorFingerprintForXml, type ElementKind } from '../analysis/element-structure.ts';
 import type { DocxXmlParts, FixerOutput } from './fixers.ts';
-import { headingStyleInfo } from './xml-patch.ts';
+import { captionStyleInfo, headingStyleInfo } from './xml-patch.ts';
 
 export interface ElementCaptionFixElement {
   id: string;
@@ -112,19 +112,19 @@ function captionStyleXml(): string {
 }
 
 function ensureCaptionStyle(stylesXml: string): { xml: string; changed: boolean } {
-  if (/<w:style\b[^>]*w:styleId="Caption"/i.test(stylesXml)) return { xml: stylesXml, changed: false };
+  if (captionStyleInfo(stylesXml).exists) return { xml: stylesXml, changed: false };
   const xml = stylesXml.trim() || `<w:styles ${XML_NS}></w:styles>`;
   const close = xml.lastIndexOf('</w:styles>');
   return close < 0 ? { xml: stylesXml, changed: false } : { xml: `${xml.slice(0, close)}${captionStyleXml()}${xml.slice(close)}`, changed: true };
 }
 
-function fieldXml(label: string, ordinal: number, bookmark: string, description: string, numbering: 'document' | 'chapter' = 'document', style?: ElementCaptionFixParams['captionStyle']): string {
+function fieldXml(label: string, ordinal: number, bookmark: string, description: string, numbering: 'document' | 'chapter' = 'document', style?: ElementCaptionFixParams['captionStyle'], look: { styleId: string; keepColor: boolean } = { styleId: 'Caption', keepColor: false }): string {
   const safeLabel = escapeXml(label);
   const safeBookmark = escapeXml(bookmark);
   const suffix = description.trim() ? ` ${escapeXml(description.trim())}` : '';
-  const pPr = `<w:pPr><w:pStyle w:val="Caption"/>${style?.align ? `<w:jc w:val="${style.align}"/>` : ''}</w:pPr>`;
+  const pPr = `<w:pPr><w:pStyle w:val="${escapeXml(look.styleId)}"/>${style?.align ? `<w:jc w:val="${style.align}"/>` : ''}</w:pPr>`;
   // Poredak CT_RPr: rFonts, b, i, ..., sz. `w:sz` ispred `w:b` krsi xsd:sequence (ooxml-child-order.ts).
-  const rPr = `${style?.font ? `<w:rFonts w:ascii="${escapeXml(style.font)}" w:hAnsi="${escapeXml(style.font)}"/>` : ''}${style?.bold === false ? '' : '<w:b/>'}${style?.italic === true ? '<w:i/>' : ''}${style?.sizePt != null ? `<w:sz w:val="${Math.round(style.sizePt * 2)}"/>` : ''}`;
+  const rPr = `${style?.font ? `<w:rFonts w:ascii="${escapeXml(style.font)}" w:hAnsi="${escapeXml(style.font)}"/>` : ''}${style?.bold === false ? '' : '<w:b/>'}${style?.italic === true ? '<w:i/>' : ''}${look.keepColor ? '<w:color w:val="auto"/>' : ''}${style?.sizePt != null ? `<w:sz w:val="${Math.round(style.sizePt * 2)}"/>` : ''}`;
   // RE-57: razmak izmedju oznake i broja MORA biti u <w:t xml:space="preserve">. Bez njega ga XML
   // normalizacija odbaci kao rubni razmak, pa Word prikaze "Tablica1." umjesto "Tablica 1."
   // (izmjereno otvaranjem izlaza fixera pravim Wordom; opis iza tocke to je vec imao).
@@ -304,6 +304,7 @@ export function elementCaptionFixer(parts: DocxXmlParts, params: ElementCaptionF
   const before = new Map<number, string>();
   const after = new Map<number, string>();
   let bookmarkId = nextBookmarkId(parts.documentXml);
+  const captionLook = captionStyleInfo(parts.stylesXml);
   for (const [ordinalIndex, locatedTarget] of located.sort((a, b) => a.index - b.index).entries()) {
     const { target, index } = locatedTarget;
     const above = body.children[index - 1];
@@ -317,7 +318,9 @@ export function elementCaptionFixer(parts: DocxXmlParts, params: ElementCaptionF
     }
     if (captionIndex >= 0 && !target.replaceManualCaption && !isGeneratedCaption(body.children[captionIndex].xml)) continue;
     const bookmark = bookmarkName(target.id);
-    const caption = replaceBookmarkIds(fieldXml(target.label || labels[target.kind], ordinalIndex + 1, bookmark, target.description, params.numbering, params.captionStyle), bookmarkId++);
+    // Rucni natpis bez stila i boje ostaje crn i kad stil natpisa ima svoju boju (Wordov zadani je plav).
+    const keepColor = captionLook.colored && captionIndex >= 0 && !/<w:(?:pStyle|color)\b/.test(body.children[captionIndex].xml);
+    const caption = replaceBookmarkIds(fieldXml(target.label || labels[target.kind], ordinalIndex + 1, bookmark, target.description, params.numbering, params.captionStyle, { styleId: captionLook.styleId, keepColor }), bookmarkId++);
     if (captionIndex >= 0) remove.add(captionIndex);
     if (target.position === 'above') before.set(index, caption); else after.set(index, caption);
     // Isti izvor ostaje autorov odlomak, s njegovim oblikovanjem i poveznicama.

@@ -1146,10 +1146,20 @@ export interface HeadingParagraphTarget {
 
 /** Id stila naslova koji dokument STVARNO ima. Bez toga bi pStyle pokazivao na nepostojeci stil. */
 export function headingStyleInfo(stylesXml: string, level: number): { styleId: string; colored: boolean } {
-  const found = findStyleByIdOrName(stylesXml, `Heading${level}`, new RegExp(`^\\s*(?:heading|naslov)\\s*${level}\\s*$`, 'i'));
+  return styleInfo(stylesXml, `Heading${level}`, new RegExp(`^\\s*(?:heading|naslov)\\s*${level}\\s*$`, 'i'));
+}
+
+/** Isto za natpis: hrvatski Word stil "caption" sprema kao "Opisslike". */
+export function captionStyleInfo(stylesXml: string): { styleId: string; colored: boolean; exists: boolean } {
+  return styleInfo(stylesXml, 'Caption', /^\s*(?:caption|opis slike)\s*$/i);
+}
+
+function styleInfo(stylesXml: string, defaultId: string, name: RegExp): { styleId: string; colored: boolean; exists: boolean } {
+  const found = findStyleByIdOrName(stylesXml, defaultId, name);
   const color = found?.block.match(/<w:color\b[^>]*w:val="([^"]*)"/)?.[1];
   return {
-    styleId: found?.block.match(/w:styleId="([^"]*)"/)?.[1] ?? `Heading${level}`,
+    styleId: found?.block.match(/w:styleId="([^"]*)"/)?.[1] ?? defaultId,
+    exists: found != null,
     colored: color !== undefined && !/^(?:auto|000000)$/i.test(color),
   };
 }

@@ -80,6 +80,8 @@ export function categoryForSafe(text: string, add: (category: TypographyCategory
   for (const match of text.matchAll(/\s+([,.;:!?])/gu)) {
     const end = (match.index ?? 0) + match[0].length;
     if (/^[\p{L}\p{N}]/u.test(text.slice(end) + following)) continue;
+    // Trotocka i tockice rucnog sadrzaja (`Uvod ....... 3`): razmak ispred niza tocaka nije greska.
+    if (match[1] === '.' && /^\./.test(text.slice(end) + following)) continue;
     add('punctuation-spacing', match.index ?? 0, end, match[1], 'high', ['razmak neposredno prije interpunkcije']);
   }
   for (const match of text.matchAll(/([,;!?])(?=[\p{L}\p{N}])/gu)) {

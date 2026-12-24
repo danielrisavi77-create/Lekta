@@ -20207,6 +20207,15 @@
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
+        "ruleId": "page-numbering-universal / section-insert-intro",
+        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "label": "Numeriranje stranica od Uvoda",
+        "scope": "profil",
+        "target": "Početak od 1 samo u sekciji Uvoda",
+        "params": {},
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
+      },
+      {
         "ruleId": "toc-field-universal",
         "fixerId": "toc-field-fixer",
         "label": "Sadrzaj kao zivo TOC polje",

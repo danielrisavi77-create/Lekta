@@ -7,7 +7,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { buildStandaloneReport } from '../src/ui/standalone-report';
-import { NEMA_SLUZBENIH_PRAVILA, imaSluzbenaPravila, ocjenaRezultata, ocjenaZaIzvoz, ocjenaZapisa } from '../src/ui/official-score';
+import { NEMA_SLUZBENIH_PRAVILA, PREMA_MENTORU, imaSluzbenaPravila, ocjenaRezultata, ocjenaZaIzvoz, ocjenaZapisa } from '../src/ui/official-score';
 import { VERIFIED_PROFILE_REGISTRY } from '../src/profiles/profile-registry';
 import { buildFindingViewModels } from '../src/ui/finding-view-model';
 import { STORAGE_KEYS } from '../src/shared/browser-storage';
@@ -60,6 +60,15 @@ describe('ocjena bez sluzbenih pravila', () => {
     expect(ocjenaRezultata(r)).toBeNull();
     const a = rezultat(A);
     expect(ocjenaZaIzvoz(structuredClone(a), a).score).toBe(100);
+  });
+
+  it('audiovizualni zavrsni: umjesto ocjene stoji da format odreduje mentor', () => {
+    const r = rezultat('fpzg-novinarstvo-zavrsni-av');
+    expect(ocjenaRezultata(r)).toBeNull();
+    const html = buildStandaloneReport(r);
+    expect(html).toContain(PREMA_MENTORU);
+    expect(html).not.toContain('100/100');
+    expect(ocjenaRezultata(rezultat('fpzg-novinarstvo-zavrsni-tekst'))).toBe(100);
   });
 
   it('izvoz: zanemaren nalaz ima svoj naslov i ne broji se u probleme', () => {

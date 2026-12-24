@@ -614,6 +614,9 @@
     "zvu-specijalisticki": "B",
     "zvu-zavrsni": "A"
   },
+  "formatByMentor": [
+    "fpzg-novinarstvo-zavrsni-av"
+  ],
   "pdfLadder": {
     "A-pdf": "provjereno i popravljano prema službenim uputama, dokazano na javnom radu pretvorenom iz PDF-a, ne na izvornom Word dokumentu"
   },

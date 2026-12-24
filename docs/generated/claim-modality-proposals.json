@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "rules": 4007,
+  "rules": 4008,
   "units": 2743,
   "proposals": [
     {
@@ -81971,10 +81971,11 @@
       "sourcePage": "uvodni dio, prije odjeljka 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06)",
       "value": true,
       "quote": "Broje se sve stranice od Uvoda do kraja rada.",
-      "ruleCount": 6,
+      "ruleCount": 7,
       "profileIds": [
         "ffzg-doktorski",
         "fpz-doktorski",
+        "fpzg-doktorski-politologija",
         "geoteh-doktorski",
         "pmf-doktorski",
         "rgnf-doktorski",
@@ -81983,6 +81984,7 @@
       "ruleIds": [
         "ffzg-doktorski--page-number-start-at-intro",
         "fpz-doktorski--page-number-start-at-intro",
+        "fpzg-doktorski-politologija--page-number-start-at-intro",
         "geoteh-doktorski--page-number-start-at-intro",
         "pmf-doktorski--page-number-start-at-intro",
         "rgnf-doktorski--page-number-start-at-intro",
@@ -81995,7 +81997,7 @@
       ],
       "namedScopes": [],
       "writtenModality": {
-        "count": 6,
+        "count": 7,
         "sources": [
           "agent-read"
         ]

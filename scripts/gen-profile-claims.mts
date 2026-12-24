@@ -112,9 +112,9 @@ for (const id of inheritedA) {
 
 // Nazivnici imenovani: 407 iz registra + 3 pravne katedre = 410. Brojaci po slovu se daju ZASEBNO,
 // jer se inace "D 34" (spoj nad registrom) i "D 37" (cijeli artefakt) razilaze bez objasnjenja.
-const registryIds = new Set(
-  (JSON.parse(readFileSync(join(root, 'data/profiles/verified-profiles.json'), 'utf8')) as Array<{ id: string }>).map((p) => p.id),
-);
+const registry = JSON.parse(readFileSync(join(root, 'data/profiles/verified-profiles.json'), 'utf8')) as Array<{ id: string; rules?: { formatByMentor?: boolean } }>;
+const registryIds = new Set(registry.map((p) => p.id));
+const formatByMentor = registry.filter((p) => p.rules?.formatByMentor === true).map((p) => p.id).sort();
 const departmentIds = new Set(
   (JSON.parse(readFileSync(join(root, 'data/profiles/legal-departments.json'), 'utf8')) as Array<{ id: string }>).map((d) => d.id),
 );
@@ -164,6 +164,8 @@ const out = {
   /** Za svaki naslijedjeni A profil: profili na kojima je dokaz izmjeren (T05, `testedProfileIds`). */
   inheritedFrom,
   byProfile,
+  /** Profili ciji format rada odreduje mentor (`rules.formatByMentor`): izracun postoji, ocjena se ne prikazuje. */
+  formatByMentor,
   /** Tekst zasebne razine `A-pdf`, doslovno CLAIM_LABEL_A_PDF iz ledgera. */
   pdfLadder: { 'A-pdf': CLAIM_LABEL_A_PDF },
   /** Broj profila razine `A-pdf`; ne zbraja se u `counts`. */
