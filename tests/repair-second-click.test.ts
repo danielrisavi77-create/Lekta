@@ -10,13 +10,16 @@
  * dokumenta (CLAUDE.md, `detectHeadingStructure`, izmjereno na `local-37-zavrsni`), a gard za nju
  * nije postojao.
  *
- * IZMJERENO 2026-09-04 nad 24 commitane fixture: 22 konvergiraju odmah, DVIJE trebaju drugi krug.
+ * IZMJERENO 2026-09-04 nad 24 commitane fixture: 22 konvergiraju odmah, DVIJE su trebale drugi krug
+ * (danas nijedna, vidi nize).
  * Nijedna ne raste bez kraja i nijedna ne umnaza tekst; obje miruju u trecem krugu.
  *
  *   grf-diplomski-neuskladjen   `required-section-rules` u 1. krugu vrati `stale-anchor`, jer je
  *                               `section-surgery-fixer` u ISTOJ bateriji pomaknuo indekse i sidro
  *                               izracunato iz analize PRIJE popravka vise ne vrijedi. Tek 2. klik
  *                               umetne "sazetak / abstract" i "kljucne rijeci / keywords".
+ *                               Od 2026-12-24 konvergira u jednom kliku: rad nema uvod, pa je to
+ *                               umetanje islo ispred proizvoljnog odlomka i vise se ne nudi.
  *   manual-toc                  `heading-style-fixer` dovrsi naslove tek u 2. krugu, jer se
  *                               detekcija naslova racuna nad dokumentom koji je 1. krug promijenio.
  *                               Od 2026-12-09 konvergira u jednom kliku: zadnja razlika bila je
@@ -60,7 +63,7 @@ import { readZip } from '../src/repair/zip-codec';
 const DOCX_MIME = 'application/vnd.openxmlformats-officedocument.wordprocessingml.document';
 const PROFILE_ID = 'fpzg-politologija-diplomski';
 
-/** Uzorak: sve Word-autorske fixture plus jedina commitana koja pokazuje `stale-anchor` slucaj. */
+/** Uzorak: sve Word-autorske fixture plus commitana koja je do 2026-12-24 pokazivala `stale-anchor` slucaj. */
 const UZORAK: Array<[string, string]> = [
   ['tests/fixtures/docx-word', 'anchor-cases.docx'],
   ['tests/fixtures/docx-word', 'break-and-table.docx'],
@@ -70,8 +73,8 @@ const UZORAK: Array<[string, string]> = [
   ['tests/fixtures/docx', 'grf-diplomski-neuskladjen.docx'],
 ];
 
-/** Zabiljezeno stanje: ove fixture trebaju DRUGI krug. Popis smije samo padati. */
-const TRAZE_DRUGI_KRUG = new Set(['grf-diplomski-neuskladjen.docx']);
+/** Zabiljezeno stanje: fixture koje trebaju DRUGI krug. Popis smije samo padati; od 2026-12-24 je prazan. */
+const TRAZE_DRUGI_KRUG = new Set<string>();
 
 const MAX_KRUGOVA = 4;
 
@@ -140,7 +143,6 @@ describe('drugi klik na Popravi: petlja se zatvara i tekst se ne umnaza', () => 
   it('popis fixtura koje trebaju drugi krug ne raste', () => {
     // Imenovan popis, ne brojka: 2026-08-31 je broj blokatora ostao isti dok se SADRZAJ promijenio,
     // i samo je imenovani popis to uhvatio (CLAUDE.md).
-    expect([...TRAZE_DRUGI_KRUG].sort()).toEqual(['grf-diplomski-neuskladjen.docx']);
-    expect(TRAZE_DRUGI_KRUG.size).toBeLessThanOrEqual(1);
+    expect([...TRAZE_DRUGI_KRUG].sort()).toEqual([]);
   });
 });
