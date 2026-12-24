@@ -6,7 +6,10 @@
 -- list (dospjeli povrati, najvise 25). 'succeeded' je konacan; identitet uplate je nepromjenjiv.
 -- Porijeklo: 0108 iz PR-a #57 (nespojen, ali primijenjen na produkciji, pa ondje tablica i podaci
 -- ostaju, a zamjenjuju se samo tijela), tijela nepromijenjena osim izvora uloge (0218) i
--- jednog uvjeta: povrat se moze zabiljeziti i kad je projekt vec obrisan.
+-- dvije razlike: povrat se moze zabiljeziti i kad je projekt vec obrisan, a refund_id povrata koji je
+-- zavrsio kao 'failed' ili 'canceled' smije zamijeniti novi (Stripe za novi pokusaj daje novi re_).
+-- Zamijenjeni ostaju u previous_refund_ids i ne mogu se vratiti. Bez zamjene bi takav povrat zauvijek
+-- ostao otvoren i trajno zaustavljao brisanje racuna (0223).
 --
 -- Trajni identitet povrata zivi u kanonskoj bazi, ne u logu ili Stripe cacheu.
 -- Samo serverski proces smije mijenjati stanje. Ovaj ugovor ne izvrsava povrat.
@@ -28,6 +31,7 @@ create table if not exists public.katedra_pass_refunds(
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()
 );
+alter table public.katedra_pass_refunds add column if not exists previous_refund_ids text[] not null default '{}';
 alter table public.katedra_pass_refunds enable row level security;
 revoke all on public.katedra_pass_refunds from public,anon,authenticated,service_role;
 grant select on public.katedra_pass_refunds to service_role;
@@ -101,10 +105,12 @@ begin
     or (p_error_code is not null and p_error_code not in('provider_unavailable','refund_identity_conflict','refund_history_ambiguous','creation_window_expired','invalid_provider_response')) then
     raise exception 'Invalid refund evidence' using errcode='22023';
   end if;
-  update public.katedra_pass_refunds set refund_id=coalesce(refund_id,p_refund_id),status=p_status,
+  update public.katedra_pass_refunds set refund_id=coalesce(p_refund_id,refund_id),status=p_status,
+    previous_refund_ids=case when refund_id<>p_refund_id then previous_refund_ids||refund_id else previous_refund_ids end,
     last_error_code=p_error_code,next_check_at=now()+interval '5 minutes',lease_token=null,lease_until=null,updated_at=now()
     where session_id=p_session_id and lease_token=p_lease_token and lease_until>now() and status<>'succeeded'
-      and (refund_id is null or p_refund_id is null or refund_id=p_refund_id);
+      and (refund_id is null or p_refund_id is null or refund_id=p_refund_id
+        or (status in('failed','canceled') and p_refund_id<>all(previous_refund_ids)));
   if not found then raise exception 'Refund lease or identity changed' using errcode='40901'; end if;
 end $$;
 

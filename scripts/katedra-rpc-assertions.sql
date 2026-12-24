@@ -202,8 +202,21 @@ update public.katedra_pass_refunds set next_check_at = now() where session_id = 
 select pg_temp.eq((select count(*)::text from public.list_pending_katedra_pass_refunds()), '1', 'povrat: dospjeli je u redu');
 select pg_temp.eq(public.academic_account_deletion_begin('a0000000-0000-4000-8000-000000000001') ->> 'reason', 'billing_unreconciled', 'brisanje racuna: otvoren povrat zaustavlja');
 update najam set t = (public.claim_katedra_pass_refund('a0000000-0000-4000-8000-000000000001', 'a1000000-0000-4000-8000-000000000001', 'cs_dup', 'pi_dup', 2990, 'eur') ->> 'lease_token')::uuid;
-select public.record_katedra_pass_refund('cs_dup', (select t from najam), 're_smoke1', 'succeeded', null);
-select pg_temp.eq(public.claim_katedra_pass_refund('a0000000-0000-4000-8000-000000000001', 'a1000000-0000-4000-8000-000000000001', 'cs_dup', 'pi_dup', 2990, 'eur') ->> 'refund_id', 're_smoke1', 'povrat: uspjeh je konacan, bez novog povrata');
+select pg_temp.pada($$select public.record_katedra_pass_refund('cs_dup', (select t from najam), 're_smoke2', 'pending', null)$$, '40901', 'povrat: otvoreni povrat se ne zamjenjuje');
+select public.record_katedra_pass_refund('cs_dup', (select t from najam), 're_smoke1', 'failed', null);
+select pg_temp.eq(public.academic_account_deletion_begin('a0000000-0000-4000-8000-000000000001') ->> 'reason', 'billing_unreconciled', 'brisanje racuna: propao povrat zaustavlja dok ga ne zamijeni novi');
+-- Propao povrat zamjenjuje novi; stari ostaje u tragu i ne moze se vratiti.
+create function pg_temp.obnovi() returns uuid language sql as $$ select (public.claim_katedra_pass_refund('a0000000-0000-4000-8000-000000000001', 'a1000000-0000-4000-8000-000000000001', 'cs_dup', 'pi_dup', 2990, 'eur') ->> 'lease_token')::uuid $$;
+update najam set t = pg_temp.obnovi();
+select public.record_katedra_pass_refund('cs_dup', (select t from najam), 're_smoke2', 'canceled', null);
+select pg_temp.eq(public.read_katedra_pass_refund('cs_dup') ->> 'refund_id' || (public.read_katedra_pass_refund('cs_dup') ->> 'previous_refund_ids'), 're_smoke2["re_smoke1"]', 'povrat: zamjena propalog uz trag');
+update najam set t = pg_temp.obnovi();
+select pg_temp.pada($$select public.record_katedra_pass_refund('cs_dup', (select t from najam), 're_smoke1', 'pending', null)$$, '40901', 'povrat: zamijenjeni se ne vraca');
+select public.record_katedra_pass_refund('cs_dup', (select t from najam), null, 'canceled', null);
+select pg_temp.eq(public.read_katedra_pass_refund('cs_dup') ->> 'refund_id' || (public.read_katedra_pass_refund('cs_dup') ->> 'previous_refund_ids'), 're_smoke2["re_smoke1"]', 'povrat: zapis bez oznake ne dira trag');
+update najam set t = pg_temp.obnovi();
+select public.record_katedra_pass_refund('cs_dup', (select t from najam), 're_smoke3', 'succeeded', null);
+select pg_temp.eq(public.claim_katedra_pass_refund('a0000000-0000-4000-8000-000000000001', 'a1000000-0000-4000-8000-000000000001', 'cs_dup', 'pi_dup', 2990, 'eur') ->> 'refund_id', 're_smoke3', 'povrat: uspjeh je konacan, bez novog povrata');
 select pg_temp.eq(public.read_katedra_pass_refund('cs_dup') ->> 'status', 'succeeded', 'povrat: webhook vidi ishod');
 select pg_temp.eq(public.claim_katedra_pass_refund('b0000000-0000-4000-8000-000000000002', 'ffffffff-0000-4000-8000-000000000009', 'cs_obrisan', 'pi_obrisan', 2990, 'eur') ->> 'status', 'requested', 'povrat: obrisan projekt ne sprjecava povrat');
 select pg_temp.pada($$update public.katedra_pass_refunds set amount = 1$$, '42501', 'povrat: ni service_role ne pise izravno');
@@ -444,6 +457,27 @@ insert into public.katedra_billing_attempts (request_id, user_id, project_id, mo
 values ('n7', 'e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001', 'm', 0, 0, 10000, 40000, 'settled', 'unproven', now());
 select pg_temp.kao('service_role');
 select pg_temp.eq(public.record_katedra_billing_usage('e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001', 'n7', 12000, 'm', 5, 1) ->> 'status' || pg_temp.novcanik(), 'already_settled434890', 'zapis potrosnje: kasni dokaz tereti samo razliku');
+-- Novcanik manji od naplate: razlika se racuna od stvarno skinutog. Procjena 77000, u novcaniku 100.
+create temp table prije on commit drop as select balance from public.katedra_wallets where user_id = 'e0000000-0000-4000-8000-000000000005';
+create function pg_temp.zatvori(p_id text) returns void language plpgsql as $$ begin
+  perform pg_temp.kao('service_role');
+  perform public.katedra_mark_pending('e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001', p_id, 77000, 'm');
+  perform set_config('role', 'postgres', true);
+  update public.katedra_wallets set balance = 100 where user_id = 'e0000000-0000-4000-8000-000000000005';
+  update public.katedra_billing_attempts set created_at = now() - interval '25 hours' where request_id = p_id;
+  perform public.katedra_close_stale_pending();
+end $$;
+reset role; select pg_temp.zatvori('n10');
+select pg_temp.eq((select charged || '/' || wallet_charged || '/' from public.katedra_billing_attempts where request_id = 'n10') || pg_temp.novcanik(), '19250/100/0', 'mali novcanik: pamti se stvarno skinuto');
+select pg_temp.kao('service_role');
+select pg_temp.eq(public.katedra_consume('e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001', 'n10', 10, 'm', 5, 1) ->> 'balance', '90', 'mali novcanik: vraca se samo stvarno skinuto');
+reset role; select pg_temp.eq((select charged || '/' || wallet_charged from public.katedra_billing_attempts where request_id = 'n10'), '10/10', 'mali novcanik: zapis nakon povrata');
+select pg_temp.zatvori('n11'); update public.katedra_wallets set balance = 300 where user_id = 'e0000000-0000-4000-8000-000000000005';
+select pg_temp.kao('service_role');
+select public.katedra_consume('e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001', 'n11', 1000, 'm', 5, 1);
+reset role; select pg_temp.eq((select charged || '/' || wallet_charged || '/' from public.katedra_billing_attempts where request_id = 'n11') || pg_temp.novcanik(), '1000/400/0', 'mali novcanik: veca stvarna potrosnja uzima najvise ono cega ima');
+delete from public.katedra_billing_attempts where request_id in ('n10', 'n11');
+update public.katedra_wallets set balance = (select balance from prije) where user_id = 'e0000000-0000-4000-8000-000000000005';
 -- Projekt obrisan nakon rezervacije: naplata se svejedno zatvara; bez rezervacije nema zapisa.
 reset role; insert into public.academic_projects (id, user_id, work_type) values ('e3000000-0000-4000-8000-000000000003', 'e0000000-0000-4000-8000-000000000005', 'seminar');
 insert into public.katedra_request_reservations (request_id, user_id, project_id, estimated_charge, status) values ('n8', 'e0000000-0000-4000-8000-000000000005', 'e3000000-0000-4000-8000-000000000003', 5000, 'released');

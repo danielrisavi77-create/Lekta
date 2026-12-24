@@ -217,6 +217,7 @@ begin
          ((s.j->>'created_at')::timestamptz + interval '1 year')::date,
          jsonb_strip_nulls(jsonb_build_object(
            'payment_intent_id', s.j->'payment_intent_id', 'refund_id', s.j->'refund_id',
+           'previous_refund_ids', s.j->'previous_refund_ids',
            'amount', s.j->'amount', 'currency', s.j->'currency', 'status', s.j->'status',
            'created_at', s.j->'created_at', 'updated_at', s.j->'updated_at'))
   from (select to_jsonb(r) as j from public.katedra_pass_refunds r where r.user_id = p_user_id) s

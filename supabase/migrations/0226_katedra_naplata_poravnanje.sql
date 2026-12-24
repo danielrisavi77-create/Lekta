@@ -56,6 +56,7 @@ declare
   existing public.katedra_billing_attempts%rowtype;
   v_balance bigint;
   v_paid bigint := 0;
+  v_delta bigint;
 begin
   if public.katedra_request_role() <> 'service_role' then
     raise exception 'Only service role may settle AI billing' using errcode = '42501';
@@ -92,8 +93,8 @@ begin
     elsif p_in = 0 and p_out = 0 then
       return jsonb_build_object('status', case when existing.status = 'settled' then 'already_settled' else existing.status end);
     end if;
-    -- Zatvoreno po pravilu za nedokazanu potrosnju: taj je iznos vec skinut, pa se tereti samo razlika.
-    if existing.status = 'settled' then v_paid := existing.charged; end if;
+    -- Zatvoreno po pravilu za nedokazanu potrosnju: tereti se samo razlika prema STVARNO skinutom iznosu.
+    if existing.status = 'settled' then v_paid := coalesce(existing.wallet_charged, existing.charged); end if;
   end if;
 
   insert into public.katedra_wallets (user_id, balance) values (p_user, 0) on conflict (user_id) do nothing;
@@ -112,21 +113,24 @@ begin
     return jsonb_build_object('status', 'pending_reconciliation');
   end if;
 
+  -- Negativna razlika je povrat; pozitivna uzima najvise ono cega ima.
+  v_delta := least(p_charged - v_paid, greatest(v_balance, 0));
   update public.katedra_wallets w
-  set balance = greatest(w.balance - (p_charged - v_paid), 0), updated_at = now()
+  set balance = w.balance - v_delta, updated_at = now()
   where w.user_id = p_user
   returning w.balance into v_balance;
   insert into public.katedra_usage (user_id, model, input_tokens, output_tokens, charged)
   values (p_user, p_model, p_in, p_out, p_charged);
   insert into public.katedra_billing_attempts (
-    request_id, user_id, project_id, model, input_tokens, output_tokens, charged, status, settled_at, settlement_basis
+    request_id, user_id, project_id, model, input_tokens, output_tokens, charged, status, settled_at, settlement_basis, wallet_charged
   ) values (
-    p_request_id, p_user, p_project_id, p_model, p_in, p_out, p_charged, 'settled', now(), 'usage'
+    p_request_id, p_user, p_project_id, p_model, p_in, p_out, p_charged, 'settled', now(), 'usage', v_paid + v_delta
   )
   on conflict (request_id) do update
     set model = excluded.model, input_tokens = excluded.input_tokens, output_tokens = excluded.output_tokens,
         estimated_charge = coalesce(katedra_billing_attempts.estimated_charge, katedra_billing_attempts.charged),
-        charged = excluded.charged, status = 'settled', settled_at = now(), updated_at = now(), settlement_basis = 'usage';
+        charged = excluded.charged, status = 'settled', settled_at = now(), updated_at = now(), settlement_basis = 'usage',
+        wallet_charged = excluded.wallet_charged;
   return jsonb_build_object('status', 'settled', 'balance', v_balance);
 end $$;
 alter function public.katedra_consume(uuid, uuid, text, bigint, text, integer, integer) owner to postgres;
@@ -286,7 +290,7 @@ begin
   insert into public.katedra_usage (user_id, model, input_tokens, output_tokens, charged)
   values (item.user_id, item.model, item.input_tokens, item.output_tokens, item.charged);
   update public.katedra_billing_attempts a
-  set status = 'settled', settlement_basis = 'usage', settled_at = now(), updated_at = now()
+  set status = 'settled', settlement_basis = 'usage', wallet_charged = a.charged, settled_at = now(), updated_at = now()
   where a.request_id = p_request_id;
   return jsonb_build_object('status', 'settled');
 end $$;

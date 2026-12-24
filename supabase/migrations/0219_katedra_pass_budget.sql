@@ -65,7 +65,8 @@ alter table public.katedra_billing_attempts
   drop constraint if exists katedra_billing_attempts_project_id_fkey;
 alter table public.katedra_billing_attempts
   add column if not exists estimated_charge bigint,
-  add column if not exists settlement_basis text check (settlement_basis in ('usage', 'unproven'));
+  add column if not exists settlement_basis text check (settlement_basis in ('usage', 'unproven')),
+  add column if not exists wallet_charged bigint check (wallet_charged >= 0);
 alter table public.katedra_request_reservations
   add column if not exists project_id uuid;
 alter table public.katedra_request_reservations
@@ -95,7 +96,9 @@ create index if not exists katedra_request_reservations_pass_idx
 --   * potrosnja nije poznata (samo procjena): naplacuje se unproven_charge_percent procjene. Procjena
 --     racuna puni dopusteni izlaz s tezinom 5, pa je cetvrtina priblizno njezin ulazni dio. Nije nula,
 --     jer bi prekinut zahtjev inace bio besplatan; nije puna, jer bi student trajno placao procjenu.
--- Ako stvarna potrosnja stigne i kasnije, katedra_consume (0226) ispravlja iznos.
+-- Ako stvarna potrosnja stigne i kasnije, katedra_consume (0226) ispravlja iznos. Zato wallet_charged pamti
+-- koliko je STVARNO skinuto: kad novcanik ima manje od naplate, charged je veci od toga, pa bi razlika
+-- racunata od charged vratila novac koji nikad nije uzet.
 -- Zove se pri svakoj rezervaciji korisnika i iz pg_crona (0226), zato nema provjeru uloge, ali ni
 -- pravo izvrsavanja ni za jednu ulogu API-ja.
 create or replace function public.katedra_close_stale_pending(p_user uuid default null)
@@ -110,6 +113,8 @@ declare
   v_percent integer;
   v_charge bigint;
   v_proven boolean;
+  v_balance bigint;
+  v_taken bigint;
   v_n integer := 0;
 begin
   select s.unproven_after_hours, s.unproven_charge_percent into v_hours, v_percent
@@ -129,15 +134,17 @@ begin
     v_proven := a.input_tokens > 0 or a.output_tokens > 0;
     v_charge := case when v_proven then a.charged
       else ceil(coalesce(a.estimated_charge, a.charged) * v_percent / 100.0)::bigint end;
+    select w.balance into v_balance from public.katedra_wallets w where w.user_id = a.user_id for update;
+    v_taken := greatest(least(coalesce(v_balance, 0), v_charge), 0);
     update public.katedra_wallets w
-    set balance = greatest(w.balance - v_charge, 0), updated_at = now()
+    set balance = w.balance - v_taken, updated_at = now()
     where w.user_id = a.user_id;
     if v_proven then
       insert into public.katedra_usage (user_id, model, input_tokens, output_tokens, charged)
       values (a.user_id, a.model, a.input_tokens, a.output_tokens, v_charge);
     end if;
     update public.katedra_billing_attempts b
-    set status = 'settled', charged = v_charge, settled_at = now(), updated_at = now(),
+    set status = 'settled', charged = v_charge, wallet_charged = v_taken, settled_at = now(), updated_at = now(),
         estimated_charge = case when v_proven then b.estimated_charge else coalesce(b.estimated_charge, b.charged) end,
         settlement_basis = case when v_proven then 'usage' else 'unproven' end
     where b.request_id = a.request_id;
