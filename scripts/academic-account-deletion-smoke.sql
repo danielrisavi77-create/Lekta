@@ -4,7 +4,8 @@
 -- storage.objects i minimalne kopije tablica s ISTIM FK akcijama kao produkcija. Zatim se ucitava
 -- prava migracija i tvrdi ugovor: Storage dokaz, arhiva naplate bez user_id, idempotencija,
 -- izolacija drugog korisnika, fail-closed na neporavnanoj naplati i na ostatku iz kataloga, prava.
--- Sve u transakciji koja se na kraju vraca.
+-- Nakon toga ucitava 0213 (dvaput) i tvrdi zakonske rokove arhive, suzen payload isprava, ciscenje
+-- isteklog i prava. Sve u transakciji koja se na kraju vraca.
 \set ON_ERROR_STOP on
 begin;
 
@@ -193,15 +194,16 @@ insert into public.katedra_billing_attempts (request_id, user_id, project_id, mo
 insert into public.katedra_request_reservations values ('res_A', 'aaaaaaaa-0000-0000-0000-000000000001', 'released');
 insert into public.katedra_wallets (user_id, balance) values
   ('aaaaaaaa-0000-0000-0000-000000000001', 500), ('bbbbbbbb-0000-0000-0000-000000000002', 7);
-insert into public.katedra_topups (user_id, stripe_session_id, tokens, amount_eur) values
-  ('aaaaaaaa-0000-0000-0000-000000000001', 'cs_A', 1000, 9.99);
+-- Datumi isprava su izricit dio ugovora 0213: topup u 23:30 UTC 31.12. je u Zagrebu vec nova godina.
+insert into public.katedra_topups (user_id, stripe_session_id, tokens, amount_eur, created_at) values
+  ('aaaaaaaa-0000-0000-0000-000000000001', 'cs_A', 1000, 9.99, '2026-12-31 23:30:00+00');
 insert into public.katedra_usage (user_id, model, charged) values ('aaaaaaaa-0000-0000-0000-000000000001', 'm', 30);
-insert into public.entitlements (user_id, product_id, order_id, provider, status, work_type, paid_amount_cents, academic_project_id) values
-  ('aaaaaaaa-0000-0000-0000-000000000001', 'katedra_pass_zavrsni', 'ord_A', 'stripe', 'active', 'zavrsni', 4900, 'aaaaaaaa-1111-0000-0000-000000000001');
-insert into public.manual_orders (user_id, product_id, order_id, provider, status) values
-  ('aaaaaaaa-0000-0000-0000-000000000001', 'lekta_x', 'ord_A2', 'manual', 'paid');
-insert into public.checkout_consents (user_id, product_id, consent_text, terms_version) values
-  ('aaaaaaaa-0000-0000-0000-000000000001', 'katedra_pass_zavrsni', 'Pristajem', 'v3');
+insert into public.entitlements (user_id, product_id, order_id, provider, status, work_type, paid_amount_cents, academic_project_id, created_at) values
+  ('aaaaaaaa-0000-0000-0000-000000000001', 'katedra_pass_zavrsni', 'ord_A', 'stripe', 'active', 'zavrsni', 4900, 'aaaaaaaa-1111-0000-0000-000000000001', '2026-03-15 10:00:00+00');
+insert into public.manual_orders (user_id, product_id, order_id, provider, status, created_at) values
+  ('aaaaaaaa-0000-0000-0000-000000000001', 'lekta_x', 'ord_A2', 'manual', 'paid', '2025-07-01 12:00:00+00');
+insert into public.checkout_consents (user_id, product_id, consent_text, terms_version, created_at) values
+  ('aaaaaaaa-0000-0000-0000-000000000001', 'katedra_pass_zavrsni', 'Pristajem', 'v3', '2026-03-15 10:00:00+00');
 insert into public.guarantee_claims (user_id, rule_key, evidence_path, status, resolution, resolved_at) values
   ('aaaaaaaa-0000-0000-0000-000000000001', 'margine', 'aaaaaaaa-0000-0000-0000-000000000001/ev.png', 'approved', 'refund', now());
 insert into public.repair_inflight (user_id) values ('aaaaaaaa-0000-0000-0000-000000000001');
@@ -296,7 +298,8 @@ select pg_temp.assert_eq(
        or source_key like '%aaaaaaaa-0000-0000-0000-000000000001%'),
   '0', 'arhiva nema user_id, naslov ni temu');
 select pg_temp.assert_eq((select payload->>'order_id' from public.billing_retention_archive where source_table = 'entitlements'), 'ord_A', 'arhiva cuva vezu na uplatu');
--- Retencija: najvise 1 godina od dogadaja (odluka vlasnika 2026-12-09), za svaki izvor.
+-- Retencija pod SAMOM 0212 (prije 0213): dogadaj + 1 godina za svaki izvor. 0213 isprave nize
+-- produljuje na zakonski rok, pa ova tvrdnja dokazuje i da 0213 ima sto popraviti.
 select pg_temp.assert_eq(
   (select count(*)::text from public.billing_retention_archive
     where occurred_at is null or retain_until > (occurred_at + interval '1 year')::date),
@@ -352,6 +355,143 @@ end $$;
 select pg_temp.assert_eq((select count(*)::text from public.academic_projects where user_id = 'cccccccc-0000-0000-0000-000000000003'), '1', 'pali finalize vraca brisanje projekta');
 select pg_temp.assert_eq((select status from public.academic_account_deletions d
   where d.subject_ref = public.academic_account_subject_ref('cccccccc-0000-0000-0000-000000000003')), 'storage_pending', 'pali finalize ne mijenja status');
+
+-- ===========================================================================
+-- 0213: rokovi arhive po zakonu (isprave o placanju 31.12. + 11 g., ostalo + 1 g.) i ciscenje
+-- ===========================================================================
+-- Redak koji je 0212 (ili rucni upis) ostavio s nedopustenim poljima u ispravi: 0213 ga mora popraviti.
+insert into public.billing_retention_archive (deletion_id, source_table, source_key, occurred_at, retain_until, payload)
+select d.deletion_id, 'entitlements', 'legacy-ent-1', '2020-05-01 08:00:00+00', '2021-05-01',
+       '{"order_id":"ord_L","paid_amount_cents":1500,"consent_text":"Pristajem","user_email":"x@example.com","fingerprint":"abc"}'::jsonb
+from public.academic_account_deletions d
+where d.subject_ref = public.academic_account_subject_ref('aaaaaaaa-0000-0000-0000-000000000001');
+
+-- Bez pg_crona 0213 mora pasti (55000), ne tiho proci bez ciscenja. Podtransakcija DO bloka ponistava ucinke.
+\set mig0213 `cat supabase/migrations/0213_billing_retention_po_zakonu.sql`
+select length(set_config('smoke.mig0213', :'mig0213', true)) > 0 as migracija_0213_ucitana;
+do $$ begin
+  execute current_setting('smoke.mig0213');
+  raise exception 'FAIL 0213 je prosla bez pg_crona';
+exception when sqlstate '55000' then
+  raise notice 'ok: bez pg_crona 0213 pada';
+end $$;
+
+-- Stub pg_crona (isti kao repair-slot-per-user-smoke.sql): schedule uvijek daje novi jobid.
+create schema cron;
+create table cron.job (jobid bigserial primary key, schedule text not null, command text not null, jobname text unique);
+create function cron.schedule(job_name text, schedule text, command text) returns bigint
+language plpgsql as $$
+declare v bigint;
+begin
+  delete from cron.job where jobname = job_name;
+  insert into cron.job (schedule, command, jobname) values (schedule, command, job_name) returning jobid into v;
+  return v;
+end $$;
+create function cron.unschedule(job_name text) returns boolean
+language plpgsql as $$
+begin
+  delete from cron.job where jobname = job_name;
+  if not found then raise exception 'could not find valid entry for job ''%''', job_name; end if;
+  return true;
+end $$;
+
+\i supabase/migrations/0213_billing_retention_po_zakonu.sql
+create temp table arhiva_prvi as select archive_id, ctid::text as c, retain_until, payload from public.billing_retention_archive;
+create temp table cron_prvi as select jobid from cron.job where jobname = 'purge-billing-retention-archive';
+-- Drugi prolaz: no-op (nijedan redak arhive se ne prepisuje, posao se ne dira).
+\i supabase/migrations/0213_billing_retention_po_zakonu.sql
+select pg_temp.assert_eq(
+  (select count(*)::text from public.billing_retention_archive a join arhiva_prvi p using (archive_id)
+    where a.ctid::text = p.c and a.retain_until = p.retain_until and a.payload = p.payload),
+  (select count(*)::text from public.billing_retention_archive), 'drugi prolaz 0213 ne prepisuje nijedan redak arhive');
+select pg_temp.assert_eq((select jobid::text from cron.job where jobname = 'purge-billing-retention-archive'),
+  (select jobid::text from cron_prvi), 'drugi prolaz 0213 ne dira posao ciscenja');
+select pg_temp.assert_eq((select schedule || ' | ' || command from cron.job where jobname = 'purge-billing-retention-archive'),
+  '50 3 * * * | select public.billing_retention_purge_expired();', 'ciscenje arhive zakazano dnevno');
+
+-- Rokovi postojecih redaka A (arhivirani pod 0212, popravljeni u 0213).
+select pg_temp.assert_eq(
+  (select string_agg(source_table || '=' || retain_until::text, ',' order by source_table, source_key)
+     from public.billing_retention_archive where source_table in ('entitlements', 'manual_orders', 'katedra_topups')),
+  'entitlements=2037-12-31,entitlements=2031-12-31,katedra_topups=2038-12-31,manual_orders=2036-12-31',
+  'isprave o placanju: 31.12. godine dogadaja (Europe/Zagreb) + 11 godina');
+select pg_temp.assert_eq(
+  (select count(*)::text || '/' || count(*) filter (
+      where retain_until = ((occurred_at at time zone 'UTC') + interval '1 year')::date)::text
+     from public.billing_retention_archive where source_table not in ('entitlements', 'manual_orders', 'katedra_topups')),
+  '6/6', 'ostali zapisi: dogadaj + 1 godina');
+select pg_temp.assert_eq(
+  (select count(*)::text from public.billing_retention_archive a, jsonb_object_keys(a.payload) k
+    where k <> all (public.billing_retention_payment_fields(a.source_table))),
+  '0', 'payload isprave nosi samo polja isprave');
+select pg_temp.assert_eq((select payload::text from public.billing_retention_archive where source_key = 'legacy-ent-1'),
+  '{"order_id": "ord_L", "paid_amount_cents": 1500}', 'postojeca isprava ocisceno od consent_text i ostalih polja');
+select pg_temp.assert_eq((select payload->>'paid_amount_cents' || '/' || (payload->>'order_id') from public.billing_retention_archive where source_table = 'entitlements' and source_key <> 'legacy-ent-1'),
+  '4900/ord_A', 'isprava cuva iznos i vezu na uplatu');
+select pg_temp.assert_eq((select payload->>'consent_text' from public.billing_retention_archive where source_table = 'checkout_consents'),
+  'Pristajem', 'pristanak (nije isprava) ostaje 1 godinu s tekstom');
+
+-- Okidac vrijedi i za izmjenu: rok se ne moze rucno produljiti.
+update public.billing_retention_archive set retain_until = '2099-01-01' where source_table = 'checkout_consents';
+select pg_temp.assert_eq((select retain_until::text from public.billing_retention_archive where source_table = 'checkout_consents'),
+  '2027-03-15', 'rucno produljenje roka se ponistava');
+
+-- Novo brisanje NAKON 0213: finalize iz 0212 dobiva nova pravila kroz okidac.
+insert into auth.users values ('eeeeeeee-0000-0000-0000-000000000005');
+insert into public.entitlements (user_id, product_id, order_id, provider, status, work_type, paid_amount_cents, created_at) values
+  ('eeeeeeee-0000-0000-0000-000000000005', 'repair', 'ord_E', 'stripe', 'refunded', 'seminarski', 1900, '2024-02-10 09:00:00+00');
+insert into public.checkout_consents (user_id, product_id, consent_text, terms_version, created_at) values
+  ('eeeeeeee-0000-0000-0000-000000000005', 'repair', 'Pristajem E', 'v3', '2024-02-10 09:00:00+00');
+select pg_temp.assert_eq(public.academic_account_deletion_begin('eeeeeeee-0000-0000-0000-000000000005')->>'status', 'storage_pending', 'begin E');
+select pg_temp.assert_eq(public.academic_account_deletion_finalize('eeeeeeee-0000-0000-0000-000000000005')->>'status', 'ready_for_identity_deletion', 'finalize E');
+select pg_temp.assert_eq(
+  (select string_agg(source_table || '=' || retain_until::text, ',' order by source_table)
+     from public.billing_retention_archive where payload::text like '%E"%' or source_key in (
+       select a.source_key from public.billing_retention_archive a where a.payload->>'order_id' = 'ord_E')),
+  'checkout_consents=2025-02-10,entitlements=2035-12-31', 'finalize nakon 0213: isprava + 11 g., pristanak + 1 g.');
+
+-- Ciscenje: tri strazara upisana mimo okidaca (kao da su zatecena): istekao jucer, istjece danas, sutra.
+alter table public.billing_retention_archive disable trigger billing_retention_archive_policy;
+insert into public.billing_retention_archive (deletion_id, source_table, source_key, occurred_at, retain_until, payload)
+select d.deletion_id, 'checkout_consents', s.k, now(), s.r, '{}'::jsonb
+from public.academic_account_deletions d
+cross join (values ('strazar-jucer', current_date - 1), ('strazar-danas', current_date), ('strazar-sutra', current_date + 1)) s(k, r)
+where d.subject_ref = public.academic_account_subject_ref('aaaaaaaa-0000-0000-0000-000000000001');
+alter table public.billing_retention_archive enable trigger billing_retention_archive_policy;
+create temp table prije_ciscenja as
+  select (select count(*) from public.billing_retention_archive where retain_until < current_date) as istekli,
+         (select count(*) from public.billing_retention_archive where retain_until >= current_date) as zivi;
+grant select on prije_ciscenja to service_role;
+set local role service_role;
+insert into r values ('purge1', to_jsonb(public.billing_retention_purge_expired()));
+reset role;
+select pg_temp.assert_eq((select v::text from r where k = 'purge1'), (select istekli::text from prije_ciscenja), 'purge vraca broj obrisanih (samo istekli)');
+select pg_temp.assert_eq((select count(*)::text from public.billing_retention_archive where retain_until < current_date)
+  || '/' || (select (count(*) = (select zivi from prije_ciscenja))::text from public.billing_retention_archive)
+  || '/' || (select string_agg(source_key, ',' order by source_key) from public.billing_retention_archive where source_key like 'strazar-%'),
+  '0/true/strazar-danas,strazar-sutra', 'purge brise samo istekle (danas jos vrijedi)');
+select pg_temp.assert_eq(public.billing_retention_purge_expired()::text, '0', 'drugi purge je no-op');
+
+-- Prava i sigurnost 0213.
+select pg_temp.assert_eq(has_function_privilege('authenticated', 'public.billing_retention_purge_expired()', 'execute')::text
+  || has_function_privilege('anon', 'public.billing_retention_purge_expired()', 'execute')::text
+  || has_function_privilege('service_role', 'public.billing_retention_purge_expired()', 'execute')::text,
+  'falsefalsetrue', 'purge smije zvati samo service_role');
+select pg_temp.assert_eq(
+  (select string_agg(p.proname || '=' || pg_get_userbyid(p.proowner) || ':' || p.prosecdef::text, ',' order by p.proname)
+     from pg_proc p where p.pronamespace = 'public'::regnamespace and p.proname like 'billing\_retention\_%'),
+  'billing_retention_archive_policy=postgres:false,billing_retention_payload=postgres:false,billing_retention_payment_fields=postgres:false,billing_retention_purge_expired=postgres:true,billing_retention_retain_until=postgres:false',
+  'funkcije 0213: vlasnik postgres, SECURITY DEFINER samo purge');
+select pg_temp.assert_eq(
+  (select count(*)::text from pg_proc p
+     where p.pronamespace = 'public'::regnamespace and p.proname like 'billing\_retention\_%'
+       and p.proconfig is distinct from array['search_path=""']),
+  '0', 'funkcije 0213 imaju prazan search_path');
+select pg_temp.assert_eq(
+  (select count(*)::text from pg_proc p
+     where p.pronamespace = 'public'::regnamespace and p.proname like 'billing\_retention\_%'
+       and (has_function_privilege('authenticated', p.oid, 'execute') or has_function_privilege('anon', p.oid, 'execute'))),
+  '0', 'klijentske uloge nemaju execute ni na jednu funkciju 0213');
 
 rollback;
 \echo 'academic-account-deletion-smoke: SVE TVRDNJE PROSLE'
