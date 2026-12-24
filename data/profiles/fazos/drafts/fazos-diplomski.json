@@ -251,6 +251,28 @@
       "confirmedVia": "ai-1pass-batch"
     },
     {
+      "ruleId": "fazos-diplomski--keyword-languages",
+      "checkId": "keyword-languages",
+      "value": "hr+en",
+      "category": "scope",
+      "label": "Jezik ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "fazos-upute-diplomski-2024",
+      "sourcePage": "PDF str. 4",
+      "quote": "Uz sažetak se navodi četiri do šest ključnih riječi (keywords).",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): jezik ključnih riječi upisuje se prema službenom izvoru; vlasnik izvor nije pojedinačno čitao. Kartica sa sažetkom i ključnim riječima obvezna je na hrvatskom i engleskom jeziku.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "1cbdae23100b323e1ced2ce71724d3d26c276ad4d2a7a1bb558ab550686b668d",
+      "lastVerified": "2026-12-24",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
       "ruleId": "fazos-diplomski--element-caption-rules",
       "checkId": "element-caption-rules",
       "value": {

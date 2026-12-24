@@ -212,6 +212,28 @@
       "confirmedVia": "ai-1pass-batch"
     },
     {
+      "ruleId": "pmf-geologija-graduate--keyword-languages",
+      "checkId": "keyword-languages",
+      "value": "hr+en",
+      "category": "scope",
+      "label": "Jezik ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "pmf-geol-upute-diplomski-2024",
+      "sourcePage": "PDF str. 5",
+      "quote": "Keywords: up to six words, ordered by significance according to the thesis subject",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): jezik ključnih riječi upisuje se prema službenom izvoru; vlasnik izvor nije pojedinačno čitao.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "5ca42167f80ca3f7f1a02468152774efa4000a6565870ad6798f478c995a9dfa",
+      "lastVerified": "2026-12-24",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
       "ruleId": "pmf-geologija-graduate--access-date",
       "checkId": "access-date",
       "value": true,

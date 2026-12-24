@@ -280,11 +280,11 @@ describe('Results Cockpit V1', () => {
     expect(mount.textContent).not.toContain('92');
   });
 
-  it('prikazuje dokument, profil i autoritet izvora u eyebrowu lista presude', () => {
+  it('prikazuje dokument, profil i izvor pravila na listu presude', () => {
     /**
      * Z8: zaglavlje (`cockpit-header`) i zaseban blok autoriteta (`cockpit-authority`) su ukinuti;
-     * sve troje stoji u JEDNOM retku iznad presude. Namjera tvrdnje je ista kao prije: tri podatka
-     * o tome STO je mjereno i PO CEMU moraju biti na ekranu prije presude.
+     * dokument i profil stoje u retku iznad presude, a izvor pravila u ogradi ispod nje. Namjera tvrdnje je ista kao prije: tri podatka
+     * o tome STO je mjereno i PO CEMU moraju biti na ekranu.
      */
     const mount = document.createElement('section');
     const model = buildVisualResultModel(result({ file: { name: 'DIPLOMSKI_RAD.docx' } }));
@@ -293,7 +293,7 @@ describe('Results Cockpit V1', () => {
 
     expect(mount.querySelector('[data-cockpit-eyebrow]')?.textContent).toContain('DIPLOMSKI_RAD.docx');
     expect(mount.textContent).toContain('FPZG / Politologija / Diplomski rad');
-    expect(mount.textContent).toContain('Provjereni fakultetski izvor');
+    expect(mount.textContent).toContain('Pravila provjerena prema službenim izvorima');
   });
 
   it('usmjerava preostale akcije lista presude na postojeće callbacke', () => {
@@ -438,18 +438,37 @@ describe('Z8: stepper, list presude, pager i sekundarni listovi', () => {
     expect(listS.querySelector('[data-cockpit-primary]')?.textContent).not.toContain('Otvori prvi nalaz');
   });
 
-  it('eyebrow spaja ime datoteke, profil i autoritet izvora u jedan redak', () => {
+  it('eyebrow spaja ime datoteke i profil, a izvor pravila stoji samo u ogradi', () => {
     const { mount, model } = renderaj({ file: { name: 'DIPLOMSKI_RAD.docx' } });
     const eyebrow = mount.querySelector('[data-cockpit-eyebrow]')?.textContent ?? '';
 
-    expect(eyebrow).toContain('DIPLOMSKI_RAD.docx');
-    expect(eyebrow).toContain('FPZG / Politologija / Diplomski rad');
-    // AUTORITET IZVORA je `model.authority.label`, a ne `header.authorityLabel` (opseg provjere):
-    // to su dvije razlicite tvrdnje i eyebrow nosi onu o IZVORU.
+    expect(eyebrow).toBe('DIPLOMSKI_RAD.docx · FPZG / Politologija / Diplomski rad');
+    expect(mount.querySelector('[data-cockpit-doc]')?.textContent).toBe('DIPLOMSKI_RAD.docx · ');
+    // ISTA TVRDNJA JEDNOM: ni naljepnica izvora ni cip "potvrdeni" ne ponavljaju ogradu.
     expect(model.authority.label).toBe('Provjereni fakultetski izvor');
-    expect(eyebrow).toContain(model.authority.label);
+    expect(mount.textContent).not.toContain(model.authority.label);
+    expect(mount.textContent).not.toContain('Izvori pravila potvrđeni');
+    expect(mount.querySelector('[data-cockpit-caveat]')?.textContent).toBe('Pravila provjerena prema službenim izvorima');
+    expect(mount.querySelectorAll('[data-cockpit-caveat]')).toHaveLength(1);
     // Zaseban blok autoriteta je ukinut; tvrdnja pada ako se vrati.
     expect(mount.querySelector('[data-cockpit-authority]')).toBeNull();
+  });
+
+  it('pravila fakulteta nisu ucitana: ograda to kaze jednom, obrva ne ponavlja sufiks', () => {
+    const profil = 'FPZG / Novinarstvo / Završni rad · opća provjera (pravila fakulteta nisu učitana)';
+    const { mount, model } = renderaj({ profile: profil, profileStatus: 'generic', details: { ruleAuthority: 'generic' } });
+    const tekst = mount.textContent!.toLowerCase();
+
+    expect(model.authority.kind).toBe('generic');
+    expect(mount.querySelector('[data-cockpit-eyebrow]')?.textContent).toContain('FPZG / Novinarstvo / Završni rad');
+    expect(mount.querySelector('[data-cockpit-caveat]')?.textContent).toBe('Opća provjera: pravila fakulteta nisu učitana.');
+    expect(tekst.split('opća provjera').length - 1).toBe(1);
+    expect(tekst).not.toContain('opće provjere');
+    // Susjedni oblik: opci profil bez tog sufiksa zadrzava svoje ime i drugi razlog.
+    const bez = renderaj({ profile: 'Opći akademski rad', profileStatus: 'generic', details: { ruleAuthority: 'generic' } });
+    expect(bez.mount.querySelector('[data-cockpit-eyebrow]')?.textContent).toContain('Opći akademski rad');
+    expect(bez.mount.querySelector('[data-cockpit-caveat]')?.textContent)
+      .toBe('Opća provjera: nema dovoljno podataka o izvoru pravila za ovaj studij.');
   });
 
   it('redoslijed lista presude je eyebrow -> H1 -> sazetak -> ograda -> gumb + poveznica', () => {
@@ -510,7 +529,6 @@ describe('Z8: stepper, list presude, pager i sekundarni listovi', () => {
     const { mount, model } = renderaj({ profileStatus: 'draft', details: { ruleAuthority: 'institution' } });
 
     expect(model.authority.kind).toBe('limited');
-    expect(mount.querySelector('[data-cockpit-eyebrow]')?.textContent).toContain('Djelomično provjeren izvor');
     expect(mount.querySelector('[data-cockpit-caveat]')?.textContent).toBe(model.authority.description);
     expect(mount.querySelector('[data-cockpit-stamp]')).toBeNull();
     expect(mount.querySelector('.cockpit-marks')?.textContent).toContain('Provjeri izvore pravila');
@@ -566,16 +584,18 @@ describe('Z8: stepper, list presude, pager i sekundarni listovi', () => {
 
     expect(gumb?.dataset.cockpitAction).toBe('simulate-repair');
     expect(gumb?.textContent).toContain('Pregledaj mogućnosti popravka');
-    expect(mount.textContent).toContain('Nema potvrđenih automatskih popravaka. Pregledaj dostupne mogućnosti.');
+    // Nepotvrdenost je napisana TOCNO jednom i vidljiva bez klika.
+    expect(mount.querySelector('.fsum-auto')?.textContent).toBe('Automatski popravci nalaza nisu potvrđeni.');
+    expect(mount.textContent).not.toContain('Nema potvrđenih automatskih popravaka');
     expect(gumb?.dataset.testid).toBe('repair-entry');
   });
 
   it('bez potvrdenih automatskih nalaza ne obecava visu ocjenu automatike', () => {
     const { mount } = renderaj({ details: { triage: { counts: { auto: 0 }, findings: [] } } }, { repairOutlook: OUTLOOK });
     const summary = mount.querySelector('.fsum-auto')?.textContent ?? '';
-    expect(summary).toContain('Automatski popravci nalaza nisu potvrđeni');
+    expect(summary).toBe('Automatski popravci nalaza nisu potvrđeni.');
     expect(summary).not.toContain('automatika može doseći');
-    expect(mount.textContent).toContain('Oznaka AUTO');
+    expect(mount.textContent!.split('nisu potvrđeni').length - 1).toBe(1);
   });
 
   it('bez dostupnog popravka nema oznake ulaza, jer bi tvrdila ponudu koje nema', () => {
@@ -1007,7 +1027,14 @@ describe('opci naspram po-nalaznog ulaza u popravak (popravak drugog kruga, Z8)'
     expect(row?.textContent).toContain('tekstualni okviri');
     expect(row?.textContent).toContain('ugniježđene tablice');
     // M3: redak imenuje provjeru iz fiksnog mapiranja, ne svodi preskoke na jedan zbroj.
-    expect(row?.textContent).toContain('provjere koje nisu obuhvatile sve dijelove: dosljednost');
+    expect(row?.textContent).toBe('Nije provjereno u cijelosti: tekstualni okviri, ugniježđene tablice; provjere: dosljednost.');
+
+    const samoProvjera = document.createElement('section');
+    renderResultsCockpit(samoProvjera, buildVisualResultModel(result({
+      details: { ruleAuthority: 'official-source', inspectionCoverage: { version: 1, status: 'partial', items: [],
+        analyzerSkips: [{ analyzer: 'consistency', count: 2 }], summary: { limitedKinds: 0, limitedOccurrences: 0, analyzerSkips: 2 } } },
+    })), { repairAvailable: false });
+    expect(samoProvjera.querySelector('[data-cockpit-inspection-limit]')?.textContent).toBe('Nije provjereno u cijelosti: dosljednost.');
     expect(row?.textContent).not.toContain('strukturirana preskoka');
     expect(row?.textContent).not.toMatch(/[\u2013\u2014]/);
 

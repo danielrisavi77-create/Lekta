@@ -212,6 +212,28 @@
       "confirmedVia": "ai-1pass-batch"
     },
     {
+      "ruleId": "grafos-zavrsni--keyword-languages",
+      "checkId": "keyword-languages",
+      "value": "hr+en",
+      "category": "scope",
+      "label": "Jezik ključnih riječi",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "grafos-smjernice-2022",
+      "sourcePage": "2. Struktura rada",
+      "quote": "Sažetak (Summary), naslov rada i ključne riječi (Key words) moraju biti napisani na hrvatskom i engleskom jeziku.",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): jezik ključnih riječi upisuje se prema službenom izvoru; vlasnik izvor nije pojedinačno čitao.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "6916e4f1620c6187e79db4a06c9ba23d49fa35e330481e26bbe94282fdf307b3",
+      "lastVerified": "2026-12-24",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
       "ruleId": "grafos-zavrsni--abstract-length",
       "checkId": "abstract-length",
       "value": {
