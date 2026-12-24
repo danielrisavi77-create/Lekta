@@ -49,7 +49,7 @@ describe('Razlog zasto se obvezni dio ne nudi', () => {
     const now = await shown(FPZG, BEZ_UVODA);
     const before = await shown(FPZG, BEZ_UVODA, false);
     expect(availableSections(now.items)).toBe(0);
-    expect(now.card).toBe(`${before.card}. Naslove „sažetak / abstract” i „ključne riječi / keywords” popravak ne umeće: `
+    expect(now.card).toBe(`${before.card} Naslove „sažetak / abstract” i „ključne riječi / keywords” popravak ne umeće: `
       + 'u radu nije prepoznat naslov „Uvod” ni susjedni obvezni dio, pa mjesto umetanja nije sigurno. Dodaj ih ručno.');
     expect(now.manual).toEqual([now.card]);
     const points = ({ result }: typeof now) => ({ score: result.score, checks: result.checks.map((c) => [c.id, c.status, c.earned, c.max, c.detail]) });

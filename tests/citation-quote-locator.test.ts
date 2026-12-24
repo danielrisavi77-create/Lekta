@@ -41,7 +41,7 @@ describe('citation.direct-quote-locator nad fixturom s oba oblika navoda', () =>
       (c: any) => c.id === 'citation.direct-quote-locator',
     );
     expect(provjera, 'provjera lokatora nije emitirana; profil mora imati quoteLocatorRequired').toBeTruthy();
-    expect(provjera.detail).toMatch(/2 mogućih izravnih citata/);
+    expect(provjera.detail).toMatch(/2 moguća izravna citata/);
     expect(provjera.detail).toMatch(/0 bez prepoznate stranice/);
   }, 60_000);
 
