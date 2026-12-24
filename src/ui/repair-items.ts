@@ -1568,14 +1568,14 @@ export function footnoteTypographyRepairableItem(checks: AnalyzedCheck[], profil
 }
 
 /**
- * Prijedlog: fusnote u fontu rada, kad profil propisuje font rada a o fusnotama ne kaze nista.
+ * Prijedlog: fusnote u fontu rada, kad profil propisuje font rada a font fusnota ne (velicinu smije).
  *
  * Izvor (npr. FPZG) trazi da je RAD u Times New Romanu, a fusnote ne spominje, pa ih analiza ne
  * boduje. Student koji je izravno oblikovao samo tijelo dobiva fusnote u Calibriju. Zato je ovo
- * prijedlog uz potvrdu, izvan zadanog popravka, i dira samo font: velicinu fusnota izvor ne odreduje.
+ * prijedlog uz potvrdu, izvan zadanog popravka, i dira samo font.
  */
 export function footnoteFontSuggestionItem(result: any, profile: any): RepairableItem[] {
-  if (footnoteTypographyRepairableItem([], profile).length) return [];
+  if ([profile?.footnoteFont].flat().some(Boolean)) return [];
   const allowed: string[] = (Array.isArray(profile?.font) ? profile.font : []).filter((f: unknown) => typeof f === 'string' && f.trim());
   const noteFont = String(result?.stats?.dominantFootnoteFont || '').trim();
   if (!allowed.length || !(Number(result?.stats?.footnotes) > 0) || !noteFont) return [];
@@ -1590,7 +1590,8 @@ export function footnoteFontSuggestionItem(result: any, profile: any): Repairabl
     params: { fontName, deep: true },
     violated: true,
     requiresConfirmation: true,
-    confirmationText: `Fusnote su u fontu ${noteFont}, a rad treba biti u fontu ${fontName}. Upute fusnote ne spominju, pa je ovo prijedlog. Mijenja se samo font, ne i veličina ni tekst.`,
+    confirmationText: `Fusnote su u fontu ${noteFont}, a rad treba biti u fontu ${fontName}. Upute ne određuju font fusnota, pa je ovo prijedlog. Mijenja se samo font, ne i veličina ni tekst.`,
+    matchKeys: [CHECK_TITLE['footnote-typography']],
   }];
 }
 
