@@ -762,3 +762,14 @@
 .lekta-repair-panel__deep > span:first-of-type { flex: 1 1 0; min-width: 0; }
 .lekta-repair-panel__deep-more { flex: 1 0 100%; }
 .lekta-repair-panel__deep-more > summary { white-space: nowrap; cursor: pointer; }
+
+/* Redci za LaTeX preambulu: dugi redak klize unutar okvira, stranica se ne siri. */
+.lekta-repair-panel .latex-preambula {
+  overflow-x: auto;
+  max-width: 100%;
+  padding: 12px;
+  border: 1px solid currentColor;
+  font-size: 13px;
+  line-height: 1.6;
+  white-space: pre;
+}

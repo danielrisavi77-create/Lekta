@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Lekta lokalno provjerava oblikovanje, strukturu i citate akademskog .docx rada. Učitaj rad; datoteka ostaje na tvom uređaju.">
+<meta name="description" content="Lekta lokalno provjerava oblikovanje, strukturu i citate akademskog rada iz Worda, LibreOfficea ili LaTeX-a. Učitaj rad; datoteka ostaje na tvom uređaju.">
 <meta name="color-scheme" content="light dark">
 <script>try{var _e=document.documentElement,_t=localStorage.getItem('lekta.theme')||'dark';if(_t!=='system')_e.dataset.theme=_t;var _d=JSON.parse(localStorage.getItem('lekta.display')||'{}')||{};if(_d.readingFont&&_d.readingFont!=='default')_e.dataset.readingFont=_d.readingFont;if(_d.contrast==='high')_e.dataset.contrast='high';if(_d.motion==='reduce')_e.dataset.motion='reduce';}catch(e){}</script>
 <title>Lekta: Učitaj rad za lokalnu provjeru</title>
@@ -104,7 +104,7 @@
           <span class="intake-pecat" aria-hidden="true" data-intake-pecat>Čeka provjeru</span>
           <span class="intake-kicker">Provjera forme · lokalno na uređaju</span>
           <h1 class="intake-title" id="intakeTitle">Provjeri <em class="intake-em">formu<svg viewBox="0 0 300 12" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M3 7 Q 30 2, 60 7 T 118 7 T 176 7 T 234 7 T 295 7"/></svg></em> rada prema pravilima svog fakulteta</h1>
-          <p class="intake-lead">Učitaj .docx i dobit ćeš:</p>
+          <p class="intake-lead">Učitaj rad i dobit ćeš:</p>
           <ul class="intake-tocke">
             <li><b>Nalaze</b> o oblikovanju, strukturi i citatima</li>
             <li><b>Ocjenu forme</b>, ne sadržaja</li>
@@ -120,11 +120,11 @@
           <!-- IME GUMBA SE IZRICE (`aria-label`), ne skuplja iz sadrzaja. Dokument se moze
                odabrati odmah; rok i fakultet su neobavezni kontekst koji se moze dopuniti
                naknadno. `/rad/` bez potvrde prepoznaje fakultet iz rada. -->
-          <div class="intake-paper__gumb" role="button" tabindex="0" aria-label="Odaberi .docx dokument ili ga ispusti ovdje" aria-controls="intakeFile" aria-describedby="intakeHint intakeMeta" aria-disabled="false">
+          <div class="intake-paper__gumb" role="button" tabindex="0" aria-label="Odaberi rad (.docx, .odt ili .pdf) ili ga ispusti ovdje" aria-controls="intakeFile" aria-describedby="intakeHint intakeMeta" aria-disabled="false">
             <span class="intake-akcija">
-              <span class="intake-cta">Odaberi <b>.docx</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M19 12l-7 7-7-7"/></svg></span>
+              <span class="intake-cta">Odaberi <b>rad</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M19 12l-7 7-7-7"/></svg></span>
               <span class="intake-hint" id="intakeHint">ili ispusti dokument ovdje</span>
-              <span class="intake-hint-dodir" aria-hidden="true">Word dokument (.docx) s ovog uređaja</span>
+              <span class="intake-hint-dodir" aria-hidden="true">Word, LibreOffice ili PDF s ovog uređaja</span>
             </span>
           </div>
           <!-- MALI PECAT ROKA (Z32 tocka 2): padne na list kad je rok upisan ili izricito nepoznat.
@@ -146,7 +146,7 @@
         </dl>
         <p>U drugoj verziji promijenjeni su font, veličina slova, prored i poravnanje. Nakon vlastitih izmjena odaberi „Učitaj novu verziju ovog rada” za usporedbu.</p>
       </details>
-      <input class="intake-file-input" id="intakeFile" type="file" tabindex="-1" aria-hidden="true" accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
+      <input class="intake-file-input" id="intakeFile" type="file" tabindex="-1" aria-hidden="true" accept=".docx,.odt,.pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/vnd.oasis.opendocument.text,application/pdf">
     </div>
 
     <section class="intake-deadline">
@@ -204,7 +204,7 @@
 
     <!-- JEDAN MONO REDAK ISPOD PAPIRA (Z7): sto se prima, sto ne treba i gdje pise kako radi.
          Granica uploada OSTAJE u njemu (`data-upload-limit`, gard tests/intake-entry-boundary.test.ts). -->
-    <p class="intake-meta" id="intakeMeta">.docx · do <strong data-upload-limit>dopuštene veličine</strong> · bez prijave · <a href="/saznaj-vise/#how">Kako radi?</a></p>
+    <p class="intake-meta" id="intakeMeta">.docx, .odt ili .pdf (i LaTeX) · do <strong data-upload-limit>dopuštene veličine</strong> · bez prijave · <a href="/saznaj-vise/#how">Kako radi?</a></p>
     <p class="intake-status" id="intakeStatus" aria-live="polite" aria-atomic="true"></p>
     <p class="intake-continue" id="intakeContinue" hidden></p>
   </div>
@@ -264,7 +264,7 @@
       </details>
       <details>
         <summary>Trebam li račun ili prijavu?</summary>
-        <p>Ne za lokalnu provjeru. Odaberi .docx i kreni; dokument se analizira u pregledniku.</p>
+        <p>Ne za lokalnu provjeru. Odaberi rad i kreni; dokument se analizira u pregledniku.</p>
       </details>
       <details>
         <summary>Provjerava li Lekta plagijat ili kvalitetu teksta?</summary>

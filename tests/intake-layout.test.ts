@@ -145,7 +145,7 @@ describe('Z7 papir ulaza: sedam elemenata predloska', () => {
   it('CTA nosi MJERU predloska (14px, .02em), ali postojeci glas', () => {
     const cta = doc.querySelector('.intake-cta');
     expect(cta, 'nema CTA-a').not.toBeNull();
-    expect(tekst(cta)).toBe('Odaberi .docx');
+    expect(tekst(cta)).toBe('Odaberi rad');
     // Od 2026-10-06 rok je neobavezan kontekst: staticki markup je vec spreman za upload,
     // a JS samo potvrduje isto pravilo. Time nema prvog kadra koji lazno trazi rok.
     expect(tekst(doc.querySelector('.intake-hint'))).toBe('ili ispusti dokument ovdje');
@@ -167,7 +167,7 @@ describe('Z7 papir ulaza: sedam elemenata predloska', () => {
   it('ispod papira stoji JEDAN redak, s granicom uploada i s "Kako radi?"', () => {
     const meta = doc.getElementById('intakeMeta');
     expect(meta, 'nema retka ispod papira').not.toBeNull();
-    expect(tekst(meta)).toBe('.docx · do dopuštene veličine · bez prijave · Kako radi?');
+    expect(tekst(meta)).toBe('.docx, .odt ili .pdf (i LaTeX) · do dopuštene veličine · bez prijave · Kako radi?');
     // Granica uploada OSTAJE (predlozak je nije imao jer ne zna za uredajno ovisan iznos).
     expect(meta!.querySelector('[data-upload-limit]')).not.toBeNull();
     expect(meta!.querySelector('a[href="/saznaj-vise/#how"]')).not.toBeNull();
@@ -644,7 +644,7 @@ describe('Z7 a11y: zaglavlje, kicker, naslov, uvod i podnozje nisu u gumbu', () 
 
   const TEKSTOVI = [
     'Provjeri formu rada prema pravilima svog fakulteta',
-    'Učitaj .docx i dobit ćeš',
+    'Učitaj rad i dobit ćeš',
     'Nepregledano',
     'Ulazni list',
     // Z32: tri recenice koraka su otisle s koracima (vidi prvi describe); pribor uz list je nova
@@ -784,7 +784,7 @@ describe('A-08 i A-09: istinit promo i upload na dodir', () => {
 
   it('A-09: opis za dodir postoji uz sakriveni natpis za ispustanje, a ponasanje mjeri gate-mutations-intake-touch', () => {
     const dodir = ulaz().querySelector('.intake-hint-dodir');
-    expect(tekst(dodir)).toBe('Word dokument (.docx) s ovog uređaja');
+    expect(tekst(dodir)).toBe('Word, LibreOffice ili PDF s ovog uređaja');
     expect(dodir!.getAttribute('aria-hidden')).toBe('true');
   });
 });

@@ -177,6 +177,8 @@ export function loadAnalyzerDocument(file: File): Promise<AnalyzerDocumentAdmiss
 import { emitAnalyzerDocumentSettled, subscribeAnalyzerDocumentSettled, emitAnalyzerResultReady, emitRepairPanelReady } from './analyzer-document-events';
 import { coarsePointer, deviceMemoryGb, effectiveUploadCap, isLikelyMobile, motionReduced, withViewTransition } from './environment-signals';
 import { privacyPrijelazHtml } from './privacy-state';
+import { uploadKind } from '../import/upload-format';
+import { uvezi } from './upload-import';
 import type { ServerDeliveryVerdict } from './server-repair-delivery';
 import { enterRepairPhase, leaveRepairPhase, wireRepairPhase } from './repair-phase';
 import { repairRateLimitMessage } from '../report/repair-rate-limit-message';
@@ -428,7 +430,9 @@ export const workspaceViews={
 function setFile(file: any,programmatic=false){
   if(file!==selectedDocx)findingStates.clear();
   const err=$('#dropError'),clearErr=()=>{if(err){err.textContent='';err.classList.add('hidden')}$('#dropzone').classList.remove('has-error')};
- const _cap=effectiveUploadCap();if(file&&(!file.name.toLowerCase().endsWith('.docx')||file.size>_cap)){const tooBig=file.size>_cap,isDoc=/\.doc$/i.test(file.name),isMacroExt=/\.(docm|dotm)$/i.test(file.name),msg=tooBig?`Dokument je veći od ${Math.round(_cap/1024/1024)} MB${isLikelyMobile()?' (na mobitelu je granica niža radi memorije; za velike dokumente otvori na računalu)':''}.`:isMacroExt?'Dokumenti s makronaredbama (.docm i .dotm) nisu podržani. U Wordu spremi rad kao .docx bez makronaredbi.':isDoc?'Stariji .doc format nije podržan. U Wordu odaberi Datoteka pa Spremi kao i odaberi .docx.':'Odaberi Word dokument u .docx formatu.';$('#fileInput').value='';if(err){err.textContent=msg;err.classList.remove('hidden')}$('#dropzone').classList.add('has-error');toast(msg);emitAnalyzerDocumentSettled({kind:'rejected',file,message:String(msg||'')});return}
+ const _cap=effectiveUploadCap(),odbij=(msg: string)=>{$('#fileInput').value='';if(err){err.textContent=msg;err.classList.remove('hidden')}$('#dropzone').classList.add('has-error');toast(msg);emitAnalyzerDocumentSettled({kind:'rejected',file,message:msg})};
+ if(file&&file.size>_cap)return odbij(`Dokument je veći od ${Math.round(_cap/1024/1024)} MB${isLikelyMobile()?' (na mobitelu je granica niža radi memorije; za velike dokumente otvori na računalu)':''}.`);
+ if(file&&uploadKind(file.name)!=='docx'){const token=++_intakeToken;clearErr();void uvezi(file).then((f)=>{if(token===_intakeToken)setFile(f,programmatic)},(e)=>{if(token===_intakeToken)odbij(e.message)});return}
  if(file!==selectedDocx)citations.fileChanged(file,programmatic);
  clearErr();skrijNapomenu();$('#detectBadge')?.replaceChildren();profileConflict='';readingProfile=!!file;_detectToken++;
  selectedDocx=file||null;$('#dropEmpty').classList.toggle('hidden',!!file);$('#selectedFile').classList.toggle('hidden',!file);$('#dropzone').classList.toggle('has-file',!!file);$('#analyzeBtn').disabled=true;setWizardStep(file?2:1,!!file);
@@ -519,7 +523,7 @@ function updateSubmissionContextFields(){renderDeadlineFields(runtimeDocument(),
 function auxState(el: any,state: any,label: any){if(!el)return;el.className=`file-state ${state||''}`;el.textContent=label}
 function updatePackageUi(){
  const phase=currentSubmissionPhase(),unit=$('#unitSelect')?.value,showMeta=unit==='pravo'&&['after','full'].includes(phase),showAv=isFpzgAvProfile();$('#metadataFileCard')?.classList.toggle('hidden',!showMeta);$('#avFileCard')?.classList.toggle('hidden',!showAv);updateSubmissionContextFields();
- if($('#wordUploadTitle'))$('#wordUploadTitle').textContent=showAv?'Učitaj prateći tekst u Wordu':'Učitaj rad u Wordu';if($('#wordUploadDescription')){const _capMb=Math.round(effectiveUploadCap()/1024/1024);$('#wordUploadDescription').textContent=showAv?`Prateći tekst · najviše ${_capMb} MB`:`Word (.docx), do ${_capMb} MB`}
+ if($('#wordUploadTitle'))$('#wordUploadTitle').textContent=showAv?'Učitaj prateći tekst u Wordu':'Učitaj rad';if($('#wordUploadDescription')){const _capMb=Math.round(effectiveUploadCap()/1024/1024);$('#wordUploadDescription').textContent=showAv?`Prateći tekst · najviše ${_capMb} MB`:`Word, LibreOffice ili PDF, do ${_capMb} MB`}
  if(selectedPdf){$('#pdfMeta').textContent=`${selectedPdf.name} · ${(selectedPdf.size/1024/1024).toFixed(2)} MB · lokalno`;auxState($('#pdfState'),'ready','odabran');$('#removePdf').classList.remove('hidden')}else{$('#pdfMeta').textContent=phase==='document'?'PDF nije potreban za radnu provjeru.':showAv?'Dodaj konačni PDF pratećeg teksta ako se predaje uz audiovizualni rad.':'Dodaj konačni PDF za predajni preflight.';auxState($('#pdfState'),phase==='document'?'':'warn','nije odabran');$('#removePdf').classList.add('hidden')}
  if(selectedMetadataDocx){$('#metadataMeta').textContent=`${selectedMetadataDocx.name} · ${(selectedMetadataDocx.size/1024/1024).toFixed(2)} MB · lokalno`;auxState($('#metadataState'),'ready','odabran');$('#removeMetadata').classList.remove('hidden')}else{$('#metadataMeta').textContent=showMeta?'Pravni fakultet nakon obrane: zaseban Word s dvojezičnim sažetkom i ključnim riječima.':'Za profile i faze koji ga zahtijevaju.';auxState($('#metadataState'),showMeta?'warn':'','nije odabran');$('#removeMetadata').classList.add('hidden')}
  if(selectedAvFile){$('#avMeta').textContent=`${selectedAvFile.name} · ${(selectedAvFile.size/1024/1024).toFixed(2)} MB · samo lokalno evidentirano`;auxState($('#avState'),'ready','evidentirano');$('#removeAv').classList.remove('hidden')}else{$('#avMeta').textContent='Za audiovizualni završni rad Novinarstva. Datoteka se samo lokalno evidentira.';auxState($('#avState'),showAv?'warn':'','nije odabran');$('#removeAv').classList.add('hidden')}
@@ -1684,7 +1688,7 @@ async function renderRepairSection(r: any){
   // se prvi put zove SINKRONO odmah nakon poziva ove funkcije (renderResult), dok je mount jos prazan
   // -> #repairEntry ostajao trajno skriven i kad panel ispod stvarno ima sadrzaj. try/finally hvata
   // SVAKI izlaz iz ove funkcije (i rane return-ove kad nema stavki, gdje ponovni izracun ostaje no-op).
-  if(r===currentResult&&!r?.demo&&!mount.childElementCount)RP.renderRepairEmpty(mount,RP.razlogBezPopravka(r),()=>{backToWizardFromResult(2);openProfileSheet()});
+  if(r===currentResult&&!r?.demo&&!mount.childElementCount)RP.renderRepairEmpty(mount,RP.razlogBezPopravka(r),()=>{backToWizardFromResult(2);openProfileSheet()},analyzedProfile);
   if(r===currentResult){renderRepairCta(r);renderResultsCockpitForResult(r);}
  }
 }
