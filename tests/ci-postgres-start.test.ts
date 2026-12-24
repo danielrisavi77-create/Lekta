@@ -46,7 +46,7 @@ function pokreni(pada: string[], spremna = true, izvornik = skripta) {
       PG_SPREMNOST_PAUZA: '0',
     },
   });
-  const pozivi = existsSync(dnevnik) ? readFileSync(dnevnik, 'utf8').trim().split('\n') : [];
+  const pozivi = existsSync(dnevnik) ? readFileSync(dnevnik, 'utf8').trim().split(/\r?\n/) : [];
   return { status: r.status, stderr: r.stderr, pozivi };
 }
 
@@ -84,7 +84,7 @@ describe.skipIf(process.platform === 'win32')('scripts/ci-postgres-start.sh', ()
 
 describe('db-smoke.yml', () => {
   it('pokrece bazu skriptom prije prvog psql koraka, bez services i continue-on-error', () => {
-    const raw = readFileSync(join(root, '.github', 'workflows', 'db-smoke.yml'), 'utf8');
+    const raw = readFileSync(join(root, '.github', 'workflows', 'db-smoke.yml'), 'utf8').replace(/\r/g, '');
     const posao = (parse(raw) as { jobs: Record<string, { services?: unknown; steps: { run?: string }[] }> }).jobs['db-smoke'];
     const runovi = posao.steps.map((s) => s.run ?? '');
     const start = runovi.indexOf('bash scripts/ci-postgres-start.sh');
