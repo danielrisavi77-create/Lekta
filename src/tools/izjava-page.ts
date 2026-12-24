@@ -2,6 +2,7 @@
 // statement.ts (tipizirano, testabilno); ovdje samo vezanje forme, pregled i ispis. Bez mreze.
 import '../shared/ui-boot';
 import '../shared/premium.css'; // premium vizualizacije vise ne dolaze kroz ui-boot
+import '../config/network-browser';
 import './tool-analytics';
 import { buildStatement, statementText } from './statement';
 import { statementDoc, docxBlob } from '../docx/docx-writer';

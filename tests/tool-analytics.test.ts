@@ -13,6 +13,7 @@ const DEFAULT_ENDPOINT = 'https://zrrjttizjyfcxmcpgzml.supabase.co/functions/v1/
 const BANNER_ID = 'lekta-tool-consent-banner';
 
 async function loadFresh() {
+  await import('../src/config/network-browser'); // kao Lektine stranice alata (DAN-1660)
   return import('../src/tools/tool-analytics');
 }
 
