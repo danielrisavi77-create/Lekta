@@ -10,6 +10,7 @@
  */
 import { applyDemotion, type ScoreBase } from './advisory-levers';
 import type { RuleEntry } from './profile-schema';
+import type { SectionPlaces } from '../analysis/required-sections-structure';
 
 // Dinamicki uvoz (top-level await): advisory mapa ostaje izvan pocetnog statickog grafa ulaza `rad`.
 // Modul se ne evaluira dok mapa nije ucitana, pa applyBakedAdvisory nikad ne vidi praznu mapu i ne
@@ -118,12 +119,15 @@ export function repairEntriesFor(id: string | null | undefined): RuleEntry[] {
 }
 
 /**
- * Nudi li profil umetanje obveznih dijelova. Uvjet je isti kao u `requiredSectionsRepairableItem`
- * (gard: tests/required-section-reason.test.ts). Za razliku od `repairEntriesFor` ne baca: slaganje
- * profila radi i bez repair unosa, a tada analiza samo ne dodaje objasnjenje.
+ * Sto analiza smije znati o umetanju obveznih dijelova: nudi li se i gdje ga izvor trazi. Uvjet ponude je isti
+ * kao u `requiredSectionsRepairableItem` (gard: tests/required-section-reason.test.ts). Za razliku od
+ * `repairEntriesFor` ne baca: slaganje profila radi i bez repair unosa, a tada analiza ne dobije nista od toga.
  */
-export function offersSectionInsert(id: string): boolean {
+export function sectionInsertRules(id: string): { sectionInsertOffered?: true; sectionPlaces?: SectionPlaces } {
   const entries = _primedRepair.get(id) ?? _repairMap?.[id] ?? [];
-  return entries.some((e) => e.checkId === 'required-section-rules'
+  const entry = entries.find((e) => e.checkId === 'required-section-rules'
     && (e.status === 'verified' || e.status === 'advisory') && !!e.sourceId && !!e.sourcePage && !!e.quote);
+  if (!entry) return {};
+  const place = (entry.value as { place?: SectionPlaces } | null | undefined)?.place;
+  return { sectionInsertOffered: true, ...(place ? { sectionPlaces: place } : {}) };
 }

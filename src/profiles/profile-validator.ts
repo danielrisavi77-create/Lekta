@@ -1,6 +1,7 @@
 import type { ThesisProfile } from './profile-schema';
 import { FIXER_IDS } from '../repair/apply-fixers';
 import { ACADEMIC_YEAR_RE } from './academic-year';
+import { isRequiredSectionKind, SECTION_PLACES } from '../analysis/required-sections-structure';
 
 export interface ProfileValidationError {
   profileId: string;
@@ -38,6 +39,18 @@ export function validateProfiles(profiles: ThesisProfile[]): ProfileValidationEr
           errors.push({
             profileId: profile.id,
             message: `Pravilo ${entry.ruleId}: academicYear "${entry.academicYear}" nije oblika "2025./2026." s uzastopnim godinama.`,
+          });
+        }
+      }
+      // Nepoznat dio ili mjesto bi se tiho citao kao "ispred uvoda", pa bi umetanje otislo na krivu stranu.
+      const place = entry.checkId === 'required-section-rules' ? (entry.value as { place?: unknown } | null | undefined)?.place : undefined;
+      if (place !== undefined) {
+        const rows = place && typeof place === 'object' && !Array.isArray(place) ? Object.entries(place) : [];
+        const bad = rows.filter(([kind, where]) => !isRequiredSectionKind(kind) || !(SECTION_PLACES as readonly unknown[]).includes(where));
+        if (!rows.length || bad.length) {
+          errors.push({
+            profileId: profile.id,
+            message: `Pravilo ${entry.ruleId}: place mora po poznatom dijelu reci ${SECTION_PLACES.join(' ili ')} (neispravno: ${JSON.stringify(bad.length ? Object.fromEntries(bad) : place)}).`,
           });
         }
       }

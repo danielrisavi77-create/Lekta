@@ -15,7 +15,7 @@ import { describe, expect, it } from 'vitest';
 import { readZip } from '../src/repair/zip-codec';
 import { analyzeFixture, resolveProfile } from '../src/analysis/golden-entry';
 import { VERIFIED_PROFILE_REGISTRY } from '../src/profiles/profile-registry';
-import { repairEntriesFor , ensureRepairMapHeavy } from '../src/profiles/profile-runtime-maps';
+import { repairEntriesFor , ensureRepairMapHeavy, sectionInsertRules } from '../src/profiles/profile-runtime-maps';
 
 // repair-map je lijen; ucitaj ga prije prvog repairEntriesFor u ovom modulu.
 await ensureRepairMapHeavy();
@@ -24,6 +24,7 @@ import type { RepairableItem } from '../src/ui/repair-panel';
 import { applyFixers, type FixerRequest } from '../src/repair/apply-fixers';
 import { PAPER_SIZE_TITLE_PREFIX } from '../src/analysis/check-fixer-map';
 import { buildDocxFile, type DocSpec, type ParaSpec } from './helpers/docx-builder';
+import { BEFORE_REFERENCES } from '../src/analysis/required-sections-structure';
 import { NEMA_UVODA } from './helpers/required-section-safe-place';
 
 const DOCX_MIME = 'application/vnd.openxmlformats-officedocument.wordprocessingml.document';
@@ -201,16 +202,23 @@ const sectionRequest = (sections: readonly SectionCandidate[]): FixerRequest => 
 /** Ponude obveznih dijelova koje je krug stvarno umetnuo i provjerio, po profilu. */
 const checkedOffers = new Map<string, number>();
 
-/** Svaki ponudjeni dio zavrsi na svojem mjestu: prednji ispred uvoda, prilozi na kraju rada. */
+/**
+ * Svaki dio zavrsi na strani koju trazi profil (`place`): bez zapisa ispred uvoda, `end` i prilozi na kraju rada
+ * redom profila. `before-references` se u ovom radu, bez istovrsnog susjeda, ne nudi.
+ */
 async function assertSectionOffers(profileId: string, bytes: Uint8Array, result: { details: Record<string, any> }): Promise<void> {
-  const missing = missingSections(result);
-  expect(missing.filter((candidate) => !candidate.insertionAnchor), `${profileId}: uz uvod svaki dio ima mjesto`).toEqual([]);
+  const all = missingSections(result);
+  const places: Record<string, string> = sectionInsertRules(profileId).sectionPlaces ?? {};
+  const unplaced = all.filter((candidate) => places[candidate.kind] === 'before-references');
+  expect(unplaced.map(({ warnings }) => warnings), `${profileId}: razlog`).toEqual(unplaced.map(() => [BEFORE_REFERENCES]));
+  const missing = all.filter((candidate) => !unplaced.includes(candidate));
+  expect(all.filter((candidate) => !candidate.insertionAnchor), `${profileId}: uz uvod mjesto nema samo dio ispred literature`).toEqual(unplaced);
   if (!missing.length) return;
   const request = sectionRequest(missing);
   const texts = await documentTexts(bytes);
   const inserted = await applyFixers(bytes, [request]);
   expect(inserted.integrityFailure ?? null, profileId).toBeNull();
-  const labels = (atEnd: boolean) => missing.filter((candidate) => (candidate.kind === 'appendices') === atEnd).map((candidate) => candidate.label);
+  const labels = (atEnd: boolean) => missing.filter((candidate) => (candidate.kind === 'appendices' || places[candidate.kind] === 'end') === atEnd).map((candidate) => candidate.label);
   expect(await documentTexts(inserted.docxBytes), `${profileId}: mjesto obveznih dijelova`).toEqual([...labels(false), ...texts, ...labels(true)]);
   expect((await applyFixers(inserted.docxBytes, [request])).changelog, `${profileId}: drugi prolaz umetanja`).toEqual([]);
   checkedOffers.set(profileId, missing.length);
@@ -225,7 +233,7 @@ describe('Repair Engine closed-loop profilna matrica', () => {
   });
 
   it.each(cases)('$profileId: detektira, popravlja i ponovno provjerava sve osnovne opcije', async ({ profileId, entries }) => {
-    const profile = resolveProfile(profileId) as Record<string, unknown>;
+    const profile = { ...resolveProfile(profileId), ...sectionInsertRules(profileId) } as Record<string, unknown>;
     const runtimeEntries = repairEntriesFor(profileId);
     // includeNonViolated izvodi params istim putem kao "uskladi sve" u UI-ju.
     // To je vazno za recommended stavke, ciji cilj dolazi iz entry.value.
@@ -233,7 +241,7 @@ describe('Repair Engine closed-loop profilna matrica', () => {
     const stylesXml = buildBrokenStyles(expectedItems, entries, profile);
     const spec = { ...buildBrokenSpec(expectedItems, entries), stylesXml };
     const input = buildDocxFile(spec, `${profileId}-closed-loop.docx`);
-    const before = await analyzeFixture(input, { profileId });
+    const before = await analyzeFixture(input, { profileId, profile });
     const items = buildRepairableItems(before.checks, profile, runtimeEntries);
     const expectedByRule = targetEntries(entries);
 
@@ -251,7 +259,7 @@ describe('Repair Engine closed-loop profilna matrica', () => {
     expect(applied.changelog.length, `${profileId}: barem jedna stavka mora stvarno promijeniti dokument`).toBeGreaterThan(0);
 
     const outputFile = new File([applied.docxBytes], `${profileId}-closed-loop-fixed.docx`, { type: DOCX_MIME });
-    const after = await analyzeFixture(outputFile, { profileId });
+    const after = await analyzeFixture(outputFile, { profileId, profile });
     const afterTexts = await documentTexts(applied.docxBytes);
     expect(afterTexts, `${profileId}: tekst se ne smije promijeniti`).toEqual(beforeTexts);
 

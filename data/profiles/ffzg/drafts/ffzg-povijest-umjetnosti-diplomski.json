@@ -286,6 +286,11 @@
       "ruleId": "ffzg-povijest-umjetnosti-diplomski--required-section-rules",
       "checkId": "required-section-rules",
       "value": {
+        "place": {
+          "summary-hr": "end",
+          "abstract": "end",
+          "keywords-en": "end"
+        },
         "order": [
           "originality-statement",
           "appendices",
@@ -306,7 +311,7 @@
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "ffzg-povum-diplomski-2016",
-      "sourcePage": "str. 5-6, odjeljak 7.1. Struktura rada",
+      "sourcePage": "str. 6-7, odjeljak 7.1. Struktura rada",
       "quote": "IZJAVA O AUTENTIČNOSTI RADA sadrži tekst kojim student vlastoručnim potpisom potvrđuje da niti jedan dio diplomskog rada nije izravno preuzet iz literature bez navođenja korištenih izvora... PRILOZI podrazumijevaju sav materijal koji je potrebno priložiti u svrhu cjelovitosti diplomskoga rada... POPIS SLIKOVNIH PRILOGA je numerirani popis svih reprodukcija, ilustracija i shema korištenih u diplomskome radu... Na kraju rada donosi se SUMMARY (sažetak na engleskom jeziku) ispod kojega se navode KEY WORDS (ključne riječi na engleskom jeziku).",
       "status": "advisory",
       "scored": false,
