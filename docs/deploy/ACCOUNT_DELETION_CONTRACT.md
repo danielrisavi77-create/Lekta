@@ -27,8 +27,18 @@ uspjeha vraca pohranjeni ishod (`replayed: true`). Pozivi istog korisnika serija
 
 Povrat Passa sa statusom `failed` ili `canceled` drzi `billing_unreconciled` dok novac stvarno nije vracen:
 
-    select session_id, payment_intent_id, refund_id, status, amount from public.katedra_pass_refunds
-    where status in ('failed', 'canceled');
+    select session_id, payment_intent_id, refund_id, status, last_error_code, amount from public.katedra_pass_refunds
+    where status in ('failed', 'canceled', 'needs_review');
+
+Za `needs_review` prvo pogledaj `last_error_code`:
+
+- `provider_unavailable`: Stripe nije odgovorio. Ne diraj nista; posao iz koraka 4 ponovno procita povrat i vrati mu
+  stvarni status. Ako je to `failed` ili `canceled`, nastavi od koraka 1.
+- `refund_history_ambiguous` ili bilo koji drugi: za istu uplatu postoji vise povrata ili podaci ne odgovaraju. Koraci
+  1 do 4 to NE rjesavaju i brisanje racuna stoji. Ne radi novi povrat: u Stripeu zbroji sto je vec vraceno. Zakljucenje
+  takvog retka trazi zasebnu provjeru i zahvat, jer posao iz koraka 4 ne moze sam odluciti koji je povrat pravi.
+
+Koraci za `failed` i `canceled`:
 
 1. U Stripeu za isti `payment_intent_id` napravi novi povrat punog iznosa i zapisi njegov `re_`.
 2. U SQL editoru zamijeni oznaku. Stara ostaje u `previous_refund_ids`:
