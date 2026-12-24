@@ -384,13 +384,13 @@ describe('introSectionItem (numeriranje od Uvoda: umetni prijelom sekcije)', () 
     expect(introSectionItem(RESULT(3, [{}], provjera('fail')), { requirePageNumbers: true })).toEqual([]);
   });
 
-  it('vise sekcija: nudi samo kad brojeva nema, a uz vlastito zaglavlje nikad', () => {
+  it('nudi se samo ono sto fixer moze izvesti (introNumbering iz analize)', () => {
     const profile = { checkPageNumberStartAtIntro: true, pageNumberAlignment: 'right' };
     expect(introSectionItem(RESULT(3, [{}, {}]), profile)).toEqual([]);
     const bezBrojeva = RESULT(3, [{}, {}], [{ title: 'Brojevi stranica', status: 'fail' }] as AnalyzedCheck[]);
     expect(introSectionItem(bezBrojeva, profile)).toHaveLength(1);
-    const sectionStructure = { sections: [{ headers: { default: 'rId7' } }, {}] };
-    expect(introSectionItem({ ...bezBrojeva, details: { ...bezBrojeva.details, sectionStructure } }, profile)).toEqual([]);
+    const uz = (introNumbering: string) => introSectionItem({ ...bezBrojeva, details: { ...bezBrojeva.details, sectionStructure: { introNumbering } } }, profile);
+    expect([uz('ready').length, uz('blocked').length, uz('done').length]).toEqual([1, 0, 0]);
   });
 
   it('popravak sekcija ne vraca brojanje na 1 na vodoravnoj stranici ni ne daje rimske brojeve cijelom radu', () => {

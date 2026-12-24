@@ -567,12 +567,12 @@
         "font-fixer",
         "line-spacing-fixer",
         "alignment-fixer",
+        "section-insert-fixer",
         "bibliography-repair-fixer",
         "citation-bibliography-sync-fixer",
         "final-document-inspector-fixer",
         "field-integrity-fixer",
         "consistency-fixer",
-        "section-surgery-fixer",
         "required-section-fixer",
         "link-doi-fixer"
       ],
@@ -701,11 +701,11 @@
         "line-spacing-fixer",
         "paper-size-fixer",
         "alignment-fixer",
+        "section-insert-fixer",
         "bibliography-repair-fixer",
         "final-document-inspector-fixer",
         "field-integrity-fixer",
-        "consistency-fixer",
-        "section-surgery-fixer"
+        "consistency-fixer"
       ],
       "changedFixerIds": [
         "font-fixer",
@@ -768,11 +768,11 @@
       "droppedEntryCount": 0,
       "removedByFixers": [],
       "offeredFixerIds": [
+        "section-insert-fixer",
         "bibliography-repair-fixer",
         "final-document-inspector-fixer",
         "field-integrity-fixer",
-        "consistency-fixer",
-        "section-surgery-fixer"
+        "consistency-fixer"
       ],
       "changedFixerIds": [],
       "targetedCheckCount": 0,
@@ -910,6 +910,7 @@
         "margins-fixer",
         "paper-size-fixer",
         "page-number-alignment-fixer",
+        "section-insert-fixer",
         "heading-format-fixer",
         "footnote-typography-fixer",
         "final-document-inspector-fixer",
@@ -1032,11 +1033,11 @@
       "droppedEntryCount": 0,
       "removedByFixers": [],
       "offeredFixerIds": [
+        "section-insert-fixer",
         "bibliography-repair-fixer",
         "final-document-inspector-fixer",
         "field-integrity-fixer",
-        "consistency-fixer",
-        "section-surgery-fixer"
+        "consistency-fixer"
       ],
       "changedFixerIds": [],
       "targetedCheckCount": 0,
@@ -1214,11 +1215,11 @@
         "line-spacing-fixer",
         "paper-size-fixer",
         "alignment-fixer",
+        "section-insert-fixer",
         "bibliography-repair-fixer",
         "final-document-inspector-fixer",
         "field-integrity-fixer",
-        "consistency-fixer",
-        "section-surgery-fixer"
+        "consistency-fixer"
       ],
       "changedFixerIds": [
         "font-fixer",
@@ -1358,6 +1359,7 @@
         "line-spacing-fixer",
         "paper-size-fixer",
         "alignment-fixer",
+        "section-insert-fixer",
         "toc-field-fixer",
         "final-document-inspector-fixer",
         "field-integrity-fixer",

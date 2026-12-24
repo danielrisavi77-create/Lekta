@@ -1,3 +1,4 @@
+import { planIntroNumbering } from '../repair/intro-numbering';
 import { attr } from '../utils/helpers.ts';
 
 export type SectionOrientation = 'portrait' | 'landscape' | 'unknown';
@@ -50,6 +51,8 @@ export interface SectionStructure {
   version: 1;
   sections: SectionCandidate[];
   warnings: string[];
+  /** Moze li popravak postaviti numeriranje od Uvoda; isti izracun kao fixer (`intro-numbering.ts`). */
+  introNumbering: 'ready' | 'done' | 'blocked';
   summary: {
     sections: number;
     landscape: number;
@@ -300,6 +303,14 @@ export function analyzeSectionStructure(input: SectionStructureInput): SectionSt
     version: 1,
     sections,
     warnings: globalWarnings,
+    introNumbering: planIntroNumbering({
+      documentXml: input.documentXml ?? '',
+      relsXml: parts['word/_rels/document.xml.rels'] ?? '',
+      contentTypesXml: parts['[Content_Types].xml'] ?? '',
+      settingsXml: parts['word/settings.xml'],
+      headerFooterParts: Object.fromEntries(Object.entries(parts).filter(([name]) => /^word\/(?:header|footer)\d*\.xml$/.test(name))),
+      existingNames: Object.keys(parts),
+    }).status,
     summary: {
       sections: sections.length,
       landscape: sections.filter((section) => section.geometry.orientation === 'landscape').length,

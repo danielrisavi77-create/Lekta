@@ -2585,30 +2585,6 @@ function paragraphPlainText(documentXml: string, start: number, endPos: number):
     .replace(/&apos;/g, "'");
 }
 
-// Umetni prijelom sekcije (marker <w:p><w:pPr>{markerSectPr}</w:pPr></w:p>) NEPOSREDNO PRIJE prvog
-// odlomka NA RAZINI TIJELA ciji tekst zadovoljava matches() (npr. "Uvod"). Kao
-// insertSectionBreakBeforeParagraph, ali sidro se RE-DERIVIRA iz TRENUTNOG documentXml po tekstu,
-// ne iz anal-time indeksa (adversarial K6/K7 HIGH): raniji fixer u istoj bateriji -- npr.
-// empty-paragraph-fixer koji BRISE odlomke -- pomakne anal-time indeks pa bi prijelom pao na krivi
-// odlomak. "prevStart" je PRETHODNI odlomak NA RAZINI TIJELA (preskace ugnjezdene <w:p> iz okvira).
-//
-// applied:false kad: dokument ima <w:sectPrChange> (praceni sectPr); nema odlomka koji zadovoljava
-// matches() na razini tijela; taj odlomak je PRVI na razini tijela (nema prednjeg dijela za rimske
-// listove); sam ciljni odlomak VEC ima sectPr u pPr (idempotencija); ili odlomak neposredno PRIJE
-// njega vec ima sectPr (prijelom vec tocno prije Uvoda).
-export function insertSectionBreakBeforeHeading(
-  documentXml: string,
-  matches: (paragraphText: string) => boolean,
-  markerSectPr: string,
-): { xml: string; applied: boolean } {
-  if (/<w:sectPrChange\b/.test(documentXml)) return { xml: documentXml, applied: false };
-  const heading = locateBodyHeading(documentXml, matches);
-  // Bez ikakvog sadrzaja prije Uvoda, ili kad je prijelom vec na granici: no-op.
-  if (!heading?.hasFrontMatter || heading.ownsSectPr || heading.breakBefore) return { xml: documentXml, applied: false };
-  const marker = `<w:p><w:pPr>${markerSectPr}</w:pPr></w:p>`;
-  return { xml: documentXml.slice(0, heading.start) + marker + documentXml.slice(heading.start), applied: true };
-}
-
 /** Prvi odlomak na razini tijela ciji tekst zadovoljava matches(), s podacima o granici prije njega. */
 export function locateBodyHeading(
   documentXml: string,

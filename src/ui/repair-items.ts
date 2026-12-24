@@ -1307,7 +1307,8 @@ export function sectionSurgeryRepairableItem(result: any, profile: any): Repaira
   const rules = ruleEntry.value || {};
   const twips = (cm: unknown): number | undefined => typeof cm === 'number' && Number.isFinite(cm) ? Math.round(cm / 2.54 * 1440) : undefined;
   // Rad u jednoj sekciji nema zaseban prednji dio: rimski bi brojevi dobio cijeli rad. Numeriranje od Uvoda ondje radi section-insert,
-  // a "drugacija prva stranica" ima smisla samo uz postojece zaglavlje ili podnozje (inace mu zatvara put).
+  // a "drugacija prva stranica" ima smisla samo uz postojece zaglavlje ili podnozje. Kad numeriranje od Uvoda moze
+  // samo postaviti prvu stranicu (`ready`), ono pritom cuva tekst zaglavlja na naslovnici, pa mu se ovdje ne prethodi.
   // Pocetak od 1 dobiva samo sekcija koja pocinje Uvodom: prije je svaka vodoravna stranica u tijelu brojanje vracala na 1.
   const intro = result?.details?.introParagraphIndex;
   const podjela = typeof intro === 'number' ? sectionNumberingTargets(result.details.sections, intro) : null;
@@ -1326,7 +1327,7 @@ export function sectionSurgeryRepairableItem(result: any, profile: any): Repaira
       const format = rules.appendices.numbering === 'letters' ? 'upperLetter' : rules.appendices.numbering === 'roman' ? 'upperRoman' : 'decimal';
       add('set-numbering', `Prilozi: ${rules.appendices.numbering} numeriranje`, { numbering: { format, start: Number(rules.appendices.restartAt || 1) } });
     }
-    if (candidate.ordinal === 0 && imaRub(candidate) && (rules.frontMatter?.differentFirstPage || rules.frontMatter?.removePageNumberFromTitlePage || rules.headersFooters?.differentFirstPage)) add('set-title-page', 'Different First Page, naslovnica bez broja', { enabled: true });
+    if (candidate.ordinal === 0 && imaRub(candidate) && structure.introNumbering !== 'ready' && (rules.frontMatter?.differentFirstPage || rules.frontMatter?.removePageNumberFromTitlePage || rules.headersFooters?.differentFirstPage)) add('set-title-page', 'Different First Page, naslovnica bez broja', { enabled: true });
     if (candidate.ordinal > 0 && rules.mainMatter?.margins) {
       const marginsTwips = Object.fromEntries(Object.entries(rules.mainMatter.margins).flatMap(([key, value]) => { const result = twips(value); return result === undefined ? [] : [[key, result]]; }));
       if (Object.keys(marginsTwips).length) add('set-geometry', 'Primijeni profilne margine ove sekcije', { marginsTwips });
@@ -1602,20 +1603,20 @@ export function introSectionItem(result: any, profile: any): RepairableItem[] {
   if (profile?.checkPageNumberStartAtIntro !== true && !shema) return [];
   const introIdx = result?.details?.introParagraphIndex;
   if (typeof introIdx !== 'number' || introIdx < 2) return [];
-  // Vlastito zaglavlje, podnozje ili "drukcija prva stranica" fixer ne dira (NO_OP), pa se ni ne nudi.
   const sections = result?.details?.sections;
   if (!Array.isArray(sections) || !sections.length) return [];
-  const rubovi: any[] = result?.details?.sectionStructure?.sections ?? [];
-  if (rubovi.some((s) => s.differentFirstPage || [s.headers, s.footers].some((r) => r?.default || r?.first || r?.even))) return [];
+  // Isti izracun kao fixer: sto on ne moze izvesti bez gubitka autorova teksta, ne nudi se.
+  const stanje = result?.details?.sectionStructure?.introNumbering;
+  if (stanje === 'blocked' || stanje === 'done') return [];
   const bezBrojeva = (result?.checks ?? []).some((check: AnalyzedCheck) => check.title === 'Brojevi stranica' && check.status === 'fail');
-  // Vise sekcija: samo kad brojeva uopce nema. Postojece brojeve uz prijelom na Uvodu ureduje K4 stavka.
-  if (sections.length > 1 && !bezBrojeva) return [];
+  // Postojece brojeve uz prijelom vec na Uvodu ureduje K4 stavka, gdje je profil nudi.
+  if (!bezBrojeva && (stanje === undefined ? sections.length > 1 : pageNumberingRepairableItem(result, profile).length)) return [];
   const checks: AnalyzedCheck[] = result?.checks ?? [];
   const startStatus = checkStatusForDimension(checks, 'page-number-start');
   // violated: numeriranje od Uvoda nije potvrdjeno (status != 'pass' ili check ne postoji).
   const violated = profile.checkPageNumberStartAtIntro === true
     ? startStatus !== 'pass'
-    : bezBrojeva;
+    : bezBrojeva || stanje === 'ready';
   // RE-05: align se IZVODI iz profila (isti pageNumberAlignment kao pageNumberAlignmentRepairableItem),
   // ne hardkodira na 'center'. Prije je popravak umetao CENTRIRAN broj dok su SVI profili koji ovu
   // stavku nude (checkPageNumberStartAtIntro) istodobno trazili broj DESNO: popravak je sam sebi
