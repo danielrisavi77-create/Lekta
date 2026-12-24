@@ -1,5 +1,5 @@
 import { els, first, textOf } from '../utils/helpers.ts';
-import { parseXml } from '../docx/parser.ts';
+import { bodyParagraphs, parseXml } from '../docx/parser.ts';
 import { captionBodyFromDom, captionListOffers, withoutCaptionListEntries, type CaptionListOffer } from './caption-lists.ts';
 
 export type ElementKind = 'table' | 'figure' | 'chart';
@@ -182,7 +182,8 @@ const REFERENCE_STEMS: Record<ElementKind, string[]> = {
   chart: ['grafikon(?:a|u|e|om|ima)?', 'charts?'],
 };
 
-function referenceRegex(kind: ElementKind): RegExp {
+/** Isti izraz potvrdjuje uputu i u popravku, na istom rasponu broja. */
+export function referenceRegex(kind: ElementKind): RegExp {
   const labels = REFERENCE_STEMS[kind].join('|');
   // `d` daje tocne indekse skupina, pa se raspon BROJA ne mora pogadjati pretragom po tekstu.
   return new RegExp(`\\b(?:${labels})\\s+(?:broj\\s+)?(\\d+(?:\\.\\d+)*)\\b`, 'gdiu');
@@ -213,7 +214,8 @@ export function analyzeElementStructure(doc: Document, paragraphs: readonly Para
   const allChildren = body ? childElements(body) : [];
   const indexInBody = new Map<Element, number>(allChildren.map((node, index) => [node, index]));
   const children = body ? bodyChildren(body) : [];
-  const allParagraphNodes = els(doc, 'w:p');
+  // `paragraph.index` broji `bodyParagraphs`, bez udvojenog zapisa okvira u `mc:Fallback`.
+  const allParagraphNodes: Element[] = bodyParagraphs(doc);
   const paragraphByNode = new Map<Element, ParagraphLike>();
   for (const [index, node] of allParagraphNodes.entries()) {
     const paragraph = paragraphs.find((entry) => entry.index === index + 1);
