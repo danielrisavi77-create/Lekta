@@ -9565,6 +9565,7 @@ describe('mutacijsko testiranje: garda stvarno grizu', () => {
    * Jedna brojka umjesto rucnog pregleda. Kad se doda gard, doda se i mutacija; kad broj padne,
    * netko je uklonio mutaciju umjesto da popravi gard.
    */
+  // 93 s samo na mirnom stroju (izmjereno 2026-12-24); 120 s pada pod opterecenjem.
   it('N od N mutacija uhvaceno, i broj mutacija ne smije pasti', () => {
     const caught = MUTATIONS.filter((m) => m.cleanBefore() && m.caught());
     expect(caught).toHaveLength(MUTATIONS.length);
@@ -9572,7 +9573,7 @@ describe('mutacijsko testiranje: garda stvarno grizu', () => {
   // Zbirni prolaz ponovno izvrsava stotine mutacija. Vitest 4 provjerava i
   // sinkroni timeout; izmjereno 16 s bez opterecenja, 30 s uz diskovni rad.
   // Pojedinacne mutacije zadrzavaju zadani rok i sve negativne kontrole.
-  }, 120_000);
+  }, 300_000);
 
   /**
    * Anti-regresija na najgori nacin da ovaj test oslabi: da sve mutacije vjezbaju JEDNU os. Prva

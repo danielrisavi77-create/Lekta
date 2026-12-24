@@ -185,6 +185,8 @@ describe('prepoznavanje procesa', () => {
     npxVitest: '"C:\\Program Files\\nodejs\\node.exe" "C:\\Program Files\\nodejs/node_modules/npm/bin/npx-cli.js" vitest run tests/a.test.ts',
     tinypool: '"C:\\Program Files\\nodejs\\node.exe" --conditions development --conditions node C:\\Users\\PC\\Desktop\\Lekta\\node_modules\\tinypool\\dist\\entry\\process.js',
     pwTestServer: '"C:\\Program Files\\nodejs\\node.EXE" node_modules\\@playwright\\test\\cli.js test-server -c playwright.config.ts --host 127.0.0.1',
+    pwMcpNpx: '"C:\\Program Files\\nodejs\\node.exe" "C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npx-cli.js" "@playwright/mcp@latest"',
+    pwMcpCli: '"node" "C:\\Users\\PC\\AppData\\Local\\npm-cache\\_npx\\9833c18b2d85bc59\\node_modules\\.bin\\..\\@playwright\\mcp\\cli.js"',
     npmCheck: '"C:\\Program Files\\nodejs\\node.exe" "C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npm-cli.js" run check',
   };
 
@@ -198,6 +200,11 @@ describe('prepoznavanje procesa', () => {
     expect(isTestRunnerCommand(MEASURED.npmCheck)).toBe(false);
     expect(isTestRunnerCommand(MEASURED.tinypool)).toBe(false);
     expect(isTestRunnerCommand(MEASURED.pwTestServer)).toBe(false);
+    // Mirujuci @playwright/mcp posluzitelj nije pokretac (izmjereno 2026-12-24).
+    expect(isTestRunnerCommand(MEASURED.pwMcpNpx)).toBe(false);
+    expect(isTestRunnerCommand(MEASURED.pwMcpCli)).toBe(false);
+    // Negativna kontrola: @playwright/test i dalje jest pokretac.
+    expect(isTestRunnerCommand('node C:/nodejs/node_modules/npm/bin/npx-cli.js @playwright/test test')).toBe(true);
     expect(isTestRunnerCommand('node C:/wt/wf-vitest-fix/scripts/x.mjs')).toBe(false);
     expect(isTestRunnerCommand(null)).toBe(false);
   });
