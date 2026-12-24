@@ -19,6 +19,28 @@ export interface Issue {
    * te dvije veze sucelje ne zna ni sto je izmjereno ni postoji li popravak.
    */
   checkId?: string | null;
+  /**
+   * Odlomci u kojima je kvar: 1-based, ista osnova kao `preview.paragraphs[].index` (DAN-1653).
+   * Sortirano, bez duplikata, najvise `MAX_ISSUE_PARAGRAPHS`. Za nalaz u fusnoti to je odlomak s
+   * njezinom oznakom, za tablicu njezin prvi odlomak. Izostaje kad nalaz vrijedi za cijeli rad ili
+   * kad se mjesto ne zna pouzdano. Postavlja ga samo `atParagraphs`.
+   */
+  paragraphs?: number[];
+}
+
+/** Gornja granica popisa mjesta: dug popis ne pomaze citatelju, a rezultat ide kroz `postMessage`. */
+export const MAX_ISSUE_PARAGRAPHS = 100;
+
+/** Sortirani jedinstveni 1-based indeksi, odrezani na `MAX_ISSUE_PARAGRAPHS`. */
+export function paragraphList(indices: Iterable<number | null | undefined>): number[] {
+  const valid = [...new Set(indices)].filter((n): n is number => Number.isInteger(n) && (n as number) >= 1);
+  return valid.sort((a, b) => a - b).slice(0, MAX_ISSUE_PARAGRAPHS);
+}
+
+/** Isti nalaz s mjestima; bez ijednog valjanog mjesta vraca nalaz bez polja. */
+export function atParagraphs(found: Issue, indices: Iterable<number | null | undefined>): Issue {
+  const paragraphs = paragraphList(indices);
+  return paragraphs.length ? { ...found, paragraphs } : found;
 }
 
 export interface Check {

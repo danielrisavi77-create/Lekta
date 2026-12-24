@@ -48,7 +48,10 @@ export interface SectionMeasurement {
 /** Oznaka fusnote: id, odlomak, JEDNOZNAKOVNI interpunkcijski susjedi (ne tekst), stil. */
 export interface FootnoteMarkerMeasurement {
   id: number;
+  /** Redni broj medju SVIM `w:p`, i potisnutim; nije osnova pregleda. */
   paragraph: number;
+  /** Odlomak s oznakom u osnovi `preview.paragraphs[].index`; izostaje kad se ne zna pouzdano. */
+  bodyParagraph?: number;
   before: string;
   after: string;
   italic: boolean;
@@ -88,6 +91,8 @@ export interface ZeroSpacingMeasurement {
   knownCount: number;
   badCount: number;
   badSamples: Array<{ index: number | string; before: number | null; after: number | null }>;
+  /** Odlomci tijela koji odstupaju (za fusnote: odlomci s oznakom), osnova `preview.paragraphs[].index`. */
+  badParagraphs?: number[];
 }
 
 /**
@@ -148,6 +153,8 @@ export interface StructureMeasurements {
   manualTocEntryCount: number;
   /** Broj praznih odlomaka. */
   emptyParagraphs: number;
+  /** Doslovno prazni odlomci izravno u tijelu (bez slika, polja, prijeloma i celija). */
+  blankParagraphs?: number[];
 }
 
 export interface DocumentMeasurements {

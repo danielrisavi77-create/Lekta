@@ -17,7 +17,7 @@
  * pushala; pozivatelj ih ubacuje na ISTOJ poziciji (insertion order je ugovor goldena).
  */
 // Eksplicitne .ts ekstenzije: Deno-dijeljen modul (vidi formatting.ts).
-import { makeCheck, issue, unmeasurableCheck } from '../checks.ts';
+import { atParagraphs, makeCheck, issue, unmeasurableCheck } from '../checks.ts';
 import type { StructureEvalMeasurements } from './measurements.ts';
 
 /** Blok "Brojevi stranica" + poravnanje + naslovnica bez broja + numeriranje od Uvoda. */
@@ -116,7 +116,7 @@ export function evaluateHeadingHierarchy(m: StructureEvalMeasurements, profile: 
  // koji `auditHeadingRules` vec koristi ("Nema dovoljno Heading/Naslov odlomaka"), i ne kaznjava:
  // vadi provjeru i iz brojnika i iz nazivnika.
  if(!styledHeadingCount)return[makeCheck('structure','Hijerarhija naslova','warn',0,0,'Nema odlomaka u stilu Heading/Naslov, pa se hijerarhija ne moze provjeriti')];
- return[makeCheck('structure','Hijerarhija naslova',profile.scoreStructure===false?'pass':jumps.length?'warn':'pass',profile.scoreStructure===false?0:(jumps.length?Math.max(1,6-jumps.length):6),profile.scoreStructure===false?0:6,jumps.length?`${jumps.length} moguća preskakanja razine`:`${styledHeadingCount} naslova prepoznato`,jumps.length?issue('warning','structure','Naslovi preskaču razinu hijerarhije',jumps.slice(0,5).map(p=>`odlomak ${p.index}: ${p.excerpt.slice(0,55)}`).join('; ')):null)];
+ return[makeCheck('structure','Hijerarhija naslova',profile.scoreStructure===false?'pass':jumps.length?'warn':'pass',profile.scoreStructure===false?0:(jumps.length?Math.max(1,6-jumps.length):6),profile.scoreStructure===false?0:6,jumps.length?`${jumps.length} moguća preskakanja razine`:`${styledHeadingCount} naslova prepoznato`,jumps.length?atParagraphs(issue('warning','structure','Naslovi preskaču razinu hijerarhije',jumps.slice(0,5).map(p=>`odlomak ${p.index}: ${p.excerpt.slice(0,55)}`).join('; ')),jumps.map(p=>p.index)):null)];
 }
 
 /**
@@ -125,7 +125,7 @@ export function evaluateHeadingHierarchy(m: StructureEvalMeasurements, profile: 
  */
 export function evaluateHeadingDepth(m: StructureEvalMeasurements, profile: any): any[] {
  const checks: any[]=[];
- if(profile.maxDecimalLevels){const tooDeep=m.structure.tooDeepParagraphs;const depthOk=!tooDeep.length;checks.push(makeCheck('structure','Dubina decimalnog numeriranja',profile.scoreStructure===false?'pass':depthOk?'pass':'warn',profile.scoreStructure===false?0:(depthOk?3:1),profile.scoreStructure===false?0:3,depthOk?`Nisu pronađeni naslovi dublji od ${profile.maxDecimalLevels} razine`:`${tooDeep.length} naslova ima više od ${profile.maxDecimalLevels} razine`,depthOk?null:issue('warning','structure','Previše razina numeriranja naslova',tooDeep.slice(0,5).map(p=>`odlomak ${p.index}: ${p.excerpt.slice(0,70)}`).join('; '),'Naslovi')))}
+ if(profile.maxDecimalLevels){const tooDeep=m.structure.tooDeepParagraphs;const depthOk=!tooDeep.length;checks.push(makeCheck('structure','Dubina decimalnog numeriranja',profile.scoreStructure===false?'pass':depthOk?'pass':'warn',profile.scoreStructure===false?0:(depthOk?3:1),profile.scoreStructure===false?0:3,depthOk?`Nisu pronađeni naslovi dublji od ${profile.maxDecimalLevels} razine`:`${tooDeep.length} naslova ima više od ${profile.maxDecimalLevels} razine`,depthOk?null:atParagraphs(issue('warning','structure','Previše razina numeriranja naslova',tooDeep.slice(0,5).map(p=>`odlomak ${p.index}: ${p.excerpt.slice(0,70)}`).join('; '),'Naslovi'),tooDeep.map(p=>p.index))))}
  return checks;
 }
 
@@ -145,5 +145,5 @@ export function evaluateTocPresent(m: StructureEvalMeasurements, profile: any): 
 export function evaluateEmptyParagraphs(m: StructureEvalMeasurements): any[] {
  const empty=m.structure.emptyParagraphs,paragraphsLen=m.counts.paragraphs;
  const emptyRatio=paragraphsLen?empty/paragraphsLen:0,emptyOk=emptyRatio<.18;
- return[makeCheck('elements','Prazni odlomci','pass',0,0,`${empty} praznih odlomaka (${Math.round(emptyRatio*100)}%)`,emptyOk?null:issue('info','elements','Dokument sadrži mnogo praznih odlomaka','Za razmake koristi postavke odlomka umjesto višestrukog pritiskanja tipke Enter.'))];
+ return[makeCheck('elements','Prazni odlomci','pass',0,0,`${empty} praznih odlomaka (${Math.round(emptyRatio*100)}%)`,emptyOk?null:atParagraphs(issue('info','elements','Dokument sadrži mnogo praznih odlomaka','Za razmake koristi postavke odlomka umjesto višestrukog pritiskanja tipke Enter.'),m.structure.blankParagraphs??[]))];
 }
