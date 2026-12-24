@@ -24,7 +24,7 @@ const NEOBICNO_ISPOD = 1.9, NEOBICNO_IZNAD = 3.6;
 function neobicneMargine(sections: readonly SectionMeasurement[]): string[] {
   return sections.flatMap(({ margins }, i) => sides.flatMap((side) => {
     const got = margins?.[side];
-    if (got == null || !Number.isFinite(got) || (got >= NEOBICNO_ISPOD && got <= NEOBICNO_IZNAD)) return [];
+    if (typeof got !== 'number' || !Number.isFinite(got) || (got >= NEOBICNO_ISPOD && got <= NEOBICNO_IZNAD)) return [];
     return [`${i + 1}. sekcija: ${MARGIN_SIDE_LABEL[side]} ${hrNumber(got, 2)} cm`];
   }));
 }
