@@ -377,3 +377,60 @@ export async function slanjeUzAuth(pokusaji: readonly PokusajSlanja[], izmjena?:
   });
   return stanja;
 }
+
+export type Radnja = 'otvori' | 'povuci' | 'obrisi' | 'preuzmi';
+/** `auth` je odgovor Autha; `funkcija` odgovor Edge funkcije ili Storagea; `sesija` stanje prije radnje. */
+export interface PokusajPopisa { radnja: Radnja; auth: Odgovor; funkcija?: Odgovor; sesija?: Record<string, unknown> }
+export interface StanjePopisa { prijavaOtvorena: boolean; popis: string; poruka: string; toast: string; funkcije: string[]; gumbRadi: boolean }
+
+/** "Moji popravci" kad token nije dobiven ili radnja ne uspije, sve kroz jednu stranicu. */
+export async function popravciUzAuth(pokusaji: readonly PokusajPopisa[]): Promise<StanjePopisa[]> {
+  const stanja: StanjePopisa[] = [];
+  const odgovori = (tijelo: unknown) => new Response(JSON.stringify(tijelo), { status: 200 });
+  await uOkruzenju(async () => {
+    let trenutno: PokusajPopisa | null = null;
+    const funkcije: string[] = [];
+    vi.stubGlobal('confirm', () => true);
+    vi.stubGlobal('open', () => ({ location: { href: '' }, close: () => {} }));
+    vi.stubGlobal('fetch', vi.fn(async (u: unknown) => {
+      const url = new URL(String(u), 'https://drugdje.test');
+      if (url.origin !== 'https://auth.test') throw new TypeError('bez mreze');
+      if (url.pathname.startsWith('/auth/')) return trenutno!.auth();
+      if (url.pathname.endsWith('/repair_jobs')) return odgovori([{ id: 'j1', work_type: 'final', label: 'Moj rad', status: 'done', result_path: 'u/j1/fixed.docx', created_at: '2026-12-01T10:00:00Z' }]);
+      if (url.pathname.endsWith('/corpus_contributions')) return odgovori([{ id: 'c1', repair_job_id: 'j1', created_at: '2026-12-01T10:00:00Z' }]);
+      if (!url.pathname.startsWith('/functions/') && !url.pathname.startsWith('/storage/')) throw new TypeError('bez mreze');
+      funkcije.push(url.pathname);
+      return (trenutno!.funkcija ?? (() => { throw new TypeError('Failed to fetch'); }))();
+    }));
+    await digni(undefined, { repairEndpoint: 'https://auth.test/functions/v1/repair-docx', supabaseUrl: 'https://auth.test', supabaseAnonKey: 'test', corpusContribution: true });
+    const VALJANA = { accessToken: 'jwt', refreshToken: 'r', expiresAt: Date.now() + 3_600_000, email: 'student@example.test', userId: 'u', isAnonymous: false };
+    const popis = () => $('#repairHistoryList');
+    const kvar = () => popis().querySelector('[role="alert"]')?.textContent ?? '';
+    for (const p of pokusaji) {
+      trenutno = p;
+      funkcije.length = 0;
+      $('#toastWrap').replaceChildren();
+      const sesija = (v: unknown) => localStorage.setItem(STORAGE_KEYS.session, JSON.stringify(v ?? null));
+      let gumb: HTMLButtonElement | null = null;
+      if (p.radnja === 'otvori') {
+        sesija(p.sesija);
+        $('#repairHistoryBtn').click();
+        await kad(() => mora(!popis().textContent!.includes('Učitavam'), 'popis se jos ucitava'));
+      } else {
+        sesija(VALJANA);
+        $('#repairHistoryBtn').click();
+        gumb = await kad(() => { const g = popis().querySelector<HTMLButtonElement>({ povuci: '[data-corpus-withdraw]', obrisi: '[data-repair-del]', preuzmi: '[data-repair-download]' }[p.radnja as 'povuci']); mora(g, 'nema gumba radnje'); return g!; });
+        sesija(p.sesija ?? VALJANA);
+        gumb.click();
+        await kad(() => mora(!skriven('#authModal') || poruke() || kvar(), 'radnja nema ishoda'));
+      }
+      await mirno();
+      stanja.push({ prijavaOtvorena: !skriven('#authModal'), popis: popis().textContent ?? '', poruka: kvar(), toast: poruke(), funkcije: [...funkcije], gumbRadi: !!gumb?.isConnected && !gumb.disabled });
+      if (!skriven('#authModal')) $('#closeAuth').click();
+      $('#closeRepairHistory').click();
+      await mirno(10);
+    }
+    return [];
+  });
+  return stanja;
+}
