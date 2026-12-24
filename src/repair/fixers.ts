@@ -1195,6 +1195,8 @@ export interface SectionInsertTarget {
   align?: 'left' | 'center' | 'right';
   /** w:fmt prednjih listova; default 'lowerRoman' (rimski mala slova). */
   frontFmt?: 'lowerRoman' | 'upperRoman';
+  /** Samo dodaj broj stranice (profil raspored ne propisuje); `introParagraphIndex` se tada ne koristi. */
+  continuous?: boolean;
 }
 
 // Izracun, polazna stanja i granice: `intro-numbering.ts` (dijeli ga analiza, da se nudi samo izvedivo).
@@ -1207,7 +1209,7 @@ export function sectionInsertFixer(parts: DocxXmlParts, target: SectionInsertTar
     headerFooterParts: parts.footerHeaderParts ?? {},
     // Imena iz content-typesa, dodanih partova I zip entryja: orphan word/footerN.xml ne smije sudariti ime.
     existingNames: [...(parts.addedParts ?? []).map((p) => p.name), ...(parts.existingParts ?? [])],
-  }, { align: target.align, frontFmt: target.frontFmt });
+  }, { align: target.align, frontFmt: target.frontFmt, continuous: target.continuous });
   if (plan.status !== 'ready') return NO_OP(parts, plan.status === 'done' ? 'already-ok' : 'unsupported-structure');
   return {
     parts: {
@@ -1216,8 +1218,8 @@ export function sectionInsertFixer(parts: DocxXmlParts, target: SectionInsertTar
       ...(plan.addedParts.length ? { contentTypesXml: plan.contentTypesXml, documentRelsXml: plan.relsXml, addedParts: [...(parts.addedParts ?? []), ...plan.addedParts] } : {}),
     },
     applied: true,
-    beforeLabel: 'Numeriranje od Uvoda nije postavljeno',
-    afterLabel: `${plan.insertedBreak ? 'Umetnut prijelom sekcije prije Uvoda' : 'Postavljeno numeriranje od Uvoda'}: rimski na prednjim listovima, arapski od Uvoda (od 1), naslovnica bez broja${plan.addedNumber ? ', broj stranice u podnožju' : ''}`,
+    beforeLabel: target.continuous ? 'Broja stranice nema' : 'Numeriranje od Uvoda nije postavljeno',
+    afterLabel: target.continuous ? 'Dodan broj stranice u podnožje, naslovnica bez broja' : `${plan.insertedBreak ? 'Umetnut prijelom sekcije prije Uvoda' : 'Postavljeno numeriranje od Uvoda'}: rimski na prednjim listovima, arapski od Uvoda (od 1), naslovnica bez broja${plan.addedNumber ? ', broj stranice u podnožju' : ''}`,
   };
 }
 

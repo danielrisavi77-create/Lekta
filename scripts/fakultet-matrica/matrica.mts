@@ -96,6 +96,7 @@ for (const program of S.visibleProgramsForUnit(registry, unit)) for (const workT
           if (poslije.details.hasTocField && sadrzaji) row.kvarovi.push('dva sadrzaja: rucni uz automatski');
           const [fontFusnota, fontovi] = [poslije.stats.dominantFootnoteFont, (profile.footnoteFont ?? profile.font) as string[] | undefined];
           if (opseg === 'sve' && fontFusnota && fontovi?.length && !fontovi.includes(fontFusnota)) row.kvarovi.push(`fusnote u fontu ${fontFusnota}`);
+          if (opseg === 'sve' && poslije.checks.some((c: any) => c.title === 'Brojevi stranica' && c.status === 'fail')) row.kvarovi.push('nema brojeva stranica');
           if (popravak.integrityFailure) row.kvarovi.push('neispravan paket');
           for (const r of detectPassRegressions(prije.checks, poslije.checks)) row.kvarovi.push(`regresija: ${r.title}`);
           if (opseg === 'zadano' && a !== b.replace(uputaToc, '')) row.kvarovi.push('promijenjen autorski tekst');

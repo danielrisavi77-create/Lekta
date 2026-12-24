@@ -1672,6 +1672,29 @@ export function introSectionItem(result: any, profile: any): RepairableItem[] {
 }
 
 /**
+ * Profil boduje brojeve stranica, a raspored (rimski, od Uvoda) ne propisuje: dodaje se samo broj.
+ * Do 2026-12-24 je na takvim profilima provjera "Brojevi stranica" padala bez ikakve ponude.
+ */
+export function pageNumberInsertItem(result: any, profile: any): RepairableItem[] {
+  if (!SECTION_INSERT_LIVE || profile?.requirePageNumbers !== true) return [];
+  const missing = (result?.checks ?? []).some((check: AnalyzedCheck) => check.title === 'Brojevi stranica' && check.status === 'fail');
+  if (!missing || result?.details?.sectionStructure?.pageNumberInsert !== 'ready') return [];
+  if (introSectionRepairableItem(result, profile).length) return [];
+  const align = resolvePageNumberAlign(profile);
+  const gdje = { left: 'lijevo', center: 'u sredinu', right: 'desno' }[align];
+  return [{
+    ruleId: 'page-number-insert',
+    fixerId: 'section-insert-fixer',
+    label: 'Dodaj brojeve stranica',
+    params: { target: { introParagraphIndex: 0, align, continuous: true } },
+    violated: true,
+    matchKeys: ['Brojevi stranica'],
+    requiresConfirmation: true,
+    confirmationText: `Broj stranice dodajemo u podnožje, ${gdje}. Naslovnica ostaje bez broja, a postojeći tekst zaglavlja i podnožja se ne mijenja.`,
+  }];
+}
+
+/**
  * PREDODABIR JE DO 2026-08-29 BIO NEISPUNJIV.
  *
  * Uvjet je glasio `confidence === 'high' && insertionAnchor`, a ova stavka gleda ISKLJUCIVO

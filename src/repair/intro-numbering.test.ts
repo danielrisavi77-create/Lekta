@@ -84,3 +84,43 @@ describe('planIntroNumbering', () => {
     expect(planIntroNumbering(ulaz).status).toBe('blocked');
   });
 });
+
+describe('planIntroNumbering: samo dodaj broj (continuous)', () => {
+  const dodaj = (ulaz: Ulaz) => planIntroNumbering(ulaz, { align: 'center', continuous: true });
+  const spremno = (ulaz: Ulaz) => {
+    const plan = dodaj(ulaz);
+    if (plan.status !== 'ready') throw new Error(plan.status);
+    const drugi = dodaj({ ...ulaz, ...plan, headerFooterParts: { ...ulaz.headerFooterParts, ...Object.fromEntries(plan.addedParts.map((p) => [p.name, p.content])) } });
+    return { plan, drugi: drugi.status };
+  };
+
+  it('dodaje podnozje, naslovnica bez broja, a sekcije i brojanje ostaju isti', () => {
+    const { plan, drugi } = spremno(rad(''));
+    expect(plan.documentXml.match(/<w:sectPr\b/g)).toHaveLength(1);
+    expect(plan.documentXml).toContain('<w:titlePg/>');
+    expect(plan.documentXml).not.toContain('pgNumType');
+    expect(plan.addedParts).toHaveLength(1);
+    expect(plan.insertedBreak).toBe(false);
+    expect(drugi).toBe('done');
+  });
+
+  it('tekst podnozja ostaje na svim stranicama, i na naslovnici', () => {
+    const { plan, drugi } = spremno(rad(ref('footer', 1), { 'footer1.xml': par('Ime Prezime') }));
+    expect(vidljivo(plan.addedParts[0].content)).toContain('Ime Prezime');
+    expect(plan.documentXml).toContain(ref('footer', 1, 'first'));
+    expect(drugi).toBe('done');
+  });
+
+  it('rad bez naslova Uvod dobiva broj, a rad koji pocinje Uvodom ga ima i na prvoj stranici', () => {
+    const bez = rad('');
+    expect(spremno({ ...bez, documentXml: bez.documentXml.replace('<w:t>Uvod</w:t>', '<w:t>Pocetak</w:t>') }).plan.documentXml).toContain('titlePg');
+    const odUvoda = rad(ref('header', 1), { 'header1.xml': par('Zaglavlje') });
+    const xml = odUvoda.documentXml.replace(par('NASLOVNICA'), '').replace(par('Sažetak'), '');
+    expect(spremno({ ...odUvoda, documentXml: xml }).plan.documentXml).not.toMatch(/titlePg|w:type="first"/);
+  });
+
+  it('postojeci broj: nema sto dodati; razlicite parne i neparne stranice: ne dira se', () => {
+    expect(dodaj(rad(ref('footer', 1), { 'footer1.xml': PAGE })).status).toBe('done');
+    expect(dodaj(rad('', {}, { settings: '<w:settings><w:evenAndOddHeaders/></w:settings>' })).status).toBe('blocked');
+  });
+});

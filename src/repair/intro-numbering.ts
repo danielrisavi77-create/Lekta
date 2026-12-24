@@ -8,6 +8,9 @@
  * zaglavlje/podnozje bez broja. Autorov tekst u zaglavlju i podnozju ostaje i na naslovnici: kad ona
  * dobije "drukciju prvu stranicu", prva stranica dobiva isti dio bez broja. Kad to nije moguce bez
  * gubitka teksta, stanje je `blocked` i dokument se ne dira.
+ *
+ * `continuous`: profil trazi brojeve stranica, a raspored ne propisuje. Dodaje se samo broj u podnozje
+ * (naslovnica ostaje bez njega), bez prijeloma sekcije i bez promjene brojanja.
  */
 import { sectionName } from '../utils/helpers.ts';
 import { insertChildInSchemaOrder } from './ooxml-child-order.ts';
@@ -30,6 +33,8 @@ export interface IntroNumberingInput {
 export interface IntroNumberingOptions {
   align?: 'left' | 'center' | 'right';
   frontFmt?: 'lowerRoman' | 'upperRoman';
+  /** Samo dodaj broj stranice koji nedostaje; bez rimskog dijela i pocetka od Uvoda. */
+  continuous?: boolean;
 }
 
 export type IntroNumberingResult =
@@ -109,12 +114,14 @@ export function planIntroNumbering(input: IntroNumberingInput, options: IntroNum
   const isIntro = (t: string) => INTRO_HEADING_TERMS.includes(sectionName(t));
   const matches = [...documentXml.matchAll(SECT)];
   const heading = locateBodyHeading(documentXml, isIntro);
-  if (!matches.length || !heading?.hasFrontMatter || heading.ownsSectPr) return BLOCKED;
+  const continuous = options.continuous === true;
+  if (!matches.length || (!continuous && (!heading?.hasFrontMatter || heading.ownsSectPr))) return BLOCKED;
   // Sekcija kojoj Uvod pripada: prvi sectPr iza njega.
-  const home = matches.findIndex((m) => m.index > heading.start);
-  if (home < 0 || (heading.breakBefore && home === 0)) return BLOCKED;
+  const home = continuous ? 0 : matches.findIndex((m) => m.index > heading!.start);
+  const breakBefore = !continuous && heading!.breakBefore;
+  if (home < 0 || (breakBefore && home === 0)) return BLOCKED;
   const sects = matches.map((m) => m[0]);
-  if (heading.breakBefore && /<w:type\b[^>]*w:val="(?!nextPage")[^"]*"/.test(sects[home])) return BLOCKED;
+  if (breakBefore && /<w:type\b[^>]*w:val="(?!nextPage")[^"]*"/.test(sects[home])) return BLOCKED;
   // Vlastiti pocetak brojanja usred skupine i "drukcija prva stranica" usred rada su autorova odluka.
   if (sects.some((s, i) => i !== 0 && ((i !== home && /<w:pgNumType\b[^>]*w:start=/.test(s)) || TITLE_PG.test(s)))) return BLOCKED;
   if (/<w:evenAndOddHeaders\b(?![^>]*w:val="(?:0|false|off)")/.test(input.settingsXml ?? '')) return BLOCKED;
@@ -141,6 +148,10 @@ export function planIntroNumbering(input: IntroNumberingInput, options: IntroNum
   const present = numbered.slice(home).every(Boolean);
   if (!present && numbered.some(Boolean)) return BLOCKED;
 
+  if (continuous && present) return { status: 'done' };
+  // Rad koji pocinje Uvodom nema naslovnice koju bi trebalo ostaviti bez broja.
+  const hasCover = !continuous || heading?.hasFrontMatter !== false;
+
   let relsXml = input.relsXml;
   let contentTypesXml = input.contentTypesXml;
   const addedParts: Array<{ name: string; content: string }> = [];
@@ -153,7 +164,7 @@ export function planIntroNumbering(input: IntroNumberingInput, options: IntroNum
   // Bez titlePg se "first" reference ne prikazuju, pa ih titlePg ne smije odjednom ozivjeti.
   if (!hadTitlePg && refs[0].some((r) => r.type === 'first' && !partOf(r)!.empty)) return BLOCKED;
 
-  let titlePg = true;
+  let titlePg = hasCover;
   let ownFooter = false;
   if (present) {
     titlePg = numbered[0] || hadTitlePg;
@@ -167,7 +178,7 @@ export function planIntroNumbering(input: IntroNumberingInput, options: IntroNum
     }
   } else {
     const header = headers[0];
-    if (!hadTitlePg && header && !partOf(header)!.empty && !firstHas('header')) firstRefs.push(asFirst(header));
+    if (titlePg && !hadTitlePg && header && !partOf(header)!.empty && !firstHas('header')) firstRefs.push(asFirst(header));
     const withText = [...new Set(footers.filter((f) => f && !partOf(f)!.empty).map((f) => f!.id))];
     if (withText.length) {
       // Podnozje s tekstom: broj ide u KOPIJU, a izvorni dio ostaje naslovnici.
@@ -181,7 +192,7 @@ export function planIntroNumbering(input: IntroNumberingInput, options: IntroNum
       if (!copy || !types.applied || !rels.applied) return BLOCKED;
       relsXml = rels.xml; contentTypesXml = types.xml;
       addedParts.push({ name, content: copy });
-      if (!hadTitlePg && !firstHas('footer')) firstRefs.push(asFirst(footers[0]!));
+      if (titlePg && !hadTitlePg && !firstHas('footer')) firstRefs.push(asFirst(footers[0]!));
       refs.forEach((list, i) => list.filter((r) => r.kind === 'footer' && r.type === 'default').forEach((r) => {
         next[i] = next[i].replace(r.xml, r.xml.replace(`"${r.id}"`, `"${id}"`));
       }));
@@ -204,7 +215,7 @@ export function planIntroNumbering(input: IntroNumberingInput, options: IntroNum
   const withoutFirstPage = (sect: string): string => refsOf(sect).filter((r) => r.type === 'first').reduce((out, r) => out.replace(r.xml, ''), sect).replace(TITLE_PG, '');
 
   let marker = '';
-  if (heading.breakBefore) next[0] = withFirstPage(next[0]);
+  if (continuous || breakBefore) next[0] = withFirstPage(next[0]);
   else {
     // Prednji dio je KOPIJA sekcije Uvoda (geometrija, stupci, mreza redaka, zaglavlja), a Uvod pocinje na novoj stranici.
     marker = open(next[home]).replace(/<w:pgNumType\b[^>]*?(?:\/>|>\s*<\/w:pgNumType>)/, '');
@@ -219,9 +230,9 @@ export function planIntroNumbering(input: IntroNumberingInput, options: IntroNum
     const cleaned = withoutPageBreakBefore(xml, locateBodyHeading(xml, isIntro)!.start);
     xml = `${cleaned.xml.slice(0, cleaned.headingStart)}<w:p><w:pPr>${marker}</w:pPr></w:p>${cleaned.xml.slice(cleaned.headingStart)}`;
   }
-  const mainStart = heading.breakBefore ? home : home + 1;
+  const mainStart = breakBefore ? home : home + 1;
   const front = options.frontFmt === 'upperRoman' ? 'upperRoman' : 'lowerRoman';
-  const numbering = patchSectionPageNumbering(xml, Array.from({ length: sects.length + (marker ? 1 : 0) }, (_, index) => ({
+  const numbering = patchSectionPageNumbering(xml, continuous ? [] : Array.from({ length: sects.length + (marker ? 1 : 0) }, (_, index) => ({
     sectionIndex: index,
     fmt: index < mainStart ? front : 'decimal',
     ...(index === 0 || index === mainStart ? { start: 1 } : {}),

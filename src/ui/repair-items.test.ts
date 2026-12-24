@@ -9,6 +9,7 @@ import {
   footnoteSpacingRepairableItem,
   pageNumberAlignmentRepairableItem,
   introSectionItem,
+  pageNumberInsertItem,
   sectionSurgeryRepairableItem,
   crossFileSubmissionRepairableItem,
   elementCaptionRepairableItem,
@@ -858,5 +859,27 @@ describe('tableFigureRescueRepairableItem: istinit tekst i onemogucen equalColum
       // Siroka tablica bez landscapea: tekst izricito kaze da ostaje siroka.
       expect(String(item.confirmationText)).toContain('široka tablica zadržava svoju širinu');
     }
+  });
+});
+
+describe('dodavanje brojeva stranica bez propisanog rasporeda', () => {
+  const result = (status: string, stanje = 'ready') => ({
+    checks: [{ title: 'Brojevi stranica', status }],
+    details: { introParagraphIndex: 9, sections: [{}], sectionStructure: { introNumbering: 'ready', pageNumberInsert: stanje } },
+  });
+
+  it('nudi se kad profil trazi brojeve a rad ih nema', () => {
+    expect(pageNumberInsertItem(result('fail'), { requirePageNumbers: true })[0]).toMatchObject({
+      fixerId: 'section-insert-fixer', requiresConfirmation: true, params: { target: { continuous: true } }, matchKeys: ['Brojevi stranica'],
+    });
+  });
+
+  it.each([
+    ['brojevi postoje', result('pass'), { requirePageNumbers: true }],
+    ['profil ih ne trazi', result('fail'), {}],
+    ['popravak nije izvediv', result('fail', 'blocked'), { requirePageNumbers: true }],
+    ['profil propisuje raspored od Uvoda', result('fail'), { requirePageNumbers: true, checkPageNumberStartAtIntro: true }],
+  ])('ne nudi se kad %s', (_ime, r, profile) => {
+    expect(pageNumberInsertItem(r, profile)).toEqual([]);
   });
 });
