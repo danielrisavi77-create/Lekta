@@ -511,6 +511,7 @@
       "offeredFixerIds": [
         "paper-size-fixer",
         "font-fixer",
+        "footnote-typography-fixer",
         "final-document-inspector-fixer",
         "field-integrity-fixer",
         "consistency-fixer"
@@ -1361,6 +1362,7 @@
         "alignment-fixer",
         "section-insert-fixer",
         "toc-field-fixer",
+        "footnote-typography-fixer",
         "final-document-inspector-fixer",
         "field-integrity-fixer",
         "consistency-fixer",

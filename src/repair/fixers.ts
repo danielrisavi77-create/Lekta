@@ -1017,6 +1017,7 @@ export function footnoteTypographyFixer(
           // na naslijedjeno, ne na propisano.
           stripLineSpacing: update.lineSpacing !== undefined,
           allowedStyleId: 'FootnoteText',
+          requireStyle: true,
         })
       : null;
 

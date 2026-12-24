@@ -1794,7 +1794,7 @@ function noteRunTextWeight(run: string): number {
 /**
  * Dominantna DJELOTVORNA vrijednost teksta fusnota (velicina u half-pointima ili font), tezinom
  * duljine teksta kao analiza (`footnoteSizeMap`). Tekst bez izravne vrijednosti dobiva vrijednost
- * stila SVOG odlomka; odlomak bez `w:pStyle` cita `FootnoteText`, kao i dosadasnje mjerenje.
+ * stila SVOG odlomka; odlomak bez `w:pStyle` (Google Docs) cita zadani stil, kao Word i analiza.
  * `null` kad vrijednost nigdje nije zapisana.
  */
 export function dominantFootnoteRunProperty(
@@ -1807,12 +1807,13 @@ export function dominantFootnoteRunProperty(
     if (!inherited.has(id)) inherited.set(id, styleRunProperty(stylesXml, id, property));
     return inherited.get(id) ?? null;
   };
+  const defaultStyleId = resolveDefaultParagraphStyleId(stylesXml);
   const weights = new Map<string | null, number>();
   for (const p of footnoteContentParagraphs(footnotesXml)) {
     for (const run of p.xml.matchAll(footnoteRunPattern())) {
       const weight = noteRunTextWeight(run[0]);
       if (!weight) continue;
-      const value = readRunProperty(run[0], property) ?? fromStyle(p.styleId ?? 'FootnoteText');
+      const value = readRunProperty(run[0], property) ?? fromStyle(p.styleId ?? defaultStyleId);
       weights.set(value, (weights.get(value) ?? 0) + weight);
     }
   }
@@ -1868,7 +1869,8 @@ export interface ForeignFootnoteResult {
 
 /**
  * Upisi trazene dimenzije IZRAVNO u odlomke fusnota ciji `w:pStyle` nije `FootnoteText` (vidi
- * obrazlozenje iznad). Djelotvorna vrijednost racuna se iz `stylesXml` (pozivatelj salje VEC
+ * obrazlozenje iznad). Odlomak BEZ `w:pStyle` (Google Docs) cita zadani stil dokumenta, ne
+ * `FootnoteText`, pa mu popravljen stil fusnota ne pomaze i ide istim putem. Djelotvorna vrijednost racuna se iz `stylesXml` (pozivatelj salje VEC
  * popravljene stilove), pa drugi prolaz ne nalazi razliku i ne mijenja nista.
  */
 export function patchForeignStyledFootnotes(
@@ -1883,10 +1885,11 @@ export function patchForeignStyledFootnotes(
   let runsTouched = 0;
   const lower = (s: string) => s.trim().toLowerCase();
   const edits: Array<{ start: number; end: number; xml: string }> = [];
+  const defaultStyleId = resolveDefaultParagraphStyleId(stylesXml);
 
   for (const p of footnoteContentParagraphs(footnotesXml)) {
-    if (p.styleId === null || p.styleId === 'FootnoteText' || p.guarded) continue;
-    const styleId = p.styleId;
+    const styleId = p.styleId ?? defaultStyleId;
+    if (styleId === 'FootnoteText' || p.guarded) continue;
     let xml = p.xml;
 
     if (target.lineTwips !== undefined) {

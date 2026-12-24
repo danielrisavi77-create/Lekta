@@ -1567,6 +1567,33 @@ export function footnoteTypographyRepairableItem(checks: AnalyzedCheck[], profil
   ];
 }
 
+/**
+ * Prijedlog: fusnote u fontu rada, kad profil propisuje font rada a o fusnotama ne kaze nista.
+ *
+ * Izvor (npr. FPZG) trazi da je RAD u Times New Romanu, a fusnote ne spominje, pa ih analiza ne
+ * boduje. Student koji je izravno oblikovao samo tijelo dobiva fusnote u Calibriju. Zato je ovo
+ * prijedlog uz potvrdu, izvan zadanog popravka, i dira samo font: velicinu fusnota izvor ne odreduje.
+ */
+export function footnoteFontSuggestionItem(result: any, profile: any): RepairableItem[] {
+  if (footnoteTypographyRepairableItem([], profile).length) return [];
+  const allowed: string[] = (Array.isArray(profile?.font) ? profile.font : []).filter((f: unknown) => typeof f === 'string' && f.trim());
+  const noteFont = String(result?.stats?.dominantFootnoteFont || '').trim();
+  if (!allowed.length || !(Number(result?.stats?.footnotes) > 0) || !noteFont) return [];
+  const same = (a: string, b: string) => a.trim().toLowerCase() === b.trim().toLowerCase();
+  if (allowed.some((f) => same(f, noteFont))) return [];
+  const body = String(result?.stats?.dominantFont || '');
+  const fontName = allowed.find((f) => same(f, body)) ?? allowed[0];
+  return [{
+    ruleId: 'footnote-font-suggestion',
+    fixerId: 'footnote-typography-fixer',
+    label: 'Fusnote u istom fontu kao rad',
+    params: { fontName, deep: true },
+    violated: true,
+    requiresConfirmation: true,
+    confirmationText: `Fusnote su u fontu ${noteFont}, a rad treba biti u fontu ${fontName}. Upute fusnote ne spominju, pa je ovo prijedlog. Mijenja se samo font, ne i veličina ni tekst.`,
+  }];
+}
+
 // GO-LIVE zastavica (K6, BL-07c). Umetanje sekcije prije Uvoda je strukturna izmjena docx-a
 // ciju realnu Word/LibreOffice valjanost golden NE moze dokazati (pokriva samo XML-transform);
 // izlazni gate K6 trazi rucnu Word/LO matricu prije objave. Dok je false, popravak se ne nudi

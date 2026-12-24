@@ -94,6 +94,8 @@ for (const program of S.visibleProgramsForUnit(registry, unit)) for (const workT
           if (opseg === 'sve' && profile.checkPageNumberScheme === true && stanje !== 'done') row.kvarovi.push(`numeriranje od Uvoda: ${stanje}`);
           const sadrzaji = poslije.details.fieldIntegrity?.manualTocCandidates?.length ?? 0;
           if (poslije.details.hasTocField && sadrzaji) row.kvarovi.push('dva sadrzaja: rucni uz automatski');
+          const [fontFusnota, fontovi] = [poslije.stats.dominantFootnoteFont, (profile.footnoteFont ?? profile.font) as string[] | undefined];
+          if (opseg === 'sve' && fontFusnota && fontovi?.length && !fontovi.includes(fontFusnota)) row.kvarovi.push(`fusnote u fontu ${fontFusnota}`);
           if (popravak.integrityFailure) row.kvarovi.push('neispravan paket');
           for (const r of detectPassRegressions(prije.checks, poslije.checks)) row.kvarovi.push(`regresija: ${r.title}`);
           if (opseg === 'zadano' && a !== b.replace(uputaToc, '')) row.kvarovi.push('promijenjen autorski tekst');
