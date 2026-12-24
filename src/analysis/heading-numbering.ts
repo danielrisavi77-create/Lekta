@@ -2,7 +2,7 @@ import type {
   HeadingCandidate,
   HeadingStructureResult,
 } from './heading-structure';
-import { broj } from '../scoring/broj';
+import { broj } from '../scoring/broj.ts';
 
 export type HeadingNumberingFormat = 'decimal' | 'upperRoman' | 'lowerRoman';
 

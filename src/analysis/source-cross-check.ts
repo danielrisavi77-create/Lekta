@@ -12,7 +12,7 @@ import { extractUniversalClaims } from './domains';
 import { buildSourceOverlapReport, type SourceOverlapOptions, type SourceOverlapReport } from './source-overlap';
 import { crossCheckClaims, type ClaimCrossCheckResult } from './source-claim-check';
 import type { SourceMaterialDoc } from './source-material-text';
-import { broj, oblik } from '../scoring/broj';
+import { broj, oblik } from '../scoring/broj.ts';
 
 export interface SourceMaterialFileRef {
   fileName: string;

@@ -12,7 +12,7 @@ import { docxCapability } from '../repair/docx-budget';
 import { applyCitationChoice } from './citation-choice';
 
 import { atParagraphs, makeCheck, issue, categoryTotals, paragraphList, unmeasurableCheck } from '../scoring/checks';
-import { broj, oblik } from '../scoring/broj';
+import { broj, oblik } from '../scoring/broj.ts';
 import { hrNumber } from '../scoring/evaluate/display';
 import { blankBodyParagraphs, bodyRangeParagraphs, elementsWithoutCaption, elementsWithoutSource, footnoteReferenceParagraphs, withMarkerParagraphs } from './issue-paragraphs';
 import { MEASUREMENTS_VERSION, HEADING_EXCERPT_MAX, type DocumentMeasurements } from '../scoring/evaluate/measurements';

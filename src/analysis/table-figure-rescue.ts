@@ -1,7 +1,7 @@
 import { els, attr } from '../utils/helpers';
 import { anchorFingerprintForXml, type ElementCandidate, type ElementStructure } from './element-structure';
 import { hasMergedCellsXml, isMergeMarker } from './merged-cells';
-import { broj } from '../scoring/broj';
+import { broj } from '../scoring/broj.ts';
 
 export interface RescueMediaInfo {
   widthPx?: number;

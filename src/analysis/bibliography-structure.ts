@@ -2,7 +2,7 @@ import { extractCitations, extractReferences } from '../citations/author-year.ts
 import { parseReference } from '../citations/parse-reference.ts';
 import type { CitationInput } from '../tools/citation.ts';
 import { normalize } from '../utils/helpers.ts';
-import { broj, oblik } from '../scoring/broj';
+import { broj, oblik } from '../scoring/broj.ts';
 
 export type BibliographyConfidence = 'high' | 'medium' | 'low';
 

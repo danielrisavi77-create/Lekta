@@ -1,5 +1,5 @@
 import { editableNodes, extractBodyParagraphs, paragraphFingerprint, xmlDecode } from './typography-structure.ts';
-import { broj, oblik } from '../scoring/broj';
+import { broj, oblik } from '../scoring/broj.ts';
 
 export type ConsistencyZone =
   | 'terminology'
