@@ -22078,65 +22078,76 @@
     ],
     "items": [
       {
-        "ruleId": "fsb-diplomski--font-size",
+        "ruleId": "fsb-diplomski--font-predlozak-2026",
         "fixerId": "font-fixer",
-        "label": "Velicina slova · Katedra za preradu polimera",
+        "label": "Vrsta slova",
+        "scope": "profil",
+        "target": "Times New Roman",
+        "params": {
+          "fontName": "Times New Roman"
+        },
+        "source": {
+          "id": "fsb-predlozak-diplomski-2026",
+          "title": "Predložak za pisanje diplomskog rada (FSB, 2026)",
+          "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_za_diplomski.docx"
+        },
+        "sourcePage": "word/styles.xml, docDefaults i stil TEKST",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
+      },
+      {
+        "ruleId": "fsb-diplomski--font-size-predlozak-2026",
+        "fixerId": "font-fixer",
+        "label": "Veličina slova",
         "scope": "profil",
         "target": "12 pt",
         "params": {
           "fontSizePt": 12
         },
-        "recommended": true,
         "source": {
-          "id": "fsb-upute-radovi-2020",
-          "title": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)",
-          "url": "https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc"
+          "id": "fsb-predlozak-diplomski-2026",
+          "title": "Predložak za pisanje diplomskog rada (FSB, 2026)",
+          "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_za_diplomski.docx"
         },
-        "sourcePage": "odjeljak Fontovi",
-        "authority": "general",
-        "lastVerified": "2026-07-02"
+        "sourcePage": "word/styles.xml, stil TEKST",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
       },
       {
-        "ruleId": "fsb-diplomski--font",
-        "fixerId": "font-fixer",
-        "label": "Vrsta slova · Katedra za preradu polimera",
-        "scope": "profil",
-        "target": "Times New Roman ili Arial",
-        "params": {
-          "fontName": "Times New Roman",
-          "fontNameAllowed": [
-            "Times New Roman",
-            "Arial"
-          ]
-        },
-        "recommended": true,
-        "source": {
-          "id": "fsb-upute-radovi-2020",
-          "title": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)",
-          "url": "https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc"
-        },
-        "sourcePage": "odjeljak Fontovi",
-        "authority": "general",
-        "lastVerified": "2026-07-02"
-      },
-      {
-        "ruleId": "fsb-diplomski--line-spacing",
+        "ruleId": "fsb-diplomski--line-spacing-predlozak-2026",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored · Katedra za preradu polimera",
+        "label": "Prored",
         "scope": "profil",
         "target": "prored 1,5",
         "params": {
           "multiplier": 1.5
         },
-        "recommended": true,
         "source": {
-          "id": "fsb-upute-radovi-2020",
-          "title": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)",
-          "url": "https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc"
+          "id": "fsb-predlozak-diplomski-2026",
+          "title": "Predložak za pisanje diplomskog rada (FSB, 2026)",
+          "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_za_diplomski.docx"
         },
-        "sourcePage": "odjeljak Fontovi",
-        "authority": "general",
-        "lastVerified": "2026-07-02"
+        "sourcePage": "word/styles.xml, stil TEKST",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
+      },
+      {
+        "ruleId": "fsb-diplomski--justify-predlozak-2026",
+        "fixerId": "alignment-fixer",
+        "label": "Obostrano poravnanje",
+        "scope": "profil",
+        "target": "obostrano",
+        "params": {
+          "val": "both"
+        },
+        "source": {
+          "id": "fsb-predlozak-diplomski-2026",
+          "title": "Predložak za pisanje diplomskog rada (FSB, 2026)",
+          "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_za_diplomski.docx"
+        },
+        "sourcePage": "word/styles.xml, stil TEKST",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -22609,65 +22620,76 @@
     ],
     "items": [
       {
-        "ruleId": "fsb-zavrsni--font-size",
+        "ruleId": "fsb-zavrsni--font-predlozak-2026",
         "fixerId": "font-fixer",
-        "label": "Velicina slova · Katedra za preradu polimera",
+        "label": "Vrsta slova",
+        "scope": "profil",
+        "target": "Times New Roman",
+        "params": {
+          "fontName": "Times New Roman"
+        },
+        "source": {
+          "id": "fsb-predlozak-zavrsni-2026",
+          "title": "Predložak za pisanje završnog rada (FSB, 2026)",
+          "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_zavrsni.docx"
+        },
+        "sourcePage": "word/styles.xml, docDefaults i stil TEKST",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
+      },
+      {
+        "ruleId": "fsb-zavrsni--font-size-predlozak-2026",
+        "fixerId": "font-fixer",
+        "label": "Veličina slova",
         "scope": "profil",
         "target": "12 pt",
         "params": {
           "fontSizePt": 12
         },
-        "recommended": true,
         "source": {
-          "id": "fsb-upute-radovi-2020",
-          "title": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)",
-          "url": "https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc"
+          "id": "fsb-predlozak-zavrsni-2026",
+          "title": "Predložak za pisanje završnog rada (FSB, 2026)",
+          "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_zavrsni.docx"
         },
-        "sourcePage": "odjeljak Fontovi",
-        "authority": "general",
-        "lastVerified": "2026-07-02"
+        "sourcePage": "word/styles.xml, stil TEKST",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
       },
       {
-        "ruleId": "fsb-zavrsni--font",
-        "fixerId": "font-fixer",
-        "label": "Vrsta slova · Katedra za preradu polimera",
-        "scope": "profil",
-        "target": "Times New Roman ili Arial",
-        "params": {
-          "fontName": "Times New Roman",
-          "fontNameAllowed": [
-            "Times New Roman",
-            "Arial"
-          ]
-        },
-        "recommended": true,
-        "source": {
-          "id": "fsb-upute-radovi-2020",
-          "title": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)",
-          "url": "https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc"
-        },
-        "sourcePage": "odjeljak Fontovi",
-        "authority": "general",
-        "lastVerified": "2026-07-02"
-      },
-      {
-        "ruleId": "fsb-zavrsni--line-spacing",
+        "ruleId": "fsb-zavrsni--line-spacing-predlozak-2026",
         "fixerId": "line-spacing-fixer",
-        "label": "Prored · Katedra za preradu polimera",
+        "label": "Prored",
         "scope": "profil",
         "target": "prored 1,5",
         "params": {
           "multiplier": 1.5
         },
-        "recommended": true,
         "source": {
-          "id": "fsb-upute-radovi-2020",
-          "title": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, Katedra za preradu polimera, 2020)",
-          "url": "https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc"
+          "id": "fsb-predlozak-zavrsni-2026",
+          "title": "Predložak za pisanje završnog rada (FSB, 2026)",
+          "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_zavrsni.docx"
         },
-        "sourcePage": "odjeljak Fontovi",
-        "authority": "general",
-        "lastVerified": "2026-07-02"
+        "sourcePage": "word/styles.xml, stil TEKST",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
+      },
+      {
+        "ruleId": "fsb-zavrsni--justify-predlozak-2026",
+        "fixerId": "alignment-fixer",
+        "label": "Obostrano poravnanje",
+        "scope": "profil",
+        "target": "obostrano",
+        "params": {
+          "val": "both"
+        },
+        "source": {
+          "id": "fsb-predlozak-zavrsni-2026",
+          "title": "Predložak za pisanje završnog rada (FSB, 2026)",
+          "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_zavrsni.docx"
+        },
+        "sourcePage": "word/styles.xml, stil TEKST",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -43100,6 +43122,70 @@
         "target": "Word sam azurira sadrzaj",
         "params": {},
         "condition": "Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "tvz-diplomski",
+    "label": "TVZ, diplomski rad",
+    "unitId": "tvz",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "tvz-zavrsni",
+    "label": "TVZ, završni rad",
+    "unitId": "tvz",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
         "ruleId": "empty-paragraphs-universal",

@@ -3,8 +3,8 @@
   "schemaVersion": 1,
   "source": "lekta data/profiles/verified-profiles.json",
   "counts": {
-   "units": 136,
-   "profiles": 498
+   "units": 137,
+   "profiles": 500
   },
   "statusLabels": {
    "verified": "Pravila potvrđena",
@@ -1161,6 +1161,15 @@
     "ttf-dizajn-zavrsni",
     "ttf-doktorski",
     "ttf-zavrsni"
+   ]
+  },
+  {
+   "id": "tvz",
+   "name": "Tehničko veleučilište u Zagrebu",
+   "inst": "Tehničko veleučilište u Zagrebu",
+   "profiles": [
+    "tvz-diplomski",
+    "tvz-zavrsni"
    ]
   },
   {
@@ -9700,18 +9709,19 @@
    "workTypes": [
     "graduate"
    ],
-   "verifiedAt": "2026-07-02",
+   "verifiedAt": "2026-12-24",
    "citation": "custom",
    "pageMin": 50,
    "font": "Times New Roman",
    "size": 12,
    "spacing": 1.5,
    "margins": {
-    "top": 2,
-    "right": 2,
-    "bottom": 2,
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
     "left": 2.5
    },
+   "justify": true,
    "sections": [
     "tekst zadatka",
     "sadrzaj",
@@ -9725,16 +9735,21 @@
     "literatura"
    ],
    "facts": [
-    "Font Times New Roman ili Arial veličine 12, prored 1,5 i poravnanje justified navedeni su kao specifikacija oblikovanja (advisory).",
-    "Katedra za preradu polimera navodi lijevu marginu od 2,5 cm, a ostale od 2 cm. Za svoj studij provjerite margine svake sekcije u predlošku FSB-a.",
-    "Numeracija stranica je izrijekom neobavezna ('Stranice se mogu obrojčavati prema želji').",
-    "Obavezne cjeline: sažetak, ključne riječi, uvod, zaključak, popis literature (imperativno u izvoru, ali izvor je autorski od jedne Katedre pa ostaje advisory).",
-    "Citiranje je numericko u uglatim zagradama [1] (IEEE-slicno, advisory)."
+    "FSB traži pisanje rada u službenom predlošku fakulteta.",
+    "Osnovni tekst u predlošku: Times New Roman 12, prored 1,5, obostrano poravnanje.",
+    "Margine u predlošku: tekst rada 2,5 cm, dvije početne stranice 3 cm. Lekta ih ne boduje jer predložak ima više različitih sekcija.",
+    "Stranice prije teksta u predlošku imaju rimske brojeve, a tekst arapske od 1. To je savjet i ne utječe na ocjenu.",
+    "Literatura se navodi po redu pojavljivanja u radu.",
+    "Diplomski rad mora imati najmanje 50 stranica."
    ],
    "sources": [
     {
-     "t": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, 2020)",
-     "u": "https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc"
+     "t": "Predložak za pisanje diplomskog rada (FSB, 2026)",
+     "u": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_za_diplomski.docx"
+    },
+    {
+     "t": "Upute za izradu diplomskog rada (FSB)",
+     "u": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Upute_za_izradu_diplomskog_rada.pdf"
     }
    ],
    "draft": {
@@ -9912,17 +9927,18 @@
    "workTypes": [
     "final"
    ],
-   "verifiedAt": "2026-07-02",
+   "verifiedAt": "2026-12-24",
    "citation": "custom",
    "font": "Times New Roman",
    "size": 12,
    "spacing": 1.5,
    "margins": {
-    "top": 2,
-    "right": 2,
-    "bottom": 2,
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
     "left": 2.5
    },
+   "justify": true,
    "sections": [
     "tekst zadatka",
     "sadrzaj",
@@ -9936,16 +9952,20 @@
     "literatura"
    ],
    "facts": [
-    "Font Times New Roman ili Arial veličine 12, prored 1,5 i poravnanje justified navedeni su kao specifikacija oblikovanja (advisory).",
-    "Katedra za preradu polimera navodi lijevu marginu od 2,5 cm, a ostale od 2 cm. Za svoj studij provjerite margine svake sekcije u predlošku FSB-a.",
-    "Numeracija stranica je izrijekom neobavezna ('Stranice se mogu obrojčavati prema želji').",
-    "Iste Upute izrijekom vrijede i za završni (i seminarski) rad.",
-    "Citiranje je numericko u uglatim zagradama [1] (IEEE-slicno, advisory)."
+    "FSB traži pisanje rada u službenom predlošku fakulteta.",
+    "Osnovni tekst u predlošku: Times New Roman 12, prored 1,5, obostrano poravnanje.",
+    "Margine u predlošku: tekst rada 2,5 cm, dvije početne stranice 3 cm. Lekta ih ne boduje jer predložak ima više različitih sekcija.",
+    "Stranice prije teksta u predlošku imaju rimske brojeve, a tekst arapske od 1. To je savjet i ne utječe na ocjenu.",
+    "Literatura se navodi po redu pojavljivanja u radu."
    ],
    "sources": [
     {
-     "t": "Upute za pisanje seminarskog, zavrsnog i diplomskog rada (FSB, 2020)",
-     "u": "https://www.fsb.unizg.hr/atlantis/upload/newsboard/15_07_2020__15271_Upute_za_pisanje_radova.doc"
+     "t": "Predložak za pisanje završnog rada (FSB, 2026)",
+     "u": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_zavrsni.docx"
+    },
+    {
+     "t": "Upute za izradu završnog rada (FSB)",
+     "u": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Upute_za_izradu_zavrsnog_rada.pdf"
     }
    ],
    "draft": {
@@ -17456,6 +17476,48 @@
     {
      "t": "Upute za oblikovanje zavrsnog i diplomskog rada (TTF)",
      "u": "https://api.ttf.hr/documents/2jkTqCAb3q90sHtmCP6YSBKg40rbo1mHCTrqdwwWKt9Y4aYZMqpiLuOVdsdi/upute-za-oblikovanje-zavrsnog-i-diplomskog-rada-ttf.pdf"
+    }
+   ]
+  },
+  {
+   "id": "tvz-diplomski",
+   "unitId": "tvz",
+   "label": "TVZ, diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-24",
+   "pageMin": 45,
+   "facts": [
+    "Diplomski rad mora imati najmanje 45 stranica od uvoda do zaključka (čl. 47. st. 7.). Lekta taj raspon ne mjeri, pa ga provjerite sami.",
+    "Pravilnik o studiranju ne propisuje font, veličinu slova, prored, margine, poravnanje, brojeve stranica ni citatni stil. Provjerite upute svojeg odjela i mentora."
+   ],
+   "sources": [
+    {
+     "t": "Pravilnik o studiranju Tehničkog veleučilišta u Zagrebu (22. 9. 2026.)",
+     "u": "https://www.tvz.hr/wp-content/uploads/tvz-dokumenti/sharepoint/016UAKPROQP6Q7Z2UWAVAZ3HMY4QJT3HEY/PRV-05-10-Pravilnik-o-studiranju_rujan-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "tvz-zavrsni",
+   "unitId": "tvz",
+   "label": "TVZ, završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-24",
+   "pageMin": 25,
+   "facts": [
+    "Završni rad mora imati najmanje 25 stranica od uvoda do zaključka (čl. 47. st. 7.). Lekta taj raspon ne mjeri, pa ga provjerite sami.",
+    "Pravilnik o studiranju ne propisuje font, veličinu slova, prored, margine, poravnanje, brojeve stranica ni citatni stil. Provjerite upute svojeg odjela i mentora."
+   ],
+   "sources": [
+    {
+     "t": "Pravilnik o studiranju Tehničkog veleučilišta u Zagrebu (22. 9. 2026.)",
+     "u": "https://www.tvz.hr/wp-content/uploads/tvz-dokumenti/sharepoint/016UAKPROQP6Q7Z2UWAVAZ3HMY4QJT3HEY/PRV-05-10-Pravilnik-o-studiranju_rujan-2026.pdf"
     }
    ]
   },

@@ -184,13 +184,13 @@
       "outcome": "pass",
       "before": {
         "checkCount": 19,
-        "passCount": 12,
-        "score": 88
+        "passCount": 13,
+        "score": 89
       },
       "after": {
         "checkCount": 19,
-        "passCount": 13,
-        "score": 94
+        "passCount": 14,
+        "score": 95
       },
       "beforeEntryCount": 4,
       "afterEntryCount": 4,
@@ -212,7 +212,7 @@
       "assistedUnresolvedCount": 0,
       "assistedUnresolvedChecks": [],
       "awaitingConfirmationCount": 0,
-      "manualOnlyCount": 2,
+      "manualOnlyCount": 1,
       "unmappedMatchKeys": [],
       "untargetedResolvedChecks": [],
       "passRegressionCount": 0,
@@ -486,7 +486,7 @@
     "autoUnresolvedChecks": [],
     "assistedUnresolvedCount": 0,
     "awaitingConfirmationCount": 0,
-    "manualOnlyCount": 10,
+    "manualOnlyCount": 9,
     "holdoutCount": 0,
     "independentlyConfirmedCount": 0
   },
@@ -1086,12 +1086,12 @@
       "before": {
         "checkCount": 41,
         "passCount": 14,
-        "score": 67
+        "score": 68
       },
       "after": {
         "checkCount": 41,
         "passCount": 14,
-        "score": 67
+        "score": 68
       },
       "beforeEntryCount": 5,
       "afterEntryCount": 5,

@@ -162,7 +162,7 @@ describe('odlomak bez vidljivog teksta (Codex #17b)', () => {
     const good = { headingLevel: 1, text: '2. Metode', pProps: {}, runs: [{ text: '2. Metode', font: 'Arial', size: 14, bold: true, italic: false }] };
     const passing = auditHeadingRules([good, heading(true)], rules)[0];
     expect(passing).toMatchObject({ status: 'pass', earned: 6, max: 6 });
-    expect(passing.detail).toMatch(/1 naslova odgovara.*1 naslova nema vidljiv tekst/);
+    expect(passing.detail).toMatch(/1 naslov odgovara.*1 naslov nema vidljiv tekst/);
     const failing = auditHeadingRules([heading(false), heading(true)], rules)[0];
     expect(failing.status).toBe('warn');
     expect(failing.detail).toMatch(/1 od 1 naslova odstupa/);

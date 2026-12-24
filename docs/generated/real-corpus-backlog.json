@@ -1,7 +1,7 @@
 {
   "generatedFrom": "docs/generated/faculty-matrix.json",
-  "totalProfiles": 500,
-  "profilesWithoutSample": 495,
+  "totalProfiles": 502,
+  "profilesWithoutSample": 497,
   "entries": [
     {
       "profileId": "adu-snimanje-diplomski",
@@ -1918,6 +1918,12 @@
       "offeredOptionCount": 4
     },
     {
+      "profileId": "fsb-diplomski",
+      "unitId": "fsb",
+      "facultyLabel": "Fakultet strojarstva i brodogradnje",
+      "offeredOptionCount": 4
+    },
+    {
       "profileId": "fsb-doktorski",
       "unitId": "fsb",
       "facultyLabel": "Fakultet strojarstva i brodogradnje",
@@ -1925,6 +1931,12 @@
     },
     {
       "profileId": "fsb-polimeri-seminarski",
+      "unitId": "fsb",
+      "facultyLabel": "Fakultet strojarstva i brodogradnje",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "fsb-zavrsni",
       "unitId": "fsb",
       "facultyLabel": "Fakultet strojarstva i brodogradnje",
       "offeredOptionCount": 4
@@ -2380,19 +2392,7 @@
       "offeredOptionCount": 3
     },
     {
-      "profileId": "fsb-diplomski",
-      "unitId": "fsb",
-      "facultyLabel": "Fakultet strojarstva i brodogradnje",
-      "offeredOptionCount": 3
-    },
-    {
       "profileId": "fsb-specijalisticki",
-      "unitId": "fsb",
-      "facultyLabel": "Fakultet strojarstva i brodogradnje",
-      "offeredOptionCount": 3
-    },
-    {
-      "profileId": "fsb-zavrsni",
       "unitId": "fsb",
       "facultyLabel": "Fakultet strojarstva i brodogradnje",
       "offeredOptionCount": 3
@@ -2833,6 +2833,18 @@
       "profileId": "pravst-zavrsni",
       "unitId": "pravst",
       "facultyLabel": "Pravni fakultet u Splitu",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "tvz-diplomski",
+      "unitId": "tvz",
+      "facultyLabel": "Tehničko veleučilište u Zagrebu",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "tvz-zavrsni",
+      "unitId": "tvz",
+      "facultyLabel": "Tehničko veleučilište u Zagrebu",
       "offeredOptionCount": 0
     },
     {

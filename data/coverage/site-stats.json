@@ -1,6 +1,6 @@
 {
-  "profiles": 500,
-  "institutions": 42,
+  "profiles": 502,
+  "institutions": 43,
   "works": 526370,
   "units": {
     "adu": {
@@ -571,6 +571,6 @@
     "specialist": "Spec.",
     "doctoral": "Dokt."
   },
-  "rulesVersion": "8b263ab",
+  "rulesVersion": "46e50bf",
   "sourcesCheckedAt": "2026-12-24"
 }

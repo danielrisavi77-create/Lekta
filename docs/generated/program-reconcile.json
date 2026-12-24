@@ -2623,6 +2623,18 @@
       "programIds": []
     },
     {
+      "profileId": "tvz-diplomski",
+      "unitId": "tvz",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "tvz-zavrsni",
+      "unitId": "tvz",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "uaos-diplomski",
       "unitId": "uaos",
       "state": "unit-not-in-registry",
@@ -3575,7 +3587,7 @@
   ],
   "summary": {
     "programCount": 34,
-    "profileCount": 503,
+    "profileCount": 505,
     "unitCount": 140,
     "unitsWithoutPrograms": 138,
     "profilesUnclaimedInCoveredUnits": 6,
@@ -3587,12 +3599,12 @@
     },
     "byProfileState": {
       "linked": 20,
-      "unit-not-in-registry": 477,
+      "unit-not-in-registry": 479,
       "unclaimed-by-program": 6
     },
     "upisnikSynced": false
   },
-  "generatedAt": "2026-12-24T13:56:12.027Z",
-  "generatedFromCommit": "999655497dfcf21157df6bf97b8617066f54e96e",
+  "generatedAt": "2026-12-24T19:57:04.349Z",
+  "generatedFromCommit": "762538d66541cd52073a5500ea1f6b75145d6727",
   "generator": "npm run reconcile-programs"
 }

@@ -1,11 +1,11 @@
 {
   "summary": {
-    "totalChecks": 73,
-    "scoredChecks": 47,
+    "totalChecks": 74,
+    "scoredChecks": 48,
     "scoredWithAtomic": 45,
-    "scoredAtomicPct": 96,
+    "scoredAtomicPct": 94,
     "scoredWithFailCase": 46,
-    "scoredFailCasePct": 98,
+    "scoredFailCasePct": 96,
     "checksWithValidControl": 20,
     "checksWithBoundary": 4,
     "atomicCases": 50,
@@ -474,6 +474,15 @@
       "hasBoundary": false
     },
     {
+      "title": "Naslov nesigurnog položaja",
+      "checkId": "structure.heading.uncertain",
+      "category": "structure",
+      "scored": "dynamic",
+      "hasAtomic": false,
+      "hasValidControl": false,
+      "hasBoundary": false
+    },
+    {
       "title": "Naslovi dokumenta ↔ sadržaj",
       "checkId": "toc.coverage",
       "category": "structure",
@@ -531,7 +540,7 @@
       "title": "Opseg u autorskim karticama",
       "checkId": "scope.cards",
       "category": "structure",
-      "scored": "dynamic",
+      "scored": true,
       "hasAtomic": false,
       "hasValidControl": false,
       "hasBoundary": false
@@ -679,6 +688,13 @@
       "title": "Format stranice (A4)",
       "reason": "Bodovana provjera bez fail-slucaja (moze pasti, nije regresijski pokrivena).",
       "desiredTest": "atomic.page.size.a4-list: cista varijanta prolazi, jedna mutacija ruši \"Format stranice (A4)\"."
+    },
+    {
+      "priority": "P1",
+      "checkId": "scope.cards",
+      "title": "Opseg u autorskim karticama",
+      "reason": "Bodovana provjera bez fail-slucaja (moze pasti, nije regresijski pokrivena).",
+      "desiredTest": "atomic.scope.cards: cista varijanta prolazi, jedna mutacija ruši \"Opseg u autorskim karticama\"."
     },
     {
       "priority": "P3",

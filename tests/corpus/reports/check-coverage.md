@@ -4,9 +4,9 @@
 
 ## Sazetak
 
-- Provjere ukupno: **73** (bodovane 47)
-- Bodovane s fail-slucajem (atomic ili boundary): **46/47 (98%)**
-- Bodovane s atomskim fail-slucajem: **45/47 (96%)**
+- Provjere ukupno: **74** (bodovane 48)
+- Bodovane s fail-slucajem (atomic ili boundary): **46/48 (96%)**
+- Bodovane s atomskim fail-slucajem: **45/48 (94%)**
 - Provjere s valid-controlom: **20**
 - Provjere s boundary testom: **4**
 - Korpusni slucajevi: atomic **50**, valid **21**, boundary **14**
@@ -67,13 +67,14 @@
 | structure.heading.hierarchy | Hijerarhija naslova | structure | da | ✓ | · | · |
 | structure.keywords | Ključne riječi u samom radu | structure | da | ✓ | · | · |
 | method.variant | Metodološka varijanta rada | structure | din | · | · | · |
+| structure.heading.uncertain | Naslov nesigurnog položaja | structure | din | · | · | · |
 | toc.coverage | Naslovi dokumenta ↔ sadržaj | structure | din | ✓ | · | · |
 | page.numbers.title-suppressed | Naslovnica bez broja stranice | structure | info | · | ✓ | · |
 | structure.heading.numbering | Numeriranje naslova | structure | da | ✓ | · | · |
 | page.numbers.start | Numeriranje od prve stranice Uvoda | structure | info | · | ✓ | · |
 | structure.heading.format | Oblikovanje naslova po razinama | structure | da | ✓ | · | · |
 | scope.intro-conclusion-ratio | Omjer Uvoda i Zaključka | structure | info | · | · | · |
-| scope.cards | Opseg u autorskim karticama | structure | din | · | · | · |
+| scope.cards | Opseg u autorskim karticama | structure | da | · | · | · |
 | scope.pages | Opseg u stranicama | structure | info | · | · | · |
 | structure.sections.basic | Osnovni dijelovi rada | structure | da | ✓ | · | · |
 | page.numbers.position | Položaj broja stranice | structure | info | · | ✓ | · |

@@ -49,7 +49,7 @@ describe('DAN-1616: odvojeni naslovi za hrvatski i engleski sažetak', () => {
     { titles: ['Sažetak na njemačkom', 'Abstract'], missing: hr },
     { titles: ['Sažetak', 'Abstract algebra'], missing: en },
   ])('FFZG razlikuje naslove $titles', async ({ titles, missing }) => {
-    expect(await ffzg(titles.map(heading))).toMatchObject({ earned: 6, status: 'warn', issue: { detail: missing } });
+    expect(await ffzg(titles.map(heading))).toMatchObject({ earned: 6, status: 'warn', detail: `Nije prepoznato: ${missing}` });
   });
 
   it('ne priznaje stavke sadržaja ni obične rečenice kao odvojene sažetke', async () => {
@@ -65,7 +65,7 @@ describe('DAN-1616: odvojeni naslovi za hrvatski i engleski sažetak', () => {
     const base = ['Uvod', 'Cilj rada', 'Izvori podataka i metode', 'Rezultati', 'Rasprava', 'Zaključci',
       'Sažetak na engleskom jeziku', 'Literatura', 'Životopis'].map(heading);
     const run = (titles: ParaSpec[]) => analyze('forenzika-diplomski', 'graduate', titles);
-    expect(await run(base)).toMatchObject({ earned: 6, issue: { detail: 'Sažetak na hrvatskom jeziku' } });
+    expect(await run(base)).toMatchObject({ earned: 6, detail: 'Nije prepoznato: Sažetak na hrvatskom jeziku' });
     expect(await run([...base, heading('Sažetak')])).toMatchObject({ earned: 7, status: 'pass' });
     const english = base.findIndex(p => p.text === 'Sažetak na engleskom jeziku');
     expect(await run([...base.slice(0, english), heading('Sažetak'), heading('Summary'), ...base.slice(english + 1)]))

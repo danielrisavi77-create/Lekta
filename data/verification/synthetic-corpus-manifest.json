@@ -4,18 +4,18 @@
   "summary": {
     "rowCount": 790,
     "unitCount": 140,
-    "withoutFacultyProfile": 461,
+    "withoutFacultyProfile": 459,
     "defaultWordTarget": 783,
     "substituteProgram": 179,
     "totalWords": 4930750,
     "byWorkTypeLevel": {
       "final/prijediplomski": {
         "ukupno": 140,
-        "bezProfila": 47
+        "bezProfila": 46
       },
       "graduate/diplomski": {
         "ukupno": 140,
-        "bezProfila": 18
+        "bezProfila": 17
       },
       "seminar/diplomski": {
         "ukupno": 140,
@@ -13043,20 +13043,14 @@
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman",
-          "Arial"
+          "Times New Roman"
         ],
         "size": [
           12
         ],
         "spacing": 1.5,
-        "margins": {
-          "top": 2,
-          "right": 2,
-          "bottom": 2,
-          "left": 2.5
-        },
         "requireA4": false,
+        "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
         "requiredSections": [
@@ -13150,20 +13144,14 @@
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman",
-          "Arial"
+          "Times New Roman"
         ],
         "size": [
           12
         ],
         "spacing": 1.5,
-        "margins": {
-          "top": 2,
-          "right": 2,
-          "bottom": 2,
-          "left": 2.5
-        },
         "requireA4": false,
+        "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
         "requiredSections": [
@@ -28616,32 +28604,15 @@
       "level": "prijediplomski",
       "program": "Elektrotehnika",
       "programSource": "fallback",
-      "routedProfileId": null,
+      "routedProfileId": "tvz-zavrsni",
       "variant": null,
-      "fallbackFamily": "stem",
+      "fallbackFamily": null,
       "wordTarget": 5500,
       "wordTargetSource": "default",
       "rules": {
-        "font": [
-          "Times New Roman",
-          "Arial",
-          "Calibri"
-        ],
-        "size": [
-          12,
-          11
-        ],
-        "spacing": 1.5,
-        "margins": {
-          "top": 2.5,
-          "right": 2.5,
-          "bottom": 2.5,
-          "left": 2.5
-        },
         "requireA4": false,
-        "justify": true,
-        "requireToc": true,
-        "requirePageNumbers": true
+        "requireToc": false,
+        "requirePageNumbers": false
       }
     },
     {
@@ -28653,32 +28624,15 @@
       "level": "diplomski",
       "program": "Elektrotehnika",
       "programSource": "fallback",
-      "routedProfileId": null,
+      "routedProfileId": "tvz-diplomski",
       "variant": null,
-      "fallbackFamily": "stem",
+      "fallbackFamily": null,
       "wordTarget": 11000,
       "wordTargetSource": "default",
       "rules": {
-        "font": [
-          "Times New Roman",
-          "Arial",
-          "Calibri"
-        ],
-        "size": [
-          12,
-          11
-        ],
-        "spacing": 1.5,
-        "margins": {
-          "top": 2.5,
-          "right": 2.5,
-          "bottom": 2.5,
-          "left": 2.5
-        },
         "requireA4": false,
-        "justify": true,
-        "requireToc": true,
-        "requirePageNumbers": true
+        "requireToc": false,
+        "requirePageNumbers": false
       }
     },
     {
@@ -34394,7 +34348,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-24T17:27:37.625Z",
-  "generatedFromCommit": "9d0d3f54d01783fc46965844d47888988f9af810",
+  "generatedAt": "2026-12-24T19:57:18.579Z",
+  "generatedFromCommit": "762538d66541cd52073a5500ea1f6b75145d6727",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

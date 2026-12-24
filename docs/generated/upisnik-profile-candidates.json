@@ -4,19 +4,19 @@
     "totalPrograms": 1312,
     "mappedPrograms": 1312,
     "unmappedPrograms": 0,
-    "exactCandidatePrograms": 161,
-    "noExactCandidatePrograms": 1151,
-    "candidatePrograms": 396,
-    "noCandidatePrograms": 916,
+    "exactCandidatePrograms": 168,
+    "noExactCandidatePrograms": 1144,
+    "candidatePrograms": 403,
+    "noCandidatePrograms": 909,
     "evidenceBackedCandidatePrograms": 374,
     "notApplicablePrograms": 28,
     "evidenceConflictPrograms": 2,
     "coverageByStatus": {
       "verified": 374,
       "component-unresolved": 0,
-      "profile-missing-for-component-level": 271,
-      "exact-name-candidate-needs-evidence": 22,
-      "identity-evidence-needed": 615,
+      "profile-missing-for-component-level": 259,
+      "exact-name-candidate-needs-evidence": 29,
+      "identity-evidence-needed": 620,
       "not-applicable": 28,
       "evidence-conflict": 2
     }
@@ -15400,18 +15400,24 @@
       "componentIds": [
         "tvz"
       ],
-      "candidateProfileIds": [],
+      "candidateProfileIds": [
+        "tvz-zavrsni"
+      ],
       "profileDecisionEvidence": [],
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
-      "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "exactCandidateProfileIds": [
+        "tvz-zavrsni"
+      ],
+      "componentWorkTypeProfileIds": [
+        "tvz-zavrsni"
+      ],
+      "coverageStatus": "exact-name-candidate-needs-evidence",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu tvz nije pronađen profil za vrstu rada final.",
+        "code": "exact-candidate-evidence-needed",
+        "reason": "Naziv Upisnik programa 972 odgovara kandidatu tvz-zavrsni, ali veza još nema službeni dokaz.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji povezuje ovaj program i razinu s kandidatskim profilom te potvrđuje njegov opseg i primjenjive upute."
         ],
         "sources": []
       }
@@ -15518,18 +15524,24 @@
       "componentIds": [
         "tvz"
       ],
-      "candidateProfileIds": [],
+      "candidateProfileIds": [
+        "tvz-zavrsni"
+      ],
       "profileDecisionEvidence": [],
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
-      "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "exactCandidateProfileIds": [
+        "tvz-zavrsni"
+      ],
+      "componentWorkTypeProfileIds": [
+        "tvz-zavrsni"
+      ],
+      "coverageStatus": "exact-name-candidate-needs-evidence",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu tvz nije pronađen profil za vrstu rada final.",
+        "code": "exact-candidate-evidence-needed",
+        "reason": "Naziv Upisnik programa 978 odgovara kandidatu tvz-zavrsni, ali veza još nema službeni dokaz.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji povezuje ovaj program i razinu s kandidatskim profilom te potvrđuje njegov opseg i primjenjive upute."
         ],
         "sources": []
       }
@@ -15670,18 +15682,24 @@
       "componentIds": [
         "tvz"
       ],
-      "candidateProfileIds": [],
+      "candidateProfileIds": [
+        "tvz-zavrsni"
+      ],
       "profileDecisionEvidence": [],
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
-      "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "exactCandidateProfileIds": [
+        "tvz-zavrsni"
+      ],
+      "componentWorkTypeProfileIds": [
+        "tvz-zavrsni"
+      ],
+      "coverageStatus": "exact-name-candidate-needs-evidence",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu tvz nije pronađen profil za vrstu rada final.",
+        "code": "exact-candidate-evidence-needed",
+        "reason": "Naziv Upisnik programa 984 odgovara kandidatu tvz-zavrsni, ali veza još nema službeni dokaz.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji povezuje ovaj program i razinu s kandidatskim profilom te potvrđuje njegov opseg i primjenjive upute."
         ],
         "sources": []
       }
@@ -15692,18 +15710,24 @@
       "componentIds": [
         "tvz"
       ],
-      "candidateProfileIds": [],
+      "candidateProfileIds": [
+        "tvz-zavrsni"
+      ],
       "profileDecisionEvidence": [],
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
-      "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "exactCandidateProfileIds": [
+        "tvz-zavrsni"
+      ],
+      "componentWorkTypeProfileIds": [
+        "tvz-zavrsni"
+      ],
+      "coverageStatus": "exact-name-candidate-needs-evidence",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu tvz nije pronađen profil za vrstu rada final.",
+        "code": "exact-candidate-evidence-needed",
+        "reason": "Naziv Upisnik programa 985 odgovara kandidatu tvz-zavrsni, ali veza još nema službeni dokaz.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji povezuje ovaj program i razinu s kandidatskim profilom te potvrđuje njegov opseg i primjenjive upute."
         ],
         "sources": []
       }
@@ -15738,18 +15762,24 @@
       "componentIds": [
         "tvz"
       ],
-      "candidateProfileIds": [],
+      "candidateProfileIds": [
+        "tvz-zavrsni"
+      ],
       "profileDecisionEvidence": [],
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
-      "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "exactCandidateProfileIds": [
+        "tvz-zavrsni"
+      ],
+      "componentWorkTypeProfileIds": [
+        "tvz-zavrsni"
+      ],
+      "coverageStatus": "exact-name-candidate-needs-evidence",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu tvz nije pronađen profil za vrstu rada final.",
+        "code": "exact-candidate-evidence-needed",
+        "reason": "Naziv Upisnik programa 989 odgovara kandidatu tvz-zavrsni, ali veza još nema službeni dokaz.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji povezuje ovaj program i razinu s kandidatskim profilom te potvrđuje njegov opseg i primjenjive upute."
         ],
         "sources": []
       }
@@ -19513,18 +19543,24 @@
       "componentIds": [
         "tvz"
       ],
-      "candidateProfileIds": [],
+      "candidateProfileIds": [
+        "tvz-zavrsni"
+      ],
       "profileDecisionEvidence": [],
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
-      "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "exactCandidateProfileIds": [
+        "tvz-zavrsni"
+      ],
+      "componentWorkTypeProfileIds": [
+        "tvz-zavrsni"
+      ],
+      "coverageStatus": "exact-name-candidate-needs-evidence",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu tvz nije pronađen profil za vrstu rada final.",
+        "code": "exact-candidate-evidence-needed",
+        "reason": "Naziv Upisnik programa 1814 odgovara kandidatu tvz-zavrsni, ali veza još nema službeni dokaz.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji povezuje ovaj program i razinu s kandidatskim profilom te potvrđuje njegov opseg i primjenjive upute."
         ],
         "sources": []
       }
@@ -21585,13 +21621,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "tvz-zavrsni"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu tvz nije pronađen profil za vrstu rada final.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 1995 kandidat tvz-zavrsni odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 1995 i potvrđuje primjenu uputa profila tvz-zavrsni te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -28557,13 +28595,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "tvz-diplomski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu tvz nije pronađen profil za vrstu rada graduate.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 2391 kandidat tvz-diplomski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 2391 i potvrđuje primjenu uputa profila tvz-diplomski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -28883,13 +28923,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "tvz-diplomski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu tvz nije pronađen profil za vrstu rada graduate.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 2408 kandidat tvz-diplomski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 2408 i potvrđuje primjenu uputa profila tvz-diplomski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -30086,18 +30128,24 @@
       "componentIds": [
         "tvz"
       ],
-      "candidateProfileIds": [],
+      "candidateProfileIds": [
+        "tvz-diplomski"
+      ],
       "profileDecisionEvidence": [],
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
-      "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "exactCandidateProfileIds": [
+        "tvz-diplomski"
+      ],
+      "componentWorkTypeProfileIds": [
+        "tvz-diplomski"
+      ],
+      "coverageStatus": "exact-name-candidate-needs-evidence",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu tvz nije pronađen profil za vrstu rada graduate.",
+        "code": "exact-candidate-evidence-needed",
+        "reason": "Naziv Upisnik programa 2473 odgovara kandidatu tvz-diplomski, ali veza još nema službeni dokaz.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji povezuje ovaj program i razinu s kandidatskim profilom te potvrđuje njegov opseg i primjenjive upute."
         ],
         "sources": []
       }
@@ -30295,13 +30343,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "tvz-diplomski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu tvz nije pronađen profil za vrstu rada graduate.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 2485 kandidat tvz-diplomski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 2485 i potvrđuje primjenu uputa profila tvz-diplomski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -36015,13 +36065,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "tvz-diplomski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu tvz nije pronađen profil za vrstu rada graduate.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 4851 kandidat tvz-diplomski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 4851 i potvrđuje primjenu uputa profila tvz-diplomski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -36320,7 +36372,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-09T05:01:51.482Z",
-  "generatedFromCommit": "950c71be551395c62ba47234a61fb51f294219af",
+  "generatedAt": "2026-12-24T19:57:53.867Z",
+  "generatedFromCommit": "762538d66541cd52073a5500ea1f6b75145d6727",
   "generator": "npm run match-upisnik-program-components"
 }

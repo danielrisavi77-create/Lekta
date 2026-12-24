@@ -81,15 +81,18 @@ export function evaluateMargins(sections: readonly SectionMeasurement[], profile
     : minimum ? 'nisu manje od profilom propisanog najmanjeg ruba' : 'približno odgovaraju profilu';
   let detail = `Sve izmjerene sekcije (${measured}) ${success}`;
   if (bad.length) {
-    detail = bad.slice(0, 4).join(' · ');
+    detail = bad.slice(0, 8).join(' · ');
     const warning = maximum != null ? 'Margine su izvan dopuštenog raspona'
       : minimum ? 'Margine su uže od najmanjih dopuštenih' : 'Margine nisu jednake očekivanim postavkama';
-    issues.push(issue('warning', 'formatting', warning, bad.slice(0, 8).join('; '), 'Postavke stranice'));
+    const rubovi = sides.map((side) => `${MARGIN_SIDE_LABEL[side]} ${hrNumber(profile.margins[side])} cm`).join(', ');
+    const trazi = maximum != null ? `od ${rubovi}; najviše ${hrNumber(maximum)} cm`
+      : minimum ? `najmanje ${rubovi}` : rubovi;
+    issues.push(issue('warning', 'formatting', warning, `Profil očekuje: ${trazi}. Promijeni ih u postavkama stranice.`, 'Postavke stranice'));
   } else if (coverBad.length) {
     const body = incomplete ? 'Nije moguće potvrditi sve rubove tijela rada.' : 'Tijelo rada odgovara profilu.';
-    detail = `Naslovnica (1. sekcija) ima druge margine: ${coverBad.slice(0, 4).join(' · ')}. ${body}`;
+    detail = `Naslovnica (1. sekcija) ima druge margine: ${coverBad.slice(0, 8).join(' · ')}. ${body}`;
     issues.push(issue('warning', 'formatting', 'Naslovnica ima druge margine od tijela rada',
-      coverBad.slice(0, 8).join('; ') + ' · mnoge upute naslovnicu izuzimaju, pa ovo nije pad nego napomena', 'Postavke stranice'));
+      'Mnoge upute naslovnicu izuzimaju, pa ovo nije pad nego napomena. Provjeri upute svog studija.', 'Postavke stranice'));
   }
   if (maximum != null && sides.every((k) => profile.margins[k] === profile.margins.top)) {
     detail += ` · Dopušteno od ${hrNumber(profile.margins.top)} do ${hrNumber(maximum)} cm`;

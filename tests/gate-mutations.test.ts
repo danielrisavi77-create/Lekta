@@ -222,6 +222,7 @@ import { citationBibliographySyncRepairableItem, citationEntryInsertionAllowed, 
 import * as citationSyncModul from '../src/analysis/citation-bibliography-sync';
 import * as paragraphEnumerationModul from '../src/repair/paragraph-enumeration';
 import * as bibliographyStructureModul from '../src/analysis/bibliography-structure';
+import * as brojModul from '../src/scoring/broj';
 import * as authorYearModul from '../src/citations/author-year';
 import * as parseReferenceModul from '../src/citations/parse-reference';
 import * as helpersModul from '../src/utils/helpers';
@@ -1283,6 +1284,7 @@ const z36Literatura = (od?: string, u?: string) => z36Izvrsi('src/analysis/bibli
   '../citations/author-year.ts': authorYearModul,
   '../citations/parse-reference.ts': parseReferenceModul,
   '../utils/helpers.ts': helpersModul,
+  '../scoring/broj.ts': brojModul,
 }, od, u).analyzeBibliographyStructure as typeof bibliographyStructureModul.analyzeBibliographyStructure;
 
 /** Z36 krug 4: oznake predlozaka (bibliography-structure), izdvajanje na ploci (repair-regression) i provjereni ishod. */
@@ -1290,6 +1292,7 @@ const z36Oznake = (od?: string, u?: string) => z36Izvrsi('src/analysis/bibliogra
   '../citations/author-year.ts': authorYearModul,
   '../citations/parse-reference.ts': parseReferenceModul,
   '../utils/helpers.ts': helpersModul,
+  '../scoring/broj.ts': brojModul,
 }, od, u).unfilledTemplateLabels as typeof bibliographyStructureModul.unfilledTemplateLabels;
 const z36Ploca = (od?: string, u?: string) => z36Izvrsi('src/analysis/repair-regression.ts', {}, od, u).splitTemplateFillRegressions as typeof repairRegressionModul.splitTemplateFillRegressions;
 const z36Ishod = (od?: string, u?: string) => z36Izvrsi('src/repair/repair-outcome-verified.ts', {
@@ -1327,8 +1330,8 @@ const MUTATIONS: Mutation[] = [
   // Mutacije mijenjaju STVARNI izvor src/citations/author-year.ts u memoriji i izvrsavaju ga (pregled R5).
   ...([
     ['citations/godina-bez-autora-lijepi-se', 'stanje prije T91: zapis koji pocinje s "(2012)." bez autora lijepi se na prethodni zapis, pa ga reference.completeness ne moze prijaviti (D1: 4 od 72)', '||(leadYear&&!urlOnly&&!iza)', '', '(a)'],
-    ['citations/oznaka-bez-godine-nepotpuna', 'stari predikat reference.completeness (!year || !author || kratko) koji potpun zapis s "(b.g.)", "(s. a.)" ili "(u tisku)" proglasi nepotpunim (D1: 128 od 144 laznih nalaza)', '(!r.year&&!r.noDate)', '!r.year', '(b)'],
-    ['citations/oznaka-bez-godine-bilo-gdje', 'pregled R1 (runda 3): svaka godina u zapisu, i goli broj u naslovu, brise oznaku bez godine, pa "Horvat, A. (u tisku). Mediji 2011." dobije 2011 iz naslova', 'nd&&!DATE_POSITION_YEAR.test(t)?nd:null', 'nd&&!y?nd:null', '(r1)'],
+    ['citations/oznaka-bez-godine-nepotpuna', 'stari predikat reference.completeness (!year || !author || kratko) koji potpun zapis s "(b.g.)", "(s. a.)" ili "(u tisku)" proglasi nepotpunim (D1: 128 od 144 laznih nalaza)', '(!r.year&&!r.noDate&&!r.samoPristup)', '!r.year', '(b)'],
+    ['citations/oznaka-bez-godine-bilo-gdje', 'pregled R1 (runda 3): svaka godina u zapisu, i goli broj u naslovu, brise oznaku bez godine, pa "Horvat, A. (u tisku). Mediji 2011." dobije 2011 iz naslova', 'nd&&!DATE_POSITION_YEAR.test(cisto)?nd:null', 'nd&&!y?nd:null', '(r1)'],
     ['citations/godina-razdvaja-viseredni', 'pregled R2: autorov red ("Horvat, A.", "HZZ.", ustanova) ispred "(2011)." se ne prepozna, pa kratak nestane ili se zapis razdvoji u dva nepotpuna', 'authorOnlyParagraph(t)&&datumNaPocetku(iduci)', 'false', '(r2)'],
     ['citations/zapis-bez-godine-guta-iduci', 'pregled R2b: autorov red bez pozitivnog dokaza (svaki odlomak velikim slovom bez interpunkcije), pa naslov "Socijalna politika" proguta iduci "(2011). Prirucnik." i nalaz nepotpunosti nestane', 'return osoba||ustanova;', 'return /^\\p{Lu}/u.test(t);', '(r2b)'],
     ['citations/metapodaci-prije-spajanja', 'pregled R4: metapodaci viserednog zapisa iz prvog odlomka umjesto iz spojenog teksta, pa drugi prolaz daje drugog autora', 'for(const e of entries){if(e.ps.length<2)continue;', 'for(const e of entries){if(e.ps.length>=0)continue;', '(r4)'],

@@ -69,6 +69,7 @@ describe('supabase/config.toml: autorizacija svake Edge funkcije je izricita', (
       'faculty-request',
       'health',
       'cleanup-orphan-repairs',
+      'cleanup-katedra-payloads',
       'profile-rules',
       'send-reminders',
       'unsubscribe-reminder',

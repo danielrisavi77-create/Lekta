@@ -47,7 +47,7 @@ function startsWithDate(value: string): boolean {
   return !!monthFirst && calendarDate(+monthFirst[3], months.get(monthFirst[1]) ?? 0, +monthFirst[2]);
 }
 
-const MARKER = /(?:^|[^\p{L}\d])(pristupljen[oa]?|datum pristupa|pristup|posjecen[oa]?|preuzeto|pribavljeno|citirano|accessed|retrieved|date of access|viewed|cited)(?!\p{L})/gu;
+const MARKER = /(?:^|[^\p{L}\d])(pristupljen[oa]?|pristupi(?:o|la|li)|pristupano|datum pristupa|pristup ostvaren|pristup|posjecen[oa]?|posjeti(?:o|la|li)|preuzeto|preuze(?:o|la|li)|pregledan[oa]?|pribavljeno|citirano|accessed|retrieved|date of access|viewed|cited)(?!\p{L})/gu;
 // Ograniči vezu s datumom na dopuštenu interpunkciju i uobičajene veznike.
 // Ne prelazi granicu rečenice, opis izdanja ili nepopunjenu oznaku [DATUM].
 const ADDRESS = /<?(?:https?:\/\/|www\.)[^\s<>]+>?/g;

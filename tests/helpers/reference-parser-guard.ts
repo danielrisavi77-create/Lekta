@@ -15,6 +15,7 @@ import * as nodeModule from 'node:module';
 import { resolve } from 'node:path';
 import { transformSync } from 'esbuild';
 import { normalize, sectionName } from '../../src/utils/helpers';
+import * as zapisDatumi from '../../src/citations/zapis-datumi';
 
 type Ref = { text: string; author?: string; year?: string; noDate?: string; p?: number };
 type Para = { text: string; headingLevel?: number };
@@ -45,10 +46,11 @@ export function stripTypes(src: string, strip: Strip = nodeStrip): string {
 export function loadReferenceParser(mutate: (src: string) => string = (s) => s, strip: Strip = nodeStrip): ReferenceParser {
   const src = mutate(referenceParserSource());
   const js = stripTypes(src, strip)
-    .replace(/^import .*$/m, '')
+    .replace(/^import .*$/gm, '')
     .replace(/^export \{([^}]*)\};?\s*$/m, 'return {$1};')
     .replace(/^export /gm, '');
-  return new Function('normalize', 'sectionName', js)(normalize, sectionName) as ReferenceParser;
+  const uvoz: Record<string, unknown> = { normalize, sectionName, ...zapisDatumi };
+  return new Function(...Object.keys(uvoz), js)(...Object.values(uvoz)) as ReferenceParser;
 }
 
 const POTPUNI = [

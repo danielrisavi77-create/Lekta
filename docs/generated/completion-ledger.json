@@ -6444,27 +6444,27 @@
       "programIds": [],
       "program": "missing",
       "rules": "verified",
-      "repair": "universal-hygiene",
+      "repair": "faculty-specific",
       "proof": "synthetic-pass",
       "proofSource": null,
       "assets": "generic",
-      "claim": "D",
-      "claimLabel": "provjerava prema službenim uputama; automatski popravak pokriva samo opću higijenu dokumenta",
+      "claim": "B",
+      "claimLabel": "provjerava i popravlja prema službenim uputama (dokazano na generiranom dokumentu)",
       "assetDetail": {
         "titlePage": "exact-derived",
         "citation": "generic",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 1,
-        "scoredTotal": 3,
+        "scoredMachineCheckable": 5,
+        "scoredTotal": 7,
         "bulkPending": 0,
-        "offeredRepairOptions": 3,
-        "facultySpecificRepairOptions": 0,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "ponudjen je samo popravak opce higijene, bez fakultetskog zahtjeva"
+        "nema dokaza na stvarnom studentskom radu"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -6678,27 +6678,27 @@
       "programIds": [],
       "program": "missing",
       "rules": "verified",
-      "repair": "universal-hygiene",
+      "repair": "faculty-specific",
       "proof": "synthetic-pass",
       "proofSource": null,
       "assets": "generic",
-      "claim": "D",
-      "claimLabel": "provjerava prema službenim uputama; automatski popravak pokriva samo opću higijenu dokumenta",
+      "claim": "B",
+      "claimLabel": "provjerava i popravlja prema službenim uputama (dokazano na generiranom dokumentu)",
       "assetDetail": {
         "titlePage": "exact-derived",
         "citation": "generic",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 0,
-        "scoredTotal": 2,
+        "scoredMachineCheckable": 4,
+        "scoredTotal": 6,
         "bulkPending": 0,
-        "offeredRepairOptions": 3,
-        "facultySpecificRepairOptions": 0,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "ponudjen je samo popravak opce higijene, bez fakultetskog zahtjeva"
+        "nema dokaza na stvarnom studentskom radu"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -12922,6 +12922,74 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "tvz-diplomski",
+      "unitId": "tvz",
+      "workType": "graduate",
+      "programIds": [],
+      "program": "missing",
+      "rules": "advisory-only",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "E",
+      "claimLabel": "nema bodovanih pravila iz službenog izvora",
+      "assetDetail": {
+        "titlePage": "exact-official",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 0,
+        "scoredTotal": 0,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
+        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "tvz-zavrsni",
+      "unitId": "tvz",
+      "workType": "final",
+      "programIds": [],
+      "program": "missing",
+      "rules": "advisory-only",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "E",
+      "claimLabel": "nema bodovanih pravila iz službenog izvora",
+      "assetDetail": {
+        "titlePage": "exact-official",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 0,
+        "scoredTotal": 0,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
+        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "uaos-diplomski",
       "unitId": "uaos",
       "workType": "graduate",
@@ -17457,45 +17525,45 @@
     }
   ],
   "summary": {
-    "rowCount": 528,
-    "profileCount": 503,
+    "rowCount": 530,
+    "profileCount": 505,
     "byProgram": {
       "official": 0,
       "derived": 20,
-      "missing": 506,
+      "missing": 508,
       "unsupported": 2
     },
     "byRules": {
       "verified": 478,
       "bulk-pending": 8,
-      "advisory-only": 15,
+      "advisory-only": 17,
       "none": 27
     },
     "byRepair": {
-      "faculty-specific": 439,
-      "universal-hygiene": 23,
-      "manual-only": 66
+      "faculty-specific": 441,
+      "universal-hygiene": 21,
+      "manual-only": 68
     },
     "byProof": {
       "real-docx-pass": 42,
       "synthetic-pass": 431,
       "review": 0,
-      "not-run": 55
+      "not-run": 57
     },
     "byProofSource": {
       "profile": 19,
       "unit-work-type": 23,
-      "none": 486
+      "none": 488
     },
     "byAssets": {
       "exact-official": 13,
       "exact-derived": 6,
       "reused": 4,
-      "generic": 503,
+      "generic": 505,
       "unknown": 2
     },
     "byTitlePage": {
-      "exact-official": 215,
+      "exact-official": 217,
       "exact-derived": 133,
       "reused": 101,
       "generic": 77,
@@ -17505,33 +17573,33 @@
       "exact-official": 294,
       "exact-derived": 0,
       "reused": 0,
-      "generic": 232,
+      "generic": 234,
       "unknown": 2
     },
     "byDeclaration": {
       "exact-official": 52,
       "exact-derived": 0,
       "reused": 0,
-      "generic": 474,
+      "generic": 476,
       "unknown": 2
     },
     "byClaim": {
       "A": 39,
-      "B": 392,
+      "B": 394,
       "C": 8,
-      "D": 47,
-      "E": 42
+      "D": 45,
+      "E": 44
     },
     "byPdfClaim": {
       "A-pdf": 0
     },
-    "programGaps": 506,
+    "programGaps": 508,
     "programsWithoutProfile": [
       "fpzg: Združeni interdisciplinarni diplomski studij o jugoistočnoj Europi",
       "pravo: Erasmus Mundus Joint Master – Redesigning the Post-Industrial City (MSc RePIC)"
     ],
     "nationalClaimBlockers": [
-      "506 redaka nema evidentiran studijski program (sluzbeni Upisnik jos nije sinkroniziran)",
+      "508 redaka nema evidentiran studijski program (sluzbeni Upisnik jos nije sinkroniziran)",
       "2 evidentiranih programa nema nijedan profil: fpzg: Združeni interdisciplinarni diplomski studij o jugoistočnoj Europi; pravo: Erasmus Mundus Joint Master – Redesigning the Post-Industrial City (MSc RePIC)",
       "97 redaka nije na razini A ili B (popravak nije dokazan na dokumentu)"
     ]

@@ -122,9 +122,11 @@ function alreadyApplied(documentXml: string, rels: string, operation: LinkDoiFix
   const text = textOf(range.xml);
   const replacement = operation.replacementText ?? operation.before;
   if (operation.action === 'make-hyperlink' || operation.action === 'normalize-doi') {
-    const linkId = range.xml.match(/<w:hyperlink\b[^>]*\br:id=["']([^"']+)["']/i)?.[1];
-    const relation = linkId ? rels.match(new RegExp(`<Relationship\\b[^>]*\\bId=["']${escapeRegex(linkId)}["'][^>]*>`, 'i'))?.[0] : undefined;
-    return !!operation.targetUrl && new RegExp(`<w:hyperlink\\b[^>]*>[^]*${escapeRegex(replacement)}[^]*</w:hyperlink>`, 'i').test(range.xml) && !!relation && new RegExp(`\\bTarget=["']${escapeRegex(operation.targetUrl)}["']`, 'i').test(relation);
+    // Odlomak moze imati vise poveznica, pa se gleda svaka, a ne samo prva.
+    return !!operation.targetUrl && [...range.xml.matchAll(/<w:hyperlink\b[^>]*\br:id=["']([^"']+)["'][^>]*>[\s\S]*?<\/w:hyperlink>/gi)].some((link) => {
+      const relation = rels.match(new RegExp(`<Relationship\\b[^>]*\\bId=["']${escapeRegex(link[1])}["'][^>]*>`, 'i'))?.[0];
+      return textOf(link[0]).includes(replacement) && decode(relation?.match(/\bTarget=["']([^"']*)["']/i)?.[1] ?? '') === operation.targetUrl;
+    });
   }
   if (operation.action === 'remove-tracking') {
     if (!operation.targetUrl || hasTracking(operation.targetUrl)) return false;
@@ -152,7 +154,27 @@ function relocated<T extends { start: number; end: number; before: string }>(ope
   return { ...operation, start: at, end: at + operation.before.length };
 }
 
+/**
+ * Vise poveznica u istom runu: jedan prolaz obradi jednu po runu, ostale idu odmah u iduci prolaz nad
+ * podijeljenim runom. Bez toga ih je student dobivao tek na sljedeci klik (stvarni radovi, 2026-12-24).
+ */
 export function linkDoiFixer(parts: DocxXmlParts, params: LinkDoiFixParams): FixerOutput {
+  const skipped: LinkDoiFixParams['operations'] = [];
+  let out = linkDoiPass(parts, params, skipped);
+  let total = out.applied ? Number.parseInt(out.beforeLabel, 10) : 0;
+  while (out.applied && skipped.length) {
+    // Prolaz ne pomice odlomke, pa se sidro uzima iz odlomka na istom indeksu.
+    const ranges = extractBodyParagraphs(out.parts.documentXml);
+    const operations = skipped.splice(0).map((operation) => ({ ...operation, anchorFingerprint: ranges[operation.paragraphIndex - 1]?.fingerprint ?? '' }));
+    const next = linkDoiPass(out.parts, { ...params, operations }, skipped);
+    if (!next.applied) break;
+    total += Number.parseInt(next.beforeLabel, 10);
+    out = { ...next, beforeLabel: `${total} poveznica` };
+  }
+  return out;
+}
+
+function linkDoiPass(parts: DocxXmlParts, params: LinkDoiFixParams, skipped: LinkDoiFixParams['operations']): FixerOutput {
   if (!params || params.version !== 1 || !Array.isArray(params.operations) || params.operations.length > 1000) return noOp(parts, 'invalid-params');
   const ids = new Set<string>();
   for (const operation of params.operations) {
@@ -254,10 +276,9 @@ export function linkDoiFixer(parts: DocxXmlParts, params: LinkDoiFixParams): Fix
    * `word/document.xml: ocekivan </w:p>, a nadjen </w:hyperlink>`. Vrata integriteta to uhvate, ali
    * odbiju CIJELI popravak, pa je korisnik zbog jedne poveznice gubio i svih ostalih sest zahvata.
    *
-   * Spajanje dviju poveznica u jedan run trazi trodijelnu podjelu runa i nije ovdje rijeseno;
-   * druga operacija se zato posteno PRESKACE, a dokument ostaje valjan.
+   * Druga operacija se zato u ovom prolazu PRESKACE, a `linkDoiFixer` je odradi u iducem.
    */
-  const claimedRanges = new Set<number>();
+  const claimedRanges = new Map<number, { start: number; end: number }>();
   for (const requested of pending) {
     const range = ranges[requested.paragraphIndex - 1];
     const paragraphXml = documentXml.slice(range.start, range.end);
@@ -292,8 +313,13 @@ export function linkDoiFixer(parts: DocxXmlParts, params: LinkDoiFixParams): Fix
      * proci zajedno.
      */
     const claimKey = parent ? range.start + parent.start : range.start + run.start;
-    if (claimedRanges.has(claimKey)) continue;
-    claimedRanges.add(claimKey);
+    const claimed = claimedRanges.get(claimKey);
+    if (claimed) {
+      // Ista meta (npr. poveznica i uklanjanje pracenja) ostaje jedan izbor; druga poveznica ide u iduci prolaz.
+      if (!parent && (claimed.start !== requested.start || claimed.end !== requested.end)) skipped.push(requested);
+      continue;
+    }
+    claimedRanges.set(claimKey, { start: requested.start, end: requested.end });
     if (parent?.id && operation.targetUrl && ['normalize-doi', 'remove-tracking', 'replace-canonical-url'].includes(operation.action)) rels = updateRelationshipTarget(rels, parent.id, operation.targetUrl);
     let replacement: string;
     if (operation.action === 'remove-link-styling') replacement = stripLinkStyle(run.xml);

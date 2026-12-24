@@ -9864,5 +9864,39 @@
       "doctoral"
     ],
     "status": "partial"
+  },
+  {
+    "id": "tvz-zavrsni",
+    "unitId": "tvz",
+    "programs": [
+      "Elektrotehnika",
+      "Graditeljstvo",
+      "Informatika",
+      "Mehatronika",
+      "Računarstvo",
+      "Strojarstvo",
+      "Opći profil ustanove"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "tvz-diplomski",
+    "unitId": "tvz",
+    "programs": [
+      "Elektrotehnika",
+      "Graditeljstvo",
+      "Informatika",
+      "Mehatronika",
+      "Računarstvo",
+      "Strojarstvo",
+      "Opći profil ustanove"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
   }
 ]
