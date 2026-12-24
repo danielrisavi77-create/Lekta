@@ -6025,8 +6025,8 @@
         "declaration": "exact-official"
       },
       "evidence": {
-        "scoredMachineCheckable": 1,
-        "scoredTotal": 1,
+        "scoredMachineCheckable": 2,
+        "scoredTotal": 2,
         "bulkPending": 0,
         "offeredRepairOptions": 0,
         "facultySpecificRepairOptions": 0,

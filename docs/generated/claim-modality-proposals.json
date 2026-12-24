@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "rules": 4009,
+  "rules": 4010,
   "units": 2743,
   "proposals": [
     {
@@ -33000,13 +33000,15 @@
         "authorYearSuffixes": true
       },
       "quote": "Upute donose temeljne naputke za izradu svih vrsta akademske proze; studente svih razina studija upucuju se da ih prouce. Popis literature gradi se tako da se izvori redaju abecedno prema prezimenu autora i kronoloskim redom za radove istog autora. Ako se navodi vise radova istog autora koji imaju istu godinu izdanja, treba ih razlikovati slovima (a, b, c itd) iza godine izdanja.",
-      "ruleCount": 3,
+      "ruleCount": 4,
       "profileIds": [
+        "fpzg-novinarstvo-zavrsni-av",
         "fpzg-novinarstvo-zavrsni-tekst",
         "fpzg-opci-akademski-rad",
         "fpzg-politologija-zavrsni"
       ],
       "ruleIds": [
+        "fpzg-novinarstvo-zavrsni-av--bibliography-rules",
         "fpzg-novinarstvo-zavrsni-tekst--bibliography-rules",
         "fpzg-opci-akademski-rad--bibliography-rules",
         "fpzg-politologija-zavrsni--bibliography-rules"
@@ -33021,7 +33023,7 @@
         "bibliography"
       ],
       "writtenModality": {
-        "count": 3,
+        "count": 4,
         "sources": [
           "human"
         ]

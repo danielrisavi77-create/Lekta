@@ -328,14 +328,6 @@
       "gates": []
     },
     {
-      "profileId": "fpzg-novinarstvo-zavrsni-av",
-      "kind": "not-repairable-by-nature",
-      "scoredCheckIds": [
-        "citation-style"
-      ],
-      "gates": []
-    },
-    {
       "profileId": "uaos-odnosi-s-javnoscu-specijalisticki",
       "kind": "not-repairable-by-nature",
       "scoredCheckIds": [
@@ -365,6 +357,15 @@
       "scoredCheckIds": [
         "citation-style",
         "page-numbers"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "fpzg-novinarstvo-zavrsni-av",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "bibliography-rules",
+        "citation-style"
       ],
       "gates": []
     },
@@ -415,11 +416,11 @@
   "summary": {
     "no-scored-rules": 29,
     "assisted-profile-gated": 10,
-    "not-repairable-by-nature": 7,
-    "rule-shape-unusable": 8,
+    "not-repairable-by-nature": 6,
+    "rule-shape-unusable": 9,
     "total": 54
   },
-  "generatedAt": "2026-12-24T13:56:15.461Z",
-  "generatedFromCommit": "999655497dfcf21157df6bf97b8617066f54e96e",
+  "generatedAt": "2026-12-24T16:38:18.451Z",
+  "generatedFromCommit": "47f19958b1c0f02a30ebf766a9ac1eef17549fc5",
   "generator": "npm run repair-gap"
 }
