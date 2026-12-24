@@ -3246,6 +3246,31 @@
         "note": "Odluka vlasnika 2026-12-24: isto pravilo i isti izvor (DR.08, 25-02-06) kao kod ostalih doktorskih profila Sveucilista; citat je dio vec potvrdjenog citata o numeriranju."
       },
       {
+        "ruleId": "fpzg-doktorski-politologija--bibliography-rules",
+        "modality": "directive",
+        "scope": "bibliography",
+        "modalitySource": "human",
+        "checkId": "bibliography-rules",
+        "value": {
+          "sort": "alphabetical",
+          "authorYearSuffixes": true
+        },
+        "category": "citation",
+        "label": "Popis literature",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fpzg-upute-akademski-radovi",
+        "sourcePage": "str. 18, odjeljak 'Popis literature'",
+        "quote": "Popis literature gradi se tako da se izvori redaju abecedno prema prezimenu autora i kronoloskim redom za radove istog autora. Ako se navodi vise radova istog autora koji imaju istu godinu izdanja, treba ih razlikovati slovima (a, b, c itd) iza godine izdanja.",
+        "status": "verified",
+        "verifiedBy": "Daniel Risavi",
+        "reviewedBy": "Daniel Risavi",
+        "confirmedVia": "ai-1pass-batch",
+        "lastVerified": "2026-12-24",
+        "verifiedHash": "8d003172c9ca69b2491816848e17affe2522ea4c8f94f7abfd5678322fc26c0c",
+        "note": "Odluka vlasnika 2026-12-24: opca odredba FPZG Uputa o abecednom popisu literature vrijedi i za doktorski rad."
+      },
+      {
         "ruleId": "fpzg-doktorski-politologija--citation-style",
         "modality": "directive",
         "scope": "whole",

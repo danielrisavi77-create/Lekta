@@ -1192,10 +1192,14 @@ export async function applyFixers(
   // redoslijed (Array.prototype.sort je stabilan), pa ovo ne mijenja nista osim relativnog
   // polozaja strukturnih fixera. Bez ovoga jedan strukturni popravak tiho obori sve kasnije
   // anchor-osjetljive (vidi komentar uz INDEX_SHIFTING_FIXERS).
+  // Zahtjev samo za popis tablica ili slika nema sidara, a umece odlomke na pocetak rada: ide iza sadrzaja.
+  const samoPopis = (request: FixerRequest) => request.fixerId === 'element-caption-fixer' && Array.isArray(request.params?.elements) && request.params.elements.length === 0;
+  const strukturni = (request: FixerRequest) => INDEX_SHIFTING_FIXERS.has(request.fixerId) || samoPopis(request);
+  const rang = (request: FixerRequest) => (samoPopis(request) ? 5.5 : INDEX_SHIFTING_ORDER.get(request.fixerId) ?? 0);
   const orderedRequests = withoutOverlappingLinkDoiOperations(requests)
     .map((request, index) => ({ request, index }))
     .sort((a, b) => {
-      const phase = Number(INDEX_SHIFTING_FIXERS.has(a.request.fixerId)) - Number(INDEX_SHIFTING_FIXERS.has(b.request.fixerId));
+      const phase = Number(strukturni(a.request)) - Number(strukturni(b.request));
       if (phase !== 0) return phase;
       // Anchor-osjetljivi idu na POCETAK faze: njihova sidra vrijede samo dok odlomak nije
       // prepisan (vidi ANCHOR_SENSITIVE_FIXERS).
@@ -1206,7 +1210,7 @@ export async function applyFixers(
       const global = Number(GLOBAL_REWRITE_FIXERS.has(a.request.fixerId)) - Number(GLOBAL_REWRITE_FIXERS.has(b.request.fixerId));
       if (global !== 0) return global;
       // RE-51: unutar strukturne faze idi od kraja dokumenta prema pocetku (vidi INDEX_SHIFTING_ORDER).
-      const within = (INDEX_SHIFTING_ORDER.get(a.request.fixerId) ?? 0) - (INDEX_SHIFTING_ORDER.get(b.request.fixerId) ?? 0);
+      const within = rang(a.request) - rang(b.request);
       return within !== 0 ? within : a.index - b.index;
     })
     .map((entry) => entry.request);
