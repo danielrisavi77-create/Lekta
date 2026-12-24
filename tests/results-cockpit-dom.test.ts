@@ -677,8 +677,10 @@ describe('Z8: stepper, list presude, pager i sekundarni listovi', () => {
       expect(mount.querySelectorAll('[data-testid="repair-entry"]')).toHaveLength(1);
       expect(gumbIz(mount)?.dataset.findingId).toBeUndefined();
 
+      // Prazna ponuda: trijaza i dalje broji `auto: 2`, ali bez ijedne stavke nema sto primijeniti,
+      // pa ulaz ne obecava popravak (vrh i stol citaju isti skup).
       gumbIz(mount)?.click();
-      expect(onAction).toHaveBeenCalledWith({ kind: 'repair-safe' }, mount.querySelector('[data-cockpit-primary]'));
+      expect(onAction).toHaveBeenCalledWith({ kind: 'simulate-repair' }, mount.querySelector('[data-cockpit-primary]'));
     });
   });
 

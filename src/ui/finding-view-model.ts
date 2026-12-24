@@ -1,6 +1,8 @@
 import type { Check, Issue } from '../scoring/checks';
 import { scopeForCheckId } from '../scoring/finding-scope-map';
 import type { Fixability, TriageFinding, TriageModel } from '../analysis/triage';
+import { razinaNalaza } from './results/finding-level';
+import { resultReadiness } from './result-readiness';
 import { collectFootnoteAnchors, collectIssueAnchors } from '../preview/preview-anchors';
 import { safeHref } from '../utils/helpers';
 import { publicSourceUrl } from '../shared/source-url.mjs';
@@ -57,6 +59,8 @@ export interface FindingViewModel {
   status: FindingStatus;
   ignoredReason?: string;
   priorityRank: number;
+  /** Pravila profila su provjerena. Bez podatka "Blokira predaju" se ne tvrdi. */
+  authoritative?: boolean;
 }
 
 /**
@@ -79,7 +83,9 @@ function findingKind(issue: Issue): FindingKind {
 export interface FindingResultInput {
   issues?: Issue[];
   checks?: Check[];
+  profileStatus?: string | null;
   details?: {
+    ruleAuthority?: string | null;
     triage?: TriageModel;
     sources?: Array<{ title?: string; url?: string }>;
     documentDate?: string;
@@ -184,6 +190,7 @@ export function buildFindingViewModels(
       }
     : undefined;
   const used = new Map<string, number>();
+  const { authoritative } = resultReadiness([], { profileStatus: result.profileStatus ?? null, ruleAuthority: result.details?.ruleAuthority ?? null });
   const sctx = {
     unitId: result.settings?.selectionIds?.unit,
     workType: result.settings?.workType || result.selection?.workType,
@@ -208,6 +215,7 @@ export function buildFindingViewModels(
       id,
       ...(check?.id ? { checkId: check.id } : {}),
       originalIndex,
+      authoritative,
       category: issue.category,
       severity: severity(issue.severity),
       kind: findingKind(issue),
@@ -286,7 +294,7 @@ export function findingCardHtml(finding: FindingViewModel, repairAvailable: bool
    * korisnika bez izlaza.
    */
   const decision = auto ? '' : finding.status === 'open'
-    ? '<button type="button" class="btn btn-ghost btn-sm" data-finding-confirm>Označi ručno provjereno</button><button type="button" class="btn btn-ghost btn-sm" data-finding-ignore>Zanemari uz razlog</button>'
+    ? '<button type="button" class="btn btn-ghost btn-sm" data-finding-confirm>Označi kao provjereno</button><button type="button" class="btn btn-ghost btn-sm" data-finding-ignore>Zanemari uz razlog</button>'
     : finding.status === 'confirmed'
       ? '<button type="button" class="btn btn-ghost btn-sm" data-finding-reopen>Poništi ručnu potvrdu</button>'
       : '<button type="button" class="btn btn-ghost btn-sm" data-finding-reopen>Vrati u otvorene nalaze</button>';
@@ -302,5 +310,5 @@ export function findingCardHtml(finding: FindingViewModel, repairAvailable: bool
   const tool = finding.tool
     ? `<a class="action-tool" href="${esc(safeHref(finding.tool.href))}" target="_blank" rel="noopener"><i data-lucide="wrench"></i> ${esc(finding.tool.label)} →</a>`
     : '';
-  return `<article class="finding-card finding-card--${finding.severity} finding-card--${finding.status}" data-finding-id="${esc(finding.id)}"><header><span class="finding-priority">${finding.severity === 'error' ? 'Kritično' : finding.severity === 'warning' ? 'Važno' : 'Provjeri'}</span><span class="finding-status">${statusLabel}</span></header><h4>${esc(finding.title)}</h4><p>${esc(finding.explanation)}</p>${measured}<div class="finding-location">${scopeHtml(finding.scope)}</div>${source}${reason}${confirmation}<div class="finding-actions">${auto}${decision}${tool}</div><div class="finding-ignore-form hidden"><label>Zašto zanemaruješ ovaj nalaz?<input type="text" maxlength="240" data-finding-ignore-reason><small>Zanemareni nalaz možeš kasnije vratiti u otvorene nalaze.</small></label><div class="finding-ignore-buttons"><button type="button" class="btn btn-secondary btn-sm" data-finding-ignore-save>Spremi razlog</button><button type="button" class="btn btn-ghost btn-sm" data-finding-ignore-cancel>Odustani</button></div></div></article>`;
+  return `<article class="finding-card finding-card--${finding.severity} finding-card--${finding.status}" data-finding-id="${esc(finding.id)}"><header><span class="finding-priority">${razinaNalaza(finding.severity, finding.authoritative === true).natpis}</span><span class="finding-status">${statusLabel}</span></header><h4>${esc(finding.title)}</h4><p>${esc(finding.explanation)}</p>${measured}<div class="finding-location">${scopeHtml(finding.scope)}</div>${source}${reason}${confirmation}<div class="finding-actions">${auto}${decision}${tool}</div><div class="finding-ignore-form hidden"><label>Zašto zanemaruješ ovaj nalaz?<input type="text" maxlength="240" data-finding-ignore-reason><small>Zanemareni nalaz možeš kasnije vratiti u otvorene nalaze.</small></label><div class="finding-ignore-buttons"><button type="button" class="btn btn-secondary btn-sm" data-finding-ignore-save>Spremi razlog</button><button type="button" class="btn btn-ghost btn-sm" data-finding-ignore-cancel>Odustani</button></div></div></article>`;
 }
