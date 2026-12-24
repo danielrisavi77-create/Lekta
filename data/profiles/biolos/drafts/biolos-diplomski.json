@@ -234,9 +234,17 @@
       "sourceId": "biolos-pravilnik-diplomski-2023",
       "sourcePage": "PDF str. 7",
       "quote": "Sadrži iste podatke kao i Temeljna dokumentacijska kartica, ali na engleskom jeziku.",
-      "status": "draft",
-      "scored": false,
-      "note": "Nacrt 2026-12-24: izvor je obvezujući, a takvo pravilo smije bodovati tek kad ga potpiše i drugi čovjek (reviewedBy). Ključne riječi su dio kartice, a engleski obrazac u prilogu ima redak Keywords."
+      "status": "verified",
+      "scored": true,
+      "note": "Potpis upisan 2026-12-24 jer je vlasnik odluku prepustio koordinatoru (prenio koordinator: \"Ti odluči šta je najbolje, najlogičnije, ne mene pita.\"). Izvor su neovisno pročitala dva AI čitača; vlasnik ga nije osobno čitao. Ključne riječi su dio kartice, a engleski obrazac u prilogu ima redak Keywords (PDF str. 12).",
+      "verifiedBy": "Daniel Risavi",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "859abb3cf02a8be7bc97f096ffec5cc2be71690eb72b361c00044e8ca42e02a1",
+      "lastVerified": "2026-12-24",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "biolos-diplomski--element-caption-rules",

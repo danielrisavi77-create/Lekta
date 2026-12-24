@@ -16,10 +16,9 @@ const WORDS = ['alfa', 'beta', 'gama', 'delta', 'epsilon', 'zeta', 'eta', 'teta'
 const heading = (text: string): ParaSpec => ({ text, styleId: 'Heading1' });
 type Lines = { hr?: number; en?: number; de?: number };
 
-async function keywords(id: string, lines: Lines, language = 'hr', languages?: string, analyze = analyzeDocx): Promise<Check> {
+async function keywords(id: string, lines: Lines, language = 'hr', analyze = analyzeDocx): Promise<Check> {
   const workType = VERIFIED_PROFILE_REGISTRY.find((p) => p.id === id)!.workTypes[0];
   const profile: Record<string, unknown> = buildComposedProfile({ id, profileId: id, workType });
-  if (languages) profile.keywordLanguages = languages;
   const row = (label: string, n?: number): ParaSpec[] => n ? [{ text: `${label}: ${WORDS.slice(0, n).join(', ')}` }] : [];
   const file = buildDocxFile({ paragraphs: [
     heading('Sažetak'), { text: 'Izmišljeni sažetak.' }, ...row('Ključne riječi', lines.hr),
@@ -32,29 +31,29 @@ async function keywords(id: string, lines: Lines, language = 'hr', languages?: s
   return result.checks.find((c: Check) => c.id === 'structure.keywords')!;
 }
 
-/** Neupisan podatak, oba jezika, samo hrvatski, jezik rada, hrvatski i jedan strani (zadan u testu). */
+/** Neupisan podatak, oba jezika, samo hrvatski, jezik rada, hrvatski i jedan strani. */
 const UNREAD = 'efzg-diplomski', BOTH = 'vub-diplomski', HR = 'vkjs-zavrsni', WORK = 'evtos-zavrsni', FOREIGN = 'ftrr-zavrsni';
-const CASES: [id: string, lines: Lines, language: string, pass: boolean, languages?: string][] = [
+const CASES: [id: string, lines: Lines, language: string, pass: boolean][] = [
   [UNREAD, { hr: 4 }, 'hr', false], [UNREAD, { en: 4 }, 'hr', false], [UNREAD, { hr: 4, en: 4 }, 'hr', true],
   // Negativna kontrola: gdje izvor traži engleske, rad bez njih i dalje gubi bodove.
   [BOTH, { hr: 4 }, 'hr', false], [BOTH, { en: 4 }, 'en', false], [BOTH, { hr: 4, en: 4 }, 'hr', true],
   [HR, { hr: 4 }, 'hr', true], [HR, { hr: 4, en: 1 }, 'hr', true], [HR, { hr: 1, en: 4 }, 'hr', false], [HR, { en: 4 }, 'hr', false], [HR, {}, 'hr', false],
   [WORK, { hr: 4 }, 'hr', true], [WORK, { en: 4 }, 'hr', false], [WORK, { hr: 2 }, 'hr', false],
   [WORK, { en: 4 }, 'en', true], [WORK, { hr: 4 }, 'en', false], [WORK, { de: 4 }, 'other', true], [WORK, {}, 'other', false],
-  [FOREIGN, { hr: 4, en: 4 }, 'hr', true, 'hr+foreign'], [FOREIGN, { hr: 4, de: 4 }, 'hr', true, 'hr+foreign'],
-  [FOREIGN, { hr: 4 }, 'hr', false, 'hr+foreign'], [FOREIGN, { en: 4, de: 4 }, 'hr', false, 'hr+foreign'],
+  [FOREIGN, { hr: 4, en: 4 }, 'hr', true], [FOREIGN, { hr: 4, de: 4 }, 'hr', true],
+  [FOREIGN, { hr: 4 }, 'hr', false], [FOREIGN, { en: 4, de: 4 }, 'hr', false],
 ];
 const name = ([id, lines, language]: (typeof CASES)[number]): string => `${id} ${language} ${JSON.stringify(lines)}`;
 
 describe('jezik ključnih riječi', () => {
-  it.each(CASES.map((c) => [name(c), c] as const))('%s', async (_, [id, lines, language, pass, languages]) => {
-    expect(await keywords(id, lines, language, languages)).toMatchObject(pass ? { status: 'pass', earned: 3, max: 3, issue: null } : { status: 'warn', earned: 1, max: 3 });
+  it.each(CASES.map((c) => [name(c), c] as const))('%s', async (_, [id, lines, language, pass]) => {
+    expect(await keywords(id, lines, language)).toMatchObject(pass ? { status: 'pass', earned: 3, max: 3, issue: null } : { status: 'warn', earned: 1, max: 3 });
   });
 
   it('nalaz kaže koje se riječi ne traže i vodi samo na redak koji treba popraviti', async () => {
     expect((await keywords(HR, { hr: 4 })).detail).toBe('HR: 4 · EN: nije prepoznato (profil ih ne traži) · očekivano 3 do 6');
     expect((await keywords(BOTH, { hr: 4 })).detail).toBe('HR: 4 · EN: nije prepoznato · očekivano 3 do 5');
-    expect((await keywords(FOREIGN, { hr: 4, de: 4 }, 'hr', 'hr+foreign')).detail).toBe('HR: 4 · EN: nije prepoznato · drugi jezik: 4 · očekivano 3 do 5');
+    expect((await keywords(FOREIGN, { hr: 4, de: 4 })).detail).toBe('HR: 4 · EN: nije prepoznato · drugi jezik: 4 · očekivano 3 do 5');
     expect((await keywords(HR, { hr: 1, en: 1 })).issue!.paragraphs).toHaveLength(1);
     expect((await keywords(BOTH, { hr: 1, en: 1 })).issue!.paragraphs).toHaveLength(2);
   });
@@ -90,15 +89,16 @@ describe('podatak o jeziku ključnih riječi', () => {
 
   it('engleske se ne traže samo na pročitanim profilima', () => {
     expect([...live].filter(([, value]) => value !== 'hr+en').map(([id, value]) => `${id}: ${value}`).sort()).toEqual([
-      'efos-seminarski: work', 'evtos-zavrsni: work', 'fmtu-diplomski: work', 'fmtu-zavrsni: work',
-      'veleri-diplomski: work', 'veleri-zavrsni: work', 'vguk-zavrsni: work', 'vkjs-diplomski: hr', 'vkjs-seminarski: hr', 'vkjs-zavrsni: hr',
+      'efos-seminarski: work', 'efri-diplomski: work', 'efri-zavrsni: work', 'evtos-zavrsni: work', 'fmtu-diplomski: work', 'fmtu-zavrsni: work',
+      'ftrr-diplomski: hr+foreign', 'ftrr-zavrsni: hr+foreign', 'veleri-diplomski: work', 'veleri-zavrsni: work', 'vguk-zavrsni: work',
+      'vkjs-diplomski: hr', 'vkjs-seminarski: hr', 'vkjs-zavrsni: hr', 'zvu-specijalisticki: work', 'zvu-zavrsni: work',
     ]);
   });
 });
 
 async function problems(analyze: typeof analyzeDocx): Promise<string[]> {
   const out: string[] = [];
-  for (const c of CASES) if (((await keywords(c[0], c[1], c[2], c[4], analyze)).status === 'pass') !== c[3]) out.push(name(c));
+  for (const c of CASES) if (((await keywords(c[0], c[1], c[2], analyze)).status === 'pass') !== c[3]) out.push(name(c));
   return out;
 }
 const mutant = (mutate: (s: string) => string) =>

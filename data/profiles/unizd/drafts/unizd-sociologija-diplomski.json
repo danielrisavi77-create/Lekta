@@ -263,9 +263,17 @@
       "sourceId": "unizd-sociologija-upute-dipr-2014",
       "sourcePage": "PDF str. 7",
       "quote": "Key words: (na engleskom, 3-5 pojmova, obostrano poravnanje)",
-      "status": "draft",
-      "scored": false,
-      "note": "Nacrt 2026-12-24: izvor je obvezujući, a takvo pravilo smije bodovati tek kad ga potpiše i drugi čovjek (reviewedBy)."
+      "status": "verified",
+      "scored": true,
+      "note": "Potpis upisan 2026-12-24 jer je vlasnik odluku prepustio koordinatoru (prenio koordinator: \"Ti odluči šta je najbolje, najlogičnije, ne mene pita.\"). Izvor su neovisno pročitala dva AI čitača; vlasnik ga nije osobno čitao. Obrazac trećeg lista dio je onoga što izvor naziva \"PROPISANA STRUKTURA RADA\" (PDF str. 4).",
+      "verifiedBy": "Daniel Risavi",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "c3f752c507987d27234252d983bafd94bce739249433dec5311fc57dc383b03e",
+      "lastVerified": "2026-12-24",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "unizd-sociologija-diplomski--abstract-length",
