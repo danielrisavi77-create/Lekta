@@ -460,6 +460,7 @@
       "productDecision": "Sintetički uzorci služe samo regresijskoj provjeri parsera i audita; ne dokazuju stvarni rad. Neću izmišljati PDF-audit brojače za smjer bez dostupnog stvarnog javnog uzorka."
     },
     "rules": {
+      "formatByMentor": true,
       "font": [
         "Times New Roman"
       ],
@@ -1856,6 +1857,7 @@
       "productDecision": "PDF preflight je plitak (A4 + razina iz naslovnice + dc:type). Radovi služe samo provjeri parsera i formata, nikada kao izvor pravila (CLAUDE.md). PDF-ovi se ne commitaju. sha256 NIJE reproducibilan: nsk.hr repozitoriji utiskuju jedinstveni watermark (~63 bajta u repu PDF-a) po preuzimanju, pa ponovni dohvat istog PID-a daje drukčiji hash. Zabilježeni sha256 je otisak konkretne preuzete kopije; stabilni identitet izvora je PID."
     },
     "rules": {
+      "checkPageNumberStartAtIntro": true,
       "font": [
         "Times New Roman"
       ],

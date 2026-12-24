@@ -199,9 +199,9 @@ describe('completion ledger: nacionalna tvrdnja', () => {
     expect(fresh.summary.byProgram.official).toBe(0);
   });
 
-  it('zatecena tri evidentirana programa bez profila ostaju vidljiva', () => {
-    expect(fresh.summary.programsWithoutProfile).toHaveLength(3);
-    expect(fresh.summary.programsWithoutProfile.join(' ')).toContain('Vojno vođenje');
+  it('zatecena dva evidentirana programa bez profila ostaju vidljiva', () => {
+    expect(fresh.summary.programsWithoutProfile).toHaveLength(2);
+    expect(fresh.summary.programsWithoutProfile.join(' ')).toContain('jugoistočnoj Europi');
   });
 });
 

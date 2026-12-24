@@ -111,7 +111,7 @@ def hrvatski(name):
     with zipfile.ZipFile(src) as a,zipfile.ZipFile(dst,'w',zipfile.ZIP_DEFLATED) as b:
         for i in a.infolist():
             x=a.read(i)
-            if i.filename.startswith('word/') and i.filename.endswith('.xml'): x=re.sub(rb'"Heading([1-9])(Char)?"',lambda m:b'"Naslov'+m[1]+(m[2] or b'')+b'"',x)
+            if i.filename.startswith('word/') and i.filename.endswith('.xml'): x=re.sub(rb'"Heading([1-9])(Char)?"',lambda m:b'"Naslov'+m[1]+(m[2] or b'')+b'"',x).replace(b'"Caption"',b'"Opisslike"')
             b.writestr(i,x)
 for k in('uskladen','direktno','stil','tezak'):
     for w in T: make(k,w,False)

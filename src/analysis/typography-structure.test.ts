@@ -66,3 +66,12 @@ describe('editableNodes: definicija tab-stopa nije urediv cvor', () => {
     expect(editableNodes(samoStopovi).filter((node) => node.kind === 'tab')).toHaveLength(0);
   });
 });
+
+describe('razmak ispred niza tocaka', () => {
+  const nalazi = (text: string) => analyzeTypographyStructure(`<w:document><w:body><w:p><w:r><w:t>${text}</w:t></w:r></w:p></w:body></w:document>`).occurrences.map((o) => o.category);
+  it('rucni sadrzaj i trotocka nisu greska, obicna tocka jest', () => {
+    expect(nalazi('Uvod ............ 3')).not.toContain('punctuation-spacing');
+    expect(nalazi('I tako dalje ...')).not.toContain('punctuation-spacing');
+    expect(nalazi('Kraj recenice .')).toContain('punctuation-spacing');
+  });
+});

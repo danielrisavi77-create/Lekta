@@ -48,21 +48,6 @@
       "note": "Za završni rad moraju ostati odvojene tekstualna i audiovizualna varijanta."
     },
     {
-      "id": "fpzg-ba-vvu",
-      "unitId": "fpzg",
-      "name": "Sveučilišni prijediplomski studij Vojno vođenje i upravljanje",
-      "level": "prijediplomski",
-      "expectedWorkTypes": [
-        "final"
-      ],
-      "expectedProfileIds": [],
-      "scope": "partner",
-      "deadlineExpectation": "external",
-      "requiresSubmissionCoverage": true,
-      "source": "https://www.fpzg.unizg.hr/studiji",
-      "note": "FPZG je izvoditelj, a studij se izvodi na Hrvatskom vojnom učilištu; pravila završetka treba razgraničiti između ustanova."
-    },
-    {
       "id": "fpzg-ma-politologija",
       "unitId": "fpzg",
       "name": "Diplomski studij Politologija",

@@ -36,6 +36,8 @@ export interface ProfileCardData {
   readonly pravilaNedostupna?: boolean;
   /** Uz `pravilaNedostupna`: posluzitelj vec nosi pravila druge objave (`rules_version_mismatch`). */
   readonly pravilaSeAzuriraju?: boolean;
+  /** Program bez pravila fakulteta (`program-notes.ts`): sto se provjerava i gdje potvrditi pravila. */
+  readonly napomena?: string | null;
   /** Sto nije ni iz dokumenta ni od korisnika; potvrduje se istim klikom kao i profil. */
   readonly pretpostavke?: Assumptions;
 }
@@ -87,6 +89,7 @@ export function renderProfileCard(data: ProfileCardData, escapeHtml: Escape): st
     + '</div>'
     // Redak "Pravila provjerena" je gore samo za potvrdjen profil: za djelomican ili neprovjeren bi
     // tvrdio provjeru izvora, a sazetak uz njega kaze da pravila nisu potvrdjena.
+    + (data.napomena ? `<p class="ap-upozorenje" role="status">${escapeHtml(data.napomena)}</p>` : '')
     + (data.pravilaNedostupna
       ? `<p class="ap-upozorenje" role="status">${data.pravilaSeAzuriraju ? `${PRAVILA_SE_AZURIRAJU} Do tada` : 'Pravila ovog fakulteta trenutno nisu učitana, pa'} će provjera`
         + ` ići po općim pravilima, ne po pravilima tvog fakulteta.${data.pravilaSeAzuriraju ? '' : ' Pokušaj ponovno kasnije.'}</p>`

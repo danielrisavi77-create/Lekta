@@ -296,12 +296,13 @@ function verdictRingHtml(sazetak: FindingSummary, tone: string, marks = '', auth
   const udio = ocjena ? Math.max(0, Math.min(100, Math.round((ocjena.vrijednost / ocjena.od) * 100))) : 0;
   // Bez sluzbenih pravila u prstenu nema NIJEDNOG broja: i broj provjera bi se citao kao ocjena.
   const bez = sazetak.bezSluzbenihPravila === true;
+  const bezNatpis = sazetak.natpisBezOcjene ?? NEMA_SLUZBENIH_PRAVILA;
   const broj = ocjena ? ocjena.vrijednost : bez ? 'bez ocjene' : sazetak.provjerenoPravila;
   const pravila = `${sazetak.provjerenoPravila} ${pluralHr(sazetak.provjerenoPravila, ['pravilo', 'pravila', 'pravila'])}`;
   const opis = ocjena
     ? `Tehnička ocjena ${ocjena.vrijednost} od ${ocjena.od}`
-    : bez ? NEMA_SLUZBENIH_PRAVILA : `Provjereno ${pravila}, ovaj profil ne boduje`;
-  const natpis = ocjena ? 'tehnička ocjena / 100' : bez ? NEMA_SLUZBENIH_PRAVILA : `Provjereno ${pravila} · ovaj profil ne boduje`;
+    : bez ? bezNatpis : `Provjereno ${pravila}, ovaj profil ne boduje`;
+  const natpis = ocjena ? 'tehnička ocjena / 100' : bez ? bezNatpis : `Provjereno ${pravila} · ovaj profil ne boduje`;
   // PECAT SE NE CRTA KAD PREDLOZAK NEMA NATPIS ZA OVAJ TON: izmisljen natpis je gori od
   // izostanka pecata, jer H1 vec izrice presudu punim tekstom.
   const pecatNatpis = authoritative ? PECAT[tone] : undefined;
