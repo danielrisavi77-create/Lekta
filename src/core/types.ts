@@ -34,8 +34,9 @@ export type CoreRules = {
   readonly requiredSections: readonly string[];
   /** Najdublja dopustena razina naslova; Lektin zadani je 3. */
   readonly maxHeadingLevel?: number;
-  /** Najave u uvodu (L10); `false` iskljucuje provjeru. */
+  /** Provjere cjeline rada (L10); `false` iskljucuje provjeru. */
   readonly announcements?: boolean;
+  readonly unreferencedElements?: boolean;
 };
 
 export type CoreArea = 'headings' | 'sections' | 'scope' | 'contents' | 'elements' | 'consistency' | 'references' | 'announcements';
