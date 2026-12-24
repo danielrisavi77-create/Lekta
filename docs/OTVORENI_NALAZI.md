@@ -242,12 +242,31 @@ otisak prihvaca samo za odlomak s tekstom i bez istovjetnog blizanca, pa i zahtj
 kao `stale-anchor`. Gard: `tests/repair-required-section-box.test.ts`, mutacije u
 `tests/gate-mutations-repair-okvir-umetanje.test.ts`. U Wordu i na stvarnim radovima NIJE provjereno.
 
-**Isti korijen na drugim mjestima (OTVORENO, izmjereno istom sondom, nitko ne drzi):**
+**Literatura (`bibliography-repair-fixer`): zatvoreno u kodu 2026-12-24.** Jedan okvir ispred literature
+davao je `stale-anchor` i cijeli je popravak izostao. Sada broji zajednickom enumeracijom; isti rad s
+okvirom daje bajtovno isti popravak kao bez njega. Gard: `tests/repair-box-fixers.test.ts`, mutacija u
+`tests/gate-mutations-repair-okvir-fixeri.test.ts`.
 
-    bibliography-repair-fixer   jedan okvir ispred literature: `stale-anchor`, cijela literatura izostane;
-                                isti rad bez okvira prolazi.
-    citation-bibliography-sync  ista enumeracija u kodu (`paragraphRanges`); nije izmjereno.
-    element-caption, legal-footnote  vlastito, plosno brojanje odlomaka; nije izmjereno.
+**Umetanje obveznog dijela bez okvira, drugi korijen (OTVORENO, izmjereno 2026-12-24, nitko ne drzi):**
+(1) rad u kojem nema odlomka s rijeci "uvod" dobiva "Abstract" ISPRED zadnjeg odlomka s tekstom, dakle
+ispred zadnjeg zapisa literature; (2) naslov rada koji sadrzi rijec "uvod" ("Uvod u izmisljenu
+politologiju") uzima se kao uvod, pa dio zavrsi ispred naslovnice. Oboje bez upozorenja, uz pouzdanost
+`medium` i predodabir. Mjesto: `analyzeRequiredSectionsStructure`, izbor `intro` i zadnja mogucnost u
+`findAnchor`.
+
+**Ostali fixeri s istim brojanjem: izmjereno pa zatvoreno u kodu 2026-12-24.**
+
+    citation-bibliography-sync  jedan okvir gasio je cijelu stavku (`invalid-params`); krivog umetanja nije
+                                bilo, otisak je drzao.
+    legal-footnote-repair       plosno brojanje: okvir s dva ili vise odlomaka gasio je stavku
+                                (`invalid-params`), a prazni odlomci isto (`unsupported-structure`).
+    element-caption             TIHO KRIVO MJESTO, i bez okvira. Unakrsna uputa trazila se nakon umetanja
+                                natpisa i bez provjere sadrzaja, pa je polje REF obuhvatilo slovo usred rijeci
+                                ("s br[o]jem 8") u drugom odlomku. Ponovljen zahtjev umotao je uputu dvaput.
+
+Uputa se sada upisuje u izvorni dokument prije natpisa, i to samo kad isti izraz kojim ju je analiza nasla
+nadje broj na istom rasponu; inace se preskace uz razlog. Gard: `tests/repair-box-fixers.test.ts`, mutacije u
+`tests/gate-mutations-repair-okvir-fixeri.test.ts`. U Wordu NIJE provjereno.
 
 **Poveznice (corpus-0008 i 0011): drugi korijen, zaseban zadatak.** `link-doi` na obje strane broji samo
 izravnu djecu `w:body` (`extractBodyParagraphs`), pa ga okvir ne pomice (izmjereno: isti rad s okvirom i

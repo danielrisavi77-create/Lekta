@@ -220,6 +220,7 @@ import { applyRepairSelectionSnapshot, buildRepairSelectionSnapshot, repairItems
 import { buildRepairPanelHandle, classifyRepairReport, renderTableFigureRescueControls } from '../src/ui/repair-panel';
 import { citationBibliographySyncRepairableItem, citationEntryInsertionAllowed, tableFigureRescueRepairableItem } from '../src/ui/repair-items';
 import * as citationSyncModul from '../src/analysis/citation-bibliography-sync';
+import * as paragraphEnumerationModul from '../src/repair/paragraph-enumeration';
 import * as bibliographyStructureModul from '../src/analysis/bibliography-structure';
 import * as authorYearModul from '../src/citations/author-year';
 import * as parseReferenceModul from '../src/citations/parse-reference';
@@ -1247,6 +1248,7 @@ const z36Fixer = (od?: string, u?: string, analiza: Record<string, unknown> = ci
   '../analysis/citation-bibliography-sync.ts': analiza,
   '../analysis/bibliography-structure.ts': bibliographyStructureModul,
   '../citations/author-year.ts': authorYearModul,
+  './paragraph-enumeration.ts': paragraphEnumerationModul,
 }, od, u).citationBibliographySyncFixer as typeof citationBibliographySyncFixer;
 
 /** Fixer s brojacem poziva `analyzeBibliographyStructure` (pregled drugog providera: popis jednom po sidru). */
@@ -1258,6 +1260,7 @@ function z36FixerSBrojacem(od?: string, u?: string): { fixer: typeof citationBib
     '../analysis/citation-bibliography-sync.ts': citationSyncModul,
     '../analysis/bibliography-structure.ts': counted,
     '../citations/author-year.ts': authorYearModul,
+    './paragraph-enumeration.ts': paragraphEnumerationModul,
   }, od, u).citationBibliographySyncFixer as typeof citationBibliographySyncFixer;
   return { fixer, calls: () => count };
 }
