@@ -8,7 +8,10 @@
 --    Jednom dokazana potrosnja se ne mijenja; ponovljen poziv nikad ne tereti dvaput.
 -- 2. katedra_consume i katedra_mark_pending: vlasnistvo dokazuje i rezervacija istog korisnika i projekta,
 --    pa brisanje projekta usred odgovora ne ponistava naplatu.
--- 3. pg_cron svaki sat zatvara stare nepotvrdene naplate (0219, katedra_close_stale_pending); bez njega ih
+-- 3. record_katedra_billing_usage, reconcile_katedra_billing, list_reconcilable_katedra_billing (0109 i 0110
+--    iz PR-a #57; produkcija ih vec ima): isti ugovor, uz pravila 1 i 2. Obrisan projekt vise ne ostavlja
+--    naplatu vjecno otvorenom, a potrosnja dokazana nakon zatvaranja na procjenu tereti samo razliku.
+-- 4. pg_cron svaki sat zatvara stare nepotvrdene naplate (0219, katedra_close_stale_pending); bez njega ih
 --    zatvara sljedeca rezervacija istog korisnika.
 
 create or replace function public.katedra_billing_owner_ok(p_user uuid, p_project_id uuid, p_request_id text)
@@ -182,6 +185,145 @@ end $$;
 alter function public.katedra_mark_pending(uuid, uuid, text, bigint, text) owner to postgres;
 revoke all on function public.katedra_mark_pending(uuid, uuid, text, bigint, text) from public, anon, authenticated;
 grant execute on function public.katedra_mark_pending(uuid, uuid, text, bigint, text) to service_role;
+
+-- Zapis dokazane potrosnje kad je ishod naplate nejasan. Tereti reconcile_katedra_billing, a ne ovaj poziv;
+-- iznimka je naplata vec zatvorena na procjenu, koju ispravlja katedra_consume (samo razlika).
+create or replace function public.record_katedra_billing_usage(
+  p_user uuid, p_project_id uuid, p_request_id text, p_charged bigint, p_model text, p_in integer, p_out integer
+) returns jsonb
+language plpgsql
+security definer
+set search_path = public, pg_temp
+as $$
+declare
+  item public.katedra_billing_attempts%rowtype;
+begin
+  if public.katedra_request_role() <> 'service_role' then
+    raise exception 'Only service role may record AI usage' using errcode = '42501';
+  end if;
+  if p_user is null or p_project_id is null or nullif(btrim(p_request_id), '') is null or length(p_request_id) > 100
+     or nullif(btrim(p_model), '') is null or length(p_model) > 100
+     or p_charged is null or p_charged <= 0 or p_in is null or p_out is null or p_in < 0 or p_out < 0
+     or (p_in = 0 and p_out = 0) then
+    raise exception 'Actual usage is required' using errcode = '22023';
+  end if;
+  perform pg_advisory_xact_lock(hashtext(p_request_id));
+  select * into item from public.katedra_billing_attempts a where a.request_id = p_request_id for update;
+  if item.request_id is not null then
+    if item.user_id <> p_user or item.project_id <> p_project_id or item.model <> p_model then
+      raise exception 'Billing identity conflict' using errcode = '23505';
+    end if;
+    if item.status = 'settled' and item.settlement_basis = 'unproven' then
+      perform public.katedra_consume(p_user, p_project_id, p_request_id, p_charged, p_model, p_in, p_out);
+      return jsonb_build_object('status', 'already_settled');
+    end if;
+    if item.input_tokens > 0 or item.output_tokens > 0 or item.status = 'settled' then
+      if item.input_tokens <> p_in or item.output_tokens <> p_out or item.charged <> p_charged then
+        raise exception 'Billing evidence conflict' using errcode = '23505';
+      end if;
+      return jsonb_build_object('status', case when item.status = 'settled' then 'already_settled' else item.status end);
+    end if;
+    if item.status <> 'pending_reconciliation' then
+      return jsonb_build_object('status', item.status);
+    end if;
+  end if;
+  if not public.katedra_billing_owner_ok(p_user, p_project_id, p_request_id) then
+    raise exception 'Billing project unavailable' using errcode = '42501';
+  end if;
+  insert into public.katedra_billing_attempts (
+    request_id, user_id, project_id, model, input_tokens, output_tokens, charged, status, settlement_basis
+  ) values (
+    p_request_id, p_user, p_project_id, p_model, p_in, p_out, p_charged, 'pending_reconciliation', 'usage'
+  )
+  on conflict (request_id) do update
+    set input_tokens = excluded.input_tokens, output_tokens = excluded.output_tokens,
+        estimated_charge = coalesce(katedra_billing_attempts.estimated_charge, katedra_billing_attempts.charged),
+        charged = excluded.charged, settlement_basis = 'usage', updated_at = now();
+  return jsonb_build_object('status', 'pending_reconciliation');
+end $$;
+
+-- Naplata zapisane potrosnje. Procjena bez dokaza (nula tokena) ovdje se nikad ne tereti.
+create or replace function public.reconcile_katedra_billing(p_request_id text)
+returns jsonb
+language plpgsql
+security definer
+set search_path = public, pg_temp
+as $$
+declare
+  item public.katedra_billing_attempts%rowtype;
+  available bigint;
+begin
+  if public.katedra_request_role() <> 'service_role' then
+    raise exception 'Only service role may reconcile AI billing' using errcode = '42501';
+  end if;
+  if nullif(btrim(p_request_id), '') is null or length(p_request_id) > 100 then
+    raise exception 'Invalid billing identity' using errcode = '22023';
+  end if;
+  -- Isti red brava i isti kljuc kao katedra_consume, i kod istodobnih ponavljanja.
+  perform pg_advisory_xact_lock(hashtext(p_request_id));
+  select * into item from public.katedra_billing_attempts a where a.request_id = p_request_id for update;
+  if item.request_id is null then
+    return jsonb_build_object('status', 'missing');
+  end if;
+  if item.status = 'settled' then
+    return jsonb_build_object('status', 'already_settled');
+  end if;
+  if item.status <> 'pending_reconciliation' then
+    return jsonb_build_object('status', item.status);
+  end if;
+  if (item.input_tokens = 0 and item.output_tokens = 0) or item.charged <= 0 then
+    return jsonb_build_object('status', 'pending_reconciliation', 'reason', 'usage_evidence_required');
+  end if;
+  if not public.katedra_billing_owner_ok(item.user_id, item.project_id, item.request_id) then
+    return jsonb_build_object('status', 'pending_reconciliation', 'reason', 'project_unavailable');
+  end if;
+  select w.balance into available from public.katedra_wallets w where w.user_id = item.user_id for update;
+  if available is null or available < item.charged then
+    return jsonb_build_object('status', 'pending_reconciliation', 'reason', 'insufficient_balance');
+  end if;
+  update public.katedra_wallets w set balance = w.balance - item.charged, updated_at = now()
+  where w.user_id = item.user_id;
+  insert into public.katedra_usage (user_id, model, input_tokens, output_tokens, charged)
+  values (item.user_id, item.model, item.input_tokens, item.output_tokens, item.charged);
+  update public.katedra_billing_attempts a
+  set status = 'settled', settlement_basis = 'usage', settled_at = now(), updated_at = now()
+  where a.request_id = p_request_id;
+  return jsonb_build_object('status', 'settled');
+end $$;
+
+create or replace function public.list_reconcilable_katedra_billing()
+returns setof public.katedra_billing_attempts
+language plpgsql
+security definer
+set search_path = public, pg_temp
+as $$
+begin
+  if public.katedra_request_role() <> 'service_role' then
+    raise exception 'Only service role may list AI billing work' using errcode = '42501';
+  end if;
+  return query
+  select a.* from public.katedra_billing_attempts a
+  join public.katedra_wallets w on w.user_id = a.user_id and w.balance >= a.charged
+  where a.status = 'pending_reconciliation' and (a.input_tokens > 0 or a.output_tokens > 0) and a.charged > 0
+    and public.katedra_billing_owner_ok(a.user_id, a.project_id, a.request_id)
+  order by a.created_at, a.request_id
+  limit 25;
+end $$;
+
+do $$
+declare
+  f text;
+begin
+  foreach f in array array[
+    'record_katedra_billing_usage(uuid, uuid, text, bigint, text, integer, integer)',
+    'reconcile_katedra_billing(text)',
+    'list_reconcilable_katedra_billing()'
+  ] loop
+    execute format('alter function public.%s owner to postgres', f);
+    execute format('revoke all on function public.%s from public, anon, authenticated', f);
+    execute format('grant execute on function public.%s to service_role', f);
+  end loop;
+end $$;
 
 -- Cisti SQL bez tajne, pa se zakazuje ovdje. Bez pg_crona pravilo i dalje vrijedi pri sljedecoj
 -- rezervaciji, zato izostanak ne rusi migraciju.

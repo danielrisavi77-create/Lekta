@@ -4,7 +4,8 @@
 -- placeni Pass ne nastaje. Ostale cetiri funkcije vode povrat druge uplate za isti projekt:
 -- claim (najam od 5 min, samo jedan radnik), mark (namjera prije poziva Stripea), record (ishod),
 -- list (dospjeli povrati, najvise 25). 'succeeded' je konacan; identitet uplate je nepromjenjiv.
--- Porijeklo: 0108 iz PR-a #57 (nespojen), tijela nepromijenjena osim izvora uloge (0218) i
+-- Porijeklo: 0108 iz PR-a #57 (nespojen, ali primijenjen na produkciji, pa ondje tablica i podaci
+-- ostaju, a zamjenjuju se samo tijela), tijela nepromijenjena osim izvora uloge (0218) i
 -- jednog uvjeta: povrat se moze zabiljeziti i kad je projekt vec obrisan.
 --
 -- Trajni identitet povrata zivi u kanonskoj bazi, ne u logu ili Stripe cacheu.

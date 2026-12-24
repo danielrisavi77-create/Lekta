@@ -1,8 +1,10 @@
 #!/usr/bin/env bash
-# Dvije stvarne istodobne sesije nad 0218 do 0227 (jedna transakcija to ne moze dokazati).
+# Dvije stvarne istodobne sesije nad 0218 do 0228 (jedna transakcija to ne moze dokazati).
 # Trazi zivu psql vezu (PGHOST, PGPORT, PGUSER). Radi u vlastitoj bacivoj bazi koju na kraju brise.
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"; cd "$ROOT"
+# Drugo pocetno stanje: bash scripts/katedra-rpc-concurrency-check.sh scripts/katedra-rpc-setup-produkcija.sql
+SETUP="${1:-scripts/katedra-rpc-setup.sql}"
 DB="katedra_rpc_istodobnost_$$"
 OUT="$(mktemp -d)"
 trap 'psql -q -d postgres -c "drop database if exists $DB with (force)" > /dev/null; rm -rf "$OUT"' EXIT
@@ -10,11 +12,8 @@ psql -q -v ON_ERROR_STOP=1 -d postgres -c "create database $DB" > /dev/null
 run() { psql -X -q -At -v ON_ERROR_STOP=1 -d "$DB" "$@"; }
 
 A=a0000000-0000-4000-8000-000000000001; P=a1000000-0000-4000-8000-000000000001; S=a2000000-0000-4000-8000-000000000002
-{ echo 'begin;'; echo '\i scripts/katedra-rpc-setup.sql'
-  for m in 0218_katedra_uloga_poziva 0219_katedra_pass_budget 0220_katedra_authorize_project_ai 0221_katedra_pass_refunds \
-           0222_katedra_withdrawal 0223_katedra_brisanje_racuna_dopuna 0224_katedra_material_custody 0225_katedra_payload_retention \
-           0226_katedra_naplata_poravnanje 0227_katedra_pass_povrat_i_kupnja; do
-    echo "\\i supabase/migrations/$m.sql"; done
+{ echo 'begin;'; echo "\\i $SETUP"
+  echo '\i scripts/katedra-rpc-migracije.sql'
   cat <<SQL
 insert into auth.users (id) values ('$A');
 insert into public.academic_projects (id, user_id, work_type) values ('$P', '$A', 'seminar'), ('$S', '$A', 'seminar');
@@ -75,4 +74,17 @@ par 'povrat i dodjela istodobno: povrat vidi dodjelu' 'ISHOD:dodjela,ISHOD:revok
 run -c "delete from public.entitlements where order_id = 'cs_z'; delete from public.katedra_pass_revocations" > /dev/null
 par 'povrat pa dodjela: dodjela nastaje ugasena' 'ISHOD:dodjela,ISHOD:recorded' "$GAS" "$DOD"
 [ "$(run -c "select status from public.entitlements where order_id = 'cs_z'")" = refunded ] || { echo 'FAIL vracen Pass je ostao aktivan' >&2; exit 1; }
+run -c "insert into public.katedra_wallets values ('$A', 5000) on conflict (user_id) do update set balance = 5000; insert into public.katedra_billing_attempts (request_id, user_id, project_id, model, input_tokens, output_tokens, charged, status) values ('n6', '$A', '$P', 'm', 5, 5, 100, 'pending_reconciliation')" > /dev/null
+POR="select 'ISHOD:' || (public.reconcile_katedra_billing('n6') ->> 'status')"
+par 'naplata zapisane potrosnje: jedno terecenje' 'ISHOD:already_settled,ISHOD:settled' "$POR" "$POR"
+[ "$(run -c "select balance from public.katedra_wallets")" = 4900 ] || { echo 'FAIL dvostruka naplata zapisane potrosnje' >&2; exit 1; }
+Q=a3000000-0000-4000-8000-000000000003; T=d1000000-0000-4000-8000-000000000001
+run -c "insert into public.academic_projects (id, user_id, work_type) values ('$Q', '$A', 'seminar'); insert into public.katedra_project_locks (user_id, project_id, topic, work_type, product_key, payment_id) values ('$A', '$Q', 't', 'seminarski', 'seminarski', 'cs_q'); insert into public.entitlements (user_id, work_type, slots_total, product_id, order_id, provider, purchase_expires_at, academic_project_id) values ('$A', 'seminarski', 1, 'katedra_pass_seminarski', 'cs_q', 'stripe', now() + interval '9 days', '$Q')" > /dev/null
+REZ="select 'ISHOD:' || left(manifest_id::text, 0) || 'mjesto' from public.reserve_material_payload('$A', '$Q', null, '$T', 'material-storage-v1')"
+par 'materijal: dvije rezervacije su isto mjesto' 'ISHOD:mjesto,ISHOD:mjesto' "$REZ" "$REZ"
+[ "$(run -c "select count(*) from public.agent_payload_manifests where material_id = '$T'")" = 1 ] || { echo 'FAIL dva mjesta za isti materijal' >&2; exit 1; }
+SLANJE="select 'ISHOD:' || public.begin_agent_payload_upload((select manifest_id from public.agent_payload_manifests where material_id = '$T'), 'body', gen_random_uuid(), repeat('a', 64), 3)"
+par 'materijal: jedan dopusten upload' 'ISHOD:uncertain,ISHOD:upload' "$SLANJE" "$SLANJE"
+POV="select 'ISHOD:povuceno' from public.withdraw_material_payload_consent('$A', '$Q', '$T')"
+par 'materijal: slanje tijekom povlacenja je odbijeno' 'ERROR:  Upload allocation is expired or revoked,ISHOD:povuceno' "$POV" "$SLANJE"
 echo 'katedra-rpc-concurrency-check: sve tvrdnje prosle'

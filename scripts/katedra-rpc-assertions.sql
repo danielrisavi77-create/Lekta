@@ -1,10 +1,11 @@
--- Tvrdnje za 0218 do 0227. Pokrece ih katedra-rpc-smoke.sql (goli postgres), a nad SVJEZOM lokalnom
+-- Tvrdnje za 0218 do 0228. Pokrece ih katedra-rpc-smoke.sql (goli postgres), a nad SVJEZOM lokalnom
 -- Supabase bazom: psql "$DB_URL" -v ON_ERROR_STOP=1 -c 'begin' ... -f ovo -c 'rollback' (jedna sesija).
 -- Uloga se glumi oblikom koji daje noviji PostgREST: SET ROLE i request.jwt.claims.
 
 create function pg_temp.kao(uloga text, sub text default null) returns void language plpgsql as $$
 begin
   perform set_config('request.jwt.claims', jsonb_strip_nulls(jsonb_build_object('role', uloga, 'sub', sub))::text, true);
+  perform set_config('storage.operation', 'storage.object.get_authenticated', true);
   perform set_config('role', uloga, true);
 end $$;
 create function pg_temp.eq(actual text, expected text, what text) returns void language plpgsql as $$
@@ -49,10 +50,18 @@ declare
     'katedra_commit_withdrawal', 'reserve_material_payload', 'begin_agent_payload_upload',
     'finish_agent_payload_upload', 'complete_material_payload', 'agent_payload_deletion_ready',
     'finalize_agent_payload_deletions', 'cleanup_expired_agent_payloads', 'list_pending_agent_payload_deletions', 'katedra_payload_objects',
-    'katedra_has_exact_pass', 'guard_material_payload_custody', 'katedra_payload_upload_in_progress', 'find_orphan_katedra_payload_objects',
+    'guard_material_payload_custody', 'katedra_payload_upload_in_progress', 'find_orphan_katedra_payload_objects',
     'katedra_close_stale_pending', 'katedra_billing_owner_ok', 'katedra_revoke_pass', 'katedra_bind_pass_payment',
     'katedra_pass_purchase_state', 'guard_revoked_katedra_pass', 'lock_paid_project',
-    'academic_account_deletion_finalize', 'academic_account_manual_review', 'academic_account_unreconciled_billing'];
+    'academic_account_deletion_finalize', 'academic_account_manual_review', 'academic_account_unreconciled_billing',
+    'enforce_agent_payload_storage_namespace', 'guard_agent_payload_retention', 'guard_agent_payload_run_consent',
+    'record_material_run_lineage', 'guard_unresolved_agent_payload_delete', 'enforce_katedra_agent_scope',
+    'claim_agent_payload_upload_reconciliation', 'confirm_agent_payload_upload', 'ack_agent_payload_storage_removal',
+    'finalize_agent_run_payload_deletion', 'finalize_user_agent_payload_deletion', 'record_agent_payload_deletion_failure',
+    'record_katedra_billing_usage', 'reconcile_katedra_billing', 'list_reconcilable_katedra_billing',
+    'assert_agent_context_edit', 'assert_agent_execution_scope', 'reserve_agent_result_payload',
+    'claim_agent_provider_execution', 'start_agent_provider_execution', 'record_agent_provider_response',
+    'commit_agent_provider_response', 'settle_agent_provider_execution'];
 begin
   foreach r in array samo_posluzitelj loop
     if not exists (select 1 from pg_proc where pronamespace = 'public'::regnamespace and proname = r) then
@@ -69,13 +78,23 @@ begin
       raise exception 'FAIL prava: % nema search_path', f.ime;
     end if;
   end loop;
-  foreach r in array array['list_active_agent_payloads(uuid,uuid)', 'list_material_payload_privacy(uuid,uuid,uuid)', 'withdraw_material_payload_consent(uuid,uuid,text)'] loop
+  foreach r in array array['list_active_agent_payloads(uuid,uuid)', 'list_material_payload_privacy(uuid,uuid,uuid)', 'withdraw_material_payload_consent(uuid,uuid,text)',
+    'request_agent_run_payload_deletion(uuid,uuid,uuid,timestamptz)', 'revoke_agent_run_consent(uuid,uuid,uuid)', 'request_user_agent_payload_deletion(uuid,timestamptz)',
+    'record_agent_run_snapshot_consent(uuid,uuid,uuid,text,timestamptz)', 'reserve_agent_run_context(uuid,uuid,uuid)', 'commit_agent_run_context(uuid,uuid,uuid,uuid,text[])',
+    'approve_agent_run_context_plan(uuid,uuid,uuid,uuid,text,boolean)', 'replace_agent_payloads_for_run(uuid,uuid,uuid,text[])', 'can_read_agent_payload(text,text)'] loop
     if has_function_privilege('anon', 'public.' || r, 'execute') then raise exception 'FAIL prava: anon smije izvrsiti %', r; end if;
   end loop;
   if exists (select 1 from pg_proc p where p.pronamespace = 'public'::regnamespace and p.prosecdef
              and p.proname <> 'katedra_request_role' and p.prosrc like '%request.jwt.claim.role%') then
     raise exception 'FAIL uloga: stari izvor uloge jos postoji';
   end if;
+  if has_function_privilege('service_role', 'public.assert_agent_execution_scope(uuid,uuid,uuid,uuid)', 'execute') then raise exception 'FAIL prava: assert_agent_execution_scope je dostupna posluzitelju'; end if;
+  foreach r in array array['agent_payload_upload_intents', 'agent_material_run_lineage', 'agent_provider_executions', 'katedra_pass_refunds'] loop
+    if has_table_privilege('authenticated', 'public.' || r, 'select') or has_table_privilege('service_role', 'public.' || r, 'insert')
+       or not (select c.relrowsecurity from pg_class c where c.oid = to_regclass('public.' || r)) then
+      raise exception 'FAIL prava: tablica % je otvorena', r;
+    end if;
+  end loop;
   raise notice 'ok: prava i search_path za % funkcija', n;
 end $$;
 
@@ -228,6 +247,7 @@ select pg_temp.eq(public.begin_agent_payload_upload((select manifest_id from mat
 select pg_temp.eq(public.begin_agent_payload_upload((select manifest_id from mat), 'body', 'f1000000-0000-4000-8000-000000000001', repeat('a', 64), 3), 'uncertain', 'materijal: drugi pocetak ne odobrava upload');
 select pg_temp.pada($$select public.finish_agent_payload_upload((select manifest_id from mat), 'body', 'f1000000-0000-4000-8000-000000000001', true)$$, '40901', 'materijal: uspjeh bez objekta');
 select pg_temp.pada($$select public.complete_material_payload('a0000000-0000-4000-8000-000000000001', 'a1000000-0000-4000-8000-000000000001', (select manifest_id from mat))$$, '40901', 'materijal: objava bez uploada');
+select pg_temp.pada($$update public.agent_payload_manifests set material_upload_complete = true where manifest_id = (select manifest_id from mat)$$, '40901', 'materijal: objava mimo RPC-a bez uploada');
 insert into storage.objects (bucket_id, name) select 'katedra-temporary-materials', storage_path from mat;
 select pg_temp.eq(public.finish_agent_payload_upload((select manifest_id from mat), 'body', 'f1000000-0000-4000-8000-000000000001', true), 'uploaded', 'materijal: tijelo');
 select public.begin_agent_payload_upload((select manifest_id from mat), 'manifest', 'f2000000-0000-4000-8000-000000000002', repeat('b', 64), 3);
@@ -242,6 +262,9 @@ select pg_temp.pada($$update public.agent_payload_manifests set expires_at = exp
 -- Vlasnik, i bez Passa.
 select pg_temp.kao('authenticated', 'a0000000-0000-4000-8000-000000000001');
 select pg_temp.eq((select count(*)::text from storage.objects where bucket_id = 'katedra-temporary-materials'), '2', 'materijal: vlasnik cita objavljeno');
+select set_config('storage.operation', 'storage.object.sign', true);
+select pg_temp.eq((select count(*)::text from storage.objects where bucket_id = 'katedra-temporary-materials'), '0', 'materijal: potpisana adresa se ne moze izdati');
+select set_config('storage.operation', 'storage.object.get_authenticated', true);
 select pg_temp.eq((select count(*)::text from public.list_active_agent_payloads('a0000000-0000-4000-8000-000000000001', 'a1000000-0000-4000-8000-000000000001')), '1', 'materijal: na popisu');
 select pg_temp.pada($$insert into storage.objects (bucket_id, name) values ('katedra-temporary-materials', 'a0000000-0000-4000-8000-000000000001/a1000000-0000-4000-8000-000000000001/x')$$, '42501', 'materijal: klijent ne salje izravno u bucket');
 select pg_temp.kao('authenticated', 'b0000000-0000-4000-8000-000000000002');
@@ -290,8 +313,8 @@ select public.finalize_agent_payload_deletions(array[(select manifest_id from ma
 -- ---------------------------------------------------------------- 0225: red za brisanje
 -- Istekla (kontekst runa, bez pristanka na materijal), povucena s neuspjelim brisanjem i ziva kopija.
 reset role;
-insert into public.agent_runs (run_id, user_id, project_id, mode, source_policy) values
-  ('91000000-0000-4000-8000-000000000001', 'a0000000-0000-4000-8000-000000000001', 'a1000000-0000-4000-8000-000000000001', 'guided', 'uploaded_only');
+insert into public.agent_runs (run_id, user_id, project_id, mode, source_policy, snapshot_consent_version, snapshot_consent_at) values
+  ('91000000-0000-4000-8000-000000000001', 'a0000000-0000-4000-8000-000000000001', 'a1000000-0000-4000-8000-000000000001', 'guided', 'uploaded_only', 'agentic-snapshot-v1', now());
 create temp table red on commit drop as
   select n, 'a0000000-0000-4000-8000-000000000001/a1000000-0000-4000-8000-000000000001/91000000-0000-4000-8000-000000000001/' ||
     case n when 1 then 'manuscript-context' else 'results/r' || n end as put from generate_series(1, 3) n;
@@ -322,20 +345,15 @@ insert into storage.objects (bucket_id, name, created_at) select 'katedra-tempor
 update storage.objects set created_at = now() - interval '3 days' where name in (select put || '.json' from red where n = 3);
 select pg_temp.kao('service_role');
 select pg_temp.eq((select string_agg(object_name, ',' order by object_name) from public.find_orphan_katedra_payload_objects()), (select storage_path || ',siroce/bez-manifesta' from mat), 'sirocad: bez zivog retka da; svjeza, ziva i tudi bucket ne');
--- Projekt sa zivim materijalom: brisanje prolazi, a datoteka postaje siroce (ne ostaje bez vlasnika).
+-- Projekt sa zivom kopijom: redak je dokaz o datoteci, pa brisanje ceka potvrdu fizickog brisanja.
+create temp table mat5 on commit drop as select * from public.reserve_material_payload('a0000000-0000-4000-8000-000000000001', 'a1000000-0000-4000-8000-000000000001', null, 'd5000000-0000-4000-8000-000000000005', 'material-storage-v1');
+select public.begin_agent_payload_upload((select manifest_id from mat5), 'body', 'f5000000-0000-4000-8000-000000000005', repeat('e', 64), 3);
 reset role;
-insert into public.agent_payload_manifests (manifest_id, user_id, project_id, run_id, material_id, storage_bucket, storage_path, manifest_path, expires_at)
-select '90000000-0000-4000-8000-000000000009', user_id, project_id, run_id, 'agent-result:z:1', storage_bucket, regexp_replace(storage_path, '[^/]+$', 'z.json'), regexp_replace(storage_path, '[^/]+$', 'z.manifest.json'), now() + interval '1 day'
-from public.agent_payload_manifests where manifest_id = '90000000-0000-4000-8000-000000000003';
-insert into storage.objects (bucket_id, name, created_at) select storage_bucket, storage_path, now() - interval '2 hours' from public.agent_payload_manifests where manifest_id = '90000000-0000-4000-8000-000000000009';
-select pg_temp.kao('service_role');
-select pg_temp.eq((select count(*)::text from public.find_orphan_katedra_payload_objects() where object_name like '%/z.json'), '0', 'brisanje projekta: prije je datoteka ziva');
-reset role; savepoint projekt; delete from public.academic_projects where id = 'a1000000-0000-4000-8000-000000000001'; select pg_temp.kao('service_role');
-select pg_temp.eq((select count(*)::text from public.find_orphan_katedra_payload_objects() where object_name like '%/z.json'), '1', 'brisanje projekta: prolazi, datoteka ide u ciscenje');
-reset role; rollback to savepoint projekt;
+select pg_temp.pada($$delete from public.academic_projects where id = 'a1000000-0000-4000-8000-000000000001'$$, '40901', 'brisanje projekta: ziva kopija ga zaustavlja');
 delete from storage.objects where name like 'siroce/%' or name like '%/z.json' or name in (select storage_path from mat);
 
 reset role; delete from storage.objects where name in (select put || '.json' from red); select pg_temp.kao('service_role');
+-- Kopija mat5 namjerno ostaje ziva: brisanje racuna (0223, na kraju) mora proci i s njom.
 
 -- ---------------------------------------------------------------- 0219, 0220, 0226: brisanje projekta i poravnanje
 reset role;
@@ -409,6 +427,31 @@ select pg_temp.eq(public.katedra_consume('e0000000-0000-4000-8000-000000000005',
 select pg_temp.eq(pg_temp.novcanik(), '436990', 'poravnanje: tereti se samo razlika');
 select pg_temp.eq(public.katedra_consume('e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001', 'n2', 60000, 'm', 5, 1) ->> 'status', 'already_settled', 'poravnanje: ispravak samo jednom');
 
+-- Zapis pa naplata dokazane potrosnje (0109, 0110): isti novcanik (436990), iste zastite.
+select public.katedra_reserve_request('e0000000-0000-4000-8000-000000000005', 'n6', 5000, 'e1000000-0000-4000-8000-000000000001');
+select public.katedra_mark_pending('e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001', 'n6', 5000, 'm');
+select pg_temp.eq(public.reconcile_katedra_billing('n6') ->> 'reason', 'usage_evidence_required', 'zapis potrosnje: procjena se ne naplacuje');
+select pg_temp.pada($$select public.record_katedra_billing_usage('b0000000-0000-4000-8000-000000000002', 'e1000000-0000-4000-8000-000000000001', 'n6', 100, 'm', 5, 1)$$, '23505', 'zapis potrosnje: tudi korisnik');
+select pg_temp.eq(public.record_katedra_billing_usage('e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001', 'n6', 100, 'm', 5, 1) ->> 'status', 'pending_reconciliation', 'zapis potrosnje: ne tereti');
+select pg_temp.eq((select estimated_charge || '/' || charged || '/' || settlement_basis from public.katedra_billing_attempts where request_id = 'n6'), '5000/100/usage', 'zapis potrosnje: procjena ostaje zapisana');
+select pg_temp.pada($$select public.record_katedra_billing_usage('e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001', 'n6', 101, 'm', 5, 1)$$, '23505', 'zapis potrosnje: dokaz se ne mijenja');
+select pg_temp.eq((select string_agg(request_id, ',') from public.list_reconcilable_katedra_billing()), 'n6', 'zapis potrosnje: na popisu za naplatu');
+select pg_temp.eq(public.reconcile_katedra_billing('n6') ->> 'status' || pg_temp.novcanik(), 'settled436890', 'zapis potrosnje: naplata');
+select pg_temp.eq(public.reconcile_katedra_billing('n6') ->> 'status' || pg_temp.novcanik(), 'already_settled436890', 'zapis potrosnje: naplata samo jednom');
+-- Vec zatvoreno na cetvrtinu procjene (10000), a dokaz stigne kasnije: tereti se razlika.
+reset role;
+insert into public.katedra_billing_attempts (request_id, user_id, project_id, model, input_tokens, output_tokens, charged, estimated_charge, status, settlement_basis, settled_at)
+values ('n7', 'e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001', 'm', 0, 0, 10000, 40000, 'settled', 'unproven', now());
+select pg_temp.kao('service_role');
+select pg_temp.eq(public.record_katedra_billing_usage('e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001', 'n7', 12000, 'm', 5, 1) ->> 'status' || pg_temp.novcanik(), 'already_settled434890', 'zapis potrosnje: kasni dokaz tereti samo razliku');
+-- Projekt obrisan nakon rezervacije: naplata se svejedno zatvara; bez rezervacije nema zapisa.
+reset role; insert into public.academic_projects (id, user_id, work_type) values ('e3000000-0000-4000-8000-000000000003', 'e0000000-0000-4000-8000-000000000005', 'seminar');
+insert into public.katedra_request_reservations (request_id, user_id, project_id, estimated_charge, status) values ('n8', 'e0000000-0000-4000-8000-000000000005', 'e3000000-0000-4000-8000-000000000003', 5000, 'released');
+delete from public.academic_projects where id = 'e3000000-0000-4000-8000-000000000003'; select pg_temp.kao('service_role');
+select public.record_katedra_billing_usage('e0000000-0000-4000-8000-000000000005', 'e3000000-0000-4000-8000-000000000003', 'n8', 90, 'm', 5, 1);
+select pg_temp.eq(public.reconcile_katedra_billing('n8') ->> 'status' || pg_temp.novcanik(), 'settled434800', 'zapis potrosnje: obrisan projekt ne ostavlja naplatu otvorenom');
+select pg_temp.pada($$select public.record_katedra_billing_usage('e0000000-0000-4000-8000-000000000005', 'e3000000-0000-4000-8000-000000000003', 'n9', 90, 'm', 5, 1)$$, '42501', 'zapis potrosnje: bez rezervacije nema zapisa');
+
 -- ---------------------------------------------------------------- 0227: ponovna kupnja i gasenje
 create function pg_temp.brava(uplata text) returns text language sql as $$
   select payment_id from public.lock_paid_project('e0000000-0000-4000-8000-000000000005', 'e1000000-0000-4000-8000-000000000001', 'T', 'seminarski', 'seminarski', uplata, now()) $$;
@@ -472,6 +515,103 @@ select pg_temp.eq(public.katedra_bind_pass_payment('cs_smoke_e4', 'pi_smoke_e4')
 select pg_temp.pada($$select public.katedra_revoke_pass(null, null, 'refund')$$, '22023', 'gasenje: bez oznake');
 select pg_temp.pada($$select public.katedra_revoke_pass('cs_x', null, 'zelja')$$, '22023', 'gasenje: nepoznat razlog');
 
+-- ---------------------------------------------------------------- 0224, 0228: agentni radnik
+-- F: seminarski Pass na F1, jedan objavljen materijal i jedan run od pristanka do opoziva.
+reset role;
+insert into auth.users (id, email, is_anonymous) values ('f0000000-0000-4000-8000-000000000006', 'smoke-f@example.test', false);
+insert into public.academic_projects (id, user_id, work_type) values ('f1000000-0000-4000-8000-000000000001', 'f0000000-0000-4000-8000-000000000006', 'seminar');
+insert into public.entitlements (user_id, work_type, slots_total, product_id, order_id, provider, purchase_expires_at, academic_project_id)
+values ('f0000000-0000-4000-8000-000000000006', 'seminarski', 1, 'katedra_pass_seminarski', 'cs_smoke_f1', 'stripe', now() + interval '100 days', 'f1000000-0000-4000-8000-000000000001');
+insert into public.katedra_project_locks (user_id, project_id, topic, work_type, product_key, payment_id)
+values ('f0000000-0000-4000-8000-000000000006', 'f1000000-0000-4000-8000-000000000001', 'F1', 'seminarski', 'seminarski', 'cs_smoke_f1');
+insert into public.katedra_wallets (user_id, balance) values ('f0000000-0000-4000-8000-000000000006', 1000) on conflict (user_id) do update set balance = 1000;
+-- Oba objekta kopije: najava, datoteka u Storageu, potvrda (kao Katedrin tracked-upload).
+create function pg_temp.posalji(p_manifest uuid, p_body text default repeat('a', 64), p_opis text default repeat('b', 64)) returns void language plpgsql as $$
+declare v record; m record;
+begin
+  select * into m from public.agent_payload_manifests where manifest_id = p_manifest;
+  for v in select * from (values ('body', p_body, m.storage_path), ('manifest', p_opis, m.manifest_path)) x(vrsta, otisak, put) loop
+    perform public.begin_agent_payload_upload(p_manifest, v.vrsta, md5(p_manifest || v.vrsta)::uuid, v.otisak, 3);
+    insert into storage.objects (bucket_id, name, version) values ('katedra-temporary-materials', v.put, 'v1');
+    perform public.finish_agent_payload_upload(p_manifest, v.vrsta, md5(p_manifest || v.vrsta)::uuid, true);
+  end loop;
+end $$;
+select pg_temp.kao('service_role');
+create temp table f_mat on commit drop as select * from public.reserve_material_payload('f0000000-0000-4000-8000-000000000006', 'f1000000-0000-4000-8000-000000000001', null, 'd6000000-0000-4000-8000-000000000006', 'material-storage-v1');
+select pg_temp.posalji((select manifest_id from f_mat));
+select public.complete_material_payload('f0000000-0000-4000-8000-000000000006', 'f1000000-0000-4000-8000-000000000001', (select manifest_id from f_mat));
+select pg_temp.kao('authenticated', 'f0000000-0000-4000-8000-000000000006');
+create temp table f_run on commit drop as select * from public.create_agent_run('f0000000-0000-4000-8000-000000000006', 'f1000000-0000-4000-8000-000000000001', 'guided', 'uploaded_only', array['uvod']);
+grant select on f_run to service_role;
+select pg_temp.pada($$select * from public.reserve_agent_run_context('f0000000-0000-4000-8000-000000000006', 'f1000000-0000-4000-8000-000000000001', (select run_id from f_run))$$, '40901', 'radnik: kontekst trazi pristanak na snimku');
+select pg_temp.pada($$select * from public.register_agent_payload('f0000000-0000-4000-8000-000000000006', 'f1000000-0000-4000-8000-000000000001', (select run_id from f_run), 'run-context', 'katedra-temporary-materials',
+  'f0000000-0000-4000-8000-000000000006/f1000000-0000-4000-8000-000000000001/' || (select run_id from f_run) || '/manuscript-context.json', 'f0000000-0000-4000-8000-000000000006/f1000000-0000-4000-8000-000000000001/' || (select run_id from f_run) || '/manuscript-context.manifest.json', now() + interval '1 day')$$, '40901', 'radnik: kopija uz run trazi pristanak');
+select pg_temp.pada($$select public.record_agent_run_snapshot_consent('f0000000-0000-4000-8000-000000000006', 'f1000000-0000-4000-8000-000000000001', (select run_id from f_run), 'v0', now())$$, '22023', 'radnik: nepoznata verzija pristanka');
+select public.record_agent_run_snapshot_consent('f0000000-0000-4000-8000-000000000006', 'f1000000-0000-4000-8000-000000000001', (select run_id from f_run), 'agentic-snapshot-v1', now());
+select pg_temp.kao('authenticated', 'b0000000-0000-4000-8000-000000000002');
+select pg_temp.pada($$select * from public.reserve_agent_run_context('f0000000-0000-4000-8000-000000000006', 'f1000000-0000-4000-8000-000000000001', (select run_id from f_run))$$, '42501', 'radnik: tudi run');
+select pg_temp.pada($$select * from public.revoke_agent_run_consent('f0000000-0000-4000-8000-000000000006', 'f1000000-0000-4000-8000-000000000001', (select run_id from f_run))$$, '42501', 'radnik: tudi opoziv');
+select pg_temp.kao('authenticated', 'f0000000-0000-4000-8000-000000000006');
+create temp table f_ctx on commit drop as select * from public.reserve_agent_run_context('f0000000-0000-4000-8000-000000000006', 'f1000000-0000-4000-8000-000000000001', (select run_id from f_run));
+grant select on f_ctx to service_role;
+select pg_temp.pada($$select public.commit_agent_run_context('f0000000-0000-4000-8000-000000000006', 'f1000000-0000-4000-8000-000000000001', (select run_id from f_run), (select manifest_id from f_ctx), array['d6000000-0000-4000-8000-000000000006'])$$, '40901', 'radnik: kontekst bez objekata se ne objavljuje');
+select pg_temp.kao('service_role');
+select pg_temp.posalji((select manifest_id from f_ctx));
+select pg_temp.kao('authenticated', 'f0000000-0000-4000-8000-000000000006');
+select pg_temp.eq(public.commit_agent_run_context('f0000000-0000-4000-8000-000000000006', 'f1000000-0000-4000-8000-000000000001', (select run_id from f_run), (select manifest_id from f_ctx), array['d6000000-0000-4000-8000-000000000006'])::text, (select manifest_id::text from f_ctx), 'radnik: kontekst objavljen');
+select pg_temp.pada($$select public.approve_agent_run_context_plan('f0000000-0000-4000-8000-000000000006', 'f1000000-0000-4000-8000-000000000001', (select run_id from f_run), gen_random_uuid(), repeat('c', 64), true)$$, '40901', 'radnik: plan druge revizije');
+select pg_temp.eq(public.approve_agent_run_context_plan('f0000000-0000-4000-8000-000000000006', 'f1000000-0000-4000-8000-000000000001', (select run_id from f_run), (select context_revision from f_ctx), repeat('c', 64), true) ->> 'planRevision', repeat('c', 64), 'radnik: plan odobren');
+select pg_temp.eq((select status from public.activate_agent_run('f0000000-0000-4000-8000-000000000006', (select run_id from f_run))), 'pending', 'radnik: run aktivan');
+select pg_temp.kao('service_role');
+select pg_temp.eq((select count(*)::text from public.agent_material_run_lineage where run_id = (select run_id from f_run)), '1', 'radnik: trag veze materijala i runa');
+create temp table f_step on commit drop as select * from public.claim_agent_step((select run_id from f_run), 'radnik-1');
+create function pg_temp.f_id(p_model text default 'm') returns jsonb language sql as $$
+  select jsonb_build_object('userId', 'f0000000-0000-4000-8000-000000000006', 'projectId', 'f1000000-0000-4000-8000-000000000001', 'runId', (select run_id from f_run),
+    'contextRevision', (select context_revision from f_ctx), 'stepId', (select step_id from f_step), 'attempt', 1, 'operation', 'provider', 'provider', 'p', 'model', p_model,
+    'inputSha256', repeat('d', 64), 'requestId', 'f-zahtjev') $$;
+create temp table f_ex on commit drop as select public.claim_agent_provider_execution(pg_temp.f_id(), '0e000000-0000-4000-8000-000000000001') as j;
+select pg_temp.eq((select j ->> 'status' from f_ex), 'claimed', 'izvrsenje: preuzeto');
+select pg_temp.eq(public.claim_agent_provider_execution(pg_temp.f_id(), '0e000000-0000-4000-8000-000000000002') ->> 'status', 'busy', 'izvrsenje: drugi radnik ceka');
+select pg_temp.pada($$select public.claim_agent_provider_execution(pg_temp.f_id('drugi'), '0e000000-0000-4000-8000-000000000001')$$, '23505', 'izvrsenje: isti zahtjev, drugi sadrzaj');
+create temp table f_st on commit drop as select public.start_agent_provider_execution((select (j ->> 'executionId')::uuid from f_ex), '0e000000-0000-4000-8000-000000000001', 'radnik-1', (select claimed_at from f_step)) as j;
+select pg_temp.eq((select j ->> 'status' from f_st), 'start', 'izvrsenje: poziv provideru dopusten');
+select pg_temp.eq(public.start_agent_provider_execution((select (j ->> 'executionId')::uuid from f_ex), '0e000000-0000-4000-8000-000000000001', 'radnik-1', (select claimed_at from f_step)) ->> 'status', 'unresolved', 'izvrsenje: drugi poziv provideru nije dopusten');
+create function pg_temp.f_dokaz() returns jsonb language sql as $$ select jsonb_build_object('responseSha256', repeat('1', 64), 'responseBytes', 3, 'descriptorSha256', repeat('2', 64),
+  'descriptorBytes', 3, 'inputTokens', 5, 'outputTokens', 5, 'charged', 300, 'pricingVersion', 'v1') $$;
+select pg_temp.pada($$select public.record_agent_provider_response((select (j ->> 'executionId')::uuid from f_ex), gen_random_uuid(), pg_temp.f_dokaz())$$, '42501', 'izvrsenje: tudi token');
+select public.record_agent_provider_response((select (j ->> 'executionId')::uuid from f_ex), (select (j ->> 'startToken')::uuid from f_st), pg_temp.f_dokaz());
+select pg_temp.pada($$select public.commit_agent_provider_response((select (j ->> 'executionId')::uuid from f_ex))$$, '40901', 'izvrsenje: objava bez uploada');
+select pg_temp.posalji((select (j ->> 'manifestId')::uuid from f_st), repeat('1', 64), repeat('2', 64));
+select pg_temp.eq(public.commit_agent_provider_response((select (j ->> 'executionId')::uuid from f_ex)) ->> 'status', 'response_ready', 'izvrsenje: odgovor objavljen');
+select pg_temp.eq(public.settle_agent_provider_execution((select (j ->> 'executionId')::uuid from f_ex)) ->> 'status', 'settled', 'izvrsenje: naplaceno');
+select pg_temp.eq(public.settle_agent_provider_execution((select (j ->> 'executionId')::uuid from f_ex)) ->> 'status', 'already_settled', 'izvrsenje: naplaceno jednom');
+select pg_temp.eq((select balance::text from public.katedra_wallets where user_id = 'f0000000-0000-4000-8000-000000000006'), '700', 'izvrsenje: tereti se zapisani iznos');
+create temp table f_rez on commit drop as select * from public.reserve_agent_result_payload('f0000000-0000-4000-8000-000000000006', 'f1000000-0000-4000-8000-000000000001', (select run_id from f_run), (select step_id from f_step), 1);
+-- Upload s nejasnim ishodom: radnik ga nade, potvrdi samo uz tocnu verziju objekta.
+select public.begin_agent_payload_upload((select manifest_id from f_rez), 'body', 'f6000000-0000-4000-8000-000000000006', repeat('3', 64), 3);
+select public.finish_agent_payload_upload((select manifest_id from f_rez), 'body', 'f6000000-0000-4000-8000-000000000006', false);
+insert into storage.objects (bucket_id, name, version) select 'katedra-temporary-materials', storage_path, 'v7' from f_rez;
+select pg_temp.eq((select storage_version from public.claim_agent_payload_upload_reconciliation() where manifest_id = (select manifest_id from f_rez)), 'v7', 'oporavak: nejasan upload na popisu');
+select pg_temp.pada($$select public.confirm_agent_payload_upload((select manifest_id from f_rez), 'body', 'f6000000-0000-4000-8000-000000000006', repeat('3', 64), 3, 'v6')$$, '40901', 'oporavak: druga verzija objekta');
+select pg_temp.eq(public.confirm_agent_payload_upload((select manifest_id from f_rez), 'body', 'f6000000-0000-4000-8000-000000000006', repeat('3', 64), 3, 'v7'), 'uploaded', 'oporavak: potvrden');
+select pg_temp.pada($$insert into public.agent_payload_manifests (user_id, project_id, material_id, storage_bucket, storage_path, manifest_path, expires_at, material_consent_version, material_consent_at)
+  values ('f0000000-0000-4000-8000-000000000006', 'f1000000-0000-4000-8000-000000000001', 'd7000000-0000-4000-8000-000000000007', 'katedra-temporary-materials', 'f0000000-0000-4000-8000-000000000006/f1000000-0000-4000-8000-000000000001/d7000000-0000-4000-8000-000000000007-body', 'f0000000-0000-4000-8000-000000000006/f1000000-0000-4000-8000-000000000001/d7000000-0000-4000-8000-000000000007.manifest.json', now() + interval '73 hours', 'material-storage-v1', now())$$, '22023', 'cuvar: rok iznad 72 sata');
+-- Vlasnik cita materijal i kontekst, ne sirovi odgovor providera.
+select pg_temp.kao('authenticated', 'f0000000-0000-4000-8000-000000000006');
+select pg_temp.eq((select count(*)::text || '/' || (count(*) filter (where name like '%/executions/%'))::text from storage.objects where bucket_id = 'katedra-temporary-materials'), '5/0', 'radnik: sirovi odgovor nije citljiv vlasniku');
+-- Povlacenje materijala opoziva i run koji ga je koristio, sa svim izvedenim kopijama.
+select pg_temp.eq((select revoked_run_ids::text from public.withdraw_material_payload_consent('f0000000-0000-4000-8000-000000000006', 'f1000000-0000-4000-8000-000000000001', 'd6000000-0000-4000-8000-000000000006')), (select '{' || run_id || '}' from f_run), 'opoziv: materijal povlaci run');
+select pg_temp.eq((select count(*)::text from storage.objects where bucket_id = 'katedra-temporary-materials'), '0', 'opoziv: nista vise nije citljivo');
+select pg_temp.kao('service_role');
+select pg_temp.eq((select status || '/' || payload_cleanup_status || '/' || (snapshot_consent_at is null)::text from public.agent_runs where run_id = (select run_id from f_run)), 'cancelled/deletion_scheduled/true', 'opoziv: run zaustavljen, brisanje zakazano');
+select pg_temp.pada($$select public.begin_agent_payload_upload((select manifest_id from f_rez), 'manifest', gen_random_uuid(), repeat('3', 64), 3)$$, '40901', 'opoziv: novi upload odbijen');
+select pg_temp.eq((select count(*)::text from public.list_pending_agent_payload_deletions()), '4', 'opoziv: sve cetiri kopije u redu za brisanje');
+select pg_temp.eq((select deleted::text from public.finalize_agent_run_payload_deletion('f0000000-0000-4000-8000-000000000006', 'f1000000-0000-4000-8000-000000000001', (select run_id from f_run), (select array_agg(manifest_id) from public.agent_payload_manifests where run_id = (select run_id from f_run)))), '0', 'opoziv: potvrda bez stvarnog brisanja ne prolazi');
+reset role; select pg_temp.pada($$delete from public.agent_payload_manifests where manifest_id = (select manifest_id from f_mat)$$, '40901', 'cuvar: dokaz o datoteci se ne brise prije potvrde');
+delete from storage.objects where bucket_id = 'katedra-temporary-materials' and name like 'f0000000-0000-4000-8000-000000000006/%'; select pg_temp.kao('service_role');
+select pg_temp.eq((select deleted::text from public.finalize_user_agent_payload_deletion('f0000000-0000-4000-8000-000000000006', (select array_agg(manifest_id) from public.agent_payload_manifests where user_id = 'f0000000-0000-4000-8000-000000000006'))), '4', 'opoziv: potvrda nakon brisanja');
+select pg_temp.eq((select payload_cleanup_status from public.agent_runs where run_id = (select run_id from f_run)), 'deleted', 'opoziv: run zabiljezen kao ociscen');
+
 -- ---------------------------------------------------------------- 0223: brisanje racuna s novim tablicama
 select pg_temp.eq(public.academic_account_deletion_begin('a0000000-0000-4000-8000-000000000001') ->> 'reason', 'manual_review_required', 'brisanje racuna: nerijesen raskid zaustavlja');
 update public.withdrawal_requests set status = 'processed' where user_id = 'a0000000-0000-4000-8000-000000000001';
@@ -484,8 +624,16 @@ update public.katedra_request_reservations set created_at = now() - interval '20
 select pg_temp.kao('service_role');
 select pg_temp.eq(public.academic_account_deletion_begin('a0000000-0000-4000-8000-000000000001') ->> 'status', 'storage_pending', 'brisanje racuna: pocetak');
 select pg_temp.eq((select (prosrc like '%katedra_manuscript_sync%')::text from pg_proc where oid = 'public.academic_account_deletion_finalize(uuid)'::regprocedure), 'true', 'brisanje racuna: 0213 (sinkronizirani rukopis) nije izgubljen');
-select pg_temp.eq(public.academic_account_deletion_finalize('a0000000-0000-4000-8000-000000000001') ->> 'status', 'ready_for_identity_deletion', 'brisanje racuna: dovrseno uz povrat i raskid');
+select pg_temp.eq(public.academic_account_deletion_finalize('a0000000-0000-4000-8000-000000000001') ->> 'status', 'ready_for_identity_deletion', 'brisanje racuna: dovrseno uz povrat, raskid i zivu kopiju');
 reset role;
+select pg_temp.eq((select count(*)::text from public.agent_payload_manifests where user_id = 'a0000000-0000-4000-8000-000000000001'), '0', 'brisanje racuna: nema redaka privremenih kopija');
 select pg_temp.eq((select string_agg(source_table, ',' order by source_table) from public.billing_retention_archive where source_table in ('katedra_pass_refunds', 'withdrawal_requests')), 'katedra_pass_refunds,withdrawal_requests', 'brisanje racuna: arhiva povrata i raskida');
 select pg_temp.eq((select count(*)::text from public.billing_retention_archive where payload::text ~ '(smoke-a|ref-1|a0000000)'), '0', 'brisanje racuna: arhiva bez osobnih podataka');
 select pg_temp.eq((select count(*)::text from public.katedra_withdrawal_reservations where user_id = 'a0000000-0000-4000-8000-000000000001'), '0', 'brisanje racuna: rezervacije obrisane');
+-- Radnik: racun F ima izvrsenja, trag runa i potvrdene kopije; brisanje racuna ih sve mora pokupiti.
+select pg_temp.kao('service_role');
+select public.academic_account_deletion_begin('f0000000-0000-4000-8000-000000000006');
+select pg_temp.eq(public.academic_account_deletion_finalize('f0000000-0000-4000-8000-000000000006') ->> 'status', 'ready_for_identity_deletion', 'brisanje racuna: dovrseno uz izvrsenja radnika');
+reset role;
+select pg_temp.eq((select count(*)::text from public.agent_provider_executions), '0', 'brisanje racuna: izvrsenja radnika obrisana');
+delete from auth.users where id = 'f0000000-0000-4000-8000-000000000006';

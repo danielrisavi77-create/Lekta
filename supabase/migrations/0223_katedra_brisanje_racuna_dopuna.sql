@@ -1,4 +1,4 @@
--- Brisanje racuna (0212) mora poznavati tablice iz 0221 i 0222.
+-- Brisanje racuna (0212) mora poznavati tablice iz 0221, 0222, 0224 i 0228.
 --
 -- Bez ovoga bi academic_account_deletion_finalize pao na vlastitom dokazu iz kataloga cim korisnik ima
 -- redak u katedra_pass_refunds ili katedra_withdrawal_reservations. Tri funkcije prepisane su doslovno iz
@@ -7,7 +7,10 @@
 --      rezervacija broji se samo mlada od 24 sata, kao u 0219: starija je trag srusenog procesa i bez ovoga
 --      bi zauvijek blokirala brisanje;
 --   2. manual_review: nerijesen zahtjev za raskid zaustavlja brisanje (isto kao otvorena garancija);
---   3. finalize: arhiva povrata i rijesenih raskida bez osobnih podataka, pa brisanje triju tablica.
+--   3. finalize: arhiva povrata i rijesenih raskida bez osobnih podataka, pa brisanje novih tablica;
+--   4. finalize: kad je Storage dokazano prazan, privremene kopije dobivaju potvrdu brisanja. Bez nje cuvar
+--      guard_unresolved_agent_payload_delete (0224; produkcija ga ima iz 0112) zabranjuje kaskadu, pa racun
+--      s ijednom zivom kopijom ne bi mogao biti obrisan.
 
 create or replace function public.academic_account_unreconciled_billing(p_user_id uuid)
 returns bigint
@@ -240,6 +243,12 @@ begin
   on conflict (source_table, source_key) do nothing;
   get diagnostics v_n = row_count; v_archived := v_archived + v_n;
 
+  -- Storage je gore dokazano prazan: potvrdi i retke (runovi pa manifesti, isti red brava kao 0224).
+  perform 1 from public.agent_runs r where r.user_id = p_user_id order by r.run_id for update;
+  update public.agent_payload_manifests m
+  set deleted_at = coalesce(m.deleted_at, v_now), content_deleted_at = v_now, updated_at = v_now
+  where m.user_id = p_user_id and m.content_deleted_at is null;
+
   -- BRISANJE. Kaskada iz academic_projects nosi stanje, rukopis, izvore, revizije, predaje
   -- (completion_lekta_handoff_tokens, lekta_checks), runove, manifeste, lockove i pokusaje
   -- naplate; entitlements i document_slots dobivaju academic_project_id = null.
@@ -259,7 +268,8 @@ begin
     'academic_ruleset_snapshots', 'academic_generation_runs', 'academic_audit_findings',
     'academic_audit_runs', 'academic_policy_attestations', 'academic_deletion_queue',
     'academic_demo_usage', 'repair_inflight', 'repair_attempt_log', 'katedra_manuscript_sync', 'katedra_manuscript_sync_optout',
-    'katedra_pass_refunds', 'katedra_withdrawal_reservations', 'withdrawal_requests'
+    'katedra_pass_refunds', 'katedra_withdrawal_reservations', 'withdrawal_requests',
+    'agent_provider_executions'
   ] loop
     if to_regclass('public.' || v_tbl) is not null then
       execute format('delete from public.%I where user_id = $1', v_tbl) using p_user_id;

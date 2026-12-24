@@ -1,29 +1,32 @@
 // @vitest-environment node
-/** 0218 do 0227: baseline smokea; negativne kontrole nad izvorom su u gate-mutations-katedra-rpc. */
+/** 0218 do 0228 nad oba pocetna stanja; negativne kontrole nad izvorom su u gate-mutations-katedra-rpc. */
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { pokreniKatedraRpcSmoke, primijeniNadSirimUgovorom } from './helpers/katedra-rpc-sql';
+import { katalogNakonNiza, pokreniKatedraRpcSmoke } from './helpers/katedra-rpc-sql';
 import { ROK_SQL } from './helpers/monetizacija-mutations';
 
-describe('Katedra RPC (0218 do 0227)', () => {
-  it('izvrseni smoke je cist i mjeri sve tvrdnje', async () => {
-    const tvrdnje = readFileSync('scripts/katedra-rpc-assertions.sql', 'utf8').match(/^select pg_temp\.(eq|pada)\(/gm)?.length ?? 0;
-    const ishod = await pokreniKatedraRpcSmoke();
+describe('Katedra RPC (0218 do 0228)', () => {
+  it.each(['master', 'produkcija'] as const)('izvrseni smoke je cist i mjeri sve tvrdnje: %s', async (stanje) => {
+    const tvrdnje = readFileSync('scripts/katedra-rpc-assertions.sql', 'utf8').match(/^(reset role; )?select pg_temp\.(eq|pada)\(/gm)?.length ?? 0;
+    const ishod = await pokreniKatedraRpcSmoke(undefined, stanje);
     expect(ishod.greska).toBeNull();
-    expect(tvrdnje).toBeGreaterThan(80);
+    expect(tvrdnje).toBeGreaterThan(200);
     expect(ishod.tvrdnji).toBeGreaterThanOrEqual(tvrdnje);
   }, ROK_SQL);
 
-  it('baza sa sirim agentnim ugovorom (#57) staje na 0218, bez ijednog traga', async () => {
-    const ishod = await primijeniNadSirimUgovorom();
-    expect(ishod.pala).toBe('0218_katedra_uloga_poziva.sql');
-    expect(ishod.greska).toContain('KATEDRA_0218');
-    expect(ishod.tragovi).toBe(0);
+  it('cista baza i produkcija zavrse na istom katalogu, a drugi prolaz ga ne mijenja', async () => {
+    const [prvi, drugi] = await katalogNakonNiza('master', 2);
+    const [produkcija] = await katalogNakonNiza('produkcija');
+    expect(prvi!.length).toBeGreaterThan(300);
+    expect(drugi).toEqual(prvi);
+    expect(produkcija).toEqual(prvi);
   }, ROK_SQL);
 
-  it('db-smoke vrti smoke i provjeru istodobnosti', () => {
+  it('db-smoke vrti smoke i provjeru istodobnosti nad oba pocetna stanja', () => {
     const wf = readFileSync('.github/workflows/db-smoke.yml', 'utf8').replace(/\r/g, '');
     expect(wf).toMatch(/^\s+run: psql -v ON_ERROR_STOP=1 -f scripts\/katedra-rpc-smoke\.sql$/m);
+    expect(wf).toMatch(/^\s+run: psql -v ON_ERROR_STOP=1 -f scripts\/katedra-rpc-smoke-produkcija\.sql$/m);
     expect(wf).toMatch(/^\s+run: bash scripts\/katedra-rpc-concurrency-check\.sh$/m);
+    expect(wf).toMatch(/^\s+run: bash scripts\/katedra-rpc-concurrency-check\.sh scripts\/katedra-rpc-setup-produkcija\.sql$/m);
   });
 });
