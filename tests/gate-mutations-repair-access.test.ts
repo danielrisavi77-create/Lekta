@@ -5,8 +5,8 @@
  * prijava"), i kad posluzitelj nije radio. Prijava se otvara samo kad je uzrok potvrdjen; nepoznato nije
  * ni "potrebna prijava" ni uspjeh. Mjeri se prava stranica uz lazni Auth.
  */
-import { describe, expect, it, vi } from 'vitest';
-import { slanjeUzAuth } from './helpers/zastarjeli-rad';
+import { beforeAll, describe, expect, it, vi } from 'vitest';
+import { slanjeUzAuth, type PokusajSlanja, type StanjeSlanja } from './helpers/zastarjeli-rad';
 
 vi.mock('../src/shared/ui-boot', () => ({}));
 
@@ -27,32 +27,44 @@ const BEZ_PRIJAVE: ReadonlyArray<readonly [uzrok: string, odgovor: () => Respons
   ['obnova postojece prijave (429)', json(429), /Previše pokušaja.*Pričekaj/, ISTEKLA],
 ];
 
+const KONTROLE: ReadonlyArray<readonly [ime: string, pokusaj: PokusajSlanja]> = [
+  ['ponovno', { odgovor: bezMreze, ponovi: ANONIMNA }],
+  ['anonimna prijava je iskljucena', { odgovor: json(422, { error_code: 'anonymous_provider_disabled', msg: 'Anonymous sign-ins are disabled' }) }],
+  ['postojeca prijava je istekla', { odgovor: json(400, { error_code: 'refresh_token_not_found' }), sesija: ISTEKLA }],
+  ['uspjeh', { odgovor: ANONIMNA }],
+];
+
 describe('slanje na popravak kad token nije dobiven', () => {
-  it.each(BEZ_PRIJAVE)('%s: istinita poruka, bez prijave, odabir i privola ostaju', async (_uzrok, odgovor, poruka, sesija) => {
-    const s = await slanjeUzAuth({ odgovor, sesija });
+  const stanja = new Map<string, StanjeSlanja>();
+  beforeAll(async () => {
+    const svi: Array<readonly [string, PokusajSlanja]> = [...BEZ_PRIJAVE.map(([ime, odgovor, , sesija]) => [ime, { odgovor, sesija }] as const), ...KONTROLE];
+    (await slanjeUzAuth(svi.map(([, p]) => p))).forEach((s, i) => stanja.set(svi[i][0], s));
+  }, 120_000);
+
+  it.each(BEZ_PRIJAVE)('%s: istinita poruka, bez prijave, odabir i privola ostaju', (uzrok, _odgovor, poruka) => {
+    const s = stanja.get(uzrok)!;
     expect(s.prijavaOtvorena).toBe(false);
     expect(s.poruka).toMatch(poruka);
     expect(s.poruka).toMatch(/okument nije poslan/);
     expect(s.poruka).not.toMatch(SIROVO);
     expect(s).toMatchObject({ poslano: 0, sacuvano: true, mozePonovno: true });
     expect(s.authPutanje).toHaveLength(1);
-  }, 60_000);
+  });
 
-  it('ponovni pokusaj nakon oporavka mreze salje dokument', async () => {
-    const s = await slanjeUzAuth({ odgovor: bezMreze, ponovi: ANONIMNA });
-    expect(s).toMatchObject({ poslano: 0, poslanoNakonPonavljanja: 1 });
-  }, 60_000);
+  it('ponovni pokusaj nakon oporavka mreze salje dokument', () => {
+    expect(stanja.get('ponovno')).toMatchObject({ poslano: 0, poslanoNakonPonavljanja: 1 });
+  });
 
-  it.each([
-    ['anonimna prijava je iskljucena', json(422, { error_code: 'anonymous_provider_disabled', msg: 'Anonymous sign-ins are disabled' }), undefined],
-    ['postojeca prijava je istekla', json(400, { error_code: 'refresh_token_not_found' }), ISTEKLA],
-  ] as const)('kontrola: %s, pa se prijava otvara kao prije', async (_ime, odgovor, sesija) => {
-    const s = await slanjeUzAuth({ odgovor, sesija });
-    expect(s).toMatchObject({ prijavaOtvorena: true, poruka: '', poslano: 0, sacuvano: true });
-  }, 60_000);
+  it.each(['anonimna prijava je iskljucena', 'postojeca prijava je istekla'])('kontrola: %s, pa se prijava otvara kao prije', (ime) => {
+    expect(stanja.get(ime)).toMatchObject({ prijavaOtvorena: true, poruka: '', poslano: 0, sacuvano: true });
+  });
 
-  it('kontrola: uspjesna anonimna prijava salje dokument bez prijave e-mailom', async () => {
-    const s = await slanjeUzAuth({ odgovor: ANONIMNA });
-    expect(s).toMatchObject({ prijavaOtvorena: false, poslano: 1, sacuvano: true });
-  }, 60_000);
+  it('kontrola: uspjesna anonimna prijava salje dokument bez prijave e-mailom', () => {
+    expect(stanja.get('uspjeh')).toMatchObject({ prijavaOtvorena: false, poslano: 1, sacuvano: true, authPutanje: ['/auth/v1/signup'] });
+  });
+
+  it('mutacija: svaki neuspjeh opet otvara prijavu', async () => {
+    const [s] = await slanjeUzAuth([{ odgovor: bezMreze }], ["if(failure==='sign_in_required'){openAuth(", 'if(failure){openAuth(']);
+    expect(s).toMatchObject({ prijavaOtvorena: true, poruka: '' });
+  }, 120_000);
 });

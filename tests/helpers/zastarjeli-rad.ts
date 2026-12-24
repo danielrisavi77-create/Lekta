@@ -317,11 +317,15 @@ export interface StanjeSlanja {
   sacuvano: boolean; mozePonovno: boolean; authPutanje: string[];
 }
 
-/** Slanje na popravak kad Auth odgovori zadanim odgovorom: sto student vidi i sto ostaje sacuvano. */
-export async function slanjeUzAuth(p: PokusajSlanja, izmjena?: Izmjena): Promise<StanjeSlanja> {
-  let stanje!: StanjeSlanja;
+/**
+ * Slanje na popravak kad Auth odgovori zadanim odgovorom: sto student vidi i sto ostaje sacuvano.
+ * Svi pokusaji idu redom kroz JEDNU stranicu, jer svako ucitavanje `app.ts` trajno trosi memoriju procesa.
+ */
+export async function slanjeUzAuth(pokusaji: readonly PokusajSlanja[], izmjena?: Izmjena): Promise<StanjeSlanja[]> {
+  const stanja: StanjeSlanja[] = [];
   await uOkruzenju(async () => {
-    let odgovor = p.odgovor, poslano = 0;
+    let odgovor: Odgovor = () => { throw new TypeError('bez mreze'); };
+    let poslano = 0;
     const authPutanje: string[] = [];
     vi.stubGlobal('fetch', vi.fn(async (u: unknown) => {
       const url = new URL(String(u), 'https://drugdje.test');
@@ -333,7 +337,6 @@ export async function slanjeUzAuth(p: PokusajSlanja, izmjena?: Izmjena): Promise
     const r = await digni(izmjena, { repairEndpoint: 'https://example.test/repair', supabaseUrl: 'https://auth.test', supabaseAnonKey: 'test' });
     await r.otvori(RAD_A, 'prvi.docx');
     await kad(() => mora($('#repairPanelMount .lekta-repair-panel__download'), 'panel popravka nije izgraden'));
-    if (p.sesija) localStorage.setItem(STORAGE_KEYS.session, JSON.stringify(p.sesija));
     const kucice = () => [...document.querySelectorAll<HTMLInputElement>('#repairPanelMount input[type=checkbox]')];
     // Odabir se razlikuje od zadanog, da bi se vracanje na zadano vidjelo kao gubitak.
     const iskljuciva = kucice().find((k) => k.checked);
@@ -343,25 +346,34 @@ export async function slanjeUzAuth(p: PokusajSlanja, izmjena?: Izmjena): Promise
     const snimka = () => JSON.stringify(kucice().map((k) => k.checked));
     const prije = snimka();
     mora(JSON.parse(prije).filter(Boolean).length > 1, 'uz privolu mora ostati barem jedna stavka');
-    authPutanje.length = 0;
-    gumbSlanja().click();
-    await mirno();
-    document.querySelector<HTMLButtonElement>('.lekta-repair-panel__confirm-box:not([hidden]) button')?.click();
     const sazetak = () => $('#repairPanelMount .lekta-repair-panel__summary');
-    await kad(() => mora(poslano || !skriven('#authModal') || !sazetak().hidden, 'slanje nema ishoda'));
-    await kad(() => mora(!gumbSlanja().disabled, 'gumb je ostao zakljucan'));
-    stanje = {
-      prijavaOtvorena: !skriven('#authModal'), poruka: sazetak().textContent ?? '', poslano, poslanoNakonPonavljanja: poslano,
-      sacuvano: snimka() === prije, mozePonovno: !!document.querySelector('#repairPanelMount [data-repair-retry]:not([disabled])'), authPutanje: [...authPutanje],
-    };
-    if (p.ponovi) {
-      odgovor = p.ponovi;
-      mora(stanje.mozePonovno, 'nema gumba za ponovni pokusaj');
-      $('[data-repair-retry]').click();
-      await kad(() => mora(poslano > stanje.poslano, 'ponovni pokusaj nije poslan'));
-      stanje.poslanoNakonPonavljanja = poslano;
+    for (const p of pokusaji) {
+      odgovor = p.odgovor;
+      const poslanoPrije = poslano;
+      authPutanje.length = 0;
+      sazetak().hidden = true; sazetak().replaceChildren();
+      // `null` je odjava; uklonjen kljuc bi vratio sesiju iz memorije (browser-storage.ts).
+      localStorage.setItem(STORAGE_KEYS.session, JSON.stringify(p.sesija ?? null));
+      gumbSlanja().click();
+      await mirno();
+      document.querySelector<HTMLButtonElement>('.lekta-repair-panel__confirm-box:not([hidden]) button')?.click();
+      await kad(() => mora(!skriven('#authModal') || !sazetak().hidden, 'slanje nema ishoda'));
+      await kad(() => mora(!gumbSlanja().disabled, 'gumb je ostao zakljucan'));
+      const stanje: StanjeSlanja = {
+        prijavaOtvorena: !skriven('#authModal'), poruka: sazetak().textContent ?? '', poslano: poslano - poslanoPrije, poslanoNakonPonavljanja: 0,
+        sacuvano: snimka() === prije, mozePonovno: !!document.querySelector('#repairPanelMount [data-repair-retry]:not([disabled])'), authPutanje: [...authPutanje],
+      };
+      if (p.ponovi && stanje.mozePonovno) {
+        odgovor = p.ponovi;
+        $('[data-repair-retry]').click();
+        await kad(() => mora(poslano > poslanoPrije + stanje.poslano, 'ponovni pokusaj nije poslan'));
+        await kad(() => mora(!gumbSlanja().disabled, 'gumb je ostao zakljucan'));
+      }
+      stanje.poslanoNakonPonavljanja = poslano - poslanoPrije;
+      if (stanje.prijavaOtvorena) $('#closeAuth').click();
+      stanja.push(stanje);
     }
     return [];
   });
-  return stanje;
+  return stanja;
 }
