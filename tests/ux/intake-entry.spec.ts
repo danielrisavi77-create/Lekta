@@ -639,7 +639,7 @@ test.describe('A-09: natpis uploada prema vrsti pokazivaca', () => {
       await page.goto('/');
       await expect(page.locator('#intakeHint')).toBeHidden();
       await expect(page.locator('.intake-hint-dodir')).toBeVisible();
-      await expect(page.locator('.intake-hint-dodir')).toHaveText('Word dokument (.docx) s ovog uređaja');
+      await expect(page.locator('.intake-hint-dodir')).toHaveText('Word, LibreOffice ili PDF s ovog uređaja');
     });
   });
   test.describe('mis', () => {
@@ -703,7 +703,7 @@ test.describe('odbijen dokument: poruka je na listu, u vidljivom dijelu zaslona'
       await page.evaluate(async () => { await document.fonts.ready; });
       const prije = await page.evaluate(() => window.scrollY);
       await page.locator('#intakeFile').setInputFiles(PDF);
-      await expect(greska(page)).toContainText('spremi ga kao .docx');
+      await expect(greska(page)).toContainText('PDF je oštećen');
       await vidiSe(page, '#intakeError');
       await vidiSe(page, '.intake-cta');
       expect(await page.evaluate(() => window.scrollY), 'stranica je skocila').toBe(prije);
