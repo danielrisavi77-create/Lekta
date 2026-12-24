@@ -277,7 +277,11 @@ test.describe('T10: oporavak nakon greske popravka', () => {
     }
   });
 
-  test('postojeca sesija s neuspjelom obnovom ne stvara novi anonimni racun', async ({ page }) => {
+  // 503 je prolazan kvar: kaze se uzrok i sesija ostaje. 400 znaci da je prijava stvarno istekla.
+  for (const { status, ishod } of [
+    { status: 503, ishod: 'poruka' },
+    { status: 400, ishod: 'prijava' },
+  ]) test(`postojeca sesija s neuspjelom obnovom (${status}) ne stvara novi anonimni racun`, async ({ page }) => {
     await page.addInitScript(() => {
       localStorage.setItem('lekta.session', JSON.stringify({
         accessToken: 'expired-token', refreshToken: 'refresh-token', expiresAt: 0,
@@ -290,7 +294,7 @@ test.describe('T10: oporavak nakon greske popravka', () => {
     let repairs = 0;
     await page.route((url) => url.pathname.endsWith('/auth/v1/token') && url.searchParams.get('grant_type') === 'refresh_token', async (route) => {
       refreshes += 1;
-      await route.fulfill({ status: 503, contentType: 'application/json', body: '{}' });
+      await route.fulfill({ status, contentType: 'application/json', body: '{}' });
     });
     await page.route(SIGNUP, async (route) => {
       signups += 1;
@@ -302,7 +306,16 @@ test.describe('T10: oporavak nakon greske popravka', () => {
     });
 
     await send(page);
-    await expect(page.locator('#authModal')).toBeVisible({ timeout: 10_000 });
+    const recovery = page.getByTestId('repair-recovery');
+    if (ishod === 'prijava') {
+      await expect(page.locator('#authModal')).toBeVisible({ timeout: 10_000 });
+    } else {
+      await expect(recovery).toBeVisible({ timeout: 10_000 });
+      await expect(recovery).toContainText('Popravak trenutačno nije dostupan');
+      await expect(recovery.locator('[data-repair-retry]')).toBeEnabled();
+      await expect(page.locator('#authModal')).toBeHidden();
+      expect(await page.evaluate(() => JSON.parse(localStorage.getItem('lekta.session') || '{}').refreshToken)).toBe('refresh-token');
+    }
     expect(refreshes).toBeGreaterThan(0);
     expect(signups).toBe(0);
     expect(repairs).toBe(0);

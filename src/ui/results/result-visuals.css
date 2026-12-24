@@ -447,6 +447,8 @@
   font-size: .78rem;
 }
 .result-cockpit .button-quiet:hover { border-color: var(--ck-line); color: var(--ck-ink); }
+/* Na dodiru su odluke nad nalazom mete za prst. */
+@media (pointer: coarse) { .result-cockpit .button-quiet { min-height: 44px; } }
 
 /* Glavni poziv u presudi nosi ton presude: crveno kad blokira, zeleno kad je cisto. */
 .result-cockpit--blocked .cockpit-primary { background: var(--ck-red); border-color: var(--ck-red); color: #fff; }

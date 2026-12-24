@@ -9,7 +9,9 @@ import { escapeHtml, fmt } from '../../utils/helpers';
 import { KIND_LABELS_HR, KIND_DOCUMENT_WIDE } from '../../tools/typo-lint';
 import { SUBMISSION_LABELS_HR } from '../../audits/submission-lint';
 import { GRAMMAR_KIND_LABELS } from '../../audits/grammar-hr-labels';
+import { NUMERIC_CONSISTENCY_TITLE, describeNumericConflict } from '../../audits/numeric-consistency-labels';
 import { VERDICT_BADGE, existenceCellHtml, existenceEventProps, summarizeVerification, restoreVerificationFocus } from '../../citations/verify-badges';
+import '../../config/network-browser';
 
 interface LanguagePanelDeps {
   $: (selector: string) => any;
@@ -49,7 +51,7 @@ async function runSpellcheckHrUi(paras: any[],r: any){
  const announce=(m: string)=>{const s=$('#spellcheckStatus');if(s)s.textContent=m};
  setBtn('Učitavam rječnik…',true);announce('Učitavam hrvatski rječnik…');
  try{
-  const {runHrSpellcheck}=await import('../../audits/spellcheck-runner');
+  const {runHrSpellcheck}=await import('../../audits/spellcheck-lekta');
   setBtn('Provjeravam…',true);announce('Provjeravam pravopis…');
   const res=await runHrSpellcheck(paras);
   // Provjera traje, a korisnik smije u medjuvremenu otvoriti drugi rad: nalazi ne idu u tudji izvjestaj.
@@ -90,7 +92,18 @@ function renderReferencesExistence(r: any){const el=$('#referencesExistence');if
 async function runExistenceCheck(refs: any[],resultRef?: any){if(_existCheckRunning)return;if(!$('#verifyExistence'))return;const focusButton=$('#verifyExistence');const wasFocused=document.activeElement===focusButton;_existCheckRunning=true;const orig='Provjeri postoje li izvori (online)';const setBtn=(t: string,dis?: boolean)=>{const b=$('#verifyExistence');if(b){b.textContent=t;if(dis!==undefined)b.disabled=dis}};const announce=(m: string)=>{const s=$('#existenceStatus');if(s)s.textContent=m};setBtn('Provjeravam…',true);announce('Provjeravam postojanje izvora…');try{const [{parseReference},{verifyReferences}]=await Promise.all([import('../../citations/parse-reference'),import('../../citations/verify-existence')]);const inputs=refs.map((x: any)=>parseReference(x.raw,'auto').fields);const mailto=contactEmail()||undefined;const results=await verifyReferences(inputs,{mailto,onProgress:(done: number,total: number)=>setBtn(`Provjeravam… ${done}/${total}`)});if(resultRef&&currentResult()&&currentResult()!==resultRef)return;results.forEach((res: any,i: number)=>{const meta=(VERDICT_BADGE as any)[res.verdict]||VERDICT_BADGE.unchecked;const cell=document.querySelector(`#existenceList li[data-exist="${i}"] .exist-badge`) as any;if(cell){cell.style.color=meta.color;cell.innerHTML=existenceCellHtml(res,escapeHtml)}});_existenceVerdicts={result:resultRef||currentResult(),verdicts:refs.map((x: any,i: number)=>({p:Number(x&&x.p),verdict:String((results[i]&&results[i].verdict)||'unchecked')})).filter((v: any)=>Number.isInteger(v.p)&&v.p>=1)};announce(summarizeVerification(results));void trackEvent('references_existence_checked',existenceEventProps(results))}catch(e: any){announce('Provjera nije uspjela (mreža). Pokušaj ponovno.')}finally{_existCheckRunning=false;setBtn(orig,false);restoreVerificationFocus(focusButton,wasFocused)}}
 /** Verdikti vrijede samo za rezultat nad kojim su dobiveni; za svaki drugi je `null`. */
 function existenceVerdictsFor(r: any){return _existenceVerdicts&&_existenceVerdicts.result===r?_existenceVerdicts.verdicts:null}
-function renderFormattingPanels(r: any){renderTypoLint(r);renderSpellcheckHr(r);renderRegisterLint(r);renderGrammarHr(r);renderSubmissionLint(r)}
+// Brojke koje se ne slazu (uzorak, intervjui, razdoblje, udio, zbroj). Bez nalaza nema bloka.
+// BESPLATNO, s vrijednostima (odluka vlasnika 2026-12-24): racuna se lokalno, bez troska.
+function renderNumericConsistency(r: any){
+  // Mjesto je staticko u rad/index.html, kartica "Struktura i elementi".
+  const el=$('#numericConsistencySummary');if(!el)return;
+  const items=(r.details?.numericConsistency?.conflicts||[]).map(describeNumericConflict).filter(Boolean);
+  if(!items.length){el.classList.add('hidden');el.innerHTML='';return}
+  el.classList.remove('hidden');
+  const rows=items.slice(0,20).map((t: any)=>`<div class="legal-problem"><strong>Odlomak ${t.paragraphIndexes.join(', ')} · ${escapeHtml(t.title)}</strong>${escapeHtml(t.message)}</div>`).join('');
+  el.innerHTML=`<section class="legal-engine"><div class="legal-engine-head"><div><h3>${NUMERIC_CONSISTENCY_TITLE}</h3><p>Uspoređujemo brojeve o istraživanju na različitim mjestima u radu. Razlika može biti opravdana, zato je provjerite. Ne ulazi u ocjenu.</p></div><span class="legal-engine-badge">${items.length} ${items.length===1?'nalaz':'nalaza'}</span></div><div class="legal-problem-list">${rows}</div></section>`;
+}
+function renderFormattingPanels(r: any){renderTypoLint(r);renderSpellcheckHr(r);renderRegisterLint(r);renderGrammarHr(r);renderSubmissionLint(r);renderNumericConsistency(r)}
 function renderCitationPanels(r: any){renderLegalCitationSummary(r);renderReferencesExistence(r)}
 return { renderFormattingPanels, renderCitationPanels, existenceVerdictsFor };
 }

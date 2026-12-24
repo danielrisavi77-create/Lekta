@@ -40,7 +40,14 @@ export type OtpResult = { ok: true } | { ok: false; message: string };
  */
 export type SessionResult =
   | { ok: true; session: Session }
-  | { ok: false; message: string; fatal?: boolean };
+  | { ok: false; message: string; fatal?: boolean; reason?: AccessFailure };
+
+/**
+ * Zasto pristupni token nije dobiven. `sign_in_required` je JEDINI razlog za otvaranje prijave i
+ * postavlja se samo uz potvrdu posluzitelja ili kad isteklu sesiju nema cime obnoviti; sve
+ * neprepoznato je `unknown`.
+ */
+export type AccessFailure = 'unavailable' | 'rate_limited' | 'captcha' | 'sign_in_required' | 'unknown';
 
 const refreshesInFlight = new WeakMap<SessionStore, { refreshToken: string; promise: Promise<SessionResult> }>();
 
@@ -90,13 +97,28 @@ export function withCaptcha(body: Record<string, unknown>, captchaToken: string 
  */
 async function captchaRejected(res: Response): Promise<boolean> {
   if (res.status !== 400) return false;
-  // Tijelo se cita jednom: nakon ove provjere nijedna grana greske ga vise ne cita.
+  // Tijelo se cita jednom: nakon ove provjere nijedna grana za status 400 ga vise ne cita.
   const data = (await Promise.resolve().then(() => res.json()).catch(() => ({}))) as Record<string, unknown>;
   return data.error_code === 'captcha_failed' || /captcha/i.test(String(data.msg ?? data.error_description ?? ''));
 }
 
 async function captchaRejectedMessage(): Promise<string> {
   return (await import('./captcha')).CAPTCHA_REJECTED_MESSAGE;
+}
+
+/** Poruke idu izravno u obrazac prijave: bez teksta preglednika (`Failed to fetch`) i bez statusa. */
+const UNAVAILABLE_MESSAGE = 'Poslužitelj trenutačno nije dostupan. Provjeri vezu i pokušaj ponovno.';
+const RATE_LIMITED_MESSAGE = 'previše pokušaja, pričekaj minutu';
+
+function failureReason(status: number): AccessFailure {
+  if (status === 429) return 'rate_limited';
+  return status >= 500 ? 'unavailable' : 'unknown';
+}
+
+function failureMessage(status: number, otherwise: string): string {
+  const reason = failureReason(status);
+  if (reason === 'rate_limited') return RATE_LIMITED_MESSAGE;
+  return reason === 'unavailable' ? UNAVAILABLE_MESSAGE : `${otherwise}, pokušaj ponovno kasnije`;
 }
 
 /** Uspjesan GoTrue token odgovor u sesiju; nevaljan oblik je neuspjeh, ne prazna sesija. */
@@ -169,10 +191,9 @@ export async function requestEmailOtp(
     });
     if (res.ok) return { ok: true };
     if (await captchaRejected(res)) return { ok: false, message: await captchaRejectedMessage() };
-    if (res.status === 429) return { ok: false, message: 'previše pokušaja, pričekaj minutu' };
-    return { ok: false, message: `slanje koda nije uspjelo (${res.status})` };
-  } catch (e) {
-    return { ok: false, message: e instanceof Error ? e.message : 'mrežna greška' };
+    return { ok: false, message: failureMessage(res.status, 'slanje koda nije uspjelo') };
+  } catch {
+    return { ok: false, message: UNAVAILABLE_MESSAGE };
   }
 }
 
@@ -195,13 +216,13 @@ export async function verifyEmailOtp(
     });
     if (!res.ok) {
       if (res.status === 401 || res.status === 403) return { ok: false, message: 'kod nije točan ili je istekao' };
-      return { ok: false, message: `potvrda nije uspjela (${res.status})` };
+      return { ok: false, message: failureMessage(res.status, 'potvrda nije uspjela') };
     }
     const session = parseTokenResponse(await res.json().catch(() => ({})), now);
     if (!session) return { ok: false, message: 'nevaljan odgovor poslužitelja' };
     return { ok: true, session };
-  } catch (e) {
-    return { ok: false, message: e instanceof Error ? e.message : 'mrežna greška' };
+  } catch {
+    return { ok: false, message: UNAVAILABLE_MESSAGE };
   }
 }
 
@@ -246,15 +267,21 @@ export async function signInAnonymously(
         // Anonimna prijava nema obrazac, pa se razlog pokazuje obavijesti, ne samo porukom.
         const captcha = await import('./captcha');
         captcha.showCaptchaRejectedNotice();
-        return { ok: false, message: captcha.CAPTCHA_REJECTED_MESSAGE };
+        return { ok: false, message: captcha.CAPTCHA_REJECTED_MESSAGE, reason: 'captcha' };
       }
-      // 422 = anonimne prijave nisu ukljucene na projektu (external_anonymous_users_enabled).
-      if (res.status === 422) return { ok: false, message: 'anonimna prijava nije uključena' };
-      return { ok: false, message: `anonimna prijava nije uspjela (${res.status})` };
+      // 422 nosi vise razloga. Samo potvrdjeno iskljucena anonimna prijava
+      // (external_anonymous_users_enabled) znaci da je potrebna prijava e-mailom.
+      if (res.status === 422) {
+        const data = (await res.json().catch(() => ({}))) as Record<string, unknown> | null;
+        if (data?.error_code === 'anonymous_provider_disabled' || /anonymous sign-ins are disabled/i.test(String(data?.msg ?? ''))) {
+          return { ok: false, message: 'anonimna prijava nije uključena', reason: 'sign_in_required' };
+        }
+      }
+      return { ok: false, message: failureMessage(res.status, 'anonimna prijava nije uspjela'), reason: failureReason(res.status) };
     }
     return sessionFromResponse(res, now);
-  } catch (e) {
-    return { ok: false, message: e instanceof Error ? e.message : 'mrežna greška' };
+  } catch {
+    return { ok: false, message: UNAVAILABLE_MESSAGE, reason: 'unavailable' };
   }
 }
 
@@ -285,11 +312,11 @@ export async function signInWithPassword(
     if (!res.ok) {
       if (await captchaRejected(res)) return { ok: false, message: await captchaRejectedMessage() };
       if (res.status === 400 || res.status === 401) return { ok: false, message: 'e-mail ili lozinka nisu točni' };
-      return { ok: false, message: `prijava nije uspjela (${res.status})` };
+      return { ok: false, message: failureMessage(res.status, 'prijava nije uspjela') };
     }
     return sessionFromResponse(res, now);
-  } catch (e) {
-    return { ok: false, message: e instanceof Error ? e.message : 'mrežna greška' };
+  } catch {
+    return { ok: false, message: UNAVAILABLE_MESSAGE };
   }
 }
 
@@ -315,11 +342,11 @@ export async function setPassword(
     });
     if (!res.ok) {
       if (res.status === 401 || res.status === 403) return { ok: false, message: 'sesija je istekla, prijavi se ponovno' };
-      return { ok: false, message: `postavljanje lozinke nije uspjelo (${res.status})` };
+      return { ok: false, message: failureMessage(res.status, 'postavljanje lozinke nije uspjelo') };
     }
     return { ok: true };
-  } catch (e) {
-    return { ok: false, message: e instanceof Error ? e.message : 'mrežna greška' };
+  } catch {
+    return { ok: false, message: UNAVAILABLE_MESSAGE };
   }
 }
 
@@ -384,9 +411,9 @@ export async function linkEmailToAnonymous(
       }
       return { ok: false, reason: 'email_taken', message: 'taj e-mail već ima račun' };
     }
-    return { ok: false, reason: 'network', message: `povezivanje e-maila nije uspjelo (${res.status})` };
-  } catch (e) {
-    return { ok: false, reason: 'network', message: e instanceof Error ? e.message : 'mrežna greška' };
+    return { ok: false, reason: 'network', message: failureMessage(res.status, 'povezivanje e-maila nije uspjelo') };
+  } catch {
+    return { ok: false, reason: 'network', message: UNAVAILABLE_MESSAGE };
   }
 }
 
@@ -420,7 +447,7 @@ export async function confirmEmailLink(
     });
     if (!res.ok) {
       if (res.status === 401 || res.status === 403) return { ok: false, message: 'kod nije točan ili je istekao' };
-      return { ok: false, message: `potvrda nije uspjela (${res.status})` };
+      return { ok: false, message: failureMessage(res.status, 'potvrda nije uspjela') };
     }
     const session = parseTokenResponse(await res.json().catch(() => ({})), now);
     if (!session) return { ok: false, message: 'nevaljan odgovor poslužitelja' };
@@ -430,8 +457,8 @@ export async function confirmEmailLink(
       return { ok: false, message: 'povezivanje nije zadržalo isti račun', fatal: true };
     }
     return { ok: true, session };
-  } catch (e) {
-    return { ok: false, message: e instanceof Error ? e.message : 'mrežna greška' };
+  } catch {
+    return { ok: false, message: UNAVAILABLE_MESSAGE };
   }
 }
 
@@ -454,13 +481,13 @@ export async function refreshSession(
       // 400 invalid_grant / 401 / 403 = refresh token je nevaljan ili rotiran (potrosen) -> fatalno.
       // 5xx i ostalo je tranzijentno; sesiju ne diramo da ne izbacimo korisnika bez razloga.
       const fatal = res.status === 400 || res.status === 401 || res.status === 403;
-      return { ok: false, message: `obnova sesije nije uspjela (${res.status})`, fatal };
+      return { ok: false, message: failureMessage(res.status, 'obnova sesije nije uspjela'), fatal, reason: fatal ? 'sign_in_required' : failureReason(res.status) };
     }
     const session = parseTokenResponse(await res.json().catch(() => ({})), now);
     if (!session) return { ok: false, message: 'nevaljan odgovor poslužitelja' };
     return { ok: true, session };
-  } catch (e) {
-    return { ok: false, message: e instanceof Error ? e.message : 'mrežna greška' };
+  } catch {
+    return { ok: false, message: UNAVAILABLE_MESSAGE, reason: 'unavailable' };
   }
 }
 
@@ -470,17 +497,24 @@ export async function refreshSession(
  * gresku (mreza, 5xx) sesija ostaje pa korisnik moze ponoviti. Kod paralelnih poziva (rotacija
  * refresh tokena) provjeravamo je li druga dretva u meduvremenu vec spremila valjanu sesiju,
  * da je ne pregazimo s null.
+ *
+ * `onFailure` javlja zasto postojeca sesija nije dala token. Bez spremljene sesije se ne zove: to
+ * nije neuspjeh, nego poziv za anonimnu prijavu.
  */
 export async function getValidAccessToken(
   cfg: AuthConfig,
   store: SessionStore,
   fetchImpl: typeof fetch = fetch,
   now: number = Date.now(),
+  onFailure?: (reason: AccessFailure) => void,
 ): Promise<string | null> {
   const current = store.load();
   if (current && !isExpired(current, now)) return current.accessToken;
   if (!current || !current.refreshToken) {
-    if (current) store.save(null);
+    if (current) {
+      store.save(null);
+      onFailure?.('sign_in_required');
+    }
     return null;
   }
   // A refresh token may rotate as soon as Supabase accepts this request. UI timeouts stop
@@ -508,5 +542,6 @@ export async function getValidAccessToken(
   }
   // A transient failure keeps the current session; only an explicitly invalid refresh clears it.
   if (refreshed.fatal) store.save(null);
+  onFailure?.(refreshed.reason ?? 'unknown');
   return null;
 }

@@ -2,6 +2,7 @@ import {
   WHITESPACE_ONLY_CATEGORIES,
   categoryForSafe,
   profileOccurrences,
+  onlyLinkRisk,
   riskyText,
   type CroatianTypographyRules,
   type TypographyCategory,
@@ -248,10 +249,14 @@ export function analyzeTypographyStructure(documentXml: string, options: Typogra
         continue;
       }
       const text = node.text ?? '';
-      if (riskyText(text)) { nodeIndex++; continue; }
+      const uzPoveznicu = onlyLinkRisk(text);
+      if (riskyText(text) && !uzPoveznicu) { nodeIndex++; continue; }
       const candidates: Array<{ category: TypographyCategory; start: number; end: number; proposed: string; confidence: TypographyConfidence; evidence: string[] }> = [];
-      categoryForSafe(text, (category, start, end, proposed, confidence, evidence) => candidates.push({ category, start, end, proposed, confidence, evidence }), pieces.slice(nodeIndex + 1).join(''));
-      if (options.profileRulesVerified && options.rules) profileOccurrences(text, options.rules, (category, start, end, proposed, confidence, evidence) => candidates.push({ category, start, end, proposed, confidence, evidence }));
+      categoryForSafe(text, (category, start, end, proposed, confidence, evidence) => {
+        // Uz poveznicu samo visestruki razmak: interpunkcija ondje moze biti dio adrese.
+        if (!uzPoveznicu || category === 'multiple-spaces') candidates.push({ category, start, end, proposed, confidence, evidence });
+      }, pieces.slice(nodeIndex + 1).join(''));
+      if (!uzPoveznicu && options.profileRulesVerified && options.rules) profileOccurrences(text, options.rules, (category, start, end, proposed, confidence, evidence) => candidates.push({ category, start, end, proposed, confidence, evidence }));
       candidates.sort((a, b) => a.start - b.start || a.end - b.end);
       let lastEnd = -1;
       for (const candidate of candidates) {

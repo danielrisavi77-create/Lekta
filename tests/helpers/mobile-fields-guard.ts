@@ -12,7 +12,7 @@ const bezKomentara = (css: string) => css.replace(/\r/g, '').replace(/\/\*[\s\S]
 /** Tijela svih `@media (max-width: Npx) { ... }` blokova za zadani N (jednorazinska gnijezda). */
 function mediaBlokovi(css: string, px: number): string[] {
   const out: string[] = [];
-  const re = new RegExp(`@media\\s*\\(max-width:\\s*${px}px\\)\\s*\\{`, 'g');
+  const re = new RegExp(`@media\\s*\\(max-width:\\s*${px}px\\)(?:\\s*,\\s*\\(pointer:\\s*coarse\\))?\\s*\\{`, 'g');
   let m: RegExpExecArray | null;
   while ((m = re.exec(css)) !== null) {
     let dubina = 1;

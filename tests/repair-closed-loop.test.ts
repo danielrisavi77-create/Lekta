@@ -24,6 +24,7 @@ import type { RepairableItem } from '../src/ui/repair-panel';
 import { applyFixers, type FixerRequest } from '../src/repair/apply-fixers';
 import { PAPER_SIZE_TITLE_PREFIX } from '../src/analysis/check-fixer-map';
 import { buildDocxFile, type DocSpec, type ParaSpec } from './helpers/docx-builder';
+import { NEMA_UVODA } from './helpers/required-section-safe-place';
 
 const DOCX_MIME = 'application/vnd.openxmlformats-officedocument.wordprocessingml.document';
 const BODY_TEXT = 'Ovo je kontrolirani odlomak akademskog teksta za provjeru popravka.';
@@ -95,8 +96,9 @@ function buildBrokenSpec(items: RepairableItem[], entries: ProfileRepairEntry[])
   const marginsTarget = targetByCheck.get('margins');
   const paperTarget = targetByCheck.get('paper-size');
 
-  const paragraphs: ParaSpec[] = Array.from({ length: 8 }, (_, index) => ({
-    text: `${BODY_TEXT} ${index + 1}`,
+  // `Uvod` je dokazano mjesto za obvezne dijelove; bez njega se ne nudi nista (vidi rad bez uvoda nize).
+  const paragraphs: ParaSpec[] = ['Uvod', ...Array.from({ length: 8 }, (_, index) => `${BODY_TEXT} ${index + 1}`)].map((text) => ({
+    text,
     ...(typeof fontTarget === 'string' ? { font: 'Comic Sans MS' } : {}),
   }));
 
@@ -182,6 +184,38 @@ function assertNoPassRegression(before: AnalyzedCheck[], after: AnalyzedCheck[],
   }
 }
 
+interface SectionCandidate {
+  id: string; kind: string; label: string; present: boolean; confidence: string; warnings: string[];
+  headingLevel: number; numbered: boolean; insertionAnchor?: Record<string, unknown>;
+}
+
+const missingSections = (result: { details: Record<string, any> }): SectionCandidate[] =>
+  (result.details.requiredSectionsStructure.candidates as SectionCandidate[]).filter((candidate) => !candidate.present);
+
+const sectionRequest = (sections: readonly SectionCandidate[]): FixerRequest => ({
+  fixerId: 'required-section-fixer',
+  ruleId: 'required-section-rules',
+  params: { version: 1, sections: sections.map(({ id, kind, label, insertionAnchor, headingLevel, numbered }) => ({ id, kind, label, insertionAnchor, headingLevel, numbered, confirmed: true })) },
+} as unknown as FixerRequest);
+
+/** Ponude obveznih dijelova koje je krug stvarno umetnuo i provjerio, po profilu. */
+const checkedOffers = new Map<string, number>();
+
+/** Svaki ponudjeni dio zavrsi na svojem mjestu: prednji ispred uvoda, prilozi na kraju rada. */
+async function assertSectionOffers(profileId: string, bytes: Uint8Array, result: { details: Record<string, any> }): Promise<void> {
+  const missing = missingSections(result);
+  expect(missing.filter((candidate) => !candidate.insertionAnchor), `${profileId}: uz uvod svaki dio ima mjesto`).toEqual([]);
+  if (!missing.length) return;
+  const request = sectionRequest(missing);
+  const texts = await documentTexts(bytes);
+  const inserted = await applyFixers(bytes, [request]);
+  expect(inserted.integrityFailure ?? null, profileId).toBeNull();
+  const labels = (atEnd: boolean) => missing.filter((candidate) => (candidate.kind === 'appendices') === atEnd).map((candidate) => candidate.label);
+  expect(await documentTexts(inserted.docxBytes), `${profileId}: mjesto obveznih dijelova`).toEqual([...labels(false), ...texts, ...labels(true)]);
+  expect((await applyFixers(inserted.docxBytes, [request])).changelog, `${profileId}: drugi prolaz umetanja`).toEqual([]);
+  checkedOffers.set(profileId, missing.length);
+}
+
 describe('Repair Engine closed-loop profilna matrica', () => {
   const cases = profileCases();
 
@@ -235,5 +269,26 @@ describe('Repair Engine closed-loop profilna matrica', () => {
     const second = await applyFixers(applied.docxBytes, requestsFor(items));
     expect(second.changelog, `${profileId}: drugi prolaz mora biti no-op`).toEqual([]);
     expect(second.docxBytes, `${profileId}: no-op mora zadrzati istu referencu`).toBe(applied.docxBytes);
+    await assertSectionOffers(profileId, applied.docxBytes, after);
   }, 120000);
+
+  it('krug stvarno provjerava ponude obveznih dijelova', () => {
+    const offers = [...checkedOffers.values()].reduce((sum, count) => sum + count, 0);
+    // Izmjereno 2026-12-24: 103 profila i 155 ponuda. Donja granica, da novi ili maknuti zahtjev profila ne rusi krug.
+    expect(checkedOffers.size).toBeGreaterThanOrEqual(90);
+    expect(offers).toBeGreaterThanOrEqual(140);
+  });
+
+  it('rad bez uvoda ne dobiva nijedan prednji dio, a razlog je jasan', async () => {
+    const profileId = 'fpzg-politologija-diplomski';
+    const input = buildDocxFile({ paragraphs: [1, 2, 3].map((n) => ({ text: `${BODY_TEXT} ${n}` })) }, 'bez-uvoda.docx');
+    const missing = missingSections(await analyzeFixture(input, { profileId }));
+    expect(missing.map(({ kind, confidence, warnings, insertionAnchor }) => ({ kind, confidence, warnings, insertionAnchor }))).toEqual(
+      ['abstract', 'keywords-en'].map((kind) => ({ kind, confidence: 'low', warnings: [NEMA_UVODA], insertionAnchor: undefined })),
+    );
+    const bytes = new Uint8Array(await input.arrayBuffer());
+    const result = await applyFixers(bytes, [sectionRequest(missing)]);
+    expect(result.changelog).toEqual([]);
+    expect(result.docxBytes).toBe(bytes);
+  });
 });

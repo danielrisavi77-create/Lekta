@@ -32,14 +32,32 @@ export interface RepairRecovery {
 export interface RepairFailureLike {
   kind: string;
   status?: number;
-  /** Razlog 503 iz `uploadRepair` (T87). */
+  /** Razlog 503 iz `uploadRepair` (T87), a uz `access` uzrok neuspjele prijave. */
   code?: string;
   message?: string;
 }
 
 const CONSENT_MARKER = /uvjeti su a[zž]urirani|consent_required/i;
 
+/** Zasto slanje nije ni pocelo jer nema pristupa (`kind: 'access'`, uzrok u `code`). */
+const ACCESS_FAILURE: Record<string, { cause: string; next: string }> = {
+  timeout: { cause: 'Provjera prijave trajala je predugo.', next: 'Popravak nije poslan; provjeri vezu i pokušaj ponovno.' },
+  unavailable: { cause: 'Popravak trenutačno nije dostupan.', next: 'Dokument nije poslan, a odabir i privola ostaju sačuvani. Provjeri vezu i pokušaj ponovno.' },
+  rate_limited: { cause: 'Previše pokušaja u kratkom vremenu.', next: 'Dokument nije poslan, a odabir i privola ostaju sačuvani. Pričekaj nekoliko minuta pa pokušaj ponovno.' },
+  captcha: { cause: 'Provjera da nisi robot nije prošla.', next: 'Dokument nije poslan, a odabir i privola ostaju sačuvani. Ako koristiš blokator sadržaja, dopusti challenges.cloudflare.com pa pokušaj ponovno.' },
+  unknown: { cause: 'Popravak trenutačno nije moguće pokrenuti.', next: 'Dokument nije poslan, a odabir i privola ostaju sačuvani. Pokušaj ponovno za koji trenutak.' },
+};
+
+function accessRecovery(code: string | undefined, phase: RepairFailurePhase): RepairRecovery {
+  const { cause, next } = ACCESS_FAILURE[code ?? ''] ?? ACCESS_FAILURE.unknown;
+  // `after-send`: ishod RANIJEG slanja nije poznat, pa ni ovdje nema slijepog ponavljanja.
+  return phase === 'after-send'
+    ? { action: 'check-existing-job', retryAllowed: false, message: `${cause} Prethodni popravak možda je još u obradi. Prvo učitaj Moje popravke prije novog pokušaja.` }
+    : { action: 'retry', retryAllowed: true, message: `${cause} ${next}` };
+}
+
 export function recoveryFor(outcome: RepairFailureLike, phase: RepairFailurePhase): RepairRecovery {
+  if (outcome.kind === 'access') return accessRecovery(outcome.code, phase);
   if (outcome.kind === 'unauthorized') {
     return { action: 'reauth', retryAllowed: true, message: 'Prijava je istekla ili nije valjana. Prijavi se ponovno pa pokušaj popravak još jednom; ništa nije naplaćeno.' };
   }
@@ -72,7 +90,9 @@ export function recoveryFor(outcome: RepairFailureLike, phase: RepairFailurePhas
     return { action: 'retry', retryAllowed: true, message: 'Dokument nije poslan (prekid veze prije slanja). Provjeri vezu i pokušaj ponovno; ništa nije naplaćeno.' };
   }
   if (outcome.kind === 'error') {
-    return { action: 'retry', retryAllowed: true, message: outcome.message || 'Poslužitelj je vratio grešku. Pokušaj ponovno za koji trenutak.' };
+    // Samo ova dva odgovora nose uputu za studenta; ostali opisi iz klijenta su tehnicki.
+    const uputa = outcome.status === 409 || outcome.code === 'unavailable' ? outcome.message : '';
+    return { action: 'retry', retryAllowed: true, message: uputa || 'Poslužitelj je vratio grešku, pa popravak nije isporučen. Pokušaj ponovno za koji trenutak.' };
   }
   return { action: 'retry', retryAllowed: true, message: outcome.message || 'Popravak nije uspio. Pokušaj ponovno.' };
 }

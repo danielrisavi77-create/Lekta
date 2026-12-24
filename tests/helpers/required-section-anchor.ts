@@ -5,6 +5,7 @@
  * `tests/gate-mutations-repair-sidro.test.ts` (mutant mora dati tocan popis).
  */
 import type { analyzeRequiredSectionsStructure } from '../../src/analysis/required-sections-structure';
+import { NEMA_UVODA } from './required-section-safe-place';
 
 type Analyze = typeof analyzeRequiredSectionsStructure;
 
@@ -23,7 +24,7 @@ interface Scenario {
   rows: Row[];
   profile: Array<{ key: string; label: string }>;
   /** Ocekivano sidro za nedostajuci dio, ili ocekivana presuda za postojeci. */
-  expect: { kind: string; anchor: { paragraphIndex: number; anchorText: string; position: 'before' | 'after' } } | { kind: string; present: true; confidence: 'high' };
+  expect: { kind: string; reason: string } | { kind: string; anchor: { paragraphIndex: number; anchorText: string; position: 'before' | 'after' } } | { kind: string; present: true; confidence: 'high' };
 }
 
 const TIJELO = 'Tijelo rada dovoljne duljine da nije naslov, sa zavrsnom tockom.';
@@ -74,6 +75,25 @@ export const SIDRO_SCENARIJI: Scenario[] = [
     expect: { kind: 'abstract', anchor: { paragraphIndex: 1, anchorText: 'uvod', position: 'before' } },
   },
   {
+    name: 'rad bez uvoda sa stavkom popisa na kraju',
+    rows: [{ text: TIJELO }, { text: 'Slika prva ........ 3' }],
+    profile: ABSTRACT,
+    // Do 2026-12-24 sidro je bilo iza zadnjeg odlomka teksta; bez uvoda i susjeda ne nudi se nista.
+    expect: { kind: 'abstract', reason: NEMA_UVODA },
+  },
+  {
+    name: 'prilozi ne idu iza stavke popisa na kraju',
+    rows: [{ text: TIJELO }, { text: 'Slika prva ........ 3' }],
+    profile: [{ key: 'appendices', label: 'Prilozi' }],
+    expect: { kind: 'appendices', anchor: { paragraphIndex: 1, anchorText: 'tijelo rada dovoljne duljine da nije naslov sa zavrsnom tockom', position: 'after' } },
+  },
+  {
+    name: 'stavka sadrzaja uz uvod bez stila naslova',
+    rows: [{ text: 'Uvod', style: 'TOC1' }, { text: 'Uvod' }, { text: TIJELO }],
+    profile: ABSTRACT,
+    expect: { kind: 'abstract', anchor: { paragraphIndex: 2, anchorText: 'uvod', position: 'before' } },
+  },
+  {
     name: 'numerirani naslov bez broja stranice',
     rows: [{ text: '1. Uvod', style: 'Heading1', level: 1 }, { text: TIJELO }, { text: '2. Metode', style: 'Heading1', level: 1 }],
     profile: ABSTRACT,
@@ -96,6 +116,10 @@ export function requiredSectionAnchorProblems(analyze: Analyze): string[] {
       continue;
     }
     const a = candidate.insertionAnchor;
+    if ('reason' in scenario.expect) {
+      if (a || candidate.confidence !== 'low' || !candidate.warnings.includes(scenario.expect.reason)) problems.push(`${scenario.name}: ${a ? `sidro ${a.paragraphIndex}` : 'nema razloga'}, ocekivan razlog`);
+      continue;
+    }
     const got = a ? `${a.paragraphIndex} "${a.anchorText}" ${a.position}` : 'bez sidra';
     const want = `${scenario.expect.anchor.paragraphIndex} "${scenario.expect.anchor.anchorText}" ${scenario.expect.anchor.position}`;
     if (got !== want) problems.push(`${scenario.name}: sidro ${got}, ocekivano ${want}`);

@@ -1,4 +1,5 @@
 import { legalFootnoteAnchorFingerprint, legalMarkerAnchorFingerprint, type LegalFootnoteOperationKind } from '../analysis/legal-footnote-structure.ts';
+import { enumerateAnalysisParagraphs } from './paragraph-enumeration.ts';
 import type { DocxXmlParts, FixerOutput } from './fixers.ts';
 
 export interface LegalFootnoteRepairParams {
@@ -49,25 +50,6 @@ function decodeXml(value: string): string {
 
 function encodeXml(value: string): string {
   return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
-}
-
-function paragraphRanges(xml: string): Range[] {
-  const masked = xml.replace(/<!--[\s\S]*?-->|<!\[CDATA\[[\s\S]*?\]\]>|<\?[\s\S]*?\?>/g, (match) => ' '.repeat(match.length));
-  const token = /<w:p(?=[\s/>])[^>]*\/?>(?:<\/w:p\s*>)?/g;
-  const ranges: Range[] = [];
-  let match: RegExpExecArray | null;
-  while ((match = token.exec(masked))) {
-    if (/\/\s*>$/.test(match[0])) ranges.push({ start: match.index, end: match.index + match[0].length, index: ranges.length + 1 });
-    else {
-      const close = masked.indexOf('</w:p', match.index + match[0].length);
-      if (close >= 0) {
-        const end = masked.indexOf('>', close);
-        ranges.push({ start: match.index, end: end >= 0 ? end + 1 : xml.length, index: ranges.length + 1 });
-        token.lastIndex = end >= 0 ? end + 1 : xml.length;
-      }
-    }
-  }
-  return ranges;
 }
 
 function paragraphText(block: string): string {
@@ -202,7 +184,8 @@ function validate(params: LegalFootnoteRepairParams): boolean {
 
 export function legalFootnoteRepairFixer(parts: DocxXmlParts, params: LegalFootnoteRepairParams): FixerOutput {
   if (!validate(params) || !parts.footnotesXml) return noOp(parts, !validate(params) ? 'invalid-params' : 'unsupported-structure');
-  const bodyRanges = paragraphRanges(parts.documentXml);
+  // Indeks oznake je indeks analize; plosno brojanje zatvorenih odlomaka razilazilo se s njim iza okvira.
+  const bodyRanges: Range[] = enumerateAnalysisParagraphs(parts.documentXml).map(({ start, end }, i) => ({ start, end, index: i + 1 }));
   const bodyBlocks = new Map(bodyRanges.map((range) => [range.index, parts.documentXml.slice(range.start, range.end)]));
   const footnoteBlocks = new Map<number, { start: number; end: number; block: string }>();
   for (const operation of params.operations) {

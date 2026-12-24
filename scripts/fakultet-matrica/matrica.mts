@@ -38,7 +38,8 @@ const root = join(process.cwd(), '.artifacts', 'fakultet-matrica');
 const out = join(root, unitId);
 mkdirSync(out, { recursive: true });
 
-const OBLICI = ['uskladen', 'direktno', 'stil', 'tezak', 'hrvatski'];
+/** `--oblici brojevi,hrvatski` suzava prolaz kad se vrti preko svih ustanova. */
+const OBLICI = arg('--oblici', 'uskladen,direktno,stil,tezak,hrvatski,brojevi,podnozje').split(',');
 /** Zavrsna vrsta rada prema razini studija; seminar postoji na svakom studiju. */
 const vrste = (program: string): string[] => ['seminar', ...(/^Opći/.test(program) ? []
   : /prijediplomski|preddiplomski/i.test(program) && !/integrirani/i.test(program) ? ['final']
@@ -89,6 +90,13 @@ for (const program of S.visibleProgramsForUnit(registry, unit)) for (const workT
           const [a, b] = [await tekst(bytes), await tekst(popravak.docxBytes)];
           const stilovaPrije = await nepostojeciStilovi(bytes);
           for (const id of await nepostojeciStilovi(popravak.docxBytes)) if (!stilovaPrije.includes(id)) row.kvarovi.push(`nepostojeci stil ${id}`);
+          const stanje = poslije.details.sectionStructure.introNumbering;
+          if (opseg === 'sve' && profile.checkPageNumberScheme === true && stanje !== 'done') row.kvarovi.push(`numeriranje od Uvoda: ${stanje}`);
+          const sadrzaji = poslije.details.fieldIntegrity?.manualTocCandidates?.length ?? 0;
+          if (poslije.details.hasTocField && sadrzaji) row.kvarovi.push('dva sadrzaja: rucni uz automatski');
+          const [fontFusnota, fontovi] = [poslije.stats.dominantFootnoteFont, (profile.footnoteFont ?? profile.font) as string[] | undefined];
+          if (opseg === 'sve' && fontFusnota && fontovi?.length && !fontovi.includes(fontFusnota)) row.kvarovi.push(`fusnote u fontu ${fontFusnota}`);
+          if (opseg === 'sve' && poslije.checks.some((c: any) => c.title === 'Brojevi stranica' && c.status === 'fail')) row.kvarovi.push('nema brojeva stranica');
           if (popravak.integrityFailure) row.kvarovi.push('neispravan paket');
           for (const r of detectPassRegressions(prije.checks, poslije.checks)) row.kvarovi.push(`regresija: ${r.title}`);
           if (opseg === 'zadano' && a !== b.replace(uputaToc, '')) row.kvarovi.push('promijenjen autorski tekst');

@@ -417,6 +417,8 @@ function warningsFor(candidates: HeadingCandidate[], existing: HeadingCandidate[
 export function detectHeadingStructure(
   paragraphs: HeadingStructureParagraph[],
   rules: HeadingStructureRules = {},
+  /** Odlomci naslovnice: naslov rada nije poglavlje, pa nije ni kandidat. */
+  titlePage: ReadonlySet<number> = new Set(),
 ): HeadingStructureResult {
   /**
    * Osnovna velicina teksta, tezinski po DULJINI TEKSTA (isti kriterij kojim analiza racuna
@@ -469,7 +471,7 @@ export function detectHeadingStructure(
    */
   const styleRejects = headingStyleRejects(paragraphs);
   const candidates = paragraphs
-    .filter((paragraph) => !styleRejects.has(paragraph.index))
+    .filter((paragraph) => !styleRejects.has(paragraph.index) && !titlePage.has(paragraph.index))
     .map((paragraph) => candidateFor(paragraph, { ...rules, maxLevel }, bodySize))
     .filter((candidate): candidate is HeadingCandidate => candidate != null);
   inferUnnumberedLevels(candidates, paragraphs, maxLevel);
@@ -518,7 +520,7 @@ export function attachHeadingStructure(result: any, rules: HeadingStructureRules
     },
     cell: paragraph.cell ?? null,
   }));
-  const structure = detectHeadingStructure(paragraphs, rules);
+  const structure = detectHeadingStructure(paragraphs, rules, new Set<number>(result?.details?.titlePageIndices ?? []));
   const headingNumberingPlan = buildHeadingNumberingPlan(
     structure,
     rules.numbering,

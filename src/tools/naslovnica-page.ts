@@ -4,6 +4,7 @@
 // (data/title-pages); tekstualna polja ostaju editabilna (kaskada ih samo auto-popunjava).
 import '../shared/ui-boot';
 import '../shared/premium.css'; // premium vizualizacije vise ne dolaze kroz ui-boot
+import '../config/network-browser';
 import './tool-analytics';
 import { buildTitlePage, titlePageText, type TitlePageModel } from './title-page';
 import { titlePageDoc, docxBlob } from '../docx/docx-writer';

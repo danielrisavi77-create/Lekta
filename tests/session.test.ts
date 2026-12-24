@@ -1,5 +1,5 @@
 // @vitest-environment node
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, vi } from 'vitest';
 import {
   parseTokenResponse, isExpired, requestEmailOtp, verifyEmailOtp,
   refreshSession, getValidAccessToken, signInAnonymously, signInWithPassword, setPassword,
@@ -217,6 +217,24 @@ describe('getValidAccessToken', () => {
     expect(token).toBeNull();
     expect(store.load()).not.toBeNull();
   });
+  it.each([
+    ['mreza', null, 'unavailable'],
+    ['500', 500, 'unavailable'],
+    ['429', 429, 'rate_limited'],
+    ['418', 418, 'unknown'],
+    ['400', 400, 'sign_in_required'],
+  ] as const)('javlja uzrok neuspjele obnove: %s', async (_ime, status, reason) => {
+    const store = memStore({ accessToken: 'old', refreshToken: 'r', expiresAt: 5_000, email: '', userId: '' });
+    const uzroci: string[] = [];
+    const impl = (async () => { if (status === null) throw new TypeError('Failed to fetch'); return res(status); }) as unknown as typeof fetch;
+    expect(await getValidAccessToken(CFG, store, impl, 10_000, (r) => uzroci.push(r))).toBeNull();
+    expect(uzroci).toEqual([reason]);
+  });
+  it('bez spremljene sesije nema uzroka: to nije neuspjeh', async () => {
+    const onFailure = vi.fn();
+    expect(await getValidAccessToken(CFG, memStore(null), fetchOnce(res(500)), 10_000, onFailure)).toBeNull();
+    expect(onFailure).not.toHaveBeenCalled();
+  });
   it('utrka rotacije: paralelni poziv već spremio novu sesiju -> ne gazi je s null', async () => {
     const fresh: Session = { accessToken: 'new-other', refreshToken: 'rotated', expiresAt: 1_000_000, email: '', userId: '' };
     let calls = 0, savedNull = false;
@@ -322,9 +340,23 @@ describe('signInAnonymously', () => {
     expect(submitted).toBe(false);
   });
 
-  it('422 znaci da anonimne prijave nisu ukljucene (pozivatelj pada na e-mail)', async () => {
-    const out = await signInAnonymously(CFG, fetchOnce(res(422)));
-    expect(out).toEqual({ ok: false, message: 'anonimna prijava nije uključena' });
+  it('422 s potvrdom da su anonimne prijave iskljucene trazi prijavu e-mailom', async () => {
+    const poKodu = await signInAnonymously(CFG, fetchOnce(res(422, { error_code: 'anonymous_provider_disabled' })));
+    expect(poKodu).toEqual({ ok: false, message: 'anonimna prijava nije uključena', reason: 'sign_in_required' });
+    // Stariji GoTrue nema `error_code`, samo opis.
+    const poOpisu = await signInAnonymously(CFG, fetchOnce(res(422, { msg: 'Anonymous sign-ins are disabled' })));
+    expect(poOpisu).toMatchObject({ reason: 'sign_in_required' });
+  });
+
+  it.each([
+    ['422 bez poznatog razloga', 422, {}, 'unknown'],
+    ['422 iskljucena registracija', 422, { error_code: 'signup_disabled' }, 'unknown'],
+    ['401', 401, {}, 'unknown'],
+    ['429', 429, {}, 'rate_limited'],
+    ['500', 500, {}, 'unavailable'],
+    ['400 captcha', 400, { error_code: 'captcha_failed' }, 'captcha'],
+  ] as const)('%s nije potvrda da je prijava potrebna', async (_ime, status, tijelo, reason) => {
+    expect(await signInAnonymously(CFG, fetchOnce(res(status, tijelo)))).toMatchObject({ ok: false, reason });
   });
 
   it('bez konfiguracije ne zove mrezu', async () => {
@@ -465,5 +497,30 @@ describe('confirmEmailLink (P0-07)', () => {
     const out = await confirmEmailLink(CFG, 'a@b.hr', '000000', 'user-1', fetchOnce(res(401)));
     expect(out.ok).toBe(false);
     if (!out.ok) expect(out.message).toMatch(/nije točan/);
+  });
+});
+
+/** Poruke ovog modula idu izravno u obrazac prijave, pa ne smiju nositi tekst preglednika ni brojcani status. */
+describe('poruke neuspjeha su hrvatske i bez tehnickih detalja', () => {
+  const POZIVI: ReadonlyArray<readonly [string, (f: typeof fetch) => Promise<{ ok: boolean; message?: string }>]> = [
+    ['requestEmailOtp', (f) => requestEmailOtp(CFG, 'a@b.hr', f)],
+    ['verifyEmailOtp', (f) => verifyEmailOtp(CFG, 'a@b.hr', '123456', f)],
+    ['signInAnonymously', (f) => signInAnonymously(CFG, f)],
+    ['signInWithPassword', (f) => signInWithPassword(CFG, 'a@b.hr', 'lozinka123', f)],
+    ['setPassword', (f) => setPassword(CFG, 'jwt', 'lozinka123', f)],
+    ['linkEmailToAnonymous', (f) => linkEmailToAnonymous(CFG, 'jwt', 'a@b.hr', f)],
+    ['confirmEmailLink', (f) => confirmEmailLink(CFG, 'a@b.hr', '123456', 'user-1', f)],
+    ['refreshSession', (f) => refreshSession(CFG, 'r', f)],
+  ];
+  it.each(POZIVI)('%s', async (_ime, zovi) => {
+    const pad = (async () => { throw new TypeError('Failed to fetch'); }) as unknown as typeof fetch;
+    const tijelo = { msg: 'Internal database error', error_code: 'unexpected_failure' };
+    expect((await zovi(pad)).message).toMatch(/poslužitelj trenutačno nije dostupan/i);
+    expect((await zovi(fetchOnce(res(500, tijelo)))).message).toMatch(/poslužitelj trenutačno nije dostupan/i);
+    expect((await zovi(fetchOnce(res(429, tijelo)))).message).toBe('previše pokušaja, pričekaj minutu');
+    const ostalo = await zovi(fetchOnce(res(418, tijelo)));
+    expect(ostalo.ok).toBe(false);
+    expect(ostalo.message).toMatch(/nije uspje?l[aio]/);
+    expect(ostalo.message).not.toMatch(/\d|database|unexpected/i);
   });
 });

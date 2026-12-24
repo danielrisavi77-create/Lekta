@@ -51,6 +51,11 @@ export function riskyText(text: string): boolean {
   return /(?:https?:\/\/|www\.|doi\.org|\bdoi:\s*10\.|[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}|```|<[!?/]?[A-Za-z])/i.test(text);
 }
 
+/** Tekst je rizican samo zbog poveznice, DOI-ja ili e-poste (ne koda ili oznaka): razmaci izvan njih su sigurni. */
+export function onlyLinkRisk(text: string): boolean {
+  return riskyText(text) && !riskyText(text.replace(/\S*(?:https?:\/\/|www\.|doi\.org|\bdoi:|@)\s*\S*/gi, ' '));
+}
+
 /** Cijeli razmakom omeden token oko pozicije. */
 function tokenAt(text: string, index: number): string {
   let start = index;

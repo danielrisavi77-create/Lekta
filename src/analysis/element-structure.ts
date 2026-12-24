@@ -1,5 +1,6 @@
 import { els, first, textOf } from '../utils/helpers.ts';
-import { parseXml } from '../docx/parser.ts';
+import { bodyParagraphs, parseXml } from '../docx/parser.ts';
+import { captionBodyFromDom, captionListOffers, withoutCaptionListEntries, type CaptionListOffer } from './caption-lists.ts';
 
 export type ElementKind = 'table' | 'figure' | 'chart';
 export type ElementConfidence = 'high' | 'medium' | 'low';
@@ -68,6 +69,8 @@ export interface ElementStructure {
   candidates: ElementCandidate[];
   references: ElementReferenceSuggestion[];
   lists: { table: boolean; figure: boolean; chart: boolean };
+  /** Moze li popravak pouzdano umetnuti popis iz postojecih natpisa; `lists` govori samo postoji li vec. */
+  captionLists?: CaptionListOffer[];
   warnings: string[];
   summary: ElementStructureSummary;
 }
@@ -179,7 +182,8 @@ const REFERENCE_STEMS: Record<ElementKind, string[]> = {
   chart: ['grafikon(?:a|u|e|om|ima)?', 'charts?'],
 };
 
-function referenceRegex(kind: ElementKind): RegExp {
+/** Isti izraz potvrdjuje uputu i u popravku, na istom rasponu broja. */
+export function referenceRegex(kind: ElementKind): RegExp {
   const labels = REFERENCE_STEMS[kind].join('|');
   // `d` daje tocne indekse skupina, pa se raspon BROJA ne mora pogadjati pretragom po tekstu.
   return new RegExp(`\\b(?:${labels})\\s+(?:broj\\s+)?(\\d+(?:\\.\\d+)*)\\b`, 'gdiu');
@@ -210,7 +214,8 @@ export function analyzeElementStructure(doc: Document, paragraphs: readonly Para
   const allChildren = body ? childElements(body) : [];
   const indexInBody = new Map<Element, number>(allChildren.map((node, index) => [node, index]));
   const children = body ? bodyChildren(body) : [];
-  const allParagraphNodes = els(doc, 'w:p');
+  // `paragraph.index` broji `bodyParagraphs`, bez udvojenog zapisa okvira u `mc:Fallback`.
+  const allParagraphNodes: Element[] = bodyParagraphs(doc);
   const paragraphByNode = new Map<Element, ParagraphLike>();
   for (const [index, node] of allParagraphNodes.entries()) {
     const paragraph = paragraphs.find((entry) => entry.index === index + 1);
@@ -290,9 +295,11 @@ export function analyzeElementStructure(doc: Document, paragraphs: readonly Para
   }
 
   const references: ElementReferenceSuggestion[] = [];
+  // Stavka popisa tablica ponavlja natpis; to nije uputa iz recenice.
+  const sentences = withoutCaptionListEntries(paragraphs);
   for (const candidate of candidates) {
     const labels = new Set(KIND_LABELS[candidate.kind].map((label) => label.toLocaleLowerCase('hr')));
-    for (const paragraph of paragraphs) {
+    for (const paragraph of sentences) {
       const node = allParagraphNodes[paragraph.index - 1];
       if (!node || isTextbox(node) || isInsideExcludedContext(node) || paragraph.text.length === 0) continue;
       if (candidate.existingCaption?.paragraphIndex === paragraph.index || candidate.source?.paragraphIndex === paragraph.index) continue;
@@ -339,5 +346,5 @@ export function analyzeElementStructure(doc: Document, paragraphs: readonly Para
     if (counters[kind] > 0 && !listFound(paragraphs as ParagraphLike[], kind)) warnings.push(`Nedostaje prepoznat popis za ${kind === 'table' ? 'tablice' : kind === 'chart' ? 'grafikone' : 'slike'}.`);
   }
   if (summary.manualNumbering > 0) warnings.push('Ručno upisani brojevi natpisa mogu se ukloniti samo nakon potvrde korisnika.');
-  return { candidates, references, lists: { table: listFound(paragraphs as ParagraphLike[], 'table'), figure: listFound(paragraphs as ParagraphLike[], 'figure'), chart: listFound(paragraphs as ParagraphLike[], 'chart') }, warnings, summary };
+  return { candidates, references, lists: { table: listFound(paragraphs as ParagraphLike[], 'table'), figure: listFound(paragraphs as ParagraphLike[], 'figure'), chart: listFound(paragraphs as ParagraphLike[], 'chart') }, ...(body ? { captionLists: captionListOffers(captionBodyFromDom(body)) } : {}), warnings, summary };
 }
