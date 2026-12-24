@@ -32,7 +32,7 @@ interface Odlomak {
 }
 interface Tablica { vrsta: 't'; tablica: PdfTablica; stranica: number }
 interface Slika { vrsta: 's'; w: number; h: number; stranica: number }
-type Element = Odlomak | Tablica | Slika;
+export type Element = Odlomak | Tablica | Slika;
 
 /** Niz stranica s istim nacinom numeriranja. */
 export interface Odsjecak { od: number; oblik: 'decimal' | 'lowerRoman' | 'upperRoman' | null; pocetak: number | null }
@@ -629,7 +629,7 @@ const podebljanKratak = (o: Odlomak): boolean => o.tekst.length < 70 && !POGLAVL
   && o.dijelovi.filter((d) => /\p{L}/u.test(d.t)).every((d) => d.bold) && /\p{L}/u.test(o.tekst);
 
 /** Naslovi: razina iz strukture PDF-a, stavka sadrzaja ili izgled (podebljano, veci slog, broj). */
-function oznaciNaslove(elementi: Element[], vel: number): void {
+export function oznaciNaslove(elementi: Element[], vel: number): void {
   const odlomci = elementi.filter((e): e is Odlomak => e.vrsta === 'p');
   const stavke = new Map<string, number>();
   for (const o of odlomci) if (o.sadrzaj) stavke.set(kljuc(o.tekst), o.sadrzaj);
@@ -651,10 +651,14 @@ function oznaciNaslove(elementi: Element[], vel: number): void {
     const uSadrzaju = stavke.get(kljuc(t));
     if (izStrukture && (tijelo || uSadrzaju) && !NATPIS.test(t)) o.naslov = Math.min(6, izStrukture);
     else if (!tijelo || o.stranica === 0) return;
-    else if (NATUKNICA.test(t) || NATPIS.test(t) || /^(?:Ključne riječi|Keywords|Mentor)/i.test(t) || !/\p{L}{3}/u.test(t)) return;
+    else if (NATUKNICA.test(t) || NATPIS.test(t) || /^(?:Ključne riječi|Keywords|Mentor)/i.test(t) || !/\p{L}{3}/u.test(t) || /^\p{Ll}/u.test(t)) return;
     else if (uSadrzaju && (bold || v > vel + 0.6 || t.length < 150)) o.naslov = uSadrzaju;
     else {
       if (t.length > 160 || (/[.;,:]$/.test(t) && !ZNANI.test(t))) return;
+      // "4. zastrasivanje" je stavka popisa, "170 Synchrotron" oznaka na slici, a niz brojeva redak tablice.
+      if (/^(?:[\d.]+|[IVX]+\.)\s+\p{Ll}/u.test(t) || /^\d{3,}\s/.test(t) || (t.match(/\s\d+(?=\s)/g)?.length ?? 0) >= 3) return;
+      // Podebljan uvod recenice nije naslov.
+      if (!m && !ZNANI.test(t) && bold && !slova[slova.length - 1]?.bold) return;
       const velik = v > vel + 0.6;
       const verzal = t === t.toUpperCase() && t.length > 3;
       const poznat = ZNANI.test(t);
