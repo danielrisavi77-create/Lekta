@@ -39,7 +39,7 @@ export function describeNumericConflict(c: NumericConflictCandidate): NumericCon
     case 'razdoblje':
       return make(
         'Razdoblje istraživanja',
-        `Za provedbu istraživanja navedene su različite godine: ${valuesWithPlaces(c)}. Provjerite odnose li se na isto istraživanje.`,
+        `Za provedbu istraživanja navedena su različita razdoblja: ${valuesWithPlaces(c)}. Provjerite odnose li se na isto istraživanje.`,
       );
     case 'udio':
       return make('Udio i broj', `U odlomku ${at} piše ${c.values[0]}, a iz brojeva u istoj rečenici proizlazi ${c.values[1]}. Provjerite izračun.`);
