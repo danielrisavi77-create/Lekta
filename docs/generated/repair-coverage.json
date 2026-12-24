@@ -459,11 +459,11 @@
     },
     {
       "profileId": "zvu-zavrsni",
-      "offeredOptionCount": 4
+      "offeredOptionCount": 5
     },
     {
       "profileId": "zvu-specijalisticki",
-      "offeredOptionCount": 4
+      "offeredOptionCount": 5
     },
     {
       "profileId": "vsite-zavrsni",
@@ -5965,6 +5965,14 @@
     },
     {
       "profileId": "zvu-zavrsni",
+      "ruleId": "zvu-zavrsni--font",
+      "fixerId": "font-fixer",
+      "checkId": "font",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "zvu-zavrsni",
       "ruleId": "zvu-zavrsni--font-size",
       "fixerId": "font-fixer",
       "checkId": "font-size",
@@ -5992,6 +6000,14 @@
       "ruleId": "zvu-specijalisticki--paper-size",
       "fixerId": "paper-size-fixer",
       "checkId": "paper-size",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "zvu-specijalisticki",
+      "ruleId": "zvu-specijalisticki--font",
+      "fixerId": "font-fixer",
+      "checkId": "font",
       "templateId": "basic-text-styles",
       "recommended": false
     },
@@ -18979,8 +18995,8 @@
   ],
   "summary": {
     "profileCount": 500,
-    "profileOptionCount": 2075,
-    "rowCount": 2075,
+    "profileOptionCount": 2077,
+    "rowCount": 2077,
     "fixerCount": 6,
     "registeredFixerCount": 31,
     "profileFixerCount": 5,

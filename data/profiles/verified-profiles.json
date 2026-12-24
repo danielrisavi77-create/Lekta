@@ -17916,9 +17916,14 @@
     ],
     "status": "partial",
     "profileLabel": "ZVU, završni rad",
-    "verifiedAt": "2026-07-02",
-    "documentDate": null,
+    "verifiedAt": "2026-12-24",
+    "documentDate": "2023-03-29",
     "rules": {
+      "font": [
+        "Times New Roman",
+        "Arial",
+        "Calibri"
+      ],
       "size": [
         12
       ],
@@ -17945,27 +17950,34 @@
       },
       "requireElementSources": true
     },
-    "facts": [],
-    "note": "Tehničko uređenje rada iz službenog izvora (Zdravstveno veleučilište), čitano izravno. Font nije scored: Pravilnik ga navodi kao preporuku s izborom tri fonta (Arial, Times New Roman ili Calibri). Citatni stil Vancouver preporucen samo za biomedicinu.",
+    "facts": [
+      "Font Arial, Times New Roman ili Calibri veličine 12, prored 1,5 i margine 2,5 cm sa svih strana (čl. 4.).",
+      "Opseg je u pravilu od 25 do 50 stranica, od sažetka do zaključka (čl. 4.). To je savjet i ne utječe na ocjenu.",
+      "Prilog 1 preporučuje obostrano poravnanje te broj stranice u donjem desnom kutu, s numeriranjem od uvoda. To su savjeti i ne utječu na ocjenu.",
+      "Članak 12. traži 3 do 5 ključnih riječi, a Prilog 1 najviše 5. Najsigurnije je navesti 3 do 5."
+    ],
+    "note": "Pravila su iz Pravilnika Zdravstvenog veleučilišta (danas Fakultet zdravstvenih studija) od 29. 3. 2023., koji je zamijenio pravilnik iz 2015. Vancouverski stil je najčešći, a dopušteni su i drugi, na primjer harvardski, uz dosljednu primjenu.",
     "sources": [
       {
-        "title": "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)",
-        "url": "https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf"
+        "title": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+        "url": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)"
+      "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
       "Format papira",
+      "Font",
       "Veličina slova",
       "Prored",
       "Margine"
     ],
     "advisoryScope": [
-      "Vrsta slova (preporuka)",
-      "Preporučeni opseg osnovnog teksta od 25 do 50 stranica"
+      "Opseg osnovnog teksta od 25 do 50 stranica (u pravilu)",
+      "Obostrano poravnanje (preporuka)",
+      "Brojevi stranica dolje desno, od uvoda (preporuka)"
     ]
   },
   {
@@ -17984,10 +17996,15 @@
       "graduate"
     ],
     "status": "partial",
-    "profileLabel": "ZVU, specijalistički diplomski rad",
-    "verifiedAt": "2026-07-02",
-    "documentDate": null,
+    "profileLabel": "ZVU, diplomski rad (stručni diplomski studij)",
+    "verifiedAt": "2026-12-24",
+    "documentDate": "2023-03-29",
     "rules": {
+      "font": [
+        "Times New Roman",
+        "Arial",
+        "Calibri"
+      ],
       "size": [
         12
       ],
@@ -18014,27 +18031,34 @@
       },
       "requireElementSources": true
     },
-    "facts": [],
-    "note": "Tehničko uređenje rada iz službenog izvora (Zdravstveno veleučilište), čitano izravno. Font nije scored: Pravilnik ga navodi kao preporuku s izborom tri fonta (Arial, Times New Roman ili Calibri). Citatni stil Vancouver preporucen samo za biomedicinu.",
+    "facts": [
+      "Font Arial, Times New Roman ili Calibri veličine 12, prored 1,5 i margine 2,5 cm sa svih strana (čl. 4.).",
+      "Opseg je u pravilu od 25 do 50 stranica, od sažetka do zaključka (čl. 4.). To je savjet i ne utječe na ocjenu.",
+      "Prilog 1 preporučuje obostrano poravnanje te broj stranice u donjem desnom kutu, s numeriranjem od uvoda. To su savjeti i ne utječu na ocjenu.",
+      "Članak 12. traži 3 do 5 ključnih riječi, a Prilog 1 najviše 5. Najsigurnije je navesti 3 do 5."
+    ],
+    "note": "Pravila su iz Pravilnika Zdravstvenog veleučilišta (danas Fakultet zdravstvenih studija) od 29. 3. 2023., koji je zamijenio pravilnik iz 2015. Vancouverski stil je najčešći, a dopušteni su i drugi, na primjer harvardski, uz dosljednu primjenu.",
     "sources": [
       {
-        "title": "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)",
-        "url": "https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf"
+        "title": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+        "url": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)"
+      "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
       "Format papira",
+      "Font",
       "Veličina slova",
       "Prored",
       "Margine"
     ],
     "advisoryScope": [
-      "Vrsta slova (preporuka)",
-      "Preporučeni opseg osnovnog teksta od 25 do 50 stranica"
+      "Opseg osnovnog teksta od 25 do 50 stranica (u pravilu)",
+      "Obostrano poravnanje (preporuka)",
+      "Brojevi stranica dolje desno, od uvoda (preporuka)"
     ]
   },
   {

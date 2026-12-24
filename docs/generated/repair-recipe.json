@@ -57696,7 +57696,7 @@
   },
   {
     "id": "zvu-specijalisticki",
-    "label": "ZVU, specijalistički diplomski rad",
+    "label": "ZVU, diplomski rad (stručni diplomski studij)",
     "unitId": "zvu",
     "status": "partial",
     "workTypes": [
@@ -57714,13 +57714,36 @@
           "h": 29.7
         },
         "source": {
-          "id": "zvu-pravilnik-zavrsni-2015",
-          "title": "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)",
-          "url": "https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf"
+          "id": "zvu-pravilnik-zavrsni-diplomski-2023",
+          "title": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+          "url": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
         },
-        "sourcePage": "Članak 4.",
+        "sourcePage": "Članak 4., PDF str. 2",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
+      },
+      {
+        "ruleId": "zvu-specijalisticki--font",
+        "fixerId": "font-fixer",
+        "label": "Font",
+        "scope": "profil",
+        "target": "Times New Roman ili Arial ili Calibri",
+        "params": {
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial",
+            "Calibri"
+          ]
+        },
+        "source": {
+          "id": "zvu-pravilnik-zavrsni-diplomski-2023",
+          "title": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+          "url": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
+        },
+        "sourcePage": "Članak 4., PDF str. 2",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "zvu-specijalisticki--font-size",
@@ -57732,13 +57755,13 @@
           "fontSizePt": 12
         },
         "source": {
-          "id": "zvu-pravilnik-zavrsni-2015",
-          "title": "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)",
-          "url": "https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf"
+          "id": "zvu-pravilnik-zavrsni-diplomski-2023",
+          "title": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+          "url": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
         },
-        "sourcePage": "Članak 4.",
+        "sourcePage": "Članak 4., PDF str. 2",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "zvu-specijalisticki--line-spacing",
@@ -57750,13 +57773,13 @@
           "multiplier": 1.5
         },
         "source": {
-          "id": "zvu-pravilnik-zavrsni-2015",
-          "title": "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)",
-          "url": "https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf"
+          "id": "zvu-pravilnik-zavrsni-diplomski-2023",
+          "title": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+          "url": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
         },
-        "sourcePage": "Članak 4.",
+        "sourcePage": "Članak 4., PDF str. 2",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "zvu-specijalisticki--margins",
@@ -57771,13 +57794,13 @@
           "left": 2.5
         },
         "source": {
-          "id": "zvu-pravilnik-zavrsni-2015",
-          "title": "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)",
-          "url": "https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf"
+          "id": "zvu-pravilnik-zavrsni-diplomski-2023",
+          "title": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+          "url": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
         },
-        "sourcePage": "Članak 4.",
+        "sourcePage": "Članak 4., PDF str. 2",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -57822,13 +57845,36 @@
           "h": 29.7
         },
         "source": {
-          "id": "zvu-pravilnik-zavrsni-2015",
-          "title": "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)",
-          "url": "https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf"
+          "id": "zvu-pravilnik-zavrsni-diplomski-2023",
+          "title": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+          "url": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
         },
-        "sourcePage": "Članak 4.",
+        "sourcePage": "Članak 4., PDF str. 2",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
+      },
+      {
+        "ruleId": "zvu-zavrsni--font",
+        "fixerId": "font-fixer",
+        "label": "Font",
+        "scope": "profil",
+        "target": "Times New Roman ili Arial ili Calibri",
+        "params": {
+          "fontName": "Times New Roman",
+          "fontNameAllowed": [
+            "Times New Roman",
+            "Arial",
+            "Calibri"
+          ]
+        },
+        "source": {
+          "id": "zvu-pravilnik-zavrsni-diplomski-2023",
+          "title": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+          "url": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
+        },
+        "sourcePage": "Članak 4., PDF str. 2",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "zvu-zavrsni--font-size",
@@ -57840,13 +57886,13 @@
           "fontSizePt": 12
         },
         "source": {
-          "id": "zvu-pravilnik-zavrsni-2015",
-          "title": "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)",
-          "url": "https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf"
+          "id": "zvu-pravilnik-zavrsni-diplomski-2023",
+          "title": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+          "url": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
         },
-        "sourcePage": "Članak 4.",
+        "sourcePage": "Članak 4., PDF str. 2",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "zvu-zavrsni--line-spacing",
@@ -57858,13 +57904,13 @@
           "multiplier": 1.5
         },
         "source": {
-          "id": "zvu-pravilnik-zavrsni-2015",
-          "title": "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)",
-          "url": "https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf"
+          "id": "zvu-pravilnik-zavrsni-diplomski-2023",
+          "title": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+          "url": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
         },
-        "sourcePage": "Članak 4.",
+        "sourcePage": "Članak 4., PDF str. 2",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "zvu-zavrsni--margins",
@@ -57879,13 +57925,13 @@
           "left": 2.5
         },
         "source": {
-          "id": "zvu-pravilnik-zavrsni-2015",
-          "title": "Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)",
-          "url": "https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf"
+          "id": "zvu-pravilnik-zavrsni-diplomski-2023",
+          "title": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+          "url": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf"
         },
-        "sourcePage": "Članak 4.",
+        "sourcePage": "Članak 4., PDF str. 2",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",

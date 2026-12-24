@@ -93811,13 +93811,13 @@
       ]
     },
     {
-      "sourceId": "zvu-pravilnik-zavrsni-2015",
+      "sourceId": "zvu-pravilnik-zavrsni-diplomski-2023",
       "checkId": "abstract-length",
-      "sourcePage": "Članak 12.",
+      "sourcePage": "Članak 12., PDF str. 4",
       "value": {
         "hrMax": 500
       },
-      "quote": "Opseg sažetka je 300-500",
+      "quote": "Opseg sažetka je 300-500 riječi.",
       "ruleCount": 2,
       "profileIds": [
         "zvu-specijalisticki",
@@ -93844,9 +93844,9 @@
       "reasons": []
     },
     {
-      "sourceId": "zvu-pravilnik-zavrsni-2015",
+      "sourceId": "zvu-pravilnik-zavrsni-diplomski-2023",
       "checkId": "element-caption-rules",
-      "sourcePage": "Prilog 2, Tehničko oblikovanje rada",
+      "sourcePage": "Prilog 1, Tehničko oblikovanje rada, PDF str. 8",
       "value": {
         "captionPosition": {
           "table": "above",
@@ -93885,11 +93885,11 @@
       ]
     },
     {
-      "sourceId": "zvu-pravilnik-zavrsni-2015",
+      "sourceId": "zvu-pravilnik-zavrsni-diplomski-2023",
       "checkId": "element-sources",
-      "sourcePage": "Prilog 2, Tehničko oblikovanje rada",
+      "sourcePage": "Prilog 1, Tehničko oblikovanje rada, PDF str. 8",
       "value": true,
-      "quote": "slika ili graf preuzet iz drugog izvora potrebno je navesti izvor (knjiga, mrežna stranica) ispod njih",
+      "quote": "Ako je tablica, slika ili graf preuzet iz drugog izvora potrebno je navesti izvor (knjiga, mrežna stranica) ispod njih u veličini slova 10 pt.",
       "ruleCount": 2,
       "profileIds": [
         "zvu-specijalisticki",
@@ -93900,11 +93900,13 @@
         "zvu-zavrsni--element-sources"
       ],
       "proposedModality": "directive",
-      "proposedScope": "whole",
+      "proposedScope": "table",
       "modalityMarks": [
         "directive"
       ],
-      "namedScopes": [],
+      "namedScopes": [
+        "table"
+      ],
       "writtenModality": {
         "count": 2,
         "sources": [
@@ -93912,15 +93914,62 @@
         ]
       },
       "resolved": true,
-      "needsHuman": false,
-      "reasons": []
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'table', a os po naravi mjeri 'whole'"
+      ]
     },
     {
-      "sourceId": "zvu-pravilnik-zavrsni-2015",
+      "sourceId": "zvu-pravilnik-zavrsni-diplomski-2023",
+      "checkId": "font",
+      "sourcePage": "Članak 4., PDF str. 2",
+      "value": [
+        "Times New Roman",
+        "Arial",
+        "Calibri"
+      ],
+      "quote": "Opseg završnoga / diplomskog rada ovisi o vrsti i složenosti teme koja se obrađuje, a u pravilu iznosi između 25 i 50 stranica osnovnog teksta rada (od sažetka do zaključka) na papiru A4 formata (bez naslovnice, sadržaja, popisa literature i priloga), korištenjem standardnog fonta s hrvatskim dijakritičkim znakovima (Arial, Times New Roman ili Calibri) proreda 1,5, veličine slova 12 i margina od 2",
+      "ruleCount": 2,
+      "profileIds": [
+        "zvu-specijalisticki",
+        "zvu-zavrsni"
+      ],
+      "ruleIds": [
+        "zvu-specijalisticki--font",
+        "zvu-zavrsni--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "recommendation",
+        "directive"
+      ],
+      "namedScopes": [
+        "title-page",
+        "bibliography",
+        "heading",
+        "body"
+      ],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak",
+        "vise modalnih biljega u istoj recenici: recommendation, directive",
+        "recenica imenuje vise dijelova rada: title-page, bibliography, heading, body"
+      ]
+    },
+    {
+      "sourceId": "zvu-pravilnik-zavrsni-diplomski-2023",
       "checkId": "font-size",
-      "sourcePage": "Članak 4.",
+      "sourcePage": "Članak 4., PDF str. 2",
       "value": 12,
-      "quote": "Opseg završnoga rada ovisi o vrsti i složenosti teme koja se obrađuje, a u pravilu iznosi između 25 i 50 stranica osnovnog teksta rada na papiru A4 formata (bez naslovnice, sadržaja, popisa literature i priloga), proreda 1,5, veličine slova 12 i margina od 2,5 cm sa svih strana.",
+      "quote": "Opseg završnoga / diplomskog rada ovisi o vrsti i složenosti teme koja se obrađuje, a u pravilu iznosi između 25 i 50 stranica osnovnog teksta rada (od sažetka do zaključka) na papiru A4 formata (bez naslovnice, sadržaja, popisa literature i priloga), korištenjem standardnog fonta s hrvatskim dijakritičkim znakovima (Arial, Times New Roman ili Calibri) proreda 1,5, veličine slova 12 i margina od 2",
       "ruleCount": 2,
       "profileIds": [
         "zvu-specijalisticki",
@@ -93957,13 +94006,13 @@
       ]
     },
     {
-      "sourceId": "zvu-pravilnik-zavrsni-2015",
+      "sourceId": "zvu-pravilnik-zavrsni-diplomski-2023",
       "checkId": "heading-rules",
-      "sourcePage": "Članak 12.",
+      "sourcePage": "Članak 12., PDF str. 4",
       "value": {
         "maxLevel": 2
       },
-      "quote": "na najviše dvije razine",
+      "quote": "Treba biti razrađen na najviše dvije razine.",
       "ruleCount": 2,
       "profileIds": [
         "zvu-specijalisticki",
@@ -93973,9 +94022,11 @@
         "zvu-specijalisticki--heading-rules",
         "zvu-zavrsni--heading-rules"
       ],
-      "proposedModality": null,
+      "proposedModality": "directive",
       "proposedScope": "heading",
-      "modalityMarks": [],
+      "modalityMarks": [
+        "directive"
+      ],
       "namedScopes": [],
       "writtenModality": {
         "count": 2,
@@ -93984,19 +94035,17 @@
         ]
       },
       "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
-      ]
+      "needsHuman": false,
+      "reasons": []
     },
     {
-      "sourceId": "zvu-pravilnik-zavrsni-2015",
+      "sourceId": "zvu-pravilnik-zavrsni-diplomski-2023",
       "checkId": "keywords",
-      "sourcePage": "Prilog 2, Struktura i sadržaj završnog rada",
+      "sourcePage": "Prilog 1, Struktura i sadržaj završnog rada, PDF str. 9",
       "value": {
         "max": 5
       },
-      "quote": "Navodi se najviše 5",
+      "quote": "Navodi se najviše 5 riječi.",
       "ruleCount": 2,
       "profileIds": [
         "zvu-specijalisticki",
@@ -94023,11 +94072,11 @@
       "reasons": []
     },
     {
-      "sourceId": "zvu-pravilnik-zavrsni-2015",
+      "sourceId": "zvu-pravilnik-zavrsni-diplomski-2023",
       "checkId": "line-spacing",
-      "sourcePage": "Članak 4.",
+      "sourcePage": "Članak 4., PDF str. 2",
       "value": 1.5,
-      "quote": "Opseg završnoga rada ovisi o vrsti i složenosti teme koja se obrađuje, a u pravilu iznosi između 25 i 50 stranica osnovnog teksta rada na papiru A4 formata (bez naslovnice, sadržaja, popisa literature i priloga), proreda 1,5, veličine slova 12 i margina od 2,5 cm sa svih strana.",
+      "quote": "Opseg završnoga / diplomskog rada ovisi o vrsti i složenosti teme koja se obrađuje, a u pravilu iznosi između 25 i 50 stranica osnovnog teksta rada (od sažetka do zaključka) na papiru A4 formata (bez naslovnice, sadržaja, popisa literature i priloga), korištenjem standardnog fonta s hrvatskim dijakritičkim znakovima (Arial, Times New Roman ili Calibri) proreda 1,5, veličine slova 12 i margina od 2",
       "ruleCount": 2,
       "profileIds": [
         "zvu-specijalisticki",
@@ -94064,16 +94113,16 @@
       ]
     },
     {
-      "sourceId": "zvu-pravilnik-zavrsni-2015",
+      "sourceId": "zvu-pravilnik-zavrsni-diplomski-2023",
       "checkId": "margins",
-      "sourcePage": "Članak 4.",
+      "sourcePage": "Članak 4., PDF str. 2",
       "value": {
         "top": 2.5,
         "right": 2.5,
         "bottom": 2.5,
         "left": 2.5
       },
-      "quote": "Opseg završnoga rada ovisi o vrsti i složenosti teme koja se obrađuje, a u pravilu iznosi između 25 i 50 stranica osnovnog teksta rada na papiru A4 formata (bez naslovnice, sadržaja, popisa literature i priloga), proreda 1,5, veličine slova 12 i margina od 2,5 cm sa svih strana.",
+      "quote": "Opseg završnoga / diplomskog rada ovisi o vrsti i složenosti teme koja se obrađuje, a u pravilu iznosi između 25 i 50 stranica osnovnog teksta rada (od sažetka do zaključka) na papiru A4 formata (bez naslovnice, sadržaja, popisa literature i priloga), korištenjem standardnog fonta s hrvatskim dijakritičkim znakovima (Arial, Times New Roman ili Calibri) proreda 1,5, veličine slova 12 i margina od 2",
       "ruleCount": 2,
       "profileIds": [
         "zvu-specijalisticki",
@@ -94110,55 +94159,11 @@
       ]
     },
     {
-      "sourceId": "zvu-pravilnik-zavrsni-2015",
-      "checkId": "page-count",
-      "sourcePage": "Članak 4.",
-      "value": {
-        "min": 25,
-        "max": 50
-      },
-      "quote": "Opseg završnoga rada ovisi o vrsti i složenosti teme koja se obrađuje, a u pravilu iznosi između 25 i 50 stranica osnovnog teksta rada na papiru A4 formata (bez naslovnice, sadržaja, popisa literature i priloga), proreda 1,5, veličine slova 12 i margina od 2,5 cm sa svih strana.",
-      "ruleCount": 2,
-      "profileIds": [
-        "zvu-specijalisticki",
-        "zvu-zavrsni"
-      ],
-      "ruleIds": [
-        "zvu-specijalisticki--page-count",
-        "zvu-zavrsni--page-count"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "whole",
-      "modalityMarks": [
-        "recommendation",
-        "directive"
-      ],
-      "namedScopes": [
-        "title-page",
-        "bibliography",
-        "heading",
-        "body"
-      ],
-      "writtenModality": {
-        "count": 2,
-        "sources": [
-          "human"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak",
-        "vise modalnih biljega u istoj recenici: recommendation, directive",
-        "recenica imenuje vise dijelova rada: title-page, bibliography, heading, body"
-      ]
-    },
-    {
-      "sourceId": "zvu-pravilnik-zavrsni-2015",
+      "sourceId": "zvu-pravilnik-zavrsni-diplomski-2023",
       "checkId": "paper-size",
-      "sourcePage": "Članak 4.",
+      "sourcePage": "Članak 4., PDF str. 2",
       "value": "A4",
-      "quote": "Opseg završnoga rada ovisi o vrsti i složenosti teme koja se obrađuje, a u pravilu iznosi između 25 i 50 stranica osnovnog teksta rada na papiru A4 formata (bez naslovnice, sadržaja, popisa literature i priloga), proreda 1,5, veličine slova 12 i margina od 2,5 cm sa svih strana.",
+      "quote": "Opseg završnoga / diplomskog rada ovisi o vrsti i složenosti teme koja se obrađuje, a u pravilu iznosi između 25 i 50 stranica osnovnog teksta rada (od sažetka do zaključka) na papiru A4 formata (bez naslovnice, sadržaja, popisa literature i priloga), korištenjem standardnog fonta s hrvatskim dijakritičkim znakovima (Arial, Times New Roman ili Calibri) proreda 1,5, veličine slova 12 i margina od 2",
       "ruleCount": 2,
       "profileIds": [
         "zvu-specijalisticki",
@@ -94195,11 +94200,11 @@
       ]
     },
     {
-      "sourceId": "zvu-pravilnik-zavrsni-2015",
+      "sourceId": "zvu-pravilnik-zavrsni-diplomski-2023",
       "checkId": "reference-count",
-      "sourcePage": "Članak 12.",
+      "sourcePage": "Članak 12., PDF str. 5",
       "value": 15,
-      "quote": "minimalno 15 izvora literature",
+      "quote": "Središnji dio rada temelji se na analizi minimalno 15 izvora literature značajnih za dogovorenu temu rada.",
       "ruleCount": 2,
       "profileIds": [
         "zvu-specijalisticki",
@@ -94228,9 +94233,9 @@
       "reasons": []
     },
     {
-      "sourceId": "zvu-pravilnik-zavrsni-2015",
+      "sourceId": "zvu-pravilnik-zavrsni-diplomski-2023",
       "checkId": "required-sections",
-      "sourcePage": "Prilog 2, Struktura i sadržaj završnog rada",
+      "sourcePage": "Prilog 1, Struktura i sadržaj završnog rada, PDF str. 9",
       "value": [
         "Vanjska naslovna stranica",
         "Unutarnja naslovna stranica",
