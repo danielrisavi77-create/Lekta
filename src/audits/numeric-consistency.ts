@@ -17,6 +17,7 @@
  *  - recenicni splitter je lagana heuristika (kao i drugi lint moduli u repou), ne pravi NLP.
  */
 import { DOMAINS, NUMBER_UNIT_RE, detectDomain, genericFallbackKeywords, type DomainId, type DomainScore } from '../analysis/domains';
+import { broj } from '../scoring/broj.ts';
 
 export interface NumericConsistencyParagraph {
   index: number;
@@ -161,7 +162,7 @@ export function analyzeNumericConsistency(input: NumericConsistencyInput): Numer
     summary: {
       total: conflicts.length,
       text: conflicts.length
-        ? `${conflicts.length} kandidata za provjeru brojčane dosljednosti (domena: ${label})`
+        ? `${broj(conflicts.length, ['kandidat', 'kandidata', 'kandidata'])} za provjeru brojčane dosljednosti (domena: ${label})`
         : 'Nisu pronađeni kandidati za brojčanu nedosljednost',
     },
   };

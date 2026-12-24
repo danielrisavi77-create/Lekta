@@ -97,7 +97,7 @@ describe('stavke literature nisu rucno oblikovani naslovi (T26)', () => {
   it('rucno oblikovan naslov u tijelu i dalje se hvata, bez stavki literature u popisu', async () => {
     const check = await wordStyles([heading('Uvod'), body(TEXT), body('2. Metodologija istraživanja'), body(TEXT), heading('Literatura'), ...ENTRIES.map(body)]);
     expect([check.status, check.earned]).toEqual(['warn', 2]);
-    expect(check.detail).toBe('1 numeriranih kratkih odlomaka bez Heading stila');
+    expect(check.detail).toBe('1 numerirani kratki odlomak bez Heading stila');
     expect(check.issue.detail).toContain('2. Metodologija istraživanja');
     expect(check.issue.detail).not.toContain('Aston');
   });
@@ -109,7 +109,7 @@ describe('stavke literature nisu rucno oblikovani naslovi (T26)', () => {
     ['naslov s godinom iza zalutalog odlomka Literatura', [heading('Uvod'), body(TEXT), body('Literatura'), body('2. Razvoj novinarstva od 1990. do 2000. godine'), body(TEXT)], '2. Razvoj novinarstva od 1990. do 2000. godine'],
   ] as const)('%s ostaje kandidat', async (_name, paragraphs, expected) => {
     const check = await wordStyles([...paragraphs]);
-    expect([check.status, check.earned, check.detail]).toEqual(['warn', 2, '1 numeriranih kratkih odlomaka bez Heading stila']);
+    expect([check.status, check.earned, check.detail]).toEqual(['warn', 2, '1 numerirani kratki odlomak bez Heading stila']);
     expect(check.issue.detail).toContain(expected);
   });
 
@@ -120,6 +120,6 @@ describe('stavke literature nisu rucno oblikovani naslovi (T26)', () => {
     ['iza sljedeceg Heading naslova', [heading('Uvod'), body(TEXT), heading('Literatura'), body('0. Ranić, A. (2019). Mediji i javnost. Zagreb: Naklada.'), heading('Dodatak'), ...ENTRIES.map(body)]],
   ] as const)('granica, %s: numerirane stavke ostaju kandidati (zateceno ponasanje)', async (_name, paragraphs) => {
     const check = await wordStyles([...paragraphs]);
-    expect([check.status, check.earned, check.detail]).toEqual(['warn', 2, '3 numeriranih kratkih odlomaka bez Heading stila']);
+    expect([check.status, check.earned, check.detail]).toEqual(['warn', 2, '3 numerirana kratka odlomka bez Heading stila']);
   });
 });

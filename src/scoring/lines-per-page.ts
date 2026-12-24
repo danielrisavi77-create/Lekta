@@ -1,5 +1,6 @@
 import { makeCheck, unmeasurableCheck, type Check } from './checks.ts';
 import type { SectionMeasurement } from './evaluate/measurements.ts';
+import { broj } from './broj.ts';
 
 export interface LinesPerPageInput {
   size: unknown;
@@ -69,5 +70,5 @@ export function evaluateLinesPerPage(input: LinesPerPageInput, range: LinesPerPa
   const expected = range.min == null ? `do ${range.max}` : `${range.min}-${range.max}`;
   const passed = capacity <= range.max && (range.min == null || capacity >= range.min);
   return makeCheck('formatting', TITLE, 'informational', 0, 0,
-    `Kapacitet ${capacity} redaka po stranici ${passed ? 'odgovara' : 'ne odgovara'} rasponu iz pravilnika: ${expected}.`);
+    `Kapacitet ${broj(capacity, ['redak', 'retka', 'redaka'])} po stranici ${passed ? 'odgovara' : 'ne odgovara'} rasponu iz pravilnika: ${expected}.`);
 }

@@ -221,6 +221,7 @@ import { buildRepairPanelHandle, classifyRepairReport, renderTableFigureRescueCo
 import { citationBibliographySyncRepairableItem, citationEntryInsertionAllowed, tableFigureRescueRepairableItem } from '../src/ui/repair-items';
 import * as citationSyncModul from '../src/analysis/citation-bibliography-sync';
 import * as bibliographyStructureModul from '../src/analysis/bibliography-structure';
+import * as brojModul from '../src/scoring/broj';
 import * as authorYearModul from '../src/citations/author-year';
 import * as parseReferenceModul from '../src/citations/parse-reference';
 import * as helpersModul from '../src/utils/helpers';
@@ -1280,6 +1281,7 @@ const z36Literatura = (od?: string, u?: string) => z36Izvrsi('src/analysis/bibli
   '../citations/author-year.ts': authorYearModul,
   '../citations/parse-reference.ts': parseReferenceModul,
   '../utils/helpers.ts': helpersModul,
+  '../scoring/broj': brojModul,
 }, od, u).analyzeBibliographyStructure as typeof bibliographyStructureModul.analyzeBibliographyStructure;
 
 /** Z36 krug 4: oznake predlozaka (bibliography-structure), izdvajanje na ploci (repair-regression) i provjereni ishod. */
@@ -1287,6 +1289,7 @@ const z36Oznake = (od?: string, u?: string) => z36Izvrsi('src/analysis/bibliogra
   '../citations/author-year.ts': authorYearModul,
   '../citations/parse-reference.ts': parseReferenceModul,
   '../utils/helpers.ts': helpersModul,
+  '../scoring/broj': brojModul,
 }, od, u).unfilledTemplateLabels as typeof bibliographyStructureModul.unfilledTemplateLabels;
 const z36Ploca = (od?: string, u?: string) => z36Izvrsi('src/analysis/repair-regression.ts', {}, od, u).splitTemplateFillRegressions as typeof repairRegressionModul.splitTemplateFillRegressions;
 const z36Ishod = (od?: string, u?: string) => z36Izvrsi('src/repair/repair-outcome-verified.ts', {

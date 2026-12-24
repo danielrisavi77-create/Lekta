@@ -14,6 +14,7 @@
  * (^|ne-slovo), termin je grupa 2, prateca granica je lookahead (ne trosi znak, pa susjedni
  * termini rade). \b se namjerno izbjegava jer je ASCII i pada pred hrvatskom dijakritikom.
  */
+import { broj } from '../scoring/broj.ts';
 
 export interface RegisterFinding {
   paragraphIndex: number;
@@ -79,7 +80,7 @@ function checkLongSentences(p: string, pi: number, out: RegisterFinding[]): void
         paragraphIndex: pi,
         kind: KIND_DUGA_RECENICA,
         excerpt: s.length > EXCERPT_MAX ? s.slice(0, EXCERPT_MAX).trimEnd() : s,
-        suggestion: `recenica ima ${wc} rijeci; razmisli o dijeljenju na krace radi jasnoce`,
+        suggestion: `rečenica ima ${broj(wc, ['riječ', 'riječi', 'riječi'])}; razmisli o dijeljenju na kraće radi jasnoće`,
       });
     }
   }
@@ -144,7 +145,7 @@ function checkFirstPerson(paragraphs: string[], out: RegisterFinding[]): void {
       kind: KIND_PRVO_LICE,
       excerpt: firstExcerpt,
       count,
-      suggestion: `prvo lice jednine (${count} ${count === 1 ? 'mjesto' : 'mjesta'}); mnoge upute traze bezlicni ili trece lice, provjeri uputu kolegija`,
+      suggestion: `prvo lice jednine (${broj(count, ['mjesto', 'mjesta', 'mjesta'])}); mnoge upute traže bezlični oblik ili treće lice, provjeri uputu kolegija`,
     });
   }
 }
