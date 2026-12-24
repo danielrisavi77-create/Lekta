@@ -44,7 +44,8 @@ Povrat Passa sa statusom `failed` ili `canceled` drzi `billing_unreconciled` dok
 
 3. Mora vratiti jedan redak. Greska `Refund lease or identity changed` znaci da Katedrin posao upravo drzi zapis (ponovi
    za 5 minuta) ili da je oznaka vec jednom zamijenjena. Nula redaka znaci da status vise nije `failed` ni `canceled`.
-4. Katedrin posao za povrate zatim sam procita ishod novog povrata. Kad je `succeeded`, ponovi brisanje racuna.
+4. Katedrina ruta `/api/internal/refund-reconciliation` procita ishod novog povrata i upise `succeeded`, pa se brisanje
+   racuna moze ponoviti. Njezin raspored nije u Katedrinu repozitoriju (2026-12-24): provjeri da je zakazana ili je pozovi.
 
 Ne upisuj `succeeded` bez potvrde iz Stripea: to je dokaz da je novac vracen, i vise se ne mijenja.
 
