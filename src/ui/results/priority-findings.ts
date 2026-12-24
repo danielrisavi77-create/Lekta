@@ -1,4 +1,4 @@
-import type { FindingScope } from '../finding-view-model';
+import { anchorLabel, type FindingScope } from '../finding-view-model';
 import type { VisualFindingModel } from './visual-result-model';
 import { escapeHtml } from '../../utils/helpers';
 import { razinaNalaza } from './finding-level';
@@ -7,7 +7,7 @@ function categoryLabel(category: string): string {
   return ({ formatting: 'Oblikovanje', structure: 'Struktura', citations: 'Citiranje', elements: 'Elementi', submission: 'Predaja', scope: 'Opseg' } as Record<string, string>)[category] ?? 'Provjera';
 }
 function scopeLabel(scope: FindingScope): string {
-  if (scope.kind === 'anchor') return scope.footnoteId != null ? 'Bilje\u0161ka ' + scope.footnoteId : 'Odlomak ' + scope.paragraphIndex;
+  if (scope.kind === 'anchor') return anchorLabel(scope).replace(/^./, (z) => z.toUpperCase()) + (scope.outside ? ', izvan prikaza dokumenta' : '');
   if (scope.kind === 'document') return 'Cijeli dokument';
   // `region` je izmedju sidra i neznanja: znamo PODRUCJE, ne odlomak. Veliko pocetno slovo jer je
   // ovo oznaka u kartici, a ne recenica.
@@ -34,7 +34,7 @@ function findingAction(finding: VisualFindingModel, repairAvailable: boolean): {
 }
 /** Redak "Gdje:" iz opsega nalaza (sidro je gumb prema pregledu). Dijeli ga i stol Z34. */
 export function locationHtml(finding: VisualFindingModel): string {
-  if (finding.scope.kind === 'anchor') return '<button type="button" class="cockpit-finding__location" data-finding-jump>Gdje: ' + escapeHtml(scopeLabel(finding.scope)) + ' <span aria-hidden="true">&#8594;</span></button>';
+  if (finding.scope.kind === 'anchor' && !finding.scope.outside) return '<button type="button" class="cockpit-finding__location" data-finding-jump>Gdje: ' + escapeHtml(scopeLabel(finding.scope)) + ' <span aria-hidden="true">&#8594;</span></button>';
   return '<p class="cockpit-finding__location">Gdje: ' + escapeHtml(scopeLabel(finding.scope)) + '</p>';
 }
 /** Odluka nad nalazom (rucna potvrda, zanemarivanje uz razlog, povratak). Dijeli je i stol Z34. */

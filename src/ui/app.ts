@@ -50,7 +50,7 @@ import { findUpcomingDeadline } from '../submission/deadline-registry';
 import { renderDeadlineFields } from './deadline-calendar-view';
 import type { RepairPanelHandle } from './repair-panel';
 import { trackProfileUpdate } from './profile-update-signal';
-import { trapModal, releaseModal } from './modal-utils';
+import { trapModal, releaseModal,pokaziMjesto} from './modal-utils';
 import { openProfileSheet, closeProfileSheet, wireProfileTrigger, focusMissingProfileField } from './profile-sheet';
 import { facultyMissing, fillUnitSelect, missingProfileField, placeholderOption, showUnknownFaculty, showDetectedContext } from './faculty-choice';
 import * as origin from './profile-origin';
@@ -152,31 +152,34 @@ export type AnalyzerDocumentAdmission =
 export function trackWorkspaceEvent(event: string,data: Record<string,unknown>={}){void trackEvent(event,data)}
 export function loadAnalyzerDocument(file: File): Promise<AnalyzerDocumentAdmission> {
   return new Promise((resolve) => {
-    let done = false;
+    let done = false, uvezena: File | undefined;
     const settle = (result: AnalyzerDocumentAdmission): void => {
       if (done) return;
       done = true; off(); resolve(result);
     };
     const off = subscribeAnalyzerDocumentSettled((event) => {
       // Ishod DRUGE datoteke nije nas: korisnik je mozda odabrao svoju dok je obnova tekla.
-      if (event.file !== file) return;
+      if (event.file !== file && event.file !== uvezena) return;
       settle(event.kind === 'accepted' ? { kind: 'accepted', verdict: event.verdict }
         : event.kind === 'rejected' ? { kind: 'rejected', message: event.message }
         : { kind: 'superseded' });
     });
-    setFile(file,true);
-    // SIGURNOSNA MREZA. `setFile` sinkrono odbijanje sada EMITIRA, pa ga hvata pretplata iznad
-    // i ova grana ne opali. Ostaje jer bi svaki novi sinkroni izlaz bez dogadjaja inace ostavio
-    // obecanje da visi zauvijek, a to se ne prijavljuje kao greska nego kao vjecna "obnova".
-    if (selectedDocx !== file) {
-      settle({ kind: 'rejected', message: String($('#dropError')?.textContent || 'Dokument nije prihvacen.') });
-    }
+    // SIGURNOSNA MREZA: izlaz iz `setFile` bez dogadjaja inace ostavlja obecanje da visi.
+    const mreza = (f?: File) => {
+      uvezena = f;
+      if (!f) settle({ kind: 'superseded' });
+      else if (selectedDocx !== f) settle({ kind: 'rejected', message: String($('#dropError')?.textContent || 'Dokument nije prihvacen.') });
+    };
+    const uvoz = setFile(file,true);
+    if (uvoz) void uvoz.then(mreza); else mreza(file);
   });
 }
 
 import { emitAnalyzerDocumentSettled, subscribeAnalyzerDocumentSettled, emitAnalyzerResultReady, emitRepairPanelReady } from './analyzer-document-events';
 import { coarsePointer, deviceMemoryGb, effectiveUploadCap, isLikelyMobile, motionReduced, withViewTransition } from './environment-signals';
 import { privacyPrijelazHtml } from './privacy-state';
+import { uploadKind } from '../import/upload-format';
+import { uvezi } from './upload-import';
 import type { ServerDeliveryVerdict } from './server-repair-delivery';
 import { enterRepairPhase, leaveRepairPhase, wireRepairPhase } from './repair-phase';
 import { repairRateLimitMessage } from '../report/repair-rate-limit-message';
@@ -415,7 +418,7 @@ let _engagedTracked=false;
 // Ostaje SAMO dovodjenje fokusa na zonu, za sidro `#analyzer` i za otvaranje iz povijesti.
 function revealAnalyzerForm(_pick?: any){if(!_engagedTracked){_engagedTracked=true;void trackEvent('analyzer_engaged',{})}try{$('#dropzone')?.focus({preventScroll:true})}catch(e: any){}}
 // Meki povratak iz rezultata: dokument OSTAJE u memoriji (selectedDocx), samo se vracamo na korak.
-// Spekulativna analiza odmah krece u pozadini pa je ponovni Analiziraj bez promjena prakticki instantan.
+// Spekulativna analiza odmah krece u pozadini pa ponovni Analiziraj ne ceka.
 // Rucno prebacivanje prikaza je uklonjeno: `setWizardStep` sada ide kroz `renderView`, koji
 // sam gasi `#resultView` i pali `#wizardView`. Dva `classList` poziva ovdje bila su tocno ona
 // disciplina pozivatelja koju `wizard-view.ts` u svom uvodu navodi kao razlog svog postojanja.
@@ -425,10 +428,12 @@ export const workspaceViews={
  available:(level: number)=>!level||!!currentResult&&(!!currentResult.demo||resultFile===selectedDocx),
  show(level: number){const doc=runtimeDocument();if(!level){renderView(selectedDocx?'profil':'dokument',doc);return}if(stanjeSada()==='popravak'){leaveRepairPhase(doc);return}renderView('rezultat',doc);if(level===2)enterRepairPhase(null,doc)},
 };
-function setFile(file: any,programmatic=false){
+function setFile(file: any,programmatic=false): Promise<File|undefined>|void{
   if(file!==selectedDocx)findingStates.clear();
   const err=$('#dropError'),clearErr=()=>{if(err){err.textContent='';err.classList.add('hidden')}$('#dropzone').classList.remove('has-error')};
- const _cap=effectiveUploadCap();if(file&&(!file.name.toLowerCase().endsWith('.docx')||file.size>_cap)){const tooBig=file.size>_cap,isDoc=/\.doc$/i.test(file.name),isMacroExt=/\.(docm|dotm)$/i.test(file.name),msg=tooBig?`Dokument je veći od ${Math.round(_cap/1024/1024)} MB${isLikelyMobile()?' (na mobitelu je granica niža radi memorije; za velike dokumente otvori na računalu)':''}.`:isMacroExt?'Dokumenti s makronaredbama (.docm i .dotm) nisu podržani. U Wordu spremi rad kao .docx bez makronaredbi.':isDoc?'Stariji .doc format nije podržan. U Wordu odaberi Datoteka pa Spremi kao i odaberi .docx.':'Odaberi Word dokument u .docx formatu.';$('#fileInput').value='';if(err){err.textContent=msg;err.classList.remove('hidden')}$('#dropzone').classList.add('has-error');toast(msg);emitAnalyzerDocumentSettled({kind:'rejected',file,message:String(msg||'')});return}
+ const _cap=effectiveUploadCap(),odbij=(msg: string)=>{$('#fileInput').value='';if(err){err.textContent=msg;err.classList.remove('hidden')}$('#dropzone').classList.add('has-error');toast(msg);emitAnalyzerDocumentSettled({kind:'rejected',file,message:msg})};
+ if(file&&file.size>_cap)return odbij(`Dokument je veći od ${Math.round(_cap/1024/1024)} MB${isLikelyMobile()?' (na mobitelu je granica niža radi memorije; za velike dokumente otvori na računalu)':''}.`);
+ if(file&&uploadKind(file.name)!=='docx'){const token=++_intakeToken;clearErr();return uvezi(file).then((f)=>{if(token!==_intakeToken)return;setFile(f,programmatic);return f},(e)=>{if(token===_intakeToken)odbij(e.message);return undefined})}
  if(file!==selectedDocx)citations.fileChanged(file,programmatic);
  clearErr();skrijNapomenu();$('#detectBadge')?.replaceChildren();profileConflict='';readingProfile=!!file;_detectToken++;
  selectedDocx=file||null;$('#dropEmpty').classList.toggle('hidden',!!file);$('#selectedFile').classList.toggle('hidden',!file);$('#dropzone').classList.toggle('has-file',!!file);$('#analyzeBtn').disabled=true;setWizardStep(file?2:1,!!file);
@@ -460,8 +465,7 @@ async function admitFile(file: any){
  // Prihvaceno: verdikt je poznat i dokument je jos aktualan. Tek sada smije nastati sesija.
  emitAnalyzerDocumentSettled({kind:'accepted',file,verdict:v});
  // Spekulativna analiza svjesno krece i za SUMNJIV dokument (gate blokira samo klik na
- // Analiziraj do potvrde); kod potvrde se spekulativni rezultat normalno posvaja pa je
- // potvrda prakticki besplatna.
+ // Analiziraj do potvrde); potvrda zatim samo posvaja spekulativni rezultat.
  trackProfileUpdate(applyDetectedContext(file).finally(()=>{if(selectedDocx===file&&token===_intakeToken){readingProfile=false;$('#analyzeBtn').disabled=false;updateProfile();startSpeculativeAnalysis()}}));
 }
 // Feature 4: auto-detekcija fakulteta/studija/razine s uploada. Cisto citanje parsera (bez izmjene
@@ -519,7 +523,7 @@ function updateSubmissionContextFields(){renderDeadlineFields(runtimeDocument(),
 function auxState(el: any,state: any,label: any){if(!el)return;el.className=`file-state ${state||''}`;el.textContent=label}
 function updatePackageUi(){
  const phase=currentSubmissionPhase(),unit=$('#unitSelect')?.value,showMeta=unit==='pravo'&&['after','full'].includes(phase),showAv=isFpzgAvProfile();$('#metadataFileCard')?.classList.toggle('hidden',!showMeta);$('#avFileCard')?.classList.toggle('hidden',!showAv);updateSubmissionContextFields();
- if($('#wordUploadTitle'))$('#wordUploadTitle').textContent=showAv?'Učitaj prateći tekst u Wordu':'Učitaj rad u Wordu';if($('#wordUploadDescription')){const _capMb=Math.round(effectiveUploadCap()/1024/1024);$('#wordUploadDescription').textContent=showAv?`Prateći tekst · najviše ${_capMb} MB`:`Word (.docx), do ${_capMb} MB`}
+ if($('#wordUploadTitle'))$('#wordUploadTitle').textContent=showAv?'Učitaj prateći tekst u Wordu':'Učitaj rad';if($('#wordUploadDescription')){const _capMb=Math.round(effectiveUploadCap()/1024/1024);$('#wordUploadDescription').textContent=showAv?`Prateći tekst · najviše ${_capMb} MB`:`Word, LibreOffice ili PDF, do ${_capMb} MB`}
  if(selectedPdf){$('#pdfMeta').textContent=`${selectedPdf.name} · ${(selectedPdf.size/1024/1024).toFixed(2)} MB · lokalno`;auxState($('#pdfState'),'ready','odabran');$('#removePdf').classList.remove('hidden')}else{$('#pdfMeta').textContent=phase==='document'?'PDF nije potreban za radnu provjeru.':showAv?'Dodaj konačni PDF pratećeg teksta ako se predaje uz audiovizualni rad.':'Dodaj konačni PDF za predajni preflight.';auxState($('#pdfState'),phase==='document'?'':'warn','nije odabran');$('#removePdf').classList.add('hidden')}
  if(selectedMetadataDocx){$('#metadataMeta').textContent=`${selectedMetadataDocx.name} · ${(selectedMetadataDocx.size/1024/1024).toFixed(2)} MB · lokalno`;auxState($('#metadataState'),'ready','odabran');$('#removeMetadata').classList.remove('hidden')}else{$('#metadataMeta').textContent=showMeta?'Pravni fakultet nakon obrane: zaseban Word s dvojezičnim sažetkom i ključnim riječima.':'Za profile i faze koji ga zahtijevaju.';auxState($('#metadataState'),showMeta?'warn':'','nije odabran');$('#removeMetadata').classList.add('hidden')}
  if(selectedAvFile){$('#avMeta').textContent=`${selectedAvFile.name} · ${(selectedAvFile.size/1024/1024).toFixed(2)} MB · samo lokalno evidentirano`;auxState($('#avState'),'ready','evidentirano');$('#removeAv').classList.remove('hidden')}else{$('#avMeta').textContent='Za audiovizualni završni rad Novinarstva. Datoteka se samo lokalno evidentira.';auxState($('#avState'),showAv?'warn':'','nije odabran');$('#removeAv').classList.add('hidden')}
@@ -1126,13 +1130,13 @@ function renderResultsCockpitForResult(r: any){
   const _deskFlags=r?.preview?.paragraphs?.length?RP.collectAllPreviewFlags(r,jezik.existenceVerdictsFor(r)):[];
   // `renderFacsimile` se ucitava LIJENO i tek kad je pano stvarno vidljiv (ljuska to provjerava),
   // pa uzak ekran ne placa crtanje A4 listova koje nitko nece vidjeti.
-  // `topFindings` VEC izbacuje zanemarene i sortira po prioritetu; drugo filtriranje ovdje bilo bi
-  // drugo mjesto koje odrzava isto pravilo.
+  // `topFindings` VEC izbacuje zanemarene i sortira po prioritetu; ne filtriraj ih ponovno.
   const _deskItems=RP.deskItems(topFindings(model.findings.document,model.findings.document.length),_deskFlags);
   const _desk=_deskItems.length?{items:_deskItems,planItems:offer.items,live:{preview:r.preview,storedPages:r?.stats?.storedPages,checks:r?.checks,analysisKey:RP.resultAnalysisKey(r),bezNaplate:!paidOffersLive()},mountDocument:async(host: HTMLElement,signal: AbortSignal)=>(await import('./results/desk-document')).mountFacsimileInto(host,r.preview,_deskFlags,signal)}:undefined;
   RP.renderResultsCockpit(mount,model,{
     desk:_desk,
     repairAvailable:!r?.demo,
+    uvoz:RP.uvozBezPopravka(r),
     documentDna:_dna,
     repairOutlook:_outlook,
     advancedOpen,
@@ -1148,7 +1152,7 @@ function renderResultsCockpitForResult(r: any){
 function renderPhaseTwoResultViews(r: any){
   const all=findingsFor(r),documentFindings=all.filter(f=>f.kind==='document'),limitations=all.filter(f=>f.kind==='limitation');
   const manualOrder=$('#orderFromResult');if(manualOrder){manualOrder.textContent='Ručna obrada uz privolu';manualOrder.title='Dokument se za ručnu obradu prilaže tek nakon tvoje izričite privole.'}
-  const open=documentFindings.filter(f=>f.status!=='ignored'),top=topFindings(open,3),first=top[0],anchored=documentFindings.find(f=>f.scope.kind==='anchor');
+  const open=documentFindings.filter(f=>f.status!=='ignored'),top=topFindings(open,3),first=top[0],anchored=documentFindings.find(f=>f.scope.kind==='anchor'&&!f.scope.outside);
   const blockers=open.filter(f=>f.severity==='error').length,warnings=open.filter(f=>f.severity==='warning').length,manual=open.filter(f=>f.severity==='info').length;
   const resultReadiness=$('#resultReadiness');
   if(resultReadiness){
@@ -1338,8 +1342,7 @@ async function openPreviewAt(paragraphIndex: number,footnoteId?: number){
   const doc=$('#previewDoc');if(!doc||!ctx||_previewCtx!==ctx)return;
   const sel=footnoteId!=null?`[data-fn-id="${footnoteId}"]`:`[data-p-index="${paragraphIndex}"]`;
   ctx.anchorSelector=sel;
-  const t=doc.querySelector(sel);
-  if(t){void trackEvent('finding_jump',{source:'report'});(t as any).scrollIntoView({block:'center',behavior:'smooth'});t.classList.add('lekta-flag--active');setTimeout(()=>t.classList.remove('lekta-flag--active'),1600)}
+  if(pokaziMjesto(doc,sel))void trackEvent('finding_jump',{source:'report'});
 }
 const _celebrated=new WeakSet();
 function celebrateReady(r: any){
@@ -1684,7 +1687,7 @@ async function renderRepairSection(r: any){
   // se prvi put zove SINKRONO odmah nakon poziva ove funkcije (renderResult), dok je mount jos prazan
   // -> #repairEntry ostajao trajno skriven i kad panel ispod stvarno ima sadrzaj. try/finally hvata
   // SVAKI izlaz iz ove funkcije (i rane return-ove kad nema stavki, gdje ponovni izracun ostaje no-op).
-  if(r===currentResult&&!r?.demo&&!mount.childElementCount)RP.renderRepairEmpty(mount,RP.razlogBezPopravka(r),()=>{backToWizardFromResult(2);openProfileSheet()});
+  if(r===currentResult&&!r?.demo&&!mount.childElementCount)RP.renderRepairEmpty(mount,RP.razlogBezPopravka(r),()=>{backToWizardFromResult(2);openProfileSheet()},analyzedProfile);
   if(r===currentResult){renderRepairCta(r);renderResultsCockpitForResult(r);}
  }
 }

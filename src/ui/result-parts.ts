@@ -50,7 +50,7 @@ import { buildCorpusConsentRow } from './corpus-consent-row';
 import { deskItems } from './results/desk-model';
 import { repairDoneHtml, repairDoneModel } from './results/repair-done';
 import { SERVER_DELIVERY_PENDING_HTML, labelLookup, renderServerRepairDelivery, serverNoChangeSummaryHtml, serverRepairReportHtml } from './server-repair-delivery';
-import { imaPonuduPopravka, razlogBezPopravka, renderRepairEmpty } from './repair-empty';
+import { imaPonuduPopravka, razlogBezPopravka, renderRepairEmpty, uvozBezPopravka } from './repair-empty';
 import { mountMentorTasks } from './results/mentor-tasks';
 // Stilovi istog dijela; u pocetnom paketu blokirali su prvo crtanje stranice.
 import './repair-panel.css';
@@ -96,7 +96,7 @@ export const resultParts = {
   deskItems,
   repairDoneHtml, repairDoneModel,
   SERVER_DELIVERY_PENDING_HTML, labelLookup, renderServerRepairDelivery, serverNoChangeSummaryHtml, serverRepairReportHtml,
-  imaPonuduPopravka, razlogBezPopravka, renderRepairEmpty,
+  imaPonuduPopravka, razlogBezPopravka, renderRepairEmpty, uvozBezPopravka,
   repairReferencesFrom,
   holdSentRepair, holdUnlockedReport, sentRepairFor, settleSentRepair, showSentRepair, takeUnlockedReport,
 };

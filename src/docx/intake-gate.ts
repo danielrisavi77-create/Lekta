@@ -163,7 +163,7 @@ export async function inspectDocxIntake(file: File): Promise<IntakeVerdict> {
         kind: 'ok',
         quickStats,
         suspicious: true,
-        suspicionReason: `Word za ovaj dokument bilježi samo ${quickStats.words} riječi`,
+        suspicionReason: `dokument bilježi samo ${quickStats.words} riječi`,
         capability,
       };
     }

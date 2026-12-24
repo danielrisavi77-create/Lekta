@@ -14,7 +14,9 @@ export type FindingStatus = 'open' | 'confirmed' | 'ignored';
 export type FindingKind = 'document' | 'limitation';
 
 export type FindingScope =
-  | { kind: 'anchor'; paragraphIndex: number; footnoteId?: number }
+  /** `others`: koliko jos odlomaka u pregledu nosi isti nalaz (izostaje kad je samo jedan).
+   * `outside`: mjesto se zna, ali ga pregled ne crta (skraceni pregled), pa nema skoka. */
+  | { kind: 'anchor'; paragraphIndex: number; footnoteId?: number; others?: number; outside?: true }
   /** Znamo PODRUCJE (naslovnica, sadrzaj, literatura) ali ne odlomak: izmedju sidra i neznanja. */
   | { kind: 'region'; label: string }
   | { kind: 'document' }
@@ -83,6 +85,8 @@ function findingKind(issue: Issue): FindingKind {
 export interface FindingResultInput {
   issues?: Issue[];
   checks?: Check[];
+  /** Ono sto pregled stvarno crta; bez mjesta u njemu nema kontrole za skok. */
+  preview?: { paragraphs?: Array<{ index?: unknown; text?: unknown }>; footnotes?: Array<{ id?: unknown }> };
   profileStatus?: string | null;
   details?: {
     ruleAuthority?: string | null;
@@ -126,6 +130,32 @@ function matchingTriage(issue: Issue, check: Check | undefined, triage: TriageMo
   return triage?.findings?.find((finding) =>
     finding.category === issue.category && (finding.title === check?.title || finding.title === issue.title),
   );
+}
+
+/** Brojevi odlomaka i biljezaka u pregledu; `null` kad rezultat pregled ne nosi, pa se ne filtrira. */
+type Shown = { paragraphs: ReadonlySet<unknown>; footnotes: ReadonlySet<unknown> } | null;
+
+/** Sidro koje pregled nema ostaje sidro (polozaj u radu), ali ne nudi skok. */
+function inPreview(scope: FindingScope, shown: Shown): FindingScope {
+  if (!shown || scope.kind !== 'anchor') return scope;
+  const { footnoteId, paragraphIndex } = scope;
+  if (footnoteId != null ? shown.footnotes.has(footnoteId) : shown.paragraphs.has(paragraphIndex)) return scope;
+  return { ...scope, outside: true };
+}
+
+/**
+ * Mjesto iz `issue.paragraphs` (DAN-1653): prvi odlomak koji pregled ima, uz broj ostalih.
+ * Nalaz koji imenuje biljesku ostaje na biljesci, ondje je kvar; iznimka je polozaj OZNAKE
+ * fusnote, koji je kvar u tekstu odlomka.
+ */
+function listedScope(issue: Issue, checkId: string | null | undefined, shown: Shown): FindingScope | undefined {
+  const listed = collectIssueAnchors([{ ...issue, detail: '' }]).map((f) => f.paragraphIndex);
+  if (!issue.paragraphs?.length || !listed.length) return undefined;
+  const footnote = checkId === 'footnote.marker' ? undefined : collectFootnoteAnchors([issue])[0];
+  if (footnote) return inPreview({ kind: 'anchor', paragraphIndex: 0, footnoteId: footnote.footnoteId }, shown);
+  const there = shown ? listed.filter((p) => shown.paragraphs.has(p)) : listed;
+  if (!there.length) return inPreview({ kind: 'anchor', paragraphIndex: listed[0] }, shown);
+  return { kind: 'anchor', paragraphIndex: there[0], ...(there.length > 1 ? { others: there.length - 1 } : {}) };
 }
 
 function scopeFor(issue: Issue, triage: TriageFinding | undefined, checkId?: string | null): FindingScope {
@@ -197,6 +227,12 @@ export function buildFindingViewModels(
     program: result.selection?.program,
   };
 
+  const preview = result.preview?.paragraphs ? result.preview : null;
+  const shown: Shown = preview && {
+    paragraphs: new Set(preview.paragraphs!.map((p) => p.index)),
+    footnotes: new Set((preview.footnotes ?? []).map((f) => f.id)),
+  };
+
   return issues.map((issue, originalIndex) => {
     const check = matchingCheck(issue, checks);
     const triage = matchingTriage(issue, check, result.details?.triage);
@@ -223,7 +259,7 @@ export function buildFindingViewModels(
       explanation: issue.detail,
       ...(check?.detail ? { measured: check.detail } : {}),
       ...(source ? { source } : {}),
-      scope: scopeFor(issue, triage, check?.id),
+      scope: listedScope(issue, check?.id, shown) ?? inPreview(scopeFor(issue, triage, check?.id), shown),
       fixability,
       autoRepairable: !manual && (tocOffered || !!triage?.fixId),
       matchKeys: [...new Set([issue.title, check?.coverOnly ? undefined : check?.title].filter((v): v is string => !!v))],
@@ -251,9 +287,16 @@ function esc(value: unknown): string {
   return String(value ?? '').replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char] as string);
 }
 
+/** "odlomak 7", "odlomak 7 (i još 2)" ili "bilješka 3"; dijele ga kartice nalaza. */
+export function anchorLabel(scope: Extract<FindingScope, { kind: 'anchor' }>): string {
+  if (scope.footnoteId != null) return `bilješka ${scope.footnoteId}`;
+  return `odlomak ${scope.paragraphIndex}${scope.others ? ` (i još ${scope.others})` : ''}`;
+}
+
 function scopeHtml(scope: FindingScope): string {
   if (scope.kind === 'anchor') {
-    const label = scope.footnoteId != null ? `bilješka ${scope.footnoteId}` : `odlomak ${scope.paragraphIndex}`;
+    const label = anchorLabel(scope);
+    if (scope.outside) return `<span class="finding-scope">${esc(label)}, izvan prikaza dokumenta</span>`;
     return `<button class="finding-scope finding-scope--jump" type="button" data-finding-jump>${esc(label)} <span aria-hidden="true">→</span></button>`;
   }
   if (scope.kind === 'region') {

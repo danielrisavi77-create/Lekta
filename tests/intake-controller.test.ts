@@ -113,14 +113,31 @@ describe('intake controller', () => {
     expect(deps.persistentStore.put).toHaveBeenCalledOnce();
   });
 
+  it('odt i pdf prvo prolaze lokalnu pretvorbu, a dalje ide dobiveni docx', async () => {
+    const converted = makeFile('rad.docx');
+    const deps = { ...dependencies(), prepareFile: vi.fn(async () => converted) };
+    const controller = mountIntakeController(document, deps);
+    await controller.selectFile(makeFile('rad.odt'));
+    expect(deps.inspectFile).toHaveBeenCalledWith(converted);
+    expect(deps.navigate).toHaveBeenCalledOnce();
+  });
+
+  it('greska pretvorbe prikazuje svoju poruku i zaustavlja prijem', async () => {
+    const deps = { ...dependencies(), prepareFile: vi.fn(async () => { throw new Error('PDF je zaštićen lozinkom.'); }) };
+    const controller = mountIntakeController(document, deps);
+    await controller.selectFile(makeFile('rad.pdf'));
+    expect(document.querySelector('#intakeError')?.textContent).toBe('PDF je zaštićen lozinkom.');
+    expect(deps.inspectFile).not.toHaveBeenCalled();
+  });
+
   it('odbija krivu ekstenziju i preveliku datoteku prije intake inspekcije', async () => {
     const deps = dependencies();
     const controller = mountIntakeController(document, deps);
 
     await controller.selectFile(makeFile('rad.pdf'));
-    expect(document.querySelector('#intakeError')?.textContent).toMatch(/^PDF .*spremi ga kao \.docx/);
+    expect(document.querySelector('#intakeError')?.textContent).toContain('Word (.docx)');
     await controller.selectFile(makeFile('rad.doc'));
-    expect(document.querySelector('#intakeError')?.textContent).toMatch(/^Treba nam Word.*spremi ga kao \.docx/);
+    expect(document.querySelector('#intakeError')?.textContent).toMatch(/\.doc .*Spremi kao/);
 
     await controller.selectFile(makeFile('prevelik.docx', 129));
     expect(document.querySelector('#intakeError')?.textContent).toMatch(/velik|MB/i);

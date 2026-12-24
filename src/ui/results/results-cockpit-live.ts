@@ -103,7 +103,7 @@ export function upgradeResultCockpit(args: UpgradeResultCockpitArgs): void {
         items: desk.items,
         planItems: desk.planItems ?? [],
         zanemareni: zanemareniZahvati(desk.planItems ?? [], model.findings.document),
-        repairAvailable: options.repairAvailable,
+        repairAvailable: options.repairAvailable && !options.uvoz,
         authoritative: model.readiness.authoritative,
         score: model.score.kind === 'scored' ? model.score.value : null,
         ceiling: args.ceiling,
