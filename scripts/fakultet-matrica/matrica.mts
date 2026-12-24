@@ -38,7 +38,7 @@ const root = join(process.cwd(), '.artifacts', 'fakultet-matrica');
 const out = join(root, unitId);
 mkdirSync(out, { recursive: true });
 
-const OBLICI = ['uskladen', 'direktno', 'stil', 'tezak'];
+const OBLICI = ['uskladen', 'direktno', 'stil', 'tezak', 'hrvatski'];
 /** Zavrsna vrsta rada prema razini studija; seminar postoji na svakom studiju. */
 const vrste = (program: string): string[] => ['seminar', ...(/^Opći/.test(program) ? []
   : /prijediplomski|preddiplomski/i.test(program) && !/integrirani/i.test(program) ? ['final']
@@ -47,6 +47,14 @@ const vidljivi = (xml: string) => [...xml.matchAll(/<w:t(?:\s[^>]*)?>([\s\S]*?)<
 /** Uputa novog polja sadrzaja jedini je dopusteni dodani tekst u zadanom popravku. */
 const uputaToc = vidljivi(buildTocFieldXml());
 const tekst = async (bytes: Uint8Array) => vidljivi(new TextDecoder().decode((await readZip(bytes)).find((e) => e.name === 'word/document.xml')!.data));
+
+/** Stilovi odlomaka koje rad poziva, a nema ih: Word takav naslov prikaze kao obican tekst. */
+const nepostojeciStilovi = async (bytes: Uint8Array): Promise<string[]> => {
+  const zip = await readZip(bytes);
+  const dio = (ime: string) => new TextDecoder().decode(zip.find((e) => e.name === ime)?.data);
+  const ima = new Set([...dio('word/styles.xml').matchAll(/w:styleId="([^"]+)"/g)].map((m) => m[1]));
+  return [...new Set([...dio('word/document.xml').matchAll(/<w:pStyle\b[^>]*w:val="([^"]+)"/g)].map((m) => m[1]))].filter((id) => !ima.has(id));
+};
 
 const unit = (ZAGREB_CATALOG as any[]).flatMap((g) => g.units).find((u) => u.id === unitId);
 if (!unit) throw new Error(`Nepoznata ustanova: ${unitId}`);
@@ -79,6 +87,8 @@ for (const program of S.visibleProgramsForUnit(registry, unit)) for (const workT
           const poslije = await analiza(popravak.docxBytes);
           const drugi = await applyFixers(popravak.docxBytes, zahtjevi);
           const [a, b] = [await tekst(bytes), await tekst(popravak.docxBytes)];
+          const stilovaPrije = await nepostojeciStilovi(bytes);
+          for (const id of await nepostojeciStilovi(popravak.docxBytes)) if (!stilovaPrije.includes(id)) row.kvarovi.push(`nepostojeci stil ${id}`);
           if (popravak.integrityFailure) row.kvarovi.push('neispravan paket');
           for (const r of detectPassRegressions(prije.checks, poslije.checks)) row.kvarovi.push(`regresija: ${r.title}`);
           if (opseg === 'zadano' && a !== b.replace(uputaToc, '')) row.kvarovi.push('promijenjen autorski tekst');

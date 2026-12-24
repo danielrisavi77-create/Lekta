@@ -2751,8 +2751,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
           "before": "Poravnanje: lijevo",
         },
         {
-          "after": "Primijenjeno 2 potvrđenih operacija nad Word sekcijama",
-          "before": "2 operacija nad sekcijama nije primijenjeno",
+          "after": "Primijenjeno 1 potvrđenih operacija nad Word sekcijama",
+          "before": "1 operacija nad sekcijama nije primijenjeno",
         },
         {
           "after": "bibliografija usklađena prema potvrđenom planu; oznaka a/b nije dodana uz 4 zapisa (citat u tekstu, jedan zapis iste godine ili složen zapis)",
@@ -2798,7 +2798,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
               "top": "1417",
             },
             "pgNumType": {
-              "fmt": "lowerRoman",
+              "fmt": "decimal",
               "start": "1",
             },
             "pgSz": {
@@ -3934,8 +3934,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "applied": true,
       "changelog": [
         {
-          "after": "Primijenjeno 2 potvrđenih operacija nad Word sekcijama",
-          "before": "2 operacija nad sekcijama nije primijenjeno",
+          "after": "Primijenjeno 1 potvrđenih operacija nad Word sekcijama",
+          "before": "1 operacija nad sekcijama nije primijenjeno",
         },
       ],
       "markers": {
@@ -3973,7 +3973,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
               "top": "1417",
             },
             "pgNumType": {
-              "fmt": "lowerRoman",
+              "fmt": "decimal",
               "start": "1",
             },
             "pgSz": {
@@ -3987,17 +3987,6 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "noOpBitIdentican": false,
       "params": {
         "operations": [
-          {
-            "anchorFingerprint": "67b82eff",
-            "confirmed": true,
-            "id": "section-1-set-numbering",
-            "kind": "set-numbering",
-            "numbering": {
-              "format": "lowerRoman",
-              "start": 1,
-            },
-            "sectionOrdinal": 0,
-          },
           {
             "anchorFingerprint": "67b82eff",
             "confirmed": true,
@@ -4421,8 +4410,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
           "before": "Poravnanje: ",
         },
         {
-          "after": "Primijenjeno 2 potvrđenih operacija nad Word sekcijama",
-          "before": "2 operacija nad sekcijama nije primijenjeno",
+          "after": "Primijenjeno 1 potvrđenih operacija nad Word sekcijama",
+          "before": "1 operacija nad sekcijama nije primijenjeno",
         },
       ],
       "markers": {
@@ -4460,8 +4449,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
               "top": "1417",
             },
             "pgNumType": {
-              "fmt": "lowerRoman",
-              "start": "1",
+              "fmt": "decimal",
+              "start": null,
             },
             "pgSz": {
               "h": "16838",
@@ -5355,8 +5344,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "applied": true,
       "changelog": [
         {
-          "after": "Primijenjeno 2 potvrđenih operacija nad Word sekcijama",
-          "before": "2 operacija nad sekcijama nije primijenjeno",
+          "after": "Primijenjeno 1 potvrđenih operacija nad Word sekcijama",
+          "before": "1 operacija nad sekcijama nije primijenjeno",
         },
       ],
       "markers": {
@@ -5394,8 +5383,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
               "top": "1134",
             },
             "pgNumType": {
-              "fmt": "lowerRoman",
-              "start": "1",
+              "fmt": "decimal",
+              "start": null,
             },
             "pgSz": {
               "h": "15840",
@@ -5408,17 +5397,6 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "noOpBitIdentican": false,
       "params": {
         "operations": [
-          {
-            "anchorFingerprint": "8bdd0f01",
-            "confirmed": true,
-            "id": "section-1-set-numbering",
-            "kind": "set-numbering",
-            "numbering": {
-              "format": "lowerRoman",
-              "start": 1,
-            },
-            "sectionOrdinal": 0,
-          },
           {
             "anchorFingerprint": "8bdd0f01",
             "confirmed": true,
@@ -5462,8 +5440,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
           "before": "Izravno formatiranje u tekstu",
         },
         {
-          "after": "Primijenjeno 2 potvrđenih operacija nad Word sekcijama",
-          "before": "2 operacija nad sekcijama nije primijenjeno",
+          "after": "Primijenjeno 1 potvrđenih operacija nad Word sekcijama",
+          "before": "1 operacija nad sekcijama nije primijenjeno",
         },
       ],
       "markers": {
@@ -5501,8 +5479,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
               "top": "1417",
             },
             "pgNumType": {
-              "fmt": "lowerRoman",
-              "start": "1",
+              "fmt": "decimal",
+              "start": null,
             },
             "pgSz": {
               "h": "16838",
@@ -6131,8 +6109,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "applied": true,
       "changelog": [
         {
-          "after": "Primijenjeno 2 potvrđenih operacija nad Word sekcijama",
-          "before": "2 operacija nad sekcijama nije primijenjeno",
+          "after": "Primijenjeno 1 potvrđenih operacija nad Word sekcijama",
+          "before": "1 operacija nad sekcijama nije primijenjeno",
         },
       ],
       "markers": {
@@ -6170,8 +6148,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
               "top": "1417",
             },
             "pgNumType": {
-              "fmt": "lowerRoman",
-              "start": "1",
+              "fmt": "decimal",
+              "start": null,
             },
             "pgSz": {
               "h": "16838",
@@ -6184,17 +6162,6 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "noOpBitIdentican": false,
       "params": {
         "operations": [
-          {
-            "anchorFingerprint": "b729834b",
-            "confirmed": true,
-            "id": "section-1-set-numbering",
-            "kind": "set-numbering",
-            "numbering": {
-              "format": "lowerRoman",
-              "start": 1,
-            },
-            "sectionOrdinal": 0,
-          },
           {
             "anchorFingerprint": "b729834b",
             "confirmed": true,
@@ -6231,7 +6198,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
         },
         {
           "after": "Umetnut prijelom sekcije prije Uvoda: rimski na prednjim listovima, arapski od Uvoda (od 1), naslovnica bez broja",
-          "before": "Numeriranje od Uvoda nije postavljeno (jedna sekcija)",
+          "before": "Numeriranje od Uvoda nije postavljeno",
         },
         {
           "after": "Umetnuto automatsko TOC polje (Word ga osvježi pri otvaranju); ručno upisane stavke sadržaja ispod možeš obrisati",
@@ -6507,7 +6474,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "changelog": [
         {
           "after": "Umetnut prijelom sekcije prije Uvoda: rimski na prednjim listovima, arapski od Uvoda (od 1), naslovnica bez broja",
-          "before": "Numeriranje od Uvoda nije postavljeno (jedna sekcija)",
+          "before": "Numeriranje od Uvoda nije postavljeno",
         },
       ],
       "markers": {
@@ -8756,7 +8723,6 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
         "paper-size-fixer-rule",
         "consistency-fixer-rule",
         "final-document-inspector-fixer-rule",
-        "section-insert-fixer-rule",
         "empty-paragraph-fixer-rule",
         "title-page-fixer-rule",
       ],
@@ -9667,19 +9633,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "params": "nema-stavke-za-ovaj-dokument",
     },
     "section-insert-fixer": {
-      "applied": false,
-      "changelog": [],
-      "markers": null,
-      "noOpBitIdentican": true,
-      "params": {
-        "target": {
-          "align": "right",
-          "introParagraphIndex": 10,
-        },
-      },
-      "skipped": [
-        "section-insert-fixer-rule",
-      ],
+      "params": "nema-stavke-za-ovaj-dokument",
     },
     "section-surgery-fixer": {
       "params": "nema-stavke-za-ovaj-dokument",
@@ -14184,8 +14138,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
           "before": "Margine: lijeva 3,00 cm",
         },
         {
-          "after": "Primijenjeno 2 potvrđenih operacija nad Word sekcijama",
-          "before": "2 operacija nad sekcijama nije primijenjeno",
+          "after": "Primijenjeno 1 potvrđenih operacija nad Word sekcijama",
+          "before": "1 operacija nad sekcijama nije primijenjeno",
         },
       ],
       "markers": {
@@ -14223,8 +14177,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
               "top": "1417",
             },
             "pgNumType": {
-              "fmt": "lowerRoman",
-              "start": "1",
+              "fmt": "decimal",
+              "start": null,
             },
             "pgSz": {
               "h": "16838",
@@ -14669,8 +14623,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "applied": true,
       "changelog": [
         {
-          "after": "Primijenjeno 2 potvrđenih operacija nad Word sekcijama",
-          "before": "2 operacija nad sekcijama nije primijenjeno",
+          "after": "Primijenjeno 1 potvrđenih operacija nad Word sekcijama",
+          "before": "1 operacija nad sekcijama nije primijenjeno",
         },
       ],
       "markers": {
@@ -14708,8 +14662,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
               "top": "1417",
             },
             "pgNumType": {
-              "fmt": "lowerRoman",
-              "start": "1",
+              "fmt": "decimal",
+              "start": null,
             },
             "pgSz": {
               "h": "16838",
@@ -14722,17 +14676,6 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "noOpBitIdentican": false,
       "params": {
         "operations": [
-          {
-            "anchorFingerprint": "8bdd0f01",
-            "confirmed": true,
-            "id": "section-1-set-numbering",
-            "kind": "set-numbering",
-            "numbering": {
-              "format": "lowerRoman",
-              "start": 1,
-            },
-            "sectionOrdinal": 0,
-          },
           {
             "anchorFingerprint": "8bdd0f01",
             "confirmed": true,
@@ -15257,7 +15200,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
   },
   "synthetic-libreoffice-standard-default.docx": {
     "__kombinirano": {
-      "applied": 5,
+      "applied": 4,
       "changelog": [
         {
           "after": "Font: Times New Roman, Veličina: 12 pt",
@@ -15270,10 +15213,6 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
         {
           "after": "Poravnanje: obostrano (justify)",
           "before": "Poravnanje: lijevo",
-        },
-        {
-          "after": "Primijenjeno 2 potvrđenih operacija nad Word sekcijama",
-          "before": "2 operacija nad sekcijama nije primijenjeno",
         },
         {
           "after": "2 strukturnih dijelova umetnuto",
@@ -15309,15 +15248,12 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
               "right": "1417",
               "top": "1417",
             },
-            "pgNumType": {
-              "fmt": "lowerRoman",
-              "start": "1",
-            },
+            "pgNumType": null,
             "pgSz": {
               "h": "16838",
               "w": "11906",
             },
-            "titlePg": true,
+            "titlePg": false,
           },
         ],
       },
@@ -15822,80 +15758,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "params": "nema-stavke-za-ovaj-dokument",
     },
     "section-surgery-fixer": {
-      "applied": true,
-      "changelog": [
-        {
-          "after": "Primijenjeno 2 potvrđenih operacija nad Word sekcijama",
-          "before": "2 operacija nad sekcijama nije primijenjeno",
-        },
-      ],
-      "markers": {
-        "directFormatting": {
-          "directLeftJc": 0,
-          "directLine": 0,
-          "runFonts": 0,
-          "runSz": 0,
-        },
-        "docDefaults": {
-          "ascii": "Calibri",
-          "hAnsi": "Calibri",
-          "sz": "22",
-        },
-        "footer": {
-          "footerRefs": 0,
-          "parts": [],
-        },
-        "normal": {
-          "jc": null,
-          "line": null,
-          "lineRule": null,
-        },
-        "sectPr": [
-          {
-            "pgMar": {
-              "bottom": "1417",
-              "left": "1417",
-              "right": "1417",
-              "top": "1417",
-            },
-            "pgNumType": {
-              "fmt": "lowerRoman",
-              "start": "1",
-            },
-            "pgSz": {
-              "h": "16838",
-              "w": "11906",
-            },
-            "titlePg": true,
-          },
-        ],
-      },
-      "noOpBitIdentican": false,
-      "params": {
-        "operations": [
-          {
-            "anchorFingerprint": "7666eb0d",
-            "confirmed": true,
-            "id": "section-1-set-numbering",
-            "kind": "set-numbering",
-            "numbering": {
-              "format": "lowerRoman",
-              "start": 1,
-            },
-            "sectionOrdinal": 0,
-          },
-          {
-            "anchorFingerprint": "7666eb0d",
-            "confirmed": true,
-            "enabled": true,
-            "id": "section-1-set-title-page",
-            "kind": "set-title-page",
-            "sectionOrdinal": 0,
-          },
-        ],
-        "version": 1,
-      },
-      "skipped": [],
+      "params": "nema-stavke-za-ovaj-dokument",
     },
     "submission-metadata-fixer": {
       "params": "nema-cilja-u-profilu",
@@ -15939,8 +15802,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
           "before": "Poravnanje: ",
         },
         {
-          "after": "Primijenjeno 2 potvrđenih operacija nad Word sekcijama",
-          "before": "2 operacija nad sekcijama nije primijenjeno",
+          "after": "Primijenjeno 1 potvrđenih operacija nad Word sekcijama",
+          "before": "1 operacija nad sekcijama nije primijenjeno",
         },
       ],
       "markers": {
@@ -15978,8 +15841,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
               "top": "1417",
             },
             "pgNumType": {
-              "fmt": "lowerRoman",
-              "start": "1",
+              "fmt": "decimal",
+              "start": null,
             },
             "pgSz": {
               "h": "16838",
@@ -16898,8 +16761,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "applied": true,
       "changelog": [
         {
-          "after": "Primijenjeno 2 potvrđenih operacija nad Word sekcijama",
-          "before": "2 operacija nad sekcijama nije primijenjeno",
+          "after": "Primijenjeno 1 potvrđenih operacija nad Word sekcijama",
+          "before": "1 operacija nad sekcijama nije primijenjeno",
         },
       ],
       "markers": {
@@ -16937,8 +16800,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
               "top": "1134",
             },
             "pgNumType": {
-              "fmt": "lowerRoman",
-              "start": "1",
+              "fmt": "decimal",
+              "start": null,
             },
             "pgSz": {
               "h": "15840",
@@ -16951,17 +16814,6 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "noOpBitIdentican": false,
       "params": {
         "operations": [
-          {
-            "anchorFingerprint": "8bdd0f01",
-            "confirmed": true,
-            "id": "section-1-set-numbering",
-            "kind": "set-numbering",
-            "numbering": {
-              "format": "lowerRoman",
-              "start": 1,
-            },
-            "sectionOrdinal": 0,
-          },
           {
             "anchorFingerprint": "8bdd0f01",
             "confirmed": true,
@@ -18116,19 +17968,84 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "params": "nema-cilja-u-profilu",
     },
     "section-insert-fixer": {
-      "applied": false,
-      "changelog": [],
-      "markers": null,
-      "noOpBitIdentican": true,
+      "applied": true,
+      "changelog": [
+        {
+          "after": "Postavljeno numeriranje od Uvoda: rimski na prednjim listovima, arapski od Uvoda (od 1), naslovnica bez broja, broj stranice u podnožju",
+          "before": "Numeriranje od Uvoda nije postavljeno",
+        },
+      ],
+      "markers": {
+        "directFormatting": {
+          "directLeftJc": 1,
+          "directLine": 1,
+          "runFonts": 1,
+          "runSz": 1,
+        },
+        "docDefaults": {
+          "ascii": "Calibri",
+          "hAnsi": "Calibri",
+          "sz": "22",
+        },
+        "footer": {
+          "footerRefs": 1,
+          "parts": [
+            {
+              "hasPage": true,
+              "name": "word/footer1.xml",
+            },
+          ],
+        },
+        "normal": {
+          "jc": "left",
+          "line": "259",
+          "lineRule": "auto",
+        },
+        "sectPr": [
+          {
+            "pgMar": {
+              "bottom": "1417",
+              "left": "1417",
+              "right": "1134",
+              "top": "1417",
+            },
+            "pgNumType": {
+              "fmt": "lowerRoman",
+              "start": "1",
+            },
+            "pgSz": {
+              "h": "16838",
+              "w": "11906",
+            },
+            "titlePg": true,
+          },
+          {
+            "pgMar": {
+              "bottom": "1417",
+              "left": "1417",
+              "right": "1417",
+              "top": "1417",
+            },
+            "pgNumType": {
+              "fmt": "decimal",
+              "start": "1",
+            },
+            "pgSz": {
+              "h": "16838",
+              "w": "11906",
+            },
+            "titlePg": false,
+          },
+        ],
+      },
+      "noOpBitIdentican": false,
       "params": {
         "target": {
           "align": "center",
           "introParagraphIndex": 2,
         },
       },
-      "skipped": [
-        "section-insert-fixer-rule",
-      ],
+      "skipped": [],
     },
     "section-surgery-fixer": {
       "params": "nema-cilja-u-profilu",
@@ -19027,7 +18944,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "changelog": [
         {
           "after": "Umetnut prijelom sekcije prije Uvoda: rimski na prednjim listovima, arapski od Uvoda (od 1), naslovnica bez broja, broj stranice u podnožju",
-          "before": "Numeriranje od Uvoda nije postavljeno (jedna sekcija)",
+          "before": "Numeriranje od Uvoda nije postavljeno",
         },
       ],
       "markers": {
@@ -19571,7 +19488,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
   },
   "typografija-i-literatura.docx": {
     "__kombinirano": {
-      "applied": 10,
+      "applied": 9,
       "changelog": [
         {
           "after": "Primijenjene potvrđene hrvatske tehničko-tipografske izmjene",
@@ -19596,10 +19513,6 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
         {
           "after": "Poravnanje: obostrano (justify)",
           "before": "Poravnanje: ",
-        },
-        {
-          "after": "Primijenjeno 2 potvrđenih operacija nad Word sekcijama",
-          "before": "2 operacija nad sekcijama nije primijenjeno",
         },
         {
           "after": "Potvrđene stavke obrađene u novoj čistoj kopiji",
@@ -19643,15 +19556,12 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
               "right": "1417",
               "top": "1417",
             },
-            "pgNumType": {
-              "fmt": "lowerRoman",
-              "start": "1",
-            },
+            "pgNumType": null,
             "pgSz": {
               "h": "16838",
               "w": "11906",
             },
-            "titlePg": true,
+            "titlePg": false,
           },
         ],
       },
@@ -20830,80 +20740,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "params": "nema-stavke-za-ovaj-dokument",
     },
     "section-surgery-fixer": {
-      "applied": true,
-      "changelog": [
-        {
-          "after": "Primijenjeno 2 potvrđenih operacija nad Word sekcijama",
-          "before": "2 operacija nad sekcijama nije primijenjeno",
-        },
-      ],
-      "markers": {
-        "directFormatting": {
-          "directLeftJc": 0,
-          "directLine": 0,
-          "runFonts": 0,
-          "runSz": 0,
-        },
-        "docDefaults": {
-          "ascii": null,
-          "hAnsi": null,
-          "sz": "22",
-        },
-        "footer": {
-          "footerRefs": 0,
-          "parts": [],
-        },
-        "normal": {
-          "jc": null,
-          "line": null,
-          "lineRule": null,
-        },
-        "sectPr": [
-          {
-            "pgMar": {
-              "bottom": "1440",
-              "left": "1440",
-              "right": "1440",
-              "top": "1440",
-            },
-            "pgNumType": {
-              "fmt": "lowerRoman",
-              "start": "1",
-            },
-            "pgSz": {
-              "h": "15840",
-              "w": "12240",
-            },
-            "titlePg": true,
-          },
-        ],
-      },
-      "noOpBitIdentican": false,
-      "params": {
-        "operations": [
-          {
-            "anchorFingerprint": "766fe569",
-            "confirmed": true,
-            "id": "section-1-set-numbering",
-            "kind": "set-numbering",
-            "numbering": {
-              "format": "lowerRoman",
-              "start": 1,
-            },
-            "sectionOrdinal": 0,
-          },
-          {
-            "anchorFingerprint": "766fe569",
-            "confirmed": true,
-            "enabled": true,
-            "id": "section-1-set-title-page",
-            "kind": "set-title-page",
-            "sectionOrdinal": 0,
-          },
-        ],
-        "version": 1,
-      },
-      "skipped": [],
+      "params": "nema-stavke-za-ovaj-dokument",
     },
     "submission-metadata-fixer": {
       "params": "nema-cilja-u-profilu",
@@ -22786,8 +22623,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
             "id": "section-2-set-numbering",
             "kind": "set-numbering",
             "numbering": {
-              "format": "decimal",
-              "start": 1,
+              "format": "lowerRoman",
             },
             "sectionOrdinal": 1,
           },
@@ -22809,7 +22645,6 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
             "kind": "set-numbering",
             "numbering": {
               "format": "decimal",
-              "start": 1,
             },
             "sectionOrdinal": 3,
           },

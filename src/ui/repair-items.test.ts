@@ -9,6 +9,7 @@ import {
   footnoteSpacingRepairableItem,
   pageNumberAlignmentRepairableItem,
   introSectionItem,
+  sectionSurgeryRepairableItem,
   crossFileSubmissionRepairableItem,
   elementCaptionRepairableItem,
   asRecommendation,
@@ -373,9 +374,36 @@ describe('introSectionItem (numeriranje od Uvoda: umetni prijelom sekcije)', () 
     expect(introSectionItem(RESULT(3, [{}]), { pageNumberAlignment: 'right' })).toEqual([]);
   });
 
-  it('prazno kad je dokument visesekcijski (K6 v1 opseg: samo jednosekcijski)', () => {
+  it('shema numeriranja bez zasebnog pravila o Uvodu nudi zahvat samo kad brojeva nema', () => {
+    const profile = { requirePageNumbers: true, checkPageNumberScheme: true };
+    const provjera = (status: string) => [{ title: 'Brojevi stranica', status }] as AnalyzedCheck[];
+    const [stavka] = introSectionItem(RESULT(3, [{}], provjera('fail')), profile);
+    expect(stavka).toMatchObject({ violated: true, requiresConfirmation: true });
+    expect(stavka.matchKeys).toContain('Brojevi stranica');
+    expect(introSectionItem(RESULT(3, [{}], provjera('pass')), profile)[0].violated).toBe(false);
+    expect(introSectionItem(RESULT(3, [{}], provjera('fail')), { requirePageNumbers: true })).toEqual([]);
+  });
+
+  it('vise sekcija: nudi samo kad brojeva nema, a uz vlastito zaglavlje nikad', () => {
     const profile = { checkPageNumberStartAtIntro: true, pageNumberAlignment: 'right' };
     expect(introSectionItem(RESULT(3, [{}, {}]), profile)).toEqual([]);
+    const bezBrojeva = RESULT(3, [{}, {}], [{ title: 'Brojevi stranica', status: 'fail' }] as AnalyzedCheck[]);
+    expect(introSectionItem(bezBrojeva, profile)).toHaveLength(1);
+    const sectionStructure = { sections: [{ headers: { default: 'rId7' } }, {}] };
+    expect(introSectionItem({ ...bezBrojeva, details: { ...bezBrojeva.details, sectionStructure } }, profile)).toEqual([]);
+  });
+
+  it('popravak sekcija ne vraca brojanje na 1 na vodoravnoj stranici ni ne daje rimske brojeve cijelom radu', () => {
+    const value = { frontMatter: { numbering: 'roman' }, mainMatter: { numbering: 'decimal', startAt: 1 } };
+    const profile = { ruleEntries: [{ checkId: 'section-surgery-rules', status: 'verified', sourceId: 's', sourcePage: '1', quote: 'q', value }] };
+    const brojevi = (krajevi: number[]) => {
+      const sections = krajevi.map((paragraphIndex, ordinal) => ({ id: `s${ordinal}`, ordinal, anchorFingerprint: 'a', paragraphIndex }));
+      const [stavka] = sectionSurgeryRepairableItem({ details: { introParagraphIndex: 3, sections, sectionStructure: { sections } } }, profile);
+      return ((stavka?.params as { operations?: { numbering: unknown }[] })?.operations ?? []).map((o) => o.numbering);
+    };
+    expect(brojevi([2, 8, 9])).toEqual([{ format: 'lowerRoman', start: 1 }, { format: 'decimal', start: 1 }, { format: 'decimal' }]);
+    expect(brojevi([9])).toEqual([]);
+    expect(brojevi([5, 9])).toEqual([]);
   });
 
   it('align u params.target dolazi IZ PROFILA (pageNumberAlignment "right"), ne hardkodiran "center"', () => {

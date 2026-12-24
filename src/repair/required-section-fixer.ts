@@ -5,6 +5,7 @@ import type { RequiredSectionKind } from '../analysis/required-sections-structur
 import {
   ensureHeadingNumbering,
   ensureHeadingStyles,
+  headingStyleInfo,
   markTocFieldsDirty,
 } from './xml-patch.ts';
 import type { DocxXmlParts, FixerOutput } from './fixers.ts';
@@ -221,7 +222,8 @@ export function requiredSectionFixer(parts: DocxXmlParts, params: RequiredSectio
   for (const { target, offset } of placed.sort((a, b) => b.offset - a.offset || b.order - a.order)) {
     const s = target.section;
     if (s.commentText) { commentId += 1; commentNodes.push(commentXml(commentId, s.commentText)); }
-    let title = s.commentText ? commentRange(s.label, commentId, s.styleId ?? `Heading${s.headingLevel}`, true) : paragraph(s.label, s.styleId ?? `Heading${s.headingLevel}`, true);
+    const titleStyle = s.styleId ?? headingStyleInfo(parts.stylesXml, s.headingLevel).styleId;
+    let title = s.commentText ? commentRange(s.label, commentId, titleStyle, true) : paragraph(s.label, titleStyle, true);
     if (s.numbered) title = withNumbering(title, s.headingLevel, numId);
     const blocks = [title];
     if (s.statementText) blocks.push(paragraph(s.statementText));

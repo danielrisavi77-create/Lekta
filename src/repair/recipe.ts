@@ -87,7 +87,7 @@ const DOCUMENT_CONDITIONAL: Array<{
     }),
   },
   {
-    gate: (p) => p?.checkPageNumberStartAtIntro === true,
+    gate: (p) => p?.checkPageNumberStartAtIntro === true || (p?.requirePageNumbers === true && p?.checkPageNumberScheme === true),
     item: (p) => ({
       // Opis dvaju mogućih zahvata. Bez granice sekcije i potvrde iz dokumenta
       // prazni parametri ne smiju postati izvršiv zahtjev.

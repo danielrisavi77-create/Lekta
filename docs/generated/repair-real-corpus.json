@@ -910,7 +910,6 @@
         "margins-fixer",
         "paper-size-fixer",
         "page-number-alignment-fixer",
-        "section-insert-fixer",
         "heading-format-fixer",
         "footnote-typography-fixer",
         "final-document-inspector-fixer",
@@ -1150,7 +1149,6 @@
         "font-fixer",
         "line-spacing-fixer",
         "alignment-fixer",
-        "section-surgery-fixer",
         "required-section-fixer"
       ],
       "changedFixerIds": [
@@ -1292,7 +1290,6 @@
         "field-integrity-fixer",
         "croatian-typography-fixer",
         "consistency-fixer",
-        "section-surgery-fixer",
         "required-section-fixer",
         "link-doi-fixer"
       ],

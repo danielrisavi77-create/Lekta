@@ -22,8 +22,8 @@ import {
   nextRelationshipId,
   nextFooterPartName,
   buildFooterPageXml,
-  extractFinalSectionGeometry,
   insertSectionBreakBeforeHeading,
+  locateBodyHeading,
   FOOTER_CONTENT_TYPE,
   FOOTER_REL_TYPE,
   type SectionNumberingTarget,
@@ -38,6 +38,7 @@ import {
   headingStyleAlignment,
   protectedHeadingParagraphs,
   patchHeadingParagraphs,
+  headingStyleInfo,
   ensureHeadingStyles,
   markTocFieldsDirty,
   patchFootnoteTypography,
@@ -706,7 +707,7 @@ export function headingStyleFixer(
   const styles = ensureHeadingStyles(parts.stylesXml, levels, options);
   const numberingEnabled = options.numbering != null;
   const numbering = numberingEnabled && unique.some((target) => target.numbered === true)
-    ? ensureHeadingNumbering(parts.numberingXml, options.numbering as HeadingNumberingOptions)
+    ? ensureHeadingNumbering(parts.numberingXml, options.numbering as HeadingNumberingOptions, (level) => headingStyleInfo(styles.xml, level).styleId)
     : { xml: parts.numberingXml, applied: false, numId: null };
   let numberedTargets: HeadingStyleRepairTarget[] = unique;
   if (numberingEnabled) {
@@ -717,7 +718,10 @@ export function headingStyleFixer(
       numberingNumId: numId ?? undefined,
     }));
   }
-  const paragraphs = patchHeadingParagraphs(parts.documentXml, numberedTargets);
+  const paragraphs = patchHeadingParagraphs(parts.documentXml, numberedTargets.map((target) => {
+    const style = headingStyleInfo(styles.xml, target.level);
+    return { ...target, styleId: style.styleId, keepAutoColor: style.colored };
+  }));
   // Sve mete u tekstualnim okvirima: nista za popraviti, pa ni stil ni numeracija ne ulaze u paket.
   if (!paragraphs.applied && paragraphs.inTextBox === unique.length) return NO_OP(parts, 'unsupported-structure');
   if (!paragraphs.applied && !styles.applied && !numbering.applied) return NO_OP(parts, 'already-ok');
@@ -1211,12 +1215,12 @@ const INTRO_HEADING_TERMS = ['uvod', 'introduction'];
 // nedostaje, prijelom + pgNum svejedno vrijede (broj se tada oslanja na postojece zaglavlje/
 // podnozje). applied je true cim je prijelom umetnut.
 //
-// OPSEG K6 v1: SAMO jednosekcijski dokument (najcesci student rad; pipeline "dokument bez
-// sekcija"). Hardkodirani ciljevi [{0,rimski},{1,arapski}] vrijede TEK kad umetanje da tocno
-// dvije sekcije. Visesekcijski rad (npr. zasebna naslovnica s vlastitim sectPr, ili prijelom
-// negdje u tijelu) trazio bi dinamicko mapiranje rimski/arapski preko svih sekcija i footer
-// nasljedjivanje kroz vise granica; svjesno je odgodjeno (rucna matrica ga ne moze pouzdano
-// pokriti). Zato je ovdje tvrdi backstop preSectPr.length===1; visesekcijski = NO_OP.
+// VISE SEKCIJA (2026-12-24): zasebna naslovnica ili vodoravna stranica u tijelu radi vlastitu
+// sekciju. Sve sekcije prije Uvoda dobivaju rimski, sve od Uvoda arapski, a pocetak (start) samo
+// prva u svakoj skupini, da brojanje tece kroz vodoravne stranice. Podnozje iz prve sekcije Word
+// nasljeduje kroz sve ostale jer nijedna nema svoje. Kad je prijelom vec tocno prije Uvoda, novi se
+// ne umece. NO_OP kad bi mapiranje bilo dvojbeno: vlastita zaglavlja, podnozja ili titlePg, vlastiti
+// pocetak brojanja usred skupine, ili Uvod u sekciji koja ne pocinje na novoj stranici.
 //
 // POZNATA OGRANICENJA (svjesno deferirano na rucnu Word/LibreOffice matricu, izlazni gate K6):
 //  - Realnu valjanost (otvara li Word bez upozorenja, nasljedjuje li glavna sekcija footer,
@@ -1227,11 +1231,9 @@ const INTRO_HEADING_TERMS = ['uvod', 'introduction'];
 export function sectionInsertFixer(parts: DocxXmlParts, target: SectionInsertTarget): FixerOutput {
   if (/<w:sectPrChange\b/.test(parts.documentXml)) return NO_OP(parts);
 
-  // Tvrdi backstop: samo jednosekcijski rad (ista enumeracija sectPr kao patchSectionPageNumbering).
-  // Kad dokument vec ima prijelom (>1 sectPr), umetanje bi dalo >=3 sekcije i hardkodirani ciljevi
-  // bi krivo mapirali prednji/glavni dio; radije NO_OP nego pogresno numeriranje.
-  const preSectPr = parts.documentXml.match(/<w:sectPr\b[^>]*?(?:\/>|>[\s\S]*?<\/w:sectPr>)/g) ?? [];
-  if (preSectPr.length !== 1) return NO_OP(parts);
+  const isIntro = (t: string) => INTRO_HEADING_TERMS.includes(sectionName(t));
+  const preSectPr = [...parts.documentXml.matchAll(/<w:sectPr\b[^>]*?(?:\/>|>[\s\S]*?<\/w:sectPr>)/g)];
+  if (!preSectPr.length) return NO_OP(parts);
   // Dokument s VLASTITOM prvo-stranica/zaglavlje/podnozje konfiguracijom se ne dira: ako jedina
   // sekcija vec ima <w:titlePg/> (autor je "drukcijom prvom stranicom" zabijelio naslovnicu) ili
   // header/footerReference, umetanje markera bi ostavilo titlePg na GLAVNOJ sekciji (Uvod bi ostao
@@ -1242,27 +1244,41 @@ export function sectionInsertFixer(parts: DocxXmlParts, target: SectionInsertTar
   // sinteticki golden __kombinirano, nikad zivo) ovaj guard vidi vec ubacen footer pa NO_OP-a
   // (sigurno, posteno u skipped[]); prije batchanja section-inserta uz footer-page prebaci provjeru
   // na izvorni document.xml uhvacen u apply-fixers prije ijednog fixera.
-  if (/<w:titlePg\b|<w:footerReference\b|<w:headerReference\b/.test(preSectPr[0])) return NO_OP(parts);
+  if (preSectPr.some(([s]) => /<w:titlePg\b|<w:footerReference\b|<w:headerReference\b/.test(s))) return NO_OP(parts);
 
-  const geo = extractFinalSectionGeometry(parts.documentXml);
-  const markerSectPr = `<w:sectPr>${geo.pgSz ?? ''}${geo.pgMar ?? ''}<w:titlePg/></w:sectPr>`;
   // Sidro (Uvod) se RE-DERIVIRA iz TRENUTNOG documentXml po tekstu (sectionName), NE iz anal-time
   // target.introParagraphIndex (gate): raniji fixer u istoj bateriji (npr. empty-paragraph-fixer koji
   // brise odlomke) pomakne indeks pa bi prijelom pao na krivi odlomak (adversarial K6 follow-up).
-  const ins = insertSectionBreakBeforeHeading(
-    parts.documentXml,
-    (t) => INTRO_HEADING_TERMS.includes(sectionName(t)),
-    markerSectPr,
-  );
-  if (!ins.applied) return NO_OP(parts);
+  const heading = locateBodyHeading(parts.documentXml, isIntro);
+  if (!heading?.hasFrontMatter || heading.ownsSectPr) return NO_OP(parts);
+  // Sekcija kojoj Uvod pripada: prvi sectPr iza njega. Prednji dio nasljeduje NJEZINU geometriju, ne
+  // geometriju zadnje sekcije, koja moze biti vodoravna.
+  const mainIndex = preSectPr.findIndex((m) => m.index > heading.start);
+  if (mainIndex < 0 || (heading.breakBefore && mainIndex === 0)) return NO_OP(parts);
+  const home = preSectPr[mainIndex][0];
+  const type = home.match(/<w:type\b[^>]*w:val="([^"]*)"/)?.[1];
+  if (preSectPr.length > 1 && type && type !== 'nextPage') return NO_OP(parts);
+  if (preSectPr.some(([s], i) => i !== 0 && i !== mainIndex && /<w:pgNumType\b[^>]*w:start=/.test(s))) return NO_OP(parts);
 
-  // pgNumType: sekcija 0 (prednja) rimski start=1, sekcija 1 (glavna) arapski start=1.
+  const pgSz = home.match(/<w:pgSz\b[^>]*\/?>/)?.[0] ?? '';
+  const pgMar = home.match(/<w:pgMar\b[^>]*\/?>/)?.[0] ?? '';
+  const ins = heading.breakBefore
+    ? { xml: parts.documentXml, applied: true }
+    : insertSectionBreakBeforeHeading(parts.documentXml, isIntro, `<w:sectPr>${pgSz}${pgMar}</w:sectPr>`);
+  if (!ins.applied) return NO_OP(parts);
+  // Naslovnica je prva stranica prve sekcije; bez "first" podnozja ondje nema broja.
+  const withTitlePg = ins.xml.replace(/<w:sectPr\b[^>]*?(?:\/>|>[\s\S]*?<\/w:sectPr>)/, (s) => patchTitlePageSection(s));
+
+  // Umetnuti prijelom pomice prvu glavnu sekciju za jedno mjesto.
+  const mainStart = heading.breakBefore ? mainIndex : mainIndex + 1;
+  const total = preSectPr.length + (heading.breakBefore ? 0 : 1);
   const front = target.frontFmt === 'upperRoman' ? 'upperRoman' : 'lowerRoman';
-  const numbered = patchSectionPageNumbering(ins.xml, [
-    { sectionIndex: 0, fmt: front, start: 1 },
-    { sectionIndex: 1, fmt: 'decimal', start: 1 },
-  ]);
-  const docAfterNum = numbered.applied ? numbered.xml : ins.xml;
+  const numbered = patchSectionPageNumbering(withTitlePg, Array.from({ length: total }, (_, i) => ({
+    sectionIndex: i,
+    fmt: i < mainStart ? front : 'decimal',
+    ...(i === 0 || i === mainStart ? { start: 1 } : {}),
+  })));
+  const docAfterNum = numbered.applied ? numbered.xml : withTitlePg;
 
   // Footer s PAGE poljem u prednju sekciju (0); glavnu (1) Word nasljedjuje. Reuse K5.
   const align: 'left' | 'center' | 'right' =
@@ -1275,8 +1291,8 @@ export function sectionInsertFixer(parts: DocxXmlParts, target: SectionInsertTar
   return {
     parts: finalParts,
     applied: true,
-    beforeLabel: 'Numeriranje od Uvoda nije postavljeno (jedna sekcija)',
-    afterLabel: `Umetnut prijelom sekcije prije Uvoda: rimski na prednjim listovima, arapski od Uvoda (od 1), naslovnica bez broja${footerNote}`,
+    beforeLabel: 'Numeriranje od Uvoda nije postavljeno',
+    afterLabel: `${heading.breakBefore ? 'Postavljeno numeriranje od Uvoda' : 'Umetnut prijelom sekcije prije Uvoda'}: rimski na prednjim listovima, arapski od Uvoda (od 1), naslovnica bez broja${footerNote}`,
   };
 }
 

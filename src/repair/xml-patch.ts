@@ -1138,6 +1138,20 @@ export interface HeadingParagraphTarget {
   clearDirectFont?: boolean;
   clearDirectSize?: boolean;
   clearDirectAlignment?: boolean;
+  /** Stvarni id stila naslova u dokumentu; hrvatski Word za "heading 1" pise "Naslov1". */
+  styleId?: string;
+  /** Stil naslova ima vlastitu boju: rucni naslov zadrzava dosadasnju (automatsku) boju. */
+  keepAutoColor?: boolean;
+}
+
+/** Id stila naslova koji dokument STVARNO ima. Bez toga bi pStyle pokazivao na nepostojeci stil. */
+export function headingStyleInfo(stylesXml: string, level: number): { styleId: string; colored: boolean } {
+  const found = findStyleByIdOrName(stylesXml, `Heading${level}`, new RegExp(`^\\s*(?:heading|naslov)\\s*${level}\\s*$`, 'i'));
+  const color = found?.block.match(/<w:color\b[^>]*w:val="([^"]*)"/)?.[1];
+  return {
+    styleId: found?.block.match(/w:styleId="([^"]*)"/)?.[1] ?? `Heading${level}`,
+    colored: color !== undefined && !/^(?:auto|000000)$/i.test(color),
+  };
 }
 
 export interface HeadingStyleOptions {
@@ -1255,12 +1269,24 @@ function stripManualHeadingNumbering(paragraphXml: string): { xml: string; appli
   return { xml, applied };
 }
 
+/** Runovi bez vlastite boje i znakovnog stila dobivaju automatsku, da ih stil naslova ne oboji. */
+function keepRunColor(paragraphXml: string): string {
+  return paragraphXml.replace(/<w:r(?=[\s>])[^>]*>[\s\S]*?<\/w:r>/g, (run) => {
+    const rPr = run.match(/^<w:r(?=[\s>])[^>]*>(<w:rPr>[\s\S]*?<\/w:rPr>)/)?.[1] ?? '';
+    if (/<w:(?:color|rStyle)\b/.test(rPr) || !/<w:t\b/.test(run)) return run;
+    if (!rPr) return run.replace(/^<w:r(?=[\s>])[^>]*>/, (open) => `${open}<w:rPr><w:color w:val="auto"/></w:rPr>`);
+    const at = schemaInsertIndex(rPr.slice('<w:rPr>'.length, -'</w:rPr>'.length), 'w:color', CT_RPR_ORDER, []) + '<w:rPr>'.length;
+    return run.replace(rPr, () => `${rPr.slice(0, at)}<w:color w:val="auto"/>${rPr.slice(at)}`);
+  });
+}
+
 function patchHeadingParagraph(
   paragraphXml: string,
   target: HeadingParagraphTarget,
 ): { xml: string; applied: boolean } {
   const level = Math.max(1, Math.min(9, Math.trunc(target.level)));
-  const pStyle = `Heading${level}`;
+  const pStyle = target.styleId ?? `Heading${level}`;
+  const hadStyle = /<w:pStyle\b/.test(paragraphXml);
   const pPr = withContainer(
     paragraphXml,
     'w:pPr',
@@ -1278,6 +1304,7 @@ function patchHeadingParagraph(
     cleaned = stripManualHeadingNumbering(cleaned).xml;
   }
   if (!pPr.changed && cleaned === paragraphXml) return { xml: paragraphXml, applied: false };
+  if (target.keepAutoColor && !hadStyle) cleaned = keepRunColor(cleaned);
   return {
     xml: cleaned,
     applied: true,
@@ -1370,6 +1397,7 @@ export interface HeadingNumberingOptions {
 export function ensureHeadingNumbering(
   numberingXml: string | undefined,
   options: HeadingNumberingOptions,
+  styleIdOf: (level: number) => string = (level) => `Heading${level}`,
 ): { xml: string; applied: boolean; numId: number | null } {
   let xml = numberingXml?.trim() || '<w:numbering xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"></w:numbering>';
   if (!/<w:numbering\b/i.test(xml)) return { xml: numberingXml ?? '', applied: false, numId: null };
@@ -1414,7 +1442,7 @@ export function ensureHeadingNumbering(
   const abstractNumId = (abstractIds.length ? Math.max(...abstractIds) : 0) + 1;
   const numId = (numIds.length ? Math.max(...numIds) : 0) + 1;
   const levels = Array.from({ length: maxLevel }, (_, index) =>
-    `<w:lvl w:ilvl="${index}"><w:start w:val="1"/><w:numFmt w:val="${format}"/>${index > 0 ? `<w:lvlRestart w:val="${index}"/>` : ''}<w:pStyle w:val="Heading${index + 1}"/><w:lvlText w:val="${levelText(index)}"/><w:lvlJc w:val="left"/><w:pPr><w:tabs><w:tab w:val="num" w:pos="${720 + index * 360}"/></w:tabs><w:ind w:left="${720 + index * 360}" w:hanging="360"/></w:pPr></w:lvl>`,
+    `<w:lvl w:ilvl="${index}"><w:start w:val="1"/><w:numFmt w:val="${format}"/>${index > 0 ? `<w:lvlRestart w:val="${index}"/>` : ''}<w:pStyle w:val="${styleIdOf(index + 1)}"/><w:lvlText w:val="${levelText(index)}"/><w:lvlJc w:val="left"/><w:pPr><w:tabs><w:tab w:val="num" w:pos="${720 + index * 360}"/></w:tabs><w:ind w:left="${720 + index * 360}" w:hanging="360"/></w:pPr></w:lvl>`,
   ).join('');
   const abstract = `<w:abstractNum w:abstractNumId="${abstractNumId}"><w:multiLevelType w:val="multilevel"/><w:name w:val="Lekta Heading Numbering"/>${levels}</w:abstractNum>`;
   const num = `<w:num w:numId="${numId}"><w:abstractNumId w:val="${abstractNumId}"/></w:num>`;
@@ -2170,17 +2198,6 @@ function ensureRelationshipsNamespace(documentXml: string): string {
 // prije odlomka Uvoda. To se sprema kao NOVI prazan odlomak <w:p><w:pPr><w:sectPr/></w:pPr></w:p>
 // koji postaje zavrsni odlomak prednje sekcije; zavrsni body-level sectPr definira glavnu.
 
-// Geometrija stranice (pgSz, pgMar) iz ZADNJEG sectPr-a = body-level zavrsni sectPr (definira
-// glavnu sekciju). Marker prednje sekcije preuzima istu geometriju da se format ne promijeni.
-export function extractFinalSectionGeometry(documentXml: string): { pgSz: string | null; pgMar: string | null } {
-  const sects = documentXml.match(/<w:sectPr\b[^>]*?(?:\/>|>[\s\S]*?<\/w:sectPr>)/g);
-  const last = sects && sects.length ? sects[sects.length - 1] : '';
-  return {
-    pgSz: last.match(/<w:pgSz\b[^>]*\/?>/)?.[0] ?? null,
-    pgMar: last.match(/<w:pgMar\b[^>]*\/?>/)?.[0] ?? null,
-  };
-}
-
 // Ima li odlomak (koji POCINJE na start) vlastiti w:sectPr u svom (prvom) w:pPr bloku. pPr je
 // prvi dijete w:p, sectPr (kad ga ima) je zadnji u pPr; sidrimo na pocetku odlomka i uzimamo
 // PRVI </w:pPr> (vlastiti pPr), pa ugnjezdeni okvir/tablica u tijelu odlomka ne moze zavarati.
@@ -2575,6 +2592,18 @@ export function insertSectionBreakBeforeHeading(
   markerSectPr: string,
 ): { xml: string; applied: boolean } {
   if (/<w:sectPrChange\b/.test(documentXml)) return { xml: documentXml, applied: false };
+  const heading = locateBodyHeading(documentXml, matches);
+  // Bez ikakvog sadrzaja prije Uvoda, ili kad je prijelom vec na granici: no-op.
+  if (!heading?.hasFrontMatter || heading.ownsSectPr || heading.breakBefore) return { xml: documentXml, applied: false };
+  const marker = `<w:p><w:pPr>${markerSectPr}</w:pPr></w:p>`;
+  return { xml: documentXml.slice(0, heading.start) + marker + documentXml.slice(heading.start), applied: true };
+}
+
+/** Prvi odlomak na razini tijela ciji tekst zadovoljava matches(), s podacima o granici prije njega. */
+export function locateBodyHeading(
+  documentXml: string,
+  matches: (paragraphText: string) => boolean,
+): { start: number; hasFrontMatter: boolean; ownsSectPr: boolean; breakBefore: boolean } | null {
   const masked = documentXml.replace(
     /<!--[\s\S]*?-->|<!\[CDATA\[[\s\S]*?\]\]>|<\?[\s\S]*?\?>/g,
     (m) => ' '.repeat(m.length),
@@ -2590,15 +2619,15 @@ export function insertSectionBreakBeforeHeading(
       // Prednji dio (za rimske listove) mora postojati: ili prethodni odlomak NA RAZINI TIJELA
       // (prevStart), ili tablica prije Uvoda (naslovnica zna biti tablica pa nema prednjeg ODLOMKA,
       // ali prednji dio ipak postoji). Bez ikakvog sadrzaja prije Uvoda -> no-op.
-      const hasFrontMatter = prevStart >= 0 || /<w:tbl\b/.test(masked.slice(0, start));
-      if (!hasFrontMatter) return { xml: documentXml, applied: false };
-      if (paragraphOwnsSectPr(masked, start)) return { xml: documentXml, applied: false };
-      if (prevStart >= 0 && paragraphOwnsSectPr(masked, prevStart)) return { xml: documentXml, applied: false };
-      const marker = `<w:p><w:pPr>${markerSectPr}</w:pPr></w:p>`;
-      return { xml: documentXml.slice(0, start) + marker + documentXml.slice(start), applied: true };
+      return {
+        start,
+        hasFrontMatter: prevStart >= 0 || /<w:tbl\b/.test(masked.slice(0, start)),
+        ownsSectPr: paragraphOwnsSectPr(masked, start),
+        breakBefore: prevStart >= 0 && paragraphOwnsSectPr(masked, prevStart),
+      };
     }
     prevStart = start;
     pOpen.lastIndex = endPos; // preskoci ugnjezdene <w:p> ovog odlomka (tekstualni okvir)
   }
-  return { xml: documentXml, applied: false };
+  return null;
 }
