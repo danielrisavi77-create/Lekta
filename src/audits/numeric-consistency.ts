@@ -6,8 +6,7 @@
  * specifican inzenjerski domen. Brojke o istrazivanju koje vrijede za sve struke (uzorak, intervjui,
  * razdoblje, udjeli, zbroj) izvlaci numeric-study-claims.ts. Cist, bez DOM-a, bez mreze, testabilan, kao submission-lint.ts.
  *
- * Rezultat ide u `details.numericConsistency`; golden-normalize ga NE snapshota pa golden ostaje
- * netaknut (vidi submission-lint.ts:4 - isti mehanizam).
+ * Modul jos nije pozvan iz analize; student ovaj rezultat ne vidi.
  *
  * POSTENO: svaki nalaz je KANDIDAT za rucnu provjeru, ne presuda - razlika moze biti vec
  * obrazlozena u tekstu (npr. "razlika dolazi od kasnije izmjene projekta"). Ne ulazi u ocjenu.

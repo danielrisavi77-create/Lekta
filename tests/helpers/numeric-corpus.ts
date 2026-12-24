@@ -86,8 +86,8 @@ export const CONFLICT_DOCS: CorpusDoc[] = [
   },
   {
     name: 'logopedija: učenici',
-    expected: ['uzorak|ucenik'],
-    paragraphs: ['Uzorak je obuhvatio 64 učenika četvrtih razreda.', 'Ispitano je 46 učenika.'],
+    expected: ['uzorak|ucenik|četvrtih razreda'],
+    paragraphs: ['Uzorak je obuhvatio 64 učenika četvrtih razreda.', 'Ispitano je 46 učenika četvrtih razreda.'],
   },
 ];
 
@@ -129,6 +129,13 @@ export const CLEAN_DOCS: CorpusDoc[] = [
   ok('pojedina čestica', TOTAL, 'U analizi pitanja 4 sudjelovalo je 118 ispitanika.'),
   ok('tuđe istraživanje imenovano bez godine', TOTAL, 'U istraživanju Ane Anić sudjelovalo je 300 ispitanika.'),
   ok('po mjestima', TOTAL, 'U Zagrebu je anketirano 70 ispitanika.', 'U Splitu je anketirano 50 ispitanika.'),
+  ok('dopuna sužava skupinu', 'Anketirano je 120 nastavnika.', 'Anketirano je 70 nastavnika razredne nastave.'),
+  ok('planirani i održani intervjui', 'Planirano je 15 intervjua.', 'Provedeno je 12 intervjua.'),
+  ok('uzorak pa konačni uzorak', 'U istraživanju je sudjelovalo 214 ispitanika.', 'Konačni uzorak čini 198 ispitanika.'),
+  ok('prvi i drugi val', 'U prvom valu sudjelovalo je 310 ispitanika.', 'U drugom valu sudjelovalo je 270 ispitanika.'),
+  ok('pilot i glavno', 'Pilot je proveden na 25 ispitanika.', 'U glavnom istraživanju sudjelovalo je 240 ispitanika.'),
+  ok('eksperimentalna i kontrolna uz ukupni', 'Uzorak je činilo 80 učenika.', 'Eksperimentalna skupina obuhvatila je 40 učenika, a kontrolna 40 učenika.'),
+  ok('dvije vrste ispitanika', 'U istraživanju je sudjelovalo 75 nastavnika i 320 učenika.', 'Anketirano je 320 učenika.', 'Anketirano je 75 nastavnika.'),
   ok('anketa s postocima', 'Rezultati ankete prikazani su u nastavku.', 'Na upit o zadovoljstvu 40 % ispitanika odgovorilo je pozitivno.', 'Na drugi upit pozitivno je odgovorilo 75 % ispitanika.', 'Sustav ocjenjivanja hvali 55 % ispitanika, a baze znanja 20 %.'),
   ok('godine u literaturi i razdoblju', 'Istraživanje je provedeno od studenoga 2022. do veljače 2023. godine.', 'Anketiranje je provedeno u siječnju 2023. godine.', 'Slično istraživanje provedeno je 2015. godine (Jurić, 2016).'),
   ok('dva istraživanja', 'Provedena su dva istraživanja.', 'U prvom je sudjelovalo 40 ispitanika.', 'U drugom je sudjelovalo 90 ispitanika.'),

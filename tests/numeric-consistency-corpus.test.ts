@@ -2,6 +2,7 @@
 import { describe, it, expect } from 'vitest';
 import { analyzeNumericConsistency } from '../src/audits/numeric-consistency';
 import { CLEAN_DOCS, CONFLICT_DOCS, type CorpusDoc } from './helpers/numeric-corpus';
+import { HOLDOUT_CLEAN, HOLDOUT_CONFLICT } from './helpers/numeric-holdout';
 
 function measure(docs: CorpusDoc[]): { missed: string[]; falseAlarms: string[] } {
   const missed: string[] = [];
@@ -44,5 +45,13 @@ describe('brojčana dosljednost: dugi ulaz', () => {
     const started = Date.now();
     analyzeNumericConsistency({ paragraphs });
     expect(Date.now() - started).toBeLessThan(3000);
+  });
+});
+
+describe('brojčana dosljednost: drugi skup', () => {
+  // Prvo pokretanje (skup jos nepodesen): propusteno 1 od 13 ("promet"), lazno 2 od 28 radova
+  // ("dob", "odustali"). Sva tri su zatim popravljena, pa ovo sada stiti samo od nazadovanja.
+  it('nema ni propuštenih ni lažnih nalaza nakon popravka', () => {
+    expect(measure([...HOLDOUT_CONFLICT, ...HOLDOUT_CLEAN])).toEqual({ missed: [], falseAlarms: [] });
   });
 });
