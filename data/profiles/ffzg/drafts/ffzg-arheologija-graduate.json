@@ -220,6 +220,14 @@
       "ruleId": "ffzg-arheologija-graduate--required-section-rules",
       "checkId": "required-section-rules",
       "value": {
+        "place": {
+          "figure-list": "before-references",
+          "abbreviation-list": "before-references",
+          "summary-hr": "end",
+          "keywords-hr": "end",
+          "abstract": "end",
+          "keywords-en": "end"
+        },
         "order": [
           "figure-list",
           "abbreviation-list",

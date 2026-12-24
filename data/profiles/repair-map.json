@@ -6778,6 +6778,14 @@
       "sourcePage": "str. 4, odjeljak 1. Obavezni dijelovi svakog pisanog rada",
       "quote": "Naslovna stranica Sadržaj Uvod Naslovi i podnaslovi odnosno poglavlja vezana uz temu rada Zaključak Popis slika Popis kratica (ako ste koristili kratice u tekstu rada) Popis izvora (ako ste koristili antičke izvore) Popis literature Sažetak i ključne riječi Abstract, key words (sažetak i ključne riječi prevedene na engleski jezik)",
       "value": {
+        "place": {
+          "figure-list": "before-references",
+          "abbreviation-list": "before-references",
+          "summary-hr": "end",
+          "keywords-hr": "end",
+          "abstract": "end",
+          "keywords-en": "end"
+        },
         "order": [
           "figure-list",
           "abbreviation-list",
@@ -7317,9 +7325,14 @@
       "checkId": "required-section-rules",
       "status": "advisory",
       "sourceId": "ffzg-povum-diplomski-2016",
-      "sourcePage": "str. 5-6, odjeljak 7.1. Struktura rada",
+      "sourcePage": "str. 6-7, odjeljak 7.1. Struktura rada",
       "quote": "IZJAVA O AUTENTIČNOSTI RADA sadrži tekst kojim student vlastoručnim potpisom potvrđuje da niti jedan dio diplomskog rada nije izravno preuzet iz literature bez navođenja korištenih izvora... PRILOZI podrazumijevaju sav materijal koji je potrebno priložiti u svrhu cjelovitosti diplomskoga rada... POPIS SLIKOVNIH PRILOGA je numerirani popis svih reprodukcija, ilustracija i shema korištenih u diplomskome radu... Na kraju rada donosi se SUMMARY (sažetak na engleskom jeziku) ispod kojega se navode KEY WORDS (ključne riječi na engleskom jeziku).",
       "value": {
+        "place": {
+          "summary-hr": "end",
+          "abstract": "end",
+          "keywords-en": "end"
+        },
         "order": [
           "originality-statement",
           "appendices",
@@ -7541,6 +7554,9 @@
       "sourcePage": "str. 4, odjeljak STRUKTURA RADA",
       "quote": "Teorijsko–empirijski radovi: (naslovna stranica), uvod, ciljevi i svrha, teorijski koncept rada, hipoteze, metodologija, rezultati, rasprava, zaključak, prilozi, literatura, sažeci.",
       "value": {
+        "place": {
+          "summary-hr": "end"
+        },
         "order": [
           "appendices",
           "summary-hr"
@@ -23716,6 +23732,10 @@
       "sourcePage": "str. 4 (odjeljak 1.3. Osnovne cjeline diplomskog rada)",
       "quote": "Završni rad treba sadržavati sljedeće cjeline: § Sadržaj § Uvod § Razradu teme § Zaključak § Sažetak § Sažetak na stranom jeziku (engleski, njemački, talijanski ili francuski) § Literaturu § Životopis § Popis tablica (ako ih ima) § Popis ilustracija (ako ih ima",
       "value": {
+        "place": {
+          "summary-hr": "before-references",
+          "abstract": "before-references"
+        },
         "order": [
           "summary-hr",
           "abstract",
@@ -27173,8 +27193,18 @@
       "status": "verified",
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
-      "sourcePage": "Članak 4.",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Članak 4., PDF str. 2",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "ruleId": "zvu-specijalisticki--font",
+      "checkId": "font",
+      "label": "Font",
+      "status": "verified",
+      "fixerId": "font-fixer",
+      "autoFixable": true,
+      "sourcePage": "Članak 4., PDF str. 2",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "zvu-specijalisticki--font-size",
@@ -27183,8 +27213,8 @@
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "Članak 4.",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Članak 4., PDF str. 2",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "zvu-specijalisticki--line-spacing",
@@ -27193,8 +27223,8 @@
       "status": "verified",
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
-      "sourcePage": "Članak 4.",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Članak 4., PDF str. 2",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "zvu-specijalisticki--margins",
@@ -27203,15 +27233,15 @@
       "status": "verified",
       "fixerId": "margins-fixer",
       "autoFixable": true,
-      "sourcePage": "Članak 4.",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Članak 4., PDF str. 2",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "zvu-specijalisticki--element-caption-rules",
       "checkId": "element-caption-rules",
       "status": "verified",
-      "sourceId": "zvu-pravilnik-zavrsni-2015",
-      "sourcePage": "Prilog 2, Tehničko oblikovanje rada",
+      "sourceId": "zvu-pravilnik-zavrsni-diplomski-2023",
+      "sourcePage": "Prilog 1, Tehničko oblikovanje rada, PDF str. 8",
       "quote": "Naslov tablice, ili grafa piše se iznad tablice ili grafa. Naslov slike piše se ispod slike.",
       "value": {
         "captionPosition": {
@@ -27229,8 +27259,18 @@
       "status": "verified",
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
-      "sourcePage": "Članak 4.",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Članak 4., PDF str. 2",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "ruleId": "zvu-zavrsni--font",
+      "checkId": "font",
+      "label": "Font",
+      "status": "verified",
+      "fixerId": "font-fixer",
+      "autoFixable": true,
+      "sourcePage": "Članak 4., PDF str. 2",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "zvu-zavrsni--font-size",
@@ -27239,8 +27279,8 @@
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "Članak 4.",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Članak 4., PDF str. 2",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "zvu-zavrsni--line-spacing",
@@ -27249,8 +27289,8 @@
       "status": "verified",
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
-      "sourcePage": "Članak 4.",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Članak 4., PDF str. 2",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "zvu-zavrsni--margins",
@@ -27259,15 +27299,15 @@
       "status": "verified",
       "fixerId": "margins-fixer",
       "autoFixable": true,
-      "sourcePage": "Članak 4.",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Članak 4., PDF str. 2",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "zvu-zavrsni--element-caption-rules",
       "checkId": "element-caption-rules",
       "status": "verified",
-      "sourceId": "zvu-pravilnik-zavrsni-2015",
-      "sourcePage": "Prilog 2, Tehničko oblikovanje rada",
+      "sourceId": "zvu-pravilnik-zavrsni-diplomski-2023",
+      "sourcePage": "Prilog 1, Tehničko oblikovanje rada, PDF str. 8",
       "quote": "Naslov tablice, ili grafa piše se iznad tablice ili grafa. Naslov slike piše se ispod slike.",
       "value": {
         "captionPosition": {

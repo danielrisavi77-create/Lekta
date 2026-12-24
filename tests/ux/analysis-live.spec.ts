@@ -256,11 +256,12 @@ for (const tema of ['dark', 'light'] as const) {
     // Gotova provjera ne obecaje buducu obavijest; brojac stranica nikad nije prazna oznaka.
     expect(obavijestNaKraju, 'uz gotovu provjeru stoji "Javit ću ti kad bude gotovo"').toBe(false);
     expect(stranice.trim(), 'brojac stranica bez broja').not.toBe('');
-    // KONTROLA: ovaj fixture nema automatskih zahvata, pa kokpit nema `repair-safe`, a list presude
-    // nema "Napravi plan popravka". Isti uvjet, isti ishod.
+    // Po trijazi ovaj fixture nema automatskih zahvata, ali popravak nudi i stvarno radi jedan (TOC polje),
+    // pa ga kokpit broji kad je ponuda slozena. List presude nastaje PRIJE ponude i ne obecava nista.
     await expect(page.locator('#resultView')).toHaveAttribute('data-result-ready', '1', { timeout: 30_000 });
-    expect(await page.locator('#resultCockpit [data-cockpit-action="repair-safe"]').count()).toBe(0);
-    expect(planNaKraju, 'gumb plana bez dostupnog popravka').toBe(false);
+    await expect(page.locator('#resultCockpit [data-cockpit-action="repair-safe"]')).toHaveCount(1);
+    await expect(page.locator('#resultCockpit')).toContainText(/od toga\s+1\s+mogu popraviti automatski/);
+    expect(planNaKraju, 'list presude ne nudi plan bez potvrdjenog zahvata').toBe(false);
 
     // Isto sto je otkrivanje pokazalo stoji i na ekranu rezultata.
     await expect(page.locator('#resultCockpit [data-cockpit-verdict-title]')).toHaveText(presuda);

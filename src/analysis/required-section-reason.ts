@@ -4,7 +4,7 @@
  * Kad nijedan dio nema sigurno mjesto, stavka popravka se uopce ne crta, pa njezina upozorenja nitko
  * ne vidi. Opis nalaza citaju i kartica i popis rucnih stavki. Bodovi, status i naslov se ne diraju.
  */
-import { MANY_INTROS, NO_PLACE, type RequiredSectionsStructure } from './required-sections-structure';
+import { BEFORE_REFERENCES, MANY_INTROS, NO_PLACE, type RequiredSectionsStructure } from './required-sections-structure';
 
 interface ReasonResult {
   checks?: ReadonlyArray<{ id?: string; detail?: string; issue?: { detail?: string } | null }>;
@@ -13,6 +13,7 @@ interface ReasonResult {
 
 const REASONS: Record<string, string> = {
   [NO_PLACE]: 'u radu nije prepoznat naslov „Uvod” ni susjedni obvezni dio',
+  [BEFORE_REFERENCES]: 'upute fakulteta traže položaj između zaključka i literature, a ondje nije prepoznat susjedni obvezni dio',
   [MANY_INTROS]: 'u radu je više naslova „Uvod”',
 };
 const OTHER_REASON = 'u radu nije pronađeno pouzdano mjesto';

@@ -5014,21 +5014,21 @@
       "profileId": "zvu-specijalisticki",
       "scoredMachineCheckable": 12,
       "scoredTotal": 12,
-      "machineCheckable": 12,
-      "advisory": 0,
-      "ratio": 1,
+      "machineCheckable": 15,
+      "advisory": 3,
+      "ratio": 0.8,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "zvu-zavrsni",
       "scoredMachineCheckable": 12,
       "scoredTotal": 12,
-      "machineCheckable": 12,
-      "advisory": 0,
-      "ratio": 1,
+      "machineCheckable": 15,
+      "advisory": 3,
+      "ratio": 0.8,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     }
   ],
   "scoredMachineCheckable": 3913,

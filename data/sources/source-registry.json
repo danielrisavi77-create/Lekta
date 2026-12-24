@@ -1356,7 +1356,20 @@
     "snapshotHash": "4f171b8ed92a9f80fe5400ba81e1f5797aa494317fd635f25ce611243c29dcea",
     "validityClass": "stable",
     "lastChecked": "2026-07-02",
-    "note": "Institucija-wide Pravilnik; Clanak 4 normativan (opseg, A4, prored, velicina, margine). Font je izrijekom PREPORUKA s izborom Arial/TNR/Calibri -> advisory (izostavljen iz scored). Vancouver citiranje samo za biomedicinu, \"najcesce se koristi\" -> advisory."
+    "note": "Institucija-wide Pravilnik; Clanak 4 normativan (opseg, A4, prored, velicina, margine). Font je izrijekom PREPORUKA s izborom Arial/TNR/Calibri -> advisory (izostavljen iz scored). Vancouver citiranje samo za biomedicinu, \"najcesce se koristi\" -> advisory. UKINUT: čl. 23. Pravilnika od 29. 3. 2023. (zvu-pravilnik-zavrsni-diplomski-2023) stavlja izvan snage pravilnik Klasa 003-05/15-02/13, Ur. broj 251-379-9-15-01, a to je ova snimka."
+  },
+  {
+    "id": "zvu-pravilnik-zavrsni-diplomski-2023",
+    "kind": "regulation",
+    "title": "Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)",
+    "url": "https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf",
+    "publisher": "Zdravstveno veleučilište (danas Sveučilište u Zagrebu Fakultet zdravstvenih studija)",
+    "fetchedAt": "2026-12-24",
+    "snapshotPath": "data/sources/zvu/zvu-pravilnik-zavrsni-diplomski-2023.pdf",
+    "snapshotHash": "a7ad9e664b250241a8e71521514465b7c16cfabbc7d7bf20ff889eabea8d73ef",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-24",
+    "note": "Klasa 003-05/23-02/03, Ur. broj 251-379-9-23-01. Vrijedi za završni i diplomski rad na svim studijima ustanove. Čl. 23. ukida pravilnik iz 2015. Prilog 1 (Upute) je po čl. 22. sastavni dio, a odjeljak o oblikovanju nosi naslov \"Preporuke za tehničko oblikovanje rada\". Izvor je sken bez tekstnog sloja: citat je prepisan vizualno iz rendera stranice (agent), prijepis nije potvrdio čovjek (nema ocrTranscript). Novija inačica na webu ustanove nije nađena 2026-12-24."
   },
   {
     "id": "vsite-pravilnik-2014",

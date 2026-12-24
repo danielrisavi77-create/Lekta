@@ -28,7 +28,7 @@ pravilo nije vezano uz potvrdjen izvor - ne nagadja se.
 - profila: **500**
 - s popravkom po UPUTI FAKULTETA: **455**
 - samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **45**
-- ukupno stavki recepta: **3324**
+- ukupno stavki recepta: **3326**
 
 Sto se NE popravlja automatski: sadrzaj, argument, citati i literatura (osim provjere
 postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
@@ -6690,16 +6690,17 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 ### zvu
 
-#### ZVU, specijalistički diplomski rad
+#### ZVU, diplomski rad (stručni diplomski studij)
 
 `zvu-specijalisticki` · status: partial · vrste rada: graduate
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)](https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf) | Članak 4. |
-| Velicina slova | `font-fixer` | 12 pt | [Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)](https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf) | Članak 4. |
-| Prored | `line-spacing-fixer` | prored 1,5 | [Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)](https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf) | Članak 4. |
-| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)](https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf) | Članak 4. |
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)](https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf) | Članak 4., PDF str. 2 |
+| Font | `font-fixer` | Times New Roman ili Arial ili Calibri | [Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)](https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf) | Članak 4., PDF str. 2 |
+| Velicina slova | `font-fixer` | 12 pt | [Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)](https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf) | Članak 4., PDF str. 2 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)](https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf) | Članak 4., PDF str. 2 |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)](https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf) | Članak 4., PDF str. 2 |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
@@ -6709,10 +6710,11 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)](https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf) | Članak 4. |
-| Velicina slova | `font-fixer` | 12 pt | [Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)](https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf) | Članak 4. |
-| Prored | `line-spacing-fixer` | prored 1,5 | [Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)](https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf) | Članak 4. |
-| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Pravilnik o zavrsnim radovima na strucnim i specijalistickim diplomskim studijima (ZVU, 2015)](https://www.zvu.hr/wp-content/uploads/Pravilnik-o-zavrsnim-radovima1.pdf) | Članak 4. |
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)](https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf) | Članak 4., PDF str. 2 |
+| Font | `font-fixer` | Times New Roman ili Arial ili Calibri | [Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)](https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf) | Članak 4., PDF str. 2 |
+| Velicina slova | `font-fixer` | 12 pt | [Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)](https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf) | Članak 4., PDF str. 2 |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)](https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf) | Članak 4., PDF str. 2 |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Pravilnik o završnim i diplomskim radovima na stručnim prijediplomskim i stručnim diplomskim studijima Zdravstvenog veleučilišta (29. 3. 2023.)](https://www.fzs.hr/wp-content/uploads/Pravilnik-o-zavrsnim-i-diplomskim-radovima.pdf) | Članak 4., PDF str. 2 |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
