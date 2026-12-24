@@ -55,7 +55,7 @@ async function measure({ id = 'fpzg-politologija-diplomski', styles = base, body
   }, 'stilovi.docx', parts);
   const result = await analyze(file, profile, {
     profileId: id, workType, citationStyle, strictness: 'standard', language: 'hr', methodology: 'auto', selectionIds: {},
-  }, () => {}, { skipFinalDelay: true });
+  }, () => {});
   const pick = (key: string) => result.checks.find((c: Check) => c.id === key);
   return {
     font: pick('format.font.dominant'), size: pick('format.size.body'), spacing: pick('format.spacing.body'),

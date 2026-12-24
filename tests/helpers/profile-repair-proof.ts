@@ -85,7 +85,7 @@ export async function proveProfileRepair(profileId: string, workType: WorkType) 
   };
   const analyze = async (data: Uint8Array): Promise<Result> => {
     const file = new File([Uint8Array.from(data)], profileId + '.docx', { type: DOCX });
-    const result = await analyzeDocx(file, profile, settings, () => {}, { skipFinalDelay: true });
+    const result = await analyzeDocx(file, profile, settings, () => {});
     return attachHeadingStructure(result, profile.headingRules as HeadingStructureRules | undefined);
   };
   const before = await analyze(bytes);
