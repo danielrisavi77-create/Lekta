@@ -146,14 +146,22 @@ describe('"Pregledaj nalaze" i plosnati popis govore isto sto i stol', () => {
   it.each([true, false])('razina na plosnatom popisu je ona sa stola (autoritativno=%s)', (autoritativno) => {
     const nalazi = buildFindingViewModels(r);
     for (const severity of ['error', 'warning', 'info'] as const) {
-      const f = { ...nalazi[0], severity };
-      expect(natpis(findingCardHtml(f, false, autoritativno))).toBe(razinaNalaza(severity, autoritativno).natpis);
+      const f = { ...nalazi[0], severity, authoritative: autoritativno };
+      expect(natpis(findingCardHtml(f, false))).toBe(razinaNalaza(severity, autoritativno).natpis);
     }
   });
 
   it('bez podatka o autoritetu nista ne "blokira predaju"', () => {
-    const f = { ...buildFindingViewModels(r)[0], severity: 'error' as const };
+    const f = { ...buildFindingViewModels(r)[0], severity: 'error' as const, authoritative: undefined };
     expect(natpis(findingCardHtml(f, false))).toBe('Provjeri prije predaje');
+  });
+
+  it('autoritet dolazi iz samog rezultata, pa ga pozivatelj ne mora nositi', () => {
+    const uz = (profileStatus: string, ruleAuthority: string) =>
+      buildFindingViewModels({ ...r, profileStatus, details: { ...r.details, ruleAuthority } })[0].authoritative;
+    expect(uz('verified', 'official')).toBe(true);
+    expect(uz('research', 'official')).toBe(false);
+    expect(uz('verified', 'generic')).toBe(false);
   });
 
   it('rucna potvrda ima jedan naziv na stolu i na popisu', () => {
