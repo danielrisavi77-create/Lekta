@@ -54,7 +54,12 @@ const PERSONS: Array<[string, string]> = [
   ['pas', 'pasa|psa'],
   ['presuda', 'presud[ae]'],
   ['uzorak', 'uzoraka|uzorka'],
+  ['clanak', 'član(?:ak|aka|ka)'],
+  ['govedo', 'goveda'],
+  ['konj', 'konja'],
 ];
+/** Stvari i zivotinje dolaze u serijama: usporedjuju se samo uz istu dopunu na svim mjestima. */
+const THINGS = new Set(['uzorak', 'presuda', 'pas', 'clanak', 'govedo', 'konj']);
 const PERSON_ALT = PERSONS.map(([, re]) => re).join('|');
 const PERSON_MATCHERS = PERSONS.map(([lemma, re]) => [lemma, new RegExp(`^(?:${re})$`, 'iu')] as const);
 
@@ -71,10 +76,28 @@ const NOT_QUALIFIER_RE = /^(?:koj|ob[ae]|dva|dvije|tri|sudjel|ispunil|bil[ao]|č
 const INSTITUTION_RE = /(?:fakultet|sveučilišt|ustanov)\p{L}*$/u;
 const PLACE_RE = /^ (?:(?:iz|s|sa|u|na) (?:\p{Lu}\p{Ll}+|(?:19|20)\d{2})|(?:tipa|serije|vrste|klase|marke) [\p{L}\p{N}]+)/u;
 
+/** Sljedeci dio imenske skupine stvari: oznaka serije, prijedlozna dopuna ili genitiv. */
+const THING_COMPLEMENT_RE =
+  /^ (?:(?:marke|tipa|serije|vrste|klase|pasmine|skupine) [\p{L}\p{N}/-]+|(?:iz|s|sa|u|na|od|za) [^.,;:()]{1,60}|\p{L}{2,20}(?:og|ih|[ae])(?![\p{L}]))/u;
+/** Ovdje imenska skupina zavrsava: pocinje glagol ili particip. */
+const COMPLEMENT_END_RE = /^ (?:(?:je|su|nije|nisu|se|bilo|bile|koj\p{L}*)(?![\p{L}])|(?:uključen|ispitan|pregledan|analiziran|obuhvaćen|prikupljen|utvrđ|pokaz|dokaz)\p{L}*)/u;
+
+function thingComplement(rest: string): string {
+  const parts: string[] = [];
+  let tail = rest;
+  while (parts.length < 4 && !COMPLEMENT_END_RE.test(tail)) {
+    const next = THING_COMPLEMENT_RE.exec(tail);
+    if (!next) break;
+    parts.push(next[0].trim());
+    tail = tail.slice(next[0].length);
+  }
+  return parts.join(' ');
+}
+
 const TOTAL_BEFORE_RE = new RegExp(
   '(?:sudjel(?:ovalo|ovao|ovala|ovali|uje)(?: je| su)?' +
     '|(?:anketiran|ispitan|intervjuiran)[aoie]?(?: je| su)?' +
-    '|(?:analiziran|pregledan)[aoe](?: je| su)?' +
+    '|(?:analiziran|pregledan)[aoe]?(?: je| su)?' +
     '|u (?:istraživanje|studiju|uzorak) (?:je |su )?(?:bilo )?uključen[aoie]?(?: je| su)?' +
     '|obuhva(?:tio|tilo|tila|ća|ćen[oa]?)(?: je| su)?' +
     '|uzor(?:ak|ku) od' +
@@ -91,6 +114,13 @@ const TOTAL_BEFORE_RE = new RegExp(
 /** Slabe oznake: isti oblik opisuje i cjelinu i dio nje. */
 const WEAK_PREPOSITION_RE = /(?:^|[^\p{L}])(?:[Nn]a(?: temelju)?|[Tt]emeljem) $/u;
 const WEAK_ANALYSIS_RE = /(?:^|[^\p{L}])[Aa]nalizom $/u;
+const WEAK_STUDY_ON_RE = /(?:^|[^\p{L}])[Ii]straživanje na $/u;
+/** "N = 84" je cjelina uzorka, a malo "n" moze biti i dio; broj mora biti uz uzorak ili ispitanike. */
+const N_NOTATION_RES = [
+  new RegExp(`[Uu]zor\\p{L}{0,8}(?: ispitanika| istraživanja)?\\s?:?\\s?\\(?\\s?([Nn])\\s?=\\s?${NUM}(?![\\p{L}\\p{N}]|[.,]\\d)`, 'u'),
+  new RegExp(`(?:^|[^\\p{L}\\p{N}])([Nn])\\s?=\\s?${NUM} (?:ispitanika|sudionika)(?![\\p{L}])`, 'u'),
+];
+const N_PART_RE = /od (?:toga|čega|kojih)|među|muškar|žen[ae]/iu;
 const PARTICIPLE_RE = /(?:^| )(?:ispitan|anketiran|pregledan|analiziran|proveden|obavljen|održan)\p{L}{0,3}(?= |$)/u;
 /** Dodatni i izdvojeni pregledi nisu cijeli uzorak. */
 const PART_OF_SAMPLE_RE = /dodatn|naknadn|posebno|detaljn|zasebn|zatim|potom|od (?:čega|toga|kojih)|među njima|najviše/iu;
@@ -114,7 +144,7 @@ const OTHERS_RE =
 const OTHERS_VERB_RE = /(?:^|[^\p{L}])prove(?:o|la|li)(?![\p{L}])(?! (?:sam|smo))/iu;
 const OWN_VERB_RE = /(?:^|[^\p{L}])(?:sam|smo) prove(?:o|la|li)/iu;
 const SUBGROUP_RE =
-  /skupin|grup[aeiu]|podskup|svak[aoi]|(?:^|[^\p{L}])po \p{Ll}+[iu](?![\p{L}])|pilot|predistraž|pretest|(?:prv|drug|treć)\p{L}* (?:istraživanj|val|faz|dijel)|(?:^|[^\p{L}])[Uu] (?:prvom|drugom|trećem)(?![\p{L}])/iu;
+  /skupin|grup[aeiu]|podskup|(?:prv|drug|treć|četvrt|posljednj|zadnj|glavn|početn|uvodn|preliminarn)\p{L}*[ -](?:krug|faz|val|mjerenj|dio|dijel|etap)|(?:^|[^\p{L}])(?:krug|faz|val|mjerenj|dio|dijel|etap)\p{L}{0,3} (?:\d|[IVX]+(?!\p{L})|[A-C](?!\p{L}))|\d\. (?:krug|faz|val|mjerenj|dio|etap)|svak[aoi]|(?:^|[^\p{L}])po \p{Ll}+[iu](?![\p{L}])|pilot|predistraž|pretest|(?:prv|drug|treć)\p{L}* (?:istraživanj|val|faz|dijel)|(?:^|[^\p{L}])[Uu] (?:prvom|drugom|trećem)(?![\p{L}])/iu;
 /** Odgovori na pojedino pitanje ili u pojedinom mjestu nisu cijeli uzorak. */
 const PARTIAL_RE = /pitanj|čestic|tvrdnj|varijabl|(?:^|[^\p{L}])[Uu] \p{Lu}\p{Ll}+ (?:je|su)(?![\p{L}])/u;
 const NAMED_STUDY_RE = /(?:istraživanj|studij)\p{L}* \p{Lu}\p{Ll}+/u;
@@ -287,15 +317,30 @@ function personClaims(written: string): PersonClaim[] {
       TOTAL_BEFORE_RE.test(before) ||
       (LEAD_BEFORE_AFTER_VERB_RE.test(before) && TOTAL_AFTER_RE.test(after)) ||
       (TOTAL_WORD_RE.test(before) && PARTICIPATION_RE.test(sentence));
-    const weak = !total && (WEAK_ANALYSIS_RE.test(before) || (WEAK_PREPOSITION_RE.test(before) && PARTICIPLE_RE.test(m[3].trim())));
+    const weak = !total && (WEAK_ANALYSIS_RE.test(before) || WEAK_STUDY_ON_RE.test(before) || (WEAK_PREPOSITION_RE.test(before) && PARTICIPLE_RE.test(m[3].trim())));
     if (!total && !weak) continue;
     const lemma = PERSON_MATCHERS.find(([, re]) => re.test(m[4]))?.[0];
+    if (lemma && THINGS.has(lemma)) {
+      group.length = 0;
+      const all = adjectives.filter((w) => !NEUTRAL_ADJECTIVE_RE.test(w)).map((w) => w.replace(/(?:ih|[ea])$/u, ''));
+      const complement = thingComplement(sentence.slice((m.index ?? 0) + m[0].length, (m.index ?? 0) + m[0].length + 80));
+      group.push(...all, ...(complement ? [complement] : []));
+    }
     const subject = `${m[3]}${m[4]}${qualifier && !NOT_QUALIFIER_RE.test(qualifier[1]) ? qualifier[0] : ''}`;
     if (lemma) found.push({ lemma, group: group.join(' '), raw: m[2], subject, weak });
   }
+  const extra = (raw: string, weak: boolean) => {
+    if (!found.some((f) => toInt(f.raw) === toInt(raw))) found.push({ lemma: 'ispitanik', group: '', raw, subject: '', weak });
+  };
   for (const re of [UZORAK_N_RE, TOTAL_NUMBER_RE]) {
     const n = re.exec(sentence);
-    if (n && !found.some((f) => toInt(f.raw) === toInt(n[1]))) found.push({ lemma: 'ispitanik', group: '', raw: n[1], subject: '' });
+    if (n) extra(n[1], false);
+  }
+  if (!N_PART_RE.test(sentence)) {
+    for (const re of N_NOTATION_RES) {
+      const n = re.exec(sentence);
+      if (n) extra(n[2], n[1] === 'n');
+    }
   }
   return found;
 }
@@ -306,7 +351,13 @@ function sampleKeys(claims: Array<Claim & { group?: string }>): Claim[] {
   for (const c of claims) {
     if (c.group) groups.set(c.key, (groups.get(c.key) ?? new Set()).add(c.group));
   }
-  return claims.map((c) => {
+  // Stvari: cim se dopune na dva mjesta razlikuju, nije sigurno da je rijec o istom skupu.
+  const series = new Map<string, Set<string>>();
+  for (const c of claims) {
+    if (THINGS.has(c.key.split('|')[1])) series.set(c.key, (series.get(c.key) ?? new Set()).add(c.group ?? ''));
+  }
+  return claims.filter((c) => (series.get(c.key)?.size ?? 1) === 1).map((c) => {
+    if (series.has(c.key)) return c.group ? { ...c, key: `${c.key}|${c.group}` } : c;
     const onlyInstitution = INSTITUTION_RE.test(c.group ?? '') && groups.get(c.key)?.size === 1;
     return c.group && !onlyInstitution ? { ...c, key: `${c.key}|${c.group}` } : c;
   });

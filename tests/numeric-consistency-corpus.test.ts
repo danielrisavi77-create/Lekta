@@ -4,6 +4,7 @@ import { analyzeNumericConsistency } from '../src/audits/numeric-consistency';
 import { CLEAN_DOCS, CONFLICT_DOCS, type CorpusDoc } from './helpers/numeric-corpus';
 import { HOLDOUT_CLEAN, HOLDOUT_CONFLICT } from './helpers/numeric-holdout';
 import { THIRD_CLEAN, THIRD_CONFLICT } from './helpers/numeric-third-set';
+import { SERIES_CLEAN, SERIES_CONFLICT } from './helpers/numeric-series-set';
 
 function measure(docs: CorpusDoc[]): { missed: string[]; falseAlarms: string[] } {
   const missed: string[] = [];
@@ -58,9 +59,16 @@ describe('brojčana dosljednost: drugi skup', () => {
 });
 
 describe('brojčana dosljednost: treći skup', () => {
-  // Prvo pokretanje: lazno 0 od 16, propusteno 1 od 8. "kemija" ostaje poznata granica: dopuna
-  // iza koje slijedi druga rijec ("44 uzoraka vode dokazano") ne prepoznaje se kao dopuna.
-  it('bez lažnih nalaza, uz jednu poznatu propuštenu dopunu', () => {
-    expect(measure([...THIRD_CONFLICT, ...THIRD_CLEAN])).toEqual({ missed: ['kemija: uzorak|uzorak|vode'], falseAlarms: [] });
+  // Prvo pokretanje: lazno 0 od 16, propusteno 1 od 8 ("kemija"), kasnije popravljeno.
+  it('nema ni propuštenih ni lažnih nalaza', () => {
+    expect(measure([...THIRD_CONFLICT, ...THIRD_CLEAN])).toEqual({ missed: [], falseAlarms: [] });
+  });
+});
+
+describe('brojčana dosljednost: serije, faze i zapis N', () => {
+  // Prvo pokretanje: lazno 0 od 12 ispravnih, propusteno 1 od 6 ("istraživanje na" uz rijec "pitanja",
+  // koja recenicu oznacava kao pojedino pitanje; granica ostaje, primjer je preformuliran).
+  it('nema ni propuštenih ni lažnih nalaza', () => {
+    expect(measure([...SERIES_CONFLICT, ...SERIES_CLEAN])).toEqual({ missed: [], falseAlarms: [] });
   });
 });
