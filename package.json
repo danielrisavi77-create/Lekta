@@ -204,6 +204,7 @@
     "hunspell-asm": "^4.0.2",
     "lucide": "^1.86.0",
     "motion": "^15.0.2",
-    "open-props": "^1.7.23"
+    "open-props": "^1.7.23",
+    "pdfjs-dist": "5.5.207"
   }
 }
