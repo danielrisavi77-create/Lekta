@@ -34221,6 +34221,11 @@
       "wordTarget": 5500,
       "wordTargetSource": "default",
       "rules": {
+        "font": [
+          "Times New Roman",
+          "Arial",
+          "Calibri"
+        ],
         "size": [
           12
         ],
@@ -34254,6 +34259,11 @@
       "wordTarget": 11000,
       "wordTargetSource": "default",
       "rules": {
+        "font": [
+          "Times New Roman",
+          "Arial",
+          "Calibri"
+        ],
         "size": [
           12
         ],
@@ -34384,7 +34394,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-24T13:56:26.555Z",
-  "generatedFromCommit": "999655497dfcf21157df6bf97b8617066f54e96e",
+  "generatedAt": "2026-12-24T17:27:37.625Z",
+  "generatedFromCommit": "9d0d3f54d01783fc46965844d47888988f9af810",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

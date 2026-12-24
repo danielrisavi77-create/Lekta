@@ -27173,8 +27173,18 @@
       "status": "verified",
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
-      "sourcePage": "Članak 4.",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Članak 4., PDF str. 2",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "ruleId": "zvu-specijalisticki--font",
+      "checkId": "font",
+      "label": "Font",
+      "status": "verified",
+      "fixerId": "font-fixer",
+      "autoFixable": true,
+      "sourcePage": "Članak 4., PDF str. 2",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "zvu-specijalisticki--font-size",
@@ -27183,8 +27193,8 @@
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "Članak 4.",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Članak 4., PDF str. 2",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "zvu-specijalisticki--line-spacing",
@@ -27193,8 +27203,8 @@
       "status": "verified",
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
-      "sourcePage": "Članak 4.",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Članak 4., PDF str. 2",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "zvu-specijalisticki--margins",
@@ -27203,15 +27213,15 @@
       "status": "verified",
       "fixerId": "margins-fixer",
       "autoFixable": true,
-      "sourcePage": "Članak 4.",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Članak 4., PDF str. 2",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "zvu-specijalisticki--element-caption-rules",
       "checkId": "element-caption-rules",
       "status": "verified",
-      "sourceId": "zvu-pravilnik-zavrsni-2015",
-      "sourcePage": "Prilog 2, Tehničko oblikovanje rada",
+      "sourceId": "zvu-pravilnik-zavrsni-diplomski-2023",
+      "sourcePage": "Prilog 1, Tehničko oblikovanje rada, PDF str. 8",
       "quote": "Naslov tablice, ili grafa piše se iznad tablice ili grafa. Naslov slike piše se ispod slike.",
       "value": {
         "captionPosition": {
@@ -27229,8 +27239,18 @@
       "status": "verified",
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
-      "sourcePage": "Članak 4.",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Članak 4., PDF str. 2",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "ruleId": "zvu-zavrsni--font",
+      "checkId": "font",
+      "label": "Font",
+      "status": "verified",
+      "fixerId": "font-fixer",
+      "autoFixable": true,
+      "sourcePage": "Članak 4., PDF str. 2",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "zvu-zavrsni--font-size",
@@ -27239,8 +27259,8 @@
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "Članak 4.",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Članak 4., PDF str. 2",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "zvu-zavrsni--line-spacing",
@@ -27249,8 +27269,8 @@
       "status": "verified",
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
-      "sourcePage": "Članak 4.",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Članak 4., PDF str. 2",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "zvu-zavrsni--margins",
@@ -27259,15 +27279,15 @@
       "status": "verified",
       "fixerId": "margins-fixer",
       "autoFixable": true,
-      "sourcePage": "Članak 4.",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Članak 4., PDF str. 2",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "zvu-zavrsni--element-caption-rules",
       "checkId": "element-caption-rules",
       "status": "verified",
-      "sourceId": "zvu-pravilnik-zavrsni-2015",
-      "sourcePage": "Prilog 2, Tehničko oblikovanje rada",
+      "sourceId": "zvu-pravilnik-zavrsni-diplomski-2023",
+      "sourcePage": "Prilog 1, Tehničko oblikovanje rada, PDF str. 8",
       "quote": "Naslov tablice, ili grafa piše se iznad tablice ili grafa. Naslov slike piše se ispod slike.",
       "value": {
         "captionPosition": {
