@@ -31,9 +31,9 @@ export async function withMutants<T>(files: MutantFile[], run: (mod: any) => T |
     const copies = new Map(files.map((f) => [withoutTs(slash(join(ROOT, f.relative))), slash(join(dir, basename(f.relative)))]));
     for (const f of files) {
       const original = readFileSync(join(ROOT, f.relative), 'utf8').replace(/\r\n/g, '\n');
-      const code = (f.mutate ?? ((s: string) => s))(original).replace(/from '(\.{1,2}\/[^']+)'/g, (_m, spec: string) => {
+      const code = (f.mutate ?? ((s: string) => s))(original).replace(/(from |^import )'(\.{1,2}\/[^']+)'/gm, (_m, head: string, spec: string) => {
         const target = slash(join(ROOT, dirname(f.relative), spec));
-        return `from '${copies.get(withoutTs(target)) ?? target}'`;
+        return `${head}'${copies.get(withoutTs(target)) ?? target}'`;
       });
       writeFileSync(copies.get(withoutTs(slash(join(ROOT, f.relative))))!, code);
     }
