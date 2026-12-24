@@ -5,7 +5,8 @@ import { focusResult } from '../shared/result-a11y'; // BL-P1-02: fokus + SR-naj
 import { createAnimationRegistry } from '../shared/animation-registry';
 import { awaitAbortable } from '../shared/await-abortable';
 import { createAuthCompletion } from '../auth/auth-completion';
-import { createAnonymousSessionFlight, resolveAccessTokenOrAnonymous, sessionCanCheckout, CHECKOUT_EMAIL_REQUIRED_MSG } from '../auth/anonymous-session-flight';
+import { accessTokenWithFailure, createAnonymousSessionFlight, sessionCanCheckout, CHECKOUT_EMAIL_REQUIRED_MSG } from '../auth/anonymous-session-flight';
+import { handleRepairHistoryClick } from './repair-history-actions';
 import { renderRepairHistoryView } from './repair-history-view';
 import { setSiteChromePlate } from '../shared/site-chrome';
 // BL-P0-05-4: DOCX parser se uvozi LIJENO (dinamicki import) tek nakon odabira datoteke,
@@ -638,7 +639,7 @@ async function renderRepairHistoryList(){
  const el=$('#repairHistoryList');if(!el)return false;
  const loadId=++_repairHistoryLoad;
  return renderRepairHistoryView(el,{
-  isCurrent:()=>loadId===_repairHistoryLoad,authConfigured:authConfigured(),ensureAccessToken,
+  isCurrent:()=>loadId===_repairHistoryLoad,access:accessAttempt,
   openAuth:()=>openAuth(),
   fetchJobs:(token,signal)=>fetchRepairJobs(repairHistoryConfig(),token,signal),
   includeCorpusContributions:productionConfig?.corpusContribution===true,
@@ -647,12 +648,12 @@ async function renderRepairHistoryList(){
   escape:escapeHtml,refreshIcons:()=>window.__lektaIcons?.(),
  });
 }
-async function handleRepairHistoryAction(e: any){const dl=e.target.closest('[data-repair-download]'),del=e.target.closest('[data-repair-del]'),cw=e.target.closest('[data-corpus-withdraw]');if(!dl&&!del&&!cw)return;
- if(cw){const cid=cw.dataset.corpusWithdraw;if(!confirm('Povući privolu za prilog korpusu? Pseudonimizirana kopija bit će obrisana sa servera.'))return;const t: any=await ensureAccessToken();if(authConfigured()&&!t){openAuth(()=>renderRepairHistoryList());return}cw.disabled=true;const cc=await loadCorpusContribClient();const out=await cc.withdrawCorpusContribution(cc.corpusContributionConfigFrom(productionConfig),t||'',cid);if(out.ok){toast('Privola je povučena, kopija je obrisana.');void renderRepairHistoryList()}else{cw.disabled=false;toast('Povlačenje trenutačno nije moguće.')}return}const token: any=await ensureAccessToken();if(authConfigured()&&!token){openAuth(()=>renderRepairHistoryList());return}if(dl){const path=dl.dataset.path,orig=dl.textContent;dl.disabled=true;dl.textContent='Pripremam…';
-  // RE-39: a.click() NAKON awaita cesto je popup-blokiran (nema vise svjeze korisnicke geste iza sebe).
-  // Prazan tab se otvara SINKRONO, dok gesta jos vrijedi; URL se upisuje tek kad ga dobijemo.
-  const win=window.open('','_blank');
-  try{let url=await signRepairDownload(repairHistoryConfig(),token||'',path);url+=(url.includes('?')?'&':'?')+'download='+encodeURIComponent(dl.dataset.name||'popravljeno.docx');if(win){win.location.href=url}else{const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';a.click()}}catch(err: any){if(win)win.close();toast('Preuzimanje trenutačno nije moguće.')}finally{dl.disabled=false;dl.textContent=orig}return}if(del){const id=del.dataset.repairDel;if(!confirm('Trajno obrisati ovaj popravak? Original i popravljena datoteka bit će uklonjeni sa servera.'))return;del.disabled=true;const out=await deleteRepairJob(repairHistoryConfig(),token||'',id);if(out.ok){toast('Popravak je obrisan.');void renderRepairHistoryList()}else{del.disabled=false;toast('Brisanje trenutačno nije moguće.')}return}}
+function handleRepairHistoryAction(e: any){return handleRepairHistoryClick(e,{
+ access:accessAttempt,openAuth,reload:()=>void renderRepairHistoryList(),toast,
+ signDownload:(token,path)=>signRepairDownload(repairHistoryConfig(),token,path),
+ deleteJob:(token,id)=>deleteRepairJob(repairHistoryConfig(),token,id),
+ withdrawConsent:async(token,id)=>{const cc=await loadCorpusContribClient();return cc.withdrawCorpusContribution(cc.corpusContributionConfigFrom(productionConfig),token,id)},
+})}
 // Zapis smije nositi samo fakultet: ustanova se tada cita iz kataloga, a bez oba odabir ostaje.
 function selectInstitution(p: any){const id=p.institution||allUnits().find(u=>u.id===p.unit)?.institutionId;if(id){setOptionIfExists($('#institutionSelect'),id);populateUnits()}}
 function applySelectionIds(p: any={}){selectInstitution(p);setOptionIfExists($('#unitSelect'),p.unit);populatePrograms();setOptionIfExists($('#programSelect'),p.program);if(!_restoringSessionProfile&&p.unit&&!p.program)requireStudyChoice($('#programSelect'));setOptionIfExists($('#workType'),p.workType);populateVariants();setOptionIfExists($('#workVariant'),p.variant);populateDepartments();setOptionIfExists($('#departmentSelect'),p.department);populateMethodology();setOptionIfExists($('#methodologySelect'),p.methodology);syncProfileContext(p)}
@@ -1492,7 +1493,7 @@ function authConfigured(){const c=authConfig();return!!(c.supabaseUrl&&c.anonKey
 // inace null (nema vise statickog tokena; nekonfigurirano okruzenje nema pristup).
 async function resolveAccessToken(){if(authConfigured()){try{return await getValidAccessToken(authConfig(),authStore)}catch(e: any){return null}}return null}
 /* Tiha anon prijava za popravak/povijest; user_id nosi RLS, storage i brisanje. Admin/kupnja traze osobni racun. */
-async function ensureAccessToken(signal?: AbortSignal){return resolveAccessTokenOrAnonymous(authConfigured(),resolveAccessToken,authStore.load,s=>anonymousSessionFlight.run(s),signal)}
+function accessAttempt(signal?: AbortSignal){return accessTokenWithFailure(authConfigured(),async f=>(await loadAuthClient()).getValidAccessToken(authConfig(),authStore,fetch,Date.now(),f),authStore.load,anonymousSessionFlight,signal)}
 // Referral (pozovi-prijatelja, 0013): kod se hvata iz ?ref na ucitavanju (safeStorage, prezivi
 // email-potvrdu u novom tabu), veze se na signup nakon OTP prijave, a share sekcija se prikaze na
 // ekranu 6 ako korisnik ima referral_code (prva kupnja). Sve preko service role u Edge Functionima.
@@ -1787,6 +1788,7 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
  const poslan: any={file,wrap,items,textItems,result:r};
  const localRepairConfirmations=new Map<string,{confirmationText:string;confirmedAt:string}>();
  async function go(confirmedMismatch: boolean, recoveryRetry=false){
+  const noAccess=(code: string)=>RP.renderRepairRecovery(summary,RP.recoveryFor({kind:'access',code},repairOutcomeUnknown?'after-send':'before-send'),{retry:()=>go(confirmedMismatch,repairOutcomeUnknown),openJobs:repairOutcomeUnknown?openRepairHistory:null},escapeHtml);
   if(lockButton||inFlight||(repairOutcomeUnknown&&!recoveryRetry))return;
   inFlight=true;
   const orig=btn.textContent;
@@ -1801,9 +1803,10 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
   if(!chosenItems.length){setSummary('<strong>Odaberi barem jednu stavku za popravak.</strong>');return}
   // Bez trenja: anonimna sesija se otvara tiho. Pad na e-mail prijavu samo ako anonimne nisu ukljucene.
   btn.textContent='Provjeravam prijavu…';
-  const token: any=await awaitAbortable(ensureAccessToken(authController.signal),authController.signal);
+  const {token,failure}=await awaitAbortable(accessAttempt(authController.signal),authController.signal);
   clearTimeout(authTimer);
-  if(authConfigured()&&!token){openAuth(()=>go(confirmedMismatch,repairOutcomeUnknown));return}
+  if(failure==='sign_in_required'){openAuth(()=>go(confirmedMismatch,repairOutcomeUnknown));return}
+  if(failure){noAccess(failure);return}
   btn.textContent='Šaljem na server…';
   try{
    // Zahvat u tekst ide SAMO ako je korisnik za tu stavku izricito kvacnuo "Primijeni".
@@ -1998,7 +2001,7 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
    }
    else{setSummary('Popravak trenutačno nije dostupan. Pokušaj ponovno za koji trenutak.')}
    }catch(e: any){console.error('Server repair:',e);setSummary('Greška pri popravku na serveru. Ručne upute iznad i dalje vrijede.')}
-  }catch(e: any){console.error('Provjera prijave za popravak:',e);if(authController.signal.aborted){const recovery=repairOutcomeUnknown?{action:'check-existing-job' as const,retryAllowed:false,message:'Provjera prijave trajala je predugo. Prethodni popravak možda je još u obradi. Prvo učitaj Moje popravke prije novog pokušaja.'}:{action:'retry' as const,retryAllowed:true,message:'Provjera prijave trajala je predugo. Popravak nije poslan; provjeri vezu i pokušaj ponovno.'};RP.renderRepairRecovery(summary,recovery,{retry:()=>go(confirmedMismatch,repairOutcomeUnknown),openJobs:repairOutcomeUnknown?openRepairHistory:null},escapeHtml)}else setSummary('Provjera prijave nije uspjela. Provjeri vezu i pokušaj ponovno.')}
+  }catch(e: any){console.error('Provjera prijave za popravak:',e);if(authController.signal.aborted)noAccess('timeout');else setSummary('Provjera prijave nije uspjela. Provjeri vezu i pokušaj ponovno.')}
   finally{
    clearTimeout(authTimer);
    inFlight=false;

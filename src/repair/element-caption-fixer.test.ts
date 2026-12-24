@@ -20,10 +20,10 @@ function target() {
   };
 }
 
-async function docx() {
+async function docx(xml = documentXml) {
   const enc = new TextEncoder();
   return writeZip([
-    { name: 'word/document.xml', data: enc.encode(documentXml) },
+    { name: 'word/document.xml', data: enc.encode(xml) },
     { name: 'word/styles.xml', data: enc.encode('<w:styles><w:style w:styleId="Normal"/></w:styles>') },
   ]);
 }
@@ -38,7 +38,9 @@ describe('element-caption-fixer', () => {
     // RE-58: broj vise NIJE SEQ polje nego obican tekst u sidru (vidi komentar uz fieldXml).
     expect(xml).not.toContain('SEQ Tablica');
     expect(xml).toContain('w:name="LektaCaption_element_table_test"');
-    expect(xml).toContain('TOC \\h \\z \\c "Tablica"');
+    // Popis skuplja samo SEQ natpise, a REF trazi broj kao tekst: uz uputu popis se ne umece, ne ostaje prazan.
+    expect(xml).not.toContain('TOC \\h');
+    expect(result.skippedActions?.caption).toHaveLength(1);
     expect(xml).toContain('REF LektaCaption_element_table_test');
     expect(xml).toContain('Rezultati ankete</w:t>');
     expect(xml).toContain('<w:tbl><w:tr><w:tc><w:p><w:r><w:t>Podatak</w:t>');
@@ -47,7 +49,8 @@ describe('element-caption-fixer', () => {
 
   it('odbija promijenjeno sidro i druga primjena je already-ok', async () => {
     const params = { version: 1 as const, elements: [target()], labels: { table: 'Tablica' }, lists: [{ kind: 'table' as const, title: 'Popis tablica', placement: 'before-intro' as const }] };
-    const first = await applyFixers(await docx(), [{ fixerId: 'element-caption-fixer', ruleId: 'caption', params }]);
+    const first = await applyFixers(await docx(documentXml.replace('<w:body>', '<w:body><w:p><w:r><w:t>Uvod</w:t></w:r></w:p>')), [{ fixerId: 'element-caption-fixer', ruleId: 'caption', params }]);
+    expect(new TextDecoder().decode((await readZip(first.docxBytes)).find((entry) => entry.name === 'word/document.xml')!.data)).toContain('SEQ Tablica');
     const second = await applyFixers(first.docxBytes, [{ fixerId: 'element-caption-fixer', ruleId: 'caption', params }]);
     expect(second.skippedReasons.caption).toBe('already-ok');
     expect(second.docxBytes).toEqual(first.docxBytes);

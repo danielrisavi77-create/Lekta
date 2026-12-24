@@ -1,11 +1,12 @@
+import type { AccessAttempt } from '../auth/anonymous-session-flight';
+import type { AccessFailure } from '../auth/session';
 import { awaitAbortable } from '../shared/await-abortable';
 import type { CorpusContributionRef } from '../report/corpus-contribution-client';
 import type { RepairJob } from '../report/repair-history';
 
 export interface RepairHistoryViewDeps {
   isCurrent: () => boolean;
-  authConfigured: boolean;
-  ensureAccessToken: (signal: AbortSignal) => Promise<string | null>;
+  access: (signal: AbortSignal) => Promise<AccessAttempt>;
   openAuth: () => Promise<boolean>;
   fetchJobs: (token: string, signal: AbortSignal) => Promise<RepairJob[]>;
   includeCorpusContributions: boolean;
@@ -14,6 +15,19 @@ export interface RepairHistoryViewDeps {
   formatChanges: (count: number) => string;
   escape: (value: string) => string;
   refreshIcons: () => void;
+}
+
+/** Uzrok za studenta kad pristupni token nije dobiven; radnju koja nije uspjela imenuje pozivatelj. */
+const ACCESS_CAUSE: Record<AccessFailure, string> = {
+  unavailable: 'Poslužitelj trenutačno nije dostupan. Provjeri vezu i pokušaj ponovno.',
+  rate_limited: 'Previše pokušaja u kratkom vremenu. Pričekaj nekoliko minuta pa pokušaj ponovno.',
+  captcha: 'Provjera da nisi robot nije prošla. Ako koristiš blokator sadržaja, dopusti challenges.cloudflare.com pa pokušaj ponovno.',
+  sign_in_required: 'Prijavi se pa pokušaj ponovno.',
+  unknown: 'Pokušaj ponovno za koji trenutak.',
+};
+
+export function accessCause(failure: AccessFailure): string {
+  return ACCESS_CAUSE[failure];
 }
 
 const HISTORY_TIMEOUT_MS = 30_000;
@@ -41,9 +55,13 @@ export async function renderRepairHistoryView(el: HTMLElement, deps: RepairHisto
   const timer = setTimeout(() => controller.abort(), HISTORY_TIMEOUT_MS);
   el.innerHTML = '<div class="empty">Učitavam…</div>';
   try {
-    const token = await awaitAbortable(deps.ensureAccessToken(controller.signal), controller.signal);
+    const { token, failure } = await awaitAbortable(deps.access(controller.signal), controller.signal);
     if (!deps.isCurrent()) return false;
-    if (deps.authConfigured && !token) {
+    if (failure && failure !== 'sign_in_required') {
+      el.innerHTML = `<div class="empty">Popravke trenutačno nije moguće učitati. ${deps.escape(accessCause(failure))}</div>`;
+      return false;
+    }
+    if (failure) {
       el.innerHTML = '<div class="empty">Za pregled popravaka potrebna je prijava.</div>';
       // Human login is not part of the network load deadline. After sign-in, continue this same
       // check so the recovery button learns whether the job list actually loaded.

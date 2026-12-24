@@ -19,8 +19,7 @@ describe('renderRepairHistoryView', () => {
       let corpusSignal: AbortSignal | null = null;
       const deps: RepairHistoryViewDeps = {
         isCurrent: () => true,
-        authConfigured: true,
-        ensureAccessToken: async () => 'user-jwt',
+        access: async () => ({ token: 'user-jwt', failure: null }),
         openAuth: async () => true,
         fetchJobs: async () => [job],
         includeCorpusContributions: true,
@@ -61,8 +60,7 @@ describe('renderRepairHistoryView', () => {
       const fetchJobs = vi.fn(async () => [job]);
       const deps: RepairHistoryViewDeps = {
         isCurrent: () => true,
-        authConfigured: true,
-        ensureAccessToken: async () => signedIn ? 'user-jwt' : null,
+        access: async () => signedIn ? { token: 'user-jwt', failure: null } : { token: null, failure: 'sign_in_required' },
         openAuth,
         fetchJobs,
         includeCorpusContributions: false,
@@ -104,7 +102,7 @@ describe('Moji popravci govore istinu o cuvanju', () => {
   it('prazno stanje ne upucuje na gumb kojeg nema', async () => {
     const el = document.createElement('div');
     await renderRepairHistoryView(el, {
-      isCurrent: () => true, authConfigured: true, ensureAccessToken: async () => 'jwt', openAuth: async () => true,
+      isCurrent: () => true, access: async () => ({ token: 'jwt', failure: null }), openAuth: async () => true,
       fetchJobs: async () => [], includeCorpusContributions: false, fetchCorpusContributions: async () => [],
       tierLabel: () => '', formatChanges: () => '', escape: (v) => v, refreshIcons: () => {},
     });

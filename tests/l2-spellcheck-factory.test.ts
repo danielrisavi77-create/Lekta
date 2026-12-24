@@ -2,25 +2,39 @@
 /**
  * L2 (DAN-1628): tvornica hrvatske pravopisne provjere u spellcheck-runner.ts. Postavljena tvornica zamjenjuje
  * Lektin Hunspell pogon (bez WASM-a i rjecnika), provjernik se ucitava jednom, greska dopusta ponovni pokusaj,
- * a nova tvornica odbacuje stari provjernik. Gard: runner nema staticki `?url` uvoz rjecnika ni izravan fetch.
+ * a nova tvornica odbacuje stari provjernik. DAN-1658: runner sam nema zadani pogon (registrira ga
+ * spellcheck-lekta.ts), 'disabled' ga gasi i nakon registracije, a nedostupnost je odbijeno obecanje.
+ * Gard: graf uvoza runnera ne dosegne rjecnik, zadani pogon ni hunspell-asm.
  */
-import { readFileSync } from 'node:fs';
-import { resolve } from 'node:path';
+import { existsSync, readFileSync } from 'node:fs';
+import { dirname, relative, resolve } from 'node:path';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 const RUNNER = 'src/audits/spellcheck-runner.ts';
+const LEKTA = 'src/audits/spellcheck-lekta.ts';
+const TESKO = /spellcheck-default-loader|hr-dict|hunspell-asm/;
 
-/** Problemi izvora runnera: zadani pogon mora ostati u zasebnom, dinamicki ucitanom modulu. */
-function spellcheckRunnerProblems(src: string): string[] {
-  const code = src.replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '');
-  const out: string[] = [];
-  if (/^\s*import\s[^;]*\?url['"]/m.test(code)) out.push('runner staticki uvozi ?url asset');
-  if (/^\s*import\s[^;]*from\s+['"]\.\/spellcheck-default-loader['"]/m.test(code)) out.push('runner staticki uvozi zadani pogon');
-  if (/(?<![\w.])fetch\s*\(/.test(code)) out.push('runner izravno zove fetch');
-  if (!/await import\('\.\/spellcheck-default-loader'\)/.test(code)) out.push('zadani pogon se ne ucitava dinamicki');
-  if (!/if \(_factory\) return _factory\(\);/.test(code)) out.push('postavljena tvornica nema prednost');
-  return out;
+/** Svi specifikatori (staticki, dinamicki i re-export; bez `import type`) dosegnuti iz ulaza. */
+function dosegnuto(entry: string, source: (path: string) => string = (p) => readFileSync(p, 'utf8')): string[] {
+  const seen = new Set<string>();
+  const queue = [resolve(process.cwd(), entry)];
+  const specs: string[] = [];
+  while (queue.length) {
+    const file = queue.shift()!;
+    if (seen.has(file)) continue;
+    seen.add(file);
+    const code = source(file).replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '').replace(/import\s+type\s[^;]*;/g, '');
+    for (const m of code.matchAll(/(?:\bfrom|\bimport)\s*\(?\s*['"]([^'"]+)['"]/g)) {
+      const spec = m[1]!;
+      specs.push(spec);
+      if (!spec.startsWith('.')) continue;
+      const next = [`${resolve(dirname(file), spec)}.ts`, resolve(dirname(file), spec)].find((c) => c.endsWith('.ts') && existsSync(c));
+      if (next) queue.push(next);
+    }
+  }
+  return specs;
 }
+const teski = (specs: string[]) => specs.filter((s) => TESKO.test(s));
 
 const fake = (bad: string[]) => ({ correct: (w: string) => !bad.includes(w.toLowerCase()), suggest: () => ['ispravno'] });
 
@@ -59,22 +73,48 @@ describe('tvornica provjernika', () => {
   });
 });
 
-describe('gard izvora runnera', () => {
-  const real = readFileSync(resolve(process.cwd(), RUNNER), 'utf8').replace(/\r\n?/g, '\n');
-  it('baseline: stvarni runner nema nijedan problem', () => {
-    expect(spellcheckRunnerProblems(real)).toEqual([]);
+describe('bez pravopisa (DAN-1658)', () => {
+  const ODLOMCI = [{ index: 1, text: 'Ovo je krivo napisano.' }];
+
+  it('sam runner nema zadani pogon: odbija, nikad ne vraca prazan popis nalaza', async () => {
+    const runner = await import('../src/audits/spellcheck-runner');
+    await expect(runner.runHrSpellcheck(ODLOMCI)).rejects.toThrow('Pravopisna provjera nije dostupna.');
   });
-  it('MUTACIJA: staticki ?url uvoz rjecnika natrag u runner obara gard', () => {
-    const m = `import affUrl from './hr-dict/hr_HR.aff?url';\n${real}`;
-    expect(spellcheckRunnerProblems(m)).toEqual(['runner staticki uvozi ?url asset']);
+
+  it("'disabled' gasi i registriranu zadanu tvornicu; null je vraca", async () => {
+    const runner = await import('../src/audits/spellcheck-runner');
+    const zadana = vi.fn(async () => fake(['krivo']));
+    runner.registerDefaultHrChecker(zadana);
+    await runner.loadHrChecker();
+    runner.setHrCheckerFactory('disabled');
+    await expect(runner.runHrSpellcheck(ODLOMCI)).rejects.toThrow('Pravopisna provjera nije dostupna.');
+    expect(zadana).toHaveBeenCalledTimes(1);
+    runner.setHrCheckerFactory(null);
+    expect((await runner.runHrSpellcheck(ODLOMCI)).findings.map((f) => f.word)).toContain('krivo');
+    expect(zadana).toHaveBeenCalledTimes(2);
   });
-  it('MUTACIJA: tvornica bez prednosti (uvijek zadani pogon) obara gard', () => {
-    const m = real.replace('  if (_factory) return _factory();\n', '');
-    expect(m).not.toBe(real);
-    expect(spellcheckRunnerProblems(m)).toEqual(['postavljena tvornica nema prednost']);
+
+  it('Lektin ulaz registrira zadani pogon', async () => {
+    const build = vi.fn(async () => fake(['krivo']));
+    vi.doMock('../src/audits/spellcheck-default-loader', () => ({ buildDefaultHrChecker: build }));
+    const lekta = await import('../src/audits/spellcheck-lekta');
+    expect((await lekta.runHrSpellcheck(ODLOMCI)).findings.map((f) => f.word)).toContain('krivo');
+    expect(build).toHaveBeenCalledTimes(1);
+    vi.doUnmock('../src/audits/spellcheck-default-loader');
   });
-  it('MUTACIJA: staticki uvoz zadanog pogona obara gard', () => {
-    const m = `import { buildDefaultHrChecker } from './spellcheck-default-loader';\n${real}`;
-    expect(spellcheckRunnerProblems(m)).toEqual(['runner staticki uvozi zadani pogon']);
+});
+
+describe('gard: graf uvoza runnera', () => {
+  it('runner ne dosegne rjecnik, zadani pogon ni hunspell-asm', () => {
+    expect(teski(dosegnuto(RUNNER))).toEqual([]);
+  });
+  it('kontrola: graf Lektinog ulaza ih dosegne', () => {
+    expect(teski(dosegnuto(LEKTA))).toEqual(expect.arrayContaining(['./spellcheck-default-loader', './hr-dict/hr_HR.aff?url', './hr-dict/hr_HR.dic?url', 'hunspell-asm']));
+  });
+  it('MUTACIJA: dinamicki uvoz zadanog pogona natrag u runner obara gard', () => {
+    const runner = resolve(process.cwd(), RUNNER);
+    const specs = dosegnuto(RUNNER, (p) => readFileSync(p, 'utf8') + (p === runner ? "\nvoid import('./spellcheck-default-loader');\n" : ''));
+    expect(relative(process.cwd(), runner)).toBe(RUNNER);
+    expect(teski(specs)).toContain('./spellcheck-default-loader');
   });
 });
