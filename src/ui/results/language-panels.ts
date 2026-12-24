@@ -93,11 +93,10 @@ async function runExistenceCheck(refs: any[],resultRef?: any){if(_existCheckRunn
 function existenceVerdictsFor(r: any){return _existenceVerdicts&&_existenceVerdicts.result===r?_existenceVerdicts.verdicts:null}
 // Brojke koje se ne slazu (uzorak, intervjui, razdoblje, udio, zbroj). Bez nalaza nema bloka.
 function renderNumericConsistency(r: any){
-  const anchor=$('#submissionLintSummary');if(!anchor)return;
-  let el=$('#numericConsistencySummary');
+  // Mjesto je staticko u rad/index.html, kartica "Struktura i elementi".
+  const el=$('#numericConsistencySummary');if(!el)return;
   const items=(r.details?.numericConsistency?.conflicts||[]).map(describeNumericConflict).filter(Boolean);
-  if(!items.length){if(el){el.classList.add('hidden');el.innerHTML=''}return}
-  if(!el){el=document.createElement('div');el.id='numericConsistencySummary';anchor.after(el)}
+  if(!items.length){el.classList.add('hidden');el.innerHTML='';return}
   el.classList.remove('hidden');
   const rows=items.slice(0,20).map((t: any)=>`<div class="legal-problem"><strong>Odlomak ${t.paragraphIndexes.join(', ')} · ${escapeHtml(t.title)}</strong>${recipeUnlocked()?escapeHtml(t.message):''}</div>`).join('');
   const gated=paywallGateActive(),body=gated?paywallLockHtml('Pojedinačne brojke koje se ne slažu, s vrijednostima i mjestom'):`<div class="legal-problem-list">${rows}</div>`;

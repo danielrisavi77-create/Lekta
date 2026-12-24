@@ -27,7 +27,7 @@ async function analyze(paragraphs: ParaSpec[]): Promise<any> {
 }
 
 function panel(result: any, opts: { unlocked?: boolean; gated?: boolean } = {}): HTMLElement | null {
-  document.body.innerHTML = '<div id="submissionLintSummary"></div>';
+  document.body.innerHTML = '<div id="numericConsistencySummary" class="hidden"></div>';
   createLanguagePanels({
     $: (s: string) => document.querySelector(s),
     trackEvent: () => undefined,
@@ -78,9 +78,14 @@ describe('brojke koje se ne slažu u proizvodu', () => {
     expect(panel(bad, { gated: true })!.querySelector('.lock')).not.toBeNull();
   });
 
+  it('stranica ima mjesto za blok u kartici strukture', () => {
+    expect(readFileSync('rad/index.html', 'utf8')).toMatch(/id="tab-structure"[^]{0,300}id="numericConsistencySummary"/);
+  });
+
   it('ispravan rad nema bloka', async () => {
     const good = await analyze([{ text: 'U istraživanju je sudjelovalo 120 ispitanika.' }, { text: 'Uzorak čini 120 ispitanika.' }]);
-    expect(panel(good)).toBeNull();
+    expect(panel(good)!.classList.contains('hidden')).toBe(true);
+    expect(panel(good)!.innerHTML).toBe('');
   });
 
   it('stara usporedba po tehničkom pojmu ne prikazuje se studentu', () => {
