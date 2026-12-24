@@ -17413,8 +17413,8 @@
         "scoredMachineCheckable": 12,
         "scoredTotal": 12,
         "bulkPending": 0,
-        "offeredRepairOptions": 4,
-        "facultySpecificRepairOptions": 4,
+        "offeredRepairOptions": 5,
+        "facultySpecificRepairOptions": 5,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -17446,8 +17446,8 @@
         "scoredMachineCheckable": 12,
         "scoredTotal": 12,
         "bulkPending": 0,
-        "offeredRepairOptions": 4,
-        "facultySpecificRepairOptions": 4,
+        "offeredRepairOptions": 5,
+        "facultySpecificRepairOptions": 5,
         "realDocxSamples": 0
       },
       "blockedReasons": [],

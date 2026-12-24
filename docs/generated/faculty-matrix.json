@@ -35725,13 +35725,15 @@
         "zvu-zavrsni",
         "zvu-specijalisticki"
       ],
-      "offeredOptionCount": 8,
-      "mappedOptionCount": 8,
+      "offeredOptionCount": 10,
+      "mappedOptionCount": 10,
       "ruleIds": [
+        "zvu-specijalisticki--font",
         "zvu-specijalisticki--font-size",
         "zvu-specijalisticki--line-spacing",
         "zvu-specijalisticki--margins",
         "zvu-specijalisticki--paper-size",
+        "zvu-zavrsni--font",
         "zvu-zavrsni--font-size",
         "zvu-zavrsni--line-spacing",
         "zvu-zavrsni--margins",
@@ -35791,9 +35793,10 @@
             "final"
           ],
           "profileStatus": "partial",
-          "offeredOptionCount": 4,
-          "mappedOptionCount": 4,
+          "offeredOptionCount": 5,
+          "mappedOptionCount": 5,
           "ruleIds": [
+            "zvu-zavrsni--font",
             "zvu-zavrsni--font-size",
             "zvu-zavrsni--line-spacing",
             "zvu-zavrsni--margins",
@@ -35849,9 +35852,10 @@
             "graduate"
           ],
           "profileStatus": "partial",
-          "offeredOptionCount": 4,
-          "mappedOptionCount": 4,
+          "offeredOptionCount": 5,
+          "mappedOptionCount": 5,
           "ruleIds": [
+            "zvu-specijalisticki--font",
             "zvu-specijalisticki--font-size",
             "zvu-specijalisticki--line-spacing",
             "zvu-specijalisticki--margins",
@@ -35898,8 +35902,8 @@
   "summary": {
     "facultyCount": 137,
     "profileCount": 500,
-    "offeredOptionCount": 2075,
-    "mappedOptionCount": 2075,
+    "offeredOptionCount": 2077,
+    "mappedOptionCount": 2077,
     "realDocxSampleCount": 7,
     "facultiesWithRealDocx": 5,
     "facultiesWithoutRealDocx": 132,
