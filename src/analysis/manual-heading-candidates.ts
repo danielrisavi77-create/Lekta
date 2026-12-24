@@ -1,4 +1,5 @@
 import { extractReferences } from '../citations/author-year';
+import { brokenTocRows, isMeasurementLine, isTypedFootnote } from '../repair/non-heading-lines';
 
 /**
  * Kandidati za rucno oblikovan naslov (`structure.heading.word-styles`): numeriran kratak odlomak
@@ -18,13 +19,15 @@ export interface HeadingCandidateParagraph {
   index?: number;
   headingLevel?: number | null;
   styleName?: string | null;
+  /** Mjesto u tablici; celija nije naslov. */
+  cell?: unknown;
 }
 
 const YEAR_OR_NO_DATE = /\b(?:1[5-9]|20)\d{2}[a-z]?\b|\((?:b\.g\.|b\.d\.|n\.d\.|s\.a\.)\)/i;
 const ENDS_LIKE_ENTRY = /[.)\]]\s*$/;
 const HAS_LINK = /https?:\/\/|doi:|doi\.org/i;
 /** Redak rucno pisanog sadrzaja ("1. Uvod ........ 3" ili tabulator i broj stranice) nije naslov. */
-const TOC_LINE = /(?:\.{4,}|\u2026{2,}|\t)\s*(?:\d{1,4}|[ivxlc]+)\s*$/i;
+const TOC_LINE = /(?:\.{3,}|\u2026|\t)\s*(?:\d{1,4}|[ivxlc]+)\s*$/i;
 const NUMBERED_SHORT = /^\d+(?:\.\d+)*\.?\s+[\p{Lu}]/u;
 
 function looksLikeBibEntry(text: string): boolean {
@@ -38,7 +41,9 @@ export function manualHeadingCandidates<P extends HeadingCandidateParagraph>(par
       .flatMap((e: { ps: number[] }) => e.ps.map((n) => n - 1))
       .filter((i: number) => looksLikeBibEntry(String(paragraphs[i]?.text || ''))),
   );
+  const tocRows = brokenTocRows(paragraphs);
   const candidates = paragraphs.filter((p, i) => !bibEntryParagraphs.has(i) && !p.headingLevel
+    && !p.cell && !tocRows.has(i) && !isMeasurementLine(p.text) && !isTypedFootnote(p.text)
     && !/^toc/i.test(p.styleName || '') && !/sadrzaj|contents/i.test(p.styleName || '')
     && !TOC_LINE.test(p.text) && NUMBERED_SHORT.test(p.text) && p.text.length < 140);
   return { candidates, refData };
