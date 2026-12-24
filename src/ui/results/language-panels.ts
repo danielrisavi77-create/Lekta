@@ -10,6 +10,7 @@ import { KIND_LABELS_HR, KIND_DOCUMENT_WIDE } from '../../tools/typo-lint';
 import { SUBMISSION_LABELS_HR } from '../../audits/submission-lint';
 import { GRAMMAR_KIND_LABELS } from '../../audits/grammar-hr-labels';
 import { VERDICT_BADGE, existenceCellHtml, existenceEventProps, summarizeVerification, restoreVerificationFocus } from '../../citations/verify-badges';
+import '../../config/network-browser';
 
 interface LanguagePanelDeps {
   $: (selector: string) => any;
@@ -49,7 +50,7 @@ async function runSpellcheckHrUi(paras: any[],r: any){
  const announce=(m: string)=>{const s=$('#spellcheckStatus');if(s)s.textContent=m};
  setBtn('Učitavam rječnik…',true);announce('Učitavam hrvatski rječnik…');
  try{
-  const {runHrSpellcheck}=await import('../../audits/spellcheck-runner');
+  const {runHrSpellcheck}=await import('../../audits/spellcheck-lekta');
   setBtn('Provjeravam…',true);announce('Provjeravam pravopis…');
   const res=await runHrSpellcheck(paras);
   // Provjera traje, a korisnik smije u medjuvremenu otvoriti drugi rad: nalazi ne idu u tudji izvjestaj.

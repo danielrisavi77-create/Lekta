@@ -1247,12 +1247,15 @@ a.ks-red-btn:hover{color:#F7F3E8}
 /* Korak 2: unos pa ishod. Cetiri puna polja bez naslova grupa (legende ostaju citacima ekrana),
    objasnjenja bez vlastitih crta, a sve o profilu u JEDNOJ kartici na dnu. */
 #profileSheet .wizard-col-profile .form-grid{grid-template-columns:1fr}
+/* Poruka uz polje koje nedostaje nakon "Gotovo" (src/ui/profile-sheet.ts). */
+.field-error{margin:0;font:600 12px/1.4 var(--sans);color:var(--danger)}
 #citationScoring label{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:650;cursor:pointer}
 #citationScoring input{width:18px;height:18px;flex-shrink:0;accent-color:var(--red-deep)}
 #citationScoring .subtle-help{margin-top:0;font-size:13px;line-height:1.45}
 .wizard-col-profile .fg-label{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .wizard-col-profile .no-faculty-link{display:block;width:fit-content;margin:6px 0 0 auto;font:400 11px var(--sans);color:var(--paper-muted);text-decoration-color:var(--paper-line);text-underline-offset:3px}
 .wizard-col-profile .no-faculty-link:hover{color:var(--red-deep)}
+@media(pointer:coarse){.wizard-col-profile .no-faculty-link{min-height:44px;margin-top:0}}
 .wizard-col-profile :is(.work-support,.subtle-help,.methodology-help){border-top:0;margin-top:6px;padding-top:0}
 .wizard-col-profile :is(.work-support,.subtle-help,.methodology-help)::before{top:0}
 #profileNote{background:#fff;border:1px solid var(--paper-line);border-radius:0;box-shadow:var(--paper-sh-sm);padding:14px 16px;margin:22px 0 6px}
