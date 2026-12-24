@@ -1,4 +1,3 @@
-import { selectedByDefault } from '../../repair/default-selection';
 /**
  * REZULTAT: SVE U JEDNOM (ALIGNMENT Z34): MODEL. Cist modul, bez DOM-a, pa se svaka odluka o tome
  * STO se crta mjeri bez preglednika (`tests/result-live.test.ts`).
@@ -19,6 +18,7 @@ import { selectedByDefault } from '../../repair/default-selection';
 import { danaDoRoka, daniRijecju, razloziDatum, type RokStanje } from '../../routes/intake/deadline-stamp';
 import type { FindingScope } from '../finding-view-model';
 import type { DeskItem } from '../results/desk-model';
+import { vrstaZahvata } from '../results/repair-kind';
 import type { PlanItemInput } from '../results/repair-plan';
 import type { VisualFindingModel } from '../results/visual-result-model';
 
@@ -147,10 +147,7 @@ export function zahvatiPlana(stavke: readonly LiveStavka[], popravakDostupan: bo
   if (!popravakDostupan) return [];
   const out: ZahvatPlana[] = [];
   for (const s of stavke) {
-    const vrsta = s.requiresConfirmation === true ? 'odluka'
-      : selectedByDefault(s) ? 'siguran'
-        : s.recommended === true ? 'odluka'
-          : null;
+    const vrsta = vrstaZahvata(s);
     if (vrsta) out.push({ ruleId: s.ruleId, label: s.label, vrsta, matchKeys: s.matchKeys ?? [] });
   }
   return out;

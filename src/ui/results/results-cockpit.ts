@@ -368,7 +368,7 @@ export function renderResultsCockpit(mount: HTMLElement, model: VisualResultMode
   const sazetak = findingSummary(model.signals, model.score, model.readiness.authoritative, options.repairAvailable);
   // STROP SE UZIMA SAMO KAD JE POZNAT. `unavailable` model (profil bez bodovanih provjera) nema
   // sto obecati, pa se druga polovica recenice izostavlja umjesto da se izmisli brojka.
-  const strop = model.score.kind === 'scored' && (sazetak.automatski ?? 0) > 0 && options.repairOutlook?.kind === 'available' ? options.repairOutlook.ceilingScore : null;
+  const strop = model.score.kind === 'scored' && (sazetak.automatski ?? 0) > 0 && !model.signals.ceilingIncomplete && options.repairOutlook?.kind === 'available' ? options.repairOutlook.ceilingScore : null;
   // OCJENA IDE I U TRAKU (Z15). Kokpit je jedino mjesto koje je vec zna, pa je ovo uzak izlaz
   // prema traki; bez montirane trake je no-op, pa kokpit ne mora znati na kojoj je ruti.
   // NEBODOVAN MODEL NEMA STO POKAZATI U TRAKI: `unscored` (profil bez bodovanih provjera) daje
