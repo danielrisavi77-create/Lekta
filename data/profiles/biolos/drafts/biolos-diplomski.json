@@ -239,7 +239,7 @@
       "note": "Potpis upisan 2026-12-24 jer je vlasnik odluku prepustio koordinatoru (prenio koordinator: \"Ti odluči šta je najbolje, najlogičnije, ne mene pita.\"). Izvor su neovisno pročitala dva AI čitača; vlasnik ga nije osobno čitao. Ključne riječi su dio kartice, a engleski obrazac u prilogu ima redak Keywords (PDF str. 12).",
       "verifiedBy": "Daniel Risavi",
       "modality": "directive",
-      "modalitySource": "human",
+      "modalitySource": "agent-read",
       "scope": "whole",
       "verifiedHash": "859abb3cf02a8be7bc97f096ffec5cc2be71690eb72b361c00044e8ca42e02a1",
       "lastVerified": "2026-12-24",

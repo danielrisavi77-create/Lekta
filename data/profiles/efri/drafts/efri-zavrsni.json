@@ -274,7 +274,7 @@
       "note": "Potpis upisan 2026-12-24 jer je vlasnik odluku prepustio koordinatoru (prenio koordinator: \"Ti odluči šta je najbolje, najlogičnije, ne mene pita.\"). Izvor su neovisno pročitala dva AI čitača; vlasnik ga nije osobno čitao. Popis obveznih dijelova je zatvoren (propisan je i redoslijed) i ne sadrži ključne riječi na engleskom; ne sadrži ih ni čl. 4. st. 2. ni ijedan prilog. Engleski se traži samo za naslov u prijavi teme (čl. 11.).",
       "verifiedBy": "Daniel Risavi",
       "modality": "directive",
-      "modalitySource": "human",
+      "modalitySource": "agent-read",
       "scope": "whole",
       "verifiedHash": "76d4b8d90d66a37b14e646251e7817fdfe622eb7b5314df24069c72e7ee683d2",
       "lastVerified": "2026-12-24",

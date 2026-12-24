@@ -198,7 +198,7 @@
       "note": "Potpis upisan 2026-12-24 jer je vlasnik odluku prepustio koordinatoru (prenio koordinator: \"Ti odluči šta je najbolje, najlogičnije, ne mene pita.\"). Izvor su neovisno pročitala dva AI čitača; vlasnik ga nije osobno čitao. Članak 7. st. 4.; ista rečenica stoji i u Prilogu 2 (PDF str. 18).",
       "verifiedBy": "Daniel Risavi",
       "modality": "directive",
-      "modalitySource": "human",
+      "modalitySource": "agent-read",
       "scope": "whole",
       "verifiedHash": "5da56e41ec69a6c6e5fcf56ee100e43c6f67b8d4cc30f47446d1c66f9dcc5f33",
       "lastVerified": "2026-12-24",

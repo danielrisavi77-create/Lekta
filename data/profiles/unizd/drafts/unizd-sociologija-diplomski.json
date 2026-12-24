@@ -268,7 +268,7 @@
       "note": "Potpis upisan 2026-12-24 jer je vlasnik odluku prepustio koordinatoru (prenio koordinator: \"Ti odluči šta je najbolje, najlogičnije, ne mene pita.\"). Izvor su neovisno pročitala dva AI čitača; vlasnik ga nije osobno čitao. Obrazac trećeg lista dio je onoga što izvor naziva \"PROPISANA STRUKTURA RADA\" (PDF str. 4).",
       "verifiedBy": "Daniel Risavi",
       "modality": "directive",
-      "modalitySource": "human",
+      "modalitySource": "agent-read",
       "scope": "whole",
       "verifiedHash": "c3f752c507987d27234252d983bafd94bce739249433dec5311fc57dc383b03e",
       "lastVerified": "2026-12-24",

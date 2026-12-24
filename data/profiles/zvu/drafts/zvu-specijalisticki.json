@@ -278,7 +278,7 @@
       "note": "Potpis upisan 2026-12-24 jer je vlasnik odluku prepustio koordinatoru (prenio koordinator: \"Ti odluči šta je najbolje, najlogičnije, ne mene pita.\"). Izvor su neovisno pročitala dva AI čitača; vlasnik ga nije osobno čitao. Popis dijelova u čl. 12. i popis u Prilogu 1 (PDF str. 9) ne sadrže ključne riječi na engleskom, a ne spominje ih ni drugi članak ni prilog; rad se piše na hrvatskome. Izvor je sken bez tekstnog sloja: citat je prepisan vizualno iz rendera stranice i potvrđen drugim čitanjem slike (AI), prijepis nije potvrdio čovjek (nema ocrTranscript).",
       "verifiedBy": "Daniel Risavi",
       "modality": "directive",
-      "modalitySource": "human",
+      "modalitySource": "agent-read",
       "scope": "whole",
       "verifiedHash": "a7ad9e664b250241a8e71521514465b7c16cfabbc7d7bf20ff889eabea8d73ef",
       "lastVerified": "2026-12-24",
