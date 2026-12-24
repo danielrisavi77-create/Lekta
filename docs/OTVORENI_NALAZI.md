@@ -261,10 +261,32 @@ cijelu stavku, pa je korisnik vidio samo rucni nalaz bez objasnjenja. Razlog sad
 kad profil nudi umetanje, a nijedan dio nema mjesto. Izvor: `src/analysis/required-section-reason.ts`. Gard:
 `tests/required-section-reason.test.ts`, mutacije u `tests/gate-mutations-repair-razlog-umetanja.test.ts`.
 
-**Popis na kraju rada kao susjed (OTVORENO, izmjereno 2026-12-24, nitko ne drzi):** susjed po redu profila ima
-prednost pred uvodom. Kad je "Popis slika" iza tijela rada, "Keywords" se nudi ispred njega, na kraju rada
-(npr. `fpzg--final--prijediplomski--uskladjen`, odlomak 161). Vidjeno samo kad se trazi svih 9 dijelova, ne u
-vlastitim profilima fixtura. Mjesto: `orderNeighbor` u `src/analysis/required-sections-structure.ts`.
+**Popis na kraju rada kao susjed: IZMJERENO 2026-12-24, bez opceg pravila u kodu.** Pravilo "susjed samo s iste
+strane uvoda" pokvarilo bi ispravne ponude. Provjereni su svi profili s barem dva obvezna dijela i svi rasporedi
+u kojima je svaki dio izostavljen, ispred uvoda ili iza literature:
+
+    profili koji nude umetanje   sazetak uz popis ili priloge na kraju rada: 3 ponude u 2 profila
+                                 (`ffzg-arheologija-graduate` sazetak i abstract uz "Popis slika",
+                                 `ffzg-povijest-umjetnosti-diplomski` summary uz "Prilozi"). Izvor obaju
+                                 profila sazetak trazi na kraju rada. ISPRAVAK: kad popis ili prilozi stoje
+                                 ispred literature, dio je zavrsio ispred nje; rijeseno zapisom `place`, nize.
+    profili bez pravila          isti raspored moguc je u 5 (`fsb-zavrsni`, `fsb-diplomski`, `erf-diplomski`,
+                                 `aspira-zavrsni`, `aspira-diplomski`), ali se korisniku ne nudi. Provjeriti
+                                 prije nego neki od njih dobije `required-section-rules`.
+    fixture, vlastiti profil     0
+
+**Prednji dijelovi idu ispred uvoda i kad ih izvor trazi na kraju (mehanizam gotov 2026-12-24; FPZG podatak
+OTVOREN):** u radu koji ima samo uvod to je bilo 26 ponuda u 14 profila, protivno citatu vlastitog pravila. Stranu
+sada daje neobavezan `place` u vrijednosti pravila `required-section-rules`: `end` (kraj rada) ili
+`before-references` (izmedju zakljucka i literature; bez istovrsnog susjeda ondje se ne nudi, uz razlog). Bez
+zapisa vrijedi uvod, kao dosad. Susjed vrijedi samo s istim zapisom i sa svoje strane uvoda, pa dio s kraja ne ide
+ni ispred literature uz "Popis slika" (dotad je isao, i to je ranije pogresno zapisano kao dobro mjesto).
+Podatak imaju `ffzg-arheologija-graduate`, `ffzg-povijest-umjetnosti-diplomski`, `ffzg-sociologija-diplomski` i
+`unizd-tko-diplomski`. Deset FPZG profila (20 ponuda) ceka unos: "Na samom kraju rada potrebno je napisati njegov
+sazetak", dakle `end` za `summary-hr`, `keywords-hr`, `abstract` i `keywords-en`. Na zivom posluzitelju vrijedi tek
+nakon deploya `data/generated/profile-rules-server.json`. Gard: `tests/section-places.test.ts`, mutacije u
+`tests/gate-mutations-repair-strana-umetanja.test.ts`, strana po profilu u `tests/repair-closed-loop.test.ts`. U Wordu
+NIJE provjereno.
 
 **Ostali fixeri s istim brojanjem: izmjereno pa zatvoreno u kodu 2026-12-24.**
 

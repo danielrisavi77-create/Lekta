@@ -2,6 +2,7 @@ import type {
   HeadingCandidate,
   HeadingStructureResult,
 } from './heading-structure';
+import { broj } from '../scoring/broj.ts';
 
 export type HeadingNumberingFormat = 'decimal' | 'upperRoman' | 'lowerRoman';
 
@@ -156,7 +157,7 @@ export function buildHeadingNumberingPlan(
           status: tocEntryCount === expectedHeadingCount ? 'count-match' as const : 'count-mismatch' as const,
         };
   if (tocComparison.status === 'count-mismatch') {
-    warnings.push(`Sadržaj ima ${tocEntryCount} stavki, a plan numeriranja očekuje ${expectedHeadingCount} naslova.`);
+    warnings.push(`Sadržaj ima ${broj(tocEntryCount, ['stavku', 'stavke', 'stavki'])}, a plan numeriranja očekuje ${broj(expectedHeadingCount, ['naslov', 'naslova', 'naslova'])}.`);
   }
   return {
     rules,

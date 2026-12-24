@@ -24,6 +24,11 @@ function motionReduced(win: Window): boolean {
   try { return win.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch { return false; }
 }
 
+/** Isti prag kao `.repair-view` u `page-app.css`. */
+function uzakZaslon(win: Window | null): boolean {
+  try { return !!win?.matchMedia('(max-width: 720px)').matches; } catch { return false; }
+}
+
 /**
  * Ulazak u fazu popravka.
  *
@@ -43,9 +48,22 @@ export function enterRepairPhase(opener: HTMLElement | null = null, doc: Documen
   const mount = doc.getElementById('repairPanelMount');
   if (!mount) return true; // faza je usla; da panel nije renderiran, to je posao pozivatelja
 
-  // Slijetanje na ODLUKU, ne na vrh panela: `results/repair-entry.ts` bira privolu ili glavni gumb.
-  const slijetanje = repairLanding(mount);
   const glatko = doc.defaultView && motionReduced(doc.defaultView) ? 'auto' : 'smooth';
+  // UZAK ZASLON slijece na VRH: privola je ondje toliko nisko da sazetak odabira ostane iznad
+  // ekrana, pa korisnik potvrdjuje nesto sto ne vidi. Fokus ide na kontrolu uz sazetak, ne na
+  // gumb izvan kadra.
+  const vrh = doc.getElementById('repairView');
+  if (vrh && uzakZaslon(doc.defaultView)) {
+    vrh.scrollIntoView({ behavior: glatko as ScrollBehavior, block: 'start' });
+    // Gumb uz sazetak je u kadru. Ne "prva kontrola": panel pocinje skrivenim checkboxima.
+    const prva = mount.querySelector<HTMLElement>('.lekta-repair-trigger__btn:not(:disabled)') ?? repairLanding(mount).focus;
+    if (!prva) mount.setAttribute('tabindex', '-1');
+    (prva ?? (mount as HTMLElement)).focus({ preventScroll: true });
+    return true;
+  }
+
+  // SIROKO: slijetanje na ODLUKU, ne na vrh panela: `results/repair-entry.ts` bira privolu ili gumb.
+  const slijetanje = repairLanding(mount);
   (slijetanje?.scroll ?? mount).scrollIntoView({ behavior: glatko as ScrollBehavior, block: 'center' });
   const cilj = slijetanje?.focus
     ?? mount.querySelector<HTMLElement>('[data-repair-go]:not(:disabled),button:not(:disabled),a[href]');

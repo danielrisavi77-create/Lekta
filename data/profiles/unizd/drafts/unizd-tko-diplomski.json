@@ -322,6 +322,10 @@
       "ruleId": "unizd-tko-diplomski--required-section-rules",
       "checkId": "required-section-rules",
       "value": {
+        "place": {
+          "summary-hr": "before-references",
+          "abstract": "before-references"
+        },
         "order": [
           "summary-hr",
           "abstract",

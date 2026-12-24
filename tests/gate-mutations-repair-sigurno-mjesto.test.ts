@@ -21,7 +21,7 @@ describe('mutacija: sigurno mjesto obveznog dijela', () => {
       '"Uvod u ..." iza sadrzaja kao podnaslov: 2 before',
       '"Uvod u ..." iza drugog poglavlja nije pocetak: 4 before',
     ]],
-    ['proizvoljno mjesto bez uvoda', "return atEnd ? anchorAt([...paragraphs].reverse().find((p) => hasText(p)), 'after')", "return true ? anchorAt([...paragraphs].reverse().find((p) => hasText(p)), atEnd ? 'after' : 'before')", [
+    ['proizvoljno mjesto bez uvoda', "const last = atEnd ? [...paragraphs].reverse().find((p) => hasText(p)) : undefined;\n  return last && (!endsAt || endsAt(byIndex.get(last.index)!)) ? anchorAt(last, 'after')", "const last = [...paragraphs].reverse().find((p) => hasText(p));\n  return last ? anchorAt(last, atEnd ? 'after' : 'before')", [
       'rad bez uvoda, uvod samo u zapisu literature: 6 before',
       'recenica s rijeci uvod nije uvod: 3 before',
       'naslov rada "Uvod u ..." bez uvoda: 4 before',
