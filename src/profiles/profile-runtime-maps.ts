@@ -116,3 +116,14 @@ export function repairEntriesFor(id: string | null | undefined): RuleEntry[] {
   }
   return _repairMap[id] ?? [];
 }
+
+/**
+ * Nudi li profil umetanje obveznih dijelova. Uvjet je isti kao u `requiredSectionsRepairableItem`
+ * (gard: tests/required-section-reason.test.ts). Za razliku od `repairEntriesFor` ne baca: slaganje
+ * profila radi i bez repair unosa, a tada analiza samo ne dodaje objasnjenje.
+ */
+export function offersSectionInsert(id: string): boolean {
+  const entries = _primedRepair.get(id) ?? _repairMap?.[id] ?? [];
+  return entries.some((e) => e.checkId === 'required-section-rules'
+    && (e.status === 'verified' || e.status === 'advisory') && !!e.sourceId && !!e.sourcePage && !!e.quote);
+}

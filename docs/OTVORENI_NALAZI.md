@@ -255,9 +255,11 @@ upozorenju kandidata. Na commitanim fixturama ostalo je 17 od 23 ponude, a svih 
 proizvoljnom mjestu. Gard: `tests/required-section-safe-place.test.ts`, mutacije u
 `tests/gate-mutations-repair-sigurno-mjesto.test.ts`, umetanje u `tests/repair-closed-loop.test.ts`.
 
-**Razlog se ne vidi kad nijedan dio nema mjesto (OTVORENO, procitano iz koda 2026-12-24):** `hasRepairTarget`
-tada izbaci cijelu stavku, pa korisnik vidi samo rucni nalaz bez objasnjenja. Promjena samo u
-`src/ui/results/repair-offer.ts` nije dovoljna: propustena stavka dobila bi kupovni gumb.
+**Razlog se ne vidi kad nijedan dio nema mjesto: ZATVORENO u kodu 2026-12-24.** `hasRepairTarget` tada izbaci
+cijelu stavku, pa je korisnik vidio samo rucni nalaz bez objasnjenja. Razlog sada pise u opisu nalaza
+"Dijelovi verificiranog profila", pa ga nose i kartica i popis rucnih stavki; bodovi su isti. Dodaje se samo
+kad profil nudi umetanje, a nijedan dio nema mjesto. Izvor: `src/analysis/required-section-reason.ts`. Gard:
+`tests/required-section-reason.test.ts`, mutacije u `tests/gate-mutations-repair-razlog-umetanja.test.ts`.
 
 **Popis na kraju rada kao susjed (OTVORENO, izmjereno 2026-12-24, nitko ne drzi):** susjed po redu profila ima
 prednost pred uvodom. Kad je "Popis slika" iza tijela rada, "Keywords" se nudi ispred njega, na kraju rada
