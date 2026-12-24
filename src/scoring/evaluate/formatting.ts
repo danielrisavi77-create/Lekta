@@ -17,7 +17,7 @@
  */
 // Eksplicitne .ts ekstenzije: modul se dijeli s Deno Edge okruzenjem (Academic Core),
 // a Deno ih u relativnim importima zahtijeva (ista konvencija kao src/report za repair-docx).
-import { makeCheck, unmeasurableCheck, issue } from '../checks.ts';
+import { atParagraphs, makeCheck, unmeasurableCheck, issue } from '../checks.ts';
 import { evaluateLinesPerPage } from '../lines-per-page.ts';
 import { near } from '../../audits/metrics.ts';
 import { normalize } from '../../utils/helpers.ts';
@@ -61,6 +61,6 @@ export function evaluateFormatting(m: FormattingMeasurements, profile: any, stri
  const footnoteFormat=evaluateFootnoteFormat({font:dominantFootnoteFont,size:dominantFootnoteSize,spacing:dominantFootnoteSpacing,align:dominantFootnoteAlign},footnoteCount,profile);if(footnoteFormat)checks.push(footnoteFormat);
  if(profile.checkParagraphSpacingZero)checks.push(evaluateZeroParagraphSpacing(m.paragraphSpacing,'Razmak prije i poslije odlomka'));
  if(profile.checkFootnoteParagraphSpacingZero)checks.push(evaluateZeroParagraphSpacing(m.footnoteParagraphSpacing,'Razmak prije i poslije fusnota'));
- if(profile.checkFootnoteMarkerPosition){const italic=footnoteMarkers.filter(x=>x.italic),misplaced=footnoteMarkers.filter(x=>x.before===','||x.after==='.');const ok=!italic.length&&!misplaced.length;checks.push(makeCheck('formatting','Položaj i stil oznaka fusnota',ok?'pass':'warn',ok?4:Math.max(1,4-italic.length-misplaced.length),4,`${footnoteMarkers.length} oznaka · ${italic.length} ukošenih · ${misplaced.length} uz pogrešnu stranu zareza/točke`,ok?null:issue('warning','formatting','Oznake fusnota nisu pravilno postavljene',[...italic.map(x=>`bilj. ${x.id} je ukošena`),...misplaced.map(x=>`bilj. ${x.id} uz ${x.before||'∅'}|${x.after||'∅'}`)].slice(0,10).join('; '),'Oznake fusnota')))}
+ if(profile.checkFootnoteMarkerPosition){const italic=footnoteMarkers.filter(x=>x.italic),misplaced=footnoteMarkers.filter(x=>x.before===','||x.after==='.');const ok=!italic.length&&!misplaced.length;checks.push(makeCheck('formatting','Položaj i stil oznaka fusnota',ok?'pass':'warn',ok?4:Math.max(1,4-italic.length-misplaced.length),4,`${footnoteMarkers.length} oznaka · ${italic.length} ukošenih · ${misplaced.length} uz pogrešnu stranu zareza/točke`,ok?null:atParagraphs(issue('warning','formatting','Oznake fusnota nisu pravilno postavljene',[...italic.map(x=>`bilj. ${x.id} je ukošena`),...misplaced.map(x=>`bilj. ${x.id} uz ${x.before||'∅'}|${x.after||'∅'}`)].slice(0,10).join('; '),'Oznake fusnota'),[...italic,...misplaced].map(x=>x.bodyParagraph))))}
  return{checks,issues};
 }
