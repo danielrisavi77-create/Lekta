@@ -1284,7 +1284,7 @@ const z36Literatura = (od?: string, u?: string) => z36Izvrsi('src/analysis/bibli
   '../citations/author-year.ts': authorYearModul,
   '../citations/parse-reference.ts': parseReferenceModul,
   '../utils/helpers.ts': helpersModul,
-  '../scoring/broj': brojModul,
+  '../scoring/broj.ts': brojModul,
 }, od, u).analyzeBibliographyStructure as typeof bibliographyStructureModul.analyzeBibliographyStructure;
 
 /** Z36 krug 4: oznake predlozaka (bibliography-structure), izdvajanje na ploci (repair-regression) i provjereni ishod. */
@@ -1292,7 +1292,7 @@ const z36Oznake = (od?: string, u?: string) => z36Izvrsi('src/analysis/bibliogra
   '../citations/author-year.ts': authorYearModul,
   '../citations/parse-reference.ts': parseReferenceModul,
   '../utils/helpers.ts': helpersModul,
-  '../scoring/broj': brojModul,
+  '../scoring/broj.ts': brojModul,
 }, od, u).unfilledTemplateLabels as typeof bibliographyStructureModul.unfilledTemplateLabels;
 const z36Ploca = (od?: string, u?: string) => z36Izvrsi('src/analysis/repair-regression.ts', {}, od, u).splitTemplateFillRegressions as typeof repairRegressionModul.splitTemplateFillRegressions;
 const z36Ishod = (od?: string, u?: string) => z36Izvrsi('src/repair/repair-outcome-verified.ts', {
