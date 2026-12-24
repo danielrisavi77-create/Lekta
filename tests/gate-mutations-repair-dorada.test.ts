@@ -23,7 +23,7 @@ const UPSERT_IND = "    if (indSet.length) next = upsertChildInSchemaOrder(next,
 const UPSERT_SPACING = "    if (spacingSet.length) next = upsertChildInSchemaOrder(next, 'pPr', spacing(next), 'spacing') ?? next;";
 const NEW_PPR = "  const pPr = `<w:pPr>${spacing('')}${ind('')}</w:pPr>`;";
 const NEIGHBOR = "  if (kind === 'appendices') return undefined;\n  const at";
-const AT_END = 'const forward = atEnd ? undefined : paragraphs.find(';
+const AT_END = "find((p) => hasText(p)), 'after')";
 const CAMEL = ".replace(/(\\p{Ll})(\\p{Lu})/gu, '$1 $2')";
 
 const heading = (mutate: (src: string) => string) =>
@@ -98,7 +98,7 @@ describe('mutacija: mjesto obveznog dijela', () => {
   }, 60_000);
 
   it('prilozi bez kraja rada idu ispred zadnjeg odlomka', async () => {
-    expect(await placement((s) => once(s, AT_END, 'const forward = paragraphs.find('))).toEqual([
+    expect(await placement((s) => once(s, AT_END, "find((p) => hasText(p)), 'before')"))).toEqual([
       'prilozi idu na kraj rada, ne iza sazetka: ["Sažetak","Tijelo sazetka.","Uvod","Tijelo uvoda.","Literatura","Prilozi","Zapis literature, 2020."]',
       'prilozi idu iza zadnjeg odlomka s tekstom: ["Uvod","Tijelo uvoda.","Literatura","Prilozi","Zapis literature, 2020."]',
     ]);
