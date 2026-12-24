@@ -2326,6 +2326,19 @@
     "note": "Predlozak s TVZ domene: TEHNICKO VELEUCILISTE U ZAGREBU -> studij -> ime autora -> NASLOV -> \"DIPLOMSKI RAD br.\" -> \"Zagreb, mjesec, godina\". CAVEAT: kolegijski i datiran (~2009) predlozak, ne potvrdjeni sveustanovski obrazac; visevlasni pravilnici su skenirani pa se izgled preuzima iz ovog predloska."
   },
   {
+    "id": "tvz-pravilnik-studiranje-2026",
+    "kind": "regulation",
+    "title": "Pravilnik o studiranju Tehničkog veleučilišta u Zagrebu (22. 9. 2026.)",
+    "url": "https://www.tvz.hr/wp-content/uploads/tvz-dokumenti/sharepoint/016UAKPROQP6Q7Z2UWAVAZ3HMY4QJT3HEY/PRV-05-10-Pravilnik-o-studiranju_rujan-2026.pdf",
+    "publisher": "Tehničko veleučilište u Zagrebu",
+    "fetchedAt": "2026-12-24",
+    "snapshotPath": "data/sources/tvz/tvz-pravilnik-studiranje-2026.pdf",
+    "snapshotHash": "28e4f99a60181c01e4ac025a3100af213bbef03534eaa631d1714e06196a0be3",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-24",
+    "note": "Oznaka PRV-05-10, Klasa 600-01/26-01/03, Urbroj 251-375-01-26-384, objavljen 25. 9. 2026. Sken s OCR slojem; čl. 47. st. 7. pročitan je i vizualno s rendera stranice (PDF str. 26, tiskana 24)."
+  },
+  {
     "id": "muza-diplomski-predlozak",
     "kind": "template",
     "title": "Predlozak diplomskog rada (Word .dot, naslovnica)",

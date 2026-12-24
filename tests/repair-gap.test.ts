@@ -117,10 +117,11 @@ describe('commitani izvjestaj', () => {
   // DAN-6, 13. 12. 2026. Četiri profila ostaju bez posljednjeg globalnog prijedloga.
   // ARH ima različite formate knjižica. Otisci triju snimaka UNIZD-a razlikuju se od registra.
   it('zatecena podjela ostaje vidljiva', () => {
-    expect(baked.summary.total).toBe(54);
+    // 2026-12-24: dva TVZ profila (samo savjet o opsegu) nemaju bodovanih pravila: ukupno 54 -> 56, bez pravila 29 -> 31.
+    expect(baked.summary.total).toBe(56);
     // 2026-12-20: potpis nacrta pravila pisanja (docs/decisions/2026-12-20-potpis-nacrta-pravila-pisanja.md)
     // dao je bodovana pravila za jos jedan profil bez bodovanih osi; podjela se pomaknula 31/9/8/6 -> 30/10/7/7, a potpis obvezujucih pravila (isti dan) -> 29/10/7/8.
-    expect(baked.summary['no-scored-rules']).toBe(29);
+    expect(baked.summary['no-scored-rules']).toBe(31);
     expect(baked.summary['assisted-profile-gated']).toBe(10);
     // 2026-12-24: fpzg-novinarstvo-zavrsni-av dobio je bibliography-rules, pa je presao iz not-repairable-by-nature (7 -> 6) u rule-shape-unusable (8 -> 9).
     expect(baked.summary['not-repairable-by-nature']).toBe(6);

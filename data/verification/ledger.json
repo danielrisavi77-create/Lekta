@@ -44375,5 +44375,29 @@
     "sourcePage": "word/footer1.xml; word/document.xml, pgNumType",
     "quote": "Obvezni predložak: footer1.xml sadrži polje PAGE; pgNumType upperRoman start 1 prije teksta i start 1 na početku teksta.",
     "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\")."
+  },
+  {
+    "id": "led-tvz-zavrsni--page-count-advisory-2026-12-24",
+    "ruleId": "tvz-zavrsni--page-count",
+    "profileId": "tvz-zavrsni",
+    "action": "advisory",
+    "actor": "ai-1pass",
+    "timestamp": "2026-12-24",
+    "sourceId": "tvz-pravilnik-studiranje-2026",
+    "sourcePage": "Članak 47. stavak 7., PDF str. 26",
+    "quote": "Završni rad mora imati minimalno 25 stranica, a diplomski rad 45 stranica od uvoda do zaključka rada.",
+    "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"); TVZ dobiva samo savjet o opsegu."
+  },
+  {
+    "id": "led-tvz-diplomski--page-count-advisory-2026-12-24",
+    "ruleId": "tvz-diplomski--page-count",
+    "profileId": "tvz-diplomski",
+    "action": "advisory",
+    "actor": "ai-1pass",
+    "timestamp": "2026-12-24",
+    "sourceId": "tvz-pravilnik-studiranje-2026",
+    "sourcePage": "Članak 47. stavak 7., PDF str. 26",
+    "quote": "Završni rad mora imati minimalno 25 stranica, a diplomski rad 45 stranica od uvoda do zaključka rada.",
+    "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"); TVZ dobiva samo savjet o opsegu."
   }
 ]

@@ -2,7 +2,7 @@
 
 > Profili bez ijednog stvarnog DOCX uzorka za real-corpus testiranje, rangirani silazno po broju ponudjenih repair opcija (offeredOptionCount) - gdje bi sljedeci stvarni uzorak najvise vrijedio. Izvor: docs/generated/faculty-matrix.json (`npm run repair-faculty-matrix`).
 
-Ukupno profila bez uzorka: **495/500**.
+Ukupno profila bez uzorka: **497/502**.
 
 ## Akademija dramske umjetnosti (adu)
 
@@ -899,6 +899,11 @@ Ukupno profila bez uzorka: **495/500**.
 
 - **pravst-diplomski** — 0 ponudjenih opcija
 - **pravst-zavrsni** — 0 ponudjenih opcija
+
+## Tehničko veleučilište u Zagrebu (tvz)
+
+- **tvz-diplomski** — 0 ponudjenih opcija
+- **tvz-zavrsni** — 0 ponudjenih opcija
 
 ## Umjetnička akademija u Splitu (umas)
 

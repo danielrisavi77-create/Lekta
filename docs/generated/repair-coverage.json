@@ -2000,6 +2000,14 @@
     {
       "profileId": "unin-doktorski",
       "offeredOptionCount": 5
+    },
+    {
+      "profileId": "tvz-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "tvz-diplomski",
+      "offeredOptionCount": 0
     }
   ],
   "rows": [
@@ -19010,7 +19018,7 @@
     }
   ],
   "summary": {
-    "profileCount": 500,
+    "profileCount": 502,
     "profileOptionCount": 2079,
     "rowCount": 2079,
     "fixerCount": 6,

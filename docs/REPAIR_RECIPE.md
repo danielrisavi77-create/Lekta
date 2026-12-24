@@ -16,7 +16,7 @@ svoju, pecenu vrijednost iz ovog istog recepta (`data/generated/repair-params-by
 vidi `src/repair/param-authority.ts`) i klijentovu ignorira. Klijentov `params` vrijedi jos
 samo tamo gdje fakultetskog pravila nema (univerzalna higijena), i to se biljezi u odgovoru
 (`paramSources`). Zato je recept po fakultetu izrazen kao PODACI, ne kao tekst:
-jedna masina, `500` skupova vrijednosti.
+jedna masina, `502` skupova vrijednosti.
 
 Vrijednosti dolaze iz onoga sto zivi engine stvarno cita (`rules` profila; ciljane
 vrijednosti racuna `paramsForCheck` u `src/ui/repair-items.ts`), a provenijencija
@@ -25,10 +25,10 @@ pravilo nije vezano uz potvrdjen izvor - ne nagadja se.
 
 ## Opseg
 
-- profila: **500**
+- profila: **502**
 - s popravkom po UPUTI FAKULTETA: **455**
-- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **45**
-- ukupno stavki recepta: **3328**
+- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **47**
+- ukupno stavki recepta: **3332**
 
 Sto se NE popravlja automatski: sadrzaj, argument, citati i literatura (osim provjere
 postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
@@ -6753,6 +6753,8 @@ nametali vrijednost koju fakultet nije propisao.
 - `pravos-radno-pravo-seminarski` (Pravni fakultet Osijek, seminar iz radnog i socijalnog prava (kolegij))
 - `pravst-diplomski` (Pravni Split, diplomski rad)
 - `pravst-zavrsni` (Pravni Split, završni rad)
+- `tvz-diplomski` (TVZ, diplomski rad)
+- `tvz-zavrsni` (TVZ, završni rad)
 - `uaos-odnosi-s-javnoscu-specijalisticki` (UAOS · Odnosi s javnošću i komunikologija · završni specijalistički rad)
 - `ufri-katedra-druzstvenih-seminarski` (UFRI, Katedra društvenih znanosti, seminarski rad)
 - `umas-diplomski` (Umjetnicka akademija u Splitu, diplomski rad)
