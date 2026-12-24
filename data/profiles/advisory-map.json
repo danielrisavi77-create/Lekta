@@ -1893,6 +1893,26 @@
   "ttf-zavrsni": [
     "paper-size"
   ],
+  "tvz-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "tvz-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "uaos-diplomski": [
     "justify",
     "toc",

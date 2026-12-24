@@ -1,0 +1,31 @@
+{
+  "profileId": "tvz-zavrsni",
+  "generatedAt": "2026-12-24",
+  "note": "Pravilnik o studiranju ne propisuje font, veličinu slova, prored, margine, poravnanje, brojeve stranica ni citatni stil.",
+  "entries": [
+    {
+      "ruleId": "tvz-zavrsni--page-count",
+      "modality": "obligation",
+      "scope": "whole",
+      "modalitySource": "human",
+      "checkId": "page-count",
+      "value": {
+        "min": 25
+      },
+      "category": "scope",
+      "label": "Najmanji opseg od uvoda do zaključka",
+      "machineCheckable": false,
+      "authority": "program-page",
+      "sourceId": "tvz-pravilnik-studiranje-2026",
+      "sourcePage": "Članak 47. stavak 7., PDF str. 26",
+      "quote": "Završni rad mora imati minimalno 25 stranica, a diplomski rad 45 stranica od uvoda do zaključka rada.",
+      "status": "advisory",
+      "scored": false,
+      "verifiedHash": "28e4f99a60181c01e4ac025a3100af213bbef03534eaa631d1714e06196a0be3",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "ai-1pass",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Savjet bez bodova: Lekta ne mjeri raspon od uvoda do zaključka, nego samo spremljeni broj stranica cijelog dokumenta. Zato profil nema pageMin, a zahtjev se prikazuje kao tekst. Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\")."
+    }
+  ]
+}

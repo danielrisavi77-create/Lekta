@@ -204,6 +204,18 @@
       "gates": []
     },
     {
+      "profileId": "tvz-diplomski",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
+      "profileId": "tvz-zavrsni",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
       "profileId": "unizd-anglistika-diplomski",
       "kind": "no-scored-rules",
       "scoredCheckIds": [],
@@ -414,13 +426,13 @@
     }
   ],
   "summary": {
-    "no-scored-rules": 29,
+    "no-scored-rules": 31,
     "assisted-profile-gated": 10,
     "not-repairable-by-nature": 6,
     "rule-shape-unusable": 9,
-    "total": 54
+    "total": 56
   },
-  "generatedAt": "2026-12-24T16:38:18.451Z",
-  "generatedFromCommit": "47f19958b1c0f02a30ebf766a9ac1eef17549fc5",
+  "generatedAt": "2026-12-24T19:57:07.976Z",
+  "generatedFromCommit": "762538d66541cd52073a5500ea1f6b75145d6727",
   "generator": "npm run repair-gap"
 }

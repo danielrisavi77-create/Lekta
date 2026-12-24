@@ -86,3 +86,15 @@ jobs:
 
       - name: Potvrda mentorova dopustenja samo kroz RPC (0214)
         run: psql -v ON_ERROR_STOP=1 -f scripts/katedra-ai-ack-smoke.sql
+
+      - name: Katedra od Passa do pisanja, raskida i materijala (0218 do 0228)
+        run: psql -v ON_ERROR_STOP=1 -f scripts/katedra-rpc-smoke.sql
+
+      - name: Isto nad pocetnim stanjem produkcije (0104 do 0114 vec primijenjene)
+        run: psql -v ON_ERROR_STOP=1 -f scripts/katedra-rpc-smoke-produkcija.sql
+
+      - name: Istodobni zahtjevi nad 0218 do 0228 (bez dvostruke naplate)
+        run: bash scripts/katedra-rpc-concurrency-check.sh
+
+      - name: Istodobni zahtjevi nad pocetnim stanjem produkcije
+        run: bash scripts/katedra-rpc-concurrency-check.sh scripts/katedra-rpc-setup-produkcija.sql
