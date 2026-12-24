@@ -56721,5 +56721,87 @@
       "Sadrzaj"
     ],
     "advisoryScope": []
+  },
+  {
+    "id": "tvz-zavrsni",
+    "unitId": "tvz",
+    "programs": [
+      "Elektrotehnika",
+      "Graditeljstvo",
+      "Informatika",
+      "Mehatronika",
+      "Računarstvo",
+      "Strojarstvo",
+      "Opći profil ustanove"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "TVZ, završni rad",
+    "verifiedAt": "2026-12-24",
+    "documentDate": "2026-09-22",
+    "rules": {},
+    "facts": [
+      "Završni rad mora imati najmanje 25 stranica od uvoda do zaključka (čl. 47. st. 7.). Lekta taj raspon ne mjeri, pa ga provjerite sami.",
+      "Pravilnik o studiranju ne propisuje font, veličinu slova, prored, margine, poravnanje, brojeve stranica ni citatni stil. Provjerite upute svojeg odjela i mentora."
+    ],
+    "note": "Jedino pravilo o obliku rada u Pravilniku o studiranju TVZ-a je najmanji opseg. Za ostalo oblikovanje nema službenog pravila ustanove, pa se ne ocjenjuje kao pravilo TVZ-a.",
+    "sources": [
+      {
+        "title": "Pravilnik o studiranju Tehničkog veleučilišta u Zagrebu (22. 9. 2026.)",
+        "url": "https://www.tvz.hr/wp-content/uploads/tvz-dokumenti/sharepoint/016UAKPROQP6Q7Z2UWAVAZ3HMY4QJT3HEY/PRV-05-10-Pravilnik-o-studiranju_rujan-2026.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Pravilnik o studiranju Tehničkog veleučilišta u Zagrebu (22. 9. 2026.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [],
+    "advisoryScope": [
+      "Najmanji opseg od 25 stranica od uvoda do zaključka (ne mjeri se)"
+    ],
+    "fieldValidation": null
+  },
+  {
+    "id": "tvz-diplomski",
+    "unitId": "tvz",
+    "programs": [
+      "Elektrotehnika",
+      "Graditeljstvo",
+      "Informatika",
+      "Mehatronika",
+      "Računarstvo",
+      "Strojarstvo",
+      "Opći profil ustanove"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "TVZ, diplomski rad",
+    "verifiedAt": "2026-12-24",
+    "documentDate": "2026-09-22",
+    "rules": {},
+    "facts": [
+      "Diplomski rad mora imati najmanje 45 stranica od uvoda do zaključka (čl. 47. st. 7.). Lekta taj raspon ne mjeri, pa ga provjerite sami.",
+      "Pravilnik o studiranju ne propisuje font, veličinu slova, prored, margine, poravnanje, brojeve stranica ni citatni stil. Provjerite upute svojeg odjela i mentora."
+    ],
+    "note": "Jedino pravilo o obliku rada u Pravilniku o studiranju TVZ-a je najmanji opseg. Za ostalo oblikovanje nema službenog pravila ustanove, pa se ne ocjenjuje kao pravilo TVZ-a.",
+    "sources": [
+      {
+        "title": "Pravilnik o studiranju Tehničkog veleučilišta u Zagrebu (22. 9. 2026.)",
+        "url": "https://www.tvz.hr/wp-content/uploads/tvz-dokumenti/sharepoint/016UAKPROQP6Q7Z2UWAVAZ3HMY4QJT3HEY/PRV-05-10-Pravilnik-o-studiranju_rujan-2026.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Pravilnik o studiranju Tehničkog veleučilišta u Zagrebu (22. 9. 2026.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [],
+    "advisoryScope": [
+      "Najmanji opseg od 45 stranica od uvoda do zaključka (ne mjeri se)"
+    ],
+    "fieldValidation": null
   }
 ]

@@ -43135,6 +43135,70 @@
     ]
   },
   {
+    "id": "tvz-diplomski",
+    "label": "TVZ, diplomski rad",
+    "unitId": "tvz",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "tvz-zavrsni",
+    "label": "TVZ, završni rad",
+    "unitId": "tvz",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
     "id": "uaos-diplomski",
     "label": "Akademija za umjetnost i kulturu Osijek, diplomski rad",
     "unitId": "uaos",

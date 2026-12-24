@@ -3681,6 +3681,26 @@
       "lastVerified": "2026-12-20"
     },
     {
+      "profileId": "tvz-diplomski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 0,
+      "advisory": 1,
+      "ratio": null,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "tvz-zavrsni",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 0,
+      "advisory": 1,
+      "ratio": null,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
       "profileId": "uaos-diplomski",
       "scoredMachineCheckable": 5,
       "scoredTotal": 5,

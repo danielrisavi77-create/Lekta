@@ -2,13 +2,16 @@
 
 > Sto korpus JOS ne pokriva, po prioritetu. P0 = parser crash/sigurnost; P1 = jezgra predaje bez regresije; P2 = ostalo/korektnost; P3 = informativno.
 
-Ukupno: P0 0, P1 1, P2 0, P3 6.
+Ukupno: P0 0, P1 2, P2 0, P3 6.
 
-## P1 (1)
+## P1 (2)
 
 - **page.size.a4-list** — Format stranice (A4)
   - Bodovana provjera bez fail-slucaja (moze pasti, nije regresijski pokrivena).
   - Potreban test: atomic.page.size.a4-list: cista varijanta prolazi, jedna mutacija ruši "Format stranice (A4)".
+- **scope.cards** — Opseg u autorskim karticama
+  - Bodovana provjera bez fail-slucaja (moze pasti, nije regresijski pokrivena).
+  - Potreban test: atomic.scope.cards: cista varijanta prolazi, jedna mutacija ruši "Opseg u autorskim karticama".
 
 ## P3 (6)
 
