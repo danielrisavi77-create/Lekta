@@ -41,7 +41,7 @@ const defined = <T extends object>(o: T): T => {
 };
 const bool = (v: string | undefined): boolean | undefined => (v === undefined ? undefined : v === 'true');
 
-export function readTextProps(el: Element | undefined, fonts: Map<string, string>): TextProps {
+function readTextProps(el: Element | undefined, fonts: Map<string, string>): TextProps {
   if (!el) return {};
   const a = (n: string) => attr(el, n);
   const face = a('style:font-name');
@@ -89,7 +89,7 @@ export function borders(a: (n: string) => string | undefined): Pick<ParaProps, '
   return defined({ borderTop: border(a('fo:border-top') ?? all), borderBottom: border(a('fo:border-bottom') ?? all), borderLeft: border(a('fo:border-left') ?? all), borderRight: border(a('fo:border-right') ?? all) });
 }
 
-export function readParaProps(el: Element | undefined): ParaProps {
+function readParaProps(el: Element | undefined): ParaProps {
   if (!el) return {};
   const a = (n: string) => attr(el, n);
   const all = twips(a('fo:margin')), lh = a('fo:line-height'), lhPct = percent(lh), least = twips(a('style:line-height-at-least')), lead = twips(a('style:line-spacing'));

@@ -6,8 +6,6 @@
  */
 export type UploadKind = 'docx' | 'odt' | 'pdf' | 'unsupported';
 
-export const UPLOAD_ACCEPT = '.docx,.odt,.pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/vnd.oasis.opendocument.text,application/pdf';
-
 const extension = (name: string): string => /\.([a-z0-9]+)$/i.exec(name.trim())?.[1].toLowerCase() ?? '';
 
 export function uploadKind(name: string): UploadKind {

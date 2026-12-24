@@ -8,7 +8,7 @@ import { unsupportedUploadMessage, uploadKind } from './upload-format.ts';
 const DOCX_MIME = 'application/vnd.openxmlformats-officedocument.wordprocessingml.document';
 
 /** Poruka je namijenjena studentu i smije se prikazati doslovno. */
-export class DocumentImportError extends Error {}
+class DocumentImportError extends Error {}
 
 export interface PreparedUpload { file: File; warnings: string[] }
 

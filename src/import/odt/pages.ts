@@ -6,7 +6,7 @@ import type { Styles } from './styles.ts';
 
 export interface ParagraphBlock { kind: 'p'; ppr: string; mark: string; sect: string; runs: string }
 export type Block = ParagraphBlock | { kind: 'raw'; xml: string; role: 'table' | 'toc-open' | 'toc-close' };
-export const paragraphXml = (b: ParagraphBlock): string => {
+const paragraphXml = (b: ParagraphBlock): string => {
   const inner = b.ppr + (b.mark ? `<w:rPr>${b.mark}</w:rPr>` : '') + b.sect;
   return `<w:p>${inner ? `<w:pPr>${inner}</w:pPr>` : ''}${b.runs}</w:p>`;
 };

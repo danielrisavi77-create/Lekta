@@ -2,7 +2,7 @@
 import { attr, child, children, esc, twips } from './reader.ts';
 import { rPrInner, type Styles } from './styles.ts';
 
-export const NUM_FORMAT: Record<string, string> = { 1: 'decimal', i: 'lowerRoman', I: 'upperRoman', a: 'lowerLetter', A: 'upperLetter', '': 'none' };
+const NUM_FORMAT: Record<string, string> = { 1: 'decimal', i: 'lowerRoman', I: 'upperRoman', a: 'lowerLetter', A: 'upperLetter', '': 'none' };
 export const numFormat = (v: string | undefined): string => (v === undefined ? 'decimal' : NUM_FORMAT[v] ?? (/^0+1/.test(v) ? 'decimalZero' : 'decimal'));
 
 export interface ListLevel { left: number; first: number; numbered: boolean }

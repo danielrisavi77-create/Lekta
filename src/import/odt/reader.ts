@@ -18,7 +18,7 @@ export class OdtImportError extends Error {
   }
 }
 
-export const MAX_ELEMENTS = 1_000_000;
+const MAX_ELEMENTS = 1_000_000;
 export const MAX_DEPTH = 200;
 
 const PORUKE: Record<OdtErrorCode, string> = {
@@ -36,7 +36,7 @@ export interface OdtPackage {
 }
 
 /** Broji elemente i dubinu bez DOM-a; linearno i kad je XML neispravan. */
-export function assertXmlBudget(xml: string): void {
+function assertXmlBudget(xml: string): void {
   let depth = 0, elements = 0, paragraphs = 0;
   for (let i = xml.indexOf('<'); i >= 0; i = xml.indexOf('<', i)) {
     const block = xml.startsWith('<!--', i) ? '-->' : xml.startsWith('<![CDATA[', i) ? ']]>' : xml[i + 1] === '?' ? '?>' : null;

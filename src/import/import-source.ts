@@ -4,7 +4,7 @@
  */
 export const IMPORT_SOURCE_PART = 'customXml/lekta-uvoz.json';
 
-export type PdfProducer = 'latex' | 'word' | 'libreoffice' | 'drugo';
+type PdfProducer = 'latex' | 'word' | 'libreoffice' | 'drugo';
 
 export interface ImportSource {
   version: 1;

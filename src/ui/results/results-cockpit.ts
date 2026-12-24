@@ -95,7 +95,7 @@ export interface ResultsCockpitOptions {
   desk?: ResultsCockpitDesk;
 }
 
-export type UvozBezPopravka = 'pdf' | 'latex';
+type UvozBezPopravka = 'pdf' | 'latex';
 
 /** Moze li ijedan nalaz dobiti zahvat; za PDF ne moze iako se faza popravka otvara. */
 function zahvatiMoguci(options: Pick<ResultsCockpitOptions, 'repairAvailable' | 'uvoz'>): boolean {
