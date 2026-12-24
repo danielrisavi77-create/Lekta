@@ -53,6 +53,8 @@ interface LiveOptions {
   readonly storedPages: unknown;
   /** `checks` rezultata: opseg mjerenja po jezicku (Codex R2). */
   readonly checks: unknown;
+  /** Beta: recenica o cijeni se ne crta, jer se nista ne naplacuje. */
+  readonly bezNaplate?: boolean;
   readonly kljuc: string;
   readonly stanje: LiveStanje | null;
   readonly esc: (v: string) => string;
@@ -212,6 +214,11 @@ function postavi(mount: HTMLElement, host: HTMLElement, o: LiveOptions, ciscenja
 
   /* ---------------------------------------------------------------- kartica */
 
+  const jeSiguran = (i: number): boolean => {
+    const uloga = uloge[i];
+    return uloga.kind === 'zahvat' && zahvati.some((z) => z.vrsta === 'siguran' && uloga.ruleIds.includes(z.ruleId));
+  };
+
   const kontrolaHtml = (i: number): string => {
     const uloga = uloge[i];
     if (uloga.kind === 'rucno') {
@@ -219,7 +226,7 @@ function postavi(mount: HTMLElement, host: HTMLElement, o: LiveOptions, ciscenja
     }
     if (uloga.kind !== 'zahvat') return '';
     const u = uPlanu(uloga, odabir);
-    const siguran = zahvati.some((z) => z.vrsta === 'siguran' && uloga.ruleIds.includes(z.ruleId));
+    const siguran = jeSiguran(i);
     // Natpisi su doslovno iz predloska, BEZ "· +N": bodovi po zahvatu ne postoje (F37). Atribut nosi
     // `ruleId`-eve zahvata, da se odabir moze usporediti s panelom popravka.
     const ids = esc(uloga.ruleIds.join(' '));
@@ -264,7 +271,7 @@ function postavi(mount: HTMLElement, host: HTMLElement, o: LiveOptions, ciscenja
       + mjera
       + (f.explanation ? `<p class="rl-card__why">${esc(f.explanation)}</p>` : '')
       // Uputa, mjesto i dokaz iz ISTIH funkcija kao kartica Z8 (Codex R3, R5).
-      + `<p class="rl-card__do" data-rl-uputa><span class="rl-mr__k">Što napraviti</span>${recommendation(f, o.repairAvailable)}</p>`
+      + `<p class="rl-card__do" data-rl-uputa><span class="rl-mr__k">Što napraviti</span>${recommendation(f, o.repairAvailable, jeSiguran(i) ? 'siguran' : uloge[i].kind === 'zahvat' ? 'odluka' : 'izvan')}</p>`
       + `<div class="rl-card__where">${locationHtml(f)}</div>`
       + evidenceHtml(f)
       + kontrolaHtml(i)
@@ -444,7 +451,7 @@ function postavi(mount: HTMLElement, host: HTMLElement, o: LiveOptions, ciscenja
     ladicaEl.innerHTML = '<span class="rl-tray__k">Plan popravka</span>'
       + '<span class="rl-tray__n" data-rl-tray-n></span>'
       + '<span class="rl-tray__r" data-rl-tray-r></span>'
-      + '<span class="rl-tray__p">Cijena ne ovisi o odabiru.</span>'
+      + (o.bezNaplate ? '' : '<span class="rl-tray__p">Cijena ne ovisi o odabiru.</span>')
       // `data-repair-plan-go` i `repair-plan-continue` su ugovor plana Z8 (T09): ista radnja, isti odabir.
       + '<button type="button" class="rl-tray__go" data-rl-plan-go data-repair-plan-go data-testid="repair-plan-continue">'
       + 'Napravi plan <span aria-hidden="true">→</span></button>';

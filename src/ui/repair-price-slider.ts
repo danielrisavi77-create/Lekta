@@ -39,6 +39,8 @@ export interface PriceSliderOptions<T extends PriceSliderItem> {
   /** Samo za renderRepairLedgerModal: opisuje naprednu formu stavke, ako postoji. Izostavljeno
    *  (ili null povrat) znaci "obican checkbox redak", isto ponasanje kao danas. */
   advancedFormFor?: (item: T) => AdvancedFormDescriptor | null;
+  /** Beta: recenica o cijeni se izostavlja, jer se nista ne naplacuje. */
+  bezNaplate?: boolean;
 }
 
 
@@ -144,6 +146,7 @@ const LEDGER_MODAL_ATTR = 'data-lekta-repair-ledger-modal';
  */
 export function renderRepairLedgerModal<T extends PriceSliderItem>(opts: PriceSliderOptions<T>): HTMLElement {
   const { items, listEl, advancedFormFor } = opts;
+  const oCijeni = opts.bezNaplate ? '' : ' Cijena ne ovisi o odabiru.';
   const trigger = document.createElement('div');
   trigger.className = 'lekta-repair-trigger';
   if (items.length === 0) return trigger;
@@ -221,7 +224,7 @@ export function renderRepairLedgerModal<T extends PriceSliderItem>(opts: PriceSl
   // gdje je i stvarna.
   const note = document.createElement('p');
   note.className = 'lekta-repair-ledger-note';
-  note.textContent = 'Odaberi koliko popravaka uključiti. Cijena ne ovisi o odabiru.';
+  note.textContent = `Odaberi koliko popravaka uključiti.${oCijeni}`;
   body.appendChild(note);
 
   const doneBtn = document.createElement('button');
@@ -410,8 +413,8 @@ export function renderRepairLedgerModal<T extends PriceSliderItem>(opts: PriceSl
     range.value = String(n);
     range.setAttribute('aria-valuetext', `${n} od ${adjustable.length} jednostavnih popravaka`);
     note.textContent = adjustable.length
-      ? `Klizač mijenja samo jednostavne popravke (${n} od ${adjustable.length}). Cijena ne ovisi o odabiru.`
-      : 'Svaki zahvat odaberi zasebno. Cijena ne ovisi o odabiru.';
+      ? `Klizač mijenja samo jednostavne popravke (${n} od ${adjustable.length}).${oCijeni}`
+      : `Svaki zahvat odaberi zasebno.${oCijeni}`;
   }
 
   range.addEventListener('input', () => {

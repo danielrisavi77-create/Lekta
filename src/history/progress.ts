@@ -131,6 +131,15 @@ export function activeDocumentProgress(entries: HistoryEntry[]): DocumentProgres
 }
 
 /**
+ * Napredak s TRENUTNOM provjerom. Povijest je mozda vec spremila bas nju (prijelaz pogleda crta
+ * rezultat nakon spremanja), pa se zapis istog trenutka ne broji kao jos jedna provjera.
+ */
+export function currentProgress(current: HistoryEntry, history: HistoryEntry[]): DocumentProgress | null {
+  const p = activeDocumentProgress([current, ...history.filter((e) => e.generatedAt !== current.generatedAt)]);
+  return p && p.revisions >= 2 && p.entryIds[0] === current.id ? p : null;
+}
+
+/**
  * Kratak hrvatski opis napretka. Jedna provjera: "1. provjera, 74". Vise provjera dodaje
  * deltu od prve: "3. provjera, 88 (+26 od prve provjere)".
  */

@@ -73,7 +73,7 @@ export interface ResultsCockpitDesk {
    * zamjenjuje lijeni modul `../result-live/result-live` (jezicci, stranica rada, hrpa kartica,
    * traka stranica, ladica plana). Bez njega (testovi, stari pozivatelji) stol ostaje Z8.
    */
-  readonly live?: { readonly preview: unknown; readonly storedPages: unknown; readonly checks?: unknown; readonly analysisKey?: string };
+  readonly live?: { readonly preview: unknown; readonly storedPages: unknown; readonly checks?: unknown; readonly analysisKey?: string; readonly bezNaplate?: boolean };
 }
 
 export interface ResultsCockpitOptions {

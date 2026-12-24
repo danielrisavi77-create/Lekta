@@ -1102,14 +1102,10 @@ describe('Z15 brojke mobilnog lista dolaze IZ IZVORA', () => {
     expect(siteChromeLowestPrice()).not.toBe('od 4,99 €');
   });
 
-  it('broj alata se IZVODI iz javnog direktorija, bez samog rasadnika', () => {
-    expect(siteChromeToolCount()).toBeGreaterThan(0);
-    const direktorij = JSON.parse(read('src/routes/shared/public-route-directory.json')) as {
-      groups: Array<{ id: string; destinations: Array<{ id: string; release: string }> }>;
-    };
-    const skupina = direktorij.groups.find((g) => g.id === 'free-tools')!;
-    const ocekivano = skupina.destinations.filter((d) => d.release === 'core' && d.id !== 'tools').length;
-    expect(siteChromeToolCount()).toBe(ocekivano);
+  it('broj alata je jednak broju kartica na stranici alata', () => {
+    const kartica = [...read('alati.html').matchAll(/<a class="tool-card" href=/g)].length;
+    expect(kartica).toBeGreaterThan(0);
+    expect(siteChromeToolCount()).toBe(kartica);
   });
 
   it('montaza puni napomene lista, i nijedna ne ostaje prazna bez razloga', () => {

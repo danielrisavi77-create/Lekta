@@ -106,7 +106,7 @@ import type { PreflightPanel } from '../preflight/preflight-panel';
 import { academicYearFromDate } from '../profiles/academic-year';
 import { setProgressValue } from '../shared/premium-visuals';
 import { computeFingerprint } from '../fingerprint/fingerprint';
-import { activeDocumentProgress, describeProgress } from '../history/progress';
+import { activeDocumentProgress, currentProgress, describeProgress } from '../history/progress';
 declare global { interface Window { __lektaIcons?: any; __lektaAnimate?: any; __lektaReveal?: any; } }
 /**
  * GRANICA ANALIZATORA.
@@ -1127,7 +1127,7 @@ function renderResultsCockpitForResult(r: any){
   // `topFindings` VEC izbacuje zanemarene i sortira po prioritetu; drugo filtriranje ovdje bilo bi
   // drugo mjesto koje odrzava isto pravilo.
   const _deskItems=RP.deskItems(topFindings(model.findings.document,model.findings.document.length),_deskFlags);
-  const _desk=_deskItems.length?{items:_deskItems,planItems:offer.items,live:{preview:r.preview,storedPages:r?.stats?.storedPages,checks:r?.checks,analysisKey:RP.resultAnalysisKey(r)},mountDocument:async(host: HTMLElement,signal: AbortSignal)=>(await import('./results/desk-document')).mountFacsimileInto(host,r.preview,_deskFlags,signal)}:undefined;
+  const _desk=_deskItems.length?{items:_deskItems,planItems:offer.items,live:{preview:r.preview,storedPages:r?.stats?.storedPages,checks:r?.checks,analysisKey:RP.resultAnalysisKey(r),bezNaplate:!paidOffersLive()},mountDocument:async(host: HTMLElement,signal: AbortSignal)=>(await import('./results/desk-document')).mountFacsimileInto(host,r.preview,_deskFlags,signal)}:undefined;
   RP.renderResultsCockpit(mount,model,{
     desk:_desk,
     repairAvailable:!r?.demo,
@@ -1391,9 +1391,9 @@ function reportWrongCheck(){if(!currentResult)return;const t=$('#reportNote');if
 // analize.
 function ruleChangeNotice(r: any){try{const fp=r.details?.profileFingerprint;if(!fp)return null;const fn=r.file?.name,sel=JSON.stringify(r.settings?.selectionIds||{});const prior=getAnalysisHistory().find((x: any)=>x.fileName===fn&&x.fingerprint&&JSON.stringify(x.selectionIds||{})===sel);return prior&&prior.fingerprint!==fp?'Pravila ovog profila ažurirana su od tvoje prethodne provjere ovog dokumenta (novi otisak pravila), pa se rezultat mogao promijeniti.':null}catch(e: any){return null}}
 // Faza 2: napredak istog rada kroz revizije (progres-dopamin). currentDocumentProgress ukljucuje
-// TRENUTNU analizu u putanju (povijest se sprema TEK nakon renderResulta), pa banner odmah pokaze
+// TRENUTNU analizu u putanju (povijest je zna vec imati), pa banner odmah pokaze
 // rast score-a. Cista logika je u src/history/progress.ts; ovdje su samo tanki most i prikaz.
-function currentDocumentProgress(r: any){try{if(sluzbenaOcjena(r)==null)return null;const ds=r?.documentStructure;const cur={id:'current',generatedAt:r.generatedAt,fileName:r.file?.name||'Dokument',score:r.score,docFingerprint:ds?computeFingerprint({title:ds.title??null,author:ds.author??null,headings:ds.headings||[]}):null};const p=activeDocumentProgress([cur,...scoredHistory(getAnalysisHistory())]);return(p&&p.revisions>=2&&p.entryIds[0]==='current')?p:null}catch(e: any){return null}}
+function currentDocumentProgress(r: any){try{if(sluzbenaOcjena(r)==null)return null;const ds=r?.documentStructure;const cur={id:'current',generatedAt:r.generatedAt,fileName:r.file?.name||'Dokument',score:r.score,docFingerprint:ds?computeFingerprint({title:ds.title??null,author:ds.author??null,headings:ds.headings||[]}):null};return currentProgress(cur,scoredHistory(getAnalysisHistory()))}catch(e: any){return null}}
 function currentProgressBanner(r: any){const p=currentDocumentProgress(r);if(!p)return'';const c=p.trend==='up'?['#ecfdf5','#a7f3d0']:p.trend==='down'?['#fff7e6','#ecd9a8']:['#eef2ff','#c7d2fe'],arrow=p.trend==='up'?'📈':p.trend==='down'?'📉':'➖',best=p.bestScore>p.latestScore?` · najbolji dosad: ${p.bestScore}`:'';return`<div style="padding:10px 12px;background:${c[0]};border:1px solid ${c[1]};border-radius:10px;margin-bottom:10px">${arrow} <strong>Napredak ovog rada:</strong> ${escapeHtml(describeProgress(p))}${best}</div>`}
 // --- Waitlist nepokrivenih fakulteta (WAITLIST_NEPOKRIVENI_FAKULTETI.md) ---
 // Endpoint: eksplicitni waitlistEndpoint ili izveden iz supabaseUrl. Prazno = feature off
@@ -1736,7 +1736,7 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
  // Ledger+modal je SADA uvijek jedini vidljivi prikaz (list ostaje checkbox izvor istine za
  // getCheckedItems, ali skriven) - isti mehanizam kao lokalni panel (repair-panel.ts).
  list.hidden=true;
- wrap.appendChild(RP.renderRepairLedgerModal({items,listEl:list,advancedFormFor:RP.advancedFormFor}));
+ wrap.appendChild(RP.renderRepairLedgerModal({items,listEl:list,advancedFormFor:RP.advancedFormFor,bezNaplate:!paidOffersLive()}));
  // T08: kontroler toka je vlasnik odabira i faza; `pending` nosi zahtjev koji go() slozi PRIJE start().
  let pending: any=null;
  const binding=RP.bindRepairWorkflow<any>({items,listEl:list,sessionToken:`${file?.name}:${file?.size}:${file?.lastModified}`,

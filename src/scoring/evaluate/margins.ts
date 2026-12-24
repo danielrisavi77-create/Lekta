@@ -18,13 +18,28 @@ type MarginProfile = {
 const measuredTwips = (cm: number) => Math.round(cm * 567);
 const targetTwips = (cm: number) => Math.round(cm / 2.54 * 1440);
 
+// Opci orijentir, NE pravilo fakulteta: izvan ovog raspona gotovo je sigurno slucajna postavka.
+const NEOBICNO_ISPOD = 1.9, NEOBICNO_IZNAD = 3.6;
+
+function neobicneMargine(sections: readonly SectionMeasurement[]): string[] {
+  return sections.flatMap(({ margins }, i) => sides.flatMap((side) => {
+    const got = margins?.[side];
+    if (typeof got !== 'number' || !Number.isFinite(got) || (got >= NEOBICNO_ISPOD && got <= NEOBICNO_IZNAD)) return [];
+    return [`${i + 1}. sekcija: ${MARGIN_SIDE_LABEL[side]} ${hrNumber(got, 2)} cm`];
+  }));
+}
+
 export function evaluateMargins(sections: readonly SectionMeasurement[], profile: MarginProfile, strict: number) {
   const title = 'Margine dokumenta';
   const measured = sections.filter((s) => s?.margins).length;
   const issues: ReturnType<typeof issue>[] = [];
   if (profile.checkMargins === false) {
+    const neobicne = neobicneMargine(sections);
     return { check: makeCheck('formatting', title, 'pass', 0, 0,
-      'Informativno: brojčane margine nisu potvrđene kao obvezno pravilo za ovaj profil'), issues };
+      'Informativno: brojčane margine nisu potvrđene kao obvezno pravilo za ovaj profil',
+      neobicne.length ? issue('info', 'formatting', 'Margine su neuobičajene',
+        `${neobicne.slice(0, 8).join('; ')} · za ovaj profil nema potvrđene brojčane vrijednosti, pa provjeri upute svog studija`,
+        'Postavke stranice') : null), issues };
   }
   if (!measured) {
     return { check: unmeasurableCheck('formatting', title,

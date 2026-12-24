@@ -26,6 +26,12 @@
 export const REPAIR_BINARY_REQUEST_HEADER = 'X-Lekta-Response';
 export const REPAIR_BINARY_REQUEST_VALUE = 'binary';
 
+/**
+ * Zaglavlja koja preflight funkcije `repair-docx` mora dopustiti. Zaglavlje iznad nije na CORS popisu
+ * sigurnih, pa preglednik bez ovoga zaustavi popravak prije slanja (izmjereno uzivo 2026-12-24).
+ */
+export const REPAIR_CORS_HEADERS = `authorization, content-type, apikey, ${REPAIR_BINARY_REQUEST_HEADER.toLowerCase()}`;
+
 /** Content-Type binarnog oblika. Namjerno vlastiti tip: nijedan posrednik ga nece pokusati tumaciti. */
 export const REPAIR_BINARY_CONTENT_TYPE = 'application/x-lekta-repair';
 

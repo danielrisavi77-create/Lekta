@@ -40,6 +40,7 @@ import {
   REPAIR_BINARY_CONTENT_TYPE,
   REPAIR_BINARY_REQUEST_HEADER,
   REPAIR_BINARY_REQUEST_VALUE,
+  REPAIR_CORS_HEADERS,
 } from '../../../src/report/repair-framing.ts';
 import { resolveRequestParams, staleFormattingRequest, type ParamSource } from '../../../src/repair/param-authority.ts';
 import { isBillableWorkType, billableMismatch } from '../../../src/report/billable-work-type.ts';
@@ -235,7 +236,7 @@ async function storeRepairJob(admin: any, userId: string, jobId: string, meta: {
 
 // T84 XFF: nepouzdan ili nedostajuci klijentski IP odbija se 403 prije svega ostalog (OPTIONS prolazi).
 Deno.serve(requireTrustedClientIp(async (req: Request) => {
-  const cors = corsHeadersFor(req.headers.get('Origin'), ALLOWED_ORIGINS);
+  const cors = corsHeadersFor(req.headers.get('Origin'), ALLOWED_ORIGINS, 'POST, OPTIONS', REPAIR_CORS_HEADERS);
   const json = (body: unknown, status = 200): Response =>
     new Response(JSON.stringify(body), { status, headers: { ...cors, 'content-type': 'application/json' } });
 

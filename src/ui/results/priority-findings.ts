@@ -14,11 +14,18 @@ function scopeLabel(scope: FindingScope): string {
   if (scope.kind === 'region') return scope.label.charAt(0).toUpperCase() + scope.label.slice(1);
   return scope.reason;
 }
-/** Što napraviti. Dijeli je i stol Z34, da obje kartice daju istu uputu za isti nalaz. */
-export function recommendation(finding: VisualFindingModel, repairAvailable: boolean): string {
-  if (repairAvailable && finding.capabilities.repair) return 'Pokrenite automatski popravak, zatim ponovno provjerite dokument.';
-  if (finding.capabilities.preview) return 'Otvorite ozna\u010Deno mjesto i provjerite ga prema uputama.';
-  return 'Provjerite ovaj dio rada prema uputama svojeg studija ili mentora.';
+/**
+ * Što napraviti. Dijeli je i stol Z34, da obje kartice daju istu uputu za isti nalaz.
+ * `zahvat` zna samo stol: `odluka` traži potvrdu i ne dopisuje sadržaj, `izvan` nije u planu.
+ */
+export function recommendation(finding: VisualFindingModel, repairAvailable: boolean, zahvat: 'siguran' | 'odluka' | 'izvan' = 'siguran'): string {
+  if (repairAvailable && finding.capabilities.repair) {
+    if (zahvat === 'odluka') return 'Provjeri i dopuni ovaj dio sam. Lekta uz tvoju potvrdu može urediti samo oblik, ne i dopisati sadržaj.';
+    if (zahvat === 'izvan') return 'Ispravi ovo u Wordu ili potraži zahvat pod „Prilagodi popravke”, pa ponovno provjeri dokument.';
+    return 'Pokreni automatski popravak, zatim ponovno provjeri dokument.';
+  }
+  if (finding.capabilities.preview) return 'Otvori ozna\u010Deno mjesto i provjeri ga prema uputama.';
+  return 'Provjeri ovaj dio rada prema uputama svog studija ili mentora.';
 }
 function findingAction(finding: VisualFindingModel, repairAvailable: boolean): { kind: string; label: string } {
   if (repairAvailable && finding.capabilities.repair) return { kind: 'repair', label: 'Popravi automatski' };

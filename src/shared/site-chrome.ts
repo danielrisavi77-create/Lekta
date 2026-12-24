@@ -135,11 +135,14 @@ export function siteChromeLowestPrice(): string {
   return `od ${formatEurAmount(lowest)} €`;
 }
 
-/** Broj alata: skupina `free-tools` iz javnog direktorija, bez samog rasadnika ("Svi alati"). */
+/** Odredista skupine koja nisu kartica alata: sam rasadnik i ulaz u provjeru cijelog rada. */
+const NIJE_KARTICA_ALATA = new Set(['tools', 'citation-literature-check']);
+
+/** Broj alata: skupina `free-tools` iz javnog direktorija; jednak broju kartica na `/alati.html`. */
 export function siteChromeToolCount(): number {
   const group = releasedPublicRouteGroups.find((g) => g.id === 'free-tools');
   if (!group) return 0;
-  return group.destinations.filter((destination) => destination.id !== 'tools').length;
+  return group.destinations.filter((destination) => !NIJE_KARTICA_ALATA.has(destination.id)).length;
 }
 
 /** Broj profila iz pecenog `unit-kratice.json`, isto kao traka s brojkama na `/saznaj-vise/`. */
