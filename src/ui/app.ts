@@ -523,7 +523,7 @@ function updateSubmissionContextFields(){renderDeadlineFields(runtimeDocument(),
 function auxState(el: any,state: any,label: any){if(!el)return;el.className=`file-state ${state||''}`;el.textContent=label}
 function updatePackageUi(){
  const phase=currentSubmissionPhase(),unit=$('#unitSelect')?.value,showMeta=unit==='pravo'&&['after','full'].includes(phase),showAv=isFpzgAvProfile();$('#metadataFileCard')?.classList.toggle('hidden',!showMeta);$('#avFileCard')?.classList.toggle('hidden',!showAv);updateSubmissionContextFields();
- if($('#wordUploadTitle'))$('#wordUploadTitle').textContent=showAv?'Učitaj prateći tekst u Wordu':'Učitaj rad';if($('#wordUploadDescription')){const _capMb=Math.round(effectiveUploadCap()/1024/1024);$('#wordUploadDescription').textContent=showAv?`Prateći tekst · najviše ${_capMb} MB`:`Word, LibreOffice ili PDF, do ${_capMb} MB`}
+ if($('#wordUploadTitle'))$('#wordUploadTitle').textContent=showAv?'Učitaj prateći tekst u Wordu':'Učitaj rad';if($('#wordUploadDescription')){const _capMb=Math.round(effectiveUploadCap()/1024/1024);$('#wordUploadDescription').textContent=showAv?`Prateći tekst · najviše ${_capMb} MB`:`Do ${_capMb} MB · ostaje na tvom uređaju`}
  if(selectedPdf){$('#pdfMeta').textContent=`${selectedPdf.name} · ${(selectedPdf.size/1024/1024).toFixed(2)} MB · lokalno`;auxState($('#pdfState'),'ready','odabran');$('#removePdf').classList.remove('hidden')}else{$('#pdfMeta').textContent=phase==='document'?'PDF nije potreban za radnu provjeru.':showAv?'Dodaj konačni PDF pratećeg teksta ako se predaje uz audiovizualni rad.':'Dodaj konačni PDF za predajni preflight.';auxState($('#pdfState'),phase==='document'?'':'warn','nije odabran');$('#removePdf').classList.add('hidden')}
  if(selectedMetadataDocx){$('#metadataMeta').textContent=`${selectedMetadataDocx.name} · ${(selectedMetadataDocx.size/1024/1024).toFixed(2)} MB · lokalno`;auxState($('#metadataState'),'ready','odabran');$('#removeMetadata').classList.remove('hidden')}else{$('#metadataMeta').textContent=showMeta?'Pravni fakultet nakon obrane: zaseban Word s dvojezičnim sažetkom i ključnim riječima.':'Za profile i faze koji ga zahtijevaju.';auxState($('#metadataState'),showMeta?'warn':'','nije odabran');$('#removeMetadata').classList.add('hidden')}
  if(selectedAvFile){$('#avMeta').textContent=`${selectedAvFile.name} · ${(selectedAvFile.size/1024/1024).toFixed(2)} MB · samo lokalno evidentirano`;auxState($('#avState'),'ready','evidentirano');$('#removeAv').classList.remove('hidden')}else{$('#avMeta').textContent='Za audiovizualni završni rad Novinarstva. Datoteka se samo lokalno evidentira.';auxState($('#avState'),showAv?'warn':'','nije odabran');$('#removeAv').classList.add('hidden')}
@@ -1020,7 +1020,7 @@ function ensureResultsCockpitAdvancedShell(): HTMLElement|null{
   shell.id='resultCockpitAdvanced';
   shell.className='result-cockpit-advanced-shell';
   shell.setAttribute('aria-label','Detalji provjere');
-  shell.innerHTML='<div class="result-cockpit-advanced-head"><strong>Detalji provjere</strong><p>Puni popis nalaza, bodovanje, plan ispravaka i dodatne provjere ostaju ovdje, nepromijenjeni.</p></div><div class="result-cockpit-advanced-content" id="resultCockpitAdvancedContent" data-cockpit-advanced-content></div>';
+  shell.innerHTML='<div class="result-cockpit-advanced-content" id="resultCockpitAdvancedContent" data-cockpit-advanced-content></div>';
   const moved: Element[]=[];
   for(let node=mount.nextElementSibling;node;node=node.nextElementSibling)moved.push(node);
   mount.insertAdjacentElement('afterend',shell);
