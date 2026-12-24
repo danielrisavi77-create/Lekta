@@ -98,6 +98,20 @@ describe('naslovnica-page: kaskada ustanova/fakultet/studij ne ostavlja zastarje
     expect($('#tp-study').value).toBe('Gluma');
   });
 
+  it('studij se na naslovnicu upisuje s kvacicama, a izbor zadrzava kljuc kataloga', () => {
+    fireChange('#tp-institution', 'vsite');
+    fireChange('#tp-unit', 'vsite');
+    fireChange('#tp-program', 'Prijediplomski strucni studiji VSITE (zavrsni rad)');
+    expect($('#tp-program').value).toBe('Prijediplomski strucni studiji VSITE (zavrsni rad)');
+    expect($('#tp-program').selectedOptions[0].textContent).toBe('Prijediplomski stručni studiji VSITE (završni rad)');
+    expect($('#tp-study').value).toBe('Prijediplomski stručni studiji VSITE');
+    expect($('#tp-sheet').textContent).not.toContain('strucni');
+    fireChange('#tp-institution', 'unizg');
+    fireChange('#tp-unit', 'adu');
+    fireChange('#tp-program', 'Gluma');
+    fireChange('#tp-worktype', 'graduate');
+  });
+
   it('B4: success-cta ceka stvarno popunjenu naslovnicu i nosi ?unit=', () => {
     expect($('#tp-success-cta').classList.contains('is-visible')).toBe(false);
     for (const [id, value] of Object.entries({author: 'Ana Primjer', title: 'Sintetički naslov', mentor: 'Ivo Mentor', place: 'Zagreb', year: '2026', course: 'Primjer', studentid: '0000000000'})) setVal('#tp-' + id, value);

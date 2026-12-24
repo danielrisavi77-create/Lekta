@@ -67,8 +67,9 @@ describe('napomena je stvarno ozicena u sucelje', () => {
 
   it('app.ts puni i prebacuje taj element (nije mrtav markup)', () => {
     const app = read('src/ui/app.ts');
-    expect(app).toContain("scoringChangeNote");
-    expect(app).toContain("from './scoring-change-note'");
+    // Napomena dolazi lijeno, uz ostatak ekrana rezultata: uvozi je `result-parts.ts`, a zove `app.ts`.
+    expect(app).toMatch(/\bRP\.scoringChangeNote\(/);
+    expect(read('src/ui/result-parts.ts')).toContain("from './scoring-change-note'");
     expect(app).toMatch(/_scnEl\.classList\.toggle\('hidden'/);
   });
 

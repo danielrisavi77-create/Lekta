@@ -65,10 +65,10 @@ export function opportunityWiringProblems(sources: OpportunityWiringSources): st
     }
   }
 
-  if (!app.includes("if(out.kind==='ok')trackRepairResultOk(trackEvent,out.skippedReasons,opportunityContextFor(r))")) {
+  if (!app.includes("if(out.kind==='ok')RP.trackRepairResultOk(trackEvent,out.skippedReasons,RP.opportunityContextFor(r))")) {
     out.push('app.ts: serverski repair ne salje profileId/workType rezultata');
   }
-  if (!app.includes('opportunityContext:opportunityContextFor(r)')) {
+  if (!app.includes('opportunityContext:RP.opportunityContextFor(r)')) {
     out.push('app.ts: lokalni repair panel ne dobiva opportunityContext iz profila i vrste rada');
   }
 

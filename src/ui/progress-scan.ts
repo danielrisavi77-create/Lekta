@@ -17,7 +17,7 @@
 //      popis je aria-hidden ukras.
 
 import './progress-scan.css';
-import { resultRendererFor } from './results/results-cockpit';
+import { resultRendererFor } from './results/result-renderer';
 import type { LiveHandle } from './analysis-live/analysis-live';
 
 /** Pragovi su DOSLOVNI postoci iz onProgress poziva u src/analysis/analyze-docx.ts.

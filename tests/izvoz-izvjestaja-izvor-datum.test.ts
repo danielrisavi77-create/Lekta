@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildStandaloneReport } from '../src/ui/app';
+import { buildStandaloneReport } from '../src/ui/standalone-report';
 
 /**
  * IZVOZ IZVJESTAJA: izvor i datum (nastavak PR-a #430 koji je isto popravio u app.ts / profile-card).

@@ -184,6 +184,39 @@ describe('Z34 Codex R1: povratak na potpun Z8', () => {
     expect(z8Otisak(mount), 'sinkrono, bez ponovnog praznog stola').toEqual(z8);
   });
 
+  it('modul stigne izmedju crtanja okvira i montaze: Z34 dobiva svoj okvir, bez ostataka Z8 i bez laznog roka', async () => {
+    const KOKPIT_LIVE = '../src/ui/results/results-cockpit-live';
+    const { renderResultsCockpit: cisti } = await import('../src/ui/results/results-cockpit');
+    const uzor = nacrtaj(cisti, true);
+    await vi.waitFor(() => expect(uzor.dataset.rlReady).toBe('true'));
+    const ocekivano = z8Otisak(uzor);
+    document.body.innerHTML = '';
+    vi.resetModules();
+    // Isti slijed kao u pregledniku kad se kokpit nacrta dvaput zaredom: okvir je nacrtan kao Z8, a
+    // `loadedMount` je do poziva vec popunjen uvozom iz prethodnog crtanja.
+    let poziva = 0;
+    vi.doMock(KOKPIT_LIVE, async () => {
+      const stvarni = await vi.importActual<typeof import('../src/ui/results/results-cockpit-live')>(KOKPIT_LIVE);
+      const { mountResultLive } = await vi.importActual<typeof import('../src/ui/result-live/result-live')>(MODUL);
+      return { upgradeResultCockpit: (args: Parameters<typeof stvarni.upgradeResultCockpit>[0]) => {
+        poziva += 1;
+        args.setLoadedMount(mountResultLive);
+        stvarni.upgradeResultCockpit({ ...args, loadedMount: mountResultLive });
+      } };
+    });
+    try {
+      vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'] });
+      const { renderResultsCockpit } = await import('../src/ui/results/results-cockpit');
+      const mount = nacrtaj(renderResultsCockpit, true);
+      await vi.waitFor(() => expect(mount.dataset.rlReady).toBe('true'));
+      expect(poziva).toBeGreaterThan(0);
+      expect(z8Otisak(mount)).toEqual(ocekivano);
+      expect(mount.querySelector('.cockpit-priority--live')).not.toBeNull();
+      await vi.advanceTimersByTimeAsync(60_000);
+      expect(mount.dataset.rlPovratak, 'montiran stol ne smije naknadno isteci').toBeUndefined();
+    } finally { vi.doUnmock(KOKPIT_LIVE); }
+  });
+
   it('nova analiza istog naziva i ocjene ne naslijedi stanje stare analize', async () => {
     const { renderResultsCockpit } = await import('../src/ui/results/results-cockpit');
     const model = buildVisualResultModel(rezultat());

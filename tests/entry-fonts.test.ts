@@ -694,8 +694,21 @@ describe('Z7(a): Instrument Serif i Geist Mono su glasovi proizvoda (obrnut gard
 
   it('list fontova postuje Z31: dva glasa, latin + latin-ext, swap, metricki zamjenski glasovi', () => {
     const d = datoteke();
-    expect([...d.keys()].filter((k) => k.endsWith('.woff2')), 'mapa bez woff2 znaci da citanje ne radi').toHaveLength(6);
+    expect([...d.keys()].filter((k) => k.endsWith('.woff2')), 'mapa bez woff2 znaci da citanje ne radi').toHaveLength(9);
     expect(problemiFontova(readFileSync(FONTOVI_CSS, 'utf8'), d)).toEqual([]);
+  });
+
+  it('hrvatska slova: vlastiti rez u svakom glasu, i gard grize kad ga redoslijed ili sadrzaj ponisti', () => {
+    const d = datoteke();
+    const css = readFileSync(FONTOVI_CSS, 'utf8').replace(/\r\n?/g, '\n');
+    expect(css.match(/url\("\.\/[a-z-]*-latin-hr-/g)).toHaveLength(3);
+    // MUTACIJA 1: blok ispred latin-ext nikad ne bi bio odabran, pa bi se opet skidala velika datoteka.
+    const blok = css.match(/@font-face \{[^}]*instrument-serif-latin-hr-400-normal[^}]*\}\n/)![0];
+    const naprijed = blok + css.replace(blok, '');
+    expect(problemiFontova(naprijed, d)).toEqual([expect.stringContaining('latin-hr mora stajati iza latin-ext')]);
+    // MUTACIJA 2: datoteka bez tih slova (krivo izrezana) ostavila bi ih zamjenskom glasu.
+    const krivo = new Map(d).set('geist-mono-latin-hr-wght-normal.woff2', d.get('geist-mono-latin-wght-normal.woff2')!);
+    expect(problemiFontova(css, krivo)).toEqual([expect.stringContaining('nema slova ĆćČčĐđŠšŽž')]);
   });
 
   it('metrike se citaju iz stvarnog woff2, ne prepisuju', () => {
@@ -766,21 +779,21 @@ describe('Z7(a) popravak: pravne stranice i 404 dobivaju oba glasa', () => {
   });
 
   it('svaki obrazac pogadja TOCNO jedan rez u Viteovu izlazu, i daje oba glasa', () => {
-    // SENTINEL: vendorirano je sest rezova, ukljucivo kurzive koje obrasci NE smiju pogoditi.
-    expect(VENDORIRANI()).toHaveLength(6);
+    // SENTINEL: vendorirano je devet rezova, ukljucivo kurzive koje obrasci NE smiju pogoditi.
+    expect(VENDORIRANI()).toHaveLength(9);
     // Hash je base64url: slova, brojke, `_` i `-`, pa se mjeri i hash koji sam sadrzi crticu.
     for (const hash of ['DxQ3_k-9', 'a1B2c3D4', '-_-_-_-_']) {
       const r = webfontFaces(distAssets(hash));
       expect(r.problemi, hash).toEqual([]);
       expect([...r.obitelji].sort()).toEqual([...GLASOVI]);
-      expect(fontFaceBlokovi(r.css).map((b) => b.src)).toHaveLength(4);
+      expect(fontFaceBlokovi(r.css).map((b) => b.src)).toHaveLength(6);
       expect(r.css).not.toMatch(/italic-/);
     }
   });
 
   it('MUTACIJA: prazan ili dvostruk pogodak je problem, ne tihi zamjenski glas', () => {
     // Drukciji `assetFileNames` (hash ispred imena): nijedan obrazac ne pogadja nista.
-    expect(webfontFaces(VENDORIRANI().map((x) => `Ab12Cd34-${x}`)).problemi).toHaveLength(4);
+    expect(webfontFaces(VENDORIRANI().map((x) => `Ab12Cd34-${x}`)).problemi).toHaveLength(6);
     // Izgubljen latin-ext rez serifa: tocno jedan problem, i imenuje bas taj obrazac.
     const bezExt = distAssets('a1B2c3D4').filter((x) => !x.startsWith('instrument-serif-latin-ext-400-normal'));
     expect(webfontFaces(bezExt).problemi).toEqual([expect.stringContaining('instrument-serif-latin-ext-400-normal')]);
@@ -830,7 +843,7 @@ describe('Z7(a) popravak: pravne stranice i 404 dobivaju oba glasa', () => {
     const prvi = ubaciU404(izvor, faces).html;
     const drugi = ubaciU404(prvi, faces);
     expect(drugi).toEqual({ html: prvi, problemi: [] });
-    expect(fontFaceBlokovi(stil(drugi.html)).filter((b) => (b.src ?? '').includes('.woff2'))).toHaveLength(4);
+    expect(fontFaceBlokovi(stil(drugi.html)).filter((b) => (b.src ?? '').includes('.woff2'))).toHaveLength(6);
     expect([...webfontObitelji([stil(drugi.html)])].sort()).toEqual([...GLASOVI]);
   });
 

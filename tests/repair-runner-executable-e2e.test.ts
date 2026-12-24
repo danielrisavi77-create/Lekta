@@ -231,7 +231,9 @@ describe.skipIf(process.platform !== 'win32')('LektaRepair executable E2E comman
     expect(output).not.toMatch(/Preflight zahtijeva LEKTA_REPAIR_/);
   });
 
-  it('reports live repository heads instead of pinning historical commits', () => {
+  // WordReplica je vanjski repo na vlasnikovu stroju; bez njega je dokaz
+  // nedostupan (skip), ne lazno zelen i ne pad na tudjem stroju.
+  it.skipIf(!existsSync('C:\\WordReplica-Automation\\repo'))('reports live repository heads instead of pinning historical commits', () => {
     const completed = spawnSync(
       process.execPath,
       [

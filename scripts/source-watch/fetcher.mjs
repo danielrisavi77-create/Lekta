@@ -38,7 +38,8 @@ export function isPublicHttpUrl(value) {
   let url;
   try { url = new URL(value); } catch { return false; }
   if (url.protocol !== 'https:' && url.protocol !== 'http:') return false;
-  if (url.username || url.password || url.port) return false;
+  const { username, password, port } = url;
+  if (username || password || port) return false;
   const host = url.hostname.replace(/^\[|\]$/g, '');
   return isIP(host) === 0 && host.includes('.') && !host.endsWith('.') && !/\.(local|internal|localhost|lan)$/i.test(host);
 }
