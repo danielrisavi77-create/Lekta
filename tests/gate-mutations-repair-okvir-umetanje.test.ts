@@ -45,7 +45,7 @@ describe('mutacija: sidro obveznog dijela u popravku', () => {
   });
 
   it('bez zabrane zamjenskog mjesta uvod u content controlu dobiva proizvoljno sidro', async () => {
-    expect(await analysis((s) => once(once(s, 'if (named.length) return named.map(', 'const hit = named.map('), 'find((anchor) => anchor);', 'find((anchor) => anchor); if (hit) return hit;').replace('return atEnd ? ', 'return true ? '))).toEqual([
+    expect(await analysis((s) => once(once(once(s, 'if (named.length) return named.map(', 'const hit = named.map('), 'find((anchor) => anchor);', 'find((anchor) => anchor); if (hit) return hit;'), 'const last = atEnd ? ', 'const last = true ? '))).toEqual([
       'uvod u content controlu iza okvira: sidro "literatura"',
       'uvod samo u okviru: sidro "literatura"',
     ]);

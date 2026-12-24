@@ -4,7 +4,7 @@ import { beforeAll, describe, expect, it } from 'vitest';
 import { analyzeFixture } from '../src/analysis/golden-entry';
 import { addMissingPlaceReason } from '../src/analysis/required-section-reason';
 import { composeAnalysisProfile } from '../src/profiles/compose-profile';
-import { offersSectionInsert, primeRepairEntries } from '../src/profiles/profile-runtime-maps';
+import { primeRepairEntries, sectionInsertRules } from '../src/profiles/profile-runtime-maps';
 import type { ProfileRulesServerArtifact } from '../src/profiles/profile-rules-contract';
 import type { RuleEntry } from '../src/profiles/profile-schema';
 import { buildAllRepairableItems } from '../src/ui/repair-item-assembly';
@@ -70,7 +70,7 @@ describe('Razlog zasto se obvezni dio ne nudi', () => {
     const result = { details: { requiredSectionsStructure: { candidates: [{ id: 'x', kind: 'abstract', label: 'Abstract', confidence: 'low', present: false }] } } };
     const withItem = Object.keys(served.profiles).filter((id) => requiredSectionsRepairableItem(result, { ruleEntries: served.profiles[id].repairEntries }).length > 0);
     expect(withItem.length).toBeGreaterThan(0);
-    expect(Object.keys(served.profiles).filter(offersSectionInsert)).toEqual(withItem);
+    expect(Object.keys(served.profiles).filter((id) => sectionInsertRules(id).sectionInsertOffered)).toEqual(withItem);
   });
 
   it('razlog se pise jednom i samo za dijelove iz nalaza', () => expect(reasonProblems(addMissingPlaceReason)).toEqual([]));

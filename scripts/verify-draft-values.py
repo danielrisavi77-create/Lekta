@@ -309,8 +309,10 @@ def claims(check_id: str, value, quote: str) -> tuple[list[str], list[str]]:
     elif check_id == "required-section-rules":
         for label in (value.get("labels") or {}).values():
             need(label_supported(quote, label), f"labels: {label}")
+        for kind, where in (value.get("place") or {}).items():
+            need(where in ("end", "before-references") and says(quote, r"kraju rada|literatur"), f"place: {kind}={where}")
         for key in value:
-            if key not in ("labels", "order"):
+            if key not in ("labels", "order", "place"):
                 unknown.append(key)
 
     else:
