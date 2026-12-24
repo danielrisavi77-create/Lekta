@@ -1626,8 +1626,12 @@ a.mw-item-name:hover{text-decoration:underline}
 .rad-example-list li[data-tone="pass"]{border-left-color:var(--ok,#2f855a)}
 .rad-example-list span{font-size:14px;line-height:1.45;font-family:var(--display-serif);--emph-weight:400;--emph-style:italic}
 .rad-example-note{margin:0;font-size:13px;line-height:1.5;opacity:.8;font-family:var(--display-serif);--emph-weight:400;--emph-style:italic}
-.rad-hint-dodir{display:none;font-size:13px;opacity:.8}
-@media(pointer:coarse){.rad-hint-dodir{display:block}}
+.rad-hint-dodir{display:block;font-size:13px;opacity:.8}
+/* ISTA STVAR PISE SE JEDNOM (rezultat i potvrda profila). Kad traka dokumenta nosi ime, ne ponavljaju ga ni
+   redak uz povratak ni obrva rezultata; kad redak dokumenta nosi znacku privatnosti, ne ponavlja je dno lista.
+   Po STANJU, ne po sirini; u ispisu (bez trake) ime ostaje. */
+@media screen{body:has(#radDocBar:not(.hidden)) :is(.lek-stepfile,[data-cockpit-doc]){display:none}}
+body:has(#radDocMeta:not(.hidden)) .analyzer-header .privacy-pill{display:none}
 .rad-profil-mobile{display:none;min-height:44px}
 @media(max-width:819px){.rad-profil-mobile{display:inline-flex;align-items:center}.wizard-col-example{display:none}}
 #wizardView:is([data-step="2"],[data-step="3"]) .wizard-col-example{display:none}
