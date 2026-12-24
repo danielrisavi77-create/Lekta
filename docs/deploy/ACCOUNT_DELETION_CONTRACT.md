@@ -23,6 +23,31 @@ mutacije: `scripts/academic-account-deletion-mutation-check.sh` (CI `db-smoke`).
 Uspjeh prema korisniku smije se javiti tek na `completed`. Svaki korak je idempotentan; ponovljeni poziv nakon
 uspjeha vraca pohranjeni ishod (`replayed: true`). Pozivi istog korisnika serijalizirani su advisory lockom.
 
+## Kad brisanje stoji zbog propalog povrata (vlasnik)
+
+Povrat Passa sa statusom `failed` ili `canceled` drzi `billing_unreconciled` dok novac stvarno nije vracen:
+
+    select session_id, payment_intent_id, refund_id, status, amount from public.katedra_pass_refunds
+    where status in ('failed', 'canceled');
+
+1. U Stripeu za isti `payment_intent_id` napravi novi povrat punog iznosa i zapisi njegov `re_`.
+2. U SQL editoru zamijeni oznaku. Stara ostaje u `previous_refund_ids`:
+
+       begin;
+       select set_config('request.jwt.claims', '{"role":"service_role"}', true);
+       select public.record_katedra_pass_refund(r.session_id,
+         (public.claim_katedra_pass_refund(r.user_id, r.project_id, r.session_id, r.payment_intent_id, r.amount, r.currency)
+           ->> 'lease_token')::uuid, '<novi re_>', 'pending', null)
+       from public.katedra_pass_refunds r
+       where r.session_id = '<cs_>' and r.status in ('failed', 'canceled');
+       commit;
+
+3. Mora vratiti jedan redak. Greska `Refund lease or identity changed` znaci da Katedrin posao upravo drzi zapis (ponovi
+   za 5 minuta) ili da je oznaka vec jednom zamijenjena. Nula redaka znaci da status vise nije `failed` ni `canceled`.
+4. Katedrin posao za povrate zatim sam procita ishod novog povrata. Kad je `succeeded`, ponovi brisanje racuna.
+
+Ne upisuj `succeeded` bez potvrde iz Stripea: to je dokaz da je novac vracen, i vise se ne mijenja.
+
 ## Sto ostaje
 
 - `academic_account_deletions`: `subject_ref = sha256(user_id)`, statusi, vremena, brojevi. Bez FK na `auth.users`.
