@@ -11,6 +11,7 @@ import { els, attr } from '../utils/helpers.ts';
 import { paragraphText } from '../docx/parser.ts';
 import type { FootnoteMarkerMeasurement } from '../scoring/evaluate/measurements.ts';
 import { extractBodyParagraphs } from './typography-structure.ts';
+import { ANY_CAPTION, type TextMatcher } from './element-captions.ts';
 
 /** Odlomak (`w:p` cvor) -> 1-based indeks u osnovi pregleda; puni ga petlja analize. */
 export type ParagraphIndexMap = ReadonlyMap<unknown, number>;
@@ -18,7 +19,7 @@ export type ParagraphIndexMap = ReadonlyMap<unknown, number>;
 const isParagraph = (n: Element | null): boolean => n?.nodeName === 'w:p';
 const visible = (p: Element): string => paragraphText(p).trim();
 
-function owningParagraph(node: Element): Element | null {
+export function owningParagraph(node: Element): Element | null {
   // `parentElement` ne postoji u svakom DOM-u analize (@xmldom/xmldom), `parentNode` postoji.
   let p = node.parentNode;
   while (p && p.nodeName !== 'w:p') p = p.parentNode;
@@ -126,22 +127,24 @@ function unpaired(elements: readonly Element[], index: ParagraphIndexMap, expect
   return used.size === expected && paired === expected ? out : null;
 }
 
-const matching = (n: Element | null, re: RegExp): Element | null => (n && re.test(visible(n)) ? n : null);
-const own = (host: Element, re: RegExp): Element | null => (isParagraph(host) ? matching(host, re) : null);
+const matching = (n: Element | null, re: TextMatcher): Element | null => (n && re.test(visible(n)) ? n : null);
+const own = (host: Element, re: TextMatcher): Element | null => (isParagraph(host) ? matching(host, re) : null);
 
 /** Elementi bez natpisa. Kad natpis iznad i natpis ispod daju razlicit odgovor, ne tvrdi se nista. */
-export function elementsWithoutCaption(elements: readonly Element[], index: ParagraphIndexMap, caption: RegExp, captionCount: number): number[] {
+export function elementsWithoutCaption(elements: readonly Element[], index: ParagraphIndexMap, caption: TextMatcher, captionCount: number): number[] {
   const [below, above] = (['nextSibling', 'previousSibling'] as const).map((side) =>
     unpaired(elements, index, captionCount, (host) => own(host, caption) ?? matching(neighbour(host, side), caption)));
   if (below && above) return below.join() === above.join() ? below : [];
   return below ?? above ?? [];
 }
 
-/** Elementi bez retka "Izvor:" ispod sebe (odmah ili iza natpisa). */
-export function elementsWithoutSource(elements: readonly Element[], index: ParagraphIndexMap, caption: RegExp, source: RegExp, sourceCount: number): number[] {
+/** Elementi bez izvora: retka "Izvor:" ispod sebe (odmah ili iza natpisa) ili natpisa koji ga vec nosi. */
+export function elementsWithoutSource(elements: readonly Element[], index: ParagraphIndexMap, caption: TextMatcher, source: TextMatcher, sourceCount: number): number[] {
   return unpaired(elements, index, sourceCount, (host) => {
     const next = neighbour(host, 'nextSibling');
+    const above = neighbour(host, 'previousSibling');
     return own(host, source) ?? matching(next, source)
-      ?? (matching(next, caption) ? matching(neighbour(next!, 'nextSibling'), source) : null);
+      ?? (matching(next, caption) ? matching(neighbour(next!, 'nextSibling'), source) : null)
+      ?? (matching(above, ANY_CAPTION) ? matching(above, source) : null);
   }) ?? [];
 }

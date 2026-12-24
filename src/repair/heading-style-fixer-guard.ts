@@ -19,6 +19,7 @@
  * Modul ne cita XML i ne mijenja dokument; radi nad vec razrijesenim odlomcima analize.
  */
 import { hasTocLeader, matchPageTail, runPageNumber } from './page-tail.ts';
+import { brokenTocRows, isMeasurementLine, isTypedFootnote } from './non-heading-lines.ts';
 
 /** Naslov popisa literature, nakon skidanja vodece numeracije i zavrsne interpunkcije. */
 const REFERENCE_HEADING = /^(?:literatura|izvori|izvori i literatura|literatura i izvori|bibliografija|references|bibliography|popis literature|popis izvora|popis literature i izvora|works cited)$/;
@@ -102,6 +103,8 @@ function tocEntryIndices(paragraphs: readonly GuardParagraph[]): Set<number> {
     if (tail && texts.has(headingKey(tail[1]))) out.add(paragraph.index);
   }
   for (const index of tocRunIndices(paragraphs)) out.add(index);
+  const sorted = [...paragraphs].sort((a, b) => a.index - b.index);
+  for (const at of brokenTocRows(sorted)) out.add(sorted[at].index);
   return out;
 }
 
@@ -141,6 +144,7 @@ export function headingStyleRejects(paragraphs: readonly GuardParagraph[]): Set<
   for (const paragraph of paragraphs) {
     const text = String(paragraph.text ?? '');
     if (looksLikeAuthorFirstEntry(text) || YEAR_PREFIX.test(text)) rejected.add(paragraph.index);
+    if (isMeasurementLine(text) || isTypedFootnote(text)) rejected.add(paragraph.index);
   }
   return rejected;
 }

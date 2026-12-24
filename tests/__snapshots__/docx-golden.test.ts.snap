@@ -744,10 +744,10 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nije prepoznato: Naslovna stranica",
-        "earned": 6,
+        "detail": "Prepoznati su svi automatizirano provjerljivi dijelovi profila",
+        "earned": 7,
         "max": 7,
-        "status": "warn",
+        "status": "pass",
         "title": "Dijelovi verificiranog profila",
       },
       {
@@ -852,18 +852,11 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "title": "Nisu pronađeni automatski brojevi stranica",
         "where": "",
       },
-      {
-        "category": "structure",
-        "detail": "Naslovna stranica",
-        "severity": "warning",
-        "title": "Nedostaju mogući obvezni dijelovi verificiranog profila",
-        "where": "Struktura rada",
-      },
     ],
     "profile": "Filozofski fakultet (Odsjek za filozofiju), diplomski rad",
     "profileFingerprint": null,
     "profileStatus": "partial",
-    "score": 88,
+    "score": 89,
     "stats": {
       "characters": 66335,
       "citations": 0,
@@ -4474,7 +4467,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nije prepoznato: korica diplomskog rada, naslovna stranica diplomskog rada, sažetak s ključnim riječima, sadržaj, glavna poglavlja, popis korištene literature, popis tablica, shema, grafikona (i ostalih ilustracija), popis priloga (ako postoji), izjava",
+        "detail": "Nije prepoznato: sažetak s ključnim riječima, sadržaj, glavna poglavlja, popis korištene literature, popis tablica, shema, grafikona (i ostalih ilustracija), popis priloga (ako postoji), izjava",
         "earned": 1,
         "max": 7,
         "status": "warn",
@@ -4667,7 +4660,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "korica diplomskog rada, naslovna stranica diplomskog rada, sažetak s ključnim riječima, sadržaj, glavna poglavlja, popis korištene literature, popis tablica, shema, grafikona (i ostalih ilustracija), popis priloga (ako postoji), izjava",
+        "detail": "sažetak s ključnim riječima, sadržaj, glavna poglavlja, popis korištene literature, popis tablica, shema, grafikona (i ostalih ilustracija), popis priloga (ako postoji), izjava",
         "severity": "warning",
         "title": "Nedostaju mogući obvezni dijelovi verificiranog profila",
         "where": "Struktura rada",
@@ -6009,8 +6002,8 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nije prepoznato: izjava o izvornosti, sadržaj, središnji dio, zaključak, izvori i literatura / bibliografija",
-        "earned": 2,
+        "detail": "Nije prepoznato: izjava o izvornosti, sadržaj, zaključak, izvori i literatura / bibliografija",
+        "earned": 3,
         "max": 7,
         "status": "warn",
         "title": "Dijelovi verificiranog profila",
@@ -6244,7 +6237,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "izjava o izvornosti, sadržaj, središnji dio, zaključak, izvori i literatura / bibliografija",
+        "detail": "izjava o izvornosti, sadržaj, zaključak, izvori i literatura / bibliografija",
         "severity": "warning",
         "title": "Nedostaju mogući obvezni dijelovi verificiranog profila",
         "where": "Struktura rada",
@@ -6274,7 +6267,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
     "profile": "Pravni fakultet · integrirani studij Pravo · diplomski rad",
     "profileFingerprint": null,
     "profileStatus": "verified",
-    "score": 67,
+    "score": 68,
     "stats": {
       "characters": 122,
       "citations": 0,
