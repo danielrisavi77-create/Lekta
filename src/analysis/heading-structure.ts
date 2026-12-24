@@ -289,7 +289,10 @@ function candidateFor(
 function demoteTypedLists(candidates: HeadingCandidate[], paragraphs: HeadingStructureParagraph[]): void {
   const filled = paragraphs.filter((paragraph) => normalizedText(paragraph.text));
   const position = new Map(filled.map((paragraph, i) => [paragraph.index, i]));
-  const item = (i: number): boolean => /^\d{1,2}[.)]\s/.test(normalizedText(filled[i]?.text)) && filled[i].headingLevel == null && !hasTocEntryTail(String(filled[i].text ?? ''));
+  const item = (i: number): boolean => {
+    const paragraph = filled[i];
+    return paragraph != null && paragraph.headingLevel == null && /^\d{1,2}[.)]\s/.test(normalizedText(paragraph.text)) && !hasTocEntryTail(String(paragraph.text));
+  };
   for (const candidate of candidates) {
     const at = position.get(candidate.paragraphIndex);
     if (at == null || !/^\d{1,2}\.?$/.test(candidate.numberPrefix ?? '') || candidate.score > 7) continue;
