@@ -6,6 +6,7 @@
 
 import { readZip, writeZip, type ZipEntry } from './zip-codec.ts';
 import { anchorTextOfXml, normalizeAnchorText } from './anchor-text.ts';
+import { enumerateAnalysisParagraphs } from './paragraph-enumeration.ts';
 import {
   marginsFixer,
   paperSizeFixer,
@@ -534,7 +535,7 @@ function runFixer(fixerId: FixerId, parts: DocxXmlParts, rawParams: Record<strin
            * na 9 od 54 stvarna rada, gdje je `heading-style-fixer` opalio drugi put.
            *
            * Neobavezno: zahtjev bez sidra se ponasa kao prije, pa stari klijenti i pecene
-           * projekcije rade nepromijenjeno.
+           * projekcije rade nepromijenjeno. Iznimka je odlomak iza udvojenog okvira (`mc:Fallback`).
            */
           anchorText?: unknown;
           level?: unknown;
@@ -585,7 +586,10 @@ function runFixer(fixerId: FixerId, parts: DocxXmlParts, rawParams: Record<strin
        * dokumenta vec dostupni, i `HeadingStyleRepairTarget` (src/repair/fixers.ts) tako ostaje
        * nepromijenjen, pa se ugovor fixera ne siri zbog provjere koja je stvar poziva.
        */
-      const paragraphTexts = paragraphTextsForAnchors(parts.documentXml);
+      const paragraphs = enumerateAnalysisParagraphs(parts.documentXml);
+      // Isti izvlakac kao sidro analize (`w:br` i `w:tab` su razmak); vlastito citanje `w:t` je do
+      // 2026-09-05 lijepilo rijeci oko prijeloma retka i gasilo sve naslove.
+      const paragraphTexts = paragraphs.map((paragraph) => anchorTextOfXml(paragraph.ownXml));
       /**
        * Sidro je valjano samo uz NEPRAZAN i JEDINSTVEN tekst.
        *
@@ -614,7 +618,9 @@ function runFixer(fixerId: FixerId, parts: DocxXmlParts, rawParams: Record<strin
        * projektu izricito odbacen.
        */
       const verdictFor = (target: { paragraphIndex: number; anchorText?: string }): 'uredu' | 'dvojbeno' | 'zastarjelo' => {
-        if (target.anchorText === undefined) return 'uredu';
+        // Zahtjev bez sidra ne govori broji li udvojeni `mc:Fallback`; kad se dva brojanja razilaze,
+        // ne zna se na koji odlomak misli, pa se ne mijenja nista.
+        if (target.anchorText === undefined) return paragraphs[target.paragraphIndex - 1].rawIndex === target.paragraphIndex ? 'uredu' : 'zastarjelo';
         const wanted = normalizeAnchorText(target.anchorText);
         if (!wanted) return 'zastarjelo';
         const count = textCounts.get(wanted) ?? 0;
@@ -622,12 +628,16 @@ function runFixer(fixerId: FixerId, parts: DocxXmlParts, rawParams: Record<strin
         if (count > 1) return 'dvojbeno';
         return normalizeAnchorText(paragraphTexts[target.paragraphIndex - 1] ?? '') === wanted ? 'uredu' : 'zastarjelo';
       };
+      if (targets.some((target) => target.anchorText === undefined && target.paragraphIndex > paragraphs.length)) {
+        return { parts, applied: false, beforeLabel: '', afterLabel: '', reason: 'invalid-params' as const };
+      }
       if (targets.some((target) => verdictFor(target) === 'zastarjelo')) {
         return { parts, applied: false, beforeLabel: '', afterLabel: '', reason: 'stale-anchor' as const };
       }
       const freshTargets = targets.filter((target) => verdictFor(target) === 'uredu');
       const ambiguous = targets.length - freshTargets.length;
-      const applicable = freshTargets.map(({ anchorText: _anchorText, ...target }) => target);
+      // `headingStyleFixer` broji SVE `w:p`, pa se provjereni indeks analize prevodi u njegov tek ovdje.
+      const applicable = freshTargets.map(({ anchorText: _anchorText, ...target }) => ({ ...target, paragraphIndex: paragraphs[target.paragraphIndex - 1].rawIndex }));
       if (!applicable.length) {
         /**
          * Kad su SVE mete dvojbene, krivnja nije na zahtjevu nego na dokumentu, pa se ne javlja
@@ -1116,41 +1126,6 @@ export function detectIntegrityFailure(
   return null;
 }
 
-/**
- * NAPOMENA O MJESTU: ove dvije funkcije MORAJU stajati na modulskoj razini.
- * Deklarirane izmedju `case` grana unutar `switch` bloka zavrsavaju u temporalnoj mrtvoj
- * zoni, pa poziv iz ranije grane baca "Cannot access ... before initialization", a
- * `applyFixers` iznimku fixera guta u `catch` i prijavi ga kao preskocen BEZ razloga.
- * Izmjereno 2026-08-29: `heading-style-fixer` je tako tiho prestao raditi.
- */
-/**
- * Tekst svakog odlomka, indeksiran ISTO kao `headingStyleFixer` (1-bazirano, po otvarajucem
- * `<w:p ...>` tagu). Poravnanje s fixerom je uvjet, ne detalj: on broji
- * `documentXml.match(/<w:p\b[^>]*>/g)`, pa svaki drukciji nacin brojanja daje drugi odlomak.
- */
-function paragraphTextsForAnchors(documentXml: string): string[] {
-  const opens = [...documentXml.matchAll(/<w:p\b[^>]*>/g)];
-  return opens.map((open, index) => {
-    const start = (open.index ?? 0) + open[0].length;
-    const end = index + 1 < opens.length ? (opens[index + 1].index ?? documentXml.length) : documentXml.length;
-    /**
-     * ISTI izvlakac kao sidro analize, ne vlastito citanje `<w:t>`.
-     *
-     * Do 2026-09-05 se ovdje spajao samo `<w:t>`, pa je odlomak s rucnim prijelomom retka
-     * (`<w:br/>` izmedju "Tipovi testova" i "Za potrebe...") davao "testovaZa", dok analiza (parser
-     * emitira prijelom kao razmak) daje "testova za". Sidro se tada ne nalazi NIGDJE (`count === 0`),
-     * meta je `zastarjelo`, i to obara CIJELI zahtjev za stiliziranjem naslova.
-     *
-     * IZMJERENO na `local-01-diplomski`: 1 od 18 meta (p634) s `<w:br/>` gasila je popravak svih 18
-     * naslova. Bio je to zadnji `stale-anchor` na cijelom stvarnom korpusu (38 radova). Zajednicki
-     * izvlakac `anchorTextOfXml` postoji upravo za ovaj razred (tab/br/cr -> razmak) i vec ga
-     * koriste sidra `required-section` i `link-doi`; ovo je mjesto bilo zaboravljena kopija.
-     */
-    return anchorTextOfXml(documentXml.slice(start, end));
-  });
-}
-
-/** Usporedba sidra je otporna na razmake i XML entitete, ali ne i na promjenu sadrzaja. */
 export async function applyFixers(
   docxBytes: Uint8Array,
   requests: FixerRequest[],
