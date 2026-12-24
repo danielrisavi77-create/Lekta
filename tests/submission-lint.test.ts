@@ -7,8 +7,6 @@ import {
   KIND_CITAT_BEZ_LOKATORA,
   KIND_GOLA_POVEZNICA,
   KIND_REFERENCA_BEZ_GODINE,
-  KIND_ELEMENT_BEZ_REFERENCE,
-  KIND_ELEMENT_NUMERIRANJE,
   KIND_AUTOR_GODINA_NESKLAD,
   KIND_NEVALJAN_ISBN,
   KIND_NEVALJAN_DOI,
@@ -82,22 +80,6 @@ describe('submissionLint: jedinica literature bez godine', () => {
     const f = byKind(fs, KIND_REFERENCA_BEZ_GODINE);
     expect(f).toHaveLength(1);
     expect(f[0].paragraphIndex).toBe(2);
-  });
-});
-
-describe('submissionLint: numeriranje i spominjanje slika/tablica', () => {
-  it('prijavljuje preskok u numeriranju i sliku koja se ne spominje', () => {
-    const fs = lint({
-      paragraphs: [
-        para(1, 'Slika 1. Prva'),
-        para(2, 'Kao što prikazuje Slika 1, rezultat je jasan.'),
-        para(3, 'Slika 3. Treca (preskocena 2)'),
-      ],
-    });
-    expect(byKind(fs, KIND_ELEMENT_NUMERIRANJE)).toHaveLength(1); // [1,3] nije uzastopno
-    const ref = byKind(fs, KIND_ELEMENT_BEZ_REFERENCE);
-    expect(ref).toHaveLength(1); // Slika 3 se ne spominje; Slika 1 se spominje
-    expect(ref[0].paragraphIndex).toBe(3);
   });
 });
 

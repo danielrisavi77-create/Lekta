@@ -8,9 +8,10 @@
  *  - izravni citat bez broja stranice (ISPRAVAN detektor: godina citata NIJE broj stranice);
  *  - gola poveznica u tijelu (izvan literature);
  *  - jedinica literature bez godine (moguce nepotpuna; scored engine je spaja u prethodnu jedinicu);
- *  - slika/tablica koja se ne spominje u tekstu; nedosljedno/preskoceno numeriranje slika/tablica;
  *  - NESKLAD autor-godina izmedju teksta i literature (jak lokalni signal izmisljene/nemarne reference);
  *  - nevaljan ISBN (kontrolna znamenka) / DOI (oblik); godina u buducnosti; duplikat u literaturi.
+ *
+ * Nalaze o slikama i tablicama (spomen, numeriranje) dodaje src/analysis/whole-work.ts iz src/core/elements.ts.
  *
  * POSTENO: sve je heuristika i poziv na provjeru, ne presuda. POSTOJANJE reference se NE moze potvrditi
  * lokalno (to trazi mrezu; vidi docs/design/citation-existence-verification.md za opt-in online dizajn).
@@ -90,19 +91,6 @@ function snip(s: string, n = EXCERPT_MAX): string {
 }
 function stripYearSuffix(y: unknown): string {
   return String(y ?? '').replace(/[a-z]$/i, '');
-}
-
-// --- Element (slika/tablica) tipizacija -------------------------------------------------------
-// Kanonski tip + stem za trazenje spominjanja u tekstu (hrvatska deklinacija: "Slici 2", "Sliku 2").
-const ELEMENT_TYPES: Array<{ re: RegExp; canon: string; label: string; stem: string }> = [
-  { re: /^tablic/i, canon: 'tablica', label: 'Tablica', stem: 'tablic' },
-  { re: /^table/i, canon: 'tablica', label: 'Table', stem: 'table' },
-  { re: /^grafikon/i, canon: 'grafikon', label: 'Grafikon', stem: 'grafikon' },
-  { re: /^(slik|figure|chart)/i, canon: 'slika', label: 'Slika', stem: 'slik' },
-];
-function elementInfo(word: string): { canon: string; label: string; stem: string } | null {
-  for (const e of ELEMENT_TYPES) if (e.re.test(word)) return { canon: e.canon, label: e.label, stem: e.stem };
-  return null;
 }
 
 // 1. Naslov zavrsava tockom (naslovi u pravilu ne zavrsavaju tockom). Vodece numeriranje se skida.
@@ -196,57 +184,7 @@ function checkRefNoYear(paras: SubmissionParagraph[], out: SubmissionFinding[], 
   }
 }
 
-// 5. Slike/tablice: (a) numeriranje nije uzastopno od 1 (preskok/duplikat); (b) element se ne spominje
-//    u tekstu (svaka slika/tablica treba biti navedena u prozi, npr. "kao što prikazuje Slika 2").
-function checkElements(paras: SubmissionParagraph[], out: SubmissionFinding[]): void {
-  const typeRe = /^(slika|tablica|grafikon|figure|table|chart)\s+(\d+)/i;
-  const captions: Array<{ canon: string; label: string; stem: string; num: number; index: number }> = [];
-  for (const p of paras) {
-    const m = (p.text || '').trim().match(typeRe);
-    if (!m) continue;
-    const info = elementInfo(m[1]);
-    if (info) captions.push({ ...info, num: Number(m[2]), index: p.index });
-  }
-  if (!captions.length) return;
-
-  const byType = new Map<string, typeof captions>();
-  for (const c of captions) {
-    const list = byType.get(c.canon);
-    if (list) list.push(c);
-    else byType.set(c.canon, [c]);
-  }
-
-  for (const list of byType.values()) {
-    const nums = list.map((c) => c.num);
-    const sorted = [...nums].sort((a, b) => a - b);
-    let broken = sorted[0] !== 1;
-    for (let i = 1; i < sorted.length; i++) if (sorted[i] !== sorted[i - 1] + 1) broken = true; // preskok ILI duplikat
-    if (broken) {
-      out.push({
-        paragraphIndex: list[0].index,
-        kind: KIND_ELEMENT_NUMERIRANJE,
-        severity: 'info',
-        excerpt: `${list[0].label}: ${sorted.join(', ')}`,
-        message: `Numeriranje (${list[0].label.toLowerCase()}) nije uzastopno od 1 (preskočen ili ponovljen broj).`,
-      });
-    }
-    for (const c of list) {
-      const ref = new RegExp(`(?:^|[^\\p{L}])${c.stem}\\p{L}*\\s*0*${c.num}(?![\\p{N}])`, 'iu');
-      const mentioned = paras.some((p) => p.index !== c.index && ref.test(p.text || ''));
-      if (!mentioned) {
-        out.push({
-          paragraphIndex: c.index,
-          kind: KIND_ELEMENT_BEZ_REFERENCE,
-          severity: 'info',
-          excerpt: `${c.label} ${c.num}`,
-          message: `${c.label} ${c.num} se ne spominje u tekstu; svaku sliku/tablicu treba navesti u prozi.`,
-        });
-      }
-    }
-  }
-}
-
-// 6. NESKLAD autor-godina: u tekstu "(Horvat, 2020)", a u literaturi ISTO prezime s DRUGOM godinom.
+// 5. NESKLAD autor-godina: u tekstu "(Horvat, 2020)", a u literaturi ISTO prezime s DRUGOM godinom.
 //    Jak lokalni signal izmisljene/nemarne reference (i LLM-halucinacija). Ako autora UOPCE nema u
 //    literaturi, to je "missing" (scored engine), ne nesklad.
 function checkAuthorYearMismatch(
@@ -283,7 +221,7 @@ function checkAuthorYearMismatch(
   }
 }
 
-// 7. Nevaljan ISBN (kontrolna znamenka) i nevaljan DOI (oblik 10.xxxx/...).
+// 6. Nevaljan ISBN (kontrolna znamenka) i nevaljan DOI (oblik 10.xxxx/...).
 function isbnValid(raw: string): boolean {
   const s = raw.replace(/[^0-9Xx]/g, '');
   if (s.length === 10) {
@@ -333,7 +271,7 @@ function checkIsbnDoi(references: SubmissionReference[], out: SubmissionFinding[
   }
 }
 
-// 8. Godina u buducnosti (> tekuca): u referenci ili citatnici.
+// 7. Godina u buducnosti (> tekuca): u referenci ili citatnici.
 function checkFutureYear(
   references: SubmissionReference[],
   citations: SubmissionCitation[],
@@ -359,7 +297,7 @@ function checkFutureYear(
   for (const c of citations) if (c.year) emit(c.year, c.p, c.raw || `${c.author} ${c.year}`);
 }
 
-// 9. Duplikat u literaturi: dvije jedinice s prakticno istim tekstom.
+// 8. Duplikat u literaturi: dvije jedinice s prakticno istim tekstom.
 function checkDuplicateRefs(references: SubmissionReference[], out: SubmissionFinding[]): void {
   const seen = new Set<string>();
   for (const r of references) {
@@ -385,7 +323,6 @@ export function submissionLint(input: SubmissionLintInput): SubmissionFinding[] 
   checkDirectQuoteLocator(paras, out);
   checkBareUrl(paras, out, input.referencesStart);
   checkRefNoYear(paras, out, input.referencesStart);
-  checkElements(paras, out);
   checkAuthorYearMismatch(input.citations || [], input.references || [], out);
   checkIsbnDoi(input.references || [], out);
   checkFutureYear(input.references || [], input.citations || [], out, input.currentYear);

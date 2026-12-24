@@ -79,7 +79,7 @@ describe("contents", () => {
 
 describe("figures and tables", () => {
   it("reads the numbers, a repeat and a reference in any case", () => {
-    const f = checkElements(doc(p("Kako pokazuje Tablica 1, a u Tablici 2 vidi se razlika."), p("Tablica 1. Prvi"), p("Tablica 3. Treći"), p("Slika 1. Grafikon"), p("Slika 1. Opet")));
+    const f = checkElements(doc(p("Kako pokazuje Tablica 1, a u Tablici 2 vidi se razlika."), p("Tablica 1. Prvi"), p("Tablica 3. Treći"), p("Slika 1. Grafikon"), p("Odlomak teksta između dvaju natpisa: bez njega bi isti broj značio dva dijela istoga elementa."), p("Slika 1. Opet")));
     expect(f.find((x) => x.id === "caption-number")?.values).toMatchObject({ kind: "table", number: "3", expected: 2 });
     expect(f.find((x) => x.id === "caption-duplicate")?.values).toMatchObject({ kind: "figure", number: "1" });
     expect(f.filter((x) => x.id === "caption-unreferenced").map((x) => x.values.number)).toEqual(expect.arrayContaining(["3", "1"]));

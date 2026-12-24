@@ -37,6 +37,7 @@ export type CoreRules = {
   /** Provjere cjeline rada (L10); `false` iskljucuje provjeru. */
   readonly announcements?: boolean;
   readonly unreferencedElements?: boolean;
+  readonly elementNumbering?: boolean;
 };
 
 export type CoreArea = 'headings' | 'sections' | 'scope' | 'contents' | 'elements' | 'consistency' | 'references' | 'announcements';
