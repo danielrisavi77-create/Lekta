@@ -2,6 +2,7 @@
 // bibliography.ts (tipizirano, testabilno); ovdje samo vezanje forme i ispis. Bez mreze.
 import '../shared/ui-boot';
 import '../shared/premium.css'; // premium vizualizacije vise ne dolaze kroz ui-boot
+import '../config/network-browser';
 import './tool-analytics';
 import { organizeBibliography, bibliographyText, type BibSortMode, type BibResult } from './bibliography';
 import { bibliographyDoc, docxBlob } from '../docx/docx-writer';

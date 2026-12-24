@@ -10,6 +10,7 @@ import { KIND_LABELS_HR, KIND_DOCUMENT_WIDE } from '../../tools/typo-lint';
 import { SUBMISSION_LABELS_HR } from '../../audits/submission-lint';
 import { GRAMMAR_KIND_LABELS } from '../../audits/grammar-hr-labels';
 import { VERDICT_BADGE, existenceCellHtml, existenceEventProps, summarizeVerification, restoreVerificationFocus } from '../../citations/verify-badges';
+import '../../config/network-browser';
 
 interface LanguagePanelDeps {
   $: (selector: string) => any;
