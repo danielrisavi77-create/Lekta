@@ -49,6 +49,7 @@ function tajneU(dir) {
 const DOMENA = {
   'admin-stats': ['operacije', 'vlasnicki pregled ostaje bez brojki; korisnika ne dira'],
   'analytics-event': ['analitika', 'gubi se telemetrija; proizvod radi normalno'],
+  'cleanup-katedra-payloads': ['integracija', 'privremene kopije studenata ostaju dulje od obecanih 72 sata; tiho'],
   'cleanup-orphan-repairs': ['popravak', 'osirotjeli blobovi se gomilaju; tiho, vidi se tek na racunu'],
   'client-error': ['operacije', 'greske u pregledniku prestaju stizati; kvarovi postaju nevidljivi'],
   'create-checkout': ['naplata', 'nitko ne moze platiti'],

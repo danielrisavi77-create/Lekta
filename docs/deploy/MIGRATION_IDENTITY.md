@@ -155,7 +155,8 @@ nastali.
 Izmjereno 2026-09-19: repozitorij je imao `0104_repair_local_claims`,
 `0105_repair_local_lifecycle` i `0106_repair_local_claim_recovery`, a staging verzije `0104`
 do `0114` (`agent_snapshot_privacy_and_cleanup` ... `agent_provider_execution_recovery`),
-dakle sudar na sve tri. Produkcija `zrrjttizjyfcxmcpgzml` nema nijednu od tih sest, pa je
+dakle sudar na sve tri. Tvrdnja da ih produkcija `zrrjttizjyfcxmcpgzml` nema vise ne vrijedi:
+2026-12-24 ima svih jedanaest Katedrinih (odjeljak o 0218 do 0228 na kraju). Tada je
 prenumeriranje u `0200`, `0201` i `0202` provedeno kao cisti rename u repozitoriju, bez
 ijedne promjene SQL sadrzaja i bez diranja zive baze.
 
@@ -176,7 +177,8 @@ raspon 0086 do 0103, sto je ukupno 21 verzija. Staging uz to ima 11 verzija koji
 repozitoriju uopce nema: 0104 do 0114, sto su migracije Katedra agent i billing sustava iz
 drugog repozitorija. Produkcija ima svih 103 verzije iz ovog repozitorija, plus jos 4 s
 timestamp identitetom (20260830005406, 20260830195311, 20260830195452, 20260830195905), sto
-je takodjer Katedra sprint.
+je takodjer Katedra sprint. (Stanje iz 2026-09-13; produkcija od tada ima i 0104 do 0114 te 0200 do 0214.
+Cetiri datumske migracije stvaraju `sprint_*` i `stavka_*` objekte, koje Katedrini RPC-i ne koriste.)
 
 Napomena o imenu: produkcija nosi verzije 0058 do 0060, 0063 i 0066 pod imenima koja pocinju s
 "Lekta: ...", jer su povijesno primijenjene kroz `apply_migration`. Zbog toga usporedba po
@@ -318,3 +320,115 @@ i o tome javi `notice`.
 Neovisno o tome: kljuc koji je bio tvrdo upisan u 0059 ostaje u povijesti repozitorija i treba ga
 smatrati kompromitiranim. Rotacija `REMINDER_CRON_SECRET` (Edge tajna + vault tajna u istom potezu)
 je posao vlasnika i nije dio ove izmjene.
+
+## Primjena 0215 do 0228 na produkciju (mjereno 2026-12-24, samo citanje)
+
+**Stanje produkcije `zrrjttizjyfcxmcpgzml`:** 131 verzija, zadnja iz repozitorija je `0214`. Samo u bazi postoje
+`0104` do `0114` (Katedrin agent i naplata, PR #57; tekst u dnevniku jednak je tekstu iz grane) i
+`20260830005406`, `20260830195311`, `20260830195452`, `20260830195905`. Nedostaju `0215`, `0216`, `0217` i `0218` do
+`0228`. Statistika tablica pokazuje 0 redaka u `agent_*`, `entitlements`, `katedra_billing_attempts`,
+`katedra_request_reservations`, `katedra_project_locks` i `katedra_pass_refunds`.
+
+`0218` do `0228` polaze od obaju stanja, s migracijama `0104` do `0114` i bez njih, i zavrsavaju na istom
+katalogu. Dokaz su `tests/katedra-rpc-sql.test.ts` i `db-smoke.yml`; tekst iz #57 je u
+`tests/fixtures/katedra-produkcija/` i sluzi samo testu. **Ne kopiraj ga u `supabase/migrations/`.**
+
+**Prazne datoteke za verzije koje postoje samo u bazi nikad se ne commitaju.** Zive samo u lokalnoj kopiji vlasnika
+tijekom primjene. Supabase GitHub integracija na masteru (check "Supabase Preview") sama pokusava primijeniti
+migracije na produkciju, a zaustavlja je bas nedostatak tih datoteka ("Remote migration versions not found in local
+migrations directory"). Kad bi one usle u master, sljedece spajanje moglo bi samo primijeniti cijeli niz. Gard je u
+`tests/migration-numbering.test.ts`. Isti ucinak imao
+bi i `supabase migration repair --status reverted`: brise retke koji integraciju zaustavljaju.
+
+### Prije
+
+1. Procitaj stanje (samo SELECT). Ocekuje se `0214 | 131`, i `t` u trecem stupcu. Drugaciji odgovor znaci da se
+   produkcija promijenila nakon ovog mjerenja: stani i izmjeri ponovno.
+
+       select max(version) filter (where length(version) = 4), count(*),
+              to_regclass('public.agent_provider_executions') is not null
+       from supabase_migrations.schema_migrations;
+
+2. Naplata u tijeku. Oba broja trebaju biti 0; ako nisu, zapisi ih i usporedi nakon primjene.
+
+       select (select count(*) from public.katedra_billing_attempts where status <> 'settled'),
+              (select count(*) from public.katedra_request_reservations where status = 'reserved');
+
+3. Tablice koje niz tek stvara ne smiju vec postojati: `create table if not exists` bi postojecu tablicu drugog
+   oblika presutio. Ocekuje se prazan odgovor (2026-12-24 nijedna nije postojala). Ovo vrijedi samo prije prve primjene.
+
+       select t from unnest(array['withdrawal_requests', 'katedra_withdrawal_reservations', 'katedra_pass_budgets',
+         'katedra_billing_settings', 'katedra_pass_payments', 'katedra_pass_revocations']) t
+       where to_regclass('public.' || t) is not null;
+
+4. U Katedrinoj okolini `KATEDRA_MATERIALS_ENABLED` i `KATEDRA_AGENT_RUNS_ENABLED` moraju biti ugaseni (sve osim
+   `true`), a `KATEDRA_SELLABLE_PASSES` ne smije sadrzavati `specijalisticki` ni `doktorski`. Kad se smiju ukljuciti,
+   pise u odjeljku "Nakon primjene".
+5. Napravi sigurnosnu kopiju baze. Povrat nize racuna na nju.
+
+### Primjena (pokrece samo vlasnik)
+
+Iz cistog stabla spojenog mastera, s CLI-jem povezanim na produkciju:
+
+    for v in 0104 0105 0106 0107 0108 0109 0110 0111 0112 0113 0114 \
+             20260830005406 20260830195311 20260830195452 20260830195905; do
+      : > "supabase/migrations/${v}_privremeno_samo_u_bazi.sql"
+    done
+    supabase db push --include-all --dry-run
+
+Popis mora imati tocno 14 datoteka, `0215` do `0228`, i nijednu `privremeno_samo_u_bazi`. Ako je
+drugaciji, stani. Zatim:
+
+    supabase db push --include-all && rm supabase/migrations/*_privremeno_samo_u_bazi.sql
+
+Ako push padne, prazne datoteke namjerno ostaju: trebaju i za ponavljanje. Rijesi uzrok pa ponovi `--dry-run` i istu
+naredbu; popis je tada kraci jer su prosle migracije vec zapisane. Ako odustajes, izbrisi ih rucno
+(`rm supabase/migrations/*_privremeno_samo_u_bazi.sql`) i nikad ih ne commitaj.
+
+Bez praznih datoteka CLI odbija push i predlaze `migration repair --status reverted`. Ne pokreci to: brise retke
+iz dnevnika. Bez `--include-all` push se takoder zaustavlja jer su datumske verzije novije.
+
+Upozorenje `SET LOCAL can only be used in transaction blocks` je ocekivano i bezopasno: cekanje na brave je svejedno
+ograniceno, a migracija koja padne ne ostavlja nista (oboje provjereno lokalno).
+
+### Kako prepoznati uspjeh
+
+- `supabase db push --include-all --dry-run` (s praznim datotekama) javlja da je baza azurna.
+- Prvi upit iznad vraca `0228 | 145 | t`.
+- Ovaj upit vraca `1 | t | f`:
+
+      select (select count(*) from cron.job where jobname = 'katedra-close-stale-pending'),
+             to_regprocedure('public.reserve_material_payload(uuid,uuid,uuid,uuid,text)') is not null,
+             has_function_privilege('anon', 'public.reconcile_katedra_billing(text)', 'execute');
+
+### Nakon primjene, prije ukljucivanja
+
+1. **Ciscenje kopija.** Objavi Edge funkciju `cleanup-katedra-payloads`, postavi joj tajnu i zakazi je prema zaglavlju
+   `0225`. Do tada se istekle i povucene kopije ne brisu fizicki, a projekt s kopijom koja nije fizicki obrisana ne
+   moze se trajno obrisati (40901). Zato `KATEDRA_MATERIALS_ENABLED` i `KATEDRA_AGENT_RUNS_ENABLED` ostaju ugaseni dok
+   ZAKAZANI poziv ne vrati prvi 200 (rucni poziv ne dokazuje raspored). Odgovor 502 znaci da nesto nije obrisano;
+   redak se nalazi po stupcu `deletion_error` u `agent_payload_manifests`.
+
+       select status_code, created from net._http_response where content like '%"orphans"%' order by created desc limit 5;
+
+2. **Proracun prije prodaje.** `0219` upisuje proracun samo za `seminarski`, `zavrsni` i `diplomski`. Pass
+   `specijalisticki` (200 EUR) i `doktorski` (500 EUR) ga NEMA: kupac bi platio, a svaka AI rezervacija pala bi s
+   `Pass budget is not configured`. Iznose odreduje vlasnik:
+
+       insert into public.katedra_pass_budgets (work_type, budget_units) values ('<vrsta>', <iznos>);
+
+   Pass se smije dodati u `KATEDRA_SELLABLE_PASSES` tek kad ga ovaj upit vise ne navodi (odmah nakon niza vraca oba):
+
+       select p.id from public.products p left join public.katedra_pass_budgets b on b.work_type = p.work_type
+       where p.id like 'katedra_pass_%' and b.work_type is null;
+
+   Baza to ne moze sprijeciti sama: naplata se otvara u Katedri i Stripeu bez upita prema bazi, a odbijanje zapisa
+   Passa doslo bi tek nakon naplate. Gard zato pripada u Katedrin checkout (citanje `katedra_pass_budgets`).
+
+### Ako nesto pode po zlu
+
+- **Pad usred niza:** migracija koja je pala ponistena je cijela, ranije ostaju. Procitaj gresku, popravi uzrok i
+  ponovi isti push (prazne datoteke moraju biti na mjestu); svaka od `0218` do `0228` smije se ponoviti. Greska `lock timeout` znaci da je netko drzao
+  tablicu: samo ponovi.
+- **Povrat nakon uspjeha:** nema povratnih migracija. Ispravak ide novom migracijom, a potpuni povrat samo iz
+  sigurnosne kopije. Brisanje redaka iz `schema_migrations` ne vraca shemu.

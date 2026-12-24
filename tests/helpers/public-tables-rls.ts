@@ -38,6 +38,7 @@ const SUPABASE_ENV = `
   create table storage.objects (id uuid primary key default gen_random_uuid(), bucket_id text, name text, owner uuid, metadata jsonb, created_at timestamptz default now());
   alter table storage.objects enable row level security;
   create function storage.foldername(name text) returns text[] language sql immutable as $$ select string_to_array(name, '/') $$;
+  create function storage.allow_any_operation(expected_operations text[]) returns boolean language sql stable as $$ select false $$;
   create schema cron;
   create table cron.job (jobid bigint, jobname text, schedule text, command text);
   create function cron.schedule(a text, b text, c text) returns bigint language sql as $$ select 1::bigint $$;

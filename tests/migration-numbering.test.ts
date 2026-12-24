@@ -169,7 +169,29 @@ export function migrationRangeViolations(names: readonly string[]): string[] {
   return violations;
 }
 
+/**
+ * Verzije koje postoje SAMO u produkcijskom dnevniku (mjereno 2026-12-24). Supabase GitHub integracija na
+ * masteru sama primjenjuje migracije i zaustavlja je upravo to sto tih datoteka u repou nema. Commit s njima,
+ * i praznima (`<verzija>_privremeno_samo_u_bazi.sql`, docs/deploy/MIGRATION_IDENTITY.md), pustio bi cijeli
+ * preostali niz na produkciju pri sljedecem spajanju, bez vlasnikove kopije i provjere.
+ */
+const PRODUCTION_ONLY_VERSIONS: readonly string[] = Object.freeze([
+  '0104', '0105', '0106', '0107', '0108', '0109', '0110', '0111', '0112', '0113', '0114',
+  '20260830005406', '20260830195311', '20260830195452', '20260830195905',
+]);
+
+function productionOnlyFiles(names: readonly string[]): string[] {
+  return names.filter((name) => PRODUCTION_ONLY_VERSIONS.includes(/^\d+/.exec(name)?.[0] ?? ''));
+}
+
 describe('supabase migracije: numeriranje', () => {
+  it('nema datoteka za verzije koje postoje samo na produkciji, a svaka od njih obara gard', () => {
+    expect(productionOnlyFiles(files), 'ove datoteke zive samo u lokalnoj kopiji vlasnika i ne commitaju se').toEqual([]);
+    const added = PRODUCTION_ONLY_VERSIONS.map((v) => `${v}_privremeno_samo_u_bazi.sql`);
+    expect(productionOnlyFiles([...files, ...added])).toEqual(added);
+    expect(productionOnlyFiles([...files, '0229_x.sql'])).toEqual([]);
+  });
+
   it('svaka .sql migracija ima cetveroznamenkasti <prefiks>_<naziv> oblik', () => {
     for (const f of files) {
       expect(f, `nevaljano ime migracije: ${f}`).toMatch(/^\d{4}_[a-z0-9_]+\.sql$/);
