@@ -49,7 +49,7 @@ async function runSpellcheckHrUi(paras: any[],r: any){
  const announce=(m: string)=>{const s=$('#spellcheckStatus');if(s)s.textContent=m};
  setBtn('Učitavam rječnik…',true);announce('Učitavam hrvatski rječnik…');
  try{
-  const {runHrSpellcheck}=await import('../../audits/spellcheck-runner');
+  const {runHrSpellcheck}=await import('../../audits/spellcheck-lekta');
   setBtn('Provjeravam…',true);announce('Provjeravam pravopis…');
   const res=await runHrSpellcheck(paras);
   // Provjera traje, a korisnik smije u medjuvremenu otvoriti drugi rad: nalazi ne idu u tudji izvjestaj.
