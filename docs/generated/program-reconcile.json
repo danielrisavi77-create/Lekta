@@ -777,6 +777,18 @@
       "programIds": []
     },
     {
+      "profileId": "efzg-integrirani-diplomski",
+      "unitId": "efzg",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "unitId": "efzg",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "efzg-seminarski",
       "unitId": "efzg",
       "state": "unit-not-in-registry",
@@ -3587,7 +3599,7 @@
   ],
   "summary": {
     "programCount": 34,
-    "profileCount": 505,
+    "profileCount": 507,
     "unitCount": 140,
     "unitsWithoutPrograms": 138,
     "profilesUnclaimedInCoveredUnits": 6,
@@ -3599,12 +3611,12 @@
     },
     "byProfileState": {
       "linked": 20,
-      "unit-not-in-registry": 479,
+      "unit-not-in-registry": 481,
       "unclaimed-by-program": 6
     },
     "upisnikSynced": false
   },
-  "generatedAt": "2026-12-24T19:57:04.349Z",
-  "generatedFromCommit": "762538d66541cd52073a5500ea1f6b75145d6727",
+  "generatedAt": "2026-12-24T20:35:30.523Z",
+  "generatedFromCommit": "b48a4616d89d5ba2afd6c8d69ce72ee9daff2b2c",
   "generator": "npm run reconcile-programs"
 }
