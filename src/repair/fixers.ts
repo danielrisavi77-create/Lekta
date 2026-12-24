@@ -38,6 +38,7 @@ import {
   headingStyleAlignment,
   protectedHeadingParagraphs,
   patchHeadingParagraphs,
+  headingStyleInfo,
   ensureHeadingStyles,
   markTocFieldsDirty,
   patchFootnoteTypography,
@@ -706,7 +707,7 @@ export function headingStyleFixer(
   const styles = ensureHeadingStyles(parts.stylesXml, levels, options);
   const numberingEnabled = options.numbering != null;
   const numbering = numberingEnabled && unique.some((target) => target.numbered === true)
-    ? ensureHeadingNumbering(parts.numberingXml, options.numbering as HeadingNumberingOptions)
+    ? ensureHeadingNumbering(parts.numberingXml, options.numbering as HeadingNumberingOptions, (level) => headingStyleInfo(styles.xml, level).styleId)
     : { xml: parts.numberingXml, applied: false, numId: null };
   let numberedTargets: HeadingStyleRepairTarget[] = unique;
   if (numberingEnabled) {
@@ -717,7 +718,10 @@ export function headingStyleFixer(
       numberingNumId: numId ?? undefined,
     }));
   }
-  const paragraphs = patchHeadingParagraphs(parts.documentXml, numberedTargets);
+  const paragraphs = patchHeadingParagraphs(parts.documentXml, numberedTargets.map((target) => {
+    const style = headingStyleInfo(styles.xml, target.level);
+    return { ...target, styleId: style.styleId, keepAutoColor: style.colored };
+  }));
   // Sve mete u tekstualnim okvirima: nista za popraviti, pa ni stil ni numeracija ne ulaze u paket.
   if (!paragraphs.applied && paragraphs.inTextBox === unique.length) return NO_OP(parts, 'unsupported-structure');
   if (!paragraphs.applied && !styles.applied && !numbering.applied) return NO_OP(parts, 'already-ok');

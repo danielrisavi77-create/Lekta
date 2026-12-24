@@ -1138,6 +1138,20 @@ export interface HeadingParagraphTarget {
   clearDirectFont?: boolean;
   clearDirectSize?: boolean;
   clearDirectAlignment?: boolean;
+  /** Stvarni id stila naslova u dokumentu; hrvatski Word za "heading 1" pise "Naslov1". */
+  styleId?: string;
+  /** Stil naslova ima vlastitu boju: rucni naslov zadrzava dosadasnju (automatsku) boju. */
+  keepAutoColor?: boolean;
+}
+
+/** Id stila naslova koji dokument STVARNO ima. Bez toga bi pStyle pokazivao na nepostojeci stil. */
+export function headingStyleInfo(stylesXml: string, level: number): { styleId: string; colored: boolean } {
+  const found = findStyleByIdOrName(stylesXml, `Heading${level}`, new RegExp(`^\\s*(?:heading|naslov)\\s*${level}\\s*$`, 'i'));
+  const color = found?.block.match(/<w:color\b[^>]*w:val="([^"]*)"/)?.[1];
+  return {
+    styleId: found?.block.match(/w:styleId="([^"]*)"/)?.[1] ?? `Heading${level}`,
+    colored: color !== undefined && !/^(?:auto|000000)$/i.test(color),
+  };
 }
 
 export interface HeadingStyleOptions {
@@ -1255,12 +1269,24 @@ function stripManualHeadingNumbering(paragraphXml: string): { xml: string; appli
   return { xml, applied };
 }
 
+/** Runovi bez vlastite boje i znakovnog stila dobivaju automatsku, da ih stil naslova ne oboji. */
+function keepRunColor(paragraphXml: string): string {
+  return paragraphXml.replace(/<w:r(?=[\s>])[^>]*>[\s\S]*?<\/w:r>/g, (run) => {
+    const rPr = run.match(/^<w:r(?=[\s>])[^>]*>(<w:rPr>[\s\S]*?<\/w:rPr>)/)?.[1] ?? '';
+    if (/<w:(?:color|rStyle)\b/.test(rPr) || !/<w:t\b/.test(run)) return run;
+    if (!rPr) return run.replace(/^<w:r(?=[\s>])[^>]*>/, (open) => `${open}<w:rPr><w:color w:val="auto"/></w:rPr>`);
+    const at = schemaInsertIndex(rPr.slice('<w:rPr>'.length, -'</w:rPr>'.length), 'w:color', CT_RPR_ORDER, []) + '<w:rPr>'.length;
+    return run.replace(rPr, () => `${rPr.slice(0, at)}<w:color w:val="auto"/>${rPr.slice(at)}`);
+  });
+}
+
 function patchHeadingParagraph(
   paragraphXml: string,
   target: HeadingParagraphTarget,
 ): { xml: string; applied: boolean } {
   const level = Math.max(1, Math.min(9, Math.trunc(target.level)));
-  const pStyle = `Heading${level}`;
+  const pStyle = target.styleId ?? `Heading${level}`;
+  const hadStyle = /<w:pStyle\b/.test(paragraphXml);
   const pPr = withContainer(
     paragraphXml,
     'w:pPr',
@@ -1278,6 +1304,7 @@ function patchHeadingParagraph(
     cleaned = stripManualHeadingNumbering(cleaned).xml;
   }
   if (!pPr.changed && cleaned === paragraphXml) return { xml: paragraphXml, applied: false };
+  if (target.keepAutoColor && !hadStyle) cleaned = keepRunColor(cleaned);
   return {
     xml: cleaned,
     applied: true,
@@ -1370,6 +1397,7 @@ export interface HeadingNumberingOptions {
 export function ensureHeadingNumbering(
   numberingXml: string | undefined,
   options: HeadingNumberingOptions,
+  styleIdOf: (level: number) => string = (level) => `Heading${level}`,
 ): { xml: string; applied: boolean; numId: number | null } {
   let xml = numberingXml?.trim() || '<w:numbering xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"></w:numbering>';
   if (!/<w:numbering\b/i.test(xml)) return { xml: numberingXml ?? '', applied: false, numId: null };
@@ -1414,7 +1442,7 @@ export function ensureHeadingNumbering(
   const abstractNumId = (abstractIds.length ? Math.max(...abstractIds) : 0) + 1;
   const numId = (numIds.length ? Math.max(...numIds) : 0) + 1;
   const levels = Array.from({ length: maxLevel }, (_, index) =>
-    `<w:lvl w:ilvl="${index}"><w:start w:val="1"/><w:numFmt w:val="${format}"/>${index > 0 ? `<w:lvlRestart w:val="${index}"/>` : ''}<w:pStyle w:val="Heading${index + 1}"/><w:lvlText w:val="${levelText(index)}"/><w:lvlJc w:val="left"/><w:pPr><w:tabs><w:tab w:val="num" w:pos="${720 + index * 360}"/></w:tabs><w:ind w:left="${720 + index * 360}" w:hanging="360"/></w:pPr></w:lvl>`,
+    `<w:lvl w:ilvl="${index}"><w:start w:val="1"/><w:numFmt w:val="${format}"/>${index > 0 ? `<w:lvlRestart w:val="${index}"/>` : ''}<w:pStyle w:val="${styleIdOf(index + 1)}"/><w:lvlText w:val="${levelText(index)}"/><w:lvlJc w:val="left"/><w:pPr><w:tabs><w:tab w:val="num" w:pos="${720 + index * 360}"/></w:tabs><w:ind w:left="${720 + index * 360}" w:hanging="360"/></w:pPr></w:lvl>`,
   ).join('');
   const abstract = `<w:abstractNum w:abstractNumId="${abstractNumId}"><w:multiLevelType w:val="multilevel"/><w:name w:val="Lekta Heading Numbering"/>${levels}</w:abstractNum>`;
   const num = `<w:num w:numId="${numId}"><w:abstractNumId w:val="${abstractNumId}"/></w:num>`;

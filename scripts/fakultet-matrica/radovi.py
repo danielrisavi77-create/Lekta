@@ -1,8 +1,8 @@
-"""Izmisljeni radovi za matricu fakulteta: 4 oblika x 5 vrsta rada, uz engleski diplomski. Nisu izvor pravila.
+"""Izmisljeni radovi za matricu fakulteta: 5 oblika x 5 vrsta rada, uz engleski diplomski. Nisu izvor pravila.
 
   python scripts/fakultet-matrica/radovi.py <mapa>   (trazi python-docx)
 """
-import os,sys
+import os,re,sys,zipfile
 from docx import Document
 from docx.shared import Pt,Cm,RGBColor
 from docx.enum.text import WD_ALIGN_PARAGRAPH as A
@@ -105,6 +105,15 @@ def make(kind,wt,en):
     footnotes(d,refs)
     d.save(OUT+'/%s__%s__%s.docx'%(kind,wt,'en' if en else 'hr'))
 OUT=sys.argv[1]; os.makedirs(OUT,exist_ok=True)
+def hrvatski(name):
+    """Hrvatski Word stilove naslova sprema kao Naslov1..9; ime stila ostaje "heading 1"."""
+    src=OUT+'/tezak__%s.docx'%name; dst=OUT+'/hrvatski__%s.docx'%name
+    with zipfile.ZipFile(src) as a,zipfile.ZipFile(dst,'w',zipfile.ZIP_DEFLATED) as b:
+        for i in a.infolist():
+            x=a.read(i)
+            if i.filename.startswith('word/') and i.filename.endswith('.xml'): x=re.sub(rb'"Heading([1-9])(Char)?"',lambda m:b'"Naslov'+m[1]+(m[2] or b'')+b'"',x)
+            b.writestr(i,x)
 for k in('uskladen','direktno','stil','tezak'):
     for w in T: make(k,w,False)
     make(k,'graduate',True)
+for n in [w+'__hr' for w in T]+['graduate__en']: hrvatski(n)

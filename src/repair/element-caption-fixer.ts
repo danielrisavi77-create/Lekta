@@ -1,5 +1,6 @@
 import { anchorFingerprintForXml, type ElementKind } from '../analysis/element-structure.ts';
 import type { DocxXmlParts, FixerOutput } from './fixers.ts';
+import { headingStyleInfo } from './xml-patch.ts';
 
 export interface ElementCaptionFixElement {
   id: string;
@@ -149,16 +150,16 @@ function sourceXml(source: string): string {
   return `<w:p><w:pPr><w:pStyle w:val="Source"/></w:pPr><w:r><w:t xml:space="preserve">Izvor: ${escapeXml(source.trim())}</w:t></w:r></w:p>`;
 }
 
-function listXml(label: string, title: string): string {
+function listXml(label: string, title: string, headingStyleId: string): string {
   const safe = escapeXml(label);
-  return `<w:p><w:pPr><w:pStyle w:val="Heading1"/></w:pPr><w:r><w:t>${escapeXml(title)}</w:t></w:r></w:p><w:p><w:r><w:fldChar w:fldCharType="begin" w:dirty="true"/></w:r><w:r><w:instrText xml:space="preserve"> TOC \\h \\z \\c "${safe}"</w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t xml:space="preserve">Popis se ažurira u Wordu.</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r></w:p>`;
+  return `<w:p><w:pPr><w:pStyle w:val="${escapeXml(headingStyleId)}"/></w:pPr><w:r><w:t>${escapeXml(title)}</w:t></w:r></w:p><w:p><w:r><w:fldChar w:fldCharType="begin" w:dirty="true"/></w:r><w:r><w:instrText xml:space="preserve"> TOC \\h \\z \\c "${safe}"</w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t xml:space="preserve">Popis se ažurira u Wordu.</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r></w:p>`;
 }
 
 function replaceBookmarkIds(xml: string, id: number): string {
   return xml.replace(/BOOKMARK_ID/g, String(id));
 }
 
-function insertLists(documentXml: string, lists: ElementCaptionFixParams['lists'], labels: Record<ElementKind, string>): { xml: string; changed: boolean } {
+function insertLists(documentXml: string, lists: ElementCaptionFixParams['lists'], labels: Record<ElementKind, string>, headingStyleId: string): { xml: string; changed: boolean } {
   if (!lists?.length) return { xml: documentXml, changed: false };
   let xml = documentXml;
   let changed = false;
@@ -172,7 +173,7 @@ function insertLists(documentXml: string, lists: ElementCaptionFixParams['lists'
       : body.children.findIndex((child) => child.tag === 'p' && /^(?:sadr[zž]aj|contents|table of contents)\b/i.test(paragraphText(child.xml)));
     if (index < 0) continue;
     const insertAt = entry.placement === 'before-intro' ? index : index + 1;
-    const insertion = listXml(label, entry.title);
+    const insertion = listXml(label, entry.title, headingStyleId);
     const offset = body.children[insertAt]?.start ?? body.children[index].end;
     const absolute = body.before.length + offset;
     xml = xml.slice(0, absolute) + insertion + xml.slice(absolute);
@@ -328,7 +329,7 @@ export function elementCaptionFixer(parts: DocxXmlParts, params: ElementCaptionF
   let documentXml = body.before + body.children.map((child, index) => `${remove.has(index) ? '' : `${before.get(index) ?? ''}${child.xml}${after.get(index) ?? ''}`}`).join('') + body.after;
   const refs = replaceReferences(documentXml, params.references, params.elements);
   documentXml = refs.xml;
-  const lists = insertLists(documentXml, params.lists, labels);
+  const lists = insertLists(documentXml, params.lists, labels, headingStyleInfo(parts.stylesXml, 1).styleId);
   documentXml = lists.xml;
   const changed = documentXml !== parts.documentXml || refs.changed || lists.changed;
   if (!changed) return noOp(parts, 'already-ok');
