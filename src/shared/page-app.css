@@ -1247,6 +1247,8 @@ a.ks-red-btn:hover{color:#F7F3E8}
 /* Korak 2: unos pa ishod. Cetiri puna polja bez naslova grupa (legende ostaju citacima ekrana),
    objasnjenja bez vlastitih crta, a sve o profilu u JEDNOJ kartici na dnu. */
 #profileSheet .wizard-col-profile .form-grid{grid-template-columns:1fr}
+/* Poruka uz polje koje nedostaje nakon "Gotovo" (src/ui/profile-sheet.ts). */
+.field-error{margin:0;font:600 12px/1.4 var(--sans);color:var(--danger)}
 #citationScoring label{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:650;cursor:pointer}
 #citationScoring input{width:18px;height:18px;flex-shrink:0;accent-color:var(--red-deep)}
 #citationScoring .subtle-help{margin-top:0;font-size:13px;line-height:1.45}
