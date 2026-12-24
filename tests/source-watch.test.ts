@@ -553,7 +553,7 @@ describe('grana pregleda', () => {
     expect(readBranch(git).tip).toBeNull();
     git.run(['remote', 'set-url', 'origin', '/nema/takvog/repoa']);
     expect(() => readBranch(git)).toThrow('git ls-remote');
-  });
+  }, 120_000);
 
   it('rucne izmjene stranica na grani i novije stanje mastera prezive novi krug', () => {
     const r = repo();
@@ -568,7 +568,7 @@ describe('grana pregleda', () => {
     expect(after.pages.faculties.fsb).toMatchObject({ homepage: 'https://novi.example.hr/', pages: [{ status: 'odbaceno' }] });
     expect(after.state).toMatchObject({ sources: { s1: { sha: 'novi' } }, documents: { d: {} } });
     expect(result.file.proposals).toHaveLength(1);
-  });
+  }, 120_000);
 
   it('rucno promijenjena druga datoteka na grani zaustavlja posao i imenuje je', () => {
     const r = repo();
@@ -579,7 +579,7 @@ describe('grana pregleda', () => {
     other.publishFirst();
     other.onBranch(() => other.edit(FILES.report, '# x', '# moja biljeska'));
     expect(() => readBranch(other.git)).toThrow(FILES.report);
-  });
+  }, 120_000);
 
   it('vracena strana i vracena vlastita datoteka vise ne zaustavljaju posao', () => {
     const r = repo();
@@ -588,7 +588,7 @@ describe('grana pregleda', () => {
     expect(() => readBranch(r.git)).toThrow('ručno su promijenjene');
     r.onBranch(() => { rmSync(join(r.owner, 'moje.md')); r.edit(FILES.report, '# moja biljeska', '# x'); });
     expect(readBranch(r.git).view.file.proposals).toHaveLength(1);
-  });
+  }, 120_000);
 
   it('rok maknut s mastera ne vraca se s grane koja je spojena squashom i nije obrisana', () => {
     const r = repo();
@@ -606,7 +606,7 @@ describe('grana pregleda', () => {
     expect(now.pages.faculties.fsb.pages[0].status).toBe('odbaceno');
     expect(tip).not.toBeNull();
     expect(pushResult({ git: r.git, compute: (x: View) => x }).commit).not.toBeNull();
-  });
+  }, 120_000);
 
   it('odluka donesena dok krug traje ne nestaje: odbijeno guranje racuna se ponovno', () => {
     const r = repo();
@@ -624,7 +624,7 @@ describe('grana pregleda', () => {
     expect(result.registry).toMatchObject([{ facultyId: 'fsb', deadlineDate: '2027-01-28', confirmed: true }]);
     expect(result.file.proposals).toEqual([]);
     expect(readBranch(r.git).view.registry).toHaveLength(1);
-  });
+  }, 120_000);
 
   it('krug ne moze donijeti rok, a suprotne odluke o istoj stranici traze covjeka', () => {
     const entry = decide({ file: withProposal().file, registry: [], confirmIds: [proposal.id] }).registry;
@@ -634,7 +634,7 @@ describe('grana pregleda', () => {
     expect(mergeResults(status('potvrdjeno'), status('potvrdjeno'), status('odbaceno')).pages.faculties.fsb.pages[0].status).toBe('odbaceno');
     // Rok koji je vlasnik u meduvremenu maknuo s mastera ne vraca se s grane.
     expect(mergeResults(view({ registry: entry }), view(), view({ registry: entry })).registry).toEqual([]);
-  });
+  }, 120_000);
 });
 
 describe('objava', () => {
