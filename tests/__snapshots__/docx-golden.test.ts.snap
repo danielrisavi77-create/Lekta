@@ -3781,7 +3781,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Oba sažetka trebaju biti jasno naslovljena. Za završni rad hrvatski sažetak ima najviše 200 riječi; zahtjevi zasebnog dokumenta nakon obrane prikazuju se u kartici Predaja.",
+        "detail": "Oba sažetka trebaju biti jasno naslovljena. Svaki sažetak smije imati najviše 300 riječi. Zahtjevi zasebnog Word dokumenta nakon obrane prikazuju se u kartici Spremnost za predaju kad odabereš fazu nakon obrane.",
         "severity": "info",
         "title": "Informativno: Provjeri sažetke u samom radu",
         "where": "Prednji listovi",
@@ -4674,7 +4674,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "U samom radu ključne riječi trebaju biti jasno označene i odvojene zarezima ili točkom sa zarezom. Za zaseban dokument nakon obrane može vrijediti drugi raspon.",
+        "detail": "U samom radu ključne riječi trebaju biti jasno označene i odvojene zarezima ili točkom sa zarezom.",
         "severity": "warning",
         "title": "Provjeri ključne riječi u samom radu",
         "where": "Prednji listovi",
@@ -5226,14 +5226,14 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Oba sažetka trebaju biti jasno naslovljena. Za završni rad hrvatski sažetak ima najviše 200 riječi; zahtjevi zasebnog dokumenta nakon obrane prikazuju se u kartici Predaja.",
+        "detail": "Oba sažetka trebaju biti jasno naslovljena.",
         "severity": "warning",
         "title": "Provjeri sažetke u samom radu",
         "where": "Prednji listovi",
       },
       {
         "category": "structure",
-        "detail": "U samom radu ključne riječi trebaju biti jasno označene i odvojene zarezima ili točkom sa zarezom. Za zaseban dokument nakon obrane može vrijediti drugi raspon.",
+        "detail": "U samom radu ključne riječi trebaju biti jasno označene i odvojene zarezima ili točkom sa zarezom.",
         "severity": "warning",
         "title": "Provjeri ključne riječi u samom radu",
         "where": "Prednji listovi",
