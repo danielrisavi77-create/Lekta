@@ -2008,6 +2008,14 @@
     {
       "profileId": "tvz-diplomski",
       "offeredOptionCount": 0
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "offeredOptionCount": 5
     }
   ],
   "rows": [
@@ -18642,6 +18650,86 @@
       "checkId": "margins",
       "templateId": "basic-text-styles",
       "recommended": false
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "ruleId": "efzg-integrirani-diplomski--font",
+      "fixerId": "font-fixer",
+      "checkId": "font",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "ruleId": "efzg-integrirani-diplomski--font-size",
+      "fixerId": "font-fixer",
+      "checkId": "font-size",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "ruleId": "efzg-integrirani-diplomski--line-spacing",
+      "fixerId": "line-spacing-fixer",
+      "checkId": "line-spacing",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "ruleId": "efzg-integrirani-diplomski--margins",
+      "fixerId": "margins-fixer",
+      "checkId": "margins",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "ruleId": "efzg-integrirani-diplomski--justify",
+      "fixerId": "alignment-fixer",
+      "checkId": "justify",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "ruleId": "efzg-integrirani-seminarski--font",
+      "fixerId": "font-fixer",
+      "checkId": "font",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "ruleId": "efzg-integrirani-seminarski--font-size",
+      "fixerId": "font-fixer",
+      "checkId": "font-size",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "ruleId": "efzg-integrirani-seminarski--line-spacing",
+      "fixerId": "line-spacing-fixer",
+      "checkId": "line-spacing",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "ruleId": "efzg-integrirani-seminarski--margins",
+      "fixerId": "margins-fixer",
+      "checkId": "margins",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "ruleId": "efzg-integrirani-seminarski--justify",
+      "fixerId": "alignment-fixer",
+      "checkId": "justify",
+      "templateId": "basic-text-styles",
+      "recommended": false
     }
   ],
   "surface": [
@@ -19018,9 +19106,9 @@
     }
   ],
   "summary": {
-    "profileCount": 502,
-    "profileOptionCount": 2079,
-    "rowCount": 2079,
+    "profileCount": 504,
+    "profileOptionCount": 2089,
+    "rowCount": 2089,
     "fixerCount": 6,
     "registeredFixerCount": 31,
     "profileFixerCount": 5,

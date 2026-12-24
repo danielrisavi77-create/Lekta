@@ -1,5 +1,5 @@
 {
-  "profiles": 502,
+  "profiles": 504,
   "institutions": 43,
   "works": 526370,
   "units": {
@@ -571,6 +571,6 @@
     "specialist": "Spec.",
     "doctoral": "Dokt."
   },
-  "rulesVersion": "46e50bf",
+  "rulesVersion": "4aa569d",
   "sourcesCheckedAt": "2026-12-24"
 }
