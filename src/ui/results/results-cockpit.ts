@@ -79,6 +79,8 @@ export interface ResultsCockpitDesk {
 
 export interface ResultsCockpitOptions {
   repairAvailable: boolean;
+  /** Rad ucitan kao PDF: faza popravka se otvara, ali nudi upute umjesto zahvata. */
+  uvoz?: UvozBezPopravka | null;
   /** DNA rada. Izostavljen kad rezultat nema mjerene odlomke; sekcija se tada ne crta. */
   documentDna?: DocumentDnaModel;
   /**
@@ -91,6 +93,13 @@ export interface ResultsCockpitOptions {
   onAdvancedToggle?: (open: boolean) => void;
   /** Kad je prisutan i ima nalaza, stol zamjenjuje popis tri kartice. */
   desk?: ResultsCockpitDesk;
+}
+
+export type UvozBezPopravka = 'pdf' | 'latex';
+
+/** Moze li ijedan nalaz dobiti zahvat; za PDF ne moze iako se faza popravka otvara. */
+function zahvatiMoguci(options: Pick<ResultsCockpitOptions, 'repairAvailable' | 'uvoz'>): boolean {
+  return options.repairAvailable && !options.uvoz;
 }
 
 /*
@@ -176,7 +185,8 @@ function statusCopy(model: VisualResultModel): { label: string; description: str
  * NATPIS SE NE LAZE KAD RADNJE NEMA: bez popravljivog nalaza gumb ne vodi u plan popravka nego
  * otvara prvi nalaz ili napredni panel, pa ondje i dalje nosi svoje staro ime.
  */
-function primaryButtonLabel(action: ResultsCockpitAction | null): string {
+function primaryButtonLabel(action: ResultsCockpitAction | null, uvoz?: UvozBezPopravka | null): string {
+  if (uvoz) return uvoz === 'latex' ? 'Kako ispraviti u LaTeX-u' : 'Kako ispraviti rad';
   if (!action) return 'Prikaži što treba provjeriti';
   if (action.kind === 'repair-safe') return 'Napravi plan popravka';
   return action.kind === 'simulate-repair' ? 'Pregledaj mogućnosti popravka' : 'Otvori prvi nalaz';
@@ -366,7 +376,7 @@ export function renderResultsCockpit(mount: HTMLElement, model: VisualResultMode
   else delete mount.dataset.rlPovratak;
   const action = primaryAction(model, options.repairAvailable);
   const advancedOpen = options.advancedOpen === true;
-  const sazetak = findingSummary(model.signals, model.score, model.readiness.authoritative, options.repairAvailable);
+  const sazetak = findingSummary(model.signals, model.score, model.readiness.authoritative, zahvatiMoguci(options));
   // STROP SE UZIMA SAMO KAD JE POZNAT. `unavailable` model (profil bez bodovanih provjera) nema
   // sto obecati, pa se druga polovica recenice izostavlja umjesto da se izmisli brojka.
   const strop = model.score.kind === 'scored' && (sazetak.automatski ?? 0) > 0 && !model.signals.ceilingIncomplete && options.repairOutlook?.kind === 'available' ? options.repairOutlook.ceilingScore : null;
@@ -417,11 +427,13 @@ export function renderResultsCockpit(mount: HTMLElement, model: VisualResultMode
     // `repair-entry` je OZNAKA OPCEG ULAZA U POPRAVAK i po ugovoru stoji na tocno jednom
     // omogucenom gumbu kad god je popravak dostupan; vidi `primaryAction`.
     options.repairAvailable ? ' data-testid="repair-entry"' : '',
-    '>', primaryButtonLabel(action), ' <span aria-hidden="true">&#8594;</span></button>',
+    '>', primaryButtonLabel(action, options.uvoz), ' <span aria-hidden="true">&#8594;</span></button>',
     '<button type="button" class="cockpit-link" data-cockpit-action="open-findings">Pregledaj nalaze',
     ' <span aria-hidden="true">&#8595;</span></button>',
     '</div>',
-    action?.kind === 'simulate-repair'
+    options.uvoz
+      ? '<p class="cockpit-caveat">Rad je učitan kao PDF, pa ga Lekta provjerava, ali ne mijenja. Nalaze ispravi u programu u kojem je pisan.</p>'
+      : action?.kind === 'simulate-repair'
       ? '<p class="cockpit-caveat">Nema potvrđenih automatskih popravaka. Pregledaj dostupne mogućnosti. Oznaka AUTO znači da je zahvat dostupan za odabir, ne da je već odabran ili primijenjen.</p>'
       : '',
     '</div>',
@@ -440,7 +452,7 @@ export function renderResultsCockpit(mount: HTMLElement, model: VisualResultMode
       ? `<div data-desk-host${live ? ' data-rl-host' : ''}></div>`
       : sazetak.bezSluzbenihPravila && !model.findings.top.length
         ? '<div class="cockpit-empty">Opća provjera nema što prikazati.</div>'
-        : priorityFindingsHtml(model.findings.top, options.repairAvailable, model.readiness.authoritative),
+        : priorityFindingsHtml(model.findings.top, zahvatiMoguci(options), model.readiness.authoritative),
     ignoredFindingsHtml(model.findings.document, model.readiness.authoritative, zanemareniOtvoreni),
     '</section>',
     // SEKUNDARNI LISTOVI: DNA i kategorije u JEDNOM redu ispod stola, prigusenim tonom. Oba su
@@ -468,11 +480,11 @@ export function renderResultsCockpit(mount: HTMLElement, model: VisualResultMode
     const domacin = mount.querySelector<HTMLElement>('[data-desk-host]');
     const montirajStol = (): void => {
       if (!domacin) return;
-      const plan = buildRepairPlan(stol.planItems ?? [], model.findings.document, options.repairAvailable);
+      const plan = buildRepairPlan(stol.planItems ?? [], model.findings.document, zahvatiMoguci(options));
       drzac._desk = mountDesk(domacin, {
         items: stol.items,
         startIndex: prethodniIndex,
-        repairAvailable: options.repairAvailable,
+        repairAvailable: zahvatiMoguci(options),
         authoritative: model.readiness.authoritative,
         esc: escapeHtml,
         // Prazan plan se ne nudi: gumb koji vodi na "nema zahvata" je losiji od izostanka gumba.

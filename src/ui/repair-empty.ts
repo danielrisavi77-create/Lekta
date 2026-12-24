@@ -58,3 +58,9 @@ export function renderRepairEmpty(mount: HTMLElement, razlog: RazlogBezPopravka,
 export function imaPonuduPopravka(mount: Element | null | undefined): boolean {
   return [...(mount?.children ?? [])].some((el) => !el.hasAttribute(OZNAKA));
 }
+
+/** Za kokpit: rad iz PDF-a dobiva upute umjesto zahvata. */
+export function uvozBezPopravka(r: { details?: { importSource?: ImportSource | null } | null } | null | undefined): 'pdf' | 'latex' | null {
+  const izvor = r?.details?.importSource;
+  return izvor?.kind === 'pdf' ? (izvor.producer === 'latex' ? 'latex' : 'pdf') : null;
+}

@@ -1130,13 +1130,13 @@ function renderResultsCockpitForResult(r: any){
   const _deskFlags=r?.preview?.paragraphs?.length?RP.collectAllPreviewFlags(r,jezik.existenceVerdictsFor(r)):[];
   // `renderFacsimile` se ucitava LIJENO i tek kad je pano stvarno vidljiv (ljuska to provjerava),
   // pa uzak ekran ne placa crtanje A4 listova koje nitko nece vidjeti.
-  // `topFindings` VEC izbacuje zanemarene i sortira po prioritetu; drugo filtriranje ovdje bilo bi
-  // drugo mjesto koje odrzava isto pravilo.
+  // `topFindings` VEC izbacuje zanemarene i sortira po prioritetu; ne filtriraj ih ponovno.
   const _deskItems=RP.deskItems(topFindings(model.findings.document,model.findings.document.length),_deskFlags);
   const _desk=_deskItems.length?{items:_deskItems,planItems:offer.items,live:{preview:r.preview,storedPages:r?.stats?.storedPages,checks:r?.checks,analysisKey:RP.resultAnalysisKey(r),bezNaplate:!paidOffersLive()},mountDocument:async(host: HTMLElement,signal: AbortSignal)=>(await import('./results/desk-document')).mountFacsimileInto(host,r.preview,_deskFlags,signal)}:undefined;
   RP.renderResultsCockpit(mount,model,{
     desk:_desk,
     repairAvailable:!r?.demo,
+    uvoz:RP.uvozBezPopravka(r),
     documentDna:_dna,
     repairOutlook:_outlook,
     advancedOpen,
