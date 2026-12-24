@@ -149,8 +149,10 @@ function fieldXml(label: string, ordinal: number, bookmark: string, description:
   return `<w:p>${pPr}<w:r><w:rPr>${rPr}</w:rPr><w:t xml:space="preserve">${safeLabel} </w:t></w:r><w:bookmarkStart w:id="BOOKMARK_ID" w:name="${safeBookmark}"/><w:r><w:rPr>${rPr}</w:rPr><w:t>${ordinal}</w:t></w:r><w:bookmarkEnd w:id="BOOKMARK_ID"/><w:r><w:rPr>${rPr}</w:rPr><w:t>.</w:t></w:r><w:r><w:rPr>${rPr}</w:rPr><w:t xml:space="preserve">${suffix}</w:t></w:r></w:p>`;
 }
 
-function sourceXml(source: string): string {
-  return `<w:p><w:pPr><w:pStyle w:val="Source"/></w:pPr><w:r><w:t xml:space="preserve">Izvor: ${escapeXml(source.trim())}</w:t></w:r></w:p>`;
+/** Stil `Source` samo ako ga rad ima; poziv nepostojeceg stila Word tiho zanemari, a paket ostaje neuredan. */
+function sourceXml(source: string, stylesXml: string): string {
+  const style = /<w:style\b[^>]*w:styleId="Source"/.test(stylesXml) ? '<w:pPr><w:pStyle w:val="Source"/></w:pPr>' : '';
+  return `<w:p>${style}<w:r><w:t xml:space="preserve">Izvor: ${escapeXml(source.trim())}</w:t></w:r></w:p>`;
 }
 
 function replaceBookmarkIds(xml: string, id: number): string {
@@ -353,7 +355,7 @@ export function elementCaptionFixer(parts: DocxXmlParts, params: ElementCaptionF
     // Isti izvor ostaje autorov odlomak, s njegovim oblikovanjem i poveznicama.
     if (target.source?.trim() && !sameSource(body.children[sourceIndex], target.source)) {
       if (sourceIndex >= 0) remove.add(sourceIndex);
-      after.set(index, `${after.get(index) ?? ''}${sourceXml(target.source)}`);
+      after.set(index, `${after.get(index) ?? ''}${sourceXml(target.source, parts.stylesXml)}`);
     }
   }
   // Natpis koji je vec Wordovo SEQ polje ostaje kakav jest i nema nase sidro; REF bi tada javio gresku.

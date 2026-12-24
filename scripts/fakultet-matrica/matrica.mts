@@ -10,7 +10,7 @@
  * Studij bez vlastitog profila je NALAZ u izvjestaju, ne pad. Radovi su izmisljeni i nisu izvor pravila;
  * izgled u Wordu ovime nije dokazan (scripts/word-verify).
  */
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { installXmlDomParser } from '../../src/docx/xml-dom-install';
 
@@ -35,7 +35,9 @@ await ensureRepairMapHeavy();
 const arg = (name: string, fallback: string) => { const i = process.argv.indexOf(name); return i > 0 ? process.argv[i + 1] : fallback; };
 const unitId = arg('--unit', 'fpzg');
 const root = join(process.cwd(), '.artifacts', 'fakultet-matrica');
-const out = join(root, unitId);
+/** `--radovi <mapa>` vrti stvarne radove (`<oblik>__<vrsta>__hr.docx`); mapa i izlaz ostaju izvan gita. */
+const radovi = arg('--radovi', join(root, 'radovi'));
+const out = arg('--izlaz', join(root, unitId));
 mkdirSync(out, { recursive: true });
 
 /** `--oblici brojevi,hrvatski` suzava prolaz kad se vrti preko svih ustanova. */
@@ -73,7 +75,9 @@ for (const program of S.visibleProgramsForUnit(registry, unit)) for (const workT
     const analiza = async (bytes: Uint8Array): Promise<any> => attachHeadingStructure(
       await analyzeDocx(new File([bytes as Uint8Array<ArrayBuffer>], 'rad.docx'), structuredClone(profile), settings, () => {}, { skipFinalDelay: true }), profile.headingRules || {});
     for (const oblik of OBLICI) {
-      const bytes = new Uint8Array(readFileSync(join(root, 'radovi', `${oblik}__${language === 'en' ? 'graduate__en' : `${workType}__hr`}.docx`)));
+      const datoteka = join(radovi, `${oblik}__${language === 'en' ? 'graduate__en' : `${workType}__hr`}.docx`);
+      if (!existsSync(datoteka)) continue;
+      const bytes = new Uint8Array(readFileSync(datoteka));
       const prije = await analiza(bytes);
       for (const opseg of ['zadano', 'sve'] as const) {
         const row: any = { program, workType, variant, profil: def?.id ?? null, status: def?.status ?? null, oblik, opseg, kvarovi: [] as string[] };
@@ -102,6 +106,7 @@ for (const program of S.visibleProgramsForUnit(registry, unit)) for (const workT
           if (opseg === 'zadano' && a !== b.replace(uputaToc, '')) row.kvarovi.push('promijenjen autorski tekst');
           if (drugi.changelog.length) row.kvarovi.push(`drugi prolaz mijenja: ${drugi.changelog.map((c) => c.fixerId).join(', ')}`);
           Object.assign(row, { ocjena: [prije.score, poslije.score], mjereno: prije.checks.reduce((s: number, c: any) => s + (c.max ?? 0), 0), zahvati: [...new Set(popravak.changelog.map((c) => c.fixerId))],
+            prije: prije.checks.filter((c: any) => c.max > 0 && c.earned < c.max).map((c: any) => `${c.title}: ${c.detail ?? ''}`), stat: prije.stats,
             preskoceno: popravak.skippedReasons, ostaje: poslije.checks.filter((c: any) => c.max > 0 && c.earned < c.max).map((c: any) => `${c.title}: ${c.detail ?? ''}`) });
           row.datoteka = `${String(rows.length).padStart(4, '0')}.docx`;
           writeFileSync(join(out, row.datoteka), popravak.docxBytes);
