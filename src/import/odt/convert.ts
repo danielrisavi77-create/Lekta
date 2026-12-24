@@ -456,7 +456,10 @@ export class Converter {
       if (math?.localName === 'math') { out.space = false; return out.raw(`<m:oMath>${mathToOmml(math)}</m:oMath>`); }
     }
     for (const image of children(el, 'draw:image')) {
-      const bytes = this.pkg.files.get(decode((attr(image, 'xlink:href') ?? '').replace(/^\.\//, '')));
+      const path = decode((attr(image, 'xlink:href') ?? '').replace(/^\.\//, ''));
+      // Neki programi u tekstu ispuste nastavak ("Pictures/0"), a u paketu je "Pictures/0.png".
+      const stem = /^Pictures\/[^/.]+$/.test(path) ? [...this.pkg.files.keys()].filter((name) => name.startsWith(`${path}.`)) : [];
+      const bytes = this.pkg.files.get(path) ?? (stem.length === 1 ? this.pkg.files.get(stem[0]) : undefined);
       const kind = bytes && imageKind(bytes);
       if (!bytes || !kind) continue;
       if (kind === 'svg' && children(el, 'draw:image').length > 1) continue;
