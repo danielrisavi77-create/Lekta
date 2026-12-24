@@ -3,6 +3,7 @@
 // (prepoznavanje zalijepljene literature); ovdje samo vezanje na formu i ispis. Bez mreze.
 import '../shared/ui-boot';
 import '../shared/premium.css'; // premium vizualizacije vise ne dolaze kroz ui-boot
+import '../config/network-browser';
 import './tool-analytics';
 import { readFacultyContext, saveFacultyContext, offerWorkspaceProfile } from './faculty-context';
 import { asInstitution, formatCitation, markInstitutions, parseAuthors } from './citation';

@@ -1,8 +1,8 @@
 /**
  * Zadani Lektin pogon hrvatske pravopisne provjere: pravi Hunspell u WASM-u (hunspell-asm) i vendorani hrvatski
  * rjecnik (src/audits/hr-dict, LGPL-2.1/SISSL) preko Vite `?url` asseta. Odvojen je od spellcheck-runner.ts
- * (L2, DAN-1628) da ga runner ucitava DINAMICKI i samo kad ugradbeni potrosac nije postavio vlastitu tvornicu
- * (`setHrCheckerFactory`); tada potrosac ne vuce ni WASM ni rjecnik.
+ * (L2, DAN-1628): registrira ga i DINAMICKI ucitava samo Lektin ulaz spellcheck-lekta.ts (DAN-1658), pa
+ * ugradbeni potrosac koji uvozi runner ne vuce ni WASM ni rjecnik.
  *
  * KLJUCNO (zasto pravi Hunspell, a ne nspell): hrvatski `.aff` koristi FLAG long + AF alias tablicu +
  * COMPOUND pravila; nspell to ne razrjesuje pa lazno oznacava flektirane oblike (znanost, istrazivanje,
