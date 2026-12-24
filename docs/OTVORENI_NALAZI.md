@@ -242,10 +242,20 @@ otisak prihvaca samo za odlomak s tekstom i bez istovjetnog blizanca, pa i zahtj
 kao `stale-anchor`. Gard: `tests/repair-required-section-box.test.ts`, mutacije u
 `tests/gate-mutations-repair-okvir-umetanje.test.ts`. U Wordu i na stvarnim radovima NIJE provjereno.
 
+**Literatura (`bibliography-repair-fixer`): zatvoreno u kodu 2026-12-24.** Jedan okvir ispred literature
+davao je `stale-anchor` i cijeli je popravak izostao. Sada broji zajednickom enumeracijom; isti rad s
+okvirom daje bajtovno isti popravak kao bez njega. Gard: `tests/repair-box-fixers.test.ts`, mutacija u
+`tests/gate-mutations-repair-okvir-fixeri.test.ts`.
+
+**Umetanje obveznog dijela bez okvira, drugi korijen (OTVORENO, izmjereno 2026-12-24, nitko ne drzi):**
+(1) rad u kojem nema odlomka s rijeci "uvod" dobiva "Abstract" ISPRED zadnjeg odlomka s tekstom, dakle
+ispred zadnjeg zapisa literature; (2) naslov rada koji sadrzi rijec "uvod" ("Uvod u izmisljenu
+politologiju") uzima se kao uvod, pa dio zavrsi ispred naslovnice. Oboje bez upozorenja, uz pouzdanost
+`medium` i predodabir. Mjesto: `analyzeRequiredSectionsStructure`, izbor `intro` i zadnja mogucnost u
+`findAnchor`.
+
 **Isti korijen na drugim mjestima (OTVORENO, izmjereno istom sondom, nitko ne drzi):**
 
-    bibliography-repair-fixer   jedan okvir ispred literature: `stale-anchor`, cijela literatura izostane;
-                                isti rad bez okvira prolazi.
     citation-bibliography-sync  ista enumeracija u kodu (`paragraphRanges`); nije izmjereno.
     element-caption, legal-footnote  vlastito, plosno brojanje odlomaka; nije izmjereno.
 
