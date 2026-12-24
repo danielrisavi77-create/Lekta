@@ -5,7 +5,7 @@
  */
 import { describe, expect, it } from 'vitest';
 import { analyzeFixture } from '../src/analysis/golden-entry';
-import { checkAnnouncements, coreDocFromParagraphs, runCore } from '../src/core/index.ts';
+import { checkAnnouncements, checkElements, coreDocFromParagraphs, runCore } from '../src/core/index.ts';
 import { buildVisualResultModel } from '../src/ui/results/visual-result-model';
 import { buildDocxFile, type ParaSpec } from './helpers/docx-builder';
 import { odlomci, rad, tijelo } from './fixtures/cjelina/rad';
@@ -23,11 +23,12 @@ const spec = (retci: readonly string[]): ParaSpec[] => retci.map((r): ParaSpec =
 const analiza = async (retci: readonly string[], settings = {}): Promise<any> =>
   analyzeFixture(buildDocxFile({ stylesXml: STYLES, paragraphs: spec(retci) } as never, 'izmisljen.docx'), { settings });
 const nalaz = (r: any) => r.issues.filter((i: any) => i.title.includes('najave poglavlja'));
+const bezSpomena = (r: any) => r.details.submissionLint.findings.filter((f: any) => f.kind === 'element-bez-reference-u-tekstu');
 
-describe('najave kroz analyzeDocx', () => {
+describe('najave i spomen kroz analyzeDocx', () => {
   it('nalaz je u popisu nalaza, s odlomkom najave, i ne mijenja ocjenu', async () => {
     const on = await analiza(RAD);
-    const off = await analiza(RAD, { announcementCheck: false });
+    const off = await analiza(RAD, { announcementCheck: false, unreferencedCheck: false });
     const check = on.checks.find((c: any) => c.id === 'structure.announcements');
     expect(check).toMatchObject({ title: 'Najave u uvodu', status: 'informational', earned: 0, max: 0, scored: false });
     expect(nalaz(on)).toHaveLength(1);
@@ -35,12 +36,16 @@ describe('najave kroz analyzeDocx', () => {
     expect(on.preview.paragraphs.find((x: any) => x.index === 3).text).toContain('U šestom poglavlju');
     expect(nalaz(on)[0].detail).toBe('Uvod navodi da rad ima 6 poglavlja, a u radu ih je prepoznato 4, računajući i uvod. '
       + 'Uvod najavljuje 6. poglavlje, a u radu je prepoznato 4 poglavlja, računajući i uvod. Provjerite najavu (odlomak 3) ili naslove poglavlja.');
+    expect(bezSpomena(on)).toHaveLength(1);
+    expect(on.preview.paragraphs.find((x: any) => x.index === bezSpomena(on)[0].paragraphIndex).text).toBe('Tablica 1. Dob ispitanika');
+    expect(on.details.submissionLint.summary.byKind['element-bez-reference-u-tekstu']).toBe(1);
 
     // Isti model iz kojeg sucelje crta nalaze: zapis je nalaz o radu, ne ogranicenje alata.
     const vidljivo = buildVisualResultModel(on).findings.document.filter((f) => f.title.includes('najave poglavlja'));
     expect(vidljivo.map((f) => [f.kind, f.severity, f.scope])).toEqual([['document', 'info', { kind: 'anchor', paragraphIndex: 3 }]]);
 
     expect(nalaz(off)).toEqual([]);
+    expect(bezSpomena(off)).toEqual([]);
     expect([on.score, on.categories]).toEqual([off.score, off.categories]);
     expect(on.checks.filter((c: any) => c.id !== 'structure.announcements')).toEqual(off.checks);
   });
@@ -48,6 +53,13 @@ describe('najave kroz analyzeDocx', () => {
   it('ispravan rad ne dobiva zapis provjere', async () => {
     const r = await analiza(['Naslov rada', ...rad('Rad ima četiri poglavlja. Dob je u tablici 1.', ['1. Uvod', '2. Propisi', '3. Praksa', '4. Zaključak']), 'Tablica 1. Dob', '| 18']);
     expect(r.checks.some((c: any) => c.id === 'structure.announcements')).toBe(false);
+    expect(bezSpomena(r)).toEqual([]);
+  });
+
+  it('spomen samo u fusnoti je spomen', async () => {
+    const paragraphs = [...spec([...RAD.slice(1)]), { text: '', raw: '<w:p><w:r><w:t>Tekst</w:t></w:r><w:r><w:footnoteReference w:id="1"/></w:r></w:p>' }];
+    const r: any = await analyzeFixture(buildDocxFile({ stylesXml: STYLES, paragraphs, footnotes: ['Vidi tablicu 1.'] } as never, 'izmisljen.docx'));
+    expect(bezSpomena(r)).toEqual([]);
   });
 });
 
@@ -55,9 +67,9 @@ describe('jezgra', () => {
   it('iskljucivanje u runCore', () => {
     const doc = coreDocFromParagraphs(odlomci(RAD));
     const ids = (rules: object) => runCore(doc, { wordMin: null, wordMax: null, requiredSections: [], ...rules }).findings.map((f) => f.id);
-    expect(ids({})).toEqual(expect.arrayContaining(['announced-missing', 'announced-count']));
-    const off = ids({ announcements: false });
-    expect(off.filter((id) => id.startsWith('announced'))).toEqual([]);
+    expect(ids({})).toEqual(expect.arrayContaining(['announced-missing', 'announced-count', 'caption-unreferenced']));
+    const off = ids({ announcements: false, unreferencedElements: false });
+    expect(off.filter((id) => id.startsWith('announced') || id === 'caption-unreferenced')).toEqual([]);
   });
 
   it('trajanje raste linearno i na zlonamjernom tekstu', () => {
@@ -67,6 +79,7 @@ describe('jezgra', () => {
         const doc = coreDocFromParagraphs(odlomci([...rad(o.repeat(n), ['1. Uvod', '2. A', '3. Zaključak']), 'Tablica 1. A' + o.repeat(n), o.repeat(n)]));
         const t = performance.now();
         checkAnnouncements(doc);
+        checkElements(doc);
         return performance.now() - t;
       };
       mjeri(5_000);
