@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { imaPonuduPopravka, razlogBezPopravka, renderRepairEmpty } from './repair-empty';
 import { buildAllRepairableItems } from './repair-item-assembly';
 
-const result = (producer: 'latex' | 'word') => ({ details: { profileDefinitionId: 'x', importSource: { version: 1 as const, kind: 'pdf' as const, producer, pages: 3, unmeasurable: [] } } });
+const result = (producer: 'latex' | 'word') => ({ details: { profileDefinitionId: 'x', importSource: { version: 1 as const, kind: 'pdf' as const, producer, pages: 3, unmeasurable: [], warnings: [] } } });
 
 describe('faza popravka za rad iz PDF-a', () => {
   it('LaTeX dobiva redke preambule prema profilu, i to nije ponuda popravka', () => {

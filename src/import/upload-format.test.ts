@@ -40,7 +40,7 @@ describe('priprema rada', () => {
     const [part, json] = (await out.text()).split('|');
     expect(out.name).toBe('rad (iz PDF-a).docx');
     expect(part).toBe(IMPORT_SOURCE_PART);
-    expect(parseImportSource(json)).toEqual({ version: 1, kind: 'pdf', producer: 'latex', pages: 9, unmeasurable: ['heading.styles'] });
+    expect(parseImportSource(json)).toEqual({ version: 1, kind: 'pdf', producer: 'latex', pages: 9, unmeasurable: ['heading.styles'], warnings: [] });
   });
 
   it('nepodrzana vrsta i neucitan pretvarac imaju poruku za studenta, a poruka pretvaraca prolazi', async () => {
@@ -53,7 +53,7 @@ describe('priprema rada', () => {
 describe('granice PDF-a u bodovanju', () => {
   it('nemjerljivo gubi bodove i nalaz, ostalo ostaje', () => {
     const checks = [{ id: 'a', status: 'warn', earned: 1, max: 4, issue: {} }, { id: 'b', status: 'warn', earned: 1, max: 4, issue: {} }];
-    applyImportLimits(checks, { version: 1, kind: 'pdf', producer: 'word', pages: 1, unmeasurable: ['a'] });
+    applyImportLimits(checks, { version: 1, kind: 'pdf', producer: 'word', pages: 1, unmeasurable: ['a'], warnings: [] });
     expect(checks[0]).toMatchObject({ status: 'unmeasurable', earned: 0, max: 0, issue: null });
     expect(checks[1]).toMatchObject({ status: 'warn', max: 4 });
   });
