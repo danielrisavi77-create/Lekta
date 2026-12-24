@@ -1756,6 +1756,18 @@
       "offeredOptionCount": 5
     },
     {
+      "profileId": "zvu-specijalisticki",
+      "unitId": "zvu",
+      "facultyLabel": "Zdravstveno veleučilište",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "zvu-zavrsni",
+      "unitId": "zvu",
+      "facultyLabel": "Zdravstveno veleučilište",
+      "offeredOptionCount": 5
+    },
+    {
       "profileId": "agr-doktorski",
       "unitId": "agr",
       "facultyLabel": "Agronomski fakultet",
@@ -2257,18 +2269,6 @@
       "profileId": "zsem-diplomski",
       "unitId": "zsem",
       "facultyLabel": "Zagrebačka škola ekonomije i managementa",
-      "offeredOptionCount": 4
-    },
-    {
-      "profileId": "zvu-specijalisticki",
-      "unitId": "zvu",
-      "facultyLabel": "Zdravstveno veleučilište",
-      "offeredOptionCount": 4
-    },
-    {
-      "profileId": "zvu-zavrsni",
-      "unitId": "zvu",
-      "facultyLabel": "Zdravstveno veleučilište",
       "offeredOptionCount": 4
     },
     {

@@ -710,6 +710,11 @@ Ukupno profila bez uzorka: **495/500**.
 - **zsem-zavrsni-en** — 5 ponudjenih opcija
 - **zsem-diplomski** — 4 ponudjenih opcija
 
+## Zdravstveno veleučilište (zvu)
+
+- **zvu-specijalisticki** — 5 ponudjenih opcija
+- **zvu-zavrsni** — 5 ponudjenih opcija
+
 ## Arhitektonski fakultet (arh)
 
 - **arh-doktorski** — 4 ponudjenih opcija
@@ -812,11 +817,6 @@ Ukupno profila bez uzorka: **495/500**.
 
 - **vus-diplomski** — 4 ponudjenih opcija
 - **vus-zavrsni** — 4 ponudjenih opcija
-
-## Zdravstveno veleučilište (zvu)
-
-- **zvu-specijalisticki** — 4 ponudjenih opcija
-- **zvu-zavrsni** — 4 ponudjenih opcija
 
 ## Fakultet biotehnologije i razvoja lijekova, Rijeka (biotech)
 
