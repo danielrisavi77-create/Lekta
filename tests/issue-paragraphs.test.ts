@@ -89,6 +89,8 @@ const CASES: Case[] = [
   // --- naslovi ---
   { id: 'structure.heading.hierarchy', defect: has('KVAR'),
     spec: { paragraphs: [...PREFIX, h('1. Uvod'), p(TEXT), h('KVAR preskok', 3), p(TEXT), h('2. Razrada'), h('2.1. Uredan', 2)] } },
+  { id: 'structure.announcements', defect: has('KVAR'),
+    spec: { paragraphs: [...PREFIX, h('1. Uvod'), p(TEXT), p('U osmom poglavlju iznose se rezultati istraživanja (KVAR).'), h('2. Istraživanje'), p(TEXT), h('3. Zaključak'), p(TEXT)] } },
   { id: 'structure.heading.depth', profile: { maxDecimalLevels: 3 }, defect: has('KVAR'),
     spec: { paragraphs: [...PREFIX, h('1. Uvod'), p('1.1.1 Dopušteno'), p('1.1.1.1 KVAR preduboko')] } },
   { id: 'structure.heading.format', profile: HEADING_RULES, defect: has('KVAR'),

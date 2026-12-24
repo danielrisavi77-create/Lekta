@@ -11,6 +11,7 @@
  * VAZNO o indeksima (tri konvencije koje se ovdje svode na 1-based):
  *   - typoLint / registerLint: paragraphIndex je 0-based (indeks u nizu paragraphs.map(p=>p.text)),
  *     pa se pribraja +1.
+ *   - numericConsistency: `.paragraphIndex` je vec 1-based (analyze-docx paragraph.index).
  *   - missing/uncited/incompleteReferences: `.p` je vec 1-based (author-year.ts: p=idx+1 / p=i+1).
  *   - legalCitationEngine.bibliographyUncited: `.paragraph` je vec 1-based (legal-citation.ts: r.p).
  *
@@ -28,6 +29,7 @@ import {
   KIND_PRVO_LICE,
 } from '../audits/register';
 import { SUBMISSION_LABELS_HR } from '../audits/submission-lint';
+import { describeNumericConflict } from '../audits/numeric-consistency-labels';
 import { GRAMMAR_KIND_LABELS } from '../audits/grammar-hr-labels';
 
 export type PreviewSeverity = 'error' | 'warning' | 'info';
@@ -148,6 +150,7 @@ export type PreviewFlagSource =
   | 'reference-incomplete'
   | 'legal-uncited'
   | 'submission'
+  | 'numeric'
   | 'grammar'
   | 'existence'
   | 'issue-anchor'
@@ -300,6 +303,23 @@ export function collectPreviewFlags(details: any): PreviewFlag[] {
       title: SUBMISSION_LABELS_HR[f.kind] ?? String(f.kind ?? 'Napomena za predaju'),
       source: 'submission',
     });
+  }
+
+  // 8) Brojke koje se ne slazu: svako pojavljivanje dobiva vlastitu oznaku (1-based), savjetodavno.
+  for (const c of details.numericConsistency?.conflicts ?? []) {
+    const text = describeNumericConflict(c);
+    if (!text) continue;
+    for (const o of c.occurrences) {
+      if (!isParagraphOrdinal(o?.paragraphIndex) || o.paragraphIndex < 1) continue;
+      flags.push({
+        paragraphIndex: o.paragraphIndex,
+        excerpt: trimExcerpt(o.excerpt),
+        severity: 'info',
+        kind: 'brojke',
+        title: text.title,
+        source: 'numeric',
+      });
+    }
   }
 
   return flags;

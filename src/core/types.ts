@@ -11,6 +11,8 @@ export type CoreBlock = {
   readonly text: string;
   /** Razina naslova, od 1 navise. Samo na `heading`. */
   readonly level?: number;
+  /** Word sam ispisuje broj ispred bloka; u `text` ga tada nema. */
+  readonly numbered?: boolean;
 };
 
 /** Navod: izvor na koji pokazuje, u bloku koji ga sadrzi. */
@@ -32,9 +34,11 @@ export type CoreRules = {
   readonly requiredSections: readonly string[];
   /** Najdublja dopustena razina naslova; Lektin zadani je 3. */
   readonly maxHeadingLevel?: number;
+  /** Najave u uvodu (L10); `false` iskljucuje provjeru. */
+  readonly announcements?: boolean;
 };
 
-export type CoreArea = 'headings' | 'sections' | 'scope' | 'contents' | 'elements' | 'consistency' | 'references';
+export type CoreArea = 'headings' | 'sections' | 'scope' | 'contents' | 'elements' | 'consistency' | 'references' | 'announcements';
 export type CoreStatus = 'ok' | 'deviation' | 'info' | 'none';
 
 /** Jedan nalaz. `id` imenuje slucaj, `values` pune recenicu u sucelju, `block` pokazuje na tekst. */
