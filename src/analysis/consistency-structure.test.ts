@@ -33,4 +33,20 @@ describe('consistency-structure', () => {
     expect(result.metadataMismatches[0]?.field).toBe('dc:title');
     expect(result.metadataMismatches[0]?.documentValue).toBe('Stari naslov rada');
   });
+
+  it('isto mjesto koje pogodi vise uzoraka broji se jednom (DAN-1659)', () => {
+    const p = (text: string) => `<w:p><w:r><w:t>${text}</w:t></w:r></w:p>`;
+    const result = analyzeConsistencyStructure({
+      documentXml: `<w:document><w:body>${p('Tablica 1 prikazuje uzorak, a Tabela 2 rezultate.')}${p('Odluka EU i stajalište E.U. razlikuju se. Tablica 3 ih sažima.')}</w:body></w:document>`,
+    });
+    const variants = result.groups.flatMap((group) => group.variants);
+    for (const variant of variants) {
+      const mjesta = variant.occurrences.map((o) => `${o.paragraphIndex}:${o.start}:${o.end}`);
+      expect(new Set(mjesta).size, variant.text).toBe(mjesta.length);
+      expect(variant.count).toBe(variant.occurrences.length);
+    }
+    const broj = Object.fromEntries(variants.map((variant) => [variant.text, variant.count]));
+    // Razlicita mjesta iste varijante i dalje se broje zasebno.
+    expect(broj).toEqual({ Tablica: 2, Tabela: 1, EU: 1, 'E.U.': 1 });
+  });
 });
