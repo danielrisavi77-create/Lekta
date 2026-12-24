@@ -2,6 +2,7 @@
  * L2 (DAN-1628): cetiri Lektina mjesta koja zovu mrezu idu iskljucivo kroz registar prijenosa
  * (src/config/network.ts). Izravan `fetch(` ili `globalThis.fetch` u tim modulima zaobilazi ulaz preko kojeg
  * ugradbeni potrosac (Ductura) iskljucuje ili preusmjerava mrezu, pa bi on opet trebao zakrpu nad Lektom.
+ * Tko u `src` mora uvesti network-browser otkriva tests/helpers/entry-discovery.ts.
  * Baseline i mutacije su u tests/l2-network-transport.test.ts.
  */
 import { readFileSync } from 'node:fs';

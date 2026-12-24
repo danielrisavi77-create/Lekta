@@ -6,7 +6,7 @@
 // Ugovor vidljivog teksta (src/repair/CLAUDE.md) ovo dopusta kao iznimku `croatian-typography-fixer`:
 // mijenja se samo forma (razmak, interpunkcijski znak, oblik navodnika), nikad rijec.
 import type { CoreBlockKind, CoreDoc } from './types.ts';
-import { categoryForSafe, profileOccurrences, riskyText, type CroatianTypographyRules, type TypographyCategory } from './typography.ts';
+import { categoryForSafe, onlyLinkRisk, profileOccurrences, riskyText, type CroatianTypographyRules, type TypographyCategory } from './typography.ts';
 
 /** Jedna izmjena unutar teksta bloka: raspon [from, to) koji sada glasi `before` postaje `after`. */
 export type CoreEdit = {
@@ -35,10 +35,14 @@ type Candidate = { category: TypographyCategory; start: number; end: number; pro
 
 /** Kandidati jednog teksta, razrijeseni kao u `analyzeTypographyStructure`: po pocetku, pa kraju; preklopljeni otpadaju. */
 function blockCandidates(text: string, rules: CroatianTypographyRules | null): Candidate[] {
-  if (riskyText(text)) return [];
+  const besideLink = onlyLinkRisk(text);
+  if (riskyText(text) && !besideLink) return [];
   const candidates: Candidate[] = [];
-  categoryForSafe(text, (category, start, end, proposed) => candidates.push({ category, start, end, proposed }));
-  if (rules) profileOccurrences(text, rules, (category, start, end, proposed) => candidates.push({ category, start, end, proposed }));
+  categoryForSafe(text, (category, start, end, proposed) => {
+    // Uz poveznicu samo visestruki razmak, isto kao analiza .docx-a.
+    if (!besideLink || category === 'multiple-spaces') candidates.push({ category, start, end, proposed });
+  });
+  if (rules && !besideLink) profileOccurrences(text, rules, (category, start, end, proposed) => candidates.push({ category, start, end, proposed }));
   candidates.sort((a, b) => a.start - b.start || a.end - b.end);
   const out: Candidate[] = [];
   let lastEnd = -1;

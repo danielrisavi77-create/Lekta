@@ -1,5 +1,6 @@
 import { els, first, textOf } from '../utils/helpers.ts';
 import { parseXml } from '../docx/parser.ts';
+import { captionBodyFromDom, captionListOffers, withoutCaptionListEntries, type CaptionListOffer } from './caption-lists.ts';
 
 export type ElementKind = 'table' | 'figure' | 'chart';
 export type ElementConfidence = 'high' | 'medium' | 'low';
@@ -68,6 +69,8 @@ export interface ElementStructure {
   candidates: ElementCandidate[];
   references: ElementReferenceSuggestion[];
   lists: { table: boolean; figure: boolean; chart: boolean };
+  /** Moze li popravak pouzdano umetnuti popis iz postojecih natpisa; `lists` govori samo postoji li vec. */
+  captionLists?: CaptionListOffer[];
   warnings: string[];
   summary: ElementStructureSummary;
 }
@@ -290,9 +293,11 @@ export function analyzeElementStructure(doc: Document, paragraphs: readonly Para
   }
 
   const references: ElementReferenceSuggestion[] = [];
+  // Stavka popisa tablica ponavlja natpis; to nije uputa iz recenice.
+  const sentences = withoutCaptionListEntries(paragraphs);
   for (const candidate of candidates) {
     const labels = new Set(KIND_LABELS[candidate.kind].map((label) => label.toLocaleLowerCase('hr')));
-    for (const paragraph of paragraphs) {
+    for (const paragraph of sentences) {
       const node = allParagraphNodes[paragraph.index - 1];
       if (!node || isTextbox(node) || isInsideExcludedContext(node) || paragraph.text.length === 0) continue;
       if (candidate.existingCaption?.paragraphIndex === paragraph.index || candidate.source?.paragraphIndex === paragraph.index) continue;
@@ -339,5 +344,5 @@ export function analyzeElementStructure(doc: Document, paragraphs: readonly Para
     if (counters[kind] > 0 && !listFound(paragraphs as ParagraphLike[], kind)) warnings.push(`Nedostaje prepoznat popis za ${kind === 'table' ? 'tablice' : kind === 'chart' ? 'grafikone' : 'slike'}.`);
   }
   if (summary.manualNumbering > 0) warnings.push('Ručno upisani brojevi natpisa mogu se ukloniti samo nakon potvrde korisnika.');
-  return { candidates, references, lists: { table: listFound(paragraphs as ParagraphLike[], 'table'), figure: listFound(paragraphs as ParagraphLike[], 'figure'), chart: listFound(paragraphs as ParagraphLike[], 'chart') }, warnings, summary };
+  return { candidates, references, lists: { table: listFound(paragraphs as ParagraphLike[], 'table'), figure: listFound(paragraphs as ParagraphLike[], 'figure'), chart: listFound(paragraphs as ParagraphLike[], 'chart') }, ...(body ? { captionLists: captionListOffers(captionBodyFromDom(body)) } : {}), warnings, summary };
 }

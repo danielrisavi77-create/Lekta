@@ -141,6 +141,17 @@ function alreadyApplied(documentXml: string, rels: string, operation: LinkDoiFix
 }
 function escapeRegex(value: string): string { return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
 
+/**
+ * Raniji popravak razmaka u istom odlomku pomakne poveznicu za koji znak. Sidro odlomka je vec potvrdeno,
+ * pa se polozaj uzima iznova, ali samo kad se trazeni tekst u odlomku pojavljuje tocno jednom.
+ */
+function relocated<T extends { start: number; end: number; before: string }>(operation: T, text: string): T {
+  if (text.slice(operation.start, operation.end) === operation.before) return operation;
+  const at = text.indexOf(operation.before);
+  if (at < 0 || text.indexOf(operation.before, at + 1) >= 0) return operation;
+  return { ...operation, start: at, end: at + operation.before.length };
+}
+
 export function linkDoiFixer(parts: DocxXmlParts, params: LinkDoiFixParams): FixerOutput {
   if (!params || params.version !== 1 || !Array.isArray(params.operations) || params.operations.length > 1000) return noOp(parts, 'invalid-params');
   const ids = new Set<string>();
@@ -247,10 +258,11 @@ export function linkDoiFixer(parts: DocxXmlParts, params: LinkDoiFixParams): Fix
    * druga operacija se zato posteno PRESKACE, a dokument ostaje valjan.
    */
   const claimedRanges = new Set<number>();
-  for (const operation of pending) {
-    const range = ranges[operation.paragraphIndex - 1];
+  for (const requested of pending) {
+    const range = ranges[requested.paragraphIndex - 1];
     const paragraphXml = documentXml.slice(range.start, range.end);
     const nodes = paragraphTextNodes(paragraphXml);
+    const operation = relocated(requested, nodes.map((node) => node.text).join(''));
     const node = nodes.find((candidate) => operation.start >= nodes.slice(0, nodes.indexOf(candidate)).reduce((sum, x) => sum + x.text.length, 0) && operation.end <= nodes.slice(0, nodes.indexOf(candidate)).reduce((sum, x) => sum + x.text.length, 0) + candidate.text.length);
     if (!node) return noOp(parts, 'unsupported-structure');
     const beforeNodes = nodes.slice(0, nodes.indexOf(node));

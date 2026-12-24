@@ -9339,6 +9339,18 @@
       "autoFixable": true,
       "sourcePage": "uvodni dio, prije odjeljka 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06)",
       "lastVerified": "2026-12-09"
+    },
+    {
+      "ruleId": "fpzg-doktorski-politologija--bibliography-rules",
+      "checkId": "bibliography-rules",
+      "status": "verified",
+      "sourceId": "fpzg-upute-akademski-radovi",
+      "sourcePage": "str. 18, odjeljak 'Popis literature'",
+      "quote": "Popis literature gradi se tako da se izvori redaju abecedno prema prezimenu autora i kronoloskim redom za radove istog autora. Ako se navodi vise radova istog autora koji imaju istu godinu izdanja, treba ih razlikovati slovima (a, b, c itd) iza godine izdanja.",
+      "value": {
+        "sort": "alphabetical",
+        "authorYearSuffixes": true
+      }
     }
   ],
   "fpzg-mes-master-thesis": [

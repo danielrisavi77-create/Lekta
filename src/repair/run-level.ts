@@ -82,6 +82,8 @@ export interface RunLevelOptions {
    */
   /** Jedan id ili popis; odlomak bez `w:pStyle` je uvijek dozvoljen. */
   allowedStyleId?: string | readonly string[];
+  /** Preskoci odlomak bez `w:pStyle`. Fusnota bez stila ne cita `FootnoteText`, pa bi ciscenje otkrilo tudju vrijednost. */
+  requireStyle?: boolean;
 }
 
 export interface RunLevelResult {
@@ -550,6 +552,7 @@ export function stripDirectFormatting(documentXml: string, opts: RunLevelOptions
     // stilu, niti citatna kontrola koja slucajno sadrzi tekst nalik pStyle-u).
     const { masked, restore } = maskProtectedBlocks(paragraph);
     if (hasNonTargetStyle(masked, opts.allowedStyleId ?? 'Normal')) return paragraph; // stilizirani odlomak: preskoci
+    if (opts.requireStyle && !/<w:pStyle\b/.test(masked)) return paragraph;
 
     // U tablicama se prored i poravnanje NE diraju (jednostruki prored i
     // lijevo poravnanje u celijama su norma); font/velicina prolaze.

@@ -21,6 +21,9 @@
   overflow: hidden;
   border-radius: inherit;
   pointer-events: none;
+  /* Snop je siri od kutije, pa se uz bocne rubove gasi; bez maske `overflow` ga reze ostro. */
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent);
   /* Neaktivan dok se ne montira: bez FOUC bljeska svjetla prije prvog kadra. */
   opacity: 0;
   transition: opacity .9s var(--ease, cubic-bezier(.22, 1, .36, 1));

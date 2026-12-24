@@ -252,6 +252,12 @@ export function titlePageParagraphs<T extends FrontParagraph>(paragraphs: readon
   return Object.assign(page, { confident });
 }
 
+/** Indeksi odlomaka pouzdano omedjene naslovnice; prazno kad se ona ne prepozna. Naslov rada ondje nije poglavlje. */
+export function confidentTitlePageIndices(paragraphs: readonly FrontParagraph[]): number[] {
+  const page = titlePageParagraphs(paragraphs);
+  return page.confident ? page.map((p) => p.index) : [];
+}
+
 /**
  * Indeksi odlomaka koje popravak naslova ne dira: sve ispred pocetka rada (korice, naslovna stranica,
  * zahvala) i nesigurni naslovi. Kad se pocetak rada ne prepozna, vrijedi pouzdano omedjena prva stranica.

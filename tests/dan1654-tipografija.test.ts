@@ -96,9 +96,12 @@ describe('opseg prijedloga', () => {
     expect(proposeTypographyFix(doc(SAMPLE), null, { block: 99 })).toEqual([]);
   });
 
-  it('tablica i slika se preskacu kao u analizi; poveznica u bloku takoder', () => {
+  it('tablica i slika se preskacu kao u analizi; uz poveznicu se popravlja samo visestruki razmak', () => {
     expect(proposeTypographyFix(doc(['A  b', 'C  d', 'E  f'], { 0: 'table', 1: 'figure' }), null).map((e) => e.block)).toEqual([2]);
-    expect(proposeTypographyFix(doc(['Vidi www.primjer.hr  ovdje.']), null)).toEqual([]);
+    const linked = doc(['Vidi,ovo  www.primjer.hr/a,b??c  ovdje , "da".']);
+    const edits = proposeTypographyFix(linked, QUOTES);
+    expect(edits.map((e) => e.category)).toEqual(['multiple-spaces', 'multiple-spaces']);
+    expect(texts(applyEdits(linked, edits))).toEqual(['Vidi,ovo www.primjer.hr/a,b??c ovdje , "da".']);
   });
 
   it('preklapanja: od dva kandidata na istom mjestu ostaje raniji, kao u analizi', () => {

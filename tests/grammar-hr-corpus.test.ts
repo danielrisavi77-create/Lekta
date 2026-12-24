@@ -11,12 +11,17 @@ const POZNATI_PROPUSTI: Readonly<Record<string, readonly string[]>> = {
   // case-sensitive zbog prezimena i naslova: recenicno-inicijalni oblici se propustaju
   'ne-spojeno': ['Neznam kako protumačiti nalaz.'],
   srbizam: ['Takođe se navodi izvor.', 'Uticaj medija je velik.'],
+  // "Mi, autori, mogli bi": umetnuta apozicija, trazi sintaksu
+  'kondicional/mi': ['Mi, autori, mogli bi zaključiti da je tako.'],
+  // "pr" je skup pa se ne prijavljuje; "sifram" nema nastavak instrumentala koji pravilo priznaje
+  's-sa/suglasnik': ['Usporedba sa prethodnim valom nije moguća.', 'Tablica s šifram nije priložena.'],
 };
 
 function izmjeri(lint: (p: string[]) => GrammarFinding[]) {
   const propusteno: Record<string, string[]> = {};
-  for (const [kind, recenice] of Object.entries(POGRESNE)) {
-    propusteno[kind] = recenice.filter((s) => !lint([s]).some((f) => f.kind === kind));
+  for (const [pravilo, recenice] of Object.entries(POGRESNE)) {
+    const kind = pravilo.split('/')[0];
+    propusteno[pravilo] = recenice.filter((s) => !lint([s]).some((f) => f.kind === kind));
   }
   const lazni = ISPRAVNE.flatMap((s) => lint([s]).map((f) => `${f.kind}: ${s}`));
   return { propusteno, lazni, lazniNa100: (lazni.length / ISPRAVNE.length) * 100 };

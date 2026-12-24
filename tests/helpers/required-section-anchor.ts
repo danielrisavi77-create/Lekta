@@ -74,6 +74,12 @@ export const SIDRO_SCENARIJI: Scenario[] = [
     expect: { kind: 'abstract', anchor: { paragraphIndex: 1, anchorText: 'uvod', position: 'before' } },
   },
   {
+    name: 'rad bez uvoda sa stavkom popisa na kraju',
+    rows: [{ text: TIJELO }, { text: 'Slika prva ........ 3' }],
+    profile: ABSTRACT,
+    expect: { kind: 'abstract', anchor: { paragraphIndex: 1, anchorText: 'tijelo rada dovoljne duljine da nije naslov sa zavrsnom tockom', position: 'after' } },
+  },
+  {
     name: 'numerirani naslov bez broja stranice',
     rows: [{ text: '1. Uvod', style: 'Heading1', level: 1 }, { text: TIJELO }, { text: '2. Metode', style: 'Heading1', level: 1 }],
     profile: ABSTRACT,
