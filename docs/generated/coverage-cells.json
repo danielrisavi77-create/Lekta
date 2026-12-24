@@ -7,17 +7,17 @@
     "realCorpusSource": "docs/generated/repair-real-corpus.json"
   },
   "summary": {
-    "cellCount": 15562,
+    "cellCount": 15624,
     "coveredCount": 3800,
-    "uncoveredCount": 11762,
+    "uncoveredCount": 11824,
     "resolvedCount": 2281,
     "byReason": {
-      "profil-ne-propisuje-os": 7496,
-      "univerzalna-higijena-bez-dokaza": 2020,
+      "profil-ne-propisuje-os": 7518,
+      "univerzalna-higijena-bez-dokaza": 2038,
       "closed-loop-nije-rijesio": 0,
-      "nema-dokaza": 238,
-      "ceka-ljudski-odabir": 1004,
-      "trazi-ulaz-izvan-dokumenta": 1004
+      "nema-dokaza": 252,
+      "ceka-ljudski-odabir": 1008,
+      "trazi-ulaz-izvan-dokumenta": 1008
     }
   },
   "cells": [
@@ -115963,6 +115963,378 @@
     },
     {
       "profileId": "tvz-diplomski",
+      "fixerId": "submission-metadata-fixer",
+      "status": "nepokriveno",
+      "reason": "trazi-ulaz-izvan-dokumenta"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "margins-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "paper-size-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "font-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "line-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "alignment-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "paragraph-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "page-numbering-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "footer-page-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "section-insert-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "empty-paragraph-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "footnote-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "page-number-alignment-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "toc-field-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "heading-format-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "heading-style-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "title-page-fixer",
+      "status": "nepokriveno",
+      "reason": "trazi-ulaz-izvan-dokumenta"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "footnote-typography-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "heading-case-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "element-caption-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "bibliography-repair-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "citation-bibliography-sync-fixer",
+      "status": "nepokriveno",
+      "reason": "ceka-ljudski-odabir"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "legal-footnote-repair-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "final-document-inspector-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "table-figure-rescue-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "section-surgery-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "field-integrity-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "croatian-typography-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "consistency-fixer",
+      "status": "nepokriveno",
+      "reason": "ceka-ljudski-odabir"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "required-section-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "link-doi-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "fixerId": "submission-metadata-fixer",
+      "status": "nepokriveno",
+      "reason": "trazi-ulaz-izvan-dokumenta"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "margins-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "paper-size-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "font-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "line-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "alignment-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "paragraph-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "page-numbering-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "footer-page-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "section-insert-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "empty-paragraph-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "footnote-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "page-number-alignment-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "toc-field-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "heading-format-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "heading-style-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "title-page-fixer",
+      "status": "nepokriveno",
+      "reason": "trazi-ulaz-izvan-dokumenta"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "footnote-typography-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "heading-case-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "element-caption-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "bibliography-repair-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "citation-bibliography-sync-fixer",
+      "status": "nepokriveno",
+      "reason": "ceka-ljudski-odabir"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "legal-footnote-repair-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "final-document-inspector-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "table-figure-rescue-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "section-surgery-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "field-integrity-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "croatian-typography-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "consistency-fixer",
+      "status": "nepokriveno",
+      "reason": "ceka-ljudski-odabir"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "required-section-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "link-doi-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
       "fixerId": "submission-metadata-fixer",
       "status": "nepokriveno",
       "reason": "trazi-ulaz-izvan-dokumenta"

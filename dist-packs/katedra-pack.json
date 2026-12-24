@@ -4,7 +4,7 @@
   "source": "lekta data/profiles/verified-profiles.json",
   "counts": {
    "units": 137,
-   "profiles": 500
+   "profiles": 502
   },
   "statusLabels": {
    "verified": "Pravila potvrđena",
@@ -213,6 +213,8 @@
    "profiles": [
     "efzg-diplomski",
     "efzg-doktorski",
+    "efzg-integrirani-diplomski",
+    "efzg-integrirani-seminarski",
     "efzg-seminarski",
     "efzg-specijalisticki",
     "efzg-strucni-racunovodstvo",
@@ -3999,6 +4001,113 @@
     {
      "t": "Upute za oblikovanje doktorskog rada (Obrazac DR.SC.-08)",
      "u": "https://www.unizg.hr/nc/vijest/article/obrasci-za-doktorski-studij/"
+    }
+   ]
+  },
+  {
+   "id": "efzg-integrirani-diplomski",
+   "unitId": "efzg",
+   "label": "Ekonomski fakultet, integrirani studij, diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-24",
+   "pageMin": 40,
+   "pageMax": 60,
+   "minReferences": 25,
+   "font": "Calibri",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 2.5
+   },
+   "justify": true,
+   "pageNumbering": "od-uvoda",
+   "sections": [
+    "Naslovna stranica",
+    "Sažetak i ključne riječi",
+    "Izjava o akademskoj čestitosti",
+    "Sadržaj",
+    "Uvod",
+    "Zaključak",
+    "Popis literature",
+    "Životopis studenta"
+   ],
+   "writing": {
+    "keywords": {
+     "min": 3,
+     "max": 5
+    },
+    "abstractMaxWords": {
+     "hr": 250
+    },
+    "bilingualAbstract": true,
+    "displaySources": true
+   },
+   "facts": [
+    "Calibri ili Times New Roman, veličina 12, prored 1,5, obostrano poravnanje, margine 2,5 cm sa svih strana, format A4.",
+    "Stranice prije uvoda imaju rimske brojeve, a prva stranica uvoda arapski broj 1.",
+    "Svako poglavlje počinje na novoj stranici. Naslovi poglavlja pišu se velikim podebljanim slovima i imaju redni broj.",
+    "Opseg je 40 do 60 stranica od prve stranice uvoda do posljednje stranice zaključka. Lekta taj raspon ne mjeri, pa ga provjerite sami.",
+    "Najmanje 25 izvora. U tekstu se navodi autor (godina), po APA ili Harvardskom stilu.",
+    "Sažetak do 250 riječi i 3 do 5 ključnih riječi, na hrvatskom i engleskom jeziku."
+   ],
+   "sources": [
+    {
+     "t": "Pravilnik o izradi pisanih radova na integriranom preddiplomskom i diplomskom sveučilišnom studiju (Ekonomski fakultet u Zagrebu, 28. 4. 2020.)",
+     "u": "https://www.efzg.unizg.hr/UserDocsImages/Dokumenti/Pravilnik%20o%20izradi%20pisanih%20radova%20na%20integriranom%20studiju.pdf"
+    }
+   ]
+  },
+  {
+   "id": "efzg-integrirani-seminarski",
+   "unitId": "efzg",
+   "label": "Ekonomski fakultet, integrirani studij, seminarski rad",
+   "status": "partial",
+   "workTypes": [
+    "seminar"
+   ],
+   "verifiedAt": "2026-12-24",
+   "pageMin": 15,
+   "pageMax": 20,
+   "minReferences": 10,
+   "font": "Calibri",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 2.5
+   },
+   "justify": true,
+   "pageNumbering": "od-uvoda",
+   "sections": [
+    "Naslovna stranica",
+    "Izjava o akademskoj čestitosti",
+    "Sadržaj",
+    "Uvod",
+    "Zaključak",
+    "Popis literature"
+   ],
+   "writing": {
+    "displaySources": true
+   },
+   "facts": [
+    "Calibri ili Times New Roman, veličina 12, prored 1,5, obostrano poravnanje, margine 2,5 cm sa svih strana, format A4.",
+    "Stranice prije uvoda imaju rimske brojeve, a prva stranica uvoda arapski broj 1.",
+    "Svako poglavlje počinje na novoj stranici. Naslovi poglavlja pišu se velikim podebljanim slovima i imaju redni broj.",
+    "Opseg je u pravilu 15 do 20 stranica od prve stranice uvoda do posljednje stranice zaključka. Lekta taj raspon ne mjeri, pa ga provjerite sami.",
+    "Najmanje 10 izvora. U tekstu se navodi autor (godina), po APA ili Harvardskom stilu."
+   ],
+   "sources": [
+    {
+     "t": "Pravilnik o izradi pisanih radova na integriranom preddiplomskom i diplomskom sveučilišnom studiju (Ekonomski fakultet u Zagrebu, 28. 4. 2020.)",
+     "u": "https://www.efzg.unizg.hr/UserDocsImages/Dokumenti/Pravilnik%20o%20izradi%20pisanih%20radova%20na%20integriranom%20studiju.pdf"
     }
    ]
   },

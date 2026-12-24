@@ -12,15 +12,15 @@
     "E": 38,
     "D": 40,
     "B": 386,
-    "C": 8,
-    "A": 33
+    "C": 9,
+    "A": 34
   },
   "countsByRegistry": {
     "E": 38,
     "D": 37,
     "B": 386,
-    "C": 8,
-    "A": 33
+    "C": 9,
+    "A": 34
   },
   "countsByLegalDepartment": {
     "D": 3
@@ -30,6 +30,7 @@
     "unit-work-type": "Dokaz na stvarnom radu izmjeren je na drugom profilu iste ustanove i iste vrste rada, ne na ovom profilu."
   },
   "inheritedA": [
+    "efzg-integrirani-seminarski",
     "ffzg-arheologija-graduate",
     "ffzg-etnologija-graduate",
     "ffzg-kroatistika-graduate",
@@ -51,6 +52,9 @@
     "ttf-dizajn-diplomski"
   ],
   "inheritedFrom": {
+    "efzg-integrirani-seminarski": [
+      "efzg-seminarski"
+    ],
     "ffzg-arheologija-graduate": [
       "ffzg-filozofija-diplomski"
     ],
@@ -177,6 +181,8 @@
     "efst-zavrsni": "B",
     "efzg-diplomski": "B",
     "efzg-doktorski": "B",
+    "efzg-integrirani-diplomski": "C",
+    "efzg-integrirani-seminarski": "A",
     "efzg-seminarski": "A",
     "efzg-specijalisticki": "B",
     "efzg-strucni-racunovodstvo": "B",

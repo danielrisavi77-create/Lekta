@@ -434,6 +434,12 @@
         "modalitySource": "mechanical",
         "checkId": "required-section-rules",
         "value": {
+          "place": {
+            "summary-hr": "end",
+            "keywords-hr": "end",
+            "abstract": "end",
+            "keywords-en": "end"
+          },
           "order": [
             "originality-statement",
             "summary-hr",
@@ -870,6 +876,12 @@
         "modalitySource": "mechanical",
         "checkId": "required-section-rules",
         "value": {
+          "place": {
+            "summary-hr": "end",
+            "keywords-hr": "end",
+            "abstract": "end",
+            "keywords-en": "end"
+          },
           "order": [
             "originality-statement",
             "summary-hr",
@@ -1306,6 +1318,12 @@
         "modalitySource": "mechanical",
         "checkId": "required-section-rules",
         "value": {
+          "place": {
+            "summary-hr": "end",
+            "keywords-hr": "end",
+            "abstract": "end",
+            "keywords-en": "end"
+          },
           "order": [
             "originality-statement",
             "summary-hr",
@@ -1742,6 +1760,12 @@
         "modalitySource": "mechanical",
         "checkId": "required-section-rules",
         "value": {
+          "place": {
+            "summary-hr": "end",
+            "keywords-hr": "end",
+            "abstract": "end",
+            "keywords-en": "end"
+          },
           "order": [
             "originality-statement",
             "summary-hr",
@@ -2178,6 +2202,12 @@
         "modalitySource": "mechanical",
         "checkId": "required-section-rules",
         "value": {
+          "place": {
+            "summary-hr": "end",
+            "keywords-hr": "end",
+            "abstract": "end",
+            "keywords-en": "end"
+          },
           "order": [
             "originality-statement",
             "summary-hr",
@@ -2614,6 +2644,12 @@
         "modalitySource": "mechanical",
         "checkId": "required-section-rules",
         "value": {
+          "place": {
+            "summary-hr": "end",
+            "keywords-hr": "end",
+            "abstract": "end",
+            "keywords-en": "end"
+          },
           "order": [
             "originality-statement",
             "summary-hr",
@@ -3050,6 +3086,12 @@
         "modalitySource": "mechanical",
         "checkId": "required-section-rules",
         "value": {
+          "place": {
+            "summary-hr": "end",
+            "keywords-hr": "end",
+            "abstract": "end",
+            "keywords-en": "end"
+          },
           "order": [
             "originality-statement",
             "summary-hr",
@@ -3664,6 +3706,12 @@
         "modalitySource": "mechanical",
         "checkId": "required-section-rules",
         "value": {
+          "place": {
+            "summary-hr": "end",
+            "keywords-hr": "end",
+            "abstract": "end",
+            "keywords-en": "end"
+          },
           "order": [
             "originality-statement",
             "summary-hr",
@@ -4063,6 +4111,12 @@
         "modalitySource": "mechanical",
         "checkId": "required-section-rules",
         "value": {
+          "place": {
+            "summary-hr": "end",
+            "keywords-hr": "end",
+            "abstract": "end",
+            "keywords-en": "end"
+          },
           "order": [
             "originality-statement",
             "summary-hr",
@@ -4470,6 +4524,12 @@
         "modalitySource": "mechanical",
         "checkId": "required-section-rules",
         "value": {
+          "place": {
+            "summary-hr": "end",
+            "keywords-hr": "end",
+            "abstract": "end",
+            "keywords-en": "end"
+          },
           "order": [
             "originality-statement",
             "summary-hr",

@@ -4,14 +4,14 @@
   "summary": {
     "rowCount": 790,
     "unitCount": 140,
-    "withoutFacultyProfile": 459,
+    "withoutFacultyProfile": 460,
     "defaultWordTarget": 783,
     "substituteProgram": 179,
     "totalWords": 4930750,
     "byWorkTypeLevel": {
       "final/prijediplomski": {
         "ukupno": 140,
-        "bezProfila": 46
+        "bezProfila": 47
       },
       "graduate/diplomski": {
         "ukupno": 140,
@@ -4930,20 +4930,22 @@
       "family": "social",
       "workType": "final",
       "level": "prijediplomski",
-      "program": "Prijediplomski studiji Ekonomskog fakulteta (zavrsni rad)",
+      "program": "Integrirani prijediplomski i diplomski studij Ekonomija",
       "programSource": "level-match",
-      "routedProfileId": "efzg-zavrsni",
+      "routedProfileId": null,
       "variant": null,
-      "fallbackFamily": null,
+      "fallbackFamily": "social",
       "wordTarget": 5500,
       "wordTargetSource": "default",
       "rules": {
         "font": [
           "Times New Roman",
-          "Arial"
+          "Arial",
+          "Calibri"
         ],
         "size": [
-          12
+          12,
+          11
         ],
         "spacing": 1.5,
         "margins": {
@@ -4955,54 +4957,7 @@
         "requireA4": false,
         "justify": true,
         "requireToc": true,
-        "requirePageNumbers": true,
-        "requiredSections": [
-          {
-            "key": "naslovnica",
-            "label": "Naslovnica",
-            "terms": [
-              "naslovnica"
-            ]
-          },
-          {
-            "key": "sadrzaj",
-            "label": "Sadrzaj",
-            "terms": [
-              "sadrzaj"
-            ]
-          },
-          {
-            "key": "uvod",
-            "label": "Uvod",
-            "terms": [
-              "uvod"
-            ]
-          },
-          {
-            "key": "sredisnji-dio",
-            "label": "Sredisnji dio rada",
-            "terms": [
-              "sredisnji dio",
-              "razrada"
-            ]
-          },
-          {
-            "key": "zakljucak",
-            "label": "Zakljucak",
-            "terms": [
-              "zakljucak"
-            ]
-          },
-          {
-            "key": "literatura",
-            "label": "Popis literature",
-            "terms": [
-              "popis literature",
-              "literatura"
-            ]
-          }
-        ],
-        "recommendedCitation": "harvard"
+        "requirePageNumbers": true
       }
     },
     {
@@ -5239,14 +5194,18 @@
       "family": "social",
       "workType": "seminar",
       "level": "prijediplomski",
-      "program": "Prijediplomski studiji Ekonomskog fakulteta (zavrsni rad)",
+      "program": "Integrirani prijediplomski i diplomski studij Ekonomija",
       "programSource": "level-match",
-      "routedProfileId": "efzg-seminarski",
+      "routedProfileId": "efzg-integrirani-seminarski",
       "variant": null,
       "fallbackFamily": null,
       "wordTarget": 3000,
       "wordTargetSource": "default",
       "rules": {
+        "font": [
+          "Calibri",
+          "Times New Roman"
+        ],
         "size": [
           12
         ],
@@ -5257,74 +5216,56 @@
           "bottom": 2.5,
           "left": 2.5
         },
-        "paperSizes": [
-          "A4"
-        ],
-        "requireA4": false,
+        "requireA4": true,
+        "justify": true,
         "requireToc": true,
-        "requirePageNumbers": false,
+        "requirePageNumbers": true,
         "requiredSections": [
           {
             "key": "naslovnica",
-            "label": "naslovnica",
+            "label": "Naslovna stranica",
             "terms": [
-              "naslovnica"
+              "naslovnica",
+              "naslovna stranica"
+            ]
+          },
+          {
+            "key": "izjava",
+            "label": "Izjava o akademskoj čestitosti",
+            "terms": [
+              "izjava o akademskoj čestitosti",
+              "izjava o akademskoj cestitosti"
             ]
           },
           {
             "key": "sadrzaj",
-            "label": "sadrzaj",
+            "label": "Sadržaj",
             "terms": [
-              "sadrzaj"
+              "sadrzaj",
+              "sadržaj"
             ]
           },
           {
             "key": "uvod",
-            "label": "uvod",
+            "label": "Uvod",
             "terms": [
               "uvod"
             ]
           },
           {
-            "key": "sredisnji dio rada",
-            "label": "sredisnji dio rada",
-            "terms": [
-              "sredisnji dio rada"
-            ]
-          },
-          {
             "key": "zakljucak",
-            "label": "zakljucak",
+            "label": "Zaključak",
             "terms": [
-              "zakljucak"
+              "zakljucak",
+              "zaključak"
             ]
           },
           {
-            "key": "popis literature",
-            "label": "popis literature",
+            "key": "literatura",
+            "label": "Popis literature",
             "terms": [
-              "popis literature"
-            ]
-          },
-          {
-            "key": "popis slika",
-            "label": "popis slika",
-            "terms": [
-              "popis slika"
-            ]
-          },
-          {
-            "key": "popis tablica",
-            "label": "popis tablica",
-            "terms": [
-              "popis tablica"
-            ]
-          },
-          {
-            "key": "prilozi",
-            "label": "prilozi",
-            "terms": [
-              "prilozi"
+              "popis literature",
+              "literatura"
             ]
           }
         ]
@@ -34348,7 +34289,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-24T19:57:18.579Z",
-  "generatedFromCommit": "762538d66541cd52073a5500ea1f6b75145d6727",
+  "generatedAt": "2026-12-24T20:35:43.414Z",
+  "generatedFromCommit": "b48a4616d89d5ba2afd6c8d69ce72ee9daff2b2c",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

@@ -6255,9 +6255,9 @@
     },
     {
       "programCode": "2236",
-      "reason": "Integrirani petogodišnji studij ima zasebna pravila; profil efzg-diplomski odnosi se na diplomske Bologna programe i primjenjivost nije dokazana.",
+      "reason": "Integrirani petogodišnji studij ima vlastiti Pravilnik od 28. 4. 2020. i profil efzg-integrirani-diplomski; Pravilnik vrijedi za integrirani studij fakulteta, ali program ne navodi imenom. Profil efzg-diplomski (Pravilnik 2012) za njega ne vrijedi.",
       "missingEvidence": [
-        "Pravilo integriranog studija koje potvrđuje zahtjeve završnog rada za ovu kohortu."
+        "Službeni izvor koji Pravilnik od 28. 4. 2020. imenom veže uz ovaj program."
       ],
       "sources": [
         {
@@ -6269,9 +6269,9 @@
     },
     {
       "programCode": "2237",
-      "reason": "Integrirani petogodišnji studij ima zasebna pravila; profil efzg-diplomski ne dokazuje primjenjivost na ovu vrstu studija.",
+      "reason": "Integrirani petogodišnji studij ima vlastiti Pravilnik od 28. 4. 2020. i profil efzg-integrirani-diplomski; Pravilnik vrijedi za integrirani studij fakulteta, ali program ne navodi imenom. Profil efzg-diplomski (Pravilnik 2012) za njega ne vrijedi.",
       "missingEvidence": [
-        "Pravilo integriranog studija koje potvrđuje zahtjeve završnog rada za ovu kohortu."
+        "Službeni izvor koji Pravilnik od 28. 4. 2020. imenom veže uz ovaj program."
       ],
       "sources": [
         {

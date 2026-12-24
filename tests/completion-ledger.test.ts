@@ -237,10 +237,11 @@ describe('completion ledger: izvor dokaza na stvarnom radu', () => {
    * naslijedjeni se smije mijenjati samo uz svjesnu izmjenu ovdje. Pad izmjerenog znaci da je ovjera
    * izgubila profil ili da je definicija izvora popustila.
    */
-  it('izmjereno naspram naslijedjeno: 18 redaka / 12 profila izmjereno, 23 retka naslijedjeno', () => {
+  it('izmjereno naspram naslijedjeno: 18 redaka / 12 profila izmjereno, 24 retka naslijedjeno', () => {
     const s = fresh.summary.byProofSource;
     expect(s.profile).toBeGreaterThanOrEqual(18);
-    expect(s['unit-work-type']).toBe(23);
+    // 2026-12-24: 23 -> 24, efzg-integrirani-seminarski nasljedjuje dokaz para efzg::seminar.
+    expect(s['unit-work-type']).toBe(24);
     const izravniProfili = new Set(fresh.rows.filter((r) => r.proofSource === 'profile').map((r) => r.profileId));
     expect(izravniProfili.size).toBeGreaterThanOrEqual(12);
   });

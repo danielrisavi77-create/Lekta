@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "rules": 4018,
-  "units": 2751,
+  "rules": 4044,
+  "units": 2767,
   "proposals": [
     {
       "sourceId": "adu-montaza-diplomski",
@@ -10918,6 +10918,542 @@
       "needsHuman": true,
       "reasons": [
         "recenica imenuje vise dijelova rada: title-page, bibliography, table, heading"
+      ]
+    },
+    {
+      "sourceId": "efzg-pravilnik-integrirani-2020",
+      "checkId": "abstract-length",
+      "sourcePage": "pogl. 1.2. c), PDF str. 6 (tiskana 4)",
+      "value": {
+        "hrMax": 250,
+        "bilingual": true
+      },
+      "quote": "Sažetak je jezgrovit prikaz diplomskog rada u kojemu se sažeto, u maksimalno 250 riječi, navode svrha i ciljevi rada, korištena metodologija i glavni zaključci rada.",
+      "ruleCount": 1,
+      "profileIds": [
+        "efzg-integrirani-diplomski"
+      ],
+      "ruleIds": [
+        "efzg-integrirani-diplomski--abstract-length"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "efzg-pravilnik-integrirani-2020",
+      "checkId": "element-sources",
+      "sourcePage": "pogl. 1.2., PDF str. 7 (tiskana 5)",
+      "value": true,
+      "quote": "Ukoliko se u tekstu nalaze slike i/ili tablice, svaka slika i/ili tablica treba imati redni broj, naslov i izvor te se na istu treba pozvati u tekstu.",
+      "ruleCount": 2,
+      "profileIds": [
+        "efzg-integrirani-diplomski",
+        "efzg-integrirani-seminarski"
+      ],
+      "ruleIds": [
+        "efzg-integrirani-diplomski--element-sources",
+        "efzg-integrirani-seminarski--element-sources"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "condition",
+        "directive"
+      ],
+      "namedScopes": [
+        "table",
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "ublazavanje u citatu (condition): pripisivanje osi je citanje, ne uzorak",
+        "vise modalnih biljega u istoj recenici: condition, directive",
+        "recenica imenuje vise dijelova rada: table, heading"
+      ]
+    },
+    {
+      "sourceId": "efzg-pravilnik-integrirani-2020",
+      "checkId": "font",
+      "sourcePage": "pogl. 3. Osnovne tehničke upute za pisanje radova, PDF str. 12 (tiskana 10)",
+      "value": [
+        "Calibri",
+        "Times New Roman"
+      ],
+      "quote": "Radovi se pišu na papiru formata A4 (210 mm x 297 mm), vrsta fonta Calibri ili Times New Roman, veličina fonta 12, margine 2,5 cm sa svih strana, poravnanje na obje strane i prored 1,5.",
+      "ruleCount": 2,
+      "profileIds": [
+        "efzg-integrirani-diplomski",
+        "efzg-integrirani-seminarski"
+      ],
+      "ruleIds": [
+        "efzg-integrirani-diplomski--font",
+        "efzg-integrirani-seminarski--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "efzg-pravilnik-integrirani-2020",
+      "checkId": "font-size",
+      "sourcePage": "pogl. 3. Osnovne tehničke upute za pisanje radova, PDF str. 12 (tiskana 10)",
+      "value": [
+        12
+      ],
+      "quote": "Radovi se pišu na papiru formata A4 (210 mm x 297 mm), vrsta fonta Calibri ili Times New Roman, veličina fonta 12, margine 2,5 cm sa svih strana, poravnanje na obje strane i prored 1,5.",
+      "ruleCount": 2,
+      "profileIds": [
+        "efzg-integrirani-diplomski",
+        "efzg-integrirani-seminarski"
+      ],
+      "ruleIds": [
+        "efzg-integrirani-diplomski--font-size",
+        "efzg-integrirani-seminarski--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "efzg-pravilnik-integrirani-2020",
+      "checkId": "justify",
+      "sourcePage": "pogl. 3. Osnovne tehničke upute za pisanje radova, PDF str. 12 (tiskana 10)",
+      "value": true,
+      "quote": "Radovi se pišu na papiru formata A4 (210 mm x 297 mm), vrsta fonta Calibri ili Times New Roman, veličina fonta 12, margine 2,5 cm sa svih strana, poravnanje na obje strane i prored 1,5.",
+      "ruleCount": 2,
+      "profileIds": [
+        "efzg-integrirani-diplomski",
+        "efzg-integrirani-seminarski"
+      ],
+      "ruleIds": [
+        "efzg-integrirani-diplomski--justify",
+        "efzg-integrirani-seminarski--justify"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "efzg-pravilnik-integrirani-2020",
+      "checkId": "keywords",
+      "sourcePage": "pogl. 1.2. c), PDF str. 6 (tiskana 4)",
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "quote": "Poslije sažetka potrebno je navesti 3 do 5 ključnih riječi s kojima se rad može identificirati.",
+      "ruleCount": 1,
+      "profileIds": [
+        "efzg-integrirani-diplomski"
+      ],
+      "ruleIds": [
+        "efzg-integrirani-diplomski--keywords"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "permission",
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "ublazavanje u citatu (permission): pripisivanje osi je citanje, ne uzorak",
+        "vise modalnih biljega u istoj recenici: permission, directive"
+      ]
+    },
+    {
+      "sourceId": "efzg-pravilnik-integrirani-2020",
+      "checkId": "line-spacing",
+      "sourcePage": "pogl. 3. Osnovne tehničke upute za pisanje radova, PDF str. 12 (tiskana 10)",
+      "value": 1.5,
+      "quote": "Radovi se pišu na papiru formata A4 (210 mm x 297 mm), vrsta fonta Calibri ili Times New Roman, veličina fonta 12, margine 2,5 cm sa svih strana, poravnanje na obje strane i prored 1,5.",
+      "ruleCount": 2,
+      "profileIds": [
+        "efzg-integrirani-diplomski",
+        "efzg-integrirani-seminarski"
+      ],
+      "ruleIds": [
+        "efzg-integrirani-diplomski--line-spacing",
+        "efzg-integrirani-seminarski--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "efzg-pravilnik-integrirani-2020",
+      "checkId": "margins",
+      "sourcePage": "pogl. 3. Osnovne tehničke upute za pisanje radova, PDF str. 12 (tiskana 10)",
+      "value": {
+        "top": 2.5,
+        "bottom": 2.5,
+        "left": 2.5,
+        "right": 2.5
+      },
+      "quote": "Radovi se pišu na papiru formata A4 (210 mm x 297 mm), vrsta fonta Calibri ili Times New Roman, veličina fonta 12, margine 2,5 cm sa svih strana, poravnanje na obje strane i prored 1,5.",
+      "ruleCount": 2,
+      "profileIds": [
+        "efzg-integrirani-diplomski",
+        "efzg-integrirani-seminarski"
+      ],
+      "ruleIds": [
+        "efzg-integrirani-diplomski--margins",
+        "efzg-integrirani-seminarski--margins"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "efzg-pravilnik-integrirani-2020",
+      "checkId": "page-number-start-at-intro",
+      "sourcePage": "pogl. 3. Osnovne tehničke upute za pisanje radova, PDF str. 12 (tiskana 10)",
+      "value": true,
+      "quote": "Prva stranica uvoda se numerira s arapskim brojem jedan i tako u kontinuitetu do posljednje stranice rada.",
+      "ruleCount": 2,
+      "profileIds": [
+        "efzg-integrirani-diplomski",
+        "efzg-integrirani-seminarski"
+      ],
+      "ruleIds": [
+        "efzg-integrirani-diplomski--page-number-start-at-intro",
+        "efzg-integrirani-seminarski--page-number-start-at-intro"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "efzg-pravilnik-integrirani-2020",
+      "checkId": "page-numbers",
+      "sourcePage": "pogl. 3. Osnovne tehničke upute za pisanje radova, PDF str. 12 (tiskana 10)",
+      "value": true,
+      "quote": "Stranice radova trebaju biti numerirane.",
+      "ruleCount": 2,
+      "profileIds": [
+        "efzg-integrirani-diplomski",
+        "efzg-integrirani-seminarski"
+      ],
+      "ruleIds": [
+        "efzg-integrirani-diplomski--page-numbers",
+        "efzg-integrirani-seminarski--page-numbers"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "efzg-pravilnik-integrirani-2020",
+      "checkId": "paper-size",
+      "sourcePage": "pogl. 3. Osnovne tehničke upute za pisanje radova, PDF str. 12 (tiskana 10)",
+      "value": "A4",
+      "quote": "Radovi se pišu na papiru formata A4 (210 mm x 297 mm), vrsta fonta Calibri ili Times New Roman, veličina fonta 12, margine 2,5 cm sa svih strana, poravnanje na obje strane i prored 1,5.",
+      "ruleCount": 2,
+      "profileIds": [
+        "efzg-integrirani-diplomski",
+        "efzg-integrirani-seminarski"
+      ],
+      "ruleIds": [
+        "efzg-integrirani-diplomski--paper-size",
+        "efzg-integrirani-seminarski--paper-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "efzg-pravilnik-integrirani-2020",
+      "checkId": "reference-count",
+      "sourcePage": "pogl. 1.2. g), PDF str. 6 (tiskana 4)",
+      "value": 25,
+      "quote": "iznose se teorijske spoznaje o temi diplomskog rada i ona se trebaju temeljiti na analizi dovoljnog broja izvora znanstvene i/ili stručne literature (ne manje od 25).",
+      "ruleCount": 1,
+      "profileIds": [
+        "efzg-integrirani-diplomski"
+      ],
+      "ruleIds": [
+        "efzg-integrirani-diplomski--reference-count"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "bibliography",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [
+        "bibliography"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "efzg-pravilnik-integrirani-2020",
+      "checkId": "reference-count",
+      "sourcePage": "pogl. 2.2. e), PDF str. 10 (tiskana 8)",
+      "value": 10,
+      "quote": "ono se treba temeljiti na analizi dovoljnog broj izvora znanstvene literature (ne manje od 10).",
+      "ruleCount": 1,
+      "profileIds": [
+        "efzg-integrirani-seminarski"
+      ],
+      "ruleIds": [
+        "efzg-integrirani-seminarski--reference-count"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "bibliography",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [
+        "bibliography"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "efzg-pravilnik-integrirani-2020",
+      "checkId": "required-sections",
+      "sourcePage": "pogl. 1.2., PDF str. 5 do 7 (tiskane 3 do 5)",
+      "value": [
+        "Naslovna stranica",
+        "Sažetak i ključne riječi",
+        "Izjava o akademskoj čestitosti",
+        "Sadržaj",
+        "Uvod",
+        "Zaključak",
+        "Popis literature",
+        "Životopis studenta"
+      ],
+      "quote": "Diplomski se rad sastoji od sljedećih dijelova:",
+      "ruleCount": 1,
+      "profileIds": [
+        "efzg-integrirani-diplomski"
+      ],
+      "ruleIds": [
+        "efzg-integrirani-diplomski--required-sections"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "efzg-pravilnik-integrirani-2020",
+      "checkId": "required-sections",
+      "sourcePage": "pogl. 2.2., PDF str. 9 i 10 (tiskane 7 i 8)",
+      "value": [
+        "Naslovna stranica",
+        "Izjava o akademskoj čestitosti",
+        "Sadržaj",
+        "Uvod",
+        "Zaključak",
+        "Popis literature"
+      ],
+      "quote": "Seminarski se rad sastoji od sljedećih dijelova:",
+      "ruleCount": 1,
+      "profileIds": [
+        "efzg-integrirani-seminarski"
+      ],
+      "ruleIds": [
+        "efzg-integrirani-seminarski--required-sections"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "efzg-pravilnik-integrirani-2020",
+      "checkId": "toc",
+      "sourcePage": "pogl. 1.2. e), PDF str. 6 (tiskana 4)",
+      "value": true,
+      "quote": "Sadržaj je popis poglavlja i potpoglavlja te brojeva stranica na kojima ona započinju.",
+      "ruleCount": 2,
+      "profileIds": [
+        "efzg-integrirani-diplomski",
+        "efzg-integrirani-seminarski"
+      ],
+      "ruleIds": [
+        "efzg-integrirani-diplomski--toc",
+        "efzg-integrirani-seminarski--toc"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
       ]
     },
     {
@@ -33669,6 +34205,12 @@
       "checkId": "required-section-rules",
       "sourcePage": "str. 9, 16, 19 (STRUKTURA RADA, izjava o autorstvu, sazetak i kljucne rijeci)",
       "value": {
+        "place": {
+          "summary-hr": "end",
+          "keywords-hr": "end",
+          "abstract": "end",
+          "keywords-en": "end"
+        },
         "order": [
           "originality-statement",
           "summary-hr",
@@ -33723,6 +34265,12 @@
       "checkId": "required-section-rules",
       "sourcePage": "str. 6 (opca klauzula: svih vrsta proze, sve razine studija) i str. 9, 16, 19 (STRUKTURA RADA, izjava o autorstvu, sazetak i kljucne rijeci)",
       "value": {
+        "place": {
+          "summary-hr": "end",
+          "keywords-hr": "end",
+          "abstract": "end",
+          "keywords-en": "end"
+        },
         "order": [
           "originality-statement",
           "summary-hr",
