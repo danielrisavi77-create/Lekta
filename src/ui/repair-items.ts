@@ -1306,16 +1306,27 @@ export function sectionSurgeryRepairableItem(result: any, profile: any): Repaira
   if (!ruleEntry || !structure?.sections?.length) return [];
   const rules = ruleEntry.value || {};
   const twips = (cm: unknown): number | undefined => typeof cm === 'number' && Number.isFinite(cm) ? Math.round(cm / 2.54 * 1440) : undefined;
+  // Rad u jednoj sekciji nema zaseban prednji dio: rimski bi brojevi dobio cijeli rad. Numeriranje od Uvoda ondje radi section-insert,
+  // a "drugacija prva stranica" ima smisla samo uz postojece zaglavlje ili podnozje (inace mu zatvara put).
+  // Pocetak od 1 dobiva samo sekcija koja pocinje Uvodom: prije je svaka vodoravna stranica u tijelu brojanje vracala na 1.
+  const intro = result?.details?.introParagraphIndex;
+  const podjela = typeof intro === 'number' ? sectionNumberingTargets(result.details.sections, intro) : null;
+  const mainStart = podjela
+    ? (podjela.targets.find((t) => t.fmt === 'decimal' && t.start === 1)?.sectionIndex ?? -1)
+    : structure.sections.length > 1 ? 1 : -1;
+  const imaRub = (candidate: any) => [candidate.headers, candidate.footers].some((rub) => rub?.default || rub?.first || rub?.even);
   const sectionForms: SectionSurgeryFormDefinition['sections'] = (structure.sections || []).map((candidate: any) => {
     const operations: SectionSurgeryFormDefinition['sections'][number]['operations'] = [];
     const add = (kind: string, label: string, operation: Record<string, unknown>, selected = true, disabled = false) => operations.push({ id: `${candidate.id}-${kind}`, kind, label, selected, disabled, operation: { id: `${candidate.id}-${kind}`, kind, sectionOrdinal: Number(candidate.ordinal), anchorFingerprint: String(candidate.anchorFingerprint), confirmed: true, ...operation } });
-    if (candidate.ordinal === 0 && rules.frontMatter?.numbering && rules.frontMatter.numbering !== 'none') add('set-numbering', `Prednji dio: ${rules.frontMatter.numbering === 'roman' ? 'rimsko' : 'decimalno'} numeriranje`, { numbering: { format: rules.frontMatter.numbering === 'roman' ? 'lowerRoman' : 'decimal', start: 1 } });
-    if (candidate.ordinal > 0 && rules.mainMatter?.numbering === 'decimal' && !candidate.isAppendix) add('set-numbering', 'Glavni dio: decimalno numeriranje', { numbering: { format: 'decimal', start: Number(rules.mainMatter.startAt || 1) } });
+    const prednja = mainStart > 0 && candidate.ordinal < mainStart;
+    const glavna = mainStart > 0 && candidate.ordinal >= mainStart;
+    if (prednja && rules.frontMatter?.numbering && rules.frontMatter.numbering !== 'none') add('set-numbering', `Prednji dio: ${rules.frontMatter.numbering === 'roman' ? 'rimsko' : 'decimalno'} numeriranje`, { numbering: { format: rules.frontMatter.numbering === 'roman' ? 'lowerRoman' : 'decimal', ...(candidate.ordinal === 0 ? { start: 1 } : {}) } });
+    if (glavna && rules.mainMatter?.numbering === 'decimal' && !candidate.isAppendix) add('set-numbering', 'Glavni dio: decimalno numeriranje', { numbering: { format: 'decimal', ...(candidate.ordinal === mainStart ? { start: Number(rules.mainMatter.startAt || 1) } : {}) } });
     if (candidate.isAppendix && rules.appendices?.enabled && rules.appendices.numbering) {
       const format = rules.appendices.numbering === 'letters' ? 'upperLetter' : rules.appendices.numbering === 'roman' ? 'upperRoman' : 'decimal';
       add('set-numbering', `Prilozi: ${rules.appendices.numbering} numeriranje`, { numbering: { format, start: Number(rules.appendices.restartAt || 1) } });
     }
-    if (candidate.ordinal === 0 && (rules.frontMatter?.differentFirstPage || rules.frontMatter?.removePageNumberFromTitlePage || rules.headersFooters?.differentFirstPage)) add('set-title-page', 'Different First Page, naslovnica bez broja', { enabled: true });
+    if (candidate.ordinal === 0 && imaRub(candidate) && (rules.frontMatter?.differentFirstPage || rules.frontMatter?.removePageNumberFromTitlePage || rules.headersFooters?.differentFirstPage)) add('set-title-page', 'Different First Page, naslovnica bez broja', { enabled: true });
     if (candidate.ordinal > 0 && rules.mainMatter?.margins) {
       const marginsTwips = Object.fromEntries(Object.entries(rules.mainMatter.margins).flatMap(([key, value]) => { const result = twips(value); return result === undefined ? [] : [[key, result]]; }));
       if (Object.keys(marginsTwips).length) add('set-geometry', 'Primijeni profilne margine ove sekcije', { marginsTwips });
@@ -1586,22 +1597,25 @@ export function introSectionRepairableItem(result: any, profile: any): Repairabl
 /** Jezgra logike (neovisna o SECTION_INSERT_LIVE), izdvojena da se gating moze testirati bez
  *  diranja zastavice. app.ts UVIJEK zove flag-gated introSectionRepairableItem, ne ovu. */
 export function introSectionItem(result: any, profile: any): RepairableItem[] {
-  if (profile?.checkPageNumberStartAtIntro !== true) return [];
+  // Shema "naslovnica bez broja, rimski do Uvoda, arapski od 1" propisuje isti zahvat i kad se početak od Uvoda ne boduje zasebno.
+  const shema = profile?.requirePageNumbers === true && profile?.checkPageNumberScheme === true;
+  if (profile?.checkPageNumberStartAtIntro !== true && !shema) return [];
   const introIdx = result?.details?.introParagraphIndex;
   if (typeof introIdx !== 'number' || introIdx < 2) return [];
-  // OPSEG K6 v1: nudi se SAMO za jednosekcijski rad (ista granica kao sectionInsertFixer
-  // backstop). Visesekcijski dokument -> ne nudimo umetanje (rizik krivog mapiranja sekcija):
-  //  - ako je granica sekcije tocno na Uvodu, K4 stavka (pageNumberingRepairableItem) to rjesava
-  //    postavljanjem pgNumType nad postojecim sekcijama; umetanje bi bilo dvostruki prijelom,
-  //  - ako granica NIJE na Uvodu (npr. zasebna naslovnica pa sazetak pa Uvod), umetanje markera
-  //    dalo bi >=3 sekcije i hardkodirani rimski/arapski ciljevi bi krivo mapirali prednji dio;
-  //    to je odgodjeno (isti razlog kao backstop u sectionInsertFixer).
+  // Vlastito zaglavlje, podnozje ili "drukcija prva stranica" fixer ne dira (NO_OP), pa se ni ne nudi.
   const sections = result?.details?.sections;
-  if (!Array.isArray(sections) || sections.length !== 1) return [];
+  if (!Array.isArray(sections) || !sections.length) return [];
+  const rubovi: any[] = result?.details?.sectionStructure?.sections ?? [];
+  if (rubovi.some((s) => s.differentFirstPage || [s.headers, s.footers].some((r) => r?.default || r?.first || r?.even))) return [];
+  const bezBrojeva = (result?.checks ?? []).some((check: AnalyzedCheck) => check.title === 'Brojevi stranica' && check.status === 'fail');
+  // Vise sekcija: samo kad brojeva uopce nema. Postojece brojeve uz prijelom na Uvodu ureduje K4 stavka.
+  if (sections.length > 1 && !bezBrojeva) return [];
   const checks: AnalyzedCheck[] = result?.checks ?? [];
   const startStatus = checkStatusForDimension(checks, 'page-number-start');
   // violated: numeriranje od Uvoda nije potvrdjeno (status != 'pass' ili check ne postoji).
-  const violated = startStatus !== 'pass';
+  const violated = profile.checkPageNumberStartAtIntro === true
+    ? startStatus !== 'pass'
+    : bezBrojeva;
   // RE-05: align se IZVODI iz profila (isti pageNumberAlignment kao pageNumberAlignmentRepairableItem),
   // ne hardkodira na 'center'. Prije je popravak umetao CENTRIRAN broj dok su SVI profili koji ovu
   // stavku nude (checkPageNumberStartAtIntro) istodobno trazili broj DESNO: popravak je sam sebi
@@ -1617,7 +1631,7 @@ export function introSectionItem(result: any, profile: any): RepairableItem[] {
       // Isti checkId kao pageNumberingRepairableItem (K4): ovo je ALTERNATIVNI put za isti nalaz
       // ("Provjeri rimsku i arapsku numeraciju"/"Numeriranje od prve stranice Uvoda") kad dokument
       // nema upotrebljiv split sekcija. Bar jedan od dva (nikad oba) zavrsi u items[].
-      matchKeys: [CHECK_TITLE['page-number-start'], CHECK_TITLE['page-number-scheme']],
+      matchKeys: [CHECK_TITLE['page-number-start'], CHECK_TITLE['page-number-scheme'], ...(shema ? ['Brojevi stranica'] : [])],
       requiresConfirmation: true,
       confirmationText:
         (profile.checkPageNumberScheme === true ? '' : 'Rimski brojevi dodatna su mogućnost. Profil propisuje samo početak numeriranja od Uvoda. ') +

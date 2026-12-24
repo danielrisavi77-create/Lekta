@@ -2170,17 +2170,6 @@ function ensureRelationshipsNamespace(documentXml: string): string {
 // prije odlomka Uvoda. To se sprema kao NOVI prazan odlomak <w:p><w:pPr><w:sectPr/></w:pPr></w:p>
 // koji postaje zavrsni odlomak prednje sekcije; zavrsni body-level sectPr definira glavnu.
 
-// Geometrija stranice (pgSz, pgMar) iz ZADNJEG sectPr-a = body-level zavrsni sectPr (definira
-// glavnu sekciju). Marker prednje sekcije preuzima istu geometriju da se format ne promijeni.
-export function extractFinalSectionGeometry(documentXml: string): { pgSz: string | null; pgMar: string | null } {
-  const sects = documentXml.match(/<w:sectPr\b[^>]*?(?:\/>|>[\s\S]*?<\/w:sectPr>)/g);
-  const last = sects && sects.length ? sects[sects.length - 1] : '';
-  return {
-    pgSz: last.match(/<w:pgSz\b[^>]*\/?>/)?.[0] ?? null,
-    pgMar: last.match(/<w:pgMar\b[^>]*\/?>/)?.[0] ?? null,
-  };
-}
-
 // Ima li odlomak (koji POCINJE na start) vlastiti w:sectPr u svom (prvom) w:pPr bloku. pPr je
 // prvi dijete w:p, sectPr (kad ga ima) je zadnji u pPr; sidrimo na pocetku odlomka i uzimamo
 // PRVI </w:pPr> (vlastiti pPr), pa ugnjezdeni okvir/tablica u tijelu odlomka ne moze zavarati.
@@ -2575,6 +2564,18 @@ export function insertSectionBreakBeforeHeading(
   markerSectPr: string,
 ): { xml: string; applied: boolean } {
   if (/<w:sectPrChange\b/.test(documentXml)) return { xml: documentXml, applied: false };
+  const heading = locateBodyHeading(documentXml, matches);
+  // Bez ikakvog sadrzaja prije Uvoda, ili kad je prijelom vec na granici: no-op.
+  if (!heading?.hasFrontMatter || heading.ownsSectPr || heading.breakBefore) return { xml: documentXml, applied: false };
+  const marker = `<w:p><w:pPr>${markerSectPr}</w:pPr></w:p>`;
+  return { xml: documentXml.slice(0, heading.start) + marker + documentXml.slice(heading.start), applied: true };
+}
+
+/** Prvi odlomak na razini tijela ciji tekst zadovoljava matches(), s podacima o granici prije njega. */
+export function locateBodyHeading(
+  documentXml: string,
+  matches: (paragraphText: string) => boolean,
+): { start: number; hasFrontMatter: boolean; ownsSectPr: boolean; breakBefore: boolean } | null {
   const masked = documentXml.replace(
     /<!--[\s\S]*?-->|<!\[CDATA\[[\s\S]*?\]\]>|<\?[\s\S]*?\?>/g,
     (m) => ' '.repeat(m.length),
@@ -2590,15 +2591,15 @@ export function insertSectionBreakBeforeHeading(
       // Prednji dio (za rimske listove) mora postojati: ili prethodni odlomak NA RAZINI TIJELA
       // (prevStart), ili tablica prije Uvoda (naslovnica zna biti tablica pa nema prednjeg ODLOMKA,
       // ali prednji dio ipak postoji). Bez ikakvog sadrzaja prije Uvoda -> no-op.
-      const hasFrontMatter = prevStart >= 0 || /<w:tbl\b/.test(masked.slice(0, start));
-      if (!hasFrontMatter) return { xml: documentXml, applied: false };
-      if (paragraphOwnsSectPr(masked, start)) return { xml: documentXml, applied: false };
-      if (prevStart >= 0 && paragraphOwnsSectPr(masked, prevStart)) return { xml: documentXml, applied: false };
-      const marker = `<w:p><w:pPr>${markerSectPr}</w:pPr></w:p>`;
-      return { xml: documentXml.slice(0, start) + marker + documentXml.slice(start), applied: true };
+      return {
+        start,
+        hasFrontMatter: prevStart >= 0 || /<w:tbl\b/.test(masked.slice(0, start)),
+        ownsSectPr: paragraphOwnsSectPr(masked, start),
+        breakBefore: prevStart >= 0 && paragraphOwnsSectPr(masked, prevStart),
+      };
     }
     prevStart = start;
     pOpen.lastIndex = endPos; // preskoci ugnjezdene <w:p> ovog odlomka (tekstualni okvir)
   }
-  return { xml: documentXml, applied: false };
+  return null;
 }

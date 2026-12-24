@@ -1,14 +1,13 @@
 // Unit + e2e testovi za K6 (BL-07c): umetanje sekcije prije Uvoda + kompletno
 // "numeriranje od Uvoda" (prijelom + pgNumType rimski/arapski + footer PAGE + titlePg).
 // Pokriva primitiv insertSectionBreakBeforeParagraph (koordinatni sustav, guardovi),
-// extractFinalSectionGeometry, kompozitni sectionInsertFixer (reuse K4+K5), idempotenciju,
+// kompozitni sectionInsertFixer (reuse K4+K5), idempotenciju,
 // gating u introSectionItem i end-to-end koordinatnu konzistentnost kroz analyzeDocx.
 
 import { describe, it, expect } from 'vitest';
 import {
   insertSectionBreakBeforeParagraph,
   insertSectionBreakBeforeHeading,
-  extractFinalSectionGeometry,
 } from './xml-patch';
 import { sectionName } from '../utils/helpers';
 import { sectionInsertFixer, type DocxXmlParts } from './fixers';
@@ -55,20 +54,6 @@ function partsFor(documentXml: string, withFlow = true): DocxXmlParts {
     existingParts: ['word/document.xml', 'word/styles.xml'],
   };
 }
-
-describe('extractFinalSectionGeometry', () => {
-  it('izvlaci pgSz i pgMar iz ZADNJEG (body-level) sectPr-a', () => {
-    const geo = extractFinalSectionGeometry(singleDoc());
-    expect(geo.pgSz).toBe('<w:pgSz w:w="11906" w:h="16838"/>');
-    expect(geo.pgMar).toBe('<w:pgMar w:top="1417" w:right="1417" w:bottom="1417" w:left="1417"/>');
-  });
-
-  it('null kad sectPr nema geometrije', () => {
-    const geo = extractFinalSectionGeometry(`<w:document ${NS}><w:body><w:sectPr/></w:body></w:document>`);
-    expect(geo.pgSz).toBeNull();
-    expect(geo.pgMar).toBeNull();
-  });
-});
 
 describe('insertSectionBreakBeforeParagraph', () => {
   it('umece marker odlomak tocno prije N-tog <w:p> (p2 = Uvod)', () => {
@@ -346,7 +331,7 @@ describe('sectionInsertFixer (kompozit: prijelom + pgNum + footer + titlePg)', (
     expect(sectionInsertFixer(partsFor(doc), { introParagraphIndex: 2 }).applied).toBe(false);
   });
 
-  it('visesekcijski rad, prijelom NIJE na Uvodu (naslovnica|sazetak|Uvod) -> NO_OP (v1 samo jednosekcijski)', () => {
+  it('visesekcijski rad s vlastitim titlePg -> NO_OP (tudja postavka prve stranice)', () => {
     // Naslovnica(p1) nosi vlastiti sectPr, sazetak(p2), Uvod(p3): prijelom je izmedju naslovnice i
     // sazetka, NE na Uvodu (2 postojece sekcije). Umetanje markera prije Uvoda dalo bi 3 sekcije,
     // a hardkodirani [{0,rimski},{1,arapski}] bi sazetak (sekcija 1) krivo oznacio arapskim i
@@ -422,7 +407,7 @@ describe('introSectionItem (gating, neovisno o SECTION_INSERT_LIVE)', () => {
     expect(introSectionItem(detectable, profile)).toEqual([]);
   });
 
-  it('visesekcijski rad bez splita na Uvodu -> prazno (v1 samo jednosekcijski, isto kao fixer backstop)', () => {
+  it('visesekcijski rad koji vec ima brojeve -> prazno', () => {
     const multi = {
       details: { introParagraphIndex: 3, sections: [{ paragraphIndex: 1 }, { paragraphIndex: 99 }] },
       checks: [{ title: 'Numeriranje od prve stranice Uvoda', status: 'warn', max: 0 }],
@@ -463,5 +448,49 @@ describe('applyFixers(section-insert) -> analyzeDocx (end-to-end koordinate)', (
     expect(afterResult.details.sections).toHaveLength(2);
     // Uvod se pomaknuo za jedan (marker je umetnut prije njega).
     expect(afterResult.details.introParagraphIndex).toBe(3);
+  });
+});
+
+describe('sectionInsertFixer: vise sekcija', () => {
+  const PORT = '<w:pgSz w:w="11906" w:h="16838"/>';
+  const LAND = '<w:pgSz w:w="16838" w:h="11906" w:orient="landscape"/>';
+  const par = (text: string, sect = '') => `<w:p>${sect ? `<w:pPr>${sect}</w:pPr>` : ''}<w:r><w:t>${text}</w:t></w:r></w:p>`;
+  const sect = (inner: string) => `<w:sectPr>${inner}</w:sectPr>`;
+  const doc = (body: string, last = sect(LAND)) => `<w:document ${NS}><w:body>${body}${last}</w:body></w:document>`;
+  const sections = (xml: string) => xml.match(/<w:sectPr\b[\s\S]*?<\/w:sectPr>/g) ?? [];
+  const numbering = (xml: string) => sections(xml).map((s) => s.match(/<w:pgNumType[^>]*>/)?.[0]);
+  const run = (xml: string) => sectionInsertFixer(partsFor(xml), { introParagraphIndex: 3, align: 'right' });
+
+  it('naslovnica u svojoj sekciji i vodoravne stranice: jedan rimski i jedan arapski niz', () => {
+    const out = run(doc(par('NASLOVNICA', sect(PORT)) + par('Sažetak') + par('Uvod') + par('Tijelo', sect(PORT)) + par('Tablica')));
+    expect(out.applied).toBe(true);
+    expect(numbering(out.parts.documentXml)).toEqual([
+      '<w:pgNumType w:fmt="lowerRoman" w:start="1"/>',
+      '<w:pgNumType w:fmt="lowerRoman"/>',
+      '<w:pgNumType w:fmt="decimal" w:start="1"/>',
+      '<w:pgNumType w:fmt="decimal"/>',
+    ]);
+    const s = sections(out.parts.documentXml);
+    // Prednji dio uzima geometriju sekcije Uvoda, ne zadnje (vodoravne).
+    expect(s[1]).toContain(PORT);
+    expect(s.map((x) => x.includes('<w:titlePg/>'))).toEqual([true, false, false, false]);
+    expect(s.map((x) => x.includes('footerReference'))).toEqual([true, false, false, false]);
+    expect(run(out.parts.documentXml).applied).toBe(false);
+  });
+
+  it('prijelom vec tocno prije Uvoda: ne umece drugi', () => {
+    const out = run(doc(par('NASLOVNICA') + par('Sažetak', sect(PORT)) + par('Uvod')));
+    expect(sections(out.parts.documentXml)).toHaveLength(2);
+    expect(numbering(out.parts.documentXml)[1]).toBe('<w:pgNumType w:fmt="decimal" w:start="1"/>');
+  });
+
+  it.each([
+    ['Uvod u neprekinutoj sekciji', doc(par('NASLOVNICA', sect(PORT)) + par('Sažetak') + par('Uvod'), sect(`<w:type w:val="continuous"/>${PORT}`))],
+    ['vlastiti pocetak brojanja usred rada', doc(par('NASLOVNICA') + par('Uvod', sect(PORT)) + par('Prilog'), sect(`${PORT}<w:pgNumType w:start="5"/>`))],
+    ['vlastito zaglavlje', doc(par('NASLOVNICA', sect(PORT)) + par('Uvod'), sect(`<w:headerReference w:type="default" r:id="rId9"/>${PORT}`))],
+  ])('%s -> NO_OP', (_name, xml) => {
+    const out = run(xml);
+    expect(out.applied).toBe(false);
+    expect(out.parts.documentXml).toBe(xml);
   });
 });
