@@ -3543,7 +3543,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "HR: nije prepoznato · EN: nije prepoznato · očekivano 3-5",
+        "detail": "HR: nije prepoznato · EN: nije prepoznato · očekivano 3 do 5",
         "earned": 1,
         "max": 3,
         "status": "warn",
@@ -4483,7 +4483,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "HR: nije prepoznato · EN: nije prepoznato · očekivano 5-undefined",
+        "detail": "HR: nije prepoznato · EN: nije prepoznato · očekivano najmanje 5",
         "earned": 1,
         "max": 3,
         "status": "warn",
@@ -5081,7 +5081,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "HR: nije prepoznato · EN: nije prepoznato · očekivano undefined-5",
+        "detail": "HR: nije prepoznato · EN: nije prepoznato · očekivano do 5",
         "earned": 1,
         "max": 3,
         "status": "warn",
