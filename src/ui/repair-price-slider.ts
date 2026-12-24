@@ -12,6 +12,8 @@ export interface PriceSliderItem {
   /** Institucijska preporuka (nije bodovano, uvijek opt-in) - ledger redak dobiva bedz. */
   recommended?: boolean;
   requiresConfirmation?: boolean;
+  /** `false` znaci da provjera nije nasla odstupanje; izostavljeno je nepoznato, ne uskladjeno. */
+  violated?: boolean;
 }
 
 /**
@@ -291,7 +293,11 @@ export function renderRepairLedgerModal<T extends PriceSliderItem>(opts: PriceSl
     row.innerHTML =
       '<span class="lekta-repair-ledger-mark" aria-hidden="true">✓</span>' +
       '<span class="lekta-repair-ledger-fill-label"></span>' +
-      (item.recommended ? '<span class="lekta-repair-ledger-badge">Preporučeno</span>' : '') +
+      // Bez oznake Font, Prored i A4 na urednom radu stoje medju popravcima bez objasnjenja. Natpis je
+      // onaj sa starog popisa u repair-panel.ts; preporuka nosi `violated: false` jer se sukladnost ne
+      // moze provjeriti, pa o njoj ne tvrdimo nista.
+      (item.recommended ? '<span class="lekta-repair-ledger-badge">Preporučeno</span>'
+        : item.violated === false ? '<span class="lekta-repair-ledger-badge">Trenutno nije prekršeno</span>' : '') +
       '<span class="lekta-repair-ledger-fill"></span>' +
       '<span class="lekta-repair-ledger-price"></span>';
     (row.querySelector('.lekta-repair-ledger-fill-label') as HTMLElement).textContent = item.label ?? '';
