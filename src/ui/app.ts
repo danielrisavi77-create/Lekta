@@ -50,7 +50,7 @@ import { findUpcomingDeadline } from '../submission/deadline-registry';
 import { renderDeadlineFields } from './deadline-calendar-view';
 import type { RepairPanelHandle } from './repair-panel';
 import { trackProfileUpdate } from './profile-update-signal';
-import { trapModal, releaseModal } from './modal-utils';
+import { trapModal, releaseModal,pokaziMjesto} from './modal-utils';
 import { openProfileSheet, closeProfileSheet, wireProfileTrigger, focusMissingProfileField } from './profile-sheet';
 import { facultyMissing, fillUnitSelect, missingProfileField, placeholderOption, showUnknownFaculty, showDetectedContext } from './faculty-choice';
 import * as origin from './profile-origin';
@@ -1148,7 +1148,7 @@ function renderResultsCockpitForResult(r: any){
 function renderPhaseTwoResultViews(r: any){
   const all=findingsFor(r),documentFindings=all.filter(f=>f.kind==='document'),limitations=all.filter(f=>f.kind==='limitation');
   const manualOrder=$('#orderFromResult');if(manualOrder){manualOrder.textContent='Ručna obrada uz privolu';manualOrder.title='Dokument se za ručnu obradu prilaže tek nakon tvoje izričite privole.'}
-  const open=documentFindings.filter(f=>f.status!=='ignored'),top=topFindings(open,3),first=top[0],anchored=documentFindings.find(f=>f.scope.kind==='anchor');
+  const open=documentFindings.filter(f=>f.status!=='ignored'),top=topFindings(open,3),first=top[0],anchored=documentFindings.find(f=>f.scope.kind==='anchor'&&!f.scope.outside);
   const blockers=open.filter(f=>f.severity==='error').length,warnings=open.filter(f=>f.severity==='warning').length,manual=open.filter(f=>f.severity==='info').length;
   const resultReadiness=$('#resultReadiness');
   if(resultReadiness){
@@ -1338,8 +1338,7 @@ async function openPreviewAt(paragraphIndex: number,footnoteId?: number){
   const doc=$('#previewDoc');if(!doc||!ctx||_previewCtx!==ctx)return;
   const sel=footnoteId!=null?`[data-fn-id="${footnoteId}"]`:`[data-p-index="${paragraphIndex}"]`;
   ctx.anchorSelector=sel;
-  const t=doc.querySelector(sel);
-  if(t){void trackEvent('finding_jump',{source:'report'});(t as any).scrollIntoView({block:'center',behavior:'smooth'});t.classList.add('lekta-flag--active');setTimeout(()=>t.classList.remove('lekta-flag--active'),1600)}
+  if(pokaziMjesto(doc,sel))void trackEvent('finding_jump',{source:'report'});
 }
 const _celebrated=new WeakSet();
 function celebrateReady(r: any){

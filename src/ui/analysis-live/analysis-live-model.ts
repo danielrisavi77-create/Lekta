@@ -141,7 +141,7 @@ function shortDetail(detail: unknown): string | null {
 interface LiveResultInput extends VisualResultInput {
   details?: VisualResultInput['details'] & { measurements?: { counts?: { paragraphs?: unknown } } };
   stats?: { words?: unknown; storedPages?: unknown; references?: unknown };
-  preview?: { paragraphs?: Array<{ text?: unknown; headingLevel?: unknown }> };
+  preview?: { paragraphs?: Array<{ index?: unknown; text?: unknown; headingLevel?: unknown }> };
   demo?: boolean;
 }
 
