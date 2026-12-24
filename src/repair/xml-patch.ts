@@ -2461,7 +2461,7 @@ export function buildTocFieldXml(): string {
     '<w:r><w:fldChar w:fldCharType="begin" w:dirty="true"/></w:r>' +
     '<w:r><w:instrText xml:space="preserve"> TOC \\o "1-3" \\h \\z \\u </w:instrText></w:r>' +
     '<w:r><w:fldChar w:fldCharType="separate"/></w:r>' +
-    '<w:r><w:t xml:space="preserve">Sadrzaj se azurira u Wordu: kartica Reference &gt; Azuriraj tablicu (ili desni klik na sadrzaj &gt; Azuriraj polje).</w:t></w:r>' +
+    '<w:r><w:t xml:space="preserve">Sadržaj se ažurira u Wordu: kartica Reference &gt; Ažuriraj tablicu (ili desni klik na sadržaj &gt; Ažuriraj polje).</w:t></w:r>' +
     '<w:r><w:fldChar w:fldCharType="end"/></w:r>' +
     '</w:p>' +
     '</w:sdtContent>' +

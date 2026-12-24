@@ -151,7 +151,7 @@ function sourceXml(source: string): string {
 
 function listXml(label: string, title: string): string {
   const safe = escapeXml(label);
-  return `<w:p><w:pPr><w:pStyle w:val="Heading1"/></w:pPr><w:r><w:t>${escapeXml(title)}</w:t></w:r></w:p><w:p><w:r><w:fldChar w:fldCharType="begin" w:dirty="true"/></w:r><w:r><w:instrText xml:space="preserve"> TOC \\h \\z \\c "${safe}"</w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t xml:space="preserve">Popis se azurira u Wordu.</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r></w:p>`;
+  return `<w:p><w:pPr><w:pStyle w:val="Heading1"/></w:pPr><w:r><w:t>${escapeXml(title)}</w:t></w:r></w:p><w:p><w:r><w:fldChar w:fldCharType="begin" w:dirty="true"/></w:r><w:r><w:instrText xml:space="preserve"> TOC \\h \\z \\c "${safe}"</w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t xml:space="preserve">Popis se ažurira u Wordu.</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r></w:p>`;
 }
 
 function replaceBookmarkIds(xml: string, id: number): string {
@@ -169,7 +169,7 @@ function insertLists(documentXml: string, lists: ElementCaptionFixParams['lists'
     if (!body) continue;
     const index = entry.placement === 'before-intro'
       ? body.children.findIndex((child) => child.tag === 'p' && /^(?:\s*\d+[.)]?\s*)?(?:uvod|introduction)\b/i.test(paragraphText(child.xml)))
-      : body.children.findIndex((child) => child.tag === 'p' && /^(?:sadrzaj|contents|table of contents)\b/i.test(paragraphText(child.xml)));
+      : body.children.findIndex((child) => child.tag === 'p' && /^(?:sadr[zž]aj|contents|table of contents)\b/i.test(paragraphText(child.xml)));
     if (index < 0) continue;
     const insertAt = entry.placement === 'before-intro' ? index : index + 1;
     const insertion = listXml(label, entry.title);
@@ -266,6 +266,19 @@ function validate(params: ElementCaptionFixParams): boolean {
   return true;
 }
 
+/**
+ * Postojeci odlomak "Izvor: ..." uz element: iza elementa (natpis iznad) ili iza natpisa (natpis ispod).
+ * Dok se gledalo samo mjesto iza natpisa, uz natpis IZNAD tablice to je bila sama tablica, pa je autorov
+ * izvor ostajao, a ispod se upisivao jos jedan, i to pri svakom prolazu.
+ */
+function sourceIndexFor(children: readonly BodyChild[], index: number, captionIndex: number): number {
+  const isSource = (i: number) => children[i]?.tag === 'p' && /^(?:izvor|source)\s*:/i.test(paragraphText(children[i].xml));
+  return [captionIndex >= 0 ? captionIndex + 1 : -1, index + 1].find((i) => i >= 0 && isSource(i)) ?? -1;
+}
+
+const sameSource = (child: BodyChild | undefined, source: string) =>
+  !!child && paragraphText(child.xml).replace(/^(?:izvor|source)\s*:\s*/i, '') === source.replace(/\s+/g, ' ').trim();
+
 export function elementCaptionFixer(parts: DocxXmlParts, params: ElementCaptionFixParams): FixerOutput {
   if (!validate(params)) return noOp(parts, 'invalid-params');
   const body = bodyChildren(parts.documentXml);
@@ -295,18 +308,19 @@ export function elementCaptionFixer(parts: DocxXmlParts, params: ElementCaptionF
     const above = body.children[index - 1];
     const below = body.children[index + 1];
     const captionIndex = above && captionKind(paragraphText(above.xml)) === target.kind ? index - 1 : below && captionKind(paragraphText(below.xml)) === target.kind ? index + 1 : -1;
+    const sourceIndex = sourceIndexFor(body.children, index, captionIndex);
     if (captionIndex >= 0 && isGeneratedCaption(body.children[captionIndex].xml)) {
       const current = paragraphText(body.children[captionIndex].xml).replace(/^\s*(?:Tablica|Tabela|Table|Slika|Figure|Grafikon|Chart)\s+\d+(?:\.\d+)*\.?\s*/i, '').trim();
       const expected = target.description.trim();
-      if (current === expected && (!target.source || body.children[captionIndex + 1]?.xml.includes(escapeXml(target.source.trim())))) continue;
+      if (current === expected && (!target.source?.trim() || sameSource(body.children[sourceIndex], target.source))) continue;
     }
     if (captionIndex >= 0 && !target.replaceManualCaption && !isGeneratedCaption(body.children[captionIndex].xml)) continue;
     const bookmark = bookmarkName(target.id);
     const caption = replaceBookmarkIds(fieldXml(target.label || labels[target.kind], ordinalIndex + 1, bookmark, target.description, params.numbering, params.captionStyle), bookmarkId++);
     if (captionIndex >= 0) remove.add(captionIndex);
     if (target.position === 'above') before.set(index, caption); else after.set(index, caption);
-    if (target.source?.trim()) {
-      const sourceIndex = (captionIndex >= 0 && body.children[captionIndex + 1]?.tag === 'p' && /^(?:izvor|source)\s*:/i.test(paragraphText(body.children[captionIndex + 1].xml))) ? captionIndex + 1 : -1;
+    // Isti izvor ostaje autorov odlomak, s njegovim oblikovanjem i poveznicama.
+    if (target.source?.trim() && !sameSource(body.children[sourceIndex], target.source)) {
       if (sourceIndex >= 0) remove.add(sourceIndex);
       after.set(index, `${after.get(index) ?? ''}${sourceXml(target.source)}`);
     }
