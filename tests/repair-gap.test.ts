@@ -122,8 +122,9 @@ describe('commitani izvjestaj', () => {
     // dao je bodovana pravila za jos jedan profil bez bodovanih osi; podjela se pomaknula 31/9/8/6 -> 30/10/7/7, a potpis obvezujucih pravila (isti dan) -> 29/10/7/8.
     expect(baked.summary['no-scored-rules']).toBe(29);
     expect(baked.summary['assisted-profile-gated']).toBe(10);
-    expect(baked.summary['not-repairable-by-nature']).toBe(7);
-    expect(baked.summary['rule-shape-unusable']).toBe(8);
+    // 2026-12-24: fpzg-novinarstvo-zavrsni-av dobio je bibliography-rules, pa je presao iz not-repairable-by-nature (7 -> 6) u rule-shape-unusable (8 -> 9).
+    expect(baked.summary['not-repairable-by-nature']).toBe(6);
+    expect(baked.summary['rule-shape-unusable']).toBe(9);
   });
 
   it('nakon povlačenja preporuka zadržava točan razlog za svaku od četiri promjene', () => {

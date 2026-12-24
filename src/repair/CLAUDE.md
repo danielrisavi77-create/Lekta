@@ -16,6 +16,8 @@ iznimke su samo:
 - kanonizacija DOI-ja
 - `toc-field-fixer`, jer Word izvodi sadrzaj iz stvarnih naslova
 - `required-section-fixer`, samo za propisani natpis iz verificiranog pravila, uz potvrdu
+- `element-caption-fixer`, samo popis tablica ili slika kad ga profil trazi, uz potvrdu (odluka vlasnika
+  2026-12-24): dodaje se naslov popisa i doslovni natpisi iz rada kao rezultat Wordova polja
 - `citation-bibliography-sync-fixer`, samo umetanje novog zapisa literature uz citat bez zapisa,
   i to samo kad profil to dopusta (`allowMissingEntryInsertion`) uz verificirano
   `citation-sync-rules` u nacinu `author-year`. Zapis je (a) doslovno korisnikov potvrdjeni tekst ili

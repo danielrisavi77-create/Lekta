@@ -58,6 +58,7 @@ export const CHECK_ID_BY_TITLE: Record<string, string> = {
   'Broj glavnih poglavlja': 'structure.chapters.count',
   'Sažeci u samom radu': 'structure.abstract',
   'Ključne riječi u samom radu': 'structure.keywords',
+  'Najave u uvodu': 'structure.announcements',
 
   // --- TOC (sadrzaj) --------------------------------------------------------------------
   'Sadržaj dokumenta': 'toc.present',
